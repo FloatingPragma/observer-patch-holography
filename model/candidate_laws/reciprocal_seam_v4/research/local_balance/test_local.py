@@ -10,7 +10,7 @@ from scipy.linalg import block_diag, expm
 
 from ..turning_scale import frame as f
 from ..two_lane import counts, guide
-from . import current, handoff, path, portal, resolve, stores, windows
+from . import current, handoff, impulse, path, portal, resolve, stores, windows
 from .__main__ import replay
 
 
@@ -157,6 +157,49 @@ def test_retained_launch_and_local_recovery(result):
         assert .4999 < row["copied"][0] < row["copied"][1] < .5001
     with pytest.raises(ValueError):
         stores.joint(raw["stores"]["trials"][0]["joint"][:3])
+
+
+def test_pushes_and_neutral_speed(result):
+    report, raw = result
+    assert len(report["pushes"]) == 8
+    for r in report["pushes"]:
+        i = 2*r["bank"]+r["line"]
+        cost = report["stores"]["trials"][3*i]["accepted"]
+        clock = report["local"][i]["intervals"][0]
+        matched = r["setting"] == "matched"
+        assert r["misses"] == [0, 20 if matched else 19]
+        assert r["speed"][0] < f.G < r["speed"][1]
+        assert len(r["axes"]) == 3
+        for axis in r["axes"]:
+            assert counts.overlap(axis["price"], clock, cost)
+            assert counts.overlap(axis["equivalent"], cost) == matched
+            a, b = axis["inertia"]
+            assert a < 1/(f.G*(1 if matched else .75)**2) < b
+            lo, hi = axis["equivalent"]
+            if matched:
+                assert 2.544 < a < b < 2.549 and .39233 < lo < hi < .39307
+            else:
+                assert 4.519 < a < b < 4.535 and .69688 < lo < hi < .69937
+    with pytest.raises(ValueError):
+        impulse.read(dict(raw["pushes"][0], admitted=0))
+    with pytest.raises(ValueError):
+        impulse.energy((.1, .2), (.5, .6), 1)
+
+
+def test_current_from_oriented_link_derivative():
+    # Differentiate the generator of the real-space shifts on the periodic guide.
+    h = .00001
+    for axis in range(3):
+        a = f.AXES[axis]
+        v = (f.B-1j*a)/2
+        def link(b):
+            return f.B-np.exp(-1j*b)*v-np.exp(1j*b)*v.conj().T
+        for b in impulse.ANGLES:
+            diff = (link(b+h)-link(b-h))/(2*h)
+            expected = np.sin(b)*f.B+np.cos(b)*a
+            assert np.linalg.norm(diff-expected) < 1e-9
+            u = impulse.push(b*np.eye(3)[axis], 2, 1.)
+            assert np.linalg.norm(u-expm(-2j*f.G*(impulse.M+link(b)))) < 1e-12
 
 
 def many(h, words):

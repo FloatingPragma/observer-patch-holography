@@ -6,7 +6,7 @@ import json
 import numpy as np
 
 from ..two_lane import counts
-from . import current, path, portal, resolve, sight, stores, windows
+from . import current, impulse, path, portal, resolve, sight, stores, windows
 
 
 def replay():
@@ -34,6 +34,8 @@ def replay():
                             unfiltered=path.attempt(0, 0, filter_contact=False)[0])
     raw["stores"] = stores.sample(filled, np.random.default_rng(1847))
     report["stores"] = stores.report(raw["stores"])
+    raw["pushes"] = impulse.sample(filled, np.random.default_rng(1877))
+    report["pushes"] = [impulse.read(case) for case in raw["pushes"]]
     return report, raw
 
 

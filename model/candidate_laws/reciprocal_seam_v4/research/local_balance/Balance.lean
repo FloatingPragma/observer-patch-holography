@@ -36,4 +36,16 @@ theorem refusal (z w q : F) (unit : z*w = 1) :
     _ = q^3*(z*w) := by grind
     _ = _ := by rw [unit]; grind
 
+/-- The first two doubled stops eliminate the unknown current amplitude. -/
+theorem doubleStop (k x : F) :
+    k*(1-(2*x^2-1)) = 2*(k*(1-x))*(1+x) := by grind
+
+/-- In the nonzero case the measured quotient returns the coefficient. -/
+theorem amplitude (k x : F) :
+    k*(4*(k*(1-x))-k*(1-(2*x^2-1))) = 2*(k*(1-x))^2 := by grind
+
+/-- The two readings isolate the motion coefficient before choosing a speed. -/
+theorem slope (m u x y : F) :
+    (m^2+y*u^2)-(m^2+x*u^2) = (y-x)*u^2 := by grind
+
 end ReciprocalSeam.LocalBalance

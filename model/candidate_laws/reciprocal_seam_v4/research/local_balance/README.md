@@ -17,7 +17,8 @@ uses a supplied common calibration. No laboratory mass fixes it.
 
 [Decisions](PLAN.md) · [Local inference](CLOCK.md) ·
 [Hidden lines](WINDOWS.md) · [Frozen arrival comparison](FORECAST.md) ·
-[Current and work](CURRENT.md) · [Two local stores](CONTACT.md)
+[Current and work](CURRENT.md) · [Two local stores](CONTACT.md) ·
+[Inertia after launch](INERTIA.md)
 
 ## Can another holder collect the charge?
 
@@ -35,6 +36,16 @@ The [positive window test](WINDOWS.md) permits arbitrarily
 many lines. It puts more than .01417 weight within .001
 of .39270 and less than .000061 between zero and .35.
 A faint lower excitation remains possible.
+
+## Does the launch price agree with inertia?
+
+[A push after the same launch](INERTIA.md) gives inverse
+curvature between 2.544 and 2.549. Multiplying by the
+squared speed of a separate neutral signal gives .39233
+to .39307 in price units. Reducing the spatial term of
+the charged comparison by a quarter preserves the rest
+price and changes this answer to .69688 through .69937.
+The kinetic test uses a supplied phase gradient as momentum.
 
 ## What is localized by a short contact?
 
