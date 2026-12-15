@@ -8,6 +8,9 @@
 On two contacts with a common bridge the prices agree exactly for
 matched tip costs. A separate electric supply on one side breaks
 that equality. The donor predicts the remote cost in eleven trials.
+On the [joined guide](matched_supply/JOINED.md) each side measures
+its own kinetic price after a single transfer. Together the two
+local spectra predict 80 signals when the bridge reopens.
 
 **[Can a local counter and a parked charge agree on a rest energy?](open_guide/README.md)**
 Two local traces on short guides predict 140 unfiltered occupation

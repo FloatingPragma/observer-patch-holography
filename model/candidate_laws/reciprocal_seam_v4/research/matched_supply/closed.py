@@ -23,16 +23,16 @@ class Inventory:
 
 
 class Closed(Machine):
-    def __init__(self, f, other, *, graded=True):
+    def __init__(self, f, other, *, graded=True, phase=1.):
         b = Inventory()
         trunk, _, loc = wires.records(b, 0, 0)
         limits = (abs(trunk).max(axis=0)//3).tolist()
-        self.assemble(b, limits, f, other, None, graded, 1., held=2)
+        self.assemble(b, limits, f, other, None, graded, phase, held=2)
         self.cut = tuple(range(loc[2]+1, loc[3]+1))
         self.graded = graded
         self.parts = []
         h = self.generator(0)
-        for k in (0, 1):
+        for k in (0, 1, 2):
             ids = np.flatnonzero(b.left == k)
             if h[ids][:, b.left != k].nnz:
                 raise ValueError("The closed middle bridge still conducts")
@@ -42,20 +42,22 @@ class Closed(Machine):
     def rotate(self, x, i, angle):
         """One adjacent signed home rotation. Work with row amplitudes."""
         a, b, sign = balance.pairs(self.book, i, i+2)
+        if not self.graded:
+            sign = np.ones_like(sign)
         if i == 4:
             for k in self.cut:
                 self.spine[k].verify(a, b)
         c = np.cos(angle)
-        s = np.sin(angle)*(sign if self.graded else 1)
+        s = np.sin(angle)*sign
         x[..., a], x[..., b] = c*x[..., a]-s*x[..., b], s*x[..., a]+c*x[..., b]
 
-    def fork(self, x, hands, inverse=False):
+    def fork(self, x, hands, inverse=False, seat=0):
         """Prepare outer home combinations from the two homes at the middle cut."""
         left, right = hands
         path = ((0, pi/2), (2, -left*pi/4), (0, -pi/2),
                 (8, pi/2), (6, -right*pi/4), (8, -pi/2))
         for i, t in (reversed(path) if inverse else path):
-            self.rotate(x, i, -t if inverse else t)
+            self.rotate(x, i+seat, -t if inverse else t)
 
     def inputs(self, hands):
         w = self.book

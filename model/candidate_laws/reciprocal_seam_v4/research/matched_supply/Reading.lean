@@ -62,4 +62,29 @@ theorem inverse (x g k a b u : F) (h : poly x g k a b = 0)
   have hz : (poly x g k a a + (b-a)*cof x g k a)*u = 0*u := by rw [h]
   grind
 
+/-- A filled tip with one hole has the opposite outward reading of its partner. -/
+theorem mirrored (f n : F) :
+    (f+3*n)+(-3-f+3*(1-n)) = 0 := by grind
+
+/-- Complementing the right triplet changes the constant by this amount. -/
+theorem constant (g a b : F) :
+    (2*g+a)-2*(2*g+b) = a-2*b-2*g := by grind
+
+/-- A measured oscillation frequency and the independently calibrated gain
+    fix the squared tip increment. The sign comparison fixes its orientation. -/
+theorem splitting (g d m h : F) (s : m+h = 2*g+d) (p : m*h = g*d) :
+    (h-m)^2 = 4*g^2+d^2 := by grind
+
+/-- Each counter can test the dispersion without supplying the pair price. -/
+theorem recoil (g k m d : F) (p : (d+m)^2 = k^2+m^2)
+    (q : 2*d*g = k^2-d^2) : 2*d*(g-m) = 0 := by grind
+
+/-- A common price on every lower contributes opposite shifts to the two legs. -/
+theorem offset (a b u : F) :
+    (a+u)+(b-u) = a+b := by grind
+
+/-- Halving the combined price is valid for this leg precisely at equality. -/
+theorem equal_split (a b : F) : a+b = 2*a ↔ b = a := by
+  constructor <;> intro <;> grind
+
 end ReciprocalSeam.MatchedSupply

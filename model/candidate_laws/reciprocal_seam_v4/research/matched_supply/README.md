@@ -5,6 +5,16 @@ match.** A charge can have a zero storage price and a positive price
 inferred from motion. The observers can tell which happened.
 R can even predict the cost that B will measure separately.
 
+On the [joined guide](JOINED.md) one whole transfer leaves an
+extra lower on one side and a vacancy on the other. Each observer
+uses only local click rates and the neutral calibration to infer
+its own kinetic price. At zero bias they give .0405537 to
+.0405702 and .0405543 to .0405708. A separate [measurement of
+work](JOINED_READINGS.md) supports both readings. At unequal
+settings half the measured pair price misses both individual
+work intervals. The two local fits predict all 80 reversal
+signals with the bridge open for comparison.
+
 This is a finite result for a charged mode of the [open guide](../open_guide/README.md)
 with a different supply. It excludes using an untested equality
 of storage and motion to weigh a physical electron. The laboratory
