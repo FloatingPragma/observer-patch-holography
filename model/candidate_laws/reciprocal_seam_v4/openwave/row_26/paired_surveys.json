@@ -1,0 +1,59 @@
+{
+  "scope": "Conditional field and survey on matched cap families. No observed v4 proper area.",
+  "moving_shell_sha256": "e09c90aa0a7b48e266f52048a261e3000de1a49171ac92c164c289b1be297db1",
+  "sinh_rapidity": 0.375,
+  "central_epoch": -0.1,
+  "subtraction_radius": 0.4,
+  "comparisons": [
+    {
+      "band": [
+        0.2,
+        0.24
+      ],
+      "slope": 0,
+      "weight": 0.002865996936062986,
+      "effective_squared_radius": 0.04989658156943509,
+      "unit_mass_survey": 0.00286599693606282,
+      "unit_mass_mean_inward": 20.041453112541628,
+      "paired_balance_error_gain_estimate": 1453.4604051652223,
+      "slower_control": {
+        "sinh_rapidity": 0.2,
+        "slope": 0,
+        "error_gain": 4916.461721177081
+      },
+      "wide": {
+        "eta_contrast": 0.010175841273733194,
+        "eta_mean_inward": 71.15801248844026
+      },
+      "narrow": {
+        "eta_contrast": 0.02035168254746622,
+        "eta_mean_inward": 142.31602497687936
+      }
+    },
+    {
+      "band": [
+        0.4,
+        0.48
+      ],
+      "slope": -0.05922289958029029,
+      "weight": 0.014774665243708344,
+      "effective_squared_radius": 0.19958632627774042,
+      "unit_mass_survey": 0.014774665243708754,
+      "unit_mass_mean_inward": 5.010363278135834,
+      "paired_balance_error_gain_estimate": 283.9574373394884,
+      "slower_control": {
+        "sinh_rapidity": 0.2,
+        "slope": -0.052597547872888485,
+        "error_gain": 961.6526030875982
+      },
+      "wide": {
+        "eta_contrast": 0.05245806319634805,
+        "eta_mean_inward": 17.789503122111636
+      },
+      "narrow": {
+        "eta_contrast": 0.1049161263926961,
+        "eta_mean_inward": 35.57900624422327
+      }
+    }
+  ]
+}

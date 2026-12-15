@@ -4,13 +4,19 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can two observers recover the missing clock response?
+
+**In a spherical comparison they can, given the regional balances.** A [moving observer](row_26/moving_pulse.md) predicts a different entropy slope from the same central pulse. [Two weighted surveys](row_26/paired_surveys.md) then give mean changes of inward acceleration in a ratio of four if their boundary balances hold. Extending the [same comparison](row_26/moving_shell.md) across the band fixes the radial and clock responses without assuming a vacuum field equation. Physical area, clock and source calibration on v4 remain open.
+
+On a different preparation, [three separated stations](row_27/aperture_clock.md) resolve a [six-contact emission](row_27/aperture_delay.md). Moving an [electric pilot](row_27/early_pilot.md) before release changes the signal. [Two mixtures](row_27/source_separation.md) identify unchanged transmission on both calibrated ports. That discriminates a local launch effect from a propagation change.
+
 ## Can observers locate the entropy maximum without knowing the area?
 
 **On one prepared contact, yes.** A [two-contact message](row_26/relay_entropy.md) matches the best classical relay exactly at the maximum. The [same four holders](row_26/colour_ruler.md) measure the exchange remotely. Their [six distances](row_26/frame_average.md) stay fixed, even though the logical entropy increases and the unresolved colour contribution falls at equal rates. The physical claim requires the proper area of that same region to respond. The colour survey alone fails that test.
 
 A [later comparison](row_28/relay_scale.md) cancels reciprocal transmission changes when reading the source. A [local reference](row_28/hold_reference.md) separates detector drift from a potential change in transmission under matched calibration. Identifying that change with geometric spreading requires independent optics. A [separate pulse](row_27/probe_change.md) shows why a phase shift alone is insufficient. On the same four-station registration [two tagged returns](row_27/relay_return.md) resolve controller timing, yet a local replica reproduces one return exactly.
 
-## Shortest path to the inverse square
+## An alternative with one curvature sign
 
 [One curvature component](row_26/one_ricci.md) controls the radial change of the inferred force times radius squared. If it has one sign throughout the stationary shell, two matching normalized averages force a pointwise inverse square. A [surveyed ray](row_26/angular_release.md) gives each average. The [shifted causal intervals](row_26/five_centres.md) cancel a varying event density in the local curvature test. Both methods need independently calibrated geometric readings on the same source.
 

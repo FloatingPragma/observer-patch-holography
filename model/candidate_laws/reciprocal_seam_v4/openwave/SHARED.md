@@ -2,6 +2,10 @@
 
 15 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Which measurement would connect gravity and the field?** In the supplied geometry the [same scalar energy](row_26/moving_pulse.md) determines a pair of [whole-boundary targets](row_26/paired_surveys.md). Meeting them on the actual records would determine two mean changes in free release. An [independent pilot](row_27/early_pilot.md) on a different preparation separates the charge source from the geometry. The same signed optical contrast can survive a zero electric-price contrast.
+
+**Which properties survive the recorded timing?** A [bound on separation](row_13/work_order.md) includes both walls, all repeated visits and the waits of the seven-write order. A [charged return](row_23/charged_action.md) on a different guide separates propagation from an occupied-contact phase. Neither comparison supplies absolute rest energies.
+
 **Which predictions come from one interaction?** A [measured pair exchange](row_23/mixed_probe.md) predicts a [moving pair](row_04/pair_pole.md), a [three-mark comparison](row_23/three_wave.md) and a [pulse phase](row_27/probe_change.md). A [neutral triple](row_13/three_overlap.md) requires an extra sign measurement to bound [internal binding](row_13/relative_binding.md). [Charged separation costs](row_13/escape_work.md) require a dipole comparison. These preparations carry different charges and cannot supply one another's masses.
 
 **Can a second detector read the source?** A [message on two contacts](row_26/relay_entropy.md) identifies a stationary colour entropy and its slope. On this preparation the [three spatial directions](row_26/frame_average.md) resolve no area change on this survey. A [local standard](row_28/hold_reference.md) lets G test for detector drift between stops seven and eight.
