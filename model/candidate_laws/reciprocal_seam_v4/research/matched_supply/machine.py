@@ -80,11 +80,10 @@ class Machine:
         # A matched exterior pair at home and tip leaves the spine fields unchanged.
         tail += np.where(sites, -biases, biases)
         self.spine = [Meter(v, length) for v, length in zip(spine.T, capacities, strict=True)]
-        self.tips = [Meter(v, 1, -int(q)) for v, q in zip(tail.T, biases, strict=True)]
+        self.tips, self.raw = self.tip_records(tail, biases, sites)
         self.unplug = unplug
         self.prices = sum((x.fields**2 if k == unplug else x.costs+x.fields**2-x.total)
                           for k, x in enumerate(self.spine))
-        self.raw = tail**2-np.where(sites, -3-biases, biases)**2
         self.offset = sum(x.total for x in self.spine)
         self.exchanges = []
         self.moves = 0
@@ -107,6 +106,10 @@ class Machine:
         self.release = coo_matrix((data, (a, c)), shape=(len(b.words),)*2).tocsr()
         if (self.release-self.release.conjugate().T).nnz:
             raise ValueError("A local comparison has no reverse")
+
+    def tip_records(self, tail, biases, sites):
+        meters = [Meter(v, 1, -int(q)) for v, q in zip(tail.T, biases, strict=True)]
+        return meters, tail**2-np.where(sites, -3-biases, biases)**2
 
     def contact(self, i, j, sign, parity, spine, tips):
         """One signed involution at a tip. Average the two equal-seat signs on a bridge."""

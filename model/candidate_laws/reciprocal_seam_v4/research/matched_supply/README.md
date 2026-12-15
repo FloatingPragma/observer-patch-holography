@@ -22,6 +22,11 @@ and measures .039955 to .041216 phase units per excess lower.
 At field +1 the prediction excludes 99% at every integer count
 through 1,024.
 
+On the [alternative branch](../balanced_tip/README.md) the zero-field
+forecast survives a change of all six biases through one port at
+each receiver. A separate exterior colour reads the signed charge.
+Changing the port breaks the prediction.
+
 This is a finite result for a charged mode of the [open guide](../open_guide/README.md)
 with a different supply. It excludes using an untested equality
 of storage and motion to weigh a physical electron. The laboratory

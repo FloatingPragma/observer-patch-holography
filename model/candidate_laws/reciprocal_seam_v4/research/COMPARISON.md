@@ -13,6 +13,9 @@ its own kinetic price after a single transfer. Together the two
 local spectra predict 80 signals when the bridge reopens.
 With the bridge held, the [middle counter](matched_supply/ARRIVAL.md)
 predicts both the arrival and the work reading at the far end.
+A [second lower following each tip](balanced_tip/README.md) keeps
+this prediction through six changing biases at the specified ports.
+An exterior colour reads the extra charge and its opposite.
 
 **[Can a local counter and a parked charge agree on a rest energy?](open_guide/README.md)**
 Two local traces on short guides predict 140 unfiltered occupation
