@@ -3,7 +3,7 @@
 import numpy as np
 
 from ..pair_guide import plan, source
-from . import meters, ports, predict, release
+from . import exterior, meters, ports, predict, release
 from .meters import ERROR, TRIALS
 
 
@@ -62,6 +62,8 @@ def run():
     target = predict.forecast()
     expected = predict.ports(ports.bearings())
     rng = np.random.default_rng(predict.SEED)
+    probe_rng = np.random.default_rng(predict.PROBE_SEED)
+    ref = exterior.reference(probe_rng)
     pair = source.Pair()
     cal = plan.calibrate()
     banks = []
@@ -79,11 +81,18 @@ def run():
                 raise ValueError("Mismatched exchange calibration")
             blank, z = release.launch(pair, trial["load"], side)
             full = release.load_near(blank, z, v)
-            rows.append(dict(load=trial["load"], work=meters.activation(a, v, z, cal, rng),
-                             clock=meters.delay(held, z, v, rng),
-                             motion=meters.between(release.middle(op, blank, v), cal["gain"], rng),
-                             exchange=exchange(p, z, sign["purity"], expected, rng),
-                             flight=flight(op, blank, full, trial, expected, rng)))
+            row = dict(load=trial["load"], work=meters.activation(a, v, z, cal, rng),
+                       clock=meters.delay(held, z, v, rng),
+                       motion=meters.between(release.middle(op, blank, v), cal["gain"], rng),
+                       exchange=exchange(p, z, sign["purity"], expected, rng),
+                       flight=flight(op, blank, full, trial, expected, rng))
+            # Conditional keep probabilities for the near selections in the B comparison.
+            basis = np.array([[1., 0.], [0., 1.], [2**-.5, 2**-.5]])
+            row["near"] = (np.linalg.norm(basis @ z, axis=1)**2).tolist()
+            row["emission"] = float(np.linalg.norm(pair.launch(trial["load"])[1])**2)
+            far, = [x["far"] for x in row["flight"] if x["count"] == predict.PROBE_COUNT]
+            row["colour"] = exterior.sample(probe_rng, ref["unit"], op, blank, full, side, v, far)
+            rows.append(row)
         banks.append(dict(side=side, spatial=angular, rows=rows))
     return dict(target=target, wires=release.wires(), banks=banks, trials=TRIALS,
-                seed=predict.SEED, error=ERROR)
+                seed=predict.SEED, error=ERROR, colour=ref, probe_seed=predict.PROBE_SEED)

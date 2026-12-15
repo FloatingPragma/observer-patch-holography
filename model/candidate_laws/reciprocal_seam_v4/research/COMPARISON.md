@@ -4,6 +4,14 @@
 
 ## Which charge readings survive a change of apparatus?
 
+**[Can a charge supply its own spatial response?](port_motion/README.md)**
+On twelve occupied guides the phase of a tip transfer depends on
+the native weak overlap and the moving charge. The lowest pair
+gives opposite signs for perpendicular bearing comparisons in
+opposite orders. A middle receiver using only motion recovers
+the local line near .1576672 phase units. Removing the phase
+restores .0405622 and leaves a single lowest mode.
+
 **[Can a receiver weigh what a reversible source emits?](pair_guide/README.md)**
 One calibrated source changes the inventory on two occupied guides
 with conjugate labels. Each arm measures a lower line near .0405622

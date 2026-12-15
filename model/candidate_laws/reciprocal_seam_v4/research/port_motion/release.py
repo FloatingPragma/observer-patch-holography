@@ -45,6 +45,12 @@ def wires():
 def generator(side, *, held=False, links=None, reverse=False):
     """Seat-major order. Connect every home to the five neighbouring tips."""
     u = ports.prepare(side)[0] if links is None else links
+    degree = np.count_nonzero(u, axis=0)
+    if (u.shape != (12, 12) or degree[0] == 0 or np.any(degree != degree[0])
+            or np.linalg.norm(u-u.conj().T) > 1e-10
+            or np.max(abs(abs(u[u != 0])-1)) > 1e-10):
+        raise ValueError("Require a regular reversible port comparison")
+    edge = RATE/degree[0]
     h = np.zeros((72, 72), complex)
     settings = ((1, -2, 0), (3, 1, -1))[side]
     for j, f in enumerate(settings):
@@ -52,16 +58,16 @@ def generator(side, *, held=False, links=None, reverse=False):
         step = Tip(np.array([0, 1]), j % 2, f, 3).delta.sum()
         for p, r in zip(*np.nonzero(u), strict=True):
             home, tip = i+p, i+12+r
-            h[home, home] += (-1)**j*RATE/5
-            h[tip, tip] += (-1)**j*RATE/5
-            h[tip, home] -= RATE*u[r, p]/5
-            h[home, tip] -= RATE*u[r, p].conjugate()/5
+            h[home, home] += (-1)**j*edge
+            h[tip, tip] += (-1)**j*edge
+            h[tip, home] -= edge*u[r, p]
+            h[home, tip] -= edge*u[r, p].conjugate()
         for p in range(12):
             h[i+12+p, i+12+p] += step/PHASE_DENOMINATOR
         if j and not held:
             for r in range(24):
                 k = i+r
-                h[k, k-24] = h[k-24, k] = RATE*(-1)**(j+(r//12)*(not reverse))
+                h[k, k-24] = h[k-24, k] = RATE*(-1)**(j-1+(r//12)*(not reverse))
     return h
 
 

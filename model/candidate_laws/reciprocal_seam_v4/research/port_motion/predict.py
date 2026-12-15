@@ -32,6 +32,9 @@ def forecast():
             # The diagonal terms are unchanged. Only the exchange visibility falls to c.
             click, tip = np.asarray(arm["meters"])/plan.TRIALS
             mean = g*(1-c+2*c*click)+9*z*tip
+            sign = 1-2*click
+            signal = g*(1-c)*sign
+            width = (1-c)*(2*g*account["error"]+radius)+1e-8
             error = (2*g+9*z)*account["error"]+2*radius+1e-8
             upper = (mean-m)/(h-m)
             spread = (error+radius)/(h-m-2*radius)
@@ -42,6 +45,8 @@ def forecast():
                 bound = spread+2*t*(radius+(cal["gain"][1]-cal["gain"][0]))+1e-7
                 tests.append(dict(count=t, far=(p-bound, p+bound)))
             rows.append(dict(load=trial["load"], side=side, work=(mean-error, mean+error),
+                             direct=(sign-2*account["error"], sign+2*account["error"]),
+                             switch=(signal-width, signal+width),
                              per_excess=3*(2*side-1),
                              upper=(upper-spread, upper+spread), stops=tests))
     return dict(price=(m-radius, m+radius), higher=(h-radius, h+radius), rows=rows,
