@@ -4,6 +4,13 @@
 
 ## Which charge readings survive a change of apparatus?
 
+**[Can a receiver weigh what a reversible source emits?](pair_guide/README.md)**
+One calibrated source changes the inventory on two occupied guides
+with conjugate labels. Each arm measures a lower line near .0405622
+in phase units. The measured upper fraction predicts unfiltered
+delivery. A separate local comparison predicts two-copy exchange
+even when the other charge retains information.
+
 **[When do motion and storage agree?](matched_supply/README.md)**
 On two contacts with a common bridge the prices agree exactly for
 matched tip costs. A separate electric supply on one side breaks
