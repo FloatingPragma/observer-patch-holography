@@ -2,9 +2,11 @@
 
 import json
 
-from . import controls, replay
+from . import controls, replay, switch
 
 
 if __name__ == "__main__":
-    print(json.dumps(dict(records=replay.run(), direction=controls.direction(),
+    results = replay.run()
+    print(json.dumps(dict(records=results, switch=switch.sample(results["target"]),
+                          direction=controls.direction(),
                           alternatives=controls.alternatives()), indent=2, allow_nan=False))

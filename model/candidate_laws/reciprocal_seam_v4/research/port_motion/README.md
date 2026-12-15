@@ -3,9 +3,8 @@
 **The lowest charged line has two spatial modes.** Each simulated
 receiver measures .1576672170 to .1576672186 phase units above
 parked storage. A separate motion test on each side gives intervals
-inside .1339 to .1784 containing the clock line. The charge can
-reach the far bank with either ordering sign in a comparison of
-two directions. The sign follows from the port occupations.
+inside .1339 to .1784 containing the clock line. On separate
+copies an ordering sign follows from the port occupations.
 
 The [earlier exchange](../pair_guide/READINGS.md) uses an attached
 frame. An ordinary unit vector u reproduces all 720 probabilities
@@ -53,6 +52,12 @@ given separately. One phase unit costs six v4 work units per
 matched count. The higher mode accounts for the variation in
 mean work. No electron mass or mass ratio sets a parameter.
 
+The [signed switch receiver](SWITCH.md) uses replicas of the
+old direct contact. The measured work of changing the wiring
+predicts .15754 to .15779 at zero battery drop without a new
+clock input. The uncorrected receiver loss fails on all six
+preparations.
+
 ## How far does the identification go?
 
 The energy belongs to the declared comparison. Removing the
@@ -61,8 +66,11 @@ weak overlap only once gives four lowest modes at .3418312.
 The [phase rule](ports.py), graded exchanges, conjugate source,
 electric supplies, coherent filters and matched clocks are
 construction choices. The two ordered paths exhibit a relative
-sign. Establishing that free physical rotations implement these
-paths and generate the exchange rule remains open.
+sign. The choice of phase law followed an exploratory comparison
+of port spectra. The tests hold out receiver records, including
+the resolved port arrivals. Establishing that free physical
+rotations implement these paths and generate the exchange rule
+remains open.
 
 The spatial filter keeps both orbital energies. Isolating a
 low line in a time record does not prepare a pure low stock.
