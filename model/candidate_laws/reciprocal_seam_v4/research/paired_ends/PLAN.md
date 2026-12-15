@@ -50,3 +50,27 @@ construction. It supplies no archive history of that
 length. This test assumes matched clocks and a paid
 fixed inventory. It makes no claim under 2b about a
 reconstructed geometry.
+
+## Can one count replace the long wait?
+
+**2a · Follow-up after the delay test.** A chain could have the
+same isolated contacts and a different slow frequency when all
+contacts are active. Leave all contacts on. Prepare the lower
+successively on each internal port of a path except the last.
+Use spin inputs 0, 1, equal sum and equal sum with relative
+phase i. At the next continuing count test its neighbour in
+the forward direction, summing both spin outcomes. Retain all
+misses. Keep the same rest preparation in space.
+
+Use the six declared depths and seed 1951, with 2³⁸ synthetic
+trials per setting, 8,192 settings allowed and family risk .01.
+Repeat for a control in which each far strength increases by
+half when both adjacent near contacts are active. This choice
+preserves the path and the isolated readings. Require the
+one-count bounds to include the original slow lines and
+separate the control at every depth. The reader receives only
+the counts in path order. Allow arbitrary two by two complex
+couplings on the path, no diagonal prices relative to the
+common store and a generator norm at most .8 per count. Check
+the need for both the path and the common store by perturbation.
+No clock conversion or laboratory target enters this comparison.
