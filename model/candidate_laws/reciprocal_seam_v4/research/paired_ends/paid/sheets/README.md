@@ -10,6 +10,13 @@ momentum selector enters the fit.
 [Delay reconstruction](echo.py) · [Charge and motion](delivery.py) ·
 [Independent matrices](test_sheets.py) · [Scalar implications in Lean](Reading.lean)
 
+The [Level 202 dimension test](INERTIAL.md) uses the archived
+histories separately. Even with different constant velocities
+and clock rates, four receiver histories and one more home
+event need three spatial dimensions for an exact flat chart.
+Removing any one of these five inputs admits a planar fit.
+The history leaves the physical volume undetermined.
+
 The [standing charge](current/README.md) independently recovers
 the four geometric integers before either receiver reads the
 colour survey or the amount paid. The transverse currents
