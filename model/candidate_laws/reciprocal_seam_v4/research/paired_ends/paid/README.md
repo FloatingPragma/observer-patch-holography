@@ -18,6 +18,12 @@ two pitches predicts the third debit and the signed
 arrivals in a distant box. Sharpening the work meter
 reduces the contrast between the two receiving boxes.
 
+In a [collision with a colour mark](scatter/README.md)
+the receivers infer the speed and rest price together.
+Two releases predict how often the mark reverses on
+a third. Stopping during contact exposes the work
+returned to the switch.
+
 A [two-dimensional guide](PLANE.md) gives identical
 answers to the axial and diagonal questions. Six
 [additional settings](GEOMETRY.md) let both receivers
