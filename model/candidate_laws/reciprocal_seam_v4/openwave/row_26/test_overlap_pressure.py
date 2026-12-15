@@ -114,6 +114,8 @@ def test_permutations_alone():
     for ket, price in ((first, 0.25), (swap(2, 4) @ first, 1.0)):
         rho = np.outer(ket, ket)
         f, w = o.terminal(rho, "B")
+        assert np.all((0 <= w) & (w <= 1))
+        assert w.min() < 1e-14
         assert abs(o.decode(f, w, "B")[2] - price) < 2e-14
         for perm in permutations(range(4)):
             r = ket.reshape((3,) * 4).transpose(perm).ravel()
@@ -125,3 +127,24 @@ def test_permutations_alone():
                     atol=1e-14,
                     rtol=0,
                 )
+
+
+def test_terminal_probabilities_and_strict_decoder():
+    # Pass and miss eigenvectors of the first frame, and a complex mixture.
+    u = o.REV @ o.scores("B")
+    v = (u[:, 0] + 1j * u[:, -1]) / np.sqrt(2)
+    mix = np.column_stack((v, u[:, 1])) / np.sqrt(2)
+    for x in (u[:, :1], u[:, -1:], mix):
+        rho = x @ x.conj().T
+        f, flags = o.terminal(rho, "B")
+        assert np.all((0 <= flags) & (flags <= 1))
+        expected = np.einsum("hkij,ji->hk", o.settings(), rho).real
+        np.testing.assert_allclose(flags, expected, atol=1e-14, rtol=0)
+        o.decode(f, flags, "B")
+        for invalid in (-np.finfo(float).eps, 1 + np.finfo(float).eps):
+            flags[0, 0] = invalid
+            with pytest.raises(ValueError):
+                o.decode(f, flags, "B")
+    bad = np.diag([1.01, -0.01] + [0.0] * 79)
+    with pytest.raises(ValueError):
+        o.terminal(bad, "B")
