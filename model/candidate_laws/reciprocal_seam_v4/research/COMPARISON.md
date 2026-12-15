@@ -2,6 +2,128 @@
 
 **[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v4](../README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
+## Which charge readings survive a change of apparatus?
+
+**[Can a battery measure creation and activation separately?](electric_source/README.md)**
+A reversible source changes the inventory. It resolves a test cost on
+every created stock that cancels on fixed-inventory transfers. The
+one-contact work banks predict 48 two-contact settings. The measured
+activation depends on the field. A charge-odd offset remains invisible.
+
+The experiments below compare different proposed changes to v4.
+Their results cannot be combined into one particle identification.
+
+**[Can ordinary v4 releases supply the charged clock?](native_pairs/README.md)**
+Two cables and neutral comparisons preserve the five-input
+delivery and predict 96 local rates from motion. The work
+and phase readings agree. A finite impulse separates the
+discrete clock from continuous inertia. Short timing changes
+introduce competing low modes. Moving the same lower between
+different biases [predicts the receiving tip](native_pairs/TRANSFER.md)
+and resolves excess work above a fresh launch at the destination.
+
+**[Does a push measure the price of a charged return?](opposed_tips/README.md)**
+Current and transfer readings predict the work of a second
+push at two electric biases. A parked charge measures the
+same recoil. On three receivers the same fit predicts 144
+rates after a local electric intervention. The comparison
+uses a filled array with coherent terminal routing.
+
+**[Does a charged return keep its price while moving?](charged_tip/README.md)**
+One electric link costs .007592 phase units for a lower and
+zero for the upper on the same prepared spatial pair. The
+single-link readings predict all six words after two transfers.
+Moving only the home changes the excess work. Moving the
+whole link preserves it but leaves every trunk arrival
+independent of the price.
+
+**[Can three chart contacts set the work and clock together?](chart_links/README.md)**
+On sixty port maps two five-step neighbours and one half-turn
+partner suffice. Reversing the field separates electrical work
+from the .2999954 excess of one lower. Motion on six receivers
+predicts a joint spin reading. The upper shares the same price.
+Disjoint visits fail the simultaneous clock comparison.
+
+**[Can charge select a spatial pair on all 120 addresses?](electric_frame/README.md)**
+The charge-controlled return selects two lowest modes without
+a right-sign filter. A colour store and two motion readings
+agree on the price of one lower. The material reaching a neutral
+contact retains its address. Two mechanisms with identical
+lower readings then predict transfer probabilities .00643 and
+.86222. An [ordinary equal-price pulse](electric_frame/CLOCK.md)
+matches the work operator but fails the static clock test.
+
+**[Can motion tell a store how much one charge costs?](turn_pairs/README.md)**
+On a filled array two moving launches predict the work of adding
+one lower. Five steps around a vertex fix the minimum for the
+chosen turn comparison. A separate site replay distinguishes
+the two spin directions. The reading depends on the odd turn
+sector and the relative calibration of the store.
+
+**[Can crossings give two independent charges the exchange sign?](flux_turns/README.md)**
+Two local turn controls give the permutation sign for aligned
+lowers on every finite tree with at most three gateways per holder.
+A single lower costs at least .006898596 above its cheapest parking
+in the static comparison. A four-holder fork attains the bound.
+The scheduled comparison has a different work bound per complete
+round of visits.
+
+**[What does one opened charge weigh on two v4 contacts?](charged_words/README.md)**
+Three readings recover the .00110447 difference without a filled
+guide. A field test identifies the electric detuning. Whole address
+swaps give a spatial turn sign of −1, while two independent aligned
+charges exchange with +1. One shared neutral mode changes the exchange
+sign and the predicted pair arrivals.
+
+**[Can two exchanges set a small rest price?](paired_contacts/README.md)**
+The charge cut and two comparison signs force an odd number of
+net lowers on five independent occupied guides. The least excess
+is .0011044661 per matched interval. A colour experiment predicts
+that reading. The branch exchange on the fork changes the native
+release.
+
+**[Can a charge acquire a rest price at one address?](contact_order/README.md)**
+Opposite orders of a v4 transfer and an electric comparison give
+different signed arrivals. On a prepared guide their interference
+gives a rest energy of .03266732 with the neutral speed coefficient.
+The timing of the comparison sets the value. A midpoint route
+reversal recovers the disjoint v4 release.
+
+**[Can an impulse and a store weigh the same charge?](internal_charge/README.md)**
+On a tree, an extra lower costs 1/24 above ordinary loading. A
+signed recoil clock and two current measurements give the same
+energy. Its value depends on the internal cable. Directed comparisons
+of the spin routes predict four detector rates under a supplied phase.
+
+**[Can the same charged signal be weighed, moved and turned?](charged_ring/README.md)**
+An extra lower and a hole on a prepared ring each cost 1/324 above
+their reference transfers. A fixed-charge route code co-rotates with
+the spatial chart. The reading depends on the donor wiring and the
+construction supplies a circulation-preserving exchange.
+
+**[Can a fixed release separate bulk and end prices?](filled_arms/PASSIVE.md)**
+Two splittings predict the work of two stationary promotions and
+the mean cost of a reflected signal. On ten holders the latter is
+too broad to identify a sharp rest energy.
+
+**[Does a phase gap measure work on the disjoint schedule?](filled_arms/CLOCK.md)**
+Five independent tracks give a gap of .0250086 from two arrival tests.
+The first two live work comparisons give .0196410. A
+[load detector](filled_arms/PREPARATION.md) selects the exchange sign
+with about one success in 120 attempts.
+
+**[Can motion predict the work of making a pair?](filled_arms/README.md)**
+On two occupied arms the end charges, clock and store agree on one
+gap. Five parallel electric records and an alternating superposition of
+their orders are supplied. A different electric preparation triples
+the gap.
+
+**[What does blocking a reversible pair conversion cost?](pair_conversion/README.md)**
+A charge and a neutral occupant suppress the same local energy lowering.
+Changing the pair coupling changes that gap while preserving the charge
+arrival probabilities. The five input amplitudes survive on a receiver
+that reads both holders of each station.
+
 ## Registered release
 
 [Row 04](../openwave/row_04/README.md) has a general result for one excitation on registered trees. The [identity proof](registered_persistence/README.md) covers every wait and any priority. The [quartet bound](registered_persistence/SIZE.md) covers a finite window and includes all initial colour orders in the alternating combination. The [local test on three holders](../openwave/row_04/SCOPE.md) now checks spatial contrast and coherence from separate terminal reports. The [switching counterexample](switch_work/WORK.md) excludes uniform 94% quartet retention over unrestricted orders and apparatus sizes.

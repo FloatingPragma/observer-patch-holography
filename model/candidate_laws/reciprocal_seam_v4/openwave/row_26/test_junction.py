@@ -1,10 +1,44 @@
 """Independent rank ceilings, native releases, and a spectral cross-check."""
 
+from hashlib import sha256
 from itertools import permutations, combinations
 import json
 import numpy as np
 from scipy.linalg import schur
 from . import junction as j
+
+
+def test_reading_digests_by_integer_turns():
+    """Keep the numerators of (I+i Swap) and round exact ties to even."""
+    mat, size, _, _ = j.basis(6, j.EDGES)
+    ties = 0
+    for key, row in json.loads(j.OUT.read_bytes())["samples"].items():
+        word = tuple(map(int, key))
+        words = np.array(sorted(set(permutations(word))))
+        ids = j.table(words, mat[size <= 5])
+        flips = []
+        for a, b in j.EDGES:
+            p = np.arange(6)
+            p[a], p[b] = b, a
+            flips.append(j.table(words, [p])[0])
+        x = (words == word).all(axis=1).astype(np.int64)
+        y = np.zeros_like(x)
+        readings = []
+        for t in range(7):
+            denominator = 1 << (5 * t)
+            assert x @ x + y @ y == denominator
+            real = x[ids] @ x + y[ids] @ y
+            imag = y[ids] @ x - x[ids] @ y
+            # Each numerator is at most 2**30, even before scaling by 10**9.
+            q, r = np.divmod(np.stack([real, imag]) * 10**9, denominator)
+            halfway = 2 * r == denominator
+            ties += np.count_nonzero(halfway)
+            readings.append(q + ((2 * r > denominator) | (halfway & (q % 2 == 1))))
+            for f in flips:
+                x, y = x - y[f], y + x[f]
+        packed = np.stack(readings, axis=1).astype("<i8")
+        assert sha256(packed.tobytes()).hexdigest() == row["reading_sha256"]
+    assert ties == 425
 
 
 def test_record_and_dimensions():
