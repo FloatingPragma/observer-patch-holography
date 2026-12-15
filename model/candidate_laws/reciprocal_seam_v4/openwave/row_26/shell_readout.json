@@ -1,0 +1,126 @@
+{
+  "scope": "Conditional scalar pulse and common horizon units. An independent volume survey is required.",
+  "source_sha256": "068fe2b61ca71a82d80e772fd300dde62e9b46221948da7d3c4425c8b6885c18",
+  "blank_above": 0.3173105078629141,
+  "both": {
+    "variance": 9.024193486655035,
+    "shifts": [
+      0.5196005114085374,
+      0.7348260902499486
+    ],
+    "threshold_slopes": [
+      0.06532839140068898,
+      0.1306567828013776
+    ]
+  },
+  "wide_filter_only": {
+    "variance": 2.2516483332364503,
+    "shifts": [
+      0.6736579538545958,
+      0.5183912187527705
+    ],
+    "threshold_slopes": [
+      0.10980995373407709,
+      0.06502466109052046
+    ]
+  },
+  "guide_shift": {
+    "64": [
+      1.5602199217948307,
+      2.204343642898749
+    ],
+    "128": [
+      1.560726480939881,
+      2.2066642309888556
+    ],
+    "256": [
+      1.560853081954027,
+      2.2072454481882255
+    ]
+  },
+  "frozen": [
+    0.0,
+    0.0
+  ],
+  "predictions": [
+    {
+      "width": 0.0125,
+      "energy_from_stress": 14.202166297793855,
+      "eta_inward": [
+        56.80866519117542,
+        25.24829564052241,
+        14.202166297793855
+      ],
+      "shells": [
+        {
+          "radii": [
+            0.25,
+            0.375
+          ],
+          "energy_from_clock": 14.202166297793806,
+          "required_eta_volume_slope": 2.0490203143990753,
+          "required_eta_blank_gap": 31.364928333096312
+        },
+        {
+          "radii": [
+            0.375,
+            0.5
+          ],
+          "energy_from_clock": 14.202166297793838,
+          "required_eta_volume_slope": 3.390065510396464,
+          "required_eta_blank_gap": 51.892683069504
+        },
+        {
+          "radii": [
+            0.25,
+            0.5
+          ],
+          "energy_from_clock": 14.202166297793827,
+          "required_eta_volume_slope": 5.43908582479554,
+          "required_eta_blank_gap": 83.25761140260032
+        }
+      ]
+    },
+    {
+      "width": 0.00625,
+      "energy_from_stress": 28.40433259558771,
+      "eta_inward": [
+        113.61733038235084,
+        50.49659128104482,
+        28.40433259558771
+      ],
+      "shells": [
+        {
+          "radii": [
+            0.25,
+            0.375
+          ],
+          "energy_from_clock": 28.40433259558762,
+          "required_eta_volume_slope": 4.098040628798151,
+          "required_eta_blank_gap": 31.364928333096397
+        },
+        {
+          "radii": [
+            0.375,
+            0.5
+          ],
+          "energy_from_clock": 28.404332595587675,
+          "required_eta_volume_slope": 6.780131020792928,
+          "required_eta_blank_gap": 51.892683069504145
+        },
+        {
+          "radii": [
+            0.25,
+            0.5
+          ],
+          "energy_from_clock": 28.404332595587654,
+          "required_eta_volume_slope": 10.87817164959108,
+          "required_eta_blank_gap": 83.25761140260055
+        }
+      ]
+    }
+  ],
+  "wrong_filter_gap_ratio": 3.3774863841646563,
+  "measured_volume": null,
+  "gravity_strength": null
+}
