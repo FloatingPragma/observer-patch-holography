@@ -1,0 +1,78 @@
+{
+  "conditional_half_trip": 0.6931471806,
+  "half_trip_absolute_error": 0.02,
+  "nominal_static": 0.852442221,
+  "relative_error_gates": {
+    "0": {
+      "inertial_flat": [
+        1.0,
+        1.0
+      ],
+      "static": [
+        0.8472077683,
+        0.8577529687
+      ]
+    },
+    "0.05": {
+      "inertial_flat": [
+        0.9752895628,
+        1.0253365136
+      ],
+      "static": [
+        0.8262728939,
+        0.8794854384
+      ]
+    },
+    "0.15": {
+      "inertial_flat": [
+        0.9272146211,
+        1.0784989551
+      ],
+      "static": [
+        0.7855434299,
+        0.9250856804
+      ]
+    }
+  },
+  "measured_prompt_trips": null,
+  "observer_0_untagged_controls": [
+    {
+      "clock": [
+        1184,
+        1200,
+        1216
+      ],
+      "inclusive_counts": [
+        456,
+        456,
+        3660
+      ],
+      "ratio": 0.8415870905
+    },
+    {
+      "clock": [
+        176,
+        1200,
+        2224
+      ],
+      "inclusive_counts": [
+        129432445,
+        129432445,
+        1038947815
+      ],
+      "ratio": 0.8416037251
+    }
+  ],
+  "cubic_equal_steps": 0.8408964153,
+  "manifest_and_journal_sha256": {
+    "2582": [
+      "51ae4864b4f0fc8c6ad85a5cbd39d03dea83904c1167f4027500914d001621f1",
+      "17f9af9e78aa88b39f36c959d5cb8cc9c03ea14948d8ddb1e407eda6ee744350"
+    ],
+    "3000": [
+      "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+      "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318"
+    ]
+  },
+  "diamond_capacity_sha256": "56770a132faf38e1e30852a96359e84b59950e21d8f1be251f9ab6bc055f1a82"
+}

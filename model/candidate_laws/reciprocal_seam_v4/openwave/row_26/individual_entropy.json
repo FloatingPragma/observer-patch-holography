@@ -1,0 +1,192 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r13952",
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "information_sha256": "598fb0bbad3be41ee1ae1facff2b87babd3e952cc1a70a8b2a04e51755505adc",
+  "sources": {
+    "contact_coverage.json": "add8048ba6b24b34848a4cbfa16f96054c1297d451fcc5605e6baedf2ea42aef",
+    "energy_index.json": "f03216855d00dced0e2d637e95d991e4eb291bc70132589d116fdcbc8f301eef",
+    "formation_cost.json": "01ef9a71475e919a4b8721116eb31b6d0b99c8383a322def8b6756d4c7fb311a",
+    "census.json": "377390ce111f13a9b758876d088f5c5915105320210db303b457ea71106f46b4"
+  },
+  "shot_zero": {
+    "strict_minus3_zero_plus3": {
+      "counts": [
+        3124617,
+        6253198,
+        3123555
+      ],
+      "bits": 1.499798855023
+    },
+    "strict_LU_UL": {
+      "counts": [
+        6253198,
+        6248172
+      ],
+      "bits": 0.999999883407
+    },
+    "single_seam_LU_UL": {
+      "counts": [
+        5236362,
+        5233020
+      ],
+      "bits": 0.999999926495
+    },
+    "examples": {
+      "zero": {
+        "double": {
+          "offset": 1358954498,
+          "row": 2,
+          "home_load": 2,
+          "arrival_version": 9585,
+          "ingress_slot": 0
+        },
+        "vacancy": {
+          "offset": 3523215361,
+          "row": 259562434,
+          "home_load": 0,
+          "arrival_version": 9586,
+          "ingress_slot": 0
+        },
+        "slots": [
+          0,
+          2
+        ],
+        "ports": [
+          0,
+          3
+        ],
+        "rank": 24,
+        "primary_bytes": [
+          18,
+          24
+        ],
+        "outward_thirds": [
+          0,
+          0
+        ],
+        "settled_thirds": [
+          -3,
+          0
+        ]
+      },
+      "transfer": {
+        "double": {
+          "offset": 1358954518,
+          "row": 22,
+          "home_load": 2,
+          "arrival_version": 9575,
+          "ingress_slot": 0
+        },
+        "vacancy": {
+          "offset": 1358954697,
+          "row": 201,
+          "home_load": 0,
+          "arrival_version": 9576,
+          "ingress_slot": 0
+        },
+        "slots": [
+          0,
+          2
+        ],
+        "ports": [
+          8,
+          10
+        ],
+        "rank": 33,
+        "primary_bytes": [
+          18,
+          24
+        ],
+        "outward_thirds": [
+          3,
+          -3
+        ],
+        "settled_thirds": [
+          0,
+          -3
+        ]
+      }
+    }
+  },
+  "isolated": [
+    {
+      "field": 0,
+      "launch": "LU",
+      "probabilities": {
+        "p1": 0.499698076280284,
+        "p2": 0.9971885560484742,
+        "odd": 0.47349019370216083
+      },
+      "entropy_bits": {
+        "p1": 0.999999736974,
+        "p2": 0.027875855063,
+        "odd": 0.997971283798
+      },
+      "odd_kl_bits": 0.060481410625,
+      "excess_interval": [
+        0.744835611754268,
+        0.744836313872712
+      ]
+    },
+    {
+      "field": 0,
+      "launch": "UL",
+      "probabilities": {
+        "p1": 0.499698076280284,
+        "p2": 0.9971885560484742,
+        "odd": 0.5265098062978393
+      },
+      "entropy_bits": {
+        "p1": 0.999999736974,
+        "p2": 0.027875855063,
+        "odd": 0.997971283798
+      },
+      "odd_kl_bits": 0.113501023221,
+      "excess_interval": [
+        0.8281689242876852,
+        0.8281696680060797
+      ]
+    },
+    {
+      "field": -1,
+      "launch": "LU",
+      "probabilities": {
+        "p1": 0.4999664457812064,
+        "p2": 0.9996873177647108,
+        "odd": 0.4911586520859817
+      },
+      "entropy_bits": {
+        "p1": 0.999999996751,
+        "p2": 0.004091598571,
+        "odd": 0.999774438938
+      },
+      "odd_kl_bits": 0.076346713869,
+      "excess_interval": [
+        0.7716317168574782,
+        0.771632422440992
+      ]
+    },
+    {
+      "field": -1,
+      "launch": "UL",
+      "probabilities": {
+        "p1": 0.49996644578120625,
+        "p2": 0.9996873177647108,
+        "odd": 0.5088413479140184
+      },
+      "entropy_bits": {
+        "p1": 0.999999996751,
+        "p2": 0.004091598571,
+        "odd": 0.999774438938
+      },
+      "odd_kl_bits": 0.094029409697,
+      "excess_interval": [
+        0.7994094876921128,
+        0.7994102071620368
+      ]
+    }
+  ],
+  "scope": "Fresh copies, separate terminal tests. Excess in radians per continuing visit.",
+  "absolute_rest_energy": null
+}

@@ -4,6 +4,63 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## The quickest exterior test
+
+On the [spherical pulse](row_26/shell_readout.md) one weighted difference of the entropy balances eliminates the unknown interior term. The [same field variation](row_26/pulse_curve.md) covers three apertures. An independent survey need only cover the shell between two of them. The [light and clock test](row_27/pulse_window.md) fits the empty interval. The strength, the geometric response and the physical identification of the survey are still open.
+
+## The shortest proof so far
+
+[Four routes to the same comparison](row_26/short_proof.md) explains which physical measurements still carry the proof. A [two-sided scalar variation](row_26/thermal_curve.md) gives the entropy and [integrated stress](row_26/thermal_stress.md) on three overlapping regions. On a common local response, [ten directed beams and conservation](row_26/beam_response.md) reduce the entire radiation problem to one coefficient. [Trace gradients](row_26/trace_gradients.md) distinguish what an extension to ordinary matter would require.
+
+Compare an [empty mode with a click](row_26/area_counts.md) on blanks, keeping the geometric survey independent. If that answer carries the full response, all three frames require the same area difference. It must correspond to 3.38107 nats using the independently fixed area calibration. Combining amplitudes [before counting](row_26/matched_count.md) retains information that [separate counts](row_26/area_noise.md) lose.
+
+## The smallest current test
+
+On a [prepared scalar beam](row_26/null_beam.md) compare the same two events before and after the field preparation. If the correlation changes by a fraction f per unit drive, the entire region's entropy slope is f/60. This requires the beam profile. The transverse check catches an alternative invisible both at the two ends and in one longitudinal mode. The result removes an uncertain matter contribution to the area comparison.
+
+The new question for the geometry is precise. At the same proper volume, does the *whole boundary* lose f/60 in area entropy? If it does, the [curvature identity](row_26/cap_curvature.md) fixes a weighted geometric response. Terms built only from a fixed survey that ignores the drive would give zero. An [optical comparison](row_27/beam_optics.md) supplies an independent prediction for the same field if it sources a common metric.
+
+For sources with nonzero variance change the [matched velocities](row_26/matched_boost.md) isolate a local response. [Three frames](row_26/rim_free.md) cancel the two disputed contributions at finite radius. The [interior pulse test](row_26/inside_metric.md) could determine the coefficient itself if a physical local change of the metric can be identified.
+
+## What if we take our own observations as the target?
+
+Use the [common metric comparison](row_26/shared_metric.md) to work backwards. A de Sitter vacuum gives the reference clock and cap geometry. A single second-order metric action and the same matter stress throughout would give a release, a round-trip delay and two angles. Those assumptions still need independent support on v4. Keep matter and radiation when comparing with the actual universe.
+
+* **What C and D measure.** At the boundary of a [compact pulse](row_26/rim_pulse.md) the scalar contribution to generalized entropy cancels an otherwise large difference on sixteen cuts. Try [equal density with independently measured pressure](row_26/coupling_choice.md) to distinguish actions that agree on every fixed-vacuum reading. A [two-sided change](row_26/squeeze_cap.json) could select the coupling from one interior area comparison.
+* **What a common geometry requires.** Three speeds [exclude a direct use of the recent entropy change as a local rate](row_26/boost_dial.md). The [short-window limit](row_26/local_limit.md) has the wrong sign under constant calibration. An exterior clock can also [miss the entire pulse](row_26/compact_dial.md). These exclusions concern specific clocks.
+* **What would calibrate the strength.** A [tensor comparison](row_26/shear_gain.md) could tie freely measured changes in two perpendicular lengths to the response coefficient. The [six-holder survey](row_26/strain_span.md) resolves five shape directions but fails a rotation test. The [separated comparison](row_26/shear_distance.md) distinguishes the proposed tensor from five scalar channels without fitting a gain.
+* **What to predict.** Two [regional readings](row_26/compact_current.md) give the compact wave energy. Under the common action the inward correction at half the radius is four times larger. A [round trip and two bearings](row_26/annular_light.md) separate the proposed lapse from a rival that has the same spatial surveys. The common geometry and the strength remain open.
+
+## What does the surface field now determine?
+
+**On prepared paths the v4 turns supply a free scalar field in a controlled limit.** The [colour signs](row_28/guide_current.md) fix a time correlation including its shortest lag. A [second preparation](row_28/wedge_current.md) gives the same limit on one path per direction. Pooling many independent directions at specified delays gives the [field and scalar action](row_28/current_field.md). On six homes a [timed readout](row_28/surface_readout.md) gives slope 1.99989 or 2.99981 depending on which exchange sign gates the signal. A [refined timing comparison](row_28/refined_lags.md) recovers the centred forecast on the replay. The apparatus supplies angular delivery, timing and gain.
+
+**The matter and geometry tests now use the same two preparations.** In the [effective scalar experiment](row_26/current_ball.md), C counts a clock signal and its three spatial gradients. D compares the gradients independently. A boundary contribution cancels between the preparations, making the entropy slope agree with conserved radiation stress. At fixed calibration this change is smooth. It leaves the metric inferred from the short-distance singularity unchanged. That [fixed ruler](row_26/ball_metric.md) fails the proposed area balance for this contrast.
+
+**The next measurement is a duration and a volume.** At the same spatial volume the response required by balance is a smaller boundary. At the same elapsed time the [homogeneous prediction](row_26/diamond_response.md) gives a larger causal four-volume. The two statements compare different regions. Calibrated [short intervals in ten frames](row_26/diamond_frames.md) would test the tensor even without assuming a homogeneous response. Contact counts alone give no source contrast. A [delayed pulse](row_27/angular_pulse.md) also separates two-operator order from actual elapsed flight. No gravitational strength or light bending has been inferred.
+
+## Can the observers obtain a gain independent of direction?
+
+**Yes, on a monitored release.** After each pair of local writes, record the lower charges. At the first return to the starting pattern, compare a single exchange sign. The [complete six reports](row_28/return_gain.md) and a [three-home version](row_28/local_gain.md) both recover the weight m and three directional contrasts within three sweeps. A fourth sweep permits a nonnegative score for m alone. These are frequencies on independent copies. The two instruments differ because measuring the other three flags affects the answers even if the extra records are discarded.
+
+[Repeated returns](row_28/return_limit.md) also remove orientation from the mean action without changing the initial weight. For a centred gain A=m the [independent field test](row_28/field_contrast.md) predicts slope 2. The two unsymmetrized action calibrations below predict about 2.77 and 3. These predictions differ even when the detector background and overall gain are unknown. The supplied guide experiment above tests which answers the different instruments give.
+
+## When would a surface comparison imply de Sitter geometry?
+
+**A measured gain and an interval calibration play different roles.** Six homes measure two positive recurring action prices. If a directional scalar field uses this gain and a common inverse-square interval standard, the [metric and scalar action](row_28/affine_patch.md) follow. The curvature is the product of the prices in those units. At the first sweep one price vanishes. Using that gain would give a flat metric with the same light cones. The recurring gain changes when the comparison centre moves at fixed weight, so the centred calibration needs an independent test.
+
+[Ten paired probes](row_28/ten_rays.md) reconstruct the interval form of this prescription. The sign survives [0.1% relative errors](row_28/ray_precision.md) on the specified inputs. Changing the incoming field gives two different forecasts for the **whole** area at a common proper volume. Within either setting the curvature is constant. A localized gain change alone preserves the paths of light. The comparison therefore gives neither a mass reading nor the source-dependent bending required for OW-19 and OW-27.
+
+The [field test](row_28/field_contrast.md) distinguishes a proposed inverse response from the two available material readings. Halving a preparation step should double the signed field difference. The charge and duration differences both halve. A separate detector must measure the field without a supplied division by distance. For OW-26 the [return measurements](row_26/return_frame.md) also leave the reference for entropy stationarity unselected.
+
+## What can two surface measurements settle?
+
+On [seven preparations](row_26/response_ranges.md), a three-home charge comparison after release and a [two-copy exchange](row_26/neutral_collision.md) before release agree on every pair. [Four of the preparations](row_27/range_dimension.md) already distinguish a third direction in both tested metrics. The [surface field calculation](row_27/conformal_echo.md) reproduces the corresponding two-point comparison when supplied with those coordinates. A physical ruler still has to locate events with them.
+
+The same six homes provide a [material comparison](row_26/action_frame.md). Normalizing the distances removes a probability which affects both action and [entropy](row_26/frame_entropy.md). At a supplied minimum the response and that probability together predict the entropy slope. On the [ordinary terminal register](row_26/member_regions.md), entropy can fall while every local response rises. Even [averaging over ages](row_26/aged_signs.md) requires signed coefficients to account for all the reports.
+
+**The next deciding observation is a tagged signal.** For one proposed path, static de Sitter and a flat causal diamond give the same optical separation. They predict 4 and 6.25 for the [four timestamps](row_27/conformal_echo.md). [Three one-way pulses](row_27/clock_transfer.md) give a second comparison. [Counting events](row_27/count_echo.md) requires an independent volume calibration. See the [order of tests](GRAVITY_PLAN.md) before treating any distance as a proper length.
+
 ## What changes when the observers vary entropy?
 
 On the [six-holder experiment](row_26/dual_face.md), the regional entropy rises from .843 to .905 nats at fixed comparison volume. The selected face shrinks under an [inverse response measurement](row_26/dual_meter.md). The [same pattern recurs](row_26/steady_dual.md) on an undisturbed sweep. This is a finite entropy bound on a specified geometry of records. A volume-preserving change of shape accounts for the result in flat space.

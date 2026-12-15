@@ -137,13 +137,13 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. The supplied charge map gives −⅓ and +⅔ on prepared triples. Derive those charges independently and test confinement. [Evidence](openwave/row_12/README.md) · Expected 🚧 |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Exchanging the outer groups reverses the measured work of moving the middle group. Establish binding and identity after free release. [Evidence](openwave/row_13/gap_echo.md) · Expected ⚠️ |
-| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. The prepared neutral group has a positive centre and a negative inner shell. Test the isolated profile and establish the mass ordering. [Evidence](openwave/row_14/README.md) · Expected ⚠️ |
-| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. Changing the companion changes the measured energy difference. Isolate both bodies and predict their rest masses on one calibrated scale. [Evidence](openwave/row_15/README.md) · Expected 🚧 |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Recording relative spacings limits how often separated triples can keep the same interference. Establish the composite identities and intrinsic breakup thresholds. [Evidence](openwave/row_13/packed_range.md) · Expected ⚠️ |
+| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. Central charge depends on the outer order. Tagged opening costs have opposite signs even at fixed dipole. Establish isolated charge profiles and a common mass ordering. [Evidence](openwave/row_13/dipole_split.md) · Expected ⚠️ |
+| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. At fixed dipole both mean opening costs are positive. Some tagged openings return work. Determine both isolated rest energies on one absolute scale. [Evidence](openwave/row_13/dipole_split.md) · Expected 🚧 |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
 | [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) |  |
 | [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) |  |
-| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. Recording a shared comparison changes work at fixed electric readings. Derive the excess attraction and its galactic profile without fitting either. [Evidence](openwave/row_19/shared.md) · Expected 🚧 |
+| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. Equal shared information allows either sign of action change. A timing match fails the phase test. Predict excess motion and lensing without fitting either. [Evidence](openwave/row_19/phase_reversal.md) · Expected 🚧 |
 
 ### FORCES
 
@@ -152,12 +152,12 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) |  |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) |  |
 | [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Open**. Changing the incoming field can erase the linear increase in electric energy. Measure colour confinement with independently calibrated work and distance. [Evidence](openwave/row_22/README.md) · Expected 🚧 |
-| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. A timed exchange predicts 23 responses across two energy gaps. Measure coupling versus momentum transfer and derive the threshold from the lightest charged excitation. [Evidence](openwave/row_23/line_timing.md) · Expected 🚧 |
+| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Two response frequencies are resolved. Equal electric fluctuations can accompany opposite responses. Calibrate momentum independently and predict the charged threshold and coupling change. [Evidence](openwave/row_23/cut_power.md) · Expected 🚧 |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A pre-existing neutral can mimic a decay signal. Track a muon through decay and identify the electron and newly produced neutrals. [Evidence](openwave/row_24/README.md) · Expected 🚧 |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Four regions balance entropy and area in a comparison geometry. Verify proper volume and stress, then derive inverse-square attraction without fitting G. [Evidence](openwave/row_26/dual_face.md) · Expected 🚧 |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Equal colour comparisons can give opposite arrival orders. Calibrate signal paths and predict bending and a clock shift or delay on one geometry. [Evidence](openwave/row_27/steady_light.md) · Expected 🚧 |
-| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. The recorded timings leave the horizon scale undetermined. Establish a physical horizon independently and predict the cosmological constant without fitting it. [Evidence](openwave/row_28/static_marks.md) · Expected 🚧 |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. A compact pulse gives a finite window to test the inverse-square prediction. Establish the shell volume response, exterior constraints and unfitted strength. [Evidence](openwave/row_26/shell_readout.md) · Expected 🚧 |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Two light arrivals fit the prepared pulse window. Identify the common signal and predict its timing and bearing from the same source. [Evidence](openwave/row_27/pulse_window.md) · Expected 🚧 |
+| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. Two pairs agree on the proposed cone endpoints. Test the clock law on direct returns and establish a physical horizon and its curvature. [Evidence](openwave/row_28/ray_clocks.md) · Expected 🚧 |
 
 ### WAVES + QUANTUM EMERGENCE
 

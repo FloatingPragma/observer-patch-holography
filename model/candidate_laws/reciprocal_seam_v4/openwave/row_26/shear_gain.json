@@ -1,0 +1,78 @@
+{
+  "scope": "Computed ordered signs on v4 preparations. Spatial and tensor assignments supplied.",
+  "scalar_windows": [
+    {
+      "resolution": 32,
+      "one_step": -0.9999999999999998,
+      "commutator": -544.0243419750922,
+      "one_step_only": -544.0243419750922
+    },
+    {
+      "resolution": 64,
+      "one_step": -0.9999999999999998,
+      "commutator": -680.5793970443044,
+      "one_step_only": -680.5793970443042
+    },
+    {
+      "resolution": 128,
+      "one_step": -0.9999999999999998,
+      "commutator": -778.8644556800045,
+      "one_step_only": -778.8644556800045
+    },
+    {
+      "resolution": 256,
+      "one_step": -0.9999999999999998,
+      "commutator": -805.7966623909741,
+      "one_step_only": -805.796662390974
+    },
+    {
+      "resolution": 512,
+      "one_step": -0.9999999999999998,
+      "commutator": -812.9924076868194,
+      "one_step_only": -812.9924076868192
+    }
+  ],
+  "continuum": -815.4336628745411,
+  "frozen": {
+    "resolution": 64,
+    "one_step": 0.0,
+    "commutator": 0.0,
+    "one_step_only": 0.0
+  },
+  "arm_degrees": [
+    0,
+    22.5,
+    45,
+    90
+  ],
+  "contractions": [
+    0.19999999999999996,
+    0.1414213562373095,
+    4.570214648082639e-17,
+    -0.19999999999999996
+  ],
+  "traceless_eigenvalues": [
+    0.39999999999999936,
+    0.39999999999999963,
+    0.39999999999999986,
+    0.3999999999999999,
+    0.4000000000000003
+  ],
+  "axis_control": [
+    0.3333333333333332,
+    0.3333333333333332,
+    0.3333333333333332,
+    0.5,
+    0.5000000000000001
+  ],
+  "nominal_202": {
+    "area_kappa": 2.3434515299704164e-121,
+    "required_ratio": 1.874761223976333e-121,
+    "required_raw_gain": 4.4294748171864695,
+    "chosen_raw_gain": 1.0,
+    "guide_kappa": 1.1944046939506217e-122,
+    "guide_fraction": 0.050967757543750006
+  },
+  "physical_shear_ratio": null,
+  "inferred_Newton_constant": null
+}

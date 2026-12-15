@@ -1,0 +1,72 @@
+{
+  "measured_screen_variance": null,
+  "census": {
+    "release": "20261203-electric-seams-v1",
+    "manifest": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+    "level": 202,
+    "observer_zero_offset": 1597151118,
+    "productive_ticks": 13952,
+    "origins": 284099809,
+    "closure_certified": false,
+    "proper_lapse_measured": null,
+    "horizon_area_measured": null
+  },
+  "bounds": {
+    "S_nats": 3.369254034015016e+122,
+    "target_C": 4.21156754251877e+121,
+    "per_cell_nats": 0.40774206035,
+    "J_ge_389_H_over_S_above": 1.899,
+    "J_le_388_C_over_S_below": 0.007263,
+    "independent_saturated_cells_C_over_S_above": 0.83
+  },
+  "five_holder": {
+    "sha256": "3770f355b3b8758f4ca74683e55451ee9eae47bd4f161d16eca2cbced494ab89",
+    "manifest": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "line_error": "11/1000000",
+    "lines": {
+      "H": 2.112314,
+      "C": 0.191857,
+      "ratio": 0.090828,
+      "ratio_bounds": [
+        0.09,
+        0.092
+      ]
+    },
+    "resolved": {
+      "H": 5.14538,
+      "C": 0.098553,
+      "ratio": 0.019154,
+      "ratio_bounds": [
+        0.018,
+        0.02
+      ]
+    }
+  },
+  "dial_sha256": "b4f011c7f859505207c77c4962ebc0a8f91bccc734a49f8c1c0f80b88cd723e7",
+  "proposed_counts": {
+    "2": {
+      "modes": 120,
+      "H": 17.79252,
+      "C": 35.838561,
+      "ratio": 2.014249
+    },
+    "4": {
+      "modes": 1120,
+      "H": 466.481338,
+      "C": 439.149236,
+      "ratio": 0.941408
+    },
+    "6": {
+      "modes": 7040,
+      "H": 5181.221698,
+      "C": 3030.154566,
+      "ratio": 0.584834
+    },
+    "8": {
+      "modes": 38400,
+      "H": 41074.528472,
+      "C": 17238.990047,
+      "ratio": 0.4197
+    }
+  }
+}
