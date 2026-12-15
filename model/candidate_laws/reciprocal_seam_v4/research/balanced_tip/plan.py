@@ -20,9 +20,31 @@ ORDER = 6
 LIMIT = .64
 
 
-def weights():
-    return [2*(-1)**(j+1)*comb(2*ORDER, ORDER-j)/(j*comb(2*ORDER, ORDER))
-            for j in range(1, ORDER+1)]
+def weights(order=ORDER):
+    return [2*(-1)**(j+1)*comb(2*order, order-j)/(j*comb(2*order, order))
+            for j in range(1, order+1)]
+
+
+ECHO_SEED = 1193
+ECHO_TRIALS = 2**29
+ECHO_ORDER = 128
+ECHO_LIMIT = 2.4
+
+
+def echoes():
+    rows = []
+    for r in arrival.forecast(arrival.clocks()):
+        if r["field"]:
+            continue
+        s = r["side"]
+        first, stop = r["checks"]
+        mid, far = (1, 0) if not s else (4, 5)
+        for contact, bank, i, share in ((mid, first, 1, 0), (mid, first, 1, .5),
+                                        (far, stop, 2, 0)):
+            w, radius = bank["work"], bank["radius"]
+            rows.append(dict(contact=contact, tick=bank["tick"], share=share,
+                             value=w[i]+share*w[3], tolerance=(1+share)*radius))
+    return rows
 
 
 def forecast():
