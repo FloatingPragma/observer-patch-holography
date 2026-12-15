@@ -72,6 +72,12 @@ stops. It makes no claim to a journal of that length or
 a measured relationship between register depth and
 sphere level.
 
+An [independent one-count reader](ASSEMBLED.md) bounds
+both slow prices from adjacent hits with the whole guide
+active. It separates a change that escapes every isolated
+calibration. The shorter waits require access to individual
+ports, many fresh preparations and the exact path structure.
+
 The reference is the same stock parked at the middle
 price. The experiment determines a difference and does
 not fix a vacuum energy, price the controller, prepare a
@@ -97,6 +103,7 @@ From the repository root run
 
 ```sh
 python -m model.candidate_laws.reciprocal_seam_v4.research.paired_ends --raw
+python -m model.candidate_laws.reciprocal_seam_v4.research.paired_ends.assembled --raw
 python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs model.candidate_laws.reciprocal_seam_v4.research.paired_ends
 lean -DwarningAsError=true model/candidate_laws/reciprocal_seam_v4/research/paired_ends/Scale.lean
 ```
