@@ -48,4 +48,21 @@ theorem carrier (c b i t : F) (unit : i*i = -1) :
 /-- Only the sum of two common charge prices enters a joint hold. -/
 theorem opposite (x y z : F) : (x+z)+(y-z) = x+y := by grind
 
+/-- For p' = p - BᵀE and E' = E + Bp', let q = E·Bp', t = |Bp'|²,
+z = |p'|². The mixed products u = p·p' and v = p'·p'' combine with
+the successive electric squares x,y to give a fixed comparison. -/
+theorem freeBalance (x y z u v t q : F)
+    (first : u = z+q) (second : y = x+2*q+t) (third : v = z-q-t) :
+    x+u = y+v := by grind
+
+/-- Four prices built out of separate left and right terms have zero
+mixed change, whatever reference prices were supplied. -/
+theorem independent (a b c d : F) :
+    (a+c)+(b+d)-(a+d)-(b+c) = 0 := by grind
+
+/-- Each dyadic edge contributes a square to the difference between
+the feasible field bill and the potential lower bound. -/
+theorem dual (e t : F) :
+    e^2 - (2*e*t-t^2) = (e-t)^2 := by grind
+
 end ReciprocalSeam.Guide.Source

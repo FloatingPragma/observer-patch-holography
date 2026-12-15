@@ -22,6 +22,12 @@ deposit from moving signals with a [dispersive reference](REFERENCE.md).
 The reference speed changes with pitch. The first return
 time over a fixed path stays the same.
 
+A separate [reversible source](pair_source/README.md)
+compares the two arms against a blank. Its [finite modes](pair_source/LINES.md)
+resolve different costs at the same local contact price.
+The [field comparison](pair_source/FIELD.md) measures the
+extra work of a sharp local move.
+
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
 [Signed rates](contrasts.json)
