@@ -37,6 +37,13 @@ The proposed seven-clock test would exclude optical
 planes of any constant curvature if the corresponding
 round trips are established.
 
+On the [registered colour survey](STATIONS.md)
+four stations admit a curved surface. Five exclude
+all simply connected complete surfaces of constant
+curvature for those distances. Two receiver groups
+decode the same [interior signal](INTERIOR.md) while
+retaining readings that the three coordinates omit.
+
 On a [separate spherical comparison](RIM.md) a rim
 observer can recover the injected mass from bearings
 and known increments of work. Two angular surveys
