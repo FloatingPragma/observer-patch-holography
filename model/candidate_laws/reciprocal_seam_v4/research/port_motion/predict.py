@@ -10,6 +10,8 @@ STOPS = (1, 11, 140, 308)
 TRIALS = 2**30
 SEED = 1277
 START = 0
+PROBE_COUNT = 140
+PROBE_SEED = 1279
 
 
 def forecast():
@@ -40,6 +42,7 @@ def forecast():
                 bound = spread+2*t*(radius+(cal["gain"][1]-cal["gain"][0]))+1e-7
                 tests.append(dict(count=t, far=(p-bound, p+bound)))
             rows.append(dict(load=trial["load"], side=side, work=(mean-error, mean+error),
+                             per_excess=3*(2*side-1),
                              upper=(upper-spread, upper+spread), stops=tests))
     return dict(price=(m-radius, m+radius), higher=(h-radius, h+radius), rows=rows,
                 gain=cal["gain"], comparison=orientation.forecast()["rows"])
