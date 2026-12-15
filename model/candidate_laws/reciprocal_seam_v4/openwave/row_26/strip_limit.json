@@ -1,0 +1,42 @@
+{
+  "scope": "prepared Maxwell strip before counting, dimensionless u = R^4 A^2",
+  "limit_per_u": 2.631894506957,
+  "quadrature_estimates": {
+    "2": {
+      "modes_per_component": 12,
+      "single_arm_cost_per_u": 1.6205972339,
+      "chi_square_argument_per_u": 133.403838,
+      "mixture_bound_per_u": {
+        "1e-09": 1.011300239,
+        "1e-12": 1.011297276
+      }
+    },
+    "4": {
+      "modes_per_component": 112,
+      "single_arm_cost_per_u": 2.370148484,
+      "chi_square_argument_per_u": 1873.011699,
+      "mixture_bound_per_u": {
+        "1e-09": 0.262330718,
+        "1e-12": 0.261746608
+      }
+    },
+    "6": {
+      "modes_per_component": 704,
+      "single_arm_cost_per_u": 2.5664094516,
+      "chi_square_argument_per_u": 8996.149787,
+      "mixture_bound_per_u": {
+        "1e-09": 0.078973507,
+        "1e-12": 0.065498544
+      }
+    },
+    "8": {
+      "modes_per_component": 3840,
+      "single_arm_cost_per_u": 2.6155292415,
+      "chi_square_argument_per_u": 27793.791499,
+      "mixture_bound_per_u": {
+        "1e-09": 0.145114406,
+        "1e-12": 0.016494015
+      }
+    }
+  }
+}
