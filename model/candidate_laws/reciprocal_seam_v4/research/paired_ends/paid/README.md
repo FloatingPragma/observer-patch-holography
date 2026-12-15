@@ -12,6 +12,12 @@ to that signal passes the same tests and leaves the
 [Recoil calculation](RECOIL.md) · [Travel test](MOTION.md) ·
 [Free propagation and controls](TRAVEL.md)
 
+In the [localized release](packet/README.md) each
+bank pays through a separate neutral store. Work at
+two pitches predicts the third debit and the signed
+arrivals in a distant box. Sharpening the work meter
+reduces the contrast between the two receiving boxes.
+
 A [two-dimensional guide](PLANE.md) gives identical
 answers to the axial and diagonal questions. Six
 [additional settings](GEOMETRY.md) let both receivers

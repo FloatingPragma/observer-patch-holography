@@ -93,18 +93,15 @@ class Bank:
         fraction = self.select if forward else 1-self.select
         return self.measure*fraction/(self.admit if forward else 1-self.admit)
 
-    def work(self, side, forward, fee=OFFSET):
-        """Conditional changes in one bank. Units are radians per T counts."""
-        price = self.energy+side*(fee if forward else -fee)
-        weights = self.spectrum(forward)
-        signals = np.array([np.sum(weights*np.sin(j*price/2)) for j in HARMONICS])
-        return np.sum(weights*price), (1+signals)/2
+    def mean(self, forward):
+        """One conditional excitation cost above the common fee, in radians per T."""
+        return np.sum(self.spectrum(forward)*self.energy)
 
     def bill(self, angle, *, fee=OFFSET, field=0.):
         """Positive, negative and neutral branches, including neutral disturbances."""
         p = rotate(self.admit, angle)
-        forward = self.work(1, True, 0.)[0]
-        reverse = self.work(1, False, 0.)[0]
+        forward = self.mean(True)
+        reverse = self.mean(False)
         heat = forward+reverse
         entries = []
         for (i, j), prob in p.items():

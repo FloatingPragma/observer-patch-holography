@@ -7,7 +7,7 @@ import numpy as np
 
 from ... import guide
 from .. import detector, spatial
-from . import bank as b, reader
+from . import bank as b, pointer, reader, rotation
 
 CONTROLS = dict(ordinary={}, slower=dict(speed=.75*b.SLOPE), reflected=dict(handed=-1),
                 weaker=dict(strength=.75))
@@ -51,15 +51,26 @@ def draw(rng, probability, acceptance=1.):
     return np.stack((admitted, hits), axis=-1)
 
 
-def source(rng, signal, angle=2*guide.RATE):
+def source(rng, signal, angle=2*guide.RATE, *, width=None):
     p, local, joint = price_signs(signal, angle)
-    return dict(flags=rng.multinomial(detector.TRIALS, p),
+    controls = {}
+    if width is not None:
+        single = pointer.calibration(b.HARMONICS*width/4)
+        double = pointer.calibration(b.HARMONICS*width/8)**2
+        controls = dict(single=draw(rng, (1+single)/2), double=draw(rng, (1+double)/2))
+        local = .5+single*(local-.5)
+        joint = .5+double*(joint-.5)
+    return dict(**controls, flags=rng.multinomial(detector.TRIALS, p),
                 local=draw(rng, local, p[None, :, None]),
                 total=draw(rng, joint))
 
 
-def receive(rng, n, side, **options):
-    aim, joint, amplitudes = b.flight(n, side, **options)
+def receive(rng, extra, n, side, width, **options):
+    if width is None:
+        aim, joint, amplitudes = b.flight(n, side, **options)
+        rates = abs(amplitudes)**2
+    else:
+        aim, joint, rates = pointer.flight(n, side, width, **options)
     p = b.bank(n, b.FLIGHT, **options).transfer[0, 1]
     incoming = draw(rng, aim, p)
     blank = draw(rng, np.full_like(aim, .5), p)
@@ -70,23 +81,32 @@ def receive(rng, n, side, **options):
     shifts = ((field+charge)**2-field**2)/guide.PHASE_DENOMINATOR
     exposed = np.array([.5, aim[1, 0, 0]])[:, None]
     cut = draw(rng, .5+exposed*np.sin(shifts)/2, p)
-    singles = draw(rng, .5+side*abs(amplitudes)**2, p)
+    singles = draw(rng, .5+side*rates, p)
+    turns = draw(extra, rotation.compare(n, side, aim, options), p)
     return dict(loaded=incoming, blank=blank, cut=cut, joint=draw(rng, joint, p*p),
-                singles=singles, idle=draw(rng, np.full((2, 2), .5), p))
+                singles=singles, idle=draw(rng, np.full((2, 2), .5), p), turns=turns)
 
 
-def replay():
-    rng = np.random.default_rng(b.SEED)
+def replay(width=None):
+    rng = np.random.default_rng(b.SEED+int(width is not None))
+    extra = np.random.default_rng(b.SEED+2)
     summary, records = [], []
     for n in (8, 10):
         duration = 8*2**n
         neutral = draw(rng, spatial.colour(np.pi/(4*duration), duration//2))
         for law, options in CONTROLS.items():
-            prices = [source(rng, b.bank(n, k, **options)) for k in b.PITCHES]
-            half = source(rng, b.bank(n, b.PITCHES[0], **options), guide.RATE)
+            prices = [source(rng, b.bank(n, k, **options), width=width) for k in b.PITCHES]
+            half = source(rng, b.bank(n, b.PITCHES[0], **options), guide.RATE, width=width)
+            held = b.bank(n, b.FLIGHT, **options)
+            delivery = source(extra, held, width=width)
+            # Separate copies carry an uncompensated field segment on the transfer.
+            field = sum(row["prob"]*row["field"] for row in
+                        held.bill(2*guide.RATE, field=guide.FIELD))
+            segment = draw(extra, field/guide.FIELD)
             for side in (1, -1):
                 data = dict(n=n, side=side, neutral=neutral, prices=prices, half=half,
-                            flight=receive(rng, n, side, **options))
+                            width=width, delivery=delivery, segment=segment,
+                            flight=receive(rng, extra, n, side, width, **options))
                 records.append(dict(law=law, **data))
                 summary.append(dict(n=n, side=side, law=law, **reader.infer(data)))
     return summary, records
@@ -95,7 +115,8 @@ def replay():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--raw", action="store_true")
+    parser.add_argument("--source", choices=("pointer", "ideal", "sharp"), default="pointer")
     args = parser.parse_args()
-    reports, records = replay()
+    reports, records = replay(dict(pointer=1., ideal=None, sharp=1/1024)[args.source])
     print(json.dumps(dict(summary=reports, records=records) if args.raw else reports,
                      default=lambda x: x.tolist(), indent=2))
