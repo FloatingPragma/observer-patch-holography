@@ -4,6 +4,10 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## The quickest exterior test
+
+On the [spherical pulse](row_26/shell_readout.md) one weighted difference of the entropy balances eliminates the unknown interior term. The [same field variation](row_26/pulse_curve.md) covers three apertures. An independent survey need only cover the shell between two of them. The [light and clock test](row_27/pulse_window.md) fits the empty interval. The strength, the geometric response and the physical identification of the survey are still open.
+
 ## The shortest proof so far
 
 [Four routes to the same comparison](row_26/short_proof.md) explains which physical measurements still carry the proof. A [two-sided scalar variation](row_26/thermal_curve.md) gives the entropy and [integrated stress](row_26/thermal_stress.md) on three overlapping regions. On a common local response, [ten directed beams and conservation](row_26/beam_response.md) reduce the entire radiation problem to one coefficient. [Trace gradients](row_26/trace_gradients.md) distinguish what an extension to ordinary matter would require.

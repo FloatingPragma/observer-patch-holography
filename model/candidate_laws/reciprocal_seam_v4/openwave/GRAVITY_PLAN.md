@@ -4,6 +4,10 @@
 
 **First target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## First exterior comparison
+
+Test the [weighted difference at two radii](row_26/shell_readout.md) on the [same compact pulse](row_26/pulse_curve.md). Keep the 3/8 rim as an independent check apart from the 1/4 and 1/2 pair. Prefer the central quadrature threshold to the [individual mode clicks](row_26/pulse_click.md) for a blank comparison. It supplies both groups frequently. Bound shifts within each group. Independently establish the spherical vacuum constraints or keep the result as a prediction. Use the [overlap window](row_27/pulse_window.md) for clock and bearing. No calibration on release or deflection.
+
 ## Four routes sharing one preparation
 
 Start with the [short proof](row_26/short_proof.md). Stop before interpreting a count as area or a prepared cone as a clock.

@@ -2,6 +2,8 @@
 
 **One comparison could set the strength for the entire radiation sector, if the same local response law applies.** The two new results are a two-sided entropy variation on overlapping regions and a conservation argument for why differently directed beams would share a coefficient. The missing observation is on the boundary of the same region. A fixed ruler still permits zero response.
 
+**The shortest route to the specific inverse-square test uses [one empty shell](shell_readout.md).** The [compact pulse](pulse_curve.md) has known energy in the supplied field, and its exterior stays empty long enough for the [two light arrivals](../row_27/pulse_window.md). The two weighted balances need only have the same residual. Their difference fixes one shell volume change. With the three spherical vacuum equations and independently calibrated η this gives the inward acceleration. This limited comparison can proceed before settling the trace response of a particle.
+
 ## What the observers would see
 
 C and D agree which events begin and end a small causal diamond. C records the field and D surveys its boundary at the same proper three-volume. On an overlap they compare clocks and directions. For OW-26 the eventual prediction concerns a second experiment. A freely released probe should accelerate **toward** an independently weighed source, with four times the vacuum-subtracted acceleration at half the radius and with the absolute strength derived beforehand. OW-27 asks for a clock or delay comparison **and** the changed bearing of the same light signal.
