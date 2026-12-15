@@ -32,6 +32,15 @@ bound the [proper volume](VOLUME.md) for a fixed
 free tracer. In a flat control a varying rest energy
 reproduces all the same exit angles and times.
 
+With [uniform launch sines](CLOCK.md), rim durations
+recover the tracer's price even at zero bending
+contrast. A carried clock distinguishes the two
+volumes if its rate is independent of the tracer's
+rest term. On the [ten-holder release](CURRENT.md)
+two frequency increments exclude the required
+relation between speed and energy. The discrete
+response predicts the held half splitting.
+
 ## Who measures what?
 
 S connects two neutral supplies A and B to two charged
