@@ -1,0 +1,59 @@
+{
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "cap_stationarity_sha256": "c34c225ff4d8a9f202d429b1a3cd33142ea522251e105f2dfac300dd31b38622",
+  "conditional_beta_Z_over_8piLq": {
+    "stops": [
+      5,
+      6
+    ],
+    "tangents": [
+      "X/7",
+      "Y/7"
+    ],
+    "scale": 1000000000000,
+    "entropy_nats": [
+      [
+        72975089109,
+        0
+      ],
+      [
+        72975089109,
+        72975089109
+      ]
+    ]
+  },
+  "measured_curvature": null,
+  "measured_stress": null,
+  "controls_columns": [
+    "a_over_L",
+    "constant_gain_over_L4",
+    "ratio_to_flat_at_same_areal_radius"
+  ],
+  "geometric_controls": [
+    [
+      0.1,
+      8.4257738e-05,
+      1.005752660157
+    ],
+    [
+      0.5,
+      0.061367773817,
+      1.172038145947
+    ],
+    [
+      0.707106781187,
+      0.301185555438,
+      1.438055098077
+    ],
+    [
+      0.9,
+      1.179170862788,
+      2.145300315073
+    ],
+    [
+      0.99,
+      2.950847264753,
+      3.666801055846
+    ]
+  ]
+}
