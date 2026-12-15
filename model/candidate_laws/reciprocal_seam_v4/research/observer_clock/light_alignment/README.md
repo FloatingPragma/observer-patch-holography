@@ -33,6 +33,10 @@ On the [continuous joint action](joint_price/README.md)
 two local path memories and a work store give compatible
 prices. The selected line has a minimum cost for the
 two turns needed to test a spin sign.
+In a [two-state extension](carrier_test/README.md)
+the observers can exclude a messenger traveling separately
+from the charge. Exchanging local memories on every
+charge transfer gives the same readings.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·

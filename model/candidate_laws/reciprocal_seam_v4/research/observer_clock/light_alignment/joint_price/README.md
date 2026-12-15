@@ -180,7 +180,11 @@ sign with no spin. They fail the separate work test.
 The uniqueness argument extends to connected scalar
 position graphs with phase-free translations. A two-state
 transport control passes the price and sign comparisons
-but is indistinguishable from a stored label on a tree.
+and leaves a stored label tied on those readings.
+The [delayed receiver test](../carrier_test/README.md)
+asks for local answers on separate registers during
+the release and bounds how strongly the charge operation
+must couple to them.
 
 ## Replay
 

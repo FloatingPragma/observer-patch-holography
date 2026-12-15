@@ -105,6 +105,7 @@ def route(line):
     phase_work = 2*line.g*first.exchange().real
     mark_work = 2*line.g*(line.state[0] @ line.state[1])
     return dict(purchase=supplier.bank(line), mark=supplier.release(line)["root"],
+                first_tip=first.report(1), first_radius=first.tolerance(),
                 arrivals=[plain.report(1), echo.report(0)],
                 radius=max(plain.tolerance(), echo.tolerance()), dephased_tip=mixed,
                 mark_work=[float(mark_work), float(2*line.g*line.angle)],
