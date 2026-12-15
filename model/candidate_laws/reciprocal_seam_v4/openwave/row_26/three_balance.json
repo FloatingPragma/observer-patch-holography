@@ -1,0 +1,131 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      288,
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      22,
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      1,
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ],
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "run_index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+  },
+  "commutant_dimension": 2,
+  "balanced": {
+    "equal": [
+      "4/17",
+      "4/17",
+      "1/17",
+      "4/17",
+      "4/17"
+    ],
+    "determinant": [
+      "1/17",
+      "5/17",
+      "5/17",
+      "1/17"
+    ],
+    "odd": [
+      "9/17",
+      "9/17",
+      "15/17",
+      "9/17",
+      "9/17"
+    ],
+    "instantaneous_matching_sums": [
+      "18/17",
+      "33/17"
+    ]
+  },
+  "nearby": {
+    "equal": [
+      "2/9",
+      "2/9",
+      "1/9",
+      "2/9",
+      "2/9"
+    ],
+    "determinant": [
+      "1/9",
+      "7/27",
+      "7/27",
+      "1/9"
+    ],
+    "odd": [
+      "5/9",
+      "5/9",
+      "7/9",
+      "5/9",
+      "5/9"
+    ],
+    "instantaneous_matching_sums": [
+      "10/9",
+      "17/9"
+    ]
+  },
+  "marked": {
+    "equal": [
+      "3/17",
+      "5/17",
+      "1/17",
+      "5/17",
+      "3/17"
+    ],
+    "determinant": [
+      "7/51",
+      "7/51",
+      "7/51",
+      "7/51"
+    ],
+    "odd": [
+      "11/17",
+      "7/17",
+      "15/17",
+      "7/17",
+      "11/17"
+    ],
+    "instantaneous_matching_sums": [
+      "14/17",
+      "37/17"
+    ]
+  }
+}

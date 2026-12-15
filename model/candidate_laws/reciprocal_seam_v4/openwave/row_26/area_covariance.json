@@ -1,0 +1,48 @@
+{
+  "scope": "effective plateau, right derivative in squared amplitude at zero, three electric axes",
+  "conditional_readout": "fixed kernel from one joint capped number word, no preparation side channel",
+  "six_owner_receipt_sha256": "beb6c37592b5415bc0687dc60079a8c80e4dd9734bb059f1d7fe7e261754c628",
+  "manifests": {
+    "level202-r3000": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "level202-r7904": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac"
+  },
+  "guard_variance_nats_squared": 0.573836140999,
+  "conformal_slope_per_R4": 2.63189450696,
+  "comparison": [
+    {
+      "bins_per_electric_component": 192,
+      "number_entropy_slope_per_R4": 2.6229473219,
+      "information_per_R8": 0.11024890328,
+      "required_rms_nats_for_exact_number_balance": 7.899551405,
+      "single_guard_fraction_upper_numerical": 0.095894019
+    },
+    {
+      "bins_per_electric_component": 384,
+      "number_entropy_slope_per_R4": 2.62352135158,
+      "information_per_R8": 0.05532276578,
+      "required_rms_nats_for_exact_number_balance": 11.154051905,
+      "single_guard_fraction_upper_numerical": 0.067914309
+    },
+    {
+      "bins_per_electric_component": 768,
+      "number_entropy_slope_per_R4": 2.62366521194,
+      "information_per_R8": 0.0276863882,
+      "required_rms_nats_for_exact_number_balance": 15.767951116,
+      "single_guard_fraction_upper_numerical": 0.048041735
+    },
+    {
+      "bins_per_electric_component": 1536,
+      "number_entropy_slope_per_R4": 2.62370119919,
+      "information_per_R8": 0.01384632659,
+      "required_rms_nats_for_exact_number_balance": 22.2970336,
+      "single_guard_fraction_upper_numerical": 0.033974014
+    },
+    {
+      "bins_per_electric_component": 3072,
+      "number_entropy_slope_per_R4": 2.62371019738,
+      "information_per_R8": 0.00692355507,
+      "required_rms_nats_for_exact_number_balance": 31.531983293,
+      "single_guard_fraction_upper_numerical": 0.024023853
+    }
+  ]
+}
