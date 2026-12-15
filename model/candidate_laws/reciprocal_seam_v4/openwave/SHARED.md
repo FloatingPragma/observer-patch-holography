@@ -2,6 +2,10 @@
 
 15 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Which distances have an independent check?** On Level 4, [two charges](row_23/price_distance.md) predict a third signal's first arrivals on one line after the initial wait is counted. Flat and curved spaces share those lengths. On the radius 3,000 guide [two taps](row_27/flight_edges.md) sample different parts of a spreading packet. On the radius 13,952 guide [ten probe pairs](row_28/ten_rays.md) recover a conditional interval form from [independent launch copies](row_26/cut_mixture.md). Keep the three sets of clocks separate.
+
+**What is derived about the action?** The [recurring response](row_28/affine_patch.md) determines the scalar curvature term if it is the field gain in the stated surface construction. The curvature coupling is 1/6. The [field comparison](row_28/field_contrast.md) tests that premise. No rest-energy term or gravitational action follows from the two positive action prices alone.
+
 **Which details must a common measurement retain?** A [catalogue comparison](row_26/tree_volume.md) leaves every first-sweep charge reading unchanged in 416,849 substitutions with positive extra exchange action. A [three-home comparison after two sweeps](row_26/face_meter.md) recovers the first-sweep contrasts on the six-home trees. For [one group](row_26/member_regions.md) it also recovers five conserved contact responses. The [measured weight](row_26/frame_entropy.md) matters even when normalized distance is unchanged. [Single-pair entropy](row_26/individual_entropy.md) and a fitted distance alone cannot weigh a defect.
 
 **Can an entropy comparison determine a volume?** On the [six-holder guide](row_26/dual_face.md) four regions bound the volume of a three-dimensional comparison space. A single region does not. [The inverse response](row_26/dual_meter.md) has a measurable statistical cost. Its identification with proper distance needs a further argument. [One common calibration of pair frequencies](row_26/curvature_sign.md) fails even the area sign test.

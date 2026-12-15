@@ -1,0 +1,174 @@
+{
+  "group": 4077605815,
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "homes": [
+    1359201938,
+    1359201939,
+    1359201950,
+    1359203431,
+    1359201945,
+    1359203430
+  ],
+  "price_tolerance": 0.0001,
+  "price_unit": "radians per matched continuing record",
+  "fields": {
+    "0": {
+      "sharp_excess": [
+        0.302183379,
+        0.3130121903,
+        0.0498044841
+      ],
+      "covector": [
+        0.3325000267,
+        -0.0093780257,
+        0.0093780257,
+        0.2577933006
+      ],
+      "readings": {
+        "minus": [
+          0.2015375108,
+          0.2015375111
+        ],
+        "centre": [
+          0.2216666845,
+          0.2216666848
+        ],
+        "plus": [
+          0.2417958581,
+          0.2417958584
+        ],
+        "diluted": [
+          0.1108333422,
+          0.1108333424
+        ],
+        "phase": [
+          0.2673394374,
+          0.2673394376
+        ],
+        "twinA": [
+          0.3325000267,
+          0.332500027
+        ],
+        "twinB": [
+          0.3325000267,
+          0.3325000273
+        ]
+      },
+      "first_sweep_rank": 1,
+      "conserved_rank": 2,
+      "conditional_curvature": 0.0439229872,
+      "raw_error_interval": [
+        0.0436221006,
+        0.0442242838
+      ],
+      "equal_gain_curvature": 0.3972907923,
+      "equal_gain_error_interval": [
+        0.3951746256,
+        0.3994032504
+      ],
+      "conformal_term": 0.0878459744,
+      "angular_forecast": {
+        "minus_diluted": {
+          "predicted": -0.2680449109,
+          "angular": -0.2680449117
+        },
+        "centre_diluted": {
+          "predicted": -0.2211125355,
+          "angular": -0.2211125361
+        },
+        "plus_diluted": {
+          "predicted": -0.3215885171,
+          "angular": -0.321588518
+        },
+        "diluted_twinA": {
+          "predicted": -0.4364063201,
+          "angular": -0.4364063211
+        },
+        "diluted_twinB": {
+          "predicted": -0.4364063201,
+          "angular": -0.4364063215
+        }
+      }
+    },
+    "-1": {
+      "sharp_excess": [
+        0.313015939,
+        0.3251673015,
+        0.0545042893
+      ],
+      "covector": [
+        0.3463437649,
+        -0.0105233885,
+        0.0105233885,
+        0.2645873309
+      ],
+      "readings": {
+        "minus": [
+          0.2103658193,
+          0.2103658201
+        ],
+        "centre": [
+          0.2308958433,
+          0.2308958456
+        ],
+        "plus": [
+          0.2514258672,
+          0.2514258712
+        ],
+        "diluted": [
+          0.1154479216,
+          0.1154479228
+        ],
+        "phase": [
+          0.2780315724,
+          0.2780315785
+        ],
+        "twinA": [
+          0.3463437649,
+          0.346343776
+        ],
+        "twinB": [
+          0.3463437649,
+          0.3463437609
+        ]
+      },
+      "first_sweep_rank": 1,
+      "conserved_rank": 2,
+      "conditional_curvature": 0.0497260644,
+      "raw_error_interval": [
+        0.0494126418,
+        0.050039897
+      ],
+      "equal_gain_curvature": 0.414542766,
+      "equal_gain_error_interval": [
+        0.4125405174,
+        0.4165415965
+      ],
+      "conformal_term": 0.0994521288,
+      "angular_forecast": {
+        "minus_diluted": {
+          "predicted": -0.2914355595,
+          "angular": -0.2914355635
+        },
+        "centre_diluted": {
+          "predicted": -0.239908007,
+          "angular": -0.2399080119
+        },
+        "plus_diluted": {
+          "predicted": -0.3483191258,
+          "angular": -0.3483191349
+        },
+        "diluted_twinA": {
+          "predicted": -0.4735026454,
+          "angular": -0.4735026654
+        },
+        "diluted_twinB": {
+          "predicted": -0.4735026454,
+          "angular": -0.4735026447
+        }
+      }
+    }
+  },
+  "observed_scalar_field_gain": null,
+  "calibrated_physical_curvature": null
+}

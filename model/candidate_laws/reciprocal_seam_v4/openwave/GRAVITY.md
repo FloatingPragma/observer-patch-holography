@@ -4,6 +4,14 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## When would a surface comparison imply de Sitter geometry?
+
+**A measured gain and an interval calibration play different roles.** Six homes measure two positive recurring action prices. If a directional scalar field uses this gain and a common inverse-square interval standard, the [metric and scalar action](row_28/affine_patch.md) follow. The curvature is the product of the prices in those units. At the first sweep one price vanishes. Using that gain would give a flat metric with the same light cones. The recurring gain changes when the comparison centre moves at fixed weight, so the centred calibration needs an independent test.
+
+[Ten paired probes](row_28/ten_rays.md) reconstruct the interval form of this prescription. The sign survives [0.1% relative errors](row_28/ray_precision.md) on the specified inputs. Changing the incoming field gives two different forecasts for the **whole** area at a common proper volume. Within either setting the curvature is constant. A localized gain change alone preserves the paths of light. The comparison therefore gives neither a mass reading nor the source-dependent bending required for OW-19 and OW-27.
+
+The [field test](row_28/field_contrast.md) distinguishes a proposed inverse response from the two available material readings. Halving a preparation step should double the signed field difference. The charge and duration differences both halve. A separate detector must measure the field without a supplied division by distance. For OW-26 the [return measurements](row_26/return_frame.md) also leave the reference for entropy stationarity unselected.
+
 ## What can two surface measurements settle?
 
 On [seven preparations](row_26/response_ranges.md), a three-home charge comparison after release and a [two-copy exchange](row_26/neutral_collision.md) before release agree on every pair. [Four of the preparations](row_27/range_dimension.md) already distinguish a third direction in both tested metrics. The [surface field calculation](row_27/conformal_echo.md) reproduces the corresponding two-point comparison when supplied with those coordinates. A physical ruler still has to locate events with them.
