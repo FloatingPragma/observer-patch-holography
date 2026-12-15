@@ -6,6 +6,10 @@
 
 ## Which observations could settle OW-26?
 
+**What could decide the entropy question on a single preparation?** The [three shared answers](row_26/common_area.md) divide copies into groups. A physical area survey with an independent volume correction would have to give two specified differences between those groups. For more general detectors the [five-preparation test](row_26/two_units.md) makes four predictions at each end. [Crossings](row_26/traffic_units.md) and [two timing signals](row_27/return_fringe.md) reject several simple interpretations.
+
+**What would that prove about attraction?** A spatial change plus [one clock average](row_26/rim_mean.md) can establish an inward change somewhere on a stationary ball. For the radial law compare [one deadline per surveyed shell](row_26/one_threshold.md) with an independent source prediction. The shell and source calibrations remain open.
+
 **The same clock can probe area and motion.** Compare the [frequency of short light returns](row_26/rim_echo.md) at neighbouring rims. The [complete comparison](row_26/rim_threshold.md) works without the two local entropy bounds. The [two averages](row_26/rim_error.md) retain an error guarantee under those bounds. Test the source on [two incoming field questions](row_26/interval_memory.md). The assumption of a stationary exterior during the flights is [testable](row_26/rim_series.md).
 
 **Two independent checks concern the meaning of these records.** [Order and counts](row_26/order_area.md) can replace angular timing if marker density is calibrated. [Timelike tracks](row_26/order_tracks.md) can test that calibration. In contrast, the [electric reply](row_26/outside_words.md) can reveal every colour comparison in a triple even when a signed light pulse is unchanged. During a [proposed joint interaction](row_26/contact_light.md) the electrical bias can reverse the sign.
