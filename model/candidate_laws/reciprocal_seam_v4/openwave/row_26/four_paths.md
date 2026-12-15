@@ -6,6 +6,8 @@
 
 **A timing test can bypass the local entropy signs.** Compare the [fraction of returns before a deadline](rim_threshold.md) over a range of deadlines and rims with the prediction from the independently weighed source. An exact match determines the profile. The [two echo averages](rim_echo.md) use the signs and give [finite error bounds](rim_error.md). Both require physical returns on the same preparation. [A fixed list of responders](rim_resolution.md) cannot replace the limiting survey without another geometric premise.
 
+**One set of randomized trials suffices with two local entropy bounds.** First weigh the [signed launch](six_marks.md) and test the [clock alternative](clock_rectangle.md). Use the [two sides of Middle and one weighted release](mark_profile.md) to recover the profile. Keep [volume](mark_volume.md) and the [oblique ray](../row_27/cone_ray.md) as independent checks. [Rare replies](deadline_floor.md) restrict which time comparisons can be interpreted as sharp light arrivals.
+
 ## Shortest comparisons on one prepared source
 
 | Trial | Independent geometric inputs | What follows with the stated premises |

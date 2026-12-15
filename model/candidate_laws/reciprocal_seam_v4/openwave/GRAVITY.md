@@ -6,6 +6,10 @@
 
 ## Which observations could settle OW-26?
 
+**Weigh the pulse, then test the geometry independently.** [Tap agreements and a blank rate](row_26/six_marks.md) give a conserved sweep current. In the prepared scalar field [four marks](row_26/clock_rectangle.md) bound the centred energy even with a common vacuum change of clock. The [same central observations](row_26/mark_geometry.md) permit a larger or smaller proper volume. A change only of conformal scale cannot produce extra attraction throughout the anchored shell.
+
+**The shortest timing route uses [three averages of one reply](row_26/mark_profile.md).** With the rest and moving entropy bounds, common geometry and the independently fixed strength, these force the inverse-square form throughout the stationary band. [Proper volume](row_26/mark_volume.md) and an [oblique ray](row_27/cone_ray.md) can be held out. On the [actual guide](row_26/mark_echo.md), a later echo changes on both sides while the first remains fixed. Those contacts have no calibrated rim assignment.
+
 **Can an entropy increase force the boundary to shrink?** At a [uniform triple](row_26/angular_caps.md), yes for the mean cap area at fixed mean cap volume. A [change of the cut](row_26/angular_collar.md) can give the opposite sign. To test the physical boundary, time [returns and two tags](row_26/shell_cone.md). A [ratio of intervals](row_26/gate_ratio.md) cancels the receiving clock unit. The same geometry predicts a [held bend and delay](row_27/cone_ray.md). The predictions still require an independently weighed source and area gain on the same experiment.
 
 **What could decide the entropy question on a single preparation?** The [three shared answers](row_26/common_area.md) divide copies into groups. A physical area survey with an independent volume correction would have to give two specified differences between those groups. For more general detectors the [five-preparation test](row_26/two_units.md) makes four predictions at each end. [Crossings](row_26/traffic_units.md) and [two timing signals](row_27/return_fringe.md) reject several simple interpretations.

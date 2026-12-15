@@ -4,6 +4,12 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Priority on the prepared pulse
+
+1. Keep C’s [four-mark control](row_26/clock_rectangle.md), D’s independent stress comparison and the [sign calibration](row_26/mark_limit.md) on one family. Fix the physical clock, source interpretation and [area coefficient](row_26/shell_scale.md) independently.
+2. Establish the reference rim addresses and test the two fixed-volume entropy bounds on an empty collar, at rest and for one radial boost. Use [three averages](row_26/mark_profile.md) from Middle’s two tags and each relay’s same-rim return. The [volume score](row_26/mark_volume.md) tests the relative clock calibration. Keep the [oblique bend and delay](row_27/cone_ray.md) separate.
+3. Test for [routing bias](row_27/cone_selector.md), [limited access to the pulse](row_26/early_weight.md) and [a change inside the receiver](row_26/smooth_tag.md). A [sharp first arrival](row_26/deadline_floor.md) cannot shift as predicted on a fixed measurement of one signed preparation across arbitrarily fine deadlines. Compare inferred intervals and document the temporal resolution, delays and number of records used.
+
 ## First compare the same boundary from both sides
 
 Start with the [early return relative to two received tags](row_26/gate_ratio.md). Its predicted changes have opposite signs near Inner and Outer. Keep the [angular selection control](row_26/shell_cone.md) and the [oblique pulse](row_27/cone_ray.md) independent. Record the signed radial change at Inner and the proper shell volume separately. The [guide](row_27/middle_guide.md) checks tag spacing but has no calibrated round rim. The [nine-holder entropy result](row_26/angular_caps.md) supplies a separate test of any proposed area detector.

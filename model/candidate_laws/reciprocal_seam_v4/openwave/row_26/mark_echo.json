@@ -1,0 +1,44 @@
+{
+  "scope": "Prepared guides. D echo conditioned only on fixed settings. Continuing writes.",
+  "width": 0.0125,
+  "sweeps": 960,
+  "centre": 360,
+  "holders": 3088,
+  "b": 0.14487293781107682,
+  "blank": 0.8734593743755839,
+  "M": 27.62438660503315,
+  "E": 13.812193302516574,
+  "controls": [
+    {
+      "side": -1,
+      "sender": 1545,
+      "receiver": 1544,
+      "first_send_after_centre": 0,
+      "both": 0.0625,
+      "blank": [
+        0.015625,
+        0.0078125,
+        0.00390625
+      ],
+      "late_slope": -6.544910078335673e-06,
+      "late_at_unit_load": 0.0039005332869376324
+    },
+    {
+      "side": 1,
+      "sender": 1545,
+      "receiver": 1546,
+      "first_send_after_centre": 1,
+      "both": 0.0625,
+      "blank": [
+        0.015625,
+        0.0078125,
+        0.00390625
+      ],
+      "late_slope": 2.8327012982593816e-05,
+      "late_at_unit_load": 0.003930992495037706
+    }
+  ],
+  "equal_pairs": 849346560000,
+  "one_pair_slope_bound": 1.705698764601776e-13,
+  "two_pair_slope_bound": 4.1179210908246413e-13
+}
