@@ -1,0 +1,37 @@
+{
+  "scope": "effective electric strips, one copy, right slope in squared amplitude at zero",
+  "information_unit": "radius to the eighth power",
+  "mode_checks": [
+    {
+      "modes_per_axis": 192,
+      "number_record": 0.11024890328,
+      "transfer": 3.54834742094,
+      "pair": 0.86354189432,
+      "total": 4.41188931526,
+      "rms_for_capped_slope": 1.24875506946
+    },
+    {
+      "modes_per_axis": 384,
+      "number_record": 0.05532276578,
+      "transfer": 3.55362965378,
+      "pair": 0.86363096439,
+      "total": 4.41726061818,
+      "rms_for_capped_slope": 1.24826873031
+    },
+    {
+      "modes_per_axis": 768,
+      "number_record": 0.0276863882,
+      "transfer": 3.55495926242,
+      "pair": 0.86365324687,
+      "total": 4.41861250929,
+      "rms_for_capped_slope": 1.24814619758
+    }
+  ],
+  "all_strips_upper": 4.439216388268,
+  "calibration_slope_per_R4": 2.631894506957,
+  "rms_required": 1.249152093374,
+  "six_owner_sha256": "beb6c37592b5415bc0687dc60079a8c80e4dd9734bb059f1d7fe7e261754c628",
+  "example_variance": 0.573836140999,
+  "example_max_slope_per_R4": 1.596052255192,
+  "example_fraction_upper": 0.606427138691
+}

@@ -516,6 +516,27 @@ def test_off_axis_clock_receipt_is_attributed_to_the_published_record_dust():
         assert (receipt in evidence) == (candidate == 'interval_echo_published_records')
 
 
+def test_v4_scorecard_keeps_brief_assessments_and_links_to_detailed_evidence():
+    directory = ev.INDEX.parent / 'reciprocal_seam_v4'
+    result = ev.evaluate('reciprocal_seam_v4')
+    rendered = ev.report.scorecard([result], directory)
+    ledger = ev.report.evidence_ledger([result])
+    for key in ev.json.loads((directory / 'scorecard.json').read_text())['assessed']:
+        case = ev.criterion(result, key)
+        line = next(s for s in rendered.splitlines() if s.startswith(f'| [{key}]'))
+        cell = line.split('|', 2)[2].removesuffix(' |')
+        if review := case.get('row_review'):
+            summary = f"{review['reading']} {review['limit']}"
+            source = review['source']
+            assert f"Expected {review['expected_mark']}" in cell
+        else:
+            summary = case['scorecard_summary']
+            source = case['evidence'][0]
+        assert summary in cell and len(summary.split()) <= 32, key
+        assert f"[Evidence]({ev.report.local_link(source, directory)})" in cell
+        assert case['note'] in ledger and case['note'] not in cell
+
+
 def test_every_scorecard_requirement_links_to_its_own_evidence_heading():
 
     ledger = ev.HERE / 'EVIDENCE.md'
