@@ -4,6 +4,14 @@
 
 **First target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Minimal pointwise comparison under spherical symmetry
+
+Test the [sign of one contraction](row_26/one_ricci.md) across the stationary band. Use two OPH regional balances, or [one clock direction](row_26/five_centres.md) with displaced intervals. If it vanishes, one absolute mean fixes the whole profile. Otherwise a proved common sign and agreement of both normalized means suffice. Use an independently surveyed [oblique ray](row_26/angular_release.md) for the means if the density of events is unknown. Check against the [nine-holder control](row_26/nine_markers.md) before taking ratios of modular contact and trigger rates as geometric evidence.
+
+## Clock and count comparison for mean free fall
+
+Use the [two incoming filters](row_26/incoming.md) before the pulse clears each station. Record [the clock ratio](row_26/interval_gain.md) and [events between two fronts](row_26/shell_events.md) in the two bands in the [release test](row_26/release_count.md). Fix the sampling weights, areal markers and source subtraction independently. The clock and count must answer to the same geometry. Compare the two band means before testing the [absolute scale](row_26/shell_scale.md). If using response order for light, keep the [correlated-field control](row_27/four_signals.md).
+
 ## First exterior comparison
 
 Test the [weighted difference at two radii](row_26/shell_readout.md) on the [same compact pulse](row_26/pulse_curve.md). Keep the 3/8 rim as an independent check apart from the 1/4 and 1/2 pair. Prefer the central quadrature threshold to the [individual mode clicks](row_26/pulse_click.md) for a blank comparison. It supplies both groups frequently. Bound shifts within each group. Independently establish the spherical vacuum constraints or keep the result as a prediction. Use the [overlap window](row_27/pulse_window.md) for clock and bearing. No calibration on release or deflection.

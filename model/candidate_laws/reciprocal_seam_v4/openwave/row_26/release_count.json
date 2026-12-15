@@ -1,0 +1,254 @@
+{
+  "scope": "Static spherical, normalized horizon. Conditional predictions and metric controls. No release used to infer the source.",
+  "incoming_sha256": "36a29e15ff8a57aa7d6a9bea3ef5da5e6ea23f784cef93794eefa207c2e28a77",
+  "bands": [
+    {
+      "radii": [
+        0.25,
+        0.375
+      ],
+      "effective_radius": 0.30618621784789724,
+      "clock_error_gain": 6.875,
+      "count_error_gain": 0.625,
+      "localized": [
+        {
+          "energy": 14.202166297793855,
+          "eta_z": 4.1315392866309395,
+          "eta_k": 15.148977384313445,
+          "eta_inward_mean": 37.872443460783614
+        },
+        {
+          "energy": 28.40433259558771,
+          "eta_z": 8.263078573261879,
+          "eta_k": 30.29795476862689,
+          "eta_inward_mean": 75.74488692156723
+        },
+        {
+          "energy": 20.748883306966835,
+          "eta_z": 6.036038780208536,
+          "eta_k": 22.13214219409796,
+          "eta_inward_mean": 55.33035548524491
+        }
+      ],
+      "unchanged": {
+        "z": 0.0,
+        "k": 0.0,
+        "inward_mean": 0.0
+      },
+      "clock_inside": {
+        "z": 0.0,
+        "k": 0.16666666667873728,
+        "inward_mean": 0.1041666666742108
+      },
+      "ruler_inside": {
+        "z": 0.0,
+        "k": -0.16666666667873728,
+        "inward_mean": -0.1041666666742108
+      },
+      "both_inside": {
+        "z": 0.0,
+        "k": 0.0,
+        "inward_mean": 0.0
+      }
+    },
+    {
+      "radii": [
+        0.375,
+        0.5
+      ],
+      "effective_radius": 0.4330127018922193,
+      "clock_error_gain": 6.0,
+      "count_error_gain": 0.875,
+      "localized": [
+        {
+          "energy": 14.202166297793855,
+          "eta_z": 1.5493272324866023,
+          "eta_k": 11.017438097682506,
+          "eta_inward_mean": 18.936221730391807
+        },
+        {
+          "energy": 28.40433259558771,
+          "eta_z": 3.0986544649732046,
+          "eta_k": 22.034876195365012,
+          "eta_inward_mean": 37.872443460783614
+        },
+        {
+          "energy": 20.748883306966835,
+          "eta_z": 2.2635145425782,
+          "eta_k": 16.096103413889423,
+          "eta_inward_mean": 27.665177742622447
+        }
+      ],
+      "unchanged": {
+        "z": 0.0,
+        "k": 0.0,
+        "inward_mean": 0.0
+      },
+      "clock_inside": {
+        "z": 0.0,
+        "k": 0.16666666668428845,
+        "inward_mean": 0.1458333333487524
+      },
+      "ruler_inside": {
+        "z": 0.0,
+        "k": -0.16666666668428845,
+        "inward_mean": -0.1458333333487524
+      },
+      "both_inside": {
+        "z": 0.0,
+        "k": 0.0,
+        "inward_mean": 0.0
+      }
+    },
+    {
+      "radii": [
+        0.25,
+        0.5
+      ],
+      "effective_radius": 0.3535533905932738,
+      "clock_error_gain": 3.0,
+      "count_error_gain": 0.75,
+      "localized": [
+        {
+          "energy": 14.202166297793855,
+          "eta_z": 5.680866519117542,
+          "eta_k": 15.148977384313445,
+          "eta_inward_mean": 28.404332595587707
+        },
+        {
+          "energy": 28.40433259558771,
+          "eta_z": 11.361733038235084,
+          "eta_k": 30.29795476862689,
+          "eta_inward_mean": 56.808665191175415
+        },
+        {
+          "energy": 20.748883306966835,
+          "eta_z": 8.299553322786736,
+          "eta_k": 22.13214219409796,
+          "eta_inward_mean": 41.49776661393368
+        }
+      ],
+      "unchanged": {
+        "z": 0.0,
+        "k": 0.0,
+        "inward_mean": 0.0
+      },
+      "clock_inside": {
+        "z": 0.0,
+        "k": 0.6666666666631328,
+        "inward_mean": 0.49999999999734956
+      },
+      "ruler_inside": {
+        "z": 0.0,
+        "k": -0.6666666666631328,
+        "inward_mean": -0.49999999999734956
+      },
+      "both_inside": {
+        "z": 0.0,
+        "k": 0.0,
+        "inward_mean": 0.0
+      }
+    },
+    {
+      "radii": [
+        0.2,
+        0.25
+      ],
+      "effective_radius": 0.22360679774997896,
+      "clock_error_gain": 18.750000000000004,
+      "count_error_gain": 0.45,
+      "localized": [
+        {
+          "energy": 14.202166297793855,
+          "eta_z": 3.3434266492723044,
+          "eta_k": 18.49240403358575,
+          "eta_inward_mean": 71.01083148896932
+        },
+        {
+          "energy": 28.40433259558771,
+          "eta_z": 6.686853298544609,
+          "eta_k": 36.9848080671715,
+          "eta_inward_mean": 142.02166297793863
+        },
+        {
+          "energy": 20.748883306966835,
+          "eta_z": 4.8846329451817745,
+          "eta_k": 27.016775139279734,
+          "eta_inward_mean": 103.74441653483416
+        }
+      ],
+      "unchanged": {
+        "z": 0.0,
+        "k": 0.0,
+        "inward_mean": 0.0
+      },
+      "clock_inside": {
+        "z": 0.0,
+        "k": 0.026666666669283346,
+        "inward_mean": 0.012000000001177505
+      },
+      "ruler_inside": {
+        "z": 0.0,
+        "k": -0.026666666669283346,
+        "inward_mean": -0.012000000001177505
+      },
+      "both_inside": {
+        "z": 0.0,
+        "k": 0.0,
+        "inward_mean": 0.0
+      }
+    },
+    {
+      "radii": [
+        0.4,
+        0.5
+      ],
+      "effective_radius": 0.4472135954999579,
+      "clock_error_gain": 7.500000000000002,
+      "count_error_gain": 0.9,
+      "localized": [
+        {
+          "energy": 14.202166297793855,
+          "eta_z": 1.0989771539959516,
+          "eta_k": 10.567088019191855,
+          "eta_inward_mean": 17.752707872242308
+        },
+        {
+          "energy": 28.40433259558771,
+          "eta_z": 2.1979543079919033,
+          "eta_k": 21.13417603838371,
+          "eta_inward_mean": 35.505415744484615
+        },
+        {
+          "energy": 20.748883306966835,
+          "eta_z": 1.6055683511343375,
+          "eta_k": 15.438157222445561,
+          "eta_inward_mean": 25.936104133708536
+        }
+      ],
+      "unchanged": {
+        "z": 0.0,
+        "k": 0.0,
+        "inward_mean": 0.0
+      },
+      "clock_inside": {
+        "z": 0.0,
+        "k": 0.10666666666044967,
+        "inward_mean": 0.0959999999944047
+      },
+      "ruler_inside": {
+        "z": 0.0,
+        "k": -0.10666666666044967,
+        "inward_mean": -0.0959999999944047
+      },
+      "both_inside": {
+        "z": 0.0,
+        "k": 0.0,
+        "inward_mean": 0.0
+      }
+    }
+  ],
+  "recorded_spacing_change": null,
+  "recorded_count_change": null,
+  "measured_gravity": null
+}

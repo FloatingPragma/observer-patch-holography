@@ -4,7 +4,15 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
-## The quickest exterior test
+## Shortest path to the inverse square
+
+[One curvature component](row_26/one_ricci.md) controls the radial change of the inferred force times radius squared. If it has one sign throughout the stationary shell, two matching normalized averages force a pointwise inverse square. A [surveyed ray](row_26/angular_release.md) gives each average. The [shifted causal intervals](row_26/five_centres.md) cancel a varying event density in the local curvature test. Both methods need independently calibrated geometric readings on the same source.
+
+## Predicting free release without an exterior field equation
+
+One [weighted event count and two pulse spacings](row_26/release_count.md) predict mean initial acceleration in a stationary spherical band. [Incoming field measurements](row_26/incoming.md) determine the source in the specified pulse family before the comparison. They obey an inverse square even on a fixed background. [Two detectors](row_27/four_signals.md) can also imitate a change in light paths when their readings are correlated. Independent physical clocks, event coverage and [calibration of the strength](row_26/shell_scale.md) matter.
+
+## Alternative using the spherical vacuum equations
 
 On the [spherical pulse](row_26/shell_readout.md) one weighted difference of the entropy balances eliminates the unknown interior term. The [same field variation](row_26/pulse_curve.md) covers three apertures. An independent survey need only cover the shell between two of them. The [light and clock test](row_27/pulse_window.md) fits the empty interval. The strength, the geometric response and the physical identification of the survey are still open.
 
