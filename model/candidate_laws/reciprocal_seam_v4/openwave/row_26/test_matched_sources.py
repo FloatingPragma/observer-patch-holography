@@ -26,6 +26,25 @@ def test_forecasts_and_one_scalar_control():
     assert x > Fraction(9, 10000)
 
 
+def test_two_variances_predict_both_switches_only_in_the_declared_plane():
+    source = json.loads(m.price.OUT.read_bytes())
+    variance = m.sp.Matrix(source["variance_slopes"])[[0, 2], :]
+    switch = m.sp.Matrix(source["switch_slopes"])[1:, :]
+    rates = variance[:, [0, 2]]
+    held = switch[:, [0, 2]]
+    assert rates.det() == Fraction(-2806403, 2427715584)
+    rule = m.sp.Matrix([[-6407831, -3627673], [1040691, -11236257]]) / 11225612
+    assert rule * rates == held
+    for visit, direction in enumerate(((-52349, 71168), (54119, 70528))):
+        change = m.sp.Matrix(direction) / (8 * sum(map(abs, direction)))
+        assert (rates * change)[visit] == 0
+        assert all(held * change)
+    extra = variance[:, :3].nullspace()[0]
+    extra /= 8 * sum(map(abs, extra))
+    assert not any(variance[:, :3] * extra)
+    assert all(switch[:, :3] * extra)
+
+
 def test_independent_full_triple_reconstruction():
     record = json.loads(m.OUT.read_bytes())
     columns, words, *_ = m.n.basis()
