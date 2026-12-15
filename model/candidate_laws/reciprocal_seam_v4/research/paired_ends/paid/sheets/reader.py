@@ -105,6 +105,10 @@ def price(row):
 
 def fit(frame, records):
     first, second = [price(r) for r in mean(records, (2, 2))]
+    return from_debits(frame, first, second)
+
+
+def from_debits(frame, first, second):
     a, b = [float(np.linalg.norm(kinetic(frame, w)[1])) for w in FIT]
     low, high = frame["speed"]
     dmin, dmax = second[0]-first[1], second[1]-first[0]

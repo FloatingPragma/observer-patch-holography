@@ -6,7 +6,7 @@ import json
 import numpy as np
 
 from ..read import Unresolved
-from . import bench, clocks, delivery, echo, independent, reader
+from . import bench, clocks, delivery, echo, independent, reader, store
 
 
 def run(seed=bench.SEED, raw=False):
@@ -42,8 +42,12 @@ def run(seed=bench.SEED, raw=False):
             continue
         data = delivery.records(array, rng, side)
         bank["signature"] = delivery.infer(data, bank["frame"], bank["fit"])
+        check, gates = store.replay(array, np.random.default_rng([seed, 22+side]),
+                                    side, bank["frame"])
+        bank["store"] = check
         if raw:
             bank["signature"]["records"] = data
+            bank["store"]["records"] = gates
         if label == "L":
             bank["echo"] = echo.infer(wave, bank["frame"])
             if raw:

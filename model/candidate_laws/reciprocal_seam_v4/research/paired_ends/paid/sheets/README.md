@@ -238,6 +238,43 @@ An inferred fee outside the stated interval independently
 rejects R for the first two changes and L for the last.
 The table keeps the extrapolated tests on those banks.
 
+### Can identical clocks hide different work?
+
+**Yes.** The [folded line comparison](../../../../openwave/row_23/price_cycle.md)
+on the registered two-lower stock motivates a control on
+this guide. Add 2π times the sign of the free generator
+per single count, keeping the charge fee fixed. This
+spectral change need not be local. All integer-count
+propagators and spectral projectors agree. Each added
+particle or vacancy costs an extra 2πT in work units.
+The periodic scores F(u) and F(u) exp(iu) are unchanged.
+An absolute energy store need not agree. The work bound
+for the ordinary switch also need not hold on this control.
+
+On fresh copies [ask the store](store.py) whether a signed
+transfer spent between zero and one radian per T. Ask
+separately whether it passed that gate and its debit
+exceeded an independent uniform threshold on [0,1].
+Take the ratio of these joint rates. The pointer support
+lies entirely inside or outside the gate on each line.
+Symmetry of the pointer gives the selected mean without
+a periodic frequency filter. The gate is fixed in work
+units and covers the isolated line on all three ordinary
+settings. Use 100 and 111 for the fit and 000 for its test.
+
+| Bank | Rest price from the two debits | Predicted debit at rest | Direct reading |
+| --- | ---: | ---: | ---: |
+| L | .29434 to .29475 | .38446 to .38463 | .38453 to .38457 |
+| R | .29437 to .29473 | .20447 to .20463 | .20453 to .20457 |
+
+Over .0059 of all attempts pass in every ordinary setting.
+After the spectral change each joint pass probability
+is below 9.1 × 10⁻⁸ at the stated precision. This separates
+the two generators using the physical assumption that the
+store pays unwrapped energy. Stroboscopic readings alone
+cannot establish that assumption. Neither the work unit
+nor the charged generator transfers to the registered stock.
+
 ### Can one weigh without assuming the neutral speed?
 
 A [separate comparison](independent.py) takes fresh counts

@@ -248,3 +248,27 @@ def test_joint_budget(panels):
         return 0
 
     assert 65000 < count(panels) <= 65536
+
+
+def test_unwrapped_work_and_identical_integer_propagators(panels):
+    from . import store
+
+    for label, panel in panels["common"].items():
+        check = panel["store"]
+        assert check["agrees"] and check["lifted_maximum"] < 9.1e-8
+        assert intersects(check["rest"], panel["independent"]["rest"])
+        assert intersects(check["rest"], panel["fit"]["rest"])
+        assert intersects(check["stationary"], panel["measured"][0][0])
+        with pytest.raises(Unresolved):
+            store.infer(check["records"]["shifted"], panel["frame"])
+        side = 1 if label == "L" else -1
+        for word in (*FIT, HELD[0]):
+            _, weight, energy, rest, _ = bench.bands(bench.Array(), word, "common")
+            debit = energy+side*bench.Array().fee
+            moved = debit+store.LIFT
+            np.testing.assert_allclose(np.exp(1j*debit/T), np.exp(1j*moved/T), atol=1e-14)
+            np.testing.assert_allclose(bench.meter(debit)[1], bench.meter(moved)[1],
+                                       rtol=0, atol=1e-11)
+            mass = weight*(1+rest/energy)/2
+            assert np.sum(mass[debit < 1]) > .0059 and not np.any(moved < 1)
+            assert np.sum(mass[debit < 1]) == pytest.approx(mass.ravel()[np.argmin(energy)])
