@@ -151,3 +151,7 @@ source with its electric copy. An exchange in a freely evolving
 superposition also has interference terms. Replacing it by a
 fresh global minimum after every move would discard precisely
 the contribution measured here.
+
+The [delayed response](PULSE.md) recovers the same voltage
+and transfer correction from the receiving link's own field
+reports after one local move.

@@ -9,7 +9,8 @@ The price of an isolated electron remains open.
 
 [Design](PLAN.md) · [Source](source.py) · [Returns](fringes.py) ·
 [Sampling](sampling.py) · [Tests](test_source.py) ·
-[Stationary lines](LINES.md) · [Field work](FIELD.md)
+[Stationary lines](LINES.md) · [Field work](FIELD.md) ·
+[Local voltage test](PULSE.md)
 
 ## A separate reversible source
 
@@ -183,5 +184,6 @@ python -B -m "$m.stationary"
 python -B -m "$m.separation"
 python -B -m "$m.loops"
 python -B -m "$m.recoil"
+python -B -m "$m.pulse"
 python -B -W error -m pytest -q -p no:cacheprovider --pyargs "$m"
 ```
