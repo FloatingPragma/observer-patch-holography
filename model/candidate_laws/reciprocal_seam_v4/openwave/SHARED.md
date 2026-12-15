@@ -1,6 +1,10 @@
 # Which readings constrain one v4 rule?
 
-14 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
+15 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
+
+**What fixes the local source?** The [signed wave response](row_26/pair_ruler.md) and the [two three-colour comparisons](row_26/pair_extension.md) select one local mean energy within the stated class. [Balance and local boundary records](row_26/pair_pressure.md) then fix the longitudinal stress. The [area examples](row_26/pair_area.md) agree on the wave while disagreeing on the rates that calibrated clocks would record. A [delayed impulse reading](row_26/work_echo.md) also separates spectral work from pressure.
+
+**How much of a moving group persists?** Two early sweeps and an independent [overlap comparison](row_13/short_selection.md) bound the probability of three tags together with rejection of every contiguous singlet division, at any chosen late stop. A [charged-guide comparison](row_23/cell_kick.md) reverses a measured pitch through zero. The missing recoil of the support affects what momentum that pitch represents.
 
 **Which assumptions survive a change of detector?** On the [twelve-place release](row_13/span_window.md), two terminal stops suffice to exclude indefinite confinement of the mobile nine to a moving ten-place interval. A bound object can still have tails. On the [eleven encounter ports](row_23/order_ports.md), keeping only one port makes the exchange appear to vary with frequency. A joint measurement finds a constant contact amplitude and predicts the return of the two charges in a specified order.
 

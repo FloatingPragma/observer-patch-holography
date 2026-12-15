@@ -4,6 +4,16 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## What has been proved about the source?
+
+**The six holders can recover a wave equation and a conserved source from separate records.** On 288–291–290–481–483–480, two colour changes cancel exactly on a [shared active contact](row_26/pair_increment.md). A [phase comparison](row_26/pair_sign.md) gives its orientation. The resulting [wave action](row_26/pair_ruler.md) predicts every launch column through eight visits. Its conserved charge agrees with the independently read total on any one-marker launch. The [local boundary correction](row_26/pair_flux.md) vanishes on four stationary changes. All twelve regional entropy slopes agree in the registered comparison units.
+
+**Two additional preparations are enough to determine the extension to three colours.** Keep the same local rule at each interior triple, impose common colour symmetry and zero on the blank, and allow separate end readings. The [two conservation checks](row_26/pair_extension.md) then select the local energy scores even outside the marker sector. [Closed boundaries, local momentum, symmetry and balance](row_26/pair_pressure.md) fix the longitudinal currents and pressure. In that class the sitewise trace follows. [A different local assignment](row_26/pair_stress.md) shows why sharing the total alone is insufficient.
+
+**A proper duration is the next independent test.** On the same preparation measure the rate at 291 relative to 288 with an independently calibrated clock. In a [static tube comparison](row_26/pair_area.md), rates .9377, 1 and 1.0586 distinguish three examples with fixed volume and identical pulse data. The entire lapse profile, a volume standard and an end condition would fix relative areas within that model. A [second preparation of the same six amplitudes](row_26/pair_modes.md) cannot supply a second scalar mass under the stated assumptions. [Local phase controls](row_26/pair_phase.md) resolve a different, alternating change.
+
+For the gravity inference, establish that physical variations of the agreed geometry couple to that same source. The central response to inner should be twice the response to middle. Test it using calibrated work, with clock and area units fixed separately. The wave observations allow both signs of the area change. They establish neither fixed-volume stationarity nor the unfitted gravitational strength. No prediction for light or free fall follows yet.
+
 ## Can a change in clock rate masquerade as a change of volume?
 
 **Light alone can miss a change in proper volume.** Two [static spherical examples](row_26/timelike_volume.md) return the same light times and angles despite a 22% difference in volume at the same rim radius. Adding a fixed-mass body at 1/√2 of light speed separates them. [Four launch directions](row_26/timelike_sampling.md) suffice under the two specified ray models. This comparison uses one rim clock. The first-order shape test only needs the two average angles after setting the speeds.
