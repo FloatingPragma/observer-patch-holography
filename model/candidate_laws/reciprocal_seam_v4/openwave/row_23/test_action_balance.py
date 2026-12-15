@@ -8,6 +8,15 @@ from . import action_balance as b
 from . import action_bank as bank
 
 
+def check_saved_readings(actual, saved):
+    # The 589816-sweep mean delay converts a 1e-14 platform difference in
+    # a Schur gap into ~6e-9 radians. Compare the complex line as a whole:
+    # a tiny rotation moves the weak quadrature in proportion to the strong one.
+    np.testing.assert_allclose(
+        b.g.edge.decode(actual), b.g.edge.decode(saved), rtol=1e-8, atol=1e-13
+    )
+
+
 def test_single_port_sign_and_commutator():
     # Cover arbitrary coherences, including between the two nonzero outcomes.
     x = np.array([-1.0, 0, 1])
@@ -27,6 +36,7 @@ def test_price_to_mode_comparison():
     assert data["manifest_sha256"] == saved["manifest_sha256"]
     assert list(data["port"]) == saved["port"] == [2964, 2996]
     assert data["reflection"] == [1, 1, 1]
+    assert data["n_uniform"] == saved["n_uniform"] == [18, 65536]
     h, x, w, u, _ = b.apparatus()
     powers = abs(u.conj().T @ (x[:, None] * u)) ** 2
     gap = w[None, :] - w[:, None]
@@ -50,7 +60,7 @@ def test_price_to_mode_comparison():
     for row, old in zip(data["weights"], saved["weights"], strict=True):
         beta = row["price_weight"]
         np.testing.assert_allclose(beta, old["price_weight"], atol=1e-9)
-        np.testing.assert_allclose(row["readings"], old["readings"], atol=1e-13)
+        check_saved_readings(row["readings"], old["readings"])
         weights = np.exp(-beta * values.real) @ joint
         independent = [powers[i, j] * weights[[i, j]] for i, j, _ in b.LINES]
         np.testing.assert_allclose(row["opposite_weights"], independent, atol=1e-13)
@@ -63,9 +73,7 @@ def test_price_to_mode_comparison():
     assert abs(cross["log_ratios"][-1]) < 1e-9
     assert 2.58 < cross["price_weight"] < 2.59
     sharp = data["sharp_lowest"]
-    np.testing.assert_allclose(
-        sharp["readings"], saved["sharp_lowest"]["readings"], atol=1e-13
-    )
+    check_saved_readings(sharp["readings"], saved["sharp_lowest"]["readings"])
     assert sharp["log_ratios"][0] < -0.22
     raw = b.g.edge.decode(sharp["readings"])
     ref = b.g.edge.decode(data["weights"][0]["readings"])

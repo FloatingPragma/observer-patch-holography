@@ -6,6 +6,12 @@
 
 ## First test on a common source
 
+**First check the [reference-only comparison](row_26/blank_capacity.md).** For fixed local surveys use the two parity answers to form disjoint groups. Require equal mean proper volumes and a selected minus remaining area of ln(3)/20 in entropy units. Compare a held drive. If external information matters, keep the full matched surveys below.
+
+**Use the [two-detector test](row_26/physical_balance.md).** On the two prepared regions, preselect a [rim survey](row_26/rim_balance.md) or a [signed wave comparison](row_26/proper_trace.md). Hold the boundary rule fixed, including membership and proper timing. At stationary volume, the two area changes in entropy units must be +.00244084 and −.00244084 per unit of the opposite drive. Require each of the two single-end nulls too. The electric return on extra probe copies is an independent source check. The [original electric field](row_26/field_survey.md) cannot supply this proper survey on any of the tested write histories.
+
+For a compact source with a static exterior reserve the [second landing direction](row_26/radial_beam.md) as a prediction. Establish the permitted radial variation independently. If it can oscillate, use [additional angles or a profile bound](row_26/angle_completeness.md). A fitted coupling would lose the strength prediction.
+
 Use the [five-write preparation](row_26/simple_screen.md) for the shortest colour check. Use the [repeating preparation](row_26/nested_screen.md) to vary the two ends independently. Keep each holder's marks, the comparison algebra and the region identification fixed before reading the changes.
 
 1. At G and B measure the two [switch rates](row_26/price_noise.md). On matched fresh copies use the [terminal words](row_26/matched_sources.md) and [one-ray returns](row_27/singlet_tag.md). Hold back the opposite and single-end changes for prediction.
