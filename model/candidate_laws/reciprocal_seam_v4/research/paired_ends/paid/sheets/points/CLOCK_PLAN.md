@@ -7,7 +7,7 @@ scale and exchange from the twelve input rates. Require a unique
 lift of each gap. Apply the same inference to the changed pulse.
 Condition on equal counts, the two colour matchings and the
 eight-pair internal guide. Test whether the inferred exchange
-predicts the point-source room for the rest line and the two
+predicts the point-source rest line and the two
 speeds. Determine which of the changed mechanisms this comparison
 can exclude. Check the absolute store branch against an integer
 phase lift.

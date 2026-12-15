@@ -28,6 +28,11 @@ charge from energy returned to a square on the other sheet.
 The [v4 end receivers](electric/CUT.md) reject independent
 motion at four counts on the registered two-charge path.
 
+The [point measurement](points/README.md) uses local supply
+and pairs of addresses in place of a momentum selector. The
+spectral weights and a [separate pulse calibration](points/CLOCK.md)
+at 1950 give two measurements of the normal period.
+
 ## What is measured?
 
 Use the [filled guide](../packet/WORK.md) with eight
