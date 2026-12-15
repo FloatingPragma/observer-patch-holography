@@ -25,6 +25,12 @@ infer how many directions the response needs. They
 distinguish the two guides while finding the same
 symmetric price.
 
+On the [six-home sign records](ECHO.md), two pairs
+independently recover three response directions.
+The proposed seven-clock test would exclude optical
+planes of any constant curvature if the corresponding
+round trips are established.
+
 On a [separate spherical comparison](RIM.md) a rim
 observer can recover the injected mass from bearings
 and known increments of work. Two angular surveys
