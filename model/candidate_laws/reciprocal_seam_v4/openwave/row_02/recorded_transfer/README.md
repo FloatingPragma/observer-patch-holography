@@ -8,7 +8,7 @@ Each receiver resolves the difference using its own charge reports.
 
 [Forecast recorded before sampling](PLAN.md) · [Experiment](detector.py) ·
 [Reader](read.py) · [Independent checks](test_delivery.py) ·
-[Depth and identification of a signal](depth.md)
+[Depth and identification of a signal](depth.md) · [First response at fixed depth](front.md)
 
 ## 2a · What the six observers do
 
