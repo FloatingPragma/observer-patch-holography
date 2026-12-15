@@ -45,7 +45,7 @@ def support(stock):
     return eye, h, [p[1], p[2], odd(1, 3), chi, alt, eye, p[0], odd(0, 2), odd(0, 3)]
 
 
-def isolate(poly, centre):
+def isolate(poly, centre, *, rounds=165):
     """Opposite signs plus nonzero derivative enclose a simple real root."""
     if centre == 100000:
         assert poly(1).is_zero() and abs(poly.derivative()(1)) > 0
@@ -53,7 +53,7 @@ def isolate(poly, centre):
     a, b = (arb(centre + i) / 100000 for i in (-1, 1))
     lo, hi = (poly(x).real for x in (a, b))
     assert lo * hi < 0
-    for _ in range(165):
+    for _ in range(rounds):
         z = (a + b) / 2
         m = poly(z).real
         assert abs(m) > 0
@@ -70,10 +70,10 @@ def columns(stock, centres):
     return traces(*support(stock), centres)
 
 
-def traces(eye, h, obs, centres):
+def traces(eye, h, obs, centres, *, rounds=165):
     poly = h.charpoly()
     for centre in centres:
-        root = isolate(poly, centre)
+        root = isolate(poly, centre, rounds=rounds)
         # Horner on the divided difference (p(H)-p(root)I)/(H-root I).
         q = eye
         v = acb(1)
