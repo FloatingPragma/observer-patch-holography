@@ -7,6 +7,7 @@ import numpy as np
 from scipy import sparse
 
 from ...dynamics import RATE
+from ..electric_source.source import charge
 from ..port_motion import ports, switch
 
 SIZE = 16
@@ -16,12 +17,10 @@ SEATS = 48
 BITS = tuple(range(5))
 
 
-@lru_cache(maxsize=2)
-def contacts(side):
+@lru_cache(maxsize=4)
+def contacts(q):
     """The angular contact exchanges home and tip within each bank."""
-    if side not in (0, 1):
-        raise ValueError("Choose a receiver")
-    links = ports.links(3 if side else -3)
+    links = ports.links(q)
     blocks = []
     for u in switch.matchings(links):
         m = np.block([[0*u, -u.conj().T], [-u, 0*u]])
@@ -29,14 +28,16 @@ def contacts(side):
     return tuple(blocks)
 
 
-def lanes(side, k, *, reverse=False, parked=False):
+def lanes(side, k, *, reverse=False, parked=False, stock=5):
     """Resolve the single central link in each address. k labels the input wave."""
     eye = np.eye(SEATS)
     if parked:
         return np.array([eye]*16+[-eye]*16)
     z = np.diag(np.repeat([1., -1.], 12))
     phase = np.exp(2j*pi*k/SIZE)
-    result = [np.diag(np.repeat([1., -1.], 24))]*5+list(contacts(side))
+    if side not in (0, 1) or stock not in (1, 2, 3, 5):
+        raise ValueError("Choose a receiver and charged single")
+    result = [np.diag(np.repeat([1., -1.], 24))]*5+list(contacts(charge((-1)**side*stock)))
     for f in (1., -phase):
         gate = np.block([[0*z, f.conjugate()*z], [f*z, 0*z]])
         result.extend([gate]*4+[-gate if reverse else gate])
@@ -54,20 +55,38 @@ def mix(bit):
     return m
 
 
-def edges(gates, twist=1j):
+def rim(q, pole=0):
+    """Five active transport phases in their order around one bearing."""
+    n = ports.bearings()
+    a = ports.links(q)
+    ids = np.flatnonzero(a[pole])
+    v = n[ids[0]]-n[pole]*(n[pole] @ n[ids[0]])
+    angle = np.arctan2(n[ids] @ np.cross(n[pole], v), n[ids] @ v)
+    path = ids[np.argsort(angle)]
+    return a[np.roll(path, -1), path]
+
+
+def edges(gates, twist=None, *, path=None):
     """Forward blocks from hand j to j+1. The reverse is the adjoint."""
-    if abs(abs(twist)-1) > 1e-14:
-        raise ValueError("Expected a unit seam phase")
+    if path is not None:
+        if twist is not None or len(path) != 5 or max(abs(abs(path)-1)) > 1e-14:
+            raise ValueError("Require five unit links in place of a seam phase")
+    else:
+        if twist is None:
+            twist = 1j
+        if abs(abs(twist)-1) > 1e-14:
+            raise ValueError("Expected a unit seam phase")
     single = sparse.eye(WIDTH*SEATS, format="csr")
     for j, bit in enumerate(BITS+BITS[::-1]):
         yield sparse.kron(mix(bit), sparse.eye(SEATS), format="csr")
         if j == 4:
-            yield sparse.block_diag([sparse.csr_matrix(u) for u in gates], format="csr")
+            gate = sparse.block_diag([sparse.csr_matrix(u) for u in gates], format="csr")
+            yield gate if path is None else path[j]*gate
         elif j == 9:
             sign = np.where(np.arange(WIDTH*SEATS) < SEATS, 1., -1.)
-            yield sparse.diags(twist*sign, format="csr")
+            yield sparse.diags((twist if path is None else 1.)*sign, format="csr")
         else:
-            yield single
+            yield path[j]*single if path is not None and j < 5 else single
 
 
 def generator(blocks):
@@ -96,7 +115,7 @@ def branches(gates, y, twist=1j):
     if abs(prob.sum()-1) > 1e-12 or np.max(abs(value)) >= 1:
         raise ValueError("Invalid launch or degenerate return")
     for x, w, v, output in zip(value, prob, basis.T, projected, strict=True):
-        if w < 1e-28:
+        if w == 0:
             continue
         for sign in (-1, 1):
             turn = twist*(x+sign*1j*sqrt(1-x*x))

@@ -33,6 +33,6 @@ def binomial(rng, probability):
 def multinomial(rng, probabilities):
     """Include the complementary output in the last bin."""
     p = np.array(probabilities)
-    if np.min(p) < 0 or np.sum(p) > 1+1e-12:
+    if not np.all(np.isfinite(p)) or np.min(p) < 0 or np.sum(p) > 1+1e-12:
         raise ValueError("Incomplete outcome law")
     return rng.multinomial(TRIALS, [*p, max(0., 1-sum(p))]).tolist()

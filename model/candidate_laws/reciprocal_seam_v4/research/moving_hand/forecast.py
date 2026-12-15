@@ -30,6 +30,7 @@ def read(tag, bearings):
     gain = [(turns*pi-p)/LONG for p in reversed(fine)]
     if not coarse[0] <= gain[0] <= gain[1] <= coarse[1]:
         raise ValueError("Inconsistent clocks")
+    interval(bearings[-1])
     ordered = sorted(interval(k) for k in bearings[:12])
     p, q = ordered[-1], ordered[-2]
     if q[0] <= 0 or p[0] <= q[1]:

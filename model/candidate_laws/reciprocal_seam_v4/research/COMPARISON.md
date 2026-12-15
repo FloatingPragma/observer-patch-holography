@@ -4,6 +4,13 @@
 
 ## Which charge readings survive a change of apparatus?
 
+**[What does the moving controller cost?](moving_hand/README.md)**
+With equal positive exchanges, two clocks and a work meter
+resolve about 1.253 millionths of a phase unit per count
+above matched storage. The supply field reverses the order
+of two charge prices. Three travelling waves exclude a common
+speed in the squared-chord test at every nonnegative rest offset.
+
 **[Can bearings and a colour signal predict a charged price?](fixed_flight/README.md)**
 Two bearing rates and the neutral range distribution predict
 .11606 to .11852 phase units at equal angular and bridge
