@@ -137,13 +137,13 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. The supplied charge map gives −⅓ and +⅔ on prepared triples. Derive those charges independently and test confinement. [Evidence](openwave/row_12/README.md) · Expected 🚧 |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. A beat after release measures the cost of changing relative positions. Establish binding and identity throughout free evolution. [Evidence](openwave/row_13/gap_fringe.md) · Expected ⚠️ |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Over seven stops the mean probability of three widely separated packed triples stays below half. Resolve wider breakup and establish both identities and the binding threshold. [Evidence](openwave/row_13/three_returns.md) · Expected ⚠️ |
 | [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. The central charge depends on the outer order at fixed middle charge. Test the isolated profile and establish the mass ordering. [Evidence](openwave/row_14/position_work.md) · Expected ⚠️ |
 | [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. Changing the companion changes the energy difference. The free beat fixes relative costs. Isolate both bodies and predict their rest masses on one calibrated scale. [Evidence](openwave/row_15/README.md) · Expected 🚧 |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
 | [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) |  |
 | [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) |  |
-| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. Recording a shared comparison changes work at fixed electric readings. Derive the excess attraction and its galactic profile without fitting either. [Evidence](openwave/row_19/shared.md) · Expected 🚧 |
+| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. Sharing records changes work. The proposed scalar gain alone cannot bend light. Derive the excess attraction and lensing profile without fitting either. [Evidence](openwave/row_28/affine_patch.md) · Expected 🚧 |
 
 ### FORCES
 
@@ -152,12 +152,12 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) |  |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) |  |
 | [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Open**. Changing the incoming field can erase the linear increase in electric energy. Measure colour confinement with independently calibrated work and distance. [Evidence](openwave/row_22/README.md) · Expected 🚧 |
-| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Tripling the applied wave number leaves the measured contact at 1/108. Calibrate momentum transfer and test running and the lightest charged threshold. [Evidence](openwave/row_23/spatial_vertex.md) · Expected 🚧 |
+| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. A recoil calibration predicts 56 first arrivals along one path. Identify physical momentum transfer, then test running and the lightest charged threshold. [Evidence](openwave/row_23/price_distance.md) · Expected 🚧 |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A pre-existing neutral can mimic a decay signal. Track a muon through decay and identify the electron and newly produced neutrals. [Evidence](openwave/row_24/README.md) · Expected 🚧 |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. At a prepared minimum, action and a measured probability predict the entropy slope. Identify regional stress and proper area, then derive inverse-square attraction without fitting G. [Evidence](openwave/row_26/frame_entropy.md) · Expected 🚧 |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Two instruments agree on preparation distances. Distinct geometries predict different echo times. Calibrate the paths and predict bending and a clock shift or delay together. [Evidence](openwave/row_27/conformal_echo.md) · Expected 🚧 |
-| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. The recorded timings leave the horizon scale undetermined. Establish a physical horizon independently and predict the cosmological constant without fitting it. [Evidence](openwave/row_28/static_marks.md) · Expected 🚧 |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Returns fail to select the prepared entropy reference. Identify stress and the whole boundary at fixed volume. Derive inverse-square attraction without fitting its strength. [Evidence](openwave/row_26/return_frame.md) · Expected 🚧 |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. A spreading packet mimics reversals at two taps. Scalar gain preserves light paths. Track one source and predict bending with a clock shift or delay. [Evidence](openwave/row_27/free_pilot.md) · Expected 🚧 |
+| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. Ten comparisons recover a conditional de Sitter metric. Two material detectors fail its field test. Identify the physical horizon and predict the cosmological constant without fitting it. [Evidence](openwave/row_28/ten_rays.md) · Expected 🚧 |
 
 ### WAVES + QUANTUM EMERGENCE
 
