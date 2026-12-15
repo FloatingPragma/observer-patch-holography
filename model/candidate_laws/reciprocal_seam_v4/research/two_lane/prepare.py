@@ -17,10 +17,16 @@ def taps(n):
                      for j in range(n+1)])
 
 
-class Fill:
-    def __init__(self, h, n=ORDER):
-        self.free = h-3*RATE*np.eye(len(h))
-        self.sign = guide.GAMMA
+class ReflectedFill:
+    """Prepare from an orthonormal basis of the positive reversal ports."""
+
+    def __init__(self, free, sign, occupied, n):
+        self.free, self.sign = free, sign
+        eye = np.eye(len(free))
+        if (occupied.shape != (len(free), len(free)//2)
+                or np.linalg.norm(2*occupied @ occupied.conj().T-eye-sign) > 1e-12
+                or np.linalg.norm(sign @ sign-eye) > 1e-12):
+            raise ValueError("Invalid reversal ports")
         if np.linalg.norm(self.free @ self.sign+self.sign @ self.free) > 1e-12:
             raise ValueError("An uncompensated field spoils the reversal")
         u = expm(-1j*self.free)
@@ -39,7 +45,7 @@ class Fill:
         self.origin = np.eye(len(self.paths))[0]
         v = np.sqrt(np.r_[weights, tail, tail])-self.origin
         self.mix = np.eye(len(v))-2*np.outer(v, v)/(v @ v)
-        self.initial = self.origin[:, None, None]*eye[:, np.diag(self.sign) > 0]
+        self.initial = self.origin[:, None, None]*occupied
 
     def split(self, x):
         return (self.mix @ x.reshape(len(self.mix), -1)).reshape(x.shape)
@@ -72,3 +78,9 @@ class Fill:
         return a @ a.conj().T, dict(paths=len(y), stocks=a.shape[1], reverse=reverse,
                                     orthogonal=orthogonal, leak=float(np.linalg.norm(y[1:])**2),
                                     work=float(np.vdot(a, self.free @ a).real))
+
+
+class Fill(ReflectedFill):
+    def __init__(self, h, n=ORDER):
+        eye = np.eye(len(h))
+        super().__init__(h-3*RATE*eye, guide.GAMMA, eye[:, np.diag(guide.GAMMA) > 0], n)
