@@ -6,6 +6,10 @@
 
 ## Which observations could settle OW-26?
 
+**Start with the [two independent entropy responses](row_26/matched_sources.md).** On repeated, prepared copies G and B each compare two local exchange records. Either group can change alone while every unprobed pair keeps the same distribution. The [finite entropy balance](row_26/nested_screen.md) holds on both groups. If that balance applies to their proper boundaries, no single smooth number can supply both areas and both volumes. A single field can still give distinct readings at different places.
+
+The [connected boundaries](row_26/overlap_cuts.md) reject every tested additive colour total. [Individual class reports](row_26/class_screen.md) pass that narrower inequality and predict a [specific exit fraction](row_26/interface_exits.md) if they give the ordinary areas. A [positive cut with free offsets](row_26/hub_cuts.md) can reproduce all local slopes by construction. The decisive measurement needs independently located regions. At the same visits, [local waiting statistics](row_27/singlet_clock.md) change while the first possible arrival stays fixed.
+
 **One shell gives a test of both gravity rows.** The [change of volume and the mean bend at tangency](row_26/section_rays.md) determine the mean change of free release. The full directional survey predicts what neighbouring observers should record about the same signal's bearing and frequency. Three controls give identical perpendicular light-pencil readings but opposite or zero pull at the same radius. An independent volume survey resolves them.
 
 On the registered material, [two records at H](row_26/temporal_edge.md) give a stationary information comparison with a calibrated reset. At the same entropy and active price the [following exchange](row_26/signed_reply.md) has two opposite responses. The [six-length survey](row_26/frame_average.md) stays fixed. Those readings cannot supply the changing proper boundary in the proof.

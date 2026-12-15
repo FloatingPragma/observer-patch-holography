@@ -1,0 +1,149 @@
+{
+  "scope": "Simulated nine-holder singlet, prepared for a repeated sweep. No inferred proper areas.",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "run": "level202-r3000",
+  "holders": {
+    "A": 1549354427,
+    "B": 1549354425,
+    "C": 1549354378,
+    "D": 1549354381,
+    "E": 1549354383,
+    "F": 1549354430,
+    "G": 1549354373,
+    "H": 1549354375,
+    "I": 1549354418
+  },
+  "visit_order": [
+    "DG",
+    "GH",
+    "GI",
+    "BC",
+    "CD",
+    "BF",
+    "DE",
+    "AB"
+  ],
+  "singlet_dimension": 42,
+  "all_pair_marginals_unchanged_per_stop": 36,
+  "initial_odd_on_selected_pairs": [
+    [
+      "DG",
+      0.5441161069
+    ],
+    [
+      "GH",
+      0.3333333333
+    ],
+    [
+      "GI",
+      0.3333333333
+    ],
+    [
+      "BC",
+      0.4624548057
+    ],
+    [
+      "CD",
+      0.4452837449
+    ],
+    [
+      "BF",
+      0.3333333333
+    ],
+    [
+      "DE",
+      0.3583427494
+    ],
+    [
+      "AB",
+      0.3333333333
+    ]
+  ],
+  "regions": {
+    "GHI": {
+      "cycle_slope": "-449/9408",
+      "equal_three_slope": "-449/94080",
+      "switch_slope": "449/18816",
+      "remote_hit_slope": "-449/62720",
+      "edge_slope_nats": 0.029530817661,
+      "panels": [
+        {
+          "drive": "-1/8",
+          "all_same": "252227/2257920",
+          "price_change_probability": "199357/451584",
+          "sector_weights": [
+            "26435/677376",
+            "199357/338688",
+            "252227/677376"
+          ],
+          "edge_change_nats": -0.003691352208
+        },
+        {
+          "drive": "0",
+          "all_same": "1/9",
+          "price_change_probability": "4/9",
+          "sector_weights": [
+            "1/27",
+            "16/27",
+            "10/27"
+          ],
+          "edge_change_nats": -0.0
+        },
+        {
+          "drive": "1/8",
+          "all_same": "249533/2257920",
+          "price_change_probability": "202051/451584",
+          "sector_weights": [
+            "23741/677376",
+            "202051/338688",
+            "249533/677376"
+          ],
+          "edge_change_nats": 0.003691352208
+        }
+      ]
+    },
+    "BFA": {
+      "cycle_slope": "-701/9408",
+      "equal_three_slope": "-701/94080",
+      "switch_slope": "701/18816",
+      "remote_hit_slope": "-701/62720",
+      "edge_slope_nats": 0.046104906861,
+      "panels": [
+        {
+          "drive": "-1/8",
+          "all_same": "252983/2257920",
+          "price_change_probability": "198601/451584",
+          "sector_weights": [
+            "27191/677376",
+            "198601/338688",
+            "252983/677376"
+          ],
+          "edge_change_nats": -0.005763113358
+        },
+        {
+          "drive": "0",
+          "all_same": "1/9",
+          "price_change_probability": "4/9",
+          "sector_weights": [
+            "1/27",
+            "16/27",
+            "10/27"
+          ],
+          "edge_change_nats": -0.0
+        },
+        {
+          "drive": "1/8",
+          "all_same": "248777/2257920",
+          "price_change_probability": "202807/451584",
+          "sector_weights": [
+            "22985/677376",
+            "202807/338688",
+            "248777/677376"
+          ],
+          "edge_change_nats": 0.005763113358
+        }
+      ]
+    }
+  }
+}

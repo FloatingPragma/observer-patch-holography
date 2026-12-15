@@ -6,6 +6,14 @@
 
 ## First test on a common source
 
+Use the [five-write preparation](row_26/simple_screen.md) for the shortest colour check. Use the [repeating preparation](row_26/nested_screen.md) to vary the two ends independently. Keep each holder's marks, the comparison algebra and the region identification fixed before reading the changes.
+
+1. At G and B measure the two [switch rates](row_26/price_noise.md). On matched fresh copies use the [terminal words](row_26/matched_sources.md) and [one-ray returns](row_27/singlet_tag.md). Hold back the opposite and single-end changes for prediction.
+2. Identify a common rest section independently. For ordinary interfaces test the [direct exit fraction](row_26/interface_exits.md). Locate each whole boundary with an independent survey. A choice of shapes in flat space also passes the [connected area test](row_26/overlap_cuts.md).
+3. Compare the two area and volume slopes by the [fixed-volume test](row_26/matched_sources.md). Require the same physical stress and independently calibrated coupling for the shell prediction. The [clock comparison](row_27/singlet_clock.md) excludes identifying the fixed pair's modular transport alone with the intervening contact.
+
+### Independent source and release controls
+
 Start with [H's two local readings](row_26/temporal_edge.md) with and without a fresh colour at I. Test the [signed control](row_26/signed_reply.md) on matched copies before interpreting an entropy response. On the ordinary affine sector model the two endpoint settings require η times the whole area change to be −ln(2)/6 at equal proper volume. The six colour lengths are insensitive to this change. Require an independent survey on those same regions.
 
 For the [one-shell experiment](row_26/section_rays.md) freeze the area calibration on a different measurement. On the weighed field compare the normalized volume response with the paired entropy and the mean grazing bend with three times that response. Keep the frequency and bearing measurements for prediction. Only transfer either result to the other experiment after identifying a common source and geometry.
