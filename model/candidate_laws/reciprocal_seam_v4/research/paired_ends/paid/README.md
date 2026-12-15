@@ -12,6 +12,13 @@ to that signal passes the same tests and leaves the
 [Recoil calculation](RECOIL.md) · [Travel test](MOTION.md) ·
 [Free propagation and controls](TRAVEL.md)
 
+A [two-dimensional guide](PLANE.md) gives identical
+answers to the axial and diagonal questions. Six
+[additional settings](GEOMETRY.md) let both receivers
+infer how many directions the response needs. They
+distinguish the two guides while finding the same
+symmetric price.
+
 ## Who measures what?
 
 S connects two neutral supplies A and B to two charged
@@ -84,7 +91,8 @@ assessment.
 
 The first command includes both source designs and all
 controls. The second includes the independent ruler and
-the entry and exit work. The raw output retains the
+the entry and exit work. The third compares the two
+dimensions. The raw output retains the
 attempts, admissions and detector counts. Omit
 `--raw` for the readings alone.
 
@@ -92,5 +100,6 @@ attempts, admissions and detector counts. Omit
 p=model.candidate_laws.reciprocal_seam_v4.research.paired_ends.paid
 python -B -m "$p" --raw
 python -B -m "$p.spatial" --raw
+python -B -m "$p.plane" --raw
 python -B -W error -m pytest -q -o consider_namespace_packages=true --pyargs "$p"
 ~~~
