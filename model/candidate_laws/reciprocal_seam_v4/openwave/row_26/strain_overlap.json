@@ -1,0 +1,618 @@
+{
+  "chart": {
+    "level": 4,
+    "manifest_sha256": "c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6",
+    "archive_sha256": "bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593",
+    "holders": [
+      288,
+      291,
+      290,
+      481,
+      483,
+      480
+    ],
+    "priorities": [
+      22,
+      21,
+      24,
+      1,
+      2
+    ],
+    "bridges": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "field": [
+      1,
+      2,
+      3,
+      4,
+      -1
+    ],
+    "sum_squares": 85,
+    "positive": [
+      288,
+      290,
+      291,
+      480,
+      481,
+      483
+    ],
+    "negative": [
+      401,
+      494
+    ],
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "run_index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+  },
+  "impulse_sha256": "2092f304f1e37f2cdf57d02a4b1ebb398a225e658c85fa920ec364fd00ef5559",
+  "denominator": 6144,
+  "fields": "All trial values are numerators. Routes start on 12, then 23 respectively. Held and route entries are match probabilities. Null means wait. Restored Q uses A before and after.",
+  "trials": {
+    "dephased": {
+      "routes": [
+        {
+          "held": [
+            2560,
+            2560,
+            null,
+            2560,
+            2560
+          ],
+          "route": [
+            2560,
+            2560,
+            2560,
+            2560,
+            2560
+          ],
+          "excess": 1024,
+          "active": 1024,
+          "q": 3072,
+          "later": 3072,
+          "pressure": 1024
+        },
+        {
+          "held": [
+            2560,
+            2560,
+            null,
+            2560,
+            2560
+          ],
+          "route": [
+            2560,
+            2560,
+            2560,
+            2560,
+            2560
+          ],
+          "excess": 1024,
+          "active": 1024,
+          "q": 3072,
+          "later": 3072,
+          "pressure": 1024
+        }
+      ],
+      "separated_match": 2560,
+      "restored_Q_A": [
+        16384,
+        16384
+      ]
+    },
+    "outer": {
+      "routes": [
+        {
+          "held": [
+            2560,
+            2560,
+            null,
+            2560,
+            2560
+          ],
+          "route": [
+            2560,
+            2560,
+            2304,
+            2560,
+            2560
+          ],
+          "excess": 1536,
+          "active": 1024,
+          "q": 3584,
+          "later": 3584,
+          "pressure": 1536
+        },
+        {
+          "held": [
+            2560,
+            2560,
+            null,
+            2560,
+            2560
+          ],
+          "route": [
+            2560,
+            2560,
+            2304,
+            2560,
+            2560
+          ],
+          "excess": 1536,
+          "active": 1024,
+          "q": 3584,
+          "later": 3584,
+          "pressure": 1536
+        }
+      ],
+      "separated_match": 2304,
+      "restored_Q_A": [
+        21504,
+        20480
+      ]
+    },
+    "middle": {
+      "routes": [
+        {
+          "held": [
+            2304,
+            2304,
+            null,
+            2304,
+            2304
+          ],
+          "route": [
+            2304,
+            2304,
+            2560,
+            2432,
+            2432
+          ],
+          "excess": 512,
+          "active": 1536,
+          "q": 3584,
+          "later": 3584,
+          "pressure": 512
+        },
+        {
+          "held": [
+            2560,
+            2560,
+            null,
+            2560,
+            2560
+          ],
+          "route": [
+            2560,
+            2560,
+            2560,
+            2432,
+            2432
+          ],
+          "excess": 1536,
+          "active": 1024,
+          "q": 3584,
+          "later": 3584,
+          "pressure": 1536
+        }
+      ],
+      "separated_match": 2560,
+      "restored_Q_A": [
+        18432,
+        18944
+      ]
+    },
+    "inner": {
+      "routes": [
+        {
+          "held": [
+            2560,
+            2560,
+            null,
+            2560,
+            2560
+          ],
+          "route": [
+            2560,
+            2560,
+            2560,
+            2304,
+            2304
+          ],
+          "excess": 2048,
+          "active": 1024,
+          "q": 4096,
+          "later": 4096,
+          "pressure": 2048
+        },
+        {
+          "held": [
+            2048,
+            2048,
+            null,
+            2048,
+            2048
+          ],
+          "route": [
+            2048,
+            2048,
+            2560,
+            2304,
+            2304
+          ],
+          "excess": 0,
+          "active": 2048,
+          "q": 4096,
+          "later": 4096,
+          "pressure": 0
+        }
+      ],
+      "separated_match": 2560,
+      "restored_Q_A": [
+        18432,
+        19456
+      ]
+    },
+    "even_inner": {
+      "routes": [
+        {
+          "held": [
+            2560,
+            2560,
+            null,
+            2560,
+            2560
+          ],
+          "route": [
+            2560,
+            2560,
+            2560,
+            2816,
+            2816
+          ],
+          "excess": 0,
+          "active": 1024,
+          "q": 2048,
+          "later": 2048,
+          "pressure": 0
+        },
+        {
+          "held": [
+            3072,
+            3072,
+            null,
+            3072,
+            3072
+          ],
+          "route": [
+            3072,
+            3072,
+            2560,
+            2816,
+            2816
+          ],
+          "excess": 2048,
+          "active": 0,
+          "q": 2048,
+          "later": 2048,
+          "pressure": 2048
+        }
+      ],
+      "separated_match": 2560,
+      "restored_Q_A": [
+        14336,
+        13312
+      ]
+    },
+    "three": {
+      "routes": [
+        {
+          "held": [
+            1536,
+            1536,
+            null,
+            1536,
+            1536
+          ],
+          "route": [
+            1536,
+            1536,
+            1536,
+            2304,
+            2304
+          ],
+          "excess": 0,
+          "active": 3072,
+          "q": 6144,
+          "later": 6144,
+          "pressure": 0
+        },
+        {
+          "held": [
+            3072,
+            3072,
+            null,
+            3072,
+            3072
+          ],
+          "route": [
+            3072,
+            3072,
+            1536,
+            2304,
+            2304
+          ],
+          "excess": 6144,
+          "active": 0,
+          "q": 6144,
+          "later": 6144,
+          "pressure": 6144
+        }
+      ],
+      "separated_match": 1536,
+      "restored_Q_A": [
+        43008,
+        39936
+      ]
+    },
+    "plus": {
+      "routes": [
+        {
+          "held": [
+            2304,
+            2304,
+            null,
+            2304,
+            2304
+          ],
+          "route": [
+            2304,
+            2304,
+            1536,
+            3072,
+            3072
+          ],
+          "excess": 0,
+          "active": 1536,
+          "q": 3072,
+          "later": 3072,
+          "pressure": 0
+        },
+        {
+          "held": [
+            2304,
+            2304,
+            null,
+            2304,
+            2304
+          ],
+          "route": [
+            2304,
+            2304,
+            1536,
+            1536,
+            1536
+          ],
+          "excess": 6144,
+          "active": 1536,
+          "q": 9216,
+          "later": 3072,
+          "pressure": 3072
+        }
+      ],
+      "separated_match": 1536,
+      "restored_Q_A": [
+        15360,
+        18432
+      ]
+    },
+    "minus": {
+      "routes": [
+        {
+          "held": [
+            2304,
+            2304,
+            null,
+            2304,
+            2304
+          ],
+          "route": [
+            2304,
+            2304,
+            1536,
+            1536,
+            1536
+          ],
+          "excess": 6144,
+          "active": 1536,
+          "q": 9216,
+          "later": 3072,
+          "pressure": 3072
+        },
+        {
+          "held": [
+            2304,
+            2304,
+            null,
+            2304,
+            2304
+          ],
+          "route": [
+            2304,
+            2304,
+            1536,
+            3072,
+            3072
+          ],
+          "excess": 0,
+          "active": 1536,
+          "q": 3072,
+          "later": 3072,
+          "pressure": 0
+        }
+      ],
+      "separated_match": 1536,
+      "restored_Q_A": [
+        21504,
+        18432
+      ]
+    },
+    "112311": {
+      "routes": [
+        {
+          "held": [
+            1536,
+            1536,
+            null,
+            1536,
+            1536
+          ],
+          "route": [
+            1536,
+            1536,
+            1536,
+            1536,
+            1536
+          ],
+          "excess": 3072,
+          "active": 3072,
+          "q": 9216,
+          "later": 9216,
+          "pressure": 3072
+        },
+        {
+          "held": [
+            1536,
+            1536,
+            null,
+            1536,
+            1536
+          ],
+          "route": [
+            1536,
+            1536,
+            1536,
+            1536,
+            1536
+          ],
+          "excess": 3072,
+          "active": 3072,
+          "q": 9216,
+          "later": 9216,
+          "pressure": 3072
+        }
+      ],
+      "separated_match": 1536,
+      "restored_Q_A": [
+        30720,
+        30720
+      ]
+    },
+    "111111": {
+      "routes": [
+        {
+          "held": [
+            3072,
+            3072,
+            null,
+            3072,
+            3072
+          ],
+          "route": [
+            3072,
+            3072,
+            3072,
+            3072,
+            3072
+          ],
+          "excess": 0,
+          "active": 0,
+          "q": 0,
+          "later": 0,
+          "pressure": 0
+        },
+        {
+          "held": [
+            3072,
+            3072,
+            null,
+            3072,
+            3072
+          ],
+          "route": [
+            3072,
+            3072,
+            3072,
+            3072,
+            3072
+          ],
+          "excess": 0,
+          "active": 0,
+          "q": 0,
+          "later": 0,
+          "pressure": 0
+        }
+      ],
+      "separated_match": 3072,
+      "restored_Q_A": [
+        0,
+        0
+      ]
+    },
+    "singlet": {
+      "routes": [
+        {
+          "held": [
+            1536,
+            1536,
+            null,
+            1536,
+            1536
+          ],
+          "route": [
+            1536,
+            1536,
+            1536,
+            768,
+            768
+          ],
+          "excess": 6144,
+          "active": 3072,
+          "q": 12288,
+          "later": 12288,
+          "pressure": 6144
+        },
+        {
+          "held": [
+            0,
+            0,
+            null,
+            0,
+            0
+          ],
+          "route": [
+            0,
+            0,
+            1536,
+            768,
+            768
+          ],
+          "excess": 0,
+          "active": 6144,
+          "q": 12288,
+          "later": 12288,
+          "pressure": 0
+        }
+      ],
+      "separated_match": 1536,
+      "restored_Q_A": [
+        55296,
+        58368
+      ]
+    }
+  }
+}
