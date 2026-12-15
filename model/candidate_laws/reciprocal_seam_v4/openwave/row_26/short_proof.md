@@ -2,7 +2,11 @@
 
 **One comparison could set the strength for the entire radiation sector, if the same local response law applies.** The two new results are a two-sided entropy variation on overlapping regions and a conservation argument for why differently directed beams would share a coefficient. The missing observation is on the boundary of the same region. A fixed ruler still permits zero response.
 
-**The shortest route to the specific inverse-square test uses [one empty shell](shell_readout.md).** The [compact pulse](pulse_curve.md) has known energy in the supplied field, and its exterior stays empty long enough for the [two light arrivals](../row_27/pulse_window.md). The two weighted balances need only have the same residual. Their difference fixes one shell volume change. With the three spherical vacuum equations and independently calibrated η this gives the inward acceleration. This limited comparison can proceed before settling the trace response of a particle.
+**For OW-26 in a stationary spherical band, [one curvature component](one_ricci.md) suffices.** An independently calibrated [light path](angular_release.md) or a count between arrivals gives an average. One signed curvature projection and two exact means give the pointwise inverse square. The [five-centre comparison](five_centres.md) cancels smooth density variation. The drive still needs to alter a physical geometric reading with independently fixed strength.
+
+**For the mean pull the [two-signal comparison](release_count.md) only needs the ratio of clock intervals and a weighted count of events.** This identity eliminates the exterior field equations. [Two earlier clock filters](incoming.md) independently give the source energy on the prepared pulse family. Testing two bands cannot resolve every local change.
+
+**Another pointwise route uses [one empty shell](shell_readout.md) and a vacuum theorem.** The [compact pulse](pulse_curve.md) has known energy in the supplied field, and its exterior stays empty long enough for the [two light arrivals](../row_27/pulse_window.md). The two weighted balances need only have the same residual. Their difference fixes one shell volume change. With the three spherical vacuum equations and independently calibrated η this gives the inward acceleration. This limited comparison can proceed before settling the trace response of a particle.
 
 ## What the observers would see
 
