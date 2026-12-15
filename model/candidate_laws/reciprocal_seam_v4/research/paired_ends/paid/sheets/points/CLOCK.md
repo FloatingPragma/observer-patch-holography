@@ -143,5 +143,5 @@ finite spectrum. They are separate from the v4 follow-ups.
 $mod = "model.candidate_laws.reciprocal_seam_v4.research.paired_ends.paid.sheets.points"
 python -m $mod --raw
 python -m "$mod.pulse"
-python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$mod.test_points"
+python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$mod"
 ```

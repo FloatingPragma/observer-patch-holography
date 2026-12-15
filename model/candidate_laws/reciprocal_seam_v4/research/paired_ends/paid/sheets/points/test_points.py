@@ -11,7 +11,7 @@ from ... import spatial
 from ...read import Unresolved, intersects
 from .. import bench
 from . import GRID, PAIRS, Q, SHARED, SIZE, T, TAPS, compare, emitter, pulse, reader as r
-from .__main__ import cases, encode, run
+from .__main__ import cases, encode
 
 
 @pytest.mark.parametrize("side", (1, -1))
@@ -66,11 +66,6 @@ def test_pointer_integrals_and_centre():
             mass = weights*(b-a)/2*np.cos(z*np.pi/2)**2
             total += np.maximum(0, 1-abs(row[:, None]-GRID*(x+bench.WIDTH*z))) @ mass
         np.testing.assert_allclose(total, probabilities, atol=5e-11, rtol=0)
-
-
-@pytest.fixture(scope="module")
-def panels():
-    return run(raw=True)
 
 
 def test_every_used_line_has_its_declared_support(panels):

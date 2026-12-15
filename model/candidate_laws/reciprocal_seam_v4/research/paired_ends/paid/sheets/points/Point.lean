@@ -34,4 +34,12 @@ every linear dependence among the three columns. -/
 theorem commonPhase (a b c x y z s : F) (relation : a*x+b*y+c*z = 0) :
     a*(s*x)+b*(s*y)+c*(s*z) = 0 := by grind
 
+/-- The two equal diagonal contributions and two interfering off-diagonal
+contributions of the opposite momenta. c is the squared parity fraction. -/
+theorem blocked (c phase : F) :
+    16-(2+2+2*c*phase+2*c*phase) = 4*(3-c*phase) := by grind
+
+/-- Sum of the same-address and quarter-wave ratios, multiplied by four. -/
+theorem quarter (c : F) : (3-c)+(3+c) = 6 := by grind
+
 end ReciprocalSeam.Sheets.Point
