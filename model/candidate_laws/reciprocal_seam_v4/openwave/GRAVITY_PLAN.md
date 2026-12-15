@@ -4,6 +4,17 @@
 
 **First target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Decision on the surface and collision results
+
+Use [group 4077605815](row_26/response_ranges.md) as the common source comparison. The moving guide [tests a separate apparatus](row_27/paired_ranges.md). Do not combine their clocks. The [three measured directions](row_27/range_dimension.md) here distinguish preparations. Use the following tests in order.
+
+1. **G1 · Identify events.** Independently establish that the centre and the positive phase preparation label stationary endpoints at optical separation ln 2. Check for three identifiable one-way pulses on the two clocks, or three prompt round trips on the central clock. Keep failures. Calibrate the path, the clock response and all turnaround delays separately. Hold out the [time ratios](row_27/conformal_echo.md) and [two-clock test](row_27/clock_transfer.md). The scheduled stops and chosen field lags cannot supply them.
+2. **G1 and G4 · Identify volume.** Clocks on finitely many stations allow other lapse profiles between them. [Three causal intervals](row_27/count_echo.md) would distinguish the two proposed metrics with a certified event density. Ordinary consultation counts mimic the result. [Causal set theory](https://arxiv.org/abs/1903.11544) motivates the density test. [Small causal diamonds](https://arxiv.org/abs/hep-th/0703098) motivate comparing directions once the volume is known. A four-volume calibration still needs a rest-slice comparison.
+3. **G2 and G3 · Identify the source.** Verify the [orientation and weight](row_26/frame_entropy.md) with independent sign and duration measurements. Hold out a change of weight at fixed response. The next physical premise is that the region and reference used by the observers have the measured modular generator and the matter action gives its stress. The prepared inverse response alone cannot establish this. The [direct detector](row_26/face_meter.md) reads the required local contrasts without assigning any catalogue masses.
+4. **G4–G6 · Predict the change.** Vary that source at independently fixed proper volume and compare the entire boundary. Then use the existing small-ball implication with its error and coupling hypotheses. Neither a vacuum optical test nor a local entropy identity gives the source-dependent deflection and unfitted strength by itself.
+
+The [holographic comparison](row_27/conformal_echo.md#which-holographic-step-can-transfer) specifies which premise the AdS argument uses and why causal diamonds are useful here. The finite entropy relation and propagation tests leave both gravity rows open.
+
 ## Decision on the six-holder comparison
 
 The [entropy dial](row_26/dual_face.md) changes a regional reading and measures two volumes. Four overlapping regions bound the survey volume in the [dual statistical metric](row_26/dual_meter.md). At the reference determinant they satisfy a common positive entropy and area ceiling. The [Lean proof](row_26/ColourBalance.lean) derives the ceiling and volume inequalities from finite comparison formulas. These are results on a chosen measurement protocol. The following controls keep the geometric and stress identifications open.

@@ -1,0 +1,86 @@
+{
+  "group": 4077605815,
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "homes": [
+    1359201938,
+    1359201939,
+    1359201950,
+    1359203431,
+    1359201945,
+    1359203430
+  ],
+  "field_settings": {
+    "0": {
+      "sharp": [
+        0.302183379,
+        0.3130121903,
+        0.0498044841
+      ],
+      "price": [
+        0.074365797,
+        0.5906342564
+      ],
+      "reference": [
+        0.5921144952,
+        0.0745521714,
+        0.3333333333
+      ],
+      "minimum_cost": 0.0880661327,
+      "delayed_aligned_reversed": [
+        0.088066133,
+        0.3552672366
+      ],
+      "delayed_allowance": 1e-05,
+      "collision_distance": 1.036100426,
+      "beta": 4.0138048613,
+      "central_coefficient": -0.8730468274,
+      "weight_for_zero_coefficient": 0.4551459939,
+      "required_edge_ratio_if_cancelled": 2.3941944493,
+      "equal_action_direction": [
+        1.0,
+        -0.1259083708,
+        -0.8740916292
+      ],
+      "equal_action_entropy_slope": -0.7631229237,
+      "checks": 7,
+      "finite_identity_error_below": 1e-10
+    },
+    "-1": {
+      "sharp": [
+        0.313015939,
+        0.3251673015,
+        0.0545042893
+      ],
+      "price": [
+        0.0813382195,
+        0.6113493103
+      ],
+      "reference": [
+        0.588383924,
+        0.0782827427,
+        0.3333333333
+      ],
+      "minimum_cost": 0.0957162015,
+      "delayed_aligned_reversed": [
+        0.0957162011,
+        0.3660754902
+      ],
+      "delayed_allowance": 1e-05,
+      "collision_distance": 1.0085262439,
+      "beta": 3.8056797728,
+      "central_coefficient": -0.8777838932,
+      "weight_for_zero_coefficient": 0.4539715096,
+      "required_edge_ratio_if_cancelled": 2.4055628109,
+      "equal_action_direction": [
+        1.0,
+        -0.1330470455,
+        -0.8669529545
+      ],
+      "equal_action_entropy_slope": -0.7609973396,
+      "checks": 7,
+      "finite_identity_error_below": 1e-10
+    }
+  },
+  "supplied_weight": 0.6666666666666666,
+  "mechanical_reference_selected_by_free_release": null
+}

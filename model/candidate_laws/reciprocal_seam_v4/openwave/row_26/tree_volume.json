@@ -1,0 +1,379 @@
+{
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "catalogue_sha256": {
+    "collective.json": "e048af98dd2c6a7c78dd24956ee67547c4366ae9d2cef8554b99d2bfc7afcabc",
+    "collective-patterns.json": "83da5be14bcc281d3703c7884c29510457f1253e1f915c16c8a2bff3ffc20454"
+  },
+  "index_sha256": "a52a388e12a91b83ca17f46da4700716be957c73cc49d46794ca88ed9e11032b",
+  "orders_sha256": "e296a8f0fc5dd6e1a40520b2167f46900f63e5b1beaf69a53dc6d57951e2ff6a",
+  "excluded": 4721,
+  "fields": {
+    "0": {
+      "totals": {
+        "groups": 134809,
+        "ordered_patterns": 15461,
+        "positive_entropy": 134242,
+        "zero_entropy": 567,
+        "deletions": 426536,
+        "positive_price": 416849,
+        "invisible_to_price": 9687,
+        "all_slots_resolved": 125598,
+        "no_slot_resolved": 195
+      },
+      "by_repairs": {
+        "3": {
+          "groups": 115986,
+          "ordered_patterns": 1040,
+          "positive_entropy": 115422,
+          "zero_entropy": 564,
+          "mean_nats_when_positive": [
+            0.37466887,
+            0.808671547
+          ],
+          "direct_when_positive": [
+            0.306463613,
+            0.758055388
+          ],
+          "entropy_bound_when_positive": [
+            0.593856813,
+            0.863419336
+          ],
+          "min_gram_eigenvalue": 0.250302015,
+          "deletions": 347958,
+          "positive_price": 339749,
+          "invisible_to_price": 8209,
+          "positive_price_in_pi_over_4": [
+            0.124773694,
+            1.5
+          ],
+          "all_slots_resolved": 108165,
+          "no_slot_resolved": 194
+        },
+        "4": {
+          "groups": 16055,
+          "ordered_patterns": 11666,
+          "positive_entropy": 16052,
+          "zero_entropy": 3,
+          "mean_nats_when_positive": [
+            0.281001652,
+            0.829311902
+          ],
+          "direct_when_positive": [
+            0.17140112,
+            0.759459661
+          ],
+          "entropy_bound_when_positive": [
+            0.480399339,
+            0.876757891
+          ],
+          "min_gram_eigenvalue": 0.187802051,
+          "deletions": 64220,
+          "positive_price": 62966,
+          "invisible_to_price": 1254,
+          "positive_price_in_pi_over_4": [
+            0.062499954,
+            1.750150962
+          ],
+          "all_slots_resolved": 14872,
+          "no_slot_resolved": 1
+        },
+        "5": {
+          "groups": 2333,
+          "ordered_patterns": 2320,
+          "positive_entropy": 2333,
+          "zero_entropy": 0,
+          "mean_nats_when_positive": [
+            0.224801322,
+            0.851629099
+          ],
+          "direct_when_positive": [
+            0.129986483,
+            0.750301783
+          ],
+          "entropy_bound_when_positive": [
+            0.378441376,
+            0.884949482
+          ],
+          "min_gram_eigenvalue": 0.250302002,
+          "deletions": 11665,
+          "positive_price": 11480,
+          "invisible_to_price": 185,
+          "positive_price_in_pi_over_4": [
+            0.062499954,
+            2.0
+          ],
+          "all_slots_resolved": 2161,
+          "no_slot_resolved": 0
+        },
+        "6": {
+          "groups": 359,
+          "ordered_patterns": 359,
+          "positive_entropy": 359,
+          "zero_entropy": 0,
+          "mean_nats_when_positive": [
+            0.432562091,
+            0.856793351
+          ],
+          "direct_when_positive": [
+            0.10646592,
+            0.530490203
+          ],
+          "entropy_bound_when_positive": [
+            0.306645025,
+            0.696582585
+          ],
+          "min_gram_eigenvalue": 0.250302,
+          "deletions": 2154,
+          "positive_price": 2127,
+          "invisible_to_price": 27,
+          "positive_price_in_pi_over_4": [
+            0.062499954,
+            1.687424496
+          ],
+          "all_slots_resolved": 334,
+          "no_slot_resolved": 0
+        },
+        "7": {
+          "groups": 69,
+          "ordered_patterns": 69,
+          "positive_entropy": 69,
+          "zero_entropy": 0,
+          "mean_nats_when_positive": [
+            0.391282667,
+            0.839694725
+          ],
+          "direct_when_positive": [
+            0.134847489,
+            0.419473717
+          ],
+          "entropy_bound_when_positive": [
+            0.267584429,
+            0.694487008
+          ],
+          "min_gram_eigenvalue": 0.348702682,
+          "deletions": 483,
+          "positive_price": 474,
+          "invisible_to_price": 9,
+          "positive_price_in_pi_over_4": [
+            0.093693367,
+            1.562424542
+          ],
+          "all_slots_resolved": 62,
+          "no_slot_resolved": 0
+        },
+        "8": {
+          "groups": 7,
+          "ordered_patterns": 7,
+          "positive_entropy": 7,
+          "zero_entropy": 0,
+          "mean_nats_when_positive": [
+            0.682583549,
+            0.772666444
+          ],
+          "direct_when_positive": [
+            0.106377973,
+            0.19884367
+          ],
+          "entropy_bound_when_positive": [
+            0.281902273,
+            0.367068034
+          ],
+          "min_gram_eigenvalue": 0.372430166,
+          "deletions": 56,
+          "positive_price": 53,
+          "invisible_to_price": 3,
+          "positive_price_in_pi_over_4": [
+            0.125075435,
+            1.218778226
+          ],
+          "all_slots_resolved": 4,
+          "no_slot_resolved": 0
+        }
+      }
+    },
+    "-1": {
+      "totals": {
+        "groups": 134809,
+        "ordered_patterns": 15461,
+        "positive_entropy": 134242,
+        "zero_entropy": 567,
+        "deletions": 426536,
+        "positive_price": 416849,
+        "invisible_to_price": 9687,
+        "all_slots_resolved": 125598,
+        "no_slot_resolved": 195
+      },
+      "by_repairs": {
+        "3": {
+          "groups": 115986,
+          "ordered_patterns": 1040,
+          "positive_entropy": 115422,
+          "zero_entropy": 564,
+          "mean_nats_when_positive": [
+            0.374570495,
+            0.808671709
+          ],
+          "direct_when_positive": [
+            0.30621704,
+            0.758181218
+          ],
+          "entropy_bound_when_positive": [
+            0.593856683,
+            0.863466683
+          ],
+          "min_gram_eigenvalue": 0.250033555,
+          "deletions": 347958,
+          "positive_price": 339749,
+          "invisible_to_price": 8209,
+          "positive_price_in_pi_over_4": [
+            0.124773672,
+            1.5
+          ],
+          "all_slots_resolved": 108165,
+          "no_slot_resolved": 194
+        },
+        "4": {
+          "groups": 16055,
+          "ordered_patterns": 11666,
+          "positive_entropy": 16052,
+          "zero_entropy": 3,
+          "mean_nats_when_positive": [
+            0.280927871,
+            0.829261933
+          ],
+          "direct_when_positive": [
+            0.171189719,
+            0.759461554
+          ],
+          "entropy_bound_when_positive": [
+            0.480445276,
+            0.876798746
+          ],
+          "min_gram_eigenvalue": 0.187533556,
+          "deletions": 64220,
+          "positive_price": 62966,
+          "invisible_to_price": 1254,
+          "positive_price_in_pi_over_4": [
+            0.062399397,
+            1.750016777
+          ],
+          "all_slots_resolved": 14872,
+          "no_slot_resolved": 1
+        },
+        "5": {
+          "groups": 2333,
+          "ordered_patterns": 2320,
+          "positive_entropy": 2333,
+          "zero_entropy": 0,
+          "mean_nats_when_positive": [
+            0.224919312,
+            0.851540843
+          ],
+          "direct_when_positive": [
+            0.129836934,
+            0.750033552
+          ],
+          "entropy_bound_when_positive": [
+            0.378527051,
+            0.884875126
+          ],
+          "min_gram_eigenvalue": 0.250033555,
+          "deletions": 11665,
+          "positive_price": 11480,
+          "invisible_to_price": 185,
+          "positive_price_in_pi_over_4": [
+            0.062499999,
+            2.0
+          ],
+          "all_slots_resolved": 2161,
+          "no_slot_resolved": 0
+        },
+        "6": {
+          "groups": 359,
+          "ordered_patterns": 359,
+          "positive_entropy": 359,
+          "zero_entropy": 0,
+          "mean_nats_when_positive": [
+            0.432522109,
+            0.856713965
+          ],
+          "direct_when_positive": [
+            0.106331735,
+            0.530561223
+          ],
+          "entropy_bound_when_positive": [
+            0.306721237,
+            0.696616881
+          ],
+          "min_gram_eigenvalue": 0.250033555,
+          "deletions": 2154,
+          "positive_price": 2127,
+          "invisible_to_price": 27,
+          "positive_price_in_pi_over_4": [
+            0.062499999,
+            1.687491611
+          ],
+          "all_slots_resolved": 334,
+          "no_slot_resolved": 0
+        },
+        "7": {
+          "groups": 69,
+          "ordered_patterns": 69,
+          "positive_entropy": 69,
+          "zero_entropy": 0,
+          "mean_nats_when_positive": [
+            0.391261588,
+            0.839607856
+          ],
+          "direct_when_positive": [
+            0.134789691,
+            0.419567338
+          ],
+          "entropy_bound_when_positive": [
+            0.2676648,
+            0.694506599
+          ],
+          "min_gram_eigenvalue": 0.348692789,
+          "deletions": 483,
+          "positive_price": 474,
+          "invisible_to_price": 9,
+          "positive_price_in_pi_over_4": [
+            0.093592815,
+            1.562491612
+          ],
+          "all_slots_resolved": 62,
+          "no_slot_resolved": 0
+        },
+        "8": {
+          "groups": 7,
+          "ordered_patterns": 7,
+          "positive_entropy": 7,
+          "zero_entropy": 0,
+          "mean_nats_when_positive": [
+            0.682591515,
+            0.77265281
+          ],
+          "direct_when_positive": [
+            0.106260022,
+            0.198876112
+          ],
+          "entropy_bound_when_positive": [
+            0.281914825,
+            0.367060325
+          ],
+          "min_gram_eigenvalue": 0.372331442,
+          "deletions": 56,
+          "positive_price": 53,
+          "invisible_to_price": 3,
+          "positive_price_in_pi_over_4": [
+            0.125008388,
+            1.218753145
+          ],
+          "all_slots_resolved": 4,
+          "no_slot_resolved": 0
+        }
+      }
+    }
+  },
+  "absolute_rest_mass": null
+}

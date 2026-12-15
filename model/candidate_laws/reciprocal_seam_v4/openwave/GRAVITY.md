@@ -4,6 +4,14 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## What can two surface measurements settle?
+
+On [seven preparations](row_26/response_ranges.md), a three-home charge comparison after release and a [two-copy exchange](row_26/neutral_collision.md) before release agree on every pair. [Four of the preparations](row_27/range_dimension.md) already distinguish a third direction in both tested metrics. The [surface field calculation](row_27/conformal_echo.md) reproduces the corresponding two-point comparison when supplied with those coordinates. A physical ruler still has to locate events with them.
+
+The same six homes provide a [material comparison](row_26/action_frame.md). Normalizing the distances removes a probability which affects both action and [entropy](row_26/frame_entropy.md). At a supplied minimum the response and that probability together predict the entropy slope. On the [ordinary terminal register](row_26/member_regions.md), entropy can fall while every local response rises. Even [averaging over ages](row_26/aged_signs.md) requires signed coefficients to account for all the reports.
+
+**The next deciding observation is a tagged signal.** For one proposed path, static de Sitter and a flat causal diamond give the same optical separation. They predict 4 and 6.25 for the [four timestamps](row_27/conformal_echo.md). [Three one-way pulses](row_27/clock_transfer.md) give a second comparison. [Counting events](row_27/count_echo.md) requires an independent volume calibration. See the [order of tests](GRAVITY_PLAN.md) before treating any distance as a proper length.
+
 ## What changes when the observers vary entropy?
 
 On the [six-holder experiment](row_26/dual_face.md), the regional entropy rises from .843 to .905 nats at fixed comparison volume. The selected face shrinks under an [inverse response measurement](row_26/dual_meter.md). The [same pattern recurs](row_26/steady_dual.md) on an undisturbed sweep. This is a finite entropy bound on a specified geometry of records. A volume-preserving change of shape accounts for the result in flat space.
