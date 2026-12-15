@@ -84,11 +84,12 @@ theorem premises in the common registry \cite{ophbasis}.
 
 The particle question, for observers who hold only their own records and what they compare
 with their neighbours, is which patterns of those records persist, carry charges and can
-be weighed. Theorems and simulated records answer it as one argument. The finite theorems
-of the flagship \cite{flagship} fix the gauge type of a complete twelve-port response, the
-finite matter image of the five-level code, the protected centre classes and their
-statistics, the whole-unit transfer of charge and the field law of a seam connection; this
-paper adds the persistence of a formed weak pair, the instrument that reads it along its
+be weighed. Theorems and simulated records answer it as one argument. Finite theorems of
+the gauge and carrier papers \cite{ophGauge,ophmicro} fix the gauge type of a complete
+twelve-port response, the finite matter image of the five-level code, the whole-unit
+transfer of charge and the field law of a seam connection; this paper derives the
+protected centre classes and their statistics (Section~\ref{sec:defect-particle-classes})
+and adds the persistence of a formed weak pair, the instrument that reads it along its
 observer's record clock, its reader law inside the quantized seam field, the Gauss law of
 the electric seams, the zero extra binding of three colours and the unreadability of a
 native energy offset.
@@ -463,7 +464,7 @@ paper \cite{ophGauge} proves
 \end{equation}
 because inner rotations fix a centre of dimension at most one and a centre-free
 $\mathfrak{su}(2)^4$ cannot have a one-dimensional fixed space. This is the gauge Lie-type
-theorem of the flagship \cite{flagship}; Lean checks the one-dimensional fixed space
+theorem of the gauge paper \cite{ophGauge}; Lean checks the one-dimensional fixed space
 (\texttt{A5PortModule.finrank\_fixed} \cite{ophrepo}), and the classification of compact
 simple Lie algebras enters as a declared input. Twelve ports alone do not
 imply~\eqref{eq:finite-gauge-type}, and carrier rechartings are distinct from physical
@@ -509,9 +510,9 @@ rotations, since the eleven values $3b-2a$ for $a\le3$ colour and $b\le2$ weak b
 modulo 16 (Lean, \texttt{sector\_charges} and \texttt{sector\_pointer\_injective} in
 \texttt{EventAlgebra.ObserverProtocol} \cite{ophrepo}; entry E15 of~\cite{ldcevidence}). It
 returns representation labels; spin, chirality, family number and species are separate
-measurements \cite{ophGauge}. The finite matter image of the flagship
-\cite{flagship} and the gauge paper \cite{ophGauge} derive the diagonal $\mathbb Z_6$
-quotient and select the displayed exterior mask up to conjugation: among the 1,024 subsets
+measurements \cite{ophGauge}. The finite matter image of the gauge paper
+\cite{ophGauge} derives the diagonal $\mathbb Z_6$
+quotient and selects the displayed exterior mask up to conjugation: among the 1,024 subsets
 of the ten exterior summands, the nonempty selections that hold at most one member of each
 conjugate pair and cancel the four anomaly traces are exactly this fifteen-state mask and
 its conjugate (Lean, \texttt{selection\_unique} in
@@ -698,7 +699,7 @@ is an abelian link field and whose signed collar circulations are local dipoles
 (Section~\ref{sec:rs-census}).
 An electron assignment must connect a charge-sensitive interaction, signed spin reception,
 an exchange test and a recoil on one mass shell to the same excitation. The third row is
-the proposition on smooth effective field descriptions of the flagship \cite{flagship},
+the proposition on smooth effective field descriptions,
 with the rank-three spatial carrier and the causal and count limits of the spacetime paper
 \cite{ophEinstein}; the model supplies the carrier with its rank-three band, the cell
 clock, the causal order of its primary records and a reversible evolution of the electric
@@ -826,13 +827,6 @@ B.\ M\"uller et al.,
 \emph{Observer Patch Holography: formal proofs and executable receipts},
 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model}
-
-\bibitem{flagship}
-B.\ M\"uller, M.\ Poneder, A.\ Osika, K.\ Xue, B.\ Cassie, P.\ Nguyen, J.\ Kim,
-D.\ Matscheko, D.\ A.\ Friedman, J.\ Hill, W.\ T.\ Glynn, M.\ A.\ Visser, K.\ A.\ Anirudha, and B.\ de La Fourni\`ere,
-\emph{Observers Who Read Their Universe into Existence: Finite Consensus and the Reconstruction of Standard Physics}.
-GitHub PDF:
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/flagship/from_observer_consensus_to_standard_physics.pdf}
 
 \bibitem{ophobservers}
 B.\ M\"uller, M.\ Poneder, A.\ Osika, K.\ Xue, B.\ Cassie, P.\ Nguyen, and D.\ A.\ Friedman,

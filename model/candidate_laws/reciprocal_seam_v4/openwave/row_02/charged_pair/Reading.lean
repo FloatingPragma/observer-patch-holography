@@ -170,4 +170,98 @@ theorem three_neutral_seats (a b e : F) :
     (2*a*b + e^2) + (2*a*e + b^2) + (2*b*e + a^2) = (a+b+e)^2 := by
   grind
 
+/-- In thirds of the positive unit charge. The other weak singles
+    and the vacancies are neutral. -/
+def thirds (colours doubles lowers : Nat) : Int :=
+  (colours : Int) - 3*doubles - 3*lowers
+
+/-- The 2,6,6 code word interchanges upper and lower. Its square
+    contributes minus once per weak single. -/
+theorem turn_parity (c d l u : Nat) :
+    (thirds c d u - thirds c d l) % 6 = if (l+u)%2 = 1 then 3 else 0 := by
+  unfold thirds
+  split <;> omega
+
+/-- A fixed target before and after the word excludes a minus sign.
+    The tolerance on either reading is strictly less than half a charge. -/
+theorem fixed_charge_even (c d l u : Nat) (target : Int)
+    (before : -3 < 2*(thirds c d l-target) ∧ 2*(thirds c d l-target) < 3)
+    (after : -3 < 2*(thirds c d u-target) ∧ 2*(thirds c d u-target) < 3) :
+    (l+u)%2 = 0 := by
+  unfold thirds at *
+  omega
+
+/-- With 2r neutral labels including the donor, there are r two-step
+    returns and (r-1)^2 equal pairs on the arm. For spin j = h-1/2
+    the transposition sum is j(j+1)+(2r-1)(2r-5)/4. -/
+theorem donor_count (r h : F) :
+    (2*h-1)*(2*h+1) + (2*r-1)*(2*r-5) +
+      4*(r-(r-1)^2) = 4*h^2 := by
+  grind
+
+/-- Sum and difference at the two order ports, before normalization.
+    The unchanged path sum a commutes with the phase z. -/
+theorem donor_orders {R : Type} [Ring R] (a f z : R)
+    (even : a*z = z*a) (odd : f*z = -(z*f)) :
+    ((a+f)*z + z*(a+f) = a*z + a*z) ∧
+    ((a+f)*z - z*(a+f) = f*z + f*z) := by
+  rw [Semiring.right_distrib, Semiring.left_distrib, even, odd]
+  grind
+
+/-- Squared moduli in the leakage test for two unitary orders. -/
+theorem order_leakage (a b : F) :
+    (1-a)*(1-b) - a*b = 1-(a+b) := by
+  grind
+
+/-- Two charged contacts with the intermediate phase t on the first
+    order. The unwanted outgoing amplitude vanishes. -/
+theorem conditional_swap (a b h t : F) (pulse : t*a = -b) :
+    h*t*a + b*h = 0 ∧ a*t*a + h*h = h*h-a*b := by
+  constructor <;> grind
+
+/-- Sum of the three squared contrasts after restricting a two-state
+    code to one position and one neutral representation. The Gram
+    matrix has diagonal a,b and off-diagonal x+i y. -/
+theorem three_contrasts (a b x y : F) :
+    (a^2+b^2-2*(x^2+y^2)) + (2*a*b+2*(x^2-y^2)) +
+      (2*a*b-2*(x^2-y^2)) = (a+b)^2 + 2*(a*b-x^2-y^2) := by
+  grind
+
+/-- On a stationary charged cut, the change in right probability
+    vanishes. The signed recoil r then fixes twice the incident
+    transfer coherence x, with the displayed calibration factors. -/
+theorem incident_transfer (c s d x y z r : F)
+    (unit : c^2 + d^2 + s^2 = 1)
+    (balance : s*z = 2*(d*x+c*y))
+    (recoil : r = 2*s*(c*x-d*y)) :
+    c*r + d*s^2*z = 2*s*(1-s^2)*x := by
+  have h : d*s*(s*z) = d*s*(2*(d*x+c*y)) := by rw [balance]
+  have u : 2*s*x*(c^2+d^2+s^2) = 2*s*x := by rw [unit, Semiring.mul_one]
+  rw [recoil]
+  grind
+
+/-- In a constant-velocity description let a,b be the elapsed
+    lengths of two intervals, and v the mean square velocity.
+    Equal displacements in mean square imply this factorization. -/
+theorem two_intervals (a b v : F) (same : a^2*v = b^2*v) :
+    (a-b)*((a+b)*v) = 0 := by
+  grind
+
+/-- The two-cycle return determines the squared real stay coefficient
+    on the refocused arm. The complex stay amplitude is x + i y. -/
+theorem two_cycle_return (x y z p : F) (stay : x^2+y^2 = z^2) :
+    (x^2-y^2-2*p*z)^2 + (2*x*y)^2 = (z^2+2*p*z)^2-8*p*z*x^2 := by
+  have h : (x^2+y^2)^2 = (z^2)^2 := by rw [stay]
+  have k : p*z*(x^2+y^2) = p*z*z^2 := by rw [stay]
+  grind
+
+/-- Eliminate the rest phase from the fourth and sixth coefficients
+    of the mass shell. The reader checks the residual with intervals. -/
+theorem shell_residual (e a b c : F)
+    (four : 2*e*b + a^2 = 0) (six : 2*e*c + 2*a*b = 0) :
+    a*(a*c-2*b^2) = 0 := by
+  have h : (2*e*b+a^2)*c = 0 := by rw [four, Semiring.zero_mul]
+  have k : (2*e*c+2*a*b)*b = 0 := by rw [six, Semiring.zero_mul]
+  grind
+
 end ReciprocalSeam.ChargedPair
