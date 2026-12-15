@@ -1,6 +1,8 @@
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.Calculus.TangentCone.Real
 import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Positivity
 import Mathlib.Util.AssertNoSorry
 
@@ -129,6 +131,74 @@ theorem recover {m dm W D n dn bn bU : ℝ → ℝ} {η a : ℝ}
   rw [dz x hx, fixed x hx, sub_self, mul_zero, mul_zero, sub_zero] at h
   exact ⟨fixed x hx, sub_eq_zero.mp
     ((mul_eq_zero.mp h.symm).resolve_left (domain x hx).2.ne')⟩
+
+/-- The clock and gated-count integrands after blank calibration.
+Here l is the extra wait divided by the blank local interval.
+e is the radial echo weight and p the new weight. -/
+theorem timing (n m C l e p : ℝ) (wait : l * C = 10) (scale : p * (1+l) = e) :
+    e * (C*m-n) + (e+p)*n = p*(n+(C+10)*m) ∧
+    n+(1+l)*(C*m) = n+(C+10)*m := by
+  rw [← scale]
+  constructor
+  · linear_combination p*m*wait
+  · linear_combination m*wait
+
+/-- dm is the spatial derivative, y=(D-m)/r. The two signs are
+the rest and speed-3/5 small-ball limits with positive factors removed. -/
+theorem growth (dm y C : ℝ) (pos : 0 < C) (cap : C ≤ 64/15)
+    (rest : 0 ≤ dm) (tilt : 0 ≤ 25*dm+9*y) :
+    (326/135)*dm ≤ C*(dm+y)+10*dm := by
+  have h := mul_nonneg pos.le tilt
+  have k := mul_nonneg (sub_nonneg.mpr cap) rest
+  linarith only [h, k]
+
+/-- The middle observer normalizes n(w)=0. R is the measured
+combination n+(C+10)m. The echo or count identification and the
+radial first variation are premises. No endpoint lapse is prescribed. -/
+theorem middle_clock {m dm y C D R W : ℝ → ℝ}
+    (uw : u < w) (wv : w < v)
+    (domain : ∀ x ∈ Icc u v, 0 < C x ∧ C x ≤ 64/15)
+    (mr : ∀ x ∈ Icc u v, HasDerivAt m (dm x) x)
+    (release : ∀ x ∈ Icc u v, D x = m x + x*y x)
+    (sign : ∀ x ∈ Icc u v, 0 ≤ dm x ∧ 0 ≤ 25*dm x + 9*y x)
+    (rr : ∀ x ∈ Icc u v, HasDerivAt R
+      (C x*(dm x+y x)+10*dm x) x)
+    (middle : R w = (C w+10)*m w)
+    (weight : ∀ x ∈ Icc u v, 0 < W x)
+    (rate : ∀ x ∈ Icc u v, HasDerivAt F
+      (W x*(R x-(C w+10)*T)) x)
+    (inner : F u ≤ F w) (outer : F v ≤ F w) :
+    ∀ x ∈ Icc u v, m x = T ∧ D x = T ∧ R x = (C w+10)*T := by
+  have step := fun x (hx : x ∈ Icc u v) =>
+    growth (dm x) (y x) (C x) (domain x hx).1 (domain x hx).2
+      (sign x hx).1 (sign x hx).2
+  have mono := increasing rr fun x hx =>
+    le_trans (mul_nonneg (by norm_num : (0:ℝ) ≤ 326/135) (sign x hx).1) (step x hx)
+  have fixed := two_means uw wv mono weight rate inner outer
+  have zero := flat (uw.trans wv) rr fixed
+  have still : ∀ x ∈ Icc u v, 0 ≤ dm x ∧ dm x ≤ 0 := by
+    intro x hx
+    exact ⟨(sign x hx).1, by linarith only [step x hx, zero x hx]⟩
+  have up := increasing mr fun x hx => (still x hx).1
+  have down := increasing (fun x hx => (mr x hx).neg) fun x hx =>
+    neg_nonneg.mpr (still x hx).2
+  have hw : w ∈ Icc u v := ⟨uw.le,wv.le⟩
+  have gain : 0 < C w + 10 := by linarith only [(domain w hw).1]
+  have level := mul_left_cancel₀ gain.ne' (middle.symm.trans (fixed w hw))
+  intro x hx
+  have mx : m x = m w := by
+    rcases le_total x w with h | h
+    · exact le_antisymm (up hx hw h) (neg_le_neg_iff.mp (down hx hw h))
+    · exact le_antisymm (neg_le_neg_iff.mp (down hw hx h)) (up hw hx h)
+  have h := zero x hx
+  have md := le_antisymm (still x hx).2 (still x hx).1
+  rw [md, zero_add, mul_zero, add_zero] at h
+  have yz := (mul_eq_zero.mp h).resolve_left (domain x hx).1.ne'
+  exact ⟨mx.trans level, by rw [release x hx, yz, mul_zero, add_zero, mx, level], fixed x hx⟩
+
+assert_no_sorry timing
+assert_no_sorry growth
+assert_no_sorry middle_clock
 
 assert_no_sorry flat
 assert_no_sorry increasing

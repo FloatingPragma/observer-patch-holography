@@ -1,0 +1,111 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "scope": "Transferred local preparation. Simulated first returns on V's continuing record.",
+  "homes": {
+    "I": 1549354418,
+    "G": 1549354373,
+    "H": 1549354375,
+    "V": 1549354372
+  },
+  "reciprocal_priorities": [
+    [
+      9,
+      9
+    ],
+    [
+      11,
+      11
+    ],
+    [
+      35,
+      35
+    ]
+  ],
+  "first": "Hit frequency on the indicated write with all inspections",
+  "mean": "Writes to first accepted vacancy, including stays and waits",
+  "arms": {
+    "selected": {
+      "every": 12.0,
+      "first_3": 0.50000372833,
+      "omit_3": 24.43971053846,
+      "ignore_3": 18.00004474002,
+      "first_6": 0.12499906791,
+      "omit_6": 13.96480226265,
+      "ignore_6": 13.49998881491,
+      "first_9": 0.03126182244
+    },
+    "blank": {
+      "every": 12.0,
+      "first_3": 0.50000372833,
+      "omit_3": 24.38452941467,
+      "ignore_3": 18.00004474002,
+      "first_6": 0.12499906791,
+      "omit_6": 13.992340172,
+      "ignore_6": 13.49998881491,
+      "first_9": 0.02779096561
+    },
+    "remaining": {
+      "every": 12.0,
+      "first_3": 0.50000372833,
+      "omit_3": 24.27416716709,
+      "ignore_3": 18.00004474002,
+      "first_6": 0.12499906791,
+      "omit_6": 14.0474159907,
+      "ignore_6": 13.49998881491,
+      "first_9": 0.02084925194
+    }
+  },
+  "slopes_per_switch": {
+    "every": -0.0,
+    "first_3": 0.0,
+    "omit_3": 0.9932602282,
+    "ignore_3": -0.0,
+    "first_6": -0.0,
+    "omit_6": -0.49568236831,
+    "ignore_6": -0.0,
+    "first_9": 0.06247542303
+  },
+  "predicted_high_minus_low": {
+    "both": {
+      "every": -0.0,
+      "first_3": 0.0,
+      "omit_3": 0.00199250106,
+      "ignore_3": -0.0,
+      "first_6": -0.0,
+      "omit_6": -0.00099434933,
+      "ignore_6": -0.0,
+      "first_9": 0.00012532702
+    },
+    "opposite": {
+      "every": -0.0,
+      "first_3": 0.0,
+      "omit_3": 0.00091948909,
+      "ignore_3": -0.0,
+      "first_6": -0.0,
+      "omit_6": -0.00045886719,
+      "ignore_6": -0.0,
+      "first_9": 5.783527e-05
+    },
+    "GHI_only": {
+      "every": -0.0,
+      "first_3": 0.0,
+      "omit_3": 0.00125830301,
+      "ignore_3": -0.0,
+      "first_6": -0.0,
+      "omit_6": -0.00062795086,
+      "ignore_6": -0.0,
+      "first_9": 7.914644e-05
+    },
+    "BFA_only": {
+      "every": 0.0,
+      "first_3": 0.0,
+      "omit_3": 0.0,
+      "ignore_3": 0.0,
+      "first_6": 0.0,
+      "omit_6": 0.0,
+      "ignore_6": 0.0,
+      "first_9": 0.0
+    }
+  }
+}

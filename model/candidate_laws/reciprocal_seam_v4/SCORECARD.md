@@ -137,13 +137,13 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. The supplied charge map gives −⅓ and +⅔ on prepared triples. Derive those charges independently and test confinement. [Evidence](openwave/row_12/README.md) · Expected 🚧 |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. A bank reading shows temporary borrowing even at zero net cost. Test permanent separation at fixed energy. [Evidence](openwave/row_13/peak_credit.md) · Expected ⚠️ |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Both gaps can open below launch price on an unmonitored release. Test lasting separation at fixed total energy. [Evidence](openwave/row_13/credit_free.md) · Expected ⚠️ |
 | [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. N has a positive centre and a negative shell. The uniform control gives zero. Weigh N and P with one rest reference. [Evidence](openwave/row_14/mobile_review.md) · Expected ⚠️ |
 | [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. The tested supplier fails to calibrate a common thermal energy. Establish a shared absolute mass scale. [Evidence](openwave/row_23/action_balance.md) · Expected 🚧 |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
 | [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) |  |
 | [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) |  |
-| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. The entropy slope has a conserved score. Its energy calibration is open. Predict excess motion and lensing without fitting a profile. [Evidence](openwave/row_26/free_switch.md) · Expected 🚧 |
+| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. Shared information and fresh transmission can vary independently. Test an unfitted source for excess motion and bending. [Evidence](openwave/row_26/optical_budget.md) · Expected 🚧 |
 
 ### FORCES
 
@@ -155,8 +155,8 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. One transfer and an exchange sign predict the charged wave gap. Test the coupling across a calibrated charge threshold. [Evidence](openwave/row_23/guide_price.md) · Expected 🚧 |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A pre-existing neutral can mimic a decay signal. Track a muon through decay and identify the electron and newly produced neutrals. [Evidence](openwave/row_24/README.md) · Expected 🚧 |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Two calibrated angular launches could test the inverse-square prediction. Establish the entropy bounds, matched bearings and unfitted strength. [Evidence](openwave/row_26/two_launch.md) · Expected 🚧 |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. A pulse changes the material reply while the field delay stays fixed. Check bending and clock shift on the same weighed source. [Evidence](openwave/row_27/incident_delay.md) · Expected 🚧 |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Two clock averages would fix the radial profile under two local entropy bounds. Check proper area, pulse timing and unfitted strength together. [Evidence](openwave/row_26/middle_clock.md) · Expected 🚧 |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Three angles and one repeated signal would test bending and time together. Measure both responses on the same weighed source. [Evidence](openwave/row_27/pencil_shape.md) · Expected 🚧 |
 | [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. The angular ruler fails a round reference test. Establish proper lengths and a horizon independently. [Evidence](openwave/row_26/angular_cotton.md) · Expected 🚧 |
 
 ### WAVES + QUANTUM EMERGENCE

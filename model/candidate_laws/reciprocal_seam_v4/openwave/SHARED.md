@@ -2,6 +2,10 @@
 
 16 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Can the field test the same geometry?** [Two pulses and a return](row_27/middle_guide.md) test arrival and spacing. [Three angles](row_27/pencil_shape.md) distinguish a rescaling of the free field's light paths from a gravitational tide. [A changing modular generator](row_26/clock_mixing.md) alone need not correspond to a common change of speed.
+
+**When can an instrument change the answer?** On the same [tagged N release](row_13/credit_free.md), both gaps can open with a lower terminal reading than the launch price. With [repeated price checks](row_13/credit_sector.md) a strict ceiling of 16 excludes the opening at every age. On a separate experiment, [skipping one vacancy check](row_26/return_clock.md) can reverse a delay. Separate a clock effect from a change in the observations made during the flight.
+
 **Can one measurement carry all the energy claims?** A [cubic function of the exchange generator](row_26/free_switch.md) gives the full entropy slope. No branch of the sweep logarithm gives that slope as an affine energy on the entire steady singlet. [One bank bit](row_13/peak_credit.md) certifies a temporary cost even on a path with zero net payment. [One transfer and one exchange sign](row_23/guide_price.md) predict the wave gap, which is useful for [removing refraction](row_26/turn_pair.md). A common stress and rest energy still need identification.
 
 **How early can observers read the source?** [Two joint counts](row_26/joint_counters.md) at the initial mark and six continuing writes recover every tested stationary direction on repeat trials. [Counting at the middle mark](row_26/full_counter.md) can erase interference. A [sector measurement](row_26/sector_cross.md) changes later frequencies. The [separate mean transfers](row_26/traffic_forms.md) miss both entropy slopes. The [return shape](row_27/incident_return.md) can change at [fixed field delay](row_27/incident_delay.md). The [gravity comparison](row_26/three_rims.md) requires independent directions, radii and clocks.

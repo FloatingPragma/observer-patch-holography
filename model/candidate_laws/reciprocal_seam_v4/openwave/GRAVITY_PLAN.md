@@ -4,7 +4,15 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
-## Smallest stationary trial
+## First test using only clocks for the response
+
+Use [Middle's two radial returns](row_26/middle_clock.md) with matched light clocks on the blank and the weighed pulse. Establish the two local entropy signs at rest and speed 3/5. Compare the two band means against one another before comparing either with the separately predicted strength. Reserve [two angular landings and one bearing](row_27/pencil_shape.md) for a check. A [common change of modular rate](row_26/clock_mixing.md) must pass the finite rank test on any claimed invariant span. The [error limits](row_26/middle_error.md) apply to interior averages. The [guide](row_27/middle_guide.md) tests the marking procedure. Its tap labels do not supply areal radii.
+
+Keep the [joint success control](row_26/fair_markers.md) even on timing trials with known local distances. On event surveys also check whether tagging disturbs the counted records. Reject a geometry inferred only from the amplitude of [two outgoing channels](row_27/angular_ports.md) when the launch currents already predict both.
+
+**Shortest joint check after the [local area calibration](row_26/collar_area.md).** Send the [two rays](row_27/pencil_shape.md) and repeat only the second. The predicted angular distortion and fractional interval change have a ratio of .04400681917 and are both positive. This number is independent of the energy unit. The absolute prediction also needs the independently weighed source and strength.
+
+## Alternative using angular measurements
 
 1. Identify the same weighed pulse, blank and independently calibrated area gain on three physical rims at 1/4, 3/8 and 1/2 of the reference horizon. Preserve each station's own emission and reception records. Check the [flight window](row_27/pulse_window.md) separately from stationarity.
 2. Prove the two [one-sided entropy bounds](row_26/three_rims.md) in the empty collar or establish the equivalent signs with controlled small-ball errors. A bound on the number of colour records still needs a proof that it applies to proper area in each frame.

@@ -7,7 +7,9 @@
 | [Two launches](two_launch.md) | Four landing azimuths on three measured rims and one-sided entropy bounds in two frames. | The inward response and proper volume change throughout a stationary band. [One track and an endpoint ratio](three_rims.md) give a second test. |
 | [Two rims](turn_band.md) | One oblique optical profile and the sign of one [local contrast](tangent_sign.md). | Two positive-weight means from the track alone. The full profile, endpoint registration and sign fix both responses pointwise. |
 | [One grazing comparison](turn_slope.md) | A first angular derivative at the pitch selected on the blank, with independent propagation and unit calibration. | Local release even on a changing spherical chart. [Two pitches](turn_pair.md) cancel one gradient in the registered exchange family. |
-| [Two moments](turn_balance.md) | Two independent estimates at the same randomized pitch and radius, with calibration across the band. | Matching moments force both profiles on their support and bound their mean square errors. |
+| [Two clock averages](middle_clock.md) | One echo and a weighted average of clock ratios on each side of Middle. | With the two local signs, the full stationary profile and [bounds for finite errors](middle_error.md). |
+
+A [two-moment test](turn_balance.md) also works with the grazing comparison. Match two independent estimates at the same randomized pitch and radius to bound the mean square errors.
 
 All four compare against a source weighed separately and a strength fixed before looking at motion. A static first variation gives the attraction of a test body on this domain. Extending it to interacting sources or outside these preparations needs further evidence.
 
