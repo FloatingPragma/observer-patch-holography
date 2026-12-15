@@ -10,12 +10,6 @@ from scipy.linalg import expm
 from ..charged_words import words
 from ..two_lane import counts, guide, reader, supply
 from . import arrival, frame, joint, locality, meter, predict, source, witness
-from .__main__ import replay
-
-
-@pytest.fixture(scope="module")
-def result():
-    return replay()
 
 
 def test_positive_comparisons_and_spectrum():
@@ -113,8 +107,8 @@ def test_commutant_and_robust_gap():
         witness.bound([])
 
 
-def test_charged_arm_and_counterexamples(result):
-    report, data = result
+def test_charged_arm_and_counterexamples(turning_report):
+    report, data = turning_report
     assert report["regular"] == [0, 0]
     assert report["reversed"] == [0, 240]
     assert report["rotated"] == 0 and report["omitted"] == 240
@@ -152,19 +146,19 @@ def test_charged_arm_and_counterexamples(result):
         meter.start(np.empty((64, 4, 4)), "unspecified")
 
 
-def test_budget(result):
+def test_budget(turning_report):
     def size(x):
         if isinstance(x, dict):
             return sum(map(size, x.values()))
         if isinstance(x, (list, tuple)):
             return sum(map(size, x))
         return 1
-    assert size(result[1])+16 < counts.BUDGET
-    json.dumps(result, allow_nan=False)
+    assert size(turning_report[1])+16 < counts.BUDGET
+    json.dumps(turning_report, allow_nan=False)
 
 
-def test_joint_field_control(result):
-    report, data = result
+def test_joint_field_control(turning_report):
+    report, data = turning_report
     for row in report["joint"]:
         unit = 1/108 if row["shared"] else 0
         assert counts.overlap(row["unit"], [unit]*2)

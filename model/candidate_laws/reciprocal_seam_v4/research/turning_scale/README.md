@@ -9,6 +9,7 @@ exactly and fails the origin test.
 
 [Protocol](PLAN.md) · [Prices before the withheld trials](FORECAST.md) ·
 [Law and scale](LAW.md) · [Turn inference](TURNS.md) ·
+[Neutral battery and angular test](BATTERY.md) ·
 [Scalar lemmas](Turning.lean)
 
 ## What do L and R read?
@@ -34,6 +35,13 @@ pass. Reversing the cap during flight breaks the 240 sine
 predictions while preserving all 240 cosines. An extra field
 link raises the addition price by about .08333 and lowers
 the withdrawal price by as much. It cancels in the pair.
+
+A separate three-site neutral battery pays both single
+prices and a rotation-invariant pair price. The net switch
+work is consistent with zero on the matched transfers.
+Swapping the battery transitions resolves switch work of
+opposite signs. The active modes return after four counts
+on fresh copies. The pair passes all 36 angular comparisons.
 
 After the same three-count flight, the inferred charge changes
 in thirds lie inside −3.059 to −2.939 and +2.940 to +3.059.
