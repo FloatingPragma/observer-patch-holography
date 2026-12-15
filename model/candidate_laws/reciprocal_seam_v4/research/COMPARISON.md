@@ -4,6 +4,12 @@
 
 ## Which charge readings survive a change of apparatus?
 
+**[Can a local counter and a parked charge agree on a rest energy?](open_guide/README.md)**
+Two local traces on short guides predict 140 unfiltered occupation
+readings. A separate donor clock resolves a surcharge invisible in
+motion. Two copies of the guide give 240 tests of how a supplied
+spatial frame and exchange sign affect the same charged inputs.
+
 **[Can the same source move a charge and measure its recoil?](source_motion/README.md)**
 Two kinetic shifts on a prepared stationary reference predict four
 frequency differences on a shorter guide. At zero initial tip field

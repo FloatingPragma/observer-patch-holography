@@ -82,27 +82,31 @@ def path_orders():
     return count
 
 
-def audit(size, f):
+def audit(size, f, offers=1):
     from .words import Book
 
-    cap = capacities(size)
-    a, b = Book(size, 0), Book(size, 1)
-    trunk, tail, _ = records(a, 0, f)
-    extra, more, _ = records(b, 1, f)
-    free = a.occupied[:, 0] == 0
-    target = b.labels[a.words[free]+1]
-    check_exchange(trunk[free, 0], int(cap[0]))
-    if (np.any(extra[target, 0] != 3) or np.any(extra[target, 1:] != trunk[free, 1:])
-            or np.any(more[target] != tail[free])):
-        raise ValueError("Injection changed a remote field")
-    shortest = np.minimum((cap-trunk**2).min(axis=0), (cap-extra**2).min(axis=0))
+    cap = capacities(size, offers)
+    books = [Book(size, added, offers) for added in range(offers+1)]
+    shortest = cap.copy()
+    injections = 0
+    for a, b in zip(books, books[1:]):
+        trunk, tail, _ = records(a, a.added, f)
+        extra, more, _ = records(b, b.added, f)
+        free = a.occupied[:, 0] == 0
+        target = b.labels[a.words[free]+1]
+        check_exchange(trunk[free, 0], int(cap[0]))
+        if (np.any(extra[target, 0] != 3*b.added) or np.any(extra[target, 1:] != trunk[free, 1:])
+                or np.any(more[target] != tail[free])):
+            raise ValueError("Injection changed a remote field")
+        shortest = np.minimum(shortest, (cap-np.vstack([trunk, extra])**2).min(axis=0))
+        injections += len(target)
     if np.any(shortest != 1):
         raise ValueError("Unsafe or excessive edge allocation")
     written = 1
     moves = 0
     disabled = np.zeros(len(cap), dtype=int)
     disabled[0] = len(target)
-    for added, book in enumerate((a, b)):
+    for added, book in enumerate(books):
         spine, tails, loc = records(book, added, f)
         for j in range(book.contacts):
             for offset in (0, 1, 2):
@@ -129,5 +133,5 @@ def audit(size, f):
                 written = max(written, np.count_nonzero(delta)+np.count_nonzero(tail_delta))
                 moves += len(dest)
     return dict(capacity=cap.tolist(), total=int(cap.sum()), disabled=disabled.tolist(),
-                words=len(a.words)+len(b.words), injections=len(target), pairs=moves,
+                words=sum(len(b.words) for b in books), injections=injections, pairs=moves,
                 max_writes=int(written), patterns=path_orders())

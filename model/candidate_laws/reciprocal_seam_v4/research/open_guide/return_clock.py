@@ -25,7 +25,7 @@ def branches(size, f, delta=0., **settings):
     return arms
 
 
-def rates(size, f, *, copied=False, **settings):
+def rates(size, f, *, copied=False, turn=1, **settings):
     """Four settings of the last R to A0 comparison. Include the double and empty."""
     t = np.add.outer(OFFSETS, np.arange(DELAYS+1)).ravel()
     (a, ea, va, xa), (b, eb, vb, xb) = branches(size, f, **settings)
@@ -34,7 +34,9 @@ def rates(size, f, *, copied=False, **settings):
     free = a.occupied[:, 0] == 0
     stay = np.sum(abs(x[:, ~free])**2, axis=1)/2
     arm = x[:, free]
-    other = y[:, b.labels[a.words[free]+1]]
+    if abs(abs(turn)-1) > 1e-10:
+        raise ValueError("This projection requires a scalar return")
+    other = turn*y[:, b.labels[a.words[free]+1]]
     if copied:
         p = np.repeat(((abs(arm)**2+abs(other)**2).sum(axis=1)/4)[:, None], 4, axis=1)
     else:
@@ -79,3 +81,18 @@ def sample(trials=4_000_000, seed=1033, **settings):
             k = rng.binomial(trials, p)
             rows.append(dict(size=size, field=f, price=line(k, trials, error), hits=k.tolist()))
     return dict(seed=seed, trials=trials, rates=count, error=error, rows=rows)
+
+
+def controls(f):
+    from .spin_plan import inputs
+
+    a, b, prep = inputs()
+    full = np.vdot(a, b[prep["turn"]])
+    direct = rates(2, f)
+    turned = rates(2, f, turn=full)
+    copied = rates(2, f, copied=True)
+    under = rates(2, f, short=1)
+    return dict(inversion=float(np.max(abs(direct[:, [1, 0, 3, 2]]-turned))),
+                difference=float(np.max(abs(direct-turned))),
+                copy=float(np.max(abs(copied[:, ::2]-copied[:, 1::2]))),
+                short=float(np.max(abs(direct-under))))

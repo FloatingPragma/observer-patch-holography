@@ -26,7 +26,7 @@ class Book:
         self.occupied = (self.words[:, None] >> np.arange(2*self.contacts)) & 1
         self.indices = self.occupied.nonzero()[1].reshape(-1, self.number)
 
-    def generator(self, f, *, twist=True, graded=True, flags=True, short=None):
+    def generator(self, f, *, twist=True, graded=True, flags=True, short=None, connected=True):
         """Price the two local readings and sum every allowed home, tip and bridge swap."""
         row = np.arange(len(self.words))
         energy = np.zeros(len(row))
@@ -47,7 +47,7 @@ class Book:
             if j-i == 2:
                 segment = slice(loc[i//2]+1, loc[j//2]+1)
                 ready = np.all(enabled[:, segment], axis=1)
-                values = values*(ready[use] & ready[target])
+                values = values*(ready[use] & ready[target] & connected)
             entries.append((row[use], target, values))
 
         for j in range(self.contacts):
