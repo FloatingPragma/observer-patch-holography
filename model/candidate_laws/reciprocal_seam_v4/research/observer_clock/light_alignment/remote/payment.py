@@ -14,6 +14,7 @@ BITS = np.array(list(product((0, 1), repeat=2)))
 # A unitary displacement of any single full write has at least this vacuum weight.
 SUCCESS = exp(-bath.CHI*bath.J**2/sin(1/20))
 TRIALS = 128
+HELD_TRIALS = 2**17
 
 
 def bracket(d, curl, columns):
@@ -79,5 +80,11 @@ def calibrate():
             windows.append(decode(negative["price"], positive["price"]))
         probes.append(dict(link=LINKS[k], index=int(address), intervals=prices,
                            volts=np.array(windows).tolist()))
-    return dict(probes=probes, static=(np.asarray(bills[0], float)*unit).tolist(),
-                success=SUCCESS, miss_ceiling=24*(1-SUCCESS)**TRIALS)
+    static = np.asarray(bills[0], float)*unit
+    loading = []
+    for (low, high), path in zip(static, held.T, strict=True):
+        length = int(path @ path)/bath.J**2
+        loading.append(supplier.scan(low, high, low+1/20, SUCCESS**length))
+    missing = sum((1-row["success_floor"])**HELD_TRIALS for row in loading)
+    return dict(probes=probes, static=static.tolist(), held=loading,
+                success=SUCCESS, miss_ceiling=24*(1-SUCCESS)**TRIALS+missing)

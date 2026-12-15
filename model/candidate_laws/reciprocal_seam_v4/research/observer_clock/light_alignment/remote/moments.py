@@ -29,9 +29,15 @@ def parity(line, selected):
 def response(line, contact, selected):
     """Test the residual against the response to this particular position question."""
     mean, coarse = parity(line, selected)
-    psi = line.state.ravel()
     sign = np.prod(1-2*line.booking.positions[:, selected], axis=1)
-    target = (line.state*(sign-mean)[:, None]).ravel()
+    bound, defect = dual(line, contact, line.state*sign[:, None], mean)
+    return mean, min(coarse, bound), coarse, defect
+
+
+def dual(line, contact, operated, mean):
+    """Error for a Hermitian contraction from its centred action on the trial."""
+    psi = line.state.ravel()
+    target = operated.ravel()-mean*psi
 
     def apply(x):
         return contact.matrix @ x-line.energy*x+psi*(psi @ x)
@@ -47,7 +53,7 @@ def response(line, contact, selected):
     eta = line.angle
     off = (eta*defect+np.linalg.norm(column)*(eta*line.loss+sqrt(line.residual[0])))
     tight = 2*off+(1+abs(mean))*eta**2
-    return mean, min(coarse, tight), coarse, defect
+    return tight, defect
 
 
 def frequencies(line):
@@ -58,7 +64,11 @@ def frequencies(line):
     a, b, joint = x[0], y[0], z[0]
     value = (joint-a*b)/4
     error = (z[1]+abs(b)*x[1]+abs(a)*y[1]+x[1]*y[1])/4
+    flipped = sum(line.state[row] for row in line.booking.flips)/2
+    mean = float(np.sum(flipped*line.state))
+    width, _ = dual(line, contact, flipped, mean)
     return dict(means=[a, b, joint], widths=[x[1], y[1], z[1]],
+                exchange=(2*line.g*(1-mean+np.array([-width, width]))).tolist(),
                 coarse=[x[2], y[2], z[2]], defects=[x[3], y[3], z[3]],
                 connected=[value-error, value+error])
 

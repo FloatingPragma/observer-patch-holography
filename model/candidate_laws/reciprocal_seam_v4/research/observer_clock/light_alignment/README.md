@@ -41,6 +41,10 @@ On the [screen survey](bearings/README.md), three slow
 responses reconstruct a surface and a candidate volume.
 First arrivals exclude a point ruler based on straight
 distances between the assigned apertures.
+At three [remote apertures](remote/README.md) an observer
+can recover the positions of both charges within a
+calibrated set. The correlation distinguishes two
+fields that give the same four static prices.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·

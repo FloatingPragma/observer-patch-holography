@@ -51,8 +51,6 @@ class Contact:
 
     def __init__(self, line):
         b, q = line.booking, line.frame
-        if len(line.state) != 2:
-            raise ValueError("One moving charge required")
         self.ops, self.top = ground.lowering(q.shape[1], line.cap)
         self.matrix = ground.matrix(b, line.g, q, self.ops)
         h = bath.cost(b)[1]
@@ -95,6 +93,8 @@ class Contact:
 
 def route(line, seed):
     """Compare the marked launch and a weak phase on the original line."""
+    if len(line.state) != 2:
+        raise ValueError("One moving charge required")
     step = Contact(line)
     start = line.state.astype(complex)
     start[1] = 0.
