@@ -36,3 +36,22 @@ under a declared noise law. No rest price, target dimension
 or particle mass sets the gain. A fit in this class alone
 cannot identify a physical depth, a proper time, a gravitational
 source or a particle.
+
+## Follow-up after calculating the two variance ratios
+
+Keep the ratios and filters above. Translate the two detector
+settings into an experiment at a single charged contact.
+Compare two paths, one with no translation, the other with
+an outward and return exchange bracketing the electric
+factor at count zero. Repeat with a second such excursion
+at count two on the same path. Read both interference
+quadratures after count two. Test whether the corresponding
+log visibilities in ratio, divided by four, reproduce the
+variance ratio. Check the different pair of counts zero
+and three as a forecast with no change to the receiver.
+
+For comparison also calculate the minimum static electric
+payment and the excess over that minimum for displacements
+u and v. The v preparation adds a controlled circulation.
+Test equality of their ratios to the noise ratio independently
+of any overall work conversion.
