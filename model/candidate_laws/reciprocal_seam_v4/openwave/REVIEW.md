@@ -2,6 +2,8 @@
 
 15 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L131) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**15 December · A centred comparison for OW-28.** [Charge flags and one exchange sign](row_28/return_gain.md) give a directional comparison and a positive scalar weight on the same release family. [Three observers](row_28/local_gain.md) suffice. [Multiple returns](row_28/return_limit.md) remove the directional bias of the mean response. This gives a distinct calibration to test on an independent field. The weight does not select the regional entropy reference for OW-26. Both rows stay Open.
+
 **15 December · What the new tests decide.** The [seven-stop bound](row_13/three_returns.md) limits breakup into three separated packed groups. A wider counterexample leaves OW-13, the OW-14 ordering and the OW-15 masses unresolved. The [OW-04 persistence proof](row_04/SCOPE.md) keeps its own preparation. For OW-23 the [recoil price](row_23/folded_price.md) predicts [56 directed arrivals](row_23/price_distance.md) with known charges and contact order. It calibrates a path. Momentum dependence remains open.
 
 For OW-28 the [scalar metric](row_28/affine_patch.md) predicts constant positive curvature under a specified gain. Two material readers [fail the field comparison](row_28/field_contrast.md). For OW-26 the [returns](row_26/return_frame.md) fail to select the proposed entropy reference. The [moving comparison](row_27/free_pilot.md) cannot be one free point. A scalar rescaling by itself gives no new bending for OW-19 or OW-27. No grade changes.

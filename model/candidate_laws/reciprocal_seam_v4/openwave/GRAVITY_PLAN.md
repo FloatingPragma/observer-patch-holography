@@ -4,6 +4,12 @@
 
 **First target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Decision on which scalar to test
+
+For the centred reconstruction use the [three-home return monitor](row_28/local_gain.md) or the [complete records](row_28/return_gain.md) on separate copies. Record the history as well as the terminal sign. Keep orientation for the directional cuts, and use the independently measured weight as the candidate amplitude. A [longer return sequence](row_28/return_limit.md) checks the scalar mean. Do not reuse a randomized slot choice at both ends. A [four-pair control](row_28/slot_pairs.md) distinguishes the resulting correlations despite equal individual means.
+
+On the [seven settings](row_28/field_contrast.md) a centred detector predicts a dimensionless slope of 2, direct recurring action 2.775318 or 2.763944, and first-sweep action 3. Require an independently delivered field comparison. On a shared estimate of m, centre invariance and the common scaling of m and r hold as algebraic identities. The physical field normalization, translations of actual events and common proper interval standard remain separate questions. The curvature for A=m is constant in the normalized model, so changing m on that family alone cannot test local gravitational response.
+
 ## Decision on the scalar field and free motion
 
 * **G1 · Test the field calibration on group 4077605815.** The [ten comparisons](row_28/ten_rays.md) use the scalar formula on both sides. For an independent observation use the [seven concealed settings](row_28/field_contrast.md) on the same direction. Fix a detector, regulator, background and common gain before release. Keep failures. Verify the contrast ratios, then use the last positive displacement as a held prediction. A detector receiving only the preparation cannot be treated as a separate field instrument by applying the inverse formula to its mean. The [finite-copy controls](row_26/finite_scores.md) show exactly how restricted detectors can imitate the forecast.

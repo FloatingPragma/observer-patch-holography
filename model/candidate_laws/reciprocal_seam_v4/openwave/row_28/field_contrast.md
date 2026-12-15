@@ -44,6 +44,8 @@ A seventh setting at +.025 must give (Sₑ+21U+8Δₑ)/2. For C=1 and B=0 the pr
 | Recurring, field −1 | 2.763944 | −68.396084 |
 | First sweep, both | 3 | −88.415206 |
 
+A third calibration is now available. The [centred weight](return_gain.md) gives a=.5 and b=1 when normalized as A=m, hence **T=2** and R(+.025)=−560 for C=1 and B=0. The slope comparison cancels the arbitrary common normalization. Inferring the centred weight is a separate measurement from detecting the field.
+
 The nonlinear control multiplies the scalar term by 1+s²/4. It passes the even held test because the added even part is constant. It misses the signed held test by more than .0076 at unit gain. A purely constant additive contamination itself is unidentifiable here.
 
 **Resolution for the recurring choices.** Allow ε=.0001 per sharp excess including the finite wait error, and η=.0005 per scalar reading in units of C. Write p=d₀+d₂+d₃. The change in T=3(d₀+d₂)/p is bounded by (6−T)ε/(p−3ε) by subtracting the ratios. The perturbed ratio remains between zero and three. Set Umin=6[(p−3ε)/4]²/(.75e²). Errors of 2η on Δₑ/C and 4η on U/C then add at most 42η/(Umin−4η). The total allowances are below .00429 and .00398, leaving a gap above .0031. Unknown gain cancels in the noiseless slope. A noise specification in raw units still needs a lower bound on C.
