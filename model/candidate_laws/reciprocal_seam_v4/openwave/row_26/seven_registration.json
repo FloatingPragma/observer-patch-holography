@@ -1,0 +1,270 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "seed": 2026120202,
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "files_sha256": {
+    "level202-central-journal.npz": "678481eca82ea952d3d9fc9c170af75d252f8dd8d711c2205dca4f3813f22318",
+    "material/keys.u64": "eb3e9b99de44696aeb2692887bfcb69a1f08691ceb89ca177401c6187e2696dd",
+    "material/neighbors.u32": "edde80cace97956c6ab0672199f78c447b9a2c451edbfa9ad36a5534e855b997",
+    "material/reverse.u8": "5d3467bc03d56bdce9e881f14d6326180d888bb17c4675402370240a098e4298",
+    "material/ports.u8": "5f07ac87c246cc62f26a0b125177d05d791979f4dbe4ed4598cd91efe39578a9",
+    "material/core-mask.u8": "88f9c113b65d36cde73fb2f7cb9a1b9179215c07da69c205a3fc92f0a8f5948b",
+    "material/rows.u8": "ac7fd5a465c7db7dba96cd9bba65faa86b1dd4cee0568c6dfcdf692f71af6317"
+  },
+  "receiver": 1597151118,
+  "records": [
+    {
+      "offset": 1549354427,
+      "receipt": 2098,
+      "home": 1,
+      "settled": 1,
+      "offers": 5,
+      "slots": [
+        {
+          "neighbour": 1549354425,
+          "port": 3,
+          "opposite": 0,
+          "reply": 1,
+          "other_offers": 7,
+          "rank": 26,
+          "reverse": 26
+        },
+        {
+          "neighbour": 1549354426,
+          "port": 1,
+          "opposite": 2,
+          "reply": 1,
+          "other_offers": 5,
+          "rank": 0,
+          "reverse": 0
+        },
+        {
+          "neighbour": 1549354424,
+          "port": 10,
+          "opposite": 8,
+          "reply": 1,
+          "other_offers": 5,
+          "rank": 0,
+          "reverse": 0
+        }
+      ]
+    },
+    {
+      "offset": 1549354425,
+      "receipt": 2097,
+      "home": 1,
+      "settled": 1,
+      "offers": 7,
+      "slots": [
+        {
+          "neighbour": 1549354430,
+          "port": 8,
+          "opposite": 10,
+          "reply": 2,
+          "other_offers": 6,
+          "rank": 15,
+          "reverse": 15
+        },
+        {
+          "neighbour": 1549354427,
+          "port": 0,
+          "opposite": 3,
+          "reply": 0,
+          "other_offers": 5,
+          "rank": 26,
+          "reverse": 26
+        },
+        {
+          "neighbour": 1549354378,
+          "port": 2,
+          "opposite": 1,
+          "reply": 0,
+          "other_offers": 7,
+          "rank": 4,
+          "reverse": 4
+        }
+      ]
+    },
+    {
+      "offset": 1549354378,
+      "receipt": 2096,
+      "home": 0,
+      "settled": 1,
+      "offers": 7,
+      "slots": [
+        {
+          "neighbour": 1549354425,
+          "port": 1,
+          "opposite": 2,
+          "reply": 2,
+          "other_offers": 7,
+          "rank": 4,
+          "reverse": 4
+        },
+        {
+          "neighbour": 1549354379,
+          "port": 10,
+          "opposite": 8,
+          "reply": 1,
+          "other_offers": 5,
+          "rank": 0,
+          "reverse": 0
+        },
+        {
+          "neighbour": 1549354381,
+          "port": 3,
+          "opposite": 0,
+          "reply": 0,
+          "other_offers": 7,
+          "rank": 5,
+          "reverse": 5
+        }
+      ]
+    },
+    {
+      "offset": 1549354381,
+      "receipt": 2095,
+      "home": 2,
+      "settled": 1,
+      "offers": 7,
+      "slots": [
+        {
+          "neighbour": 1549354378,
+          "port": 0,
+          "opposite": 3,
+          "reply": 2,
+          "other_offers": 7,
+          "rank": 5,
+          "reverse": 5
+        },
+        {
+          "neighbour": 1549354383,
+          "port": 2,
+          "opposite": 1,
+          "reply": 0,
+          "other_offers": 1,
+          "rank": 6,
+          "reverse": 6
+        },
+        {
+          "neighbour": 1549354373,
+          "port": 8,
+          "opposite": 10,
+          "reply": 0,
+          "other_offers": 7,
+          "rank": 10,
+          "reverse": 10
+        }
+      ]
+    },
+    {
+      "offset": 1549354383,
+      "receipt": 2096,
+      "home": 1,
+      "settled": 1,
+      "offers": 1,
+      "slots": [
+        {
+          "neighbour": 1549354381,
+          "port": 1,
+          "opposite": 2,
+          "reply": 1,
+          "other_offers": 7,
+          "rank": 6,
+          "reverse": 6
+        },
+        {
+          "neighbour": 1549354382,
+          "port": 10,
+          "opposite": 8,
+          "reply": 1,
+          "other_offers": 6,
+          "rank": 0,
+          "reverse": 0
+        },
+        {
+          "neighbour": 1549354380,
+          "port": 3,
+          "opposite": 0,
+          "reply": 1,
+          "other_offers": 7,
+          "rank": 0,
+          "reverse": 0
+        }
+      ]
+    },
+    {
+      "offset": 1549354430,
+      "receipt": 2098,
+      "home": 1,
+      "settled": 1,
+      "offers": 6,
+      "slots": [
+        {
+          "neighbour": 1549354418,
+          "port": 3,
+          "opposite": 0,
+          "reply": 2,
+          "other_offers": 7,
+          "rank": 0,
+          "reverse": 0
+        },
+        {
+          "neighbour": 1549354431,
+          "port": 1,
+          "opposite": 2,
+          "reply": 1,
+          "other_offers": 5,
+          "rank": 0,
+          "reverse": 0
+        },
+        {
+          "neighbour": 1549354425,
+          "port": 10,
+          "opposite": 8,
+          "reply": 0,
+          "other_offers": 7,
+          "rank": 15,
+          "reverse": 15
+        }
+      ]
+    },
+    {
+      "offset": 1549354373,
+      "receipt": 2094,
+      "home": 1,
+      "settled": 1,
+      "offers": 7,
+      "slots": [
+        {
+          "neighbour": 1549354381,
+          "port": 10,
+          "opposite": 8,
+          "reply": 2,
+          "other_offers": 7,
+          "rank": 10,
+          "reverse": 10
+        },
+        {
+          "neighbour": 1549354375,
+          "port": 3,
+          "opposite": 0,
+          "reply": 0,
+          "other_offers": 7,
+          "rank": 11,
+          "reverse": 11
+        },
+        {
+          "neighbour": 1549354418,
+          "port": 1,
+          "opposite": 2,
+          "reply": 0,
+          "other_offers": 7,
+          "rank": 9,
+          "reverse": 9
+        }
+      ]
+    }
+  ]
+}

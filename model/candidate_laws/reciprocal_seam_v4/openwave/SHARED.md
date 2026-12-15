@@ -2,6 +2,8 @@
 
 15 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Can the same observer reports predict motion?** For a single mark on a seven-holder Level 202 guide, [one match and five sightings](row_26/seven_price.md) suffice on mixtures of definite launches. [Oriented comparisons](row_26/seven_flow.md) recover the motion even for coherent inputs. The exchange action fixes the relation between the measured phase and the transferred probability. [Two local settings](row_26/seven_sweep.md) predict every later sighting under the known evolution. The three calibrated axes still place all sightings in two layers.
+
 **Which information survives a shorter experiment?** Observer 290 can predict [six collective comparisons](row_26/return_modes.md) using two reports per trial. With ordinary turns the [minimum delay](row_26/return_order.md) for that one-holder question is six visits. A [controlled wait at visit three](row_26/return_action.md) permits five and predicts the contact response directly from the exchange generator. The [whole observed word entropy](row_26/return_survey.md) can change while every unprobed local price stays fixed.
 
 **What discriminates the proposed geometries?** The [four areas and volume](row_26/mixed_area.md) miss a change visible both in the local entropy and in a [travelling tag](row_26/curved_faces.md). The predicted bearing change gives a separate test. [Equal-age colour comparisons](row_27/spatial_echo.md) alone admit opposite signs of curvature. [Varying both ages](row_27/order_ruler.md) shows why a single colour distance cannot serve as the spacetime interval on this class of charts.
