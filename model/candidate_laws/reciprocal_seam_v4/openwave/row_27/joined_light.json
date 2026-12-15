@@ -1,0 +1,83 @@
+{
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "labels": {
+    "BA": 0,
+    "CA": 0,
+    "CB": 0,
+    "CF": 0,
+    "DA": 0,
+    "DB": 0,
+    "DC": 0,
+    "DF": 0,
+    "FA": 0,
+    "FB": 0,
+    "GA": 0,
+    "GB": 0,
+    "GC": 0,
+    "GD": 0,
+    "GF": 0,
+    "GI": -1,
+    "HA": 1,
+    "HB": 1,
+    "HC": 1,
+    "HD": 1,
+    "HF": 1,
+    "HG": 1,
+    "HI": 0,
+    "IA": -1,
+    "IB": -1,
+    "IC": -1,
+    "ID": -1,
+    "IF": -1
+  },
+  "ports": {
+    "P0": {
+      "receiver": [
+        1549354416,
+        0
+      ],
+      "write": 1,
+      "passive_per_T": "-4/9",
+      "pilot": "1/3",
+      "echo_write": 2,
+      "echo": "1/9",
+      "alternate": "1/3"
+    },
+    "P2": {
+      "receiver": [
+        1549354416,
+        2
+      ],
+      "write": 1,
+      "passive_per_T": "4/9",
+      "pilot": "-1/3",
+      "echo_write": 2,
+      "echo": "1/9",
+      "alternate": "-1/3"
+    },
+    "P8": {
+      "receiver": [
+        1549354416,
+        8
+      ],
+      "write": 2,
+      "passive_per_T": "1/162",
+      "pilot": "-1/216",
+      "echo_write": 4,
+      "echo": "1/46656",
+      "alternate": "1/54"
+    },
+    "R10": {
+      "receiver": [
+        1549365868,
+        10
+      ],
+      "write": 3,
+      "passive_per_T": "5/17496",
+      "pilot": "-5/23328",
+      "echo_write": 6,
+      "echo": "25/544195584",
+      "alternate": "-1/324"
+    }
+  }
+}

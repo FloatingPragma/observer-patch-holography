@@ -6,6 +6,8 @@
 
 ## Which observations could settle OW-26?
 
+**[One outside observer can now recover both sources](row_26/joined_probes.md).** At a single port P counts [one sign](row_27/one_sign.md) to read B's change on the matched preparations. Across the whole stationary family, 21 distinct stops suffice. [Through record 47](row_26/remote_volume.md) a change remains invisible to the entire passive survey even if the reconstructed volume can vary. A [separate pilot](row_27/joined_light.md) keeps its timing and transfer at every stop.
+
 **[The missing equality](row_26/physical_balance.md) now has two local tests.** Two answers on G's own clock and one [charged return](row_26/field_survey.md) at D on separately prepared copies predict the same required whole-area slope. B and C have the opposite sign on the paired drive. The original field and write histories cannot distinguish either change. The [weighted crossings](row_26/rim_balance.md) and [proper wave trace](row_26/proper_trace.md) would test the geometric prediction independently.
 
 **[One oblique ray](row_26/band_optics.md) and one measured volume moment determine a mean release.** [Two angles](row_26/radial_beam.md) decide the full profile if its difference from inverse square changes sign at most once. An explicit smooth alternative passes both angles and fails a third when that restriction is removed. The band geometry and strength inputs remain open on v4.

@@ -1,5 +1,7 @@
 # Four short tests of the Newton limit
 
+**What has been discharged?** On one registered family [P can recover the source](joined_probes.md) and [a conserved score](singlet_modes.md) gives the same entropy slope. [Fixed-volume stationarity](remote_volume.md) requires an independent spatial survey. The [light control](../row_27/joined_light.md) detects changing emission at constant transfer.
+
 **The [current comparison](physical_balance.md) isolates the proper-area premise.** Use [one charged return](field_survey.md) or two local flags for the source and [weighted crossings](rim_balance.md) or a [complete wave survey](proper_trace.md) for area and volume. A [landing azimuth and a volume moment](band_optics.md) can then test the mean release around a compact source. [Two launches](radial_beam.md) suffice on the class with at most one sign change of the release residual. The [general result](angle_completeness.md) explains when more angles are needed.
 
 **For a mean release the [single-shell test](section_rays.md) needs two numbers.** Measure the proper volume response M and the mean change P of a grazing ray's bend, in the stated units. The mean inward coefficient is P − 2M. The entropy prediction is M = E/(4η) and P = 3M. Adding opposite radial pencils gives the profile on the same section and predicts the local bearing and frequency changes.
