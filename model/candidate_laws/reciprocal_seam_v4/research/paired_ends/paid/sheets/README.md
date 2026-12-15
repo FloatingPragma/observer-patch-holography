@@ -10,6 +10,11 @@ momentum selector enters the fit.
 [Delay reconstruction](echo.py) · [Charge and motion](delivery.py) ·
 [Independent matrices](test_sheets.py) · [Scalar implications in Lean](Reading.lean)
 
+The [standing charge](current/README.md) independently recovers
+the four geometric integers before either receiver reads the
+colour survey or the amount paid. The transverse currents
+distinguish two charges with identical work spectra.
+
 ## What is measured?
 
 Use the [filled guide](../packet/WORK.md) with eight
