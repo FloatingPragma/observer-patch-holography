@@ -68,6 +68,12 @@ Reversing one feed into the receiver leaves about 13% of
 the added weight at the donor. An admission and a successful
 work check alone would miss the first change.
 
+Two [independent controls](LIMITS.md) separate three readings.
+On a ring the same four turns in a different order raise the
+lowest addition price to .621451 while the motion intercept
+stays near .157667. A separate colour on the supply side can
+change the total cost without changing any guide motion.
+
 ## Scope of the price
 
 The model chooses the charge alphabet, the contact phases
