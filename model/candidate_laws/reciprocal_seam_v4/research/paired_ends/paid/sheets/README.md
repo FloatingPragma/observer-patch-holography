@@ -15,6 +15,14 @@ the four geometric integers before either receiver reads the
 colour survey or the amount paid. The transverse currents
 distinguish two charges with identical work spectra.
 
+Two other measurements use different inputs. The
+[winding experiment](winding/README.md) weighs the whole
+spectrum without a line selector and resolves two low
+responses at the same price. In the [plane experiment](turns/README.md)
+the banks recover that price using pulses on the charged
+links. Reversing the plane order reverses the signed tap
+on the same trials that measure charge and exchange.
+
 ## What is measured?
 
 Use the [filled guide](../packet/WORK.md) with eight
