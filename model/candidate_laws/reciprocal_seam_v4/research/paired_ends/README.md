@@ -15,6 +15,13 @@ muon and tau. This separate test needs no Planck clock.
 [Decisions](PLAN.md) · [Local rule and readout](TRANSFER.md) ·
 [Exclusion](SCALE.md) · [Exact arithmetic](Scale.lean)
 
+With a [neutral supply and filled ports](paid/README.md)
+each receiver can measure the price of one delivery
+from phase and motion. The common speed inferred from
+a local contact fails a separate travelling comparison.
+Matching the charged speed to the colour signal passes
+that test and preserves the rest exclusion.
+
 ## What do L and R record?
 
 L loads one lower in a prepared profile on one end of a

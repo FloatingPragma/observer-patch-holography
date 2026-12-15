@@ -94,11 +94,11 @@ def forecast(rest, speed):
             for weight in (2., 2.5, 2.5)]
 
 
-def infer(records):
+def infer(records, *, travelling=None):
     n, s = records["n"], records["side"]
     if type(n) is not int or not 8 <= n <= 202 or type(s) is not int or s not in (-1, 1):
         raise ValueError("Unknown observation schedule")
-    speed = neutral(records["turn"], 2**n)
+    speed = neutral(records["turn"], 2**n) if travelling is None else travelling
     rest = clock(records["arms"], s)
     moving = inertia(records["direct"], s, speed)
     paid = supply(records["supply"])
