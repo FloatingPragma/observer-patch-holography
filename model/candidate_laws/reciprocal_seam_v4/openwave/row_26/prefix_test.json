@@ -1,0 +1,109 @@
+{
+  "scope": "Independent geometric controls. Unit response for normalization only.",
+  "conditional_receipts": {
+    "angular_release.json": "6789d76a98cb35d8ef0d93bdd3c4b1b30606d9c84c1abc03d5d7a38d92383bb7",
+    "release_count.json": "e1ac3e7016de5814cd69ef645c069f861c6fb9703c9b575722bf2dfdb8d3f53c"
+  },
+  "minimum_blank_flight": 0.3465735902799727,
+  "panels": [
+    {
+      "u": 0.2,
+      "v": 0.35,
+      "blank_time": 0.1753843168295707,
+      "prefixes": [
+        {
+          "r": 0.25,
+          "control": "exterior",
+          "light": 1.0000000083748575,
+          "clock_count": 1.0000000000002445,
+          "unit_target": 1.0,
+          "modified": 1.0000000000002445
+        },
+        {
+          "r": 0.3,
+          "control": "exterior",
+          "light": 1.6666666787716817,
+          "clock_count": 1.6666666666666543,
+          "unit_target": 1.6666666666666665,
+          "modified": 2.6666666666666536
+        },
+        {
+          "r": 0.35,
+          "control": "exterior",
+          "light": 2.142857156904067,
+          "clock_count": 2.1428571428575798,
+          "unit_target": 2.142857142857143,
+          "modified": 2.1428571428575798
+        },
+        {
+          "r": 0.25,
+          "control": "wave",
+          "light": -0.18883462743724305,
+          "clock_count": -0.1888346274131157
+        },
+        {
+          "r": 0.3,
+          "control": "wave",
+          "light": -0.5110443096152851,
+          "clock_count": -0.5110443096001717
+        },
+        {
+          "r": 0.35,
+          "control": "wave",
+          "light": -0.8921228137135037,
+          "clock_count": -0.8921228137058689
+        }
+      ]
+    },
+    {
+      "u": 0.35,
+      "v": 0.5,
+      "blank_time": 0.20111887782796573,
+      "prefixes": [
+        {
+          "r": 0.4,
+          "control": "exterior",
+          "light": 0.35714285821554775,
+          "clock_count": 0.35714285714269567,
+          "unit_target": 0.3571428571428572,
+          "modified": 0.35714285714269567
+        },
+        {
+          "r": 0.45,
+          "control": "exterior",
+          "light": 0.634920636641803,
+          "clock_count": 0.6349206349202905,
+          "unit_target": 0.6349206349206349,
+          "modified": 0.6349206349202905
+        },
+        {
+          "r": 0.5,
+          "control": "exterior",
+          "light": 0.8571428592777199,
+          "clock_count": 0.8571428571437243,
+          "unit_target": 0.8571428571428572,
+          "modified": 0.8571428571437243
+        },
+        {
+          "r": 0.4,
+          "control": "wave",
+          "light": -0.35662610728016325,
+          "clock_count": -0.3566261072814744
+        },
+        {
+          "r": 0.45,
+          "control": "wave",
+          "light": -0.6158624939866805,
+          "clock_count": -0.6158624939982985
+        },
+        {
+          "r": 0.5,
+          "control": "wave",
+          "light": -0.7311542271459719,
+          "clock_count": -0.731154227142195
+        }
+      ]
+    }
+  ],
+  "measured_response": null
+}

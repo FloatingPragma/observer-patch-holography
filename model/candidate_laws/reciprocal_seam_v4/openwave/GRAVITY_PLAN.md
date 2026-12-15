@@ -2,9 +2,13 @@
 
 15 December 2026 · Reciprocal Seam v4 · [Results by comparison](GRAVITY.md) · [Row assessments](REVIEW.md) · [Spacetime paper](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
 
-**First target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
+**Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
-## First test on the calibrated tetrahedra
+## First test on a common source
+
+Use the [two-clock comparison](row_26/clock_balance.md) on the same weighed source used for the [central entropy comparison](row_26/pressure_balance.md). Preserve the local send, turn and return marks, independently surveyed areal radii and stable clock gains across the drive. The [held-charge control](row_27/paired_returns.md) separates a true mirror wait from a change in gain. Its linear handoff cannot test a change of propagation due to the source. The [other three routes](row_26/four_paths.md) have different calibration requirements.
+
+## Independent test on the calibrated tetrahedra
 
 1. Verify the [three self comparisons](row_26/rim_refocus.md). A launch interval in which these fail does not establish two moving point positions. With fixed Euclidean station distances the corrected pair survey is [necessarily flat](row_26/pair_flat.md). Increasing the number of launches cannot change this result.
 2. Identify independent signals for [the ten squared ranges](row_26/tetra_ranges.md) after both members of the source can affect reception. Keep the [one-bit transfer](row_27/visit_clock.md) and [quiet receiver](row_26/rim_receivers.md) controls. A source-blind [first arrival](row_26/first_six.md) cannot calibrate a later response by itself. Verify proper lengths including any lapse conversion, the same rest section and the [error bound](row_26/range_precision.md).

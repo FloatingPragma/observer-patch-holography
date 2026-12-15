@@ -1,0 +1,210 @@
+{
+  "scope": "Conditional charts and synthetic incidences. No measured v4 geometry.",
+  "radial_cosines": [
+    0.6,
+    -0.8,
+    0.8
+  ],
+  "half_width": 0.0001,
+  "half_angle": 0.001,
+  "sample_turn": [
+    [
+      1.0000117569763649e-07,
+      1.5718169562087336
+    ],
+    [
+      9.99989076501988e-08,
+      1.5697757147421652
+    ]
+  ],
+  "drive_step": 0.001,
+  "sample_at_drive_step": [
+    {
+      "theta": [
+        0.9279868474834242,
+        0.9272952180016123,
+        0.9266049013780304
+      ],
+      "azimuth": 0.0013608292700363167
+    },
+    {
+      "theta": [
+        2.497698063987245,
+        2.498091544796509,
+        2.498484522683144
+      ],
+      "azimuth": -0.0007654659060882367
+    },
+    {
+      "theta": [
+        0.6438893752922814,
+        0.6435011087932843,
+        0.6431133332743598
+      ],
+      "azimuth": 0.0007654658932689741
+    }
+  ],
+  "comparisons": [
+    {
+      "x": 0.2,
+      "charts": {
+        "static": {
+          "two_rays": 0.9999976819433857,
+          "grazing": 0.9999980766577932,
+          "naive_one_ray": 0.9999976818978965,
+          "direct_release": 1.0000000000000004,
+          "max_held_slope_error": 3.3308078517535478e-12
+        },
+        "radial_change": {
+          "two_rays": -5.557300661318543e-07,
+          "grazing": 0.0,
+          "naive_one_ray": 0.9999968559946409,
+          "direct_release": 0.0,
+          "max_held_slope_error": 1.4643281864845648e-08
+        },
+        "both": {
+          "two_rays": 0.9999971476276226,
+          "grazing": 0.9999979552029747,
+          "naive_one_ray": 1.9999945580594316,
+          "direct_release": 1.0000000000000004,
+          "max_held_slope_error": 1.4877114762334998e-08
+        },
+        "lapse_only": {
+          "two_rays": 0.0,
+          "grazing": 0.0,
+          "naive_one_ray": 0.0,
+          "direct_release": 0.0,
+          "max_held_slope_error": 4.758138327787265e-13
+        },
+        "wave": {
+          "two_rays": -0.08257924736276757,
+          "grazing": -0.08257953992039935,
+          "naive_one_ray": -0.08257924738559914,
+          "direct_release": -0.08257946105400416,
+          "max_held_slope_error": 1.1895762153102396e-12
+        }
+      }
+    },
+    {
+      "x": 0.25,
+      "charts": {
+        "static": {
+          "two_rays": 0.9999984275913532,
+          "grazing": 0.9999981666756336,
+          "naive_one_ray": 0.9999984276124404,
+          "direct_release": 1.0000000000000018,
+          "max_held_slope_error": 1.3481993299535588e-12
+        },
+        "radial_change": {
+          "two_rays": -4.677650974893588e-07,
+          "grazing": 0.0,
+          "naive_one_ray": 0.9999978250815316,
+          "direct_release": 0.0,
+          "max_held_slope_error": 6.252562578801246e-09
+        },
+        "both": {
+          "two_rays": 0.9999979738332517,
+          "grazing": 0.9999980111591866,
+          "naive_one_ray": 1.9999962661430308,
+          "direct_release": 1.0000000000000018,
+          "max_held_slope_error": 6.38913666417551e-09
+        },
+        "lapse_only": {
+          "two_rays": 0.0,
+          "grazing": 0.0,
+          "naive_one_ray": 0.0,
+          "direct_release": 0.0,
+          "max_held_slope_error": 2.6963986599071177e-12
+        },
+        "wave": {
+          "two_rays": -0.3328101989796472,
+          "grazing": -0.33281105190784144,
+          "naive_one_ray": -0.3328101990005602,
+          "direct_release": -0.3328108117711158,
+          "max_held_slope_error": 1.7447154831984335e-12
+        }
+      }
+    },
+    {
+      "x": 0.4,
+      "charts": {
+        "static": {
+          "two_rays": 0.9999992319135453,
+          "grazing": 0.9999985566479797,
+          "naive_one_ray": 0.9999992319933981,
+          "direct_release": 1.0000000000000009,
+          "max_held_slope_error": 1.268984917146554e-12
+        },
+        "radial_change": {
+          "two_rays": -4.102112191595175e-07,
+          "grazing": 0.0,
+          "naive_one_ray": 0.9999988232850323,
+          "direct_release": 0.0,
+          "max_held_slope_error": 1.1605034710981954e-09
+        },
+        "both": {
+          "two_rays": 0.9999988190738524,
+          "grazing": 0.9999982789128947,
+          "naive_one_ray": 1.9999980538623514,
+          "direct_release": 1.0000000000000009,
+          "max_held_slope_error": 1.2057301823631406e-09
+        },
+        "lapse_only": {
+          "two_rays": 0.0,
+          "grazing": 0.0,
+          "naive_one_ray": 0.0,
+          "direct_release": 0.0,
+          "max_held_slope_error": 7.930878176409806e-13
+        },
+        "wave": {
+          "two_rays": -1.0186479909393975,
+          "grazing": -1.0186490112280844,
+          "naive_one_ray": -1.0186479909552668,
+          "direct_release": -1.0186490697686734,
+          "max_held_slope_error": 1.427469253911795e-12
+        }
+      }
+    },
+    {
+      "x": 0.5,
+      "charts": {
+        "static": {
+          "two_rays": 0.9999994220523112,
+          "grazing": 0.9999989166703249,
+          "naive_one_ray": 0.9999994221405878,
+          "direct_release": 0.99999999999998,
+          "max_held_slope_error": 1.0311751452718454e-12
+        },
+        "radial_change": {
+          "two_rays": -4.446496226773178e-07,
+          "grazing": 0.0,
+          "naive_one_ray": 0.9999989890523697,
+          "direct_release": 0.0,
+          "max_held_slope_error": 5.801693570006705e-10
+        },
+        "both": {
+          "two_rays": 0.9999989617441585,
+          "grazing": 0.999998527755952,
+          "naive_one_ray": 1.9999983981046354,
+          "direct_release": 0.99999999999998,
+          "max_held_slope_error": 6.098452853819936e-10
+        },
+        "lapse_only": {
+          "two_rays": 0.0,
+          "grazing": 0.0,
+          "naive_one_ray": 0.0,
+          "direct_release": 0.0,
+          "max_held_slope_error": 8.72413252750448e-13
+        },
+        "wave": {
+          "two_rays": -0.18246920656415921,
+          "grazing": -0.18246821415074388,
+          "naive_one_ray": -0.1824692065417466,
+          "direct_release": -0.1824695108280719,
+          "max_held_slope_error": 1.268984917146554e-12
+        }
+      }
+    }
+  ],
+  "observed_release": null
+}

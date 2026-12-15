@@ -4,11 +4,15 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Which observations could settle OW-26?
+
+[Four paths](row_26/four_paths.md) lead to the same test of release. A [central entropy profile and two opposite radial readings](row_26/null_shell.md) would suffice at one release epoch. The [two-clock comparison](row_26/clock_balance.md) needs two reflections and a source control at each neighbouring pair. On the [registered H–P link](row_27/paired_returns.md) the background changes and the tagged times stay fixed after charges are held. A [clock and entropy test](row_26/pressure_balance.md) would suffice on matched proper regions. The [calibrated colour response](row_26/angular_form.md) shrinks a boundary in angular units at fixed volume, but [no local scalar conversion](row_26/angular_cotton.md) gives the proposed round rest section.
+
 ## What happened when the source changed?
 
 **A detector that sees the change can still give the wrong geometry.** On the [two-radius survey](row_26/rim_shift.md), C at 11 receives only one member of a source pair. C at 12 detects their correlation. A second [receiver control](row_26/rim_receivers.md) removes an apparent sign reversal by changing what D retains. [Refocusing](row_26/rim_refocus.md) separates a gain change from a change of position. A [finite proof](row_26/pair_flat.md) explains why corrected ranges derived from one Euclidean station table give flat geometry regardless of the signal.
 
-A shorter physical test needs [ten independent geodesic ranges](row_26/tetra_ranges.md). They recover the leading whole-boundary response even with small errors of placement. [One more radius](row_26/vacuum_tetra.md) can remove a common additive bias on a constant-curvature reference. The [required precision](row_26/range_precision.md) and the identification of these distances in the observer records remain separate requirements.
+A separate spatial test uses [ten independent geodesic ranges](row_26/tetra_ranges.md). They recover the leading whole-boundary response even with small errors of placement. [One more radius](row_26/vacuum_tetra.md) can remove a common additive bias on a constant-curvature reference. The [required precision](row_26/range_precision.md) and the identification of these distances in the observer records remain separate requirements.
 
 **Can information about the source supply the missing ruler?** [Six reports](row_26/six_reports.md) keep all the source information carried by nine terminal positions. The [first third direction](row_26/first_rank.md) appears at cut 12 for the separate position reports. All four [small-ball responses](row_26/source_metric.md) have the sign of contraction there. Yet the [directional changes](row_26/all_labels.md) disagree between two different markers under every fixed disclosure of either source choice. This is a limit of these indicators. Different probes can also change the experiment. A [single earlier presence bit](row_27/visit_clock.md) independently tests active contact duration.
 

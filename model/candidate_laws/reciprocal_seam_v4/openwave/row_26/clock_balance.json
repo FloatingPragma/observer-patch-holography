@@ -1,0 +1,360 @@
+{
+  "scope": "Synthetic clock checks on comparison metrics. The radii and source response are controls.",
+  "steps": [
+    0.002,
+    0.001
+  ],
+  "drive_step": 0.0001,
+  "raw_example": {
+    "-0.0001": [
+      0.0009682474828830548,
+      0.0009679870866907266,
+      0.0009682441902262611,
+      0.0010330714366129372
+    ],
+    "0.0001": [
+      0.0009682441902262611,
+      0.0009679870866907266,
+      0.0009682474828830548,
+      0.0010330714366129372
+    ]
+  },
+  "records": [
+    {
+      "control": "quiet",
+      "radius": 0.25,
+      "coarse": {
+        "echo": 0.0,
+        "clock": 0.0,
+        "spatial": 0.0,
+        "pressure_check": 0.0,
+        "force_r2": 0.0,
+        "outgoing_only": 0.0
+      },
+      "fine": {
+        "echo": 0.0,
+        "clock": 0.0,
+        "spatial": 0.0,
+        "pressure_check": 0.0,
+        "force_r2": 0.0,
+        "outgoing_only": 0.0
+      },
+      "extrapolated": {
+        "echo": 0.0,
+        "clock": 0.0,
+        "spatial": 0.0,
+        "pressure_check": 0.0,
+        "force_r2": 0.0,
+        "outgoing_only": 0.0
+      }
+    },
+    {
+      "control": "quiet",
+      "radius": 0.375,
+      "coarse": {
+        "echo": 0.0,
+        "clock": 0.0,
+        "spatial": 0.0,
+        "pressure_check": 0.0,
+        "force_r2": 0.0,
+        "outgoing_only": 0.0
+      },
+      "fine": {
+        "echo": 0.0,
+        "clock": 0.0,
+        "spatial": 0.0,
+        "pressure_check": 0.0,
+        "force_r2": 0.0,
+        "outgoing_only": 0.0
+      },
+      "extrapolated": {
+        "echo": 0.0,
+        "clock": 0.0,
+        "spatial": 0.0,
+        "pressure_check": 0.0,
+        "force_r2": 0.0,
+        "outgoing_only": 0.0
+      }
+    },
+    {
+      "control": "quiet",
+      "radius": 0.5,
+      "coarse": {
+        "echo": 0.0,
+        "clock": 0.0,
+        "spatial": 0.0,
+        "pressure_check": 0.0,
+        "force_r2": 0.0,
+        "outgoing_only": 0.0
+      },
+      "fine": {
+        "echo": 0.0,
+        "clock": 0.0,
+        "spatial": 0.0,
+        "pressure_check": 0.0,
+        "force_r2": 0.0,
+        "outgoing_only": 0.0
+      },
+      "extrapolated": {
+        "echo": 0.0,
+        "clock": 0.0,
+        "spatial": 0.0,
+        "pressure_check": 0.0,
+        "force_r2": 0.0,
+        "outgoing_only": 0.0
+      }
+    },
+    {
+      "control": "lapse_and_volume",
+      "radius": 0.25,
+      "coarse": {
+        "echo": 4.23725134174558,
+        "clock": 14.662261458147974,
+        "spatial": 0.9931057832216204,
+        "pressure_check": -0.0062991859148522344,
+        "force_r2": 0.9915309867429072,
+        "outgoing_only": 0.9915309867429072
+      },
+      "fine": {
+        "echo": 4.251917402992399,
+        "clock": 14.726435120273607,
+        "spatial": 0.9965431413263436,
+        "pressure_check": -0.0031746586171976787,
+        "force_r2": 0.995749476672044,
+        "outgoing_only": 0.995749476672044
+      },
+      "extrapolated": {
+        "echo": 4.266583464239218,
+        "clock": 14.79060878239924,
+        "spatial": 0.9999804994310668,
+        "pressure_check": -5.0131319543123e-05,
+        "force_r2": 0.9999679666011809,
+        "outgoing_only": 0.9999679666011809
+      }
+    },
+    {
+      "control": "lapse_and_volume",
+      "radius": 0.375,
+      "coarse": {
+        "echo": 3.091949109010749,
+        "clock": 5.525198537805309,
+        "spatial": 0.9964289120835421,
+        "pressure_check": -0.0069515186119251116,
+        "force_r2": 0.9938220926040702,
+        "outgoing_only": 0.9938220926040702
+      },
+      "fine": {
+        "echo": 3.0974767021912255,
+        "clock": 5.545876684753814,
+        "spatial": 0.9982102653545941,
+        "pressure_check": -0.003483302469186267,
+        "force_r2": 0.9969040269286493,
+        "outgoing_only": 0.9969040269286493
+      },
+      "extrapolated": {
+        "echo": 3.103004295371702,
+        "clock": 5.5665548317023195,
+        "spatial": 0.9999916186256461,
+        "pressure_check": -1.5086326447422138e-05,
+        "force_r2": 0.9999859612532285,
+        "outgoing_only": 0.9999859612532285
+      }
+    },
+    {
+      "control": "lapse_and_volume",
+      "radius": 0.5,
+      "coarse": {
+        "echo": 2.6631411203487,
+        "clock": 1.7541052958998105,
+        "spatial": 0.9986779201307625,
+        "pressure_check": -0.007995794124746047,
+        "force_r2": 0.9946800230683894,
+        "outgoing_only": 0.9946800230683894
+      },
+      "fine": {
+        "echo": 2.664896393102455,
+        "clock": 1.7659337790303375,
+        "spatial": 0.9993361474134207,
+        "pressure_check": -0.003998931139237216,
+        "force_r2": 0.9973366818438021,
+        "outgoing_only": 0.9973366818438021
+      },
+      "extrapolated": {
+        "echo": 2.6666516658562105,
+        "clock": 1.7777622621608646,
+        "spatial": 0.9999943746960789,
+        "pressure_check": -2.0681537283850915e-06,
+        "force_r2": 0.9999933406192147,
+        "outgoing_only": 0.9999933406192147
+      }
+    },
+    {
+      "control": "reversed",
+      "radius": 0.25,
+      "coarse": {
+        "echo": 4.271221836822039,
+        "clock": -19.218245248928454,
+        "spatial": 1.0010676180051654,
+        "pressure_check": -7.974643972635514,
+        "force_r2": -0.9925933751537129,
+        "outgoing_only": -0.9925933751537129
+      },
+      "fine": {
+        "echo": 4.268943235278598,
+        "clock": -19.279978023632793,
+        "spatial": 1.0005335707684213,
+        "pressure_check": -7.987261227952796,
+        "force_r2": -0.9962817362197778,
+        "outgoing_only": -0.9962817362197778
+      },
+      "extrapolated": {
+        "echo": 4.266664633735156,
+        "clock": -19.341710798337132,
+        "spatial": 0.9999995235316772,
+        "pressure_check": -7.999878483270079,
+        "force_r2": -0.9999700972858426,
+        "outgoing_only": -0.9999700972858426
+      }
+    },
+    {
+      "control": "reversed",
+      "radius": 0.375,
+      "coarse": {
+        "echo": 3.10845440453737,
+        "clock": -10.950884016313166,
+        "spatial": 1.0017480014622384,
+        "pressure_check": -5.326168684442839,
+        "force_r2": -0.9955652552038265,
+        "outgoing_only": -0.9955652552038265
+      },
+      "fine": {
+        "echo": 3.1057403748553853,
+        "clock": -10.966810236641589,
+        "spatial": 1.000873362990505,
+        "pressure_check": -5.329732109380969,
+        "force_r2": -0.9977761780273584,
+        "outgoing_only": -0.9977761780273584
+      },
+      "extrapolated": {
+        "echo": 3.103026345173401,
+        "clock": -10.982736456970011,
+        "spatial": 0.9999987245187718,
+        "pressure_check": -5.333295534319099,
+        "force_r2": -0.9999871008508903,
+        "outgoing_only": -0.9999871008508903
+      }
+    },
+    {
+      "control": "reversed",
+      "radius": 0.5,
+      "coarse": {
+        "echo": 2.6737936373410442,
+        "clock": -8.884255510077224,
+        "spatial": 1.0026726140028916,
+        "pressure_check": -4.000044225614221,
+        "force_r2": -0.9973494988042185,
+        "outgoing_only": -0.9973494988042185
+      },
+      "fine": {
+        "echo": 2.6702261799749496,
+        "clock": -8.886545371307285,
+        "spatial": 1.001334817490606,
+        "pressure_check": -4.0000110592339695,
+        "force_r2": -0.9986707121263786,
+        "outgoing_only": -0.9986707121263788
+      },
+      "extrapolated": {
+        "echo": 2.666658722608855,
+        "clock": -8.888835232537346,
+        "spatial": 0.9999970209783204,
+        "pressure_check": -3.9999778928537184,
+        "force_r2": -0.9999919254485387,
+        "outgoing_only": -0.9999919254485391
+      }
+    },
+    {
+      "control": "time_only",
+      "radius": 0.25,
+      "coarse": {
+        "echo": 0.0,
+        "clock": 6.969251564736823e-11,
+        "spatial": 0.0,
+        "pressure_check": 1.6334183354851928e-11,
+        "force_r2": 4.083545838712982e-12,
+        "outgoing_only": 0.992592969874338
+      },
+      "fine": {
+        "echo": 0.0,
+        "clock": 1.40689543348671e-10,
+        "spatial": 0.0,
+        "pressure_check": 3.297411172234477e-11,
+        "force_r2": 8.243527930586192e-12,
+        "outgoing_only": 0.9962816348988836
+      },
+      "extrapolated": {
+        "echo": 0.0,
+        "clock": 2.116865710499738e-10,
+        "spatial": 0.0,
+        "pressure_check": 4.961404008983761e-11,
+        "force_r2": 1.2403510022459402e-11,
+        "outgoing_only": 0.9999702999234291
+      }
+    },
+    {
+      "control": "time_only",
+      "radius": 0.375,
+      "coarse": {
+        "echo": 0.0,
+        "clock": 3.324337333188154e-11,
+        "spatial": 0.0,
+        "pressure_check": 1.0713196483907138e-11,
+        "force_r2": 4.017448681465177e-12,
+        "outgoing_only": 0.9955640708698126
+      },
+      "fine": {
+        "echo": 0.0,
+        "clock": -4.862603375510588e-11,
+        "spatial": 0.0,
+        "pressure_check": -1.5670499159360293e-11,
+        "force_r2": -5.87643718476011e-12,
+        "outgoing_only": 0.9977758829424109
+      },
+      "extrapolated": {
+        "echo": 0.0,
+        "clock": -1.304954408420933e-10,
+        "spatial": 0.0,
+        "pressure_check": -4.2054194802627724e-11,
+        "force_r2": -1.5770323050985397e-11,
+        "outgoing_only": 0.9999876950150093
+      }
+    },
+    {
+      "control": "time_only",
+      "radius": 0.5,
+      "coarse": {
+        "echo": 0.0,
+        "clock": 6.804366098345227e-11,
+        "spatial": 0.0,
+        "pressure_check": 2.55163728687946e-11,
+        "force_r2": 1.27581864343973e-11,
+        "outgoing_only": 0.9973463247317529
+      },
+      "fine": {
+        "echo": 0.0,
+        "clock": -1.457688136863311e-11,
+        "spatial": 0.0,
+        "pressure_check": -5.466330513237416e-12,
+        "force_r2": -2.733165256618708e-12,
+        "outgoing_only": 0.9986699212877126
+      },
+      "extrapolated": {
+        "echo": 0.0,
+        "clock": -9.719742372071849e-11,
+        "spatial": 0.0,
+        "pressure_check": -3.6449033895269434e-11,
+        "force_r2": -1.8224516947634717e-11,
+        "outgoing_only": 0.9999935178436723
+      }
+    }
+  ]
+}

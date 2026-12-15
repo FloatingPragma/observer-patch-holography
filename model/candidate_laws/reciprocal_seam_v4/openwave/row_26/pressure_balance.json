@@ -1,0 +1,125 @@
+{
+  "scope": "Conditional spherical scalar. Central matter readings in the supplied field. Geometry controls are analytic.",
+  "source_sha256": "068fe2b61ca71a82d80e772fd300dde62e9b46221948da7d3c4425c8b6885c18",
+  "independent_area_coefficient": null,
+  "physical_clock_and_radius_correspondence": null,
+  "radial_coverage_certificate": null,
+  "cases": [
+    {
+      "width": 0.0125,
+      "energy": 14.202166297793855,
+      "caps": [
+        {
+          "u": 0.25,
+          "v": 0.375,
+          "weighted_entropy_difference": 2.049020314399068,
+          "source_from_caps": 14.202166297793806,
+          "required_eta_times_shell_volume_if_zero_radial_term": 2.049020314399068,
+          "recorded_proper_shell_change": null,
+          "recorded_integrated_radial_residual": null
+        },
+        {
+          "u": 0.375,
+          "v": 0.5,
+          "weighted_entropy_difference": 3.3900655103964605,
+          "source_from_caps": 14.202166297793841,
+          "required_eta_times_shell_volume_if_zero_radial_term": 3.3900655103964605,
+          "recorded_proper_shell_change": null,
+          "recorded_integrated_radial_residual": null
+        }
+      ],
+      "predicted_eta_times_inward": {
+        "0.25": 56.80866519117542,
+        "0.5": 14.202166297793855
+      },
+      "controls_at_eta_one": [
+        {
+          "control": "unchanged",
+          "central_residual": 44.61742130620973,
+          "radial_residual": -0.0,
+          "combined": 44.61742130620973,
+          "release_r2": 0.0
+        },
+        {
+          "control": "matched",
+          "central_residual": 0.0,
+          "radial_residual": 2.842170943040401e-14,
+          "combined": 9.417244944623305e-15,
+          "release_r2": 3.5505415744484634
+        },
+        {
+          "control": "reversed",
+          "central_residual": 0.0,
+          "radial_residual": 269.3151534989057,
+          "combined": 89.23484261241946,
+          "release_r2": -3.5505415744484647
+        },
+        {
+          "control": "tilt_only",
+          "central_residual": 44.61742130620973,
+          "radial_residual": -134.65757674945286,
+          "combined": 0.0,
+          "release_r2": 3.550541574448464
+        }
+      ]
+    },
+    {
+      "width": 0.00625,
+      "energy": 28.40433259558771,
+      "caps": [
+        {
+          "u": 0.25,
+          "v": 0.375,
+          "weighted_entropy_difference": 4.098040628798137,
+          "source_from_caps": 28.40433259558762,
+          "required_eta_times_shell_volume_if_zero_radial_term": 4.098040628798137,
+          "recorded_proper_shell_change": null,
+          "recorded_integrated_radial_residual": null
+        },
+        {
+          "u": 0.375,
+          "v": 0.5,
+          "weighted_entropy_difference": 6.780131020792919,
+          "source_from_caps": 28.404332595587675,
+          "required_eta_times_shell_volume_if_zero_radial_term": 6.780131020792919,
+          "recorded_proper_shell_change": null,
+          "recorded_integrated_radial_residual": null
+        }
+      ],
+      "predicted_eta_times_inward": {
+        "0.25": 113.61733038235084,
+        "0.5": 28.40433259558771
+      },
+      "controls_at_eta_one": [
+        {
+          "control": "unchanged",
+          "central_residual": 89.23484261241946,
+          "radial_residual": -0.0,
+          "combined": 89.23484261241946,
+          "release_r2": 0.0
+        },
+        {
+          "control": "matched",
+          "central_residual": 0.0,
+          "radial_residual": 5.684341886080802e-14,
+          "combined": 1.883448988924661e-14,
+          "release_r2": 7.101083148896927
+        },
+        {
+          "control": "reversed",
+          "central_residual": 0.0,
+          "radial_residual": 538.6303069978114,
+          "combined": 178.4696852248389,
+          "release_r2": -7.1010831488969295
+        },
+        {
+          "control": "tilt_only",
+          "central_residual": 89.23484261241946,
+          "radial_residual": -269.3151534989057,
+          "combined": 0.0,
+          "release_r2": 7.101083148896928
+        }
+      ]
+    }
+  ]
+}
