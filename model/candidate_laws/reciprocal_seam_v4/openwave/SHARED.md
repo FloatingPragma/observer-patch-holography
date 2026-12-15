@@ -2,6 +2,8 @@
 
 16 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Which energy comparisons transfer?** A [conserved sweep current](row_26/mark_limit.md) gives the energy of a prepared scalar pulse in the chosen clock units. A related [phase comparison on three charges](row_13/fringe_gap.md) limits full separation at unchanged price even though [distant charges can match the initial price](row_13/triple_packet.md). [Two switching cells](row_23/price_swap.md) still need a coherent supplier under additive price conservation. No common absolute rest energy follows from the three experiments.
+
 **What survives the clock calibration?** An [interval ratio](row_26/gate_ratio.md) tests the optical change that [a held ray](row_27/cone_ray.md) should see. A [logarithmic clock score](row_27/rim_log.md) can agree under different propagation laws. [Direct echo means](row_27/cap_delay.md) and [local face readings](row_27/face_scale.md) do not independently identify physical area. On the same nine, [two measured parity bits](row_26/price_angles.md) predict the angular means.
 
 **How tightly do the charges travel?** A [charged triple](row_13/charged_span.md) can fit five places through write 14. The next stop forces a tail on every tested launch. [Two separated probes](row_23/alternating_price.md) distinguish exposure order even at matched total work. Neither test gives a breakup energy.

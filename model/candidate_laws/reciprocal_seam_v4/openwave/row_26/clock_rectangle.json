@@ -1,0 +1,104 @@
+{
+  "scope": "One common central clock on a chiral vacuum. Finite counts assume field modes.",
+  "central_charge": 1,
+  "density": 8,
+  "high": 960,
+  "pairs_for_bound": 849346560000,
+  "bands": 7679,
+  "arms": [
+    {
+      "width": 0.0125,
+      "finite_count": {
+        "scores_over_2pi": [
+          [
+            2.6600071224380195,
+            4.258212161847912,
+            5.323681741745304
+          ],
+          [
+            2.3633599674566756,
+            3.5476426620622354,
+            4.258212161847912
+          ],
+          [
+            1.7700655194682973,
+            2.3633599674566774,
+            2.6600071224380195
+          ]
+        ],
+        "moments": [
+          28.404302401773634,
+          14.202151200886789,
+          7.102227513273391
+        ],
+        "middle_prediction": 3.547642773595362,
+        "entropy_predictions": [
+          11.306267641005968,
+          17.347234886287882,
+          23.897842565397074
+        ],
+        "eta_times_strength": 3.550537800221697
+      },
+      "limiting_entropy_cross": -11.144696821702551,
+      "limiting_central_energy_interval": [
+        14.189868707475972,
+        14.237326462350472
+      ],
+      "finite_word_estimate": 14.189864130700498,
+      "retimed_log_cross": 133.7363618604306,
+      "counts_log_cross": 133.736318725338,
+      "between_pairs_log_cross": 0.0,
+      "within_pair_cross_bound": 8.881048429121104e-06,
+      "absolute_energy_leak_bound": 6.714112613936892e-06,
+      "max_guide_endpoint_mean_below": 2e-12,
+      "min_discrepancy_at_one_pair": 33.43409046510765
+    },
+    {
+      "width": 0.00625,
+      "finite_count": {
+        "scores_over_2pi": [
+          [
+            5.324066024342486,
+            8.519752293724274,
+            10.650086500492963
+          ],
+          [
+            4.7319250938957325,
+            7.099331525329136,
+            8.519752293724288
+          ],
+          [
+            3.5476426620622328,
+            4.731925093895736,
+            5.324066024342484
+          ]
+        ],
+        "moments": [
+          56.79769705930357,
+          28.39884852965207,
+          14.199618479078367
+        ],
+        "middle_prediction": 7.0993634049632695,
+        "entropy_predictions": [
+          22.65951941657375,
+          34.720568696247895,
+          47.809461602133446
+        ],
+        "eta_times_strength": 7.099712132413018
+      },
+      "limiting_entropy_cross": -22.303881400679924,
+      "limiting_central_energy_interval": [
+        28.398183800428768,
+        28.421868691004605
+      ],
+      "finite_word_estimate": 28.396776910961794,
+      "retimed_log_cross": 267.64657680815907,
+      "counts_log_cross": 267.6333171873175,
+      "between_pairs_log_cross": 0.0,
+      "within_pair_cross_bound": 8.74205730642834e-06,
+      "absolute_energy_leak_bound": 6.609034699145128e-06,
+      "max_guide_endpoint_mean_below": 2e-12,
+      "min_discrepancy_at_one_pair": 66.91164420203977
+    }
+  ]
+}
