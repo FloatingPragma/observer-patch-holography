@@ -33,6 +33,12 @@ and pairs of addresses in place of a momentum selector. The
 spectral weights and a [separate pulse calibration](points/CLOCK.md)
 at 1950 give two measurements of the normal period.
 
+The [short work comparisons](moments/README.md) recover
+the individual links before any line is resolved. One hidden
+component carries over 99.5% of the unseen link variance in
+the independent cosine family. A [single matching](moments/MATCHING.md)
+from a sharp v4 launch fails the local distribution test.
+
 ## What is measured?
 
 Use the [filled guide](../packet/WORK.md) with eight
