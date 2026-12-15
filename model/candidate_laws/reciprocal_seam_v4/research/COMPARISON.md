@@ -112,6 +112,12 @@ introduce competing low modes. Moving the same lower between
 different biases [predicts the receiving tip](native_pairs/TRANSFER.md)
 and resolves excess work above a fresh launch at the destination.
 
+**[Can ordinary contacts make a slow charged signal?](paired_ends/README.md)**
+The first arrival predicts 72 later, phase and push readings
+on six finite guides. With a Planck tick per count the
+smallest positive rest line misses the electron scale at
+every positive integer depth.
+
 **[Does a push measure the price of a charged return?](opposed_tips/README.md)**
 Current and transfer readings predict the work of a second
 push at two electric biases. A parked charge measures the
