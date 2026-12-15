@@ -1,0 +1,141 @@
+{
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "source": {
+    "stops": [
+      5,
+      6
+    ],
+    "tangents": [
+      "X/7",
+      "Y/7"
+    ],
+    "scale": 1000000000000,
+    "entropy_nats": [
+      [
+        72975089109,
+        0
+      ],
+      [
+        72975089109,
+        72975089109
+      ]
+    ]
+  },
+  "measured_area": null,
+  "measured_volume": null,
+  "measured_echo": null,
+  "controls": [
+    {
+      "share": 0.2,
+      "volume": 0.0318238045004,
+      "area_per_volume": 4.0,
+      "one_way": 0.4812118250596,
+      "volume_controls": [
+        0.0038678533753,
+        0.0005565444794
+      ],
+      "echo_controls": [
+        0.0339982295596,
+        0.0041839898596
+      ],
+      "hidden": [
+        -0.1230649334933,
+        1.0
+      ],
+      "hidden_volume": 8.0547361e-05,
+      "hidden_fixed_volume_area": -0.0003221894441,
+      "hidden_outer_return": 0.0,
+      "hidden_inner_return": -0.0013992465624,
+      "second_share": 0.1,
+      "gain_from_returns": [
+        0.0758845717726,
+        -0.0575648089407
+      ],
+      "absolute_gain": 0.1334493807133
+    },
+    {
+      "share": 0.35,
+      "volume": 0.0780411178406,
+      "area_per_volume": 2.725540575477,
+      "one_way": 0.680136270365,
+      "volume_controls": [
+        0.0167959983185,
+        0.0042585359176
+      ],
+      "echo_controls": [
+        0.0885282920551,
+        0.0195073612522
+      ],
+      "hidden": [
+        -0.2203517180711,
+        1.0
+      ],
+      "hidden_volume": 0.0005575088314,
+      "hidden_fixed_volume_area": -0.0015195129412,
+      "hidden_outer_return": 0.0,
+      "hidden_inner_return": -0.0061801350724,
+      "second_share": 0.175,
+      "gain_from_returns": [
+        0.1227176113059,
+        -0.090209813359
+      ],
+      "absolute_gain": 0.2129274246649
+    },
+    {
+      "share": 0.5,
+      "volume": 0.1426990816987,
+      "area_per_volume": 2.0,
+      "one_way": 0.8813735870195,
+      "volume_controls": [
+        0.044524311274,
+        0.016270259395
+      ],
+      "echo_controls": [
+        0.174266805833,
+        0.0564156756352
+      ],
+      "hidden": [
+        -0.3237316215533,
+        1.0
+      ],
+      "hidden_volume": 0.0018563319077,
+      "hidden_fixed_volume_area": -0.0037126638155,
+      "hidden_outer_return": 0.0,
+      "hidden_inner_return": -0.0166449607808,
+      "second_share": 0.25,
+      "gain_from_returns": [
+        0.1593018883936,
+        -0.1115251596075
+      ],
+      "absolute_gain": 0.2708270480011
+    },
+    {
+      "share": 0.6666666666667,
+      "volume": 0.2419560486667,
+      "area_per_volume": 1.4142135623731,
+      "one_way": 1.1462158347806,
+      "volume_controls": [
+        0.1028996163682,
+        0.0508308269149
+      ],
+      "echo_controls": [
+        0.3297192538529,
+        0.1482755692023
+      ],
+      "hidden": [
+        -0.4497024892226,
+        1.0
+      ],
+      "hidden_volume": 0.0045566132941,
+      "hidden_fixed_volume_area": -0.006444024319,
+      "hidden_outer_return": 0.0,
+      "hidden_inner_return": -0.039010239307,
+      "second_share": 0.3333333333333,
+      "gain_from_returns": [
+        0.1847817172167,
+        -0.1168055714353
+      ],
+      "absolute_gain": 0.301587288652
+    }
+  ]
+}
