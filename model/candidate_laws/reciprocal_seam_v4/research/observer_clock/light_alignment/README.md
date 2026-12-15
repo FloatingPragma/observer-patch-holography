@@ -48,6 +48,14 @@ fields that give the same four static prices.
 With [seven observers](isolation/README.md) at a time,
 the pair prices bound the extra cost of holding either
 sign even with an unknown passive electric interior.
+The [closed transport test](lift/README.md) connects
+the slow directions to a proposed two-state rotation.
+It distinguishes that signal from a change of basis at
+each site and from a central field phase.
+On the [same charged contacts](interchange/README.md)
+two inputs give a signed exchange after adding local
+port memories. The sign predicts a coincidence and
+selects a different minimum activation price.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·

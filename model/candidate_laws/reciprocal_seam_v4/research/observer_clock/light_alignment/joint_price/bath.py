@@ -32,8 +32,6 @@ class Booking:
 def field():
     """Columns are the occupied connector and the two full signed tip writes."""
     chart, d, _ = loops.geometry()
-    curl, area = pulse.faces(chart)
-    pulse.certificate(chart, curl)
     cols = np.zeros((len(chart.seams), 3))
     cols[:, 0] = loops.route(chart, source.positions(None, -J, 0, 0))
     for k, (a, b) in enumerate(LINKS, 1):
@@ -42,6 +40,13 @@ def field():
         actual = loops.route(chart, source.positions(None, -J, i, j))
         if not np.array_equal(cols @ [1, i, j], actual):
             raise ValueError("Placement disagrees with reciprocal charge writes")
+    return project(chart, d, cols)
+
+
+def project(chart, d, cols):
+    """Split full charge writes into minimum gradients and all transverse modes."""
+    curl, area = pulse.faces(chart)
+    pulse.certificate(chart, curl)
     grad = d @ splu((d.T @ d).astype(float).tocsc()).solve(d.T @ cols)
     b = H*curl @ diags(1/np.sqrt(area))
     values, axes = np.linalg.eigh((b.T @ b).toarray())
