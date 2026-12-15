@@ -2,6 +2,10 @@
 
 16 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Which experiments can share the same source?** The [signed scalar](row_26/mark_limit.md) has [a local phase change at fixed exchange angle](row_26/mark_phase.md). Its [retarded response](row_26/mark_tail.md) fails the [two-rim test](row_26/sky_tide.md) for a canonical probe on the proposed geometry. The [charged interaction at write nine](row_23/double_front.md) needs different flux branches. On the [filled guides](row_28/guide_current.md) every site has the same charge, so every [turn](../SPEC.md#the-local-comparison) leaves each internal flux zero. Even a supplied odd pair of opposite electric shifts during a wait adds the same scalar price to both sign trials. A charged probe with vacancies would need a new calibration on the weighed release.
+
+**How often can one stock escape?** On the two [touching releases](row_13/single_return.md) separation by at least 100 links from a still touching pair, within three price rungs, has probability below .947 at any preselected complete sweep. This includes both charge signs. It is an endpoint bound.
+
 **Can the receiver distinguish a source from a change in geometry?** The [local coincidence](row_26/mark_channels.md) and [routed phase](row_23/price_router.md) both weigh the prepared pulse. The [stationary source score](row_26/sky_clock.md) requires transporting the clock labels. [One radial reading](row_19/sky_source.md) can miss a factor of two in enclosed energy. Neither [two frequencies](row_26/mark_pilot.md) nor [early tags](row_27/shifted_tag.md) alone calibrate proper time.
 
 **How much breakup is still possible?** On the same two touching launches, a [wide split](row_13/revival_gap.md) and [loss of the negative charge](row_13/lower_escape.md) each have probability below one half in their specified terminal price windows. Escape of a positive charge at unchanged price remains possible in the detector. The full composites still need a rest reference.
