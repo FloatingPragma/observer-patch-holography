@@ -4,6 +4,12 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can the observers obtain a gain independent of direction?
+
+**Yes, on a monitored release.** After each pair of local writes, record the lower charges. At the first return to the starting pattern, compare a single exchange sign. The [complete six reports](row_28/return_gain.md) and a [three-home version](row_28/local_gain.md) both recover the weight m and three directional contrasts within three sweeps. A fourth sweep permits a nonnegative score for m alone. These are frequencies on independent copies. The two instruments differ because measuring the other three flags affects the answers even if the extra records are discarded.
+
+[Repeated returns](row_28/return_limit.md) also remove orientation from the mean action without changing the initial weight. For a centred gain A=m the [independent field test](row_28/field_contrast.md) predicts slope 2. The two unsymmetrized action calibrations below predict about 2.77 and 3. These predictions differ even when the detector background and overall gain are unknown. None is yet a field reading.
+
 ## When would a surface comparison imply de Sitter geometry?
 
 **A measured gain and an interval calibration play different roles.** Six homes measure two positive recurring action prices. If a directional scalar field uses this gain and a common inverse-square interval standard, the [metric and scalar action](row_28/affine_patch.md) follow. The curvature is the product of the prices in those units. At the first sweep one price vanishes. Using that gain would give a flat metric with the same light cones. The recurring gain changes when the comparison centre moves at fixed weight, so the centred calibration needs an independent test.

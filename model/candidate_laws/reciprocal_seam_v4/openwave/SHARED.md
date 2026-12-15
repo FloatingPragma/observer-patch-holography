@@ -2,6 +2,8 @@
 
 15 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Which comparisons preserve both direction and weight?** With the [flags and final sign](row_28/return_gain.md) the histories identify the three directional components. A nonnegative weighted score gives the centre-independent gain. A [permutation average](row_28/slot_weights.md) also recovers that mean, but the [bookings](row_28/slot_routes.md) cost additional operations. [Pairing the same choices](row_28/slot_pairs.md) changes the two-receiver answer. Record the joint protocol before interpreting a surface correlation.
+
 **Which distances have an independent check?** On Level 4, [two charges](row_23/price_distance.md) predict a third signal's first arrivals on one line after the initial wait is counted. Flat and curved spaces share those lengths. On the radius 3,000 guide [two taps](row_27/flight_edges.md) sample different parts of a spreading packet. On the radius 13,952 guide [ten probe pairs](row_28/ten_rays.md) recover a conditional interval form from [independent launch copies](row_26/cut_mixture.md). Keep the three sets of clocks separate.
 
 **What is derived about the action?** The [recurring response](row_28/affine_patch.md) determines the scalar curvature term if it is the field gain in the stated surface construction. The curvature coupling is 1/6. The [field comparison](row_28/field_contrast.md) tests that premise. No rest-energy term or gravitational action follows from the two positive action prices alone.
