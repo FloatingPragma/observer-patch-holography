@@ -25,6 +25,12 @@ inside .15759 to .15774. The increased selectivity costs
 many refusals. The receiver can also repeat the two orders
 on the transferred input.
 
+The [common-port transfer](COMMON_PORT.md) relaxes the
+shared phase setting. Six charged transfers and a coherent
+address register preserve the readings for arbitrary local
+phase conventions with matching face phases. A permanent
+copy of the route changes the mean to .82447.
+
 * **1 · Substrate.** The [coupled source](../pair_guide/SOURCE.md)
   emits a lower and its conjugate on two occupied guides. After
   eleven counts each side opens [twelve paths](BANK.md) from
