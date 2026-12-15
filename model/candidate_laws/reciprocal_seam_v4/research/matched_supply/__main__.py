@@ -2,14 +2,17 @@
 
 import json
 
-from . import audit, closed_plan, complement, forecast, fork, kinetic, kinetic_plan
+from . import arrival, audit, catch, closed_plan, complement, forecast, fork, kinetic, kinetic_plan
 from . import local_recoil, local_work, machine, receivers, remote, remote_plan, reversal
 
 
 def joined(impulse):
     observed = closed_plan.sample()
     expected = closed_plan.predict(observed)
+    mid = arrival.clocks()
+    stops = arrival.forecast(mid)
     return dict(observed=observed, predictions=expected, reversal=reversal.sample(expected),
+                middle=mid, stops=stops, catches=catch.sample(stops), changes=catch.controls(stops),
                 shifted=reversal.sample(expected, shift=1/108, seed=1117),
                 work=local_work.sample(), recoil=local_recoil.sample(impulse),
                 transfer=[complement.audit(*p) for p in closed_plan.SETTINGS],

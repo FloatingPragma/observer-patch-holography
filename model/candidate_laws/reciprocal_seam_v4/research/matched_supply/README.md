@@ -15,6 +15,13 @@ settings half the measured pair price misses both individual
 work intervals. The two local fits predict all 80 reversal
 signals with the bridge open for comparison.
 
+With the bridge held, the [middle counter](ARRIVAL.md) predicts
+when the far receiver will see at least 99% of the excess.
+At zero field it picks count 308. The far receiver gets 99.35%
+and measures .039955 to .041216 phase units per excess lower.
+At field +1 the prediction excludes 99% at every integer count
+through 1,024.
+
 This is a finite result for a charged mode of the [open guide](../open_guide/README.md)
 with a different supply. It excludes using an untested equality
 of storage and motion to weigh a physical electron. The laboratory

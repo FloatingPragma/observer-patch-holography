@@ -87,4 +87,13 @@ theorem offset (a b u : F) :
 theorem equal_split (a b : F) : a+b = 2*a ↔ b = a := by
   constructor <;> intro <;> grind
 
+/-- The two end intensities and the middle intensity exhaust the excess.
+    Clear the four in the end intensities and the two in the middle one. -/
+theorem flight (u v c s b : F) (even : u^2+v^2 = 1) (odd : c^2+s^2+b^2 = 1) :
+    (u+c)^2+(v+s)^2+(u-c)^2+(v-s)^2+2*b^2 = 4 := by grind
+
+/-- In the matched mode the signed contact costs fix the total bridge cost. -/
+theorem connecting_work (m n b f w : F) (total : n+b+f = 1)
+    (energy : m*n-m*b+m*f+w = m) : w = 2*m*b := by grind
+
 end ReciprocalSeam.MatchedSupply
