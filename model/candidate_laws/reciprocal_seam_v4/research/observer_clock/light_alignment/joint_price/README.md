@@ -175,6 +175,13 @@ prices to lower and dual cancels on every pair trial,
 including creation. The individual activation cannot
 resolve such a price.
 
+The [two incident faces](TURNS.md) give the same dark
+sign with no spin. They fail the separate work test.
+The uniqueness argument extends to connected scalar
+position graphs with phase-free translations. A two-state
+transport control passes the price and sign comparisons
+but is indistinguishable from a stored label on a tree.
+
 ## Replay
 
 From the repository root in a POSIX shell
