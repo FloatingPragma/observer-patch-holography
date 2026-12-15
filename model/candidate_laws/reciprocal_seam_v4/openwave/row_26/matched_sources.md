@@ -29,6 +29,18 @@ Every unprobed pair has the same marginal at every stop. Both end triples keep e
 
 On that line the high-minus-low changes in w at \(t=\pm1/16\) are \(\pm900029/972238848\). Absolute errors below .00045 per arm resolve both signs. On independent copies the changes in the all-equal rate and the [remote flip pass rate](../row_27/singlet_tag.md) must be −1/5 and −3/10 times the switch change respectively. These precision targets have yet to be reached in an archive.
 
+## Can two other measurements predict both answers?
+
+Yes, on this preparation plane. At visit 3 compare the simultaneous pairs GI and BC. At visit 5 use DE and AB. Use the fresh copies and independent basis choices of the [joint price test](price_noise.md). Let \(V_3,V_5\) here denote the two total price variances in odd units. Each variance change equals eight times the change in the probability of a match on both pairs. The two rows of their response matrix have determinant \(-2806403/2427715584\). Eliminating both preparation settings gives the held predictions
+\[
+ \binom{\Delta w_G}{\Delta w_B}
+ =\frac1{11225612}
+ \begin{pmatrix}-6407831&-3627673\\1040691&-11236257\end{pmatrix}
+ \binom{\Delta V_3}{\Delta V_5}.
+\]
+
+Both entries in each row are nonzero. For example take directions proportional to \((-52349,71168)\) and \((54119,70528)\) with the same normalization as above. The first holds the entire visit 3 price distribution fixed. The second does so at visit 5. In each case the mean is fixed, and the variance fixes the remaining probabilities on 0,1,2. Both groups' switch frequencies still change in each trial family. This excludes reading either source from either single total alone. The joint comparison includes remote contacts. A third independent preparation direction can defeat this two-reading prediction, as the [test](test_matched_sources.py) verifies. The variances are measurements of exchange activity. Interpreting them as physical stress needs another argument.
+
 ## 2b · A necessary condition even when the volumes vary
 
 Let Z be the unresolved colour entropy. At the reference the measured logical entropy slope is −dZ. Here \(dZ=k\,dw\), with \(k=2\ln(32/5)/3\) for the original sectors or \(k=3\ln(3)/10\) for [individual class reports](class_screen.md). Neither conversion uses a geometric measurement. These are different definitions of the observable. Choose one before surveying the boundary.
