@@ -11,6 +11,8 @@ SECOND = (-2, 1, 3, -1, 0, 2)
 TURN = 73
 TRIALS = 64_000_000
 SEED = 1163
+PROBE_SEED = 1171
+PROBE_COUNTS = (1, 2, TURN, 307, 308)
 
 
 def forecast():
@@ -37,3 +39,15 @@ def forecast():
                          tip=(p[0]*(q-eps), p[1]*(q+eps)),
                          work=(lo*(q-eps), hi*(q+eps))))
     return rows
+
+
+def driver(cal):
+    """The colour has two more squared field units at R, regardless of occupancy."""
+    from math import sin
+
+    x, y = cal["gain"]
+    a, b = [v/9 for v in cal["colour"]["field"]]
+    g, z = (x+y)/2, (a+b)/2
+    r = sqrt(g*g+z*z)
+    return [dict(tick=t, rate=(g*sin(t*r)/r)**2, tolerance=t*(y-x+b-a)+1e-8)
+            for t in PROBE_COUNTS]
