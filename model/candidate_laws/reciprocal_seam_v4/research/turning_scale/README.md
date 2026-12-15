@@ -10,6 +10,7 @@ exactly and fails the origin test.
 [Protocol](PLAN.md) · [Prices before the withheld trials](FORECAST.md) ·
 [Law and scale](LAW.md) · [Turn inference](TURNS.md) ·
 [Neutral battery and angular test](BATTERY.md) ·
+[Which prices admit exact payment?](PAYMENT.md) ·
 [Scalar lemmas](Turning.lean)
 
 ## What do L and R read?
@@ -42,6 +43,13 @@ work is consistent with zero on the matched transfers.
 Swapping the battery transitions resolves switch work of
 opposite signs. The active modes return after four counts
 on fresh copies. The pair passes all 36 angular comparisons.
+
+An [exact restriction](PAYMENT.md) applies to any finite-order
+rest route when all other prices match and the battery has an
+integer generator in contact units. Only one nonzero magnitude
+allows an exact single transfer that conserves free energy.
+A half-price pair control and a nearly resonant path show why
+pair payment or high success alone cannot establish this result.
 
 After the same three-count flight, the inferred charge changes
 in thirds lie inside −3.059 to −2.939 and +2.940 to +3.059.
