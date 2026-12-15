@@ -1,0 +1,46 @@
+{
+  "scope": "Supplied electric/exchange and magnetic factors, one Level 1 contact.",
+  "manifest": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+  "source": [
+    10,
+    11
+  ],
+  "receiver": [
+    0,
+    3
+  ],
+  "modes": 26,
+  "unit_flux_tilt": {
+    "0": 2.485714285714286,
+    "7": -2.485714285714286
+  },
+  "electric_variance": 5.279100480991277,
+  "unmatched_variance": 11.57751247391184,
+  "sharp_at_11": [
+    {
+      "kick": 0,
+      "forward": 0.49899172025489485,
+      "reverse_matched": 0.49899172025489485,
+      "reverse_covariance_only": 0.49899172025489485,
+      "reverse_unchanged": 0.49815208106060127
+    },
+    {
+      "kick": 1,
+      "forward": 0.49899172025489485,
+      "reverse_matched": 0.49899172025489485,
+      "reverse_covariance_only": 0.4984571268110628,
+      "reverse_unchanged": 0.4976196282663039
+    },
+    {
+      "kick": -1,
+      "forward": 0.49899172025489485,
+      "reverse_matched": 0.49899172025489485,
+      "reverse_covariance_only": 0.499259187485261,
+      "reverse_unchanged": 0.49841847706104997
+    }
+  ],
+  "remote_minus_parked": {
+    "forward": -0.012515738864156634,
+    "reverse_raw": 0
+  }
+}

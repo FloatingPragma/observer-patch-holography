@@ -2,6 +2,8 @@
 
 15 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**What could close more than one gravity comparison?** The [single scalar preparation](row_26/short_proof.md) ties the entropy and stress integrals to a test on three observer frames. One independent geometric response could normalize [all radiation directions](row_26/beam_response.md) on a specified local branch. [One shared pulse](row_27/shared_light.md) gives a field control, and [moving the observation boundary](joint_field/order_vacuum.md) tests when two receiver protocols coincide. The joint operation and the physical clock still need identification.
+
 **What can we test before selecting the whole action?** A [single beam](row_26/null_beam.md) or [three tilted regions](row_26/rim_free.md) remove the scalar ambiguity from specified comparisons. A [one-vacuum pulse](row_26/inside_metric.md) would test a disputed stress coefficient. Calibration of the same field and geometry remains open. [Two local pairs](row_28/pair_chart.md) distinguish hidden field contributions. [Complete records](row_28/history_cone.md) and [pooled return times](row_28/event_order.md) support different inferences. Neither order alone gives elapsed time.
 
 **Which measurements must stay separate?** A [repeated shape](row_13/packed_range.md) and [energy paid to widen gaps](row_13/dipole_split.md) test different aspects of persistence. [Charge fluctuations](row_23/cut_power.md) can remain when a signed response vanishes. [The same amount of shared information](row_19/cut_correlation.md) permits either direction of work. A [delayed transverse echo](row_27/fork_light.md) depends on how the receiver listens.

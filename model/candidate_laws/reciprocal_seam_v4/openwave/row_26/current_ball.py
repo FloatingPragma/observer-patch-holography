@@ -63,8 +63,8 @@ def cap(a):
     )
 
 
-def counts(level, order=12):
-    """Entropy slopes in nats per flat R^4, or per R^2 on the constant control."""
+def mode_data(level, order=12):
+    """Bin weights, reference means, signed slopes and overflow thresholds."""
     edges = partitions(level)
     y, w = leggauss(order)
     dx = np.diff(edges)[:, None] / 2
@@ -79,6 +79,12 @@ def counts(level, order=12):
     mono = mass * (mean(x) ** 2 + (2 * mean(x**2) - 1) / 3)
     dipole = mass * mean(np.sqrt(1 + x**2)) ** 2 / 3
     stop = 1 + np.ceil(3 * level / (2 * pi * edges[:-1]))
+    return mass, thermal, mono, dipole, stop
+
+
+def counts(level, order=12):
+    """Entropy slopes in nats per flat R^4, or per R^2 on the constant control."""
+    mass, thermal, mono, dipole, stop = mode_data(level, order)
     score = entropy_weight(thermal, stop)
     return dict(
         modes=4 * len(stop),

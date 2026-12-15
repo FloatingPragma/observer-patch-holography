@@ -106,6 +106,29 @@ def test_stress_and_flux_prices():
         o.decode(np.zeros(4), np.zeros((3, 9)), "A")
 
 
+def test_roundoff_is_local_to_projected_rates(monkeypatch):
+    # A dark flag from the Linux contraction was −2**−56. Model both
+    # endpoints deterministically, independent of the local BLAS library.
+    tol = 2.0**-56
+    settings = np.zeros_like(o.settings())
+    settings[0, 0, 0, 0] = -tol
+    settings[0, 1, 0, 0] = np.nextafter(1.0, 2.0)
+    monkeypatch.setattr(o, "settings", lambda: settings)
+    rho = np.zeros_like(o.EYE)
+    rho[0, 0] = 1.0
+    f, flags = o.terminal(rho, "B")
+    np.testing.assert_array_equal(flags[0, :2], [0, 1])
+    assert np.all(np.isfinite(o.decode(f, flags, "B")))
+    # Imported readings must still pass the original strict validation.
+    flags[0, 0] = -tol
+    with pytest.raises(ValueError):
+        o.decode(f, flags, "B")
+    for invalid in (-1e-12, 1 + 1e-12, np.nan, np.inf):
+        settings[0, 0, 0, 0] = invalid
+        with pytest.raises(ValueError, match="projected probability"):
+            o.terminal(rho, "B")
+
+
 def test_permutations_alone():
     sing = np.zeros((3, 3))
     sing[0, 1] = 1
@@ -145,6 +168,3 @@ def test_terminal_probabilities_and_strict_decoder():
             flags[0, 0] = invalid
             with pytest.raises(ValueError):
                 o.decode(f, flags, "B")
-    bad = np.diag([1.01, -0.01] + [0.0] * 79)
-    with pytest.raises(ValueError):
-        o.terminal(bad, "B")

@@ -18,22 +18,44 @@ def record():
             assert a.keys() == b.keys()
             for key in a:
                 compare(a[key], b[key], (*path, key))
+        elif path[:2] == ("null", "delayed") and path[-1] in {"shape", "halving"}:
+            # A phase sum of order 7e-9 amplifies one ulp to about 8e-9.
+            # Compare both ratios in the units of the original readings.
+            for panel, ratio in ((live, a), (saved, b)):
+                check_delayed_ratios(panel["null"]["delayed"], path[-1], ratio)
         elif a is None or isinstance(a, str):
             assert a == b
-        elif path[:-1] == ("null", "delayed") and path[-1] in ("shape", "halving"):
-            # The delayed null divides by about 7e-9. Check each ratio's
-            # residual in reading units. Keep the raw receipt checks below.
-            null = live["null"]["delayed"]
-            v = null["phase_sum"]
-            assert np.min(abs(v)) > 1e-10
-            weight = v if path[-1] == "shape" else v[0]
-            scale = np.max(abs(null["readings"]))
-            assert np.max(abs((a - b) * weight)) <= 8 * np.finfo(float).eps * scale
         else:
             np.testing.assert_allclose(a, b, atol=2e-9, rtol=0)
 
     compare(live, saved)
     return live
+
+
+def check_delayed_ratios(panel, key, ratio):
+    """The fixed phase difference is independent of both lag and movement."""
+    y = np.asarray(panel["readings"])
+    sums = (y[:, :, 0] - y[:, :, 1]).sum(axis=1)
+    assert np.min(abs(sums)) > 1e-10
+    # Each sum uses four readings. Compare the asymmetry to zero and
+    # the halving factor to one, allowing eight ulps per original reading.
+    ulp = np.spacing(np.max(abs(y)))
+    if key == "shape":
+        np.testing.assert_allclose(
+            np.asarray(ratio) * sums, 0, rtol=0, atol=4 * 8 * ulp
+        )
+    else:
+        assert abs((ratio - 1) * sums[0]) <= 8 * 8 * ulp
+
+
+def test_delayed_ratio_resolution(record):
+    y = record["null"]["delayed"]["readings"].copy()
+    y[0, 0, 0] = np.nextafter(y[0, 0, 0], np.inf)
+    panel = p.contrast(y)
+    for key in ("shape", "halving"):
+        check_delayed_ratios(panel, key, panel[key])
+        with pytest.raises(AssertionError):
+            check_delayed_ratios(panel, key, panel[key] + 1e-4)
 
 
 def test_common_clock_and_independent_pilots(record):

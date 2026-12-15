@@ -4,6 +4,12 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## The shortest proof so far
+
+[Four routes to the same comparison](row_26/short_proof.md) explains which physical measurements still carry the proof. A [two-sided scalar variation](row_26/thermal_curve.md) gives the entropy and [integrated stress](row_26/thermal_stress.md) on three overlapping regions. On a common local response, [ten directed beams and conservation](row_26/beam_response.md) reduce the entire radiation problem to one coefficient. [Trace gradients](row_26/trace_gradients.md) distinguish what an extension to ordinary matter would require.
+
+Compare an [empty mode with a click](row_26/area_counts.md) on blanks, keeping the geometric survey independent. If that answer carries the full response, all three frames require the same area difference. It must correspond to 3.38107 nats using the independently fixed area calibration. Combining amplitudes [before counting](row_26/matched_count.md) retains information that [separate counts](row_26/area_noise.md) lose.
+
 ## The smallest current test
 
 On a [prepared scalar beam](row_26/null_beam.md) compare the same two events before and after the field preparation. If the correlation changes by a fraction f per unit drive, the entire region's entropy slope is f/60. This requires the beam profile. The transverse check catches an alternative invisible both at the two ends and in one longitudinal mode. The result removes an uncertain matter contribution to the area comparison.

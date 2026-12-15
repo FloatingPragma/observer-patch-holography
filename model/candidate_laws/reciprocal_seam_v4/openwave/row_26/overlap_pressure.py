@@ -41,30 +41,26 @@ def settings():
     )
 
 
+def _born_rates(values):
+    """Remove only roundoff at the endpoints of a simulated probability."""
+    tol = 64 * np.finfo(float).eps
+    if not np.all((values >= -tol) & (values <= 1 + tol)):
+        raise ValueError("projected probability outside [0, 1]")
+    return np.clip(values, 0.0, 1.0)
+
+
 def terminal(rho, cut, record=False):
-    """Resolve both questions on a factor rho = x x† in 1234 order."""
-    tol = len(EYE) * np.finfo(float).eps
-    rho = np.asarray(rho, dtype=complex)
-    if rho.shape != EYE.shape or not np.all(np.isfinite(rho)) or not np.allclose(
-        rho, rho.conj().T, atol=tol, rtol=0
-    ):
-        raise ValueError("expected a finite Hermitian comparison")
-    w, v = np.linalg.eigh(rho)
-    if w[0] < -tol or abs(w.sum() - 1) > 1e-8:
-        raise ValueError("expected a positive comparison of trace one")
-    x = v * np.sqrt(np.maximum(w, 0))
-    # Score on a separate copy before the optional band record.
+    # rho is the comparison on the four interior trits, in 1234 order.
+    # Return the binned score before the rotation, on independent copies.
     u = scores(cut)
-    f = (abs(u.conj().T @ x) ** 2).sum(1).reshape(27, 3).sum(1)
+    f = (u.conj().T @ rho @ u).diagonal().real.reshape(27, 3).sum(1)
     if record:
         low = u[:, :54] @ u[:, :54].conj().T
-        x = np.hstack((low @ x, (EYE - low) @ x))
-    # A trace contraction can cancel to a negative number at a dark port.
-    passed = settings() @ x
-    hit = (abs(passed) ** 2).sum(axis=(-2, -1))
-    miss = (abs(x - passed) ** 2).sum(axis=(-2, -1))
-    flags = hit / (hit + miss)
-    return np.add.reduceat(f, [0, 10, 18, 26]), flags
+        high = EYE - low
+        rho = low @ rho @ low + high @ rho @ high
+    # Zero counts are real. Complex contraction keeps all coherences.
+    flags = np.einsum("hkij,ji->hk", settings(), rho).real
+    return _born_rates(np.add.reduceat(f, [0, 10, 18, 26])), _born_rates(flags)
 
 
 def decode(f, flags, cut):
