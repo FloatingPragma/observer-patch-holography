@@ -41,6 +41,14 @@ def settings():
     )
 
 
+def _born_rates(values):
+    """Remove only roundoff at the endpoints of a simulated probability."""
+    tol = 64 * np.finfo(float).eps
+    if not np.all((values >= -tol) & (values <= 1 + tol)):
+        raise ValueError("projected probability outside [0, 1]")
+    return np.clip(values, 0.0, 1.0)
+
+
 def terminal(rho, cut, record=False):
     # rho is the comparison on the four interior trits, in 1234 order.
     # Return the binned score before the rotation, on independent copies.
@@ -52,7 +60,7 @@ def terminal(rho, cut, record=False):
         rho = low @ rho @ low + high @ rho @ high
     # Zero counts are real. Complex contraction keeps all coherences.
     flags = np.einsum("hkij,ji->hk", settings(), rho).real
-    return np.add.reduceat(f, [0, 10, 18, 26]), flags
+    return _born_rates(np.add.reduceat(f, [0, 10, 18, 26])), _born_rates(flags)
 
 
 def decode(f, flags, cut):
