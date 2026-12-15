@@ -2,6 +2,8 @@
 
 **The information balance is proved on the prepared triples. The physical implication has one precise additional test on any admitted fixed-volume direction.** At the positive gain η fixed before the trial, the whole proper boundary must change by the amount predicted below. A shared account using only the initial electric field, its later readings and the continuing write counts on these nine holders fails that test.
 
+**[One outside receiver](joined_probes.md) can recover both source changes.** P counts a [single sign](../row_27/one_sign.md) at material stop 8 for B on the matched preparations. Both ends on the full stationary family require the [later comparisons](remote_volume.md). A [pilot of known amplitude](../row_27/joined_light.md) has source-independent transfer in this experiment even when the detector reports arrivals more frequently.
+
 **[One reference experiment](blank_capacity.md) would suffice for a fixed local survey.** Weight the area observations by G's or B's two parity answers. The two disjoint samples differ by 4.026 percentage points on the charged detector. For fixed local area and volume instruments the two independent tests are equal mean proper volumes and a mean area difference of ln(3)/20 in entropy units. This conditional test uses the same prepared reference. No small drive is necessary to measure the difference.
 
 ## 2a · Independent instruments for the same information

@@ -6,6 +6,8 @@
 
 ## First test on a common source
 
+**Shortest independent comparison on the connected apparatus.** Use P's [positive pulse](row_27/one_sign.md) on fresh copies at material mark 8. On separate copies identify the BFA boundary and interior independently. Compare the [volume-corrected slope](row_26/remote_volume.md). Hold out the GHI-only change and both [unchanged-triple controls](row_26/singlet_modes.md). A deadline detector changes its answer on the [fixed optical transfer](row_27/joined_light.md), so use a signed pilot with a stable clock. Further repetitions of that transfer alone cannot provide the spatial calibration.
+
 **First check the [reference-only comparison](row_26/blank_capacity.md).** For fixed local surveys use the two parity answers to form disjoint groups. Require equal mean proper volumes and a selected minus remaining area of ln(3)/20 in entropy units. Compare a held drive. If external information matters, keep the full matched surveys below.
 
 **Use the [two-detector test](row_26/physical_balance.md).** On the two prepared regions, preselect a [rim survey](row_26/rim_balance.md) or a [signed wave comparison](row_26/proper_trace.md). Hold the boundary rule fixed, including membership and proper timing. At stationary volume, the two area changes in entropy units must be +.00244084 and −.00244084 per unit of the opposite drive. Require each of the two single-end nulls too. The electric return on extra probe copies is an independent source check. The [original electric field](row_26/field_survey.md) cannot supply this proper survey on any of the tested write histories.
