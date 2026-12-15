@@ -6,7 +6,7 @@ import numpy as np
 from scipy.linalg import block_diag
 from scipy.special import betainc
 
-from ...dynamics import PHASE_DENOMINATOR, RATE
+from ...dynamics import RATE
 from ..native_pairs import cable, visit
 from ..work import rule
 
@@ -32,7 +32,7 @@ def strict():
 
 
 def contact(f, filled):
-    """Subtract the full B contact on the filled type, keep the same physical basis."""
+    """Subtract the empty flag cost on B and keep both physical seat labels."""
     if not filled:
         return cable.target(5, f)
     return cable.target(5, -3-f)-2*RATE*np.eye(2)
