@@ -5,11 +5,12 @@ from math import comb
 import numpy as np
 import pytest
 from scipy.sparse import eye, kron
+from scipy.sparse.linalg import expm_multiply
 
 from ...dynamics import PHASE_DENOMINATOR, RATE
 from ..matched_supply import complement, local_work
 from ..matched_supply.closed import Closed
-from . import charge, driver, plan, read
+from . import charge, driver, echo, plan, read
 from .contact import Guide, Tip
 
 
@@ -115,3 +116,28 @@ def test_mean_phase_without_terminal_bins(observed):
         assert low < target < high and high-low < .06
         assert r["work_per_colour"][0]*3 < prediction["price"][0]
         assert r["work_per_colour"][1]*3 > prediction["price"][1]
+
+
+def test_exposure_operators_and_interference(observed):
+    c = Guide(plan.FIRST)
+    whole = sum(echo.exposure(c, j, .5) for j in range(6))
+    # Each mirrored contact's reference was shifted by 2g in the full guide.
+    h = c.generator(0)+6*RATE*eye(len(c.book.words))
+    assert abs(whole-h).max() < 1e-12
+    inputs, _ = local_work.prepare(c, (0, 0), spread=False)
+    signals = [c.evolve(x, j, [1])[0] for j, x in enumerate(inputs)]
+    q = dict(contact=1, share=.5)
+    p, _ = echo.fringes(c, signals, q)
+    a = echo.exposure(c, 1, .5)
+    for j, x in enumerate(signals):
+        y = expm_multiply(-3j*a, x)
+        assert abs(np.linalg.norm(x+1j*y)**2/4-p[j, 2]) < 1e-10
+    rows = echo.sample()["rows"]
+    for side in range(2):
+        bare, shared, final = rows[3*side:3*side+3]
+        assert all(r["passed"] for r in (bare, shared, final))
+        assert bare["work"][1] < -.015 < shared["work"][0]
+        assert shared["work"][0] < 0 < shared["work"][1]
+        switches = observed["readings"][0]["terminals"][side]["work"]
+        assert switches[0] < final["work"][1] and final["work"][0] < switches[1]
+        assert max(r["peak"] for r in (bare, shared, final)) < plan.ECHO_LIMIT

@@ -2,12 +2,13 @@
 
 import json
 
-from . import charge, driver, read
+from . import charge, driver, echo, read
 
 
 def replay():
     measured = read.replay()
-    return dict(boundary=measured, colour=driver.sample(), balance=charge.sample(measured))
+    return dict(boundary=measured, colour=driver.sample(), balance=charge.sample(measured),
+                echoes=echo.sample())
 
 
 if __name__ == "__main__":

@@ -25,6 +25,11 @@ left. The two far observers can check this directly.
 | Left | −.013079 to −.013057 | .052207 to .052367 | .000507 to .001685 |
 | Right | .091378 to .091526 | −.052298 to −.052230 | .000492 to .001671 |
 
+An independent [extra exposure](EXPOSURE.md) at the far contact
+reproduces the total work on both sides. During flight the middle
+contact gives a negative response. Including half of each adjacent
+bridge gives zero within the measured uncertainty.
+
 ## What did the observers change?
 
 * **1 · Substrate.** Keep the [joined guide](../matched_supply/JOINED.md),
