@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 from scipy.linalg import expm
 
-from . import bath, ground, meters, reading
+from . import bath, ground, meters, reading, supplier
 from ..pair_source import loops
 
 
@@ -124,6 +124,20 @@ def test_shared_and_separate_baths(chart, rate):
         assert hi-lo < 9e-9
         assert abs(hi-case["work"]["total"]) < 1e-12
         assert case["work"]["fourth_error"] < 1e-12
+        assert case["turn_floor"] > .009
+        assert case["staged"]["success_floor"] > .97
+        for result in (case["fresh"], case["staged"]["price"]):
+            assert result[0] < lo-base <= hi-base < result[1]
+        if "direct" in case:
+            src = supplier.initial(chart)
+            assert src["first_step"] == 13 and src["success_floor"] > .79
+            assert case["direct"]["success_floor"] > .70
+            direct = case["direct"]["price"]
+            assert direct[0] < lo <= hi < direct[1]
+            assert case["direct"]["first_step"] == 13+case["staged"]["first_step"]
+        if "release" in case:
+            assert case["release"]["tip_floor"] > (.38 if rate == bath.G else .28)
+            assert case["release"]["back_floor"] > (.30 if rate == bath.G else .02)
         for prep in ("local", "centred"):
             lo1, hi1 = case[prep]["change"]
             assert case[prep]["launch_price"] > hi
@@ -137,3 +151,63 @@ def test_shared_and_separate_baths(chart, rate):
     else:
         assert out["shared_change"][1] < -1e-8
         assert out["joint"]["local"]["change"][1] < out["separate"]["local"]["change"][0]
+
+
+def test_energy_fibres_and_same_supplier_cancellation():
+    v = np.array([3, -1j, 1, 2j])/np.sqrt(15)
+    gaps = np.array([2, 4, 4, 7])
+    time = .718
+    for credit in range(13):
+        indices, gate = supplier.switch(v, gaps, credit)
+        np.testing.assert_array_equal(indices, np.flatnonzero(gaps <= credit))
+        np.testing.assert_allclose(gate.conj().T @ gate, np.eye(len(gate)), atol=1e-14)
+        total = np.r_[0, gaps[indices]]
+        bank = credit-total
+        assert min(bank) >= 0
+        psi = gate[:, 0]
+        out = gate.conj().T @ (psi*np.exp(-1j*time*(total+bank)))
+        np.testing.assert_allclose(out, np.eye(len(out))[0]*np.exp(-1j*time*credit),
+                                   atol=1e-14)
+    with pytest.raises(ValueError):
+        supplier.switch(v*2, gaps, 7)
+    with pytest.raises(ValueError):
+        supplier.scan(.01, .02, .04, .9)
+
+
+def test_fresh_receiver_by_both_register_histories():
+    # Two positive ladders with independent fresh amplitudes. Keep the first
+    # register as an unobserved bystander through the second exchange.
+    n = 16
+    price = np.array([1, 5, 5, 9])
+    amplitude = np.array([1j, 1, -2j, 1])/np.sqrt(7)
+    state = np.zeros(3*n, complex)
+    state[n:2*n] = 1/np.sqrt(n)
+    t = .7
+    incoming = np.zeros((len(price), 3*n), complex)
+    for a in range(n, 2*n):
+        kept, gate = supplier.switch(amplitude, price, a)
+        incoming[kept, a-price[kept]] += gate[1:, 0]*state[a]
+    outgoing = np.zeros((3*n, 3*n), complex)
+    for a in range(n, 2*n):
+        for k, e in enumerate(price):
+            kept, gate = supplier.switch(amplitude, price, a+e)
+            j = 1+list(kept).index(k)
+            outgoing[:, a+e] += (incoming[k]*np.exp(-1j*t*(np.arange(3*n)+e))
+                                  *state[a]*gate.conj().T[0, j])
+    ref = state*np.exp(-1j*t*np.arange(3*n))
+    result = np.vdot(np.outer(ref, state), outgoing)
+    expected = (abs(amplitude)**2*(1-price/n)**2) @ np.exp(-1j*t*price)
+    np.testing.assert_allclose(result, expected, rtol=0, atol=1e-14)
+
+
+def test_turn_bound_is_attained_and_an_opposite_price_is_invisible():
+    x = np.array([[0, 1], [1, 0]])
+    z = np.diag([1, -1])
+    a, b = (z+x)/np.sqrt(2), (z-x)/np.sqrt(2)
+    np.testing.assert_allclose(a @ b + b @ a, 0, atol=1e-15)
+    assert abs(a[1, 0]**2+b[1, 0]**2-1) < 1e-15
+    # Every active placement contains one lower and exactly one dual.
+    for shift in (-.03, .014):
+        charges = np.array([[0, 0], *([[1, 1]]*4)])
+        np.testing.assert_array_equal(charges @ [shift, -shift], 0)
+        assert (charges @ [shift, shift])[1] == 2*shift

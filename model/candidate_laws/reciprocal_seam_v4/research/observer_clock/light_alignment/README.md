@@ -29,6 +29,10 @@ The [field comparison](pair_source/FIELD.md) measures the
 extra work of a sharp local move. The [depth test](depth/README.md)
 compares that payment with the fluctuations inferred from
 two closed excursions at the same charged contact.
+On the [continuous joint action](joint_price/README.md)
+two local path memories and a work store give compatible
+prices. The selected line has a minimum cost for the
+two turns needed to test a spin sign.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·

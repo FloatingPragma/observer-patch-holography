@@ -5,7 +5,7 @@ import json
 import numpy as np
 from scipy.stats import binom
 
-from . import bath, ground, meters
+from . import bath, ground, meters, supplier
 
 SEED = 11971207
 MIN_WEIGHT = .97
@@ -15,9 +15,11 @@ def bounds(line):
     return np.array([line.energy-line.loss, line.energy])
 
 
-def records(line, userandom, local=True):
+def records(line, rng, local=True, supplied=False):
     """Enclose synthetic plus counts, including every admissible excited return."""
-    p = meters.weight(line, local)
+    if supplied and not local:
+        raise ValueError("The supplied phase bank uses the local launch")
+    p = supplier.phase_weight(line) if supplied else meters.weight(line, local)
     if p < MIN_WEIGHT:
         raise ValueError("Launch does not have the stated line weight")
     durations = 2**np.arange(meters.LAST+1)
@@ -29,7 +31,7 @@ def records(line, userandom, local=True):
     prob = .5 + (observables[:, :, None]+radius[:, None, None]*np.array([-1, 1]))/4
     if np.min(prob) < 0 or np.max(prob) > 1:
         raise ValueError("Refine the energy window")
-    draws = userandom.random((len(durations), 2, 1))
+    draws = rng.random((len(durations), 2, 1))
     return binom.ppf(draws, meters.SHOTS, prob).astype(np.int64)
 
 
@@ -58,7 +60,7 @@ def static_test(data, singles):
     return add, add+np.sort(cross*product)
 
 
-def row(line, rng, raw=False):
+def row(line, rng, raw=False, incoming=None):
     result = dict(line=bounds(line).tolist(), second_floor=line.second_floor,
                   residual_squared=line.residual, work=meters.work(line))
     for local, tag in ((False, "centred"), (True, "local")):
@@ -69,6 +71,16 @@ def row(line, rng, raw=False):
         if raw:
             bank["plus"] = hits.tolist()
         result[tag] = bank
+    result["staged"] = supplier.bank(line)
+    result["turn_floor"] = supplier.turn_cost(line)
+    if len(line.booking.static) == 2:
+        result["release"] = supplier.release(line)
+    if incoming is not None:
+        result["direct"] = supplier.bank(line, incoming)
+    supply = records(line, rng, supplied=True)
+    result["fresh"] = read_counts(supply).tolist()
+    if raw:
+        result["fresh_plus"] = supply.tolist()
     return result
 
 
@@ -77,9 +89,10 @@ def compare(data, g, rng, raw=False):
     add, static = static_test(data, singles)
     joint = ground.solve(bath.booking(data, (0, 1)), 7, 5, g)
     twin = ground.solve(bath.independent(data), 7, 5, g)
-    return dict(rate=g, single=[row(x, rng, raw) for x in singles],
+    connector = data.alpha[:, 0]
+    return dict(rate=g, single=[row(x, rng, raw, connector) for x in singles],
                 sum_forecast=add.tolist(), static_forecast=static.tolist(),
-                joint=row(joint, rng, raw), separate=row(twin, rng, raw),
+                joint=row(joint, rng, raw, connector), separate=row(twin, rng, raw),
                 shared_change=(bounds(joint)-bounds(twin)[::-1]).tolist())
 
 
@@ -90,7 +103,7 @@ def replay(raw=False):
     sharp = base + data.theta @ data.alpha[:, 0]**2
     return dict(manifest_sha256=bath.source.waves.step.PIN, links=bath.LINKS,
                 seed=SEED, trials=meters.SHOTS, last=2**meters.LAST,
-                held=float(base), connector=float(sharp),
+                held=float(base), connector=float(sharp), source=supplier.initial(data),
                 comparisons=[compare(data, g, rng, raw) for g in (bath.G, bath.G/2)])
 
 

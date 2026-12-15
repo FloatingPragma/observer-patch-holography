@@ -53,11 +53,8 @@ def preparation(b, local):
     return offset, float(price.mean())
 
 
-def weight(line, local):
+def coherent_weight(line, alpha):
     """Lower bound by projecting the coherent launch onto the finite trial state."""
-    if not local:
-        return line.overlap
-    alpha, _ = preparation(line.booking, local)
     direction = line.frame.T @ alpha
     ops, _ = ground.lowering(len(direction), line.cap)
     create = sum(k*a.T for k, a in zip(direction, ops, strict=True))
@@ -71,6 +68,12 @@ def weight(line, local):
     angle = min(1., line.angle)
     return max(0., overlap*np.sqrt(1-angle**2)
                -angle*np.sqrt(max(0., 1-overlap**2)))**2
+
+
+def weight(line, local):
+    if not local:
+        return line.overlap
+    return coherent_weight(line, preparation(line.booking, True)[0])
 
 
 def resolution(p, power=LAST):
