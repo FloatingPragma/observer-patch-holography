@@ -6,6 +6,10 @@
 
 ## First test on a common source
 
+Start with [H's two local readings](row_26/temporal_edge.md) with and without a fresh colour at I. Test the [signed control](row_26/signed_reply.md) on matched copies before interpreting an entropy response. On the ordinary affine sector model the two endpoint settings require η times the whole area change to be −ln(2)/6 at equal proper volume. The six colour lengths are insensitive to this change. Require an independent survey on those same regions.
+
+For the [one-shell experiment](row_26/section_rays.md) freeze the area calibration on a different measurement. On the weighed field compare the normalized volume response with the paired entropy and the mean grazing bend with three times that response. Keep the frequency and bearing measurements for prediction. Only transfer either result to the other experiment after identifying a common source and geometry.
+
 Use the [two-clock comparison](row_26/clock_balance.md) on the same weighed source used for the [central entropy comparison](row_26/pressure_balance.md). Preserve the local send, turn and return marks, independently surveyed areal radii and stable clock gains across the drive. The [held-charge control](row_27/paired_returns.md) separates a true mirror wait from a change in gain. Its linear handoff cannot test a change of propagation due to the source. The [other three routes](row_26/four_paths.md) have different calibration requirements.
 
 ## Independent test on the calibrated tetrahedra

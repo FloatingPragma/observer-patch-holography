@@ -2,6 +2,8 @@
 
 15 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**What survives a change of instrument?** At H two ordinary records recover the [GH exchange action](row_26/temporal_edge.md) and distinguish a [signed response](row_26/signed_reply.md) when I is reset on matched trials. On a separate charged guide the [accumulated phase rises](row_23/action_ramp.md) while the [net switch payment falls](row_23/action_bank.md). On N and P the [first separation](row_13/first_credit.md) can even return work. A free action, a sum of active prices and net work need separate operational calibrations.
+
 **What can the same source predict?** Four [colour and exchange readings](row_26/colour_action.md) predict a late signed response. The [clock test](row_26/clock_balance.md) would compare a change in the same material with a proper ranging response. The [first tagged echoes](row_27/paired_returns.md) use a separate field evolution after the handoff. On the charged guide a [position record](row_13/gap_witness.md) changes a later arrival even at zero immediate cost.
 
 **Which measurements agree across probes?** The [electric impulse](row_23/charged_edge.md) has one strength on two resolved lines. The [clock for the second contact](row_27/visit_clock.md) agrees with the first even when the interference changes. The [relative directional changes](row_26/all_labels.md) of the source information differ between markers. A physical spacetime action must use the geometry of common observations. [Ten independently calibrated ranges](row_26/tetra_ranges.md) could test its spatial response. A [single gap](row_13/fragment_flight.md) can open with either sign of the work, so it cannot price the entire composite.

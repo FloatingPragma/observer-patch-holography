@@ -1,0 +1,271 @@
+{
+  "scope": "First material matches under a fixed schedule. No proper optical distances supplied.",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "tag_receipt_sha256": "7211ab7b85d355a0369176ac39d68dee83bbbec18d87ef3c0967dc38f52a6860",
+  "trials": [
+    {
+      "setting": "native",
+      "readings": [
+        {
+          "initial_odd": "1/6",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "5/32",
+            "IC": "113/1024",
+            "DC": "1/4",
+            "ID": "61/256",
+            "CI": "23/2048"
+          },
+          "ratio": "9040/1403"
+        },
+        {
+          "initial_odd": "1/3",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "1/8",
+            "IC": "1/8",
+            "DC": "1/4",
+            "ID": "1/4",
+            "CI": "1/64"
+          },
+          "ratio": "4"
+        },
+        {
+          "initial_odd": "1/2",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "3/32",
+            "IC": "143/1024",
+            "DC": "1/4",
+            "ID": "67/256",
+            "CI": "41/2048"
+          },
+          "ratio": "6864/2747"
+        }
+      ],
+      "high_over_low": "601887/1552055"
+    },
+    {
+      "setting": "reversed_first",
+      "readings": [
+        {
+          "initial_odd": "1/6",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "3/32",
+            "IC": "133/1024",
+            "DC": "1/4",
+            "ID": "65/256",
+            "CI": "43/2048"
+          },
+          "ratio": "6384/2795"
+        },
+        {
+          "initial_odd": "1/3",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "1/8",
+            "IC": "1/8",
+            "DC": "1/4",
+            "ID": "1/4",
+            "CI": "1/64"
+          },
+          "ratio": "4"
+        },
+        {
+          "initial_odd": "1/2",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "5/32",
+            "IC": "123/1024",
+            "DC": "1/4",
+            "ID": "63/256",
+            "CI": "21/2048"
+          },
+          "ratio": "3280/441"
+        }
+      ],
+      "high_over_low": "572975/175959"
+    },
+    {
+      "setting": "incoherent_first",
+      "readings": [
+        {
+          "initial_odd": "1/6",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "1/8",
+            "IC": "123/1024",
+            "DC": "1/4",
+            "ID": "63/256",
+            "CI": "33/2048"
+          },
+          "ratio": "2624/693"
+        },
+        {
+          "initial_odd": "1/3",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "1/8",
+            "IC": "1/8",
+            "DC": "1/4",
+            "ID": "1/4",
+            "CI": "1/64"
+          },
+          "ratio": "4"
+        },
+        {
+          "initial_odd": "1/2",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "1/8",
+            "IC": "133/1024",
+            "DC": "1/4",
+            "ID": "65/256",
+            "CI": "31/2048"
+          },
+          "ratio": "8512/2015"
+        }
+      ],
+      "high_over_low": "92169/82615"
+    },
+    {
+      "setting": "incoherent_all",
+      "readings": [
+        {
+          "initial_odd": "1/6",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "1/8",
+            "IC": "1/8",
+            "DC": "1/4",
+            "ID": "1/4",
+            "CI": "1/64"
+          },
+          "ratio": "4"
+        },
+        {
+          "initial_odd": "1/3",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "1/8",
+            "IC": "1/8",
+            "DC": "1/4",
+            "ID": "1/4",
+            "CI": "1/64"
+          },
+          "ratio": "4"
+        },
+        {
+          "initial_odd": "1/2",
+          "receiver_mark": {
+            "CD": 4,
+            "DI": 3,
+            "IC": 9,
+            "DC": 4,
+            "ID": 6,
+            "CI": 8
+          },
+          "contrast": {
+            "CD": "1/4",
+            "DI": "1/8",
+            "IC": "1/8",
+            "DC": "1/4",
+            "ID": "1/4",
+            "CI": "1/64"
+          },
+          "ratio": "4"
+        }
+      ],
+      "high_over_low": "1"
+    }
+  ]
+}

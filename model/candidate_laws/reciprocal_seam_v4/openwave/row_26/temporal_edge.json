@@ -1,0 +1,123 @@
+{
+  "scope": "H equality at 2 and 7. Fixed parity algebra, no physical area assignment.",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "live_tags_sha256": "7211ab7b85d355a0369176ac39d68dee83bbbec18d87ef3c0967dc38f52a6860",
+  "polarization_gain": "1/8",
+  "calibration": "16",
+  "comparisons": [
+    {
+      "ordinary_p": "1/6",
+      "hidden_p": "5/24",
+      "ordinary": {
+        "active_odd": "1/4",
+        "second_pair_odds": [
+          "1/4",
+          "1/3",
+          "1/3"
+        ],
+        "after_GI": "7/24",
+        "match": "65/192",
+        "estimate": "1/4"
+      },
+      "hidden": {
+        "active_odd": "1/3",
+        "second_pair_odds": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "after_GI": "7/24",
+        "match": "65/192",
+        "estimate": "1/4"
+      },
+      "replace_I": {
+        "active_odd": "1/3",
+        "second_pair_odds": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "after_GI": "1/3",
+        "match": "1/3",
+        "estimate": "1/3"
+      },
+      "ordinary_edge_change_in_log_two": "1/12"
+    },
+    {
+      "ordinary_p": "1/3",
+      "hidden_p": "1/3",
+      "ordinary": {
+        "active_odd": "1/3",
+        "second_pair_odds": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "after_GI": "1/3",
+        "match": "1/3",
+        "estimate": "1/3"
+      },
+      "hidden": {
+        "active_odd": "1/3",
+        "second_pair_odds": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "after_GI": "1/3",
+        "match": "1/3",
+        "estimate": "1/3"
+      },
+      "replace_I": {
+        "active_odd": "1/3",
+        "second_pair_odds": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "after_GI": "1/3",
+        "match": "1/3",
+        "estimate": "1/3"
+      },
+      "ordinary_edge_change_in_log_two": "0"
+    },
+    {
+      "ordinary_p": "1/2",
+      "hidden_p": "11/24",
+      "ordinary": {
+        "active_odd": "5/12",
+        "second_pair_odds": [
+          "5/12",
+          "1/3",
+          "1/3"
+        ],
+        "after_GI": "3/8",
+        "match": "21/64",
+        "estimate": "5/12"
+      },
+      "hidden": {
+        "active_odd": "1/3",
+        "second_pair_odds": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "after_GI": "3/8",
+        "match": "21/64",
+        "estimate": "5/12"
+      },
+      "replace_I": {
+        "active_odd": "1/3",
+        "second_pair_odds": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "after_GI": "1/3",
+        "match": "1/3",
+        "estimate": "1/3"
+      },
+      "ordinary_edge_change_in_log_two": "-1/12"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 **H and P can separate two successive launches even though their responses overlap.** In the [two-clock comparison](../row_26/clock_balance.md), the four intervals are (1, 1, 1, 2) in continuing field writes. The GH preparation changes the electric background. The tagged times stay fixed.
 
-[Calculation](paired_returns.py) · [Local marks](paired_returns.json) · [Independent leading coefficient and timing checks](test_paired_returns.py)
+[Live material comparison](live_tags.md) · [Calculation](paired_returns.py) · [Local marks](paired_returns.json) · [Independent leading coefficient and timing checks](test_paired_returns.py)
 
 ## 2a · Send, turn and receive
 

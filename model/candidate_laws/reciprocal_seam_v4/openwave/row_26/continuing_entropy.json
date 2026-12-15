@@ -1,0 +1,219 @@
+{
+  "scope": "Sum of marginal trit entropies. Only the end question is needed on each repeated preparation.",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "tags_sha256": "7211ab7b85d355a0369176ac39d68dee83bbbec18d87ef3c0967dc38f52a6860",
+  "fresh_source_on_every_send": {
+    "match_slope_per_s": "1/2",
+    "residual_after_two": "0"
+  },
+  "trials": [
+    {
+      "setting": "unread",
+      "retention": "1",
+      "readings": [
+        {
+          "turn": 2,
+          "low_match": "11/24",
+          "high_match": "13/24",
+          "match_slope_per_s": "1/2",
+          "GH_at_next_send": "1/4",
+          "GI_at_next_send": "0",
+          "residual_in_log_two": "1/2"
+        },
+        {
+          "turn": 7,
+          "low_match": "47/96",
+          "high_match": "49/96",
+          "match_slope_per_s": "1/8",
+          "GH_at_next_send": "-1/16",
+          "GI_at_next_send": "1/4",
+          "residual_in_log_two": "3/8"
+        },
+        {
+          "turn": 12,
+          "low_match": "193/384",
+          "high_match": "191/384",
+          "match_slope_per_s": "-1/32",
+          "GH_at_next_send": "1/64",
+          "GI_at_next_send": "3/16",
+          "residual_in_log_two": "13/32"
+        },
+        {
+          "turn": 17,
+          "low_match": "767/1536",
+          "high_match": "769/1536",
+          "match_slope_per_s": "1/128",
+          "GH_at_next_send": "19/256",
+          "GI_at_next_send": "3/64",
+          "residual_in_log_two": "51/128"
+        },
+        {
+          "turn": 22,
+          "low_match": "3053/6144",
+          "high_match": "3091/6144",
+          "match_slope_per_s": "19/512",
+          "GH_at_next_send": "37/1024",
+          "GI_at_next_send": "3/256",
+          "residual_in_log_two": "185/512"
+        }
+      ],
+      "limiting_residual_in_log_two": "1/3"
+    },
+    {
+      "setting": "random_basis",
+      "retention": "1/4",
+      "readings": [
+        {
+          "turn": 2,
+          "low_match": "11/24",
+          "high_match": "13/24",
+          "match_slope_per_s": "1/2",
+          "GH_at_next_send": "1/16",
+          "GI_at_next_send": "0",
+          "residual_in_log_two": "1/2"
+        },
+        {
+          "turn": 7,
+          "low_match": "191/384",
+          "high_match": "193/384",
+          "match_slope_per_s": "1/32",
+          "GH_at_next_send": "-1/256",
+          "GI_at_next_send": "1/16",
+          "residual_in_log_two": "15/32"
+        },
+        {
+          "turn": 12,
+          "low_match": "3073/6144",
+          "high_match": "3071/6144",
+          "match_slope_per_s": "-1/512",
+          "GH_at_next_send": "19/4096",
+          "GI_at_next_send": "3/128",
+          "residual_in_log_two": "241/512"
+        },
+        {
+          "turn": 17,
+          "low_match": "49133/98304",
+          "high_match": "49171/98304",
+          "match_slope_per_s": "19/8192",
+          "GH_at_next_send": "175/65536",
+          "GI_at_next_send": "9/2048",
+          "residual_in_log_two": "3837/8192"
+        },
+        {
+          "turn": 22,
+          "low_match": "786257/1572864",
+          "high_match": "786607/1572864",
+          "match_slope_per_s": "175/131072",
+          "GH_at_next_send": "667/1048576",
+          "GI_at_next_send": "21/32768",
+          "residual_in_log_two": "61217/131072"
+        }
+      ],
+      "limiting_residual_in_log_two": "7/15"
+    },
+    {
+      "setting": "reset",
+      "retention": "0",
+      "readings": [
+        {
+          "turn": 2,
+          "low_match": "11/24",
+          "high_match": "13/24",
+          "match_slope_per_s": "1/2",
+          "GH_at_next_send": "0",
+          "GI_at_next_send": "0",
+          "residual_in_log_two": "1/2"
+        },
+        {
+          "turn": 7,
+          "low_match": "1/2",
+          "high_match": "1/2",
+          "match_slope_per_s": "0",
+          "GH_at_next_send": "0",
+          "GI_at_next_send": "0",
+          "residual_in_log_two": "1/2"
+        },
+        {
+          "turn": 12,
+          "low_match": "1/2",
+          "high_match": "1/2",
+          "match_slope_per_s": "0",
+          "GH_at_next_send": "0",
+          "GI_at_next_send": "0",
+          "residual_in_log_two": "1/2"
+        },
+        {
+          "turn": 17,
+          "low_match": "1/2",
+          "high_match": "1/2",
+          "match_slope_per_s": "0",
+          "GH_at_next_send": "0",
+          "GI_at_next_send": "0",
+          "residual_in_log_two": "1/2"
+        },
+        {
+          "turn": 22,
+          "low_match": "1/2",
+          "high_match": "1/2",
+          "match_slope_per_s": "0",
+          "GH_at_next_send": "0",
+          "GI_at_next_send": "0",
+          "residual_in_log_two": "1/2"
+        }
+      ],
+      "limiting_residual_in_log_two": "1/2"
+    },
+    {
+      "setting": "traceless_unitary_average",
+      "retention": "-1/8",
+      "readings": [
+        {
+          "turn": 2,
+          "low_match": "11/24",
+          "high_match": "13/24",
+          "match_slope_per_s": "1/2",
+          "GH_at_next_send": "-1/32",
+          "GI_at_next_send": "0",
+          "residual_in_log_two": "1/2"
+        },
+        {
+          "turn": 7,
+          "low_match": "385/768",
+          "high_match": "383/768",
+          "match_slope_per_s": "-1/64",
+          "GH_at_next_send": "-1/1024",
+          "GI_at_next_send": "-1/32",
+          "residual_in_log_two": "33/64"
+        },
+        {
+          "turn": 12,
+          "low_match": "12289/24576",
+          "high_match": "12287/24576",
+          "match_slope_per_s": "-1/2048",
+          "GH_at_next_send": "53/32768",
+          "GI_at_next_send": "-3/512",
+          "residual_in_log_two": "1057/2048"
+        },
+        {
+          "turn": 17,
+          "low_match": "393163/786432",
+          "high_match": "393269/786432",
+          "match_slope_per_s": "53/65536",
+          "GH_at_next_send": "199/1048576",
+          "GI_at_next_send": "-33/16384",
+          "residual_in_log_two": "33771/65536"
+        },
+        {
+          "turn": 22,
+          "low_match": "12582713/25165824",
+          "high_match": "12583111/25165824",
+          "match_slope_per_s": "199/2097152",
+          "GH_at_next_send": "2717/33554432",
+          "GI_at_next_send": "-327/524288",
+          "residual_in_log_two": "1080473/2097152"
+        }
+      ],
+      "limiting_residual_in_log_two": "17/33"
+    }
+  ]
+}

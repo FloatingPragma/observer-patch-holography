@@ -1,0 +1,27 @@
+{
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "stations": {
+    "G": 1549354373,
+    "D": 1549354381,
+    "H": 1549354375,
+    "I": 1549354418
+  },
+  "scope": "Simulated coherent storage. Mean of 144 conditional entropies per first GH odd probability s.",
+  "uniform": {
+    "minimum_blank_eigenvalue": 0.05902777777777772,
+    "held_slope": -0.33923588021809653,
+    "total_residual": 0.35391130034184876,
+    "smallest_individual_residual": 0.3309622098362596,
+    "average_odd_slope": 0.12499999999999971,
+    "largest_single_slope": 2.6384390042714866e-16
+  },
+  "fixed_zero": {
+    "minimum_blank_eigenvalue": 0.017361111111111053,
+    "held_slope": -0.33209233819699024,
+    "total_residual": 0.36105484236295504,
+    "smallest_individual_residual": 0.2563741791433552,
+    "average_odd_slope": 0.12499999999999975,
+    "largest_single_slope": 5.278123959812811e-16
+  },
+  "certified_floor": 0.013240256946639328
+}

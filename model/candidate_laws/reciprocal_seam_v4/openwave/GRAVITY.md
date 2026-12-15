@@ -6,6 +6,10 @@
 
 ## Which observations could settle OW-26?
 
+**One shell gives a test of both gravity rows.** The [change of volume and the mean bend at tangency](row_26/section_rays.md) determine the mean change of free release. The full directional survey predicts what neighbouring observers should record about the same signal's bearing and frequency. Three controls give identical perpendicular light-pencil readings but opposite or zero pull at the same radius. An independent volume survey resolves them.
+
+On the registered material, [two records at H](row_26/temporal_edge.md) give a stationary information comparison with a calibrated reset. At the same entropy and active price the [following exchange](row_26/signed_reply.md) has two opposite responses. The [six-length survey](row_26/frame_average.md) stays fixed. Those readings cannot supply the changing proper boundary in the proof.
+
 [Four paths](row_26/four_paths.md) lead to the same test of release. A [central entropy profile and two opposite radial readings](row_26/null_shell.md) would suffice at one release epoch. The [two-clock comparison](row_26/clock_balance.md) needs two reflections and a source control at each neighbouring pair. On the [registered H–P link](row_27/paired_returns.md) the background changes and the tagged times stay fixed after charges are held. A [clock and entropy test](row_26/pressure_balance.md) would suffice on matched proper regions. The [calibrated colour response](row_26/angular_form.md) shrinks a boundary in angular units at fixed volume, but [no local scalar conversion](row_26/angular_cotton.md) gives the proposed round rest section.
 
 ## What happened when the source changed?
