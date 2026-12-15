@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+[One escaping group](one_escape.md) costs less than [opening two gaps](escape_work.md). Both comparisons cover every charge order at the mean dipole of a free release. A [separate neutral triple](three_overlap.md) gives an all-time probability bound on a repeating guide and at least [58.08% weight on internally bound modes](relative_binding.md). The two results still need a common charged preparation.
+
 **[A moving triple](../row_26/stress_packet.md)** carries a measurable pressure. Its departure from the ideal translating mode follows from the recorded spread at three stops. A separated control agrees for one sweep, so the pressure comparison alone cannot establish binding.
 
 **[Two local calibrations](price_disturbance.md)** give a conditional price for a certain separation. **[Three phase settings](low_return.md)** avoid the need to launch a high line to bound leakage. Both guides pass at 135 sweeps. The delay was selected by inspecting the phase differences.

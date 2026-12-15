@@ -2,6 +2,8 @@
 
 **One comparison could set the strength for the entire radiation sector, if the same local response law applies.** The two new results are a two-sided entropy variation on overlapping regions and a conservation argument for why differently directed beams would share a coefficient. The missing observation is on the boundary of the same region. A fixed ruler still permits zero response.
 
+**What is already stationary?** The [GH comparison](relay_entropy.md) selects a maximum on two accessible sectors without referring to a force. The [three-dimensional survey](frame_average.md) fixes all six distances across the variation. Its boundary cannot carry the required entropy change. This is a direct control on the second step below. The GH experiment and the continuum beam use different preparations.
+
 **For OW-26 in a stationary spherical band, [one curvature component](one_ricci.md) suffices.** An independently calibrated [light path](angular_release.md) or a count between arrivals gives an average. One signed curvature projection and two exact means give the pointwise inverse square. The [five-centre comparison](five_centres.md) cancels smooth density variation. The drive still needs to alter a physical geometric reading with independently fixed strength.
 
 **For the mean pull the [two-signal comparison](release_count.md) only needs the ratio of clock intervals and a weighted count of events.** This identity eliminates the exterior field equations. [Two earlier clock filters](incoming.md) independently give the source energy on the prepared pulse family. Testing two bands cannot resolve every local change.
