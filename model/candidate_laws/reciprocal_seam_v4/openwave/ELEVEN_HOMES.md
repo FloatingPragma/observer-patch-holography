@@ -4,6 +4,8 @@
 
 [Scorecard](../SCORECARD.md) · [Measured responses](row_27/eleven_faces.json) · [Gravity tests](GRAVITY_PLAN.md) · [Experiments and clocks](rest_reference/observer_match.md)
 
+**Which clock and which source?** [Three colour comparisons](row_27/guide_clock.md) distinguish 36 pairs of material appointments on the one-positive release. With [six positives and two lowers](row_26/free_return.md) the outside observers can recover the work of two free returns. The [optical pilot](row_27/return_pilot.md) uses those same stocks. The one-positive clock has yet to be calibrated there.
+
 ## 2a · Match the events before the coordinates
 
 Take eleven homes on the r3000 cut and two nearby receiving seams, P and Q. The labels GABCDEHJKLF refer to the [absolute home keys](row_27/eleven_faces.json). In a simulated follow-up a single positive charge is held at one of the homes. Each receiver asks how its electric reading changes from the placement at G. On fresh copies reverse the procedure and send a signed magnetic pilot from the receiver. The ten contact replies then predict the signed forward records at all eleven homes.

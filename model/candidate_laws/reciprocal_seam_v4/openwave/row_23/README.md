@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+[Two free visits](free_payment.md) transfer a charge with certainty at three different field costs. The [free return](../row_26/free_return.md) tests the same price convention after both pairs reverse. The transfer rate alone misses the sign.
+
 [Two readings at Q](integer_probe.md) predict a change in the hop rate at C after the field stops. [Two material contacts](../row_26/paired_work.md) distinguish opposite signs of field work at equal pulse energy. Each uses its own local comparison.
 
 [Four BC rates](blind_gap.md) recover the exchange and electric coefficients and predict a third setting. [Equal pulse energies](pulse_gap.md) can hide different material frequencies. The comparison needs an independent clock and work calibration.
