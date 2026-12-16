@@ -31,6 +31,11 @@ Asking twice on the same copy isolates the added mode's
 return even when other occupied modes change the first
 answer.
 
+The [fixed fork](fixed_fork/README.md) keeps the electric
+prices on. Single-charge seat readings predict which
+source can pay for a reversible pair transfer and what
+the packet detector reads at 29 counts.
+
 ## Which observer records?
 
 Use [the two homes](../README.md) at Level 202 radius 3000,
