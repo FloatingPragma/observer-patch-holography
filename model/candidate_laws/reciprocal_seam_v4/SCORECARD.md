@@ -2,7 +2,7 @@
 
 [Law overview](README.md) · [Shared template](../../evaluation/SCORECARD.md) · [Candidate index](../CANDIDATE.md)
 
-Select a criterion ID to read its acceptance test and the scope of the evidence. Blank cells await an assessment.
+Select a criterion ID to read its acceptance test and the scope of the evidence. **All 100 criteria assessed.** Open rows still require evidence.
 
 **Demonstrated** means the evidence meets the stated criterion on its declared domain. **Partial** identifies a measured or proved part and a remaining condition. **Open** means the available evidence leaves the question undecided. **Counterexample** identifies a tested construction or claim contradicted in its stated domain.
 
@@ -64,12 +64,12 @@ Sources · [recovering_observer_spacetime_and_einstein_dynamics_from_overlap_con
 
 | Requirement | Assessment |
 | --- | --- |
-| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames | Partial. Two receivers locate a released charge on eleven homes. Independent arrival orders rule out one range calibration. A common proper clock, volume and ten physical frames remain open. [Evidence](openwave/row_04/rail_tag.md) |
-| [G2](../../evaluation/EVIDENCE.md#g2) Regional entropy measures the propagating matter stress | Partial. A five-holder release links conditional entropy slopes to independently read longitudinal stress. The proper ball normalization and transverse stress remain open. [Evidence](openwave/row_26/contact_tensor.md) |
-| [G3](../../evaluation/EVIDENCE.md#g3) Independent conservation of the regional matter stress | Partial. Longitudinal balance includes the momentum transferred to both ends of the guide. Conservation of the full stress in the observers’ common metric remains open. [Evidence](openwave/row_26/stress_balance.md) |
-| [G4](../../evaluation/EVIDENCE.md#g4) Stationary generalized entropy at fixed proper volume | Open. Two regional entropy responses can vary at fixed shared colour statistics. The reference, proper volume and independent area response required for stationarity remain unverified. [Evidence](openwave/consensus/volume_response.md) |
+| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames | Partial. Reciprocal signals cancel repeatable clock offsets. Establish control localization, clock transfer, proper volume and ten physical frames. [Evidence](openwave/row_27/q_cone.md) |
+| [G2](../../evaluation/EVIDENCE.md#g2) Regional entropy measures the propagating matter stress | Partial. Paired fields recover two entropy slopes. With unit transfer and common local optical distances the centred field falls short. Identify the full regional stress. [Evidence](openwave/row_26/q_joint.md) |
+| [G3](../../evaluation/EVIDENCE.md#g3) Independent conservation of the regional matter stress | Partial. The centred field currents account for all energy changes on the first free write. Establish conservation of the full stress in a common physical metric. [Evidence](openwave/row_26/q_profile.md) |
+| [G4](../../evaluation/EVIDENCE.md#g4) Stationary generalized entropy at fixed proper volume | Open. Two Q records have zero joint entropy slope at equal word probabilities. The optical area under the assumed clock transfer stays fixed. Establish physical area and volume. [Evidence](openwave/row_26/q_implication.md) |
 | [G5](../../evaluation/EVIDENCE.md#g5) Ten timelike observers and shrinking-ball error control | Open. A scalar control predicts an eleventh frame from ten supplied frames. No matched v4 shrinking balls bound all three errors. [Evidence](openwave/consensus/local_source.md) |
-| [G6](../../evaluation/EVIDENCE.md#g6) Universal coupling and one positive Newton constant | Open. Two bridges share a calibrated action reading. No ordinary matter experiment fixes one positive entropy cost per proper area or predicts the signed collar response. [Evidence](openwave/row_26/charged_gain.md) |
+| [G6](../../evaluation/EVIDENCE.md#g6) Universal coupling and one positive Newton constant | Open. Exchange and field responses recover the same coefficient under phase transfer. Derive the proper energy normalization, area cost and collar response independently. [Evidence](openwave/row_26/q_action.md) |
 
 ## Clock dilation, three-dimensional fields, signal timing and bound-pair dynamics
 
@@ -116,6 +116,8 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 
 **Reciprocal Seam v4** · 1 demonstrated, 8 partial, 22 open of 31.
 
+Local forecast for OpenWave · 0 full (✅), 4 partial (⚠️), 27 uncredited (🚧). Only OpenWave maintainers award marks.
+
 ### PARTICLE - ELECTRON
 
 | Requirement | Assessment |
@@ -137,13 +139,13 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) | **Open**. Neutral returns vary with delay and detector preparation. Identify three flavours independently and predict their oscillations and mixing angles. [Evidence](openwave/REVIEW_NEUTRAL.md) · Expected 🚧 |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) | **Open**. No common scale and offset fit three charged-lepton masses to six resolved bands. Identify exactly three stable minima and predict their mass ratios. [Evidence](openwave/REVIEW_NEUTRAL.md) · Expected 🚧 |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. The supplied charge map gives −⅓ and +⅔ on prepared triples. Derive those charges independently and test confinement. [Evidence](openwave/row_12/README.md) · Expected 🚧 |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. A local return distinguishes a vacancy from a neutral occupant at an opening. Three groups retain distinct colour tags. Measure binding against separated fragments. [Evidence](openwave/row_13/neutral_gap.md) · Expected ⚠️ |
-| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. A calibrated exchange sign estimates all six mean shell charges on the ten-seat guide. Establish a physical centre and compare rest energies. [Evidence](openwave/row_14/reference_centre.md) · Expected ⚠️ |
-| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. An independent contact calibration predicts the companion transfer and its electric work. Identify the charged reference and binding energy to compare both rest masses. [Evidence](openwave/row_15/contact_work.md) · Expected 🚧 |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. A neutral reading paired with a return fringe distinguishes a separated control that matches both marginals. Test binding and bound the tails. [Evidence](openwave/row_13/tail_bound.md) · Expected ⚠️ |
+| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. A seven-visit probe resolves opposite mean charges at the occupied median after an occupancy comparison on P. Establish a physical centre and compare rest energies. [Evidence](openwave/row_14/word_probe.md) · Expected ⚠️ |
+| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. Exchange correlations predict different field arrivals at equal mean contact price. Measure switching work and the reference and binding terms for both rest energies. [Evidence](openwave/row_15/q_work.md) · Expected 🚧 |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) | **Open**. A supplied reference resolves mean shell charges on separate preparations. Compare joined and separated energies and measure the same bound pair’s electric quadrupole. [Evidence](openwave/REVIEW_DECAYS.md) · Expected 🚧 |
 | [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) | **Open**. A single electric cut distinguishes separated and touching launches with matching early returns. Measure nuclear binding and levels across species and time halo survival. [Evidence](openwave/REVIEW_DECAYS.md) · Expected 🚧 |
 | [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) | **Open**. Two holders resolve two frequency branches in one prepared inventory. Identify pion and kaon channels and match a strange parent to its decay products. [Evidence](openwave/REVIEW_DECAYS.md) · Expected 🚧 |
-| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. A hidden sender changes joint entropy at fixed charge snapshots. Predict excess motion and bending without fitting a profile. [Evidence](openwave/row_26/ping_join.md) · Expected 🚧 |
+| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. A conserved difference wave predicts one local entropy slope on matched launches. Derive excess motion and bending without fitting a profile or strength. [Evidence](openwave/row_19/wave_norm.md) · Expected 🚧 |
 
 ### FORCES
 
@@ -152,12 +154,12 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) | **Open**. The electric increment stays constant per added relay link. Measure an inverse-distance potential with calibrated three-dimensional ranges and predict its strength. [Evidence](openwave/atomic_guide/README.md) · Expected 🚧 |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) | **Partial**. Each optical ruler sees the other pattern contract at long wavelengths. Test free material bodies, frame independence and a common physical speed limit. [Evidence](openwave/row_21/fringes.md) · Expected 🚧 |
 | [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Open**. Changing the incoming field can erase the linear increase in electric energy. Measure colour confinement with independently calibrated work and distance. [Evidence](openwave/row_22/README.md) · Expected 🚧 |
-| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Two launches reveal a delayed response at fixed coupling. Measure intrinsic running across calibrated scales and predict its onset. [Evidence](openwave/row_23/star_memory.md) · Expected 🚧 |
+| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Charged returns bound the coefficient difference below 0.249% with probability errors ≤10⁻⁵ on the short phase branch. Test running and onset at calibrated momentum transfers. [Evidence](openwave/row_23/price_bound.md) · Expected 🚧 |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A pre-existing neutral can mimic a decay signal. Track a muon through decay and identify the electron and newly produced neutrals. [Evidence](openwave/row_24/README.md) · Expected 🚧 |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) | **Open**. Two ordinary transfers reproduce an apparent three-product coincidence using supplied neutral inputs. Identify neutron decay products, close charge and energy, and measure parity violation. [Evidence](openwave/row_25/terminal_products.md) · Expected 🚧 |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Six transfers leave a detectable signal at zero net field cost. Connect the measured source to shared geometry and predict inverse-square attraction with independent strength. [Evidence](openwave/row_26/balanced_signal.md) · Expected 🚧 |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. On two links a second clock rules out uniform time rescaling alone. Predict timing and light bending from a calibrated source. [Evidence](openwave/row_27/wake_clock.md) · Expected 🚧 |
-| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. The whole-area horizon with flat dust, constant vacuum and the adopted clock calibrations fails the stellar age test. Test the horizon and distances independently. [Evidence](openwave/row_28/stellar_clock.md) · Expected 🚧 |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Two conserved field measurements predict opposite entropy slopes on matched releases. Identify the shared gravitational source and derive inverse-square attraction with independent strength. [Evidence](openwave/row_26/q_joint.md) · Expected 🚧 |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Reciprocal pulses bound range given local controls, repeatable offsets, clock transfer and a common speed limit. Predict timing and light bending from one source. [Evidence](openwave/row_27/q_cone.md) · Expected 🚧 |
+| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. Two writes give equal effective surface scales for a scalar with fixed normalization. Calibrate bulk distances and predict the expansion history and vacuum scale. [Evidence](openwave/row_28/surface_scale.md) · Expected 🚧 |
 
 ### WAVES + QUANTUM EMERGENCE
 

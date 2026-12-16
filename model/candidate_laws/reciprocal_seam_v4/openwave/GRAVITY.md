@@ -1,5 +1,11 @@
 # Gravity in the spacetime observers reconstruct together
 
+**Which measurements work on different backgrounds?** [Two later field totals](row_26/q_conserved.md) recover opposite entropy slopes at [Q and BK](row_26/q_joint.md) on matched copies. A [separate calibration](row_26/q_aperture.md) works for six readers. The [entropy ceiling](row_26/q_variance.md) holds on all mixtures of the four words. The [two-time test](row_26/q_positive.md) bounds the error of a local stress interpretation. None of the tests supplies an independently surveyed physical area.
+
+**Does the Q entropy response imply gravity?** On [one two-contact release](row_26/q_release.md) the measured inward energy predicts the slope of the first signed entropy. The next answer cancels it. The [finite modular split](row_26/q_implication.md) holds on the four classical histories. It leaves the choice of physical region and fixed-volume area response open.
+
+**Can a round region of a different size fix the slope?** In the [centred action](row_26/q_action.md), two faces lose what seven others gain. At unit transfer and a direct local optical interpretation, [every round vacuum region](row_26/q_radius.md) falls short. A separate [reciprocal signal test](row_27/q_cone.md) gives a stronger limit for point probes. A [different generator](row_26/q_generator.md) changes the total. The tests exclude specific assignments of energy and distance. They leave a nonlocal reconstruction or another stress contribution possible.
+
 **What remains hidden from the receivers?** [Two exterior taps](row_26/remote_balance.md) identify the contact work on calibrated copies. [Electric curls](row_27/field_clock.md) give the field step in face units. [One additional electric reading](row_26/face_derivative.md) resolves two different variations of the action behind identical local electric histories. Converting a field weight to a proper area remains open.
 
 **Which part of the response is physical geometry?** [Six balanced transfers](row_26/balanced_signal.md) produce a measurable wave. A [second probe](row_26/face_variation.md) reads the variation of the action with face weight. [Two local comparisons](row_27/wake_clock.md) predict a vacancy crossing two links. Electric detuning accounts for the contrast. A shared ruler that responds to the same source remains to be established.

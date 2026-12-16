@@ -4,6 +4,12 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Which source is the physical one on Q?
+
+1. **2a · Calibrate the generator.** Repeat the two [phase-related launches](row_15/q_work.md) with the same clock and switching protocol. Compare the energy delivered to an independent load after closure. The [centred and logarithmic actions](row_26/q_generator.md) predict zero and about .00079433 difference in the declared units. Resolve better than half the separation including preparation and work uncertainty. The [isolated AB reversal](row_15/q_flip.md) already constrains a price depending only on that contact. Include work delivered by its boundary. Integer field histories alone cannot select either prediction.
+2. **2a → 2b · Locate the stress.** Test the spatial reach of the [electric phase controls](row_27/q_cone.md). Compare all eight source separations and their [pilot responses](row_26/q_radius.md) on the same closures. A third direction in material records needs an independent link to the energy positions.
+3. **2b · Reserve an area comparison.** Select the region and the observable algebra before changing the launch. Check proper volume and the area response independently. The [held nonzero frequency of two thirds](row_26/q_implication.md) distinguishes a saturated physical ceiling from the four-word counting bound. The two claims have different predictions for the same experiment.
+
 ## What would establish a physical area response?
 
 On the [balanced preparations](row_26/balanced_signal.md) the incident coefficients are measurable without supplying their values. [A one-visit probe](row_26/face_variation.md) reads the derivative of the action at fixed weights. [The AB clock](row_27/wake_clock.md) rules out assigning the whole transport contrast to elapsed time.
