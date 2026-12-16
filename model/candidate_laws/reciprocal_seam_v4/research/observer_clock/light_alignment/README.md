@@ -13,6 +13,12 @@ They require the supplied arm controls and local stop registers.
 They give a correspondence within a receiving group. Each group
 still has its own time origin and unit.
 
+On the [Level 202 visitor guide](visitor_work/README.md)
+one home bounds the active work of a whole lower after
+random waits. Independent field and exchange readings
+give .141067 ± .000098 radians per write. The finite
+guide has a unique least stationary line in this sector.
+
 On a [separate Level 4 guide](GUIDE.md), two homes at a time
 can register their clocks with 96 shared copies per stop.
 The registered labels recover a held charge signal. The
