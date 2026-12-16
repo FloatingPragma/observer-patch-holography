@@ -49,6 +49,12 @@ and its interference with a parked reference. Two
 free additions also distinguish the exchange sign without
 a separate mixer during flight.
 
+The [surface and volume comparison](surface_volume/README.md)
+recovers a ruler from signed arrivals and neutral contacts.
+It tests which coincidences carry depth, what happens to
+the charged line when the boundary opens and which change
+of electric pricing admits a finite free continuum limit.
+
 ## Which observer records?
 
 Use [the two homes](../README.md) at Level 202 radius 3000,
