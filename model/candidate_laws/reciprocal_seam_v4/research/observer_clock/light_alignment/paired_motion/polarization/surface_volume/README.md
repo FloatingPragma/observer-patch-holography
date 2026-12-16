@@ -19,6 +19,13 @@ infer the resting price, detect a changed charge balance
 and predict new tag readings on all 11,778 reports. A separate
 test compares that energy scale in two optical frames.
 
+The [surface matching](matching/README.md) keeps the electric
+price fixed at every resolution. With one paid partner per
+surface mark it gives a stable charged doublet in a regular
+three-dimensional free limit. A flat matching at the same
+cost fails the reserved comparison. Which pairing the actual
+records select remains open.
+
 ## What is actually measured?
 
 Use Level 202, radius 3000, run `20261203-electric-seams-v1`,
