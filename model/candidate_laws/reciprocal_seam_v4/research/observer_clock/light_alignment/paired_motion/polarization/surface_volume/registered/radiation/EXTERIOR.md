@@ -177,3 +177,8 @@ return for the intended observer surface. Short stop
 agreement, charge conservation and a nonzero free charge
 gap are consistent with either outcome. This test makes
 no inference about stability against all interactions.
+
+The [closed-sphere calculation](surface/SPHERE.md) bounds
+the mean over potential links. The [fixed-gate test](surface/LINE.md)
+compares thermal and vacuum responses under two specified
+extensions of the signed patch.

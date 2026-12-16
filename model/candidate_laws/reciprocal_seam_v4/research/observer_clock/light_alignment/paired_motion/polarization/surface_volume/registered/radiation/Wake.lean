@@ -52,4 +52,20 @@ theorem path (p q v : F) (h : (1+v)*q=p) :
 -- A constant shift of the static potentials leaves the variance invariant.
 theorem trace (u v w : F) : ((u+w)-(v+w))^2 = (u-v)^2 := by grind
 
+-- Cross-multiplied slope of a positive-mode electric return.
+theorem slope (l v a b : F) (ha : (l+v)*a=l) (hb : (l+2*v)*b=l) :
+    (l+v)*(l+2*v)*(a-b) = v*l := by grind
+
+-- Each decaying mode and its reflected image satisfy the same vertical recurrence.
+theorem folded (q d u w : F) (h : d*q=1+q^2) :
+    d*(q*u+q*w) = (u+q^2*w)+(q^2*u+w) := by grind
+
+-- p is the return factor q^(depth-3). The first echo starts at its leading lag.
+theorem echo (q p t : F) (h : (1+p*q)*t=q+p) :
+    (1+p*q)*(t-q) = p*(1-q^2) := by grind
+
+-- One paired edge in the comparison between integer flow and trial potential.
+theorem duality (flow a b : F) :
+    flow^2 - (2*flow*(a-b)-(a-b)^2) = (flow-(a-b))^2 := by grind
+
 end ReciprocalSeam.SurfaceWake

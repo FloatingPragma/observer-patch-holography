@@ -18,6 +18,11 @@ Its phase can also be corrected. Whether a sharp threshold
 survives now depends on the [late return](EXTERIOR.md).
 The [two-stroke comparison](STROKES.md) reproduces the
 same phases and visibilities with a different work budget.
+The [surface and volume test](surface/README.md) fixes
+all 545 signed rows. A surface with memory reproduces the
+layered electric response exactly. The thermal line distinguishes
+that response from the flat continuation. The [sphere bound](surface/SPHERE.md)
+limits the mean vacuum exponent on the carrier.
 
 ## 2a · Who measures the change?
 
