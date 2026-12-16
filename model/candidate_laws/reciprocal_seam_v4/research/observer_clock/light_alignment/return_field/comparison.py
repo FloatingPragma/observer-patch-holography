@@ -130,13 +130,14 @@ def estimates(live, data, theta, alpha, envelopes):
                 control=tests, rows=rows)
 
 
-def experiment():
+def prepare():
+    """Keep the per-park witnesses for independent motion measurements."""
     chart, d, curl, graph, parks = purchases.survey()
     live = graph.copy()
     live.remove_nodes_from(parks)
     sector.prepare(live)
     data = sector.links(chart, live)
-    env, readings, variation = reference.compare(chart, d, curl, graph, live, parks)
+    env, readings, variation, per_park = reference.compare(chart, d, curl, graph, live, parks)
     if (max(r["maximum"] for r in readings.values()) > .646 or
             variation*2.6+2e-7 > PAD/reference.TICKS):
         raise ValueError("Check the volume reference uncertainty")
@@ -144,9 +145,14 @@ def experiment():
     alpha = full[data.index]
     del full
     result = estimates(live, data, theta, alpha, env)
-    return dict(manifest_sha256=bath.source.waves.step.PIN, parks=parks,
-                reference=readings, variation=variation, result=result,
-                labels_after_arrival=probe.experiment(live))
+    run = dict(manifest_sha256=bath.source.waves.step.PIN, parks=parks,
+               reference=readings, variation=variation, result=result,
+               labels_after_arrival=probe.experiment(live))
+    return run, live, data, env, per_park
+
+
+def experiment():
+    return prepare()[0]
 
 
 if __name__ == "__main__":

@@ -106,9 +106,10 @@ def compare(chart, d, curl, graph, live, parks):
     # Freeze all controller settings before computing any price witnesses.
     settings = {name: [schedule(graph, p, w) for p in parks] for name, w in weights.items()}
     bills = {p: held(chart, d, curl, graph, sites, p) for p in parks}
-    output, envelopes = {}, {}
+    output, envelopes, per_park = {}, {}, {}
     for name, runs in settings.items():
         prices = [paid(sites, bills[c.park], c) for c in runs]
+        per_park[name] = dict(zip(parks, prices, strict=True))
         lo = np.minimum.reduce([row[0] for row in prices])
         hi = np.maximum.reduce([row[1] for row in prices])
         error = max(c.error for c in runs)
@@ -118,4 +119,4 @@ def compare(chart, d, curl, graph, live, parks):
         output[name] = dict(minimum=float(lo.min()/TICKS), maximum=float(hi.max()/TICKS),
                             contributors=sum(bool(w) for w in weights[name].values()),
                             controller_error=float(error), park_width=float(max(hi-lo)/TICKS))
-    return envelopes, output, float(variation)
+    return envelopes, output, float(variation), per_park

@@ -75,6 +75,11 @@ Keeping the [mobile charge's electric contribution](return_field/README.md)
 changes where an accepted charge can be found. A common
 additive price for writing the transverse field fails on
 these two settings of the same controller.
+The [impulse experiment](impulse/README.md) predicts a
+positive change of the address reading after one count.
+The charge responds too weakly for one common conversion
+between pulse propagation, work and recoil when each
+observer uses the centre of its reported corners.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
