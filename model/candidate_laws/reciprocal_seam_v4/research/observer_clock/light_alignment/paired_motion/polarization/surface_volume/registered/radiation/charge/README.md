@@ -15,6 +15,13 @@ energy for that recoil.
 [Quantum bound](BOUND.md) · [Measured defects](DEFECTS.md) ·
 [Scalar identities](Charge.lean)
 
+A separate [signed current](matter/README.md) lets filled
+and vacant orbitals rearrange at the same electric price.
+On three small periodic boxes a surface transfer sees an
+isolated charge frequency with zero bare threshold. A joint
+work reading distinguishes layer orders that all separate
+plane probes leave tied. Stability in a large volume is open.
+
 ## Which construction is being weighed?
 
 The [boundary experiment](../surface/SLAB.md) recovers

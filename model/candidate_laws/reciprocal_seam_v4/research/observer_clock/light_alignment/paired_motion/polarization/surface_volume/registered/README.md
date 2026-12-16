@@ -170,7 +170,10 @@ and preserves it on the layered control. On a separate
 [owner graph with depth links](radiation/charge/README.md)
 the field cost of one lower is measurable. Even with
 both wave polarizations the [coupled ground bound](radiation/charge/BOUND.md)
-is too low for the required recoil. An electron assignment
+is too low for the required recoil. A [signed material
+current](radiation/charge/matter/README.md) instead has
+a separated surface charge signal on three fully interacting
+finite boxes. An electron assignment
 needs the physical species comparisons. This is a model
 frequency, with no electron mass in physical units.
 
@@ -184,7 +187,9 @@ for part in residual threshold predict observe turns release pulse single finite
     radiation.surface.certificate radiation.surface.returns radiation.surface.memory \
     radiation.surface.slab radiation.surface.live radiation.surface.panels \
     radiation.charge.transport radiation.charge.isolate radiation.charge.train \
-    radiation.charge.release radiation.charge.modes
+    radiation.charge.release radiation.charge.modes \
+    radiation.charge.matter.plane radiation.charge.matter.ring \
+    radiation.charge.matter.box radiation.charge.matter.gate
 do
   python -B -W error -m "$m.$part" || exit 1
 done
