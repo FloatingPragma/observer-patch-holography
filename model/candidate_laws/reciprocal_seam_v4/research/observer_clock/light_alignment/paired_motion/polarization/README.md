@@ -36,6 +36,12 @@ prices on. Single-charge seat readings predict which
 source can pay for a reversible pair transfer and what
 the packet detector reads at 29 counts.
 
+A [rotation of the measured chart](rotated_chart/README.md)
+forces a spinor action of two discrete turns when the
+named seats and free transfer are preserved on 299
+reports. The two homes test both occupied orders,
+the return cost and the two-charge mixer there.
+
 ## Which observer records?
 
 Use [the two homes](../README.md) at Level 202 radius 3000,
