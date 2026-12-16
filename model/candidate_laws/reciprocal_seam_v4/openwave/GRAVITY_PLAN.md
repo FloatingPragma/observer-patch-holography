@@ -4,6 +4,12 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## What would establish a physical area response?
+
+On the [balanced preparations](row_26/balanced_signal.md) the incident coefficients are measurable without supplying their values. [A one-visit probe](row_26/face_variation.md) reads the derivative of the action at fixed weights. [The AB clock](row_27/wake_clock.md) rules out assigning the whole transport contrast to elapsed time.
+
+Keep the two post-return clocks. On the **same** launches, require an independent range or area reading and a predicted source-dependent change of that reading. A field weight recovered from the propagation equation cannot independently test the identification of that weight with proper area. Subtract the electric response before interpreting a residual as a clock change. The measured weight derivative alone leaves an unchanged physical geometry possible.
+
 ## Which effects survive a change in the detector?
 
 Start with the [three timed returns](row_26/free_return.md). The

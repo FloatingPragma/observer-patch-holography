@@ -1,5 +1,7 @@
 # Gravity in the spacetime observers reconstruct together
 
+**Which part of the response is physical geometry?** [Six balanced transfers](row_26/balanced_signal.md) produce a measurable wave. A [second probe](row_26/face_variation.md) reads the variation of the action with face weight. [Two local comparisons](row_27/wake_clock.md) predict a vacancy crossing two links. Electric detuning accounts for the contrast. A shared ruler that responds to the same source remains to be established.
+
 **Can a silent source be weighed?** [Two exterior observers](row_26/silent_stars.md) identify all 177,147 charge lists with a known total on repeated sharp preparations. At zero total eight patterns are completely silent without a release. [One receiver](row_26/star_price.md) recovers the average initial electric price on their mixtures. Whether that source predicts a physical area change remains open.
 
 **Can an entropy change identify gravitational contraction?** The [four interior reports](row_26/matched_outside.md) distinguish two launches at equal outside frequency. A [single local phase](row_26/phase_exterior.md) holds every outside placement frequency fixed for one return. A change reaches those placements at the next return. The independent physical area comparison remains open.
