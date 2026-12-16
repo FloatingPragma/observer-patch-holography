@@ -20,6 +20,14 @@ determines which responses require a joint report.
 It gives a bound on treating a pair of surface marks
 as a compact body that moves in depth.
 
+On [two moving marks](MOTION.md), independent
+releases lose about 68.7% of the paired readings for
+an attempted change of section. A shared coherent
+control restores the comparison. The repeated array
+admits isotropic kinetic moments through degree four
+with extra moves. Only 98 registered sites support
+the full set of moves and none does so for two steps.
+
 ## What did the observers record?
 
 Use v5 Level 202 run `20261216-v5-r13952-02`, radius

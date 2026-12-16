@@ -72,4 +72,12 @@ theorem range (pos neg steps z : Int) (hp : z ≤ pos) (hn : z ≤ neg)
 theorem boundedWork (z d B W : F) (separation : 2*z ≤ d)
     (bound : 5*d ≤ 18*(B+W)) : 5*z ≤ 9*(B+W) := by grind
 
+theorem split {R : Type} [CommRing R] (x y : R) :
+    (x*(1-y)+(1-x)*y)^2 - 4*(x*y)*((1-x)*(1-y)) = (x-y)^2 := by grind
+
+theorem cones (d t z : Int) (length : 2*z ≤ d) (meet : d ≤ 2*t) : z ≤ t := by omega
+
+theorem fourth {R : Type} [CommRing R] (xx xy xz : R) (shape : xx = 3*(xy+xz))
+    (one : xx = 3*xy) (two : xx = 3*xz) : xx = 0 := by grind
+
 end ReciprocalSeam.SignedRoutes
