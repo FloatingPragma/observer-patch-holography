@@ -2,6 +2,8 @@
 
 **We can prove when two instruments agree for every future use of a small experiment.** We have also found several concrete assignments of clocks and masses that fail. No measured correspondence yet covers the instruments of a human laboratory. Treat Level 202 as a hypothesis to test.
 
+On the [eleven-home experiment](../row_26/rail_work.md), a local field comparison and a remote one agree on energy transferred by a controller. An [extra circulation](../row_26/rail_flux.md) tests the calibration. To transfer this result to a laboratory, identify the physical current, work standard and receiver response independently. One [positive signal model](../row_27/k_pilot.md) fails on the held field records.
+
 A [controlled detector](../consensus/guide_control.md) now implements the binary field questions on a family of prepared neutral paths. In the [scalar limit](../consensus/local_source.md), ten frames predict a stress reading in an eleventh. These frame and clock assignments are inputs to the experiment. [A two-way charge signal](../row_27/charge_ping.md) tests elapsed count ratios on an actual Level 202 path with fresh launches.
 
 [A joint locality test](../consensus/angular_locality.md) gives a concrete reason to compare laboratories together. Two field conventions have identical self-responses but cannot both be local on the proposed chart. The [same stress and light test](../consensus/cone_shear.md) gives a second necessary condition. The [seven-holder clock](../row_26/seven_echo.md) still leaves two range assignments indistinguishable when only arrival bins are known.
