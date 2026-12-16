@@ -6,6 +6,10 @@
 
 ## Test a physical region on the same six holders
 
+**Use one preparation for the next comparison.** On 1235 take the [independent exterior record](row_26/blind_bins.md) and [class frequencies](row_26/bin_profile.md) on fresh copies. The [first-law split](row_26/shared_ceiling.md) closes for those labels. [All deterministic conditionings](row_26/eight_regions.md) fail to recover the profile weighting of an equal-step ball about holder 3. The next measurement must supply information beyond this entropy balance.
+
+**Check the proposed transverse ruler before assigning an area.** On the [same four paths](row_27/normal_focus.md), require the calibrated blank spreading and cancel the two source and two receiver gains. The first charged arrivals fail on the blank. The [three-spoke comparison](row_27/spoke_trial.md) changes a shared length. Require a separate off-plane survey with a consistent overlap calibration, or derive the restrictions making a planar survey sufficient. Reserve the equal-total redistribution and zero-profile controls for that survey.
+
 The [source histories](row_23/local_total.md) and [second charged returns](row_26/visitor_echo.md) now calibrate exchange. The [two-visitor experiment](row_26/pair_probe.md) and [reflected field](row_27/weak_reflection.md) give the proposed three-guide pattern even when the angle and propagation rule stay fixed. Test the *separate* changes on F and R and retain the two changes N,V with fixed local prices. A common response to the local exchange profile must vanish on both of the latter.
 
 The [holder-subset test](row_26/regional_null.md) excludes every single subset at the uniform reference. The next region needs an independently derived rule for which comparisons become accessible as its radius changes. Fix that rule, the blank and the proper-volume measurement before varying the source. Require one rule on all guides and reserve the opposite displacement. Fitting a different mixture of subsets at each aperture can supply either ratio by choice.
