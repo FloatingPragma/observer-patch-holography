@@ -17,6 +17,13 @@ reading changes with direction. On small rings the inertia
 inferred from a weak drive disagrees with the resting work.
 The discrepancy changes sign with the available directions.
 
+The [radiating current](radiative/README.md) couples each move
+to both field polarizations. The two-plane work has a separated
+line at full price even with unbounded wave occupation. On
+growing cubes the initial loss of surface weight increases
+logarithmically. The fixed-price survival question requires a
+bound uniform in the size of the sample.
+
 ## What changes in the model?
 
 The [positive exchange](../BOUND.md) gives too little energy

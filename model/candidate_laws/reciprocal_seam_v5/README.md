@@ -12,6 +12,10 @@
 
 **2b · Emergent consensus universe.** All 6,800 small-sphere owners recover their component's initial records. Observer 0 seals at local versions 12, 25, 49 and 96 respectively. The protected records concern the initial loads. The local material readings and detector access can differ at the same addresses. These comparisons leave physical clock normalization, three-dimensional reconstruction and gravity to independent measurements.
 
+### Which distances can the receivers recover?
+
+On [prepared release trees](research/surface/README.md) the two directed first arrivals at each pair of leaves determine every path length in links. The leaf records also determine the cyclic order at each fork. They predict 216 first-arrival probabilities for the withheld lower on four guides. Later arrivals distinguish some priority lists that give identical first readings. These link distances fail a Euclidean square test.
+
 ## Four complete spheres
 
 The [source archive and manifest digests](preparations.json) identify the preparations from `20261203-electric-seams-v1`, seed 2026120113. The [v5 replay](spheres.json) uses one primary pass and sharp electric shot zero under `20261216-recorded-seam-v5`. It reuses the enrollment, priorities and initial home loads. The terminal outcomes come from v5. Every owner, abstention and appointment outcome contributes. This is a small-sphere check separate from any Level 202 simulation.
