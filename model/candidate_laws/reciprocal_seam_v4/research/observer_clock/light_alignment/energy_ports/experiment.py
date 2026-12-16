@@ -12,13 +12,17 @@ from ..return_field import comparison as purchase, reference
 from . import cloud, control, limits
 
 
-def field_tests(data, theta, alpha, env, n):
+def field_source(data, alpha, env, n):
     vacuum, strength = signal.coupling(data, n, alpha)
     if bath.G**2*strength >= .16754:
         raise ValueError("Check cross coupling to excited fields")
     block = bath.G*signal.projected(data, n, vacuum)
     price = sum(env["observers"])/(2*reference.TICKS)
     trial, _, _ = purchase.vacuum_trial(block+purchase.diagonal(price), .17)
+    return block, price, trial
+
+
+def field_bills(data, theta, alpha, env, block, price, trial):
     col = cloud.response(data, theta, alpha, trial)
     ratio = cloud.choose(col, block, trial, price)
     results = {}
@@ -36,6 +40,10 @@ def field_tests(data, theta, alpha, env, n):
         results[key] = dict(full=full, half=half, separate=local)
     return dict(mixing=ratio, coupling=col.norm, occupation=col.field, hopping=col.hopping,
                 reference=results)
+
+
+def field_tests(data, theta, alpha, env, n):
+    return field_bills(data, theta, alpha, env, *field_source(data, alpha, env, n))
 
 
 def experiment():

@@ -95,6 +95,12 @@ test on the full field under the stationary signal
 bound. Keeping excited field occupations permits a
 [purchase at .2135](energy_ports/FIELD.md) that a
 restriction to the placement minima forbids.
+At this credit a [sign on the field](field_record/README.md)
+can make the repeated purchase fail. On a separate
+control the lower price group predicts its eight-count
+displacement within one percent. The [velocity readings](field_record/SPEED.md)
+exclude a free mass on either position map at the
+tested resolution.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
