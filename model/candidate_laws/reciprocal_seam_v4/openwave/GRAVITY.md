@@ -12,6 +12,8 @@
 
 **How large can the entropy change be?** The [one-bit bound](row_26/bit_range.md) is sharp for a steady source with the uniform exterior at both appointments. A [different common exterior](row_26/exterior_pair.md) permits a larger change even at fixed exchange. The [moving control](row_26/moving_ceiling.md) exceeds the bound before an exterior signal appears.
 
+**Can more questions supply the missing entropy?** On both full-support pairs, [counting possible continuations](row_26/word_support.md) gives no change at matched earlier frequencies. Reweighting [two earlier letters](row_26/history_budget.md) produces opposite signs on the two pairs. A [moving source](row_26/moving_words.md) changes the count in the wrong direction for compensation.
+
 **What counts as a region?** Four observers can independently [reconstruct the same steady preparation](row_26/shared_source.md). Its full spectrum can agree while the measured exchange differs. At the uniform reference [all 62 proper holder subsets](row_26/regional_null.md) miss the required sign pattern for a positive enclosing response. A physical ball needs its own assignment of accessible comparisons. [A frame reversal](row_27/ruler_trial.md) constrains the distance convention if the whole field triad has proper spatial transport. The need for that transport remains to be shown.
 
 ## Can the same observers locate and weigh the source?

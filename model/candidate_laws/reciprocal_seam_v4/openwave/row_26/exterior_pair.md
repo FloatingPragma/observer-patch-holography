@@ -101,4 +101,6 @@ instead cover the **entire** gain. The measured contrast supplies neither
 a physical regional entropy identification nor a common capacity ceiling,
 volume match or area calibration.
 
+The [finite record test](word_support.md) checks this last possibility even when the exterior reader can add later questions. The [history comparison](history_budget.md) allows the earlier weights to change.
+
 Run `.venv/bin/python -B -m model.candidate_laws.reciprocal_seam_v4.openwave.row_26.exterior_pair` from RER.
