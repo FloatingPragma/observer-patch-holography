@@ -6,6 +6,8 @@
 
 ## Priority on the prepared pulse
 
+**Use one timed path if the radial response is unknown.** Keep the [source appointments](row_26/mark_dates.md) fixed. Calibrate the [area coefficient](row_26/shell_scale.md) on independent blanks. On the same pulse, compare [the time and launch angle](row_26/one_path.md) with the proper shell-volume response and test the two local entropy signs. Hold the later launch out for the 17/15 prediction. For finite precision, use [two short angular tracks](row_26/three_ceiling.md) with their own local sign test. Do not replace the timed path with a second pair of endpoint angles.
+
 **First establish two physical stations.** Verify fixed areal radii, axes and azimuth under drive. Use [the oblique path](row_26/crossed_tags.md) to predict the clock intervals and [three independent tags](row_26/port_tags.md) to check for changes in clock rate. Use the [four readings of the nonlinear detector](row_26/wick_front.md) to control apparent delays. Repeat the early and late preparations at fixed appointments. The conditional strength ratio is 17/15.
 
 **Stop interpreting the bare directional delay as a moving front.** The [linear projection identity](row_26/front_average.md) survives arbitrary changes to individual waveforms. [Matching two direction choices](row_26/mark_product.md) can imitate a signal outside the cone. [The proposed live charge experiment](row_26/live_pilot.md) changes signal transfer at the source while leaving the subsequent free propagation fixed. It belongs to a separate action.

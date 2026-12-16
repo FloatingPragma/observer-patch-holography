@@ -6,6 +6,10 @@
 
 ## Which observations could settle OW-26?
 
+**[A timed light path and a volume bound](row_26/one_path.md)** would force the inverse square across a stationary spherical shell given two local entropy inequalities. Even four direction readings can miss a reversal. [Two short grazing passes](row_26/three_ceiling.md) give a separate test with a uniform error bound.
+
+**[Two fixed appointments](row_26/mark_dates.md)** recover the source energy ratio 17/15 in the supplied clock units. [Opposite transmissions](row_26/mark_crossing.md) alone miss that ratio. A [common detector](row_26/area_modes.md) and an [ordered survey](row_26/area_order.md) restrict the possible entropy per area. Neither fixes it.
+
 **[One oblique path and three radial tags](row_26/crossed_tags.md)** test the two spherical response coefficients. Angle and clock measurements can expose each other's calibration errors. On a [registered contact](row_26/port_tags.md) the charge preparation changes the electric reading while all three tagged times remain fixed. The common physical geometry and strength on the weighed pulse are open.
 
 **Which information can represent area?** The [shared occupancy bit](row_26/guide_edge.md) misses the measured energy ratio. [Conditioning the hidden sign](row_26/conditional_sign.md) on the quantum region reproduces the entropy decrease by construction. Neither gives an independent proper boundary measurement.

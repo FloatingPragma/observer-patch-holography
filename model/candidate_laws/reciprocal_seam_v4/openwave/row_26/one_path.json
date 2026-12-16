@@ -1,0 +1,108 @@
+{
+  "scope": "Conditional first variations on stationary spherical collars. Only E uses the signed v4 preparation.",
+  "sends": [
+    -0.1684,
+    -0.1664,
+    -0.1674
+  ],
+  "azimuth": 0.13141199823499183,
+  "weights": {
+    "duration": 0.29817234585290964,
+    "aim_weight": 2.1097730930271212,
+    "shell_weight": 0.12190497939060703,
+    "multiplier": 6.1664065937447825,
+    "cells": 512,
+    "derivative_lower": 0.1
+  },
+  "controls": {
+    "equal": {
+      "shell": 1.0,
+      "log_half_trip": 2.0262595522143694,
+      "log_aim": -4.140147041530414,
+      "score": 6.166406593744783,
+      "deficit": -8.881784197001252e-16
+    },
+    "changed_space": {
+      "shell": 1.1456594654898964,
+      "log_half_trip": 2.780466322650593,
+      "log_aim": -4.132560459606493,
+      "score": 6.913026782257086,
+      "deficit": 0.1515752999259341
+    },
+    "changed_clock": {
+      "shell": 1.0,
+      "log_half_trip": 1.897111290229153,
+      "log_aim": -4.235200843787099,
+      "score": 6.132312134016251,
+      "deficit": 0.03409445972853131
+    },
+    "wrong_boost": {
+      "shell": 1.0,
+      "log_half_trip": 2.155407814199586,
+      "log_aim": -4.045093239273728,
+      "score": 6.200501053473314,
+      "deficit": -0.03409445972853131
+    }
+  },
+  "hidden": {
+    "shell": 0.9999999999999994,
+    "log_half_trip": 2.0262595522143694,
+    "log_aim": -4.140147041530414,
+    "score": 6.166406593744783,
+    "deficit": -4.440892098500626e-15,
+    "releases": [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "mass_profile": [
+      1.0,
+      3.391304347826087,
+      1.0
+    ]
+  },
+  "two_aims": {
+    "coefficients": [
+      -0.11938063712069673,
+      0.12106951601344693,
+      0.7190673708987867,
+      0.14342295031966956
+    ],
+    "score": 5.943207392084442,
+    "deficit": 0.22319920166034068,
+    "releases": [
+      0.450873369773213,
+      -0.597033090637062
+    ]
+  },
+  "stability": {
+    "cells": 512,
+    "absolute_error_per_deficit": 7.1
+  },
+  "predictions": [
+    {
+      "energy": 13.812193302516832,
+      "width": 0.0125,
+      "shift": 0,
+      "score_times_eta": 21.29289996367933
+    },
+    {
+      "energy": 25.562840909900142,
+      "width": 0.00625,
+      "shift": 0,
+      "score_times_eta": 39.407717685414276
+    },
+    {
+      "energy": 12.948931221109529,
+      "width": 0.0125,
+      "shift": -0.03125,
+      "score_times_eta": 19.96209371594937
+    },
+    {
+      "energy": 14.675455383924135,
+      "width": 0.0125,
+      "shift": 0.03125,
+      "score_times_eta": 22.62370621140929
+    }
+  ]
+}
