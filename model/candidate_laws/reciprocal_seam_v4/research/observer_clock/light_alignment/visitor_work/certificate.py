@@ -152,7 +152,18 @@ def stationary(visitor, parent=3):
     x = [[acb(complex(z)) for z in row] for row in columns]
     initial = x
     values = [arb(0) for _ in phases]
+    recoil = [None]*len(s.edges)
     for layer, gate in zip(s.layers, probe_rank.updates(s), strict=True):
+        # A pi phase at one end reverses just the visitor transfers on this edge.
+        for k in layer:
+            a = s.owners.index(s.edges[k][0])
+            phase = [-1 if word[a] == visitor.stock else 1 for word in s.words]
+            contrast = sum(abs(phase[i]*x[i][0]-phase[j]*x[j][0])**2
+                           - abs(x[i][0]-x[j][0])**2 for i, j in enumerate(s.swaps[k]))
+            response = arb.pi()*contrast/48
+            recoil[k] = float(response)
+            if not abs(response-arb(recoil[k])) < width:
+                raise ValueError("Check sign contrast")
         # Only the diagonal prices of the proposed columns enter.
         field = [arb(int(num))/108 for num in (np.array(s.fluxes)**2).sum(axis=1)]
         for i, row in enumerate(x):
@@ -187,7 +198,28 @@ def stationary(visitor, parent=3):
                 raise ValueError("Check home-work inequality")
         if not abs(home[0]-arb(".506484")) < arb(".0000005"):
             raise ValueError("Check home probability")
-    return dict(first=float(bills[0]), second=float(bills[1]), margin=margin)
+    return dict(first=float(bills[0]), second=float(bills[1]), margin=margin,
+                edges=s.edges, recoil=recoil)
+
+
+def recoil_bound(lower, colour):
+    """Any three independent phase profiles admit a direction zero on two edges."""
+    if lower["edges"] != colour["edges"]:
+        raise ValueError("Different placements")
+    def bounds(row):
+        return [(arb(c)-arb("1e-6"), arb(c)+arb("1e-6")) for c in row["recoil"]]
+    ratios = []
+    for (lo, _), (a, b) in zip(bounds(lower), bounds(colour), strict=True):
+        if not (lo > 0 and a > 0):
+            raise ValueError("Check positivity of kick response")
+        ratios.append(b/lo)
+    required = (arb(lower["first"])-arb("1e-6"))/(arb(colour["first"])+arb("1e-6"))
+    # Round out by integer hundredths. The comparison uses interval endpoints.
+    cap = min(i for i in range(1, 1001) if sum(r < arb(i)/100 for r in ratios) >= 4)
+    floor = max(i for i in range(1001) if required > arb(i)/100)
+    if cap >= floor:
+        raise ValueError("Recoil has not excluded the price ratio")
+    return dict(at_most=cap/100, required_above=floor/100)
 
 
 def audit():
@@ -195,7 +227,9 @@ def audit():
     colour = native.launch(1)
     sheet = native.guide.registration()["1235"]
     with ctx.workprec(512):
-        return dict(panel=calibration(lower, colour), lower=stationary(lower),
-                    colour=stationary(colour),
-                    outer={stock: stationary(native.registered(sheet, 2, stock)[0], 2)
-                           for stock in (1, 5)})
+        near = {5: stationary(lower), 1: stationary(colour)}
+        outer = {stock: stationary(native.registered(sheet, 2, stock)[0], 2)
+                 for stock in (1, 5)}
+        return dict(panel=calibration(lower, colour), lower=near[5], colour=near[1],
+                    outer=outer, recoil={2: recoil_bound(outer[5], outer[1]),
+                                        3: recoil_bound(near[5], near[1])})

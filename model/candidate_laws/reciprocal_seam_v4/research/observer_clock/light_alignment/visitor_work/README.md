@@ -101,6 +101,13 @@ the colour return on all twelve registrations. A guide
 with six vacancies reproduces these uniform launch
 records and both least prices.
 
+On both placements at 1235 the [impulse test](IMPULSE.md)
+excludes interpreting the active prices as inverse
+responses to a common three-direction phase control.
+At 3, some direction gives a colour to lower response
+ratio below 2.08 where that interpretation needs over
+7.28. This is a calculation on supplied stationary rays.
+
 ## Replay
 
 From the repository root with the [model test dependencies](../../../../../../requirements-tests.txt)

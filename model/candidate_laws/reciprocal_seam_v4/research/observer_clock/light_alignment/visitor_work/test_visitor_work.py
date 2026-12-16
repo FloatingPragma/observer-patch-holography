@@ -50,9 +50,11 @@ def test_shape_and_price_transfer(result):
 
 
 @pytest.mark.parametrize("parent", [2, 3])
-def test_vacant_guide(parent):
+def test_vacant_guide(parent, result):
     """Compare every active generator with an independently empty environment."""
     sheet = native.guide.registration()["1235"]
+    audit = result["audit"]
+    rates = {}
     for stock in (1, 5):
         visitor, _ = native.registered(sheet, parent, stock)
         s = visitor.sector
@@ -65,6 +67,36 @@ def test_vacant_guide(parent):
         for layer in s.layers:
             np.testing.assert_allclose(s._generator(layer) @ lift,
                                        lift @ empty._generator(layer), atol=1e-14)
+        # A dense seven-site replay. Price an arbitrary phase on each fresh
+        # copy, without using the 140-column sign or interval implementation.
+        ops = [empty._generator(layer) for layer in empty.layers]
+        period = np.eye(7)
+        price = np.zeros((7, 7), complex)
+        for op in ops:
+            price += period.conj().T @ op @ period/3
+            period = expm(-1j*op) @ period
+        _, vectors = np.linalg.eig(period)
+        bills = np.diag(vectors.conj().T @ price @ vectors).real
+        v = vectors[:, bills.argmin()]
+        row = (audit["outer"][stock] if parent == 2 else
+               audit["lower" if stock == 5 else "colour"])
+        assert abs(bills.min()-row["first"]) < 1e-12
+        rates[stock] = np.asarray(row["recoil"])
+        theta = np.random.default_rng(550+parent).normal(size=7)
+        twist = np.exp(1j*theta[indices])
+        delta = 0.
+        for op in ops:
+            for phase in (twist, twist.conj()):
+                y = v*phase
+                delta += (np.vdot(y, op @ y)-np.vdot(v, op @ v)).real/6
+            v = expm(-1j*op) @ v
+        expected = sum(rate*(1-np.cos(theta[layout.index(a)]-theta[layout.index(b)]))
+                       for (a, b), rate in zip(row["edges"], row["recoil"], strict=True))
+        assert abs(delta-expected) < 1e-12
+    bounds = audit["recoil"][parent]
+    assert sorted(rates[1]/rates[5])[3] < bounds["at_most"] < bounds["required_above"]
+    with pytest.raises(ValueError):
+        certificate.recoil_bound(row, row)
 
 
 def test_reader(result):
