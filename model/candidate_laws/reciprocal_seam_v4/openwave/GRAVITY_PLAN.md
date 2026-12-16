@@ -4,6 +4,13 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## First test the same six holders
+
+1. Fix the two matched releases F and R. Use [two repeats](row_26/local_price.md) to distinguish their profiles and an independent [crossing comparison](row_26/crossing_bit.md) for the equal totals. Use fresh copies for the remaining questions.
+2. Use the [field signs](row_27/guide_scale.md) to distinguish the directions of 23 and 45. Establish that these displacements describe the same physical section for the measured source. Swapping the reference for the response norm can change individual ranges.
+3. Apply the [two-sided displacement test](row_26/profile_area.md) to an independently identified ball observable at centres 2, 3, 4 and 5. Keep one radius and common sensitivity within the guide. Test the predicted positive, zero, zero pattern on the three entries. Recover the numerical shift ratios only with the stronger calibration. Retain [the clipped control](row_26/profile_area.md) and the [schedule control](row_26/history_shape.md).
+4. Check that the same calibration gives fixed-volume stationarity, a shared stress in moving frames and an independently predicted strength before predicting free motion and bending. The test cancels that strength. It sets neither a mass zero for OW-19 nor a physical horizon for OW-28.
+
 ## First calibrate a physical comparison
 
 1. **Surface and volume.** Start from the [same signed settings](row_26/paired_screen.md). Resolve both surface directions at each mark. Use [independent durations](row_26/screen_clock.md) or a stable material length at both appointments to distinguish a clock change from common dilation. Retain the [six pulse returns](row_27/three_homes.md) as a control for path dependence.

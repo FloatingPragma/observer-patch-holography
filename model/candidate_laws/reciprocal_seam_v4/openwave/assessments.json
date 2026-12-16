@@ -2109,12 +2109,20 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/packed_front.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/packed_front.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/packed_front.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_packed_front.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_packed_front.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_translated_price.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_translated_three.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/translated_price.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/translated_price.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/translated_price.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/translated_three.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/translated_three.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/translated_three.py"
     ],
     "row_review": {
-      "reading": "Two colour triples can separate before either wall intervenes.",
-      "limit": "Test for a localized component and a binding energy.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/packed_front.md",
+      "reading": "Three labels interfere across two compact placements at equal price.",
+      "limit": "Test sustained binding and breakup of both complete groups.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/translated_price.md",
       "expected_mark": "⚠️"
     }
   },
@@ -5686,12 +5694,20 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/clock_flux.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/clock_flux.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/clock_flux.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_clock_flux.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_clock_flux.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/neutral_balance.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/neutral_balance.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/neutral_balance.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/neutral_stress.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/neutral_stress.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/neutral_stress.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_neutral_balance.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_neutral_stress.py"
     ],
     "row_review": {
-      "reading": "The conserved exchange score needs a finite spatial extent on the relay ruler.",
-      "limit": "Separate coupling changes from overlap and phase.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/clock_flux.md",
+      "reading": "Two local return rates recover a conserved exchange change on the neutral guide.",
+      "limit": "Separate intrinsic running from detector and scale changes.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/neutral_balance.md",
       "expected_mark": "🚧"
     }
   },
@@ -8907,12 +8923,35 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_turned_screen.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/turned_screen.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/turned_screen.md",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/turned_screen.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/turned_screen.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/OffsetBalls.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/ProfileShift.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/crossing_bit.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/crossing_bit.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/crossing_bit.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/history_shape.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/history_shape.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/history_shape.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/local_price.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/local_price.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/local_price.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/offset_balls.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/offset_balls.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/offset_balls.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/offset_inputs.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/profile_area.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/profile_area.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/profile_area.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_crossing_bit.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_history_shape.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_local_price.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_offset_balls.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_profile_area.py"
     ],
     "row_review": {
-      "reading": "Three curvature comparisons could test the predicted area change.",
-      "limit": "Measure them on the same weighed source and derive the strength.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/entropy_chords.md",
+      "reading": "Matched profiles predict different responses when the same region moves.",
+      "limit": "Identify a physical area response and derive the strength.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/profile_area.md",
       "expected_mark": "🚧"
     }
   },
@@ -11382,12 +11421,24 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/three_rank.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/turned_clock.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/turned_clock.md",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/turned_clock.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/turned_clock.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/guide_scale.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/guide_scale.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/guide_scale.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/mark_phase.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/mark_phase.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/mark_phase.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/mark_scale.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/mark_scale.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/mark_scale.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_guide_scale.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_mark_phase.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_mark_scale.py"
     ],
     "row_review": {
-      "reading": "Six returns rule out fixed station delays and a common travel time per displacement.",
-      "limit": "Calibrate delay and bending on one source.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/three_homes.md",
+      "reading": "Field returns locate all 15 contacts on three weighed guides.",
+      "limit": "Calibrate proper delay and bending on a responsive geometry.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/guide_scale.md",
       "expected_mark": "🚧"
     }
   },

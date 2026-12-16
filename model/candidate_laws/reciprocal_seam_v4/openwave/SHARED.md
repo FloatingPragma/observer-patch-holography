@@ -2,6 +2,10 @@
 
 16 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**What does one observer learn about the source?** [Two repeat rates](row_26/local_price.md) recover a [conserved exchange difference](row_23/neutral_balance.md) and its [site distribution](row_23/neutral_stress.md). [Signed field turns](row_27/guide_scale.md) on the same holders supply a [comparison between shifted apertures](row_26/profile_area.md). The stress interpretation and proper clock remain open.
+
+**Can three charges move together at equal price?** [Two compact placements](row_13/translated_price.md) interfere after 91 writes with the store returned to its initial level on both alternatives. The [same-order test](row_13/translated_three.md) needs a coherent store. Neither comparison establishes sustained binding or weighs the entire group.
+
 **Does the surface supply a common ruler?** [Paired returns](row_26/paired_screen.md) and signed arrivals agree on the registered placements. [Colour](row_26/mark_relay.md) and [electric](row_27/three_homes.md) travel times test different paths. Match the observer clock and physical range before interpreting a shift as energy, curvature or expansion. [Exchange transport](row_23/clock_flux.md) requires a finite allowance for where a score is measured. [Two colour triples](row_13/packed_front.md) can separate before any wall affects the result.
 
 **Can the same observers compare a collision and a return?** The [first charge shift](row_26/first_push.md) and the [sender's colour record](row_27/free_ping.md) share one unmonitored release. The [exchange calculation](row_23/exchange_action.md) predicts a transfer even at zero shift. The [longer path](row_26/relay_slice.md) supplies compatible local stops and a [current check](row_23/priority_action.md). The [opening budget](row_13/packed_budget.md) on the separate packed guide distinguishes a successful trial from the cost of running every trial.

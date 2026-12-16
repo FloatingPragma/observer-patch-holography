@@ -4,6 +4,12 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can the same observers locate and weigh the source?
+
+**On three Level 202 guides they can compare the change in exchange and the shape separately.** [Two local label repeats](row_26/local_price.md) recover the [conserved profile](row_23/neutral_stress.md). [One electric comparison](row_27/guide_scale.md) distinguishes one layout from the other two. For the same enclosing region moved in both directions, the [conditional area test](row_26/profile_area.md) predicts a positive combined change on 1235 and zero on 1544 and 21352. Any common positive quadratic spatial calibration on each guide preserves the split.
+
+**The physical response is open.** The [six apertures](row_26/offset_balls.md) and [local label histories](row_26/history_shape.md) test proposed entropy readings. A [total price bit](row_26/crossing_bit.md) omits the distribution of that price. A decisive experiment must identify the physical weights and compare independent area or modular readings on the same registered preparations. The split alone cannot determine Newton’s constant.
+
 ## Can the same marks calibrate the surface and the volume?
 
 **Spatial calibration works on a specified survey.** [Two calculated surface returns](row_26/paired_screen.md) recover both planar distance forms. Reversing one reference distinguishes the centre from the depth. With one scale and two bearings, the second home locates all 1,177 marks by its signed arrivals. [Four separated comparisons](row_26/screen_clock.md) determine delay relative to range even with unknown gains. The duration in the home observer's writes remains open.
