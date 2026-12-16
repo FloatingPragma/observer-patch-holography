@@ -31,6 +31,12 @@ repetition. Local voltage trials exclude uniform electric
 cost for every fixed nonnegative return. A measured price
 on the occupied survey fails the free response test.
 
+The [polarized array](polarization/README.md) replaces the
+fixed return with two charged rails and closed integer loops.
+Both homes measure an activation price of 1/36 from motion
+and single deliveries on the finite chart. Opening the loops
+permits two different store prices at identical motion.
+
 ## What do the two homes have in common?
 
 Use Level 202 radius 3000 of `20261203-electric-seams-v1`,
