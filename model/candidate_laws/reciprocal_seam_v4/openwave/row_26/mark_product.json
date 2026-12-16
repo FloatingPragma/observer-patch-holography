@@ -1,0 +1,320 @@
+{
+  "scope": "One sign at each endpoint from distinct channels. Independent blank pilot. Unit source load.",
+  "launches": [
+    {
+      "ordered": {
+        "b": 0.55625,
+        "independent": 2.724826839685089e-29,
+        "locked": 10360.921941846822
+      },
+      "n": 960,
+      "channels": 480,
+      "early_stop": 354,
+      "a": 0.49375,
+      "empty": 0.9996982724465542,
+      "relative": -1,
+      "rates": [
+        {
+          "slip": 0,
+          "b": 0.61875,
+          "pilot": -0.002083333333333333,
+          "bit_product": -3.758109074776752e-08,
+          "product_contrast": 7.829393905784898e-11,
+          "locked_contrast": -5.579698159115479e-09,
+          "coefficient": -3.235322995895326,
+          "field_response": -2346.2999999999993
+        },
+        {
+          "slip": 1,
+          "b": 0.6197916666666667,
+          "pilot": -0.0010416666666666664,
+          "bit_product": -4.906284176456519e-08,
+          "product_contrast": 5.110712683808873e-11,
+          "locked_contrast": -2.789849079557739e-09,
+          "coefficient": -4.230887561627808,
+          "field_response": -1175.125
+        },
+        {
+          "slip": 2,
+          "b": 0.6208333333333333,
+          "pilot": -3.423810482879708e-20,
+          "bit_product": -5.9511887863154304e-08,
+          "product_contrast": 2.0375742552182938e-27,
+          "locked_contrast": 1.2447382413086977e-25,
+          "coefficient": -5.140576255796415,
+          "field_response": -3.868960626621796e-14
+        }
+      ]
+    },
+    {
+      "ordered": {
+        "b": 0.5625,
+        "independent": 1.8529330129336314e-45,
+        "locked": -5.721863683992923e-11
+      },
+      "n": 960,
+      "channels": 480,
+      "early_stop": 360,
+      "a": 0.5,
+      "empty": 0.9996982724465542,
+      "relative": 0,
+      "rates": [
+        {
+          "slip": 0,
+          "b": 0.625,
+          "pilot": -0.002083333333333333,
+          "bit_product": 2.0349636938795094e-23,
+          "product_contrast": -4.2395076955823104e-26,
+          "locked_contrast": -3.481721654464996e-25,
+          "coefficient": 1.7919778210552703e-15,
+          "field_response": -2399.9999999999995
+        },
+        {
+          "slip": 1,
+          "b": 0.6260416666666667,
+          "pilot": -0.0010416666666666664,
+          "bit_product": 2.0001464773348595e-23,
+          "product_contrast": -2.0834859138904783e-26,
+          "locked_contrast": -1.7408608272324975e-25,
+          "coefficient": 1.7642535018787162e-15,
+          "field_response": -1201.9999999999998
+        },
+        {
+          "slip": 2,
+          "b": 0.6270833333333333,
+          "pilot": -3.423810482879708e-20,
+          "bit_product": 1.8972094776565393e-23,
+          "product_contrast": -6.495685697819194e-43,
+          "locked_contrast": 1.4863883992984296e-41,
+          "coefficient": 1.6762411243348688e-15,
+          "field_response": -3.9573771085316814e-14
+        }
+      ]
+    },
+    {
+      "ordered": {
+        "b": 0.56875,
+        "independent": 2.611825110767263e-29,
+        "locked": -11387.202093138925
+      },
+      "n": 960,
+      "channels": 480,
+      "early_stop": 366,
+      "a": 0.50625,
+      "empty": 0.9996982724465542,
+      "relative": 1,
+      "rates": [
+        {
+          "slip": 0,
+          "b": 0.63125,
+          "pilot": -0.002083333333333333,
+          "bit_product": 3.75810907477675e-08,
+          "product_contrast": -7.829393905784894e-11,
+          "locked_contrast": -5.711923816823919e-09,
+          "coefficient": 3.384244652783487,
+          "field_response": -2454.2999999999993
+        },
+        {
+          "slip": 1,
+          "b": 0.6322916666666667,
+          "pilot": -0.0010416666666666664,
+          "bit_product": 2.5967114073261395e-08,
+          "product_contrast": -2.704907715964728e-11,
+          "locked_contrast": -2.855961908411959e-09,
+          "coefficient": 2.3422439360104925,
+          "field_response": -1229.1749999999997
+        },
+        {
+          "slip": 2,
+          "b": 0.6333333333333333,
+          "pilot": -3.423810482879708e-20,
+          "bit_product": 1.537189134742495e-08,
+          "product_contrast": -5.263044273700142e-28,
+          "locked_contrast": 2.278787395425948e-25,
+          "coefficient": 1.3888349332560141,
+          "field_response": -4.046779647860636e-14
+        }
+      ]
+    },
+    {
+      "ordered": {
+        "b": 0.55625,
+        "independent": -8.891419460195354e-29,
+        "locked": 16572.73630538489
+      },
+      "n": 2560,
+      "channels": 1280,
+      "early_stop": 944,
+      "a": 0.49375,
+      "empty": 0.9998862952952686,
+      "relative": -1,
+      "rates": [
+        {
+          "slip": 0,
+          "b": 0.61875,
+          "pilot": -0.0007812499999999997,
+          "bit_product": -2.009350159503163e-09,
+          "product_contrast": 1.5698048121118455e-12,
+          "locked_contrast": -1.1816563023465257e-10,
+          "coefficient": -3.2790401755475234,
+          "field_response": -6256.799999999997
+        },
+        {
+          "slip": 1,
+          "b": 0.619140625,
+          "pilot": -0.0003906249999999999,
+          "bit_product": -2.247183797416791e-09,
+          "product_contrast": 8.778061708659338e-13,
+          "locked_contrast": -5.908281511732628e-11,
+          "coefficient": -3.66947384277223,
+          "field_response": -3130.374999999999
+        },
+        {
+          "slip": 2,
+          "b": 0.61953125,
+          "pilot": 6.537887031932913e-20,
+          "bit_product": -2.4807175924569348e-09,
+          "product_contrast": -1.621865137761203e-28,
+          "locked_contrast": 9.136999707368985e-27,
+          "coefficient": -4.053371824652691,
+          "field_response": 5.242611313785615e-13
+        }
+      ]
+    },
+    {
+      "ordered": {
+        "b": 0.5625,
+        "independent": 4.210728491268015e-61,
+        "locked": -1.012085059612696e-27
+      },
+      "n": 2560,
+      "channels": 1280,
+      "early_stop": 960,
+      "a": 0.5,
+      "empty": 0.9998862952952686,
+      "relative": 0,
+      "rates": [
+        {
+          "slip": 0,
+          "b": 0.625,
+          "pilot": -0.0007812499999999997,
+          "bit_product": 1.8898431200877483e-41,
+          "product_contrast": -1.4764399375685528e-44,
+          "locked_contrast": -4.568706323443215e-44,
+          "coefficient": 3.154601947868769e-32,
+          "field_response": -6399.999999999997
+        },
+        {
+          "slip": 1,
+          "b": 0.625390625,
+          "pilot": -0.0003906249999999999,
+          "bit_product": 1.8852744137643052e-41,
+          "product_contrast": -7.364353178766815e-45,
+          "locked_contrast": -2.2843531617216074e-44,
+          "coefficient": 3.148942539798181e-32,
+          "field_response": -3201.999999999999
+        },
+        {
+          "slip": 2,
+          "b": 0.62578125,
+          "pilot": 6.537887031932913e-20,
+          "bit_product": 1.87159522642098e-41,
+          "product_contrast": 1.2236278159845269e-60,
+          "locked_contrast": -4.304859305578918e-60,
+          "coefficient": 3.1280470090282646e-32,
+          "field_response": 5.362531852880141e-13
+        }
+      ]
+    },
+    {
+      "ordered": {
+        "b": 0.56875,
+        "independent": 2.3309191863272277e-28,
+        "locked": -18214.315155055654
+      },
+      "n": 2560,
+      "channels": 1280,
+      "early_stop": 976,
+      "a": 0.50625,
+      "empty": 0.9998862952952686,
+      "relative": 1,
+      "rates": [
+        {
+          "slip": 0,
+          "b": 0.63125,
+          "pilot": -0.0007812499999999997,
+          "bit_product": 2.0093501595031604e-09,
+          "product_contrast": -1.5698048121118435e-12,
+          "locked_contrast": -1.1973466021325167e-10,
+          "coefficient": 3.42997413069355,
+          "field_response": -6544.799999999997
+        },
+        {
+          "slip": 1,
+          "b": 0.631640625,
+          "pilot": -0.0003906249999999999,
+          "bit_product": 1.7699474916109337e-09,
+          "product_contrast": -6.913857389105208e-13,
+          "locked_contrast": -5.986733010662582e-11,
+          "coefficient": 3.023181802937358,
+          "field_response": -3274.424999999999
+        },
+        {
+          "slip": 2,
+          "b": 0.6320312499999999,
+          "pilot": 6.537887031932913e-20,
+          "bit_product": 1.5319939922314109e-09,
+          "product_contrast": 1.0016003654808872e-28,
+          "locked_contrast": 4.631277230804157e-27,
+          "coefficient": 2.6183605073203626,
+          "field_response": 5.483791351238807e-13
+        }
+      ]
+    }
+  ],
+  "repeated": {
+    "ordered": {
+      "b": 0.56875,
+      "independent": -3.711079299730272e-29,
+      "locked": -11387.20209313891
+    },
+    "n": 960,
+    "channels": 3840,
+    "early_stop": 366,
+    "a": 0.50625,
+    "empty": 0.9999622740957427,
+    "relative": 1,
+    "rates": [
+      {
+        "slip": 0,
+        "b": 0.63125,
+        "pilot": -0.002083333333333333,
+        "bit_product": 4.700117787184179e-09,
+        "product_contrast": -9.791912056633704e-12,
+        "locked_contrast": -7.143676300052539e-10,
+        "coefficient": 3.384244652783487,
+        "field_response": -2454.2999999999993
+      },
+      {
+        "slip": 1,
+        "b": 0.6322916666666667,
+        "pilot": -0.0010416666666666664,
+        "bit_product": 3.247603843026476e-09,
+        "product_contrast": -3.382920669819245e-12,
+        "locked_contrast": -3.5718381500262685e-10,
+        "coefficient": 2.3422439360104925,
+        "field_response": -1229.1749999999997
+      },
+      {
+        "slip": 2,
+        "b": 0.6333333333333333,
+        "pilot": -3.423810482879708e-20,
+        "bit_product": 1.922501409807712e-09,
+        "product_contrast": -6.582280480250662e-29,
+        "locked_contrast": 2.849988905947031e-26,
+        "coefficient": 1.388834933256014,
+        "field_response": -4.046779647860636e-14
+      }
+    ]
+  }
+}

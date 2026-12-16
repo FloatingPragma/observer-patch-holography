@@ -6,6 +6,10 @@
 
 ## Priority on the prepared pulse
 
+**First establish two physical stations.** Verify fixed areal radii, axes and azimuth under drive. Use [the oblique path](row_26/crossed_tags.md) to predict the clock intervals and [three independent tags](row_26/port_tags.md) to check for changes in clock rate. Use the [four readings of the nonlinear detector](row_26/wick_front.md) to control apparent delays. Repeat the early and late preparations at fixed appointments. The conditional strength ratio is 17/15.
+
+**Stop interpreting the bare directional delay as a moving front.** The [linear projection identity](row_26/front_average.md) survives arbitrary changes to individual waveforms. [Matching two direction choices](row_26/mark_product.md) can imitate a signal outside the cone. [The proposed live charge experiment](row_26/live_pilot.md) changes signal transfer at the source while leaving the subsequent free propagation fixed. It belongs to a separate action.
+
 **Test shared propagation before increasing the sample size.** [Two clock marks](row_26/mark_tail.md) probe the change of a response inside the light cone. Its [weighted average](row_26/sky_tide.md) must be nonzero for a canonical test scalar on the positive-mass inverse-square geometry. With independent guides, the [free scalar fourth moment](row_26/mark_smear.md) precludes the required response of the source's own linear current. A viable replacement must establish what the probe follows. Check for a surviving change of propagation with the source and direction calibration fixed. Do not count an emission change as a delay.
 
 **Start with the sign of mean attraction.** On the 1/4 to 1/2 band, use [one measured shell volume, a grazing bearing and one weighted tide](row_26/tide_mean.md). The [three-direction comparison](row_27/cone_front.md) can supply the tide using only leading arrivals if the reference chart and clocks are independently calibrated. Use an actual change of propagation on the weighed source. Smooth relabelling leaves this test unchanged.

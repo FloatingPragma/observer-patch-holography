@@ -6,6 +6,12 @@
 
 ## Which observations could settle OW-26?
 
+**[One oblique path and three radial tags](row_26/crossed_tags.md)** test the two spherical response coefficients. Angle and clock measurements can expose each other's calibration errors. On a [registered contact](row_26/port_tags.md) the charge preparation changes the electric reading while all three tagged times remain fixed. The common physical geometry and strength on the weighed pulse are open.
+
+**Which information can represent area?** The [shared occupancy bit](row_26/guide_edge.md) misses the measured energy ratio. [Conditioning the hidden sign](row_26/conditional_sign.md) on the quantum region reproduces the entropy decrease by construction. Neither gives an independent proper boundary measurement.
+
+**Which signals can represent light?** A [fixed linear projection](row_26/front_average.md) cannot move a regular front along its ray, even if the guide profiles change. The [two-aperture control](row_26/aperture_difference.md) tests locality directly. [Four appointments](row_26/wick_front.md) separate amplitude and delay on a different nonlinear detector.
+
 **[One test links the entropy prediction to an observer's clock and free release](row_26/sky_tide.md).** At fixed positive exterior mass, a zero response of a canonical scalar probe would make attraction more than double on doubling the radius from 1/4 to 1/2. The inverse-square prediction is a quarter. The [same and different colour probes](row_26/mark_tail.md) both lose their response in the specified field limit. This excludes that propagation interpretation on these preparations.
 
 **[Three directions](row_27/cone_front.md) test this same tide using first arrivals.** The [regular light-front argument](row_27/field_front.md) requires many local clock comparisons but avoids choosing the wave equation. [One shell volume and an outer bearing](row_26/tide_mean.md) would suffice together with a weighted tidal measurement to infer mean attraction, even with a varying mass profile.
