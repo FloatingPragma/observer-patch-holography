@@ -92,6 +92,8 @@ energy choice matters. The [work ledger](THEORY.md#what-does-the-switch-pay)
 uses the new ν and adds U/2 at launch and U times the
 final delivered probability to the total field cost.
 The charge and field entries keep separate units.
+The [switched account](STROKES.md) has different endpoint
+work with the same complete-write interference.
 
 ## Independent observations
 

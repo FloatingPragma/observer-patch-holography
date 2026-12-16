@@ -16,6 +16,8 @@ The [persistent delivery](HELD.md) keeps the electric change
 from an actual booked lower throughout the field writes.
 Its phase can also be corrected. Whether a sharp threshold
 survives now depends on the [late return](EXTERIOR.md).
+The [two-stroke comparison](STROKES.md) reproduces the
+same phases and visibilities with a different work budget.
 
 ## 2a · Who measures the change?
 
@@ -104,7 +106,7 @@ positive sine. The bracket choice and transfer of this
 control to the field probe are supplied.
 
 For replay use the [parent commands](../README.md)
-with the modules `radiation.bounds` and `radiation.experiment`.
+with all five `radiation` modules in that list.
 The simulation uses the parent's numerical neutral sum
 and the principal oscillator branch. The count intervals
 condition on those computations. They give no finite

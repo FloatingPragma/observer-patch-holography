@@ -4,7 +4,7 @@ import numpy as np
 import pytest
 from scipy.linalg import expm
 
-from . import bath, bounds, experiment, read
+from . import bath, bounds, experiment, read, strokes
 
 
 @pytest.fixture(scope="module")
@@ -40,6 +40,13 @@ def test_two_transfers_in_number_basis():
         first = v @ h @ v
         np.testing.assert_allclose(works, [first, np.vdot(out, h @ out).real-first],
                                    rtol=0, atol=1e-12)
+        centred = sum(np.sin(w)*b.T @ b for w, b in zip(omega, osc, strict=True))
+        end = np.vdot(left, centred @ left).real+np.vdot(right, centred @ right).real
+        start = np.split(v, 2)[1]
+        initial = start @ centred @ start
+        signal = phase*np.exp(-3j*e)*field.phase(3)
+        np.testing.assert_allclose(strokes.switched_work(field, 0, signal, 3),
+                                   [initial, end-initial], rtol=0, atol=1e-12)
 
 
 @pytest.mark.parametrize("retain", [True, False])
