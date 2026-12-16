@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+[Two readings at Q](integer_probe.md) predict a change in the hop rate at C after the field stops. [Two material contacts](../row_26/paired_work.md) distinguish opposite signs of field work at equal pulse energy. Each uses its own local comparison.
+
 [Four BC rates](blind_gap.md) recover the exchange and electric coefficients and predict a third setting. [Equal pulse energies](pulse_gap.md) can hide different material frequencies. The comparison needs an independent clock and work calibration.
 
 [Two crossing measurements](transfer_scatter.md) separate a change of contact from a change of frequency on a uniform continuation. [Two localized frequencies](contact_pole.md) follow from the same contact. The short guide tests interference before any continuation.

@@ -4252,7 +4252,18 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_rail_flux.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_rail_work.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_return_work.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_settled_bc.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_settled_bc.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/integer_probe.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/integer_probe.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/integer_probe.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_integer_probe.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/DetuningWork.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/paired_work.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/paired_work.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/paired_work.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_integer_pairs.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_paired_pullback.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_paired_work.py"
     ],
     "row_review": {
       "reading": "The same end readings and field work admit opposite orderings of the proposed rest energies.",
@@ -6086,7 +6097,18 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_rail_flux.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_rail_work.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_return_work.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_settled_bc.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_settled_bc.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/integer_probe.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/integer_probe.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/integer_probe.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_integer_probe.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/DetuningWork.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/paired_work.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/paired_work.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/paired_work.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_integer_pairs.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_paired_pullback.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_paired_work.py"
     ],
     "row_review": {
       "reading": "Four rates recover one exchange strength and predict a third field setting.",
@@ -9696,12 +9718,23 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/tap_stock.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/tap_stock.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/tap_stock.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_tap_stock.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_tap_stock.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/integer_probe.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/integer_probe.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/integer_probe.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_integer_probe.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/DetuningWork.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/paired_work.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/paired_work.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/paired_work.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_integer_pairs.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_paired_pullback.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_paired_work.py"
     ],
     "row_review": {
-      "reading": "Five exterior contrasts against matched blanks determine the pulse’s field energy in model units.",
+      "reading": "Two material contacts recover the sign of field work using their own clocks.",
       "limit": "Derive inverse-square motion and its strength from the measured source.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/return_work.md",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/paired_work.md",
       "expected_mark": "🚧"
     }
   },

@@ -1,5 +1,7 @@
 # Which readings constrain one v4 rule?
 
+**[Can the contacts measure the sign of work?](row_26/paired_work.md)** Equal pulse energies give opposite signs of work. Each contact can use its own clock. [Two outside field readings](row_23/integer_probe.md) predict a material hop on a separate launch. Rest energy and gravitational stress require further calibration.
+
 **[What survives a return?](row_26/return_work.md)** Five exterior comparisons fix a pulse energy. [Six local ratios](row_26/face_price.md) predict the signed field response. [Four material rates](row_23/blind_gap.md) recover the electric coefficient separately. A common clock and a balance including the controller are still needed for a rest energy.
 
 **Which other rows can use the same comparison?** The [isolated exchange](row_23/blind_gap.md) predicts the [OW-04 tag](row_04/rail_tag.md) hop across different stocks. For OW-19, BK and DL together give less energy than their separate sum. Identifying an excess source still needs the calibrated bin comparison in [SkyDipole](row_19/SkyDipole.lean) and its connection to motion and light. For OW-28 a prearranged return supplies none of the [three complete echoes](row_28/echo_interval.md) on a continuing observer clock.

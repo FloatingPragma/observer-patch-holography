@@ -1,5 +1,7 @@
 # Gravity in the spacetime observers reconstruct together
 
+**[Which source should the geometry follow?](row_26/paired_work.md)** Two prepared launches give the same pulse energy and opposite signed changes in the field energy. The material sign comparisons distinguish them. A geometric comparison must specify the background and include what the controller supplies.
+
 **[What survives when the charges return?](row_26/return_work.md)** P and Q distinguish all 26 pulse energies on the [settled charges](row_26/settled_bc.md) in a simulated follow-up. [Six ratios](row_26/face_price.md) recover the fixed field coefficients. [Two receivers](row_27/rail_order.md) exclude simple flight times on the proposed ruler. The gravity test needs a change in independently reconstructed geometry tied to the same source.
 
 **[Which energy can a second observer confirm?](row_26/rail_work.md)** The two ends of a booked exchange and a receiving seam agree on the change of field energy on 1,320 launches. The field action predicts identical added signals for opposite signs of work. [The fork](row_27/fork_current.md) supplies a material response to a signed current. [Pooling its outcomes](row_26/fork_action.md) can change the entropy slope. Neither test identifies a common gravitational source.
