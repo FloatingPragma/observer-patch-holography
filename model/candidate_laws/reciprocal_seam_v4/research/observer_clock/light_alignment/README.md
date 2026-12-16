@@ -60,6 +60,9 @@ Opening [all 6787 available links](mobile/README.md)
 gives a positive floor for the cost of one mobile charge.
 Static payments explain how moving the parked partner
 changes the charged contact reading.
+At the [two moving contacts](recoil/README.md), a local
+phase change excites two separated energy ranges. The
+signed signal times stay fixed on stopped copies.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
