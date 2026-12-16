@@ -49,6 +49,8 @@ These are simulated follow-ups after the supplied handoff, with one lower
 among vacancies and the parked exterior balanced. Each holder counts
 two continuing local writes per sweep including waits.
 
+[Which laboratory mass spacings could these readings reproduce?](lepton_spacing.md) · [Which paths do the seven observers share?](clock_coverage.md)
+
 ## Reading the columns
 
 * [Contact cost against a wait](wait_meter.md) and [receipt](wait_meter.json).

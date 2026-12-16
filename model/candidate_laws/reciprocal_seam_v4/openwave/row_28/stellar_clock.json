@@ -1,0 +1,120 @@
+{
+  "primary": {
+    "release": "20261203-electric-seams-v1",
+    "manifest": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+    "level": 202,
+    "observer_zero_offset": 1597151118,
+    "productive_ticks": 13952,
+    "origins": 284099809,
+    "closure_certified": false,
+    "proper_lapse_measured": null,
+    "horizon_area_measured": null
+  },
+  "stellar_Gyr": {
+    "2603.04872": [
+      13.61,
+      0.25,
+      0.23
+    ],
+    "2503.19481": [
+      13.39,
+      0.1,
+      0.23
+    ]
+  },
+  "local_km_s_Mpc": {
+    "2607.24443 Eq8": [
+      73.264,
+      0.806
+    ],
+    "2607.24443 complete": [
+      73.139,
+      0.791
+    ],
+    "2607.24443 DES covariance": [
+      73.175,
+      0.854
+    ],
+    "2607.24443 median": [
+      72.991,
+      0.825
+    ],
+    "2510.23823 Eq1": [
+      73.5,
+      0.81
+    ]
+  },
+  "vacuum": 55.26744968982199,
+  "centre": {
+    "rate": 73.264,
+    "age": 13.61,
+    "max_Gyr": 11.594125121170189,
+    "max_rate": 67.47787495902469,
+    "excess_rate": 5.786125040975307,
+    "mean_index_ceiling": 0.8518828156627619
+  },
+  "twice_width": {
+    "2607.24443 Eq8": {
+      "rate": 71.652,
+      "age": 12.649999999999999,
+      "max_Gyr": 12.073339728746005,
+      "max_rate": 69.92344651179812,
+      "excess_rate": 1.7285534882018823,
+      "mean_index_ceiling": 0.9544142078060084
+    },
+    "2607.24443 complete": {
+      "rate": 71.557,
+      "age": 12.649999999999999,
+      "max_Gyr": 12.103218970925537,
+      "max_rate": 69.92344651179812,
+      "excess_rate": 1.6335534882018834,
+      "mean_index_ceiling": 0.9567762032352205
+    },
+    "2607.24443 DES covariance": {
+      "rate": 71.467,
+      "age": 12.649999999999999,
+      "max_Gyr": 12.131707579630623,
+      "max_rate": 69.92344651179812,
+      "excess_rate": 1.54355348820188,
+      "mean_index_ceiling": 0.9590282671644762
+    },
+    "2607.24443 median": {
+      "rate": 71.341,
+      "age": 12.649999999999999,
+      "max_Gyr": 12.171892939634493,
+      "max_rate": 69.92344651179812,
+      "excess_rate": 1.4175534882018752,
+      "mean_index_ceiling": 0.9622049754651774
+    },
+    "2510.23823 Eq1": {
+      "rate": 71.88,
+      "age": 12.649999999999999,
+      "max_Gyr": 12.002420759729972,
+      "max_rate": 69.92344651179812,
+      "excess_rate": 1.9565534882018767,
+      "mean_index_ceiling": 0.9488079651960454
+    }
+  },
+  "older_analysis": {
+    "rate": 71.341,
+    "age": 12.73,
+    "max_Gyr": 12.171892939634493,
+    "max_rate": 69.70020599668969,
+    "excess_rate": 1.6407940033103046,
+    "mean_index_ceiling": 0.9561581256586404
+  },
+  "at_lowest_rate": {
+    "min_required_vacuum": 57.517987551775946,
+    "max_horizon_area_ratio": 0.9233169985081023
+  },
+  "level201_lower": 110.5324374118562,
+  "max_local_rate": 75.12,
+  "cmb_control": {
+    "rate": 67.4,
+    "age": 13.61,
+    "max_Gyr": 13.643989435838117,
+    "max_rate": 67.47787495902469,
+    "excess_rate": -0.07787495902468322,
+    "mean_index_ceiling": 1.0024973869094869
+  }
+}

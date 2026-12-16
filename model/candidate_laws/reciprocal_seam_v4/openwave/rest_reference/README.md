@@ -1,5 +1,9 @@
 # What can a stationary charge and an extra upper weigh together?
 
+**[Which Level 202 measurements agree with ours?](observer_match.md)** A [shared guide](clock_coverage.md) supports a finite [test of future replies](reply_span.md) under a memory bound. A [two-visit test](reply_coverage.md) shows how the decision changes with the available time. The [limit for adaptive schedules](reply_limit.md) quantifies the remaining ambiguity.
+
+The [two-branch action](pair_action.md) predicts a held beat from the local exchange. [One holder](centre_current.md) measures its mean drift. [The stationary frequencies](lepton_spacing.md) fail a charged-lepton calibration. [Moving beats](moving_clock.md) and a [neutral pilot](neutral_pilot.md) independently test the clock assignment.
+
 [Two pitches compared with the same reference](branch_ratio.md) test a free mass law on the repeated guide, without assuming a momentum ruler. The two branches miss even with independent mass values. [A two-write control](reference_slip.md) distinguishes a common phase convention from a change of motion.
 
 **[What changes when a waiting charge interacts?](wait_meter.md)** Three position probabilities measure a signed contact cost on all 108 settings. A reversed triple checks the other contact. A common energy paid during waits as well as motion still cancels.

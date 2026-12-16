@@ -1,0 +1,163 @@
+{
+  "manifest": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "excluded_crossings": 36,
+  "bands": {
+    "pair_1": [
+      0.005269823993364927,
+      0.005269923993364927,
+      1
+    ],
+    "split_six_1": [
+      0.0083236741425677,
+      0.00832405117242212,
+      18
+    ],
+    "pair_3": [
+      0.015751131125450873,
+      0.015751231125450876,
+      1
+    ],
+    "split_six_3": [
+      0.024676800309750925,
+      0.024677176598249858,
+      18
+    ],
+    "split_two_1": [
+      0.02500831626144021,
+      0.025008881946865277,
+      18
+    ],
+    "split_two_3": [
+      0.07502101304404432,
+      0.07502157872946927,
+      18
+    ]
+  },
+  "lab_fraction": [
+    0.059173360317250345,
+    0.05921253775452651
+  ],
+  "largest_ratio": 14.236069140815069,
+  "tests": {
+    "singles": {
+      "tested": 16,
+      "compatible": 0,
+      "closest": {
+        "order": [
+          "split_six_3",
+          "split_two_1",
+          "split_two_3"
+        ],
+        "fraction": [
+          0.006577487251258936,
+          0.006596222665493152
+        ],
+        "distance": 0.05257713765175719,
+        "predicted_mu_over_e": [
+          23.857294397104905,
+          23.937572772532576
+        ]
+      }
+    },
+    "pairs": {
+      "tested": 2,
+      "compatible": 0,
+      "closest": {
+        "order": [
+          "pair_1",
+          "pair_1",
+          "pair_3"
+        ],
+        "fraction": [
+          0.0,
+          9.540794744376353e-06
+        ],
+        "distance": 0.05916381952250597,
+        "predicted_mu_over_e": [
+          1.0,
+          1.0331769688281995
+        ]
+      }
+    },
+    "detuning_1": {
+      "tested": 7,
+      "compatible": 0,
+      "closest": {
+        "order": [
+          "pair_1",
+          "pair_1",
+          "split_six_1"
+        ],
+        "fraction": [
+          0.0,
+          3.274554909844074e-05
+        ],
+        "distance": 0.059140614768151904,
+        "predicted_mu_over_e": [
+          1.0,
+          1.113868717523936
+        ]
+      }
+    },
+    "detuning_3": {
+      "tested": 7,
+      "compatible": 0,
+      "closest": {
+        "order": [
+          "pair_3",
+          "pair_3",
+          "split_six_3"
+        ],
+        "fraction": [
+          0.0,
+          1.120364175897272e-05
+        ],
+        "distance": 0.05916215667549137,
+        "predicted_mu_over_e": [
+          1.0,
+          1.0389593197798166
+        ]
+      }
+    },
+    "pooled": {
+      "tested": 50,
+      "compatible": 0,
+      "closest": {
+        "order": [
+          "pair_1",
+          "split_six_1",
+          "split_two_3"
+        ],
+        "fraction": [
+          0.043780325509928206,
+          0.043787456825116935
+        ],
+        "distance": 0.015385903492133405,
+        "predicted_mu_over_e": [
+          153.1401335730413,
+          153.26562661452513
+        ]
+      }
+    },
+    "reverse": {
+      "tested": 50,
+      "compatible": 0,
+      "closest": {
+        "order": [
+          "-split_two_1",
+          "-split_six_3",
+          "-pair_3"
+        ],
+        "fraction": [
+          0.03577109654023997,
+          0.035871048014275715
+        ],
+        "distance": 0.02330231230297463,
+        "predicted_mu_over_e": [
+          125.30742216505713,
+          125.73726494388208
+        ]
+      }
+    }
+  }
+}

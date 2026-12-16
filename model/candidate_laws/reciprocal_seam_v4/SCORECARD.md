@@ -121,7 +121,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | Requirement | Assessment |
 | --- | --- |
 | [OW-01](../../evaluation/EVIDENCE.md#ow-01) Charge quantization (static) |  |
-| [OW-02](../../evaluation/EVIDENCE.md#ow-02) Electron rest energy (mass) (static) | **Open**. A charged pair fails the common momentum test on two backgrounds. Measure a single charge against an independent rest reference. [Evidence](openwave/row_02/README.md) · Expected 🚧 |
+| [OW-02](../../evaluation/EVIDENCE.md#ow-02) Electron rest energy (mass) (static) | **Open**. No common scale and offset fit the three lepton masses to the measured bands. Test an independent rest reference. [Evidence](openwave/row_02/README.md) · Expected 🚧 |
 | [OW-03](../../evaluation/EVIDENCE.md#ow-03) de Broglie clock (Zitterbewegung) (dynamic) |  |
 | [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Demonstrated**. A released colour persists on the prepared guide. Two overlaps also bound a travelling pair. Test localization without the guide. [Evidence](openwave/row_04/SCOPE.md) · Expected ⚠️ |
 | [OW-05](../../evaluation/EVIDENCE.md#ow-05) Magnetic moment μ (g ≈ 2, magnetostatics) (dynamic) |  |
@@ -137,7 +137,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. The supplied charge map gives −⅓ and +⅔ on prepared triples. Derive those charges independently and test confinement. [Evidence](openwave/row_12/README.md) · Expected 🚧 |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. An earlier displacement rate bounds the chance of a distant fragment. Test the full groups and bound the cost of separation. [Evidence](openwave/row_13/cluster_guard.md) · Expected ⚠️ |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. A distant charged fragment requires an earlier two-stock signal. Measure that signal and the separation cost. [Evidence](openwave/row_13/charged_watch.md) · Expected ⚠️ |
 | [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. The neutral centre averages positive and the charge two links away averages negative. Separate the rest ordering from preparation effects. [Evidence](openwave/row_14/README.md) · Expected ⚠️ |
 | [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. Two early charge distributions predict opposite orderings of the visit costs. Isolate binding and calibrate a rest reference. [Evidence](openwave/row_15/released_order.md) · Expected 🚧 |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
@@ -152,19 +152,19 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) |  |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) |  |
 | [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Open**. Changing the incoming field can erase the linear increase in electric energy. Measure colour confinement with independently calibrated work and distance. [Evidence](openwave/row_22/README.md) · Expected 🚧 |
-| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Two electric patterns predict a third return at the same coupling. Test the threshold at calibrated physical scales. [Evidence](openwave/row_23/scale_action.md) · Expected 🚧 |
+| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. The projected response changes while the recovered electric coefficient stays fixed. Separate overlap from running at calibrated scales. [Evidence](openwave/row_23/pair_vertex.md) · Expected 🚧 |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A pre-existing neutral can mimic a decay signal. Track a muon through decay and identify the electron and newly produced neutrals. [Evidence](openwave/row_24/README.md) · Expected 🚧 |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Three timed flights would resolve the radial response. Current replies fail calibration. Measure the matched clocks, ranges and source. [Evidence](openwave/row_26/source_transfer.md) · Expected 🚧 |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. The guide replies fail the light travel test even with station offsets. Compare light and free motion on the same calibrated paths. [Evidence](openwave/row_26/source_transfer.md) · Expected 🚧 |
-| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. Repeated echoes permit both static and expanding clock readings. Calibrate a physical horizon independently. [Evidence](openwave/row_26/echo_scale.md) · Expected 🚧 |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. A ruler recovers blank ranges but fails on the source. Calibrate the clock and source strength on the same paths. [Evidence](openwave/row_26/early_ruler.md) · Expected 🚧 |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. The projected field pulse passes three axes and fails a diagonal. Test timed light and free motion on one geometry. [Evidence](openwave/consensus/cone_return.md) · Expected 🚧 |
+| [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. The proposed horizon and local expansion rate leave too little time for old stars. Refit distances with the same expansion history. [Evidence](openwave/row_28/stellar_clock.md) · Expected 🚧 |
 
 ### WAVES + QUANTUM EMERGENCE
 
 | Requirement | Assessment |
 | --- | --- |
 | [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) |  |
-| [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Partial**. At small wave numbers, squared frequencies match the massive wave equation within 0.035%. Derive the clock and distance scales independently. [Evidence](openwave/row_30/README.md) · Expected ⚠️ |
+| [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Partial**. Local returns predict wave dispersion and a scalar correlation. Test both on one physical clock and ruler. [Evidence](openwave/row_30/README.md) · Expected ⚠️ |
 | [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) |  |
 
 ## Hypothetical gravitational particle

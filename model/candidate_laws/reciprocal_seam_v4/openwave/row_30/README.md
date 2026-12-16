@@ -1,5 +1,7 @@
 # Row 30 · Can the holders measure a massive matter wave?
 
+On a paired preparation the [quartic dispersion](../rest_reference/pair_action.md) improves the predicted beat. On separate long guides the [same local exchange](../consensus/screen_return.md) recovers a massless field comparison. Neither supplies the absolute mass calibration.
+
 **Registered v4 · Partial locally · Expected ⚠️ · HOLD.** After release a lower carrying −3 electric thirds gives a signed spatial phase and a temporal oscillation. With the velocity unit set independently by an upper, squared frequencies agree with the massive wave formula to **within .035% throughout |k| ≤ .1** on the repeated interior. The error exceeds **.59% at |k| = .4**. The gap changes with the prepared electric background. This is a finite dispersion test of matter in a guide.
 
 [OpenWave test](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#simplest-test-per-criterion) · [Registered visits](../../SPEC.md#the-local-comparison) · [Records and exterior](waves.json) · [Experiment](waves.py) · [Checks](test_waves.py) · [Six-holder action](../row_02/three_cells.md)

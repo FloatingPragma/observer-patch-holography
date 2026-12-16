@@ -1,5 +1,7 @@
 # Gravity in the spacetime observers reconstruct together
 
+**What travels between the observers?** The [four local readings](consensus/screen_return.md) recover an ordered field correlation. The [projected pulse](consensus/cone_return.md) uses supplied delays and fails an angular control. An [independent local ruler](row_26/early_ruler.md) measures blank distances but loses consistency on the source. A [stellar clock](row_28/stellar_clock.md) tests the proposed horizon scale.
+
 **The first question is whether different observers can assemble one geometry from the reports they share.** A field comparison can help identify the source. Gravity is inferred from how the same observers compare clocks, distances, volumes, free releases and directions of light. Give each observer their own ordered history. On an overlap, match the events and require agreement after the stated change of coordinates and units. A shared history has branching causal order. It need not put all reports in one sequence.
 
 [Three flight times](row_26/source_transfer.md) suffice in the calibrated survey with one common drift. Two suffice with a quarter-range reflection on each route. The recorded replies miss the blank ratios. [Ordered transmissions](row_26/thermal_transfer.md) exclude stationary agreement of two separate local modular clocks on the tested windows. A joint shift on three stops uses an extra contrast from the second group.
