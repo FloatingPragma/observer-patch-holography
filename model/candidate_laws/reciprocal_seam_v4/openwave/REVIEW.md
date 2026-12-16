@@ -1,6 +1,12 @@
-# Fourteen comparisons on registered Reciprocal Seam v4
+# Sixteen comparisons on registered Reciprocal Seam v4
 
 16 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L131) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
+
+**16 December · Can two receivers measure a silent source?** [Eleven charges](row_26/silent_stars.md) are distinguishable on repeated copies. [Three count means](row_26/star_price.md) recover an electric energy even for mixtures of the eight silent patterns. [One free matching](row_13/star_release.md) tests separation at the minimum price. The physical stress and binding comparisons remain open.
+
+**16 December · Two additional local Partials.** [Two optical rulers](row_21/fringes.md) resolve reciprocal contraction in the long-wave regime. [Three receivers](row_29/README.md) distinguish propagation with magnetic memory from a control that matches all three fronts. Both comparisons use declared calibrations. Neither enters the submission count.
+
+**16 December · Which measurements transfer?** The [D–L calibration](row_26/contact_transfer.md) predicts a [companion transfer](row_15/contact_work.md). [A pair](row_04/matched_pair.md) preserves two signs through four writes. [Three opened groups](row_13/pair_tags.md) return distinct names. [Local signs](row_26/phase_exterior.md) precede an exterior position change. [A participating detector](row_27/integer_wake.md) and [a separate pair](row_27/passive_wake.md) detect a release. Both admit opposite work signs with identical local responses. [Two lines](row_27/shared_lapse.md) reject a common clock shift. Binding, the absolute price and the physical gravity comparison remain open.
 
 **16 December · What remains after an exchange and its inverse?** [P and Q](row_26/return_work.md) distinguish 26 pulse energies. A [second calibration](row_26/face_price.md) recovers the field coefficients. The [material comparison](row_23/blind_gap.md) still lacks a common unit with the field. [Arrival order](row_27/rail_order.md) challenges the proposed ruler. No grade changes.
 
@@ -347,12 +353,14 @@ The [shortest phase comparisons](row_13/phase_witness.md) on the original prepar
 | [14](row_14/README.md) | Partial for the prepared profile | [Two prepared groups](row_14/mobile_review.md) give distinct charge profiles. | Recover both masses with the same clock and source. |
 | [15](row_15/README.md) | Open | [Frequency widths](row_13/neutral_width.md) constrain the launches. | Derive absolute rest energies for both groups. |
 | [19](row_19/shared.md) | Open | A stock record raises or lowers conserved pair work with no immediate change in electric or charge rates | An independently normalized excess attraction and a predicted galactic profile |
+| [21](row_21/fringes.md) | Partial | Each optical pattern contracts in the other frame in the long-wave test. | Test free material bodies and a common speed limit. |
 | [22](row_22/README.md) | Open | The slope for the +2 triple disappears with a changed incoming field | A calibrated colour tension |
 | [23](row_23/README.md) | Open | [Frequency matches](row_23/transfer_edge.md) shift at fixed coupling. | Test intrinsic scale dependence at a physical threshold. |
 | [24](row_24/README.md) | Open | Pre-existing neutral transport produces the same early charge readings | A tagged decay and identified products |
-| [26](row_26/entropy.md) | Open | [Joint shear](consensus/shear_source.md) requires a [cone change](consensus/cone_shear.md) if it gravitates. | Establish the [physical area response](row_26/radar_clock.md) and coupling. |
-| [27](row_27/neighbour_phase.md) | Open | [Field pilots](row_27/rail_match.md) agree. [Returns depend on aperture](row_27/aperture_rank.md). | Test [bend and excess delay](row_27/cone_ray.md) on the weighed pulse. |
+| [26](row_26/entropy.md) | Open | [A local phase](row_26/phase_exterior.md) changes report entropy at fixed exterior frequencies. | Establish the [physical area response](row_26/radar_clock.md) and coupling. |
+| [27](row_27/neighbour_phase.md) | Open | [A separate pair](row_27/passive_wake.md) detects the pulse at either work sign. | Test [bend and excess delay](row_27/cone_ray.md) on the weighed pulse. |
 | [28](row_28/census.md) | Open | A [local reference](row_28/hold_reference.md) controls drift under matched detection | Identify the late observer horizon and obtain an unfitted cosmological constant |
+| [29](row_29/README.md) | Partial | A transverse pulse predicts held electric and magnetic reports. | Identify both polarizations and calibrate physical speed. |
 | [30](row_30/README.md) | Partial | The squared frequency agrees to .035% in the low-gradient band. | Derive the gap and test transfer beyond that band. |
 
 <details>
@@ -378,7 +386,7 @@ The [shortest phase comparisons](row_13/phase_witness.md) on the original prepar
 
 </details>
 
-Rows 04, 13, 14 and 30 are on HOLD at expected ⚠️. The ten other assessed rows carry 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The initial row 13 comparison measures short retention on 11 holders. A separate thirteen-holder launch on the longer guide has a price below the threshold for complete separation, but that price changes at the first visit. Neither comparison establishes a free bound state or lifetime. The [mobile N and P comparison](row_14/mobile_review.md) supports a partial forecast for a positive central seat and negative intermediate shell across all stops. The outer rim is positive and the mass order is unresolved. The earlier camera test still depends on the wait. Row 23 has calibrated comparisons at two wavelengths. It lacks a change of interaction at a physical onset predicted independently of the apparatus. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) permits spreading. All fourteen entries here are local assessments. No submission or repin follows.
+Rows 04, 13, 14 and 30 are on HOLD at expected ⚠️. The twelve other assessed rows carry 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The initial row 13 comparison measures short retention on 11 holders. A separate thirteen-holder launch on the longer guide has a price below the threshold for complete separation, but that price changes at the first visit. Neither comparison establishes a free bound state or lifetime. The [mobile N and P comparison](row_14/mobile_review.md) supports a partial forecast for a positive central seat and negative intermediate shell across all stops. The outer rim is positive and the mass order is unresolved. The earlier camera test still depends on the wait. Row 23 has calibrated comparisons at two wavelengths. It lacks a change of interaction at a physical onset predicted independently of the apparatus. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) permits spreading. All sixteen entries here are local assessments. No submission or repin follows.
 
 ## Shared tests on the five priority rows
 

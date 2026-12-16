@@ -3890,10 +3890,14 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_match.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_match.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_match.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_rail_match.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_rail_match.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/matched_pair.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/matched_pair.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/matched_pair.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/test_matched_pair.py"
      ],
      "row_review": {
-      "reading": "A charged tag persists at all ages on an eleven-home guide. Two receivers can locate it after stopping.",
+      "reading": "A single tag persists at every age on eleven homes. Two tags preserve complementary signs through four writes.",
       "limit": "Test localization beyond the prepared guide.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/rail_tag.md",
       "expected_mark": "⚠️"
@@ -5089,12 +5093,20 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/fragment_sign.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/fragment_sign.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/fragment_sign.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_fragment_sign.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_fragment_sign.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/pair_tags.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/pair_tags.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/pair_tags.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_pair_tags.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/star_release.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/star_release.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/star_release.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_star_release.py"
      ],
      "row_review": {
-      "reading": "Two consecutive vacancies can separate the nine at any sweep age on both guides.",
-      "limit": "Measure binding relative to the separated fragments.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/fragment_sign.md",
+      "reading": "Three groups return distinct colour answers at confirmed openings. Two consecutive vacancies can separate the nine at any sweep age.",
+      "limit": "Measure binding against separated fragments.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/pair_tags.md",
       "expected_mark": "⚠️"
      }
     },
@@ -7088,12 +7100,20 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/paired_work.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_integer_pairs.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_paired_pullback.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_paired_work.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_paired_work.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/contact_work.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/contact_work.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/contact_work.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_contact_work.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_transfer.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_transfer.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_contact_transfer.py"
      ],
      "row_review": {
-      "reading": "The same end readings and field work admit opposite orderings of the proposed rest energies.",
-      "limit": "Calibrate a charged reference and binding energy.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/clock_split.md",
+      "reading": "An independent contact calibration predicts the companion transfer and its electric work.",
+      "limit": "Identify the charged reference and binding energy to compare both rest masses.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/contact_work.md",
       "expected_mark": "🚧"
      }
     },
@@ -8198,9 +8218,20 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L125"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "Separate wave pairs calibrate each clock and ruler on the regular planar stencil. At period 1024 the two held pattern contractions are .800004 and .800158 at relative optical speed .599988. The second pattern favours the uncontracted control at period 128. Universal covariance, physical speed and contraction of material bodies remain open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_21/fringes.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_21/fringes.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_21/fringes.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_21/test_fringes.py"
+     ],
+     "row_review": {
+      "reading": "Each optical ruler sees the other pattern contract at long wavelengths.",
+      "limit": "Test free material bodies, frame independence and a common physical speed limit.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_21/fringes.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-22",
@@ -12733,12 +12764,39 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/return_pilot.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/return_pilot.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/return_pilot.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_return_pilot.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_return_pilot.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_transfer.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_transfer.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_transfer_input.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/matched_outside.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/matched_outside.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/matched_outside.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/matched_outside_input.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/return_charge.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/return_charge.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/return_charge.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_contact_transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_matched_outside.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_return_charge.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/phase_exterior.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/phase_exterior.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/phase_exterior.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_phase_exterior.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/silent_stars.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/silent_stars.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/silent_stars.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/star_price.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/star_price.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/star_price.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_silent_stars.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_star_price.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/StarPrice.lean"
      ],
      "row_review": {
-      "reading": "Six exterior readings recover field work after the transfers are certified.",
-      "limit": "Connect the total source to inverse-square motion with independently predicted strength.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/free_return.md",
+      "reading": "One receiver recovers electric energy from mixtures invisible to passive probes.",
+      "limit": "Connect measured stress to shared geometry and predict inverse-square attraction with independent strength.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/star_price.md",
       "expected_mark": "🚧"
      }
     },
@@ -15457,12 +15515,27 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/return_pilot.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/return_pilot.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_guide_clock.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_return_pilot.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_return_pilot.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/integer_wake.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/integer_wake.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/integer_wake.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/shared_lapse.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/shared_lapse.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/shared_lapse.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_integer_wake.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_shared_lapse.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/released_wave.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/released_wave.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/test_released_wave.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/passive_wake.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/passive_wake.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/passive_wake.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_passive_wake.py"
      ],
      "row_review": {
-      "reading": "A probe distinguishes launch routes. Its signed response stays fixed when the charges move.",
-      "limit": "Test timing and bending with an independent physical ruler and clock.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/return_pilot.md",
+      "reading": "A separate pair detects the release. Opposite work signs give identical local responses.",
+      "limit": "Test timing and light bending on an independently weighed source.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/passive_wake.md",
       "expected_mark": "🚧"
      }
     },
@@ -16505,9 +16578,20 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L135"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "After both lower charges return, four electric differences and a magnetic difference recover both curl coefficients and a second-order transverse recurrence. A separate receiver gets 442/19683 at its third write, against 118/19683 with magnetic memory erased. A second independent polarization and propagation at a common physical limiting speed remain open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/released_wave.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/released_wave.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/test_released_wave.py"
+     ],
+     "row_review": {
+      "reading": "Three receivers resolve transverse propagation. One predicts a later wave reading at another.",
+      "limit": "Establish both polarizations and a common physical speed limit.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/README.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-30",

@@ -7,7 +7,7 @@ holder at that stop and five continuing writes later sum to at least
 **.29289**. The private three-colour answer survives at every occupied
 holder. An electric reading alone would miss a deliberate phase reversal.
 
-[Registered rule](../../SPEC.md) · [Field calibration](../row_27/rail_match.md)
+[Two positives at a meeting](matched_pair.md) · [Registered rule](../../SPEC.md) · [Field calibration](../row_27/rail_match.md)
 · [Inputs and trial extract](rail_tag.json) · [Tests](test_rail_tag.py)
 
 ## What the observers compare
