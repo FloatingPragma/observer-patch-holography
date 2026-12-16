@@ -4,9 +4,15 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can a volume inferred from a visitor separate geometry from scattering?
+
+**The monitoring schedule matters.** In the [five-position experiment](row_26/path_memory.md), one position distribution fixes every later monitored path probability. Omitting one intermediate reading separates two otherwise indistinguishable path distributions. [Two signs on the neutral line](row_26/path_volume.md) also predict a change of path volume at identical instantaneous stress and equal spectral entropy. Check that a proposed geometric reading survives these controls.
+
+**The field and colour rulers admit a [scaled projection](row_27/spoke_projection.md).** Their predicted area responses to [a moving source](row_26/layer_aperture.md) differ. The comparison at two centres separates the projection from pressure under the stated response assumptions. A change of physical area on the same source and its coupling remain open.
+
 ## Can an observer measure the source without detecting a pull?
 
-**Yes, on the neutral guide.** At [six continuing writes](row_23/local_total.md) one holder can predict the conserved total and bound the mean action on repeat releases. [Charged returns](row_26/visitor_echo.md) measure a combination of exchange and pressure. [A second visitor](row_26/pair_probe.md) changes the signal strength at a fixed colour overlap. [Balancing the exterior](row_27/visitor_balance.md) keeps the three-port neutral preparation consistent.
+**Yes, on the neutral guide.** [One visitor position](row_26/first_charge.md) bounds the original exchange after 12 continuing writes. [Three nested intervals](row_26/interval_phases.md) recover the counts of scheduled reports by layer. Their conversion to proper volume requires an independent exposure comparison. At [six continuing writes](row_23/local_total.md) one holder can predict the conserved total and bound the mean action on repeat releases. [Charged returns](row_26/visitor_echo.md) measure a combination of exchange and pressure. [A second visitor](row_26/pair_probe.md) changes the signal strength at a fixed colour overlap. [Balancing the exterior](row_27/visitor_balance.md) keeps the three-port neutral preparation consistent.
 
 **What can two observers record independently?** The [exterior receiver](row_26/blind_bins.md) writes before learning the class. [Two frequencies](row_26/bin_profile.md) recover the exchange profile. The [eight joint outcomes](row_26/shared_ceiling.md) give a saturated entropy ceiling at the blank and opposite first-order responses. [Conditioning](row_26/eight_regions.md) cannot turn this total into the required spatial weighting. [Weighing the change](row_26/outside_centre.md) needs less information than identifying the class of a single trial.
 
