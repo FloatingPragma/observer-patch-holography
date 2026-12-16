@@ -1,5 +1,7 @@
 # What did the observers measure in the Collider?
 
+**[What can the detector do with exchange alone?](turn_phase.md)** A short sequence preserves the signal for a second question. [Controlled field measurements](guide_control.md) allow [low-bit counts](count_flag.md) in the scalar limit. The [local source test](local_source.md) uses ten frames and predicts an eleventh.
+
 **[What happens when a detector asks twice?](field_sequence.md)** Compare [complete reply histories](field_histories.md) to the free scalar on a specified refinement. A [fourth moment](paired_moment.md) separates preparations that agree at second order. The [memory bound](return_memory.md) limits extrapolation from a fixed finite experiment.
 
 14 December 2026 · [Registered v4](../../SPEC.md) · [Scorecard](../../SCORECARD.md) · [Initial questions](PLAN.md) · [Scope of the independent review](REVIEW04.md)

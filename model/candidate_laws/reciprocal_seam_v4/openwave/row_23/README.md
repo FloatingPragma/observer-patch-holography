@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+[Two successive crossings](third_crossing.md) test whether the electric price changes on a second transfer. [Six terminal settings](seat_sign.md) recover the signed result using sharp seat readings and booked swaps.
+
 [The two selected branches](pair_vertex.md) lose different amounts of projected power while the retrieved local coefficient stays fixed. A change in detector overlap can imitate a change of interaction.
 
 [Two electric patterns](scale_action.md) recover the exchange and electric coefficients on the supplied guide and predict a third return. A [second moving charge](scale_action_pair.md) tests a term invisible with one charge. The physical scale and threshold remain open.

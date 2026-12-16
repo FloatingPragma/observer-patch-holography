@@ -4,6 +4,8 @@
 
 [Colour contacts](../row_28/guide_current.md) · [Field and action](../row_28/current_field.md) · [Calculation](current_ball.py) · [Receipt](current_ball.json) · [Checks](test_current_ball.py) · [Cap geometry](cap_curvature.md)
 
+A [binary flag](../consensus/count_flag.md) now implements a count comparison in the paired limit. One bit per mode retains 7/8 of this particular slope. [Two bits](../consensus/local_source.md) separate the local bulk source from the scalar rim at small radius.
+
 ## Preparation and measurements
 
 Use the independent directions, increasing-m ordering, common gain calibration and Gaussian limit of the field construction. Divide the reading Φ by its known gain A to get the canonical flat field ψ. The extra apparatus here supplies coherent displacements and access to both quadratures of local field modes **before counting**. Ordered moments from separate terminal signs alone do not establish that access. The test uses no sphere archive.

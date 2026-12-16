@@ -1,5 +1,7 @@
 # Gravity in the spacetime observers reconstruct together
 
+**[Two bits per mode](consensus/count_flag.md)** suffice to infer [local scalar stress](consensus/local_source.md) in the small-ball limit. The [tilted comparison](row_26/residue_cap.md) separates a bulk contribution from the rim. [Six spatial chord comparisons](row_26/mean_chord.md) would test one curvature component if proper lengths were calibrated. A [charged return](row_27/charge_ping.md) changes strength while its conditional timing stays fixed. [Pooling the early answers](row_26/ping_join.md) can erase an entropy contrast.
+
 **What travels between the observers?** The [four local readings](consensus/screen_return.md) recover an ordered field correlation. The [projected pulse](consensus/cone_return.md) uses supplied delays and fails an angular control. An [independent local ruler](row_26/early_ruler.md) measures blank distances but loses consistency on the source. A [stellar clock](row_28/stellar_clock.md) tests the proposed horizon scale.
 
 **The first question is whether different observers can assemble one geometry from the reports they share.** A field comparison can help identify the source. Gravity is inferred from how the same observers compare clocks, distances, volumes, free releases and directions of light. Give each observer their own ordered history. On an overlap, match the events and require agreement after the stated change of coordinates and units. A shared history has branching causal order. It need not put all reports in one sequence.

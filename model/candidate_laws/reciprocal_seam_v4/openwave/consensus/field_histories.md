@@ -1,6 +1,6 @@
 # When do whole detector histories agree with one field?
 
-**2a · On the independent guide refinement, every fixed finite adaptive experiment with the bounded field probes below has the same limiting record law as the free scalar.** This includes correlations after an earlier question disturbed the source. The conclusion is conditional on implementing those probes. The [sharp return experiment](screen_return.md) measures a two-point input on finite paths. Those four presence rates alone do not give a general field instrument.
+**2a · On the independent guide refinement, every fixed finite adaptive experiment with the bounded field probes below has the same limiting record law as the free scalar.** This includes correlations after an earlier question disturbed the source. The conclusion is conditional on implementing those probes. For binary kicks, the [controlled neutral guide](guide_control.md) supplies an implementation with additional seats and appointments. The [sharp return experiment](screen_return.md) measures a two-point input on finite paths. Those four presence rates alone do not give a general field instrument.
 
 [A numerical two-decision test](field_sequence.md) · [The alternative with one mark per path](paired_moment.md) · [What a fixed prefix can decide](return_memory.md)
 
