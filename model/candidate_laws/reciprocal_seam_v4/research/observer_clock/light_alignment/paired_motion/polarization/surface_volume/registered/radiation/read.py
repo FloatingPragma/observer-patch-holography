@@ -30,7 +30,7 @@ def calibrate(hits):
     """Bound the phase from real-input counts and check its sign."""
     a, b, y = np.asarray(hits)/TRIALS
     err = ERROR/2
-    if not (err < a < 1-err and err < b < 1-err and .5+err < y <= 1):
+    if not (err < b < a-2*err and a < 1-err and .5+err < y <= 1):
         raise ValueError("Unresolved positive phase")
     low = acos((a-b+2*err)/(a+b))/4
     high = acos((a-b-2*err)/(a+b))/4
@@ -51,8 +51,8 @@ def response(chart, gates, load, stops):
             f = chart.index[dart]
             z[f] += Fraction(factor, chart.area[f])
     for _ in range(stops):
-        if any(True for f, value in enumerate(z) if value
-               and any(d[::-1] not in chart.index for d in chart.boundary[f])):
+        if any(d[::-1] not in chart.index for f, value in enumerate(z)
+               if value for d in chart.boundary[f]):
             raise ValueError("Incomplete outward stencil")
         electric, z = q_release.fb.step(chart, (electric, z))
     return [electric[e] for e in gates]
@@ -67,7 +67,10 @@ def correction(phase, records, load):
 
 def read(hits):
     """Angle and radius of the disk permitted by two independent binomial rates."""
-    x, y = 2*np.asarray(hits)/TRIALS-1
+    counts = np.asarray(hits)
+    if counts.shape != (2,) or not np.all((0 <= counts) & (counts <= TRIALS)):
+        raise ValueError("Check both analyser counts")
+    x, y = 2*counts/TRIALS-1
     radius = sqrt(2)*ERROR
     norm = np.hypot(x, y)
     if norm <= radius or norm > 1+radius:
