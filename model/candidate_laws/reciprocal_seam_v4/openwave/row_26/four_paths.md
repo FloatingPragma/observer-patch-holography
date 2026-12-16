@@ -1,5 +1,14 @@
 # Four short tests of the Newton limit
 
+## What can already be measured?
+
+[Both teams](../action_probe/README.md) can weigh the prepared pulse in the supplied units. The [signed E action](arm_action.md) and [positive joint scores](../action_probe/positive_pair.md) agree on its real launches. [One coincidence](positive_counts.md) suffices on the two-tap family. [A control](silent_pair.md) shows the limits of agreement.
+
+* **Source and response.** [Two source readings](pair_rim.md) give an inverse-square vector. [The phase](rim_impulse.md) and [material control](rim_probe.md) leave momentum transfer open.
+* **Angles and clocks.** [Four sites](rim_bearing.md) infer a position under the given timing rule. [One receiver on a blank](one_site.md) can recover the timing geometry. Use independent arrivals.
+* **Entropy.** [Two directed measurements](../row_19/fixed_dipole.md) supply the matter side of a regional difference under the field assumptions. The same rims still need a proper-volume comparison.
+* **Absolute strength.** [Detector bounds](arm_budget.md) restrict the required measurement resources. [Rim shapes](shell_scale.md) test a possible scale independently of the pulse.
+
 ## Four comparisons for the same source
 
 | Comparison | Result | Still required |

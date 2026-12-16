@@ -1,0 +1,267 @@
+{
+  "scope": "M/N on prepared real pulse trains. Calculated expectations after blank division. The positive control uses the two-tap span only.",
+  "overlap": 0.35355339059327373,
+  "minimum_worst_error": 0.07322330470336313,
+  "rows": [
+    {
+      "name": "single",
+      "scan": 0.4999999999999998,
+      "records": [
+        {
+          "stop": 360,
+          "p_blank": 0.5000000000000001,
+          "joint_signs": 0.4999999999999999,
+          "E_signs": 0.4999999999999999,
+          "joint_action": 0.4999999999999999,
+          "E_identity": 0.4999999999999999,
+          "E_weighted": 0.4999999999999999,
+          "positive_two_tap_control": 0.4999999999999998
+        },
+        {
+          "stop": 408,
+          "p_blank": 0.5000000000000001,
+          "joint_signs": 0.5000000000000001,
+          "E_signs": 0.5000000000000008,
+          "joint_action": 0.4999999999999979,
+          "E_identity": 0.5,
+          "E_weighted": 0.5,
+          "positive_two_tap_control": 0.4999999999999999
+        }
+      ]
+    },
+    {
+      "name": "plus",
+      "scan": 0.24999999999999833,
+      "records": [
+        {
+          "stop": 360,
+          "p_blank": 0.5333333333333333,
+          "joint_signs": 0.24999999999999994,
+          "E_signs": 0.24999999999999994,
+          "joint_action": 0.24999999999999992,
+          "E_identity": 0.4999999999999999,
+          "E_weighted": 0.2499999999999999,
+          "positive_two_tap_control": 0.32322330470336297
+        },
+        {
+          "stop": 408,
+          "p_blank": 0.5333333333333337,
+          "joint_signs": 0.24999999999999986,
+          "E_signs": 0.25000000000000067,
+          "joint_action": 0.24999999999999972,
+          "E_identity": 0.4999999999999988,
+          "E_weighted": 0.25000000000000033,
+          "positive_two_tap_control": 0.3232233047033631
+        }
+      ]
+    },
+    {
+      "name": "minus",
+      "scan": 0.749999999999999,
+      "records": [
+        {
+          "stop": 360,
+          "p_blank": 0.47058823529411764,
+          "joint_signs": 0.7499999999999999,
+          "E_signs": 0.7499999999999998,
+          "joint_action": 0.7499999999999998,
+          "E_identity": 0.4999999999999999,
+          "E_weighted": 0.7499999999999998,
+          "positive_two_tap_control": 0.6767766952966365
+        },
+        {
+          "stop": 408,
+          "p_blank": 0.47058823529411775,
+          "joint_signs": 0.7499999999999998,
+          "E_signs": 0.7500000000000003,
+          "joint_action": 0.7500000000000018,
+          "E_identity": 0.49999999999999933,
+          "E_weighted": 0.7500000000000013,
+          "positive_two_tap_control": 0.6767766952966365
+        }
+      ]
+    },
+    {
+      "name": "earlier",
+      "scan": 0.028775402713576734,
+      "records": [
+        {
+          "stop": 360,
+          "p_blank": 0.8734593743755841,
+          "joint_signs": 0.02877540271357631,
+          "E_signs": 0.028775402713576193,
+          "joint_action": 0.028775402713576186,
+          "E_identity": 0.007344737221981048,
+          "E_weighted": 0.028775402713576162,
+          "positive_two_tap_control": 0.0071294291459405535
+        },
+        {
+          "stop": 408,
+          "p_blank": 0.8734593743755847,
+          "joint_signs": 0.028775402713575836,
+          "E_signs": 0.028775402713576273,
+          "joint_action": 0.02877540271357609,
+          "E_identity": 0.007344737221980997,
+          "E_weighted": 0.02877540271357612,
+          "positive_two_tap_control": 0.007129429145940547
+        }
+      ]
+    },
+    {
+      "name": "centre",
+      "scan": 0.028775402713576734,
+      "records": [
+        {
+          "stop": 360,
+          "p_blank": 0.8734593743755839,
+          "joint_signs": 0.02877540271357613,
+          "E_signs": 0.028775402713576204,
+          "joint_action": 0.0287754027135762,
+          "E_identity": 0.0073447372219810556,
+          "E_weighted": 0.028775402713576193,
+          "positive_two_tap_control": 0.04202212875592546
+        },
+        {
+          "stop": 408,
+          "p_blank": 0.8734593743755844,
+          "joint_signs": 0.02877540271357595,
+          "E_signs": 0.02877540271357623,
+          "joint_action": 0.028775402713576172,
+          "E_identity": 0.007344737221981036,
+          "E_weighted": 0.028775402713576217,
+          "positive_two_tap_control": 0.04202212875592546
+        }
+      ]
+    },
+    {
+      "name": "later",
+      "scan": 0.028775402713576734,
+      "records": [
+        {
+          "stop": 360,
+          "p_blank": 0.8734593743755839,
+          "joint_signs": 0.028775402713576106,
+          "E_signs": 0.028775402713576186,
+          "joint_action": 0.028775402713576204,
+          "E_identity": 0.007344737221981049,
+          "E_weighted": 0.028775402713576176,
+          "positive_two_tap_control": 0.007635078863105441
+        },
+        {
+          "stop": 408,
+          "p_blank": 0.8734593743755839,
+          "joint_signs": 0.028775402713576096,
+          "E_signs": 0.028775402713576224,
+          "joint_action": 0.02877540271357622,
+          "E_identity": 0.007344737221981043,
+          "E_weighted": 0.028775402713576186,
+          "positive_two_tap_control": 0.007635078863105441
+        }
+      ]
+    },
+    {
+      "name": "narrow",
+      "scan": 0.05325591856229196,
+      "records": [
+        {
+          "stop": 360,
+          "p_blank": 0.8751926053493075,
+          "joint_signs": 0.05325591856229116,
+          "E_signs": 0.053255918562291185,
+          "joint_action": 0.05325591856229116,
+          "E_identity": 0.014402543774889927,
+          "E_weighted": 0.05325591856229116,
+          "positive_two_tap_control": 0.05917501485710247
+        },
+        {
+          "stop": 408,
+          "p_blank": 0.8751926053493078,
+          "joint_signs": 0.05325591856229133,
+          "E_signs": 0.05325591856229114,
+          "joint_action": 0.05325591856229116,
+          "E_identity": 0.014402543774889903,
+          "E_weighted": 0.05325591856229113,
+          "positive_two_tap_control": 0.059175014857102484
+        }
+      ]
+    },
+    {
+      "name": "split",
+      "scan": 0.02877540271357843,
+      "records": [
+        {
+          "stop": 360,
+          "p_blank": 0.8746034133154762,
+          "joint_signs": 0.02877540271357611,
+          "E_signs": 0.028775402713576204,
+          "joint_action": 0.02877540271357614,
+          "E_identity": 0.0073447372219810365,
+          "E_weighted": 0.028775402713576197,
+          "positive_two_tap_control": 0.007237860764365513
+        },
+        {
+          "stop": 408,
+          "p_blank": 0.8746034133154769,
+          "joint_signs": 0.028775402713576283,
+          "E_signs": 0.028775402713576214,
+          "joint_action": 0.0287754027135761,
+          "E_identity": 0.007344737221981026,
+          "E_weighted": 0.02877540271357621,
+          "positive_two_tap_control": 0.0072378607643655115
+        }
+      ]
+    },
+    {
+      "name": "overlap_plus",
+      "scan": 0.04850497562449495,
+      "records": [
+        {
+          "stop": 360,
+          "p_blank": 0.7720633921267372,
+          "joint_signs": 0.04850497562449539,
+          "E_signs": 0.04850497562449553,
+          "joint_action": 0.048504975624495475,
+          "E_identity": 0.012310453560052975,
+          "E_weighted": 0.04850497562449563,
+          "positive_two_tap_control": 0.08230029094447938
+        },
+        {
+          "stop": 408,
+          "p_blank": 0.772063392126738,
+          "joint_signs": 0.048504975624494816,
+          "E_signs": 0.04850497562449549,
+          "joint_action": 0.04850497562449543,
+          "E_identity": 0.012310453560053003,
+          "E_weighted": 0.04850497562449559,
+          "positive_two_tap_control": 0.08230029094447935
+        }
+      ]
+    },
+    {
+      "name": "overlap_minus",
+      "scan": 0.04141815785542824,
+      "records": [
+        {
+          "stop": 360,
+          "p_blank": 0.8639327515898236,
+          "joint_signs": 0.04141815785543012,
+          "E_signs": 0.04141815785543008,
+          "joint_action": 0.0414181578554301,
+          "E_identity": 0.010641850258637647,
+          "E_weighted": 0.04141815785543029,
+          "positive_two_tap_control": 0.04435830083660881
+        },
+        {
+          "stop": 408,
+          "p_blank": 0.8639327515898242,
+          "joint_signs": 0.04141815785543003,
+          "E_signs": 0.041418157855430154,
+          "joint_action": 0.041418157855430036,
+          "E_identity": 0.010641850258637774,
+          "E_weighted": 0.04141815785543006,
+          "positive_two_tap_control": 0.0443583008366088
+        }
+      ]
+    }
+  ]
+}

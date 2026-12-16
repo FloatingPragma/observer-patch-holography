@@ -6,6 +6,13 @@
 
 ## Priority on the prepared pulse
 
+**Keep four tests separate.** The [two-source prediction](row_26/pair_rim.md) is a further comparison on the same signed release. The [calibrated local action](row_26/arm_action.md) fixes a price in sweep units. Neither makes a ruler from a schedule.
+
+1. **Momentum.** Freeze the preparation including the initial electric reading. Reverse B relative to A independently of probe loading. Subtract the two single-source responses and add the blank. Require physical momentum balance including field storage. The [separate material probe](row_26/rim_probe.md) and [independent phases](row_26/rim_impulse.md) give zero. A [shared contact](row_26/rim_contact.md) tests a distinct operation. Reserve the second distance and the six-sweep translation.
+2. **Propagation.** Replace the [assigned delays](row_26/one_site.md) by identified transmissions. Check the clock correspondence and the [off-sphere comparison](row_26/rim_bearing.md) before calling a bearing physical. Retain the timed path below as the test of common geometry.
+3. **Regional entropy.** Use [two directed means](row_19/fixed_dipole.md) on the smaller aperture family for the matter side. Check coherent angular preparation. Measure the whole proper boundary at fixed volume separately. Its narrow window cannot accommodate the longer light path.
+4. **Strength.** Apply the [bounded area test](row_26/arm_budget.md) to any proposed reader. Determine the physical normalization independently, including possible curvature terms. A [three-bin prescription](row_26/positive_counts.md) can implement the target with an assigned scale. It earns no strength prediction.
+
 **Use one timed path if the radial response is unknown.** Keep the [source appointments](row_26/mark_dates.md) fixed. Calibrate the [area coefficient](row_26/shell_scale.md) on independent blanks. On the same pulse, compare [the time and launch angle](row_26/one_path.md) with the proper shell-volume response and test the two local entropy signs. Hold the later launch out for the 17/15 prediction. For finite precision, use [two short angular tracks](row_26/three_ceiling.md) with their own local sign test. Do not replace the timed path with a second pair of endpoint angles.
 
 **First establish two physical stations.** Verify fixed areal radii, axes and azimuth under drive. Use [the oblique path](row_26/crossed_tags.md) to predict the clock intervals and [three independent tags](row_26/port_tags.md) to check for changes in clock rate. Use the [four readings of the nonlinear detector](row_26/wick_front.md) to control apparent delays. Repeat the early and late preparations at fixed appointments. The conditional strength ratio is 17/15.

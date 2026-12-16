@@ -4,6 +4,12 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## What the two sources predict
+
+**At the source.** The [E and D teams](action_probe/README.md) independently recover the three moments that predict a regional entropy change in the supplied scalar construction. The [E action](row_26/arm_action.md) fixes a signed kinetic weight in its class. [One timed coincidence](row_26/positive_counts.md) can measure a positive price on two taps. [The area comparison](row_26/arm_budget.md) limits bounded detectors. Neither the price nor a prescribed area score calibrates the gravitational strength.
+
+**Between sources.** [Two measurements on one sphere](row_26/pair_rim.md) give the same inverse-square vector. [One receiver](row_26/one_site.md) recovers the assigned positions from the delay labels alone. [Four settings](row_26/rim_bearing.md) with withheld labels have a distance ambiguity resolved off the sphere. [The independent probe](row_26/rim_probe.md) has unchanged readings. [The phase comparison](row_26/rim_impulse.md) shows why a nonzero vector in the source records can coexist with no impulse between these independent guides. The shortest missing implication here would connect the calibrated flux to a body's momentum in the shared geometry.
+
 ## Which observations could settle OW-26?
 
 **[A timed light path and a volume bound](row_26/one_path.md)** would force the inverse square across a stationary spherical shell given two local entropy inequalities. Even four direction readings can miss a reversal. [Two short grazing passes](row_26/three_ceiling.md) give a separate test with a uniform error bound.
