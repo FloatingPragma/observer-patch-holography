@@ -10,7 +10,7 @@ from scipy.linalg import expm
 from ..... import dynamics
 from ..joined import sector
 from ..joint_price import bath
-from . import echo, experiment, signal
+from . import echo, experiment, guide, signal
 
 
 I = np.eye(2)
@@ -123,3 +123,20 @@ def test_full_survey():
     assert returns["first"]["resolved"]["delay"] == 306
     assert returns["second"]["resolved"]["delay"] == 302
     assert returns["order"] == dict(same=233, lost=12, gained=8, reversed=61, both_tied=35)
+    comparison = report["guide"]
+    assert comparison["pairs"] == 19900
+    for key, count, ratio in (("service", 19876, [337, 14]), ("unit", 18239, [68, 7])):
+        metric = comparison[key]
+        assert metric["ratio"] == ratio and metric["violations"] == count
+        assert metric["witness"] == (3922, 1463) and len(metric["route"]) == 8
+        assert metric["indices"] == (45, 113)
+
+
+def test_straight_path_and_shortcut():
+    import networkx as nx
+
+    graph = nx.path_graph(5)
+    assert guide.fit(graph, [0, 3, 4], [0, 6, 8], 2)["ratio"] == [1, 1]
+    graph.add_edge(0, 4)
+    result = guide.fit(graph, [0, 3, 4], [0, 6, 8], 2)
+    assert result["ratio"] == [4, 1] and result["violations"] == 2

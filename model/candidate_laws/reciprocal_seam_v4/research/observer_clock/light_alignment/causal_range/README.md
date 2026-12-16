@@ -3,8 +3,7 @@
 **Two sets of launch observers distinguish all 349 pairs of
 addresses tied by the pulse and electric positions. The
 first changes in return probability reverse order for
-61 pairs.** The
-agreement concerns which mark was enabled on a calibrated
+61 pairs.** The agreement concerns which mark was enabled on a calibrated
 tree. Assigning the same depth order to both sets of arrival
 times fails.
 
@@ -172,6 +171,55 @@ excitation, or a phase gradient can change internal
 energy. The comparisons exclude the joint local
 interpretation on the stated domain. They supply neither
 a proper metric for the observers nor an electron mass.
+
+## Can a calibrated guide supply the missing length?
+
+The [tagged returns](../../../../openwave/row_26/priority_echo.md)
+on the isolated 200-holder guide determine additive travel
+times. The [compatible stops](../../../../openwave/row_26/relay_slice.md)
+match local records of the same charge. All 199 contacts
+belong to the active graph here. The releases differ.
+The [transfer test](guide.py) asks how large a common
+link bound would have to be if the isolated travel
+readings were straight separations in the open network.
+
+Use the five-write priority calendar to recover the
+waits dᵢ. The length from j to k including waiting for
+service is (5(k−j)+dⱼ−dₖ)/2. Also compare the rule that
+counts one unit per link and charges the waits to
+processing. Check every pair against the triangle
+inequality along all open paths.
+
+| Guide reading | Pairs exceeding one unit per open link | Least possible maximum link length |
+| --- | ---: | ---: |
+| Including service waits | 19876 of 19900 | 337/14 |
+| One unit per guide link | 18239 of 19900 | 68/7 |
+
+Observers 3922 and 1463 occupy slots 45 and 113 with
+waits 1 and 4. Their guide readings are 168.5 and 68.
+Only seven open contacts suffice along 3922, 1441,
+1452, 1455, 1453, 1450, 1461, 1463. The path gives
+both lower bounds in the table. This uses a separate
+two-way message comparison on each link. It makes no
+claim about transmitting the same quantum label along
+the whole path in seven counts.
+
+The bounds are sharp for extension of a scalar reading.
+Let L be the largest ratio of guide separation to
+shortest open hop count D over the 19900 pairs. At each
+holder x assign the minimum of Xⱼ + L D(j,x) over guide
+holders j, where Xⱼ is the guide coordinate. At any
+guide holder the self term wins or ties by the definition
+of L. Across each link every term changes by at most L,
+so the minimum does too. The replay verifies every pinned
+value and every link by integer shortest paths from a
+single auxiliary origin. It allows coincident readings.
+
+Neither calibration can be carried over as a straight
+distance in units of one charged signal count. A length
+along a curved guide, a processing delay and different
+clocks on the two constructions remain possible. The
+test preserves the measured return times on the guide.
 
 ## Replay
 

@@ -11,7 +11,7 @@ from ..joined import sector
 from ..joint_price import bath
 from ..mobile import purchases
 from ..return_field import comparison, reference
-from . import echo, signal
+from . import echo, guide, signal
 
 
 def recoil(g, credit):
@@ -53,7 +53,7 @@ def experiment():
     returns = echo.compare(live, data, chart, pulse, points)
     return dict(manifest_sha256=bath.source.waves.step.PIN, parks=parks, active=len(live),
                 cycles=signs["cycles"], modes=len(theta), jump=jump/reference.TICKS,
-                channels=results, echoes=returns)
+                channels=results, echoes=returns, guide=guide.compare(live))
 
 
 if __name__ == "__main__":
