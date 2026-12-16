@@ -1,5 +1,16 @@
 # Four short tests of the Newton limit
 
+## Four comparisons for the same source
+
+| Comparison | Result | Still required |
+|---|---|---|
+| [A timed path](one_path.md) | With two local entropy signs, two inequalities force the inverse square on the whole band. | Establish the signs, physical time and volume on the prepared pulse. |
+| [Two grazing passes](three_ceiling.md) | Short angular tracks bound the pull even with errors. | Survey the two rims and check the rest and inclined entropy signs. |
+| [The source at a fixed appointment](mark_dates.md) | Local colour comparisons recover 17/15 twice. [Raw transmissions](mark_crossing.md) give one. | Establish the conversion from the supplied clock to geometric energy. |
+| [One area reading across launches](area_modes.md) | An [ordered survey](area_order.md) tightens the lower limit on the area coefficient. | Measure the absolute conversion on independent blanks. |
+
+## Earlier tests with a restricted radial profile
+
 **Shortest route with calibrated stations.** [One oblique path](crossed_tags.md) gives two directions from which the restricted spherical model predicts the clock and release comparisons. Three radial signals check the clocks independently. The [registered two-port test](port_tags.md) resolves all three tags after a stopped handoff. Its electric background changes while the transfer times stay fixed.
 
 ## Four tests on the same signed pulse
