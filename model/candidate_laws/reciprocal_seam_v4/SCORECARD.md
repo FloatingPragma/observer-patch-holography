@@ -137,13 +137,13 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. The supplied charge map gives −⅓ and +⅔ on prepared triples. Derive those charges independently and test confinement. [Evidence](openwave/row_12/README.md) · Expected 🚧 |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. A distant charged fragment requires an earlier two-stock signal. Measure that signal and the separation cost. [Evidence](openwave/row_13/charged_watch.md) · Expected ⚠️ |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Two terminal tests detect more neutral separation after one sweep. Test whether fragments return and measure the binding cost. [Evidence](openwave/row_13/neutral_window.md) · Expected ⚠️ |
 | [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. The neutral centre averages positive and the charge two links away averages negative. Separate the rest ordering from preparation effects. [Evidence](openwave/row_14/README.md) · Expected ⚠️ |
 | [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. Two early charge distributions predict opposite orderings of the visit costs. Isolate binding and calibrate a rest reference. [Evidence](openwave/row_15/released_order.md) · Expected 🚧 |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
 | [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) |  |
 | [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) |  |
-| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. Directional signs distinguish two enclosed energies at one radius. Predict excess motion and bending without a fitted profile. [Evidence](openwave/row_19/sky_dipole.md) · Expected 🚧 |
+| [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. A hidden sender changes joint entropy at fixed charge snapshots. Predict excess motion and bending without fitting a profile. [Evidence](openwave/row_26/ping_join.md) · Expected 🚧 |
 
 ### FORCES
 
@@ -152,11 +152,11 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) |  |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) |  |
 | [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Open**. Changing the incoming field can erase the linear increase in electric energy. Measure colour confinement with independently calibrated work and distance. [Evidence](openwave/row_22/README.md) · Expected 🚧 |
-| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. The projected response changes while the recovered electric coefficient stays fixed. Separate overlap from running at calibrated scales. [Evidence](openwave/row_23/pair_vertex.md) · Expected 🚧 |
+| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Seat readings recover the same electric coefficient on both prepared paths. Test running at independently calibrated probe scales. [Evidence](openwave/row_23/seat_sign.md) · Expected 🚧 |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A pre-existing neutral can mimic a decay signal. Track a muon through decay and identify the electron and newly produced neutrals. [Evidence](openwave/row_24/README.md) · Expected 🚧 |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. A ruler recovers blank ranges but fails on the source. Calibrate the clock and source strength on the same paths. [Evidence](openwave/row_26/early_ruler.md) · Expected 🚧 |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. The projected field pulse passes three axes and fails a diagonal. Test timed light and free motion on one geometry. [Evidence](openwave/consensus/cone_return.md) · Expected 🚧 |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Two count entropies recover local stress in a prepared scalar limit. Test the predicted curvature and strength on the same source. [Evidence](openwave/consensus/local_source.md) · Expected 🚧 |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Charge echoes compare clock rates under fixed delays. Test light and free motion with independently measured ranges. [Evidence](openwave/row_27/charge_ping.md) · Expected 🚧 |
 | [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. The proposed horizon and local expansion rate leave too little time for old stars. Refit distances with the same expansion history. [Evidence](openwave/row_28/stellar_clock.md) · Expected 🚧 |
 
 ### WAVES + QUANTUM EMERGENCE
@@ -164,7 +164,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | Requirement | Assessment |
 | --- | --- |
 | [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) |  |
-| [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Partial**. The massive wave fit and a separate free scalar limit use different calibrations. Test both with the same clocks and detectors. [Evidence](openwave/row_30/README.md) · Expected ⚠️ |
+| [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Partial**. Controlled turns give scalar field readings on prepared guides. Match the massive dispersion and those readings on one clock. [Evidence](openwave/row_30/README.md) · Expected ⚠️ |
 | [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) |  |
 
 ## Hypothetical gravitational particle

@@ -1,6 +1,6 @@
 # Row 30 · Can the holders measure a massive matter wave?
 
-The massless control now compares [whole detector histories](../consensus/field_histories.md). It requires specified field instruments and an increasing family of guides. A [fourth moment](../consensus/paired_moment.md) tests its finite departure from Gaussian statistics.
+The massless control now compares [whole detector histories](../consensus/field_histories.md). [Controlled exchanges](../consensus/guide_control.md) supply the binary field instruments on an increasing family of prepared guides. The clock calibration still needs to transfer to the massive comparison. A [fourth moment](../consensus/paired_moment.md) tests its finite departure from Gaussian statistics.
 
 On a paired preparation the [quartic dispersion](../rest_reference/pair_action.md) improves the predicted beat. On separate long guides the [same local exchange](../consensus/screen_return.md) recovers a massless field comparison. Neither supplies the absolute mass calibration.
 

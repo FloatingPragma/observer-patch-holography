@@ -4,6 +4,10 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Independent test of the scalar source
+
+Use the [ten-frame preparation](consensus/local_source.md). On the same releases compare [six signed chords](row_26/mean_chord.md) in the rest and reverse frames first. Fix the radii, opposite bearings, reference and timing before changing the source. Their curvature slopes should have opposite signs. Test a fixed-geometry control with moving endpoints. If no independent ruler survives on that preparation, the geometry premise stays open. Use all ten observers and an independent entropy per area for a tensor and strength claim.
+
 ## Shortest survey on entry 1235
 
 For an optical implementation, use the [22 directed comparisons](row_26/radar_clock.md). Require the reverse 31 to check the inferred clock ratios. Then test a [midpoint clock](row_26/tip_gradient.md) with extra endpoint rates or [two proper lengths](row_26/phase_area.md). The [single-guide phases](row_27/phase_flight.md) need a new calibration on the source. Compare the [complete fringes](row_26/fringe_source.md) with controls before relating a phase to distance. Use the [dimensionless gravity target](row_26/codata_area.md) only after the physical ruler is fixed.

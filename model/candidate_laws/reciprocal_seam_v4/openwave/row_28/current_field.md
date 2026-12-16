@@ -58,6 +58,8 @@ A canonically normalized local quadratic action with this equation is
 
 The 1/6 follows from that change of field and metric. Boundary terms and terms depending only on the metric are undetermined by the field equation. The turn and the specified readout now supply the free scalar input of the earlier calculation. The common physical interval standard, scale L and identification of this readout with what freely placed observers detect are still hypotheses.
 
+A [second test of the coefficient](../consensus/local_source.md) starts from [the lowest two count bits](../consensus/count_flag.md) of each effective mode on the paired guides. Requiring the flat stress derived by metric variation of this action to agree with the bulk response fixes the curvature coefficient to 1/6 within the one-parameter improvement family, on preparations that distinguish it. This agreement does not determine the metric-only action or the Newton coupling.
+
 With A=m the reconstructed metric is a de Sitter patch of curvature 1/L². Along r=0 the ordered comparison for Φ, multiplied by 4π², is −1/[4 sinh²((Δ log m−i0)/2)]. A constant gain gives a flat metric with the same directional delays. The [finite clock test](guide_spectrum.md) distinguishes the detector assignments. It cannot decide which is proper time.
 
 ## What this gives the gravity question

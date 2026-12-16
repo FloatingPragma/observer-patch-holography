@@ -1,5 +1,7 @@
 # Which readings constrain one v4 rule?
 
+**[Can an observer measure the source of gravity?](consensus/local_source.md)** On the prepared scalar field two bits per mode give the local stress. The [separate distance comparison](row_26/mean_chord.md) needs physically calibrated lengths. A [charge echo](row_27/charge_ping.md) already separates a change in signal strength from a change in elapsed time.
+
 **[Which field histories agree?](consensus/field_histories.md)** A controlled family gives the free scalar predictions for each fixed sequence of calibrated measurements in the limit. [Four outcomes](consensus/field_sequence.md) quantify one adaptive comparison. A [sharp fourth-moment control](consensus/paired_moment.md) exposes the dependence on independent copies.
 
 **Would Level 202 observers measure what we do?** [A finite agreement test](rest_reference/observer_match.md) separates the primary reports from the follow-ups. The [same local instrument](consensus/wing_records.md) recovers singlet probabilities on one branch and the [ordered scalar correlation](consensus/screen_return.md) on long paths. The [clock comparison](rest_reference/moving_clock.md) rejects a universal slowdown for two proposed clocks.

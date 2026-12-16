@@ -14,7 +14,7 @@ Use t=n/N centred on sweep N, so no negative local appointment is needed. Let B(
 
 The first sign r uses the two measurement operators (I+rU(f))/2. On the surviving preparation choose v=g if r=+1 and v=f+g if r=−1. Use (I−isU(v))/2 for the second sign s. Count all attempts. Each pair of outcome operators preserves total probability. The order of actions matters, and substituting a fresh release after the first reply changes the experiment.
 
-**The controlled exponential, access to both profiles and feedback are supplied apparatus.** The two profiles overlap. A physical implementation would need coherent control or storage and time to respond. This is a prediction for sequential interrogations of prepared modes. It is not a report of two successive disjoint exposures in a Level 202 journal. For strictly disjoint smooth windows the imaginary comparison below vanishes.
+**This calculation assumes controlled exponentials, access to both profiles and feedback.** A [turn sequence](guide_control.md) now constructs the exponentials to arbitrary accuracy on duplicated neutral guides. It requires controlled scheduling, storage and time. The two profiles overlap. A physical implementation would need coherent control or storage and time to respond. This is a prediction for sequential interrogations of prepared modes. It is not a report of two successive disjoint exposures in a Level 202 journal. For strictly disjoint smooth windows the imaginary comparison below vanishes.
 
 ## From four local probabilities to a prediction
 

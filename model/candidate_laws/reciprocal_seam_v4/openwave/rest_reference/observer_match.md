@@ -2,6 +2,8 @@
 
 **We can prove when two instruments agree for every future use of a small experiment.** We have also found several concrete assignments of clocks and masses that fail. No measured correspondence yet covers the instruments of a human laboratory. Treat Level 202 as a hypothesis to test.
 
+A [controlled detector](../consensus/guide_control.md) now implements the binary field questions on a family of prepared neutral paths. In the [scalar limit](../consensus/local_source.md), ten frames predict a stress reading in an eleventh. These frame and clock assignments are inputs to the experiment. [A two-way charge signal](../row_27/charge_ping.md) tests elapsed count ratios on an actual Level 202 path with fresh launches.
+
 ## What agreement means
 
 Choose the observers on both sides. Match the events that start and stop each local clock, who can act on each report, which settings can be chosen and which reports can be compared. Fix this correspondence and the unit calibrations before the test. Include non-detections and the cost of asking a question. A joint record includes the requests, replies, writer identities, timing and evidence of which earlier records a reply depends on, wherever these are observable.
