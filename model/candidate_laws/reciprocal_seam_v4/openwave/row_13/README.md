@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+[After a recorded opening](neutral_return.md), at least one release in eight returns all nine to an eleven-seat interval one sweep later. A [frequency bound](neutral_width.md) rules out a narrow line on those launches. Recurrence alone leaves binding open.
+
 [Two terminal comparisons](neutral_window.md) detect growing separation of one neutral member on the original low lines. The [exchange signs](neutral_decoder.md) can reveal a gap that charge and price readings miss.
 
 The [untagged charge detector](charged_watch.md) still works when neutral members move ahead. On the finite preparation it bounds the earlier occupation needed for a charged fragment to reach the far end.

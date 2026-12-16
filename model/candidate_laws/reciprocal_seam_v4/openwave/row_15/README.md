@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+The [nine-member releases](../row_13/neutral_width.md) have a minimum spread of frequencies for every choice of phase lift. The spread constrains which lines could describe them. Both absolute energy origins remain open.
+
 [One end holder at two stops](released_order.md) predicts which released group has the larger duration response. Opposite orderings survive matching the initial charge, position and exchange reports and the conserved symmetry weight. A rest comparison needs an independent way to account for preparation and motion.
 
 **[Two external mass ratios](mass_ratios.md)** give a difference test before any conversion to seconds. The [measured companion work](rest_binding.md) leaves discrepancies for both lower assignments. A [comparison at fixed inventory](rest_fringe.md) resolves two relative stationary gaps on a separate guide. Neither supplies two absolute masses. [Level 202 measurements](../rest_reference/mass_table.md)

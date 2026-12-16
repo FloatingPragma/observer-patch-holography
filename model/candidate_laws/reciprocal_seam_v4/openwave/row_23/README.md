@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+[Four frequency matches](transfer_edge.md) test where a separated channel becomes accessible in a uniform continuation. One beat reverses at unchanged coupling. This is a control for a threshold interpretation.
+
 [Two successive crossings](third_crossing.md) test whether the electric price changes on a second transfer. [Six terminal settings](seat_sign.md) recover the signed result using sharp seat readings and booked swaps.
 
 [The two selected branches](pair_vertex.md) lose different amounts of projected power while the retrieved local coefficient stays fixed. A change in detector overlap can imitate a change of interaction.
