@@ -22,6 +22,8 @@ The campaign covers six whole spheres and the radius 13,952 cut of Level 202. Th
 
 On [prepared release trees](research/surface/README.md) the two directed first arrivals at each pair of leaves determine every path length in links. The leaf records also determine the cyclic order at each fork. They predict 216 first-arrival probabilities for the withheld lower on four guides. Later arrivals distinguish some priority lists that give identical first readings. These link distances fail a Euclidean square test.
 
+The [opposed first arrival strengths](research/surface/ranging/README.md) exclude three-dimensional inverse-square dilution on all four guides, even with separate gains at every leaf. This test assumes no distance in links. It concerns a single arrival window.
+
 With the guides and exterior calibrated, [two ballot orders](research/surface/INVERSE.md) suffice for the leaves to predict every one-lower reading on those four trees. One order admits different stationary mixtures with identical terminal frequencies. The comparison fixes the number of lowers and cannot measure a common rest price.
 
 For [births on these trees](research/surface/formation/README.md) one order suffices to predict the electric and switching work. On replicas of the four whole spheres, [212 of 239 strict contacts](research/surface/formation/TRAILS.md) admit a direct comparison of the two birth orientations after the pass. The others need an extra operation. The [cost of travel](research/surface/formation/MOTION.md) depends on the prepared field.

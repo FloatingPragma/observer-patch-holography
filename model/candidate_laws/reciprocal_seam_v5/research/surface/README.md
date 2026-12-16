@@ -9,6 +9,11 @@ examples they predict 216 first-arrival probabilities of a
 different charge. The same records can leave its later motion
 ambiguous.
 
+The [first arrival strengths](ranging/README.md) also
+test a proposed spatial reading without using link lengths.
+Even with independent gains at each leaf, inverse-square
+dilution in three dimensions fails on all four guides.
+
 On the calibrated trees, [two ballot orders](INVERSE.md)
 resolve a stronger question. The leaf frequencies determine
 every single-lower comparison on the chosen exterior, even
