@@ -258,6 +258,13 @@ a laboratory rotation apparatus, give continuous
 rotation symmetry, constrain hidden systems beyond
 the declared columns or establish an electron.
 
+## Can an oriented loop split the resting frequencies?
+
+The [loop experiment](FIELD.md) resolves a local change at
+the centre with the same added charge. A transfer phase alone
+has zero first derivative on its resting frequencies. The
+detector and the energy comparison ask different questions.
+
 ## Replay
 
 From the repository root with the [test dependencies](../../../../../../../../requirements-tests.txt)
@@ -266,5 +273,6 @@ From the repository root with the [test dependencies](../../../../../../../../re
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 SYMPY_GROUND_TYPES=python
 m=model.candidate_laws.reciprocal_seam_v4.research.observer_clock.light_alignment.paired_motion.polarization.rotated_chart
 python -B -W error -m "$m.experiment"
+python -B -W error -m "$m.field"
 python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$m"
 ```
