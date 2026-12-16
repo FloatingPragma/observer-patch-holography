@@ -1,5 +1,13 @@
 # Gravity in the spacetime observers reconstruct together
 
+**Can a silent source be weighed?** [Two exterior observers](row_26/silent_stars.md) identify all 177,147 charge lists with a known total on repeated sharp preparations. At zero total eight patterns are completely silent without a release. [One receiver](row_26/star_price.md) recovers the average initial electric price on their mixtures. Whether that source predicts a physical area change remains open.
+
+**Can an entropy change identify gravitational contraction?** The [four interior reports](row_26/matched_outside.md) distinguish two launches at equal outside frequency. A [single local phase](row_26/phase_exterior.md) holds every outside placement frequency fixed for one return. A change reaches those placements at the next return. The independent physical area comparison remains open.
+
+**Can a separate observer detect the release?** [B and K](row_27/passive_wake.md) have no material visits until the three source pairs have returned. Their first joint sign detects the release. Another launch reverses source work at identical local electric and magnetic readings through that stop.
+
+**What does a material probe measure?** A [particle calibration](row_26/contact_transfer.md) predicts the sign of the launch reading. [Stationary odds](row_26/return_charge.md) recover the signed work on three preparations. [A probe after return](row_27/integer_wake.md) detects activation and misses changes of work sign. [Two clock lines](row_27/shared_lapse.md) impose different changes of rate.
+
 **[What changes when the charges transfer freely?](row_26/free_return.md)** [Six outside readings](row_26/return_six.md) tell whether the field loses 1/27, breaks even or gains 1/27 for identical transfers. [A pilot on the same launches](row_27/return_pilot.md) shows interference in a squared reading. Its signed response stays fixed. The next test needs an independent clock or bearing on these same appointments.
 
 **[Which source should the geometry follow?](row_26/paired_work.md)** Two prepared launches give the same pulse energy and opposite signed changes in the field energy. The material sign comparisons distinguish them. A geometric comparison must specify the background and include what the controller supplies.

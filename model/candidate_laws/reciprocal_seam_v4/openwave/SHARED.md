@@ -1,5 +1,9 @@
 # Which readings constrain one v4 rule?
 
+**Can one preparation test stability, energy and external detection?** The [four neutral stars](row_13/star_release.md) minimize the electric price. Each opens a gap with probability .499996 on its first release. A [separate active comparison](row_26/silent_stars.md) identifies the charges, and the [count test](row_26/star_price.md) measures a field energy even for mixtures that passive observations cannot distinguish.
+
+**What survives a change of preparation?** [Four particle trials](row_26/contact_transfer.md) calibrate exchange on a [released nine](row_15/contact_work.md). A [material probe](row_27/integer_wake.md) reads the field after both charges return. [A separate pair](row_27/passive_wake.md) detects three remote exchanges after three field writes. [Separate receivers](row_29/README.md) identify its wave recurrence on the earlier BK and DL launch. [Optical rulers](row_21/fringes.md) test moving frames on the regular stencil. The two geometries still need a common physical calibration.
+
 **[Can the charges return without booked swaps?](row_26/free_return.md)** Two isolated releases per link suffice on three prepared fields. The contacts, [outside holders](row_26/hidden_face.md) and [boundary energy balance](row_26/face_balance.md) agree on the work. A [separate signal](row_27/return_pilot.md) tests propagation through the same preparations.
 
 **What can exchange signs reveal?** On the long guides [two consecutive vacancies](row_13/fragment_sign.md) can separate the nine at any sweep age. On ten seats [one reference comparison](row_14/reference_centre.md) estimates the mean profile. Neither result orders the two rest energies.

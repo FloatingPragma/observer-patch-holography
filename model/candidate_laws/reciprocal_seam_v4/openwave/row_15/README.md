@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+[The first reconnection](contact_work.md) resolves the electric work of two different pairs. A separate D–L calibration predicts the held transfer on P. This leaves the common rest reference open.
+
 [One isolated contact](../row_23/blind_gap.md) gives a material frequency from four rates. The [matched field pulse](../row_26/return_work.md) has the predicted energy if both use the same unit. [Different gaps at that energy](../row_23/pulse_gap.md) leave the conversion to a rest mass open.
 
 [Three end comparisons](clock_split.md) distinguish an additive neutral price from a charged price that can move into an electric term. The [independent field work](../row_26/rail_work.md) fixes an energy change in a different preparation. Neither determines an absolute mass.
