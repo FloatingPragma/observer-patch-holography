@@ -158,7 +158,10 @@ phase reference, kinematic scaling and many-body addressing.
 The free threshold leaves open additional species at the
 same frequency and stability under radiation during motion.
 The [surface wave test](radiation/README.md) accounts for
-an electric phase probe at delivery. An electron assignment also
+an electric phase probe at delivery. With a [persistent
+electric change](radiation/HELD.md), even identical static
+costs can hide [different stability](radiation/EXTERIOR.md).
+An electron assignment also
 needs the physical species comparisons. This is a model
 frequency, with no electron mass in physical units.
 
@@ -167,7 +170,8 @@ From the root with the [test environment](../../../../../../../../../requirement
 ~~~sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 SYMPY_GROUND_TYPES=python
 m=model.candidate_laws.reciprocal_seam_v4.research.observer_clock.light_alignment.paired_motion.polarization.surface_volume.registered
-for part in residual threshold predict observe turns release pulse single finite ratio radiation.bounds radiation.experiment
+for part in residual threshold predict observe turns release pulse single finite ratio \
+    radiation.bounds radiation.experiment radiation.hold radiation.exterior
 do
   python -B -W error -m "$m.$part" || exit 1
 done

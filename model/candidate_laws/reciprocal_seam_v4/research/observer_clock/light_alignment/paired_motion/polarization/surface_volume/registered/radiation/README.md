@@ -12,6 +12,11 @@ result tests radiation at delivery.
 [Derivation and work](THEORY.md) · [Experiment](experiment.py) ·
 [Tests](test_radiation.py)
 
+The [persistent delivery](HELD.md) keeps the electric change
+from an actual booked lower throughout the field writes.
+Its phase can also be corrected. Whether a sharp threshold
+survives now depends on the [late return](EXTERIOR.md).
+
 ## 2a · Who measures the change?
 
 Use Level 202 radius 3000 of `20261203-electric-seams-v1`,
@@ -78,9 +83,7 @@ no charge preparation loss.
 
 These field costs belong to the controller. Even a very
 low frequency field cannot remove the entire line in this
-experiment. Continuous coupling to the moving charge and
-a charged change to the static sector require separate
-tests. The charge still needs a species identification
+experiment. The charge still needs a species identification
 and an independent conversion to physical units.
 
 ## Resolution and replay

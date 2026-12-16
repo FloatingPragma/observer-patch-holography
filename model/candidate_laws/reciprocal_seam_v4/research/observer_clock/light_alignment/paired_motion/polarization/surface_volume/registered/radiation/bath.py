@@ -7,7 +7,8 @@ import numpy as np
 
 def incidence(chart, gates, retain):
     """Keep the known faces. Fix exterior flux, or omit exposed links."""
-    links = sorted({tuple(sorted(d)) for d in chart.index
+    # chart.index also contains cancelled internal darts of merged faces.
+    links = sorted({tuple(sorted(d)) for rim in chart.boundary for d in rim
                     if retain or d[::-1] in chart.index})
     columns = {e: k for k, e in enumerate(links)}
     curl = np.zeros((len(chart.area), len(links)))
@@ -72,17 +73,17 @@ def resolve(chart, gates, retain):
     return Modes(omega, amplitude)
 
 
-def analyser(field, energy, counts, writes, phase):
+def analyser(field, energy, counts, writes, phase, static=0.):
     """Run the two balanced transfers with the same controlled displacement."""
-    free = np.exp(-1j*energy*counts)
+    free = np.exp(-1j*(energy*counts+static*writes))
     response = phase*free*field.phase(writes)
     p = (1+response.real)/2
     initial = field.energy().real
     overlap = field.energy(writes)
     returned = (initial-overlap.real)/2
-    delivered = (initial-(response*overlap).real)/2
+    delivered = (initial-(response*overlap).real)/2+static*(1-p)
     target = energy*(1-p)
     return dict(probability=p, return_field=returned,
                 target_field=delivered, target=target,
                 charge_work=[energy/2, target-energy/2],
-                field_work=[initial/2, returned+delivered-initial/2])
+                field_work=[(initial+static)/2, returned+delivered-(initial+static)/2])
