@@ -1,0 +1,18 @@
+{
+  "extract_sha256": "651ddcd147f57e932978505d7e04bb4263a8e124f43615843d2daaa120d00b6c",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "first_anchor_scale": 511.99999999717096,
+  "witness": 512,
+  "comparisons_per_lag": 70668,
+  "distinct_checks_per_lag": 9194,
+  "distinct_readouts": 9194,
+  "error_less_than": 1e-12,
+  "alternative_bounds": {
+    "lag": 3e-12,
+    "square_unit": 3.1886650359860254e-07,
+    "product_coefficient": 1.9749859752378963e-11,
+    "integer_sum": 9.967073055847777e-05,
+    "integer_product": 0.08145899860450388
+  },
+  "scope": "Integer planar squared counts forced up to order at the first lag within the registered class. The width need not be exactly the trial value."
+}

@@ -1,0 +1,142 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r3000",
+    "seed": 2026120202,
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "input_sha256": "63c6cb768bd3eb93d5f6b9aa26b4e9287d5e57e1b4380d5100f50e90056149b2",
+    "domain": "Calculated correlations of two independent planar scalar fields, registered by the two terminal sightings. No archived field clicks.",
+    "observers": [
+      1597151118,
+      1597151106
+    ],
+    "refs": [
+      0,
+      2388,
+      1631,
+      977,
+      5385
+    ]
+  },
+  "extract_sha256": "651ddcd147f57e932978505d7e04bb4263a8e124f43615843d2daaa120d00b6c",
+  "placements": 11778,
+  "pilot": {
+    "lag_per_width": 0.9999999999999998,
+    "gram": [
+      [
+        0.011718749999835687,
+        -2.37698749572246e-13,
+        -2.37698749572246e-13
+      ],
+      [
+        -2.37698749572246e-13,
+        0.0039062499998492317,
+        -2.241540286718191e-13
+      ],
+      [
+        -2.37698749572246e-13,
+        -2.241540286718191e-13,
+        0.0039062499998492317
+      ]
+    ],
+    "half_difference": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.00390625000689937
+      ],
+      [
+        0.0,
+        0.00390625000689937,
+        0.0
+      ]
+    ],
+    "contrast_squared": [
+      -3.6926017799032707e-13,
+      -2.702282841937631e-13,
+      -2.702282841937631e-13,
+      9.57012247226885e-14,
+      9.57012247226885e-14,
+      6.103515646560531e-05
+    ],
+    "relative_eigenvalues": [
+      -1.000000001747452,
+      4.70197740328915e-38,
+      1.0000000018622184
+    ],
+    "max_radial_residual": 5.980493877899562e-11
+  },
+  "exchange": {
+    "reference_depth": 0.8125000000001121,
+    "origin_depth": 0.9999999999997861,
+    "best_and_next_distance_error": [
+      5.315636819602787e-12,
+      0.06249999999546313
+    ],
+    "depth_span": [
+      0.24999999997458544,
+      1.7500000000073799
+    ]
+  },
+  "reference_positions": [
+    [
+      0.0,
+      0.0,
+      0.9999999999997861
+    ],
+    [
+      0.10825317547229796,
+      3.5527136790451054e-15,
+      0.9999999999997896
+    ],
+    [
+      -2.1937158326417494e-12,
+      0.062499999998797386,
+      0.9999999999979964
+    ],
+    [
+      -2.1937158326417494e-12,
+      -1.7896815482223085e-12,
+      1.0624999999985834
+    ],
+    [
+      0.2165063509472419,
+      0.1250000000042108,
+      0.8125000000054278
+    ]
+  ],
+  "held_max_complex_error": {
+    "fifth": 2.888061252136172e-11,
+    "other_reversed": 2.650941957244507e-11,
+    "later": 1.7677621677504517e-11,
+    "later_reversed": 4.362864577891276e-11
+  },
+  "controls": {
+    "one_isotropic_return_later": 0.04092230355310658,
+    "shifted_ordinary": 2.8880720770637e-11,
+    "shifted_reversal": 0.37044592905516793,
+    "ignore_reversal": 0.962467536849844
+  },
+  "shared_marks": {
+    "sites": 1177,
+    "singleton": 1,
+    "lower": 589,
+    "upper": 588,
+    "repeated_observations": 22379,
+    "worst_discrepancy": 1.0165580995510736e-11
+  },
+  "electric_test": {
+    "one_width_in_port_units": 27.22082586745564,
+    "worst_planar_mark_error": 2.1899017732496025e-09,
+    "worst_depth_error": 1.020460160816583e-09,
+    "least_depth_in_port_units": 6.805206466816467,
+    "ignored_depth_error": 47.63644526771527,
+    "quarter_width_shift_error": 6.805206467884368
+  },
+  "scope": "Calculated paired scalar readings and a second calibrated survey of the same registered bookings. No optical lag in home writes and no gravity measurement."
+}
