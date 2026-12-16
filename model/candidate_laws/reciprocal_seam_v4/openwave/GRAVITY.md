@@ -4,6 +4,15 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## What changes on a material detector?
+
+**[Four local reports](row_26/four_taps.md) change a position probability in proportion to the measured pulse energy and inverse distance squared.** The distance enters through the supplied schedule. A [current at the third stop](row_26/quiet_price.md) predicts the fourth stop. Even [matching exchange prices through five](row_26/price_mask.md) can miss this signal. The experiment identifies a local transfer. It leaves the physical free-release calibration open.
+
+* **Source.** [Three contacts](row_26/three_steps.md) resolve a pair response whose sign can reverse. [Five](row_26/motion_reader.md) suffice for the pulse moments with a coherent handoff. A [separate first hit](row_27/arrival_phase.md) distinguishes two loads invisible to the four reports.
+* **Geometry.** [Retaining appointment and direction](row_26/two_dates.md) recovers the effective delay and exposes a false distance exponent. [Independent return bins](row_26/flight_baseline.md) predict opposite signs under a shared flight calibration. The conversion between the experiments remains supplied.
+
+**What does one clock exclude?** Two [permanently enabled mirrors](row_27/return_spacing.md) give repeated echoes 4,096 writes apart. The [one-clock bound](row_26/echo_scale.md) leaves both steady and expanding interpretations available. [Three echoes](row_28/echo_interval.md) can distinguish two modular clock laws with sufficient precision. On the [signed pulse](row_27/pulse_return.md), opposite relay phases can reverse an apparent timing change.
+
 ## What the two sources predict
 
 **At the source.** The [E and D teams](action_probe/README.md) independently recover the three moments that predict a regional entropy change in the supplied scalar construction. The [E action](row_26/arm_action.md) fixes a signed kinetic weight in its class. [One timed coincidence](row_26/positive_counts.md) can measure a positive price on two taps. [The area comparison](row_26/arm_budget.md) limits bounded detectors. Neither the price nor a prescribed area score calibrates the gravitational strength.

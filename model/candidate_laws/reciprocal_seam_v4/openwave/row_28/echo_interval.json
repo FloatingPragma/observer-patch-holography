@@ -1,0 +1,78 @@
+{
+  "scope": "Conditional clock comparisons. No second or third measured return is assumed.",
+  "launch_spacing": 64,
+  "bounded": {
+    "initial_odds": "3/2",
+    "displacement": "1/54",
+    "step_factor": 4,
+    "factors": [
+      "334/309",
+      "331/282",
+      "1321/696"
+    ],
+    "delays": [
+      3.591720466229687,
+      7.396353741069572,
+      29.58308017273918
+    ],
+    "bins": [
+      4,
+      8,
+      30
+    ],
+    "pair_rates": [
+      0.010964185132950815,
+      0.018617258472536792
+    ]
+  },
+  "nominal_expansion": {
+    "initial_odds": null,
+    "displacement": "1/27",
+    "step_factor": 2,
+    "factors": [
+      "27/26",
+      "27/25",
+      "27/23"
+    ],
+    "delays": [
+      3.4846581774320966,
+      7.106003992879613,
+      14.804834950813172
+    ],
+    "bins": [
+      4,
+      8,
+      15
+    ],
+    "pair_rates": [
+      0.010830424696249123,
+      0.01083042469624914
+    ]
+  },
+  "late_interval": {
+    "initial_odds": "100",
+    "displacement": "1/2700",
+    "step_factor": 2,
+    "factors": [
+      "270101/259900",
+      "180067/166600",
+      "1080401/919600"
+    ],
+    "delays": [
+      3.554710231268621,
+      7.177306181640828,
+      14.879264583957921
+    ],
+    "bins": [
+      4,
+      8,
+      15
+    ],
+    "pair_rates": [
+      0.010679554190207486,
+      0.01075685711711791
+    ]
+  },
+  "max_first_ratio": 0.9662124907886225,
+  "min_second_ratio": 1.0953997441183065
+}

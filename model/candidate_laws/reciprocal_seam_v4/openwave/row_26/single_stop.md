@@ -2,7 +2,7 @@
 
 **At a single appointment the E team can predict all three clock moments of a signed pulse.** It needs counts and two choices of sign axes. No product spans more than four neighbouring links. The [D team](../action_probe/difference.md) can recover the same numbers separately, at a much higher precision cost.
 
-[Measurements](single_stop.json) · [Readout](single_stop.py) · [Checks](test_single_stop.py) · [Two-team action](../action_probe/README.md) · [Which kinetic weight is fixed?](arm_action.md) · [Same separate readings](silent_pair.md) · [Area test](arm_budget.md)
+[Measurements](single_stop.json) · [Readout](single_stop.py) · [Checks](test_single_stop.py) · [Two-team action](../action_probe/README.md) · [Which kinetic weight is fixed?](arm_action.md) · [Same separate readings](silent_pair.md) · [Area test](arm_budget.md) · [Five-holder position measurement](motion_reader.md) · [Prediction from the same E](four_taps.md)
 
 ## 2a · Three settings at one stop
 

@@ -6,6 +6,10 @@
 
 ## Priority on the prepared pulse
 
+**Next decisive experiment.** The [four-report detector](row_26/four_taps.md) responds to the source through a local [transfer current](row_26/quiet_price.md). Its sensitivity can change sign with a single transmitter convention. Before using it as evidence of free fall, identify the channel by which the source changes the probe’s records in one release without a chosen handoff. Keep the independent [source-load discriminator](row_27/arrival_phase.md). Derive the two [appointment offsets and bearings](row_26/two_dates.md) from clocked exchanges on that release, withholding one distance and the [two opposite signs](row_26/flight_baseline.md). Require one conversion from current to measured range acceleration for the independently calibrated probes.
+
+**Control the clock independently.** Use the [repeated optical returns](row_26/echo_scale.md) to bound an assumed expansion rate. Then test a third emission against the [bounded interval alternative](row_28/echo_interval.md). Keep that vacuum calibration fixed for changes of source. The [tag test](row_27/pulse_return.md) shows why the launch and relay settings must remain fixed.
+
 **Keep four tests separate.** The [two-source prediction](row_26/pair_rim.md) is a further comparison on the same signed release. The [calibrated local action](row_26/arm_action.md) fixes a price in sweep units. Neither makes a ruler from a schedule.
 
 1. **Momentum.** Freeze the preparation including the initial electric reading. Reverse B relative to A independently of probe loading. Subtract the two single-source responses and add the blank. Require physical momentum balance including field storage. The [separate material probe](row_26/rim_probe.md) and [independent phases](row_26/rim_impulse.md) give zero. A [shared contact](row_26/rim_contact.md) tests a distinct operation. Reserve the second distance and the six-sweep translation.
