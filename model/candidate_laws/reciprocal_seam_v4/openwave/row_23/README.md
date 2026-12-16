@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+**[Two ordered exchanges](ordered_clock.md)** predict a third local response and exclude a clock proportional to conserved exchange on the specified algebra. A [magnetic comparison](moment_test.md) separates the supplied guide's spin response from the precision needed for the electron anomaly.
+
 **[One exchange coefficient](mixed_probe.md)** predicts [held three-mark readings](three_wave.md). A control changes only triples and fails that comparison. The colour pilots cannot see a change of electric strength at zero flux. Use the [charged comparison](flow_vertex.md) for that question.
 
 [A static charge response](../threshold_readout/fork_price.md) changes sign between two preparations. [Four local probabilities](../threshold_readout/fork_mixture.md) recover .49976143 for the crossing even when the two lines are mixed. This corrects an apparent shift without supplying a probe scale.

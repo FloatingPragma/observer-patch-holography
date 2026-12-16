@@ -1,5 +1,7 @@
 # Row 02 · What could an observer use as a rest energy?
 
+**[What can be assigned on the nine Level 202 paths?](../rest_reference/mass_table.md)** Of 108 settings, 72 show two separated stationary branches on the repeated guide and 36 have a crossing with opposite currents. [A single receiver](../rest_reference/sharp_return.md) selects the splitting within six calibrated classes. [Three kicks](../rest_reference/directional_kick.md) measure a transient response. [Charge-only comparisons](../rest_reference/occupancy_gap.md) limit an extra constant amplitude in a specified model of the spatial gap. A [common price per lower](split_clock.md) remains invisible.
+
 **[Can a distant observer predict the cost of a transfer?](recorded_transfer/README.md)**
 On a six-home Level 202 replica each of two receivers predicts the
 recurring action from its own charge reports. Two preparations with

@@ -2,6 +2,8 @@
 
 16 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L131) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**16 December · Which readings constrain a mass assignment?** The [108 comparisons](rest_reference/mass_table.md) distinguish frequency splitting, current and spatial response. A [touching triple](row_13/core_flight.md) stays compact in the tested window. [Two mass ratios](row_15/mass_ratios.md) and [companion work](row_15/rest_binding.md) exclude the tested common-clock assignments. A [clock and chord comparison](row_26/radar_clock.md) would correct the optical area test. Local grades and forecasts stand.
+
 **16 December · Which seven positions measure curvature?** A [different seventh marker](row_26/survey_rank.md) makes the proposed curvature test sensitive to two previously hidden components. The [steady source](row_26/charge_profile.md) can be read in six writes. The [return clock](row_27/visit_range.md) measures a relay range. The [action test](row_23/free_lapse.md) requires signed local changes. A [bound for three charges](row_13/two_barriers.md) links distant arrival to an earlier electric excursion. Physical range, coupling and binding remain open. Grades and forecasts stand.
 
 **16 December · What do the five positions tell us?** A [single terminal answer](row_26/first_charge.md) bounds the neutral exchange on repeated trials. The [matched intervals](row_26/interval_phases.md) expose an appointment effect in the counts. The positions’ [full monitored distribution](row_26/path_memory.md) follows from the first position frequencies. [An independent neutral comparison](row_26/path_volume.md) detects a change in the path volumes even with fixed instantaneous stress. The [three-write profile](row_23/three_write_profile.md) and [projection test](row_27/spoke_projection.md) now give [distinct predictions](row_26/layer_aperture.md) for a separate physical survey. Grades and forecasts stand.
@@ -324,18 +326,18 @@ The [shortest phase comparisons](row_13/phase_witness.md) on the original prepar
 
 | Row | Local assessment | What the observers can distinguish | What still decides the row |
 |---|---|---|---|
-| [02](row_02/README.md) | Open | [Two home readings](row_02/one_calibration.md) predict 34 returns. | Identify a localized charge and an independent rest scale. |
+| [02](row_02/README.md) | Open | [Local probabilities](rest_reference/blind_gap.md) predict 108 splittings. | Identify a localized charge and an independent rest scale. |
 | [04](row_04/README.md) | Demonstrated at stated scope | A released colour persists on the [tested guide](row_04/SCOPE.md). | Test localization beyond the guide and the origin of the switching rule. |
 | [12](row_12/README.md) | Partial | −1 and +2 thirds on triples with identified labels | Constituent identity, confinement and independent origin of the charge map |
-| [13](row_13/README.md) | Partial | A [sweep fringe](row_13/fringe_gap.md) limits complete separation at fixed price. | Establish binding against partial breakup and work exchange. |
+| [13](row_13/README.md) | Partial | [Three charges](row_13/core_flight.md) stay close at the tested stops. | Establish binding against partial breakup and work exchange. |
 | [14](row_14/README.md) | Partial for the prepared profile | [Two prepared groups](row_14/mobile_review.md) give distinct charge profiles. | Recover both masses with the same clock and source. |
-| [15](row_15/README.md) | Open | [Relative energies](row_15/nine_balance.md) depend on the preparation. | Derive absolute rest energies for both groups. |
+| [15](row_15/README.md) | Open | [Companion work](row_15/rest_binding.md) misses the two mass targets. | Derive absolute rest energies for both groups. |
 | [19](row_19/shared.md) | Open | A stock record raises or lowers conserved pair work with no immediate change in electric or charge rates | An independently normalized excess attraction and a predicted galactic profile |
 | [22](row_22/README.md) | Open | The slope for the +2 triple disappears with a changed incoming field | A calibrated colour tension |
-| [23](row_23/README.md) | Open | [Equal endpoint prices](row_23/price_swap.md) can hide work during a switch. | Test intrinsic scale dependence at a physical threshold. |
+| [23](row_23/README.md) | Open | [Ordered tests](row_23/ordered_clock.md) separate the exchange response from clock calibration. | Test intrinsic scale dependence at a physical threshold. |
 | [24](row_24/README.md) | Open | Pre-existing neutral transport produces the same early charge readings | A tagged decay and identified products |
-| [26](row_26/entropy.md) | Open | [Four marks](row_26/clock_rectangle.md) bound the prepared scalar energy. | Test the [two entropy signs and three averages](row_26/mark_profile.md) at independent strength. |
-| [27](row_27/neighbour_phase.md) | Open | [Mirror selection](row_27/cone_selector.md) can shift return rates at fixed flight times. | Test [bend and excess delay](row_27/cone_ray.md) on the weighed pulse. |
+| [26](row_26/entropy.md) | Open | [Two complex returns](row_26/fringe_source.md) recover the prepared source. | Establish the [physical area response](row_26/radar_clock.md) and coupling. |
+| [27](row_27/neighbour_phase.md) | Open | [First replies](row_27/tree_reply.md) count contacts. [Guide phases](row_27/phase_flight.md) measure cells. | Test [bend and excess delay](row_27/cone_ray.md) on the weighed pulse. |
 | [28](row_28/census.md) | Open | A [local reference](row_28/hold_reference.md) controls drift under matched detection | Identify the late observer horizon and obtain an unfitted cosmological constant |
 | [30](row_30/README.md) | Partial | The squared frequency agrees to .035% in the low-gradient band. | Derive the gap and test transfer beyond that band. |
 

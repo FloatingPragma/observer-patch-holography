@@ -1,5 +1,7 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+**[Compare the companion's work](../row_15/rest_binding.md)** before using the prepared charge profiles to infer an ordering. Switching the last contact changes the gap. All 30 tested time origins miss both conditional mass targets.
+
 [The same three-phase comparison](../row_13/low_return.md) detects a return at 135 sweeps for the mobile neutral and positive preparations. The test uses a reference for each guide. The ambiguity over the rim and the ordering of the two rest energies remains.
 
 **[A common transfer test](../row_13/last_price.md)** protects both low pairs under exact stationary price conservation with one untouched holder. This gives no ordering of their masses.
