@@ -20,6 +20,11 @@ alone gives a different reading.
 [Experiment](experiment.py) · [Tests](test_polarization.py) ·
 [Scalar proofs](Polarization.lean)
 
+The [electric turn](electric_turn/README.md) removes the
+separate directional transfer commands. The readers recover
+the spinor sign with position phases and free counts, test
+two charges and measure the price again after the turn.
+
 ## Which observer records?
 
 Use [the two homes](../README.md) at Level 202 radius 3000,
