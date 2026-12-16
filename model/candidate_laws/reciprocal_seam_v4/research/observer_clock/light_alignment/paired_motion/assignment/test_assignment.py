@@ -102,9 +102,24 @@ def test_tracking_bound():
         assert p == pytest.approx(4*m*(1-m))
 
 
+def test_signed_triples():
+    # Independent trace calculation, separate from the position-only readout.
+    a = np.array([1, 1j])/np.sqrt(2)
+    b = np.array([0., 1.])
+    for sign in (1, -1):
+        c = a*np.array([1., np.exp(1j*sign*np.pi/3)])
+        triple = np.vdot(a, b)*np.vdot(b, c)*np.vdot(c, a)
+        signals = turns.orientation(a, sign)
+        assert signals["oriented"] == pytest.approx(4*triple.imag)
+        assert signals["oriented"] == pytest.approx(sign*np.sqrt(3)/2)
+        np.testing.assert_allclose(signals["ordinary"], [.25, .25, .375], atol=1e-13)
+        assert abs(turns.orientation(b, sign)["oriented"]) < 1e-13
+
+
 def test_complete_registration():
     result = experiment.experiment()
     assert result["stars"]["count"] == 933
+    np.testing.assert_allclose(result["stars"]["volume"], np.sqrt(3)/2, rtol=0, atol=1e-8)
     c = result["circuits"]
     assert c["circuits"] == 16292 and c["winding"] == {6: 32584}
     assert (c["cycles"], c["free"], c["sites"]) == (5085, 11496, 8184)

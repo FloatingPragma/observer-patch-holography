@@ -19,6 +19,7 @@ def stars(data):
         adjacent[j].append(i)
     count = 0
     worst = 0.
+    volumes = []
     for i, ends in adjacent.items():
         if len(ends) != 16:
             continue
@@ -29,6 +30,12 @@ def stars(data):
             raise ValueError("Check the single steps")
         rays = data.positions[ends]-data.positions[i]
         sight = data.optics[ends]-data.optics[i]
+        for sign in (1, -1):
+            targets = np.array([[0, 1, 0], [0, 0, 1], [sign*np.sqrt(3)/2, .5, 0]])
+            selected = np.linalg.norm(rays[None, :, :]-targets[:, None, :], axis=2).argmin(axis=1)
+            if np.max(abs(rays[selected]-targets)) > 1e-10:
+                raise ValueError("Missing oriented triple")
+            volumes.append(sign*np.linalg.det(sight[selected]))
         for transform in (np.array([[1, 0, 0], [0, 0, -1], [0, 1, 0]]),
                           np.diag([-1, 1, -1])):
             images = rays @ transform.T
@@ -40,7 +47,7 @@ def stars(data):
             worst = max(worst, float(np.max(abs(sight @ transform.T-sight[permutation]))))
     if not count or worst > 1e-8:
         raise ValueError("No matching optical stars")
-    return dict(count=count, error=worst)
+    return dict(count=count, error=worst, volume=[float(min(volumes)), float(max(volumes))])
 
 
 def echo(lap, prices, v):
@@ -98,6 +105,19 @@ def reversal(quarter, cross=None):
                 dark=p.tolist())
 
 
+def orientation(start, phase_sign):
+    """Signed readout from paired occupations alone. The phase drive is external."""
+    b = np.array([0., 1.])
+
+    def drive(angle):
+        return start*np.array([1., np.exp(1j*angle)])
+
+    c = drive(phase_sign*np.pi/3)
+    ordinary = [tagged(u, v) for u, v in ((start, b), (b, c), (c, start))]
+    changed = [tagged(drive(angle), c) for angle in (-np.pi/2, np.pi/2)]
+    return dict(ordinary=ordinary, changed=changed, oriented=-2*(changed[0]-changed[1]))
+
+
 def commands():
     native = dynamics.Sector([(0, 1)], {0: 5, 1: 4}, [0])
     x = native.launch()
@@ -117,5 +137,8 @@ def commands():
     for left, right in ((x, x), (x, y @ x), (x, pair), (pair, offset)):
         scores = [tagged(left, right, protocol) for protocol in (pulse.THREE, pulse.FOUR)]
         table.append([float(abs(left.conj() @ right)**2), *scores])
-    return dict(placement=table, sharp=reversal(half, y), balanced=reversal(mix),
+    signals = {name: [orientation(start, s) for s in (1, -1)]
+               for name, start in (("balanced", pair), ("detuned", native.evolve(1)),
+                                   ("sharp", x))}
+    return dict(placement=table, triples=signals, sharp=reversal(half, y), balanced=reversal(mix),
                 native=reversal(expm(-1j*native.hamiltonian)))

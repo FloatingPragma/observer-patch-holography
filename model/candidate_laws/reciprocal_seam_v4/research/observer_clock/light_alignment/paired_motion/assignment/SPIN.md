@@ -120,6 +120,52 @@ second. The table gives contrasts on admitted inputs.
 | e, Ue | 1/2 | 1/2 | 1/4 |
 | Ue, DUe | 3/4 | 3/4 | 3/8 |
 
+## Can an observer tell the orientations apart?
+
+Adapt the [opposite phase comparison](../../../../../openwave/row_27/ruler_trial.md)
+to the placement detector. The three-guide colour
+measurements on radius 13952 supply the method alone.
+Use only the radius 3000 positions and preparations
+here. Each complete neighbourhood contains both triples
+
+    Y, Z, (±√3,1,0)/2.
+
+They have identical pairwise dot products. The signed
+route volumes are ±√3/2. All 1866 optical determinants
+agree to within 3 × 10⁻¹⁰. Supply the angular encoder
+above. The corresponding placement inputs are a = Ue,
+b the second sharp placement and c obtained from a
+by giving b phase ±π/3. In particular, the phase sense
+of this preparation is an input.
+
+Compare the four-position score on (a,b), (b,c) and
+(c,a). Both orientations give .25, .25, .375. On fresh
+copies apply phase −π/2 or +π/2 to the b component of a
+and compare with c. For the two resulting scores S₋, S₊,
+expanding half the squared overlap gives
+
+    −2(S₋−S₊) = 4 Im [⟨a,b⟩ ⟨b,c⟩ ⟨c,a⟩].
+
+The right side equals the oriented determinant for
+spinor rays in the assigned frame, by multiplying the
+three projectors (I+n·σ)/2 and taking the trace.
+The [calculation](turns.py) uses the occupied positions
+after the two layers, independently of the trace.
+It gives .033494 and .466506 for the positive triple
+and interchanges the scores for the negative one.
+Starting a from the detuned pair amplitudes gives
+absolute determinant .86602509. A sharp initial
+placement gives zero. The detuned comparison transfers
+the amplitudes by a supplied preparation, with no
+transfer of the radius 13952 calibration.
+
+These are ideal comparisons of prepared inputs on
+admitted circuits. A common unitary on the three rays
+cannot change the trace. Conjugating the preparations
+with the pulse reference held fixed reverses the sign.
+The trial can therefore test the sense of an encoder.
+It cannot fix that sense from the positions alone.
+
 The compensation and association of the gates with
 spatial bearings are supplied. A controller performing
 the same gates on an internal doublet reproduces these
