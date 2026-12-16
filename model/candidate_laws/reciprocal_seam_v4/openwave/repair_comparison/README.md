@@ -1,5 +1,10 @@
 # Which record can place the extra unit fairly?
 
+A [terminal sign and an intermediate sign](odd_placement.md) have
+different consequences for placement. A [repeated sharp test](fair_release.md)
+can supply exact fairness on releasable orders with no fixed stopping
+bound. The ordinary primary service still fails the fair tie test.
+
 **The final load reading can be fair while the comparison producing it is different.** An isolated swap-sign measurement works on the target itself if a nondestructive analyser is supplied. On one prepared chain a [private bit from the preceding strict repair](coin.md) works with a booked exchange. The [ordinary primary service](../../FOUNDATIONS.md#seams) leaves each of its 20 odd-total inputs unchanged.
 
 [Single-contact test](ties.md) · [Finite proofs](TieCost.lean) · [Directed seam arithmetic](../../../../../Lean/ObserverPatchHolography/DirectedSeamRepair.lean)

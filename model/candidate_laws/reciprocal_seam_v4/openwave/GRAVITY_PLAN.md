@@ -6,6 +6,42 @@
 
 ## Which source is the physical one on Q?
 
+**Keep the two time descriptions separate.** The [registered field
+steps](row_26/q_strokes.md) predict zero net work on a free write.
+An intermediate meter could test the magnetic payment 58/243 on
+the compensated electric drive at equal durations. For a stationary
+oscillator description with [both price comparisons](row_26/q_cross_cost.md)
+and no additional payment, the field interval must exceed 1.14975
+material visits at nominal readings. Test this ratio with a calibrated
+[BK standard](row_27/q_bk_clock.md) running through the interval.
+Counting a scheduled BK visit would impose the rate being tested.
+
+**Hold back a halfway reading.** One [alternative with extra oscillators](row_26/q_lift.md)
+reproduces every complete field record at four thirds of the centred
+cost. If B can time the same interior event for both pulse signs, the
+signed AB means can distinguish that example, the principal oscillator
+and the two registered updates with constant rates. Establish a bound
+on full phase turns first. Higher turns can hide on a rational sampling
+grid.
+
+**Start with the work that the two measurements disagree on.** Fix the
+AB clock transfer, preparation and displacement convention before
+comparing the [two electric additions](row_26/q_shape.md) and
+[three signed pulse responses](row_26/q_clock_cost.md). Measure the
+controller loss on each sign and its matched blank. A cost that is
+independent of the background cancels. Reserve the [second pulse
+location](row_26/q_load.md) to test a mixed payment. A positive
+continuous generator using the common calibration needs at least
+.01184 extra radians in the half difference at the stated tolerances.
+
+**Select the comparison before inferring an area.** The
+[unmarked release](row_26/q_edge.md) and [support controls](row_26/q_support.md)
+test which alternatives remain coherent. Identify which records belong
+to each region and how clocks transfer between them. An independent
+proper-area survey must reproduce the [predicted sign](row_26/q_ratio.md)
+on the same fixed-volume preparations. A multiplicative change of both
+final area estimates together cannot supply it.
+
 1. **2a · Calibrate the generator.** Repeat the two [phase-related launches](row_15/q_work.md) with the same clock and switching protocol. Compare the energy delivered to an independent load after closure. The [centred and logarithmic actions](row_26/q_generator.md) predict zero and about .00079433 difference in the declared units. Resolve better than half the separation including preparation and work uncertainty. The [isolated AB reversal](row_15/q_flip.md) already constrains a price depending only on that contact. Include work delivered by its boundary. Integer field histories alone cannot select either prediction.
 2. **2a → 2b · Locate the stress.** Test the spatial reach of the [electric phase controls](row_27/q_cone.md). Compare all eight source separations and their [pilot responses](row_26/q_radius.md) on the same closures. A third direction in material records needs an independent link to the energy positions.
 3. **2b · Reserve an area comparison.** Select the region and the observable algebra before changing the launch. Check proper volume and the area response independently. The [held nonzero frequency of two thirds](row_26/q_implication.md) distinguishes a saturated physical ceiling from the four-word counting bound. The two claims have different predictions for the same experiment.
