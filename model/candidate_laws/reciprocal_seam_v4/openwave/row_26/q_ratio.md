@@ -6,6 +6,9 @@ assignments, the ratio must decrease. The [replay and controls](test_q_ratio.py)
 use the [Q release](q_release.md) and the [paired readings](q_joint.md).
 They test this particular geometric assignment.
 
+[Two neutral clock comparisons](q_paired_ratio.md) reduce the required
+clock calibration to a change of relative rates across the four words.
+
 Use Level 202 r3000, release `20261203-electric-seams-v1`, seed
 2026120202, shot 0, manifest SHA-256
 `4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47`.

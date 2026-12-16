@@ -6,6 +6,14 @@
 
 ## Which source is the physical one on Q?
 
+**Use the two clocks where they can start.** The [two neutral
+standards](row_27/q_paired_hand.md) work on all four closures after
+the first field record. The second record prevents an integer handoff
+on the BK rim. Prepare the extra phase at entry and compare terminal
+occupancies on matched copies. [The relative clock test](row_26/q_paired_ratio.md)
+needs independent running through the pilot and a stable phase branch.
+It can reject the proposed area assignment without an absolute time unit.
+
 **Keep the two time descriptions separate.** The [registered field
 steps](row_26/q_strokes.md) predict zero net work on a free write.
 An intermediate meter could test the magnetic payment 58/243 on
