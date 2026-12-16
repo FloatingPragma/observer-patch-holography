@@ -137,8 +137,8 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. The supplied charge map gives −⅓ and +⅔ on prepared triples. Derive those charges independently and test confinement. [Evidence](openwave/row_12/README.md) · Expected 🚧 |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Three labels interfere across two compact placements at equal price. Test sustained binding and breakup of both complete groups. [Evidence](openwave/row_13/translated_price.md) · Expected ⚠️ |
-| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. N has a positive centre and a negative shell. The uniform control gives zero. Weigh N and P with one rest reference. [Evidence](openwave/row_14/mobile_review.md) · Expected ⚠️ |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Two successive refund rates can certify contact within a released triple. Test sustained binding and breakup of both complete groups. [Evidence](openwave/row_13/return_window.md) · Expected ⚠️ |
+| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. N has a positive centre and negative intermediate shell. A paid spread distinguishes N from P. Compare rest energies against one reference. [Evidence](openwave/row_14/release_window.md) · Expected ⚠️ |
 | [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. One electric calibration predicts two relative frequencies. Determine absolute rest energies of both composites. [Evidence](openwave/row_13/locked_pair.md) · Expected 🚧 |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
 | [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) |  |
@@ -152,11 +152,11 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) |  |
 | [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) |  |
 | [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Open**. Changing the incoming field can erase the linear increase in electric energy. Measure colour confinement with independently calibrated work and distance. [Evidence](openwave/row_22/README.md) · Expected 🚧 |
-| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Two local return rates recover a conserved exchange change on the neutral guide. Separate intrinsic running from detector and scale changes. [Evidence](openwave/row_23/neutral_balance.md) · Expected 🚧 |
+| [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Six writes let one holder recover conserved exchange on the neutral guide using fresh copies. Separate intrinsic running from detector and scale changes. [Evidence](openwave/row_23/local_total.md) · Expected 🚧 |
 | [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A pre-existing neutral can mimic a decay signal. Track a muon through decay and identify the electron and newly produced neutrals. [Evidence](openwave/row_24/README.md) · Expected 🚧 |
 | [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Matched profiles predict different responses when the same region moves. Identify a physical area response and derive the strength. [Evidence](openwave/row_26/profile_area.md) · Expected 🚧 |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Field returns locate all 15 contacts on three weighed guides. Calibrate proper delay and bending on a responsive geometry. [Evidence](openwave/row_27/guide_scale.md) · Expected 🚧 |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. Separate sign entropies track exchange to first order on matched steady releases. Identify the physical area response and derive its strength. [Evidence](openwave/row_26/sign_entropy.md) · Expected 🚧 |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. A reversal test distinguishes two rulers given proper transport of all three directions. Calibrate physical travel time and bending on the weighed source. [Evidence](openwave/row_27/ruler_trial.md) · Expected 🚧 |
 | [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. Repeated echoes permit both static and expanding clock readings. Calibrate a physical horizon independently. [Evidence](openwave/row_26/echo_scale.md) · Expected 🚧 |
 
 ### WAVES + QUANTUM EMERGENCE

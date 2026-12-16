@@ -4,6 +4,16 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can an observer measure the source without detecting a pull?
+
+**Yes, on the neutral guide.** At [six continuing writes](row_23/local_total.md) one holder can predict the conserved total and bound the mean action on repeat releases. [Charged returns](row_26/visitor_echo.md) measure a combination of exchange and pressure. [A second visitor](row_26/pair_probe.md) changes the signal strength at a fixed colour overlap. [Balancing the exterior](row_27/visitor_balance.md) keeps the three-port neutral preparation consistent.
+
+**Which entropy tracks exchange?** The [entropy of separate sign records](row_26/sign_entropy.md) measures exchange minus pressure to first order. On matched steady changes it recovers the site profile. [Recording just the count](row_26/edge_counts.md) fails the positive ball test even with one bounded edge dimension per count and different gains on the two cuts.
+
+**How large can the entropy change be?** The [one-bit bound](row_26/bit_range.md) is sharp for a steady source with the uniform exterior at both appointments. A [different common exterior](row_26/exterior_pair.md) permits a larger change even at fixed exchange. The [moving control](row_26/moving_ceiling.md) exceeds the bound before an exterior signal appears.
+
+**What counts as a region?** Four observers can independently [reconstruct the same steady preparation](row_26/shared_source.md). Its full spectrum can agree while the measured exchange differs. At the uniform reference [all 62 proper holder subsets](row_26/regional_null.md) miss the required sign pattern for a positive enclosing response. A physical ball needs its own assignment of accessible comparisons. [A frame reversal](row_27/ruler_trial.md) constrains the distance convention if the whole field triad has proper spatial transport. The need for that transport remains to be shown.
+
 ## Can the same observers locate and weigh the source?
 
 **On three Level 202 guides they can compare the change in exchange and the shape separately.** [Two local label repeats](row_26/local_price.md) recover the [conserved profile](row_23/neutral_stress.md). [One electric comparison](row_27/guide_scale.md) distinguishes one layout from the other two. For the same enclosing region moved in both directions, the [conditional area test](row_26/profile_area.md) predicts a positive combined change on 1235 and zero on 1544 and 21352. Any common positive quadratic spatial calibration on each guide preserves the split.

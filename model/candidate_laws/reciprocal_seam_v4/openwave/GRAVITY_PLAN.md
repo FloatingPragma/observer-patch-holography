@@ -4,7 +4,21 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
-## First test the same six holders
+## Test a physical region on the same six holders
+
+The [source histories](row_23/local_total.md) and [second charged returns](row_26/visitor_echo.md) now calibrate exchange. The [two-visitor experiment](row_26/pair_probe.md) and [reflected field](row_27/weak_reflection.md) give the proposed three-guide pattern even when the angle and propagation rule stay fixed. Test the *separate* changes on F and R and retain the two changes N,V with fixed local prices. A common response to the local exchange profile must vanish on both of the latter.
+
+The [holder-subset test](row_26/regional_null.md) excludes every single subset at the uniform reference. The next region needs an independently derived rule for which comparisons become accessible as its radius changes. Fix that rule, the blank and the proper-volume measurement before varying the source. Require one rule on all guides and reserve the opposite displacement. Fitting a different mixture of subsets at each aperture can supply either ratio by choice.
+
+The [one-bit comparison](row_26/bit_range.md) supplies a second test. Identify a physical region and hold its proper volume fixed by independent ranging. Bound the reference deficit and the second excess against a common entropy ceiling. For an exterior loss threshold of one bit the [steady F pair](row_26/exterior_pair.md) permits total slack and uncertainty below .23099 nats. Repeat on the control with unchanged exchange and pressure. A proposed bound that also forces a response on that control needs a source beyond those profiles.
+
+## Minimum physical comparison
+
+Use the [sign records](row_26/sign_entropy.md) and [charged returns](row_26/visitor_echo.md) to predict the source on separate preparations. A proposed entropy built from just the [active price and one edge size per outcome](row_26/edge_counts.md) fails even with two independently chosen positive gains. For the physical region specify what observations belong to it and which boundary records carry the edge term of the [finite first law](../../../../Lean/ObserverPatchHolography/EinsteinBranch/Entropy.lean#L114-L136).
+
+On 1235, in the equal-step interpretation, move an enclosing aperture from 2 to 3. For the change X of the bulk modular response the first checks are X(F)>0, 2X(R)=X(F), X(N)=X(V)=0. Survey the volumes independently. The [stationarity comparison](../../../../Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean#L86-L132) uses a separate ordinary transfer with nonzero area change to check one coefficient on the other variations. Carry its uncertainty. The Newton strength must still follow independently of the gravity data.
+
+## Comparisons to preserve
 
 1. Fix the two matched releases F and R. Use [two repeats](row_26/local_price.md) to distinguish their profiles and an independent [crossing comparison](row_26/crossing_bit.md) for the equal totals. Use fresh copies for the remaining questions.
 2. Use the [field signs](row_27/guide_scale.md) to distinguish the directions of 23 and 45. Establish that these displacements describe the same physical section for the measured source. Swapping the reference for the response norm can change individual ranges.
