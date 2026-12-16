@@ -1,0 +1,11 @@
+# Withhold the seven arrival histories
+
+16 December 2026, 23:34 Bangkok. Same release as [the first comparison](README.md). This is a follow-up test. We know the first-receipt algorithm, the pooled identity result and contact counts. The boundary and omission tests below have not yet been scored.
+
+Fix the set U of origins common to all seven journals. The receiver identities and the domain U are supplied. At each member retain its home load and the signed electric change on each of three slots, including the report of no appointment. Match the other end and its local slot for each service in U. Preserve the fact that a serviced slot exits U if the other end is absent. Origin names are for joining direct measurements and scoring, never a field of the comparison.
+
+**2a.** Mask all seven first versions, seven supplier slots and labels. Starting with those local records, refine by ordered reports from the previous round on each interior slot. Give the number of distinct histories and any unresolved classes. Distinguish the extra information supplied by the seven receiver markers if required. For unique identifications at depth h, the unordered collection of depth h+1 reports reconstructs the full measured adjacency up to relabeling.
+
+**2b.** Check the in-domain network against every version in U, once from the receiver alone and once with data confined to the interface. The interface consists of all members with an active counterpart outside U. Select it before using any version values. Only for that second test supply the measured versions and slots of the interface. Forecast every other version by shortest continuation with cost one and the incoming slot by the lowest index of a minimizing neighbour. Predict exact agreement on the interior and report the number of supplied values. Also count the minimal seeds for a reader restricted to shortest continuation, the local minima on the actual table. That latter selection is retrospective.
+
+This checks sufficiency of reported comparisons in the release. The algorithm assumes that a first receipt obeys the registered delivery rule. Its cost is a count on the receiver's journal. No physical speed, Euclidean propagator or de Sitter clock enters.

@@ -1,0 +1,133 @@
+{
+  "campaign_sha256": "444802462d61062fa3ce4969997db5b008208a4d37e0c8d08a8825509cea250b",
+  "levels": [
+    {
+      "manifest_sha256": "464bb991a20658c92f919cbe7994b8a3a74c897bb52b8b8f4645b283bd26accc",
+      "sites": 80,
+      "degree_counts": [
+        0,
+        3,
+        24,
+        53
+      ],
+      "counts": {
+        "enrolled_pairs": 6400,
+        "trivalent_pairs": 4240,
+        "tested_nonanchor_ports": 4028,
+        "port_swap_01_errors": 361,
+        "contains_half": 1499,
+        "chart_recovered": 4240,
+        "defects": 0,
+        "multiple_points": 817,
+        "minimal_three_centres": 39,
+        "minimal_three_witnesses": 52
+      },
+      "first": {
+        "star": [
+          1,
+          25,
+          3,
+          18,
+          54,
+          11
+        ]
+      }
+    },
+    {
+      "manifest_sha256": "99e86256181f142248650516a51807caf5f6bbc4341a97c15328f0b4a718d807",
+      "sites": 320,
+      "degree_counts": [
+        0,
+        23,
+        92,
+        205
+      ],
+      "counts": {
+        "enrolled_pairs": 100498,
+        "trivalent_pairs": 64985,
+        "tested_nonanchor_ports": 64165,
+        "port_swap_01_errors": 6296,
+        "contains_half": 11912,
+        "chart_recovered": 64985,
+        "defects": 0,
+        "multiple_points": 17463,
+        "minimal_three_centres": 118,
+        "minimal_three_witnesses": 427
+      },
+      "first": {
+        "star": [
+          0,
+          64,
+          3,
+          16,
+          2,
+          12
+        ]
+      }
+    },
+    {
+      "manifest_sha256": "27d2885e379fd3a3a09e00d6f90ce41de0528bd15fa675a27fdffa66bdc31c4e",
+      "sites": 1280,
+      "degree_counts": [
+        2,
+        59,
+        374,
+        845
+      ],
+      "counts": {
+        "enrolled_pairs": 1633286,
+        "trivalent_pairs": 1079910,
+        "tested_nonanchor_ports": 1076530,
+        "port_swap_01_errors": 124586,
+        "contains_half": 96189,
+        "chart_recovered": 1079910,
+        "defects": 0,
+        "multiple_points": 350053,
+        "minimal_three_centres": 670,
+        "minimal_three_witnesses": 8284
+      },
+      "first": {
+        "star": [
+          0,
+          256,
+          3,
+          64,
+          6,
+          10
+        ]
+      }
+    },
+    {
+      "manifest_sha256": "74d873e58f2edb1e7c263de43d7ddc32ce76d0c77cc1700c37ca51548cc8cacf",
+      "sites": 5120,
+      "degree_counts": [
+        7,
+        205,
+        1351,
+        3557
+      ],
+      "counts": {
+        "enrolled_pairs": 26142776,
+        "trivalent_pairs": 18186941,
+        "tested_nonanchor_ports": 18172713,
+        "port_swap_01_errors": 2303229,
+        "contains_half": 806070,
+        "chart_recovered": 18186941,
+        "defects": 0,
+        "multiple_points": 6589046,
+        "minimal_three_centres": 3088,
+        "minimal_three_witnesses": 156160
+      },
+      "first": {
+        "star": [
+          0,
+          1024,
+          3,
+          256,
+          8,
+          12
+        ]
+      }
+    }
+  ]
+}

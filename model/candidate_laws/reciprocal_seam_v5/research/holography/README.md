@@ -1,0 +1,70 @@
+# How much of an inside-out view follows from the surface?
+
+[Law](../../SPEC.md) · [Scorecard](../../SCORECARD.md) · [Seven runs](../../cloud/RESULTS.md) · [First histories](receivers/PREFIX.md) · [Surface reconstruction](receivers/SURFACE.md) · [Later reports](receivers/LOADS.md) · [Observer coordinates](receivers/README.md) · [Gravity experiment](entropy/README.md)
+
+**What the observers recover.** Surface comparisons tell observer 0 which home first reached it, at which local version and through which of its three slots. Seven observers can compare the same origins. On their Level 202 overlap a single formula lets each retain one local count and three relative coordinates and reconstruct all seven counts. There is an exact change of observer. A different placement gives the same reports and very different distances. This difference is measurable in principle, and it is the present limit on the physical interpretation.
+
+The evidence is one recorded primary pass of Reciprocal Seam v5, job `20261216-v5-r13952-02`. The [campaign](../../cloud/receipts/campaign.json) has SHA-256 `444802462d61062fa3ce4969997db5b008208a4d37e0c8d08a8825509cea250b`. The [Level 202 manifest](../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Each smaller experiment names its own manifest and distinguishes archived observations from further preparations. The primary pass can leave strict comparisons outstanding.
+
+## 2b · The finite reconstruction
+
+**Given.** The registered angular surface, its reporting cut, the names of [seven receivers](receivers/README.md#the-records), and the local comparisons that homes can pool. The first record at a receiver is its own zero. Each service has a matched slot at each end. The participants know the initial loads, the occurrence of service and its signed change. An unserved slot and a service carrying zero current are distinct readings. Coordinates of a pre-existing interior, a common origin of time and a signal speed are absent.
+
+**Step 1. Recover reports.** With unit cost per registered delivery and receiver-side slot priority, a home is read at its shortest contact count and the least first slot of a realizing route viewed from the receiver. The [interface proof](receivers/interface/README.md) gives the induction, including paths that leave a subregion and return. It gives distinct criteria for restoring counts and restoring slots. On 79 Level 1 omissions, six additional nonhome imports were necessary for the slots beyond the 62 sufficient for the counts.
+
+The [full replay](receivers/PREFIX.md) takes the first serviced exit from the reporting region as the cutoff, withholds even membership and stops, and matches all seven original journal digests across **1,594,628,602 entries**. It recovers the common set before consulting the measured list. When each observer contributes its stop, the contact network within observer 0's certified range suffices for all entries on the overlap. The three distant observers also share 4,539 origins beyond that range.
+
+**Step 2. Reduce the contact data for the overlap.** On the 152,773,440 shared origins, pool the anonymous load and ordered service reports. Compare reports with those at the other ends of their active internal slots. Eight rounds leave one pair indistinguishable. Nine separate all homes, so ten suffice to identify the internal network up to relabeling. The seven anchors must still be identified. The extra contacts outside the overlap require their own matching. Add five rings of them, withhold all arrivals and follow Step 1. The [complete comparison](receivers/SURFACE.md) reproduces all 1,069,414,080 count and supplier pairs, including seven known home markers. Four rings leave four incorrect counts, all for [the same origin](receivers/audit/new/README.md). This is a minimum for complete contact rings with the registered delivery rule.
+
+**Step 3. Change to each observer's perspective.** For a matched origin let $x$ be the [four-number construction](receivers/README.md#the-inside-out-map) from first counts and slots. For receiver $a$ use its own point $x_a$ and set
+$$
+y=x-x_a,\qquad r_a=\|y\|_\infty,\qquad v_a=(y_1-y_0,y_2-y_0,y_3-y_0).
+$$
+Write $M=\max(0,v_{a1},v_{a2},v_{a3})$ and $m=\min(0,v_{a1},v_{a2},v_{a3})$. The measured sign condition on each anchor fixes which extremum is saturated. Thus $y_0=r_a-M$ on the upper side and $y_0=-r_a-m$ on the lower side. Recover $y_i=y_0+v_{ai}$, add $x_a$, and evaluate the distances to all seven anchors. The [algebra](receivers/InsideOut.lean) proves inversion and composition of changes of observer. The [archive check](receivers/glue.json) verifies the sign and distance hypotheses for every comparison. This inverse returns counts. The contact reports still carry identity and supplier information.
+
+The positions allowed at count $r$ form a nested family of convex balls
+$$
+\rho(v)=\tfrac12(\max(0,v_1,v_2,v_3)-\min(0,v_1,v_2,v_3))\le r.
+$$
+A nonzero $v$ can be expressed by this radius and two angles in a chosen frame. Only four entries at observer 0 saturate the bound in this placement, including home. The growing set of possible positions establishes neither a filled spatial volume nor increasing separation of bodies.
+
+**What is forced.** Require that every origin-to-receiver count be exactly a distance for one fixed real norm. [Two measured origins](receivers/README.md#four-is-the-exact-minimum-for-one-fixed-norm) force dimension at least four by a [linear independence proof](receivers/FourReadings.lean). Step 3 realizes four. If one further chooses a common one-dimensional offset direction, the linear quotient is three-dimensional. Changing either assumption changes the question. The observations alone do not select a timelike axis or a Lorentz metric.
+
+**A decisive ambiguity.** Two placements share a saturated coordinate for each of the 1,069,414,080 comparisons. Their convex interpolations preserve all seven counts while the three nearest neighbours stay at unit radius. The C–B separation can be **any value from 2 to 837** within this family. One independently calibrated two-way light comparison could determine the parameter under the specified stationary propagation hypothesis. The [alternative local construction](receivers/LOCALITY.md) bounds every attended step, including 32,610,454 signed transfers. Its 78,304 locations occupy six parallel lines. Three independent differences alone cannot establish a filled volume. On [Level 4](clocks/wide/README.md) doubling a local count radius from 11 to 22 multiplies the observed population by 3.973.
+
+## 2a · What additional records matter?
+
+On the overlap a [fixed selection](receivers/LOADS.md) guarantees **12,571,851** distinct odd placements that are readable through later public load comparisons. All the opening deliveries above are identical for either choice at each tie. With the declared fresh fair placements, at least $2^{12{,}571{,}851}$ public load histories therefore agree with those same opening journals. The [counting theorem](receivers/interface/FairBits.lean) permits the selected contacts to depend on earlier outcomes. This is an information bound on a family of preparations. It assigns no entropy to the deterministic archive. The full [Level 202 detector](receivers/decisions.json) found 75,021,487 internal ties. Subsequent incoming reports resolve 65,334,835 of them. The other 9,686,652 had no later service at either end. One terminal load per remaining tie completes the sharp placement record. All decisions matched the independent calculation from the simulator's seed after the readings were decoded. A holographic reconstruction intended to include later material events must include these additional measurements or equivalent information.
+
+## 2a · Which field readings can be carried inward?
+
+| Test | What was established | Comparison still needed |
+|---|---|---|
+| [Electric transfer](radial/README.md) | Opening and final load information, service reports and 1,695 charge differences suffice for both signed changes on all 8,976 visits of Levels 1–4. | Follow a freely released disturbance across matched events with the same clock calibration. |
+| [Prediction at the next contact](radial/next/README.md) | 2,766 incoming charges and 1,268 held angular sums agree. Two pairs exclude the stated restricted wave model. | The general wave profile can match the readings at any positive radial coupling. An independent amplitude is needed. |
+| [Local directions](band/README.md) | Separate pilot and test samples in a Level 10 detector follow-up resolve rank three in the booked slow band at conditional error probability below 1%. | Establish independently calibrated spatial directions propagated between stations. [Sharp transfers](band/bridge/README.md) leave four relative frames indistinguishable on the tested tree. |
+| [Signed normal displacement](radial/continuum/README.md) | A finite angular quadrature and a seven-point planar stencil approximate a scalar measurement at signed depth with explicit error terms. | Measure both ordered surface channels on one clock and establish the prescribed limit. |
+
+The [surface scalar and normal translation results](../../../../../paper/tex_fragments/RECIPROCAL_SEAM_SURFACE_SKY.tex) and [fold and diamond propositions](../../../../../paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex) give a conditional continuum route. In the specified free scalar sector the plane value and the signed normal derivative distinguish the two sides. A surface value alone cannot see a field odd in the normal coordinate. The seven first-delivery tables have not measured this pair of quantum channels. A correspondence of all local observables or an interacting conformal field theory would need additional evidence.
+
+The relevant standard comparison is [Hamilton, Kabat, Lifschytz and Lowe](https://arxiv.org/abs/hep-th/0606141), who reconstruct local fields from extended boundary operators in semiclassical AdS. Their assumptions do not fix the sign of curvature here. [Harlow's operator-algebra result](https://arxiv.org/abs/1607.03901) relates quantum recovery and an entropy formula under hypotheses about the encoded algebra. The present comparison concerns a class of classical reports. An inverse for those reports alone supplies no complementary quantum recovery.
+
+## 2b · What would select de Sitter geometry?
+
+Match independent emission, reception and return records before assigning durations. The [clock tests](clocks/README.md) distinguish a consultation count, a count of delivered origins and a paired count. At observer 0 the stated consultation-volume proxy requires at least 70.368% relative tolerance for its four-dimensional de Sitter fit. A better local proxy fails a comparison between observers. The [reciprocal affine test](clocks/audit/README.md) rules out the specified four independent light phases. These results exclude particular clocks and volume proxies on these panels.
+
+Use the causal order as in [Surya's account of causal sets](https://arxiv.org/abs/1903.11544), then test independently what comparison counts a volume. The effective spacetime must reproduce matched clock ratios, ranges and free motion on the same histories. A growing survey by one observer, a changing distance to a freely moving body and an inferred horizon are three distinct observations. The archive does not establish accelerated expansion.
+
+## 2a and 2b · Entropy and the gravitational response
+
+In the [Level 10 experiment](entropy/README.md), Y measures the electric cost $W$ of the source contact on Y–Z. X reads the incident load, and B records whether X was admitted. Five archived routes establish the preparation. Exact branch probabilities on matched copies give the admission rate $a=1-2W$ and the binary capacity $C_{\rm bit}=a\ln 2$ in nats. The [accepted load reports](entropy/area/stock.md) can recover the incident law even when refusals are withheld. At the native reference $(1,5,1)/7$ the [finite proof](entropy/Boundary.lean) gives
+$$
+dS_Z=8\ln(5)\,dW,\qquad dS_Z+\frac{4\ln 5}{\ln 2}\,dC_{\rm bit}=0 .
+$$
+This is exact stationarity for the specified source entropy and capacity. An [independent control](entropy/area/README.md) retains the same conditional angular and clock response when fewer seats are granted. A different recorded entropy at X has a different slope. An unchanged physical rim with fewer available reservations remains compatible with these readings.
+
+To use [fixed-volume stationarity](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean), identify the regional entropy with $S_Z$ and establish, at equal independently reconstructed volume, $\eta\,dA=(4\ln 5/\ln 2)\,dC_{\rm bit}$ for the same source. With independent residual bounds the two errors add. This is the [small-ball](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean) comparison relevant to [Jacobson's equilibrium argument](https://arxiv.org/abs/1505.04753). Ten timelike probes, independently conserved stress, refinement control and one calibrated coupling remain requirements of the Einstein inference. The [scorecard](../../SCORECARD.md) records G1 and G2 as partial and G3–G6 as open.
+
+## 1 · What the repair comparison decides
+
+The recorded tie rule v5a is registered as v5. It corrects [v4's failure of FT-SEAM](../../../reciprocal_seam_v4/SCORECARD.md) on the twenty odd-total inputs. The [release comparison](../../SPEC.md#release-and-detection) distinguishes the recorded and coherent alternatives after a further contact. Their immediate sharp probabilities agree. When enrollment, opening loads and slot order agree, the same first-delivery proof applies under any of the three rules. Signed currents, later releases and custody can differ. A successful first-delivery reconstruction does not decide which tie law describes nature. No result here identifies a particle mass or fixes Newton's constant.

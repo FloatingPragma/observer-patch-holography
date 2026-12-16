@@ -1,0 +1,23 @@
+{
+  "campaign_sha256": "444802462d61062fa3ce4969997db5b008208a4d37e0c8d08a8825509cea250b",
+  "manifest_sha256": "464bb991a20658c92f919cbe7994b8a3a74c897bb52b8b8f4645b283bd26accc",
+  "table_sha256": "20ad9e001c34e49ec3a10236d0dbb64d931bddbe57b9ec0a3bac5f5c5d053775",
+  "receiver": 0,
+  "counts": {
+    "cuts": 79,
+    "rim_imports_excluding_home": 204,
+    "positive_minima": 62,
+    "slot_only": 6,
+    "cuts_requiring_slot_only": 6,
+    "shifted_slot_errors": 6
+  },
+  "examples": {
+    "tie": {
+      "deleted": 27,
+      "origin": 24,
+      "port": 1,
+      "shifted_port": 2,
+      "stamp": 5
+    }
+  }
+}

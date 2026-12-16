@@ -1,0 +1,1705 @@
+{
+  "campaign_sha256": "444802462d61062fa3ce4969997db5b008208a4d37e0c8d08a8825509cea250b",
+  "levels": [
+    {
+      "level": 1,
+      "manifest_sha256": "464bb991a20658c92f919cbe7994b8a3a74c897bb52b8b8f4645b283bd26accc",
+      "file_sha256": "20ad9e001c34e49ec3a10236d0dbb64d931bddbe57b9ec0a3bac5f5c5d053775",
+      "teams": [
+        {
+          "panel": [
+            19,
+            23,
+            45,
+            52
+          ],
+          "local": [
+            {
+              "radius": 1,
+              "median_rms": [
+                0.0,
+                0.401409401,
+                1.1812060243
+              ],
+              "median_weakest_fraction": 0.0,
+              "robust_one": 0,
+              "total": 64
+            },
+            {
+              "radius": 2,
+              "median_rms": [
+                0.3890107277,
+                1.0758415468,
+                1.7768952547
+              ],
+              "median_weakest_fraction": 0.1945053638,
+              "robust_one": 0,
+              "total": 64
+            }
+          ],
+          "0.25": {
+            "common_anchor_radius": 5.4953740979,
+            "anchor_rms": 0.2387743622,
+            "own_rms_to_shell": 1.1785195155,
+            "other_rms_to_own": 1.820524386,
+            "reverse_rms_to_own": 2.0987430638,
+            "correlation": 0.3967620699,
+            "mae_all_local": {
+              "own": [
+                1.0454668514,
+                0.8302943274
+              ],
+              "fixed": [
+                1.2753293683,
+                0.9663145153
+              ],
+              "other": [
+                2.2584121267,
+                1.3907473988
+              ],
+              "reverse": [
+                2.3733484643,
+                1.6750664735
+              ]
+            },
+            "mse": {
+              "own": 0.0105987164,
+              "fixed": 0.0136024053,
+              "other": 0.0520721412,
+              "reverse": 0.0599666238,
+              "optimal_fixed": 0.0071768149
+            },
+            "best_sine_squared": 0.2524983848,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  11,
+                  60
+                ],
+                "angle_degrees": 158.1877792898,
+                "predicted": 16.8288547885,
+                "observed": 9,
+                "opposite_prediction": 7.3051407994,
+                "opposite_angle_degrees": 124.0784884196
+              },
+              {
+                "keys": [
+                  66,
+                  75
+                ],
+                "angle_degrees": 166.8076276905,
+                "predicted": 8.3589438279,
+                "observed": 9,
+                "opposite_prediction": 6.5307073751,
+                "opposite_angle_degrees": 121.7881553497
+              }
+            ]
+          },
+          "0.5": {
+            "common_anchor_radius": 5.6556556359,
+            "anchor_rms": 0.32030502,
+            "own_rms_to_shell": 1.3103497667,
+            "other_rms_to_own": 1.6713424622,
+            "reverse_rms_to_own": 2.1462542478,
+            "correlation": 0.5647971956,
+            "mae_all_local": {
+              "own": [
+                0.9047606755,
+                0.6566159948
+              ],
+              "fixed": [
+                1.2465742634,
+                0.8626727032
+              ],
+              "other": [
+                1.7877990468,
+                1.0816833536
+              ],
+              "reverse": [
+                1.9390047373,
+                1.3788975911
+              ]
+            },
+            "mse": {
+              "own": 0.0238931937,
+              "fixed": 0.0415608999,
+              "other": 0.0882273253,
+              "reverse": 0.1082072047,
+              "optimal_fixed": 0.0213005252
+            },
+            "best_sine_squared": 0.4687461298,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  12,
+                  68
+                ],
+                "angle_degrees": 162.4504149478,
+                "predicted": 15.2426528569,
+                "observed": 11,
+                "opposite_prediction": 9.5171775285,
+                "opposite_angle_degrees": 116.3221709359
+              },
+              {
+                "keys": [
+                  66,
+                  75
+                ],
+                "angle_degrees": 166.9443302441,
+                "predicted": 8.2066053061,
+                "observed": 9,
+                "opposite_prediction": 6.3878971344,
+                "opposite_angle_degrees": 121.7076239023
+              }
+            ]
+          },
+          "0.75": {
+            "common_anchor_radius": 5.9319335016,
+            "anchor_rms": 0.4430158922,
+            "own_rms_to_shell": 1.7109122274,
+            "other_rms_to_own": 1.9219606758,
+            "reverse_rms_to_own": 2.6581301147,
+            "correlation": 0.6205913228,
+            "mae_all_local": {
+              "own": [
+                0.9191436982,
+                0.5731270386
+              ],
+              "fixed": [
+                1.2476847657,
+                0.7625924719
+              ],
+              "other": [
+                1.5703078186,
+                0.929621487
+              ],
+              "reverse": [
+                1.7502244123,
+                1.3109820165
+              ]
+            },
+            "mse": {
+              "own": 0.0440235335,
+              "fixed": 0.0720687632,
+              "other": 0.1054821563,
+              "reverse": 0.1328713889,
+              "optimal_fixed": 0.036263334
+            },
+            "best_sine_squared": 0.652037483,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  12,
+                  48
+                ],
+                "angle_degrees": 158.1218479021,
+                "predicted": 14.5550359519,
+                "observed": 12,
+                "opposite_prediction": 11.1274622913,
+                "opposite_angle_degrees": 145.0199145113
+              },
+              {
+                "keys": [
+                  66,
+                  75
+                ],
+                "angle_degrees": 166.4985254524,
+                "predicted": 8.0465499798,
+                "observed": 9,
+                "opposite_prediction": 6.4259135812,
+                "opposite_angle_degrees": 121.6159458307
+              }
+            ]
+          }
+        },
+        {
+          "panel": [
+            0,
+            22,
+            33,
+            46
+          ],
+          "local": [
+            {
+              "radius": 1,
+              "median_rms": [
+                0.0,
+                0.401409401,
+                1.2125697254
+              ],
+              "median_weakest_fraction": 0.0,
+              "robust_one": 0,
+              "total": 64
+            },
+            {
+              "radius": 2,
+              "median_rms": [
+                0.3490201078,
+                1.0331701429,
+                1.8394263291
+              ],
+              "median_weakest_fraction": 0.1745100539,
+              "robust_one": 0,
+              "total": 64
+            }
+          ],
+          "0.25": {
+            "common_anchor_radius": 4.5362275963,
+            "anchor_rms": 0.2387743622,
+            "own_rms_to_shell": 1.1974535216,
+            "other_rms_to_own": 1.3573456997,
+            "reverse_rms_to_own": 1.5402384809,
+            "correlation": 0.4284052941,
+            "mae_all_local": {
+              "own": [
+                1.0938608654,
+                0.8952183396
+              ],
+              "fixed": [
+                0.9191413803,
+                0.6280696499
+              ],
+              "other": [
+                1.0214903896,
+                0.6805238124
+              ],
+              "reverse": [
+                1.1850832599,
+                0.7617393152
+              ]
+            },
+            "mse": {
+              "own": 0.0214021712,
+              "fixed": 0.014252391,
+              "other": 0.0179756439,
+              "reverse": 0.0252288433,
+              "optimal_fixed": 0.0126167945
+            },
+            "best_sine_squared": 0.3567391748,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  36,
+                  47
+                ],
+                "angle_degrees": 154.6526905481,
+                "predicted": 11.276532674,
+                "observed": 9,
+                "opposite_prediction": 9.1908916202,
+                "opposite_angle_degrees": 114.5130346231
+              },
+              {
+                "keys": [
+                  66,
+                  77
+                ],
+                "angle_degrees": 162.9895484047,
+                "predicted": 5.758417563,
+                "observed": 10,
+                "opposite_prediction": 10.4449446622,
+                "opposite_angle_degrees": 149.070697651
+              }
+            ]
+          },
+          "0.5": {
+            "common_anchor_radius": 4.6701158509,
+            "anchor_rms": 0.32030502,
+            "own_rms_to_shell": 1.042649668,
+            "other_rms_to_own": 1.2473335777,
+            "reverse_rms_to_own": 1.6369865915,
+            "correlation": 0.6087672134,
+            "mae_all_local": {
+              "own": [
+                0.8429955358,
+                0.6761884151
+              ],
+              "fixed": [
+                0.8807492218,
+                0.5537700822
+              ],
+              "other": [
+                1.0211829271,
+                0.5250263567
+              ],
+              "reverse": [
+                1.2098707267,
+                0.6562921394
+              ]
+            },
+            "mse": {
+              "own": 0.0328929503,
+              "fixed": 0.0348581397,
+              "other": 0.0509064563,
+              "reverse": 0.0731720919,
+              "optimal_fixed": 0.0319840525
+            },
+            "best_sine_squared": 0.6385755648,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  12,
+                  51
+                ],
+                "angle_degrees": 134.5890608346,
+                "predicted": 10.5875450017,
+                "observed": 11,
+                "opposite_prediction": 14.1536002723,
+                "opposite_angle_degrees": 159.1560173635
+              },
+              {
+                "keys": [
+                  66,
+                  79
+                ],
+                "angle_degrees": 136.897877391,
+                "predicted": 4.6622726983,
+                "observed": 9,
+                "opposite_prediction": 9.2672772323,
+                "opposite_angle_degrees": 121.8905796148
+              }
+            ]
+          },
+          "0.75": {
+            "common_anchor_radius": 4.8995988739,
+            "anchor_rms": 0.4430158922,
+            "own_rms_to_shell": 1.2632963209,
+            "other_rms_to_own": 1.4843601755,
+            "reverse_rms_to_own": 2.1418993241,
+            "correlation": 0.6539705619,
+            "mae_all_local": {
+              "own": [
+                0.8008296514,
+                0.5851559882
+              ],
+              "fixed": [
+                0.8571086002,
+                0.4870619413
+              ],
+              "other": [
+                1.0659476023,
+                0.4483321168
+              ],
+              "reverse": [
+                1.310941169,
+                0.6984221063
+              ]
+            },
+            "mse": {
+              "own": 0.0457845119,
+              "fixed": 0.0496380293,
+              "other": 0.0826077942,
+              "reverse": 0.1264835718,
+              "optimal_fixed": 0.0475901869
+            },
+            "best_sine_squared": 0.8557987825,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  12,
+                  56
+                ],
+                "angle_degrees": 160.176491662,
+                "predicted": 12.2038791225,
+                "observed": 13,
+                "opposite_prediction": 13.0665873842,
+                "opposite_angle_degrees": 141.7113746379
+              },
+              {
+                "keys": [
+                  66,
+                  77
+                ],
+                "angle_degrees": 162.1421051793,
+                "predicted": 5.3658818707,
+                "observed": 10,
+                "opposite_prediction": 10.1164947876,
+                "opposite_angle_degrees": 148.6103583289
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "manifest_sha256": "99e86256181f142248650516a51807caf5f6bbc4341a97c15328f0b4a718d807",
+      "file_sha256": "7291a40111f12b46dde33ad5e05cc27e47e5b58529d55d7a0016ba185c90f097",
+      "teams": [
+        {
+          "panel": [
+            19,
+            152,
+            170,
+            293
+          ],
+          "local": [
+            {
+              "radius": 3,
+              "median_rms": [
+                0.5026025048,
+                1.4699821103,
+                2.6316182421
+              ],
+              "median_weakest_fraction": 0.1675341683,
+              "robust_one": 0,
+              "total": 301
+            },
+            {
+              "radius": 6,
+              "median_rms": [
+                1.1738700762,
+                2.7836693086,
+                4.3798197912
+              ],
+              "median_weakest_fraction": 0.1956450127,
+              "robust_one": 5,
+              "total": 301
+            }
+          ],
+          "0.25": {
+            "common_anchor_radius": 12.1930849806,
+            "anchor_rms": 0.1475145632,
+            "own_rms_to_shell": 3.2920543637,
+            "other_rms_to_own": 2.9414968104,
+            "reverse_rms_to_own": 3.9678120858,
+            "correlation": 0.461139236,
+            "mae_all_local": {
+              "own": [
+                1.9287511676,
+                1.3627405374
+              ],
+              "fixed": [
+                2.7760587883,
+                2.0529397856
+              ],
+              "other": [
+                2.3209331834,
+                1.9686319799
+              ],
+              "reverse": [
+                3.1168238399,
+                2.4977442974
+              ]
+            },
+            "mse": {
+              "own": 0.0069727895,
+              "fixed": 0.0163181734,
+              "other": 0.0094521879,
+              "reverse": 0.0212773873,
+              "optimal_fixed": 0.0073689942
+            },
+            "best_sine_squared": 0.2349035423,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  9,
+                  272
+                ],
+                "angle_degrees": 120.0099216906,
+                "predicted": 26.8515531392,
+                "observed": 21,
+                "opposite_prediction": 19.5917427949,
+                "opposite_angle_degrees": 136.2943433543
+              },
+              {
+                "keys": [
+                  151,
+                  231
+                ],
+                "angle_degrees": 128.4330513089,
+                "predicted": 12.5322248986,
+                "observed": 8,
+                "opposite_prediction": 6.0708128214,
+                "opposite_angle_degrees": 49.2185367597
+              }
+            ]
+          },
+          "0.5": {
+            "common_anchor_radius": 12.5332244238,
+            "anchor_rms": 0.1747172237,
+            "own_rms_to_shell": 3.5394527168,
+            "other_rms_to_own": 2.3587584671,
+            "reverse_rms_to_own": 4.1132874333,
+            "correlation": 0.7170726938,
+            "mae_all_local": {
+              "own": [
+                1.6833535803,
+                1.1023244094
+              ],
+              "fixed": [
+                2.750264006,
+                1.8805622518
+              ],
+              "other": [
+                1.8508857341,
+                1.5333117837
+              ],
+              "reverse": [
+                3.0050011219,
+                2.4358991469
+              ]
+            },
+            "mse": {
+              "own": 0.0172995063,
+              "fixed": 0.0510959362,
+              "other": 0.0174636065,
+              "reverse": 0.056403793,
+              "optimal_fixed": 0.0237779654
+            },
+            "best_sine_squared": 0.4389448215,
+            "held_error_sufficient": 0.3017615255,
+            "challenge": [
+              {
+                "keys": [
+                  2,
+                  272
+                ],
+                "angle_degrees": 119.3334213591,
+                "predicted": 24.9145022768,
+                "observed": 21,
+                "opposite_prediction": 19.4268451896,
+                "opposite_angle_degrees": 138.4565929586
+              },
+              {
+                "keys": [
+                  229,
+                  312
+                ],
+                "angle_degrees": 123.0951656674,
+                "predicted": 10.1516131589,
+                "observed": 7,
+                "opposite_prediction": 5.2999009611,
+                "opposite_angle_degrees": 42.7924156358
+              }
+            ]
+          },
+          "0.75": {
+            "common_anchor_radius": 13.1303071589,
+            "anchor_rms": 0.2627139943,
+            "own_rms_to_shell": 4.2003649131,
+            "other_rms_to_own": 2.6098056484,
+            "reverse_rms_to_own": 5.388463951,
+            "correlation": 0.870835404,
+            "mae_all_local": {
+              "own": [
+                1.5855982378,
+                0.9854897176
+              ],
+              "fixed": [
+                2.8001315269,
+                1.7437662635
+              ],
+              "other": [
+                1.755326242,
+                1.3718580781
+              ],
+              "reverse": [
+                3.4440431208,
+                3.1261147655
+              ]
+            },
+            "mse": {
+              "own": 0.0272569255,
+              "fixed": 0.0907395162,
+              "other": 0.0280430835,
+              "reverse": 0.1146722635,
+              "optimal_fixed": 0.0438642889
+            },
+            "best_sine_squared": 0.6144295569,
+            "held_error_sufficient": 0.3732886351,
+            "challenge": [
+              {
+                "keys": [
+                  124,
+                  288
+                ],
+                "angle_degrees": 154.1646530119,
+                "predicted": 29.9257117456,
+                "observed": 23,
+                "opposite_prediction": 22.0906735469,
+                "opposite_angle_degrees": 155.9488918146
+              },
+              {
+                "keys": [
+                  92,
+                  229
+                ],
+                "angle_degrees": 157.0840425016,
+                "predicted": 10.1610992902,
+                "observed": 9,
+                "opposite_prediction": 8.743901738,
+                "opposite_angle_degrees": 57.3286701863
+              }
+            ]
+          }
+        },
+        {
+          "panel": [
+            56,
+            84,
+            156,
+            222
+          ],
+          "local": [
+            {
+              "radius": 3,
+              "median_rms": [
+                0.4597820725,
+                1.4868817108,
+                2.6092142875
+              ],
+              "median_weakest_fraction": 0.1532606908,
+              "robust_one": 0,
+              "total": 301
+            },
+            {
+              "radius": 6,
+              "median_rms": [
+                1.1369264069,
+                2.9329822381,
+                4.3185514688
+              ],
+              "median_weakest_fraction": 0.1894877345,
+              "robust_one": 0,
+              "total": 301
+            }
+          ],
+          "0.25": {
+            "common_anchor_radius": 11.2623400714,
+            "anchor_rms": 0.1475145632,
+            "own_rms_to_shell": 2.5082867181,
+            "other_rms_to_own": 2.7810899767,
+            "reverse_rms_to_own": 4.4487525342,
+            "correlation": 0.5221075613,
+            "mae_all_local": {
+              "own": [
+                1.951321434,
+                1.5128919505
+              ],
+              "fixed": [
+                2.1677256789,
+                1.6868336612
+              ],
+              "other": [
+                1.9655564297,
+                1.500319788
+              ],
+              "reverse": [
+                2.804517707,
+                2.0882800492
+              ]
+            },
+            "mse": {
+              "own": 0.0088739087,
+              "fixed": 0.0107132922,
+              "other": 0.0084997661,
+              "reverse": 0.0182893865,
+              "optimal_fixed": 0.006007795
+            },
+            "best_sine_squared": 0.2615556883,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  105,
+                  145
+                ],
+                "angle_degrees": 145.574562181,
+                "predicted": 25.5220331967,
+                "observed": 22,
+                "opposite_prediction": 22.5551391401,
+                "opposite_angle_degrees": 130.9001907963
+              },
+              {
+                "keys": [
+                  65,
+                  311
+                ],
+                "angle_degrees": 150.8336133038,
+                "predicted": 9.1982583361,
+                "observed": 17,
+                "opposite_prediction": 17.9802537583,
+                "opposite_angle_degrees": 100.5928048276
+              }
+            ]
+          },
+          "0.5": {
+            "common_anchor_radius": 11.586105068,
+            "anchor_rms": 0.1747172237,
+            "own_rms_to_shell": 2.5237381674,
+            "other_rms_to_own": 2.2256678212,
+            "reverse_rms_to_own": 4.2809172345,
+            "correlation": 0.7071773952,
+            "mae_all_local": {
+              "own": [
+                1.5130450727,
+                1.1634927262
+              ],
+              "fixed": [
+                2.115913036,
+                1.4957129911
+              ],
+              "other": [
+                1.8145249332,
+                1.1718379263
+              ],
+              "reverse": [
+                2.6721134582,
+                1.8082891015
+              ]
+            },
+            "mse": {
+              "own": 0.0153415253,
+              "fixed": 0.0326564451,
+              "other": 0.0236048975,
+              "reverse": 0.0487469517,
+              "optimal_fixed": 0.0179463555
+            },
+            "best_sine_squared": 0.4847862203,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  270,
+                  288
+                ],
+                "angle_degrees": 153.9292989907,
+                "predicted": 24.5676797845,
+                "observed": 27,
+                "opposite_prediction": 24.2187346826,
+                "opposite_angle_degrees": 170.6144500328
+              },
+              {
+                "keys": [
+                  65,
+                  310
+                ],
+                "angle_degrees": 155.7513125068,
+                "predicted": 9.492139077,
+                "observed": 18,
+                "opposite_prediction": 16.4954438865,
+                "opposite_angle_degrees": 104.111107836
+              }
+            ]
+          },
+          "0.75": {
+            "common_anchor_radius": 12.1474533415,
+            "anchor_rms": 0.2627139943,
+            "own_rms_to_shell": 3.0500019581,
+            "other_rms_to_own": 2.1486293507,
+            "reverse_rms_to_own": 4.6598899749,
+            "correlation": 0.8046028172,
+            "mae_all_local": {
+              "own": [
+                1.3410374453,
+                1.0010848903
+              ],
+              "fixed": [
+                2.1452941793,
+                1.339686521
+              ],
+              "other": [
+                1.8045154049,
+                0.9897172984
+              ],
+              "reverse": [
+                2.6220769067,
+                1.695916343
+              ]
+            },
+            "mse": {
+              "own": 0.02065459,
+              "fixed": 0.0571057422,
+              "other": 0.0397396912,
+              "reverse": 0.079969511,
+              "optimal_fixed": 0.0311898728
+            },
+            "best_sine_squared": 0.6730741015,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  270,
+                  288
+                ],
+                "angle_degrees": 157.2870928567,
+                "predicted": 25.4522903131,
+                "observed": 27,
+                "opposite_prediction": 28.3318443163,
+                "opposite_angle_degrees": 173.1430774687
+              },
+              {
+                "keys": [
+                  70,
+                  228
+                ],
+                "angle_degrees": 160.5151168607,
+                "predicted": 9.6564944313,
+                "observed": 17,
+                "opposite_prediction": 14.1911059972,
+                "opposite_angle_degrees": 84.5657702751
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "manifest_sha256": "27d2885e379fd3a3a09e00d6f90ce41de0528bd15fa675a27fdffa66bdc31c4e",
+      "file_sha256": "aedb568a182627e7e4d85b61220c198f43a065879b4186d2772e59e5858fb47a",
+      "teams": [
+        {
+          "panel": [
+            0,
+            727,
+            1097,
+            1243
+          ],
+          "local": [
+            {
+              "radius": 6,
+              "median_rms": [
+                0.82531548,
+                3.2549483727,
+                4.5889376046
+              ],
+              "median_weakest_fraction": 0.13755258,
+              "robust_one": 2,
+              "total": 1262
+            },
+            {
+              "radius": 12,
+              "median_rms": [
+                2.0510417266,
+                6.4424666825,
+                7.9880333802
+              ],
+              "median_weakest_fraction": 0.1709201439,
+              "robust_one": 697,
+              "total": 1262
+            }
+          ],
+          "0.25": {
+            "common_anchor_radius": 20.4969982319,
+            "anchor_rms": 0.1388797129,
+            "own_rms_to_shell": 3.2219919517,
+            "other_rms_to_own": 3.892297075,
+            "reverse_rms_to_own": 4.9870847563,
+            "correlation": 0.3228052429,
+            "mae_all_local": {
+              "own": [
+                3.8365236469,
+                2.6218467874
+              ],
+              "fixed": [
+                3.1157072578,
+                2.5020885491
+              ],
+              "other": [
+                3.9920663838,
+                2.9308731781
+              ],
+              "reverse": [
+                4.4875078367,
+                3.502279866
+              ]
+            },
+            "mse": {
+              "own": 0.0110872517,
+              "fixed": 0.0061076605,
+              "other": 0.0111267303,
+              "reverse": 0.0150200053,
+              "optimal_fixed": 0.0042348803
+            },
+            "best_sine_squared": 0.2840054808,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  326,
+                  1121
+                ],
+                "angle_degrees": 131.5612181111,
+                "predicted": 51.986635812,
+                "observed": 37,
+                "opposite_prediction": 33.5123846307,
+                "opposite_angle_degrees": 129.8368478434
+              },
+              {
+                "keys": [
+                  402,
+                  1172
+                ],
+                "angle_degrees": 134.6057857994,
+                "predicted": 27.2752098926,
+                "observed": 35,
+                "opposite_prediction": 33.7124728893,
+                "opposite_angle_degrees": 130.612221118
+              }
+            ]
+          },
+          "0.5": {
+            "common_anchor_radius": 21.1001886054,
+            "anchor_rms": 0.1479917934,
+            "own_rms_to_shell": 2.8879546029,
+            "other_rms_to_own": 2.9388791396,
+            "reverse_rms_to_own": 4.3838934839,
+            "correlation": 0.5118931122,
+            "mae_all_local": {
+              "own": [
+                2.6602774994,
+                1.8856891909
+              ],
+              "fixed": [
+                2.8865759008,
+                2.1045678692
+              ],
+              "other": [
+                2.7091319679,
+                2.0297113491
+              ],
+              "reverse": [
+                3.3426648329,
+                2.5779148828
+              ]
+            },
+            "mse": {
+              "own": 0.0148318496,
+              "fixed": 0.016851386,
+              "other": 0.0143885035,
+              "reverse": 0.0237405616,
+              "optimal_fixed": 0.0103244599
+            },
+            "best_sine_squared": 0.5217344374,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  326,
+                  1140
+                ],
+                "angle_degrees": 149.8089415009,
+                "predicted": 49.458262262,
+                "observed": 44,
+                "opposite_prediction": 36.2425917181,
+                "opposite_angle_degrees": 157.9591804477
+              },
+              {
+                "keys": [
+                  413,
+                  1172
+                ],
+                "angle_degrees": 151.2118350294,
+                "predicted": 28.9587009371,
+                "observed": 38,
+                "opposite_prediction": 32.8603228337,
+                "opposite_angle_degrees": 142.0283023318
+              }
+            ]
+          },
+          "0.75": {
+            "common_anchor_radius": 22.1369495553,
+            "anchor_rms": 0.1606444233,
+            "own_rms_to_shell": 3.4934484306,
+            "other_rms_to_own": 2.8130711485,
+            "reverse_rms_to_own": 4.7364843359,
+            "correlation": 0.6361544021,
+            "mae_all_local": {
+              "own": [
+                2.1269735486,
+                1.4900605788
+              ],
+              "fixed": [
+                2.7767376323,
+                1.7675049764
+              ],
+              "other": [
+                2.1636947051,
+                1.5653979675
+              ],
+              "reverse": [
+                2.9883247857,
+                2.2316417187
+              ]
+            },
+            "mse": {
+              "own": 0.0157710007,
+              "fixed": 0.0271637144,
+              "other": 0.01539578,
+              "reverse": 0.0306390094,
+              "optimal_fixed": 0.0143271722
+            },
+            "best_sine_squared": 0.7179690524,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  1121,
+                  1228
+                ],
+                "angle_degrees": 159.2983582198,
+                "predicted": 50.2123545017,
+                "observed": 43,
+                "opposite_prediction": 41.7990524424,
+                "opposite_angle_degrees": 171.8885144897
+              },
+              {
+                "keys": [
+                  439,
+                  1172
+                ],
+                "angle_degrees": 161.3677178283,
+                "predicted": 28.5680926011,
+                "observed": 39,
+                "opposite_prediction": 31.2802923259,
+                "opposite_angle_degrees": 142.8201671409
+              }
+            ]
+          }
+        },
+        {
+          "panel": [
+            18,
+            160,
+            354,
+            1114
+          ],
+          "local": [
+            {
+              "radius": 6,
+              "median_rms": [
+                0.8293822151,
+                3.1329857351,
+                4.6007809332
+              ],
+              "median_weakest_fraction": 0.1382303692,
+              "robust_one": 2,
+              "total": 1262
+            },
+            {
+              "radius": 12,
+              "median_rms": [
+                2.0384132841,
+                6.117208079,
+                8.1138740497
+              ],
+              "median_weakest_fraction": 0.1698677737,
+              "robust_one": 659,
+              "total": 1262
+            }
+          ],
+          "0.25": {
+            "common_anchor_radius": 19.9469722906,
+            "anchor_rms": 0.1388797129,
+            "own_rms_to_shell": 3.2201382755,
+            "other_rms_to_own": 3.6892350881,
+            "reverse_rms_to_own": 4.9280787004,
+            "correlation": 0.3635594892,
+            "mae_all_local": {
+              "own": [
+                3.4626836916,
+                2.4391886067
+              ],
+              "fixed": [
+                2.7775023821,
+                2.3441041694
+              ],
+              "other": [
+                3.582967026,
+                2.7177447502
+              ],
+              "reverse": [
+                4.1193415185,
+                3.236824332
+              ]
+            },
+            "mse": {
+              "own": 0.0097740548,
+              "fixed": 0.005118646,
+              "other": 0.0098336823,
+              "reverse": 0.0138662235,
+              "optimal_fixed": 0.0044304131
+            },
+            "best_sine_squared": 0.2964833935,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  309,
+                  899
+                ],
+                "angle_degrees": 140.6817367772,
+                "predicted": 51.2959398059,
+                "observed": 41,
+                "opposite_prediction": 39.5322843993,
+                "opposite_angle_degrees": 148.6754433716
+              },
+              {
+                "keys": [
+                  74,
+                  1139
+                ],
+                "angle_degrees": 144.3570980527,
+                "predicted": 27.808191195,
+                "observed": 36,
+                "opposite_prediction": 41.3972611064,
+                "opposite_angle_degrees": 157.9476508208
+              }
+            ]
+          },
+          "0.5": {
+            "common_anchor_radius": 20.554719433,
+            "anchor_rms": 0.1479917934,
+            "own_rms_to_shell": 2.7410285965,
+            "other_rms_to_own": 2.7953182348,
+            "reverse_rms_to_own": 4.4445109293,
+            "correlation": 0.5486214898,
+            "mae_all_local": {
+              "own": [
+                2.3928392541,
+                1.6970990149
+              ],
+              "fixed": [
+                2.5434548034,
+                1.964609094
+              ],
+              "other": [
+                2.4889476994,
+                1.9148667606
+              ],
+              "reverse": [
+                3.2518804003,
+                2.4585086485
+              ]
+            },
+            "mse": {
+              "own": 0.0130882625,
+              "fixed": 0.0136051237,
+              "other": 0.0131805526,
+              "reverse": 0.0244693973,
+              "optimal_fixed": 0.0107348888
+            },
+            "best_sine_squared": 0.5426322686,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  309,
+                  899
+                ],
+                "angle_degrees": 139.9885321613,
+                "predicted": 47.4851222822,
+                "observed": 41,
+                "opposite_prediction": 39.2340714976,
+                "opposite_angle_degrees": 153.0345723933
+              },
+              {
+                "keys": [
+                  72,
+                  1139
+                ],
+                "angle_degrees": 141.1240612086,
+                "predicted": 27.7244263494,
+                "observed": 36,
+                "opposite_prediction": 38.9270628696,
+                "opposite_angle_degrees": 145.3838465188
+              }
+            ]
+          },
+          "0.75": {
+            "common_anchor_radius": 21.5890063141,
+            "anchor_rms": 0.1606444233,
+            "own_rms_to_shell": 3.4355335692,
+            "other_rms_to_own": 2.7304482143,
+            "reverse_rms_to_own": 5.2773514589,
+            "correlation": 0.7100206512,
+            "mae_all_local": {
+              "own": [
+                1.9838852312,
+                1.2997380102
+              ],
+              "fixed": [
+                2.431250828,
+                1.6540167232
+              ],
+              "other": [
+                2.0347491349,
+                1.4773536405
+              ],
+              "reverse": [
+                3.1690911731,
+                2.3206329995
+              ]
+            },
+            "mse": {
+              "own": 0.0151400552,
+              "fixed": 0.0218489847,
+              "other": 0.0145124074,
+              "reverse": 0.0367065774,
+              "optimal_fixed": 0.015228704
+            },
+            "best_sine_squared": 0.7438292629,
+            "held_error_sufficient": 0.0584678724,
+            "challenge": [
+              {
+                "keys": [
+                  318,
+                  899
+                ],
+                "angle_degrees": 155.5993730304,
+                "predicted": 49.6568918673,
+                "observed": 45,
+                "opposite_prediction": 45.2824880052,
+                "opposite_angle_degrees": 171.2604755404
+              },
+              {
+                "keys": [
+                  74,
+                  1092
+                ],
+                "angle_degrees": 158.8208995192,
+                "predicted": 30.1351225876,
+                "observed": 38,
+                "opposite_prediction": 39.3318131527,
+                "opposite_angle_degrees": 167.4579315759
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "manifest_sha256": "74d873e58f2edb1e7c263de43d7ddc32ce76d0c77cc1700c37ca51548cc8cacf",
+      "file_sha256": "37b053929b7047bd59cbb477b996016277959d4c562c5802fa2f88439654b138",
+      "teams": [
+        {
+          "panel": [
+            64,
+            727,
+            3259,
+            3919
+          ],
+          "local": [
+            {
+              "radius": 11,
+              "median_rms": [
+                1.2639105238,
+                6.4515989061,
+                8.0382850552
+              ],
+              "median_weakest_fraction": 0.1149009567,
+              "robust_one": 475,
+              "total": 5097
+            },
+            {
+              "radius": 22,
+              "median_rms": [
+                3.4172332671,
+                12.6498448488,
+                14.6465876598
+              ],
+              "median_weakest_fraction": 0.1553287849,
+              "robust_one": 5039,
+              "total": 5097
+            }
+          ],
+          "0.25": {
+            "common_anchor_radius": 38.6067474488,
+            "anchor_rms": 0.242348388,
+            "own_rms_to_shell": 6.5326963726,
+            "other_rms_to_own": 9.1757307295,
+            "reverse_rms_to_own": 7.8067919431,
+            "correlation": -0.3956856534,
+            "mae_all_local": {
+              "own": [
+                8.0680888434,
+                4.5518945849
+              ],
+              "fixed": [
+                4.8911874627,
+                3.7292598674
+              ],
+              "other": [
+                8.3864639656,
+                5.54811991
+              ],
+              "reverse": [
+                8.718918168,
+                5.6905749186
+              ]
+            },
+            "mse": {
+              "own": 0.0141296861,
+              "fixed": 0.0042506276,
+              "other": 0.0138988361,
+              "reverse": 0.0154249128,
+              "optimal_fixed": 0.0037882411
+            },
+            "best_sine_squared": 0.300290615,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  684,
+                  3183
+                ],
+                "angle_degrees": 135.7946731982,
+                "predicted": 101.7942935768,
+                "observed": 67,
+                "opposite_prediction": 55.9112394108,
+                "opposite_angle_degrees": 99.7433866524
+              },
+              {
+                "keys": [
+                  362,
+                  3502
+                ],
+                "angle_degrees": 137.1816361989,
+                "predicted": 56.853605412,
+                "observed": 71,
+                "opposite_prediction": 89.1728348659,
+                "opposite_angle_degrees": 145.0732232179
+              }
+            ]
+          },
+          "0.5": {
+            "common_anchor_radius": 39.7877582748,
+            "anchor_rms": 0.1990709464,
+            "own_rms_to_shell": 4.0978794349,
+            "other_rms_to_own": 6.0362353238,
+            "reverse_rms_to_own": 5.9935417242,
+            "correlation": -0.0483635568,
+            "mae_all_local": {
+              "own": [
+                4.7653714829,
+                2.833122817
+              ],
+              "fixed": [
+                4.2534045166,
+                2.893148733
+              ],
+              "other": [
+                4.7476598985,
+                3.2995915708
+              ],
+              "reverse": [
+                5.298585276,
+                3.5261962965
+              ]
+            },
+            "mse": {
+              "own": 0.0137170123,
+              "fixed": 0.0100752299,
+              "other": 0.0120236546,
+              "reverse": 0.0163104725,
+              "optimal_fixed": 0.0079392265
+            },
+            "best_sine_squared": 0.548700202,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  1606,
+                  2348
+                ],
+                "angle_degrees": 144.6476980389,
+                "predicted": 93.4337832456,
+                "observed": 81,
+                "opposite_prediction": 76.837415232,
+                "opposite_angle_degrees": 138.7814445188
+              },
+              {
+                "keys": [
+                  362,
+                  3541
+                ],
+                "angle_degrees": 147.0301756232,
+                "predicted": 59.341061601,
+                "observed": 73,
+                "opposite_prediction": 81.3652691943,
+                "opposite_angle_degrees": 149.9751584709
+              }
+            ]
+          },
+          "0.75": {
+            "common_anchor_radius": 41.796043781,
+            "anchor_rms": 0.1640824229,
+            "own_rms_to_shell": 3.8856013129,
+            "other_rms_to_own": 4.4804137288,
+            "reverse_rms_to_own": 5.7983253101,
+            "correlation": 0.3704105541,
+            "mae_all_local": {
+              "own": [
+                2.9979774332,
+                1.8328656865
+              ],
+              "fixed": [
+                3.7479201304,
+                2.1516211926
+              ],
+              "other": [
+                2.9551472098,
+                2.0146668547
+              ],
+              "reverse": [
+                3.8749933792,
+                2.4977919711
+              ]
+            },
+            "mse": {
+              "own": 0.0090445419,
+              "fixed": 0.0140891214,
+              "other": 0.0079440481,
+              "reverse": 0.0148791461,
+              "optimal_fixed": 0.0087586787
+            },
+            "best_sine_squared": 0.7509699699,
+            "held_error_sufficient": 0.2022792406,
+            "challenge": [
+              {
+                "keys": [
+                  1752,
+                  2348
+                ],
+                "angle_degrees": 159.7465605439,
+                "predicted": 98.5720728615,
+                "observed": 92,
+                "opposite_prediction": 94.7313806057,
+                "opposite_angle_degrees": 164.7052962096
+              },
+              {
+                "keys": [
+                  1590,
+                  3490
+                ],
+                "angle_degrees": 161.2408827671,
+                "predicted": 61.8900972546,
+                "observed": 73,
+                "opposite_prediction": 77.2906515522,
+                "opposite_angle_degrees": 146.7058085555
+              }
+            ]
+          }
+        },
+        {
+          "panel": [
+            288,
+            902,
+            3026,
+            3463
+          ],
+          "local": [
+            {
+              "radius": 11,
+              "median_rms": [
+                1.2642684857,
+                5.9701654653,
+                8.0910662439
+              ],
+              "median_weakest_fraction": 0.1149334987,
+              "robust_one": 466,
+              "total": 5097
+            },
+            {
+              "radius": 22,
+              "median_rms": [
+                3.3193080937,
+                11.3674215109,
+                14.9643187666
+              ],
+              "median_weakest_fraction": 0.1508776406,
+              "robust_one": 4738,
+              "total": 5097
+            }
+          ],
+          "0.25": {
+            "common_anchor_radius": 39.3285834962,
+            "anchor_rms": 0.242348388,
+            "own_rms_to_shell": 6.2014014957,
+            "other_rms_to_own": 9.0862302368,
+            "reverse_rms_to_own": 7.8543118284,
+            "correlation": -0.3840877046,
+            "mae_all_local": {
+              "own": [
+                7.8652821792,
+                4.7166939944
+              ],
+              "fixed": [
+                5.6850064263,
+                4.2088048883
+              ],
+              "other": [
+                8.3534092958,
+                5.6469397272
+              ],
+              "reverse": [
+                8.6772182804,
+                5.7670037913
+              ]
+            },
+            "mse": {
+              "own": 0.014739971,
+              "fixed": 0.0061994507,
+              "other": 0.0143133622,
+              "reverse": 0.0168953533,
+              "optimal_fixed": 0.0049419434
+            },
+            "best_sine_squared": 0.3029112016,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  1098,
+                  3456
+                ],
+                "angle_degrees": 130.9707933351,
+                "predicted": 99.7158728621,
+                "observed": 72,
+                "opposite_prediction": 68.5717300106,
+                "opposite_angle_degrees": 117.841764747
+              },
+              {
+                "keys": [
+                  761,
+                  2677
+                ],
+                "angle_degrees": 132.135886041,
+                "predicted": 59.8340683091,
+                "observed": 63,
+                "opposite_prediction": 84.586304943,
+                "opposite_angle_degrees": 130.7817557297
+              }
+            ]
+          },
+          "0.5": {
+            "common_anchor_radius": 40.2146423905,
+            "anchor_rms": 0.1990709464,
+            "own_rms_to_shell": 4.4882079753,
+            "other_rms_to_own": 5.9577787282,
+            "reverse_rms_to_own": 6.0983963502,
+            "correlation": -0.0049591612,
+            "mae_all_local": {
+              "own": [
+                4.5856702855,
+                2.949336862
+              ],
+              "fixed": [
+                4.696660949,
+                3.1936824027
+              ],
+              "other": [
+                5.0393193723,
+                3.533405926
+              ],
+              "reverse": [
+                5.5638176547,
+                3.6750682986
+              ]
+            },
+            "mse": {
+              "own": 0.0131273014,
+              "fixed": 0.0130441899,
+              "other": 0.0142721882,
+              "reverse": 0.0192625181,
+              "optimal_fixed": 0.0097315086
+            },
+            "best_sine_squared": 0.5544163349,
+            "held_error_sufficient": 0.0,
+            "challenge": [
+              {
+                "keys": [
+                  1098,
+                  3456
+                ],
+                "angle_degrees": 129.8253080702,
+                "predicted": 85.8897502935,
+                "observed": 72,
+                "opposite_prediction": 69.1361385051,
+                "opposite_angle_degrees": 120.4065016189
+              },
+              {
+                "keys": [
+                  714,
+                  2677
+                ],
+                "angle_degrees": 131.0329318223,
+                "predicted": 58.9669530096,
+                "observed": 62,
+                "opposite_prediction": 73.3741290668,
+                "opposite_angle_degrees": 127.7193117703
+              }
+            ]
+          },
+          "0.75": {
+            "common_anchor_radius": 41.9384110275,
+            "anchor_rms": 0.1640824229,
+            "own_rms_to_shell": 4.9080183123,
+            "other_rms_to_own": 4.4173374674,
+            "reverse_rms_to_own": 5.7757454149,
+            "correlation": 0.4025102362,
+            "mae_all_local": {
+              "own": [
+                3.136601989,
+                2.0122974747
+              ],
+              "fixed": [
+                3.9676715481,
+                2.3957613438
+              ],
+              "other": [
+                3.2732254476,
+                2.3199715198
+              ],
+              "reverse": [
+                4.0573186802,
+                2.5828694344
+              ]
+            },
+            "mse": {
+              "own": 0.0096605095,
+              "fixed": 0.0164410118,
+              "other": 0.0098711202,
+              "reverse": 0.0166862294,
+              "optimal_fixed": 0.010781549
+            },
+            "best_sine_squared": 0.7583567723,
+            "held_error_sufficient": 0.2414303542,
+            "challenge": [
+              {
+                "keys": [
+                  2348,
+                  2688
+                ],
+                "angle_degrees": 154.919806156,
+                "predicted": 91.6119895083,
+                "observed": 88,
+                "opposite_prediction": 95.309973553,
+                "opposite_angle_degrees": 162.5665565137
+              },
+              {
+                "keys": [
+                  784,
+                  2776
+                ],
+                "angle_degrees": 157.5461468402,
+                "predicted": 65.8244161763,
+                "observed": 74,
+                "opposite_prediction": 74.5331400444,
+                "opposite_angle_degrees": 161.115073159
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

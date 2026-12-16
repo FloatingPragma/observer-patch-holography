@@ -10,6 +10,12 @@
 
 The campaign covers six whole spheres and the radius 13,952 cut of Level 202. The seven receivers can compare the initial home loads of the named origins in their exchange table. The new primary pass writes its own history of exchanges and transfers. Use that history to compare repair laws. A journal that repeats the same initial readings under several laws cannot select one of them.
 
+## Holographic reconstruction
+
+[Result and limits](research/holography/README.md) · [All seven histories](research/holography/receivers/PREFIX.md) · [Surface replay](research/holography/receivers/SURFACE.md) · [Later repair outcomes](research/holography/receivers/LOADS.md) · [Three relative coordinates](research/holography/receivers/README.md) · [Clocks and expansion](research/holography/clocks/README.md) · [Entropy and area](research/holography/entropy/README.md)
+
+The surface replay recovers the recorded digests of all seven Level 202 journals, with 1,594,628,602 entries. The seven receivers share 152,773,440 origins. Their ordered contact records, extended by five exterior rings, recover all 1,069,414,080 first versions and supplier slots. Four rings leave four errors. Each receiver can retain its own count and three differences and recover all seven counts. The same comparisons permit a range from 2 to 837 local units between two fixed receivers. A physical ruler and a proper clock remain to be established.
+
 ## What the observers can distinguish
 
 **1 · Substrate.** All 49 ordered stock inputs preserve load and attain the pair minimum. The twenty odd-total inputs have two equally likely placements. The strict comparisons lower the squared load sum by two. Reversing two overlapping offers changes the final load distribution for 216 of 343 labelled triples. The priority order matters. On the twelve-port cell the [three slow directions](SPEC.md#cell) follow for an independent unit-rate comparison. A sealed sweep does not conserve that subspace.
@@ -58,4 +64,4 @@ python -m pytest -q model/candidate_laws/reciprocal_seam_v5/test_instrument.py m
 
 The default checks the [local instrument](checks.py), including 637 joint columns and 904,320 detector probabilities. The complete check also verifies [the four cohorts](spheres.py), the home journal digests and exact marginal calculations. Matrix comparisons use absolute tolerance 2 × 10⁻¹¹. Receipts round numerical predictions to eleven decimal places. The [LDC](https://github.com/muellerberndt/large-defect-collider) is the simulation source. Add `--collider DIR` to compare its level1 through level4 directories, each containing `rows.u8`, `visits.u8` and `electric.i8`. Add `--mounted` to authenticate the external preparation manifests. Both external comparisons are optional. The standard replay reads only repository files.
 
-The [scorecard](SCORECARD.md) covers the measured cell checks, the sharp seam law and the conditional band test. Empty cells have no assessment. The reference, v4 and Interval Echo retain their own evidence. The OpenWave pin is unchanged.
+The [scorecard](SCORECARD.md) covers 20 assessments, including the cell and seam tests, observer agreement, the slow band and all six gravity premises. Empty cells have no assessment. The reference, v4 and Interval Echo retain their own evidence. The OpenWave pin is unchanged.

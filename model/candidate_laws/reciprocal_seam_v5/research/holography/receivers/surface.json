@@ -1,0 +1,252 @@
+{
+  "manifest_sha256": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "inputs": {
+    "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+    "source": "3a599b0734dccb36c7b883f4596f3f28225eeebbaa343ae7e8cdcb4375cf5387",
+    "index": "d7316ea2ecbf8d4510526cdd65c90b686463aafa0a72c995753947d60b63e8c6",
+    "raw": {
+      "keys.u64": "f0e2c9eb4a57bc1eeaf8e2d39535f0c630fc4bcbd63b617517f0b904e1801303",
+      "neighbors.u32": "eb20fa7fe9ba891c9a123d922404cbcbad99e397b674246357af1acabec516e6",
+      "electric.i8": "fb864713c60c367f727ae36c9015b323b156314a8e82233538faaeac591b47ad"
+    }
+  },
+  "receivers": [
+    1597151118,
+    1597151106,
+    1597151119,
+    1597151113,
+    1565594273,
+    1565594284,
+    1565594275
+  ],
+  "plan": "0f9ca1266169641e9e0667b7c541cfe23c2f26a7df0b81adc86aac0e8275d45d",
+  "results": {
+    "rows": 152773440,
+    "interface": 26745,
+    "inner_edges": 201848905,
+    "open_slots": 39506,
+    "panels": [
+      [
+        {
+          "boundary": false,
+          "version_errors": 759,
+          "port_errors": 0,
+          "interior_either": 191,
+          "unreachable": 0,
+          "max_finite_delay": 14,
+          "first_error": 1360156676,
+          "positive_minima": 497,
+          "outside_supplied_first": 497
+        },
+        {
+          "boundary": true,
+          "version_errors": 0,
+          "port_errors": 0,
+          "interior_either": 0,
+          "unreachable": 0,
+          "max_finite_delay": 0,
+          "first_error": -1,
+          "positive_minima": 497,
+          "outside_supplied_first": 497
+        }
+      ],
+      [
+        {
+          "boundary": false,
+          "version_errors": 759,
+          "port_errors": 0,
+          "interior_either": 191,
+          "unreachable": 0,
+          "max_finite_delay": 14,
+          "first_error": 1360156676,
+          "positive_minima": 497,
+          "outside_supplied_first": 497
+        },
+        {
+          "boundary": true,
+          "version_errors": 0,
+          "port_errors": 0,
+          "interior_either": 0,
+          "unreachable": 0,
+          "max_finite_delay": 0,
+          "first_error": -1,
+          "positive_minima": 497,
+          "outside_supplied_first": 497
+        }
+      ],
+      [
+        {
+          "boundary": false,
+          "version_errors": 759,
+          "port_errors": 0,
+          "interior_either": 191,
+          "unreachable": 0,
+          "max_finite_delay": 14,
+          "first_error": 1360156676,
+          "positive_minima": 497,
+          "outside_supplied_first": 497
+        },
+        {
+          "boundary": true,
+          "version_errors": 0,
+          "port_errors": 0,
+          "interior_either": 0,
+          "unreachable": 0,
+          "max_finite_delay": 0,
+          "first_error": -1,
+          "positive_minima": 497,
+          "outside_supplied_first": 497
+        }
+      ],
+      [
+        {
+          "boundary": false,
+          "version_errors": 759,
+          "port_errors": 0,
+          "interior_either": 191,
+          "unreachable": 0,
+          "max_finite_delay": 14,
+          "first_error": 1360156676,
+          "positive_minima": 497,
+          "outside_supplied_first": 497
+        },
+        {
+          "boundary": true,
+          "version_errors": 0,
+          "port_errors": 0,
+          "interior_either": 0,
+          "unreachable": 0,
+          "max_finite_delay": 0,
+          "first_error": -1,
+          "positive_minima": 497,
+          "outside_supplied_first": 497
+        }
+      ],
+      [
+        {
+          "boundary": false,
+          "version_errors": 0,
+          "port_errors": 0,
+          "interior_either": 0,
+          "unreachable": 0,
+          "max_finite_delay": 0,
+          "first_error": -1,
+          "positive_minima": 0,
+          "outside_supplied_first": 0
+        },
+        {
+          "boundary": true,
+          "version_errors": 0,
+          "port_errors": 0,
+          "interior_either": 0,
+          "unreachable": 0,
+          "max_finite_delay": 0,
+          "first_error": -1,
+          "positive_minima": 0,
+          "outside_supplied_first": 0
+        }
+      ],
+      [
+        {
+          "boundary": false,
+          "version_errors": 0,
+          "port_errors": 0,
+          "interior_either": 0,
+          "unreachable": 0,
+          "max_finite_delay": 0,
+          "first_error": -1,
+          "positive_minima": 0,
+          "outside_supplied_first": 0
+        },
+        {
+          "boundary": true,
+          "version_errors": 0,
+          "port_errors": 0,
+          "interior_either": 0,
+          "unreachable": 0,
+          "max_finite_delay": 0,
+          "first_error": -1,
+          "positive_minima": 0,
+          "outside_supplied_first": 0
+        }
+      ],
+      [
+        {
+          "boundary": false,
+          "version_errors": 0,
+          "port_errors": 0,
+          "interior_either": 0,
+          "unreachable": 0,
+          "max_finite_delay": 0,
+          "first_error": -1,
+          "positive_minima": 0,
+          "outside_supplied_first": 0
+        },
+        {
+          "boundary": true,
+          "version_errors": 0,
+          "port_errors": 0,
+          "interior_either": 0,
+          "unreachable": 0,
+          "max_finite_delay": 0,
+          "first_error": -1,
+          "positive_minima": 0,
+          "outside_supplied_first": 0
+        }
+      ]
+    ],
+    "anonymous": [
+      [
+        3486,
+        695,
+        13327776
+      ],
+      [
+        9249818,
+        5098121,
+        1586632
+      ],
+      [
+        119843281,
+        112671678,
+        37884
+      ],
+      [
+        150785138,
+        150167388,
+        2904
+      ],
+      [
+        152647416,
+        152595486,
+        238
+      ],
+      [
+        152766909,
+        152763131,
+        21
+      ],
+      [
+        152773220,
+        152773039,
+        6
+      ],
+      [
+        152773434,
+        152773428,
+        2
+      ],
+      [
+        152773439,
+        152773438,
+        2
+      ],
+      [
+        152773440,
+        152773440,
+        1
+      ]
+    ],
+    "residual_sample": []
+  }
+}

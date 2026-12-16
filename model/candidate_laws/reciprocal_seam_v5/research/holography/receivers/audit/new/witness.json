@@ -1,0 +1,189 @@
+{
+  "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "target": 1986912345,
+  "panels": [
+    {
+      "width": 0,
+      "exterior": 0,
+      "returns": 1,
+      "minimum_excess": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "only_origin": 1986913062,
+      "distance": 1,
+      "first_versions": [
+        10011,
+        10010,
+        10012,
+        10012
+      ]
+    },
+    {
+      "width": 4,
+      "exterior": 11,
+      "returns": 1,
+      "minimum_excess": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "only_origin": 1986913062,
+      "distance": 1,
+      "first_versions": [
+        10011,
+        10010,
+        10012,
+        10012
+      ]
+    },
+    {
+      "width": 5,
+      "exterior": 56,
+      "returns": 8,
+      "minimum_excess": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "root": 1597151118,
+      "first": 0,
+      "version": 10010,
+      "join": 1986912496,
+      "prefix": 10000,
+      "last_segment": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "heights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "all_slots_sha256": "5cc18a72d98f5756a0c1346fd3ec379ed54dd57ab058a77c723104526af668c4"
+    },
+    {
+      "root": 1597151106,
+      "first": 0,
+      "version": 10009,
+      "join": 1986912496,
+      "prefix": 9999,
+      "last_segment": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "heights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "all_slots_sha256": "ab906a181aa12c02faa3618a9438b7ab5ba455d3067e6fd07236287a38770392"
+    },
+    {
+      "root": 1597151119,
+      "first": 1,
+      "version": 10011,
+      "join": 1986912496,
+      "prefix": 10001,
+      "last_segment": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "heights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "all_slots_sha256": "0e5f5f4f7b75f6a96264dbcc038dda8a9b7cb64562025fb9053ae2c75e28d813"
+    },
+    {
+      "root": 1597151113,
+      "first": 0,
+      "version": 10011,
+      "join": 1986912496,
+      "prefix": 10001,
+      "last_segment": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "heights": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "all_slots_sha256": "fe2b725cf8394975f599ea882f8655bab25a256c4bc816556ecafd6213ba710b"
+    }
+  ]
+}
