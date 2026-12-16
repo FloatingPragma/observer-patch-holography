@@ -12,7 +12,7 @@ from . import terminal, trails
 
 
 def prepare(h, j):
-    """Offer one incident move to each double. No repeat until success."""
+    """Offer one incident move to each double. Each selected offer is made once."""
     path = h.paths[j]
     edges = [(h.visits[k].left, h.visits[k].right) for k in path]
     tree = nx.Graph(edges)
@@ -63,7 +63,7 @@ def prepare(h, j):
     index = sector.words.index(two[0])
     if not index or sector.fluxes[index] != two[1]:
         raise ArithmeticError("Not a common exterior")
-    return sector, index, p, paid-start
+    return sector, index, 2**(-len(cuts)), paid-start
 
 
 def observe(level):

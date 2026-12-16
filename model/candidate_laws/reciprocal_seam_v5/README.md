@@ -24,6 +24,8 @@ On [prepared release trees](research/surface/README.md) the two directed first a
 
 With the guides and exterior calibrated, [two ballot orders](research/surface/INVERSE.md) suffice for the leaves to predict every one-lower reading on those four trees. One order admits different stationary mixtures with identical terminal frequencies. The comparison fixes the number of lowers and cannot measure a common rest price.
 
+For [births on these trees](research/surface/formation/README.md) one order suffices to predict the electric and switching work. On replicas of the four whole spheres, [212 of 239 strict contacts](research/surface/formation/TRAILS.md) admit a direct comparison of the two birth orientations after the pass. The others need an extra operation. The [cost of travel](research/surface/formation/MOTION.md) depends on the prepared field.
+
 ## Four complete spheres
 
 The [source archive and manifest digests](preparations.json) identify the preparations from `20261203-electric-seams-v1`, seed 2026120113. The [v5 replay](spheres.json) uses one primary pass and sharp electric shot zero under `20261216-recorded-seam-v5`. It reuses the enrollment, priorities and initial home loads. The terminal outcomes come from v5. Every owner, abstention and appointment outcome contributes. This is a small-sphere check separate from any Level 202 simulation.

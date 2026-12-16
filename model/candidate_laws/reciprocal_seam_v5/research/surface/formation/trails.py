@@ -25,6 +25,18 @@ def manifest(name):
     return doc
 
 
+def length_bounds(name):
+    """All owners including any halo. Each odd exchange moves exactly one single."""
+    counts = manifest(name)["summary"]
+    # Moved members reported by the core require distinct exchanges anywhere.
+    # At least one exchange per moved original cannot belong to a formed path.
+    lower = counts["all_strict"] + counts["mobile_birth"]
+    upper = counts["all_strict"] + counts["all_exchanges"] - counts["mobile_home"]
+    if lower > upper:
+        raise ArithmeticError("More moved singles than exchanges")
+    return lower, upper
+
+
 @dataclass(frozen=True)
 class Visit:
     left: int
@@ -189,4 +201,5 @@ def fixed_pair():
 if __name__ == "__main__":
     for size in range(1, 5):
         print(summary(size), flush=True)
+    print(archive.SLICE, length_bounds(archive.SLICE))
     print(fixed_pair())

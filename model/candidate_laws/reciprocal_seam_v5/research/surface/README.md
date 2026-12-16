@@ -14,6 +14,14 @@ resolve a stronger question. The leaf frequencies determine
 every single-lower comparison on the chosen exterior, even
 when an individual order cannot distinguish two preparations.
 
+For a [strict birth on one unknown link](formation/README.md)
+one order suffices on these guides. The same readers can
+predict the work of changing the active links. On the four
+whole spheres the [formation trails](formation/TRAILS.md)
+specify which fields a replica must keep coherent. A
+[motion control](formation/MOTION.md) shows how a supplied
+electric background can pay for long flights.
+
 [Protocol](PLAN.md) · [Inference](decode.py) · [Preparations and
 tests](leaves.py) · [Controls](test_surface.py) · [Counting
 identities](Leaves.lean) · [v5 instruments](../../SPEC.md)
