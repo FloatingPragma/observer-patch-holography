@@ -12,6 +12,13 @@ to that signal passes the same tests and leaves the
 [Recoil calculation](RECOIL.md) · [Travel test](MOTION.md) ·
 [Free propagation and controls](TRAVEL.md)
 
+In the [two-sheet comparison](sheets/README.md) each
+receiver recovers a hidden separation from colour
+returns. Two moving work readings predict the debit at
+rest. A [delay reconstruction](sheets/echo.py) predicts
+eight reserved readings across the separation. A planar
+model with enough internal modes gives the same records.
+
 In the [localized release](packet/README.md) each
 bank pays through a separate neutral store. Work at
 two pitches predicts the third debit and the signed
