@@ -4,7 +4,9 @@ Use the [paired survey](../../../../openwave/row_26/paired_screen.md)
 and [enrolled patch](../../../../openwave/row_26/screen_patch.py).
 An exploratory enumeration gave 855 components for a single
 moving end and one component with both kinds of steps.
-There are 1011 positions with all 14 neighbours. No
+The pilot mistook the 1011 positions of degree 14 for
+complete neighbourhoods. Counting four single and twelve
+paired alternatives gives degree 16 at 933 positions. No
 position keeps a full neighbourhood to radius two.
 
 ## Test a declared extension
