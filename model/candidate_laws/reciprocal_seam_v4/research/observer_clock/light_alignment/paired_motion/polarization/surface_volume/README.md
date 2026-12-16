@@ -26,6 +26,13 @@ three-dimensional free limit. A flat matching at the same
 cost fails the reserved comparison. Which pairing the actual
 records select remains open.
 
+The [registered refinement](registered/README.md) keeps
+all the visible pairs with unequal endpoint frequencies.
+It proves a sharp limiting rest response on the irregular
+cuts and predicts local motion between three pairs of
+bookings. The tested finite windows still show leakage.
+The finer registration remains a design hypothesis.
+
 ## What is actually measured?
 
 Use Level 202, radius 3000, run `20261203-electric-seams-v1`,
