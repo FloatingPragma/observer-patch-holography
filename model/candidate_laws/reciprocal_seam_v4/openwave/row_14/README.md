@@ -1,5 +1,7 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+[The neutral centre stays positive on average](../row_15/released_order.md) in two windows through 600 sweeps. The reading two links away stays negative across the tested launches, even when the two groups exchange their order in the duration comparison.
+
 **[Compare the companion's work](../row_15/rest_binding.md)** before using the prepared charge profiles to infer an ordering. Switching the last contact changes the gap. All 30 tested time origins miss both conditional mass targets.
 
 [The same three-phase comparison](../row_13/low_return.md) detects a return at 135 sweeps for the mobile neutral and positive preparations. The test uses a reference for each guide. The ambiguity over the rim and the ordering of the two rest energies remains.

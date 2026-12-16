@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+[One end holder at two stops](released_order.md) predicts which released group has the larger duration response. Opposite orderings survive matching the initial charge, position and exchange reports and the conserved symmetry weight. A rest comparison needs an independent way to account for preparation and motion.
+
 **[Two external mass ratios](mass_ratios.md)** give a difference test before any conversion to seconds. The [measured companion work](rest_binding.md) leaves discrepancies for both lower assignments. A [comparison at fixed inventory](rest_fringe.md) resolves two relative stationary gaps on a separate guide. Neither supplies two absolute masses. [Level 202 measurements](../rest_reference/mass_table.md)
 
 [Energy and momentum on the neutral moving family](../row_26/stress_motion.md) predict its ordered contact response for any tag count. The square of the proposed relativistic mass varies with the launch even after adding a common stock price. This excludes one weighing method on those modes.

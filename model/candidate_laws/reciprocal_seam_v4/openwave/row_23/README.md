@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+[Two electric patterns](scale_action.md) recover the exchange and electric coefficients on the supplied guide and predict a third return. A [second moving charge](scale_action_pair.md) tests a term invisible with one charge. The physical scale and threshold remain open.
+
 **[Two ordered exchanges](ordered_clock.md)** predict a third local response and exclude a clock proportional to conserved exchange on the specified algebra. A [magnetic comparison](moment_test.md) separates the supplied guide's spin response from the precision needed for the electron anomaly.
 
 **[One exchange coefficient](mixed_probe.md)** predicts [held three-mark readings](three_wave.md). A control changes only triples and fails that comparison. The colour pilots cannot see a change of electric strength at zero flux. Use the [charged comparison](flow_vertex.md) for that question.
