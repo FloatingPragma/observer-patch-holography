@@ -19,16 +19,16 @@ def ports(edges, weights, price):
 
 def taps(j, v):
     """Evolve the actual record amplitudes twice, with no price estimate in the drive."""
-    drive = bmat([[None, j.T], [j, None]], format="csr")
+    drive = bmat([[None, j.conj().T], [j, None]], format="csr")
     incoming = np.r_[v, np.zeros(j.shape[0])]
     a = expm_multiply(-2j*drive, incoming)
     b = expm_multiply(-2j*drive, a)
     return [float(np.sum(abs(x[len(v):])**2)) for x in (a, b)]
 
 
-def bank(home, rates):
+def bank(home, rates, stream=0):
     n = 2**23
-    rng = np.random.default_rng([2026120202, home])
+    rng = np.random.default_rng([2026120202, home, stream])
     two = int(rng.binomial(n, rates[0]))
     predicted = reader.line(two, n, .0025)
     four = int(rng.binomial(n, rates[1]))

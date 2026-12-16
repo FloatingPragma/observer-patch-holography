@@ -17,6 +17,10 @@ keeps the same one-charge line and tests two different
 exchange laws. A [rotation test](assignment/SPIN.md)
 bounds what a sharp placement can do.
 
+The [current comparison](current/README.md) changes
+the generator and uses only charge phases to probe
+the angular response of the lowest paid pair.
+
 ## What do the two homes have in common?
 
 Use Level 202 radius 3000 of `20261203-electric-seams-v1`,
