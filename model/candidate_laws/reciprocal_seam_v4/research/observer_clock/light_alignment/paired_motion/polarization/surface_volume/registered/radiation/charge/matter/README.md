@@ -11,6 +11,12 @@ large three-dimensional volume remains open.
 [Reserved comparisons](PLAN.md) · [Surface reconstruction](PLANE.md) ·
 [Many-body proof and clock test](BOX.md) · [Tests](test_matter.py)
 
+The [motion experiment](flight/README.md) follows the
+same transfer to a displaced surface pattern. Its electric
+reading changes with direction. On small rings the inertia
+inferred from a weak drive disagrees with the resting work.
+The discrepancy changes sign with the available directions.
+
 ## What changes in the model?
 
 The [positive exchange](../BOUND.md) gives too little energy
