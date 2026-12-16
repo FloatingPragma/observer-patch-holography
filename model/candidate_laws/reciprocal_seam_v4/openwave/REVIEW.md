@@ -2,6 +2,8 @@
 
 16 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L131) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**16 December · What does a balanced pulse establish?** [Two early increments](row_26/balanced_signal.md) calibrate the response. [Power readings](row_26/face_variation.md) test the action derivative. [Two clocks](row_27/wake_clock.md) separate detuning from a common change of duration. [A neutral reference](row_13/neutral_gap.md) checks which gaps are vacant. [Two launches](row_23/star_memory.md) test delayed transfer at fixed coupling. No grade changes.
+
 **16 December · Can two receivers measure a silent source?** [Eleven charges](row_26/silent_stars.md) are distinguishable on repeated copies. [Three count means](row_26/star_price.md) recover an electric energy even for mixtures of the eight silent patterns. [One free matching](row_13/star_release.md) tests separation at the minimum price. The physical stress and binding comparisons remain open.
 
 **16 December · Two additional local Partials.** [Two optical rulers](row_21/fringes.md) resolve reciprocal contraction in the long-wave regime. [Three receivers](row_29/README.md) distinguish propagation with magnetic memory from a control that matches all three fronts. Both comparisons use declared calibrations. Neither enters the submission count.

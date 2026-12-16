@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+[Two starting placements](star_memory.md) let a receiver test the full two-dimensional intermediate response under a fixed extra unitary. Intermediate placements change the frequency response even at fixed coupling. The onset of running still needs an independent scale.
+
 [Two free visits](free_payment.md) transfer a charge with certainty at three different field costs. The [free return](../row_26/free_return.md) tests the same price convention after both pairs reverse. The transfer rate alone misses the sign.
 
 [Two readings at Q](integer_probe.md) predict a change in the hop rate at C after the field stops. [Two material contacts](../row_26/paired_work.md) distinguish opposite signs of field work at equal pulse energy. Each uses its own local comparison.

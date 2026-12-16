@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+[At any age](charged_floor.md), choosing fairly between two stops one sweep apart gives an electrically exposed opening with probability above 11% on N and 8% on P. [A local charge return](neutral_gap.md) tests whether the exposed seat at the first outward transfer is vacant. An opening alone does not establish permanent separation.
+
 [The four neutral stars](star_release.md) minimize the electric price. In the first matching the exchange can pay for a gap with probability .499996. This tests the proposed price argument for binding.
 
 [Three local colour measurements](pair_tags.md) always give distinct names on the confirmed openings. Copying an internal record breaks the rule on one third of successes. The [cost of reconnecting the companion](../row_15/contact_work.md) still leaves the binding threshold open.
