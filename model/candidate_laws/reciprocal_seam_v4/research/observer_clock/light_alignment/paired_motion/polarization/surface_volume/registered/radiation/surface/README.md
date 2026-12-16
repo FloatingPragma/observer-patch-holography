@@ -15,6 +15,11 @@ Both have a line in the vacuum. These results concern
 a charge held after delivery, with a prescribed free
 charge factor. They give no lifetime for a moving charge.
 
+The [owner charge test](../charge/README.md) adds signed
+transfers between layers. Two readers separate stored field
+energy from the cost of delivery. The lowest coupled branch
+fails the common rest and recoil test on that construction.
+
 [Settings](PLAN.md) · [Surface memory and depth](MEMORY.md) ·
 [Continuum comparison](SLAB.md) · [One live transfer](LIVE.md) ·
 [Distant charge readers](PANELS.md) ·

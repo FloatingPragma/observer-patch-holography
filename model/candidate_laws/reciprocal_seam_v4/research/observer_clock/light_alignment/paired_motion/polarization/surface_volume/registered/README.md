@@ -15,6 +15,7 @@ limiting values.
 [Comparison without a shared clock](RATIO.md) ·
 [Field wake on delivery](radiation/README.md) ·
 [Surface memory and thermal stability](radiation/surface/README.md) ·
+[Charge transfer through depth](radiation/charge/README.md) ·
 [Scalar identities](Registered.lean)
 
 ## 1 · What changed?
@@ -165,7 +166,11 @@ costs can hide [different stability](radiation/EXTERIOR.md).
 The [surface memory](radiation/surface/MEMORY.md) reproduces
 the layered field seen at both gates. A thermal background
 removes the line on one [flat extension](radiation/surface/LINE.md)
-and preserves it on the layered control. An electron assignment
+and preserves it on the layered control. On a separate
+[owner graph with depth links](radiation/charge/README.md)
+the field cost of one lower is measurable. Even with
+both wave polarizations the [coupled ground bound](radiation/charge/BOUND.md)
+is too low for the required recoil. An electron assignment
 needs the physical species comparisons. This is a model
 frequency, with no electron mass in physical units.
 
@@ -177,7 +182,9 @@ m=model.candidate_laws.reciprocal_seam_v4.research.observer_clock.light_alignmen
 for part in residual threshold predict observe turns release pulse single finite ratio \
     radiation.bounds radiation.experiment radiation.hold radiation.exterior radiation.strokes \
     radiation.surface.certificate radiation.surface.returns radiation.surface.memory \
-    radiation.surface.slab radiation.surface.live radiation.surface.panels
+    radiation.surface.slab radiation.surface.live radiation.surface.panels \
+    radiation.charge.transport radiation.charge.isolate radiation.charge.train \
+    radiation.charge.release radiation.charge.modes
 do
   python -B -W error -m "$m.$part" || exit 1
 done
