@@ -1,5 +1,7 @@
 # Row 23 · Does the measured interaction run with scale?
 
+A neutral clock can show the [same phase shift under two proposed couplings](q_neutral_action.md). Their electric fluctuations distinguish them. A common rate and a calibration of momentum transfer remain open.
+
 [Fifty-four signs](../row_26/q_quadratic.md) and one calibration predict
 840 hop rates on the eleven-home tree. An [electric circulation](../row_26/q_shape.md)
 tests the dependence of the price on frequency if the same contact

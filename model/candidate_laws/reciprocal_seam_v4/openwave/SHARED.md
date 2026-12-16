@@ -1,5 +1,7 @@
 # Which readings constrain one v4 rule?
 
+**Which tests share a calibration?** [Reverse pulses](row_27/q_reciprocal.md) and [signed phase controls](row_26/q_strip.md) give the same relative kinetic coefficient. [A clock coupled to the field](row_23/q_neutral_action.md) can change the cost without changing the phase reading. In the [matter test](row_13/meeting_sign.md) two holders certify a colour correlation, but the [first price difference](row_13/meeting_price.md) largely disappears one visit later. A rest energy still needs an independent reference.
+
 **Must the repair change?** [The registered field updates](row_26/q_strokes.md)
 admit a nonnegative generator for each part and a conserved centred
 energy at full writes. The [stationary oscillator test](row_26/q_cross_cost.md)

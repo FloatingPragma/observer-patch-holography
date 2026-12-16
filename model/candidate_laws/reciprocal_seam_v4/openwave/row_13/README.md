@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+Two incoming holders [detect colour entanglement](meeting_sign.md) across the prepared groups using all attempts. On the [selected encounters](meeting_price.md) less than five percent of the first price difference survives the next switch. Binding against freely separating fragments remains open.
+
 [Two local contacts](flank_work.md) predict the cost of [widening two
 gaps](fragment_work.md). For eight visits the price rises on N and falls
 on P. The preparation pays for the initial separation. The threshold
