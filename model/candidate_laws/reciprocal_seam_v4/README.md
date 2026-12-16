@@ -58,7 +58,7 @@
 
 [Law and derivation](SPEC.md) · [Terminal predictions](readings.json) · [Gauge comparison](GAUGE.md) · [One-cell tests](CELL.md) · [Scorecard](SCORECARD.md) · [Candidate index](../CANDIDATE.md)
 
-**Reciprocal Seam v4 is the lead research candidate.** [Reciprocal Seam (v3)](../reciprocal_seam/README.md) remains the active reference for the papers, websites and published experimental results.
+**[Reciprocal Seam v5](../reciprocal_seam_v5/README.md) is the lead research candidate.** [Reciprocal Seam (v3)](../reciprocal_seam/README.md) remains the active reference for the papers, websites and published experimental results.
 
 **[Four collective motions beat the independent split price](openwave/row_13/steady_floor.md)** on ten occupied holders. Every combination retains [three simultaneous pair signals](openwave/row_13/low_four.md). An [endpoint clock](openwave/row_15/one_receiver.md) predicts a later charge comparison on the two lowest lines. [Row 13 has a partial forecast](openwave/row_13/REVIEW.md). The labels still do not separate two persistent species.
 

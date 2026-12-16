@@ -32,6 +32,9 @@ READOUTS = {
                             "appointments/37/sharp_home", None),
     "reciprocal_seam": ("Boundary-certified productive local journal versions at the central observer of the Level 202 archive",
                         "model/candidate_laws/reciprocal_seam/runs/level202-central.json", "last_exact_version", None),
+    "reciprocal_seam_v5": ("Probability of label 5 at observer 0 after the strict 16–12 offer, the recorded 0–16 tie "
+                           "and two free contacts on the prepared Level 1 path",
+                           "model/candidate_laws/reciprocal_seam_v5/readings.json", "strict_source/2/after_both_offers", None),
     "reciprocal_seam_v4": ("Predicted probability that observer 16 receives the negative stock from 0 after two matched "
                            "records on the isolated contact, with 12 holding a neutral upper",
                            "model/candidate_laws/reciprocal_seam_v4/readings.json", "biased_transfer", None),

@@ -1,0 +1,33 @@
+{
+  "FT-SEAM": {
+    "status": "demonstrated",
+    "note": "On a blank primary seam the two sharp reports conserve the total. Each odd total has a fresh independent fair bit selecting the nearest integer pair. Reversing the ends complements this bit. Every strict input lowers the quadratic sum by two. The analytic formula holds for every integer incoming flux. The replay checks 49 ordered stock inputs at each of 13 fields. This is local balancing under the declared work provision. A complete pass can leave strict pairs.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary",
+      "model/candidate_laws/reciprocal_seam_v5/dynamics.py",
+      "model/candidate_laws/reciprocal_seam_v5/checks.py",
+      "model/candidate_laws/reciprocal_seam_v5/readings.json",
+      "model/candidate_laws/reciprocal_seam_v5/test_instrument.py",
+      "Lean/ObserverPatchHolography/DirectedSeamRepair.lean"
+    ],
+    "full_credit": {
+      "kind": "construction",
+      "scope": "Sharp ordered inputs of the blank primary seam, with access to the declared work supply.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/checks.py"
+    },
+    "show_evidence_on_scorecard": true,
+    "scorecard_summary": "All 49 ordered inputs attain the pair minimum. Twenty odd totals give fair placements. A strict write lowers the squared load sum by two."
+  },
+  "FT-BAND": {
+    "status": "partial",
+    "note": "The 924 balanced words on the twelve-port cell span the three projected directions. Summing the actual primary drift under independent unit attempts gives minus half the Laplacian, with explicit Gram projector G/4. The rate experiment is supplied. An ordered cell sweep leaks from the band and the sealed gateway order gives no independent unit-rate dynamics.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/SPEC.md#cell",
+      "model/candidate_laws/reciprocal_seam_v5/checks.py",
+      "model/candidate_laws/reciprocal_seam_v5/readings.json",
+      "Lean/Screen/PortGramRepairBand.lean"
+    ],
+    "show_evidence_on_scorecard": true,
+    "scorecard_summary": "Independent unit attempts give the three slow directions on 924 balanced words. The sealed schedule supplies different exposures."
+  }
+}

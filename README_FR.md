@@ -160,8 +160,9 @@ La recherche poursuit trois objectifs.
    locale, suivie par chaque observateur, doit produire tout ce que les
    observateurs enregistrent : une histoire partagée, les règles de la mesure
    quantique, les forces du Modèle standard et la gravitation. La
-   [loi de la couture réciproque](model/candidate_laws/reciprocal_seam/README.md)
-   est la candidate en tête, et chaque loi candidate est testée face aux mêmes
+   [couture réciproque v5](model/candidate_laws/reciprocal_seam_v5/README.md)
+   est la principale candidate à l’étude. La [v3](model/candidate_laws/reciprocal_seam/README.md)
+   sert de référence. Chaque loi candidate est testée selon les mêmes
    exigences dans les
    [fiches d’évaluation des candidates](model/candidate_laws/CANDIDATE.md)
    (en anglais).
@@ -174,7 +175,7 @@ La recherche poursuit trois objectifs.
    [tableau du Modèle standard](https://ldc.floatingpragma.ai/standard-model.html)
    (en anglais) donne l’état de chaque particule, et le
    [tableau v4](https://ldc.floatingpragma.ai/v4/standard-model.html) (en
-   anglais) son état pour le candidat principal de la recherche.
+   anglais) son état pour cette version de la loi.
 3. **Évaluer les 31 critères d’OpenWave.**
    [OpenWave](https://github.com/openwave-labs/openwave) est un simulateur de
    physique open source qui fait tourner côte à côte des modèles candidats de

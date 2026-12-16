@@ -141,7 +141,7 @@ We investigate how different repair rules shape the quantum fields and
 spacetime geometries that observers reconstruct from their shared records.
 
 - **[Reciprocal Seam (v3)](model/candidate_laws/reciprocal_seam/README.md) is the active reference** described in the papers and on the project websites.
-- **[Reciprocal Seam v4](model/candidate_laws/reciprocal_seam_v4/README.md) is the lead research candidate.** We are testing whether keeping equally valid repair choices coherent lets observers follow a moving excitation after its source stops.
+- **[Reciprocal Seam v5](model/candidate_laws/reciprocal_seam_v5/README.md) is the lead research candidate.** Each tie records a fair placement and both ends measure the electric transfer. The [v4 comparison](model/candidate_laws/reciprocal_seam_v4/README.md) tests the effect of keeping the original placement during primary repair.
 
 The research has three goals.
 
@@ -158,7 +158,7 @@ The research has three goals.
    [Standard Model table](https://ldc.floatingpragma.ai/standard-model.html)
    gives the status of each particle, and the
    [v4 table](https://ldc.floatingpragma.ai/v4/standard-model.html) its status
-   on the lead candidate.
+   in the v4 comparison.
 3. **Assessing the 31 OpenWave criteria.**
    [OpenWave](https://github.com/openwave-labs/openwave) is an open-source
    physics simulator that runs candidate models of fundamental physics side by
