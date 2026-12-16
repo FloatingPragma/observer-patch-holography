@@ -1,7 +1,7 @@
 """Blind signs across a sky. Can one observer separate two independent response gains?"""
 
 import json
-from math import pi
+from math import fsum, pi
 from pathlib import Path
 
 import numpy as np
@@ -44,8 +44,13 @@ def sky(width, n, r, rate=signs.guide.RATE, shift=0, epoch=0.5):
     moved = np.diff(u) / 2
 
     def read(weights):
-        chance = weights @ p
-        return dict(agreement=chance, power=pi / 2 * float(signs.read(n, c, chance)))
+        # The calibrated angular laws have unit mass. Average the measured
+        # excess first: rounding the half baseline before subtraction can
+        # amplify one rounding error by n²/c² and produce negative power.
+        if abs(fsum(weights) - 1.0) > 1e-13:
+            raise ValueError("angular probabilities must sum to one")
+        excess = fsum(weights * (2 * p - 1))
+        return dict(agreement=(1 + excess) / 2, power=n * n * excess / c**2)
 
     return dict(
         radius=r,

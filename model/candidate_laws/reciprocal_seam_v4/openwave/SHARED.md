@@ -2,6 +2,10 @@
 
 16 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**Can a source measurement fix a clock?** The [movable phase comparison](row_23/fold_action.md) selects an exchange generator on the neutral guide. [One launch and two conserved moments](row_23/one_column.md) fix the two-visit channel, while a single fixed generator misses an intermediate reading. [Two neighbouring observers](row_26/live_overlap.md) infer the same exchange change from their own signs. The [independent exterior letter](row_26/blind_bins.md) also allows an entropy balance. A physical duration and a gravitational response remain to be calibrated.
+
+**Can repeated returns identify binding?** [Nine returns](row_13/return_twins.md) and the launch mean agree with a separated mixture. A single cut distinguishes the two. A [middle-rank test](row_13/escort_bound.md) bounds a wide separation if its earlier rate is sufficiently small. Binding of the full charged groups remains open.
+
 **How much can one local clock reveal?** [Six writes](row_23/local_total.md) on fresh copies suffice for the conserved exchange of a moving launch. [Two balance laws and a local blank](row_23/neutral_response.md) fix its stress up to scale. [One charged receiver](row_26/probe_rank.md) and [a wait before release](row_23/steady_filter.md) give an independent way to recover the total. The [entropy test](row_26/shared_source.md) separates the full preparation spectrum from that source. [A paid opening](row_14/release_window.md) also separates two charged preparations, without fixing a common rest energy.
 
 **What does one observer learn about the source?** [Two repeat rates](row_26/local_price.md) recover a [conserved exchange difference](row_23/neutral_balance.md) and its [site distribution](row_23/neutral_stress.md). [Signed field turns](row_27/guide_scale.md) on the same holders supply a [comparison between shifted apertures](row_26/profile_area.md). The stress interpretation and proper clock remain open.

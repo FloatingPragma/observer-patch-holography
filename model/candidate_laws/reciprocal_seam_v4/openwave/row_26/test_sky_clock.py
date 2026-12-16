@@ -30,6 +30,16 @@ def test_blind_power():
         c.sky(1 / 80, 10240, 0.5)
 
 
+def test_frozen_half_baseline():
+    for n in (960, 1280):
+        for w in c.signs.p.WIDTHS:
+            for r in c.RADII:
+                sky = c.sky(w, n, r, rate=0)
+                for key in ("uniform", "marked", "axial"):
+                    assert sky[key]["agreement"] == 0.5
+                    assert sky[key]["power"] == 0
+
+
 def test_translated():
     for x in c.RADII:
         pair = [c.sky(1 / 80, 960, x, shift=k / 32) for k in (-1, 1)]

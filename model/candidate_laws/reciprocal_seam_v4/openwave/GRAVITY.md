@@ -8,6 +8,8 @@
 
 **Yes, on the neutral guide.** At [six continuing writes](row_23/local_total.md) one holder can predict the conserved total and bound the mean action on repeat releases. [Charged returns](row_26/visitor_echo.md) measure a combination of exchange and pressure. [A second visitor](row_26/pair_probe.md) changes the signal strength at a fixed colour overlap. [Balancing the exterior](row_27/visitor_balance.md) keeps the three-port neutral preparation consistent.
 
+**What can two observers record independently?** The [exterior receiver](row_26/blind_bins.md) writes before learning the class. [Two frequencies](row_26/bin_profile.md) recover the exchange profile. The [eight joint outcomes](row_26/shared_ceiling.md) give a saturated entropy ceiling at the blank and opposite first-order responses. [Conditioning](row_26/eight_regions.md) cannot turn this total into the required spatial weighting. [Weighing the change](row_26/outside_centre.md) needs less information than identifying the class of a single trial.
+
 **Which entropy tracks exchange?** The [entropy of separate sign records](row_26/sign_entropy.md) measures exchange minus pressure to first order. On matched steady changes it recovers the site profile. [Recording just the count](row_26/edge_counts.md) fails the positive ball test even with one bounded edge dimension per count and different gains on the two cuts.
 
 **How large can the entropy change be?** The [one-bit bound](row_26/bit_range.md) is sharp for a steady source with the uniform exterior at both appointments. A [different common exterior](row_26/exterior_pair.md) permits a larger change even at fixed exchange. The [moving control](row_26/moving_ceiling.md) exceeds the bound before an exterior signal appears.
@@ -21,6 +23,8 @@
 **On three Level 202 guides they can compare the change in exchange and the shape separately.** [Two local label repeats](row_26/local_price.md) recover the [conserved profile](row_23/neutral_stress.md). [One electric comparison](row_27/guide_scale.md) distinguishes one layout from the other two. For the same enclosing region moved in both directions, the [conditional area test](row_26/profile_area.md) predicts a positive combined change on 1235 and zero on 1544 and 21352. Any common positive quadratic spatial calibration on each guide preserves the split.
 
 **The physical response is open.** The [six apertures](row_26/offset_balls.md) and [local label histories](row_26/history_shape.md) test proposed entropy readings. A [total price bit](row_26/crossing_bit.md) omits the distribution of that price. A decisive experiment must identify the physical weights and compare independent area or modular readings on the same registered preparations. The split alone cannot determine Newton’s constant.
+
+**Could a pulse resolve depth on the same six holders?** [Four arrivals](row_27/normal_focus.md) test transverse spreading in three example geometries with identical planar ranges. The guide's fastest charged arrivals fail the optical calibration. [Three colour directions](row_27/spoke_trial.md) are distinguishable but give a different range on an overlapping pair. The physical survey still needs an independent choice of ruler.
 
 ## Can the same marks calibrate the surface and the volume?
 

@@ -18,6 +18,8 @@ Equivalently draw with relative weight sᵢ/m and multiply the inferred squared 
 
     w P = π Σᵢ sᵢ hᵢ²/N = E_N.
 
+The replay averages the measured excess 2pᵢ−1 before scaling. Averaging pᵢ first can turn roundoff at one half into a small negative inferred power. The [original frequencies](sky_clock.json) remain available for comparisons. On a frozen turn each measured excess is exactly zero.
+
 The last equality is the independent [energy moment](mark_limit.md). At each comparison this uses all trials, including disagreement and blank answers. The replay checks every draw against the measured guide lags. Only the preparation powers and their differences from the final stops enter the two-point calculation. Absolute stop indices can exceed the largest lag.
 
 | N=960, w=3/8, m=1/2 | Unweighted power | With the recorded label | wP |
