@@ -1,5 +1,9 @@
 # Which readings constrain one v4 rule?
 
+**[Can the charges return without booked swaps?](row_26/free_return.md)** Two isolated releases per link suffice on three prepared fields. The contacts, [outside holders](row_26/hidden_face.md) and [boundary energy balance](row_26/face_balance.md) agree on the work. A [separate signal](row_27/return_pilot.md) tests propagation through the same preparations.
+
+**What can exchange signs reveal?** On the long guides [two consecutive vacancies](row_13/fragment_sign.md) can separate the nine at any sweep age. On ten seats [one reference comparison](row_14/reference_centre.md) estimates the mean profile. Neither result orders the two rest energies.
+
 **[Can the contacts measure the sign of work?](row_26/paired_work.md)** Equal pulse energies give opposite signs of work. Each contact can use its own clock. [Two outside field readings](row_23/integer_probe.md) predict a material hop on a separate launch. Rest energy and gravitational stress require further calibration.
 
 **[What survives a return?](row_26/return_work.md)** Five exterior comparisons fix a pulse energy. [Six local ratios](row_26/face_price.md) predict the signed field response. [Four material rates](row_23/blind_gap.md) recover the electric coefficient separately. A common clock and a balance including the controller are still needed for a rest energy.

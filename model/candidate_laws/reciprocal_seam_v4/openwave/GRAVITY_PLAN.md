@@ -4,6 +4,24 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Which effects survive a change in the detector?
+
+Start with the [three timed returns](row_26/free_return.md). The
+two contacts need no booked swaps. Establish the signed work both
+from exterior increments and from the [boundary flux](row_26/face_balance.md).
+Retain the pauses and the matched blank. The [pilot result](row_27/return_pilot.md)
+excludes a timing inference from the mixed term of a squared detector.
+While the pilot leaves the transfers unchanged, the signed response
+cannot distinguish these sources on the fixed linear chart.
+
+The remaining comparison is a ruler or clock calibrated independently
+on this same inventory. Register which holders supply its scale and
+which regions they can compare, then predict a held measurement from
+the source, including the switch. The [single-positive clock test](row_27/guide_clock.md)
+uses another preparation. Its timing calibration requires a separate
+transfer proof. Keep the [physical area condition](row_26/profile_area.md)
+open until the area and volume can be read on the same trials.
+
 ## Hold the emitted energy fixed
 
 Use the [bookings and returns](row_26/return_work.md) on matched copies

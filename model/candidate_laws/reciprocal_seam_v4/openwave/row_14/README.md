@@ -1,5 +1,7 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+[One terminal exchange sign](reference_centre.md) estimates all six mean shell charges. A randomly chosen neutral seat on one reference guide works and the same choice on the other loses the contrast.
+
 [One extra occupancy answer](median_bit.md) suffices to find the occupied centre after a charge report. Charge histories alone can leave even its mean sign undecided. The [separate clock comparison](../row_15/clock_split.md) tests the energy ambiguity.
 
 [The neutral centre stays positive on average](../row_15/released_order.md) in two windows through 600 sweeps. The reading two links away stays negative across the tested launches, even when the two groups exchange their order in the duration comparison.

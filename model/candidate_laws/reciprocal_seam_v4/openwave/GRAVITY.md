@@ -1,5 +1,7 @@
 # Gravity in the spacetime observers reconstruct together
 
+**[What changes when the charges transfer freely?](row_26/free_return.md)** [Six outside readings](row_26/return_six.md) tell whether the field loses 1/27, breaks even or gains 1/27 for identical transfers. [A pilot on the same launches](row_27/return_pilot.md) shows interference in a squared reading. Its signed response stays fixed. The next test needs an independent clock or bearing on these same appointments.
+
 **[Which source should the geometry follow?](row_26/paired_work.md)** Two prepared launches give the same pulse energy and opposite signed changes in the field energy. The material sign comparisons distinguish them. A geometric comparison must specify the background and include what the controller supplies.
 
 **[What survives when the charges return?](row_26/return_work.md)** P and Q distinguish all 26 pulse energies on the [settled charges](row_26/settled_bc.md) in a simulated follow-up. [Six ratios](row_26/face_price.md) recover the fixed field coefficients. [Two receivers](row_27/rail_order.md) exclude simple flight times on the proposed ruler. The gravity test needs a change in independently reconstructed geometry tied to the same source.
