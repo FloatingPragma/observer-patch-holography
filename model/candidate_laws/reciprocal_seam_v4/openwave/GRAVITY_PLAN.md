@@ -6,6 +6,8 @@
 
 ## Shortest survey on entry 1235
 
+For an optical implementation, use the [22 directed comparisons](row_26/radar_clock.md). Require the reverse 31 to check the inferred clock ratios. Then test a [midpoint clock](row_26/tip_gradient.md) with extra endpoint rates or [two proper lengths](row_26/phase_area.md). The [single-guide phases](row_27/phase_flight.md) need a new calibration on the source. Compare the [complete fringes](row_26/fringe_source.md) with controls before relating a phase to distance. Use the [dimensionless gravity target](row_26/codata_area.md) only after the physical ruler is fixed.
+
 1. Use the [steady matched preparations](row_26/charge_profile.md). Resolve c and b from visitor frequencies and check the held sites. Retain the [equal-range example](row_26/range_profile.md) and the [one-question control](row_26/colour_range.md).
 2. Match events at 1,2,3,5,6,X,Y before taking any differences. Test the [port assignment](row_26/survey_marks.md). Require an independent rest-section distance or a theorem identifying it from records. A ruler that builds in a Euclidean chart would miss intrinsic curvature.
 3. Use the [sixteen squared-range slopes](row_26/survey_rank.md) for the fixed-volume area prediction. This covers arbitrary first-order marker motion on the stated blank. Reserve the Y placement with all six main holders as a second estimate. Control clock shifts, departures from the reference and differentiation errors. Test the sign, the zero-profile preparations and an independently predicted normalization before attributing the result to the registered source.

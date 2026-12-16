@@ -2,6 +2,8 @@
 
 **The first question is whether different observers can assemble one geometry from the reports they share.** A field comparison can help identify the source. Gravity is inferred from how the same observers compare clocks, distances, volumes, free releases and directions of light. Give each observer their own ordered history. On an overlap, match the events and require agreement after the stated change of coordinates and units. A shared history has branching causal order. It need not put all reports in one sequence.
 
+**A new source check and a shorter clock comparison.** [Two coherent returns](row_26/fringe_source.md) recover exchange even when both phases agree. [Sharp replies](row_27/tree_reply.md) measure contact paths. [Idle phase](row_27/visit_phase.md) compares exposures. [Two proper lengths](row_26/radar_clock.md) would convert the optical survey to the leading area change. A [single midpoint clock](row_26/tip_gradient.md) could substitute with two extra endpoint clocks. Neither physical comparison is established yet.
+
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
 ## Can the seven markers resolve the whole area change?

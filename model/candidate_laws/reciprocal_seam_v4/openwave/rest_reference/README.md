@@ -1,5 +1,11 @@
 # What can a stationary charge and an extra upper weigh together?
 
+**[What changes when a waiting charge interacts?](wait_meter.md)** Three position probabilities measure a signed contact cost on all 108 settings. A reversed triple checks the other contact. A common energy paid during waits as well as motion still cancels.
+
+**[Can the holder who releases the charge do this alone?](sharp_return.md)** Within the six calibrated classes, the probability of finding the charge back after five writes predicts the nearest splitting. [Kicks along three axes](directional_kick.md) separate the first movement from sustained drift.
+
+**[Which readings survive the mass tests?](mass_table.md)** The [108-setting table](mass_table.csv) separates a frequency difference between stationary branches from a crossing with opposite currents. [Local probes](blind_gap.md) predict all the reserved splittings. [Spatial profiles](spatial_gap.md) give an independent length on the uniform guides. [One contact](electric_gap.md) and [six charge readings](occupancy_gap.md) account for the apparent gap on those settings. [Reversing the field](mirror_step.md) bounds a spatial step. A common rest price still cancels. [Relative inertia](inertia_ratio.md) also tests the proposed energy law without fixing that price.
+
 **[Can the two sign currents give a rest mass?](../row_26/stress_motion.md)** They predict a moving group's pressure and velocity on the neutral ordered family. Their inferred mass changes even near compact rest. A common per-stock offset leaves the disagreement. [Finite packets](../row_26/stress_packet.md) also need a correction for their changing spread.
 
 **[A travelling coincidence](cluster_flight.md)** crosses a two-link cell between 7n and 7(n+1) matched records on each of eight neutral preparations with n uppers. The timing measures a fringe on a prepared guide.

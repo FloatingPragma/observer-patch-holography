@@ -1,0 +1,61 @@
+{
+  "scope": "2022 CODATA external benchmarks only. No measured geodesic response.",
+  "constants": "https://physics.nist.gov/cuu/Constants/Table/allascii.txt",
+  "counts_sha256": "8809fb5b015e0085abe783d3542460164c57feaba9bfbd9137289437fbc1fd63",
+  "det_gram": 0.22111456180001682,
+  "area_gain": 11.366388999494847,
+  "per_chord_gain_bound": 293.70749174694686,
+  "binary_nats": 8.895568137501138e-05,
+  "before_B_at_23": {
+    "F": {
+      "estimated_nats": 8.969082749357154e-05,
+      "lower_99_nats": 7.649368637799848e-05,
+      "upper_99_nats": 0.00010288796860914458
+    },
+    "R": {
+      "estimated_nats": 9.234370022001966e-05,
+      "lower_99_nats": 7.914655910444661e-05,
+      "upper_99_nats": 0.00010554084133559272
+    }
+  },
+  "electron": {
+    "reduced_compton_m": 3.8615926743523754e-13,
+    "alpha_G": 1.751809398790771e-45,
+    "alpha_G_box": [
+      1.7517700270817704e-45,
+      1.7518487704998197e-45
+    ],
+    "relative_box_radius": 2.2474881728573592e-05,
+    "gravity_over_electric": 2.4006095133198674e-43,
+    "ratio_box": [
+      2.4005555595431864e-43,
+      2.400663467096631e-43
+    ],
+    "area_loss_per_nat": 7.007237595163084e-45,
+    "binary_area": -6.233335948343282e-49,
+    "binary_T": -5.484007232745869e-50,
+    "per_chord_sign_scale": 2.1222938207220854e-51,
+    "per_chord_sign_scale_m2": 3.164742894373543e-76,
+    "per_chord_scale_lower_inputs": 1.824936044510874e-51
+  },
+  "proton": {
+    "reduced_compton_m": 2.103089100508833e-16,
+    "alpha_G": 5.906149429794322e-39,
+    "alpha_G_box": [
+      5.906016689578721e-39,
+      5.906282170010092e-39
+    ],
+    "relative_box_radius": 2.247491658446954e-05,
+    "gravity_over_electric": 8.09355088404019e-37,
+    "ratio_box": [
+      8.09336898093944e-37,
+      8.093732787141228e-37
+    ],
+    "area_loss_per_nat": 2.3624597719177287e-38,
+    "binary_area": -2.1015421873199552e-42,
+    "binary_T": -1.848909259935898e-43,
+    "per_chord_sign_scale": 7.155221594179172e-45,
+    "per_chord_sign_scale_m2": 3.164742894373545e-76,
+    "per_chord_scale_lower_inputs": 6.152692744863301e-45
+  }
+}
