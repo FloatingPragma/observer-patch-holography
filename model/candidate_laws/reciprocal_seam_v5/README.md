@@ -4,6 +4,12 @@
 
 [Specification](SPEC.md) · [Candidate](candidate.py) · [Scorecard](SCORECARD.md) · [Candidate index](../CANDIDATE.md) · [Active reference v3](../reciprocal_seam/README.md) · [Comparison v4](../reciprocal_seam_v4/README.md)
 
+## Production observations
+
+[Run counts and SHA-256 digests](cloud/RESULTS.md) · [Replay and measurement guide](cloud/README.md) · [Simulation downloads](https://floatingpragma.ai/experiments/lss202-data.html?law=v5) · [Collider](https://ldc.floatingpragma.ai/v5/) · [Excitations](https://ldc.floatingpragma.ai/v5/catalogue.html)
+
+The campaign covers six whole spheres and the radius 13,952 cut of Level 202. The seven receivers can compare the initial home loads of the named origins in their exchange table. The new primary pass writes its own history of exchanges and transfers. Use that history to compare repair laws. A journal that repeats the same initial readings under several laws cannot select one of them.
+
 ## What the observers can distinguish
 
 **1 · Substrate.** All 49 ordered stock inputs preserve load and attain the pair minimum. The twenty odd-total inputs have two equally likely placements. The strict comparisons lower the squared load sum by two. Reversing two overlapping offers changes the final load distribution for 216 of 343 labelled triples. The priority order matters. On the twelve-port cell the [three slow directions](SPEC.md#cell) follow for an independent unit-rate comparison. A sealed sweep does not conserve that subspace.
