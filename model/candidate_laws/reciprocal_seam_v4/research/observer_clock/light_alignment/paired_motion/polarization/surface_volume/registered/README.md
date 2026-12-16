@@ -12,6 +12,7 @@ limiting values.
 [Plan](PLAN.md) · [Address and rest proof](CUTS.md) ·
 [Lowest frequency](THRESHOLD.md) · [Motion and turns](MOTION.md) ·
 [Source and work](WORK.md) ·
+[Comparison without a shared clock](RATIO.md) ·
 [Scalar identities](Registered.lean)
 
 ## 1 · What changed?
@@ -77,6 +78,12 @@ The joint release also tests the energy of the pair and
 its return. None of the three inversions uses an electron
 mass or target ratio. The numerical generator uses the
 same underlying electric law in all three trials.
+
+The [ratio test](RATIO.md) also compares the crossings
+with four holders using their own local periods. At
+both homes the three crossings recover a compatible
+threshold in local exchange units. The phase reference
+and choice of relative relay strengths still matter.
 
 [The corrected forecast](https://github.com/FloatingPragma/observer-patch-holography/commit/3ec54fbc639f14a21573cf03babbced0107ed3e3)
 preceded the two oblique comparisons. Both homes passed
@@ -157,7 +164,7 @@ From the root with the [test environment](../../../../../../../../../requirement
 ~~~sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 SYMPY_GROUND_TYPES=python
 m=model.candidate_laws.reciprocal_seam_v4.research.observer_clock.light_alignment.paired_motion.polarization.surface_volume.registered
-for part in residual threshold predict observe turns release pulse single finite
+for part in residual threshold predict observe turns release pulse single finite ratio
 do
   python -B -W error -m "$m.$part" || exit 1
 done
