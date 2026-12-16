@@ -59,3 +59,32 @@ the finite calculations.
 No measured temperature, physical electron assignment,
 cosmic epoch or choice of volume by real observers
 enters these controls.
+
+## Can an observer recover a macroscopic depth?
+
+On the uniform tail use a separate boundary instrument.
+Apply equal impulses at the two accessible ends of the
+removed part. Read signed changes of the two incident
+electric links on each local clock. The holder sees
+these changes and the prescribed boundary value.
+
+* Use horizontal periods 4n with n = 16, 32, 64.
+  Supply a spacing and a clock interval of 1/n and
+  retain every thickness of 1/2, 1 and 3/2. Withhold
+  the number of unobserved rows from the inverse.
+* Use the first uniform response to calibrate the
+  transfer coefficient. Fit depth only from the
+  uniform return at memory rate 1/4. Use absolute
+  error 10⁻¹⁰ per rounded impulse reading, 160n
+  stops and a bound on the omitted tail.
+* Require a unique integer length and predict the
+  returns at rate 1/2 with horizontal indices (1,0),
+  (1,1) and (1,−1). Require agreement within the
+  propagated ranges at both ends. Test infinite
+  depth on the same records. Compare the inferred
+  normal response with the continuum slab formula
+  under refinement and bound the error analytically.
+
+These are controlled boundary preparations for the
+specified field. No additional archived measurement
+is assumed.
