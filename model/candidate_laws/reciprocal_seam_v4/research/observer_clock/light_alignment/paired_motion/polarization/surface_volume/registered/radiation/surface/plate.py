@@ -23,7 +23,7 @@ def unfold(chart, gates):
     anchor = gates[0][0]
     tiles = {anchor: ((0, 0), (1, 0), (0, 1))}
     pending = [anchor]
-    status, darts = {}, {}
+    status, darts, adjacent = {}, {}, {}
     while pending:
         owner = pending.pop()
         tri = tiles[owner]
@@ -34,10 +34,12 @@ def unfold(chart, gates):
             edge = tuple(sorted((a, b)))
             if status.setdefault(edge, neighbor > 0) != (neighbor > 0):
                 raise ValueError("Nonreciprocal signs")
+            across = (b, a, tuple(i+j-k for i, j, k in zip(a, b, c, strict=True)))
+            if adjacent.setdefault(other, frozenset(across)) != frozenset(across):
+                raise ValueError("Inconsistent neighbour triangle")
             if other not in rows:
                 continue
             t = rows[other].index(owner if neighbor > 0 else -owner)
-            across = (b, a, tuple(i+j-k for i, j, k in zip(a, b, c, strict=True)))
             tile = across[-t:]+across[:-t]
             if other in tiles:
                 if tiles[other] != tile:
@@ -45,7 +47,7 @@ def unfold(chart, gates):
             else:
                 tiles[other] = tile
                 pending.append(other)
-    if len(set(map(frozenset, tiles.values()))) != len(rows):
+    if len(set(adjacent.values())) != len(adjacent) or len(tiles) != len(rows):
         raise ValueError("Overlapping or disconnected owner triangles")
     faces = [set() for _ in chart.area]
     for dart, i in chart.index.items():

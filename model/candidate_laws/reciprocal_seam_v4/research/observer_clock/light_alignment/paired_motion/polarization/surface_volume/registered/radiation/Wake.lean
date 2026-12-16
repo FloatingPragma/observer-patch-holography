@@ -68,4 +68,11 @@ theorem echo (q p t : F) (h : (1+p*q)*t=q+p) :
 theorem duality (flow a b : F) :
     flow^2 - (2*flow*(a-b)-(a-b)^2) = (flow-(a-b))^2 := by grind
 
+-- Recover a geometric return from a mixture of two consecutive stops.
+-- r is the free response, u is the weighted live mean, n is the final
+-- current and t is the integrated current on the single active edge.
+theorem exposure (z n t r u : F)
+    (h : z*u = z*(n-t)*(1-r) + t*((1-r)-(1-z))) :
+    z*(n-u) = (z*n+(1-z)*t)*r := by grind
+
 end ReciprocalSeam.SurfaceWake

@@ -176,7 +176,8 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 SYMPY_GROUND_TYPES=python
 m=model.candidate_laws.reciprocal_seam_v4.research.observer_clock.light_alignment.paired_motion.polarization.surface_volume.registered
 for part in residual threshold predict observe turns release pulse single finite ratio \
     radiation.bounds radiation.experiment radiation.hold radiation.exterior radiation.strokes \
-    radiation.surface.certificate radiation.surface.returns radiation.surface.memory
+    radiation.surface.certificate radiation.surface.returns radiation.surface.memory \
+    radiation.surface.slab radiation.surface.live
 do
   python -B -W error -m "$m.$part" || exit 1
 done

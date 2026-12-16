@@ -16,8 +16,17 @@ a charge held after delivery, with a prescribed free
 charge factor. They give no lifetime for a moving charge.
 
 [Settings](PLAN.md) · [Surface memory and depth](MEMORY.md) ·
+[Continuum comparison](SLAB.md) · [One live transfer](LIVE.md) ·
 [Line criterion and proof](LINE.md) · [Closed spheres](SPHERE.md) ·
 [Scalar identities](../Wake.lean)
+
+With controlled access to the uniform boundary, [two
+readers](SLAB.md) infer depth from their own electric
+increments and predict the normal response of a slab.
+On the registered gates a [live AB exchange](LIVE.md)
+can distort the response. Recording A's charge and the
+first electric change resolves three of four preparations
+at the assumed precision.
 
 ## What do the two holders compare?
 
@@ -114,8 +123,9 @@ premises. No observer has inferred an electron species
 or a physical mass from these records.
 
 Use the [parent commands](../../README.md) with
-`radiation.surface.certificate`, `radiation.surface.returns`
-and `radiation.surface.memory`. The [geometry tests](test_surface.py)
+`radiation.surface.certificate`, `radiation.surface.returns`,
+`radiation.surface.memory`, `radiation.surface.slab` and
+`radiation.surface.live`. The [geometry tests](test_surface.py)
 and [memory tests](test_memory.py) include the two small
 depths, reversed orientations as a failure control, and
 an independent modular check. The rounding budgets assume
