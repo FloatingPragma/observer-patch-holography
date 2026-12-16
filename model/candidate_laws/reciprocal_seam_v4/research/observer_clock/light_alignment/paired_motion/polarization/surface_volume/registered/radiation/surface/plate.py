@@ -15,6 +15,7 @@ class Patch:
     status: dict
     gates: tuple
     faces: tuple
+    darts: dict
 
 
 def unfold(chart, gates):
@@ -57,7 +58,7 @@ def unfold(chart, gates):
     directed = tuple((darts[g], darts[g[::-1]]) for g in gates)
     if not all(status[tuple(sorted(g))] for g in directed):
         raise ValueError("Gate is absent")
-    return Patch(frozenset(darts.values()), status, directed, tuple(faces))
+    return Patch(frozenset(darts.values()), status, directed, tuple(faces), darts)
 
 
 def apparatus():

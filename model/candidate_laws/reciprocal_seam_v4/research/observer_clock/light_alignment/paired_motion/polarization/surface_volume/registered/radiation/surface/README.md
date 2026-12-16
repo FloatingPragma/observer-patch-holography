@@ -17,6 +17,7 @@ charge factor. They give no lifetime for a moving charge.
 
 [Settings](PLAN.md) · [Surface memory and depth](MEMORY.md) ·
 [Continuum comparison](SLAB.md) · [One live transfer](LIVE.md) ·
+[Distant charge readers](PANELS.md) ·
 [Line criterion and proof](LINE.md) · [Closed spheres](SPHERE.md) ·
 [Scalar identities](../Wake.lean)
 
@@ -27,6 +28,12 @@ On the registered gates a [live AB exchange](LIVE.md)
 can distort the response. Recording A's charge and the
 first electric change resolves three of four preparations
 at the assumed precision.
+
+The [expanded chart](PANELS.md) adds 637 signed owner rows
+and two groups of distant holders. Each group can recover
+the final charge change at write eleven. Both field
+extensions give the same response there. Repeating the
+thermal test with all 1,182 rows preserves its result.
 
 ## What do the two holders compare?
 
@@ -125,7 +132,8 @@ or a physical mass from these records.
 Use the [parent commands](../../README.md) with
 `radiation.surface.certificate`, `radiation.surface.returns`,
 `radiation.surface.memory`, `radiation.surface.slab` and
-`radiation.surface.live`. The [geometry tests](test_surface.py)
+`radiation.surface.live`, then `radiation.surface.panels`.
+The [geometry tests](test_surface.py)
 and [memory tests](test_memory.py) include the two small
 depths, reversed orientations as a failure control, and
 an independent modular check. The rounding budgets assume
