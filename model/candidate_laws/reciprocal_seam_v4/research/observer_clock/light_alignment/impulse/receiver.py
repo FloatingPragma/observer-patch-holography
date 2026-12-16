@@ -105,7 +105,7 @@ def evolve(h, points, psi, split):
                 curvature=float(work))
 
 
-def control(data, ruler, site_prices, split, park):
+def stationary(data, site_prices):
     """Keep the original rotations. An inverse transverse write decouples the vacuum."""
     size = len(site_prices)
     a, b = data.edges.T
@@ -119,9 +119,13 @@ def control(data, ruler, site_prices, split, park):
     error = spectrum.factor_error(h-(price-1e-5)*eye(2*size))
     if not (.16994 < price < .185 and residual < 1e-10 and error < 1e-5):
         raise ValueError("Unresolved lowest control line")
+    return h, psi, dict(energy=price, residual=residual, square_error=error)
+
+
+def control(data, ruler, h, psi, split, park):
     points = ruler.points/SCALE
     test = evolve(h, points.repeat(2, axis=0), psi, points[split])
     signs = current(points, data.edges, data.turns, psi, bath.G, seed=park)
     if abs(signs["curvature"]-test["curvature"]) > 1e-10:
         raise ValueError("Work and odd signs disagree")
-    return dict(energy=price, residual=residual, square_error=error, signs=signs, **test)
+    return dict(signs=signs, **test)

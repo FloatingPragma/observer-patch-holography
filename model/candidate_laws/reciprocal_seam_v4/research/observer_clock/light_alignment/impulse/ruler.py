@@ -5,6 +5,7 @@ from fractions import Fraction
 
 import networkx as nx
 import numpy as np
+from scipy.sparse import csc_matrix
 
 from ..bearings import solid, survey
 
@@ -18,6 +19,9 @@ class Ruler:
     points: np.ndarray
     trace: Fraction
     silent: int
+    corners: np.ndarray
+    incidence: csc_matrix
+    area6: int
 
 
 def recover(live):
@@ -51,4 +55,4 @@ def recover(live):
     points = np.array([at[i] for i in sorted(live)])
     if (points**2).sum(axis=1).max() > (RADIUS*SCALE)**2:
         raise ValueError("Position exceeds the cut range")
-    return Ruler(points, trace, len(silent))
+    return Ruler(points, trace, len(silent), x, graph.edges, int(graph.area6.sum()))

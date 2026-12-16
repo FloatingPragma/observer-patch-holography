@@ -36,6 +36,12 @@ clearing its two denominators. -/
 theorem rowSquare (x y a b : F) :
     a*b*(x-y)^2 - b*(a-b)*x^2 - a*(b-a)*y^2 = (b*x-a*y)^2 := by grind
 
+/-- In the position detector align the second arm with the
+calibrated real and imaginary responses. The unknown imaginary
+part of the coherence disappears from the signed comparison. -/
+theorem phaseReadout (a b r s : F) :
+    r*(a*r-b*s)+s*(b*r+a*s) = a*(r^2+s^2) := by grind
+
 end
 
 /-- The current and the work register are separated even allowing
@@ -45,5 +51,11 @@ theorem excluded (energy response pulse : Nat)
     (calibration : 3491 ≤ pulse) : energy*response < 1000*pulse := by
   have bound := Nat.mul_le_mul work upper
   omega
+
+/-- In thousandths, the charge's maximum radial share of its
+summed curvature is below the minimum share for the pulse tensor. -/
+theorem radial (radialCost total : Nat)
+    (low : 8761 ≤ total) (high : radialCost ≤ 554) :
+    3492*radialCost < 1130*total := by omega
 
 end ReciprocalSeam.Guide.Impulse

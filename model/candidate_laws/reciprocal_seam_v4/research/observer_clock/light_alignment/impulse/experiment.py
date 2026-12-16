@@ -6,7 +6,7 @@ import numpy as np
 
 from ..joint_price import bath
 from ..return_field import comparison as purchase, reference
-from . import comparison, receiver, ruler
+from . import camera, comparison, electric, receiver, ruler
 
 
 def active(data, survey, lower, paid, half):
@@ -37,14 +37,22 @@ def experiment():
     survey = ruler.recover(live)
     floor = np.minimum.reduce([lo for lo, _ in env.values()])-purchase.PAD
     rates = [active(data, survey, floor, run["result"], half) for half in (False, True)]
+    sites = sorted(live)
+    points, tensor, field = electric.register(survey, data, sites)
+    for row, half in zip(rates, (False, True), strict=True):
+        row["electric"] = electric.band(points, data.edges, floor, reference.TICKS, half)
+        row["camera"] = camera.radial_test(electric.radii(points)/ruler.SCALE, data.edges,
+                                            row["electric"], row["rate"], row["credit"])
     controls = []
     for park, levels in per_park["observers"].items():
         prices = levels.mean(axis=0)/reference.TICKS
-        test = receiver.control(data, survey, prices, sorted(live).index(1430), park)
-        controls.append(dict(park=park, **test))
+        h, psi, line = receiver.stationary(data, prices)
+        test = receiver.control(data, survey, h, psi, sites.index(1430), park)
+        extra = electric.control(points, tensor, data, psi, h, line["energy"])
+        controls.append(dict(park=park, electric=extra, **line, **test))
     return dict(manifest_sha256=run["manifest_sha256"], parks=run["parks"],
                 active=len(live), silent=survey.silent, pulse_trace=float(survey.trace),
-                rates=rates, controls=controls)
+                rates=rates, controls=controls, electric=field)
 
 
 if __name__ == "__main__":

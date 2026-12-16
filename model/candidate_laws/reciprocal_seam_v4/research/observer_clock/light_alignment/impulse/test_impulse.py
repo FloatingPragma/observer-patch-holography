@@ -6,7 +6,7 @@ import pytest
 from scipy.linalg import expm
 
 from ..joint_price import bath
-from . import comparison, experiment, receiver, ruler
+from . import camera, comparison, experiment, receiver, ruler
 
 
 def test_complex_internal_transport_and_all_thresholds():
@@ -41,6 +41,11 @@ def test_complex_internal_transport_and_all_thresholds():
         np.testing.assert_allclose(measured["cuts"], direct, atol=1e-12, rtol=0)
         read = receiver.current(points, links, np.array(steps), psi, bath.G)
         assert abs(read["curvature"]-measured["curvature"]) < 1e-11
+        image = camera.report(points, links, np.array(steps), psi)
+        assert abs(image["curvature"]-measured["curvature"]) < 1e-11
+        flipped = camera.report(points, links[:, ::-1],
+                                np.array(steps).conj().transpose(0, 2, 1), psi)
+        assert abs(flipped["curvature"]-image["curvature"]) < 1e-11
     # Compare against every line of the spectrum for a stationary input.
     weights = (abs(states.conj().T @ (scores*states[:, :1]))**2).sum(axis=1)
     ground = receiver.evolve(h, scores, states[:, 0], points[0])
@@ -82,6 +87,12 @@ def test_registered_response_and_half_rate():
     run = experiment.experiment()
     assert run["active"] == 5111 and run["silent"] == 261
     assert 3.491 < run["pulse_trace"] < 3.492
+    charge = run["electric"]
+    assert 0 < charge["lost"] < .00058
+    assert .0154 < charge["pulse_radial"] < .0155
+    assert charge["charge_rms"] > 2.7*charge["pulse_rms"]
+    assert charge["min_radius"] > 87 and len(charge["pairs"]) == 3
+    assert np.min(np.linalg.eigvalsh(charge["pulse"])) > 1.13
     fast, slow = run["rates"]
     for entry in run["rates"]:
         assert set(entry["success"]) == {"volume", "ports", "observers"}
@@ -89,6 +100,16 @@ def test_registered_response_and_half_rate():
         assert entry["bounds"]["upper"] < entry["pulse_required"]
         assert entry["energy_required"] > entry["credit"]
         assert entry["errors"]["per_sign_axis"] < 5_900_000_000
+        electric = entry["electric"]
+        assert 0 < electric["fraction"] < .064
+        assert 0 < electric["radial_high"] < electric["radial_rows"] < 1.65
+        assert electric["radial_rows"]*entry["credit"] < .36
+        assert electric["trace_low"] < entry["pulse_required"] < electric["trace_high"]
+        decision = entry["camera"]
+        assert decision["upper"] < .062 and decision["false_alarm"] < .003
+        assert decision["threshold"] == 30 and decision["per_sign"] == 96
+    assert fast["camera"]["required"] > .564 and fast["camera"]["missed"] < .003
+    assert slow["camera"]["required"] > 1 and slow["camera"]["missed"] is None
     assert min(fast["success"].values()) > .0836
     assert min(slow["success"].values()) > .118
     assert fast["measured"][0] > .36 and fast["measured"][1] < 11.8
@@ -101,3 +122,11 @@ def test_registered_response_and_half_rate():
         assert control["signs"]["per_setting"] < 450000
         assert len(control["signs"]["scores"]) == 6
         assert np.max(abs(np.array(control["erased"]))) < 1e-10
+        response = control["electric"]
+        assert 1.415 < response["trace_ratio"] < 1.416
+        assert .934 < response["relative_error"] < .935
+        assert abs(response["radial"]-.101242) < .00001
+        for key in ("trace_report", "radial_report"):
+            observed = response[key]
+            assert max(observed["forecast"]) < 1e-10
+            assert 0 < observed["negative"] < observed["positive"] < 1

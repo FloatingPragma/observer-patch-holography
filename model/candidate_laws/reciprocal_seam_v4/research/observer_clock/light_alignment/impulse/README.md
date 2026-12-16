@@ -8,6 +8,15 @@ at least 16.014. Every affordable input gives less than
 11.383. This excludes the conversion with these position
 readings even if the transfer rate is reduced.
 
+An [electric position reader](ELECTRIC.md) uses the
+gradient field of whole pairs instead of averaging
+corner positions. The radial part of the response is
+below 6.4% of its trace. A local three-dimensional
+conversion using the pulse tensor requires over 32%.
+The [five-site detector](camera.py) can recover both
+responses from position probabilities after a supplied
+coherent transfer.
+
 [Questions and withheld tests](PLAN.md) · [Position rule](ruler.py) ·
 [Receiver](receiver.py) · [Bounds](BOUNDS.md) ·
 [Replay](experiment.py) · [Independent checks](test_impulse.py) ·
