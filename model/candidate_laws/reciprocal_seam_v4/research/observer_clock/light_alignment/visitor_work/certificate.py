@@ -7,7 +7,7 @@ import numpy as np
 from scipy.linalg import qr
 
 from .....openwave.row_26 import probe_rank
-from . import native, reader
+from . import geometry, native, reader
 
 
 def step(x, gate):
@@ -127,11 +127,24 @@ def calibration(lower, colour):
     return dict(cut=70, rank=dimension(), error=reader.ERROR)
 
 
-def stationary(visitor):
+def check_return(visitor, parent):
+    """Uniform neutral launch at X, normalization deferred until the end."""
+    x = [[acb(int(row.sum().real))] for row in visitor.injection]
+    index = 0 if visitor.stock == 5 else 1
+    gates = list(probe_rank.updates(visitor.sector))
+    for _ in range((3, 6)[index]):
+        for gate in gates:
+            x = step(x, gate)
+    home = sum(abs(x[i][0])**2 for i in np.flatnonzero(visitor.labels[:, -1]))/20
+    if not abs(home-arb(geometry.FORECAST[parent][index])) < arb("1e-8"):
+        raise ValueError("Check geometry forecast")
+
+
+def stationary(visitor, parent=3):
     """Enclose all proposed eigenvectors in one pass through the active gates."""
     phases, columns, bills = native.decompose(visitor)
     width = arb("1e-12")
-    gap = arb("0.00101" if visitor.stock == 5 else "0.00006")
+    gap = arb("0.00101" if visitor.stock == 5 and parent == 3 else "0.00006")
     balls = [acb(complex(z)) for z in phases]
     if not all(abs(a-b) > gap for a, b in combinations(balls, 2)):
         raise ValueError("Overlapping phase discs")
@@ -158,10 +171,14 @@ def stationary(visitor):
     blocks = [np.flatnonzero(m) for m in visitor.labels.T]
     if not sum(abs(sum(initial[k][0] for k in b))**2 for b in blocks)/20 > arb(".99"):
         raise ValueError("Check spectator branch")
-    if not (abs(arb(float(bills[0]))-arb("0.141068" if visitor.stock == 5 else "0.019366"))
-            < arb("0.0000005")):
+    least = {2: {5: "0.127542", 1: "0.021172"}, 3: {5: "0.141068", 1: "0.019366"}}
+    if not abs(arb(float(bills[0]))-arb(least[parent][visitor.stock])) < arb("0.0000005"):
         raise ValueError("Check reported first price")
-    if visitor.stock == 5:
+    margin = 1e-6
+    if not (bills[0]+margin < np.min(bills[1:])-margin and bills[1] == np.min(bills[1:])):
+        raise ValueError("Check uniqueness of the least bill")
+    check_return(visitor, parent)
+    if visitor.stock == 5 and parent == 3:
         # Rounding and the residual-to-ray estimate consume less than 10^-6 per entry.
         home = [sum(abs(initial[k][j])**2 for k in blocks[-1]) for j in range(len(balls))]
         for j in range(1, len(balls)):
@@ -170,12 +187,15 @@ def stationary(visitor):
                 raise ValueError("Check home-work inequality")
         if not abs(home[0]-arb(".506484")) < arb(".0000005"):
             raise ValueError("Check home probability")
-    return dict(first=float(bills[0]), second=float(bills[1]), margin=1e-6)
+    return dict(first=float(bills[0]), second=float(bills[1]), margin=margin)
 
 
 def audit():
     lower = native.launch(5)
     colour = native.launch(1)
+    sheet = native.guide.registration()["1235"]
     with ctx.workprec(512):
         return dict(panel=calibration(lower, colour), lower=stationary(lower),
-                    colour=stationary(colour))
+                    colour=stationary(colour),
+                    outer={stock: stationary(native.registered(sheet, 2, stock)[0], 2)
+                           for stock in (1, 5)})

@@ -4,7 +4,7 @@ import numpy as np
 import pytest
 from scipy.linalg import expm
 
-from . import certificate, experiment, native, reader, scale
+from . import certificate, experiment, geometry, native, reader, scale
 
 
 @pytest.fixture(scope="module")
@@ -24,6 +24,47 @@ def test_balance_and_endpoint(result):
         assert lo < a < b < hi
         a, b = result["early"][5][t]["ratios"]
         assert a < 0 < b
+
+
+def test_shape_and_price_transfer(result):
+    rows = result["geometry"]["records"]
+    assert set(rows) == {"1235", "1544", "21352"}
+    for sheet in rows.values():
+        assert set(sheet) == {2, 3, 4, 5}
+        for j, r in sheet.items():
+            assert r["inferred"] == min(j, 7-j)
+            rate = r["colour_hits"]/geometry.N
+            assert abs(rate-r["predicted"]) < geometry.RADIUS
+            assert abs(rate-geometry.FORECAST[5-r["inferred"]][1]) > .17
+    with pytest.raises(ValueError):
+        geometry.classify(.13)
+    assert rows["1235"][2]["exterior"] == rows["1235"][3]["exterior"] == 14
+    a = result["audit"]
+    for j in (2, 3):
+        assert len(geometry.orders(j)) == 720
+    for stock in (1, 5):
+        line = a["outer"][stock]
+        assert line["first"]+line["margin"] < line["second"]-line["margin"]
+    assert a["outer"][5]["first"] < a["lower"]["first"]
+    assert a["outer"][1]["first"] > a["colour"]["first"]
+
+
+@pytest.mark.parametrize("parent", [2, 3])
+def test_vacant_guide(parent):
+    """Compare every active generator with an independently empty environment."""
+    sheet = native.guide.registration()["1235"]
+    for stock in (1, 5):
+        visitor, _ = native.registered(sheet, parent, stock)
+        s = visitor.sector
+        x = sheet[1][parent, 0][0]
+        empty = native.dynamics.Sector(s.edges, {i: stock if i == x else 0 for i in s.owners},
+                                       [0]*len(s.edges))
+        layout = [*sheet[0], x]
+        indices = [layout.index(empty.owners[w.index(stock)]) for w in empty.words]
+        lift = visitor.labels[:, indices]/np.sqrt(20)
+        for layer in s.layers:
+            np.testing.assert_allclose(s._generator(layer) @ lift,
+                                       lift @ empty._generator(layer), atol=1e-14)
 
 
 def test_reader(result):

@@ -57,14 +57,20 @@ class Visitor:
         return x, dict(field=np.array(field), exchange=np.array(exchange), switches=switches)
 
 
-def launch(stock, priced=True):
+def registered(sheet, parent, stock, priced=True):
     if stock not in (1, 5):
         raise ValueError("Compare the lower and the colour")
-    sheet = guide.registration()["1235"]
-    s, calendar, x, labels = guide.open_guide(sheet, [3], [stock])
-    if calendar != CALENDAR or len(s.layers) != 3 or len(s.words) != 140:
+    s, calendar, x, labels = guide.open_guide(sheet, [parent], [stock])
+    if len(s.layers) != 3 or len(s.words) != 140:
         raise ValueError("Check guide and calendar")
-    return Visitor(stock, s, x, labels == stock, guide.gates(s, price=priced))
+    return Visitor(stock, s, x, labels == stock, guide.gates(s, price=priced)), calendar
+
+
+def launch(stock, priced=True):
+    visitor, calendar = registered(guide.registration()["1235"], 3, stock, priced)
+    if calendar != CALENDAR:
+        raise ValueError("Check the entry 1235 calendar")
+    return visitor
 
 
 def early(visitor):

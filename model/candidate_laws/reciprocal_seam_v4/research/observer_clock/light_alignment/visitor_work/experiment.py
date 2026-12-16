@@ -6,7 +6,7 @@ import json
 import numpy as np
 
 from .....openwave.row_27 import visitor_balance
-from . import native, reader, scale
+from . import geometry, native, reader, scale
 
 
 def run(audit=False):
@@ -20,7 +20,8 @@ def run(audit=False):
                    holders=sheet[0], exterior=path,
                    early={v.stock: native.early(v) for v in (lower, colour)},
                    stationary={v.stock: native.lowest(v) for v in (lower, colour)},
-                   timing=reader.experiment(lower, colour), scale=scale.compare(lower))
+                   timing=reader.experiment(lower, colour), scale=scale.compare(lower),
+                   geometry=geometry.report(balance))
     if audit:
         from . import certificate
         results["audit"] = certificate.audit()

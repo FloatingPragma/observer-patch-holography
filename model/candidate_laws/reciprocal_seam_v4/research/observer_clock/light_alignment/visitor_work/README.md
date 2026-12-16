@@ -10,6 +10,7 @@ It supplies no second stationary spin state at that price.
 
 [Design](PLAN.md) · [Position records](POSITIONS.md) ·
 [Stationary comparison](STATIONARY.md) · [Replay](experiment.py) ·
+[Changing the attachment](GEOMETRY.md) ·
 [Interval checks](certificate.py) · [Tests](test_visitor_work.py) ·
 [Scalar identities](VisitorWork.lean)
 
@@ -90,8 +91,15 @@ reader and has a specified zero in the work meter.
 The measured cost includes the apparatus that confines
 the charge. This guide gives no transfer to a free
 excitation, exchange of two such excitations or laboratory
-mass. No calibration transfers this work to a different
-registration or supports an electron identification.
+mass. The readings leave the electron identification open.
+
+On the same six holders, moving the spoke from 3 to 2
+lowers the least active work to .127542 ± .000001.
+The colour cost moves the other way. The [home test](GEOMETRY.md)
+distinguishes the two attachment classes and predicts
+the colour return on all twelve registrations. A guide
+with six vacancies reproduces these uniform launch
+records and both least prices.
 
 ## Replay
 

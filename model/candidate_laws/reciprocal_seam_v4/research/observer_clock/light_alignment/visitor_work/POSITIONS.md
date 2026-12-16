@@ -33,6 +33,9 @@ earlier interventions. The span below concerns exact
 frequencies on separate copies. Any mixed or coherent
 launch on the twenty words is allowed, with the visitor
 at X. The receiver never reads a neutral label.
+The [six-write colour result](../../../../openwave/row_26/charge_profile.md)
+uses a restricted family of steady preparations. Its
+cutoff and the one below answer different questions.
 
 1. For a known visitor position the field on this tree
    is fixed. Each visitor path therefore acts on the
