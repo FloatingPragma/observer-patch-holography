@@ -56,6 +56,10 @@ On the [same charged contacts](interchange/README.md)
 two inputs give a signed exchange after adding local
 port memories. The sign predicts a coincidence and
 selects a different minimum activation price.
+Opening [all 6787 available links](mobile/README.md)
+gives a positive floor for the cost of one mobile charge.
+Static payments explain how moving the parked partner
+changes the charged contact reading.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·

@@ -20,13 +20,18 @@ def records(line, rng, local=True, supplied=False):
     if supplied and not local:
         raise ValueError("The supplied phase bank uses the local launch")
     p = supplier.phase_weight(line) if supplied else meters.weight(line, local)
-    if p < MIN_WEIGHT:
+    estimate = bounds(line).mean()-line.booking.static[0]
+    return count_ranges(p, estimate, line.loss/2, rng)
+
+
+def count_ranges(p, estimate, error, rng):
+    """Translate a price enclosure and a minimum weight to count rectangles."""
+    if not MIN_WEIGHT <= p <= 1 or error < 0:
         raise ValueError("Launch does not have the stated line weight")
     durations = 2**np.arange(meters.LAST+1)
-    estimate = bounds(line).mean()-line.booking.static[0]
     # The unmeasured lines can supply an arbitrary complex amplitude of norm 1-p.
     centre = p*np.exp(-1j*durations*estimate)
-    radius = 1-p + p*np.minimum(2., durations*line.loss/2)
+    radius = 1-p + p*np.minimum(2., durations*error)
     observables = np.stack((centre.real, centre.imag), axis=1)
     prob = .5 + (observables[:, :, None]+radius[:, None, None]*np.array([-1, 1]))/4
     if np.min(prob) < 0 or np.max(prob) > 1:
