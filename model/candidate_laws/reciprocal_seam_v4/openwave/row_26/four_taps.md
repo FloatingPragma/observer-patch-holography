@@ -2,7 +2,7 @@
 
 **On a prepared five-holder release, the probability that holder 2996 finds the lower back home changes in proportion to the independently measured pulse energy and to inverse distance squared.** The detector counts one event. The displacement used to schedule the source taps is supplied. The experiment establishes a response to those reports and gives a control against attributing it to gravity.
 
-[Calculated rates](four_taps.json) · [Replay](four_taps.py) · [Independent checks](test_four_taps.py) · [Finite implications in Lean](FourTaps.lean) · [Contact coefficient](tap_coefficient.md) · [Equal prices](quiet_price.md)
+[Calculated rates](four_taps.json) · [Replay](four_taps.py) · [Independent checks](test_four_taps.py) · [Finite implications in Lean](FourTaps.lean) · [Contact coefficient](tap_coefficient.md) · [Equal prices](quiet_price.md) · [What happens without the handoff?](first_push.md)
 
 ## 2a · What the observers record
 
