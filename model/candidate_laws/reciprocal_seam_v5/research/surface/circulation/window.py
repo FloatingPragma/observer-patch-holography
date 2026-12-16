@@ -22,7 +22,7 @@ def read(key):
 
 
 def inside(key, radius=WINDOW):
-    """Integer comparison for 4*|other|² = a + b*sqrt(5). Radius may be half-integral."""
+    """Compare 16*(|other|²-radius²) = a + b*sqrt(5) at half-integral radius."""
     if radius is None:
         return True
     if radius < 0 or int(2*radius) != 2*radius:
@@ -38,16 +38,33 @@ def inside(key, radius=WINDOW):
 
 
 @lru_cache(maxsize=None)
-def corrected(a, b):
+def corrected(a, b, root=START):
     """Net and gross electric charges of one approved move with a canonical return."""
-    path = PATHS[START, a][0]
-    target = PATHS[START, b][0]
+    path = PATHS[root, a][0]
+    target = PATHS[root, b][0]
     # First perform a genuine registered transfer. Then retrace it, withdraw and reload.
     sequence = (a, b)+path[::-1]+target[1:]
     final, prices = axes.transport(sequence, route(path).copy())
     if not np.array_equal(final, route(target)):
         raise ArithmeticError("Field was not restored to the chosen path")
     return sum(prices), sum(max(0., p) for p in prices), len(prices)-1
+
+
+def rounding_certificate():
+    """Bound every prefix when a rounding coordinate crosses its half-integer."""
+    peak = 0.
+    for i, (a, b, c) in enumerate(axes.TRIANGLES[:6]):
+        tail = PATHS[START, a][0]
+        path = tail+(b, c)+tail[::-1]
+        for signs in product((-1, 1), repeat=5):
+            doubled = np.insert(signs, i, -1) @ lattice.BASIS
+            for u, v in pairwise(path):
+                k, sign = step(u, v)
+                doubled += 2*sign*axes.LIFT[k]
+                if not inside(doubled, WINDOW):
+                    raise ArithmeticError("Rounding misses half window")
+                peak = max(peak, np.linalg.norm(read(doubled)[1])/2)
+    return float(peak)
 
 
 def program(target):

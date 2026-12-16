@@ -75,7 +75,7 @@ def paths():
             yield count, stock.copy(), current.copy()
 
 
-def check(count, stock, current):
+def check(count, stock, current, frame=None):
     duration = count*DURATION
     readings = current @ axes.AXES
     # Verify both reciprocal divergences, including entries and exits from each home.
@@ -97,12 +97,24 @@ def check(count, stock, current):
         worst = max(worst, abs(error.real).max(), abs(error.imag).max())
     if worst > tol:
         raise ArithmeticError("Missed terminal or phase counts")
-    displacement = readings.sum(axis=1)
+    if frame is None:
+        frame = np.eye(3)
+    if np.max(abs(frame.T @ frame-np.eye(3))) > 1e-12:
+        raise ValueError("Uncalibrated frame")
+    displacement = readings[:, 0]+readings[:, 1] @ frame
+    for pitch in unit:
+        forecast = joint(pitch, frame @ pitch, count).sum()
+        delta = np.exp(1j*(displacement @ pitch)).mean()-forecast
+        worst = max(worst, abs(delta.real), abs(delta.imag))
+    if worst > tol:
+        raise ArithmeticError("Missed relative frame forecast")
     return dict(offers=count, right=float(np.mean(stock >= 12)), error=float(worst),
                 mean_square=float(np.mean((displacement**2).sum(axis=1))),
                 work=float(np.mean((current.astype(float)**2).sum(axis=(1, 2)))/2))
 
 
 if __name__ == "__main__":
+    from . import order
+    relative, _ = order.read(order.openings()[0])
     for sample in paths():
-        print(check(*sample), flush=True)
+        print(check(*sample, relative), flush=True)

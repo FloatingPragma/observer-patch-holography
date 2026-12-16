@@ -36,6 +36,8 @@ For [births on these trees](research/surface/formation/README.md) one order suff
 
 With extra local service, [the delayed response](research/surface/dipole/README.md) predicts an independent electric work comparison in three directions. The neighbours of 6,791 homes can recover the full port distribution. The [signed work for a transfer](research/surface/dipole/PAIR.md) tends to ±7/36 on a specified voltage reader. Its value follows from the neutral cell response. The experiment leaves three-dimensional particle motion and electron mass open.
 
+On [two prepared cells](research/surface/circulation/README.md) ordered pulses fix the orientation of a signed circuit reading under the common calibration. Exact returns resolve six integers. A [bounded counter](research/surface/circulation/VOLUME.md) gives cubic growth. Its [lowest energy](research/surface/circulation/ENERGY.md) depends on the field preparation.
+
 ## Four complete spheres
 
 The [source archive and manifest digests](preparations.json) identify the preparations from `20261203-electric-seams-v1`, seed 2026120113. The [v5 replay](spheres.json) uses one primary pass and sharp electric shot zero under `20261216-recorded-seam-v5`. It reuses the enrollment, priorities and initial home loads. The terminal outcomes come from v5. Every owner, abstention and appointment outcome contributes. This is a small-sphere check separate from any Level 202 simulation.

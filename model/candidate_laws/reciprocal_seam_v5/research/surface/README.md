@@ -36,6 +36,14 @@ gives opposite signed readings whose common magnitude
 is fixed by the cell response. The one-pair population
 is unstable when the gateway reopens.
 
+The [signed circuit reader](circulation/README.md)
+compares charged transfer directions with the order
+of two detector pulses. Its [return counts](circulation/VOLUME.md)
+separate three coarse directions from six exact
+integer sums. A bounded counter gives cubic growth.
+The [energy comparison](circulation/ENERGY.md)
+depends on the path used to maintain the electric field.
+
 [Protocol](PLAN.md) · [Inference](decode.py) · [Preparations and
 tests](leaves.py) · [Controls](test_surface.py) · [Counting
 identities](Leaves.lean) · [v5 instruments](../../SPEC.md)

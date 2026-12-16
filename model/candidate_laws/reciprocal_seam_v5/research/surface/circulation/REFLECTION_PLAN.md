@@ -7,7 +7,7 @@ and continue the physical port exchange without moving
 the pointer. On an allowed increment move the pointer
 with its current direction. Check each inverse. Keep
 the window and the port field, with no energy assigned
-to the counter. This is a new apparatus.
+to the counter. This requires a separate apparatus.
 
 Test whether the charged lower frequency is the bottom
 of this same model on a finite bank and on the unbounded

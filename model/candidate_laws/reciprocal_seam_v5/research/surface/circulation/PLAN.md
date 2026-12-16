@@ -35,5 +35,5 @@ hardware and the original primary separate.
 If a moving recorded charge has diffusive motion only,
 test the phase preserving version separately. Include
 the work of maintaining the field on cycles and check
-which new records or other design choices are necessary.
+which additional records or design choices are necessary.
 Do not identify a response frequency with a rest price.

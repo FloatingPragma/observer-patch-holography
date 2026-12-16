@@ -44,7 +44,7 @@ def certify():
     return classes
 
 
-def first_returns(steps):
+def return_counts(steps):
     """Tiny independent recurrence with integer weights out of 60 at each attempt."""
     states = {(0, (0,)*6): 1}
     answers = []
