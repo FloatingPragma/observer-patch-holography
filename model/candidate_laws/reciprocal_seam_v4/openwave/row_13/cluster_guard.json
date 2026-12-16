@@ -1,0 +1,68 @@
+{
+  "manifest": "c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac",
+  "holders": {
+    "27": 1557807050,
+    "28": 1557807051,
+    "101": 1557807072,
+    "219": 1557806665,
+    "220": 1557806667,
+    "221": 1557806666,
+    "222": 1557806669,
+    "341": 1557804391,
+    "414": 1557804690,
+    "415": 1557804702
+  },
+  "tail_offsets": [
+    26,
+    48
+  ],
+  "upper_trillionths": {
+    "5": [
+      179784873,
+      23054
+    ],
+    "-27": [
+      130227700,
+      22317
+    ],
+    "9": [
+      74181133,
+      41903
+    ],
+    "-15": [
+      254870822,
+      22797
+    ]
+  },
+  "electric_margins": {
+    "left_LC": "5/18",
+    "left_CC": "2/15",
+    "right_LC": "11/40",
+    "right_CC": "1/9"
+  },
+  "CLC_even_odd": {
+    "B2_over_pi_lower_billionths": [
+      0,
+      209101803
+    ],
+    "rms_98_rungs": [
+      133.91392,
+      140.58574
+    ],
+    "max_G_rms_rungs": [
+      77.64765,
+      76.40681
+    ],
+    "G98_over_one": [
+      0.150193,
+      0.1409256
+    ]
+  },
+  "sufficient": {
+    "terminal_distance": 194,
+    "earlier_minimum_absolute_link_end": 120,
+    "earlier_signed_sum_minimum": 26,
+    "error_per_write_billionths": 1000,
+    "fixed_error_millionths": 2000
+  }
+}

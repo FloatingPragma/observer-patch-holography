@@ -1,5 +1,7 @@
 # What can a stationary charge and an extra upper weigh together?
 
+[Two pitches compared with the same reference](branch_ratio.md) test a free mass law on the repeated guide, without assuming a momentum ruler. The two branches miss even with independent mass values. [A two-write control](reference_slip.md) distinguishes a common phase convention from a change of motion.
+
 **[What changes when a waiting charge interacts?](wait_meter.md)** Three position probabilities measure a signed contact cost on all 108 settings. A reversed triple checks the other contact. A common energy paid during waits as well as motion still cancels.
 
 **[Can the holder who releases the charge do this alone?](sharp_return.md)** Within the six calibrated classes, the probability of finding the charge back after five writes predicts the nearest splitting. [Kicks along three axes](directional_kick.md) separate the first movement from sustained drift.

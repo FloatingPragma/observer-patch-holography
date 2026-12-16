@@ -516,11 +516,19 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_wait_trimer.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/wait_meter.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/wait_meter.md",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/wait_meter.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/wait_meter.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/BranchRatio.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/branch_ratio.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/branch_ratio.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/branch_ratio.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/reference_slip.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_branch_ratio.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_phase_anchor.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_ratio_bound.py"
     ],
     "row_review": {
-      "reading": "End holders measure contact energy against waiting. A common rest energy still cancels.",
-      "limit": "Weigh an isolated charge against an independent reference.",
+      "reading": "A charged pair fails the common momentum test on two backgrounds.",
+      "limit": "Measure a single charge against an independent rest reference.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/README.md",
       "expected_mark": "🚧"
     }
@@ -2192,12 +2200,20 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/core_flight.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/core_flight.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/core_flight.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_core_flight.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_core_flight.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/cluster_guard.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/cluster_guard.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/cluster_guard.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/credit_tail.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/credit_tail.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/credit_tail.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_cluster_guard.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_credit_tail.py"
     ],
     "row_review": {
-      "reading": "Three touching charges stay close with probability above 98.4% at each tested stop.",
-      "limit": "Test both complete groups against partial breakup.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/core_flight.md",
+      "reading": "An earlier displacement rate bounds the chance of a distant fragment.",
+      "limit": "Test the full groups and bound the cost of separation.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/cluster_guard.md",
       "expected_mark": "⚠️"
     }
   },
@@ -2950,12 +2966,17 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/release_window.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/release_window.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/release_window.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_release_window.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_release_window.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/ReleasedOrder.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/released_order.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/released_order.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/released_order.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_released_order.py"
     ],
     "row_review": {
-      "reading": "The neutral centre and outer shell have opposite signs.",
-      "limit": "Compare the two rest readings with matched companion work.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/release_window.md",
+      "reading": "The neutral centre averages positive and the charge two links away averages negative.",
+      "limit": "Separate the rest ordering from preparation effects.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/README.md",
       "expected_mark": "⚠️"
     }
   },
@@ -4082,12 +4103,17 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/rest_fringe.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_mass_ratios.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_rest_binding.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_rest_fringe.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_rest_fringe.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/ReleasedOrder.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/released_order.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/released_order.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/released_order.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_released_order.py"
     ],
     "row_review": {
-      "reading": "Reconnecting the companion misses both trial mass assignments.",
-      "limit": "Identify a shared binding correction and absolute reference.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/rest_binding.md",
+      "reading": "Two early charge distributions predict opposite orderings of the visit costs.",
+      "limit": "Isolate binding and calibrate a rest reference.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/released_order.md",
       "expected_mark": "🚧"
     }
   },
@@ -5841,12 +5867,20 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/ordered_clock.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/ordered_clock.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_moment_test.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_ordered_clock.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_ordered_clock.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/scale_action.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/scale_action.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/scale_action.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/scale_action_pair.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/scale_action_pair.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/scale_action_pair.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_scale_action.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_scale_action_pair.py"
     ],
     "row_review": {
-      "reading": "Ordered probes recover the exchange response. They exclude one clock assignment.",
-      "limit": "Test the coupling at calibrated scales.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/ordered_clock.md",
+      "reading": "Two electric patterns predict a third return at the same coupling.",
+      "limit": "Test the threshold at calibrated physical scales.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/scale_action.md",
       "expected_mark": "🚧"
     }
   },
@@ -9276,12 +9310,20 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_tip_gradient.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/tip_gradient.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/tip_gradient.md",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/tip_gradient.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/tip_gradient.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/source_transfer.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/source_transfer.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/source_transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_source_transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_thermal_transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/thermal_transfer.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/thermal_transfer.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/thermal_transfer.py"
     ],
     "row_review": {
-      "reading": "Two complex returns recover the prepared exchange profile.",
-      "limit": "Establish the physical area response and coupling.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/fringe_source.md",
+      "reading": "Three timed flights would resolve the radial response. Current replies fail calibration.",
+      "limit": "Measure the matched clocks, ranges and source.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/source_transfer.md",
       "expected_mark": "🚧"
     }
   },
@@ -11817,12 +11859,16 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/turn_phase.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/visit_phase.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/visit_phase.md",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/visit_phase.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/visit_phase.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/source_transfer.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/source_transfer.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/source_transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_source_transfer.py"
     ],
     "row_review": {
-      "reading": "First replies count contacts. A separate phase test measures guide cells.",
-      "limit": "Calibrate light on the same source.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/tree_reply.md",
+      "reading": "The guide replies fail the light travel test even with station offsets.",
+      "limit": "Compare light and free motion on the same calibrated paths.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/source_transfer.md",
       "expected_mark": "🚧"
     }
   },
