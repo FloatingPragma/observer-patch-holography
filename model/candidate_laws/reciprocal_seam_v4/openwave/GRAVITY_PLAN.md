@@ -4,6 +4,12 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Shortest survey on entry 1235
+
+1. Use the [steady matched preparations](row_26/charge_profile.md). Resolve c and b from visitor frequencies and check the held sites. Retain the [equal-range example](row_26/range_profile.md) and the [one-question control](row_26/colour_range.md).
+2. Match events at 1,2,3,5,6,X,Y before taking any differences. Test the [port assignment](row_26/survey_marks.md). Require an independent rest-section distance or a theorem identifying it from records. A ruler that builds in a Euclidean chart would miss intrinsic curvature.
+3. Use the [sixteen squared-range slopes](row_26/survey_rank.md) for the fixed-volume area prediction. This covers arbitrary first-order marker motion on the stated blank. Reserve the Y placement with all six main holders as a second estimate. Control clock shifts, departures from the reference and differentiation errors. Test the sign, the zero-profile preparations and an independently predicted normalization before attributing the result to the registered source.
+
 ## Separate the instrument from the response
 
 Use the [three-write exchange measurement](row_23/three_write_profile.md) on 1235. On new copies centre the same independent area comparison at holders 3 and 4. Keep the radius, normalization and gain of each detector fixed. Compare the moving D and Z changes [at releases 0 and 2](row_26/layer_aperture.md). Require Y₂ = X₀ − X₂ within the error budget before using the ratio. Check the reflected response at 1 and hold back the comparison at 3. A direct current contribution needs an independent bound.

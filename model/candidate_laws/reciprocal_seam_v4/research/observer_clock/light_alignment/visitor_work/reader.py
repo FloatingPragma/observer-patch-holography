@@ -75,7 +75,7 @@ def experiment(lower, colour):
                 plus=(identity+identity[::-1])/20, minus=(identity-identity[::-1])/20)
     readings = {k: bank(effects, c, ops, rho, i) for i, (k, rho) in enumerate(arms.items())}
     changed = native.launch(5, priced=False)
-    alternative = native.held(changed)["home"]
+    alternative = changed.positions(changed.evolve(153, changed.injection))[-1]
     controls = panel(changed)
     settings = [observe(law(controls, rho), c["home"]) for rho in arms.values()]
     for row, rho in zip(settings, arms.values()):

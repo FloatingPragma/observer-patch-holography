@@ -33,6 +33,9 @@ earlier interventions. The span below concerns exact
 frequencies on separate copies. Any mixed or coherent
 launch on the twenty words is allowed, with the visitor
 at X. The receiver never reads a neutral label.
+The [six-write colour result](../../../../openwave/row_26/charge_profile.md)
+uses a restricted family of steady preparations. Its
+cutoff and the one below answer different questions.
 
 1. For a known visitor position the field on this tree
    is fixed. Each visitor path therefore acts on the
@@ -118,8 +121,7 @@ For each of four simulated preparations use 2³⁰ copies
 per terminal stop, seed 2026120202 and address 1370899760
 with the arm index. If the range of weights at stop j is
 rⱼ, add √(Σ rⱼ² log(2/δ)/(2N)) to the calibration error
-by Hoeffding, with δ = .0002. Charge signs are counted
-at the same release convention. At 153 the reserved
+by Hoeffding, with δ = .0002. At 153 the reserved
 answer is the presence of the lower at X.
 
 | Launch | Inferred Q | Predicted X | Observed X | Predicted mean active work |

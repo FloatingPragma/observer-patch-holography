@@ -10,6 +10,7 @@ It supplies no second stationary spin state at that price.
 
 [Design](PLAN.md) · [Position records](POSITIONS.md) ·
 [Stationary comparison](STATIONARY.md) · [Replay](experiment.py) ·
+[Changing the attachment](GEOMETRY.md) ·
 [Interval checks](certificate.py) · [Tests](test_visitor_work.py) ·
 [Scalar identities](VisitorWork.lean)
 
@@ -76,7 +77,7 @@ estimate. No frequency of X enters this meter.
 
 The work convention uses the [v4 generator](../../../../SPEC.md)
 in radians per continuing write. Multiply by six for
-the native work units. The phase per write on the lowest
+the native work units. The return phase per write on the lowest
 line is .117783 in the principal convention. Replacing
 it by the active work would give the wrong return phase.
 The matched colour has least stationary active work
@@ -90,18 +91,33 @@ reader and has a specified zero in the work meter.
 The measured cost includes the apparatus that confines
 the charge. This guide gives no transfer to a free
 excitation, exchange of two such excitations or laboratory
-mass. No calibration transfers this work to a different
-registration or supports an electron identification.
+mass. The readings leave the electron identification open.
+
+On the same six holders, moving the spoke from 3 to 2
+lowers the least active work to .127542 ± .000001.
+The colour cost moves the other way. The [home test](GEOMETRY.md)
+distinguishes the two attachment classes and predicts
+the colour return on all twelve registrations. A guide
+with six vacancies reproduces these uniform launch
+records and both least prices.
+
+On both placements at 1235 the [impulse test](IMPULSE.md)
+excludes interpreting the active prices as inverse
+responses to a common three-direction phase control.
+At 3, some direction gives a colour to lower response
+ratio below 2.08 where that interpretation needs over
+7.28. This is a calculation on supplied stationary rays.
 
 ## Replay
 
-From the repository root with the model dependencies
+From the repository root with the [model test dependencies](../../../../../../requirements-tests.txt)
+including python-flint 0.9.0
 
 ```sh
-export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 SYMPY_GROUND_TYPES=python
 m=model.candidate_laws.reciprocal_seam_v4.research.observer_clock.light_alignment.visitor_work
 python -B -W error -m "$m.experiment" --audit
-python -B -W error -m pytest -q -p no:cacheprovider --pyargs "$m"
+python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$m"
 ```
 
 The replay emits the terminal coefficients and counts.
