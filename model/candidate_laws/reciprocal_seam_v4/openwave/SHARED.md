@@ -1,5 +1,7 @@
 # Which readings constrain one v4 rule?
 
+**[Which field histories agree?](consensus/field_histories.md)** A controlled family gives the free scalar predictions for each fixed sequence of calibrated measurements in the limit. [Four outcomes](consensus/field_sequence.md) quantify one adaptive comparison. A [sharp fourth-moment control](consensus/paired_moment.md) exposes the dependence on independent copies.
+
 **Would Level 202 observers measure what we do?** [A finite agreement test](rest_reference/observer_match.md) separates the primary reports from the follow-ups. The [same local instrument](consensus/wing_records.md) recovers singlet probabilities on one branch and the [ordered scalar correlation](consensus/screen_return.md) on long paths. The [clock comparison](rest_reference/moving_clock.md) rejects a universal slowdown for two proposed clocks.
 
 16 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)

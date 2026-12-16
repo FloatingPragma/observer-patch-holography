@@ -24,6 +24,10 @@ On a three-holder follow-up, two preparations give the same single-visit charge 
 
 The smallest external comparison starts with a laboratory realization of the specified binary detector and a verified update on a miss. Record the joint miss–hit probability first, including all attempts. A disagreement rejects the proposed correspondence. A match earns that event only. To use the finite theorem, measure the rest of the tables and independently justify closure of the allowed memory and controls in both instruments.
 
+## From fixed histories to a continuum
+
+For the [controlled field instruments](../consensus/field_histories.md), one can prove convergence of every fixed finite feedback experiment along a family of increasing guides and independent copies. The [two-decision test](../consensus/field_sequence.md) gives all four joint probabilities. This requires implementation of the same calibrated instruments at each resolution. The [finite memory test](../consensus/return_memory.md) explains why agreement on one finite path alone cannot establish all delays.
+
 ## Independent checks against observations
 
 | Reading | What is assumed | Result and next comparison |

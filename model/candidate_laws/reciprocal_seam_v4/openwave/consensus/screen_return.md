@@ -23,6 +23,8 @@ Let U be the amplitude from input to output under the two matchings, relative to
 
 [Lean](ScreenReturn.lean) proves the identity for every complex U and a maximum amplitude error √53 ε per entry for absolute errors ε in each probability. This does not require a fitted complex amplitude or a superposition of different total populations. It does require coherent exchange, a parked reference and the stated routing. Conjugating every phase, including the analyzer, preserves all these probabilities. The orientation of the imaginary part uses the declared gate convention.
 
+A [rank test](return_memory.md) quantifies the memory required by exact and approximate readers. A [fourth comparison](paired_moment.md) tests what happens when the same preparation receives another question.
+
 ## Which part of the signal carries the order?
 
 Measure immediately after splitting whether r has the mark, pool both answers and repeat the experiment. Both z and w are unchanged at every lag. Now y=(z+w)/2 and m=z/4+w/2. The reconstructed complex amplitude vanishes. Separate position histories therefore cannot substitute for the final interference questions. The full generator checks every start and end pair on both alphabets, with and without this mark, through four sweeps.

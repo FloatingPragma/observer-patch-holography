@@ -164,7 +164,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | Requirement | Assessment |
 | --- | --- |
 | [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) |  |
-| [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Partial**. Local returns predict wave dispersion and a scalar correlation. Test both on one physical clock and ruler. [Evidence](openwave/row_30/README.md) · Expected ⚠️ |
+| [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Partial**. The massive wave fit and a separate free scalar limit use different calibrations. Test both with the same clocks and detectors. [Evidence](openwave/row_30/README.md) · Expected ⚠️ |
 | [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) |  |
 
 ## Hypothetical gravitational particle
