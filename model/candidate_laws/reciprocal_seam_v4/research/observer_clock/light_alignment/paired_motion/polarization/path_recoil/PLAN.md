@@ -30,3 +30,14 @@ frequency slopes and the charged energy curvature. Derive which
 parts of that relation are shared by all real steps. The phase
 counter can distinguish paths to the same endpoint. Its relation
 to distance in a larger volume needs its own evidence.
+
+## Independent repetition
+
+The (2Y+Z)/64 calculation also served to check the comparison
+code, including a trial with the known stationary interval.
+Freeze the inverse and predictions, then run one further direction
+(X−2Y+2Z)/80 on all three bearings at the same two stops. Take the
+intersection of the two training intervals at each home. Keep the
+Y and Z tag analysers and the same three controls. Use the same
+instrument for both settings. No stationary price sets a prediction
+in the replay.
