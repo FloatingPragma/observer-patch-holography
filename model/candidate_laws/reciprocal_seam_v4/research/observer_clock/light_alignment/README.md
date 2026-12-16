@@ -63,6 +63,9 @@ changes the charged contact reading.
 At the [two moving contacts](recoil/README.md), a local
 phase change excites two separated energy ranges. The
 signed signal times stay fixed on stopped copies.
+The [purchase from blank](blank/README.md) keeps the
+electric calibration fixed when a charge price changes.
+It distinguishes a common offset from no offset.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
