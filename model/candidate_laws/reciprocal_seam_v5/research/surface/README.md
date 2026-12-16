@@ -44,6 +44,16 @@ integer sums. A bounded counter gives cubic growth.
 The [energy comparison](circulation/ENERGY.md)
 depends on the path used to maintain the electric field.
 
+On the Level 202 cut [signed steps](routes/README.md)
+confine endpoint readings to two planes. Keeping them
+linear together with first-report distances requires
+five coordinates on eight names. An [arrival
+counter](routes/PULSE.md) and electric work recover
+the same steps on 45 prepared paths. [Paired
+marks](routes/DEPTH.md) recover depth through joint
+measurements, with a bound on how compact those
+marks can remain during refinement.
+
 [Protocol](PLAN.md) · [Inference](decode.py) · [Preparations and
 tests](leaves.py) · [Controls](test_surface.py) · [Counting
 identities](Leaves.lean) · [v5 instruments](../../SPEC.md)

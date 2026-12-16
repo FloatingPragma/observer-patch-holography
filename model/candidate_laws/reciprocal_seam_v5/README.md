@@ -38,6 +38,8 @@ With extra local service, [the delayed response](research/surface/dipole/README.
 
 On [two prepared cells](research/surface/circulation/README.md) ordered pulses fix the orientation of a signed circuit reading under the common calibration. Exact returns resolve six integers. A [bounded counter](research/surface/circulation/VOLUME.md) gives cubic growth. Its [lowest energy](research/surface/circulation/ENERGY.md) depends on the field preparation.
 
+At Level 202, [signed transfers](research/surface/routes/README.md) supply a test of the first-report chart. A common norm with a linear transfer reader needs five coordinates on eight names. [Two surface marks](research/surface/routes/DEPTH.md) can encode depth. Their minimum separation in contacts grows at least linearly with that depth in chart steps.
+
 ## Four complete spheres
 
 The [source archive and manifest digests](preparations.json) identify the preparations from `20261203-electric-seams-v1`, seed 2026120113. The [v5 replay](spheres.json) uses one primary pass and sharp electric shot zero under `20261216-recorded-seam-v5`. It reuses the enrollment, priorities and initial home loads. The terminal outcomes come from v5. Every owner, abstention and appointment outcome contributes. This is a small-sphere check separate from any Level 202 simulation.
