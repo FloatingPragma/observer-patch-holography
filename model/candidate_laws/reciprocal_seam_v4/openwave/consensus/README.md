@@ -2,6 +2,8 @@
 
 14 December 2026 · [Registered v4](../../SPEC.md) · [Scorecard](../../SCORECARD.md) · [Initial questions](PLAN.md) · [Scope of the independent review](REVIEW04.md)
 
+**[One local detector, two comparisons](wing_records.md)**. Three settings on either side recover a singlet reading on one selected branch. See the [Delft count test](delft_transfer.md) and the [rank limit on one wing](current_rank.md). The [long-guide version](screen_return.md) reads the ordered continuum kernel from sharp launches. A [rotated test](cone_return.md) separates the angular hypothesis from the measured contact.
+
 **[Test the entropy slopes of three overlapping regions](volume_test.md)** against a material source assigned symmetrically on each link. No common positive reference passes all three under the stated clock calibration. A directional assignment can match them after fitting.
 
 **[Two timing controls on the same source](proper_response.md)** recover the stationary derivative using integer counts. Under the stated common-volume assumptions a shared area response of rank one fails on two hidden preparations. The area response of an actual reconstructed geometry still needs to be derived.

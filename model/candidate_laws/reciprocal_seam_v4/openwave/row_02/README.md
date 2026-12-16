@@ -1,5 +1,7 @@
 # Row 02 · What could an observer use as a rest energy?
 
+[All resolved stationary bands](../rest_reference/lepton_spacing.md) miss the three charged-lepton spacings with one scale and offset. The [joint clock test](../rest_reference/moving_clock.md) checks the motion interpretation without a species assignment.
+
 [Both branches of a charged pair](../rest_reference/branch_ratio.md) disagree on a common squared momentum under the tested energy law. The [reference check](../rest_reference/reference_slip.md) bounds the phase drift needed to change this result. The experiment leaves the energy of a single isolated charge open.
 
 **[What can be assigned on the nine Level 202 paths?](../rest_reference/mass_table.md)** Of 108 settings, 72 show two separated stationary branches on the repeated guide and 36 have a crossing with opposite currents. [End holders](../rest_reference/wait_meter.md) measure the cost of a contact relative to waiting. [A single receiver](../rest_reference/sharp_return.md) selects the splitting within six calibrated classes. [Three kicks](../rest_reference/directional_kick.md) measure a transient response. [Charge-only comparisons](../rest_reference/occupancy_gap.md) limit an extra constant amplitude in a specified model of the spatial gap. A [common price per lower](split_clock.md) remains invisible.

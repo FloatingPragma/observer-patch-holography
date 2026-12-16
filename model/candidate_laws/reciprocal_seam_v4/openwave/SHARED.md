@@ -1,5 +1,7 @@
 # Which readings constrain one v4 rule?
 
+**Would Level 202 observers measure what we do?** [A finite agreement test](rest_reference/observer_match.md) separates the primary reports from the follow-ups. The [same local instrument](consensus/wing_records.md) recovers singlet probabilities on one branch and the [ordered scalar correlation](consensus/screen_return.md) on long paths. The [clock comparison](rest_reference/moving_clock.md) rejects a universal slowdown for two proposed clocks.
+
 16 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
 **Which energies can the same records distinguish?** The [end holder](row_15/released_order.md) predicts two duration comparisons. The [three-charge test](row_13/cluster_guard.md) explains why a single stop can miss costs inside a sweep. [Nine visits](row_13/credit_tail.md) fix the required opening credit under exact compensation. [Sharp returns](row_23/scale_action.md) measure the local action on a different guide. [Two simultaneous hops](row_23/scale_action_pair.md) distinguish an interaction that cancels from every single-charge reading.

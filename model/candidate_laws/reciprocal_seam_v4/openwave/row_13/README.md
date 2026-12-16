@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+The [untagged charge detector](charged_watch.md) still works when neutral members move ahead. On the finite preparation it bounds the earlier occupation needed for a charged fragment to reach the far end.
+
 [A three-charge displacement test](cluster_guard.md) bounds the rate of finding one charge far out. [Nine visits](credit_tail.md) give the exact minimum credit a supplied store needs on this launch. Long-term binding of the full groups remains open.
 
 **[Three live charges at equal launch price](core_flight.md)** remain close on the touching preparation at every chosen stop through 1,400 writes with probability above .984. A separated release stays distinguishable. The two complete nine-stock groups still need a common binding and rest test.
