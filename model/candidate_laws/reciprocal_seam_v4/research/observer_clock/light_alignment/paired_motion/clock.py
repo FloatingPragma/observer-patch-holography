@@ -43,6 +43,38 @@ def response(h, v, points, e, k, reference, phase, pitch, direction):
     return table
 
 
+def propagate(lap, points, count):
+    """Neutral signal weighted by the two displacements, row by row."""
+    i, j = np.triu_indices(3)
+    products = points[:, i]*points[:, j]
+    source = np.column_stack((np.ones(len(points)), points, products))
+    evolution = expm_multiply(-1j*count*lap, source).imag/count
+    linear = evolution[:, 1:4]
+    values = (evolution[:, 4:]+products*evolution[:, :1]
+              -points[:, i]*linear[:, j]-points[:, j]*linear[:, i])
+    tensor = np.empty((len(points), 3, 3))
+    tensor[:, i, j] = values
+    tensor[:, j, i] = values
+    return tensor
+
+
+def moving_reference(table, signals, v, k, uniform):
+    ratios = list(table[0]["range"])
+    start = table[0]["scale"]
+    comparison = list(eigvalsh(k, uniform))
+    for stop, signal in zip(table[1:], signals, strict=True):
+        test = np.array(stop["tensor"])
+        ref = np.einsum("i,ijk->jk", v*v, signal)
+        if np.linalg.eigvalsh(ref).min() <= 0:
+            raise ValueError("Nonpositive mean neutral reference")
+        measured = eigvalsh(test, ref)
+        ratios.extend(measured)
+        comparison.extend(eigvalsh(test, signal.mean(axis=0)))
+        stop["neutral"] = dict(**fit(ratios), reference=ref.tolist(), stop=fit(measured),
+                               frozen_error=float(max(abs(measured/start-1))),
+                               uniform=fit(comparison))
+
+
 def common(rows):
     """Same calibration of price times response across all supplied preparations."""
     return [fit([r["price"]*y for r in rows for y in r["clock"][i]["range"]])

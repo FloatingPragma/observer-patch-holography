@@ -61,6 +61,8 @@ def experiment():
         weights, lap, neutral, graphs[mode] = reference(data, mode)
         if mode == "single":
             continue
+        if mode == "relay":
+            pulses = [clock.propagate(lap, data.optics, t) for t in clock.STOPS]
         arms = {}
         for label, table in bills.items():
             prices = table[data.terminals]
@@ -71,14 +73,15 @@ def experiment():
             for case, price in cases.items():
                 later = mode == "relay" and case == "shared"
                 home = data.homes[0] if later and label == "terminal" else None
-                run = charge.compare(data, weights, lap, neutral, price, later, home)
+                run = charge.compare(data, weights, lap, neutral, price,
+                                     pulses if later else None, home)
                 run["purchase"] = purchase(run, evidence["error"])
                 results[case] = run
             arms[label] = results
         runs[mode] = arms
         if mode == "relay":
             repeat = other["terminal"][data.terminals].mean(axis=1)
-            check = charge.compare(data, weights, lap, neutral, repeat, later=True,
+            check = charge.compare(data, weights, lap, neutral, repeat, signals=pulses,
                                    home=data.homes[1])
     adjusted = [runs["relay"][key]["shared"] for key in ("terminal", "occurrence")]
     return dict(manifest=screen_inputs.MANIFEST, extract=screen_inputs.EXTRACT,

@@ -29,3 +29,21 @@ electric potential. Any constant must drop out
 of these motion measurements. Test the latter
 identity on a small irregular graph using the full
 amplitude table. Keep the unadjusted grounds.
+
+## Can the opening itself explain the late difference?
+
+The neutral amplitude rows weighted by position
+frequencies pass the two-count test. At eight
+counts the terminal comparison misses by 3.49%
+at the fixed scale. Launch a second control using
+the positive square roots of the same frequencies
+as coherent neutral amplitudes. Keep the measured
+position phases, all mobile links and the same
+stops. Without the electric term the incoming
+packet need not be stationary. Compare its actual
+impulse response at every stop to the charged
+response, with no free scale. Check the effect of
+also supplying the independently calibrated electric
+profile to that neutral preparation, with its constant
+part omitted. Keep the latter as a control on what
+motion can measure about an absolute work offset.
