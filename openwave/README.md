@@ -45,6 +45,6 @@ pin proposals in [research](../model/candidate_laws/reciprocal_seam/openwave/REA
 
 The [owner's threshold](../model/candidate_laws/reciprocal_seam/openwave/ROW_PROGRAM.md#shared-premises-first)
 for considering a submission or repin is five expected full credits and ten additional partial credits on one
-frozen candidate. The v3 forecast is zero full and two partial. Among the ten assessed v4 rows, the forecast is zero full and four partial. Each filing also requires an expected ✅ on the
+frozen candidate. The v3 forecast is zero full and two partial. Across [all 31 assessed v4 rows](../model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW.md), the forecast is zero full and four partial. Each filing also requires an expected ✅ on the
 complete criterion, [exact-version review](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#9-filing-gates) and owner
 authorization. The owner files one PR per row, including any required pin proposal. Only the maintainers award credit.
