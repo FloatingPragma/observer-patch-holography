@@ -9,6 +9,9 @@ from .....openwave.row_26 import screen_patch
 from .charge import DIRECTION, PITCH
 
 
+JOINT = np.array([2., 1., 2.])/3
+
+
 def paths(origin, links):
     parents = {origin: None}
     todo = deque([origin])
@@ -54,6 +57,21 @@ def round_trip(size):
         raise ValueError("Failure to restore electrostatic records")
 
 
+def phases(data, direction):
+    """Two reads of the charge with fixed terminal scores."""
+    x, y, z = data.optics.T
+    settings = np.stack((np.column_stack((x, y-z)), np.column_stack((x, y+z))), axis=1)
+    scores = np.empty((len(data.labels), 2))
+    scores[data.terminals] = settings
+    active = scores[data.terminals]
+    if np.max(abs(active-settings)) > 1e-8:
+        raise ValueError("A terminal needs different scores on different pairs")
+    u, v, w = direction
+    phase_a = PITCH*(active[:, 0] @ [u, (v-w)/2])
+    phase_b = PITCH*(active[:, 1] @ [0., (v+w)/2])
+    return np.exp(1j*phase_a), np.exp(1j*phase_b)
+
+
 def compare(data):
     names, links, _ = screen_patch.read()
     tree = paths(np.searchsorted(names, data.homes[0]), links)
@@ -66,20 +84,11 @@ def compare(data):
     for length in set(steps):
         round_trip(length)
 
-    # One planar score per terminal. Y and Z are relative to the origin pair.
-    x, y, z = data.optics.T
-    settings = np.stack((np.column_stack((x, y-z)), np.column_stack((x, y+z))), axis=1)
-    scores = np.empty((len(data.labels), 2))
-    scores[data.terminals] = settings
-    active = scores[data.terminals]
-    if np.max(abs(active-settings)) > 1e-8:
-        raise ValueError("A terminal needs different scores on different pairs")
-    u, v, w = DIRECTION
-    phase_a = PITCH*(active[:, 0] @ [u, (v-w)/2])
-    phase_b = PITCH*(active[:, 1] @ [0., (v+w)/2])
-    phase = np.exp(1j*phase_a)*np.exp(1j*phase_b)
-    joint = np.exp(1j*PITCH*(data.positions @ DIRECTION))
-    error = float(max(abs(phase-joint)))
+    error = 0.
+    for direction in (DIRECTION, JOINT, *np.eye(3)):
+        left, right = phases(data, direction)
+        joint = np.exp(1j*PITCH*(data.positions @ direction))
+        error = max(error, float(max(abs(left*right-joint))))
     if error > 1e-8:
         raise ValueError("Phase disagreement")
     return dict(shortest=min(steps), longest=max(steps), distinct=len(set(steps)),

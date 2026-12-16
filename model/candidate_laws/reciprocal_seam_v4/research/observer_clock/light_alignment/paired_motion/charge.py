@@ -54,15 +54,15 @@ def prepare(h):
                    participation=float(1/(v**2 @ v**2)))
 
 
-def recoil(data, h, v, k):
+def recoil(data, h, v, k, direction=DIRECTION, phase=None):
     """Use a separate optical decoder for the withheld direction and position."""
-    x = data.optics @ DIRECTION
+    x = data.optics @ direction
     x -= x @ (v*v)
-    value = float(DIRECTION @ k @ DIRECTION)
+    value = float(direction @ k @ direction)
     q = PITCH
     high = value*q*q/2
     low = high*(1-q*q/12)
-    psi = v*np.exp(1j*q*x)
+    psi = v*(np.exp(1j*q*x) if phase is None else phase)
     measured = float(np.vdot(psi, h @ psi).real-v @ (h @ v))
     if not low-1e-11 <= measured <= high+1e-11:
         raise ValueError("Mixed work outside the predicted interval")
@@ -70,7 +70,8 @@ def recoil(data, h, v, k):
     both = expm_multiply(-1j*h, np.column_stack((psi, opposite)))
     move = x @ abs(both)**2
     return dict(direction=value, lower=low, upper=high, work=measured,
-                signed_motion=float((move[0]-move[1])/2))
+                signed_motion=float((move[0]-move[1])/2),
+                along=(data.optics.T @ (abs(both[:, 0])**2-abs(both[:, 1])**2)/2).tolist())
 
 
 def scalar(k, reference):
@@ -88,10 +89,18 @@ def local_reference(data, weights, v, k):
     return dict(**scalar(k, reference), tensor=reference.tolist(), lost=missing.tolist())
 
 
-def compare(data, weights, lap, neutral, price):
+def compare(data, weights, lap, neutral, price, probe=False):
     h = lap+diags(price)
     v, output = prepare(h)
     k = curvature(data, weights, v, data.positions)
+    if probe:
+        from . import echo, reader
+        left, right = echo.phases(data, echo.JOINT)
+        output["echo"] = recoil(data, h, v, k, echo.JOINT, left*right)
+        u, y, z = echo.JOINT
+        omit = np.array([u, (y-z)/2, (z-y)/2])
+        output["omit"] = recoil(data, h, v, k, omit, left)
+        output["reading"] = reader.read(data, weights, price, v, h)
     return dict(**output, static=float(price @ (v**2)), moving=float(v @ (lap @ v)),
                 tensor=k.tolist(), **scalar(k, neutral),
                 local=local_reference(data, weights, v, k), mixed=recoil(data, h, v, k))
