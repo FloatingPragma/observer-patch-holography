@@ -1,5 +1,10 @@
 # Row 13 · Do three tagged groups persist together?
 
+[Two local contacts](flank_work.md) predict the cost of [widening two
+gaps](fragment_work.md). For eight visits the price rises on N and falls
+on P. The preparation pays for the initial separation. The threshold
+for spontaneous separation remains open.
+
 [At any age](charged_floor.md), choosing fairly between two stops one sweep apart gives an electrically exposed opening with probability above 11% on N and 8% on P. [A local charge return](neutral_gap.md) tests whether the exposed seat at the first outward transfer is vacant. An opening alone does not establish permanent separation.
 
 [The four neutral stars](star_release.md) minimize the electric price. In the first matching the exchange can pay for a gap with probability .499996. This tests the proposed price argument for binding.

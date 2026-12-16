@@ -1,5 +1,11 @@
 # Row 23 · Does the measured interaction run with scale?
 
+[Fifty-four signs](../row_26/q_quadratic.md) and one calibration predict
+840 hop rates on the eleven-home tree. An [electric circulation](../row_26/q_shape.md)
+tests the dependence of the price on frequency if the same contact
+pays the field increment. The relation of these frequencies to measured
+momentum transfer remains open.
+
 [Two starting placements](star_memory.md) let a receiver test the full two-dimensional intermediate response under a fixed extra unitary. Intermediate placements change the frequency response even at fixed coupling. The onset of running still needs an independent scale.
 
 [Two free visits](free_payment.md) transfer a charge with certainty at three different field costs. The [free return](../row_26/free_return.md) tests the same price convention after both pairs reverse. The transfer rate alone misses the sign.

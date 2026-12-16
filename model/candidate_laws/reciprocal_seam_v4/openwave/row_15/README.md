@@ -1,5 +1,10 @@
 # Row 15 · Can the two nines be weighed separately?
 
+The [quadratic ambiguity](q_offset.md) changes the apparent difference
+between the mobile groups. Including the parked companion cancels it.
+The [field action test](../row_26/q_clock_cost.md) identifies another
+missing comparison between the contact price and the cost of a pulse.
+
 [A measured opening](moving_work.md) costs electric energy on N and releases it on P across both prepared two-line families. An unresolved rest offset remains even with the sign of work known.
 
 [The first reconnection](contact_work.md) resolves the electric work of two different pairs. A separate D–L calibration predicts the held transfer on P. This leaves the common rest reference open.

@@ -1,8 +1,17 @@
 # Which readings constrain one v4 rule?
 
+**Must the repair change?** [The registered field updates](row_26/q_strokes.md)
+admit a nonnegative generator for each part and a conserved centred
+energy at full writes. The [stationary oscillator test](row_26/q_cross_cost.md)
+constrains a different identification. Compare an independently
+running [BK clock](row_27/q_bk_clock.md) and the controller before
+using either price for material stress.
+
+**How much energy do the observers actually determine?** On eleven homes [54 measured signs](row_26/q_quadratic.md) fix all quadratic price differences in the tested inventory after one calibration. The [charge-square offset](row_15/q_offset.md) cancels with the companion present. Two [local contact readings](row_13/flank_work.md) recover opposite costs of widening staged groups. The [field test](row_26/q_clock_cost.md) leaves a mixed work difference under a shared continuous clock. These comparisons separate the remaining questions of binding, reference energy and energy delivered by the controller.
+
 **What can be transferred from a matter release to a field?** [Q's first two answers](row_26/q_release.md) and [the exchange signs](row_15/q_work.md) show where the information moves. A [second phase reading](row_26/q_action.md) checks the action unit. The [generator comparison](row_26/q_generator.md) leaves two different energy predictions on the same integer records. The [AB reversal](row_15/q_flip.md) tests the missing work. Two [conserved comparisons](row_26/q_conserved.md) predict both early entropy slopes. Identify the physical generator before using either energy as the source of curvature or as an excitation mass.
 
-**Which record can place the extra unit fairly?** [A local exchange-sign measurement](repair_comparison/README.md) and [a previous private bit](repair_comparison/coin.md) give two conditional constructions. Both require an additional operation. The ordinary primary response leaves the 20 odd pairs in place.
+**Which record can place the extra unit fairly?** A [terminal sign](repair_comparison/odd_placement.md) or [adaptive sharp comparisons](repair_comparison/fair_release.md) can give fair placement on releasable orders. A [previous private bit](repair_comparison/coin.md) works with an extra booking. The ordinary primary response leaves all 20 odd pairs in place.
 
 **When does one price work for the field and the receiver?** [Two electric records](row_26/balanced_signal.md) decide it on a responding contact. The [area derivative of the action](row_26/face_variation.md) can be read from two magnetic powers. [Two clocks and a vacancy](row_27/wake_clock.md) test the timing interpretation on the same returns.
 
