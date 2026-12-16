@@ -80,6 +80,13 @@ positive change of the address reading after one count.
 The charge responds too weakly for one common conversion
 between pulse propagation, work and recoil when each
 observer uses the centre of its reported corners.
+With [clocked echoes](causal_range/README.md) two
+launchers per group can distinguish all 349 pairs tied
+by the corner and electric readings. First changes
+reverse order on 61 pairs. If each charge reading is
+local on the one-count signal clock, no placement of
+the addresses gives the free three-axis response at
+the measured work.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
