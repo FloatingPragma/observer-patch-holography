@@ -13,6 +13,12 @@ The two can be told apart by varying a tangential phase and a tag.
 [Scalar proofs](SurfaceVolume.lean) · [Tests](test_surface_volume.py) ·
 [Wall tests](test_wall.py)
 
+The [direction-sign experiment](frames/README.md) retains
+independent mirrors on the finite charts. Two moving probes
+infer the resting price, detect a changed charge balance
+and predict new tag readings on all 11,778 reports. A separate
+test compares that energy scale in two optical frames.
+
 ## What is actually measured?
 
 Use Level 202, radius 3000, run `20261203-electric-seams-v1`,

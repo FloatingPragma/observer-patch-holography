@@ -29,8 +29,14 @@ def witness(ports, h, centre, turn):
 
 def transfers(ports, h, rng):
     pulse.error(ports)  # Check that the first calibration cannot wrap.
-    gates, records, budget = [], [], []
     responses = [pulse.matrix(ports, h, pulse.PITCH*axis) for axis in np.eye(3)]
+    return calibrate(responses, rng)
+
+
+def calibrate(axial, rng):
+    """Construct the two perpendicular turns from three oriented responses."""
+    gates, records, budget = [], [], []
+    responses = list(axial)
     targets = list(transport.AXES)
     # Rotate between Y and its diagonal with Z. Repeat with just the Z
     # path reversed to test a sign invisible to every individual strength.

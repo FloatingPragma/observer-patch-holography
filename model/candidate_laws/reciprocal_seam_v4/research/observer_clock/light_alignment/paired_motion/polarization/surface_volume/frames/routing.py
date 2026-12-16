@@ -72,12 +72,8 @@ def direction_map(ports, frame):
     return perm
 
 
-def build(ports, count=8):
-    n = len(ports.reports)
+def rule(ports, missing, count):
     frames = signs(count)
-    # The first copy of the input supplies exactly the real graph.
-    raw = ports.targets[:n]
-    missing = raw >= n
     outward = missing @ (ports.weights[:, None]*ports.directions)
     # Integer step coordinates and multiplicities give exact ties.
     scales = np.array([np.sqrt(3), 1., 1.])/2
@@ -89,7 +85,7 @@ def build(ports, count=8):
     axis = np.where(ties, -1, norm.argmax(axis=1))
 
     lookup = {tuple(f): i for i, f in enumerate(frames)}
-    reflection = np.full(raw.shape, lookup[(-1, -1, -1)], dtype=int)
+    reflection = np.full(missing.shape, lookup[(-1, -1, -1)], dtype=int)
     mirrored = np.zeros_like(missing)
     for k in range(3):
         flip = np.ones(3, dtype=int)
@@ -101,6 +97,17 @@ def build(ports, count=8):
         valid &= ports.directions[None, :, k] != 0
         reflection[valid] = lookup[tuple(flip)]
         mirrored |= valid
+    return axis, mirrored, reflection
+
+
+def build(ports, count=8):
+    n = len(ports.reports)
+    frames = signs(count)
+    # The first copy of the input supplies exactly the real graph.
+    raw = ports.targets[:n]
+    missing = raw >= n
+    axis, mirrored, reflection = rule(ports, missing, count)
+    lookup = {tuple(f): i for i, f in enumerate(frames)}
     # Cancel at the same report. The chosen axis is unchanged on reversal.
     targets = []
     for j, frame in enumerate(frames):
