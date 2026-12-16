@@ -51,6 +51,10 @@ def check(results):
         spin = row["spin"]
         if min(spin["order"]) < 1-1e-12 or spin["sign"] != -1:
             raise ValueError("Check turns and occupied exchange")
+        np.testing.assert_allclose(spin["full"], np.tile([1., 0.], (6, 1)), atol=1e-12, rtol=0)
+        np.testing.assert_allclose(spin["selection"], [[.25, 0., .75], [.125, .125, .75]],
+                                   atol=1e-12, rtol=0)
+        np.testing.assert_allclose(spin["bypass"], [0., .25, .75], atol=1e-12, rtol=0)
         if np.max(abs(np.asarray(spin["counts"])/motion.COPIES-spin["selection"])) > motion.pad():
             raise ValueError("The charged crossing missed its band")
     for home, key, read in [(x, "balanced", x["free"]) for x in homes]+[
@@ -62,6 +66,9 @@ def check(results):
             raise ValueError("Held delivery missed")
     if "response" in results:
         gap = homes[0]["store"]["balanced"]["half"]
+        local = results["local"]
+        if not (local["mixed"] > 0 and local["relaxed"][2] < gap < local["shared_tags"][2]):
+            raise ValueError("Check the relaxation control against the uniform price")
         np.testing.assert_allclose(results["response"]["inferred"], gap, atol=1e-9, rtol=0)
         if max(results["response"]["rates"]) >= .25:
             raise ValueError("Check the immediate recoil comparison")

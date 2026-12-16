@@ -144,9 +144,61 @@ using occupations zero or one in those modes.
 The [small comparison](loop.py) sums the occupied spectrum
 for 4096 sign patterns on a separate reflecting patch.
 The closest mixed choice lies .00175279 above the minimum.
-The theorem compares neutral filled references. An added
-charge is measured at fixed winding. Relaxing the winding
-during delivery is a different experiment.
+This proves the neutral choice. For a charged preparation
+the answer depends on which stocks may move.
+
+## Can the circuit reduce the delivery price?
+
+Start at either uniform minimum u. Allow the observers to
+choose any static winding reachable by transporting only
+lowers through vacancies, restoring the routing wires.
+Keep Q fixed across comparisons. Each exchange changes
+the signed reading on the traversed link by ±3. On the
+link a to b the reading is p−1 even after occupation.
+Thus p = u+3k with integer k on each loop. A full
+circuit returns the stock and realizes a step of three
+on an empty terminal pair. Requiring reachability can
+only reduce the set of sectors compared below.
+
+In units of 1/108 the extra empty price of such a loop is
+
+    C(u+3k)−C(u) = 36k²+(24u−36)k ≥ 24|k|.
+
+The change on occupied seats is 18k times the difference
+of two occupation numbers. Even in a superposition its
+mean is at least −18|k|. Summing gives a strict penalty
+of at least 6 Σ|k| on every input for any nonzero change.
+The [integer calculation](Polarization.lean) checks both
+signs. Taking minima at the same inventory preserves the
+bound. It applies to delivery and withdrawal as well
+as to the filled reference. The uniform price survives
+this larger class of comparisons on both full charts.
+It assumes no coherent coupling between winding sectors.
+
+There is a [counterexample](test_reference.py) to extending
+that conclusion to arbitrary integer changes. A unit colour
+stock taking the same four steps changes p by one. Compare
+static prices if the external preparation can select either
+winding separately for every tag. On the three-booking
+test the charge fits more cheaply on a mixed background.
+All prices below subtract the uniform filled minimum.
+
+| Three bookings, radians per count | Withdrawal | Delivery |
+| --- | ---: | ---: |
+| Uniform loops | .02777778 | .02777778 |
+| Best mixed loops with both tags tied | .03025822 | .03025822 |
+| Best mixed loops with separate tags | .02326697 | .02326697 |
+
+Flip the first tag at booking index 2 on both copies.
+The filled price rises by .00748729. The resulting
+addition still beats the uniform price after paying that
+increase. The test checks both costs by occupied orbital
+traces against a separate singular-value calculation.
+Clipping above excludes any gain from more distant
+integers. These are numerical comparisons on the small
+patch. The colour paths in the main experiment are frozen.
+A dynamical face field, a mobile colour source or work
+to prepare it would require its own accounting.
 
 ## One charge, two charges and the switch
 

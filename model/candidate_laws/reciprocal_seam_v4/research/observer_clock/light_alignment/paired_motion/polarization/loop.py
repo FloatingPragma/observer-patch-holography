@@ -58,16 +58,24 @@ def three():
 
 
 def exhaustive(q):
-    """Enumerate sign choices and sum occupied levels, without pinching."""
+    """Compare filled minima with delivery and withdrawal at relaxed windings."""
     n = q.shape[0]
-    if n > 12:
-        raise ValueError("Use a small control")
+    if n > 12 or n % 4:
+        raise ValueError("Use a small control with two tags and two copies")
     h = transport.hamiltonian(q, (0, 0)).toarray()
     position = np.arange(2*n)
-    prices = []
-    for p in product((1, 2), repeat=n):
+    settings = np.array(list(product((1, 2), repeat=n)))
+    bills = []
+    for p in settings:
         d = np.array([supply.price(fields(k)) for k in p])
         h[position, position] = d.T.ravel()
-        prices.append(np.linalg.eigvalsh(h)[:n].sum())
-    return dict(count=len(prices), mirror=prices[-1]-prices[0],
-                mixed=min(prices[1:-1])-prices[0], connected=components(q))
+        bills.append(np.linalg.eigvalsh(h).cumsum()[n-2:n+1])
+    # C(1) = C(2). Include the entire filled reference when changing sectors.
+    costs = np.asarray(bills)-bills[-1][1]
+    same = np.all(settings[:, :n//2] == settings[:, n//2:], axis=1)
+    mixed = np.any(settings != settings[:, :1], axis=1)
+    return dict(count=len(costs), mirror=-costs[0, 1],
+                mixed=costs[mixed, 1].min(), connected=components(q),
+                uniform=costs[-1], relaxed=costs.min(axis=0),
+                shared_tags=costs[mixed & same].min(axis=0),
+                cheapest=settings[costs[:, 2].argmin()])

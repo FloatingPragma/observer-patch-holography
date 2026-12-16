@@ -59,6 +59,11 @@ def test_reference_and_exchange():
     probe = loop.exhaustive(q)
     assert abs(probe["mirror"]) < 1e-12 and probe["mixed"] > .001
     assert probe["connected"] == 1
+    assert probe["count"] == 4096
+    np.testing.assert_allclose(probe["uniform"], [1/36, 0, 1/36], rtol=0, atol=1e-13)
+    for j in (0, 2):
+        assert .0232669 < probe["relaxed"][j] < .0232671
+        assert .0302581 < probe["shared_tags"][j] < .0302583
     # Compare every two-mode occupied transfer, including both empty and full.
     hop = np.eye(2)[::-1]
     expected = supply.wires.interchange(supply.wires.turns.sparse())

@@ -86,6 +86,36 @@ promotion unchanged. The separate delivery and withdrawal
 prices become 15/108 and 3/108. A motion fit or half a pair
 cost alone therefore cannot weigh the individual addition.
 
+The [winding test](LOOP.md#can-the-circuit-reduce-the-delivery-price)
+proves that changing the loops by whole lower transfers
+cannot reduce this minimum on the selected array. Allowing
+unit changes reduces it on a separate three-booking patch
+when each tag has its own electric preparation.
+
+## What survives a change of reference?
+
+On the nine [v4 guides](../../../../../openwave/rest_reference/wait_meter.md)
+at Level 202 radius 13952 the holders compare a contact
+with waiting. The [control](test_reference.py) replays
+all 108 settings with the original holders, writes and
+manifest. Adding .006 on active contacts shifts the
+inferred first contact by .006. Adding 6/108 on every
+write, waits included, preserves all four probabilities.
+The two experiments use separate clocks and preparations.
+
+On this array a price u per lower on the array and v
+in the store shifts the delivery reading by u−v and the
+withdrawal by v−u. Promotion and relative motion keep
+the same price. For u = 1/108 and v = 0 the store clock
+separates 4/108 from 2/108. If u = v the entire generator
+shifts by u times the fixed total inventory. Every arm
+at the same stop gains the same phase, including during
+a switch. The store resolves a difference between
+locations. A common cost per conserved lower remains
+undetermined even with that instrument.
+
+## How precise are the readings?
+
 The replay uses 2³⁸ simulated copies per frequency, seed
 2026120202 and the home address. Each home reads nine
 store frequencies and six exchange outcomes. Each of three

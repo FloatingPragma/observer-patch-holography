@@ -164,6 +164,8 @@ class Supply:
             term = swap_term(stock.get(i, 0), stock.get(j, 0), field.read(i, j))
             if (term.left, term.right) != (0, 5):
                 raise ValueError("A delivery needs a vacancy")
+            if term.flux-term.prior_flux != 3:
+                raise ValueError("A lower transfer must preserve the flux modulo three")
             field.apply_term(i, j, term)
             stock[j] = stock.pop(i)
             if field.read(j, i) != -term.flux:
