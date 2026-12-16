@@ -1,5 +1,7 @@
 # Which readings constrain one v4 rule?
 
+**What can be transferred from a matter release to a field?** [Q's first two answers](row_26/q_release.md) and [the exchange signs](row_15/q_work.md) show where the information moves. A [second phase reading](row_26/q_action.md) checks the action unit. The [generator comparison](row_26/q_generator.md) leaves two different energy predictions on the same integer records. The [AB reversal](row_15/q_flip.md) tests the missing work. Two [conserved comparisons](row_26/q_conserved.md) predict both early entropy slopes. Identify the physical generator before using either energy as the source of curvature or as an excitation mass.
+
 **Which record can place the extra unit fairly?** [A local exchange-sign measurement](repair_comparison/README.md) and [a previous private bit](repair_comparison/coin.md) give two conditional constructions. Both require an additional operation. The ordinary primary response leaves the 20 odd pairs in place.
 
 **When does one price work for the field and the receiver?** [Two electric records](row_26/balanced_signal.md) decide it on a responding contact. The [area derivative of the action](row_26/face_variation.md) can be read from two magnetic powers. [Two clocks and a vacancy](row_27/wake_clock.md) test the timing interpretation on the same returns.

@@ -128,6 +128,8 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
     names = [short(r) for r in results] if comparison else ['Assessment']
     index = local_link('model/candidate_laws/CANDIDATE.md', directory)
     evidence = local_link('model/evaluation/EVIDENCE.md', directory)
+    guidance = 'Select a criterion ID to read its acceptance test and the scope of the evidence.'
+    coverage = 'Blank cells await an assessment.'
     if template:
         lines = ['# Candidate law scorecard template', '',
                  f'All candidate scorecards use these criteria. Select a law to see its card. [Candidate index]({index})', '']
@@ -140,10 +142,15 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
                  f'[Law overview]({overview}) · [Shared template]({common}) · [Candidate index]({index})', '']
         if selected[0] is None:
             lines.extend([measured(result, directory), ''])
+        elif selected[0]:
+            criteria = {case['id'] for group in result['requirements'] for case in group['criteria']}
+            keys = set(CHECKS) | criteria | {'joint-' + key for key in result['joint']}
+            if selected[0] == keys and all(result['checks'].get(key, {}).get('status') in GRADES for key in CHECKS):
+                coverage = f'**All {len(keys)} criteria assessed.** Open rows still require evidence.'
     else:
         lines = ['# Candidate law comparison', '', candidate_table(results, directory, scopes), '']
     lines.extend([
-             'Select a criterion ID to read its acceptance test and the scope of the evidence. Blank cells await an assessment.', '',
+             f'{guidance} {coverage}', '',
              '**Demonstrated** means the evidence meets the stated criterion on its declared domain. **Partial** identifies a measured or proved part and a remaining condition. **Open** means the available evidence leaves the question undecided. **Counterexample** identifies a tested construction or claim contradicted in its stated domain.', '',
              'Several criteria can use the same experiment at different scopes.', '',
              '## Common carrier and parameter checks', '',
@@ -186,6 +193,12 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
                 summary = (f"{nonzero} of {len(rows)}" if len(graded) == len(rows)
                            else f"{len(graded)} of {len(rows)} assessed · {nonzero}")
                 lines.extend(['', f"**{short(result)}** · {summary}."])
+                if (not comparison and scope is not None and group['id'] == 'openwave' and len(graded) == len(rows)
+                        and all(case.get('row_review') for case in graded)):
+                    marks = [case['row_review']['expected_mark'] for case in graded]
+                    lines.extend(['', f"Local forecast for OpenWave · {marks.count('✅')} full (✅), "
+                                  f"{marks.count('⚠️')} partial (⚠️), {marks.count('🚧')} uncredited (🚧). "
+                                  "Only OpenWave maintainers award marks."])
         domain = None
         for i, cases in enumerate(rows):
             row = cases[0]

@@ -525,6 +525,15 @@ def test_v4_scorecard_keeps_brief_assessments_and_links_to_detailed_evidence():
     assert reviewed == set(ev.report.CHECKS) | criteria | {'joint-' + key for key in result['joint']}
     rendered = ev.report.scorecard([result], directory, scopes=scopes)
     assert 'Unmeasured' not in rendered
+    assert f'All {len(reviewed)} criteria assessed.' in rendered
+    assert 'Blank cells await' not in rendered
+    forecasts = [case['row_review']['expected_mark'] for group in result['requirements']
+                 if group['id'] == 'openwave' for case in group['criteria']]
+    assert len(forecasts) == 31
+    for mark, name in (('✅', 'full'), ('⚠️', 'partial'), ('🚧', 'uncredited')):
+        assert f'{forecasts.count(mark)} {name} ({mark})' in rendered
+    partial = ev.report.scorecard([result], directory, scopes={result['candidate']: reviewed - {'OW-26'}})
+    assert 'Blank cells await' in partial and 'Local forecast for OpenWave' not in partial
     ledger = ev.report.evidence_ledger([result])
     for key in reviewed:
         if key in ev.report.CHECKS:

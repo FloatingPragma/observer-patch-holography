@@ -1,0 +1,99 @@
+{
+  "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "Q": [
+    1597177412,
+    1597177456
+  ],
+  "cases": {
+    "minus": {
+      "sign_product": "-1/2",
+      "n_odd_0_1_2": [
+        "1/8",
+        "3/4",
+        "1/8"
+      ],
+      "switch_on_mean_over_g": "12",
+      "switch_on_variance_over_g_squared": "36",
+      "sharp_then_variance_over_g_squared": 72,
+      "restart_BC_exchange_over_g": "3/2",
+      "high_unread": "1/4",
+      "high_product_only": "1/4",
+      "high_total_only": "1/8",
+      "high_both_signs": "1/2",
+      "mean_Q_first": "1/81",
+      "shifted_Q_first": "5/324"
+    },
+    "AD": {
+      "sign_product": "0",
+      "n_odd_0_1_2": [
+        "1/4",
+        "1/2",
+        "1/4"
+      ],
+      "switch_on_mean_over_g": "12",
+      "switch_on_variance_over_g_squared": "72",
+      "sharp_then_variance_over_g_squared": 72,
+      "restart_BC_exchange_over_g": "3",
+      "high_unread": "1/2",
+      "high_product_only": "1/2",
+      "high_total_only": "1/4",
+      "high_both_signs": "1/2",
+      "mean_Q_first": "2/81",
+      "shifted_Q_first": "1/36"
+    },
+    "plus": {
+      "sign_product": "1/2",
+      "n_odd_0_1_2": [
+        "3/8",
+        "1/4",
+        "3/8"
+      ],
+      "switch_on_mean_over_g": "12",
+      "switch_on_variance_over_g_squared": "108",
+      "sharp_then_variance_over_g_squared": 72,
+      "restart_BC_exchange_over_g": "9/2",
+      "high_unread": "3/4",
+      "high_product_only": "3/4",
+      "high_total_only": "3/8",
+      "high_both_signs": "1/2",
+      "mean_Q_first": "1/27",
+      "shifted_Q_first": "13/324"
+    },
+    "phase_i": {
+      "sign_product": "0",
+      "n_odd_0_1_2": [
+        "1/4",
+        "1/2",
+        "1/4"
+      ],
+      "switch_on_mean_over_g": "12",
+      "switch_on_variance_over_g_squared": "72",
+      "sharp_then_variance_over_g_squared": 72,
+      "restart_BC_exchange_over_g": "3",
+      "high_unread": "1/2",
+      "high_product_only": "1/2",
+      "high_total_only": "1/4",
+      "high_both_signs": "1/2",
+      "mean_Q_first": "2/81",
+      "shifted_Q_first": "1/36"
+    },
+    "uniform_first": {
+      "sign_product": "1/3",
+      "n_odd_0_1_2": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "switch_on_mean_over_g": "12",
+      "switch_on_variance_over_g_squared": "96",
+      "sharp_then_variance_over_g_squared": 72,
+      "restart_BC_exchange_over_g": "4",
+      "high_unread": "2/3",
+      "high_product_only": "2/3",
+      "high_total_only": "1/3",
+      "high_both_signs": "1/2",
+      "mean_Q_first": "8/243",
+      "shifted_Q_first": "35/972"
+    }
+  }
+}
