@@ -25,6 +25,12 @@ separate directional transfer commands. The readers recover
 the spinor sign with position phases and free counts, test
 two charges and measure the price again after the turn.
 
+The [paid path](paid_path/README.md) replaces the occupied
+sign command by four unsigned contacts and a voltage.
+Asking twice on the same copy isolates the added mode's
+return even when other occupied modes change the first
+answer.
+
 ## Which observer records?
 
 Use [the two homes](../README.md) at Level 202 radius 3000,
