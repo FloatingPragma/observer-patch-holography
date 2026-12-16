@@ -4924,12 +4924,16 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/return_twins.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/return_twins.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_escort_bound.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_return_twins.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_return_twins.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_two_barriers.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/two_barriers.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/two_barriers.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/two_barriers.py"
      ],
      "row_review": {
-      "reading": "A single electric reading distinguishes touching launches from separated packets with the same nine returns.",
-      "limit": "Test sustained binding and breakup of both full groups.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/return_twins.md",
+      "reading": "Earlier electric excursions bound the rate of distant arrivals on the three-charge guide.",
+      "limit": "Measure the excursion rate and test binding of both groups.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/two_barriers.md",
       "expected_mark": "⚠️"
      }
     },
@@ -8677,12 +8681,16 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_three_write_profile.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/three_write_profile.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/three_write_profile.md",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/three_write_profile.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/three_write_profile.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/free_lapse.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/free_lapse.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/free_lapse.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_free_lapse.py"
      ],
      "row_review": {
-      "reading": "Three local writes suffice to recover the whole neutral exchange profile on fresh copies.",
-      "limit": "Test coupling changes at independently calibrated scales.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/three_write_profile.md",
+      "reading": "The action gives the local exchange profile. Positive exposure changes alone miss its centre.",
+      "limit": "Compare couplings at calibrated scales.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/free_lapse.md",
       "expected_mark": "🚧"
      }
     },
@@ -12090,12 +12098,45 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/interval_phases.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/interval_phases.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_first_charge.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_interval_phases.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_interval_phases.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/RangeShift.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/SurveyRank.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/charge_profile.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/charge_profile.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/charge_profile.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/colour_range.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/colour_range.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/colour_range.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/one_setting.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/one_setting.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/one_setting.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/range_profile.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/range_profile.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/range_profile.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_controls.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_controls.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_marks.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_marks.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_marks.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_minimum.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_minimum.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_minimum.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_rank.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_rank.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_rank.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_charge_profile.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_colour_range.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_one_setting.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_range_profile.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_survey_controls.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_survey_marks.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_survey_minimum.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_survey_rank.py"
      ],
      "row_review": {
-      "reading": "One visitor measurement bounds neutral exchange across repeated releases.",
-      "limit": "Calibrate the fixed-volume area response and derive its strength.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/first_charge.md",
+      "reading": "Six writes locate a steady exchange change. Sixteen squared ranges could test the area response.",
+      "limit": "Calibrate physical distance and derive the strength.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/survey_rank.md",
       "expected_mark": "🚧"
      }
     },
@@ -14621,12 +14662,16 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/spoke_projection.json",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/spoke_projection.md",
       "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/spoke_projection.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_spoke_projection.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_spoke_projection.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_visit_range.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/visit_range.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/visit_range.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/visit_range.py"
      ],
      "row_review": {
-      "reading": "A scaled projection predicts a withheld range. Charged arrivals fail the optical test.",
+      "reading": "Return times give relay distances. These differ from both straight ranges.",
       "limit": "Calibrate a light signal on the same source.",
-      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/spoke_projection.md",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/visit_range.md",
       "expected_mark": "🚧"
      }
     },

@@ -4,6 +4,12 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can the seven markers resolve the whole area change?
+
+**Which seven matters.** At entry 1235 the original seven admit a change of spatial curvature with every leading range change zero. The [second placement](row_26/survey_rank.md) resolves all six components under a geodesic calibration. [Sixteen pair slopes](row_26/survey_minimum.md) suffice for the leading change of a ball's area at fixed volume. This count assumes shared electric slots. The shorter panel avoids [the ambiguous branch](row_26/survey_marks.md).
+
+**The visitor reads the source.** [Three terminal frequencies at write six](row_26/charge_profile.md) recover the steady exchange profile. Two [pooled mean squares](row_26/range_profile.md) can miss a positive change at all four interior sites. Add one earlier reading. A [single angle](row_26/one_setting.md) resolves a colour distance but [redistribution at fixed distances](row_26/colour_range.md) already gives the proposed shift ratio on a zero-profile control. [Return times](row_27/visit_range.md) measure a relay distance. None yet supplies the independent change of physical range.
+
 ## Can a volume inferred from a visitor separate geometry from scattering?
 
 **The monitoring schedule matters.** In the [five-position experiment](row_26/path_memory.md), one position distribution fixes every later monitored path probability. Omitting one intermediate reading separates two otherwise indistinguishable path distributions. [Two signs on the neutral line](row_26/path_volume.md) also predict a change of path volume at identical instantaneous stress and equal spectral entropy. Check that a proposed geometric reading survives these controls.

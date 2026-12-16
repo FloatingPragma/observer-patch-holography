@@ -27,7 +27,7 @@ Agreement has probability (199+6t)/320. This determines t on this family. An abs
 
 ## 2b · What the positions predict
 
-Use signed port directions (3,1,10) and their opposites (0,2,8) with the [colour calibration](../row_27/spoke_projection.md). The Gram matrix G has diagonal one and off-diagonal −1/√5. The physical interpretation of this choice remains open. For positions xᵢ in this basis, form five rows (1,xᵢ) and let dᵢ be the signed four-row minor omitting row i, numbered from zero. The positive minors triangulate the hull. Equivalently, take one tetrahedron and add the tetrahedra on its visible faces from the fifth point. Repeated points are allowed.
+Use the [matched electric slots](../row_27/spoke_projection.md) (3,1,10) and (0,2,8). On this seven-holder tree the forward colour turns use the basis (3,1,11) and its antipodes (0,2,8). [Slot reversal and colour reversal](survey_marks.md) require separate checks on extended trees. The Gram matrix G has diagonal one and off-diagonal −1/√5. The physical interpretation of this choice remains open. For positions xᵢ in this basis, form five rows (1,xᵢ) and let dᵢ be the signed four-row minor omitting row i, numbered from zero. The positive minors triangulate the hull. Equivalently, take one tetrahedron and add the tetrahedra on its visible faces from the fifth point. Repeated points are allowed.
 
 * Spatial hull volume is √det(G) times Σ max(dᵢ,0)/6.
 * The absolute four-simplex volume in continuing-write units is √det(G) times |Σ i dᵢ|/8, by expansion in the count column. All time offsets cancel and the spacing is three. No conversion to proper seconds is assumed.
