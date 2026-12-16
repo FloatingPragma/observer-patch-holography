@@ -4,6 +4,14 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Separate the instrument from the response
+
+Use the [three-write exchange measurement](row_23/three_write_profile.md) on 1235. On new copies centre the same independent area comparison at holders 3 and 4. Keep the radius, normalization and gain of each detector fixed. Compare the moving D and Z changes [at releases 0 and 2](row_26/layer_aperture.md). Require Y₂ = X₀ − X₂ within the error budget before using the ratio. Check the reflected response at 1 and hold back the comparison at 3. A direct current contribution needs an independent bound.
+
+Test the [steady complement pair](row_26/path_volume.md) at matched exchange and pressure. Use [the missing intermediate observation](row_26/path_memory.md) to check for detector disturbance. The five monitored positions contain only the first distribution and a fixed transition rule. Their volumes cannot supply the independent area measurement. A candidate that fails these controls needs an explicit response to the additional observable before it can be used as a source calibration.
+
+**Check the exposure first.** Compare [three nested intervals](row_26/interval_phases.md) on matched phases. Use a separate unchanged reference volume if the overall rate can drift. Compare the corrected count with a second reporter before using a shell as an area. On the source arm use the [two-end charge comparison](row_26/first_charge.md) as an independent bound.
+
 ## Test a physical region on the same six holders
 
 **Use one preparation for the next comparison.** On 1235 take the [independent exterior record](row_26/blind_bins.md) and [class frequencies](row_26/bin_profile.md) on fresh copies. The [first-law split](row_26/shared_ceiling.md) closes for those labels. [All deterministic conditionings](row_26/eight_regions.md) fail to recover the profile weighting of an equal-step ball about holder 3. The next measurement must supply information beyond this entropy balance.

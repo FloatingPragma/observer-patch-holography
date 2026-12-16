@@ -2,6 +2,8 @@
 
 16 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**What survives a change of instrument?** [Three writes](row_23/three_write_profile.md) recover the moving neutral profile on fresh copies. [One holder](row_23/local_layers.md) can distinguish its two central components under stronger matching conditions. [Four return contrasts](row_23/return_clock_layers.md) exclude a single oscillation with constant offset. [One omitted position reading](row_26/path_memory.md) separates two preparations with identical monitored path probabilities. Each comparison uses named record counts.
+
 **Can a source measurement fix a clock?** The [movable phase comparison](row_23/fold_action.md) selects an exchange generator on the neutral guide. [One launch and two conserved moments](row_23/one_column.md) fix the two-visit channel, while a single fixed generator misses an intermediate reading. [Two neighbouring observers](row_26/live_overlap.md) infer the same exchange change from their own signs. The [independent exterior letter](row_26/blind_bins.md) also allows an entropy balance. A physical duration and a gravitational response remain to be calibrated.
 
 **Can repeated returns identify binding?** [Nine returns](row_13/return_twins.md) and the launch mean agree with a separated mixture. A single cut distinguishes the two. A [middle-rank test](row_13/escort_bound.md) bounds a wide separation if its earlier rate is sufficiently small. Binding of the full charged groups remains open.
