@@ -21,6 +21,11 @@ The [current comparison](current/README.md) changes
 the generator and uses only charge phases to probe
 the angular response of the lowest paid pair.
 
+The [periodic comparison](bulk/README.md) tests whether
+local opposite charges and moving fringes can each
+predict a single standing bill when the complete
+neighbourhoods repeat. It changes the field and the clock.
+
 ## What do the two homes have in common?
 
 Use Level 202 radius 3000 of `20261203-electric-seams-v1`,
