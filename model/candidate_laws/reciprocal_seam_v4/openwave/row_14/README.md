@@ -1,5 +1,7 @@
 # Row 14 · Does a neutral centre become positive on its own?
 
+[One extra occupancy answer](median_bit.md) suffices to find the occupied centre after a charge report. Charge histories alone can leave even its mean sign undecided. The [separate clock comparison](../row_15/clock_split.md) tests the energy ambiguity.
+
 [The neutral centre stays positive on average](../row_15/released_order.md) in two windows through 600 sweeps. The reading two links away stays negative across the tested launches, even when the two groups exchange their order in the duration comparison.
 
 **[Compare the companion's work](../row_15/rest_binding.md)** before using the prepared charge profiles to infer an ordering. Switching the last contact changes the gap. All 30 tested time origins miss both conditional mass targets.

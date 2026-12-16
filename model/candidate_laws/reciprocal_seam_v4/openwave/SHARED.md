@@ -1,5 +1,11 @@
 # Which readings constrain one v4 rule?
 
+**[What survives a return?](row_26/return_work.md)** Five exterior comparisons fix a pulse energy. [Six local ratios](row_26/face_price.md) predict the signed field response. [Four material rates](row_23/blind_gap.md) recover the electric coefficient separately. A common clock and a balance including the controller are still needed for a rest energy.
+
+**Which other rows can use the same comparison?** The [isolated exchange](row_23/blind_gap.md) predicts the [OW-04 tag](row_04/rail_tag.md) hop across different stocks. For OW-19, BK and DL together give less energy than their separate sum. Identifying an excess source still needs the calibrated bin comparison in [SkyDipole](row_19/SkyDipole.lean) and its connection to motion and light. For OW-28 a prearranged return supplies none of the [three complete echoes](row_28/echo_interval.md) on a continuing observer clock.
+
+**[What does a detector weigh?](row_26/rail_work.md)** Two exterior readings measure the signed work of one booked exchange on calibrated copies. [Two incident faces](row_26/rail_flux.md) handle an extra circulation. [Local clock comparisons](row_15/clock_split.md) explain why this energy measurement still leaves a charged rest price ambiguous. [One extra occupancy answer](row_14/median_bit.md) resolves a separate uncertainty about the centre of the nine.
+
 **[Eleven observers, three field writes](ELEVEN_HOMES.md)** connects the signed field comparisons to the tests of positions and light. The same records constrain the detector and the geometry separately.
 
 **[Can the same prepared field supply gravity and light?](consensus/cone_shear.md)** Its [joint stress](consensus/shear_source.md) would require a change of the light cone. Its own linear signal gives none. Compare an independently calibrated signal on these preparations. The [seven-holder echo](row_26/seven_echo.md) illustrates why the first return time alone can be ambiguous.

@@ -1,5 +1,9 @@
 # Row 23 · Does the measured interaction run with scale?
 
+[Four BC rates](blind_gap.md) recover the exchange and electric coefficients and predict a third setting. [Equal pulse energies](pulse_gap.md) can hide different material frequencies. The comparison needs an independent clock and work calibration.
+
+[Two crossing measurements](transfer_scatter.md) separate a change of contact from a change of frequency on a uniform continuation. [Two localized frequencies](contact_pole.md) follow from the same contact. The short guide tests interference before any continuation.
+
 [Four frequency matches](transfer_edge.md) test where a separated channel becomes accessible in a uniform continuation. One beat reverses at unchanged coupling. This is a control for a threshold interpretation.
 
 [Two successive crossings](third_crossing.md) test whether the electric price changes on a second transfer. [Six terminal settings](seat_sign.md) recover the signed result using sharp seat readings and booked swaps.

@@ -2,6 +2,10 @@
 
 16 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L131) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**16 December · What remains after an exchange and its inverse?** [P and Q](row_26/return_work.md) distinguish 26 pulse energies. A [second calibration](row_26/face_price.md) recovers the field coefficients. The [material comparison](row_23/blind_gap.md) still lacks a common unit with the field. [Arrival order](row_27/rail_order.md) challenges the proposed ruler. No grade changes.
+
+**16 December · What can the field weigh?** [Booked field work](row_26/rail_work.md) and [a circulation control](row_26/rail_flux.md) identify an energy change. [Charged clocks](row_15/clock_split.md) retain a rest-price ambiguity. [An extra occupancy question](row_14/median_bit.md) fixes the measured centre. [Returns and spread](row_13/moving_ten.md), [contact scattering](row_23/transfer_scatter.md) and [direct pulse tests](row_27/k_pilot.md) narrow the allowed readings. No grade changes.
+
 **16 December · What can eleven homes share?** Two treatments of the [same field pilots](row_27/rail_match.md) agree. [First returns](row_27/aperture_rank.md) depend on the chosen face. [Filtered responses](row_27/registered_ratio.md) fail both proposed scalar range calibrations. The [action test](consensus/shear_action.md) still needs a physical light response on a joint source. No grade changes.
 
 **16 December · Do light and stress agree?** The [joint shear](consensus/shear_source.md) would require a change in the [light cone](consensus/cone_shear.md) if it were the common Einstein source. The calibrated linear comparison gives none. The [seven-holder clock](row_26/seven_echo.md) and [fork interference](row_27/fork_fringe.md) still need independent calibration. [Nine-member returns](row_13/neutral_return.md) and [frequency matches](row_23/transfer_edge.md) sharpen the tests of binding and running. No grade changes.

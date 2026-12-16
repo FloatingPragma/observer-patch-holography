@@ -1,5 +1,9 @@
 # Row 15 · Can the two nines be weighed separately?
 
+[One isolated contact](../row_23/blind_gap.md) gives a material frequency from four rates. The [matched field pulse](../row_26/return_work.md) has the predicted energy if both use the same unit. [Different gaps at that energy](../row_23/pulse_gap.md) leave the conversion to a rest mass open.
+
+[Three end comparisons](clock_split.md) distinguish an additive neutral price from a charged price that can move into an electric term. The [independent field work](../row_26/rail_work.md) fixes an energy change in a different preparation. Neither determines an absolute mass.
+
 The [nine-member releases](../row_13/neutral_width.md) have a minimum spread of frequencies for every choice of phase lift. The spread constrains which lines could describe them. Both absolute energy origins remain open.
 
 [One end holder at two stops](released_order.md) predicts which released group has the larger duration response. Opposite orderings survive matching the initial charge, position and exchange reports and the conserved symmetry weight. A rest comparison needs an independent way to account for preparation and motion.

@@ -4,6 +4,35 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## Hold the emitted energy fixed
+
+Use the [bookings and returns](row_26/return_work.md) on matched copies
+of the [eleven settled homes](row_26/settled_bc.md). BK, DL and both
+together each give 64/1944, yet one observer loses the joint signal.
+Check the [signed cross terms](row_26/face_price.md) before using this
+detector as a source meter. Compare the [equal-energy BC launches](row_23/pulse_gap.md)
+on a separately calibrated material clock. The [arrival orders](row_27/rail_order.md)
+test where emission and detection occur without synchronizing the
+receivers. A field coefficient held fixed by the update cannot serve
+as an independent measurement of changing physical area.
+
+## Separate the cost of a source from the signal it emits
+
+Use the [two BC launches](row_26/rail_work.md) with the same added current
+and opposite signs of work. Keep the [circulation control](row_26/rail_flux.md).
+For each launch compare the signal with and without an independent pilot.
+A response determined by the incremental current alone must agree.
+An interpretation using only positive direct rays must pass
+[K's smoothed comparison](row_27/k_pilot.md) on the same apertures.
+A material detector can see [different charge rates](row_27/fork_current.md)
+without any change in prompt timing.
+
+For a theorem-led inference, first identify which recorded alternatives
+belong to the region and its boundary. The [four labels](row_26/fork_action.md)
+demonstrate the risk. Changing how they are grouped changes the entropy slope at
+fixed physical preparation. Derive the grouping and the geometric comparison
+independently before applying fixed-volume stationarity.
+
 ## First share the measurement at eleven homes
 
 Match [twenty pilots and twenty-two placements per write](row_27/rail_match.md) on the registered Level 202 guide. Include the opposite face of each receiver. Use the [same charge tag](row_04/rail_tag.md) and reserve a [stopped comparison across two filters](row_27/rail_gain.md). Require predictions of [K's separate ports](row_27/aperture_rank.md), [equal-arm shapes](row_27/equal_arms.md) and [filtered comparisons on disjoint teams](row_27/registered_ratio.md). Freeze all positions, clock assignments and receiving apertures before testing a new source. Distinguish the first free field record from a five-write material return. The [neutral guide and face control](row_27/shear_face.md) shows why a separate free update is insufficient for backreaction.

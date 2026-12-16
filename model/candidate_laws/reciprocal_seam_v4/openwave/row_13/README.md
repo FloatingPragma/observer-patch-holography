@@ -1,5 +1,7 @@
 # Row 13 · Do three tagged groups persist together?
 
+[Every twenty consecutive stops](moving_ten.md) permit a terminal test of whether the nine exceed a sliding ten-seat interval. A [known neutral reference](fork_reference.md) can reveal a phase that the charge histories alone miss on a smaller preparation.
+
 [After a recorded opening](neutral_return.md), at least one release in eight returns all nine to an eleven-seat interval one sweep later. A [frequency bound](neutral_width.md) rules out a narrow line on those launches. Recurrence alone leaves binding open.
 
 [Two terminal comparisons](neutral_window.md) detect growing separation of one neutral member on the original low lines. The [exchange signs](neutral_decoder.md) can reveal a gap that charge and price readings miss.
