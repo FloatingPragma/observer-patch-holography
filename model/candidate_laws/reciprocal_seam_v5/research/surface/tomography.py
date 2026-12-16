@@ -83,12 +83,12 @@ def propagators(edges):
     return u, acb_mat([orders[a][1] for a in terminals])
 
 
-def design(edges):
+def design(edges, pairs=None):
     """Return real rows in an orthonormal Hermitian basis. Keep all rounding radii."""
     with ctx.workprec(256):
         step, leaf = propagators(edges)
         n = step.nrows()
-        pairs = list(combinations(range(n), 2))
+        pairs = list(combinations(range(n), 2)) if pairs is None else list(pairs)
         scale = arb(2).sqrt()
         out = []
         for _ in range(STOPS):
@@ -101,13 +101,17 @@ def design(edges):
 
 
 def certify(level):
-    """Floating Cholesky proposes a witness. All comparisons use ball arithmetic."""
     edges = ballots(level)
+    return checked_rows((edges, edges[::-1]), FLOOR)
+
+
+def checked_rows(orders, floor, pairs=None):
+    """Floating Cholesky proposes a witness. All comparisons use ball arithmetic."""
     with ctx.workprec(96):
         rows = []
         gram = None
-        for direction in (edges, edges[::-1]):
-            a = design(direction)
+        for direction in orders:
+            a = design(direction, pairs)
             product = a.transpose()*a
             gram = product if gram is None else gram+product
             for row in a.tolist():
@@ -117,7 +121,7 @@ def certify(level):
                 rows.append(values)
         m = gram.nrows()
         approx = np.array([list(map(float, r)) for r in gram.tolist()])
-        offset = arb(FLOOR)+arb(".001")
+        offset = arb(floor)+arb(".001")
         proposal = np.linalg.cholesky(approx-float(offset)*np.eye(m))
         witness = arb_mat(proposal.tolist())
         defect = gram-witness*witness.transpose()
@@ -128,8 +132,8 @@ def certify(level):
         return np.array(rows)
 
 
-def density(x, n):
-    i, j = np.triu_indices(n, 1)
+def density(x, n, pairs=None):
+    i, j = np.triu_indices(n, 1) if pairs is None else zip(*pairs, strict=True)
     result = np.diag(x[:n]).astype(complex)
     real, imag = np.split(x[n:], 2)
     result[i, j] = (real+1j*imag)/np.sqrt(2)
