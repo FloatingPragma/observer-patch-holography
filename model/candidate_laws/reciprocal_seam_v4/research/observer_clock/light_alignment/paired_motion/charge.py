@@ -104,6 +104,7 @@ def compare(data, weights, lap, neutral, price, signals=None, home=None):
         output["clock"] = clock.response(h, v, data.optics, output["price"], k,
                                          np.array(local["tensor"]), left*right, PITCH, echo.JOINT)
         clock.moving_reference(output["clock"], signals, v, k, neutral)
+        clock.coherent(output["clock"], lap, price, v*v, data.optics)
     if home is not None:
         from . import reader
         output["reading"] = reader.read(data, weights, price, v, h, home)

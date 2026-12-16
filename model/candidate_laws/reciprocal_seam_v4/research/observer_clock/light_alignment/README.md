@@ -102,6 +102,13 @@ displacement within one percent. The [velocity readings](field_record/SPEED.md)
 exclude a free mass on either position map at the
 tested resolution.
 
+On the [Level 202 paired survey](paired_motion/README.md)
+two homes recover a charged line near .16417 on a
+separate extension. Repeating a neutral launch with
+a reversed electric profile predicts the signed
+response of the charge at three stops. A constant
+shift of the price leaves these responses unchanged.
+
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
 [Signed rates](contrasts.json)

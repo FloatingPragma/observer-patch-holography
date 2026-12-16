@@ -133,3 +133,43 @@ def test_level_202():
     errors = [x["error"] for x in out["common"]]
     assert errors[0] < .007 < .01 < errors[1] < .012 < .028 < errors[2] < .029
     assert .20 < errors[-1] < .21
+    for key, group in out["results"]["relay"].items():
+        one, two, last = group["shared"]["clock"][1:]
+        assert one["coherent"]["plain"] < .00029
+        assert two["coherent"]["predicted"] < .00032
+        assert last["coherent"]["plain"] > .0112
+        assert last["coherent"]["predicted"] < .0084
+        if key in ("terminal", "occurrence"):
+            assert two["neutral"]["frozen_error"] < .0075
+            assert .031 < last["neutral"]["frozen_error"] < .035
+            assert .019 < last["neutral"]["error"] < .022
+            assert last["coherent"]["predicted"] < .0041
+
+
+def test_running_reference():
+    # Full dense neutral amplitude rows and a time-dependent charge derivative
+    # on an asymmetric guide. Adding a common voltage changes no trajectory.
+    x = np.array([[0., 0, 0], [1., 0, 0], [0, 1., 0], [0, 0, 1.], [1., 1., 0]])
+    a = np.array([[0, 1], [1, 2], [2, 0], [0, 3], [3, 4], [4, 1]])
+    gauge = SimpleNamespace(edges=a, reports=np.arange(len(x)))
+    rate = np.array([.04, .061, .044, .053, .067, .055])
+    lap = charge.kinetic(gauge, rate)
+    v = np.ones(len(x))/np.sqrt(len(x))
+    k = charge.curvature(gauge, rate, v, x)
+    w = np.full(len(v), .192)
+    h = csr_matrix(lap.toarray()+np.diag(w))
+    phase = np.exp(1j*charge.PITCH*(x @ echo.JOINT))
+    table = clock.response(h, v, x, w[0], k, k, phase, charge.PITCH, echo.JOINT)
+    signals = []
+    for t in clock.STOPS:
+        u = expm(-1j*t*lap.toarray())
+        delta = x[:, None, :]-x[None, :, :]
+        expected = np.einsum("ij,ijk,ijl->ikl", u.imag/t, delta, delta)
+        signals.append(clock.propagate(lap, x, t))
+        np.testing.assert_allclose(signals[-1], expected, atol=1e-12)
+    clock.moving_reference(table, signals, v, k, k)
+    clock.coherent(table, lap, w, v**2, x)
+    for row in table[1:]:
+        assert row["neutral"]["error"] < 1e-10
+        assert row["coherent"]["plain"] < 1e-10
+        assert row["coherent"]["predicted"] < 1e-10

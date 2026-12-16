@@ -2,6 +2,7 @@
 
 import numpy as np
 from scipy.linalg import eigvalsh
+from scipy.sparse import diags
 from scipy.sparse.linalg import expm_multiply
 
 
@@ -73,6 +74,34 @@ def moving_reference(table, signals, v, k, uniform):
         stop["neutral"] = dict(**fit(ratios), reference=ref.tolist(), stop=fit(measured),
                                frozen_error=float(max(abs(measured/start-1))),
                                uniform=fit(comparison))
+
+
+def coherent(table, lap, price, probabilities, points):
+    """Neutral calibration from positive input amplitudes and the two voltage signs."""
+    v = np.sqrt(probabilities)
+    x = points-probabilities @ points
+    initial = np.column_stack((v, v[:, None]*x))
+    reverse = lap+diags(price.max()-price)
+    forward = lap+diags(price-price.min())
+
+    def impact(operator, count):
+        state = expm_multiply(-1j*count*operator, initial)
+        step = -2*x.T @ (state[:, :1].conj()*state[:, 1:]).imag/count
+        return (step+step.T)/2
+
+    for stop, count in zip(table[1:], STOPS, strict=True):
+        blank = impact(lap, count)
+        flipped = impact(reverse, count)
+        prediction = 2*blank-flipped
+        target = np.array(stop["tensor"])
+        control = impact(forward, count)
+        np.testing.assert_allclose(control, target, atol=1e-11, rtol=0)
+
+        def worst(ref):
+            return float(max(abs(eigvalsh(target, ref)-1)))
+
+        stop["coherent"] = dict(plain=worst(blank), predicted=worst(prediction),
+                                reversed=flipped.tolist(), blank=blank.tolist())
 
 
 def common(rows):
