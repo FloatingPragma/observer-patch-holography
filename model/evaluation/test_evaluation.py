@@ -519,9 +519,27 @@ def test_off_axis_clock_receipt_is_attributed_to_the_published_record_dust():
 def test_v4_scorecard_keeps_brief_assessments_and_links_to_detailed_evidence():
     directory = ev.INDEX.parent / 'reciprocal_seam_v4'
     result = ev.evaluate('reciprocal_seam_v4')
-    rendered = ev.report.scorecard([result], directory)
+    scopes = ev.scorecard_scopes([result])
+    reviewed = scopes[result['candidate']]
+    criteria = {r['id'] for group in result['requirements'] for r in group['criteria']}
+    assert reviewed == set(ev.report.CHECKS) | criteria | {'joint-' + key for key in result['joint']}
+    rendered = ev.report.scorecard([result], directory, scopes=scopes)
+    assert 'Unmeasured' not in rendered
     ledger = ev.report.evidence_ledger([result])
-    for key in ev.json.loads((directory / 'scorecard.json').read_text())['assessed']:
+    for key in reviewed:
+        if key in ev.report.CHECKS:
+            case = result['checks'][key]
+            line = next(s for s in rendered.splitlines() if s.startswith(f'| {ev.report.CHECKS[key]} |'))
+            assert case['scorecard_summary'] in line and len(case['scorecard_summary'].split()) <= 32
+            assert f"[Evidence]({ev.report.local_link(case['source'], directory)})" in line
+            assert ev.report.GRADES[case['status']] in line
+            continue
+        if key.startswith('joint-'):
+            case = result['joint'][key.removeprefix('joint-')]
+            line = next(s for s in rendered.splitlines() if f'#{key})' in s)
+            assert line.endswith(f"| {ev.report.GRADES[case['status']]} |")
+            assert case['note'] and case['note'] in ledger and case['evidence']
+            continue
         case = ev.criterion(result, key)
         line = next(s for s in rendered.splitlines() if s.startswith(f'| [{key}]'))
         cell = line.split('|', 2)[2].removesuffix(' |')

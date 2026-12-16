@@ -1,9 +1,13 @@
 """Register Reciprocal Seam v4 separately from the main candidate."""
 
 from copy import deepcopy
+import json
+from pathlib import Path
 
 from model.candidate_laws.reciprocal_seam.candidate import PARAMETERS as PRIMARY
 from model.executable_model.carrier import CELL_SEAMS
+
+from . import booked_hand
 
 NAME = "reciprocal_seam_v4"
 TITLE = "Reciprocal Seam v4"
@@ -16,6 +20,55 @@ LABELLING = CELL_SEAMS
 # The inherited appointments and local updates form a protocol. There is no
 # single one-excitation generator on the full cell for the common harness.
 BOOKED_PROTOCOL = True
+BOOKED_CELL = booked_hand
+
+# The discrete channel acts on a pair of seven-label stocks. All five load
+# contrasts occur in every matrix. Vary the incoming oriented electric reading
+# over five integer values for the common channel check.
+PORT_DIMENSION = 7 * 7
+CONTRAST_RANGE = (-2, 2)
+
+
+def seam_kraus(edge, contrast):
+    from .foundations import seam_kraus as joint_channel
+
+    return joint_channel(edge, contrast)
+
+
+CARRIER_SCOPE = {
+    "native_cell": (
+        "The registered incidence has 20 triangular faces and degree five at each port.",
+        "FOUNDATIONS.md#carrier",
+    ),
+    "hermitian": (
+        "The booked one-stock clock has a real symmetric generator. Free releases have separate generators for each layer.",
+        "FOUNDATIONS.md#clock",
+    ),
+    "locality": (
+        "The booked clock couples only adjacent ports. A release changes stocks only across its active links.",
+        "FOUNDATIONS.md#release",
+    ),
+    "rotations": (
+        "All 60 proper rotations preserve the booked clock. An individual release schedule selects particular links.",
+        "FOUNDATIONS.md#clock",
+    ),
+    "rank_three_response": (
+        "The first gap of the booked clock is 1.381966 with multiplicity three. Primary binary loads stay fixed.",
+        "FOUNDATIONS.md#binary",
+    ),
+    "federation": (
+        "All three boards pass incidence checks. The clock is local and no single generator covers the federation protocol.",
+        "FOUNDATIONS.md#carrier",
+    ),
+    "seam_cptp": (
+        "All 300 primary channel checks pass on the joint 49-label input with unread collar and electric output.",
+        "FOUNDATIONS.md#seams",
+    ),
+    "parameters": (
+        "All 14 declarations pass the vocabulary and provenance screen. Physical calibration is separate.",
+        "candidate.py",
+    ),
+}
 
 PARAMETERS = {
     **deepcopy(PRIMARY),
@@ -73,7 +126,9 @@ PREMISES = {
         ],
     },
 }
-JOINT = {}
+HERE = Path(__file__).parent
+JOINT = json.loads((HERE / "joint_assessments.json").read_bytes())
+PARTICLE_IDENTIFICATIONS = json.loads((HERE / "particle_assessments.json").read_bytes())
 
 
 def run(argv=None):

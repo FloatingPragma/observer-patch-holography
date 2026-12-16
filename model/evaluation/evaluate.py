@@ -184,10 +184,14 @@ def carrier_checks(cand):
         return out
     if hasattr(cand, 'seam_kraus'):
         out['seam_cptp'] = seam_channel_check(cand)
-        if not hasattr(cand, 'generator'):
+    if not hasattr(cand, 'generator') and (getattr(cand, 'BOOKED_PROTOCOL', False) or 'seam_cptp' in out):
+        # A booked hand can have a generator even when the full protocol has none.
+        hand = getattr(cand, 'BOOKED_CELL', None)
+        if hand is None:
             return out
-    if getattr(cand, 'BOOKED_PROTOCOL', False) and not hasattr(cand, 'generator'):
-        return out
+        if tuple(hand.LABELLING) != tuple(cand.LABELLING):
+            fail(f'{cand.NAME}: booked hand uses different port labels')
+        cand = hand
     cell = fixed.cell()
     H = dense(cand.generator(cell))
     labels = cand.basis(cell)
@@ -428,6 +432,12 @@ def evaluate(name, shared=None):
     roles = json.loads(ROLES.read_text(encoding='utf-8'))
     checks = carrier_checks(cand)
     checks['parameters'] = parameter_check(cand)
+    for key, (summary, source) in getattr(cand, 'CARRIER_SCOPE', {}).items():
+        if key not in checks or not summary.strip():
+            fail(f'{name}: scope note without a live carrier result for {key}')
+        evidence_ok(cand, [source])
+        if checks[key]['status'] != 'fail':
+            checks[key].update(scorecard_summary=summary, source=f'model/candidate_laws/{name}/{source}')
     premises = premise_rows(cand, premise_register(), roles)
     summary = {role: {s: sum(1 for r in premises if r['role'] == role and r['status'] == s) for s in STATUSES}
                for role in ('law', 'designer', 'import')}

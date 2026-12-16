@@ -1,6 +1,8 @@
-# Sixteen comparisons on registered Reciprocal Seam v4
+# All 31 OpenWave comparisons on registered Reciprocal Seam v4
 
 16 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L131) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
+
+**16 December · Coverage of all 31 rows.** One scoped Demonstrated, eight Partial and 22 Open. The [whole-charge transfer](REVIEW_SINGLE.md) and [occupied neutral product](REVIEW_NEUTRAL.md) earn local partial credit with declared ingredients. [Nuclear and strange channels](REVIEW_DECAYS.md), [a false beta coincidence](row_25/terminal_products.md) and [the range and spectrum tests](atomic_guide/README.md) give controls for the remaining rows. The forecast stays at four potential partial credits and no full credits. No submission.
 
 **16 December · What does a balanced pulse establish?** [Two early increments](row_26/balanced_signal.md) calibrate the response. [Power readings](row_26/face_variation.md) test the action derivative. [Two clocks](row_27/wake_clock.md) separate detuning from a common change of duration. [A neutral reference](row_13/neutral_gap.md) checks which gaps are vacant. [Two launches](row_23/star_memory.md) test delayed transfer at fixed coupling. No grade changes.
 
@@ -348,22 +350,37 @@ The [shortest phase comparisons](row_13/phase_witness.md) on the original prepar
 
 | Row | Local assessment | What the observers can distinguish | What still decides the row |
 |---|---|---|---|
+| [01](REVIEW_SINGLE.md) | Partial | An exterior receiver resolves a whole unit crossing in either direction after two free visits. | Exclude half charges where splitting is representable. |
 | [02](row_02/README.md) | Open | [Local probabilities](rest_reference/blind_gap.md) predict 108 splittings. | Identify a localized charge and an independent rest scale. |
+| [03](REVIEW_SINGLE.md) | Open | The duration energies match the first charge return after rescaling but miss the third. | Test a self-starting stable beat at independently measured rest energy divided by ℏ. |
 | [04](row_04/README.md) | Demonstrated at stated scope | A released colour persists on the [tested guide](row_04/SCOPE.md) and the [eleven-home tree](row_04/rail_tag.md). | Test localization beyond the guide and the origin of the switching rule. |
+| [05](REVIEW_SINGLE.md) | Open | Two returning charges leave a magnetic pulse. | Measure a stationary electron’s dipole, gyromagnetic factor near two and Larmor precession. |
+| [06](REVIEW_SINGLE.md) | Open | The order sign follows neutral transfer even for a product input. | Measure ℏ/2 on an identified electron with independently calibrated rotations. |
+| [07](REVIEW_SINGLE.md) | Open | Changing the neutral reference reverses the fringe at fixed returned charges. | Isolate the full-turn or exchange sign and check its positive return on repetition. |
+| [08](REVIEW_NEUTRAL.md) | Open | A transfer leaves a donor deficit. The receiver distinguishes charge arrival from occupancy. | Identify a conjugate pair converting to radiation. |
+| [09](REVIEW_NEUTRAL.md) | Partial | Observer 0 detects an occupied neutral product two writes after a strict conversion. | Identify the parent decay and bound the product’s mass independently. |
+| [10](REVIEW_NEUTRAL.md) | Open | Neutral returns vary with delay and detector preparation. | Identify three flavours independently and predict their oscillations and mixing angles. |
+| [11](REVIEW_NEUTRAL.md) | Open | No common scale and offset fit three charged-lepton masses to six resolved bands. | Identify exactly three stable minima and predict their mass ratios. |
 | [12](row_12/README.md) | Partial | −1 and +2 thirds on triples with identified labels | Constituent identity, confinement and independent origin of the charge map |
-| [13](row_13/README.md) | Partial | [All nine can return](row_13/neutral_return.md) after an opening. | Establish binding against partial breakup and work exchange. |
+| [13](row_13/neutral_gap.md) | Partial | A local return distinguishes a vacancy from a neutral occupant at an opening. Three groups retain distinct colour tags. | Measure binding against separated fragments. |
 | [14](row_14/README.md) | Partial for the prepared profile | [Two prepared groups](row_14/mobile_review.md) give distinct charge profiles. | Recover both masses with the same clock and source. |
 | [15](row_15/README.md) | Open | [Frequency widths](row_13/neutral_width.md) constrain the launches. | Derive absolute rest energies for both groups. |
+| [16](REVIEW_DECAYS.md) | Open | A supplied reference resolves mean shell charges on separate preparations. | Compare joined and separated energies and measure the same bound pair’s electric quadrupole. |
+| [17](REVIEW_DECAYS.md) | Open | A single electric cut distinguishes separated and touching launches with matching early returns. | Measure nuclear binding and levels across species and time halo survival. |
+| [18](REVIEW_DECAYS.md) | Open | Two holders resolve two frequency branches in one prepared inventory. | Identify pion and kaon channels and match a strange parent to its decay products. |
 | [19](row_19/shared.md) | Open | A stock record raises or lowers conserved pair work with no immediate change in electric or charge rates | An independently normalized excess attraction and a predicted galactic profile |
+| [20](atomic_guide/README.md) | Open | The electric increment stays constant per added relay link. | Measure an inverse-distance potential with calibrated three-dimensional ranges and predict its strength. |
 | [21](row_21/fringes.md) | Partial | Each optical pattern contracts in the other frame in the long-wave test. | Test free material bodies and a common speed limit. |
 | [22](row_22/README.md) | Open | The slope for the +2 triple disappears with a changed incoming field | A calibrated colour tension |
-| [23](row_23/README.md) | Open | [Frequency matches](row_23/transfer_edge.md) shift at fixed coupling. | Test intrinsic scale dependence at a physical threshold. |
+| [23](row_23/star_memory.md) | Open | Two launches reveal a delayed response at fixed coupling. | Measure intrinsic running across calibrated scales and predict its onset. |
 | [24](row_24/README.md) | Open | Pre-existing neutral transport produces the same early charge readings | A tagged decay and identified products |
-| [26](row_26/entropy.md) | Open | [A local phase](row_26/phase_exterior.md) changes report entropy at fixed exterior frequencies. | Establish the [physical area response](row_26/radar_clock.md) and coupling. |
-| [27](row_27/neighbour_phase.md) | Open | [A separate pair](row_27/passive_wake.md) detects the pulse at either work sign. | Test [bend and excess delay](row_27/cone_ray.md) on the weighed pulse. |
-| [28](row_28/census.md) | Open | A [local reference](row_28/hold_reference.md) controls drift under matched detection | Identify the late observer horizon and obtain an unfitted cosmological constant |
+| [25](row_25/terminal_products.md) | Open | Two ordinary transfers reproduce an apparent three-product coincidence using supplied neutral inputs. | Identify neutron decay products, close charge and energy, and measure parity violation. |
+| [26](row_26/balanced_signal.md) | Open | Six transfers leave a detectable signal at zero net field cost. | Connect the measured source to shared geometry and predict inverse-square attraction with independent strength. |
+| [27](row_27/wake_clock.md) | Open | On two links a second clock rules out uniform time rescaling alone. | Predict timing and light bending from a calibrated source. |
+| [28](row_28/stellar_clock.md) | Open | The whole-area horizon with flat dust, constant vacuum and the adopted clock calibrations fails the stellar age test. | Test the horizon and distances independently. |
 | [29](row_29/README.md) | Partial | A transverse pulse predicts held electric and magnetic reports. | Identify both polarizations and calibrate physical speed. |
 | [30](row_30/README.md) | Partial | The squared frequency agrees to .035% in the low-gradient band. | Derive the gap and test transfer beyond that band. |
+| [31](atomic_guide/README.md) | Open | Four and six resolved return lines miss the first two hydrogen spacings on a single phase branch. | Test binding and calibrate transition frequencies independently. |
 
 <details>
 <summary>Experiment links and scope of the individual comparisons</summary>
@@ -388,7 +405,7 @@ The [shortest phase comparisons](row_13/phase_witness.md) on the original prepar
 
 </details>
 
-Rows 04, 13, 14 and 30 are on HOLD at expected ⚠️. The twelve other assessed rows carry 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The initial row 13 comparison measures short retention on 11 holders. A separate thirteen-holder launch on the longer guide has a price below the threshold for complete separation, but that price changes at the first visit. Neither comparison establishes a free bound state or lifetime. The [mobile N and P comparison](row_14/mobile_review.md) supports a partial forecast for a positive central seat and negative intermediate shell across all stops. The outer rim is positive and the mass order is unresolved. The earlier camera test still depends on the wait. Row 23 has calibrated comparisons at two wavelengths. It lacks a change of interaction at a physical onset predicted independently of the apparatus. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) permits spreading. All sixteen entries here are local assessments. No submission or repin follows.
+Rows 04, 13, 14 and 30 are on HOLD at expected ⚠️. The other 27 rows carry 🚧. Partial here means a clause has a reproducible local reading on the declared construction. The [original preparations](../research/group_records/PLAN.md) are supplied. The initial row 13 comparison measures short retention on 11 holders. A separate thirteen-holder launch on the longer guide has a price below the threshold for complete separation, but that price changes at the first visit. Neither comparison establishes a free bound state or lifetime. The [mobile N and P comparison](row_14/mobile_review.md) supports a partial forecast for a positive central seat and negative intermediate shell across all stops. The outer rim is positive and the mass order is unresolved. The earlier camera test still depends on the wait. Row 23 has calibrated comparisons at two wavelengths. It lacks a change of interaction at a physical onset predicted independently of the apparatus. Separate [v3 assessments](../../reciprocal_seam/openwave/ROW_REVIEW.md) include additional experiments. None is transferred to this law. The [scoped 04 result](row_04/SCOPE.md) permits spreading. All sixteen entries here are local assessments. No submission or repin follows.
 
 ## Shared tests on the five priority rows
 

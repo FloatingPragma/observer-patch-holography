@@ -1,5 +1,7 @@
 # Row 15 · Can the two nines be weighed separately?
 
+[A measured opening](moving_work.md) costs electric energy on N and releases it on P across both prepared two-line families. An unresolved rest offset remains even with the sign of work known.
+
 [The first reconnection](contact_work.md) resolves the electric work of two different pairs. A separate D–L calibration predicts the held transfer on P. This leaves the common rest reference open.
 
 [One isolated contact](../row_23/blind_gap.md) gives a material frequency from four rates. The [matched field pulse](../row_26/return_work.md) has the predicted energy if both use the same unit. [Different gaps at that energy](../row_23/pulse_gap.md) leave the conversion to a rest mass open.

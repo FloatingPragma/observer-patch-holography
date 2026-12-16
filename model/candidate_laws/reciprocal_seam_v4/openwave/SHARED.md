@@ -1,5 +1,7 @@
 # Which readings constrain one v4 rule?
 
+**Which record can place the extra unit fairly?** [A local exchange-sign measurement](repair_comparison/README.md) and [a previous private bit](repair_comparison/coin.md) give two conditional constructions. Both require an additional operation. The ordinary primary response leaves the 20 odd pairs in place.
+
 **When does one price work for the field and the receiver?** [Two electric records](row_26/balanced_signal.md) decide it on a responding contact. The [area derivative of the action](row_26/face_variation.md) can be read from two magnetic powers. [Two clocks and a vacancy](row_27/wake_clock.md) test the timing interpretation on the same returns.
 
 **Which alternatives can hide behind the same rate?** [Two starts](row_23/star_memory.md) test the intermediate placements on a neutral pair. On the longer guide, a [charged opening](row_13/charged_floor.md) need not identify the occupant. [A local reference](row_13/neutral_gap.md) distinguishes vacancy from a neutral upper.

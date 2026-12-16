@@ -86,56 +86,116 @@
  "checks": {
   "native_cell": {
    "status": "pass",
-   "detail": "the labelling is the fixed cell"
+   "detail": "the labelling is the fixed cell",
+   "scorecard_summary": "The registered incidence has 20 triangular faces and degree five at each port.",
+   "source": "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#carrier"
+  },
+  "seam_cptp": {
+   "status": "pass",
+   "detail": "300 complete Kraus families on the directed cell seams",
+   "scorecard_summary": "All 300 primary channel checks pass on the joint 49-label input with unread collar and electric output.",
+   "source": "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#seams"
+  },
+  "hermitian": {
+   "status": "pass",
+   "detail": "largest asymmetry 0.0e+00",
+   "scorecard_summary": "The booked one-stock clock has a real symmetric generator. Free releases have separate generators for each layer.",
+   "source": "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#clock"
+  },
+  "locality": {
+   "status": "pass",
+   "detail": "every coupling joins incident registers of one cell",
+   "scorecard_summary": "The booked clock couples only adjacent ports. A release changes stocks only across its active links.",
+   "source": "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#release"
+  },
+  "rotations": {
+   "status": "pass",
+   "detail": "commutes with the sixty rotations of the cell (largest defect 0.0e+00)",
+   "scorecard_summary": "All 60 proper rotations preserve the booked clock. An individual release schedule selects particular links.",
+   "source": "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#clock"
+  },
+  "rank_three_response": {
+   "status": "pass",
+   "detail": "levels above the lowest: 1.381966 x3, 3.000000 x5, 3.618034 x3",
+   "scorecard_summary": "The first gap of the booked clock is 1.381966 with multiplicity three. Primary binary loads stay fixed.",
+   "source": "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#binary"
+  },
+  "federation": {
+   "status": "partial",
+   "detail": "builds on cell (the booked clock is local to one holder)",
+   "scorecard_summary": "All three boards pass incidence checks. The clock is local and no single generator covers the federation protocol.",
+   "source": "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#carrier"
   },
   "parameters": {
    "status": "pass",
-   "detail": "declared parameter descriptions pass provenance and forbidden-input checks"
+   "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
+   "scorecard_summary": "All 14 declarations pass the vocabulary and provenance screen. Physical calibration is separate.",
+   "source": "model/candidate_laws/reciprocal_seam_v4/candidate.py"
   }
  },
  "joint": {
   "one-law": {
    "requirement": "Every premise assigned to the law is fulfilled by one unchanged law on one process.",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "FOUNDATIONS.md#binary",
+    "foundations.json",
+    "SPEC.md"
+   ],
+   "note": "The same registered bookings and fixed primary records support the pointer, confluence and local clock checks. The quiet service fails fair binary redistribution. No common refinement and physical gauge or stress attachment closes the full chain."
   },
   "einstein-together": {
    "requirement": "The stress that observers infer from modular flow is the stress carried by the excitations that propagate and interact under the law.",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "openwave/row_26/contact_tensor.json",
+    "openwave/row_26/stress_balance.json",
+    "openwave/row_26/contact_words.md"
+   ],
+   "note": "One five-holder release supplies both a conditional entropy slope and independent longitudinal transfers. Matching a full modular and propagating stress tensor on the same proper balls remains open."
   },
   "matter-together": {
    "requirement": "Gauge currents act on those excitations through the law's operations; detector, generator, clock and currents refer to the same object.",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "GAUGE.md",
+    "delivery.py",
+    "delivery.json"
+   ],
+   "note": "A released single reaches the booked receiver and the combined detector arms retain twelve response directions with a supplied reference. The transported clock, physical gauge action and identity of a bound excitation have no common calibration."
   },
   "patch-measurement": {
    "requirement": "Finite patches measure both the current response and the stress of one bound excitation with their own clocks and records.",
    "status": "open",
-   "evidence": [],
-   "note": ""
+   "evidence": [
+    "delivery.json",
+    "openwave/row_26/stress_balance.json",
+    "openwave/row_13/pair_tags.json"
+   ],
+   "note": "The delivered single and the five-holder stress experiment use distinct preparations. The two receivers have no joint current and stress measurement on one bound excitation."
   },
   "relativistic-matter": {
    "requirement": "The rest energy and the inertia of every bound excitation follow one dictionary.",
    "status": "open",
-   "evidence": [],
-   "note": ""
+   "evidence": [
+    "openwave/rest_reference/README.md",
+    "openwave/rest_reference/branch_ratio.md",
+    "openwave/rest_reference/lepton_spacing.json"
+   ],
+   "note": "The measured guide splitting allows an added cost per fixed stock. Moving phases do not remove that ambiguity. No identified bound excitation has an independently tested rest energy and inertia on one scale."
   }
  },
  "premise_counts": {
   "law": {
-   "fulfilled": 1,
-   "partial": 0,
-   "open": 141,
+   "fulfilled": 2,
+   "partial": 9,
+   "open": 131,
    "fails": 0
   },
   "designer": {
-   "fulfilled": 0,
-   "partial": 0,
-   "open": 33,
+   "fulfilled": 2,
+   "partial": 1,
+   "open": 30,
    "fails": 0
   },
   "import": {
@@ -166,9 +226,14 @@
    "statement": "Public records are the span of the mutually orthogonal projectors of a projective partition inside a finite complex matrix star algebra. States are read through the trace pairing, and record events use that algebraic readout.",
    "type": "representation_choice",
    "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "fulfilled",
+   "evidence": [
+    "FOUNDATIONS.md#records",
+    "foundations.py",
+    "foundations.json",
+    "../reciprocal_seam/coupled/row_schema.json"
+   ],
+   "note": "On the three home-load labels the orthogonal coordinate projectors sum to the identity of M₃. The diagonal density of a uniformly chosen holder reproduces all eight events. Both complete spheres retain these labels."
   },
   {
    "id": "PR-03",
@@ -176,9 +241,13 @@
    "statement": "A public frame valuation is additive on every required coexistent effect sum, v(A + B) = v(A) + v(B) whenever A + B is an effect, across measurement contexts. With it the finite Busch-Gleason theorem forces the Born trace form.",
    "type": "selection_rule",
    "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "FOUNDATIONS.md#records",
+    "foundations.py",
+    "foundations.json"
+   ],
+   "note": "The home reader checks every subset. The placement and sign instruments normalize on a shared two-dimensional sector with the trace rule supplied. Coexistence across the full public menu has no independent derivation."
   },
   {
    "id": "PR-04",
@@ -370,9 +439,12 @@
    "statement": "The finite first-law pairings satisfy the typed modular flow package: the entropy differential equals the modular pairing, the modular generator splits as 2*pi times the bulk pairing plus the central pairing, and the central pairing equals the edge differential. The continuum diamond-kernel identification reads the bulk entropy variation as the modular charge of the same symmetric regional stress that governs matter propagation, with its energy scale fixed independently of the area response. A stationary ordinary contact-marker reference on the free fixed-double sector has an exact regional modular derivative. After the measured exterior-stock and crossing-contact corrections it gives the action of the native contact clock, with the likelihood gain calibrated by an independent ordinary exchange. Its attachment to the proper-ball kernel still requires a physical clock and geometry identification.",
    "type": "structural_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "openwave/row_26/contact_tensor.json",
+    "openwave/row_26/contact_words.md"
+   ],
+   "note": "The five-holder ticket reader gives conditional entropy derivatives at a chosen reference. The bulk and central split on a physical ball is open."
   },
   {
    "id": "PR-24",
@@ -380,9 +452,12 @@
    "statement": "The symmetric stress of the propagating matter satisfies the weak Ward conservation identity on the reconstructed chart independently of the Einstein equation. Modular translation measurements give one way to test this identity.",
    "type": "structural_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "openwave/row_26/stress_balance.json",
+    "openwave/row_26/StressBalance.lean"
+   ],
+   "note": "The five-holder longitudinal momentum balance includes both ends and waits. A symmetric stress with a weak conservation identity on a reconstructed spacetime chart is open."
   },
   {
    "id": "PR-26",
@@ -480,9 +555,13 @@
    "statement": "The carrier loop classes realized by the source are the six-axis screen gluing classes, and their image under the committed intertwiner sixAxisToKernel generates the full Z6 tensor-action kernel, whose maximal faithful image is (SU(3) x SU(2) x U(1))/Z6.",
    "type": "structural_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "CHARTS.md",
+    "charts.py",
+    "FOUNDATIONS.md#gauge"
+   ],
+   "note": "The booked dual code has a six-element tensor kernel for the primitive integer central weights. The actual overlap loop classes and their image on physical carriers remain open."
   },
   {
    "id": "PR-36",
@@ -490,9 +569,14 @@
    "statement": "The family multiplicity object is a single complete faithful spectral band of the twelve-port adjacency with complex dimension in [3, 5], and the admissible band of least Laplacian seam cost per unit norm is selected. On the carrier the costs are 5 - sqrt(5) < 6 < 5 + sqrt(5), so the rules select the rank-three band.",
    "type": "selection_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "FOUNDATIONS.md#binary",
+    "foundations.py",
+    "foundations.json",
+    "booked_hand.py"
+   ],
+   "note": "The measured clock uses the first triplet of the cell. A single faithful family band and its physical cost selection do not follow from its spectral order."
   },
   {
    "id": "PR-37",
@@ -540,9 +624,14 @@
    "statement": "A real-parameter group of star automorphisms of one represented finite matrix algebra is supplied, with identity at zero, the group law and pointwise continuity. The finite Stone converse then represents it by conjugation with a time-independent self-adjoint generator, unique up to a real scalar.",
    "type": "structural_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "fulfilled",
+   "evidence": [
+    "FOUNDATIONS.md#release",
+    "foundations.py",
+    "foundations.json",
+    "dynamics.py"
+   ],
+   "note": "On one fixed 0–16 matching, the dressed swap is a self-adjoint involution. Its sum with the real electric diagonal in the registered generator yields a continuous group by exponentiation on M₂. The parameter interpolates the matched step for this fixed support."
   },
   {
    "id": "PR-44",
@@ -550,9 +639,14 @@
    "statement": "The finite locality results are read on a supplied bipartite carrier split with a designated local factor and a normalized local operation, a row-normalized classical kernel or a Kraus-complete quantum family; adaptive variants take a supplied scheduler and consultation region. The data give algebraic no-signalling and dependency-cone identities, not spacelike regions.",
    "type": "representation_choice",
    "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "fulfilled",
+   "evidence": [
+    "FOUNDATIONS.md#release",
+    "foundations.py",
+    "foundations.json",
+    "dynamics.py"
+   ],
+   "note": "For one exposed 0–16 contact and an idle two-level reference the split is M₂ tensor M₂. The normalized instrument comprises both terminal placement projectors after the unitary. All 16 matrix units preserve the remote marginal after summing outcomes."
   },
   {
    "id": "PR-45",
@@ -650,9 +744,13 @@
    "statement": "The selected compact bracket and matter representation are realized by one source-produced gauge connection, current algebra, field strength, covariant matter operator and local action on one spacetime carrier.",
    "type": "structural_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "delivery.json",
+    "delivery.py",
+    "GAUGE.md"
+   ],
+   "note": "Both booked detector arms see twelve current directions on a delivered single with compensation. A physical connection and covariant action on that same spacetime are open."
   },
   {
    "id": "PR-55",
@@ -750,9 +848,14 @@
    "statement": "A phase-sensitive measurement is given by context- and outcome-indexed completely positive trace-nonincreasing state-update maps whose sum in each context is trace preserving, whose induced effects agree with the declared effect table and whose outcome readback agrees with the recorded public outcome. A matrix effect or a Born table alone is no such instrument.",
    "type": "structural_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "FOUNDATIONS.md#release",
+    "foundations.py",
+    "foundations.json",
+    "test_records.py"
+   ],
+   "note": "Two sign projectors of the dressed exchange define a complete instrument on the isolated contact. The archived clock and collar readbacks use separate cohorts. The full phase-sensitive public instrument and readback require a joint construction."
   },
   {
    "id": "PR-65",
@@ -760,9 +863,14 @@
    "statement": "One source construction supplies the common preparation across the phase and real contexts, selects the phase-sensitive effect or instrument, produces the public outcomes through it, and binds preparation, context, operation, readback and receipt custody to one run.",
    "type": "structural_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "FOUNDATIONS.md#clock",
+    "foundations.py",
+    "foundations.json",
+    "../reciprocal_seam/coupled/coupled_run.cpp"
+   ],
+   "note": "The booking fixes the holder, paired settings, reference, streams and stored clock outcomes. The phase program uses supplied cohorts and a declared calibration. An independently selected phase instrument on the complete public menu remains open."
   },
   {
    "id": "PR-66",
@@ -1340,9 +1448,14 @@
    "statement": "Every public record family of the native process is broadcastable: one physical record state yields, for every observer that reads it, a copy whose outcome statistics equal those of the original. The finite no-broadcasting step then forces the effects of an objective family to commute.",
    "type": "derivable",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "FOUNDATIONS.md#carrier",
+    "foundations.py",
+    "foundations.json",
+    "../reciprocal_seam/engine.py"
+   ],
+   "note": "Within an enrolled component every sharp home label reaches all journals on each of two complete spheres. No claim extends this copying to all public families."
   },
   {
    "id": "PR-131",
@@ -1810,9 +1923,14 @@
    "statement": "The native process supplies a nonconstant directed refinement tower. At every refinement level it has finite observer and record fibres, commutative public record algebras inside finite private matrix algebras, one selected density state and one generator per observer, and functorial refinement maps that preserve record order, public algebras, record representatives, state pairings and generators.",
    "type": "derivable",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "FOUNDATIONS.md#carrier",
+    "foundations.py",
+    "foundations.json",
+    "booked_hand.py"
+   ],
+   "note": "Two finite levels supply sealed record fibres with a local pointer algebra and a booked clock. Functorial transport of the complete readings, clocks and states along a nonconstant tower is missing."
   },
   {
    "id": "PR-183",
@@ -1965,9 +2083,18 @@
       "PR-02",
       "PR-11"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "Both levels have reciprocal native gateways, local pointer projectors and versioned copies. The protected booked service closes on twelve independent directions. A source-bound degree-one map from the overlap nerve, coherent triple restrictions and transport of this full response through refinement are missing.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#carrier",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/CHARTS.md",
+      "model/candidate_laws/reciprocal_seam_v4/charts.py",
+      "claims/axiom_registry.yaml"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Two complete spheres carry local records. One protected stock supports twelve currents. The spherical bridge and compatibility under refinement remain open."
     },
     {
      "id": "A2",
@@ -1978,9 +2105,19 @@
       "docs/AXIOM_REFERENCE.md"
      ],
      "premises": [],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "At Levels 1 and 2 the two ends agree on participating sharp comparisons. The 317 and 3 components at Level 2 remain separate. The 60 booked maps have 120 lifts on the code. Surjective accepted loop action with projective composition modulo the centralizer and refinement of those same histories remain open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#carrier",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/test_records.py",
+      "model/candidate_laws/reciprocal_seam_v4/CHARTS.md",
+      "model/candidate_laws/reciprocal_seam_v4/test_charts.py",
+      "claims/axiom_registry.yaml"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "All 400 owners seal consistent records within their components. Sixty booked rotations do not establish closed observer routes at every basepoint."
     },
     {
      "id": "A3",
@@ -1991,9 +2128,17 @@
       "docs/AXIOM_REFERENCE.md"
      ],
      "premises": [],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "On two overlapping readers the constrained projection follows by strict concavity. Separate private coins or a shared mismatch give identical patch frequencies with different joint reports. The observer grammar has yet to select the full constraint set, a faithful reference, positive weights and a separating family under refinement.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#projection",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.mjs",
+      "claims/axiom_registry.yaml"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "The two patch tables attain the unique entropy maximum under supplied constraints. The complete observer cover, reference and weights still need a derivation."
     }
    ]
   },
@@ -2016,9 +2161,19 @@
       "Lean/ObserverPatchHolography/DirectedSeamRepair.lean"
      ],
      "premises": [],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "counterexample",
+     "note": "The completed primary service conserves load, reaches a quadratic minimum and respects endpoint reversal on load reports. With an upper beside a vacancy the transfer probability is zero instead of one half. The private strict collar bit does not randomize odd totals. An independent bit and a conditional extra booked exchange recover the directed outputs on all 98 sharp cases. This requires a supplied controller and a granted booking. The exclusion concerns the completed primary write only.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#seams",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.mjs",
+      "model/candidate_laws/reciprocal_seam/electric.py",
+      "paper/executable_observer_construction.tex#L427-L447",
+      "Lean/ObserverPatchHolography/DirectedSeamRepair.lean"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Both strict orientations lower squared load by two. All 20 odd-total inputs keep the extra unit at its original end, contradicting the fair tie requirement."
     },
     {
      "id": "FT-BAND",
@@ -2030,9 +2185,18 @@
       "paper/executable_observer_construction.tex"
      ],
      "premises": [],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "The measured upper–vacancy exchange gives half transfer. Summing its sharp edge drifts once per seam lifts the rank-three Gram projector with eigenvalue −(5−√5)/2 on all balanced inputs. The equal attempt rates and sharp intervening measurements are supplied. Quiet primary repair and repeated unmarked release do not implement that chain.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#binary",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/booked_hand.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.mjs",
+      "paper/executable_observer_construction.tex#L341-L357"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "The booked hand carries the triplet. A unit-rate sum of measured release contacts reproduces it on 924 balanced inputs. Primary binary drift vanishes."
     },
     {
      "id": "FT-RECORD",
@@ -2045,9 +2209,26 @@
      "premises": [
       "PR-02"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "At both levels the stored initial load is distinct from the settled-load field. The three coordinate projectors resolve the identity and reproduce the retained value with certainty. The eight event probabilities agree with the trace pairing. This certifies the specified classical pointer.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#records",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam/coupled/row_schema.json",
+      "Lean/EventAlgebra/PublicRecordAlgebra.lean"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Every owner retains its three-valued home reading through closure. Rereading the same register recovers all 400 labels.",
+     "full_credit": {
+      "kind": "record",
+      "scope": "Initial home register on the complete Level 1 and 2 preparations",
+      "source": "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "observer": "Each holder and its enrolled peers.",
+      "instrument": "Read the initial load and reciprocal service slots, then reread the saved initial field.",
+      "clock": "Home version zero and the retained reading at the owner’s seal.",
+      "outcomes": "80 and 320 exact rereads. A one-ended change fails reciprocal agreement on each sphere."
+     }
     },
     {
      "id": "FT-LOCAL",
@@ -2060,9 +2241,26 @@
      "premises": [
       "PR-44"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "The terminal placement instrument is complete on the two-word charged orbit. Applying the instrument to one factor preserves the remote reduction on a basis of 16 joint matrices. Conditioning the entangled control on a single report instead changes that reduction by 1/√2 in Frobenius norm.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#release",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/dynamics.py",
+      "Lean/ObserverPatchHolography/Locality/NoSignalling.lean"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "An isolated contact preserves every marginal of a disjoint reference when both reports are retained. Selecting one result changes the conditional reference.",
+     "full_credit": {
+      "kind": "construction",
+      "scope": "One 0–16 placement pair with the shared flux and a disjoint idle reference qubit",
+      "source": "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "observer": "The active pair and the holder of the reference.",
+      "instrument": "Local unitary and complete placement readout.",
+      "clock": "One matched contact after release.",
+      "outcomes": "All 16 joint matrix units preserve their remote reduction."
+     }
     },
     {
      "id": "FT-FLOW",
@@ -2075,9 +2273,26 @@
      "premises": [
       "PR-43"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "The generator on a lower and vacancy is a real diagonal plus π/4 times identity minus the dressed swap with that same coefficient. Exponentiation gives a continuous group by the spectral theorem. Both basis columns agree at the matched step. Fractional exposure is a mathematical interpolation.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#release",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/dynamics.py",
+      "model/candidate_laws/reciprocal_seam_v4/test_independent.py"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "The fixed 0–16 generator gives a continuous unitary flow. Its unit step reproduces both release columns. Switching contacts changes the generator.",
+     "full_credit": {
+      "kind": "construction",
+      "scope": "Fixed two-word orbit with zero initial link and fixed exterior",
+      "source": "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "observer": "0 and 16.",
+      "instrument": "Terminal placement with the registered electric write.",
+      "clock": "Generator parameter on one matching, with unit value at a matched record.",
+      "outcomes": "Hermitian generator, group composition and both unit-step columns verified."
+     }
     },
     {
      "id": "FT-PROJECTION",
@@ -2088,9 +2303,25 @@
       "docs/AXIOM_REFERENCE.md"
      ],
      "premises": [],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "The shared fair bit and private one-quarter mismatches give the unique weighted projection relative to uniform on the two accessible tables. All 32 branches agree in both orders. A common mismatch preserves those tables but changes private disagreement from 12/32 to zero.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#projection",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.mjs"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Both patch readers obtain (3,1,1,3)/8 in either order. Changing the private correlation leaves each table fixed. The controller supplies the constraints.",
+     "full_credit": {
+      "kind": "mixed",
+      "scope": "The two retained tables of the supplied finite two-patch controller",
+      "source": "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "observer": "P covers 12 and 16. Q covers 16 and 0.",
+      "instrument": "One shared colour result, two private colour bits per end and a supplied conditional flip.",
+      "clock": "Each independently prepared pair is read at its first matched contact.",
+      "outcomes": "Both tables have exact counts 12, 4, 4, 12 per 32 branches."
+     }
     },
     {
      "id": "FT-CONFLUENCE",
@@ -2105,11 +2336,13 @@
       "PR-01"
      ],
      "status": "demonstrated",
-     "note": "The unchanged versioned primary journal has a unique sealed record under any legal dispatch. The proof covers protected home records on a fixed enrolled graph. Subsequent release has a separate clock and lies outside this terminating relation.",
+     "note": "Three dispatches reproduce all 80 and 320 seals and both complete journal digests. Protected histories agree within each enrolled component by immutable inputs and strict descent. Continuing releases lie outside this terminating relation.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/SPEC.md",
       "model/candidate_laws/reciprocal_seam_v4/test_records.py",
-      "model/candidate_laws/reciprocal_seam/engine.py"
+      "model/candidate_laws/reciprocal_seam/engine.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py"
      ],
      "show_evidence_on_scorecard": true,
      "full_credit": {
@@ -2119,7 +2352,7 @@
       "observer": "Each holder compares its own home journal against its enrolled neighbours.",
       "instrument": "The original immutable-version updates and distance compiler plus a changed reader of the latest version.",
       "clock": "The order of each holder's journal versions through its seal.",
-      "outcomes": "All 80 seals agree across dispatch orders on the deposited source. The changed reader admits 4 or 80 origins at the first update of observer 0."
+      "outcomes": "All 400 seals agree across dispatches on two spheres. The changed reader admits 4 or 80 origins at observer 0 on Level 1."
      },
      "scorecard_summary": "Every legal update order gives the same sealed home records on a fixed graph. Check agreement after release separately."
     },
@@ -2134,9 +2367,16 @@
      "premises": [
       "PR-01"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "At 12–16–0 each of three sharp doubles descends by two and all 75 labelled two-single inputs stay quiet. Two sorted arrival orders agree. The archived phase comparison uses its own collar cohort. Establish equal channels on every input coherence and read the surviving phase at the winning address.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#competing-contacts",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp#L269-L274"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Fixed priority agrees on 78 sharp inputs. First arrival changes the middle double’s winner. A coherent phase test on the competing wedge remains open."
     },
     {
      "id": "FT-BORN",
@@ -2153,9 +2393,17 @@
       "PR-64",
       "PR-65"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "Uniform sampling over each sphere gives a positive diagonal density on the home pointer. Placement and exchange-sign measurements have complete effects. Born weights are inputs for these quantum instruments. Equivalence and additivity across all coexistent contexts on a common source are unverified.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#records",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/test_records.py",
+      "Lean/EventAlgebra/OperationalBornBridge.lean"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "All eight home events obey trace additivity. The contact readers use supplied probabilities. Agreement across the complete public effect menu remains open."
     },
     {
      "id": "FT-CURRENT",
@@ -2205,9 +2453,18 @@
       "PR-46",
       "PR-54"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "The continuous 3+2 action gives the kernel with the declared primitive central normalization. Booked lifts are local operations. The fielded overlap paths, source-complete characters and a calibrated topological or flux test selecting this global form remain open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#gauge",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/charts.py",
+      "model/candidate_laws/reciprocal_seam_v4/CHARTS.md",
+      "model/candidate_laws/reciprocal_seam_v4/GAUGE.md"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "The booked representation has a six-element central kernel. Physical loop, flux and line measurements have yet to select the global quotient."
     },
     {
      "id": "FT-MATTER",
@@ -2224,9 +2481,19 @@
       "PR-47",
       "PR-59"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "A fresh strict 12–16 write and two contacts give lower probability .236602139 at 0. A location copy changes the count-four probability. A booked receiver can probe a delivered code on a different preparation. These comparisons leave the matter selection rule, parity, physical Spin structure and global gauge attachment unresolved.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#gauge",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/runner.py",
+      "model/candidate_laws/reciprocal_seam_v4/readings.json",
+      "model/candidate_laws/reciprocal_seam_v4/delivery.json",
+      "model/candidate_laws/reciprocal_seam_v4/test_independent.py"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "The weak pair forms and a lower reaches observer 0. The physical spin, chirality and family assignment of the transported excitation remain open."
     }
    ]
   },
@@ -2257,9 +2524,18 @@
       "PR-72",
       "PR-74"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "On Level 202, P and Q independently distinguish the eleven terminal placements of one positive charge on fresh stopped copies. In a separate booked AJ or DL comparison, E reads the A pulse first and B reads D first on their own field records. With the supplied material ruler those orders contradict an order-preserving flight rule with increasing travel time. Neither experiment identifies elapsed proper time across preparations. Survey equal proper balls and enroll ten timelike directions in one stably causal metric with controlled refinement.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/rail_tag.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/rail_tag.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_order.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_order.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_match.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_match.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Two receivers locate a released charge on eleven homes. Independent arrival orders rule out one range calibration. A common proper clock, volume and ten physical frames remain open."
     },
     {
      "id": "G2",
@@ -2276,9 +2552,18 @@
       "PR-24",
       "PR-53"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "On the Level 4 path 291–290–481–483–480, first replies and repeats predict the entropy derivatives at three weights and three supplied velocity settings. A separately transmitted signal yields the opposite slope. The coefficient ln(2)/2400 belongs to a conditional ticket comparison around the chosen reference. Identify this register with the regional entropy and test the coefficient 2π times 4πℓ⁴/15 against independent matter action on the same surveyed balls, including transverse probes and the error bound.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_tensor.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_tensor.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_words.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_words.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/stress_balance.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/stress_balance.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A five-holder release links conditional entropy slopes to independently read longitudinal stress. The proper ball normalization and transverse stress remain open."
     },
     {
      "id": "G3",
@@ -2292,9 +2577,17 @@
       "PR-24",
       "PR-28"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "On the same five-holder release, equal active contributions of four accompany integrated readings of seven and six. End transfers supply three and two. Local identities include waits and the change of the momentum moment. They follow from the ordered matter contacts independently of fitting entropy. Establish covariant conservation for the complete stress in the metric of G1 with the normalization of G2 before inferring one vacuum term.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/stress_balance.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/stress_balance.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_tensor.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_tensor.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/StressBalance.lean"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Longitudinal balance includes the momentum transferred to both ends of the guide. Conservation of the full stress in the observers’ common metric remains open."
     },
     {
      "id": "G4",
@@ -2312,8 +2605,17 @@
       "PR-28"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "For Level 1 holders 0, 16 and 12, a chosen nine-outcome pair reference gives a slope ln(9/8) per unit odd probability. Two variations preserve the shared holder and the first arrival counts while changing pair entropy independently. This excludes an area inferred only from those counts under the proposed shared-volume hypothesis. Select the physical reference and edge convention, measure volume and area independently and bound the signed entropy plus area residual on matched variations.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/volume_response.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/volume_response.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/area_action.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/area_action.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/proper_response.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/proper_response.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Two regional entropy responses can vary at fixed shared colour statistics. The reference, proper volume and independent area response required for stationarity remain unverified."
     },
     {
      "id": "G5",
@@ -2330,8 +2632,16 @@
       "PR-28"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The flat scalar control predicts 1.7044671 in an eleventh frame against 1.7044667 from wave derivatives. Its clocks and boosts are supplied. The Level 4 contact experiment instead uses three longitudinal settings. Neither supplies the ten v4 observers on one refinement. Recover the area and curvature with slice corrections and show uniform bulk, area and stationarity errors smaller than fourth order in radius as the same proper balls shrink.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/local_source.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/local_source.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/LocalSource.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_tensor.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_tensor.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A scalar control predicts an eleventh frame from ten supplied frames. No matched v4 shrinking balls bound all three errors."
     },
     {
      "id": "G6",
@@ -2348,8 +2658,17 @@
       "PR-28"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "On Level 4, holder 483 and owners 481 or 480 use local electric readings to choose the pulse lottery. Both bridges give a hit contrast of 0.13660030 at the chosen action normalization. A common fixed lottery fails. This tests a detector calibration. Determine a positive area coefficient independently on ordinary matter, show its common limit across probes and observers, then predict the signed collar response with that same coefficient and vacuum convention.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/charged_gain.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/charged_gain.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/area_action.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/area_action.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_tensor.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/contact_tensor.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Two bridges share a calibrated action reading. No ordinary matter experiment fixes one positive entropy cost per proper area or predicts the signed collar response."
     }
    ]
   },
@@ -2372,8 +2691,16 @@
       "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Independent waves give relative speed .599988 at period 1024 on the regular comparison. The contractions are spatial. On the separate eleven-home release the G and J modular rates respond differently to circulation even with fixed spectral gaps. Neither reading compares transported and resting hands at reunion or checks a dilation forecast across clock constructions.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_21/fringes.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_21/fringes.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/shared_lapse.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/shared_lapse.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_shared_lapse.py"
+     ],
+     "scorecard_summary": "Two optical patterns give a relative speed. No moving material hand has returned for a direct comparison with a resting hand at held speeds.",
+     "show_evidence_on_scorecard": true
     },
     {
      "id": "OBS-02",
@@ -2384,9 +2711,20 @@
       "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers",
       "https://github.com/FloatingPragma/observer-patch-holography/blob/374b2390801842d38de9b9c326e79a8ab29a6be5/model/observer_reconstruction/README.md"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "On Level 202 two signed calibrations recover the same three-dimensional ABCK Gram. The G,D,J reports at continuing count 25 predict two held-out field histograms on fresh preparations. Stop matter at count 30 and read P and Q after three field writes. Each has centered rank-two error above .0336 in operator norm after sampling allowances. The directional scale uses an outward material registration. There is no held refinement or demonstration of three independently propagating field directions.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/receipt.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/test_transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/trits.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/collider.mjs",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_match.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/eleven_faces.json"
+     ],
+     "scorecard_summary": "Three material directions on ABCK predict both exterior histograms within .000272. A two-component linear fit fails. Independent field propagation under refinement remains open.",
+     "show_evidence_on_scorecard": true
     },
     {
      "id": "OBS-03",
@@ -2396,9 +2734,20 @@
      "sources": [
       "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "G chooses between two equal-charge colours after setup. On separate copies J counts its own continuing writes. A G reflection at two returns to J at eleven. The known period of five predicts the first slot at six. There are zero early clicks in 33,554,432 attempts. Accuracy including quiet guesses is .49987 at five and .56252 at six. A whole-exchange relay reaches J at six. The causal bound covers all local relays on those slots only. The echo uses material contacts, with no independent light cone.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/receipt.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/test_transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/trits.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/collider.mjs",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_match.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/eleven_faces.json"
+     ],
+     "scorecard_summary": "J receives no early bit through count five and decodes 56.25 percent correctly at six. The bound covers the matched contact schedule. Optical range and other relays remain open.",
+     "show_evidence_on_scorecard": true
     },
     {
      "id": "OBS-04",
@@ -2410,8 +2759,14 @@
       "model/benchmarks/eight_slot_torus/formation.py"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "On the Level 1 release the lower at 12 and upper at 16 already exist. After two contacts observers 0 and 12 can both detect the specified products. A vacancy at 16 prevents that coincidence while retaining the first charge readings. Neither a formation record from initially separated incoming objects nor continued binding with a disabled-capture comparison follows.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_24/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/test_adjacent.py"
+     ],
+     "scorecard_summary": "A pre-existing neutral and lower give the joint answer with probability .249698. A capture rate from initially separated constituents remains unmeasured.",
+     "show_evidence_on_scorecard": true
     },
     {
      "id": "OBS-05",
@@ -2422,8 +2777,14 @@
       "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The prepared nine have a conditional return probability of at least one eighth to an eleven-seat interval one sweep after an opening. Reading the opening changes the later frequencies. A shifted group and a later position cannot supply the ordered crossings of both launch senses, absolute enrollment, loss and marker survival for one formed pair.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/neutral_return.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/neutral_return.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/through_move.md"
+     ],
+     "scorecard_summary": "After a recorded opening the prepared nine can return to a small interval. Both directions, losses and joint marker recovery for a spontaneously formed pair remain unmeasured.",
+     "show_evidence_on_scorecard": true
     },
     {
      "id": "OBS-06",
@@ -2434,8 +2795,14 @@
       "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "A recorded opening on the N and P preparations places lower bounds of .751 and .772 radians per seven writes on the respective frequency widths. These widths concern prepared groups. They do not time the internal phase of an identified encounter product. A held phase test would retain misses while varying source width and receiver aperture.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/neutral_width.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/neutral_width.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/neutral_return.md"
+     ],
+     "scorecard_summary": "The released nine have a broad frequency distribution. No surviving pair has an internal line with visibility and phase errors measured across delays and apertures.",
+     "show_evidence_on_scorecard": true
     },
     {
      "id": "OBS-07",
@@ -2447,8 +2814,14 @@
       "model/benchmarks/eight_slot_torus/matter_wave.py"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The repeated guide uses an upper as a velocity reference and a prepared matter wave. Squared-frequency errors exceed .59 percent at gradient .4. The gap varies with the supplied electric background. The narrow-band agreement does not establish dispersion for an intact pair produced in an encounter with a changed-law control.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/waves.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/test_waves.py"
+     ],
+     "scorecard_summary": "The guide dispersion agrees within .035 percent at small gradients. The rest frequency, velocity and held wavelengths have no common formed pair.",
+     "show_evidence_on_scorecard": true
     }
    ]
   },
@@ -2473,9 +2846,26 @@
       "model/experiments/contrast_clock/README.md",
       "model/experiments/cage/README.md"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "Level 1 owners 0 and 16 compare a colour 2 among colour 1 on the isolated link with zero internal flux. Starting at 0, the probability of finding 2 at 16 follows 0, ½, 1, ½, 0 twice through eight contacts. Exchange off leaves zero. Separate three-home comparisons change the repeat signal by replacing a sweep with waits. This is a local material reference.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/patch_clock.md",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/patch_clock.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_patch_clock.py"
+     ],
+     "scorecard_summary": "Observer 16 reads two periods in eight contacts. Holding the exchange off leaves zero. This fixed-site hand uses a supplied cadence.",
+     "show_evidence_on_scorecard": true,
+     "full_credit": {
+      "kind": "mixed",
+      "source": "model/candidate_laws/reciprocal_seam_v4/foundations.json",
+      "scope": "Fixed patch with a prepared colour reference on the Level 1 contact 0–16",
+      "observer": "16 with launch owner 0",
+      "instrument": "Terminal colour check with and without the registered exchange",
+      "clock": "Zero through eight local matched contacts on fresh copies",
+      "outcomes": "Two four-contact periods and a zero held trace"
+     }
     },
     {
      "id": "PATCH-02",
@@ -2487,8 +2877,19 @@
       "model/candidate_laws/interval_echo/clock.py"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Level 1 holders 0, 16 and 12 can recover a sign, and 16 also has a fixed material hand. The transferred sign does not carry an advancing hand and elapsed interval log. Joint home and traveller readings at a common endpoint under a specified closing rule are open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/read.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/read.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/test_persistence.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/Persistence.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/patch_clock.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/patch_clock.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_patch_clock.py"
+     ],
+     "scorecard_summary": "A private colour reaches a new owner. Neither owner reads a carried interval history and both elapsed words in a common reunion register.",
+     "show_evidence_on_scorecard": true
     },
     {
      "id": "PATCH-03",
@@ -2500,9 +2901,26 @@
       "model/candidate_laws/contrast_memory_spherical_v1/PROOF.md",
       "model/experiments/cage/PROOF.md"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "On 0–16–12 one member of the equal-charge pair 2,3 survives each registered contact. The two alternatives have identical generator blocks and carry the answer unchanged. At separately stopped waits the sum over all local sites gives one correct reply in either basis. Copying the label preserves positions but reduces complementary accuracy to one half. This protects one local excitation wherever detected, without assuming persistent binding.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/read.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/read.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/test_persistence.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/Persistence.lean"
+     ],
+     "scorecard_summary": "A single private answer survives every waiting time on the stated trees. Copying the colour spoils the complementary sign. This establishes protected support only.",
+     "show_evidence_on_scorecard": true,
+     "full_credit": {
+      "kind": "mixed",
+      "source": "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/read.json",
+      "scope": "One tagged colour on a finite allowed release tree with no other member of its two-colour subspace",
+      "observer": "Owners 0, 16 and 12 with common calibrated bases",
+      "instrument": "Local membership followed by either of two sign tests. Copy, phase-flip and empty-tag controls",
+      "clock": "Separate terminal trials at continuing counts including 0, 3, 22 and 1024",
+      "outcomes": "Exactly one correct local sign per ideal release in the supplied basis, half accuracy in the copied complementary control"
+     }
     },
     {
      "id": "PATCH-04",
@@ -2514,9 +2932,29 @@
       "model/candidate_laws/interval_echo/observations.py",
       "model/experiments/cage/PROOF.md"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "The Level 1 launch at 0 moves under alternating release contacts without an intermediate position reading. At count three, 12 receives the answer with probability 1/4. At 22 the three local probabilities at 0,12,16 are .01090,.86379,.12531. Missing at a given site stays in the denominator. Copying the label breaks the complementary prediction. A separate Level 202 one-positive experiment resolves arrival and sign on a larger guide.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/read.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/read.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/test_persistence.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/Persistence.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/rail_tag.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/rail_tag.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_04/test_rail_tag.py"
+     ],
+     "scorecard_summary": "At count 22 observer 12 receives the private answer from 0 with probability .86379. Other sites and silence are retained. This tests passive single transport.",
+     "show_evidence_on_scorecard": true,
+     "full_credit": {
+      "kind": "mixed",
+      "source": "model/candidate_laws/reciprocal_seam_v4/research/registered_persistence/read.json",
+      "scope": "Passive transfer on the three-holder release with fixed exterior, repeated on matched copies",
+      "observer": "0 launches, 12 and 16 check local membership and sign",
+      "instrument": "Prepared private alternatives, calibrated sign tests and all-1 control",
+      "clock": "Matched continuing records including waits",
+      "outcomes": "At 22, holder 12 receives .86379 of launches, all positive responses retain the sign and the blank never replies"
+     }
     },
     {
      "id": "PATCH-05",
@@ -2529,9 +2967,25 @@
       "https://github.com/FloatingPragma/observer-patch-holography/blob/374b2390801842d38de9b9c326e79a8ab29a6be5/model/observer_reconstruction/README.md",
       "docs/registers/OBSERVABLES.json"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "P and Q reconstruct the same finite material Gram. For the positive release the G and J standards give a held return prediction. A separate AJ and DL pulse comparison at E and B reverses the distance order. The calibrated histories establish finite data for a description. They leave the radial wave law, physical clock, refinement and a held smooth four-dimensional description unresolved.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/receipt.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/test_transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/trits.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/collider.mjs",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_match.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/eleven_faces.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/shared_lapse.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/shared_lapse.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_shared_lapse.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_order.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_order.json"
+     ],
+     "scorecard_summary": "Material ranges, ordered stops and held field predictions agree on eleven homes. The earliest pulses contradict a common increasing flight rule. Smooth radial propagation and refinement remain open.",
+     "show_evidence_on_scorecard": true
     },
     {
      "id": "PATCH-06",
@@ -2543,9 +2997,27 @@
       "model/evaluation/patch_spatial_readout.json",
       "model/evaluation/repair_band.py"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "With port names hidden, Level 1 owner 5 resolves the one-stock hand in the uniform unweighted class using local phase contrasts at one pulse. The inferred first nonconstant eigenspace has multiplicity three. A rank-two fit misses the unit Gram by at least four in Frobenius norm. Sharp two- and three-pulse checks pass. The supplied full aperture extends the archived port-zero measurements. Completed primary binary writes have zero drift.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/HAND.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/hand.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/hand.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/test_hand.py",
+      "model/candidate_laws/reciprocal_seam_v4/booked_hand.py",
+      "model/candidate_laws/reciprocal_seam_v4/foundations.json"
+     ],
+     "scorecard_summary": "The booked hand reveals a rank-three slow Gram and predicts 288 held probabilities within .000033. This uses coherent reference launches and a complete local aperture.",
+     "show_evidence_on_scorecard": true,
+     "full_credit": {
+      "kind": "mixed",
+      "source": "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/hand.json",
+      "scope": "The local booked one-stock clock, uniform positive half-Laplacian on a simple graph of degree at most five",
+      "observer": "Level 1 owner 5 with anonymous ports",
+      "instrument": "Supplied coherent reference pulses, complete local detection and sign reversal control",
+      "clock": "One booked π/6 pulse, with two and three pulses withheld",
+      "outcomes": "The unique consistent graph yields a three-dimensional slow Gram and all 288 held probabilities within tolerance"
+     }
     },
     {
      "id": "PATCH-07",
@@ -2556,9 +3028,29 @@
       "model/experiments/interval_echo_space/PROTOCOL.md",
       "model/experiments/interval_echo_space/FORECAST_PROTOCOL.md"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "A single positive is distributed across ABCK in separate launches with the exterior fixed at G. G,D,J report local occupancy or joint silence at 25. All eight triples decode. The third singular value .02083 exceeds the .00221 noise bound, while the uniform sham gives .0000682. On fresh copies E,H,L,F at 30 verify all 32 forecasts. Collider and v4 gate calculations agree. This is a finite transfer result.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/receipt.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/test_transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/transfer.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/trits.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/collider.mjs",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_match.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/eleven_faces.json"
+     ],
+     "scorecard_summary": "Three neighbouring receivers decode eight held triples. At four other homes the largest error is .000200. Two linear components fail. This uses a supplied contact ruler.",
+     "show_evidence_on_scorecard": true,
+     "full_credit": {
+      "kind": "mixed",
+      "source": "model/candidate_laws/reciprocal_seam_v4/research/patch_transfer/receipt.json",
+      "scope": "Three independent launch contrasts in one four-home sending patch on the registered Level 202 guide",
+      "observer": "Neighbours G, D and J and held stations E, H, L and F",
+      "instrument": "Sharp calibrations followed by local positive versus quiet reports, a common-input sham and a rank-two control",
+      "clock": "25 and 30 continuing writes from matched releases including waits",
+      "outcomes": "Eight sign triples recovered with simultaneous component radius below .01172 and all held predictions inside their sampling allowances"
+     }
     },
     {
      "id": "PATCH-08",
@@ -2570,8 +3062,14 @@
       "model/experiments/interval_echo_clock/REPLICATION.md"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The local colour repeats of 0,16,12 resolve the held sweep. They are release comparisons on fresh preparations. A pair of transported hands must read the same accepted primary events on each journey with rest calibration, a raw-event control and a frozen equivalence margin.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/patch_clock.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/patch_clock.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_patch_clock.py"
+     ],
+     "scorecard_summary": "Three homes resolve changes when a sweep is replaced by waits. Agreement of an oscillator travelling with an accepted-repair counter remains untested.",
+     "show_evidence_on_scorecard": true
     },
     {
      "id": "PATCH-09",
@@ -2583,8 +3081,16 @@
      ],
      "context": "The relative pace of the reciprocal light guide and transfer opportunities is provided. Physical link installations with identical service timelines share their statistical cohort.",
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "On the eleven homes the predicted J return interval .15888–.16883 contains the held .16379. That is a probability at a fixed stop. Neither that reading nor the material reply to J supplies a reciprocal light range, physical arrival and two carried clock words with tested overflow and raw-event controls across links.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/shared_lapse.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/shared_lapse.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/test_shared_lapse.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/aperture_rank.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/aperture_rank.json"
+     ],
+     "scorecard_summary": "Two guide clocks predict a reserved terminal return. The arrival timing depends on the detector. No held optical reunion supplies both elapsed words.",
+     "show_evidence_on_scorecard": true
     },
     {
      "id": "PATCH-10",
@@ -2596,8 +3102,15 @@
      ],
      "context": "OW-19 accepts a stable neutral massive state or galactic excess gravity from the model’s own source with amount and profile never fitted. This comparison addresses the second clause.",
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "On a paired source a local phase can change the sign of the recurring action at fixed shared information. A three-region control also rejects one nonnegative addition to the slowest mode. No independently calibrated map from these fluctuations to a common lensing and orbital excess on held galaxies follows.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/cut_correlation.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/cut_correlation.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/cap_profile.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_19/cap_profile.json"
+     ],
+     "scorecard_summary": "Equal shared information permits either sign of the action change. A source calibrated on ordinary matter has yet to predict both orbital and lensing excess.",
+     "show_evidence_on_scorecard": true
     }
    ]
   },
@@ -2623,9 +3136,25 @@
       "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L101",
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L101"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "On eleven Level 202 homes, an exterior observer resolves a whole unit crossing AB in either direction after two free visits. The scaled electric reading changes between −38 and 79. Half a transfer on the same cut would give 20.5. The registered alphabet fixes the unit and excludes that alternative by construction. Test separation and recombination against a law that permits the split.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/SPEC.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_SINGLE.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/silent_stars.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/silent_stars.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/silent_stars.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/test_silent_stars.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/eleven_faces.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_27/rail_match.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/test_charge_and_neutral_reviews.py"
+     ],
+     "row_review": {
+      "reading": "An exterior receiver resolves a whole unit crossing in either direction after two free visits.",
+      "limit": "Exclude half charges where splitting is representable.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_SINGLE.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-02",
@@ -3217,8 +3746,23 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Across 36 launches, fitting the duration energies to the first charge return misses the third by more than .028 on the short branch. A common rest offset cancels. Test a self-starting frequency-rigid beat against independently measured rest energy and a change of detector rhythm.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_SINGLE.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/lapse.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/beat.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/charge_energy.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/charge_clock.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/charge_clock.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/charge_clock.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/test_charge_clock.py"
+     ],
+     "row_review": {
+      "reading": "The duration energies match the first charge return after rescaling but miss the third.",
+      "limit": "Test a self-starting stable beat at independently measured rest energy divided by ℏ.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_SINGLE.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-04",
@@ -3915,8 +4459,22 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L105"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "A moving pair leaves a transient magnetic difference after both charges return. Erasing magnetic memory changes a later electric reading. Measure a stationary electron’s static dipole, gyromagnetic factor near two and Larmor response on the same calibration.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_SINGLE.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/free_return.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/free_return.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/released_wave.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/released_wave.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/test_released_wave.py"
+     ],
+     "row_review": {
+      "reading": "Two returning charges leave a magnetic pulse.",
+      "limit": "Measure a stationary electron’s dipole, gyromagnetic factor near two and Larmor precession.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_SINGLE.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-06",
@@ -3930,8 +4488,21 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L106"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The order of a supplied turn and a neutral transfer selects the dark port on a donor change, even for a product input. Holding neutral labels fixed removes this response. Calibrate rotations independently and measure angular momentum ℏ/2 on the identified electron.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_SINGLE.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/Reading.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/donor_turn.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/donor_turn.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/donor_turn.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/test_donor_turn.py"
+     ],
+     "row_review": {
+      "reading": "The order sign follows neutral transfer even for a product input.",
+      "limit": "Measure ℏ/2 on an identified electron with independently calibrated rotations.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_SINGLE.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-07",
@@ -3945,8 +4516,22 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "At fixed returned charges, replacing the neutral reference by a vacancy changes the normalized fringe from −.831041 to +.537081. The neutral permutation predicts the sign. Isolate a full-turn or identical-particle exchange phase against an unchanged arm and check positive return on repetition.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_SINGLE.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/Reading.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/level_202.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/return_sign.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/return_sign.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/return_sign.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/test_return_sign.py"
+     ],
+     "row_review": {
+      "reading": "Changing the neutral reference reverses the fringe at fixed returned charges.",
+      "limit": "Isolate the full-turn or exchange sign and check its positive return on repetition.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_SINGLE.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-08",
@@ -3959,8 +4544,22 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L110"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "A lower moving from a filled donor arm leaves a deficit. Holder 4139 reads the same charge frequency with vacant or neutral-filled receivers, while total occupancy distinguishes them. The free tree exchange preserves stock counts. Identify a particle and its conjugate, their joint disappearance and the outgoing radiation with energy and charge accounted for. The positronium channels remain follow-ups.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_NEUTRAL.md",
+      "model/candidate_laws/reciprocal_seam_v4/SPEC.md",
+      "model/candidate_laws/reciprocal_seam_v4/dynamics.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/formation.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/formation.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/formation.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/test_formation.py"
+     ],
+     "row_review": {
+      "reading": "A transfer leaves a donor deficit. The receiver distinguishes charge arrival from occupancy.",
+      "limit": "Identify a conjugate pair converting to radiation.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_NEUTRAL.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-09",
@@ -3974,9 +4573,27 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10",
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L444"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "After a strict conversion on a fresh Level 1 trial, observer 0 receives an occupied neutral upper while 12 holds the negative lower with probability .26325490 at write two. A mixture of directly placed sharp orders gives at most .250151, and replacing the upper by a vacancy gives zero. The precursor distinguishes this conversion from an identical preassembled coherent pair. The declared table fixes the charge. Establish a parent decay and an independent lightness bound on the same product.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_NEUTRAL.md",
+      "model/candidate_laws/reciprocal_seam_v4/SPEC.md",
+      "model/candidate_laws/reciprocal_seam_v4/dynamics.py",
+      "model/candidate_laws/reciprocal_seam_v4/runner.py",
+      "model/candidate_laws/reciprocal_seam_v4/readings.json",
+      "model/candidate_laws/reciprocal_seam_v4/test_records.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_24/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.py",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/test_adjacent.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/test_charge_and_neutral_reviews.py"
+     ],
+     "row_review": {
+      "reading": "Observer 0 detects an occupied neutral product two writes after a strict conversion.",
+      "limit": "Identify the parent decay and bound the product’s mass independently.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_NEUTRAL.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-10",
@@ -3990,8 +4607,25 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Six holders record changing return contrasts for two signed preparations of the same neutral stock. Reusing a launch coin at detection changes the initial return. The signs have no independent flavour assignment. Distinguish three production and detection channels, test held transitions at calibrated ranges and energies, and extract the mixing angles.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_NEUTRAL.md",
+      "model/candidate_laws/reciprocal_seam_v4/SPEC.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/offset_inputs.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/layer_current.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/layer_current.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/layer_current.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/return_clock_layers.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/return_clock_layers.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/return_clock_layers.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/test_return_clock_layers.py"
+     ],
+     "row_review": {
+      "reading": "Neutral returns vary with delay and detector preparation.",
+      "limit": "Identify three flavours independently and predict their oscillations and mixing angles.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_NEUTRAL.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-11",
@@ -4004,8 +4638,24 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L113"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Four stationary single-lower bands and two prepared-pair bands fail a common scale and offset test of charged-lepton mass spacings. Fitting electron and tau endpoints puts the closest increasing assignment at 153.14 to 153.27 electron masses for the muon. An inserted middle line passes. Establish exactly three stable charged-lepton minima and predict the ratios near 1, 207 and 3477 on one scale.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_NEUTRAL.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/mass_table.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/mass_table.csv",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/pair_action.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/pair_action.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/lepton_spacing.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/lepton_spacing.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/lepton_spacing.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_lepton_spacing.py"
+     ],
+     "row_review": {
+      "reading": "No common scale and offset fit three charged-lepton masses to six resolved bands.",
+      "limit": "Identify exactly three stable minima and predict their mass ratios.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_NEUTRAL.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-12",
@@ -7137,8 +7787,23 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Restoring the companion exchange changes the charge of the first nine on both separate preparations. A calibrated reference resolves mean shell charges. A bound proton and neutron pair, its binding deficit and its electric quadrupole remain open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_DECAYS.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_native.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_native.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/test_nine_native.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/reference_centre.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/test_reference_centre.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/median_bit.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_14/median_bit.json"
+     ],
+     "row_review": {
+      "reading": "A supplied reference resolves mean shell charges on separate preparations.",
+      "limit": "Compare joined and separated energies and measure the same bound pair’s electric quadrupole.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_DECAYS.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-17",
@@ -7152,8 +7817,21 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "A separated mixture matches nine complex returns and the launch mean price. One electric cut distinguishes it from the touching launches after 63 writes. No binding curve, nuclear excitation spectrum or halo lifetime follows.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_DECAYS.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/return_twins.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/return_twins.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/return_twins.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/test_return_twins.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/triple_packet.md"
+     ],
+     "row_review": {
+      "reading": "A single electric cut distinguishes separated and touching launches with matching early returns.",
+      "limit": "Measure nuclear binding and levels across species and time halo survival.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_DECAYS.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-18",
@@ -7166,8 +7844,23 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L120"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "One lower and one neutral upper give two frequency branches on a supplied continuation. Their common dispersion test depends on the phase reference. Neither pion and kaon identification nor a strange decay has been established.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_DECAYS.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/branch_ratio.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/branch_ratio.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/BranchRatio.lean",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_branch_ratio.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_ratio_bound.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/reference_slip.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/spatial_inputs.json"
+     ],
+     "row_review": {
+      "reading": "Two holders resolve two frequency branches in one prepared inventory.",
+      "limit": "Identify pion and kaon channels and match a strange parent to its decay products.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_DECAYS.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-19",
@@ -8213,8 +8906,22 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L124"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "On a Level 202 guide, an isolated charge of minus one moves one place farther from a held positive source of three thirds. One-visit hop and odd rates give 1/12 per link at zero incoming field. A separately timed relay makes distance proportional to link count. Changing the background changes the slope. This excludes an inverse-distance price on the uniform path. It leaves three-dimensional spreading, a calibrated far field and an independent coupling open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/atomic_guide/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/atomic_guide/range_lines.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/atomic_guide/range_lines.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/atomic_guide/test_range_lines.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/guide.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/receipts/level202-r13952/manifest.json",
+      "model/candidate_laws/reciprocal_seam_v4/SPEC.md"
+     ],
+     "row_review": {
+      "reading": "The electric increment stays constant per added relay link.",
+      "limit": "Measure an inverse-distance potential with calibrated three-dimensional ranges and predict its strength.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/atomic_guide/README.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-21",
@@ -9140,8 +9847,23 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L129"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Two disjoint transfers reproduce an apparent positive nine, negative single and occupied neutral with probability .249849 when both neutral inputs are supplied. Removing either input preserves all electric records and erases the triple. Parent and daughter identification, decay energy and parity violation remain open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_25/terminal_products.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_25/terminal_products.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_25/terminal_products.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_25/test_terminal_products.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/front_gap.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_native.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_meter.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_meter.md"
+     ],
+     "row_review": {
+      "reading": "Two ordinary transfers reproduce an apparent three-product coincidence using supplied neutral inputs.",
+      "limit": "Identify neutron decay products, close charge and energy, and measure parity violation.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_25/terminal_products.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-26",
@@ -16823,8 +17545,22 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L137"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Four or six complex return measurements with a supplied coherent reference predict a later direct return on separate copies. Even after changing the spectral origin or sign and selecting any three lines within one frequency zone, the minimum spacing mismatch exceeds .0218 radians per period. A control with hydrogen-like levels succeeds. The line has imposed boundaries. Self-binding, phase unwrapping and a physical series remain open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/atomic_guide/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/atomic_guide/range_lines.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/atomic_guide/range_lines.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/atomic_guide/test_range_lines.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/guide.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/slice202/receipts/level202-r13952/manifest.json",
+      "model/candidate_laws/reciprocal_seam_v4/SPEC.md"
+     ],
+     "row_review": {
+      "reading": "Four and six resolved return lines miss the first two hydrogen spacings on a single phase branch.",
+      "limit": "Test binding and calibrate transition frequencies independently.",
+      "source": "model/candidate_laws/reciprocal_seam_v4/openwave/atomic_guide/README.md",
+      "expected_mark": "🚧"
+     }
     }
    ]
   },
@@ -16847,8 +17583,15 @@
       "Lean/Geometry/VacuumTidalRead.lean"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The two-rim angular comparison can retain its relations at zero gain. The measured transverse wake has an electric source and no independent tidal identification. Compare two tidal polarizations on shared clocks and require stress-normalized propagation and a one-quantum response on the same preparation.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/sky_tensor.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/sky_tensor.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/released_wave.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/stress_balance.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A conditional angular response permits zero coupling. No quantum signal establishes two tidal polarizations, massless spin two and universal coupling."
     }
    ]
   },
@@ -16880,8 +17623,15 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "The CCU triple gives +⅔ on the booked vacancy transfer under the supplied charge map. Three groups give distinct colour answers on separately selected openings. Neither test distinguishes generation or establishes spin half and weak response on a confined colour triplet. Measure a light up-type production channel in a colour singlet and its conjugate.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_12/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/pair_tags.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_22/README.md"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A prepared triple transfers +⅔ of the unit. Separate light up from charm and top in a tagged hadron."
     },
     {
      "id": "SM-d",
@@ -16897,8 +17647,15 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "The CCL triple gives −⅓ on the booked vacancy transfer under the supplied charge map. Three groups give distinct colour answers on separately selected openings. Neither test distinguishes generation or establishes spin half and weak response on a confined colour triplet. Compare light hadrons that differ by one calibrated weak transition and resolve their conjugates.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_12/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/pair_tags.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_22/README.md"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A prepared triple transfers −⅓ of the unit. Separate light down from strange and bottom."
     },
     {
      "id": "SM-s",
@@ -16914,8 +17671,15 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "The CCL triple gives −⅓ on the booked vacancy transfer under the supplied charge map. Three groups give distinct colour answers on separately selected openings. Neither test distinguishes generation or establishes spin half and weak response on a confined colour triplet. A tagged strange production and decay channel must discriminate the same charge from light down.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_12/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/pair_tags.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_22/README.md"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A prepared triple transfers −⅓ of the unit. No strangeness-changing transition separates this signal from down."
     },
     {
      "id": "SM-c",
@@ -16931,8 +17695,15 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "The CCU triple gives +⅔ on the booked vacancy transfer under the supplied charge map. Three groups give distinct colour answers on separately selected openings. Neither test distinguishes generation or establishes spin half and weak response on a confined colour triplet. Separate charm production and weak transitions from light up in a colour-singlet comparison.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_12/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/pair_tags.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_22/README.md"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A prepared triple transfers +⅔ of the unit. The same charge permits up and top. A charm tag is missing."
     },
     {
      "id": "SM-b",
@@ -16948,8 +17719,15 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "The CCL triple gives −⅓ on the booked vacancy transfer under the supplied charge map. Three groups give distinct colour answers on separately selected openings. Neither test distinguishes generation or establishes spin half and weak response on a confined colour triplet. Resolve a bottom hadron and its decay into a lighter flavour with independent tags.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_12/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/pair_tags.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_22/README.md"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A prepared triple transfers −⅓ of the unit. A bottom-specific production and decay sequence is missing."
     },
     {
      "id": "SM-t",
@@ -16965,8 +17743,15 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "The CCU triple gives +⅔ on the booked vacancy transfer under the supplied charge map. Three groups give distinct colour answers on separately selected openings. Neither test distinguishes generation or establishes spin half and weak response on a confined colour triplet. Test a heavy up-type resonance with a calibrated bottom channel and a charged weak decay.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_12/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/pair_tags.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_22/README.md"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A prepared triple transfers +⅔ of the unit. A heavy resonance and a tagged weak decay are missing."
     },
     {
      "id": "SM-e",
@@ -16982,8 +17767,15 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "The charge calibration and the resolved guide lines do not isolate an electron. A transferred lower can leave a donor deficit. Test the same light stable branch for colour neutrality, spin, a weak interaction and a positive-charge partner.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_02/charged_pair/formation.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/lepton_spacing.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/lepton_spacing.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "The lower transfers one negative unit. The lightest stable spin-half branch, its weak response and its conjugate remain unidentified."
     },
     {
      "id": "SM-mu",
@@ -16999,8 +17791,15 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "With a lower at 12 and an upper at 16, a two-contact transfer gives the apparent products with probability .249698. The six resolved stationary bands also fail a common affine three-lepton assignment. Identify a second charged parent and newly produced products in its decay.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_24/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/research/group_records/adjacent.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/lepton_spacing.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/lepton_spacing.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Pre-existing stocks mimic decay products. No distinct muon parent, rest scale or flavour-tagged decay is established."
     },
     {
      "id": "SM-tau",
@@ -17016,8 +17815,13 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "Assigning the endpoints of the known lepton spectrum does not predict the middle value on any tested trio. Those data exclude the proposed affine calibration of these bands only. A third spin-half branch and its weak decay channels need separate identification.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/lepton_spacing.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/lepton_spacing.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "The six stationary bands fail the shared lepton spacing test. No third charged parent with distinctive weak decays is identified."
     },
     {
      "id": "SM-nu-e",
@@ -17033,8 +17837,14 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "Occupation resolves an upper against a vacancy. The neutral signs depend on the prepared and measured basis. An electron tag at both weak vertices, spin, charge-conjugate controls and common mixing predictions remain missing.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_25/terminal_products.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_25/terminal_products.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/return_clock_layers.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Neutral stocks already present can imitate beta products. An electron-tagged neutral weak channel remains open."
     },
     {
      "id": "SM-nu-mu",
@@ -17050,8 +17860,15 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "Occupation resolves an upper against a vacancy. The neutral signs depend on the prepared and measured basis. A muon tag at both weak vertices, spin, charge-conjugate controls and common mixing predictions remain missing.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_NEUTRAL.md",
+      "model/candidate_laws/reciprocal_seam_v4/readings.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_24/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/return_clock_layers.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A neutral arrives after strict conversion. Its production and detection have no independent muon tag."
     },
     {
      "id": "SM-nu-tau",
@@ -17067,8 +17884,14 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "Occupation resolves an upper against a vacancy. The neutral signs depend on the prepared and measured basis. A tau tag at both weak vertices, spin, charge-conjugate controls and common mixing predictions remain missing.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_NEUTRAL.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/return_clock_layers.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/return_clock_layers.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A neutral return changes with delay and preparation. No tau-tagged production or detection separates this flavour."
     },
     {
      "id": "SM-photon",
@@ -17084,8 +17907,14 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "The BK and DL launches leave a measurable field after the charges return. Erasing the magnetic record spoils later signals. One magnetic scalar per face and a declared write schedule leave a classical wave and a photon assignment unresolved.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_29/released_wave.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/free_return.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Three receivers detect a transverse wake. Establish a massless vector excitation with two polarizations and coupling to the same electric current."
     },
     {
      "id": "SM-gluon",
@@ -17101,8 +17930,15 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "The colour block has eight traceless generators. Booked rotations of matter and three colour answers after a selected opening do not identify a propagating vector. Test a gauge-invariant response to a colour current and its self-coupling.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/CHARTS.md",
+      "model/candidate_laws/reciprocal_seam_v4/charts.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_13/pair_tags.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_22/README.md"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Colour signs survive selected openings. No propagating colour octet with non-Abelian couplings has been separated from material transport."
     },
     {
      "id": "SM-W",
@@ -17118,8 +17954,14 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "On the path through 16, a weak lower can reach 0 by ordinary exchange. A transfer with pre-existing stocks can mimic weak products. Resolve a massive vector of each sign through production, helicity and decay records on that current.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/SPEC.md#three-terminal-comparisons",
+      "model/candidate_laws/reciprocal_seam_v4/readings.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_25/terminal_products.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Strict repair produces an upper and a lower. Both charged vector signs, polarization and charged-current transitions remain unresolved."
     },
     {
      "id": "SM-Z",
@@ -17135,8 +17977,14 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "An occupied upper and a vacancy can agree on electric charge. A local occupancy measurement separates them but supplies neither a polarization test nor the neutral-current couplings of a common massive resonance.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/REVIEW_NEUTRAL.md",
+      "model/candidate_laws/reciprocal_seam_v4/readings.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_23/return_clock_layers.json"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "An occupied neutral can be detected. Its reading does not isolate a massive vector or a neutral weak current."
     },
     {
      "id": "SM-H",
@@ -17152,8 +18000,14 @@
       "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
      ],
      "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
+     "note": "The released lower in the dispersion experiment is charged and its gap changes with the electric preparation. Scalar guide readout leaves the spin, neutrality and electroweak couplings of a Higgs candidate undetermined.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/README.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/waves.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/pair_action.md"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Scalar wave readings depend on the prepared guide. No neutral spin-zero resonance with independent electroweak production and decay signatures is identified."
     }
    ]
   }

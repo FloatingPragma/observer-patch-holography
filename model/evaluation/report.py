@@ -150,9 +150,14 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
              'The harness checks the exposed generator, native register basis and rotations, or the discrete seam channels on the cell. It checks parameter provenance for every candidate. Extra processes require separate tests. The multiplicity is a finite spectrum calculation. Uniform hopping on the icosahedron already has a triplet, and sharp port probabilities cannot distinguish H from −H*. Observer reconstruction is scored separately below.', '',
              *table('What is checked', *names)])
     for key, title in CHECKS.items():
-        lines.append(table_row(title, *(GRADES.get(r['checks'].get(key, {}).get('status'), 'Unmeasured')
-                                        if scope is None or key in scope else ''
-                                        for r, scope in zip(results, selected, strict=True))))
+        cells = []
+        for result, scope in zip(results, selected, strict=True):
+            check = result['checks'].get(key, {})
+            grade = GRADES.get(check.get('status'), 'Unmeasured')
+            if summary := check.get('scorecard_summary'):
+                grade += f". {summary} [Evidence]({local_link(check['source'], directory)})"
+            cells.append(grade if scope is None or key in scope else '')
+        lines.append(table_row(title, *cells))
     for group, rows in grouped(results):
         purpose = ('Apply the 31 published OpenWave criteria to each declared candidate. '
                    'RER assessments describe the evidence on its stated domain.'
