@@ -1,5 +1,7 @@
 # What did the observers measure in the Collider?
 
+**[What happens when a detector asks twice?](field_sequence.md)** Compare [complete reply histories](field_histories.md) to the free scalar on a specified refinement. A [fourth moment](paired_moment.md) separates preparations that agree at second order. The [memory bound](return_memory.md) limits extrapolation from a fixed finite experiment.
+
 14 December 2026 · [Registered v4](../../SPEC.md) · [Scorecard](../../SCORECARD.md) · [Initial questions](PLAN.md) · [Scope of the independent review](REVIEW04.md)
 
 **[One local detector, two comparisons](wing_records.md)**. Three settings on either side recover a singlet reading on one selected branch. See the [Delft count test](delft_transfer.md) and the [rank limit on one wing](current_rank.md). The [long-guide version](screen_return.md) reads the ordered continuum kernel from sharp launches. A [rotated test](cone_return.md) separates the angular hypothesis from the measured contact.

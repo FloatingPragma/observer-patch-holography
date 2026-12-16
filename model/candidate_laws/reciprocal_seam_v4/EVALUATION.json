@@ -16127,11 +16127,22 @@
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/pair_action.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_centre_current.py",
       "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_moving_clock.py",
-      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_pair_action.py"
+      "model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/test_pair_action.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/field_histories.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/field_sequence.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/field_sequence.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/field_sequence.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/paired_moment.json",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/paired_moment.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/paired_moment.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/return_memory.md",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_field_sequence.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_paired_moment.py",
+      "model/candidate_laws/reciprocal_seam_v4/openwave/consensus/test_return_memory.py"
      ],
      "row_review": {
-      "reading": "Local returns predict wave dispersion and a scalar correlation.",
-      "limit": "Test both on one physical clock and ruler.",
+      "reading": "The massive wave fit and a separate free scalar limit use different calibrations.",
+      "limit": "Test both with the same clocks and detectors.",
       "source": "model/candidate_laws/reciprocal_seam_v4/openwave/row_30/README.md",
       "expected_mark": "⚠️"
      }
