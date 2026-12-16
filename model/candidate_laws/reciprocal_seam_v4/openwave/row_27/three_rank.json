@@ -1,0 +1,152 @@
+{
+  "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "source": "651ddcd147f57e932978505d7e04bb4263a8e124f43615843d2daaa120d00b6c",
+  "scalar": {
+    "placements": 10,
+    "chords": 24,
+    "legs": 31,
+    "geometric_rank": 3,
+    "determinant_abs": null,
+    "additive_ranks": [
+      3,
+      3,
+      6
+    ],
+    "check_rank": 3,
+    "after_check": 3,
+    "curvature_constraints": []
+  },
+  "original": {
+    "placements": 17,
+    "chords": 46,
+    "legs": 50,
+    "geometric_rank": 6,
+    "determinant_abs": 8,
+    "additive_ranks": [
+      5,
+      5,
+      10
+    ],
+    "check_rank": 5,
+    "after_check": 5,
+    "curvature_constraints": [
+      [
+        0,
+        0,
+        0,
+        1,
+        -1,
+        0
+      ]
+    ]
+  },
+  "replacement": {
+    "placements": 15,
+    "chords": 44,
+    "legs": 56,
+    "geometric_rank": 6,
+    "determinant_abs": 8,
+    "additive_ranks": [
+      6,
+      6,
+      12
+    ],
+    "check_rank": 6,
+    "after_check": 6,
+    "curvature_constraints": []
+  },
+  "new_chords": [
+    [
+      5,
+      8
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      8,
+      11
+    ],
+    [
+      9,
+      11
+    ]
+  ],
+  "supplemental_taps": [
+    [
+      1597152285,
+      1597152299,
+      3,
+      "2/243"
+    ],
+    [
+      1597152285,
+      1597152463,
+      3,
+      "2/243"
+    ],
+    [
+      1597152299,
+      1597152463,
+      3,
+      "1/243"
+    ],
+    [
+      1597152299,
+      1597152507,
+      2,
+      "1/27"
+    ],
+    [
+      1597152463,
+      1597152507,
+      2,
+      "1/27"
+    ],
+    [
+      1597158445,
+      1597158626,
+      3,
+      "1/243"
+    ]
+  ],
+  "hypothetical_all_136_constraints": [
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      -1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  ]
+}

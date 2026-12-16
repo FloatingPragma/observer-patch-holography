@@ -4,6 +4,16 @@
 
 **The observer measurement and objective reality are two different claims.** The [field probes at 73](row_27/marked_clock.md) resolve both the direction of arrival and the launch correlation. The observers can agree on those events. A gravitational claim concerns the geometry they reconstruct together. The same source must predict a free release, a clock interval and a bearing there.
 
+## Can the same marks calibrate the surface and the volume?
+
+**Spatial calibration works on a specified survey.** [Two calculated surface returns](row_26/paired_screen.md) recover both planar distance forms. Reversing one reference distinguishes the centre from the depth. With one scale and two bearings, the second home locates all 1,177 marks by its signed arrivals. [Four separated comparisons](row_26/screen_clock.md) determine delay relative to range even with unknown gains. The duration in the home observer's writes remains open.
+
+**Which clock can observers use?** The [colour relay](row_26/mark_relay.md) gives identical durations for unequal optical lengths. [Electric impulse responses](row_27/mark_fields.md) can arrive at different times over equal lengths. On the same registration [three sending homes](row_27/three_homes.md) exclude even a common direction-dependent timing rule with fixed delays. On Level 4 the [field order](row_27/face_order.md), [mirror controls](row_27/surface_clock.md) and [three-arm junction](row_26/branch_clock.md) show why a first hit can depend on aperture and turn.
+
+**Shortest area test.** [Three pairs of chords](row_26/screen_curvature.md) with their opposite-corner checks isolate the leading fixed-volume area term under a physical small-ball distance law. The [rank test](row_27/three_rank.md) checks which comparisons can vary independently. [Finite distances alone](row_26/screen_area.md) admit smooth changes of either sign between surveyed stations. A source trial must predict changes in the calibrated chords, with a bound on the remainder. A flat response imposed in the reader prevents this test.
+
+**Can the missing directions be tested?** [Three ideal orientations](row_26/turned_screen.md) span all sectional responses under a specified rule for combining metrics. [Five settings](row_26/port_turns.md) fit the terminal lattice at report 8054. [The first electric returns](row_27/turned_clock.md) fail the reference geometry even with a separate positive gain per channel. The [entropy comparison](row_26/entropy_chords.md) gives a conditional numerical target for a physical measurement.
+
 ## Which measurements belong together?
 
 **Two hundred holders can agree on the position reading.** A [tagged journey](row_26/priority_echo.md) predicts [local stopping counts](row_26/relay_slice.md) that reproduce the aligned experiment. The six net shifts are outward on that comparison. [A source-dependent ruler](row_26/moving_ruler.md) can reverse the signs within unresolved contact bins. [The phase changes](row_27/priority_phase.md) even where the moving lower cannot contribute. A common order and an operational range leave the proper geometry open.

@@ -2,6 +2,8 @@
 
 16 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L131) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**16 December · Two surface marks and a common ruler.** [Signed arrivals and paired optical products](row_26/paired_screen.md) agree on the finite survey. [The clock](row_26/screen_clock.md) retains a common scale ambiguity. [Three homes](row_27/three_homes.md) find a travel-time difference even after direction and delay controls. The [area comparison](row_26/screen_curvature.md) needs physical chord changes on the weighed source. OW-26 and OW-27 remain open.
+
 **16 December · Joint records on the moving guide.** [A confirmed return](row_26/priority_echo.md) fixes [compatible local appointments](row_26/relay_slice.md). A [phase response](row_27/priority_phase.md) and [opposite apparent delays](row_27/pulse_delay.md) have material explanations. [Scattering](row_23/native_scattering.md) changes at fixed contact strength. The [widest opening](row_13/packed_threshold.md) can occur at minimum price. Free fall, optical geometry, running and binding remain open. Grades and forecasts stand.
 
 **16 December · Repeated echoes.** [One clock](row_26/echo_scale.md) restricts the expansion rate if two [return paths](row_27/return_spacing.md) have fixed optical lengths. [Three returns](row_28/echo_interval.md) test the proposed modular clock law. The [signed pulse](row_27/pulse_return.md) allows a phase-dependent timing difference. The common gravitational response remains open.

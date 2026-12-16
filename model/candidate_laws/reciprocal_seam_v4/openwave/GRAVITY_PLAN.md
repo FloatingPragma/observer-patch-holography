@@ -4,6 +4,13 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## First calibrate a physical comparison
+
+1. **Surface and volume.** Start from the [same signed settings](row_26/paired_screen.md). Resolve both surface directions at each mark. Use [independent durations](row_26/screen_clock.md) or a stable material length at both appointments to distinguish a clock change from common dilation. Retain the [six pulse returns](row_27/three_homes.md) as a control for path dependence.
+2. **Smallest area comparison.** On the [ten placements](row_27/three_rank.md) giving three perpendicular sections, identify the same local rest slice for the blank and driven comparisons. Establish spatial geodesic squared ranges with errors and a bound on higher terms. Use the [two closures](row_26/screen_curvature.md) in each plane. Differentiable station drift cancels at a flat blank. A nonzero leading slope requires opposite signs in the two comparisons.
+3. **Clock control.** At [8054](row_26/port_turns.md) keep the same reference marks across appointments. Replace [first hits](row_27/turned_clock.md) with independently timed phase or pulse comparisons. For each bearing use two known common reference events to cancel its stable gain and delay. Reserve a different bearing and event to test that calibration. Test an unchanged clock on the driven preparation.
+4. **Gravity.** Use the [entropy and chord bounds](row_26/entropy_chords.md) to set sensitivity. Weigh the source independently in the same units. Compare the inferred fixed-volume area with the entropy prediction and a separately calibrated clock or boosted record. Derive the strength before the free-release and bearing predictions. Report and bound any change due to the apparatus itself. The area test alone supplies no lapse, universal coupling or bending.
+
 ## Priority on the prepared pulse
 
 **Next decisive comparison.** The [short pulse](row_26/first_push.md) and [wide pulse](row_26/wide_push.md) move the probe without a handoff. [Tagged returns](row_26/priority_echo.md) predict a [shared position reading](row_26/relay_slice.md). At 2678, moving the launch over three idle writes leaves the return at 16. This isolates waiting at the transmitter. Require the same physical range from an independent signal on the same holders before inferring free fall. The [pulse phase](row_27/priority_phase.md) alone fails a constant phase-per-link test.

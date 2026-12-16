@@ -1,0 +1,43 @@
+{
+  "scope": "Synthetic signed curvature slopes. No changed v4 screens.",
+  "surface_slopes": [
+    1,
+    -2,
+    3,
+    4,
+    -5,
+    6
+  ],
+  "six_times_K": [
+    [
+      8,
+      11,
+      1
+    ],
+    [
+      11,
+      0,
+      -3
+    ],
+    [
+      1,
+      -3,
+      6
+    ]
+  ],
+  "held_w": [
+    1,
+    2,
+    -1
+  ],
+  "six_times_quadratic": 68,
+  "step": 0.0001,
+  "recovered": [
+    11.333331,
+    11.333335
+  ],
+  "minimum_square_gaps_at_curvature_minus_one_and_quarter": [
+    0.009804895369185261,
+    0.0007321522003244518
+  ]
+}
