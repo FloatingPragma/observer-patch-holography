@@ -1,0 +1,220 @@
+{
+  "campaign_sha256": "444802462d61062fa3ce4969997db5b008208a4d37e0c8d08a8825509cea250b",
+  "distinct_odd_hash_inputs": 479,
+  "levels": [
+    {
+      "level": 1,
+      "manifest": "464bb991a20658c92f919cbe7994b8a3a74c897bb52b8b8f4645b283bd26accc",
+      "selected": 6,
+      "distinct_ties": 6,
+      "read_peer": 1,
+      "read_centre": 5,
+      "stay": 2,
+      "exchange": 4,
+      "terminal_wrong_bit": 2,
+      "terminal_impossible": 0,
+      "example": {
+        "centre": 20,
+        "peer": 23,
+        "other": 20,
+        "tie_slot": 2,
+        "reader": 20,
+        "next_slot": 2,
+        "before": [
+          2,
+          1
+        ],
+        "after": 1,
+        "exchanged": true
+      },
+      "wrong_bit_example": {
+        "centre": 38,
+        "peer": 39,
+        "other": 36,
+        "tie_slot": 2,
+        "reader": 39,
+        "next_slot": 0,
+        "before": [
+          1,
+          2
+        ],
+        "after": 1,
+        "exchanged": false,
+        "terminal": 2
+      },
+      "impossible_example": null,
+      "decisions_sha256": "545b9d0507d50fe306456ebfb1c528901ea46bd9da4fffc924fb9e5a3d15a80d"
+    },
+    {
+      "level": 2,
+      "manifest": "99e86256181f142248650516a51807caf5f6bbc4341a97c15328f0b4a718d807",
+      "selected": 19,
+      "distinct_ties": 19,
+      "read_peer": 1,
+      "read_centre": 18,
+      "stay": 7,
+      "exchange": 12,
+      "terminal_wrong_bit": 3,
+      "terminal_impossible": 1,
+      "example": {
+        "centre": 33,
+        "peer": 35,
+        "other": 33,
+        "tie_slot": 0,
+        "reader": 33,
+        "next_slot": 2,
+        "before": [
+          0,
+          1
+        ],
+        "after": 0,
+        "exchanged": false
+      },
+      "wrong_bit_example": {
+        "centre": 61,
+        "peer": 58,
+        "other": 61,
+        "tie_slot": 2,
+        "reader": 61,
+        "next_slot": 1,
+        "before": [
+          2,
+          1
+        ],
+        "after": 2,
+        "exchanged": false,
+        "terminal": 1
+      },
+      "impossible_example": {
+        "centre": 273,
+        "peer": 284,
+        "other": 278,
+        "tie_slot": 0,
+        "reader": 284,
+        "next_slot": 2,
+        "before": [
+          1,
+          0
+        ],
+        "after": 0,
+        "exchanged": true,
+        "terminal": 2
+      },
+      "decisions_sha256": "d825d109c2f8e98dc402a53b0a14e0c873df4c979295f6b29b7cd57b02f2615b"
+    },
+    {
+      "level": 3,
+      "manifest": "27d2885e379fd3a3a09e00d6f90ce41de0528bd15fa675a27fdffa66bdc31c4e",
+      "selected": 101,
+      "distinct_ties": 101,
+      "read_peer": 14,
+      "read_centre": 87,
+      "stay": 42,
+      "exchange": 59,
+      "terminal_wrong_bit": 30,
+      "terminal_impossible": 1,
+      "example": {
+        "centre": 20,
+        "peer": 23,
+        "other": 20,
+        "tie_slot": 2,
+        "reader": 20,
+        "next_slot": 0,
+        "before": [
+          2,
+          1
+        ],
+        "after": 1,
+        "exchanged": true
+      },
+      "wrong_bit_example": {
+        "centre": 25,
+        "peer": 27,
+        "other": 25,
+        "tie_slot": 0,
+        "reader": 25,
+        "next_slot": 2,
+        "before": [
+          2,
+          1
+        ],
+        "after": 2,
+        "exchanged": false,
+        "terminal": 1
+      },
+      "impossible_example": {
+        "centre": 1096,
+        "peer": 548,
+        "other": 1096,
+        "tie_slot": 2,
+        "reader": 1096,
+        "next_slot": 1,
+        "before": [
+          2,
+          1
+        ],
+        "after": 1,
+        "exchanged": true,
+        "terminal": 0
+      },
+      "decisions_sha256": "909f75bc9197a85899cb877af2718ef6272a2107eb8d68acaf3ffca0e19c2ceb"
+    },
+    {
+      "level": 4,
+      "manifest": "74d873e58f2edb1e7c263de43d7ddc32ce76d0c77cc1700c37ca51548cc8cacf",
+      "selected": 425,
+      "distinct_ties": 425,
+      "read_peer": 68,
+      "read_centre": 357,
+      "stay": 182,
+      "exchange": 243,
+      "terminal_wrong_bit": 136,
+      "terminal_impossible": 9,
+      "example": {
+        "centre": 20,
+        "peer": 23,
+        "other": 20,
+        "tie_slot": 2,
+        "reader": 20,
+        "next_slot": 0,
+        "before": [
+          2,
+          1
+        ],
+        "after": 1,
+        "exchanged": true
+      },
+      "wrong_bit_example": {
+        "centre": 25,
+        "peer": 27,
+        "other": 25,
+        "tie_slot": 0,
+        "reader": 25,
+        "next_slot": 2,
+        "before": [
+          2,
+          1
+        ],
+        "after": 2,
+        "exchanged": false,
+        "terminal": 1
+      },
+      "impossible_example": {
+        "centre": 49,
+        "peer": 26,
+        "other": 49,
+        "tie_slot": 0,
+        "reader": 49,
+        "next_slot": 0,
+        "before": [
+          0,
+          1
+        ],
+        "after": 0,
+        "exchanged": false,
+        "terminal": 2
+      },
+      "decisions_sha256": "e49212aa2492c709f91f61467f77d8cc9584410688deb712ef09617bc8cf900b"
+    }
+  ]
+}

@@ -32,7 +32,7 @@ Sources · [axiom_registry.yaml](../../../claims/axiom_registry.yaml) · [AXIOM_
 | Requirement | Assessment |
 | --- | --- |
 | [A1](../../evaluation/EVIDENCE.md#a1) Oriented observer-patch federation and spherical support |  |
-| [A2](../../evaluation/EVIDENCE.md#a2) Observer agreement |  |
+| [A2](../../evaluation/EVIDENCE.md#a2) Observer agreement | Partial. Surface comparisons recover all seven opening histories. Later load reports distinguish additional repair outcomes. [Evidence](research/holography/receivers/PREFIX.md) |
 | [A3](../../evaluation/EVIDENCE.md#a3) Conditional maximum randomness |  |
 
 ## Finite theorem premises and executable witnesses
@@ -64,12 +64,12 @@ Sources · [recovering_observer_spacetime_and_einstein_dynamics_from_overlap_con
 
 | Requirement | Assessment |
 | --- | --- |
-| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames |  |
-| [G2](../../evaluation/EVIDENCE.md#g2) Regional entropy measures the propagating matter stress |  |
-| [G3](../../evaluation/EVIDENCE.md#g3) Independent conservation of the regional matter stress |  |
-| [G4](../../evaluation/EVIDENCE.md#g4) Stationary generalized entropy at fixed proper volume |  |
-| [G5](../../evaluation/EVIDENCE.md#g5) Ten timelike observers and shrinking-ball error control |  |
-| [G6](../../evaluation/EVIDENCE.md#g6) Universal coupling and one positive Newton constant |  |
+| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames | Partial. A common three-coordinate description recovers the seven clocks’ version counts. Physical range remains ambiguous. [Evidence](research/holography/receivers/README.md) |
+| [G2](../../evaluation/EVIDENCE.md#g2) Regional entropy measures the propagating matter stress | Partial. A measured transfer price predicts the entropy response of one incident load report. The regional stress identification is open. [Evidence](research/holography/entropy/README.md) |
+| [G3](../../evaluation/EVIDENCE.md#g3) Independent conservation of the regional matter stress | Open. The charge records close across each contact. A conserved regional energy and momentum tensor remains unidentified. [Evidence](research/holography/radial/README.md) |
+| [G4](../../evaluation/EVIDENCE.md#g4) Stationary generalized entropy at fixed proper volume | Open. A source entropy and booking capacity are stationary together. The independent proper-area comparison is missing. [Evidence](research/holography/entropy/area/README.md) |
+| [G5](../../evaluation/EVIDENCE.md#g5) Ten timelike observers and shrinking-ball error control | Open. The seven receivers do not supply the required ten timelike comparisons or shrinking-ball bounds. [Evidence](research/holography/clocks/README.md) |
+| [G6](../../evaluation/EVIDENCE.md#g6) Universal coupling and one positive Newton constant | Open. A conversion between two records has been measured. A universal positive area coupling remains uncalibrated. [Evidence](research/holography/entropy/area/stock.md) |
 
 ## Clock dilation, three-dimensional fields, signal timing and bound-pair dynamics
 
@@ -80,7 +80,7 @@ Sources · [README.md](https://github.com/FloatingPragma/observer-patch-holograp
 | Requirement | Assessment |
 | --- | --- |
 | [OBS-01](../../evaluation/EVIDENCE.md#obs-01) Time dilation of a moving clock |  |
-| [OBS-02](../../evaluation/EVIDENCE.md#obs-02) Three spatial directions in a field measured by observers |  |
+| [OBS-02](../../evaluation/EVIDENCE.md#obs-02) Three spatial directions in a field measured by observers | Partial. The booked slow band resolves three components. Independent spatial scales and timed field transfer are open. [Evidence](research/holography/band/README.md) |
 | [OBS-03](../../evaluation/EVIDENCE.md#obs-03) Earliest decodable message in observer time |  |
 | [OBS-04](../../evaluation/EVIDENCE.md#obs-04) Formation of an enduring pair in an ordinary encounter |  |
 | [OBS-05](../../evaluation/EVIDENCE.md#obs-05) Direction, coverage and return of a formed pair |  |
@@ -102,8 +102,8 @@ Sources · [SPEC.md](../interval_echo/SPEC.md) · [recovering_observer_spacetime
 | [PATCH-03](../../evaluation/EVIDENCE.md#patch-03) A prepared excitation persists and is locally detectable |  |
 | [PATCH-04](../../evaluation/EVIDENCE.md#patch-04) Propagation of a localized defect or bound excitation |  |
 | [PATCH-05](../../evaluation/EVIDENCE.md#patch-05) Smooth 3+1D description of a finite observer menu |  |
-| [PATCH-06](../../evaluation/EVIDENCE.md#patch-06) Three independent spatial response components in local patch records |  |
-| [PATCH-07](../../evaluation/EVIDENCE.md#patch-07) Three spatial response components reach neighbouring patches |  |
+| [PATCH-06](../../evaluation/EVIDENCE.md#patch-06) Three independent spatial response components in local patch records | Partial. Signed measurements resolve rank three on a calibrated band. The independent identification of that band from a single local aperture is open. [Evidence](research/holography/band/README.md) |
+| [PATCH-07](../../evaluation/EVIDENCE.md#patch-07) Three spatial response components reach neighbouring patches | Open. The recorded charge transfers do not yet establish three independent spatial combinations at neighbouring detectors. [Evidence](research/holography/band/bridge/README.md) |
 | [PATCH-08](../../evaluation/EVIDENCE.md#patch-08) Two kinds of material hand agree on the same accepted repair events |  |
 | [PATCH-09](../../evaluation/EVIDENCE.md#patch-09) Optically ranged reunion on held native links and motion schedules |  |
 | [PATCH-10](../../evaluation/EVIDENCE.md#patch-10) Excess gravity predicted from retained patch records |  |

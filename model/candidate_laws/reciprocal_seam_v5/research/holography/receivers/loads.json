@@ -1,0 +1,27 @@
+{
+  "manifest_sha256": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "inputs": {
+    "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+    "source": "3a599b0734dccb36c7b883f4596f3f28225eeebbaa343ae7e8cdcb4375cf5387",
+    "index": "d7316ea2ecbf8d4510526cdd65c90b686463aafa0a72c995753947d60b63e8c6",
+    "raw": {
+      "keys.u64": "f0e2c9eb4a57bc1eeaf8e2d39535f0c630fc4bcbd63b617517f0b904e1801303",
+      "neighbors.u32": "eb20fa7fe9ba891c9a123d922404cbcbad99e397b674246357af1acabec516e6",
+      "electric.i8": "fb864713c60c367f727ae36c9015b323b156314a8e82233538faaeac591b47ad"
+    }
+  },
+  "origins": 152773440,
+  "counts": {
+    "eligible": 17087291,
+    "selected": 12571851,
+    "peers": 32759555,
+    "vacancy": [
+      2475655,
+      3804998
+    ],
+    "double": [
+      2480343,
+      3810855
+    ]
+  }
+}

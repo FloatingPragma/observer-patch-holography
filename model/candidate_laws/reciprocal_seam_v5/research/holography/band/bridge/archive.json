@@ -1,0 +1,166 @@
+{
+  "job": "20261216-v5-r13952-02",
+  "release": "20261216-recorded-seam-v5",
+  "campaign_sha256": "444802462d61062fa3ce4969997db5b008208a4d37e0c8d08a8825509cea250b",
+  "seed": 2026120113,
+  "shot": 0,
+  "levels": [
+    {
+      "level": 4,
+      "manifest": "74d873e58f2edb1e7c263de43d7ddc32ce76d0c77cc1700c37ca51548cc8cacf",
+      "word31": 120,
+      "bridges": 7,
+      "last_both": 5,
+      "nonzero": 1,
+      "visible_colour": 1,
+      "sharp_straight": 1,
+      "sharp_by_label": [
+        0,
+        0,
+        1
+      ],
+      "sharp_by_mouth": {
+        "0": 0,
+        "1": 0,
+        "8": 1
+      },
+      "predictions_sha256": "c9bcb54713ed0d86468abe5f7e342f5c9546d0057e09c3af72bf5f79452cc10b",
+      "named": {
+        "links": [
+          {
+            "owners": [
+              5011,
+              5008
+            ],
+            "slots": [
+              2,
+              1
+            ],
+            "mouths": [
+              0,
+              3
+            ],
+            "rank": 30,
+            "primary": 0,
+            "pointed_word": 31
+          },
+          {
+            "owners": [
+              5008,
+              5088
+            ],
+            "slots": [
+              0,
+              2
+            ],
+            "mouths": [
+              10,
+              8
+            ],
+            "rank": 36,
+            "primary": -1,
+            "pointed_word": 30
+          },
+          {
+            "owners": [
+              5088,
+              5091
+            ],
+            "slots": [
+              1,
+              2
+            ],
+            "mouths": [
+              2,
+              1
+            ],
+            "rank": 24,
+            "primary": 0,
+            "pointed_word": 30
+          }
+        ],
+        "open_charge": [
+          1,
+          1,
+          0,
+          -3
+        ],
+        "terminal_charge": [
+          1,
+          0,
+          1,
+          -3
+        ],
+        "sharp_terminal": [
+          3,
+          0,
+          3,
+          5
+        ],
+        "bridge_input_loads": [
+          1,
+          0
+        ],
+        "booking_status": [
+          1,
+          2,
+          9,
+          1
+        ],
+        "appointments": [
+          31,
+          255,
+          255,
+          31
+        ],
+        "booked_signs": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "predicted": [
+          -1,
+          4
+        ],
+        "observed": [
+          -1,
+          4
+        ],
+        "if_stay": [
+          0,
+          3
+        ],
+        "returns": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "level": 8,
+      "manifest": "0efad870003bf1f8ebaf2529adb8f1586a8a48688b923d940d2b25bb25a82eb7",
+      "word31": 36498,
+      "bridges": 2764,
+      "last_both": 1062,
+      "nonzero": 123,
+      "visible_colour": 92,
+      "sharp_straight": 86,
+      "sharp_by_label": [
+        25,
+        30,
+        31
+      ],
+      "sharp_by_mouth": {
+        "0": 32,
+        "1": 36,
+        "8": 18
+      },
+      "predictions_sha256": "285e1d377785e503394afbfcdb52b51a94f3d66ccb5cd34dae95d699ff39c555"
+    }
+  ]
+}
