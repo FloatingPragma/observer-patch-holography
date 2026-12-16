@@ -47,3 +47,16 @@ also supplying the independently calibrated electric
 profile to that neutral preparation, with its constant
 part omitted. Keep the latter as a control on what
 motion can measure about an absolute work offset.
+
+The coherent control misses the eight-count charged
+response by 1.13% at the terminal return. Test a
+first-order prediction from a reversed voltage
+profile. Measure the neutral packet once without
+the profile and once with the opposite potential,
+using the same time and position readings. Predict
+the response to the ordinary field by subtracting
+the reversed reading from twice the zero reading.
+No coefficient depends on a measured charged
+response. Keep the one-percent comparison at all
+three stops, all directions and all four settings.
+Price each reversed profile above its own minimum.
