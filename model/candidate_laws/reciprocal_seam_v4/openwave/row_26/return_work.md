@@ -140,6 +140,14 @@ The cross term is a test of the signed field assignment. Different
 currents can share the same face sums, so passing the reserved check
 does not identify every microscopic exchange.
 
+## Can a material detector check the sign?
+
+[Two integer contacts](paired_work.md) give the same pulse energy with
+opposite signs of work. The two holders at each contact can recover
+the ratio using their own clock, an exchange-sign measurement and
+a matched blank. A [separate check](../row_23/integer_probe.md)
+predicts a local hop from two outside field readings.
+
 ## 2b · What would make this a gravitational source?
 
 A second, independently calibrated observer comparison must tie
