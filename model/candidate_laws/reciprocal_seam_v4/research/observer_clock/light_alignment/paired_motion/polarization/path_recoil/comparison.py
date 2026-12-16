@@ -76,14 +76,42 @@ def predict(bias, calibration, t):
                 signal=quadratures(expected), error=error)
 
 
-def parked(tree, gain, rate, t):
+def parked(tree, gain, rate, t, *, occupancy=3, shift=0.):
     """Full versus ground fork on two arms with the same lower inventory."""
-    block = tree.modes(gain, rate)
+    if occupancy not in (0, 3):
+        raise ValueError("Compare the empty or full fork with its ground")
+    block = tree.modes(gain, rate, shift)
     single = block[1:3, 1:3]
     ground = np.linalg.eigh(single)[1][:, 0]
     idle = np.vdot(ground, expm(-1j*t*single) @ ground)
-    moved = np.exp(-1j*t*block[3, 3])
+    moved = np.exp(-1j*t*block[occupancy, occupancy])
     return (1-(idle.conj()*moved).imag)/2
+
+
+def unpark(counts):
+    """Unwrap by a one-count exposure before using the longer comparison."""
+    one, longer = [np.arcsin(2*balance.interval(h)-1) for h in counts]
+    if max(abs(one)) > 1.2 or max(abs(one))*STOPS[0] >= np.pi/2:
+        raise ValueError("Parked frequency outside the short branch")
+    result = np.array([max(one[0], longer[0]/STOPS[0]), min(one[1], longer[1]/STOPS[0])])
+    if result[0] > result[1]:
+        raise ValueError("Incompatible parked exposures")
+    return result
+
+
+def audit_price(tree, gain, rate, neutral_range, bias, rng, shift=0.):
+    """Fresh clocks for the two separate prices, after the held tests."""
+    counts = recoil.observe(rng, [[parked(tree, gain, rate, t, occupancy=n, shift=shift)
+                                   for t in (1, STOPS[0])] for n in (3, 0)])
+    added, hole = map(unpark, counts)
+    centre = (added+hole)/2
+    voltage = (added-hole[::-1])/2
+    if centre[0] <= neutral_range[1] or bias[0] <= 0:
+        raise ValueError("Cannot infer a positive root on these records")
+    implied = np.sqrt(centre**2-neutral_range[::-1]**2)
+    mismatch = centre-np.hypot(bias, neutral_range)[::-1]
+    return dict(counts=counts, added=added, hole=hole, voltage=voltage,
+                implied=implied, mismatch=mismatch)
 
 
 def account(tree, gain, rate):

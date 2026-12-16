@@ -42,6 +42,13 @@ named seats and free transfer are preserved on 299
 reports. The two homes test both occupied orders,
 the return cost and the two-charge mixer there.
 
+The [signed path counter](path_recoil/README.md) connects
+that pair to a moving charge on four tracked segments.
+The moving readings predict both the charge's energy
+and its interference with a parked reference. Two
+free additions also distinguish the exchange sign without
+a separate mixer during flight.
+
 ## Which observer records?
 
 Use [the two homes](../README.md) at Level 202 radius 3000,

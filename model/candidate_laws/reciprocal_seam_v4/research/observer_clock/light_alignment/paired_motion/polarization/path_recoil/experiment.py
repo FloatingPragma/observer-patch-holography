@@ -47,6 +47,17 @@ def trial(ports, home):
     for result in control["singles"].values():
         if result["price"][1] >= 0:
             raise ValueError("Check the altered trunk")
+    # Independent readings after all forecasts and store tests, on fresh copies.
+    for row in results.values():
+        s = row["plane"]["rate"]
+        interval = row["calibration"]["interval"]
+        audit = comparison.audit_price(tree, gain, s, interval, bias, rng)
+        if not all(recoil.contains(audit[k], 0.) for k in ("voltage", "mismatch")):
+            raise ValueError("The charged prices require an additional term")
+        offset = comparison.audit_price(tree, gain, s, interval, bias, rng, 1/fork.UNIT)
+        if offset["voltage"][0] <= 0 or not recoil.contains(offset["voltage"], 1/fork.UNIT):
+            raise ValueError("An opposite price shift escaped the parked comparisons")
+        row.update(audit=audit, offset=offset)
     return dict(training=records, bias=bias, tests=results, stationary=store, shorter=control)
 
 
