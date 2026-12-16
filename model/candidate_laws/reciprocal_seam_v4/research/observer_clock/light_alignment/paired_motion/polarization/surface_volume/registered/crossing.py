@@ -80,9 +80,9 @@ def signal(axis, terms):
         return quad(kernel, lo, hi, points=[1.], epsabs=1e-14)[0]
 
     f = shell(t)
-    sine = f/2-m*m*integral(shell, 1)/4
-    time = -grad(t)/2-m*m*(t*f/2-m*m*t*integral(shell, 2))/4
-    normal = sine-grad(t)/2+m*m*integral(grad, 1)/4
+    sine = f/2-m*m*integral(shell, 1)/2
+    time = -grad(t)/2-m*m*(t*f/2-m*m*t*integral(shell, 2))/2
+    normal = sine-grad(t)/2+m*m*integral(grad, 1)/2
     return np.array([time-1j*terms[0]*sine, time-1j*terms[1]*sine,
                      time+normal, time-normal])
 

@@ -32,8 +32,8 @@ def neutral(axis):
         f = shell(hi)
         time = shell.deriv()(hi)
         grad = -time
-    return np.array([[f/2, total/8], [time/2, t*f/8],
-                     [(f-grad)/2, (total-change)/8]])
+    return np.array([[f/2, total/4], [time/2, t*f/4],
+                     [(f-grad)/2, (total-change)/4]])
 
 
 def infer(counts):
