@@ -12,6 +12,11 @@ work price remains invisible to this motion test.
 [Motion and controls](MOTION.md) · [Replay](experiment.py) ·
 [Tests](test_paired.py) · [Scalar identities](PairedMotion.lean)
 
+The [two-charge comparison](assignment/README.md)
+keeps the same one-charge line and tests two different
+exchange laws. A [rotation test](assignment/SPIN.md)
+bounds what a sharp placement can do.
+
 ## What do the two homes have in common?
 
 Use Level 202 radius 3000 of `20261203-electric-seams-v1`,
