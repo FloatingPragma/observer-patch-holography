@@ -2,6 +2,8 @@
 
 16 December 2026 · [Registered law](../SPEC.md) · [Row assessments](REVIEW.md) · [Guide and spheres](slice202/README.md)
 
+**How much can one local clock reveal?** [Six writes](row_23/local_total.md) on fresh copies suffice for the conserved exchange of a moving launch. [Two balance laws and a local blank](row_23/neutral_response.md) fix its stress up to scale. [One charged receiver](row_26/probe_rank.md) and [a wait before release](row_23/steady_filter.md) give an independent way to recover the total. The [entropy test](row_26/shared_source.md) separates the full preparation spectrum from that source. [A paid opening](row_14/release_window.md) also separates two charged preparations, without fixing a common rest energy.
+
 **What does one observer learn about the source?** [Two repeat rates](row_26/local_price.md) recover a [conserved exchange difference](row_23/neutral_balance.md) and its [site distribution](row_23/neutral_stress.md). [Signed field turns](row_27/guide_scale.md) on the same holders supply a [comparison between shifted apertures](row_26/profile_area.md). The stress interpretation and proper clock remain open.
 
 **Can three charges move together at equal price?** [Two compact placements](row_13/translated_price.md) interfere after 91 writes with the store returned to its initial level on both alternatives. The [same-order test](row_13/translated_three.md) needs a coherent store. Neither comparison establishes sustained binding or weighs the entire group.
