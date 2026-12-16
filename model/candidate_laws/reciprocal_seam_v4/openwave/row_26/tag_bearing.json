@@ -1,0 +1,86 @@
+{
+  "scope": "Conditional oblique null flight between the same areal rims as the crossed tags. Axis and station keeping are inputs.",
+  "reference": {
+    "aim_sine": 0.25,
+    "arrival_sine": 0.11180339887498947,
+    "azimuth": 0.13141199823499183,
+    "delay": 0.2981723458529096,
+    "weight": 0.13618526755950916,
+    "c": 1.2411233408343463,
+    "d": 2.8990237006960675
+  },
+  "controls": [
+    {
+      "launch": -4.140147041530414,
+      "incidence": -2.5401470415304135,
+      "recovered_AB_drifts": [
+        1.0,
+        0.9999999999999999,
+        -1.930751484402625e-12,
+        7.673861546209082e-13
+      ]
+    },
+    {
+      "launch": 4.140147041530414,
+      "incidence": 2.5401470415304135,
+      "recovered_AB_drifts": [
+        -1.0,
+        -0.9999999999999999,
+        1.3659943978868896e-12,
+        -7.120970479945754e-13
+      ]
+    },
+    {
+      "launch": 1.6579003598617212,
+      "incidence": 3.257900359861721,
+      "recovered_AB_drifts": [
+        1.0,
+        -1.0,
+        2.626339555381902e-10,
+        -2.5982438423000076e-10
+      ]
+    },
+    {
+      "launch": -0.0,
+      "incidence": 0.0,
+      "recovered_AB_drifts": [
+        0.0,
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "launch": -0.0,
+      "incidence": 0.0,
+      "recovered_AB_drifts": [
+        0.0,
+        -0.0,
+        2.1169574984592834,
+        3.7169574991206518
+      ]
+    }
+  ],
+  "forecasts": [
+    {
+      "energy": 13.812193302516832,
+      "launch_times_eta": -14.296127809615314,
+      "incidence_times_eta": -8.77125048860858
+    },
+    {
+      "energy": 25.562840909900142,
+      "launch_times_eta": -26.458480041558925,
+      "incidence_times_eta": -16.233343677598867
+    },
+    {
+      "energy": 12.948931221109529,
+      "launch_times_eta": -13.402619821514355,
+      "incidence_times_eta": -8.223047333070543
+    },
+    {
+      "energy": 14.675455383924135,
+      "launch_times_eta": -15.18963579771627,
+      "incidence_times_eta": -9.319453644146618
+    }
+  ]
+}

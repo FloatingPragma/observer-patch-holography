@@ -1,5 +1,7 @@
 # Four short tests of the Newton limit
 
+**Shortest route with calibrated stations.** [One oblique path](crossed_tags.md) gives two directions from which the restricted spherical model predicts the clock and release comparisons. Three radial signals check the clocks independently. The [registered two-port test](port_tags.md) resolves all three tags after a stopped handoff. Its electric background changes while the transfer times stay fixed.
+
 ## Four tests on the same signed pulse
 
 | Route | Smallest comparison in the stated class | Current finding |
@@ -7,7 +9,7 @@
 | [Exterior shape](sky_tensor.md) | Three repeats across two physical rims for a constant linear angular response. | The shape would follow. The strength can still be zero. |
 | [Absolute volume](sky_volume.md) | Change the relative sign of two separated pulses at fixed calibrated power. | The proposed normalized volume changes by .005192 on the crossing rim. An independent survey is open. |
 | [Pressure](sky_pressure.md) | Compare two short clock gradients at different stages of the pulse. | Two terms restore the scalar stress in the constructed metric. Their timing predictions differ. |
-| [Propagation](sky_tide.md) | Weight central clock pairs across the same band. | The [guide response](mark_tail.md) vanishes in the specified limit, incompatible with a canonical probe on the proposed positive-mass exterior. |
+| [Propagation](sky_tide.md) | Compare two [fixed clock pairs](paired_tide.md) and test [two spherical averages](aperture_difference.md). | The bare guide fails the energy ratio. A [fixed projection](front_average.md) cannot move a regular front along its ray. |
 
 For the fourth test, [three short flight directions](../row_27/cone_front.md) also give the geometric input without assuming a scalar equation. With just one shell-volume reading, [one grazing bearing and the weighted tide](tide_mean.md) would establish mean attraction if the combination is positive. This weaker conclusion still needs an identified metric response.
 
