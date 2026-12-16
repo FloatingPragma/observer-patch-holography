@@ -1,5 +1,12 @@
 # Gravity in the spacetime observers reconstruct together
 
+**Can two disjoint teams agree on the source?** Each recovers the
+[same four sharp outcomes](row_26/q_snapshot.md) at one field visit.
+Their scores remove 27 unknown early pulse settings. [A noise
+control](row_26/q_noise.md) shows when the same inference fails for
+mixtures. This identifies which releases to compare across the
+panels. The physical area and the strength of gravity remain open.
+
 **What could disprove the proposed area response?** If [three changes in the preparation](row_26/q_tangents.md) preserve both proper volumes, stationarity makes [a prediction for each outcome](row_26/q_scale.md). The [outer observers](row_26/q_rim.md) receive identical records through write three. With scales determined by these local records, at least two interior sites must change their inferred scalar potential in opposite directions. [Twelve link readings](row_26/q_ruler.md) would test the area difference with a matched massive probe. The existing field supplies the reference arm only. A [live contact in the proposed joint action](row_26/q_live_ruler.md) can imitate the predicted sign. Reading the charge transfer removes it.
 
 **Can v4 keep the same rule?** The [two existing field updates](row_26/q_strokes.md) reproduce the pulse and material costs with the centred energy at complete records. They require intermediate work and recovery under the proposed switching convention. A [stationary oscillator interpretation](row_26/q_cross_cost.md) with the same cost has different clock requirements. An [independent comparison at BK](row_27/q_bk_clock.md) would distinguish some of those alternatives. The ordinary record count supplies no such physical calibration.

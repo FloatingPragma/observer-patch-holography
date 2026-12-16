@@ -64,7 +64,7 @@ Sources · [recovering_observer_spacetime_and_einstein_dynamics_from_overlap_con
 
 | Requirement | Assessment |
 | --- | --- |
-| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames | Partial. Reciprocal signals cancel repeatable clock offsets. Establish control localization, clock transfer, proper volume and ten physical frames. [Evidence](openwave/row_27/q_cone.md) |
+| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames | Partial. Two disjoint panels identify the same release through 27 unknown pulse settings. Establish physical ranges, clock rates, volumes and ten frames. [Evidence](openwave/row_26/q_snapshot.md) |
 | [G2](../../evaluation/EVIDENCE.md#g2) Regional entropy measures the propagating matter stress | Partial. Paired fields recover two entropy slopes. With unit transfer and common local optical distances the centred field falls short. Identify the full regional stress. [Evidence](openwave/row_26/q_joint.md) |
 | [G3](../../evaluation/EVIDENCE.md#g3) Independent conservation of the regional matter stress | Partial. The first write balances field energy. Two pulse routes give equal endpoint kinetic coefficients. Establish conservation of total stress in one physical geometry. [Evidence](openwave/row_26/q_strip.md) |
 | [G4](../../evaluation/EVIDENCE.md#g4) Stationary generalized entropy at fixed proper volume | Open. Opposite area changes would require two signs of local response under the tested scalar interpretation. Measure each area independently at fixed proper volume. [Evidence](openwave/row_26/q_scale.md) |

@@ -51,7 +51,9 @@ Conversely, each table row makes the change in H + η⟨A⟩ equal to
 minus the relative entropy of its trit distribution to the reference,
 by direct substitution. This gives a finite check at every probability
 vector. Assigning the table from the trits would assume the response.
-The area prediction must come from other measurements. The
+The area prediction must come from other measurements. Two
+[exterior panels](q_snapshot.md) can independently identify the
+closure to compare. The
 [two-body separation](q_separation.md) illustrates why the extra
 direction matters. It can pass the average test at Q while failing
 the comparison between AD and BC.
