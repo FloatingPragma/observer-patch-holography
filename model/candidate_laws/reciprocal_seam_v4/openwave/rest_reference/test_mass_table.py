@@ -73,6 +73,15 @@ def test_ports_and_cut():
             assert r["mode_basis"] == "sweep" and beat > 0.016
             assert max(abs(first), abs(second)) < 1e-12
         assert r["return_holder"] == r["holder_4"]
+        assert r["end_orientation"] == (-1 if n == 4 else 1)
+        assert r["activation_error"] == (1.5e-6 if n == 4 else 2e-7)
+        assert (
+            abs(r["activation_01_rad_per_write"] - r["activation_12_rad_per_write"])
+            < 1e-12
+        )
+        assert abs(r["isolated_return_4"] - r["left_return_3"]) < 1e-12
+        assert (r["activation_01_rad_per_write"] > 0) == (r["f"] >= -1)
+        assert abs(r["activation_12_rad_per_write"]) > 0.0137
         assert abs(r["return_forecast_rad_per_sweep"] - beat) < 1e-12
         if n == 2:
             assert abs(2 * r["return_half_gap"] - beat) < 1e-12

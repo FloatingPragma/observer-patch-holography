@@ -51,6 +51,14 @@ two continuing local writes per sweep including waits.
 
 ## Reading the columns
 
+* [Contact cost against a wait](wait_meter.md) and [receipt](wait_meter.json).
+  `activation_12_rad_per_write` compares the bottom of the active
+  1–2 pair with waiting at 0. `activation_01_rad_per_write` uses
+  the reversed triple with 2 waiting. Read `activation_error` as
+  an absolute numerical allowance on either reading under the specified
+  calibration. The sign gives the direction of the energy difference.
+  The price paid in both conditions cancels. All 108 rows retain
+  the three raw input probabilities and the held triple return.
 * [Return to the launch site](sharp_return.md) and [receipt](sharp_return.json).
   `return_1` through `return_6` give the terminal probabilities on
   separate copies at `return_holder`, seat 4. Write 5 selects the
@@ -89,5 +97,5 @@ two continuing local writes per sweep including waits.
   sweeps per squared cell. Empty intervals mean this reader failed.
 
 Rebuild with Python 3.10 or later from this directory using
-`python -B mass_table.py`. The join reads only the five local receipts,
+`python -B mass_table.py`. The join reads only the six local receipts,
 sorts by the composite key and writes UTF-8 CSV with LF line endings.

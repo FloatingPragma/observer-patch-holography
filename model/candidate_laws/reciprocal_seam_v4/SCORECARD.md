@@ -121,7 +121,7 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | Requirement | Assessment |
 | --- | --- |
 | [OW-01](../../evaluation/EVIDENCE.md#ow-01) Charge quantization (static) |  |
-| [OW-02](../../evaluation/EVIDENCE.md#ow-02) Electron rest energy (mass) (static) | **Open**. Local readings predict 108 guide splittings. A common rest price still cancels. Weigh an isolated charge against an independent reference. [Evidence](openwave/row_02/README.md) · Expected 🚧 |
+| [OW-02](../../evaluation/EVIDENCE.md#ow-02) Electron rest energy (mass) (static) | **Open**. End holders measure contact energy against waiting. A common rest energy still cancels. Weigh an isolated charge against an independent reference. [Evidence](openwave/row_02/README.md) · Expected 🚧 |
 | [OW-03](../../evaluation/EVIDENCE.md#ow-03) de Broglie clock (Zitterbewegung) (dynamic) |  |
 | [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Demonstrated**. A released colour persists on the prepared guide. Two overlaps also bound a travelling pair. Test localization without the guide. [Evidence](openwave/row_04/SCOPE.md) · Expected ⚠️ |
 | [OW-05](../../evaluation/EVIDENCE.md#ow-05) Magnetic moment μ (g ≈ 2, magnetostatics) (dynamic) |  |

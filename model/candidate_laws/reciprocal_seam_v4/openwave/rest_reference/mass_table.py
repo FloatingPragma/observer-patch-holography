@@ -1,4 +1,4 @@
-"""Join five same-release comparison receipts. No collider or mounted files needed."""
+"""Join six same-release comparison receipts. No collider or mounted files needed."""
 
 import csv
 from io import StringIO
@@ -24,11 +24,18 @@ def index(entries):
 
 
 def rows():
-    paths, blind, flow, space, sharp = map(
+    paths, blind, flow, space, sharp, wait = map(
         load,
-        ("spatial_inputs", "blind_gap", "gap_current", "spatial_gap", "sharp_return"),
+        (
+            "spatial_inputs",
+            "blind_gap",
+            "gap_current",
+            "spatial_gap",
+            "sharp_return",
+            "wait_meter",
+        ),
     )
-    for bank in (paths, blind, flow, space, sharp):
+    for bank in (paths, blind, flow, space, sharp, wait):
         if (
             bank["manifest"] != MANIFEST
             or bank.get("packet_sha256", bank.get("packet")) != PACKET
@@ -36,6 +43,7 @@ def rows():
             raise ValueError("source mismatch")
     trials, tilted = index(blind["tests"]), index(space["comparisons"])
     returns = index(sharp["tests"])
+    activations = index(wait["tests"])
     output = []
     for source in paths["sources"]:
         sites = source["path"][-8:]
@@ -68,6 +76,13 @@ def rows():
             local = returns.pop(tag)
             assert local["period"] == n and local["holder"] == sites[4]
             assert abs(local["held"] - held) < 1e-12 and local["error"] < 1e-12
+            meter = activations.pop(tag)
+            assert (
+                meter["left_holder"],
+                meter["right_holder"],
+                meter["reverse_holder"],
+            ) == (sites[0], sites[7], sites[2])
+            assert abs(meter["inferred"]["K"] - meter["first_contact"]) < 1e-12
             row = dict(
                 group=group,
                 entry=entry,
@@ -98,6 +113,14 @@ def rows():
                 return_forecast_rad_per_sweep=local["gap"],
                 return_half_gap=local["direct"].get("half_gap", ""),
                 return_inverse_curvature=local["direct"].get("inverse_curvature", ""),
+                end_orientation=meter["s"],
+                hop_01=meter["transfer"],
+                left_return_3=meter["left"],
+                right_return_3=meter["right"],
+                isolated_return_4=meter["reverse"],
+                activation_12_rad_per_write=meter["inferred"]["K"],
+                activation_01_rad_per_write=meter["first_contact"],
+                activation_error=2e-7 if meter["s"] == 1 else 1.5e-6,
                 cut_left=sites[n],
                 cut_right=sites[n + 1],
                 mode_basis="current" if n == 4 else "sweep",
@@ -120,7 +143,8 @@ def rows():
             )
             output.append(row)
     assert (
-        not returns
+        not activations
+        and not returns
         and not trials
         and not tilted
         and len(output) == flow["checked"] == 108
