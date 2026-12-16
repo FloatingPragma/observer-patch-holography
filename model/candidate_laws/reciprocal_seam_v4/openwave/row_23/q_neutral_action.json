@@ -1,0 +1,76 @@
+{
+  "manifest": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "source": [
+    1597177765,
+    1597177767
+  ],
+  "receiver": [
+    1597177784,
+    1597177787
+  ],
+  "hand": [
+    1597177765,
+    1597177773
+  ],
+  "slope": "1/16",
+  "words": {
+    "AD": {
+      "entry_mean": "4/9",
+      "BK_without_hand": "2/9",
+      "fringe_phase_minus_pi_over_two": "1/18"
+    },
+    "AC": {
+      "entry_mean": "4/9",
+      "BK_without_hand": "-20/27",
+      "fringe_phase_minus_pi_over_two": "1/18"
+    },
+    "BD": {
+      "entry_mean": "0",
+      "BK_without_hand": "-64/81",
+      "fringe_phase_minus_pi_over_two": "0"
+    },
+    "BC": {
+      "entry_mean": "0",
+      "BK_without_hand": "-142/81",
+      "fringe_phase_minus_pi_over_two": "0"
+    }
+  },
+  "held_changes_all_words": {
+    "factorized": {
+      "shift_by_sign": [
+        "0",
+        "0"
+      ],
+      "mean_change": "0",
+      "variance_change": "0",
+      "centred_excess": "0"
+    },
+    "exchange_only": {
+      "shift_by_sign": [
+        "3/8",
+        "-3/8"
+      ],
+      "mean_change": "0",
+      "variance_change": "9/64",
+      "centred_excess": "3/128"
+    },
+    "full_price": {
+      "shift_by_sign": [
+        "0",
+        "-3/4"
+      ],
+      "mean_change": "-3/8",
+      "variance_change": "9/64",
+      "centred_excess": "3/64"
+    },
+    "reverse_full": {
+      "shift_by_sign": [
+        "0",
+        "3/4"
+      ],
+      "mean_change": "3/8",
+      "variance_change": "9/64",
+      "centred_excess": "3/64"
+    }
+  }
+}

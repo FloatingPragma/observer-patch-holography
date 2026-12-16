@@ -6,6 +6,16 @@
 
 ## Which source is the physical one on Q?
 
+**Test the region assignment before estimating a coupling.** Reserve the
+[three probability directions](row_26/q_tangents.md). Establish which
+are admissible at fixed proper volume. On each outcome, compare a
+[physical amplitude reference](row_26/q_scale.md) or an independent
+[duration reference](row_26/q_ruler.md) with the
+[reciprocal responses](row_27/q_reciprocal.md). Keep the [early
+boundary controls](row_26/q_rim.md). A measured late difference cannot
+set the earlier clock without a transfer law. The same preparations
+must identify the regions in the common spacetime.
+
 **Use the two clocks where they can start.** The [two neutral
 standards](row_27/q_paired_hand.md) work on all four closures after
 the first field record. The second record prevents an integer handoff
