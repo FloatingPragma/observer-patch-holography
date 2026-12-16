@@ -89,18 +89,23 @@ def local_reference(data, weights, v, k):
     return dict(**scalar(k, reference), tensor=reference.tolist(), lost=missing.tolist())
 
 
-def compare(data, weights, lap, neutral, price, probe=False):
+def compare(data, weights, lap, neutral, price, later=False, home=None):
     h = lap+diags(price)
     v, output = prepare(h)
     k = curvature(data, weights, v, data.positions)
-    if probe:
-        from . import echo, reader
+    local = local_reference(data, weights, v, k)
+    if later:
+        from . import clock, echo
         left, right = echo.phases(data, echo.JOINT)
         output["echo"] = recoil(data, h, v, k, echo.JOINT, left*right)
         u, y, z = echo.JOINT
         omit = np.array([u, (y-z)/2, (z-y)/2])
         output["omit"] = recoil(data, h, v, k, omit, left)
-        output["reading"] = reader.read(data, weights, price, v, h)
+        output["clock"] = clock.response(h, v, data.optics, output["price"], k,
+                                         np.array(local["tensor"]), left*right, PITCH, echo.JOINT)
+    if home is not None:
+        from . import reader
+        output["reading"] = reader.read(data, weights, price, v, h, home)
     return dict(**output, static=float(price @ (v**2)), moving=float(v @ (lap @ v)),
                 tensor=k.tolist(), **scalar(k, neutral),
-                local=local_reference(data, weights, v, k), mixed=recoil(data, h, v, k))
+                local=local, mixed=recoil(data, h, v, k))

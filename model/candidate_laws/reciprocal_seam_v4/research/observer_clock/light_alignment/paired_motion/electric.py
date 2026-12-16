@@ -87,4 +87,4 @@ def calibrate(data):
         raise ValueError("Check the two ground calculations")
     bills = {str(home): row for home, row in raw.items()}
     bills.update(values[first])
-    return bills, dict(homes=receipts, difference=difference, error=4*margin+1e-12)
+    return bills, values[second], dict(homes=receipts, difference=difference, error=4*margin+1e-12)

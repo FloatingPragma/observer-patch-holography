@@ -1,0 +1,49 @@
+"""Check the first moment of the paired charge at later stops."""
+
+import numpy as np
+from scipy.linalg import eigvalsh
+from scipy.sparse.linalg import expm_multiply
+
+
+STOPS = (1, 2, 8)
+
+
+def fit(ratios):
+    bottom, top = min(ratios), max(ratios)
+    return dict(range=[float(bottom), float(top)], error=float((top-bottom)/(top+bottom)),
+                scale=float((top+bottom)/2))
+
+
+def response(h, v, points, e, k, reference, phase, pitch, direction):
+    """Differentiate the two releases themselves, retaining any energy residual."""
+    x = points-(v**2 @ points)
+    shifted = h.copy()
+    shifted.setdiag(shifted.diagonal()-e)
+    start = np.column_stack((v, v[:, None]*x, phase*v, phase.conj()*v))
+    ratios = list(eigvalsh(k, reference))
+    table = [fit(ratios)]
+    for count in STOPS:
+        done = expm_multiply(-1j*count*shifted, start)
+        linear = -2*x.T @ (done[:, :1].conj()*done[:, 1:4]).imag/count
+        symmetric = (linear+linear.T)/2
+        compare = eigvalsh(symmetric, reference)
+        ratios.extend(compare)
+        # Replacing the evolved carrier with v adds at most this matrix norm.
+        error = 2*np.linalg.norm(x, axis=1).max()**2*np.linalg.norm(shifted @ v)
+        line = -2*(v[:, None]*x).T @ done[:, 1:4].imag/count
+        if np.linalg.norm(line-linear, 2) > error+1e-10:
+            raise ValueError("Check stationary carrier")
+        finite = x.T @ (abs(done[:, -2])**2-abs(done[:, -1])**2)/(2*pitch*count)
+        relative = eigvalsh(symmetric, k)
+        row = dict(**fit(ratios), at_stop=fit(compare), relative=fit(relative),
+                   stationarity_error=float(error),
+                   tensor=symmetric.tolist(), finite=float(direction @ finite),
+                   linear=float(direction @ linear @ direction))
+        table.append(row)
+    return table
+
+
+def common(rows):
+    """Same calibration of price times response across all supplied preparations."""
+    return [fit([r["price"]*y for r in rows for y in r["clock"][i]["range"]])
+            for i in range(len(STOPS)+1)]

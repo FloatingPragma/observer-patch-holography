@@ -86,6 +86,9 @@ def recover():
     if any(y[int(labels[a])] >= y[int(labels[b])] for a, b in aligned):
         raise ValueError("Route and optical orders disagree")
     ordered = slots[aligned]
+    left, right = links[ordered[:, 0]], links[ordered[:, 1]]
+    if np.any((left[:, :, None] == right[:, None, :]) & (left[:, :, None] >= 0)):
+        raise ValueError("The two moves can share an intermediate")
     i, j, count = routes(links, ordered)
     arrival = calibration(names, links, ordered[0])
     return Survey(tuple(data["observers"]), np.array(data["ids"]), labels, aligned,

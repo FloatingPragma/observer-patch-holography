@@ -23,7 +23,7 @@ def taps(j, v):
     incoming = np.r_[v, np.zeros(j.shape[0])]
     a = expm_multiply(-2j*drive, incoming)
     b = expm_multiply(-2j*drive, a)
-    return [float(abs(x[len(v):])**2 @ np.ones(j.shape[0])) for x in (a, b)]
+    return [float(np.sum(abs(x[len(v):])**2)) for x in (a, b)]
 
 
 def bank(home, rates):
@@ -38,10 +38,9 @@ def bank(home, rates):
                 compatible=bool(a-pad <= four/n <= b+pad))
 
 
-def read(data, weights, price, v, h):
+def read(data, weights, price, v, h, home):
     j = ports(data.edges, weights, price)
     if abs(j.T @ j-h).sum(axis=1).max() > 1e-12:
         raise ValueError("Detector omits a price")
     rates = taps(j, v)
-    arms = {home: bank(home, rates) for home in data.homes}
-    return dict(rates=rates, arms=arms)
+    return dict(rates=rates, home=home, sample=bank(home, rates))
