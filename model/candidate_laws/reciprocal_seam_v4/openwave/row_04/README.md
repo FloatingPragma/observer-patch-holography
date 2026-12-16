@@ -1,5 +1,7 @@
 # Row 04 · Does a released excitation persist under registered v4?
 
+**[Eleven Level 202 homes](rail_tag.md)** carry the same single-charge tag at every matched age on the prepared tree. Two exterior receivers identify each stopped position from the [third field write](../row_27/rail_match.md). This extends the scope of the measurement. The release and confinement assumptions remain.
+
 **[A travelling pair](pair_pole.md)** has a phase below both independent branches at the same total pitch. Two overlaps exclude complete separation on the repeating guide. [Three marks](../row_13/three_overlap.md) need a different comparison because free branches can reproduce their phase.
 
 **[The spread of a three-upper packet](../row_26/stress_packet.md)** gives an exact finite correction to the active cost predicted for steady translation. A separated control shows why one matching sweep alone cannot identify a persistent group.

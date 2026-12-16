@@ -2,6 +2,10 @@
 
 16 December 2026 · [Rule](../SPEC.md) · [Local scorecard](../SCORECARD.md) · [OpenWave tests](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L114-L131) · [Assessment rules](../../../../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#readings-routes-and-theorem-led-rows)
 
+**16 December · What can eleven homes share?** Two treatments of the [same field pilots](row_27/rail_match.md) agree. [First returns](row_27/aperture_rank.md) depend on the chosen face. [Filtered responses](row_27/registered_ratio.md) fail both proposed scalar range calibrations. The [action test](consensus/shear_action.md) still needs a physical light response on a joint source. No grade changes.
+
+**16 December · Do light and stress agree?** The [joint shear](consensus/shear_source.md) would require a change in the [light cone](consensus/cone_shear.md) if it were the common Einstein source. The calibrated linear comparison gives none. The [seven-holder clock](row_26/seven_echo.md) and [fork interference](row_27/fork_fringe.md) still need independent calibration. [Nine-member returns](row_13/neutral_return.md) and [frequency matches](row_23/transfer_edge.md) sharpen the tests of binding and running. No grade changes.
+
 **16 December · Which source reaches the gravity test?** [Two count bits](consensus/local_source.md) recover a local scalar stress in the prepared limit. The [six-chord test](row_26/mean_chord.md) needs independent proper lengths. [Charge timing](row_27/charge_ping.md) separates reach from delay. [Neutral fragmentation](row_13/neutral_window.md) grows over one sweep. [Two charged crossings](row_23/seat_sign.md) retain one electric coefficient. No grade changes.
 
 **16 December · Which measurements agree with a laboratory?** [Joint outcomes](rest_reference/observer_match.md) specify a finite test. A [Delft comparison](consensus/delft_transfer.md) favours coherent exchange over a recorded order under the supplied instrument map. The [mass spacing](rest_reference/lepton_spacing.md), [moving clock](rest_reference/neutral_pilot.md) and [old stars](row_28/stellar_clock.md) rule out particular calibrations. No grade changes.
@@ -333,17 +337,17 @@ The [shortest phase comparisons](row_13/phase_witness.md) on the original prepar
 | Row | Local assessment | What the observers can distinguish | What still decides the row |
 |---|---|---|---|
 | [02](row_02/README.md) | Open | [Local probabilities](rest_reference/blind_gap.md) predict 108 splittings. | Identify a localized charge and an independent rest scale. |
-| [04](row_04/README.md) | Demonstrated at stated scope | A released colour persists on the [tested guide](row_04/SCOPE.md). | Test localization beyond the guide and the origin of the switching rule. |
+| [04](row_04/README.md) | Demonstrated at stated scope | A released colour persists on the [tested guide](row_04/SCOPE.md) and the [eleven-home tree](row_04/rail_tag.md). | Test localization beyond the guide and the origin of the switching rule. |
 | [12](row_12/README.md) | Partial | −1 and +2 thirds on triples with identified labels | Constituent identity, confinement and independent origin of the charge map |
-| [13](row_13/README.md) | Partial | [Three charges](row_13/core_flight.md) stay close at the tested stops. | Establish binding against partial breakup and work exchange. |
+| [13](row_13/README.md) | Partial | [All nine can return](row_13/neutral_return.md) after an opening. | Establish binding against partial breakup and work exchange. |
 | [14](row_14/README.md) | Partial for the prepared profile | [Two prepared groups](row_14/mobile_review.md) give distinct charge profiles. | Recover both masses with the same clock and source. |
-| [15](row_15/README.md) | Open | [Companion work](row_15/rest_binding.md) misses the two mass targets. | Derive absolute rest energies for both groups. |
+| [15](row_15/README.md) | Open | [Frequency widths](row_13/neutral_width.md) constrain the launches. | Derive absolute rest energies for both groups. |
 | [19](row_19/shared.md) | Open | A stock record raises or lowers conserved pair work with no immediate change in electric or charge rates | An independently normalized excess attraction and a predicted galactic profile |
 | [22](row_22/README.md) | Open | The slope for the +2 triple disappears with a changed incoming field | A calibrated colour tension |
-| [23](row_23/README.md) | Open | [Ordered tests](row_23/ordered_clock.md) separate the exchange response from clock calibration. | Test intrinsic scale dependence at a physical threshold. |
+| [23](row_23/README.md) | Open | [Frequency matches](row_23/transfer_edge.md) shift at fixed coupling. | Test intrinsic scale dependence at a physical threshold. |
 | [24](row_24/README.md) | Open | Pre-existing neutral transport produces the same early charge readings | A tagged decay and identified products |
-| [26](row_26/entropy.md) | Open | [Two complex returns](row_26/fringe_source.md) recover the prepared source. | Establish the [physical area response](row_26/radar_clock.md) and coupling. |
-| [27](row_27/neighbour_phase.md) | Open | [First replies](row_27/tree_reply.md) count contacts. [Guide phases](row_27/phase_flight.md) measure cells. | Test [bend and excess delay](row_27/cone_ray.md) on the weighed pulse. |
+| [26](row_26/entropy.md) | Open | [Joint shear](consensus/shear_source.md) requires a [cone change](consensus/cone_shear.md) if it gravitates. | Establish the [physical area response](row_26/radar_clock.md) and coupling. |
+| [27](row_27/neighbour_phase.md) | Open | [Field pilots](row_27/rail_match.md) agree. [Returns depend on aperture](row_27/aperture_rank.md). | Test [bend and excess delay](row_27/cone_ray.md) on the weighed pulse. |
 | [28](row_28/census.md) | Open | A [local reference](row_28/hold_reference.md) controls drift under matched detection | Identify the late observer horizon and obtain an unfitted cosmological constant |
 | [30](row_30/README.md) | Partial | The squared frequency agrees to .035% in the low-gradient band. | Derive the gap and test transfer beyond that band. |
 

@@ -4,6 +4,14 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## First share the measurement at eleven homes
+
+Match [twenty pilots and twenty-two placements per write](row_27/rail_match.md) on the registered Level 202 guide. Include the opposite face of each receiver. Use the [same charge tag](row_04/rail_tag.md) and reserve a [stopped comparison across two filters](row_27/rail_gain.md). Require predictions of [K's separate ports](row_27/aperture_rank.md), [equal-arm shapes](row_27/equal_arms.md) and [filtered comparisons on disjoint teams](row_27/registered_ratio.md). Freeze all positions, clock assignments and receiving apertures before testing a new source. Distinguish the first free field record from a five-write material return. The [neutral guide and face control](row_27/shear_face.md) shows why a separate free update is insufficient for backreaction.
+
+## Shortest check of a common field and geometry
+
+Use the [two signed drives](consensus/shear_source.md) with matched release and arrival events. First check [joint locality](consensus/angular_locality.md) and the [orthogonal channel control](consensus/sector_copy.md). Test the signed light response on the same preparation. The [four-bearing comparison](consensus/cone_shear.md) must recover the independently predicted coupling, even allowing any conformal rescaling. The scalar's own additive response already fails this identification. A [second harmonic source](consensus/shear_action.md) tests whether a change to the metric action alone could help. A different signal must retain the same material source. Use the [fork control](row_27/fork_fringe.md) to distinguish propagation through changing material from a geometric signal. The [seven-site echo](row_26/seven_echo.md) still admits both trial rulers at the observed resolution.
+
 ## Independent test of the scalar source
 
 Use the [ten-frame preparation](consensus/local_source.md). On the same releases compare [six signed chords](row_26/mean_chord.md) in the rest and reverse frames first. Fix the radii, opposite bearings, reference and timing before changing the source. Their curvature slopes should have opposite signs. Test a fixed-geometry control with moving endpoints. If no independent ruler survives on that preparation, the geometry premise stays open. Use all ten observers and an independent entropy per area for a tensor and strength claim.

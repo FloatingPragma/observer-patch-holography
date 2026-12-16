@@ -4,6 +4,10 @@
 
 A [controlled detector](../consensus/guide_control.md) now implements the binary field questions on a family of prepared neutral paths. In the [scalar limit](../consensus/local_source.md), ten frames predict a stress reading in an eleventh. These frame and clock assignments are inputs to the experiment. [A two-way charge signal](../row_27/charge_ping.md) tests elapsed count ratios on an actual Level 202 path with fresh launches.
 
+[A joint locality test](../consensus/angular_locality.md) gives a concrete reason to compare laboratories together. Two field conventions have identical self-responses but cannot both be local on the proposed chart. The [same stress and light test](../consensus/cone_shear.md) gives a second necessary condition. The [seven-holder clock](../row_26/seven_echo.md) still leaves two range assignments indistinguishable when only arrival bins are known.
+
+The [eleven-home comparison](../row_27/rail_match.md) predicts signed records of the same detector under two representations. [Changing only the receiver face](../row_27/aperture_rank.md) reverses a timing comparison. A comparison with a laboratory must carry the actual instrument response across descriptions.
+
 ## What agreement means
 
 Choose the observers on both sides. Match the events that start and stop each local clock, who can act on each report, which settings can be chosen and which reports can be compared. Fix this correspondence and the unit calibrations before the test. Include non-detections and the cost of asking a question. A joint record includes the requests, replies, writer identities, timing and evidence of which earlier records a reply depends on, wherever these are observable.

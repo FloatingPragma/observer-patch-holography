@@ -41,6 +41,8 @@ A [finite control](test_guide_current.py) shows why the independence matters. At
 
 ## The resulting field and its action
 
+The [angular locality test](../consensus/angular_locality.md) checks whether a second weighting can describe a jointly local field. The [additional mode control](../consensus/sector_copy.md) separates a new resolution channel from a changed source. The [two gravity coefficients](../consensus/shear_action.md) need independent light records.
+
 With increasing m as the frequency convention, the limit of the two-point functions is
 
     ⟨Φ(X)Φ(Y)⟩ = A(X)A(Y)/(4π²) ∫ dΩ/(4π) ∫₀^∞ ω exp[−iω(Δm−ν·Δr)−εω] dω

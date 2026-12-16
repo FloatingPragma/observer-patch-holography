@@ -1,5 +1,9 @@
 # Which readings constrain one v4 rule?
 
+**[Eleven observers, three field writes](ELEVEN_HOMES.md)** connects the signed field comparisons to the tests of positions and light. The same records constrain the detector and the geometry separately.
+
+**[Can the same prepared field supply gravity and light?](consensus/cone_shear.md)** Its [joint stress](consensus/shear_source.md) would require a change of the light cone. Its own linear signal gives none. Compare an independently calibrated signal on these preparations. The [seven-holder echo](row_26/seven_echo.md) illustrates why the first return time alone can be ambiguous.
+
 **[Can an observer measure the source of gravity?](consensus/local_source.md)** On the prepared scalar field two bits per mode give the local stress. The [separate distance comparison](row_26/mean_chord.md) needs physically calibrated lengths. A [charge echo](row_27/charge_ping.md) already separates a change in signal strength from a change in elapsed time.
 
 **[Which field histories agree?](consensus/field_histories.md)** A controlled family gives the free scalar predictions for each fixed sequence of calibrated measurements in the limit. [Four outcomes](consensus/field_sequence.md) quantify one adaptive comparison. A [sharp fourth-moment control](consensus/paired_moment.md) exposes the dependence on independent copies.
