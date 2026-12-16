@@ -9,6 +9,11 @@ examples they predict 216 first-arrival probabilities of a
 different charge. The same records can leave its later motion
 ambiguous.
 
+On the calibrated trees, [two ballot orders](INVERSE.md)
+resolve a stronger question. The leaf frequencies determine
+every single-lower comparison on the chosen exterior, even
+when an individual order cannot distinguish two preparations.
+
 [Protocol](PLAN.md) · [Inference](decode.py) · [Preparations and
 tests](leaves.py) · [Controls](test_surface.py) · [Counting
 identities](Leaves.lean) · [v5 instruments](../../SPEC.md)
@@ -128,7 +133,12 @@ sharp cohorts use other preparations.
 | 3 | `3d219cfc680b34b9ac5a66d3b6e870b5d0a23f1e7370322791dee0dac3801135` |
 | 4 | `c2a013ac6c3938ee4dbab0f85574ebc0a70fc56f27e40c41aec6dae0c574fae6` |
 
-The [reader](leaves.py) checks the deposited archive hashes.
+The [reader](leaves.py) checks the deposited archive hashes
+and binds the neighbour, port and reverse tables byte for
+byte to the [production inputs](../../cloud/receipts/inputs.json).
+The [production manifests](../../cloud/RESULTS.md#run-manifests)
+describe one sharp pass per run. They supply no repeated
+tree releases in either ballot order.
 Use `spheres.preparation(level, mounted=True)` with the
 external manifests to verify the additional pins. The
 simulation draws binomial counts at 2^36 trials per stop.

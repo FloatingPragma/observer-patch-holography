@@ -1,5 +1,6 @@
 """Independent primary and release copies of four bounded Collider preparations."""
 
+from hashlib import sha256
 from math import log, sqrt
 
 import networkx as nx
@@ -8,6 +9,7 @@ import numpy as np
 from ....reciprocal_seam_v4.dynamics import PHASE_DENOMINATOR, RATE
 from ... import dynamics as law
 from ... import spheres
+from ...cloud import archive
 from . import decode
 
 TRIALS = 2**36
@@ -17,6 +19,17 @@ RADIUS = sqrt(log(2/RISK)/(2*TRIALS))+2e-11
 
 def guide(level):
     board = spheres.preparation(level)
+    pin = spheres.PINS["levels"][str(level)]
+    inputs = archive.read_verified("inputs.json", archive.INPUTS)["preparation"][f"level{level}"]
+    if (inputs["archive_sha256"] != pin["archive"] or
+            inputs["reference_manifest_sha256"] != pin["manifest"] or
+            inputs["seed"] != spheres.PINS["seed"]):
+        raise ValueError("Check production source")
+    for key, path, dtype in (("neighbors", "neighbors.u32", "<u4"),
+                             ("mouths", "ports.u8", "u1"), ("reverse", "reverse.u8", "u1")):
+        raw = board[key].astype(dtype).tobytes()
+        if sha256(raw).hexdigest() != inputs["wiring"][path]["sha256"]:
+            raise ValueError("Production wiring mismatch")
     ranks = np.ascontiguousarray(board["primary_rows"][:, 8:14]).view("<u2")
     rank = {(i, int(j)): int(k) for i, links in enumerate(board["neighbors"])
             for j, k in zip(links, ranks[i], strict=True) if k}
