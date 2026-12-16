@@ -26,6 +26,11 @@ local opposite charges and moving fringes can each
 predict a single standing bill when the complete
 neighbourhoods repeat. It changes the field and the clock.
 
+The [survey clock](survey_clock/README.md) removes that
+repetition. Local voltage trials exclude uniform electric
+cost for every fixed nonnegative return. A measured price
+on the occupied survey fails the free response test.
+
 ## What do the two homes have in common?
 
 Use Level 202 radius 3000 of `20261203-electric-seams-v1`,
