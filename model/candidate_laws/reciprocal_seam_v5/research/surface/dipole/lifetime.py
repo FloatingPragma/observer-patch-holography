@@ -90,9 +90,34 @@ def repeated(t):
     return dict(stop=t, min_exit=minimum, mean=expected, records=records)
 
 
+def contrast(t):
+    """Keep every subsequent transfer. Only the present occupation is queried."""
+    i, j = ORIGINS[0], N+ORIGINS[1]
+    exchange = np.eye(2*N)
+    exchange[[i, j]] = (exchange[i]+exchange[j])/2
+    k = np.kron(np.eye(2), table(t))
+    move = k @ exchange
+    initial = np.r_[np.ones(N), np.zeros(N)]
+    x, y = initial.copy(), initial.copy()
+    x[i], x[j] = 0., 1.
+    out = []
+    for r in range(1, max(OFFERS)+1):
+        x, y = x @ move, y @ move
+        if abs(x.sum()-N)+abs(y.sum()-N) > 2e-10:
+            raise ArithmeticError("Lost material")
+        # A symmetric difference before the offer changes the mean right count
+        # by half the difference of the two gateway occupations.
+        if r in OFFERS:
+            out.append((r, float(x[N:].sum()), float(y[N:].sum())))
+    if not np.all(np.linalg.matrix_power(move, 2) > 0):
+        raise ArithmeticError("Some mean occupations cannot communicate")
+    return out
+
+
 if __name__ == "__main__":
     bridge()
     for stop in STOPS:
         print(first(stop))
     for spacing in (24, 48):
         print(repeated(spacing))
+        print(contrast(spacing))
