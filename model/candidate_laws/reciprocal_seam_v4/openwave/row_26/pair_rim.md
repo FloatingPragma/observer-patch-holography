@@ -54,6 +54,8 @@ The shift predicts a factor of 81/80 from B's own clock moment. In the last row 
 
 These numbers use analytic angular bin weights and 48-node quadrature on the rim, checked at 72 nodes and against the exact identities. At 1/8 the **raw** axis mean is only \(1.7432\,10^{-10}\). Its difference from the 1/16 mean is \(5.2296\,10^{-10}\), so errors below \(2.61\,10^{-10}\) each separate them at fixed calibration. Products of independent means can be estimated separately at each survey site. No such counting accuracy is claimed. [Four site readings](rim_bearing.md) use much larger individual contrasts on this source class.
 
+A separate [four-report release](four_taps.md) gives a position response with the same radial dependence. It requires a handoff from the sources and leaves the momentum balance below open.
+
 ## 2b · From flux to acceleration
 
 The same comparison has a useful action interpretation. Inside a sphere of radius L about A, integrate \(a\cdot b/(4\pi)\) with the measured radial profiles. The answer plus \(L\langle U_A U_B\rangle_{|X-X_A|=L}\) is \(E_A E_B/d\) for **any** \(L>b_A\) in range when the cores are disjoint. Use the actual radial derivatives almost everywhere inside the cores. The two-date formula was checked only in the exterior. The spherical mean of B is constant through A's core. Outside it \(r^2 U_A'=-E_A\), so the radial integral telescopes. For \(L>d+b_B\) the integral alone would be \(E_A E_B(1/d-1/L)\). The boundary term matters.
