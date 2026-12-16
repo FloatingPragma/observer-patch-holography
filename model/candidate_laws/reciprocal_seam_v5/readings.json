@@ -1,0 +1,131 @@
+{
+  "candidate": "reciprocal_seam_v5",
+  "local": {
+    "columns": 637,
+    "changed_inputs": 20,
+    "unchanged_inputs": 29,
+    "charged_ties_at_zero": 16,
+    "max_mean_field_work_at_zero": "4/9"
+  },
+  "band": {
+    "sharp_balanced_words": 924,
+    "rank": 3,
+    "gap": 1.38196601125,
+    "gram_divisor": 4,
+    "example_order_leakage": 0.46960214232
+  },
+  "receiver": {
+    "vacancy_single_columns": 130,
+    "coherent_control": 1.0,
+    "upper_at_16": [
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "conjugate_coherent_control": 0.0,
+    "archived_protocol_upper_at_1": 0.5
+  },
+  "wedges": {
+    "sharp_triples": 343,
+    "order_sensitive": 216,
+    "ordered_cases_with_remaining_strict": 40
+  },
+  "strict_source": {
+    "0": {
+      "free_contacts": 0,
+      "after_strict_only": 0.0,
+      "after_both_offers": 0.25
+    },
+    "1": {
+      "free_contacts": 1,
+      "after_strict_only": 0.0,
+      "after_both_offers": 0.25
+    },
+    "2": {
+      "free_contacts": 2,
+      "after_strict_only": 0.23660213893,
+      "after_both_offers": 0.28366961631
+    },
+    "3": {
+      "free_contacts": 3,
+      "after_strict_only": 0.23660213893,
+      "after_both_offers": 0.28366961631
+    },
+    "4": {
+      "free_contacts": 4,
+      "after_strict_only": 0.31651002417,
+      "after_both_offers": 0.32948656196
+    },
+    "5": {
+      "free_contacts": 5,
+      "after_strict_only": 0.31651002417,
+      "after_both_offers": 0.32948656196
+    },
+    "6": {
+      "free_contacts": 6,
+      "after_strict_only": 0.27835612006,
+      "after_both_offers": 0.26232500122
+    },
+    "13": {
+      "free_contacts": 13,
+      "after_strict_only": 0.23135907159,
+      "after_both_offers": 0.27030011108
+    }
+  },
+  "delivery": {
+    "probabilities": 904320,
+    "chart": 30,
+    "success": 0.5,
+    "no_arrival": 0.5,
+    "reported_rank": [
+      9,
+      10,
+      12
+    ],
+    "copied_label_rank": [
+      6,
+      6,
+      6
+    ]
+  },
+  "chart": {
+    "release": "20261203-electric-seams-v1",
+    "seed": 2026120113,
+    "level": 1,
+    "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+    "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+    "enrolled": 105,
+    "central_gateways": [
+      16,
+      3,
+      4
+    ],
+    "home_loads_12_16_0": [
+      2,
+      1,
+      0
+    ],
+    "contacts": [
+      {
+        "edge": [
+          16,
+          12
+        ],
+        "priority": 6
+      },
+      {
+        "edge": [
+          0,
+          16
+        ],
+        "priority": 25
+      }
+    ]
+  }
+}
