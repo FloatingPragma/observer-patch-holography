@@ -71,6 +71,10 @@ the work switch refuses a credit accessible to flat
 transport. The same paid charge can reach a neighbour
 and undergo both rotation and exchange tests.
 Seven sites strongly affect the measured threshold.
+Keeping the [mobile charge's electric contribution](return_field/README.md)
+changes where an accepted charge can be found. A common
+additive price for writing the transverse field fails on
+these two settings of the same controller.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·

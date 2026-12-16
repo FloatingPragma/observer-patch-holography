@@ -90,14 +90,16 @@ def vacuum_signs(trial, data, alpha):
     return signs
 
 
-def sampling(theta, weights, groups, tolerance=.00005):
+def sampling(theta, weights, groups, tolerance=.00005, *, credit=probe.CREDIT, static=0.):
     """Median of independent groups, each estimating the sum over all settings."""
-    h, g = probe.CREDIT, bath.G
-    first = h+sqrt((6*g+3e-12)*h)
+    h, g = credit, bath.G
+    first = h+sqrt((6*g+static+3e-12)*h)
     # Triangle bound for the diagonal, pair annihilation and creation terms.
     a = first*np.linalg.norm(weights, axis=1)/2
     b = np.sqrt(a*a+np.max(theta)*h+.5*np.sum((theta*weights)**2, axis=1))
     sigma = [*(first+a+b), *([sqrt(2*g*h)]*groups)]
+    if static:
+        sigma.append(static/2)
     batches = 25
     copies = sum(ceil(4*s*sum(sigma)/tolerance**2) for s in sigma)
     risk = sum(comb(batches, k)*3**(batches-k) for k in range(13, batches+1))/4**batches
