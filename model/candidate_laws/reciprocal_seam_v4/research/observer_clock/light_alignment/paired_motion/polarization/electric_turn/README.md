@@ -12,6 +12,17 @@ chart. Treating its axes as equivalent fails a reserved test.
 [Turn and work](READOUT.md) · [Replay](experiment.py) ·
 [Tests](test_electric_turn.py) · [Scalar proofs](ElectricTurn.lean)
 
+A [neutral calibration](ROTATION.md) sets the directions
+and transfer strengths before the charged release. It
+predicts six new rotation comparisons at each home and
+bounds the error for every direction of this apparatus.
+
+An [independent pulse reading](CUBIC.md) uses neither
+the storage clock nor a stationary input price. Its
+first and third moments give the symmetric gap between
+.0277772 and .0277784 radians per matched count under
+the stated phase and counting conditions.
+
 ## 2a · What reaches the charge counters?
 
 Use the [filled release](../README.md) at Level 202 radius 3000,

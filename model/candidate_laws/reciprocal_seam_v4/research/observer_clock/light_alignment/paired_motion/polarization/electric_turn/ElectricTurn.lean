@@ -49,4 +49,13 @@ theorem turnSign (a b c d : F) (h : norm a b c d = 1) :
 theorem snap (x : F) :
     (2-2*x)*(2+2*x) = 4*(1-x*x) := by grind
 
+-- Each real current component changes its cubic reading by m² times
+-- its linear reading. Sum this four times for the observed strengths.
+theorem cubicPrice (a b m : F) :
+    ((a+(b+m*m*a))^2 - (a-(b+m*m*a))^2) -
+      ((a+b)^2 - (a-b)^2) = 4*a^2*m^2 := by grind
+
+theorem activeOffset (a m u : F) :
+    ((u-m)^2 + (u-m)*(u+m) + (u+m)^2)*a - m*m*a = 3*u*u*a := by grind
+
 end ReciprocalSeam.ElectricTurn
