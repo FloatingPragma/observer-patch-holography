@@ -2,7 +2,7 @@
 
 **The two bearings suffice on the earlier two-coefficient family.** On a general stationary spherical exterior even four bearings can miss a reversal of the pull. One timed path, a shell-volume bound and two local entropy bounds suffice without choosing a radial response profile.
 
-[Proof in Lean](OnePath.lean) · [Interval calculation](one_path.py) · [Numerical record](one_path.json) · [Independent ray and release tests](test_one_path.py) · [Alternative with finite errors](three_ceiling.md)
+[Proof in Lean](OnePath.lean) · [Interval calculation](one_path.py) · [Numerical record](one_path.json) · [Independent ray and release tests](test_one_path.py) · [Alternative with finite errors](three_ceiling.md) · [Two sources and the momentum test](pair_rim.md)
 
 ## Short proof for the restricted profile
 
