@@ -54,7 +54,7 @@ def prepare(h):
                    participation=float(1/(v**2 @ v**2)))
 
 
-def recoil(data, weights, h, v, k):
+def recoil(data, h, v, k):
     """Use a separate optical decoder for the withheld direction and position."""
     x = data.optics @ DIRECTION
     x -= x @ (v*v)
@@ -73,12 +73,25 @@ def recoil(data, weights, h, v, k):
                 signed_motion=float((move[0]-move[1])/2))
 
 
+def scalar(k, reference):
+    ratios = eigvalsh(k, reference)
+    error = (ratios[-1]-ratios[0])/(ratios[-1]+ratios[0])
+    return dict(ratios=ratios.tolist(), error=float(error))
+
+
+def local_reference(data, weights, v, k):
+    i, j = data.edges.T
+    delta = data.optics[i]-data.optics[j]
+    reference = delta.T @ ((weights*(v[i]**2+v[j]**2))[:, None]*delta)
+    missing = delta.T @ ((weights*(v[i]-v[j])**2)[:, None]*delta)
+    np.testing.assert_allclose(reference-missing, k, atol=1e-9, rtol=0)
+    return dict(**scalar(k, reference), tensor=reference.tolist(), lost=missing.tolist())
+
+
 def compare(data, weights, lap, neutral, price):
     h = lap+diags(price)
     v, output = prepare(h)
     k = curvature(data, weights, v, data.positions)
-    ratios = eigvalsh(k, neutral)
     return dict(**output, static=float(price @ (v**2)), moving=float(v @ (lap @ v)),
-                tensor=k.tolist(), ratios=ratios.tolist(),
-                error=float((ratios[-1]-ratios[0])/(ratios[-1]+ratios[0])),
-                mixed=recoil(data, weights, h, v, k))
+                tensor=k.tolist(), **scalar(k, neutral),
+                local=local_reference(data, weights, v, k), mixed=recoil(data, h, v, k))
