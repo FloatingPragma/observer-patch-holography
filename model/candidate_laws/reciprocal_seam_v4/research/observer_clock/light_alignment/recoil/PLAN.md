@@ -16,12 +16,12 @@ bias 1/432, the two frequency cuts 1.35 and 1.45, and the
 resolvent scales .25, 1 and 2 have been inspected. Keep
 the estimates separate from a prospective prediction.
 
-For a new test change the parked source to 12 and 18.
+Change the parked source to 12 and 18.
 Estimate the low and high work weights from activation
 and exchange counts at the original rate. Test the
 declared controls on those same schedules. Check that the
 support bound transfers through finite calibration of
-the new stationary line. Use signed pulse timing as in
+the corresponding stationary line. Use signed pulse timing as in
 the [three-tag control](../../../../openwave/row_26/port_tags.md)
 and retain the measurement of the actual recoil. Compare
 detector records with a direct field calculation, including
@@ -31,5 +31,5 @@ weight separate from an energy assigned to one particle.
 On the first contact use the original exchange rate to
 forecast what changes when the exchange rate is halved.
 The single-frequency law then places all of its weight
-below 1.35. Test whether a tail above 1.45 is still
-required. Do not select a new cut on the half-rate data.
+below 1.35. Test whether a tail above 1.45 is
+required. Keep both cuts fixed on the half-rate data.

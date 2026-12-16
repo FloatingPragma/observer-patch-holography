@@ -7,9 +7,9 @@ all 6787 remaining links. With a fixed electric adjustment
 and flat label transport the calculated minimum above
 the electric budget is between .0228 and .027253 radians
 per matched count. One extra work unit per charge would
-make a previously accessible setting refuse every time.
+make the switch at .028 refuse every time.
 
-The calculation still gives the same answer when one
+The calculation gives the same answer when one
 price goes up and the other goes down by the same amount.
 The result concerns this finite instrument. The costs of
 free motion in a large volume and of producing a physical
@@ -56,7 +56,7 @@ bound the minimum field price Vᵢ by aᵢ and bᵢ using the
 Use the static calculation alone. No price paid to create
 a charge enters those inputs. The electric gain and the
 absence of hidden conductors are assumptions of this
-experiment. A different network requires new calibration.
+experiment. Calibrate each network separately.
 
 Fix B = max bᵢ. Add B−aᵢ to the mobile setting when
 the moving charge occupies i. The electric and controller

@@ -48,7 +48,7 @@ is chosen after seeing the results.
 
 Park the opposite charge at 12 and 18 in turn. Use
 [held receipts](../mobile/READOUT.md) to balance each
-new contact. Calculate the spectral weights by two
+contact. Calculate the spectral weights by two
 different functions of the full generator. The table
 gives rounded lower bounds valid for either parking site.
 The low column discards any possible return to the
@@ -76,7 +76,7 @@ lower limit. They use different inequalities.
 ## Does changing the preparation change signal timing?
 
 Apply the [three-tag comparison](../../../../openwave/row_26/port_tags.md)
-on fresh copies with each of the two new partners. Stop
+on fresh copies with each of the two partners. Stop
 exchange and read the outer ports, oriented by increasing
 addresses. Use the root, ideally balanced line or tip. At
 the two held endpoints the initial field means are
@@ -104,7 +104,7 @@ rational contractions and separately advances the shears.
 The second tag arrives at three. The reverse arrives at
 two. Each coefficient must be measured to better than
 .005 absolute error for the specified threshold. Using
-the earlier display control, the two readings give a
+the display control, the two readings give a
 clock ratio of 2/3 and a half trip of six root display
 units. A five percent faster tip clock gives 7/10 with
 the same half trip. The unsigned reading at the second

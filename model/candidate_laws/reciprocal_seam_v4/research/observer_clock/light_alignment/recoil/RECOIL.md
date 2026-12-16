@@ -81,7 +81,7 @@ Use the full-space [residual and tail bounds](../joint_price/SPECTRUM.md)
 and [finite-time propagator](../carrier_test/flight.py).
 Take a computed ground trial with angle error η and price
 error ε. Let d be the possible tip detuning after the
-new stationary purchases at either 12 or 18. The change
+stationary purchases at either 12 or 18. The change
 of the operator has norm at most d and its minimum
 changes by at most d. With gap lower bound Δ after
 reducing the calculated separation by 2d, the angle

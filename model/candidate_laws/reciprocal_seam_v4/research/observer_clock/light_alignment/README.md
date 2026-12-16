@@ -66,6 +66,11 @@ signed signal times stay fixed on stopped copies.
 The [purchase from blank](blank/README.md) keeps the
 electric calibration fixed when a charge price changes.
 It distinguishes a common offset from no offset.
+With [pulse directions and port memories](joined/README.md)
+the work switch refuses a credit accessible to flat
+transport. The same paid charge can reach a neighbour
+and undergo both rotation and exchange tests.
+Seven sites strongly affect the measured threshold.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
