@@ -17,8 +17,7 @@ without proofs.
 | [Recovering Observer Spacetime and Einstein Dynamics](recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) | From one patch of the surface to a ball of space, one order of events, one shared spacetime and gravity |
 
 The companions are in [extra/](../extra/README.md), on mathematics, and
-[cosmology/](../cosmology/README.md). [The papers and the five parts of the story](../docs/PAPER_SET.md)
-lists all of them by subject. [`archive/`](archive/README.md) keeps papers that left the set.
+[cosmology/](../cosmology/README.md). [`archive/`](archive/README.md) keeps papers that left the set.
 
 ## Building
 

@@ -82,7 +82,7 @@ Before work on a row:
 4. Read the [M10 specification of record][canonical], with the pinned candidate in its § 1 and the consumption rules
    in its § 8, and the maintainer reviews of [M10.2][review], [M10.3][review3] and [M10.4][review4]. Section 8 of
    this page carries their row decisions, and section 3 carries the test they apply to every piece of a candidate.
-5. Search this repository's papers, Lean library, [premise rows](registers/OBSERVABLES.json) and code
+5. Search this repository's papers, Lean library, [open premises](BASIS.md#open-premises) and code
    for the same question (caution 7.15). Record the paths, the commit and whether each confirms, extends or
    contradicts the planned work.
 

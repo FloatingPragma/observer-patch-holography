@@ -63,14 +63,13 @@ The cell, code, repair law, scheduler, preparation and observer apparatus may be
 
 Find the simplest executable construction that satisfies the full OPH premise chain on one observer interface. Reuse operations, settings and records where the required comparisons permit it. A claim of minimality requires a specified class of alternatives and a lower bound within it.
 
-Level 202 is part of the OPH architecture: our Universe runs on the level-202 sphere, and its size belongs to premise A1. Its values (the screen area, the horizon radius, the cosmological constant, the vacuum rate and, with the measured matter fraction, the present expansion rate and age) follow from the cell count and the calibrated cell area. No separate capacity enters. State where they are in tension with current fits. [Cosmology from the size of the screen](docs/EMPIRICAL_STATUS.md)
+Level 202 is part of the OPH architecture, and its size belongs to premise A1. That our Universe runs on the level-202 sphere is the hypothesis; OPH shows that the holographic world emerging there would be indistinguishable, to its observers, from ours. Its values (the screen area, the horizon radius, the cosmological constant, the vacuum rate and, with the measured matter fraction, the present expansion rate and age) follow from the cell count and the calibrated cell area. No separate capacity enters. State where they are in tension with current fits. [Cosmology from the size of the screen](docs/EMPIRICAL_STATUS.md)
 
 ## Tracking progress
 
-- **The law.** Its [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) states what it meets. Run `python -m model evaluate --write` to regenerate it. [Evaluation instructions](model/evaluation/README.md)
-- **The theory.** [docs/registers/OBSERVABLES.json](docs/registers/OBSERVABLES.json) lists every observable OPH must reproduce and every finite-theorem premise the model must confirm, each Demonstrated, Conditional, Partial or Open. status.floatingpragma.ai shows it. [Rules](docs/registers/README.md)
+The [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) of the law states what it meets, row by row. Run `python -m model evaluate --write` to regenerate it. [Evaluation instructions](model/evaluation/README.md) The open premises of the theorems are listed in the [basis](docs/BASIS.md#open-premises).
 
-When a result changes the standing of an observable or a premise, update its row in the same change and run `python tools/check_observables.py`. Keep `what` and `why` to one sentence each. The `what` of a premise states the assumption and does not change when evidence arrives, and a result on a supplied apparatus, schedule or preparation makes a derivable premise Partial.
+When a result changes the standing of a row, update its assessment in the same change. A result on a supplied apparatus, schedule or preparation makes a derivable premise Partial.
 
 ## OpenWave rows and submissions
 
@@ -84,7 +83,7 @@ Work aimed at a row of the OpenWave comparison table follows the [OpenWave submi
 - A changed `.tex` source: `python tools/refresh_paper_release.py --preview`, then commit the rebuilt PDFs and `paper/paper_release_manifest.json` with it.
 - A changed proof: `python tools/check_lean_library.py` and `lake build` in `Lean/`.
 - A changed model or reading: `python -m pytest -q -n auto --dist loadfile model`.
-- Links and registers: `python tools/check_links.py`, `python tools/check_observables.py`, `python tools/check_custody.py`.
+- Links and custody: `python tools/check_links.py`, `python tools/check_custody.py`.
 
 A receipt that a test compares exactly must not depend on the BLAS build: CI runs on Linux. Compare floats with a tolerance above rounding noise.
 

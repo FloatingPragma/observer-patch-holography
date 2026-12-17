@@ -32,7 +32,6 @@ READER_GLOBS = [
     "docs/COMMON_OBJECTIONS.md",
     "docs/BASIS.md",
     "docs/EMPIRICAL_STATUS.md",
-    "docs/PAPER_SET.md",
     "assets/README.md",
     "paper/README.md",
     "extra/README.md",

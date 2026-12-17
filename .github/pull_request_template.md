@@ -1,6 +1,6 @@
 ## Row
 
-Row ID from docs/registers/OBSERVABLES.json or model/candidate_laws/reciprocal_seam_v5/SCORECARD.md, or the issue this pull request answers (#1033 audit, #1078 obstruction search):
+Row ID from model/candidate_laws/reciprocal_seam_v5/SCORECARD.md, or the issue this pull request answers (#1033 audit, #1078 obstruction search):
 
 ## Evidence
 
@@ -27,7 +27,7 @@ Approaches that did not work:
 ## Checks
 
 - [ ] `python -m model evaluate --check` passes
-- [ ] `python tools/check_observables.py` and `python tools/check_links.py` pass
+- [ ] `python tools/check_links.py` passes
 - [ ] No outcome is put in by hand, and every calibration has declared provenance
 - [ ] Every status change follows from the evidence above
 - [ ] Coding agent and model used, if any (accepted models: the newest Claude Fable, GPT-6.2 Astra, Gemini Carbon):

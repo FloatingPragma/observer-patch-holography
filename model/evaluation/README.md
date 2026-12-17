@@ -30,4 +30,3 @@ The OpenWave group keeps the 31 published criteria with their source revision. E
 OpenWave page of the experiment atlas reads these fields from EVALUATION.json. Only the OpenWave maintainers award
 marks.
 
-The program-wide status of every observable is the [observables register](../../docs/registers/OBSERVABLES.json).

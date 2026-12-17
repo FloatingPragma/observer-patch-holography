@@ -8,12 +8,11 @@ it. These pages stand between the two.
 | --- | --- |
 | [The basis](BASIS.md) | What does OPH say, what carries each part, and what would refute it? |
 | [Interpretation and terms](INTERPRETATION_AND_TERMS.md) | What do the words mean, and what does an experiment test? |
-| [The papers](PAPER_SET.md) | Which paper shows what? |
+| [The papers](../paper/README.md) | Which paper shows what? |
 | [Common objections](COMMON_OBJECTIONS.md) | What does a critical physicist ask first? |
 | [Empirical status](EMPIRICAL_STATUS.md) | Which values are compared with measured data, and how far off are they? |
 | [Frozen prediction ladder](FROZEN_PREDICTION_LADDER.md) | Which targets were fixed and timestamped before their data? |
 | [Level 202 records](research/LSS202_DATA.md) | How do I get the records and check them? |
-| [Observables register](registers/README.md) | Which observed properties of our Universe are shown, and which premises do they wait on? |
 | [OpenWave guidelines](OPENWAVE_SUBMISSION_GUIDELINES.md) | How is a result prepared for the OpenWave comparison? |
 | [Style guide](policies/STYLE_GUIDE.md) | How do we write? |
 

@@ -1,7 +1,7 @@
 # Common objections
 
 Questions a critical physicist asks, with short answers. The [basis](BASIS.md)
-states the theory, and the [papers](PAPER_SET.md) hold the proofs.
+states the theory, and the [papers](../paper/README.md) hold the proofs.
 
 1. [Is this the claim that we live in a computer simulation?](#1-is-this-the-claim-that-we-live-in-a-computer-simulation)
 2. [Is this the only possible architecture?](#2-is-this-the-only-possible-architecture)

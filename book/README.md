@@ -49,9 +49,8 @@ report what such observers measure about order, range, clocks, gravity, charges 
 [Collider](https://ldc.floatingpragma.ai/v5/?mode=world) shows the same records as a world to look at.
 
 The papers keep apart what is proved, what is computed and what its makers supply. The law's
-[scorecard](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) lists which comparisons are still
-missing, and the [observables register](../docs/registers/OBSERVABLES.json) lists what the project
-reproduces. Statements about experience and ethics rest on further steps named in the last chapters.
+[scorecard](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) lists what the law meets, and the
+[basis](../docs/BASIS.md#open-premises) lists the premises that wait on a measurement. Statements about experience and ethics rest on further steps named in the last chapters.
 
 [Chapter 29](30-chapter-29.md#counting-the-sphere-from-inside) explains why the sphere has 202 splits:
 the band of galaxy distances and stellar ages that admits only that level, and what is measured first.
