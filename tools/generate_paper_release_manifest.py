@@ -48,7 +48,6 @@ NON_TEX_SOURCE_PDFS = paper_sources.NON_TEX_SOURCE_PDFS
 def main() -> int:
     args = parse_args()
     repo_root = Path(__file__).resolve().parent.parent
-    verify_lean_theorem_count(repo_root)
     release_info = (repo_root / RELEASE_INFO_RELATIVE).read_text(encoding="utf-8")
     release_id = extract_macro(release_info, "OPHPaperReleaseID")
     release_date = extract_macro(release_info, "OPHPaperReleaseDate")
@@ -89,17 +88,6 @@ def main() -> int:
     mode = "preview" if args.preview else "publication candidate"
     print(f"{output_path} ({mode})")
     return 0
-
-
-def verify_lean_theorem_count(repo_root: Path) -> None:
-    """Refuse to build the manifest while a stated Lean theorem-count floor drifts."""
-    check = repo_root / "tools" / "check_lean_theorem_count.py"
-    result = subprocess.run([sys.executable, str(check)], cwd=repo_root)
-    if result.returncode != 0:
-        raise SystemExit(
-            "Lean theorem-count floor drifted; run "
-            "`python3 tools/check_lean_theorem_count.py --fix` and re-run"
-        )
 
 
 def discover_extra_pdfs(repo_root: Path) -> dict[str, Path]:

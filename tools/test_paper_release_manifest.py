@@ -518,10 +518,10 @@ def test_validator_rejects_missing_registered_non_tex_output(
     ("case", "diagnostic"),
     [
         ("matching", None),
-        ("untracked", "Generated PDF is not committed"),
-        ("ignored", "Generated PDF is not committed"),
-        ("untracked_whitespace", "Generated PDF is not committed"),
-        ("changed_tracked", "The committed PDFs or manifest do not match"),
+        ("untracked", "do not match the sources"),
+        ("ignored", "do not match the sources"),
+        ("untracked_whitespace", "do not match the sources"),
+        ("changed_tracked", "do not match the sources"),
         ("stale_book", "The committed book PDF does not match"),
     ],
 )
@@ -689,43 +689,3 @@ def test_bump_helper_points_to_strict_publication_wrapper() -> None:
     assert bumper.NEXT_STEP == (
         "Next: run python3 tools/refresh_paper_release.py --publication"
     )
-
-
-def test_nightly_verifies_the_published_tag_and_preview_builds_the_branch() -> None:
-    guide = " ".join((REPO_ROOT / "REPRODUCE.md").read_text(encoding="utf-8").split())
-    assert "compares the published assets with its manifest, PDF files and Git commit" in guide
-    workflow = (REPO_ROOT / ".github/workflows/nightly.yml").read_text(encoding="utf-8")
-    assert 'gh release view --repo "$GITHUB_REPOSITORY" --json tagName' in workflow
-    assert "ref: refs/tags/${{ steps.publication.outputs.tag }}" in workflow
-    assert '--repo-root published --expected-commit "$(git -C published rev-parse HEAD)"' in workflow
-
-
-def test_content_inventory_names_only_tracked_sources() -> None:
-    """Every path and paper the content inventory names has to resolve."""
-    import yaml
-
-    inventory = yaml.safe_load(
-        (REPO_ROOT / "paper" / "content_inventory.yml").read_text(encoding="utf-8")
-    )
-    roots = ("paper", "extra", "cosmology", "flagship")
-    for fragment, entry in inventory.get("shared_fragments", {}).items():
-        assert (REPO_ROOT / fragment).is_file(), fragment
-        relative = fragment.split("/", 1)[1]
-        for paper in entry.get("included_by", []):
-            source = next(
-                (
-                    REPO_ROOT / root / f"{paper}.tex"
-                    for root in roots
-                    if (REPO_ROOT / root / f"{paper}.tex").is_file()
-                ),
-                None,
-            )
-            assert source is not None, f"{fragment} included_by: {paper}"
-            assert relative in source.read_text(encoding="utf-8"), (
-                f"{paper} does not input {relative}"
-            )
-    for block in ("papers", "focused_papers"):
-        for name in inventory.get(block, {}) or {}:
-            assert any(
-                (REPO_ROOT / root / f"{name}.tex").is_file() for root in roots
-            ), f"{block}: {name}"

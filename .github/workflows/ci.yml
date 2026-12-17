@@ -108,9 +108,10 @@ jobs:
           exit 1
       - name: Require committed PDFs to match the source rebuild
         run: |
-          if ! git diff --quiet -- paper flagship extra cosmology; then
+          changed="$(git status --porcelain --ignored -- 'paper/*.pdf' 'paper/*.json' 'flagship/*.pdf' 'extra/*.pdf' 'cosmology/*.pdf')"
+          if [ -n "$changed" ]; then
             echo "::error::The committed PDFs or the manifest do not match the sources. Run 'python3 tools/refresh_paper_release.py --preview', inspect the PDFs, then commit them."
-            git diff --stat -- paper flagship extra cosmology
+            echo "$changed"
             exit 1
           fi
           if ! cmp --silent "${RUNNER_TEMP}/book.pdf" book/reverse-engineering-reality-book.pdf; then
