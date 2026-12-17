@@ -10,6 +10,7 @@ from scipy.linalg import expm
 
 from ... import dynamics as v5
 from ...research.holography.receivers import glue
+from ..world.frames import admit
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -45,6 +46,7 @@ def registration():
     )
     links = {tuple(r["owners"]): r for r in json.loads(path.read_bytes())}
     records = {r["key"]: (r, x) for r, x in survey["report"]}
+    assert admit(records) == [r["versions"] for r, x in records.values()]
     paths = {}
     for name, sites in ROUTES.items():
         priority = []

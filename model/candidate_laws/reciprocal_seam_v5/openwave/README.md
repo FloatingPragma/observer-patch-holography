@@ -1,5 +1,9 @@
 # OpenWave in the v5 holographic reconstruction
 
+[Inside the holographic world](world/README.md) ·
+[Four contrasts on ten shared names](baryons/GUIDE.md) ·
+[All receiver records](world/views.json)
+
 The [seven receivers](../research/holography/receivers/README.md) can
 match the opening reports. They reconstruct each shared origin's arrival
 counts. A later question can distinguish two addresses that look identical
@@ -14,10 +18,14 @@ award marks under the [published tests](https://github.com/openwave-labs/openwav
   The tag is readable at every free stop in the prepared pair.
   [Tests on trees](row_04/TREES.md) cover 10,014 launches. Access to
   the preparation and detectors limits the [review](row_04/REVIEW.md).
-* [13–15 · Three tags](baryons/README.md). A transfer through observer 0
-  can retain three distinguishable tags. Test them after release,
-  compare with independent fragments and vary the aperture before
-  assigning a body, a charge profile or a rest energy.
+* [13 · Three signals](row_13/README.md). On the fully occupied guide
+  all four low motions retain three pair comparisons below the measured
+  split threshold. The [mobile trial](baryons/README.md) is a different
+  preparation with much weaker recovery.
+* [14–15 · Charge and energy](row_14/README.md). Each receiver
+  identifies the same positive centre and two negative shells of a
+  prepared neutral nine. The rim is positive. Two proposed energy
+  comparisons give opposite orders. The physical masses remain open.
 * [23 · Source and action](action/README.md). Two local probabilities
   constrain the electric term of the finite release action. The eighth
   reading at observer 0 distinguishes it from two competing prices.

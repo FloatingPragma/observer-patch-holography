@@ -2804,7 +2804,9 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/returns.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_returns.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/TREES.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/trees.json"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/trees.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
      ],
      "row_review": {
       "reading": "An early load report excludes replacements. A released colour remains recoverable at every visit and shows a coherence contrast.",
@@ -2944,20 +2946,27 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L115",
       "https://github.com/openwave-labs/openwave/blob/a592cc61258c1f786aa7d8ceec5b17746bc5de3f/MODELS.md"
      ],
-     "status": "open",
-     "note": "At count eight, three tags transfer. Fewer than 40% of these transfers retain the tags a period later. Identify the constituents and bound breakup under free release.",
+     "status": "partial",
+     "note": "Three paired signals persist above 59.8% on four prepared motions below the tested split threshold. Identify quark constituents and establish a physical breakup energy.",
      "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/REVIEW.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/embedding.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/lines.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/lines.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/test_lines.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/crossing.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/crossing.json",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_crossing.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/TREES.md"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/GUIDE.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/guide.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/ruler.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
      ],
      "row_review": {
-      "reading": "At count eight, three tags transfer. Fewer than 40% of these transfers retain the tags a period later.",
-      "limit": "Identify the constituents and bound breakup under free release.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
-      "expected_mark": "🚧"
+      "reading": "Three paired signals persist above 59.8% on four prepared motions below the tested split threshold.",
+      "limit": "Identify quark constituents and establish a physical breakup energy.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/REVIEW.md",
+      "expected_mark": "⚠️"
      }
     },
     {
@@ -2970,20 +2979,27 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L116"
      ],
-     "status": "open",
-     "note": "The neutral preparation changes its central charge sign during release and when the aperture changes. Resolve a persistent radial profile and mass order on the same bodies.",
+     "status": "partial",
+     "note": "All seven receivers recover a positive centre and two negative shells on a held neutral nine. The rim is positive. Identify the bodies and measure the mass ordering independently.",
      "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/REVIEW.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/profile.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/profile.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_profile.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/crossing.json",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_crossing.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/survey.json"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/shells.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/GUIDE.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/guide.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/ruler.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
      ],
      "row_review": {
-      "reading": "The neutral preparation changes its central charge sign during release and when the aperture changes.",
-      "limit": "Resolve a persistent radial profile and mass order on the same bodies.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
-      "expected_mark": "🚧"
+      "reading": "All seven receivers recover a positive centre and two negative shells on a held neutral nine. The rim is positive.",
+      "limit": "Identify the bodies and measure the mass ordering independently.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/REVIEW.md",
+      "expected_mark": "⚠️"
      }
     },
     {
@@ -2998,18 +3014,21 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L117"
      ],
      "status": "open",
-     "note": "The two prepared inventories have the same total contents. Local prices leave the mobile energy difference ambiguous. Predict both rest energies on one independent scale.",
+     "note": "On the same guide, the duration price and short phase give opposite orderings. Predict both rest energies on one independent scale.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/crossing.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_crossing.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/action/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/README.md"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/profile.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/REVIEW.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md"
      ],
      "row_review": {
-      "reading": "The two prepared inventories have the same total contents. Local prices leave the mobile energy difference ambiguous.",
+      "reading": "On the same guide, the duration price and short phase give opposite orderings.",
       "limit": "Predict both rest energies on one independent scale.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md",
       "expected_mark": "🚧"
      }
     },
@@ -3081,7 +3100,9 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/README.md",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
      ],
      "row_review": {
       "reading": "A local source predicts message availability. The panel gives no excess attraction profile.",
@@ -3152,7 +3173,9 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/action/strict_price.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_strict_price.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/readings.json"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/readings.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
      ],
      "row_review": {
       "reading": "Two charge frequencies predict a third on a different contact. The calibrated link price is fixed.",
@@ -3209,7 +3232,9 @@
       "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/Boundary.lean",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/Seat.lean",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
      ],
      "row_review": {
       "reading": "A source changes access to a detector. The conditional clock and angular readings stay fixed.",
@@ -3238,7 +3263,9 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/Replies.lean",
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/Ratio.lean",
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/Six.lean",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md"
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
      ],
      "row_review": {
       "reading": "Both ends agree on 105 local distances. Electric changes affect reply rates without shifting onset on two guides.",
@@ -3264,7 +3291,9 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/ClockBounds.lean"
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/ClockBounds.lean",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
      ],
      "row_review": {
       "reading": "The local return ruler distinguishes addresses pooled by receipt counts. Neither gives a measured horizon scale.",
@@ -3307,7 +3336,9 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/README.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/wave.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/wave.json",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/test_wave.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/test_wave.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
      ],
      "row_review": {
       "reading": "One receiver resolves a gap and signed waves. Squared frequencies match within 0.026% at small gradients and miss by over 0.48% farther out.",

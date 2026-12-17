@@ -10,6 +10,7 @@ from scipy.linalg import expm
 
 from ... import dynamics as v
 from ...research.holography.receivers import glue, stream
+from ..world.frames import admit
 
 OUT = Path(__file__).with_suffix(".json")
 PATH = [
@@ -34,6 +35,7 @@ def registration():
     assert table["manifest_sha256"] == stream.PIN and table["central_sha256"] == sha
     records = {r["key"]: (r["versions"], x) for r, x in table["report"]}
     versions, points = map(np.array, zip(*(records[h] for h in PATH), strict=True))
+    np.testing.assert_array_equal(versions, admit(PATH))
     np.testing.assert_array_equal(
         abs(points[:, None] - glue.ORIGINS).max(axis=2), versions
     )

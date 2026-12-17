@@ -10,6 +10,7 @@ import numpy as np
 
 from ... import dynamics as v
 from ...research.holography.receivers import glue, stream
+from ..world.frames import admit
 
 OUT = Path(__file__).with_suffix(".json")
 PARK, *PATH = [
@@ -34,6 +35,7 @@ def panel():
     external = [PARK, *PATH]
     observed = {row["key"]: (row["versions"], point) for row, point in stops["report"]}
     versions, points = map(np.array, zip(*(observed[x] for x in external), strict=True))
+    np.testing.assert_array_equal(versions, admit(external))
     np.testing.assert_array_equal(
         abs(points[:, None, :] - glue.ORIGINS).max(axis=2), versions
     )

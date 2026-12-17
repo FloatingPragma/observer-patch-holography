@@ -12,6 +12,7 @@ from ... import dynamics as v5
 from ...research.holography.receivers import assess, glue, stream
 from ..echo import pilot
 from ..row_04.panel import ranks
+from ..world.frames import admit
 
 HERE = Path(__file__).resolve().parent
 PATH = (
@@ -64,6 +65,7 @@ def registration():
     assert data["join_pin"] == assess.HASH
     rows = data["records"]
     assert tuple(r["key"] for r in rows) == PATH
+    counts = admit(PATH)
     v = np.frombuffer(b"".join(bytes.fromhex(r["report"]) for r in rows), stream.ROW)
     lead = [(1 + i) // 2 for i in stream.decode(v)[:3]]
     signs = glue.signs((v["reports"] >> 10) & 3, (v["reports"] >> 14) & 3)
@@ -71,6 +73,7 @@ def registration():
     jj = {}
     for i, rec in enumerate(rows):
         home = assess.record(v[i])
+        assert home["versions"] == counts[i]
         b = bytes.fromhex(rec["row24"])
         assert (home["key"], home["load"]) == (PATH[i], b[0])
         assert np.array_equal(home["versions"], abs(glue.ORIGINS - x[:, i]).max(axis=1))

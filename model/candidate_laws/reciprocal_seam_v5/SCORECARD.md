@@ -114,7 +114,7 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137) · [MODELS.md L426-L468](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L426-L468)
 
-**Reciprocal Seam v5** · 10 of 31 assessed · 2 partial, 8 open.
+**Reciprocal Seam v5** · 10 of 31 assessed · 4 partial, 6 open.
 
 ### PARTICLE - ELECTRON
 
@@ -137,9 +137,9 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
 | [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
 | [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) |  |
-| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Open**. At count eight, three tags transfer. Fewer than 40% of these transfers retain the tags a period later. Identify the constituents and bound breakup under free release. [Evidence](openwave/baryons/README.md) · Expected 🚧 |
-| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Open**. The neutral preparation changes its central charge sign during release and when the aperture changes. Resolve a persistent radial profile and mass order on the same bodies. [Evidence](openwave/baryons/README.md) · Expected 🚧 |
-| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. The two prepared inventories have the same total contents. Local prices leave the mobile energy difference ambiguous. Predict both rest energies on one independent scale. [Evidence](openwave/baryons/README.md) · Expected 🚧 |
+| [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Three paired signals persist above 59.8% on four prepared motions below the tested split threshold. Identify quark constituents and establish a physical breakup energy. [Evidence](openwave/row_13/REVIEW.md) · Expected ⚠️ |
+| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. All seven receivers recover a positive centre and two negative shells on a held neutral nine. The rim is positive. Identify the bodies and measure the mass ordering independently. [Evidence](openwave/row_14/REVIEW.md) · Expected ⚠️ |
+| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. On the same guide, the duration price and short phase give opposite orderings. Predict both rest energies on one independent scale. [Evidence](openwave/row_14/README.md) · Expected 🚧 |
 | [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
 | [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) |  |
 | [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) |  |

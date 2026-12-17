@@ -8,6 +8,7 @@ from pathlib import Path
 import numpy as np
 
 from ...research.holography.receivers import assess, stream
+from ..world.frames import admit
 
 HERE = Path(__file__).resolve().parent
 PANEL = HERE / "panel.json"
@@ -94,6 +95,7 @@ def read_panel():
     run = json.loads(manifest)
     assert (run["seed"], run["shot"]) == (2026120202, 0)
     homes = {int(k): v for k, v in data["homes"].items()}
+    shared = dict(zip(homes, admit(homes), strict=True))
     for k, rec in homes.items():
         rec["row"] = bytes.fromhex(rec["row24"])
         rec["v"] = bytes.fromhex(rec["visits"])
@@ -119,6 +121,7 @@ def read_panel():
         r = assess.record(np.frombuffer(bytes.fromhex(raw), stream.ROW)[0])
         assert int(name) == r["key"] and r["load"] == homes[int(name)]["row"][0]
         first[int(name)] = r["versions"]
+        assert shared[int(name)] == r["versions"]
     return homes, ordered, first
 
 

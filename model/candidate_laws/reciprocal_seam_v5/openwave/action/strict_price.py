@@ -10,6 +10,7 @@ from pathlib import Path
 import numpy as np
 
 from ... import dynamics as law
+from ..world.frames import admit
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "strict_price.json"
@@ -20,6 +21,7 @@ STOPS = (1, 2, 4, 8)
 
 
 def registration():
+    admit(ROUTE)
     base = HERE.parents[1] / "cloud/receipts/level202-r13952"
     manifest = (base / "manifest.json").read_bytes()
     assert sha256(manifest).hexdigest() == PIN
