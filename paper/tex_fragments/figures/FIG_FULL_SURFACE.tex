@@ -1,0 +1,46 @@
+% The full surface. Both sheets have the same content (pi*2^2): the bowl is a hemisphere of radius sqrt(2),
+% so its content 2*pi*2 equals the disc's, and the rings on both sheets enclose the same content.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\def\tilt{0.3}\def\rs{1.41421}
+% flat disc
+\begin{scope}
+  \filldraw[fill=ophlight,draw=none] (0,0) ellipse (2 and 0.6);
+  \foreach \r in {0.667,1.333} \draw[ophgrey!55,line width=0.4pt] (0,0) ellipse [x radius=\r, y radius=\r*\tilt];
+  \foreach \a in {0,30,...,150} \draw[ophgrey!55,line width=0.4pt] ({2*cos(\a)},{0.6*sin(\a)}) -- ({-2*cos(\a)},{-0.6*sin(\a)});
+  \foreach \p in {{(-0.08,-0.44)},{(1.55,-0.18)},{(-0.31,0.02)},{(-1.07,-0.44)},{(1.34,0.35)},{(0.03,0.38)},{(-1.23,-0.18)},{(0.85,-0.15)},{(1.28,-0.40)},{(-0.53,0.50)},{(0.65,0.08)},{(-1.67,0.06)}} \fill[ophnative] \p circle (1.6pt);
+  \draw[ophdeclared,line width=1.5pt] (0,0) ellipse (2 and 0.6);
+  \node[oph label,text=ophdeclared] at (0,0.92) {the boundary is full};
+  \node[oph label] at (0,-1.02) {flat inside};
+\end{scope}
+\draw[oph arrow,line width=0.9pt] (2.45,0) -- node[oph label,above=1pt] {more entropy} node[oph label,below=1pt] {same volume} (4.55,0);
+% bowl of the same content
+\begin{scope}[shift={(6.4,0.35)}]
+  \filldraw[fill=ophlight,draw=black!75,line width=0.6pt] (-\rs,0) arc[start angle=180,end angle=360,radius=\rs] -- cycle;
+  \filldraw[fill=ophlight,draw=none] (0,0) ellipse [x radius=\rs, y radius=\rs*\tilt];
+  \foreach \p in {27.27,56.25}
+    \draw[ophgrey!55,line width=0.4pt] (0,{-0.954*\rs*cos(\p)}) ellipse [x radius={\rs*sin(\p)}, y radius={\tilt*\rs*sin(\p)}];
+  \foreach \a in {0,30,...,330}
+    \draw[ophgrey!55,line width=0.4pt] plot[domain=0:90,samples=19]
+      ({\rs*sin(\x)*cos(\a)},{\rs*(\tilt*sin(\x)*sin(\a)-0.954*cos(\x))});
+  \foreach \p in {{(-0.96,-0.95)},{(1.22,-0.39)},{(1.38,-0.15)},{(0.74,-0.80)},{(0.06,-1.40)},{(-0.91,-1.07)},{(0.73,-1.20)},{(0.03,-1.36)},{(1.30,-0.41)},{(-0.62,-0.71)},{(0.19,-1.09)},{(-0.30,-1.10)},{(1.09,-0.82)},{(-0.46,-0.38)},{(0.43,-0.72)},{(0.30,-1.13)},{(1.29,-0.55)},{(0.69,-1.10)},{(-1.37,-0.29)},{(0.09,-0.55)},{(-0.99,-0.66)},{(-0.33,-1.31)},{(0.93,-0.07)},{(0.39,-1.35)},{(-1.34,-0.09)},{(1.04,-0.93)},{(-0.97,-0.53)},{(-0.46,-0.82)},{(-0.29,-1.22)},{(-0.62,-1.18)},{(-1.16,-0.81)},{(0.62,-0.15)},{(-1.17,-0.63)},{(-1.18,-0.20)}} \fill[ophnative] \p circle (1.6pt);
+  \draw[ophdeclared,line width=1.5pt] (0,0) ellipse [x radius=\rs, y radius=\rs*\tilt];
+  \node[oph label,text=ophdeclared] at (0,0.72) {less boundary};
+  \node[oph label] at (0,-1.72) {curved inside};
+\end{scope}
+% the budget
+\begin{scope}[shift={(9.3,-1.15)}]
+  \draw[ophgrey,line width=0.6pt] (-0.15,0) -- (3.35,0);
+  \filldraw[fill=ophnative!25,draw=ophnative] (0.05,0) rectangle (1.25,0.7);
+  \filldraw[fill=ophdeclared!25,draw=ophdeclared] (0.05,0.7) rectangle (1.25,2.4);
+  \filldraw[fill=ophnative!25,draw=ophnative] (1.95,0) rectangle (3.15,1.2);
+  \filldraw[fill=ophdeclared!25,draw=ophdeclared] (1.95,1.2) rectangle (3.15,2.4);
+  \draw[ophgrey,densely dashed] (-0.15,2.4) -- (3.35,2.4);
+  \node[oph label] at (1.6,2.62) {what the ball can hold};
+  \node[font=\scriptsize] at (0.65,0.35) {inside};
+  \node[font=\scriptsize] at (2.55,0.6) {inside};
+  \node[font=\scriptsize] at (0.65,1.55) {surface};
+  \node[font=\scriptsize] at (2.55,1.8) {surface};
+  \node[oph label] at (0.65,-0.25) {before};
+  \node[oph label] at (2.55,-0.25) {after};
+\end{scope}
+\end{tikzpicture}
