@@ -1,3 +1,4 @@
+import json
 from math import exp, log, pi, sqrt
 
 import numpy as np
@@ -8,7 +9,7 @@ from scipy.integrate import quad
 
 
 def test_replay():
-    assert n.render() == (n.HERE / "readings.json").read_text()
+    assert json.loads(n.render()) == json.loads((n.HERE / "readings.json").read_text())
 
 
 def test_sky_intervals():

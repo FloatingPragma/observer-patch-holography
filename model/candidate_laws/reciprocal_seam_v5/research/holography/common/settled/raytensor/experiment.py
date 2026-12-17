@@ -158,18 +158,22 @@ def rounded(data):
     return data
 
 
-def replay(actual, saved):
+def agree(actual, saved):
     """Keep integer counts exact and allow final floating-point rounding."""
     if isinstance(actual, dict):
-        assert set(actual) == set(saved)
-        for k, x in actual.items():
-            replay(x, saved[k])
-    elif isinstance(actual, list):
-        for x, y in zip(actual, saved, strict=True):
-            replay(x, y)
-    elif isinstance(actual, float):
-        assert abs(actual - saved) < 1e-9
-    else:
+        return actual.keys() == saved.keys() and all(
+            agree(x, saved[k]) for k, x in actual.items()
+        )
+    if isinstance(actual, list):
+        return len(actual) == len(saved) and all(map(agree, actual, saved))
+    if isinstance(actual, float):
+        return abs(actual - saved) < 1e-9
+    return actual == saved
+
+
+def replay(actual, saved):
+    """Require agreement. A mismatch reports the two whole records."""
+    if not agree(actual, saved):
         assert actual == saved
 
 

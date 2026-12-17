@@ -16,7 +16,7 @@ def receipt():
 
 
 def test_replay():
-    assert w.render() == (w.HERE / "readings.json").read_text()
+    assert json.loads(w.render()) == receipt()
 
 
 def test_local_flux_on_every_transition():

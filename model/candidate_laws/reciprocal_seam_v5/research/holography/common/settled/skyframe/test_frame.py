@@ -65,8 +65,8 @@ def test_replay():
             assert c["sample"]["max_null_product_error"] < 0.004
             assert c["sample"]["max_radius_error"] < 0.01
         t = b["clock"]
-        for arm in ("baseline", "observer_DB", "accepted_only"):
-            assert t[arm]["ticks"] == o["clock"][arm]["ticks"]
+        arms = ("baseline", "observer_DB", "accepted_only")
+        assert [t[a]["ticks"] for a in arms] == [o["clock"][a]["ticks"] for a in arms]
         assert abs(t["predicted_lapse"] - t["observer_DB"]["lapse"]) < 0.01
         assert abs(t["predicted_lapse"] - t["accepted_only"]["lapse"]) > 0.15
         mirror = b["mirror_clock"]

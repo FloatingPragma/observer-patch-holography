@@ -16,7 +16,11 @@ def receipt():
 
 def test_same_word_in_every_ball():
     d = receipt()
-    assert_same(o.run(), d)
+    # The digest of the drawn tickets is compared after the numbers of the record.
+    out = o.run()
+    tickets = [x.pop("ticket_table_sha256") for x in (out, d)]
+    assert_same(out, d)
+    assert tickets[0] == tickets[1]
     assert len(d["inclusions"]) == 24
     words = np.array(
         [0] + [o.pack(i, j, x) for i in (0, 1) for j in range(o.T) for x in range(3)]

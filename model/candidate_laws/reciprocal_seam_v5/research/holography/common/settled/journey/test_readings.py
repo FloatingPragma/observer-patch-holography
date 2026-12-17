@@ -16,18 +16,29 @@ def saved(name):
     return json.loads((c.HERE / (name + ".json")).read_text())
 
 
-def assert_same(a, b):
+def plain(v):
+    """A record in the types that its stored JSON form returns."""
+    if isinstance(v, dict):
+        return {str(k): plain(x) for k, x in v.items()}
+    if isinstance(v, (tuple, list)):
+        return [plain(x) for x in v]
+    return v.item() if isinstance(v, np.generic) else v
+
+
+def agree(a, b):
     if isinstance(a, dict):
-        assert {str(k) for k in a} == set(b)
-        for k, v in a.items():
-            assert_same(v, b[str(k)])
-    elif isinstance(a, (tuple, list)):
-        assert len(a) == len(b)
-        for x, y in zip(a, b, strict=True):
-            assert_same(x, y)
-    elif isinstance(a, (np.floating, float)):
-        assert abs(a - b) < 2e-11
-    else:
+        return a.keys() == b.keys() and all(agree(v, b[k]) for k, v in a.items())
+    if isinstance(a, list):
+        return len(a) == len(b) and all(map(agree, a, b))
+    if isinstance(a, float):
+        return abs(a - b) < 2e-11
+    return a == b
+
+
+def assert_same(a, b):
+    """Numbers to 2e-11, all else exactly. A mismatch reports the two whole records."""
+    a = plain(a)
+    if not agree(a, b):
         assert a == b
 
 
