@@ -11,6 +11,8 @@ The common input is [Reciprocal Seam v5](../../../../SPEC.md) job `20261216-v5-r
 * **2a.** [Ten calibrated settings](skyboost/README.md) reach a [paired action](skysource/BOOSTED.md). Moving the [reference](skycurrent/README.md) changes the inferred stress. The [eight-home experiment](scatter/README.md) supplies a radial distribution from local contact choices, with the same limit for alternative source tags.
 * **2b.** The [tilted surveys](scopes/VIEWS.md) fit in a single calibrated patch and the [cone comparison](skyframe/README.md) checks angular transformations. The [two-reception delay](skyframe/DELAY.md) includes retries. A [phase test](skyframe/TRANSFER.md) excludes the tested identification of modular duration with the closed transfer. Common physical events and local stress on calibrated clocks remain necessary.
 
+**A localized test.** [At unchanged total action](scatter/REDISTRIBUTION.md), clock comparisons distinguish which radius received a larger share. [The new entropy implication](scatter/SPLIT.md) predicts a normalized area slope of −.182651 if it measures the same region with the same calibration. A pooled receiver with a fixed incident rim cannot detect this difference. [Two radial lengths](scatter/CUTS.md) would test the area variation independently on the two-shell hypothesis.
+
 ## A fixed receiver on the holographic reconstruction
 
 [Measurements and bounds](sky/README.md) · [Fixed first variation](sky/TANGENT.md) · [Einstein implication](sky/STATIONARITY.md) · [Attraction](../../../../openwave/row_26/README.md) · [Light and clocks](../../../../openwave/row_27/README.md)

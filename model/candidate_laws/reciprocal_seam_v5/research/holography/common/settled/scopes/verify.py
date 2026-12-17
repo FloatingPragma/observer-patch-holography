@@ -23,6 +23,7 @@ def run():
             body(Path(__file__).with_name("Overlap.lean")),
             body(Path(__file__).with_name("Four.lean")),
             body(Path(__file__).parent.parent / "scatter/Modular.lean"),
+            body(Path(__file__).parent.parent / "scatter/Split.lean"),
         ]
     )
     with tempfile.TemporaryDirectory() as temp:

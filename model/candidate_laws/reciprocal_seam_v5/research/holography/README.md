@@ -8,6 +8,8 @@ The evidence is one recorded primary pass of Reciprocal Seam v5, job `20261216-v
 
 ## Entropy and the measured volume response
 
+**[Where did the same total action go?](common/settled/scatter/REDISTRIBUTION.md)** The local clock comparison resolves a transfer that the pooled receiver misses. [Two shell comparisons](common/settled/scatter/CUTS.md) would fix the corresponding curvature changes. [The Lean proof](common/settled/scatter/Split.lean) leaves the physical area, clock and source identifications explicit.
+
 **[A clock on the delivered signal](common/settled/scatter/ECHO.md).** Two contact exposures realize a modular step on three distinguishable alternatives. Retaining each active label gives the predicted radial action slope. [An independent detector](common/settled/scatter/LOAD.md) can read its transfer. The proper-time interpretation and the [frame-dependent energy test](common/settled/scatter/FRAMES.md) remain essential.
 
 **[What makes the observer's metric de Sitter?](common/settled/scopes/OVERLAP.md)** A measured exchange chord supplies a round ruler. If the same lengths and clock offsets agree on three overlapping survey rims, three shared depths force the de Sitter coefficients. [Four planes through a shared event](common/settled/scopes/FOUR.md) determine all ten metric components even without a symmetry assumption. [The Einstein implication](common/settled/scopes/README.md) needs an open region, matching proper clocks and the local stress of the same source. The [held area experiment](common/settled/scopes/HELD.md) tests the calibrated homogeneous variation.

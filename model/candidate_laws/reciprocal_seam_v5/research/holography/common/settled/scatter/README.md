@@ -8,6 +8,8 @@
 
 **Follow-up measurements.** [The same delivered neutral](DELIVERY.md) carries a late action reading and angular signs. A [separate load](LOAD.md) resolves action transfer. The [three-level code](ECHO.md) realizes a modular step with the same exposure on every completed word, while the [phase check](CLOCK.md) and [frame test](FRAMES.md) constrain the physical interpretation.
 
+**A controlled redistribution.** [Three routes](RADII.md) match the cost and all visit counts for the diagonal inputs. A [fixed public register](SPLIT.md) uses the local clock calibration to distinguish two of them at unchanged total incidence. [The experiment](REDISTRIBUTION.md) records .12647 nats per unit transfer against .12665 predicted. Pooling the clocks erases it. [Two radial intervals](CUTS.md) would independently test the geometry with two known shells.
+
 ## Which records are compared?
 
 Use [Holographic World, fork 204](../sky/METRIC.md), Reciprocal Seam v5 job `20261216-v5-r13952-02`, seed 2026120202, Level 202 shot 0. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The checked [111-home extract](../returns/sites.json) has SHA-256 `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. The seven opening views identify the original six homes. The extra addresses and fields are checked by [reciprocal records](../ports/channel.py). The archive gives a D outcome. All repetitions are simulated follow-ups using the [release law](../../../../../SPEC.md#release-and-detection).
