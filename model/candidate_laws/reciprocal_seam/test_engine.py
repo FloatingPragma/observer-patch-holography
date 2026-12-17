@@ -90,12 +90,12 @@ class VersionedJournalTest(TestCase):
 
 
 class DefaultRunTest(TestCase):
-    def test_the_main_candidate_is_compared_with_its_stored_complete_sphere(self):
+    def test_the_v3_candidate_is_compared_with_its_stored_complete_sphere(self):
         from model.executable_model import laws
         from .coupled.native import PILOT_SEED
         from .runner import compare_with_stored, stored_run
 
-        self.assertEqual(laws.main_candidate(), "reciprocal_seam")
+        self.assertEqual(laws.main_candidate(), "reciprocal_seam_v5")
         run = stored_run(2, PILOT_SEED)
         self.assertEqual(run["archive"], "level2-seed2026120113.npz")
         self.assertIsNone(stored_run(2, PILOT_SEED + 1))

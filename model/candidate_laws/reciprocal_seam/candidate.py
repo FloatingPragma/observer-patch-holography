@@ -6,8 +6,8 @@ from .evidence import JOINT, PREMISES
 
 
 NAME = 'reciprocal_seam'
-TITLE = 'Reciprocal Seam'
-ROLE = 'main'
+TITLE = 'Reciprocal Seam v3'
+ROLE = 'experimental'
 SUMMARY = ('Reciprocal Seam writes the material repair and its electric current on the same seam. '
            'Observers complete numbered histories from mutually enrolled neighbors’ prior readings.')
 LABELLING = CELL_SEAMS

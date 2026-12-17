@@ -11,10 +11,10 @@ from .dynamics import release, seam_kraus, visit, write
 
 __all__ = ["NAME", "release", "seam_kraus", "visit", "write"]
 
-TITLE = "Reciprocal Seam v5"
-ROLE = "experimental"
+TITLE = "Reciprocal Seam"
+ROLE = "main"
 SUMMARY = (
-    "The lead research candidate records both incoming loads and a fair placement on each odd total. "
+    "The reciprocal seam law records both incoming loads and a fair placement on each odd total. "
     "A charged exchange changes the measured link. One pass can leave strict repairs available."
 )
 LABELLING = CELL_SEAMS

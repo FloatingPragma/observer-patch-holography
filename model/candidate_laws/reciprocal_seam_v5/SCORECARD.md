@@ -1,4 +1,4 @@
-# Reciprocal Seam v5 scorecard
+# Reciprocal Seam scorecard
 
 [Law overview](README.md) · [Shared template](../../evaluation/SCORECARD.md) · [Candidate index](../CANDIDATE.md)
 
@@ -112,7 +112,7 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137) · [MODELS.md L426-L468](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L426-L468)
 
-**Reciprocal Seam v5** · 1 demonstrated, 5 partial, 25 open of 31.
+**Reciprocal Seam** · 1 demonstrated, 5 partial, 25 open of 31.
 
 Local forecast for OpenWave · 1 full (✅), 3 partial (⚠️), 27 uncredited (🚧). Only OpenWave maintainers award marks.
 

@@ -1,4 +1,4 @@
-# Reciprocal Seam scorecard
+# Reciprocal Seam v3 scorecard
 
 [Law overview](README.md) · [Shared template](../../evaluation/SCORECARD.md) · [Candidate index](../CANDIDATE.md)
 
@@ -110,7 +110,7 @@ The [official M10 column](https://github.com/openwave-labs/openwave/blob/97a9d53
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137) · [MODELS.md L426-L468](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L426-L468)
 
-**Reciprocal Seam** · 1 demonstrated, 12 partial, 18 open of 31.
+**Reciprocal Seam v3** · 1 demonstrated, 12 partial, 18 open of 31.
 
 ### PARTICLE - ELECTRON
 
@@ -181,7 +181,7 @@ Count six quark flavours, three charged leptons, three active neutrino flavour c
 
 Sources · [contents_listings.html](https://pdg.lbl.gov/2026/listings/contents_listings.html) · [deriving_the_particle_zoo_from_observer_consistency.tex](../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex) · [PROOF.md](../../../code/defect_particle_classes/PROOF.md) · [physical_identification_registry.json](../../../claims/physical_identification_registry.json) · [README.md](../../experiments/interval_echo_defect_catalogue/particle_search/README.md) · [README.md](../../experiments/mamenas_visser_defect_catalogue/particle_search/README.md)
 
-**Reciprocal Seam** · 17 open of 17.
+**Reciprocal Seam v3** · 17 open of 17.
 
 ### Quarks
 
