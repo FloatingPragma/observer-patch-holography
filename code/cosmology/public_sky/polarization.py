@@ -1,6 +1,7 @@
 """Test the signs in Planck Plik-lite TE after fitting one gain on TT and EE."""
 
 from hashlib import sha256
+from pathlib import Path
 import json
 
 import numpy as np
@@ -9,7 +10,7 @@ from scipy.linalg import cho_factor, cho_solve
 from posteriors import HERE, ROOT, targets
 
 ARCHIVE = HERE.parent / "cold_acoustic_polarization/plik_lite.npz"
-PREDICTIONS = ROOT / "model/candidate_laws/reciprocal_seam/cosmology/late-sky-comparison.json"
+PREDICTIONS = Path(__file__).resolve().parent / "late-sky-comparison.json"
 LABELS = ("lcdm_control", "conditional_oph_tilt")
 WINDOWS = ((120, 170), (270, 330), (400, 480), (730, 810), (1000, 1100))
 
