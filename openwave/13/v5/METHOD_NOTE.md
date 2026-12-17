@@ -46,7 +46,11 @@ $3W^T C W=W^T P W$. A separate adjacency flag depends only on layout,
 so the same identity holds with it. This explains why the lower bound
 for three direct matches is one third of the bound for the signs.
 
-For an input supported wholly on two alternating colour triples, weight
+Order the six positive readings along the guide at the chosen stop.
+Use alternating colour triples on ranks 123 and 456 at every layout.
+Allowing coherent sums over all partitions would span the whole signed
+sector. The bound below uses only this specified division.
+For an input supported wholly on these two triples, weight
 on a given low line is at most that line's split probability $s_i$ by
 Cauchy–Schwarz. With the other lines above 4.55, the mean is bounded
 below by $4.55-\sum_{i=1}^8 (4.55-f_i)s_i$, above 4.42 after allowances.

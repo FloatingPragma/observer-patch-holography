@@ -28,7 +28,7 @@ The count refers to terms in this factorization. The same means can be
 formed from the nine laboratory Pauli-pair readings in each sector on
 separately prepared copies, with the event weighted by its recorded parity.
 Equivalently the complete timestamp tomography of the same source determines
-each block expectation. [Native analyzers](../../../../../model/experiments/interval_echo_einstein_station/collar_pairing/phase_geometry/README.md) · [Complete timestamp tomography](../reuse/README.md)
+each block expectation. [Native analyzers](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/experiments/interval_echo_einstein_station/collar_pairing/phase_geometry/README.md) · [Complete timestamp tomography](../reuse/README.md)
 
 Let $U_{ij}=\sigma_i\otimes\sigma_j/2$, with $i,j\in\{x,y,z\}$.
 These nine matrices are orthonormal in Hilbert–Schmidt norm and have zero

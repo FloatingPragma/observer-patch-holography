@@ -180,7 +180,7 @@ checks do not promote an experimental or physical claim.
 
 ## One normal form for the finite A3 objective
 
-The existing [A3 specification](../../docs/AXIOM_REFERENCE.md) supplies fixed
+The existing [A3 specification](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/docs/AXIOM_REFERENCE.md) supplies fixed
 positive weights `w_P`, local states `rho_P`, references `tau_P`, a compatible
 feasible family K, and declared local traces. Set `W=sum_P w_P`, `p_P=w_P/W`,
 and form the labelled direct sums

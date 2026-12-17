@@ -1,0 +1,71 @@
+{
+  "scope": "Synthetic. First 64 radar.json increments only.",
+  "panels": 32,
+  "interval_unit": "1e-9 radar units, rounded out",
+  "order": [
+    "AB quadratic minus measured",
+    "BC measured minus quadratic"
+  ],
+  "intervals": {
+    "flat": [
+      [
+        -23305,
+        23308
+      ],
+      [
+        -23308,
+        23305
+      ]
+    ],
+    "uniform": [
+      [
+        -24117,
+        23698
+      ],
+      [
+        -24015,
+        24432
+      ]
+    ],
+    "extended": [
+      [
+        -26193,
+        25809
+      ],
+      [
+        -26661,
+        27034
+      ]
+    ],
+    "compact": [
+      [
+        176738,
+        236909
+      ],
+      [
+        127875,
+        185151
+      ]
+    ],
+    "mixed": [
+      [
+        194437,
+        261572
+      ],
+      [
+        145527,
+        211589
+      ]
+    ],
+    "opposite": [
+      [
+        -62102,
+        -13196
+      ],
+      [
+        -56648,
+        -5512
+      ]
+    ]
+  }
+}

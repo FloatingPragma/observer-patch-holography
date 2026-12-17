@@ -2,7 +2,7 @@
 
 Observers can predict two material images from the **complete clock record** on the same 80-cell source. Keeping twelve mean ranges loses source information: two positive stocks agree on every mean but differ by about **0.000100** in a return-time probability and **0.000142** in a transmitted pixel. Retaining 31 existing timestamp bins resolves that ambiguity and predicts all 25 pixels for both probe charges. The image and clock laws come from separate native propagation calculations. Identifying these records with proper curvature, conserved regional stress and a physical Newton coupling requires additional evidence.
 
-[Computed laws and complete synthetic counts](results.json) · [Finite calibration and identifiability proofs](../../../Lean/ObserverPatchHolography/EinsteinBranch/NativeCommonGeometry.lean) · [Code and replay](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/native_common_geometry/measure.py)
+[Computed laws and complete synthetic counts](results.json) · [Finite calibration and identifiability proofs](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/Lean/ObserverPatchHolography/EinsteinBranch/NativeCommonGeometry.lean) · [Code and replay](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/native_common_geometry/measure.py)
 
 ## Source and instruments
 

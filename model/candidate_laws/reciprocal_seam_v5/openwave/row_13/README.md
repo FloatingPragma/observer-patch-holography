@@ -8,6 +8,15 @@
 
 [Independent review](REVIEW.md) · [Official holographic reconstruction](../world/README.md)
 
+[Meetings after any delay](RANK_MEETING.md) · With the tenth home
+released, one terminal report tests whether two ordered triples stay
+apart. Even arbitrary colour entanglement cannot maintain a permanent
+spacer on this finite guide.
+
+[A two-holder test at any stop](GAP_ESCAPE.md) · Releasing the
+companion excludes complete separation into two neutral quartets with
+both uppers between them, even for entangled fragments on these lines.
+
 **2a · A terminal prediction at any chosen age.** On four calibrated
 motions the three pairs of positive ranks answer even together on
 more than **59.8%** of releases. The last two holders can also test

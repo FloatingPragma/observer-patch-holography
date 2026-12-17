@@ -15,7 +15,7 @@ The receiver pre-runs two full marker strokes. Its neighbor pre-runs three flips
 | 20 | 5, 7, 9, 11 | 7, 9, 11, 13 | 5, 6, 7, 8 | y = x/2 + 3/2 |
 | 80 and 320 | 8, 10, 12, 14 | 10, 14, 18, 22 | 7, 9, 11, 13 | y = x/2 + 2 |
 
-Both further crest readings agree exactly. Parking one interval between successive right-hand flips after the second crest lowers the final reading by one on all boards. On 20 cells the third crest falls before the end of that interval. Fitting all quiet and bright appointments to the same line would mix the two sampling phases. The registered comparison concerns common bright crests. The [Lean proof](../../../../Lean/ObserverPatchHolography/Provenance/ScreenDensityClock.lean) identifies the calibration in the existing positive-affine clock type for any two ordered same-phase observations and proves the residual after a missed period.
+Both further crest readings agree exactly. Parking one interval between successive right-hand flips after the second crest lowers the final reading by one on all boards. On 20 cells the third crest falls before the end of that interval. Fitting all quiet and bright appointments to the same line would mix the two sampling phases. The registered comparison concerns common bright crests. The [Lean proof](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/Lean/ObserverPatchHolography/Provenance/ScreenDensityClock.lean) identifies the calibration in the existing positive-affine clock type for any two ordered same-phase observations and proves the residual after a missed period.
 
 ## Pulse periods and the angular census
 

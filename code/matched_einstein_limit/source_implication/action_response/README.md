@@ -4,7 +4,7 @@ At the 80-cell equilibrium two measurements use the same prepared heads and the 
 
 ## The full response to applied native coefficients
 
-For parked loads the complete two-head support is preserved by every native exchange and squared-contrast operator. The 99-state contact calculation gives the restrictions of each term, including all off-support elements. The two marked contrasts restrict to the identity, left exchange to the left odd-parity projector $Q$, right exchange to zero, and the blank reference contributes fixed scalars. The degree correction has fixed load. Thus for any time-dependent applied coefficients, local lapse profiles and seam strengths of this type, the joint Hamiltonian on this source is $H(t)=a(t)I+b(t)Q$. The unchanged stationary board has $H=16 I+Q$ above the blank-board reference. [Integer column verification](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/null_operator/measure.py) · [Native law](../../../../model/candidate_laws/interval_echo/SPEC.md)
+For parked loads the complete two-head support is preserved by every native exchange and squared-contrast operator. The 99-state contact calculation gives the restrictions of each term, including all off-support elements. The two marked contrasts restrict to the identity, left exchange to the left odd-parity projector $Q$, right exchange to zero, and the blank reference contributes fixed scalars. The degree correction has fixed load. Thus for any time-dependent applied coefficients, local lapse profiles and seam strengths of this type, the joint Hamiltonian on this source is $H(t)=a(t)I+b(t)Q$. The unchanged stationary board has $H=16 I+Q$ above the blank-board reference. [Integer column verification](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/null_operator/measure.py) · [Native law](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/interval_echo/SPEC.md)
 
 Set $p=\operatorname{Tr}\chi Q$. A controller that interferes two coefficient histories with integrated differences $A,B$ measures the characteristic function
 $$
@@ -18,7 +18,7 @@ Launch a sharp probe at port 0, let all native seams evolve, stop the flight, th
 
 Let $h$ denote the native integer matrix for twice the flight Hamiltonian, up to a scalar in each reversal sector. The right seam is two hops away, through $0\to1\to38$. With $D=(h^2)_{(38,39),0}$, expansion of the unitary gives
 $$
- \Pr[0](t)=t^4\operatorname{Tr}(\chi F)+O(t^5),\qquad F=D^\dagger P D/64 .
+ \Pr[0]\,(t)=t^4\operatorname{Tr}(\chi F)+O(t^5),\qquad F=D^\dagger P D/64 .
 $$
 The numerator, right-seam spectrum and path are obtained from the native contact. Switching off squared-contrast coupling on the entire board while keeping the same binary receiver changes the reference leading click coefficient from 0.190735 to 0.000560 for vacancy and from 0.194250 to 0.000602 for excess. A separate finite-time replay propagates the full board. In each charge channel compute the first variation of $\operatorname{Tr}(\chi F)$ for ordinary excitation and for removing pairing at the original survey volume. Compare their ratio to the corresponding entropy ratio, using only the ordinary response for calibration. The coefficients are probability per fourth power of native time per unit intervention. Converting these to seam energy multiplies both by $-8$.
 

@@ -29,22 +29,21 @@ The forecasts are ✅ for 04 on its stated scope and ⚠️ for 13, 14 and 30.
 
 ## What the same observers can distinguish
 
-[Three colour pairs in four views](row_13/projected_split.md) · [Interaction at fixed exterior](action/site_free.md) · [The sender withholds the route](row_26/UNTAGGED.md) · [Two bearings and a clock](row_27/paired_axes.md)
-
-* **04, 13–15.** [Visit 103](row_04/PAIR_INTERRUPTIONS.md) tests hidden
-  copies on the closed pairs. On a separate ten-home release,
-  [five holders](row_13/gap_channel.md) identify a separated channel.
-  [Two internal beats](row_14/LINE_CLOCKS.md) disagree with a common
-  conversion from the measured excitation costs over the tested range.
-* **23.** [Two moving tags](action/feedback.md) predict a
-  [third return on another guide](action/reverse_step.md).
-  One constant electric coefficient still accounts for the readings.
-* **19, 26–28.** [Three apertures](row_26/ENCLOSING.md) distinguish
-  redistribution from loading. [Matched deliveries](row_26/ROUTE_PRICE.md)
-  isolate the interval price. A [clock ratio](row_27/exterior_clocks.md)
-  would constrain bending under an extra pressure condition. The
-  [electrical comparison](row_27/TWO_PORT.md) loses its signal for
-  equal charges. None supplies a physical area change on those releases.
+* **04, 13–15.** [Visit 103](row_04/PAIR_INTERRUPTIONS.md) tests copied
+  records on closed pairs. On a separate ten-home release the middle
+  positives [meet after arbitrary delays](row_13/RANK_MEETING.md)
+  with positive probability. [Two holders](row_13/GAP_ESCAPE.md)
+  exclude certain escape into one grouping. Binding and a common
+  [clock for the costs](row_14/LINE_CLOCKS.md) remain open.
+* **23.** [Moving charges](action/site_free.md) reveal an interaction.
+  [Observer 0](action/dc_modes.md) sees different gains for two
+  patterns even with one constant electric coefficient.
+* **19, 26–28.** [One receiver](row_26/ONE_HOME.md) can match repeated
+  launches to local appointments. [Active turns](row_27/visit_phase.md)
+  leave idle duration open. A [three-observer test](row_26/OPTICAL_RAY.md)
+  would separate a compact contribution from uniform curvature on an
+  outward light ray. The [probe signs](row_26/RAY_TRANSPORT.md) fail
+  the proposed direction test.
 
 ## Four comparisons inside Holographic World
 

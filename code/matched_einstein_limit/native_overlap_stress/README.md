@@ -39,7 +39,7 @@ No exact smallest nonzero spectral gap or infinite-time convergence claim follow
 
 ## Finite mathematical statements
 
-The Lean module [NativeOverlapStress.lean](../../../Lean/ObserverPatchHolography/EinsteinBranch/NativeOverlapStress.lean) proves:
+The Lean module [NativeOverlapStress.lean](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/Lean/ObserverPatchHolography/EinsteinBranch/NativeOverlapStress.lean) proves:
 
 - conservation, the squared-distance decomposition, minimization and uniqueness of spectral pinching in a supplied spectral basis;
 - the finite-window boundary-rate bound;

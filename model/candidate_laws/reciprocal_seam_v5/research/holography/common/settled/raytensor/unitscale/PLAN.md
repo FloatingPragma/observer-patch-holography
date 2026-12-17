@@ -1,0 +1,5 @@
+# Half a bit per received offer
+
+**2a · H's disclosure.** Recount the frozen Level 202 fork 204 public action masks in [the receiver journal](../SCREEN.md), including blank. Apply the OPH central-sector convention. Test whether one fair exterior letter on blank consistently normalizes all apertures without a separate background. Use the ideal horizon and same-radius translated cuts as checks.
+
+**2b · Comparison of areas.** Test a conditional construction. One unmarked isotropic great circle in the surveyed unit sphere per opportunity carries one possible exterior letter. Can it support every observed mask and the reference areas, using no activation or angular-response amplitudes in the assignment? Compare the available circle mass with every nonempty mask. Check an independent incidence control and the limit of many translated apertures. This is a construction on a supplied round chart. H has recorded no great-circle paths. The mask feasibility calculation follows exploratory geometry checks on the five frozen apertures.

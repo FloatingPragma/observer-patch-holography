@@ -4,6 +4,8 @@
 
 [One-exposure measurements](LOCAL.md) · [Entropy and the factor of $3\pi$](SCREEN.md) · [Shared order](CHART.md) · [Unit and tensor proof](Completion.lean) · [Full tensor check](cross.py) · [Radial alternatives](RADIAL.md) · [Three surveys](PLANES.md)
 
+The [nonlinear construction](matter/NONLINEAR.md) continues the linear family after an appropriate change of coordinates. The [central entropy test](matter/BALANCE.md) exposes the extra proper-unit calibration at finite drive. The [four-radius check](cone/README.md) uses independent simulated counts. Neither rate assigned to the A,C records passes that check.
+
 ## 2a · The common record
 
 Use the [registered Level 202 fork](SCREEN.md#2a--one-event-for-every-shared-reading), job `20261216-v5-r13952-02`, shot 0, fork 204, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive fixes the opening. Matched preparations and sign counts are simulated follow-ups.

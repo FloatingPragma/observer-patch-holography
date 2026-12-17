@@ -1,6 +1,6 @@
 # One Maxwell quantum and the optical response of its box
 
-The [existing charged Wilson–Maxwell experiment](../../../model/candidate_laws/interval_echo/openwave/photon_identity/quantum_transfer/) supplies a quantized field, its free Hamiltonian and its charged four-circuit preparation. On fresh instances of the same box, a source pointer of zero followed by a number-one filter prepares a single quantum. Dark controls start in the vacuum. Independent measurement ensembles address the same preparations for field stress and optical propagation.
+The [existing charged Wilson–Maxwell experiment](https://github.com/FloatingPragma/observer-patch-holography/tree/archive-2026-12-17/model/candidate_laws/interval_echo/openwave/photon_identity/quantum_transfer) supplies a quantized field, its free Hamiltonian and its charged four-circuit preparation. On fresh instances of the same box, a source pointer of zero followed by a number-one filter prepares a single quantum. Dark controls start in the vacuum. Independent measurement ensembles address the same preparations for field stress and optical propagation.
 
 | Box side | One-quantum spectral energy | Measured spatial stress trace at launch | Maximum optical change from adding the photon | Maximum change from the clock control |
 |---:|---:|---:|---:|---:|

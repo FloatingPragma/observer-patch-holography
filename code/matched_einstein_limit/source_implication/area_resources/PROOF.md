@@ -19,7 +19,7 @@ A fixed quantum procedure, including its internal state, adaptivity and classica
 \[
  \max_i |r_i|\ \ge\ \tfrac12\big[(s_2-s_1)f^2z^2-b\big].
 \]
-Subtract the two residuals and use the triangle inequality. For an exactly affine area \(b=0\). For \(A_\ell(s)=\ell^2F_\ell(sf)\) and \(|F_\ell''|\le H\) on the tested interval with \(H\) independent of \(\ell\), one has \(b\le|\eta|(s_2-s_1)\ell^2 f^2H=o(\ell^4)\). At \(z\ne0\) at least one normalized residual \(|r_i|/\ell^4\) is then bounded away from zero. This compares source strengths as well as orientations at a given strength. [Lean proof of the slope spread and residual inequality](../../../../Lean/ObserverPatchHolography/EinsteinBranch/AreaReadoutSpread.lean)
+Subtract the two residuals and use the triangle inequality. For an exactly affine area \(b=0\). For \(A_\ell(s)=\ell^2F_\ell(sf)\) and \(|F_\ell''|\le H\) on the tested interval with \(H\) independent of \(\ell\), one has \(b\le|\eta|(s_2-s_1)\ell^2 f^2H=o(\ell^4)\). At \(z\ne0\) at least one normalized residual \(|r_i|/\ell^4\) is then bounded away from zero. This compares source strengths as well as orientations at a given strength. [Lean proof of the slope spread and residual inequality](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/Lean/ObserverPatchHolography/EinsteinBranch/AreaReadoutSpread.lean)
 
 ## Any bounded collective readout
 

@@ -72,7 +72,7 @@ parity, in the order $XI,YI,ZI,IX,IY,IZ$, each divided by two. A mean
 in one parity is a joint expectation with that parity's projector, so it
 includes its preparation weight. The thirteenth mean is the parity
 contrast $(I_4,-I_4)/\sqrt8$. Each setting can use a fresh copy of the
-preparation. [Head and parity analyzers](../../../../../../model/experiments/interval_echo_einstein_station/collar_pairing/phase_geometry/README.md)
+preparation. [Head and parity analyzers](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/experiments/interval_echo_einstein_station/collar_pairing/phase_geometry/README.md)
 
 Write $dp$ for the 18 joint Pauli coordinates and $dm$ for these 13 local
 coordinates. They are an orthonormal basis of trace-zero block variations.

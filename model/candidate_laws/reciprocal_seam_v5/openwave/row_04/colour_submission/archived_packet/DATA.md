@@ -23,13 +23,13 @@ and the central catalogue against that manifest.
 
 | Input | Source and use |
 |---|---|
-| [manifest](data/manifest.json) | [Level 202 run](../../../model/candidate_laws/reciprocal_seam_v5/cloud/receipts/level202-r13952/manifest.json), seed 2026120202, shot 0 |
-| [central](data/central.json) | [Central contacts](../../../model/candidate_laws/reciprocal_seam_v5/cloud/receipts/level202-r13952/catalogue/central.json), four route checks and the graph for choosing guides |
-| [panel](data/panel.json) | [Bounded extract](../../../model/candidate_laws/reciprocal_seam_v5/openwave/row_04/panel.json), 22 home records and five deliveries of initial loads |
-| [custody](data/custody.json) | [Route and release output](../../../model/candidate_laws/reciprocal_seam_v5/openwave/row_04/custody.json), comparison targets |
-| [returns](data/returns.json) | [Guide output](../../../model/candidate_laws/reciprocal_seam_v5/openwave/row_04/returns.json), comparison targets |
+| [manifest](data/manifest.json) | [Level 202 run](../../../../../../../model/candidate_laws/reciprocal_seam_v5/cloud/receipts/level202-r13952/manifest.json), seed 2026120202, shot 0 |
+| [central](data/central.json) | [Central contacts](../../../../../../../model/candidate_laws/reciprocal_seam_v5/cloud/receipts/level202-r13952/catalogue/central.json), four route checks and the graph for choosing guides |
+| [panel](data/panel.json) | [Bounded extract](../../../../../../../model/candidate_laws/reciprocal_seam_v5/openwave/row_04/panel.json), 22 home records and five deliveries of initial loads |
+| [custody](data/custody.json) | [Route and release output](../../../../../../../model/candidate_laws/reciprocal_seam_v5/openwave/row_04/custody.json), comparison targets |
+| [returns](data/returns.json) | [Guide output](../../../../../../../model/candidate_laws/reciprocal_seam_v5/openwave/row_04/returns.json), comparison targets |
 
-The extract is an input. The [extractor](../../../model/candidate_laws/reciprocal_seam_v5/openwave/row_04/panel.py)
+The extract is an input. The [extractor](../../../../../../../model/candidate_laws/reciprocal_seam_v5/openwave/row_04/panel.py)
 documents the byte offsets and larger publication needed to verify it at source.
 This check reads the five joined entries and checks the recorded join identifier.
 It does not rehash the full join or Level 202 arrays. The initial deliveries to

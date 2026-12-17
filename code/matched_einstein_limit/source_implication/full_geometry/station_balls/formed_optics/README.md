@@ -16,7 +16,7 @@ $C_s=(1-s)\tau+s\rho$. The receiver receives no preparation labels.
 The incoming mobile, two material marks, initial coins, exposure, removal
 and later camera appointments are controlled. The interaction during formation
 is free. Translation of the stored heads and a measurement of their inertia
-are outside this experiment. [Formation and partial trace](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_algebra/native_precision.py) · [Original mobile experiment](../../../../../../model/experiments/interval_echo_einstein_station/mobile_collar_source/README.md)
+are outside this experiment. [Formation and partial trace](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_algebra/native_precision.py) · [Original mobile experiment](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/experiments/interval_echo_einstein_station/mobile_collar_source/README.md)
 
 The head entropies are $S(\rho)\simeq0.45146624$ and
 $S(\tau)\simeq0.49319119$ nats. The encounter stores

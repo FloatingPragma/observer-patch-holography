@@ -24,7 +24,7 @@ the theorem or physical carrier named by that branch.
 | Surface | What to inspect |
 | --- | --- |
 | [`../model/candidate_laws/reciprocal_seam_v5/`](../model/candidate_laws/reciprocal_seam_v5/README.md) | The executable model: the reciprocal seam law, its observer journals, the holographic reconstruction and the Level 202 archive |
-| [`../model/candidate_laws/contrast_memory_spherical_v1/`](../model/candidate_laws/contrast_memory_spherical_v1/README.md) | The contrast-memory comparison law: the binding theorem, particle stability on agreed records, bound objects, port response and the unrecovered collar |
+| [`../model/candidate_laws/contrast_memory_spherical_v1/`](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/contrast_memory_spherical_v1/README.md) | The contrast-memory comparison law: the binding theorem, particle stability on agreed records, bound objects, port response and the unrecovered collar |
 | [`consensus/`](consensus/) | Finite patch-net repair, schedule independence, and reference-architecture benchmarks |
 | [`geometry/`](geometry/) | Screen incidence, modular clocks, event reconstruction, causal cones, and Einstein-branch receipts |
 | [`m1_operational_clocks/`](m1_operational_clocks/) | Massive charged flights, all-band speed bounds, resolved local reads and an observable moving clock |

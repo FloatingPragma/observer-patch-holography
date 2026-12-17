@@ -331,7 +331,7 @@ An arbitrary OPH feasible family K may impose further constraints or lack
 a joint matrix-state realization. This theorem neither removes those
 constraints nor constructs that realization. In particular, the finite
 classification does not derive a complete repair grammar, retained algebra or
-reference state from the [canonical premises](../../docs/AXIOM_REFERENCE.md).
+reference state from the [canonical premises](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/docs/AXIOM_REFERENCE.md).
 
 ## Three exact controls that distinguish the premises
 
