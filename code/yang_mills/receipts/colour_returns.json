@@ -1,0 +1,95 @@
+{
+  "source": "Exact colour contraction on supplied routes, empty links and calibrated electric advances. No archived shots.",
+  "strip": {
+    "routes": [
+      [
+        1,
+        2,
+        -3,
+        -4
+      ],
+      [
+        5,
+        6,
+        -7,
+        -2
+      ],
+      [
+        1,
+        5,
+        6,
+        -7,
+        -3,
+        -4
+      ]
+    ],
+    "phases_in_pi_over_8": [
+      0,
+      0,
+      4
+    ],
+    "detector_plus": {
+      "positive": "325/648",
+      "reverse_first": "323/648",
+      "omit_first": "1/2",
+      "independent_link": "1/2",
+      "immediate": "1/2"
+    }
+  },
+  "cube": {
+    "routes": [
+      [
+        1,
+        2,
+        3,
+        -4
+      ],
+      [
+        1,
+        5,
+        -6,
+        -7
+      ],
+      [
+        2,
+        8,
+        -9,
+        -5
+      ],
+      [
+        3,
+        10,
+        -11,
+        -8
+      ],
+      [
+        -4,
+        7,
+        12,
+        -10
+      ],
+      [
+        6,
+        9,
+        11,
+        -12
+      ]
+    ],
+    "phases_in_pi_over_8": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      5
+    ],
+    "detector_plus": {
+      "positive": "1889569/3779136",
+      "reverse_first": "1889567/3779136",
+      "omit_first": "1/2",
+      "independent_link": "1/2",
+      "immediate": "1/2",
+      "simultaneous_pulses": "1/2"
+    }
+  }
+}

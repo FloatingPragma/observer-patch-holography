@@ -1,0 +1,347 @@
+\section{A gap test in one observer's laboratory}
+\label{sec:local-gap}
+
+How long a record must a receiver have? The one-lag criterion
+of Theorem~\ref{thm:one-lag} can use a long tail of real-time
+readings to infer one Euclidean comparison. There is another
+criterion with an arbitrarily short, fixed, open interval of
+calibrated delays. It requires increasingly precise
+\emph{ordered} readings on that interval. It applies whether
+or not the reconstructed theory has Lorentz symmetry.
+
+\subsection{The energy threshold from short ordered comparisons}
+
+Let $H\ge0$ be the translation generator of a reconstructed theory
+and $H\Omega=0$. For a centered local vector $v$ write
+\[
+ C_v(t)=\langle v,e^{itH}v\rangle
+       =\int_{[0,\infty)}e^{itE}\,d\mu_v(E).
+\]
+For example $v=(A-\langle A\rangle)\Omega$ and $C_v$ uses two
+orders of a phase-sensitive interference experiment. We use the
+positive sign for the translated ket. For an open interval $I$
+and a complex smooth test $\psi$ compactly supported there, form
+\begin{align}
+ G_v(\psi)&=\int\overline{\psi(s)}\psi(t) C_v(t-s)\,ds\,dt,
+ \nonumber\\
+ D_v(\psi)&=i\int\overline{\psi(s)}\psi'(t) C_v(t-s)\,ds\,dt .
+ \label{eq:short-forms}
+\end{align}
+The detector needs differences in $I-I$ only. It differentiates
+its chosen weight, with no need to differentiate the measured
+function. If the absolute complex error of the kernel is at most
+$\epsilon$ on the support, the errors of the two forms are at most
+$\epsilon\|\psi\|_1^2$ and
+$\epsilon\|\psi\|_1\|\psi'\|_1$. Include clock, centering and
+quadrature errors in evaluating these bounds. In particular a
+quotient gives an upper bound for the edge only when its variance
+has a strictly positive lower bound after errors.
+
+\begin{theorem}[One open time interval]
+\label{thm:short-gap}
+For $v\ne0$ and every nonempty open interval $I$,
+\[
+ \inf_{\psi\in C_c^\infty(I),\ G_v(\psi)>0}
+        \frac{D_v(\psi)}{G_v(\psi)}
+     =\inf\operatorname{supp}\mu_v .
+\]
+Suppose a family of centered preparations and their time
+translates span a dense subspace of $\Omega^\perp$.
+There is a unique vacuum and a gap of at least $m>0$
+if and only if
+\[
+ D_v(\psi)\ge m G_v(\psi)
+\]
+for every member of the family and every such test. Each member
+can use its own nonempty interval.
+\end{theorem}
+\begin{proof}
+Write $\widehat\psi(E)=\int e^{itE}\psi(t)\,dt$.
+Integration by parts shows that the two forms integrate
+$|\widehat\psi|^2$ and $E|\widehat\psi|^2$ against $\mu_v$.
+This proves the lower bound and the reality of both forms.
+
+For the other direction these transforms are dense in
+$L^2((1+E)\,d\mu_v)$. To see this let $g$ be orthogonal to them.
+Fix any smooth pulse $\chi$ with compact support strictly inside
+$I$. Translate it both ways a small amount. The finite complex
+measure
+\[
+ d\nu(E)=\overline{g(E)}\,\widehat\chi(E)(1+E)\,d\mu_v(E)
+\]
+then has Fourier transform zero on an open interval. Finiteness
+uses Cauchy--Schwarz and rapid decay. The transform is bounded and
+analytic in the upper half-plane and continuous on its closure
+by positive energy. Schwarz reflection across the interval
+of zeros and the identity theorem make it identically zero.
+Uniqueness of Fourier transforms gives $\nu=0$. Taking a sequence
+of pulses tending to a unit point mass in $I$ makes the transforms
+converge pointwise to a complex number of modulus one. Thus $g=0$.
+
+Approximate the indicator of a bounded band of positive measure
+arbitrarily close to the lower edge in this weighted norm.
+Both forms converge, giving the claimed infimum. Finally the
+spectral projection on $[0,m)$ annihilates every tested vector
+if the inequalities hold. It commutes with translations and so
+annihilates the entire vacuum complement. The converse follows
+immediately from spectral support.
+\end{proof}
+
+A single detector can disprove a proposed universal floor. A
+positive result for that detector bounds only its own spectral
+support. For example the sum of a high-energy sector seen by the
+detector and an orthogonal low-energy sector would pass the same
+test. A single laboratory suffices for the full statement if
+its available local operations give a cyclic family. In a
+relativistic vacuum theory with the hypotheses of the
+Reeh--Schlieder theorem the full algebra of any smaller open
+double cone has this property~\cite{localCyclicity}. The smaller
+cone leaves room for the time translations within the laboratory.
+The instrument must generate that algebra on the vacuum.
+For the local limit in Theorem~\ref{thm:fixed-net} one can instead
+use the union over laboratories and all the defining words.
+Local cyclicity in one arbitrarily small region has not been
+established for that limit.
+
+For two receivers use their own modular advances and identify
+the same translated operations on the comparison domain.
+A tick is a write. The $t$ in \eqref{eq:short-forms} is the
+translation parameter in the common calibration. A modular
+parameter in one diamond need not be affine in $t$.
+Section~\ref{sec:colour-clock} gives the conversion on the
+conformal branch. Origins drop out. Changing the unit rescales
+the threshold inversely. The two receivers agree on the
+infimum for the same preparation even when their resolved
+open intervals have different lengths. The exact infimum uses
+a family of experiments of increasing precision. Finitely
+many writes at a fixed resolution need not decide it.
+
+\subsection{A fixed compact magnetic aperture excludes a gap}
+\label{sec:compact-gap}
+
+In the colour-invariant Maxwell theory of
+Section~\ref{sec:colour-cft}, choose a real smooth magnetic
+smearing of compact spatial support with nonzero integral.
+Use one fixed component. For $s>0$ the bounded comparison
+\[
+ A_s=\exp\left[-\frac{s}{2\sigma^2}\sum_{a=1}^8 B_a^2\right]
+\]
+belongs to that laboratory. Here $\sigma^2$ is the variance per
+colour as in \eqref{eq:colour-third}. Let $\rho(t)$ denote the
+normalized ordered one-colour correlation. The centered
+correlation of $A_s$ is
+\[
+ (1+s)^{-8}
+ \sum_{j\ge1}\binom{j+3}{3}
+         \left(\frac{s}{1+s}\right)^{2j}\rho(t)^{2j}.
+\]
+This follows from the two-insertion Gaussian integral, first at
+positive Euclidean lag and then by its continuous spectral
+boundary value. The series is absolutely convergent since
+$|\rho|\le1$. The spectral measure of $\rho$ has density
+proportional to
+\[
+ E^3\int_{S^2}(1-\omega_i^2)
+           |\widehat f(E\omega)|^2\,d\omega,\qquad E>0,
+\]
+where $i$ is the tested component. The angular integral has
+positive limit at zero. The $j=1$ term alone therefore gives
+positive measure in every sufficiently small positive band
+adjoining zero, by convolution of two such densities. Every
+other term adds a positive measure.
+
+\begin{corollary}[One bounded detector]
+\label{cor:compact-gap}
+At that one fixed aperture and in every open time interval the
+threshold of Theorem~\ref{thm:short-gap} is zero.
+Consequently every proposed $m>0$ fails for some smooth weight
+using this detector alone. For each such strict failure the
+same comparison fails at sufficiently fine cutoffs in
+Theorem~\ref{thm:colour-scaling}, in its detector units.
+\end{corollary}
+\begin{proof}
+Apply Theorem~\ref{thm:short-gap} to the displayed measure.
+At fixed $s$, Gaussian averaging of the bounded magnetic Weyls
+passes to the limit by dominated convergence. Apply the same
+argument to the two integrals in \eqref{eq:short-forms} with
+the chosen fixed weight. The strict sign survives.
+\end{proof}
+
+This is a second exclusion, in addition to the growing-aperture
+test of Section~\ref{sec:heat-refinements} on the same scaling
+branch. A shrinking physical time unit does not exclude a gap
+at fixed physical scales.
+
+\subsection{Finite filters and the accuracy of a record}
+\label{sec:short-filter}
+
+To quantify the precision issue, use the different exponential
+aperture of \eqref{eq:colour-third} and the normalized centered
+square $X$. This aperture has spatial tails. The unbounded
+reading is taken after the bounded limit. In units $x=2rE$ and
+$u=t/(2r)$ the ordered overlap and its energy insertion are
+\[
+ C(u)=(1-iu)^{-8},\qquad
+ -i C'(u)=8(1-iu)^{-9}.
+\]
+Equivalently the probability density of $x$ is $x^7e^{-x}/7!$.
+The following polynomials give explicit low-energy comparisons:
+\[
+ p_N(x)=\sum_{k=0}^N(N+1-k)L_k^{(7)}(x).
+\]
+For this density the squared Laguerre norms are
+$h_k=\binom{k+7}{7}$. The three-term recurrence~\cite{laguerreHeat}
+gives, with $a_{N+1}=0$,
+\[
+ \left\langle\sum a_kL_k^{(7)},x\sum a_kL_k^{(7)}\right\rangle
+   =\sum_{k=0}^N(k+8)h_k|a_k-a_{k+1}|^2.
+\]
+Indeed the diagonal is $(2k+8)h_k$ and the off-diagonal
+$-(k+8)h_k$. With $a_k=N+1-k$ the numerator is
+$8\binom{N+9}{9}$ and the denominator is
+$\binom{N+10}{10}+\binom{N+9}{10}$ by the binomial sum.
+The quotient is $40/(N+5)$.
+
+For fixed $N$ substitute $\sin(ux)/u$ for $x$ in $p_N$ and
+multiply by $e^{iNux}$. The result is a linear combination of
+$2N+1$ phases at delays $0,u,\ldots,2Nu$. As $u\downarrow0$
+the quotient tends to $40/(N+5)$ by polynomial domination.
+Thus even this explicit family can fit into any prescribed
+open interval after a common shift. One must choose $u$ anew
+as needed for each $N$.
+
+For a finite illustration take $u=1/256$ and use the sampled
+overlaps and slopes. If the filter coefficients are $c_j$ and
+each complex matrix entry has absolute error $\epsilon$, each
+quadratic form error is at most
+$\epsilon B$, $B=(\sum_j(|\operatorname{Re}c_j|+
+|\operatorname{Im}c_j|))^2$. For exact forms $D,G$ and proposed
+ceiling $q$, errors less than $(qG-D)/((1+q)B)$ preserve the
+strict test $D<qG$ when $qG>D$. The table uses $q=44/(N+5)$.
+The order-reversed column conjugates both matrices in the filter
+calculation. It does not change the sign convention of the
+energy operator.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule
+$N$ & Span in $u$ units & $D/G$ & Reversed & Sufficient $\epsilon$\\
+\midrule
+4 & $1/32$ & 4.42318 & 11.98538 & $10^{-15}$\\
+8 & $1/16$ & 3.03506 & 16.58115 & $10^{-27}$\\
+16 & $1/8$ & 1.84087 & 26.48786 & $10^{-46}$\\
+32 & $1/4$ & 1.03321 & 46.76709 & $10^{-79}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The exact rational calculation is in
+\path{code/yang_mills/short_window.py}. A shift of the spectral
+measure by $m>0$ changes the phase by $e^{imu}$ and preserves
+all overlap magnitudes. Retuning the filter by the opposite
+phase increases its quotient by exactly $m$. The sensitivity
+to phase is therefore necessary. The displayed sufficient errors
+are conservative and include no assertion of an apparatus
+achieving them. A sampled slope requires its own calibration
+and error estimate. The smooth integral version
+\eqref{eq:short-forms} uses the overlap alone.
+
+\subsection{What two clocks can decide together}
+\label{sec:two-clocks}
+
+An open interval in Theorem~\ref{thm:short-gap} is a substantive
+hypothesis. Even a complete sequence of equally spaced writes
+can leave the edge undecided. Consider observers 1 and 10 who
+have matched an initial event. Assume that they have calibrated
+successive writes to translation spacings $h$ and $\sqrt2 h$
+respectively, on the same comparison domain. These are
+assumptions on the readings of their modular clocks. A write
+count alone supplies no such spacing. Use $h$ as the unit below.
+
+\begin{proposition}[Separate histories and a joint comparison]
+\label{prop:two-clocks}
+There are two positive-energy reconstructions with a unique
+vacuum and a bounded centered detector $A$. In one there is no
+positive gap and in the other the gap in these units is
+$\sqrt2\pi$. The detector and its continuous translates are
+cyclic on the vacuum in both. Each receiver separately obtains
+identical vacuum words of this detector at all of its own
+writes in the two reconstructions. Even the two-point slopes
+agree there. At a joint delay using write 8 of observer 1 and
+write 6 of observer 10 after the matched event, the real part
+of the ordered overlap is greater than $0.36$ in the first
+reconstruction and less than $-0.36$ in the second. These
+bounds allow an absolute delay error of $0.005$.
+\end{proposition}
+
+\begin{proof}
+Put $a=2\pi$, $b=\sqrt2\pi$, $w=b/2$. Let $X$ be uniform on
+$[0,w]$ and let $I,J$ be two independent binomial variables
+with two trials of probability $1/2$, independent of $X$.
+Use the distribution of
+\[
+ E=X+aI+bJ
+\]
+conditioned on even or odd $I+J$, respectively. Call the
+resulting probability measures $\mu_+$ and $\mu_-$. Neither
+has an atom at zero. The even branch starts at zero and the
+odd branch at $b$.
+
+In each case take $\C\Omega\oplus L^2(\mu_\pm)$, energy zero
+on $\Omega$ and multiplication by $E$ on the second summand.
+For the constant unit function $v$ there take
+$A=|v\rangle\langle\Omega|+|\Omega\rangle\langle v|$.
+Continuous translates acting on $\Omega$ span the second
+summand densely by Fourier uniqueness. Odd vacuum words
+vanish. Even words factor into overlaps of successive pairs
+because each translated $A$ maps the second summand into the
+vacuum line. With $C_\pm(t)=\int e^{itE}\,d\mu_\pm(E)$ and
+$\operatorname{sinc}(u)=\sin(u)/u$ extended at zero, we have
+\[
+ C_+(t)-C_-(t)=
+ e^{iwt/2}\operatorname{sinc}(wt/2)
+ \frac{(1-e^{iat})^2(1-e^{ibt})^2}{8}.
+\]
+Both factors giving the zeros are squared. Hence the overlaps
+and their first derivatives agree on each separate grid.
+
+At $t=1/2$ the sum of the two overlaps vanishes because
+$1+e^{iat}=0$. The real part on the even branch is
+\[
+ \operatorname{sinc}\!\left(\frac{\pi}{4\sqrt2}\right)
+ \sin^2\!\left(\frac{\pi}{2\sqrt2}\right)
+ \cos\!\left(\pi\left(1-\frac{5}{4\sqrt2}\right)\right)
+ >0.89\cdot\frac34\cdot0.92 .
+\]
+Use $\operatorname{sinc}(u)\ge1-u^2/6$ here, the sine bound
+on $[\pi/3,\pi/2]$ and the cosine bound $1-u^2/2$ at an
+angle less than $0.4$. The odd branch has the opposite sign.
+Each slope magnitude is bounded by the common mean
+$a+b+w/2<12$. Since $|6\sqrt2-8-1/2|<0.015$, the allowed
+timing error costs at most $12\cdot0.02$ in total, proving the
+two strict bounds.
+\end{proof}
+
+Thus a real-part measurement with additional absolute error
+at most $0.36$ can separate these alternatives by sign.
+The apparatus must compare the \emph{same} preparation across
+the two writes, preserving relative phase. Exchanging lists of
+individual autocorrelations cannot do this. The example concerns
+positive-energy detector models. It asserts no locality or
+gauge dynamics for them.
+
+Conversely, suppose the receivers can obtain the cross overlaps
+for all pairs of advances $n,m\ge0$, with spacings of irrational
+ratio $\lambda$ and $1$ in common units. They then know $C_v$
+on the dense set of differences $n\lambda-m$. Indeed the
+fractional parts of $n\lambda$ are dense on the circle even
+after omitting any finite initial segment, so $m$ can be
+chosen nonnegative. Continuity gives the whole kernel, hence
+the threshold by Theorem~\ref{thm:short-gap}. If the first
+energy moment is bounded by $M$, a delay uncertainty $\delta$
+adds at most $M\delta$ to the complex error. With no moment
+bound one needs a separate continuity estimate for finite
+precision. This inference assumes arbitrarily long, sufficiently
+accurate comparisons. The single pair in the proposition only
+decides between its two specified alternatives.
+

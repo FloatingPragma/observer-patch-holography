@@ -1,0 +1,33 @@
+{
+  "scope": "Section 17 analytic constants and one prescribed SU(3) corner. No vacuum data.",
+  "bounds": {
+    "coefficient_floor": "5/432",
+    "pi2_c11_lower": "5888/42025",
+    "pi2_c21_upper": "256/4225",
+    "pi2_c12_upper": "256/5329",
+    "sigma4_upper": "312500000/21",
+    "free_contrast_lower": "13478/59604644775390625",
+    "contrast_calibration": "1/10000000000000",
+    "band_mass_lower_before_momentum_cut": "1/8000000000000",
+    "one_site_lag_1_lower": "3/80000000000000",
+    "one_site_lag_2_lower": "9/1600000000000000000000000000"
+  },
+  "mixed_coefficient_square": 0.17771831513479053,
+  "two_link_errors": [
+    {
+      "g": 0.125,
+      "shared": 0.02103833172251472,
+      "separate": 1.1537776118301384e-15
+    },
+    {
+      "g": 0.03125,
+      "shared": 0.005264640260472101,
+      "separate": 4.002966042486721e-15
+    },
+    {
+      "g": 0.0078125,
+      "shared": 0.0013163238843194088,
+      "separate": 1.5888218580782548e-14
+    }
+  ]
+}

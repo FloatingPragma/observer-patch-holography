@@ -68,9 +68,45 @@ at strong coupling and fixed lattice spacing, with explicit finite-box
 errors. At fixed coupling these gaps scale as the inverse spacing, so a
 nontrivial four-dimensional continuum needs in addition the
 Schwinger-function limit, covariance, locality, noncollapse and a uniform
-physical gap. The executable model of Observer Patch Holography carries
-the Standard Model algebra in its port currents, its only link field is
-the electric flux of its seams, and it supplies none of these premises.
+physical gap. We also give a direct fixed-spacing estimate for full
+$SU(3)$ links on cubic boxes with magnetic-to-electric coefficients
+at most $1/16$. Conditional replacement of one link at a time
+gives a physical gap of at least $1/4$ in electric units
+independently of the volume. Local ordered readings converge
+as the boxes grow. In this range no choice of clock units
+preserves a changing signal between bounded local probes
+separated by a diverging number of links. On a programmed
+receiver of Observer Patch Holography two different experiments identify which colour routes share links
+and predict a further return probability. The relative frames and
+electric costs are choices of the experiment. Ordinary seam repair
+has an abelian flux and does not select those choices in this proof.
+For the interacting colour vacuum we derive a short-distance limit
+of bounded comparisons under an explicit relation between coupling
+and detector width. Their limiting theory is the colour-invariant
+part of eight free Maxwell fields. On logarithmically decreasing
+couplings the estimate covers shrinking physical widths.
+At fixed width we give a propagation bound independent of coupling
+and show how one transported comparison loses its signal.
+For each compact connected simple group a tuning by one contrast
+yields a local subsequential limit with positive energy and a
+response between separated laboratories. The chosen paths require
+the bare coupling to decrease at least as fast as the spacing. For compact connected simple groups we also bound
+the physical energy below by the cost of two specified repairs.
+With the electric metric and clock calibration fixed, a third
+repair recovers the Euclidean transfer from equal-time readings.
+Two randomized reports of the same input give a finite table
+bounding the entire gap on one interacting $SU(2)$ square.
+On adjacent squares, each observer infers the coupling and predicts
+a delayed cross correlation. Commuting repairs that act on
+separate probes cannot reproduce the calibrated delay contrast
+under the support condition of Section~\ref{sec:separated-repair}.
+On any open time interval a laboratory with spatial derivative
+readings can test the joint energy and momentum bound for its
+generated theory. On the short-distance branch local loop and
+electric operations yield the invariant Wick fields of free
+Maxwell theory for any compact connected simple group.
+The mixing bounds under refinement, the relativistic continuum
+and its mass gap remain open.
 \end{abstract}
 
 
@@ -91,9 +127,9 @@ exactly in a fiber-dependent-rate form. The scan is not a no-go for other
 couplings, anisotropic limits, transfer objects, or that
 fiber-dependent-rate route.
 
-The imported four-dimensional form theorem uses compact-gauge
+The conditional four-dimensional form theorem uses compact-gauge
 reconstruction, the four-dimensional scaling chart, the reflection-positive
-ordinary vacuum sector, the absence of additional gauge-invariant relevant
+ordinary vacuum sector, the absence of additional gauge-invariant marginal
 dimension-four pure-gauge operators beyond the positive quadratic curvature
 invariant, the support-visible cylinder extraction, and the renormalized
 regularity/universality receipt. The mass-gap step adds the finite transfer
@@ -210,7 +246,76 @@ Notation & Meaning \\
 \bottomrule
 \end{longtable}
 
-\section{Imported 4D Euclidean Yang--Mills Form}
+\section{What a colour comparison establishes}
+\label{sec:ym-colours}
+
+Suppose three holders numbered 0, 1 and 2 compare the colour at the
+last holder after two written contacts of Reciprocal Seam version 4.
+The first holder starts with colour 2 and the others with colour 1.
+On the path of two enrolled bridges all three charges are equal,
+and both internal fluxes stay zero. With contact 01 followed by 12
+the probability of finding colour 2 at holder 2 is $1/4$.
+With the opposite priority it is zero. These are two preparations
+of the order at the shared holder, who can distinguish them.
+
+\begin{proposition}[Two tests of colour transport]
+In this experiment let $U,V$ denote the two orders, and $\Pi$ the
+projection onto the equal superposition of the three mark locations.
+Then
+\[
+ (U-V)^*(U-V)=\tfrac34(I-\Pi).
+\]
+In the separate experiment with just one colour single among
+vacancies, the amplitude from one location to another for fixed
+colour-independent contacts and electric readings is scalar on
+the colour triplet.
+\end{proposition}
+\begin{proof}
+Put $P=P_{01}$, $Q=P_{12}$ for swaps and
+$T_P=(I+iP)/(1+i)$ for the active release. Each hop has
+probability $1/2$ and the last holder can receive the mark only
+in the first order. Also $T_QT_P-T_PT_Q=(i/2)(QP-PQ)$.
+The two cycles are inverse, with $I+QP+PQ=3\Pi$. This gives the
+identity. On the vacancy path, label each alternative by position,
+flux and colour. Each term of the generator acts on position and
+flux tensored with the colour identity, since the three charges
+are equal. The same holds for every product and every
+colour-independent projection. Taking the specified matrix
+element leaves a multiple of the identity.
+\end{proof}
+
+For a coherent comparison of the two schedules with all distinguishing
+order records erased, the plus port reads
+$1-\|(U-V)\psi\|^2/4$. This gives $13/16$ for the normalized difference
+of the first two mark locations and one for the symmetric input.
+The coherent order comparison requires extra apparatus. The last
+holder's $1/4$ versus zero test uses no such erasure.
+The calculation in
+\path{model/candidate_laws/reciprocal_seam_v4/research/conformal_path/comparisons.py}
+also checks the one-single amplitude on the same two bridges with
+zero initial internal fluxes. Its modulus exceeds $0.49$ for all three
+colours, so the scalar result is distinguishable from no arrival.
+
+These two experiments separate noncommuting permutations from colour
+rotation along a path. For example, if two independently calibrated
+returns carried $i\sigma_x$ and $i\sigma_z$ on the first two colours
+and the identity on the third, their group commutator would have
+normalized trace $-1/3$, against one for two scalar unitary returns.
+This is an instrument control with supplied rotations. A dynamical
+gauge field would require comparisons of closed routes with the
+field retained through the traversals, including correlated loops.
+A single colour amplitude averaged over a fluctuating gauge field can
+itself be scalar. Neither test rules out a collective realization.
+
+The finite-current theorem of the gauge paper~\cite{oph2} fixes
+$\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)$
+given a complete faithful commutator-closed twelve-port response and
+inner implementation of the proper carrier rotations. That implication
+does not assign a magnetic interaction to the links. Even a realization
+of the colour factor would treat one compact simple group. The
+Clay problem quantifies over every compact simple group.
+
+\section{The conditional four-dimensional Yang--Mills form}
 
 \begin{assumption}[Support-visible compact-gauge Yang--Mills branch]
 \label{ass:ym-branch}
@@ -221,7 +326,12 @@ The compact-gauge branch used below satisfies the following branch-local conditi
 \item the support-visible quotient carries a four-dimensional Euclidean scaling chart;
 \item the ordinary vacuum sector is reflection positive and has topological angle \(\theta=0\);
 \item the local finite-constraint MaxEnt/Gibbs family is gauge-invariant, Euclidean local, rotation-invariant, and refinement-stable;
-\item no additional gauge-invariant relevant dimension-four pure-gauge operator remains on this branch besides the positive quadratic curvature invariant;
+\item on smooth connection probes the local action has a controlled expansion in curvature
+and covariant derivatives, with the ordinary engineering dimensions. The parity-even
+curvature square has a finite positive coefficient in the chosen renormalization
+convention. After field-independent subtraction the terms of dimension above four
+have vanishing remainder on the specified renormalized tests. This identification
+of the local action with the cylinder comparisons is a separate physical premise;
 \item the branch is carried on a separated cofinal regulator system with the finite compact-gauge
 cylinder data defined in Section~\ref{sec:continuum-extraction}.
 \end{enumerate}
@@ -229,11 +339,11 @@ No continuum cylinder state, GNS space, transfer generator, or vacuum projection
 this branch declaration.
 \end{assumption}
 
-\begin{theorem}[Imported conditional OPH four-dimensional Euclidean Yang--Mills form]
+\begin{theorem}[Conditional local action on smooth probes]
 \label{thm:ym-form}
 Under Assumptions~\ref{ass:ym-branch} and \ref{ass:ym-continuum-certificate}, on an extracted cylinder family from
 Proposition~\ref{prop:extraction} that lies on the declared local four-dimensional scaling branch,
-the continuum gauge-sector Euclidean action is
+the dimension-four pure-gauge part of the Euclidean action on smooth probes is
 \[
 S_E[A]=\frac{1}{4g^2}\int_{\R^4}
 \langle F_{\mu\nu},F_{\mu\nu}\rangle\,d^4x,
@@ -246,25 +356,21 @@ with compact simple structure group \(G\). The extracted gauge-quotient cylinder
 d\mu_{\YM}(A)=Z^{-1}e^{-S_E[A]}\,D A/G
 \]
 in the OPH support-visible GNS representation. This notation abbreviates the certified cylinder
-family; it is not a literal infinite-dimensional Lebesgue measure. Its support-visible continuum
-transfer semigroup is the corresponding Euclidean Yang--Mills semigroup.
+family. The formula defines no infinite-dimensional volume measure. Identifying a physical
+Yang--Mills theory requires the renormalized short-distance correlations and reconstruction
+on that same family.
 \end{theorem}
 
 \begin{proof}
-This is the support-visible compact-gauge Yang--Mills form theorem of the Standard Model gauge
-paper, where it appears as the four-dimensional Euclidean Yang--Mills form theorem~\cite{oph2}. The proof
-spine is recalled here because it fixes the target Hamiltonian for the mass-gap step.
+The reconstruction theorem in the gauge paper~\cite{oph2} concerns the group.
+We give the local action argument separately to specify what is additionally needed.
 
 The present Yang--Mills branch takes compact simple \(G\) as branch data. When \(G\) is imported
 from OPH reconstruction, that import is conditional on the compact-gauge refinement receipt; on
 that tail the zero-obstruction transportable bosonic sector category and its faithful forgetful
 fiber functor reconstruct \(G\)~\cite{oph2}. At fixed cutoff, the declared compact-gauge patch-carrier presentation gives
-support-visible link holonomies and plaquette holonomies. In the refinement limit, the
-zero-obstruction gluing law makes infinitesimal rectangle holonomies multiplicative and
-path-local. The Cauchy/regularity certificate in items (Y1)--(Y3) upgrades the
-generalized-holonomy cluster state to a local connection \(A\) on the four-dimensional scaling
-chart, and
-the infinitesimal plaquette defect is
+support-visible link holonomies and plaquette holonomies. On a smooth test connection, composing the four
+parallel transports of an oriented square and Taylor expanding to second order gives
 \[
 U_{\mu\nu}(\varepsilon,x)
 =
@@ -276,16 +382,19 @@ F=dA+A\wedge A.
 The Euclideanized MaxEnt/local-Gibbs branch gives a local finite-range action density built from
 support-visible gauge-invariant collar data. Gauge quotienting permits only class functions of
 the curvature and its covariant derivatives. The four-dimensional scaling chart, Euclidean
-rotation invariance, locality, and reflection positivity leave one relevant dimension-four
-positive quadratic invariant in the pure gauge sector:
+rotation invariance and parity leave the metric contraction on two-forms.
+A trace linear in the curvature or its derivatives vanishes for a simple Lie algebra.
+Each curvature costs two dimensions, and each covariant derivative one.
+The invariant symmetric form on a compact simple algebra is unique up to scale,
+so the only remaining marginal density is proportional to
 \[
 \langle F_{\mu\nu},F_{\mu\nu}\rangle.
 \]
 The possible topological density \(\langle F\wedge F\rangle\) is reflection odd and belongs to a
 separate topological-angle sector; it is absent on the ordinary reflection-positive
 zero-obstruction vacuum branch used here. Higher curvature powers and covariant-derivative terms
-are irrelevant operators under the declared continuum scaling; their disappearance in the
-extracted state is part of the uniform renormalized remainder control in (Y1)--(Y3). Normalizing
+are of higher engineering dimension. Their suppression on the renormalized tests is assumed
+in the branch declaration. It does not follow from compactness or (Y1)--(Y3). Normalizing
 the unique positive quadratic invariant defines the coupling \(g\) and gives (YM).
 
 The finite-stage cylinder measures are the gauge-register / quantum-link Gibbs measures pushed to
@@ -642,7 +751,9 @@ the commuting theorem.  The module's minimal zero-projection witness has joint
 fixed space \(\{0\}\); on its one-point coordinate type the constant functions
 are the whole space.  It therefore witnesses only the stripped finite operator
 premises and supplies neither a compact-gauge realization nor a continuum or
-physical mass gap.
+physical mass gap. Section~\ref{sec:separated-repair} gives a
+separated comparison that excludes a local commuting transfer under
+an explicit support hypothesis.
 
 The same formalization also contains a three-state rational countermodel: two
 proper symmetric idempotent Markov projections that fail to commute, whose
@@ -1163,6 +1274,108 @@ the large-time limit, so no uniform error bound at arbitrarily large time
 is inferred.
 \end{proof}
 
+\begin{theorem}[A single separation and a growing family of comparisons]
+\label{thm:one-lag}
+Keep the reconstructed theory, time calibration and density hypothesis
+of Theorem~\ref{thm:local-correlation-gap}. Choose a countable family
+of centered vectors $v_i$ with dense span in the vacuum complement,
+or use all finite subfamilies when necessary. Fix one physical
+Euclidean separation $h>0$ and $0<q<1$. On each finite list take the
+two matrices
+\[
+ G_{ij}=\langle v_i,v_j\rangle,\qquad
+ T_{ij}=\langle v_i,e^{-hH}v_j\rangle.
+\]
+The following are equivalent.
+\begin{enumerate}[(i)]
+\item The vacuum is unique and the spectrum on its complement is
+bounded below by $\delta=-\log(q)/h$.
+\item On every list $T\preceq qG$, with the same $q$ and $h$.
+\end{enumerate}
+If these conditions hold and some fixed test has $T_{ii}>0$,
+the theory has a nonzero excitation and the bottom of its positive
+spectrum is at most $h^{-1}\log(G_{ii}/T_{ii})$.
+\end{theorem}
+\begin{proof}
+The inequality tests the quadratic form of $e^{-hH}$ on every
+finite linear combination, including relations with zero Gram norm.
+Boundedness passes it to the closure. The spectral theorem on
+$\Omega^\perp$ gives both directions and excludes a second vacuum.
+One positive diagonal entry lower bounds the norm of the restricted
+semigroup by $T_{ii}/G_{ii}$. Taking logarithms gives the upper bound.
+\end{proof}
+
+A detector can recover the mixed entries by polarization on pairwise
+sums and sums with a relative quarter turn. Testing just the individual
+vectors misses interference. For example take $G=I_2$ and
+\[
+ T=\tfrac18\begin{pmatrix}3&2\\2&3\end{pmatrix}.
+\]
+Both individual ratios pass $q=1/2$. The sum gives $5/8$ and fails.
+Even passing every finite list at its own $q_m<1$ is insufficient.
+For diagonal ratios $j/(j+1)$ the optimal bound on the first $m$
+vectors tends to one.
+
+Apply the criterion after the volume and cutoff limits on each fixed
+list. If the Hermitian estimates $\widehat G,\widehat T$ on $m$ tests
+have absolute entry errors at most $\epsilon_G,\epsilon_T$, it suffices that
+\[
+ \limsup_r\big\{\lambda_{\max}(\widehat T_r-q\widehat G_r)
+             +m(\epsilon_{T,r}+q\epsilon_{G,r})\big\}\le0
+\]
+for every fixed list with convergent true entries. Indeed the operator
+norm of an entry error matrix is at most $m$ times its largest entry
+modulus. Singular Gram matrices need no inversion. The uniformity in
+the proposed gap has moved from arbitrarily long times to arbitrary
+linear combinations of local tests. A finite list alone cannot prove it.
+
+\paragraph{From written records to a Euclidean comparison.}
+On the positive-energy branch the observers can also use their
+calibrated real-time comparisons $A_{ij}(t)=\langle v_i,e^{-itH}v_j\rangle$.
+The spectral theorem and the Fourier transform of the Cauchy density
+give
+\[
+ T_{ij}=\int_{\mathbb R}\frac{h}{\pi(h^2+t^2)}A_{ij}(t)\,dt .
+\]
+Indeed the scalar multiplier is $e^{-h|E|}$, equal to $e^{-hE}$ on
+the required spectrum. Negative times follow from the reverse
+comparison and complex conjugation. Truncating at $|t|\le R$ costs
+at most $2\arctan(h/R)\|v_i\|\|v_j\|/\pi$. Integrate the weight exactly
+per bin. With a largest displacement $d$ from a calibrated bin
+representative, including clock error, replacement by the measured
+value costs at most
+$d\|v_i\|\|Hv_j\|+\epsilon$ for $v_j$ in the operator domain and
+uniform amplitude error $\epsilon$. This follows by differentiating
+the unitary group. Thus one Euclidean lag can require a long sequence
+of real-time records. Neither a record count without a calibration
+nor a quasienergy modulo a period establishes the required spectrum.
+
+\paragraph{A conformal control.}
+A dilation acting unitarily on the vacuum sector with
+$D_\lambda H D_\lambda^{-1}=\lambda H$ for all $\lambda>0$ sends any
+positive spectral point arbitrarily close to zero. Thus an exact
+nontrivial conformal vacuum theory with positive-energy excitations
+on flat infinite space cannot have a mass gap. On the free Maxwell
+comparison constructed from angular currents, take the physical
+electric component at one position with positive imaginary-time
+resolution $r_i$. Its vectors are defined by damping the mass-shell
+amplitudes by $e^{-r_i|\mathbf p|}$. The angular factor
+$\int(1-n_3^2)d\Omega=8\pi/3$ gives
+\[
+ G_{ij}=\frac{1}{\pi^2(r_i+r_j)^4},\qquad
+ T_{ij}=\frac{1}{\pi^2(r_i+r_j+h)^4},\qquad
+ \frac{T_{ii}}{G_{ii}}=
+ \left(\frac{2r_i}{2r_i+h}\right)^4\longrightarrow1 .
+\]
+Each test has finite positive norm. The ratios exclude every fixed
+$q<1$ even without a density argument. The same conclusion holds for
+a free Wick square, with exponent eight. The finite calculations in
+\path{code/yang_mills/one_lag.py} check both the matrix control and
+the clock integration. A Yang--Mills construction requires the
+interacting local gauge-invariant correlations, their short-distance
+law and a scale surviving refinement. A finite gap in angular
+frequencies on a compact sphere would give none of these.
+
 \begin{corollary}[A finite threshold from correlation noncollapse]
 \label{cor:local-correlation-noncollapse}
 Under Theorem~\ref{thm:local-correlation-gap}, suppose one fixed local test
@@ -1410,7 +1623,8 @@ For $SU(N)$, positivity of the inverse Cartan matrix gives
 $c_G=(N^2-1)/(2N)$; nonzero fundamental Wilson variance supplies physical
 excitations in a sufficiently small perturbation interval. This extends the
 fixed-spacing argument across the gauge groups without supplying a
-spatial-continuum construction or a numerical coupling threshold.
+spatial-continuum construction. Section~\ref{sec:ym-colour-bound}
+gives a separate quantitative criterion.
 
 \subsection{Two based loops and a magnetic response}
 
@@ -1516,8 +1730,778 @@ weak-coupling trajectory remain undetermined. The finite estimates and Haar
 integrals are reproducible with
 \path{code/yang_mills/loop_vacuum_controls.py}.
 
+\subsection{Which controls a receiver can synthesize}
+\label{sec:ym-control}
+
+Consider observers 1 and 10 on Level 1 of Reciprocal Seam version 4.
+They may use different seams, $1$--$3$ and $10$--$11$. Can each run a
+comparison on the same encoded degrees of freedom? The one-receiver
+theorem of the construction paper~\cite{ophmodel} answers the question
+of inference from repeated clicks. Applying an operation requires a
+further argument. We give it for the following coherent program.
+
+Hold the pair in its two word coordinates through successive field
+steps. Use the same zero background, spectators and flux convention
+as in the repeated detector. Permit a phase of $\pi/4$ on the word
+flag and a phase of $\pi/4$ on the blank flag between two strict-column
+echoes. Apply these operations coherently across the flux sectors,
+between field steps. Uncompute the flag to return the work pointer to ready. The program can write the instruction label without
+copying the branch. Copying the branch before the echo would destroy
+this control. These timing and coherence conditions are additional
+apparatus assumptions. The sealed primary records contain no such run.
+
+\begin{proposition}[Coherent control at a visible seam]
+\label{prop:ym-control}
+On each finite chart of the one-receiver theorem, in the regular
+oscillator representation with fixed spectators, a non-bridge receiver
+can approximate any unitary on a finite code of radiative number
+vectors to arbitrary accuracy on that code, returning its pair to
+the prepared ray. The return has the same approximation guarantee.
+There is no assertion of a uniform program length.
+\end{proposition}
+\begin{proof}
+Write $X,Z$ for the word exchange and word sign. The echoed blank
+flag restricts to the projector on the antisymmetric word, the other
+flag to one word. Thus the two gates give eighth turns of the circle
+about the $X,Z$ axes of the Bloch sphere, up to scalar phase and
+choice of sense. They generate a dense group of rotations. Indeed
+the determinant-one lift of their product has trace
+$2\cos^2(\pi/8)=1+\sqrt2/2$, of algebraic norm $1/2$. Finite order
+would make it an algebraic integer. The closed group therefore has
+a nonzero Lie algebra. Its rotation invariance under the two eighth
+turns leaves no proper nonzero subspace of $\R^3$.
+
+Write the held step as $D=\operatorname{diag}(U_0,U_1)$.
+Here $U_0$ rotates the finitely many oscillators and
+$U_0^*U_1$ is a Weyl displacement times a scalar. Since the rotations
+have no fixed direction on this space, translating the origin removes
+the displacement in $U_1$ up to phase. Both blocks have pure point
+spectrum. Simultaneous recurrence on increasing finite lists of
+eigenvalues gives $D^{-1}$ as a strong limit of forward powers.
+Conjugating $X$ by $D^n$ and multiplying by $X$ therefore gives
+opposite displacements in the two blocks, up to removable phases.
+In fact $U_0^{-n}U_1^n$ is the ordered product of the first $n$
+interaction-picture pulses. Differencing consecutive sums produces
+each individual pulse. Products add the corresponding vectors by
+the Weyl relation. The signed-sum density proof in~\cite{ophmodel}
+gives $\operatorname{diag}(W(a),W(-a))$ for every visible vector $a$
+in the strong closure, up to an irrelevant common phase.
+
+Conjugate rotations about $X$ by these diagonal operations and vary
+the word phase. This exponentiates the Hermitian block matrix with
+upper right entry $e^{i\gamma}W(2a)$, lower left its adjoint and zero
+diagonal. Product formulas give any finite linear combination in
+the upper right entry. For a finite number-basis matrix $K=K^*$,
+its Weyl inversion integral has an integrable polynomial times
+Gaussian coefficient. Truncation and Riemann sums converge strongly
+for both $K$ and $K^*$ with a common norm bound, hence also for
+the exponentials of the block matrices. The resulting operation
+$\exp(i X\otimes K)$ on the positive $X$ ray applies $\exp(iK)$.
+Every finite code unitary has such a logarithm extended by zero.
+Strong convergence on a finite basis is uniform on its unit sphere.
+For comparison with oscillator control using tunable conditional
+displacements see~\cite{eickbusch}.
+\end{proof}
+
+Choose a common finite code by ordering normal modes and agreeing on
+their phases. One can use one oscillator per link, with number zero
+for the empty word, or enumerate an entire finite register in a single
+ladder. Fresh probes can occupy unused code positions. A projective
+test is read by rotating its two ranges to opposite word flags, using
+clean workspace. For a finite
+projection $P$ the available $\exp(i\pi X\otimes P/2)$ changes a
+prepared word precisely on $P$, with a known phase which the field
+operation can remove. A two-outcome effect can first be dilated on
+the finite workspace. Thus this prescription covers joint records,
+including conditional continuations. If each of two programs has
+total vector error at most $\epsilon$ on the ideal inputs, their
+probabilities for any common record event differ by at most
+$2\epsilon$, by telescoping and the pure-state trace distance bound.
+This compares matched preparations and instructions, with copied
+outcomes where trials are shared. It gives no second independent
+copy of a quantum input. Encoding distant links in one ladder makes
+no claim of spatial locality in the apparatus.
+
+\subsection{From a colour return to the magnetic term}
+\label{sec:ym-returns}
+
+Specify an oriented comparison graph and its elementary circuits.
+The laboratory rule for a relative colour frame is unitary composition,
+determinant one, reversal by adjoint and independent changes of basis
+at the ends. Take the empty comparison on each link to be normalized
+and invariant under left and right frame changes separately, with
+independent empty links. This last independence is stronger than
+invariance at vertices of a network. For the commuting coordinate
+algebra of such comparisons the resulting inner product between
+two words is the integral of their conjugate product against Haar
+measure. Indeed left averaging any polynomial gives its constant
+Haar mean. Invariance makes its empty expectation that constant.
+No particular value of a link matrix need be read or sampled.
+The matrix entries and their conjugates separate points, so their
+words are dense in $L^2(SU(3))$ by Peter--Weyl~\cite{peter-weyl}.
+
+Keep, for example, the span of words of at most $L$ fundamental or
+dual letters per link, with null vectors removed. The electric
+Casimir preserves this span and a traversal increases the required
+length by at most one. For the smaller choice of just the empty
+word and the nine fundamental entries, multiplication by $U_{ba}$
+compresses to $|\bar a,b\rangle\langle0|/\sqrt3$ with endpoint
+conventions as in~\cite{oph2}. This follows from orthogonality
+and $3\otimes3=6\oplus\bar3$. Its adjoint kills the empty word.
+A square with two reverse traversals therefore gives zero on the
+empty links in both orientations at this truncation. Admitting
+dual letters restores the return. Two fundamental letters suffice
+to express a dual by the determinant identity.
+
+The infinitesimal cost of changing the relative frame isotropically
+can be read by exchanges. Normalize the eight Hermitian generators by
+$\operatorname{Tr}(t^a t^b)=\delta_{ab}/2$. On $n$ fundamental letters
+of one link,
+\[
+ C_2=\sum_a\left(\sum_i t_i^a\right)^2
+ =\left(\frac{3n}{2}-\frac{n^2}{6}\right)I+\sum_{i<j}P_{ij}.
+\]
+Indeed $2\sum_a t_i^at_j^a=P_{ij}-I/3$ by completeness with the
+identity. The left side is the generator square on the represented
+word, so determinant insertions and null relations do not change
+the result. The equal-charge contact of Section~\ref{sec:ym-colours}
+squares to the permutation $P_{ij}$. The positive isotropic cost
+$\alpha C_2$ is a choice of dynamics. The phase of a single contact
+alone gives no such cost.
+
+Prepare a colour and a reference in
+$|s\rangle=\sum_a |a,\bar a\rangle/\sqrt3$ and a route bit on its
+positive $X$ ray. Let $J$ include this probe and let $A_p$ carry
+the colour round circuit $p$, multiplying by each successive link
+entry with its indicated orientation. Set
+\[
+ B_p=\begin{pmatrix}0&A_p\\ A_p^*&0\end{pmatrix},\qquad
+ B_p^*=B_p,\quad B_p^2=I,\qquad
+ J^* B_p J=W_p=\operatorname{Re}\operatorname{Tr}(U_p)/3 .
+\]
+The reference stays at the base. A return test measures $B_p$ by
+undoing a controlled route around an $X$ test. Its negative outcome
+has probability $(1-\langle W_p\rangle)/2$. Instead of copying that
+outcome, give it a phase $-2b$ and undo the test. Up to global phase
+the operation is $\cos b+i B_p\sin b$. On retaining the links and
+setting the probe aside the complete marginal is
+\begin{equation}\label{eq:ym-kick}
+ \mathcal M_{p,b}(\rho)
+ =\cos^2 b\,\rho+\sin^2 b\,\operatorname{Tr}_{\rm probe}
+ (B_p J\rho J^* B_p)+i\sin b\cos b[W_p,\rho].
+\end{equation}
+Every branch counts. A probe left with colour may be kept at its
+base as a static spectator. Gauge transformations act on it too.
+The reduced link operator alone need not be supported in the
+source-free subspace after a finite pulse.
+
+\begin{theorem}[Retained comparisons on a finite graph]
+\label{thm:ym-retained}
+Alternate the electric rotations with one fresh return pulse
+$b_p=\beta_p t/n$ on each elementary circuit in a fixed order,
+$n$ times. For any initial trace-class preparation on the finite
+graph, the link marginal converges in trace norm to evolution under
+\[
+ H=\alpha\sum_e C_2(e)+\sum_p \beta_p(1-W_p).
+\]
+On invariant inputs the limiting dynamics preserves the pure gauge
+space. This realizes the Hamiltonian lattice prescription~\cite{ks1975}
+for the specified coefficients and graph.
+\end{theorem}
+\begin{proof}
+Take the electric interval $t/n$. With arbitrary spectators,
+the commutator with $B_p$ has trace norm as a map at most two.
+Taylor's formula with integral remainder for unitary conjugation
+therefore costs at most $2 b_p^2$ after the linear term on any
+density operator. The same holds for $W_p$. Their first derivatives
+agree after the partial trace by~\eqref{eq:ym-kick}. Thus replacing
+the pulses by the exact magnetic rotations costs at most
+$4t^2\sum_p\beta_p^2/n$ in trace norm. Multiplication operators
+$W_p$ commute. Their sum is bounded and the electric sum is
+self-adjoint, so the product formula converges strongly and hence on
+density operators in trace norm by finite-rank approximation.
+Both limiting generators commute with vertex gauge transformations.
+\end{proof}
+
+For a finite word input every finite experiment above can use a
+finite register. On the reachable subspace the exact route is an
+isometry into the next word space and extends to a unitary on a
+large enough space. To retain both senses of a route one may use the
+involution $B_p$ itself on the span of that subspace and its image,
+and identity on the complement. Include all intermediate words if
+the route is decomposed into individual traversals. Finite word
+approximations to general inputs are justified by trace contraction.
+For the ideal Hamiltonian there is also a local tail bound. If link
+$e$ starts at degree at most $m$, the amplitude above $m+d$ is at most
+\[
+ \sum_{j>d}\frac{(|t|\sum_{p\ni e}|\beta_p|)^j}{j!}.
+\]
+Use the interaction picture with only the incident magnetic
+multiplications removed, taking circuits simple. The remaining
+evolution preserves every degree filtration on this link. Each
+insertion raises the degree at most once. Bounding the Dyson
+integrals gives the estimate independently of the rest of the
+volume. It bounds leakage on this link at the stated time.
+For general truncation estimates see~\cite{tong2022}, and for
+auxiliary implementations of lattice interactions see~\cite{zohar2016}.
+
+The graph, relative-frame algebra, empty comparison, isotropic cost,
+circuit list and gains are supplied. Proposition~\ref{prop:ym-control}
+allows different graphs and interactions on the same receiver.
+In particular this synthesis does not identify an unprogrammed
+Yang--Mills evolution of the version 4 law.
+
+\subsection{Predicting a sixth reading from five returns}
+\label{sec:ym-sixth}
+
+Here is a finite experiment that uses the pulses themselves.
+The large repetition limit of Theorem~\ref{thm:ym-retained} is
+unnecessary. Observer 1 can predict the probability that observer
+10 will write a plus on the last route. Each uses the preparation,
+incidences and signed delays below. They need no agreed colour basis,
+origin of time or ordering of simultaneous commuting pulses.
+
+Use a separate faithful reference on the resolved link algebra.
+Calibrate the modular clock by checking equal weights within each
+electric multiplet and
+\[
+ -\log(p_r/p_0)=\lambda\, C_2(r)/C_F,\qquad C_F=4/3,\qquad
+ \lambda=\log(p_0/p_3)>0
+\]
+for the individual weights, with independent links. Check that
+the reference is diagonal in this basis. On finite words this is
+a finite comparison. In the full regular representation the
+corresponding heat weights are summable. The modular automorphism
+$\rho^{iu}(\cdot)\rho^{-iu}$ at negative $u$ then advances electric
+Heisenberg phases by $\lambda |u|$ per fundamental link. Denote
+this measured phase interval by $\Delta x$. Equivalent clock
+calibration can use the ratio of the ordered weights for a pair
+of levels. Each tick is a write by the named observer. Match the
+preparation, pulse and terminal records by their labels and sum
+the calibrated advances between them. Tied pulses may be grouped
+into one write. Refining a tick requires a corresponding modular
+operation. Neither the number of gates used in synthesis nor a
+dispatch index measures $\Delta x$. The reference test and the
+identification of the programmed electric advances with this
+clock are premises. The pure empty comparison serves as the signal
+preparation on separate trials.
+
+Take an oriented closed connected surface tiled by $F$ simple faces,
+with every edge in two different faces. Designate one face $d$
+as detector. Start on the empty links. For each other face $f$
+use~\eqref{eq:ym-kick} once at its recorded phase $x_f$ with
+$b_f=s_f\pi/4$, $s_f=\pm1$. Between pulses use only electric
+evolution. Measure the return bit of $d$ last at $x_d$.
+For every edge assign the delay to its earlier face, counting zero
+for a tie. Write
+\[
+ \Theta_f=\sum_{e\in\partial f}(x_{g(e)}-x_f)_+ ,
+\]
+where $g(e)$ denotes the other face incident on $e$.
+
+\begin{theorem}[Closed route comparison]
+\label{thm:ym-shell}
+If the tiled surface has Euler characteristic $\chi$, the terminal
+signed mean $m=2\Pr(+)-1$ is
+\[
+ m=2^{1-F}3^{\chi-2F}\prod_{f\ne d}s_f\sin\Theta_f .
+\]
+For a sphere the prefactor is $18^{1-F}$. Splitting one shared
+edge into independent links used once each gives zero when the
+remaining dual graph is connected.
+\end{theorem}
+\begin{proof}
+Expand each pulse into its even and odd parts in $s_f$.
+Under multiplication of a single link by a central cube root of
+unity, the even channel is neutral. Indeed in the quadratic term
+the two route orientations have orthogonal final bit labels,
+and within either label the phase cancels. The odd part
+$i s_f[W_f,\cdot]/2$ uses either a fundamental or a dual entry
+on each incident edge. Electric evolution commutes with centre
+translations. An integral on an edge touched by just one odd face
+vanishes, counting the detector as odd. Thus oddness propagates
+from the detector across the connected dual graph. A split edge
+kills this contribution. For the split control, assume the other
+incidences connect all faces to the detector, as on the cube.
+
+In the surviving term choose one trace orientation at every face.
+Centre neutrality requires the two traversals of each edge to be
+opposite. Exactly two global orientations survive. In either,
+integrating the pair of entries gives
+$\int U_{ij}\overline{U_{kl}}=\delta_{ik}\delta_{jl}/3$.
+The identifications leave one free colour per vertex. With $V$
+vertices and $E$ edges the normalized integral including both
+orientations is $2(2\cdot3)^{-F}3^{V-E}$.
+
+It remains to compute the phases in each commutator term.
+Choose $\eta_f=+1$ for multiplication on the ket and $-1$ for
+multiplication on the bra. From the first use of an edge until
+the second, just one side has a fundamental or dual entry. This
+gives the factor $\exp[-i\eta_f(x_g-x_f)]$. After the second use
+there is no further insertion on this edge. Its free evolution
+drops out of its partial trace, even in the presence of other
+entangled links. This argument can be applied by expanding the
+colour indices before any integration. Thus the phase depends only
+on the earlier face. The sum for that face is
+\[
+ \frac{i s_f}{2}\sum_{\eta=\pm1}\eta e^{-i\eta\Theta_f}
+ =s_f\sin\Theta_f .
+\]
+The product gives the formula, since $V-E=\chi-F$.
+\end{proof}
+
+\paragraph{Two faces and a rectangle.}
+Compare adjacent squares and close the surface with their outer
+six-edge rectangle. With simultaneous pulses and a delay $x$ to
+the detector, $m=s_1s_2\sin^2(3x)/324$. For $x=\pi/6$ the
+plus probability is $1/2+s_1s_2/648$. The shared-edge control
+gives $1/2$ when the two copies of that link are independent.
+These are unconditional probabilities. Orientations and failed
+probe returns are never discarded.
+
+There is a stronger test of the shared electric representation
+on a different preparation. Use the normalized product of the
+two unnormalized oriented fundamental characters on the empty
+links. Its norm is one by integrating a private edge of each
+square. Projection onto the shared-link singlet gives the outer
+character divided by three. The orthogonal part on this link is
+in the adjoint, since $3\otimes\bar3=1\oplus8$. The six private
+edges cost $6C_F$ and the additional cost is either zero or
+$C_A=3$. Thus a projection back onto the prepared ray after
+electric advance $x$ has probability
+\[
+ \left|\tfrac19+\tfrac89 e^{-i(9/4)x}\right|^2 .
+\]
+At $x=4\pi/9$ this is $49/81$. With two independent copies the
+product has sharp electric cost and returns with certainty.
+This is a comparison of preparations and overlaps. It is not a
+claim that unobserved simultaneous link values exist.
+
+\paragraph{The six faces of a cube.}
+Use the bottom face first, then the four sides together after
+$\pi/8$, then read the top after a further $\pi/2$. The bottom
+has $\Theta=4\pi/8$ and each side has $\Theta=\pi/2$. Thus
+\[
+ \Pr(+)=\tfrac12+\frac{\prod_f s_f}{3\,779\,136}
+ \qquad(f\text{ ranges over the five pulses}).
+\]
+Advancing all five faces together gives zero contrast, because the
+bottom has no later neighbour. A missing pulse gives zero by the
+same centre test. Reversing one sign reverses the small excess.
+The numerical denominator is a consequence of five Haar comparisons.
+No resolution of that small excess is presumed. With phase errors
+$|\delta\Theta_f|\le r_f\le\pi/2$ about the maxima, the fractional
+loss is at most $\sum_f r_f^2/2$ by the cosine bound. For general
+settings the absolute mean error is at most the prefactor times
+$\sum_f|\delta\Theta_f|$. Add apparatus and preparation errors in
+probability separately.
+
+The checks in \path{code/yang_mills/colour_returns.py} sum the
+individual orientations and both sides of the density operator,
+identify the colour indices on each edge and test these controls.
+A successful reading constrains the reuse of links along the
+specified routes. The abstract incidences give the same answer
+on a flat drawing of the cube graph with the same face list.
+The result alone determines neither a spatial dimension nor an
+interacting continuum limit. In particular the factor per face
+is a pulse response on empty links. Inferring a vacuum string
+tension or a mass gap from it would require a different argument.
+
+\subsection{Which routes meet, inferred from the records}
+\label{sec:ym-inference}
+
+Suppose a laboratory discloses the face labels, the recorded
+delays, a perimeter bound $K$ and the class of closed oriented
+comparisons in Theorem~\ref{thm:ym-shell}. It withholds every
+edge list. How much can a receiver reconstruct? Let $a_{ij}$
+be the number of links shared by faces $i,j$. The two procedures
+below use different preparations. Neither requires a reading of a
+link value.
+
+\begin{proposition}[One terminal bit at several settings]
+Number the faces in order of strictly increasing $x_i$, with
+the detector last. Choose a phase shift $h>0$ small enough to
+preserve this order under the settings below and to keep
+$K(x_F-x_1+2h)<\pi$. If the all-positive mean $m(x)$ is nonzero,
+$1+2(F-1)+\binom{F-1}{2}$ exact terminal probabilities suffice
+to recover every $a_{ij}$ and the common prefactor. This predicts
+the means for all other delays and signs on the same labelled
+family.
+\end{proposition}
+\begin{proof}
+There must be a later neighbour of each pulse or its sine would
+vanish. An order with this property exists by ordering a rooted
+spanning tree from leaves to root. The count assumes one such
+order. It excludes any search for it.
+
+Take the base reading, the two shifts $\pm h$ of each pulse and
+the joint positive shift of each pair of pulses. Process faces
+from first to last. Divide the mean at each setting $y$ by the
+known sine factors of the earlier rows to obtain $R_i(y)$.
+Write $d_i=\sum_{j>i}a_{ij}$. Later factors do not depend on
+$y_i$. For $e_i$ the coordinate vector,
+\[
+ \frac{R_i(x+h e_i)+R_i(x-h e_i)}{2R_i(x)}
+       =\cos(d_i h),\qquad
+ \frac{R_i(y+h e_i)}{R_i(y)}
+       =\cos(d_i h)-\sin(d_i h)\cot\Theta_i(y).
+\]
+The first equation determines $d_i$ since $0<d_i h<\pi$.
+The second determines $\Theta_i(y)$ in $(0,\pi)$ at $y=x$
+and $y=x+h e_j$ for $i<j<F$. Subtraction gives $a_{ij}h$.
+The remaining count belongs to the detector. Dividing out every
+sine gives the prefactor. This proves the result by induction.
+\end{proof}
+
+On the cube, observer 1 uses the six named faces in bottom,
+cyclic side and top order, with bound four, $h=2\arctan(1/48)$
+and base phases $(1,4,7,10,13,16)h$. Both sine and cosine of $h$
+are rational. The 21 exact means in
+\path{code/yang_mills/receipts/route_inference.json} come from
+the individual index contractions. For a candidate row, compute
+its predicted ratio $r=m(b)/m(a)$ at a pair of settings differing
+only in the tested coordinate, including the known earlier rows.
+Absolute errors at most $\epsilon$ in each signed mean require
+\[
+ |\widehat m(b)-r\widehat m(a)|\le (1+|r|)\epsilon .
+\]
+The least over wrong rows of the largest normalized residual in
+the exact table exceeds $3.05\,10^{-11}$. Thus uniform errors below
+$1.52\,10^{-11}$ in these means preserve unique elimination by
+this test, using the same error radius on the measured table.
+This is a sufficient resolution for a particular protocol.
+The recovered prefactor is $1/1\,889\,568$ on the exact table.
+
+\paragraph{A larger signal on a second preparation.}
+Observer 10 is told that the surface is a sphere, two faces meet
+in at most one link, and each member of a pair has a private link.
+Use the character product experiment for every pair, without
+choosing their relative orientation in advance. At $x=4\pi/9$
+the three return probabilities are
+\[
+\begin{array}{c|ccc}
+\text{shared traversal}&\text{none}&\text{opposite}&\text{equal}\\ \hline
+\Pr(\text{return})&1&49/81&1/3 .
+\end{array}
+\]
+For equal senses the $6$ and $\bar3$ in $3\otimes3$ have weights
+$2/3,1/3$ by the private edge integrations and Casimirs $10/3,4/3$.
+Their phase difference is $2\pi/3$. Conjugating both colours gives
+the same probabilities. In particular the detector can infer
+adjacency without first learning which of two senses to use.
+
+A common preparation is possible with access to the labelled routes,
+their coherent inverses and a reflection about the ready input.
+Projecting the returned singlet of each of two separate directed
+colour probes onto its reference gives the product of the characters
+divided by nine. Its norm is $1/9$ for every allowed pair. Include a
+ready flag with success amplitude $9\sin(\pi/30)$ to reduce the joint
+success amplitude to $\sin(\pi/30)$. Reflect in the prepared ray
+by undoing the preparation around the ready reflection. Together
+with a sign on joint success this gives the usual two-reflection
+rotation. In the success and failure plane each iteration adds
+$2\pi/30$ to the initial angle $\pi/30$ from the failure axis.
+Seven iterations give the success ray with certainty. Undo the
+whole preparation after the electric advance to test the return.
+This needs no heralded sample or advance knowledge of the incidence
+numbers. The flag and reflections are coherent apparatus.
+
+For $N$ independent trials per pair, classify by the nearest
+probability. The minimum half separation is $11/81$. A systematic
+error bounded by $b<11/81$ per probability gives by Hoeffding's
+inequality and a union bound
+\[
+ \Pr(\text{any wrong class})\le
+ F(F-1)\exp[-2N(11/81-b)^2].
+\]
+For the six faces, $N=512$ and ideal apparatus this is below
+$1.89\,10^{-7}$. This bound concerns the classification under the
+stated alternatives. Other interactions can reproduce those three
+numbers. The calculations in \path{code/yang_mills/colour_probe.py}
+also sum the complete two-pulse colour intensities on the strip,
+using the eight generator matrices. After setting the shared
+frame to identity, the two private paths are independent Haar
+matrices. Each intensity uses one entry and one conjugate at most
+per path. The detector contributes one more entry of either sense.
+Averaging the three centre phases kills unmatched terms. The nine
+orthogonal qutrit shifts times phases integrate the remaining
+single entry pairs exactly by completeness.
+
+\paragraph{Agreement on the unused schedule.}
+In \path{code/yang_mills/route_inference.py} the second receiver's
+$7\,680$ binary trials are simulated. Both receivers recover the
+same twelve incidences. Using the inferred prefactor for observer 1
+and the sphere formula for observer 10, both predict
+$1\,889\,569/3\,779\,136$ for the held-out all-positive cube
+schedule. Direct contraction gives that value. This is a prediction
+from larger pair contrasts for observer 10, even if its detector
+cannot resolve the small final excess directly. The exact table,
+simulated counts and implication are distinct sources of evidence.
+No primary journal or laboratory run is attributed these outcomes.
+
+These records determine the labelled dual incidence matrix and,
+with absolute normalization, the Euler characteristic on the given
+class. They leave the cyclic ordering of edges unresolved whenever
+different orderings have those invariants. Different spatial embeddings with the same input to the formula
+are indistinguishable. A claim of bulk reconstruction would have
+to specify further common readings that fix the missing geometry.
+
+\subsection{A volume-independent interval for the colour Hamiltonian}
+\label{sec:ym-colour-bound}
+
+The retained-probe limit has a gap that can be bounded explicitly
+on one range of couplings. The input is the Hamiltonian of
+Theorem~\ref{thm:ym-retained}, with the full link spaces. Measuring
+the following correlation requires its interacting vacuum. The
+pair and cube experiments use the empty links and do not measure
+this vacuum correlation.
+
+\begin{theorem}[Full $SU(3)$ links at fixed spatial spacing]
+\label{thm:ym-colour-bound}
+On a finite graph with simple square circuits, at least one square
+and at most four squares per link, set
+\[
+ H=\alpha\left[\sum_e C_2(e)+\sum_p b_p(1-W_p)\right],
+ \qquad \alpha>0,\qquad 0\le b_p\le 1/512 .
+\]
+This includes open cubic boxes and periodic cubic boxes of side
+at least three. The vacuum $\Omega$ is unique and gauge invariant.
+In the pure gauge sector the first excitation satisfies
+\[
+ \frac{\alpha}{5}\log(5/3)\le\Delta\le16\alpha .
+\]
+For any square let $v=(W_p-\langle W_p\rangle)\Omega$ and put
+$C(t)=\langle v,e^{-t(H-E_0)}v\rangle$. Then
+\[
+ C(0)>1/24,\qquad
+ e^{-16\alpha t}\le C(t)/C(0)\le(3/5)^{\alpha t/5}
+ \quad(t\ge0).
+\]
+The lower gap bound holds even before restriction to the gauge
+sector. All constants are independent of volume.
+\end{theorem}
+
+\begin{proof}
+Work in units $\alpha=1$. On the finite product the electric
+operator has compact resolvent. The bounded perturbation preserves
+this property. The semigroup is positivity improving by comparison
+with the free heat kernel, with lower multiplier
+$\exp(-t\|\sum b_p(1-W_p)\|_\infty)$ by the product formula.
+Consequently the ground vector is unique up to phase and can be
+taken strictly positive almost everywhere. Vertex transformations
+preserve that choice.
+
+\paragraph{One coarse time interval.}
+Let $k_T$ be the normalized single-link heat kernel. At $T=5$,
+\[
+ |k_T(g)-1|\le\sum_{(p,q)\ne(0,0)}
+ d_{pq}^2 e^{-5c_{pq}} < 1/40 ,
+\]
+by the character expansion. In our normalization
+$d_{pq}=(p+1)(q+1)(p+q+2)/2$ and
+$c_{pq}=(p^2+q^2+pq)/3+p+q$.
+The two terms of total degree one sum to $18e^{-20/3}$.
+For $n=p+q\ge2$, $c_{pq}\ge n+n^2/4\ge3n/2$ and
+$d_{pq}\le(n+2)^3/8$. The tail is bounded by the series with
+terms $(n+1)(n+2)^6 e^{-15n/2}/64$, starting at $192e^{-15}$,
+with ratio bounded by $6e^{-15/2}$. The positive exponential
+series through degree eleven gives $e^{20/3}>750$ and
+$e^{15/2}>1500$. Hence the oscillation of $\log k_T$ is at most
+$u=\log(41/39)<2/39$.
+
+\paragraph{A classical integral for the transfer.}
+Use a finite interval of integer multiples of $T$, with constant
+end vectors, and subdivide each interval into $m$ free heat steps
+of size $T/m$ interlaced with the magnetic multiplication at their
+left endpoints. For each link and interval keep its two endpoint
+values. Integrate the interior values conditionally by a free
+heat bridge. Concretely its density is the product of the $m$
+free kernels divided by $k_T$ between the two endpoints. A uniform
+random seed produces this finite list given the endpoints, by
+successive conditional sampling. Seeds are independent before
+weighting. This change of variables is useful because the
+individual fine heat kernels need no uniform mixing bound.
+
+Group a link value at a coarse slice and its outgoing seed as
+one variable with reference measure Haar times uniform. The last
+slice needs no seed. Relative to this product measure there are
+only two kinds of factors. A temporal kernel joins two successive
+variables on the same link. For each square in each interval one
+factor is
+\[
+ \exp\left[\frac{T b_p}{m}
+           \sum_{r=0}^{m-1}(W_p(r)-1)\right].
+\]
+It involves at most eight variables, the four links at the two
+slices. Its log oscillation is at most $2T b_p$ even when the
+interior samples depend discontinuously on the endpoints. These
+bounds are uniform in $m$.
+
+\paragraph{Influence across slices.}
+For clarity we give the finite coupling argument behind the
+Dobrushin estimate~\cite{rvh}. A factor of log oscillation $l$
+contributes at most $l/2$ to the variation distance of one
+conditional law when one other variable in the factor changes.
+Indeed the change in log weight has oscillation at most $2l$.
+Along linear interpolation of the log weights the derivative of
+an event probability is a covariance with that change. The
+standard deviations are bounded by $1/2$ and $l$ respectively.
+Sum this bound for the shared factors and call the resulting
+influence bounds $c_{ij}$, with $c_{ii}=0$. Each row sums to at most
+\[
+ q=u+2\cdot4\cdot7\,T\max_p b_p
+ < 2/39+280/512 < 3/5 .
+\]
+The first term counts two temporal neighbours. At most four
+squares touch the link in each of two intervals, each with at most
+seven other variables.
+
+Fix all variables on slice zero in two different ways. On the
+remaining finite set of $M$ variables couple the two conditional
+laws by resampling a uniformly chosen variable from its two
+conditional distributions with maximal agreement. Start with the
+correct marginals, which each update preserves. For the mismatch
+probabilities $p_i$ the update obeys
+\[
+ p_i'\le (1-1/M)p_i+M^{-1}\sum_j c_{ij}p_j
+\]
+off the fixed slice, with $p_j\le1$ on it. The vector $q^{|k|}$
+at slice $k$ is a supersolution because neighbours differ in slice
+by at most one. The largest positive excess above it is multiplied by
+at most $1-(1-q)/M$ per update. Taking arbitrarily
+many updates bounds the difference of conditional means of a
+bounded function $f$ of $s$ variables on slice $k$ by
+$2s\|f\|_\infty q^{|k|}$. This compares the same marginals at
+every iteration.
+
+\paragraph{From transfer readings to the entire spectrum.}
+In particular the covariance of a bounded link function with its
+conjugate $k$ slices later is bounded in absolute value by
+$2s\|f\|_\infty^2 q^k$. First take $m\to\infty$ with finitely many
+coarse slices, using strong product convergence with the bounded
+insertions. Then take both ends to infinity. The constant end
+vectors have positive overlap with the ground vector. Spectral
+projection gives the vacuum covariance
+\[
+ \langle v_f,e^{-5k(H-E_0)}v_f\rangle,\qquad
+ v_f=(f-\langle f\rangle)\Omega .
+\]
+The bound survives both limits. Its positive spectral measure
+cannot give mass below $\log(5/3)/5$ on the centered space.
+Indeed any mass through a smaller energy would decay more slowly
+than the bound. Bounded multiplication functions times the
+positive $\Omega$ are dense by truncating the quotient by $\Omega$.
+Centering gives density on its orthogonal complement. This proves
+the lower gap bound and hence the single-separation matrix
+inequality of Theorem~\ref{thm:one-lag} with $h=5/\alpha$ and
+$q=3/5$ after restoring units.
+
+\paragraph{A nonzero local reading.}
+Condition on all variables except one link and its outgoing seed
+on the square at an interior slice. The conditional log oscillation
+is bounded by $2u+8\cdot 2T/512<2/7<\log(4/3)$. Its density
+relative to the reference is uniformly greater than $3/4$.
+For every constant $a$, the conditional mean of $(W_p-a)^2$
+therefore exceeds $3/4$ times its single-link Haar mean. That
+Haar variance is $1/18$ by fundamental orthogonality and centre
+symmetry. The strict uniform margin survives the two limits.
+Taking $a$ to be the vacuum mean proves the variance bound.
+
+The ground equation and integration by parts give
+$\langle v,(H-E_0)v\rangle=\int|\nabla W_p|^2|\Omega|^2$
+in electric units. Each of the four links contributes at most
+$1/6$ pointwise, since for a unitary $U$ the generator completeness
+identity gives
+$\sum_a|\operatorname{Tr}(t^aU)|^2=(3-|\operatorname{Tr}U|^2/3)/2$.
+Divide by nine for the normalized real trace. The centered vector
+is gauge invariant and its energy quotient is at most 16.
+The variational principle and Jensen's inequality on the normalized
+spectral measure give the remaining bounds.
+\end{proof}
+
+\begin{corollary}[A heat criterion for other groups]
+Let $G$ be compact, connected and simple with a bi-invariant electric
+Laplacian, and let $W_p$ be the real normalized character in a
+finite-dimensional nontrivial unitary representation. Take any $T>0$ such that
+\[
+ r(T)=\sum_{\lambda\ne 1}d_\lambda^2 e^{-T c_\lambda}<1/40 .
+\]
+On the same class of graphs, if $T\max_p b_p\le5/512$ with
+nonnegative coefficients, the gap is at least
+$\alpha\log(5/3)/T$ and the local variance exceeds three quarters
+of the Haar variance.
+\end{corollary}
+\begin{proof}
+The heat trace is finite at every positive time and tends to one,
+so such a $T$ exists. The proof of Theorem~\ref{thm:ym-colour-bound}
+uses the group only through this oscillation estimate, positivity
+of the heat kernel and $|W_p|\le1$ up to the variance comparison.
+The same influence and single-link density bounds apply. The
+character has nonzero Haar variance since it takes value one
+at the identity and has strictly smaller real normalized trace
+somewhere else.
+\end{proof}
+
+The rational estimates are reproduced in
+\path{code/yang_mills/colour_gap.py}. The interval $5/\alpha$
+is a Euclidean transfer separation. Its connection to ordered
+readings on calibrated observer clocks uses the positive-energy
+integral of Theorem~\ref{thm:one-lag} and its discussion. No
+Euclidean slice sets an observer's tick. For example an observer
+measuring the ordered square correlation in the interacting
+vacuum can compare its Cauchy-weighted average at that separation
+with its equal-time variance. The ratio is at most $3/5$.
+
+At fixed $\alpha$ the inequalities survive any pointwise limit
+of these correlations through increasing boxes. If $\alpha$ tends
+to infinity while all $b_p$ stay in this interval, every centered
+correlation with bounded equal-time variance vanishes at fixed
+positive physical separation by the spectral bound. Thus this
+range supplies a volume estimate and excludes that particular
+refinement as a source of nonzero separated readings. The
+weak-coupling spatial refinement in four dimensions lies outside
+the estimate.
+
+\input{tex_fragments/COLOUR_SCALING}
+
+\input{tex_fragments/FIXED_SEPARATION}
+
+\input{tex_fragments/REPAIR_COMPARISON}
+
+\input{tex_fragments/RECORD_HEAT}
+\input{tex_fragments/LOCAL_GAP}
+\input{tex_fragments/PATCH_TRANSFER}
+\input{tex_fragments/SEPARATED_REPAIR}
+\input{tex_fragments/CONDITIONAL_REPAIR}
+\input{tex_fragments/OBSERVER_DERIVATIVES}
+\input{tex_fragments/LOCAL_CURVATURE_LIMIT}
+\input{tex_fragments/TRANSPORTED_APERTURE}
+\input{tex_fragments/PLAQUETTE_CONTROL}
+\input{tex_fragments/CONDITIONAL_SLOPE}
+
 \section{Physical scope}
 \label{sec:physical-scope}
+
+In the conformal comparison the ratio of the third reading
+to the three pair factors in Section~\ref{sec:plaquette-control}
+is nonzero. This is a property of a composite observable.
+The underlying field strengths are free in that limit.
+Exact dilations rescale positive translation energies
+arbitrarily close to zero. Thus a nontrivial conformal vacuum
+theory with such excitations on infinite flat space has no
+positive mass gap. A first level on a fixed compact region
+does not change this argument.
+
+At fixed physical separations
+Theorem~\ref{thm:group-fixed} retains a changing signal for
+each group. Proposition~\ref{prop:exceptional-repair} gives
+a sufficient condition for a lower energy bound on this
+limiting space with a class of rare conditioning data removed
+from the estimate. The estimates above do not establish its mixing
+and conditional variance premises. A Clay proof would also
+require identification of the relativistic theory and its
+Yang--Mills observables. Equality of two generators is stronger
+than a comparison of their quadratic forms.
 
 A Clay-level conclusion through the stated repair-transfer route requires
 the finite transfer receipt and a uniform
@@ -1682,6 +2666,108 @@ K.~Osterwalder and R.~Schrader,
 F.~Peter and H.~Weyl,
 ``Die Vollst\"andigkeit der primitiven Darstellungen einer geschlossenen kontinuierlichen Gruppe,''
 \emph{Mathematische Annalen} \textbf{97} (1927), 737--755.
+
+\bibitem{localCyclicity}
+E. Witten, \emph{Notes on Some Entanglement Properties of Quantum
+Field Theory}, \url{https://arxiv.org/abs/1803.04993}.
+
+\bibitem{patchFisher}
+N. Rougerie, \emph{On two properties of the Fisher information},
+\url{https://arxiv.org/abs/1912.03150}.
+
+\bibitem{laguerreHeat}
+NIST Digital Library of Mathematical Functions,
+\href{https://dlmf.nist.gov/18.3}{orthogonality of classical polynomials}
+and \href{https://dlmf.nist.gov/18.9}{recurrence relations}.
+
+\bibitem{ludewigHeat}
+M. Ludewig,
+\emph{Strong Short Time Asymptotics and Convolution Approximation of the Heat Kernel},
+\href{https://arxiv.org/abs/1607.05152}{arXiv:1607.05152}.
+
+\bibitem{biskupChess}
+M. Biskup, \emph{Reflection Positivity and Phase Transitions},
+\href{https://www.math.ucla.edu/~biskup/PDFs/papers/Prague-School.pdf}{Section 4.3}.
+
+\bibitem{neebWockel}
+K.-H. Neeb and C. Wockel,
+\emph{Central extensions of groups of sections}, Remark B.8(c),
+\href{https://arxiv.org/abs/0711.3437}{arXiv:0711.3437}.
+
+\bibitem{keylCurve}
+M. Keyl, \emph{Quantum fields on timelike curves},
+\href{https://arxiv.org/abs/math-ph/0012024}{arXiv:math-ph/0012024}.
+
+\bibitem{shenStrong}
+H. Shen, R. Zhu and X. Zhu,
+\emph{A stochastic analysis approach to lattice Yang--Mills at strong coupling},
+\href{https://arxiv.org/abs/2204.12737}{arXiv:2204.12737}.
+
+\bibitem{heatGuan}
+Y. Guan, K. Balasubramanian and S. Ma,
+\emph{Riemannian Proximal Sampler for High-accuracy Sampling on Manifolds},
+\href{https://arxiv.org/abs/2502.07265}{arXiv:2502.07265}.
+
+\bibitem{heatKlartag}
+B. Klartag and O. Ordentlich,
+\emph{The strong data processing inequality under the heat flow},
+\href{https://arxiv.org/abs/2406.03427}{arXiv:2406.03427}.
+
+\bibitem{liYauKernel}
+P. Li and S.-T. Yau,
+\emph{On the parabolic kernel of the Schr\"odinger operator},
+Acta Mathematica \textbf{156} (1986), 153--201.
+\href{https://doi.org/10.1007/BF02399203}{doi:10.1007/BF02399203}.
+
+\bibitem{oscillatorLR}
+B.~Nachtergaele, H.~Raz, B.~Schlein and R.~Sims,
+\emph{Lieb--Robinson Bounds for Harmonic and Anharmonic Lattice Systems},
+\url{https://arxiv.org/abs/0712.3820}.
+
+\bibitem{bgl}
+R.~Brunetti, D.~Guido and R.~Longo,
+\emph{Modular Structure and Duality in Conformal Quantum Field Theory},
+\url{https://arxiv.org/abs/funct-an/9302008}.
+
+\bibitem{besselGram}
+NIST Digital Library of Mathematical Functions,
+\href{https://dlmf.nist.gov/18.17}{Gegenbauer transforms, equations
+18.17.17--18.17.18}, and
+\href{https://dlmf.nist.gov/10.22.E57}{Bessel integral 10.22.57}.
+
+\bibitem{chatterjeeHiggs}
+S.~Chatterjee, \emph{A scaling limit of $\mathrm{SU}(2)$ lattice
+Yang--Mills--Higgs theory}, \url{https://arxiv.org/abs/2401.10507}.
+
+\bibitem{maxwellCFT}
+S.~El-Showk, Y.~Nakayama and S.~Rychkov,
+\emph{What Maxwell theory in $D\ne4$ teaches us about scale and
+conformal invariance}, \url{https://arxiv.org/abs/1101.5385}.
+
+\bibitem{rvh}
+P.~Rebeschini and R.~van Handel,
+\emph{Comparison Theorems for Gibbs Measures},
+\url{https://arxiv.org/abs/1308.4117}.
+
+\bibitem{ks1975}
+J.~Kogut and L.~Susskind,
+``Hamiltonian formulation of Wilson's lattice gauge theories,''
+\emph{Phys.\ Rev.\ D} \textbf{11} (1975), 395.
+\url{https://doi.org/10.1103/PhysRevD.11.395}
+
+\bibitem{eickbusch}
+A.~Eickbusch et al.,
+``Fast universal control of an oscillator with weak dispersive coupling
+to a qubit,'' \url{https://arxiv.org/abs/2111.06414}.
+
+\bibitem{tong2022}
+Y.~Tong, V.~V.~Albert, J.~R.~McClean, J.~Preskill and Y.~Su,
+``Provably accurate simulation of gauge theories and bosonic systems,''
+\url{https://arxiv.org/abs/2110.06942}.
+
+\bibitem{zohar2016}
+E.~Zohar, A.~Farace, B.~Reznik and J.~I.~Cirac,
+``Digital lattice gauge theories,'' \url{https://arxiv.org/abs/1607.08121}.
 
 \bibitem{gross-taylor}
 D.~J.~Gross and W.~Taylor,

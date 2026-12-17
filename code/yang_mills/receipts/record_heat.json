@@ -1,0 +1,194 @@
+{
+  "scope": "Finite character projection on synthetic equal-time means. Calibrated lag 1/4 in lattice units. Neither infinite volume nor a certified spectral enclosure.",
+  "fits": [
+    {
+      "cut": 1,
+      "steps": 4,
+      "repair_rate": 3.1462688504597183,
+      "lag": 0.4165210140052594,
+      "smallest_pivot": 0.011475671591761034
+    },
+    {
+      "cut": 1,
+      "steps": 64,
+      "repair_rate": 3.641708841813965,
+      "lag": 0.3997304266434977,
+      "smallest_pivot": 0.008776490530186632
+    },
+    {
+      "cut": 1,
+      "steps": 1024,
+      "repair_rate": 3.6771964824530623,
+      "lag": 0.39863382330557273,
+      "smallest_pivot": 0.008621854998261572
+    },
+    {
+      "cut": 1,
+      "steps": 16384,
+      "repair_rate": 3.6794345109235405,
+      "lag": 0.39856509228644527,
+      "smallest_pivot": 0.008612244548861562
+    },
+    {
+      "cut": 1,
+      "steps": 262144,
+      "repair_rate": 3.6795744666832406,
+      "lag": 0.3985607958426202,
+      "smallest_pivot": 0.008611644107596211
+    },
+    {
+      "cut": 2,
+      "steps": 4,
+      "repair_rate": 3.1377137288845147,
+      "lag": 0.41696331117522695,
+      "smallest_pivot": 0.00046926096530720655
+    },
+    {
+      "cut": 2,
+      "steps": 64,
+      "repair_rate": 3.630604071199716,
+      "lag": 0.4001181886506488,
+      "smallest_pivot": 0.00028270474029658607
+    },
+    {
+      "cut": 2,
+      "steps": 1024,
+      "repair_rate": 3.6658959063840895,
+      "lag": 0.39901798910252345,
+      "smallest_pivot": 0.00027336631652974196
+    },
+    {
+      "cut": 2,
+      "steps": 16384,
+      "repair_rate": 3.6681215269670524,
+      "lag": 0.3989490324675096,
+      "smallest_pivot": 0.0002727908311285603
+    },
+    {
+      "cut": 2,
+      "steps": 262144,
+      "repair_rate": 3.668260706561612,
+      "lag": 0.398944721913999,
+      "smallest_pivot": 0.0002727548949781
+    },
+    {
+      "cut": 4,
+      "steps": 4,
+      "repair_rate": 3.1375510479055033,
+      "lag": 0.41696578707326387,
+      "smallest_pivot": 6.3836924264393075e-06
+    },
+    {
+      "cut": 4,
+      "steps": 64,
+      "repair_rate": 3.630402863164168,
+      "lag": 0.4001199798774371,
+      "smallest_pivot": 2.5895896903228833e-06
+    },
+    {
+      "cut": 4,
+      "steps": 1024,
+      "repair_rate": 3.665691715107547,
+      "lag": 0.39901974212221064,
+      "smallest_pivot": 2.4393209456606634e-06
+    },
+    {
+      "cut": 4,
+      "steps": 16384,
+      "repair_rate": 3.6679171465392133,
+      "lag": 0.39895078311645055,
+      "smallest_pivot": 2.4301899961603062e-06
+    },
+    {
+      "cut": 4,
+      "steps": 262144,
+      "repair_rate": 3.668056314301145,
+      "lag": 0.39894647241319264,
+      "smallest_pivot": 2.4296203144198533e-06
+    },
+    {
+      "cut": 6,
+      "steps": 4,
+      "repair_rate": 3.137550851538589,
+      "lag": 0.41696578815122187,
+      "smallest_pivot": 3.902109195853384e-07
+    },
+    {
+      "cut": 6,
+      "steps": 64,
+      "repair_rate": 3.630402650984949,
+      "lag": 0.4001199804688413,
+      "smallest_pivot": 1.2342909266880483e-07
+    },
+    {
+      "cut": 6,
+      "steps": 1024,
+      "repair_rate": 3.665691501402546,
+      "lag": 0.39901974269188817,
+      "smallest_pivot": 1.143935639050521e-07
+    },
+    {
+      "cut": 6,
+      "steps": 16384,
+      "repair_rate": 3.667916932736367,
+      "lag": 0.3989507836842022,
+      "smallest_pivot": 1.1384942472758001e-07
+    },
+    {
+      "cut": 6,
+      "steps": 262144,
+      "repair_rate": 3.6680561004921737,
+      "lag": 0.39894647298605285,
+      "smallest_pivot": 1.1381549465055317e-07
+    },
+    {
+      "cut": 10,
+      "steps": 4,
+      "repair_rate": 3.1375508505725525,
+      "lag": 0.41696578815464613,
+      "smallest_pivot": 1.6430675924766937e-08
+    },
+    {
+      "cut": 10,
+      "steps": 64,
+      "repair_rate": 3.630402650082107,
+      "lag": 0.4001199804703559,
+      "smallest_pivot": 3.560235267695361e-09
+    },
+    {
+      "cut": 10,
+      "steps": 1024,
+      "repair_rate": 3.6656915005000914,
+      "lag": 0.3990197426933527,
+      "smallest_pivot": 3.2154184798592907e-09
+    },
+    {
+      "cut": 10,
+      "steps": 16384,
+      "repair_rate": 3.6679169318339224,
+      "lag": 0.3989507836863429,
+      "smallest_pivot": 3.1949460421541915e-09
+    },
+    {
+      "cut": 10,
+      "steps": 262144,
+      "repair_rate": 3.6680560995897293,
+      "lag": 0.3989464729903652,
+      "smallest_pivot": 3.1936705953830653e-09
+    }
+  ],
+  "haar_control": {
+    "cut": 4,
+    "steps": 262144,
+    "repair_rate": 0.6666664547390857,
+    "lag": 0.8464817248878861,
+    "smallest_pivot": 1.0
+  },
+  "half_electric_control": {
+    "cut": 6,
+    "steps": 262144,
+    "repair_rate": 1.8340303697880465,
+    "lag": 0.6314908290102631,
+    "smallest_pivot": 1.1381436380706315e-07
+  }
+}

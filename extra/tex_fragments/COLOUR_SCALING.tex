@@ -1,0 +1,1049 @@
+\section{Short distances in the interacting colour vacuum}
+\label{sec:colour-scaling}
+
+Can two receivers use the \emph{same} interacting link vacuum and
+predict the same continuum readings without fixing a colour at
+each site? We give a short-distance result for the Hamiltonian
+of Theorem~\ref{thm:ym-retained}. The comparisons are bounded and
+the evolution is in real time. The limiting theory on these
+comparisons is the colour-invariant part of eight free Maxwell
+fields. Its composite readings have nonzero connected higher
+correlations. It has no positive gap.
+
+The scale of this conclusion matters. Write $a$ for the spatial
+spacing in a chosen calibration, $n$ for the number of spacings
+in a detector width and $L$ for the periodic side in links.
+We prove the result for
+\begin{equation}\label{eq:colour-window}
+ n\longrightarrow\infty,\qquad L\ge 8 n^6,\qquad
+ 0<g\le n^{-240}.
+\end{equation}
+The exponents are sufficient bounds. For example if
+$g^2=1/\log(1/a)$ in fixed units, one can take
+$n=\lfloor(\log(1/a))^{1/500}\rfloor$. The width $an$ then
+shrinks to zero. This is a test of the short-distance sector on
+that trajectory. Keeping $an=1$ instead is possible under
+\eqref{eq:colour-window} only with a much faster decrease of $g$.
+For comparison a different small-coupling limit with a Higgs field
+is studied in~\cite{chatterjeeHiggs}. Here the link Hamiltonian
+has no matter or Higgs term.
+
+\subsection{The readings and the clock}
+\label{sec:colour-labels}
+
+On a cubic three-torus use positive links and faces $23,31,12$.
+Take Hermitian generators with $\operatorname{tr}(t^a t^b)=
+\delta_{ab}/2$. Let $\partial_e^a$ differentiate the change
+$U_e\mapsto e^{is t^a}U_e$ at $s=0$. In lattice units take
+\begin{equation}\label{eq:colour-K}
+ K=aH=\tfrac12\sum_{e,a}(p_e^a)^2+\sum_p V_p,\qquad
+ p_e^a=-ig\partial_e^a,\qquad
+ V_p=\frac{6}{g^2}(1-W_p)=\frac{\|U_p-I\|_{\rm HS}^2}{g^2}.
+\end{equation}
+Here $a$ in a generator superscript is a colour index.
+The magnetic coefficient gives unit small-wave speed in lattice
+units. In the notation of Theorem~\ref{thm:ym-colour-bound},
+$\alpha=g^2/(2a)$ and $b_p=12/g^4$. No part of the small-$b_p$
+proof applies in \eqref{eq:colour-window}. Work on the full product
+of the Haar link spaces. The positive normalized ground vector
+$\Omega$ is unique by the heat kernel argument and invariant under
+translations and vertex gauge changes. Thus it is also the physical
+vacuum. The proof below estimates this vector without assuming a
+Gaussian vacuum or a gap independent of $L$.
+
+For a local group of comparisons, choose a base and paths from it
+to the initial vertices of the links and faces. Denote their
+transports by $R_x$. Transport
+\[
+ b_p^a=\frac{2}{g}\operatorname{Im}\operatorname{tr}(t^a U_p)
+\]
+to the base by the orthogonal adjoint action of $R_x$.
+Write $B_p$ for the resulting eight components. Transport the
+electric vectors $p_e$ in the same way, symmetrizing each
+product of a coefficient and a derivative. Call these vectors
+$P_e$. The symmetrization makes the infinitesimal electric test
+self-adjoint, even for paths using the tested link. In particular
+\[
+ \sum_a (b_p^a)^2\le 2 V_p
+\]
+by orthogonal projection in the matrix norm.
+
+For real labels $z=(f,h)$ set
+\[
+ Z(z)=B(f)+P(h),\quad A(z)=e^{iZ(z)},\qquad
+ \mathcal O(z)=\int_{SU(3)} A(\operatorname{Ad}_r z)\,dr .
+\]
+The exponent is a smooth real multiplication plus a symmetric
+first-order operator on a compact manifold. The complete flow with
+the square root of its Jacobian and an integrated phase gives its
+unitary group on $L^2$ and preserves smooth functions. Every
+$Z$ transforms at its base alone. The integral makes $\mathcal O$
+a contraction preserving the physical subspace. Basing several
+labels together permits colour comparisons between their supports.
+For a local test keep the paths inside the laboratory region.
+In the scaling statement each such path has length $O(n)$ inside
+a box of side $O(n)$, without winding. The constants can depend
+on the finite list of laboratories.
+
+For observers 1 and 10 of Section~\ref{sec:ym-control} an
+interference bit reads the real or imaginary part of a chosen
+ordered product of contractions. For example a contraction $C$
+has an isometric column $(C,\sqrt{I-C^*C})^{\mathsf T}$.
+Use a fresh register per column, keep the unsuccessful component
+orthogonal to the reference, and interfere against the unchanged
+input. Summing the two ports gives one. Their difference is the
+specified part of the overlap. Finite code approximations for
+a fixed list follow by strong convergence of increasing word
+projections on each successive input and finite unitary dilation.
+Their accuracy must tend to zero along the list of experiments.
+The empty-link trials in Section~\ref{sec:ym-sixth} do not prepare
+$\Omega$. One mathematical preparation on a finite torus is
+normalized imaginary-time filtering of the constant vector. Its
+overlap with $\Omega$ is positive. The filter can be approximated
+on that input on finite codes, with its success and failure recorded.
+Only successful preparations enter this conditional signal. There
+is no uniform cost or success bound here.
+
+The times in the following comparisons are matched advances of
+the observers' own clocks. For the \emph{combined} generator $K$
+check a separate faithful reference on the resolved algebra.
+In an energy basis check diagonality and the individual weight
+ratios $\log(w_i/w_j)=\lambda(E_j-E_i)$, with $E_i$ in lattice
+units. The finite-volume Gibbs reference exists since the heat
+trace is finite. These ratios give the modular action at parameter
+$u$ as the Heisenberg action at $-\lambda u$. Verify the advance
+of the program against that action, including coherences.
+A tick is one write. For a separation $t$ in detector widths the
+two observers match the relevant writes and require
+$-\lambda\sum\Delta u=nt$ on their respective calibrations.
+The pure signal and the count of gates provide no such
+calibration. An electric-only reference generally fails this
+test when the magnetic term is active.
+
+\subsection{The limiting comparison}
+
+Write $D$ for the real lattice curl, the signed sum around
+each face, and set
+\[
+ J=\begin{pmatrix}0&D\\-D^{\mathsf T}&0\end{pmatrix},
+ \qquad |J|=\sqrt{-J^2}.
+\]
+Colour acts by the identity in these matrices. On continuum labels
+let $J_c$ have the same definition with $\nabla\times$ and its
+adjoint. In momentum space $|J_c|$ on each of the two triples is
+$|k|$ times the transverse projection. Use smooth real compactly
+supported labels $z_j$ and sample
+$z_{j,n}(x)=n^{-1} z_j(x/n)$ on the indicated faces and links.
+Bounded offsets within the correspondingly oriented cells are
+allowed.
+
+\begin{theorem}[Colour comparisons at increasing resolution]
+\label{thm:colour-scaling}
+Under \eqref{eq:colour-window}, for any fixed finite list and
+real times $t_j$ the ordered vacuum reading
+\[
+ \left\langle\Omega,\prod_j
+ e^{int_jK}\mathcal O(z_{j,n})e^{-int_jK}\Omega\right\rangle
+\]
+converges to the average over independent Haar rotations $r_j$ of
+\begin{equation}\label{eq:colour-weyl}
+ \exp\left(-\frac i2\sum_{j<k}(y_j,J_c y_k)
+           -\frac14(y,|J_c|y)\right),
+ \qquad y_j=e^{-t_j J_c}\operatorname{Ad}_{r_j}z_j,\quad
+ y=\sum_j y_j .
+\end{equation}
+Inner products are real spatial integrals summed over components.
+The result is independent of the admitted bases and paths.
+Consequently the two observers predict the same probabilities
+for matched interference experiments and the same joint laws
+for finite instruments built from these comparisons, whenever
+their preparation and instrument errors vanish. Conditional
+probabilities require a conditioning event of positive limiting
+probability.
+\end{theorem}
+
+We give estimates with room in the powers. Put $M=n^6$.
+Bounds denoted by $C$ below are independent of $g,n,L$. They
+can depend on the fixed labels, maximum scaled time and number
+of operations. All operator calculations can first be made on
+smooth vectors. Elliptic regularity gives this property for the
+finite-volume vacuum, and the finite-time operations preserve it.
+
+\subsection{An upper bound on the actual vacuum energy density}
+
+Let $d=8$, and put
+\[
+ \omega(k)=\left(4\sum_{\mu=1}^3\sin^2(k_\mu/2)\right)^{1/2},
+ \qquad e_* =d\int_{[-\pi,\pi]^3}\omega(k)\frac{d^3k}{(2\pi)^3}.
+\]
+We claim
+\begin{equation}\label{eq:colour-trial}
+ L^{-3}\langle K\rangle_\Omega\le e_*+C(\sqrt g+1/L).
+\end{equation}
+It suffices to use a trial function on the unrestricted link space
+because its lowest energy is in the gauge-invariant sector.
+
+Use coordinates $X_e\in\R^8$ and a fixed ball of radius $r_0$
+inside the exponential chart. Send $X_e$ to the exponential of
+$iY_e^a t^a$ with
+\[
+ Y_e=gX_e(1+g^2|X_e|^2/r_0^2)^{-1/2}.
+\]
+Take the real normalized Gaussian amplitude proportional to
+$\exp[-(X,QX)/2]$ on Euclidean measure, with
+$Q=(D^{\mathsf T}D+\mu^2 I)^{1/2}$, $\mu=\sqrt g$.
+Divide by the square root of the pulled back Haar density and
+extend by zero. At finite $L$ the Gaussian beats all inverse
+powers of the distance to the boundary. The link estimates below
+use only bounded-size marginals, so there is no product of
+small-ball probabilities over the volume.
+
+Here are the error estimates. The covariance of $X$ is
+$Q^{-1}/2$, that of $QX$ is $Q/2$ and that of $DX$ is
+$DQ^{-1}D^{\mathsf T}/2$. The last two have bounded norm.
+In the half-density coordinates the scaled left derivatives
+are a matrix $A(gX_e)$ times the ordinary derivatives plus
+half their coefficient divergence. At zero $A=I$ and
+\[
+ \|A(u)-I\|\le C|u|(1+|u|)^k,\qquad
+ \|\nabla A(u)\|\le C(1+|u|)^k
+\]
+for a fixed $k$. Indeed the inverse differential of the radial
+map has tangential and radial factors
+$(1+|u|^2/r_0^2)^{1/2}$ and $(1+|u|^2/r_0^2)^{3/2}$.
+The exponential chart and inverse differential on the closed
+ball have bounded derivatives. The divergence in $X$ carries
+an extra $g$. Gaussian moments therefore give a kinetic error
+per link at most $C(g/\sqrt\mu+g)$. For one face the matrix
+$(U_p-I)/g$ differs from $i(DX)_p^a t^a$ in $L^2$ by at most
+$Cg/\mu$. Taylor's inequality bounds the pointwise error by
+$Cg\sum_{e\in\partial p}|X_e|^2$, also outside the unit ball
+in $gX$. The leading term has bounded second moment, so the
+potential error per face is at most $C(g/\mu+g^2/\mu^2)$.
+
+The quadratic energy is
+$\operatorname{Tr}(Q+D^{\mathsf T}DQ^{-1})/4$.
+On each singular frequency $w$ it exceeds $w/2$ by at most
+$\mu/2$, including longitudinal and constant modes. There are
+two transverse frequencies $\omega(k)$ per colour, with zero
+contribution at $k=0$. Lipschitz continuity gives the Riemann
+sum error $C/L$. This proves~\eqref{eq:colour-trial}.
+In particular the electric and magnetic energies incident to
+any fixed site have bounded expectations by translation
+invariance and positivity.
+
+\subsection{Local control through a long experiment}
+
+The total energy of the torus is too large to use in a commutator
+error. We need estimates in a box of side $O(M)$ during histories
+of length $O(n)$ in lattice units. Allow labels of $\ell^1$ norm
+at most $CM^3$ and paths of length at most $CM$ in a box of side
+at most $3M$. Include neighbouring links for faces at the boundary.
+Give every link or face weight $w_i=e^{-d_i/M}$ with $d_i$ its
+distance to this enlarged box. Write
+\[
+ N(\psi)^2=\|\psi\|^2+\sum_{e,a} w_e\|p_e^a\psi\|^2+
+             \sum_p w_p\|v_p\psi\|^2,\qquad
+ v_p=\|U_p-I\|_{\rm HS}/g .
+\]
+The sum of weights is $O(M^3)$ independently of $L$. We also
+use $N$ on vectors with finitely many auxiliary group coordinates
+by integration over those coordinates.
+
+\begin{lemma}[Energy during a comparison]
+\label{lem:colour-energy}
+Starting on $\Omega$, either sense of a bounded number of
+$A(sz)$ operations, $|s|\le1$, and intervals $e^{itK}$ of
+total absolute length $O(M)$ gives $N(\psi)\le C M^6$.
+\end{lemma}
+\begin{proof}
+For the intervals use weights on the actual terms of $K$,
+which give an equivalent norm. The derivative of the weighted
+energy pairs an electric term and an incident face with
+coefficient $w_e-w_p$. Its absolute value per pair is at most
+\[
+ C |w_e-w_p|\sum_a\|p_e^a\psi\|\,\|v_p\psi\|,
+\]
+by the commutator of the square and $|g\partial_e^a V_p|\le C v_p$.
+Neighbouring weights differ by at most $C\sqrt{w_e w_p}/M$.
+Bounded incidence and Gronwall's inequality give a constant
+factor for all such intervals.
+
+Write $P(h)=\sum_i\{c_i,p_i\}/2$, with $i$ indexing bare
+electric components, $\{\cdot,\cdot\}$ the anticommutator and
+$c_i$ the rotated coefficients. For each $0\le j\le3$, the sum
+of the sup norms of all ordered $j$th link derivatives of the
+$c_i$ and of $gB(f)$ is at most $C M^{3+j}$. Each derivative
+chooses one of $O(M)$ positions in a path product, inserts a
+bounded matrix and leaves the other factors unitary. This counts
+repeated links. The bounds hold also after a fixed number of
+derivatives in a common auxiliary colour rotation. Commuting
+$p_i$ through $Z$ costs at most $CM^6$ in the sum of multiplication
+norms from $B$, and $CgM^6$ times the local first derivative norm
+from $P$, plus $Cg^2M^6$ times the vector norm. Here $[p_i,p_j]$
+is $g$ times a bounded linear combination of $p_k$ on a single
+link. Commuting the entries of $(U_p-I)/g$ through $Z$ gives
+multiplication of summed norm at most $CM^6$. Integrating
+these commutators along a pulse gives
+\[
+ N(e^{isZ}\psi)\le N(\psi)+
+ C\int_0^{|s|}\big[M^6\|\psi\|+g M^6 N(e^{\pm iuZ}\psi)\big]\,du
+\]
+with the sign of $s$. All nonzero pulse commutators are in the
+enlarged box. Use $gM^6\le1$ and $N(\Omega)\le C M^{3/2}$.
+\end{proof}
+
+\paragraph{Three commutator estimates.}
+Between unit vectors of the preceding norm bound write $\simeq$
+for a matrix element error at most $CgM^{24}$. Here $D$ is the
+actual curl, with labels extended by zero. Use one transport
+convention throughout the box in the first two formulas.
+\begin{align}
+ [Z(z),Z(w)]&\simeq i(z,Jw)I, \label{eq:colour-ccr}\\
+ i[K,Z(z)]&\simeq Z(-J z), \label{eq:colour-wave}\\
+ Z_{\rm path\,1}(z)&\simeq Z_{\rm path\,2}(z)
+       \quad\text{for a common base}. \label{eq:colour-routes}
+\end{align}
+These are form estimates. Any two paths of length $O(M)$ with
+the same ends in the box differ by at most $CM^2$ elementary
+face moves and cancellations. Order their coordinate steps by
+adjacent interchanges, including inverse steps. The norm of the
+difference of their transports on $\psi$ is at most $CgM^2N(\psi)$
+by telescoping with unitary factors. This proves
+\eqref{eq:colour-routes} by moving a multiplication difference
+to one side of the inner product and leaving at most one
+energy factor on the other.
+
+Let $F_i(f)=g\partial_i B(f)$ and write $c_i(h)$ for the
+coefficients of $P(h)$. Direct differentiation gives
+\begin{align*}
+ \sum_i\|(F_i(f)-c_i(D^{\mathsf T} f))\psi\|
+       &\le Cg M^6 N(\psi),\\
+ \left|\left\langle\phi,\left(\sum_i c_i(h)g\partial_i
+                \sum_p V_p-B(Dh)\right)\psi\right\rangle\right|
+       &\le Cg M^6 N(\phi)N(\psi).
+\end{align*}
+In the first line a derivative hitting a face inserts
+$\pm it^a$ after parallel transport to the point of insertion.
+Replacing the remaining face by identity costs $Cg v_p$,
+and $2\operatorname{tr}(t^a t^b)=\delta_{ab}$ leaves the signed
+incidence. A derivative hitting a transporting path gives at
+most $CMg v_p$ after summing its positions. For the second
+line differentiation of $V_p$ gives exactly the transported
+component $\pm b_p^a$ in the insertion frame. Replacing the
+insertion paths by the chosen paths costs the preceding
+$CM^2$ face moves. In both lines the sum of the input
+coefficients is at most $CM^3$.
+
+For~\eqref{eq:colour-ccr}, $[B(f),P(h)]=i\sum_i c_i(h)F_i(f)$.
+Orthogonality removes the common transports in the leading
+term. The two-electric commutator has one derivative at most,
+with a factor $g$ by the coefficient bounds in
+Lemma~\ref{lem:colour-energy}. For~\eqref{eq:colour-wave},
+the kinetic term acting on $B$ gives $\sum_i\{p_i,F_i\}/2$.
+The kinetic term acting on $P$ is bounded in form by
+$Cg M^6 N(\phi)N(\psi)$ by commuting one $p_i$ at a time.
+The potential term acting on $P$ has the minus sign of the
+second line above. A bound $Cg M^{12}N(\phi)N(\psi)$
+suffices for all three estimates.
+
+\paragraph{Moving the base.}
+Join the bases by a path of length $O(M)$. The additional
+rotation depends on the same quantum links. Represent the
+average by a coordinate $r$ on an auxiliary Haar space, with
+constant initial and final vector. Changing $r$ by right or
+left multiplication by the joining transport or its inverse
+is a unitary change of variables fixing that vector. Choose
+the sense that moves the frame. The bare electric derivative
+under this change is $p_i+gY_i$, where the $Y_i$ are rotation
+derivatives on the auxiliary group with summed coefficient
+norm at most $CM$ by path differentiation. Multiplication
+operators acquire just the new frame.
+
+The norm of the first auxiliary derivatives of all intermediate
+vectors is at most $CM^9$. They commute with $K$.
+Differentiating a pulse by Duhamel's formula costs
+$CM^3 N(\psi)+CgM^6\|\psi\|$ at most by its rotated labels.
+The change of variables preserves this derivative bound by
+bi-invariance and increases the bare derivative norm by at
+most $CgM^{10}$. In the kinetic form the extra terms therefore
+cost at most $C(gM^{16}+g^2M^{20})$, and in $Z$ the extra
+derivative costs at most $CgM^{13}$. Introduce one coordinate
+per independent average. Conjugate the entire first word by
+the coordinate change and telescope against the second.
+The vectors on the two sides of each difference are then
+either transformed original histories or untransformed comparison
+histories. Duhamel integration, including intervals of total
+length $O(M)$, and \eqref{eq:colour-routes} give an error at
+most $Cg M^{25}$. For a single unaveraged vacuum characteristic
+function one can first average the common rotation by exact
+gauge invariance at the base. This proves independence of the
+base for that characteristic function to the same accuracy.
+
+\paragraph{Replacing the dynamics inside a reading.}
+For a differentiable label path, the derivative of $A(z)$ in
+direction $w$ is
+\[
+ i\int_0^1 A((1-s)z)Z(w)A(sz)\,ds .
+\]
+The same formula with $i[K,Z]$ in the middle gives $i[K,A]$.
+Thus \eqref{eq:colour-wave} allows replacement of
+$e^{itK}A(z)e^{-itK}$ by $A(e^{-tJ}z)$ in matrix elements,
+with the support convention below. Differentiate
+$e^{i(t-s)K}A(z(s))e^{-i(t-s)K}$, where $z'=-Jz$.
+The energy estimate applies on both sides of the inserted
+operators. Likewise,
+\begin{equation}\label{eq:colour-product}
+ A(z)A(w)\simeq e^{-i(z,Jw)/2} A(z+w)
+\end{equation}
+on these histories. Differentiate $A(sz)A(sw)$ and commute
+$Z(w)$ across $A(sz)$ using \eqref{eq:colour-ccr}. Its left
+generator is $iZ(z+w)-is(z,Jw)$ up to the stated form error.
+Multiply by the inverse comparison evolution before integrating.
+All partial products here have a bounded number of factors.
+
+Choose a concentric box of radius $C_0 n$ around all sampled
+tests and restrict the skew matrix $J$ to it for label evolution.
+Its operator norm and maximal absolute row and column sums are
+bounded by absolute constants. Escape to its boundary from the
+initial support requires at least $c C_0 n$ matrix factors when
+$C_0$ is sufficiently large. The series tail
+$\sum_{j\ge c C_0 n}(C n)^j/j!$ is exponentially small for
+$C_0$ large relative to the maximum scaled time. This bounds
+the omitted boundary derivative and also the difference from
+evolution on a periodic $M$ box, with polynomial factors
+absorbed into the exponential. The evolved labels have
+$\ell^2$ norm at most $C\sqrt n$ by skew symmetry and hence
+$\ell^1$ norm at most $C n^2$ on the restricted box.
+The norm $N$ needed for the omitted linear term is only
+polynomial in $n$. We can therefore reduce the whole ordered
+word to a scalar phase and a single characteristic function,
+with total error at most $C(gM^{25}+e^{-c'n})$.
+This uses real-time evolution by the full generator with its
+noncommuting kinetic and magnetic parts.
+
+\subsection{Why the vacuum gives the free comparison}
+
+It remains to identify the characteristic function of the
+\emph{interacting} vacuum on growing supports. We use the
+upper energy estimate once and the commutators for the reverse
+inequality. This is where the choice of preparation matters.
+
+\begin{lemma}[Averaged oscillator defect]
+\label{lem:colour-defect}
+Take all positive links and faces whose initial vertices are
+in an $M$ cube, with transports to one base by coordinate paths.
+For the auxiliary \emph{periodic} curl on these indices put
+$S=J_M |J_M|^{+}$ with the inverse zero on the kernel.
+Let $e_i$ be the coordinate labels and
+\[
+ \delta(z)=\|(Z(z)-i Z(Sz))\Omega\|.
+\]
+Then
+\[
+ M^{-3}\sum_i\delta(e_i)^2
+ \le C\big(\sqrt g+M^{-1}+gM^{24}\big).
+\]
+\end{lemma}
+\begin{proof}
+The observables on the boundary of the cube are actual links
+and faces of the large torus. Only the numerical matrix $S$
+uses periodic identifications. The sum of squared norms
+$\sum_i\|Z(e_i)\Omega\|^2$ is at most
+$2M^3\langle K\rangle_\Omega/L^3+CM^3 g M^2$.
+Indeed rotating a bare electric vector is isometric before
+symmetrization. The coefficient derivative in the
+symmetrization costs at most $CgM$ in norm per component.
+Use translation invariance of the bare energy and
+$\sum_a(b_p^a)^2\le2V_p$. Replacing each $e_i$ by $S e_i$
+can only decrease the summed squared norm since $S$ is a
+contraction.
+
+The cross term in $\delta(e_i)^2$ is
+$-i\langle[Z(e_i),Z(S e_i)]\rangle$. By
+\eqref{eq:colour-ccr} its sum is
+\[
+ -\operatorname{Tr}|J_M|+O(M^2+M^3 g M^{24}).
+\]
+Indeed $J_M S=-|J_M|$ and the actual incidence matrix restricted
+to the cube differs from $J_M$ in only $O(M^2)$ entries of
+bounded size. Each entry of $S$ has magnitude at most one.
+The columns of $S$ have $\ell^1$ norm at most $CM^{3/2}$,
+within the commutator estimates. Finally,
+$\operatorname{Tr}|J_M|=4d\sum_k\omega(k)$ over the periodic
+momenta of this cube. The Lipschitz Riemann sum and
+\eqref{eq:colour-trial} cancel the volume terms. This proves
+the bound, including the longitudinal modes.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:colour-scaling}]
+Move the bases to a common one before reducing the ordered
+product. Hold the rotations fixed in the resulting integral.
+Let $z$ be the sum of the evolved labels with the support
+convention above. Translate the entire label inside the
+$M$ cube, keeping at least one cell of margin. There are at
+least $cM^3$ such translations. Write $z_b$ for the translated
+label. By the triangle inequality followed by Cauchy--Schwarz,
+\begin{equation}\label{eq:colour-avg}
+ \operatorname{average}_b\,\delta(z_b)
+ \le C\|z\|_1\big(\sqrt g+M^{-1}+gM^{24}\big)^{1/2}.
+\end{equation}
+For each component of $z$, its translates visit distinct
+indices in Lemma~\ref{lem:colour-defect}. The right hand side
+is $O(n^{-1})$ since $\|z\|_1\le Cn^2$, $M=n^6$ and
+$g\le M^{-40}$. This averaging is a proof device. All the
+translated vacuum characteristic functions agree with the
+desired one within $CgM^{25}$ by translation invariance and
+the change of base and path estimates. No laboratory is
+chosen after inspecting its readings.
+
+Put $X=Z(z_b)$, $Y=Z(Sz_b)$,
+$c=(z_b,|J_M|z_b)\ge0$, and
+$F(s)=\langle e^{isX}\rangle_\Omega$. The value of $c$ is
+independent of the translation. The row paired against $Sz_b$
+in the commutator has no boundary discrepancy because $z_b$
+has a margin. Also $\|S z_b\|_1\le C M^{3/2}\sqrt n$.
+Using $X\Omega=iY\Omega$ up to norm $\delta(z_b)$ on the
+two different sides of $F'$ gives
+\[
+ F'(s)=\tfrac12\langle[Y,e^{isX}]\rangle+
+ O(\delta(z_b))=-\tfrac{s c}{2}F(s)+
+ O\big(\delta(z_b)+gM^{24}\big),\qquad 0\le s\le1 .
+\]
+For the last equality integrate $[Y,X]\simeq icI$ inside the
+exponential. The scalar propagator from $s$ to one has modulus
+at most one. Hence $F(1)$ differs from $e^{-c/4}$ by at most
+the integrated error. Average the inequalities and apply
+\eqref{eq:colour-avg}. This proves the lattice Gaussian formula
+for all these bounded readings, without imposing a Gaussian
+law on the links.
+
+For the continuum passage let $k$ be lattice momentum and
+$\xi=n k$. The curl uses $e^{ik_j}-1$, so
+$nJ_M(k)\to J_c(\xi)$ and $n|J_M(k)|\to |J_c(\xi)|$
+in the sense of their symbols at $k=\xi/n$.
+The momentum mesh in $\xi$ is $2\pi n/M$. With the transform
+$\widehat f(\xi)=\int e^{-ix\cdot\xi} f(x)\,d^3x$, the sampled
+label transform is $n^2$ times the periodized continuum transform.
+Its normalized magnitude is bounded by $C_N(1+|\xi|)^{-N}$
+on the expanding momentum cube for each $N$ by smoothness.
+The symbol norms are at most $C|\xi|$ after multiplication by
+$n$, and the time rotations have norm one. Thus the two
+quadratic forms converge by dominated Riemann sums with measure
+$d^3\xi/(2\pi)^3$. A bounded sampling offset changes the label
+in $\ell^2$ by $O(n^{-1/2})$, negligible also in the
+$|J_M|^{1/2}$ norm and hence in the commutator pairing by polar
+decomposition. The exponential support errors vanish. The bounds
+are uniform in the finitely many colour rotations, so integration
+gives~\eqref{eq:colour-weyl}. Products and adjoints give the
+probability assertion by linearity for finite instruments with
+Kraus operators in their polynomial span.
+\end{proof}
+
+\subsection{The common conformal theory and a gap test}
+\label{sec:colour-cft}
+
+The limiting unaveraged form in \eqref{eq:colour-weyl} is the
+vacuum Weyl functional of $d$ independent Maxwell fields with
+$B$ magnetic and $-P$ electric in the chosen orientation.
+The longitudinal labels are null. Curl evolution gives the
+source-free Maxwell equations, the transverse frequency is
+$|k|$ and the coefficient $1/4$ fixes the vacuum normalization.
+An orthogonal adjoint rotation mixes the copies. It commutes
+with the four-dimensional conformal action on the field
+strengths of dimension two~\cite{maxwellCFT}. Averaging at
+the detector retains the fixed algebra under this compact
+group. In detail, on a double cone use electric and magnetic
+tests in its time-zero ball. The corresponding Weyl operators
+generate the local Maxwell algebra by the Cauchy equations.
+Products there reduce to scalar multiples of Weyl operators.
+The Haar average is a normal projection onto the fixed algebra,
+so the averaged comparisons generate that algebra by bounded
+strong approximation. Restrict to the cyclic vacuum space of
+the invariant observables. Locality, positive energy and
+conformal covariance restrict to this space. The sum of the
+Maxwell stress tensors is invariant. This identifies a local
+conformal theory, including comparisons beyond the linear
+fields accessible with an external colour frame.
+
+For instance two observers can compare the colour sum of the
+squared magnetic reading on an aperture. Fix one spatial
+component and use a common real spatial smearing, with variance
+$\sigma^2>0$ per colour. Denote the limiting readings by $B_a$
+and put
+\[
+ X=\frac{\sum_{a=1}^d B_a^2/\sigma^2-d}{\sqrt{2d}} .
+\]
+Use bounded functions first. For $s\ge0$ the contraction
+$\exp[-s\sum B_a^2/(2\sigma^2)]$ is the average of the magnetic
+Weyls over Gaussian colour coefficients of variance $s/\sigma^2$.
+It is invariant. This prescription also applies on the links,
+since the magnetic components are multiplication operators.
+Truncate the coefficient integral first if necessary. For
+ordered Euclidean insertions use the Cauchy kernel for each
+positive time increment separately as in Theorem~\ref{thm:one-lag}.
+Boundedness controls the tails before taking the limit. In the
+limiting Gaussian theory the joint bounded comparison is
+\[
+ \det(I+\rho\,\operatorname{diag}(s_i))^{-d/2},
+ \qquad \rho_{ij}=\langle B_a(t_i)B_a(t_j)\rangle/\sigma^2
+\]
+with Euclidean ordering and identical apertures.
+Here the colour terms have identical covariance and no
+cross covariance. Taking derivatives \emph{after} the
+bounded limit gives
+\begin{equation}\label{eq:colour-third}
+ \langle X_1 X_2\rangle=\rho_{12}^2,\qquad
+ \langle X_1 X_2 X_3\rangle
+   =\sqrt{8/d}\,\rho_{12}\rho_{23}\rho_{31}.
+\end{equation}
+Equivalently eight cyclic contractions per colour survive the
+three centerings. This is a connected three-point reading of a
+composite field. It does not show an interaction between the
+limiting photons.
+
+Choose an aperture with Fourier multiplier $e^{-r|k|}$ by
+approximation in the continuum covariance norm after the
+compact-test limit. The angular integral cancels in the
+normalized correlation. The radial integral is proportional to
+$\int_0^\infty k^3 e^{-(2r+\tau)k}\,dk$, so
+\[
+ \rho(\tau)=(2r/(2r+\tau))^4.
+\]
+At Euclidean separations $0,2r,4r$ from the first reading,
+observers 1 and 10 predict $1/256$ for the first centered
+pair and $1/20736$ for the triple. They may choose different
+colour frames, path trees and modular weight ratios. The
+matched labels, aperture and calibrated advances must agree.
+Independent fresh fields at the three insertions give zero
+for both centered comparisons. Ordered Euclidean values here
+are inferences from repeated real-time comparisons.
+
+At any fixed positive lag $\tau$, the variance-normalized
+comparison $(2r/(2r+\tau))^8$ approaches one as $r$ grows.
+This excludes a positive gap on this cyclic space by
+Theorem~\ref{thm:one-lag}. More generally unitary dilations in
+a nontrivial flat-space vacuum CFT rescale any nonzero
+translation energy to arbitrarily small positive energies.
+A positive gap in that same representation is incompatible
+with the dilation symmetry.
+
+\paragraph{Which colour information survives?}
+The square alone is invariant under every orthogonal mixing
+of the eight channels. An additional ordered test distinguishes
+two choices of averaging. At the same aperture set
+$M=\sum_a t^a B_a/\sigma$ and normalize $\operatorname{tr}(M^3)$
+to unit variance to obtain $Y$. The polynomial is real, odd
+and invariant under conjugation. It is nonzero on a diagonal
+proportional to $(1,1,-2)$, so its Gaussian variance is positive.
+One can use a smooth radial cutoff in the eight components,
+Fourier synthesize the bounded test from magnetic Weyls and
+average over the colour frame. Remove the cutoff in Gaussian
+mean square only after taking the limit.
+
+For two apertures the normalized comparison is
+$\langle Y_1 Y_2\rangle=\rho_{12}^3$. Indeed every internal
+Gaussian contraction vanishes by cyclicity,
+$\sum_a (t^a)^2=C_F I$ and $\operatorname{tr} M=0$.
+All three contractions must join the apertures. Thus at lag
+$2r$ the receivers predict $1/4096$. Averaging independently
+over $SO(8)$ instead gives zero because $-I$ is in that group.
+This tests the chosen invariant operations. Eight free fields
+with the given conjugation average reproduce even this reading
+without a self-interaction. Moreover $SU(3)$ and its quotient by
+the center act identically by conjugation. Haar probability
+pushes forward to Haar probability on the quotient, so no word
+in the limiting tests distinguishes these two global forms.
+The finite fundamental loop has more information. Multiplying
+one link of an identity square by $e^{2\pi i/3}I$ leaves its
+adjoint action unchanged and changes $W_p$ from $1$ to $-1/2$.
+
+\paragraph{Which physical separation is left open?}
+On $a=1/n$ with \eqref{eq:colour-window}, the above limit
+applies at fixed physical widths and is gapless. For a
+logarithmically decreasing bare coupling it applies on the
+shrinking widths specified at the start of the section.
+A positive \emph{physical} mass $m$ would then give a
+one-lag ceiling $\exp(-m an\tau)$ tending to one, compatible
+with every short-distance comparison above. The missing
+estimate is on probes of width and delay fixed in physical
+units as $a$ decreases along an interacting trajectory.
+The low-frequency support and the comparison of all such
+probes at one physical lag remain to be proved. The topology,
+magnetic gain, reference and vacuum preparations in this
+section are the specified laboratory choices. No inference
+of their selection by spontaneous seam repair is used.
+
+\subsection{The same readings from the history of one seam}
+\label{sec:colour-sky}
+
+The Maxwell comparisons of the construction paper~\cite{ophmodel}
+use two temporal current channels at each bearing. In that
+construction take eight disjoint families of windows, two
+polarizations per bearing in each family. First fix a finite
+angular mesh and frequency band, then send the window separation
+to infinity before completing the angular and band limits.
+Distinct channels have cross contractions tending to zero by
+the Fourier decay of an integrable spectral weight. This
+includes the imaginary part. Thus the unaveraged ordered
+covariance is the direct sum of eight copies of the transverse
+Maxwell covariance. The electric sign is fixed here by $-P$.
+Apply the same independent colour averages to the resulting
+Weyl tests as in \eqref{eq:colour-weyl}.
+
+\begin{corollary}[Agreement on the invariant comparisons]
+When the regular-seam and colour-vacuum receivers can implement
+the corresponding tests, all their limiting ordered probabilities
+on this domain agree, including after transforming the test tensors
+and polarizations between calibrated Lorentz frames. On the cyclic
+spaces of these comparisons the map identifying words with the
+same labels extends to a unitary intertwining the tested operations.
+\end{corollary}
+\begin{proof}
+For each fixed list of rotations the projected current covariance
+in~\cite{ophmodel} equals the covariance in
+\eqref{eq:colour-weyl}, with the same commutator. Lorentz
+transformations act on spacetime indices and commute with the
+colour rotations. The ordered Weyl formula and Haar integration
+therefore give equal inner products between every pair of finite
+words on the two cyclic vectors. The identification preserves
+null vectors and is isometric with dense range. Left multiplication
+on words proves the intertwining.
+\end{proof}
+
+This comparison requires a common label dictionary. It gives a
+correspondence of predictions for separate preparations. It does
+not identify two independent clicks as the same event or recover
+the full algebra of a bulk theory at nonzero coupling.
+
+For example, use $r=1/2$ and Euclidean times $0,1,2$.
+In the finite temporal calculation let $G_{ab}(s)$ be the
+ordered magnetic contraction between windows assigned to colours
+$a,b$ at separation $s$, including every angular cross term.
+The variance of the sum of squares is
+$V=2\sum_{a,b} G_{ab}(0)^2$. Wick contraction gives
+\[
+ \frac{2\sum_{a,b}G_{ab}(1)^2}{V},\qquad
+ \frac{8\sum_{a,b,c}G_{ab}(1)G_{bc}(1)G_{ac}(2)}{V^{3/2}}.
+\]
+The squares are ordered products, with no absolute value.
+Reusing the same channel family eight times keeps the normalized
+pair comparison but multiplies the limiting triple by $\sqrt8$.
+This separates the control from eight independent families.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Preparation and approximation & Pair & Triple in $10^{-5}$\\
+\midrule
+One seam, $1\,152$ windows & $0.00390568$ & $4.82193$\\
+One seam, reused windows & $0.00390568$ & $13.63848$\\
+Quadratic cubic curl, $32$ links per unit & $0.00389189$ & $4.79433$\\
+Continuum colour comparison & $0.00390625$ & $4.82253$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first row uses the regular planar step at spacing $1/128$,
+$72$ bearings and window separation $16$. The third row uses
+the quadratic lattice symbol with aperture $e^{-n\omega/2}$.
+These are spectral quadratures, not a simulation of the
+interacting torus in \eqref{eq:colour-window}. The calculation
+is \path{colour_sky.py} in
+\path{model/candidate_laws/reciprocal_seam_v4/research/conformal_path/}.
+
+\subsection{A finite check with the entire interacting spectrum}
+\label{sec:colour-square}
+
+One open square provides a check of the electric normalization
+and the ordered magnetic comparison at nonzero coupling. Fixing
+a tree leaves one group element modulo conjugation. The vacuum
+and all physical excitations are in the class functions with
+orthonormal character basis $(p,q)$, $p,q\ge0$. Each of the
+four links contributes the same Casimir. Multiplication by the
+fundamental and dual characters adds the six neighbours
+$\pm(1,0),\pm(0,1),\pm(1,-1)$, omitting negative labels.
+Consequently
+\[
+ K=2g^2 C_2+\frac1{g^2}(6I-\mathrm{Adj}),\qquad
+ V=\frac1{g^2}(6I-\mathrm{Adj}).
+\]
+The detector measures the normalized centered correlation of
+$V$ at lag $1/4$ in lattice units. It can use $W$ instead,
+since centering and normalization remove the affine change.
+
+\begin{center}
+\begin{tabular}{lccc}
+\toprule
+$g$ & Gap of $K$ & $\operatorname{Var}(V)$ & Normalized lag $1/4$\\
+\midrule
+$1/2$ & $[3.66806,3.66807]$ & $[3.68407,3.68408]$ & $[0.39840,0.39971]$\\
+$1/4$ & $[3.92078,3.92079]$ & $[3.92167,3.92168]$ & $[0.37517,0.37524]$\\
+$1/8$ & $[3.98040,3.98041]$ & $[3.98045,3.98046]$ & $[0.36966,0.36969]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Here is the enclosure argument used in
+\path{code/yang_mills/weak_square.py}. Put $k=1/g$.
+The magnetic quadratic form is a sum of squared differences
+on neighbour pairs plus the missing-degree boundary potential.
+Delete the differences crossing $p+q=6k$ to the exterior and
+all exterior magnetic terms. Each vertex on the cut loses two
+diagonal units of $1/g^2$. The exterior electric energy is at
+least $(6k+1)^2/(2k^2)>25/2$. On the lower interior form
+shifted by $25/2$, symmetric elimination with outward-rounded
+dyadic intervals has two negative pivots and none containing
+zero in each listed case. Congruence and the variational
+principle give at most two full energies below $25/2$.
+
+Two numerical vectors through degree $12k$ are rounded to
+integer coordinates up to normalization. For each compute the
+Rayleigh quotient $m_i$ and an upper bound $r_i$ on its
+residual norm by rational arithmetic, including all outgoing
+edges. The intervals $[m_i-r_i,m_i+r_i]$ are disjoint and below
+$25/2$. Each contains spectrum and hence they identify the
+ground and first energies of the full operator. For a lower
+distance $d_i$ from $m_i$ to the other energies, the normalized
+vector error after phase choice is at most $e_i=2r_i/d_i$ by
+spectral projection. Since $0\le V\le A=12k^2$, minimizing
+the second moment of $V-c$ over $0\le c\le A$ bounds the error
+in the variance by $2A^2 e_0$. The error in the squared
+off-diagonal element between the two levels is at most
+$2A^2(e_0+e_1)$. Divide its lower bound by the upper variance
+to obtain a lower first spectral weight $w$. The normalized
+correlation lies between $w e^{-\Delta_+/4}$ and
+$e^{-\Delta_-/4}$ for the two endpoints of the gap interval.
+The exponential evaluations use rational alternating sums.
+
+A second check on two adjacent faces in
+\path{code/yang_mills/colour_derivatives.py} changes the
+paths and the vertex frames independently. It compares the
+directional derivatives of the exact holonomies with the
+signed curl and the magnetic force. These local derivative
+tests are on supplied configurations. Neither they nor the
+one-square spectral intervals establish a volume limit.
+
+\subsection{A clock from the local vacuum comparisons alone}
+\label{sec:colour-clock}
+
+There is a second way of timing a comparison once the conformal
+limit has been identified. An observer with the algebra of a
+double cone can use its own ordered vacuum comparisons. The
+vacuum restricted to this algebra supplies a modular flow even
+though the vacuum on the full Hilbert space is pure. This
+avoids the separate Gibbs reference in the limiting experiment.
+We first give the reconstruction without a spacetime clock.
+
+\begin{proposition}[The clock from the two orders]
+\label{prop:colour-clock}
+Let $\mathcal M$ act with cyclic separating unit vector $\Omega$,
+and let the increasing finite lists of readable words span
+a strongly star-dense unital star algebra of $\mathcal M$.
+Remove linear dependencies on $\Omega$. For each list form
+\[
+ G_{ij}=\omega(A_i^*A_j),\qquad Q_{ij}=\omega(A_j A_i^*).
+\]
+Use the operator $D_N=G^{-1}Q$ in the $G$ inner product on the
+finite span. For each real $s$, the matrix elements of $D_N^{-is}$
+on fixed words converge to
+$\langle B\Omega,\sigma_{-s}(A)\Omega\rangle$ for the modular
+automorphism $\sigma$ of $(\mathcal M,\Omega)$.
+\end{proposition}
+\begin{proof}
+On the graph core of the closed antilinear Tomita operator
+$S$, $SA\Omega=A^*\Omega$. The norm form of $S$ has matrix
+$Q$ because its sesquilinear form is
+$\langle S A_j\Omega,S A_i\Omega\rangle$. It represents
+$\Delta=S^*S$. Both matrices are positive definite on the
+chosen lists. The union of the spans is a form core since
+bounded strong star approximation gives convergence on
+$\Omega$ for each operator and its adjoint. Equivalently
+approximate $A\Omega,A^*\Omega$ together before taking the
+graph closure.
+
+Extend $D_N$ by identity off its span. For any $\xi$ the
+projection of $(1+\Delta)^{-1}\xi$ onto the finite span in
+the form inner product is $(1+D_N)^{-1}P_N\xi$, where $P_N$
+is the ordinary orthogonal projection. Indeed both solve the
+same variational equation on the span. Form density and
+$P_N\to I$ give strong resolvent convergence. First cut the
+function $\lambda^{-is}$ off near zero and at large $\lambda$.
+The error on a fixed vector tends to zero as the cuts are
+removed, by convergence of spectral measures at continuity
+points, conservation of their total mass and the absence of a
+kernel of $\Delta$. Finally $\Delta^{-is}\Omega=\Omega$.
+\end{proof}
+
+In the invariant Maxwell net the vacuum is cyclic and separating
+on a double cone by the vacuum cyclicity theorem and locality
+in the cyclic space. Bounded invariant Weyl comparisons in a
+time-zero ball generate its algebra, as described in
+Section~\ref{sec:colour-cft}. Thus the two matrices can be
+determined from ordered operations on one ball. Their entries
+need no measurements at prescribed later times. At fixed
+finite list, the equal-time part of
+Theorem~\ref{thm:colour-scaling} gives convergence of the
+matrices. The finite functional calculus is continuous on
+positive definite pairs. Take the detector limit first, then
+increase the list. This does not assume convergence of modular
+operators for arbitrary microscopic subalgebras. Small
+generalized eigenvalues can make the inference sensitive to
+probability errors.
+
+A tick is a write. To assign a modular separation to two
+identified writes compare the later marker against the
+predictions for $\sigma_{-s}(A)$ on the earlier test list.
+Retain all separations compatible with the errors. A unique
+assignment requires a resolved, injective portion of the
+marker orbit. The modular group alone schedules no write.
+Replacing ordered readings by the symmetric part in both
+matrices gives $D_N=I$ and erases this clock.
+
+\paragraph{Overlapping laboratories.}
+For the positive-energy conformal vacuum the geometric modular
+theorem of Brunetti, Guido and Longo~\cite{bgl} identifies the
+double-cone motion. In a chart where the tips on a common time
+axis are $l,r$, both radial null coordinates obey the same
+fractional linear rule. On the central line the future sense
+is
+\[
+ z_D(T)=\frac{T-l}{r-T},\qquad
+ z_D(T')=e^{2\pi s}z_D(T)
+ \quad\text{under }\sigma_{-s}.
+\]
+The chart describes a consequence of the ordered comparisons.
+The following overlap test does not require either observer
+to receive $l,r,T$ as input. For each observer sum the measured
+modular advances from its chosen origin and set $z_i=e^{2\pi s_i}$.
+If four matched writes lie on the common central segment,
+\[
+ \frac{(z_2-z_1)(z_4-z_3)}{(z_3-z_1)(z_4-z_2)}
+\]
+is the same for both observers. Indeed their coordinates are
+related by a fractional linear map, and changing either
+origin just rescales its $z$'s. Three distinct matches determine
+that map, so a fourth reading is a prediction subject to the
+common-domain condition. Coincident markers and unresolved
+matches cannot be used as distinct clock anchors.
+
+For concentric balls of radii $R_1,R_2$ choose the common
+central event as the two local origins. Along the central
+line $\tanh(\pi s_2)=(R_1/R_2)\tanh(\pi s_1)$. A noncentral
+match fixes the ratio. On coordinates $x^\pm=T\pm |\mathbf x|$
+the two modular vector fields have components
+$v_R^\pm=\pi(R-(x^\pm)^2/R)$. Hence
+\[
+ \frac{R_1 v_{R_1}-R_2 v_{R_2}}{\pi(R_1^2-R_2^2)}
+       =\partial_T \qquad(R_1\ne R_2).
+\]
+This determines a common translation up to the choice of
+unit, on the overlap. Products of short modular moves and
+their inverses give the indicated infinitesimal action,
+and converge to the translation on compact trajectories
+inside both cones by the Lie product formula for the
+conformal group. This is an action on comparisons. No
+observer runs its record backwards.
+
+\paragraph{A finite clock calculation.}
+The calculation in \path{code/yang_mills/diamond_clock.py}
+uses the dimension-four Wick square of one magnetic component
+summed over colours on the central line. The timelike
+restriction of the ordered two-point function is proportional
+to $(t-i0)^{-8}$ with positive-frequency measure proportional
+to $k^7\,dk$. It can also be obtained by shrinking the spatial
+aperture after smooth time smearing. At fixed total positive
+energy each constituent momentum is bounded by that energy.
+This gives convergence by rapid decay of the time test.
+For the numerical test take real probes on $(-1,1)$ built from
+Gegenbauer polynomials,
+\[
+ f_j(x)=(1-x^2)^4\frac{C_j^{9/2}(x)}{C_j^{9/2}(1)}
+       \mathbf 1_{|x|<1}.
+\]
+Use the Fourier sign $e^{ikx}$. On the positive half line the
+transform of $f_j$ is a common constant times
+$i^j k^{-9/2}J_{j+9/2}(k)$. Each probe has finite norm and
+can be approximated by smooth interior tests. Setting
+$G_{00}=1$, the integral of the two Bessel functions with
+weight $k^{-2}$ gives~\cite{besselGram}, for $d=j-i$,
+\[
+ G_{ij}=\frac{80}{(9+i+j)^2-1}
+ \begin{cases}
+ (1-d^2)^{-1}, &d\text{ even},\\
+ i_{\rm c}\,d\,\pi/4,& |d|=1,\\
+ 0,&\text{otherwise},
+ \end{cases}\qquad Q=G^{\mathsf T},
+\]
+where $i_{\rm c}=\sqrt{-1}$. The matrix calculation uses
+only these two orders. The restricted line probe list is a
+numerical check, with no assertion that it alone forms a
+core for the entire double cone.
+
+To generate an independent target take the conformal image
+of $f_0$. The map $x\mapsto(x+y)/(1+xy)$, $y=\tanh(\pi s)$,
+acts by the fourth power of its derivative on this field.
+Changing integration variables gives the transformed test
+$f_0(x)(1-y^2)/(1-yx)^2$. Expand the rational factor in powers
+of $x$ and use the polynomial recurrence to compute its
+overlap with $f_0$. The two laboratories have radii one and
+two in the synthetic chart. The four markers have central
+coordinates $-1/4,0,1/4,1/2$. The decoder receives the
+overlaps, inverts the imaginary part on a short branch
+and uses the real part as a check. At 32 probes the fourth
+advance from the center for observer 10 is predicted as
+$0.082215$ from the first three matches and observer 1's
+fourth reading. The separate reconstruction gives $0.082267$.
+The exact value is $\operatorname{arctanh}(1/4)/\pi=0.0813004$.
+The prediction error against that value is $0.000915$ or less,
+against $0.00581$ for constant rate conversion using the third
+write. Agreement between approximate reconstructions can be
+closer than their individual errors.
+
+The smallest generalized eigenvalue at 32 probes is about
+$9.46\,10^{-21}$. The numerical calculation uses 55 decimal
+digits for the matrices. Frequencies of magnitude above 20
+carry less than $4.86\,10^{-5}$ of the first probe's spectral
+weight. On the inversion branch $|s|\le0.24$ the imaginary
+part has slope above $0.232$ in the computed model. The code
+checks a grid of step $0.001$ and subtracts half a step times
+the spectral second moment to cover the gaps. This controls
+inversion for a known spectrum. It supplies no measurement
+precision for the two input matrices. These are synthetic
+continuum comparisons. They do not measure the modular flow
+of a sealed finite journal.
+
+\paragraph{A precision bound for the finite clock.}
+Here is one way to avoid taking logarithms of unresolved
+eigenvalues. In a real basis with symmetric Gram part $I$,
+write the ordered matrices as $I+T,I-T$. Then $T$ is a
+Hermitian contraction. The normalized first real probe has
+unit coordinate vector $v$ in this metric. Its exact overlap
+is the quadratic form of $(1+x)e^{2is\operatorname{arctanh}x}$
+at $T$. Clip the frequency $2\operatorname{arctanh}x$ to
+$[-b,b]$, extending continuously to the endpoints, and call
+the resulting function $F_s$. The clipping bias is at most
+twice the first probe's original spectral weight outside this
+frequency band. This bound requires an upper bound on that
+weight, for example from the specified comparison model.
+
+Suppose the calibrated matrix error in Hilbert--Schmidt norm
+is at most $\epsilon$, with the direction $v$ fixed. Project
+the measured matrix onto the Hermitian contractions if needed.
+Projection does not increase the error. The clipped signal
+changes by at most
+\[
+ (1+|s|(1+e^b))\epsilon .
+\]
+Indeed this factor bounds the scalar derivative since
+$(1+x)2/(1-x^2)=2/(1-x)$ in the active band. The same bound
+holds in Hilbert--Schmidt norm by taking matrix elements
+between the two eigenbases and using scalar divided differences.
+If the direction is also uncertain by $\eta$ between unit
+vectors add $4\eta$. All errors refer to the calibrated
+basis, including the normalization of the measured symmetric
+form. For $b=20$, $\epsilon=10^{-13}$, $\eta=0$ and an
+imaginary marker error $10^{-5}$, the preceding 32-probe
+figures give a modular error below $0.000513$ for an exact
+fit on the branch, relative to the ideal finite inversion.
+A nonzero fit residual adds its absolute value divided by the
+slope floor. The difference between finite and continuum
+inversions is separate.

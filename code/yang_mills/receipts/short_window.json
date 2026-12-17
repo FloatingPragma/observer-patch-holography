@@ -1,0 +1,93 @@
+{
+  "domain": "Continuum normalized centered magnetic square. Times in units of 2r, reported rate is 2rE. Synthetic ordered amplitudes and slopes, no finite apparatus assumed.",
+  "readings": [
+    {
+      "degree": 1,
+      "step": "1/256",
+      "span": "1/128",
+      "ideal_rate": "20/3",
+      "finite_rate": 6.661991746163152,
+      "reverse_filter_rate": 8.915058602107903,
+      "digits_sufficient": 5,
+      "upper_at_stated_precision": 7.14223102138996,
+      "strict_ceiling": "22/3"
+    },
+    {
+      "degree": 2,
+      "step": "1/256",
+      "span": "1/64",
+      "ideal_rate": "40/7",
+      "finite_rate": 5.704236646293915,
+      "reverse_filter_rate": 9.889301816830688,
+      "digits_sufficient": 9,
+      "upper_at_stated_precision": 5.816739320689673,
+      "strict_ceiling": "44/7"
+    },
+    {
+      "degree": 4,
+      "step": "1/256",
+      "span": "1/32",
+      "ideal_rate": "40/9",
+      "finite_rate": 4.423179750484319,
+      "reverse_filter_rate": 11.985380345869967,
+      "digits_sufficient": 15,
+      "upper_at_stated_precision": 4.631163933529652,
+      "strict_ceiling": "44/9"
+    },
+    {
+      "degree": 8,
+      "step": "1/256",
+      "span": "1/16",
+      "ideal_rate": "40/13",
+      "finite_rate": 3.035063198039605,
+      "reverse_filter_rate": 16.581154198540826,
+      "digits_sufficient": 27,
+      "upper_at_stated_precision": 3.0723563717419804,
+      "strict_ceiling": "44/13"
+    },
+    {
+      "degree": 12,
+      "step": "1/256",
+      "span": "3/32",
+      "ideal_rate": "40/17",
+      "finite_rate": 2.29621074076675,
+      "reverse_filter_rate": 21.468918930191922,
+      "digits_sufficient": 37,
+      "upper_at_stated_precision": 2.3550858004030695,
+      "strict_ceiling": "44/17"
+    },
+    {
+      "degree": 16,
+      "step": "1/256",
+      "span": "1/8",
+      "ideal_rate": "40/21",
+      "finite_rate": 1.840867930993276,
+      "reverse_filter_rate": 26.48786277629494,
+      "digits_sufficient": 46,
+      "upper_at_stated_precision": 2.011056417402653,
+      "strict_ceiling": "44/21"
+    },
+    {
+      "degree": 24,
+      "step": "1/256",
+      "span": "3/16",
+      "ideal_rate": "40/29",
+      "finite_rate": 1.319740377392596,
+      "reverse_filter_rate": 36.64601993044758,
+      "digits_sufficient": 64,
+      "upper_at_stated_precision": 1.3491420576841082,
+      "strict_ceiling": "44/29"
+    },
+    {
+      "degree": 32,
+      "step": "1/256",
+      "span": "1/4",
+      "ideal_rate": "40/37",
+      "finite_rate": 1.0332123890489127,
+      "reverse_filter_rate": 46.767092851745225,
+      "digits_sufficient": 79,
+      "upper_at_stated_precision": 1.1744123222166747,
+      "strict_ceiling": "44/37"
+    }
+  ]
+}

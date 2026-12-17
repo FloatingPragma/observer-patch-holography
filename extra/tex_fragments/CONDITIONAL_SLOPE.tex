@@ -1,0 +1,585 @@
+\section{How the change of one link bounds physical energy}
+\label{sec:conditional-slope}
+
+Observers 1 and 10 have two copies of a conditional reading
+when they draw twice independently from the same equal-time
+joint law with the exterior of a link fixed. How much can one
+reading change? We calculate its limiting distribution and
+use the same calculation to compare conditional replacement
+with physical energy. The comparison applies to all bounded
+tests with a small additive error. It leaves a single mixing
+estimate for a lower bound on the limiting energy spectrum.
+
+Use the full compact link Hamiltonian of
+Section~\ref{sec:plaquette-control}, $L=8n^6$, and
+$0<g\le C/n$. This includes the calibrated families of
+Theorem~\ref{thm:group-fixed}. Fix the group and representation
+throughout. Write $u=\log\Omega$, $d\pi=e^{2u}dU$,
+$P_e$ for conditional averaging over one link given its
+exterior and
+\[
+ \mathcal R(f)=\sum_e\|f-P_e f\|_2^2,\qquad
+ \mathcal E(f)=\int|\nabla f|^2\,d\pi,\qquad
+ \langle f,K_n'f\rangle=\tfrac12 n g^2\mathcal E(f).
+\]
+Here $K_n'$ is the physical generator in $L^2(\pi)$.
+The rate of $\mathcal R$ is one per link.
+Define the dimensionless constant
+\begin{equation}\label{eq:slope-beta}
+ \beta=\frac23\int_{[-\pi,\pi]^3}
+ \left(4\sum_{j=1}^3\sin^2(k_j/2)\right)^{1/2}
+                         \frac{d^3k}{(2\pi)^3}.
+\end{equation}
+
+\begin{theorem}[Conditional comparison for bounded readings]
+\label{thm:slope-repair}
+For each fixed $b>0$, uniformly for all bounded functions in
+the form domain,
+\begin{equation}\label{eq:slope-repair}
+ n\beta\,\mathcal R(f)
+ \le (1+o(1))\langle f,K_n'f\rangle+C_b n^{-b}\|f\|_\infty^2 .
+\end{equation}
+Let $U_e,U'_e$ be two independent conditional draws on the
+same exterior, which is itself sampled from its marginal.
+Then, in law and in every fixed positive moment,
+\begin{equation}\label{eq:slope-draw}
+ g^{-2}\|U_e-U'_e\|_{\rm HS}^2
+                  \ \longrightarrow\ (2\beta)^{-1}\chi^2_d .
+\end{equation}
+Here $\chi^2_d$ is the sum of squares of $d$ independent
+standard real Gaussian variables.
+\end{theorem}
+
+A small variance of the matrix entries alone would not give
+\eqref{eq:slope-repair}. Even two narrow peaks with a deep
+minimum between them can have small total variance. We
+estimate the log density throughout a ball carrying almost
+all of each typical conditional law. The error outside these
+balls is charged to the supremum norm. No uniform conditional
+inequality on every exterior is needed.
+
+\subsection{A directional bound and an integrated estimate}
+
+Use the orthonormal frame $X_j$ of
+Section~\ref{sec:colour-labels}, where $j$ denotes both link
+and generator. Put
+\[
+ s_j=gX_j u,\qquad
+ \mathcal L=\tfrac12g^2\Delta+g^2\nabla u\cdot\nabla
+                 =-K_n'/n .
+\]
+The real vector $s$ is the slope of the log ground function
+in units of a link change of size $g$. Denote the stationary
+diffusion with generator $\mathcal L$ by $U(t)$. Time $t$
+here is in lattice units. Its transfer is the ground
+transformation of $e^{-t(K-E_0)}$.
+
+\begin{lemma}[Control of the slopes]
+\label{lem:slope-moments}
+For any constant unit direction $X$ in the frame on one link,
+\[
+ X^2 u\ge-2/g^2,\qquad
+ \mathbb E_\pi e^{a g X u}\le e^{a^2/2}\quad(a\in\R).
+\]
+For any smooth real vector field $v_t$ on the product, set
+$H_t=\langle v_t,s\rangle+(g/2)\operatorname{div}v_t$,
+using Haar divergence. For each $1\le p<\infty$,
+\begin{equation}\label{eq:slope-integral}
+ \left\|\int_0^T H_t(U(t))\,dt\right\|_p
+ \le C_p\left(\int_0^T\sup_U |v_t(U)|^2\,dt\right)^{1/2}.
+\end{equation}
+All constants are independent of the box.
+\end{lemma}
+\begin{proof}
+The frame flows preserve the metric. Differentiate
+$(g^2/2)(\Delta u+|\nabla u|^2)=W-E_0$ along such a flow
+once and twice. One obtains
+\[
+ \mathcal L(Xu)=XW,\qquad
+ \mathcal L(X^2u)=X^2 W-g^2|\nabla Xu|^2 .
+\]
+In one incident face the second derivative of the real
+trace inserts the square of a unit generator between unitary
+factors. Its absolute value is at most $1/2$ by the trace
+normalization. Thus $X^2 W\le4/g^2$. At a minimum of $X^2u$
+the left side is nonnegative and $|\nabla Xu|^2\ge(X^2u)^2$.
+This proves the first inequality. Along the geodesic of
+length parameter $h=ag/2$, twice the increment of $u$ is
+at least $agXu-a^2/2$. Integrate its exponential against
+$\pi$ and use Haar invariance.
+
+For the integrated bound, integration by parts gives
+\[
+ \int H_t|f|^2\,d\pi
+       =-g\operatorname{Re}\int\bar f\,v_t\cdot\nabla f\,d\pi .
+\]
+Completing the square in the Dirichlet form bounds
+$\mathcal L+a H_t$ above by
+$a^2\sup_U|v_t|^2/2$. For piecewise constant time dependence,
+the Feynman--Kac formula between the two constant unit vectors
+and multiplication of the operator norm bounds give
+\[
+ \mathbb E\exp\left(a\int_0^T H_t(U(t))\,dt\right)
+ \le\exp\left(\tfrac{a^2}2\int_0^T\sup_U|v_t(U)|^2\,dt\right).
+\]
+Approximate smooth time dependence at fixed box and finite
+$T$. The resulting two-sided Gaussian tail bound gives
+\eqref{eq:slope-integral}.
+\end{proof}
+
+\subsection{Determining one slope from nearby squares}
+
+Let $D$ denote the ordinary signed lattice curl on the large
+periodic box, acting identically on all colour components.
+Define
+\[
+ \mu=n^{-1/16},\qquad R=\lceil\mu^{-3}\rceil,\qquad
+ S=(D^{\mathsf T}D+\mu^2 I)^{1/2}.
+\]
+The auxiliary $\mu$ controls the range of a matrix on labels.
+It has no interpretation as a physical mass.
+Fix a link $e$ from vertex $o$ to vertex $z$. For every
+vertex within the cube of radius $R+4$ about $o$ choose a
+path from $o$ avoiding $e$, with length $O(R)$. To $z$ use
+the specified three-link alternative $B_e$ of
+Section~\ref{sec:plaquette-control}. Elsewhere coordinate
+paths with a three-link detour in place of $e$ suffice.
+Write $r_x(U)$ for their transports, $r_o=I$.
+At time zero write $b^r_p$ for the face vector in this
+frame, rotated by $\operatorname{Ad}_{r_x}$ at its base $x$.
+For link or face labels let $P_R$ cut to initial sites in
+the radius $R$ cube. The symbol $P_R$ here denotes a spatial
+cut and does not average a conditional reading.
+
+\begin{lemma}[Local approximation of the slope]
+\label{lem:slope-local}
+Uniformly in the selected link and for every fixed
+$1\le p<\infty$,
+\begin{equation}\label{eq:slope-local}
+ \left\|s_e+
+  \big(S^{-1}D^{\mathsf T}P_R b^r\big)_e\right\|_{L^p(\pi)}
+                         \le C_p n^{-1/32}.
+\end{equation}
+The vector at $e$ is in the frame at $o$.
+\end{lemma}
+\begin{proof}
+We first estimate time derivatives while holding the frame
+chosen at $U(0)$ fixed. We then remove the small-frequency
+error by \eqref{eq:slope-integral}.
+
+\paragraph{Estimates with the initial frame fixed.}
+Use $\widetilde U_{xy}(t)=r_x(U(0))U_{xy}(t)r_y(U(0))^*$
+in the cube. Use a tilde also for vectors rotated by the
+initial frame at their bases. In all bounds below the
+$L^p$ norms use the stationary path measure.
+For each link in the cube and the one-layer margins needed
+by $D$,
+\begin{equation}\label{eq:slope-link}
+ \|\widetilde U_{xy}(t)-I\|_p\le C_p g(R^2+1+t).
+\end{equation}
+At zero the link in this frame is a loop of length $O(R)$.
+It can be filled by $O(R^2)$ face moves, by commuting
+steps of distinct axes and cancelling inverse steps inside
+a lifted box. Telescoping and Theorem~\ref{thm:face-tail}
+give the bound. The change from time zero on a single link
+has $L^p$ norm at most $C_p g(1+t)$. Indeed each matrix
+coordinate has drift bounded by $C(g^2+g|s_e|)$ and
+martingale bracket rate at most $C g^2$, so the slope
+moments, stationarity and the martingale moment bound give
+$C_p(g^2t+gt+g\sqrt t)$. Multiplication by the two initial
+unitaries preserves the matrix norm.
+
+In this fixed frame, component by component,
+\begin{align}
+ \mathcal L\widetilde s(t)&=D^{\mathsf T}\widetilde b(t)+E_1(t),
+ &\quad\mathcal L\widetilde b(t)&=D\widetilde s(t)+E_2(t),
+ \label{eq:slope-system}\\
+ \|E_i(t)_j\|_p&\le C_p g(R^2+1+t). \notag
+\end{align}
+Here $\mathcal L$ differentiates the current configuration
+only. For the first identity use $\mathcal Ls_j=gX_j W$.
+The derivative $g X_j V_p$ for an incident face is the signed
+component of its $b_p$ rotated by a partial face product.
+This follows by moving the inserted generator to the base
+in the trace. Each partial product differs from identity
+by the sum of the link errors in \eqref{eq:slope-link}.
+The moments of $b_p$ are bounded by $|b_p|^2\le2V_p$
+and Theorem~\ref{thm:face-tail}. For the second identity,
+$g X_j b_p$ at identity is the signed incidence matrix
+by the generator normalization. Away from identity its
+error is bounded by a constant times the sum of the four
+matrix chords in that frame. The term $g^2\Delta b_p$ is
+$O(g)$ uniformly. Apply H\"older's inequality, using
+Lemma~\ref{lem:slope-moments} for the drift. No derivative
+of an initial transport enters either identity.
+
+\paragraph{Decaying test labels.}
+For a single unit component $v$ on $e$, take
+\[
+ q_t=P_R e^{-tS}v,\qquad
+ w_t=P_R D S^{-1}e^{-tS}v,\qquad
+ a_t=\mu^2 P_R S^{-1}e^{-tS}v .
+\]
+Their Euclidean norms are at most $e^{-\mu t}$,
+$e^{-\mu t}$ and $\mu e^{-\mu t}$ respectively.
+Without the cuts they solve
+$q'_t+D^{\mathsf T}w_t=-a_t$ and $w'_t+Dq_t=0$.
+With the cuts the two errors have $\ell^1$ norms bounded by
+\[
+ C R^{3/2}\mu^{-1}\exp(-c\mu^2 R-c\mu t).
+\]
+To verify this, take a fixed $B>\|D\|^2+1$ and expand
+in $Z=I-S^2/B$, where $0\preceq Z\preceq(1-\mu^2/B)I$.
+Both $e^{-t\sqrt{B(1-x)}}$ and its quotient by
+$\sqrt{B(1-x)}$ have nonnegative Taylor coefficients at
+zero, by the series for $1-\sqrt{1-x}$ and
+$(1-x)^{-1/2}$. At $x=1-\mu^2/(2B)$ the sums are bounded
+by $C\mu^{-1}e^{-c\mu t}$. Terms of degree less than $c'R$
+cannot reach the boundary because $Z$ has fixed range.
+The remaining operator norm is bounded by the displayed
+exponential estimate without $R^{3/2}$ by taking the ratio
+of the two radii. The cut errors are commutators with $D$
+and its transpose supported at this boundary. Passing to
+$\ell^1$ there costs at most $C R^{3/2}$.
+
+Condition on $U(0)$ and differentiate the mean of
+\[
+ F(t)=\langle q_t,\widetilde s(t)\rangle+
+                     \langle w_t,\widetilde b(t)\rangle .
+\]
+The frame is then deterministic. By \eqref{eq:slope-system}
+the two terms involving $D$ cancel the test derivatives
+apart from $-\langle a_t,\widetilde s(t)\rangle$ and the
+cut errors. The conditional mean tends to zero in $L^p$
+as $t\to\infty$ by the label bounds at fixed $n$.
+Jensen's inequality for the conditional expectation and
+integration from zero to infinity give, for every fixed $J$,
+\begin{equation}\label{eq:slope-remainder}
+ \left\|F(0)-\mathbb E\left[
+ \int_0^\infty\langle a_t,\widetilde s(t)\rangle\,dt
+                       \ \bigg|\ U(0)\right]\right\|_p
+ \le C_p g R^{3/2}(R^2/\mu+\mu^{-2})+C_{p,J}n^{-J}.
+\end{equation}
+Here the $\ell^1$ norms of $q_t,w_t$ cost at most
+$C R^{3/2} e^{-\mu t}$ and $\mu^2 R\ge n^{1/16}$.
+
+\paragraph{The low frequencies.}
+Rotate each component of $a_t$ back by the transport
+evaluated at the \emph{current} configuration to obtain
+the vector field
+\[
+ (v_t(U))_f=\operatorname{Ad}_{r_x(U)}^{-1}(a_t)_f
+ \quad\text{for a link }f\text{ based at }x .
+\]
+In the time integral in \eqref{eq:slope-remainder} the
+replacement of the initial transports by the current ones
+costs at most $C_p g R^{5/2}(1+\mu^{-1})$ in $L^p$.
+Indeed the change per path is bounded in $L^{2p}$ by
+$C_p Rg(1+t)$ by telescoping the link displacements.
+Use the slope moments and
+$\|a_t\|_1\le C R^{3/2}\mu e^{-\mu t}$.
+Differentiating the paths directly gives
+$|\operatorname{div}v_t|\le C R^{5/2}\mu e^{-\mu t}$.
+Since $|v_t|\le\mu e^{-\mu t}$, Lemma~\ref{lem:slope-moments}
+bounds the integral with the current transports by
+$C_p\sqrt{\mu}+C g R^{5/2}$. Apply the lemma first at finite
+time and then pass to the integrable tail at fixed stage.
+The integrated square of the vector norm bound is $\mu/2$.
+This estimate includes the kernel of $D$.
+
+Finally $F(0)$ is precisely the component in
+\eqref{eq:slope-local}. With the chosen powers of $n$, all
+terms containing $g$ are $O(n^{-1/4})$ or smaller and
+$\sqrt\mu=n^{-1/32}$. This proves the assertion.
+\end{proof}
+
+\subsection{The conditional law on a ball of high probability}
+
+Put
+\[
+ \beta_n=(S^{-1}D^{\mathsf T}D)_{ee}
+       =\frac{2}{3L^3}\sum_k
+        \frac{\omega(k)^2}{\sqrt{\omega(k)^2+\mu^2}} .
+\]
+The entry is scalar in colour. The trace gives the sum
+because the two transverse eigenvalues of $D^{\mathsf T}D$
+are $\omega^2$ and the third is zero. Translation and cubic
+symmetry give equality of the diagonal entries. The summand
+differs from $\omega$ by at most $\mu$, so
+$\beta_n\to\beta>0$.
+
+On the selected link use coordinates
+\[
+ U_e=\exp(ig\xi^a t^a)B_e,\qquad \xi\in\R^d.
+\]
+Write $y$ for the exterior. The transports in
+Lemma~\ref{lem:slope-local} avoid $e$ and therefore depend
+only on $y$. Set
+\begin{equation}\label{eq:slope-shift}
+ \zeta_e(y)=\left(S^{-1}D^{\mathsf T}P_R b^r
+                                \big|_{U_e=B_e}\right)_e .
+\end{equation}
+For large $n$ all four incident faces lie inside the cut.
+Changing $\xi$ to zero changes only their four entries.
+
+\begin{lemma}[Typical conditional density]
+\label{lem:slope-ball}
+Given any $M>0$, there is a constant $A$ such that with
+$r=A\sqrt{\log n}$ the following assertions hold for every
+link except on a set of exteriors of marginal probability
+at most $C_M n^{-M}$ per link. The conditional probability
+outside the chart ball $|\xi|\le r/2$ is at most $n^{-M}$.
+Inside $|\xi|\le r$ its density with respect to $d^d\xi$
+is of the form
+\begin{equation}\label{eq:slope-density}
+ c_e(y)\exp\{-\beta_n|\xi|^2-2\zeta_e(y)\cdot\xi+\epsilon_e(\xi,y)\},
+ \qquad \sup_{|\xi|\le r}|\epsilon_e|\le C_M n^{-1/64}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+The link distance to $B_e$ is at most a fixed multiple
+of the chord of the chosen square by compactness and
+faithfulness. Hence Theorem~\ref{thm:face-tail} and Markov's
+inequality applied to the conditional tail probability give
+the first assertion, taking $A$ sufficiently large. Fix these
+exteriors provisionally. All balls of radius $gr$ are inside
+normal charts for sufficiently large $n$.
+
+\paragraph{A lower bound before estimating the slope error.}
+The maximum of the conditional density with respect to Haar
+is at least $c(gr)^{-d}$ by the mass in the half ball.
+From a maximizer the log density can drop by at most
+$2\ell^2/g^2$ at distance $\ell$, by the first inequality
+of Lemma~\ref{lem:slope-moments} and the vanishing first
+derivative there. Thus the mass within distance $g$ of
+the maximizer is at least $c r^{-d}$. The maximizer must
+lie within $gr$ of $B_e$ for large $n$, since otherwise this
+mass would be outside the half ball. A second application
+of the same lower bound out to distance $2gr$, and the
+chart Jacobian comparable to $g^d$, show that the conditional
+density $h_e(\xi\mid y)$ relative to $d^d\xi$ satisfies
+\[
+ \inf_{|\xi|\le r} h_e(\xi\mid y)\ge c r^{-d}e^{-8r^2}
+                                     \ge n^{-C_A}.
+\]
+This estimate permits passage from an error averaged in
+the vacuum to an error integrated over the whole ball.
+
+\paragraph{The logarithmic derivative.}
+For each fixed $p<\infty$, under the original joint law
+one has
+\begin{equation}\label{eq:slope-gradient}
+ \left\|\mathbf1_{|\xi|\le r}
+ \left(\tfrac12\nabla_\xi\log h_e+\zeta_e+\beta_n\xi\right)
+                         \right\|_p\le C_{p,A}n^{-1/32}.
+\end{equation}
+The indicator is taken as zero off the chart.
+Indeed the derivative of $u$ in these coordinates equals
+$s_e$ up to $O(gr|s_e|)$ by the differential of the
+exponential map. The log Jacobian derivative is $O(g)$.
+For each incident face the linearization of
+$b_p^r(\xi)-b_p^r(0)$ is $D_{pe}\xi$ at identity.
+Along the line from zero to $\xi$ its derivative differs
+from $D_{pe}$ by at most a constant times $gr$ plus the
+sum of the other link chords in that frame. This follows
+by differentiating the trace and using the differential
+of the exponential map once more. By \eqref{eq:slope-link}
+at time zero the resulting error on the ball has $L^p$
+norm at most $C_p gr(r+R^2)$. The norm of
+$S^{-1}D^{\mathsf T}$ is at most one. Combine these bounds
+with \eqref{eq:slope-local} and the formula for $\beta_n$.
+This computation uses the joint law before discarding
+any exteriors.
+
+Take $p>d$ so large that $p/128>C_A+M+1$. By the density
+lower bound and \eqref{eq:slope-gradient}, outside a further
+exceptional set of probability at most $C_M n^{-M}$ the
+Lebesgue $L^p$ norm on the ball of the parenthesis in
+\eqref{eq:slope-gradient} is at most $n^{-3/128}$.
+Indeed the integrated $p$-th power is bounded by
+$C_{p,A}n^{C_A-p/32}$. The oscillation estimate for
+$W^{1,p}$ on a Euclidean ball costs $C_p r^{1-d/p}$.
+Apply it to $\log h_e+\beta_n|\xi|^2+2\zeta_e\cdot\xi$
+and absorb a constant into $c_e(y)$. This gives
+\eqref{eq:slope-density}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:slope-repair}]
+On the chart ball remove $\epsilon_e$ and normalize to
+obtain a truncated Gaussian. Its variance constant for
+the Euclidean gradient is at most $1/(2\beta_n)$ regardless
+of the linear term. To see this, use the weighted Neumann
+Laplacian for the Gaussian on the ball. The integrated
+Bochner identity on a Neumann eigenfunction gives the
+squared generator norm as the sum of the integrated squared
+Hessian, $2\beta_n$ times the gradient energy and a boundary
+term. The latter is the second fundamental form on the
+tangential gradient integrated against the boundary density,
+nonnegative by convexity. Equivalently, the outward derivative
+of half the squared gradient equals minus the squared
+tangential gradient divided by $r$ for Neumann data.
+This gives the variance constant by the first positive
+eigenvalue. The density ratio comparison of
+Theorem~\ref{thm:repair-comparison} costs a factor $1+o(1)$
+by \eqref{eq:slope-density}. Returning to the group gradient
+costs $g^2(1+o(1))$ by the uniform chart metric estimate.
+
+Test the whole conditional variance about the mean inside
+the ball. Its complement costs at most
+$4n^{-M}\|f\|_\infty^2$ on good exteriors. On the other
+exteriors bound the conditional variance by $\|f\|_\infty^2$.
+Averaging over exteriors and summing over the $3L^3$ links
+gives
+\[
+ \mathcal R(f)\le (1+o(1))\frac{g^2}{2\beta_n}\mathcal E(f)
+                    +C_M n^{18-M}\|f\|_\infty^2.
+\]
+Take $M>b+19$. Smooth approximation by the free heat
+semigroup at each fixed box preserves the supremum bound
+and converges in form norm. This proves
+\eqref{eq:slope-repair} for bounded functions in the form
+domain.
+
+For the draw comparison the centre $m_e=-\zeta_e/\beta_n$
+must satisfy $|m_e|<3r/4$ on good exteriors for large $n$.
+Otherwise translate the half ball by $(r/4)m_e/|m_e|$.
+The image lies inside the full ball and every squared
+distance to $m_e$ drops by at least $r^2/16$. By
+\eqref{eq:slope-density} the image would have mass greater
+than one. Thus the untruncated Gaussian of mean $m_e$
+and covariance $I/(2\beta_n)$ has mass $1-o(1)$ in the
+full ball, uniformly on good exteriors. The true drawn
+coordinate and this Gaussian differ in total variation by
+$o(1)$, assigning the outside of the chart to a separate
+outcome. The difference of two independent conditional draws
+therefore has limiting law $N(0,I/\beta)$, since the
+exterior-dependent means cancel. On the ball
+\[
+ g^{-2}\|U_e-U'_e\|_{\rm HS}^2
+       =\tfrac12|\xi-\xi'|^2+O(gr^3).
+\]
+For the moments bound the chord by the sum of the two
+chords to $B_e$. Each has its original marginal law and
+Theorem~\ref{thm:face-tail} bounds every moment of the
+scaled chord. This proves uniform integrability at every
+fixed power and finishes the proof.
+\end{proof}
+
+\subsection{How the comparison can be checked}
+
+The observers use a common preparation, one specified
+square and its three-link alternative, with the lifted law
+from the equal-time comparisons of Section~\ref{sec:record-heat}.
+The conditional draws are evaluated in the same exterior
+frame. The number read from the two draws is the real trace
+of $U_e U_e^{\prime *}$ converted to a squared chord. It
+is invariant under a simultaneous change of the vertex
+frames. Equivalently one can perform the sampling in the
+conditional law given a representative of the exterior
+orbit and average over its residual gauge symmetry.
+This requires the joint law. Two independent measurements
+of separate link marginals cannot substitute for it.
+
+The comparison can also remove the bare amplitude $g$.
+For any one face, $b_p$ tends in law to
+$N(0,\beta I/2)$. Indeed its law is adjoint invariant, so
+the characteristic function is the mean of a single
+averaged magnetic pulse. The one-slot Gaussian estimate in
+the proof of Theorem~\ref{thm:local-wick} applies to every
+fixed amplitude. Its variance is the diagonal of
+$\sqrt{DD^{\mathsf T}}/2$ on the auxiliary torus, tending
+to $\beta/2$ by the same trace computation. The projection
+error $2V_p-|b_p|^2$ tends to zero in mean by
+Theorems~\ref{thm:face-tail} and~\ref{thm:raw-strength}.
+Consequently the two comparisons satisfy
+\begin{equation}\label{eq:slope-ratio}
+ \mathbb E V_p\longrightarrow d\beta/4,\qquad
+ \frac{\mathbb E\|U_e-U'_e\|_{\rm HS}^2}
+      {\mathbb E\|U_e-B_e\|_{\rm HS}^2}
+                   \longrightarrow\frac{2}{\beta^2}.
+\end{equation}
+Copying the same outcome twice gives zero. Independent
+unconditional links in independent Haar frames have a
+strictly positive mean squared chord independent of $g$,
+by gauge invariance and nontriviality of the representation.
+Their ratio diverges. With uncertain means divide the
+numerator endpoints by the opposite denominator endpoints
+if the latter are strictly positive. The limiting ratio
+does not supply a finite-stage rate for those errors.
+Agreement on the ratio tests the conditional scale. It
+cannot certify the full variance inequality by itself.
+
+\subsection{The mixing estimate needed at fixed physical separations}
+
+\begin{corollary}[A rate per link in the comparison of two laboratories]
+\label{cor:slope-mixing}
+Use the calibrated family of Theorem~\ref{thm:group-fixed}.
+Suppose for some $a>0$ and $\eta_n\to0$, for all bounded
+centred invariant functions,
+\begin{equation}\label{eq:slope-mixing}
+ n\mathcal R(f)\ge a\|f\|_2^2-\eta_n\|f\|_\infty^2 .
+\end{equation}
+Then every local limit of that theorem has a simple vacuum
+and energy gap at least $\beta a$. In particular, for the
+full unit-rate replacement gap $\gamma_n$ on centred invariant
+functions, a positive $\liminf n\gamma_n$ suffices.
+Every admissible $a$ obeys
+\[
+ \beta a\le -\log\left(\frac{1-\sqrt{1-8\delta_d}}{2}\right),
+ \qquad
+ \limsup_n n\gamma_n\le
+ \frac{-1}{\beta}\log\left(\frac{1-\sqrt{1-8\delta_d}}{2}\right).
+\]
+\end{corollary}
+\begin{proof}
+Combining \eqref{eq:slope-repair} and \eqref{eq:slope-mixing}
+gives $\langle f,K_n'f\rangle\ge
+m_n\|f\|_2^2-\epsilon_n\|f\|_\infty^2$ with $m_n\to\beta a$
+and $\epsilon_n\to0$. Applying this to $e^{-tK_n'/2}f$ and
+integrating gives
+\[
+ \langle f,e^{-tK_n'}f\rangle
+ \le e^{-m_nt}\|f\|_2^2+
+       (1-e^{-m_nt})\epsilon_n\|f\|_\infty^2/m_n .
+\]
+The transfer preserves centring and contracts the supremum
+norm. The bounded Euclidean word approximation in the proof
+of Proposition~\ref{prop:exceptional-repair} passes this
+estimate to the dense centred family of the limiting
+theory. Thus only the mixing hypothesis
+\eqref{eq:slope-mixing} is required in this argument after
+the calibration.
+
+For the upper bound use the actual centred $C_n$ of
+\eqref{eq:fixed-contrast}. Its supremum norm is at most
+one and its variance at most $1/4$. Write $x=e^{-E}$
+and $\nu_n$ for its spectral measure in this variable.
+For any integer $k>0$ the last estimate gives
+$\limsup_n\int x^k\,d\nu_n\le e^{-\beta ak}/4$.
+Every weak limit on $[0,1]$ is supported on
+$[0,e^{-\beta a}]$ by sending $k$ to infinity.
+The translation difference in the calibrated contrast
+has norm at most two and commutes with the transfer. Hence
+\[
+ \delta_d\le 2\int x(1-x)\,d\nu_n
+ \quad\Longrightarrow\quad
+ 2\delta_d\le \max_{0\le x\le e^{-\beta a}} x(1-x).
+\]
+Solving gives the claimed bound. For a subsequence on
+which $n\gamma_n\ge a$ use the same argument with
+$\eta_n=0$. This proves the limsup inequality.
+\end{proof}
+
+Equation~\eqref{eq:slope-mixing} has a test purely in terms
+of the joint equal-time records. The left side is $n/2$
+times the sum over links of the mean squared change of $f$
+between independent conditional copies. One may restrict
+the test to $|f|\le1$ by homogeneity. The right side uses
+the variance of the original reading with one common
+additive allowance $\eta_n$. To use a positive lower bound
+one must control the entire indicated family as the boxes
+grow. A finite set of successful tests cannot bound the
+infimum. The argument proves the conversion to physical
+energy in the calibrated modular units of the two observers.
+It gives no mixing lower bound and no derivation of the
+nonabelian Hamiltonian from ordinary seam repair.

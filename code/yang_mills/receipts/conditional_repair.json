@@ -1,0 +1,56 @@
+{
+  "domain": "Full SU(3) links, simple squares. At most four per link and one per pair. Fixed spacing.",
+  "electric_coefficient": "alpha from calibrated observer delays",
+  "maximum_magnetic_coefficient": "1/16",
+  "distance_weight_base": "26/25",
+  "fixed_spacing": {
+    "margins": {
+      "diagonal": "29/6000",
+      "one_pair": "11/7500",
+      "row": "3/2500"
+    },
+    "certified": true,
+    "conditional_curvature_lower": "57/100",
+    "repair_gap_at_unit_rate_per_link": "25/57",
+    "physical_gap_lower_in_electric_units": "1/4"
+  },
+  "detector": {
+    "conditional_sqrt_density_variance_upper": "1/72",
+    "conditional_square_abs_mean_upper": "1/12",
+    "square_variance_lower": "1/36",
+    "physical_gap_upper_in_electric_units": "24",
+    "two_square_mean_over_positive_b_lower": "1/108",
+    "relative_commutator_norm_over_positive_b_lower": "1/110"
+  },
+  "one_square_change": {
+    "weighted_gradient_decay_in_electric_units": "9/100",
+    "correlation_variation_prefactor": "25",
+    "separation_in_link_steps": 512,
+    "remote_mean_change_upper": "4889/250000000000",
+    "local_mean_change_lower": "1/1728"
+  },
+  "controls_for_this_box_only": {
+    "magnetic_coefficient_1_over_15": {
+      "margins": {
+        "diagonal": "37/18000",
+        "one_pair": "67/90000",
+        "row": "-14/1875"
+      },
+      "certified": false
+    },
+    "two_shared_squares": {
+      "margins": {
+        "diagonal": "29/6000",
+        "one_pair": "-281/30000",
+        "row": "3/2500"
+      },
+      "certified": false
+    }
+  },
+  "refinement_test": {
+    "contrast": "1/10000000000000",
+    "growth_per_squared_link_distance": "1/100000000000000000000000000",
+    "at_resolution_limit": "0"
+  },
+  "continuum_gap_claim": false
+}

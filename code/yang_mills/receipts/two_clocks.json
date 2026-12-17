@@ -1,0 +1,24 @@
+{
+  "domain": "Synthetic positive-energy detector. Calibrated spacings h and sqrt(2) h. Same preparation accessible at pairs of writes with phase.",
+  "individual": "All overlap and first slope samples agree on each separate grid.",
+  "thresholds_in_inverse_h": [
+    "0",
+    "sqrt(2) pi"
+  ],
+  "writes": {
+    "observer_1": 8,
+    "observer_10": 6
+  },
+  "delay_in_h": 0.485281374239,
+  "even_complex": [
+    0.6333956131,
+    -0.3788260166
+  ],
+  "odd_complex": [
+    -0.6326140478,
+    0.3783585722
+  ],
+  "absolute_delay_error_in_h": "1/200",
+  "signed_real_lower_bound_before_readout_error": "3741/10000",
+  "additional_real_error_preserving_sign": "9/25"
+}

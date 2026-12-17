@@ -1,0 +1,22 @@
+{
+  "domain": "Finite SU(3) links, at least one simple square, at most four per link. Full representation space. Fixed spacing.",
+  "magnetic_to_electric_upper": "1/512",
+  "gap_lower_in_electric_units": "log(5/3)/5",
+  "bounds": {
+    "heat_deviation_upper": "2249/93375",
+    "influence_upper": "1493/2496",
+    "single_site_log_oscillation_upper": "323/1248",
+    "transfer_separation_in_inverse_electric_units": 5,
+    "contraction_certified": true,
+    "variance_lower": "1/24",
+    "energy_quotient_upper_in_electric_units": "16"
+  },
+  "outside_test_at_1_over_256": {
+    "heat_deviation_upper": "2249/93375",
+    "influence_upper": "1429/1248",
+    "single_site_log_oscillation_upper": "259/624",
+    "transfer_separation_in_inverse_electric_units": 5,
+    "contraction_certified": false
+  },
+  "continuum_gap_claim": false
+}

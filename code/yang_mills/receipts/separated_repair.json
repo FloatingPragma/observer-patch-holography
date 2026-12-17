@@ -1,0 +1,39 @@
+{
+  "scope": "Three bits test the algebra. The SU(3) entry is conditional on the calibrated contrast of Proposition 17.3, with no simulation of that source here.",
+  "calibrated_lower_bound": "1/7500000000000",
+  "error_threshold_per_entry": "1/40000000000000",
+  "controls": [
+    {
+      "input_correlation": 0.0,
+      "gap": 1.0,
+      "near": [
+        0.0,
+        0.0
+      ],
+      "far": [
+        0.0,
+        0.0
+      ],
+      "contrast": 0.0,
+      "commutator": 0.0,
+      "bound": 0.0,
+      "one_joint_update": 0.0
+    },
+    {
+      "input_correlation": 0.5,
+      "gap": 0.5,
+      "near": [
+        0.0997788636868419,
+        0.06586570344665395
+      ],
+      "far": [
+        0.0,
+        0.0
+      ],
+      "contrast": 0.03391316024018795,
+      "commutator": 0.4330127018922193,
+      "bound": 0.3247595264191645,
+      "one_joint_update": 0.029068019741853704
+    }
+  ]
+}
