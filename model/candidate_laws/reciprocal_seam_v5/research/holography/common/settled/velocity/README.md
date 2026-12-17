@@ -4,6 +4,10 @@
 
 [Calculation](velocity.py) · [Readings](readings.json) · [Checks](test_velocity.py) · [Release rule](../../../../../SPEC.md#release-and-detection) · [Lean theorem](../../../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SurfaceHistoryReconstruction.lean)
 
+The [charged release and its measured frequencies](recoil/README.md)
+use the same line and stops. A negative mark matches the neutral
+motion when the two sides of every exchange have equal electric cost.
+
 ## Preparation
 
 The wiring, enrollment and sealed priorities are those of the archived [complete Level 4 sphere](../../../../../README.md#four-complete-spheres), release `20261203-electric-seams-v1`, seed 2026120113, archive SHA-256 `bcb6e3a640ca2d4214c754f6d02720a0b0754006203deb0b2831d1982c1e9593` ([pins](../../../../../preparations.json)). The line is a shortest path of 95 enrolled contacts from home 3584 to home 1024 of the largest connected set of enrolled contacts. Its sealed priorities place each contact in one of five sets, which repeat in order. The stocks on the line are prepared by hand: a neutral upper single (label 4) at home 3584 and vacancies at the other 95 homes. The exterior is held. The release is the [registered one](../../../../../SPEC.md#release-and-detection), with rate π/4 and the electric price E²/108.
