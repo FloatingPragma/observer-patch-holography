@@ -6,6 +6,8 @@
 
 [Plan](SCREEN_PLAN.md) · [Generator](screen.py) · [Frozen receiver weights](screen_sites.json) · [Public counts](screen.json) · [Tests](test_screen.py) · [Finite entropy proof](Screen.lean) · [Unit comparison](Gap.lean) · [Two-sign instrument](UNIFORM.md)
 
+For the absolute normalization see [the exterior half bit and its incidence control](unitscale/README.md). For the local gravity implication of the paired action masks see [the central test](matter/BALANCE.md). Both require identifying a proper area from records independently of the mask.
+
 ## 2a · One event for every shared reading
 
 Use [the eight-home preparation](README.md#2a--who-compares-what) in Reciprocal Seam v5 World, Level 202 job `20261216-v5-r13952-02`, shot 0, fork 204. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive supplies the opening. The counts simulate follow-up questions on fresh matched preparations.

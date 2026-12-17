@@ -1,0 +1,7 @@
+# One action ticket on the polar aperture
+
+**2a · Registration before sampling.** Reuse the [v5 paired exposure](../PAIRS.md) on [World fork 204](../README.md#2a--who-compares-what). H at 1600534556 receives a wait or D, B, blank on each accepted proposal. Marginalize the private supplier, pilot answers and calibration indices. Draw the receiver with the frozen [screen weights](../screen_sites.json), admit by the two matching signs, and use just the action ticket $W/s$ for a ball at the pole with sine radius $1/8$. Keep proposal failures. Use the two complementary interventions $\pm1/36$ on a common rank. Hide their pairing in the public counts.
+
+Use seed 202612171527 and grouped draws of at most $2^{49}$ proposals. Set the proposal budget to $\lceil(32/7)2^{54}/d^2\rceil$ for each frame at gain $d$. Include the sharp ray, independently mixed polarizations and a control replacing both admission pilots by a fresh common station independent of the sharp activation. No elapsed time is inferred.
+
+**2b · Conditional comparison.** Convert signed activation to the exact entropy difference in bits. Decode ten normal readings with the [fixed frame decoder](../Ray.lean) and predict the eleventh, including the tilt with reversed Y. Check against that ticket and the independent unsigned admissions in [the previous receipt](../receipt.json). Include sampling and probability rounding bounds. Agreement tests the assumed normal source. No proper area, clock rate or curvature is measured by the screen.

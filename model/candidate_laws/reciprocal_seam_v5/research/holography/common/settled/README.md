@@ -4,6 +4,10 @@
 
 The common input is [Reciprocal Seam v5](../../../../SPEC.md) job `20261216-v5-r13952-02`, seed 2026120202, Level 202 shot 0, [manifest](../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the completed primary visit list. The name of this directory refers to those written outcomes. It does not assert that every remaining strict edge has been resolved. Neither schedule order nor the version on a different home sets an observer's elapsed time.
 
+## One event at finite source amplitude
+
+The [central entropy and area proof](raytensor/matter/BALANCE.md) fixes a full tensor from ten paired measurements. Inside the [sharp scalar model](raytensor/matter/POLE.md), one rest observer and a nonorthogonal moving observer suffice. The [reference sign](raytensor/cone/BIT.md) and [raw comparison](raytensor/cone/DIPOLE.md) recover pressure and direction at rest. The [clock experiment](raytensor/cone/README.md) excludes two assignments of proper duration to the statistical reader. The local comparison needs an independent physical calibration.
+
 ## A spatial prediction from a local action transfer
 
 **[The shortest angular route](raytensor/COMPLETION.md)** starts with [two hidden pilot signs](raytensor/PAIRS.md) and a [single exposure](raytensor/LOCAL.md). The [same journal](raytensor/SCREEN.md) supports both the area-weighted and action-weighted readings. The [radial measurement](raytensor/RANGE.md) rejects the combination of the statistical sign ruler, full accepted action and proposed duration and coupling. The [alternative spacetime metric](raytensor/COMPLETION.md) predicts a distinct crossing-clock comparison. [The shared order](raytensor/CHART.md) alone leaves both possible.

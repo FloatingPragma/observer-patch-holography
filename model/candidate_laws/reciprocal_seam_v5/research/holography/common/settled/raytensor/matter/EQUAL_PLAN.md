@@ -1,0 +1,7 @@
+# Fixed test of a common pre-activation gain
+
+**2a · Design before simulation.** Use the registered [Level 202 opening](../README.md#2a--who-compares-what), sharp input and all eleven native words. After each signal passes its filter keep it with probability (7/128)/d, independently on both local and both reference copies. Do this before taking either product. Every miss or discard has score zero. Keep all prepared offers after the original heralds. Use pilot zero locally and an independent stationary address for the two reference pilots. Share the uniform decision and D/B coin across the two endpoint signs at drive magnitude 1/36. Independently measure unsigned pair acceptance under the same discard policy.
+
+Use paired categorical counts with 2^46 prepared offers per frame per bank, seed 202612171547 and Bernstein exponent 31. Report the raw difference of active counts per offer, then use one common multiplier for the contraction. Decode from the first ten readings. Predict the held (9,4,−4,0)/7 comparison, compare it with the eleventh signed count and unsigned counts, and compare sharp with the pinned older unequal-gain bank. Test an independent fair polarization on each repetition, and break independence of the discard by sharing a single keep coin within each sharp pair. Check the single-copy rates against this failure control.
+
+**2b · Scope.** No radius, volume or proper-time identification. The question concerns matching the source apparatus and paired activation in [BALANCE](BALANCE.md). The central pilot precedes the receiving gate.
