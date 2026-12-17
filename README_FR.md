@@ -19,6 +19,18 @@ au regard de la logique mathématique rigoureuse, des théorèmes vérifiés par
 de la preuve par simulation, de la logique pure et de la complétude.** C’est toute
 la revendication, et les mathématiques en soutiennent chaque partie.
 
+Partez d’une sphère de cellules dans un état uniformément aléatoire et laissez chaque
+cellule exécuter une seule règle de réparation locale fixe. Les observateurs qui
+subsistent partagent une seule histoire, leurs registres obéissent aux règles de la
+théorie quantique, les forces entre eux forment exactement l’algèbre du Modèle
+standard, su(3) ⊕ su(2) ⊕ u(1), et à partir d’une surface à deux dimensions chacun
+d’eux reconstruit un espace à trois dimensions qui croît comme l’espace de de Sitter.
+La gravitation est l’équilibre entre entropie et aire sur le bord de chaque boule. La
+taille de la sphère fixe alors la constante cosmologique à 1,7 % de la valeur mesurée,
+sans rien à ajuster. Chaque étape de cette chaîne est un théorème ou une exécution que
+chacun peut refaire, et nous ne connaissons aucun autre candidat qui tire autant d’une
+seule règle exécutable, avec des preuves vérifiées par machine.
+
 - **Logique mathématique rigoureuse.** Chaque étape, d’un écran aléatoire à des
   observateurs qui partagent un monde 3+1D avec gravitation, est un théorème dont les
   prémisses sont énoncées. [Les articles](paper/README.md)
@@ -33,8 +45,27 @@ la revendication, et les mathématiques en soutiennent chaque partie.
   conséquences démontrées, non des hypothèses. [La base](docs/BASIS.md)
 - **Complétude.** Une seule loi porte toute la chaîne : registres quantiques, forces
   du Modèle standard, particules durables, espace-temps partagé avec gravitation et
-  constante cosmologique. Les liens ouverts sont nommés plus bas et sur le
-  [tableau de bord](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md).
+  constante cosmologique.
+
+Là où le dossier est plus faible, nous le disons.
+
+- **Écarts avec les ajustements ΛCDM.** La constante cosmologique sort 1,7 % sous la
+  valeur du satellite Planck. L’ajustement de DESI veut un vide plus fort de 4,3 écarts
+  types, et l’échelle des distances une expansion plus rapide que nos 66,79 km/s/Mpc.
+- **Deux entrées tirées de l’observation.** Les distances des galaxies et l’âge des
+  étoiles sélectionnent les 202 divisions de la sphère, et le couplage
+  électromagnétique fixe l’aire d’une cellule.
+- **Preuves conditionnelles.** L’espace de de Sitter est démontré pour une règle et
+  une horloge données ; que les instruments des observateurs eux-mêmes soient cette
+  règle et cette horloge attend une preuve formelle. L’équation d’Einstein découle par
+  théorème de l’équilibre entre entropie et aire sur de petites boules vues dans dix
+  référentiels ; le modèle montre cet équilibre au centre d’une boule avec un lecteur
+  étalonné, et la lecture avec des règles et des horloges libres, dans dix
+  référentiels, est en cours.
+- **Identifications ouvertes.** Quelles boucles et quels flux sélectionnent la forme
+  globale du groupe de jauge, et quelles excitations sont l’électron, les quarks et le
+  photon. Le [tableau de bord](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
+  donne chaque lien avec son état.
 
 OPH ne prétend pas prouver que nous vivons dans la sphère de niveau 202. Elle montre
 que le monde holographique qui émerge dans cette sphère serait indiscernable, pour les

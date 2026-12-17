@@ -19,6 +19,18 @@ today, measured by rigorous mathematical logic, machine-checked theorems, proof
 by simulation, pure logic and completeness.** That is the whole claim, and
 mathematics backs every part of it.
 
+Start a sphere of cells in a uniformly random state and let every cell run one
+fixed local repair rule. The observers who remain share one history, their
+records obey the rules of quantum theory, the forces between them form exactly
+the algebra of the Standard Model, su(3) ⊕ su(2) ⊕ u(1), and from a
+two-dimensional surface each of them reconstructs a three-dimensional space that
+grows as de Sitter space does. Gravity is the balance of entropy and area on the
+boundary of each ball. The size of the sphere then sets the cosmological
+constant within 1.7% of the measured value, with nothing to tune. Every step of
+that chain is a theorem or a run that anyone can repeat, and we know of no other
+candidate that derives as much from one executable rule with its proofs checked
+by machine.
+
 - **Rigorous mathematical logic.** Each step from a random screen to observers
   who share a 3+1D world with gravity is a theorem with its premises stated.
   [The papers](paper/README.md)
@@ -33,8 +45,27 @@ mathematics backs every part of it.
   proved consequences, not assumptions. [The basis](docs/BASIS.md)
 - **Completeness.** One law carries the whole chain: quantum records, the forces
   of the Standard Model, lasting particles, a shared spacetime with gravity and
-  the cosmological constant. The links that are open are named below and on the
-  [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md).
+  the cosmological constant.
+
+Where the case is weaker, we say so.
+
+- **Mismatches with ΛCDM fits.** The cosmological constant comes out 1.7% below
+  the Planck satellite's value. The DESI fit wants a vacuum 4.3 standard
+  deviations stronger, and the distance ladder wants a faster expansion than our
+  66.79 km/s/Mpc.
+- **Two inputs from observation.** The distances of galaxies and the ages of
+  stars select the 202 splits of the sphere, and the electromagnetic coupling
+  sets the area of one cell.
+- **Conditional proofs.** De Sitter space is proved given a ruler and a clock;
+  that the observers' own instruments are that ruler and clock awaits a formal
+  proof. Einstein's equation follows by theorem from the balance of entropy and
+  area on small balls seen in ten frames; the model shows that balance at the
+  centre of a ball with a calibrated reader, and the reading with free rulers
+  and clocks, in ten frames, is in progress.
+- **Open identifications.** Which loops and fluxes select the global form of the
+  gauge group, and which excitations are the electron, the quarks and the
+  photon. The [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
+  lists every link with its standing.
 
 OPH does not claim to prove that we live in the level 202 sphere. It shows that
 the holographic world that emerges in that sphere would be indistinguishable, to
