@@ -1,0 +1,34 @@
+% Figure: every repair keeps the balance of readings and charge, for a cell and for a region.
+\begin{tikzpicture}[
+  cell/.style={draw=ophnative!60!black, fill=ophlight, line width=0.5pt, line join=round},
+  inn/.style={draw=ophnative!60!black, fill=ophnative!18, line width=0.5pt, line join=round},
+  n/.style={font=\small}]
+% (a) one seam
+\begin{scope}
+  \draw[inn] (-2.35,0) -- (0,1.36) -- (0,-1.36) -- cycle;
+  \draw[cell] (2.35,0) -- (0,1.36) -- (0,-1.36) -- cycle;
+  \draw[ophdeclared, line width=2.2pt] (0,1.36) -- (0,-1.36);
+  \node[n] at (-0.95,0) {$q\to q+\delta$};
+  \node[n] at (0.95,0) {$p\to p-\delta$};
+  \node[n, text=ophdeclared!80!black] at (0,1.65) {$E\;\to\;E+\delta$};
+  \node[oph label, text=black] at (0,-2.15) {(a) one repair: the left cell gains $\delta$,\\
+    and so does the reading that points out of it};
+\end{scope}
+% (b) a region
+\begin{scope}[xshift=7.6cm, x=0.92cm, y=0.92cm]
+  \fill[ophnative!18] (-1.5,-0.866) -- (1.5,-0.866) -- (2,0) -- (1.5,0.866) -- (-0.5,0.866) -- (-1,0) -- cycle;
+  \begin{scope}
+    \clip (-2.9,-1.5) rectangle (3.4,1.5);
+    \foreach \k in {-3,...,3}{\draw[ophnative!60!black, line width=0.5pt] (-5,0.866*\k) -- (5,0.866*\k);}
+    \foreach \k in {-7,...,7}{
+      \draw[ophnative!60!black, line width=0.5pt] (\k-2,-3.464) -- (\k+2,3.464);
+      \draw[ophnative!60!black, line width=0.5pt] (\k+2,-3.464) -- (\k-2,3.464);}
+  \end{scope}
+  \draw[ophdeclared, line width=2.2pt, line join=round]
+    (-1.5,-0.866) -- (1.5,-0.866) -- (2,0) -- (1.5,0.866) -- (-0.5,0.866) -- (-1,0) -- cycle;
+  \foreach \x/\y/\a in {-1/-0.866/-90,0/-0.866/-90,1/-0.866/-90,1.75/-0.433/-30,1.75/0.433/30,1/0.866/90,0/0.866/90,
+    -0.75/0.433/150,-1.25/-0.433/150}{\draw[oph arrow=ophdeclared!80!black] (\x,\y) -- ++(\a:0.46);}
+  \node[oph label, text=black] at (0.25,-2.15) {(b) inside a region the readings cancel in pairs:\\
+    the boundary tells what the region has gained};
+\end{scope}
+\end{tikzpicture}

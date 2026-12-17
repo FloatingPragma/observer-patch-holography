@@ -1,0 +1,27 @@
+% Figure: routes that stay inside a cut and routes that leave it. Schematic. Used only by
+% paper/executable_observer_construction.tex.
+\begin{tikzpicture}[x=1cm,y=1cm]
+% the cut
+\filldraw[fill=ophnative!8, draw=ophnative!70, line width=0.9pt]
+  plot[smooth cycle, tension=0.75] coordinates {(-3.3,0.2) (-2.6,1.75) (-0.6,2.05) (1.6,1.95) (3.1,1.1) (3.25,-0.6) (1.9,-1.85) (-0.5,-1.95) (-2.5,-1.5)};
+% the ball of rounds below m_o
+\filldraw[fill=ophnative!22, draw=ophnative!80, line width=0.6pt, dash pattern=on 2.5pt off 1.5pt] (-0.9,0.05) circle (1.72);
+% inner route
+\draw[ophnative, line width=1.1pt, rounded corners=1.5pt] (-0.9,0.05) -- (-0.55,0.45) -- (-0.15,0.30) -- (0.1,0.62) -- (0.45,0.55);
+\foreach \p in {(-0.55,0.45),(-0.15,0.30),(0.1,0.62)} \fill[ophnative] \p circle (1.3pt);
+% outer route, through a door in the edge and back
+\draw[ophfail, line width=1.1pt, dash pattern=on 3pt off 2pt, rounded corners=3pt] (-0.9,0.05) -- (-1.1,0.65) -- (-0.75,1.2) -- (-0.45,1.72) -- (-0.15,2.07) -- (0.3,2.75) -- (1.5,2.85) -- (1.85,1.93) -- (1.35,1.15) -- (0.45,0.55);
+\fill[white] (-0.15,2.06) circle (2.6pt); \draw[ophfail, line width=0.9pt] (-0.15,2.06) circle (2.6pt);
+\fill[white] (1.85,1.88) circle (2.6pt); \draw[ophfail, line width=0.9pt] (1.85,1.88) circle (2.6pt);
+\filldraw[fill=ophdeclared, draw=ophdeclared!70!black] (-0.9,0.05) circle (2.8pt);
+\filldraw[fill=white, draw=black] (0.45,0.55) circle (2.3pt);
+\node[font=\small, anchor=north, inner sep=5pt] at (-0.9,0.05) {$o$};
+\node[font=\small, anchor=north west, inner sep=3pt] at (0.45,0.55) {$x$};
+\node[oph label, text=ophnative!80!black] at (-0.9,-1.05) {fewer than\\ $m_o$ rounds};
+\node[oph label, text=ophnative!80!black] at (2.1,-0.9) {the cut};
+\draw[black!55, line width=0.4pt] (3.75,2.5) -- (2.0,1.93);
+\node[oph label, text=black, anchor=west, align=left] at (3.75,2.5) {a door that leads out of the cut};
+\draw[black!55, line width=0.4pt] (3.75,1.55) -- (0.32,0.62);
+\node[oph label, text=black, anchor=west, align=left] at (3.75,1.55) {a shortest route inside:\\ it fixes round and supplier};
+\node[oph label, text=ophfail, anchor=west, align=left] at (3.75,0.45) {a route that leaves has taken\\ $m_o$ steps when it is outside};
+\end{tikzpicture}

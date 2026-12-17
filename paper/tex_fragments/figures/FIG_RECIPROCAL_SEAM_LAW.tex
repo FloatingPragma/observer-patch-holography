@@ -1,14 +1,9 @@
-% Figure: the reciprocal seam law on one cell, the three cases of the primary service and one journal
-% entry crossing two gateways. Used only by paper/executable_observer_construction.tex, which sets the
-% caption. (a) Geometry: icosahedron vertices (0,+-1,+-phi) and cyclic permutations, orthographic view;
-% the three marked ports stand for the three gateways of a cell (their positions are illustrative).
-% (b) Primary service of model/candidate_laws/reciprocal_seam_v5/SPEC.md: equal loads stay; a tie takes
-% either placement with probability 1/2 by the fair bit c; a double and a vacancy become labels (4,5)
-% with amplitude 1/2 or (5,4) with amplitude -1/2 (u = upper, charge 0; l = lower, charge -3 in e/3),
-% and the outward reading at the former double changes by +3 or 0 in thirds (+e or 0).
-% (c) A generic journal entry; observer 0 of level 1 seals at version 12 holding all 80 origins
-% (reciprocal_seam_v5/README.md and cloud/RESULTS.md).
-\begin{tikzpicture}[x=0.80cm,y=0.80cm,
+% Figure: the reciprocal seam law: one cell, the three cases of a repair, and one journal entry crossing two
+% contacts. Used only by paper/executable_observer_construction.tex, which sets the caption.
+% (a) Icosahedron vertices (0,+-1,+-phi) and cyclic permutations, orthographic view; the positions of the three
+% marked gateways are illustrative. (b) The rule of SPEC.md; u = label 4 (charge 0), l = label 5 (charge -3 in
+% thirds of e); the outward reading at the former double changes by +e or 0.
+\begin{tikzpicture}[x=0.78cm,y=0.80cm,
   rs back/.style={black!32, line width=0.4pt, dash pattern=on 1.4pt off 1.4pt},
   rs front/.style={black!62, line width=0.55pt, line join=round},
   rs port/.style={circle, draw=black!60, fill=white, line width=0.5pt, inner sep=0pt,
@@ -46,66 +41,65 @@
    \node[rs gate] at (p\u) {};}
 \end{scope}
 \node[oph label, text=black!75, anchor=north] at (0,-2.55)
-  {(a) one observer: twelve ports,\\three of them gateways};
+  {(a) one cell: twelve ports,\\three of them gateways};
 \end{scope}
-% (b) the three cases of the primary service
-\begin{scope}[xshift=3.85cm]
+% (b) the three cases of one repair
+\begin{scope}[xshift=3.9cm]
 \tikzset{rs small/.style={circle, draw=black!70, fill=white, line width=0.5pt, inner sep=0pt,
     minimum size=4.6mm, font=\scriptsize\bfseries},
   rs smallone/.style={circle, draw=ophnative, fill=ophnative!12, line width=0.6pt, inner sep=0pt,
     minimum size=4.6mm, font=\scriptsize\bfseries}}
 % equal loads
-\node[rs small] (e1) at (0,1.55) {1};
-\node[rs small] (e2) at (0.9,1.55) {1};
+\node[rs small] (e1) at (0,1.95) {1};
+\node[rs small] (e2) at (0.95,1.95) {1};
 \draw[black!60, line width=0.8pt] (e1)--(e2);
-\draw[oph arrow] (1.3,1.55)--(1.9,1.55);
-\node[rs small] (e3) at (2.3,1.55) {1};
-\node[rs small] (e4) at (3.2,1.55) {1};
+\draw[oph arrow] (1.35,1.95)--(2.0,1.95);
+\node[rs small] (e3) at (2.4,1.95) {1};
+\node[rs small] (e4) at (3.35,1.95) {1};
 \draw[black!60, line width=0.8pt] (e3)--(e4);
-\node[oph label, anchor=west] at (3.45,1.55) {stay};
+\node[oph label, anchor=west] at (3.7,1.95) {stay};
 % tie
 \node[rs small] (t1) at (0,0.55) {1};
-\node[rs small] (t2) at (0.9,0.55) {0};
+\node[rs small] (t2) at (0.95,0.55) {0};
 \draw[black!60, line width=0.8pt] (t1)--(t2);
-\draw[oph arrow] (1.3,0.55)--(1.9,0.55);
-\node[rs small] (t3) at (2.3,0.75) {1};
-\node[rs small] (t4) at (3.2,0.75) {0};
+\draw[oph arrow] (1.35,0.55)--(2.0,0.55);
+\node[rs small] (t3) at (2.4,0.9) {1};
+\node[rs small] (t4) at (3.35,0.9) {0};
 \draw[black!60, line width=0.8pt] (t3)--(t4);
-\node[rs small] (t5) at (2.3,0.25) {0};
-\node[rs small] (t6) at (3.2,0.25) {1};
+\node[rs small] (t5) at (2.4,0.2) {0};
+\node[rs small] (t6) at (3.35,0.2) {1};
 \draw[black!60, line width=0.8pt] (t5)--(t6);
-\node[oph label, anchor=west, text=ophdeclared] at (3.45,0.55) {fair bit $c$};
+\node[oph label, anchor=west, text=ophdeclared] at (3.7,0.55) {fair bit $c$};
 % strict
-\node[rs small] (s1) at (0,-0.55) {2};
-\node[rs small] (s2) at (0.9,-0.55) {0};
+\node[rs small] (s1) at (0,-1.2) {2};
+\node[rs small] (s2) at (0.95,-1.2) {0};
 \draw[black!60, line width=0.8pt] (s1)--(s2);
-\draw[oph arrow] (1.3,-0.55)--(1.9,-0.55);
-\node[rs smallone] (s3) at (2.3,-0.35) {$u$};
-\node[rs smallone] (s4) at (3.2,-0.35) {$l$};
+\draw[oph arrow] (1.35,-1.2)--(2.0,-1.2);
+\node[rs smallone] (s3) at (2.4,-0.85) {$u$};
+\node[rs smallone] (s4) at (3.35,-0.85) {$l$};
 \draw[ophdeclared, line width=0.8pt] (s3)--(s4);
-\node[rs smallone] (s5) at (2.3,-0.85) {$l$};
-\node[rs smallone] (s6) at (3.2,-0.85) {$u$};
+\node[rs smallone] (s5) at (2.4,-1.55) {$l$};
+\node[rs smallone] (s6) at (3.35,-1.55) {$u$};
 \draw[ophdeclared, line width=0.8pt] (s5)--(s6);
-\node[oph label, anchor=west] at (3.45,-0.35) {$+\tfrac12$, $+e$};
-\node[oph label, anchor=west] at (3.45,-0.85) {$-\tfrac12$, $0$};
-\node[oph label, text=black!75, anchor=north] at (1.8,-2.55)
-  {(b) both incoming loads are recorded:\\equal, tie and strict};
+\node[oph label, anchor=west] at (3.7,-0.85) {$+\tfrac12$, writes $+e$};
+\node[oph label, anchor=west] at (3.7,-1.55) {$-\tfrac12$, writes $0$};
+\node[oph label, text=black!75, anchor=north] at (1.9,-2.55)
+  {(b) both ends record both loads:\\equal, tie and strict};
 \end{scope}
 % (c) one reading crosses two gateways
-\begin{scope}[xshift=8.85cm]
+\begin{scope}[xshift=9.6cm]
 \node[rs obs] (c1) at (0,1.35) {2};
 \node[rs obs] (c3) at (2.6,1.35) {0};
 \node[rs obs] (c0) at (5.2,1.35) {0};
 \draw[black!60, line width=1.0pt] (c1)--(c3);
 \draw[black!60, line width=1.0pt] (c3)--(c0);
-\node[oph label, anchor=south] at (0,1.85) {home $a$};
-\node[oph label, anchor=south] at (2.6,1.85) {home $b$};
-\node[oph label, anchor=south] at (5.2,1.85) {home $c$};
+\node[oph label, anchor=south] at (0,1.85) {cell $a$};
+\node[oph label, anchor=south] at (2.6,1.85) {cell $b$};
+\node[oph label, anchor=south] at (5.2,1.85) {cell $c$};
 \node[oph label, align=center, anchor=north] at (0,0.75) {version 0\\own reading 2};
 \node[oph label, align=center, anchor=north] at (2.6,0.75) {version 1\\``$a$ read 2''\\from $a$};
 \node[oph label, align=center, anchor=north] at (5.2,0.75) {version 2\\``$a$ read 2''\\from $b$};
-\node[oph label, align=center, anchor=north] at (2.6,-0.95) {level 1: observer 0 seals\\at version 12 with all 80 origins};
 \node[oph label, text=black!75, anchor=north] at (2.6,-2.55)
-  {(c) a journal entry crosses\\two gateways};
+  {(c) an entry travels\\one contact per round};
 \end{scope}
 \end{tikzpicture}
