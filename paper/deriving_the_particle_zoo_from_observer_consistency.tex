@@ -3,20 +3,19 @@
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
-\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
-\usepackage{booktabs,array,longtable}
-\usepackage{placeins}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array}
 \usepackage{enumitem}
+\usepackage{framed}
 \usepackage{hyperref}
 \usepackage{xurl}
 \input{release_info.tex}
 \input{tex_fragments/figures/FIGURE_STYLE.tex}
+\input{tex_fragments/LEAN_STYLE.tex}
 
 \hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
 \hypersetup{pdftitle={Particles from Observer Consistency: Defect Classes, Statistics and the Excitations of the Reciprocal Seam Law},pdfauthor={Bernhard Mueller; Mario Poneder; Alexander Osika; Kai Xue; Daniel Ari Friedman}}
 \setlength{\emergencystretch}{3em}
-\setlength{\LTleft}{0pt}
-\setlength{\LTright}{0pt}
 \setlength{\tabcolsep}{5pt}
 \renewcommand{\arraystretch}{1.08}
 
@@ -25,8 +24,6 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{definition}[theorem]{Definition}
-\newtheorem{hypothesis}[theorem]{Hypothesis}
-\newtheorem{remark}[theorem]{Remark}
 
 \newcommand{\SU}{\mathrm{SU}}
 \newcommand{\U}{\mathrm{U}}
@@ -50,715 +47,880 @@ of the Reciprocal Seam Law}
 \end{center}
 
 \begin{abstract}
-Which excitations can observers detect, and what do their records say about
-them? In Observer Patch Holography we derive the protected defect classes
-of the five-level matter code, their statistics under stated premises and the
-internal quantum numbers of its matter module. We then read the excitations
-of the reciprocal seam law, the executable model, on its archived records.
-Each single carries a colour triplet of charge one third and a weak doublet
-of charges zero and minus one, and these charges are declared inputs. A
-strict repair turns a vacancy and a double into the doublet pair, and a
-single that meets a vacancy changes place with probability one half. On
-fresh copies of every closed pair of unlike charges in the Level 202
-records, the first home's own charge reading tells free evolution from a
-once-copied order at arbitrarily late visits, and the second home dates the
-same signal. In the Holographic World two observers predict where a charge
-contrast reappears at a third. Spin, species and light are the links that
-remain on this law.
+Observers on a finite screen know their world only through their records. Which lasting patterns can they tell apart, and
+what do the records say about each? We answer for the reciprocal seam law, the executable model of Observer Patch
+Holography. Its patterns carry conserved colour and weak numbers and electric charges, which the law declares and the
+neighbours of a pattern can check on their seams. Evening out a double makes a pair with charges zero and minus one. A
+single beside an empty cell cannot be evened out, so it moves by a fair coin. Our main theorem concerns two neighbours
+whose charges differ and who may trade them unobserved. At arbitrarily late visits their charge readings differ from those of a pair whose order was copied once, and
+the second neighbour's rate names the number of visits. We test this on 352
+archived pairs and show how two observers predict the charge a third will read. The records identify neither spin nor
+families nor light.
 \end{abstract}
 
-{\setcounter{tocdepth}{1}\tableofcontents}
+\section{The argument in one page}
+\label{sec:argument}
 
-\section{The particle question}
-\label{sec:particle-hypothesis-place}
+\begin{intuition}
+Imagine a street of neighbours who each hold one card and keep a notebook. Nobody can look at the street from above. A
+card is worth a name only if comparing notes keeps showing that it is there and that it differs from the others. So we ask
+what the notes can say. What is printed on a card? Can a card be created, and can it move? And if two neighbours may swap
+their cards while nobody writes it down, do the notes ever show that nobody wrote it down? They do, forever.
+\end{intuition}
 
-Observer Patch Holography (OPH) proposes a self-referential complete history: observers
-infer the specification of their world from shared records and realize it through
-operations within that same history. The executable formulation specifies a carrier,
-accessible algebras, repair instruments, a scheduler, memory, feedback and preparation
-services \cite{ophobservers,ophmodel}. These are permitted design choices. Operational
-agreement concerns accepted shared data; state selection and endogenous implementation of
-response transformations are additional stated principles, recorded with the exact
-theorem premises in the common registry \cite{ophbasis}.
+In Observer Patch Holography \cite{ophConsensus} the cells of the screen are \emph{native observers}. They execute one fixed repair rule and do
+not think, and the laws are what their repairs leave. This paper is about the particle content of the shared world: the
+patterns that repair cannot remove and that observers can tell apart. A particle physicist would list what exists.
+Observers who hold only records have to ask a smaller question: which differences do their comparisons keep finding? We
+follow that question through one law in six steps (Figure~\ref{fig:argument}). The central step is Section~\ref{sec:pair}. Two neighbouring singles with unlike charges
+evolve without being read. The two histories \emph{never traded} and \emph{traded and traded back} then combine as
+amplitudes, and the pair keeps a rhythm that a single unread copy of the order destroys. The rhythm slips a little at each
+visit because the two charges differ, and this slip lets the second neighbour read off how many visits have passed.
 
-The particle question, for observers who hold only their own records and what they compare
-with their neighbours, is which patterns of those records persist, carry charges and move.
-Theorems and simulated records answer it as one argument. Finite theorems of the gauge and
-carrier papers \cite{ophGauge,ophmicro} fix the gauge type of a complete twelve-port
-response and the conditional matter image of the five-level code. This paper derives the
-protected centre classes and their statistics (Section~\ref{sec:defect-particle-classes})
-and adds, on the reciprocal seam law, the conserved colour and weak numbers of its writes,
-the local Gauss balance of its electric links and the persistence of a closed pair of
-unlike charges under free release. Complete simulations of the law on the spheres of
-Levels 1 to 4 make every observer's records available, so a theorem's premises and
-conclusions can be checked on a finished history. A cut of the Level~202 sphere, a
-proposed scale for our Universe, gives the records of every observer within 13,952
-contacts of observer~0, and seven of its observers reconstruct the Holographic World in
-which the experiments replay. Each phenomenon in Section~\ref{sec:rs-excitations} gives what
-observers record, the theorems that carry those records, the law's records and the
-remaining link.
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[node distance=2.6mm,
+  step/.style={oph box=#1, text width=0.80\textwidth, align=left, inner sep=5pt},
+  step/.default=ophnative]
+\node[step] (a) {\textbf{1.\ An excitation is a difference that comparisons keep finding} (Section~\ref{sec:excitation}).
+  More tests split patterns apart and never merge them. \tagProved};
+\node[step, below=of a] (b) {\textbf{2.\ Its charge can be read from outside} (Section~\ref{sec:carry}). Repairs conserve
+  colour number, weak number and charge, and the seams around a region add up to the charge within. The values are
+  declared. \tagProved};
+\node[step, below=of b] (c) {\textbf{3.\ Evening out a double makes a pair} with charges \(0\) and \(-1\)
+  (Section~\ref{sec:birth}). Conservation leaves no other pair. \tagProved};
+\node[step, below=of c] (d) {\textbf{4.\ A single that cannot be evened out moves} by a fair coin and takes its card along
+  (Section~\ref{sec:move}). \tagModel};
+\node[step, below=of d] (e) {\textbf{5.\ Two unlike charges that trade unread never look like a pair whose order was copied
+  once, and the partner dates the signal} (Section~\ref{sec:pair}). \tagProved};
+\node[step, below=of e] (f) {\textbf{6.\ Two observers predict the charge a third will read}
+  (Section~\ref{sec:third}). Their early rates fix every later one. \tagProved};
+\node[step=ophfail, below=of f] (g) {\textbf{Remaining.} No record identifies a spin, a family or light
+  (Section~\ref{sec:open}). \tagOpen};
+\foreach \u/\v in {a/b,b/c,c/d,d/e,e/f,f/g} {\draw[oph arrow] (\u)--(\v);}
+\end{tikzpicture}
+\caption{The chain of the paper. The readings that test steps 2 to 6 on the archive and on continuations prepared from it
+stand with each step.}
+\label{fig:argument}
+\end{figure}
 
-A particle assertion about the model concerns the joint and conditional laws of the agreed
-records of its observers, under declared preparations and complete instruments; the state
-of the computation is a tool of the calculation and contains no physical space
-(Section~\ref{sec:rs-test}). The class and statistics theorems of
-Section~\ref{sec:defect-particle-classes} consume a declared five-level code with a spin
-doublet and retain their domains. The reciprocal seam law carries that code on every
-single load and realizes on it the twelve currents of Section~\ref{sec:finite-supply};
-on that law the sign of a full turn of one cell is the weak centre, so the spin doublet is
-a premise (Section~\ref{sec:rs-spin}). A shared label does not identify the states,
-currents or clocks of these theorems with those of the model, and
-Section~\ref{sec:exclusions} proves exact obstructions to such transfers.
+\input{tex_fragments/THE_MODEL.tex}
 
-\subsection{From a detection to a particle}
+\section{An excitation is a difference that comparisons keep finding}
+\label{sec:excitation}
 
-Consider the two observers 1,510,228,861 and 1,510,228,858 of the Level~202 cut. Each
-holds a single, the two charges differ, and every other enrolled neighbour of both holds a
-double.
-After release the first observer asks only whether its charge has changed. Compare free
-exchange with a copy on which the order of the pair is copied once after the first visit
-and never read. Both copies keep both homes occupied and conserve every charge, and the
-first observer's own frequencies separate them at arbitrarily late visits
-(Section~\ref{sec:rs-stability}). A count of detectable excitations has to specify whose
-records and which comparisons enter the count.
+\begin{intuition}
+How would you find out whether a closed envelope holds a card? You cannot open the world and look. You can only ask the
+same question of the envelope and of an envelope known to be empty, and compare the answers. If some question keeps
+getting different answers, something is there. If no question ever does, the word \emph{something} has no use. A better
+question may separate two cards that looked alike, and no question can make two different cards alike again.
+\end{intuition}
 
-\begin{definition}[Distinguishability by receivers]
-Fix a family $\mathcal D$ of tests. Each $d\in\mathcal D$ specifies the
-observers, a preparation procedure with its reference, interventions,
-readings on each observer's own clock and the rule for comparing them.
-Let $P_d^x$ be the joint law of the agreed records for source alternative
-$x$. Keep absent signals and failed preparations in the record, or
-give the conditioning event and its frequency separately. Write
-\[
- x\sim_{\mathcal D} y \quad\Longleftrightarrow\quad
- P_d^x=P_d^y\quad\hbox{for every }d\in\mathcal D .
-\]
-An excitation is detectable against a specified blank $b$ if some
-admitted test gives an event $A$ with $P_d^x(A)\ne P_d^b(A)$.
+A \emph{test} fixes four things: a preparation that the observers can repeat, the observer who reads, the question, and the
+visit on that observer's own count at which it is asked. A pattern \(x\) then gives a probability distribution \(P^x_d\)
+over the answers of each test \(d\). Two patterns \(x\) and \(y\) are \emph{alike for a set \(\mathcal D\) of tests} when
+\(P^x_d=P^y_d\) for every \(d\) in \(\mathcal D\).
+
+\begin{definition}[Excitation]
+\label{def:excitation}
+Let \(o\) be the empty pattern. A pattern \(x\) is an \emph{excitation} for the tests \(\mathcal D\) when for every number
+\(N\) some test in \(\mathcal D\) at a visit later than \(N\) gives \(P^x_d\neq P^o_d\). Two excitations are
+\emph{lastingly different} when the same holds for \(P^x_d\) and \(P^y_d\).
 \end{definition}
 
-An added test can split an equivalence class. It cannot merge two
-classes distinguished by a previous test, since its witness is retained.
-Finite data can leave a difference unresolved even for inequivalent
-laws. A null therefore has the scope of the preparation, sensitivity
-and controls of its detector.
+\begin{proposition}[What comparisons can do]
+\label{prop:compare}
+\begin{enumerate}[label=(\alph*),nosep]
+\item Being alike is an equivalence relation, and enlarging \(\mathcal D\) splits its classes and never merges them.
+\item If \(x\) and \(y\) are alike, every quantity that observers compute from the answers has the same distribution for
+both.
+\item If one test gives an event the probabilities \(u\) and \(v\) with \(|u-v|=\Delta>0\), then \(N\) independent
+repetitions name the right pattern with error probability at most \(e^{-N\Delta^2/2}\). \tagProved
+\end{enumerate}
+\end{proposition}
 
-A detection gives a first distinction. To infer transport, have
-separated receivers compare a tag, interrupt its route and check what
-survives at each end. To identify a species, test whether the same signal
-also has the proposed charges, spin, energy and reactions, either by
-measurement or by a checked implication from those records. Two
-different preparations that separately pass two tests need a proof
-that they represent the same excitation before their properties can
-be joined. A defect is one possible explanation of persistence.
+\begin{proof}
+(a) Equality of distributions is an equivalence relation, and a larger set only adds equations. (b) The distribution of
+a function of the answers, also of a randomized one, depends on the distribution of the answers alone. (c) Choose the
+pattern whose probability is closer to the observed frequency. An error needs a deviation of at least \(\Delta/2\) to one
+side, which by Hoeffding's inequality has probability at most \(e^{-2N(\Delta/2)^2}\).
+\end{proof}
 
-\begin{hypothesis}[Matter as localized defects]
-\label{hyp:defect}
-Stable massive matter admits a localized excitation of a continuing source
-reference, with an invariant preserved by the admitted dynamics. Its creation,
-transport, interactions and detection are operations of the same source.
-Its total excess energy and propagation use one energy and clock dictionary.
-Unstable species may be metastable or internal excitations;
-massless radiation need not carry a defect invariant.
-\end{hypothesis}
+Two consequences guide the paper. A pattern is named together with the tests that find it: a single and an empty cell
+differ for a reader of loads, and two singles with different charges are alike for that reader and differ for a reader of
+charge. And a permanent difference in the \emph{state} of the computation that no test shows is no excitation, so
+every claim below ends in a reading.
 
-The hypothesis does not ask for a distinct conserved topological charge on every member of
-a mixed family. Flavour mixing and decay can connect internal states of a defect family, and a
-protected label cannot change at an admitted vertex without another field or record
-carrying the compensating charge (Section~\ref{sec:flavor-labels}). Under the reciprocal
-seam law every write preserves the colour and weak level counts, and the electric links
-carry the charge each write moves (Section~\ref{sec:rs-charges}). A single that meets a
-vacancy changes place with probability one half (Section~\ref{sec:rs-transport}). A closed pair of unlike
-charges keeps a contrast that its own holders read under free release
-(Section~\ref{sec:rs-stability}), so persistence on this law is a statement about what
-holders record on their own counts.
+\section{What a pattern carries}
+\label{sec:carry}
 
-\subsection{Main results}
+\begin{intuition}
+Every card has an amount printed on it, and each time a card crosses a seam, both neighbours note the amount that
+passed. So a ring of neighbours can work out what is inside without stepping in: add up what went in, subtract what came
+out. The total is the charge within. No swap among the cards inside can change it. Only a card that crosses the ring can,
+and then the ring has seen it.
+\end{intuition}
 
-Table~\ref{tab:main-results} states what this paper establishes and on which strands each
-result rests.
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  card/.style={draw=black!65, fill=white, rounded corners=1.2pt, line width=0.55pt, minimum width=6.2mm,
+    minimum height=7.4mm, inner sep=1pt, font=\footnotesize},
+  hot/.style={card, draw=ophdeclared, fill=ophdeclared!16},
+  cool/.style={card, draw=ophnative, fill=ophnative!12},
+  pcap/.style={font=\footnotesize, align=flush center, anchor=north}]
+% (a) ring
+\begin{scope}[shift={(0,0)}]
+  \draw[ophnative, dashed, line width=0.7pt] (0,0) circle (1.12);
+  \node[cool] at (-0.38,0.32) {\(+\tfrac13\)};
+  \node[card] at (0.42,0.30) {\(0\)};
+  \node[hot] at (0.02,-0.50) {\(-1\)};
+  \foreach \t/\v in {90/{+\tfrac13},210/{-1},330/{0}}
+    {\draw[oph arrow=ophnative] (\t:1.12)--(\t:1.62); \node[font=\footnotesize, text=ophnative] at (\t:1.95) {\(\v\)};}
+  \node[pcap] at (0,-2.0) {(a) the rim adds up to\\the charge within, \(-\tfrac23\)};
+\end{scope}
+% (b) birth
+\begin{scope}[shift={(4.1,0)}]
+  \node[card] (a) at (0,0.15) {}; \node[hot] (b) at (0.95,0.15) {\(-1\)};
+  \node[hot] (b2) at (1.03,0.23) {\(-1\)};
+  \draw[black!60, line width=0.7pt] (a)--(b);
+  \draw[oph arrow] (1.52,0.15)--(2.05,0.15);
+  \node[cool] (c) at (2.5,0.75) {\(0\)}; \node[hot] (d) at (3.45,0.75) {\(-1\)};
+  \draw[ophdeclared, line width=1pt] (c)--(d);
+  \node[hot] (c2) at (2.5,-0.45) {\(-1\)}; \node[cool] (d2) at (3.45,-0.45) {\(0\)};
+  \draw[ophdeclared, line width=1pt] (c2)--(d2);
+  \node[oph label] at (2.97,0.15) {minus};
+  \node[oph label] at (0,-0.5) {empty}; \node[oph label] at (1.0,-0.5) {double};
+  \node[pcap] at (1.75,-2.0) {(b) evening out a double\\makes a pair in two orders};
+\end{scope}
+% (c) move
+\begin{scope}[shift={(9.6,0)}]
+  \node[cool] (a) at (0,0.15) {\(+\tfrac13\)}; \node[card] (b) at (0.95,0.15) {};
+  \draw[black!60, line width=0.7pt] (a)--(b);
+  \draw[oph arrow] (1.42,0.15)--(1.95,0.15);
+  \node[cool] (c) at (2.4,0.75) {\(+\tfrac13\)}; \node[card] (d) at (3.35,0.75) {};
+  \draw[black!60, line width=0.7pt] (c)--(d);
+  \node[card] (c2) at (2.4,-0.45) {}; \node[cool] (d2) at (3.35,-0.45) {\(+\tfrac13\)};
+  \draw[ophdeclared, line width=1pt] (c2)--(d2);
+  \node[oph label] at (2.87,0.15) {or};
+  \node[pcap] at (1.75,-2.0) {(c) a single beside an\\empty cell stays or moves};
+\end{scope}
+\end{tikzpicture}
+\caption{Cards and seams. (a) Outward seam readings around a region add up to the charge inside
+(Theorem~\ref{thm:gauss}). (b) A double beside an empty cell becomes two singles with charges \(0\) and \(-1\). The law
+keeps both orders with opposite signs (Section~\ref{sec:birth}). (c) One unit cannot be shared, so it stays or moves as a
+whole (Section~\ref{sec:move}).}
+\label{fig:cards}
+\end{figure}
 
-\begin{table}[!htb]
-\centering\small
-\caption{Particle results, their strands and their domains.}
-\label{tab:main-results}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.56\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}@{}}
+The stock of a cell has one of seven labels (Table~\ref{tab:labels}). Label \(0\) is the empty cell and label \(6\) the
+double. A single has five: three colour levels, and a weak doublet with an upper and a lower member. Their electric charges
+are part of the law: the records below read them back and do not explain them \tagModel. As a list of charges they are
+those of a colour triplet of charge \(\tfrac13\), as for the down antiquark, and of a doublet with charges \(0\) and
+\(-1\), as for the neutrino and the electron.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}lccccccc@{}}
 \toprule
-\textbf{Result} & \textbf{Strands and domain}\\
+Label & \(0\) & \(1\) & \(2\) & \(3\) & \(4\) & \(5\) & \(6\)\\
+ & empty & colour & colour & colour & upper & lower & double\\
 \midrule
-Flux-class dictionary $k=6Y\bmod6$ with multiplicities $(4,6,6,4,6,6)$
-(Section~\ref{sec:defect-particle-classes}) & Theorem on the declared code\\
-One grading agrees with the $2\pi$ rotation; code patterns are fermions
-(Proposition~\ref{prop:defect-statistics}) &
-Supplied spin-doublet, Gauss-sector and antisymmetric-occupation premises\\
-Sharp bounds for aggregates of a class census; one neutrino label under connected mixing
-(Sections~\ref{sec:species-identifiability},~\ref{sec:flavor-labels}) &
-Declared dictionary; additive labels\\
-Every write of the reciprocal seam law conserves the colour and weak numbers, and its
-electric links keep a local Gauss balance that forces gain one
-(Propositions~\ref{prop:rs-numbers} and~\ref{prop:rs-gauss}) &
-Finite proof on the law's writes; declared charge table\\
-Observers read the charge classes $-1$, $0$ and $+1/3$ from field slopes
-(Section~\ref{sec:rs-charges}) &
-Follow-ups on Level-202 guides; supplied scale, sign and resolution\\
-A strict repair forms the antisymmetric doublet pair, whose products keep the phase of the
-split (Section~\ref{sec:rs-pair}) &
-Law rule; archived strict counts; follow-ups with copy controls\\
-A single that meets a vacancy changes place with probability one half and carries its code
-(Section~\ref{sec:rs-transport}) &
-Law rule; archived Level-202 ties; exact detector tables\\
-On every closed pair of unlike charges, the first home tells free release from a
-once-copied order at arbitrarily late visits, and the second home dates the signal
-(Proposition~\ref{prop:rs-pair-window}) &
-Lean proof; follow-ups on archived Level-202 starts with supplied activation and exterior\\
-Two observers predict a charge contrast at a third; opposite launch phases reverse its
-current (Section~\ref{sec:rs-world}) &
-Follow-ups on archived Level-202 paths; supplied launches and aperture\\
-A colour tag survives free release with period four; three tags on a guide exclude
-independent fragments (Sections~\ref{sec:rs-stability} and~\ref{sec:rs-colour}) &
-Lean proof of the period; follow-ups with supplied analysers\\
-Twelve currents on every stock; closed routes show the double cover; two equal pure groups
-made independently return $+1$ when they change places as wholes
-(Section~\ref{sec:rs-spin}) &
-Exact certificate; archived clicks and routes; proof for whole groups\\
+Load & \(0\) & \(1\) & \(1\) & \(1\) & \(1\) & \(1\) & \(2\)\\
+Charge \(q\), in thirds & \(0\) & \(1\) & \(1\) & \(1\) & \(0\) & \(-3\) & \(-3\)\\
+Colour number \(C\) & \(0\) & \(1\) & \(1\) & \(1\) & \(0\) & \(0\) & \(0\)\\
+Weak number \(W\) & \(0\) & \(0\) & \(0\) & \(0\) & \(1\) & \(1\) & \(2\)\\
 \bottomrule
 \end{tabular}
+\caption{The seven labels. The loads and charges define the law. The last two rows count occupied colour and weak levels.}
+\label{tab:labels}
 \end{table}
 
-\FloatBarrier
-
-\input{tex_fragments/DEFECT_PARTICLE_CLASSES.tex}
-
-\section{Internal quantum numbers}
-\label{sec:finite-supply}
-
-\subsection{Complete response and the compact Lie algebra}
-
-The carrier is the oriented icosahedral boundary, with twelve ports, thirty seams and
-twenty faces. Its real port module under the proper rotation group $A_5$ decomposes as
-$V_{12}=\mathbf1\oplus\mathbf3\oplus\mathbf3'\oplus\mathbf5$, with
-$\dim V_{12}^{A_5}=1$. For a faithful real-linear response map
-$D:V_{12}\to\mathfrak u(\mathcal K)$ whose image is the complete connected response
-algebra, closed under commutators, with proper carrier rotations acting through the same
-connected inner response group up to operationally silent centralizer factors, the gauge
-paper \cite{ophGauge} proves
+A contact with incoming labels \(a,b\) at its two ends and outgoing labels \(u,v\) also writes the seam reading \(E\),
+oriented from the first end to the second,
 \begin{equation}
- \mathfrak g\simeq\mathfrak u(1)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(3),
- \label{eq:finite-gauge-type}
+\label{eq:write}
+E'=E+q(u)-q(a)=E+q(b)-q(v).
 \end{equation}
-because inner rotations fix a centre of dimension at most one and a centre-free
-$\mathfrak{su}(2)^4$ cannot have a one-dimensional fixed space. This is the finite-current
-fixed-space theorem of the gauge paper \cite{ophGauge}; Lean checks the one-dimensional fixed space
-(\texttt{A5PortModule.finrank\_fixed} \cite{ophrepo}), and the classification of compact
-simple Lie algebras enters as a declared input. Twelve ports alone do not
-imply~\eqref{eq:finite-gauge-type}, and carrier rechartings are distinct from physical
-spatial rotations of a relativistic scattering theory. The reciprocal seam law supplies
-the response on its five-level code: the exact certificate of its booked port service gives
-twelve independent generators on a single stock with closed commutators and realizes all
-sixty proper rotations \cite{rscharts}, and the archived clicks of the Level~202 cut resolve
-all twelve directions on stocks (Section~\ref{sec:rs-spin}).
 
-\subsection{The matter module and its family factor}
+\begin{proposition}[What no repair can change]
+\label{prop:numbers}
+Every write of the law preserves the sums over the two ends of the colour number \(C\), the weak number \(W\) and the
+charge \(q\). For a region that nothing crosses, all three totals are constant, and the charge in thirds equals
+\(C\) up to a multiple of three. A region in which one of the totals differs from zero can therefore never be repaired
+into an empty one. \tagProved
+\end{proposition}
 
-A declared spin lift to five internal coordinates and the nonvacuum even exterior module
-give $M_{15}=\Lambda^2\mathbb C^5\oplus\Lambda^4\mathbb C^5$ of dimension $10+5=15$, the
-familiar $\mathbf{10}\oplus\overline{\mathbf5}$ branching \cite{georgiglashow1974}. The
-current lift preserves all brackets and has an exact intertwiner with this module. Its
-simultaneous primitive-charge and colour and weak Casimir readouts give the following
-all-left convention.
+\begin{proof}
+Equal loads stay. A contact with loads one apart keeps the two labels or exchanges them whole. The one remaining write
+turns labels \(0\) and \(6\) into \(4\) and \(5\), where \(C\) sums to \(0\) on both sides, \(W\) to \(2\) and \(q\) to
+\(-3\). In Table~\ref{tab:labels} the charge of every label is \(C\) plus a multiple of three. In an empty region
+all totals are zero.
+\end{proof}
+
+Three colours together, or two weak levels, are neutral for colour and weak rotations. The remainders of \(C\) modulo three
+and of \(W\) modulo two do not change when such neutral groups are added. They form the \emph{defect class} of the region,
+the number \(2C-3W\) modulo six, which labels how the centre \(\mathbb Z_6\) of the gauge group acts on the pattern
+\cite{ophGauge}. A region with \(C\) divisible by three has a whole electric charge.
+
+\begin{theorem}[The neighbours know the charge]
+\label{thm:gauss}
+Let \(F_x\) be the sum of the outward seam readings at cell \(x\) and \(Q_x\) the charge of its stock. Every write
+preserves \(F_x-Q_x\) at each end. If \(F_x=Q_x\) at every cell at the start, then at every later stage, for every region
+\(R\), the outward readings of the seams that leave \(R\) add up to the charge in \(R\). \tagProved
+\end{theorem}
+
+\begin{intuition}
+A seam between two cells of the region is read once from each side, with opposite signs, so it cancels from the total. What
+is left is the rim. The rim hears about every card that enters or leaves, because the seam notes the charge that passed.
+\end{intuition}
+
+\begin{proof}
+At the first end the outward reading changes by \(E'-E=q(u)-q(a)\), the change of the charge there. At the second end the
+outward reading is \(-E\) and changes by \(q(v)-q(b)\), the change of the charge there. Summing \(F_x=Q_x\) over \(R\)
+cancels every seam inside \(R\).
+\end{proof}
+
+A charged region is thus an excitation in the sense of Definition~\ref{def:excitation}: its neighbours read a nonzero total
+at every later stage, where an empty region gives zero. Repair sorts patterns in the plainest way. Each one persists or is
+erased, and none makes another like itself. This is natural selection on its ground floor.
+
+Observers can use the balance without seeing a label. When a single of charge \(q\) comes and goes in a region, its
+occupancy \(I\) and the outward reading \(F\) change together, \(\Delta F=q\,\Delta I\) on average, so the slope of
+\(F\) against \(I\) is the charge. On continuations prepared from the level-\(202\) archive, five kinds of single were
+launched at each of seven positions on two lines of cells. Observer~\(0\) fitted the slope on its own records, and a
+second observer checked it at seven later stops. The slopes returned the three values \(-1\), \(0\) and \(+\tfrac13\), and
+all \(12{,}740\) withheld comparisons agreed \tagPrepared\ \cite{ldccharge}. The unit and the sign of charge are supplied,
+as is the restriction to whole thirds.
+
+\section{Evening out a double makes a pair}
+\label{sec:birth}
+
+\begin{intuition}
+A cell with a double holds two cards at once. When it meets an empty cell, the two share: one card each. What can be
+printed on the two cards? The total was \(-1\) before, so it is \(-1\) after. Go through the five possible cards and only
+one combination works: a blank card and a card of charge \(-1\). The pair is forced by bookkeeping. What bookkeeping cannot
+say is who got which card, and the law leaves that open in a precise sense.
+\end{intuition}
+
+\begin{theorem}[The only possible pair]
+\label{thm:birth}
+Let a repair turn an empty cell and a double into two singles and conserve charge. Then one single is the upper member of
+the weak doublet, with charge \(0\), and the other is the lower member, with charge \(-1\). If moreover the state
+of the two stocks is unchanged when the same weak rotation in \(\SU(2)\) acts on both, it is
+\((\ket{4,5}-\ket{5,4})/\sqrt2\) up to a phase. \tagProved
+\end{theorem}
+
+\begin{intuition}
+Try all pairs of cards and add their charges. Only \(0\) and \(-3\) thirds make \(-3\). For the second part, a doublet has
+no preferred member, so the pair should look the same however the two members are mixed. Two arrows that together point
+nowhere must be opposite. In quantum theory the two ways to be opposite then come with a minus sign between them, and there
+is no other choice.
+\end{intuition}
+
+\begin{proof}
+Two charges out of \(\{1,0,-3\}\) sum to \(2\), \(1\), \(-2\), \(0\), \(-3\) or \(-6\). The value \(-3\) occurs only for
+\(0\) and \(-3\), and the only singles with these charges have labels \(4\) and \(5\). For the second part write the state
+as a \(2\times2\) matrix \(M\) of amplitudes on the weak levels. Invariance says \(UMU^{T}=M\) for all \(U\in\SU(2)\). The
+antisymmetric matrix \(\varepsilon\) satisfies \(U\varepsilon U^{T}=(\det U)\,\varepsilon=\varepsilon\). So
+\(M\varepsilon^{-1}\) commutes with every \(U\), and by Schur's lemma it is a multiple of the identity. Thus \(M\) is a
+multiple of \(\varepsilon\).
+\end{proof}
+
+The law writes exactly these two orders with opposite signs, each with its own seam reading~\eqref{eq:write}, so the seam
+holds which end carries the charge until someone reads it \tagModel. This is the only write that lowers the sum of squared
+loads by two. The complete spheres of levels \(1\) to \(4\) record \(2\), \(10\), \(44\) and \(183\) such repairs, and
+the level-\(202\) cut records \(11{,}779{,}822\) \tagRecorded\ \cite{rsdata}.
+
+Do observers notice that both orders are present? Take a line of five cells from the archive that begins with an empty
+cell beside a double. After the split the cells evolve unread, and the first cell asks whether it holds the charged member. The answer is yes with probability
+\(0.526510\). If the seam was copied once and the copy thrown away, the probability is \(0.500000\) \tagPrepared\
+\cite{rsaction}. The act of copying, without any use of the copy, changes what the observers find. Section~\ref{sec:pair} turns this
+into a theorem about all later times.
+
+\section{A pattern that cannot be evened out moves}
+\label{sec:move}
+
+\begin{intuition}
+Two neighbours have one card between them and the rule says: share as evenly as you can. There is no half card. Giving it
+to the left is as even as giving it to the right, so nothing in the rule can choose, and a fair coin has to. Half of the
+time the card changes hands. Nobody pushed it. A leftover that cannot be shared wanders, and it takes along everything
+that is printed on it.
+\end{intuition}
+
+\begin{proposition}[The leftover moves whole]
+\label{prop:move}
+Let the loads at a contact add up to an odd number \(s\). Exactly two whole-number placements minimize the sum of squares,
+\(\left(\tfrac{s-1}2,\tfrac{s+1}2\right)\) and its mirror image, and the two have the same sum of squares. The law picks
+each with probability \(\tfrac12\), keeps or exchanges the two stocks whole, and writes the charge that crossed on the seam.
+On a line of \(m\) empty cells whose contacts are served outward one after the other, a single that starts at the end
+travels exactly \(k<m\) contacts with probability \(2^{-(k+1)}\). \tagProved
+\end{proposition}
+
+\begin{proof}
+For a placement \((z,s-z)\) the sum of squares is \(\tfrac{s^2}2+2\left(z-\tfrac s2\right)^2\), which for odd \(s\) is
+smallest at the two whole numbers next to \(\tfrac s2\). The rest is the definition of the law. On the line the single
+meets the next empty cell only if it has moved at every contact before, and it stops at the first contact at which the coin
+keeps it.
+\end{proof}
+
+That a local, conserving and fair rule must use this coin is proved in the paper on the screen \cite{ophScreen}. On the
+level-\(202\) cut, \(71{,}534{,}086\) of these contacts kept their placement and \(71{,}538{,}184\) exchanged it, a
+difference of \(4{,}098\) where a fair coin spreads by about \(11{,}960\) \tagRecorded\ \cite{rsdata}. The internal state
+moves with the stock: for each of the five levels of a single, the detector probabilities after the coin are exactly half of
+those after a certain delivery \tagModel\ \cite{rslaw}.
+
+In this step the coin is written down. The seam keeps it, and the neighbours can find out later whether the card moved.
+What changes when nothing is written down?
+
+\section{Two charges that trade unread}
+\label{sec:pair}
+
+\begin{intuition}
+Two neighbours hold different cards. At each visit they may swap. If every swap is noted, the cards are shuffled: after
+the first fair coin nobody can say better than fifty-fifty who holds what, and later coins do not help. If nothing is
+noted, there are two ways to end with the cards in place: never swapped, or swapped and swapped back. In quantum theory
+these ways combine before the chance is taken. They reinforce at some visits and cancel at others. The cards swing to and
+fro like a pendulum, and a pendulum that nobody touches keeps its beat.
+\end{intuition}
+
+\subsection{Free evolution of a pair}
+
+The pass of the law serves each contact once and then ends. To ask about later times we let a group of cells go on without
+being read. This \emph{free evolution} is a declared part of the model. Its start, the fixed surroundings and the fresh
+copies for repeated trials are put in by hand \tagSupplied. Each visit of a contact applies the unitary \(e^{-iH}\) with
+\begin{equation}
+\label{eq:free}
+H=\frac\pi4\,(1-S)+\frac{E^2}{108},
+\end{equation}
+where \(S\) exchanges the two stocks whole and writes the exchanged charge on the seam by~\eqref{eq:write}, and \(E\) is the
+seam reading in thirds. The factor \(\pi/4\) makes one visit a fair coin for equal charges. The second term charges a price
+for a field on the seam.
+
+Let homes \(A\) and \(B\) hold singles whose charges differ by \(q\geq1\) thirds, let their seam read \(0\), and let nothing
+else touch them. Only two situations occur: the \emph{first order}, with the seam at \(0\), and the \emph{swapped order},
+with the seam at \(q\) or \(-q\). On these two, with \(g=\pi/4\) and \(\delta=q^2/216\),
+\begin{equation}
+\label{eq:two}
+H=(g+\delta)\,1+K,\qquad K=\begin{pmatrix}-\delta&-g\\-g&\delta\end{pmatrix},\qquad K^2=r^2\,1,\quad r^2=g^2+\delta^2 .
+\end{equation}
+Write \(A_q=g^2/r^2\) for the strength of the swing and \(\omega=2r\) for its step.
+
+This is the textbook swing between two levels, with a small detuning \(\delta\) that comes from the charge difference. The
+question here is what it looks like to the two observers at late visits. We compare two arms. In the \emph{unread} arm, \(p_n\) is the probability that \(A\), asked once at visit \(n\), finds its
+charge changed. In the \emph{copied} arm the order is copied once, after the first visit, and the copy is never used.
+There \(b_n\) is the probability of the same answer at visit \(n\).
+
+\begin{theorem}[An unread pair never looks like a copied one]
+\label{thm:pair}
+For every \(q\geq1\), with visits counted from \(1\):
+\begin{enumerate}[label=(\alph*),nosep]
+\item \(p_n=\tfrac12A_q\,(1-\cos n\omega)\).
+\item \(b_{n+1}=(1-p_n)\,p_1+p_n\,(1-p_1)\).
+\item Among any three successive visits there is one at which \(p\) and \(b\) differ by at least
+\[
+ \gamma_q=p_1(1-A_q)\,\frac{1-\cos\omega}{1+|\cos\omega|}>0 .
+\]
+\item For the charge differences of the law, \(q=1\), \(3\) and \(4\), one of any two successive visits
+has \(|p-b|>0.34\). \tagProved
+\end{enumerate}
+\end{theorem}
+
+\begin{intuition}
+The copied arm is simple. After the copy the pair is in one definite order or the other, and the last visit is one more
+fair coin, so the answer is fifty-fifty at every visit from then on. The unread arm swings between \emph{almost surely
+unchanged} and \emph{almost surely changed}. It passes through fifty-fifty, as a pendulum passes through the middle, and
+it cannot stay there: if it is in the middle at one visit, it is near an end at the next. So within any two visits the
+difference shows, at visit ten as at visit ten billion.
+\end{intuition}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  card/.style={draw=black!65, fill=white, rounded corners=1.2pt, line width=0.5pt, minimum width=4.6mm,
+    minimum height=5.4mm, inner sep=0.5pt, font=\scriptsize},
+  hot/.style={card, draw=ophdeclared, fill=ophdeclared!16},
+  cool/.style={card, draw=ophnative, fill=ophnative!12}]
+% (a) two histories with one ending
+\begin{scope}[shift={(0,0)}]
+  \foreach \y in {2.2,1.1,0} {\draw[black!25, line width=0.4pt] (-0.1,\y)--(3.5,\y);}
+  \node[oph label, anchor=east] at (-0.15,2.2) {start}; \node[oph label, anchor=east] at (-0.15,1.1) {visit 1};
+  \node[oph label, anchor=east] at (-0.15,0) {visit 2};
+  \foreach \y in {2.2,1.1,0} {\node[hot] at (0.45,\y) {\(-1\)}; \node[cool] at (1.05,\y) {\(0\)};}
+  \node[hot] at (2.35,2.2) {\(-1\)}; \node[cool] at (2.95,2.2) {\(0\)};
+  \node[cool] at (2.35,1.1) {\(0\)}; \node[hot] at (2.95,1.1) {\(-1\)};
+  \node[hot] at (2.35,0) {\(-1\)}; \node[cool] at (2.95,0) {\(0\)};
+  \node[oph label] at (0.75,-0.55) {never traded}; \node[oph label] at (2.65,-0.55) {traded twice};
+  \node[font=\footnotesize, anchor=north, align=flush center] at (1.7,-0.95) {(a) two ways to the\\same ending};
+\end{scope}
+% (b) rates
+\begin{scope}[shift={(4.55,-0.1)}]
+  \draw[black!55, line width=0.4pt] (-0.15,0)--(9.75,0);
+  \foreach \v/\l in {0/0,1.2/{\tfrac12},2.4/1} {\draw[black!20, line width=0.35pt] (-0.15,\v)--(9.75,\v);
+    \node[font=\scriptsize, anchor=east] at (-0.18,\v) {\(\l\)};}
+  \fill[white] (4.5,-0.1) rectangle (5.02,2.6); \node[font=\scriptsize] at (4.76,0) {\(\cdots\)};
+  \foreach \x/\n in {0/0,1.44/4,2.88/8,4.32/12,5.92/252,7.36/256,8.80/260}
+    {\draw[black!55, line width=0.4pt] (\x,0)--(\x,-0.07); \node[font=\scriptsize, anchor=north] at (\x,-0.07) {\n};}
+  \draw[ophnative!45, line width=0.5pt] plot coordinates {(0.00,0.000) (0.36,1.199) (0.72,2.393) (1.08,1.189)
+    (1.44,0.000) (1.80,1.210) (2.16,2.393) (2.52,1.178) (2.88,0.000) (3.24,1.220) (3.60,2.393) (3.96,1.168)
+    (4.32,0.000)};
+  \draw[ophnative!45, line width=0.5pt] plot coordinates {(5.20,2.215) (5.56,0.567) (5.92,0.181) (6.28,1.831)
+    (6.64,2.210) (7.00,0.558) (7.36,0.186) (7.72,1.840) (8.08,2.204) (8.44,0.549) (8.80,0.192) (9.16,1.849)
+    (9.52,2.198)};
+  \foreach \x/\y in {0.72/1.200,1.08/1.201,1.44/1.200,1.80/1.199,2.16/1.200,2.52/1.201,2.88/1.200,3.24/1.199,3.60/1.200,
+    3.96/1.201,4.32/1.200,5.20/1.200,5.56/1.201,5.92/1.200,6.28/1.199,6.64/1.200,7.00/1.201,7.36/1.200,7.72/1.199,
+    8.08/1.200,8.44/1.201,8.80/1.200,9.16/1.199,9.52/1.200}
+    {\node[rectangle, fill=ophdeclared, inner sep=0pt, minimum size=1.3mm] at (\x,\y) {};}
+  \foreach \x/\y in {0/0,0.36/1.199,0.72/2.393,1.08/1.189,1.44/0.000,1.80/1.210,2.16/2.393,2.52/1.178,2.88/0.000,
+    3.24/1.220,3.60/2.393,3.96/1.168,4.32/0.000,5.20/2.215,5.56/0.567,5.92/0.181,6.28/1.831,6.64/2.210,7.00/0.558,
+    7.36/0.186,7.72/1.840,8.08/2.204,8.44/0.549,8.80/0.192,9.16/1.849,9.52/2.198}
+    {\node[circle, fill=ophnative, inner sep=0pt, minimum size=1.5mm] at (\x,\y) {};}
+  \node[font=\footnotesize, anchor=north, align=flush center] at (4.8,-0.5)
+    {visits counted by the two neighbours\\(b) how often \(A\) finds its charge changed:
+     \textcolor{ophnative}{unread}, \textcolor{ophdeclared}{copied once}};
+\end{scope}
+\end{tikzpicture}
+
+\medskip
+
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \draw[black!55, line width=0.5pt] (0,0) circle (1.0);
+  \foreach \t in {0,90,180,270} {\draw[black!55, line width=0.5pt] (\t:0.92)--(\t:1.0);}
+  \foreach \n/\a/\s in {0/0/south,256/32.4/south west,512/64.8/west,768/97.2/west}
+    {\draw[ophnative, line width=0.8pt, -{Stealth[length=1.6mm]}] (0,0)--({90-\a}:0.97);
+     \node[font=\scriptsize, anchor=\s, inner sep=1.5pt] at ({90-\a}:1.02) {\n};}
+  \node[font=\footnotesize, anchor=west, align=left, text width=10.2cm] at (2.2,0.05) {(c) The swing as a clock hand. One
+  visit turns it by a little more than a quarter. After every \(256\) visits it has slipped by \(32.4\) degrees. It never points
+  twice in the same direction, so the direction names the visit.};
+\end{tikzpicture}
+\caption{The charges \(-1\) and \(0\) on the archived pair of homes \(1{,}510{,}228{,}861\) (\(A\)) and
+\(1{,}510{,}228{,}858\) (\(B\)), \(q=3\). (a) Left unread, the histories that end alike combine as amplitudes. (b) The
+unread pair swings. One unread copy of the order after visit \(1\) ends the swing. (c) The slip of the swing dates the
+signal.}
+\label{fig:pair}
+\end{figure}
+
+\begin{proof}
+(a) Since \(K^2=r^2\), \(e^{-inK}=\cos(nr)-i\,\frac{\sin(nr)}r\,K\). The probability of the other order is the squared
+modulus of the off-diagonal entry, \(\frac{g^2}{r^2}\sin^2(nr)=\tfrac12A_q(1-\cos2nr)\).
+
+(b) By the symmetry of \(K\) the swap probability is the same from either order. The copied arm is a mixture: the first
+visit swaps with probability \(p_1\), and the \(n\) further visits swap with probability \(p_n\). Exactly one of the two
+must happen.
+
+(c) Put \(c=\cos\omega\) and \(D_n=p_{n+1}-b_{n+1}=p_{n+1}-p_1-(1-2p_1)p_n\). For a sequence \(f\) let
+\((Lf)_n=f_{n+2}-2cf_{n+1}+f_n\). The operator \(L\) kills \(\cos n\omega\) and multiplies constants by \(2(1-c)\). So
+\(Lp=A_q(1-c)\) and
+\begin{equation}
+\label{eq:forcing}
+D_{n+2}-2c\,D_{n+1}+D_n=A_q(1-c)-2p_1(1-c)-(1-2p_1)A_q(1-c)=-2p_1(1-A_q)(1-c).
+\end{equation}
+If \(M\) is the largest of the three \(|D|\), the left side is at most \((2+2|c|)M\) in modulus, so \(M\geq\gamma_q\).
+Here \(\delta>0\) gives \(A_q<1\). By Lemma~\ref{lem:irrational}, \(\omega\) is no multiple of \(2\pi\), so
+\(c<1\) and \(p_1>0\).
+
+(d) For \(q=1,3,4\) formula (a) gives \(A_q\geq0.991\), \(|c|\leq0.007\) and \(|p_1-\tfrac12|\leq0.001\)
+(Table~\ref{tab:q}). By (b) every \(b_{n+1}\) lies between \(p_1\) and \(1-p_1\), hence within \(0.001\) of \(\tfrac12\).
+Put \(x=\cos n\omega\) and \(y=\cos(n+1)\omega\). The addition formula gives
+\begin{equation}
+\label{eq:invariant}
+x^2+y^2-2c\,xy=1-c^2 .
+\end{equation}
+If \(|x|\) and \(|y|\) were both below \(0.7\), the left side would be below \(0.98\,(1+0.007)<0.99\), and the right side is
+above \(0.9999\). So one of them is at least \(0.7\) in modulus. At that visit \(p\leq0.15\) or
+\(p\geq\tfrac12\cdot0.991\cdot1.7>0.842\), and the gap to \(b\) exceeds \(0.34\).
+\end{proof}
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}cccccc@{}}
+\toprule
+\(q\) & \(A_q\) & \(\cos\omega\) & \(p_1\) & unread at visit \(257\) & copied once, visit \(257\)\\
+\midrule
+\(1\) & \(0.999965\) & \(-0.000027\) & \(0.499996\) & \(0.503489\) & \(0.499996\)\\
+\(3\) & \(0.997193\) & \(-0.002209\) & \(0.499698\) & \(0.766687\) & \(0.499745\)\\
+\(4\) & \(0.991183\) & \(-0.006971\) & \(0.499046\) & \(0.979164\) & \(0.500192\)\\
+\bottomrule
+\end{tabular}
+\caption{The three charge differences of the law, from Theorem~\ref{thm:pair}. At a single visit the gap can be small, as
+for \(q=1\) at visit \(257\). At visits \(256\) and \(258\) it then exceeds \(0.34\).}
+\label{tab:q}
+\end{table}
+
+Equations~\eqref{eq:forcing} and~\eqref{eq:invariant}, the bound in (d) and the statement that no three successive visits
+agree for \emph{any} strength and step with \(0<p_1<1\) are checked by machine \tagLean\ \cite{rspair}. The last statement shows that the lasting difference does not hang on the value \(\pi/4\) or on the price of
+the field.
+
+\subsection{The partner dates the signal}
+
+If the two charges were equal, the swing would repeat exactly every four visits: \(0,\tfrac12,1,\tfrac12,0,\dots\) Seeing it
+would tell the visit at best up to multiples of four. Unlike charges make the swapped order slightly expensive, and this
+shifts the beat by a small, fixed amount per visit. The shift adds up and never closes.
+
+\begin{lemma}
+\label{lem:irrational}
+For every whole number \(q\geq1\) the number \(\omega/\pi\) is irrational. \tagProved
+\end{lemma}
+
+\begin{proof}
+We have \(\omega^2=4r^2=\tfrac{\pi^2}4+4\delta^2\) with \(\delta=q^2/216\) rational and nonzero. If
+\(\omega=\rho\pi\) with \(\rho\) rational, then \(\left(\rho^2-\tfrac14\right)\pi^2=4\delta^2\neq0\), so \(\pi^2\) would be
+rational. It is not \cite{niven}.
+\end{proof}
+
+\begin{theorem}[The partner dates the signal]
+\label{thm:date}
+In the unread arm, for every \(q\geq1\):
+\begin{enumerate}[label=(\alph*),nosep]
+\item \(B\) finds its charge changed exactly when \(A\) does, so the rate at \(B\)'s \(n\)th visit is the same \(p_n\).
+\item Two rates of \(A\) fix the whole sequence: with \(c=\frac{p_2}{2p_1}-1\),
+\[
+ p_n=\frac{p_1}{1-c}\,\bigl(1-\cos(n\arccos c)\bigr)\qquad\text{for all }n .
+\]
+\item The rates \(p_0,p_1,p_2,\dots\) are pairwise different. So if \(B\) reports a rate and withholds the visit, exactly
+one visit number fits. \tagProved
+\end{enumerate}
+\end{theorem}
+
+\begin{intuition}
+Think of a clock hand that moves by a little more than a quarter turn per tick. After four ticks it is slightly past its
+starting point, after eight a bit further, and because the excess is no simple fraction of a turn, it never points twice in
+the same direction. Whoever knows the size of one step can look at the hand and say how many ticks have passed. Neighbour
+\(A\) supplies the size of the step from its first two visits. Neighbour \(B\) shows the hand.
+\end{intuition}
+
+\begin{proof}
+(a) An exchange changes both charges and the identity neither. (b) By Theorem~\ref{thm:pair}(a),
+\(p_1=\tfrac12A_q(1-c)\) and \(p_2=\tfrac12A_q(1-\cos2\omega)=A_q(1-c^2)=2p_1(1+c)\), where \(c=\cos\omega\). This gives
+\(c\) and \(A_q=2p_1/(1-c)\), and \(\cos(n\arccos c)\) equals \(\cos n\omega\) because it is a polynomial in \(c\). (c) If
+\(p_n=p_m\) with \(n\neq m\), then \(\cos n\omega=\cos m\omega\), so \((n-m)\omega\) or \((n+m)\omega\) is a multiple of
+\(2\pi\). Neither \(n-m\) nor \(n+m\) is zero, so \(\omega/\pi\) would be rational, against Lemma~\ref{lem:irrational}.
+\end{proof}
+
+The theorem needs two records from \(A\) and one from \(B\), and the visits are counted by the two neighbours themselves.
+No duration in seconds and no clock outside the pair follows from it. With finitely many trials a rate is known within an
+error, and then several visits may fit. How this works out on the archive is the test.
+
+\subsection{The archived pairs}
+
+Pairs to which the theorem applies can be found in the archive. Among \(1{,}302{,}367\) candidates on the
+level-\(202\) cut there are \(352\) pairs of neighbouring singles in which the two charges differ, the seam between them reads zero, and every
+other neighbour with whom either of them shares a contact ended as a double, so that the two are closed off
+\tagRecorded. The charges differ by \(1\), \(3\) and \(4\) thirds in \(146\), \(60\) and \(146\) pairs. Seven observers
+agree on the position of the first home of each pair, which is unique among their \(152{,}773{,}440\) common entries. The
+partner is then found from the first home's own contacts and final loads \cite{rspair}.
+
+The continuations are simulated on fresh copies, \(2^{48}\) trials per rate \tagPrepared. They were tested in three ways
+\cite{rspair}.
+\begin{enumerate}[nosep]
+\item \emph{Late visits.} The first home's rates at visits \(1\) and \(2\) predict its rates at visits \(103\) and \(257\)
+by Theorem~\ref{thm:date}(b). All \(704\) predictions hold, with a largest error of \(0.0000253\). If the order is copied
+once after visit \(1\), the same prediction fails at visit \(257\) for all \(352\) pairs.
+\item \emph{Dating.} The second home's rate is given with its visit number hidden, and every visit from \(0\) to \(257\)
+that fits within the errors is listed. At visits \(3\), \(11\), \(37\), \(61\) and \(103\) the list has exactly one entry,
+the right one, for all \(352\) pairs. At visits \(6\), \(20\) and \(257\) it has one entry for \(206\), \(206\) and
+\(223\) pairs and always contains the right one.
+\item \emph{Any copying.} At visit \(103\) the second home's rate lies above what any plan of one or more copies can give,
+if the plan is fixed without using the answers. At visit \(257\) a mixture of two well-timed copies can imitate the unread
+rate. Theorem~\ref{thm:pair}(d) then separates the copy after visit \(1\), through a neighbouring visit.
+\end{enumerate}
+
+Figure~\ref{fig:pair} shows one of the pairs, the homes \(1{,}510{,}228{,}861\) and \(1{,}510{,}228{,}858\) with charges
+\(-1\) and \(0\). It can be replayed in the Holographic World, the reconstruction that the seven observers share
+\cite{ldcpair}. At visit \(257\) the first home finds its charge changed in \(76.67\) percent of the trials. After one
+unread copy at the first visit it is \(49.97\) percent.
+
+\section{A third observer}
+\label{sec:third}
+
+\begin{intuition}
+Let the marked card wander along a short street where everyone else holds a plain one. If nobody notes where it goes, its
+whereabouts behave like a wave in a canal: what the far end will see is settled by the waves near the source. Two
+neighbours at the source who measure their own rates a few times have measured that wave. From then on they can tell the
+third neighbour what it will find, at a visit that has not happened for it.
+\end{intuition}
+
+Take a line, or more generally a tree, of cells that all hold singles. One of them carries a charge that differs by \(q\)
+thirds from the common charge of all others. Every seam reads zero at the start, and the cells evolve freely, with one
+visit of a set of contacts after the other in their priority order.
+
+\begin{theorem}[One position is enough]
+\label{thm:position}
+At every stage the seam readings are fixed by the position \(x\) of the distinct charge: they are \(\pm q\) on the path
+from its first home \(h\) to \(x\) and zero elsewhere. A visit of a set \(M\) of disjoint contacts acts on the positions
+alone, by \(e^{-iH_M}\) with
+\[
+ H_M=\frac\pi4\sum_{\{i,k\}\in M}(\ket i-\ket k)(\langle i|-\langle k|)+\frac{q^2}{108}\,d(h,\cdot),
+\]
+where \(d(h,x)\) is the number of contacts between \(h\) and \(x\). If the distinct charge starts on two homes \(i,j\), in
+any state, then the probability that any home finds it at any visit is an affine function of three real numbers that
+depend on the start alone. \tagProved
+\end{theorem}
+
+\begin{intuition}
+On a tree there is one road between two places. The marked card leaves its charge difference on each seam it crosses and
+takes it back when it returns. So the seams tell nothing that the position does not tell, and the story of many cells is
+the story of one wandering mark. A mark that starts on two places is described by how likely each is and by the phase
+between them. That makes three numbers, and they decide everything that comes later.
+\end{intuition}
+
+\begin{proof}
+Exchanging two equal labels changes neither stock nor seam, so \(1-S\) vanishes on contacts without the distinct charge.
+Crossing a contact outward adds the charge difference to its seam with one sign and crossing it back removes it. On a tree
+every walk from \(h\) to \(x\) reduces to the path by cancelling such retraced steps, which proves the first claim. On a
+contact \(\{i,k\}\) the operator \(1-S\) exchanges the two positions, and the squares of the seam readings
+sum to \(q^2d(h,x)\). This gives \(H_M\). For the last claim let \(U\) be the product of the visits. The probability at
+home \(k\) is \((U\rho\,U^\dagger)_{kk}\), linear in the \(2\times2\) density matrix \(\rho\) of the start. Such a matrix has trace
+one and three free real entries.
+\end{proof}
+
+So three independent early rates determine all later ones, for every home. The archive holds twelve lines of three to five
+singles with one distinct charge, closed off by doubles, all \(38\) homes of which the seven observers place uniquely
+\tagRecorded. In the first, observer~\(0\) knows the homes \(1{,}512{,}738{,}930\), \(\ldots942\) and \(\ldots943\). The
+start on the first two homes, with a chosen phase, is put in by hand \tagSupplied. The first home reports its rates at its
+visits \(1\) to \(4\), the second at its visits \(2\), \(4\), \(6\) and \(8\). From these eight numbers the three parameters
+are fitted and the rates of the third home at its visits \(5\) to \(12\) are computed. Its fifth rate is predicted as
+\(0.50878\) and found as \(0.50829\) on \(262{,}144\) simulated copies (Figure~\ref{fig:third}). Over all twelve lines and
+all \(17\) choices of the second home the largest error is below \(0.0042\) \tagPrepared. If the position is copied after
+every visit, the third home finds the charge about one time in three on this line, and the prediction misses by more than
+\(0.18\) on every line \cite{rsfield}.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  card/.style={draw=black!65, fill=white, rounded corners=1.2pt, line width=0.55pt, minimum width=6.2mm,
+    minimum height=7.4mm, inner sep=1pt, font=\footnotesize},
+  note/.style={draw=ophnative, fill=ophnative!6, rounded corners=2pt, font=\scriptsize, align=flush center, inner sep=3pt}]
+\begin{scope}[shift={(0,0.2)}]
+  \draw[black!60, line width=0.7pt] (0,0)--(1.6,0)--(3.2,0);
+  \node[card, draw=ophdeclared, fill=ophdeclared!16] (a) at (0,0) {\(+\tfrac13\)};
+  \node[card, draw=ophdeclared, fill=ophdeclared!5] (b) at (1.6,0) {\(0\)};
+  \node[card] (c) at (3.2,0) {\(0\)};
+  \node[oph label] at (0,-0.62) {home 1}; \node[oph label] at (1.6,-0.62) {home 2}; \node[oph label] at (3.2,-0.62) {home 3};
+  \node[note] (n1) at (0,1.15) {4 rates}; \node[note] (n2) at (1.6,1.15) {4 rates};
+  \node[note, draw=ophchecked, fill=ophchecked!8] (n3) at (3.2,1.95) {prediction};
+  \draw[oph arrow=ophnative] (a)--(n1); \draw[oph arrow=ophnative] (b)--(n2);
+  \draw[oph arrow=ophnative] (n1) to[out=80,in=180] (n3); \draw[oph arrow=ophnative] (n2) to[out=80,in=200] (n3);
+  \draw[oph arrow=ophchecked] (n3)--(c);
+  \node[font=\footnotesize, anchor=north, align=flush center] at (1.6,-1.0) {(a) two homes report,\\the third is predicted};
+\end{scope}
+\begin{scope}[shift={(5.6,-0.4)}]
+  \foreach \v/\l in {0/0,1.2/{\tfrac12},2.4/1} {\draw[black!20, line width=0.35pt] (-0.3,\v)--(5.4,\v);
+    \node[font=\scriptsize, anchor=east] at (-0.33,\v) {\(\l\)};}
+  \draw[black!55, line width=0.4pt] (-0.3,0)--(5.4,0);
+  \foreach \i/\n in {0/5,1/6,2/7,3/8,4/9,5/10,6/11,7/12}
+    {\draw[black!55, line width=0.4pt] (0.72*\i,0)--(0.72*\i,-0.07);
+     \node[font=\scriptsize, anchor=north] at (0.72*\i,-0.07) {\n};}
+  \foreach \x/\y in {0.00/1.220,0.72/0.933,1.44/0.191,2.16/0.255,2.88/0.370,3.60/1.513,4.32/2.334,5.04/1.143}
+    {\fill[ophnative!28] (\x-0.17,0) rectangle (\x+0.17,\y);}
+  \foreach \x/\y in {0.00/0.797,0.72/0.802,1.44/0.803,2.16/0.804,2.88/0.799,3.60/0.804,4.32/0.802,5.04/0.797}
+    {\draw[ophdeclared, line width=1pt] (\x-0.2,\y)--(\x+0.2,\y);}
+  \foreach \x/\y in {0.00/1.221,0.72/0.933,1.44/0.192,2.16/0.253,2.88/0.371,3.60/1.515,4.32/2.335,5.04/1.141}
+    {\node[circle, draw=ophchecked, line width=0.9pt, fill=white, inner sep=0pt, minimum size=1.7mm] at (\x,\y) {};}
+  \node[font=\footnotesize, anchor=north, align=flush center] at (2.52,-0.5) {visits counted by home 3\\(b)
+    \textcolor{ophchecked}{predicted}, \textcolor{ophnative}{found}, \textcolor{ophdeclared}{position copied at each visit}};
+\end{scope}
+\end{tikzpicture}
+\caption{The homes \(1{,}512{,}738{,}930\), \(\ldots942\) and \(\ldots943\). (a) The rates of the first two homes fix three
+numbers of the start. (b) How often the third home finds the distinct charge: predicted rates, rates on \(262{,}144\)
+simulated copies, and rates when the position is copied at every visit.}
+\label{fig:third}
+\end{figure}
+
+Two homes can also see which way the charge goes. With the phase of the start reversed and the starting
+probabilities unchanged, the net transfer between the two starting homes changes its sign on \(13\) of the \(17\) choices
+and its size on all of them \tagPrepared\ \cite{rsfield}. Every reading here belongs to the records of a named home at a
+named visit. Where the homes lie in the observers' shared reconstruction is the subject of the executable paper
+\cite{ophExecutable}.
+
+\section{What the records do not identify}
+\label{sec:open}
+
+\begin{intuition}
+A card can carry a charge and say nothing about what a physicist would ask next. Does it look the same after one full
+turn, or only after two? Is there a second and a third edition of it, alike in every charge? And is there a messenger that
+runs between neighbours and carries no card at all? For each question we can say which comparison would answer it. None of
+the comparisons in the archive does.
+\end{intuition}
+
+\paragraph{Spin and exchange.} An electron changes sign under one full turn, and the exchange of two of them returns
+\(-1\). The cell does have turns that count twice: some closed routes of contacts bring a cell back unturned and reverse
+the sign of the weak doublet, \(2\) of \(26\) routes on the sphere of level \(1\) and \(47\) of \(1{,}677\) on that of level
+\(4\) \tagRecorded\ \cite{rsfound}. But this full turn acts on the five levels as \(\diag(1,1,1,-1,-1)\). It marks the
+weak doublet and leaves colour alone, so it reads the weak number and is no spin of the pattern as a whole. Exchange gives
+no sign either.
+
+\begin{proposition}[Separately made groups exchange with a plus]
+\label{prop:exchange}
+Let two groups of \(m\) stocks with label states \(\rho_1\) and \(\rho_2\) be made independently, and let whole-stock
+exchanges move each group to the cells of the other. The mean value of the exchange is \(\Tr(\rho_1\rho_2)\). It lies
+between \(0\) and \(1\), and equals \(1\) exactly when both groups are in the same pure state. \tagProved
+\end{proposition}
+
+\begin{proof}
+On the labels the exchange is the swap \(X(\phi\otimes\chi)=\chi\otimes\phi\), with
+\(\Tr[X(\rho_1\otimes\rho_2)]=\Tr(\rho_1\rho_2)\) \cite{werner1989}. This equals
+\(\Tr(\rho_1^{1/2}\rho_2\,\rho_1^{1/2})\geq0\), and by the Cauchy--Schwarz inequality it is at most
+\((\Tr\rho_1^2\,\Tr\rho_2^2)^{1/2}\leq1\). The value \(1\) requires two pure states, and then
+\(\Tr(\rho_1\rho_2)=|\langle\phi|\chi\rangle|^2\) is \(1\) only when they agree.
+\end{proof}
+
+Two electrons return \(-1\) also when they are made independently. A spin would show as a two-level record at fixed charge
+that the observer's own turns move, with a sign after one full turn and none after two.
+
+\paragraph{Families.} Nature repeats the pattern of Table~\ref{tab:labels} three times with the same charges. The law has one
+single with five levels, its free evolution treats the three colours alike, and no archived record distinguishes a second
+copy at equal charges.
+
+\paragraph{Light.} A released charge goes out and comes back. On \(678\) closed-off routes the sender can tell from its own
+return rate, after a number of visits that the route sets, that a distant home was asked a question \tagPrepared\
+\cite{rsreview}. A moving charge with its own field is enough for this reading. Light would be a signal that runs with no charge, has two transverse directions and is timed by
+separated receivers against the greatest speed in their shared reconstruction.
+
+\section{What is shown}
+\label{sec:conclusion}
+
+\begin{intuition}
+The neighbours end with a short list of certain knowledge. They know the charge of what lies inside a ring. They know what
+a double breaks into. They know that a leftover wanders. And they can tell whether a trade between two of them was ever
+written down, however long they wait. Everything on the list came from comparing notes.
+\end{intuition}
+
+\emph{Proved.} Repair conserves colour number, weak number and charge, and the seams around a region read the charge
+within. Charge conservation leaves one pair that a double can break into. A single that cannot be evened out moves whole, by a fair
+coin. Two unlike charges that evolve unread differ from a pair whose order was copied once, at some visit among any three,
+forever, and among any two by more than \(0.34\) for the charges of the law. Each of their rates belongs to one visit only, so
+the partner dates the signal. On a tree of cells two homes determine the readings of every other.
+Table~\ref{tab:zoo} collects the patterns.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}p{0.27\textwidth}p{0.67\textwidth}@{}}
+\toprule
+Pattern & How observers recognise it\\
+\midrule
+Colour single & Load \(1\), the rim reads \(+\tfrac13\). The three colours give the same charge reading.\\
+Upper single & Load \(1\), the rim reads \(0\).\\
+Lower single & Load \(1\), the rim reads \(-1\).\\
+Double & Load \(2\), the rim reads \(-1\). Beside an empty cell it breaks into an upper and a lower single.\\
+Two unlike neighbours & Left unread, their charge reading swings, and its rate names the visit.\\
+Distinct charge on a line & Two homes can announce the readings of every other home.\\
+\bottomrule
+\end{tabular}
+\caption{The patterns of the law as their neighbours know them. The charges are declared by the law.}
+\label{tab:zoo}
+\end{table}
+
+\emph{Seen.} An observer on the screen would notice a neighbour whose charge reading keeps its beat, would agree with that
+neighbour's partner on the number of visits since the two were left alone, and would be able to announce to a third
+observer how often the charge will turn up there.
+
+\emph{The remaining link.} In the archived run every contact is served once. The free evolution of Sections~\ref{sec:pair}
+and~\ref{sec:third} is started, shielded and repeated by hand. A complete group of cells has to enter it by the law's own
+process for these patterns to be excitations of the running model.
+
+\section*{Where to check each step}
 
 \begin{center}
-\begin{tabular}{@{}lccrr@{}}
+\small
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.46\textwidth}>{\raggedright\arraybackslash\leavevmode}p{0.12\textwidth}>{\raggedright\arraybackslash}p{0.33\textwidth}@{}}
 \toprule
-Label & Colour & Weak & $6Y$ & Components\\
+Step & Kind & Source\\
 \midrule
-$Q$ & $\mathbf3$ & $\mathbf2$ & $1$ & $6$\\
-$u^c$ & $\overline{\mathbf3}$ & $\mathbf1$ & $-4$ & $3$\\
-$d^c$ & $\overline{\mathbf3}$ & $\mathbf1$ & $2$ & $3$\\
-$L$ & $\mathbf1$ & $\mathbf2$ & $-3$ & $2$\\
-$e^c$ & $\mathbf1$ & $\mathbf1$ & $6$ & $1$\\
+The labels, the charges and the repairs (Section~\ref{sec:carry}) & \tagModel &
+\lawref{SPEC.md}{specification of the law}\\
+What repair keeps, and the rim that reads the charge (Proposition~\ref{prop:numbers}, Theorem~\ref{thm:gauss}) &
+\tagProved & this paper\\
+The charge read by neighbours & \tagPrepared & \href{https://ldc.floatingpragma.ai/v5/particles-leptons.html\#charge-test}{charge
+classes in the Collider}\\
+The only pair from a double (Theorem~\ref{thm:birth}) & \tagProved & this paper\\
+Strict repairs and moves on the level-\(202\) cut & \tagRecorded & \lawref{FOUNDATIONS.md}{finite foundations}, \cite{rsdata}\\
+An unread pair against a copied one (Theorem~\ref{thm:pair}) & \tagProved, \tagLean &
+\lawref{openwave/row_04/PairWindow.lean}{\texttt{distinguish}, \texttt{any\_split}}\\
+The partner dates the signal (Theorem~\ref{thm:date}) & \tagProved & this paper\\
+The \(352\) archived pairs & \tagRecorded & \lawref{openwave/row_04/PAIR_SITES.md}{the pairs}\\
+Late visits, dating and copying plans & \tagPrepared & \lawref{openwave/row_04/PAIR_WINDOW.md}{late visits},
+\lawref{openwave/row_04/PAIR_AGE.md}{dating}, \lawref{openwave/row_04/PAIR_INTERRUPTIONS.md}{copying}\\
+Two homes announce a third (Theorem~\ref{thm:position}) & \tagProved, \tagPrepared &
+\lawref{openwave/row_04/FIELD.md}{twelve lines}, \lawref{openwave/row_04/FIELD_FORECAST.md}{forecasts}\\
+Light and outward signals (Section~\ref{sec:open}) & \tagPrepared & \lawref{openwave/review/FIELDS.md}{closed-off routes}\\
 \bottomrule
 \end{tabular}
 \end{center}
 
-These finite quantum numbers identify laboratory Weyl fields once the physical currents,
-spin and kinetics are measured. A constructed sector reader reads them: five coherent
-additions of the occupation bits into a four-bit pointer, $-2$ per colour bit and $+3$ per
-weak bit modulo 16, read the ten nontrivial sectors of the exterior register and the joint
-singlet sector of its empty and full fillings, repeatably and invariantly under frame
-rotations, since the eleven values $3b-2a$ for $a\le3$ colour and $b\le2$ weak bits differ
-modulo 16 (Lean, \texttt{sector\_charges} and \texttt{sector\_pointer\_injective} in
-\texttt{EventAlgebra.ObserverProtocol} \cite{ophrepo}). It
-returns representation labels; spin, chirality, family number and species are separate
-measurements \cite{ophGauge}. The conditional matter image of the gauge paper
-\cite{ophGauge} derives the diagonal $\mathbb Z_6$
-quotient and selects the displayed exterior mask up to conjugation: among the 1,024 subsets
-of the ten exterior summands, the nonempty selections that hold at most one member of each
-conjugate pair and cancel the four anomaly traces are exactly this fifteen-state mask and
-its conjugate (Lean, \texttt{selection\_unique} in
-\texttt{ExteriorSelection} and \texttt{kernel\_card} in \texttt{TraceBalancedKernel}
-\cite{ophrepo}). Allow arbitrary multiplicities of all ten components and subtract each
-conjugate count from its displayed count. Cancellation of the mixed gravitational, mixed
-colour, mixed weak and cubic hypercharge anomalies forces all five differences to equal
-one integer $k$; all other components occur in vectorlike pairs, and the cubic colour
-anomaly and the mod-two weak-doublet test vanish for every $k$. For a complete purely
-chiral packet, an absolutely calibrated weak raising current has total squared transition
-strength $4|k|$. Three generations and two generations plus one mirror both have strength
-12 and rank 45, and distinguishing them requires a handedness-sensitive measurement.
-
-The gauge currents act on the first factor of $M_{15}\otimes\mathbb C^3$. Three follows if
-the family factor is realized as one complete faithful band of the twelve-port cell and
-the least Laplacian cost selects it. The band costs are $5-\sqrt5$, $6$ and $5+\sqrt5$,
-with ranks $3$, $5$ and $3$ (Lean, \texttt{family\_band\_selected} in
-\texttt{A5FamilyBand} and \texttt{selected\_family\_band\_is\_port\_gram} in
-\texttt{PortGramRepairBand} \cite{ophrepo}). Its attachment to propagating matter is an
-additional physical premise. On one cell of the reciprocal seam law the same band appears
-when each of the thirty internal seams is attempted at an independent unit rate: the
-projector $P=G/4$ of rank three carries the slow band with gap $(5-\sqrt5)/2$ on all 924
-balanced words. The rates are supplied, and one ordered sweep of the cell leaks from the
-band with Frobenius norm $0.469602$ \cite{rslaw}. The three colour levels share one charge,
-and the release acts on them identically (Section~\ref{sec:rs-colour}). A real three-fold symmetric register gives at
-most two rates (Section~\ref{sec:exclusions}). The remaining link is the experiment that
-reads, on the charged stock, a family record distinct from the cell's three directions,
-with three distinct rates that recur on owners of different geometry.
-
-\subsection{The conditional field action}
-\label{sec:conditional-field-action}
-
-Choose one complex weak doublet $H$ of hypercharge $1/2$, canonical positive kinetic
-forms, physical Weyl statistics and a Lorentz-covariant local field interpretation in
-$3+1$ dimensions, and restrict the polynomial action to operator dimension at most four,
-modulo integration by parts. The invariant grammar then gives the gauge kinetic terms,
-scalar kinetic term and potential, fermion kinetic terms and exactly three charged Yukawa
-lines; independent gauge couplings, topological theta terms and an additive vacuum-energy
-constant are also free. In the four-component convention
-\[
- \mathcal L_Y=-\overline Q_L\widetilde H Y_u u_R
-             -\overline Q_L H Y_d d_R
-             -\overline L_L H Y_e e_R+\mathrm{h.c.},
-\]
-with each $Y_a$ a complex $3\times3$ matrix. The native invariant-line computation solves
-all twelve current equations for both Higgs components and gives one line for each allowed
-origin $(6Y_1,6Y_2)=(-4,1),(1,2),(-3,6)$; tensoring with the gauge-trivial family factor
-leaves exactly the three matrix coefficients
-\cite{ophGauge,pwweinberg1967model,pwpeskin1995introduction}.
-
-\subsection{Fermion operators and gauge links}
-
-The internal permutation $P_{15}$ lifts to $P_{90}=I_2\otimes P_{15}\otimes I_3$ on the
-configured spin, internal and family factors. Its exterior lift obeys, on every occupation
-sector,
-\[
- \Gamma(P_{90})a^\dagger(f)\Gamma(P_{90})^*=a^\dagger(P_{90}f),
- \qquad[d\Gamma(T_A),a^\dagger(f)]=a^\dagger(T_Af),
-\]
-so the same twelve currents act on the full odd-CAR field; auxiliary even occupation masks
-do not supply its statistics. Particles carry the internal representation and holes its
-conjugate: $\operatorname{Tr}_{15}Y^5=5/9$ changes sign under conjugation, a trace that
-distinguishes representations and is no anomaly coefficient. On the specified sixty-state
-links the hopping $\sum c_x^\dagger(i c\sigma_j/2)U_{xy}c_y+\mathrm{h.c.}$ commutes with
-every full-Fock local Gauss generator. A compatible gauge state, continuum scaling and
-mirror treatment are additional premises for an interacting chiral field interpretation.
-
-\subsection{Flavour frames and conserved defect labels}
-\label{sec:flavor-labels}
-
-The canonical family-frame freedom is $\U(3)^5$, and it classifies every same-current,
-canonical-kinetic family embedding. It preserves the charged singular spectra and
-basis-invariant mixing data. In particular $V_{\rm CKM}=U_{uL}^\dagger U_{dL}$ is
-determined by the same left-handed weak current, and relabelling families cannot generate
-physical CP violation. A real symmetric coefficient class has
-$\operatorname{tr}[Y_uY_u^\dagger,Y_dY_d^\dagger]^3=0$ \cite{pwjarlskog1985commutator}.
-
-Conserved additive defect labels must respect the same vertices. If the charged-current
-mixing graph is connected, the relation
-\[
- q(W^-)-q(e_\alpha)+q(\nu_i)=0
-\]
-for every nonzero entry forces one common neutrino label $N$ and one common charged-lepton
-label. A massive Majorana field adds $2N=0$, which in an integer winding group implies
-$N=0$. If a massless neutrino is excluded from defect assignments and has label zero,
-connected mixing forces the other neutrino labels to zero as well.
-Distinct protected winding numbers therefore cannot simply be assigned to the three
-mixed mass eigenstates. Internal excitations, nonadditive invariants and charged
-compensating vertices require their own source construction.
-
-\input{tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex}
-
-\section{What records and symmetries exclude}
-\label{sec:exclusions}
-
-Each statement below is exact on its stated domain and removes a tempting route from
-finite records to a particle reading. Each obstruction concerns the specified construction
-it is stated for; it is not an exclusion of other admitted OPH designs.
-
-\begin{proposition}[Classical records select no coherent phase]
-For a finite instrument with Kraus operators $K_{ra}$ and arbitrary real $\theta_{ra}$,
-replacing $K_{ra}$ by $e^{i\theta_{ra}}K_{ra}$ leaves every outcome map, every repeated
-composition and every record-dependent feedback experiment unchanged, on the full matrix
-space and with arbitrary entangled references. A well-defined function of the instrument
-maps therefore cannot depend on these phases.
-\end{proposition}
-
-A coherent sum $\sum_{ra}c_{ra}K_{ra}$ thus does not follow from the instrument alone, and
-setting a probability equal to an angle in radians is an additional rule. A
-source-selected Stinespring isometry with an accessible coherent reference can carry the
-missing information, and such a reference is outside this exclusion. The link of a strict
-pair of the reciprocal seam law is a reference of this kind: it keeps the relative phase of
-the two orders, and the products read $0.526510$ on a strict split and $0.500000$ when the
-link is copied (Section~\ref{sec:rs-pair}). A common sign on a recorded input sector leaves
-every probability of the law unchanged \cite{rslaw}.
-
-\begin{proposition}[Real cyclic averaging forces a repeated eigenvalue]
-For a real regular three-cycle $R$ and $P=(I+R+R^2)/3$,
-\[
-\tfrac13\sum_{j=0}^{2}R^jX(R^T)^j=aP+b(I-P),\qquad X=X^T\in M_3(\mathbb R).
-\]
-\end{proposition}
-
-The two-dimensional rotation plane forces the repeat, so cyclic averaging of a real
-symmetric kernel cannot select three distinct family values. An equivariant construction
-from real inputs has real outputs, and a nonreal chiral response needs an input or
-selection rule supplying the oriented complex structure.
-
-Cyclic trace gives $\operatorname{Tr}([K,P]H)=\operatorname{Tr}(K[P,H])$; if $[P,H]=0$,
-$[K,P]=iH$ and $H$ is Hermitian, then $\operatorname{Tr}(H^2)=0$ and $H=0$. Exact global
-finite translation and boost identities therefore require a different domain from a
-nonzero relativistic Hamiltonian. In OPH they belong to the effective descriptions of
-agreed records (Section~\ref{sec:rs-test}), and the finite law is not asked to carry them.
-
-\begin{proposition}[Sufficient criterion for equal record laws]
-Let $A_y,B_y$ be nonnegative outcome matrices of two finite classical instruments with
-column-stochastic sums, and $C$ a nonnegative column-stochastic map. If $CA_y=B_yC$ for
-every record $y$ and $Cp=q$, then all finite joint record laws coincide. With
-$\epsilon_0=\|Cp-q\|_1$ and $\delta=\max_j\sum_{y,i}|(CA_y-B_yC)_{ij}|$, the record
-total-variation distance after $n$ steps is at most $\min(1,(\epsilon_0+n\delta)/2)$.
-\end{proposition}
-
-Induction gives the exact case, and a telescoping sum of $\ell_1$ contractions gives the
-approximate one. Equality of unread channels is insufficient: the one-state instruments
-$A_0=1,A_1=0$ and $B_0=0,B_1=1$ have the same unread channel and disjoint records.
-Determinism supplies neither the intertwiner nor a compatible initialization. The
-criterion compares record laws and ignores the state encodings that produce them, which
-is the form a test of the executable model takes (Section~\ref{sec:rs-test}).
-
-\section{What a particle reading of the model requires}
-\label{sec:particle-joins}
-
-At finite size the spectral measure of a prepared operator $O$ is
-\[
- d\mu_O(\omega)=\sum_n|\langle n|O|\Omega\rangle|^2
- \delta\!\left(\omega-(E_n-E_\Omega)\right)d\omega.
-\]
-A visible eigenvalue requires nonzero residue in the actual detector channel, and the
-physical dictionary must transport $O$, the state, the Hamiltonian, current charges and
-the clock together. In the executable model the spectrum of the law's generators is a
-tool of the calculation; what a test uses is the probability of agreed records under the terminal
-instrument and the observer journals of Section~\ref{sec:rs-law}.
-
-A particle reading of the model composes three steps on one design:
-\[
-\begin{split}
- &(\text{same law, preparations, observer clocks, complete instruments})\\
- &\quad\longrightarrow
- (\text{object records, port responses, merging and splitting records})\\
- &\quad\longrightarrow
- (\text{an effective field description of the agreed records}).
-\end{split}
-\]
-The reciprocal seam law supplies the first row on its archived spheres and the Level~202
-cut. For the second row it supplies the stocks as records that observers find again through
-their load reports, the twelve currents on the code, the whole-stock transport of charge,
-the conserved colour and weak numbers of every write and the local Gauss balance of its
-electric links. The order-six flux classes of Section~\ref{sec:defect-particle-classes} have
-no register in the law, whose electric flux is an abelian link field. An electron
-assignment must connect a charge-sensitive interaction, signed spin reception, an exchange
-test and a recoil to the same excitation. The third row rests on the holographic
-reconstruction of the spacetime paper \cite{ophEinstein}: each observer's journal is the
-contact ball of the screen about it, seven Level~202 receivers recover one own count and
-three relative coordinates for every shared origin, and the proposition on smooth effective
-field descriptions gives a smooth static $(1+3)$-dimensional description of finite
-readouts. The model supplies the causal order of its primary records and the release of
-Eq.~\eqref{eq:rs-release}. A field mode in three directions needs the two calibrated
-surface channels measured on the law's histories, random enrollment needs a homogenization
-theorem, and ranges and bearings read with this field need a stable angle estimator.
-These are composition requirements on one permitted design; uniqueness among all possible simulator designs is not a prerequisite.
-
-\subsection{Discriminating measurements}
-\label{sec:defect-assignment-tests}
-
-Each assignment of a species to a stock of Table~\ref{tab:rs-records} needs its deciding
-record on the same excitation. The following exact statements fix what such receivers must retain.
-
-\emph{Radial and phase drives.} On a declared scalar-doublet construction, a radial
-displacement and a phase displacement give ideal quartic readings of $27/32$ and zero.
-Each passes the vacuum-rejection gate with probability $1/10$ and releases the same
-normalized excitation up to phase, so every later measurement of that excitation gives the
-same conditional and joint arrival probabilities. Ahead of the vacuum measurement a two-port
-analyser distinguishes the equiprobable source pulses with optimal accuracy
-$1/2+3\sqrt{2}/20$; publishing the vacuum outcome leaves optimal accuracy $1/2$, even with
-both branches and their material retained. A resonance specific to the radial source
-therefore needs a receiver that retains the radial distinction through release.
-
-\emph{Gravitational radiation.} In a flat linearized Einstein vacuum chart, a plus wave, a
-cross wave and flat space give ten identical Einstein contractions, while the waves have
-nonzero Weyl curvature. For a null covector $(s,0,0,-s)$, normalized differential
-accelerations along $x$ and along the $45^\circ$ diagonal recover $s^2A_+$ and
-$s^2A_\times$, and these two arms distinguish every superposition for known $s\neq0$.
-Identifying gravitational radiation in executable records requires independently ranged
-tidal arms and a propagated stress response; identifying a graviton further requires a
-quantum spin-two state with a positive massless pole.
-
-\section{What observers on the screen would find}
-\label{sec:particle-conclusion}
-
-The particle question begins with a change that named receivers can distinguish. On the
-reciprocal seam law each single carries a colour triplet of charge one third and a weak
-doublet of charges zero and minus one, declared with the law. Every write conserves the
-colour and weak numbers, and the electric links keep a local Gauss balance. A strict repair
-turns a vacancy and a double into the doublet pair, whose two orders stay coherent with the
-link until it is read. A single that meets a vacancy changes place with probability one
-half and carries its code. On fresh copies of every closed pair of unlike charges in the
-Level~202 records, the first home's own charge reading tells free release from a
-once-copied order at arbitrarily late visits, and the second home dates the same signal on
-its own count. In the Holographic World of seven receivers, two observers predict where a charge contrast reappears at a third,
-opposite launch phases reverse its current, and observers read the charge classes from
-field slopes. A colour tag survives free release, and three tags on a guide exclude
-independent fragments. The twelve currents act on every stock, and closed routes show the
-cell rotations acting through their double cover. The records that would separate an
-electron from a muon, an internal weak axis from spin and a field signal from light are
-readings of the same excitation. Spin, species identification and light are the remaining
-links on this law.
-
-\section*{Reproduction and mathematical scope}
-
-Release \nolinkurl{20261216-recorded-seam-v5} holds six whole spheres of Levels 1, 2, 3,
-4, 8 and 10 (seed 2026120113) and a cut of the Level~202 sphere of radius 13,952 contacts
-about observer~0 with 96 halo rings (campaign \nolinkurl{20261216-v5-r13952-02}, seed
-2026120202, sharp shot 0, Level~202 manifest SHA-256
-\nolinkurl{e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a}), each under
-one primary pass of the law \cite{rsdata}.
-
-The class rule, its multiplicities, the Aharonov--Bohm phases, the register channels,
-class neutrality on closed carriers and the grading are checked in exact arithmetic by the
-certificates of the public repository \cite{ophrepo}. The census bounds of
-Section~\ref{sec:species-identifiability} and
-Propositions~\ref{prop:rs-numbers}, \ref{prop:rs-gauss}, \ref{prop:rs-pair-window}
-and~\ref{prop:rs-group-exchange} are proved in the text, and Lean files of the law's folder
-check Proposition~\ref{prop:rs-pair-window} and the period of the colour tag
-\cite{rspair,rscustody}. From the repository root,
-\texttt{python3 -B -m model run -{}-law reciprocal\_seam\_v5} replays the complete spheres
-and their journals, and adding \texttt{-{}-check} runs the finite checks of the instrument;
-the law's folder documents the commands that rerun the comparisons of
-Section~\ref{sec:rs-excitations} \cite{rslaw}. The Holographic World of the Large Defect
-Collider replays the reconstruction from public projections with SHA-256 receipts
-\cite{ldcworld}. A
-follow-up has its own preparation, supplied pieces and checks, and applying its numbers to
-an archived history requires the same inputs, links and detector. Exact identities hold
-exactly, sampled readings use fixed seeds, and every interval is a simultaneous bound over
-its stated family. A source hash identifies a calculation; its mathematical scope is the
-stated theorem and domain.
+\noindent The command \texttt{python3 -m model -{}-full} recomputes the results of the law from its archive
+\cite{ophExecutable}.
 
 {\small
 \begin{thebibliography}{99}
-\bibitem{ophrepo}
-B.\ M\"uller et al.,
-\emph{Observer Patch Holography: formal proofs and executable receipts},
-2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main}
+\bibitem{ophConsensus}
+B.\ M\"uller, K.\ Xue, J.\ Kim, K.\ A.\ Anirudha, D.\ Matscheko, and J.\ Hill,
+\emph{Reality as a Consensus Protocol: The Fixed-Point Computation That Implements Physics}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/reality_as_consensus_protocol.pdf}
 
-\bibitem{ophobservers}
-B.\ M\"uller, M.\ Poneder, A.\ Osika, K.\ Xue, B.\ Cassie, P.\ Nguyen, and D.\ A.\ Friedman,
-\emph{Observers Are All You Need: Records, Consensus, Holography and Gravity for Continuing Observers}.
-GitHub PDF:
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/observers_are_all_you_need.pdf}
+\bibitem{ophExecutable}
+B.\ M\"uller, M.\ Poneder, J.\ Kim, D.\ A.\ Friedman, and B.\ de La Fourni\`ere,
+\emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers
+Measure}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}
 
-\bibitem{ophEinstein}
-B.\ M\"uller, M.\ Poneder, A.\ Osika, K.\ Xue, P.\ Nguyen, M.\ A.\ Visser, D.\ Matscheko, and B.\ de La Fourni\`ere,
-\emph{Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency}.
-GitHub PDF:
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}
+\bibitem{ophScreen}
+B.\ M\"uller, A.\ Osika, K.\ Xue, B.\ Cassie, B.\ de La Fourni\`ere, and D.\ A.\ Friedman,
+\emph{Twelve-Port Icosahedral Carriers and Native Seam Repair: The Carrier Layer of Observer Patch Holography}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/screen_microphysics_and_observer_synchronization.pdf}
 
 \bibitem{ophGauge}
 B.\ M\"uller, M.\ Poneder, A.\ Osika, K.\ Xue, P.\ Nguyen, D.\ Matscheko, and D.\ A.\ Friedman,
-\emph{Standard Model Gauge Structure under Complete-Response and Observer-Transport Premises}.
-GitHub PDF:
+\emph{Standard Model Gauge Structure under Complete-Response and Observer-Transport Premises}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf}
 
-\bibitem{ophconsensus}
-B.\ M\"uller, K.\ Xue, J.\ Kim, K.\ A.\ Anirudha, D.\ Matscheko, and J.\ Hill,
-\emph{Reality as a Consensus Protocol: The Fixed-Point Computation That Implements Physics}.
-GitHub PDF:
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/reality_as_consensus_protocol.pdf}
-
-\bibitem{ophmicro}
-B.\ M\"uller, A.\ Osika, K.\ Xue, B.\ Cassie, B.\ de La Fourni\`ere, and D.\ A.\ Friedman,
-\emph{Twelve-Port Icosahedral Carriers and Native Seam Repair: The Carrier Layer of Observer Patch Holography}.
-GitHub PDF:
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/screen_microphysics_and_observer_synchronization.pdf}
-
-\bibitem{ophmodel}
-B.\ M\"uller, M.\ Poneder, J.\ Kim, D.\ A.\ Friedman, and B.\ de La Fourni\`ere,
-\emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure}.
-GitHub PDF:
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}
-
-\bibitem{ophbasis}
-B.\ M\"uller et al.,
-\emph{OPH basis and conditional theorem-premise registry}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/claims/axiom_registry.yaml}
-
 \bibitem{rslaw}
-B.\ M\"uller et al.,
-\emph{The reciprocal seam law: specification, runs, observer tests, Lean files and receipts}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5}; specification:
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md}
-
-\bibitem{rsfound}
-B.\ M\"uller et al.,
-\emph{Finite foundations of the reciprocal seam law: records, agreement, randomness, currents
-and probabilities}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md}
+B.\ M\"uller et al., \emph{The reciprocal seam law: specification, runs and observer tests},
+\lawref{SPEC.md}{published with the law}, 2026.
 
 \bibitem{rsdata}
-Pragma Research (2026). \emph{Simulation data of the reciprocal seam law: complete spheres
-of Levels 1, 2, 3, 4, 8 and 10 and the Level~202 cut}, release
-\nolinkurl{20261216-recorded-seam-v5}.
-\url{https://floatingpragma.ai/experiments/lss202-data.html?law=v5}; run counts and SHA-256
-digests: \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md}
+Pragma Research, \emph{Simulation data of the reciprocal seam law: complete spheres and the level-202 cut},
+\href{https://floatingpragma.ai/experiments/lss202-data.html?law=v5}{data page}, 2026.
 
-\bibitem{rsworld}
-B.\ M\"uller et al.,
-\emph{Seven receivers and four charts of the Level~202 cut}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md}
-
-\bibitem{rscharts}
-B.\ M\"uller et al.,
-\emph{Exact certificate of the booked port service: twelve currents and the sixty rotations},
-2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v4/CHARTS.md}
+\bibitem{rsfound}
+B.\ M\"uller et al., \emph{Finite foundations of the reciprocal seam law},
+\lawref{FOUNDATIONS.md}{published with the law}, 2026.
 
 \bibitem{rspair}
-B.\ M\"uller et al.,
-\emph{Paired charge under free release: preparation, two-visit test and Lean proof}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md};
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PairWindow.lean}; second pair:
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/COMPONENT.md}
-
-\bibitem{rspairage}
-B.\ M\"uller et al.,
-\emph{The second holder dates the same signal}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_AGE.md}
-
-\bibitem{rscustody}
-B.\ M\"uller et al.,
-\emph{A colour tag beside observer~0: source, release and returns}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/README.md};
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/Custody.lean};
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/TREES.md};
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/RETURNS.md}
-
-\bibitem{rsvacancy}
-B.\ M\"uller et al.,
-\emph{A moving vacancy and three charged lines}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/VACANCY.md};
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/BLIND_LINE.md}
+B.\ M\"uller et al., \emph{Paired charges under free evolution: the 352 pairs, late visits, dating and copying plans},
+\lawref{openwave/row_04/PAIR_WINDOW.md}{published with the law}, 2026.
 
 \bibitem{rsfield}
-B.\ M\"uller et al.,
-\emph{A charge contrast on twelve complete paths of the Level~202 cut}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/FIELD.md}, with \texttt{FIELD\_FORECAST.md},
-\texttt{FIELD\_CURRENT.md}, \texttt{FIELD\_RANK.md}, \texttt{field\_span.md} and
-\texttt{field\_extra.md} in the same folder.
-
-\bibitem{rstree}
-B.\ M\"uller et al.,
-\emph{Does a waiting link keep its phase?}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/TREE_RETURN.md}
-
-\bibitem{rswait}
-B.\ M\"uller et al.,
-\emph{Can one holder detect an extra wait?}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/wait.md}
-
-\bibitem{rscolourguard}
-B.\ M\"uller et al.,
-\emph{Three colour tags on a ten-home guide}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_13/COLOUR_GUARD.md}
-
-\bibitem{rsprofile}
-B.\ M\"uller et al.,
-\emph{A positive core and a negative outer shell from flat initial charges}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/UNIFORM.md};
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md}
+B.\ M\"uller et al., \emph{Two homes predict a third: twelve lines with one distinct charge},
+\lawref{openwave/row_04/FIELD.md}{published with the law}, 2026.
 
 \bibitem{rsaction}
-B.\ M\"uller et al.,
-\emph{Charge spectroscopy on paired charges and the five-home comparison}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/action/README.md};
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/action/pair_spectrum.md}
+B.\ M\"uller et al., \emph{The two orders of a split double},
+\lawref{openwave/action/README.md}{published with the law}, 2026.
 
 \bibitem{rsreview}
-B.\ M\"uller et al.,
-\emph{Observer readings of particle and field properties on the reciprocal seam law}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md};
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md}
-
-\bibitem{ldcworld}
-Pragma Research (2026). \emph{The Large Defect Collider: Holographic World of the reciprocal
-seam law}. \url{https://ldc.floatingpragma.ai/v5/?mode=world}; source:
-\url{https://github.com/muellerberndt/large-defect-collider/tree/main/science/reciprocal_seam_v5}
-
-\bibitem{ldcpaired}
-Pragma Research (2026). \emph{Paired charge}, replay in the Holographic World.
-\url{https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge}
-
-\bibitem{ldcthird}
-Pragma Research (2026). \emph{The third observer}, replay in the Holographic World.
-\url{https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=third-observer}
-
-\bibitem{ldcthree}
-Pragma Research (2026). \emph{Three directions at observer~0}, replay in the Holographic
-World. \url{https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=three-directions}
-
-\bibitem{ldcbend}
-Pragma Research (2026). \emph{A bend resolved by arrival time}, replay in the Holographic
-World. \url{https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=timed-bend}
+B.\ M\"uller et al., \emph{Fields and outward charge signals on the reciprocal seam law},
+\lawref{openwave/review/FIELDS.md}{published with the law}, 2026.
 
 \bibitem{ldccharge}
-Pragma Research (2026). \emph{Field charge comparison on Level~202}.
-\url{https://ldc.floatingpragma.ai/v5/particles-leptons.html#charge-test}
+FloatingPragma, \emph{Large Defect Collider: charge classes read from the field},
+\href{https://ldc.floatingpragma.ai/v5/particles-leptons.html\#charge-test}{Collider page}, 2026.
 
-\bibitem{ldccensus}
-Pragma Research (2026). \emph{Census of the archived field}.
-\url{https://ldc.floatingpragma.ai/v5/particles-leptons.html#field-census}
+\bibitem{ldcpair}
+FloatingPragma, \emph{Large Defect Collider: replay of paired charges in the Holographic World},
+\href{https://ldc.floatingpragma.ai/v5/?mode=world\&view=replays\&study=paired-charge}{Collider replay}, 2026.
 
-\bibitem{ldcphase}
-Pragma Research (2026). \emph{Phase memory and phase meter}.
-\url{https://ldc.floatingpragma.ai/v5/particles-leptons.html#phase-memory};
-\url{https://ldc.floatingpragma.ai/v5/particles-leptons.html#phase-meter}
+\bibitem{niven}
+I.\ Niven, \emph{Irrational Numbers}, Carus Mathematical Monographs 11, Mathematical Association of America, 1956,
+Chapter 2.
 
 \bibitem{werner1989}
-Werner, R. F. (1989). ``Quantum states with Einstein-Podolsky-Rosen correlations admitting a hidden-variable model.'' \emph{Physical Review A} \textbf{40}, 4277--4281. \url{https://doi.org/10.1103/PhysRevA.40.4277}
+R.\ F.\ Werner, \emph{Quantum states with Einstein--Podolsky--Rosen correlations admitting a hidden-variable model},
+Phys.\ Rev.\ A \textbf{40}, 4277 (1989). \url{https://doi.org/10.1103/PhysRevA.40.4277}
+\end{thebibliography}}
 
-\bibitem{georgiglashow1974}
-H. Georgi and S. L. Glashow,
-\emph{Unity of all elementary-particle forces},
-Physical Review Letters \textbf{32}, 438--441 (1974).
-
-\bibitem{pwjarlskog1985commutator}
-Jarlskog, C. (1985). ``Commutator of the Quark Mass Matrices in the Standard Electroweak Model and a Measure of Maximal CP Nonconservation.'' \emph{Physical Review Letters} \textbf{55}, 1039--1042. \url{https://doi.org/10.1103/PhysRevLett.55.1039}
-
-\bibitem{pwpeskin1995introduction}
-Peskin, M. E., and Schroeder, D. V. (1995). \emph{An Introduction to Quantum Field Theory}. Addison-Wesley. \url{https://doi.org/10.1201/9780429503559}
-
-\bibitem{pwweinberg1967model}
-Weinberg, S. (1967). ``A model of leptons.'' \emph{Physical Review Letters} \textbf{19}, 1264--1266. \url{https://doi.org/10.1103/PhysRevLett.19.1264}
-
-\end{thebibliography}
-}
-
-\section*{AI assistance disclosure}
+\section*{AI Assistance Disclosure}
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
 development, editing, and synthesis. The authors are responsible for the
