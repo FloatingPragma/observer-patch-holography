@@ -13,7 +13,7 @@ theory itself.
 | **Composite observer, layer 2** | A patch of many cells that acts as one observer: a star, a molecule, an animal, a person. "Layer 1" and "layer 2" name these two kinds of observer and nothing else. |
 | **Seam** | The contact between two neighbouring cells. It keeps the fair bit of a tie and the charge that crossed. |
 | **Screen** | The sphere on which the cells sit. Records are stored there. It is the hardware of the model and no place in space. |
-| **Level** | How often the twenty triangles of the icosahedron are split in four. Level *L* has 20 × 4^L cells. Our Universe is the level 202 sphere. |
+| **Level** | How often the twenty triangles of the icosahedron are split in four. Level *L* has 20 × 4^L cells. The hypothesis is that our Universe is the level 202 sphere. |
 | **Load** | What a cell holds: zero, one or two units. |
 | **Repair** | One step of the rule: two neighbours compare loads and even them out. The repair is *strict* when a full cell meets an empty one. |
 | **Journal** | The list of readings an observer has collected, its own first. |
