@@ -228,7 +228,7 @@ comes with it". An account such as "no inside, as in standard quantum theory" is
 "and a reading written into the law is a declared source all the same." Setting a route word aside removes no
 reading and no outcome clause (cautions 7.13 and 7.29).
 
-For a gravity example, a receiver’s signed change in reconstruction error can supply the finite source premise. The proper-area calibration, frame comparisons and the radial source carry their own evidence grades. [Signed recovery, executable releases and galaxy controls](../model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/GRAVITY_CHAIN.md)
+For a gravity example on the reciprocal seam law, a fixed receiver's measured exterior count cancels its monitored entropy differential and supplies the finite source premise. The proper-area budget, frame comparisons and the radial source carry their own evidence grades. [Short proof from a saturated exterior capacity to Einstein](../model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/relay/CAPACITY.md)
 
 **A theorem-led packet is read in two steps.**
 
@@ -639,7 +639,7 @@ problem does not satisfy the scientific obligation it describes.
 
 ### 7.15 Do not compute before reading
 
-This repository holds the finite theorems, their premise register, the executable packages and the earlier OpenWave
+This repository holds the finite theorems, their premise register, the executable packages and the OpenWave
 evidence of each candidate. Before a study, search them for the same question and record the paths with what they
 say: confirms, extends or contradicts. A repeated result earns nothing, and a lead that a filed theorem excludes
 costs its time twice.

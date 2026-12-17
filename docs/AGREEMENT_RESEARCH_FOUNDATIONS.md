@@ -3,8 +3,9 @@
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
 This guide governs theorem reuse in the
-[executable model](../model/candidate_laws/contrast_memory_spherical_v1/README.md) and its
-[specification](../model/candidate_laws/contrast_memory_spherical_v1/SPEC.md). The target is one physical
+[executable model](../model/README.md) and the
+[specification](../model/candidate_laws/reciprocal_seam_v5/SPEC.md) of its reference law,
+the reciprocal seam law. The target is one physical
 process with compatible carrier, response, record and clock readouts.
 Established results about distributed recovery and sheaf diffusion are tools
 for that construction. They do not select its physical law.
@@ -25,11 +26,12 @@ detect them directly. Distinguish records produced by the model from records
 obtained in a laboratory. [Research instructions](../AGENTS.md#closing-a-physical-premise)
 
 The executable model requires source-specific mappings for these theorems.
-Its contrast-memory law is a candidate native repair law; its seam memory is
-private working memory of the two port observers of a seam, and its reader
-admits a record only when both observers' copies agree. A theorem about
-distributed recovery applies to it once its objects and hypotheses are mapped
-to these seams, memories and records.
+In the reciprocal seam law each primary contact records both incoming loads.
+When two placements minimize the local squared load, a fair bit kept by the
+seam selects the placement, and each observer's journal is the ball of
+contacts around it. A theorem about distributed recovery applies to the law
+once its objects and hypotheses are mapped to these contacts, seam bits and
+journals.
 
 ## One structure: complete history and internal computation
 
@@ -54,8 +56,8 @@ Observer-local time is a further reading within that same structure. On the
 stated geometric modular-flow branch, the observer's algebra-state pair
 supplies dimensionless modular ordering; physical time additionally needs
 a readable transition, event correspondence and calibrated clock instrument.
-See the [synthesis paper](../paper/observers_are_all_you_need.tex) and the
-[observer-clock certificate](../paper/tex_fragments/OBSERVERS_TECHNICAL_SUPPLEMENT_PORT.tex).
+See *Observers Are All You Need*, "Observers, Records and Clocks"
+([source](../paper/observers_are_all_you_need.tex)).
 Identifying this ordering with experienced time is an interpretation.
 Clock compatibility requires local readings tied to the declared observable
 evolution and consistent comparisons at shared events. It does not require
@@ -97,7 +99,7 @@ that the allowed disturbance erased. Fair scheduling alone gives no wall-clock
 bound; a time interpretation needs additional timing premises.
 
 **Immediate use:** apply this contract to the executable model's loads, its
-private seam memories and its agreed seam records separately. Keep ensemble
+seam bits and its journals separately. Keep ensemble
 convergence distinct from convergence of individual recorded trajectories; do
 not assert Dijkstra's ring theorem for this different transition system.
 
@@ -265,8 +267,8 @@ No network theorem supplies a physical clock merely by naming an event a tick.
 ## 7. Work products and scientific contribution
 
 The following bounded outputs are open work tracked in the
-[observables register](registers/OBSERVABLES.json). They add no new mechanism
-and retain the existing candidate evidence.
+[observables register](registers/OBSERVABLES.json). They add no mechanism
+and keep the evidence of the reference law.
 Reuse a completed certificate when the mapping is unchanged; calculate only
 what the actual candidate's missing premise or changed interface requires.
 

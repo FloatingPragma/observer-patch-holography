@@ -18,7 +18,7 @@ physical identification conditions. A theorem transfers between constructions on
 | [Executable observer construction](../paper/executable_observer_construction.tex) | "An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure": the specification of the law, the theorems proved about it, the complete spheres and the level-202 archive, the holographic reconstruction by named observers, and where the records meet the finite theorems. |
 | [Particles and interactions](../paper/deriving_the_particle_zoo_from_observer_consistency.tex) | "Particles from Observer Consistency: Defect Classes, Statistics and the Excitations of the Reciprocal Seam Law": defect classes, statistics and the matter module; what observers of the reciprocal seam law record about charge, colour, the weak doublet, persistence, pairing and field response. |
 | [Spacetime and Einstein dynamics](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex) | "Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency": the holographic reconstruction of an observer's ball from its patch records, causal order from records, the area bound and entropy stationarity, and the finite Einstein tower with its premises. |
-| [Observers and records](../paper/observers_are_all_you_need.tex) | "Observers Are All You Need: Records, Quantum Identities, Thermodynamics and Closure Equations for Continuing Observers": complete instruments, retained references, capacity, entropy and compatible record algebras; the law's journals and clocks. |
+| [Observers and records](../paper/observers_are_all_you_need.tex) | "Observers Are All You Need: Records, Consensus, Holography and Gravity for Continuing Observers": the whole argument in the observers' terms; records, consensus with the Born rule and the Tsirelson bound, the reconstructed ball, gravity as an area budget and the gauge algebra of twelve currents, with the measurement each remaining link requires. |
 | [Consensus protocol](../paper/reality_as_consensus_protocol.tex) | "Reality as a Consensus Protocol: The Fixed-Point Computation That Implements Physics": local agreement, protected observables and normal-form theorems; the law's journals realize the normal-form theorem. |
 | [Gauge structure](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex) | "Standard Model Gauge Structure under Complete-Response and Observer-Transport Premises": complete-response representation constraints and their premises; the law's exact current algebra and the measurement that selects the global form. |
 | [Screen microphysics](../paper/screen_microphysics_and_observer_synchronization.tex) | "Twelve-Port Icosahedral Carriers and Native Seam Repair: The Carrier Layer of Observer Patch Holography": the twelve-port carrier, the fair seam rule and the record laws, the law's strict repair, bands, frames and the defect cohomology. |
@@ -31,6 +31,8 @@ normal-form, capacity, coupling, family and pure-gauge results. The
 state, scale and comparison assumptions. These results do not establish
 cosmology, a pure Yang–Mills gap or a physical coupling for the executable
 model merely by sharing terminology.
+Papers that left the active set keep their sources and last built PDFs in
+[paper/archive](../paper/archive/README.md).
 
 The results of the executable model are reproduced in
 [model/candidate_laws/reciprocal_seam_v5](../model/candidate_laws/reciprocal_seam_v5/README.md) and shown in the

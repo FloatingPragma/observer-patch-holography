@@ -25,9 +25,13 @@ python -m pytest -q -W error model
 
 The default replay checks 637 joint columns and 904,320 detector probabilities of the local instrument. The complete check adds every owner of the four complete spheres, the home journal digests and the exact marginal calculations. A mismatch returns a nonzero exit status. The [replay and measurement guide](model/candidate_laws/reciprocal_seam_v5/cloud/README.md) gives the campaign commands and the digests of release `20261216-recorded-seam-v5`. These commands run in a standalone RER checkout.
 
+### Gravity on the reciprocal seam law
+
+The entropy, area, first-variation and contraction measurements of the reciprocal seam law replay with its pytest command above. [Gravity measurements](model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/README.md) · [Holographic reconstruction](model/candidate_laws/reciprocal_seam_v5/research/holography/README.md)
+
 ### Comparison laws
 
-Interval Echo, contrast memory and the scalar channel keep their own replays. Use `--full --seed 42 --output /tmp/echo-42` with Interval Echo to generate an independent realization.
+Interval Echo, contrast memory and the scalar channel are comparison laws with their own replays. Use `--full --seed 42 --output /tmp/echo-42` with Interval Echo to generate an independent realization.
 
 ```sh
 python -m model run --law interval_echo --full  # Interval Echo: three sizes, stationary records, repair forks and port currents
@@ -35,11 +39,7 @@ python -m model run --law contrast_memory_spherical_v1   # reference binding and
 python -m model run --law scalar_channel
 ```
 
-For the archived electron-wall and loaded-clock multinomial counts, use Linux x86-64 with CPython 3.12 and the pinned model requirements above. On macOS ARM64 the archived frequencies can differ by one or more draws even when the calculated probabilities agree at the tested precision.
-
-### Interval Echo matter and gravity experiments
-
-The following focused check runs the Interval Echo signed-defect rotation and exchange tests, the local colour filters, the native gravity probes and the separate homogeneous Einstein–scalar comparison. Run it from the checkout root with the model requirements installed.
+The Interval Echo experiments and two galaxy-catalogue comparisons replay with the commands below; each protocol names its preparations, held readings and controls. [Orbits](model/experiments/interval_echo_angular/charged_orientation/README.md) · [Colour](model/experiments/interval_echo_gauge/singlet_flight/README.md) · [Native probes](model/experiments/interval_echo_einstein_station/shared_geometry_probe/README.md) · [Semiclassical comparison](code/matched_einstein_limit/quantum_scalar_radar/README.md) · [Written field](model/candidate_laws/interval_echo/openwave/electron_field/README.md) · [Contact ring](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/PROTOCOL.md) · [Scalar chart](model/experiments/seam_program/CLOCKED_FIELD.md) · [Spherical clock and release](model/candidate_laws/interval_echo/openwave/row_26_newton/README.md)
 
 ```sh
 python -m pytest -q -W error \
@@ -47,47 +47,17 @@ python -m pytest -q -W error \
   model/experiments/interval_echo_gauge/singlet_flight \
   model/experiments/interval_echo_einstein_station/shared_geometry_probe \
   code/matched_einstein_limit/quantum_scalar_radar/species_transfer
-```
-
-To acquire fresh observer counts, follow the commands in the [orbital experiment](model/experiments/interval_echo_angular/charged_orientation/README.md), [colour experiment](model/experiments/interval_echo_gauge/singlet_flight/README.md), [native probe experiment](model/experiments/interval_echo_einstein_station/shared_geometry_probe/README.md) and [semiclassical comparison](code/matched_einstein_limit/quantum_scalar_radar/README.md). Choose an unused output path for each receipt. The protocols identify the preparations, the held readings, their controls and the evidence required to change an assessment. [Matter criterion](model/evaluation/EVIDENCE.md#ft-matter) · [Universal coupling criterion](model/evaluation/EVIDENCE.md#g6)
-
-The station experiment tests whether ranges inferred from simulated observer records predict held clock and pulse measurements. Its three-dimensional fit uses the recorded times and station labels. [Source-free chart and held flights](model/experiments/interval_echo_space/README.md#can-a-source-free-chart-predict-clocks-and-pulses-at-other-stations)
-
-For the written-field candidate, replay the signed-field measurements, the exchange of two charges with distinct field endpoints, and the energy and spin tests of the stationary charged states. The two-cell transport test resolves charge arrival and recovery of the same complete excited state independently. It uses the recorded board layouts, sources and probes. The reported energies are in model units. The laboratory calculation has its own measured inputs. [Experiments, units and controls](model/candidate_laws/interval_echo/openwave/electron_field/README.md)
-
-```sh
 python -B model/candidate_laws/interval_echo/openwave/electron_field/replay.py
-```
-
-For the interacting contact ring, replay the four-site source and the independent eight-site receiver. Each comparison uses one material sign and one nominated receiver and counts refusals from the original alternating-spin preparation. The signed material read, conditional spin witness and matched controls belong to that ring. The pinned source reconstruction uses the Git history identified in the protocol. [Contact-ring protocol](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/PROTOCOL.md) · [Eight-site measurement](model/candidate_laws/interval_echo/openwave/electron_field/lepton_family/theorem_interfaces/interacting_chain/independent/README.md)
-
-```sh
 python -B -W error -m model.candidate_laws.interval_echo.openwave.electron_field.lepton_family.theorem_interfaces.interacting_chain
-```
-
-The programmed scalar experiment reconstructs three directions from eight anonymous stations, then uses the chart to predict independent clock-stopped detector records. Run its published protocol from the repository root. [Scalar result and continuum limit](model/experiments/seam_program/CLOCKED_FIELD.md)
-
-```sh
 python -m model.experiments.seam_program.blind_chart --output /tmp/echo-blind-chart.json
-```
-
-### Gravity, rotation curves and expansion distances
-
-The entropy, area and first-law measurements of the reciprocal seam law replay with its pytest command above. [Entropy and area](model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/README.md) · [Holographic reconstruction](model/candidate_laws/reciprocal_seam_v5/research/holography/README.md)
-
-The commands below replay the Interval Echo calculations and the catalogue comparisons. Run these checks from the RER root using the research Python environment. The orbit calculation checks all 2,176 feasibility or exclusion certificates against the catalogue. The expansion calculations read the released DESI measurements and covariance. The final two commands implement the same noisy radial-anchor experiment by independent methods.
-
-```sh
 python model/experiments/material_inertia/pair_spectrum/neutral_guide/polar_ring/flight_counts.py
-python code/cosmology/rar_deep_regime/finite_halo/tracer_shapes.py
-python code/cosmology/paid_trail_bao/astronomical_budget.py
+python code/cosmology/rar_deep_regime/finite_halo/tracer_shapes.py   # 2,176 orbit certificates against the galaxy catalogue
+python code/cosmology/paid_trail_bao/astronomical_budget.py          # released DESI measurements and covariance
 python model/candidate_laws/interval_echo/openwave/row_26_newton/cubic_strength/strength.py
-python -m model.candidate_laws.interval_echo.openwave.row_27_metric.parked_signals.two_frequency.replay
-python model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/replay.py
 python model/candidate_laws/interval_echo/openwave/row_28_acceleration/anchor_calibration/verify.py
 ```
 
-The finite proofs identify which hypotheses connect the measurements to bounds on attraction, source abundance and elapsed time. Build them from `Lean/` with `lake build +ObserverPatchHolography.EinsteinBranch.GravityCalibration +ObserverPatchHolography.EinsteinBranch.TwoFrequencyClock`. The pressureless spherical construction and native ring have distinct source and clock preparations. [Einstein theorem index](Lean/docs/EINSTEIN_BRANCH_INDEX.md) · [Spherical clock and release measurements](model/candidate_laws/interval_echo/openwave/row_26_newton/README.md)
+The Interval Echo gravity proofs build from `Lean/` with `lake build +ObserverPatchHolography.EinsteinBranch.GravityCalibration +ObserverPatchHolography.EinsteinBranch.TwoFrequencyClock`. [Einstein theorem index](Lean/docs/EINSTEIN_BRANCH_INDEX.md)
 
 ## Theory certificates
 
@@ -104,8 +74,8 @@ PYTHONPATH=code python -m pytest -q -W error \
 
 ## Additional component calculations
 
-The bounded modal Maxwell-shaped factorization is also an exact, laptop-scale
-algebra check rather than a simulation campaign:
+The bounded modal Maxwell-shaped factorization is an exact algebra check that
+runs on a laptop:
 
 ```bash
 python -m pytest -q code/electromagnetism/test_modal_maxwell_factorization.py
@@ -149,7 +119,7 @@ receipt regeneration commands. The `neutral_packet` lane of the
   publication validation. On Ubuntu these are supplied by `ghostscript`,
   `librsvg2-bin`, and `poppler-utils`.
 
-The full model gate runs on native x86-64 Linux in GitHub Actions. Exact seeded draws and long-time numerical receipts can depend on the host math libraries even with the same Python package versions. On Apple Silicon, the following Linux container command reproduces the station-chart tests and the archived electron-wall and loaded-clock counts. The complete native-runner command is in the executable model section above.
+The full model gate runs on native x86-64 Linux in GitHub Actions. Exact seeded draws and long-time numerical receipts can depend on the host math libraries even with the same Python package versions. On macOS ARM64 the archived electron-wall and loaded-clock frequencies can differ by one or more draws even when the calculated probabilities agree at the tested precision. Use Linux x86-64 with CPython 3.12 and the pinned model requirements, or on Apple Silicon the following Linux container command, which reproduces the station-chart tests and the archived electron-wall and loaded-clock counts. The complete native-runner command is in the executable model section above.
 
 ```sh
 docker run --rm --platform linux/amd64 -v "$PWD:/src:ro" -w /src \

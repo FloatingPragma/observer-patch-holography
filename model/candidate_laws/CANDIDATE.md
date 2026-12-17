@@ -27,9 +27,9 @@ The OpenWave counts below are local research grades, not platform awards. D mean
 
 Build one executable construction whose observers supply the premises of the OPH theorem chain. Compare candidates on the shared records each theorem consumes. Use the premise register to trace each target observable to its theorem, precise antecedent, source revision, preparation, instrument, domain and error bound. Record declared architecture, calibrated inputs, imported mathematics and measurements with their own provenance. For every import between constructions, prove that the proposed map preserves the operations and complete record law needed at the join. Credit the conclusion once its premises are established on that construction. [Executable-model hypothesis](../../docs/OPH_EXECUTABLE_HYPOTHESIS.md#work-in-progress) · [Premise register](../../docs/registers/OBSERVABLES.json) · [Common-law acceptance tests](../evaluation/SCORECARD.md#agreement-across-theorems-and-experiments)
 
-The reciprocal seam law is that construction. Every order of service gives its observers the same journals and the same pass, each journal is the contact ball about its observer, the twelve port currents close on su(3) ⊕ su(2) ⊕ u(1), and seven named Level 202 receivers recover their journals and a three-dimensional ball about each of them from surface comparisons. Its [scorecard](reciprocal_seam_v5/SCORECARD.md) lists the premises that remain to be measured on the same records. [Foundations](reciprocal_seam_v5/FOUNDATIONS.md) · [Holographic reconstruction](reciprocal_seam_v5/research/holography/README.md)
+The reciprocal seam law is that construction. Every order of service gives its observers the same journals and the same pass, each journal is the contact ball about its observer, and the twelve port currents close on su(3) ⊕ su(2) ⊕ u(1). Seven named Level 202 receivers recover their journals from surface comparisons, and each keeps one count and three relative coordinates in which the positions allowed at each count form nested balls about it. Its [scorecard](reciprocal_seam_v5/SCORECARD.md) lists the premises that remain to be measured on the same records. [Foundations](reciprocal_seam_v5/FOUNDATIONS.md) · [Holographic reconstruction](reciprocal_seam_v5/research/holography/README.md)
 
-The comparison laws keep their own controls. Interval Echo supplies coherent seam exchange, memory operations, transport and a binding theorem on its stated domain, and it is the OPH law pinned in the OpenWave comparison. Mamenas–Visser supplies an addressable material register. The joined-seam experiments test combinations of the two, and a failed test excludes the specified mechanism on its domain. [Interval Echo seam specification](interval_echo/SPEC.md#elementary-repair) · [Mamenas–Visser](mamenas_visser/README.md) · [Joined-seam experiments](../experiments/joined_seam/README.md) · [OpenWave pin](interval_echo/openwave/README.md)
+The comparison laws keep their own controls and evidence in their folders; a failed test on one of them excludes the specified mechanism on its domain. [Joined-seam experiments](../experiments/joined_seam/README.md) · [OpenWave pin](interval_echo/openwave/README.md)
 
 ### Minimality
 
@@ -41,20 +41,13 @@ Seek the simplest construction that supplies all required observer records and f
 
 **Historic laws.** [Reciprocal Seam v3](reciprocal_seam/README.md) writes the strict repair and its electric current on the same seam and restores every other comparison. [Reciprocal Seam v4](reciprocal_seam_v4/README.md) adds coherent exchange of settled stocks. Both keep their evidence in their folders.
 
-**[Interval Echo](interval_echo/README.md) is the OPH law pinned in the OpenWave comparison.** It equips the contrast-memory seam with a finite observer clock that moves with the patch. The guide, gate selection, prepared hand and cadence are supplied. [Specification](interval_echo/SPEC.md) · [Reunion data](interval_echo/RESULTS.json)
+**[Interval Echo](interval_echo/README.md)** is the comparison law pinned in the OpenWave comparison: the contrast-memory seam with a supplied observer clock that moves with the patch. [Specification](interval_echo/SPEC.md)
 
-**Piotr Mamenas and Maarten Visser discovered the Mamenas-Visser law.** A recorded contrast fixes a seam rotation while each port retains its committed sector label. [Candidate overview](mamenas_visser/README.md) · [Clock construction](mamenas_visser/SPEC.md#a-clock-made-from-shared-records)
+**[The Mamenas-Visser law](mamenas_visser/README.md)**, discovered by Piotr Mamenas and Maarten Visser, is a comparison law in which a recorded contrast fixes a seam rotation while each port keeps its committed sector label. [Specification](mamenas_visser/SPEC.md)
 
-**[A-contrast-memory-spherical-v1](contrast_memory_spherical_v1/README.md) is the reference binding.** Loads
-0, 1 or 2 sit on the ports and an eleven-state memory on every seam. A seam event writes the contrast of its two
-loads into the memory, gives it a phase and erases it again; on the loads this is an exchange plus an agreement
-energy. A theorem binds a pair of loads on the federations of 20, 80 and 320 cells. [Specification](contrast_memory_spherical_v1/SPEC.md) ·
-[proof](contrast_memory_spherical_v1/PROOF.md)
+**[Contrast memory](contrast_memory_spherical_v1/README.md)** (A-contrast-memory-spherical-v1) is the comparison law with the binding theorem: an eleven-state seam memory writes, phases and erases the contrast of two loads, and a theorem binds a pair of loads on the federations of 20, 80 and 320 cells. [Specification](contrast_memory_spherical_v1/SPEC.md) · [Proof](contrast_memory_spherical_v1/PROOF.md)
 
-**[The scalar channel](scalar_channel/README.md).** One object or none sits on every seam and
-on every wedge, a wedge being two seams at one port. An object hops between a seam and a wedge, which sit at the
-two opposite levels `+m` and `-m`. It is written on one cell; its cage and the experiments built on it are in
-[experiments/](../experiments/README.md). [Proof](scalar_channel/PROOF.md)
+**[The scalar channel](scalar_channel/README.md)** is a one-cell comparison law in which one object hops between the seams and the wedges of a cell; its cage and experiments are in [experiments/](../experiments/README.md). [Proof](scalar_channel/PROOF.md)
 
 ## Adding a candidate
 
@@ -69,7 +62,7 @@ A candidate is a package `model/candidate_laws/<name>` with a `candidate.py` tha
 | `response(car)` | the generator on the full cell basis. A response on only the seams of a seam-and-wedge basis is the Gram matrix of the generator block with seam rows and wedge columns, in basis order. The harness reconstructs the operator before testing its first nonconstant level. |
 | `represent(rotation, car)` | the action of a port permutation on the registers |
 | `seam_kraus(edge, contrast)`, `PORT_DIMENSION`, `CONTRAST_RANGE` | for a contrast-controlled discrete law, the local Kraus family on an ordered seam, the port register dimension and the supported classical input interval |
-| `BOOKED_PROTOCOL` | set to `True` for a booked protocol without a single generator for the whole carrier. The common checks cover incidence and parameters. An optional `BOOKED_CELL` supplies the generator interface for a specific appointment. A separate `seam_kraus` exposes a discrete channel. [Reciprocal Seam v4](reciprocal_seam_v4/FOUNDATIONS.md) uses both for its one-stock clock and completed primary write. Its candidate replay checks free evolution after release. |
+| `BOOKED_PROTOCOL` | set to `True` for a booked protocol without a single generator for the whole carrier. The common checks cover incidence and parameters. An optional `BOOKED_CELL` supplies the generator interface for a specific appointment. A separate `seam_kraus` exposes a discrete channel. [The reciprocal seam law](reciprocal_seam_v5/candidate.py) uses both for its booked one-stock hand and its primary write, and its replay checks two release preparations. |
 | `PREMISES`, `JOINT` | the status and evidence for rows of the premise register and for the joint requirements |
 | `PARTICLE_IDENTIFICATIONS` (optional) | field-type keys from the [particle inventory](../evaluation/particles.json), each with its grade, discriminating observation and evidence |
 | `run(argv)` | the candidate's own replay, called by `python -m model run --law <name>` |

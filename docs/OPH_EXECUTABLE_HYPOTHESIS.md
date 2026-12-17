@@ -171,10 +171,12 @@ the model, and a resemblance between them is no success.
 
 The journals' own counts grow like a two-dimensional surface, which is the
 storage on the screen. The three-dimensional world is the observers'
-holographic reading of that storage. The flagship's proposition on smooth
-effective field descriptions shows that for every finite admissible menu of
-observer readouts a smooth (1+3)-dimensional Lorentzian field theory
-reproduces their complete predictions, and the spacetime paper gives the
+holographic reading of that storage. The spacetime paper's proposition on
+smooth effective field descriptions shows, under its premises on the radial
+interval and the angular coefficients, that for every finite admissible menu of
+observer readouts on bounded wave times a free scalar on a smooth static
+(1+3)-dimensional Lorentzian metric reproduces their complete predictions
+within any prescribed accuracy, and the spacetime paper gives the
 holographic reconstruction and the causal and count limits. The executable model supplies part of the premises of
 those theorems with its own records: the journals as contact balls, their causal order and the recovery of each
 observer's ball from surface comparisons. The two surface channels in field form, a proper ruler and clock and the
@@ -214,8 +216,7 @@ Construction units, laboratory seconds and measured couplings are distinct
 attachments. An input value named speed, field coefficient, reference energy
 or vacuum strength does not derive physical `c`, the fine-structure constant,
 Newton's constant or the cosmological constant. A finite matrix element is not
-an on-shell decay rate. Energies of the model's own bound objects are stated
-in units of the exchange.
+an on-shell decay rate.
 
 The intended photon-containing physical theory has no strictly positive
 global vacuum gap. Sector gaps and pure Yang-Mills statements keep their

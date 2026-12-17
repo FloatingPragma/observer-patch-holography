@@ -127,7 +127,7 @@ ln 2 per unit of probability moved to one arm, and the count of exterior
 completions falls by the same amount
 ([first law](../model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/firstlaw/README.md)). At equal volume
 0.781911 L³ the reconstructed ball loses boundary area, 3.7791, 3.5343 and
-3.2230 L², as weight moves inward, and a receiver's entropy plus a calibrated
+3.2230 L², as weight shifts between two arms, and a receiver's entropy plus a calibrated
 area term has zero first variation at the reference
 ([stationarity](../model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/sky/STATIONARITY.md)). The finite Einstein
 tower turns such balances, read on small balls in ten frames, into Einstein's

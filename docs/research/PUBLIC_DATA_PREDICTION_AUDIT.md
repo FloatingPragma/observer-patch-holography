@@ -2,7 +2,7 @@
 
 The target is a prediction for our observed Universe that adds information
 beyond the Standard Model and General Relativity, followed by an executable
-comparison with existing observations. Building a new laboratory realization
+comparison with existing observations. Building a laboratory realization
 of the finite source is not a prerequisite. The observable dictionary, physical
 premises and uncertainty model must nevertheless be explicit.
 
@@ -14,32 +14,25 @@ every physical scale.
 
 The reference law of the executable model of OPH is the
 [reciprocal seam law](../../model/candidate_laws/reciprocal_seam_v5/README.md).
-On the historic v3 law, [paired reports](../../model/candidate_laws/reciprocal_seam/cosmology/public_pairs/README.md)
-establish an electric correlation at matched addresses. Predicting a sky
-correlation from those readings requires the corresponding source, light
-path and angular detector calibration. The [signed Planck comparison and
+In its archived observer network every exchange writes opposite charge
+changes at the two ends of its seam, so paired reports arriving one journal
+version apart have the fixed power `1 - cos omega` at every weighting of
+later arrivals
+([finite-source CMB paper](../../cosmology/oph_cosmology_finite_source_cmb_program.tex)).
+Predicting a sky correlation from those readings requires the corresponding
+source, light path and angular detector calibration. The [signed Planck comparison and
 joint tilt and vacuum test](../../code/cosmology/public_sky/README.md)
 specify which parts of that inference use standard cosmology. The
 [Atlas](https://floatingpragma.ai/experiments/reciprocal-seam-history.html#shared-area)
 lets the reader compare the predictions with and without the DESI DR2
 distances.
 
-The OpenWave comparison uses
-[Interval Echo](../../model/candidate_laws/interval_echo/README.md),
-which runs the contrast-memory law of the
-reference binding A-contrast-memory-spherical-v1
-([specification](../../model/candidate_laws/contrast_memory_spherical_v1/SPEC.md),
-[binding theorem](../../model/candidate_laws/contrast_memory_spherical_v1/PROOF.md)) and gives each observer
-patch a travelling clock. Its tests compare
-distributions of admissible observer records with what observers in our world
-record. The flagship's smooth-field proposition takes a specified radial interval,
-hyperbolic evolution and preparation. A smooth static 3+1D free scalar field
-then approximates the joint predictions for a fixed finite set of admissible
-readouts on bounded wave times, up to the source and clock errors. The
-physical inputs for this comparison remain to be produced on the candidate. The model reproduces particle stability on its
-observers' agreed records. The observables compared below come from the
-theory's conditional maps. A derivation from observer records requires the
-physical inputs on the same candidate law.
+The OpenWave comparison table pins
+[Interval Echo](../../model/candidate_laws/interval_echo/README.md), a
+comparison law on the same twelve-port carrier.
+The observables compared below come from the theory's conditional maps. A
+derivation from observer records requires the physical inputs on the same
+law.
 
 Two kinds of claim need separate interpretation. Fixing a parameter that a
 standard model leaves free is a testable restriction of that model. Predicting
@@ -49,7 +42,7 @@ dynamics, and agreement alone does not uniquely identify OPH.
 
 This audit is a retrospective assessment. It does not arm or change any
 [frozen prediction](../FROZEN_PREDICTION_LADDER.md), replace an eligible future
-dataset, or assign a prospective verdict to already exposed observations.
+dataset, or assign a prospective verdict to observations exposed before a freeze.
 
 The coupling/tilt calculation has no instrument input from the executable
 model. Its physical audit must address the
@@ -66,14 +59,14 @@ diagnostic.
 | --- | --- | --- |
 | Primordial scalar tilt | `n_s = 1 - P/48 = 0.9660214956374175...`, with the inherited alpha-calibrated `P = 1.6309682094039593`. The physical primordial generator, mode identification and standard CMB transfer remain conditional. | The official combined posterior places the fixed value at its lower 0.612% position. The ACT-only conditional likelihood slice below holds the background and absolute calibration fixed while fitting amplitude and polarization calibration. These overlapping-data analyses are retrospective; neither issues a prospective verdict. |
 | Intrinsic photon dispersion | Equal-weight primitive-port or seam-edge propagation gives linked fourth- and sixth-order coefficients below, if these directions are physical translations of the photon field. | A conditional departure from minimal locally Lorentz-invariant vacuum propagation. Published timing limits are far too weak at the proposed scale; the Auger transfer is source- and interaction-dependent. |
-| Fine-structure constant | Several declared endpoint maps exist, with incomplete physical transport and map-selection obligations: the bare source map's Thomson-endpoint root `136.994835177` (300.388218 ppm below CODATA), whose hadronic part is the declared quark-screening ansatz `S = 1 - N_c alpha_3/pi` (about `0.887`, with no perturbative derivation); the gauge-width map's root `137.035660137` (2.474 ppm below); the separately evaluated spectral candidate `137.035999189566` (`+0.60` reference standard uncertainties); and, replacing the ansatz by the measured hadronic payload, the endpoint `136.3827548` on `[136.3670, 136.3985]` (0.48 % low; CODATA lies outside the interval). | Withhold a new prediction claim. The bare source map has the 300.388218 ppm gap; the [Thomson endpoint](../../code/P_derivation/runtime/empirical_thomson_endpoint_current.json) would need a hadronic payload of `0.032244` against the measured `0.027609 ± 0.000112`. No map carries a justified theory-error distribution, and P is located by the measured coupling. |
+| Fine-structure constant | Several declared endpoint maps exist, with incomplete physical transport and map-selection obligations: the bare source map's Thomson-endpoint root `136.994835177` (300.388218 ppm below CODATA), whose hadronic part is the declared quark-screening ansatz `S = 1 - N_c alpha_3/pi` (about `0.887`, with no perturbative derivation); the gauge-width map's root `137.035660137` (2.474 ppm below); the separately evaluated spectral candidate `137.035999189566` (`+0.60` reference standard uncertainties); and, replacing the ansatz by the measured hadronic payload, the endpoint `136.3827548` on `[136.3670, 136.3985]` (0.48 % low; CODATA lies outside the interval). | Withhold a prediction claim. The bare source map has the 300.388218 ppm gap; the [Thomson endpoint](../../code/P_derivation/runtime/empirical_thomson_endpoint_current.json) would need a hadronic payload of `0.032244` against the measured `0.027609 ± 0.000112`. No map carries a justified theory-error distribution, and P is located by the measured coupling. |
 
 ## Executed CMB comparison
 
 The [executable reanalysis](../../code/cosmology/tilt_posterior/README.md)
 uses the collaboration's actual ordered posterior samples, not a Gaussian
 distribution manufactured from its published mean and standard deviation.
-We downloaded the official `p-actbase-l-b_lcdm_camb` archive: full
+It reads the official `p-actbase-l-b_lcdm_camb` archive: full
 multifrequency ACT DR6 plus Planck primary CMB, ACT/Planck lensing and DESI
 2024 (DR1) BAO. The model is flat six-parameter power-law LambdaCDM with the
 collaboration's nuisance treatment and priors, including `n_s` uniform on
@@ -125,13 +118,11 @@ python code/cosmology/tilt_posterior/likelihood_slice.py --check
 python -m pytest -q code/cosmology/tilt_posterior
 ```
 
-These observations were released in 2025 and were already exposed before
-FZ-15. Its registered comparison concerns a specified future Simons
+These observations were released in 2025, before FZ-15 was registered. Its registered comparison concerns a specified future Simons
 Observatory product, with additional convergence and eligibility conditions.
 This analysis changes none of those terms and issues no FZ-15 verdict.
 It supplies an actual-data constraint on the declared primordial branch;
-deriving that branch from the executable model's agreed records is work in
-progress.
+deriving that branch from the executable model's agreed records is open.
 
 The separate [conditional likelihood slice](../../code/cosmology/tilt_posterior/README.md#conditional-act-only-likelihood-slice)
 uses the [official foreground-marginalized ACT likelihood](https://github.com/ACTCollaboration/DR6-ACT-lite)
@@ -165,7 +156,7 @@ conditions retain their own premises;
 vanishing source forcing alone does not imply zero primordial tensors.
 The executable model supplies no curvature perturbation, release state,
 reserve generator, expanding background or photon-transfer map for these
-papers; that attachment is work in progress.
+papers; that attachment is open.
 
 ## Conditional dispersion: exact branch relation and actual sensitivity
 
@@ -209,14 +200,14 @@ The LHAASO collaboration's GRB 221009A analysis reports the subluminal
 quadratic bound `E_QG,2 > 6.9e11 GeV` at 95% confidence using its ML/MINOS
 procedure; its calibrated variant gives `7.2e11 GeV`. These are published
 results under the paper's light-curve, spectral, propagation and detector
-assumptions, not a new fit to the events here. [LHAASO, Table 1](https://arxiv.org/html/2402.06009v2)
+assumptions, not a fit to the events here. [LHAASO, Table 1](https://arxiv.org/html/2402.06009v2)
 
 For the quoted `6.9e11 GeV` bound, the proposed coefficient divided by the
 bound's coefficient is `(6.9e11 / 4.275322088547057e19)^2 = 2.60472e-16`.
 Thus this timing comparison is compatible but has negligible power to test
 the assumed scale. It supplies no empirical preference over zero dispersion
 and no test of the linked sixth-order angular coefficients. No claim that
-this is the strongest currently available timing analysis is needed.
+this is the strongest available timing analysis is needed.
 
 The [Auger electromagnetic analysis](https://arxiv.org/abs/2112.06773)
 instead reports `delta_gamma,2 > -1e-58 eV^-2` under a high-energy

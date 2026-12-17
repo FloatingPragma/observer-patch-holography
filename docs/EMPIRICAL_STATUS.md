@@ -38,8 +38,8 @@ level-202 sphere with 292,008,385 reporting observers.
   complete pairs of unlike charges, one observer's charge reading tells a
   free exchange from a once-copied order at arbitrarily late visits.
 - **Gravity.** On one fork the records obey a finite first law exactly, the
-  reconstructed ball loses boundary area at equal volume as weight moves
-  inward, and a receiver's entropy plus a calibrated area term has zero first
+  reconstructed ball loses boundary area at equal volume as weight shifts
+  between two arms, and a receiver's entropy plus a calibrated area term has zero first
   variation. The finite Einstein tower turns such balances, read in ten
   frames, into Einstein's equation.
 
@@ -57,11 +57,11 @@ The target is agreement between observers' measurement statistics and their
 effective interpretations. Every test of the model compares distributions of
 admissible observer records with what observers in our world record. The
 state of the simulation is no physical space, and a difference between
-microscopic state encodings is no failure of the model. The flagship's proposition on smooth effective field descriptions uses a
+microscopic state encodings is no failure of the model. The spacetime paper's proposition on smooth effective field descriptions uses a
 specified radial interval, hyperbolic evolution and preparation. For a
 fixed finite set of admissible readouts over bounded wave times, it gives a
 smooth static 3+1D free-scalar description to any prescribed accuracy, up to
-source and clock errors. Recovering those inputs from the reference law is work in progress. A comparison with a laboratory record requires
+source and clock errors. Recovering those inputs from the reference law is open. A comparison with a laboratory record requires
 identifying the same preparation, intervention and readout in the model and
 the experiment before comparing their probabilities.
 
