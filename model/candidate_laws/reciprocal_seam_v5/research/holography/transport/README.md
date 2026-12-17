@@ -43,7 +43,7 @@ permits a planar answer. This is a local result about the reconstruction.
 
 ## 1 · How the guide opens
 
-Shot zero leaves doubles on the route and fails the test. On sharp
+Shot zero leaves doubles at 790, 785 and 1118 and fails the test. On sharp
 replicas keep its initial stocks, enrollment and priority. The
 [registration](registration.py) includes every offer at a station or
 exit and follows both endpoints back through all earlier offers.
@@ -103,7 +103,10 @@ at another stop requires another copy.
 one endpoint, then the opposite endpoint, then the first again.
 On the branch 62 of 64 visit all six. These frequencies describe the
 fixed simulated sample. The [interference test](PASSAGE.md) distinguishes
-a permanently monitored walk from a free release. The [direction test](CONTROL.md)
+a permanently monitored walk from a free release. Without intermediate
+questions, a uniform stop among **any nine consecutive list boundaries**
+gives each station more than a 1/900 chance of detection. This also
+holds for the side branch. The [direction test](CONTROL.md)
 uses a single question or none and includes both answers. It works across
 all seven preparations without selecting a hidden label.
 
@@ -128,7 +131,9 @@ each call and pays each inactive link once. The
 [independent OPH calculation](independent.py) exponentiates the complete
 matched generator. It checks every stopped probability and reconstructs
 each monitored answer from the first 52 bits of the specified SHA-256
-draw. To regenerate both receipts, run
+draw. The [primary audit](test_release.py) checks both archived electric
+copies at all 24 offers, every rejected index by load and every opened
+word and link by an independent sharp replay. To regenerate both receipts, run
 
 ```sh
 m=model.candidate_laws.reciprocal_seam_v5.research.holography.transport

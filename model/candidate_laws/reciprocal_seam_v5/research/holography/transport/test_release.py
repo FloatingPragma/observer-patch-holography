@@ -9,7 +9,8 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-from . import independent, registration as reg, replay
+from .... import sharp
+from . import independent, registration as reg, replay, visibility
 
 
 @pytest.fixture(scope="module")
@@ -39,6 +40,58 @@ def test_complete_primary(result):
         assert len(shots) == len(set(shots)) and seen.isdisjoint(shots)
         assert min(shots) >= 1 and max(shots) <= data["attempts"]
         seen.update(shots)
+
+
+def test_addressed_draws(result):
+    """Audit the rejected indices by loads, then replay each accepted opening in full."""
+    data, r = result
+    names, seed = data["names"], data["seed"]
+    keys = [reg.BASE + h for h in names]
+    assert data["initial"] == [sharp.stock(n, seed, 0, k) for n, k in
+                               zip(data["initial_loads"], keys, strict=True)]
+    archive = reg.registrations()
+    accepted = {s: row for row in r["output"] for s in row["shots"]}
+    guards = {name: [(names.index(h), load) for key, load in (("homes", 1), ("walls", 2))
+                     for h in data[name][key]] for name in ("path", "fork")}
+    pairs = data["contacts"]
+    assert all(keys[i] < keys[j] for i, j in pairs)
+    for shot in range(data["attempts"] + 1):
+        loads = data["initial_loads"].copy()
+        for i, j in pairs:
+            total = loads[i] + loads[j]
+            coin = (sharp.digest(b"reciprocal-seam-v5-odd", seed, shot, keys[i], keys[j])[0] & 1
+                    if total % 2 else 0)
+            loads[i] = total // 2 + coin
+            loads[j] = total - loads[i]
+        found = [name for name, guard in guards.items() if all(loads[i] == n for i, n in guard)]
+        assert found == ([accepted[shot]["name"]] if shot in accepted else [])
+        if shot and not found:
+            continue
+        word = data["initial"].copy()
+        fields = []
+        for i, j in pairs:
+            arm = sharp.draw(word[i], word[j], 0, keys[i], keys[j], seed, shot)
+            word[i], word[j] = arm.left, arm.right
+            fields.append(arm.flux)
+            if shot == 0:
+                a, b = archive[names[i]], archive[names[j]]
+                assert a[5][a[2].index(names[j])] == arm.flux == -b[5][b[2].index(names[i])]
+        if shot:
+            case = data[found[0]]
+            assert [word[names.index(h)] for h in case["homes"]] == accepted[shot]["word"]
+            assert [fields[k] for k in case["inside"]] == accepted[shot]["fields"]
+        else:
+            for guard in guards.values():
+                assert all(loads[i] == data["terminal_loads"][i] for i, _ in guard)
+
+
+def test_unknown_free_start(result):
+    data, _ = result
+    for name in ("path", "fork"):
+        case = data[name]
+        openings, _ = reg.enumerate_openings(data, case)
+        for word, fields in openings:
+            visibility.certify(case, word, fields)
 
 
 def test_joint_measurements_and_fronts(result):
