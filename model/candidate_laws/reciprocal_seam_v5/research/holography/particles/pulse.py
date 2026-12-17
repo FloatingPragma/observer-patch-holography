@@ -59,11 +59,11 @@ def blind(five, withheld):
     return arms, physical, physical & matches
 
 
-def ordinary(rates):
+def ordinary(rates, shots=detectors.N_TEST, comparisons=BUDGET):
     """Uniform separation for load-one backgrounds, even with coherent colours."""
     x = rates @ np.array([-1, 2, -3])
     y = rates[:, 2]
-    dx, dy = forecast.radius(np.array([14, 1])/detectors.N_TEST, BUDGET)
+    dx, dy = forecast.radius(np.array([14, 1])/shots, comparisons)
     dx += 36*forecast.NUMERIC
     dy += 6*forecast.NUMERIC
     # Sufficient, with a no-decision region. The physical ranges are certified

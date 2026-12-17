@@ -801,5 +801,18 @@
     "common_misses": 0,
     "local_differences": 136673,
     "control_radius": 4.4878e-06
+  },
+  "motion": {
+    "words": 62,
+    "high_rank": 48,
+    "wrong_rank": 0,
+    "high_rank_tests": 1008,
+    "late_tests": 310,
+    "spatial_tests": 992,
+    "max_late": 3.27689e-05,
+    "max_spatial": 2.61315e-05,
+    "max_width": 0.0001222852,
+    "max_ratio": 0.530228,
+    "displaced_failures": 62
   }
 }

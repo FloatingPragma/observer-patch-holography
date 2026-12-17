@@ -5,7 +5,7 @@ from itertools import permutations
 from flint import acb_mat, arb, arb_mat, ctx
 import numpy as np
 
-from . import exchange as ex, forecast, pulse
+from . import exchange as ex, forecast, motion, pulse
 
 
 def _frame(q, stops, shifted=False):
@@ -28,9 +28,17 @@ def _frame(q, stops, shifted=False):
     rows = {}
     for t in range(1, max(stops)+1):
         op = step*op
-        if t in stops:
-            z = [sum(op[k, j].conjugate()*op[k, 0] for k in range(6)) for j in range(6)]
-            rows[t] = [z[i].real for i in (0, 1, 2, 5)] + [2*z[3].real, -2*z[3].imag]
+        if t not in stops:
+            continue
+        for site in range(4 if t in motion.SITES else 1):
+            ii = [k for k, w in enumerate(words) if w[site] == 0]
+            z = [sum(op[k, j].conjugate()*op[k, 0] for k in ii) for j in range(6)]
+            row = [z[i].real for i in (0, 1, 2, 5)] + [2*z[3].real, -2*z[3].imag]
+            if site == 0:
+                rows[t] = row
+            else:
+                expected = ex.reader(q, motion.SITES, site)[motion.SITES.index(t)]
+                assert all(abs(a-float(b)) < arb("1e-10") for a, b in zip(row, expected, strict=True))
     ref = ex.reader(q, stops, offset=.001 if shifted else 0.)
     exact = arb_mat([rows[t] for t in stops])
     assert all(abs(d) < arb("1e-10") for d in (exact-arb_mat(ref.tolist())).entries())
@@ -82,9 +90,9 @@ def _alternative(rows, shifted):
 
 
 def test_full_frame_and_separating_readings():
-    with ctx.workprec(192):
+    with ctx.workprec(448):
         for q in pulse.CONTRASTS:
-            rows = _frame(q, ex.STOPS+ex.TEST)
+            rows = _frame(q, ex.STOPS+ex.TEST+motion.SITES+motion.LATE)
             shifted = _frame(q, ex.TEST, True)
             for stops in (ex.STOPS[:5], ex.STOPS, forecast.POOLED):
                 _span([rows[t] for t in stops])

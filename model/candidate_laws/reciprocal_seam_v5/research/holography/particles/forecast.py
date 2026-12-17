@@ -21,7 +21,8 @@ def radius(squares, comparisons=COMPARISONS):
     return np.sqrt(.5*log(2*comparisons/RISK)*squares)
 
 
-def decode(rows, frequencies, sizes, targets, n=1, fresh=False, comparisons=COMPARISONS):
+def decode(rows, frequencies, sizes, targets, n=1, fresh=False, comparisons=COMPARISONS,
+           terminal=data.N_TEST):
     """Estimate linear functionals. Use fixed weights for unequal shot counts."""
     scale = np.sqrt(sizes)
     a = rows[:, 1:]
@@ -31,7 +32,7 @@ def decode(rows, frequencies, sizes, targets, n=1, fresh=False, comparisons=COMP
     residual = np.sum(abs(targets[:, 1:]-weights @ a), axis=1)
     if max(residual) > 1e-9:
         raise ArithmeticError("Unresolved target")
-    sampling = radius(((weights**2) @ (1/sizes)+int(fresh)/data.N_TEST)/n, comparisons)
+    sampling = radius(((weights**2) @ (1/sizes)+int(fresh)/terminal)/n, comparisons)
     slack = residual+6*NUMERIC*(1+np.sum(abs(weights), axis=1))
     return frequencies @ weights.T+bias, sampling+slack
 

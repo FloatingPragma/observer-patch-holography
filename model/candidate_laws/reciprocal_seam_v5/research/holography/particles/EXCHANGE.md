@@ -58,7 +58,7 @@ four positions for all 62 sharp words and a coherent mixture with
 an intermediate record.
 
 The [interval test](test_certificate.py) exponentiates the three
-24-dimensional generators at 192-bit precision. It bounds every
+24-dimensional generators at 448-bit precision. It bounds every
 coefficient used in the forecasts within 10⁻¹⁰ and proves positive
 Gram determinants after removing the normalization column.
 In particular returns 20, 16, 28, 25 and 24 at the centre suffice.
@@ -181,6 +181,37 @@ forecast passes all 140,898 ordinary readings and rejects only
 227 locally shifted readings. Direct paired comparisons resolve
 136,673 changes and reject zero common shifts. The reader that
 assumes completely symmetric surroundings fails on 33,735 openings.
+
+## Can the centre predict where the charge goes?
+
+The [motion comparison](motion.py) uses one published example of
+each of the 62 sharp words. Selection uses the published sample,
+but the predictor gets just eight ordinary centre frequencies.
+Use 4, 11, 29 to select q. Add 20, 16, 28, 25 and 24, then solve
+for the exchange averages with all eight. These are unperturbed
+settings. They need no direct colour reading or phase control.
+
+Predict the centre at 33, 41, 55, 64 and 101. Also reconstruct
+all four detectors at 3, 5, 8 and 13, using the given order of
+contacts. None of the latter stops enters the fit. They test spatial
+transfer, including earlier stops, on separate copies. The published
+sample and its rates have been inspected. This is a retrospective
+test of the reduction.
+
+All **310 later returns** and **992 position rates** pass. The
+largest absolute errors are below 0.000033 and 0.000027 respectively.
+The largest fraction of an allowance is below 0.531. Cyclically
+displacing the three neighbouring detectors breaks at least one
+comparison for every word. The upper endpoint for S₊ is below
+one on exactly the 48 words where the published rank exceeds 13,
+the limit for a sharp return in a four-position unitary.
+Thus 1,008 of the comparisons concern examples outside that scalar
+description. The 62 records do not supply separate later counts for
+all 46,966 openings.
+
+Use 2³⁶ copies per setting with M = 62·(2+3·22) in the following
+bound. This includes both contrast tests and, for each possible q,
+the 21 detector rates and the symmetric weight.
 
 ## Finite counts
 

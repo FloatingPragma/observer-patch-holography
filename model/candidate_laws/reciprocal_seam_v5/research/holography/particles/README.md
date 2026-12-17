@@ -12,6 +12,10 @@ give a false particle identification.
 
 [Measurements and proof](EXCHANGE.md) · [Withholding each observer](RECEIVERS.md) · [Counts and errors](replay.json)
 
+On 62 examples, eight ordinary centre frequencies predict 310 later
+returns and recover 992 position rates. Misplacing the three adjacent
+detectors breaks the comparison for every example.
+
 ## Scope
 
 **2b · Recorded.** Use the [campaign and preparation](PLAN.md).
@@ -52,7 +56,7 @@ python -B -m model.candidate_laws.reciprocal_seam_v5.research.holography.particl
 python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v5/research/holography/particles
 ```
 
-[Input hashes](detectors.py) bind the four World indices, including the
+[Input hashes](detectors.py) bind the five World indices, including the
 paired data and display sample. For text imported from Git, normalize
 CRLF to LF. Both compressed count tables must match their indices byte
 for byte. The first 46,966 transfer rows join the ordered centre

@@ -14,6 +14,7 @@ from .exchange import STOPS, TEST
 
 LDC = "bdc6d678ede93b2f9f143dc8f764bf515510fa3f"
 PINS = {
+    "mass-samples": "956f344cf43e4222f7dcee6117faa4966ab5def794b7531b6060c1141ede4c24",
     "sky": "a9b08506f0ed122e478d7789222a967d2882ead4f1c52bae5687804de6bcec4e",
     "mass-pairs": "ffd874575516b24d321ec003f1a6e6b0f547b99af1cd0967c54b0c90a7f79522",
     "mass-returns": "c1190d582bd93cb9c3729c776c59f895e83be899c34775e881ebdaf9204c05f3",

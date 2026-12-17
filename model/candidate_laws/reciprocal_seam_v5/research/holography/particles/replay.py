@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from . import detectors, forecast, journals, pairs, pulse
+from . import detectors, forecast, journals, motion, pairs, pulse
 
 FILE = Path(__file__).with_suffix(".json")
 
@@ -13,7 +13,8 @@ def readings(root):
     records = detectors.read(root)
     return dict(ldc=detectors.LDC, manifest=detectors.stream.PIN,
                 openings=journals.report(), sky=pairs.sky(root), pairs=pairs.two_ends(root),
-                ordinary=forecast.assess(records), shifted=pulse.assess(records))
+                ordinary=forecast.assess(records), shifted=pulse.assess(records),
+                motion=motion.replay(root))
 
 
 def compact(data, field=""):
