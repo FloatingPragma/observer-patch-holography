@@ -5,45 +5,50 @@
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
-\usepackage{booktabs,array}
+\usepackage{array,booktabs}
 \usepackage[shortlabels]{enumitem}
-\usepackage{xcolor}
+\usepackage{framed}
 \usepackage{hyperref}
 \usepackage{xurl}
-\usepackage{microtype}
 \usepackage[numbers,sort&compress]{natbib}
 \input{../paper/release_info}
 
 \hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,
   pdftitle={Verified Projection-Event Calculus in Lean 4},
   pdfauthor={Bernhard Mueller}}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0.55em}
-\setlength{\emergencystretch}{3em}
-\renewcommand{\arraystretch}{1.12}
-\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
-\renewcommand{\_}{\textunderscore\allowbreak}
 
-\newtheorem{theorem}{Theorem}
-\newtheorem{proposition}{Proposition}
-\newtheorem{definition}{Definition}
-\theoremstyle{remark}
-\newtheorem{remark}{Remark}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{plain}
 
 \newcommand{\C}{\mathbb C}
-\newcommand{\Mn}{\mathrm{M}_n(\C)}
+\newcommand{\Mn}{\mathrm{M}_n}
 \newcommand{\Tr}{\operatorname{Tr}}
-\newcommand{\one}{\mathbf 1}
 \newcommand{\pinch}{\mathcal E}
 \newcommand{\avg}{\mathcal A}
-\newcommand{\lued}{\mathcal L}
 \newcommand{\norm}[1]{\lVert #1\rVert}
-\title{\textbf{Verified Projection-Event Calculus in Lean~4:\\
+\newcommand{\ket}[1]{\lvert #1\rangle}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+
+\title{\Large\textbf{Verified Projection-Event Calculus in Lean~4:\\
 Bundled Arbitrary-Partition Pinching, L\"uders Retractions,\\
 and CHSH Interoperability}}
 \author{Bernhard Mueller\thanks{Corresponding author:
 \href{mailto:info@floatingpragma.ai}{\texttt{info@floatingpragma.ai}}}}
 \date{\OPHPaperReleaseDate}
+
+\usepackage{microtype}
+\setlength{\emergencystretch}{3em}
+\input{../paper/tex_fragments/figures/FIGURE_STYLE.tex}
+\input{../paper/tex_fragments/LEAN_STYLE.tex}
+% Names of Lean statements break only after a slash, a dot or an underscore.
+\DeclareUrlCommand\lean{\urlstyle{tt}\def\UrlBreaks{\do\/\do\_\do\.}\def\UrlBigBreaks{}}
+\newcommand{\inlean}[1]{\par\smallskip{\small\raggedright\noindent
+  \textsf{\color{ophchecked}In Lean:}\enspace#1.\par}\smallskip}
 
 \begin{document}
 \maketitle
@@ -54,1370 +59,775 @@ and CHSH Interoperability}}
 \end{center}
 
 \begin{abstract}
-Observers weigh outcomes, update what they know and reread their records.
-We present a Lean~4 library that proves the rules for these steps on
-finite quantum systems, with every side condition stated. For a split
-into mutually exclusive outcomes, pinching, which erases the coherence
-between outcomes, is a positive, trace-preserving projection and equals
-the average over independent sign flips of the outcome blocks; averaging
-onto the commuting part keeps the Born weights. Among all updates with a
-sharp outcome, L\"uders conditioning alone leaves every state that is
-certain of the outcome unchanged, so a reread returns the same record
-with probability one. Bell correlations of projection events never exceed
-$2\sqrt2$, a declared entangled pair reaches that bound exactly, and
-records read in their own basis obey the classical bound $2$. In the executable model of Observer Patch
-Holography, each observer's journal of stored versions forms a commuting
-record algebra of this kind, and every reread of a stored version returns
-its record.
+Ask a quantum system a question and it gives one of a few answers. How much weight
+does each answer carry, what do you know afterwards, and what happens when you
+ask again? We prove the rules for finite systems, on paper and, for almost every
+step, in the Lean proof assistant. As soon as weights add up, they are traces
+against one fixed matrix. After an answer, exactly one update leaves every state
+alone that was sure of this answer, and finitely many tests tell it from all
+others. If the answer is kept from you, the state loses exactly what no
+undisturbing test can see, as if a coin had flipped the sign of every part.
+Answers that commute are like entries in a notebook: they can be read in any
+order and reread with certainty. Two observers who compare answers in a Bell test
+reach at most \(2\sqrt2\), one state reaches it, and notebooks reach at most
+\(2\).
 \end{abstract}
 
-\noindent\textbf{Keywords:} formal verification, Lean~4, projective measurement,
-partition pinching, support-aware relative entropy, L\"uders update, CHSH
-
-\medskip
-\noindent\textbf{Mathematics Subject Classification (2020):}
-Primary 68V20; Secondary 68V15, 81P15, 81P40, 46L53.
-
-\section{Introduction}
+\section{The argument in one page}
 \label{sec:intro}
 
-The library packages finite projection events over Mathlib complex matrices
-into two conditional expectations and a typed selective update. A supplied
-projective partition determines its commutant, its commutative span, the
-pinching onto the first, and the averaging onto the second. Exact range,
-trace-duality, tower and conditioning identities connect those maps to one
-state interface. The same definitions support Robertson uncertainty and
-CHSH bounds with explicit saturation and classical controls.
+\begin{intuition}
+Picture an arrow of length one, lit by lamps. Each possible answer is a direction,
+the directions are perpendicular, and on each of them the arrow throws a shadow.
+The square of the shadow's length is the weight of that answer. By Pythagoras the
+squares add up to one, as chances should. When an answer comes out, keep its
+shadow and stretch it back to length one. Ask again: the new arrow lies along its
+own direction, so its shadow is itself and the answer repeats. Weighing, updating
+and rereading are three views of one right angle.
+\end{intuition}
 
-The mathematics is classical: L\"uders conditioning, pinching, conditional
-expectations and the CHSH/Tsirelson bound have established treatments
-\cite{lueders1950,bhatia2000,umegaki1954,takesaki1972,chsh1969,tsirelson1980}.
-The contribution is the checked interface over Lean~4 and Mathlib
-\cite{lean4,mathlib2020}. The norm-form CHSH client interoperates with
-Mathlib's order-form theorem \cite{mathlibCHSH2026}. Physlib supplies
-state-spectral pinching as a CPTP map \cite{physlibPinching2026}; this
-library accepts an arbitrary partition, with no proved correspondence
-between those two inputs. Broader formal quantum-information systems
-include Lean-Quantum and Lean-QIT
-\cite{kasauraEtAl2026LeanQuantum,zhuEtAl2026LeanQIT}.
-
-These are finite-dimensional theorems on declared matrices and states.
-They do not select physical instruments or produce an experimental CHSH
-state. The static phase-POVM model and its exact conformance fixture retain
-that boundary explicitly. Companion \texttt{Dynamics.ChoiCPTP} proofs
-establish complete positivity through a custom finite-matrix interface. Two
-further companion modules give the Born form from complete record laws under
-stated operational conditions and select the identity channel from finitely
-many pure-state return probabilities.
-
-The executable model of Observer Patch Holography \cite{ophExecutable}
-supplies records of this kind and instruments on which to test the
-theorems. Under its reciprocal seam law each cell of a fixed sphere hosts
-one observer. Its home journal stores initial readings by origin: at each
-local version the owner accepts every unseen origin once from the versions
-available at its enrolled gateways, and an empty update seals the journal
-\cite{ophSeamLaw}. Stored versions never change, so each journal generates
-a commutative algebra of projection events, and every reread of a stored
-version is a L\"uders update that leaves the record unchanged, item (vi) of
-Proposition~\ref{prop:lueders}. The quantum statements concern the
-comparisons themselves: a double and a vacancy leave as two singles, with
-amplitude $1/2$ for one order of their labels and $-1/2$ for the other, the
-relative phase is kept on the two stocks and their link, and reading or
-discarding the electric link can distinguish charge sectors
-\cite{ophSeamLaw}.
-Sections~\ref{sec:phase-instrument} and~\ref{sec:conclusion} state what the
-native records of that law certify.
-
-Monospaced names identify exact declarations in the \texttt{EventAlgebra}
-source; remove only TeX's protective backslash before underscores when
-searching \cite{observerPatchHolographyRepo}. Table~\ref{tab:modules}
-locates their modules, and Section~\ref{sec:evaluation} gives the pinned
-build and axiom audit.
-
-\section{Mathematical and formal setting}
-\label{sec:setting}
-
-Let $\Mn$ be the complex $n\times n$ matrices, with conjugate transpose
-$X\mapsto X^*$, trace $\Tr$, and identity $\one$. Following the standard
-finite-dimensional setting \cite{vonneumann1932}, a projection event is a
-Hermitian idempotent $P=P^*=P^2$, a state is a positive-semidefinite matrix
-$\rho$ with $\Tr(\rho)=1$, and the trace pairing is
-$\mu_\rho(M)=\Tr(\rho M)$.
-
-Lean represents these interfaces as predicates over Mathlib matrices:
-\texttt{IsEvent P} is the conjunction $P^*=P$ and $P^2=P$;
-\texttt{IsState rho} is positive semidefiniteness and unit trace. For
-functions that return states, the library defines the subtypes
-\texttt{ProjectionEvent n} and \texttt{StateMatrix n}. The split is
-practical. Algebraic lemmas use raw matrices. A function advertised as a state
-update returns a value whose type carries the state conditions.
-
-Table~\ref{tab:modules} lists the fifteen source modules. The comparison in
-this work concerns their compiled interfaces and uses, not the number of
-declarations in each file.
-
-\begin{table}[ht]
+\begin{figure}[ht]
 \centering
-\small
-\begin{tabular}{@{}L{3.0cm}L{9.2cm}@{}}
-\toprule
-Module & Principal interface \\
-\midrule
-\texttt{Basic} & projection events, states, trace pairing, closure and Born
-weight bounds \\
-\texttt{Lueders} & totalized matrix formula, typed state update, repeatability,
-composition, support, and fixed points \\
-\texttt{Partition\allowbreak Pinching} & projective partitions, bundled commutant,
-bundled linear pinching, exact range, geometry, bimodule law, and naturality \\
-\texttt{PartitionAverage} & partition span with closure, commutativity, and
-centrality; bundled averaging expectation with exact range, uniqueness, tower
-laws, statistics preservation, and classical conditioning \\
-\texttt{StateExpectation} & trace pairing bundled as a complex-linear
-functional, normalization and positivity \\
-\texttt{Robertson} & supplied-state Robertson inequality, ordinary-commutator
-identity, variance nonnegativity, and exact Pauli controls \\
-\texttt{Superselection} & complete operational quotient for partition
-pinching and cross-sector invisibility for both declared readouts \\
-\texttt{Record\allowbreak Majorization} & positive uniform independent-sign
-random-unitary representation of arbitrary partition pinching and a
-global-sign negative control \\
-\texttt{Spectral\allowbreak Entropy\allowbreak Boundary} & exact support-failure density witness and
-totalized-matrix-logarithm no-go for support-aware relative entropy \\
-\texttt{Tsirelson} & CHSH ring identity, norm theorem, Mathlib interoperability,
-and event-level matrix client \\
-\texttt{ExpectationBound} & state-expectation operator-norm bound and the
-state-level CHSH corollary \\
-\texttt{Tsirelson\allowbreak Saturation} & declared Bell witness on the
-slot-locality interface attaining $2\sqrt2$ exactly, packaged saturation
-receipt, and record-diagonal classical delimitation \\
-\texttt{Operational\allowbreak Phase\allowbreak Instrument} & ideal static
-phase-POVM/count-fit structure, conditional tomography, exact blindness
-receipts, and a synthetic non-discharge counterreceipt \\
-\texttt{Phase\allowbreak Instrument\allowbreak Determination} & coordinate
-characterization of the phase clause, run-literal state pinning, affine
-count-frequency dependence, decidable integer receipt window, and the
-minimal phase-mass receipt \\
-\texttt{Operational\allowbreak Phase\allowbreak Attainment} &
-declared-effect inhabitant of the count-fit structure with generated
-expected-frequency numerators, stored Born-fit equations, scaling consequences,
-and the receipt-window clause \\
-\bottomrule
-\end{tabular}
-\caption{Module structure of the checked development.}
-\label{tab:modules}
-\end{table}
+\resizebox{\textwidth}{!}{%
+\begin{tikzpicture}[x=1cm,y=1cm,
+  ar/.style={-{Stealth[length=2.4mm]}, line width=1.2pt, draw=ophnative},
+  ax/.style={line width=0.5pt, draw=black!45},
+  sh/.style={line width=2.6pt, draw=ophdeclared!80},
+  dt/.style={densely dashed, line width=0.45pt, draw=black!45},
+  cp/.style={font=\footnotesize, align=flush center, anchor=north},
+  tx/.style={font=\scriptsize, text=ophgrey}]
+% (a) weights
+\begin{scope}
+  \draw[ax] (-0.2,0)--(2.5,0); \draw[ax] (0,-0.2)--(0,2.1);
+  \draw[sh] (0,0)--(1.65,0); \draw[sh] (0,0)--(0,1.13);
+  \draw[dt] (1.65,1.13)--(1.65,0); \draw[dt] (1.65,1.13)--(0,1.13);
+  \draw[ar] (0,0)--(1.65,1.13);
+  \node[tx,anchor=north] at (0.85,-0.08) {shadow \(c_1\)};
+  \node[tx,anchor=south,rotate=90] at (-0.08,0.6) {shadow \(c_2\)};
+  \node[font=\footnotesize] at (1.75,1.72) {\(c_1^2+c_2^2=1\)};
+  \node[cp] at (1.1,-0.75) {(a) the weight of an answer\\is the square of a shadow};
+\end{scope}
+% (b) update
+\begin{scope}[shift={(4.25,0)}]
+  \draw[ax] (-0.2,0)--(2.5,0); \draw[ax] (0,-0.2)--(0,2.1);
+  \draw[ar,draw=ophnative!35] (0,0)--(1.65,1.13);
+  \draw[dt] (1.65,1.13)--(1.65,0);
+  \draw[sh] (0,0)--(1.65,0);
+  \draw[ar] (0,0)--(2.0,0);
+  \node[tx,anchor=north] at (1.1,-0.08) {shadow, stretched to length 1};
+  \node[cp] at (1.1,-0.75) {(b) keep the shadow;\\asked again, it repeats};
+\end{scope}
+% (c) untold answer
+\begin{scope}[shift={(8.5,0.95)}]
+  \draw[ax] (-0.2,0)--(2.5,0); \draw[ax] (0,-1.15)--(0,1.15);
+  \draw[ar] (0,0)--(1.65,0.98); \draw[ar] (0,0)--(1.65,-0.98);
+  \draw[dt] (1.65,0.98)--(1.65,-0.98);
+  \node[tx,anchor=west] at (1.72,0.72) {sign \(+\)}; \node[tx,anchor=west] at (1.72,-0.72) {sign \(-\)};
+  \node[cp] at (1.1,-1.7) {(c) an answer kept secret:\\a coin flips each shadow};
+\end{scope}
+% (d) two rooms
+\begin{scope}[shift={(13.4,0.75)}]
+  \draw[black!30,line width=0.4pt] (0,0) circle (1.25);
+  \draw[ar] (0,0)--(1.25,0) node[right,font=\scriptsize,text=ophnative] {\(a_0\)};
+  \draw[ar] (0,0)--(0,1.25) node[above,font=\scriptsize,text=ophnative] {\(a_1\)};
+  \draw[ar,draw=ophdeclared] (0,0)--(0.884,0.884) node[above right=-2pt,font=\scriptsize,text=ophdeclared] {\(b_0\)};
+  \draw[ar,draw=ophdeclared] (0,0)--(0.884,-0.884) node[below right=-2pt,font=\scriptsize,text=ophdeclared] {\(b_1\)};
+  \draw[black!55,line width=0.5pt] (0.55,0) arc (0:45:0.55);
+  \node[tx] at (0.80,0.25) {\(45^\circ\)};
+  \node[cp] at (0.1,-1.5) {(d) two rooms: the angles\\that reach \(2\sqrt2\)};
+\end{scope}
+\end{tikzpicture}}
+\caption{The rules at a glance. (a) An arrow of length one and its shadows on two
+perpendicular directions. (b) The update after answer 1. (c) If the answer is not
+told, the two signs of the second shadow are equally likely, and only the squares of
+the shadows remain. (d) Directions of the two questions in each room for the
+largest Bell correlation.}
+\label{fig:glance}
+\end{figure}
 
-Three Mathlib scopes affect compilation. \texttt{ComplexOrder} equips
-$\C$ with the partial order in which $0\le z$ means that $z$ is real and
-nonnegative. \texttt{MatrixOrder} supplies the Loewner order.
-\texttt{Matrix.Norms.L2Operator} activates the finite-matrix operator norm and
-C*-ring instances used by the matrix CHSH theorems. Without the right scope,
-Lean may report an instance problem even though the required theorem is in
-scope; Section~\ref{sec:mathlib} describes the failure modes.
+A state may also be a mixture of arrows. Matrices treat both cases at once, so the
+text uses matrices and the boxes use arrows. The chain is:
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+\item Weights of answers add up, lie between \(0\) and \(1\), and are traces
+\(\Tr(\rho E)\) against one fixed matrix \(\rho\). No other rule adds up
+(Theorem~\ref{thm:busch}). \tagLean
+\item After an answer, keep the part that gave it. The answer then repeats with
+certainty, and the state is left alone exactly when it was certain of the answer
+(Theorem~\ref{thm:update}). \tagLean
+\item No other update leaves all certain states alone (Theorem~\ref{thm:select})
+\tagLean, and finitely many tests single it out (Theorem~\ref{thm:finite-test}).
+\tagProved
+\item An answer that is not told removes exactly what undisturbing tests cannot see
+(Theorem~\ref{thm:pinching-range}), which equals an average over random signs
+(Theorem~\ref{thm:signs}). \tagLean
+\item The answers by themselves form an ordinary table of numbers with ordinary
+conditional probability (Theorem~\ref{thm:average}) \tagLean, so a notebook of
+commuting answers can be read in any order and reread with certainty
+(Corollary~\ref{cor:notebook}). \tagProved
+\item Two observers who compare answers obey the bound \(2\sqrt2\), one state
+reaches it, and notebooks obey the bound \(2\)
+(Theorems~\ref{thm:tsirelson}, \ref{thm:saturation} and~\ref{thm:records-two}).
+\tagLean
+\end{enumerate}
 
-Documentation tags classify results as \emph{algebra-only} or
-\emph{trace-dependent}. These tags do not define an import hierarchy. They
-record whether a proof uses ring, star, and norm structure alone, or also uses
-$\Tr(\rho M)$, positivity, or normalization.
+The facts are classical: the trace rule~\cite{vonneumann1932,gleason1957,busch2003},
+the update~\cite{lueders1950,buschlahti2009}, conditional
+expectations~\cite{umegaki1954,bhatia2000} and the Bell
+bounds~\cite{bell1964,chsh1969,tsirelson1980}. This paper tells them as one
+argument with complete short proofs. A statement tagged \emph{Lean} also has a
+machine-checked proof~\cite{lean4,mathlib2020} in our
+library~\cite{observerPatchHolographyRepo}. Its name there is given after the proof.
 
-\section{Projection events and the trace pairing}
+\paragraph{Why Observer Patch Holography uses these rules.}
+In that theory an observer's history is a journal whose stored pages never change,
+so the statements ``page \(m\) says \(x\)'' are commuting events, every journal is a
+notebook in the sense of Section~\ref{sec:average}, and Section~\ref{sec:chsh}
+bounds what two observers can find when they compare.
+
+\section{Weighing answers}
 \label{sec:events}
 
-The event layer proves the expected closure rules. Zero, identity, and
-$\one-P$ are events. Orthogonality is symmetric. Orthogonal sums and products
-of commuting events are events. Subevent absorption holds on both sides, and
-every event is positive semidefinite. The declaration
-\texttt{IsEvent.one\_sub\_two\_smul\_involution} proves that
-$\one-2P$ is a selfadjoint involution. The CHSH adapter in
-Section~\ref{sec:chsh} uses this result.
+\begin{intuition}
+What is a chance? A number between nothing and all, such that the chance of ``this
+or that'' is the sum of the two, and such that the chances of all possible answers
+make up the whole. The squares of the shadows do exactly this. If several
+directions count as one answer, the arrow throws a shadow on the plane they span,
+and by Pythagoras the square of that shadow is the sum of the squares on the
+single directions. So it does not matter how finely the answers are sorted.
+\end{intuition}
 
-The trace pairing is additive, homogeneous, compatible with finite sums, and
-obeys the sandwich identity
-\[
-  \Tr(P\rho P)=\Tr(\rho P)
-\]
-for idempotent $P$. Hermiticity of $\rho$ and $P$ implies that the pairing is
-real. Positivity of $\rho$ and the event property imply
-$0\le\mu_\rho(P)$ in Mathlib's order on $\C$; for a state the upper bound is
-$\mu_\rho(P)\le 1$. The order-form statements are strictly stronger than
-their real-part corollaries, and both forms are provided.
+Let \(\Mn\) be the complex \(n\times n\) matrices with \(n\ge1\), and \(X^*\) the
+conjugate transpose of \(X\). Write \(X\ge0\) when \(\ip{\psi}{X\psi}\ge0\) for
+every vector \(\psi\), and \(X\le Y\) when \(Y-X\ge0\).
+\begin{itemize}[itemsep=1pt]
+\item A \emph{state} is a matrix \(\rho\ge0\) with \(\Tr\rho=1\). An arrow
+\(\psi\) of length one gives the state \(\psi\psi^*\).
+\item An \emph{event} is a projection, \(P=P^*=P^2\). It stands for a sharp answer.
+\item An \emph{effect} is a matrix \(E\) with \(0\le E\le1\). It stands for an
+answer that a device may report with some error. Events are effects.
+\item A \emph{question} is a list of events \(P_1,\dots,P_k\) with \(P_iP_j=0\) for
+\(i\ne j\) and \(\sum_iP_i=1\).
+\end{itemize}
+The \emph{weight} of the effect \(E\) in the state \(\rho\) is \(\Tr(\rho E)\). For
+an arrow and an event it is \(\ip{\psi}{P\psi}=\norm{P\psi}^2\), the square of the
+shadow.
 
-The declaration
-\texttt{isEvent\_add\_and\_bornWeight\_add\_of\_orthogonal} returns two facts:
-the orthogonal sum is an event, and its Born weight is the sum of the two Born
-weights. The event and orthogonality hypotheses carry the first conjunct; the
-weight identity is linear and uses none of them.
+\begin{proposition}[Weights are chances]\label{prop:weights}
+For every state \(\rho\) the weight of an effect lies between \(0\) and \(1\), the
+weight of \(E+F\) is the sum of the weights of \(E\) and \(F\), and the weights of
+the answers to a question add up to \(1\). \tagLean
+\end{proposition}
 
-\subsection{From complete records to Born weights}
-
-In the companion module \texttt{OperationalBornBridge}, outside the
-fifteen-module count and scale table, a measurement context has finitely many
-complete outcomes with nonnegative weights summing to one. Its event weight
-is the sum over an outcome subset. Separately, outcome effects are positive
-matrices summing to the identity; an event effect is their sum. Neither
-definition identifies a probability with a trace.
-
-\begin{theorem}[Operational descent to the Born rule]
-Suppose implementations of the same effect have equal event weights and
-each pair of coexistent effects has an implementation as disjoint events
-of a common context. Then there
-is a unique density matrix $\rho$ such that every event with effect $E$
-has weight $\Tr(\rho E)$.
-\end{theorem}
 \begin{proof}
-Refining the pair $(E,0)$ supplies an implementation of every effect.
-Choose one such implementation for each effect. Equal-effect equivalence makes
-its weight independent of the choice. Positivity follows from the outcome
-weights, and a complete context gives weight one to the identity. For
-coexistent $E,F$, take their disjoint common implementation. The event
-union has effect $E+F$, and finite-sum additivity gives
-$v(E+F)=v(E)+v(F)$. The finite effect-valuation representation theorem
-therefore gives a unique density matrix. Effect realizability transfers
-uniqueness from the valuation to the operational representation.
+\(\Tr(\rho E)=\Tr(E^{1/2}\rho E^{1/2})\ge0\), and the same for \(1-E\) gives
+\(\Tr(\rho E)\le\Tr\rho=1\). The rest is linearity of the trace.
 \end{proof}
 
-The theorem is \texttt{operational\_record\_probabilities\_unique\_born}; its
-realizability step is
-\texttt{Operational\allowbreak Effect\allowbreak Quotient.\allowbreak realizes}. Exact
-realization of every effect needs uncountably many settings, so a finite-program
-source needs a dense-effect version of this theorem.
+\begin{theorem}[Adding up leaves one rule]\label{thm:busch}
+Let \(v\) give every effect a number in \([0,1]\), with \(v(1)=1\) and
+\(v(E+F)=v(E)+v(F)\) whenever \(E+F\) is an effect. Then there is exactly one state
+\(\rho\) with \(v(E)=\Tr(\rho E)\) for every effect \(E\). \tagLean
+\end{theorem}
 
-\texttt{OperationalBornBridge} also proves a direct obstruction: diagonal event effects cannot
-realize a non-diagonal effect, hence cannot satisfy the operational quotient
-on a matrix algebra containing one
-(\texttt{no\_operationalEffectQuotient\_of\_offDiagonal\_effect}). An explicit
-qubit projection supplies the witness
-(\texttt{diagonal\_qubit\_records\_no\_operationalEffectQuotient}). This concerns
-the direct native record-effect representation.
-A separate analytic construction supplies the binary total-two native sector,
-independent uniform seam selection, fair coins and a uniform preparation. Its
-occupation fields and positive transfer $P$, with $2I/3\leq P\leq I$, generate
-the full real matrix algebra. Scaled closed-path counts give its normalized
-positive functional $A\mapsto\operatorname{Tr}(P^L A)/\operatorname{Tr}(P^L)$,
-including a positive complex-linear extension. The linear extension meets the
-effect-valuation hypotheses on this reconstructed algebra. Its entries are
-classical endpoint probabilities divided by the return probability, every
-connected positive-definite symmetric stochastic matrix gives the same result,
-and the stochastic evolution of this construction converges to the uniform
-state without preparing this functional. Signed combinations of count statistics are not asserted to be
-single native measurement events.
+\begin{intuition}
+Could there be another rule than the squares? Suppose somebody proposes one, and
+ask only that it adds up. Cut an answer into ten equal parts. The parts share its
+weight equally, so a tenth of an answer has a tenth of the weight. A rule that adds
+and scales in this way is linear, and a linear rule on tables of numbers is fixed
+by one table of numbers. That table is the state. For a single arrow it gives the
+squares of the shadows, and for a mixture of arrows their average.
+\end{intuition}
 
-\section{L\"uders update as a partial state interface}
+\begin{proof}
+\emph{Scaling.} If \(E\le F\) are effects, then \(F-E\) is an effect and
+\(v(F)=v(E)+v(F-E)\ge v(E)\). Adding \(m\) copies of \(E/m\) gives
+\(v(E)=m\,v(E/m)\), so \(v(cE)=c\,v(E)\) for every rational \(c\in[0,1]\). For real
+\(c\) take rationals \(q\le c\le q'\). Then \(q\,v(E)\le v(cE)\le q'v(E)\), and
+letting \(q\) and \(q'\) tend to \(c\) gives \(v(cE)=c\,v(E)\).
+
+\emph{Extension.} For \(A\ge0\) choose \(t>0\) with \(A\le t\) and set
+\(v(A)=t\,v(A/t)\). By scaling the choice of \(t\) does not matter, and one \(t\)
+for \(A+B\) serves \(A\) and \(B\) as well, so \(v(A+B)=v(A)+v(B)\). Every Hermitian
+\(H\) is a difference \(A-B\) with \(A,B\ge0\). Set \(v(H)=v(A)-v(B)\). If also
+\(H=A'-B'\), then \(A+B'=A'+B\), so the value is the same. The result is a
+real-linear function on the Hermitian matrices.
+
+\emph{The matrix.} On the real vector space of Hermitian matrices \(\Tr(XY)\) is an
+inner product. So there is exactly one Hermitian \(\rho\) with \(v(H)=\Tr(\rho H)\)
+for all Hermitian \(H\). For every arrow \(\psi\),
+\(\ip{\psi}{\rho\psi}=v(\psi\psi^*)\ge0\), so \(\rho\ge0\), and
+\(\Tr\rho=v(1)=1\). The state is unique because every Hermitian matrix is a real
+combination of effects.
+\end{proof}
+
+\inlean{\lean{finite_busch_gleason}; the proposition is its converse
+\lean{isEffectValuation_born}}
+
+No continuity is assumed. The rule has to add up across different questions, and
+this is where its force lies.
+
+\begin{example}[Adding up inside each question is too little]\label{ex:cube}
+For \(n=2\) the sharp answers are \(0\), \(1\) and the events
+\(P_r=\tfrac12(1+r_xX+r_yY+r_zZ)\) for directions \(r\) in space, with the Pauli
+matrices \(X,Y,Z\). The rule \(v(P_r)=\tfrac12(1+r_z^3)\) gives every sharp question
+\(\{P_r,P_{-r}\}\) the total \(1\). It is no trace rule: \(r=(0,0,1)\) would force
+\(\rho=P_r\), whose weights are \(\tfrac12(1+r_z)\). In dimension three and higher
+sharp answers suffice, by Gleason's theorem~\cite{gleason1957}. Effects make the
+statement true in every dimension and the proof short.
+\end{example}
+
+\section{Updating after an answer}
 \label{sec:lueders}
 
-For raw matrices, the library uses the totalized formula
-\[
- \lued_P(\rho)=\mu_\rho(P)^{-1}P\rho P.
-\]
-Lean's field inverse maps zero to zero, so the formula is total and covers
-algebraic identities in the zero-weight case. Its return type is a raw matrix
-and carries no state guarantee. The typed operation is
-\[
-\begin{aligned}
-\texttt{luedersStateUpdate}:\quad&
- \texttt{StateMatrix n}\to\texttt{ProjectionEvent n}\\
- &\to(\mu_\rho(P)\ne0)\to\texttt{StateMatrix n}.
-\end{aligned}
-\]
-This operation assumes \texttt{NeZero n}. The unique $0\times0$ matrix cannot
-have unit trace, so a state-returning function must exclude that dimension.
+\begin{intuition}
+The answer came out, so the parts of the arrow along all other directions are gone.
+What is left is the shadow along the answer, and we stretch it to length one
+because something certain has weight one. Nothing is left to cut away when the same
+question comes again, so the answer repeats. An arrow that pointed along the answer
+from the start is not touched at all. This last property is the one that matters:
+an update that moves arrows which were sure of the answer does something
+extra, and that extra can be caught.
+\end{intuition}
 
-\begin{proposition}[Checked L\"uders interface]
-\label{prop:lueders}
-For a state $\rho$, event $P$, and nonzero outcome weight:
-\begin{enumerate}[(i)]
-\item the raw formula is positive semidefinite and has trace one
-(\texttt{luedersUpdate\_isState});
-\item the updated state assigns weight one to $P$
-(\texttt{bornWeight\_luedersUpdate\_self});
-\item update is an idempotent retraction
-(\texttt{luedersUpdate\_idem});
-\item updates by commuting events compose and commute
-(\texttt{luedersUpdate\_luedersUpdate\_of\_commute} and
-\texttt{luedersUpdate\_comm});
-\item when the state commutes with the event, the update is the normalized
-block restriction $\mu_\rho(P)^{-1}\rho P$
-(\texttt{luedersUpdate\_of\_commute}); and
-\item the fixed-state equivalence
-\[
-  \lued_P(\rho)=\rho \quad\Longleftrightarrow\quad \mu_\rho(P)=1
-\]
-holds without a separate nonzero-weight hypothesis
-(\texttt{luedersUpdate\_eq\_self\_iff}).
+For a state \(\rho\) and an event \(P\) with weight \(\Tr(\rho P)>0\), the
+\emph{update} of \(\rho\) after the answer \(P\) is
+\begin{equation}\label{eq:update}
+ \rho|_P=\frac{P\rho P}{\Tr(\rho P)} .
+\end{equation}
+A state \(\sigma\) is \emph{certain} of \(P\) when \(\Tr(\sigma P)=1\).
+
+\begin{lemma}[Certain states]\label{lem:certain}
+A state \(\sigma\) is certain of \(P\) exactly when \(\sigma P=P\sigma=\sigma\).
+\tagLean
+\end{lemma}
+
+\begin{proof}
+If \(\sigma P=\sigma\), then \(\Tr(\sigma P)=1\). Conversely put \(Q=1-P\), so
+\(\Tr(\sigma Q)=0\). The sum of the squared moduli of the entries of
+\(\sigma^{1/2}Q\) is \(\Tr(Q\sigma Q)=\Tr(\sigma Q)=0\). Hence
+\(\sigma^{1/2}Q=0\), so \(\sigma Q=0\), and the conjugate transpose gives
+\(Q\sigma=0\).
+\end{proof}
+
+\begin{theorem}[The rules for updating]\label{thm:update}
+Let \(\Tr(\rho P)>0\).
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item \(\rho|_P\) is a state that is certain of \(P\), and updating again with
+\(P\) changes nothing.
+\item \(\rho|_P=\rho\) exactly when \(\rho\) is certain of \(P\).
+\item Let the event \(Q\) commute with \(P\). Then
+\(\Tr(\rho|_P\,Q)=\Tr(\rho PQ)/\Tr(\rho P)\), and if this is not zero,
+\((\rho|_P)|_Q=\rho|_{PQ}=(\rho|_Q)|_P\). \tagLean
 \end{enumerate}
-\end{proposition}
+\end{theorem}
 
-The fixed-point theorem needs no nonzero-weight guard. A state fixed by a
-zero-weight totalized update would equal the zero matrix, which has the wrong
-trace. The raw function covers the zero-weight case; the state theorem
-does not carry a redundant premise.
+\begin{proof}
+(a) \(P\rho P\ge0\) and \(\Tr(P\rho P)=\Tr(\rho P)\), so \(\rho|_P\) is a state, and
+\(P\,\rho|_P\,P=\rho|_P\) has trace one. (b) If \(\rho|_P=\rho\), then \(\rho\) is
+certain by (a). If \(\rho\) is certain, Lemma~\ref{lem:certain} gives
+\(P\rho P=\rho\). (c) \(PQ\) is an event, and
+\(\Tr(P\rho PQ)=\Tr(\rho PQP)=\Tr(\rho PQ)\). This is the first formula. With it,
+\(Q\,\rho|_P\,Q\) divided by its trace is \(QP\rho PQ/\Tr(\rho PQ)\), which is
+\(\rho|_{PQ}\). Exchanging \(P\) and \(Q\) gives the last equality.
+\end{proof}
 
-The module assembles these results into a fixed-point description of
-conditioning. The set \texttt{certainStates} collects the states that assign
-weight one to $P$. Conditioning any state of nonzero weight lands in that set
-in a single step (\texttt{luedersUpdate\_mem\_certainStates}), acts on the
-set as the identity, and, among states, fixes exactly its elements.
-Conditioning on $P$ is therefore a retraction of the nonzero-weight states
-onto its own fixed-point set. The identity case rests on a support theorem,
-\texttt{mul\_eq\_self\_of\_bornWeight\_one}: a state certain of $P$ absorbs
-the event on both sides, $\sigma P=P\sigma=\sigma$. The checked proof
-compresses $\sigma$ by the complement event, whose weight vanishes; positive
-semidefiniteness forces the zero-trace compression to vanish; and the
-Cauchy--Schwarz property of the state's quadratic form eliminates
-$\sigma(\one-P)$ itself.
+\inlean{\lean{mul_eq_self_of_bornWeight_one}, \lean{luedersUpdate_isState},
+\lean{luedersUpdate_idem}, \lean{luedersUpdate_eq_self_iff},
+\lean{luedersUpdate_luedersUpdate_of_commute}}
 
-\section{Bundled arbitrary-partition pinching}
+Part (c) is the usual formula for conditional probability.
+
+\subsection{No other update leaves certain states alone}
+
+Formula (\ref{eq:update}) is one choice among many. A general device that gives the
+answer \(P\) acts on the state by an \emph{outcome map}
+\[
+ \Phi(X)=\sum_aK_aXK_a^*,\qquad \sum_aK_a^*K_a=P,
+\]
+with finitely many matrices \(K_a\). The second condition says that the answer
+appears with the weight of \(P\), because \(\Tr\Phi(\rho)=\Tr(\rho P)\). The state
+after the answer is \(\Phi(\rho)\) divided by this weight.
+
+\begin{theorem}[Only one update leaves certain states alone]\label{thm:select}
+Let \(\Phi\) be an outcome map for the event \(P\). Then \(\Phi(\sigma)=\sigma\) for
+every state \(\sigma\) certain of \(P\) if and only if \(\Phi(X)=PXP\) for all
+\(X\). \tagLean
+\end{theorem}
+
+\begin{intuition}
+Think of the device as several little machines working side by side, each with its
+own matrix. Give the device an arrow that is sure of the answer. The machines
+together must return this very arrow, and since nothing they do can cancel, each
+machine must return it up to a factor. This holds for every sure arrow. A machine
+that turns no arrow in a whole space can only stretch, and by the same factor
+everywhere. So together the machines do nothing except cut off what was not sure.
+\end{intuition}
+
+\begin{proof}
+If \(\Phi(X)=PXP\), Lemma~\ref{lem:certain} gives \(\Phi(\sigma)=\sigma\). For the
+converse let \(\psi\) be a unit vector with \(P\psi=\psi\). The state
+\(\psi\psi^*\) is certain of \(P\), so
+\(\sum_aK_a\psi\,(K_a\psi)^*=\psi\psi^*\). For \(\varphi\) perpendicular to
+\(\psi\) this gives \(\sum_a\lvert\ip{\varphi}{K_a\psi}\rvert^2=0\). So
+\(K_a\psi\) is a multiple of \(\psi\). A linear map for which every vector of a
+space is an eigenvector is a multiple of the identity there. Hence \(K_a=c_a\) on
+the range of \(P\). On vectors \(\varphi\) with \(P\varphi=0\),
+\(\sum_a\norm{K_a\varphi}^2=\ip{\varphi}{P\varphi}=0\). Together \(K_a=c_aP\), and
+\(\sum_a\lvert c_a\rvert^2=1\) if \(P\ne0\).
+\end{proof}
+
+\inlean{\lean{hasKrausFormWithEffect_and_fixesCertainStates_iff_eq_luedersOutcomeMap}}
+
+\begin{example}[A repeating answer is too little]\label{ex:swap}
+Let \(P\) have a range of dimension two and let \(U\) be a unitary matrix that
+swaps two perpendicular arrows in this range and leaves the rest alone. The
+outcome map \(X\mapsto UPXPU^*\) gives \(P\) its correct weight, and the answer
+repeats with certainty. It is a different update: an arrow that was sure of
+\(P\) comes back as another one.
+\end{example}
+
+\inlean{\lean{committed_repeatability_clause_does_not_select_lueders}}
+
+\subsection{Finitely many tests are enough}
+
+Theorem~\ref{thm:select} asks for all certain states. A laboratory can make do with
+a short list. Let \(e_1,\dots,e_n\) be perpendicular unit vectors, sort them into
+blocks \(I_1,\dots,I_k\), and let \(P_y\) project on the block \(I_y\) of size
+\(d_y\). A device for this question has matrices \(K_{ya}\) with
+\(\sum_{y,a}K_{ya}^*K_{ya}=1\), and it acts by \(\Phi_y(X)=\sum_aK_{ya}XK_{ya}^*\) when it
+shows the label \(y\). Nothing else is assumed about the device. Prepare a unit
+vector \(\psi\) from block \(y\), and call the test passed when the device shows
+\(y\) and the vector is found as \(\psi\) afterwards. The probability is
+\(\sum_a\lvert\ip{\psi}{K_{ya}\psi}\rvert^2\).
+
+\begin{theorem}[A finite test]\label{thm:finite-test}
+Test each \(e_i\), and for each block with \(d_y>1\) also the vector
+\(u_y=d_y^{-1/2}\sum_{i\in I_y}e_i\). All these tests succeed with probability one
+if and only if \(\Phi_y(X)=P_yXP_y\) for every \(y\). \tagProved
+\end{theorem}
+
+\begin{intuition}
+The tests with single directions show that the device gives each of them the correct
+label and returns it, up to a factor of its own. Could these factors differ from
+one direction to the next? Then an arrow that leans evenly on all directions of a
+block would come back bent, because its shadows would be out of step. The one
+extra test per block looks for this bend. If it finds none, all factors in the
+block are equal, and the device does nothing there except let the arrow through.
+\end{intuition}
+
+\begin{proof}
+If \(\Phi_y(X)=P_yXP_y\), every test succeeds. For the converse,
+\(\sum_{y,a}\norm{K_{ya}e_i}^2=1\), while the test on \(e_i\) in block \(y_0\) has
+probability \(\sum_a\lvert\ip{e_i}{K_{y_0a}e_i}\rvert^2\le
+\sum_a\norm{K_{y_0a}e_i}^2\le1\). If it is one, then \(K_{ya}e_i=0\) for
+\(y\ne y_0\), and \(K_{y_0a}e_i=c_{a,i}e_i\). In the same way the test on \(u_y\)
+gives \(K_{ya}u_y=c_{ya}u_y\). Comparing the coefficients of the \(e_i\) with
+\(i\in I_y\) gives \(c_{a,i}=c_{ya}\). So \(K_{ya}=c_{ya}P_y\), and
+\(\sum_a\lvert c_{ya}\rvert^2=1\).
+\end{proof}
+
+The tests of the \(e_i\) alone would miss a device that flips relative signs inside
+a block at random.
+
+\inlean{for one block,
+\lean{finite_pure_return_probabilities_select_lueders_one}}
+
+\section{An answer that is not told}
 \label{sec:pinching}
 
-A \texttt{ProjectivePartition n k} consists of projections
-$(P_i)_{i<k}$, pairwise orthogonality, and $\sum_iP_i=\one$. It induces
-\[
- \pinch_\pi(X)=\sum_iP_iXP_i,
- \qquad
- N_\pi=\{X:XP_i=P_iX\text{ for every }i\}.
-\]
-The code defines $N_\pi$ as
-\texttt{ProjectivePartition.commutant}, a
-\texttt{StarSubalgebra} defined using Mathlib's centralizer, and bundles
-$\pinch_\pi$ as \texttt{partitionPinchingLinearMap}. The membership theorem
-\texttt{mem\_commutant\_iff} reduces membership to the pointwise commutation
-equation.
+\begin{intuition}
+Someone asks the question, sees the answer and does not tell you. What can you
+say? Each answer has its update, and you mix them by their weights. The shadows
+are all there, but how they fitted together into one arrow is lost: the sign of
+one shadow against another could be plus or minus. So the result is the same as
+flipping a coin for every shadow. You can notice the loss only with a test that
+sees two shadows at once, and such a test would itself disturb the question.
+\end{intuition}
 
-The range is a block-diagonal commutant and need not be commutative. For this
-reason, we do not call it a ``classical algebra''; the classical layer is the
-span of Section~\ref{sec:average}. The library has no theorem identifying
-the span with the center of the commutant, and no rank-one
-classical-representation theorem.
-
-\begin{theorem}[Bundled retraction and exact range]
-\label{thm:pinching-range}
-For every projective partition $\pi$, the map $\pinch_\pi$ is complex linear,
-unital, positive, trace preserving, and idempotent. It lands in $N_\pi$ and
-fixes $N_\pi$ pointwise. Consequently
+Fix a question \(P_1,\dots,P_k\). Mixing the updates with their weights gives
+\(\sum_i\Tr(\rho P_i)\,\rho|_{P_i}=\sum_iP_i\rho P_i\). Define for every matrix
 \[
- \pinch_\pi(X)=X \Longleftrightarrow X\in N_\pi,
- \qquad
- \operatorname{range}(\pinch_\pi)=N_\pi
+ \pinch(X)=\sum_iP_iXP_i,\qquad
+ N=\{C\in\Mn:\ CP_i=P_iC\ \text{for all }i\}.
 \]
-where the second equality is the equality of the linear-map range and the
-underlying submodule of the bundled commutant.
+The set \(N\) contains the tests that get along with the question. It contains the
+\(P_i\) and is closed under sums, products and conjugate transposes. In a basis
+sorted by the answers, \(\pinch(X)\) keeps the diagonal blocks of \(X\) and \(N\)
+consists of the block-diagonal matrices (Figure~\ref{fig:blocks}). The map
+\(\pinch\) is called \emph{pinching}.
+
+\begin{theorem}[What an untold answer leaves]\label{thm:pinching-range}
+For every question:
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item \(\pinch\) is linear, sends states to states, and \(\pinch(X)=X\) exactly for
+\(X\in N\). Its range is \(N\).
+\item For every \(X\), the matrix \(\pinch(X)\) is the only \(Y\in N\) with
+\(\Tr(YC)=\Tr(XC)\) for all \(C\in N\). So two states agree on all tests in \(N\)
+exactly when their pinchings are equal.
+\item \(\Tr(X^*X)=\Tr(\pinch(X)^*\pinch(X))+
+\Tr\bigl((X-\pinch(X))^*(X-\pinch(X))\bigr)\).
+\item If the event \(P\) is in \(N\) and \(\Tr(\rho P)>0\), then
+\(\pinch(\rho|_P)=\pinch(\rho)|_P\). \tagLean
+\end{enumerate}
 \end{theorem}
 
-{\raggedright
-The corresponding declarations are
-\texttt{partitionPinching\_unital},
-\texttt{partitionPinching\_posSemidef},
-\texttt{trace\_partitionPinching},
-\texttt{partitionPinching\_idem},
-\texttt{partitionPinching\_eq\_self\_iff\_mem\_commutant}, and
-\texttt{range\_partitionPinchingLinearMap}. State preservation is exposed by
-\texttt{partitionPinching\_isState}.\par}
+\begin{intuition}
+Sort the state into blocks, one for each pair of answers. A test that gets along with
+the question consists of blocks on the diagonal alone. It meets the diagonal blocks of the
+state and never what stands between two answers. So everything between the blocks can be
+erased and no such test notices. Nothing more can be erased, because each diagonal
+block can itself be turned into such a test, and a block that gives zero even
+against itself is empty.
+\end{intuition}
 
+\begin{proof}
+(a) \(P_j\pinch(X)=P_jXP_j=\pinch(X)P_j\), so \(\pinch(X)\in N\). If \(X\in N\),
+then \(\pinch(X)=\sum_iXP_iP_i=X\). Each \(P_i\rho P_i\ge0\), and
+\(\Tr\pinch(\rho)=\sum_i\Tr(\rho P_i)=1\).
+(b) For \(C\in N\), \(\Tr(P_iXP_iC)=\Tr(XP_iCP_i)=\Tr(XCP_i)\), and the sum over
+\(i\) is \(\Tr(XC)\). If \(Y\in N\) has the same traces, then \(D=Y-\pinch(X)\) and
+\(D^*\) are in \(N\), so \(\Tr(DD^*)=0\) and \(D=0\).
+(c) Put \(R=X-\pinch(X)\). By (b) with \(C=\pinch(X)^*\), \(\Tr(R\,\pinch(X)^*)=0\).
+So the mixed terms in \(\Tr\bigl((\pinch(X)+R)^*(\pinch(X)+R)\bigr)\) vanish.
+(d) \(P\) commutes with all \(P_i\), so \(\pinch(P\rho P)=P\pinch(\rho)P\). By (b)
+both sides are divided by the same weight.
+\end{proof}
 
-\begin{theorem}[Bimodule and Hilbert--Schmidt structure]
-\label{thm:pinching-geometry}
-If $A,B\in N_\pi$, then
-\[
- \pinch_\pi(AXB)=A\pinch_\pi(X)B.
-\]
-Pinching is also selfadjoint for the trace pairing and satisfies the
-Pythagorean identity
-\[
- \Tr(X^*X)=
- \Tr(\pinch_\pi(X)^*\pinch_\pi(X))+
- \Tr((X-\pinch_\pi(X))^*(X-\pinch_\pi(X))),
-\]
-and hence contracts the squared Hilbert--Schmidt quantity. A
-commutant-valued complex-linear map with the same trace pairings against every
-commutant element equals
-\texttt{partitionPinching\allowbreak LinearMap}.
+Part (c) is Pythagoras again: \(\pinch(X)\) is the shadow of \(X\) on \(N\), the
+element of \(N\) closest to \(X\). Part (d) says that it does
+not matter whether the silent question comes before or after an answer that gets
+along with it.
+
+\inlean{\lean{range_partitionPinchingLinearMap},
+\lean{partitionPinching_eq_self_iff_mem_commutant},
+\lean{partitionOperationallyEquivalent_iff_pinching_eq},
+\lean{trace_partitionPinching_pythagoras},
+\lean{partitionPinching_luedersUpdate}}
+
+\begin{theorem}[A coin for every answer]\label{thm:signs}
+For signs \(s=(s_1,\dots,s_k)\) let \(U_s=\sum_is_iP_i\). Each \(U_s\) is unitary,
+and the average over all choices of signs is pinching:
+\(2^{-k}\sum_sU_s\,X\,U_s^*=\pinch(X)\). \tagLean
 \end{theorem}
 
-{\raggedright
-The corresponding declarations are
-\texttt{partitionPinching\_bimodule},
-\texttt{trace\_conjTranspose\_partitionPinching\_mul},
-\texttt{trace\_partitionPinching\_pythagoras},
-\texttt{trace\_partitionPinching\_contraction},
-\texttt{trace\_partitionPinching\_mul\_commutant}, and
-\texttt{partitionPinchingLinearMap\_unique}. Together they make the map a
-positive, unital, trace-preserving linear projection with a bimodule law and
-a trace-duality characterization; these are the identities that
-characterize the trace-preserving conditional expectation onto a subalgebra
-in the operator-algebra literature \cite{umegaki1954,takesaki1972}. The
-library proves the identities directly for this map. This core module does
-not instantiate an operator-algebra conditional-expectation interface. The
-companion \texttt{Dynamics.ChoiCPTP} separately proves its custom
-finite-matrix \texttt{IsCPTP} predicate from the same Kraus and trace
-identities.\par}
+\begin{proof}
+\(U_s^*=U_s\) and \(U_s^2=\sum_is_i^2P_i=1\). The left side is
+\(\sum_{i,j}m_{ij}P_iXP_j\), where \(m_{ij}\) is the average of \(s_is_j\) over all
+signs. It is \(1\) for \(i=j\) and \(0\) otherwise.
+\end{proof}
 
+So an untold answer and a random unitary kick are the same thing for everyone who
+has only the state.
 
-\subsection{L\"uders naturality}
+\inlean{\lean{recordSignAverage_eq_partitionPinching}}
 
-If $P\in N_\pi$, compression commutes with pinching. After normalization,
-trace preservation against commutant elements gives
-\[
- \pinch_\pi(\lued_P(\rho))=
- \lued_P(\pinch_\pi(\rho)).
-\]
-The raw formula is
-\texttt{partitionPinching\_luedersUpdate}. The theorem
-\texttt{partitionPinching\_luedersStateUpdate} states the same naturality for
-\texttt{StateMatrix n} and \texttt{ProjectionEvent n}: the input and output
-are states, and the nonzero-weight proof is transported by
-\texttt{bornWeight\_partitionPinching}. This checks the same operation through
-the bundled state and event interfaces.
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=0.52cm,y=0.52cm, cp/.style={font=\footnotesize, align=flush center, anchor=north}]
+\newcommand{\cell}[4]{\fill[#1!#2] (#4,-#3) rectangle ++(1,-1);}
+% rho
+\begin{scope}
+\foreach \i/\vi in {0/9,1/5,2/7,3/8,4/4,5/6} {\foreach \j/\vj in {0/9,1/5,2/7,3/8,4/4,5/6} {
+  \pgfmathtruncatemacro{\q}{\vi*\vj} \cell{ophnative}{\q}{\i}{\j}}}
+\draw[black!60,line width=0.6pt] (0,0) rectangle (6,-6);
+\draw[black!45,densely dashed,line width=0.4pt] (3,0)--(3,-6) (5,0)--(5,-6) (0,-3)--(6,-3) (0,-5)--(6,-5);
+\node[cp] at (3,-6.3) {\(\rho\)\\the state};
+\end{scope}
+\draw[oph arrow] (6.8,-3)--(9.2,-3) node[midway,above,font=\footnotesize] {\(\pinch\)} node[midway,below,font=\scriptsize,text=ophgrey] {not told};
+% pinched
+\begin{scope}[shift={(10,0)}]
+\foreach \i/\vi/\b in {0/9/0,1/5/0,2/7/0,3/8/1,4/4/1,5/6/2} {\foreach \j/\vj/\c in {0/9/0,1/5/0,2/7/0,3/8/1,4/4/1,5/6/2} {
+  \ifnum\b=\c \pgfmathtruncatemacro{\q}{\vi*\vj} \cell{ophnative}{\q}{\i}{\j}\fi}}
+\draw[black!60,line width=0.6pt] (0,0) rectangle (6,-6);
+\draw[black!45,densely dashed,line width=0.4pt] (3,0)--(3,-6) (5,0)--(5,-6) (0,-3)--(6,-3) (0,-5)--(6,-5);
+\node[cp] at (3,-6.3) {\(\pinch(\rho)\)\\what undisturbing tests see};
+\end{scope}
+\draw[oph arrow] (16.8,-3)--(19.2,-3) node[midway,above,font=\footnotesize] {\(\avg\)} node[midway,below,font=\scriptsize,text=ophgrey] {answers only};
+% averaged
+\begin{scope}[shift={(20,0)}]
+\foreach \i/\q in {0/52,1/52,2/52,3/40,4/40,5/36} {\cell{ophdeclared}{\q}{\i}{\i}}
+\draw[black!60,line width=0.6pt] (0,0) rectangle (6,-6);
+\draw[black!45,densely dashed,line width=0.4pt] (3,0)--(3,-6) (5,0)--(5,-6) (0,-3)--(6,-3) (0,-5)--(6,-5);
+\node[cp] at (3,-6.3) {\(\avg(\rho)\)\\one weight per answer};
+\end{scope}
+\end{tikzpicture}
+\caption{A state on six dimensions and a question with three answers of dimension
+\(3\), \(2\) and \(1\). Darker cells are larger entries. Pinching erases everything
+that links two answers. Averaging then keeps one number for each answer, its weight,
+spread evenly over the block. Both steps leave the weights of the answers as they
+are.}
+\label{fig:blocks}
+\end{figure}
 
-\section{Random-unitary pinching and the entropy support boundary}
-\label{sec:spectral-boundary}
-
-The support-aware majorization precursor has an exact finite representation. For
-each sign assignment \(s:\{0,\ldots,k-1\}\to\{\pm1\}\), set
-\[
- U_s=\sum_i s(i)P_i .
-\]
-Orthogonality and completeness make every \(U_s\) a selfadjoint unitary. The
-independent sign characters obey
-\(\sum_s s(i)s(j)=2^k\delta_{ij}\), hence
-\[
- \frac1{2^k}\sum_s U_s X U_s^*=\sum_iP_iXP_i=\pinch_\pi(X).
-\]
-The real weights are strictly positive and sum to one, so this is a literal
-random-unitary representation. A two-coordinate control proves that replacing
-the independent sign family by only the global pair \(\{I,-I\}\) leaves an
-off-diagonal matrix unchanged and is not pinching. These statements are
-checked in \texttt{RecordMajorization}. They are an algebraic precursor;
-they do not prove spectral majorization or entropy monotonicity.
-
-The support layer cannot be bypassed by totalizing the logarithm. In Lean,
-\(\log 0=0\); continuous functional calculus therefore sends the logarithm
-of every projection to the zero matrix, since a projection's spectrum lies
-in \(\{0,1\}\). Consequently the raw finite expression
-\[
- \operatorname{Re}\Tr\!\left[\rho(\log\rho-\log\sigma)\right]
-\]
-is zero for the two orthogonal rank-one coordinate projections. Both are
-density matrices, but the first support is not contained in the second.
-Thus any extended-real divergence that returns \(+\infty\) on support failure
-cannot equal this totalized raw formula. The density, support, zero-value, and
-inequivalence receipts are checked in
-\texttt{SpectralEntropyBoundary}.
-
-This is a fail-closed architectural result, not a no-go for Umegaki entropy.
-A complete continuation must define the support-aware extended divergence and
-then prove the pinching relative-entropy Pythagorean identity, spectral
-majorization, constrained maximum-entropy formula, and the two-level
-publicization information chain.
-
-\section{Averaging on the partition span}
+\section{Answers as entries in a notebook}
 \label{sec:average}
 
-The same partition carries a second canonical expectation. The
-\emph{partition span}
-\[
- D_\pi=\operatorname{span}\{P_i\}
-\]
-is bundled as \texttt{ProjectivePartition.span}. Its closure package is
-proved by span induction.
+\begin{intuition}
+Suppose only the answers were written down and everything else is lost. Then there
+is one number for each answer, and nothing quantum about them: numbers in a table
+can be added, multiplied and compared in any order. Learning an entry means
+crossing out the rows that disagree with it, which is ordinary conditional
+probability. Crossing out twice is the same as once, and the order of crossing out
+does not matter. So a notebook can be reread by anybody, at any time, in any order,
+and it always says the same.
+\end{intuition}
 
-\begin{proposition}[The commutative layer]
-\label{prop:span}
-$D_\pi$ contains every projector and the identity, and is closed under
-multiplication and conjugate transposition
-(\texttt{proj\_mem\_span}, \texttt{one\_mem\_span},
-\texttt{mul\_mem\_span}, \texttt{conjTranspose\_mem\_span}). It is
-commutative (\texttt{span\_mul\_comm}). It is contained in the commutant
-(\texttt{span\_le\_commutant}), and every element of $D_\pi$ commutes with
-every element of $N_\pi$
-(\texttt{mul\_comm\_of\_mem\_span\_of\_mem\_commutant}): the span lies in the
-center of the commutant.
+The matrices that can be computed from the answer are
+\[
+ D=\Bigl\{\textstyle\sum_if(i)P_i:\ f(i)\in\C\Bigr\}\ \subseteq\ N .
+\]
+Leave out events \(P_i=0\), which never happen.
+
+\begin{proposition}[Records are ordinary numbers]\label{prop:span}
+The map \(f\mapsto\sum_if(i)P_i\) is a one-to-one match between functions on the
+set of answers and \(D\). Sums, products and complex conjugates of functions go to
+sums, products and conjugate transposes of matrices. All elements of \(D\) commute
+with each other and with all of \(N\). \tagLean
 \end{proposition}
 
-Only the inclusion into the center is used here. The reverse inclusion is not
-part of this module's API; zero projectors are removed in the separate active-label
-coordinate equivalence. The averaging map is
+\begin{proof}
+\(P_iP_j=0\) for \(i\ne j\) and \(P_i^2=P_i=P_i^*\) give the rules. If
+\(\sum_if(i)P_i=0\), multiplying by \(P_j\) gives \(f(j)P_j=0\) and \(f(j)=0\).
+Elements of \(N\) commute with each \(P_i\).
+\end{proof}
+
+Keeping only the weights of the answers is the map
 \[
- \avg_\pi(X)=\sum_i\frac{\Tr(XP_i)}{\Tr(P_i)}\,P_i,
-\]
-bundled as \texttt{partitionAverageLinearMap}. Lean's zero-totalized inverse
-makes the terms of zero projectors vanish, so no nonzero-block hypothesis
-appears anywhere in the module: a zero projector contributes zero to both
-sides of every identity below.
-
-\begin{theorem}[Averaging expectation and exact range]
-\label{thm:average}
-For every projective partition $\pi$, the map $\avg_\pi$ is complex linear,
-unital, positive, trace preserving, and idempotent. It lands in $D_\pi$,
-fixes $D_\pi$ pointwise, and
-\[
- \avg_\pi(X)=X \Longleftrightarrow X\in D_\pi,
- \qquad
- \operatorname{range}(\avg_\pi)=D_\pi.
-\]
-Against every $C\in D_\pi$ the average is invisible to the trace pairing,
-$\Tr(\avg_\pi(X)\,C)=\Tr(XC)$, and any $D_\pi$-valued complex-linear map with
-this property equals the bundled average.
-\end{theorem}
-
-{\raggedright
-The corresponding declarations are
-\texttt{partitionAverage\_unital},
-\texttt{partitionAverage\_posSemidef},
-\texttt{trace\_partitionAverage},
-\texttt{partitionAverage\_idem},
-\texttt{partitionAverage\_eq\_self\_iff\_mem\_span},
-\texttt{range\_partitionAverageLinearMap},
-\texttt{trace\_partitionAverage\_mul\_of\_mem}, and
-\texttt{partitionAverageLinearMap\_unique}; state preservation is
-\texttt{partitionAverage\_isState}. The uniqueness proof mirrors the pinching
-case: the difference lies in the star-closed span, is trace-orthogonal to its
-own conjugate transpose, and vanishes by faithfulness of the trace.\par}
-
-
-\begin{theorem}[Two-level structure]
-\label{thm:two-level}
-The two expectations compose as a tower,
-\[
- \avg_\pi\circ\pinch_\pi=\avg_\pi=\pinch_\pi\circ\avg_\pi ,
-\]
-(\texttt{partitionAverage\_partitionPinching},
-\texttt{partitionPinching\_partitionAverage}). The average preserves the
-Born statistics of the partition,
-$\mu_{\avg_\pi(\rho)}(P_j)=\mu_\rho(P_j)$ for every $j$
-(\texttt{bornWeight\_partitionAverage}). For a partition member $P_j$ of
-nonzero weight, averaging commutes with L\"uders conditioning, and both
-composites collapse to the normalized projector:
-\[
- \avg_\pi(\lued_{P_j}(\rho))
- =\lued_{P_j}(\avg_\pi(\rho))
- =\Tr(P_j)^{-1}\,P_j
-\]
-(\texttt{partitionAverage\_luedersUpdate},
-\texttt{partitionAverage\_luedersUpdate\_proj},
-\texttt{luedersUpdate\_partitionAverage\_proj}).
-\end{theorem}
-
-The collapse identity is the finite-matrix form of classical conditioning:
-on the commutative layer, conditioning on an observed partition member
-replaces the averaged state by the indicator of that member, normalized. The
-identity is stated for raw matrices; the only hypothesis is the nonzero
-outcome weight.
-
-The same partition also gives an exact operational quotient. Two matrices
-$X$ and $Y$ are declared equivalent when
-
-\[
- \Tr(XC)=\Tr(YC)
- \qquad\text{for every }C\text{ commuting with all }P_i.
+ \avg(X)=\sum_i\frac{\Tr(XP_i)}{\Tr(P_i)}\,P_i .
 \]
 
-\begin{theorem}[Complete partition quotient]
-\label{thm:partition-operational-quotient}
-For every finite projective partition,
-\[
- \bigl(\forall C\in N_\pi:\Tr(XC)=\Tr(YC)\bigr)
- \quad\Longleftrightarrow\quad
- \pinch_\pi(X)=\pinch_\pi(Y).
-\]
-Consequently, every matrix $D$ with $\pinch_\pi(D)=0$ is invisible to all
-trace tests from the sector-preserving commutant. In particular, each cross-sector corner
-$P_iDP_j$ with $i\ne j$ lies in that kernel.
+\begin{theorem}[Only the answers]\label{thm:average}
+For every question:
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item \(\avg\) is linear, sends states to states, and \(\avg(X)=X\) exactly for
+\(X\in D\). The matrix \(\avg(X)\) is the only \(Y\in D\) with
+\(\Tr(YC)=\Tr(XC)\) for all \(C\in D\).
+\item \(\avg(\pinch(X))=\avg(X)=\pinch(\avg(X))\).
+\item \(\rho\) and \(\avg(\rho)\) give every answer the same weight, and after the
+answer \(P_j\) one has \(\avg(\rho|_{P_j})=\avg(\rho)|_{P_j}=P_j/\Tr P_j\).
+\tagLean
+\end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Trace duality gives the forward statistics of the pinched matrices. For the
-converse, apply the uniqueness theorem for the commutant-valued trace-dual
-projection. The cross-sector statement follows from orthogonality of the
-partition projectors. The complete equivalence, kernel, and corner statements
-are machine-checked in \texttt{Superselection}.
+(a) The coefficients of \(\avg(\rho)\) are nonnegative, and
+\(\Tr\avg(\rho)=\sum_i\Tr(\rho P_i)=1\). On \(X=\sum_if(i)P_i\) the coefficient of
+\(P_i\) is \(f(i)\), so \(\avg\) fixes \(D\), and its values lie in \(D\). For
+\(C=P_j\), \(\Tr(\avg(X)P_j)=\Tr(XP_j)\), and the \(P_j\) span \(D\). Uniqueness
+follows as in Theorem~\ref{thm:pinching-range}(b), since \(D\) is closed under
+differences and conjugate transposes.
+(b) \(\Tr(\pinch(X)P_i)=\Tr(XP_i)\), which gives the first equality. The second
+holds because \(\avg(X)\in D\subseteq N\).
+(c) The first statement is (a) with \(C=P_j\). Since
+\(\Tr(\rho|_{P_j}P_i)\) is \(1\) for \(i=j\) and \(0\) otherwise,
+\(\avg(\rho|_{P_j})=P_j/\Tr P_j\). And \(P_j\avg(\rho)P_j\) is a multiple of
+\(P_j\), so its normalized form is the same.
 \end{proof}
 
-The theorem is relative to a supplied partition. It neither constructs a
-physical sector decomposition nor identifies the commutant with a laboratory
-readout algebra.
+\inlean{\lean{publicRecordFunctionEquiv},
+\lean{partitionAverageLinearMap_unique},
+\lean{partitionAverage_partitionPinching}, \lean{bornWeight_partitionAverage},
+\lean{partitionAverage_luedersUpdate}}
 
-For every supplied projective partition, averaging maps surjectively onto the
-commutative partition-span algebra. It factors through block pinching, and
-every value commutes with the partition commutant. A one-block rank-two
-control keeps the maps distinct: pinching retains a within-block coherence
-which averaging removes. The finite matter interface bundles the same map as
-a typed public-record adaptor. These statements are machine-checked in
-the companion module \texttt{B10EdgeCenterAction} of the screen library. The interface adds no edge object,
-edge-to-partition identification, source selection, or physical detector
-interpretation to the event-algebra theorems.
+In words, (c) says: on the level of answers,
+learning \(P_j\) replaces the table of weights by the table that is certain of
+\(j\).
 
-\section{The bundled state expectation}
-\label{sec:functional}
-
-For a matrix $\rho$, \texttt{stateExpectationLinearMap rho} bundles
-$M\mapsto\Tr(\rho M)$ as a complex-linear functional. If $\rho$ is a state it
-maps identity to one. If $\rho$ and $M$ are positive semidefinite, then the
-expectation is nonnegative. The proof of
-\texttt{expectation\_nonneg} uses a finite spectral decomposition of $M$,
-cycles the trace, and reduces the result to a sum of products of nonnegative
-diagonal entries; Section~\ref{sec:mathlib} explains why this elementary
-route was chosen. Additivity and homogeneity come from the bundled
-\texttt{LinearMap} interface and are not repeated as pointwise lemmas.
-
-\section{Finite-state Robertson uncertainty}
-\label{sec:robertson}
-
-Let $\rho$ be a supplied density matrix and let $A$ and $B$ be supplied
-Hermitian matrices. Write
-\[
- A_0=A-\Tr(\rho A)\one,
- \qquad
- B_0=B-\Tr(\rho B)\one,
-\]
-and define
-\[
- (\Delta_\rho A)^2=\Re\Tr(\rho A_0^2),
- \qquad
- c_\rho(A,B)=2\Im\Tr(\rho A_0B_0).
-\]
-Hermiticity makes both subtracted expectations real. The positive matrix
-$\rho$ induces the seminormed pairing
-\[
- \langle X,Y\rangle_\rho=\Tr(Y\rho X^*).
-\]
-It may be degenerate when $\rho$ is not faithful, which is why the formal
-proof uses Mathlib's positive-semidefinite matrix seminorm rather than
-silently assuming a positive-definite state.
-
-\begin{theorem}[Supplied-state Robertson inequality]
-\label{thm:finite-robertson}
-For every supplied finite state and pair of Hermitian observables,
-\[
- \frac{c_\rho(A,B)^2}{4}
- \le (\Delta_\rho A)^2(\Delta_\rho B)^2.
-\]
-The same finite pairing also gives
-\[
- \bigl(c_\rho(A,B):\mathbb C\bigr)=
- -i\Tr\bigl(\rho(AB-BA)\bigr).
-\]
-In particular, the ordinary-commutator form is
-\[
- \frac{\left|\Tr\bigl(\rho(AB-BA)\bigr)\right|^2}{4}
- \le (\Delta_\rho A)^2(\Delta_\rho B)^2.
-\]
-A zero variance on either side therefore forces the commutator readout to
-vanish.
-\end{theorem}
+\begin{corollary}[Reading a notebook]\label{cor:notebook}
+Let \(C_1,\dots,C_m\) be events that commute with each other, the entries of a
+notebook. For a list \(x=(x_1,\dots,x_m)\) of yes and no put
+\(C^x=C_1^{x_1}\cdots C_m^{x_m}\), where \(C_j^{\text{yes}}=C_j\) and
+\(C_j^{\text{no}}=1-C_j\).
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item The \(C^x\) form a question. Reading the entries one after the other gives
+\(x\) with probability \(p(x)=\Tr(\rho\,C^x)\), in every order of reading.
+\item After a complete reading with result \(x\), the state is certain of every
+\(C_j^{x_j}\). Every entry, reread any number of times and in any order, gives the
+same answer with probability one.
+\item If another reader goes through the notebook first and does not tell, \(p\) is
+unchanged. \tagProved
+\end{enumerate}
+\end{corollary}
 
 \begin{proof}
-Cauchy--Schwarz bounds the squared modulus of
-$\langle A_0,B_0\rangle_\rho$. Its imaginary part is no larger. Trace
-cyclicity identifies the pairing with $\Tr(\rho A_0B_0)$, and scalar centring
-does not change the commutator. The complex identity, the centered reduction,
-and the ordinary-commutator inequality are machine-checked in
-\texttt{Robertson}.
+(a) The \(C^x\) are products of commuting events, so they are events. Two different
+lists differ at some \(j\), and \(C_j(1-C_j)=0\). The sum over all lists is
+\(\prod_j(C_j+1-C_j)=1\). By Theorem~\ref{thm:update}(c), applied step by step, the
+probabilities multiply to \(\Tr(\rho C^x)\) in every order, and the final state is
+\(\rho|_{C^x}\).
+(b) \(C^xC_j^{x_j}=C^x\), so \(\rho|_{C^x}\) is certain of \(C_j^{x_j}\). By
+Theorem~\ref{thm:update}(b) rereading changes nothing, so all later rereadings give
+the same.
+(c) The \(C^x\) are elements of \(D\subseteq N\) for the question that they form, so by
+Theorem~\ref{thm:pinching-range}(b) pinching leaves \(\Tr(\rho C^x)\) as it is.
 \end{proof}
 
-The exact two-level control uses $\rho=|{+z}\rangle\langle{+z}|$.
-Pauli $X$ and $Y$ do not commute, have unit variance, and saturate the bound
-with $c_\rho(X,Y)=2$. Pauli $Z$ and $X$ also do not commute, while $Z$ has
-zero variance and the state commutator readout vanishes. The theorem is an
-uncertainty statement for supplied finite inputs. It selects no state,
-observable, Hamiltonian, or physical instrument.
+\begin{example}[Entries that do not commute]\label{ex:noncommute}
+Take \(n=2\), the arrow \(e_1\), the event \(P\) of the direction \(e_1\) and the
+event \(Q\) of the direction \((e_1+e_2)/\sqrt2\). The state is certain of \(P\).
+Ask \(Q\). Whatever comes out, the arrow then points at \(45^\circ\) to \(e_1\), and
+\(P\) has weight \(\tfrac12\). The certainty is gone. Rereading with certainty is a
+property of commuting entries.
+\end{example}
 
-\section{CHSH interoperability as a client}
+\section{Two observers compare}
 \label{sec:chsh}
 
-For selfadjoint involutions $a_0,a_1,b_0,b_1$ with cross commutation, set
+\begin{intuition}
+Two friends sit in separate rooms. Each can ask one of two questions and gets plus
+or minus one. They score the products of their answers, with a minus for the pair
+(second, second). Suppose all four answers are written down beforehand. Bob's two
+answers are either equal or opposite. If equal, the terms with Ann's second question
+cancel; if opposite, the terms with her first question cancel. So the score is at
+most two. For arrows no such list exists, and neighbouring questions at
+\(45^\circ\) give four equal shadows that together make \(2\sqrt2\).
+\end{intuition}
+
+Ann has two questions and Bob has two, each with answers \(+1\) and \(-1\). Write
+them as matrices \(a_0,a_1,b_0,b_1\) that are Hermitian with square \(1\), so
+\(a=1-2P\) for the event \(P\) of the answer \(-1\). The rooms are separate:
+every \(a_x\) commutes with every \(b_y\). The score is
 \[
- S=a_0b_0+a_0b_1+a_1b_0-a_1b_1.
+ \Tr(\rho S),\qquad S=a_0b_0+a_0b_1+a_1b_0-a_1b_1 .
 \]
-The development first proves, in a bare ring,
-\[
- S^2=4\one-(a_0a_1-a_1a_0)(b_0b_1-b_1b_0)
-\]
-(\texttt{chsh\_mul\_self}). In a nontrivial unital C*-ring this yields the
-operator-norm bound $\norm{S}\le2\sqrt2$
-(\texttt{tsirelson\_bound}), the norm form of Tsirelson's inequality
-\cite{tsirelson1980} for the CHSH combination \cite{chsh1969}. The analytic
-half is short: selfadjoint involutions have norm one by the C*-identity
-(\texttt{norm\_eq\_one\_of\_selfAdjoint\_involution}), commutators of
-norm-one elements have norm at most two
-(\texttt{norm\_commutator\_le\_two}), and the square identity converts these
-bounds into $\norm{S}^2\le8$. The precise Mathlib structure is a
-\texttt{NormedRing}, \texttt{StarRing}, \texttt{CStarRing}, and
-\texttt{Nontrivial}. The result is stated for a unital C*-ring.
 
-The theorem \texttt{tsirelson\_bound\_of\_isCHSHTuple} accepts Mathlib's
-\texttt{IsCHSHTuple}. The matrix instantiation,
-\texttt{matrix\_tsirelson\_bound}, activates Mathlib's scoped operator
-norm. The declaration \texttt{matrix\_tsirelson\_bound\_of\_events} accepts four
-projection events plus the four cross-commutation equations, constructs the
-dichotomic observables $\one-2P$, and returns the norm bound. This gives the
-event layer a compiled path into the CHSH theorem.
-
-Mathlib's \texttt{tsirelson\_inequality} is an order inequality in a
-star-ordered real algebra \cite{mathlibCHSH2026}. The theorems in this
-artifact are an operator-norm bound, its state-level corollary below, and
-the exact equality witness of Section~\ref{subsec:saturation}.
-
-\subsection{The state-level corollary}
-\label{subsec:statechsh}
-
-The bridge from norms to states is the checked bound
-\[
- \lvert\Tr(\rho M)\rvert\le\norm{M}
-\]
-for every state $\rho$ and observable $M$
-(\texttt{norm\_expectation\_le\_l2\_opNorm}). The proof diagonalizes the
-state, cycles the trace to $\Tr\!\bigl(D\,(V^*MV)\bigr)$, dominates every
-diagonal entry of the conjugated observable by the operator norm
-(\texttt{norm\_diag\_entry\_le\_l2\_opNorm}, by testing against a standard
-basis vector), uses that unitary conjugation does not increase the norm
-(\texttt{norm\_eq\_one\_of\_mem\_unitaryGroup} with submultiplicativity), and
-sums the nonnegative eigenvalues to one. Composing with the event-level norm
-bound gives the state-level CHSH corollary
-(\texttt{matrix\_state\_tsirelson\_bound\_of\_events}): for a state and four
-projection events with cross-party commutation,
-\[
- \bigl\lvert\Tr(\rho S)\bigr\rvert\le2\sqrt2
-\]
-for the CHSH combination $S$ of the dichotomic observables $\one-2P$. The
-pairing $\Tr(\rho S)$ is real by \texttt{star\_bornWeight}, since $S$ is
-selfadjoint, so the modulus bound is a two-sided real bound.
-Section~\ref{subsec:saturation} exhibits a declared witness attaining the
-bound.
-
-\subsection{Exact saturation on the slot-locality interface}
-\label{subsec:saturation}
-
-The module \texttt{TsirelsonSaturation} supplies the attainment
-witness. Its carrier objects come from the wider library. A supplied
-bipartite slot split of the record algebra, committed as the interface
-\texttt{SlotLocalityInterface}, which carries a norm-form Tsirelson bound
-through the theorem \texttt{slot\_locality\_receipts}. The module inhabits
-that interface at two-dimensional slots with the singleton identity Kraus
-family (\texttt{bellSlotInterface}). The declared state is the normalized
-maximally entangled state on the four-dimensional product carrier,
-transported to $\mathrm{Fin}\,4$ along a fixed index equivalence so that
-the typed state and expectation vocabulary of
-Sections~\ref{sec:setting} and \ref{sec:functional} applies
-(\texttt{bellState\_isState}). The four declared events are the spectral
-projections of the two Pauli directions on the left slot and of the two
-quarter-rotated directions on the right slot; each carries a checked event
-certificate, and the four cross-party commutations are checked on the
-product carrier.
-
-\begin{theorem}[Exact Tsirelson saturation]
-\label{thm:saturation}
-The CHSH expectation of the declared state $\rho_{\mathrm{Bell}}$ against
-the combination $S$ of the dichotomic observables $\one-2P$ of the four
-declared events equals the upper bound exactly:
-\[
- \Tr(\rho_{\mathrm{Bell}}\,S)=2\sqrt2 .
-\]
+\begin{theorem}[The quantum bound]\label{thm:tsirelson}
+\(\lvert\Tr(\rho S)\rvert\le2\sqrt2\) for every state \(\rho\). \tagLean
 \end{theorem}
 
-The equality is \texttt{chsh\_saturation}; its modulus form is
-\texttt{chsh\_saturation\_norm}. The packaged statement,
-\texttt{tsirelson\_saturation\_receipt}, is one conjunction over one
-witness: the committed norm bound of the interface cited at the witness,
-the state-level bound of Section~\ref{subsec:statechsh}
-(\texttt{matrix\_state\_tsirelson\_bound\_of\_events}) cited at the four
-events for every state on the carrier, the state certificate with the
-exact attainment in value and in modulus, and the identification of the
-attaining observable with the slot-lifted CHSH operator of the interface
-witness (\texttt{toFour\_chshProd\_eq}). The two upper bounds are cited
-from the committed theorems, not re-proved.
+\begin{intuition}
+Square the score. Every question squares to one, so four ones come out, and the
+only thing left is a product of two failures: how much Ann's questions refuse to
+commute, times how much Bob's do. Each failure is at most two. So the square is at
+most eight. If either friend has questions that commute, this term is gone and the
+bound falls back to two. The extra correlation is paid for in both rooms.
+\end{intuition}
 
-The boundary is declared data. The saturating state and the four events
-are declarations of the module; no theorem produces them from committed
-source runs, and the module constructs no physical regions, spacelike
-separation, or observer instruments. Identification of the supplied finite event-order structure with an
-observer-produced physical spacetime is not supplied, and the receipt consumes the
-bipartite slot split as a supplied datum.
+\begin{proof}
+Write \([x,y]=xy-yx\) and \(S=a_0(b_0+b_1)+a_1(b_0-b_1)\). Since
+\((b_0+b_1)^2+(b_0-b_1)^2=4\) and
+\((b_0+b_1)(b_0-b_1)=-[b_0,b_1]=-(b_0-b_1)(b_0+b_1)\),
+\begin{equation}\label{eq:square}
+ S^2=4-a_0a_1[b_0,b_1]+a_1a_0[b_0,b_1]=4-[a_0,a_1]\,[b_0,b_1].
+\end{equation}
+A Hermitian matrix with square \(1\) has norm \(1\), so each commutator has norm at
+most \(2\), and \(\norm S^2=\norm{S^2}\le8\). Finally
+\(\rho=\sum_k\lambda_k\psi_k\psi_k^*\) with unit vectors \(\psi_k\), and
+\(\lvert\Tr(\rho S)\rvert\le\sum_k\lambda_k\lvert\ip{\psi_k}{S\psi_k}\rvert
+\le\norm S\).
+\end{proof}
 
-\subsection{The record-diagonal classical delimitation}
-\label{subsec:delimitation}
-
-The same module bounds the classical side. For convex weights $w$ and four
-diagonal observables $a_0,a_1,b_0,b_1$ valued in $[-1,1]$ on any finite
-carrier, the CHSH expectation obeys the classical bound
-\[
- \Bigl|\sum_i w_i\,
- (a_{0i}b_{0i}+a_{0i}b_{1i}+a_{1i}b_{0i}-a_{1i}b_{1i})\Bigr|\le2
-\]
-(\texttt{diagonal\_chsh\_le\_two}); the matrix form, for a diagonal state
-read against four diagonal readouts in the CHSH combination, is
-\texttt{diagonal\_state\_chsh\_le\_two}. In particular, the counted
-correlation state of the wider library, a record-diagonal state assembled
-from the counted joint run of the committed observer pair $(86,247)$,
-obeys the bound $2$ against every quadruple of diagonal $[-1,1]$-valued
-readouts (\texttt{counted\_state\_diagonal\_chsh\_le\_two}). Record-basis
-diagonality is therefore insufficient for the value $2\sqrt2$. This is a
-delimitation of one fixed diagonal state with four readouts diagonal in the
-same basis, not of arbitrary contextual classical experiments. The Bell
-state and all four attaining settings are real matrices, so the proved gap is
-entanglement, non-diagonal coherence, and noncommutativity; it does not isolate
-the genuinely complex Pauli-$Y$ direction of the declared phase-sensitive
-effect, and no theorem asserts that the committed phase lift is necessary or
-sufficient for attainment.
-
-The delimitation extends from one fixed counted state to the whole committed
-production surface
-(\texttt{SourceReachabilityDelimitation}). The module defines the class
-of states reachable from the three source-counted occupation laws under
-every operation the development commits: the walk-step transports, the
-internal slot exchange, the ambient anchorings, the marginalizations, the
-regional and scalar conditional expectations, marginal products, and convex
-mixtures. Every state in that class remains diagonal in the record basis
-with nonnegative weights summing to one, and its CHSH value against any four
-record-diagonal $[-1,1]$-valued readouts is at most $2$, strictly below the
-attained $2\sqrt2$ of the declared witness. The witness state itself carries an
-off-diagonal entry of one half, so no map that preserves record diagonality
-reaches that particular witness from the class. This target-specific
-obstruction does not show that every realization of the value $2\sqrt2$
-requires non-diagonal preparation: readouts that are not slot-local with
-respect to the declared split are outside the bound, and the slot-local
-separability theorem for arbitrary settings is supplied by the companion
-module described next. The result is a statement about the committed
-operation class and the declared Bell-state witness; every conceivable
-architecture extension is outside its scope. Like \texttt{Dynamics.ChoiCPTP},
-the module is a companion in the wider library, outside this paper's
-fifteen-module count and scale table.
-
-The companion module \texttt{ProductSplitSeparability} lifts the jointly-diagonal
-restriction on the declared slot split. A product-basis diagonal state with a probability
-diagonal is the explicit convex combination of the point states $e_{aa}\otimes e_{bb}$
-weighted by its diagonal entries (\texttt{productDiagonal\_separable}), and against any
-four Hermitian settings in the Loewner unit interval, two on each slot and with no
-commutation assumed inside a slot, its slot-local CHSH trace is real with modulus at most
-$2$ (\texttt{productDiagonal\_slotLocal\_chsh\_le\_two}). Every reachable state on the
-two committed pair carriers is therefore separable across the split and obeys the bound
-against all slot-local unit-interval readouts. Slot membership is the hypothesis that carries
-the bound: the Bell
-settings conjugated by $\mathrm{CNOT}\,(H\otimes1)$ commute pairwise across the wings, lie
-in the unit interval, and reach exactly $2\sqrt2$ on the product-diagonal state
-$|00\rangle\langle00|$, with one of them in neither slot
-(\texttt{crossWing\_commutation\_not\_sufficient}). A slot-local value above $2$ on a state certifies
-off-diagonal record coherence; the theorem supplies neither physical regions nor a source preparation.
-Like the reachability module, it is a companion in the wider library, outside the
-fifteen-module count and scale table.
-
-\section{An ideal static phase-POVM count fit}
-\label{sec:phase-instrument}
-
-The module \texttt{OperationalPhaseInstrument} makes the interface
-boundary machine-visible. Its structure
-\texttt{IdealPhasePOVMCountModel} is an ideal static model: one matrix state,
-the committed web effects plus one designated phase effect, exact binary POVM
-certificates, integer count literals with the diagonal pair fixed to
-$(111,68)$, and exact frequency-equals-Born equations. It contains no source
-operation, completely-positive outcome maps, trace-preserving summed channel,
-postmeasurement state, readback implementation, producer identity, receipt
-binding, or statistical validation rule.
-
-Every ideal model yields fixed-trace identification
-(\texttt{ideal\_phase\_model\_completes\_tomography}), and its state is the
-unique state fitting all exact equations
-(\texttt{preparation\_identified\_by\_exact\_fit\_data}). The construction
-\texttt{modelOfIdealPhaseFitData} is equivalent only to the existence of
-\texttt{IdealPhaseFitData} (\texttt{hasIdealPhaseFit\_iff\_data}); this is an
-algebraic fit statement rather than a theorem establishing the
-phase-sensitive effect.
-
-Two incompleteness controls are exact. Two certified distinct states carry identical Born
-data on every diagonal effect (\texttt{diagonal\_context\_insufficient}),
-so the diagonal context alone identifies no state; the committed rotated
-context separates that pair; and no diagonal effect and no complexified
-real effect satisfies the phase-sensitivity clause
-(\texttt{phase\_effect\_not\_diagonal},
-\texttt{phase\_effect\_genuinely\_complex}). Hence a complete static family
-needs non-diagonal content and some separator outside the complexified-real
-closure (\texttt{phase\_context\_necessary}). The theorem does not force the
-particular rotated effect, the designated phase effect, their order, or an
-operational implementation.
-
-The non-discharge boundary is exact. The declaration
-\texttt{syntheticIdealPhaseFitData} chooses the rational diagonal state with
-weights $111/179$ and $68/179$, rotated counts $(315,401)$, and phase counts
-$(1,1)$. The theorem \texttt{synthetic\_ideal\_phase\_fit} proves that these
-chosen literals inhabit \texttt{HasIdealPhaseFit} without any producer, run,
-operation, or receipt input. Exact finite frequency equality is also not a
-general validation criterion for sampled data. Therefore ideal fit cannot
-certify custody or establish the phase-sensitive effect. A genuine target needs
-source-attached CP outcome maps, a trace-preserving summed channel,
-operation/readback and common-preparation semantics, producer-bound receipts,
-and a preregistered statistical validation rule (or an explicitly exhaustive
-deterministic semantics). Operational additivity and composition require a
-separate cross-context additivity premise.
-
-\subsection{Exact determination boundary and the integer receipt window}
-\label{sec:phase-determination}
-
-The module \texttt{PhaseInstrumentDetermination} sharpens the boundary to
-an exact reduction. The phase-sensitivity clause has a coordinate
-characterization: for a Hermitian effect $E$ the Born-weight gap between the
-two Pauli-Y states equals $-2\,\mathrm{Im}\,E_{01}$
-(\texttt{bornWeight\_rhoY\_sub\_of\_isHermitian}), so the clause holds exactly
-when $\mathrm{Im}\,E_{01} \neq 0$
-(\texttt{phase\_sensitivity\_iff\_offdiag\_im}). The diagonal and
-complexified-real exclusions are the $\mathrm{Im}\,E_{01} = 0$ instances, and
-conjugating a committed web projector by any real matrix, gauge images and
-permutations included, is excluded in one statement
-(\texttt{phase\_effect\_ne\_real\_conjugated\_web}).
-
-The committed run literals pin the model state. Every inhabitant satisfies
-$\rho_{00} = 111/179$, $\rho_{11} = 68/179$, and
-$\rho_{10} = \overline{\rho_{01}}$ (\texttt{prep\_coordinates}), so one
-complex off-diagonal coordinate carries the entire remaining state content.
-Every count frequency of every inhabitant, in every instrument context, is an
-exact affine function of that coordinate, with real coefficients determined
-by the context's effect entries (\texttt{frequency\_affine}). Over the
-committed core the phase frequency equals
-$1/2 - \mathrm{Im}\,\rho_{01}$ (\texttt{phase\_frequency\_eq}) and the rotated
-frequency equals $315/716 - (\sqrt{3}/2)\,\mathrm{Re}\,\rho_{01}$
-(\texttt{rotated\_frequency\_eq}); two committed-core inhabitants have equal
-states exactly when all count frequencies agree
-(\texttt{prep\_eq\_iff\_frequencies\_eq}). Positivity bounds the coordinate by
-$|\rho_{01}|^2 \le 7548/32041$ (\texttt{prep\_offdiag\_normSq\_le}), which
-forces the decidable integer window
-$32041\,(a-b)^2 \le 30192\,(a+b)^2$ on the phase counts $(a,b)$ of every
-committed-core inhabitant (\texttt{phase\_counts\_receipt\_window}). Both
-phase outcomes of every committed-core inhabitant carry positive mass, and
-the minimal phase count mass over committed-core inhabitants is exactly two,
-attained by the synthetic inhabitant
-(\texttt{minimal\_phase\_count\_mass}).
-
-The reduction states the phase residue exactly: for a committed-core
-inhabitant the state diagonal, the affine dependence of every count frequency
-on the one free coordinate, and the admissible count window are forced by the
-committed diagonal literals and the committed effects. Two operational requirements are not encoded by this static type: a
-representation of the measurement by completely positive outcome maps with a
-trace-preserving summed channel and compatible effects, and a source-produced
-common preparation that selects the context and produces the public outcomes. The window is a
-necessary arithmetic condition only and carries no provenance information,
-since the synthetic inhabitant meets it without a source run.
-
-\subsection{Static conformance fixture for the phase-effect layer}
-\label{sec:phase-attainment}
-
-{\raggedright
-The committed exact lift
-$I/2 - (2\sqrt{3}/3)\,i\,(QP - PQ)$, equal to the Pauli $+Y$ projector, is taken
-as a declared phase-sensitive effect. It is not a state transition or an
-instrument. The module \texttt{OperationalPhaseAttainment} consumes that
-declaration and inhabits \texttt{IdealPhasePOVMCountModel} over the committed
-core with static integer literals. A deterministic calculator expands the
-Born table of the declared effects on the declared matrix
-$\mathrm{diag}(111/179, 68/179)$ in exact arithmetic over
-$\mathbb{Q}(\sqrt{3}, i)$: each context pair is the exact Born weight of the
-context effect scaled to the least positive integer multiple of the reference
-mass $179$ clearing its denominator, giving
-$(111, 68)$ at mass $179$ in the diagonal and record-conjugate contexts,
-$(315, 401)$ at mass $716$ in the rotated contexts, and $(179, 179)$ at mass
-$358$ in the phase context. These are generated expected-frequency
-numerators, not observations or validation. No sampling or floating-point
-step occurs. An independent verifier sharing no arithmetic code rebuilds the table
-from the pinned payload and demands exact agreement with every receipt
-field, run-mass-multiple minimality and the integer window included. The
-composed receipt (\texttt{operationalPhaseAttainment\_receipt}) derives,
-from one antecedent bundle pinned to the declared effect and matrix, the
-conjunction: committed core, declared effect in the phase slot, vanishing
-off-diagonal matrix entry, committed diagonal literals, the stored Born-fit
-equations and their cross-multiplied scaling consequences, positive integer
-masses, and phase counts inside the registered window. The Lean theorem does
-not prove leastness, source reachability of this two-dimensional matrix, or
-receipt provenance; the external verifier checks the deterministic
-least-denominator arithmetic separately. This fixture supplies no instrument
-representation, source-produced preparation, or independent cross-context
-additivity premise; the module described next supplies a declared instrument
-representation.\par}
-
-
-The module \texttt{LuedersPhaseInstrument} types the channel clauses as a
-structure \texttt{PhaseInstrument} on the eight committed contexts: outcome maps
-that are completely positive, trace-nonincreasing on positive-semidefinite
-inputs, summing to a trace-preserving channel per context, and inducing the
-committed effect table. The L\"uders maps $X \mapsto EXE$ inhabit it
-(\texttt{luedersPhaseInstrument}) with a singleton Kraus family, and the
-normalized post-measurement state is certain of its effect
-(\texttt{luedersPhaseInstrument\_repeatable}). On $\mathrm{diag}(111/179, 68/179)$
-the outcome traces reproduce the fixture frequencies, with $1/2$ in the phase
-context, whose post-measurement state is the declared $+Y$ projector itself;
-the phase and diagonal values are also obtained by direct matrix computation
-through the outcome maps, with no use of the stored Born-fit equations. A
-swap-twisted instrument meets every channel clause with the same induced effects,
-differs on the record entry, and fails repeatability
-(\texttt{effect\_table\_does\_not\_determine\_instrument}). Certain-state
-invariance does select it: a Kraus-form outcome map with projective induced
-effect $E$ that leaves every state certain of $E$ unchanged is the L\"uders
-map $X \mapsto EXE$, and conversely, so among Kraus-form instruments with the
-committed effects the L\"uders instrument is exactly the certain-state-invariant
-one; the swap-twisted instrument fails that invariance, and the committed
-repeatability clause (the normalized output is certain of its effect) is
-strictly weaker and does not select
-(\texttt{InstrumentSelectionByCertainStates}). For the phase contexts,
-certain-state invariance is a declared operational hypothesis with no source
-implementation. The executable model of Observer Patch Holography meets the
-record clause on its journals. Under the reciprocal seam law an observer
-stores initial readings in immutable versions, and a request for an
-existing version returns that record, so its agreed records form a
-commutative record algebra with Born weights, L\"uders conditioning and
-certain rereads~\cite{ophSeamLaw}. A comparison of two loads that differ
-by two changes both loads and writes the charge that crosses the link into
-its electric field, so that comparison is not the L\"uders instrument of
-the event that the difference is two. The module itself
-supplies a declared instrument representation for the phase contexts; a source-implemented
-instrument, readback bound to a recorded public outcome, a source-produced
-preparation, and cross-context additivity are not supplied. The module is a
-companion in the wider library, outside the fifteen-module count and scale
-table.
-
-\subsection{Finite calibration of effects and updates}
-
-Certain-state invariance can be replaced by finitely many joint tests.
-Supply a trusted orthonormal basis $e_i$ of an $n$-dimensional space and
-partition it into nonempty outcome blocks $I_y$ with projectors $P_y$ and
-ranks $d_y$. Let the candidate instrument have finite Kraus operators
-$K_{ya}$ with $\sum_{y,a}K_{ya}^{\dagger}K_{ya}=I$. Its effects need
-not be known beforehand. For every basis input test the joint event that
-the label is $y(i)$ and a trusted rank-one readback returns to $e_i$;
-call its probability $p_i$. For each $d_y>1$, also test the corresponding
-joint event on $u_y=d_y^{-1/2}\sum_{i\in I_y}e_i$, with probability
-$p_y^+$. Wrong labels and failed readbacks count as failures.
-
-\begin{theorem}[Finite complete-instrument selection]
-All $n+\#\{y:d_y>1\}$ listed probabilities equal one if and only if
-every outcome map is $\Phi_y(X)=P_yXP_y$.
+\begin{theorem}[The bound is reached]\label{thm:saturation}
+Let \(R(\theta)=\begin{psmallmatrix}\cos\theta&\sin\theta\\
+\sin\theta&-\cos\theta\end{psmallmatrix}\) and
+\(\Omega=(e_1\otimes e_1+e_2\otimes e_2)/\sqrt2\) in \(\C^2\otimes\C^2\). With
+\(a_0=R(0)\otimes1\), \(a_1=R(\tfrac\pi2)\otimes1\),
+\(b_0=1\otimes R(\tfrac\pi4)\) and \(b_1=1\otimes R(-\tfrac\pi4)\) the score of
+\(\Omega\Omega^*\) is \(2\sqrt2\). \tagLean
 \end{theorem}
+
 \begin{proof}
-Trace preservation and $p_i=1$ exhaust the squared Kraus norm on each
-$e_i$. Wrong-label branches vanish there, and each correct branch has
-$K_{ya}e_i=c_{ya,i}e_i$. The positive Kraus sum on $u_y$ lies entirely
-in that pure ray when $p_y^+=1$, so each branch separately satisfies
-$K_{ya}u_y=c_{ya}u_y$. Its nonzero basis coefficients force
-$c_{ya,i}=c_{ya}$ throughout the block. Hence
-$K_{ya}=c_{ya}P_y$ with $\sum_a|c_{ya}|^2=1$. The converse is direct.
+\(R(\theta)\) is Hermitian with square \(1\). For real matrices
+\(\ip{\Omega}{(A\otimes B)\Omega}=\tfrac12\Tr(AB^{T})\), and
+\(\tfrac12\Tr(R(\alpha)R(\beta))=\cos(\alpha-\beta)\). The four angles
+\(\alpha-\beta\) are \(-\tfrac\pi4\), \(\tfrac\pi4\), \(\tfrac\pi4\) and
+\(\tfrac{3\pi}4\), so the score is
+\(3\cdot\tfrac1{\sqrt2}+\tfrac1{\sqrt2}=2\sqrt2\).
 \end{proof}
 
-The criterion determines effects and state updates together. Dephasing
-inside a block passes all basis tests and fails the coherent test. A
-within-block swap can preserve the effects, repeatability and the uniform
-coherent state while failing basis survival. Relabeling outcomes can leave
-the unread channel unchanged while failing these joint tests. Any trusted
-coherent vector with nonzero coefficients throughout a block selects exactly,
-and several pure probes suffice when their supports connect the basis indices;
-across two disconnected components a relative phase passes every such test and
-changes the instrument.
+\begin{theorem}[Notebooks reach at most two]\label{thm:records-two}
+Let \(\rho\) on \(\C^p\otimes\C^q\) be diagonal in a product basis
+\(e_i\otimes f_j\), as when each room holds a notebook of commuting entries. Let
+\(a_x=A_x\otimes1\) and \(b_y=1\otimes B_y\) with Hermitian matrices between \(-1\)
+and \(1\). Then \(\lvert\Tr(\rho S)\rvert\le2\). \tagLean
+\end{theorem}
 
-The single-outcome case is proved in the companion module
-\texttt{FiniteProbeInstrumentSelection}, outside the fifteen-module count and
-scale table. In positive dimension, a finite
-Kraus channel with induced effect $I$ and exact unit Born-return probability
-on all coordinate pure states and the normalized uniform pure state is the
-identity (\texttt{finite\_pure\_return\_probabilities\_select\_lueders\_one}). The
-proof derives pure-state fixation and scalar Kraus operators
-(\texttt{kraus\_eq\_smul\_one\_of\_finite\_pure\_probes}).
-The labeled multi-block theorem and quantitative bound are analytic.
-
-\pagebreak
-\begin{proposition}[Reference-uniform stability]
-Suppose certified failure allowances satisfy
-$p_i\ge1-\varepsilon_i$ and $p_y^+\ge1-\varepsilon_y^+$, with all
-allowances in $[0,1]$. Define
-\[
- E_y=\sum_{i\in I_y}\varepsilon_i,\qquad
- \eta=\sqrt{\sum_i\varepsilon_i}
- +\sqrt{\sum_{y:d_y>1}d_y
-       (\sqrt{\varepsilon_y^+}+\sqrt{E_y})^2}.
-\]
-For the complete labeled channel and the complete L\"uders channel,
-$\tfrac12\|\Phi-\mathcal L\|_\diamond\le\delta:=\min(1,2\eta)$.
-\end{proposition}
 \begin{proof}
-Copy the outcome label to the environment of a Stinespring isometry and
-write its basis columns as
-$Ve_i=|y(i),e_i\rangle a_i+r_i$, with the remainder orthogonal to the
-specified output ray. The basis test gives $\|r_i\|^2\le\varepsilon_i$.
-Deleting these remainders costs at most $\sqrt{\sum_i\varepsilon_i}$
-in operator norm. For a block mean $\bar a_y=d_y^{-1}\sum_{i\in I_y}a_i$,
-the coherent test and the orthogonal variance identity give
+Let \(r_{ij}\) be the diagonal entries of \(\rho\), and put
+\(\alpha_x(i)=\ip{e_i}{A_xe_i}\) and \(\beta_y(j)=\ip{f_j}{B_yf_j}\), all in
+\([-1,1]\). Then \(\Tr(\rho\,a_xb_y)=\sum_{ij}r_{ij}\alpha_x(i)\beta_y(j)\). For
+fixed \(i\) and \(j\),
 \[
- \sum_{i\in I_y}\|a_i-\bar a_y\|^2
- \le d_y(\sqrt{\varepsilon_y^+}+\sqrt{E_y})^2.
+ \lvert\alpha_0(\beta_0+\beta_1)+\alpha_1(\beta_0-\beta_1)\rvert
+ \le\lvert\beta_0+\beta_1\rvert+\lvert\beta_0-\beta_1\rvert
+ =2\max(\lvert\beta_0\rvert,\lvert\beta_1\rvert)\le2,
 \]
-Replacing by the block means therefore costs at most the second term
-in $\eta$. Normalizing each nonzero mean costs at most another $\eta$,
-because the output basis rays are orthogonal and $V$ is an isometry.
-The resulting isometry represents $\mathcal L$. If a mean vanishes,
-$\eta\ge1$ and the universal channel bound suffices. Otherwise vector
-distance, partial-trace contraction and purification give the claimed
-bound for arbitrary input references.
+and the average with weights \(r_{ij}\) keeps the bound.
 \end{proof}
 
-For at most $N$ uses with the same arbitrary adaptive controls, hybrid
-replacement gives complete classical/quantum output distance at most
-$\min(1,\varepsilon_{\rm prep}+N\delta)$. The calibration bound must
-hold conditionally for every admitted device instance or history. No
-division by a selected-outcome probability is used. Finite observed
-zero-failure counts do not certify zero failure probability: under
-independent identically distributed calibration trials, $N_c$ successful
-trials per each of $m$ probes give simultaneous allowance
-$1-(\alpha/m)^{1/N_c}$ at confidence at least $1-\alpha$.
+The questions \(A_0,A_1\) may fail to commute here, and so may \(B_0,B_1\). It is
+the state that has no more to give than its two notebooks. A score above \(2\)
+between two rooms therefore proves that the shared state holds something that the
+records of the rooms, each in its own basis, leave out.
 
-The analytic multi-block reduction and exact controls are in the repository
-\cite{observerPatchHolographyRepo}. The quantum instrument class, trusted
-preparations, trusted readback and probability semantics are hypotheses.
-The algebraic examples are not source-authenticated calibration records,
-and the result does not identify native repair as a L\"uders instrument.
+\inlean{\lean{chsh_mul_self} for~\textup{(\ref{eq:square})},
+\lean{matrix_state_tsirelson_bound_of_events}, \lean{chsh_saturation},
+\lean{productDiagonal_slotLocal_chsh_le_two}}
 
-For two commuting projection events $Z$ and $X$, nonnegative weight on
-$(1-Z)(1-X)$ gives
-\[
- \Pr(ZX)\ \geq\ \Pr(Z)+\Pr(X)-1 .
-\]
-The module \texttt{ComplementaryReturnBound} proves this inequality for
-arbitrary commuting finite events. When both probabilities equal one the
-joint event is certain. A reader that discards part of the record, so that
-$\Pr(Z)=1$ and $\Pr(X)=1/2$, keeps only the lower bound one half on the
-intersection. These are finite comparisons on a specified preparation and
-reader.
-
-The companion module \texttt{SourcePhaseSelection} asks what phase-sensitive
-effect candidates can be built from source-attached algebraic fields. Its
-generator reads two inputs only, the six exact rows of the declared
-two-dimensional irreducible representation and the diagonal record projector,
-forms the projector orbit, and enumerates the twelve noncommuting orbit pairs.
-A declared complexification adapter sends each nonzero real skew commutator
-$C$ to $I/2-iC/(2|C_{01}|)$. The generated effect values are exactly the two Pauli-$Y$
-projectors (\texttt{generated\_effect\_values\_exact}); the first pair in
-the stable label order has the $+Y$ projector, which equals the
-declared lift and the instrument's phase slot
-(\texttt{current\_first\_labelled\_effect\_eq\_sourcePhaseLift},
-\texttt{current\_first\_labelled\_effect\_eq\_declared\_lueders\_effect}).
-Eight pairs give $+Y$ and four give $-Y$, so the theorem is effect-value
-equality rather than witness uniqueness. Reversing the commutator order for a
-fixed pair swaps the transpose effects
-(\texttt{effectMatrix\_negative\_eq\_transpose\_positive}), but reversing the
-event list does not generally flip the conventional first-labelled orientation: the last
-pair is also $+Y$. No theorem source-selects the first-label rule. The stable
-result is the unordered pair of $Y$ projectors under the declared adapter. The
-module's enabled-domain relation reproduces the canonical $36/12$ split
-between state-changing L\"uders updates and equality stutters
-(\texttt{changingEnabledCellCensus},
-\texttt{alreadyOperationEnabledCellCensus}). It constructs no instrument
-and supplies no preparation, outcome, readback, or provenance; the
-phase-sensitive-effect declaration keeps the adapter and orientation choice. Like the
-reachability module, it is a companion in the wider library, outside the
-fifteen-module count and scale table.
-
-The companion module
-\texttt{SourcePhaseInstrumentOutcomeBridge} joins those generated source
-semantics to the declared L\"uders phase instrument. It maps every
-generated $+Y$ event to the declared phase-outcome index $0$ and every
-generated $-Y$ event to index $1$, then proves exact equality of the generated
-effect with that entry of the committed effect pair
-(\texttt{generatedEffect\_eq\_committedPhaseOutcome}). All five generated
-state matrices are positive semidefinite with trace one
-(\texttt{stateMatrix\_isState}). For each of the 48
-enabled source steps the corresponding Born weight is nonzero, and the
-normalized output of the indexed declared L\"uders map equals the generated
-semantic result matrix
-(\texttt{sourceStep\_normalized\_lueders\_outcome\_eq\_result}). This is a
-matrix-level compatibility theorem. The index is not a recorded public
-outcome, and the result neither source-selects nor implements the L\"uders
-instrument, nor supplies one common cross-context preparation, readback, run
-binding, provenance, or custody. The clauses are conjoined in
-\texttt{sourcePhaseInstrumentOutcomeBridge\_receipt}.
-
-The companion module \texttt{SourcePhaseCommonPreparationHull} identifies
-the exact common-support surface of the generated phase relation. Exactly the
-three real orbit states admit all twelve generated phase events
-(\texttt{hasAllPhaseEvents\_iff}). Their normalized real mixture with weights
-\[
-  \frac{265}{537},\qquad \frac{136}{537},\qquad \frac{136}{537}
-\]
-is exactly the declared run state; this is theorem
-\texttt{commonSupportMixture\_eq\_committedRunState}. Equality to that matrix
-uniquely determines all three coefficients, without assuming normalization
-(\texttt{commonSupportMixture\_coefficients\_unique}). Each common-support
-state assigns weight $1/2$ to either generated Pauli-$Y$ orientation, and
-every common-support state/event pair inherits the normalized declared
-L\"uders-outcome equality. The declared run matrix is not any generated state,
-no generated source step starts from it, and the result of every generated
-phase event lacks all-event support. This is retrospective convex-hull
-compatibility, not a source-produced or enabled common preparation. The
-pointwise one-step cells supply no convex-lift, mixing, reset,
-re-preparation, or sequential schedule. The twelve generated events are not
-the eight public instrument contexts, and the theorem supplies no instrument
-implementation, public outcome, readback, run binding, provenance, custody,
-cross-context additivity, or physical attachment. The
-clauses are conjoined in
-\texttt{sourcePhaseCommonPreparationHull\_receipt}.
-
-The module \texttt{SourcePhaseBornWeightBoundary} proves the exact
-single-shot identity
-\[
-  \operatorname{Tr}(\rho P_{+Y})=\frac12-\operatorname{Im}(\rho_{01})
-\]
-for every normalized two-dimensional state. Thus a non-half weight for the
-conventional first-labelled $+Y$ effect under the declared adapter/order
-weight requires nonzero imaginary off-diagonal coherence; real off-diagonal
-coherence alone is insufficient
-(\texttt{state\_current\_first\_labelled\_weight\_eq\_half\_sub\_im}). It then places
-that conventional effect and the enumerated source-reachable class behind an
-explicit prospective preparation-bridge interface. If such a bridge maps
-reachable matrices to states and preserves record diagonality, the selected
-$+Y$ effect has Born weight exactly $1/2$ on every bridged preparation
-(\texttt{reachable\_recordPreserving\_phase\_weight\_half}). On a
-record-diagonal state the generated $-Y$ orientation and the diagonal
-comparator $(1/2)I$ have the same weight. Constant diagonal and off-diagonal
-bridges show that the preservation hypothesis is logically inhabitable and
-load-bearing. Both are mathematical controls that ignore their inputs. The
-result derives no source bridge or operation, common preparation, public
-outcome, sequential instrument behavior, operational readback, run,
-provenance, or custody.
-
-\section{Formal interface conventions}
-\label{sec:mathlib}
-
-The complex order and the matrix operator norm use explicit scoped
-instances. The proofs separate raw matrix identities from positivity,
-trace normalization and nonzero conditioning weights. Bilinear trace
-positivity follows from spectral decomposition; the CHSH square identity
-uses side-relation rewriting; trace faithfulness gives uniqueness of both
-expectations. These choices keep the dependency boundary explicit. The
-source and its Mathlib notes contain the elaboration details and helper
-lemmas \cite{observerPatchHolographyRepo}.
-
-\section{Artifact evaluation and proof audit}
-\label{sec:evaluation}
-
-The source is a Lake project. Its toolchain pins
-\texttt{leanprover/lean4:v4.29.1}; its manifest pins Mathlib commit
-\texttt{5e932f97dd25535344f80f9dd8da3aab83df0fe6}. Build the library with
-\begin{center}
-\texttt{lake build EventAlgebra}.
-\end{center}
-The canonical Lean modules are publicly available in the Observer Patch
-Holography repository \cite{observerPatchHolographyRepo}. The exact source
-snapshot is the repository revision containing this manuscript and its built
-PDF; the manuscript source is in the repository.
-
-Table~\ref{tab:scale} describes the fifteen modules discussed here and the
-umbrella root. Other modules imported by the broader root are outside this
-paper's count. The comparison in Section~\ref{sec:comparison} concerns
-interfaces, not counts.
-
-\begin{table}[ht]
-\centering
-\small
-\begin{tabular}{@{}lrr@{}}
-\toprule
-Module & Lines & Audited declarations \\
-\midrule
-\texttt{Basic} & 302 & 25 \\
-\texttt{Lueders} & 294 & 14 \\
-\texttt{PartitionPinching} & 474 & 27 \\
-\texttt{PartitionAverage} & 513 & 30 \\
-\texttt{StateExpectation} & 105 & 4 \\
-\texttt{Robertson} & 416 & 20 \\
-\texttt{Superselection} & 197 & 9 \\
-\texttt{RecordMajorization} & 322 & 6 \\
-\texttt{SpectralEntropyBoundary} & 161 & 5 \\
-\texttt{Tsirelson} & 275 & 8 \\
-\texttt{ExpectationBound} & 174 & 4 \\
-\texttt{TsirelsonSaturation} & 834 & 39 \\
-\texttt{OperationalPhaseInstrument} & 878 & 40 \\
-\texttt{PhaseInstrumentDetermination} & 504 & 24 \\
-\texttt{OperationalPhaseAttainment} & 373 & 22 \\
-\texttt{EventAlgebra} (root) & 185 & 0 \\
-\midrule
-Total & 6007 & 277 \\
-\bottomrule
-\end{tabular}
-\caption{Source lines and per-module counts of declarations covered by the
-generated axiom audit.}
-\label{tab:scale}
-\end{table}
-
-Every public result discussed in the paper appears under its Lean name. The
-modules end with \texttt{\#print axioms} commands for the principal
-declarations, and a clean build emits the generated output. The 277 audited
-declarations report only subsets of propositional extensionality, classical
-choice, and quotient soundness, the standard Lean/Mathlib base. No declaration
-reports \texttt{sorryAx}, and a source scan finds no \texttt{sorry}
-placeholder in these modules.
-
-The API uses every orthogonality hypothesis in its orthogonal-sum
-theorem. The sequential-update theorem has no unused event premise. State
-update is typed and excludes dimension zero. The fixed-point equivalence has
-no nonzero-weight guard, and the averaging module carries no nonzero-block
-hypotheses. The commutant, span, and both expectations are bundled, and the
-CHSH adapters are clients of the event definitions.
-
-The repository contains the toolchain, Lake manifest, source modules, build
-command, and in-source axiom queries. The Lean source is licensed under the
-Apache License 2.0, and this manuscript under Creative Commons BY-NC-SA 4.0.
-No persistent archive identifier is claimed.
-
-\section{Comparison of interfaces}
-\label{sec:comparison}
-
-The supplied-partition interface differs from Physlib's state-selected
-spectral pinching \cite{physlibPinching2026}. No theorem identifies them.
-The scope is narrower than Lean-Quantum or Lean-QIT
-\cite{kasauraEtAl2026LeanQuantum,zhuEtAl2026LeanQIT}: it proves relations
-among the two finite expectations, their selective updates, uncertainty
-and CHSH clients on a common matrix carrier.
-
-\section{Limits of the formal result}
+\section{What is proved}
 \label{sec:conclusion}
 
-All states, partitions, instruments and tensor-slot interpretations are
-supplied inputs. The CHSH saturation theorem verifies declared data; it
-does not produce that state and its events from a native run. The ideal
-static phase-fit model has a synthetic inhabitant and therefore cannot
-certify an operational phase instrument or source custody. The library contains no Physlib spectral-partition
-correspondence, rank-one classical specialization or theorem about normal
-maps on infinite-dimensional von Neumann algebras.
+\begin{intuition}
+One right angle did all the work. Shadows on perpendicular directions have squares
+that add up, so there are weights. A shadow of a shadow is the same shadow, so
+answers repeat. A lost sign is a lost link between shadows, so an untold answer
+costs something. And where all directions are fixed once and for all, as in a
+notebook, arrows are just lists of numbers.
+\end{intuition}
 
-On the executable model these results locate what native records certify.
-Journal records are diagonal in their own basis. Counts on completed record
-labels therefore give a Born representation on the commutative record
-algebra, and the off-diagonal obstruction of Section~\ref{sec:events} places
-every noncommuting effect on an instrument that realizes it. On the
-reciprocal seam law a comparison of two stocks keeps the coherences of a
-single within a fixed load sector on the joint apparatus of stocks, work
-seam and electric link \cite{ophSeamLaw}, so a noncommuting effect lives on
-that apparatus and on no journal. A Bell test among
-those observers needs late private settings, each committed locally ahead
-of the join of the records; that is the slot-locality hypothesis of
-Section~\ref{subsec:delimitation}, and it is the open link.
+For finite systems we have proved that additive weights are traces against a state,
+that one update leaves certain states alone and can be singled out by finitely many
+tests, that an untold answer is a projection onto what undisturbing tests can see,
+that commuting records obey ordinary probability and can be reread with certainty,
+and that two observers who compare answers are bounded by \(2\sqrt2\), and by \(2\)
+when they share records alone. The state, the question and the split into two
+rooms are inputs of every theorem. Which of them a given world supplies is a
+question for the theory of that world.
 
-\section*{Declarations}
+\section*{Where to check each step}
 
-\textbf{Funding.} No funding was received for this work.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.42\textwidth}l>{\raggedright\arraybackslash}p{0.395\textwidth}@{}}
+\toprule
+Step & Kind & File of the library\\
+\midrule
+Weights, Theorem~\ref{thm:busch}, Proposition~\ref{prop:weights} & \tagLean & \leanref{EventAlgebra/FiniteBuschGleason}{FiniteBuschGleason}\\
+Certain states and the update, Lemma~\ref{lem:certain}, Theorem~\ref{thm:update} & \tagLean & \leanref{EventAlgebra/Lueders}{Lueders}\\
+Only one update, Theorem~\ref{thm:select}, Example~\ref{ex:swap} & \tagLean & \leanref{EventAlgebra/InstrumentSelectionByCertainStates}{InstrumentSelectionByCertainStates}\\
+A finite test, Theorem~\ref{thm:finite-test}, one block & \tagLean & \leanref{EventAlgebra/FiniteProbeInstrumentSelection}{FiniteProbeInstrumentSelection}\\
+A finite test, Theorem~\ref{thm:finite-test}, all blocks & \tagProved & this paper\\
+The untold answer, Theorem~\ref{thm:pinching-range} & \tagLean & \leanref{EventAlgebra/PartitionPinching}{PartitionPinching}, \leanref{EventAlgebra/Superselection}{Superselection}\\
+A coin for every answer, Theorem~\ref{thm:signs} & \tagLean & \leanref{EventAlgebra/RecordMajorization}{RecordMajorization}\\
+Records are numbers, Proposition~\ref{prop:span} & \tagLean & \leanref{EventAlgebra/PublicRecordAlgebra}{PublicRecordAlgebra}\\
+Only the answers, Theorem~\ref{thm:average} & \tagLean & \leanref{EventAlgebra/PartitionAverage}{PartitionAverage}\\
+Reading a notebook, Corollary~\ref{cor:notebook} & \tagProved & this paper\\
+The quantum bound, Theorem~\ref{thm:tsirelson} & \tagLean & \leanref{EventAlgebra/Tsirelson}{Tsirelson}, \leanref{EventAlgebra/ExpectationBound}{ExpectationBound}\\
+The bound is reached, Theorem~\ref{thm:saturation} & \tagLean & \leanref{EventAlgebra/TsirelsonSaturation}{TsirelsonSaturation}\\
+Notebooks reach two, Theorem~\ref{thm:records-two} & \tagLean & \leanref{EventAlgebra/ProductSplitSeparability}{ProductSplitSeparability}\\
+\bottomrule
+\end{tabular}
+\end{center}
 
-\textbf{Competing interests.} The author declares no competing interests.
-
-\textbf{Author contributions.} Bernhard Mueller is the sole author, designed
-the study, reviewed the formal development, and takes responsibility for the
-manuscript and artifact.
-
-\textbf{Data and code availability.} No empirical data were generated. The
-canonical Lean source is available in the Observer Patch Holography
-repository \cite{observerPatchHolographyRepo}. The repository revision
-containing this manuscript provides the Lean source, pinned dependency files,
-build instructions, and declaration-level axiom queries under the Apache
-License 2.0. No persistent archive identifier is claimed.
+\noindent Each file ends with a list of the axioms its theorems use. These are the
+standard three of Lean. In the repository~\cite{observerPatchHolographyRepo}, the
+command \texttt{lake build EventAlgebra} checks them all.
 
 \bibliographystyle{plainnat}
 {\raggedright
 \bibliography{machine_checked_finite_event_algebras}
 \par}
 
-\section*{AI Assistance Disclosure}
+\section*{Declarations}
+No funding was received for this work, and the author declares no competing
+interests. The Lean source is licensed under the Apache License 2.0 and this
+manuscript under Creative Commons BY-NC-SA 4.0.
+
+\section*{AI assistance disclosure}
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
-development, editing, and synthesis. The authors are responsible for the
-paper's claims, methods, and final text.
+development, editing, and synthesis. The author is responsible for the paper's
+claims, methods, and final text.
 
 \end{document}

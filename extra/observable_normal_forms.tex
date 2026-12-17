@@ -1,2659 +1,881 @@
 \documentclass[11pt]{article}
 
-\usepackage[margin=1in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
-\usepackage{microtype}
+\usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
-\usepackage{bm}
-\usepackage{booktabs}
-\usepackage{array}
-\usepackage{enumitem}
-\usepackage{xcolor}
+\usepackage{array,booktabs}
+\usepackage[shortlabels]{enumitem}
+\usepackage{framed}
 \usepackage{hyperref}
 \usepackage{xurl}
-\usepackage[nameinlink,capitalise,noabbrev]{cleveref}
-\usepackage{tikz-cd}
-\usepackage{mathrsfs}
-\usepackage{csquotes}
 \usepackage[numbers,sort&compress]{natbib}
 \input{../paper/release_info}
 
-\hypersetup{
-  colorlinks=true,
-  linkcolor=blue!45!black,
-  citecolor=green!30!black,
-  urlcolor=blue!55!black,
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,
   pdftitle={Observation-Determined Normal Forms: Stability, Obstructions, and Refinement in Constraint and Rewrite Systems},
-  pdfauthor={Bernhard Mueller, Jinwook Kim, David Matscheko, and Jonathan Hill}
-}
+  pdfauthor={Bernhard Mueller, Jinwook Kim, David Matscheko, and Jonathan Hill}}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}[theorem]{Corollary}
 \theoremstyle{definition}
-\newtheorem{definition}[theorem]{Definition}
 \newtheorem{example}[theorem]{Example}
-\newtheorem{problem}[theorem]{Problem}
-\theoremstyle{remark}
-\newtheorem{remark}[theorem]{Remark}
+\theoremstyle{plain}
 
-\numberwithin{equation}{section}
-
-\newcommand{\NF}{\operatorname{NF}}
-\newcommand{\Fix}{\operatorname{Fix}}
-\newcommand{\diam}{\operatorname{diam}}
 \newcommand{\dist}{\operatorname{dist}}
-\newcommand{\im}{\operatorname{im}}
-\newcommand{\id}{\operatorname{id}}
-\newcommand{\Stab}{\operatorname{Stab}}
-\newcommand{\Lip}{\operatorname{Lip}}
-\newcommand{\rank}{\operatorname{rank}}
-\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\none}{\mathsf{none}}
 \newcommand{\cB}{\mathcal B}
-\newcommand{\cC}{\mathcal C}
-\newcommand{\cQ}{\mathcal Q}
-\newcommand{\cR}{\mathcal R}
-\newcommand{\cS}{\mathcal S}
 \newcommand{\eps}{\varepsilon}
-\newcommand{\Rmax}{\overline{\mathbb R}_{\ge 0}}
 
-\title{\textbf{Observation-Determined Normal Forms: Stability, Obstructions, and Refinement in Constraint and Rewrite Systems}}
+\title{\Large\textbf{Observation-Determined Normal Forms: Stability, Obstructions, and Refinement in Constraint and Rewrite Systems}}
 \author{Bernhard Mueller\textsuperscript{1}\thanks{Corresponding author: Bernhard Mueller,
 \href{mailto:info@floatingpragma.ai}{\texttt{info@floatingpragma.ai}}.}
 \and Jinwook Kim\textsuperscript{2} \and David Matscheko \and Jonathan Hill}
 \date{\OPHPaperReleaseDate}
 
+\usepackage{microtype}
 \setlength{\emergencystretch}{3em}
+\input{../paper/tex_fragments/figures/FIGURE_STYLE.tex}
+\input{../paper/tex_fragments/LEAN_STYLE.tex}
+
 \begin{document}
 \maketitle
 \OPHPaperReleaseBanner
 
 \begin{center}
-\small\textbf{Author af\kern0pt f\kern0pt iliations:} \textsuperscript{1}Pragma Research Inc.; \textsuperscript{2}Oraclizer Labs.
+\small\textbf{Author affiliations:} \textsuperscript{1}Pragma Research Inc.;
+\textsuperscript{2}Oraclizer Labs.
 \end{center}
 
 \begin{abstract}
-Observers often see only part of a system, such as its boundary, and
-need every state with the same visible record to settle to the same
-public output. This property is stronger than confluence, and we develop
-its theory for constraint and rewrite systems. Two moduli turn residual
-and observation errors into an endpoint bound that holds at any depth of
-refinement, and compatible finite levels define a limit independent of
-the solver. For a finite stochastic scheduler, four nested tests separate
-the ways settling can fail. Under canonical adaptive repair, weak
-fairness makes the stable state normal, and a work-conserving scheduler
-settles within as many attempts as there are initial mismatches. For
-systems compiled from Boolean functions, one round-robin cycle of \(n\)
-attempts reaches the exact output; for succinct systems the main decision
-problems are NP-, coNP- and \(\Pi_2^P\)-complete. In the executable model
-of Observer Patch Holography, protected home readings fix every
-observer's journal, each observer seals after as many productive updates
-as its distance to its farthest peer, and every maximal accepted schedule
-gives the same public history.
+In a picture puzzle some squares are printed, rules say which finished pictures are
+allowed, and you change the other squares until no rule is broken. When does the
+print settle the picture, whoever fills it in and in whatever order? Exactly when
+no two allowed pictures have the same print. We prove this for every system of
+states, visible data and repairs, and ask what is left when nothing is perfect. Two
+quantities bound the error of every method: how far an almost allowed picture can
+be from an allowed one, and how far apart two allowed pictures with almost the same
+print can be. If the errors of all resolutions have a finite sum, finer and finer
+puzzles have one limit. Four tests say why a search fails. If every repair leaves
+less to repair, all work ends that neglects no broken square forever, and one sweep is
+enough when every square follows from earlier ones. In general, to tell whether the
+print settles the picture is coNP-complete.
 \end{abstract}
 
-\medskip
-\noindent\textbf{Keywords:} abstract rewriting, observation-determined normal forms, observational confluence, error bounds, metric subregularity, boundary reconstruction, refinement towers, local repair.
+\section{The argument in one page}
+\label{sec:intro}
 
-\noindent\textbf{Mathematics Subject Classification (2020):} Primary 68Q42; Secondary 49J53, 68Q25, 68Q85, 94B05.
+\begin{intuition}
+Think of a puzzle in a newspaper. Some squares are printed and stay as they are.
+You work on the others until no rule is broken. Two people with the same newspaper
+start from different scribbles and work in different orders. Will they hand in the
+same picture? Neither the scribbles nor the order can matter if the print leaves
+room for only one allowed picture, because every finished puzzle is an allowed
+picture with that print. And if two allowed pictures have this print, somebody can
+hand in either. So the whole question sits in the print and the rules. How people
+work decides only whether and when they finish.
+\end{intuition}
 
-\noindent\textbf{ACM CCS (2012):} Theory of computation $\rightarrow$ Rewrite systems; Logic and verification; Complexity classes. Computing methodologies $\rightarrow$ Theorem proving algorithms.
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1.5cm,y=1.12cm,
+  st/.style={circle, fill=black!60, inner sep=0pt, minimum size=1.6mm},
+  go/.style={-{Stealth[length=1.8mm]}, line width=0.6pt, draw=ophgrey},
+  fin/.style={circle, draw=ophchecked, fill=ophchecked!35, line width=0.9pt, inner sep=0pt, minimum size=2.6mm}]
+\draw[-{Stealth[length=2mm]}, black!55] (0,-0.15)--(7.1,-0.15) node[right=1pt,align=left,font=\scriptsize,text=ophgrey] {what you\\see, \(B(x)\)};
+\draw[-{Stealth[length=2mm]}, black!55] (0,-0.15)--(0,3.75) node[rotate=90,above left=2pt and 0pt,font=\scriptsize,text=ophgrey] {the rest of the state};
+\foreach \x in {1.0,2.9,5.0} {\draw[densely dashed, ophnative!60, line width=0.5pt] (\x,-0.15)--(\x,3.6);}
+\draw[ophchecked, line width=1.5pt] plot[smooth] coordinates {(1.75,0.75)(2.9,1.05)(4.3,1.25)(5.35,1.55)(5.0,2.05)(4.6,2.5)(5.35,3.0)(6.8,3.2)};
+\node[font=\footnotesize, text=ophchecked] at (6.55,2.8) {consistent states \(C\)};
+% none
+\node[st] (a1) at (1.0,0.5) {}; \node[st] (a2) at (1.0,1.5) {}; \node[st] (a3) at (1.0,2.7) {};
+\draw[go] (a1) to[bend left=28] (a2); \draw[go] (a2) to[bend left=28] (a3); \draw[go] (a3) to[bend left=32] (a1);
+% one
+\node[st] (b1) at (2.9,2.9) {}; \node[st] (b2) at (2.9,0.2) {}; \node[fin] (bf) at (2.9,1.05) {};
+\draw[go] (b1)--(bf); \draw[go] (b2)--(bf);
+% many
+\node[st] (c1) at (5.0,3.55) {}; \node[st] (c2) at (5.0,0.35) {};
+\node[fin] (cf1) at (5.0,1.41) {}; \node[fin] at (5.0,2.05) {}; \node[fin] (cf2) at (5.0,2.80) {};
+\draw[go] (c1)--(cf2); \draw[go] (c2)--(cf1);
+\node[font=\footnotesize, align=center, anchor=north] at (1.0,-0.5) {none:\strut\\no run settles};
+\node[font=\footnotesize, align=center, anchor=north] at (2.9,-0.5) {one: every settled\strut\\run ends here};
+\node[font=\footnotesize, align=center, anchor=north] at (5.0,-0.5) {many: what you see\strut\\is not enough};
+\end{tikzpicture}
+\caption{The argument at a glance. A step changes the rest of the state and keeps what
+you see, so runs move along the dashed lines. They can settle only on the green curve
+of consistent states. What you get is settled by what you see when the dashed line
+meets the curve once.}
+\label{fig:glance}
+\end{figure}
 
-\section{Introduction}\label{sec:intro}
-
-A confluent rewrite system has a familiar geometry: paths may split, but paths from the same source eventually rejoin.  In many applications the source itself is hidden.  What is fixed is an interface, input, conserved sector, sensor record, or boundary condition.  The relevant question is then not
-\[
- x\to^*y,\quad x\to^*z\quad\Longrightarrow\quad y\downarrow z,
-\]
-but rather
-\[
- B(x)=B(x')\quad\Longrightarrow\quad
- \text{the settled observable outputs of }x\text{ and }x'\text{ agree}.
-\]
-The two statements have different proof obligations.  Confluence is a property of paths.  Observable reconstruction is a property of the consistent set and of the observation map on that set.
-
-We use \emph{observation-determined normal form} for a settled state determined
-through an observation map on the consistent set.  This is distinct from the
-control-theory use of \enquote{observable normal form} for a state-space form
-obtained by coordinate transformation, including in Boolean control networks
-\citep{ChengLiQi2010}.
-
-Let $Q$ be a state space after quotienting representation changes that are regarded as silent, let $C\subseteq Q$ be the consistent states, and let
-\[
- B:Q\longrightarrow\cB
-\]
-be protected observable data.  For $b\in\cB$, set
-\[
- C_b:=C\cap B^{-1}(b).
-\]
-The three possibilities
-\[
- |C_b|=0,\qquad |C_b|=1,\qquad |C_b|>1
-\]
-mean, respectively, that the observation is unrealizable, reconstructing, or ambiguous.  Termination and confluence do not alter this trichotomy.  They control how a computation reaches $C$; they do not determine how many points of $C$ share one observation.
-
-The distinction becomes more consequential under perturbation.  Exact injectivity of $B|_C$ says nothing about conditioning.  A sequence of finite systems may have injective observation maps at every stage and nevertheless become arbitrarily unstable under refinement.  To capture the missing information, we use two moduli:
-\begin{enumerate}[label=(\roman*)]
-\item an error-bound modulus carrying a constraint residual to distance from $C$;
-\item an inverse-observation modulus carrying observation discrepancy within $C$ to state discrepancy.
+\begin{enumerate}[leftmargin=2em,itemsep=2pt]
+\item Let steps keep the visible data and stop exactly at consistent states. Then all
+starts with the same visible data settle alike, in every order of work, exactly when
+no two consistent states share these data (Theorem~\ref{thm:cross-source-modulo}).
+\tagLean
+\item If states are almost consistent and look almost alike, two quantities of the
+system bound their distance (Theorem~\ref{thm:master-bound}), and the bound can be
+attained (Theorem~\ref{thm:sharpness}). \tagLean
+\item Solving and coarsening almost commute, and the errors of many levels add up
+(Theorem~\ref{thm:tower}) \tagLean. If the sum is finite, all solvers have one common
+limit under refinement (Theorem~\ref{thm:limit}). \tagProved
+\item A random search can fail in four ways. Each has its own test, and the tests
+look only at which steps are possible (Theorem~\ref{thm:protected-profile}).
+\tagLean
+\item When every repair lowers a count of defects, every order of work that neglects
+no defect forever settles, within a bound set by the count and the wasted attempts
+(Theorem~\ref{thm:oph-cumulative-attempt-capacity}). \tagLean
+\item When each part of the state is a function of earlier parts, one sweep
+settles everything (Theorem~\ref{thm:functional}) \tagLean. Without such an order
+the basic questions are complete for NP, coNP and \(\Pi_2^P\)
+(Theorem~\ref{thm:complexity}). \tagProved
 \end{enumerate}
-The first is an error-bound or metric-subregularity object in the sense of
-variational analysis
-\citep{Hoffman1952,Kruger2015,CibulkaDontchevKruger2018,DontchevRockafellar2014}.
-The second is the modulus of continuity of the inverse of $B|_C$.  Both notions
-are standard.  Their use as an \emph{observation-determined normal-form
-certificate} for constraint and rewrite systems yields the uniform and
-multi-stage refinement calculus developed here.
 
-Within the OPH theory these results are tools of the repair-mathematics
-layer, in which local agreement repair is required to reach a globally
-consistent state. They state when such a settled state is fixed by protected
-observations, how stably that holds under refinement, which schedulers and
-attempt budgets reach it, and when no local repair can construct it. They
-are mathematics on their stated domains and assume no physical
-interpretation of the quotient, the observation map or the scheduler.
+Step 1 is close to the classical theory of unique normal
+forms~\cite{Newman1942,Huet1980,BaaderNipkow1998,Terese2003}. Confluence compares
+runs from \emph{one} start. Here the start is hidden, and runs from \emph{all} starts
+that look alike are compared. The two quantities of step 2 are an error
+bound~\cite{Hoffman1952,Kruger2015,CibulkaDontchevKruger2018} and the continuity of an
+inverse map. A statement tagged \emph{Lean} also has a machine-checked proof, listed at
+the end.
 
-The settling results apply to classical record repair, and the executable
-model of the theory \citep{ophExecutable} renews its observers' public
-records by such a repair. Its reciprocal seam law runs on a fixed sphere of
-triangular cells, one observer per cell, and three gateways join each cell to
-neighbouring observers; a gateway counts once both observers it joins have
-enrolled it \citep{ophSeamLaw}. Each observer keeps a home journal. Version 0
-holds its own home reading. At version \(r\) the observer compares the
-version-\((r-1)\) journals of its enrolled neighbours and accepts each unseen
-origin once with its initial reading and first supplier, and the first
-comparison that adds nothing seals the journal. By induction on the version,
-the journal at version \(r\) holds exactly the origins within \(r\) enrolled
-gateways \citep{ophReceiptShells}, so observer \(i\) makes exactly \(e_i\)
-productive updates, its enrolled eccentricity, and seals at version
-\(e_i+1\). Protected home readings, a strictly decreasing count of missing
-origins, a local diamond and consistency at irreducibility meet the premises
-of the finite quotient normal-form theorem
-\citep[Definition~3.5 and Theorem~3.9]{ophConsensusProtocol}: every maximal
-accepted schedule gives each observer one complete public history. On the
-archived level-202 run, cut at radius 13,952 around observer 0, observer 0
-records the first reports of 284,099,809 origins, its own included, and
-seven receivers around it share the first reports of 152,773,440 origins;
-a reader that withholds observer 0's reported port recovers its first
-supplier on all 284,031,758 origins that reach observer 0 and its three
-neighbours \citep{ophSimulationData}. The local diamond carries the
-uniqueness of the history. Comparing against whatever version a neighbour
-holds at the request keeps the final journals but makes their versions
-schedule-dependent, so the local diamond fails once the history belongs to
-the public output. The same seams carry the law's material repair, which
-keeps an observation of its own. A comparison of a double and a vacancy
-turns them into two single loads and shifts the oriented electric flux of
-their link, read with opposite signs at its two endpoints, by the charge
-that crosses it. Every repair therefore leaves the Gauss residual, outward
-flux minus local charge, unchanged at each end, and on a balanced
-preparation the outward fluxes summed over a closed cut read the enclosed
-charge whichever repairs ran inside \citep{ophSeamLaw}.
+\paragraph{Why Observer Patch Holography uses these results.}
+There the visible data are the first readings of the observers, the settled state is
+their shared history, and the consensus paper
+\citep[Theorems~4.1 and~7.3]{ophConsensusProtocol} proves that this history settles
+in every order of work.
 
-\subsection{The certificate and its scope}
+\section{When what you see settles what you get}
+\label{sec:exact}
 
-The quantitative core combines an error-bound modulus $\eta_\Phi$ with
-an inverse-observation modulus $\omega_B$. With attained consistent
-witnesses and a Lipschitz observation map, it gives
-\begin{equation}\label{eq:intro-master}
-\begin{split}
- d_Q(x,y)\le{}&\eta_\Phi(\delta_x)+\eta_\Phi(\delta_y)\\
- &+\omega_B\!\left(d_{\cB}(Bx,By)
- +L_B[\eta_\Phi(\delta_x)+\eta_\Phi(\delta_y)]\right).
-\end{split}
-\end{equation}
-The equal-residual coefficient is sharp. The same two interfaces yield
-approximate naturality, telescoping refinement bounds and cross-level
-solver comparison. Separate finite theorems classify repair existence,
-protected first-hit behavior, fair scheduling, attempt budgets and fixed
-computation federations. None supplies a probability law, physical clock
-or continuum field interpretation without additional data.
+\begin{intuition}
+Two things are asked of the work on a puzzle. Nobody touches the print, and nobody
+stops while a rule is broken or goes on when none is. Then a finished puzzle is an
+allowed picture with the print of the newspaper, whatever happened on the way. Count
+the allowed pictures with this print. If there are none, nobody ever finishes. If
+there is one, everybody who finishes has it. If there are several, nothing in the
+newspaper tells you which one you will see.
+\end{intuition}
 
-\section{Relation to existing theory}\label{sec:related}
+A \emph{system} consists of a set \(Q\) of states, a set \(C\subseteq Q\) of
+\emph{consistent} states, a map \(B:Q\to\cB\), the \emph{observation}, and a relation
+\(x\to y\), a \emph{step} from \(x\) to \(y\). A \emph{run} is a finite sequence of
+steps, possibly empty, and \(x\to^*y\) means that a run leads from \(x\) to \(y\). A
+state is \emph{settled}, or a normal form, when no step leaves it. We assume:
+\begin{description}[leftmargin=2.2em,itemsep=2pt]
+\item[(S1) Steps keep what you see.] If \(x\to y\), then \(B(x)=B(y)\).
+\item[(S2) Settled means consistent.] A state is settled exactly when it is in \(C\).
+\end{description}
+For an observation \(b\) let \(C_b=\{c\in C:\ B(c)=b\}\).
 
-The exact set-theoretic interface specializes classical unique-normal-form
-and rewriting theory \citep{Newman1942,Huet1980,BaaderNipkow1998,Terese2003},
-including confluence modulo equivalence
-\citep{ChristiansenKirkeby2016,GallFruehwirth2018,CampbellPlump2021}.
-Here the observation map acts after the representation quotient and need
-only be injective on the consistent subset. Unlike quantitative rewriting
-\citep{GavazzoDiFlorio2022}, the bound measures disagreement between outputs,
-not a metric rewrite path.
-
-Error bounds, inverse continuity and approximate inverse systems are
-standard \citep{Kruger2015,CibulkaDontchevKruger2018,DontchevRockafellar2014,
-MardesicSegal1989,MardesicRubin1989,Mardesic1993}. The contribution is their
-explicit composition into receipt-conditioned comparisons and a
-solver-independent projective limit. The linear specialization is an
-observability problem \citep{Kailath1980,MontanariEtAl2023,Kravaris2024}.
-Local extension and repair obstructions are related to database consistency
-and global-section problems
-\citep{BeeriEtAl1983,ArenasBertossiChomicki1999,AbramskyBrandenburger2011}.
-
-Fairness alone does not bound latency
-\citep{Lamport2000Fairness,DuboisTixeuil2011}; asynchronous fixing and
-weighted rewriting provide the relevant background
-\citep{AracenaEtAl2019,GadouleauRichard2018,Dijkstra1974,
-KopMiddeldorpSternagel2017,AvanziniYamada2025}.
-The source-specific result separates a compiler's linear emission-order
-sweep, order-sharp quadratic accepted paths, weak-fair attempts and
-bounded-waste contracts. Its ranked functional systems also fit the
-asynchronous determinacy framework \citep{Kahn1974,Abramsky2011}.
-Finite first-hit probabilities, closed classes and strong lumpability are
-standard \citep{Norris1997,KemenySnell1976,BaierKatoen2008,RogersPitman1981};
-the protected profile retains the source, target and observation data
-needed to distinguish their four obstructions.
-
-\section{Exact observable fibers}\label{sec:exact}
-
-\begin{definition}[Observable quotient system]
-An \emph{observable quotient system} is a tuple
-\[
- \mathfrak S=(Q,C,\cB,B),
-\]
-where $Q$ is a set, $C\subseteq Q$ is the consistent subset, $\cB$ is an observation set, and $B:Q\to\cB$ is the protected observation map.  In applications, $Q$ may itself be a quotient $\Sigma/\Gamma$ of presentations by gauge, implementation, or representation changes.
-\end{definition}
-
-\begin{definition}[Fiber trichotomy]
-For $b\in\cB$, define $C_b=C\cap B^{-1}(b)$.  The observation $b$ is \emph{unrealizable}, \emph{reconstructing}, or \emph{ambiguous} according as $|C_b|$ is $0$, $1$, or greater than $1$.  The system is \emph{observable-determined} if $B|_C$ is injective.
-\end{definition}
-
-\begin{definition}[Canonical partial normalizer]
-If $B|_C$ is injective, define
-\[
- \mathsf N_B:Q\longrightarrow C\sqcup\{\bot\}
-\]
-by returning the unique member of $C_{B(x)}$ when the fiber is nonempty and $\bot$ otherwise.  The symbol $\bot$ denotes a mathematically proved no-extension outcome, not a failure of search.
-\end{definition}
-
-\begin{remark}[Proof-carrying interpretation]
-For finite data with decidable membership and equality, exhaustive search
-returns the dependent alternative
-\[
- \left(\sum_{c\in C} [B(c)=B(x)]\right)
- \;\sqcup\;
- [C_{B(x)}=\varnothing].
-\]
-Thus \enquote{obstructed} carries a proof of empty fiber.  In the ordinary
-classical setting the same alternative is defined by excluded middle and
-choice, but injectivity alone is not an algorithm for deciding which side
-holds.  Even for finite succinct inputs, such a proof need not be
-computationally cheap; \cref{sec:complexity} shows that realizability is
-NP-complete.
-\end{remark}
-
-\begin{theorem}[Universal property]\label{thm:universal}
-The following are equivalent.
-\begin{enumerate}[label=(\alph*)]
-\item $B|_C$ is injective.
-\item There is a unique map $N:Q\to C\sqcup\{\bot\}$ such that:
-  \begin{enumerate}[label=(\roman*)]
-  \item $N(x)=c\in C$ implies $B(c)=B(x)$;
-  \item $N(x)=\bot$ if and only if $C_{B(x)}=\varnothing$;
-  \item $N(c)=c$ for all $c\in C$;
-  \item $B(x)=B(y)$ implies $N(x)=N(y)$.
-  \end{enumerate}
-\item $B|_C:C\to B(C)$ is a bijection.
+\begin{theorem}[What you see settles what you get]\label{thm:cross-source-modulo}
+Assume \textup{(S1)} and \textup{(S2)}, and let \(\approx\) be an equivalence relation
+on \(C\). The following are equivalent.
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item Consistent states with the same observation are equivalent.
+\item If \(B(x)=B(y)\) and runs from \(x\) and from \(y\) end at settled states
+\(n_x\) and \(n_y\), then \(n_x\approx n_y\). \tagLean
 \end{enumerate}
-If $B(Q)\subseteq B(C)$, then $N$ is a total idempotent retraction $Q\to C$ preserving $B$.
 \end{theorem}
 
-\begin{proof}
-If $B|_C$ is injective, every nonempty fiber contains exactly one point, so $\mathsf N_B$ has all listed properties and any competing map is forced to agree with it fiber by fiber.  Conversely, if $c,c'\in C$ have $B(c)=B(c')$, then boundary extensionality and the fixed-point property give $c=N(c)=N(c')=c'$.  The equivalence with (c) is immediate.
-\end{proof}
-
-Let $\to$ be a relation on $Q$, write $\to^*$ for its reflexive transitive closure, and let $\NF(\to)$ be the normal forms.
-
-\begin{definition}
-The relation $\to$ is \emph{observation preserving} if $x\to y$ implies $B(x)=B(y)$, and \emph{complete for $C$} if $\NF(\to)=C$.
-\end{definition}
-
-\begin{proposition}[Reachable normal forms live in the observable fiber]\label{prop:reachable-fiber}
-If $\to$ preserves $B$ and is complete for $C$, then every normal form reachable from $x$ belongs to $C_{B(x)}$.
-\end{proposition}
+\begin{intuition}
+The theorem is a statement about finished pictures and has nothing to say about the
+way there. One direction: both runs end at allowed pictures, and the print is the
+one they started with. The other direction: an allowed picture is a puzzle that is
+finished before anyone begins. Hand two of them with the same print to two people who
+do nothing, and (b) says that they must agree. The equivalence allows for
+differences nobody minds, such as the colour of the pencil.
+\end{intuition}
 
 \begin{proof}
-Completeness puts the reachable normal form in $C$, and observation preservation puts it in the fiber of $B(x)$.
+Assume (a). By (S2) \(n_x\) and \(n_y\) are in \(C\), and by (S1) along the runs
+\(B(n_x)=B(x)=B(y)=B(n_y)\). So \(n_x\approx n_y\). Assume (b), and let \(c,d\in C\)
+with \(B(c)=B(d)\). By (S2) the empty runs from \(c\) and \(d\) end at settled states,
+so \(c\approx d\).
 \end{proof}
 
-\begin{theorem}[Cross-source endpoint identification modulo equivalence]
-\label{thm:cross-source-modulo}
-Assume that $\to$ preserves $B$ and that $\NF(\to)=C$.  Let $\approx$ be
-an equivalence relation on $C$.  The following are equivalent:
-\begin{enumerate}[label=(\roman*)]
-\item for all $c,d\in C$, $B(c)=B(d)$ implies $c\approx d$;
-\item whenever $B(x)=B(y)$, $x\to^*n_x$, $y\to^*n_y$, and
-      $n_x,n_y\in\NF(\to)$, one has $n_x\approx n_y$.
-\end{enumerate}
-Thus observation identifiability modulo $\approx$ is exactly agreement modulo
-$\approx$ of reachable endpoints from \emph{possibly different} sources with
-the same observation.
-\end{theorem}
-
-\begin{proof}
-Under (i), \cref{prop:reachable-fiber} puts $n_x,n_y$ in $C$ and observation
-preservation gives $B(n_x)=B(x)=B(y)=B(n_y)$, hence $n_x\approx n_y$.
-Conversely, take $c,d\in C$ with $B(c)=B(d)$.  Since $C=\NF(\to)$ and
-$\to^*$ is reflexive, apply (ii) to $c\to^*c$ and $d\to^*d$.
-\end{proof}
-
-\begin{corollary}[Silent-quotient criterion]\label{cor:silent-quotient}
-In addition to the hypotheses of \cref{thm:cross-source-modulo}, suppose
-$c\approx d$ implies $B(c)=B(d)$.  Then $B|_C$ induces a surjection
-\[
- \overline B:C/{\approx}\longrightarrow B(C),\qquad [c]\longmapsto B(c),
-\]
-and $\overline B$ is injective, hence bijective, if and only if either
-condition of \cref{thm:cross-source-modulo} holds.  This includes quotients by
-silent representation or gauge changes; equality recovers ordinary endpoint
-uniqueness.
-\end{corollary}
-
-\begin{proof}
-Silence makes $\overline B$ well defined and it is surjective by its
-codomain.  Its injectivity says exactly that $B(c)=B(d)$ implies
-$[c]=[d]$, equivalently $c\approx d$.
-\end{proof}
-
-\begin{remark}[Three separate hypotheses]
-Same-source confluence compares arms of a peak from one state;
-\cref{thm:cross-source-modulo} compares endpoints from all sources in one
-observation fiber.  Weak normalization is a separate existence hypothesis
-ensuring that every source has at least one endpoint.  Strong normalization,
-fairness, or another liveness argument is needed to conclude that every
-allowed schedule settles.  None of these three hypotheses may be substituted
-for either of the others.
-\end{remark}
-
-\begin{remark}[Static fibers versus a stochastic scheduler]
-The fiber $C_b$ is determined by $(Q,C,B)$ alone.  Statements that a source
-reaches $C_b$ with positive probability, hits it almost surely, or selects one
-endpoint class require additional data: a transition kernel, a nonempty set of
-declared active sources, and an equivalence on first-hit endpoints.  None of
-those dynamic conclusions follows from singleton fibers or confluence alone;
-conversely, a stochastic reachability statement does not construct a local
-repair with prescribed write support.
-\end{remark}
-
-\begin{corollary}[Correct empty/singleton alternative]\label{cor:empty-singleton}
-Under the hypotheses of \cref{prop:reachable-fiber}:
-\begin{enumerate}[label=(\roman*)]
-\item if $C_b=\varnothing$, no state of $B^{-1}(b)$ reaches a normal form;
-\item if $C_b=\{c_b\}$, every reachable normal form from $B^{-1}(b)$ equals $c_b$;
-\item if, in addition, every state of $B^{-1}(b)$ is weakly normalizing, then every such state reduces to $c_b$, and $\to$ is confluent on that fiber.
+\begin{corollary}[None, one or many]\label{cor:empty-singleton}
+Assume \textup{(S1)} and \textup{(S2)}, and let \(x\) be a state with observation
+\(b\).
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item If \(C_b\) is empty, no run from \(x\) settles.
+\item If \(C_b=\{c\}\), every run from \(x\) that settles ends at \(c\). If every
+state with observation \(b\) has a run that settles, any two runs from such states can
+be continued to the common state \(c\).
+\item If \(C_b\) has two elements, two starts with observation \(b\) settle
+differently. \tagLean
 \end{enumerate}
 \end{corollary}
 
 \begin{proof}
-The first two claims follow directly from \cref{prop:reachable-fiber}.  For (iii), normalize both arms of any peak.  Their normal forms are both $c_b$, providing a join.
+A settled state reached from \(x\) is in \(C_b\) by (S1) and (S2). This gives (a) and
+the first half of (b). For the second half continue both runs until they settle. In
+(c) start at the two elements.
 \end{proof}
 
-The completeness hypothesis $\NF(\to)=C$ is sometimes too strong: a
-computation may halt uniquely and then fail a separate semantic audit.  The
-next theorem separates those two layers.
-
-\begin{theorem}[Audited terminal alternative]\label{thm:audited-terminal}
-Let $T=\NF(\to)$ be the computational terminal set and let $C\subseteq T$
-be the semantically consistent terminals.  Assume that $\to$ preserves $B$,
-every state is weakly normalizing, and $B|_T$ is injective.  Then every
-$x\in Q$ reaches a unique terminal $t_x\in T$, and
-\[
- B(t_x)=B(x),
- \qquad
- t_x\in C
- \quad\Longleftrightarrow\quad
- C_{B(x)}\ne\varnothing.
-\]
-Thus a realizable observation has a unique reachable terminal at its
-consistent extension, whereas an unrealizable observation can have a
-unique reachable terminal only outside $C$.  The theorem does not assert
-strong normalization of every execution.
-\end{theorem}
-
-\begin{proof}
-Weak normalization supplies a reachable $t_x\in T$, and observation
-preservation gives $B(t_x)=B(x)$.  Any other reachable terminal has the same
-observation, so injectivity of $B|_T$ makes it equal to $t_x$.  If
-$t_x\in C$, it witnesses a nonempty consistent fiber.  Conversely, if
-$c\in C_{B(x)}$, then $c\in T$ and $B(c)=B(t_x)$; injectivity on $T$ gives
-$c=t_x$, hence $t_x\in C$.
-\end{proof}
-
-When $T=C$, \cref{thm:audited-terminal} reduces to the realizable part of
-\cref{cor:empty-singleton}.  When $T\supsetneq C$, it prevents an audit
-failure from being misreported as nontermination or as a consistent normal
-form.
-
-\begin{remark}[Classical scope]
-Part (iii) is the invariant-fiber form of the classical implication from weak
-normalization and uniqueness of normal forms with respect to reduction to
-confluence.  It identifies the exact hypotheses needed for observable
-reconstruction.
-\end{remark}
-
-\section{Observational stability moduli}\label{sec:stability}
-
-Let $(Q,d_Q)$ be a finite metric space, let $(\cB,d_{\cB})$ be any metric
-space, let $\varnothing\ne C\subseteq Q$, and let
-$\Phi:Q\to\mathbb R_{\ge0}$ satisfy
-\[
- C=\Phi^{-1}(0).
-\]
-All maxima below therefore exist.  The same formulas extend to compact spaces
-by replacing maxima with suprema and imposing the continuity hypotheses stated
-in \cref{prop:compact-extension}; the displayed Lipschitz estimates continue
-to assume a finite Lipschitz constant for $B$.
-
-\begin{definition}[Residual error-bound modulus]
-Define
-\[
- \eta_\Phi(t):=
- \max\{\dist_Q(x,C):\Phi(x)\le t\}.
-\]
-An \emph{error-bound modulus} is any nondecreasing $\eta$ satisfying
-\[
- \dist_Q(x,C)\le\eta(\Phi(x)).
-\]
-\end{definition}
-
-\begin{definition}[Inverse-observation modulus]
-Define
-\[
- \omega_B(r):=
- \max\{d_Q(c,c'):c,c'\in C,\ d_{\cB}(Bc,Bc')\le r\}.
-\]
-The system is \emph{stably observable-determined} if $\omega_B(r)\to0$ as $r\downarrow0$.
-\end{definition}
-
-\begin{proposition}[Minimality of the intrinsic moduli]\label{prop:minimal-moduli}
-The functions $\eta_\Phi$ and $\omega_B$ are nondecreasing. The following also hold:
-\begin{enumerate}[label=(\roman*)]
-\item $\eta_\Phi(0)=0$;
-\item $\eta_\Phi$ is the least nondecreasing error-bound modulus on the attained residual values;
-\item $\omega_B(0)=0$ if and only if $B|_C$ is injective;
-\item $\omega_B$ is the least nondecreasing modulus satisfying
-\[
- d_Q(c,c')\le\omega(d_{\cB}(Bc,Bc'))\qquad(c,c'\in C).
-\]
+\begin{proposition}[The solver]\label{thm:universal}
+There is a map \(N:Q\to C\cup\{\none\}\) with the properties
+\begin{enumerate}[label=\textup{(\roman*)},itemsep=1pt]
+\item \(N(c)=c\) for \(c\in C\),
+\item \(N(x)=N(y)\) whenever \(B(x)=B(y)\),
+\item \(N(x)=\none\) exactly when \(C_{B(x)}\) is empty
 \end{enumerate}
-For finite $C$, injectivity of $B|_C$ implies that there is an $r_0>0$ such that
-$\omega_B(r)=0$ for $0\le r<r_0$.  When $|C|>1$, one may take $r_0$ to be
-the minimum distance between distinct points of $B(C)$; when $|C|=1$, any
-positive $r_0$ works.
+if and only if no two elements of \(C\) have the same observation. It is then unique.
+\tagLean
 \end{proposition}
 
 \begin{proof}
-Monotonicity follows from inclusion of the defining sets.  Since $C=\Phi^{-1}(0)$, residual zero has distance zero from $C$.  If $\eta$ is any nondecreasing error-bound modulus and $\Phi(x)\le t$, then $\dist(x,C)\le\eta(\Phi(x))\le\eta(t)$; taking the maximum gives $\eta_\Phi(t)\le\eta(t)$.  The proof for $\omega_B$ is identical.  The statement at zero is exactly injectivity, and finiteness gives a positive minimum separation among distinct boundary images.
+If \(B(c)=B(c')\) for \(c,c'\in C\), then \(c=N(c)=N(c')=c'\). Conversely, let every
+\(C_b\) have at most one element. If \(C_{B(x)}=\{c\}\), then (i) and (ii) force
+\(N(x)=N(c)=c\), and otherwise (iii) forces \(N(x)=\none\). The map defined in this
+way has the three properties.
 \end{proof}
 
-Let $L_B$ be any Lipschitz constant for $B$ on $Q$.
+We call \(N\) the \emph{solver} of the system. Every run that settles computes it.
 
-\begin{theorem}[Heterogeneous two-output estimate]\label{thm:master-bound}
-If $x,y\in Q$ satisfy
+\begin{example}[What goes wrong without the assumptions]\label{ex:separations}
+\emph{One outcome per start is not enough.} Let \(Q=C=\{a,b\}\) with no steps and one
+observation for both. Every start has exactly one outcome, and the observation does not
+tell which. \emph{Steps have to keep what you see.} Let \(Q=\{x,c,d\}\),
+\(C=\{c,d\}\), \(B(x)=B(c)=0\), \(B(d)=1\), with the single step \(x\to d\). The only
+consistent state with observation \(0\) is \(c\), and \(x\) settles at \(d\).
+\end{example}
+
+\section{Almost consistent, almost the same print}
+\label{sec:stability}
+
+\begin{intuition}
+Real print is smudged and real solvers stop a little early. Two hand-ins can then
+differ for two reasons. A picture that breaks the rules a little may lie far from
+every allowed one: the rules are slack there. And two allowed pictures may be very
+different although their print is almost the same: the print is a poor guide there.
+Put a number on each of the two. Every comparison goes from the first hand-in to
+its nearest allowed picture, across to the other allowed picture, and back down to
+the second hand-in. So the two numbers add up to a bound on any difference.
+\end{intuition}
+
+Let \(Q\) and \(\cB\) be metric spaces, both distances written \(d\), and let \(Q\) be
+compact, for example finite. Let \(\Phi:Q\to[0,\infty)\) be continuous, the \emph{residual} that
+measures how badly the rules are broken, with \(C=\{x:\ \Phi(x)=0\}\) not empty. Let
+\(d(Bx,By)\le L\,d(x,y)\) for all \(x,y\), and put
 \[
- \Phi(x)\le\delta_x,\qquad \Phi(y)\le\delta_y,
- \qquad d_{\cB}(Bx,By)\le\eps,
+ \eta(t)=\max\{\dist(x,C):\ \Phi(x)\le t\},\qquad
+ \omega(r)=\max\{d(c,c'):\ c,c'\in C,\ d(Bc,Bc')\le r\}.
 \]
-then
+The maxima are attained, because \(Q\) and \(C\) are compact. Both functions are
+nondecreasing, and \(\eta(0)=0\).
+
+\begin{lemma}[Both errors vanish in the limit]\label{lem:moduli}
+\(\eta(t)\to0\) as \(t\to0\). No two elements of \(C\) have the same observation exactly
+when \(\omega(0)=0\), and then \(\omega(r)\to0\) as \(r\to0\). \tagProved
+\end{lemma}
+
+\begin{proof}
+If \(\eta(t)\) did not tend to zero, there would be \(x_n\) with \(\Phi(x_n)\to0\) and
+\(\dist(x_n,C)\ge a>0\). A limit point \(x\) of them has \(\Phi(x)=0\) and
+\(\dist(x,C)\ge a\), which is impossible. The second statement repeats the definition
+of \(\omega(0)\). If \(\omega(r)\) did not tend to zero, there would be pairs in \(C\)
+at distance at least \(a>0\) with \(d(Bc_n,Bc'_n)\to0\). A limit pair in \(C\) has equal
+observations and distance at least \(a\), which contradicts \(\omega(0)=0\).
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1.45cm,y=1.1cm,
+  pt/.style={circle, fill=ophnative, inner sep=0pt, minimum size=1.8mm},
+  ft/.style={circle, fill=ophchecked, inner sep=0pt, minimum size=1.8mm},
+  dm/.style={{Stealth[length=1.5mm]}-{Stealth[length=1.5mm]}, line width=0.6pt, draw=ophdeclared}]
+\draw[-{Stealth[length=2mm]}, black!55] (0,0)--(8.2,0) node[below left=3pt and -4pt,font=\scriptsize,text=ophgrey] {what you see, \(B(x)\)};
+\draw[-{Stealth[length=2mm]}, black!55] (0,0)--(0,3.5) node[rotate=90,above left=2pt and 0pt,font=\scriptsize,text=ophgrey] {the rest};
+\draw[ophchecked, line width=1.5pt] plot[smooth] coordinates {(0.4,0.75)(1.4,0.95)(2.6,1.0)(3.6,1.2)(4.6,1.35)(5.25,1.6)(5.45,2.3)(5.7,2.95)(6.5,3.1)(7.6,3.15)};
+\node[font=\footnotesize, text=ophchecked] at (7.2,2.8) {\(C\)};
+\node[ft] (cx) at (1.5,0.955) {}; \node[ft] (cy) at (3.5,1.18) {};
+\node[pt] (x) at (1.35,1.95) {}; \node[pt] (y) at (3.3,2.2) {};
+\node[font=\footnotesize] at (1.12,2.1) {\(x\)}; \node[font=\footnotesize] at (3.08,2.35) {\(y\)};
+\node[font=\footnotesize] at (1.55,0.62) {\(c_x\)}; \node[font=\footnotesize] at (3.6,0.84) {\(c_y\)};
+\draw[dm] (x)--(cx) node[midway,right,font=\scriptsize,text=ophdeclared] {\(\le\eta\)};
+\draw[dm] (y)--(cy) node[midway,right,font=\scriptsize,text=ophdeclared] {\(\le\eta\)};
+\draw[dm] (cx) to[bend right=16] node[midway,below,font=\scriptsize,text=ophdeclared] {\(\le\omega\)} (cy);
+\draw[densely dotted, black!60] (5.22,0)--(5.22,1.55); \draw[densely dotted, black!60] (5.68,0)--(5.68,2.9);
+\draw[dm] (5.22,0.22)--(5.68,0.22); \node[font=\scriptsize,text=ophdeclared] at (5.95,0.22) {\(r\)};
+\draw[densely dotted, black!60] (5.22,1.58)--(6.35,1.58); \draw[densely dotted, black!60] (5.7,2.95)--(6.35,2.95);
+\draw[dm] (6.25,1.58)--(6.25,2.95) node[midway,right,font=\scriptsize,text=ophdeclared] {\(\omega(r)\)};
+\node[font=\footnotesize, align=center] at (6.95,1.15) {steep: a poor guide};
+\end{tikzpicture}
+\caption{The two quantities. Two states \(x\) and \(y\) are compared through their
+nearest consistent states: down, across, and up. On the right the curve of
+consistent states is steep. A small difference \(r\) in what you see allows a large
+difference \(\omega(r)\) between consistent states, although the observation settles
+the state exactly.}
+\label{fig:moduli}
+\end{figure}
+
+\begin{theorem}[The error bound]\label{thm:master-bound}
+If \(\Phi(x)\le\delta_x\), \(\Phi(y)\le\delta_y\) and \(d(Bx,By)\le\eps\), then with
+\(h=\eta(\delta_x)+\eta(\delta_y)\)
 \begin{equation}\label{eq:master-bound}
-\begin{split}
- d_Q(x,y)\le{}&\eta_\Phi(\delta_x)+\eta_\Phi(\delta_y)\\
- &+\omega_B\!\left(
- \eps+L_B[\eta_\Phi(\delta_x)+\eta_\Phi(\delta_y)]
- \right).
-\end{split}
+ d(x,y)\ \le\ h+\omega\bigl(\eps+L\,h\bigr).
 \end{equation}
 \end{theorem}
 
 \begin{proof}
-Choose nearest points $c_x,c_y\in C$.  Then
-\[
- d_Q(x,c_x)\le\eta_\Phi(\delta_x),\qquad
- d_Q(y,c_y)\le\eta_\Phi(\delta_y).
-\]
-Lipschitz continuity and the triangle inequality give
-\begin{align*}
- d_{\cB}(Bc_x,Bc_y)
- &\le d_{\cB}(Bc_x,Bx)+d_{\cB}(Bx,By)+d_{\cB}(By,Bc_y)\\
- &\le \eps+L_B[\eta_\Phi(\delta_x)+\eta_\Phi(\delta_y)].
-\end{align*}
-The definition of $\omega_B$ bounds $d_Q(c_x,c_y)$.  A final triangle inequality yields \eqref{eq:master-bound}.
+Let \(c_x\) and \(c_y\) be nearest points of \(C\). Then
+\(d(x,c_x)\le\eta(\delta_x)\) and \(d(y,c_y)\le\eta(\delta_y)\). The observations of
+\(c_x\) and \(c_y\) differ by at most
+\(L\,d(c_x,x)+\eps+L\,d(y,c_y)\le\eps+Lh\), so \(d(c_x,c_y)\le\omega(\eps+Lh)\). Add the
+three distances.
 \end{proof}
 
-The symmetric form used most often is
-\begin{equation}\label{eq:symmetric-bound}
- d_Q(x,y)\le
- 2\eta_\Phi(\delta)+
- \omega_B\!\left(\eps+2L_B\eta_\Phi(\delta)\right).
-\end{equation}
-
-\begin{corollary}[Rate transfer]\label{cor:rate-transfer}
-Suppose, on the residual and observation ranges under consideration,
-\[
- \eta_\Phi(t)\le a t^p,
- \qquad
- \omega_B(r)\le b r^q
-\]
-for constants $a,b\ge0$ and exponents $p,q>0$.  Then
-\[
-\begin{split}
- d_Q(x,y)\le{}&a(\delta_x^p+\delta_y^p)\\
- &+b\!\left(\eps+L_Ba(\delta_x^p+\delta_y^p)\right)^q
-\end{split}
-\]
-under the hypotheses of \cref{thm:master-bound}.  In particular, linear
-error bounds and a Lipschitz inverse give a linear output certificate.
-\end{corollary}
-
-\begin{proof}
-Substitute the two rate bounds into \eqref{eq:master-bound}.
-\end{proof}
-
-\subsection{Optimality and the exact observational modulus}
-
-\begin{definition}[Settled-output modulus]
-For $\delta,r\ge0$, define
-\[
- \Theta_{\Phi,B}(\delta,r):=
- \max\left\{
- d_Q(x,y):\Phi(x),\Phi(y)\le\delta,
- \ d_{\cB}(Bx,By)\le r
- \right\}.
-\]
-\end{definition}
-
-\begin{theorem}[Sharpness]\label{thm:sharpness}
-The following statements hold.
-\begin{enumerate}[label=(\roman*)]
-\item At zero residual,
-\[
- \Theta_{\Phi,B}(0,r)=\omega_B(r).
-\]
-Thus the inverse-observation term in \eqref{eq:symmetric-bound} is exact.
-\item No universal estimate of the form
-\[
- \Theta_{\Phi,B}(\delta,0)\le a\,\eta_\Phi(\delta)+\omega_B(0)
-\]
-can hold for all finite metric systems with a constant $a<2$.
+\begin{theorem}[The bound is sharp]\label{thm:sharpness}
+The bound \textup{(\ref{eq:master-bound})} is attained in two cases.
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item For exact states: the largest \(d(x,y)\) with \(\Phi(x)=\Phi(y)=0\) and
+\(d(Bx,By)\le r\) is \(\omega(r)\).
+\item For slack rules: some system with \(\omega=0\) has two states with \(\Phi\le1\),
+equal observations and distance \(2\eta(1)\). \tagLean
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-When $\delta=0$, the admissible points are precisely $C$, so the two defining maxima coincide.
-
-For (ii), fix $s>0$ and let $Q=\{c,x,y\}$ with distances
-\[
- d(c,x)=d(c,y)=s,\qquad d(x,y)=2s.
-\]
-Let $C=\{c\}$, let $B$ be constant, and set $\Phi(c)=0$, $\Phi(x)=\Phi(y)=1$.  Then $\eta_\Phi(1)=s$, $\omega_B(0)=0$, and $\Theta_{\Phi,B}(1,0)=2s$.
+(a) is the definition of \(\omega\). For (b) let \(Q=\{c,x,y\}\) with
+\(d(c,x)=d(c,y)=1\) and \(d(x,y)=2\), let \(B\) be constant, \(\Phi(c)=0\) and
+\(\Phi(x)=\Phi(y)=1\). Then \(\eta(1)=1\) and \(d(x,y)=2\).
 \end{proof}
 
-\begin{remark}
-The theorem does not assert that every term in \eqref{eq:master-bound} can be attained simultaneously in every structured class.  It states the correct universal boundary: the observation term is forced on $C$, and the coefficient $2$ on two independent residual errors is globally sharp.
-\end{remark}
+Two uses follow at once. The first is about the order of work, the second about the
+error of one solver.
 
-\subsection{Approximate schedule independence}
-
-A finite execution is a sequence $x=x_0\to x_1\to\cdots\to x_n$.  It is $(\delta,\beta)$-\emph{settled} if its endpoint $z$ satisfies
-\[
- \Phi(z)\le\delta,
- \qquad d_{\cB}(Bz,Bx)\le\beta.
-\]
-No exact observation-preservation assumption is made.
-
-\begin{corollary}[Approximate schedule independence]\label{cor:schedule}
-Suppose two executions start at the same state $x$ and end at $z_1,z_2$, where the $i$th execution is $(\delta_i,\beta_i)$-settled.  Then
-\begin{equation}\label{eq:schedule}
-\begin{split}
- d_Q(z_1,z_2)\le{}&\eta_\Phi(\delta_1)+\eta_\Phi(\delta_2)\\
- &+\omega_B\!\left(
- \beta_1+\beta_2+L_B[\eta_\Phi(\delta_1)+\eta_\Phi(\delta_2)]
- \right).
-\end{split}
-\end{equation}
-The same bound holds for executions starting from two different states with equal initial observations.
+\begin{corollary}[Nearly settled runs]\label{cor:schedule}
+The bound applies to runs and to solvers. \tagLean
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item Let two runs start from states with equal observations and end at \(z_1\) and
+\(z_2\), where \(\Phi(z_i)\le\delta_i\) and the observation has moved by at most
+\(\beta_i\) along run \(i\). Then \textup{(\ref{eq:master-bound})} bounds
+\(d(z_1,z_2)\) with \(h=\eta(\delta_1)+\eta(\delta_2)\) and \(\eps=\beta_1+\beta_2\).
+\item Let \(N(q)\in C\) have the same observation as \(q\), and let \(\hat x\) satisfy
+\(\Phi(\hat x)\le\delta\) and \(d(B\hat x,Bq)\le\beta\). Then
+\begin{equation}\label{eq:solver-error}
+ d(\hat x,N(q))\ \le\ e(\delta,\beta):=\eta(\delta)+\omega\bigl(\beta+L\,\eta(\delta)\bigr).
+ \end{equation}
+\end{enumerate}
 \end{corollary}
 
 \begin{proof}
-The endpoint observation discrepancy is at most $\beta_1+\beta_2$.  Apply \cref{thm:master-bound}.
+(a) The observations of \(z_1\) and \(z_2\) differ by at most \(\beta_1+\beta_2\).
+(b) Take \(x=\hat x\) and \(y=N(q)\) in Theorem~\ref{thm:master-bound}, with
+\(\delta_y=0\).
 \end{proof}
 
-\begin{corollary}[High-probability schedules]\label{cor:probabilistic}
-Let $Z_1,Z_2$ be random endpoints of two schedules from a common initial state in finite $Q$.  Suppose schedule $i$ is $(\delta_i,\beta_i)$-settled with probability at least $1-p_i$.  Let $D$ denote the right-hand side of \eqref{eq:schedule}.  Then
-\[
- \mathbb P[d_Q(Z_1,Z_2)\le D]\ge1-p_1-p_2
-\]
-and
-\[
- \mathbb E[d_Q(Z_1,Z_2)]
- \le D+(p_1+p_2)\diam(Q).
-\]
-\end{corollary}
+\begin{example}[Good at every level, bad as a family]\label{ex:nonuniform}
+For \(n\ge1\) let \(Q_n=C_n=\{0,1\}\) with the two states at distance one, and let
+\(B_n(0)=0\), \(B_n(1)=1/n\). At every level the observation settles the state
+exactly. For every \(r>0\) all levels with \(1/n\le r\) have \(\omega_n(r)=1\). So one
+reading error \(r\), however small, is fatal at high resolution. The residual can fail
+in the same way: take \(C_n=\{0\}\), \(B_n\) constant, \(\Phi_n(0)=0\) and
+\(\Phi_n(1)=1/n\). Then \(\eta_n(t)=1\) for all \(n\ge1/t\).
+\end{example}
 
-\begin{proof}
-Use the union bound for the two settling events.  On their intersection apply \cref{cor:schedule}; on its complement use the diameter bound.
-\end{proof}
+\section{Finer and finer}
+\label{sec:refinement}
 
-The preceding result consumes a probabilistic settling receipt.  The following
-standard drift calculation is one finite mechanism for producing such a
-receipt.
+\begin{intuition}
+Print the same puzzle at higher and higher resolution, so that blurring a fine puzzle
+gives the coarser one. There are two ways to a coarse picture: solve the fine puzzle
+and blur the result, or blur the puzzle and solve the coarse one. If both give almost
+the same at every pair of neighbouring levels, then from any height you can come down
+level by level, swapping ``solve'' and ``blur'' once per level, and the small
+differences add up. If the sum stays finite, the blurred solutions of finer and finer
+puzzles close in on one picture.
+\end{intuition}
 
-\begin{proposition}[Finite Markov drift receipt]\label{prop:markov-receipt}
-Let $K$ be a Markov kernel on finite $Q$, write
+For \(n=0,1,2,\dots\) let a system \((Q_n,C_n,B_n,\Phi_n)\) as in
+Section~\ref{sec:stability} be given, with constants \(L_n\) and functions
+\(\eta_n,\omega_n\). Assume that each observation \(B_n(q)\) belongs to exactly one
+consistent state, so that the solver \(N_n:Q_n\to C_n\) has a value everywhere. Let
 \[
- (Kf)(x)=\sum_{y\in Q}K(x,y)f(y),
+ \rho_n:Q_{n+1}\to Q_n,\qquad \beta_n:\cB_{n+1}\to\cB_n
 \]
-and let $V:Q\to\mathbb R_{\ge0}$.  Suppose $0\le\kappa<1$,
-$\xi\ge0$, and
+be the coarsening of states and of observations. We say that level \(n\) has
+\emph{defects} \(\eps_n\) and \(\delta_n\) when
 \[
- (KV)(x)\le\kappa V(x)+\xi
- \qquad(x\in Q).
+ d\bigl(B_n(\rho_nq),\beta_n(B_{n+1}q)\bigr)\le\eps_n\ \ (q\in Q_{n+1}),\qquad
+ \Phi_n(\rho_nc)\le\delta_n\ \ (c\in C_{n+1}).
 \]
-For the chain $(X_n)$ started at $x$,
+So coarsening a solution breaks the coarse rules by at most \(\delta_n\), and
+coarsening almost respects the observation.
+
+\begin{proposition}[Solve and coarsen, coarsen and solve]\label{thm:one-step-naturality}
+For every \(q\in Q_{n+1}\), with \(e_n\) as in \textup{(\ref{eq:solver-error})},
 \[
- \mathbb E_x[V(X_n)]
- \le
- \kappa^nV(x)+
- \xi\frac{1-\kappa^n}{1-\kappa}.
+ d\bigl(\rho_nN_{n+1}q,\ N_n\rho_nq\bigr)\ \le\ e_n(\delta_n,2\eps_n).
 \]
-Consequently, for every $\delta>0$,
-\[
- \mathbb P_x[V(X_n)>\delta]
- \le
- \frac{\kappa^nV(x)+
- \xi(1-\kappa^n)/(1-\kappa)}{\delta}.
-\]
-If $V=\Phi$ and every transition with positive probability preserves $B$,
-then the complementary event supplies a $(\delta,0)$-settling receipt for
-\cref{cor:probabilistic}.  When the kernel is meant to sample rewrite
-schedules, its support must additionally consist of permitted rewrite steps
-or stuttering moves.  This is a one-time endpoint bound; pathwise confinement
-over a time interval requires an additional excursion or concentration
-hypothesis.
+If both defects are zero, then \(\rho_nN_{n+1}=N_n\rho_n\). \tagLean
 \end{proposition}
 
 \begin{proof}
-The tower property and the drift inequality give
-$a_{n+1}\le\kappa a_n+\xi$ for
-$a_n=\mathbb E_x[V(X_n)]$.  Induction solves this scalar recurrence and
-gives the displayed geometric sum.  The probability bound is Markov's
-inequality.  Positive-probability transitions preserve the initial
-observation along every sampled path.
+Put \(y=\rho_nN_{n+1}q\). Then \(\Phi_n(y)\le\delta_n\). The observation \(B_ny\) is
+within \(\eps_n\) of \(\beta_nB_{n+1}N_{n+1}q=\beta_nB_{n+1}q\), and this is within
+\(\eps_n\) of \(B_n\rho_nq\). So \(y\) is an approximate solution for the input
+\(\rho_nq\) with errors \(\delta_n\) and \(2\eps_n\), and
+Corollary~\ref{cor:schedule}(b) applies. For zero defects the bound is
+\(\omega_n(0)=0\).
 \end{proof}
 
-\begin{corollary}[Stationary and occupation receipts]
-\label{cor:markov-occupation}
-Under the hypotheses of \cref{prop:markov-receipt}, every stationary
-distribution $\pi$ satisfies, for $\delta>0$,
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=2.75cm,y=1.35cm,
+  q/.style={draw=ophnative, fill=ophnative!8, rounded corners=2pt, line width=0.6pt, minimum width=13mm, minimum height=6.5mm, inner sep=2pt, font=\footnotesize},
+  s/.style={q, draw=ophchecked, fill=ophchecked!10},
+  ar/.style={-{Stealth[length=2mm]}, line width=0.6pt, draw=ophgrey}]
+\foreach \i/\n in {0/n,1/n+1,2/n+2,3/m} {
+  \node[q] (q\i) at (\i,1) {\(q_{\n}\)};
+  \node[s] (s\i) at (\i,0) {\(N_{\n}q_{\n}\)};
+  \draw[ar] (q\i)--(s\i);}
+\draw[ar] (q1)--(q0) node[midway,above,font=\scriptsize,text=ophgrey] {coarsen};
+\draw[ar] (q2)--(q1); \draw[ar,densely dashed] (q3)--(q2);
+\node[font=\scriptsize,text=ophgrey,anchor=west] at (3.08,0.5) {solve};
+\draw[ar,draw=ophdeclared] (s1.south west) to[bend left=18] node[midway,below,font=\scriptsize,text=ophdeclared] {within \(a_n\)} (s0.south east);
+\draw[ar,draw=ophdeclared] (s2.south west) to[bend left=18] node[midway,below,font=\scriptsize,text=ophdeclared] {within \(a_{n+1}\)} (s1.south east);
+\draw[ar,draw=ophdeclared,densely dashed] (s3.south west) to[bend left=18] node[midway,below,font=\scriptsize,text=ophdeclared] {\(\cdots\)} (s2.south east);
+\end{tikzpicture}
+\caption{The tower. Above: one input at all levels. Below: its exact solutions.
+Coarsening the solution of one level lands close to the solution of the level below,
+within \(a_n\). Going down from level \(m\) to level \(n\), the errors add up.}
+\label{fig:tower}
+\end{figure}
+
+Let \(a_n\) be the supremum of \(d(\rho_nN_{n+1}q,N_n\rho_nq)\) over
+\(q\in Q_{n+1}\). It is at most \(e_n(\delta_n,2\eps_n)\). Write \(\rho_{m,n}=\rho_n\rho_{n+1}\cdots\rho_{m-1}\) for the
+coarsening from level \(m\) to level \(n\).
+
+\begin{theorem}[Errors add up]\label{thm:tower}
+Let all \(\rho_j\) be nonexpansive, \(d(\rho_jx,\rho_jy)\le d(x,y)\). For \(m>n\) and
+\(q\in Q_m\),
 \[
- \mathbb E_\pi V\le\frac{\xi}{1-\kappa},
- \qquad
- \pi\{V>\delta\}\le\frac{\xi}{(1-\kappa)\delta}.
+ d\bigl(\rho_{m,n}N_mq,\ N_n\rho_{m,n}q\bigr)\ \le\ \sum_{j=n}^{m-1}a_j. \tag*{\tagLean}
 \]
-For a chain started at $x$ and $N\ge1$,
-\[
- \mathbb E_x\!\left[\frac1N\sum_{n=0}^{N-1}
-       \mathbf1_{\{V(X_n)>\delta\}}\right]
- \le
- \frac{V(x)}{N\delta(1-\kappa)}
- +\frac{\xi}{\delta(1-\kappa)}.
-\]
-The same right-hand side bounds the probability of being outside the
-$\delta$-tube at an independent uniformly sampled time in
-$\{0,\ldots,N-1\}$.  When $\xi>0$, these expectation and occupation bounds do
-not imply infinite-horizon pathwise confinement; persistent noise can permit
-repeated excursions.
-\end{corollary}
-
-\begin{proof}
-Integrate the drift inequality against $\pi$ and use stationarity.  For the
-occupation bound, use
-$\mathbf1_{\{V>\delta\}}\le V/\delta$, sum the estimate in
-\cref{prop:markov-receipt}, and bound
-$\sum_{n=0}^{N-1}\kappa^n\le(1-\kappa)^{-1}$.
-\end{proof}
-
-\subsection{Compact and uniform families}
-
-\begin{proposition}[Compact-space extension]\label{prop:compact-extension}
-Let $Q$ be compact metric, let $C\subseteq Q$ be nonempty and closed, let $\Phi:Q\to\mathbb R_{\ge0}$ be continuous with $C=\Phi^{-1}(0)$, and let $B:Q\to\cB$ be continuous.  Then $\eta_\Phi(t)\to0$ as $t\downarrow0$.  If $B|_C$ is injective, then its inverse on $B(C)$ is uniformly continuous and $\omega_B(r)\to0$ as $r\downarrow0$.
-\end{proposition}
-
-\begin{proof}
-If $\eta_\Phi(t)$ did not tend to zero, there would be $t_n\downarrow0$ and $x_n$ satisfying $\Phi(x_n)\le t_n$ and $\dist(x_n,C)\ge a>0$.  A convergent subsequence has limit $x$ with $\Phi(x)=0$, hence $x\in C$, contradicting the distance bound.  The second statement follows because a continuous bijection from compact $C$ to the Hausdorff space $B(C)$ is a homeomorphism, whose inverse is uniformly continuous.
-\end{proof}
-
-Let $\{\mathfrak S_i\}_{i\in I}$ be a nonempty family of compact or finite metric systems with a common Lipschitz bound $L$ for the maps $B_i$.  Define
-\[
- H(t):=\sup_i\eta_i(t),\qquad
- \Omega(r):=\sup_i\omega_i(r).
-\]
-We assume these suprema are finite on the ranges under consideration; this
-uniform boundedness is not automatic when the diameters of the systems are
-unbounded.
-
-A \emph{uniform settled-output modulus} is a function
-$\Psi(t,r)$ such that
-$\Theta_{\Phi_i,B_i}(t,r)\le\Psi(t,r)$ for every $i\in I$.
-
-\begin{theorem}[Uniform observational stability]\label{thm:uniform-family}
-If $H(t)\to0$ and $\Omega(r)\to0$ at zero, then every member of the family satisfies the uniform estimate
-\[
- d_i(x,y)\le
- 2H(\delta)+\Omega(r+2LH(\delta))
-\]
-whenever $\Phi_i(x),\Phi_i(y)\le\delta$ and
-$d_{\cB_i}(B_ix,B_iy)\le r$.  Conversely, any uniform settled-output modulus restricts at zero residual to a modulus dominating $\Omega$.
 \end{theorem}
 
 \begin{proof}
-Apply \cref{thm:master-bound} stagewise and take suprema.  At zero residual, \cref{thm:sharpness}(i) gives the converse statement.
+For \(j=n,\dots,m\) let \(p_j=\rho_{j,n}N_j\rho_{m,j}q\): coarsen to level \(j\),
+solve there, coarsen to level \(n\). Then \(p_m=\rho_{m,n}N_mq\) and
+\(p_n=N_n\rho_{m,n}q\). With \(r=\rho_{m,j+1}q\) the points \(p_{j+1}\) and \(p_j\)
+are the images under \(\rho_{j,n}\) of \(\rho_jN_{j+1}r\) and \(N_j\rho_jr\). So their
+distance is at most \(a_j\).
 \end{proof}
 
-\begin{example}[Stagewise uniqueness without uniform stability]\label{ex:nonuniform}
-For $n\ge1$, let $C_n=Q_n=\{0,1\}$ with discrete state distance, and let $B_n(0)=0$, $B_n(1)=1/n$ in $\mathbb R$.  Every $B_n$ is injective, yet for every $r>0$ one has $\sup_n\omega_{B_n}(r)=1$.  Thus exact uniqueness at every finite stage does not supply a stable refinement limit.
+If \(\rho_{j,n}\) only has a Lipschitz constant \(K_{j,n}\), the term \(a_j\) is
+multiplied by it.
+
+\begin{theorem}[One limit for every solver]\label{thm:limit}
+Let all \(\rho_j\) be nonexpansive and \(\sum_ja_j<\infty\). Let \((q_n)\) be one input at
+all levels, \(\rho_nq_{n+1}=q_n\). At each level \(m\) let some method return a state
+\(\hat x_m\in Q_m\) with \(\Phi_m(\hat x_m)\le\delta'_m\) and
+\(d(B_m\hat x_m,B_mq_m)\le\beta'_m\), and let
+\(e_m(\delta'_m,\beta'_m)\to0\). Then for every \(n\) the limit
+\[
+ x_n=\lim_{m\to\infty}\rho_{m,n}\hat x_m
+\]
+exists and is the same for all such methods. One has \(\rho_nx_{n+1}=x_n\) and
+\(d(x_n,N_nq_n)\le\sum_{j\ge n}a_j\). If all \(a_j=0\), then \(x_n=N_nq_n\). \tagProved
+\end{theorem}
+
+\begin{intuition}
+Fix the resolution at which you look. The exact solutions of finer and finer puzzles,
+blurred to this resolution, move less and less, because what one more level can
+change is bounded by the remaining part of a finite sum. So they close in on one
+picture. A method that is not exact sits within its own error of the exact solution,
+and blurring does not enlarge the error. If the error goes to zero, the method is
+dragged to the same picture. Which method it was leaves no trace.
+\end{intuition}
+
+\begin{proof}
+Let \(y_m=\rho_{m,n}N_mq_m\). For \(s\ge r\ge n\), Theorem~\ref{thm:tower} between the
+levels \(r\) and \(s\), followed by \(\rho_{r,n}\), gives
+\(d(y_s,y_r)\le\sum_{j=r}^{s-1}a_j\). So \((y_m)\) is a Cauchy sequence in the compact
+space \(Q_n\) and has a limit \(x_n\). By (\ref{eq:solver-error}),
+\(d(\rho_{m,n}\hat x_m,y_m)\le d(\hat x_m,N_mq_m)\le e_m(\delta'_m,\beta'_m)\to0\). So
+\(\rho_{m,n}\hat x_m\) has the same limit, for every method. The map \(\rho_n\) is
+continuous and \(\rho_n\rho_{m,n+1}=\rho_{m,n}\), so \(\rho_nx_{n+1}=x_n\). The case
+\(r=n\) with \(s\to\infty\) is the last bound.
+\end{proof}
+
+The condition \(e_m\to0\) holds when \(\delta'_m,\beta'_m\to0\) and one bound serves
+all levels: \(\sup_n\eta_n(t)\to0\) and \(\sup_n\omega_n(r)\to0\) at zero, and
+\(L_n\le L\).
+
+\begin{example}[Small errors are not enough]\label{ex:nolimit}
+Take the first family of Example~\ref{ex:nonuniform} with \(\rho_n\) the identity and
+\(\beta_n(0)=0\), \(\beta_n(1/(n+1))=1/n\). All defects vanish, so all \(a_n=0\). For
+the input \(0\) the methods \(\hat x_m=0\) and \(\hat x_m=1\) both break no rule, and
+the second has observation error \(1/m\to0\). The limits are \(0\) and \(1\), and a
+method that alternates has none. Exact uniqueness at every level does not make a
+limit.
 \end{example}
 
-\begin{example}[Stagewise error bounds without a uniform error bound]\label{ex:nonuniform-residual}
-For $n\ge1$, let $Q_n=\{0,1\}$ with the discrete metric, let $C_n=\{0\}$, let $B_n$ be
-constant, and put
-\[
- \Phi_n(0)=0,\qquad \Phi_n(1)=1/n.
-\]
-For every fixed $n$, $\eta_n(t)\to0$ as $t\downarrow0$, and the unique
-consistent fiber is perfectly conditioned.  Nevertheless, for every
-$t>0$ one has $\sup_n\eta_n(t)=1$.  Thus uniform residual control and uniform
-inverse-observation control are independent requirements.
-\end{example}
+\section{Four ways a search can fail}
+\label{sec:repair}
 
-\paragraph{Executable uniformity controls.}
-The accompanying finite proof-obligation certificate stores descriptions of
-both infinite counterfamilies and an executable witness
-constructor: for every positive integer \(m\), choose stage \(n=m\) and
-radius or residual threshold \(1/m\).  The exact witness has observation or
-residual gap \(1/m\) and state error one.  Since \(1/m\to0\), the quantified
-examples above, rather than any fixed finite prefix, prove that the family
-moduli do not vanish.  The receipt regression-checks exact instances and
-records the cross-multiplied null-sequence proof schema.
-% Executable certificate:
-% code/consensus/runs/issue_517_proof_obligations.json
+\begin{intuition}
+A pupil fills in the puzzle by chance moves and does not hand in the solution. Ask
+four questions, in this order. Is there a solution at all? Can these moves ever lead
+to it? Do they lead to it surely, or is there a corner of scribbles from which no move
+gets out? And if a solution always comes, is it always the same one? The first ``no''
+names the fault, and each fault needs its own cure: another print, other moves, a way
+out of the corner, or more print. About the odds you have to know little: only which
+moves are possible at all.
+\end{intuition}
 
-Further controls describe the infinite unit-defect tower
-\(p_j=j,a_j=1\), whose tail from \(n\) to \(n+M\) is \(M\), and a restriction
-map that amplifies fine distance \(1/8\) to coarse distance \(1\) when its
-Lipschitz receipt is removed. A three-point parametric family independently
-shows why the observation maps need one common Lipschitz bound: their
-stagewise constants grow like \(n\), while residuals and observation gaps
-vanish and the state gap tends to one. The cofinal-limit corollary has separate
-controls for incomplete coordinate spaces, incompatible inputs, and
-nonvanishing solver errors.  The arbitrary-depth positive telescope is the
-mathematical theorem above and its Lean counterpart; the family-uniform
-modulus and cofinal-limit quantifiers are not claimed as Lean formalizations.
+Let \(Q\) be finite, and let the search move at random: from \(x\) it goes to \(y\)
+with probability \(K(x,y)\). Draw an arrow \(x\to y\) when \(K(x,y)>0\). Fix an
+observation \(b\), the \emph{targets} \(T=C_b\), a nonempty set \(I\) of starts, and an
+equivalence relation \(\approx\) on \(T\). The search ends when it first enters
+\(T\). The tests are nested, and each one includes those before it.
+\begin{description}[leftmargin=2.2em,itemsep=1pt]
+\item[Test 0.] There is a target.
+\item[Test 1.] From some start a target is entered with positive probability.
+\item[Test 2.] From every start a target is entered with probability one.
+\item[Test 3.] All targets that can be entered first, from any start, are equivalent.
+\end{description}
 
-\subsection{Parallel composition and observation design}
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,
+  n/.style={circle, draw=ophnative, fill=ophnative!12, line width=0.6pt, inner sep=0pt, minimum size=5mm, font=\scriptsize},
+  t/.style={n, draw=ophchecked, fill=ophchecked!22},
+  trap/.style={n, draw=ophfail, fill=ophfail!14},
+  g/.style={t, draw=ophchecked!60, fill=white, densely dashed},
+  ar/.style={-{Stealth[length=1.8mm]}, line width=0.6pt, draw=ophgrey},
+  cp/.style={font=\footnotesize, align=flush center, anchor=north}]
+\begin{scope}
+ \node[n] (s) at (0,0.6) {\(s\)}; \node[n] (u) at (1.5,0.6) {};
+ \draw[ar] (s) to[bend left=20] (u); \draw[ar] (u) to[bend left=20] (s);
+ \node[cp] at (0.75,-0.75) {Test 0 fails:\\no solution};
+\end{scope}
+\begin{scope}[shift={(3.9,0)}]
+ \node[n] (s) at (0,0.6) {\(s\)}; \node[n] (u) at (1.2,0.6) {}; \node[t] (t) at (2.1,-0.15) {\(t\)};
+ \draw[ar] (s) to[bend left=20] (u); \draw[ar] (u) to[bend left=20] (s);
+ \node[cp] at (1.0,-0.75) {Test 1 fails:\\out of reach};
+\end{scope}
+\begin{scope}[shift={(8.0,0)}]
+ \node[n] (s) at (0,0.6) {\(s\)}; \node[t] (t) at (1.5,1.15) {\(t\)}; \node[trap] (u) at (1.5,0.05) {};
+ \draw[ar] (s)--(t); \draw[ar] (s)--(u); \draw[ar] (u) to[out=-25,in=25,looseness=7] (u);
+ \node[cp] at (0.9,-0.75) {Test 2 fails:\\can get lost};
+\end{scope}
+\begin{scope}[shift={(12.0,0)}]
+ \node[n] (s) at (0,0.6) {\(s\)}; \node[t] (t) at (1.5,1.15) {\(t\)}; \node[t] (u) at (1.5,0.05) {\(t'\)};
+ \draw[ar] (s)--(t); \draw[ar] (s)--(u);
+ \node[cp] at (0.9,-0.75) {Test 3 fails:\\two outcomes};
+\end{scope}
+\end{tikzpicture}
+\caption{The four failures. Each example passes the tests before the one it fails.}
+\label{fig:four}
+\end{figure}
 
-\begin{theorem}[Exact product calculus]\label{thm:product-calculus}
-Let $I$ be nonempty and finite.  For each $i\in I$, let
-\[
- \mathfrak S_i=(Q_i,C_i,\cB_i,B_i,\Phi_i)
-\]
-be a finite metric system with $C_i\ne\varnothing$.  Form the parallel product
-\[
- Q=\prod_{i\in I}Q_i,
- \quad C=\prod_{i\in I}C_i,
- \quad B=(B_i)_{i\in I},
- \quad \Phi(x)=\max_i\Phi_i(x_i),
-\]
-with maximum metrics on $Q$ and $\prod_i\cB_i$.  Then
-\[
- \eta_\Phi(t)=\max_i\eta_{\Phi_i}(t),
- \qquad
- \omega_B(r)=\max_i\omega_{B_i}(r).
-\]
-Consequently, parallel composition preserves a uniform stability certificate without a dimension-dependent loss in the maximum metric.
+\begin{theorem}[The tests see only the arrows]\label{thm:protected-profile}
+Let \(U\) be the set of states to which a path of arrows, possibly empty, leads from
+some start with all its states outside \(T\).
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item Test~1 holds exactly when arrows lead from some start to a target.
+\item Test~2 holds exactly when arrows lead from every state of \(U\) to a target.
+\item Test~3 holds exactly when Test~2 holds and all targets that are starts or receive
+an arrow from \(U\) are equivalent. \tagLean
+\end{enumerate}
 \end{theorem}
 
-\begin{proof}
-For the maximum product metric,
-\[
- \dist_Q(x,C)=\max_i\dist_{Q_i}(x_i,C_i).
-\]
-The constraint $\Phi(x)\le t$ is equivalent to $\Phi_i(x_i)\le t$ for every $i$.  Taking maxima gives the upper bound for $\eta_\Phi$; equality is attained by choosing a maximizing component and arbitrary consistent points in all other components.  The proof for $\omega_B$ is identical: the product observation discrepancy is at most $r$ exactly when every component discrepancy is at most $r$.
-\end{proof}
-
-\begin{corollary}[Adding observations cannot worsen conditioning]\label{cor:sensor-enrichment}
-Let $D:C\to\mathcal D$ be an additional observation and equip
-$\cB\times\mathcal D$ with the maximum metric.  For the enriched map
-$B^+=(B,D)$,
-\[
- \omega_{B^+}(r)\le\omega_B(r).
-\]
-Thus extra quotient-visible sensors can only improve the intrinsic inverse-observation certificate; they may, of course, carry their own implementation error outside $C$.
-\end{corollary}
+\begin{intuition}
+The only hard question is the second one: what does ``possible'' have to do with
+``surely''? Suppose a way out exists from every corner the pupil can get into. There
+are finitely many corners, so there is a worst one, and even from there the way out is
+taken with some fixed chance within a fixed number of moves. Whoever misses it gets
+the same chance again, and again. Missing it forever has probability zero. So with
+finitely many states ``always possible'' and ``certain in the end'' are the same.
+\end{intuition}
 
 \begin{proof}
-The pairs of consistent states satisfying
-$d_{\cB\times\mathcal D}(B^+c,B^+c')\le r$ form a subset of those satisfying
-$d_{\cB}(Bc,Bc')\le r$.
+(a) The probability of entering \(T\) is a sum over paths, and a path contributes a
+positive amount exactly when all its arrows are present.
+
+(b) Until it enters \(T\) the search stays in \(U\). Let arrows lead from every state
+of \(U\) to \(T\). A shortest such path has fewer than \(\ell=\lvert Q\rvert\) arrows, and
+its states before the last are in \(U\). So from every \(u\in U\) the search enters
+\(T\) within \(\ell\) moves with some positive probability. Let \(p\) be the smallest of these
+finitely many numbers. The probability of not having entered \(T\) after \(m\ell\) moves
+is at most \((1-p)^m\), which tends to zero. Conversely, let \(u\in U\) have no path to
+\(T\). Some start reaches \(u\) with positive probability before entering \(T\), and from
+\(u\) the search never enters \(T\).
+
+(c) The targets entered first with positive probability are the starts in \(T\) and
+those with an arrow from \(U\).
 \end{proof}
 
-\section{Naturality and refinement towers}\label{sec:refinement}
+So all four tests are searches in a finite graph. If no two consistent states have the
+same observation, \(T\) has at most one element, and Test~3 follows from Test~2. For the first question there is also
+a static version, which asks whether a repair can exist at all.
 
-For an observable system define its reconstructing, realizable domain by
-\[
- Q^{\mathrm{adm}}
- :=
- \{q\in Q:\text{there exists a unique }c\in C
-              \text{ with }B(c)=B(q)\}.
-\]
-Every normalizer in this section is understood to act on a chosen metric
-subspace of $Q^{\mathrm{adm}}$, with the consistent set restricted to the
-corresponding normalizer image; every coarse map is assumed to preserve the
-chosen admissible subspaces.  To avoid carrying restriction notation through
-every formula, we relabel those subspaces and restricted consistent sets as
-$Q_s,Q_r,Q_n$ and $C_s,C_r,C_n$.  Thus $B_n|_{C_n}$ is injective on the
-declared domain.  Obstructed and ambiguous fibers are governed by
-\cref{sec:exact}; they are not silently assigned a finite normalizer value in
-the metric estimates below.
-
-Let
-\[
- \mathfrak S_s=(Q_s,C_s,\cB_s,B_s,\Phi_s),
- \qquad
- \mathfrak S_r=(Q_r,C_r,\cB_r,B_r,\Phi_r)
-\]
-be finite or compact observable systems on the admissible domains declared
-above.  Their normalizers $N_s$ and $N_r$ are therefore total on these
-domains.  Let $f:Q_s\to Q_r$ be a coarse state map and
-$h:\cB_s\to\cB_r$ a coarse observation map.
-
-\begin{definition}[Morphism defects]
-The pair $(f,h)$ has observation defect $\eps_B$ and consistency defect $\delta_C$ if
-\begin{align}
- d_{\cB_r}(B_r(fq),h(B_s q))&\le\eps_B &&(q\in Q_s),\label{eq:obs-defect}\\
- \Phi_r(fc)&\le\delta_C &&(c\in C_s).\label{eq:cons-defect}
-\end{align}
-\end{definition}
-
-\begin{theorem}[One-step approximate naturality]\label{thm:one-step-naturality}
-Assume $B_r$ is $L_r$-Lipschitz.  Under \eqref{eq:obs-defect}--\eqref{eq:cons-defect},
-\begin{equation}\label{eq:one-step-naturality}
- d_{Q_r}(fN_s q,N_rfq)
- \le
- \eta_r(\delta_C)+
- \omega_r\!\left(2\eps_B+L_r\eta_r(\delta_C)\right)
-\end{equation}
-for every relevant $q\in Q_s$.
-\end{theorem}
-
-\begin{proof}
-Put $y=fN_s q$ and $z=N_rfq$.  By \eqref{eq:cons-defect}, $\Phi_r(y)\le\delta_C$.  Choose $c\in C_r$ with $d_r(y,c)\le\eta_r(\delta_C)$.  Since both normalizers preserve observations,
-\begin{align*}
- d_{\cB_r}(B_rc,B_rz)
- &\le d_{\cB_r}(B_rc,B_ry)
-      +d_{\cB_r}(B_rfN_sq,hB_sN_sq)\\
- &\qquad+d_{\cB_r}(hB_sq,B_rfq)\\
- &\le L_r\eta_r(\delta_C)+2\eps_B.
-\end{align*}
-Both $c$ and $z$ lie in $C_r$, so the inverse-observation modulus bounds $d_r(c,z)$.  Add $d_r(y,c)$.
-\end{proof}
-
-\begin{corollary}[Exact naturality from uniqueness]\label{cor:exact-naturality}
-If $f(C_s)\subseteq C_r$ and $B_r\circ f=h\circ B_s$, then
-\[
- f\circ N_s=N_r\circ f.
-\]
-\end{corollary}
-
-\begin{proof}
-Both sides are consistent coarse states with the same coarse observation.  Reconstructing fibers make them equal.  Equivalently, set both defects to zero in \cref{thm:one-step-naturality}.
-\end{proof}
-
-\begin{corollary}[Stability under perturbation of the consistency model]\label{cor:model-perturbation}
-Let $(Q,d_Q)$ carry two nonempty compact consistent sets $C$ and $\widetilde C$, two observation maps $B,\widetilde B:Q\to\cB$, and total maps $N,\widetilde N:Q\to Q$ satisfying
-\[
- N(Q)\subseteq C,
- \qquad
- \widetilde N(Q)\subseteq\widetilde C,
- \qquad
- B\circ N=B,
- \qquad
- \widetilde B\circ\widetilde N=\widetilde B.
-\]
-Suppose
-\[
- d_H(C,\widetilde C)\le\alpha,
- \qquad
- \sup_{q\in Q}d_{\cB}(Bq,\widetilde Bq)\le\beta,
-\]
-where $d_H$ is Hausdorff distance.  If $B$ is $L$-Lipschitz and $B|_C$ has inverse modulus $\omega_B$, then
-\[
- d_Q(Nx,\widetilde Nx)
- \le
- \alpha+\omega_B(2\beta+L\alpha)
- \qquad(x\in Q).
-\]
-\end{corollary}
-
-\begin{proof}
-Choose $c\in C$ with $d_Q(c,\widetilde Nx)\le\alpha$.  Since $N$ and $\widetilde N$ preserve their respective observations,
-\begin{align*}
- d_{\cB}(Bc,BNx)
- &\le d_{\cB}(Bc,B\widetilde Nx)
-      +d_{\cB}(B\widetilde Nx,\widetilde B\widetilde Nx)\\
- &\qquad+d_{\cB}(\widetilde Bx,Bx)\\
- &\le L\alpha+2\beta.
-\end{align*}
-Both $c$ and $Nx$ lie in $C$, so $d_Q(c,Nx)\le\omega_B(L\alpha+2\beta)$.  Add the Hausdorff error.
-\end{proof}
-
-\begin{remark}
-Categorical functoriality of rewrite steps is an established subject \citep{DuvalEchahedProst2011}.  \Cref{cor:exact-naturality} is a different and simpler statement: it concerns the terminal normalizer, and uniqueness allows it to be proved without simulating each fine rewrite.  The nontrivial content for applications is the defect estimate, its accumulation across a tower, and the perturbation certificate of \cref{cor:model-perturbation}.
-\end{remark}
-
-\subsection{Accumulation through arbitrary depth}
-
-Let
-\[
- Q_0\xleftarrow{\rho_{1,0}}Q_1
- \xleftarrow{\rho_{2,1}}Q_2\xleftarrow{}\cdots
-\]
-be an inverse sequence of nonempty metric spaces with Lipschitz restriction
-maps, with
-$\rho_{m,n}=\rho_{n+1,n}\circ\cdots\circ\rho_{m,m-1}$.  Let
-$N_n:Q_n\to Q_n$ be normalizers: they land in $C_n$, fix $C_n$ and satisfy
-$B_nN_n=B_n$ on the admissible domains. This subsection deliberately restarts with general metric spaces; the
-finite-or-compact ambient assumption used for the preceding uniform-family
-examples is not retained.  Completeness is imposed only where a Cauchy
-estimate is converted into a coordinate limit. The telescope below requires
-actual one-step distance bounds, not consistency-error witnesses. Generating
-those bounds from residual or solver receipts requires the additional
-certificate stated after the telescope.
-Assume the following pathwise and uniform one-step normalization defects are
-finite:
-\[
- \alpha_n(q)
- :=
- d_n(\rho_{n+1,n}N_{n+1}q,N_n\rho_{n+1,n}q),
- \qquad
- a_n:=\sup_{q\in Q_{n+1}}\alpha_n(q).
-\]
-For $j\ge n$, write
-\[
- K_{j,n}:=\Lip(\rho_{j,n}),\qquad K_{n,n}=1.
-\]
-
-\begin{theorem}[Telescoping refinement bound]\label{thm:tower}
-For every $m>n$ and every $q\in Q_m$,
-\begin{equation}\label{eq:tower}
- d_n(\rho_{m,n}N_mq,N_n\rho_{m,n}q)
- \le
- \sum_{j=n}^{m-1}K_{j,n}a_j.
-\end{equation}
-\end{theorem}
-
-\begin{proof}
-For $j=n,\dots,m$, define
-\[
- p_j:=\rho_{j,n}N_j\rho_{m,j}q.
-\]
-Then $p_m=\rho_{m,n}N_mq$ and $p_n=N_n\rho_{m,n}q$.  For $j<m$, put $r=\rho_{m,j+1}q$.  The difference between consecutive terms is
-\begin{align*}
- d_n(p_{j+1},p_j)
- &=d_n\bigl(
- \rho_{j,n}\rho_{j+1,j}N_{j+1}r,
- \rho_{j,n}N_j\rho_{j+1,j}r
- \bigr)\\
- &\le K_{j,n}a_j.
-\end{align*}
-Summing the telescoping chain proves \eqref{eq:tower}.
-\end{proof}
-
-\begin{corollary}[Summable-defect asymptotic naturality]\label{cor:summable}
-If all restriction maps are nonexpansive, then
-\[
- d_n(\rho_{m,n}N_mq,N_n\rho_{m,n}q)
- \le\sum_{j=n}^{m-1}a_j.
-\]
-If $\sum_ja_j<\infty$, the defect is uniformly small when the comparison
-level tends outward along the refinement index.  More generally, the
-sufficient condition is
-\[
- \sup_{m>n}\sum_{j=n}^{m-1}K_{j,n}a_j\longrightarrow0
- \quad(n\to\infty).
-\]
-\end{corollary}
-
-\begin{definition}[Attained metric certificate at a level]
-\label{def:attained-metric-certificate}
-At level $n$, let $\Phi_n:Q_n\to\mathbb R_{\ge0}$ have zero set $C_n$,
-let $B_n$ be $L_n$-Lipschitz with $L_n\ge0$, and let
-$\eta_n,\omega_n:\mathbb R_{\ge0}\to\mathbb R_{\ge0}$ be nondecreasing
-with $\eta_n(0)=\omega_n(0)=0$. The certificate consists of
-\begin{align}
- \Phi_n(q)\le\delta
- &\Longrightarrow\quad
- \exists c\in C_n:\ d_n(q,c)\le\eta_n(\delta)
- &&(q\in Q_n,\ \delta\ge0),\label{eq:attained-error-witness}\\
- d_n(c,c')
- &\le\omega_n\!\left(d_{\cB_n}(B_nc,B_nc')\right)
- &&(c,c'\in C_n).\label{eq:inverse-observation-certificate}
-\end{align}
-The witnesses in \eqref{eq:attained-error-witness} are part of the
-hypothesis. The weaker inequality
-$\dist_n(q,C_n)\le\eta_n(\Phi_n(q))$ does not supply them on an arbitrary
-metric space. Finite systems, and compact systems under the continuity
-hypotheses of \cref{prop:compact-extension}, supply the certificate with
-their intrinsic moduli because a nearest consistent point exists. A general
-metric system may instead supply any moduli with the displayed properties.
-The certificate may be restricted to the residual and observation ranges
-used in a particular estimate.
-\end{definition}
-
-The three-point proof of \cref{thm:one-step-naturality} applies on a general
-metric stage whenever \eqref{eq:attained-error-witness} supplies its chosen
-consistent point. Combining that proof with \cref{thm:tower} gives the
-following residual-generated certificate.
-
-\begin{corollary}[Modulus-generated tower certificate]\label{cor:modulus-tower}
-Suppose each coarse level has an attained metric certificate as in
-\cref{def:attained-metric-certificate}, the $n$th restriction map has
-consistency defect $\delta_n$ and observation defect $\eps_n$, and let
-\[
- a_n^*:=\eta_n(\delta_n)+
- \omega_n\!\left(2\eps_n+L_n\eta_n(\delta_n)\right).
-\]
-Then \eqref{eq:tower} holds with $a_j$ replaced by $a_j^*$.
-\end{corollary}
-
-\begin{proof}
-For $q\in Q_{n+1}$ put $y=\rho_{n+1,n}N_{n+1}q$ and
-$z=N_n\rho_{n+1,n}q$. The consistency defect gives
-$\Phi_n(y)\le\delta_n$; \eqref{eq:attained-error-witness} supplies
-$c\in C_n$ with $d_n(y,c)\le\eta_n(\delta_n)$. Observation preservation
-and the two observation-defect inequalities give
-$d_{\cB_n}(B_nc,B_nz)\le L_n\eta_n(\delta_n)+2\eps_n$.
-Apply \eqref{eq:inverse-observation-certificate} to $c,z$ and add the first
-distance. This bounds each actual $\alpha_n(q)$ by $a_n^*$, as required.
-\end{proof}
-
-For all receipt estimates below, through
-\cref{cor:cofinal-projective}, assume an attained metric certificate at
-every involved level. These hypotheses are separate from the bare
-telescoping and exact inverse-limit statements.
-
-\begin{definition}[Run-specific approximate solver receipt]
-At level $m$, an output $\widehat x_m\in Q_m$ produced from
-$q_m\in Q_m$ has receipt $(\delta_m,\beta_m)$ when
-\[
- \Phi_m(\widehat x_m)\le\delta_m,
- \qquad
- d_{\cB_m}(B_m\widehat x_m,B_mq_m)\le\beta_m.
-\]
-Set
-\[
- e_m(\delta,\beta)
- :=
- \eta_m(\delta)+
- \omega_m\!\left(\beta+L_m\eta_m(\delta)\right).
-\]
-Uniform receipts for a solver map mean that the two inequalities hold for
-every admissible input, but the comparison results below require only the
-displayed run-specific evidence.
-\end{definition}
-
-\begin{lemma}[Receipt-to-exact comparison]\label{lem:receipt-to-exact}
-At a level with the stated attained metric certificate, if
-$\widehat x_m$ has receipt $(\delta_m,\beta_m)$ relative to $q_m$, then
-\begin{equation}\label{eq:receipt-to-exact}
- d_m(\widehat x_m,N_mq_m)
- \le e_m(\delta_m,\beta_m).
-\end{equation}
+\begin{lemma}[When a repair exists]\label{thm:collar-section}
+A map \(R:Q\to C\) that keeps the observation and leaves consistent states alone exists
+exactly when every observation \(B(x)\) belongs to some consistent state. \tagLean
 \end{lemma}
 
 \begin{proof}
-Choose $c\in C_m$ using \eqref{eq:attained-error-witness}, so that
-$d_m(\widehat x_m,c)\le\eta_m(\delta_m)$. The exact state $N_mq_m$ lies
-in $C_m$ and has observation $B_mq_m$. The receipt and the Lipschitz bound
-therefore give
-\[
- d_{\cB_m}(B_mc,B_mN_mq_m)
- \le L_m\eta_m(\delta_m)+\beta_m.
-\]
-Apply \eqref{eq:inverse-observation-certificate} to the two consistent
-states and add $d_m(\widehat x_m,c)$. This proof uses no compactness beyond
-the explicit witness hypothesis.
+\(R(x)\) is a consistent state with observation \(B(x)\). Conversely, put \(R(c)=c\) for
+\(c\in C\) and choose \(R(x)\in C_{B(x)}\) for the other states.
 \end{proof}
 
-\begin{example}[A distance bound without an attained witness]
-\label{ex:unattained-receipt}
-Let $Q=\{x,y,c_n:n\ge1\}$ be the star-tree metric with hub $x$, a leaf
-$y$ at length four and leaves $c_n$ at lengths $a_n=1+1/n$. Thus
-\[
- d(x,y)=4,\quad d(x,c_n)=a_n,\quad d(y,c_n)=4+a_n,\quad
- d(c_n,c_k)=a_n+a_k\quad(n\ne k).
-\]
-All distinct points are at least distance one apart, so $Q$ is bounded and
-complete and $C=Q\setminus\{x\}$ is closed. Take $\Phi(x)=1$ and
-$\Phi|_C=0$. Let the observation space be a second complete bounded star
-with hub $0$ and leaves $p_n$ at lengths $a_n$; set
-$B(x)=B(y)=0$ and $B(c_n)=p_n$. This map is $1$-Lipschitz.
-The rewrite relation with its sole step $x\to y$ terminates, is confluent
-and preserves $B$. Its exact normalizer is $N(x)=y$, $N|_C=\id$, and
-$B|_C$ is injective. Using suprema for the intrinsic moduli, the residual
-distance modulus nevertheless has
-$\eta(1)=\dist(x,C)=1$, with no point of $C$ attaining that distance.
-Every distinct pair in $B(C)$ has observation distance greater than one,
-so its inverse modulus satisfies $\omega(r)=0$ for $0\le r\le1$; in
-particular the system is stably observable-determined at zero.
+\section{How long it takes to settle}
+\label{sec:settling}
 
-For the receipt $\widehat x=q=x$, $\delta=1$, $\beta=0$, substituting
-these intrinsic distance moduli without
-\eqref{eq:attained-error-witness} would give the false bound
-$d(x,Nx)=4\le1+\omega(1)=1$. A singleton fine level $\{u\}$ with identity
-normalizer and restriction $\rho(u)=x$ likewise has consistency defect one,
-observation defect zero and actual normalizer defect $d(x,y)=4$, whereas
-the unwitnessed modulus-generated formula would give one.
-Thus completeness, closedness, continuity,
-stable observability and actual terminating confluence do not replace the
-attained-witness hypothesis. On the finite cutoff with $c_1,\ldots,c_M$,
-the attained residual radius is instead $a_M>1$ and
-$\omega(a_M)=4+a_M$; the certified bound is then $4+2a_M\ge4$.
-An epsilon-slack distance bound can be used on general spaces, but its sharp
-zero-slack limit requires a right-limit envelope or the appropriate
-continuity of $\omega$ at the argument used by the estimate.
-\end{example}
+\begin{intuition}
+Count the broken squares. A repair that really changes something lowers the count, so
+there can be no more real repairs than there were broken squares. All other attempts
+change nothing. They cost time and do no harm. Two things can keep you from finishing:
+you may stop trying, or you may look forever at squares that are fine while a broken
+one waits. Forbid both and you finish. To say when, you also have to know how many
+looks one repair can take. The count of broken squares times that number is the bill.
+\end{intuition}
 
-\begin{proposition}[Same-level implementation agreement]
-\label{prop:same-level-implementations}
-Under the stated metric-certificate hypotheses, let $n\le m$. If
-$\widehat x_m$ and $\widehat y_m$ are outputs on the same
-input $q_m$ with receipts $(\delta_m,\beta_m)$ and
-$(\delta'_m,\beta'_m)$, then
-\[
- d_n(\rho_{m,n}\widehat x_m,\rho_{m,n}\widehat y_m)
- \le
- K_{m,n}\bigl(
- e_m(\delta_m,\beta_m)+e_m(\delta'_m,\beta'_m)
- \bigr).
-\]
-No refinement-defect term occurs in this same-level comparison.
-\end{proposition}
-
-\begin{proof}
-Compare both outputs with the same exact state $N_mq_m$ using
-\cref{lem:receipt-to-exact}, then apply the $K_{m,n}$-Lipschitz restriction
-map.
-\end{proof}
-
-For $n\le h\le r$ and $q_r\in Q_r$, define the amplified pathwise defect
-segment
-\[
- \mathsf A_{r,h}^{(n)}(q_r)
- :=
- \sum_{j=h}^{r-1}
- K_{j,n}\,
- \alpha_j\!\left(\rho_{r,j+1}q_r\right),
-\]
-with an empty sum equal to zero.  By definition of $a_j$,
-\[
- \mathsf A_{r,h}^{(n)}(q_r)
- \le
- \sum_{j=h}^{r-1}K_{j,n}a_j.
-\]
-
-\begin{lemma}[Pathwise telescoping to an anchor]\label{lem:pathwise-anchor}
-For $n\le h\le r$ and $q_r\in Q_r$,
-\[
- d_n\!\left(
- \rho_{r,n}N_rq_r,
- \rho_{h,n}N_h\rho_{r,h}q_r
- \right)
- \le
- \mathsf A_{r,h}^{(n)}(q_r).
-\]
-\end{lemma}
-
-\begin{proof}
-For $j=h,\ldots,r$, put
-$p_j=\rho_{j,n}N_j\rho_{r,j}q_r$.  Consecutive terms satisfy
-\[
- d_n(p_{j+1},p_j)
- \le
- K_{j,n}\alpha_j(\rho_{r,j+1}q_r).
-\]
-Summing these inequalities proves the claim.
-\end{proof}
-
-\begin{corollary}[Fine-to-coarse solver certificate]
-\label{cor:fine-to-coarse-solver}
-Under the stated metric-certificate hypotheses, for $m\ge n$ and an output $\widehat x_m$ with receipt
-$(\delta_m,\beta_m)$ relative to $q_m$,
-\[
-\begin{split}
- d_n\!\left(
- \rho_{m,n}\widehat x_m,
- N_n\rho_{m,n}q_m
- \right)
- \le{}&
- K_{m,n}e_m(\delta_m,\beta_m)
- +\mathsf A_{m,n}^{(n)}(q_m).
-\end{split}
-\]
-\end{corollary}
-
-\begin{proof}
-Use \cref{lem:receipt-to-exact}, apply $\rho_{m,n}$, and then use
-\cref{lem:pathwise-anchor} with $h=n$.
-\end{proof}
-
-\begin{theorem}[Anchored cross-level solver comparison]
-\label{thm:anchored-cross-level}
-Under the stated metric-certificate hypotheses, let
-$n\le h\le\min\{m,\ell\}$. Let $q_m\in Q_m$ and
-$q_\ell\in Q_\ell$, and suppose $\widehat x_m$ and $\widehat y_\ell$
-have receipts $(\delta_m,\beta_m)$ and
-$(\delta'_\ell,\beta'_\ell)$, respectively.  Define the protected
-observation mismatch at the anchor by
-\[
- \gamma_h
- :=
- d_{\cB_h}\!\left(
- B_h\rho_{m,h}q_m,
- B_h\rho_{\ell,h}q_\ell
- \right).
-\]
-Then
-\begin{equation}\label{eq:anchored-cross-level}
-\begin{split}
-&d_n\!\left(
- \rho_{m,n}\widehat x_m,
- \rho_{\ell,n}\widehat y_\ell
- \right)
-\\
-&\quad\le
- K_{m,n}e_m(\delta_m,\beta_m)
- +\mathsf A_{m,h}^{(n)}(q_m)
- +K_{h,n}\omega_h(\gamma_h)
- +\mathsf A_{\ell,h}^{(n)}(q_\ell)
- +K_{\ell,n}e_\ell(\delta'_\ell,\beta'_\ell).
-\end{split}
+Let \(V\) be a finite set of \emph{sites}. Each \(v\in V\) has a repair \(R_v:Q\to Q\),
+and \(\mu:Q\to\{0,1,2,\dots\}\) is a count of defects with
+\begin{equation}\label{eq:rank}
+ R_vx\ne x\quad\Longrightarrow\quad\mu(R_vx)<\mu(x).
 \end{equation}
-The two pathwise segments may be replaced by their uniform $a_j$ bounds.
-Because the estimate holds for every admissible $h$, the right-hand side may
-be minimized over the possible anchors.
-\end{theorem}
+Here \(x\) is settled when \(R_vx=x\) for all \(v\). An \emph{order of work} chooses at
+each attempt \(n=0,1,2,\dots\) a site \(v_n\), which may depend on everything that
+happened before, and sets \(x_{n+1}=R_{v_n}x_n\). An attempt with \(x_{n+1}=x_n\) is
+\emph{idle}. An order is \emph{fair} when no site is neglected forever: if
+\(R_vx_n\ne x_n\) for all \(n\ge n_0\), then \(v\) is chosen at some attempt
+\(n\ge n_0\).
 
-\begin{proof}
-Compare each approximate output with its exact normal form using
-\cref{lem:receipt-to-exact}, and apply the corresponding restriction to
-level $n$.  Use \cref{lem:pathwise-anchor} to move both exact branches to
-level $h$.  The two anchor normal forms are consistent, preserve the
-observations of their anchor inputs, and hence differ in $Q_h$ by at most
-$\omega_h(\gamma_h)$.  Applying $\rho_{h,n}$ contributes $K_{h,n}$.
-The triangle inequality gives \eqref{eq:anchored-cross-level}.
-\end{proof}
-
-\begin{corollary}[Nested compatible solver levels]
-\label{cor:nested-cross-level}
-Under the output and receipt hypotheses of
-\cref{thm:anchored-cross-level}, let $n\le m\le\ell$ and suppose
-\[
- B_mq_m=B_m\rho_{\ell,m}q_\ell.
-\]
-Then
-\[
-\begin{split}
- d_n\!\left(
- \rho_{m,n}\widehat x_m,
- \rho_{\ell,n}\widehat y_\ell
- \right)
- \le{}&
- K_{m,n}e_m(\delta_m,\beta_m)
- +\mathsf A_{\ell,m}^{(n)}(q_\ell)\\
- &+K_{\ell,n}e_\ell(\delta'_\ell,\beta'_\ell).
-\end{split}
-\]
-In particular, the middle term is at most
-$\sum_{j=m}^{\ell-1}K_{j,n}a_j$.  The compatibility hypothesis holds when
-$q_m=\rho_{\ell,m}q_\ell$.
-\end{corollary}
-
-\begin{proof}
-Take $h=m$ in \cref{thm:anchored-cross-level}.  The first pathwise segment
-is empty and $\omega_m(0)=0$ on the observation-determined consistent
-domain.
-\end{proof}
-
-\begin{corollary}[Cofinal projective implementation independence]
-\label{cor:cofinal-projective}
-Retain the stated attained metric certificates. Assume every $Q_n$ is complete and every restriction map is nonexpansive.
-Let $q=(q_n)\in\varprojlim Q_n$ be a compatible admissible input and suppose
-its pathwise exact-normalizer defects are summable:
-\[
- \sum_{j=0}^{\infty}\alpha_j(q_{j+1})<\infty.
-\]
-For $i\in\{1,2\}$, let $\widehat x_m^{(i)}$ be outputs at $q_m$ whose
-receipt errors
-\[
- e_m^{(i)}
- :=
- e_m(\delta_m^{(i)},\beta_m^{(i)})
- \longrightarrow0.
-\]
-Then, for every fixed $n$, the limits
-\[
- x_n
- =
- \lim_{m\to\infty}\rho_{m,n}\widehat x_m^{(i)}
-\]
-exist, are independent of $i$, and are unchanged by passage to a cofinal
-subsequence.  The family $x=(x_n)$ belongs to $\varprojlim Q_n$, and
-\[
- d_n(x_n,N_nq_n)
- \le
- \sum_{j=n}^{\infty}\alpha_j(q_{j+1}).
-\]
-If all pathwise normalizer defects vanish, then $x_n=N_nq_n$ for every $n$.
-\end{corollary}
-
-\begin{proof}
-For $s\ge r\ge n$, compatibility gives $q_r=\rho_{s,r}q_s$.
-\Cref{cor:nested-cross-level} and nonexpansiveness give, for either pair of
-implementations,
-\[
- d_n\!\left(
- \rho_{r,n}\widehat x_r^{(i)},
- \rho_{s,n}\widehat x_s^{(i')}
- \right)
- \le
- e_r^{(i)}+e_s^{(i')}
- +\sum_{j=r}^{s-1}\alpha_j(q_{j+1}).
-\]
-The right-hand side tends to zero as $r,s\to\infty$.  Completeness gives
-the coordinate limits, and the same estimate makes them independent of the
-implementation and of a cofinal subsequence.  Continuity of the restriction
-maps passes compatibility to the limits.  Finally,
-\cref{cor:fine-to-coarse-solver} gives
-\[
- d_n\!\left(
- \rho_{m,n}\widehat x_m^{(i)},N_nq_n
- \right)
- \le
- e_m^{(i)}
- +\sum_{j=n}^{m-1}\alpha_j(q_{j+1});
-\]
-let $m\to\infty$.
-\end{proof}
-
-The uniform hypotheses used above imply $e_m^{(i)}\to0$ whenever
-$\delta_m^{(i)},\beta_m^{(i)}\to0$, the observation maps have a common
-Lipschitz bound, and $H(t),\Omega(t)\to0$ at zero.  Uniform summability of
-$\sum_j a_j$ implies the pathwise summability condition.  Thus raw receipt
-parameters alone are not enough: uniform conditioning and the amplified
-restriction factors are load-bearing.
-
-\subsection{Exact inverse limits}
-
-Assume that all one-step defects vanish and that
-$\rho_{n+1,n}(C_{n+1})\subseteq C_n$.  Let
-\[
- Q_\infty:=\varprojlim Q_n
- =\{(q_n):\rho_{n+1,n}q_{n+1}=q_n\},
-\]
-and similarly let $C_\infty=\varprojlim C_n$.
-Here $Q_\infty$ is the inverse limit of the admissible domains fixed at the
-start of the section.  It is the full ambient inverse limit only when every
-observation value is reconstructing and realizable.
-
-\begin{theorem}[Inverse-limit normalizer]\label{thm:inverse-limit}
-For each $n$, let $N_n:Q_n\to C_n\subseteq Q_n$ be an idempotent
-observation-preserving normalizer that fixes every point of $C_n$.  Assume the
-restriction maps form an inverse system, preserve the consistent subsets, and
-satisfy
-\[
- \rho_{n+1,n}N_{n+1}=N_n\rho_{n+1,n}
- \qquad(n\ge0).
-\]
-Assume also that the observation spaces carry compatible restriction maps
-$\beta_{n+1,n}:\cB_{n+1}\to\cB_n$ with
-\[
- B_n\rho_{n+1,n}=\beta_{n+1,n}B_{n+1}.
-\]
-Then
-\[
- N_\infty((q_n))=(N_nq_n)
-\]
-defines an idempotent map $Q_\infty\to C_\infty$ preserving the induced
-inverse-limit observation.  If, for every $n$ and every
-$b_n\in B_n(C_n)$, the fiber $C_n\cap B_n^{-1}(b_n)$ is a singleton, then
-every realizable inverse-limit consistent observation fiber is a singleton.
-\end{theorem}
-
-\begin{proof}
-Naturality makes $(N_nq_n)$ a compatible family.  Because each coordinate lies in $C_n$ and each $N_n$ is idempotent, the resulting map lands in $C_\infty$ and is idempotent.  Compatibility of the $B_n$ makes observation preservation coordinatewise.  If two inverse-limit consistent families have the same inverse-limit observation, their $n$th coordinates lie in the same finite consistent observation fiber for every $n$, hence agree at every coordinate.
-\end{proof}
-
-\begin{remark}[What the theorem does not prove]
-The theorem supplies a normalizer on a declared inverse system.  It
-does not prove compactness, nonemptiness, a continuum dynamics, or adequacy of
-the chosen refinement maps.  Those are separate mathematical or
-model-specific premises.
-\end{remark}
-
-\section{Repairability and selection obstructions}\label{sec:repair}
-
-The existence of a unique consistent state with a given observation does not imply that a prescribed local write support can construct it.  This section separates extension, uniqueness, and repair support.
-
-Let $X_W$ be an interior write space, let $X_D$ be a protected collar space, and let
-\[
- R\subseteq X_W\times X_D
-\]
-be the locally consistent relation.
-
-\begin{definition}[Strong local repair]
-A \emph{strong local repair} is a map
-\[
- \mathsf R:X_W\times X_D\longrightarrow R
-\]
-such that
-\begin{enumerate}[label=(\roman*)]
-\item $\pi_D\mathsf R(x,d)=d$ for every $(x,d)$;
-\item $\mathsf R(r)=r$ for every $r\in R$.
-\end{enumerate}
-Thus every local state is repaired, the collar is preserved, and consistent states are fixed.
-\end{definition}
-
-\begin{theorem}[Collar-section criterion]\label{thm:collar-section}
-For nonempty finite $X_W$ and finite $X_D$, a strong local repair exists if and only if the collar projection
-\[
- \pi_D:R\longrightarrow X_D
-\]
-is surjective.
-\end{theorem}
-
-\begin{proof}
-A repair sends every $(x,d)$ to a point of $R$ with collar $d$, so surjectivity is necessary.  Conversely, choose a section $s:X_D\to R$ of $\pi_D$ and define
-\[
- \mathsf R(z)=
- \begin{cases}
- z,&z\in R,\\
- s(\pi_Dz),&z\notin R.
- \end{cases}
-\]
-This is a strong repair.
-\end{proof}
-
-If $R=\varnothing$ while $X_W\times X_D\ne\varnothing$, nonexistence of a
-repair is immediate; when the domain is empty, the unique empty map is a
-vacuous repair.  The next proposition assumes $R\ne\varnothing$ because
-ordinary real-valued distance to the empty set is convention-dependent; an
-extended-distance formulation may instead assign that case margin $+\infty$.
-
-\begin{corollary}[Finite no-repair certificate]
-For nonempty $X_W$, a single collar value
-$d\notin\pi_D(R)$ certifies that no total exact repair preserving that collar
-exists.
-\end{corollary}
-
-\begin{proposition}[Stable no-repair margin]\label{prop:stable-no-repair}
-Suppose $X_W$ and $X_D$ are metric spaces, $\varnothing\ne R\subseteq X_W\times X_D$, and the product metric dominates collar distance:
-\[
- d_{X_W\times X_D}((w,d),(w',d'))\ge d_{X_D}(d,d').
-\]
-For $d\in X_D$, set
-\[
- \mu_R(d):=\dist_{X_D}(d,\pi_D(R)).
-\]
-Then for every $w\in X_W$,
-\[
- \dist_{X_W\times X_D}((w,d),R)\ge\mu_R(d).
-\]
-If $R$ is compact and $d\notin\pi_D(R)$, then $\mu_R(d)>0$.  Hence no procedure whose output preserves the collar value $d$ exactly can approximate consistency to error below $\mu_R(d)$.
-\end{proposition}
-
-\begin{proof}
-For every $(w',d')\in R$, the product-metric assumption gives
-\[
- d((w,d),(w',d'))
- \ge d_{X_D}(d,d')
- \ge \mu_R(d).
-\]
-Take the infimum.  Compactness makes $\pi_D(R)$ compact and therefore
-closed, so a point outside it has positive distance.
-\end{proof}
-
-\begin{definition}[Repair width]
-Let $\mathscr W$ be a finite family of admissible write supports with a cost function $w:\mathscr W\to\mathbb R_{\ge0}$.  For each $W\in\mathscr W$, let $R_W\subseteq X_W\times X_{D(W)}$ be the induced local consistency relation and let $D_{\mathrm{adm}}(W)\subseteq X_{D(W)}$ be the declared admissible collar domain.  The \emph{repair width} is
-\[
- \min\{w(W):D_{\mathrm{adm}}(W)\subseteq\pi_{D(W)}(R_W)\},
-\]
-with value $+\infty$ when no admissible support has the required projection property.
-\end{definition}
-
-The definition prevents a one-site no-go from being misreported as a global inconsistency: increasing the transaction support may restore surjectivity.
-
-\subsection{A protected-behavior first-hit profile}
-\label{sec:protected-first-hit}
-
-This section adds stochastic data without identifying it with the static
-repair question.  Let $Q$ be finite and let $K:Q\times Q\to[0,1]$ be a row-stochastic
-kernel.  Fix a protected carrier $P\subseteq\cB$.  For every $b\in P$, let
-$I_b\subseteq Q$ be a nonempty set of declared active sources and put
-$T_b=C_b$.  Let $\approx_b$ be an equivalence relation on $T_b$.  The first
-entrance time
-\[
- \tau_b:=\inf\{n\geq0:X_n\in T_b\}
-\]
-includes time zero.  For $q\in I_b$ and $c\in T_b$, define the endpoint mass
-\[
- h_b(q,c):=\Pr_q[X_{\tau_b}=c,\ \tau_b<\infty]
-\]
-and its total $h_b(q)=\sum_{c\in T_b}h_b(q,c)$.  These are determined by the
-increasing finite-horizon sums of first-hit path weights; no arbitrary initial
-probability law is part of the qualitative definition.
-
-\begin{definition}[Protected-behavior layers and cuts]
-Define nested subsets of $P$ by
-\begin{align*}
- L_0&=\{b\in P:T_b\ne\varnothing\},\\
- L_1&=\{b\in L_0:\exists q\in I_b,\ h_b(q)>0\},\\
- L_2&=\{b\in L_1:\forall q\in I_b,\ h_b(q)=1\},\\
- L_3&=\left\{b\in L_2:
-   \begin{array}{l}
-   h_b(q,c)>0,\ h_b(q',c')>0\\[-2pt]
-   \Longrightarrow c\approx_b c'
-   \quad(q,q'\in I_b)
-   \end{array}\right\}.
-\end{align*}
-The cumulative cuts are $K_j=P\setminus L_j$.  The disjoint obstruction
-strata are
-\[
- \Delta_0=K_0,\qquad
- \Delta_j=K_j\setminus K_{j-1}\quad(1\leq j\leq3).
-\]
-Thus $\Delta_0$ is an empty-fiber obstruction, $\Delta_1$ a failure of any
-declared source to supply positive reach, $\Delta_2$ a failure of all-source
-almost-sure reach, and $\Delta_3$ a failure of endpoint-class selection.
-\end{definition}
-
-\begin{theorem}[Profile partition and structural characterizations]
-\label{thm:protected-profile}
-The layers satisfy
-\[
- L_3\subseteq L_2\subseteq L_1\subseteq L_0\subseteq P,
-\]
-and
-\[
- P=\Delta_0\sqcup\Delta_1\sqcup\Delta_2\sqcup\Delta_3\sqcup L_3.
-\]
-The layers have the following structural characterizations.
-\begin{enumerate}[label=(\roman*)]
-\item $b\in L_1$ exactly when a positive-support finite path from some
-      $q\in I_b$ first enters $T_b$ at its endpoint;
-\item $b\in L_2$ exactly when $b\in L_1$ and no active source can reach,
-      before hitting $T_b$, a nonempty closed positive-support set disjoint
-      from $T_b$;
-\item $b\in L_3$ exactly when $b\in L_2$ and the union of positive first-hit
-      endpoint supports over $I_b$ is one $\approx_b$-class.
+\begin{theorem}[Fair work settles, and how fast]\label{thm:oph-cumulative-attempt-capacity}
+Let the repairs satisfy \textup{(\ref{eq:rank})}.
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item At most \(\mu(x_0)\) attempts change the state, so from some attempt on the state
+is constant.
+\item If the order is fair, this constant state is settled.
+\item If among any \(w+1\) consecutive attempts that begin at an unsettled state at least
+one changes it, the state is settled after at most \((w+1)\,\mu(x_0)\) attempts.
+\item The bound in \textup{(c)} is attained for all \(w\) and \(\mu(x_0)\). Fairness
+alone gives no bound: for every \(k\) there is a fair order with \(\mu(x_0)=1\) that
+settles only at attempt \(k+1\). \tagLean
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Nesting is immediate from the definitions, after which successive set
-differences give the displayed disjoint partition.  For (i), expand the
-finite-horizon first-hit mass as the sum of products of transition weights;
-nonnegativity makes the sum positive exactly when one summand is positive.
-For (ii), the states reachable before the first hit form a finite directed
-support graph.  A positive probability of avoiding $T_b$ forever reaches a
-bottom strongly connected component disjoint from $T_b$, while any reachable
-closed such component retains positive mass away from the target.  This is the
-standard finite-chain closed-class argument.  Part (iii) simply rewrites the
-pairwise definition in terms of the union of positive endpoint supports.
+(a) is (\ref{eq:rank}). (b) Let the state be \(x\) from some attempt on. If \(x\) were
+not settled, some \(v\) would have \(R_vx\ne x\) at all later attempts. A fair order
+chooses it, and the state changes. (c) As long as the state is not settled, each block
+of \(w+1\) attempts lowers \(\mu\) by at least one. After \(\mu(x_0)\) blocks either a
+settled state has been reached, which stays, or \(\mu=0\), and then no repair can change
+the state. (d) Take \(m\) lamps that are on and one switch without a lamp. The repair of
+a lamp turns it off, the repair of the switch does nothing, and \(\mu\) counts the lamps
+that are on. Choose the switch \(w\) times before each lamp. The last lamp goes off at
+attempt \((w+1)m\). With one lamp, choose the switch \(k\) times and then the lamp.
 \end{proof}
 
-The all-source quantifier here means all members of the declared $I_b$, not
-all states of $Q$.  Positive reach, almost-sure hit, and endpoint selection are
-different predicates.  In particular, $h_b(q)=1$ supplies neither a rate nor
-an expected hitting-time bound, and singleton support modulo $\approx_b$ need
-not mean literal endpoint equality.
+Together with Section~\ref{sec:exact} this completes the exact part of the argument.
 
-\begin{proposition}[Exact behavior-cut recovery]
-\label{prop:behavior-cut-recovery}
-Construct traces from positive-support paths, observe each trace by its
-protected behavior, and define four admissibility levels respectively by
-target existence, positive supported reach, absence of a reachable closed
-trap for every active source, and one endpoint class over all active sources.
-If support-to-rewrite soundness, rewrite-to-support completeness, and target
-normality hold, then the four realized-behavior sets are exactly $L_0,L_1,L_2,
-L_3$ and the corresponding behavior cuts are exactly $K_0,K_1,K_2,K_3$.
-\end{proposition}
-
-\begin{proof}
-At level zero the trace witness reduces to nonempty target fiber.  Level one
-uses part (i) of \cref{thm:protected-profile}; level two uses part (ii); and
-level three uses part (iii).  The two scheduler laws identify supported paths
-with observation-preserving rewrite paths in both directions.  Taking
-complements inside $P$ gives the cut equalities.  The structural certificates
-are explicit parts of this adapter; the proposition does not claim that an
-arbitrary admissibility profile has these four meanings.
-\end{proof}
-
-Consequently, variant comparison is coordinatewise:
-$(K_0,K_1,K_2,K_3)\leq(K'_0,K'_1,K'_2,K'_3)$ when every coordinate is
-included.  This is a product preorder, not a scalar score or total order.
-
-\begin{theorem}[Exact finite-state profile transport]
-\label{thm:protected-transport}
-Consider two finite protected profiles and maps $f:Q\to Q'$ and
-$g:P\to P'$.  Suppose protected membership is reflected and covered; active
-sources are reflected and covered along $f$; target membership is reflected
-and every target endpoint is covered; observations commute with $f$ and $g$;
-the target equivalences satisfy
-\[
- c\approx_b d\quad\Longleftrightarrow\quad
- f(c)\approx'_{g(b)}f(d);
-\]
-and the kernels obey exact lumping
-\[
- K'(f(q),y)=\sum_{x:f(x)=y}K(q,x).
-\]
-Then first-hit endpoint mass pushes forward along $f$, total hit probability
-is preserved, and for every $b\in P$ and $0\leq j\leq3$,
-\[
- b\in L_j\Longleftrightarrow g(b)\in L'_j,
- \qquad
- b\in K_j\Longleftrightarrow g(b)\in K'_j.
-\]
-\end{theorem}
-
-\begin{proof}
-Induction on the first-hit time gives the exact endpoint-mass pushforward:
-the base case uses target reflection and coverage, and the step uses kernel
-lumping.  Monotone limits preserve the equality for total and endpoint hit
-probabilities.  Active-source coverage and target coverage reflect positive
-mass and almost-sure mass in both directions, while quotient exactness
-reflects the singleton endpoint-class condition.  The four layer equivalences
-and then their complementary cut equivalences follow.  Observation
-commutation records that the transported target is the same protected
-behavior; it is not a model-to-code refinement claim.
-\end{proof}
-
-\subsection{Finite observation-conditioned resampling}
-
-There is nevertheless a canonical \emph{averaging} operation once a reference
-measure is supplied; unlike a section, it does not select one state from an
-ambiguous fiber.
-
-\begin{theorem}[Fiber averaging is conditional expectation]
-\label{thm:fiber-conditional-expectation}
-Let $Q$ be finite, let $\mu(x)>0$ with $\sum_x\mu(x)=1$, and let
-$B:Q\to\cB$.  For $b\in B(Q)$ put
-$F_b=B^{-1}(b)$ and $\mu(F_b)=\sum_{y\in F_b}\mu(y)$.  Define
-\[
- (P_Bf)(x)
- =\frac{1}{\mu(F_{B(x)})}
-   \sum_{y\in F_{B(x)}}\mu(y)f(y).
- \]
-Then $P_B=\mathbb E_\mu[\,\cdot\mid\sigma(B)]$.  In the weighted inner
-product $\langle f,g\rangle_\mu=\sum_x\mu(x)f(x)g(x)$ it satisfies
-\[
- P_B^2=P_B,\qquad P_B^*=P_B,\qquad
- \|P_Bf\|_{2,\mu}\le\|f\|_{2,\mu},
-\]
-and its fixed space is exactly
-\[
- \mathcal M_B=\{f\in\mathbb R^Q:B(x)=B(y)\Rightarrow f(x)=f(y)\},
-\]
-the observation-measurable functions.
-
-A Markov matrix $K$ on $Q$ equals the matrix of $P_B$ if and only
-if the following finite receipt holds:
-\begin{align*}
- K(x,y)&=0 &&\text{when }B(x)\ne B(y),\tag{R1}\\
- K(x,\cdot)&=K(x',\cdot)&&\text{when }B(x)=B(x'),\tag{R2}\\
- \mu(x)K(x,y)&=\mu(y)K(y,x)&&\text{for all }x,y.\tag{R3}
-\end{align*}
-Equivalently, its entries are
-\[
- K(x,y)=\mathbf1_{\{B(x)=B(y)\}}
- \frac{\mu(y)}{\mu(F_{B(x)})}.
-\]
-\end{theorem}
-
-\begin{proof}
-The displayed average is constant on each fiber and fixes every
-fiber-constant function, which proves the conditional-expectation and fixed
-space statements.  Grouping both variables by fibers gives
-\[
- \langle P_Bf,g\rangle_\mu
- =\sum_{b\in B(Q)}
- \frac{(\sum_{x\in F_b}\mu(x)f(x))
-       (\sum_{y\in F_b}\mu(y)g(y))}{\mu(F_b)},
-\]
-which is symmetric in $f,g$.  Hence $P_B$ is an orthogonal projection and is
-$L^2$-contractive.  Its matrix plainly satisfies (R1)--(R3).  Conversely,
-(R1)--(R2) give one probability row $k_b$ on each fiber.  By (R3),
-$\mu(x)k_b(y)=\mu(y)k_b(x)$ there, so normalization forces
-$k_b(y)=\mu(y)/\mu(F_b)$.
-\end{proof}
-
-\begin{remark}
-\Cref{thm:fiber-conditional-expectation} recognizes the exact finite
-resampling projector from checkable matrix identities.  It neither chooses a
-representative of a fiber nor supplies a spectral gap or a convergence rate
-for a different repair dynamics; those require additional structure.  A
-noncircular receipt enumerates the states and fibers, derives $K$ independently
-from the declared transition table or transition counts, and then verifies
-(R1)--(R3); constructing $K$ from the target entry formula is not a
-verification.
-\end{remark}
-
-\subsection{Symmetry and hidden tie-breaking}
-
-Let a group $G$ act on $C$ and $\cB$, and assume $B|_C$ is equivariant.
-
-\begin{theorem}[Equivariant-section criterion]\label{thm:equivariant-section}
-Let a finite group $G$ act on $C$ and $B(C)$, and let $B|_C:C\to B(C)$ be an equivariant surjection.  A $G$-equivariant section $s:B(C)\to C$ exists if and only if, for one (equivalently every) representative $b$ of each $G$-orbit in $B(C)$, the fiber $C_b$ contains a point fixed by the stabilizer
-\[
- G_b=\{g\in G:gb=b\}.
-\]
-\end{theorem}
-
-\begin{proof}
-Necessity follows from $gs(b)=s(gb)=s(b)$ for $g\in G_b$.  Conversely, choose an orbit representative $b$ and a $G_b$-fixed point $c_b\in C_b$.  Define $s(gb)=gc_b$.  If $gb=g'b$, then $g^{-1}g'\in G_b$, so $gc_b=g'c_b$; hence the definition is well posed.  It is visibly a section and equivariant.  Repeat independently on each orbit.
-\end{proof}
-
-\begin{corollary}[Stabilizer obstruction]\label{thm:stabilizer}
-If some fiber $C_b$ has no $G_b$-fixed point, there is no equivariant boundary-only selector on that orbit.  In particular, a transitive ambiguous fiber with no fixed point cannot be canonically collapsed without adding symmetry-breaking data.
+\begin{corollary}[Every fair order, every start, one result]\label{cor:fair-one}
+Let the repairs keep \(B\), let the settled states be the consistent ones, and let
+\(C_b=\{c\}\). Then every fair order of work settles at \(c\) from every start with
+observation \(b\). \tagProved
 \end{corollary}
 
-\begin{remark}[No selection by normalization]
-Lexicographic order, an energy, a prior, maximum entropy, or an external sector label can select an ambiguous fiber.  None is entailed by consistency and the observation alone.  The theorem is elementary, but it is a useful firewall: a normal-form map cannot silently become a physical or probabilistic selector without additional structure.
-\end{remark}
+\begin{proof}
+It settles by Theorem~\ref{thm:oph-cumulative-attempt-capacity}, and at \(c\) by
+Corollary~\ref{cor:empty-singleton}.
+\end{proof}
 
-\section{Ranked functional-audit systems}\label{sec:functional}
+\section{When one sweep is enough}
+\label{sec:functional}
 
-We give a broad constructive class in which the partial normalizer, asynchronous dynamics, and obstruction output are all explicit.
+\begin{intuition}
+In a spreadsheet some cells are typed in and each other cell is a formula of cells
+further up. Whatever nonsense stands in the formula cells, recompute them once from top
+to bottom and everything is right, because each formula then reads finished cells. Work
+from the bottom up and you recompute the same cell over and over, each time a cell above
+it changes. The result is the same and the time is not: with \(n\) cells the good order
+takes \(n\) steps, the worst takes almost \(2^n\).
+\end{intuition}
 
-\begin{definition}[Ranked functional-audit system]
-Let
-\[
- V=V_0\sqcup V_1\sqcup\cdots\sqcup V_m
-\]
-be a finite ranked site set with $V_0\ne\varnothing$.  Every site $v\in V$
-has a nonempty finite state set $X_v$, and sites in $V_0$ are boundary sites.
-Every generated site $v\in V_k$, $k>0$, has a parent set
-\[
- P(v)\subseteq V_0\cup\cdots\cup V_{k-1},
-\]
-and a function
-\[
- F_v:\prod_{u\in P(v)}X_u\longrightarrow X_v.
-\]
-A state satisfies the generating constraints when
-\[
- x_v=F_v(x|_{P(v)})\qquad(v\notin V_0).
-\]
-A finite family of audits $A_j(x)\in\{0,1\}$ imposes residual global constraints.  A state is globally consistent when it satisfies all generating constraints and every audit returns $1$.
-\end{definition}
+Let the state consist of \emph{given} sites, which are never changed and form the
+observation \(b\), and of \emph{computed} sites \(1,\dots,n\), each with a finite set of
+values. Site \(k\) has a rule \(x_k=F_k(b,x_1,\dots,x_{k-1})\). Consistent states are
+those in which all \(n\) rules hold. The repair \(R_k\) sets \(x_k\) to
+\(F_k(b,x_1,\dots,x_{k-1})\).
 
-Write
-\[
- Q=\prod_{v\in V}X_v,
- \qquad
- B:Q\longrightarrow\prod_{v\in V_0}X_v
-\]
-for the full state space and the boundary-coordinate projection.  For a
-boundary value $b\in\prod_{v\in V_0}X_v$, define $E(b)$ recursively by
-rank.
-
-\begin{theorem}[Singleton-or-empty fiber]\label{thm:functional-fiber}
-For every boundary $b$, exactly one of the following holds:
-\begin{enumerate}[label=(\roman*)]
-\item every audit passes on $E(b)$ and the consistent fiber is $\{E(b)\}$;
-\item some audit fails on $E(b)$ and the consistent fiber is empty.
+\begin{theorem}[Ordered systems]\label{thm:functional}
+For every system of this kind:
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item For every \(b\) there is exactly one consistent state \(E(b)\).
+\item From every start with observation \(b\), the \(n\) attempts \(1,2,\dots,n\) in this
+order reach \(E(b)\).
+\item Every order of work changes the state at most \(2^n-1\) times, and every fair order
+settles at \(E(b)\). For some rules, an order of work reaches \(2^n-1\) changes.
+\tagLean
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-Rank recursion constructs one state satisfying all generating constraints.  Any other such state with boundary $b$ agrees at rank $0$ and therefore agrees inductively at every rank.  The audits either accept this sole candidate or eliminate it.
+(a) The rules give \(x_1\), then \(x_2\), and so on. (b) After attempt \(k\) the sites
+\(1,\dots,k\) have their values in \(E(b)\): site \(k\) reads correct values, and later
+attempts do not touch it. (c) Let \(\mu(x)\) be the sum of \(2^{n-k}\) over the sites
+\(k\) whose rule is broken. A change at \(k\) removes \(2^{n-k}\) and can break only
+rules of later sites, which adds at most \(2^{n-k-1}+\dots+1=2^{n-k}-1\). So
+(\ref{eq:rank}) holds, and \(\mu\le2^n-1\).
+Theorem~\ref{thm:oph-cumulative-attempt-capacity} and (a) give the first sentence.
+
+For the second let all values be \(0\) or \(1\), let \(F_k\) be the parity of
+\(x_1+\dots+x_{k-1}\), and start with all rules broken. Every change of a site breaks or
+mends the rule of every later site. Let \(S_1=(1)\), and let \(S_k\) arise from
+\(S_{k-1}\) by inserting \(k\) at the beginning, at the end and between any two
+consecutive entries: \(S_2=(2,1,2)\), \(S_3=(3,2,3,1,3,2,3)\). Site \(k\) is wrong at
+the start and after each change of an earlier site, so every attempt in \(S_n\) is a
+change. \(S_n\) has \(2^n-1\) entries.
 \end{proof}
 
-\begin{definition}[Asynchronous functional update]
-For $v\notin V_0$, let $T_v$ replace $x_v$ by $F_v(x|_{P(v)})$ and leave every other coordinate unchanged.  An update is \emph{effective} when it changes $x_v$.
-\end{definition}
-
-Define recursively
-\[
- M(v)=0\quad(v\in V_0),
- \qquad
- M(v)=1+\sum_{u\in P(v)}M(u)\quad(v\notin V_0).
-\]
-
-\begin{theorem}[Finite asynchronous normalization with an update bound]\label{thm:functional-termination}
-In every sequence of effective asynchronous updates, site $v$ is updated at most $M(v)$ times.  Consequently every such sequence has length at most
-\[
- \sum_{v\in V}M(v),
-\]
-and every maximal sequence terminates at $E(Bx)$ independently of update order.
-\end{theorem}
-
-\begin{proof}
-Proceed by induction on rank.  Boundary sites never change.  Assume the bound
-holds below rank $k$.  The parent tuple of a rank-$k$ site can change at most
-$\sum_{u\in P(v)}M(u)$ times.  Before the first parent change, between
-consecutive parent changes, and after the last parent change, at most one
-effective update at $v$ is possible on each fixed-parent interval: after that
-update, $v$ equals the value prescribed by the fixed parent tuple.  Hence $v$
-changes at most $M(v)$ times.  Summing over sites proves termination.
-
-At a maximal endpoint no functional update is enabled, so all generating equations hold.  The endpoint has the original boundary and therefore equals the unique generated extension $E(Bx)$.
-\end{proof}
-
-\begin{corollary}[Synchronous settling by dependency depth]\label{cor:functional-synchronous}
-Let $x^{(0)}=x$.  In one synchronous round, keep the boundary coordinates
-fixed and replace every generated coordinate using the values from the
-previous round:
-\[
- x_v^{(k+1)}
- =
- \begin{cases}
- x_v^{(k)},&v\in V_0,\\
- F_v\bigl(x^{(k)}|_{P(v)}\bigr),&v\notin V_0.
- \end{cases}
-\]
-For $0\le k\le m$, after round $k$ every site in
-$V_0\cup\cdots\cup V_k$ agrees with
-$E(Bx)$.  Consequently $x^{(m)}=E(Bx)$.  This is a depth bound for the
-explicit ranked system; correspondence with a separately specified compiler
-or update rule requires its own theorem.
+\begin{corollary}[Every Boolean function]\label{cor:boolean-circuit-compiler}
+Let a circuit with \(n\) gates compute \(f:\{0,1\}^k\to\{0,1\}\). The system with one
+given site per input and one computed site per gate settles with the value \(f(b)\) at
+the output gate, in every fair order and from every start, and \(n\) attempts in the
+order of the gates are enough. \tagLean
 \end{corollary}
 
 \begin{proof}
-Induct on $k$.  Boundary values are fixed.  If all sites of rank at most
-$k-1$ are correct after round $k-1$, then every parent of a rank-$k$ site is
-correct, so its round-$k$ update evaluates the defining function at the same
-parent tuple as $E(Bx)$.  Sites of lower rank remain correct because their
-parents were correct in the preceding round.
+List the gates so that each reads only inputs and earlier gates, and apply
+Theorem~\ref{thm:functional}.
 \end{proof}
 
-\begin{corollary}[Acyclic Boolean circuit compiler]
-\label{cor:boolean-circuit-compiler}
-Every nonempty finite acyclic Boolean circuit compiles to a ranked functional
-system with one $\{0,1\}$-valued site per input or gate.  Inputs and constant
-gates form $V_0$, with the constant coordinates restricted to their prescribed
-values; every other gate is ranked by its longest source-to-gate path, has its
-incoming wires as parents, and uses its truth function as $F_v$.  The
-extension $E(b)$ is ordinary circuit evaluation on the admissible input
-$b$.  Updating all nonconstant gate sites in parallel from the preceding
-round reaches $E(b)$ in at most the circuit depth, independently of the
-initial gate-register values.
-\end{corollary}
+So repair by local rules can compute anything a circuit can, and what it returns is
+settled by its input alone.
 
-\begin{proof}
-The topological ranking makes every nonconstant gate depend only on lower
-ranks, so the compilation satisfies the definition on the boundary domain
-where constants have their prescribed values.  Recursive evaluation is $E$,
-and the depth bound is \cref{cor:functional-synchronous}.
-\end{proof}
+\section{How hard it is to tell}
+\label{sec:complexity}
 
-\begin{corollary}[Certified solver]
-The procedure ``settle the generating equations asynchronously, then evaluate the audits'' returns either the unique consistent extension or a named failed audit.  It cannot confuse an empty fiber with nontermination.
-\end{corollary}
+\begin{intuition}
+With an order of dependence everything is easy. Without one, look at the questions
+themselves. ``Is there a solution for this print?'' is easy to confirm, by showing one,
+and it can hide any search problem. ``Does the print settle the picture?'' is easy to
+refute, by showing two pictures, and a proof that there is no second one can be as hard
+as showing that a search has no result. ``Does every print have a solution?'' asks a
+search question once for each print. The three questions climb a ladder that nobody
+knows how to shorten.
+\end{intuition}
 
-\begin{theorem}[Propagation of boundary perturbations]\label{thm:functional-lipschitz}
-Equip every $X_v$ with a metric $d_v$.  Suppose that for each generated site $v$ there are coefficients $L_{vu}\ge0$ such that
-\[
- d_v(F_v(p),F_v(p'))
- \le
- \sum_{u\in P(v)}L_{vu}d_u(p_u,p'_u).
-\]
-For a boundary site $r\in V_0$, define coefficients recursively by
-\[
- K_{rr}=1,
- \qquad K_{vr}=0\ (v\in V_0,\ v\ne r),
- \qquad
- K_{vr}=\sum_{u\in P(v)}L_{vu}K_{ur}\ (v\notin V_0).
-\]
-Then for all boundary values $b,b'$ and every site $v$,
-\[
- d_v(E(b)_v,E(b')_v)
- \le
- \sum_{r\in V_0}K_{vr}d_r(b_r,b'_r).
-\]
-With the $\ell^1$ product metrics,
-\[
- d_Q(E(b),E(b'))
- \le
- \Lambda_E d_{\cB}(b,b'),
- \qquad
- \Lambda_E:=\max_{r\in V_0}\sum_{v\in V}K_{vr}.
-\]
-Thus the generated extension supplies an explicit inverse-observation modulus
-$\omega_B(t)\le\Lambda_Et$ on every accepted audit branch.
-\end{theorem}
+Let the rules be given by a formula or circuit \(F:\{0,1\}^n\to\{0,1\}\), and let the
+observation read the coordinates in a set \(S\subseteq\{1,\dots,n\}\). So
+\(Q=\{0,1\}^n\), \(C=\{x:\ F(x)=1\}\) and \(B(x)=x|_S\).
 
-\begin{proof}
-The sitewise estimate follows by induction on rank.  Boundary sites satisfy it by definition.  At a generated site, apply the local Lipschitz inequality and substitute the induction hypotheses; regrouping coefficients gives the recursion for $K_{vr}$.  Summing over $v$ and then bounding each boundary coefficient by $\Lambda_E$ proves the $\ell^1$ estimate.
-\end{proof}
-
-\begin{remark}
-The local updates need not commute when one site depends on another.  Order independence follows from well-founded dependency and unique extension, not from a global pairwise-commutation hypothesis.  \Cref{thm:functional-lipschitz} additionally exposes the amplification carried by every dependency path.
-\end{remark}
-
-\section{Linear quotient systems and observability}\label{sec:linear}
-
-Let $V,W,Z$ be finite-dimensional real inner-product spaces.  Let
-\[
- A:V\to Z,
- \qquad C=\ker A,
- \qquad G\subseteq C
-\]
-be a gauge subspace.  Let $B:V\to W$ vanish on $G$, so it descends to $V/G$.  Equip $V/G$ with the quotient norm.
-
-\begin{proposition}[Linear information-boundary criterion]\label{prop:linear-criterion}
-The induced map $C/G\to W$ is injective if and only if
-\[
- \ker(B|_C)=G.
-\]
-Equivalently,
-\[
- \rank(B|_C)=\dim C-\dim G.
-\]
-The same statement holds over any field.
-\end{proposition}
-
-\begin{proof}
-The kernel of the induced map is $\ker(B|_C)/G$.
-\end{proof}
-
-Let
-\[
- H=C\cap G^\perp.
-\]
-Under the injectivity hypothesis, $B|_H$ is injective.  Let
-\[
- \kappa_A:=\|A^\dagger\|,
- \qquad
- \kappa_B:=\|(B|_H)^\dagger\|,
-\]
-where $\dagger$ denotes the Moore--Penrose pseudoinverse.  Thus, when
-$H\ne\{0\}$, $\kappa_B$ is the reciprocal of the smallest singular value
-of $B|_H$; on the zero space the pseudoinverse convention gives
-$\kappa_B=0$.  The constant $\kappa_A$ is the global linear error-bound
-constant for $C=\ker A$.
-
-\begin{theorem}[Linear stability certificate]\label{thm:linear-certificate}
-For all $x,y\in V$,
-\begin{equation}\label{eq:linear-certificate}
-\begin{split}
- d_{V/G}([x],[y])\le{}&
- \kappa_A(\|Ax\|+\|Ay\|)\\
- &+\kappa_B\!\left(
- \|B(x-y)\|+
- \|B\|\kappa_A(\|Ax\|+\|Ay\|)
- \right).
-\end{split}
-\end{equation}
-\end{theorem}
-
-\begin{proof}
-Let $c_x=P_Cx$ and $c_y=P_Cy$ be the orthogonal projections onto $C$.  The pseudoinverse estimate gives
-\[
- \|x-c_x\|\le\kappa_A\|Ax\|,
- \qquad
- \|y-c_y\|\le\kappa_A\|Ay\|.
-\]
-Let $h_x=P_Hc_x$ and $h_y=P_Hc_y$.  Since $C=G\oplus H$, the vectors $h_x,h_y$ are the minimal-norm representatives of the quotient classes $[c_x],[c_y]$.  Because $B$ vanishes on $G$,
-\[
- B(h_x-h_y)=B(c_x-c_y).
-\]
-Hence
-\begin{align*}
- \|B(h_x-h_y)\|
- &\le \|B(x-y)\|+\|B\|(\|x-c_x\|+\|y-c_y\|),
-\end{align*}
-and injectivity of $B|_H$ gives
-\[
- d_{C/G}([c_x],[c_y])=\|h_x-h_y\|
- \le\kappa_B\|B(c_x-c_y)\|.
-\]
-Finally,
-\[
- d_{V/G}([x],[c_x])\le\|x-c_x\|,
- \qquad
- d_{V/G}([y],[c_y])\le\|y-c_y\|,
-\]
-so the quotient triangle inequality yields \eqref{eq:linear-certificate}.
-\end{proof}
-
-The finite-field version retains the rank criterion but not singular values.  It is the quotient form of an information-set condition from coding theory \citep{HuffmanPless2003}.
-
-\subsection{Finite linear dynamics}
-
-Let $T:U\to U$ be a linear update, let $S:U\to Y$ be a sensor, and let
-$G\subseteq U$ satisfy $T(G)\subseteq G$ and $S(G)=0$.  Equip
-$Y^{k+1}$ with its product inner product.  The length-$k$ observation map is
-\[
- \mathcal O_kx=(Sx,STx,\ldots,ST^kx).
-\]
-
-\begin{corollary}[Observability modulo gauge]\label{cor:observability}
-The time tube $\mathcal O_k$ reconstructs $U/G$ if and only if
-\[
- \ker\mathcal O_k=G.
-\]
-Over $\mathbb R$ or $\mathbb C$ and when $G^\perp\ne\{0\}$, the smallest
-singular value of $\mathcal O_k$ on $G^\perp$ is the separation margin; its
-reciprocal (equivalently, the norm of the restricted pseudoinverse) is the
-inverse-stability constant.  On the zero space only the pseudoinverse
-convention is used.  The static Rule-90 example
-in \cref{sec:examples} instead instantiates the finite-field quotient
-rank criterion stated above; it is not asserted to instantiate this time-tube corollary.
-\end{corollary}
-
-This is the classical observability matrix viewed through the quotient-boundary language; no novelty is claimed for the control-theoretic rank test \citep{Kailath1980}.
-
-\section{Complexity of succinct boundary problems}\label{sec:complexity}
-
-The finite theory is elementary when $Q$ and $C$ are listed explicitly.  It becomes computationally nontrivial when consistency is given by a Boolean circuit or formula.
-
-\begin{definition}[Succinct Boolean boundary instance]
-A succinct instance consists of a Boolean circuit $F:\{0,1\}^n\to\{0,1\}$ and a coordinate set $S\subseteq\{1,\ldots,n\}$.  The consistent set is $C=F^{-1}(1)$ and the observation is the projection $B_S(x)=x|_S$.
-\end{definition}
-
-\begin{theorem}[Boundary realizability is NP-complete]\label{thm:realizability-complexity}
-Given $(F,S,b)$, deciding whether
-\[
- \{x:F(x)=1,\ B_S(x)=b\}
-\]
-is nonempty is NP-complete.
-\end{theorem}
-
-\begin{proof}
-A satisfying extension is a polynomial witness.  SAT reduces to the problem by taking $S=\varnothing$.
-\end{proof}
-
-\begin{theorem}[Boundary determination is coNP-complete]\label{thm:injectivity-complexity}
-Given $(F,S)$, deciding whether $B_S|_C$ is injective is coNP-complete, even when $S$ contains all but one variable.
-\end{theorem}
-
-\begin{proof}
-Non-injectivity has an NP certificate: two distinct satisfying assignments agreeing on $S$.  For coNP-hardness, reduce UNSAT while keeping the consistent set nonempty.  Given a formula $\varphi(x_1,\ldots,x_m)$, introduce bits $z,t$ and define
-\[
- F(x,z,t)=
- \bigl(\neg t\wedge[x=0^m]\wedge\neg z\bigr)
- \vee
- \bigl(t\wedge\varphi(x)\bigr),
- \qquad
- S=\{x_1,\ldots,x_m,t\}.
-\]
-The baseline assignment $(0^m,0,0)$ is always consistent.  If $\varphi$ is satisfiable, any satisfying $x$ gives the two distinct consistent assignments $(x,0,1)$ and $(x,1,1)$ with the same boundary.  If $\varphi$ is unsatisfiable, the baseline is the only consistent assignment, so the boundary restriction is injective.  Thus boundary determination is equivalent to unsatisfiability even for nonempty $C$, and $S$ observes all but one variable.
-\end{proof}
-
-\begin{theorem}[Strong repair existence is $\Pi_2^P$-complete]\label{thm:repair-complexity}
-Let a Boolean circuit $R(w,d)$ represent a local consistency relation on write bits $w$ and protected collar bits $d$.  Deciding whether an unrestricted total strong collar-preserving repair (equivalently, a set-theoretic section of the collar projection) exists is $\Pi_2^P$-complete.
-\end{theorem}
-
-\begin{proof}
-By \cref{thm:collar-section}, a strong repair exists exactly when
-\[
- \forall d\ \exists w\quad R(w,d)=1.
-\]
-This is in $\Pi_2^P$ and is $\Pi_2^P$-hard by the canonical quantified-Boolean-formula problem with one universal and one existential block \citep{Stockmeyer1976,Papadimitriou1994}.
-\end{proof}
-
-\begin{remark}
-These results explain why an abstract finite normalizer can be mathematically canonical yet computationally difficult.  The ranked functional class avoids the hardness by supplying a directed generative presentation; the linear class avoids it through rank computation.
-\end{remark}
-
-\begin{proposition}[Explicit-table algorithms]
-If $Q$, $C$, $B$, $d_Q$, $d_{\cB}$, and $\Phi$ are given by explicit finite tables, then:
-\begin{enumerate}[label=(\roman*)]
-\item the fiber trichotomy and partial normalizer are computable in time $O(|Q|+|C|)$ after hashing observations;
-\item $\omega_B$ is computable from $O(|C|^2)$ pairs;
-\item $\eta_\Phi$ is computable from all-pairs distances to $C$ and a sort by residual value.
-\end{enumerate}
-\end{proposition}
-
-\section{Examples and separation results}\label{sec:examples}
-
-\begin{example}[Confluence does not imply observable reconstruction]
-Let $Q=C=\{a,b\}$ with the empty rewrite relation and a constant observation map.  Every state is a normal form and the relation is confluent, but the sole observation fiber contains two consistent states.
-\end{example}
-
-\begin{example}[Two-bit witness]\label{ex:two-bit-positive}
-Let $Q=\mathbb F_2^2$, let $B(u,v)=u$, and set
-$C=\{(0,0),(1,0)\}$.  For each $u\in\mathbb F_2$, add the rewrite
-$(u,1)\to(u,0)$.  This preserves $B$; the normal forms
-are exactly $C$; and every source $(u,v)$ terminates at $(u,0)$.  Thus sources
-with the same observation have the same endpoint, jointly witnessing
-normalization, same-source confluence, and the stronger cross-source property
-of \cref{thm:cross-source-modulo} for equality.
-\end{example}
-
-\begin{example}[Observable determination does not imply realizability]
-Let $C=\{c\}\subset Q$ and let $\cB=\{0,1\}$ with $B(c)=0$.  The restriction $B|_C$ is injective, but the fiber over $1$ is empty.
-\end{example}
-
-\begin{example}[Termination does not imply completeness]
-Let $Q=\{x,n\}$, let $x\to n$, and declare $C=\{x\}$.  The relation terminates, but its only normal form is not consistent.
-\end{example}
-
-\begin{example}[A singleton fiber does not replace observation preservation]
-Let $Q=\{x,c,d\}$, let $C=\{c,d\}$, set
-$B(x)=B(c)=0$ and $B(d)=1$, and take $x\to d$ as the sole rewrite step.
-Then the normal forms are exactly $C$ and the consistent fiber over $0$ is the
-singleton $\{c\}$.  Nevertheless, the boundary-$0$ state $x$ normalizes to
-$d$, not to $c$, because the rewrite changes the observation.  Thus the
-observation-preservation hypothesis in \cref{cor:empty-singleton} is
-load-bearing.
-\end{example}
-
-\begin{example}[Machine-checked protected-profile separations]
-The machine-checked artifact instantiates \cref{thm:protected-profile} and
-\cref{prop:behavior-cut-recovery} on four reader-facing boundaries.
-\begin{itemize}
-\item A fine TwoBit observation reaches the final layer, while its coarse
-      observation is almost surely reachable but has two endpoint classes;
-      the inherited coarse rewrite remains confluent.
-\item A full fixed relation satisfies the static collar criterion, whereas a
-      relation missing one collar value activates the empty-fiber cut; filling
-      that value is a negative control.
-\item A proper-target three-state chain with a reachable closed trap has
-      positive hit probability strictly below one; another hits almost surely
-      and has two inequivalent positive endpoints.
-\item Two profiles reverse their strict comparison between the first and
-      second cut coordinates, so neither is below the other in the product
-      preorder.  A separate nonidentity state map activates exact transport.
-\end{itemize}
-These fixtures establish nonvacuity and sharp separation.  They do not claim
-empirical representativeness, stochastic rates, or a global mechanism rank.
-\end{example}
-
-\subsection{Rule 90 as a regression test}\label{sec:rule90}
-
-No cellular automaton is used in the general theory.  Rule 90 is retained because a three-cell instance simultaneously exhibits a hidden kernel, a proper information boundary, a deficient boundary, and a reverse-repair obstruction.
-
-Over $\mathbb F_2$, define
-\[
- F(a,b,c)=(b,a+c,b).
-\]
-A one-step spacetime record is a pair $(s,t)$ satisfying $t=F(s)$.
-
-\begin{proposition}[Width-three Rule 90]
-The kernel and image are
-\[
- \ker F=\operatorname{span}\{(1,0,1)\},
- \qquad
- \im F=\{(u,v,u):u,v\in\mathbb F_2\}.
-\]
-The coordinate observation $B_{01}(u,v,w)=(u,v)$ is injective on $\im F$, while $B_{02}(u,v,w)=(u,w)$ is not.  No total exact repair can preserve an arbitrary target row and alter only the seed.
-\end{proposition}
-
-\begin{proof}
-The kernel and image follow immediately from the formula for $F$.  On the image, the first two coordinates determine $(u,v,u)$, whereas the first and third coordinates repeat the same bit.  A reverse repair preserving every target would require $F$ to be surjective by \cref{thm:collar-section}; for example $(0,0,1)$ is not in the image.
-\end{proof}
-
-The width-three example is a regression test, not a rule selected by the
-theory or a load-bearing assumption.
-
-\section{Discussion}\label{sec:discussion}
-
-\subsection{Why the factorization is useful}
-
-The estimate
-\[
- \text{residual}\xrightarrow{\ \eta\ }
- \text{distance to consistency}
- \xrightarrow{\ \omega\ }
- \text{observable uniqueness}
-\]
-separates two burdens that are often mixed.  A rewrite algorithm, numerical solver, or physical implementation controls $\eta$ by showing that a small residual means closeness to $C$.  The observation architecture controls $\omega$ by showing that $B|_C$ is well conditioned, a property strictly stronger than injectivity of $B|_C$.  Critical-pair arguments may help establish exact completion or small residuals, and they are not required in the final output comparison.
-
-\subsection{Why finite uniqueness is not enough}
-
-In a refinement program, proving $B_r|_{C_r}$ injective for every $r$ does not prevent the inverse condition number from diverging.  \Cref{ex:nonuniform} is deliberately minimal.  The correct limit-facing statement is uniform stable separation, not a list of stagewise singleton claims.  This is the main stability requirement emphasized for refinement-sensitive applications.
-
-The protected first-hit profile has the same discipline at a different
-interface.  Finite hitting, closed-class, Bellman, and lumpability arguments
-are standard; the OPH-specific step is to assemble them around protected
-observations and declared sources, recover the existing behavior cuts, and
-retain every source, target, quotient, and scheduler premise during transport.
-
-\subsection{A declared scheduler class and its capacity split}
-
-The machine-checked development fixes one declared admissible scheduler
-class on the two-bit repair carrier. A scheduler in the class is a finite
-Markov kernel whose supported steps do not increase a declared defect
-mismatch, write at most one of the two registers, and spend at most one
-unit of expected declared capacity per step. Reading the observed register
-as the shared network record and the defect flag as a private register
-splits each step cost into a shared and a private part and cuts out two
-sub-classes: the self-update-only schedulers, which never write the shared
-register, and the network-update-only schedulers, which never write the
-private one. Three results hold on this carrier. Under every scheduler in
-the class the defective fiber is unreachable from every consistent state,
-while an explicit mismatch-violating kernel outside the class reaches it
-with probability one. The fiber with the shared register flipped is
-unreachable under every self-update-only scheduler and is hit with
-probability one by an explicit network-update-only member, so a positive
-hit prices at least one shared write. The almost-sure hitting hypothesis of
-the fine two-bit fixture is discharged by the declared repair kernel, and
-the in-class identity scheduler witnesses that the class constraints do not
-force it. The class is a declaration on this finite carrier: the locality
-and capacity clauses are typed and unconsumed by the obstruction theorems,
-and no scheduler-selection claim is made.
-
-The endpoint-uniqueness cut is quantified the same way on the coarse
-fixture, whose target admits both shared values and whose two declared
-sources carry a raised flag under each shared value. No self-update-only
-scheduler places the coarse behavior in $L_3$: with positive hits from both
-sources, each endpoint support keeps the shared value of its source, so the
-two supports differ. No network-update-only scheduler hits the coarse target
-from a raised flag, since such a scheduler never clears the flag. An explicit
-merge-then-clear class member, which writes the shared register on one
-supported step and clears the private flag on another and so lies in neither
-sub-class, hits from both sources with probability one and places the coarse
-behavior in $L_3$. Every in-class scheduler that does so spends both
-capacities on supported steps. On the fine fixture the target fiber is a
-singleton, so $L_2=L_3$ under every scheduler in the class. Each of the four
-cuts therefore carries a statement quantified over the class or over a
-sub-class on this carrier.
-
-\subsection{Adaptive canonical repair: stutter, fairness, and endpoint promotion}
-
-The declared finite Markov profile above and the canonical adaptive repair
-of the consensus theorem library answer different questions.  Let \(C\) be a finite OPH
-carrier, let \(\sigma\) choose one site from the active record at each attempt,
-and write
-\[
-x_n=\operatorname{adaptiveRun}_C(n,\sigma,x_0),
-\qquad r_n=\operatorname{mismatchCount}(x_n).
-\]
-An attempt may stutter when the chosen site has no effective repair.  Every
-nonstuttering attempt is an accepted repair step and strictly lowers \(r_n\),
-while every stuttering attempt leaves the record unchanged.
-This canonical repair is distinct from the conservative port-repair family of
-\cref{subsec:settled-public-class}, which has no quiescent state on its
-invariant binary sector; its settled public object is the load multiset.
-
-\begin{theorem}[Adaptive repair stratification]
-\label{thm:oph-adaptive-repair-stratification}
-For every \(x_0\) and every adaptive site scheduler \(\sigma\), there is an
-\(N\) such that \(x_n=x_N\) for all \(n\ge N\).  If \(\sigma\) is pathwise
-weakly fair, meaning that a site which remains enabled along a tail is
-eventually selected on that tail, then \(x_N\) is a normal form.  Under the
-stronger work-conserving condition, which requires the selected site to fire
-whenever some site can fire, one may choose
-\(N\le\operatorname{mismatchCount}(x_0)\), and the run is constant from
-\(N\) onward.
-\end{theorem}
-
-\begin{proof}
-The mismatch count never increases and strictly decreases at every genuine
-change, so only finitely many genuine changes are possible.  If the eventual
-constant state were reducible, one site would remain enabled throughout the
-constant tail; pathwise weak fairness would select it and force another
-genuine change, a contradiction.  Under work conservation every nonnormal
-state takes a genuine decreasing step, so the initial natural-number rank
-bounds the first normal index.
-\end{proof}
-
-The machine-checked provider also proves that every \(x_n\) is reachable from
-\(x_0\) by accepted repair steps.  A downstream endpoint theorem then adds the
-separately named completeness and confluence hypotheses: every pathwise
-weak-fair adaptive run reaches the same raw endpoint as the canonical repair,
-and therefore the same public fixed-point object.  This promotion supplies no
-stochastic kernel, active-source law, hitting probability, rate, physical
-scheduler, or refinement theorem.
-
-\subsection{Cumulative attempt capacity and sharpness}
-
-Every scheduler invocation receives one attempt unit, including an
-equality stutter.  Let \(A_N=N\) be this cumulative attempt cost, let \(G_N\)
-count the genuine changes among the first \(N\) attempts, and let
-\(S_N=N-G_N\).  Thus \(A_N=G_N+S_N\); the initial mismatch rank controls
-\(G_N\), but it does not control \(S_N\).
-
-\begin{definition}[Bounded waste]
-For \(q\in\mathbb N\), an adaptive scheduler has \emph{waste bound} \(q\) if,
-from every scheduler index and every reducible record, at least one genuine
-change occurs among the next \(q+1\) attempts.  Work conservation is the
-special case \(q=0\).
-\end{definition}
-
-\begin{theorem}[Cumulative attempt-capacity classification]
-\label{thm:oph-cumulative-attempt-capacity}
-The canonical OPH adaptive attempt semantics has the following three
-properties.
-\begin{enumerate}[label=(\roman*)]
-\item There is no single mismatch-only finite attempt horizon uniformly valid
-for all normalizing schedulers.  For every \(d\), a pathwise weak-fair scheduler on the machine-checked
-TwoCell source has initial mismatch one, stutters through attempt \(d\), and
-reaches a normal form at attempt \(d+1\).
-\item A scheduler with waste bound \(q\) reaches a stable normal form at some
-\[
-N\le(q+1)\operatorname{mismatchCount}(x_0).
-\]
-Consequently an attempt budget \(B\) at least this large cannot be exhausted
-before normality.
-\item The work-conserving coefficient is sharp.  For every \(m\ge1\), a
-canonical independent-defect carrier with \(m\) self-loop mismatches has a
-work-conserving scheduler whose first normal index is exactly \(m\).  Budget
-below \(m\) fails and budget at least \(m\) succeeds.  The machine-checked TwoCell
-source is a second sharp instance with a different patch cardinality.
+\begin{theorem}[Three questions]\label{thm:complexity}
+For rules given by a formula or circuit:
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item Given \((F,S,b)\): is there a consistent state with observation \(b\)? This is
+NP-complete.
+\item Given \((F,S)\): do no two consistent states have the same observation? This is
+coNP-complete, even if \(C\) is known not to be empty and \(S\) contains all
+coordinates but one.
+\item Given \((F,S)\): does every observation belong to a consistent state, so that a
+repair as in Lemma~\ref{thm:collar-section} exists? This is \(\Pi_2^P\)-complete.
+\tagProved
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-For (i), the delayed scheduler selects the edge-free TwoCell site for its
-first \(d\) indices and selects the enabled probe next.  All delayed attempts
-are literal equality stutters, while the final probe repair is genuine.
-For (ii), if the current record is reducible, bounded waste produces a genuine
-change within \(q+1\) attempts.  That change strictly lowers the natural
-mismatch rank.  Strong induction on the rank gives the displayed product
-bound, and normality makes the remaining tail constant.  For (iii), each site
-of the independent-defect carrier owns one self-loop mismatch.  A canonical
-local repair sets exactly that site to its unique consistent value, so every
-genuine change lowers the mismatch count by exactly one.  The state-dependent
-scheduler chooses a broken site whenever one exists.  Its rank after \(n\)
-attempts is \(m-n\) for \(n\le m\), proving both necessity and equality.  The
-TwoCell calculation gives the second, nonisomorphic threshold-one instance.
+(a) A solution can be checked quickly. For \(S=\varnothing\) the question is whether \(F\)
+can be satisfied.
+
+(b) Two consistent states with one observation refute the property and can be checked
+quickly, so it is in coNP. Let \(\varphi\) be a formula in \(x=(x_1,\dots,x_m)\). Add two
+variables \(z,t\), let
+\[
+ F(x,z,t)=(\neg t\wedge\neg z\wedge x=0)\ \vee\ (t\wedge\varphi(x)),
+\]
+and let \(S\) contain all variables except \(z\). The state \((0,0,0)\) is consistent. If
+\(\varphi(x)\) holds for some \(x\), then \((x,0,1)\) and \((x,1,1)\) are consistent with
+the same observation. If \(\varphi\) cannot be satisfied, \((0,0,0)\) is the only
+consistent state. So the property holds exactly when \(\varphi\) cannot be satisfied,
+which is a coNP-complete question.
+
+(c) Write \(d\) for the coordinates in \(S\) and \(w\) for the others. The question is
+whether for all \(d\) there is \(w\) with \(F(w,d)=1\). This is the standard complete
+problem for \(\Pi_2^P\)~\cite{Stockmeyer1976,Papadimitriou1994}.
 \end{proof}
 
-Under the same budget and waste premises, the downstream Tower theorem adds
-the separately named completeness and confluence hypotheses and returns the
-existing canonical raw and public fixed-point endpoint at an index
-\(N\le B\).  The capacity is a mathematical count of scheduler invocations.
-It is not a physical clock, rate, energy, bandwidth allocation, hardware
-quota, fee, or stochastic policy.
+If \(Q\) is given as a list, all three questions are answered by sorting the consistent
+states by their observation. The hardness comes from rules that are short and describe
+many states.
 
-\subsection{Reading the canonical repair ballot}
+\section{What is proved}
+\label{sec:conclusion}
 
-On a finite loop-free overlap graph, let each owner publish one Boolean record
-and let each edge compare its two endpoint records for equality. An owner
-lights a ballot if it has a neighbor and every incident comparison reports a
-difference. This gives the exact firing condition for canonical single-site
-repair. The only alternative Boolean value is the complement of the current
-record, and it solves all incident comparisons exactly in this case.
-Following a change, every touching edge agrees. The selected owner and its
-neighbors can withdraw their ballots, while every other ballot retains its
-truth value. A covering scan that selects the first lit ballot thus has zero
-waste on every reducible word. Counting every invocation, including stutter,
-the initial number of broken edges pays for a run to a normal record.
+\begin{intuition}
+Two people, one newspaper, any scribbles, any order. They hand in the same picture
+when the print leaves one allowed picture and neither of them neglects a broken square
+forever. They hand in almost the same picture when print and work are almost right and
+no bad spot turns small slips into large ones. If the slips of all resolutions have a
+finite sum, finer and finer pictures settle on one picture as well.
+\end{intuition}
 
-The terminal word has a direct description. Each productive invocation
-removes one vertex and its neighbors from the graph of initially lit ballots.
-The changed vertices therefore form a maximal independent set of that graph.
-Conversely, consulting the vertices of any such set first realizes its word.
-Adjacent initially lit vertices give two different terminal words by extending
-each singleton to a maximal independent set. When there are no adjacent lit
-vertices, the set of changes is unique.
+What you see settles what you get exactly when no two consistent states look the same.
+This is a property of the rules and of the observation, and the order of work has no part
+in it. Two functions, \(\eta\) for the rules and \(\omega\) for the observation, turn the
+exact statement into an error bound for every method. If the errors of all levels have a
+finite sum, refinement has a limit that does not depend on the method. The order of work decides
+whether a search arrives, for which there are four tests, and how fast: within
+the count of defects times the attempts that one repair can take, and in one sweep when
+the parts depend on each other in an order. Without such an order no quick general way
+is known to tell whether the observation settles the state.
 
-On a four-owner path, opposite consultation orders take the word $0010$ to
-$0000$ and $0011$. Exhausting the $2^{20}$ sharp words of a twenty-owner
-sphere by the same ballot rule gives 133,630 normal words. Only two give
-complete edge agreement, and
-474,412 initial words allow more than one terminal record. For a given
-unanimous target, the initially opposite owners must form an independent
-set, since neither end of an agreeing edge can be the first to change.
-Conversely, consulting those owners first suffices. The sphere has 5,828
-independent sets and contains an odd cycle, so exactly 11,656 initial
-words admit a unanimous endpoint under some service order. To force the
-target, every owner carrying that value at the start must be
-disabled, since a first grant there makes a permanent change. This
-leaves 7,736 words that reach unanimity under every covering order. These counts
-distinguish the operational guarantee of a normal return from the additional
-hypotheses needed for a common public endpoint.
+\section*{Where to check each step}
 
-\subsection{Fixed computation federations}
+\begin{center}
+\footnotesize
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.37\textwidth}l>{\raggedright\arraybackslash}p{0.46\textwidth}@{}}
+\toprule
+Step & Kind & Source\\
+\midrule
+What you see settles what you get, Theorem~\ref{thm:cross-source-modulo} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/ObserverConfluence}{boundaryIdentifiesModulo\_\allowbreak iff\_\allowbreak observerEndpointUniqueModulo}\\
+None, one or many, Corollary~\ref{cor:empty-singleton} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Exact}{singleton\_\allowbreak fiber\_\allowbreak forces\_\allowbreak normalForm}\\
+The solver, Proposition~\ref{thm:universal} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Exact}{observableDetermined\_\allowbreak iff\_\allowbreak unique\_\allowbreak partialNormalizer}\\
+Both errors vanish, Lemma~\ref{lem:moduli} & \tagProved & this paper\\
+The error bound, Theorem~\ref{thm:master-bound} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Stability}{heterogeneous\_\allowbreak two\_\allowbreak output\_\allowbreak estimate}\\
+The bound is sharp, Theorem~\ref{thm:sharpness} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Moduli}{settledModulus\_\allowbreak zero\_\allowbreak residual}, \leanref{ObservableNormalForms/ObservableNormalForms/Moduli}{coefficient\_\allowbreak two\_\allowbreak sharp}\\
+Nearly settled runs, Corollary~\ref{cor:schedule} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Stability}{approximate\_\allowbreak schedule\_\allowbreak independence}\\
+Solve and coarsen, Proposition~\ref{thm:one-step-naturality} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Refinement}{one\_\allowbreak step\_\allowbreak approximate\_\allowbreak naturality}\\
+Errors add up, Theorem~\ref{thm:tower} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Refinement}{telescoping\_\allowbreak refinement\_\allowbreak bound}\\
+One limit, Theorem~\ref{thm:limit} & \tagProved & this paper\\
+The tests, Theorem~\ref{thm:protected-profile} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/ProtectedObstructions}{endpointHitProbability\_\allowbreak pos\_\allowbreak iff}, \leanref{ObservableNormalForms/ObservableNormalForms/ProtectedObstructions}{hitProbability\_\allowbreak eq\_\allowbreak one\_\allowbreak iff\_\allowbreak no\_\allowbreak reachableClosedTrap}, \leanref{ObservableNormalForms/ObservableNormalForms/ProtectedObstructions}{t4\_\allowbreak selection\_\allowbreak iff\_\allowbreak endpointUnionCert}\\
+When a repair exists, Lemma~\ref{thm:collar-section} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Repair}{strongRepair\_\allowbreak exists\_\allowbreak iff\_\allowbreak collarProjection\_\allowbreak surjective}\\
+Fair work settles, Theorem~\ref{thm:oph-cumulative-attempt-capacity}(a), (b) & \tagLean & \leanref{ObserverPatchHolography/Execution/AdaptiveRunStratification}{pathwiseWeakFair\_\allowbreak eventual\_\allowbreak normalForm}\\
+How fast, Theorem~\ref{thm:oph-cumulative-attempt-capacity}(c), (d) & \tagLean & \leanref{ObserverPatchHolography/Execution/RankedAttemptCapacity}{boundedWaste\_\allowbreak exists\_\allowbreak quiescent\_\allowbreak by\_\allowbreak rank}, \leanref{ObserverPatchHolography/Execution/CumulativeAttemptCapacityExamples}{firstBroken\_\allowbreak attempt\_\allowbreak threshold\_\allowbreak iff}\\
+Every fair order, Corollary~\ref{cor:fair-one} & \tagProved & this paper\\
+Ordered systems, Theorem~\ref{thm:functional} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Functional}{generatedExtension\_\allowbreak unique}, \leanref{Computation/FixedFederationExecution}{fixedRoundRobin\_\allowbreak stable\_\allowbreak after\_\allowbreak one\_\allowbreak cycle}, \leanref{Computation/FixedFederationFanoutControl}{fanoutChain\_\allowbreak sharp\_\allowbreak exponential}\\
+Every Boolean function, Corollary~\ref{cor:boolean-circuit-compiler} & \tagLean & \leanref{Computation/FixedFederationExecution}{fixedRoundRobin\_\allowbreak output\_\allowbreak after\_\allowbreak one\_\allowbreak cycle}\\
+Three questions, Theorem~\ref{thm:complexity} & \tagProved & this paper\\
+\bottomrule
+\end{tabular}
+\end{center}
 
-The computation compiler has a second, distinct asynchronous surface.  For a
-Boolean formula \(\varphi\) on \(k\) inputs, the generated node list
-\(\operatorname{go}(\varphi,k)\) is independent of the input.  Its registers
-start at \(k\); the initial state supplies the lower input ports.  A canonical
-accepted step chooses a failing node and performs exactly that node's declared
-write.  The broader patch-frame relation is not used as the accepted
-relation.
-
-Read the node defects in increasing register order, with every lower-indexed bit
-more significant than all higher-indexed bits together.  This superincreasing natural
-rank strictly decreases at every canonical accepted step.  An upstream repair
-may expose several later defects: the machine-checked fanout control raises
-the raw failing-node count from one to two, so ordinary defect count is not the
-measure.  The dependency rank nevertheless falls, and the accepted relation
-is well founded without a fairness premise.
-
-\begin{theorem}[Fixed computation-federation progress]
-\label{thm:fixed-computation-federation}
-For every finite Boolean function there is one input-independent generated-node
-federation such that every canonical attempt run is eventually constant.  If
-every node that remains failing on a tail is eventually selected on that tail,
-the stable state is a consensus and its output equals the function value for
-the preserved initial input.  Any two normal endpoints with the same input
-observation agree on the output register.
-\end{theorem}
-
-The fairness premise removes attempt stutter; it does not prove accepted-step
-termination.  Its positive singleton instance and a root-only starvation
-schedule inhabit the two sides.  The broader patch-frame relation admits a
-sharper one-member control: the only member and site are selected at every
-attempt and remain continuously enabled, yet the run stutters forever outside
-consensus because the relation does not require the declared repair to execute.
-Thus fairness cannot compensate for a step semantics that counts a no-op.
-
-\begin{theorem}[Fixed-federation execution classification]
-\label{thm:fixed-federation-execution-classification}
-For a well-formed generated-node federation and a fixed attempt run, pathwise
-weak fairness holds if and only if the run eventually reaches a stable
-consensus.  The reverse implication is vacuous after consensus: no node can
-remain failing on that stable tail, so it does not imply recurrent selection.
-At the compiler's node granularity, member recurrence and register-site
-recurrence coincide because generated output registers are unique; recurrence
-is nevertheless strictly stronger than tail fairness.  A state-blind
-round-robin scheduler is member- and site-recurrent and reaches the stable
-correct output.  More sharply, its first \(n\) attempts are exactly the
-emission-order sweep, so it reaches stable consensus and the correct output
-within one emitted-node cycle.
-
-If the emitted program has \(n\) nodes, every canonical genuine accepted path
-has length at most
-\[
-  \frac{n(n+1)}{2}.
-\]
-An actual recursively nested NAND family emitted by the same compiler has a
-consensus-reaching accepted path of length \(m\) satisfying
-\[
-  8m+1=n^2+8n.
-\]
-Thus the accepted-step classification is order-sharp
-\(\Theta(n^2)\) in one node-count metric; the finite upper and lower constants
-are not claimed equal.  Well-formedness alone does not yield this: every
-well-formed node list admits fewer than \(2^n\) canonical accepted steps, an
-explicit fanout chain family attains \(2^n-1\), and at three nodes that
-family realizes seven accepted steps against the triangular budget six, so
-the compiler's single-consumer structure is what collapses the exponential
-regime to a quadratic one.  Weak fairness alone supplies no uniform finite attempt
-horizon.  If a supplied fixed-node scheduler instead has bounded waste \(q\),
-stable consensus is reached within
-\((q+1)n(n+1)/2\) attempts.  Round robin discharges this premise with
-\(q=n-1\), but its direct one-cycle theorem gives the sharper \(n\)-attempt
-bound for that scheduler.  The Tower consumer returns the same-input unique
-output.
-\end{theorem}
-
-The bounded-waste counting theorem is shared with the canonical adaptive
-repair route through a neutral ranked-attempt interface.  Each domain proves
-its own run and quiescence equivalence, and each Tower receiver calls the
-shared theorem.  This is code and proof reuse, not a claim that adaptive
-scheduler waste and fixed-compiler repair work are the same scientific
-quantity.
-
-The endpoint statement uses the immutable input prefix as the protected
-observation and output-register equality as the endpoint equivalence.  Unused
-natural-number registers are not identified.  The selected round-robin object
-is a mathematical function, not a physical scheduler source.  No physical
-device, finite \texttt{PublicWorld} presentation, clock, rate, energy,
-bandwidth, fee, hardware realization, or raw-state uniqueness is constructed.
-
-\subsection{A settled public class with fluctuating spatial readback}
-\label{subsec:settled-public-class}
-The finite conservative port-repair family separates quotient normality
-from quiescence of a richer observable. Its balanced integer sector has
-\(r\) raised loads among \(p\) ports. Every arrangement has the same
-component multiset, while fair repair on a connected seam graph exchanges
-unequal adjacent loads with probability \(1/2\). The quotient readback is
-fixed, but spatial arrangements and their histories can continue
-to change. Consequently, uniqueness of this multiset does not identify a
-unique spatial configuration or a law for a spatial observer readout.
-
-For the centered load \(z=n-(r/p)\mathbf1\), state-independent weighted
-Poisson seam attempts give a reversible exclusion chain whose parameter
-counts expected attempts per seam, with
-\[
- Gz=-\tfrac12Lz,\qquad
- \operatorname{Cov}_\pi(z)=\frac{r(p-r)}{p(p-1)}
-       \left(I-\frac1p\mathbf1\mathbf1^{\mathsf T}\right).
-\]
-Write \(\kappa=r(p-r)/[p(p-1)]\).
-Uniformity on fixed-occupancy configurations follows from symmetric swap
-rates, and graph connectedness gives irreducibility. Thus distinct
-stationary readouts of the same repair system can have distinct spectra.
-For example, in that attempt parameter the long-history fluctuation of
-\(z\) has covariance \(4\kappa L^+\), whereas that of \(Lz\) has
-covariance \(4\kappa L\).
-These are different observations of one chain, not conflicting normal
-forms. On the twelve-port carrier with its thirty icosahedral seams and
-\(r=2\), the \(66\) binary configurations form the invariant shell of the
-\(78\) integer configurations of total load two, and \(\kappa=5/33\).
-The finite rational four-port, six-state instance of the Lean development
-\citep{ophfourcycle} certifies generator,
-stationary, drift, Poisson and covariance identities, including the
-load/drive distinction. A continuum limit of the occupation history needs
-a theorem of its own; no normal-form theorem supplies it.
-
-These examples concern observer-like bounded patches with local state,
-ports, record readback and repair. Their lesson for observation design is
-precise: invariance of one published quotient does not determine the
-covariance, memory, geometry or clock of an additional readout. Each extra
-observable requires its own factorization or dynamical argument.
-
-\subsection{Limitations}
-
-The theory assumes a declared meaningful quotient, consistent set, residual, observation metric, and refinement map.  It does not select those objects.  In particular:
-\begin{itemize}
-\item a normalizer is not a probability measure;
-\item an inverse-limit normalizer is not a continuum field theory;
-\item a finite update bound counts accepted updates; it is not a liveness
-      bound in host time or in any calibrated observer clock;
-\item a boundary pseudometric does not acquire additional semantics without a separate interpretation theorem;
-\item a small Rule-90 example does not establish cellular-automaton universality or generality.
-\item a finite protected profile is relative to one declared scheduler and
-      active-source family; it gives no rate, expected hitting time, mixing
-      bound, stationary law, infinite-state extension, or refinement-tower
-      conclusion; results quantified over the declared admissible class are
-      relative to that class declaration and to the two-register
-      capacity-split reading;
-\item canonical adaptive repair is eventually constant without a fairness
-      premise, but normality requires pathwise weak fairness and a
-      canonical consistent endpoint requires completeness and
-      confluence;
-\item cumulative attempt capacity counts every chosen-site invocation,
-      including equality stutter; bounded waste and the budget are supplied
-      premises, weak fairness alone gives no uniform mismatch-only finite attempt bound, and the
-      sharp lower bound is family-specific rather than universal over all
-      carriers;
-\item fixed-federation pathwise weak fairness is exactly stable consensus only
-      relative to one attempt run and the source-derived eventual-constancy
-      theorem; its reverse is vacuous after stable consensus and does not give
-      recurrence, weak fairness alone has no uniform finite attempt horizon,
-      the accepted-step result is order-sharp rather than constant-sharp, and
-      bounded-waste attempts have no physical unit;
-\item coordinatewise cut comparison is not a scalar score, total order, or
-      family-wide optimum, and exact finite transport is not implementation or
-      product refinement.
-\end{itemize}
-These exclusions are necessary for mathematical correctness.
-
-\section{Data availability}\label{sec:availability}
-The repository contains the PDF, LaTeX source, bibliography, reproducible build
-receipt, archive manifest, and SHA-256 checksums. The mathematical proofs in
-this manuscript are self-contained. No empirical dataset is used. The
-records of the executable model quoted in Section~\ref{sec:intro} are
-published with the law \citep{ophSimulationData}.
-
-\section{Conclusion}
-
-Observation-determined normalization composes two certificates: proximity
-to consistency and stable inversion of the observation map on consistent
-states. Attained witnesses and uniform control make this composition
-survive refinement. Existence of a consistent extension, uniqueness,
-positive reach, almost-sure reach, endpoint selection and local
-repairability are separate questions. The theorems and counterexamples
-state exactly which supplied assumptions connect them.
-
-For observers on the screen of the executable model the calculus has a
-direct reading. The protected observation is the set of home readings within
-an observer's enrolled component, and the settled output is its sealed
-journal. The journal theorem makes that output a function of the protected
-observation alone, so two observers of one component who compare sealed
-journals find the same home readings, whatever order the comparisons ran in.
-A version counts enrolled gateways between an origin and its reader.
-Elapsed time is a calibrated reading of an observer's own clock, which the
-normal-form calculus does not supply.
-
-\section*{Statements and Declarations}
-
-\noindent\textbf{Funding declaration:} The authors declare that no external grants or dedicated
-third-party research funding were received for the preparation of this manuscript.
-
-\noindent\textbf{Author af\kern0pt f\kern0pt iliations declaration:} Bernhard Mueller is af\kern0pt f\kern0pt iliated with
-Pragma Research Inc. and Jinwook Kim with Oraclizer Labs. No institutional
-af\kern0pt f\kern0pt iliations were declared for David Matscheko or
-Jonathan Hill in this submission. The corresponding-author email address is provided in the
-correspondence declaration.
-
-\noindent\textbf{Consent to Participate declaration:} not applicable.
-
-\noindent\textbf{Consent to Publish declaration:} not applicable.
-
-\noindent\textbf{Author Contribution declaration:} Bernhard Mueller developed the
-observation-determined normal-form framework and the stability, refinement, repair and complexity
-results, and wrote the manuscript text. Jinwook Kim developed the constructions, proofs, and
-counterexamples for the profile partition and structural characterizations, exact
-behavior-cut recovery, exact finite-state profile transport, adaptive repair
-stratification, the cumulative attempt-capacity classification, fixed
-computation-federation progress, and the fixed-federation execution classification,
-formalized these results in Lean, and contributed the corresponding manuscript
-sections. David Matscheko and Jonathan Hill contributed
-proof review, checking of the exact and stability results, and consistency
-review of the manuscript. All authors reviewed and approved the manuscript.
-
-\noindent\textbf{Correspondence declaration:} Correspondence should be addressed to Bernhard
-Mueller, \href{mailto:info@floatingpragma.ai}{\nolinkurl{info@floatingpragma.ai}}.
-
-\noindent\textbf{Data Availability declaration:} No empirical dataset is used in this work. The
-LaTeX source, bibliography, reproducible build receipt, and SHA-256 checksums
-are available through the project repository.
-
-\noindent\textbf{Ethics declaration:} not applicable.
-
-\noindent\textbf{Competing Interests declaration:} The authors declare no competing financial or
-non-financial interests for this manuscript.
-
-\noindent\textbf{Use of AI-assisted tools declaration:} AI-assisted tools were used for language
-editing, drafting assistance, formatting support, and submission-package preparation. The authors
-reviewed and are responsible for all scientific content, claims, references, and declarations.
+\noindent In the repository~\cite{ophrepository}, the command \texttt{lake build} checks
+the Lean proofs.
 
 \bibliographystyle{plainnat}
+{\raggedright
 \bibliography{observable_normal_forms}
+\par}
 
-\section*{AI Assistance Disclosure}
-This research project used research-grade commercial models, including
+\section*{Declarations}
+\textbf{Contributions.} Bernhard Mueller developed the framework and the results on
+stability, refinement, repair and complexity, and wrote the text. Jinwook Kim developed
+and formalized the four tests, the settling of fair orders with its attempt bounds, and
+the execution results for compiled Boolean functions, and contributed the corresponding
+sections. David Matscheko and Jonathan Hill contributed proof review.
+\textbf{Funding.} No external funding was received. \textbf{Competing interests.} None.
+\textbf{AI assistance disclosure.} This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
 development, editing, and synthesis. The authors are responsible for the
 paper's claims, methods, and final text.
