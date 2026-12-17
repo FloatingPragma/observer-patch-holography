@@ -31,6 +31,7 @@ The Fixed-Point Computation That Implements Physics}
 \usepackage{microtype}
 \setlength{\emergencystretch}{3em}
 \input{tex_fragments/figures/FIGURE_STYLE.tex}
+\newcommand{\lawpath}[1]{\path{model/candidate_laws/reciprocal_seam_v5/#1}}
 \begin{document}
 \maketitle
 \OPHPaperReleaseBanner
@@ -41,168 +42,136 @@ Jinwook Kim, Oraclizer Labs.
 \end{center}
 
 \begin{abstract}
-In Observer Patch Holography the shared world is what observers agree on.
-Picture many observers, each keeping records of its own patch and
-repairing any record that disagrees with a neighbour's. We prove that they
-reach the same public result whatever the order of repairs, up to hidden
-relabellings, when every repair lowers a measure of disagreement that
-cannot fall forever, two repairs from one state can always be joined, and
-repair stops exactly at the consistent states; termination or atomic
-commits alone do not suffice. Disagreements whose differences around a
-cycle of overlaps fail to add up to zero survive every repair. Agreed
-records obey the Born rule, rereads return the same answer, and an
-operation on one observer's registers leaves every other observer's
-record statistics unchanged. Gauge symmetry appears as the freedom to
-hide implementation details, and records of who read whose write order
-the events. Under the reciprocal seam law, the local repair rule of the
-executable model, every accepted schedule gives each observer the same
-complete journal: on a complete sphere of 1.3 billion observers the
-central journal seals exactly at the version registered before the run.
-In a region of the sphere of $20\cdot4^{202}$ cells that carries our
-Universe, four observers glue their records into one causal history of 379
-events, their emergent universe, which is the least order their records
-witness. A smooth, curved $3+1$-dimensional spacetime describes it
-together with their clocks, as such a spacetime describes every finite
-order, and 7.3 million of 46.8 million fully observed faces carry a twist
-that no relabelling removes.
+Observers who compare records only with their neighbours, with no global
+clock and no coordinator, can end with one shared history. We prove when
+they do. Every repair must lower a measure of disagreement, two repairs
+from one state must be joinable, and repair must stop exactly where
+neighbours agree; every order of repairs then gives the same public
+records, up to hidden relabellings. Disagreements that fail to add up to
+zero around a closed loop survive every repair, and gauge symmetry is the
+freedom to hide implementation details. The reciprocal seam law, the
+executable model of Observer Patch Holography, meets these premises: its
+journals and its passes of material repairs reach one outcome for every
+order of service, a result proved in Lean for every finite sphere. On a
+simulated cut of the sphere that carries our Universe, seven observers
+recover one another's journals from comparisons on a surface, and the
+order of who read whose record, recovered with their direct reports
+withheld, is the causal history they agree on. That order admits a static
+and a de Sitter chart and supplies no elapsed time.
 \end{abstract}
 
 
-\section{Local repair and observable agreement}
+\section{Shared facts from local repair}
+\label{sec:introduction}
 
 Observers who compare records only with their neighbours, with no global
 clock and no coordinator, can end with one public history that each of them
-can check against every other. This paper states when they do and what the
-shared records then guarantee. A finite graph of observer patches represents
-local records and overlap constraints. Accepted local repairs compute a
-quotient normal form when they decrease a well-founded measure, satisfy a
-local diamond and are complete for the declared consistent states; every
-order of repairs then ends at the same public records. The result is a
-rewriting theorem and identifies its endpoint with no physical universe.
-The closure hypothesis proposes that observers recover and realize the
-specification of their world; selecting a particular source, state and
-physical interpretation requires additional premises \cite{ophObservers}.
+can check against every other. This paper states when they do, what the
+shared records then guarantee, and how a specified set of observers obtains
+from them the causal history they agree on. A finite graph of observer
+patches represents local records and overlap constraints. Accepted local
+repairs compute a quotient normal form when they decrease a well-founded
+measure, satisfy a local diamond and are complete for the declared
+consistent states; every order of repairs then ends at the same public
+records (Theorem~\ref{thm:confluence}). The result is a rewriting theorem
+and identifies its endpoint with no physical universe. Termination or
+atomic commits alone do not give it
+(Remark~\ref{rem:termination-not-confluence}). Fixed nonzero holonomy
+around a cycle of overlaps leaves a mismatch that no repair removes
+(Section~\ref{sec:holonomy}), gauge symmetry is implementation hiding
+(Section~\ref{sec:gauge}), and the central record algebra of a completed
+slice carries Born weights and certain rereads under a declared L\"uders
+instrument (Theorem~\ref{thm:crdt}).
 
-The executable model of the programme~\cite{ophmodel} runs the reciprocal
-seam law on the fixed spherical federation of level \(L\): \(20\cdot4^L\)
-triangular cells, one native observer per cell, twelve ports and three
-gateways to neighbouring cells, each gateway crossing the edge, or seam,
-that two cells share; level 202 is the pinned design. Every
-observer starts with a sharp load of \(0\), \(1\) or \(2\). On a gateway
-that both ends enroll, a coarse guard asks whether the absolute contrast is
-two; the strict write then turns a double and a vacancy into two single loads
-with an oriented collar and shifts the seam's electric flux by the charge
-entering one endpoint. A joint matter and flux comparison reads the weak-pair
-phase. The quiet branch restores the loads and preserves the link reading.
-Total load is conserved, the sum of squared loads falls by two at each
-strict write, and shared ballots order competing services~\cite{rslaw}. Each observer keeps a
-journal: version \(r\) appends every reading an enrolled neighbour held at
-version \(r-1\) and the observer lacked, with origin, value, supplier and
-supplier version, and the journal seals at the first comparison that adds
-nothing. One committed record of an observer is one tick of its clock, one
-Planck time, and one face step runs per journal round; a second, material
-clock reads the relative phase of two spatial modes of the cell.
-The state of that
-simulation is no spacetime, and its carrier is hardware of the computation.
-A test of the model compares distributions of admissible observer records
-with what observers in our world record. Observers who inhabit the
-computation describe their experience as a relativistic continuum spacetime
-with three dimensions of space and one of time: the source-derived finite
-\((1+3)\) causal precursor places the agreed order of
-who read whose record as a causal set in a four-dimensional Lorentzian
-carrier, and for every finite menu of free-field readouts at bounded wave
-times a smooth static \((1+3)\)-dimensional Lorentzian metric carries a free
-scalar field with the same predictions within any
-tolerance~\cite{ophEinstein}. The remaining link is the
-readout map that takes the records of the law to that menu of readouts.
+The executable model of the programme runs the reciprocal seam
+law~\cite{rslaw,ophmodel}. On the sphere of level \(L\) each of the
+\(20\cdot4^L\) homes is an oriented twelve-port cell with thirty internal
+seams and three exterior gateways, and each home starts with load \(0\),
+\(1\) or \(2\) with probabilities \(1/7\), \(5/7\) and \(1/7\). Each end
+enrolls each gateway with probability \(15/16\), a contact is accepted when
+both ends enroll it, and two ballot words order the accepted contacts. One
+pass offers each accepted contact once. Equal loads stay in place, loads
+that differ by one keep or exchange their placement on a fair bit, and
+loads that differ by two are repaired strictly, which lowers the sum of
+squared loads by two. Every write shifts the electric field of its seam by
+the charge it transfers, with the charges of the seven labels of a home
+declared. Each home also keeps a journal of what it has heard: version
+\(0\) holds its own first reading, and each later version keeps the
+previous one and admits, once, every origin that an enrolled neighbour held
+at the previous version and the home lacked, with its reading, supplier
+and version. The journal seals after an update that adds nothing.
 
-Three kinds of evidence answer the question together. Finite theorems,
-several checked in Lean, state what agreed records must satisfy under
-displayed premises. Complete simulations of the spheres of levels 1 to 13,
-up to \(1{,}342{,}177{,}280\) observers, make every observer's records
-available, so a theorem's premises and its conclusion can both be read off
-a finished history. A simulated slice of the level-202 sphere, the
-\(93{,}721{,}681\) observers within \(7{,}904\) gateway hops of observer 0
-at its centre, repeats the measurements at the size of our Universe's screen,
-inside the region whose records are certified; a result read only on its
-radius-3,000 core of \(13{,}504{,}501\) observers names that
-radius.\footnote{Run archives, replay programs and checksums are published
-with the model~\cite{rsatlas,rslaw}. The Large Defect Collider, the simulator
-of the project, replays the primary repair from the seed and the recorded
-experiments~\cite{rsregion}.} Where a section reaches the model it follows
-one pattern: the question in observers' terms, the theorem that answers it,
-the measurement on complete spheres, the same measurement in the level-202
-slice, and what the chain then establishes.
+Two families of theorems apply to the law
+(Section~\ref{sec:observer-journal}). The journals are final exactly when
+all enrolled neighbours agree, two homes that are ready to publish reach
+the same journals in either order, each version lowers the number of
+missing readings, and equal home readings give equal final journals in
+every order of service. Every order of a pass that respects the sealed
+priority leaves the same stocks and receipts. Both are proved in Lean for
+every finite set of homes, and so for the sphere of level 202 that premise
+A1 assigns to the screen of our Universe~\cite{ophObservers}. The archived
+spheres reproduce both. The priority belongs to the preparation, and one
+pass can leave strict pairs.
 
-Several results of this paper apply to the model. Its journals meet every
-premise of the quotient normal-form theorem
-(Section~\ref{sec:observer-journal}), so every maximal accepted schedule
-gives each observer one complete public history, suppliers and versions
-included, and one sealed batch of material repairs gives the same receipts
-in every admissible order. The agreed records are orthogonal labels with
-complete outcome sets, so Theorem~\ref{thm:crdt} gives them Born weights,
-L\"uders conditioning and certain rereads. On a declared reader apparatus
-the strict births of the complete spheres obey Born probabilities and the
-L\"uders update exactly for every density matrix: a fresh birth reads
-\(1/2,1/2\) on its link and \(1,0\) on its phase, three reads leave
-\(\mathrm{diag}(3/4,1/4)\), \(k\) phase gates give
-\((1+\cos(k\pi/4))/2\), and every named control fails; exact branch
-enumeration finds these values on all \(4{,}683\) strict pairs of 51
-preparations of levels 1, 3 and 4 (entries E09 and E17
-of~\cite{ldcevidence}). A strict write or a booked reading
-is a complete operation on declared registers, so by
-Proposition~\ref{prop:bipartite-marginal-invariance} it leaves the record law
-of every observer on other registers unchanged. The port generators and the
-cell clock are continuous unitary flows on finite registers, fixed by their
-flows up to an energy offset (Section~\ref{sec:finite-observable-nets}); the
-settling theorems make no statement about these flows.
+The journals carry no clock of the universe. A version of a home's journal
+is a count of that home's own records, the version labels that neighbours
+share order dependencies, and ballot order and dependency rank supply no
+elapsed time. The first home record of observer 0 is time zero for
+observer 0 alone; it dates neither the first repair nor a reading of any
+other observer. A duration needs the calibrated clock of a named observer.
 
-The construction uses Newman's confluence lemma \cite{newman42}.
+For a specified set of observers the emergent universe is the causal
+history they agree on (Section~\ref{sec:consensus-universe}). Joining the
+pasts of observers who identify their shared records gives the least order
+their records witness, while pairwise agreement alone admits a cycle
+(Theorem~\ref{thm:least-shared-witnessed-order}). On the journals of the
+law a record \((i,m)\) precedes \((j,n)\) exactly when \(m+D_{ij}\le n\),
+with \(D_{ij}\) the version at which \(j\) first holds the reading of \(i\)
+(Proposition~\ref{prop:receipt-order}). On a simulated cut of the level-202
+sphere, seven observers around observer 0 derive which records they share
+from comparisons on the surface of their common region, recover all
+pairwise counts with their direct reports withheld, and obtain one order of
+their records. A static chart and a de Sitter chart both place that order
+exactly. Counts of records describe the screen that stores them, a surface
+with two directions, and the three directions of space belong to the
+holographic reading that observers decode. The order supplies neither an
+elapsed time nor a scale.
+
+Three kinds of evidence answer each question. Finite theorems, several
+checked in Lean, state what agreed records must satisfy under displayed
+premises. Archived runs of the law, on complete spheres and on a cut of the
+level-202 sphere, make every home's records available, so a theorem's
+premises and conclusion can both be read off a finished
+pass~\cite{rslaw}. Analyses that withhold or recombine archived records are
+follow-ups and are named as such. Repository paths are given from the root
+of the repository~\cite{ophrepo}, and the simulator of the project shows
+the archived spheres and slices~\cite{rsregion}.
+
+The construction uses Newman's confluence lemma~\cite{newman42}.
 Termination differs from a continuing legitimate regime in
-self-stabilization \cite{dijkstra1974}, and finite linear sheaf diffusion
-has its own state and operator hypotheses \cite{hansenghrist2020}.
+self-stabilization~\cite{dijkstra1974}, finite linear sheaf diffusion has
+its own state and operator hypotheses~\cite{hansenghrist2020}, and the
+order of who read whose record is an authenticated suborder of the
+happened-before relation of distributed computing~\cite{lamport1978}. Host
+execution time, repair attempts, record precedence and physical duration
+are distinct, and a physical interpretation must state the maps between
+them.
 
-The main results are the quotient normal-form theorem, adaptive scheduling
-and capacity bounds, the cycle-holonomy obstruction, gauge descent,
-refinement naturality and complete record stability. The derived
-informational order does not supply a physical metric or clock. Likewise,
-fixed nonzero holonomy forces residual mismatch but supplies no localized
-particle or maintenance-to-energy law. These distinctions determine the
-interfaces to the gauge, particle and spacetime constructions.
-
-On the collar branch, repair uses exact Markov splice or a specified
-Petz/Fawzi--Renner recovery map. Support conditions, repair completeness and
-the local diamond are explicit hypotheses. The rooted-tree packet domain
-below realizes them jointly. Host execution time, repair attempts, record
-precedence and physical duration are distinct; a physical interpretation
-must state their maps. The consensus fixed point, a complete-history
-closure point and a stationary probability law are also distinct objects.
-
-In the complete-history interpretation, a settled universe is the completed,
-consistent structure of records. Its records include local changes and clock
-readings. An observer reconstructs its history from the agreed records it can
-access within that structure. On the finite branch below, this readout factors
-through the terminal quotient (Definition~\ref{def:oph-simulation}). A clock
-calibration gives duration along the recovered history. On the level-202
-carrier of the pinned design the cell graph has hop diameter
-\(6\cdot2^{202}-1\) and Laplacian gap \(0.725\cdot4^{-202}\), so a
-whole-screen repaired normal form is a property of the complete history and
-is not reached as a present-epoch record. Present agreement is local, within
-the dependency region of the observers. The observer journals measure that
-region. The last productive version of observer 0 is \(6\cdot2^L-1\) on the
-complete spheres of levels 8, 10 and 13 (\(1{,}535\), \(6{,}143\) and
-\(49{,}151\)); on level 13, with \(1{,}342{,}177{,}280\) observers, it holds
-\(1{,}338{,}637{,}098\) origins and seals at version \(49{,}152\), the value
-registered before the run. Observer 0 at the centre of the level-202 slice
-holds \(91{,}149{,}110\) origins at version \(7{,}904\), and \(23{,}099\) of
-them arrive at that version; version \(7{,}905\) is the first that could
-depend on observers outside the certified slice, so the slice records no
-seal~\cite{rsatlas,rslaw}. The first home record of observer 0 is time zero
-for observer 0 alone; it dates neither the first repair nor a reading of any
-other observer.
+Section~\ref{sec:patchnets} sets up patch nets and the consensus potential.
+Section~\ref{sec:reconciliation} proves the quotient normal-form theorem
+and applies it to the journals and passes of the law.
+Sections~\ref{sec:holonomy} and~\ref{sec:gauge} treat holonomy and
+implementation hiding, Section~\ref{sec:refinement-consensus} refinement
+and Section~\ref{sec:records} the record algebra.
+Section~\ref{sec:consensus-universe} builds the agreed causal history and
+reads it on the law. Sections~\ref{sec:distributed-one-universe}
+and~\ref{sec:noisy-fair-block-consensus} treat distributed and noisy
+presentations, and Section~\ref{sec:interfaces} collects the interfaces to
+the higher layers and the open links.
 
 
 \section{Patch Nets, Overlaps, and Global Consistency}
+\label{sec:patchnets}
 
 \begin{definition}[Patch net]\label{def:patchnet}
 Let $G=(V,E)$ be a finite connected graph. Each vertex $i\in V$ is an \textbf{observer patch} with finite local state space $S_i$. The global state space is
@@ -335,6 +304,7 @@ maintenance-to-energy map in a calibrated clock.
 
 
 \section{Asynchronous Reconciliation and the Main Fixed-Point Theorem}
+\label{sec:reconciliation}
 
 \begin{definition}[Recovery-derived local repair law]\label{def:repair}
 Fix for each patch \(i\) a finite collar chart \(A_i\!-\!B_i\!-\!D_i\) around the overlaps touched
@@ -489,30 +459,6 @@ let \(\to^*\) be its reflexive-transitive closure. A state is a \textbf{normal f
 aggregate transaction is enabled.
 \end{definition}
 
-\paragraph{A sealed batch of material repairs.}
-The reciprocal seam law serves its material repairs in one sealed
-batch~\cite{ophmodel}: holds, grants and declared read and write supports are
-sealed before any service, the two endpoint ballots order every pair of
-conflicting services, and incomparable services have disjoint supports.
-Composing the services of one conflict component in ballot order gives its
-canonical aggregate transaction \(\tau_K\). Every admissible order is a
-linear extension of the ballot precedence, and any two linear extensions are
-joined by interchanging adjacent incomparable services, which commute, so
-every admissible order gives the same primary receipts. Detector outcomes of
-the booked terminal instrument agree under coupled draws and agree in
-distribution otherwise.
-The electric update of a primary write acts on that same reserved seam.
-Disjoint writes therefore commute also with their charge and flux records
-included. This argument concerns the sealed primary service. The face chart
-and the order of its reversible field steps belong to separate declared
-comparisons~\cite{rslaw}.
-A closed reservation grants one service: on the 80-observer sphere both ends
-of a seam proposed, one received the grant, the other recorded its refusal
-and copied the winner's comparison, and all \(3{,}768\) pulse and analyzer
-settings on the refused side left every record unchanged~\cite{rslaw}.
-The ballot precedence itself carries physical content: exchanging two ranks
-changes the precedence, defines a different batch and can change which loads
-meet. Appointments outside the sealed batch lie outside this statement.
 
 \subsection{The quotient repair operator}
 
@@ -692,21 +638,23 @@ reaches that unique terminal normal form.  Therefore every other maximal accepte
 from \(x\) reaches the same value.
 \end{proof}
 
-\subsection{The observer journal of the reciprocal seam law}
+\subsection{The journals and passes of the reciprocal seam law}
 \label{sec:observer-journal}
 
-Theorem~\ref{thm:quotient-repair-normal-form} has a realized instance in the
-executable model~\cite{ophmodel}. Fix one completed material preparation of
-the reciprocal seam law on a finite federation: its enrolled gateways, the
-original sharp reading of every observer, the identities and the native port
-order. Observer \(i\) keeps a journal whose version \(0\) holds its own
-reading. Version \(r\) compares version \(r-1\) with version \(r-1\) of
-every enrolled neighbour, a sealed neighbour supplying its final version, and
-appends each origin it lacked, once, with sharp value, supplier and supplier
-version; equal arrivals go by native slot order. The first comparison that
-adds nothing seals the journal, and a request for an existing version
-rereads the immutable record. Write \(e_i\) for the greatest enrolled
-distance from \(i\) to an observer of its component.
+Theorem~\ref{thm:quotient-repair-normal-form} has a realized instance in
+the reciprocal seam law~\cite{rslaw}. Fix one preparation on a finite
+sphere: its enrolled gateways, the first reading of every home, the
+identities and the native slot order. Observer \(i\), the observer of one
+home, keeps a journal whose version \(0\) holds its own reading. Version
+\(r\) keeps version \(r-1\) and admits each origin that version \(r-1\) of
+an enrolled neighbour holds and \(i\) lacks, once, with its reading, the
+admitting version and the supplying neighbour; equal deliveries go to the
+first such neighbour in native slot order. An observer publishes when the
+next version would add an origin and every enrolled neighbour has reached
+the same version or sealed, and its journal seals after an update that adds
+nothing. A request for an existing version rereads the immutable record.
+Write \(e_i\) for the greatest enrolled distance from \(i\) to an observer
+of its component.
 
 \begin{proposition}[Journal closure and confluence]\label{prop:journal-confluence}
 At version \(r\) the journal of observer \(i\) holds exactly the origins
@@ -743,75 +691,97 @@ gives complete component agreement and no commit is enabled, which is
 gives the conclusion.
 \end{proof}
 
+The Lean module \lawpath{Consensus.lean} proves the same conclusions for
+every finite set of homes, every symmetric enrollment and every table of
+home readings, with no order of service in its hypotheses. In its
+namespace \texttt{Journal}, \texttt{normal\_iff\_sealed} and
+\texttt{complete} state that dispatch stops exactly when every journal has
+sealed and exactly when every pair of enrolled neighbours holds the same
+origins with the same readings; \texttt{fork} joins two ready observers in
+either order; \texttt{descent} lowers the number of missing readings at
+every version, which gives \texttt{terminating} and \texttt{normalizes};
+\texttt{sealed\_forever} keeps a sealed journal fixed; and
+\texttt{consensus} gives equal final journals, admitting versions and
+suppliers included, for every two orders of service from equal home
+readings. Its corollary \texttt{identifies} states that the shared home
+readings determine each consistent set of journals, the form of
+Theorem~\ref{thm:boundary-conditioned-uniqueness} for this carrier. The
+distance identity, that version \(r\) holds exactly the origins within
+\(r\) enrolled gateways, is \texttt{catalogue\_eq\_ball} of the module
+\texttt{EventAlgebra.ObserverProtocol}~\cite{ophrepo}.
+
 No observer needs \(e_i\) or the size of the sphere, and a scheduler that
 spends attempts on empty polls reaches the sealed tuple under the weak
 fairness of Corollary~\ref{cor:adaptive-canonical-public-endpoint}. A
-distributed implementation keeps the conclusion when version checks and the
-one-time seal survive retries. Journal versions count enrolled gateway
-distance and name the preceding versions that a comparison reads; the common
-version label orders dependencies and is no global clock. Each observer
-sets its own clock to zero at its home record and advances it by one tick
-at every record it commits, the seal and every later instrument record
-included, and the construction declares one tick to be one Planck time of
-that observer's clock. Two observers can agree that a send preceded its
-receipt while their clocks show different counts. The cell clock is a
-second, material clock.
+distributed implementation keeps the conclusion when version checks and
+the one-time seal survive retries. Each comparison reads the previous
+versions of the neighbours, and this clause carries the local diamond: a
+journal that read whatever version a neighbour held at the request would
+reach the same terminal catalogue while its admitting versions and
+suppliers could depend on the order of dispatch, so a quotient that
+contains histories needs the clause
+(Remark~\ref{rem:termination-not-confluence}). A version is a count of the
+observer's own records. The version label that neighbours share orders
+dependencies and is no global clock: two observers can agree that a send
+preceded its receipt while their own counts differ.
 
-The distance identity, that version \(r\) holds exactly the origins within
-\(r\) enrolled gateways and that an origin first arrives at the version equal
-to its enrolled distance, is checked in Lean, and the module
-\texttt{EventAlgebra.ObserverProtocol} proves the catalogue form as
-\texttt{catalogue\_eq\_ball}~\cite{ophrepo}. Journals of
-every observer were computed on the complete spheres of levels 1 to 4 (80,
-320, \(1{,}280\) and \(5{,}120\) observers, with \(898\), \(7{,}540\),
-\(58{,}518\) and \(458{,}034\) productive updates), each arrival checked
-independently. On levels 1, 3 and 4 the enrolled component of observer 0
-holds 80, \(1{,}278\) and \(5{,}113\) owners; the other 2 and 7 owners of
-levels 3 and 4 form components of their own and share no record with
-observer 0. An isolated owner has \(e_i=0\), so its seal follows its home
-record directly. Eight dispatch orders on the 320-observer sphere returned one
-identical tuple of journals with \(7{,}540\) productive updates and 320
-seals. Enrollment decides the arrivals and the wiring alone does not:
-enrolled distances give all \(3{,}396\) first arrivals of observer 13 on
-levels 1 to 4, wiring distances give \(1{,}730\), and on level 4 an origin
-55 wiring hops away arrives at version 68. Each origin enters a journal once,
-from the lowest eligible slot, also for the \(8{,}350{,}145\) of
-\(27{,}876{,}160\) remote entries that had two or three possible
-suppliers~\cite{rslaw}. On a
-seven-owner continuation of a native preparation, exhaustive enumeration
-visited \(1{,}419\) reachable prefixes: all \(6{,}964\) competing update
-pairs gave identical values, suppliers and versions in either order, and all
-\(122{,}060{,}266{,}651{,}867{,}408\) complete actor orders ended in one
-journal. On 59 of those prefixes every reading had arrived while a seal was
-pending, so completeness of the visible journal includes the seals. On the
-complete level-13 sphere observer 0 makes its last productive update at
-version \(49{,}151\) and seals at \(49{,}152\), both registered before the
-run; its busiest comparison adds \(42{,}911\) readings at version
-\(17{,}732\). In the level-202 slice one initial reading reaches observer 0
-through \(7{,}904\) enrolled handoffs, one gateway per dependent update, two
-admissible dispatch orders reproduce every handoff, and an independent
-decoder reproduces the address, version, ingress slot and load of all
-\(91{,}149{,}110\) entries of its journal~\cite{ophmodel,rslaw}.
+\paragraph{The archived journals.}
+The archived pass of release \texttt{20261216-recorded-seam-v5} covers the
+complete spheres of levels 1, 2, 3, 4, 8 and 10 and a cut of the level-202
+sphere, with campaign SHA-256
+\path{444802462d61062fa3ce4969997db5b008208a4d37e0c8d08a8825509cea250b}
+(\lawpath{cloud/RESULTS.md}). Observer 0 receives \(80\), \(317\),
+\(1{,}278\) and \(5{,}113\) origins on levels 1 to 4, makes its last
+productive update at versions \(11\), \(24\), \(48\) and \(95\), and seals
+at versions \(12\), \(25\), \(49\) and \(96\); the remaining \(3\), \(2\)
+and \(7\) homes of levels 2, 3 and 4 lie in other enrolled components and
+share no record with observer 0. The engine of the law reproduces the
+proved journal entry by entry on levels 1 and 2 and gives one digest in
+four orders of service (\lawpath{FOUNDATIONS.md}). On levels 8 and 10
+observer 0 holds \(1{,}307{,}271\) and \(20{,}916{,}303\) origins at
+versions \(1{,}535\) and \(6{,}143\). On the level-202 cut of
+\(292{,}008{,}385\) reporting homes, observer 0 holds \(284{,}099{,}809\)
+origins at version \(13{,}952\), and version \(13{,}953\) is the first that
+could depend on homes outside the cut (Section~\ref{sec:support}); the cut
+records no seal.
 
-The previous-version clause carries the local diamond. In a control that
-compared each observer against whatever version a neighbour held at the
-request, with the same sphere, enrollment, readings and slot convention, two
-admissible dispatch orders gave identical terminal catalogues and different
-journals: observer 0's first comparison held 4 readings under ascending
-dispatch priority and 317 under descending priority. A quotient that
-contains histories therefore needs the clause
-(Remark~\ref{rem:termination-not-confluence}).
+\paragraph{The sealed pass of material repairs.}
+The material repairs of the law run in one pass. Each accepted contact
+carries a priority from its two ballot words, strict wherever two contacts
+share an end, and the pass offers each contact once. A contact is ready
+when every earlier contact at its two ends is written, and its write is a
+function of the contact, its fair bits and the two incoming stocks. Two
+ready contacts share no end, so they write disjoint stocks and receipts and
+commute (\texttt{Pass.commute} in \lawpath{Consensus.lean}); two ready
+contacts reach one state in either order (\texttt{Pass.fork}); each write
+lowers the number of unwritten contacts (\texttt{Pass.descent}); and the
+pass stops exactly when every accepted contact is written
+(\texttt{Pass.written\_iff}). Every order that runs to the end therefore
+leaves the same stocks and the same receipts (\texttt{Pass.one\_outcome}).
+In the terms of Definition~\ref{def:transactional-repair}, a conflict
+component composed in priority order is its canonical aggregate
+transaction, and every admissible order is a linear extension of the
+priority. Eight random orders of the pass leave the archived stocks on the
+complete spheres of levels 1 to 3 (\lawpath{FOUNDATIONS.md}).
 
-A fork with two necessary inputs is recorded on the 320-observer sphere.
-Observer 66's reading reached observer 0 along the disjoint routes
-\(66\to67\to64\) and \(66\to1\to3\). At version two observer 64 also held
-the reading of observer 51, and observer 3 that of observer 12; neither arm
-held the other's. At version three observer 0 held both and compared their
-sum. Rerunning the material repair with one sealed home load changed and
-ballots, enrollment and priorities fixed, a change of observer 66's load
-changed both arm records, and a change of observer 51's or 12's load changed
-the sum at observer 0 from 3 to 4 or to 1. These statements concern the
-classical journals of one fixed material preparation.
+The priority belongs to the preparation. On three labelled homes,
+reversing the priority of two overlapping offers changes the final load
+distribution for \(216\) of the \(343\) inputs, so the theorem fixes the
+outcome of a given preparation and selects no priority. One pass can leave
+strict pairs: from loads \((0,1,2)\), keeping the first placement and
+exchanging the second leaves \((0,2,1)\) with probability \(1/4\)
+(\lawpath{SPEC.md}). On the level-202 cut the pass makes
+\(11{,}779{,}822\) strict repairs and leaves \(5{,}019{,}099\) strict pairs
+among enrolled internal contacts (\lawpath{cloud/RESULTS.md}). A further
+pass would need fresh work seams and is a separate intervention, outside
+the statement.
+
+For each observer the two theorems say that its journal, with the version
+and supplier of every entry, and the stocks and receipts of the pass are
+the same whatever order the network served them in. Two observers who
+compare a record they share therefore need not ask in which order it was
+computed. The theorems concern the records of one preparation; its
+enrollment and priority are inputs.
 
 \subsection{Descent, completeness and the local diamond}
 
@@ -945,94 +915,6 @@ q\circ T_i=\overline T_i\circ q.
 Thus the normal-form map descends to the hidden-label quotient.
 \end{proof}
 
-\begin{corollary}[Physical-law map on the verified packet domain]\label{cor:tree-packet-law}
-On the rooted-tree packet domain, every gauge-invariant observable
-\[
-M:\prod_i(A\times K_i)\to Y
-\]
-has a schedule-independent repaired value
-\[
-M(\operatorname{nf}(s)),
-\]
-and this value depends only on the quotient class of \(s\). Hence the normal-form map is
-usable as physical law on this verified packet branch without adding a representative-level
-gauge-covariance assumption.
-\end{corollary}
-
-\begin{proof}
-Theorem~\ref{thm:tree-packet-domain} gives a unique terminal state for every asynchronous repair
-schedule and shows that the normal-form map descends to the quotient by hidden-label relabeling.
-A gauge-invariant observable factors through that quotient, so its value on the terminal state is
-independent of both the repair schedule and the hidden representative.
-\end{proof}
-
-\begin{proposition}[Classical full-support Petz packet domain]\label{prop:classical-petz-packet}
-Let \(B\) and \(D\) be finite packet alphabets, let the collar algebras be diagonal, and let
-\(\mathcal N:\mathbb C^{B\times D}\to\mathbb C^B\) be the marginal channel
-\((\mathcal N p)(b)=\sum_d p(b,d)\). Fix a reference state \(\sigma_{BD}\) with
-\(\sigma_B(b)>0\) for every \(b\). Let
-\[
-\gamma_\sigma:=\min_{b\in B}\sigma_B(b)>0.
-\]
-Define the Petz recovery channel
-\[
-\mathcal R_{\sigma,\mathcal N}(\mu)(b,d)
-=
-\mu(b)\,\sigma(d\mid b),
-\qquad
-\sigma(d\mid b):=\frac{\sigma_{BD}(b,d)}{\sigma_B(b)}.
-\]
-Then \(\mathcal R_{\sigma,\mathcal N}\) is stochastic, completely positive and trace preserving
-on the diagonal algebra, and \(\ell^1\)-contractive:
-\[
-\|\mathcal R_{\sigma,\mathcal N}(\mu)-\mathcal R_{\sigma,\mathcal N}(\nu)\|_1
-\le
-\|\mu-\nu\|_1.
-\]
-The support inverse is uniformly bounded on this domain by
-\[
-\|\sigma_B^{-1/2}\|\le \gamma_\sigma^{-1/2}.
-\]
-If a collar state has the exact classical Markov form
-\[
-\omega_{ABD}(a,b,d)=\omega_{AB}(a,b)\sigma(d\mid b),
-\]
-then \((\mathrm{id}_A\otimes\mathcal R_{\sigma,\mathcal N})(\omega_{AB})=\omega_{ABD}\).
-The support obstruction is exact: if \(\sigma_B(b)=0\) and an input assigns mass to \(b\), the
-Petz inverse on that sector is undefined unless the channel domain is restricted or a separate
-trace-preserving completion is declared.
-\end{proposition}
-
-\begin{proof}
-The displayed formula is the finite diagonal specialization of the Petz map
-\[
-\sigma_{BD}^{1/2}
-\left(\sigma_B^{-1/2}\mu\,\sigma_B^{-1/2}\otimes \mathbf 1_D\right)
-\sigma_{BD}^{1/2}.
-\]
-Full support of \(\sigma_B\) makes the inverse well defined, with support gap
-\(\gamma_\sigma>0\), hence \(\|\sigma_B^{-1/2}\|\le\gamma_\sigma^{-1/2}\). Nonnegativity is immediate, and
-\[
-\sum_{b,d}\mathcal R_{\sigma,\mathcal N}(\mu)(b,d)
-=
-\sum_b \mu(b)\sum_d\sigma(d\mid b)
-=
-\sum_b\mu(b),
-\]
-so the map is trace preserving. Diagonal positive trace-preserving maps are completely positive on
-the diagonal algebra. For signed diagonal inputs,
-\[
-\|\mathcal R_{\sigma,\mathcal N}(\mu)-\mathcal R_{\sigma,\mathcal N}(\nu)\|_1
-=
-\sum_{b,d}|\mu(b)-\nu(b)|\,\sigma(d\mid b)
-=
-\sum_b|\mu(b)-\nu(b)|,
-\]
-which gives the stated contraction. The exact Markov recovery identity follows by substitution.
-If \(\sigma_B(b)=0\), the factor \(\sigma_B^{-1/2}\) has no value on that sector; mass placed
-there by an input is outside the Petz support domain. That is the claimed obstruction.
-\end{proof}
-
 \begin{proposition}[Accepted repair moves are decreasing]\label{prop:lyapunov-descent}
 For the accepted transactional repair law of
 Definitions~\ref{def:repair}--\ref{def:transactional-repair}, every enabled repair strictly
@@ -1049,22 +931,6 @@ single-site scalar-\(\Phi\) transaction it reduces to the touched-overlap contra
 Definition~\ref{def:localfit}; for an aggregate conflict component it is checked on the aggregate
 payload before the component can commit.
 \end{proof}
-
-\paragraph{Which coherent transports can a strictly descending repair
-quotient forget?}
-If a reversible closed transport takes a quotient state to a
-distinguishable state, declaring both the transport and its inverse to be
-accepted strict repairs produces a two-step cycle, contradicting
-Proposition~\ref{prop:lyapunov-descent}; reversible transports are
-therefore forgotten by the quotient. Let one excess occupy one of \(m\)
-positions and let the closed transports generate every permutation of those
-positions, as closed paths do on a two-connected graph containing a
-triangle. Commutation with every permutation forces all diagonal entries
-equal and all off-diagonal entries equal, so the largest linear observation
-algebra forgetting all those transports is
-\(\mathbb C P_u\oplus\mathbb C(I-P_u)\), where \(P_u\) projects onto the
-uniform excess amplitude. Completeness of the irreversible repairs and
-joinability of their forks are separate hypotheses.
 
 \begin{proposition}[Termination from the OPH Lyapunov functional]\label{prop:lyapunov-termination}
 Under Proposition~\ref{prop:lyapunov-descent}, every repair sequence is finite; equivalently, the
@@ -1316,26 +1182,6 @@ identifies it with the canonical repair normal form from the same start, and
 the public projection preserves the equality.
 \end{proof}
 
-\begin{corollary}[Capacity-bounded canonical endpoint]
-\label{cor:capacity-bounded-canonical-endpoint}
-Assume the completeness and confluence hypotheses of
-Theorem~\ref{thm:confluence}.  Let the scheduler have waste bound \(q\), and
-let the cumulative attempt budget satisfy
-\[
-B\ge(q+1)\operatorname{mismatchCount}(x_0).
-\]
-Then the run reaches a stable consistent record at some attempt \(N\le B\).
-That record equals the canonical repair endpoint and maps to the same existing
-public fixed-point object for every scheduler satisfying the same contract.
-\end{corollary}
-
-\begin{proof}
-Theorem~\ref{thm:cumulative-attempt-capacity} gives the normal index within
-budget.  Completeness makes the record consistent.  Its accepted-step
-reachability and confluence identify it with canonical repair, and the public
-projection preserves the equality.
-\end{proof}
-
 \begin{remark}[Quantifier on normal-form uniqueness]\label{rem:normal-form-quantifier}
 Theorem~\ref{thm:confluence} proves quotient-normal-form uniqueness from a
 fixed initial state; Theorem~\ref{thm:gauge} below records representative-lift
@@ -1359,105 +1205,13 @@ and~\ref{thm:cumulative-attempt-capacity}. No uniform polynomial-time bound,
 complexity-class placement for growing families of nets or hardness lower
 bound is proved here.
 
-Two finite computation results have distinct scopes. An input-specialized
-federation with one ordered sweep produces the value of any Boolean formula
-and a unique consensus output; since that federation is compiled from the
-input and the weak \texttt{RepairStep} relation permits a stuttering move
-that leaves a failing observer unfixed, this is straight-line
-satisfiability, and that relation admits a one-member fair-stuttering
-execution that never repairs.
-
-The fixed computation federation is the stronger device. Its generated
-formula nodes are independent of the input, and it reads immutable input
-ports from the initial state. Its canonical accepted step performs the
-selected failing node's declared write. A superincreasing dependency rank
-strictly descends on every genuine step; arbitrary attempts stabilize, and
-pathwise weak fairness promotes the stable state to consensus. Same-input
-normal endpoints have one output. Tail-relative pathwise weak fairness is
-equivalent to eventual stable consensus on a fixed run; the reverse
-implication is vacuous after stable consensus and supplies no recurrence.
-Member and register-site recurrence coincide at the generated-node
-granularity because output registers are unique, and recurrence is
-strictly stronger than tail fairness. A state-blind round-robin function is
-recurrent, pathwise weak-fair and bounded-waste. Its first \(n\) attempts
-are exactly the emission-order compiler sweep, so it reaches stable
-consensus and the correct output within \(n\) attempts for \(n\) emitted
-nodes.
-
-The compiler gives every generated register at most one downstream
-consumer. Linear defect weights therefore bound every canonical accepted
-path by \(n(n+1)/2\) for \(n\) emitted nodes. A recursively nested NAND
-family from that compiler has a consensus-reaching path with
-\(8m+1=n^2+8n\), making the same-metric classification order-sharp
-\(\Theta(n^2)\), not constant-sharp. Well-formedness alone admits fewer
-than \(2^n\) accepted steps, and an explicit fanout chain attains
-\(2^n-1\), so the single-consumer structure is load-bearing for the
-quadratic bound. Arbitrarily long finite stuttering prefixes remain
-pathwise weak-fair, so weak fairness gives no uniform attempt horizon. A
-separately supplied fixed-node bounded-waste value \(q\) gives a stable
-horizon of \((q+1)n(n+1)/2\), and round robin supplies \(q=n-1\); the
-one-cycle theorem is the sharper linear bound for emission-order round
-robin. The bounded-waste counting proof is shared with the adaptive route
-through a neutral ranked-attempt theorem.
-
-Separately, a width-five permutation word program is fixed independently of
-the input and evaluates the formula under the stated encoding. Its formal
-carrier is the ambient permutation group on five points; membership of
-every instruction in the alternating subgroup is not a typed theorem. These
-results give a fixed finite repair device with accepted nontrivial repairs
-and fair asynchronous convergence, and a mathematical round-robin scheduler
-with conditional attempt counts. They supply no physical scheduler source,
-wall-clock horizon, rate, energy, bandwidth, fee, hardware resource, noise
-stability, encoding-overhead bound or physical device realization, and no
-identity with the width-five engine~\cite{ophrepo}.
-
-\paragraph{The census of a strict write.}
-A strict write that turns a double and a vacancy into two singles and marks
-the seam changes the vacancy, double and mark counts \((v,d,m)\) to
-\((v-1,d-1,m+1)\). The quantities \(v+m\) and \(d+m\) are invariant, and at
-fixed total load the quadratic load above its minimum is \(2\min(v,d)\). If
-every vacancy can be offered to every double, each accepted step lowers this
-excess, competing steps have the same successor on the census, and the
-unique normal census holds \(m+\min(v,d)\) marks. With uniform requests
-among the \(C=\binom{N}{2}\) port pairs, \(i\) writes left and
-\(a=|v-d|\), a request succeeds with probability \(i(i+a)/C\), so the time
-\(T\) to completion is a sum of independent geometric waits; for
-\(s=\min(v,d)\ge1\) and \(q=(1+a)/C<1\),
-\[
- \mathbb{E}T=C\sum_{i=1}^{s}\frac{1}{i(i+a)}<N(N-1),
- \qquad
- \Pr(T>t)\le \frac{s(a+2)}{s+a+1}(1-q)^t .
-\]
-The reciprocal seam law serves each enrolled gateway once in its sealed
-batch, so its terminal census is local. On the complete level-13 sphere,
-\(383{,}479{,}781\) of the \(1{,}342{,}177{,}280\) home loads were extreme,
-and \(57{,}481{,}380\) strict writes left \(268{,}517{,}021\) extremes,
-\(20.0061\%\) of the homes, against \(20.0086\%\) of the \(93{,}721{,}681\)
-reporting observers of the level-202 slice~\cite{rsatlas,rslaw}; no served
-enrolled gateway keeps a vacancy facing a double.
-
-\paragraph{Transport capacity of a journal comparison.}
-Reproducing the recorded first arrivals and ingress gateways on the complete
-spheres of levels 1 to 4 requires 13, 28, 56 and 106 addressed entries per
-directed gateway per comparison, also when every equally early route is
-admitted; Hall's marriage theorem makes the largest ratio of arriving origins
-to eligible slots sufficient~\cite{ophmodel}. With one entry per directed
-gateway per comparison, a local first-in first-out service delivers every
-reachable reading with its original load and delays first arrivals:
-\(5{,}980\) of \(6{,}400\) first readings on level 1 and \(98{,}854\) of
-\(100{,}498\) on level 2 arrive later, and none arrives earlier, is lost, is
-spurious or carries a changed load. The eventual readings, a quotient
-observable in the sense of Corollary~\ref{cor:objective}, agree; the arrival
-histories differ. A receiver can certify its own completion without a global
-quiet signal: if each owner reports its load and the address or closed mark
-of each of its three gateways, a receiver that holds every report of every
-owner it has heard of holds its whole component and seals. All 80 and all
-320 readers sealed with exactly their components and acquired nothing
-afterwards, and withholding one slot report blocked every seal in its
-component. These counts assume an uncompressed addressed encoding and
-faithful neighbour reports.
+The companion Lean development adds a fixed computation federation whose
+accepted repairs evaluate Boolean formulas, with a quadratic bound on
+accepted steps for single-consumer compilations; it supplies no physical
+scheduler, rate, energy or device~\cite{ophrepo}.
 
 \subsection{Finite support propagation and algebraic no-signalling}
+\label{sec:support}
 
 The concrete single-site record repair has a finite support theorem that is
 independent of termination and confluence.  For a patch \(i\), let
@@ -1512,23 +1266,16 @@ boundary.
 The observer journal attains the converse on its own records: by
 Proposition~\ref{prop:journal-confluence} the dependency cone of version
 \(r\) is the ball of radius \(r\) in the enrolled graph, and every origin in
-that ball reaches it. The bound certifies the simulation of a region. The
-level-202 slice holds the \(93{,}721{,}681\) observers within \(7{,}904\)
-gateway hops of observer 0, a honeycomb ball with
-\(93{,}721{,}681=1+3\cdot7904\cdot7905/2\), surrounded by 96 rings of
-\(2{,}290{,}320\) buffer cells; the central journal is exact through version
-\(7{,}904\), and version \(7{,}905\) is the first that could depend on the
-buffer. Cuts of radius \(3{,}000\) and \(2{,}582\) on the same preparation
-nest inside it: every material and electric record of the
-\(13{,}504{,}501\) reporting observers of the radius-3,000 run agrees with
-the larger run at its native address, the larger journal restricted to
-version \(3{,}000\) reproduces the raw-record digest of the
-\(13{,}113{,}716\) origins of the smaller one, and the radius-2,582 run
-agrees with the radius-3,000 run on all \(9{,}710{,}871\) shared origins in
-address, value, version and supplying slot~\cite{rslaw}. On
-the 320-observer sphere, changing one origin's initial reading at a time
-changed the journal at all \(100{,}498\) source--receiver pairs that share
-an enrolled component and at none of the other \(1{,}902\)~\cite{rsatlas}.
+that ball reaches it. The bound certifies the simulation of a region. On a
+cut of a sphere, a receiver \(o\) certifies every version below
+\(m_o=1+\min_x d_o(x)\), the minimum taken over homes \(x\) of the cut with
+a serviced exit and \(d_o\) the contact count inside the cut: every path
+that realizes an earlier first report lies inside the cut
+(\lawpath{research/holography/receivers/interface/Interface.lean}). On the
+archived level-202 cut, observer 0 certifies its journal through version
+\(13{,}952\), and the journals of six further receivers predicted from the
+cut's own reports agree with the archived journals in count, last version
+and SHA-256 digest (\lawpath{research/holography/receivers/PREFIX.md}).
 
 \begin{proposition}[Bipartite marginal invariance]
 \label{prop:bipartite-marginal-invariance}
@@ -1566,22 +1313,17 @@ premises when the classical arrays are read as probabilities.  No physical
 spacelike separation, observer-region factorization, density-state
 realization, or laboratory operation follows.  A local observable-net
 construction must attach disjoint observer regions to the declared factors.
-The reciprocal seam journal records the primary home readings. The booked
-terminal comparisons and electric link readouts have separate records. In an
-archived control a changed booked pulse at station 52 changed the outcome that stations 52 and
-55 agreed on and left observer 13's record and journal
-identical~\cite{ophObservers}. Load values do not steer a journal either,
-since the novelty of an origin is decided before its value is copied:
-switching each observer of the complete 80-observer sphere in turn from
-vacant to double left all \(492{,}960\) third-party report comparisons
-unchanged, including the \(32{,}900\) reports routed through the switched
-observer, while a different preparation seed changed \(4{,}439\) of
-\(6{,}320\) routes. Material changes after the last primary service leave
-every journal invariant, by induction on the version: reversing the collar
-phase at 24 sources of the 320-observer sphere flipped all 24 local reunion
-outcomes and left all 320 journals byte-identical~\cite{rsatlas,rslaw}.
+In the reciprocal seam law the write of one contact is a complete operation
+on its \(49\) stocks at each of the \(13\) incoming fields, so by part (ii)
+an observer whose registers are separate keeps the same statistics when the
+outcomes of the write are summed
+(\path{Lean/ObserverPatchHolography/Locality/NoSignalling.lean},
+\lawpath{FOUNDATIONS.md}). The journal copies first readings and
+enrollment only, so a material change after the first comparison leaves
+every journal unchanged (\lawpath{SPEC.md}).
 
 \section{Why Local Agreement Is Not Enough: Cycle Holonomy and Frustration}
+\label{sec:holonomy}
 
 Pairwise neighbor agreement does not by itself imply global consistency.
 
@@ -1687,65 +1429,21 @@ not an excitation energy above its own ground state. Localization,
 reference subtraction, transport and a common physical energy and clock
 map are additional requirements.
 
-Observers of the reciprocal seam law can sum the agreed signed collar
-increments of strict writes around each face of the cell graph, with zero on
-quiet and unenrolled gateways~\cite{ophmodel,rsatlas}. The filled face
-complex of the sphere has vanishing first homology, so these increments are
-the differences of a vertex labelling exactly when every face sum vanishes.
-The records carry nonzero holonomy. Among $46{,}843{,}056$ completely observed
-hexagons in the level-202 radius-$7{,}904$ cut, $7{,}339{,}987$ have
-exactly one marked seam and hence signed sum $+1$ or $-1$. By
-Corollary~\ref{cor:defects} every vertex labelling leaves a mismatch around
-each such face. Every isolated strict mark has opposite unit sums on its
-two faces and zero on their common exterior contour on any orientable
-refinement. The \href{https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/audits/level202-r7904-defect-catalogue/discovery.json}{signed radius-7,904 catalogue} lists $3{,}668{,}264$ complete
-footprints in $68$ signed patterns comprising dipoles, balanced paths,
-paths with an interior sum and branches. Each marked seam is interior to
-the union of faces in a complete footprint and its two signs cancel.
-On $2{,}129$ closed faces observers see three alternating marks. Of these,
-$450$ have electric circulation zero despite their nonzero collar sum,
-and $784$ have at least one unread electric seam. The \href{https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/audits/level202-r7904-defect-catalogue/assays/lepton-triple.json}{signed face and receiver census}
-identifies both readouts on the same native faces.
-
-The localized-defect interpretation requires an invariant preserved by all
-admitted operations, a finite excitation energy and particle-compatible
-dynamics. The native services supply the invariant for the charge they
-carry: every completed primary service changes the charge inside any region
-by whole units only, also for coherent inputs and coloured spectators, a
-statement checked in Lean in the law folder~\cite{rslaw}. On fresh copies of
-one level-202 formation, the source and three surrounding observers read one
-whole unit at the source and nothing at the three others under the native
-services, while an interaction changed to split the unit gives a third of it
-to each of the three. Observers who enclose the charge read it from the
-electric flux of their seams. Each seam carries an oriented flux whose two
-endpoints read opposite signs, and each term of a repair shifts it by the
-calibrated charge entering an endpoint, so strict and quiet repairs and
-booked exchanges preserve \(DE-\rho\), the outward divergence of the flux
-minus the charge record. On a balanced preparation with \(DE=\rho\) the
-outward readings summed across a closed cut give the enclosed charge,
-because every interior seam cancels; the finite proof is the Lean file
-\texttt{SeamField} of the law folder~\cite{rslaw}. In a balanced passage
-in the level-202 slice, closed cuts of six and seven seams read \(-1\)
-while the tagged charge is inside and \(0\) after its booked exit, a
-disjoint cut at the exit then reads \(-1\), and a closed circulation
-changes individual seam readings and leaves every sum fixed. Two disjoint
-rims around the two stops of a booked route read \((-1,0)\) or \((0,-1)\),
-each with probability one half and cross moment \(0\), while a control that
-deposits half the current at each stop reads \((-1/2,-1/2)\) with cross
-moment \(1/4\); with the seam coupling disconnected every cut reads
-\(0\)~\cite{rslaw}. A journal entry copies a sharp load, which fixes no
-charge, so the closed cut of electric seams is the instrument that tells a
-charge \(0\) from a charge \(-1\) at one station. The owners' Gauss
-comparison forces the seam gain to be one on every finite graph, a
-statement checked in Lean. Every native write conserves total load, so an
-energy offset per unit of load changes no native record, and observers
-weigh an excitation by a recoil or by a preparation cost against a known
-vacuum~\cite{ophObservers}. The remaining link is a record of the law that
-fixes the zero of charge per unit of load, with a native topological
-invariant that makes each reading whole~\cite{ophmodel}.
+In the reciprocal seam law every comparison of incoming labels \(a,b\)
+with outgoing labels \(u,v\) writes the oriented electric field of its seam
+as \(E'=E+q(u)-q(a)=E+q(b)-q(v)\), with the declared charges
+\(q=(0,1,1,1,0,-3,-3)/3\) of the seven labels (\lawpath{SPEC.md}). The
+outward sum of a home's seam readings minus its charge record is therefore
+invariant under every write. On an initially balanced field, or after a
+measured subtraction, observers who sum the outward readings across a
+closed cut read the enclosed charge, since every interior seam cancels. The
+charges are declared inputs of the law. The remaining link for a
+localized-defect reading is an invariant, preserved by every admitted
+operation, that makes each enclosed reading whole.
 
 
 \section{Gauge Symmetry as Implementation Hiding}
+\label{sec:gauge}
 
 \begin{definition}[Gauge action]\label{def:gauge}
 Let $\Gamma = \prod_{i\in V}\Gamma_i$ act on $\Sigma$ componentwise. The action is a \textbf{gauge action} if for every $e=\{i,j\}\in E$,
@@ -2078,33 +1776,6 @@ identifies this fiber with \(\{E(b)\}\), so \(\operatorname{Rep}_\lambda(x)=E(b)
 \(\operatorname{Read}\) gives the readout statement.
 \end{proof}
 
-\begin{remark}[A sharp linear reconstruction fixture]
-\label{rem:linear-binary-fixture}
-The layered carrier is feed-forward. A linear binary update on a finite
-cylinder tests the same logic without that structure. A row is
-\(x_t:\mathbb Z_n\to\mathbb F_2\) with
-\(x_{t+1}(j)=x_t(j-1)+x_t(j+1)\pmod 2\); this is a finite test object, not a
-proposed physics law. On the slab \(0,\ldots,t\), the two-column tube
-\(\{j_0,j_0+g\}\times\{0,\ldots,t\}\) determines the whole finite record
-exactly when
-\[
-\gcd(g,n)=1\quad\text{and}\quad n\le 2(t+1).
-\]
-Adjacent columns reach the capacity threshold, and a non-coprime stride
-loses information at every horizon. A local transactional decoder that
-writes one non-tube cell per transaction through a bounded edge-local
-window, under the declared rank schedule, terminates in one pass and
-preserves the tube reading; at the threshold any two records with the same
-tube reading settle to the same normal form, which is consistent exactly
-when the tube fiber is realizable. On the same cylinder no single-patch
-frustration-free local repair satisfies the strongest
-\(H_1\wedge H_2\wedge H_3\) binder form, and the canonical single-patch
-repair stalls at \((n,t)=(3,2)\) on a record whose tube fiber is
-unrealizable. Boundary reconstruction is therefore a theorem only after the
-preserved boundary, the realizable-fiber condition and the repair roster
-are specified.
-\end{remark}
-
 \begin{theorem}[Functional selected-fiber uniqueness]\label{thm:functional-selected-fiber}
 Let \(Q_b:=B^{-1}(b)\subseteq\Sigma/\Gamma\) be a same-boundary quotient fiber presented on a
 rooted finite overlap graph with spanning tree \(T\), root \(r\), and patch state sets \(X_v\).
@@ -2137,55 +1808,6 @@ inconsistent, so no element of \(C_b\) exists.
 The layered functional carrier of Theorem~\ref{thm:layered-carrier-HB-Hfib} is the finite
 multi-edge, multi-step witness that the boundary-fiber hypothesis is non-vacuous beyond
 one-dimensional propagation intuition.
-
-\begin{proposition}[Tree repair realizes the selected extension]\label{prop:tree-selected-descent}
-Under the hypotheses of Theorem~\ref{thm:functional-selected-fiber}, choose positive weights
-\[
-w_v>\sum_{c:p(c)=v}w_c
-\]
-and set
-\[
-\Phi_T(x)=\sum_{v\ne r}w_v\,\mathbf 1[x_v\ne f_v(x_{p(v)},b)] .
-\]
-The repair that sets a non-root vertex to \(f_v(x_{p(v)},b)\) strictly decreases \(\Phi_T\), and
-the aggregate transaction for a connected tree-repair conflict component computes the same result
-in increasing tree depth.
-\end{proposition}
-
-\begin{proof}
-Repairing \(v\) removes the \(v\)-term of weight \(w_v\). Only children of \(v\) can become
-unmatched, contributing at most \(\sum_{c:p(c)=v}w_c\), which is strictly smaller than \(w_v\).
-Thus the tree potential decreases. For a connected conflict component, applying parent repairs
-before child repairs is forced by the same extension equations, and any different
-parenthesization has the same quotient result because each child value is a deterministic function
-of the repaired parent and \(b\).
-\end{proof}
-
-\begin{corollary}[Nontrivial branch elimination]\label{cor:branch-elimination}
-Assume transactional confluence, boundary preservation, repair completeness, and
-Theorem~\ref{thm:functional-selected-fiber}. If a selected boundary fiber has \(|Q_b|\ge2\) and
-\(C_b=\{u_b\}\), then
-\[
-\overline{\operatorname{nf}}_\lambda(Q_b)=\{u_b\},
-\]
-while \(Q_b\setminus C_b\ne\varnothing\). Thus multiple candidate interiors exist, inconsistent
-candidates are eliminated by repair, and all surviving candidates share one quotient normal form.
-If \(C_b=\varnothing\), the branch is obstructed. If a union solver returns two physically
-distinct consistent quotient endpoints for the same selected data, the result is an
-ambiguous union repair and requires an explicit continuation gate, not selection by hash.
-\end{corollary}
-
-\begin{remark}[Receipts do not replace the theorem]\label{rem:receipt-boundary}
-Implementation receipts for seam descent, atomic commit, the distributed
-local diamond, repair completeness, same-boundary multistart confluence and
-the quotient normal-form hash are evidence contracts for the finite theorem
-hypotheses above, never proof substitutes. A normal-form hash certifies that
-two emitted quotient normal forms agree after the declared quotienting; it
-may not choose between two physically distinct minimizing states. Declared
-booleans, labels, hashes or plots cannot override failed residuals, missing
-objects or undeclared quotient maps, and a receipt must expose the raw
-objects needed to recompute it.
-\end{remark}
 
 \begin{corollary}[Gauge-invariant law]\label{cor:gaugeinv}
 If $M:\Sigma\to Y$ is gauge-invariant ($M(\gamma\cdot s)=M(s)$ for all $\gamma$), then $M(\operatorname{nf}_\lambda(s))$ depends only on the gauge orbit $[s]$, not the representative.
@@ -2329,112 +1951,18 @@ Section~\ref{sec:frustration-matter} is a transport class that
 implementation hiding cannot remove, and the matter hypothesis requires
 that class to be carried and protected by native transport.
 
-\subsection{Finite packet closure and the simulation criterion}
 
-\begin{definition}[Finite packet closure simplex]\label{def:packet-closure-simplex}
-Assume the finite fixed-cutoff consensus branch of Theorems~\ref{thm:confluence} and
-\ref{thm:gauge}, so the physical quotient \(Q:=\Sigma/\Gamma\) is finite and carries the
-schedule-independent quotient normal-form map
-\[
-\overline{\operatorname{nf}}_\lambda:Q\to Q.
-\]
-Let
-\[
-N_\lambda:=\overline{\operatorname{nf}}_\lambda(Q)=q(C)
-\]
-be the quotient normal-form set. The \textbf{finite packet simplex} on \(Q\) is
-\[
-\Delta(Q):=
-\left\{
-\mu:Q\to\mathbb R_{\ge0}\ \middle|\ \sum_{x\in Q}\mu(x)=1
-\right\},
-\]
-and the \textbf{finite packet closure map} is the pushforward
-\[
-\mathcal C_\lambda:\Delta(Q)\to\Delta(Q),
-\qquad
-\mathcal C_\lambda(\mu):=
-\bigl(\overline{\operatorname{nf}}_\lambda\bigr)_*\mu,
-\]
-equivalently
-\[
-\mathcal C_\lambda(\mu)(y)
-=
-\sum_{\substack{x\in Q\\ \overline{\operatorname{nf}}_\lambda(x)=y}}\mu(x).
-\]
-\end{definition}
-
-\begin{theorem}[Finite packet-quotient closure map]\label{thm:finite-packet-closure}
-On the finite fixed-cutoff consensus branch of Definition~\ref{def:packet-closure-simplex}, the
-map \(\mathcal C_\lambda\) is an affine continuous idempotent self-map of \(\Delta(Q)\). Its
-image is exactly the normal-form simplex
-\[
-\Delta(N_\lambda)
-=
-\left\{
-\mu\in\Delta(Q)\ \middle|\ \operatorname{supp}(\mu)\subseteq N_\lambda
-\right\}.
-\]
-Hence the fixed points of \(\mathcal C_\lambda\) are exactly the packets supported on quotient
-normal forms. For every initial quotient state \([s]\in Q\),
-\[
-\mathcal C_\lambda(\delta_{[s]})
-=
-\delta_{\overline{\operatorname{nf}}_\lambda([s])}.
-\]
-\end{theorem}
-
-\begin{proof}
-Because \(\overline{\operatorname{nf}}_\lambda:Q\to Q\) is a set map on a finite set, its
-pushforward on probability packets is affine and continuous in the finite-dimensional simplex
-topology.
-
-By Theorems~\ref{thm:confluence} and \ref{thm:gauge}, the quotient normal form is
-schedule-independent and terminal, so
-\[
-\overline{\operatorname{nf}}_\lambda\circ\overline{\operatorname{nf}}_\lambda
-=
-\overline{\operatorname{nf}}_\lambda.
-\]
-Pushforward therefore gives
-\[
-\mathcal C_\lambda^2
-=
-\bigl(\overline{\operatorname{nf}}_\lambda\bigr)_*
-\bigl(\overline{\operatorname{nf}}_\lambda\bigr)_*
-=
-\bigl(\overline{\operatorname{nf}}_\lambda\circ\overline{\operatorname{nf}}_\lambda\bigr)_*
-=
-\mathcal C_\lambda,
-\]
-so \(\mathcal C_\lambda\) is idempotent.
-
-If \(\nu=\mathcal C_\lambda(\mu)\), then every point in \(\operatorname{supp}(\nu)\) lies in the
-image of \(\overline{\operatorname{nf}}_\lambda\), namely \(N_\lambda\). Thus
-\(\operatorname{im}(\mathcal C_\lambda)\subseteq \Delta(N_\lambda)\). Conversely, if
-\(\nu\in\Delta(N_\lambda)\), then \(\overline{\operatorname{nf}}_\lambda(y)=y\) for every
-\(y\in N_\lambda\), so
-\[
-\mathcal C_\lambda(\nu)=\nu.
-\]
-Hence \(\Delta(N_\lambda)\subseteq \operatorname{im}(\mathcal C_\lambda)\), proving
-\(\operatorname{im}(\mathcal C_\lambda)=\Delta(N_\lambda)\). The same identity shows that
-\(\nu\) is a fixed point if and only if it is supported on \(N_\lambda\). The Dirac-mass formula
-is the pushforward of a point mass under \(\overline{\operatorname{nf}}_\lambda\).
-\end{proof}
-
-Theorem~\ref{thm:finite-packet-closure} concerns one fixed quotient carrier
-whose repair law is terminating, confluent and quotient-descended. It gives
-no closure map for arbitrary state-and-law data and no uniqueness or
-stability estimate beyond this finite branch.
+\subsection{The simulation criterion}
 
 \paragraph{Fixed points are not simulations.}
-A fixed-point equation holds for a selected finite OPH packet, but it does
-not define one. The content lies in the further clauses below.
+A fixed-point equation holds for a selected finite OPH packet and defines
+none. The content lies in the further clauses below.
 
 \begin{definition}[OPH simulation certificate]\label{def:oph-simulation}
-On the branch of Definition~\ref{def:packet-closure-simplex} write
-\(n:=\overline{\operatorname{nf}}_\lambda\), let \(B:Q\to\mathcal B\) be a
+On the finite fixed-cutoff consensus branch of Theorems~\ref{thm:confluence}
+and~\ref{thm:gauge}, with finite physical quotient \(Q:=\Sigma/\Gamma\) and
+quotient normal-form set \(N_\lambda:=\overline{\operatorname{nf}}_\lambda(Q)\),
+write \(n:=\overline{\operatorname{nf}}_\lambda\), let \(B:Q\to\mathcal B\) be a
 boundary/sector map preserved by accepted quotient repairs, fix
 \(b\in\mathcal B\), and set \(Q_b:=B^{-1}(b)\), \(C_b:=N_\lambda\cap Q_b\).
 A selected pair \((b,u)\) with \(u\in C_b\), equivalently the packet
@@ -2473,8 +2001,7 @@ Theorems~\ref{thm:gauge}, \ref{thm:obsconfluence} and~\ref{thm:crdt}. If a
 preserved value \(b\) has \(C_b=\{u\}\) and \(Q_b\setminus C_b\ne\varnothing\),
 and the selected observer surface has a nontrivial exact record presentation
 whose order data are quotient-observable, then \(\delta_u\) has an OPH
-simulation certificate, and \(n(u)=u\),
-\(\mathcal C_\lambda(\delta_u)=\delta_u\). The converse fails: for any set
+simulation certificate and \(n(u)=u\). The converse fails: for any set
 \(X\) with \(|X|>1\), the identity map fixes every point and every point
 minimizes the constant functional, while no proper candidate basin collapses
 to any point, so clause (S4) fails.
@@ -2490,9 +2017,8 @@ packet domain of Theorem~\ref{thm:tree-packet-domain} shows the clause is
 nonvacuous. The update and readout are defined on the quotient alone,
 schedule independence removes the scheduler, and
 Corollary~\ref{cor:ancilla} removes inert carrier enlargement, giving (S5).
-Theorem~\ref{thm:finite-packet-closure} gives
-\(\mathcal C_\lambda(\delta_u)=\delta_{n(u)}=\delta_u\). The identity-map
-example proves the non-implication.
+Since \(u\) is a normal form, \(n(u)=u\). The identity-map example proves
+the non-implication.
 \end{proof}
 
 A certificate fails if an accepted update reads undeclared oracle, carrier
@@ -2681,14 +2207,6 @@ edge, cycle, or crossed-module cochains that compute \(h_s\) restrict to the coc
 \]
 \end{definition}
 
-\begin{remark}[How exact refinement naturality is discharged]\label{rem:exact-naturality-discharge}
-Definition~\ref{def:refinement-consensus} may be used as an interface contract, but on an
-implemented exact branch the normal-form part is proved by Theorem~\ref{thm:repair-morphism-naturality}
-from explicit coarse witness words for fine repairs. The holonomy part is proved by the cochain
-morphism check of Definition~\ref{def:holonomy-cochain-morphism}. Approximate RG branches use the
-controlled defects of Definition~\ref{def:controlled-coarse-consensus} instead.
-\end{remark}
-
 \begin{definition}[Controlled coarse-graining / reconciliation square]\label{def:controlled-coarse-consensus}
 Fix refinement stages \(r\preceq s\). Let \(Q_r,Q_s\) be the physical quotient state spaces,
 \(n_r,n_s\) their finite-stage normal-form maps, and \(h_r,h_s\) their holonomy or
@@ -2768,22 +2286,19 @@ theorem is the zero-defect case; approximate RG matching is theorem-grade only w
 are explicitly controlled.
 \end{remark}
 
-Observers of the reciprocal seam law read the exact square on matched
-stages. Matched disks of radius 8 around observer 0 of the level-202 slice
-and around its level-201 parent agree on all 327 gateway incidences under a
-cyclic relabelling of slots; the parent's slot priority changes the recorded
-supplying gateway for 16 of 85 origins, while every origin and every arrival
-version agree~\cite{rslaw,rsatlas}. Origins and versions are quotient data
-and commute with refinement; the supplying slot belongs to the presentation
-of the chart. Restriction to a patch commutes with the repair as well: the
-patch computation on a region of the level-10 sphere reproduces all
-\(5{,}134\) gateway assignments, 109 reporting rows and 92 central receipts
-of the complete sphere, and a patch of 901 observers of the level-15 sphere
-gives identical records at two halo sizes, its centre recovering 757 origins
-through version 24~\cite{rslaw}.
+For the reciprocal seam law the restriction maps of
+Definition~\ref{def:refinement-consensus} are open. On the complete spheres
+of levels 1 to 4 the homes around one corner form a ring, each ring of a
+sphere from level 2 up sits at a ring of the next coarser sphere or between
+two of them, and sending it there covers the coarser sphere once with the
+same orientation (\lawpath{FOUNDATIONS.md}). The remaining link is one rule
+that carries the booked service from a sphere to the next finer one, with
+the agreement between spheres of different level that
+Theorem~\ref{thm:refinement-consensus} turns into a refinement-limit class.
 
 
 \section{Record Algebras and the Operator Observation Layer}
+\label{sec:records}
 
 \paragraph{Inputs used here.}
 From the fixed-cutoff collar package we use only the observer-accessible finite-dimensional algebra
@@ -2933,13 +2448,20 @@ on one uniform coherent state per block, is equivalent to the L\"uders map on
 every block, and certified approximate probabilities give a uniform error for
 arbitrary untouched references~\cite{eventalgebraLean}.
 
-The reciprocal seam law supplies the first of these: counts from its
-declared preparation law fix a unique diagonal density on its journal and
-receipt labels, while its five-level code is read through a supplied
-quantum operation, so additivity on the effects of that code is a
-premise~\cite{ophObservers}. Written records commute and physical readings
-need not: two instruments applied to one register in either order can give
-different outcomes, while the order in which written records are read is
+The reciprocal seam law meets the exact presentation of
+Definition~\ref{def:lattice} on its contacts. Each end of an accepted
+contact writes both incoming loads into its own register, the nine
+possible pairs are orthogonal projectors that add to the identity on the
+\(49\) stocks, and the home reading has a register of its own that the
+pass leaves unchanged (\lawpath{FOUNDATIONS.md}). The law supplies a
+quantum state and a complete family of writes, and the event grammar of
+\path{Lean/EventAlgebra/NativePublicEventGrammar.lean} gives each public
+reading one positive effect: equal effects have equal probabilities and
+disjoint events add, checked on \(1{,}188\) histories of one contact. The
+remaining link for part (2) is the trace rule from the frequencies of
+observers alone. Written records commute and physical readings need not:
+two instruments applied to one register in either order can give different
+outcomes, while the order in which written records are read is
 presentation, as the commutative algebra of part (1) requires.
 
 The theorem gives a fixed-cutoff observation surface. It does not show
@@ -2947,202 +2469,55 @@ that richer branches keep physically relevant pointer surfaces close to one
 central record algebra, or that the same control survives refinement and
 continuation.
 
-\section{Finite Observable Nets on the Consensus Tower}
+\section{The Emergent Consensus Universe}
+\label{sec:consensus-universe}
 \label{sec:finite-observable-nets}
 \label{sec:operational-observer-layer}
 
-The record algebra extends, in the accompanying Lean
-development~\cite{ophrepo}, to a machine-checked interface family in which
-the observer is a typed object. The base object is a consensus tower: a
-regulator-indexed family of finite matrix models carrying observer and
-record fibres, observer-indexed record orders, commutative public record
-subalgebras of the private matrix algebra, selected states and generators,
-and functorial refinement maps with compatibility laws. Every statement in
-this section is a finite structure over declared data; physical regions,
-instruments, clocks, spacetime and continuum objects require the higher
-layers.
+For a specified set of observers, the emergent universe is the causal
+history they agree on. This section constructs that history from records,
+states what an order of records supplies and what it leaves open, and reads
+it on the journals of the reciprocal seam law. Every statement concerns
+finite records; a smooth spacetime is an effective description of them,
+established with its own premises.
 
-\paragraph{The operational observerhood receipt.}
-An operational observer over a consensus tower carries six complete clause
-groups and the own-observer half of a seventh: (i) a bounded accessible
-star subalgebra containing the observer's public record algebra;
-(ii) self-readback, a map into the public record algebra fixing it;
-(iii) durable records annihilated by the observer's generator;
-(iv) record-conditioned interventions preserving the accessible interface;
-(v) no-regress prediction in the observer's record order;
-(vi) continuation, commuting with the refinement maps; and (vii) readable
-evidence, a readout equal to the trace pairing of each record element with
-the observer's state and fixed by every intervention. The cross-observer
-half of (vii) is a separate fixed-regulator receipt over two observers and
-one access cut: distinct labels, accessible algebras agreeing with the cut,
-every committed record restricting to the same element at the owner-region
-meet, agreeing own readouts and one nonzero common restriction. A
-proper-meet witness on diagonal algebras with corner-evaluation
-restrictions has record representatives that differ before restriction and
-agree nontrivially after it, and mutating one shared corner breaks the
-receipt. Refinement-natural cross-observer evidence and higher-overlap
-coherence are not supplied. The base witness is a one-regulator tower with
-private algebra \(M_2(\mathbb C)\), diagonal public algebra, three records
-in strict chain order, Hamiltonian generator \(\operatorname{diag}(1,2)\)
-and intervention by conjugation with \(\operatorname{diag}(1,-1)\); the
-generator is nonzero and moves the raising matrix unit, so durability is a
-computed fixed-point fact. Four negative controls each break one field: an
-erasing readback, the identity generator, a resetting prediction and a
-constant readout. The receipt selects no unique observer, attaches no
-instrument and supplies no source realization of the tower data.
-
-\paragraph{Access cuts and the common-origin theorem.}
-A finite regional observer net enriches one consensus tower with a finite
-region order, per-region local star subalgebras, declared contravariant
-restrictions, elementwise commutation on declared-disjoint regions,
-regional expectations, and idempotent local repair. An access cut over
-such a net assigns each observer
-one declared support region and one accessible star subalgebra squeezed
-between the observer's public record algebra and the regional algebra of
-the declared region, with the declared restrictions below that region
-preserving accessibility; stability under the local repair idempotents is
-a separate strengthening receipt. The observer-local algebra at a region
-is the meet of the regional local algebra with the accessible algebra, and
-the regional receipts (isotony, elementwise commutation on
-declared-disjoint regions, restriction stability, selected-state
-expectation compatibility, regional-repair fixed points, and remote
-nondisturbance) transport to this meet. Unique descent into the
-observer-local algebra is conditional on a separate accessible-glue
-receipt; ambient unique descent alone does not place a glued section in
-the accessible algebra, and the universal singleton-family packet keeps
-the receipt type inhabited without a nontrivial gluing claim.
-
-A finite event world binds one packet to each event, with fixed finite
-event, chart, and packet carriers, declared active masks, chart ownership
-tying chart supports to observer regions, packet-derived support, record,
-and coordinate readouts, and the visibility law that an active visible
-event has support inside the seeing chart's region. The common-origin
-theorem returns, for every active visible chart/event pair \((i,e)\),
-three conjuncts from one packet \(\mathsf p_e\):
-\[
-\operatorname{supp}(\mathsf p_e)\preceq R_{O(i)},\qquad
-\operatorname{rec}(\mathsf p_e)\in
-\mathcal L_{O(i)}\!\bigl(\operatorname{supp}(\mathsf p_e)\bigr)\cap
-\mathcal P_{O(i)},\qquad
-x_i(e)=\operatorname{geo}_i(\mathsf p_e),
-\]
-with \(O(i)\) the declared chart owner, \(R_{O(i)}\) its observer region,
-\(\mathcal L_{O(i)}\) its observer-local algebra, and
-\(\mathcal P_{O(i)}\) its public record algebra: event support below the
-owner's region, record observable in the meet of the observer-local
-algebra at that support with the owner's public algebra, and the
-soldering chart coordinate as a readout of the same packet. An event
-precedence adapter
-carries strict order data on event slots, tied to the owner's record order
-on labeled events and identified with no repair schedule, modular
-parameter, clock reading, proper time, or global time function; where the
-events carry certified commit provenance, the source-derived construction
-below generates that order, and an exact adapter is its verifier rather
-than a choice of it. A selected
-coarse-to-fine refinement (slot maps for events, charts, and packets, with
-naturality for masks, ownership, regions, supports, packets, records, and
-visibility, plus a declared recharting map) transports the full
-common-origin conclusion, and raw event candidates with a declared
-semantic-coincidence setoid descend to the event quotient; a reflexive
-symmetric relation without transitivity admits no such setoid and is
-closed to the quotient constructor. The witness world reuses the
-dimension-two cut, whose interposition chain is strict (scalar public
-algebra inside the diagonal accessible algebra inside the private matrix
-algebra), and its record readout separates the two packets.
-
-\paragraph{Source-derived event precedence from mismatch provenance.}
-Event precedence need not be declared where the source supplies
-provenance.  In the companion machine-checked package, every
-quotient-visible register version carries the identifier of its last
-semantic writer, and each commit certifies the register versions on which
-its acceptance genuinely depends, with frame and stamp laws fixing
-unwritten registers and recording written ones. The \texttt{causalSupp}
-field is supplied semantic data: Lean checks that it lies inside the read
-set, while producer and independent-verifier receipts must establish that it
-is sound and complete for genuine dependence. It is not inferred by a
-kernel-checked dependence analysis. One commit is a direct
-semantic parent of another exactly when the child certifies a register that
-the parent wrote, the child's pre-commit snapshot names the parent as that
-register's writer, and the child's pre-commit value equals the parent's
-post-commit value. A writer label without the write and value witnesses does
-not create an edge.
-The generated informational order is the transitive closure of these edges.
-Under one abstract ancestry-rank witness that increases across every edge, the generated order is
-irreflexive, transitive, and asymmetric, and it inhabits the same
-strict-order interface the event precedence adapter consumes.  It is the
-least strict transitive relation containing the direct parent edges, so
-an adapter that contains every edge and asserts no comparability beyond
-the generated order carries exactly the generated order. Geometry does not
-use the numerical values of this acyclicity witness; it recomputes canonical
-source height from authenticated parenthood. On the
-committed chain witness world, a two-commit log generates the declared
-adapter order in full, so the declaration there is a verifier rather than
-a choice.
-
-The reciprocal seam law records its provenance in this form~\cite{ophmodel}:
-a journal entry names the origin, sharp value, supplying observer and
-supplier version it consumed, and a primary comparison names the two agreed
-loads and the strict write, if any, that supplied a changed load. Every
-chain of primary comparisons has the form preparation, strict write, later
-comparison, because a single never becomes extreme again under primary
-services and a quiet comparison changes no load. The source height of the
-primary order is therefore at most two at every sphere level, and a sphere of
-\(N=20\cdot4^L\) observers records between \(3N\) and \(7N\) comparable
-primary event pairs: the relations grow with the area while the depth stays
-fixed. Long chains come from recurrent records, since each journal version
-consumes the previous versions of its observer and its neighbours; one
-reading reaches observer 0 of the level-202 slice through \(7{,}904\)
-consecutive handoffs. The fork of
-Section~\ref{sec:observer-journal} realizes the branching interval described
-below, with interventions on both exclusive inputs.
+\paragraph{Source-derived event precedence.}
+In the companion Lean package every quotient-visible register version
+carries the identifier of its last semantic writer, and each commit
+certifies the register versions on which its acceptance
+depends~\cite{ophrepo}. The certified support is supplied semantic data;
+Lean checks that it lies inside the read set. One commit is a direct
+semantic parent of another exactly when the child certifies a register
+that the parent wrote, the child's pre-commit snapshot names the parent as
+that register's writer, and the child's pre-commit value equals the
+parent's post-commit value. A writer label without the write and value
+witnesses creates no edge. The generated informational order is the
+transitive closure of these edges and the least strict transitive relation
+containing them. Its reflexive closure is a partial order
+(\texttt{generatedBeforeEq\_isPartialOrder} in
+\path{Lean/ObserverPatchHolography/Provenance/SemanticEventProvenance.lean}),
+and every interval of a finite log is finite
+(\texttt{finiteCausalSetAxioms} in
+\path{Lean/ObserverPatchHolography/Provenance/CausalInterval.lean}). Source
+height, zero at roots and one plus the largest parent height otherwise, is
+the attained length of the longest authenticated parent chain.
 
 An overlap's mismatch score reads only the committed values on its
-support, so the score is writer-blind: two snapshots with identical
-values carry identical scores on every overlap, and a two-register
-countermodel realizes both parent attributions on value-identical
-snapshots.  A static residual therefore determines no causal arrow;
-provenance is load-bearing for direction.  A commit whose write set
-misses the support leaves the score unchanged, and a repair whose
-certified support does not cite the injected version acquires no
-injection-to-response edge.  Under dependency-complete read sets, any two
-proposals able to move one seam score overlap read-against-write in both
-directions and land in one aggregate conflict component. Any aggregation
-map that is constant on conflict components assigns them one aggregate
-label; an empty-read countermodel shows the completeness clause is
-load-bearing. A four-commit log realizes the
-minimal branching interval: one injection, two responses each certifying
-exactly the injected register, and one answer certifying both outputs
-generate the four-element Boolean diamond with incomparable responses,
-while a parent-child pair alone spans the two-element interval.  The
-serialization of the two responses is invisible to this order, because the
-second response's snapshot contains the first response's output without
-certifying it. Executed histories carry three further machine-checked
-controls. One adjacent independent swap preserves the authenticated
-direct-parent relation and its transitive closure when the two executions
-both satisfy fresh-ID and duplicate-free hypotheses and the commits' write
-sets avoid each other and each other's certified supports. The general
-equivalence-generated swap chain preserves only raw writer
-citation, not arbitrary labeled payloads. Executor stutters are removed
-before commits are formed. A dependent pair marks the boundary: swapping a
-writer past a reader that certifies the written register changes the edge set. On such histories
-the append-only acyclicity rank is derived from the execution position
-rather than declared. Independently of that witness, the geometry layer
-computes canonical source height from authenticated parenthood alone,
-zero at roots and one plus the maximum direct-parent height otherwise, proves
-that it is the attained longest authenticated-parent-chain length, and proves
-strict increase on every parent edge and generated ancestry. Under fresh identifiers, duplicate-free execution, and
-visible-support hypotheses, a commit writing only outside the visible
-register carrier changes no visible mismatch and supplies no outgoing direct
-raw or authenticated parent edge to a visibly supported child; incoming edges
-into the hidden commit are not excluded. A freshly injected mismatch persists at full
-strength through a continuation whose commits never write its overlap
-support. A refinement receipt assumes that its map carries every direct
-parent edge into the coarse reflexive precedence; under that assumption it
-transports the generated order and its causal intervals through coincidence
-merges. The reversed assignment on the committed diamond-to-chain witness
-inhabits no such receipt. The generated order is informational. No theorem
-here supplies invariance over the full admissible implementation class,
-event separation, physical causal faithfulness, or a Lorentzian continuum.
+support, so the score is writer-blind: two snapshots with identical values
+carry identical scores, and a two-register countermodel realizes both
+parent attributions on value-identical snapshots. A static residual
+therefore determines no causal arrow, and provenance carries the direction.
+A four-commit log realizes the minimal branching interval: one injection,
+two responses each certifying the injected register, and one answer
+certifying both outputs generate the four-element Boolean diamond with
+incomparable responses. An adjacent swap of independent commits preserves
+the authenticated parent relation, and swapping a writer past a reader that
+certifies the written register changes it. Every finite strict partial
+order compiles into an abstract authenticated log; the Lean theorem is
+\path{finiteStrictTransitiveRelation_realized} in the module
+\path{Provenance/FiniteCausetCompiler.lean} of the library. This is an
+expressivity theorem for the grammar and selects no dynamics or execution
+history.
 
 \paragraph{The least order the observers witness.}
 Each observer holds its own past. Comparing pasts requires identifying the
@@ -3198,393 +2573,193 @@ every singleton overlap and close a cycle through \(a\)
 (\texttt{three\_chains\_cycle}), and two unrelated singleton reports admit
 either ordering besides the minimal antichain.
 
-The exhaustive certificate on the complete level-1 sphere assembles all
-eighty final observer pasts before it reads a separately generated ledger.
-Its \(39{,}020\) local occurrences identify 978 events, \(3{,}249\) direct
-dependencies and \(159{,}908\) strict pairs; every required predecessor is
-retained, and every local restriction equals the shared order (entry E13
-of~\cite{ldcevidence}). That order includes every consulted neighbour.
-Counting only neighbours credited with an origin the reader lacked gives \(3{,}036\)
-direct dependencies on the same events. Seals count as ticks of their
-owners and stay outside this certificate of productive events. The
-certificate establishes the witnessed order; physical influence, dimension
-and volume need readings of their own.
-
-The generated structure meets two established programs. In causal set theory,
-a locally finite partial order represents proto-causality
-\cite{bombelli1987,surya2019}. The OPH order is finite and therefore locally
-finite, but its proved interpretation is semantic read-from dependence. It is
-thus causal-set-like rather than a physically attached causal set. The
-exact-embedding continuum route requires an order embedding whose image has the approximately
-Poisson count density needed for a causal-set faithful embedding, together
-with manifoldlikeness and dimension
-\cite{bombellimeyer1989,brightwellgregory1991,majorrideoutsurya2007}. In a
-past- and future-distinguishing continuum, causal order fixes conformal
-geometry \cite{hawkingkingmccarthy1976,malament1977}; the volume datum fixes
-the conformal factor. The standard Lorentz-invariant continuum approximation
-uses Poisson sprinkling \cite{bombellihensonsorkin2009}; the OPH commit log is
-not a Poisson sprinkling, and its cardinality is not a spacetime volume.
-The journal order of the reciprocal seam law gives a finite example in the
-level-202 slice. Authenticated ancestry satisfies the finite causal-set
-axioms, a statement checked in Lean, and the past of the sixteenth update of
-observer 0 is such a set of \(1{,}951\) events and \(5{,}878\) direct
-dependencies, \(1{,}607\) local and \(4{,}271\) between peers. The
-neighbour at its slot zero reconstructs its own past from its records, and
-the two pasts agree on all \(5{,}433\) direct dependencies among their
-\(1{,}811\) shared events, as the journal rule requires. The
-19 events through the fourth update embed exactly in flat Minkowski space of
-\(2+1\) and of \(3+1\) dimensions, with 81 ordered and 90 unordered pairs,
-and in no \(1+1\) order; placements of the outer events at ranges 75 and 85
-both reproduce all 171 relations, so the order fixes neither range nor
-motion~\cite{rsatlas,rslaw}. Observer 0 and three neighbours glue their
-complete credited pasts through their eighth update into one order of 379
-events; the 185 events known to all four carry the same predecessors in
-every history, and Theorem~\ref{thm:least-shared-witnessed-order} makes
-the glued order unique. This agreed causal history is the emergent universe
-of these four observers. A single map into a smooth, curved
-\(3+1\)-dimensional vacuum domain preserves all \(10{,}131\) ordered and
-\(61{,}500\) unordered pairs, and smooth worldlines reproduce the 32 elapsed
-intervals of their calibrated clocks; a flat domain with accelerated
-observers and a description with two spatial dimensions fit the same
-records~\cite{ophEinstein}. Such fits select no dimension: every finite
-strict partial order has an order-faithful realization in a smooth,
+\paragraph{What an order supplies.}
+In causal set theory a locally finite partial order represents
+proto-causality~\cite{bombelli1987,surya2019}. The order of records is
+finite and therefore locally finite, while its proved interpretation is
+read-from dependence, so it is causal-set-like until a physical attachment
+is established. In a past- and future-distinguishing continuum the causal
+order fixes the conformal geometry~\cite{hawkingkingmccarthy1976,malament1977},
+and a volume datum fixes the conformal factor. The exact-embedding route to
+a continuum requires an order embedding with approximately Poisson count
+density, together with manifoldlikeness and
+dimension~\cite{bombellimeyer1989,brightwellgregory1991,majorrideoutsurya2007},
+and the standard Lorentz-invariant approximation uses Poisson
+sprinkling~\cite{bombellihensonsorkin2009}. The OPH commit log is not a
+Poisson sprinkling, and its cardinality is not a spacetime volume. Every
+finite strict partial order has an order-faithful realization in a smooth,
 globally hyperbolic \(3+1\)-dimensional spacetime whose dimension and
-curvature the construction chooses~\cite{ophObservers}. A physical field
-reading of the order needs a regional observable map, and a count--volume
-reading needs the premises of the spacetime layer.
-Neither continuum existence nor the causal-set Hauptvermutung follows from a
-finite order. In distributed computing the generated relation is an
-authenticated read-from dependence suborder and analogue of
-happened-before~\cite{lamport1978}; record or program order contributes only
-when a later commit genuinely consumes the earlier record. Its OPH-specific content is the binding to
-quotient-visible mismatch, certified read supports, writer-blind static
-scores, and the strict-order interface of the finite event world.
+curvature the construction chooses~\cite{ophObservers}, so a fit of a
+finite order selects no dimension by itself, and a smooth positive
+conformal rescaling keeps every order relation. An order thus supplies
+precedence and, under the continuum premises, a conformal class. Elapsed
+time and scale need clock, range or gain comparisons of named observers.
+Neither continuum existence nor the causal-set Hauptvermutung follows from
+a finite order.
 
-\paragraph{Order intervals of the journals.}
-The registered orders of levels 3 and 4 have \(59{,}798\) and
-\(463{,}154\) events. Counting credited suppliers gives \(199{,}167\) and
-\(1{,}592{,}958\) direct dependencies, counting every consultation
-\(211{,}265\) and \(1{,}673{,}355\); both rules include the observer's own
-previous version. Fix in advance the owners \(0\), \(3\), \(N/4\), \(N/2\)
-and \(N-1\) and the tips \(v=8,16,24\). For each of these thirty choices
-take the open order interval between the records \((i,0)\) and \((i,v)\),
-without its endpoints. An independent transitive closure gives its
-interior size \(n\), its number \(R_I\) of comparable pairs and its
-ordering fraction \(r_I=R_I/\binom n2\), and the abundances
-\(\mathcal N_k=\#\{(a,b):a\prec b,\ \#(a,b)=k\}\) are kept with
-\(\sum_k\mathcal N_k=R_I\) checked exactly. Homogeneous volume samples from
-an interval of \(d\)-dimensional Minkowski space have the expected ordering
-fraction
+\subsection{The journals as an order of records}
+
+\begin{proposition}[Receipt order of the journals]\label{prop:receipt-order}
+Fix a preparation of the reciprocal seam law on a finite sphere, and let
+\(D_{ij}\) be the enrolled distance from \(i\) to \(j\), which is the
+version at which \(j\) first holds the reading of \(i\). Write \((i,m)\) for
+version \(m\) of the journal of \(i\), and let \((i,m)\preceq(j,n)\) when a
+chain of consultations leads from \((i,m)\) to \((j,n)\), each version
+consulting its own previous version and the previous versions of its
+enrolled neighbours. Then
 \[
- r(d)=\frac{\Gamma(d+1)\Gamma(d/2)}{2\Gamma(3d/2)},\qquad
- r(2)=\tfrac12,\quad r(3)=\tfrac8{35},\quad r(4)=\tfrac1{10},
+ (i,m)\preceq(j,n)\quad\Longleftrightarrow\quad m+D_{ij}\le n ,
 \]
-and solving \(r(d_{\mathrm{MM}})=r_I\) gives the Myrheim--Meyer reference
-value~\cite{myrheim1978,meyer1989}:
-\begin{center}
-\begin{tabular}{ccccc}
-\hline
-Level & Tip \(v\) & Interior \(n\) & \(r_I\) & \(d_{\mathrm{MM}}\)\\
-\hline
-3 & 8  & 52--79     & 0.3518--0.4566 & 2.120--2.458\\
-3 & 16 & 314--479   & 0.2877--0.3191 & 2.582--2.713\\
-3 & 24 & 1091--1455 & 0.2613--0.2850 & 2.725--2.834\\
-4 & 8  & 53--92     & 0.3232--0.4442 & 2.157--2.566\\
-4 & 16 & 299--543   & 0.2886--0.3458 & 2.480--2.709\\
-4 & 24 & 1067--1650 & 0.2582--0.3217 & 2.572--2.849\\
-\hline
-\end{tabular}
-\end{center}
-The ranges run over the five fixed owners and are no sampling errors. The
-two dependency rules are compared on 240 matched endpoint pairs over eight
-seeds; at level 4, owner 0 and \(v=16\) the interior holds 299 events with
-credited suppliers and 339 with every consultation (entry E19
-of~\cite{ldcevidence}). The journals are neither Poisson volume samples nor
-an established manifold approximation, so these values estimate no
-dimension. They describe the screen on which the history is stored, and the
-\(3+1\) description of the same order comes from the realization theorem
-without any condition on them. Approximating homogeneous four-volume
-samples would be a stronger, separate property.
+\(\preceq\) is a partial order, and the records of one version form an
+antichain.
+\end{proposition}
 
-Every finite strict partial order compiles exactly into an abstract
-authenticated log, with rank derived from predecessor cardinality. In this
-generic compiler the authenticated-parent relation is the whole supplied
-order, including pairs outside its Hasse reduction. This is an expressivity theorem for
-the grammar, not a dynamics or execution-history selection theorem. The
-exact Boolean-diamond inhabitant shows that the interface is not
-restricted to chains. Placement of such logs on the rank-three source
-carrier with a real time axis, one-way and two-way cone compatibility, the
-source-direction Einstein implication and a conservative source-record
-family with a flat causal-order limit are developed in the spacetime layer
-under its own placement, speed, count--volume and calibration
-premises~\cite{ophEinstein}. None of them follows from the generated order
-alone.
+\begin{proof}
+A chain of consultations of length \(n-m\) is a walk of length \(n-m\)
+from \(i\) to \(j\) in the enrolled graph in which a step may stay at a
+home, and such a walk exists exactly when \(D_{ij}\le n-m\). The first
+receipt of \(i\) at \(j\) happens at version \(D_{ij}\) by
+Proposition~\ref{prop:journal-confluence}. If \(m+D_{ij}\le n\) and
+\(n+D_{ji}\le m\), then \(D_{ij}=0\), so \(i=j\) and \(m=n\). The modules
+\path{Lean/Geometry/ObserverReceiptShells.lean}
+(\texttt{holds\_iff\_graph\_ball}, \texttt{new\_receipt\_iff\_graph\_shell})
+and \path{Lean/Geometry/SourceNetLayeredOrder.lean}
+(\texttt{layerPrec\_iff\_reflTransGen}, \texttt{layerPrec\_isPartialOrder},
+\texttt{layer\_isAntichain}) prove the general statements.
+\end{proof}
 
-\paragraph{The consensus chart of a complete sphere.}
-\label{par:consensus-chart}
-On a complete sphere every journal closes, and the observers of one enrolled
-component can compare their records pair by pair. The record of observer
-\(p\) at its version \(u\) has been read into the record of \(q\) at its
-version \(v\) exactly when \(v-u\) is at least their enrolled separation, so
-the journals are past-closed parts of one agreed order. On levels 1 to 4
-every pair of observers in the enrolled component of observer 0 shares an
-origin from versions 7, 14, 25 and 50, and the joint history of that
-component holds \(978\), \(7{,}852\), \(59{,}796\) and \(463{,}147\)
-records. The source-derived finite \((1+3)\) causal precursor
-places such an order injectively in a
-four-dimensional Lorentzian carrier with ancestry inside the future cone
-(Lean \texttt{Geometry.SourceDerivedSpacetimeCarrier})~\cite{ophEinstein}.
-The consensus reader of the Large Defect Collider gives the same order a
-chart on the screen that stores it: each observer sits at a direction read
-from the agreed separations and its version-\(v\) record at a point of a
-one-sheeted hyperboloid with two directions of space and one of time, with
-no fitted value. This chart keeps \(90.1\), \(92.5\), \(96.5\) and
-\(97.2\) percent of the agreed pairs on levels 1 to 4, against 81 to 82
-percent for a chart without places; its Lorentz maps order all pairs of the
-978 level-1 records as it does; and each observer has its own flat chart
-with two directions of space, in which it rests at the centre. No chart that
-gives each observer one place and takes a multiple of the version as chart
-time keeps every pair, in any number of
-directions~\cite{rsregion,rslaw}. The agreement follows from the journal
-rule, which copies records. A chart point is no observer, a chart time is no
-clock, a chart distance is no range, and the number of chart directions is
-no measured dimension: the chart describes where the agreed records are
-stored, and the description with three directions of space is their
-holographic reading. The two rulers that observers compile from the agreed
-order, first receipts and chains of reads, miss a flat chart by \(2.5\) to
-\(5.4\) percent on the registered spheres of levels 6 to 8, read chains fit
-a flat chart to \(0.10\) to \(0.21\) percent when every gateway is enrolled, and
-these two rulers give an observer its own row of two ranges to each station
-and no bearing~\cite{rslaw}. The screen carries its curvature in exact
-form: the fully enrolled surface has twelve vertices of deficit \(\pi/3\),
-\(4\pi\) in total, and a geodesic triangle has an angle excess equal to the
-deficits it encloses. Each observer's view grows outward from its own frame
-as reports arrive (Proposition~\ref{prop:journal-confluence}). In a de
-Sitter reading each observer stands at the centre of its own causal patch,
-and for an independently fixed radius \(R\) the echo of a reflector at known
-areal radius \(r\) returns after \(cT=2R\,\mathrm{artanh}(r/R)\) on the
-observer's own clock. The remaining links are the experiment that reads
-ranges and bearings with the field's light through a stable angle estimator
-on a complete sphere and the timed echo that tests the de Sitter reading.
+This is the full consultation relation. Keeping only the neighbour
+credited with the first copy can erase dependencies. A version is a count
+of one observer's own records, so the order compares records and supplies
+no duration.
 
-\paragraph{Character-block coexistence of regional algebras.}
-For every \(n\ge 2\) the full matrix algebra \(M_n(\mathbb C)\) admits no unital complex-algebra homomorphism into the scalars: the matrix
-ring is simple, so such a homomorphism is injective, while the off-diagonal matrix unit is a nonzero element whose square is zero. No unital
-complex-algebra homomorphism into the scalars accepts an anticommuting pair of units. On this interface, at any regulator of nonzero
-dimension, a region above a commutative-algebra region carries no anticommuting pair, and every full matrix factor of dimension at least two
-above a scalar overlap region is excluded: the tensor-factor local-algebra picture with trivial overlap is impossible. The inhabitant locating the boundary
-is a dimension-four net with three regions: a bottom overlap region
-carrying the scalar algebra and two declared-disjoint maximal regions
-carrying the block algebras \(\operatorname{diag}(a,a,A)\) and
-\(\operatorname{diag}(B,b,b)\) with arbitrary two-by-two blocks. Both
-regional algebras are noncommutative, neither contains the other, their
-elements commute pairwise, and each admits a character onto the scalars
-through its one-dimensional corner block, which supplies the
-star-homomorphic restriction retractions the interface demands. The block
-shape is forced: a noncommutative regional algebra compatible with a
-scalar drop must carry a one-dimensional block, and the witness realizes
-that minimal shape. The declared overlap algebra is a proper subalgebra of
-the set intersection of the two block algebras; the regional repair maps
-are identities. The construction provides no genuine coverage semantics for a
-source-produced net.
+\paragraph{Seven observers on the level-202 cut.}
+The archived level-202 cut holds \(292{,}008{,}385\) reporting homes around
+observer 0, with manifest SHA-256
+\path{e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a}.
+Seven receivers take part: observer 0, written \(C\), its three neighbours
+\(A_0,A_1,A_2\), and a distant home \(B\) with two of its neighbours
+\(B^-,B^+\). From the reports of the cut alone, the stopping rule of
+Section~\ref{sec:support} predicts \(284{,}099{,}809\) origins through
+version \(13{,}952\) for \(C\), between \(284{,}049{,}564\) and
+\(284{,}073{,}174\) origins through version \(13{,}951\) for the three
+\(A\) observers, and \(152{,}777{,}979\) origins through versions \(10{,}237\)
+to \(10{,}239\) for the three \(B\) observers. All seven counts, last
+versions and SHA-256 digests agree with the archived journals, and the
+seven lists share \(152{,}773{,}440\) origins
+(\lawpath{research/holography/receivers/PREFIX.md}).
 
-\paragraph{Hamiltonian rigidity of the private block.}
-The reversible private dynamics behind these interfaces is forced by
-continuity~\cite{ophrepo}. On one full finite matrix block, every
-complex-linear Leibniz endomorphism is an inner derivation, and every
-star-compatible one is the commutator action \(x\mapsto(-i)(Hx-xH)\) of a
-self-adjoint generator, unique up to an additive real multiple of the
-identity. A real-parameter group of star automorphisms with pointwise
-continuous orbit maps is conjugation by \(\exp(t(-i)H)\) for one
-time-independent self-adjoint \(H\): continuity upgrades to
-differentiability at zero because the short-interval average of the
-norm-continuous matrix family is invertible. On a general finite private
-algebra, the center of any unital star subalgebra is spanned by a minimal
-orthogonal central resolution of the identity, unique up to permutation;
-the subalgebra is a finite direct sum of full matrix blocks; and a
-pointwise-continuous automorphism group fixes every block and acts by one
-Hamiltonian per block, with block fixing derived and the block swap
-realized on the square two-block algebra. The parameter is a real number,
-and no physical clock or source-selected Hamiltonian is claimed. The
-declared flows of the reciprocal seam law lie inside this
-hypothesis~\cite{ophmodel}: each port generator \(H_p=P_p-Q_p\), a
-difference of rank-one projectors on the three-level and two-level parts of
-the five-level code, and the cell clock, two spatial modes with gap
-\((5-\sqrt5)/2\) in native reciprocal-time units, are fixed by their flows
-up to an energy offset, and the flow parameter is no observer's clock: an
-observer's clock is its count of committed records, one Planck time each.
-Observers read the cell clock, a second, material clock, from detector
-clicks, and its hand counts booked exposure. On the versioned material archive of the law, which
-carries no electric seams, the fitted frequencies on the complete level-10
-sphere contain \((5-\sqrt5)/2=1.381966\), and the rate calibrated there
-predicts all 32 held-out clock counts of the radius-3,000 core of the
-level-202 slice without refitting; the law fixes no duration per journal
-version, and the construction declares it~\cite{ophObservers}.
+The observers can also obtain those journals from comparisons at homes
+(\lawpath{research/holography/receivers/SURFACE.md}). At each home of the
+shared region a report holds the opening load, the three ordered slots and,
+for each attended slot, the signed current and the slot at the opposite
+end. Appending to a home's report the reports of its three neighbours,
+round after round, separates all \(152{,}773{,}440\) homes after nine
+rounds, and one further round recovers the whole ordered contact network
+up to relabelling: the leading report of each comparison names its home,
+and each neighbouring report has exactly one match. With the interior
+arrival reports withheld, the records of five complete exterior rings of
+homes determine all \(1{,}069{,}414{,}080\) interior pairs of version and
+supplying slot of the seven journals; four rings leave one wrong version
+for each near receiver, and five is the least number of complete rings
+that suffices. A round counts adjacent comparisons and measures no elapsed
+time.
 
-\input{tex_fragments/QFT_STRUCTURAL_INHERITANCE_STATUS.tex}
-\input{tex_fragments/SOURCE_RESTRICTION_NATURALITY.tex}
+\paragraph{The order with the direct reports withheld.}
+A follow-up on the archive asks whether the seven observers recover the
+counts \(D_{ij}\) between them without reading their reports about one
+another (\lawpath{research/holography/diamonds/README.md}). The decoder
+removes the seven receiver origins and three other homes from the joined
+table of the \(152{,}773{,}440\) shared origins and keeps the reports that
+reached some receiver at count one; seven survive. A unique panel member
+with first count one identifies each intermediate home, which forces the
+direct contacts of \(C\) and those of \(B\) with \(B^\pm\). Shortest paths
+through the retained homes then bound every pair, and the bounds are
+exact. All \(42\) directed counts return, while the largest difference of
+first counts alone underestimates six of the \(21\) distances by two. For
+each further home, one more than the least report of its attended
+neighbours gives its first count at each receiver: all \(21\) hidden
+readings of the three withheld homes return, and for the home
+\(X=1510014976\) two of its neighbours force the vector
+\((9279,9278,9280,9280,7395,7394,7396)\), because a count within one of two
+reports that differ by two is their midpoint (\texttt{bracket\_home} in
+\lawpath{research/holography/diamonds/Diamonds.lean}). The panels and
+outcomes were known beforehand, so this tests recoverability from a
+smaller input.
 
-\paragraph{Joint carriers of retained observer pairs.}
-Two regional diamonds carry source-counted correlation data of retained
-observer pairs from one bounded companion run: a two-slot
-conditional-expectation net for the pair 86/88 on a joint carrier of
-dimension 182, and one for the support-disjoint pair 86/247 on a joint
-carrier of dimension 169. Both transport onto one constant consensus-tower
-stage by the same specified pattern, with observer 86's checkpoint family as
-commutative public layer, the uniform selected state and the template
-nontriviality receipts. An exact shared-observer theorem relates them: the
-two source-derived joint paths have equal left label components at every
-step, equal left occupation counts and equal induced diagonal hinge states,
-each equal to the source marginal state of observer 86. At the anchored-net
-level the carriers are not identified, and no map between the two anchored
-nets is constructed~\cite{ophrepo}.
-
-That carrier-level obstruction is removed below the net level by the common
-finite carrier \((\mathrm{obs86},\mathrm{obs88},\mathrm{obs247})\in
-\operatorname{Fin}(13)\times\operatorname{Fin}(14)\times\operatorname{Fin}(13)\).
-Its coordinate projections recover both complete 32-row source paths and
-their occupation tables. The diagonal triple counted state is positive with
-trace one, and explicit linear positive trace-preserving marginals recover
-both counted pair states. Four triple checkpoint projectors have normalized
-partial traces recovering both anchored checkpoint partition members, and
-on each of the 31 actual adjacent source transitions a triple reindexing
-transports the source projector and intertwines with both pair marginals.
-All three final-to-initial source counts are exactly zero, so the endpoint
-is not wrapped to the first row. This is a common state, path and
-checkpoint coupling, not a canonical gluing theorem: the pair of marginals
-is noninjective on triple matrices, so the row alignment selects the
-coupling.
-
-\paragraph{The one-step time-slice interface.}
-\texttt{TimeIndexedNetEvolution} is a finite one-step interface: a finite
-index with successor, a region family, per-step ambient star automorphisms
-mapping each regional algebra to its successor, and admitted data in the
-current regional algebra whose evolved images generate the successor
-algebra. A full inhabitant exists over the 86/247 net on cyclic
-\(\operatorname{Fin}(32)\): it follows the 31 actual adjacent source-row
-pairs and adds one terminal-to-initial bookkeeping automorphism that is not
-a source transition, with observer 86's lifted source generators as data
-and the left region at every step. The natural single-projector walk
-candidate is a negative control: its evolved singleton cannot generate the
-top regional algebra. On this net, an evolution family that maps each
-regional algebra onto itself forces a step-invariant region family, every
-net-compatible slice family over the walk-step evolution is constant, and
-a one-step region change of any inhabitant exchanges the two slot regions.
-A slot-alternating inhabitant composes the walk step with the internal slot
-exchange and alternates observer 86 and observer 247 generators; its region
-family is not step invariant, and the exchange factor is a constructed
-symmetry, not a source transition. The interface has no multi-step cocycle,
-Cauchy geometry, clock or source-selected dynamics, and implies no
-time-slice theorem.
-
-\paragraph{Joins of the two carriers.}
-At the diagonal layer, which carries every source-counted state, the two
-carriers glue along the 13-dimensional observer-86 hinge. Fiber-uniform
-sections of slot marginalization embed the hinge into the 182- and
-169-dimensional layers, and the join is the pushout over the hinge. Both
-embeddings are injective and agree on the hinge, the join has dimension
-\(338=182+169-13\), strictly below the direct-sum dimension \(351\), and the
-intersection of the two images is exactly the embedded hinge. A hinge
-restriction retracts the join, under which the two transported counted
-states restrict to the same observer-86 occupation law; the ambient
-anchorings and the 31 walk-step transports descend to one join evolution
-intertwined by both embeddings. Region by region, the record layer of each
-diamond is exactly the set of diagonal restrictions of the specified
-regional algebra, with dimensions \(1,13,14,182\) and \(1,13,13,169\); the
-induced net on the join is isotone, both embeddings are net morphisms, the
-conditional expectations restrict to the record layer and the join
-evolution preserves every induced region. Two negatives delimit this layer:
-the gluing submodule is not multiplicatively closed, so the pushout carries
-no algebra structure, and the record layer is commutative while the left
-regional algebra is not.
-
-At the operator layer, adjoining the unused observer's identity gives
-injective unital star homomorphisms of the full \(M_{182}\) and \(M_{169}\)
-pair algebras into \(M_{2366}\), whose images intersect in exactly
-\(M_{13}\otimes I_{14}\otimes I_{13}\) and generate the triple algebra; the
-shared hinge is noncommutative~\cite{ophObservers}. Both embeddings
-intertwine all 31 adjacent path-read permutations, and ordered products
-give finite interval composition with no invented terminal-to-initial edge.
-Partial traces recover the counted pair states and are not multiplicative.
-For the 86/247 carrier the boundary between the layers is an exact
-asymmetry: the record carrier embeds into the joint matrix algebra as an
-injective unital star homomorphism compatible with the regional algebras and
-expectations, while the left-slot conditional expectation is positive,
-unital and trace preserving but not multiplicative. No map from the joint
-algebra to the record carrier is multiplicative on the left regional algebra
-and restricts to the record-layer morphism, and no unital algebra
-homomorphism carries that regional algebra into the record carrier at all.
-The tensor split and path permutations are supplied adapters; physical
-regions, preparations, a clock, Cauchy geometry and a state-preserving tower
-morphism are not derived, and observer 86/88 source supports overlap, so
-tensor slot locality does not establish physical support disjointness.
-
-\paragraph{The normed completion of the colimit.}
-The consensus tower supplies a directed family of finite matrix algebras
-with star homomorphisms as connecting maps. Its filtered colimit carries an
-inductive-limit seminorm, the infimum over declared refinements of one
-representative of the refined stage norm, independent of the
-representative by contractivity. The stage norms of one representative lie
-in a finite set fixed by the spectrum of \(a^*a\), so the infimum is
-attained, and a class has seminorm zero exactly when some declared
-refinement annihilates its representative. The seminorm is therefore a norm
-satisfying the C*-identity, and the uniform completion is a C*-algebra. The
-closures of the limit local algebras are isotone, independent of the
-presenting regulator, elementwise commuting on declared-disjoint regions,
-and equal along the order-theoretic Cauchy embeddings, each instantiated on
-a finite witness net with a norm-one element. Two controls fix the boundary:
-a connecting map annihilating the unit gives a nonzero stage element of
-limit seminorm zero, and a diagonal scaling that is not a star map
-increases a matrix-unit norm. The construction is algebraic and
-order-theoretic and supplies no time-indexed physical evolution or physical
-attachment.
-
-\paragraph{A selected-state Hilbert-space representation of the completed net.}
-Equip the completed colimit with the canonical C*-spectral order.  For every
-positive complex-linear functional \(\omega\) normalized by
-\(\omega(1)=1\), the GNS construction gives a complex Hilbert space
-\(\mathcal H_\omega\) and a unital star representation
-\(\pi_\omega\) of the completed colimit by bounded operators.  The completion
-image \(\Omega_\omega\) of the algebra unit is explicit and obeys
+\paragraph{Charts of the agreed order.}
+Keep the seven journals through their certified stops and the home event
+of \(X\), \(86{,}527\) events in all. Positions \(x_i\) for the seven
+receivers, and the label \(3000\) for \(X\), satisfy
 \[
- \|\Omega_\omega\|=1,
- \qquad
- \langle\Omega_\omega,\pi_\omega(a)\Omega_\omega\rangle
-   =\omega(a),
- \qquad
- \overline{\{\pi_\omega(a)\Omega_\omega:a\}}=\mathcal H_\omega.
+ D_{ij}-1+\tfrac1{5000}<\|x_i-x_j\|<D_{ij}-\tfrac1{5000}
 \]
-Sending every completed regional algebra to its image under the same
-representation preserves isotony, refinement independence, elementwise
-locality for the declared-disjoint regions, and the
-order-theoretic Cauchy-embedding equality.  Images are used rather than
-identified with their sources because normalization does not imply that the
-representation is faithful.
+for all \(28\) pairs, with \(D=t_i(X)-3000\) for the seven pairs that
+involve \(X\) and \(t_i(X)\) the first count of \(X\) at receiver \(i\). With
+version \(n\) of every receiver placed at conformal time \(\eta(n)\), the
+light-cone order of the chart reproduces the order of
+Proposition~\ref{prop:receipt-order} on all \(2{,}910{,}676{,}142\)
+comparable and \(832{,}741{,}459\) incomparable pairs. Here \(\eta\) can
+be the static \(\eta(n)=n\) or the de Sitter \(\eta(n)=L(1-e^{-n/L})\) with
+\(L\ge10^{12}\) and metric \((1-\eta/L)^{-2}(-d\eta^2+d\mathbf x^2)\); the
+bound on \(L\) is in fitted units and estimates no physical horizon
+(\lawpath{research/holography/diamonds/README.md}). Within spatially flat
+comoving charts with a common strictly increasing list of conformal times
+and nonincreasing increments, no plane carries the order, so three is the
+least spatial dimension in that class~\cite{ophEinstein}; these
+restrictions carry the dimension claim. Replacing \(X\) by two other homes
+would require \(1<243493/250000\), so that extension fails. The positions
+are choices of a fit: a chart time is no clock and a chart distance is no
+range.
 
-For the specified tower interface, the functional need not be added as an
-unrelated input.  Let \(\xi_r\) be an explicitly supplied observer family
-compatible with every regulator refinement, and let \(\rho_{r,\xi_r}\) be
-the selected density state carried by the tower.  State naturality
-makes
+The first delivery of a reading need not travel on a light ray. Take the
+three neighbours' home records \(u_i\), the second record \(c\) of \(C\)
+and the neighbours' third records \(v_j\). In a faithful convex conformally
+Minkowskian patch the null crossings \(u_i\prec c\prec v_j\) with
+\(i\ne j\) form a matching, so at least three of the six are timelike. The
+archive has the crossing reports at all \(53\), \(205\), \(845\) and
+\(3{,}557\) centres with three neighbours on the complete spheres of levels
+1 to 4.
+
+\paragraph{The order as inclusion of field algebras.}
+The free scalar reconstruction gives the order a field reading
+(\lawpath{research/holography/diamonds/README.md}). Take a faithful causal
+placement in one conformally flat chart, signal speed one, one common
+calibration of the two surface channels and access to a parent time strip.
+Each event \(e\) is the upper tip of an open diamond \(D_e\) centred on an
+auxiliary cut, and \(\mathcal S_e\) is the algebra of surface operators
+that reconstruct the field in \(D_e\) through one unitary from surface to
+volume. If local operators are nested under inclusion, operators in
+spacelike separated regions commute and every open subdiamond contains two
+noncommuting operators, then
 \[
-  \omega_\xi(\iota_r(X))
-    :=\operatorname{Tr}(\rho_{r,\xi_r}X)
+ e\preceq f\iff D_e\subseteq D_f\iff\mathcal S_e\subseteq\mathcal S_f ,
 \]
-well defined on the algebraic colimit.  The finite state-expectation bound
-extends it continuously to the completed colimit, where it is positive for
-the spectral order and normalized.  Hence \(\omega_\xi\) supplies the GNS
-Hilbert space and representation above. The one-regulator witness
-instantiates this construction, and its GNS unit class is nonzero with norm
-one. This yields a mathematical Hilbert-space representation of the
-selected-state completed net.
+as \texttt{separator}, \texttt{diamond\_iff}, \texttt{inclusion\_iff},
+\texttt{recorded\_order} and \texttt{receipt\_inclusion} of
+\lawpath{research/holography/diamonds/Diamonds.lean} verify. The order of
+the records is then the inclusion order of the field algebras that the
+events label. Pulling field operators back through a chosen chart does not
+select that chart, and the order and the local algebras of a conformally
+coupled field survive a smooth conformal rescaling. The two fitted chart
+families lie inside a parent diamond of radius \(14{,}000\) centred at
+\(C\).
 
-Taken alone, this construction's coherent observer family and finite density
-states are declared
-structural data, not a state selected by an experimental source.  Neither
-they nor \(\Omega_{\omega_\xi}\) are identified as a physical vacuum.  No
-Hamiltonian or physical dynamics, energy--momentum, field content, Lorentzian
-attachment, continuum or infinite-volume limit, interacting theory, or
-physical time-slice theorem follows~\cite{ophrepo}.
+\paragraph{Storage and holographic readings.}
+Counts of records describe the screen on which the history is stored. In
+the causal diamonds of observer 0 the number of consultations fits a flat
+\(2+1\) volume law within \(1.461\%\), and within \(0.944\%\) to
+\(1.782\%\) at its three neighbours, while the best \(3+1\) de Sitter
+volume law needs \(70.368\%\)
+(\lawpath{research/holography/clocks/README.md}). On the complete level-4
+sphere, doubling the radius from \(11\) to \(22\) versions multiplies the
+count by \(3.973\), as a nearly uniform surface does
+(\lawpath{research/holography/clocks/wide/README.md}). These values
+estimate no dimension of the space that observers reconstruct, since the
+journals are no Poisson sample of a volume. The \(3+1\) description belongs
+to the holographic reading: separated receivers resolve three independent
+directions from changes in their first-delivery readings, and the agreed
+order admits the \(3+1\) charts above.
 
 \paragraph{Observer dependence and agreement.}
 Fix a comparison cut of a complete instrument network, let
@@ -3626,281 +2801,26 @@ and compatible refinement errors, and compatibility on \(D_i\cap D_j\);
 identical private states and access to the whole spacetime are not needed.
 Connected record enrollment alone does not supply this coverage.
 
-\paragraph{An exact finite two-site Hamiltonian benchmark.}
-As a separate finite-dimensional test of Hamiltonian structures outside the
-completed-net attachment, take
-\[
-  \mathcal H_{\mathrm I}
-    = \mathbb C^2\otimes\mathbb C^2 \cong \mathbb C^4,
-  \qquad
-  H_{\mathrm I}=\frac12\bigl(1-Z\otimes Z\bigr).
-\]
-The full matrix algebra acts faithfully by bounded operators on
-\(\mathcal H_{\mathrm I}\).  Exact matrix proofs give
-\(H_{\mathrm I}^{*}=H_{\mathrm I}\), \(H_{\mathrm I}\geq0\), and
-\(H_{\mathrm I}^{2}=H_{\mathrm I}\).  The explicit unit vector
-\(\lvert00\rangle\) and density
-\(\rho_{00}=\lvert00\rangle\langle00\rvert\) obey
-\[
-  \|\lvert00\rangle\|=1,\qquad
-  H_{\mathrm I}\lvert00\rangle=0,\qquad
-  H_{\mathrm I}\rho_{00}=\rho_{00}H_{\mathrm I}=0,
-  \qquad \operatorname{Tr}(\rho_{00})=1.
-\]
-Thus \(\rho_{00}\) is a normalized stationary ground-state density; the
-orthogonal unit state \(\lvert11\rangle\) also has zero energy, so the ground space is degenerate and no unique vacuum is selected.  The
-propagator \(U(t)=\exp(-itH_{\mathrm I})\) is unitary and obeys
-\(U(s+t)=U(s)U(t)\); its conjugation flow
-\(\alpha_t(X)=U(t)XU(-t)\) is multiplicative, fixes \(\rho_{00}\), and
-preserves commutation between jointly evolved left- and right-slot
-observables.  The bond is genuinely interacting in the exact finite sense
-that \(H_{\mathrm I}\) is not any sum \(H_L\otimes1+1\otimes H_R\) of
-one-site Hamiltonians; in particular it belongs to neither one-site
-matrix-algebra image.  The
-evolution is nontrivial: for \(X_L=X\otimes1\),
-\[
-  \left.\frac{d}{dt}\right|_{t=0}\alpha_t(X_L)
-    =-i[H_{\mathrm I},X_L]\ne0,
-\]
-with the displayed matrix entry equal to \(i\).  Deleting only the
-\(Z\otimes Z\) interaction leaves the scalar Hamiltonian
-\(H_{\mathrm{del}}=\tfrac12 1\), makes the full conjugation flow static, and
-makes the same infinitesimal generator zero.  These are
-zero-residual identities on the declared four-dimensional carrier.
+\paragraph{Reversible flows between records.}
+Continuity fixes the reversible private dynamics behind these
+records~\cite{ophrepo}. On one full finite matrix block every
+star-compatible derivation is \(x\mapsto -i(Hx-xH)\) for a self-adjoint
+\(H\), unique up to a real multiple of the identity, and a pointwise
+continuous group of star automorphisms is conjugation by \(\exp(-itH)\)
+for one such \(H\); on a finite direct sum of blocks the group fixes every
+block and acts by one Hamiltonian per block. For every pair of vacancies
+and singles at seven fields, one matched contact of the reciprocal seam law
+has a real symmetric generator whose step of unit length is the registered
+release, and the converse theorem of \path{Lean/Dynamics/StoneConverse.lean}
+makes the generator unique up to a constant (\lawpath{FOUNDATIONS.md}).
+The flow parameter counts matched contacts and is no observer's clock. An
+observer's clock is its own count of records, and a duration needs that
+count calibrated against the records of other observers.
 
-Taken alone, this is an exact coupled two-spin lattice benchmark, not an
-interacting quantum field theory and not a Hamiltonian attachment to
-\((\mathcal H_{\omega_\xi},\pi_{\omega_\xi})\) above.  Its tensor factors are
-declared sites rather than Lorentzian regions; \(H_{\mathrm I}\), its
-normalization, and the state are supplied rather than selected by an OPH
-source; and \(t\) has no physical clock or energy calibration.  Equal-time
-commutation here preserves one finite tensor-product commutator and is not a
-microcausality theorem.  No continuum or infinite-volume limit, field
-algebra, Lorentz covariance, spectrum condition, renormalization flow,
-particle interpretation, scattering construction, detector readout, or
-physical time-slice theorem follows.
-
-\paragraph{The finite Hamiltonian, regional diamond, and selected GNS on one
-carrier.}
-The two preceding constructions compose in one typed finite model.  Use
-the canonical basis equivalence
-\(\operatorname{Fin}(2)\times\operatorname{Fin}(2)\simeq
-\operatorname{Fin}(4)\) to place the two-spin algebra on a one-regulator
-consensus tower \(T_{\mathrm I}\).  Its selected density is exactly
-\(\rho_{00}\), and its stored generator is not the constant tower adaptor's
-zero map but
-\[
-  \delta_{\mathrm I}(X)=-i[H_{\mathrm I},X].
-\]
-On the same carrier, the scalar/left/right/top conditional-expectation
-diamond has commuting declared-disjoint slot algebras, and its left and right
-algebras jointly generate \(M_4(\mathbb C)\).  Let \(\omega_{\mathrm I}\) be
-the tower-selected functional, let
-\((\mathcal H_{\mathrm I}^{\mathrm{GNS}},\pi_{\mathrm I},
-\Omega_{\mathrm I})\) be its GNS triple, and define
-\[
- h_{\mathrm I}=\iota(H_{\mathrm I}),\qquad
- \widehat H_{\mathrm I}=\pi_{\mathrm I}(h_{\mathrm I}),\qquad
- \widehat U_{\mathrm I}(t)=
-   \pi_{\mathrm I}\!\left(\iota(U(t))\right).
-\]
-The exact composite representation from \(M_4(\mathbb C)\) through the
-colimit completion to bounded GNS operators is injective.  Consequently the
-ground-vector equations do not arise from a collapsed quotient:
-\[
- \|\Omega_{\mathrm I}\|=1,
- \qquad \widehat H_{\mathrm I}\ne0,
- \qquad \widehat H_{\mathrm I}^{*}=\widehat H_{\mathrm I},
- \qquad \widehat H_{\mathrm I}\Omega_{\mathrm I}=0.
-\]
-The Hamiltonian belongs to the represented top region, while the represented
-left and right Pauli observables retain their regional memberships and
-commute.  The mapped propagators are unitary, form an additive one-parameter
-group, and obey the exact intertwining identity
-\[
- \pi_{\mathrm I}\!\left(\iota(\alpha_t(X))\right)
- =\widehat U_{\mathrm I}(t)
-   \pi_{\mathrm I}\!\left(\iota(X)\right)
-   \widehat U_{\mathrm I}(-t).
-\]
-Interaction remains load bearing after representation:
-\(\pi_{\mathrm I}(\iota(-i[H_{\mathrm I},X_L]))\ne0\), and this
-first-order response is outside the represented left algebra, whereas the
-same represented response is zero after deleting the coupling.
-
-The left conditional expectation \(E_L\) is trace preserving but does not preserve
-the selected pure state:
-\[
- E_L(1\otimes Z)=0,
- \qquad
- \operatorname{Tr}(\rho_{00}(1\otimes Z))=1.
-\]
-Thus the construction is a finite regional diamond together with co-located
-interacting C*-dynamics on its ambient algebra, represented on the
-tower-selected GNS Hilbert space.  The dynamics need not preserve each
-regional algebra: indeed, the nonzero first-order response above leaves the
-represented left algebra.  The failure of state preservation is a
-property of that particular trace-preserving expectation, not a failure of a
-global state to restrict to the regional algebras.  It therefore supplies a
-useful incompatibility diagnostic but is not itself the criterion separating
-a finite net from a physical QFT.  The regulator, factorization, density,
-Hamiltonian, and flow parameter are declared rather than source produced or
-calibrated; the ground sector is degenerate; and Lorentzian localization, a
-spectrum condition, continuum or infinite-volume control, renormalization
-flow, field and particle content, scattering, detector readback, and a
-physical time-slice theorem are absent.
-
-\paragraph{A source-counted finite history Hamiltonian on the selected GNS
-space.}
-The retained eight-history packet supplies a separate finite attachment in
-which the state and diagonal action entries are source counted rather than
-freely chosen.  For each binary path
-\(g=(s_0,s_1,s_2)\), let \(n_g>0\) be its exact window count among the
-1754 retained windows and let
-\[
- S_g=\mathbf 1_{s_0\ne s_1}+\mathbf 1_{s_1\ne s_2}.
-\]
-On \(M_8(\mathbb C)\), define
-\[
- \rho_{\rm hist}=\operatorname{diag}\!\left(\frac{n_g}{1754}\right),
- \qquad
- H_{\rm hist}=\operatorname{diag}(S_g).
-\]
-The source receipts prove every \(n_g\) positive and prove the displayed
-state-change formula for \(S_g\).  Exact matrix proofs then give
-\[
- \rho_{\rm hist}\geq0,\quad \operatorname{Tr}\rho_{\rm hist}=1,\quad
- H_{\rm hist}\geq0,\quad H_{\rm hist}^{*}=H_{\rm hist},\quad
- [\rho_{\rm hist},H_{\rm hist}]=0,
-\]
-with \(H_{\rm hist}\) nonzero and non-scalar.  The selected energy retains the
-counted source value
-\[
- \operatorname{Tr}(\rho_{\rm hist}H_{\rm hist})
-   =\frac{197}{1754}.
-\]
-
-Place this pair in one consensus-tower stage with stored generator
-\(\delta_{\rm hist}(X)=-i[H_{\rm hist},X]\).  The selected density constructs
-a normalized GNS triple
-\((\mathcal H_{\rm hist},\pi_{\rm hist},\Omega_{\rm hist})\), and the
-composite representation of \(M_8(\mathbb C)\) is injective.  Thus the
-represented Hamiltonian is nonzero and self-adjoint.  Its cyclic matrix
-coefficient is exactly \(197/1754\), which also proves
-\[
- \pi_{\rm hist}(H_{\rm hist})\Omega_{\rm hist}\ne0.
-\]
-The matrix unit \(E_{01}\) supplies a nonclassical control:
-\[
- \bigl(-i[H_{\rm hist},E_{01}]\bigr)_{01}=i,
-\]
-so the represented commutator response is nonzero.  The exponential
-propagators are unitary, obey the additive group law, intertwine exactly with
-the represented Heisenberg flow, and leave \(\rho_{\rm hist}\) stationary.
-
-The same carrier has an exact tensor-local history decomposition.  The
-source encoding identifies its basis with
-\(((s_0,s_1),s_2)\in(\mathbb Z/2)^3\).  Tensor-factor embeddings define the
-one-slot algebras \(\mathcal A_0,\mathcal A_1,\mathcal A_2\), the generated
-adjacent interval algebras
-\(\mathcal A_{01}=\mathcal A_0\vee\mathcal A_1\) and
-\(\mathcal A_{12}=\mathcal A_1\vee\mathcal A_2\), and
-\(\mathcal A_{012}=M_8(\mathbb C)\).  The inclusions are isotone and the
-separated endpoint algebras obey exact locality,
-\[
- [\mathcal A_0,\mathcal A_2]=0.
-\]
-Writing the two adjacent domain-wall projectors as
-\[
- H_{01}=\operatorname{diag}(\mathbf 1_{s_0\ne s_1}),\qquad
- H_{12}=\operatorname{diag}(\mathbf 1_{s_1\ne s_2}),
-\]
-gives the residual-free local decomposition
-\[
- H_{\rm hist}=H_{01}+H_{12},\qquad
- H_{01}\in\mathcal A_{01},\qquad H_{12}\in\mathcal A_{12}.
-\]
-Both bonds are positive, and their separately counted source energies are
-\[
- \operatorname{Tr}(\rho_{\rm hist}H_{01})=\frac{94}{1754},\qquad
- \operatorname{Tr}(\rho_{\rm hist}H_{12})=\frac{103}{1754}.
-\]
-For \(\delta_{\rm hist}(X)=-i[H_{\rm hist},X]\), locality removes the
-remote bond exactly, so
-\[
- \delta_{\rm hist}(\mathcal A_0)\subseteq\mathcal A_{01},\qquad
- \delta_{\rm hist}(\mathcal A_2)\subseteq\mathcal A_{12}.
-\]
-These are first-commutator finite-support statements, not a continuum
-finite-speed theorem.  The single source functional
-\(\omega(X)=\operatorname{Tr}(\rho_{\rm hist}X)\) restricts to compatible
-states on every displayed algebra: for each inclusion
-\(\mathcal A_U\subseteq\mathcal A_V\),
-\(\omega_V|_{\mathcal A_U}=\omega_U\).  The injective selected-GNS
-representation transports the endpoint locality, the two bond memberships,
-the Hamiltonian decomposition, and the generator-support statements without
-collapse.  This compatible restriction is the state compatibility required
-of the finite net; it does not assert a source-state-preserving conditional
-expectation from the full algebra onto every region.
-
-This is a source-counted finite three-history-slot local dynamical system on
-its selected GNS Hilbert space, not a physical QFT. The retained run was
-hash-pinned, but the empirical law and repair-count postprocessing were not
-jointly preregistered. The packet fixes the diagonal density and the two
-repair-change contributions; the full \(M_8(\mathbb C)\) quantum extension,
-tensor-factor locality reading, off-diagonal coherence probe, one-regulator
-tower, and real flow parameter are mathematical adapters.  The nonzero energy
-of \(\Omega_{\rm hist}\) prevents its promotion to a vacuum or ground vector.
-The three successive history coordinates are not calibrated physical times or
-Lorentzian regions, and there is no physical clock or energy calibration,
-spectrum condition, continuum or infinite-volume control, renormalization
-flow, field/particle interpretation, scattering, detector readback, or
-physical time-slice theorem.
-
-The rational record layer carries a finite slot-indexed conditioning family.
-For every slot region \(S\subseteq\{0,1,2\}\), conditioning the
-committed window law on the slots in \(S\) defines a map \(E_S\) on
-\(\mathbb Q\)-valued record observables that is rational-linear, unital,
-pointwise positive, localized, idempotent, and tower-compatible,
-\(E_S\circ E_T=E_S\) for \(S\subseteq T\).  The full-region map is the
-identity because the three slots separate the eight histories, the
-empty-region map is the constant empirical mean, and every \(E_S\) preserves
-that mean.  The domain walls are fixed points of their own interval maps,
-every regional map preserves the bond means \(94/1754\) and \(103/1754\)
-and the action mean \(197/1754\), and the late-slot conditional weights are
-\(383/415\) in the \((s_0,s_1)=(0,0)\) cell and \(2/89\) in the \((0,1)\)
-cell.
-
-The matrix obstruction has a fixed target and hypotheses.  No complex-linear
-map from \(M_8(\mathbb C)\) into this particular \(\mathcal A_{01}\) can
-both satisfy the \(\mathcal A_{01}\)-bimodule law and preserve the committed
-state \(\omega\): such a map would assign the slot-two projector a single
-conditional weight over \(\mathcal A_{01}\), whereas the two cells demand
-\(383/415\) and \(2/89\).  This does not rule out ordinary AQFT nets of
-inclusions with state restriction, other or enlarged target algebras,
-ancillary boundary memory, generalized expectations, or non-bimodule
-positive or completely positive channels.  The finite-probability
-conditioning identities and wall coefficients transport to represented
-diagonal elements on the selected GNS carrier (Lean module
-\texttt{SourceHistoryExpectationNet}~\cite{ophrepo}).
-
-\paragraph{Boundary-fibre circularity control.}
-Over the bare consensus tower (finite presentation and quotient states, a
-mismatch functional, a strictly descending step relation, an idempotent
-normal form, a protected boundary map and coarse maps), a signature family that factors through the
-protected boundary on consistent states and is complete on consistent
-states forces the boundary fibre: equal boundary values imply equal
-consistent states. Instantiating the signature as the protected boundary
-itself makes the factoring hypothesis trivial and makes the completeness
-hypothesis definitionally identical to the conclusion; the degeneration is
-recorded as a definitional equivalence, so the circularity is itself a
-theorem, and the result is substantive only for a signature constructed
-independently of the boundary and proved complete on its own grounds. A
-selected settled branch (one normal-form-fixed, coherent quotient point
-per regulator) is an explicit premise with a concrete inhabitant and an
-explicit failing candidate, and an event and geometry readout fragment
-carries normal-form-invariant, coarsely natural packet readouts that
-separate two consistent states on the same concrete tower~\cite{ophrepo}.
+The remaining links of this section are a calibrated time strip that gives
+observer 0 access to the parent diamond, the identification of the field
+measurements in the histories, and the clock, range and gain comparisons
+that fix a scale on the agreed order.
 
 \section{Distributed Presentations of One Finite Universe}
 \label{sec:distributed-one-universe}
@@ -4056,52 +2976,6 @@ Apply Theorem~\ref{thm:distributed-one-universe} to each execution. Both final p
 the same value.
 \end{proof}
 
-\begin{proposition}[Restart stabilization separates safety from liveness]\label{prop:restart-stabilization}
-Assume \(Q_r\) is finite, every physical commit strictly descends the accepted potential until
-normality, every rollback returns to an earlier committed projection, only finitely many
-progress-erasing rollbacks occur, and after the last such rollback the scheduler is fair enough
-to commit an enabled repair whenever the projected state is not normal. Then the distributed run
-reaches a monolithic normal form after finitely many physical commits.
-\end{proposition}
-
-\begin{proof}
-Safety is Theorem~\ref{thm:distributed-one-universe}. For liveness, ignore stutters and the
-finitely many progress-erasing rollbacks before the last one. After that time, each nonnormal
-projected state takes a strict descending accepted repair after finitely many scheduler steps. The set of possible
-potential values below the post-rollback value is finite, so strict descent can occur only
-finitely many times before a normal projected state is reached.
-\end{proof}
-
-\begin{theorem}[Distributed refinement cube]\label{thm:distributed-refinement-cube}
-Let \(r\preceq s\). Suppose \(\rho_{sr}:Q_s\to Q_r\) is a repair morphism, the corresponding
-holonomy maps form a cochain morphism, and distributed presentations at both stages are exact in
-the sense of Theorem~\ref{thm:distributed-one-universe}. If the lifted restriction
-\(\widetilde\rho_{sr}:D_s\to D_r\) commutes with physical projection,
-\[
-P_r\circ\widetilde\rho_{sr}=\rho_{sr}\circ P_s,
-\]
-then distributed execution and coarse restriction commute on normal forms and readouts:
-\[
-P_r\!\left(\widetilde\rho_{sr}(d_m^s)\right)
-=
-n_r\!\left(\rho_{sr}(q_0^s)\right)
-=
-\rho_{sr}\!\left(n_s(q_0^s)\right)
-\]
-whenever the fine final projection is normal. The same statement holds for holonomy readouts via
-\(\chi_{sr}\).
-\end{theorem}
-
-\begin{proof}
-The fine distributed theorem gives \(P_s(d_m^s)=n_s(q_0^s)\). Projection compatibility gives
-\[
-P_r(\widetilde\rho_{sr}(d_m^s))=\rho_{sr}(n_s(q_0^s)).
-\]
-Theorem~\ref{thm:repair-morphism-naturality} identifies this value with
-\(n_r(\rho_{sr}(q_0^s))\). The holonomy statement is exactly the cochain-morphism identity of
-Definition~\ref{def:holonomy-cochain-morphism}.
-\end{proof}
-
 \paragraph{Certificate contract.}
 A run that claims Theorem~\ref{thm:distributed-one-universe} must let a
 verifier reconstruct its premises without trusting worker narration: the
@@ -4113,98 +2987,16 @@ projection roots, and a final monolithic normal form with its recomputed
 readout. Missing, stale, shard-local or synthetic replacements for these
 fields fail closed.
 
-Runs of the reciprocal seam law meet this contract. The complete archives
-of levels 1 to 4 matched byte for byte between independent local and cloud
-productions, and an independent whole-graph comparison of the level-202
-slice checked all \(288{,}000{,}000\) oriented peer ends and the charge
-budgets of all \(96{,}012{,}001\) buffered owners~\cite{rslaw}. The Large
-Defect Collider runs the law in a native build and a WebAssembly build
-compared step by step and replays the primary repair from the seed; the
-replay reproduces every gateway word, service rank and home load of the
-archived cameras and the run summaries of the complete level-10 sphere and
-of the radius-3,000 run, \(615{,}378\) strict services among
-\(14{,}382{,}469\) owners with their buffer~\cite{rsregion}. In each
-case the partition into machines and builds is presentation, and
-the records that observers compare factor through the physical projection,
-as Theorem~\ref{thm:distributed-one-universe} requires.
-
-\subsection{Quotient chart transport and a neutral readout}
-\label{sec:quotient-neutral-geometry}
-
-The distributed certificate above proves that a worker presentation is one finite quotient
-system. A separate step is needed before observer rows from different shards may be read as a
-common neutral geometry.
-
-\begin{definition}[Common quotient chart atlas]\label{def:neutral-quotient-atlas-consensus}
-For a shard \(s\), let \(\Sigma_s\) be raw records, let \(\Gamma_s\) be the groupoid of declared
-presentation-only moves such as gauge representative changes and local port relabelings, and set
-\[
-\overline Q_s:=\Sigma_s/\Gamma_s,\qquad X_s:=n_s(\overline Q_s),
-\]
-where \(n_s\) is the schedule-independent normal-form map. An interface atlas is a family of
-domains \(U_{st}\subseteq X_s\), \(U_{ts}\subseteq X_t\), and bijections
-\[
-\tau_{ts}:U_{st}\to U_{ts}
-\]
-satisfying identity, inverse, and cocycle laws, with zero closed-path holonomy on graph-shaped
-systems. A channel registry assigns each channel \(c\) a metric space \((Z_c,d_c)\), weight
-\(w_c>0\), and local features \(F_{s,c}:D_{s,c}\subseteq X_s\to Z_c\). The channel descends
-through the atlas when both domain membership and values are transported:
-\[
-x\in D_{s,c}\Longleftrightarrow \tau_{ts}x\in D_{t,c},
-\qquad
-F_{t,c}(\tau_{ts}x)=F_{s,c}(x).
-\]
-\end{definition}
-
-\begin{theorem}[Quotient-visible neutral readout]\label{thm:neutral-quotient-readout-consensus}
-Under Definition~\ref{def:neutral-quotient-atlas-consensus}, the relation generated by interface
-transport on \(\bigsqcup_sX_s\) is an equivalence relation and defines
-\[
-Q_{\mathrm{vis}}:=\left(\bigsqcup_sX_s\right)/\!\sim_\tau .
-\]
-The canonical maps \(X_s\to Q_{\mathrm{vis}}\) agree with transport, and zero closed-path
-holonomy makes them injective. Every compatible family of local channel maps descends uniquely
-to partial maps \(F_c:Q_{\mathrm{vis}}\dashrightarrow Z_c\). Therefore, on the complete channel
-domain
-\[
-Q_\star=\{x:F_c(x)\ \text{exists for every }c\in\mathcal C_\star\},
-\]
-fix \(p\ge1\) and assume that \(\mathcal C_\star\) is finite. More generally,
-an infinite declared channel set is admitted only if
-\[
-\sum_{c\in\mathcal C_\star}
-w_c\,d_c(F_c(x),F_c(y))^p<\infty
-\qquad\text{for every }x,y\in Q_\star.
-\]
-The product formula
-\[
-d_{\mathrm{neu}}(x,y)
-=
-\left(\sum_{c\in\mathcal C_\star}w_c\,d_c(F_c(x),F_c(y))^p\right)^{1/p}
-\]
-is then a finite-valued pseudometric. It is a metric only after quotienting by zero-distance feature
-collisions, or after proving that the declared channel family separates points.
-\end{theorem}
-
-\begin{proof}
-Identity, inverse, and cocycle laws give reflexivity, symmetry, and transitivity. The transport
-compatibility of local features is exactly the universal-property condition for descent through
-the quotient. The weighted product distance is independent of the
-representative and finite by the finite-channel or pairwise-summability
-premise. Its triangle inequality is Minkowski's inequality applied to the
-channel metrics. The only possible
-failure of identity of indiscernibles is equality of all declared feature values, which is
-removed by quotienting feature-collision classes or by a joint-separation proof.
-\end{proof}
-
-Pairwise available-channel comparison does not give a metric: different
-pairs can share different channels and violate the triangle inequality.
-Presentation invariance requires a bijection of \(Q_{\mathrm{vis}}\)
-together with channel isometries, and Euclidean claims require the
-double-centered Gram test \(B=-\frac12H(D^{\circ2})H\succeq0\). The section
-certifies a common quotient metric or pseudometric only; a Riemannian or
-Lorentzian identification belongs to the spacetime layer.
+Runs of the reciprocal seam law meet this contract on their journals. The
+engine reproduces the proved journal entry by entry on the complete
+spheres of levels 1 and 2 and gives one digest in four orders of service,
+and on the level-202 cut the journals of seven receivers predicted from the
+cut's own reports agree with the archived journals in count, last version
+and SHA-256 digest (\lawpath{FOUNDATIONS.md},
+\lawpath{research/holography/receivers/PREFIX.md}). The partition into
+machines is presentation, and the records that observers compare factor
+through the physical projection, as
+Theorem~\ref{thm:distributed-one-universe} requires.
 
 \section{Noisy Fair-Block Approximate Consensus}
 \label{sec:noisy-fair-block-consensus}
@@ -4341,67 +3133,6 @@ Assumption (G4) then gives \(\mathbb E[D(q_t)]\le A\,\mathbb E[D(q_{\tau_m})]\) 
 block, so the same \(L^1\) and probability convergence holds along the full asynchronous run.
 \end{proof}
 
-\begin{remark}[Stopping-time blocks can bias a calendar-time readout]
-The deterministic-endpoint condition cannot be omitted from the displayed
-calendar-time constant. For an exact finite counterexample, let the
-block-endpoint distance be a two-state chain \(D_m\in\{0,1\}\), with
-\[
- \Pr(D_{m+1}=1\mid D_m=0)=\tfrac14,
- \qquad \Pr(D_{m+1}=1\mid D_m=1)=\tfrac34.
-\]
-It obeys (G3) with \(\lambda=1/2\), \(\varepsilon=1/4\), and its stationary
-mean is \(1/2\). Keep the distance constant within each block, assigning
-length one to a zero block and length two to a unit block. Thus \(L=2\),
-\(A=1\), and \(\beta=0\), even pathwise inside each block. The calendar-time
-chain has three states \(0,1_{\mathrm{first}},1_{\mathrm{second}}\), with
-transition matrix
-\[
- \begin{pmatrix}3/4&1/4&0\\0&0&1\\1/4&3/4&0\end{pmatrix}.
-\]
-Its unique stationary law is uniform, so its limiting expected distance is
-\(2/3>\varepsilon/(1-\lambda)=1/2\). Sampling the block containing a fixed
-time favors longer blocks. A random containing-block index therefore cannot
-be substituted into the estimate for a fixed block index. Random block
-endpoints need their own occupation-time or conditional sampling bound to
-obtain a calendar-time constant.
-\end{remark}
-
-\begin{corollary}[Occupation and convergence for stopping-time blocks]
-For random endpoints write (G4) in a form that counts visits within the
-block. For each offset \(0\le j<L\), assume
-\[
-\mathbb E\!\left[D(q_{\tau_m+j})\,
-  \mathbf1_{\{j<\tau_{m+1}-\tau_m\}}\mid\mathcal F_{\tau_m}\right]
-\le A D(q_{\tau_m})+\beta .
-\]
-Then the limiting upper bound on the time-averaged expected distance is
-\[
-\limsup_{T\to\infty}\frac1T\sum_{t=0}^{T-1}\mathbb E D(q_t)
-\le L\left(\frac{A\varepsilon}{1-\lambda}+\beta\right).
-\]
-When \(\varepsilon=\beta=0\), \(D(q_t)\to0\) almost surely and in
-\(L^1\) along the full asynchronous run, even for state-dependent block
-lengths.
-\end{corollary}
-
-\begin{proof}
-Each visit before time \(T\) belongs to one of the first \(T\) blocks.
-Summing the offset bound over those blocks gives
-\(\sum_{t<T}\mathbb E D(q_t)\le
-L\sum_{m<T}(A\mathbb E D(q_{\tau_m})+\beta)\).
-Insert the geometric block bound and divide by \(T\).
-When both additive errors vanish, a visit at or beyond \(T\) belongs
-to a block with index at least \(\lfloor T/L\rfloor\), since
-\(\tau_{m+1}\le(m+1)L\). Summing the geometric tail gives
-\[
-\mathbb E\sum_{t\ge T}D(q_t)
-\le \frac{LA D(q_0)}{1-\lambda}\,\lambda^{\lfloor T/L\rfloor}.
-\]
-At \(T=0\) the nonnegative series has finite expectation and hence is
-finite almost surely. Its terms tend to zero, and the tail estimate
-also bounds \(\mathbb E D(q_T)\).
-\end{proof}
-
 \begin{corollary}[Approximate observer-facing schedule independence]
 \label{cor:approx-schedule-independence}
 Let \(M:Q\to Y\) be an observer-facing readout into a metric space \((Y,d_Y)\), and suppose \(M\)
@@ -4441,63 +3172,6 @@ L_M D(q_t).
 The first bound follows from Theorem~\ref{thm:noisy-fair-block-consensus}. The two-schedule bound
 follows from the triangle inequality through \(M(n_\zeta)\) and applying the first estimate to
 both schedules.
-\end{proof}
-
-\begin{corollary}[High-probability noisy consensus tube]
-\label{cor:high-prob-noisy-tube}
-Assume the block-distance process also admits the pathwise decomposition
-\[
-D_{m+1}
-\le
-\lambda D_m+\varepsilon+\xi_{m+1},
-\qquad
-\mathbb E[\xi_{m+1}\mid\mathcal F_{\tau_m}]=0,
-\qquad
-|\xi_{m+1}|\le b
-\]
-almost surely. Then, for every \(a>0\),
-\[
-\Pr\!\left[
-D_m>
-\lambda^mD_0
-+
-\frac{1-\lambda^m}{1-\lambda}\varepsilon
-+
-a
-\right]
-\le
-\exp\!\left(
--\frac{a^2(1-\lambda^2)}{2b^2}
-\right).
-\]
-\end{corollary}
-
-\begin{proof}
-Unrolling the recursion gives
-\[
-D_m
-\le
-\lambda^mD_0
-+
-\frac{1-\lambda^m}{1-\lambda}\varepsilon
-+
-\sum_{r=1}^{m}\lambda^{m-r}\xi_r.
-\]
-If \(b=0\), the noise vanishes almost surely and the displayed exceedance
-probability is zero; the exponential bound is understood in that limiting
-sense. Suppose henceforth that \(b>0\). The final term is a weighted martingale sum with increments bounded by
-\(|\lambda^{m-r}\xi_r|\le\lambda^{m-r}b\). Azuma--Hoeffding gives
-\[
-\Pr\!\left[
-\sum_{r=1}^{m}\lambda^{m-r}\xi_r>a
-\right]
-\le
-\exp\!\left(
--\frac{a^2}{2\sum_{r=1}^{m}\lambda^{2(m-r)}b^2}
-\right).
-\]
-Since \(\sum_{r=1}^{m}\lambda^{2(m-r)}\le(1-\lambda^2)^{-1}\), substitution yields the claimed
-bound.
 \end{proof}
 
 \begin{proposition}[Finite fair-block contraction certificate]
@@ -4557,26 +3231,6 @@ central-record error, detector noise and coarse-graining defect. The
 theorem does not follow from the exact finite repair theorem alone, which
 supplies only the target \(\mathcal N\).
 
-A declared fault model gives a worked certificate. On two triangles of
-three data bits with a protected boundary bit, let each touched position be
-corrected, held or corrupted with probabilities \(12/16\), \(3/16\) and
-\(1/16\) from a fresh fault word. If every block visits the three pairs and
-the triple of each triangle once, in an order fixed before its first draw,
-a mismatch probability \(p\) becomes \((1+3p)/16\) and the total mismatch
-count \(D\) satisfies
-\[
-\mathbb E[D'\mid\mathcal F_{\rm start}]
-  = \frac{27}{4096}D+\frac{939}{2048},
-\]
-with block-end mean tending to \(6/13\); the expected count at a strictly
-intermediate appointment is at most \(D+465/1024\). A fault word shared
-across one offer correlates the positions it touches, so different orders
-can give different probabilities of exact agreement at the same mean. For a
-site with error flag \(b\) and \(r\) remaining exposures,
-\((3/16)^r(b-1/13)\) keeps its conditional expectation under each fresh
-draw, so every nonanticipating choice of the remaining label, including one
-that reads the current mismatches, has the same block-end mean.
-
 \section{Interfaces to the higher layers}
 \label{sec:interfaces}
 
@@ -4592,10 +3246,13 @@ hypothesis builds defects (Section~\ref{sec:frustration-matter}).
 \item \textbf{Implementation hiding.} The quotient by changes that preserve
 overlap data, with its fixed-cutoff edge sectors, is the input of the gauge
 layer (Section~\ref{sec:gauge-layer-bridge}).
-\item \textbf{Informational order.} Authenticated provenance generates a
-finite order and its source height. The spacetime layer attaches causal,
-metric and clock meaning to it only through placement, count--volume,
-dimension and calibration premises~\cite{ophEinstein}.
+\item \textbf{Agreed causal order.} Authenticated provenance generates a
+finite order and its source height, the journals of the law realize it as
+the receipt order, and observers who join their pasts obtain the least
+order their records witness (Section~\ref{sec:consensus-universe}). The
+spacetime layer attaches metric and clock meaning to it only through
+placement, count--volume, dimension and calibration
+premises~\cite{ophEinstein}.
 \item \textbf{Refinement and implementation control.} Natural restriction
 systems, controlled coarse-graining squares, distributed presentations and
 fair-block certificates relate finite stages and implementations to one
@@ -4616,31 +3273,27 @@ recovery map and, for distance claims, a topological-code certificate.
 \paragraph{What observers on the level-202 screen find.}
 On the screen of our Universe, the level-202 sphere of premise A1, the
 theorems of this paper state what observers compare. The journals of the
-reciprocal seam law meet every premise of the quotient normal-form theorem on
-the declared records of one fixed preparation, so each observer's public
-history, suppliers and versions included, is the same under every schedule of
-accepted repairs and seals at the first comparison that adds nothing, and
-every competing material repair has the one outcome that the shared ballots
-fix. Agreement spreads one enrolled gateway per dependent update: observer 0
-of the simulated level-202 slice holds \(91{,}149{,}110\) readings at
-version \(7{,}904\), each at the version equal to its enrolled distance,
-while the whole screen, of hop diameter \(6\cdot2^{202}-1\), is a completed
-history that no present record spans. A chart with two directions of space
-and one of time describes the agreed order of a complete sphere and keeps 90
-to 97 percent of its pairs; its points, times and distances are no
-observers, clocks or ranges. Observers who join their pasts obtain the
-least order their records witness, whereas pairwise agreement alone admits
-a cycle. A journal carries readings and their suppliers; detector outcomes,
-load values and later material changes leave it unchanged, and two
-presentations of one run, on two machines or in two builds, give the same
-records. Every repair moves the electric flux of its seam with the charge it
-transfers, so observers who enclose a region of a balanced preparation read
-its charge by summing the outward fluxes of their seams. Agreed records are commutative labels whose counts are Born weights
-and whose rereads are certain, and the order of physical readings can change
-their outcomes. On these records the observer, gauge and spacetime layers
-derive the quantum rules, the gauge forces and the Einstein equation that
-observers infer~\cite{ophObservers,ophGauge,ophEinstein}. The remaining link
-is the experiment that calibrates clocks, ranges and energies of the same
+reciprocal seam law meet every premise of the quotient normal-form theorem
+on the records of one preparation, so each observer's public history,
+suppliers and versions included, is the same under every order of service,
+and every order of a pass that respects the sealed priority leaves the
+same stocks and receipts. Agreement spreads one enrolled gateway per
+version: observer 0 of the simulated level-202 cut holds
+\(284{,}099{,}809\) readings at version \(13{,}952\), each first received
+at the version equal to its enrolled distance. Seven observers on that cut
+derive their shared records from comparisons on a surface and join their
+pasts into the least order their records witness, the causal history they
+agree on; with their direct reports withheld they recover the counts that
+define it. Static and de Sitter charts both carry that order, counts of
+records describe the two-dimensional screen that stores it, and the order
+supplies no elapsed time. Agreed records are commutative labels whose
+rereads are certain, and the order of physical readings can change their
+outcomes. On these records the observer, gauge and spacetime layers derive,
+under their own premises, the quantum rules, the gauge forces and the
+Einstein equation that observers infer~\cite{ophObservers,ophGauge,ophEinstein}.
+The remaining links are a rule that carries the service of the law from
+one sphere to the next finer one, with agreement between sphere levels,
+and the comparison that calibrates the clocks, ranges and gains of the same
 observers on the records of the law.
 
 
@@ -4905,48 +3558,18 @@ B.~M\"uller, M.~Poneder, J.~Kim, and D.~A.~Friedman,
 2026.\\
 Available at \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}.
 
-\bibitem{rsatlas}
-Pragma Research,
-\emph{Observer Patch Holography Simulation: Reciprocal Seam Law},
-2026, with the universe history
-\url{https://floatingpragma.ai/experiments/reciprocal-seam-history.html},
-the defect census
-\url{https://floatingpragma.ai/experiments/reciprocal-seam-defects.html}
-and the data register
-\url{https://floatingpragma.ai/experiments/lss202-data.html}.\\
-Available at \url{https://floatingpragma.ai/experiments/index.html}.
-
 \bibitem{rsregion}
 Pragma Research,
-\emph{The Large Defect Collider: simulator of the reciprocal seam law, with its
-settlement replay, consensus reader and record rulers},
+\emph{The Large Defect Collider: simulator of the reciprocal seam law},
 2026.\\
 Source at \url{https://github.com/muellerberndt/large-defect-collider};
-player at \url{https://ldc.floatingpragma.ai/}.
+spheres and slices at \url{https://ldc.floatingpragma.ai/v5/slices.html}.
 
 \bibitem{rslaw}
 Pragma Research,
-\emph{The reciprocal seam law: specification, runs and receipts},
-2026.\\
-Available at \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam}.
-
-\bibitem{ldcevidence}
-Pragma Research,
-\emph{Large Defect Collider evidence catalogue},
-2026.\\
-Available at \url{https://ldc.floatingpragma.ai/evidence.html}.
-
-\bibitem{myrheim1978}
-J.~Myrheim,
-\emph{Statistical geometry},
-CERN preprint CERN-TH-2538 (1978).
-\url{https://cds.cern.ch/record/293594}
-
-\bibitem{meyer1989}
-D.~A.~Meyer,
-\emph{The dimension of causal sets},
-Ph.D. thesis, Massachusetts Institute of Technology (1989).
-\url{https://dspace.mit.edu/handle/1721.1/14328}
+\emph{The reciprocal seam law: specification, foundations, archived runs and Lean proofs},
+release \texttt{20261216-recorded-seam-v5}, 2026.\\
+Available at \url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5}.
 
 \bibitem{bong2020}
 K.-W.~Bong, A.~Utreras-Alarc\'on, F.~Ghafari, Y.-C.~Liang, N.~Tischler,

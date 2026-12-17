@@ -19,289 +19,69 @@ Cross-view BFT safety and liveness & the certificate, lock, quorum, authenticati
 
 \subsection*{Byzantine agreement under a prepared-lock contract}
 
-The Byzantine fault model is that of Lamport, Shostak and Pease~\cite{Lamport1982}.
+The Byzantine fault model is that of Lamport, Shostak and
+Pease~\cite{Lamport1982}: at most \(f\) of \(n\) observers behave
+arbitrarily, and all messages carry unforgeable signatures.
 
 \begin{definition}[QBFT-style protocol]
 \label{def:qbft-style}
-A consensus protocol is \emph{QBFT-style} in this analysis if it satisfies
-the following five structural properties.  Same-view safety uses
-(P1)--(P2), cross-view safety additionally uses the lock and monotone-view
-parts of (P1) and (P4), and the liveness clause uses (P3)--(P5) together
-with the timing and connectivity assumptions below.
-\begin{enumerate}[(P1)]
-  \item \textbf{One-vote-per-view.}
-        Each nonfaulty node supports at most one value per view number.
-        If the protocol has prepare, prepared-certificate acceptance, and
-        commit phases, its messages in all three phases refer to that same
-        value.  A node that has supported a value in
-        view~$v$ ignores any later conflicting request in view~$v$.
-        View participation is monotone: after entering view \(w\), a
-        nonfaulty node never signs a prepare, prepared-certificate acceptance,
-        or commit message for \(v<w\), and never adopts a durable lower-view
-        lock.
-  \item \textbf{Certificate semantics.}
-        A raw prepared certificate
-        \(\operatorname{PC}(v,x)\) contains \(q\) distinct, unforgeable,
-        authenticated prepare votes for value \(x\) in view \(v\).
-        A lock certificate \(\operatorname{LC}(v,x)\) contains that
-        \(\operatorname{PC}(v,x)\) together with \(q\) distinct authenticated
-        acceptance acknowledgements. These acknowledgements are provisional:
-        they do not change the acceptor's voting lock. A raw prepared
-        certificate without \(q\) acceptance acknowledgements cannot justify a
-        new view or a commit vote. A nonfaulty validator that receives the
-        assembled \(\operatorname{LC}(v,x)\) verifies it and records the
-        durable lock \((v,x)\) before signing a commit vote. A decision
-        certificate contains \(q\) distinct authenticated commit votes, each
-        referring to the same valid \(\operatorname{LC}(v,x)\).  In the
-        classical exact-size case \(q=2f+1\).  For larger validator sets at
-        fixed fault budget, the threshold must scale so that (A6) holds.
-        A nonfaulty observer finalises a value only after accepting such a
-        valid decision certificate.
-  \item \textbf{DLS-style view-change.}
-        If no certificate is produced within a timeout, every nonfaulty node
-        increments the view number by one and a new leader is selected by a
-        fixed fair deterministic rule.  Once the post-\textrm{GST} timeout
-        bound of (A1) is active, the pacemaker brings all nonfaulty nodes
-        through successive views and reaches a nonfaulty leader within at
-        most \(f+1\) consecutive views.
-  \item \textbf{Prepared-certificate dissemination, commit lock, and
-        justified new view.}
-        The assembler disseminates a valid \(\operatorname{PC}(v,x)\) and
-        obtains the \(q\) authenticated acceptance acknowledgements of
-        \(\operatorname{LC}(v,x)\), then disseminates the assembled lock
-        certificate before collecting commits.
-        Each validator's authenticated view-change message carries its highest valid
-        lock certificate, if any.  A new leader collects \(q\) such
-        messages.  If it issues a proposal, that proposal carries the value
-        of their highest-view lock certificate; it may carry a fresh
-        value only if none is present.  The proposal carries the complete
-        new-view justification.
-        Every nonfaulty validator verifies the signatures, quorum size, and
-        highest-certificate selection.  An unlocked validator may support a
-        fresh proposal only when the verified justification contains no
-        lock certificate.  Otherwise it votes only for its current lock
-        value, except that the value selected by a valid \(q\)-message new-view
-        justification supersedes its local assembled-lock-certificate lock.
-        This authorizes the prepare vote without adopting a lower-view durable
-        lock; receipt of the assembled current-view lock certificate records
-        the replacement before commit. This rule applies
-        without a local test for whether an earlier commit set reached \(q\):
-        it reconciles every predecision lock, while the proof below shows that
-        quorum intersection makes the selected value compatible whenever a
-        decision certificate exists.
-  \item \textbf{Post-\textrm{GST} nonfaulty progress.}
-        In a sufficiently long post-\textrm{GST} view led by a nonfaulty
-        node, that leader collects the required new-view messages and emits
-        the proposal selected by (P4).  Every nonfaulty validator that
-        receives a valid proposal promptly sends its prepare vote.  The
-        nonfaulty leader disseminates the resulting valid prepared
-        certificate; every nonfaulty validator verifies it and returns a
-        provisional acceptance acknowledgement. After assembling the lock
-        certificate, the leader disseminates it; every nonfaulty recipient
-        verifies it, records or advances its durable lock, and sends its
-        commit vote.
-        After accepting a valid decision certificate it
-        finalises and relays that certificate.  Each of these fixed protocol
-        phases completes within \(O(\Theta)\), with \(\Theta\) defined in
-        (A1).
-\end{enumerate}
-The Istanbul BFT / QBFT protocol family \cite{Moniz2020,Saltini} motivates
-this pattern; (P1)--(P5), including their exact certificate, pacemaker, lock,
-and progress semantics, must be checked against an implementation rather
-than inferred from the family name.
+A consensus protocol is \emph{QBFT-style} when it satisfies five clauses.
+(P1)~Each nonfaulty node supports at most one value per view, ignores later
+conflicting requests in that view, and never signs for a view below one it
+has entered. (P2)~A prepared certificate holds \(q\) authenticated prepare
+votes; a lock certificate adds \(q\) acceptance acknowledgements, and a
+nonfaulty validator records the durable lock before its commit vote; a
+decision certificate holds \(q\) commit votes for one lock certificate, and
+an observer finalises only on such a certificate. (P3)~A view without a
+certificate times out, and a fair deterministic rule reaches a nonfaulty
+leader within \(f+1\) consecutive views once the post-GST timeout is
+active. (P4)~View-change messages carry the sender's highest lock
+certificate, and a new leader proposes the value of the highest lock
+certificate among \(q\) such messages, or a fresh value if none is present.
+(P5)~In a long enough post-GST view with a nonfaulty leader every phase
+completes within \(O(\Theta)\). The Istanbul BFT and QBFT protocol
+family~\cite{Moniz2020,Saltini} motivates the pattern; the clauses must be
+checked against an implementation and never inferred from the family name.
 \end{definition}
 
-\paragraph{Assumptions A1--A6.}
-\begin{enumerate}[(A1)]
-  \item \textbf{Partial synchrony~\cite{DLS88}.}
-        Fixed but initially unknown bounds $\Delta$ (per-edge message delay)
-        and $\Phi$ (local processing time) hold after \textrm{GST}. Together
-        with the certified routes of (A4), they supply an effective
-        end-to-end protocol-phase bound \(\Theta\) that includes route length,
-        processing, and the fixed number of message steps in one phase.
-        Pacemaker timeouts eventually exceed the corresponding per-view
-        bound.
-        \emph{Safety} holds without extra timing assumptions;
-        \emph{liveness} holds after the Global Stabilisation Time (\textrm{GST}).
-  \item \textbf{Byzantine fault model.}
-        At most $f$ observers behave arbitrarily; the remaining $n-f$ are nonfaulty.
-  \item \textbf{Classical exact sizing for this fixed-quorum theorem.}
-        $n = 3f+1$, so that $q=2f+1$ certificates have a nonfaulty overlap
-        witness.  The usual resilience condition $n\ge 3f+1$ is necessary for
-        the fault model, but when $n>3f+1$ a fixed $q=2f+1$ quorum is
-        insufficient for the overlap used in the safety proof; one must either
-        impose (A6) directly or choose a threshold $q$ with
-        $2q\ge n+f+1$.
-  \item \textbf{Strong quorum connectivity.}
-        Every quorum $Q$ with $|Q|=q$ is strongly connected within~$G$:
-        for any $u,v\in Q$ there is a directed path in~$G$ contained
-        entirely in~$Q$.
-        This is strictly stronger than requiring the overlap graph of
-        quorums to be connected, and is needed to propagate signed votes
-        within a quorum.
-  \item \textbf{Message authentication.}
-        All messages carry unforgeable digital signatures.
-  \item \textbf{OPH quorum overlap.}
-        Any two quorums $Q_a, Q_b$ of size $q$ satisfy
-        $|Q_a\cap Q_b|\geq f+1$.  For $q=2f+1$ this is guaranteed by the
-        exact sizing $n=3f+1$ in (A3); for general $n$ it is the separate
-        threshold condition $2q\ge n+f+1$, not a consequence of
-        $n\ge3f+1$ alone.  The liveness clause additionally requires
-        \(q\le n-f\), so a certificate can be formed without Byzantine
-        participation.
-\end{enumerate}
+The assumptions are partial synchrony after a global stabilisation time
+GST~\cite{DLS88}, with an end-to-end phase bound \(\Theta\) (A1); at most
+\(f\) Byzantine observers (A2); exact sizing \(n=3f+1\), \(q=2f+1\), or a
+threshold with \(2q\ge n+f+1\) (A3); every quorum strongly connected
+within the observer graph (A4); authentication (A5); and the quorum overlap
+\(|Q_a\cap Q_b|\ge f+1\), with \(q\le n-f\) for liveness (A6).
 
 \begin{theorem}[QBFT safety and liveness]
 \label{thm:qbft-safety}
-Under (A1), (A2), and (A4)--(A6), any consensus protocol satisfying
-(P1)--(P5) of Definition~\ref{def:qbft-style} and run over the
-\textrm{OPH} observer graph satisfies:
-\begin{enumerate}[(i)]
-  \item \textbf{Cross-view safety.} No two nonfaulty observers finalise
-        conflicting patch states, whether in the same view or in different
-        views.
-  \item \textbf{Liveness.} From the first post-\textrm{GST} view in which the
-        pacemaker timeout bound is active, every nonfaulty observer finalises
-        within $O((f+1)\Theta)$ wall-clock time, provided \(q\le n-f\).
-        No bound from \textrm{GST} to timeout activation is claimed.
-  \item \textbf{Certificate-contract threshold.} Joint feasibility of the
-        safety threshold \(2q\ge n+f+1\) and Byzantine-independent liveness
-        threshold \(q\le n-f\) forces \(n\ge3f+1\); the exact-size choice
-        \(n=3f+1,q=2f+1\) attains both.
-\end{enumerate}
+Under (A1), (A2) and (A4)--(A6), a protocol satisfying (P1)--(P5) over the
+OPH observer graph has three properties. No two nonfaulty observers
+finalise conflicting patch states, in the same view or in different views.
+From the first post-GST view in which the timeout bound is active, every
+nonfaulty observer finalises within \(O((f+1)\Theta)\). Joint feasibility
+of \(2q\ge n+f+1\) and \(q\le n-f\) forces \(n\ge3f+1\), and \(n=3f+1\),
+\(q=2f+1\) attains both.
 \end{theorem}
 
-\paragraph{Sizing.}
-Assumption (A3) is the classical exact-size way to discharge (A6): when
-\(n=3f+1\) and \(q=2f+1\) the required overlap is automatic, and for general
-\(n\) (A6) must be checked directly. The prepared-lock rule proves safety
-only for the protocol just defined, never from the name ``QBFT.'' Under
-these assumptions no two nonfaulty observers finalise conflicting patch
-states.
-
-\begin{proof}
-\textit{Same-view safety.}
-Suppose $O_a$ and $O_b$ finalise $s_a\neq s_b$ in one view.
-By (P2), each required a certificate of $q$ votes: sets $Q_a,Q_b$.
-By (A6), $|Q_a\cap Q_b|\geq f+1$.  In the classical exact-size case this is
-the inclusion-exclusion calculation
-$|Q_a\cap Q_b|\geq(2f+1)+(2f+1)-(3f+1)=f+1$.
-By (A2), at most $f$ are Byzantine, so $Q_a\cap Q_b$ contains a
-nonfaulty $O^*$.
-By (P1), $O^*$ voted for at most one value. Contradiction.
-The identical overlap argument applies to two prepared certificates in the
-same view, using their prepare-vote quorums.
-
-\textit{Cross-view safety.}
-Suppose \(\operatorname{DC}(v,x)\) and
-\(\operatorname{DC}(w,y)\) are conflicting decision certificates with
-\(v<w\). The first certificate refers to a valid
-\(\operatorname{LC}(v,x)\). Let \(C_x\) be its \(q\) committers. The
-nonfaulty subset \(L_x\subseteq C_x\) has size at least \(q-f\), and every
-member of \(L_x\) received the assembled lock certificate and recorded
-\((v,x)\) before committing. Every size-\(q\) prepare or view-change quorum \(P\)
-intersects that actual lock set because
-\[
- |L_x\cap P|
- \ge (q-f)+q-n
- =2q-n-f
- \ge1
-\]
-by (A6).
-
-Assume for contradiction that a raw prepared certificate for a value
-different from \(x\) exists above view \(v\), and choose one with least view
-\(r>v\). Its proposal carries a valid \(q\)-message new-view justification
-\(J_r\). Since \(|L_x|\ge q-f\) and \(|J_r|=q\), choose a nonfaulty
-\(O^*\in L_x\cap J_r\). Validator \(O^*\) signed a commit for
-\(\operatorname{LC}(v,x)\), and later sent its authenticated view-\(r\)
-change. Monotone view participation in (P1) orders its view-\(v\) lock and
-commit before that view-\(r\) message: it cannot send a view-\(r\) change and
-subsequently return to commit in view \(v\). Its view-change message therefore
-reports \(\operatorname{LC}(v,x)\), or a later valid lock certificate. By
-minimality of \(r\), every raw prepared certificate underlying such a later
-reported lock certificate below view \(r\) carries \(x\). Hence \(O^*\)'s
-report carries \(x\).
-
-The justification \(J_r\) therefore cannot be certificate-free. It also
-cannot contain a conflicting highest lock certificate, because that
-certificate contains a conflicting raw prepared certificate in a view below
-\(r\), contradicting the minimality of \(r\). Rule (P4) consequently selects
-\(x\), so nonfaulty validators do not prepare the alleged conflicting value
-in view \(r\).
-Thus no higher conflicting prepared certificate exists, and (P2) excludes
-the alleged \(\operatorname{DC}(w,y)\).
-
-This induction is also the lock-transfer invariant for view change. Every
-valid \(q\)-message new-view justification after a decision contains a
-nonfaulty report from the decision's \(q-f\) commit-lock set, and its highest
-valid report carries the decided value.
-
-\textit{Liveness and certificate threshold.}
-From the first post-\textrm{GST} view whose pacemaker timeout is active,
-(A1) makes every failed-view timeout and every fixed protocol phase
-\(O(\Theta)\). Rule (P3) reaches a nonfaulty leader within at most \(f+1\)
-consecutive views. Since \(q\le n-f\), nonfaulty validators can
-supply all \(q\) new-view, prepare, prepared-certificate acceptance, and
-commit messages without Byzantine participation.
-
-Consider the valid \(q\)-message justification used by the successful new
-view. If it contains no lock certificate, (P4) selects a fresh value.
-Otherwise it selects its unique highest-view lock certificate; same-view
-uniqueness follows from the prepare-quorum overlap. Every nonfaulty validator
-may replace a local assembled-lock-certificate predecision lock with that
-valid selection, including a
-lock whose local commit set never reached a decision certificate. If a
-decision certificate exists, the \(q-f\) nonfaulty commit-lock set proved
-above intersects the \(q\)-message justification. Its report forces the
-selected lock certificate to carry the decided value, since the safety
-induction excludes a conflicting certificate. Thus at least \(q\) nonfaulty
-validators can support the selected proposal in either case, even when some
-of their orphan locks were omitted from the new-view messages.
-
-Rule (P5) executes the proposal, prepare, provisional acceptance,
-lock-certificate dissemination, commit, and decision-relay phases, so every
-nonfaulty observer finalises within \(O((f+1)\Theta)\) from that activation
-point. Eventual timeout activation yields eventual liveness, but the theorem
-does not bound its delay after \textrm{GST}.
-
-Finally, \(q\le n-f\) and \(2q\ge n+f+1\) imply
-\[
- 2(n-f)\ge n+f+1,
-\]
-hence \(n\ge3f+1\) (with the integer convention specified in (A6)).
-At \(n=3f+1\), \(q=2f+1\) attains both inequalities. This is a threshold
-statement for the declared certificate contract, not a universal resilience
-claim for every authenticated protocol model.
-
-\textit{Note on FLP.}
-Fischer, Lynch, Paterson~\cite{FLP85} is an impossibility result for
-fully asynchronous systems; it does not bear on achievability under
-partial synchrony (A1).
+\begin{proof}[Proof sketch]
+Two quorums share at least \(f+1\) members, so one nonfaulty member, which
+by (P1) voted once; this gives same-view safety. For cross-view safety the
+\(q-f\) nonfaulty committers of a decision recorded its lock, and they meet
+every later \(q\)-message justification in at least \(2q-n-f\ge1\) member.
+By induction on the least view with a conflicting prepared certificate, that
+member reports the decided value, so (P4) selects it and no conflicting
+certificate forms. Liveness follows from (P3), (P5) and \(q\le n-f\), which
+lets nonfaulty validators supply every quorum. The threshold follows from
+\(2(n-f)\ge n+f+1\). FLP~\cite{FLP85} concerns fully asynchronous systems
+and does not bear on achievability under (A1).
 \end{proof}
 
-\paragraph{Executable receipt and negative controls.}
-A finite executable check exhausts all certificate and new-view quorum pairs
-for \((n,f,q)=(1,0,1),(4,1,3),(6,1,4),(7,2,5)\); the third checks the
-general threshold with \(q<n-f\). It checks the certificate-overlap witness,
-independent prepare-signer, provisional-acceptor and committer quorums, the
-\(q-f\) lower bound on nonfaulty commit locks, their transfer into every
-new-view quorum, and the next-view lock transition against every candidate
-prepare quorum, including an omitted higher orphan lock, together with
-post-GST traces for every nonfaulty reference leader. Separate finite traces
-remove each load-bearing safety or liveness premise. The lock-free
-\(n=4,f=1,q=3\) trace decides \(x\) from \(\{B,N_1,N_2\}\) in view zero and
-\(y\ne x\) from \(\{B,N_2,N_3\}\) in view one while respecting
-one-value-per-validator in each view. The receipt is not a general
-protocol-model checker; the arbitrary-view induction is the proof above.
-
-Four validators can meet the strong connectivity assumption (A4) on a
-five-cell ring when one validator occupies two adjacent cells. No four
-individual cells meet it on the 20-, 80- or 320-cell federation: their
-induced graph, if connected, is a tree. The local completion service of the
-reciprocal seam law assumes faithful neighbour reports; Byzantine neighbours
-need the certificate and authentication contract of this
-appendix~\cite{ophmodel}.
+A finite executable check exhausts the certificate and new-view quorum
+pairs for \((n,f,q)=(1,0,1),(4,1,3),(6,1,4),(7,2,5)\), and separate traces
+remove each load-bearing premise; the lock-free trace with \(n=4\), \(f=1\),
+\(q=3\) decides two different values in views zero and one. The journals of
+the reciprocal seam law assume faithful neighbour reports; Byzantine
+neighbours need the certificate and authentication contract of this
+appendix.
 
 \subsection*{The Petz repair map}
 
