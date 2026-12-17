@@ -1,4 +1,4 @@
-# Foundations of Reciprocal Seam v5
+# Foundations of the reciprocal seam law
 
 [Scorecard](SCORECARD.md) · [Checks](foundations.py) · [Results](foundations.json) · [Consensus proof](Consensus.lean) · [Registered law](SPEC.md)
 
@@ -30,7 +30,7 @@ Each section states what observers record, what follows from it and what is open
 - Equal home readings give equal final journals in every order of service.
 - Every order of a pass that respects the sealed priority leaves the same stocks and receipts.
 
-The [engine](../reciprocal_seam/engine.py) reproduces the proved journal entry by entry on Levels 1 and 2 and gives one digest in four orders of service. Eight random orders of the pass leave the archived stocks on Levels 1 to 3. The priority itself belongs to the preparation, and one pass can leave strict pairs.
+The [engine](base/journal.py) reproduces the proved journal entry by entry on Levels 1 and 2 and gives one digest in four orders of service. Eight random orders of the pass leave the archived stocks on Levels 1 to 3. The priority itself belongs to the preparation, and one pass can leave strict pairs.
 
 ## Locality
 
@@ -44,13 +44,13 @@ The [engine](../reciprocal_seam/engine.py) reproduces the proved journal entry b
 
 ## Currents
 
-**FT-CURRENT.** The [exact certificate](../reciprocal_seam_v4/CHARTS.md) of the booked port service has twelve independent generators on a single stock, a positive trace form, closed commutators and all sixty proper rotations. V5 registers the same service. A stock delivered after a recorded tie keeps all [twelve directions](SPEC.md#cell).
+**FT-CURRENT.** The [exact certificate](CHARTS.md) of the booked port service has twelve independent generators on a single stock, a positive trace form, closed commutators and all sixty proper rotations. A stock delivered after a recorded tie keeps all [twelve directions](SPEC.md#cell).
 
 The archived trials show them. Level 202 holds 33,600,427 stock trials and 2,570,658 strict-pair trials over 157 pulse programs. Reversing one port pulse changes their clicks in twelve independent directions. The weakest stands 14.6 standard errors from zero. The twelve detectors between the triplet and the doublet stay at one half in every program, also for the 132 ordered pairs of ports. The clicks are seeded draws, so they test the archive and its reader against the registered service.
 
 The [finite theorem](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L184) turns these properties into the algebra su(3) + su(2) + u(1).
 
-**FT-GLOBAL.** On a stock the currents generate the [traceless block algebra](../reciprocal_seam_v4/CHARTS.md) of a triplet and a doublet. Its group is (SU(3) × SU(2) × U(1))/Z₆. [Lean](../../../Lean/Screen/Z6Descent.lean) computes the six-element kernel. Some closed routes of accepted contacts bring the cell back unturned and reverse the sign of the doublet, so the sixty rotations act through their double cover. Open: measurements of loops, flux and charged lines that select this quotient.
+**FT-GLOBAL.** On a stock the currents generate the [traceless block algebra](CHARTS.md) of a triplet and a doublet. Its group is (SU(3) × SU(2) × U(1))/Z₆. [Lean](../../../Lean/Screen/Z6Descent.lean) computes the six-element kernel. Some closed routes of accepted contacts bring the cell back unturned and reverse the sign of the doublet, so the sixty rotations act through their double cover. Open: measurements of loops, flux and charged lines that select this quotient.
 
 **FT-MATTER.** A single holds a triplet of charge 1/3 and a doublet of charges 0 and −1. A strict repair forms the doublet pair, and the registered delivery moves a single with its internal state. Open: spin, chirality and families, which need the reconstructed field.
 

@@ -1,14 +1,18 @@
-# Reciprocal Seam
+# The reciprocal seam law
 
-**The reference law of the executable model.** `python -m model` runs it. Each primary contact records both incoming loads. If two placements minimize the local squared load, a fair bit retained by the seam selects the placement. A required exchange moves the full stock and writes opposite electric changes at its two ends. One ordered pass can leave strict repairs available.
+**Layer 1 computes the laws.** The sphere is made of native observers. Each one is an echosahedron, an icosahedral cell with twelve ports, three of which lead to its neighbours. Native observers are not conscious and do not think. Each executes one fixed repair rule, the reciprocal seam law. Stable laws of physics, a consensus spacetime and its particle content come out of their agreement.
 
-[Specification](SPEC.md) · [Candidate](candidate.py) · [Scorecard](SCORECARD.md) · [Foundations](FOUNDATIONS.md) · [Candidate index](../CANDIDATE.md) · [Historic law v3](../reciprocal_seam/README.md) · [Historic law v4](../reciprocal_seam_v4/README.md)
+The rule fits in four sentences. Two neighbours compare the stocks they hold and both write down both numbers. A full cell and an empty one end with one unit each, and if they differ by one unit a fair bit kept in the seam between them decides who holds the extra one. The seam records how much charge crossed. Every cell keeps a journal, adds what its neighbours knew one round earlier and closes it when a round brings nothing new.
 
-## Production observations
+`python -m model` runs the law. This folder holds the rule, its checks, the records of the simulated spheres and the holographic reconstruction that observers make from them.
+
+[Specification](SPEC.md) · [Registration](candidate.py) · [Foundations](FOUNDATIONS.md) · [Charts](CHARTS.md) · [Scorecard](SCORECARD.md) · [Records](cloud/RESULTS.md) · [Holographic reconstruction](research/holography/README.md) · [OpenWave comparisons](openwave/README.md)
+
+## Recorded spheres
 
 [Run counts and SHA-256 digests](cloud/RESULTS.md) · [Replay and measurement guide](cloud/README.md) · [Simulation downloads](https://floatingpragma.ai/experiments/lss202-data.html?law=v5) · [Collider](https://ldc.floatingpragma.ai/v5/) · [Excitations](https://ldc.floatingpragma.ai/v5/catalogue.html)
 
-The campaign covers six whole spheres and the radius 13,952 cut of Level 202. The seven receivers can compare the initial home loads of the named origins in their exchange table. The primary pass writes its own history of exchanges and transfers. Use that history to compare repair laws. A journal that repeats the same initial readings under several laws cannot select one of them.
+The campaign covers six whole spheres and the radius 13,952 cut of Level 202. The seven receivers can compare the initial home loads of the named origins in their exchange table. The primary pass writes its own history of exchanges and transfers. Use that history to test the repair rule. The journals hold initial readings only, so they cannot select one rule among several.
 
 ## Holographic reconstruction
 
@@ -26,7 +30,7 @@ The surface replay recovers the recorded digests of all seven Level 202 journals
 
 ## Four complete spheres
 
-The [source archive and manifest digests](preparations.json) identify the preparations from `20261203-electric-seams-v1`, seed 2026120113. The [v5 replay](spheres.json) uses one primary pass and sharp electric shot zero under `20261216-recorded-seam-v5`. It reuses the enrollment, priorities and initial home loads. The terminal outcomes come from v5. Every owner, abstention and appointment outcome contributes. This is a small-sphere check separate from any Level 202 simulation.
+The [source archive and manifest digests](preparations.json) identify the preparations from `20261203-electric-seams-v1`, seed 2026120113. The [replay](spheres.json) uses one primary pass and sharp electric shot zero under `20261216-recorded-seam-v5`. It reuses the enrollment, priorities and initial home loads. Every owner, abstention and appointment outcome contributes. This is a small-sphere check separate from any Level 202 simulation.
 
 | Level | Homes | Enrolled offers | Strict writes | Odd totals | Strict pairs left | Grants, held + formed | All refusals | Electric change × 18 |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -52,16 +56,28 @@ The bounds use independent fair bits at fixed preparation. Visit terminal edges 
 
 ## Reproduction
 
-From the repository root with the [model dependencies](../../requirements.txt) installed, run
+From the repository root with the [model dependencies](../../../requirements.txt) installed, run
 
 ```sh
-python -m model run --law reciprocal_seam_v5
-python -m model run --law reciprocal_seam_v5 --level 1 --observer 0
-python -m model run --law reciprocal_seam_v5 --check
-python -m model evaluate --law reciprocal_seam_v5
+python -m model
+python -m model --level 1 --observer 0
+python -m model --full
+python -m model evaluate
 python -m pytest -q model/candidate_laws/reciprocal_seam_v5/test_instrument.py model/candidate_laws/reciprocal_seam_v5/test_spheres.py
 ```
 
 The default checks the [local instrument](checks.py), including 637 joint columns and 904,320 detector probabilities. The complete check also verifies [the four cohorts](spheres.py), the home journal digests and exact marginal calculations. Matrix comparisons use absolute tolerance 2 × 10⁻¹¹. Receipts round numerical predictions to eleven decimal places. The [LDC](https://github.com/muellerberndt/large-defect-collider) is the simulation source. Add `--collider DIR` to compare its level1 through level4 directories, each containing `rows.u8`, `visits.u8` and `electric.i8`. Add `--mounted` to authenticate the external preparation manifests. Both external comparisons are optional. The standard replay reads only repository files.
 
-The [scorecard](SCORECARD.md) covers the cell and seam tests, observer agreement, the slow band, all six gravity premises and all 31 [OpenWave comparisons in the reconstructed world](openwave/README.md). Empty cells have no assessment. The historic laws v3 and v4 and Interval Echo keep their own evidence. The OpenWave pin is Interval Echo.
+## Code
+
+| Place | Content |
+|---|---|
+| [dynamics.py](dynamics.py) | the write of one contact, a pass, and release after it |
+| [base/](base/__init__.py) | release on a tree, journals, booked service and tables, archived small spheres, calendars and range readings |
+| [checks.py](checks.py), [spheres.py](spheres.py), [marginals.py](marginals.py) | the local instrument, the four complete spheres and the exact probabilities over all placements |
+| [detector.py](detector.py), [charts.py](charts.py), [events.py](events.py), [foundations.py](foundations.py) | booked trials, chart certificate, public events and the checks behind [Foundations](FOUNDATIONS.md) |
+| [cloud/](cloud/README.md) | the producer and the manifests of the large runs |
+| [research/holography/](research/holography/README.md) | the reconstruction of space, time, entropy and gravity from the records |
+| [openwave/](openwave/README.md) | what observers in the reconstructed world measure, compared with the OpenWave criteria |
+
+The [scorecard](SCORECARD.md) grades the law on every property that OPH needs and names the open link of each row.
