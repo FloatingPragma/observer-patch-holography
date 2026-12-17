@@ -16,6 +16,12 @@ PATH = (790, 796, 785, 1106, 1118)
 FORK = PATH+(787,)
 BASE = 1597150000
 
+# Copy one binary answer. The idle control makes 30 settings in all.
+MARKS = ((2, 1), (3, 0), (3, 2), (3, 3), (3, 4), (5, 1), (5, 3), (5, 4),
+         (6, 2), (8, 3), (9, 2), (10, 2), (10, 3), (11, 4), (13, 2),
+         (14, 1), (14, 3), (14, 4), (17, 4), (18, 0), (18, 1), (18, 2),
+         (19, 2), (20, 1), (20, 2), (20, 3), (20, 4), (21, 0), (26, 3))
+
 
 def registrations():
     if (archive.stream.PIN != PIN or archive.BASE != BASE
@@ -70,7 +76,7 @@ def experiment():
                 initial_loads=[bytes.fromhex(rows[h][3])[0] for h in names],
                 terminal_loads=[bytes.fromhex(rows[h][3])[1] for h in names],
                 contacts=[[names.index(x), names.index(y)] for _, x, y in pairs],
-                probes=[origins[h] for h in FORK], path=path, fork=fork)
+                probes=[origins[h] for h in FORK], marks=MARKS, path=path, fork=fork)
 
 
 def enumerate_openings(data, case):

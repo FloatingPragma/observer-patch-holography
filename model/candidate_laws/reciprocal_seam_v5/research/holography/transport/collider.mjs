@@ -133,11 +133,64 @@ function monitor(entry, trial) {
   return answers;
 }
 
+const frames = views();
+const probes = [[1,2,-1],[-2,1,1],[1,1,3]];
+function impulses({name,word,fields}) {
+  const {edges,layers} = spec[name];
+  const sweep = history => layers.reduce((v,set) => layer(v,edges,set),history);
+  let start = [input(word,fields)];
+  for (let j=0; j<8; j++) start = sweep(start);
+  const first = question(input(word, fields));
+  function pair(profile, copied=false) {
+    return [-1,1].map(sign => {
+      const prep = start.map(t => {
+        const k = question(t), angle = sign*profile[k];
+        const [x,y] = t.z, a = Math.cos(angle), b = Math.sin(angle);
+        return {...t,tape:copied?[k]:[],z:[a*x-b*y,b*x+a*y]};
+      });
+      return probabilities(sweep(prep));
+    });
+  }
+  const local = word.map((_,j) => word.map((_,k) => j===k?Math.PI/2:0));
+  const gradients = [frames[0],frames[7]].map(points => probes.map(direction => {
+    const profile = word.map((_,j) => direction.reduce(
+      (s,v,k) => s+v*(points[j][k]-points[first][k])/256,0));
+    return pair(profile);
+  }));
+  return {local:local.map(x => pair(x)),marked:local.map(x => pair(x,true)),gradients};
+}
+
+// Choices are fixed before launch. The answer remains recorded in both arms.
+function readouts({name,word,fields}) {
+  const {edges,layers} = spec[name];
+  const prefix = [[input(word,fields)]];
+  const step = (u,j) => layer(u,edges,layers[j%layers.length]);
+  for (let j=0; j<28; j++) prefix.push(step(prefix[j],j));
+  function marked(cut,site,end) {
+    let u = prefix[cut].map(t => ({...t,tape:[question(t)===site]}));
+    for (let j=cut; j<end; j++) u = step(u,j);
+    return probabilities(u);
+  }
+  const readings = [probabilities(prefix[28]),...spec.marks.map(([t,h])=>marked(t,h,28))];
+  const front = [];
+  const seen = new Set([question(prefix[0][0])]);
+  for (let j=1; j<=8; j++) {
+    probabilities(prefix[j]).forEach((p,k) => {
+      if (p>1e-10 && !seen.has(k)) {
+        seen.add(k);
+        front.push([j,k,marked(j,k,j+3)]);
+      }
+    });
+  }
+  return {readings,front};
+}
+
 const output = [];
 for (const entry of groups.values()) {
   const {rates} = series(entry,false);
   const {rates:interrupted,mark} = series(entry,true);
   const histories = Array.from({length:64},(_,i) => monitor(entry,i));
-  output.push({...entry,rates,mark,interrupted,histories});
+  output.push({...entry,rates,mark,interrupted,histories,impulses:impulses(entry),...readouts(entry)});
 }
-console.log(JSON.stringify({manifest:world.pin,attempts:spec.attempts,views:views(),output}));
+console.log(JSON.stringify({manifest:world.pin,attempts:spec.attempts,views:frames,probes,
+                            marks:spec.marks,output}));
