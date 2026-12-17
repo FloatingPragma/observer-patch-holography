@@ -54,6 +54,6 @@ From RER run
 
 ```sh
 .venv/bin/python -B -W error -m model.candidate_laws.reciprocal_seam_v5.research.holography.common.settled.skystress.pressure
-.venv/bin/python -B -W error -m pytest -q -p no:cacheprovider model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/skystress
+.venv/bin/python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/skystress
 (cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/skystress/Ward.lean)
 ```

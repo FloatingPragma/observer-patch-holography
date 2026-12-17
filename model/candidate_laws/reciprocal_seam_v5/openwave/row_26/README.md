@@ -7,6 +7,8 @@ conditional prediction of the amount and a test of the source it would
 require. Three survey readings exclude **any fixed additive weight per
 primary trial** as the full mass of that proposed isolated source.
 
+**[Further clock at fixed admission](CLOCK.md).** Continuing the same paired-clock calibration from a proposed rim to one larger radius forces zero excess Schwarzschild mass on the static vacuum match, even with unknown background curvature. This tests that particular identification of the source and stations.
+
 ## 1 · The observation
 
 The [complete test][test] asks for “attractive 1/r² between masses, via the

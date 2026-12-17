@@ -2,6 +2,8 @@
 
 **The v5 records prove the first equality below. The physical capacity premise remains open.** This proof uses the quantitative OPH Einstein theorem. It does not require a direct measurement of gravitational acceleration.
 
+**[A concrete tangent bound](../sky/TANGENT.md).** On the same registered fork a different fixed reader has a quadratic slack for the angular Fisher area after subtraction of a measured blank offset. [That experiment](../sky/README.md) establishes a first variation for the specified records. It does not establish the absolute budget or proper-area hypotheses below for the D register.
+
 ## 2a · The measurement already in hand
 
 Use [fork 204](../journey/README.md#which-readings-belong-to-the-archive), v5 Level 202 shot 0. Let $p$ be the probability that the neutral signal is on BD. D distinguishes outside, B, D. On matched trials C records an AC flip with frequency $F=(1-p)/2$. The exterior has two possible completions outside and one for each inside answer. At the fair reference $p=1/2$,

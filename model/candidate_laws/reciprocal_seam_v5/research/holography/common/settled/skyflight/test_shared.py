@@ -5,9 +5,7 @@ from math import exp, sqrt
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam_v5.research.holography.common.settled.skyflight import (
-    shared as s,
-)
+from . import shared as s
 
 
 def test_single_history():

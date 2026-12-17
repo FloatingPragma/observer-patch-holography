@@ -67,6 +67,48 @@ theorem response {a τ k G g q w ρ x y z p xy xz b yz c n dn v dv ε : ℝ}
     rw [hf, quadOf_sub_smul, (probes_unit_future r).1, hρ, neg_mul_neg, mul_one]
     exact geometry r
 
+/-- Direct finite implication from the observer comparison to the OPH
+tensor residual. No pressure symmetry or de Sitter metric in this route.
+For every probe the independently calibrated bulk derivative and the
+geometry derivative must refer to that same centered receiver. The
+integrals I may differ and need only be nonzero. -/
+theorem fromRecords {g η Λ : ℝ} {K T : Mat 3}
+    {q r A t : Fin 10 → ℝ → ℝ} {I dt : Fin 10 → ℝ}
+    (hK : ∀ i j, K i j = K j i) (hT : ∀ i j, T i j = T j i)
+    (hη : η ≠ 0) (hI : ∀ i, I i ≠ 0)
+    (calibration : η*(4*Real.pi*g) = Real.log 2)
+    (fisher : ∀ i z, A i z = 4*Real.pi*g*q i z*(r i z)^2)
+    (echo : ∀ i z, t i z = q i z*(r i z)^2)
+    (dv : ∀ i, HasDerivAt (t i) (dt i) 0)
+    (source : ∀ i, HasDerivAt
+      (fun z => bulkEntropy (arm (side (t i z) (t i 0))))
+      (2*Real.pi*I i*quadOf T (probes i)) 0)
+    (survey : ∀ i, HasDerivAt (A i)
+      (-(I i)*(quadOf K (probes i)-Λ)) 0) :
+    ∀ i j, residual K T Λ η i j = 0 := by
+  have probesZero : ∀ i, |quadOf (residual K T Λ η) (probes i)| ≤ 0 := by
+    intro i
+    have fixed := stationarity (fisher i) (echo i) calibration (dv i)
+    have h := ((source i).add ((survey i).const_mul η)).unique fixed
+    rw [residual_charge]
+    have hz : quadOf K (probes i) - Λ - 2*Real.pi/η * quadOf T (probes i) = 0 := by
+      apply mul_left_cancel₀ (mul_ne_zero (hI i) hη)
+      calc
+        _ = I i * η * (quadOf K (probes i) - Λ) -
+            I i * ((2*Real.pi/η)*η) * quadOf T (probes i) := by ring
+        _ = _ := by rw [div_mul_cancel₀ _ hη]; linarith
+    rw [hz, abs_zero]
+  have sym : ∀ i j, residual K T Λ η i j = residual K T Λ η j i := by
+    intro i j
+    simp only [OPH.EinsteinBranch.Quantitative.residual, hK i j, hT i j, eta_symm i j]
+  intro i j
+  have h := tensor_bound _ sym 0 le_rfl probesZero i j
+  rw [mul_zero] at h
+  exact abs_nonpos_iff.mp h
+
+assert_no_sorry fromRecords
+#print axioms fromRecords
+
 assert_no_sorry response
 #print axioms response
 

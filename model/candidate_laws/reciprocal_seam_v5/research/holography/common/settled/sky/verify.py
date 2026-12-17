@@ -5,9 +5,11 @@ import tempfile
 from pathlib import Path
 
 from ...nesting.transfer.check import BRANCH, LEAN, PRELUDE, body
+from .verify_tangent import check_routing
 
 
 def run():
+    check_routing()
     text = "\n\n".join(
         [
             PRELUDE,
@@ -18,6 +20,8 @@ def run():
             body(Path(__file__).parent.parent / "skystress/Ward.lean"),
             body(Path(__file__).with_name("Sky.lean")),
             body(Path(__file__).with_name("Response.lean")),
+            body(Path(__file__).with_name("Tangent.lean")),
+            body(Path(__file__).with_name("Fixed.lean")),
         ]
     )
     with tempfile.TemporaryDirectory() as temp:

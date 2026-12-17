@@ -56,6 +56,6 @@ The onset control is decisive for scope. A first-round detection is possible thr
 ```sh
 d=model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/skyflight
 .venv/bin/python -B -W error -m model.candidate_laws.reciprocal_seam_v5.research.holography.common.settled.skyflight.flight
-.venv/bin/python -B -W error -m pytest -q -p no:cacheprovider "$d"
+.venv/bin/python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true "$d"
 (cd Lean && lake env lean -DwarningAsError=true "../$d/FirstDelivery.lean")
 ```

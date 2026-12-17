@@ -1,0 +1,106 @@
+{
+  "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "extract": "1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110",
+  "homes": [
+    1600534782,
+    1600534777,
+    1600534730,
+    1600534731,
+    1600534728,
+    1600534776
+  ],
+  "receiver": 1600534550,
+  "sha256": {
+    "sky/report.json": "36aaeca548396735b351aa966995c29797479d0bd6060f4b956eb11df15037b5",
+    "sky/tangent.json": "fa67d2f765dce153ea048fd9ee28974c0ec1f98aacc535901b417d48229ee711",
+    "sky/balls.json": "ada74d97bcfbcc1199621da79892b02134cb6de6370c4917cf2531af36d08c55",
+    "skycontrol/result.json": "33c7c1815735a0157251b4cffdca96d54b0c9d4284c63085ddb297def075c63d"
+  },
+  "clock_echo_q": 0.5002035051247453,
+  "held_q": 0.49995672702789307,
+  "simultaneous_failure_bound": 1e-06,
+  "sharp_variance": "1/4",
+  "readers": [
+    {
+      "bins": 5,
+      "trials": 33554432,
+      "mean": "2",
+      "variance": "1",
+      "ratio": "4",
+      "sample_variance": 0.9999999792110792,
+      "sample_ratio": 4.000000579473785,
+      "variance_lower": 0.9961053454625266
+    },
+    {
+      "bins": 19,
+      "trials": 33554432,
+      "mean": "117/32",
+      "variance": "1383/1024",
+      "ratio": "1383/256",
+      "sample_variance": 1.3503652898912213,
+      "sample_ratio": 5.401462054356738,
+      "variance_lower": 1.3440670520698719
+    }
+  ],
+  "cap": 0.45141622964513645,
+  "max_variance": 0.05094415309675764,
+  "fixed_volume_slope": 0.09686932133529219,
+  "five_live_and_marked": [
+    {
+      "blank_given_BD_AC": [
+        0.359375,
+        0.640625
+      ],
+      "contrast": 0.5625
+    },
+    {
+      "blank_given_BD_AC": [
+        0.671875,
+        0.671875
+      ],
+      "contrast": 0.0
+    }
+  ],
+  "nineteen": {
+    "means": [
+      "63/16",
+      "3",
+      "6"
+    ],
+    "between": "585/1024",
+    "private_variance": "399/512"
+  },
+  "width_three": [
+    {
+      "low": 3,
+      "bins": 17,
+      "mass": [
+        40,
+        12,
+        6,
+        6
+      ],
+      "variance": "999/1024"
+    },
+    {
+      "low": 3,
+      "bins": 19,
+      "mass": [
+        48,
+        0,
+        6,
+        10
+      ],
+      "variance": "1383/1024"
+    }
+  ],
+  "seventeen_control": {
+    "means": [
+      "63/16",
+      "3",
+      "6"
+    ],
+    "between": "585/1024",
+    "private_variance": "207/512"
+  }
+}

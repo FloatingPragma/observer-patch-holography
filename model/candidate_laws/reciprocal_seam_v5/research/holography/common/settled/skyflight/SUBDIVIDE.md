@@ -74,7 +74,7 @@ still requires independently matched propagation and clocks on those stations.
 From the RER root run
 
     .venv/bin/python -B -m model.candidate_laws.reciprocal_seam_v5.research.holography.common.settled.skyflight.subdivide
-    .venv/bin/python -B -m pytest -p no:cacheprovider model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/skyflight/test_subdivide.py
+    .venv/bin/python -B -m pytest -p no:cacheprovider -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/skyflight/test_subdivide.py
 
 ## A spatial comparison on separate copies
 

@@ -8,6 +8,8 @@ The evidence is one recorded primary pass of Reciprocal Seam v5, job `20261216-v
 
 ## Entropy and the measured volume response
 
+**[Angular area and the Einstein test](common/settled/sky/README.md).** One fixed receiver gives an exact first-order balance between entropy and measured angular area. The [clock and optical comparisons](common/settled/sky/METRIC.md) give a static de Sitter interpretation for the specified calibrations. The [moving-source control](common/settled/skystress/SORTER.md) leaves physical strain and stress open. See [the tensor implication](common/settled/sky/STATIONARITY.md).
+
 **[Minimal Einstein implication](common/settled/relay/CAPACITY.md).** The measured exterior count cancels the [monitored entropy differential](common/settled/journey/README.md). Independent saturation of the proper-area budget at the reference would establish stationarity. The [unmarked detector control](common/settled/journey/QUANTUM.md) separates current from pulse action on the same fork.
 
 **From a measured source to a gravity test.** [The finite first law](common/settled/firstlaw/README.md) holds on the primary fork. [One monitored history](common/settled/returns/README.md) supplies the flat ball weight. A [fixed-volume comparison](common/settled/returns/AREA.md) leaves the three transverse areas independently free with identical radial readings. The [two-radius prediction](common/settled/returns/CURVED.md) could distinguish a flat reference from a trial de Sitter one without fitting the area scale. [Evidence and replay](common/settled/README.md).
