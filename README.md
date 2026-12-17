@@ -23,7 +23,7 @@ language observers use to describe those facts.
 OPH turns that idea into a program you can run. The whole story has five parts.
 
 <p align="center">
-  <img src="assets/oph-argument.png" alt="The argument in eight pictures. Two observers compare loads and even them out. Any order of work leaves one answer. A journal that has heard k rounds of news is a ball. Every cell gives the same twelve answers. The patch reads as a smooth field. The patch holds a third direction. All observers share one order of events. A full boundary that takes in more entropy means curved space.">
+  <img src="assets/oph-argument.png" alt="The argument in eight pictures. Two cells compare loads and even them out. Any order of work leaves one answer. A journal that has heard k rounds of news is a ball. Every cell gives the same twelve answers. The patch reads as a smooth field. The patch holds a third direction. All observers share one order of events. A full boundary that takes in more entropy means curved space.">
 </p>
 
 ### 1. The machine: layer 1 computes the laws
