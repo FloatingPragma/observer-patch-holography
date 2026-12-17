@@ -1,5 +1,7 @@
 # Which record changes the sign at the neutral centre?
 
+[An electric threshold and two colour checks predict five signs](../row_13/fragment_floor.md) · [What four projected views can separate](../row_13/projected_split.md)
+
 [Can the same clock price both excitations?](LINE_CLOCKS.md) · [Cost of opening a gap](../row_13/gap_channel.md)
 
 [Start with zero mean charge at every holder](UNIFORM.md) · [Delayed end test](../baryons/END_WATCH.md)

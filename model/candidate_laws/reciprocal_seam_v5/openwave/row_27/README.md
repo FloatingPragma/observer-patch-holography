@@ -1,5 +1,13 @@
 # OW-27 · One signal, its direction and a clock
 
+[Three clocks and a fourth prediction](three_clocks.md). A pair can miss a nonzero mass. Within the static exterior hypothesis T, H and Y separate that mass from a uniform term.
+
+[Where the seven receivers place H and Y](probe_geometry.md). The 28 views agree on the ratio of the distances from C. Equal displacements elsewhere can take different numbers of contacts.
+
+[Where a classical comparison fails](blind_wait.md) · [Two indistinguishable starts](early_alias.md) · [Four measurements predict the later waits](../row_26/HELD_PHASE.md) · [Which comparisons the waiting curves contain](wait_operator.md)
+
+[Two arrivals recover relative bearing](paired_axes.md) · [A direct interaction changes the waiting curve](material_rate.md) · [Two angular clocks](angular_ticks.md) · [When a clock repeats the ruler](../row_26/RECORD_CLOCK.md)
+
 [Which clock reading would a static vacuum require?](relay_lapse.md) · [Compare ordered signs at neighbouring stations](tally_gradient.md)
 
 [Which end saw the return?](TWO_PORT.md) · [One early route record](first_arm.md) · [Clock and bearing predictions from an exterior total](exterior_clocks.md)

@@ -1,5 +1,7 @@
 # Does the price on a charged link affect another encounter?
 
+[Three contact modes](cut_modes.md) · [A two-charge interaction](site_free.md) · [A check on the boundary contribution](site_gate.md) · [A phase measurement at the same entrance](site_phase.md)
+
 [Recover both phases from two moving tags](feedback.md) · [Predict a third return on another guide](reverse_step.md)
 
 **2a · Two terminal charge frequencies at F− predict a comparison by observer 0.**

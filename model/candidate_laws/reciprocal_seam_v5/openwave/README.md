@@ -29,6 +29,8 @@ The forecasts are ✅ for 04 on its stated scope and ⚠️ for 13, 14 and 30.
 
 ## What the same observers can distinguish
 
+[Three colour pairs in four views](row_13/projected_split.md) · [Interaction at fixed exterior](action/site_free.md) · [The sender withholds the route](row_26/UNTAGGED.md) · [Two bearings and a clock](row_27/paired_axes.md)
+
 * **04, 13–15.** [Visit 103](row_04/PAIR_INTERRUPTIONS.md) tests hidden
   copies on the closed pairs. On a separate ten-home release,
   [five holders](row_13/gap_channel.md) identify a separated channel.
