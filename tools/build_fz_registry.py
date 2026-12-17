@@ -3255,9 +3255,9 @@ def render(register: dict, rows: list[dict], bitcoin_upgrades: dict | None = Non
     lines.append("## Executable model and exposed-data correspondence")
     lines.append("")
     lines.append(
-        "The main candidate law of the executable model, the [reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md),"
+        "The reference law of the executable model, the [reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md),"
         " repairs sharp loads on the fixed spherical federation and lets every observer"
-        " renew a journal from its neighbours' previous versions; every accepted schedule"
+        " renew a journal from its neighbours' previous versions; every order of service"
         " gives each observer the same complete journal. Its results are finite"
         " mathematical and software results"
         " under a declared law, declared calibrations and declared preparations,"

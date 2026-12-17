@@ -1,14 +1,14 @@
-# Reciprocal Seam v5
+# Reciprocal Seam
 
-**Lead research candidate.** Each primary contact records both incoming loads. If two placements minimize the local squared load, a fair bit retained by the seam selects the placement. A required exchange moves the full stock and writes opposite electric changes at its two ends. One ordered pass can leave strict repairs available.
+**The reference law of the executable model.** `python -m model` runs it. Each primary contact records both incoming loads. If two placements minimize the local squared load, a fair bit retained by the seam selects the placement. A required exchange moves the full stock and writes opposite electric changes at its two ends. One ordered pass can leave strict repairs available.
 
-[Specification](SPEC.md) · [Candidate](candidate.py) · [Scorecard](SCORECARD.md) · [Foundations](FOUNDATIONS.md) · [Candidate index](../CANDIDATE.md) · [Active reference v3](../reciprocal_seam/README.md) · [Comparison v4](../reciprocal_seam_v4/README.md)
+[Specification](SPEC.md) · [Candidate](candidate.py) · [Scorecard](SCORECARD.md) · [Foundations](FOUNDATIONS.md) · [Candidate index](../CANDIDATE.md) · [Historic law v3](../reciprocal_seam/README.md) · [Historic law v4](../reciprocal_seam_v4/README.md)
 
 ## Production observations
 
 [Run counts and SHA-256 digests](cloud/RESULTS.md) · [Replay and measurement guide](cloud/README.md) · [Simulation downloads](https://floatingpragma.ai/experiments/lss202-data.html?law=v5) · [Collider](https://ldc.floatingpragma.ai/v5/) · [Excitations](https://ldc.floatingpragma.ai/v5/catalogue.html)
 
-The campaign covers six whole spheres and the radius 13,952 cut of Level 202. The seven receivers can compare the initial home loads of the named origins in their exchange table. The new primary pass writes its own history of exchanges and transfers. Use that history to compare repair laws. A journal that repeats the same initial readings under several laws cannot select one of them.
+The campaign covers six whole spheres and the radius 13,952 cut of Level 202. The seven receivers can compare the initial home loads of the named origins in their exchange table. The primary pass writes its own history of exchanges and transfers. Use that history to compare repair laws. A journal that repeats the same initial readings under several laws cannot select one of them.
 
 ## Holographic reconstruction
 
@@ -64,4 +64,4 @@ python -m pytest -q model/candidate_laws/reciprocal_seam_v5/test_instrument.py m
 
 The default checks the [local instrument](checks.py), including 637 joint columns and 904,320 detector probabilities. The complete check also verifies [the four cohorts](spheres.py), the home journal digests and exact marginal calculations. Matrix comparisons use absolute tolerance 2 × 10⁻¹¹. Receipts round numerical predictions to eleven decimal places. The [LDC](https://github.com/muellerberndt/large-defect-collider) is the simulation source. Add `--collider DIR` to compare its level1 through level4 directories, each containing `rows.u8`, `visits.u8` and `electric.i8`. Add `--mounted` to authenticate the external preparation manifests. Both external comparisons are optional. The standard replay reads only repository files.
 
-The [scorecard](SCORECARD.md) covers the cell and seam tests, observer agreement, the slow band, all six gravity premises and all 31 [OpenWave comparisons in the reconstructed world](openwave/README.md). Empty cells have no assessment. The reference, v4 and Interval Echo retain their own evidence. The OpenWave pin is unchanged.
+The [scorecard](SCORECARD.md) covers the cell and seam tests, observer agreement, the slow band, all six gravity premises and all 31 [OpenWave comparisons in the reconstructed world](openwave/README.md). Empty cells have no assessment. The historic laws v3 and v4 and Interval Echo keep their own evidence. The OpenWave pin is Interval Echo.

@@ -16,7 +16,7 @@ If you are new to OPH, the strongest starting material lives outside this
 directory. The [technical paper](https://philpapers.org/rec/MUEFOC)
 states the primary technical account. The [OPH textbooks](https://learn.floatingpragma.ai/) work through
 the basic derivations with the math taught along the way. The
-[interactive simulation](https://simulation.floatingpragma.io/) renders real
+[interactive simulation](https://floatingpragma.ai/oph/simulation) renders real
 run data from declared candidate models.
 
 ## Layout
@@ -54,7 +54,7 @@ run data from declared candidate models.
 
 - **First encounter:** the [technical paper](https://philpapers.org/rec/MUEFOC),
   [textbooks](https://learn.floatingpragma.ai/), and the
-  [simulation](https://simulation.floatingpragma.io/) above, then the
+  [simulation](https://floatingpragma.ai/oph/simulation) above, then the
   repository [README](../README.md), the [basis](BASIS.md) and the
   [paper set](PAPER_SET.md).
 - **Technical verification:** use the [claim registry](../claims/claim_registry.yaml),
@@ -108,17 +108,15 @@ shared [scorecard template](../model/evaluation/SCORECARD.md) states the criteri
 for the correct native repair law: it runs on the fixed federation and fulfils
 the premises of the finite theorems together. [CANDIDATE.md](../model/candidate_laws/CANDIDATE.md)
 links each law’s scorecard. Run `python -m model evaluate` for a comparison.
-The main candidate is
-[Reciprocal Seam](../model/candidate_laws/reciprocal_seam/README.md) v3, with its
-[specification](../model/candidate_laws/reciprocal_seam/SPEC.md). The experimental candidate
-[Interval Echo](../model/candidate_laws/interval_echo/README.md) has its
-[specification](../model/candidate_laws/interval_echo/SPEC.md); its seam interaction is the reference candidate
-[A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md), with its
-[specification](../model/candidate_laws/contrast_memory_spherical_v1/SPEC.md)
-and [binding theorem](../model/candidate_laws/contrast_memory_spherical_v1/PROOF.md);
+The reference law is
+[the reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md), with its
+[specification](../model/candidate_laws/reciprocal_seam_v5/SPEC.md). The comparison laws include
+[Interval Echo](../model/candidate_laws/interval_echo/README.md) and the reference binding
+[A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md) with its
+[binding theorem](../model/candidate_laws/contrast_memory_spherical_v1/PROOF.md);
 the [executable-model paper](../paper/executable_observer_construction.pdf)
 gives the full account, and the [observables register](registers/OBSERVABLES.json)
-records what the candidates reproduce. The state of the simulation is no
+records what the laws reproduce. The state of the simulation is no
 physical space: every test compares distributions of admissible observer
 records with what observers in our world record.
 
@@ -180,7 +178,7 @@ Standard Model multiplet.
 
 ## Evidence, Data And Writing Policies
 
-- [OPH simulation archives](research/LSS202_DATA.md) gives simulation cards, observer record formats, and retrieval commands for the Mamenas–Visser, Interval Echo and historical datasets.
+- [OPH simulation archives](research/LSS202_DATA.md) gives simulation cards, observer record formats, and retrieval commands for the reciprocal seam law and the comparison datasets.
 - [Interval Echo dressed-charge recoil](../model/candidate_laws/interval_echo/openwave/row_11_spectrum/broad_recoil/README.md#retrieve-and-inspect-the-records) gives the protocol, private S3 records and replay for the prepared-guide sweep.
 - [Hadron Data Policy](policies/HADRON.md) defines provenance and promotion rules for the hadronic pipeline.
 - [Writing Style Guide](policies/STYLE_GUIDE.md) defines the project’s reader-facing prose conventions.

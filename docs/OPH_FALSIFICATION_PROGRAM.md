@@ -4,8 +4,8 @@ For a theorem-backed prediction, specify which measured outcome would refute its
 
 The [executable-model hypothesis](OPH_EXECUTABLE_HYPOTHESIS.md) states the
 target: the agreed records of the observers of the
-[reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md), the
-main candidate native repair law, reproduce the observable physics of our
+[reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md), the
+reference repair law of the model, reproduce the observable physics of our
 Universe. Its tests compare distributions of admissible observer records with
 what observers in our world record; a difference between microscopic state
 encodings is no failure of the model. The broad obstruction search #1078 is
@@ -30,7 +30,7 @@ explicit revision and preserves the original verdict.
 The eligible sources are:
 
 - the finite quotient-consensus theorems in
-  [*Reality as a Consensus Protocol*](../paper/reality_as_consensus_protocol.pdf);
+  [*Reality as a Consensus Protocol: The Fixed-Point Computation That Implements Physics*](../paper/reality_as_consensus_protocol.pdf);
 - the D1--D5 gravity claims in the
   [spacetime and Einstein paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
   and the D7--D9 claims in the
@@ -39,10 +39,10 @@ The eligible sources are:
   claims in
   [*Particles from Observer Consistency: Defect Classes, Statistics and the Excitations of the Reciprocal Seam Law*](../paper/deriving_the_particle_zoo_from_observer_consistency.pdf);
 - the finite carrier and screen-sieve theorems in
-  [*Twelve-Port Icosahedral Carriers and Native Seam Repair*](../paper/screen_microphysics_and_observer_synchronization.pdf);
+  [*Twelve-Port Icosahedral Carriers and Native Seam Repair: The Carrier Layer of Observer Patch Holography*](../paper/screen_microphysics_and_observer_synchronization.pdf);
 - the journal and current theorems of the executable model in
   [*An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure*](../paper/executable_observer_construction.pdf),
-  with the law in [model/candidate_laws/reciprocal_seam/](../model/candidate_laws/reciprocal_seam/README.md);
+  with the law in [model/candidate_laws/reciprocal_seam_v5/](../model/candidate_laws/reciprocal_seam_v5/README.md);
 - the substrate-neutral
   [normal-form](../extra/observable_normal_forms.pdf) and
   [finite-event-algebra](../extra/machine_checked_finite_event_algebras.pdf)

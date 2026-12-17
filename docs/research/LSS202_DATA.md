@@ -6,7 +6,8 @@ prepared experiments carry their own source and readout.
 
 | Repair law | Sphere and coverage | Observers | Available records | Access |
 | --- | --- | ---: | --- | --- |
-| Reciprocal Seam, electric seams | Levels 1–4, 8, 10, 13, Level 15 patch, and three Level 202 slices | Every reporting owner at three native cuts | Material, sharp electric transfers, journal histories by coverage and a separately clocked Level 202 face chart | [Ten run manifests](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/catalogue.json) · [API](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3) |
+| Reciprocal seam law | Levels 1–4, 8 and 10, whole spheres, and the radius 13,952 cut of Level 202 | 292,008,385 reporting owners on the cut | One recorded primary pass: loads, tie placements, strict repairs, signed electric changes, terminal detector dispositions and seven Level 202 receiver journals | [Campaign](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/campaign.json) · [Simulation data](https://floatingpragma.ai/experiments/lss202-data.html?law=v5) · [Details](#the-reciprocal-seam-law) |
+| Reciprocal Seam v3 (historic law), electric seams | Levels 1–4, 8, 10, 13, Level 15 patch, and three Level 202 slices | Every reporting owner at three native cuts | Material, sharp electric transfers, journal histories by coverage and a separately clocked Level 202 face chart | [Ten run manifests](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/catalogue.json) · [API](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3) |
 | Interval Echo, strict sharp repair | Level 13, whole sphere | 1,342,177,280 | Complete histories through settlement at round 96 | [Public query and download](#interval-echo-strict-repair-on-level-13) |
 | Interval Echo, strict sharp repair | Level 202, LSS slice | 10,003,960 | Per-observer histories through round 1,000. Last repair at round 81. | [Private S3](#interval-echo-strict-repair-on-level-202) |
 | Interval Echo, streamed run | Level 11, whole sphere | 83,886,080 | Aggregate census over 12,287 services | [Private S3](#interval-echo-level-11-streamed-census) |
@@ -19,13 +20,28 @@ sphere. Observer counts in the table refer to the recorded core for a slice
 and the entire sphere for a whole-sphere run. Private S3 requires authorized
 AWS credentials.
 
+## The reciprocal seam law
+
+The release `20261216-recorded-seam-v5`, campaign `20261216-v5-r13952-02`, measures one ordered primary pass of the [reciprocal seam law](../../model/candidate_laws/reciprocal_seam_v5/README.md). Levels 1, 2, 3, 4, 8 and 10 are whole spheres with seed 2026120113. The large sample is the radius 13,952 cut of Level 202 with 96 extra rings, seed 2026120202, sharp shot 0. Observer 0 is the receiver at native key offset 1,597,151,118; its first written home record is time zero for observer 0 alone.
+
+| Field | Run specification |
+| --- | --- |
+| Law | Both ends of every mutually enrolled contact record the two incoming loads. A fair bit kept in the private seam places an odd total, a double beside a vacancy is repaired strictly into the weak doublet pair, and every outcome writes its signed electric change. [Specification](../../model/candidate_laws/reciprocal_seam_v5/SPEC.md) |
+| Coverage | 292,008,385 reporting owners on the Level 202 cut. Seven named receivers on the cut keep their journals to their own last exact versions, 1,594,628,602 entries with 152,773,440 shared origins. |
+| Observer records | Per-owner visits with incoming and outgoing loads, both signed currents and appointment references; formation groups; terminal detector dispositions; receiver histories and the comparisons among the seven receivers. |
+| Archive | Seven run manifests with 164 measurement files and 43,404,634,353 bytes before manifests. Campaign SHA-256 `444802462d61062fa3ce4969997db5b008208a4d37e0c8d08a8825509cea250b`; Level 202 manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. |
+
+[Campaign](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/campaign.json) · [Receiver histories](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/level202-r13952/journals/histories.json) · [Counts and digests](../../model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md) · [Replay and measurement guide](../../model/candidate_laws/reciprocal_seam_v5/cloud/README.md) · [Holographic World](https://ldc.floatingpragma.ai/v5/?mode=world)
+
+Local receipt versions and visit depths do not supply calibrated duration, spatial range or curvature. Neither a dependency depth nor a pass measures elapsed proper time.
+
 <!-- reciprocal-seam-v3-recordings:start -->
 <a id="reciprocal-seam-v3-recordings"></a>
 <a id="joined-law"></a>
 
-## Reciprocal Seam electric recordings
+## Reciprocal Seam v3 electric recordings
 
-An observer reads signed electric transfer at each repaired seam. Reading it from the neighbour reverses that sign. A quiet repair leaves the reading unchanged. On a balanced reference the changes sum to enclosed charge. A booked exchange and its inverse are read on a matched idle cohort. The formation collar records the orientation of the initial double. [Electric law](../../model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams) · [Run register](../../model/candidate_laws/reciprocal_seam/RUNS.md)
+These records belong to the historic v3 law. An observer reads signed electric transfer at each repaired seam. Reading it from the neighbour reverses that sign. A quiet repair leaves the reading unchanged. On a balanced reference the changes sum to enclosed charge. A booked exchange and its inverse are read on a matched idle cohort. The formation collar records the orientation of the initial double. [Electric law](../../model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams) · [Run register](../../model/candidate_laws/reciprocal_seam/RUNS.md)
 
 The Level 13 sphere has material and electric records at all 1,342,177,280 native owners. The Level 202 radius-3,000 slice has 13,504,501 reporting owners, a deep central journal and a separate 3,000-step experiment on a declared face chart. The additional radius-7,904 slice has its own authenticated material and journal receipt. [Large-slice register](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/supplementary.json). Consult each run's receipt for its coverage and measurements. [Queryable run list](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3) · [Release catalogue](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/catalogue.json) · [Field chart and controls](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/level202-r3000/face-field/manifest.json)
 

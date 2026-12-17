@@ -9,36 +9,48 @@ maps with public data.
 ## What observers of the executable model record
 
 The [executable model](../model/README.md) runs the
-[reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md) on
-complete spheres through level 13, with 1,342,177,280 observers, and on
-regions of the level-202 sphere of up to 93,721,681 observers.
+[reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md) on
+complete spheres of levels 1, 2, 3, 4, 8 and 10 and on a cut of the
+level-202 sphere with 292,008,385 reporting observers.
 
 - **One public history.** Every order of service gives each observer the
-  same journal. Observer 0 of the level-13 sphere seals its journal at the
-  version registered before the run.
-- **A shared spacetime.** The central receiver of the level-202 slice and
-  three neighbours piece together 379 events, and one smooth, curved
-  3+1-dimensional vacuum spacetime reproduces every pair comparison and all
-  32 elapsed intervals on their calibrated clocks.
-- **Clocks.** A cell clock calibrated on level 10 predicts the held-out clock
-  counts of the level-202 region, and a rate off by 0.1 percent fails.
+  same journal and the same pass, a theorem checked in Lean. Each journal is
+  the contact ball about its observer.
+- **A three-dimensional view from the screen.** Seven named receivers of the
+  level-202 cut recover all seven of their journals, 1,594,628,602 entries,
+  from comparisons on the surface alone. Each keeps one count and three
+  relative coordinates, and the positions allowed at each count are nested
+  balls about that receiver. On the declared screen field, two surface
+  channels of the patch generate the 3+1-dimensional field inside a ball
+  bounded by a two-sphere.
+- **Causal order and de Sitter.** With the direct answers withheld, the
+  order of 86,527 receiver events returns in full. It admits a static and an
+  expanding de Sitter chart and needs three spatial dimensions in the stated
+  chart class. Under three stated calibrations of slice, optical distance and
+  lapse, the readings on prepared continuations of one fork are exactly the
+  static de Sitter patch about the observer.
+- **Clocks.** Each observer's clock is its own count of records. Observer 0's
+  first home record is time zero for observer 0 alone.
 - **Forces and charge.** The twelve port currents close on
-  su(3) ⊕ su(2) ⊕ u(1). Charge moves in whole units, and observers around a
-  closed loop read −1 while a charged unit is inside and 0 once it has left.
-- **Quantum readings.** A declared reader of a freshly formed pair obeys the
-  Born and Lüders rules exactly, and detectors that read the two units alone
-  find opposite signs in all 784 comparisons on one axis.
-- **Gravity.** With a saturated entropy and area budget, ten observers
-  determine the Einstein equation; a declared material of clock pairs
-  supplies the inputs, and an independent light beam measures the focusing
-  they predict.
+  su(3) ⊕ su(2) ⊕ u(1), and on one unit they generate
+  (SU(3) × SU(2) × U(1))/Z₆. Every exchange keeps a local Gauss balance
+  between the charge an observer holds and the flux on its seams. On 352
+  complete pairs of unlike charges, one observer's charge reading tells a
+  free exchange from a once-copied order at arbitrarily late visits.
+- **Gravity.** On one fork the records obey a finite first law exactly, the
+  reconstructed ball loses boundary area at equal volume as weight moves
+  inward, and a receiver's entropy plus a calibrated area term has zero first
+  variation. The finite Einstein tower turns such balances, read in ten
+  frames, into Einstein's equation.
 
 The [flagship synthesis](../flagship/from_observer_consensus_to_standard_physics.pdf)
 states each result with its premises, and the
-[experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-publishes the runs with checksums. Results on the reference and experimental
-laws, among them the binding theorem of the contrast-memory seam and the cage
-clock of the scalar channel, stand in the
+[Holographic World](https://ldc.floatingpragma.ai/v5/?mode=world) of the
+Collider shows the receivers, their order and the stored experiments.
+[Holographic reconstruction](../model/candidate_laws/reciprocal_seam_v5/research/holography/README.md) ·
+[Campaign counts and digests](../model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md). The comparison laws,
+among them the binding theorem of the contrast-memory seam and the cage clock
+of the scalar channel, stand in the
 [candidate table](../model/candidate_laws/CANDIDATE.md) with their scorecards.
 
 The target is agreement between observers' measurement statistics and their
@@ -49,20 +61,20 @@ microscopic state encodings is no failure of the model. The flagship's propositi
 specified radial interval, hyperbolic evolution and preparation. For a
 fixed finite set of admissible readouts over bounded wave times, it gives a
 smooth static 3+1D free-scalar description to any prescribed accuracy, up to
-source and clock errors. Recovering those inputs from the main law remains open. A comparison with a laboratory record requires
+source and clock errors. Recovering those inputs from the reference law is work in progress. A comparison with a laboratory record requires
 identifying the same preparation, intervention and readout in the model and
 the experiment before comparing their probabilities.
 
 ## What the model has to supply next
 
-The remaining links are experiments on the law's own records: a weighed
-stress on one source of its matter with a measured proper-area or tidal
-response to weighed energy, a regional observable map of sufficient rank for
-the 3+1-dimensional field, a two-valued spatial record at fixed charge, and
-the identification of the screen with the observers' horizon. The
+The remaining links are experiments on the law's own records: the two
+surface channels of the field reconstruction measured on one patch, a proper
+ruler and clock compared at two radii of the fork ball, one two-way light
+comparison that fixes the separation of two receivers, a survey of proper
+area on the fork with the stress of the same source in ten frames, and the
+identification of the screen with the observers' horizon. The
 identification of each Standard Model particle is work in progress
-([Standard Model table](https://ldc.floatingpragma.ai/standard-model.html),
-[v4 table](https://ldc.floatingpragma.ai/v4/standard-model.html)).
+([Standard Model table](https://ldc.floatingpragma.ai/v5/standard-model.html)).
 No laboratory dataset is compared with the model's records.
 
 ## Comparisons of the theory with public data

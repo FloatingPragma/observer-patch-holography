@@ -12,15 +12,14 @@ of them. No observer sees the whole, and nothing stands outside. What the networ
 that history contains the observers who work out how the network is built.
 
 This folder holds that network as a program. Its hardware is fixed: the spherical echosahedral federation. Its
-software is a candidate for the native repair law, the simple local rule by which neighbouring observers settle
-their disagreements. Finding the correct law is the open problem of the project. The shared template covers
+software is a repair law, the simple local rule by which neighbouring observers settle their disagreements. The
+reference law is the reciprocal seam law. Earlier versions of it, Interval Echo, Mamenas–Visser, frame transport,
+contrast memory and the scalar channel are comparison laws with their own folders. The shared template covers
 the axioms and finite theorem premises on one process, the patch-clock and field experiments, the 31 OpenWave
 phenomena and the Standard Model particle inventory. Each law's scorecard records its assessment on those
 criteria. [Scorecard template](evaluation/SCORECARD.md) · [Candidate scorecards](candidate_laws/CANDIDATE.md)
 
-[Reciprocal Seam v5](candidate_laws/reciprocal_seam_v5/README.md) is the lead research candidate. Both ends record incoming loads. A private fair bit selects the placement on an odd total. Run `python -m model run --law reciprocal_seam_v5 --check` for the registered comparisons.
-
-The default executable runs [Reciprocal Seam v3](candidate_laws/reciprocal_seam/README.md), the active reference. Each triangular cell of the sphere hosts one observer with twelve ports and three gateways. Where an enrolled gateway joins a double and a vacancy, a strict repair leaves two single loads and records the signed electric transfer on the shared seam. The collar records the entering double. A joint measurement of the weak labels and the seam gives the singlet correlations. On a charge-balanced preparation, enclosing observers recover the charge from the sum of their outward seam readings. Each observer renews a journal from its neighbours' previous versions and seals it at the first comparison that adds nothing, and every accepted schedule gives the same journals. On the complete level-10 sphere of 20,971,520 observers, observer 0 seals at version 6,144. [Specification](candidate_laws/reciprocal_seam/SPEC.md) · [Simulations and records](candidate_laws/reciprocal_seam/RUNS.md)
+The default executable runs [the reciprocal seam law](candidate_laws/reciprocal_seam_v5/README.md). Each triangular cell of the sphere hosts one observer with twelve ports and three gateways. On every contact that both ends enroll, the two observers record both incoming loads. Equal loads stay. A one-unit difference is placed by a fair bit kept in the private seam. A two-unit difference is repaired strictly into the weak doublet pair, one neutral and one negative unit. Every outcome writes the electric change E′ = E + q(u) − q(a) on the seam, and a whole exchange moves the stock with its charge, keeping a local Gauss balance. Each observer renews a journal from its neighbours' previous versions and seals it after an empty update. Every order of service gives the same journals and the same pass. On the Level 202 cut of 292,008,385 owners, seven named receivers share 152,773,440 origins over 1,594,628,602 journal entries. [Specification](candidate_laws/reciprocal_seam_v5/SPEC.md) · [Campaign and replay guide](candidate_laws/reciprocal_seam_v5/cloud/README.md) · [Holographic World](https://ldc.floatingpragma.ai/v5/?mode=world)
 
 ## Cosmological carrier and calibrated postdictions
 
@@ -64,50 +63,39 @@ Evidence prepared for an OpenWave row, and every filing to OpenWave, follows the
 
 ```sh
 pip install -r model/requirements-tests.txt
-python -m model                                # Reciprocal Seam on 320 observers, checked against the stored run
-python -m model --full                         # recompute the stored complete spheres of levels 1 to 4
-python -m model run --law reciprocal_seam --observer 3  # one observer's material record and sealed journal
-python -m model run --law interval_echo --full # Interval Echo on 20, 80 and 320 cells: reunion cohorts, patch records, port currents
-python -m model run --law scalar_channel       # another candidate
-python -m model run --law interval_echo --clock-trip 8 8   # five-bit clock, local hands and shared reunion
-python -m model list                           # the candidates and their roles
-python -m model evaluate                       # every candidate against the requirements
-python -m model evaluate --criterion G2        # evidence for one criterion across the candidates
+python -m model                                # the reciprocal seam law: local instrument checked against the stored readings
+python -m model --full                         # add the four complete spheres of levels 1 to 4
+python -m model run --law reciprocal_seam_v5 --level 1 --observer 0  # the home journal of observer 0
+python -m model run --law interval_echo --full # the Interval Echo comparison law on 20, 80 and 320 cells
+python -m model run --law scalar_channel       # the scalar-channel comparison law
+python -m model list                           # the laws and their roles
+python -m model evaluate                       # every law against the requirements
+python -m model evaluate --criterion G2        # evidence for one criterion across the laws
 python -m model carrier                        # the checks of the fixed carrier
 python -m pytest -q model                      # every test
 ```
 
-## What the candidates show
+## What the reciprocal seam law shows
 
-| Observable | What the observers read | Candidate | Register row |
-| --- | --- | --- | --- |
-| Agreed histories | Every observer's journal reaches the same sealed history under every accepted schedule. Eight dispatch orders on 320 observers give one journal of 7,540 productive updates and 320 seals. | [Reciprocal Seam](candidate_laws/reciprocal_seam/experiments/causal_order/VERSIONED_REPAIR.md) | |
-| Twelve current directions | The twelve port generators span su(3) ⊕ su(2) ⊕ u(1) on the five-level code. A compensated matter-only comparison on any one registered chart has rank ten. Keeping the 120 charts distinct gives calibration rank twelve across their combined records. The measured sphere rank has its own sampling bound. | [Reciprocal Seam](candidate_laws/reciprocal_seam/FINDINGS.md) | |
-| Weak-pair phase | At each strict birth orientation the connected pair-and-flux detector reads opposite X, Y and Z signs with probability one. The reduced matter-only comparison has opposite-reading probabilities 1/2, 1/2 and 1 on those axes. | [Reciprocal Seam](candidate_laws/reciprocal_seam/DEFECT_CATALOGUE.md) | |
-| A clock in every cell | Matched cosine and sine arrivals on the complete level-10 sphere give 1.381997 and 1.381940 for the gap (5 − √5)/2 = 1.381966 of two cell modes. | [Reciprocal Seam](candidate_laws/reciprocal_seam/CLOCKS.md) | |
-| A clock carried by a patch | Both owners read a travelling nine-bit elapsed word and a home word on the same signed seam at reunion. The patch derives each handoff interval from its own repair record. | [Interval Echo](candidate_laws/interval_echo/SPEC.md) | finite guided comparison |
-| Particle stability | A signed reading from five local queries on a two-tip spectroscopy guide persists at every fresh first read. All 32 simulated launches have projector weight above 0.9999994989 after the numerical allowance. The signed detector clicks with one eighth of that weight. Changing one physical tip during flight lowers every signed return below 0.515 at exposure 37. | [Interval Echo spectroscopy preparation](candidate_laws/interval_echo/openwave/review_packets/row_04/spectroscopy_release/METHOD_NOTE.md) | `ow-04-particle-stability`, Partial on the submitted pair |
-| A clock inside an object | After a pulse the seam record of a cage swings at one line with no drive. An observer reads the line at 4.8990 of its own reference and reads the level difference of the two modes separately at the same value. | scalar channel | `ow-03-de-broglie-clock`, partial on a prepared clock |
-| Emission of a light daughter | A lower parent and remote absorber tag the same low mode on powered 23- and 45-dimer guides. A separate signed read detects both charges before absorption. The direct absorber accepts only balanced charge. | [Interval Echo decay guide](candidate_laws/interval_echo/openwave/row_09_neutral/critical_emission/cycle_energy/README.md) | `ow-09-neutrinos`, light tagged mode |
-| Neutral massive material | A released polar reversal has native rest cost 39.91317. At time 64 another owner detects the upper dimer in 81.03–81.12% of starts versus 0.47–0.60% on the unreversed host. | [Interval Echo polar rings](experiments/material_inertia/pair_spectrum/neutral_guide/polar_ring/README.md) | `ow-19-dark-matter-candidate`, internal host charge |
-| Waves of an object | Two measured couplings and independently read wavelengths predict 22 finite-lattice frequencies on three board sizes within 0.000575 clock units. | [Interval Echo prepared strands](candidate_laws/interval_echo/openwave/submission/row_30_confirmation/README.md) | `ow-30-klein-gordon`, one-dimensional dispersion |
-| What a reading leaves | Asking "is a pair there?" and asking "where is it?" give the same first answer and different later records. | contrast-memory reference | |
+| Observable | What the observers read | Evidence |
+| --- | --- | --- |
+| Agreed histories | Every order of service gives the same journals and the same pass. Each journal seals after an empty update. | [Consensus proof](candidate_laws/reciprocal_seam_v5/Consensus.lean) |
+| Journals are contact balls | Each observer's journal holds exactly the homes within a given number of contacts of it. | [Receipt shells](../Lean/Geometry/ObserverReceiptShells.lean) |
+| Journals from the surface | Comparisons on the surface alone recover all seven Level 202 journals. Five exterior rings recover every first version and supplier slot of the shared origins. | [Surface reconstruction](candidate_laws/reciprocal_seam_v5/research/holography/receivers/SURFACE.md) |
+| A view from inside | Each receiver keeps one count and three relative coordinates. An exact change of observer returns every count, and the positions allowed at each count are nested balls about that receiver. Four coordinates are the minimum for one fixed norm. | [Observer coordinates](candidate_laws/reciprocal_seam_v5/research/holography/receivers/README.md) |
+| Causal order | With the direct answers masked, the order of 86,527 events returns in full. It admits a static and an expanding de Sitter chart, and in the stated class of charts it needs three spatial dimensions. | [Diamonds](candidate_laws/reciprocal_seam_v5/research/holography/diamonds/README.md) |
+| De Sitter patch | Under three stated calibrations of ruler, distance and clock, the readings on prepared continuations of one fork take the form of the static de Sitter patch. | [Angular area and clocks](candidate_laws/reciprocal_seam_v5/research/holography/common/settled/sky/README.md) |
+| Twelve currents | The twelve port currents close on su(3) ⊕ su(2) ⊕ u(1), and on one unit they generate (SU(3) × SU(2) × U(1))/Z₆. Reversing one port pulse changes the archived clicks in twelve independent directions. | [Foundations](candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents) |
+| Paired charges | On 352 complete pairs of unlike charges, one observer's charge reading tells a free exchange from a once-copied order at arbitrarily late visits. | [Paired charges](candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md) |
+| Finite first law | On one fork the entropy of a neutral arrival and the count of exterior completions balance exactly to first order, and the record ceiling holds. | [First law](candidate_laws/reciprocal_seam_v5/research/holography/common/settled/firstlaw/README.md) |
 
-The last column names the row of the [observables register](../docs/registers/OBSERVABLES.json). Each result
-is a statement about one construction, with everything its makers supplied listed beside it. Interval Echo shares the reference candidate’s seam operator and adds a patch clock. The scalar channel acts on a different state space. Each candidate has its own premise evaluation.
-
-On the 20-cell Interval Echo federation, a patch in cell zero records whether
-two initially separated loads reach the same seam and whether they return
-after free release. Conditional on a positive first reading, 17 bookings
-give simultaneous 99% lower bounds of eight positive gap frequencies and
-36.72% of the prepared state's weight outside any two energy levels. A
-single particle species can occupy many such levels.
-[Public return records and all-size operator bound](experiments/interval_echo_encounter/README.md#how-many-frequencies-can-one-patch-measure)
+The last column links the evidence for each row. Each result is a statement about one construction, with everything its makers supplied listed beside it. Each comparison law has its own premise evaluation in its folder.
 
 ## Supplied, and open
 
-Supplied by the makers of the construction, and listed with every result: the preparation probabilities, enrollment,
-ballots, detector calibration and clock exposures of the main candidate, the couplings `κ` of Interval Echo and `m` of
-the scalar channel; emitters, pulses and their strengths; the reference registers, guides, gate selection, service cadence, readers and
-apparatus of the experiments. Open, and work in progress: the premises the scorecard lists as open, a law that
-fulfils them together, and the particle census of a frozen law.
+Supplied by the makers of the construction, and listed with every result: the preparation probabilities, enrollment
+and ballots, the declared charge table, the electric supply on tie writes, detector calibration and the
+calibrations of ruler, distance and clock; emitters, pulses and their strengths; the reference registers, guides,
+readers and apparatus of the experiments. Open, and work in progress: the two surface channels and a proper ruler
+and clock on the law's own histories, the survey of proper area with the stress of the same source, and the
+premises the scorecard lists as open.

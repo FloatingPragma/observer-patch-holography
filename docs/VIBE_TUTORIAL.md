@@ -229,7 +229,8 @@ Goal: raise the status of rows in the OPH register
 and document the evidence in the scorecard and research directory of the tested law.
 Aim to close one
 OpenWave criterion together with OPH premises that many observables wait on.
-Work on the main candidate law, Reciprocal Seam, on the fixed carrier. Use as
+Work on the reference law, the reciprocal seam law
+(model/candidate_laws/reciprocal_seam_v5), on the fixed carrier. Use as
 many parallel workers as the work allows, each in its own git worktree, and
 move OPH along as efficiently as you can.
 

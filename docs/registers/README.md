@@ -13,7 +13,7 @@ OPH tracks progress in two places with two different questions.
 | Shown at | The scorecard in the repository | [status.floatingpragma.ai](https://status.floatingpragma.ai/) |
 
 The scorecard grades laws. The ledger grades the program: it combines the finite theorems, the papers
-and the executable results of the main candidate (Interval Echo) into one status per observable. A
+and the executable results of the laws on the fixed carrier into one status per observable. A
 scorecard result enters the ledger as evidence through the `model` links of the rows it supports.
 
 ## The ledger
@@ -58,7 +58,7 @@ Judging a premise:
 - The `what` of a premise states the assumption and stays fixed when evidence arrives. The status reports
   how much of the `statement` is shown. `what` and `why` never describe an experiment or its outcome; the
   evidence goes in the links.
-- A `derivable` premise is Demonstrated when the law of the main candidate produces the `statement` as
+- A `derivable` premise is Demonstrated when the reference law produces the `statement` as
   written. A result that holds on a supplied apparatus, routing, schedule, cadence or preparation is
   Partial, and so is a finite instance of a general statement.
 - A `declared` premise is Demonstrated when the construction declares the choice and the executable

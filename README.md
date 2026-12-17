@@ -33,12 +33,13 @@ Our Universe is that sphere split 202 times: 20 × 4²⁰² ≈ 8.3 × 10¹²² 
 That size is fixed, and a remarkable amount of physics follows from it.
 
 The observers follow one local rule, the
-[reciprocal seam law](model/candidate_laws/reciprocal_seam/README.md). Each
+[reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md). Each
 holds zero, one or two units of material. When a full cell meets an empty
-neighbour, they split the difference, one unit each, and the seam between them
-remembers how much electric charge crossed. Every observer also keeps a
-journal, copying what its neighbours knew one round earlier, and closes it when
-a round brings nothing new.
+neighbour, they split the difference, one unit each. When two neighbours differ
+by one unit, a fair coin kept in the seam between them decides which side holds
+the extra unit. The seam also remembers how much electric charge crossed. Every
+observer keeps a journal, copying what its neighbours knew one round earlier,
+and closes it when a round brings nothing new.
 
 ## The hypothesis
 
@@ -77,88 +78,106 @@ lies in our own future. The [basis](docs/BASIS.md) states the hypothesis in full
   at redshift 0.63. Not every survey agrees: the DESI fit wants a vacuum 4.3
   standard deviations stronger, and the distance ladder a faster expansion.
   [Constants and comparisons](cosmology/README.md)
-- **We ran a whole universe, and a piece of ours.** On a complete sphere of
-  1.34 billion observers the law ran to the very end: every possible repair
-  happened, and observer 0 heard from 1,338,637,097 others before closing its
-  journal at exactly the version predicted before the run. On the level-202
-  sphere, our Universe's own, the largest simulated region holds 93.7 million
-  observers, and its central observer collects 91,149,110 distinct records in
-  its first 7,904 rounds, exactly what it would collect on the full sphere.
-  [Observer histories](https://floatingpragma.ai/experiments/reciprocal-seam-history.html)
+- **Observers rebuild a three-dimensional world from a two-dimensional
+  screen.** Each observer's journal is exactly the patch of the screen within
+  a given number of contacts of it, a theorem checked in Lean. From comparisons
+  on the surface alone, seven named observers of the level-202 sphere recover
+  all seven of their journals, 1,594,628,602 entries. Each keeps one count of
+  its own and three relative coordinates, an exact change of observer returns
+  all 1,069,414,080 of their counts, and the positions allowed at each count
+  form nested balls about that observer. On the declared screen field, the data
+  on a patch form a 2+1-dimensional quantum field, and two of its surface
+  channels generate the full 3+1-dimensional field inside a ball bounded by a
+  two-sphere. In prepared continuations on the same sphere, and under three
+  stated calibrations of ruler, distance and clock, the observers' readings are
+  exactly the static de Sitter patch about the observer. The remaining link is
+  a measurement of those two surface channels, and of a proper ruler and clock,
+  on the law's own histories.
+  [Holographic reconstruction](model/candidate_laws/reciprocal_seam_v5/research/holography/README.md) ·
+  [Holographic World](https://ldc.floatingpragma.ai/v5/?mode=world)
 - **Everyone ends up with the same history.** Whatever order the repairs and
   comparisons happen in, every observer ends with the same public record. That
-  is a theorem, and eight different orders on 320 observers give byte-identical
-  journals. The completed records also obey the rules of quantum measurement:
-  the Born rule and Tsirelson's bound on Bell correlations. A declared reader
-  of a freshly formed pair obeys the Born and Lüders rules exactly.
-  [Consensus paper](paper/reality_as_consensus_protocol.pdf)
-- **Space and time come out of the records.** Each observer's clock counts
-  its own records, and no clock belongs to the universe as a whole. The
-  journals fix one shared order of events, and like every finite order it fits
-  a smooth, curved spacetime with three dimensions of space and one of time
-  that keeps every observer's quantum predictions intact, so spacetime and
-  quantum mechanics are two descriptions of the same records. Every cell also
-  carries a material clock, and one calibrated on a sphere of 21 million
-  observers predicts every held-out clock count in the level-202 region, while
-  a rate off by 0.1% fails.
+  is a theorem checked in Lean for every finite set of observers, and eight
+  random service orders leave the archived loads on the small spheres
+  unchanged. The completed records obey the rules of quantum measurement: each
+  record is local, disjoint observers cannot signal to each other, and
+  probabilities add over disjoint events. The law supplies the quantum state
+  and the trace rule.
+  [Consensus paper](paper/reality_as_consensus_protocol.pdf) ·
+  [Foundations](model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md)
+- **Space and time come out of the records.** Each observer's clock counts its
+  own records, and no clock belongs to the universe as a whole: observer 0's
+  first home record is time zero for observer 0 alone. The journals fix one
+  shared order of events. With the direct answers withheld, the order of 86,527
+  events of seven observers comes back in full. It fits a static chart and an
+  expanding de Sitter chart equally, and in the stated class of charts it needs
+  three dimensions of space. The journals' own counts grow like a surface, as
+  storage on a two-dimensional screen should, and the three-dimensional world
+  is the observers' holographic reading of that storage.
   [Observers and records](paper/observers_are_all_you_need.pdf) ·
-  [Spacetime and Einstein dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
+  [Spacetime and Einstein dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
+  [Causal order in the Collider](https://ldc.floatingpragma.ai/v5/?mode=world&view=order)
 - **The Standard Model lives in every cell.** The twelve ports of each cell
   carry twelve currents that close on exactly su(3) ⊕ su(2) ⊕ u(1), the algebra
-  of the strong, weak and electromagnetic forces. In the largest level-202 run,
-  observers recorded 3,668,264 complete repair footprints in 68 classes and
-  40,172,245 single units carrying a quark-like charge of +⅓, and a prepared
-  colour pair reads +⅔ at its receiving perimeter (+0.67715 ± 0.02075 on a
-  fresh meter).
-  [Excitation catalogues](https://ldc.floatingpragma.ai/reciprocal-seam-particle-catalogue.html#excitation-classes) ·
-  [Standard Model candidates](https://ldc.floatingpragma.ai/standard-model.html)
-- **Charge you can count from the outside.** Every seam carries an electric
-  flux, and every repair keeps Gauss's law. In the level-202 region, observers
-  around a closed loop read −1 while a charged unit is inside and 0 once it has
-  left. [Electric seams](model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams)
-- **Particles that hold together.** A repair leaves two single units with a
-  joint weak and electric correlation. Read together with their seam, they
-  give opposite signs on all three axes, a proof shows that every later
-  ordinary contact preserves this. In the largest level-202 run, detectors that
-  read the two units alone find opposite signs in all 784 comparisons on one
-  axis and about half the time on the other two, just as the law predicts. Mass, too, has a sharp
-  meaning here: the energy an excitation holds above empty space, which
-  observers can weigh by a push and its recoil.
-  [Particle stability experiment](model/candidate_laws/reciprocal_seam/openwave/row_04/README.md)
-- **Gravity from entropy.** The records live on a two-dimensional screen. When
-  the entropy of a region and the area that observers survey around it fill
-  one budget, a region that gains entropy has to wrap the same volume in less
-  area. Less area around the same volume is curvature,
-  and ten observers turn it into Einstein's equation. Extend the simulated law
-  by a mass, and two readers at different depths count the same number of
-  ticks yet gather different phases, so gravity shows up as a phase per tick.
+  of the strong, weak and electromagnetic forces. On one unit of material they
+  generate the group (SU(3) × SU(2) × U(1))/Z₆. In the level-202 records,
+  reversing one port pulse changes the detector clicks in twelve independent
+  directions, the weakest 14.58 standard errors from zero. Each single unit
+  carries a declared colour triplet of charge +⅓ and a weak doublet of charges
+  0 and −1, and every exchange keeps a local Gauss balance between the charge an
+  observer holds and the flux on its seams. Under a supplied charge scale,
+  observers recover the charge classes −1, 0 and +⅓ from how the reconstructed
+  field responds to a change of occupancy.
+  [Twelve currents](model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents) ·
+  [Standard Model table](https://ldc.floatingpragma.ai/v5/standard-model.html)
+- **Charges that stay paired.** On every one of 352 complete pairs of unlike
+  charges in the level-202 records, the first observer's own charge reading
+  tells a free exchange apart from a once-copied order at arbitrarily late
+  visits. The implication is proved in Lean and checked on fresh copies of each
+  archived pair. The partner observer dates the same signal from its own charge
+  rates.
+  [Paired-charge experiment](model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md) ·
+  [Replay](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge)
+- **Gravity from entropy.** The information in an observer's reconstructed
+  ball has to fit on its boundary. On a fork of the level-202 sphere this
+  budget balances exactly to first order: one observer's entropy of where a
+  neutral charge arrives rises by ln 2 per unit of probability moved to one
+  arm, and a second observer's count of the exterior completions falls by the
+  same amount, an instance of the finite first law checked in Lean. In prepared
+  continuations of the same fork, the reconstructed ball loses boundary area at
+  equal volume as the weight shifts, and a receiver's entropy plus a calibrated
+  area term has zero first variation. Less area around the same volume is
+  curvature, and the finite Einstein tower turns such balances, read on small
+  balls in ten frames, into Einstein's equation with Newton's constant set by
+  the area calibration. The remaining link is a survey of proper area and a
+  reading of the stress of the same source on the same fork.
   [Gravity from records](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
-  [Phase per tick](https://ldc.floatingpragma.ai/evidence.html#E21)
+  [Entropy and area](model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/README.md)
 
-## Current research focus
+## Research focus
 
-We investigate how different repair rules shape the quantum fields and
-spacetime geometries that observers reconstruct from their shared records.
-
-- **[Reciprocal Seam (v3)](model/candidate_laws/reciprocal_seam/README.md) is the active reference** described in the papers and on the project websites.
-- **[Reciprocal Seam v5](model/candidate_laws/reciprocal_seam_v5/README.md) is the lead research candidate.** Each tie records a fair placement and both ends measure the electric transfer. The [v4 comparison](model/candidate_laws/reciprocal_seam_v4/README.md) tests the effect of keeping the original placement during primary repair.
+The executable model runs the
+[reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md), the
+reference law of the papers and the project websites. Earlier versions of the
+reciprocal seam law, Interval Echo, Mamenas–Visser and frame transport stay in
+the repository as comparison laws.
 
 The research has three goals.
 
-1. **Finding the correct unifying repair law.** One local rule, followed by
-   every observer, has to produce everything the observers record: a shared
-   history, the rules of quantum measurement, the forces of the Standard Model
-   and gravity. We test each repair rule against the same requirements in
-   the [candidate scorecards](model/candidate_laws/CANDIDATE.md).
+1. **Closing the theorem chain on one law.** One local rule, followed by every
+   observer, has to produce everything the observers record: a shared history,
+   the rules of quantum measurement, the forces of the Standard Model and
+   gravity. The [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
+   tests the reciprocal seam law against those requirements, and the
+   [candidate table](model/candidate_laws/CANDIDATE.md) applies the same tests
+   to the comparison laws.
 2. **Identifying the Standard Model particles.** Observers inside the program
    reconstruct effective quantum fields from their shared records. The task is
    to find the electron, the quarks, the photon and the rest of the Standard
    Model among the excitations of those fields, by what observers measure on
    them, such as charge, colour and spin. The
-   [Standard Model table](https://ldc.floatingpragma.ai/standard-model.html)
-   gives the status of each particle, and the
-   [v4 table](https://ldc.floatingpragma.ai/v4/standard-model.html) its status
-   in the v4 comparison.
+   [Standard Model table](https://ldc.floatingpragma.ai/v5/standard-model.html)
+   gives the status of each particle.
 3. **Assessing the 31 OpenWave criteria.**
    [OpenWave](https://github.com/openwave-labs/openwave) is an open-source
    physics simulator that runs candidate models of fundamental physics side by
@@ -167,30 +186,32 @@ The research has three goals.
    light, gravity and cosmic acceleration. OPH has a column in its comparison
    table, scored by the OpenWave maintainers. Our
    [self-assessment](https://floatingpragma.ai/experiments/reciprocal-seam-openwave.html)
-   grades every criterion on Reciprocal Seam v3 and links the experiment
+   grades every criterion on the reciprocal seam law and links the experiment
    behind each grade.
 
 Every run is public with checksums in the
 [experiment atlas](https://floatingpragma.ai/experiments/reciprocal-seam.html),
-and the [Large Defect Collider](https://ldc.floatingpragma.ai/), the main
-simulator, replays the level-202 region and the recorded experiments.
+and the [Large Defect Collider](https://ldc.floatingpragma.ai/v5/?mode=world),
+the main simulator, shows the Holographic World of the level-202 records and
+replays the recorded experiments.
 
 ## Try it
 
 From the repository root, with Python 3.11 or newer:
 
 ```sh
-python3 -m model                          # the law against its stored results
-python3 -m model --full                   # recompute the stored complete spheres
-python3 -m model evaluate                 # every candidate against the requirements
+python3 -m model                          # the reciprocal seam law against its stored readings
+python3 -m model --full                   # add the four complete small spheres
+python3 -m model evaluate                 # every law against the requirements
 ```
 
-New experiments run in the
+Experiments run in the
 [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider),
 the main simulator of this project. Its player replays recorded experiments,
-including the causal set of an observer's records, and its readers run
-headless. Earlier simulators are deprecated. The archived simulation data
-remain [available for download](https://floatingpragma.ai/experiments/lss202-data.html).
+including the causal order of the observers' records, and its readers run
+headless. Other simulators in this repository are deprecated. The archived
+simulation data are
+[available for download](https://floatingpragma.ai/experiments/lss202-data.html?law=v5).
 
 The [model guide](model/README.md) explains the layout, and the
 [reproduction guide](REPRODUCE.md) runs the full verification suite from a

@@ -97,8 +97,8 @@ physical interpretation are supplied.
 The [executable-model hypothesis](OPH_EXECUTABLE_HYPOTHESIS.md) is the first
 part of the [main hypothesis](BASIS.md#the-main-hypothesis) on a specified
 law. It tests the
-[reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md), the
-main candidate native repair law, which must supply the observations used to
+[reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md), the
+reference repair law of the model, which must supply the observations used to
 identify particles, clocks, geometry and gravity. Its creator supplies the
 architecture before execution. The
 [flagship synthesis](../flagship/from_observer_consensus_to_standard_physics.pdf)

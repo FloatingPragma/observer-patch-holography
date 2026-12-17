@@ -1,6 +1,6 @@
 # What the coherent tie rule changes
 
-**[Reciprocal Seam (v3)](../../reciprocal_seam/README.md) is the active reference. [Reciprocal Seam v5](../../reciprocal_seam_v5/README.md) is the lead research candidate.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
+**[The reciprocal seam law](../../reciprocal_seam_v5/README.md) is the active reference. Reciprocal Seam v4 is a historic law.** Each experiment below names its own preparation and operation. The [registered v4 exchange](../SPEC.md) and reference data are unchanged.
 
 ## Which charge readings survive a change of apparatus?
 

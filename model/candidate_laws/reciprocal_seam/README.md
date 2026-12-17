@@ -1,8 +1,10 @@
-# Reciprocal Seam
+# Reciprocal Seam v3
+
+**Historic law.** [The reciprocal seam law](../reciprocal_seam_v5/README.md) is the reference law of the executable model. This folder keeps the v3 evidence; run it with `python -m model run --law reciprocal_seam`.
 
 For the gravity source, two guards pool their records and a third observer checks their prediction against the charge at its boundary contact. The reconstruction-error change gives an exact signed modular charge. The finite gravity theorem, proper-area controls, independent releases and comparisons with galaxy curves are collected in the [observer gravity experiment](openwave/experiments/shared_source_closure/GRAVITY_CHAIN.md).
 
-Reciprocal Seam (v3) is the active reference for the executable model, papers and websites. [Reciprocal Seam v5](../reciprocal_seam_v5/README.md) is the lead research candidate. `python -m model` runs v3 on the registered 320-observer sphere and checks the result against the stored run. On a completed material preparation, each observer repeatedly compares the previous agreed versions available at its enrolled gateways, records the readings it gains and makes that version available to its neighbours. A final empty comparison seals the observer's journal. [Exact law](SPEC.md) · [Simulations and records](RUNS.md) · [Scorecard](SCORECARD.md)
+`python -m model run --law reciprocal_seam` runs v3 on the registered 320-observer sphere and checks the result against the stored run. On a completed material preparation, each observer repeatedly compares the previous agreed versions available at its enrolled gateways, records the readings it gains and makes that version available to its neighbours. A final empty comparison seals the observer's journal. [Exact law](SPEC.md) · [Simulations and records](RUNS.md) · [Scorecard](SCORECARD.md)
 
 Material repair and electric current share the same local write. Two endpoints read opposite signs on the common seam. On a charge-balanced Level 202 preparation, the two chosen enclosing cuts agree on the unit charge and a third cut records its exit. A connected measurement on a formed weak pair and its seam recovers the opposite signs on all three weak axes. [Electric seams](SPEC.md#electric-seams) · [Boundary replay](openwave/row_01/closed_cut/NATIVE_READOUT.md) · [Joint phase replay](openwave/row_04/flux_phase.py)
 
@@ -12,4 +14,4 @@ On the complete small spheres, with the [declared construction](SPEC.md#declared
 
 An electric archive row identifies the sharp initial and settled charges, each shared primary transfer, and any booked idle exchange and its inverse. Material detector settings use matched preparations. Keeping the compensating seam in the phase comparison gives opposite signs on the X, Y and Z axes. On a freshly formed pair, dropping the seam gives probabilities 1/2, 1/2 and 1 respectively. [Native law](SPEC.md#electric-seams) · [Connected phase comparison](openwave/row_04/flux_phase.py)
 
-Use [`openwave/`](openwave/README.md) for work by row, comparison constructions and any result on HOLD. A research receipt there is separate from an audited publication package. Reciprocal Seam is the candidate for the repin effort. The last recorded public M10 pin is Interval Echo. [Row programme](openwave/ROW_PROGRAM.md)
+Use [`openwave/`](openwave/README.md) for work by row, comparison constructions and any result on HOLD. A research receipt there is separate from an audited publication package. The last recorded public M10 pin is Interval Echo. [Row programme](openwave/ROW_PROGRAM.md)

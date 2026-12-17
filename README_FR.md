@@ -5,13 +5,12 @@
 <p align="center">
   <img src="assets/oph-schematic.png" alt="Schéma de la holographie des parcelles d’observateur. À gauche : l’écran holographique est la sphère de niveau 202, d’une capacité d’environ 4,86 × 10¹²² bits, avec un observateur primitif dans chaque cellule icosaédrique, qui lit, enregistre et agit. Des parcelles d’observateur qui se recouvrent s’accordent sur des registres partagés, qui deviennent des faits partagés. À droite : la vue subjective de l’observateur P sur sa propre horloge modulaire. Chaque top ajoute une couche de rapports qui atteignent P, et lues géométriquement, ces couches forment une boule qui croît à partir du référentiel de P. P mesure les distances par des allers-retours chronométrés sur son horloge et les directions par la direction d’arrivée. L’observateur Q garde sa propre horloge, et P et Q s’accordent là où ils peuvent comparer leurs registres. P ajuste à ce qu’il enregistre deux descriptions effectives subjectives : un champ quantique continu en 3+1 dimensions, dont les états dans un espace de Hilbert donnent les probabilités des registres de détecteur de P, et un espace-temps courbe en 3+1 dimensions, où la gravitation est la façon dont distances, directions et comptes de tops se décalent près d’une source." width="100%">
 </p>
-<p align="center"><b><a href="https://philpapers.org/rec/MUEFOC">Article de synthèse</a> · <a href="https://doi.org/10.5281/zenodo.24191882">Ensemble des articles</a> · <a href="https://oph-book.floatingpragma.ai/">Livre</a> · <a href="https://floatingpragma.ai/faq/">FAQ sur la réalité (en anglais)</a> · <a href="https://notebook.google.com/notebook/d5249760-6ce8-44a0-927b-ccf90402711a">Carnet</a> · <a href="https://floatingpragma.ai/oph/simulation">Simulation</a> · <a href="Lean/">Bibliothèque Lean</a> · <a href="REPRODUCE.md">Reproduire</a></b></p>
+<p align="center"><b><a href="https://philpapers.org/rec/MUEFOC">Article de synthèse</a> · <a href="https://doi.org/10.5281/zenodo.24191882">Ensemble des articles</a> · <a href="https://oph-book.floatingpragma.ai/">Livre</a> · <a href="https://floatingpragma.ai/faq/">FAQ sur la réalité (en anglais)</a> · <a href="https://notebook.google.com/notebook/d5249760-6ce8-44a0-927b-ccf90402711a">Carnet</a> · <a href="https://floatingpragma.ai/oph/simulation">Simulation</a></b></p>
 
 <p align="center">
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/ci.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
-
 
 ## L’idée
 
@@ -37,12 +36,14 @@ chaque triangle. Notre Univers est cette sphère divisée 202 fois :
 remarquable de physique en découle.
 
 Les observateurs suivent une seule règle locale, la
-[loi de la couture réciproque](model/candidate_laws/reciprocal_seam/README.md).
+[loi de la couture réciproque](model/candidate_laws/reciprocal_seam_v5/README.md).
 Chacun porte zéro, une ou deux unités de matière. Quand une cellule pleine
-rencontre un voisin vide, ils partagent la différence, une unité chacun, et la
-couture entre eux retient la charge électrique qui l’a traversée. Chaque
-observateur tient aussi un journal : il copie ce que ses voisins savaient un
-tour plus tôt et le ferme quand un tour n’apporte rien de nouveau.
+rencontre un voisin vide, ils partagent la différence, une unité chacun. Quand
+deux voisins diffèrent d’une unité, une pièce équitable gardée dans la couture
+qui les sépare décide quel côté garde l’unité en trop. La couture retient aussi
+la charge électrique qui l’a traversée. Chaque observateur tient un journal : il
+copie ce que ses voisins savaient un tour plus tôt et le ferme quand un tour
+n’apporte rien de nouveau.
 
 ## L’hypothèse
 
@@ -86,96 +87,117 @@ dans notre propre avenir. La [base](docs/BASIS.md) énonce l’hypothèse en ent
   campagnes ne sont pas d’accord : l’ajustement DESI veut un vide plus fort de
   4,3 écarts types, et l’échelle des distances une expansion plus rapide.
   [Constantes et comparaisons](cosmology/README.md)
-- **Nous avons fait tourner tout un univers, et un morceau du nôtre.** Sur une
-  sphère complète de 1,34 milliard d’observateurs, la loi a tourné jusqu’au
-  bout : toutes les réparations possibles ont eu lieu, et l’observateur 0 a reçu
-  des nouvelles de 1 338 637 097 autres avant de fermer son journal exactement à
-  la version prédite avant l’exécution. Sur la sphère de niveau 202, celle de
-  notre Univers, la plus grande région simulée compte 93,7 millions
-  d’observateurs, et son observateur central recueille 91 149 110 registres
-  distincts en ses 7 904 premiers tours, exactement ce qu’il recueillerait sur
-  la sphère complète.
-  [Histoires des observateurs](https://floatingpragma.ai/experiments/reciprocal-seam-history.html)
+- **Les observateurs reconstruisent un monde à trois dimensions à partir d’un
+  écran à deux dimensions.** Le journal de chaque observateur est exactement la
+  parcelle de l’écran située à un nombre donné de contacts de lui, un théorème
+  vérifié en Lean. À partir des seules comparaisons à la surface, sept
+  observateurs nommés de la sphère de niveau 202 retrouvent leurs sept journaux,
+  1 594 628 602 entrées. Chacun garde un compte qui lui est propre et trois
+  coordonnées relatives, un changement exact d’observateur restitue leurs
+  1 069 414 080 comptes, et les positions permises à chaque compte forment des
+  boules emboîtées autour de cet observateur. Sur le champ d’écran déclaré, les
+  données d’une parcelle forment un champ quantique en 2+1 dimensions, et deux
+  de ses canaux de surface engendrent le champ complet en 3+1 dimensions à
+  l’intérieur d’une boule bordée par une sphère à deux dimensions. Dans des
+  continuations préparées sur la même sphère, et sous trois calibrations
+  énoncées de la règle, de la distance et de l’horloge, les lectures des
+  observateurs sont exactement le patch statique de de Sitter autour de
+  l’observateur. Le lien restant est la mesure de ces deux canaux de surface, et
+  d’une règle et d’une horloge propres, sur les histoires de la loi elle-même.
+  [Reconstruction holographique](model/candidate_laws/reciprocal_seam_v5/research/holography/README.md) (en anglais) ·
+  [Monde holographique](https://ldc.floatingpragma.ai/v5/?mode=world)
 - **Tout le monde finit avec la même histoire.** Quel que soit l’ordre des
   réparations et des comparaisons, chaque observateur aboutit au même registre
-  public. C’est un théorème, et huit ordres différents sur 320 observateurs
-  donnent des journaux identiques à l’octet près. Les registres complétés
-  obéissent aussi aux règles de la mesure quantique : la règle de Born et la
-  borne de Tsirelson sur les corrélations de Bell. Un lecteur déclaré d’une
-  paire qui vient de se former suit exactement les règles de Born et de Lüders.
-  [Article sur le consensus](paper/reality_as_consensus_protocol.pdf)
+  public. C’est un théorème vérifié en Lean pour tout ensemble fini
+  d’observateurs, et huit ordres de service aléatoires laissent inchangées les
+  charges archivées des petites sphères. Les registres complétés obéissent aux
+  règles de la mesure quantique : chaque registre est local, des observateurs
+  disjoints ne peuvent pas se transmettre de signal, et les probabilités
+  s’additionnent sur des événements disjoints. La loi fournit l’état quantique
+  et la règle de trace.
+  [Article sur le consensus](paper/reality_as_consensus_protocol.pdf) ·
+  [Fondements](model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md) (en anglais)
 - **L’espace et le temps sortent des registres.** L’horloge de chaque
   observateur compte ses propres registres, et aucune horloge n’appartient à
-  l’univers tout entier. Les journaux fixent un seul ordre partagé des
-  événements, et comme tout ordre fini il se place dans un espace-temps lisse et
-  courbe à trois dimensions d’espace et une de temps qui garde intactes les
-  prédictions quantiques de chaque observateur, si bien que l’espace-temps et la
-  mécanique quantique sont deux descriptions des mêmes registres. Chaque cellule
-  porte aussi une horloge matérielle, et une horloge calibrée sur une sphère de
-  21 millions d’observateurs prédit chaque compte d’horloge réservé de la région
-  de niveau 202, tandis qu’un rythme décalé de 0,1 % échoue.
+  l’univers tout entier : le premier registre domestique de l’observateur 0 est
+  le temps zéro pour l’observateur 0 seul. Les journaux fixent un seul ordre
+  partagé des événements. Les réponses directes retenues, l’ordre de 86 527
+  événements de sept observateurs se retrouve en entier. Il s’accorde aussi bien
+  avec une carte statique qu’avec une carte de de Sitter en expansion, et dans
+  la classe de cartes énoncée il demande trois dimensions d’espace. Les comptes
+  propres des journaux croissent comme une surface, comme le veut un stockage
+  sur un écran à deux dimensions, et le monde à trois dimensions est la lecture
+  holographique que les observateurs font de ce stockage.
   [Observateurs et registres](paper/observers_are_all_you_need.pdf) ·
-  [Espace-temps et dynamique d’Einstein](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
+  [Espace-temps et dynamique d’Einstein](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
+  [Ordre causal dans le Collider](https://ldc.floatingpragma.ai/v5/?mode=world&view=order)
 - **Le Modèle standard vit dans chaque cellule.** Les douze ports de chaque
   cellule portent douze courants qui se referment exactement sur
   su(3) ⊕ su(2) ⊕ u(1), l’algèbre des forces forte, faible et
-  électromagnétique. Dans la plus grande exécution de niveau 202, les
-  observateurs ont enregistré 3 668 264 empreintes complètes de réparation en
-  68 classes et 40 172 245 unités simples portant une charge de type quark de
-  +⅓, et une paire de couleur préparée lit +⅔ sur son périmètre de réception
-  (+0,67715 ± 0,02075 sur un compteur neuf).
-  [Catalogues d’excitations](https://ldc.floatingpragma.ai/reciprocal-seam-particle-catalogue.html#excitation-classes) ·
-  [Candidats du Modèle standard](https://ldc.floatingpragma.ai/standard-model.html)
-- **Une charge que l’on compte de l’extérieur.** Chaque couture porte un flux
-  électrique, et chaque réparation conserve la loi de Gauss. Dans la région de
-  niveau 202, des observateurs le long d’une boucle fermée lisent −1 tant qu’une
-  unité chargée est à l’intérieur et 0 une fois qu’elle est sortie.
-  [Coutures électriques](model/candidate_laws/reciprocal_seam/SPEC.md#electric-seams)
-- **Des particules qui tiennent.** Une réparation laisse deux unités simples
-  avec une corrélation faible et électrique conjointe. Lues avec leur couture,
-  elles donnent des signes opposés sur les trois axes, une preuve montre que
-  chaque contact ordinaire ultérieur le préserve. Dans la plus grande exécution
-  de niveau 202, des détecteurs qui lisent les deux unités seules trouvent des
-  signes opposés dans les 784 comparaisons sur un axe et environ une fois sur
-  deux sur les deux autres, comme la loi le prédit. La masse aussi y prend un sens précis : l’énergie qu’une excitation
-  porte au-dessus du vide, que les observateurs pèsent par une poussée et son
-  recul. [Expérience de stabilité des particules](model/candidate_laws/reciprocal_seam/openwave/row_04/README.md)
-- **La gravitation par l’entropie.** Les registres vivent sur un écran à deux
-  dimensions. Quand l’entropie d’une région et l’aire que les observateurs
-  mesurent autour d’elle remplissent un même budget, une région qui gagne de
-  l’entropie doit envelopper le même volume dans moins d’aire. Moins d’aire
-  autour du même volume, c’est de la courbure, et dix observateurs en tirent
-  l’équation d’Einstein. Étendez la loi simulée par une masse, et deux lecteurs
-  à des profondeurs différentes comptent le même nombre de tops mais accumulent
-  des phases différentes, si bien que la gravitation apparaît comme une phase
-  par top.
+  électromagnétique. Sur une unité de matière, ils engendrent le groupe
+  (SU(3) × SU(2) × U(1))/Z₆. Dans les registres de niveau 202, inverser une
+  impulsion de port change les clics des détecteurs dans douze directions
+  indépendantes, la plus faible à 14,58 écarts types de zéro. Chaque unité
+  simple porte un triplet de couleur déclaré de charge +⅓ et un doublet faible
+  de charges 0 et −1, et chaque échange conserve un bilan de Gauss local entre
+  la charge que tient un observateur et le flux sur ses coutures. Sous une
+  échelle de charge fournie, les observateurs retrouvent les classes de charge
+  −1, 0 et +⅓ d’après la réponse du champ reconstruit à un changement
+  d’occupation.
+  [Douze courants](model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents) (en anglais) ·
+  [Tableau du Modèle standard](https://ldc.floatingpragma.ai/v5/standard-model.html) (en anglais)
+- **Des charges qui restent appariées.** Sur chacune des 352 paires complètes
+  de charges opposées des registres de niveau 202, la propre lecture de charge
+  du premier observateur distingue un échange libre d’un ordre copié une fois,
+  à des visites arbitrairement tardives. L’implication est prouvée en Lean et
+  vérifiée sur des copies neuves de chaque paire archivée. L’observateur
+  partenaire date le même signal d’après ses propres taux de charge.
+  [Expérience de la charge appariée](model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md) (en anglais) ·
+  [Rejouer](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge)
+- **La gravitation par l’entropie.** L’information de la boule reconstruite par
+  un observateur doit tenir sur son bord. Sur une bifurcation de la sphère de
+  niveau 202, ce budget s’équilibre exactement au premier ordre : l’entropie
+  qu’a un observateur de l’endroit où arrive une charge neutre augmente de ln 2
+  par unité de probabilité déplacée vers un bras, et le compte des complétions
+  extérieures d’un second observateur diminue d’autant, une instance de la
+  première loi finie vérifiée en Lean. Dans des continuations préparées de la
+  même bifurcation, la boule reconstruite perd de l’aire de bord à volume égal
+  quand le poids se déplace, et l’entropie d’un récepteur plus un terme d’aire
+  calibré a une variation première nulle. Moins d’aire autour du même volume,
+  c’est de la courbure, et la tour d’Einstein finie transforme de tels bilans,
+  lus sur de petites boules dans dix référentiels, en équation d’Einstein, avec
+  la constante de Newton fixée par la calibration d’aire. Le lien restant est un
+  relevé de l’aire propre et une lecture de la contrainte de la même source sur
+  la même bifurcation.
   [Gravitation par les registres](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
-  [Phase par top](https://ldc.floatingpragma.ai/evidence.html#E21)
+  [Entropie et aire](model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/README.md) (en anglais)
 
 ## Axes de recherche
 
+Le modèle exécutable fait tourner la
+[loi de la couture réciproque](model/candidate_laws/reciprocal_seam_v5/README.md),
+la loi de référence des articles et des sites du projet. Des versions
+antérieures de la loi de la couture réciproque, Interval Echo, Mamenas–Visser et
+le transport de repères restent dans le dépôt comme lois de comparaison.
+
 La recherche poursuit trois objectifs.
 
-1. **Trouver la bonne loi de réparation unificatrice.** Une seule règle
+1. **Fermer la chaîne de théorèmes sur une seule loi.** Une seule règle
    locale, suivie par chaque observateur, doit produire tout ce que les
    observateurs enregistrent : une histoire partagée, les règles de la mesure
    quantique, les forces du Modèle standard et la gravitation. La
-   [couture réciproque v5](model/candidate_laws/reciprocal_seam_v5/README.md)
-   est la principale candidate à l’étude. La [v3](model/candidate_laws/reciprocal_seam/README.md)
-   sert de référence. Chaque loi candidate est testée selon les mêmes
-   exigences dans les
-   [fiches d’évaluation des candidates](model/candidate_laws/CANDIDATE.md)
-   (en anglais).
+   [fiche d’évaluation](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
+   (en anglais) teste la loi de la couture réciproque selon ces exigences, et le
+   [tableau des candidates](model/candidate_laws/CANDIDATE.md) (en anglais)
+   applique les mêmes tests aux lois de comparaison.
 2. **Identifier les particules du Modèle standard.** Les observateurs à
    l’intérieur du programme reconstruisent des champs quantiques effectifs à
    partir de leurs registres partagés. Il s’agit de trouver l’électron, les
    quarks, le photon et le reste du Modèle standard parmi les excitations de
    ces champs, d’après ce que les observateurs mesurent sur elles, comme la
    charge, la couleur et le spin. Le
-   [tableau du Modèle standard](https://ldc.floatingpragma.ai/standard-model.html)
-   (en anglais) donne l’état de chaque particule, et le
-   [tableau v4](https://ldc.floatingpragma.ai/v4/standard-model.html) (en
-   anglais) son état pour cette version de la loi.
+   [tableau du Modèle standard](https://ldc.floatingpragma.ai/v5/standard-model.html)
+   (en anglais) donne l’état de chaque particule.
 3. **Évaluer les 31 critères d’OpenWave.**
    [OpenWave](https://github.com/openwave-labs/openwave) est un simulateur de
    physique open source qui fait tourner côte à côte des modèles candidats de
@@ -190,26 +212,27 @@ La recherche poursuit trois objectifs.
 
 Chaque exécution est publique, avec ses sommes de contrôle, dans
 l’[atlas des expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html),
-et le [Large Defect Collider](https://ldc.floatingpragma.ai/), le simulateur
-principal, rejoue la région de niveau 202 et les expériences enregistrées.
+et le [Large Defect Collider](https://ldc.floatingpragma.ai/v5/?mode=world), le
+simulateur principal, montre le monde holographique des registres de niveau 202
+et rejoue les expériences enregistrées.
 
 ## Essayer
 
 Depuis la racine du dépôt, avec Python 3.11 ou plus récent :
 
 ```sh
-python3 -m model                          # la loi face à ses résultats conservés
-python3 -m model --full                   # recalcule les sphères complètes conservées
-python3 -m model evaluate                 # chaque candidat face aux exigences
+python3 -m model                          # la loi de la couture réciproque face à ses lectures conservées
+python3 -m model --full                   # ajoute les quatre petites sphères complètes
+python3 -m model evaluate                 # chaque loi face aux exigences
 ```
 
-Les nouvelles expériences se font dans le
+Les expériences se font dans le
 [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider),
 le simulateur principal du projet. Son lecteur rejoue les expériences
-enregistrées, y compris l’ensemble causal des enregistrements d’un observateur,
-et ses outils tournent sans interface. Les simulateurs antérieurs sont obsolètes.
-Les données de simulation archivées restent
-[disponibles au téléchargement](https://floatingpragma.ai/experiments/lss202-data.html).
+enregistrées, y compris l’ordre causal des registres des observateurs, et ses
+outils tournent sans interface. Les autres simulateurs de ce dépôt sont
+obsolètes. Les données de simulation archivées sont
+[disponibles au téléchargement](https://floatingpragma.ai/experiments/lss202-data.html?law=v5).
 
 Le [guide du modèle](model/README.md) (en anglais) décrit l’organisation, et le
 [guide de reproduction](REPRODUCE.md) lance la suite de vérification depuis un
@@ -232,7 +255,7 @@ l’[échelle des prédictions gelées](docs/FROZEN_PREDICTION_LADDER.md).
   [espace-temps et dynamique d’Einstein](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf),
   [structure de jauge](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)
   et [particules](paper/deriving_the_particle_zoo_from_observer_consistency.pdf).
-  L’[index des articles](paper/README.md) donne chaque article.
+  L’[index des articles](paper/README.md) donne la liste de tous les articles.
 - **Le [livre](https://oph-book.floatingpragma.ai/)** raconte toute l’histoire
   pour tout lecteur.
 
@@ -241,16 +264,15 @@ l’[échelle des prédictions gelées](docs/FROZEN_PREDICTION_LADDER.md).
 | Chemin | Contenu |
 | --- | --- |
 | [model/](model/README.md) | Le modèle exécutable : le support fixe, les lois candidates, leur évaluation et les expériences |
-| [flagship/](flagship/) | L’article de synthèse |
-| [paper/](paper/README.md) | L’article de construction et la bibliothèque de théorèmes, avec les articles archivés sous [paper/archive/](paper/archive/README.md) |
+| [flagship/](flagship/) | L’article principal |
+| [paper/](paper/README.md) | L’article de construction et la bibliothèque de théorèmes |
 | [extra/](extra/README.md), [cosmology/](cosmology/) | Les articles compagnons |
 | [Lean/](Lean/) | La bibliothèque vérifiée par machine |
-| [code/](code/README.md) | Les calculs exacts, les vérificateurs et les reçus derrière les articles |
-| [evidence/](evidence/README.md) | Les paquets de preuves conservés et les enregistrements de garde |
-| [claims/](claims/README.md) | Les énoncés établis et leurs dépendances |
-| [docs/](docs/README.md) | La base, le guide des termes, les politiques, les registres et le registre des observables |
+| [code/](code/README.md) | Les calculs exacts et les vérificateurs derrière les articles |
+| [evidence/](evidence/README.md) | Les paquets de preuves conservés |
+| [claims/](claims/README.md) | Les énoncés et leurs dépendances |
+| [docs/](docs/README.md) | La base, les termes de travail, les politiques, les registres et le registre des observables |
 | [book/](book/) | Le livre |
-
 
 ## Contribuer
 

@@ -8,28 +8,38 @@ then have their own theorem, certificate, or experimental acceptance rule.
 ## Executable model
 
 The [executable model](model/README.md) has a fixed carrier, the spherical echosahedral federation in
-`model/executable_model`, and candidate laws in `model/candidate_laws`. The main candidate is
-[Reciprocal Seam](model/candidate_laws/reciprocal_seam/README.md) v3. Its [specification](model/candidate_laws/reciprocal_seam/SPEC.md) defines the material repair, the booked instruments, the material clock and the observer journals. From the repository root run
+`model/executable_model`, and candidate laws in `model/candidate_laws`. The reference law is
+[the reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md). Its [specification](model/candidate_laws/reciprocal_seam_v5/SPEC.md) defines the primary contact, the seam tie bit, the electric write, the release step and the observer journals. From the repository root run
 
 ```sh
 python -m pip install -r model/requirements-tests.txt
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
-python -m model                              # Reciprocal Seam v3 on 320 observers, checked against the stored run
-python -m model --full                       # recompute the stored complete spheres of levels 1 to 4
-python -m model run --law interval_echo --full  # Interval Echo: three sizes, stationary records, repair forks and port currents
-python -m model run --law contrast_memory_spherical_v1   # reference binding and reader replay
-python -m model run --law scalar_channel
+python -m model                              # the reciprocal seam law: local instrument checked against the stored readings
+python -m model --full                       # add the four complete spheres of levels 1 to 4
+python -m model run --law reciprocal_seam_v5 --level 1 --observer 0   # the home journal of observer 0 at Level 1
 python -m model evaluate --check
+python -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v5
+python -m model.candidate_laws.reciprocal_seam_v5.cloud.report --check   # campaign counts and digests
 python -m pytest -q -W error model
 ```
 
-The main replay compares fresh clock decisions and reunion words with the deposited results. Full verification includes every stationary record in the archive, the two-seam repair outcomes and the guarded port-current response. A mismatch returns a nonzero exit status. Use `--full --seed 42 --output /tmp/echo-42` to generate an independent realization. These commands run in a standalone RER checkout.
+The default replay checks 637 joint columns and 904,320 detector probabilities of the local instrument. The complete check adds every owner of the four complete spheres, the home journal digests and the exact marginal calculations. A mismatch returns a nonzero exit status. The [replay and measurement guide](model/candidate_laws/reciprocal_seam_v5/cloud/README.md) gives the campaign commands and the digests of release `20261216-recorded-seam-v5`. These commands run in a standalone RER checkout.
+
+### Comparison laws
+
+Interval Echo, contrast memory and the scalar channel keep their own replays. Use `--full --seed 42 --output /tmp/echo-42` with Interval Echo to generate an independent realization.
+
+```sh
+python -m model run --law interval_echo --full  # Interval Echo: three sizes, stationary records, repair forks and port currents
+python -m model run --law contrast_memory_spherical_v1   # reference binding and reader replay
+python -m model run --law scalar_channel
+```
 
 For the archived electron-wall and loaded-clock multinomial counts, use Linux x86-64 with CPython 3.12 and the pinned model requirements above. On macOS ARM64 the archived frequencies can differ by one or more draws even when the calculated probabilities agree at the tested precision.
 
-### Replaying the matter and gravity experiments
+### Interval Echo matter and gravity experiments
 
-The following focused check runs the signed-defect rotation and exchange tests, the local colour filters, the native gravity probes and the separate homogeneous Einstein–scalar comparison. Run it from the checkout root with the model requirements installed.
+The following focused check runs the Interval Echo signed-defect rotation and exchange tests, the local colour filters, the native gravity probes and the separate homogeneous Einstein–scalar comparison. Run it from the checkout root with the model requirements installed.
 
 ```sh
 python -m pytest -q -W error \
@@ -63,7 +73,9 @@ python -m model.experiments.seam_program.blind_chart --output /tmp/echo-blind-ch
 
 ### Gravity, rotation curves and expansion distances
 
-Run these checks from the RER root using the research Python environment. The orbit calculation checks all 2,176 feasibility or exclusion certificates against the catalogue. The expansion calculations read the released DESI measurements and covariance. The final two commands implement the same noisy radial-anchor experiment by independent methods.
+The entropy, area and first-law measurements of the reciprocal seam law replay with its pytest command above. [Entropy and area](model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/README.md) · [Holographic reconstruction](model/candidate_laws/reciprocal_seam_v5/research/holography/README.md)
+
+The commands below replay the Interval Echo calculations and the catalogue comparisons. Run these checks from the RER root using the research Python environment. The orbit calculation checks all 2,176 feasibility or exclusion certificates against the catalogue. The expansion calculations read the released DESI measurements and covariance. The final two commands implement the same noisy radial-anchor experiment by independent methods.
 
 ```sh
 python model/experiments/material_inertia/pair_spectrum/neutral_guide/polar_ring/flight_counts.py
@@ -231,16 +243,13 @@ The compact exact evidence route is:
 ```bash
 python3 -m pytest -q \
   code/a5_closure/test_audit.py \
-  code/capacity_readback/test_correctable_public_record_capacity.py \
-  code/capacity_readback/test_reversible_public_checkpoint_packet.py \
   code/consensus/test_reference_architecture_benchmark_suite.py \
   code/consensus/test_verified_tree_packet_net.py
 ```
 
-These checks cover the twelve-port algebra validation, exact public-record
-capacity, the reversible reference packet, and the finite consensus packets.
-They do not claim a physical three-family attachment, the physical $N$
-packet, or the continuum Einstein tower.
+These checks cover the twelve-port algebra validation and the finite
+consensus packets. They do not claim a physical three-family attachment or
+the continuum Einstein tower.
 
 ## Lean proofs
 
@@ -254,6 +263,8 @@ cd ObservableNormalForms
 lake exe cache get
 lake build
 ```
+
+Proof files kept beside a law's records, such as the holography proofs of the reciprocal seam law, are checked from `Lean/` with `lake env lean -DwarningAsError=true ../<path>.lean`. Each research README gives its command.
 
 CI (`.github/workflows/lean.yml`) runs both builds with a resumable cache,
 rejects any `sorry`/`admit`/global-axiom regression, and replays the

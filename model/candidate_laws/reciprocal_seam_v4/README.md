@@ -1,5 +1,7 @@
 # Reciprocal Seam v4
 
+**Historic law.** [The reciprocal seam law](../reciprocal_seam_v5/README.md) is the reference law of the executable model. This folder keeps the v4 evidence.
+
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
 **[Holographic reconstruction from observer records](research/carrier_motion/RECONSTRUCTION.md#the-holographic-target)** Two separate panels [recover charge motion from exterior electric readings](research/carrier_motion/outer_echo.md). [The two-way comparison](research/carrier_motion/inner_field.md) predicts inner electric and magnetic means and recovers both panels from those readings. [Endpoint comparisons](research/carrier_motion/local_axes.md) give three directions, nine positions and all 36 ranges, with velocities measured on local clocks. [Terminal interference](research/carrier_motion/light_coherence.md) tests coherence across all nine sites. [Independent pulses](research/carrier_motion/beam_tides.md) distinguish a change in charge motion from a change in surface area. These finite results use simulated follow-ups on a specified split action.
@@ -167,8 +169,6 @@
 **[Can observers assign a rest energy?](openwave/row_02/README.md)** Charge and occupancy at one receiver separate a stationary transition on the [prepared triples](openwave/rest_reference/README.md). A [speed and phase comparison](openwave/transfer/shell.md) independently gives a neutral packet inertia. The two measurements use different excitations. The [v4 catalogue](https://ldc.floatingpragma.ai/catalogue.html?law=reciprocal_seam_v4) keeps the primary records and prepared releases separate.
 
 [Law and derivation](SPEC.md) · [Terminal predictions](readings.json) · [Gauge comparison](GAUGE.md) · [One-cell tests](CELL.md) · [Scorecard](SCORECARD.md) · [Candidate index](../CANDIDATE.md)
-
-**[Reciprocal Seam v5](../reciprocal_seam_v5/README.md) is the lead research candidate.** [Reciprocal Seam (v3)](../reciprocal_seam/README.md) remains the active reference for the papers, websites and published experimental results.
 
 **[Four collective motions beat the independent split price](openwave/row_13/steady_floor.md)** on ten occupied holders. Every combination retains [three simultaneous pair signals](openwave/row_13/low_four.md). An [endpoint clock](openwave/row_15/one_receiver.md) predicts a later charge comparison on the two lowest lines. [Row 13 has a partial forecast](openwave/row_13/REVIEW.md). The labels still do not separate two persistent species.
 

@@ -1,12 +1,11 @@
 # OPH Claim Registry
 
-The main candidate law of the executable model is [Reciprocal Seam](../model/candidate_laws/reciprocal_seam/README.md) v3.
-The experimental candidate [Interval Echo](../model/candidate_laws/interval_echo/README.md) runs the contrast-memory law of the reference candidate
-[A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md) and gives each
-observer patch a clock that travels with it; the
-[scalar channel](../model/candidate_laws/scalar_channel/README.md) on the same carrier is a further candidate.
+The reference law of the executable model is [the reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md).
+[Interval Echo](../model/candidate_laws/interval_echo/README.md), the reference binding
+[A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md) and the
+[scalar channel](../model/candidate_laws/scalar_channel/README.md) are comparison laws on the same carrier.
 The [executable-model paper](../paper/executable_observer_construction.tex)
-states the main candidate's law and theorems, and
+states the law and its theorems, and
 `python -m model run --law NAME` recomputes the evidence of a candidate. Other claims keep their stated
 source, preparation, reference, clock and observation domains; a common name
 supplies no transfer.
@@ -43,7 +42,7 @@ its source.
 | Papers | `paper/content_inventory.yml` and the paper list in `tools/build_tex_papers.py` | `paper/paper_release_manifest.json`, `docs/PAPER_SET.md` |
 
 The executable model uses the existing claim identities and premises through
-its [specification](../model/candidate_laws/reciprocal_seam/SPEC.md) and the
+its [specification](../model/candidate_laws/reciprocal_seam_v5/SPEC.md) and the
 premise rows of the [observables register](../docs/registers/OBSERVABLES.json). Candidate
 hypotheses and issue closure do not change a registered claim's scientific
 status. Change this registry when the established claim or its evidence
@@ -95,12 +94,13 @@ registry/check surface. That rule keeps the registry from becoming a stale snaps
 
 ## Executable model
 
-The executable-model paper states the [reciprocal seam law](../model/candidate_laws/reciprocal_seam/README.md)
-and proves journal closure, one public history under every schedule, the
-two-link depth bound, transport capacity and the exact current on the
-five-level code. The registry's `official_executable_model` entry names the
-law, its [specification](../model/candidate_laws/reciprocal_seam/SPEC.md) and
-its runtime. No registered claim is owned by the executable-model paper.
+The executable-model paper states the [reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md)
+and proves that every order of service gives the same journals and the same
+pass, that each journal is a contact ball, and that the recorded order of
+receipts matches the inclusion of field algebras on reconstructed diamonds.
+The registry's `official_executable_model` entry names the law, its
+[specification](../model/candidate_laws/reciprocal_seam_v5/SPEC.md) and its
+runtime. No registered claim is owned by the executable-model paper.
 
 Every test of the model compares distributions of admissible observer records
 with what observers in our world record. The state of the simulation is no

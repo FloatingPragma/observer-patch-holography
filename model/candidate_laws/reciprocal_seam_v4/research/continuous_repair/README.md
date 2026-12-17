@@ -52,4 +52,4 @@ From the research repository root use the following commands. Omit `--mounted` f
     .venv/bin/python -B -W error -m pytest -q -p no:cacheprovider -o consider_namespace_packages=true --pyargs "$m"
     (cd Lean && lake env lean -DwarningAsError=true ../model/candidate_laws/reciprocal_seam_v4/research/continuous_repair/Bound.lean)
 
-These are exploratory comparisons. No test here replaces [the active reference](../../../reciprocal_seam/README.md), changes an OpenWave grade or establishes particle identity in the archived universe.
+These are exploratory comparisons. No test here replaces [the active reference](../../../reciprocal_seam_v5/README.md), changes an OpenWave grade or establishes particle identity in the archived universe.
