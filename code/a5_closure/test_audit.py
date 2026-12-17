@@ -97,22 +97,9 @@ class AuditTests(unittest.TestCase):
             receipt["semantic_response_binding"]["current_lift_source_selected"]
         )
 
-        registry = json.loads((ROOT.parent.parent / "claims" / "claim_registry.yaml").read_text())
-        claim = next(
-            row for row in registry["claims"]
-            if row["claim_id"] == "OPH-SCREEN-PORT-CURRENT-INNER"
-        )
         self.assertEqual(
             receipt["claim_boundary"]["status"],
             "proved_conditional_on_declared_response_representation",
-        )
-        self.assertIn(
-            "axiom_forced_abstract_lie_type",
-            claim["status"],
-        )
-        self.assertIn(
-            "source_bracket_and_current_realization_open",
-            claim["status"],
         )
 
         matter_gate = next(x for x in state["physical_gates"] if "matter lift" in x)
@@ -149,21 +136,9 @@ class AuditTests(unittest.TestCase):
             ]
         )
 
-        matter_claim = next(
-            row for row in registry["claims"]
-            if row["claim_id"] == "OPH-SCREEN-SUPER-TANNAKIAN-MATTER-LIFT"
-        )
         self.assertEqual(
             matter_receipt["claim_boundary"]["status"],
             "proved_conditionally_on_declared_current_and_scalar_fixtures",
-        )
-        self.assertIn(
-            "conditional_exact_matter_and_spin_fixture",
-            matter_claim["status"],
-        )
-        self.assertIn(
-            "physical_source_selection_open",
-            matter_claim["status"],
         )
 
     def test_exterior_sm_completion(self):

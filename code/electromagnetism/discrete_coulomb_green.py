@@ -45,14 +45,14 @@ SOURCE_CONTRACT = (
     {
         "path": CARRIER_LEAN_PATH,
         "role": "committed thirty-seam incidence table (seamLeft/seamRight)",
-        "bytes": 19162,
-        "sha256": "e5f712cbccc5a1462945f0cb511a47064fe10818748498021d5c70ae169a933f",
+        "bytes": 19169,
+        "sha256": "1611929c4d534408f6241fbaa1ca61da577771e218f3c75803feefa214c140b5",
     },
     {
         "path": GREEN_LEAN_PATH,
         "role": "kernel-checked discrete Coulomb Green receipts (issue 733)",
-        "bytes": 50954,
-        "sha256": "a58830d60688b7df505d2c8cbc1ff2290b057f9be055def25db7006fae7bd078",
+        "bytes": 50961,
+        "sha256": "bb1ea2cddfee1e24c7b429417e195a64802bffd854c9ae6ffa1acfab8840ad42",
     },
 )
 

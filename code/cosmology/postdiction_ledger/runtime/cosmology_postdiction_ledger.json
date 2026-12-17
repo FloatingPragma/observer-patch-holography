@@ -123,7 +123,7 @@
     {
       "anchor_verified": true,
       "corpus_input_id": "ringdown_fz14_registration",
-      "source_file": "docs/FROZEN_PREDICTION_LADDER.md"
+      "source_file": "claims/frozen_prediction_register.json"
     }
   ],
   "corpus_inputs_schema": "oph.cosmology.postdiction_ledger.corpus_inputs.v1",
@@ -174,8 +174,8 @@
   },
   "pins": {
     "code/cosmology/fixed_capacity_wlaw/runtime/official_desi_dr2_fz13_retrospective.json": "52abfd4ca15424420b4b4c55160660648279de0bdd1b404a242c4b3dab4c1473",
-    "code/cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py": "a3c0d38ff184d046577829155a222463aa8746318ab656757132eed7b780acc6",
-    "code/cosmology/postdiction_ledger/corpus_inputs.json": "07c9466a5c41e4f2d8f360efb1313972c3e522f0523c716e5a98c8fd17bd373f",
+    "code/cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py": "decdb0863b28e0242b01f60a4613e6aeeb765b262eefebff8f889eaf360c6491",
+    "code/cosmology/postdiction_ledger/corpus_inputs.json": "63e54000d04899137ae03753e721b13d02c276c5a8ad996e7d0999d76d56a580",
     "code/cosmology/postdiction_ledger/public_inputs.json": "0c7d14c553f41c912fd990b78258321e925d22137e0f8fd9627e2837bc24d900",
     "code/cosmology/postdiction_ledger/test_cosmology_postdiction_ledger.py": "389dd917e8eef18cbb55de59c79253718253088c463bfc789169809211e1c431",
     "code/cosmology/postdiction_ledger/verify_cosmology_postdiction_ledger_independent.py": "e7da1f92520793e527f5c904d5d9c66da079034a1b063f00439af194c059040d",
@@ -186,7 +186,7 @@
   "promotes_nothing": true,
   "public_inputs_schema": "oph.cosmology.postdiction_ledger.public_inputs.v1",
   "row_count": 49,
-  "rows_sha256": "29922de4af5ea439010e37ddc0d586f32b6237f7a36fef540cfd70dc344816d0",
+  "rows_sha256": "b45d6a77420586a8464e2d5dda87147bcc7c4c01172d893d9daf3e6759df6440",
   "schema": "oph.cosmology.postdiction_ledger.v1",
   "sections": [
     {
@@ -1960,7 +1960,7 @@
             "kind": "gaussian",
             "n_galaxies": 123,
             "paper_display": {
-              "uncertainty": 0.1,
+              "uncertainty": 0.09,
               "value": 3.75
             },
             "sigma": 0.09287762921042209,
@@ -1993,7 +1993,7 @@
       "id": "not_evaluable",
       "rows": [
         {
-          "citation": "docs/FROZEN_PREDICTION_LADDER.md, row FZ-14",
+          "citation": "claims/frozen_prediction_register.json, entry FZ-14",
           "class": "not_evaluable",
           "corpus_source_ids": [
             "ringdown_fz14_registration"

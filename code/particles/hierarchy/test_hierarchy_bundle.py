@@ -722,14 +722,13 @@ def test_issue_332_declared_map_identity_is_zero_defect_and_not_promoted() -> No
     assert any("measured Higgs" in item for item in forbidden)
 
 
-def test_naturality_boundary_is_consistent_across_paper_and_registry() -> None:
+def test_naturality_boundary_is_not_overclaimed_in_the_paper() -> None:
     repo = ROOT.parents[2]
     paper = (repo / "paper" / "deriving_the_particle_zoo_from_observer_consistency.tex").read_text(
         encoding="utf-8"
     )
-    registry = (repo / "claims" / "claim_registry.yaml").read_text(encoding="utf-8")
 
-    for surface in (paper, registry):
+    for surface in (paper,):
         assert "zero Higgs naturality defect in its declared chart" not in surface
         assert "naturality bridge is closed on its selected branch" not in surface
 

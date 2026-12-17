@@ -127,10 +127,10 @@
     "dark_matter_paper_btfr_exponent_display": {
       "kind": "display",
       "value": 3.75,
-      "uncertainty": 0.1,
+      "uncertainty": 0.09,
       "decimals": 2,
       "source_file": "cosmology/oph_dark_matter_paper.tex",
-      "anchor_text": "The ordinary least-squares exponent is \\(3.75\\pm0.10\\)"
+      "anchor_text": "\\(3.75\\pm0.09\\)"
     },
     "a0_dictionary": {
       "kind": "statement",
@@ -162,7 +162,7 @@
     "ringdown_fz14_registration": {
       "kind": "statement",
       "statement": "FZ-14 integer-k ringdown comb is registered pending owner freeze; comparison access is forbidden until the contract is anchored",
-      "source_file": "docs/FROZEN_PREDICTION_LADDER.md",
+      "source_file": "claims/frozen_prediction_register.json",
       "anchor_text": "Target-blind build-stage implementation of an imported integer-division Kerr comb continuation, not a source-derived transition"
     }
   },

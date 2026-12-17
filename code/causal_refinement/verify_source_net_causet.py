@@ -25,7 +25,6 @@ PIN_PATHS = (
     "code/causal_refinement/test_source_net_causet.py",
     "Lean/Screen/PrimitivePortFrameQuotient.lean",
     "Lean/Screen/SeamCurrentCarrierQuotient.lean",
-    "Lean/Screen/SeamCurrentHomogeneousAction.lean",
     "Lean/Screen/PortFrameGram.lean",
 )
 

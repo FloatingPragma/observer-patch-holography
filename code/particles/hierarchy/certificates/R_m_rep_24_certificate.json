@@ -110,7 +110,7 @@
         "record-preserving repair requires every primitive repair tick to be paired with its co-oriented verification half (write/check, action/coaction, ket/bra)",
         "for each unoriented adjoint generator a, the alphabet contains exactly two oriented primitive repair ticks a:+ and a:-"
       ],
-      "source_artifact": "paper/deriving_the_particle_zoo_from_observer_consistency.tex, section 'Local/global resonance continuation for the hierarchy', quoted premise: 'reversible orientation doubles the product-adjoint dimension: m_rep=2 dim(su(3)+su(2)+u(1))=2(8+3+1)=24'; Lean/ObserverPatchHolography/BridgeEquivalence.lean, which declares m_rep = 24 and carries the theorem six_eq_mRep_div_betaEW",
+      "source_artifact": "paper/deriving_the_particle_zoo_from_observer_consistency.tex, section 'Local/global resonance continuation for the hierarchy', quoted premise: 'reversible orientation doubles the product-adjoint dimension: m_rep=2 dim(su(3)+su(2)+u(1))=2(8+3+1)=24'; https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/Lean/ObserverPatchHolography/BridgeEquivalence.lean, which declares m_rep = 24 and carries the theorem six_eq_mRep_div_betaEW",
       "conclusion": "orientation_multiplier = 2 (each unoriented adjoint generator contributes exactly two oriented primitive repair ticks)"
     },
     {
@@ -188,7 +188,7 @@
       "value": 2,
       "role": "doubling from action/coaction (write/verify) reversible repair grammar",
       "source_theorem": "Declared reversible orientation-doubling grammar on the patch-carrier compare/write/verify slice",
-      "source_artifact": "paper/deriving_the_particle_zoo_from_observer_consistency.tex, section 'Local/global resonance continuation for the hierarchy', quoted premise: 'reversible orientation doubles the product-adjoint dimension: m_rep=2 dim(su(3)+su(2)+u(1))=2(8+3+1)=24'; Lean/ObserverPatchHolography/BridgeEquivalence.lean, which declares m_rep = 24 and carries the theorem six_eq_mRep_div_betaEW"
+      "source_artifact": "paper/deriving_the_particle_zoo_from_observer_consistency.tex, section 'Local/global resonance continuation for the hierarchy', quoted premise: 'reversible orientation doubles the product-adjoint dimension: m_rep=2 dim(su(3)+su(2)+u(1))=2(8+3+1)=24'; https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/Lean/ObserverPatchHolography/BridgeEquivalence.lean, which declares m_rep = 24 and carries the theorem six_eq_mRep_div_betaEW"
     },
     "m_rep": {
       "value": 24,
@@ -214,7 +214,7 @@
   "dependency_artifacts": {
     "global_repair_tick_lemma": "code/particles/hierarchy/certificates/R_N_global_repair_tick_certificate.json",
     "corpus_product_adjoint_branch": "paper/tex_fragments/DERIVATION_TECHNICAL_SUPPLEMENT_PORT.tex, corollary 'No simple-GUT X/Y gauge channel', quoted premise: 'Its connected adjoint is (8,1,0)+(1,3,0)+(1,1,0), excluding mixed (3,2,+/-5/6) generators'; paper/deriving_the_particle_zoo_from_observer_consistency.tex, section 'Local/global resonance continuation for the hierarchy'",
-    "corpus_orientation_doubling": "paper/deriving_the_particle_zoo_from_observer_consistency.tex, section 'Local/global resonance continuation for the hierarchy', quoted premise: 'reversible orientation doubles the product-adjoint dimension: m_rep=2 dim(su(3)+su(2)+u(1))=2(8+3+1)=24'; Lean/ObserverPatchHolography/BridgeEquivalence.lean, which declares m_rep = 24 and carries the theorem six_eq_mRep_div_betaEW",
+    "corpus_orientation_doubling": "paper/deriving_the_particle_zoo_from_observer_consistency.tex, section 'Local/global resonance continuation for the hierarchy', quoted premise: 'reversible orientation doubles the product-adjoint dimension: m_rep=2 dim(su(3)+su(2)+u(1))=2(8+3+1)=24'; https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/Lean/ObserverPatchHolography/BridgeEquivalence.lean, which declares m_rep = 24 and carries the theorem six_eq_mRep_div_betaEW",
     "corpus_unoriented_product_adjoint": "paper/tex_fragments/DERIVATION_TECHNICAL_SUPPLEMENT_PORT.tex, corollary 'No simple-GUT X/Y gauge channel', quoted connected-adjoint premise (8,1,0)+(1,3,0)+(1,1,0), whose unoriented dimension is 8+3+1=12"
   },
   "consumer_artifacts": {
@@ -296,7 +296,7 @@
     "U(1) Lie algebra dimension = 1 (abelian Lie algebra)",
     "conditional product-adjoint branch (paper/tex_fragments/DERIVATION_TECHNICAL_SUPPLEMENT_PORT.tex, corollary 'No simple-GUT X/Y gauge channel', quoted connected-adjoint premise)",
     "unoriented product-adjoint dimension 8+3+1=12 (paper/tex_fragments/DERIVATION_TECHNICAL_SUPPLEMENT_PORT.tex)",
-    "declared reversible orientation-doubling grammar (paper/deriving_the_particle_zoo_from_observer_consistency.tex, section 'Local/global resonance continuation for the hierarchy', quoted m_rep premise; Lean/ObserverPatchHolography/BridgeEquivalence.lean)",
+    "declared reversible orientation-doubling grammar (paper/deriving_the_particle_zoo_from_observer_consistency.tex, section 'Local/global resonance continuation for the hierarchy', quoted m_rep premise; https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/Lean/ObserverPatchHolography/BridgeEquivalence.lean)",
     "parametric global repair-tick law |g_*'| = (N_CRC/pi)^(-1/(2*m)) from R_N_global_repair_tick_certificate.json"
   ],
   "forbidden_inputs": [

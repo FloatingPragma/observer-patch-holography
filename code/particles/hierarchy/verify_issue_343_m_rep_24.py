@@ -56,7 +56,7 @@ CORPUS_ORIENTATION_DOUBLING_SOURCE = (
     "'Local/global resonance continuation for the hierarchy', "
     "quoted premise: 'reversible orientation doubles the product-adjoint "
     "dimension: m_rep=2 dim(su(3)+su(2)+u(1))=2(8+3+1)=24'; "
-    "Lean/ObserverPatchHolography/BridgeEquivalence.lean, which declares "
+    "https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/Lean/ObserverPatchHolography/BridgeEquivalence.lean, which declares "
     "m_rep = 24 and carries the theorem six_eq_mRep_div_betaEW"
 )
 
@@ -497,7 +497,7 @@ def build_certificate() -> dict[str, Any]:
         "U(1) Lie algebra dimension = 1 (abelian Lie algebra)",
         "conditional product-adjoint branch (paper/tex_fragments/DERIVATION_TECHNICAL_SUPPLEMENT_PORT.tex, corollary 'No simple-GUT X/Y gauge channel', quoted connected-adjoint premise)",
         "unoriented product-adjoint dimension 8+3+1=12 (paper/tex_fragments/DERIVATION_TECHNICAL_SUPPLEMENT_PORT.tex)",
-        "declared reversible orientation-doubling grammar (paper/deriving_the_particle_zoo_from_observer_consistency.tex, section 'Local/global resonance continuation for the hierarchy', quoted m_rep premise; Lean/ObserverPatchHolography/BridgeEquivalence.lean)",
+        "declared reversible orientation-doubling grammar (paper/deriving_the_particle_zoo_from_observer_consistency.tex, section 'Local/global resonance continuation for the hierarchy', quoted m_rep premise; https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/Lean/ObserverPatchHolography/BridgeEquivalence.lean)",
         "parametric global repair-tick law |g_*'| = (N_CRC/pi)^(-1/(2*m)) from R_N_global_repair_tick_certificate.json",
     ]
     forbidden_used = sorted(set(used_inputs) & FORBIDDEN_INPUTS)

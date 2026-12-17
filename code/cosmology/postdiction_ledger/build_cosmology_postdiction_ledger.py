@@ -998,7 +998,7 @@ def not_evaluable_rows(items: dict[str, Any]) -> list[dict[str, Any]]:
             measurement={"kind": "none"},
             measurement_display="none",
             dataset="no event likelihood evaluated",
-            citation="docs/FROZEN_PREDICTION_LADDER.md, row FZ-14",
+            citation="claims/frozen_prediction_register.json, entry FZ-14",
             public_input_ids=[],
             corpus_source_ids=["ringdown_fz14_registration"],
             sigma_distance=None,
@@ -1239,7 +1239,7 @@ def render_markdown(receipt: dict[str, Any], receipt_sha256: str) -> str:
         "original multiplicity weights and per-chain burn-in, and reports exact "
         "empirical posterior tail positions and chain sensitivity. It supplies "
         "no additional independent dataset or FZ-15 verdict. The "
-        "[public-data correspondence audit](../../../docs/research/PUBLIC_DATA_PREDICTION_AUDIT.md) "
+        "[public-data correspondence audit](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/docs/research/PUBLIC_DATA_PREDICTION_AUDIT.md) "
         "distinguishes these conditional cosmological restrictions from a "
         "derivation using native observer records. The scalar tilt is a free "
         "primordial input of the baseline model; fixing it is a conditional "

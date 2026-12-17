@@ -24,7 +24,6 @@ SOURCE_PATHS = (
     'Lean/Screen/A5PortAction.lean',
     'Lean/Screen/LocalFaceMaxwellAction.lean',
     'Lean/Screen/TemporalMaxwellEvolution.lean',
-    'Lean/Screen/WhitneyMaxwellDynamics.lean',
 )
 
 

@@ -45,7 +45,7 @@
     },
     "repair_round_invariant": {
       "artifact": "code/particles/hierarchy/certificates/R_m_rep_24_certificate.json",
-      "artifact_sha256": "sha256:ab32559252f37177991d6d43d6e9e9133f4c322260e0c74868a935f3456d7215",
+      "artifact_sha256": "sha256:d2094ee4e593b509e789a1a771939247414916a8a03389650977b7e149bbf42e",
       "branch_scope": {
         "cyclic_scheduler_branch": "the global repair cycle visits each oriented primitive exactly once per cycle, so the induced linear shift on the oriented support is a cyclic permutation whose order equals m_rep",
         "product_adjoint_branch": "the active observer-visible current algebra is su(3)+su(2)+u(1), with no extra visible U(1) or mixed X/Y generators; a screen selector, global quotient, and matter-menu completeness are not premises",
@@ -74,7 +74,7 @@
     }
   },
   "artifact": "oph_edge_center_clock_certificate",
-  "artifact_sha256": "sha256:888c1f27fc11850480c9122e0c322dad6ff2971846952a82979f26ec66dd26da",
+  "artifact_sha256": "sha256:0619cfe0a4a14eefbb994695d9e07166bae06d8fb1dc5f80ac51ca4c96bf7c90",
   "branch_boundaries": {
     "e_branch_as_primary": {
       "reason": "the e branch is a diagnostic; selecting it as primary fails closed",
