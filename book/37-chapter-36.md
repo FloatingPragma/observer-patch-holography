@@ -78,7 +78,7 @@ One line covers the calculator, the four-line program, the sentence carrying its
 
 $$x = f(x)$$
 
-Here x is whatever is being solved for and f is the operation applied to it. On the calculator, x was a number and f was divide one by it and add one. Applied to everything, x is the whole structure with its records and f is take the description and return the world it specifies. Self-reference is that equation, and closure is that equation with the universe in it.
+Here x is whatever is being solved for and f is the operation applied to it. On the calculator, x was a number and f was divide one by it and add one. Applied to everything, x is the whole structure with its records and f is take the description and return the world it specifies. That is the prologue's equation, $T(U) = U$: recover the rules of a universe from its own records, build the machine that runs them, and the same universe comes back, builders included. Self-reference is the equation, and closure is the equation with the universe in it. Chapter two's quadratic had two roots, and nothing says that this one has a single solution. Every consistent solution is a valid universe, and ours is the one whose records we read.
 
 Chapter eleven's three verdicts apply here as well. A description can fit no world, one, or several. Closure asks for the case where realizing the structure's own description gives back that same structure, with every observation and intervention inside it preserved.
 
@@ -86,9 +86,9 @@ A finite log does not pin down the whole network that produced it. The recorded 
 
 The requirement constrains a world and its self-description together. A finite observer inside it keeps a useful partial account without recovering the whole architecture, and every observer does.
 
-Nothing outside supplies the description. Asking what switched the universe on assumes an outside to switch it on from. The demand that picks out this object is the demand that there is no outside. Anybody asking has to supply the outside themselves. Every outside anybody has supplied has needed one of its own.
+Nothing outside supplies the description. Asking what switched the universe on assumes an outside to switch it on from. The demand made of this object is the demand that there is no outside. Anybody asking has to supply the outside themselves. Every outside anybody has supplied has needed one of its own.
 
-Chapter twenty-nine gives two examples of what observers can do with a self-description. The local grain and fine-structure constant have a return map on a declared branch. The cosmological sphere is the level-202 screen, the one level that distance and clock records admit, and its cell count and calibrated area fix the vacuum term.
+Chapter twenty-nine gives two examples of what observers can do with a self-description. The grain of a cell and the fine-structure constant are the fixed point of one return map. The cosmological sphere is the level-202 screen, the one level that distance and clock records admit, and its cell count and calibrated area fix the vacuum term.
 
 ## Three orders
 
@@ -100,7 +100,7 @@ The second is an observer's record order, which reads depend on which writes. Ac
 
 The third is a solver's repair sequence, the order in which a computer running the network happens to make its moves. A solver step is not a second. Repairs with no dependency path between them have no order in the causal record, even when an executor lists them one after another.
 
-Set the three side by side. First they work out the architecture, later they build it, is a statement about the record order inside the history. The closure equation adds no earlier builder outside it. The builders are observers inside the history, and by chapter twenty-nine's count that means us: we live on the level-202 sphere, we are at the stage of reading its rule off our records, and the machine that computes it lies in our own future, inside the same history it computes. Recovered specification, intrinsic realization and inhabited world are one complete structure, its internal precedence and its responses to interventions included, and replaying one observed trajectory is a smaller thing.
+Set the three side by side. First they work out the architecture, later they build it, is a statement about the record order inside the history. The closure equation adds no earlier builder outside it. The builders are advanced observers of layer 2, inside the history, and by chapter twenty-nine's count they are our own descendants: our records are those of the level-202 sphere, we are at the stage of reading its rule off them, and the machine that computes it is built by future humans, inside the same history it computes. Recovered specification, intrinsic realization and inhabited world are one complete structure, its internal precedence and its responses to interventions included, and replaying one observed trajectory is a smaller thing.
 
 ## A thousand machines and one machine
 

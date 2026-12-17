@@ -44,10 +44,12 @@ A selector settles an ambiguous fiber, and chapter forty found one on the board:
 
 Observers capable of running a repair law act within the history. Working out an architecture before building it is an order of events inside the structure, and the closure condition on the complete structure is timeless. The choosing happens inside, in the order the records keep, by the observers who hold them.
 
+The machine needs somebody like that. Its cells run one rule and have no choice about it, and the laws are what their repairs leave. The patch around each of them is its history, the patches hold one four-dimensional world in common, and in that world patterns of very many cells took up repairing themselves, then planning, then reading the rule. The last thing on the list is to build the machine that runs it, and nothing in layer 1 can decide to. That part of the universe is written by whoever comes after us, and they will be working from our records.
+
 ## Thirty-nine rungs
 
 1. Why is the universe so hard to reverse engineer? Every program that tried surrendered one assumption and defended the arena.
-2. Why is there anything rather than nothing? Self-consistency alone picks one number out of the continuum, 1.6180339887.
+2. Why is there anything rather than nothing? A structure has to account for itself, and a demand of that kind cuts a continuum down to definite numbers, such as 1.6180339887.
 3. Why would a universe need anybody in it? Put the stage in first and the stage is the one thing left unexplained.
 4. Why do two descriptions ever agree? They have to match where both look, and a loop of exchange rates has to return what it started with.
 5. Why do you and I see the same table? Whatever differs between two descriptions of it was never physical.
@@ -58,11 +60,11 @@ Observers capable of running a repair law act within the history. Working out an
 10. Why doesn't it matter who goes first? 102,415 disagreeing seams reach zero, sixteen shuffled replays return one identical finishing state, and Newman's two conditions say every other order lands there too. On a simulated sphere of 20,971,520 observers, counting gateways before the run says when observer 0's last news arrives, at version 6,143 of its own journal.
 11. What does everybody actually end up holding? Objective reality is the observable normal form, unique relative to the boundary data.
 12. Why is the world made of relations and not of things? The sourced action is gauge-invariant if and only if the source is conserved.
-13. What is one piece of reality actually made of? Six parts and six moves, and a bounded interface is a bound on what can be known about a region.
+13. What is one piece of reality actually made of? An echosahedron has six parts and six moves, and a bounded interface is a bound on what can be known about a region.
 14. Why twelve? A closed carrier with five seams at every port admits twelve ports, thirty seams and twenty faces, and no other count.
-15. Why does space have three directions? Each observer reconstructs a ball from its own patch of a two-dimensional screen, and the ball has three; inside every carrier the slowest-fading block of repair has the same three.
-16. Why does time run, and only one way? Every commit throws away what it resolved and every quantum repair drains coherence, so the arrow comes from repair and owes nothing to how the universe started.
-17. Why is there a speed limit? The angle-preserving transformations of an observer's sky are the Lorentz transformations, and records reading their neighbors round by round fill out exactly the cone those transformations preserve.
+15. Why does space have three directions? The patch of screen around an observer is its history, and the ball it reconstructs from that patch has three; inside every carrier the slowest-fading block of repair has the same three.
+16. Why does time run, and only one way? Every commit throws away what it resolved and every quantum repair drains coherence, so the arrow comes from repair and owes nothing to any starting arrangement.
+17. Why is there a speed limit? The angle-preserving transformations of an observer's sky are the Lorentz transformations, and records reading their neighbors round by round fill out exactly the cone those transformations preserve, in one spacetime that all of them share.
 18. Why does anything have energy? Energy is the generator of a region's own clock, and the upkeep of anything that persists, read on that clock, is energy too. Weighing it takes a push or a cost of making the thing out of empty space.
 19. Why can't you ask everything at once? Refusing to answer two questions together is what makes an undocumented machine readable from a seat inside it, the questions that refuse nothing form the center where records sit, and an observer built from those parts runs on a laptop.
 20. Why does nature cheat, but only by exactly 2√2? The ceiling is a product of commutators, and sits at 2.8284.
@@ -78,10 +80,10 @@ Observers capable of running a repair law act within the history. Working out an
 30. What is a Lagrangian, and why is it the last thing? It is the shortest description of everything the earlier chapters derived, written down last, with every symbol on it accounted for.
 31. Why does anything move? The inverse-square exponent is a subtraction, three directions less one.
 32. Why was every open problem the same problem? Each one asked about a container, and with observers put first each one has a short answer.
-33. Why was Newton right for two hundred years? Redundancy is what makes anything definite, and the layer he wrote down has no motion of its own.
+33. Why was Newton right for two hundred years? Redundancy is what makes anything definite, and the records he wrote down have no motion of their own.
 34. What is anything made of? Ten entries, each a rate, a count, a rank, a cost or a commitment, and no substances.
-35. Why these laws and not others? The average score climbs at the rate the survivors disagree with each other, the rule that takes the whole share is the static rule of the primitive observer, and the laws of physics are what that rule cannot erase.
-36. Why does the loop have no beginning? The complete history is its own intrinsic realization, and its closure equation carries no step counter and no outside start. Its builders are us, working out the rule now and building the machine in our own future.
+35. Why these laws and not others? Every native observer runs one fixed rule, the only fair one. What its repairs erase loses share, what they cannot erase is what we call the laws of physics, and stars, cells and people grow on those laws.
+36. Why does the loop have no beginning? The complete history is its own intrinsic realization, and its closure equation carries no step counter and no outside start. Every consistent solution is a valid universe. The builders of ours are people: we work out the rule, and future humans build the machine.
 37. Why does anything try to persist? No amount of private repair reaches a state that one network update reaches with certainty.
 38. Why is a bacterium freer than an atom? Room to be otherwise increases the further down the tree you go.
 39. Does it feel like anything, and what is left to decide? The endpoint is fixed relative to the boundary data, and what you admit, emit, repair, ignore, confess, protect and amplify is the boundary data.

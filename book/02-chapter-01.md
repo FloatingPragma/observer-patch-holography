@@ -78,7 +78,7 @@ Then, in the 1970s, everybody set out to finish the job. The next fifty years pr
 
 **Grand unification, 1974.** Howard Georgi and Sheldon Glashow noticed that the three forces of the Standard Model would fit tidily inside a single larger symmetry, and published a paper called "Unity of All Elementary-Particle Forces". The idea was tidy in a way that felt like evidence. Quarks carry charges in thirds, which had never made sense and which suddenly did, because inside the larger symmetry a quark and a lepton are two faces of one object and the thirds are forced. The particles of one generation, which in the Standard Model are a list you write out, became a structure. And the three force strengths, which drift slowly with the energy you probe at, appeared to converge on a single value at an energy around ten to the sixteenth times that of a proton at rest. It was the most beautiful idea in particle physics and it made a prediction: if the forces are aspects of one symmetry, then quarks can turn into leptons, and the proton, which everybody had assumed was stable forever, decays.
 
-The predicted lifetime was around ten to the thirty-first years. The universe is about fourteen billion years old, so you do not sit and watch one proton. You watch ten to the thirty-third of them for a year and wait for one to go. Which is what Super-Kamiokande is: fifty thousand tons of ultrapure water in a mine under a mountain in Japan, lined with photomultiplier tubes, watching since 1996 for a single flash of the right shape.
+The predicted lifetime was around ten to the thirty-first years. By the standard reckoning the universe is about fourteen billion years old, so you do not sit and watch one proton. You watch ten to the thirty-third of them for a year and wait for one to go. Which is what Super-Kamiokande is: fifty thousand tons of ultrapure water in a mine under a mountain in Japan, lined with photomultiplier tubes, watching since 1996 for a single flash of the right shape.
 
 Nothing has happened. The floor on the proton's lifetime has been pushed past ten to the thirty-fourth years, three orders of magnitude beyond the original prediction. The simplest version of the theory has been dead for decades. The program did exactly what a scientific program should do. It made a specific claim, a detector was built under a mountain to check it, and the answer was no.
 
@@ -122,7 +122,7 @@ The rule. One rule, drawn from a space of candidates that is not small, wanted b
 
 Which is Fermi's objection arriving one floor up. Four parameters will fit an elephant. A free rule carries more freedom than any list of parameters does, because the parameters are what a rule has once somebody has chosen one. The arena came off the board and the largest adjustable thing anybody has written down went on in its place.
 
-So the tally closes on a question rather than a fifth entry. Delete the arena, and what selects the rule? It cannot be a search run from outside, because the outside is the thing that was just deleted. Whatever does the selecting has to be inside, and has to be something the world does to itself.
+So the tally closes on a question rather than a fifth entry. Delete the arena, and what fixes the rule? It cannot be a search run from outside, because the outside is the thing that was just deleted. Whatever fixes it has to be inside, and has to be something the world does to itself.
 
 ## What is left
 

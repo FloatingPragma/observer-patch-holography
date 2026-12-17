@@ -138,7 +138,7 @@ That is the lock. The down quark and the electron are separated by everything. T
 
 ## Three at the least, five at the most
 
-That fixes the charges of the stated internal representation. In experiment the matter roster occurs three times over; deriving that multiplicity is a further task.
+That fixes the charges of one list. Experiment finds the list three times over.
 
 The muon is a heavier electron and nothing else: the same charge and the same weak behavior, with a lifetime of two microseconds. The tau is heavier again. Behind each of them sits a full copy of the fifteen-state roster, quarks included. Isidor Rabi supplied the standard phrasing on being told about the muon, "who ordered that", and it holds for the third copy as well.
 
@@ -158,9 +158,9 @@ Species of matter push the other way, back toward ordinary screening, and each f
 
 Which leaves three, four or five: a floor set by the difference between matter and antimatter, a ceiling set by asymptotic freedom, and nothing in either constraint that picks a number.
 
-The carrier supplies a rank for a family response. The twelve ports of chapter fourteen sit on a solid with twenty triangular faces, the sixty rotations carry any face to any other, and each face has its own threefold rotation cycling its three corners. A family is a direction a particle's core can occupy in a band of the carrier's response that carries that threefold turn. Chapter fifteen inventoried what is available: the twelve directions break into uncuttable pieces of sizes one, three, three and five, and the piece of size one takes the same value under every rotation and so carries no phase whatever. There is no irreducible piece of size two or four in this particular port representation. This alone does not exclude other generation counts: a generation space need not be one irreducible port band, and repeated internal copies need a dynamical explanation.
+The carrier supplies a rank for a family response. The twelve ports of chapter fourteen sit on a solid with twenty triangular faces, the sixty rotations carry any face to any other, and each face has its own threefold rotation cycling its three corners. A family is a direction a particle's core can occupy in a band of the carrier's response that carries that threefold turn. Chapter fifteen inventoried what is available: the twelve directions break into uncuttable pieces of sizes one, three, three and five, and the piece of size one takes the same value under every rotation and so carries no phase whatever. There is no piece of size two or four among them.
 
-The three eligible pieces have prices. Ask what it costs the screen to carry a family band in each of them, and the three answers are five minus the square root of five, six, and five plus the square root of five: 2.7639, 6 and 7.2361. The lowest nontrivial response band has rank three. Identifying its three directions with three propagating fermion generations requires the same source to provide their preparation, chiral currents and interactions. The spectral ordering is exact; that physical identification is not established by the ordering alone.
+The three eligible pieces have prices. Ask what it costs the screen to carry a family band in each of them, and the three answers are five minus the square root of five, six, and five plus the square root of five: 2.7639, 6 and 7.2361. The lowest nontrivial response band has rank three. The ordering is exact. Finding the three families on the three directions of that band, with their currents and interactions, is work in progress.
 
 The count has been read off from the other side as well. Through the 1990s the four detectors at CERN's Large Electron-Positron collider measured how often the Z boson decays into things nobody sees, which is neutrinos, and divided by the rate for a single species. The full data set gives 2.9840 plus or minus 0.0082 light neutrino species, which is three to within a percent.
 

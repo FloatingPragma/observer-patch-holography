@@ -118,8 +118,6 @@ A memoryless rule therefore has an additive probability score. If its update pro
 
 Nothing in the probability identity looks ahead. Its endpoint belongs to a completed history, the same way a receipt has a total printed at the bottom. A local repair program can assign the corresponding additive score through its transition rule. That explains the score without a manager; it does not prove that every repair run minimizes a physical action.
 
-The tally of improbability is exact for the stated stochastic rule. Its relation to stationary physical action is an additional mathematical question, not a consequence of taking a logarithm.
-
 ## Plateau's wire frames
 
 Joseph Plateau lost the sight of both eyes by the end of 1843, at forty-two. Ghent promoted him to full professor a few months later, and for the next four decades his wife Fanny, and afterwards his son and son-in-law, did the seeing for him. They dipped wire frames of every shape into soapy water mixed with glycerine, drew them out, and described aloud exactly what surface had formed. In 1873 he published nearly a thousand pages on the statics of liquids held together by molecular forces alone, every word of it dictated. Jean Taylor proved his rules about how the films meet each other in 1976, a hundred and three years afterward, as consequences of minimizing area.
@@ -130,7 +128,7 @@ The settling is also too fast to see. By the time the frame is steady in your ha
 
 ## The interaction coefficients
 
-In the proposed common field description, exact invariant tensors connect the fifteen-state matter representation to one Higgs doublet and its conjugate. They give the allowed up, down and charged-lepton channels of chapter twenty-seven. Gauge and Lorentz covariance constrain those channels once their field representations have been supplied. Three family copies make each coupling a three-by-three table of complex numbers. Deriving the common interacting field state and the number of physical families is separate from listing its invariant tensors.
+Exact invariant tensors connect the fifteen-state matter representation to one Higgs doublet and its conjugate. They give the allowed up, down and charged-lepton channels of chapter twenty-seven. Three family copies make each coupling a three-by-three table of complex numbers.
 
 The tables are where the effective masses and mixing angles are encoded.
 

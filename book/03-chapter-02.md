@@ -116,9 +116,9 @@ A number that a process leaves alone is called a **fixed point**. This is the fi
 
 Look at the shape of that demand rather than at the number it produced. The equation reads x equals one plus one over x. The unknown stands on both sides of the equals sign. What is being solved for appears inside its own specification, which in most arguments is the move that gets called circular and thrown out. Here it is the entire mechanism. Take the self-reference out and no equation is left, only a continuum with nothing in it to prefer.
 
-That is the shape of the answer to the question in the title. A requirement severe enough to have exactly one solution.
+That is the shape of the answer to the question in the title. The demand is self-reference: a structure has to account for itself, and whatever meets the demand without contradicting itself stands, with nothing outside it needed to hold it up.
 
-That quadratic has two roots. The other is minus 0.618034. Check it: one divided by minus 0.618034 is minus 1.618034, and adding one gives you minus 0.618034 back. It is a fixed point, exactly as much as the other one is. But start your calculator anywhere near it and the numbers do not settle there, they flee. Being a point that a process leaves alone is one property. Being a point that a process moves toward is a different property. A structure can perfectly well have fixed points that nothing ever arrives at.
+That quadratic has two roots. The other is minus 0.618034. Check it: one divided by minus 0.618034 is minus 1.618034, and adding one gives you minus 0.618034 back. It is a fixed point, exactly as much as the other one is. But start your calculator anywhere near it and the numbers do not settle there, they flee. Being a point that a process leaves alone is one property. Being a point that a process moves toward is a different property. A structure can perfectly well have fixed points that nothing ever arrives at. And a demand of this shape can be met more than once. Every structure that meets it is as good a solution as any other, and the demand alone does not say which one you are sitting in.
 
 ## What one requirement is worth
 
@@ -130,9 +130,9 @@ Require nothing and you get nothing. This is the part that sounds wrong, because
 
 Which is the same failure the bank ledger had, arrived at through the opposite door. A contradiction permits every conclusion and therefore asserts nothing. A structure with no constraints permits every configuration and therefore is nothing. Total inconsistency and total freedom are emptiness. A great deal of confused metaphysics comes from noticing only one of them.
 
-Between those two failures is a window, far narrower than anybody expects. Put a small number of requirements on a structure and what survives is not a comfortable family of possible worlds to choose among. It is very nearly one world, with a definite number of directions in it, a definite list of things it is allowed to contain, and definite numbers attached to them, none of which anybody selected. The golden ratio is that phenomenon at the smallest scale it can occur at: one requirement, one survivor, out of a continuum.
+Between those two failures is a window, far narrower than anybody expects. Put a small number of requirements on a structure and each world that survives them is definite, with a definite number of directions in it, a definite list of things it is allowed to contain, and definite numbers attached to them, none of which anybody selected. The golden ratio is that phenomenon at the smallest scale it can occur at: one requirement, and out of a continuum come a number and its negative partner. Which survivor is yours is settled by measurement.
 
-This cuts both ways and the second way is the uncomfortable one. If adding a requirement collapses a continuum to a point, then a requirement that slips in without being noticed produces a world that arrives without being earned. Chapter one is three centuries of exactly that going wrong. So the constraints have to be counted, they have to be few, and every one of them has to be visible.
+This cuts both ways and the second way is the uncomfortable one. If adding a requirement collapses a continuum to a point or two, then a requirement that slips in without being noticed produces a world that arrives without being earned. Chapter one is three centuries of exactly that going wrong. So the constraints have to be counted, they have to be few, and every one of them has to be visible.
 
 ## Three requirements
 

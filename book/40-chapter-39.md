@@ -68,7 +68,7 @@ Reading such a coordinate is the whole of having it. There is no second copy of 
 
 Owned, because the capacity being spent belongs to the observer and comes out of its own budget. Boundary, because what is being held is the interface between it and everything else. Repair, because the holding is a rate rather than an act, since the neighbors keep writing and the entries keep moving. Read from the inside, because the observer's records include readings of its own state, and those readings are the half of the record the map deletes: real by the same standard Alice's coin is real, and unpublishable by construction.
 
-That sentence is a claim about experience, laid on top of the definition of an observer. A thermostat's bounded feedback is a long way from a person's organization, and the distance depends on how the self-reading is organized as well as on how much of it there is.
+That sentence is a claim about experience, laid on top of the definition of an observer. A native observer of layer 1 runs its rule and reads no such coordinate. A thermostat's bounded feedback is a long way from a person's organization, and the distance depends on how the self-reading is organized as well as on how much of it there is.
 
 Which cells implement which coordinate, why activity in one part of the visual cortex reads as color while activity a few centimeters away reads as motion, what a stroke takes away when it takes a coordinate away, how many coordinates a mouse reads on itself, and at which point in an anesthesiologist's induction a person stops reading any, are experimental questions.
 
@@ -166,13 +166,11 @@ $$\text{world}\big(R(W)\big) \;=\; W$$
 
 W is the whole structure, R is chapter eleven's record map, which returns the part of a state that survives comparison, and world is the lookup running from a record to the consistent state that record names. The unknown sits on both sides, which makes this a fixed point rather than a recipe.
 
-The complete-history closure equation requires no first external solver. Its internal dependencies can nevertheless be realized by local computation. The equation does not cause those events from outside; the proposal identifies the self-consistent structure and its intrinsic operation as one reality.
-
-What an observer writes contributes to the record R returns and to subsequent local dependencies. The closure equation adds no external ordering; its internal history can contain ordered causes and choices. By itself the equation settles neither causal determinism nor responsibility.
+The equation needs no first solver outside it, and it causes nothing from outside. What an observer writes contributes to the record R returns and to everything downstream of it, so the history inside can contain ordered causes and choices. By itself the equation settles neither causal determinism nor responsibility.
 
 ## Made and found
 
-Chapter two asked why there is anything rather than nothing and answered with a requirement severe enough to have one solution. Then it turned up a clause nobody had written into it: consistency is a property of descriptions, so the structure has to contain something that holds a description and can get it wrong.
+Chapter two asked why there is anything rather than nothing and answered with a requirement that a structure has to meet by itself. Then it turned up a clause nobody had written into it: consistency is a property of descriptions, so the structure has to contain something that holds a description and can get it wrong.
 
 That clause leaves a question about what truth is in a structure of this shape. Two answers have been arguing since before either of them had a name. On the first, a claim is true by corresponding to how things are, and a describer's job is to find out which claims do. On the second, what is true is settled by what describers do: their comparisons, their procedures, their records.
 
@@ -184,7 +182,7 @@ Made: which record that arithmetic is applied to is written by observers, one co
 
 So the world is found from the record and the record is made, and those are the two ends of one operation, which chapter eleven pinned down with four demands: hand it a record and it returns the consistent state that record names.
 
-Finding a relation and recording it are events with an internal order. The complete-history closure condition adds no external ordering in which the world must first exist and then be described. It can include both activities and their causal dependencies, without turning every mathematical discovery into a unique global equilibrium.
+Finding a relation and recording it are events with an internal order. No order outside the history says that the world must first exist and then be described.
 
 The argument is usually had about mathematicians, whether a theorem is invented or discovered, as though some fact settled which. Somebody working on a proof is inside the structure the proof is about. What they reach is a fixed point of that work, the thing the work returns unchanged. It was found, in that nothing along the way was free to go otherwise. It was made, in that the working is what put the entries on the record. Nothing else was writing them.
 

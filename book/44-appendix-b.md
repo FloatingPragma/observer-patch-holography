@@ -20,7 +20,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Bit.** The answer to one well-chosen yes-or-no question, and the unit anything measured in questions is counted in. Erasing one releases heat, and how much depends on nothing about the device, only on the temperature around it.
 
-**Carrier.** The finite wiring of the model: twelve ports at the corners of a twenty-sided solid, thirty seams joining them, twenty triangular faces. The structural numbers of the physics are read off that arrangement.
+**Carrier.** The finite wiring of an echosahedron: twelve ports at the corners of a twenty-sided solid, thirty seams joining them, twenty triangular faces. The structural numbers of the physics are read off that arrangement.
 
 **Causal diamond.** Everything after one event and before another: two cones joined at the rim. In a population of records whose count measures volume, the count inside one approaches its volume, and the fourth root of a ratio of two such counts is a ratio of durations. Whether a given population's counts measure volume is a measurement of its own.
 
@@ -42,6 +42,8 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Commutator.** What you get by doing two operations in both orders and subtracting. Zero means the two questions can be answered together, and anything else is the amount by which they cannot.
 
+**Composite observer.** A patch of many cells that acts as one observer, also called an observer of layer 2. Stars, molecules, plants, animals and humans are composites, and their repairs grow more flexible and intelligent on the way up. The pooled journal of a group of cells is the ball of contacts around the group.
+
 **Consistency.** A description is consistent when it does not require two incompatible things at once. An inconsistent one buys nothing, because a ledger saying the account holds both nothing and a hundred pounds justifies any withdrawal you like.
 
 **Decoherence.** The usual word for what happens to alternatives once a record has been written and the comparisons between them stop being available. The mechanism is the record.
@@ -59,6 +61,8 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 **Direction split.** The fork at every repair: spend your own capacity on a private update, or spend the capacity shared out on the overlap. Some outcomes are reachable only the second way.
 
 **Duality.** Wave and particle are one thing at two depths of record. Between commits there is a spreading pattern with a phase whose questions refuse to commute; at a commit there is a record, and records hold ordinary numbers.
+
+**Echosahedron.** An icosahedral cell with twelve ports, three of which lead to neighboring cells. One sits behind each triangle of the screen, and each is a native observer.
 
 **Effective description.** An account that works over a stated range, takes its constants from measurement, and can point to where it will break. Every working piece of engineering physics is one.
 
@@ -132,6 +136,8 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Lagrangian.** A function of configurations and their rates, or a field density, whose action gives equations of motion. It compresses dynamics, and it comes last: every symbol on the Standard Model's line has an account in the structure before the line is written. Different lines can compress the same histories, so the line is a summary and the histories are the evidence.
 
+**Layer 1 and layer 2.** Layer 1 is the native observers, which run one fixed repair rule and leave the laws of physics behind. Layer 2 is the composite observers that build up on those laws, humans included.
+
 **Leaky abstraction.** An account that lets you get on with the work while the machinery stays out of sight, good until the machinery does something the account has no words for. Joel Spolsky wrote the rule down in 2002, and the everyday container picture of space and time leaks in at least six places.
 
 **Mass.** A particle's rest energy divided by the square of the speed of light: the excess maintenance its core costs per tick, read on the region's clock. In the relativistic description it is the invariant in \(m^2c^4=E^2-c^2p^2\). Weighing it takes a push that transfers a known momentum, or the cost of making the thing out of a calibrated vacuum.
@@ -144,9 +150,9 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Momentum.** What a pattern carries as it drifts across the seam network, conserved because the laws do not care where you are. Newton listed it second among his definitions and called it the quantity of motion.
 
-**Native observer.** The smallest observer the model runs: one triangular cell of the screen, holding twelve ports and joined to three neighboring cells by gateways. It compares material across a gateway only after both ends have enrolled it. It keeps a journal of every reading its neighbors' earlier versions supplied and closes it at the first comparison that adds nothing. The journal's version number counts gateways crossed, and each committed record is one tick of the observer's clock.
+**Native observer.** The smallest observer there is: one echosahedron behind one triangle of the screen, joined to three neighboring cells by gateways. It runs the reciprocal seam law, has no goal and no choice, and does not think. It compares material across a gateway only after both ends have enrolled it. It keeps a journal of every reading its neighbors' earlier versions supplied and closes it at the first comparison that adds nothing. The journal's version number counts gateways crossed, and each committed record is one tick of the observer's clock.
 
-**Natural selection.** Variation, heredity and differential persistence running together. The list closes at three, and nothing on it decides anything. At the bottom it runs on patterns under one static rule: what persists under repair is physics, from conserved totals to stable defects. Self-repairing patterns built from those persist and copy, and the same arithmetic runs on them.
+**Natural selection.** Variation, heredity and differential persistence running together. The list closes at three, and nothing on it decides anything. On layer 1 it is persistence under one static rule, with no offspring: what persists is physics, from conserved totals to stable defects. On layer 2 patterns built from those repair and copy themselves, and the same arithmetic runs on them.
 
 **Net of algebras.** An assignment to every region of the questions answerable inside it, where a region contained in another carries the shorter list and two regions too far apart to signal carry lists that commute. This is what quantum field theory means by a field.
 
@@ -170,7 +176,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Particle.** A stable topological defect of the transport between carriers: a small core whose surrounding records have settled, with a loop around it carrying a twist no local repair can undo. Its charges are the twist and its mass is what the core costs to maintain. A particle of matter also holds a two-setting pointer that a full turn negates, which is its spin. It is carried from seam to seam with its charge intact and read at a commit as one count at one place.
 
-**Patch.** A bounded local system with its own state, its ports and a printed menu of moves: read, compare, choose, write, expose, verify. A patch carries no coordinates; positions come out of what patches record about each other.
+**Patch.** A bounded local system with its own state, its ports and a printed menu of moves: read, compare, choose, write, expose, verify. A patch carries no coordinates; positions come out of what patches record about each other. The patch of an observer is also the region of surface whose readings have reached it, which makes it that observer's history.
 
 **Pinching.** Sorting every question into the alternatives a record distinguishes, keeping the parts that fall inside one of them and deleting every comparison that only meant something across two. This is what writing a record does to an observer's algebra, and decoherence is the usual name for the result.
 
@@ -211,6 +217,8 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 **Seam.** Two ports routed to each other, which makes it the one place a disagreement can show up at all. Twelve observers wired into a twenty-sided solid have thirty.
 
 **Selector.** What settles an ambiguous fiber, where every record in existence is already satisfied and repair has nothing left to bite on. Which repair law gets run by the observers capable of running one is a selector.
+
+**Self-reference.** The demand that a universe explain itself, written $T(U) = U$: recover its rules from its records, build the machine that runs them, and the same universe comes back, builders included. Every consistent solution is a valid universe. Ours is the sphere split 202 times.
 
 **Spacetime.** The shared order of the observers' records, drawn as a smooth geometry with one time and three directions of space, the three each observer reconstructs from its patch of the screen. Every finite order can be drawn that way, with the curvature chosen by the drawing, and two directions of space or more than three work as well. The same drawing carries every finite network of quantum instruments with all its odds intact, so spacetime and each observer's quantum predictions are two descriptions of one recorded history. Which drawing matches what instruments read in every small region is work in progress.
 

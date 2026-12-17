@@ -14,7 +14,7 @@ That is two questions welded together, and both halves lean on a first instant s
 
 The hot dense era is the far end of a reconstruction built from records held inside finite patches. The microwave glow left over from when the plasma stopped being opaque is a record. So are the ratios of the light elements, the spectra of galaxies and the catalogs of supernovae. The Big Bang names the place where the record side of that reconstruction goes dark. As for before, the only ordering there is runs on committed repairs, and where none have committed the word has nothing to be a relation on.
 
-Two things follow. The arrow of time is not inherited from that era, since a commit destroys what it resolved, and does that at the ten billionth repair as thoroughly as at the first. And the early universe is the most constrained object there has ever been: twelve ports, three directions and one way round the arrow, with no earlier record for any of it to have come from. The grain, chapter twenty-nine's number for how fine a distinction a screen supports, shows up on the microwave sky, whose ripples are slightly stronger at large angles than at small ones. A forty-eighth of 1.6309682414 is 0.033979, and one minus that is 0.966021, the spectral index that measures the tilt. The Planck satellite measured 0.9649 give or take 0.0042. The Atacama Cosmology Telescope's 2025 analysis, joined with Planck and with maps of galaxies, sits higher, at 0.9743 give or take 0.0034. That combined analysis places 0.966021 in its lowest 0.6 percent, a tension the next generation of microwave maps will sharpen or remove, and the grain fails if the index lands well away from 0.966021.
+Two things follow. The arrow of time is not inherited from that era, since a commit destroys what it resolved, and does that at the ten billionth repair as thoroughly as at the first. And nothing about the cell waits on that era for an explanation: twelve ports, three directions and one way round the arrow are settled by the conditions on the cell, whatever any record says. The grain, chapter twenty-nine's number for how fine a distinction a screen supports, shows up on the microwave sky, whose ripples are slightly stronger at large angles than at small ones. A forty-eighth of 1.6309682414 is 0.033979, and one minus that is 0.966021, the spectral index that measures the tilt. The Planck satellite measured 0.9649 give or take 0.0042. The Atacama Cosmology Telescope's 2025 analysis, joined with Planck and with maps of galaxies, sits higher, at 0.9743 give or take 0.0034. That combined analysis places 0.966021 in its lowest 0.6 percent, a tension the next generation of microwave maps will sharpen or remove, and the grain fails if the index lands well away from 0.966021.
 
 ## If none of this is fundamental, why does my car work?
 
@@ -44,7 +44,7 @@ The suspicion assumes the number could have been otherwise, which is what a para
 
 Count it instead. Every port meets five triangles, every edge belongs to two faces, and counting the same thing two ways forces the Euler relation, after which a spherical carrier has twelve ports, thirty seams and twenty faces. The count runs backwards as well, since twelve ports of that kind force the sphere.
 
-Change the degree and the arrangement fails. Drop the spherical closure and it fails. Try the cube and it admits no such structure at all. Then the wiring: of the 10,395 ways to pair the ports up, incidence at distance three selects one. Each of the nineteen numbers typed into the one line can be dialed to a different value and the equations survive. Twelve has nothing to turn. Move it to thirteen and the alignment that lets two patches compare readings stops existing. There is no thirteen-port world sitting elsewhere with slightly different physics in it.
+Change the degree and the arrangement fails. Drop the spherical closure and it fails. Try the cube and it admits no such structure at all. Then the wiring: of the 10,395 ways to pair the ports up, incidence at distance three selects one. Each of the nineteen numbers typed into the one line can be dialed to a different value and the equations survive. Twelve has nothing to turn. Move it to thirteen and the alignment that lets two patches compare readings stops existing. A thirteen-port version of this cell, with slightly different physics in it, is not on offer. Universes built to some other plan are another question, and nothing here rules them out.
 
 ## If space is not a container, where is any of this happening?
 
@@ -108,7 +108,7 @@ Every one of these numbers was measured decades before the arithmetic that lands
 
 The complaint assumes flexibility, and flexibility is countable.
 
-Every map here is fixed before its output is read. The grain equation has one solution and no dial. A scheme that matches a table by adjusting itself leaves fingerprints, a parameter whose value tracks the target, and there is none here to find.
+Every map here is fixed before its output is read. The grain equation of the cell has one solution and no dial. A scheme that matches a table by adjusting itself leaves fingerprints, a parameter whose value tracks the target, and there is none here to find.
 
 Because the horizon's capacity is fixed, dark energy's pressure-to-density ratio is exactly minus one at every epoch, $w=-1$, with no field rolling anywhere to absorb a change. The test is live: five thousand and twenty robotic fibers on the four-meter Mayall telescope at Kitt Peak collect the spectra that decide it. Their second data release leans against a constant ratio, by 2.6 to 3.9 standard units across its combinations, and the third release is the test fixed in advance. A measured evolution of $w$ breaks the account.
 
@@ -132,7 +132,7 @@ Put the question to the inventory and look for the second end. Name the entry th
 
 The word computed arrives with fake attached to it. Watch one repair: a disagreement that was there is gone, the total sits where it started, and which of seven arrangements the seam held is gone from the readings. That is a change in the world, carried out by arithmetic. Coffee tastes the way it does by the same route, and so does a magnetic field. And nothing is stepping any of it: eighty-one thousand nine hundred and twenty patches reached agreement on every seam between them without a tick from anywhere. The cycles in that run's trace belong to the computer that kept it.
 
-Appendix D explains how to replay the simulated world's law and the separate finite observer examples on a laptop. The laptop is inside the world that rule describes. Running the program makes a model of the rule, the way a weather program makes a model of rain, and nothing outside the world is running the world.
+Appendix D explains how to replay the simulated world's law and the separate finite observer examples on a laptop. The laptop is inside the world that rule describes. Running the program makes a model of the rule, the way a weather program makes a model of rain. The machine of chapter thirty-six, the one that computes the whole history, is inside as well, built by observers who live there, and nothing outside the world is running the world.
 
 ## Does an observer have to be conscious?
 
@@ -140,7 +140,7 @@ Observer-first sounds like a claim that the universe waits to be noticed. The ve
 
 The assumption is that observing is a mental act, so the word carries a mind wherever it goes.
 
-Keeping records takes three things and not one of them is a mind: a bounded view, somewhere to write, and a reading that makes a difference. A thermostat screwed to a classroom wall has all three. None of the results built on the list requires an observer to have a mind.
+Keeping records takes three things and not one of them is a mind: a bounded view, somewhere to write, and a reading that makes a difference. A thermostat screwed to a classroom wall has all three. The native observers whose repairs leave the laws of physics have no more than that: they run one rule, and do not think. None of the results built on the list requires an observer to have a mind.
 
 Consciousness is a special case, defined in chapter thirty-nine at the size the structure supports: owned boundary repair, read from the inside. An observer that holds coordinates on its own state, and computes its next move off them, is reading the half of the record that the map to the public list deletes. Which organizations of that reading are lived, and how finely a person's runs, are questions that chapter takes up. Nothing in the structure lets a wish move an entry.
 
@@ -150,9 +150,9 @@ Observers build the account of the world and the world builds the observers. Any
 
 The objection assumes the loop is an argument, whose starting points would have to be in place before its conclusions.
 
-The fixed point is a complete history under its self-reference map. It needs no first solver outside it, and it contains internal causal order, local changes and the computations through which the structure realizes its dependencies. A terminating repair solver, a stationary state and an observer's calibrated clock are three different objects, and calling each of them a fixed point does not make them one.
+The fixed point is a complete history. It needs no first solver outside it, and it contains its own causal order, its local changes and the computations that carry them.
 
-A loop of this kind is a condition. It constrains a description and its realization together, the way an equation constrains its unknown, and the history either satisfies it or does not. Nothing in it needs to come first. Part of the demand can be checked on hardware: cut the run across a thousand machines and it finishes in the state the single machine finishes in, with the worker count, the restart history and the schedule appearing in none of the settled readings anybody inside can take.
+A loop of this kind is a condition. It constrains a description and its realization together, the way an equation constrains its unknown, and the history either satisfies it or does not. More than one history may, and each that does is a universe. Nothing in it needs to come first. Part of the demand can be checked on hardware: cut the run across a thousand machines and it finishes in the state the single machine finishes in, with the worker count, the restart history and the schedule appearing in none of the settled readings anybody inside can take.
 
 ## Does this mean my choices are already made?
 

@@ -112,6 +112,6 @@ The one line working physicists write down when somebody asks what the world is 
 
 None of which puts a small solid anywhere. The object in the case in New York is 3.2 centimeters of serpentinite lying on a shelf in a gallery. A screen is where an observer's accessible information lives. Being spherical was a statement about loops closing. An observer checks it by counting its own comparisons without ever standing outside anything. The three directions in that gallery are reconstructed from records held on a screen of pieces like this one. The count that produced the twelve used no direction anywhere in it.
 
-Twelve readings, one per port, is everything one piece of the world exposes about itself.
+Twelve readings, one per port, is everything one echosahedron exposes about itself.
 
 Twelve numbers. The world an observer finds when it looks around has three directions in it, no more and no fewer. Physics has always taken that three as given.
