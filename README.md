@@ -41,8 +41,8 @@ by machine.
   [Run it](#run-it) · [Experiments](https://floatingpragma.ai/experiments/reciprocal-seam.html)
 - **Pure logic.** Everything starts from one requirement: a universe that
   creates itself without contradiction, T(U) = U. Given the cell and its law,
-  the quantum rules, the forces and the geometry that observers record are
-  proved consequences, not assumptions. [The basis](docs/BASIS.md)
+  the quantum rules, the forces and the geometry that observers record follow
+  from them by proof. [The basis](docs/BASIS.md)
 - **Completeness.** One law carries the whole chain: quantum records, the forces
   of the Standard Model, lasting particles, a shared spacetime with gravity and
   the cosmological constant.
@@ -79,6 +79,17 @@ notes with their neighbours and fixing disagreements. Whatever survives every
 comparison is a shared fact, and space, time, fields and particles are the
 language observers use to describe those facts.
 
+Stand in a field and you see a flat Earth. It is the natural view from the
+ground, and a flat map serves well for a walk across town. It also makes puzzles:
+ships vanish hull first, and noon comes at different hours in different towns.
+Seen from orbit, each puzzle has a plain reason. Physics carries a picture of the
+same kind: space and time come first, as a stage, and the world has one state
+whether or not anyone records it. The famous puzzles of physics come from that
+picture. Turn it around, observers and their records first, and each puzzle
+below gets a plain reason, and the reason is a theorem or a run. General
+relativity and quantum field theory stay right, as the descriptions that
+observers make of their records.
+
 OPH turns that idea into a program you can run. The whole story has five parts.
 
 <p align="center">
@@ -105,17 +116,25 @@ That is the entire program. The sphere starts uniformly random, which is to say
 from nothing, and the cells repair until nothing is left to repair. What their
 repairs leave standing are the laws of physics.
 
-- **One history.** Whatever order the neighbours compare notes in, the same
-  shared history comes out. Checked in Lean for every finite network.
-  [Consensus paper](paper/reality_as_consensus_protocol.pdf)
+- **One history, and no true state of rest.** Whatever order the neighbours
+  compare notes in, the same shared history comes out, checked in Lean for every
+  finite network. So no record holds a master schedule, and with the one round
+  light cone that the turns of a cell leave, nothing marks who is really at rest.
+  [Consensus paper, Theorems 4.1 and 7.3](paper/reality_as_consensus_protocol.pdf) ·
+  [Spacetime paper, Theorem 3.11](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **The forces of the Standard Model.** Twelve ports that answer faithfully and
   turn with the cell leave exactly one algebra of forces, su(3) ⊕ su(2) ⊕ u(1):
   strong, weak and electromagnetic. In the records of the level 202 sphere the
   twelve answers are independent, the weakest by 14.58 standard errors.
   [Gauge paper](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)
-- **Quantum rules for records.** Each record is local, distant observers cannot
-  signal to each other, and probabilities add over disjoint events.
-  [Foundations](model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md)
+- **One outcome, and nothing collapses.** A measurement has one outcome because
+  it writes a record. Before that an observer holds expectations, and chances that
+  add up over separate records obey the Born rule, change by Lüders' rule when a
+  record is learnt and carry no signal to distant observers, as Gleason, Busch
+  and Lüders found. The quantum state is a reader's bookkeeping, and nothing
+  physical jumps.
+  [Event-algebra paper, Theorems 2.4, 3.2 and 6.4](extra/machine_checked_finite_event_algebras.pdf) ·
+  [Lean](Lean/EventAlgebra/OperationalBornBridge.lean)
 - **Particles are what repair cannot remove.** Take any of the 352 complete pairs
   of unlike charges found in the records and let it run. However late an observer
   of the pair looks, its own charge readings show the two partners trading places
@@ -126,7 +145,11 @@ repairs leave standing are the laws of physics.
 ### 2. A patch of the surface is a history
 
 News travels one contact per round. After *k* rounds a journal holds exactly the
-cells within *k* contacts: a patch of the settled sphere. So the history of an
+cells within *k* contacts: a patch of the settled sphere. Its edge moves one
+contact per round whatever the news says, and that edge is the light cone, which
+is why nothing outruns light
+([consensus paper, Theorem 7.1](paper/reality_as_consensus_protocol.pdf),
+[Lean](Lean/Geometry/PatchObserver.lean)). So the history of an
 observer is written on the patch of surface around it, and on a fine screen that
 history reads as a quantum field in two dimensions of space and one of time.
 
@@ -149,19 +172,42 @@ together.
   tested family of charts it takes three dimensions of space to hold it.
   [Holographic reconstruction](model/candidate_laws/reciprocal_seam_v5/research/holography/README.md) ·
   [Holographic world](https://ldc.floatingpragma.ai/v5/?mode=world)
-- **De Sitter space.** The volume each observer reconstructs grows, so it is seen
-  from inside as empty space with a positive cosmological constant. Given a ruler
-  and a clock, the readings make the static de Sitter patch, which is proved; the
-  proof that these are the ruler and clock of independent instruments is open.
-- **Gravity.** What is inside a ball has to fit on its boundary. When the
-  boundary is full, more entropy inside means less boundary around the same
-  volume, and that is curvature. Read on small balls by ten observers in
-  different motion, that balance gives Einstein's equation by theorem, and the
+- **One order of cause and effect.** Observers may disagree about what happened
+  at the same time, and all agree on what caused what. A cause is a record that
+  was read, and records are compared until they agree, so every observer ends
+  with the same order of events; simultaneity is a choice of chart. Lamport saw
+  this order in networks of computers, and Gorard in the Wolfram model.
+  [Consensus paper, Theorem 8.2 and Corollary 8.3](paper/reality_as_consensus_protocol.pdf) ·
+  [Lean](Lean/Geometry/SourceNetLayeredOrder.lean)
+- **De Sitter space.** Why does empty space act as if it held a small positive
+  energy? Each observer's ball grows as news arrives, and the finite screen
+  bounds it with a horizon, the horizon that Gibbons and Hawking described.
+  Given a ruler and a clock, a growing ball with a horizon is the static de Sitter
+  patch, which is proved (spacetime paper, Theorem 5.8); the proof that these are
+  the ruler and clock of independent instruments is open.
+- **Gravity.** Why does matter bend space? What is inside a ball has to fit on
+  its boundary. When the boundary is full, more entropy inside means less
+  boundary around the same volume, and that is curvature. Jacobson derived
+  Einstein's equation from such a balance; here the boundary is full because
+  inside and outside share one finite stock of records. Read on small balls by
+  ten observers in different motion, that balance gives Einstein's equation by
+  theorem (spacetime paper, Theorems 7.2, 8.4 and 9.1), and the
   executable model shows the balance: on the level 202 records a calibrated
   reader finds entropy and area exactly balanced, and at fixed volume the area
   contracts as forecast, −0.0975 against −0.0968. The same reading with free
   rulers and clocks, in ten frames, is in progress.
-  [Spacetime paper](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
+  [Spacetime paper](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
+  [Lean](Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean)
+- **Extra gravity with no added particle.** Stars at the edges of galaxies move
+  too fast for the matter that shines. A survey region by region leaves out what
+  the regions share in their records, and a full boundary counts every record, so
+  the shared part pulls at the ordinary strength (proved). With two supplied rules
+  and one fitted constant, held-out spirals come out typically within a factor of
+  1.4; six slow dwarfs turn about twice too fast, light far out bends too little,
+  ten of 115 galaxies admit no common constant, and a flat expansion asks for at
+  least 1.28 times the baryons.
+  [Dark-matter paper, Theorem 5.3](cosmology/oph_dark_matter_paper.pdf) ·
+  [Lean](Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean)
 
 ### 4. Layer 2 grows in that world
 
@@ -205,16 +251,21 @@ Three things speak for the hypothesis.
 - **We are doing it.** Observers inside this Universe are recovering its
   executable specification from their own records, as the equation says they do.
 - **The pieces fit.** One local rule carries the forces of the Standard Model,
-  quantum records and the geometry behind gravity in the same process.
+  quantum records and the geometry behind gravity in the same process. Quantum
+  theory and gravity resist being joined while fields live on a stage and
+  gravity is the stage moving. Here the field on a patch and the geometry of the
+  ball are two readings of the same records, so they fit by construction
+  ([spacetime paper, Proposition 4.12](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)).
 - **The size sets the cosmos.** General relativity takes the cosmological
   constant as an input. Here it follows from one whole number. The distances of
   galaxies and the ages of stars allow 202 splits and no other count, and the
   area of one cell comes from the electromagnetic coupling. So the screen has a
   fixed capacity, and it bounds every observer's world: it is the horizon. The
   cosmological constant is 12π divided by its area and comes out 1.7% below the
-  Planck satellite's value. One split more or fewer misses it by a factor of four, so
-  there is nothing to tune. With Planck's share of matter the expansion rate is
-  66.79 km/s/Mpc (Planck: 67.4 ± 0.5) and the age 13.92 billion years. The DESI
+  Planck satellite's value. It is tiny because the screen is large: about 10¹²²
+  cells give a constant of about one over that in Planck units. One split more or
+  fewer misses it by a factor of four, so there is nothing to tune. With Planck's
+  share of matter the expansion rate is 66.79 km/s/Mpc (Planck: 67.4 ± 0.5) and the age 13.92 billion years. The DESI
   fit wants a vacuum 4.3 standard deviations stronger, and the distance ladder a
   faster expansion.
   [Constants and comparisons](cosmology/README.md)

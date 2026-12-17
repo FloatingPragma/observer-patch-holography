@@ -6,6 +6,16 @@ Observers keep records, compare them with their neighbours and repair the
 differences. What survives every comparison is a shared fact. Space, time,
 fields and particles are the language observers use to describe those facts.
 
+The usual picture puts space and time first, as a stage, with one state of the
+world whether or not anyone records it. It is the natural view from inside, as a
+flat Earth is the natural view from a field, and like the flat map it makes
+puzzles: a state of rest that nobody finds, a wave function that must collapse
+somewhere, quantum fields that resist joining gravity, a vacuum energy that field
+theory puts many orders of magnitude too high. With observers and their records
+first, each puzzle has a plain reason, and the reason is a theorem or a run.
+General relativity and quantum field theory stay right, as the descriptions
+observers make of their records.
+
 This page states the theory: its five parts with what supports each of them,
 the rules it keeps, its three premises, its numbers and what would refute it.
 [Interpretation and terms](INTERPRETATION_AND_TERMS.md) explains the words.
@@ -212,6 +222,53 @@ independence beyond the constraints.
 One split more or fewer changes the cosmological constant by a factor of four.
 `python3 -m model cosmology` recomputes these values, and
 [Empirical status](EMPIRICAL_STATUS.md) lists every comparison with measured data.
+
+## Open premises
+
+Each theorem chain states its premises. The ones below are put in by hand or wait on a measurement. Every result that
+uses one says so where it is stated, and the [scorecard](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) grades
+the law on them.
+
+**Declared pieces of the construction.** They define the model; no record of the law returns them.
+
+| Premise | What it assumes | Used in |
+| --- | --- | --- |
+| Port service and charge table | Each cell answers through the port service H_p = P_p − Q_p on the five-level code C³ + C², and the table Q = diag(1/3, 1/3, 1/3, 0, −1) names the electric charge. The level 202 records show twelve independent port directions of this service. | [Gauge](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) |
+| Field step | The screen field moves by b′ = b − h A⁻¹Cᵀ E, E′ = E + h C b′ with 0 < h < 2/3. The step keeps every cell's Gauss balance and a positive energy. | [Screen](../paper/screen_microphysics_and_observer_synchronization.pdf) |
+| Quantization and quiet state | [E_s, A_f b_f] = iκ C_sf, with the field in the ground state of the step's energy. With it the smeared mode readings converge to the free massless field. | [Screen](../paper/screen_microphysics_and_observer_synchronization.pdf), [spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
+| Free evolution of matter | A closed-off group of cells evolves by exp(−iH) with H = (π/4)(1 − S) + E²/108. The pair theorem uses it. | [Particles](../paper/deriving_the_particle_zoo_from_observer_consistency.pdf) |
+| Map to the fine-structure constant | The map from the coupling read inside one cell to the measured constant, with its running and matching, is declared. For each declared map the fixed point is unique. | [Fine structure](../extra/fine_structure_constant_derivation.pdf) |
+
+**Inputs from observation.** They are calibrations; agreement with them tests nothing.
+
+| Premise | What it assumes | Used in |
+| --- | --- | --- |
+| Level 202 | The sphere of 20 × 4²⁰² cells. Distance ratios and stellar ages select it: the band around its expansion rate excludes both neighbouring levels. That our Universe runs on it is the hypothesis. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), [data contracts](../cosmology/oph_cosmology_data_likelihood_contracts.pdf) |
+| Cell area | One cell has area P l_P² with P = 1.6309682414, from the fine-structure fixed point. The same P sets the vacuum and the spectral slope. | [Fine structure](../extra/fine_structure_constant_derivation.pdf), [vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf) |
+| Matter share | Ω_m = 0.3153 from Planck 2018, with pressureless matter conserved. It enters the present expansion rate and age. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf) |
+| Area calibration | A full surface holds area/(4G_N) records, with η = ln 2/(4πL²), so G_N ln 2 = πL². This fixes the coupling and predicts no number. | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
+| Ruler and clock | Observers read distinguishability distance as proper length and the rate of a paired-tally clock as the lapse. Under these readings a ball is the static de Sitter patch. One returned signal and one independent duration on the same events would establish them. | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
+| Class of charts | The shared order is compared with flat comoving charts with one increasing list of times. In this class the 86,527 recorded events need three space dimensions. | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
+
+**Physical premises that a measurement on the law can close.**
+
+| Premise | What it assumes | Used in |
+| --- | --- | --- |
+| Additive weights | Observers' frequencies of answers add over effects. The law supplies a state and writes each reading as one positive effect; the trace rule from frequencies alone is open. | [Event algebras](../extra/machine_checked_finite_event_algebras.pdf) |
+| Stationarity at fixed volume | For balls at their record bound, record entropy plus area over 4G_N is stationary at fixed volume. Calibrated readers find a vanishing first variation and a contraction of −0.097548 against the forecast −0.096757. | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
+| Conserved stress | The stress in the ten frames is the conserved energy and momentum of the source whose records the counter reads. Every repair keeps the local charge balance. | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
+| Ten frames | One area survey and one independent clock read the same events as the source counter, in ten moving frames on the same small balls. The records supply ten detector settings inside one static patch. | [Spacetime](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) |
+| Global form of the gauge group | Carrying the code round closed routes at many sizes selects one of the four groups with the algebra su(3) ⊕ su(2) ⊕ u(1). | [Gauge](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) |
+| Spin and chirality | Matter of the law carries spin 1/2 and a chirality that observers read in the reconstructed 3+1 field. Charges and the weak doublet are identified; spin, chirality and families are open. | [Particles](../paper/deriving_the_particle_zoo_from_observer_consistency.pdf) |
+| Fixed screen count | The number of screen states stays fixed while distances grow, and the vacuum density is inversely proportional to it. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), [de Sitter](../extra/de_sitter_time_advance_sign_from_fixed_screen_capacity.pdf) |
+| Screen as horizon | The whole screen is the observers' de Sitter horizon, its area 12π/Λ as an observer measures it with its own ruler and clock. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf) |
+| Flat history with matter | The background is a flat expansion of pressureless matter and vacuum. It turns the vacuum rate into the present rate and age. | [Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), [data contracts](../cosmology/oph_cosmology_data_likelihood_contracts.pdf) |
+| Loss rate of the sky spectrum | The large-scale sky spectrum loses the fraction P/48 of its power per factor e in scale. With it n_s = 0.96602. | [Early sky](../cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf) |
+| The whole record gravitates | The ten-frame bounds hold for the whole record of a ball, shared records included. Prepared matched mixtures read 1.260 per thousand against the forecast 1.275. | [Dark sector](../cosmology/oph_dark_matter_paper.pdf) |
+| Galactic composition rules | The extra mass of a source scales with radius and its square adds over sources. The two rules leave one constant a₀, fitted to galaxies. | [Dark sector](../cosmology/oph_dark_matter_paper.pdf) |
+| Lossless horizon | A horizon evolves without loss and holds e^(A/4) states. The ledger theorems hold for every finite system; their reading on a black hole needs this premise. | [Black-hole ledger](../cosmology/oph_black_hole_information_ledger.pdf) |
+| Spacetime and electrons for photons | Photon records travel on a supplied expanding spacetime and meet supplied electrons. | [Photon transport](../cosmology/oph_boltzmann_transport_derivation.pdf) |
+| Transfer to continuum Yang–Mills | The transfer test holds, so the gap of the finite repair process is the gap of the continuum Hamiltonian. | [Yang–Mills](../extra/yang_mills_gap_clay_problem.pdf) |
 
 ## What would refute this
 

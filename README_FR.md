@@ -41,8 +41,8 @@ seule règle exécutable, avec des preuves vérifiées par machine.
   les relancer. [À exécuter](#à-exécuter) · [Expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html)
 - **Logique pure.** Tout part d’une seule exigence : un univers qui se crée lui-même
   sans contradiction, T(U) = U. Une fois donnés la cellule et sa loi, les règles
-  quantiques, les forces et la géométrie que les observateurs enregistrent sont des
-  conséquences démontrées, non des hypothèses. [La base](docs/BASIS.md)
+  quantiques, les forces et la géométrie que les observateurs enregistrent en
+  découlent par démonstration. [La base](docs/BASIS.md)
 - **Complétude.** Une seule loi porte toute la chaîne : registres quantiques, forces
   du Modèle standard, particules durables, espace-temps partagé avec gravitation et
   constante cosmologique.
@@ -80,6 +80,18 @@ leurs désaccords. Ce qui survit à toutes les comparaisons est un fait partagé
 l’espace, le temps, les champs et les particules sont le langage dans lequel les
 observateurs décrivent ces faits.
 
+Debout dans un champ, on voit une Terre plate. C’est la vue naturelle depuis le
+sol, et une carte plate suffit pour traverser la ville à pied. Elle crée aussi des
+énigmes : les navires disparaissent par la coque d’abord, et midi sonne à des
+heures différentes selon les villes. Vue de l’orbite, chaque énigme a une raison
+simple. La physique porte une image du même genre : l’espace et le temps viennent
+d’abord, comme une scène, et le monde a un seul état, que quelqu’un l’enregistre ou
+non. Les énigmes célèbres de la physique viennent de cette image. Retournez-la, les
+observateurs et leurs registres d’abord, et chaque énigme ci-dessous reçoit une
+raison simple, et cette raison est un théorème ou une exécution. La relativité
+générale et la théorie quantique des champs restent justes, comme les descriptions
+que les observateurs font de leurs registres.
+
 OPH fait de cette idée un programme que l’on peut exécuter. L’histoire entière
 tient en cinq parties.
 
@@ -108,20 +120,28 @@ C’est là tout le programme. La sphère part d’un état uniformément aléat
 c’est-à-dire de rien, et les cellules réparent jusqu’à ce qu’il ne reste plus rien à
 réparer. Ce que leurs réparations laissent debout, ce sont les lois de la physique.
 
-- **Une seule histoire.** Quel que soit l’ordre dans lequel les voisins
-  comparent leurs notes, il en sort la même histoire partagée. Vérifié en Lean pour
-  tout réseau fini.
-  [Article sur le consensus](paper/reality_as_consensus_protocol.pdf)
+- **Une seule histoire, et aucun véritable état de repos.** Quel que soit l’ordre
+  dans lequel les voisins comparent leurs notes, il en sort la même histoire
+  partagée, vérifié en Lean pour tout réseau fini. Aucun registre ne porte donc
+  d’horaire maître, et avec le seul cône de lumière rond que laissent les rotations
+  d’une cellule, rien ne marque qui est vraiment au repos.
+  [Article sur le consensus, théorèmes 4.1 et 7.3](paper/reality_as_consensus_protocol.pdf) ·
+  [Article sur l’espace-temps, théorème 3.11](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **Les forces du Modèle standard.** Douze ports qui répondent fidèlement et
   tournent avec la cellule laissent exactement une algèbre de forces,
   su(3) ⊕ su(2) ⊕ u(1) : forte, faible et électromagnétique. Dans les registres de
   la sphère de niveau 202, les douze réponses sont indépendantes, la plus faible à
   14,58 erreurs types.
   [Article sur la jauge](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)
-- **Des règles quantiques pour les registres.** Chaque registre est local, des
-  observateurs éloignés ne peuvent pas s’envoyer de signaux, et les probabilités
-  s’additionnent sur les événements disjoints.
-  [Fondements](model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md)
+- **Un seul résultat, et rien ne s’effondre.** Une mesure a un seul résultat parce
+  qu’elle écrit un registre. Avant cela, un observateur tient des attentes, et des
+  chances qui s’additionnent sur des registres séparés suivent la règle de Born,
+  changent selon la règle de Lüders quand un registre est appris et ne portent aucun
+  signal vers des observateurs éloignés, comme l’ont trouvé Gleason, Busch et
+  Lüders. L’état quantique est la comptabilité d’un lecteur, et rien de physique ne
+  saute.
+  [Article sur les algèbres d’événements, théorèmes 2.4, 3.2 et 6.4](extra/machine_checked_finite_event_algebras.pdf) ·
+  [Lean](Lean/EventAlgebra/OperationalBornBridge.lean)
 - **Les particules sont ce que la réparation ne peut pas effacer.** Prenez
   n’importe laquelle des 352 paires complètes de charges différentes trouvées dans
   les registres et laissez-la évoluer. Aussi tard qu’un observateur de la paire
@@ -134,7 +154,10 @@ réparer. Ce que leurs réparations laissent debout, ce sont les lois de la phys
 
 Les nouvelles avancent d’un contact par tour. Après *k* tours, un journal contient
 exactement les cellules situées à *k* contacts au plus : une parcelle de la sphère
-stabilisée. L’histoire d’un observateur est donc écrite sur la parcelle de surface qui
+stabilisée. Son bord avance d’un contact par tour, quelles que soient les nouvelles,
+et ce bord est le cône de lumière : voilà pourquoi rien ne dépasse la lumière
+([article sur le consensus, théorème 7.1](paper/reality_as_consensus_protocol.pdf),
+[Lean](Lean/Geometry/PatchObserver.lean)). L’histoire d’un observateur est donc écrite sur la parcelle de surface qui
 l’entoure, et sur un écran fin cette histoire se lit comme un champ quantique en
 deux dimensions d’espace et une de temps.
 
@@ -159,20 +182,45 @@ reconstructions s’accordent, et les observateurs partagent un même ordre des
   d’espace pour le contenir.
   [Reconstruction holographique](model/candidate_laws/reciprocal_seam_v5/research/holography/README.md) ·
   [Monde holographique](https://ldc.floatingpragma.ai/v5/?mode=world)
-- **L’espace de de Sitter.** Le volume que chaque observateur reconstruit grandit :
-  vu de l’intérieur, c’est l’espace vide avec une constante cosmologique positive.
-  Une règle et une horloge étant données, les lectures forment la parcelle statique de
-  de Sitter, ce qui est démontré ; la preuve que ce sont la règle et l’horloge
-  d’instruments indépendants reste à faire.
-- **La gravitation.** Ce qui est dans une boule doit tenir sur sa frontière. Quand
-  la frontière est pleine, plus d’entropie à l’intérieur signifie moins de frontière
-  autour du même volume, et c’est cela, la courbure. Lu sur de petites boules par dix
-  observateurs en mouvements différents, ce bilan donne l’équation d’Einstein par
-  théorème, et le modèle exécutable montre le bilan : sur les registres de niveau 202,
+- **Un seul ordre des causes et des effets.** Des observateurs peuvent être en
+  désaccord sur ce qui s’est passé au même moment, et tous s’accordent sur ce qui a
+  causé quoi. Une cause est un registre qui a été lu, et les registres sont comparés
+  jusqu’à ce qu’ils s’accordent : chaque observateur finit avec le même ordre des
+  événements, et la simultanéité est un choix de carte. Lamport a vu cet ordre dans
+  les réseaux d’ordinateurs, et Gorard dans le modèle de Wolfram.
+  [Article sur le consensus, théorème 8.2 et corollaire 8.3](paper/reality_as_consensus_protocol.pdf) ·
+  [Lean](Lean/Geometry/SourceNetLayeredOrder.lean)
+- **L’espace de de Sitter.** Pourquoi l’espace vide se comporte-t-il comme s’il
+  contenait une petite énergie positive ? La boule de chaque observateur grandit à
+  mesure que les nouvelles arrivent, et l’écran fini la borne par un horizon,
+  l’horizon que Gibbons et Hawking ont décrit. Une règle et une horloge étant
+  données, une boule qui grandit avec un horizon est la parcelle statique de de
+  Sitter, ce qui est démontré (article sur l’espace-temps, théorème 5.8) ; la preuve
+  que ce sont la règle et l’horloge d’instruments indépendants reste à faire.
+- **La gravitation.** Pourquoi la matière courbe-t-elle l’espace ? Ce qui est dans
+  une boule doit tenir sur sa frontière. Quand la frontière est pleine, plus
+  d’entropie à l’intérieur signifie moins de frontière autour du même volume, et
+  c’est cela, la courbure. Jacobson a tiré l’équation d’Einstein d’un tel bilan ;
+  ici la frontière est pleine parce que l’intérieur et l’extérieur partagent un seul
+  stock fini de registres. Lu sur de petites boules par dix observateurs en
+  mouvements différents, ce bilan donne l’équation d’Einstein par théorème (article
+  sur l’espace-temps, théorèmes 7.2, 8.4 et 9.1), et le modèle exécutable montre le bilan : sur les registres de niveau 202,
   un lecteur étalonné trouve l’entropie et l’aire exactement équilibrées, et à volume
   fixe l’aire se contracte comme prévu, −0,0975 contre −0,0968. La même lecture avec
   des règles et des horloges libres, dans dix référentiels, est en cours.
-  [Article sur l’espace-temps](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
+  [Article sur l’espace-temps](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
+  [Lean](Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean)
+- **Une gravité en plus, sans particule ajoutée.** Les étoiles au bord des galaxies
+  vont trop vite pour la matière qui brille. Un relevé région par région laisse de
+  côté ce que les régions partagent dans leurs registres, et une frontière pleine
+  compte chaque registre : la part partagée attire donc avec la force ordinaire
+  (démontré). Avec deux règles fournies et une constante ajustée, des spirales
+  tenues à l’écart sortent typiquement à un facteur 1,4 près ; six naines lentes
+  tournent environ deux fois trop vite, la lumière loin des galaxies est trop peu
+  déviée, dix galaxies sur 115 n’admettent pas de constante commune, et une
+  expansion plate demande au moins 1,28 fois la masse des baryons.
+  [Article sur la matière noire, théorème 5.3](cosmology/oph_dark_matter_paper.pdf) ·
+  [Lean](Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean)
 
 ### 4. La couche 2 grandit dans ce monde
 
@@ -219,15 +267,21 @@ Trois choses parlent en faveur de l’hypothèse.
   l’équation dit qu’ils le font.
 - **Les pièces s’ajustent.** Une seule règle locale porte, dans le même processus, les
   forces du Modèle standard, des registres quantiques et la géométrie derrière la
-  gravitation.
+  gravitation. La théorie quantique et la gravitation résistent à l’union tant que
+  les champs vivent sur une scène et que la gravitation est la scène qui bouge. Ici,
+  le champ sur une parcelle et la géométrie de la boule sont deux lectures des mêmes
+  registres : ils s’ajustent par construction
+  ([article sur l’espace-temps, proposition 4.12](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)).
 - **La taille fixe le cosmos.** La relativité générale prend la constante cosmologique
   comme donnée d’entrée. Ici, elle découle d’un seul nombre entier. Les distances
   des galaxies et l’âge des étoiles permettent 202 divisions et aucun autre nombre,
   et l’aire d’une cellule vient du couplage électromagnétique. L’écran a donc une
   capacité fixe, et il borde le monde de chaque observateur : c’est l’horizon. La
   constante cosmologique vaut 12π divisé par son aire et sort 1,7 % au-dessous de la
-  valeur du satellite Planck. Une division de plus ou de moins la manque d’un facteur quatre : il
-  n’y a donc rien à régler. Avec la part de matière de Planck, le taux d’expansion est
+  valeur du satellite Planck. Elle est minuscule parce que l’écran est grand : environ
+  10¹²² cellules donnent une constante d’environ un sur ce nombre en unités de
+  Planck. Une division de plus ou de moins la manque d’un facteur quatre : il n’y a
+  donc rien à régler. Avec la part de matière de Planck, le taux d’expansion est
   de 66,79 km/s/Mpc (Planck : 67,4 ± 0,5) et l’âge de 13,92 milliards d’années.
   L’ajustement de DESI demande un vide plus
   fort de 4,3 écarts types, et l’échelle des distances une expansion plus rapide.
