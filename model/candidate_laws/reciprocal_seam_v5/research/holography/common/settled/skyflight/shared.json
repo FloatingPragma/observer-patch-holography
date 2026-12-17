@@ -1,0 +1,168 @@
+{
+  "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "N": 524288,
+  "seed": 202612171216,
+  "cases": [
+    {
+      "word": "0",
+      "ports": [
+        0,
+        131155,
+        131349,
+        130747,
+        131037,
+        0
+      ],
+      "ticks": 185962,
+      "arrival_dates": [
+        {
+          "hits": 262504,
+          "gaps": 262503,
+          "elapsed": 185960,
+          "leading": 2,
+          "trailing": 0,
+          "same_date": 115807,
+          "mean": 0.7084109514938877
+        },
+        {
+          "hits": 261784,
+          "gaps": 261783,
+          "elapsed": 185960,
+          "leading": 0,
+          "trailing": 2,
+          "same_date": 115310,
+          "mean": 0.7103593434256618
+        }
+      ],
+      "relative_rate": 1.0032271670762083,
+      "expected_rate": 1.0,
+      "raw_scaled_difference": 0.0013777211473666204,
+      "target_y": 0.0,
+      "optical_radius": 0.0,
+      "log_readout": 0.0013732971176548146,
+      "product": 0.5032263383787463,
+      "calibrated_at_01": 0.0
+    },
+    {
+      "word": "01",
+      "ports": [
+        131162,
+        163837,
+        163757,
+        32781,
+        32751,
+        0
+      ],
+      "ticks": 122871,
+      "arrival_dates": [
+        {
+          "hits": 458756,
+          "gaps": 458755,
+          "elapsed": 122871,
+          "leading": 0,
+          "trailing": 0,
+          "same_date": 339481,
+          "mean": 0.2678357729071073
+        },
+        {
+          "hits": 65532,
+          "gaps": 65531,
+          "elapsed": 122867,
+          "leading": 3,
+          "trailing": 1,
+          "same_date": 11559,
+          "mean": 1.874944682669271
+        }
+      ],
+      "relative_rate": 0.6628640541929038,
+      "expected_rate": 0.6614378277661473,
+      "raw_scaled_difference": 1.1363976081981453,
+      "target_y": 0.9729550745276572,
+      "optical_radius": 1.1338934190276824,
+      "log_readout": 0.9729802151865996,
+      "product": 0.5021772582407953,
+      "calibrated_at_01": 0.9729550745276572
+    },
+    {
+      "word": "0101001",
+      "ports": [
+        409861,
+        4069,
+        4100,
+        53263,
+        52995,
+        0
+      ],
+      "ticks": 148842,
+      "arrival_dates": [
+        {
+          "hits": 418030,
+          "gaps": 418029,
+          "elapsed": 148842,
+          "leading": 0,
+          "trailing": 0,
+          "same_date": 277951,
+          "mean": 0.3560566372189489
+        },
+        {
+          "hits": 106258,
+          "gaps": 106257,
+          "elapsed": 148839,
+          "leading": 1,
+          "trailing": 2,
+          "same_date": 25505,
+          "mean": 1.40074536265846
+        }
+      ],
+      "relative_rate": 0.8029723169354868,
+      "expected_rate": 0.8046495743489827,
+      "raw_scaled_difference": 0.7387064819874096,
+      "target_y": 0.6834381376313959,
+      "optical_radius": 0.7378988555115883,
+      "log_readout": 0.6848349821584783,
+      "product": 0.4987446834282084,
+      "calibrated_at_01": 0.6331657137350604
+    },
+    {
+      "word": "0001011",
+      "ports": [
+        65295,
+        213129,
+        212986,
+        16406,
+        16472,
+        0
+      ],
+      "ticks": 90357,
+      "arrival_dates": [
+        {
+          "hits": 491410,
+          "gaps": 491409,
+          "elapsed": 90357,
+          "leading": 0,
+          "trailing": 0,
+          "same_date": 401968,
+          "mean": 0.183873311233616
+        },
+        {
+          "hits": 32878,
+          "gaps": 32877,
+          "elapsed": 90356,
+          "leading": 1,
+          "trailing": 0,
+          "same_date": 3804,
+          "mean": 2.7483042856708337
+        }
+      ],
+      "relative_rate": 0.4874576372350531,
+      "expected_rate": 0.4841229182759263,
+      "raw_scaled_difference": 1.8133265319093825,
+      "target_y": 1.354025100551107,
+      "optical_radius": 1.807392228230132,
+      "log_readout": 1.3522461912579478,
+      "product": 0.5053398092838339,
+      "calibrated_at_01": 1.55086131607174
+    }
+  ],
+  "min_relative_error": 0.1056703888279279
+}

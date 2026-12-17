@@ -1,0 +1,5 @@
+# A calibration test for the recorded neutral forks
+
+Use [the contact roster](../transverse/README.md) and [the local register](../relay/README.md) on Level 202 job `20261216-v5-r13952-02`, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Test the interpretation of the entire four-history exterior simplex as a chart containing a full proper ball that includes the two inner markers. Try using an A–C link as a single scale calibration. Check relabelling of equally likely answers and preservation of lengths on attaching irrelevant record refinements. Separate a monitored comparison from a coherent out-and-back transfer.
+
+Derive a condition on an independent transverse ruler for the ball to contain both homes. If the one-chart interpretation fails, check what would make a smooth extension observable on the actual accessible records. Reserve a radius of three fifths of one contact and compare sign-sensitive and sign-insensitive controls. Neither chart scale nor a light speed is supplied by event order.

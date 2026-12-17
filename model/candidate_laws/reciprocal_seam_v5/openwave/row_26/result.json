@@ -1,0 +1,64 @@
+{
+  "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "survey_sha256": "ada74d97bcfbcc1199621da79892b02134cb6de6370c4917cf2531af36d08c55",
+  "draws_per_panel": 33554432,
+  "records": [
+    {
+      "word": "0101001",
+      "q": 0.8530428713602782,
+      "areal_radius": 0.548389400099656,
+      "mu_zero_background": 0.09666434249803507,
+      "background_multiplier": 0.0824588282826772,
+      "required_mass_in_hbar_over_cL": 0.02132759522041543,
+      "conditional_inward_at_8_16": [
+        0.001510380351531798,
+        0.0003775950878829495
+      ],
+      "changed_rate_D_B_given_A": [
+        0.18048477172851507,
+        0.312778472900391
+      ]
+    },
+    {
+      "word": "01",
+      "q": 0.5,
+      "areal_radius": 0.5303300858899106,
+      "mu_zero_background": 0.14915533665653738,
+      "background_multiplier": 0.07457766832826869,
+      "required_mass_in_hbar_over_cL": 0.03290897721918592,
+      "conditional_inward_at_8_16": [
+        0.0023305521352583966,
+        0.0005826380338145991
+      ],
+      "changed_rate_D_B_given_A": [
+        0.26660156250000017,
+        0.26660156249999994
+      ]
+    },
+    {
+      "word": "0001011",
+      "q": 0.3349956396589923,
+      "areal_radius": 0.5064395685705413,
+      "mu_zero_background": 0.19387139734341033,
+      "background_multiplier": 0.0649460727646384,
+      "required_mass_in_hbar_over_cL": 0.04277493210529652,
+      "conditional_inward_at_8_16": [
+        0.0030292405834907864,
+        0.0007573101458726966
+      ],
+      "changed_rate_D_B_given_A": [
+        0.6511230468749993,
+        0.09448242187500047
+      ]
+    }
+  ],
+  "chord_residual_mu": 0.013754428380259122,
+  "chord_residual_background": -0.004053569381398543,
+  "worst_case_error_floor_zero_background": 0.006877214190129561,
+  "draws_bounds": {
+    "family_error": 1e-06,
+    "mu_above": 0.01,
+    "background_below": -0.003
+  },
+  "reference_first_variation_mu": 0.29831067331307476
+}

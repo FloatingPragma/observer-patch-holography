@@ -1,0 +1,123 @@
+{
+  "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "monitor": [
+    {
+      "visits": 0,
+      "full_words": 4,
+      "exterior_dimension": 1,
+      "AC_completions": 2,
+      "one_inside_word_completions": 1,
+      "entropy_slope_per_x": 0.6931471805599453
+    },
+    {
+      "visits": 1,
+      "full_words": 8,
+      "exterior_dimension": 3,
+      "AC_completions": 4,
+      "one_inside_word_completions": 1,
+      "entropy_slope_per_x": 1.3862943611198906
+    },
+    {
+      "visits": 2,
+      "full_words": 16,
+      "exterior_dimension": 7,
+      "AC_completions": 8,
+      "one_inside_word_completions": 1,
+      "entropy_slope_per_x": 2.0794415416798357
+    },
+    {
+      "visits": 3,
+      "full_words": 32,
+      "exterior_dimension": 15,
+      "AC_completions": 16,
+      "one_inside_word_completions": 1,
+      "entropy_slope_per_x": 2.772588722239781
+    }
+  ],
+  "lengths_in_one_contact_units": {
+    "0": {
+      "minimum_central": 0.2809219710907315,
+      "uniform": 0.7023049277268287,
+      "two_midpoint_sites": 0.6598156701881207
+    },
+    "1": {
+      "minimum_central": 0.561843942181463,
+      "uniform": 1.4046098554536575,
+      "two_midpoint_sites": 0.8544349647024733
+    }
+  },
+  "aperture": {
+    "inradius": 0.740480489693061,
+    "largest_relative_drop": 0.1172038145946929,
+    "1": {
+      "relative_drop": 0.11989139033338772,
+      "at_reference_matching_radius_extended": 0.7483780623653542,
+      "admitted": false
+    },
+    "5": {
+      "relative_drop": 0.09660851909381515,
+      "at_reference_matching_radius_extended": 0.6760697112434174,
+      "admitted": true
+    }
+  },
+  "matched_balls": [
+    {
+      "reference_length": 0.125,
+      "volume": 0.008168457202653655,
+      "area": 0.19583874625516026,
+      "area_derivative": -0.0006131361298702287,
+      "slope_over_L4": 2.511405587948457,
+      "relative_drop": 0.0031308213598925288,
+      "entropy_over_drop": 2260.989515351676,
+      "2/5": {
+        "length": 0.12498913961042368,
+        "area": 0.19588983522218228,
+        "volume_at_reference_length": 0.008170584827036913
+      },
+      "3/5": {
+        "length": 0.12501629969199402,
+        "area": 0.1957620913832353,
+        "volume_at_reference_length": 0.008165266755512999
+      }
+    },
+    {
+      "reference_length": 0.25,
+      "volume": 0.06504200074020094,
+      "area": 0.777250945005942,
+      "area_derivative": -0.00978834961178262,
+      "slope_over_L4": 2.5058175006163506,
+      "relative_drop": 0.012593551252237831,
+      "entropy_over_drop": 141.62697656928333,
+      "2/5": {
+        "length": 0.24991288352568833,
+        "area": 0.7780662746235901,
+        "volume_at_reference_length": 0.06510980655622017
+      },
+      "3/5": {
+        "length": 0.2501309685767072,
+        "area": 0.776026575549426,
+        "volume_at_reference_length": 0.06494041815610774
+      }
+    },
+    {
+      "reference_length": 0.5,
+      "volume": 0.5106635619071157,
+      "area": 3.0128552499426444,
+      "area_derivative": -0.15523295400935577,
+      "slope_over_L4": 2.4837272641496924,
+      "relative_drop": 0.05152353536145188,
+      "entropy_over_drop": 8.93041281064805,
+      "2/5": {
+        "length": 0.4992955191409606,
+        "area": 3.0257677068855955,
+        "volume_at_reference_length": 0.5127980612209808
+      },
+      "3/5": {
+        "length": 0.5010664444956991,
+        "area": 2.993397492687165,
+        "volume_at_reference_length": 0.5074777012161225
+      }
+    }
+  ],
+  "limit": 2.5132741228718345
+}

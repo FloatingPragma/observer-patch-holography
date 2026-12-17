@@ -1,0 +1,519 @@
+{
+  "archive": {
+    "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+    "homes": [
+      1600534550,
+      1600534729,
+      1600534731,
+      1600534730,
+      1600534777,
+      1600534782,
+      1600534783,
+      1600534780
+    ],
+    "load_charge": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "fields_right": {
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 4
+    },
+    "ranks": [
+      1,
+      3,
+      5,
+      6,
+      12,
+      23,
+      27,
+      28,
+      31
+    ]
+  },
+  "sites_sha256": "1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110",
+  "stock": [
+    2,
+    1,
+    0,
+    0,
+    0,
+    4,
+    1,
+    2
+  ],
+  "calibration": {
+    "B_return_after_1_3_5": [
+      0.5,
+      0.125,
+      0.90625
+    ],
+    "charged_return_after_3": 4.8921994e-05,
+    "relative_offset_second_choice": -0.039567013186,
+    "charged_return_after_7_on_B_launch": [
+      [
+        0,
+        0,
+        0.031396072583
+      ],
+      [
+        0,
+        1,
+        0.031957758973
+      ],
+      [
+        1,
+        0,
+        0.03122494682
+      ],
+      [
+        1,
+        1,
+        0.031249387279
+      ]
+    ],
+    "omitting_selected_offset_return_after_3": 0.069761122949
+  },
+  "opening": {
+    "seats": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "units": [
+      "launch_over_g",
+      "first_gate_over_g",
+      "monitored_electric_change_rad"
+    ],
+    "runs": [
+      [
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.499996271665,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.004629595108,
+          0.002314780293,
+          0.0,
+          0.002314780293,
+          0.004629595108,
+          0.0
+        ]
+      ],
+      [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.749998135833,
+          1.0,
+          0.749998135833,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.004629595108,
+          0.002314780293,
+          0.0,
+          0.002314780293,
+          0.004629595108,
+          -0.0
+        ]
+      ],
+      [
+        [
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.749998135833,
+          1.0,
+          0.749998135833,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.004629595108,
+          0.002314780293,
+          0.0,
+          0.002314780293,
+          0.004629595108,
+          -0.0
+        ]
+      ],
+      [
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          0.499996271665,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.004629595108,
+          0.002314780293,
+          0.0,
+          0.002314780293,
+          0.004629595108,
+          0.0
+        ]
+      ]
+    ],
+    "slopes": [
+      [
+        0.0,
+        0.0,
+        -1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -0.250001864167,
+        0.0,
+        0.250001864167,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0
+      ]
+    ]
+  },
+  "contact_order": [
+    3,
+    4,
+    9,
+    8,
+    2,
+    10,
+    6,
+    7,
+    5
+  ],
+  "cut_2_10_by_last_field": {
+    "4": {
+      "birth_and_vacancy_subtraction_AC_BD": [
+        [
+          3.75026271852,
+          2.42401327226
+        ],
+        [
+          3.7507763373,
+          2.42426103232
+        ]
+      ],
+      "activation_slope_over_g": 0.00051361878,
+      "vacancy_excess_slope_over_g": 0.00024776007,
+      "slope_at_one_bit_per_mark": 0.000356013407,
+      "nats_loss_per_mark_bound": 2.25178e-09,
+      "squared_field_slopes_at_exit": [
+        -0.15888960952,
+        -0.13734119834,
+        0.00220812209,
+        4.919135e-05,
+        -0.0021259202,
+        0.13743714195,
+        1.4303718485
+      ],
+      "stopped_electric_change_slope_rad": 0.011775088665,
+      "flat_weighted_slope_rad": 0.01030503135,
+      "stopped_nats_at_blank_normalization": 0.018189254211,
+      "max_mean_comparisons": 77.514478674809
+    },
+    "-5": {
+      "birth_and_vacancy_subtraction_AC_BD": [
+        [
+          3.75026271852,
+          2.42401327226
+        ],
+        [
+          3.7507763373,
+          2.42426103232
+        ]
+      ],
+      "activation_slope_over_g": 0.00051361878,
+      "vacancy_excess_slope_over_g": 0.00024776007,
+      "slope_at_one_bit_per_mark": 0.000356013407,
+      "nats_loss_per_mark_bound": 2.25178e-09,
+      "squared_field_slopes_at_exit": [
+        -0.15888960952,
+        -0.13734119834,
+        0.00220812209,
+        4.919135e-05,
+        -0.0021259202,
+        0.13743714195,
+        -1.4303718485
+      ],
+      "stopped_electric_change_slope_rad": -0.0147132789,
+      "flat_weighted_slope_rad": -0.01287229027,
+      "stopped_nats_at_blank_normalization": -0.022720683912,
+      "max_mean_comparisons": 77.514478674809
+    },
+    "0": {
+      "birth_and_vacancy_subtraction_AC_BD": [
+        [
+          3.75005949666,
+          2.42390778726
+        ],
+        [
+          3.75005949666,
+          2.42390778726
+        ]
+      ],
+      "activation_slope_over_g": 0.0,
+      "vacancy_excess_slope_over_g": 0.0,
+      "slope_at_one_bit_per_mark": 0.0,
+      "nats_loss_per_mark_bound": 2.25178e-09,
+      "squared_field_slopes_at_exit": [
+        -0.1589252772,
+        -0.13740441217,
+        0.00216053499,
+        0.0,
+        -0.00216053499,
+        0.13740441217,
+        0.1589252772
+      ],
+      "stopped_electric_change_slope_rad": 0.0,
+      "flat_weighted_slope_rad": 0.0,
+      "stopped_nats_at_blank_normalization": 0.0,
+      "max_mean_comparisons": 77.50127743366
+    },
+    "-1": {
+      "birth_and_vacancy_subtraction_AC_BD": [
+        [
+          3.75005949666,
+          2.42390778726
+        ],
+        [
+          3.75005949666,
+          2.42390778726
+        ]
+      ],
+      "activation_slope_over_g": 0.0,
+      "vacancy_excess_slope_over_g": 0.0,
+      "slope_at_one_bit_per_mark": 0.0,
+      "nats_loss_per_mark_bound": 2.25178e-09,
+      "squared_field_slopes_at_exit": [
+        -0.1589252772,
+        -0.13740441217,
+        0.00216053499,
+        0.0,
+        -0.00216053499,
+        0.13740441217,
+        -0.1589252772
+      ],
+      "stopped_electric_change_slope_rad": -0.002943060689,
+      "flat_weighted_slope_rad": -0.002575178103,
+      "stopped_nats_at_blank_normalization": -0.00454540773,
+      "max_mean_comparisons": 77.50127743366
+    }
+  },
+  "other_cuts": {
+    "2-8": {
+      "birth_and_vacancy_subtraction_AC_BD": [
+        [
+          3.00003347355,
+          2.10061773082
+        ],
+        [
+          1.66667334003,
+          1.30802768099
+        ]
+      ],
+      "activation_slope_over_g": -1.33336013352,
+      "vacancy_excess_slope_over_g": -0.79259004984,
+      "slope_at_one_bit_per_mark": -0.924214817222,
+      "nats_loss_per_mark_bound": 2.25178e-09,
+      "squared_field_slopes_at_exit": [
+        -0.38802572526,
+        -0.51751358873,
+        -0.26976846415,
+        -0.14393066617,
+        -0.33442746972,
+        -0.5535371732,
+        -1.7600981849
+      ],
+      "stopped_electric_change_slope_rad": -0.036734271038,
+      "flat_weighted_slope_rad": -0.017487247209,
+      "stopped_nats_at_blank_normalization": -0.030866474264,
+      "max_mean_comparisons": 46.500706708485
+    },
+    "3-9": {
+      "birth_and_vacancy_subtraction_AC_BD": [
+        [
+          2.66670829978,
+          1.93661058617
+        ],
+        [
+          2.66670829838,
+          1.93662515965
+        ]
+      ],
+      "activation_slope_over_g": -1.4e-09,
+      "vacancy_excess_slope_over_g": 1.457348e-05,
+      "slope_at_one_bit_per_mark": -9.69e-10,
+      "nats_loss_per_mark_bound": 2.25178e-09,
+      "squared_field_slopes_at_exit": [
+        0.11264372526,
+        0.03829057304,
+        -0.01872500231,
+        2.62218e-06,
+        0.01873155497,
+        0.07354956068,
+        -0.38248760475
+      ],
+      "stopped_electric_change_slope_rad": -0.001462912694,
+      "flat_weighted_slope_rad": 0.000863081311,
+      "stopped_nats_at_blank_normalization": 0.001523411704,
+      "max_mean_comparisons": 47.001076316793
+    },
+    "4-10": {
+      "birth_and_vacancy_subtraction_AC_BD": [
+        [
+          1.66671723114,
+          1.3080370719
+        ],
+        [
+          3.00052126304,
+          2.10086323104
+        ]
+      ],
+      "activation_slope_over_g": 1.33380403191,
+      "vacancy_excess_slope_over_g": 0.79282615915,
+      "slope_at_one_bit_per_mark": 0.924522504136,
+      "nats_loss_per_mark_bound": 2.25178e-09,
+      "squared_field_slopes_at_exit": [
+        0.19562269816,
+        0.55361998969,
+        0.33451857018,
+        0.14398485486,
+        0.26977833422,
+        0.74492341934,
+        3.35810182032
+      ],
+      "stopped_electric_change_slope_rad": 0.051856941544,
+      "flat_weighted_slope_rad": 0.043213538818,
+      "stopped_nats_at_blank_normalization": 0.076275560575,
+      "max_mean_comparisons": 44.010416499781
+    },
+    "4-8": {
+      "birth_and_vacancy_subtraction_AC_BD": [
+        [
+          1.50000279075,
+          1.23333630251
+        ],
+        [
+          1.50000279077,
+          1.23334827592
+        ]
+      ],
+      "activation_slope_over_g": 3e-11,
+      "vacancy_excess_slope_over_g": 1.197341e-05,
+      "slope_at_one_bit_per_mark": 1.8e-11,
+      "nats_loss_per_mark_bound": 2.25178e-09,
+      "squared_field_slopes_at_exit": [
+        0.0,
+        0.24999813583,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "stopped_electric_change_slope_rad": 0.002314797554,
+      "flat_weighted_slope_rad": 0.0,
+      "stopped_nats_at_blank_normalization": 0.0,
+      "max_mean_comparisons": 21.000310738667
+    }
+  }
+}

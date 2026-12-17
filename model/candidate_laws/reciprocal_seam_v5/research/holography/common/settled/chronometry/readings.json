@@ -1,0 +1,2089 @@
+{
+  "archive": {
+    "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+    "homes": [
+      1600534550,
+      1600534729,
+      1600534731,
+      1600534730,
+      1600534777,
+      1600534782,
+      1600534783,
+      1600534780
+    ],
+    "load_charge": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "fields_right": {
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 4
+    },
+    "ranks": [
+      1,
+      3,
+      5,
+      6,
+      12,
+      23,
+      27,
+      28,
+      31
+    ]
+  },
+  "max_ratio_shift": 0.0007492184725363948,
+  "bound": 0.06865186722903105,
+  "max_answer_ratio_shift": 0.000801797863282605,
+  "answer_bound": 0.12927666110966737,
+  "local_ambiguities": 6,
+  "panel": {
+    "3": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "9": [
+      5,
+      4,
+      3,
+      2,
+      1
+    ]
+  },
+  "optical": [
+    {
+      "H_step": 0.1,
+      "outer_over_inner": 1.010109653059605,
+      "min_error": 0.0033585663729323273
+    },
+    {
+      "H_step": 0.2,
+      "outer_over_inner": 1.0418212345441304,
+      "min_error": 0.01374874830551904
+    },
+    {
+      "H_step": 0.3,
+      "outer_over_inner": 1.0998495409132332,
+      "min_error": 0.032211092698330425
+    }
+  ],
+  "results": {
+    "5": {
+      "selection": 1.0,
+      "cuts": {
+        "2-6": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12499813583961024,
+                0.06249965046514863
+              ],
+              "ratio": 2.000018641729002,
+              "sender_answer_index": 3,
+              "answer": [
+                0.03124884950075643,
+                0.015624566745162249
+              ],
+              "answer_ratio": 2.0000181760015234,
+              "effective_reverse_choices": 2.0000315997234224
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12500093208366997
+              ],
+              "ratio": 1.0000074566693598,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25,
+                0.06250058255142496
+              ],
+              "answer_ratio": 1.0000093208227994,
+              "effective_reverse_choices": 1.0
+            }
+          ],
+          "local_options": [
+            [
+              3,
+              1
+            ]
+          ],
+          "predicted": [
+            3,
+            1
+          ]
+        },
+        "2-7": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12499813583961024,
+                0.09374871840603699
+              ],
+              "ratio": 3.000003728898148,
+              "sender_answer_index": 3,
+              "answer": [
+                0.03124884950075643,
+                0.023436639862973875
+              ],
+              "answer_ratio": 3.000000350400939,
+              "effective_reverse_choices": 2.0000315997234224
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.25,
+                0.1250004660422694
+              ],
+              "ratio": 2.00000745667631,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06250011651002435,
+                0.031250254765292904
+              ],
+              "answer_ratio": 2.000012576634522,
+              "effective_reverse_choices": 1.9999973105875573
+            }
+          ],
+          "local_options": [
+            [
+              3,
+              2
+            ]
+          ],
+          "predicted": [
+            3,
+            2
+          ]
+        },
+        "2-8": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12499813583961024,
+                0.09374871840603699
+              ],
+              "ratio": 3.000003728898148,
+              "sender_answer_index": 3,
+              "answer": [
+                0.03124884950075643,
+                0.023436639862973875
+              ],
+              "answer_ratio": 3.000000350400939,
+              "effective_reverse_choices": 2.0000315997234224
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12499953396164012,
+                0.09374979632519337
+              ],
+              "ratio": 3.000004667344226,
+              "sender_answer_index": 3,
+              "answer": [
+                0.015625160034844342,
+                0.011718880214605112
+              ],
+              "answer_ratio": 3.000002608222081,
+              "effective_reverse_choices": 2.9999798448413157
+            }
+          ],
+          "local_options": [
+            [
+              3,
+              3
+            ]
+          ],
+          "predicted": [
+            3,
+            3
+          ]
+        },
+        "2-9": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12499813583961024,
+                0.09374871840603699
+              ],
+              "ratio": 3.000003728898148,
+              "sender_answer_index": 3,
+              "answer": [
+                0.03124884950075643,
+                0.023436639862973875
+              ],
+              "answer_ratio": 3.000000350400939,
+              "effective_reverse_choices": 2.0000315997234224
+            },
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.062498486037631897,
+                0.062498784106090194
+              ],
+              "ratio": 4.000019076843437,
+              "sender_answer_index": 4,
+              "answer": [
+                0.003907817001423476,
+                0.003907631180582053
+              ],
+              "answer_ratio": 3.9998097957592633,
+              "effective_reverse_choices": 3.9993864281244726
+            }
+          ],
+          "local_options": [
+            [
+              3,
+              4
+            ]
+          ],
+          "predicted": [
+            3,
+            4
+          ]
+        },
+        "2-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12499813583961024,
+                0.09374871840603699
+              ],
+              "ratio": 3.000003728898148,
+              "sender_answer_index": 3,
+              "answer": [
+                0.03124884950075643,
+                0.023436639862973875
+              ],
+              "answer_ratio": 3.000000350400939,
+              "effective_reverse_choices": 2.0000315997234224
+            },
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.03123508756616597,
+                0.03904914809677607
+              ],
+              "ratio": 5.000677268992111,
+              "sender_answer_index": 5,
+              "answer": [
+                0.0019513525468296713,
+                0.002439566288482822
+              ],
+              "answer_ratio": 5.000769937644211,
+              "effective_reverse_choices": 4.000621219102175
+            }
+          ],
+          "local_options": [
+            [
+              3,
+              5
+            ]
+          ],
+          "predicted": [
+            3,
+            5
+          ]
+        },
+        "3-6": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.24999813583266,
+                0.06249999999652488
+              ],
+              "ratio": 1.00000745666936,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06249976697386983,
+                0.01562505097175103
+              ],
+              "answer_ratio": 1.0000069906362126,
+              "effective_reverse_choices": 1.99999462124029
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12500093208366997
+              ],
+              "ratio": 1.0000074566693598,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25,
+                0.06250058255142496
+              ],
+              "answer_ratio": 1.0000093208227994,
+              "effective_reverse_choices": 1.0
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "predicted": [
+            2,
+            1
+          ]
+        },
+        "3-7": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.24999813583266,
+                0.124998485408809
+              ],
+              "ratio": 1.9999906798101665,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06249976697386983,
+                0.031249504861194922
+              ],
+              "answer_ratio": 1.999975767862293,
+              "effective_reverse_choices": 1.99999462124029
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.25,
+                0.1250004660422694
+              ],
+              "ratio": 2.00000745667631,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06250011651002435,
+                0.031250254765292904
+              ],
+              "answer_ratio": 2.000012576634522,
+              "effective_reverse_choices": 1.9999973105875573
+            }
+          ],
+          "local_options": [
+            [
+              2,
+              2
+            ]
+          ],
+          "predicted": [
+            2,
+            2
+          ]
+        },
+        "3-8": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.24999813583266,
+                0.124998485408809
+              ],
+              "ratio": 1.9999906798101665,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06249976697386983,
+                0.031249504861194922
+              ],
+              "answer_ratio": 1.999975767862293,
+              "effective_reverse_choices": 1.99999462124029
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12499953396164012,
+                0.09374979632519337
+              ],
+              "ratio": 3.000004667344226,
+              "sender_answer_index": 3,
+              "answer": [
+                0.015625160034844342,
+                0.011718880214605112
+              ],
+              "answer_ratio": 3.000002608222081,
+              "effective_reverse_choices": 2.9999798448413157
+            }
+          ],
+          "local_options": [
+            [
+              2,
+              3
+            ]
+          ],
+          "predicted": [
+            2,
+            3
+          ]
+        },
+        "3-9": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.24999813583266,
+                0.124998485408809
+              ],
+              "ratio": 1.9999906798101665,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06249976697386983,
+                0.031249504861194922
+              ],
+              "answer_ratio": 1.999975767862293,
+              "effective_reverse_choices": 1.99999462124029
+            },
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.062498486037631897,
+                0.062498784106090194
+              ],
+              "ratio": 4.000019076843437,
+              "sender_answer_index": 4,
+              "answer": [
+                0.003907817001423476,
+                0.003907631180582053
+              ],
+              "answer_ratio": 3.9998097957592633,
+              "effective_reverse_choices": 3.9993864281244726
+            }
+          ],
+          "local_options": [
+            [
+              2,
+              4
+            ]
+          ],
+          "predicted": [
+            2,
+            4
+          ]
+        },
+        "3-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.24999813583266,
+                0.124998485408809
+              ],
+              "ratio": 1.9999906798101665,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06249976697386983,
+                0.031249504861194922
+              ],
+              "answer_ratio": 1.999975767862293,
+              "effective_reverse_choices": 1.99999462124029
+            },
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.03123508756616597,
+                0.03904914809677607
+              ],
+              "ratio": 5.000677268992111,
+              "sender_answer_index": 5,
+              "answer": [
+                0.0019513525468296713,
+                0.002439566288482822
+              ],
+              "answer_ratio": 5.000769937644211,
+              "effective_reverse_choices": 4.000621219102175
+            }
+          ],
+          "local_options": [
+            [
+              2,
+              5
+            ]
+          ],
+          "predicted": [
+            2,
+            5
+          ]
+        },
+        "4-6": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.0
+              ],
+              "ratio": 0.0,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25000186416734,
+                0.0
+              ],
+              "answer_ratio": 0.0,
+              "effective_reverse_choices": 0.9999892423402009
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.0
+              ],
+              "ratio": 0.0,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25,
+                0.0
+              ],
+              "answer_ratio": 0.0,
+              "effective_reverse_choices": 1.0
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              1
+            ]
+          ],
+          "predicted": [
+            1,
+            1
+          ]
+        },
+        "4-7": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12499953396164012
+              ],
+              "ratio": 0.999996271693121,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25000186416734,
+                0.06250104854935598
+              ],
+              "answer_ratio": 1.000009320050839,
+              "effective_reverse_choices": 0.9999892423402009
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.25,
+                0.06250011651002436
+              ],
+              "ratio": 1.0000018641603898,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06250011651002435,
+                0.015625094613733886
+              ],
+              "answer_ratio": 1.0000041911107662,
+              "effective_reverse_choices": 1.9999973105875573
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "predicted": [
+            1,
+            2
+          ]
+        },
+        "4-8": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12499953396164012
+              ],
+              "ratio": 0.999996271693121,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25000186416734,
+                0.06250104854935598
+              ],
+              "answer_ratio": 1.000009320050839,
+              "effective_reverse_choices": 0.9999892423402009
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12499953396164012,
+                0.06249985447907281
+              ],
+              "ratio": 2.000002799954527,
+              "sender_answer_index": 3,
+              "answer": [
+                0.015625160034844342,
+                0.0078125894760867
+              ],
+              "answer_ratio": 2.0000024213933187,
+              "effective_reverse_choices": 2.9999798448413157
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              3
+            ]
+          ],
+          "predicted": [
+            1,
+            3
+          ]
+        },
+        "4-9": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12499953396164012
+              ],
+              "ratio": 0.999996271693121,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25000186416734,
+                0.06250104854935598
+              ],
+              "answer_ratio": 1.000009320050839,
+              "effective_reverse_choices": 0.9999892423402009
+            },
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.062498486037631897,
+                0.04687417719727346
+              ],
+              "ratio": 3.000020011303912,
+              "sender_answer_index": 4,
+              "answer": [
+                0.003907817001423476,
+                0.0029307586885423597
+              ],
+              "answer_ratio": 2.999893482703812,
+              "effective_reverse_choices": 3.9993864281244726
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              4
+            ]
+          ],
+          "predicted": [
+            1,
+            4
+          ]
+        },
+        "4-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12499953396164012
+              ],
+              "ratio": 0.999996271693121,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25000186416734,
+                0.06250104854935598
+              ],
+              "answer_ratio": 1.000009320050839,
+              "effective_reverse_choices": 0.9999892423402009
+            },
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.03123508756616597,
+                0.031239793670416224
+              ],
+              "ratio": 4.000602668936373,
+              "sender_answer_index": 5,
+              "answer": [
+                0.0019513525468296713,
+                0.001951670796908906
+              ],
+              "answer_ratio": 4.000652368183805,
+              "effective_reverse_choices": 4.000621219102175
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              5
+            ]
+          ],
+          "predicted": [
+            1,
+            5
+          ]
+        }
+      }
+    },
+    "7": {
+      "selection": 1.0,
+      "cuts": {
+        "2-8": {
+          "detectors": [
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.03124906794088835,
+                0.03124940652595204
+              ],
+              "ratio": 4.000043340180812,
+              "sender_answer_index": 5,
+              "answer": [
+                0.0019529903449761368,
+                0.0019530084501344254
+              ],
+              "answer_ratio": 4.000037081920728,
+              "effective_reverse_choices": 4.000056437382486
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12499953396164012
+              ],
+              "ratio": 0.999996271693121,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25000186416734,
+                0.06250104792400824
+              ],
+              "answer_ratio": 1.0000093100453498,
+              "effective_reverse_choices": 0.9999892423402009
+            }
+          ],
+          "local_options": [
+            [
+              5,
+              1
+            ]
+          ],
+          "predicted": [
+            5,
+            1
+          ]
+        },
+        "2-9": {
+          "detectors": [
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.03124906794088835,
+                0.0390616735118548
+              ],
+              "ratio": 5.000043340267941,
+              "sender_answer_index": 5,
+              "answer": [
+                0.0019529903449761368,
+                0.002441254253528174
+              ],
+              "answer_ratio": 5.0000334303915945,
+              "effective_reverse_choices": 4.000056437382486
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.24999813583266003,
+                0.12499848603415677
+              ],
+              "ratio": 1.999990689815805,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06253704098008525,
+                0.03126581402454019
+              ],
+              "answer_ratio": 1.9998268888031785,
+              "effective_reverse_choices": 1.999134474114113
+            }
+          ],
+          "local_options": [
+            [
+              5,
+              2
+            ]
+          ],
+          "predicted": [
+            5,
+            2
+          ]
+        },
+        "2-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.03124906794088835,
+                0.0390616735118548
+              ],
+              "ratio": 5.000043340267941,
+              "sender_answer_index": 5,
+              "answer": [
+                0.0019529903449761368,
+                0.002441254253528174
+              ],
+              "answer_ratio": 5.0000334303915945,
+              "effective_reverse_choices": 4.000056437382486
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12492358754923634,
+                0.0937160894267891
+              ],
+              "ratio": 3.0007492184725364,
+              "sender_answer_index": 3,
+              "answer": [
+                0.031216243175094097,
+                0.023418439660589947
+              ],
+              "answer_ratio": 3.0008017978632826,
+              "effective_reverse_choices": 2.0006770794726574
+            }
+          ],
+          "local_options": [
+            [
+              5,
+              3
+            ]
+          ],
+          "predicted": [
+            5,
+            3
+          ]
+        },
+        "3-8": {
+          "detectors": [
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.062498485412284144,
+                0.04687417715795219
+              ],
+              "ratio": 3.0000200388049096,
+              "sender_answer_index": 4,
+              "answer": [
+                0.003906069361155289,
+                0.0029295573463142236
+              ],
+              "answer_ratio": 3.0000054535106924,
+              "effective_reverse_choices": 4.000031755039971
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12499953396164012
+              ],
+              "ratio": 0.999996271693121,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25000186416734,
+                0.06250104792400824
+              ],
+              "answer_ratio": 1.0000093100453498,
+              "effective_reverse_choices": 0.9999892423402009
+            }
+          ],
+          "local_options": [
+            [
+              4,
+              1
+            ]
+          ],
+          "predicted": [
+            4,
+            1
+          ]
+        },
+        "3-9": {
+          "detectors": [
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.062498485412284144,
+                0.06249878394944599
+              ],
+              "ratio": 4.000019106841382,
+              "sender_answer_index": 4,
+              "answer": [
+                0.003906069361155289,
+                0.0039060657512127077
+              ],
+              "answer_ratio": 3.999996303247846,
+              "effective_reverse_choices": 4.000031755039971
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.24999813583266003,
+                0.12499848603415677
+              ],
+              "ratio": 1.999990689815805,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06253704098008525,
+                0.03126581402454019
+              ],
+              "answer_ratio": 1.9998268888031785,
+              "effective_reverse_choices": 1.999134474114113
+            }
+          ],
+          "local_options": [
+            [
+              4,
+              2
+            ]
+          ],
+          "predicted": [
+            4,
+            2
+          ]
+        },
+        "3-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.062498485412284144,
+                0.06249878394944599
+              ],
+              "ratio": 4.000019106841382,
+              "sender_answer_index": 4,
+              "answer": [
+                0.003906069361155289,
+                0.0039060657512127077
+              ],
+              "answer_ratio": 3.999996303247846,
+              "effective_reverse_choices": 4.000031755039971
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12492358754923634,
+                0.0937160894267891
+              ],
+              "ratio": 3.0007492184725364,
+              "sender_answer_index": 3,
+              "answer": [
+                0.031216243175094097,
+                0.023418439660589947
+              ],
+              "answer_ratio": 3.0008017978632826,
+              "effective_reverse_choices": 2.0006770794726574
+            }
+          ],
+          "local_options": [
+            [
+              4,
+              3
+            ]
+          ],
+          "predicted": [
+            4,
+            3
+          ]
+        },
+        "4-8": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12499953396164012,
+                0.062499854374852844
+              ],
+              "ratio": 2.0000027966194756,
+              "sender_answer_index": 3,
+              "answer": [
+                0.01562516019986465,
+                0.007812589491223597
+              ],
+              "answer_ratio": 2.000002404145916,
+              "effective_reverse_choices": 2.999979829604737
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12499953396164012
+              ],
+              "ratio": 0.999996271693121,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25000186416734,
+                0.06250104792400824
+              ],
+              "answer_ratio": 1.0000093100453498,
+              "effective_reverse_choices": 0.9999892423402009
+            }
+          ],
+          "local_options": [
+            [
+              3,
+              1
+            ]
+          ],
+          "predicted": [
+            3,
+            1
+          ]
+        },
+        "4-9": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12499953396164012,
+                0.09374979613412446
+              ],
+              "ratio": 3.000004661229998,
+              "sender_answer_index": 3,
+              "answer": [
+                0.01562516019986465,
+                0.011718880228947633
+              ],
+              "answer_ratio": 3.0000025802101264,
+              "effective_reverse_choices": 2.999979829604737
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.24999813583266003,
+                0.12499848603415677
+              ],
+              "ratio": 1.999990689815805,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06253704098008525,
+                0.03126581402454019
+              ],
+              "answer_ratio": 1.9998268888031785,
+              "effective_reverse_choices": 1.999134474114113
+            }
+          ],
+          "local_options": [
+            [
+              3,
+              2
+            ]
+          ],
+          "predicted": [
+            3,
+            2
+          ]
+        },
+        "4-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12499953396164012,
+                0.09374979613412446
+              ],
+              "ratio": 3.000004661229998,
+              "sender_answer_index": 3,
+              "answer": [
+                0.01562516019986465,
+                0.011718880228947633
+              ],
+              "answer_ratio": 3.0000025802101264,
+              "effective_reverse_choices": 2.999979829604737
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12492358754923634,
+                0.0937160894267891
+              ],
+              "ratio": 3.0007492184725364,
+              "sender_answer_index": 3,
+              "answer": [
+                0.031216243175094097,
+                0.023418439660589947
+              ],
+              "answer_ratio": 3.0008017978632826,
+              "effective_reverse_choices": 2.0006770794726574
+            }
+          ],
+          "local_options": [
+            [
+              3,
+              3
+            ]
+          ],
+          "predicted": [
+            3,
+            3
+          ]
+        },
+        "5-8": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.25,
+                0.06250011651002435
+              ],
+              "ratio": 1.0000018641603896,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06250011651002436,
+                0.015625094661500766
+              ],
+              "answer_ratio": 1.0000041941678406,
+              "effective_reverse_choices": 1.9999973105875568
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12499953396164012
+              ],
+              "ratio": 0.999996271693121,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25000186416734,
+                0.06250104792400824
+              ],
+              "answer_ratio": 1.0000093100453498,
+              "effective_reverse_choices": 0.9999892423402009
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "predicted": [
+            2,
+            1
+          ]
+        },
+        "5-9": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.25,
+                0.1250004660422694
+              ],
+              "ratio": 2.00000745667631,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06250011651002436,
+                0.031250254856484035
+              ],
+              "answer_ratio": 2.0000125824707427,
+              "effective_reverse_choices": 1.9999973105875568
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.24999813583266003,
+                0.12499848603415677
+              ],
+              "ratio": 1.999990689815805,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06253704098008525,
+                0.03126581402454019
+              ],
+              "answer_ratio": 1.9998268888031785,
+              "effective_reverse_choices": 1.999134474114113
+            }
+          ],
+          "local_options": [
+            [
+              2,
+              2
+            ]
+          ],
+          "predicted": [
+            2,
+            2
+          ]
+        },
+        "5-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.25,
+                0.1250004660422694
+              ],
+              "ratio": 2.00000745667631,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06250011651002436,
+                0.031250254856484035
+              ],
+              "answer_ratio": 2.0000125824707427,
+              "effective_reverse_choices": 1.9999973105875568
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12492358754923634,
+                0.0937160894267891
+              ],
+              "ratio": 3.0007492184725364,
+              "sender_answer_index": 3,
+              "answer": [
+                0.031216243175094097,
+                0.023418439660589947
+              ],
+              "answer_ratio": 3.0008017978632826,
+              "effective_reverse_choices": 2.0006770794726574
+            }
+          ],
+          "local_options": [
+            [
+              2,
+              3
+            ]
+          ],
+          "predicted": [
+            2,
+            3
+          ]
+        },
+        "6-8": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.0
+              ],
+              "ratio": 0.0,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25,
+                0.0
+              ],
+              "answer_ratio": 0.0,
+              "effective_reverse_choices": 1.0
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.0
+              ],
+              "ratio": 0.0,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25000186416734,
+                0.0
+              ],
+              "answer_ratio": 0.0,
+              "effective_reverse_choices": 0.9999892423402009
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              1
+            ]
+          ],
+          "predicted": [
+            1,
+            1
+          ]
+        },
+        "6-9": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12500093208367
+              ],
+              "ratio": 1.00000745666936,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25,
+                0.06250058255142496
+              ],
+              "answer_ratio": 1.0000093208227994,
+              "effective_reverse_choices": 1.0
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.24999813583266003,
+                0.06249999999652488
+              ],
+              "ratio": 1.0000074566693598,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06253704098008525,
+                0.01563436953844714
+              ],
+              "answer_ratio": 1.0000069906362126,
+              "effective_reverse_choices": 1.999134474114113
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "predicted": [
+            1,
+            2
+          ]
+        },
+        "6-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5,
+                0.12500093208367
+              ],
+              "ratio": 1.00000745666936,
+              "sender_answer_index": 1,
+              "answer": [
+                0.25,
+                0.06250058255142496
+              ],
+              "answer_ratio": 1.0000093208227994,
+              "effective_reverse_choices": 1.0
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12492358754923634,
+                0.062481001860623143
+              ],
+              "ratio": 2.000615034722643,
+              "sender_answer_index": 3,
+              "answer": [
+                0.031216243175094097,
+                0.01561291781084169
+              ],
+              "answer_ratio": 2.0006145804628366,
+              "effective_reverse_choices": 2.0006770794726574
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              3
+            ]
+          ],
+          "predicted": [
+            1,
+            3
+          ]
+        }
+      }
+    },
+    "3": {
+      "selection": 0.24999813583266,
+      "cuts": {
+        "2-4": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49999627166531996,
+                0.0
+              ],
+              "ratio": 0.0,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49999627166531996,
+                0.0
+              ],
+              "answer_ratio": 0.0,
+              "effective_reverse_choices": -0.0
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.50000372833468,
+                0.0
+              ],
+              "ratio": 0.0,
+              "sender_answer_index": 1,
+              "answer": [
+                0.2500027962649105,
+                0.0
+              ],
+              "answer_ratio": 0.0,
+              "effective_reverse_choices": 0.9999946211199653
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              1
+            ]
+          ],
+          "predicted": [
+            1,
+            1
+          ]
+        },
+        "2-5": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49999627166531996,
+                0.12500046603835985
+              ],
+              "ratio": 1.0000111850596423,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49999627166531996,
+                0.12500046603835982
+              ],
+              "answer_ratio": 1.000011185059642,
+              "effective_reverse_choices": -0.0
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.2500009320697695,
+                0.06250096121551997
+              ],
+              "ratio": 1.000011651125803,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06249912619363601,
+                0.015624945387400047
+              ],
+              "answer_ratio": 1.0000104858420285,
+              "effective_reverse_choices": 2.000025549078438
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "predicted": [
+            1,
+            2
+          ]
+        },
+        "2-6": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49999627166531996,
+                0.12500046603835985
+              ],
+              "ratio": 1.0000111850596423,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49999627166531996,
+                0.12500046603835982
+              ],
+              "answer_ratio": 1.000011185059642,
+              "effective_reverse_choices": -0.0
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12500011650394288,
+                0.062501128687741
+              ],
+              "ratio": 2.0000342539127005,
+              "sender_answer_index": 3,
+              "answer": [
+                0.015624610418496667,
+                0.00781244515140949
+              ],
+              "answer_ratio": 2.0000358260865156,
+              "effective_reverse_choices": 3.000037316112487
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              3
+            ]
+          ],
+          "predicted": [
+            1,
+            3
+          ]
+        },
+        "2-7": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49999627166531996,
+                0.12500046603835985
+              ],
+              "ratio": 1.0000111850596423,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49999627166531996,
+                0.12500046603835982
+              ],
+              "answer_ratio": 1.000011185059642,
+              "effective_reverse_choices": -0.0
+            },
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.06249982527367993,
+                0.04687553432000317
+              ],
+              "ratio": 3.000042583462614,
+              "sender_answer_index": 4,
+              "answer": [
+                0.003906136899905972,
+                0.002929645626426053
+              ],
+              "answer_ratio": 3.000043983605977,
+              "effective_reverse_choices": 4.000037738620224
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              4
+            ]
+          ],
+          "predicted": [
+            1,
+            4
+          ]
+        },
+        "2-8": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49999627166531996,
+                0.12500046603835985
+              ],
+              "ratio": 1.0000111850596423,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49999627166531996,
+                0.12500046603835982
+              ],
+              "answer_ratio": 1.000011185059642,
+              "effective_reverse_choices": -0.0
+            },
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.03124960687841089,
+                0.0312500173300199
+              ],
+              "ratio": 4.000052538466881,
+              "sender_answer_index": 5,
+              "answer": [
+                0.0009765270482861426,
+                0.0009765379940295069
+              ],
+              "answer_ratio": 4.000044835392459,
+              "effective_reverse_choices": 5.000034225406422
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              5
+            ]
+          ],
+          "predicted": [
+            1,
+            5
+          ]
+        },
+        "2-9": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49999627166531996,
+                0.12500046603835985
+              ],
+              "ratio": 1.0000111850596423,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49999627166531996,
+                0.12500046603835982
+              ],
+              "answer_ratio": 1.000011185059642,
+              "effective_reverse_choices": -0.0
+            },
+            {
+              "receiver_first_index": 4,
+              "first": [
+                0.015624441200131234,
+                0.019530887776734496
+              ],
+              "ratio": 5.000086089880885,
+              "sender_answer_index": 6,
+              "answer": [
+                0.00024419987423631947,
+                0.000305251587213981
+              ],
+              "answer_ratio": 5.000028573619656,
+              "effective_reverse_choices": 5.9995983259144925
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              6
+            ]
+          ],
+          "predicted": [
+            1,
+            6
+          ]
+        },
+        "2-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49999627166531996,
+                0.12500046603835985
+              ],
+              "ratio": 1.0000111850596423,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49999627166531996,
+                0.12500046603835982
+              ],
+              "answer_ratio": 1.000011185059642,
+              "effective_reverse_choices": -0.0
+            },
+            {
+              "receiver_first_index": 4,
+              "first": [
+                0.00780949295211256,
+                0.011715232729170548
+              ],
+              "ratio": 6.000508765937967,
+              "sender_answer_index": 7,
+              "answer": [
+                0.00012197308963411898,
+                0.00018297582343839222
+              ],
+              "answer_ratio": 6.000530903571019,
+              "effective_reverse_choices": 6.0005940885860864
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              7
+            ]
+          ],
+          "predicted": [
+            1,
+            7
+          ]
+        }
+      }
+    },
+    "9": {
+      "selection": 0.24999813583266,
+      "cuts": {
+        "2-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 4,
+              "first": [
+                0.007816845968421818,
+                0.011726654582150841
+              ],
+              "ratio": 6.000709047881313,
+              "sender_answer_index": 7,
+              "answer": [
+                0.00012212890401798435,
+                0.00018321493342746373
+              ],
+              "answer_ratio": 6.000706709051742,
+              "effective_reverse_choices": 6.00011002386018
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "ratio": 1.0006075780532833,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "answer_ratio": 1.0006075780532833,
+              "effective_reverse_choices": -0.0
+            }
+          ],
+          "local_options": [
+            [
+              7,
+              1
+            ]
+          ],
+          "predicted": [
+            7,
+            1
+          ]
+        },
+        "3-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 3,
+              "first": [
+                0.015633759334664498,
+                0.019544866617999396
+              ],
+              "ratio": 5.000682484516148,
+              "sender_answer_index": 6,
+              "answer": [
+                0.0002442612771988881,
+                0.00030536789457092056
+              ],
+              "answer_ratio": 5.000676293398349,
+              "effective_reverse_choices": 6.0000957531244
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "ratio": 1.0006075780532833,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "answer_ratio": 1.0006075780532833,
+              "effective_reverse_choices": -0.0
+            }
+          ],
+          "local_options": [
+            [
+              6,
+              1
+            ]
+          ],
+          "predicted": [
+            6,
+            1
+          ]
+        },
+        "4-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.0312682436339558,
+                0.031273316306483286
+              ],
+              "ratio": 4.000648923244538,
+              "sender_answer_index": 5,
+              "answer": [
+                0.0009771094350287295,
+                0.0009772660691617428
+              ],
+              "answer_ratio": 4.000641214289406,
+              "effective_reverse_choices": 5.000034222530171
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "ratio": 1.0006075780532833,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "answer_ratio": 1.0006075780532833,
+              "effective_reverse_choices": -0.0
+            }
+          ],
+          "local_options": [
+            [
+              5,
+              1
+            ]
+          ],
+          "predicted": [
+            5,
+            1
+          ]
+        },
+        "5-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.06253709927990518,
+                0.04691281419762559
+              ],
+              "ratio": 3.000638963930961,
+              "sender_answer_index": 4,
+              "answer": [
+                0.003908466486237689,
+                0.002931975569556024
+              ],
+              "answer_ratio": 3.0006403584423307,
+              "effective_reverse_choices": 4.000037730543441
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "ratio": 1.0006075780532833,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "answer_ratio": 1.0006075780532833,
+              "effective_reverse_choices": -0.0
+            }
+          ],
+          "local_options": [
+            [
+              4,
+              1
+            ]
+          ],
+          "predicted": [
+            4,
+            1
+          ]
+        },
+        "6-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 2,
+              "first": [
+                0.12507466486380225,
+                0.06255705159796048
+              ],
+              "ratio": 2.0006306366227187,
+              "sender_answer_index": 3,
+              "answer": [
+                0.015633928828982548,
+                0.007819435380518804
+              ],
+              "answer_ratio": 2.0006322060320367,
+              "effective_reverse_choices": 3.000037306281952
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "ratio": 1.0006075780532833,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "answer_ratio": 1.0006075780532833,
+              "effective_reverse_choices": -0.0
+            }
+          ],
+          "local_options": [
+            [
+              3,
+              1
+            ]
+          ],
+          "predicted": [
+            3,
+            1
+          ]
+        },
+        "7-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.2501500292063992,
+                0.06257553288254186
+              ],
+              "ratio": 1.0006080443973993,
+              "sender_answer_index": 2,
+              "answer": [
+                0.06253640044343181,
+                0.015643588130551323
+              ],
+              "answer_ratio": 1.000606879809269,
+              "effective_reverse_choices": 2.0000255346429765
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "ratio": 1.0006075780532833,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49969807628028,
+                0.12500042046617393
+              ],
+              "answer_ratio": 1.0006075780532833,
+              "effective_reverse_choices": -0.0
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "predicted": [
+            2,
+            1
+          ]
+        },
+        "8-10": {
+          "detectors": [
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.5003019237197199,
+                0.0
+              ],
+              "ratio": 0.0,
+              "sender_answer_index": 1,
+              "answer": [
+                0.2501518945133208,
+                0.0
+              ],
+              "answer_ratio": 0.0,
+              "effective_reverse_choices": 0.999994621119965
+            },
+            {
+              "receiver_first_index": 1,
+              "first": [
+                0.49969807628028,
+                0.0
+              ],
+              "ratio": 0.0,
+              "sender_answer_index": 1,
+              "answer": [
+                0.49969807628028,
+                0.0
+              ],
+              "answer_ratio": 0.0,
+              "effective_reverse_choices": -0.0
+            }
+          ],
+          "local_options": [
+            [
+              1,
+              1
+            ]
+          ],
+          "predicted": [
+            1,
+            1
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "level202": {
+    "manifest_sha256": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+    "central_sha256": "7ab257139a326d23012a7b8a96458d09ebfa4bfb096f085501513b041b12b696",
+    "stations": [
+      1597151115,
+      1597151113,
+      1597151118,
+      1597151119,
+      1597151117,
+      1597151112,
+      1597151114,
+      1597150790
+    ],
+    "priorities": [
+      3,
+      6,
+      19,
+      20,
+      4,
+      43,
+      7
+    ]
+  },
+  "complete": [
+    {
+      "level": 1,
+      "manifest_sha256": "464bb991a20658c92f919cbe7994b8a3a74c897bb52b8b8f4645b283bd26accc",
+      "appointments": 36,
+      "centres": 15,
+      "first": {
+        "stations": [
+          5,
+          7,
+          4,
+          0,
+          3,
+          2,
+          1,
+          6
+        ],
+        "priorities": [
+          1,
+          16,
+          24,
+          26,
+          10,
+          36,
+          17
+        ]
+      }
+    },
+    {
+      "level": 2,
+      "manifest_sha256": "99e86256181f142248650516a51807caf5f6bbc4341a97c15328f0b4a718d807",
+      "appointments": 159,
+      "centres": 54,
+      "first": {
+        "stations": [
+          5,
+          7,
+          4,
+          100,
+          103,
+          13,
+          101,
+          6
+        ],
+        "priorities": [
+          1,
+          9,
+          21,
+          31,
+          3,
+          34,
+          10
+        ]
+      }
+    },
+    {
+      "level": 3,
+      "manifest_sha256": "27d2885e379fd3a3a09e00d6f90ce41de0528bd15fa675a27fdffa66bdc31c4e",
+      "appointments": 577,
+      "centres": 231,
+      "first": {
+        "stations": [
+          5,
+          7,
+          4,
+          48,
+          51,
+          13,
+          49,
+          6
+        ],
+        "priorities": [
+          9,
+          13,
+          27,
+          28,
+          11,
+          30,
+          14
+        ]
+      }
+    },
+    {
+      "level": 4,
+      "manifest_sha256": "74d873e58f2edb1e7c263de43d7ddc32ce76d0c77cc1700c37ca51548cc8cacf",
+      "appointments": 3073,
+      "centres": 1016,
+      "first": {
+        "stations": [
+          5,
+          7,
+          4,
+          48,
+          24,
+          13,
+          1060,
+          6
+        ],
+        "priorities": [
+          2,
+          8,
+          30,
+          33,
+          4,
+          41,
+          9
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Two local clocks on a charged diameter
+
+**2a.** Keep the [eight-home preparation](../journey/PLAN.md) and monitored release. Use AC and BD as senders. Also accept the first direct deliveries from AC at contact 3 and BD at 9 as new dispatch events. Predict the earliest returning signal on a sender's own clock from only the two earliest first-hit bins at each competing detector, allowing a separate unknown gain at each. Include the passive endpoints. Test the influence of the recorded electric field through the first endpoint choice. Keep all cuts for AC and BD and all interior targets for 3 and 9. Check what remains if a detector omits empty appointments.
+
+**2b.** On the second pair of senders, withhold the two outer targets of the five common interior targets from an optical calibration. Allow independent sender scales, offsets and target delays in shared optical units. Ask which static radial light comparisons these measured clock ratios force. Keep contact steps, physical intervals and optical time distinct.

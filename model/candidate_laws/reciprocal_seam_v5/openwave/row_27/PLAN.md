@@ -1,0 +1,5 @@
+# One source switch and one delivered signal
+
+**2a.** Use the six named homes in fork 204. Keep the measured electric readings. Deliver an equal-amplitude, signed A,C input to D,B. Compare the same source word on the first arm, the other arm, both and neither. Freeze the sign and amount by the separate three-home swap analyzer. Reserve the received transverse direction, the local two-question clock and the full missed cohort. Check the bare phase and a sharp intermediate position control. Use word 01 for a reduced exposure and reserve both other [equal-volume words](../../research/holography/common/settled/sky/balls.py).
+
+**2b.** In a static weak field with a shared source and fixed finite geometry, check whether the first change in a ray bearing can have the same cause as the first change in the inferred lapse. Keep the incident angle calibration, source identity and physical signal hypothesis explicit. The first comparison is in the World detector's sky. It needs a measured translation to light directions and proper clock ratios.

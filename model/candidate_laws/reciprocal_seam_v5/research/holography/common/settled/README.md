@@ -1,0 +1,48 @@
+# What the recorded entropy implies for gravity on v5
+
+**The full Einstein inference is open.** A sharp local record satisfies OPH's finite first law. A separate construction from a continuing history realizes the conformal ball weight. The [proper area comparison](returns/AREA.md) shows why even perfect radial ranges and several exact volumes do not select the required area change. An independent implication from calibrated measurements would suffice. Direct detection of a tiny force is unnecessary.
+
+The common input is [Reciprocal Seam v5](../../../../SPEC.md) job `20261216-v5-r13952-02`, seed 2026120202, Level 202 shot 0, [manifest](../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the completed primary visit list. The name of this directory refers to those written outcomes. It does not assert that every remaining strict edge has been resolved. Neither schedule order nor the version on a different home sets an observer's elapsed time.
+
+## The shortest chain
+
+**[Short proof from the exterior capacity](relay/CAPACITY.md).** A physical area budget that can hold the remaining exterior records and is tight at the reference implies the required first variation. [Lean proof](relay/Capacity.lean). The capacity of the actual rim and the stress and geometry identifications remain open.
+
+| Question | What observers can establish | What remains |
+|---|---|---|
+| 2a · Which source changed? | [482 disjoint four-home comparisons](relay/README.md), including 249 neutral singles in vacancies. On the neutral branch D reads the regional entropy from two observations. [The OPH first law](firstlaw/README.md) holds for all three independent changes of the four outcome weights. | A terminal position alone discards information. The regional record for a translated physical ball must be established. |
+| 2a · What is the ball weight? | [One source and two survey trials](returns/README.md) on the named Level 202 fork. Local monitored departures give the flat conformal weight in contact units. [The curved construction](returns/CURVED.md) uses the same histories with a trial curvature and one extra random threshold. | The sharp monitoring, isolation and disclosure rule are chosen for the experiment. The archive provides the registered operations and one initial outcome. |
+| 2a → 2b · What is the stress? | [An interference comparison](stress/README.md) separates an occupied pulse from a zero-offset exchange with identical isolated probabilities. [Two independent clocks](optical/README.md) test the duration in exchange units. | Identify the complete normal stress of the same region and the conversion to proper length and time. This intervention redistributes a source. It does not add net mass. |
+| 2b · Is the edge entropy proper area? | At fixed volume, raising the BD probability predicts **positive, zero, negative** area derivatives as the centre moves from AC to AB to BD. [One exact family](returns/AREA.md) preserves all axial ranges and all six endpoint volumes while changing the derivatives independently. | Select the physical record assignment and establish an area increment per unresolved bit with the same coverage. Independently bound transverse areas or radial volume differences. |
+| 2b · Does Einstein follow? | [The finite-radius identity](returns/README.md#the-finite-radius-constraint) converts that comparison into the weighted linearized normal equation on a flat or static de Sitter reference. [The tensor bound](relay/README.md#three-comparisons-for-the-einstein-implication) gives the finite OPH route with errors. | Establish the hypotheses across sufficient independent frames and regions with a single geometry, calibrated source and controlled errors. This is stronger than one ball in one rest frame. |
+
+## Checks that separate competing explanations
+
+* **Which field?** [The monitored signal](journey/README.md) keeps the first-law cancellation on every finite pass. [Unmarked comparisons](journey/QUANTUM.md) hold action and populations fixed and predict a changed D count from current. [Phase](propagation/README.md), [available action](ledger/README.md) and [crossed probes](crossing/README.md) separate the candidate readings.
+* **Which ruler?** [Electric drift](journey/DISTANCE.md) corrects the recovered guide lengths. [Opposed clocks](chronometry/README.md) and [a transverse detector](parallax/README.md) test whether those lengths are physical.
+
+* **Different sources.** The [full local predecessor calculation](source/README.md) finds a load change invisible to the signed field. [Longer paths](relay/REPLAY.md) show why the multiplicity of unequal histories can give a wrong entropy slope. The [World comparison](../../../../openwave/world/FORK.md) uses the same natural opening at fork 204 with a different detector.
+* **Which ranges?** The [transverse roster](transverse/README.md) checks all 249 neutral forks. The [angular bound](angular/README.md) concerns a separate named contact. [The monitored walk](walk/README.md) distinguishes sharp observations from free unitary evolution. A [local return clock](meanexit/README.md) recovers the two end distances and tests a radial optical interpretation. [Crossed diamonds](curvature/README.md) rule out one count as a four-volume under its stated calibration.
+* **Which area?** [Charged attempts](pilot/README.md) and [balanced arms](relay/PROBES.md) detect the source. [Survival](residence/README.md) resolves a difference left free by a hit rate and a mean. [A stationary exit survey](exitarea/README.md) tests a common gain. [One-fork](metric/README.md) and [two-fork](iso/README.md) examples explain why contraction in statistical distance still needs a spatial calibration.
+
+## Replay
+
+From the reverse-engineering-reality root with the project Python and Lean environments available, use
+
+~~~sh
+d=model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled
+m=model.candidate_laws.reciprocal_seam_v5.research.holography.common.settled
+.venv/bin/python -B -m pytest -q -W error -p no:cacheprovider -o consider_namespace_packages=true "$d"
+.venv/bin/python -B -m "$m.returns.survey"
+.venv/bin/python -B -m "$m.returns.prefix"
+.venv/bin/python -B -m "$m.returns.area"
+.venv/bin/python -B -m "$m.returns.curved"
+.venv/bin/python -B -m "$m.residence.certificate"
+.venv/bin/python -B -m "$m.firstlaw.verify"
+.venv/bin/python -B -m "$m.relay.lean"
+.venv/bin/python -B -m "$m.relay.capacity"
+(cd Lean && lake env lean -DwarningAsError=true "../$d/returns/Response.lean")
+(cd Lean && lake env lean -DwarningAsError=true "../$d/stress/Stress.lean")
+~~~
+
+The [scan instructions](relay/REPLAY.md#replay) explain the full mounted verification. The offline tests use compact receipts. The branch verifiers assemble the named OPH proof bodies and local declarations in temporary Lean modules. These checks cover the displayed finite algebra. The continuum variation and the metric nonuniqueness argument are paper proofs with separate numerical checks.

@@ -1,0 +1,57 @@
+{
+  "fixed_full_span": 78,
+  "controlled_full_growth": [
+    13,
+    59,
+    89,
+    89
+  ],
+  "dimensions_including_normalization": {
+    "split": {
+      "dimension": 25,
+      "first_complete_stop": 24,
+      "central": 25,
+      "central_including_partial": 25,
+      "central_and_three_prepulses": 25
+    },
+    "one": {
+      "dimension": 16,
+      "first_complete_stop": 13,
+      "central": 14,
+      "central_including_partial": 14,
+      "central_and_three_prepulses": 16
+    },
+    "merged": {
+      "dimension": 33,
+      "first_complete_stop": 29,
+      "central": 30,
+      "central_including_partial": 30,
+      "central_and_three_prepulses": 33
+    },
+    "at_most_two": {
+      "dimension": 53,
+      "first_complete_stop": 48,
+      "central": 49,
+      "central_including_partial": 49,
+      "central_and_three_prepulses": 52
+    },
+    "empty": {
+      "dimension": 70,
+      "first_complete_stop": 56,
+      "central": 57,
+      "central_including_partial": 57,
+      "central_and_three_prepulses": 60
+    }
+  },
+  "witness_at_one": {
+    "ordinary": [
+      "1/16",
+      "1/16"
+    ],
+    "one_left_contact_first": [
+      "1/8",
+      "0"
+    ],
+    "opposite_phase_on_first": "9/16"
+  }
+}

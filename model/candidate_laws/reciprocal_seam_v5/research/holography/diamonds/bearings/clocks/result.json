@@ -1,0 +1,52 @@
+{
+  "manifest_sha256": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "bearing_receipt_sha256": "c9daebc25d626828ff7e20999db095624fe0dadd1a6c7e724075098b568f2bcc",
+  "receivers": [
+    1597151118,
+    1597151106,
+    1597151119,
+    1597151113,
+    1565594273,
+    1565594284,
+    1565594275
+  ],
+  "stops": [
+    13952,
+    13951,
+    13951,
+    13951,
+    10238,
+    10237,
+    10239
+  ],
+  "greatest_indices_used": [
+    7456,
+    7455,
+    7455,
+    7455,
+    7455,
+    7454,
+    7456
+  ],
+  "separation": {
+    "distance_unit": "range(C,B+)/3728",
+    "first_three_fraction": "491/500",
+    "strict_lower_if_clock_test": "457612/310625",
+    "angular_upper": "10668571/7251000",
+    "necessary_first_three_ratio_below": "5302279787/5406345600"
+  },
+  "changed_control": {
+    "changed": [
+      [
+        0,
+        6,
+        3729,
+        3728
+      ]
+    ],
+    "max_gap_change": "24870719/9765625000",
+    "windows": 28,
+    "affine": true,
+    "concave": true
+  }
+}

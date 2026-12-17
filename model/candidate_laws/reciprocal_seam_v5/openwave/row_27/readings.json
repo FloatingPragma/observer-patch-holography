@@ -1,0 +1,575 @@
+{
+  "registration": {
+    "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+    "extract": "1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110",
+    "homes": [
+      1600534782,
+      1600534777,
+      1600534730,
+      1600534731,
+      1600534728,
+      1600534776
+    ],
+    "receivers": [
+      1597151118,
+      1597151106,
+      1597151119,
+      1597151113,
+      1565594273,
+      1565594284,
+      1565594275
+    ],
+    "edges": [
+      [
+        28,
+        0
+      ],
+      [
+        27,
+        0
+      ],
+      [
+        31,
+        0
+      ],
+      [
+        19,
+        0
+      ],
+      [
+        20,
+        1
+      ]
+    ],
+    "versions": [
+      [
+        3777,
+        3776,
+        3776,
+        3776,
+        1023,
+        1022,
+        1024
+      ],
+      [
+        3776,
+        3775,
+        3775,
+        3775,
+        1022,
+        1021,
+        1023
+      ],
+      [
+        3775,
+        3774,
+        3774,
+        3774,
+        1021,
+        1020,
+        1022
+      ],
+      [
+        3774,
+        3773,
+        3773,
+        3773,
+        1020,
+        1019,
+        1021
+      ],
+      [
+        3773,
+        3772,
+        3772,
+        3772,
+        1021,
+        1020,
+        1022
+      ],
+      [
+        3774,
+        3773,
+        3773,
+        3773,
+        1022,
+        1021,
+        1023
+      ]
+    ],
+    "distinct_in_views": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  "seed": 202612171227,
+  "accepted_pairs": 262144,
+  "rows": [
+    {
+      "opposite_correct": 1.0,
+      "opposite_hits": 524288,
+      "word": "01",
+      "arms": "",
+      "fraction": 1.0,
+      "marked": false,
+      "swap_mean": 0.7500000000000002,
+      "arrival_per_primary": 0.5000000000000007,
+      "Y": 0.9999999999999999,
+      "Z": 3.3306690738754696e-16,
+      "turn_deg": 1.9083328088781104e-14,
+      "rate": 1.0,
+      "D_phase": [
+        0.5,
+        0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "missed_before_2M": 523765,
+      "Z_plus": 262676,
+      "Y_plus": 524288,
+      "ticks": 185690,
+      "sample_turn_deg": 0.11627698079995821,
+      "relative_to_analytic_centre": 1.001759782398453,
+      "ticks_per_primary": 0.17717615425937427,
+      "misses_Y_and_reversed_Y": [
+        524711,
+        523696
+      ],
+      "swap_plus_trials_A_C": [
+        459092,
+        458593
+      ],
+      "swap_misses_A_C": [
+        523808,
+        521463
+      ]
+    },
+    {
+      "opposite_correct": 0.9799999999999999,
+      "opposite_hits": 513850,
+      "word": "01",
+      "arms": "A",
+      "fraction": 1.0,
+      "marked": false,
+      "swap_mean": 0.7500000000000002,
+      "arrival_per_primary": 0.3906250000000006,
+      "Y": 0.9600000000000001,
+      "Z": -0.2799999999999994,
+      "turn_deg": -16.260204708311925,
+      "rate": 0.9600000000000002,
+      "D_phase": [
+        0.36,
+        0.02,
+        0.64,
+        0.98,
+        0.36
+      ],
+      "missed_before_2M": 819702,
+      "Z_plus": 188969,
+      "Y_plus": 513730,
+      "ticks": 177978,
+      "sample_turn_deg": -16.217326621751095,
+      "relative_to_analytic_centre": 0.9601551109468031,
+      "ticks_per_primary": 0.13242509244860454,
+      "misses_Y_and_reversed_Y": [
+        819195,
+        818677
+      ],
+      "swap_plus_trials_A_C": [
+        458810,
+        459029
+      ],
+      "swap_misses_A_C": [
+        521917,
+        523262
+      ]
+    },
+    {
+      "opposite_correct": 0.9800000000000002,
+      "opposite_hits": 513654,
+      "word": "01",
+      "arms": "C",
+      "fraction": 1.0,
+      "marked": false,
+      "swap_mean": 0.7500000000000002,
+      "arrival_per_primary": 0.3906250000000007,
+      "Y": 0.9599999999999999,
+      "Z": 0.28000000000000025,
+      "turn_deg": 16.260204708311974,
+      "rate": 0.96,
+      "D_phase": [
+        0.64,
+        0.02,
+        0.36,
+        0.98,
+        0.64
+      ],
+      "missed_before_2M": 816044,
+      "Z_plus": 335185,
+      "Y_plus": 513718,
+      "ticks": 177998,
+      "sample_turn_deg": 16.189917697528802,
+      "relative_to_analytic_centre": 0.9602630068789909,
+      "ticks_per_primary": 0.13280142531850317,
+      "misses_Y_and_reversed_Y": [
+        817110,
+        820732
+      ],
+      "swap_plus_trials_A_C": [
+        458582,
+        458608
+      ],
+      "swap_misses_A_C": [
+        523592,
+        523580
+      ]
+    },
+    {
+      "opposite_correct": 1.0,
+      "opposite_hits": 524288,
+      "word": "01",
+      "arms": "AC",
+      "fraction": 1.0,
+      "marked": false,
+      "swap_mean": 0.7500000000000002,
+      "arrival_per_primary": 0.28125000000000056,
+      "Y": 1.0,
+      "Z": 6.106226635438361e-16,
+      "turn_deg": 3.498610149609868e-14,
+      "rate": 1.0,
+      "D_phase": [
+        0.5,
+        -0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "missed_before_2M": 1337953,
+      "Z_plus": 262590,
+      "Y_plus": 524288,
+      "ticks": 184797,
+      "sample_turn_deg": 0.09748036577865403,
+      "relative_to_analytic_centre": 0.9969422290262636,
+      "ticks_per_primary": 0.09923366524526095,
+      "misses_Y_and_reversed_Y": [
+        1338155,
+        1335183
+      ],
+      "swap_plus_trials_A_C": [
+        458631,
+        458726
+      ],
+      "swap_misses_A_C": [
+        523663,
+        522167
+      ]
+    },
+    {
+      "opposite_correct": 0.9958677685950413,
+      "opposite_hits": 522143,
+      "word": "01",
+      "arms": "A",
+      "fraction": 0.25,
+      "marked": false,
+      "swap_mean": 0.7500000000000002,
+      "arrival_per_primary": 0.47265625000000067,
+      "Y": 0.9917355371900827,
+      "Z": -0.05785123966942107,
+      "turn_deg": -3.3384705437643287,
+      "rate": 0.9983252145812562,
+      "D_phase": [
+        0.471074380165,
+        0.004132231405,
+        0.528925619835,
+        0.995867768595,
+        0.471074380165
+      ],
+      "missed_before_2M": 584828,
+      "Z_plus": 246770,
+      "Y_plus": 522109,
+      "ticks": 184935,
+      "sample_turn_deg": -3.3844577312063095,
+      "relative_to_analytic_centre": 0.9976867109583601,
+      "ticks_per_primary": 0.16674089995996813,
+      "misses_Y_and_reversed_Y": [
+        584898,
+        585631
+      ],
+      "swap_plus_trials_A_C": [
+        458522,
+        458671
+      ],
+      "swap_misses_A_C": [
+        523059,
+        524776
+      ]
+    },
+    {
+      "opposite_correct": 0.49999999999999983,
+      "opposite_hits": 261771,
+      "word": "01",
+      "arms": "A",
+      "fraction": 1.0,
+      "marked": true,
+      "swap_mean": 0.7500000000000002,
+      "arrival_per_primary": 0.32812500000000044,
+      "Y": 2.220446049250313e-16,
+      "Z": -0.5238095238095235,
+      "turn_deg": null,
+      "rate": 0.8518354199999201,
+      "D_phase": [
+        0.238095238095,
+        0.5,
+        0.761904761905,
+        0.5,
+        0.238095238095
+      ],
+      "missed_before_2M": 1076077,
+      "Z_plus": 124687,
+      "Y_plus": 262053,
+      "ticks": 157147,
+      "sample_turn_deg": null,
+      "relative_to_analytic_centre": 0.8477761027765075,
+      "ticks_per_primary": 0.0981944743855308,
+      "misses_Y_and_reversed_Y": [
+        1075366,
+        1070828
+      ],
+      "swap_plus_trials_A_C": [
+        458775,
+        459004
+      ],
+      "swap_misses_A_C": [
+        523341,
+        523816
+      ]
+    },
+    {
+      "opposite_correct": 0.9389891696750903,
+      "opposite_hits": 492291,
+      "word": "0101001",
+      "arms": "A",
+      "fraction": 1.0,
+      "marked": false,
+      "swap_mean": 0.5937500000000009,
+      "arrival_per_primary": 0.3381347656250007,
+      "Y": 0.8779783393501808,
+      "Z": -0.4787003610108301,
+      "turn_deg": -28.600554898371158,
+      "rate": 0.8779783393501807,
+      "D_phase": [
+        0.260649819495,
+        0.061010830325,
+        0.739350180505,
+        0.938989169675,
+        0.260649819495
+      ],
+      "missed_before_2M": 1026132,
+      "Z_plus": 136722,
+      "Y_plus": 492402,
+      "ticks": 162994,
+      "sample_turn_deg": -28.577219652359418,
+      "relative_to_analytic_centre": 0.8793194785516367,
+      "ticks_per_primary": 0.10512893280530437,
+      "misses_Y_and_reversed_Y": [
+        1027468,
+        1024436
+      ],
+      "swap_plus_trials_A_C": [
+        418138,
+        418050
+      ],
+      "swap_misses_A_C": [
+        523330,
+        523408
+      ]
+    },
+    {
+      "opposite_correct": 0.9955752212389379,
+      "opposite_hits": 521943,
+      "word": "0001011",
+      "arms": "A",
+      "fraction": 1.0,
+      "marked": false,
+      "swap_mean": 0.8750000000000004,
+      "arrival_per_primary": 0.441406250000001,
+      "Y": 0.9911504424778762,
+      "Z": -0.13274336283185822,
+      "turn_deg": -7.628149668580698,
+      "rate": 0.9911504424778761,
+      "D_phase": [
+        0.433628318584,
+        0.004424778761,
+        0.566371681416,
+        0.995575221239,
+        0.433628318584
+      ],
+      "missed_before_2M": 663919,
+      "Z_plus": 227262,
+      "Y_plus": 521952,
+      "ticks": 184032,
+      "sample_turn_deg": -7.6468422455618565,
+      "relative_to_analytic_centre": 0.992815209620077,
+      "ticks_per_primary": 0.1548821038758398,
+      "misses_Y_and_reversed_Y": [
+        662095,
+        664327
+      ],
+      "swap_plus_trials_A_C": [
+        491566,
+        491589
+      ],
+      "swap_misses_A_C": [
+        523820,
+        524104
+      ]
+    },
+    {
+      "opposite_correct": 1.0,
+      "opposite_hits": 524288,
+      "word": "0011",
+      "arms": "A",
+      "fraction": 1.0,
+      "marked": false,
+      "swap_mean": 1.0000000000000018,
+      "arrival_per_primary": 0.5000000000000009,
+      "Y": 1.0,
+      "Z": 1.1102230246251565e-16,
+      "turn_deg": 6.3611093629270335e-15,
+      "rate": 1.0,
+      "D_phase": [
+        0.5,
+        0.0,
+        0.5,
+        1.0,
+        0.5
+      ],
+      "missed_before_2M": 526164,
+      "Z_plus": 262102,
+      "Y_plus": 524288,
+      "ticks": 185494,
+      "sample_turn_deg": -0.00917977416595016,
+      "relative_to_analytic_centre": 1.0007024022630115,
+      "ticks_per_primary": 0.1765849367700761,
+      "misses_Y_and_reversed_Y": [
+        525611,
+        522511
+      ],
+      "swap_plus_trials_A_C": [
+        524288,
+        524288
+      ],
+      "swap_misses_A_C": [
+        522378,
+        524712
+      ]
+    },
+    {
+      "opposite_correct": 0.9799999999999999,
+      "opposite_hits": 513762,
+      "word": "1010",
+      "arms": "A",
+      "fraction": 1.0,
+      "marked": false,
+      "swap_mean": 0.7500000000000007,
+      "arrival_per_primary": 0.39062500000000067,
+      "Y": 0.9600000000000003,
+      "Z": -0.2799999999999998,
+      "turn_deg": -16.260204708311942,
+      "rate": 0.9600000000000001,
+      "D_phase": [
+        0.36,
+        0.02,
+        0.64,
+        0.98,
+        0.36
+      ],
+      "missed_before_2M": 816824,
+      "Z_plus": 188705,
+      "Y_plus": 513778,
+      "ticks": 177987,
+      "sample_turn_deg": -16.26980458484978,
+      "relative_to_analytic_centre": 0.9602036641162875,
+      "ticks_per_primary": 0.13271598494383766,
+      "misses_Y_and_reversed_Y": [
+        817631,
+        816212
+      ],
+      "swap_plus_trials_A_C": [
+        459028,
+        458453
+      ],
+      "swap_misses_A_C": [
+        526643,
+        523968
+      ]
+    },
+    {
+      "opposite_correct": 0.9989604989604989,
+      "opposite_hits": 523732,
+      "word": "0101",
+      "arms": "A",
+      "fraction": 1.0,
+      "marked": false,
+      "swap_mean": 0.9375000000000009,
+      "arrival_per_primary": 0.4697265625000008,
+      "Y": 0.997920997920998,
+      "Z": -0.06444906444906434,
+      "turn_deg": -3.695220531989185,
+      "rate": 0.997920997920998,
+      "D_phase": [
+        0.467775467775,
+        0.00103950104,
+        0.532224532225,
+        0.99896049896,
+        0.467775467775
+      ],
+      "missed_before_2M": 591246,
+      "Z_plus": 244758,
+      "Y_plus": 523715,
+      "ticks": 185067,
+      "sample_turn_deg": -3.802720213739651,
+      "relative_to_analytic_centre": 0.9983988241108002,
+      "ticks_per_primary": 0.16589991878329124,
+      "misses_Y_and_reversed_Y": [
+        592300,
+        591786
+      ],
+      "swap_plus_trials_A_C": [
+        507982,
+        507837
+      ],
+      "swap_misses_A_C": [
+        525123,
+        525644
+      ]
+    }
+  ]
+}

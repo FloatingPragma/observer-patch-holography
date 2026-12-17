@@ -1,0 +1,931 @@
+{
+  "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "exhaustive_word_banks": 220,
+  "caps_maximum_mean_loss": {
+    "16": 1.405487060546875,
+    "64": 0.07099477379789544,
+    "256": 1.0169487239603255e-06,
+    "1024": 9.17612391588846e-26
+  },
+  "cuts": {
+    "0-1": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "0-2": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "0-3": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "0-4": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "0-5": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "0-6": {
+      "mean_birth": [
+        "5/3",
+        "0"
+      ],
+      "mean_all": [
+        5,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -3.4657359027997265,
+        "given_ordinary": -1.1552453009332422,
+        "birth_alone": -1.5722473205483987
+      }
+    },
+    "0-7": {
+      "mean_birth": [
+        "20/7",
+        "0"
+      ],
+      "mean_all": [
+        10,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -6.931471805599453,
+        "given_ordinary": -1.980420515885558,
+        "birth_alone": -3.685491378882891
+      }
+    },
+    "0-8": {
+      "mean_birth": [
+        "15/4",
+        "7/4"
+      ],
+      "mean_all": [
+        15,
+        7
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -5.545177444479562,
+        "given_ordinary": -1.3862943611198906,
+        "birth_alone": -3.1591611923044094
+      }
+    },
+    "0-9": {
+      "mean_birth": [
+        "40/9",
+        "28/9"
+      ],
+      "mean_all": [
+        20,
+        14
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -4.1588830833596715,
+        "given_ordinary": -0.9241962407465937,
+        "birth_alone": -1.5696476162202564
+      }
+    },
+    "0-10": {
+      "mean_birth": [
+        "5",
+        "21/5"
+      ],
+      "mean_all": [
+        25,
+        21
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -2.772588722239781,
+        "given_ordinary": -0.5545177444479562,
+        "birth_alone": -0.8586058403141297
+      }
+    },
+    "1-2": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "1-3": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "1-4": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "1-5": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "1-6": {
+      "mean_birth": [
+        "8/5",
+        "0"
+      ],
+      "mean_all": [
+        4,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -2.772588722239781,
+        "given_ordinary": -1.1090354888959124,
+        "birth_alone": -1.558903604590959
+      }
+    },
+    "1-7": {
+      "mean_birth": [
+        "8/3",
+        "0"
+      ],
+      "mean_all": [
+        8,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -5.545177444479562,
+        "given_ordinary": -1.8483924814931874,
+        "birth_alone": -3.5223689150648587
+      }
+    },
+    "1-8": {
+      "mean_birth": [
+        "24/7",
+        "12/7"
+      ],
+      "mean_all": [
+        12,
+        6
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -4.1588830833596715,
+        "given_ordinary": -1.1882523095313346,
+        "birth_alone": -2.8572272383549953
+      }
+    },
+    "1-9": {
+      "mean_birth": [
+        "4",
+        "3"
+      ],
+      "mean_all": [
+        16,
+        12
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -2.772588722239781,
+        "given_ordinary": -0.6931471805599453,
+        "birth_alone": -1.2269251748958039
+      }
+    },
+    "1-10": {
+      "mean_birth": [
+        "40/9",
+        "4"
+      ],
+      "mean_all": [
+        20,
+        18
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -1.3862943611198906,
+        "given_ordinary": -0.3080654135821979,
+        "birth_alone": -0.4955536996088432
+      }
+    },
+    "2-3": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "2-4": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "2-5": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "2-6": {
+      "mean_birth": [
+        "3/2",
+        "0"
+      ],
+      "mean_all": [
+        3,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -2.0794415416798357,
+        "given_ordinary": -1.0397207708399179,
+        "birth_alone": -1.5171063970610275
+      }
+    },
+    "2-7": {
+      "mean_birth": [
+        "12/5",
+        "0"
+      ],
+      "mean_all": [
+        6,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -4.1588830833596715,
+        "given_ordinary": -1.6635532333438687,
+        "birth_alone": -3.2591468519695788
+      }
+    },
+    "2-8": {
+      "mean_birth": [
+        "3",
+        "5/3"
+      ],
+      "mean_all": [
+        9,
+        5
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -2.772588722239781,
+        "given_ordinary": -0.9241962407465937,
+        "birth_alone": -2.4167367260158756
+      }
+    },
+    "2-9": {
+      "mean_birth": [
+        "24/7",
+        "20/7"
+      ],
+      "mean_all": [
+        12,
+        10
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -1.3862943611198906,
+        "given_ordinary": -0.39608410317711157,
+        "birth_alone": -0.7461834908888433
+      }
+    },
+    "2-10": {
+      "mean_birth": [
+        "15/4",
+        "15/4"
+      ],
+      "mean_all": [
+        15,
+        15
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "3-4": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "3-5": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "3-6": {
+      "mean_birth": [
+        "4/3",
+        "0"
+      ],
+      "mean_all": [
+        2,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -1.3862943611198906,
+        "given_ordinary": -0.9241962407465937,
+        "birth_alone": -1.3862943611198906
+      }
+    },
+    "3-7": {
+      "mean_birth": [
+        "2",
+        "0"
+      ],
+      "mean_all": [
+        4,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -2.772588722239781,
+        "given_ordinary": -1.3862943611198906,
+        "birth_alone": -2.772588722239781
+      }
+    },
+    "3-8": {
+      "mean_birth": [
+        "12/5",
+        "8/5"
+      ],
+      "mean_all": [
+        6,
+        4
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -1.3862943611198906,
+        "given_ordinary": -0.5545177444479562,
+        "birth_alone": -1.700243247378619
+      }
+    },
+    "3-9": {
+      "mean_birth": [
+        "8/3",
+        "8/3"
+      ],
+      "mean_all": [
+        8,
+        8
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "3-10": {
+      "mean_birth": [
+        "20/7",
+        "24/7"
+      ],
+      "mean_all": [
+        10,
+        12
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 1.3862943611198906,
+        "given_ordinary": 0.39608410317711157,
+        "birth_alone": 0.7461834908888431
+      }
+    },
+    "4-5": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "4-6": {
+      "mean_birth": [
+        "1",
+        "0"
+      ],
+      "mean_all": [
+        1,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -0.6931471805599453,
+        "given_ordinary": -0.6931471805599453,
+        "birth_alone": -0.6931471805599453
+      }
+    },
+    "4-7": {
+      "mean_birth": [
+        "4/3",
+        "0"
+      ],
+      "mean_all": [
+        2,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": -1.3862943611198906,
+        "given_ordinary": -0.9241962407465937,
+        "birth_alone": -1.3862943611198906
+      }
+    },
+    "4-8": {
+      "mean_birth": [
+        "3/2",
+        "3/2"
+      ],
+      "mean_all": [
+        3,
+        3
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "4-9": {
+      "mean_birth": [
+        "8/5",
+        "12/5"
+      ],
+      "mean_all": [
+        4,
+        6
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 1.3862943611198906,
+        "given_ordinary": 0.5545177444479562,
+        "birth_alone": 1.700243247378619
+      }
+    },
+    "4-10": {
+      "mean_birth": [
+        "5/3",
+        "3"
+      ],
+      "mean_all": [
+        5,
+        9
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 2.772588722239781,
+        "given_ordinary": 0.9241962407465937,
+        "birth_alone": 2.4167367260158756
+      }
+    },
+    "5-6": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "5-7": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "5-8": {
+      "mean_birth": [
+        "0",
+        "4/3"
+      ],
+      "mean_all": [
+        0,
+        2
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 1.3862943611198906,
+        "given_ordinary": 0.9241962407465937,
+        "birth_alone": 1.3862943611198906
+      }
+    },
+    "5-9": {
+      "mean_birth": [
+        "0",
+        "2"
+      ],
+      "mean_all": [
+        0,
+        4
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 2.772588722239781,
+        "given_ordinary": 1.3862943611198906,
+        "birth_alone": 2.772588722239781
+      }
+    },
+    "5-10": {
+      "mean_birth": [
+        "0",
+        "12/5"
+      ],
+      "mean_all": [
+        0,
+        6
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 4.1588830833596715,
+        "given_ordinary": 1.6635532333438687,
+        "birth_alone": 3.2591468519695788
+      }
+    },
+    "6-7": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "6-8": {
+      "mean_birth": [
+        "0",
+        "1"
+      ],
+      "mean_all": [
+        0,
+        1
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.6931471805599453,
+        "given_ordinary": 0.6931471805599453,
+        "birth_alone": 0.6931471805599453
+      }
+    },
+    "6-9": {
+      "mean_birth": [
+        "0",
+        "4/3"
+      ],
+      "mean_all": [
+        0,
+        2
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 1.3862943611198906,
+        "given_ordinary": 0.9241962407465937,
+        "birth_alone": 1.3862943611198906
+      }
+    },
+    "6-10": {
+      "mean_birth": [
+        "0",
+        "3/2"
+      ],
+      "mean_all": [
+        0,
+        3
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 2.0794415416798357,
+        "given_ordinary": 1.0397207708399179,
+        "birth_alone": 1.5171063970610275
+      }
+    },
+    "7-8": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "7-9": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "7-10": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "8-9": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "8-10": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    },
+    "9-10": {
+      "mean_birth": [
+        "0",
+        "0"
+      ],
+      "mean_all": [
+        0,
+        0
+      ],
+      "entropy_slopes_nats": {
+        "at_exit": 0.0,
+        "given_ordinary": 0.0,
+        "birth_alone": 0.0
+      }
+    }
+  },
+  "sample": {
+    "trials": 65536,
+    "seed": 202612171201,
+    "out": {
+      "2-8@5": {
+        "first_right": 32687,
+        "no_return": 21752,
+        "birth": 196888,
+        "all": 590462,
+        "birth_sq": 984712,
+        "all_sq": 8458496
+      },
+      "3-9@5": {
+        "first_right": 32738,
+        "no_return": 24460,
+        "birth": 174926,
+        "all": 525884,
+        "birth_sq": 756904,
+        "all_sq": 7381568
+      },
+      "4-10@5": {
+        "first_right": 32692,
+        "no_return": 39344,
+        "birth": 109259,
+        "all": 327052,
+        "birth_sq": 255547,
+        "all_sq": 4266928
+      },
+      "0-10@5": {
+        "first_right": 32790,
+        "no_return": 13121,
+        "birth": 328622,
+        "all": 1642220,
+        "birth_sq": 2972086,
+        "all_sq": 67571296
+      },
+      "0-6@5": {
+        "first_right": 32786,
+        "no_return": 39477,
+        "birth": 108899,
+        "all": 327006,
+        "birth_sq": 253155,
+        "all_sq": 4226264
+      },
+      "2-8@7": {
+        "first_right": 32718,
+        "no_return": 39374,
+        "birth": 109370,
+        "all": 329016,
+        "birth_sq": 256608,
+        "all_sq": 4294096
+      },
+      "3-9@7": {
+        "first_right": 32878,
+        "no_return": 24558,
+        "birth": 175266,
+        "all": 526336,
+        "birth_sq": 763972,
+        "all_sq": 7436800
+      },
+      "4-10@7": {
+        "first_right": 32701,
+        "no_return": 21641,
+        "birth": 197027,
+        "all": 590988,
+        "birth_sq": 982533,
+        "all_sq": 8458280
+      },
+      "0-10@7": {
+        "first_right": 32807,
+        "no_return": 15545,
+        "birth": 275338,
+        "all": 1374754,
+        "birth_sq": 2023174,
+        "all_sq": 54176136
+      },
+      "5-9@7": {
+        "first_right": 32705,
+        "no_return": 32740,
+        "birth": 130913,
+        "all": 261826,
+        "birth_sq": 392117,
+        "all_sq": 1568468
+      },
+      "6-8@7": {
+        "first_right": 32812,
+        "no_return": 65536,
+        "birth": 65536,
+        "all": 65536,
+        "birth_sq": 65536,
+        "all_sq": 65536
+      }
+    }
+  }
+}

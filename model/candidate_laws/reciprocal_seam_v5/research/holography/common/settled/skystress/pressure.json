@@ -1,0 +1,100 @@
+{
+  "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "extract": "1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110",
+  "homes": [
+    1600534782,
+    1600534777,
+    1600534730,
+    1600534731,
+    1600534728,
+    1600534776
+  ],
+  "BD_launch_flux_slopes": {
+    "DB": 0.2499999999999999,
+    "BD": 0.25000000000000006
+  },
+  "apertures": [
+    {
+      "word": "0101001",
+      "r": "19/32",
+      "N2": "663/1024",
+      "BD_to_D": "663/2048",
+      "BD_to_D_marked": 0.1850585937500006,
+      "D_slope_if_primary_hidden": "151/1024",
+      "B_gain_after_extra_pulse": 0.16186523437500056,
+      "sum_availability": 1.0000000000000027
+    },
+    {
+      "word": "01",
+      "r": "3/4",
+      "N2": "7/16",
+      "BD_to_D": "7/32",
+      "BD_to_D_marked": 0.34375000000000056,
+      "D_slope_if_primary_hidden": "-1/16",
+      "B_gain_after_extra_pulse": 0.10937500000000015,
+      "sum_availability": 1.0000000000000009
+    },
+    {
+      "word": "0001011",
+      "r": "7/8",
+      "N2": "15/64",
+      "BD_to_D": "15/128",
+      "BD_to_D_marked": 0.33593750000000133,
+      "D_slope_if_primary_hidden": "-17/64",
+      "B_gain_after_extra_pulse": 0.05859375000000024,
+      "sum_availability": 1.0000000000000022
+    }
+  ],
+  "rotations": {
+    "visit_counts": [
+      4,
+      12,
+      21,
+      19,
+      6,
+      0
+    ],
+    "success": 0.5,
+    "turns": [
+      [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ]
+    ]
+  },
+  "apparent_w_if_transport": {
+    "all": -0.9999999999999991,
+    "D": 1.0
+  },
+  "ward_pressure_offset_bound_per_meter_error": 4.020796611471734
+}

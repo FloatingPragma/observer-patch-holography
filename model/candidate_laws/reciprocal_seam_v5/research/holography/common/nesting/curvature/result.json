@@ -1,0 +1,63 @@
+{
+  "input_sha256": {
+    "manifest.json": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+    "central.json": "7ab257139a326d23012a7b8a96458d09ebfa4bfb096f085501513b041b12b696",
+    "ceiling.json": "2c914ce682555d5fd262c7905fa2f00ccb1dfa4e38ac53160df5ad273b844fd0",
+    "public.json": "2609e97e6477ab702a4833f350af304c21492c21132a3592b0d39514e2fad00f"
+  },
+  "radii": [
+    "3/4",
+    "21/20",
+    "6/5",
+    "8/5"
+  ],
+  "counts": {
+    "constant": 98,
+    "negative_third": 22,
+    "two_terminal_zeros": 133,
+    "unidentified_zero": 41
+  },
+  "sharp_infimum_nonzero": 0.009951266657137076,
+  "own_rank": {
+    "columns": [
+      [
+        220,
+        208
+      ],
+      [
+        178,
+        172
+      ],
+      [
+        144,
+        140
+      ]
+    ],
+    "distance_to_rank_two": 0.0893819775421075
+  },
+  "outer_pair": {
+    "common_energy_changes_infimum": 0.008021342567969249,
+    "common_energy_own_min": 0.04951051289713895,
+    "joint_at_zero_error": "forces E=0"
+  },
+  "controls": {
+    "synthetic_positive": [
+      0.594205494223273,
+      0.9585003897598044,
+      1.1363222439458107,
+      1.617259674326425
+    ],
+    "assumed_entry_bound": 1e-05,
+    "three_point_inverse_rounded": 0.5,
+    "k_bracket": [
+      0.499,
+      0.501
+    ],
+    "discarded_k_flat_error": 0.00991182485751804,
+    "held_index": 3,
+    "signed_alias": [
+      0.75,
+      0.375
+    ]
+  }
+}

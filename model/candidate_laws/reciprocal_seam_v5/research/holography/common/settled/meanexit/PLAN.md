@@ -1,0 +1,5 @@
+# Marked first exits on roster 204
+
+**2a · Measured releases.** Use the guarded neutral preparation of [the metric experiment](../metric/README.md). On separate copies hold E and the exterior. At A or B choose one of the two path neighbours fairly. Read the location after releasing that link for one or two comparisons. Check all three links and both senses, with a four-visit stop control. Terminal identity and number of actual displacements define the two observations. Change the directional exposure as a drift control. These are monitored v5 follow-ups.
+
+**2b · Geometry.** Test a positive amplification of the exit reading. Can it supply the spherical conformal weight without a calibrated starting radius? Predict the long cut on C–A–B–D from a short cut C–A–B. Check whether two starting sites recover the same radius, whether the estimator has a finite second moment, and whether a link-based clock calibration transfers across the two cuts. Keep the curvature or lapse calibration explicit. The Level 202 manifest is e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a.

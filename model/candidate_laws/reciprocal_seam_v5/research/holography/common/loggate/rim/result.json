@@ -1,0 +1,45 @@
+{
+  "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "centre": 1113,
+  "fitted_homes": 19,
+  "matched": [
+    {
+      "label": "calibration",
+      "homes": [
+        790,
+        1113
+      ],
+      "radius": "3/4",
+      "half_gap": "1/5",
+      "centres": [
+        "59/100",
+        "67/100"
+      ],
+      "half_width": "1/50",
+      "jacobian_factor": "63/625",
+      "required_rate_slope_times_eta": -0.020349343942054086
+    },
+    {
+      "label": "enlarged",
+      "homes": [
+        790,
+        1113,
+        1118
+      ],
+      "radius": "21/20",
+      "half_gap": "1/25",
+      "centres": [
+        "509/500",
+        "517/500"
+      ],
+      "half_width": "1/250",
+      "jacobian_factor": "513/15625",
+      "required_rate_slope_times_eta": -0.010382318337782697
+    }
+  ],
+  "consistent_slope_ratio": "49/25",
+  "nonball_at_C": {
+    "farther_inside": 1117,
+    "nearer_outside": 796
+  }
+}
