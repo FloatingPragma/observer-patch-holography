@@ -57,6 +57,12 @@ def test_withheld_shift_and_alternative_contrast():
     rates = np.atleast_2d(five[:, 0])
     _, initial, accepted = pulse.blind(rates, held[:, 0])
     assert accepted.tolist() == [[False, False, True]]
+    inputs = np.stack((rates[0], five @ pulse.ex.SCALAR))
+    arms, _, fits = pulse.blind(inputs, np.r_[held[0, 0], held @ pulse.ex.SCALAR])
+    charges = pulse.centre_charges(arms, fits)
+    assert charges[-3].tolist() == [True, True]
+    assert charges[1].tolist() == [False, True]
+    assert not charges[0].any()
     _, before, changed = pulse.blind(rates, held[:, 0]+.001)
     assert np.array_equal(initial, before)
     assert not changed.any()

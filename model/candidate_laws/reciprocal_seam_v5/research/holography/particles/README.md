@@ -4,7 +4,9 @@ A detector asks whether the initial charge has returned. At **46,966**
 Level 202 openings three such frequencies recover the size of the
 charge difference. The detector sees neither the charges in thirds nor
 the three surrounding colours. A second setting resolves an exchange
-of those colours at individual openings. The sign under exchange
+of those colours at individual openings. Combining that reading with
+the declared single-stock alphabet identifies **16,974 negative
+centres** before revealing either signed charge. The sign under exchange
 belongs to the surroundings. Assigning it to the moving charge would
 give a false particle identification.
 
@@ -32,8 +34,8 @@ on a component that reverses sign under a swap of any two surrounding
 colours. It occurs with both neutral and negative centres.
 
 A particle test needs an identity that survives a change of apparatus
-and preparation. Both signs of a charge difference give the same
-central reading. A common energy per conserved stock cancels even with
+and preparation. Both signs of a charge difference can give the same
+central reading on symmetric surroundings. A common energy per conserved stock cancels even with
 the second setting. None of these tests identifies an electron, fixes
 a rest energy or establishes a proper duration. To test a gravitational
 interpretation, the measured source must predict independent changes
@@ -58,6 +60,7 @@ addresses one to one. The following 24 path launches use another
 geometry. Discard addresses after the join. Keep one charge pair for
 scoring, strip out hidden labels, published ranks, template numbers
 and predictions. The [replay](replay.py) prints the receipt, or writes
-it with `--write`. Display rounding to ten decimals follows scoring.
+it with `--write`. Display rounding follows scoring. Keep six decimal
+places for the maximum fraction of an allowance and ten elsewhere.
 The full comparison requires the Collider. The local cohort, native
 release and interval tests run without it.

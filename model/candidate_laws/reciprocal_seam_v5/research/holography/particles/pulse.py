@@ -7,6 +7,7 @@ import sys
 import numpy as np
 
 from . import detectors, exchange as ex, forecast
+from ....base.electric import CHARGE_THIRDS, LOADS
 
 CONTRASTS = (1, 3, 4)
 # Per contrast: five coordinates, two projectors, four doubled-sector
@@ -74,10 +75,27 @@ def ordinary(rates):
     return q
 
 
+def centre_charges(arms, final):
+    """Return all signed central charges surviving the load-one alphabet."""
+    stocks = [q for q, load in zip(CHARGE_THIRDS, LOADS, strict=True) if load == 1]
+    allowed = {q: np.zeros(len(final), dtype=bool) for q in set(stocks)}
+    for j, q in enumerate(CONTRASTS):
+        values, radii, _, _ = arms[j]
+        symmetric_possible = values[:, 6]+radii[6] >= 1
+        for centre, take in allowed.items():
+            for bg in allowed:
+                if abs(centre-bg) == q:
+                    # Three identical one-letter spectators force S+ = 1.
+                    take |= final[:, j] & ((stocks.count(bg) > 1) | symmetric_possible)
+    return allowed
+
+
 def assess(records):
     five = np.column_stack((records.held, records.local[:, 1:]))
     arms, initial, final = blind(five, records.local[:, 0])
     unshifted = ordinary(records.held)
+    charges = centre_charges(arms, final)
+    multiplicity = sum(v.astype(int) for v in charges.values())
     # Unmask for scoring. Never choose between ties by the known contrast.
     truth = abs(records.charges[:, 0]-records.charges[:, 1])
     controls = forecast.radius(2/detectors.N_TEST, BUDGET)+2*forecast.NUMERIC
@@ -107,6 +125,11 @@ def assess(records):
         )
     return dict(
         by_contrast=result,
+        centres={q: dict(unique=int(sum(mask & (multiplicity == 1))),
+                         excluded=int(sum(~mask & (records.charges[:, 0] == q))),
+                         total=int(sum(records.charges[:, 0] == q)))
+                 for q, mask in sorted(charges.items())},
+        signed_ties=int(sum(multiplicity > 1)),
         surviving=np.bincount(final.sum(axis=1), minlength=4).tolist(),
         ordinary_unresolved=int(sum(unshifted == 0)),
         ordinary_wrong=int(sum((unshifted != 0) & (unshifted != truth))),

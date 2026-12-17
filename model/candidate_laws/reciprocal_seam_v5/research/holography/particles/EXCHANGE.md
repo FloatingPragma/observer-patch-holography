@@ -141,7 +141,38 @@ leaves any other preparation with the same averages tied.
 | 4 | 22,370 | 16,974 | 4,319 | 0.00047 |
 
 The 4,319 have negative centres and the 4,225 neutral centres,
-both with positive neighbours. The [first instrument](forecast.py)
+both with positive neighbours.
+
+## Can an observer infer the sign?
+
+The generator is even in the charge difference. The **multiplicity**
+of a charge among the [single stocks](../../../base/electric.py) gives
+an extra test. In thirds the letters read +1, +1, +1, 0, −3.
+Both zero and −3 have just one letter. If three surrounding singles
+have either charge, their colour state must be fully symmetric,
+even after tracing out a reference. Thus S₊ strictly below one forces
+the neighbours to have charge +1. This is a deduction using the
+specified alphabet. Without its multiplicities it would fail.
+
+With that background, q = 4 forces a negative centre and q = 1
+forces a neutral centre. Use only the binary return frequencies,
+the load-one launch contract and the stated controls. Compute the set
+of allowed centre charges before looking at either signed charge.
+The [reader](pulse.py) identifies **16,974 of 20,201 negative** and
+**16,761 of 20,025 neutral** centres. It excludes no true charge.
+The remaining **13,231** are tied. For a fully symmetric environment,
+reversing the roles of the central and surrounding charges while
+using identical letters for each new neighbour leaves every charge
+return unchanged. Measuring one signed neighbour could break that
+tie. The test assigns no unique positive centres.
+
+The binary question itself needs a detector that can compare the
+charge to its launch reading. These frequencies do not independently
+derive the alphabet, the unit of charge or a lepton family.
+
+## Comparison of instruments
+
+The [first instrument](forecast.py)
 independently recovers compatible mean weights. For the negative
 centres in this group it gives S₋ = 0.16727 ± 0.00472.
 Across all 14 groups ordinary and common-phase return 29 pass.

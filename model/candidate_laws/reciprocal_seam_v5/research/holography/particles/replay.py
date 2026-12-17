@@ -16,13 +16,14 @@ def readings(root):
                 ordinary=forecast.assess(records), shifted=pulse.assess(records))
 
 
-def compact(data):
+def compact(data, field=""):
     if isinstance(data, dict):
-        return {str(k): compact(v) for k, v in data.items()}
+        return {str(k): compact(v, k) for k, v in data.items()}
     if isinstance(data, list):
-        return [compact(x) for x in data]
+        return [compact(x, field) for x in data]
     if isinstance(data, float):
-        return round(float(data), 10)
+        # Dividing a residual by a small radius amplifies platform rounding.
+        return round(float(data), 6 if field == "max_ratio" else 10)
     return data
 
 
