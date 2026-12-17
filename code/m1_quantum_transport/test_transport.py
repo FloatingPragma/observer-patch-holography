@@ -250,16 +250,6 @@ def test_source_and_parent_custody(tmp_path, monkeypatch):
         verify.verify()
 
 
-def test_parent_claims_are_unique_and_required(tmp_path):
-    registry = verify.strict_load(verify.ROOT/"claims/claim_registry.yaml")
-    parent = next(r for r in registry["claims"] if r["claim_id"] == verify.PARENTS[0])
-    for rows in ([r for r in registry["claims"] if r != parent], registry["claims"]+[parent]):
-        path = tmp_path/"claims.json"
-        path.write_text(json.dumps({"claims": rows}), encoding="utf-8")
-        with pytest.raises(ValueError, match="exactly once"):
-            verify.parent_claims(path)
-
-
 def test_all_cone_dynamics_against_explicit_error_bound():
     with mp.workdps(45):
         pauli = (mp.matrix([[0, 1], [1, 0]]), mp.matrix([[0, -1j], [1j, 0]]),

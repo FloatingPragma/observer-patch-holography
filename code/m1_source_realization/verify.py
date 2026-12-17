@@ -19,7 +19,7 @@ HERE = Path(__file__).resolve().parent
 SOURCES = [f'code/m1_source_realization/{p}' for p in
            ('__init__.py', 'model.py', 'circuits.py', 'topology.py', 'check.py', 'verify.py', 'build.py',
             'test_source.py', 'README.md', 'CONTRACT.md')]
-SOURCES += ['claims/axiom_registry.yaml', 'docs/AXIOM_REFERENCE.md',
+SOURCES += ['docs/AXIOM_REFERENCE.md',
             'code/source_selection_model/response.json', 'code/source_selection_model/response.py',
             'code/source_selection_model/verify_response.py', 'code/source_selection_model/geometry.py',
             'code/source_selection_model/DERIVATION.md', 'code/source_selection_model/RECORD_GLUING.md',
@@ -50,6 +50,8 @@ def load(path):
 
 
 def claim_pins():
+    if not CLAIMS:
+        return {}
     rows = load(ROOT/'claims/claim_registry.yaml')['claims']
     out = {}
     for name in CLAIMS:

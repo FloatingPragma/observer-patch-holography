@@ -14,7 +14,7 @@ SOURCE_SHA256 = MappingProxyType({
     'code/source_selection_model/geometry.py': 'de47ae19dd4ae1677d0cefb0163513f2f1f6d24dfb4dd0264506d0b17fceb843',
     'Lean/ObserverPatchHolography/CoreAxioms.lean': 'e3d32434b75ae50865df423c90ab6227ef3a394f68df222889d3ec67844014bd',
     'code/a5_closure/verify_port_gram_support_attachment_independent.py': 'ba8e8ddc303fc3ad9097aff7cfca2a61ac9a7e1001729e20ab22275f50e8210f',
-    'code/m1_source_realization/receipt.json': 'f18a9a4bb5c06a355dd53b2ce88038384da7a3e7dc5c3716ca08958b03afbe50',
+    'code/m1_source_realization/receipt.json': '816026dcf6a06dbafbc76919d7a7f0c438b19d3ca9de858e6972696e4d8692dc',
 })
 GEOMETRY, CORE, SEARCH, RECEIPT = SOURCE_SHA256
 

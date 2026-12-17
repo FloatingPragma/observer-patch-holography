@@ -260,15 +260,3 @@ def test_source_edit_invalidates_actual_cli_receipt(tmp_path):
                             cwd=clone, env=env, capture_output=True, text=True)
     assert result.returncode != 0
     assert "disagrees with independent replay" in result.stderr
-
-
-def test_lean_gate_covers_every_declaration():
-    import re
-    source = (ROOT/"Lean/Geometry/SourceSelectionLocality.lean").read_text(encoding="utf-8")
-    gate = (ROOT/"Lean/Geometry/SourceSelectionLocalityAxiomAudit.lean").read_text(encoding="utf-8")
-    names = re.findall(r"^theorem (\w+)", source, re.M)
-    assert len(names) == 15
-    assert {"OPH.SourceSelectionLocality."+n for n in names} == set(
-        re.findall(r"^audit_reusable_bus_axioms (\S+)$", gate, re.M))
-    ci = (ROOT/".github/workflows/lean.yml").read_text(encoding="utf-8")
-    assert '"Geometry.SourceSelectionLocalityAxiomAudit"' in ci

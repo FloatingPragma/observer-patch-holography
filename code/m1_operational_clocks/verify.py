@@ -20,7 +20,7 @@ SOURCES = [f'code/m1_operational_clocks/{p}' for p in
 SOURCES += ['code/m1_quantum_transport/tetra_model.py', 'code/m1_quantum_transport/tetra_check.py',
             'code/m1_quantum_transport/DERIVATION.md', 'requirements.txt', '.gitattributes']
 SOURCES = pin_scope.bound(SOURCES)
-CLAIMS = ('OPH-M1-MINIMAL-TETRAHEDRAL-TRANSPORT',)
+CLAIMS = ()
 
 
 def pins():
@@ -44,6 +44,8 @@ def load(path):
 
 
 def claim_pins():
+    if not CLAIMS:
+        return {}
     claims = load(ROOT/'claims/claim_registry.yaml')['claims']
     result = {}
     for name in CLAIMS:

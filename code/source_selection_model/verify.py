@@ -21,12 +21,12 @@ def pins():
                   "code/source_selection_model/README.md",
                   "code/source_selection_model/response.json",
                   "code/source_selection_model/records.json",
-                  "claims/axiom_registry.yaml", "docs/AXIOM_REFERENCE.md",
+                  "docs/AXIOM_REFERENCE.md",
                   "code/a5_closure/port_current_inner_certificate.py",
                   "code/a5_closure/echosahedral_selector_certificate.py",
                   "code/a5_closure/response_grammar_completeness_certificate.py",
                   ".github/workflows/source-selection-model.yml",
-                  ".github/workflows/lean-ci.yml", "Lean/Geometry.lean",
+                  ".github/workflows/lean-ci.yml",
                   "Lean/lean-toolchain", "Lean/lake-manifest.json"})
     pending = ["Geometry.SourceSelectionLocalityAxiomAudit"]
     while pending:

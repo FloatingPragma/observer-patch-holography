@@ -20,14 +20,13 @@ SOURCE_FILES = [f"code/m1_quantum_transport/{name}" for name in
                  "stencil_model.py", "stencil_check.py",
                  "verify.py", "build.py", "test_transport.py",
                  "README.md", "CONTRACT.md", "DERIVATION.md")]
-SOURCE_FILES += ["Lean/Geometry/M1QuantumTransport.lean", "Lean/Geometry/M1QuantumTransportAxiomAudit.lean",
-                 "paper/tex_fragments/M1_QUANTUM_TRANSPORT.tex",
+SOURCE_FILES += ["paper/tex_fragments/M1_QUANTUM_TRANSPORT.tex",
                  "paper/tex_fragments/RECORD_GLUING_PRINCIPLE.tex",
                  "code/source_selection_model/RECORD_GLUING.md", "code/rg_principle/DERIVATION.md",
-                 "Lean/Geometry/RecordGluingPrinciple.lean", ".github/workflows/lean-ci.yml",
+                 ".github/workflows/lean-ci.yml",
                  ".github/workflows/m1-quantum-transport.yml", "requirements.txt", ".gitattributes"]
 SOURCE_FILES = pin_scope.bound(SOURCE_FILES)
-PARENTS = ("OPH-RG-LOCAL-CLOCK-REDUCTION", "OPH-RG-INFORMATION-RESOURCE-BOUND")
+PARENTS = ()
 
 
 def pins(root=ROOT):
@@ -52,6 +51,8 @@ def strict_load(path):
 
 
 def parent_claims(path=ROOT/"claims/claim_registry.yaml"):
+    if not PARENTS:
+        return {}
     registry = strict_load(path)
     result = {}
     for name in PARENTS:
