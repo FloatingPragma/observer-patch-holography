@@ -1,5 +1,9 @@
 # The second visit at 796
 
+The [full comparison](DETECTOR.md) extends this experiment to all
+432 field patterns. The second visit distinguishes all 98 matched
+pairs. [Four other readings](ELIGIBILITY.md) select the entropy slope.
+
 **2a · Source.** On prepared v5 copies, 796 can distinguish two mixtures
 with equal mean primary electric work and equal return frequency at 1104.
 On the main route, recording every tag position after each complete list

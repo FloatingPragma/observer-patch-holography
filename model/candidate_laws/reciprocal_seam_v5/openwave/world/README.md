@@ -113,7 +113,9 @@ exterior path. A different ruler needs an independent calibration.
 
 On the separate fifteen-home panel [a second visit](STRESS.md)
 distinguishes two preparations with equal mean work and equal return
-at another receiver. On the same registered route, keeping only
+at another receiver. [All 98 matched pairs](DETECTOR.md) give the
+same sign. Four other electric readings identify which entropy response
+to predict. On the same registered route, keeping only
 [outside reports](EXIT.md) distinguishes them too. The sign of the
 exit difference changes with survey duration. A geometric interpretation
 must explain which reading calibrates physical volume.
