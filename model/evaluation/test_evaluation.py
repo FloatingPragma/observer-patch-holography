@@ -486,11 +486,12 @@ def test_openwave_packages_match_the_reviewed_credit_forecasts():
     directory = ev.ROOT / 'openwave'
     index = (directory / 'README.md').read_text(encoding='utf-8')
     eligible = {}
-    for law, suffix in [('reciprocal_seam', ''), ('reciprocal_seam_v4', '/v4')]:
+    for law, suffix in [('reciprocal_seam', ''), ('reciprocal_seam_v4', '/v4'),
+                        ('reciprocal_seam_v5', '/v5')]:
         result = ev.evaluate(law)
         for number in range(1, 32):
             row = ev.criterion(result, f'OW-{number:02}')
-            # Only the reference law has reviewed every row.
+            # Candidates can have different coverage. Never infer a forecast for an unreviewed row.
             if suffix and 'row_review' not in row:
                 assert row['status'] == 'open' and not row['evidence']
                 continue

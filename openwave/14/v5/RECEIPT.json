@@ -1,0 +1,65 @@
+{
+  "status": "HOLD",
+  "kind": "Retrospective. Fresh calibrated releases on v5 contacts.",
+  "command": "python3 -I -B openwave/14/v5/headline.py",
+  "python": "3.13.7",
+  "machine": "arm64",
+  "os": "Darwin",
+  "dependencies": "Python 3.10+ standard library",
+  "wall_seconds": 1.4837,
+  "repeat_wall_seconds": 0.8136,
+  "exit_code": 0,
+  "consecutive_stdout_identical": true,
+  "stdout_sha256": "57aeb7477ff587a018c9756ca84a9efe438a6935501da2463b6ca20903f9cd42",
+  "terminal_absolute_tolerance": 2e-09,
+  "pilot_contrast_absolute_tolerance": 1e-12,
+  "joint_relative_tolerance": 1e-10,
+  "scope": "Replays the supplied columns. Spectral separation, transfer of the pilot calibration and physical identification are separate questions.",
+  "headline": {
+    "angle_minus": -0.012760746,
+    "arms": {
+      "N": {
+        "angle": 2.15265207,
+        "centre_right_count3": -0.08546932,
+        "price": 3.15317956,
+        "shells": [
+          0.00856417,
+          -0.23967223,
+          -0.29970528,
+          0.14982141,
+          0.38099193
+        ]
+      },
+      "P": {
+        "angle": 2.16541282,
+        "centre_right_count3": 0.14897061,
+        "price": 2.96347536,
+        "shells": [
+          0.15211384,
+          0.17360725,
+          -0.03306008,
+          0.253451,
+          0.45388799
+        ]
+      }
+    },
+    "minimum_pilot_changes": [
+      0.000647452,
+      0.001475941,
+      0.491136945
+    ],
+    "price_minus": 0.189704196,
+    "receiver": 1557804352,
+    "seven_receiver_radii": [
+      4,
+      3,
+      2,
+      1,
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  }
+}

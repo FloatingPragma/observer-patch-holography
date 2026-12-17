@@ -1,6 +1,6 @@
 # OpenWave submission packages
 
-**Two v3 rows and four separate v4 results qualify for packages. All are on HOLD.** The
+**Two v3 results, four v4 results and four v5 results qualify for packages. All are on HOLD.** The
 [official M10 column](https://github.com/openwave-labs/openwave/blob/97a9d53da034414ddb7b8cc43d15f5793e7b7114/MODELS.md#oph-m10)
 scores Interval Echo at `09f062f7`. Its ⚠️ on particle stability belongs to the
 [Interval Echo experiment](https://github.com/openwave-labs/openwave/pull/754).
@@ -31,6 +31,25 @@ six with it mobile. The result leaves unrestricted binding and constituent ident
 [30 · Matter-wave dispersion, draft PR](30/v4/PR.md) · **Partial locally · Expected ⚠️ · HOLD.** Two clock stops and independent spatial fringes test the released charge. The massive approximation agrees within .035% in squared frequency on the stated band. A broader setting fails by more than .59%. The preparation supplies the guide and the gap-producing field. [Scientific review](../model/candidate_laws/reciprocal_seam_v4/openwave/row_30/REVIEW.md) · [Replay](30/v4/headline.py)
 
 Rows 4 and 13 keep the v3 evidence separate from the v4 material under `4/v4/` and `13/v4/`. Each v4 package has its own manifest. Neither candidate inherits the other's evidence or forecast.
+
+## Reciprocal Seam v5 · Holographic world
+
+The [seven-receiver comparison](../model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md)
+checks every participating origin in four charts. The first reports locate
+the experiments. Subsequent readings are simulated follow-ups on fresh
+copies. Each package keeps its own inputs, controls and limitations.
+
+| Draft PR | Local grade | Expected | Reading and first missing comparison |
+|---|---|---|---|
+| [4 · Colour persistence](4/v5/PR.md) | Partial | ⚠️ | A guarded colour remains recoverable at every free visit. Establish independent selection and access to the release. [Checks](4/v5/DATA.md) |
+| [13 · Three simultaneous signals](13/v5/PR.md) | Partial | ⚠️ | The prepared signals persist below the tested split threshold. Identify the constituents and physical breakup cost. [Checks](13/v5/DATA.md) |
+| [14 · Charge by radius](14/v5/PR.md) | Partial | ⚠️ | Seven receivers agree on a positive centre and two negative shells. The rim is positive and the mass ordering is open. [Checks](14/v5/DATA.md) |
+| [30 · Matter waves](30/v5/PR.md) | Partial | ⚠️ | One receiver resolves a short dispersive band. Extend the calibrated wave beyond the finite prepared guide. [Checks](30/v5/DATA.md) |
+
+Of [ten v5 assessments](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md#openwave-empirical-criteria),
+four currently forecast partial credit and none full. These replace no
+prior version or official entry. A receipt from a different candidate
+requires a fresh identification of the law, observer preparation and reading.
 
 ## Which rows belong here
 

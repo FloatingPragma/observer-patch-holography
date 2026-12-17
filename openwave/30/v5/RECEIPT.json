@@ -1,0 +1,62 @@
+{
+  "status": "HOLD",
+  "kind": "Retrospective finite guide, computed probabilities on supplied preparations",
+  "command": "python3 -I -B openwave/30/v5/headline.py",
+  "python": "3.13.7",
+  "machine": "arm64",
+  "os": "Darwin",
+  "dependencies": "Python 3.10+ standard library",
+  "wall_seconds": 0.1369,
+  "repeat_wall_seconds": 0.1435,
+  "exit_code": 0,
+  "consecutive_stdout_identical": true,
+  "stdout_sha256": "3c277c631d3d985b8694817353fdb5f4bddd3c55d79d84d05da665fdb30c8556",
+  "absolute_tolerance": 1e-12,
+  "stored_decoder_absolute_tolerance": 1e-11,
+  "joint_hit_relative_tolerance": 1e-11,
+  "scope": "Calibrated terminal rates, short relative-rotation branch, isolated guide. The ideal repeated-interior bound is separate.",
+  "headline": {
+    "arms": [
+      {
+        "field": -1,
+        "gap": 0.034828747,
+        "max_relative_squared_error": 0.000226694,
+        "min_echo": 2.3806683e-07,
+        "signed_error_at_point_four": -0.00646853,
+        "small_pitches": 6,
+        "speed_squared_at_zero": 0.50006754
+      },
+      {
+        "field": 0,
+        "gap": 0.104463014,
+        "max_relative_squared_error": 0.000251256,
+        "min_echo": 2.3300718e-07,
+        "signed_error_at_point_four": -0.004823384,
+        "small_pitches": 6,
+        "speed_squared_at_zero": 0.500608062
+      }
+    ],
+    "layers": [
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        1,
+        3,
+        5,
+        7,
+        9
+      ],
+      [
+        2,
+        6,
+        10
+      ]
+    ],
+    "neutral_speed_squared": 0.5,
+    "rates_error_budget": 1e-09,
+    "receiver": 1597150790
+  }
+}

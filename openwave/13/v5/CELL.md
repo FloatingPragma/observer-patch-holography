@@ -1,0 +1,1 @@
+Across the span of four calibrated v5 lines, the joint three-pair signal stays above 59.8%. Complete separation into two specified neutral fragments costs more on that guide. Ordinary colour matches test the signal. Isolation, coherent launch and analysers are supplied. Quark identities and physical breakup thresholds remain open.

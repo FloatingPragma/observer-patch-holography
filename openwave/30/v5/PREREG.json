@@ -1,0 +1,20 @@
+{
+  "status": "HOLD",
+  "classification": "Retrospective",
+  "confirmatory": false,
+  "pre_run_commit": null,
+  "selection": "The outcomes were known before this packet. The dated research plans describe only the comparisons they specify.",
+  "design": [
+    "PR.md",
+    "PREMISES.md",
+    "METHOD_NOTE.md"
+  ],
+  "known_results": "RECEIPT.json",
+  "post_run_sources": "SOURCE_INPUTS.json",
+  "sha256": {
+    "SOURCE_INPUTS.json": "fcc33d6495c245001aa9dedaccc3fcc3b64c933dfa627e8309a79896509f8efd",
+    "headline.py": "7ea38026462adf01242418c8f54471f0e9fe8c61b5dc7697f0382bb0404b7870",
+    "test_headline.py": "06355446a88d0fb3303e3d62ca63caa4a964cc610817679d70b01e31592782e7",
+    "RECEIPT.json": "1c34e72fea83a468495a79fd36741951df25734fa6046b488f59c261edb4cc6b"
+  }
+}

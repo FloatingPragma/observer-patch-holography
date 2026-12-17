@@ -1,0 +1,367 @@
+{
+  "schema": "oph.seam-v5.sharp.v1",
+  "job": "20261216-v5-r13952-02",
+  "run": "level202-r13952",
+  "law": "reciprocal_seam_v5",
+  "release": "20261216-recorded-seam-v5",
+  "level": 202,
+  "seed": 2026120202,
+  "shot": 0,
+  "passes": 1,
+  "scope": "One fixed-priority pass. Sharp primary records and terminal detector copies. Residual strict edges are counted.",
+  "reference_manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "owners": 296040529,
+  "reporting_owners": 292008385,
+  "primary_sha256": "a8f4ee9a350030e9e45d3ccb713f8fb026446085f7d2ed0148cd6269fef2b67c",
+  "catalogue_sha256": "d86441f8fe438d07139a455e3c1647235508c1650c5f5c634a381d1f6b8cb054",
+  "bundle_sha256": "551c2eae59cccec8e00638dae5b987b73092215375c99fbe2c125148dc15e1c7",
+  "instance_type": "r8gd.8xlarge",
+  "journal": {
+    "origin_count": 284099809,
+    "last_exact_version": 13952,
+    "first_halo_version": 13953,
+    "deepest_origin_key_offset": 1367753287,
+    "deepest_origin_load": 1,
+    "direct_signal_replay": {
+      "dispatch_orders": 2,
+      "matched_handoffs_in_each_order": 13952,
+      "received_sharp_load": 1,
+      "visited_core_owners_in_each_order": 115640192
+    },
+    "supplier_offsets_by_native_slot": [
+      1597151106,
+      1597151119,
+      1597151113
+    ],
+    "law": "reciprocal_seam_v5",
+    "release": "20261216-recorded-seam-v5",
+    "level": 202,
+    "seed": 2026120202,
+    "shot": 0,
+    "raw_origin_rows_sha256": "3878bbc39858ad8f75fcbbe7d0b21a4b0acb0e9a7a820cfc96ee17ff1c00a1ba",
+    "journal": "level202-central-journal.npz",
+    "journal_file_sha256": "1149c7e00e865daa0860f4cf26e9dc2edfe14a392c60ebd287142cba84d4be6a",
+    "route": "level202-central-route.txt.gz",
+    "route_sha256": "eb745e5af4f9e2d2158bb3f8957b4047787dabda2b5926496e777ff57c04eb3c",
+    "observer_index": 205441246,
+    "observer_native_address": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529357548623758",
+    "key_offset_base": "56601947985446557142046047589214066294664252941931586740751162929564500292164119447400570899889168912278343529355951472640",
+    "observer_key": 1597151118,
+    "closed_journal": false,
+    "scope": "Initial home loads at first receipt. The receiver's own record starts at zero. Terminal labels and branch choices are separate records."
+  },
+  "summary": {
+    "owners": 296040529,
+    "core": 292008385,
+    "offers": 437981184,
+    "strict": 11779822,
+    "ties": 143072270,
+    "quiet": 230090262,
+    "abstained": 53038830,
+    "residual_strict": 5019099,
+    "both_retained": 9239810,
+    "price_times_18": 539328643,
+    "crossing": 62787,
+    "all_strict": 11942758,
+    "all_odd": 145047285,
+    "all_exchanges": 72525353,
+    "all_quiet": 233266821,
+    "all_abstained": 53772320,
+    "booked": 36171085,
+    "home_single": 147784061,
+    "mobile_home": 60795060,
+    "mobile_birth": 2707286,
+    "held_birth": 18480917,
+    "lost_mate": 2373087,
+    "footprint_edges": 11781459,
+    "complete_footprints": 10846754,
+    "rim_footprints": 4263,
+    "complete_with_unread_field": 8126464,
+    "all_members_retained": 8355278,
+    "with_cycle": 0,
+    "group_counts": {
+      "strict_electric": 5889699,
+      "strict_silent": 5890123,
+      "tie_exchange": 71538184,
+      "tie_stay": 71534086,
+      "quiet": 230090262,
+      "abstain": 53038830
+    },
+    "size_counts": {
+      "1": 9992756,
+      "2": 784280,
+      "3": 63864,
+      "4": 5369,
+      "5": 442,
+      "6": 41,
+      "7": 2
+    },
+    "terminal": [
+      29929294,
+      41717660,
+      41713555,
+      41711101,
+      53500251,
+      53497844,
+      29938680
+    ],
+    "transitions": [
+      9325916,
+      4377714,
+      4373109,
+      4373193,
+      8639340,
+      8641241,
+      1979399,
+      3727385,
+      30240237,
+      681317,
+      681397,
+      1332312,
+      1331216,
+      3723856,
+      3724109,
+      680323,
+      30238678,
+      681718,
+      1332010,
+      1330559,
+      3726181,
+      3723499,
+      680372,
+      681905,
+      30237014,
+      1330501,
+      1332089,
+      3725752,
+      3726136,
+      681946,
+      680358,
+      681406,
+      30892384,
+      1332334,
+      3725019,
+      3724363,
+      681406,
+      682178,
+      682607,
+      1333016,
+      30886786,
+      3726916,
+      1977886,
+      4375662,
+      4376010,
+      4373766,
+      8640688,
+      8643619,
+      9331557
+    ]
+  },
+  "files": {
+    "level202-r13952/catalogue/abstain.bin": {
+      "bytes": 1272931920,
+      "sha256": "062093c42c7ec807a03847ad5c4ce87798c50cb8a23f590243e69e42a8185422",
+      "s3_checksum_sha256": "v6tsrabPzJozyX7GOhVOZSwAzMEbwlEqCZjMsInB/vI=-19"
+    },
+    "level202-r13952/catalogue/central.json": {
+      "bytes": 10306,
+      "sha256": "7ab257139a326d23012a7b8a96458d09ebfa4bfb096f085501513b041b12b696",
+      "s3_checksum_sha256": "erJXE5oybSMBKnuKlkWNCev6S/sJbwhVAVE7BBsStpY="
+    },
+    "level202-r13952/catalogue/counts.json": {
+      "bytes": 1835,
+      "sha256": "f7d07e9eae41aec3645f36cda4bd457ed896a8c77ca357803e2253faa529cc70",
+      "s3_checksum_sha256": "99B+nq5BrsNkXzbNpL1FftiWqMd8o1eAPiJT+qUpzHA="
+    },
+    "level202-r13952/catalogue/footprints.bin": {
+      "bytes": 471258360,
+      "sha256": "1627489ccea4a39e9a1fa6b15a27d4551c9920a4a672abe1deafd9413e59e496",
+      "s3_checksum_sha256": "2xl1xVdjjHaFddiPOhtD4yE/W6+7cUhLHIqmhDFoykg=-8"
+    },
+    "level202-r13952/catalogue/formations.bin": {
+      "bytes": 347232544,
+      "sha256": "7e23b620d6f54a712ae033f1857545639d3efddd265f530ab4a81ee8999026f1",
+      "s3_checksum_sha256": "+QBOu1xmAl57SBu9nm3wZ1g4wGgDLMwVcoR0dXcz72E=-6"
+    },
+    "level202-r13952/catalogue/quiet.bin": {
+      "bytes": 5522166288,
+      "sha256": "937c21426d9d199f7c669dcc3a4c02ba40516ad534ec706913a8002eeb1f150d",
+      "s3_checksum_sha256": "8v2CwuWtLcos4/IS1uF83wBIYW6bYStEfA+8y01lIJ0=-83"
+    },
+    "level202-r13952/catalogue/strict_electric.bin": {
+      "bytes": 141352776,
+      "sha256": "f2984d8e0888c8a1afc2eb0a62c79b17af1567dce13febd35eab3ac92f2ce141",
+      "s3_checksum_sha256": "h+TQSGctac3W3O3C2+1R3105FFSpR6+JlgIFPrDQhfw=-3"
+    },
+    "level202-r13952/catalogue/strict_silent.bin": {
+      "bytes": 141362952,
+      "sha256": "12bca29885e67c6b8c52dc3f42c238ba0563a2ccf6feec3387e37f2d05fd2325",
+      "s3_checksum_sha256": "C9/RDY4RPLQgb9noTCmqnq9zdvUPuNlJNJvOm9SlgIw=-3"
+    },
+    "level202-r13952/catalogue/tie_exchange.bin": {
+      "bytes": 1716916416,
+      "sha256": "e33d650396a2adb51d04f1d82f7f6b35f36b83f7b8b2d52414d376913f314899",
+      "s3_checksum_sha256": "VsEiSzeqiqiJKfNaeBLTnOI8Hf/6lbKtQ3Gm7RP4m44=-26"
+    },
+    "level202-r13952/catalogue/tie_stay.bin": {
+      "bytes": 1716818064,
+      "sha256": "10d787343dbae9d0c08c097d67e12951804736cbf3188ba8567d93440f709e58",
+      "s3_checksum_sha256": "yIefCj/C16UvpWlJQ30pHUm24B5WlLNMC0autSKPjIs=-26"
+    },
+    "level202-r13952/journals/1565594273.npz": {
+      "bytes": 91770652,
+      "sha256": "7d4cfee36f6e883d2d229543208e8dfa985c991d4b32b3bcd5d6e137c011b80a",
+      "s3_checksum_sha256": "7tt0IdNaJoykZLL8jloACx0yXdIYmJ5ldA9IwONqhTU=-2"
+    },
+    "level202-r13952/journals/1565594273.tsv.gz": {
+      "bytes": 87059,
+      "sha256": "aa91f817d371a399a29f1e4f8b95a3cc6ac54c00b2bcbe659e0a6cb9d401b5fb",
+      "s3_checksum_sha256": "qpH4F9Nxo5minx5Pi5WjzGrFTACyvL5lngpsudQBtfs="
+    },
+    "level202-r13952/journals/1565594275.npz": {
+      "bytes": 91770663,
+      "sha256": "7b38acc620660b08e7ec7660fbd3efe6b9509b2333818b4ef460beabd0a57fe5",
+      "s3_checksum_sha256": "f3FB3T9gbV9gLtZmm3HOyHB7PO7y+LAcbdkpGef4ZD0=-2"
+    },
+    "level202-r13952/journals/1565594275.tsv.gz": {
+      "bytes": 87023,
+      "sha256": "d3001902de49ca5cd8de2de5b053fcc84682aa7e17ba4310ef6639cba55439ec",
+      "s3_checksum_sha256": "0wAZAt5JylzY3i3lsFP8yEaCqn4XukMQ72Y5y6VUOew="
+    },
+    "level202-r13952/journals/1565594284.npz": {
+      "bytes": 91772004,
+      "sha256": "57585622c362194477422a5419719cf9ac795d3f3b6943aa2b7ee9ca5d563ff8",
+      "s3_checksum_sha256": "ueF/bjdpWMVXOoHaMf7s69mp72s5GdUB2LfoYMpt/b4=-2"
+    },
+    "level202-r13952/journals/1565594284.tsv.gz": {
+      "bytes": 91701,
+      "sha256": "77b8fb3492230dfd94e84f6860d9e1ed8ae1e37c652c9c32aa116160cac2b565",
+      "s3_checksum_sha256": "d7j7NJIjDf2U6E9oYNnh7Yrh43xlLJwyqhFhYMrCtWU="
+    },
+    "level202-r13952/journals/1597151106.npz": {
+      "bytes": 170630523,
+      "sha256": "8383627c8599c2c939dadd40062ec60d3edf1da1e1c03d6b2df4569f33e9c736",
+      "s3_checksum_sha256": "iBAGvXzeAv8Emhl+p6ZnqUx031NiWFhgIHIWrtMQ7cY=-3"
+    },
+    "level202-r13952/journals/1597151106.tsv.gz": {
+      "bytes": 254555,
+      "sha256": "f053f3ca3510dc2050cb502266af32ea18d43badb3349bec8b46e71d3ba278b2",
+      "s3_checksum_sha256": "8FPzyjUQ3CBQy1AiZq8y6hjUO62zNJvsi0bnHTuieLI="
+    },
+    "level202-r13952/journals/1597151113.npz": {
+      "bytes": 170629407,
+      "sha256": "414cbdbfdf12814368eaa476980aa86053532a757e0afb1f309a168889c143a9",
+      "s3_checksum_sha256": "TLMLSqKKFfHLY6I+5wI9UwAOX+ibZyDsAnBSm5fCdzg=-3"
+    },
+    "level202-r13952/journals/1597151113.tsv.gz": {
+      "bytes": 253148,
+      "sha256": "bf62cc40ffcaecec7131bdb976a6a08b50bfa1135f8258c47533952342d6fe1f",
+      "s3_checksum_sha256": "v2LMQP/K7OxxMb25dqagi1C/oRNfgljEdTOVI0LW/h8="
+    },
+    "level202-r13952/journals/1597151118.npz": {
+      "bytes": 170640053,
+      "sha256": "1149c7e00e865daa0860f4cf26e9dc2edfe14a392c60ebd287142cba84d4be6a",
+      "s3_checksum_sha256": "VML932ak8D0p8IuCuJ7IptI+cgqIKZfihWU1ZTV5ok4=-3"
+    },
+    "level202-r13952/journals/1597151118.tsv.gz": {
+      "bytes": 248356,
+      "sha256": "b41e874fd660d77763c25227a1d2fd89b5c3e51a997bdffd786995392097b400",
+      "s3_checksum_sha256": "tB6HT9Zg13djwlInodL9ibXD5RqZe9/9eGmVOSCXtAA="
+    },
+    "level202-r13952/journals/1597151119.npz": {
+      "bytes": 170565260,
+      "sha256": "2b1123b34d97b55692d3548add03575dc100eb619e090784e36e23845833c739",
+      "s3_checksum_sha256": "8ZpdeAEIMLXzHUA4GgXMPS2a3HiW/7iQaU9z25H1Qzg=-3"
+    },
+    "level202-r13952/journals/1597151119.tsv.gz": {
+      "bytes": 182723,
+      "sha256": "d21d8d53b602935e3b8b53e16ee56d2856be87943025dc28f8935c7e1e59bc2b",
+      "s3_checksum_sha256": "0h2NU7YCk147i1PhbuVtKFa+h5QwJdwo+JNcfh5ZvCs="
+    },
+    "level202-r13952/journals/exchanges.json": {
+      "bytes": 3870,
+      "sha256": "083a520fe8d861fc459fd9793311e7f3465075a9def4af68daca4110abebaab1",
+      "s3_checksum_sha256": "CDpSD+jYYfxFn9l5MxHn80ZQdane9K9o2spBEKvrqrE="
+    },
+    "level202-r13952/journals/histories.json": {
+      "bytes": 2835,
+      "sha256": "493b284ebd8292f2be115a24708e83f70988ed3fd9787c61add325940cb312cd",
+      "s3_checksum_sha256": "STsoTr2CkvK+EVokcI6D9wmI7T/ZeHxhrdMllAyzEs0="
+    },
+    "level202-r13952/level202-central-journal.npz": {
+      "bytes": 170640053,
+      "sha256": "1149c7e00e865daa0860f4cf26e9dc2edfe14a392c60ebd287142cba84d4be6a",
+      "s3_checksum_sha256": "VML932ak8D0p8IuCuJ7IptI+cgqIKZfihWU1ZTV5ok4=-3"
+    },
+    "level202-r13952/level202-central-route.txt.gz": {
+      "bytes": 104574,
+      "sha256": "eb745e5af4f9e2d2158bb3f8957b4047787dabda2b5926496e777ff57c04eb3c",
+      "s3_checksum_sha256": "63ReWvT54tIVi7P4lXtAR3h9q9orWSZJbnd/9XwE6zw="
+    },
+    "level202-r13952/level202-central.json": {
+      "bytes": 1469,
+      "sha256": "bcbddffbb32a1fe80ddd6178e02a09c1013501f4c124e5def4f2bc856da5cedf",
+      "s3_checksum_sha256": "vL3f+7MqH+gN3WF44CoJwQE1AfTBJOXe9PK8hW2lzt8="
+    },
+    "level202-r13952/material/boundary.json": {
+      "bytes": 326,
+      "sha256": "524a1acd0a6e3a451e5a6fb701c686c0c6db47a12c58b97574ce30fdcba34674",
+      "s3_checksum_sha256": "UkoazQpuOkUeWm+3AcaGwMbbR6EsWLl1dM4w/cujRnQ="
+    },
+    "level202-r13952/material/core-mask.u8": {
+      "bytes": 296040529,
+      "sha256": "fe1d3d4d59c347b4712d8428a028d9f8d4d90436991b5adc289cabbaf8b1f73e",
+      "s3_checksum_sha256": "OCAgJyo7+OrZdT+ABX11+9jhQ7RE5KHMSIszZ7WmE3E=-5"
+    },
+    "level202-r13952/material/electric-summary.json": {
+      "bytes": 706,
+      "sha256": "faf3e25b69fd3907b10c082c2e0c1b0dd687a2ab1a6dd3b13745c82a69a681b4",
+      "s3_checksum_sha256": "+vPiW2n9OQexDAgsLgwbDdaHoqsabdOxN0XIKmmmgbQ="
+    },
+    "level202-r13952/material/electric.i8": {
+      "bytes": 2368324232,
+      "sha256": "fb864713c60c367f727ae36c9015b323b156314a8e82233538faaeac591b47ad",
+      "s3_checksum_sha256": "D1lZQyB/HRQzsbW5UvzONvtZWHZtLbZg0jEEpfmXROs=-36"
+    },
+    "level202-r13952/material/geometry.json": {
+      "bytes": 1459,
+      "sha256": "907a0853d3524820e770b25f4340f8a62518508d508ce5b91b5a8f3c7367c2a6",
+      "s3_checksum_sha256": "kHoIU9NSSCDncLJfQ0D4piUYUI1QjOW5G1qPPHNnwqY="
+    },
+    "level202-r13952/material/keys.u64": {
+      "bytes": 2368324232,
+      "sha256": "f0e2c9eb4a57bc1eeaf8e2d39535f0c630fc4bcbd63b617517f0b904e1801303",
+      "s3_checksum_sha256": "yU+D+00pGCD28iDwHREwoGkaRDWIIk8OltTQ57XTf2Y=-36"
+    },
+    "level202-r13952/material/neighbors.u32": {
+      "bytes": 3552486348,
+      "sha256": "eb20fa7fe9ba891c9a123d922404cbcbad99e397b674246357af1acabec516e6",
+      "s3_checksum_sha256": "oRb/aQLtN84bW0yJKK6Gs4fSrA+i95XT75qTN5pQjgU=-53"
+    },
+    "level202-r13952/material/ports.u8": {
+      "bytes": 888121587,
+      "sha256": "b0c00d863cca975a3a840a21896477c0bd42f155a26a365827c584c0f1705960",
+      "s3_checksum_sha256": "A8lh3Yk2JmkKBFTHrvI+LCWhF9X8BmvPw6c36yuLwoQ=-14"
+    },
+    "level202-r13952/material/reverse.u8": {
+      "bytes": 888121587,
+      "sha256": "3a40e717deb6fd92dfdfb38837034413b5afc6a3d81df3c6462a2c41c3cbdaa7",
+      "s3_checksum_sha256": "q1Un2J741occJvzwWh/8uRrQcrPqIsuKz2Ca7/aTgU0=-14"
+    },
+    "level202-r13952/material/rows.u8": {
+      "bytes": 14209945392,
+      "sha256": "51c33cf58336a2bf52f698a785aed4e45040de9f4c0d68f18532dc0509be99a7",
+      "s3_checksum_sha256": "DHIGRG5xDUcr+kFKfMnGpN2eBUzLvqNK3Ng8lZA6wd0=-212"
+    },
+    "level202-r13952/material/summary.json": {
+      "bytes": 2907,
+      "sha256": "01f87ae08db1798bbb4ca34648f5550664805408934d29b30b21c0b26db9bb8d",
+      "s3_checksum_sha256": "Afh64I2xeYu7TKNGSPVVBmSAVAiTTSmzCyHAsm25u40="
+    },
+    "level202-r13952/material/visits.u8": {
+      "bytes": 3552486348,
+      "sha256": "97add5e7d0b0b3b9fe2bd3d71d6fa6c23d380e170bd63690d0ba0a742e15556b",
+      "s3_checksum_sha256": "jqRKTdMDgNjHNQWDwCItcSvYrab6REyMhulP157LuzY=-53"
+    }
+  }
+}
