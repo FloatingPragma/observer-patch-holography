@@ -17,7 +17,7 @@ const release=source('v5-release.js',
   'ea17eda7da716e9a383d2326124a7a6cedfd5a34d06b367a7205f5b6bd11bc68');
 const {input,free}=await import(url(
   release.replace("'./v5-kernel.js'",JSON.stringify(url(kernel)))+'\nexport {input,free};\n'));
-const {edges,words,middle,clock,period}=JSON.parse(readFileSync(0,'utf8'));
+const {edges,words,middle,clock,period,population}=JSON.parse(readFileSync(0,'utf8'));
 const weight=({z:[x,y]})=>x*x+y*y;
 
 function measure(label,background,initial,delta) {
@@ -121,7 +121,36 @@ function releaseTrain({label,background,fields,layers,weights,offset}) {
   return rows;
 }
 
-console.log(JSON.stringify(period?releaseTrain(period):clock?durations(clock):[
+function populations({label,background,fields,delta,preparations,visits,repeat}) {
+  function launch(i,sign) {
+    const word=Array(8).fill(background),links=[...fields];
+    word[i]=label;
+    for (let j=0;j<i;j++) links[j]+=delta;
+    return input(word,links,[sign*Math.SQRT1_2,0]);
+  }
+  function run(terms,seq) {
+    // Both constant-price realizations. Serializing disjoint turns
+    // changes only a phase common to the whole launch.
+    for (const k of seq) terms=free(terms,edges[k],k);
+    return terms;
+  }
+  const hit=(v,k)=>v.filter(t=>t.word[k]===label).reduce((s,t)=>s+weight(t),0);
+  return preparations.map(seq=>[0,2,4].map(i=>{
+    let v=run([launch(i,1),launch(i+1,i===4?1:-1)],seq);
+    return [[],repeat].map(extra=>{
+      v=run(v,extra);
+      const sites=Array.from({length:8},(_,k)=>hit(v,k));
+      assert.ok(Math.abs(sites.reduce((a,b)=>a+b)-1)<1e-10);
+      const helpers=visits.map(([k,a,b])=>{
+        const empty=v.filter(t=>t.word[k]!==label);
+        return [hit(run(empty,[...a,...b]),k),hit(run(empty,[...b,...a]),k)];
+      });
+      return [...sites,...helpers.flat()];
+    });
+  }));
+}
+
+console.log(JSON.stringify(population?populations(population):period?releaseTrain(period):clock?durations(clock):[
   measure(4,0,[0,0,0,0,1,0,-1],0),
   measure(5,1,Array(7).fill(-2),4),
   measure(5,0,Array(7).fill(-2),3),

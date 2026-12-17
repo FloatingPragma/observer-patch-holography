@@ -37,6 +37,14 @@ Thus the observer comparisons separate two proposed clocks.
 Matching the field scale to a physical source remains an
 independent hypothesis.
 
+**What a freely running probe reads.** With a sharp launch at
+D, [a persistent component](PERIOD.md) of all eight occupation
+signals advances by exactly the same quarter turn per completed
+release list as per source report. The two modes have the
+thermal population ratio on one of three balanced preparations.
+At the centre the population order reverses. The comparison
+survives changing the neutral to a negative with balanced fields.
+
 ## Two names for Y
 
 Add 1600534000 to D, B, A, C, X, Z, U, T, H, Y at
@@ -103,6 +111,8 @@ python -B -m "$m.experiment" "$OPH_LDC_ROOT"
 python -B -m "$m.reading"
 python -B -m "$m.duration" "$OPH_LDC_ROOT"
 python -B -m "$m.spectrum" "$OPH_LDC_ROOT"
+python -B -m "$m.period" "$OPH_LDC_ROOT"
+python -B -m "$m.population" "$OPH_LDC_ROOT"
 python -B -m pytest -q -W error -o consider_namespace_packages=true "$(echo "$m" | tr . /)"
 ```
 
@@ -114,4 +124,4 @@ continuous scatter limit for the proposals. The [reader](reading.py)
 separates the two-duration inference, the blind comparison and
 the ten-filter source fit. [Duration checks](test_duration.py)
 also use a closed two-path formula. With no Collider checkout the
-three external checks skip.
+four external checks skip.
