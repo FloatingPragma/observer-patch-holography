@@ -1,0 +1,38 @@
+"""Reproduce the local particle comparisons on a pinned Collider checkout."""
+
+import argparse
+import json
+from pathlib import Path
+
+from . import detectors, forecast, journals, pairs, pulse
+
+FILE = Path(__file__).with_suffix(".json")
+
+
+def readings(root):
+    records = detectors.read(root)
+    return dict(ldc=detectors.LDC, manifest=detectors.stream.PIN,
+                openings=journals.report(), sky=pairs.sky(root), pairs=pairs.two_ends(root),
+                ordinary=forecast.assess(records), shifted=pulse.assess(records))
+
+
+def compact(data):
+    if isinstance(data, dict):
+        return {str(k): compact(v) for k, v in data.items()}
+    if isinstance(data, list):
+        return [compact(x) for x in data]
+    if isinstance(data, float):
+        return round(float(data), 10)
+    return data
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("collider", type=Path)
+    cli.add_argument("--write", action="store_true")
+    args = cli.parse_args()
+    text = json.dumps(compact(readings(args.collider)), indent=2, allow_nan=False)
+    if args.write:
+        FILE.write_text(text+"\n", encoding="utf-8", newline="\n")
+    else:
+        print(text)

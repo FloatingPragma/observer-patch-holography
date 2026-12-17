@@ -5,8 +5,8 @@ with the ordinary prediction in twelve of fourteen groups after shifting
 the starting position by 0.001 per layer. Few individual readings
 resolve a change with that first instrument. Use the published shifted
 bank as an additional measurement. All three instruments were public
-and their residuals have already been examined. This comparison tests a
-new inference on those data.
+and their residuals are known. This comparison tests a different
+inference on those data.
 
 Keep the launch condition of [one charge among three](PLAN.md).
 Withhold even the charges. Use just ordinary 4, 11, 29 and shifted 11
