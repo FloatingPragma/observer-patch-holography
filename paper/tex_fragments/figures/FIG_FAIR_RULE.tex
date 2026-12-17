@@ -1,0 +1,20 @@
+% Figure: four requirements, each removing one kind of rule, leave one fair repair.
+\begin{tikzpicture}[
+  req/.style={oph box=ophnative, minimum width=2.75cm, minimum height=0.72cm},
+  gone/.style={oph box=ophfail, text width=2.55cm, minimum height=1.35cm, font=\scriptsize}]
+\foreach \i/\name/\rule in {
+  0/local/{level the loads of the whole screen at once},
+  1/conserving/{round both ends up:\\ $(0,1)\to(1,1)$},
+  2/fair/{leave the odd unit with whoever brought it},
+  3/recording/{both placements at once, $(0,1)$ and $(1,0)$ superposed}}{
+  \node[req] (r\i) at (3.45*\i,0) {\name};
+  \node[gone] (o\i) at (3.45*\i,-1.75) {\rule};
+  \draw[oph arrow=ophfail] (r\i) -- (o\i);}
+\foreach \i/\j in {0/1,1/2,2/3}{\draw[oph arrow, line width=0.9pt] (r\i) -- (r\j);}
+\node[oph label, text=ophfail, anchor=east] at (-1.55,-1.75) {rules\\ removed};
+\node[oph label, anchor=east] at (-1.55,0) {all\\ operations};
+\node[oph box=ophchecked, minimum width=13.9cm] (one) at (5.4,-3.4)
+  {one rule is left:\quad equal split \quad$(2,0)\to(1,1)$,\qquad fair coin \quad
+   $(0,1)\to(0,1)$ or $(1,0)$ with probability $\tfrac12$ each};
+\draw[oph arrow=ophchecked, line width=0.9pt] (r3.east) -- ++(0.45,0) coordinate (t) -- (t |- one.north);
+\end{tikzpicture}

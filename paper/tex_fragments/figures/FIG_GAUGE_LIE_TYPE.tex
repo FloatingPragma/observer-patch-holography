@@ -1,38 +1,44 @@
-% Figure: the steps of the gauge Lie-type theorem, coloured by their machine-checking status.
-\begin{tikzpicture}[node distance=5mm and 6mm,
-  step/.style={oph box=ophnative, text width=#1},
-  step/.default=5.8cm,
-  chk/.style={oph box=ophchecked, text width=#1},
-  chk/.default=5.8cm,
-  dec/.style={oph box=ophdeclared, text width=#1},
-  dec/.default=5.8cm]
-\node[step=8.6cm] (resp) {Complete reversible response: $\mathfrak g=D(P_{12})\subset\mathfrak u(H)$,
-  $\dim\mathfrak g=12$, commutator closed with a positive trace pairing, hence compact:
-  $\mathfrak g=\mathfrak z\oplus[\mathfrak g,\mathfrak g]$};
-\node[chk=8.6cm, below=of resp] (fix) {$A_5$ acts on $\mathfrak g\cong P_{12}=\mathbf1\oplus\mathbf3\oplus\mathbf3'\oplus\mathbf5$;
-  only the uniform push is fixed: $\dim\mathfrak g^{A_5}=1$};
-\node[dec=8.6cm, below=of fix] (centre) {Endogeneity: every recharting acts by an inner automorphism, which fixes
-  $\mathfrak z$ pointwise, so $\dim\mathfrak z\le\dim\mathfrak g^{A_5}=1$};
-\node[dec, below left=7mm and -24mm of centre] (z0) {$\mathfrak z=0$: compact semisimple of dimension $12$,
-  so $\mathfrak g\cong\mathfrak{su}(2)^4$ by classification};
-\node[dec, below right=7mm and -24mm of centre] (z1) {$\dim\mathfrak z=1$: semisimple part of dimension
-  $11=8+3$, so $\mathfrak{su}(3)\oplus\mathfrak{su}(2)$ by classification};
-\node[dec, below=of z0] (excl) {Each $\mathfrak{su}(2)$ ideal has fixed space of dimension $0$ or $3$,
-  so $\dim\mathfrak g^{A_5}\in3\mathbb Z$, contradicting $\dim\mathfrak g^{A_5}=1$};
-\node[oph box=ophfail, text width=5.8cm, below=of excl] (no) {$\mathfrak{su}(2)^4$ excluded};
-\node[oph box=ophnative, text width=5.8cm, below=of z1, minimum height=14mm, line width=1pt] (yes) {$\mathfrak g\cong\mathfrak u(1)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(3)$;\\
-  $\mathfrak{su}(2)$ carries one triplet, $\mathfrak{su}(3)$ the other and $\mathbf5$};
-\draw[oph arrow] (resp)--(fix);
-\draw[oph arrow] (fix)--(centre);
-\draw[oph arrow] (centre.south) -- ++(0,-2.5mm) -| (z0.north);
-\draw[oph arrow] (centre.south) -- ++(0,-2.5mm) -| (z1.north);
-\draw[oph arrow] (z0)--(excl);
-\draw[oph arrow] (excl)--(no);
-\draw[oph arrow] (z1)--(yes);
-\node[oph label, align=flush center, text width=5.8cm, below=3mm of yes] (side) {Without endogeneity the centre bound fails, and $\mathfrak u(1)^{12}$ and $\mathfrak{su}(2)^2\oplus\mathfrak u(1)^6$ also survive.};
-\matrix[below=9mm of no.south west, anchor=north west, column sep=2.5mm, row sep=1mm, nodes={font=\scriptsize, anchor=west}] (leg) {
-  \node[oph box=ophnative, minimum width=4mm, minimum height=2.5mm, inner sep=0pt] {}; & \node{premise or conclusion}; &
-  \node[oph box=ophchecked, minimum width=4mm, minimum height=2.5mm, inner sep=0pt] {}; & \node{step machine-checked in Lean}; &
-  \node[oph box=ophdeclared, minimum width=4mm, minimum height=2.5mm, inner sep=0pt] {}; & \node{classification input declared to Lean}; \\
-};
+% Figure: the sixty turns of the cell sort the twelve port answers into 1 + 3 + 3 + 5 = 1 + 3 + 8.
+% Port positions: icosahedron with a vertical five-fold axis, orthographic view.
+\begin{tikzpicture}[x=1cm,y=1cm,
+  gp/.style={circle, inner sep=0pt, line width=0.5pt, font=\tiny\bfseries},
+  gplus/.style={gp, draw=ophnative, fill=ophnative!35, minimum size=#1},
+  gminus/.style={gp, draw=ophdeclared, fill=ophdeclared!35, minimum size=#1},
+  gname/.style={font=\footnotesize, align=flush center, anchor=north}]
+\newcommand{\gaugeico}[1]{%
+  \foreach \i/\x/\y in {0/0.000/0.956,1/0.868/0.491,2/0.062/0.689,3/-0.829/0.526,4/-0.575/0.227,5/0.474/0.206,
+    6/0.575/-0.227,7/-0.474/-0.206,8/-0.868/-0.491,9/-0.062/-0.689,10/0.829/-0.526,11/0.000/-0.956}
+    {\coordinate (g\i) at (\x,\y);}
+  \foreach \u/\v in {0/2,1/2,1/6,2/3,2/6,2/7,3/7,6/7,6/10,6/11,7/8,7/11}
+    {\draw[black!22, line width=0.35pt] (g\u)--(g\v);}
+  \foreach \u/\v in {0/1,0/3,0/4,0/5,1/5,1/10,3/4,3/8,4/5,4/8,4/9,5/9,5/10,8/9,8/11,9/10,9/11,10/11}
+    {\draw[black!60, line width=0.5pt] (g\u)--(g\v);}
+  \foreach \i/\k/\s in {#1} {\node[\k=\s] at (g\i) {\ifx\k\gplusname$+$\else$-$\fi};}}
+\def\gplusname{gplus}
+\begin{scope}[shift={(0,0)}, scale=1.28]
+  \gaugeico{2/gplus/3mm,6/gplus/3mm,7/gplus/3mm,0/gplus/3mm,1/gplus/3mm,3/gplus/3mm,4/gplus/3mm,5/gplus/3mm,
+    8/gplus/3mm,9/gplus/3mm,10/gplus/3mm,11/gplus/3mm}
+\end{scope}
+\begin{scope}[shift={(3.75,0)}, scale=1.28]
+  \gaugeico{2/gminus/2.5mm,6/gplus/2.5mm,7/gplus/2.5mm,0/gplus/4mm,1/gminus/2.5mm,3/gminus/2.5mm,4/gminus/2.5mm,
+    5/gminus/2.5mm,8/gplus/2.5mm,9/gplus/2.5mm,10/gplus/2.5mm,11/gminus/4mm}
+\end{scope}
+\begin{scope}[shift={(7.75,0)}, scale=1.28]
+  \gaugeico{2/gplus/2.5mm,6/gminus/2.5mm,7/gminus/2.5mm,0/gplus/4mm,1/gplus/2.5mm,3/gplus/2.5mm,4/gplus/2.5mm,
+    5/gplus/2.5mm,8/gminus/2.5mm,9/gminus/2.5mm,10/gminus/2.5mm,11/gminus/4mm}
+\end{scope}
+\begin{scope}[shift={(11.25,0)}, scale=1.28]
+  \gaugeico{2/gminus/2.5mm,6/gminus/2.5mm,7/gminus/2.5mm,0/gplus/4mm,1/gminus/2.5mm,3/gminus/2.5mm,4/gminus/2.5mm,
+    5/gminus/2.5mm,8/gminus/2.5mm,9/gminus/2.5mm,10/gminus/2.5mm,11/gplus/4mm}
+\end{scope}
+\node[gname] at (0,-1.55) {\textbf{equal push}\\all ports alike\\1 direction};
+\node[gname] at (3.75,-1.55) {\textbf{twisted tilt}\\the rings trade signs\\3 directions};
+\node[gname] at (7.75,-1.55) {\textbf{tilt}\\half up, half down\\3 directions};
+\node[gname] at (11.25,-1.55) {\textbf{stretch}\\ends up, belt down\\5 directions};
+\draw[decorate, decoration={brace, mirror, amplitude=5pt}, line width=0.7pt, ophchecked] (-1.35,-2.98)--(1.35,-2.98);
+\draw[decorate, decoration={brace, mirror, amplitude=5pt}, line width=0.7pt, ophchecked] (2.2,-2.98)--(5.3,-2.98);
+\draw[decorate, decoration={brace, mirror, amplitude=5pt}, line width=0.7pt, ophchecked] (6.0,-2.98)--(12.7,-2.98);
+\node[text=ophchecked, font=\small] at (0,-3.5) {$1:\ \mathfrak u(1)$};
+\node[text=ophchecked, font=\small] at (3.75,-3.5) {$3:\ \mathfrak{su}(2)$};
+\node[text=ophchecked, font=\small] at (9.35,-3.5) {$3+5=8:\ \mathfrak{su}(3)$};
 \end{tikzpicture}

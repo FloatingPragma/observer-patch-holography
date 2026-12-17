@@ -1,0 +1,28 @@
+% Figure: the two halves of one step of the screen field.
+\begin{tikzpicture}[
+  cell/.style={draw=ophnative!60!black, fill=ophlight, line width=0.5pt, line join=round},
+  n/.style={font=\small}]
+% (a) the ring reads the circulation
+\begin{scope}
+  \foreach \k in {0,...,5}{\draw[cell] (0,0) -- (60*\k:1.6) -- (60*\k+60:1.6) -- cycle;}
+  \foreach \k in {0,...,5}{
+    \draw[ophdeclared, line width=2pt] (60*\k:0.28) -- (60*\k:1.6);
+    \draw[oph arrow=black] (60*\k-13:1.08) -- (60*\k+13:1.08);}
+  \node[circle, fill=white, draw=ophdeclared, line width=0.8pt, inner sep=1.5pt, font=\small] at (0,0) {$b_f$};
+  \node[oph label, text=black] at (0,-2.35) {(a) the six seam values around a corner,\\
+    added with their signs, change the face value};
+\end{scope}
+% (b) the seam reads the difference of its faces
+\begin{scope}[xshift=7.6cm]
+  \foreach \k in {0,...,5}{
+    \draw[cell] (-0.8,0) -- ++(60*\k:1.6) -- ($(-0.8,0)+(60*\k+60:1.6)$) -- cycle;
+    \draw[cell] (0.8,0) -- ++(60*\k:1.6) -- ($(0.8,0)+(60*\k+60:1.6)$) -- cycle;}
+  \draw[ophdeclared, line width=2.6pt] (-0.8,0) -- (0.8,0);
+  \node[circle, fill=white, draw=ophdeclared, line width=0.8pt, inner sep=1.5pt, font=\small] at (-0.8,0) {$b_f$};
+  \node[circle, fill=white, draw=ophdeclared, line width=0.8pt, inner sep=1.5pt, font=\small] at (0.8,0) {$b_g$};
+  \draw[oph arrow=black] (0,0.42) -- (0,-0.42);
+  \node[n] at (0.02,0.72) {$E_s$};
+  \node[oph label, text=black] at (0,-2.35) {(b) the difference of the two face values at the\\
+    ends of a seam changes the seam value};
+\end{scope}
+\end{tikzpicture}

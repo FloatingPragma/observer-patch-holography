@@ -1,0 +1,28 @@
+% Region of strength and phase in which the three eigenvalues are nonnegative.
+% Boundary |delta| = 60 - acos(1/(2r)) degrees for 1/2 <= r <= 1.
+\begin{tikzpicture}[x=9.2cm, y=0.052cm, >={Stealth[length=2mm]}]
+  \fill[ophnative!12] (0,-60) -- (0.5,-60)
+    -- plot[domain=0.5:1, samples=90] ({\x},{-60+acos(1/(2*\x))})
+    -- plot[domain=1:0.5, samples=90] ({\x},{60-acos(1/(2*\x))})
+    -- (0,60) -- cycle;
+  \draw[ophnative, line width=1pt] (0.5,-60)
+    -- plot[domain=0.5:1, samples=90] ({\x},{-60+acos(1/(2*\x))})
+    -- plot[domain=1:0.5, samples=90] ({\x},{60-acos(1/(2*\x))}) -- (0.5,60);
+  \draw[ophgrey, line width=0.5pt] (0,-60) rectangle (1.12,60);
+  \draw[ophdeclared, line width=1.3pt] (0.70711,-15) -- (0.70711,15);
+  \draw[ophdeclared, line width=0.5pt, dashed] (0.70711,-60) -- (0.70711,60);
+  \draw[ophgrey, line width=0.5pt, dashed] (0.5,-60) -- (0.5,60);
+  \foreach \y/\l in {-60/{-60^\circ}, -15/{-15^\circ}, 0/{0^\circ}, 15/{15^\circ}, 60/{60^\circ}}
+    \draw[ophgrey] (0,\y) -- (-0.012,\y) node[left, font=\scriptsize, text=black] {$\l$};
+  \foreach \x/\l in {0/0, 0.5/{\tfrac12}, 0.70711/{\tfrac1{\sqrt2}}, 1/1}
+    \draw[ophgrey] (\x,-60) -- (\x,-63) node[below, font=\scriptsize, text=black] {$\l$};
+  \node[font=\footnotesize] at (0.56,-84) {strength $r=\rho/a$};
+  \node[font=\footnotesize, rotate=90] at (-0.115,0) {phase $\delta$};
+  \foreach \x/\l in {0/{\tfrac13}, 0.5/{\tfrac12}, 0.70711/{\tfrac23}, 1/1}
+    \draw[ophgrey] (\x,60) -- (\x,63) node[above, font=\scriptsize, text=black] {$\l$};
+  \node[font=\footnotesize] at (0.56,84) {quotient $Q=\tfrac13+\tfrac23r^2$};
+  \node[font=\footnotesize, text=ophnative, align=flush center] at (0.25,0) {every phase\\allowed};
+  \node[font=\scriptsize, text=ophgrey, align=flush center] at (0.95,42) {one eigenvalue\\negative};
+  \node[font=\scriptsize, text=ophdeclared, anchor=west] at (0.716,0) {balance};
+  \fill[ophnative] (1,0) circle (1.6pt);
+\end{tikzpicture}

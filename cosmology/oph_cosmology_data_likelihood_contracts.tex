@@ -2,25 +2,29 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
-\usepackage{amsmath,amssymb}
-\usepackage{booktabs,tabularx}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array}
 \usepackage{enumitem}
+\usepackage{framed}
 \usepackage{hyperref}
 \usepackage{xurl}
-
-\IfFileExists{paper/release_info.tex}{
-  \input{paper/release_info.tex}
-}{
-  \input{../paper/release_info.tex}
-}
+\makeatletter\def\input@path{{../paper/}}\makeatother
+\input{release_info.tex}
+\input{tex_fragments/figures/FIGURE_STYLE.tex}
+\input{tex_fragments/LEAN_STYLE.tex}
 
 \hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
 \hypersetup{pdftitle={Observer Patch Holography Cosmology Data and Likelihood Contracts: Provenance, Comparability, and Claim Boundaries},pdfauthor={Bernhard Mueller}}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0.55em}
 \setlength{\emergencystretch}{3em}
 
-\title{Observer Patch Holography Cosmology Data and Likelihood Contracts\\
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+
+\newcommand{\kms}{\,\mathrm{km\,s^{-1}\,Mpc^{-1}}}
+\newcommand{\T}{^{\mathsf T}}
+
+\title{Observer Patch Holography Cosmology\\
+Data and Likelihood Contracts\\[3pt]
 \large Provenance, Comparability, and Claim Boundaries}
 \author{B.\ M\"uller}
 \date{\OPHPaperReleaseDate}
@@ -34,406 +38,462 @@
 \end{center}
 
 \begin{abstract}
-Comparing a theory with cosmological data takes four parts: a finite
-source model, a compatible transfer, a projection onto observables and a
-likelihood with covariances and nuisance parameters. We write these
-contracts down for Observer Patch Holography and separate the quantities
-that a chosen source derives from imported scales, fitted parameters and
-diagnostic formulas. A reproducible ledger compares the resulting values
-with Planck, ACT, SPT, BICEP/Keck, DESI and SPARC data and records
-agreement and tension alike: the conditional spectral tilt, the equation
-of state \(w=-1\) of a fixed screen, and the vacuum amplitude and
-expansion rate set by the sphere of \(20\cdot4^{202}\) cells on which our
-Universe runs. The records of a simulated region of that sphere fix no
-expansion rate, radiation temperature or isotope abundance, so the
-comparisons run through the screen values. They use published data, and
-several share the standard cosmological baseline. The remaining link is a
-joint likelihood derived from one finite source whose stress, transfer
-and observation map run on the same process.
+What has to be on the table before a theory meets cosmological data? We argue that it is four answers: what was put in, what is
+measured, how the errors hang together, and what is left free. Each has a small theorem behind it. An interval that is wide
+enough always contains a member of a family of candidates. Galaxy surveys measure ratios, never lengths. Shared errors change the
+score of the same misses. Predictions that differ by a common factor cannot be told apart once that factor is free. One example
+shows the weight of the four answers. The same value, a cosmic vacuum rate from the size of a sphere, meets the same
+thirteen galaxy distances and receives four verdicts, from excellent to excluded. All four are computed correctly. One of them
+answers the question that was asked, and there the value comes out too low by 4.3 standard deviations.
 \end{abstract}
 
-\section{Comparison classes}
+\section{The argument in one page}
 
-Every reported number belongs to one of four classes:
-\begin{enumerate}[leftmargin=2em]
-\item \textbf{source-derived}: all physical inputs follow from the declared OPH
-construction without using the comparison data;
-\item \textbf{imported}: established background or microphysical inputs are
-declared explicitly;
-\item \textbf{fit}: one or more parameters are inferred from the same data;
-\item \textbf{diagnostic}: the calculation tests shape, scale, code behavior, or
-an interface without supporting a physical OPH claim.
+\begin{intuition}
+A stranger claims that he can tell your height. He says a number and it fits. Before you are impressed, you ask four things. Did he
+see you first? Was it your height, or your height in shoes? Two friends confirm it: did they share one tape? And he said ``give or
+take'': how much? With the answers the same number is a feat, a trick or a miss. A theory that meets data is in the stranger's
+place, and the four questions are the same.
+\end{intuition}
+
+\begin{enumerate}[leftmargin=2em,itemsep=2pt,topsep=4pt]
+\item \emph{What was put in?} A family of candidates whose members differ by factors of two always has a member in an interval
+whose ends differ by two or more. Such a hit is an input and no success (Proposition~\ref{prop:ladder}). \tagProved
+\item \emph{What is measured?} Galaxy surveys compare distances with one common ruler. Their ratios fix the matter share and the
+product of expansion rate and ruler, and nothing else (Proposition~\ref{prop:map}); one ratio alone shows whether the expansion
+sped up (Proposition~\ref{prop:coast}). \tagProved
+\item \emph{How do the errors hang together?} The same two misses count for less when their errors tend to agree and for more when
+they tend to oppose each other (Proposition~\ref{prop:correlated}). \tagProved
+\item \emph{What is left free?} With one free common factor, predictions that differ by a factor score the same on all data
+(Theorem~\ref{thm:free-scale}). \tagProved
+\item One value is the example: the vacuum rate of a sphere of \(20\cdot4^{202}\) cells, the observers' horizon
+(Section~\ref{sec:input}). \tagSupplied
+\item Scored four times against the same survey, it receives four verdicts (Figure~\ref{fig:verdicts}).
+\ophtag{ophnative}{measured}
 \end{enumerate}
 
-\input{../paper/tex_fragments/THEORY_CONTRAST_MEMORY_HYPOTHESIS.tex}
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=-1.02cm,y=0.66cm]
+  \fill[ophfail!8] (-9,-0.55) rectangle (-1.301,3.55);
+  \foreach \x/\l in {0/1,1/0.1,2/0.01,3/10^{-3},4/10^{-4},5/10^{-5},6/10^{-6},7/10^{-7},8/10^{-8},9/10^{-9}}
+    {\draw[black!12] (-\x,-0.55)--(-\x,3.55); \node[font=\footnotesize,anchor=north] at (-\x,-0.6) {\(\l\)};}
+  \draw[black!70,line width=0.6pt] (0,-0.55)--(-9,-0.55);
+  \draw[ophfail,dashed,line width=0.7pt] (-1.301,-0.55)--(-1.301,3.55);
+  \node[font=\footnotesize,text=ophfail,anchor=south west] at (-1.301,3.5) {less than 5 in 100};
+  \foreach \y/\l in {3/{everything borrowed, all fixed},2/{the ruler free},1/{the matter share free},0/{both held by the microwave sky}}
+    {\draw[black!25] (0,\y)--(-9,\y); \node[font=\small,anchor=east] at (0.15,\y) {\l};}
+  \tikzset{oph/.style={circle,fill=ophnative,inner sep=2.3pt},std/.style={circle,draw=black!60,fill=white,line width=0.9pt,inner sep=2pt}}
+  \node[oph] at (-8.365,3) {};  \node[std] at (-2.217,3) {};
+  \node[oph] at (-0.548,2.0) {}; \node[std,inner sep=3.6pt,fill=none] at (-0.548,2) {};
+  \node[oph] at (-1.373,1) {};  \node[std] at (-0.903,1) {};
+  \node[oph] at (-4.737,0) {};  \node[std] at (-2.564,0) {};
+  \node[font=\footnotesize,anchor=north] at (-4.5,-1.15) {probability of a fit at least this bad, if the value is true};
+  \node[oph] at (-1.6,-2.15) {}; \node[font=\footnotesize,anchor=west] at (-1.75,-2.15) {\(55.27\), the sphere};
+  \node[std] at (-4.9,-2.15) {}; \node[font=\footnotesize,anchor=west] at (-5.05,-2.15) {\(55.77\), Planck's central value};
+\end{tikzpicture}
+\caption{One value, four verdicts. The vacuum rate \(55.27\kms\) of the level 202 sphere (blue) meets the thirteen galaxy
+distances of the Dark Energy Spectroscopic Instrument (DESI) survey. Rows differ in the treatment of the matter share and the ruler. Open circles:
+Planck's central value.}
+\label{fig:verdicts}
+\end{figure}
 
-The cosmology comparisons in scope are diagnostic or imported. No source-derived
-joint cosmology likelihood exists. Every species density in these
-comparisons is imported or fitted. The retrospective comparison ledger of
-Section~\ref{sec:ledger} classifies every recorded comparison by these
-classes and by whether the compared value is shared with the standard
-baseline.
+In Observer Patch Holography (OPH) observers read the settled records on a sphere as one shared four-dimensional spacetime
+with gravity, and the hypothesis is that our Universe is the level 202 sphere, with \(20\cdot4^{202}\) cells. This paper says how its cosmological
+numbers may be compared with data. In the example all data were public before the number was computed, so the comparison is a
+test and no prediction, and the first question comes first. Two numbers are registered as predictions before the data that
+decide them (Section~\ref{sec:ledger}).
 
-In a likelihood comparison, the event law of the spacetime
-construction~\cite{ophEinstein}, its cone and count-clock hypotheses and
-their physical calibration count as model information, alongside the
-background, conserved stress, initial conditions and matter assumptions. A
-geometric count clock by itself does not define the cosmological transfer or
-observable likelihood.
+\medskip\noindent\textbf{What becomes natural.}\enspace Take a verdict as a property of the number alone, and
+Figure~\ref{fig:verdicts} is a puzzle: one value, four verdicts, all computed correctly. With the comparison first it has a plain
+reason: a verdict belongs to the number together with four answers, as with the stranger. The hard step is
+Theorem~\ref{thm:free-scale}: with a common factor free, a prediction and all its multiples score the same on any data. All are proved here in a few lines. In the treatment that answers the question asked, the sphere's
+rate is \(4.3\) standard deviations too low.
 
-\section{Model and data contract}
-A comparison must specify the covariant action and source map, background
-and species, gauge-invariant initial data, perturbation and collision
-terms, observable projection, numerical errors, and every external input
-or fitted parameter. Source, transfer and observable must use the same
-physical clock and scale.
+\section{What was put in?}
+\label{sec:input}
 
-It must also identify the data release, selection, masks, covariance,
-calibration, nuisance parameters, priors and combination rule. Sample
-overlap and shared calibration enter the covariance; a sum of diagonal
-residuals is not the joint likelihood when correlations are present.
-A measured quantity that selects the formula, normalization or applicability
-range is an input to that comparison. Simulated records enter on the same
-terms: a run of the executable model is bound by its law, seed, observed
-region, observer, reader and input digest in a public run
-register~\cite{ophatlas,ophcollider}. On the level-202 cut of radius
-\(13{,}952\), observer 0's journal holds \(284{,}099{,}809\) first arrivals
-through its version \(13{,}952\); the counts of such journals grow like a
-surface, the storage of the history on the screen, while the
-three-dimensional view comes from the holographic reading of the
-receivers' comparisons. In simulated continuations of a fork of that
-registration, and under three stated calibrations, the receiver
-comparisons are exactly the static de Sitter patch about the observer, and the archived order of the receivers
-admits a flat and a de Sitter chart alike, so the records select no
-expansion rate~\cite{ophvacuum}. The
-cut holds no calibrated isotopes, recombination signature or radiation
-bath, so its records enter a cosmological likelihood
-through the conditional screen values. One calibrated band needs no full
-radial inversion: the finite bandpower certificate determines it from
-same-source covariance readouts exactly when its detector row lies in
-their span~\cite{ophcmb}. For example, conserved modular
-charge in a comoving volume gives \(\rho_A\propto a^{-3}\), and with a
-separate no-exchange continuity law gives a pressureless background. It
-does not fix abundance, perturbations, lensing or nonlinear growth.
+\begin{intuition}
+Drop a comb on a stick. If the stick is longer than the gap between two teeth, some tooth always lies on it. Nobody admires the
+comb. If the stick is much shorter than the gap, a tooth on it means something. So the first thing to ask about a hit is how long
+the stick was, compared with the gap. Particle physicists know this as the look-elsewhere effect.
+\end{intuition}
 
-\section{Observable contracts}
+A sphere of level \(L\) has \(20\cdot4^L\) cells of a fixed area \(P\,\ell_{\mathrm P}^2\), with \(\ell_{\mathrm P}\) the Planck
+length and \(P=1.63097\) the value that the measured electromagnetic coupling gives. The sphere bounds the world that every
+observer reconstructs from its records, so its area \(A\) is the area of the observers' horizon. The vacuum density and the
+expansion rate that remains when all matter has thinned out are then
+\[
+ \Lambda=\frac{12\pi}{A} ,\qquad H_\Lambda=c\sqrt{\Lambda/3} .
+\]
+Going up one level multiplies the area by four and halves \(H_\Lambda\). Level 202 gives \(H_\Lambda=55.27\kms\), its neighbours
+\(110.5\) and \(27.6\)~\cite{ophVacuum}.
 
-\begin{center}
-\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\begin{proposition}[Ladders of factor two]
+\label{prop:ladder}
+Let the candidates be \(c\,2^{j}\) with whole numbers \(j\), and let \(0<a<b\). If \(b\ge2a\), the interval \([a,b]\) contains a
+candidate for every \(c\). If \(b<2a\) and \(\log_2c\) is spread evenly over one step, it contains one with probability
+\(\log_2(b/a)\).
+\end{proposition}
+
+\begin{proof}
+On a logarithmic scale the candidates are points at distance one, and the interval has length \(\log_2(b/a)\). An interval of
+length one or more meets every such set of points. A shorter one covers the fraction \(\log_2(b/a)\) of all positions.
+\end{proof}
+
+Two distances along the line of sight, in units of one ruler, fix the ratio of matter to vacuum, and the ages of galaxies at
+three redshifts fix the scale; together they confine \(H_\Lambda\) to \(39.03\)--\(90.97\kms\) at \(95\%\)~\cite{ophVacuum}. The ends differ by a factor \(2.33\), so some level had to fall inside. It is level 202,
+the one whole number these data admit; one split more or fewer would change \(\Lambda\) by a factor of four. The number 202 is an
+input taken from the sky. What the sky can test afterwards is the value
+\(55.27\) inside the band. The sharpest public data narrow the rate to \(56.18\)--\(57.67\kms\), the \(95\%\) interval of the fourth treatment of
+Section~\ref{sec:verdicts}. The
+end points differ by \(2.7\%\). A ladder at random would hit so short an interval four times in a hundred. The ladder of
+spheres misses it, at \(2.9\%\) below its centre.
+
+\section{What is measured?}
+
+\begin{intuition}
+A photograph of a house without a person in it shows proportions. The door is a third of the wall, and no metre appears anywhere. A
+survey of galaxies is such a photograph. It compares distances with one ruler printed into the pattern of the galaxies, whose length is
+not in the picture.
+\end{intuition}
+
+Sound in the early universe left a preferred distance between galaxies, the ruler \(r_d\). At a redshift \(z\) the survey reads
+this ruler across the line of sight and along it. It reports \(D_M/r_d\), \(D_H/r_d\) or a mean of both. In a flat universe with
+matter share \(\Omega_m\) and a constant vacuum,
+\[
+ \frac{D_H}{r_d}=\frac{c}{H_0r_d}\,\frac1{E(z)} ,\qquad
+ \frac{D_M}{r_d}=\frac{c}{H_0r_d}\int_0^z\frac{\mathrm du}{E(u)} ,\qquad
+ E(z)^2=\Omega_m(1+z)^3+1-\Omega_m .
+\]
+
+\begin{proposition}[What a galaxy survey can tell]
+\label{prop:map}
+All ratios of the survey depend on \(\Omega_m\) and \(H_0r_d\) alone, and \(D_M/D_H\) at one redshift on \(\Omega_m\) alone. The vacuum rate is \(H_\Lambda=H_0\sqrt{1-\Omega_m}\), so it becomes a statement about the survey only
+after a matter share and a ruler have been supplied.
+\end{proposition}
+
+\begin{proof}
+Both formulas contain \(H_0\) and \(r_d\) only in the common factor \(c/(H_0r_d)\), which cancels in \(D_M/D_H\). At late times the
+matter term in \(E\) vanishes and \(H\to H_0\sqrt{1-\Omega_m}\).
+\end{proof}
+
+So the sentence ``the sphere predicts the galaxy distances'' is unfinished. A common choice finishes it with Planck's matter share
+\(\Omega_m=0.3153\)~\cite{planckVI} and the ruler \(r_d=147.05\) megaparsecs, which standard sound gives for Planck's
+densities~\cite{desi}. Then the sphere has \(H_0=66.79\kms\), next to Planck's own central value of \(67.4\kms\).
+
+One fact needs neither a ruler nor a matter share: whether the expansion has sped up.
+
+\begin{proposition}[Acceleration from one ratio]
+\label{prop:coast}
+In a flat universe whose expansion never sped up since redshift \(z\), \(D_M(z)/D_H(z)\ge(1+z)\ln(1+z)\). Constant speed
+gives equality.
+\end{proposition}
+
+\begin{intuition}
+The light of a far galaxy tells how fast space grew when it left and how far it has come since. If the growth never sped up, it
+was no faster on the way than at the start, and the light needed at least a certain path. A shorter path shows that the growth
+sped up. Both readings use the same ruler, so its length drops out. Sutherland proposed this test of acceleration.
+\end{intuition}
+
+\begin{proof}
+Let the scale factor be \(1\) today and \(\dot a\) its growth per unit time of observers at rest with the galaxies, so that
+\(\dot a=H(u)/(1+u)\) at redshift \(u\). If \(\dot a\) never grew, then \(H(u)/(1+u)\le H(z)/(1+z)\) for \(u\le z\), and
+\(D_M=c\int_0^z\mathrm du/H(u)\ge c(1+z)H(z)^{-1}\int_0^z\mathrm du/(1+u)=D_H(1+z)\ln(1+z)\). At constant \(\dot a\) every step is an
+equality.
+\end{proof}
+
+DESI reads both ratios at six redshifts. With the full covariance, the contrast \((1+z)\ln(1+z)D_H/r_d-D_M/r_d\) is largest at
+\(z=0.934\), \(0.929\pm0.348\), or \(2.67\) standard deviations above zero. The one-sided chance, times six for the choice among
+the redshifts, is \(0.023\). The survey favours an expansion that sped up, as a vacuum of fixed size makes it, given flatness and the usual reading of redshift~\cite{sutherland,herold}.
+
+\section{How do the errors hang together?}
+
+\begin{intuition}
+Two friends measure you with the same stretched tape. Both come out two centimetres short. That is one mistake, seen twice, and it
+should count once. If one friend comes out short and the other long, the tape cannot be blamed, and you are right to worry. The
+list of errors alone, without the note that the tape was shared, gets both cases wrong.
+\end{intuition}
+
+\begin{proposition}[Two misses]
+\label{prop:correlated}
+Let two readings have errors with correlation \(\rho\), \(|\rho|<1\), and let the prediction miss them by \(r_1\) and \(r_2\)
+standard errors. The score is
+\[
+ \chi^2=\frac{r_1^2+r_2^2-2\rho\,r_1r_2}{1-\rho^2} .
+\]
+Equal misses \(r\) give \(2r^2/(1+\rho)\), opposite misses \(2r^2/(1-\rho)\).
+\end{proposition}
+
+\begin{proof}
+The score is \(r\T C^{-1}r\) with \(C=\left(\begin{smallmatrix}1&\rho\\\rho&1\end{smallmatrix}\right)\) and
+\(C^{-1}=\frac1{1-\rho^2}\left(\begin{smallmatrix}1&-\rho\\-\rho&1\end{smallmatrix}\right)\).
+\end{proof}
+
+In the DESI survey the readings across and along the line of sight at one redshift have correlations between \(-0.35\) and
+\(-0.49\)~\cite{desi}. Their errors tend to oppose each other. The rate of the sphere is a little low, so its distances are a little long in both
+directions, and misses with equal signs count for more. With the borrowed numbers of the last section the score of its
+thirteen misses is \(66.0\). Without the correlations it would be \(48.6\). For Planck's central value the two scores are \(29.2\) and
+\(24.2\), which a true prediction exceeds \(6\) and \(30\) times in a thousand. The correlations are data too.
+
+\section{What is left free?}
+\label{sec:free}
+
+\begin{intuition}
+``Give or take'' has a price and an effect. The price is small: every number you may adjust saves you about one point of score, so
+you pay one point back. The effect can be large. If you may stretch the whole drawing, a claim about its size cannot be wrong.
+Only the claim about its shape is being tested. Two strangers who name different sizes then look equally good.
+\end{intuition}
+
+\begin{theorem}[One free factor]
+\label{thm:free-scale}
+Let \(y\) be \(n\) readings with error covariance \(C\), let \(m\) be a prediction, and let the prediction \(t\,m\) with a free
+factor \(t\) be fitted to \(y\). The best score is
+\[
+ \min_t\,(y-tm)\T C^{-1}(y-tm)=y\T C^{-1}y-\frac{(m\T C^{-1}y)^2}{m\T C^{-1}m} .
+\]
+It is the same for \(m\) and for every multiple of \(m\), whatever the data are. If the data are \(t_0m\) plus Gaussian errors, the
+best score has the \(\chi^2\) distribution with \(n-1\) degrees of freedom and the mean \(n-1\).
+\end{theorem}
+
+\begin{intuition}
+The best score measures how far the data lie from the line of all stretched copies of the drawing. Every stretched copy has the same
+line. So a free factor takes the size out of the test completely, and it uses up one of the readings to do so. Statisticians
+call this profiling out a nuisance parameter.
+\end{intuition}
+
+\begin{proof}
+Put \(\tilde y=C^{-1/2}y\) and \(\tilde m=C^{-1/2}m\). The score is \(|\tilde y-t\tilde m|^2\), whose minimum is the squared distance
+of \(\tilde y\) from the line through \(\tilde m\). This is the stated formula, and the line is the same for every multiple of
+\(m\). If \(\tilde y=t_0\tilde m+\eta\) with \(n\) independent standard normal errors, the distance is the length of \(\eta\) across
+the line, a sum of \(n-1\) squares of independent standard normal numbers.
+\end{proof}
+
+With a free ruler, any two vacuum rates with the same matter share are multiples of each other by Proposition~\ref{prop:map}. The
+sphere and Planck's value both score \(14.28\), with rulers of \(149.98\) and \(148.62\) megaparsecs. Twelve degrees of freedom
+make this an excellent score, and it says nothing about the sphere. It praises the matter share \(0.3153\), which both
+borrowed.
+
+\section{Four verdicts on one value}
+\label{sec:verdicts}
+
+\begin{intuition}
+Put the same claim through four examinations and you get four grades. No examiner made an error. They answered different questions: is
+this whole package right, is its shape right, can one part be bent until it fits, does it hold when all parts may move as far
+as other evidence allows? Only the last examiner was asked what you wanted to know.
+\end{intuition}
+
+\begin{table}[ht]
+\centering
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.31\textwidth}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.34\textwidth}@{}}
 \toprule
-Observable family & Required theory output & Required comparison object \\
+treatment & result for \(55.27\) & what was examined\\
 \midrule
-Cosmic microwave background (CMB) & $C_\ell^{TT}$, $C_\ell^{TE}$, $C_\ell^{EE}$, lensing, foreground model &
-map or band-power likelihood with covariance and nuisance model \\
-Baryon acoustic oscillations (BAO) and supernovae & $H(z)$, $D_A(z)$, luminosity distance, sound horizon &
-survey likelihood with calibration covariance \\
-Weak lensing & metric potentials, nonlinear matter power, intrinsic alignments &
-tomographic likelihood with masks and covariance \\
-Growth and redshift-space distortions (RSD) & $P_m(k,z)$ and $f\sigma_8(z)$ &
-windowed survey likelihood with cross-bin covariance \\
-Clusters & mass function, selection, observable--mass map, lensing calibration &
-count and calibration likelihood \\
-Galaxies & disk dynamics, gas and stellar nuisances, external environment &
-galaxy-level likelihood with selection and covariance \\
+matter share and ruler fixed at Planck's values & score \(66.0\) for \(13\) readings (Planck \(29.2\)) & the sphere
+together with two borrowed numbers\\
+ruler free & \(14.3\) for \(12\) (Planck \(14.3\)) & the borrowed matter share\\
+matter share free, best at \(0.3275\) & \(21.6\) for \(12\) (Planck \(17.7\)) & the sphere with a borrowed ruler\\
+matter share and ruler free, as far as the microwave sky allows & \(4.28\) standard deviations below the mean of
+\(\Omega_\Lambda h^2\) & the sphere in a standard universe\\
 \bottomrule
-\end{tabularx}
-\end{center}
+\end{tabular}
+\caption{The same value and the same thirteen galaxy distances of DESI's second release~\cite{desi}. In brackets: Planck's
+central value.}
+\label{tab:verdicts}
+\end{table}
 
-\section{Diagnostic results}
+The third row shows the price of a free number at work. Of \(13\) readings one is used up by the matter share. The limit that a true
+prediction exceeds five times in a hundred is \(21.0\) for twelve degrees of freedom and \(22.4\) for thirteen. The score \(21.6\)
+fails the correct limit and passes the one that forgets the fit.
 
-The reported CMB overlays, compressed background comparisons, and galaxy
-scaling checks are diagnostic. Their formulas or inputs are selected with knowledge of
-the comparison data, omit required covariance or nuisance structure, or lack a
-physical source map. They test numerical paths and conditional formulas and
-do not establish a cosmological prediction.
+The fourth row uses the published joint analysis of the microwave sky and the survey~\cite{desi}. It varies the matter share, the
+ruler and all other standard parameters together and keeps the sets of values that fit. The value concerns
+the product \(\Omega_\Lambda h^2\) with \(h=H_0/(100\kms)\), because \(H_\Lambda=100\sqrt{\Omega_\Lambda h^2}\kms\). The sphere
+gives \(0.3054\). The microwave sky alone gives \(0.3080\pm0.0072\), in agreement. With the galaxy distances it becomes
+\(0.3241\pm0.0043\), and the sphere is \(4.28\) standard deviations too low~\cite{sky}. Planck's central value \(0.3110\), treated as if it had
+no error, would be \(3.0\) too low. The two data sets pull against each other within the standard model too, at
+\(2.3\) standard deviations by the survey's own count~\cite{desi}.
 
-\paragraph{Conditional observer spectra.}
-The observer-spectrum calculation propagates a supplied primordial
-amplitude and shape through a supplied cosmological background and standard
-temperature/polarization transfer. A conditional sky realization adds
-cosmic-variance sampling around that mean; it does not select the mean's
-inputs. Agreement with a measurement-calibrated reference curve, including
-equality when identical source and transfer inputs are used, verifies a
-numerical interface and cannot be counted as independent source evidence.
-Residual root mean squares formed from marginal band-power errors omit
-inter-bin covariance and nuisance parameters; they are not a likelihood,
-probability of the theory, or independent fit significance.
+The fourth treatment is the one to quote. The sphere fixes one number, so every other number has to move as freely as the
+evidence lets it move, and no more. Its assumptions are visible: a flat universe, a vacuum that stays constant and standard sound in
+the early universe. If they hold, the vacuum rate of the level 202 sphere is in strong tension with the data.
 
-\paragraph{Temperature and polarization peak check.}
-We propagate two scalar tilts, $n_s=0.9660215$ from the conditional repair
-branch and $0.9649$ for the control, through the same adiabatic CAMB
-transfer with $A_s=2.1\times10^{-9}$ and a common Planck-calibrated
-background. We sample the lensed spectra at the effective multipoles of
-the Planck 2018 binned measurements. For each of the first five positive
-maxima of the control, and separately its first five negative TE minima,
-we compare the extremum of each curve within 60 multipoles of that bin.
-Both calculations place five TT maxima and all ten TE extrema in the
-measured bins. Four EE maxima coincide. The third lies at $\ell=675$ in
-both calculations and at $705$ in the data, rounded to the nearest integer.
-For the repair tilt, the heights of TT peaks two through five relative to
-peak one exceed the measured ratios by 1.51, 1.53, 2.03 and 2.38 percent.
-The corresponding EE ratios differ by $-1.19$, $-3.63$, $-3.71$ and
-$-6.93$ percent. The fourth positive TE crest is weak, with observed
-$D_\ell=3.70\pm2.49\,\mu\mathrm{K}^2$ and calculated
-$6.49\,\mu\mathrm{K}^2$. These retrospective bin-centre comparisons use
-a supplied primordial normalization and temporal mode. A likelihood for
-the measured sky requires the instrument windows, covariance and nuisance
-model. The peak measurements and marginal errors are from the
-\href{https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/}{Planck public release}.
+\paragraph{The same data twice.} Distance ratios of this survey also helped to choose the level (Section~\ref{sec:input}), but
+only within a factor of two. The comparison here asks for percents, so the second use is named and leaves room for failure.
 
-\paragraph{Fixed templates on the Planck spectra.}
-The same transfer with the conditional tilt \(0.9660214956\) and with
-\(0.9649\) gives fixed joint scores \(445.19490\) and \(445.05949\) on the
-155 binned Planck 2018 values each of TT, TE and EE between \(\ell=100\)
-and \(1494\). Under any linear combination of these 465 bins with their
-published covariance the two templates differ by at most \(0.30\) noise
-standard deviations, so the Planck spectra do not separate them. In the TE
-band \(120\le\ell\le170\) the measurement \(-44.733\pm1.311\
-\mu\mathrm{K}^2\) compares with \(-44.241\) and \(-44.163\) for the two
-templates. These are sensitivity diagnostics of fixed curves with borrowed
-transfer~\cite{ophatlas}.
-
-\section{Comparisons with measured cosmological parameters}
+\section{The ledger}
 \label{sec:ledger}
 
-Table~\ref{tab:ledger} compares each model quantity with the cited
-measurement. The signed difference is the model value minus the measured
-central value, divided by the quoted standard deviation. Every measurement
-in the table is seen data for its comparison. The accompanying
-calculation and independent verifier use the same inputs and conventions.
+\begin{intuition}
+A shop writes every sale and every refund into one book, in ink. Whoever audits it later sees the bad days next to the good
+ones and can add up the columns himself. A theory that meets data needs the same book. Each line names a number, the data, the
+distance between them, and what had to be put in to compute the number. Blind analysis and pre-registration serve the same
+end.
+\end{intuition}
 
-\clearpage
-\begin{table}[!htbp]
-\centering\small
-\setlength{\tabcolsep}{4pt}
-\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}p{0.16\textwidth}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{0.17\textwidth}@{}}
+Table~\ref{tab:ledger} lists every number of the level 202 sphere that has been compared with public data, with the answer to the
+first question on each line. The distance is the value of the sphere minus the measured value, in units of the quoted standard
+deviation. For the pair \((w_0,w_a)\), which describes how the vacuum would change with time, it is the Gaussian distance in the
+plane of both numbers, read from the official chains of the survey~\cite{desi}.
+
+\begin{table}[ht]
+\centering
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.10\textwidth}>{\raggedright\arraybackslash}p{0.11\textwidth}%
+>{\raggedright\arraybackslash}p{0.40\textwidth}>{\raggedright\arraybackslash}p{0.10\textwidth}%
+>{\raggedright\arraybackslash}p{0.17\textwidth}@{}}
 \toprule
-Quantity & Value & Public measurement and distance & Class \\
+quantity & sphere & measured & distance & put in\\
 \midrule
-\(n_s\) & \(1-P_\star/48=0.96602\) &
-Planck 2018 \(0.9649\pm0.0042\) (\(+0.27\sigma\)); SPT-3G with Planck
-\(0.9636\pm0.0035\) (\(+0.69\sigma\)); SPT, Planck and ACT
-\(0.9684\pm0.0030\) (\(-0.79\sigma\)); ACT DR6 with Planck
-\(0.9709\pm0.0038\) (\(-1.28\sigma\)); with lensing and DESI 2024 (DR1)
-BAO \(0.9743\pm0.0034\): lower \(0.612\) percent posterior position in the
-official chains (Gaussian summary \(-2.43\sigma\)) &
-declared-density value at the calibrated cell area \\
-\(\mathrm dn_s/\mathrm d\ln k\) & \(0\) &
-Planck 2018 \(-0.0045\pm0.0067\) (\(+0.67\sigma\)); ACT DR6 with Planck,
-lensing and BAO \(0.0062\pm0.0052\) (\(-1.19\sigma\)) &
-conditional theorem; discriminates only against running of order \(10^{-2}\) \\
-\(r\) & \(0\) &
-BICEP/Keck 2018 \(r_{0.05}<0.036\); the fourth Planck release with BK18 and BAO
-\(r<0.032\); consistent &
-requires zero tensor initial data and forcing; tests specified alternatives \\
-\(\beta_{\rm iso}\) & \(0\) &
-Planck 2018 uncorrelated CDI \(100\beta_{\rm iso}<3.5,\ 3.8,\ 3.9\) at the
-three reference scales; consistent &
-shared baseline \\
-\(f_{\rm NL}\) & \(0\) at the source &
-Planck 2018 local \(-0.9\pm5.1\) (\(+0.18\sigma\)), equilateral
-\(-26\pm47\), orthogonal \(-38\pm24\) &
-shared baseline \\
-\(\Omega_K\) & \(0\) &
-Planck 2018 with lensing \(-0.0106\pm0.0065\) (\(+1.63\sigma\)); with BAO
-\(0.0007\pm0.0019\) (\(-0.37\sigma\)); DESI DR2 with CMB
-\(0.0023\pm0.0011\) (\(-2.09\sigma\)) &
-shared baseline \\
-\((w_0,w_a)\) & \((-1,0)\) &
-DESI DR2 BAO with CMB \(2.61\sigma\); with Pantheon+ \(2.60\sigma\); with
-Union3 \(3.38\sigma\); with DESY5 \(3.93\sigma\) (Gaussian moment
-diagnostic of the official chains) &
-conditional theorem; tension \\
-\(\Lambda\ell_P^2\) & \(2.79729\times10^{-122}\) &
-Level 202 lies \(1.68\) percent below the Planck central amplitude.
-DESI DR2 BAO+CMB gives \((2.968\pm0.040)\times10^{-122}\), placing the
-prediction \(4.28\) posterior standard deviations below the mean. &
-pinned design; BAO distances and stellar ages pinned the integer (fit
-class for those data); tension with BAO+CMB \\
-\(H_0\) & \(66.79\) &
-In \(\mathrm{km\,s^{-1}\,Mpc^{-1}}\): Planck 2018 \(67.4\pm0.5\) (\(-1.2\sigma\)); SH0ES distance ladder
-\(73.04\pm1.04\) (\(-6.0\sigma\)) &
-pinned design with the imported Planck matter fraction \(0.3153\); tension
-with the ladder \\
-\(a_0\) & no source-derived value &
-Registered readings \(1.1847\) and \(1.1790\times10^{-10}\,\mathrm{m\,s^{-2}}\).
-SPARC calibration \(1.161\times10^{-10}\,\mathrm{m\,s^{-2}}\) at
-mass-to-light \(0.5\). At level 202,
-\(a_{\rm dS}=cH_\Lambda=5.3696\times10^{-10}\,\mathrm{m\,s^{-2}}\) gives
-ratios \(0.2162\) (SPARC full fit) and \(0.2206\), \(0.2196\) (registered readings);
-no theorem fixes the ratio &
-fitted comparison value \\
+\(\Lambda\ \mathrm{(m^{-2})}\) & \(1.0708\times10^{-52}\) & Planck central value~\cite{planckVI} & \(1.7\%\) below & level, cell area\\
+\(\Omega_\Lambda h^2\) & \(0.3054\) & microwave sky alone, \(0.3080\pm0.0072\) & \(0.3\) below & the same\\
+ & & with DESI, \(0.3241\pm0.0043\)~\cite{desi} & \(4.3\) below & the same\\
+\(H_0\)\newline{\footnotesize km/s/Mpc} & \(66.79\) & Planck, \(67.4\pm0.5\) & \(1.2\) below & and the matter share \(0.3153\)\\
+ & & distance ladder, \(73.04\pm1.04\)~\cite{riess} & \(6.0\) below & the same\\
+\((w_0,w_a)\) & \((-1,0)\) & DESI with the microwave sky and Pantheon+, Union3, DES-Y5 supernovae & \(2.60\), \(3.38\),~\(3.93\) &
+a fixed screen, Friedmann's law\\
+\(n_s\) & \(0.96602\) & Planck, \(0.9649\pm0.0042\) & \(+0.3\) & a loss of \(P/48\) per step of scale\\
+ & & SPT-3G with Planck, \(0.9636\pm0.0035\)~\cite{spt} & \(+0.7\) & the same\\
+ & & ACT DR6 with Planck, \(0.9709\pm0.0038\)~\cite{act} & \(-1.3\) & the same\\
+ & & the same with lensing and DESI DR1, \(0.9743\pm0.0034\)~\cite{act} & \(-2.4\) & the same\\
+\(\mathrm dn_s/\mathrm d\ln k\) & \(0\) & Planck, \(-0.0045\pm0.0067\); ACT combination, \(0.0062\pm0.0052\)~\cite{actext} & \(+0.7\), \(-1.2\) &
+the same\\
+\(r\) & \(0\) & BICEP/Keck, below \(0.036\) at \(95\%\)~\cite{bk18} & below the bound & no gravitational waves at the start\\
 \bottomrule
-\end{tabularx}
-\caption{Rows of the cosmology postdiction ledger, with the level-202
-amplitude and rate comparisons of the vacuum companion. Distances are theory
-minus measurement in units of the quoted standard deviation; bounds are
-consistent when the value lies below the bound. All data are seen. SPARC
-values are ineligible for scoring the registered acceleration readings.}
+\end{tabular}
+\caption{Ledger of the level 202 sphere. All data were public before the numbers were computed. ACT: Atacama Cosmology Telescope; SPT: South Pole Telescope; DES-Y5: Dark Energy Survey, year 5; DR: data release; BICEP: Background Imaging of Cosmic Extragalactic Polarization.}
 \label{tab:ledger}
 \end{table}
-\clearpage
 
-Agreement has to be attributed to the tested model. Zero source
-isocurvature and Gaussian source cumulants are shared with standard
-adiabatic models; \((w_0,w_a)=(-1,0)\) is the \(\Lambda\)CDM point.
-The tensor-zero branch additionally assumes zero initial tensor amplitude
-and velocity and no forcing. Its compatibility with a finite upper bound
-does not establish exact zero or exclude all slow-roll models. The
-running-zero branch discriminates only alternatives resolvable by the data.
+The four questions sort the lines. The vacuum density and the vacuum rate belong to the level and the cell area alone; the
+fourth treatment of Section~\ref{sec:verdicts} is their test. The present rate \(H_0\)
+also borrows Planck's matter share, so its distance of \(6.0\) from the ladder blames the sphere for a borrowed number too: at the sphere's rate the ladder value needs a matter share of \(0.427\). A constant vacuum is
+standard too, so its distances of \(2.6\) to \(3.9\) count against OPH and agreement would count for neither theory. The
+slope \(n_s=1-P/48\) adds a supplied loss rate per step of scale~\cite{ophInflation}. The zeros of the running and of \(r\)
+are those of the simplest models and decide little.
 
-The tilt uses a declared full-collar generator density \(P_\star/24\),
-evaluated at the calibrated cell area \(P_\star=1.6309682414\).
-The density is a declared input. In the ACT DR6, Planck, lensing and DESI joint
-chains, \(0.612\) percent of posterior mass lies below \(0.96602\),
-versus approximately \(0.74\) percent in a Gaussian approximation; the
-diagnostic \(0.96484\) branch lies at \(0.200\) percent~\cite{act2025,ophpublicdata}.
-These are posterior positions conditional on the fitted baseline, not
-probabilities of OPH or likelihood ratios.
+The two registered lines, a constant vacuum for DESI's third release and \(n_s=0.966021\) for the Simons Observatory, are
+time-stamped in a Bitcoin block. A band for
+\(\Lambda\ell_{\mathrm P}^2\) registered earlier, \(2.84618\) to \(2.84878\times10^{-122}\), misses the sphere's
+\(2.797\times10^{-122}\); the two are scored separately.
 
-The fixed-screen point \((w_0,w_a)=(-1,0)\) has a \(2.6\) to \(3.9\sigma\)
-Gaussian-moment distance in the stated DESI combinations. These
-comparisons concern the equation of state. The prospective comparison
-contracts remain defined by their original registered protocols~\cite{ophladder}.
-A posterior on \(w\) uses the continuity relation under its specified background.
-Inferring the source's screen work requires a physical pressure and volume
-comparison on that source~\cite{ophobservers}.
+\section{Relation to established work}
 
-The pinned level-202 design predicts
-\(\Lambda\ell_P^2=2.7972892117\times10^{-122}\) from the area of the screen
-as the observers' horizon and the calibrated cell area. The band of the
-vacuum rate from BAO distances and stellar ages admits only level 202 on
-the integer grid; it pinned the integer, so those data are no test of it.
-Three comparisons with the thirteen DESI DR2 BAO readings use their full
-covariance and differ in ruler and matter input. With the Planck matter
-fraction \(0.3153\) fixed and DESI's fiducial ruler \(r_d=147.05\) Mpc, the
-level-202 rate gives \(\chi^2=66.01\) against \(29.23\) for Planck flat
-\(\Lambda\)CDM with the same ruler, and \(65.73\) against \(29.42\) with the
-improved Lyman-\(\alpha\) pair at \(z=2.33\). One free product \(H_0r_d\)
-gives both shapes \(14.28\) (\(15.65\)), and fitting the matter share and
-\(H_0r_d\) together gives \(10.27\) (\(12.69\)) for flat \(\Lambda\)CDM.
-With DESI's fiducial ruler and the matter fraction fitted at fixed
-\(\Lambda_{202}\), the level-202 background gives \(\chi^2=21.59\) at
-\(\Omega_m=0.3275\), inside the Gaussian 95\% ellipsoid threshold of
-\(22.36\); with the overlapping improved Lyman-\(\alpha\) analysis the whole
-curve lies outside it. Each comparison inserts the level-202
-rate into the standard distance conversion with a borrowed ruler, and the
-level, area, ruler and matter ancestry enter it~\cite{ophvacuum}.
+\begin{intuition}
+The instruments, the data and the statistics are the work of others. This paper adds a way of reading one theory's numbers
+against them that keeps the theory's own numbers apart from the borrowed ones.
+\end{intuition}
 
-The six DR2 redshifts with paired angular and line-of-sight readings
-also test the sign of acceleration. A flat expanding FLRW history
-with no acceleration requires $D_M/D_H\ge(1+z)\log(1+z)$, by integrating
-the nondecreasing $H(z)/(1+z)$ along the light path. At $z=0.934$ the
-positive linear contrast between the coasting bound times $D_H/r_d$
-and the measured $D_M/r_d$ is $0.929\pm0.348$. A one-sided Gaussian
-test with a six-bin union bound gives $p\le0.02259$ for this family.
-This comparison uses the standard spectral redshift and a common
-comoving acoustic feature. It is compatible with an accelerating
-flat $\Lambda$CDM history.
-\href{https://arxiv.org/abs/2610.40785}{Related directional and isotropic acceleration tests.}
+The readings, covariances and chains are those of Planck~\cite{planckVI}, DESI~\cite{desi}, ACT~\cite{act,actext},
+SPT-3G~\cite{spt}, BICEP/Keck~\cite{bk18} and the SH0ES team (Supernovae and \(H_0\)
+for the Equation of State)~\cite{riess}, used unchanged. Their standard fits vary the six numbers of flat
+\(\Lambda\)CDM, a cosmological constant with cold dark matter, together, \(\Lambda\) among them; the fourth treatment of Section~\ref{sec:verdicts} reads such a fit at one fixed
+value, which is what a theory that fixes \(\Lambda\) needs. Why a finite screen fixes \(\Lambda\), and how
+this relates to the proposals of Banks, of Bousso and of holographic dark energy, is the subject of~\cite{ophVacuum}.
+Proposition~\ref{prop:ladder} is the look-elsewhere effect~\cite{grossvitells} for a ladder of candidates,
+Theorem~\ref{thm:free-scale} the profile of a linear nuisance parameter, and Proposition~\ref{prop:coast} Sutherland's
+test~\cite{sutherland}, read on DESI's second release as in~\cite{herold}. Registering numbers before the data follows blind
+analysis, which fixes the method while the result is hidden~\cite{kleinroodman}, and pre-registration, which fixes hypothesis and
+analysis before the data exist~\cite{nosek}. OPH adds the line of the ledger that names what was put in, so that a reader can tell
+a test from an input after the fact.
 
-On a flat dust-plus-constant-vacuum branch, dividing the radial BAO
-distances at $z=0.51$ and $2.33$ fixes the shape with no absolute sound
-ruler. Their central values, together with the Level 202 horizon rate,
-predict $77.70$, $91.17$ and $106.12$~km\,s$^{-1}$\,Mpc$^{-1}$ through
-the three galaxy clock windows. Their measured rates are $88.48$,
-$119.45$ and $108.28$. Conversely, their mean and the acoustic ratio
-give $H_\Lambda=63.55$ in these units, with a conservative 95\% interval
-of $39.03$--$90.97$. The bound allows dependence between the two surveys.
-Both the conditional screen rate and the Planck benchmark lie inside.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/level202_screen/BAO_LCDM.md}{Likelihood inputs, confidence construction and controls.}
+\section{What is proved, and what remains}
 
-Independent geometric distances can test the chosen integer. Each level
-halves $H_\Lambda$ on the fixed area calibration. Transforming 500,000
-paired $(H_0,\Omega_m)$ draws from the TDCOSMO lens-only analysis by
-$H_\Lambda=H_0\sqrt{1-\Omega_m}$ gives a median of $64.49$ and a central
-95\% interval of $48.64$--$78.73$~km\,s$^{-1}$\,Mpc$^{-1}$.
-Only level 202 lies inside. This analysis uses the collaboration's
-uniform $0.05$--$0.5$ matter prior. Adding Pantheon+ gives
-$52.94$--$65.48$ from the same lenses. A separate maser distance scale and
-the Pantheon+ shape give $53.13$--$67.77$ in a conservative Gaussian-summary
-95\% enclosure. The local distance network with the same shape gives
-$56.70$--$63.30$, which excludes the predicted $55.27$. The latter
-requires $\Omega_m=0.43459$ at the network's central $H_0$, compared
-with the supernova result $0.334\pm0.018$. These projections retain the
-stated flat dust-plus-constant-vacuum background. The checks reuse
-some observations and are considered individually.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/code/cosmology/level202_screen/LEVEL_CHECKS.md}{Posterior samples, sources and conditional level tests.}
+\begin{intuition}
+Four short answers, written down before anyone looks at the result, turn ``it fits'' into a sentence that a stranger can check.
+They keep a theory from being blamed for numbers it borrowed, and from being praised for them.
+\end{intuition}
 
-\section{No-data-use boundary}
+Here the four lines read as follows. Put in: the cell area, located with the electromagnetic coupling, and the level, recovered
+within a factor of two from distance ratios and stellar ages. Measured: thirteen distance ratios and the microwave sky. Errors: the
+full table of correlations. Free: the matter share, the ruler and the other standard parameters, within the limits of the
+microwave data. With these lines the verdict is unique and repeatable. The slope of the first ripples is compared under the same
+rules in~\cite{ophInflation}, the microwave cross-power in~\cite{ophCMB}.
 
-A source-derived calculation must expose its dependency graph. The source side
-may use mathematical constants, declared OPH finite artifacts, and explicitly
-imported physical inputs. It may not use the observed quantity being claimed as
-an output, a fit to that quantity, or a proxy calibrated from the same dataset.
+The remaining link is a matter share and a ruler that follow from the same sphere as the vacuum rate. Then the fourth line is empty, and
+all four verdicts become one.
 
-This provenance rule is enforced through the declared dependency graph and
-data-use classification.
+\section*{Where to check each step}
 
-\section{Theorem scope}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.45\textwidth}>{\raggedright\arraybackslash}p{0.11\textwidth}>{\raggedright\arraybackslash}p{0.37\textwidth}@{}}
+\toprule
+step & kind & source\\
+\midrule
+the propositions and the theorem & proved & this paper\\
+the constant vacuum and the slope & registered &
+\href{\ophrepo/evidence/custody/falsification/frozen_targets/fz13_2026-10-04/target.md}{vacuum},
+\href{\ophrepo/evidence/custody/falsification/frozen_targets/fz15_2026-10-04/target.md}{slope}\\
+cell area, level and rate of the sphere & supplied & \href{\ophrepo/model/cosmology.py}{calculation}, \cite{ophVacuum}\\
+the band of the level; the acceleration test & measured & \coderef{cosmology/level202_screen/ruler_free_vacuum.py}{ratios
+and stellar ages}\\
+Table~\ref{tab:verdicts}, rows 1, 2 and 4; row 3 & measured & \coderef{cosmology/public_sky/compare.py}{published samples};
+\coderef{cosmology/level202_screen/fixed_vacuum_bao.py}{free matter}\\
+the scores \(48.6\) and \(24.2\) & computed & row 1, correlations set to zero\\
+every line of Table~\ref{tab:ledger} & measured & \coderef{cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py}{ledger
+and check}; \coderef{cosmology/public_sky/compare.py}{vacuum}\\
+\bottomrule
+\end{tabular}
+\end{center}
 
-Observers whose horizon is the level-202 screen would find a constant
-vacuum term with \(w=-1\), the amplitude and present rate of
-Table~\ref{tab:ledger}, and the tilt and the zero-running, zero-tensor and
-zero-isocurvature values of the same table. The screen-spectrum and
-radial-lift theorems hold on their stated hypotheses: one-shell inversion
-is nonunique, physical source dilation and radial cross-covariance
-tomography each give a unique lift, and one calibrated band follows from
-same-source covariance readouts by a row-span certificate. The comparisons
-of this paper are diagnostics and carry no falsification verdict. The
-remaining link is the source-derived joint likelihood: one finite source
-whose stress, Boltzmann transfer and radial observation map run on the
-same process, compared with the data under the contracts above.
+\renewcommand{\Needspace}[1]{}
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
+\small\raggedright
 
-\begin{thebibliography}{99}
+\bibitem{planckVI} Planck Collaboration, \emph{Planck 2018 results. VI. Cosmological parameters}, Astron. Astrophys. 641 (2020) A6.
+\url{https://arxiv.org/abs/1807.06209}.
 
-\bibitem{ophvacuum}
-B.~M\"uller, \emph{Observer Patch Holography Cosmological Vacuum and Structure Formation}.
+\bibitem{desi} DESI Collaboration, \emph{DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological
+constraints}, Phys. Rev. D 112 (2025) 083515. \url{https://arxiv.org/abs/2503.14738}.
+
+\bibitem{riess} A.~G. Riess et al., \emph{A comprehensive measurement of the local value of the Hubble constant with
+\(1\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\) uncertainty from the Hubble Space Telescope and the SH0ES team}, Astrophys. J. Lett. 934
+(2022) L7. \url{https://arxiv.org/abs/2112.04510}.
+
+\bibitem{act} T.~Louis et al. (ACT), \emph{The Atacama Cosmology Telescope: DR6 power spectra, likelihoods and
+\(\Lambda\)CDM parameters}, JCAP 11 (2025) 062. \url{https://arxiv.org/abs/2503.14452}.
+
+\bibitem{actext} E.~Calabrese et al. (ACT), \emph{The Atacama Cosmology Telescope: DR6 constraints on extended cosmological
+models}, JCAP 11 (2025) 063. \url{https://arxiv.org/abs/2503.14454}.
+
+\bibitem{spt} E.~Camphuis et al. (SPT-3G), \emph{SPT-3G D{}1: CMB temperature and polarization power spectra and
+cosmology from 2019 and 2020 observations of the SPT-3G main field}, Phys. Rev. D 113 (2026) 083504. \url{https://arxiv.org/abs/2506.20707}.
+
+\bibitem{bk18} BICEP/Keck Collaboration, \emph{Improved constraints on primordial gravitational waves using Planck, WMAP, and
+BICEP/Keck observations through the 2018 observing season}, Phys. Rev. Lett. 127 (2021) 151301.
+\url{https://arxiv.org/abs/2110.00483}.
+
+\bibitem{sutherland} W.~Sutherland, \emph{A cosmic speed-trap: a gravity-independent test of cosmic acceleration using
+baryon acoustic oscillations}, Mon. Not. R. Astron. Soc. 420 (2012) 3026. \url{https://arxiv.org/abs/1105.3838}.
+
+\bibitem{herold} L.~Herold, G.~E. Addison and A.~G. Riess, \emph{Model-independent and reconstruction-free evidence for cosmic
+acceleration from DESI baryon acoustic oscillations}. \url{https://arxiv.org/abs/2610.40785}.
+
+\bibitem{grossvitells} E.~Gross and O.~Vitells, \emph{Trial factors for the look elsewhere effect in high energy physics}, Eur.
+Phys. J. C 70 (2010) 525--530. \url{https://arxiv.org/abs/1005.1891}.
+
+\bibitem{kleinroodman} J.~R. Klein and A.~Roodman, \emph{Blind analysis in nuclear and particle physics}, Annu. Rev. Nucl.
+Part. Sci. 55 (2005) 141--163.
+
+\bibitem{nosek} B.~A. Nosek, C.~R. Ebersole, A.~C. DeHaven and D.~T. Mellor, \emph{The preregistration revolution}, Proc. Natl.
+Acad. Sci. USA 115 (2018) 2600--2606.
+
+\bibitem{sky} FloatingPragma (2026). \emph{Two conditional predictions against public sky data}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/public_sky}.
+
+\bibitem{ophVacuum} B.~M\"uller (2026). \emph{The Cosmological Vacuum of a Fixed Screen}.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}.
 
-\bibitem{ophcmb}
-B.~M\"uller, \emph{Finite-Source Cosmology from Observer Patch Holography:
-Source, Transfer, and Likelihood Boundaries}.
+\bibitem{ophInflation} B.~M\"uller (2026). \emph{Can Shared Records Explain the Early Sky? A test of synchronization without an inflaton}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf}.
+
+\bibitem{ophCMB} B.~M\"uller (2026). \emph{Finite-Source Cosmology from Observer Patch Holography: Paired records and the signed microwave sky}.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmology_finite_source_cmb_program.pdf}.
-\bibitem{ophEinstein}
-B.~M\"uller et al., \emph{Recovering Observer Spacetime and Einstein
-Dynamics from Overlap Consistency}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}.
-
-\bibitem{act2025}
-T.~Louis et al. (2025). The Atacama Cosmology Telescope: DR6 power spectra,
-likelihoods and \(\Lambda\)CDM parameters. arXiv:2503.14452.
-\url{https://arxiv.org/abs/2503.14452}.
-
-\bibitem{ophpublicdata}
-FloatingPragma (2026). Cosmology postdiction ledger: conditional values
-against public measurements, with an independent verifier.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/postdiction_ledger}.
-
-\bibitem{ophladder}
-FloatingPragma (2026). Frozen prediction register.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/claims/frozen_prediction_register.json}.
-
-\bibitem{ophobservers}
-B.~M\"uller et al., \emph{Observers Are All You Need}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/observers_are_all_you_need.pdf}.
-
-\bibitem{ophmodel}
-B.~M\"uller, M.~Poneder, J.~Kim and D.~A.~Friedman (2026). \emph{An Executable
-Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed
-Journals and What Observers Measure}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}.
-
-\bibitem{ophatlas}
-FloatingPragma (2026). \emph{The reciprocal seam law: specification,
-archived runs and observer records}. Public run register
-\url{https://floatingpragma.ai/experiments/lss202-data.html} and model folder
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5}.
-
-\bibitem{ophcollider}
-FloatingPragma (2026). \emph{The Large Defect Collider}, the simulator of the
-executable model. \url{https://github.com/muellerberndt/large-defect-collider}
-and \url{https://ldc.floatingpragma.ai/}.
 
 \end{thebibliography}
 

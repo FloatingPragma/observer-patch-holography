@@ -7,6 +7,7 @@
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{booktabs,array}
 \usepackage{xcolor}
+\usepackage{framed}
 \usepackage{hyperref}
 \usepackage{xurl}
 \usepackage{microtype}
@@ -27,12 +28,12 @@
 
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 
 \newcommand{\C}{\mathbb C}
 \newcommand{\R}{\mathbb R}
-\newcommand{\one}{\mathbf 1}
 \newcommand{\Tr}{\operatorname{Tr}}
 
 \title{\textbf{The Positive-Chamber Koide Identity\\
@@ -43,6 +44,11 @@ for Icosahedral Face Circulants}}
 \date{\OPHPaperReleaseDate}
 
 \input{../paper/tex_fragments/figures/FIGURE_STYLE.tex}
+\input{../paper/tex_fragments/LEAN_STYLE.tex}
+% Keep an intuition box on one page.
+\makeatletter
+\AddToHook{env/intuition/before}{\if@nobreak\else\Needspace{8\baselineskip}\fi}
+\makeatother
 \begin{document}
 \maketitle
 \OPHPaperReleaseBanner
@@ -52,323 +58,579 @@ for Icosahedral Face Circulants}}
 \end{center}
 
 \begin{abstract}
-The executable model of Observer Patch Holography builds its screen from
-icosahedral cells. The rotations that fix one face of an icosahedron cycle
-its three corners, so every Hermitian response that respects them is a
-circulant matrix \(C=aI+bR+\overline bR^2\). We prove a short identity for
-these matrices. When the three eigenvalues \(\lambda_k\) are nonnegative,
-the Koide quotient of the squared spectrum is
-\[
-Q=\frac{\sum_k\lambda_k^2}{\bigl(\sum_k\lambda_k\bigr)^2}
- =\frac13+\frac23\left(\frac{|b|}{a}\right)^2 .
-\]
-The value \(2/3\) therefore means exactly the balance \(|b|/a=1/\sqrt2\).
-The phase \(\delta\) of \(b\) moves the spectrum and leaves \(Q\)
-unchanged, and at balance the eigenvalues stay nonnegative for
-\(|\delta|\le\pi/12\) modulo \(2\pi/3\). A six-dimensional event algebra,
-conditioned on one declared event, produces the balance exactly, and the
-balance comes from the event treating its two blocks unequally. A leftover
-threefold or fivefold rotation forces two equal eigenvalues, while a
-twofold rotation leaves room for three distinct ones. The algebraic core is
-checked in Lean~4.
+Three corners of a triangle answer to one another, and the answer stays the same when the corners are cycled. We show that
+the three characteristic numbers of any such response are the shadows of a turning equilateral triangle on a line. Turning
+the triangle moves the shadows and changes neither their sum nor the sum of their squares. The quotient that Koide wrote
+down, the sum of squares divided by the square of the sum, therefore depends on one ratio only: the size of the uneven part
+of the response compared with its even part. It equals \(2/3\) exactly when the two parts are equally large. We prove this
+identity, find every case in which the three numbers are nonnegative, and show that the quotient then takes every value from
+\(1/3\) to \(1\). Two further results say where a value could come from. Under declared premises, a uniform state
+conditioned on one event gives the even and the uneven part equal weight and returns exactly \(2/3\). A leftover rotation of order three or five
+forces two equal numbers, and leftover half-turns leave every triple possible. The algebra is checked in Lean~4.
 \end{abstract}
 
-\noindent\textbf{Keywords:} Koide relation, circulant matrices, cyclic
-symmetry, icosahedral symmetry, finite event algebra, GNS representation
+\section{The argument in one page}
 
+\paragraph{The puzzle.} Koide formed a quotient of three positive numbers, their sum divided by the square of the sum of
+their square roots, and observed the value \(2/3\)~\cite{koide1982}. Two features invite the word coincidence. A clean
+fraction appears where three unrelated numbers would give an arbitrary one, and triples that look nothing alike give the
+same value. Both features come from treating the three numbers as separate quantities that happen to stand side by side.
+Read them instead as the three characteristic numbers of one response that respects a cyclic turn of three corners. The
+quotient then measures a single ratio of that response, and \(2/3\) is the point at which its even and its uneven part are
+equally large. The identity says this and no more. It fixes neither the ratio nor the turning angle, and it says nothing
+about where a particular triple comes from. The steps below prove the identity and then ask what could produce the balance.
 
-\section{The face-corner carrier}
+\begin{intuition}
+Different triples with the same quotient look like chance as long as each number counts on its own. Count them instead as
+three readings of one response that treats the corners alike. Hold an equilateral triangle above a table and let a lamp throw
+the shadows of its corners onto a ruler. When the triangle turns, the shadows wander and keep their balance point. When one
+shadow runs far out, the other two close in by just the right amount, so the spread stays as well. A quantity built from the
+balance point and the spread cannot notice the turn. Proposition~\ref{prop:circulant} and Theorem~\ref{thm:koide} make the
+picture exact, and the step that removes the angle is the Lean declaration
+\leanref{ObserverPatchHolography/KoideCirculant}{koide\_quotient\_phase\_independent}: proved.
+\end{intuition}
 
-Koide's invariant~\cite{koide1983} is the quotient of the sum of three
-positive numbers by the square of the sum of their square roots. The
-construction below identifies the exact condition that the value \(2/3\)
-imposes on a cyclic Hermitian response.
+\begin{enumerate}
+\item A response of three corners that respects the cyclic turn is a circulant matrix. It has one real number \(a\) and one
+complex number \(b=\rho e^{i\delta}\), and every triple of real numbers is the spectrum of such a matrix
+(Proposition~\ref{prop:circulant}). \tagProved
+\item Its three eigenvalues are \(\lambda_k=a+2\rho\cos(\delta+2\pi k/3)\). Their sum is \(3a\) and the sum of their squares
+is \(3a^2+6\rho^2\). The angle has gone. \tagLean
+\item For nonnegative eigenvalues Koide's quotient is \(Q=\frac13+\frac23(\rho/a)^2\), and \(Q=\frac23\) means
+\(\rho/a=1/\sqrt2\) (Theorem~\ref{thm:koide}). \tagLean
+\item The eigenvalues are nonnegative in exactly the region of Figure~\ref{fig:chamber}. Inside it \(Q\) takes every value
+from \(\frac13\) to \(1\) (Theorem~\ref{thm:chamber}). \tagProved
+\item Read as square roots of the weights of its three modes, the response has \(Q=1/(3p_0)\), with \(p_0\) the weight of
+the even mode. Under declared premises that this paper does not derive, a uniform state conditioned on one event has
+\(p_0=\frac12\) and so \(Q=\frac23\) (Theorem~\ref{thm:gns}). \tagConditional
+\item A leftover rotation of order three or five forces two equal eigenvalues, and leftover half-turns allow every triple
+(Proposition~\ref{prop:residual}). Symmetry alone fixes neither \(\rho/a\) nor \(\delta\). \tagProved
+\end{enumerate}
 
-Let \(G=A_5\), the alternating group on five letters, act by proper rotations
-on the icosahedron. The twenty outward
-oriented faces form the transitive orbit \(G/C_3\). The stabilizer of one face
-cyclically permutes its three corners, so every face carries a local copy of
-the regular \(C_3\) representation. If \(R\) denotes the cyclic shift, then
-\[
-R^3=I,\qquad R^\dagger=R^2.
-\]
-The commutant of this regular action is the three-dimensional circulant
-algebra
-\[
-\{x_0I+x_1R+x_2R^2:x_j\in\C\}.
-\]
-Hermiticity restricts a response to
-\begin{equation}
-C=aI+bR+\overline bR^2,\qquad a\in\R,\quad b\in\C.
-\label{eq:circulant}
-\end{equation}
-Write \(b=\rho e^{i\delta}\), with \(\rho=|b|\geq0\). Fourier
-diagonalization gives
-\begin{equation}
-\lambda_k=a+2\rho\cos\left(\delta+\frac{2\pi k}{3}\right),
-\qquad k=0,1,2.
-\label{eq:eigenvalues}
-\end{equation}
-The unordered spectrum is independent of the chosen face representative.
-This is a local bundle statement. The sixty face-corner flags form the
-regular \(A_5\) torsor; the geometry alone supplies no canonical global
-three-dimensional physical family space.
-
-\section{The positive-chamber identity}
-
-\begin{theorem}[Positive-chamber Koide identity]
-\label{thm:koide}
-Let \(C\) be the Hermitian circulant in
-Eq.~\eqref{eq:circulant}, with \(a>0\). Suppose its three eigenvalues in
-Eq.~\eqref{eq:eigenvalues} are nonnegative and, for one \(s>0\),
-\[
-\sqrt{w_k}=\sqrt{s}\lambda_k.
-\]
-Then
-\begin{equation}
-Q:=\frac{\sum_{k=0}^2w_k}
-{\left(\sum_{k=0}^2\sqrt{w_k}\right)^2}
-=\frac13+\frac23\left(\frac{\rho}{a}\right)^2.
-\label{eq:koideformula}
-\end{equation}
-Consequently,
-\begin{equation}
-Q=\frac23
-\quad\Longleftrightarrow\quad
-\frac{\rho}{a}=\frac1{\sqrt2}.
-\label{eq:balance}
-\end{equation}
-\end{theorem}
-
-\begin{proof}
-Set \(c_k=\cos(\delta+2\pi k/3)\). The roots-of-unity identities give
-\[
-\sum_{k=0}^2c_k=0,
-\qquad
-\sum_{k=0}^2c_k^2=\frac32.
-\]
-It follows that
-\[
-\sum_k\lambda_k=3a,
-\qquad
-\sum_k\lambda_k^2=3a^2+6\rho^2.
-\]
-The scale \(s\) cancels from \(Q\), yielding
-Eq.~\eqref{eq:koideformula}. Since \(\rho/a\geq0\),
-Eq.~\eqref{eq:koideformula} equals \(2/3\) exactly at
-\(\rho/a=1/\sqrt2\).
-\end{proof}
-
-
-\begin{figure}[!htb]
+\begin{figure}[tbp]
 \centering
-\input{../paper/tex_fragments/figures/FIG_KOIDE.tex}
-\caption{(a) The Koide ratio of a nonnegative spectrum of $C=aI+bR+\overline bR^2$, $\rho=|b|$, as a function of $\rho/a$ (Theorem~\ref{thm:koide}); balance $\rho/a=1/\sqrt2$ gives $Q=2/3$. (b) At balance the three eigenvalues are nonnegative exactly in the chamber $|\delta|\le\pi/12$ modulo $2\pi/3$, the chamber outside which the theorem makes no statement.}
+\resizebox{0.84\textwidth}{!}{\input{../paper/tex_fragments/figures/FIG_KOIDE.tex}}
+\caption{(a) The three characteristic numbers \(\lambda_0,\lambda_1,\lambda_2\) are the shadows of an equilateral triangle
+with centre \(a\) and radius \(2\rho\), turned by the angle \(\delta\). The dashed triangle has \(\delta=0\). (b) The same
+three numbers as one arrow in space. It splits into an even part along \((1,1,1)\) and an uneven part across it. Koide's
+value \(Q=2/3\) says that the two parts are equally long.}
 \label{fig:koide}
 \end{figure}
-\begin{remark}[The chamber is part of the theorem]
-The signed trace calculation holds algebraically for every \(\delta\).
-Nonnegative square roots of \(s\lambda_k^2\) use \(|\lambda_k|\) when an
-eigenvalue is negative, and then the denominator is not the signed trace. At
-\(\rho/a=1/\sqrt2\), the positive chamber is
-\[
-|\delta|\leq\frac{\pi}{12}\pmod{\frac{2\pi}{3}}.
-\]
-Theorem~\ref{thm:koide} makes no statement outside that chamber.
-\end{remark}
 
-\begin{remark}[What the phase contains]
-Inside the positive chamber, \(Q\) is independent of \(\delta\). The three
-eigenvalues, and hence the two scale-free ratios of the squared spectrum,
-vary with \(\delta\). The balance condition removes one scale-free degree of
-freedom from a three-point spectrum. It does not determine the ratios.
-\end{remark}
+\paragraph{Why Observer Patch Holography cares.} In this theory the world is what observers record and agree on. Its
+executable law, the reciprocal seam law, runs on icosahedral cells with a port at each of the twelve corners, the
+echosahedra, and each cell is an observer~\cite{ophExecutable}. The rotations of the cell that keep one face in place cycle the three corners of that face.
+Whatever an observer reads at these three corners with an instrument that respects the cell's rotations is therefore a
+response of the kind studied here. The identity tells the observer which part of the reading depends on the turning angle
+and which part does not.
 
-\section{Conditional finite tracial balance}
+\section{Responses that respect the turn}
 
-The balance condition in Eq.~\eqref{eq:balance} can arise exactly from a
-finite event packet. This section states the packet as an independent
-conditional theorem. The packet realizes the balance through an asymmetric
-block choice, which is where the balance enters.
+\begin{intuition}
+A general response of three corners needs nine real numbers, and the responses here need only three. That looks like a
+strong restriction if each corner may behave in its own way. When no corner is special, each corner answers to itself in the
+same way and to its next neighbour in the same way, all around the triangle. Picture three dancers in a ring who each do the
+same step with the partner on their left: describe one dancer and the dance is described. Two numbers remain, how strongly a
+corner answers to itself and how strongly to the next one, and the second carries an angle, the turn of the triangle over
+the ruler. Proposition~\ref{prop:circulant} proves this form and shows that every real triple occurs as a spectrum:
+proved in this paper.
+\end{intuition}
 
-Let
-\[
-\mathcal V=\one\oplus\chi\oplus\overline\chi,
-\qquad
-\mathcal H_{\mathrm{or}}=\C^2,
-\qquad
-\mathcal A=B(\mathcal V\otimes\mathcal H_{\mathrm{or}})
-\simeq M_6(\C).
-\]
-Here \(\one\) is the neutral cyclic mode, \(\chi\oplus\overline\chi\) is the
-two-dimensional charged plane, and \(\mathcal H_{\mathrm{or}}\) is a
-two-state orientation record. Let \(P_0\) and \(P_c\) project onto the neutral
-line and charged plane. For a rank-one oriented event \(q_+\), define
-\[
-Z_0=P_0\otimes I_{\mathrm{or}},
-\qquad
-Z_c=P_c\otimes q_+,
-\qquad
-E_+=Z_0+Z_c.
-\]
-Both \(Z_0\) and \(Z_c\) have rank two.
+Number the corners \(0,1,2\) and let \(S\) be the matrix that cycles them, \(Se_j=e_{j+1}\) with indices modulo \(3\). A
+\emph{response} is a Hermitian matrix \(C\) on \(\C^3\): its entry \(C_{jk}\) says how corner \(j\) answers to corner \(k\),
+and its eigenvalues are the numbers that an instrument can return. It respects the turn when \(CS=SC\).
 
-\begin{theorem}[Conditional finite tracial-GNS balance]
-\label{thm:gns}
-Condition the normalized trace state \(I_6/6\) on \(E_+\). Map the orthonormal
-cyclic basis of the resulting square-root amplitude to
-\((I,R,R^2)\) in \(L^2(M_3(\C),\tau_3)\). Then
-\[
-p_0=p_c=\frac12,
-\qquad
-a=\sqrt{p_0},
-\qquad
-\rho=\sqrt{\frac{p_c}{2}},
-\]
-and therefore
-\[
-\frac{\rho}{a}=\frac1{\sqrt2},
-\qquad
-Q=\frac23
-\]
-on the positive chamber of Theorem~\ref{thm:koide}.
-\end{theorem}
-
-\begin{proof}
-Normalized-trace conditioning assigns probability proportional to block
-rank. Both accepted blocks have rank two, so \(p_0=p_c=1/2\). In
-\(L^2(M_3(\C),\tau_3)\), the operators \(I,R,R^2\) are orthonormal. The
-canonical square-root vector therefore has neutral coefficient
-\(\sqrt{p_0}\) and two charged coefficients of modulus
-\(\sqrt{p_c/2}\). Their ratio is \(1/\sqrt2\). Theorem~\ref{thm:koide}
-then gives \(Q=2/3\) on the positive chamber.
-\end{proof}
-
-Theorem~\ref{thm:gns} is finite and exact. Its event algebra, block choice,
-conditioned trace, and cyclic response map are premises. The block choice is
-asymmetric: the neutral line is paired with the full two-state orientation
-record and the charged plane with one oriented event. Treating the two blocks
-alike, both with \(I_{\mathrm{or}}\) or both with \(q_+\), gives
-\(p_c/p_0=2\), hence \(\rho/a=1\). In the nonnegative chamber the sum of
-the squared eigenvalues then equals the square of their sum. All pairwise
-products must vanish, giving the rank-one spectrum \((3a,0,0)\) up to
-permutation and \(Q=1\). This requires \(\delta=0\) modulo \(2\pi/3\).
-For example, at \(\delta=\pi/3\) the signed spectrum is
-\((2a,-a,2a)\), whose weights \(w_k=s\lambda_k^2\) have \(Q=9/25\).
-
-\section{Why residual symmetry does not finish the ratios}
-
-The shape of a three-point spectrum can be stated in the real
-five-dimensional representation
-\[
-W_5\simeq\operatorname{Sym}^2_0(\R^3),
-\]
-the traceless symmetric \(3\times3\) matrices with action
-\(A\mapsto gAg^T\).
-
-\begin{proposition}[Residual-stabilizer boundary]
-Invariance under a threefold or fivefold rotation about an axis \(n\) forces
-\[
-A=\alpha(nn^T-I/3),
-\]
-which has a double eigenvalue. Invariance under a twofold rotation has a
-three-dimensional linear fixed locus, hence two projective parameters, and
-that locus admits simple spectrum.
+\begin{proposition}[Cyclic responses]
+\label{prop:circulant}
+A Hermitian matrix \(C\) commutes with \(S\) exactly when
+\begin{equation}
+C=aI+bS+\overline b\,S^2,\qquad a\in\R,\quad b=\rho e^{i\delta}\in\C,\quad \rho\ge0 .
+\label{eq:circulant}
+\end{equation}
+Its eigenvalues are
+\begin{equation}
+\lambda_k=a+2\rho\cos\Bigl(\delta+\frac{2\pi k}{3}\Bigr),\qquad k=0,1,2,
+\label{eq:eigenvalues}
+\end{equation}
+and every triple of real numbers is the spectrum of such a matrix.
 \end{proposition}
 
 \begin{proof}
-Choose the rotation axis as the third coordinate. Decompose a traceless
-symmetric matrix into a planar scalar, planar spin-two anisotropy, transverse
-vector, and axial entry. Rotation by \(\theta\) acts on the anisotropy by
-\(2\theta\) and on the transverse vector by \(\theta\). For
-\(\theta=2\pi/3\) or \(2\pi/5\), neither block has a nonzero fixed vector, so
-only the axial combination remains. For \(\theta=\pi\), the planar symmetric
-block survives:
+Put \(\omega=e^{2\pi i/3}\) and let \(f_k\) be the vector with entries \((f_k)_j=\omega^{-jk}/\sqrt3\). Then
+\((Sf_k)_j=(f_k)_{j-1}=\omega^k(f_k)_j\), so \(f_0,f_1,f_2\) is an orthonormal basis of eigenvectors of \(S\) with the
+distinct eigenvalues \(1,\omega,\omega^2\). A matrix that commutes with \(S\) maps each of these three lines to itself, so it
+is diagonal in this basis, and a Hermitian one has real diagonal entries \(\lambda_0,\lambda_1,\lambda_2\). Given any three
+real numbers put
 \[
-A=\begin{pmatrix}
-u&v&0\\
-v&w&0\\
-0&0&-u-w
-\end{pmatrix}.
+a=\tfrac13(\lambda_0+\lambda_1+\lambda_2),\qquad b=\tfrac13\sum_k\lambda_k\,\omega^{-k}.
 \]
-This space has dimension three and contains matrices with three distinct
-eigenvalues.
+The matrix \(aI+bS+\overline bS^2\) has on \(f_k\) the eigenvalue \(a+b\,\omega^k+\overline b\,\omega^{-k}\), which is the
+right side of \eqref{eq:eigenvalues}. Inserting \(a\) and \(b\) and using \(1+\omega^n+\omega^{2n}=0\) for \(n=1,2\) gives back
+\(\lambda_k\). Hence every Hermitian matrix commuting with \(S\) has the form \eqref{eq:circulant}, every such form commutes
+with \(S\), and every real triple occurs.
 \end{proof}
 
-To separate shape from orientation, put \(s=(u+w)/2\) and
-\(r=\sqrt{((u-w)/2)^2+v^2}\). The three eigenvalues are \(s+r,s-r,-2s\).
-For a nonzero form, removing a positive scale leaves the point
-\((s,r)/\sqrt{s^2+r^2}\) on a closed semicircle. Its two endpoints
-have opposite signed spectra. For \(r>0\), varying the polar angle of \(((u-w)/2,v)\)
-rotates the two planar eigendirections and preserves every eigenvalue.
-A response with three unconstrained positive levels also needs a scalar
-part, whose size relative to the traceless splitting supplies a second
-spectral parameter. The half-turn fixes neither splitting nor scalar part.
+We call \(f_0\) the \emph{even mode}: all three corners move together. The two \emph{turning modes} \(f_1\) and \(f_2\) carry a
+phase that advances by a third of a turn from corner to corner, in the two senses of rotation. The even part \(aI\) of the
+response acts on the even mode alone, and the uneven part \(bS+\overline bS^2\) acts on the turning modes alone.
 
-\section{Formal proof boundary}
+\begin{remark}
+\label{rem:mirror}
+A mirror that exchanges two corners and keeps the third turns \(S\) into \(S^2\). If the response respects it as well, then
+\(b\) is real and two eigenvalues coincide. In general two eigenvalues coincide exactly when \(\rho=0\) or \(\delta\) is a
+multiple of \(\pi/3\). Three different eigenvalues need a response that can tell the two senses of rotation apart.
+\end{remark}
 
-The algebraic core is formalized in the Lean~4 module
-\begin{center}
-\path{Lean/ObserverPatchHolography/KoideCirculant.lean}.
-\end{center}
-It proves
-\begin{itemize}
-\item the root sum and square sum, \texttt{root\_sum} and
-\texttt{root\_square\_sum};
-\item the quotient formula, \texttt{koide\_formula};
-\item its independence of the phase for every \(\delta\),
-\texttt{koide\_quotient\_phase\_independent};
-\item the reciprocal-square-root identity,
-\texttt{balance\_eq\_inv\_sqrt\_two};
-\item the nonnegative-modulus equivalence,
-\texttt{koide\_eq\_two\_thirds\_iff},
-\end{itemize}
+\paragraph{One copy on every face.} The rotations of the icosahedron form a group of sixty elements, the alternating group
+\(A_5\). It carries any face to any other, and the three rotations that keep a face in place cycle its corners. Every face
+therefore carries its own copy of the situation above, and a rotation that carries one face to another carries the response
+of the first to a response of the second with the same eigenvalues. The unordered spectrum belongs to the face and does not
+depend on which face is chosen to stand for the others. The sixty pairs of a face and one of its corners are permuted freely
+and transitively by the rotations, so nothing in the geometry singles out one face or glues the twenty copies into one common
+space of three modes. Every statement of this paper is a statement about one face.
+
+\section{The identity}
+\label{sec:identity}
+
+\begin{intuition}
+Koide's quotient mixes squares and sums, and nothing in its formula hints at an angle or a cone. It looks like a bare
+formula as long as the three numbers are read one at a time. Read them as one arrow in space. Its shadow on the direction
+\((1,1,1)\) is the part that all three corners share, the rest is the unevenness between them, and Pythagoras adds the two.
+Turning the triangle swings the uneven part round like the spoke of a wheel, without changing its length, so the arrow
+stays on a cone. The quotient measures the opening of this cone. The two facts the picture needs, that the three cosines
+sum to zero and their squares to \(\frac32\), are the Lean declarations
+\leanref{ObserverPatchHolography/KoideCirculant}{cos\_coords\_sum\_zero} and
+\leanref{ObserverPatchHolography/KoideCirculant}{cos\_coords\_sq\_sum}, and Theorem~\ref{thm:koide} assembles them: proved.
+\end{intuition}
+
+For nonnegative numbers \(\lambda_0,\lambda_1,\lambda_2\) that do not all vanish, \emph{Koide's quotient}~\cite{koide1982,koide1983} is
+\begin{equation}
+Q=\frac{\lambda_0^2+\lambda_1^2+\lambda_2^2}{(\lambda_0+\lambda_1+\lambda_2)^2} .
+\label{eq:quotient}
+\end{equation}
+Koide wrote it for three positive numbers \(x_k=\lambda_k^2\), as their sum divided by the square of the sum of their square
+roots. In the response this is \(\Tr C^2/(\Tr\sqrt{C^2})^2\), and \(\Tr\sqrt{C^2}=\Tr C\) because no eigenvalue is negative.
+
+\begin{theorem}[The identity]
+\label{thm:koide}
+Let the eigenvalues \eqref{eq:eigenvalues} be nonnegative and \(a>0\). Then
+\begin{equation}
+Q=\frac13+\frac23\Bigl(\frac{\rho}{a}\Bigr)^2 .
+\label{eq:koideformula}
+\end{equation}
+The quotient does not depend on \(\delta\). It equals \(\frac23\) exactly when
+\begin{equation}
+\frac{\rho}{a}=\frac1{\sqrt2},
+\label{eq:balance}
+\end{equation}
+which means that the even part \(aI\) and the uneven part \(bS+\overline bS^2\) of the response have the same size
+\((\Tr X^2)^{1/2}\).
+\end{theorem}
+
+\begin{intuition}
+An observer who finds \(2/3\) may think the three numbers have been pinned down. That would hold if the quotient could see
+each number by itself. It sees two totals. The sum of the shadows knows where the centre is, and the sum of their squares
+knows the centre and the size of the triangle. Neither knows the turn, just as the length of a bicycle spoke says nothing
+about where the valve stands. So the quotient compares the size with the centre, and \(2/3\) is the point at which what
+distinguishes the corners weighs as much as what they share. Lean states the quotient for every phase as
+\leanref{ObserverPatchHolography/KoideCirculant}{koide\_quotient\_phase\_independent} and the equivalence of \(2/3\) with
+the balance as \leanref{ObserverPatchHolography/KoideCirculant}{koide\_eq\_two\_thirds\_iff}: proved.
+\end{intuition}
+
+\begin{proof}
+Let \(c_k=\cos(\delta+2\pi k/3)\). The numbers \(e^{i(\delta+2\pi k/3)}\) sum to zero, and so do their squares. Taking real
+parts and using \(c_k^2=\frac12+\frac12\cos(2\delta+4\pi k/3)\),
 \[
-\frac13+\frac23r^2=\frac23
-\quad\Longleftrightarrow\quad
-r=\frac1{\sqrt2}.
+\sum_kc_k=0,\qquad \sum_kc_k^2=\frac32 .
 \]
-The module states the signed quotient. Positivity of all three eigenvalues
-is outside its statement. This division matches Theorem~\ref{thm:koide}:
-the checked algebra is exact, and the positive chamber is a separate
-premise.
+Therefore \(\sum_k\lambda_k=3a\) and \(\sum_k\lambda_k^2=3a^2+4a\rho\sum_kc_k+4\rho^2\sum_kc_k^2=3a^2+6\rho^2\). Dividing by
+\((3a)^2\) gives \eqref{eq:koideformula}. The right side increases with \(\rho/a\ge0\) and equals \(\frac23\) when
+\((\rho/a)^2=\frac12\). Finally \(\Tr(aI)^2=3a^2\), and \(\Tr(bS+\overline bS^2)^2=6\rho^2\) because \(S^3=I\) and
+\(\Tr S=\Tr S^2=0\). The two are equal when \(a^2=2\rho^2\).
+\end{proof}
 
-\paragraph{The face in the executable model.}
-The icosahedron of this paper is the cell of the executable model of
-Observer Patch Holography~\cite{ophmodel}, which runs the reciprocal seam
-law~\cite{ophseamlaw}: one observer per cell, twelve ports at the vertices,
-thirty internal seams and twenty faces. A face circulant needs a
-three-dimensional register, read by the same observers, on which the face
-rotation acts regularly. Theorem~\ref{thm:gns} states the event structure
-such a register needs for the balance. The remaining link is a record of
-the law that realizes such a register and resolves its three spectral
-levels.
+\paragraph{The angle of the cone.} Let \(\theta\) be the angle between \((\lambda_0,\lambda_1,\lambda_2)\) and \((1,1,1)\).
+The arrow has length \((3a^2+6\rho^2)^{1/2}\) and its part along \((1,1,1)\) has length \(\sqrt3\,a\), so
+\begin{equation}
+\cos^2\theta=\frac{3a^2}{3a^2+6\rho^2}=\frac1{3Q},\qquad \tan\theta=\sqrt2\,\frac{\rho}{a}.
+\label{eq:angle}
+\end{equation}
+Koide's value is the angle \(\theta=45^\circ\) of Figure~\ref{fig:koide}b. The middle expression is the share of the even
+part in \(\Tr C^2\). So \(Q\) is one third of the inverse of that share, and \(Q=\frac23\) says that the even part carries
+exactly half of \(\Tr C^2\).
 
-\begin{thebibliography}{9}
+\paragraph{Two examples.} Take \(a=1\) and \(\rho=1/\sqrt2\). At \(\delta=0\) the eigenvalues are \(1+\sqrt2\) and twice
+\(1-\frac1{\sqrt2}\). At \(\delta=\pi/12\) they are \(\frac{3+\sqrt3}2\), \(0\) and \(\frac{3-\sqrt3}2\). The triples look
+different. Both have the sum \(3\), the square sum \(6\) and the quotient \(\frac69=\frac23\).
 
-\bibitem{koide1983}
-Y.~Koide,
-\emph{New View of Quark and Lepton Mass Hierarchy},
-Physical Review D \textbf{28}, 252 (1983).
-\url{https://doi.org/10.1103/PhysRevD.28.252}
+\paragraph{Where positivity enters.} It enters once, in \(\Tr\sqrt{C^2}=\Tr C\). If one eigenvalue is negative, then
+\(\sum_k|\lambda_k|>|\sum_k\lambda_k|\), and the quotient formed with absolute values lies strictly below
+\eqref{eq:koideformula}. The next section says when this happens.
 
-\bibitem{ophmodel}
-B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
-\emph{An Executable Observer for Observer Patch Holography: The Reciprocal
-Seam Law, Agreed Journals and What Observers Measure}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}
+\section{When the three numbers are nonnegative}
 
-\bibitem{ophseamlaw}
-FloatingPragma,
-\emph{The reciprocal seam law: specification and observer records}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5}
+\begin{intuition}
+The identity holds as algebra for every phase, yet Koide's quotient fails for some phases. Algebra treats a negative shadow
+like any other number. Koide's quotient takes square roots of positive numbers, and a square root forgets the sign, so the
+identity speaks about the quotient only while no shadow lies left of zero. Put a wall at zero on the ruler. A small triangle
+far from the wall can turn freely. A larger one may turn only a little before a corner hits the wall, and at one size it
+touches the wall with two corners and cannot turn at all. Theorem~\ref{thm:chamber} draws this region exactly by elementary
+trigonometry: proved in this paper.
+\end{intuition}
 
-\end{thebibliography}
+Adding \(2\pi/3\) to \(\delta\) only renumbers the eigenvalues, so it is enough to look at \(-\pi/3\le\delta\le\pi/3\).
+
+\begin{figure}[tbp]
+\centering
+\resizebox{0.64\textwidth}{!}{\input{../paper/tex_fragments/figures/FIG_KOIDE_CHAMBER.tex}}
+\caption{The shaded region holds every strength and phase with three nonnegative eigenvalues. The quotient depends only on
+the horizontal position. At balance the phase has the room of the thick orange line, \(15^\circ\) to either side.}
+\label{fig:chamber}
+\end{figure}
+
+\begin{theorem}[The positive chamber]
+\label{thm:chamber}
+Let \(a>0\), \(r=\rho/a\) and \(|\delta|\le\pi/3\). The smallest eigenvalue is
+\begin{equation}
+\lambda_{\min}=a-2\rho\cos\Bigl(\frac\pi3-|\delta|\Bigr).
+\label{eq:min}
+\end{equation}
+All three eigenvalues are nonnegative exactly in the following cases:
+\[
+r\le\tfrac12\ \text{ with any }\delta,\qquad\text{or}\qquad
+\tfrac12<r\le1\ \text{ with }\ |\delta|\le\frac\pi3-\arccos\frac1{2r} .
+\]
+At balance, \(r=1/\sqrt2\), the bound is \(|\delta|\le\pi/12\). Over all these cases \(Q\) takes exactly the values in
+\([\frac13,1]\). It is \(\frac13\) exactly when the three eigenvalues are equal and \(1\) exactly when two of them vanish.
+\end{theorem}
+
+\begin{intuition}
+At Koide's value the phase has room for fifteen degrees to either side, and no more. The ratio and the phase look like two
+independent knobs. Positivity ties them: the phase may move only while the lowest shadow stays right of the wall. Think of a
+swing hung beside a wall: the longer the rope, the sooner the seat touches the wall. Once \(\rho>a/2\) the room is
+\(\frac\pi3-\arccos\frac{a}{2\rho}\), which is \(\frac\pi{12}\) at balance, and the quotient runs from one third, where all
+three readings agree, to one, where a single reading holds everything. A quotient outside this range cannot come from three
+nonnegative readings. Theorem~\ref{thm:chamber} and its proof below establish each of these statements: proved.
+\end{intuition}
+
+\begin{proof}
+The smallest of the three cosines belongs to the angle \(\delta+2\pi k/3\) closest to \(\pi\) modulo \(2\pi\). The three
+angles are spaced by \(2\pi/3\), and for \(0\le\delta\le\pi/3\) the closest one is \(\delta+2\pi/3\), at the distance
+\(\frac\pi3-\delta\). For negative \(\delta\) the picture is mirrored. The smallest cosine is therefore
+\(-\cos(\frac\pi3-|\delta|)\), which is \eqref{eq:min}. So \(\lambda_{\min}\ge0\) means
+\[
+\cos\Bigl(\frac\pi3-|\delta|\Bigr)\le\frac1{2r} .
+\]
+For \(r\le\frac12\) the right side is at least \(1\) and the condition always holds. For \(r>\frac12\) it says
+\(\frac\pi3-|\delta|\ge\arccos\frac1{2r}\), because the cosine decreases on \([0,\frac\pi3]\). This has a solution exactly
+when \(\arccos\frac1{2r}\le\frac\pi3\), which means \(r\le1\). At \(r=1/\sqrt2\) the arccosine is \(\frac\pi4\) and the
+bound is \(\frac\pi3-\frac\pi4=\frac\pi{12}\). With \(\delta=0\) every \(r\in[0,1]\) occurs, so by \eqref{eq:koideformula}
+the quotient takes every value from \(\frac13\) to \(1\) and no other. It is \(\frac13\) when \(\rho=0\), where all
+eigenvalues equal \(a\). It is \(1\) when \(r=1\), which forces \(\delta=0\) and the eigenvalues \(3a,0,0\). Conversely two
+vanishing eigenvalues give \(Q=1\) at once.
+\end{proof}
+
+Outside the chamber the signed identity \(\sum_k\lambda_k^2/(\sum_k\lambda_k)^2=\frac13+\frac23(\rho/a)^2\) holds as
+algebra for every \(\delta\), and Koide's quotient of the squares differs from it. At \(r=1\) and \(\delta=\pi/3\), for
+example, the eigenvalues are \(2a,-a,2a\). The signed formula gives \(1\), and the quotient of \(x_k=\lambda_k^2\) is
+\(9/25\).
+
+\section{Equal weights give the balance}
+
+\begin{intuition}
+The identity says what \(2/3\) means and gives no reason for a response to sit at the balance. An exact value seems to need
+a finely tuned parameter. A count of states can produce an exact ratio with nothing tuned. Put six marbles in a bag, one for
+each pair of a mode and an orientation. Keep the marbles of one chosen event and draw one of them at random. If the event
+keeps both marbles of the even mode and one marble of each turning mode, the even mode is drawn half of the time, and
+Section~\ref{sec:identity} showed that half the weight on the even mode is exactly \(2/3\). Corollary~\ref{cor:even} proves
+that the quotient reads the even weight, and Theorem~\ref{thm:gns} counts the marbles: proved given four declared premises,
+listed after the theorem, which this paper does not derive.
+\end{intuition}
+
+This section shows one exact way in which a finite record can produce the value \(\frac23\), under declared premises. The
+idea is the even share of \eqref{eq:angle}: if the squared coefficients of a response are probabilities, the even share is
+the probability of the even mode.
+
+\paragraph{The amplitude reading.} Let \(p_0\) be the probability of the even mode and \(p_1=p_2=p_c/2\) those of the
+two turning modes, with \(p_0+p_c=1\). The \emph{amplitude reading} of these weights is the response
+\begin{equation}
+C=\sqrt{p_0}\,I+\sqrt{p_c/2}\,\bigl(e^{i\delta}S+e^{-i\delta}S^2\bigr)
+\label{eq:amplitude}
+\end{equation}
+for a phase \(\delta\). The matrices \(I,S,S^2\) are orthonormal for the inner product \(\frac13\Tr X^\dagger Y\), so the
+squared coefficients of \(C\) are the three weights and add up to one.
+
+\begin{corollary}[The quotient reads the even weight]
+\label{cor:even}
+For the amplitude reading \eqref{eq:amplitude} with \(p_0>0\) and nonnegative eigenvalues,
+\[
+Q=\frac1{3p_0},\qquad\cos^2\theta=p_0 .
+\]
+So \(Q=\frac23\) exactly when \(p_0=p_c=\frac12\).
+\end{corollary}
+
+\begin{proof}
+Here \(a=\sqrt{p_0}\) and \(\rho=\sqrt{p_c/2}\), so \(3a^2+6\rho^2=3(p_0+p_c)=3\) and \((3a)^2=9p_0\). Theorem~\ref{thm:koide}
+and \eqref{eq:angle} give both formulas.
+\end{proof}
+
+\paragraph{The event.} Let \(V=\C^3\) carry the even mode and the two turning modes, let \(P_0\) project onto the even mode and
+\(P_c\) onto the plane of the turning modes, and let \(\C^2\) be a record of orientation with a rank-one projection \(q_+\).
+On the six-dimensional space \(V\otimes\C^2\) put
+\[
+Z_0=P_0\otimes I_2,\qquad Z_c=P_c\otimes q_+,\qquad E_+=Z_0+Z_c .
+\]
+The event \(E_+\) keeps the even mode with either orientation and the turning modes with one orientation. Both \(Z_0\) and
+\(Z_c\) have rank two (Figure~\ref{fig:event}a).
+
+\begin{figure}[tbp]
+\centering
+\resizebox{0.86\textwidth}{!}{\input{../paper/tex_fragments/figures/FIG_KOIDE_EVENT.tex}}
+\caption{The six states of three modes and two orientations. Shaded states are kept by the event. (a) The event \(E_+\) of
+Theorem~\ref{thm:gns} keeps two even and two turning states and gives the balance. (b) An event that treats the two blocks
+alike keeps two even and four turning states and lands on the edge \(Q=1\) of the chamber.}
+\label{fig:event}
+\end{figure}
+
+\begin{theorem}[Conditional finite tracial balance]
+\label{thm:gns}
+Condition the uniform state \(X\mapsto\frac16\Tr X\) on \(V\otimes\C^2\) on the event \(E_+\), and read the weights of the
+three modes in the amplitude reading \eqref{eq:amplitude}. Then
+\[
+p_0=p_c=\frac12,\qquad \frac{\rho}{a}=\frac1{\sqrt2},\qquad Q=\frac23
+\]
+for every phase \(\delta\) in the chamber \(|\delta|\le\pi/12\) modulo \(2\pi/3\) of Theorem~\ref{thm:chamber}.
+\end{theorem}
+
+\begin{intuition}
+An exact \(2/3\) comes out of nothing more than counting. Exact values seem to need exact dynamics. A uniform state needs
+none: it counts states, so after conditioning each block gets a weight in proportion to the number of states the event keeps
+in it. Think of a fair lottery with one ticket per state. The event holds two tickets for the even mode and two for the
+turning modes, so each side wins half the draws, and equal weights are equal sizes of the even and the uneven part. The
+proof below is a few lines of trace arithmetic. The theorem is conditional: it holds given the four premises named in it
+and listed below, and nothing in this paper derives them from the law.
+\end{intuition}
+
+\begin{proof}
+The conditioned state is \(X\mapsto\Tr(E_+X)/\Tr E_+\) with \(\Tr E_+=4\). The weight of the even mode is
+\(\Tr Z_0/4=\frac12\), and that of the turning plane is \(\Tr Z_c/4=\frac12\). The event treats \(f_1\) and \(f_2\) alike, so
+each turning mode carries \(\frac14\). Its square-root amplitude \((E_+/4)^{1/2}=E_+/2\) has coefficients \(\sqrt{1/2}\),
+\(\frac12\) and \(\frac12\) on the three modes. In \eqref{eq:amplitude} this is \(a=1/\sqrt2\) and \(\rho=\frac12\), so
+\(\rho/a=1/\sqrt2\), and Corollary~\ref{cor:even} gives \(Q=\frac23\) wherever the eigenvalues are nonnegative.
+\end{proof}
+
+The theorem is finite, exact and conditional. Its premises are the six-state event algebra, the choice of the event
+\(E_+\), the uniform state and the amplitude reading. Each is declared here, and no theorem of this paper derives it from the
+reciprocal seam law. What the theorem shows is that these premises suffice for the exact balance with no number fitted. The
+balance comes from the event: it pairs the even mode with the whole orientation
+record and the turning plane with one orientation. Treating the two blocks alike, both with \(I_2\) or both with \(q_+\),
+gives \(p_c/p_0=2\), hence \(\rho/a=1\) and \(Q=1\) (Figure~\ref{fig:event}b). By Theorem~\ref{thm:chamber} this is the edge
+of the chamber: it needs \(\delta=0\) modulo \(2\pi/3\) and gives the spectrum \((3a,0,0)\). Any other phase there gives a
+negative eigenvalue, as in the example \(2a,-a,2a\) above.
+
+\section{What symmetry cannot fix}
+
+\begin{intuition}
+The icosahedron has far more symmetry than the turn of one face, so it seems it should fix the ratio and the phase that the
+face leaves open. More symmetry seems to mean fewer free numbers, all the way down to one answer. A symmetry can only force
+readings to agree. If a shape keeps a rotation, so does the same shape scaled up, so no rotation can choose how far the
+readings spread about their mean. Spin a rugby ball about its long axis: its two short widths must stay equal, or the spin
+would show. A shoebox looks the same after half a turn about any of its axes, and its three widths can all differ.
+Proposition~\ref{prop:residual} and the paragraph after it prove that the icosahedron offers only these two outcomes, two
+equal numbers or all three free: proved.
+\end{intuition}
+
+Could a larger symmetry of the cell fix the ratio and the phase that the turn of one face leaves open? A rotation of the
+whole cell acts most directly on three numbers held as the eigenvalues of a real symmetric form \(A\) on the three
+directions in which the cell turns, by \(A\mapsto gAg^{T}\). The scalar part \(\frac13\Tr A\) is the mean of the
+eigenvalues, and the trace-free part, the \emph{shape}, holds their differences. Every rotation of the icosahedron other
+than the identity has order two, three or five.
+
+\begin{proposition}[Leftover rotations]
+\label{prop:residual}
+Let a trace-free symmetric form \(A\) keep a rotation about the axis \(n\) by an angle that is not a multiple of \(\pi\), for
+instance a rotation of order three or five. Then
+\[
+A=\alpha\Bigl(nn^{T}-\frac13I\Bigr)
+\]
+for a real \(\alpha\), and \(A\) has a double eigenvalue. The forms that keep a half-turn about the third axis are exactly
+\[
+A=\begin{pmatrix}u&v&0\\ v&w&0\\ 0&0&-u-w\end{pmatrix},\qquad u,v,w\in\R,
+\]
+a space of dimension three that contains forms with three distinct eigenvalues.
+\end{proposition}
+
+\begin{intuition}
+A third and a fifth of a turn act alike, and a half-turn is much weaker. One might expect every rotation to bind a shape in
+the same way. The pieces of a shape turn at different speeds. Turn the axis upright. The difference between the two flat
+directions turns like a clock hand at twice the angle, the tilt between the upright and the flat directions turns at the
+angle itself, and the upright entry stays. A third or a fifth of a turn moves both hands, so only the upright entry
+survives. A half-turn carries the first hand once round to its start and flips the tilt, so the flat part survives whole.
+Lean checks the first case as \leanref{ObserverPatchHolography/W5Stabilizer}{nonHalfTurnAxial\_fixed\_eq\_form}, the
+half-turn space as \leanref{ObserverPatchHolography/W5Stabilizer}{c2FixedEquiv} and a form in it with three distinct
+eigenvalues as \leanref{ObserverPatchHolography/W5Stabilizer}{c2SimpleWitness\_pairwise\_distinct}: proved.
+\end{intuition}
+
+\begin{proof}
+Choose \(n\) as the third axis and write the rotation by \(\phi\) as the plane rotation \(R_\phi\) in the first two
+coordinates. Split \(A\) into its upper-left \(2\times2\) block \(B\), the column \(t=(A_{13},A_{23})\) and the entry
+\(A_{33}=-\Tr B\). The rotation acts by \(B\mapsto R_\phi BR_\phi^{T}\), \(t\mapsto R_\phi t\), and leaves \(A_{33}\) alone.
+Write \(B=\frac12(\Tr B)I+B_0\) with \(B_0\) trace-free. The vector \(((B_0)_{11},(B_0)_{12})\) turns by \(2\phi\) and
+\(t\) turns by \(\phi\). If \(\phi\) is not a multiple of \(\pi\), neither \(2\phi\) nor \(\phi\) is a multiple of
+\(2\pi\), so \(B_0=0\) and \(t=0\). What remains is \(\operatorname{diag}(s,s,-2s)\) with \(s=\frac12\Tr B\), which is
+\(\alpha(nn^T-\frac13I)\) with \(\alpha=-3s\). For \(\phi=\pi\) the block \(B_0\) turns by \(2\pi\) and stays, while
+\(t\mapsto-t\) forces \(t=0\). This leaves the displayed three-dimensional space, and \(\operatorname{diag}(1,2,-3)\) lies in
+it.
+\end{proof}
+
+Adding the scalar part \(c\,I\) does not change these conclusions. A threefold or fivefold leftover gives the eigenvalues
+\(c+\frac23\alpha\) once and \(c-\frac13\alpha\) twice. On the face circulant two equal eigenvalues are the edges
+\(\delta\in\frac\pi3\mathbb Z\) of Remark~\ref{rem:mirror}. Half-turns behave differently. The forms that keep a half-turn,
+or the three half-turns about perpendicular axes, include every diagonal form \(\operatorname{diag}(x_1,x_2,x_3)\), and so
+every triple of eigenvalues. Two half-turns about axes at the angle \(\varphi\) compose to a rotation by \(2\varphi\). In a
+group of rotations whose elements other than the identity are all half-turns the axes are therefore pairwise perpendicular,
+and there are at most three of them. Every leftover group of the icosahedron either contains a rotation of order three or
+five, and forces a repeated eigenvalue, or contains only half-turns besides the identity, and leaves every triple
+possible. Symmetry alone fixes neither \(\rho/a\) nor
+\(\delta\) with three distinct eigenvalues.
+
+\section{Relation to established work}
+
+\begin{intuition}
+Koide's value has been drawn as an angle of \(45^\circ\) and as a cyclic matrix, and each picture seemed to need its own
+reason. They look separate as long as the three numbers are taken one by one. Taken as the spectrum of one response that
+respects a turn, they are views of one object, as the same hill looks different from its two sides. Equation~\eqref{eq:angle}
+gives the angle and Proposition~\ref{prop:circulant} the matrix: proved. The paragraphs below credit each earlier step and say
+what this paper adds.
+\end{intuition}
+
+\paragraph{Koide's quotient.} Koide wrote the quotient \eqref{eq:quotient} in 1982 for the three charged leptons, within a
+composite model of quarks and leptons~\cite{koide1982}, and presented it again in phenomenological form in
+1983~\cite{koide1983}. Rivero and Gsponer review its history and the attempts to extend it~\cite{riveroGsponer}. This paper
+takes the quotient as a function of three nonnegative numbers and asks nothing of its physical origin.
+
+\paragraph{The angle of \(45^\circ\).} Foot observed that Koide's relation says that the vector of the three square roots
+makes the angle \(\pi/4\) with \((1,1,1)\)~\cite{foot1994}. Equation~\eqref{eq:angle} is this angle for the eigenvalues of a
+cyclic response. What the response adds is the cone: turning the phase \(\delta\) moves the arrow around a cone of fixed
+opening, \(\cos^2\theta\) is the share of the even part, and in the amplitude reading it is the weight of the even mode.
+
+\paragraph{Cyclic matrices.} The democratic matrix of Harari, Haut and Weyers, with all nine entries equal, is the circulant
+\eqref{eq:circulant} with real \(b\)~\cite{harariHautWeyers}. Its spectrum has a repeated eigenvalue, as
+Remark~\ref{rem:mirror} says it must. Koide's relation is often written in a \(\mathbb Z_3\)-symmetric form, with the square
+roots equal to a common scale times \(1+\sqrt2\,k\cos(\delta+2\pi j/3)\), where Koide's relation is \(k=1\); the form
+goes back to Koide and to Brannen~\cite{riveroGsponer,zenczykowski2012}. This is \eqref{eq:eigenvalues} with
+\(k=\sqrt2\,\rho/a=\tan\theta\). Here it follows from the symmetry of the response, \(k=1\) is the balance, and
+Theorem~\ref{thm:chamber} gives the exact room of the phase.
+
+\paragraph{Dynamical models.} Sumino obtains Koide's relation from a potential of a family gauge symmetry, with radiative
+corrections that cancel~\cite{sumino2009}. This paper offers no dynamics: Theorem~\ref{thm:gns} counts states under declared
+premises.
+
+\paragraph{What is new.} New here are the identity for every Hermitian response that respects a turn of three corners, the
+exact positive chamber with its room of \(15^\circ\) at balance, the reading of the balance as equal weights of the even
+and the turning modes with an exact finite event that produces it under declared premises, and the boundary set by leftover rotations of the
+icosahedron, with the algebraic core checked by machine.
+
+\section{What is proved}
+
+\begin{intuition}
+A single number fitting a clean fraction invites the hope that it fixes all three. That hope assumes the quotient carries
+the three numbers. It carries one ratio, the opening of the cone, and cannot read where on the cone the arrow points, as the
+length of a clock hand says nothing about the time it shows. Whoever wants the three numbers one by one has to measure the
+angle as well. Theorems~\ref{thm:koide} and~\ref{thm:chamber} and Proposition~\ref{prop:residual} are proved, with their
+algebraic core checked in Lean. Theorem~\ref{thm:gns} is proved given its declared premises.
+\end{intuition}
+
+For every Hermitian response of three corners that respects their cyclic turn and has nonnegative eigenvalues, Koide's
+quotient is \(\frac13+\frac23(\rho/a)^2\), and \(\frac23\) is the balance of the even and the uneven part. This needs
+\(\rho\le a\) and the phase of Theorem~\ref{thm:chamber}. Read as amplitudes, the balance is equal weight on the even mode
+and the turning modes, and one declared event produces it exactly. Leftover rotations of the icosahedron either force two
+equal eigenvalues or leave every triple possible.
+
+An observer who reads three nonnegative characteristic numbers at the corners of a face can form \(Q\) and obtain
+\(\rho/a=\sqrt{(3Q-1)/2}\). A second observer whose instrument is turned by another angle finds other numbers and the same
+\(Q\). A value for \(\rho/a\) or \(\delta\) has to come from the dynamics of the instrument or from a measurement. Whether the reciprocal seam law records a three-dimensional register on
+which the turn of a face acts in this way, read by the same observers and resolving its three levels, is open. Such a
+register is where Theorem~\ref{thm:gns} could be tested. \tagOpen
+
+\section*{Where to check each step}
+\begin{center}\small
+\begin{tabular}{@{}p{0.47\textwidth}ll@{}}
+\toprule
+Step & Kind & Source \\
+\midrule
+Circulants and their spectra, Proposition~\ref{prop:circulant} & proof & this paper \\
+Sums of the cosines and of their squares & Lean & \leanref{ObserverPatchHolography/KoideCirculant}{cos\_coords\_sum\_zero}, \leanref{ObserverPatchHolography/KoideCirculant}{cos\_coords\_sq\_sum} \\
+Sum and square sum of the eigenvalues & Lean & \leanref{ObserverPatchHolography/KoideCirculant}{root\_sum}, \leanref{ObserverPatchHolography/KoideCirculant}{root\_square\_sum} \\
+Signed quotient for every phase, Theorem~\ref{thm:koide} & Lean & \leanref{ObserverPatchHolography/KoideCirculant}{koide\_quotient\_phase\_independent} \\
+Value \(\frac23\) and balance, Theorem~\ref{thm:koide} & Lean & \leanref{ObserverPatchHolography/KoideCirculant}{koide\_eq\_two\_thirds\_iff} \\
+Positive chamber, Theorem~\ref{thm:chamber} & proof & this paper \\
+Even weight and balance, Corollary~\ref{cor:even}, Theorem~\ref{thm:gns} & proof & this paper \\
+Order three or five: axial form, Proposition~\ref{prop:residual} & Lean & \leanref{ObserverPatchHolography/W5Stabilizer}{nonHalfTurnAxial\_fixed\_eq\_form} \\
+Half-turn: three free entries, Proposition~\ref{prop:residual} & Lean & \leanref{ObserverPatchHolography/W5Stabilizer}{c2FixedEquiv} \\
+Half-turn: distinct eigenvalues, Proposition~\ref{prop:residual} & Lean & \leanref{ObserverPatchHolography/W5Stabilizer}{c2SimpleWitness\_pairwise\_distinct} \\
+\bottomrule
+\end{tabular}
+\end{center}
+The Lean statements of the quotient are signed: they hold for every phase as algebra, and the positivity of the three
+eigenvalues is the separate content of Theorem~\ref{thm:chamber}.
 
 \section*{AI Assistance Disclosure}
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
 development, editing, and synthesis. The authors are responsible for the
 paper's claims, methods, and final text.
+
+{\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+
+\bibitem{foot1994}
+R.~Foot,
+\emph{A note on Koide's lepton mass relation}, McGill preprint McGill/94-9 (1994).
+\href{https://arxiv.org/abs/hep-ph/9402242}{arXiv:hep-ph/9402242}
+
+\bibitem{harariHautWeyers}
+H.~Harari, H.~Haut and J.~Weyers,
+\emph{Quark masses and Cabibbo angles},
+Physics Letters B \textbf{78}, 459--461 (1978).
+\url{https://doi.org/10.1016/0370-2693(78)90485-9}
+
+\bibitem{koide1982}
+Y.~Koide,
+\emph{Fermion--boson two-body model of quarks and leptons and Cabibbo mixing},
+Lettere al Nuovo Cimento \textbf{34}, 201--205 (1982).
+\url{https://doi.org/10.1007/BF02817096}
+
+\bibitem{koide1983}
+Y.~Koide,
+\emph{New view of quark and lepton mass hierarchy},
+Physical Review D \textbf{28}, 252 (1983).
+\url{https://doi.org/10.1103/PhysRevD.28.252}
+
+\bibitem{ophExecutable}
+B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
+\emph{An Executable Observer for Observer Patch Holography: The Reciprocal
+Seam Law, Agreed Journals and What Observers Measure}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}
+
+\bibitem{riveroGsponer}
+A.~Rivero and A.~Gsponer,
+\emph{The strange formula of Dr.~Koide} (2005).
+\href{https://arxiv.org/abs/hep-ph/0505220}{arXiv:hep-ph/0505220}
+
+\bibitem{sumino2009}
+Y.~Sumino,
+\emph{Family gauge symmetry as an origin of Koide's mass formula and charged lepton spectrum},
+Journal of High Energy Physics \textbf{05} (2009) 075.
+\url{https://doi.org/10.1088/1126-6708/2009/05/075}
+
+\bibitem{zenczykowski2012}
+P.~\.Zenczykowski,
+\emph{Remark on Koide's \(\mathbb Z_3\)-symmetric parametrization of quark masses},
+Physical Review D \textbf{86}, 117303 (2012).
+\url{https://doi.org/10.1103/PhysRevD.86.117303}
+
+\end{thebibliography}}
 
 \end{document}

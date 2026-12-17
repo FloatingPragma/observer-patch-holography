@@ -1,0 +1,31 @@
+% Shared reading aids for OPH papers: intuition passages and evidence tags.
+% Load after FIGURE_STYLE.tex (colours) and the framed package.
+\definecolor{ophaha}{RGB}{31,94,163}
+% A heading stays with the passage it opens.
+\usepackage{needspace}
+\usepackage{etoolbox}
+\pretocmd{\section}{\Needspace{11\baselineskip}}{}{}
+\pretocmd{\subsection}{\Needspace{9\baselineskip}}{}{}
+\newenvironment{intuition}{%
+  \par\medskip
+  \def\FrameCommand##1{{\color{ophaha}\vrule width 2.2pt}%
+    {\setlength{\fboxsep}{7pt}\colorbox{ophlight}{##1}}}%
+  \MakeFramed{\advance\hsize-\width\FrameRestore}%
+  \setlength{\parindent}{0pt}\setlength{\parskip}{3pt}%
+  \noindent{\sffamily\bfseries\small\color{ophaha}Intuition.}\enspace\ignorespaces
+}{\par\endMakeFramed\medskip}
+% Evidence tags. Each step of an argument carries exactly one.
+\newcommand{\ophtag}[2]{{\sffamily\scriptsize\color{#1}[#2]}}
+\newcommand{\tagModel}{\ophtag{ophnative}{model}}          % holds by the definition of the law or an exhaustive check of it
+\newcommand{\tagProved}{\ophtag{ophchecked}{proved}}       % complete written proof in the named paper
+\newcommand{\tagLean}{\ophtag{ophchecked}{proved, Lean}}   % machine-checked declaration
+\newcommand{\tagRecorded}{\ophtag{ophnative}{recorded}}    % read on the archived run
+\newcommand{\tagPrepared}{\ophtag{ophnative}{prepared}}    % read on simulated continuations prepared from archived records
+\newcommand{\tagSupplied}{\ophtag{ophdeclared}{supplied}}  % a calibration, clock, detector or field put in by hand
+\newcommand{\tagOpen}{\ophtag{ophfail}{open}}              % the remaining link
+\newcommand{\tagConditional}[1][]{\ophtag{ophfail}{conditional\if\relax\detokenize{#1}\relax\else\ on #1\fi}} % needs a numbered condition of the paper: \tagConditional[C1]
+% Where a step can be checked. Used in the closing table, never in running text.
+\newcommand{\ophrepo}{https://github.com/FloatingPragma/observer-patch-holography/blob/main}
+\newcommand{\leanref}[2]{\href{\ophrepo/Lean/#1.lean}{\texttt{#2}}}   % {module path without .lean}{declaration}
+\newcommand{\lawref}[2]{\href{\ophrepo/model/candidate_laws/reciprocal_seam_v5/#1}{#2}} % {file}{words}
+\newcommand{\coderef}[2]{\href{\ophrepo/code/#1}{#2}}                 % {file}{words}

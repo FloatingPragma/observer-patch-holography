@@ -1,65 +1,39 @@
-% Shared schematic of the simulated level-202 region, not to scale. Used by the flagship and by
-% paper/executable_observer_construction.tex, which define their own captions. Without options the
-% solid core is the cut of 3,000 gateway hops (13,504,501 reporting observers) inside its buffer of
-% 96 rings. A paper that defines \OPHSliceNested before the input gets the three nested cuts of one
-% preparation instead: the solid core is the cut of 7,904 hops (93,721,681 reporting observers), and
-% the dashed and dotted hexagons are the cuts of 3,000 and 2,582 hops, drawn larger than to scale.
+% Figure: the recorded cut of the level-202 screen and its seven named receivers.
 \begin{tikzpicture}[x=1cm,y=1cm]
-\node[font=\small\bfseries] at (1.65,4.17) {Full level-202 screen};
-\node[font=\small\bfseries] at (7.70,4.17) {Simulated region};
-\begin{scope}[shift={(1.65,1.8)}]
+% the whole screen
+\shade[inner color=ophnative!6, outer color=ophnative!34] (0,0) circle (1.75);
+\draw[ophnative!70, line width=0.5pt] (0,0) circle (1.75);
+\fill[ophdeclared] (0.32,0.42) circle (1.1pt);
+\node[oph label, text=black] at (0,-2.3) {the screen, level 202\\ $20\cdot4^{202}\approx8.3\cdot10^{122}$ cells};
+\draw[ophgrey, line width=0.4pt] (0.33,0.47) -- (5.35,2.02);
+\draw[ophgrey, line width=0.4pt] (0.33,0.37) -- (5.35,-2.02);
+% the cut
+\begin{scope}[xshift=6.7cm]
+  \filldraw[fill=ophgrey!12, draw=ophgrey, line width=0.4pt, densely dashed] (0,0) circle (2.42);
+  \filldraw[fill=ophlight, draw=ophnative, line width=0.8pt] (0,0) circle (2.25);
   \begin{scope}
-    \clip (0,0) circle (1.43);
-    \fill[ophnative!7] (-1.5,-1.5) rectangle (1.5,1.5);
-    \fill[ophnative!17] (-1.45,-0.12)--(-0.55,1.39)--(0.50,0.57)--(-0.43,-0.13)--cycle;
-    \fill[ophnative!13] (-1.45,-0.12)--(-0.43,-0.13)--(0.07,-1.43)--cycle;
-    \fill[ophnative!20] (-0.43,-0.13)--(0.50,0.57)--(0.93,-0.57)--(0.07,-1.43)--cycle;
-    \draw[ophnative!68,line width=0.48pt,line join=round]
-      (-1.47,-0.12)--(-0.55,1.42)--(0.50,0.57)--(1.47,0.38)--(0.93,-0.57)--(1.05,-1.10)
-      (0.88,1.18)--(0.50,0.57)--(0.93,-0.57)--(0.07,-1.47)--(-0.43,-0.13)--cycle
-      (-1.47,-0.12)--(-0.43,-0.13)--(-0.55,1.42)
-      (0.93,-0.57)--(-0.43,-0.13);
+    \clip (0,0) circle (2.25);
+    \filldraw[fill=ophnative!16, draw=ophnative!60, line width=0.5pt] (0.60,0) circle (1.65);
   \end{scope}
-  \draw[ophnative!75,line width=0.65pt] (0,0) circle (1.43);
-  \filldraw[fill=ophdeclared!38,draw=ophdeclared,line width=0.65pt] (0.66,0.21) circle (0.12);
+  \draw[ophnative!60, line width=0.5pt] (0.60,0) circle (1.65);
+  \filldraw[ophdeclared] (0,0) circle (2.2pt);
+  \foreach \a in {90,210,330}{\filldraw[ophdeclared!70] (\a:0.17) circle (1.1pt);}
+  \filldraw[ophnative] (0.60,0) circle (1.9pt);
+  \filldraw[ophnative!70] (0.75,0.06) circle (1.1pt) (0.47,0.09) circle (1.1pt);
+  \draw[oph arrow=black] (0,0) -- (128:2.25);
+  \node[font=\scriptsize, fill=ophlight, inner sep=1pt] at (126:1.45) {$13{,}952$};
+  \node[oph label, text=black] at (0,-2.95) {the recorded cut, $292{,}008{,}385$ cells,\\
+    inside a rim of $96$ further rings};
 \end{scope}
-\draw[ophgrey!65,densely dashed] (2.39,2.10)--(5.66,3.21) (2.39,1.93)--(5.66,0.39);
-\node[oph label, text=black!75] at (1.65,0.06) {$20\cdot 4^{202}$ cells};
-\begin{scope}[shift={(7.70,1.8)}]
-  \def\sliceOuter{(0:2.35)--(60:2.35)--(120:2.35)--(180:2.35)--(240:2.35)--(300:2.35)--cycle}
-  \def\sliceCore{(0:1.88)--(60:1.88)--(120:1.88)--(180:1.88)--(240:1.88)--(300:1.88)--cycle}
-  \fill[ophdeclared!13] \sliceOuter;
-  \fill[ophnative!11] \sliceCore;
-  \begin{scope}
-    \clip \sliceOuter;
-    \foreach \a in {0,60,120}{
-      \begin{scope}[rotate=\a]
-        \foreach \i in {-8,...,8}{
-          \draw[ophnative!26,line width=0.25pt] (-3,{0.28*\i})--(3,{0.28*\i});
-        }
-      \end{scope}
-    }
-  \end{scope}
-  \draw[ophdeclared!85!black,line width=0.65pt] \sliceOuter;
-  \draw[ophnative,line width=0.9pt] \sliceCore;
-  \ifdefined\OPHSliceNested
-    \draw[ophnative!80!black,line width=0.6pt,dash pattern=on 2.2pt off 1.6pt]
-      (0:0.98)--(60:0.98)--(120:0.98)--(180:0.98)--(240:0.98)--(300:0.98)--cycle;
-    \draw[ophnative!80!black,line width=0.7pt,dash pattern=on 0.7pt off 1.3pt]
-      (0:0.64)--(60:0.64)--(120:0.64)--(180:0.64)--(240:0.64)--(300:0.64)--cycle;
-    \node[anchor=north,align=center,font=\scriptsize,text=black!85] at (0,-2.16)
-      {Dashed: 3,000 gateway hops\quad Dotted: 2,582 gateway hops};
-  \fi
-  \draw[oph arrow=ophnative,line width=1pt] (-1.44,0.90)--(-1.11,0.78)--(-0.99,0.49)--(-0.64,0.40)--(-0.48,0.17)--(-0.12,0.05);
-  \fill[ophnative] (0,0) circle (0.085);
-  \node[oph label, text=ophnative!80!black, fill=ophnative!11, inner sep=1.2pt, anchor=north west] at (0.03,-0.04) {observer 0};
-  \draw[ophnative,line width=0.6pt] (1.47,0.71)--(2.30,1.17)--(2.72,1.17);
-  \ifdefined\OPHSliceNested
-    \node[anchor=west,align=left,font=\scriptsize,text=black!85] at (2.72,1.17) {Largest cut\\7,904 gateway hops};
-  \else
-    \node[anchor=west,align=left,font=\scriptsize,text=black!85] at (2.72,1.17) {Certified core\\3,000 gateway hops};
-  \fi
-  \draw[ophdeclared!85!black,line width=0.6pt] (1.93,-0.62)--(2.32,-0.94)--(2.72,-0.94);
-  \node[anchor=west,align=left,font=\scriptsize,text=black!85] at (2.72,-0.94) {Simulated buffer\\96 additional rings};
+% legend
+\begin{scope}[xshift=9.75cm]
+  \filldraw[ophdeclared] (0,1.55) circle (2.2pt);
+  \node[oph label, text=black, anchor=west, align=left] at (0.2,1.55) {C, observer 0};
+  \filldraw[ophdeclared!70] (0,0.95) circle (1.3pt);
+  \node[oph label, text=black, anchor=west, align=left] at (0.2,0.95) {A$_0$, A$_1$, A$_2$, its three neighbours};
+  \filldraw[ophnative] (0,0.35) circle (1.9pt);
+  \node[oph label, text=black, anchor=west, align=left] at (0.2,0.35) {B, at $3{,}728$ contacts,\\ with its neighbours B$^-$, B$^+$};
+  \filldraw[fill=ophnative!16, draw=ophnative!60] (-0.12,-0.55) rectangle (0.12,-0.35);
+  \node[oph label, text=black, anchor=west, align=left] at (0.2,-0.45) {the $152{,}773{,}440$ cells that\\ all seven have read};
 \end{scope}
 \end{tikzpicture}

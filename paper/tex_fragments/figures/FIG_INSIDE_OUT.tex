@@ -1,0 +1,41 @@
+% Figure: the inside-out theorem drawn with one number fewer. (a) Three nested cubes seen along their common diagonal.
+% (b) The same cell in the coordinates of two observers. Used only by paper/executable_observer_construction.tex.
+\begin{tikzpicture}[x=1cm,y=1cm]
+\filldraw[fill=ophnative!8, draw=ophnative!70, line width=0.6pt, line join=round] (-0.000,-0.000) -- (-1.819,1.050) -- (0.000,2.100) -- (1.819,1.050) -- cycle;
+\filldraw[fill=ophnative!20, draw=ophnative!70, line width=0.6pt, line join=round] (-0.000,-0.000) -- (-1.819,1.050) -- (-1.819,-1.050) -- (-0.000,-2.100) -- cycle;
+\filldraw[fill=ophnative!32, draw=ophnative!70, line width=0.6pt, line join=round] (-0.000,-0.000) -- (1.819,1.050) -- (1.819,-1.050) -- (-0.000,-2.100) -- cycle;
+\draw[ophnative, line width=0.55pt, line join=round, dash pattern=on 2.2pt off 1.4pt] (0.000,1.400) -- (-1.212,0.700) -- (-1.212,-0.700) -- (-0.000,-1.400) -- (1.212,-0.700) -- (1.212,0.700) -- cycle;
+\draw[ophnative, line width=0.55pt, line join=round, dash pattern=on 2.2pt off 1.4pt] (0.000,0.700) -- (-0.606,0.350) -- (-0.606,-0.350) -- (-0.000,-0.700) -- (0.606,-0.350) -- (0.606,0.350) -- cycle;
+\draw[black!75, line width=0.7pt, -{Stealth[length=1.8mm]}] (0,0) -- (0.699,1.045);
+\filldraw[fill=white, draw=black] (0.736,1.100) circle (2.3pt);
+\filldraw[fill=ophdeclared, draw=ophdeclared!70!black] (0,0) circle (2.8pt);
+\node[font=\scriptsize, anchor=south, inner sep=4pt] at (0.736,1.100) {cell};
+\node[oph label, text=black, anchor=north] at (0,-2.45) {(a) A cube seen along its diagonal, with two\\ smaller ones dashed. The count picks the cube,\\ the place in the picture the point on its walls.};
+\begin{scope}[xshift=7.9cm]
+\fill[ophnative, opacity=0.06] (0.825,1.025) -- (-0.950,2.050) -- (-2.725,1.025) -- (-2.725,-1.025) -- (-0.950,-2.050) -- (0.825,-1.025) -- cycle;
+\fill[ophnative, opacity=0.10] (0.236,0.685) -- (-0.950,1.370) -- (-2.136,0.685) -- (-2.136,-0.685) -- (-0.950,-1.370) -- (0.236,-0.685) -- cycle;
+\fill[ophnative, opacity=0.16] (-0.361,0.340) -- (-0.950,0.680) -- (-1.539,0.340) -- (-1.539,-0.340) -- (-0.950,-0.680) -- (-0.361,-0.340) -- cycle;
+\fill[ophdeclared, opacity=0.06] (3.025,0.675) -- (1.250,1.700) -- (-0.525,0.675) -- (-0.525,-1.375) -- (1.250,-2.400) -- (3.025,-1.375) -- cycle;
+\fill[ophdeclared, opacity=0.10] (2.436,0.335) -- (1.250,1.020) -- (0.064,0.335) -- (0.064,-1.035) -- (1.250,-1.720) -- (2.436,-1.035) -- cycle;
+\fill[ophdeclared, opacity=0.16] (1.839,-0.010) -- (1.250,0.330) -- (0.661,-0.010) -- (0.661,-0.690) -- (1.250,-1.030) -- (1.839,-0.690) -- cycle;
+\draw[ophnative!70, line width=0.5pt, line join=round] (0.825,1.025) -- (-0.950,2.050) -- (-2.725,1.025) -- (-2.725,-1.025) -- (-0.950,-2.050) -- (0.825,-1.025) -- cycle;
+\draw[ophnative!70, line width=0.5pt, line join=round] (0.236,0.685) -- (-0.950,1.370) -- (-2.136,0.685) -- (-2.136,-0.685) -- (-0.950,-1.370) -- (0.236,-0.685) -- cycle;
+\draw[ophnative!70, line width=0.5pt, line join=round] (-0.361,0.340) -- (-0.950,0.680) -- (-1.539,0.340) -- (-1.539,-0.340) -- (-0.950,-0.680) -- (-0.361,-0.340) -- cycle;
+\draw[ophdeclared!70, line width=0.5pt, line join=round] (3.025,0.675) -- (1.250,1.700) -- (-0.525,0.675) -- (-0.525,-1.375) -- (1.250,-2.400) -- (3.025,-1.375) -- cycle;
+\draw[ophdeclared!70, line width=0.5pt, line join=round] (2.436,0.335) -- (1.250,1.020) -- (0.064,0.335) -- (0.064,-1.035) -- (1.250,-1.720) -- (2.436,-1.035) -- cycle;
+\draw[ophdeclared!70, line width=0.5pt, line join=round] (1.839,-0.010) -- (1.250,0.330) -- (0.661,-0.010) -- (0.661,-0.690) -- (1.250,-1.030) -- (1.839,-0.690) -- cycle;
+\draw[ophnative, line width=1pt, -{Stealth[length=2mm]}] (-0.950,0.000) -- (0.496,1.205);
+\draw[ophdeclared, line width=1pt, -{Stealth[length=2mm]}] (1.250,-0.350) -- (0.578,1.186);
+\draw[black!70, line width=1pt, -{Stealth[length=2mm]}] (1.250,-0.350) -- (-0.851,-0.016);
+\filldraw[fill=white, draw=black] (0.550,1.250) circle (2.3pt);
+\filldraw[fill=ophnative, draw=ophnative!70!black] (-0.950,0.000) circle (2.8pt);
+\filldraw[fill=ophdeclared, draw=ophdeclared!70!black] (1.250,-0.350) circle (2.8pt);
+\node[font=\scriptsize, anchor=south, inner sep=4pt] at (0.550,1.250) {cell};
+\node[font=\small, text=ophnative!80!black, fill=white, fill opacity=0.8, text opacity=1, inner sep=1.5pt] at (-0.42,0.85) {$v$};
+\node[font=\small, text=ophdeclared!80!black, fill=white, fill opacity=0.8, text opacity=1, inner sep=1.5pt] at (1.16,0.62) {$v^\prime$};
+\node[font=\small, fill=white, fill opacity=0.8, text opacity=1, inner sep=1.5pt] at (0.13,-0.42) {$w$};
+\node[font=\scriptsize, text=ophnative!80!black, anchor=north east, inner sep=3pt] at (-0.950,0.000) {C};
+\node[font=\scriptsize, text=ophdeclared!80!black, anchor=north west, inner sep=3pt] at (1.250,-0.350) {B};
+\node[oph label, text=black, anchor=north] at (0.15,-2.45) {(b) One cell seen by two observers, each in\\ the middle of its own nested balls. The arrow\\ $w$ is the same for every cell: $v^\prime=v+w$.};
+\end{scope}
+\end{tikzpicture}

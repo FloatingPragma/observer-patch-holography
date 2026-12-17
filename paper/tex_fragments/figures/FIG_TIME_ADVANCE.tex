@@ -1,0 +1,34 @@
+% A fixed number of states shared between an observer and the horizon around it.
+\begin{tikzpicture}[>={Stealth[length=2mm]}]
+  \begin{scope}
+    \draw[ophnative, fill=ophlight, line width=1.2pt] (0,0) circle (1.62);
+    \fill[ophdeclared!75] (0,0) circle (0.30);
+    \node[font=\scriptsize, align=flush center] at (0,-0.62) {observer};
+    \draw[ophfail, line width=1.1pt, ->] (2.18,0) -- (1.72,0);
+    \node[font=\scriptsize, text=ophfail, anchor=west] at (1.72,-0.24) {signal};
+    \node[font=\scriptsize, text=ophnative] at (0,1.86) {horizon};
+    \fill[ophdeclared!75] (-2.1,-2.75) rectangle (-1.3,-2.4);
+    \fill[ophnative!55] (-1.3,-2.75) rectangle (2.1,-2.4);
+    \draw[line width=0.5pt] (-2.1,-2.75) rectangle (2.1,-2.4);
+    \node[font=\scriptsize, text=ophdeclared] at (-1.7,-3.0) {$f$};
+    \node[font=\scriptsize, text=ophnative] at (0.4,-3.0) {$1-f$ left to the horizon};
+    \node[font=\footnotesize] at (0,-3.6) {(a) the observer holds a share};
+  \end{scope}
+  \draw[ophdeclared, line width=1.2pt, ->] (3.1,0) -- (4.9,0);
+  \node[font=\scriptsize, text=ophdeclared, align=flush center] at (4.0,0.45) {a pulse of light\\leaves the observer};
+  \begin{scope}[shift={(8.0,0)}]
+    \draw[ophnative, fill=ophlight, line width=1.2pt] (0,0) circle (2.0);
+    \draw[ophnative, line width=0.6pt, dashed] (0,0) circle (1.62);
+    \fill[ophdeclared!75] (0,0) circle (0.10);
+    \node[font=\scriptsize, align=flush center] at (0,-0.42) {observer};
+    \draw[ophfail, line width=1.1pt, ->] (1.80,0) -- (0.24,0);
+    \node[font=\scriptsize, text=ophfail] at (0.95,0.20) {signal};
+    \draw[ophnative, line width=0.9pt, ->] (-1.62,0) -- (-1.97,0);
+    \draw[ophnative, line width=0.9pt, ->] ({1.62*cos(120)},{1.62*sin(120)}) -- ({1.97*cos(120)},{1.97*sin(120)});
+    \draw[ophnative, line width=0.9pt, ->] ({1.62*cos(240)},{1.62*sin(240)}) -- ({1.97*cos(240)},{1.97*sin(240)});
+    \fill[ophnative!55] (-2.1,-2.75) rectangle (2.1,-2.4);
+    \draw[line width=0.5pt] (-2.1,-2.75) rectangle (2.1,-2.4);
+    \node[font=\scriptsize, text=ophnative] at (0,-3.0) {all states left to the horizon};
+    \node[font=\footnotesize] at (0,-3.6) {(b) the horizon has them back};
+  \end{scope}
+\end{tikzpicture}

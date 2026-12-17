@@ -1,0 +1,40 @@
+% Several observers, one order: the past of one record, and the same order as nested diamonds.
+\begin{tikzpicture}[x=1cm,y=1cm]
+% (a) who read whose record
+\begin{scope}
+  \node[font=\sffamily\bfseries\small] at (2.0,5.65) {(a) who read whose record};
+  \foreach \x/\n in {0/P,2/Q,4/R} {
+    \draw[->,ophgrey,line width=0.6pt] (\x,-0.25) -- (\x,4.75) node[anchor=base,yshift=3pt,font=\small,text=black] {\(\n\)};}
+  % all reads, grey
+  \foreach \k in {0,1,2,3} { \pgfmathsetmacro\y{\k*1.1} \pgfmathsetmacro\z{(\k+1)*1.1}
+    \draw[ophgrey!35,line width=0.5pt] (0,\y)--(2,\z) (2,\y)--(0,\z) (2,\y)--(4,\z) (4,\y)--(2,\z);}
+  % the past of Q3
+  \foreach \a/\b/\c/\d in {0/2.2/2/3.3,4/2.2/2/3.3,2/2.2/2/3.3,0/1.1/2/2.2,4/1.1/2/2.2,2/1.1/2/2.2,2/1.1/0/2.2,2/1.1/4/2.2,0/1.1/0/2.2,4/1.1/4/2.2,
+     0/0/2/1.1,4/0/2/1.1,2/0/2/1.1,2/0/0/1.1,2/0/4/1.1,0/0/0/1.1,4/0/4/1.1}
+    \draw[oph arrow=ophnative,line width=0.7pt,shorten >=2.6pt,shorten <=2pt] (\a,\b) -- (\c,\d);
+  \foreach \x in {0,2,4} \foreach \k in {0,1,2} \fill[ophnative] (\x,\k*1.1) circle (2.4pt);
+  \foreach \x/\y in {0/3.3,4/3.3,0/4.4,2/4.4,4/4.4} \filldraw[fill=white,draw=ophgrey,line width=0.6pt] (\x,\y) circle (2.4pt);
+  \filldraw[fill=ophdeclared,draw=ophdeclared] (2,3.3) circle (3pt);
+  \node[font=\scriptsize,text=ophdeclared,fill=white,inner sep=1pt] at (2.98,3.42) {this record};
+  \node[oph label] at (2.0,-0.75) {its past, the same for every observer};
+\end{scope}
+% (b) the same order as nested diamonds, all with their middle at the same time
+\begin{scope}[shift={(9.6,2.25)},scale=0.8]
+  \node[font=\sffamily\bfseries\small] at (0,4.25) {(b) earlier means contained};
+  \draw[ophgrey,densely dotted,line width=0.6pt] (-4.2,0) -- (3.3,0);
+  \filldraw[fill=ophnative!9,draw=ophnative,line width=0.8pt] (0.4,2.7) -- (3.1,0) -- (0.4,-2.7) -- (-2.3,0) -- cycle;
+  \filldraw[fill=ophnative!26,draw=ophnative,line width=0.8pt] (-0.2,1.4) -- (1.2,0) -- (-0.2,-1.4) -- (-1.6,0) -- cycle;
+  \draw[ophdeclared,line width=0.8pt,densely dashed] (-2.6,1.6) -- (-1.0,0) -- (-2.6,-1.6) -- (-4.2,0) -- cycle;
+  \draw[oph arrow=black,line width=0.7pt,shorten <=2.5pt,shorten >=3pt] (-0.2,1.4) -- (0.4,2.7);
+  \fill[ophnative] (-0.2,1.4) circle (2.6pt) (0.4,2.7) circle (2.6pt);
+  \fill[ophdeclared] (-2.6,1.6) circle (2.6pt);
+  \node[font=\small,anchor=west] at (0.02,1.42) {\(e\)};
+  \node[font=\small,anchor=west] at (0.62,2.75) {\(f\)};
+  \node[font=\small,text=ophdeclared,anchor=east] at (-2.8,1.68) {\(g\)};
+  \node[font=\scriptsize] at (-0.2,0.35) {\(D(e)\)};
+  \node[font=\scriptsize] at (1.95,0.35) {\(D(f)\)};
+  \node[font=\scriptsize,text=ophdeclared] at (-3.1,0.35) {\(D(g)\)};
+  \node[font=\scriptsize,text=ophgrey] at (3.6,0) {\(T_0\)};
+  \node[oph label] at (0,-3.75) {\(e\) precedes \(f\): its diamond lies inside.\\\(g\) is unrelated to both.};
+\end{scope}
+\end{tikzpicture}

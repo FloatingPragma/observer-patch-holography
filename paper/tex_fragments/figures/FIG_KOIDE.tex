@@ -1,36 +1,45 @@
-% Figure: the positive-chamber Koide identity for a Hermitian C3 face circulant.
-\begin{tikzpicture}[x=4.2cm,y=3.6cm]
-% (a) Q against rho/a
-\begin{scope}
-\draw[ophgrey, line width=0.5pt] (0,0.25)--(1.04,0.25);
-\draw[ophgrey, line width=0.5pt] (0,0.25)--(0,1.04);
-\foreach \x/\l in {0/0, 0.5/{1/2}, 0.70711/{1/\sqrt2}, 1/1}{\draw[ophgrey] (\x,0.25)--(\x,0.22) node[below, font=\scriptsize, text=ophgrey] {$\l$};}
-\foreach \y/\l in {0.33333/{1/3}, 0.66667/{2/3}, 1/1}{\draw[ophgrey] (0,\y)--(-0.02,\y) node[left, font=\scriptsize, text=ophgrey] {$\l$};}
-\draw[ophnative, line width=1pt, domain=0:1, samples=60] plot (\x,{1/3+2/3*\x*\x});
-\draw[ophgrey, dash pattern=on 1.5pt off 1.5pt] (0.70711,0.25)--(0.70711,0.66667)--(0,0.66667);
-\fill[ophchecked] (0.70711,0.66667) circle (1.6pt);
-\node[font=\scriptsize, text=ophchecked, anchor=north west] at (0.73,0.645) {balance $Q=\tfrac23$};
-\node[font=\scriptsize, anchor=west] at (1.05,0.25) {$\rho/a$};
-\node[font=\scriptsize, anchor=south, rotate=90] at (-0.17,0.64) {$Q$};
-\node[font=\scriptsize, text=ophnative, anchor=west] at (0.06,0.97) {$Q=\tfrac13+\tfrac23(\rho/a)^2$};
-\node[oph label, anchor=north, text width=4.2cm] at (0.52,0.06) {(a) Koide ratio of $\lambda_k^2$ for $\lambda_k\ge0$};
-\end{scope}
-% (b) eigenvalues at balance against delta
-\begin{scope}[xshift=9.9cm, x=1.4cm/30, y=1.2cm]
-\fill[ophchecked!12] (-15,-0.55) rectangle (15,2.55);
-\draw[ophgrey, line width=0.5pt] (-62,0)--(62,0);
-\draw[ophgrey, line width=0.5pt] (-60,-0.55)--(-60,2.6);
-\foreach \x/\l in {-60/{-\pi/3}, -15/{-\pi/12}, 15/{\pi/12}, 60/{\pi/3}}{\draw[ophgrey] (\x,0)--(\x,-0.06); \node[below, font=\scriptsize, text=ophgrey] at (\x,-0.5) {$\l$};}
-\foreach \y in {0,1,2}{\draw[ophgrey] (-60,\y)--(-62,\y) node[left, font=\scriptsize, text=ophgrey] {$\y$};}
-\draw[ophnative, line width=0.9pt, domain=-60:60, samples=121] plot (\x,{1+sqrt(2)*cos(\x)});
-\draw[ophdeclared, line width=0.9pt, domain=-60:60, samples=121] plot (\x,{1+sqrt(2)*cos(\x+120)});
-\draw[ophfail!80!black, line width=0.9pt, domain=-60:60, samples=121] plot (\x,{1+sqrt(2)*cos(\x+240)});
-\node[font=\scriptsize, text=ophnative, anchor=south] at (0,2.42) {$k=0$};
-\node[font=\scriptsize, text=ophdeclared, anchor=west] at (40,0.18) {$k=1$};
-\node[font=\scriptsize, text=ophfail!80!black, anchor=east] at (-40,0.18) {$k=2$};
-\node[font=\scriptsize, anchor=west] at (63,0) {$\delta$};
-\node[font=\scriptsize, anchor=south, rotate=90] at (-75,1.05) {$\lambda_k/a$};
-\node[font=\scriptsize, text=ophchecked, align=center] at (0,1.55) {all\\$\lambda_k\ge0$};
-\node[oph label, anchor=north, text width=5cm] at (0,-0.78) {(b) $\lambda_k/a=1+\sqrt2\cos(\delta+2\pi k/3)$ at balance; the positive chamber is $|\delta|\le\pi/12$ modulo $2\pi/3$};
-\end{scope}
+% The turning triangle (left) and the right triangle that gives the quotient (right).
+\begin{tikzpicture}[>={Stealth[length=2mm]}]
+  % Panel (a): triangle of radius 2 rho centred at a, at balance: a=2.0, rho=a/sqrt2, 2rho=2.828
+  \begin{scope}
+    \draw[ophgrey, line width=0.5pt, ->] (-1.35,-3.55) -- (5.35,-3.55);
+    \draw[ophgrey, line width=0.5pt] (0,-3.45) -- (0,-3.65) node[below left, font=\scriptsize, inner sep=1.5pt] {$0$};
+    \draw[ophgrey!60, line width=0.4pt] (2,0) circle (2.828);
+    % turned copy (phase 0)
+    \draw[ophdeclared, line width=0.7pt, dashed] ({2+2.828*cos(0)},{2.828*sin(0)}) --
+      ({2+2.828*cos(120)},{2.828*sin(120)}) -- ({2+2.828*cos(240)},{2.828*sin(240)}) -- cycle;
+    % phase 7 degrees
+    \foreach \k in {0,1,2} {
+      \coordinate (c\k) at ({2+2.828*cos(7+120*\k)},{2.828*sin(7+120*\k)});
+      \draw[ophnative!70, line width=0.5pt, densely dotted] (c\k) -- ({2+2.828*cos(7+120*\k)},-3.55);
+      \fill[ophnative] ({2+2.828*cos(7+120*\k)},-3.55) circle (2pt);
+    }
+    \draw[ophnative, line width=1.1pt] (c0) -- (c1) -- (c2) -- cycle;
+    \foreach \k in {0,1,2} \fill[ophnative] (c\k) circle (2.2pt);
+    \draw[ophgrey, line width=0.4pt] (2,0) -- (4.828,0);
+    \draw[ophgrey, line width=0.5pt] (2,0) -- (c0) node[midway, above, sloped, font=\scriptsize, text=black] {$2\rho$};
+    \fill[black] (2,0) circle (1.6pt);
+    \draw[ophgrey, line width=0.4pt, densely dotted] (2,0) -- (2,-3.55);
+    \node[below, font=\scriptsize] at (2,-3.6) {$a$};
+    \node[font=\scriptsize] at (5.02,0.17) {$\delta$};
+    \draw[ophgrey, line width=0.6pt] (4.828,0) arc (0:7:2.828);
+    \node[below, font=\scriptsize, text=ophnative] at ({2+2.828*cos(7)},-3.6) {$\lambda_0$};
+    \node[below, font=\scriptsize, text=ophnative] at ({2+2.828*cos(127)},-3.6) {$\lambda_1$};
+    \node[below, font=\scriptsize, text=ophnative] at ({2+2.828*cos(247)},-3.6) {$\lambda_2$};
+    \node[font=\footnotesize] at (2,-4.65) {(a) three shadows of a turning triangle};
+  \end{scope}
+  % Panel (b): legs sqrt3 a and sqrt6 rho
+  \begin{scope}[shift={(7.2,-2.55)}]
+    \fill[ophlight] (0,0) -- (4.4,0) -- (4.4,4.4) -- cycle;
+    \draw[->, ophchecked, line width=1.2pt] (0,0) -- (4.4,0);
+    \draw[->, ophdeclared, line width=1.2pt] (4.4,0) -- (4.4,4.4);
+    \draw[->, ophnative, line width=1.4pt] (0,0) -- (4.4,4.4);
+    \draw[ophgrey, line width=0.5pt] (4.1,0) -- (4.1,0.3) -- (4.4,0.3);
+    \draw[ophgrey, line width=0.5pt] (0.95,0) arc (0:45:0.95);
+    \node[font=\scriptsize] at (1.28,0.5) {$45^\circ$};
+    \node[below, font=\footnotesize, text=ophchecked, align=flush center] at (2.2,-0.08) {even part\\[-1pt]$\sqrt3\,a$};
+    \node[right, font=\footnotesize, text=ophdeclared, align=flush left] at (4.5,2.2) {uneven part\\[-1pt]$\sqrt6\,\rho$};
+    \node[above, font=\footnotesize, text=ophnative, sloped, rotate=45] at (2.05,2.2) {$(\lambda_0,\lambda_1,\lambda_2)$};
+    \node[font=\footnotesize] at (2.9,-2.1) {(b) $Q=2/3$: both parts equally long};
+  \end{scope}
 \end{tikzpicture}

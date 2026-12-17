@@ -1,0 +1,30 @@
+% Figure: carrying a frame around a loop. (a) one contact, two frames, one carry rule; (b) what a closed route returns.
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cell/.style={circle, draw=black!60, fill=white, line width=0.6pt, minimum size=11mm, inner sep=0pt},
+  fr/.style={-{Stealth[length=1.5mm]}, line width=0.5pt, draw=black!50},
+  car/.style={-{Stealth[length=2mm]}, line width=1.1pt, draw=ophnative},
+  gcap/.style={font=\footnotesize, align=flush center, anchor=north}]
+% (a)
+\begin{scope}[shift={(0,0.1)}]
+  \node[cell, minimum size=19mm] (x) at (0,0) {}; \node[cell, minimum size=19mm] (y) at (3.6,0) {};
+  \foreach \a in {90,0} {\draw[fr] (0,0)--(\a:0.8);}
+  \begin{scope}[shift={(3.6,0)}] \foreach \a in {128,38} {\draw[fr] (0,0)--(\a:0.8);} \end{scope}
+  \draw[car] (0,0)--(55:0.82); \draw[car] (3.6,0)--++(68:0.82);
+  \draw[oph arrow=ophdeclared, line width=0.9pt] (x) -- node[above, font=\footnotesize, text=ophdeclared] {$U_{yx}$} (y);
+  \node[font=\footnotesize] at (0,-1.25) {$x$}; \node[font=\footnotesize] at (3.6,-1.25) {$y$};
+  \node[gcap] at (1.8,-2.45) {(a) two neighbours, two frames (grey): the\\carry rule says which direction at $y$\\is the blue direction of $x$};
+\end{scope}
+% (b)
+\begin{scope}[shift={(8.9,0)}]
+  \foreach \k/\t/\a in {1/60/72,2/120/58,3/180/49,4/240/33,5/300/21}
+    {\node[cell] (c\k) at (\t:1.65) {}; \draw[car] (\t:1.65)--++(\a:0.48);}
+  \node[cell, draw=ophnative, line width=1pt] (c0) at (0:1.65) {};
+  \draw[car, dashed] (0:1.65)--++(88:0.5); \draw[car] (0:1.65)--++(8:0.5);
+  \draw[ophfail, line width=0.9pt] (0:1.65)++(88:0.3) arc (88:8:0.3);
+  \foreach \u/\v in {c0/c1,c1/c2,c2/c3,c3/c4,c4/c5,c5/c0} {\draw[oph arrow=ophdeclared, line width=0.9pt] (\u)--(\v);}
+  \node[font=\footnotesize, text=ophfail, anchor=west, align=left] at (2.45,0.42) {what the loop returns};
+  \node[font=\footnotesize, anchor=west, align=left] at (2.45,-0.1) {dashed: sent out};
+  \node[font=\footnotesize, anchor=west, align=left] at (2.45,-0.5) {solid: came back};
+  \node[gcap] at (0.9,-2.35) {(b) a closed route: every cell may rename its own frame,\\and the angle between sent and returned stays the same};
+\end{scope}
+\end{tikzpicture}

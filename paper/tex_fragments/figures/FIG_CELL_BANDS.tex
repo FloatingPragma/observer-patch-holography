@@ -1,0 +1,48 @@
+% Figure: one cell. (a) the four kinds of pairs seen from port 0, (b) the bands of the port Laplacian with the
+% factor of one uniform repair, (c) the Coulomb potential of one unit at port 0, by distance.
+% Port positions: icosahedron with a vertical five-fold axis, orthographic view (as in FIG_GAUGE_LIE_TYPE).
+\begin{tikzpicture}[x=1cm,y=1cm,
+  pt/.style={circle, inner sep=0pt, minimum size=2.6mm, line width=0.5pt},
+  lab/.style={font=\footnotesize, align=flush center},
+  small/.style={font=\scriptsize, align=flush left}]
+% (a) the cell seen from port 0
+\begin{scope}[scale=1.55]
+  \foreach \i/\x/\y in {0/0.000/0.956,1/0.868/0.491,2/0.062/0.689,3/-0.829/0.526,4/-0.575/0.227,5/0.474/0.206,
+    6/0.575/-0.227,7/-0.474/-0.206,8/-0.868/-0.491,9/-0.062/-0.689,10/0.829/-0.526,11/0.000/-0.956}
+    {\coordinate (c\i) at (\x,\y);}
+  \foreach \u/\v in {0/2,1/2,1/6,2/3,2/6,2/7,3/7,6/7,6/10,6/11,7/8,7/11}
+    {\draw[black!22, line width=0.35pt] (c\u)--(c\v);}
+  \foreach \u/\v in {0/1,0/3,0/4,0/5,1/5,1/10,3/4,3/8,4/5,4/8,4/9,5/9,5/10,8/9,8/11,9/10,9/11,10/11}
+    {\draw[black!60, line width=0.5pt] (c\u)--(c\v);}
+  \foreach \i in {1,...,5}{\node[pt, draw=ophnative, fill=ophnative!40] at (c\i) {};}
+  \foreach \i in {6,...,10}{\node[pt, draw=ophdeclared, fill=ophdeclared!40] at (c\i) {};}
+  \node[pt, draw=black, fill=black!70, minimum size=3.2mm] at (c0) {};
+  \node[pt, draw=ophchecked, fill=ophchecked!50, minimum size=3.2mm] at (c11) {};
+\end{scope}
+\node[lab, anchor=north] at (0,-1.75) {(a) seen from the black port:\\
+  \textcolor{ophnative}{5 near}, \textcolor{ophdeclared}{5 far}, \textcolor{ophchecked}{1 opposite}};
+% (b) the bands of L
+\begin{scope}[xshift=3.3cm, yshift=-1.45cm]
+  \draw[oph arrow] (0,-0.1) -- (0,3.45);
+  \node[small, anchor=south] at (0,3.45) {eigenvalue of \(L\)};
+  \foreach \v/\nm/\m/\f in {0/0/1 constant/1,2.763932/5-\sqrt5/3 slow/0.954,6/6/5/0.900,7.236068/5+\sqrt5/3 fast/0.879}{
+    \draw[ophnative, line width=1.1pt] (0.15,0.42*\v) -- (1.15,0.42*\v);
+    \node[small, anchor=east] at (-0.05,0.42*\v) {\(\nm\)};
+    \node[small, anchor=west] at (1.2,0.42*\v) {\m};
+    \node[small, anchor=west, text=ophchecked] at (2.75,0.42*\v) {\(\times\f\)};}
+  \node[small, anchor=south west, text=ophchecked] at (2.6,3.3) {per repair};
+\end{scope}
+\node[lab, anchor=north] at (4.7,-1.75) {(b) four bands; one random repair\\shrinks each by its factor};
+% (c) the potential of one unit
+\begin{scope}[xshift=8.9cm, yshift=0.1cm]
+  \draw[black!50, line width=0.4pt] (-0.3,0) -- (4.5,0);
+  \foreach \d/\h/\t in {0/35/{7/36},1/2/{1/90},2/-7/{-7/180},3/-10/{-1/18}}{
+    \fill[ophnative!45, draw=ophnative] (1.15*\d+0.05,0) rectangle (1.15*\d+0.55,0.05*\h);
+    \pgfmathsetmacro{\yy}{(\h>0) ? 0.05*\h+0.2 : 0.05*\h-0.2}
+    \pgfmathsetmacro{\ly}{(\h>0) ? -0.2 : 0.2}
+    \node[small, anchor=center, align=center] at (1.15*\d+0.3,\yy) {\(\t\)};
+    \node[small, anchor=center, align=center] at (1.15*\d+0.3,\ly) {\(\d\)};}
+  \node[small, anchor=west] at (4.55,0) {seams};
+\end{scope}
+\node[lab, anchor=north] at (10.9,-1.75) {(c) potential of one unit at the\\black port, by distance};
+\end{tikzpicture}

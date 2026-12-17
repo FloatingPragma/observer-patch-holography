@@ -1,34 +1,57 @@
-% Figure: a patch net with interface projections, and the local diamond with strict descent.
-\begin{tikzpicture}[
-  patch/.style={circle, draw=ophnative, fill=ophnative!8, line width=0.7pt, minimum size=11mm, font=\footnotesize},
-  iface/.style={rectangle, rounded corners=1.5pt, draw=ophgrey, fill=white, font=\scriptsize, inner sep=1.6pt},
-  st/.style={circle, fill=black!75, inner sep=0pt, minimum size=1.6mm},
-  rep/.style={-{Stealth[length=2mm]}, line width=0.65pt, draw=ophnative},
-  more/.style={-{Stealth[length=2mm]}, line width=0.65pt, draw=ophnative, dash pattern=on 2.2pt off 1.6pt}]
-% (a) patch net
-\begin{scope}
-\node[patch] (s1) at (0,1.6) {$s_1$};
-\node[patch] (s2) at (2.2,2.1) {$s_2$};
-\node[patch] (s3) at (2.6,0.2) {$s_3$};
-\node[patch] (s4) at (0.3,-0.4) {$s_4$};
-\foreach \a/\b/\l in {s1/s2/{e_{12}}, s2/s3/{e_{23}}, s3/s4/{e_{34}}, s4/s1/{e_{41}}, s1/s3/{e_{13}}}{
-  \draw[ophgrey, line width=0.6pt] (\a)--(\b) node[iface, pos=0.5] {$\l$};
-}
-\node[oph label, anchor=north, text width=5.2cm] at (1.3,-1.15) {(a) Patches $i$ with local states $s_i$; on each overlap $e=\{i,j\}$ the interface projections must agree, $\pi_{i,e}(s_i)=\pi_{j,e}(s_j)$.};
+% Figure: the argument of the consensus paper at a glance.
+% (a) neighbours compare shared calendar pages; (b) every order of repairs leads to one state;
+% (c) a loop of comparisons that does not close.
+\begin{tikzpicture}[x=1cm,y=1cm,
+  cp cap/.style={font=\footnotesize, align=flush center, anchor=north},
+  cp txt/.style={font=\scriptsize, anchor=west, inner sep=0pt},
+  cp st/.style={circle, draw=black!65, fill=white, line width=0.55pt, inner sep=0pt, minimum size=2.6mm},
+  cp town/.style={circle, draw=ophnative, fill=ophnative!14, line width=0.7pt, inner sep=0pt, minimum size=8mm, font=\footnotesize}]
+% (a) calendars
+\newcommand{\cpcal}[5]{% x y name line1 line2
+  \begin{scope}[shift={(#1,#2)}]
+    \filldraw[draw=ophnative, fill=white, rounded corners=1.5pt, line width=0.6pt] (-0.82,-0.62) rectangle (0.82,0.62);
+    \fill[ophnative!25, rounded corners=1.5pt] (-0.82,0.28) rectangle (0.82,0.62);
+    \node[font=\scriptsize\bfseries] at (0,0.45) {#3};
+    \node[cp txt] at (-0.70,0.02) {#4};
+    \node[cp txt] at (-0.70,-0.36) {#5};
+  \end{scope}}
+\begin{scope}[shift={(0,0)}]
+  \cpcal{-1.35}{0.95}{Ann}{feast: Fri}{rain: Mon}
+  \cpcal{1.35}{0.95}{Bob}{feast: {\color{ophfail}Sat}}{swim: Wed}
+  \cpcal{0}{-1.25}{Cleo}{rain: Mon}{swim: Wed}
+  \draw[{Stealth[length=1.8mm]}-{Stealth[length=1.8mm]}, ophfail, line width=0.9pt] (-0.48,0.95)--(0.48,0.95);
+  \draw[{Stealth[length=1.8mm]}-{Stealth[length=1.8mm]}, ophchecked, line width=0.9pt] (-1.15,0.28)--(-0.45,-0.58);
+  \draw[{Stealth[length=1.8mm]}-{Stealth[length=1.8mm]}, ophchecked, line width=0.9pt] (1.15,0.28)--(0.45,-0.58);
+  \node[cp cap] at (0,-2.15) {(a) neighbours compare\\only the pages they share};
 \end{scope}
-% (b) local diamond and descent
-\begin{scope}[xshift=7.6cm]
-\node[st, label={[font=\footnotesize]above:$s$}] (s) at (0,2.6) {};
-\node[st, label={[font=\footnotesize]left:$t$}] (t) at (-1.15,1.45) {};
-\node[st, label={[font=\footnotesize]right:$u$}] (u) at (1.15,1.45) {};
-\node[st, label={[font=\footnotesize]left:$w$}] (w) at (0,0.3) {};
-\node[circle, draw=ophchecked, fill=ophchecked!15, line width=0.8pt, inner sep=0pt, minimum size=2.6mm, label={[font=\footnotesize]right:{normal form}}] (n) at (0,-0.75) {};
-\draw[rep] (s)--(t);
-\draw[rep] (s)--(u);
-\draw[more] (t)--(w);
-\draw[more] (u)--(w);
-\draw[more] (w)--(n);
-\draw[-{Stealth[length=2mm]}, line width=0.6pt, ophgrey] (-2.35,2.75)--(-2.35,-0.85) node[midway, sloped, above, font=\scriptsize, text=ophgrey] {$\mu$ strictly decreases};
-\node[oph label, anchor=north, text width=5.6cm] at (0,-1.15) {(b) Every one-step peak $t\leftarrow s\rightarrow u$ closes at a common $w$ (local diamond) and every accepted repair lowers the measure $\mu$; Newman's lemma then gives one normal form, whatever the order of repairs.};
+% (b) three independent repairs in any order
+\begin{scope}[shift={(5.25,-0.15)}]
+  \coordinate (t) at (0,1.65);
+  \coordinate (a1) at (-1.2,0.65); \coordinate (a2) at (0,0.65); \coordinate (a3) at (1.2,0.65);
+  \coordinate (b1) at (-1.2,-0.6); \coordinate (b2) at (0,-0.6); \coordinate (b3) at (1.2,-0.6);
+  \coordinate (z) at (0,-1.6);
+  \foreach \u/\v in {t/a1,t/a2,t/a3,a1/b1,a1/b2,a2/b1,a2/b3,a3/b2,a3/b3,b1/z,b2/z,b3/z}
+    {\draw[black!30, line width=0.5pt] (\u)--(\v);}
+  \draw[oph arrow=ophnative, line width=1.2pt, shorten >=1.4mm, shorten <=1.4mm] (t)--(a1);
+  \draw[oph arrow=ophnative, line width=1.2pt, shorten >=1.4mm, shorten <=1.4mm] (a1)--(b1);
+  \draw[oph arrow=ophnative, line width=1.2pt, shorten >=1.6mm, shorten <=1.4mm] (b1)--(z);
+  \draw[oph arrow=ophdeclared, line width=1.2pt, shorten >=1.4mm, shorten <=1.4mm] (t)--(a3);
+  \draw[oph arrow=ophdeclared, line width=1.2pt, shorten >=1.4mm, shorten <=1.4mm] (a3)--(b2);
+  \draw[oph arrow=ophdeclared, line width=1.2pt, shorten >=1.6mm, shorten <=1.4mm] (b2)--(z);
+  \foreach \u in {t,a1,a2,a3,b1,b2,b3} {\node[cp st] at (\u) {};}
+  \node[cp st, draw=ophchecked, fill=ophchecked!40, minimum size=3.4mm] at (z) {};
+  \draw[oph arrow] (-1.95,1.65)--(-1.95,-1.6) node[midway, sloped, above, font=\scriptsize, text=ophgrey] {less disagreement};
+  \node[cp cap] at (0,-2.0) {(b) any order of repairs,\\one outcome};
+\end{scope}
+% (c) a loop that does not close
+\begin{scope}[shift={(10.2,0)}]
+  \node[cp town] (p) at (90:1.35) {$x$};
+  \node[cp town] (q) at (330:1.35) {$y$};
+  \node[cp town] (r) at (210:1.35) {$z$};
+  \draw[oph arrow=ophnative, line width=1pt] (p) to[bend left=28] node[font=\scriptsize, right, inner sep=3pt] {$+8$ h} (q);
+  \draw[oph arrow=ophnative, line width=1pt] (q) to[bend left=28] node[font=\scriptsize, below, inner sep=3pt] {$+8$ h} (r);
+  \draw[oph arrow=ophnative, line width=1pt] (r) to[bend left=28] node[font=\scriptsize, left, inner sep=3pt] {$+8$ h} (p);
+  \node[font=\scriptsize, text=ophfail, align=center] at (0,0.08) {once round:\\$24$ h, not $0$};
+  \node[cp cap] at (0,-2.15) {(c) a loop of comparisons\\that does not close};
 \end{scope}
 \end{tikzpicture}

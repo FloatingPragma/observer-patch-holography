@@ -1,0 +1,39 @@
+% Figure: from one comparison to a wave on the screen, in four pictures.
+\begin{tikzpicture}[
+  cell/.style={draw=ophnative!80!black, fill=ophlight, line width=0.6pt, line join=round},
+  num/.style={font=\normalsize}]
+% (a) compare and even out
+\begin{scope}
+  \foreach \y/\l/\r in {1.0/2/0, -0.75/1/1}{
+    \draw[cell] (-1.25,\y) -- (0,\y+0.72) -- (0,\y-0.72) -- cycle;
+    \draw[cell] (1.25,\y) -- (0,\y+0.72) -- (0,\y-0.72) -- cycle;
+    \node[num] at (-0.42,\y) {$\l$};
+    \node[num] at (0.42,\y) {$\r$};}
+  \draw[oph arrow] (-0.95,0.52) -- (-0.95,-0.27);
+  \node[oph label, text=black] at (0,-1.95) {(a) compare,\\ even out};
+\end{scope}
+% (b) the seam keeps the moved charge
+\begin{scope}[xshift=3.65cm]
+  \draw[cell] (-1.25,0.12) -- (0,0.92) -- (0,-0.68) -- cycle;
+  \draw[cell] (1.25,0.12) -- (0,0.92) -- (0,-0.68) -- cycle;
+  \draw[ophdeclared, line width=2.2pt] (0,0.92) -- (0,-0.68);
+  \draw[oph arrow=black] (-0.62,0.12) -- (0.62,0.12);
+  \node[oph label, text=ophdeclared] at (0,1.2) {charge written here};
+  \node[oph label, text=black] at (0,-1.95) {(b) the seam keeps\\ the moved charge};
+\end{scope}
+% (c) what stays free runs around corners
+\begin{scope}[xshift=7.3cm, yshift=0.12cm]
+  \foreach \k in {0,...,5}{
+    \draw[cell] (0,0) -- (60*\k:1.12) -- (60*\k+60:1.12) -- cycle;
+    \draw[ophdeclared, line width=2pt] (60*\k:0.12) -- (60*\k:1.12);}
+  \draw[oph arrow=black, line width=0.8pt] (20:0.62) arc (20:340:0.62);
+  \fill[ophdeclared] (0,0) circle (2.2pt);
+  \node[oph label, text=black] at (0,-2.07) {(c) one free value\\ around every corner};
+\end{scope}
+% (d) the wave
+\begin{scope}[xshift=11.0cm]
+  \node at (0,0.12) {\includegraphics[height=2.55cm, trim=110 23 250 1, clip]{figures/screen_field_drum.pdf}};
+  \node[oph label, text=black] at (0,-1.95) {(d) given a step,\\ waves on a drum};
+\end{scope}
+\foreach \x in {1.82,5.55,9.15}{\draw[oph arrow, line width=1pt] (\x-0.2,0.12) -- (\x+0.2,0.12);}
+\end{tikzpicture}
