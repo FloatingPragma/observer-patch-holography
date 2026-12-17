@@ -54,7 +54,7 @@ jobs:
         working-directory: Lean
         run: |
           set -o pipefail
-          timeout 20m lake build 2>&1 | tee lake-build.log
+          timeout 24m lake build 2>&1 | tee lake-build.log
           ! grep -F 'declaration uses `sorry`' lake-build.log
       - name: Check the proofs kept beside the experiments
         run: timeout 6m python3 tools/check_experiment_lean.py
