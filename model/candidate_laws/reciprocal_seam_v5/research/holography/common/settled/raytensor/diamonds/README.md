@@ -27,6 +27,16 @@ geometry of the specified comparisons. It leaves the physical
 identification in the [spacetime paper](../../../../../../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
 open.
 
+**A second time scale from the field.** D's [unsigned waiting
+experiment](THERMAL.md) determines the midpoint of the unique
+thermal two-point continuation of the signed comparison in D's
+statistical units. If the source shares that thermal time, its
+two banks give **14.23 and 14.25** units per report, consistent
+with π²/log 2. Both intervals exclude the charge timing above.
+Thus the observer comparisons separate two proposed clocks.
+Matching the field scale to a physical source remains an
+independent hypothesis.
+
 ## Two names for Y
 
 Add 1600534000 to D, B, A, C, X, Z, U, T, H, Y at
@@ -92,6 +102,7 @@ m=model.candidate_laws.reciprocal_seam_v5.research.holography.common.settled.ray
 python -B -m "$m.experiment" "$OPH_LDC_ROOT"
 python -B -m "$m.reading"
 python -B -m "$m.duration" "$OPH_LDC_ROOT"
+python -B -m "$m.spectrum" "$OPH_LDC_ROOT"
 python -B -m pytest -q -W error -o consider_namespace_packages=true "$(echo "$m" | tr . /)"
 ```
 
@@ -103,4 +114,4 @@ continuous scatter limit for the proposals. The [reader](reading.py)
 separates the two-duration inference, the blind comparison and
 the ten-filter source fit. [Duration checks](test_duration.py)
 also use a closed two-path formula. With no Collider checkout the
-two external checks skip.
+three external checks skip.
