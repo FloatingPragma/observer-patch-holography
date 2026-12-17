@@ -32,9 +32,8 @@ this is explorer-assisted verification, not a Bitcoin full-node check.
 With a configured Bitcoin Core node, independently verify an individual
 copy using `ots verify -f <original-artifact> <upgraded-proof.ots>`.
 
-`python3 tools/build_fz_registry.py --check` recomputes every manifest and
-artifact hash, with the original/derivative distinction above, and parses each proof with the official client
-(`ots info`, local only) and checks its digest and attestation class. To check
+`python3 tools/check_custody.py` compares every file with `SHA256SUMS`, confirms that each file named by the
+register is here, and replays the upgraded proofs against their block headers. To check
 a proof against the Bitcoin chain, run `ots verify <file>.ots` next to the
 file. The timestamps anchor the bytes independently of any Git history; the
 original custody commits are recorded in the register as provenance.

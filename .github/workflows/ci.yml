@@ -1,7 +1,6 @@
 name: CI
 
-# Fast checks on every push and pull request: the registers, the model test suite and the paper build.
-# The long certificate replays run in nightly.yml and the Lean build in lean.yml. See tools/CI.md.
+# The registers, the tests of the reciprocal seam law and the paper build. The proofs run in lean.yml. See tools/CI.md.
 
 on:
   push:
@@ -14,114 +13,60 @@ permissions:
   contents: read
 
 concurrency:
-  # A pull request cancels its superseded runs. Every other run has a group of its own and finishes:
-  # GitHub shows a cancelled run on main as a failing commit and badge.
+  # A pull request cancels its superseded runs. GitHub shows a cancelled run on main as a failing commit.
   group: ci-${{ github.event.pull_request.number || github.run_id }}
   cancel-in-progress: true
 
 env:
   PYTHONUTF8: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
   # python-flint is installed for the disk tests; keep SymPy on its own number types.
   SYMPY_GROUND_TYPES: python
 
 jobs:
   checks:
-    name: Registers and repository checks
+    name: Registers and tools
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          fetch-depth: 0
-          filter: blob:none
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: requirements.txt
       - run: python -m pip install -r requirements.txt
-      - name: Report grade changes
-        if: github.event_name == 'pull_request' || (github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.before != '0000000000000000000000000000000000000000')
-        env:
-          LEDGER_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
-        run: python tools/report_grade_changes.py --base "$LEDGER_BASE"
-      - name: Registers, axiom consistency, prose style and receipt paths
+      - name: Observables register, scorecard, prose, links and custody
         run: |
-          python tools/check_claim_registry.py
-          python -W error code/audit/test_basis_principle_boundaries.py
           python tools/check_observables.py
-          python tools/build_claim_views.py --check
-          python tools/check_axiom_consistency.py
+          python -m model evaluate --check
           python tools/check_reader_style.py
-          python tools/check_receipt_portability.py
-          python tools/check_lean_native_decide_inventory.py
-          python tools/check_lean_ci_budget.py
-      - name: Tests of the register and CI tools
-        run: python -m pytest -q tools/test_observable_completion.py tools/test_report_grade_changes.py tools/test_check_lean_ci_budget.py tools/test_check_lean_native_decide_inventory.py tools/test_mandatory_suite_shards.py tools/test_ci_lanes.py
-      - name: Documentation policy on changed files
-        if: github.event_name == 'pull_request'
-        run: python tools/check_docs_policy.py --changed "${{ github.event.pull_request.base.sha }}"
+          python tools/check_links.py
+          python tools/check_custody.py
+      - name: Tests of the tools
+        run: python -m pytest -q tools paper/tools
 
-  model:
-    name: Model tests (${{ matrix.part }})
+  law:
+    name: Reciprocal seam law
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - part: reciprocal seam rows 1-19
-            collider: true
-            paths: model/candidate_laws/reciprocal_seam/openwave/row_[01]*
-          - part: reciprocal seam rows 20-26
-            collider: true
-            paths: model/candidate_laws/reciprocal_seam/openwave/row_2[0-6]*
-          - part: reciprocal seam rest
-            collider: true
-            paths: >-
-              model/candidate_laws/reciprocal_seam '--ignore-glob=*/reciprocal_seam/openwave/row_[01]*'
-              '--ignore-glob=*/reciprocal_seam/openwave/row_2[0-6]*'
-          - part: reciprocal seam v4 rows 1-19
-            collider: true
-            paths: model/candidate_laws/reciprocal_seam_v4/openwave/row_[01]*
-          - part: reciprocal seam v4
-            collider: true
-            paths: >-
-              model/candidate_laws/reciprocal_seam_v4 '--ignore-glob=*/reciprocal_seam_v4/openwave/row_[01]*'
-          - part: other laws
-            paths: >-
-              model/candidate_laws --ignore=model/candidate_laws/reciprocal_seam
-              --ignore=model/candidate_laws/reciprocal_seam_v4
-          - part: experiments
-            paths: model --ignore=model/candidate_laws
+    timeout-minutes: 25
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
-      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
           cache: pip
-          cache-dependency-path: |
-            model/requirements.txt
-            model/requirements-tests.txt
-      - run: python -m pip install -r model/requirements-tests.txt
-      - name: Check out the public Collider beside this repository
-        if: matrix.collider
-        run: |
-          git init ../large-defect-collider
-          git -C ../large-defect-collider fetch --depth 1 https://github.com/muellerberndt/large-defect-collider.git ea5ed60b0e1f907b39516e0fbf235a18948c94aa
-          git -C ../large-defect-collider checkout --detach FETCH_HEAD
-      - name: Fetch the archived pre-electric revision
-        run: git fetch --no-tags --depth=1 origin "$(sed -n 's/^REVISION = "\([0-9a-f]*\)"$/\1/p' model/candidate_laws/reciprocal_seam_history/source.py)"
+          cache-dependency-path: requirements.txt
+      - run: python -m pip install -r requirements.txt
       # Namespace packages give every test module its full dotted name, so equal file names never collide.
-      - name: Tests of the model
-        run: python -B -m pytest -q -W error -o consider_namespace_packages=true ${{ matrix.paths }}
+      - name: Tests of the model and of the calculations behind the papers
+        run: python -B -m pytest -q -W error -n 4 --dist loadfile -o consider_namespace_packages=true model code
 
   papers:
-    name: Paper preview build
+    name: Papers and book
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -150,31 +95,21 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install --yes poppler-utils
-      - name: Validate source-bound canonical book PDF assets
-        run: python tools/book_pdf_assets.py
-      - name: Build every review PDF and the book, each within its warning budget
+      - name: Build every paper and the book, each within its warning budget
         run: |
           for attempt in 1 2 3; do
             if python tools/refresh_paper_release.py --preview && \
                python tools/build_book_pdf.py --output "${RUNNER_TEMP}/book.pdf"; then
               exit 0
             fi
-            echo "preview build attempt ${attempt} failed; backing off before retry"
+            echo "build attempt ${attempt} failed; backing off before retry"
             sleep 60
           done
           exit 1
       - name: Require committed PDFs to match the source rebuild
         run: |
-          set -o pipefail
-          find paper flagship extra cosmology -maxdepth 1 -type f -name '*.pdf' -print0 \
-            | while IFS= read -r -d '' pdf; do
-                if ! git ls-files --error-unmatch -- "$pdf" >/dev/null 2>&1; then
-                  echo "::error::Generated PDF is not committed: $pdf. Inspect it and add it to Git."
-                  exit 1
-                fi
-              done
           if ! git diff --quiet -- paper flagship extra cosmology; then
-            echo "::error::The committed PDFs or manifest do not match the source rebuild. Run 'python3 tools/refresh_paper_release.py --preview' and 'python3 tools/build_book_pdf.py', inspect the PDFs, then commit them."
+            echo "::error::The committed PDFs or the manifest do not match the sources. Run 'python3 tools/refresh_paper_release.py --preview', inspect the PDFs, then commit them."
             git diff --stat -- paper flagship extra cosmology
             exit 1
           fi

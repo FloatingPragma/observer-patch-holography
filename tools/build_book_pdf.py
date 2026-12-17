@@ -10,7 +10,6 @@ import subprocess
 import sys
 from pathlib import Path
 
-from book_pdf_assets import stage_book_pdf_assets
 from generate_paper_release_manifest import update_book_manifest_entry
 from reproducible_build_env import build_environment
 
@@ -184,10 +183,22 @@ def rewrite_heading(line: str, unnumbered: bool) -> str:
     return f"{marks} {title}\n"
 
 
-def rewrite_assets(text: str, asset_map: dict[str, Path]) -> str:
-    for source_ref, built_path in asset_map.items():
-        text = text.replace(f"({source_ref})", f"({built_path.as_posix()})")
-    return text
+def stage_figures(text: str) -> str:
+    """Copy the print rendering of every figure the chapters show, and point at the copy.
+
+    Chapters reference ``../assets/<name>.svg``; the committed ``<name>.pdf`` beside it is what
+    the book prints, so the build does not depend on the host's SVG renderer.
+    """
+
+    def stage(match: re.Match[str]) -> str:
+        rendering = REPO_ROOT / "assets" / f"{match.group(1)}.pdf"
+        target = BUILD_DIR / "assets" / rendering.name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(rendering, target)
+        # Relative to BUILD_DIR: an absolute path would make the PDF machine-specific.
+        return f"(assets/{rendering.name})"
+
+    return re.sub(r"\(\.\./assets/([\w-]+)\.svg\)", stage, text)
 
 
 def normalize_tex_symbols(text: str) -> str:
@@ -255,7 +266,7 @@ def polish_tex_layout(text: str) -> str:
     )
 
 
-def render_manuscript(asset_map: dict[str, Path]) -> str:
+def render_manuscript() -> str:
     metadata = f"""---
 title: "{TITLE}"
 subtitle: "{SUBTITLE}"
@@ -290,7 +301,7 @@ geometry:
         unnumbered = is_unnumbered(path)
         rewritten_lines = [rewrite_heading(line, unnumbered) for line in path.read_text().splitlines(keepends=True)]
         body = "".join(rewritten_lines).strip()
-        body = rewrite_assets(body, asset_map)
+        body = stage_figures(body)
         sections.append(body)
         sections.append("")
 
@@ -302,19 +313,9 @@ def build(output: Path) -> None:
     ensure_tool("tectonic")
 
     BUILD_DIR.mkdir(parents=True, exist_ok=True)
-    asset_dir = BUILD_DIR / "assets"
-    staged_assets = stage_book_pdf_assets(asset_dir)
-    # Keep TeX asset references relative to BUILD_DIR. Absolute temporary
-    # paths are machine-specific inputs and Tectonic correctly warns that a
-    # document which embeds them is not reproducible elsewhere.
-    asset_map = {
-        source_ref: output_path.relative_to(BUILD_DIR)
-        for source_ref, output_path in staged_assets.items()
-    }
-
     manuscript_path = BUILD_DIR / "book_manuscript.md"
     tex_path = BUILD_DIR / "book_manuscript.tex"
-    manuscript_path.write_text(render_manuscript(asset_map))
+    manuscript_path.write_text(render_manuscript())
 
     run(
         [
