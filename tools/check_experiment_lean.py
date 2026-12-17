@@ -111,14 +111,9 @@ if __name__ == "__main__":
     if sys.argv[1:] != ["--in-lake-env"]:
         os.chdir(LEAN)
         os.execvp("lake", ["lake", "env", sys.executable, str(Path(__file__).resolve()), "--in-lake-env"])
-    index = int(os.environ.get("EXPERIMENT_LEAN_SHARD", "0"))
-    count = int(os.environ.get("EXPERIMENT_LEAN_SHARDS", "1"))
-    if not 0 <= index < count:
-        sys.exit("Invalid experiment proof shard")
-    every = sources()
-    files = every[index::count]
+    files = sources()
     # One Lean process per core; each holds Mathlib's oleans mapped, which fits a hosted runner's memory.
     with ThreadPoolExecutor(max_workers=max(2, os.cpu_count() or 2)) as pool:
-        passed = sum(pool.map(partial(check, local=local_modules(every)), files))
+        passed = sum(pool.map(partial(check, local=local_modules(files)), files))
     print(f"Experiment Lean files checked: {passed}/{len(files)}")
     sys.exit(int(passed != len(files)))

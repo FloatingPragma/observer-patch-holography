@@ -8,7 +8,7 @@ Two workflows. Each finishes in well under 30 minutes.
   - `law`: the tests of the reciprocal seam law.
   - `papers`: builds every paper and the book and requires the committed PDFs to match.
 - **`.github/workflows/lean.yml`** runs when a proof changes. It rejects admissions, axioms and compiled evaluation, builds
-  the whole library on three runners, and each checks a third of the proofs kept beside the experiments.
+  the whole library and checks the proofs kept beside the experiments, one Lean process per core.
 
 Run the same checks before a push:
 
