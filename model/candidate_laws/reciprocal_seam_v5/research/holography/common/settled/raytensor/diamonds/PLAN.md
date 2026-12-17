@@ -89,3 +89,25 @@ temperature in the inversion. Check the other bank and displaced
 spectra independently. Test the same condition on the durations
 that a running H,Y clock allows. State what thermal equilibrium
 would require in addition to the measured waiting laws.
+
+## Can an uninterrupted release keep the source phase?
+
+**4 · Endpoint comparison after the thermal test.** On the same
+eight homes use one sharp launch at D and release all seven links
+in the recorded priority. The equal-price generator predicts a
+pair of modes separated by the source's quarter turn. Test at
+the end of complete lists. Check the return and the other seven
+homes separately. Compare the same stop with both source banks
+appended, without an intervening reading. Keep a second window
+1,024 lists later and a control with a different surrounding field.
+Use both the neutral and charged tracers from the word comparison.
+Design choices follow an inspection of the release spectrum.
+
+Randomize the stop by adding four independent integers uniform
+from 0 to 127. Form four groups by the remainder modulo four.
+Keep all eight outcomes in each group. Take 2³² independent
+simulated trials per group and setting, seed 202612171814.
+Check the spectral prediction before interpreting a finite
+sample. A complete list identifies a stop on the participants'
+continuing records. A duration in proper units needs a separate
+calibration.
