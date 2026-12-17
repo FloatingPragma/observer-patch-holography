@@ -16,7 +16,7 @@ The six inputs total 126,926 bytes. The program checks their digests and runs of
 | [manifest](data/manifest.json) | [Level 202 run](../../../model/candidate_laws/reciprocal_seam_v5/cloud/receipts/level202-r13952/manifest.json), radius 13,952, seed 2026120202, shot 0 |
 | [guide](data/guide.json) | [Ten origins](../../../model/candidate_laws/reciprocal_seam_v5/openwave/baryons/guide.json), initial loads, seven arrival records per origin and contact ranks |
 | [ruler](data/ruler.json) | [Separate pilot releases](../../../model/candidate_laws/reciprocal_seam_v5/openwave/baryons/GUIDE.md) on the nine, ten and shortcut |
-| [nine_meter](data/nine_meter.json) | [Earlier numerical calibration](../../../model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_meter.md), used for the preparation recipe and duration comparison |
+| [nine_meter](data/nine_meter.json) | [Earlier numerical calibration](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_meter.md), used for the preparation recipe and duration comparison |
 | [profile](data/profile.json) | [V5 follow-up](../../../model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md), terminal means and joint probabilities in billionths |
 | [launches](data/launches.json) | Two selected vectors obtained from the full stationary-line calculation below |
 
@@ -48,4 +48,4 @@ The offline program independently advances these inputs with scalar two-order ro
 
 ## Limits
 
-The replay checks stored terminal values to 2 × 10⁻⁹, pilot contrasts to 10⁻¹² and joint hit rates to 10⁻¹⁰ relative. These are arithmetic tolerances. The test propagates a separate hypothetical probability error of .00005. No shot count is asserted. Exact persistence uses the [spectral assumptions](../../../model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_meter.md#numerical-scope) and one update per cut per period. The bounded replay does not rediagonalize the full spectrum. Including the nearest neighbours reverses the neutral central sign, the outer rim is positive, and the comparison supplies no physical mass ordering.
+The replay checks stored terminal values to 2 × 10⁻⁹, pilot contrasts to 10⁻¹² and joint hit rates to 10⁻¹⁰ relative. These are arithmetic tolerances. The test propagates a separate hypothetical probability error of .00005. No shot count is asserted. Exact persistence uses the [spectral assumptions](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/openwave/row_15/nine_meter.md#numerical-scope) and one update per cut per period. The bounded replay does not rediagonalize the full spectrum. Including the nearest neighbours reverses the neutral central sign, the outer rim is positive, and the comparison supplies no physical mass ordering.

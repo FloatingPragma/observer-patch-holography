@@ -21,9 +21,9 @@ python3 -I -B openwave/13/v5/test_headline.py
 | [guide](data/guide.json) | [Named rows](../../../model/candidate_laws/reciprocal_seam_v5/openwave/baryons/guide.json) | Joined reports and contact ranks |
 | [ruler](data/ruler.json) | [Separate pilots](../../../model/candidate_laws/reciprocal_seam_v5/openwave/baryons/ruler.json) | 36 simulated echoes |
 | [lines](data/lines.json) | [v5 terminal rates](../../../model/candidate_laws/reciprocal_seam_v5/openwave/row_13/lines.json) | Four settings plus six pairs at two phases, four offsets |
-| [steady_floor](data/steady_floor.json) | [Signed calibration](../../../model/candidate_laws/reciprocal_seam_v4/openwave/row_13/steady_floor.json) | Eight lowest stationary prices and split overlaps |
-| [steady_bridge](data/steady_bridge.json) | [Isolated sides](../../../model/candidate_laws/reciprocal_seam_v4/openwave/row_13/steady_bridge.json) | Independent minima when withholding one link |
-| [steady_end](data/steady_end.json) | [Terminal control](../../../model/candidate_laws/reciprocal_seam_v4/openwave/row_13/steady_end.json) | Lag bounds, neutral test input and expected rate |
+| [steady_floor](data/steady_floor.json) | [Signed calibration](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/openwave/row_13/steady_floor.json) | Eight lowest stationary prices and split overlaps |
+| [steady_bridge](data/steady_bridge.json) | [Isolated sides](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/openwave/row_13/steady_bridge.json) | Independent minima when withholding one link |
+| [steady_end](data/steady_end.json) | [Terminal control](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/openwave/row_13/steady_end.json) | Lag bounds, neutral test input and expected rate |
 
 The program checks the v5 manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`,

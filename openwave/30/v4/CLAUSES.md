@@ -1,5 +1,0 @@
-# Reading against the published test
-
-The [criterion](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L136) asks for a massive frequency and wavelength relation in matter. The tag is the lower on the active path. The charge moves with all the electric writes. The positive gap, spatial phase, matched clock records and a moving frequency comparison are directly tested. Independent temporal and spatial projections are essential. The finite difference equation is derived from the two contacts. The recorded wider departures exclude an exact relativistic identity for these wave numbers.
-
-The relation holds approximately over a limited band using a supplied alternating electric field and a calibrated guide. Only two interior stops are available. This supports Partial. The field dependence and velocity mismatch preclude interpreting the half-gap as an absolute particle mass. The [comparison to existing work](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L198) is precedent for reading a bounded dynamic result with supplied pieces. It is no award on v4.

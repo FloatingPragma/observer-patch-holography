@@ -1,4 +1,4 @@
-# OpenWave submission archive
+# OpenWave submission packages
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
@@ -8,24 +8,23 @@ Name the exact observer set when describing an emergent universe. Its causal his
 
 Apply [premise closure on observer records](../AGENTS.md#closing-a-physical-premise) to every row. For an archived run, identify the records the two observers could compare, the instrument that produced them and the precise theorem premise those records establish.
 
-Translate legacy state language into a protocol for observers. Keep the benchmark's physical prediction and spell out the comparison wherever the translation changes what the experiment would measure.
+Translate the benchmark's state language into a protocol for observers. Keep its physical prediction and spell out the comparison wherever the translation changes what the experiment would measure.
 
 **Only package independently reviewed rows with a local Partial or Demonstrated grade and an expected
-OpenWave mark of ⚠️ or ✅ on the same candidate.** Check the candidate's scorecard and scientific review.
-For Reciprocal Seam use the [row forecasts](../model/candidate_laws/reciprocal_seam/openwave/ROW_REVIEW.md)
-and `row_review.expected_mark` in the [criteria](../model/evaluation/openwave_criteria.json).
+OpenWave mark of ⚠️ or ✅ on the same law.** Check the law's
+[scorecard](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) and the scientific review of the row.
 A possible ceiling, a local grade alone or an award on a different pin is insufficient.
-Keep Open rows, 🚧 forecasts and standalone repin drafts with the law. Return superseded or ineligible
+Keep Open rows, 🚧 forecasts and standalone repin drafts with the law. Return ineligible
 packages to the research directory with their original files, paths and digests. Update incoming references.
 
-Prepare `<n>/PR.md` and its data under the row's decimal number. State the audit's verdict and the
+Prepare `<n>/v5/PR.md` and its data under the row's decimal number. State the audit's verdict and the
 expected mark at the head of `PR.md`. Record the exact law, evidence pins, replay and candidate-specific controls.
 Link the beginner-friendly Atlas page. A theorem-led result includes a traceable informal derivation and
 formal proof chain with Lean source links. Audit the outgoing version. The human owner files one PR per row.
 Index a completed package in the [submission index](README.md) and record the filing date, PR and outcome
-when known. Existing dated packages are historical records.
+when known.
 
-Keep research drafts, experiments and their findings with the tested law under `model/candidate_laws/<law>/openwave/`.
+Keep research drafts, experiments and their findings with the tested law under `model/candidate_laws/reciprocal_seam_v5/openwave/`.
 A package on HOLD states that verdict and requests no full credit.
 Record package preparation, exact-version readiness and human filing separately.
 [Submission guidelines](../docs/OPENWAVE_SUBMISSION_GUIDELINES.md#11-the-packet)
