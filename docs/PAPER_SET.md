@@ -21,7 +21,7 @@ self-reference. Read the main paper first. Every other paper can be read alone.
 
 | Paper | What it shows | Part |
 | --- | --- | --- |
-| [Vacuum and Structure Formation](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf) | The size of the screen gives a value for the cosmological constant and the expansion rate | 5 |
+| [The Cosmological Vacuum](../cosmology/oph_cosmological_vacuum_and_structure_formation.pdf) | The size of the screen gives a value for the cosmological constant and the expansion rate | 5 |
 | [The Dark Sector](../cosmology/oph_dark_matter_paper.pdf) | How entropy in shared records can gravitate, and a law for galaxies without a new particle | 3 |
 | [Can Shared Records Explain the Early Sky?](../cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf) | What repair can and cannot say about the uniform microwave sky; one relation between its tilt and the vacuum | 5 |
 | [Finite-Source Cosmology](../cosmology/oph_cosmology_finite_source_cmb_program.pdf) | Opposite charges written on one seam, and the sign of the temperature and polarization cross-power | 3 |

@@ -8,32 +8,10 @@ __pycache__/
 *.blg
 .pytest_cache/
 *.synctex.gz
-translations
+.venv/
 temp
 *.zip
-!/model/experiments/archived_record_sources.zip
-!/model/candidate_laws/interval_echo/openwave/interval_echo_evidence.zip
-!/model/candidate_laws/interval_echo/openwave/submission/M10_3_REVIEW.zip
 *.tar
 *.tar.gz
 *.tgz
 *.7z
-
-# In-flight producer checkpoints, deleted on completed runs
-/code/particles/calibration/wz_upstream_completion/outputs/certified_wz_contours_checkpoint.json
-/code/particles/calibration/wz_upstream_completion/outputs/certified_second_sheet_poles_checkpoint.json
-
-# Local release and verification environment
-.venv/
-model/benchmarks/eight_slot_torus/runs/
-
-# Retained review downloads and exact evidence linked from filed submissions
-!/model/candidate_laws/mamenas_visser/openwave/review_packets/OW-*.tar.gz
-!/model/candidate_laws/mamenas_visser/openwave/review_packets/row_0[1-7]/**/OW-0[1-7].zip
-!/model/candidate_laws/mamenas_visser/openwave/review_packets/row_*/source.tar.gz
-!/model/candidate_laws/mamenas_visser/openwave/review_packets/row_*/PREVIOUS.tar.gz
-!/model/candidate_laws/mamenas_visser/openwave/review_packets/mamenas_visser_particle_review_HOLD.tar.gz
-!/model/candidate_laws/mamenas_visser/openwave/review_packets/particle_source_clock_research.tar.gz
-!/model/candidate_laws/mamenas_visser/openwave/review_packets/particle_submission_delivery/validation/upstream_live_docs_88bc.tar.gz
-!/openwave/2026-11-21-row-04-pr-745/author-release/row-04-evidence.zip
-!/openwave/2026-11-30-row-08-under-preparation/source.tar.gz

@@ -1,28 +1,14 @@
-# Core dependencies for the mandatory scientific receipt suite (pytest.ini: testpaths = code).
-# Pinned and verified from a clean clone on CPython 3.12.
-#
-# mpmath and sympy are imported across code/ and require explicit declarations
-# for clean-clone collection (see the reproduction guide).
-#
-# Optional lanes keep their own extras and stay opt-in:
-#   code/ibm_quantum_cloud/requirements-ibm.txt   IBM / Qiskit hardware lane (OPH_RUN_IBM=1)
-#   code/particles/requirements-quantum.txt        qiskit ancillary experiments
-numpy==2.5.3
+# Everything the model, the calculations behind the papers and the tools import. Pinned for CPython 3.12.
+numpy==2.3.5
 scipy==1.18.1
-mpmath==1.3.0
 sympy==1.14.0
-PyYAML==6.0.3
-jsonschema==4.26.0
-cryptography==50.0.2
-pytest==9.1.1
-# Archived observer-dynamics controls import the simulator graph/plot modules;
-# the pinned CAMB interpolator is exercised without running transfer evolution.
-matplotlib==3.11.2
+mpmath==1.3.0
 networkx==3.7
-camb==1.6.6
-# Frozen-prediction custody (evidence/custody/): `ots info` parses the detached
-# OpenTimestamps proofs locally, without network access. The client cannot
-# start on Windows (python-bitcoinlib finds no OpenSSL there), so it is skipped.
+python-flint==0.9.0      # exact ball arithmetic
+PyYAML==6.0.3
+pytest==9.0.2
+pytest-xdist==3.8.0
+# Reading the timestamps of the frozen predictions (evidence/custody). The client does not start on Windows.
 opentimestamps-client==0.8.0; sys_platform != "win32"
 opentimestamps==0.5.0; sys_platform != "win32"
 python-bitcoinlib==0.12.2; sys_platform != "win32"
