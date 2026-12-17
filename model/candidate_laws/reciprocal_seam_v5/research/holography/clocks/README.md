@@ -44,7 +44,7 @@ enrolled edge. A shortest path attains the threshold. See
 [the receipt-shell proof](../../../../../../Lean/Geometry/ObserverReceiptShells.lean),
 theorem **new_receipt_iff_graph_shell**, applied with a record at the
 chosen origin, and the dependency argument beside
-[the common-chart proposition](../../../../../../paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex#L22406).
+[the common-chart proposition](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex#L22406).
 A dependency includes consulting a retained record. It need not deliver a
 fresh signal. None of the following optical assumptions is an archived
 flight measurement.
@@ -66,7 +66,7 @@ so \(\eta(F(t))=\eta(t)+2R\). Then
 Thus \(\ddot a\ge0\) throughout implies a convex return map.
 This includes flat static, coasting and exponentially expanding
 descriptions. It is a return-time test complementary to the
-[three calibrated stretch readings](../../../../../../paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex#L22597).
+[three calibrated stretch readings](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex#L22597).
 
 Require just these four positive dependencies to be physically causal.
 

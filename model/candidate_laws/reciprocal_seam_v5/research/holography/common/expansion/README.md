@@ -41,7 +41,7 @@ If the dates have error at most $\epsilon_i$ in sender units, subtract $2\epsilo
 
 ### A sufficient comparison for the de Sitter branch
 
-Use the optical chart, calibrated current interval and rate agreement of [the pair-history proposition](../../../../../../../paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex#L21059). Under these hypotheses the [interval clock proof](../../../../../../../paper/tex_fragments/OBSERVER_VOLUME_HISTORY.tex#L836) gives the following test on the two detours. The proper clock is fixed by the oriented modular readings, with $X=e^{-\kappa s}$ at each reception. Compute the product $P$ of extended-to-base differences in **X** at the two senders, always taking positive differences.
+Use the optical chart, calibrated current interval and rate agreement of [the pair-history proposition](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex#L21059). Under these hypotheses the [interval clock proof](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/paper/tex_fragments/OBSERVER_VOLUME_HISTORY.tex#L836) gives the following test on the two detours. The proper clock is fixed by the oriented modular readings, with $X=e^{-\kappa s}$ at each reception. Compute the product $P$ of extended-to-base differences in **X** at the two senders, always taking positive differences.
 
 * For the expanding half-line optical dates are affine in $-X$, so $P=1$.
 * For a finite interval the dates have form $B-A X/(1+kX)$ with $k>0$. For one sender write $(X_1,X_2)$ at the base and $(X'_1,X'_2)$ at the extension. Each $X'_j<X_j$. The optical ratio exceeds the X ratio by the factor $\prod_j(1+kX_j)/(1+kX'_j)>1$.

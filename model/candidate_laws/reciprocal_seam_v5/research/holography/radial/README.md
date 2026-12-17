@@ -61,7 +61,7 @@ $$
 
 These are angular mixtures on increasing neighbourhoods. The transform is invertible, so any three screen columns admit a unique opening under each fixed calibration. The forward propagation verifies all entries in exact integer arithmetic. A fourth layer is invisible through these stops. Since $A$ is a stochastic symmetric matrix with spectrum in $[0,1]$, the full transfer spectrum lies in $[-2\beta\cos(\pi/5),1+2\beta\cos(\pi/5)]\subset(-2,2)$. Each mode has bounded oscillatory evolution. At $\beta=1/2$ the induced maximum row bounds of the three inverse rows are 2, 12 and 68 for errors on the cumulative screen table. This is a finite conditioning statement.
 
-In each angular eigenmode this is the known-coefficient triangular step of [the finite boundary inverse](../../../../../../paper/tex_fragments/OBSERVER_SURFACE_DYNAMICS.tex#L1613). The separate [Jacobi uniqueness proof](../surface/RailRadial.lean#L55) concerns pulse calibration. This archive has no independent unit-pulse return series from which to identify the coefficients.
+In each angular eigenmode this is the known-coefficient triangular step of [the finite boundary inverse](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/paper/tex_fragments/OBSERVER_SURFACE_DYNAMICS.tex#L1613). The separate [Jacobi uniqueness proof](../surface/RailRadial.lean#L55) concerns pulse calibration. This archive has no independent unit-pulse return series from which to identify the coefficients.
 
 ## Which depth is forced within the class?
 

@@ -25,7 +25,7 @@ Each of 33 held preparations gives 24 single and 276 paired tests. All 9,900 cou
 
 ## A clock test with unknown origins and gains
 
-The [scalar fold](../../../../../../../paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex#L20654) supplies a conditional comparison. Test whether for separated, non-null events in a conformally Minkowskian chart the measured magnitudes have the form
+The [scalar fold](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex#L20654) supplies a conditional comparison. Test whether for separated, non-null events in a conformally Minkowskian chart the measured magnitudes have the form
 $$
 D_{ij}=|K_{ij}|^{-1/\Delta}
  =g_i g_j\left|\|\mathbf x_i-\mathbf x_j\|^2-(\eta_i-\eta_j)^2\right|,

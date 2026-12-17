@@ -2,7 +2,7 @@
 
 **2a · Observer measurements and effective fields.** The booked hand supplies a signed line. Using it directly as the only positive-frequency Gaussian surface contraction fails a necessary scalar test. Its second and fourth Wick readings have disjoint spectra. A synchronized pair of copies supplies the missing frequency in a constructed comparison algebra. On six even angular modes a specified normalization yields the relative normal wave numbers squared $1$ and $4/5$. The native observations leave a flat alternative. They have not selected either scalar comparison.
 
-[Receipt](result.json) · [Replay](identify.py) · [Tests](test_identification.py) · [Grant counts](../../band/counts.json) · [Instrument](../../../../detector.py) · [Scalar theorem](../../../../../../../paper/tex_fragments/RECIPROCAL_SEAM_SURFACE_SKY.tex)
+[Receipt](result.json) · [Replay](identify.py) · [Tests](test_identification.py) · [Grant counts](../../band/counts.json) · [Instrument](../../../../detector.py) · [Scalar theorem](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/paper/tex_fragments/RECIPROCAL_SEAM_SURFACE_SKY.tex)
 
 ## Which records carry the line?
 
@@ -28,7 +28,7 @@ has predicted means $\pm178.8125$ and Hoeffding allowance $\sqrt{\log(2000)\sum 
 
 ## Exact test and a minimal frequency extension
 
-For the Wick prescription of **thm:normal-translation**, the ordered covariances are $W_A=4H^2$, $W_B=128\pi^2H^4$, $W_{AB}=0$ for Gaussian contraction $H$. Powers here are entrywise. If $H_{ij}(n)=K_{ij}z_n$, then the only lines are $2\theta$ and $4\theta$. A nonzero normal rotation of the two channels requires common temporal support. Angular projections, stationary linear history filters including the phase of [prop:history-filter](../../../../../../../paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex), and averaging identical independent copies do not create it. This exclusion concerns the one-line Gaussian identification. Higher positive frequencies, nonlinear operations or an independently read second channel change the premise.
+For the Wick prescription of **thm:normal-translation**, the ordered covariances are $W_A=4H^2$, $W_B=128\pi^2H^4$, $W_{AB}=0$ for Gaussian contraction $H$. Powers here are entrywise. If $H_{ij}(n)=K_{ij}z_n$, then the only lines are $2\theta$ and $4\theta$. A nonzero normal rotation of the two channels requires common temporal support. Angular projections, stationary linear history filters including the phase of [prop:history-filter](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex), and averaging identical independent copies do not create it. This exclusion concerns the one-line Gaussian identification. Higher positive frequencies, nonlinear operations or an independently read second channel change the premise.
 
 One extra line suffices. Here is an operator realization conditional on access to synchronized replicas and the indicated ordered products. In the constant plus slow subspace write $g$ for the constant unit vector and $x_i$ for the slow unit vector. Put $X_i=|g\rangle\langle x_i|+|x_i\rangle\langle g|$. Evolution during the same booked exposures gives
 $$
