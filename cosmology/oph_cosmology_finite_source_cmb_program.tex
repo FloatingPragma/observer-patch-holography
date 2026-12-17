@@ -686,6 +686,149 @@ the phases and the conversion to \(\mu{\rm K}^2\). A conclusion about
 primordial physics requires the source and transfer hypotheses as well
 as the comparison with measured bins~\cite{ophcontracts}.
 
+\subsection{A stationarity test at observer 0}
+\label{sec:early-stationarity}
+
+Does the repair pulse itself furnish a stationary radiation
+spectrum? Use the level-202 Reciprocal Seam v4 cut of radius
+\(13{,}952\), shot zero. Observer 0 at \(1597151118\) records
+its first home report at its own time zero. The opening journal
+allows four different first field increments from two nearby
+transfers. The separate electric record selects one. For a
+simulated follow-up supply a trigger after the writes, one free
+field step per continuing local record and an ensemble of
+independent fair choices at the strict contacts, with zero
+initial magnetic shift. A single fixed shot supplies no such
+ensemble variance.
+
+Observer 0 and \(1597151119\) correct their opposite signs on
+the shared seam. At matched counts 2 through 4, take the two
+electric differences with weights \(a=(-1,0,1)\) and
+\(b=(1,-2,1)\). For a stationary excess with nonnegative mode
+weights, each line of phase \(\theta\) obeys
+\[
+ \frac{|1-2e^{i\theta}+e^{2i\theta}|^2}{|e^{2i\theta}-1|^2}
+ =\tan^2(\theta/2)\le\frac12 .
+\]
+Indeed the squared difference across each edge is at most
+twice the sum of the endpoint squares. Summing over a face
+with at most six times its area in incident edges bounds the
+area-normalized eigenvalue by 12. Thus
+\(\cos\theta=1-m/18\ge1/3\). Both filters annihilate the
+static line. The inequality survives summation with positive
+weights in the same absolute units.
+
+The excess variances above the respective blanks are
+\(.00264630\) and \(.04480356\). A rational propagation over
+327 seams gives their ratio
+\(1735781685780577/102523139853457=16.93063\) to five decimals.
+This link was selected after inspecting nine comparisons.
+Repeating the same sharp transfers removes the excess.
+The stationary addition fails for this immediate pulse ensemble
+and trigger. Radiation at later times and a prepared spectral
+detector require separate comparisons.
+
+\subsection{Can a prepared observer predict the microwave dipole spectrum?}
+\label{sec:guide-firas}
+
+A frequency comparison tests more than the location of a maximum.
+We use the 43 measured dipole intensities of the Far Infrared
+Absolute Spectrophotometer on the Cosmic Background Explorer
+satellite~\cite[Table 3]{fixsenDipole}. This is a retrospective
+comparison with the intensity column. The instrument calibration
+and Galactic cuts enter those data. We do not reconstruct a
+monopole by adding residuals to a chosen blackbody.
+
+The model input is a simulated follow-up to the radius \(13{,}952\)
+level-202 registration of Reciprocal Seam v4, shot zero.
+Group \(A\) measures two prepared colour paths, each of
+\(3088\) holders. On sites \(1542\)--\(1545\) the two
+launch profiles are \((1,1,0,0)/\sqrt 2\) and
+\((1,1,-1,-1)/2\). Multiply their ordered sign returns at
+equal lags, counting two local writes per sweep from release.
+Use the interval thermometer of~\cite{ophEinstein} with 768
+positive lags, \(r_n=\operatorname{artanh}(n/768.5)/\pi\)
+and phase averaging over the outer half of the sampling cells.
+For the weaker response \(R\), set
+\(b=\log[R(-1)/R(1)]\), \(s=b k_{\rm B}T/h\), \(x=\nu/s\).
+Supply the two-polarization gain and invariance of \(I_\nu/\nu^3\)
+under a boost. The rest intensity and first-order dipole are
+\[
+ I_\nu=\frac{2hs^3}{c^2}
+ \left[\frac{2\sin(xr_1/2)}{r_1}\right]^2 R(x),\qquad
+ A_\nu=\frac{\Delta T}{T}
+ \left(3I_\nu-\nu\frac{d I_\nu}{d\nu}\right).
+\]
+For this comparison take \(T=2.725\) K and the independent
+radiometer amplitude \(3.353\) mK with the beam correction
+undone, \(\Delta T=3.350\) mK~\cite[Section 5.2]{fixsenDipole}.
+No dipole intensity is fitted. Sample the nominal grid of
+spacing \(0.4538\,{\rm cm}^{-1}\).
+
+\begin{center}
+\begin{tabular}{lrrr}
+\hline
+Intensity in \({\rm kJy\,sr}^{-1}\) & Satellite & Guide & Blackbody\\
+\hline
+Lowest channel, \(2.27\,{\rm cm}^{-1}\) & \(458\pm7\) & 423.147 & 423.147\\
+Peak channel, \(7.26\,{\rm cm}^{-1}\) & \(1645\pm6\) & 1619.632 & 1619.628\\
+\hline
+\end{tabular}
+\end{center}
+All three maxima fall in the same channel, centred near
+\(217.67\) GHz. The dipole maximum differs from the maxima of
+the rest spectrum. Equal sweep intervals in the guide estimator
+move the peak to \(6.81\,{\rm cm}^{-1}\) and give negative rest
+intensities in 36 channels.
+
+For residuals \(d\) the quadratic discrepancy
+\(d^{\mathsf T}\Sigma^{-1}d\) is \(90.35\) for the guide and
+\(90.46\) for the blackbody on the 29 channels with
+\(h\nu/(k_{\rm B}T)\le8\). Including the 14 channels beyond
+this band gives \(106.76\) and \(106.53\).
+Use the published approximate correlation by channel separation
+and quoted errors, adding coherent amplitude, temperature and
+frequency shifts in quadrature. The scales are
+\(\sqrt{24^2+6^2}\,\mu{\rm K}\), \(.001\) K and
+\(.03\) percent. With one common Gaussian covariance, the
+distance between the two predicted vectors in units of the
+whitened noise is \(.01760\) on the 29 channels. Projection
+along their difference gives optimal equal-prior accuracy
+\(\Phi(.01760/2)=.5035\), where \(\Phi\) is the standard
+normal distribution function. The two predictions are hard
+to distinguish even though both miss the low channel.
+The rounded historical covariance limits the interpretation
+of these scores.
+
+\paragraph{A coincidence distinguishes equal spectra.}
+Take the same two paths and form the ordered matrix \(C\)
+of twelve consecutive product readings \(J_j\). Select the
+weaker line nearest unit frequency by solving
+\(i\Im(C)f=\lambda\Re(C)f\) with frequency
+\(2\operatorname{artanh}|\lambda|\).
+For \(B=\sum_j f_jJ_j\) on the blank \(\Omega\), the line has
+\(\langle BB\rangle=0\). Propagating both marks on each path
+gives
+\[
+ G=\frac{\|B^2\Omega\|^2}{\|B\Omega\|^4}=2.28995 .
+\]
+Restrict the detector on each path to the blank and one mark.
+Its action on the blank is unchanged, so the complete matrix
+\(C\) agrees. A second insertion can return only the blank,
+giving \(G=0\). For a coherent sum of \(M\) independent copies
+normalized by \(\sqrt M\), the two possible pairings of
+distinct copies give \(G_M=2+(G-2)/M\). Thus even a common
+limiting coincidence of two does not identify the finite
+detector. A photon interpretation requires a correspondence
+between these operations and those of the counters.
+
+The channel table and calibration checks are in
+\path{model/candidate_laws/reciprocal_seam_v4/research/surface_readings}.
+This comparison tests a prepared detector and a supplied
+radiation law. It does not identify the emitted signals or
+the sky received by observer 0 with those measured by the
+satellite.
+
 \section{How far does the agreement extend?}
 \label{sec:agreement}
 
@@ -794,6 +937,12 @@ FloatingPragma. \href{https://github.com/FloatingPragma/observer-patch-holograph
 \bibitem{ophobservers}
 B.~M\"uller et al., \emph{Observers Are All You Need}.
 \href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/observers_are_all_you_need.pdf}{Paper}.
+
+\bibitem{fixsenDipole}
+D.~J.~Fixsen et al.,
+\emph{The Cosmic Microwave Background Spectrum from the Full
+COBE FIRAS Data Set}, Astrophysical Journal \textbf{473}, 576 (1996).
+\href{https://lambda.gsfc.nasa.gov/data/cobe/firas/doc/FES4_APP_A.pdf#page=21}{Dipole spectrum, Table 3}.
 
 \bibitem{fixsen}
 D.~J.~Fixsen. \emph{The temperature of the cosmic microwave background}.

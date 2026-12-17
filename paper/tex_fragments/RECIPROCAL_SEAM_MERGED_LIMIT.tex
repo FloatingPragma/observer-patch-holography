@@ -1,0 +1,833 @@
+\subsection{What changes when some gateways stay closed?}
+\label{sec:merged-reading}
+
+Observer 0 can learn a signed difference from a pair elsewhere in
+its component. It can also add readings along a path. What speed
+should it use when it compares two broad pulses? A closed gateway
+identifies two corners of the field chart. Crossing several such
+corners costs no difference. The effect survives refinement. We
+derive the factor in the speed, give a lower bound without fitting
+a wave and then test a prediction on the Level 8 enrollment.
+
+There are three separate inputs. The registered enrollment and the
+first receipts say who could compare records. The phase experiment
+of Section~\ref{sec:phase-transfer} on copies of the free field
+gives a further set of readings. Finally a statement about a
+sequence of charts is needed to take a continuum limit. We give
+conditions on the charts themselves and prove them almost surely
+for independent offers. A fixed seed on a finite list of levels
+does not certify those conditions.
+
+\paragraph{Which differences are available?}
+Write $N=2^L$ for the number of subdivisions of a base side.
+Use the original triangular mesh, with one observer per small
+triangle. Call a bond missing if the two owners across it do not
+both enroll. For the component under comparison, identify the
+ends of every missing bond and of every bond between owners
+outside the component. Denote a resulting class by $[x]$ and
+its area in chart units by $A_{[x]}=\sum_{y\in[x]}\deg(y)/6$.
+Even an enrolled seam has zero transverse reading if its ends
+in the corner mesh coincide after this identification. This
+happens on a bridge of the owner graph.
+
+A test $F=\sum_x f_x q_{[x]}$ with $\sum f_x=0$ is a sum of signed
+seam differences on paths to any root. Each collapsed difference
+contributes zero. If $F=\sum_s a_s E_s$ and $G=\sum_t b_t E_t$,
+put $W_f([x])=\sum_{y\in[x]}f_y/\sqrt{A_{[x]}}$.
+On the declared transverse vacuum with fixed sources,
+\begin{equation}
+\begin{split}
+ H_{fg}(n)&=\sum_{s,t}a_s b_t M_{st}(n)
+ =W_f^{\mathsf T}\cos(n\phi) W_g,\\
+ &=\frac{\Im\langle F(n-1)G(0)\rangle-
+               \Im\langle F(n+1)G(0)\rangle}{\kappa h},
+ \qquad \phi=2\arcsin(h\sqrt M/2).
+\end{split}
+\label{eq:merged-count}
+\end{equation}
+Here $h=1/3$ and the last equality uses
+$\sin\phi=h\omega$ in each mode. This also gives the real
+ordered covariance with the factor $\sqrt{2\omega/\kappa}$ on
+each test. Thus two routes give the same response at every lag,
+including its sign. The formula needs no direct measurement of
+a modal coordinate. Use the individual phase increments for
+disjoint pairs and self readings. Where two addresses share an
+owner, recover the cross term by the third outward difference
+as in Proposition~\ref{prop:boundary-pointers}. A missing third
+address gives zero. With errors at most $\epsilon$ in each
+normalized increment $f_{st}$ and the branches resolved, the
+error in $H$ is at most $54\epsilon\|a\|_1\|b\|_1$. The second
+difference costs 36 and the third-address rule costs at most
+$3/2$. This estimate need not stay small as the aperture grows.
+Each stop refers to matched written records on the participants'
+clocks, with the same modular calibration assumptions as in
+Proposition~\ref{prop:patch-scalar}.
+
+\paragraph{The refinement hypothesis.}
+The parameter for ideal independent offers is
+$\rho=1-(15/16)^2=31/256$, the probability of a missing bond.
+A raw cluster is a connected component of the missing bonds
+on native vertices, including singletons. Write $D(x)$ for
+the raw cluster at $x$. Use either the whole polyhedral sphere
+of base side one, $a=1/N$, or a planar window of spacing $a=1/R$
+with $R\to\infty$, $R/N\to0$, whose centre is many $R$ from
+the sides of its base triangle. In the latter case use every
+fixed bounded box in the rescaled plane.
+\begin{enumerate}[label=(\roman*)]
+\item In each fixed rectangular subregion of a flat face in the
+coordinates under consideration, frequencies of every finite
+pattern of missing bonds tend to the independent Bernoulli
+probabilities with parameter $\rho$. Rational boxes suffice.
+\item The site average of $|D(x)|^4$ stays bounded on the
+whole sphere in the compact case, or in each fixed box in the
+planar case. On the entire mesh $\max_x |D(x)|=o(1/a)$.
+\item Use the exterior component of enrolled owners, specified
+below. For a claim about observer 0 require that 0 belongs to it.
+\end{enumerate}
+The planar assertion can be applied to a finite set of such
+windows with mutual distances much larger than $R$. The
+hypotheses concern the enrollment comparisons at the indicated
+scales. They do not require the offers on separate levels to be
+independent.
+
+\begin{lemma}[Extent of the identifications]
+\label{lem:merged-cells}
+Under (i) and (ii) the exterior chart has the local limiting
+law of the plane with finite enclosed regions absorbed. The
+squared diameters of its classes in mesh units are uniformly
+integrable under site averaging. For independent directed offers,
+(i) and (ii) hold almost surely on the compact refinements and
+for all the indicated plane windows with $R=N^\gamma$ rounded
+to an integer, for each fixed $0<\gamma<1$.
+\end{lemma}
+\begin{proof}
+Draw the missing bonds. The open regions of their complement
+correspond to the components of triangles joined by enrolled
+gateways. Indeed a path may avoid all mesh vertices and cross
+bonds transversely. For each connected drawing fill the small
+sides of its simple cycles. A raw cluster of $k$ vertices and
+all these small sides lie in a disk of radius at most $Ck$ in
+mesh units. This follows by developing a flat disk or a disk
+about a single cone tip, since $k=o(N)$ and the cone angles are
+fixed. The disk contains at most $C'k^2$ vertices. The outermost
+filled drawings are disjoint. The region outside them is
+connected, since a separation by a finite embedded graph
+requires a separating cycle (decompose the boundary into closed
+edge walks and then simple cycles). This region defines the
+exterior. Identifying across every non-seam collapses each
+outermost filled drawing to one class, including the vertices
+of any drawings nested inside. Trees require no filling.
+
+For a site in such a class let $d_x$ denote its diameter. The
+contribution of raw clusters of size above $K$ to the sum of
+$d_x^2$ is at most
+\[
+ C\sum_{D:\, |D|>K}|D|^4
+ \ \le\ \frac{C}{K}\sum_x |D(x)|^4 .
+\]
+In a plane window take the last sum over a fixed enlargement,
+by the maximum condition. This proves the tail assertion.
+Keeping only drawings of size at most $K$ makes the rule at a
+site a finite pattern test. The discarded site fraction tends
+to zero uniformly, by the same count using $C'k^2$ per drawing.
+Apply (i) and then let $K$ grow. This argument includes any
+fixed number of neighbouring classes. Near the base sides the
+discarded strips have vanishing area and the same tail bound.
+
+For independent offers the missing bonds are independent. A
+self-avoiding missing path of length $l$ from one site has
+probability at most $(6/5)(5\rho)^l$ after summing over paths.
+Since $5\rho<1$, the radius has an exponential tail and the size
+has moments of all orders. A union bound over the mesh and
+summability in $L$ give maximum radius $O(\log N)$ and maximum
+size $O(\log^2 N)$ almost surely. In the infinite plane the sum
+of the probabilities that distant drawings surround a fixed
+site is finite by the same estimate. There is an exterior of
+positive density. For example, force all bonds in a large disk
+to be present. A surrounding missing cycle outside it has
+conditional probability tending to zero by the path bound and
+independence. Paths between exterior triangles can detour around
+the finitely many filled drawings met by a finite segment.
+
+For the averages truncate the cluster search at $B\log N$,
+with $B$ large enough for the preceding summable bound. The
+summands for (ii) are bounded by $C\log^8 N$. A single bond
+affects at most $C\log^2 N$ summands. On a box of order $R^2$
+sites the bounded differences inequality therefore bounds the
+probability of a fixed deviation of the average from its mean by
+$2\exp(-cR^2/\log^{20}N)$. The means stay bounded by the uniform
+moments. The same argument for a fixed pattern gives (i).
+The count of possible translated boxes on a face with lattice
+coordinate sides is polynomial in $N$. Taking a countable
+intersection for rational sizes and patterns proves the claim,
+including the global estimate with $R=N$. This argument makes
+no assertion that any one named observer always lies outside
+the enclosed regions.
+\end{proof}
+
+\subsection{A speed from registered comparisons}
+\label{sec:merged-speed}
+
+Use the stationary probability law in Lemma~\ref{lem:merged-cells}
+to compute a number $s$. It will multiply the squared speed.
+Let $d$ run over $u_1,u_2,u_2-u_1$, with the unit vectors of
+Proposition~\ref{prop:patch-scalar}. Write $(Tp)_d=p\cdot d$,
+$\|Tp\|^2=c_0^2|p|^2$, $c_0^2=3/2$. For random bond vectors
+the norm sums these three squares and takes expectation. Let
+$V$ be the closed span of stationary gradients
+$\psi(\tau_d\xi)-\psi(\xi)$ for bounded functions of finite
+patterns in the enrollment $\xi$, with $\tau_d$ moving the
+origin to $d$. Let $r$ indicate a gateway of the exterior
+component, including its bridges. Write $W=\{g:rg=g\}$.
+Set
+\begin{equation}
+ c_0^2 s |p|^2=\min_{g\in (Tp+V)\cap W}\|g\|^2 .
+ \label{eq:merged-cell}
+\end{equation}
+The affine coordinate $p\cdot x$ averaged on each filled class
+is admissible. Its displacement is stationary and square
+integrable by the lemma and the plane path estimate, so its
+gradient differs from $Tp$ by an element of $V$. Orthogonal
+projection gives a quadratic minimum. Rotation by $60$ degrees
+makes it isotropic. Every gradient in $V$ has zero mean, so
+$s\ge1$. This formula uses the full distribution of patterns,
+beyond the fraction of open gateways.
+
+\begin{proposition}[Reciprocal conductivities]
+\label{prop:merged-dual}
+In the ideal law, let $\sigma$ be the conductivity of the
+enrolled honeycomb, relative to its value with all gateways
+open, in the stationary variational sense below. Then
+\[
+ s=\frac1{\sigma},\qquad
+ s\ \ge\ \frac{1+\rho}{(1-\rho)^2}
+       =\frac{73472}{50625}>1.451 .
+\]
+\end{proposition}
+\begin{proof}
+The argument uses planar duality and variational homogenization
+(cf.\ \cite{mergedDual,mergedFaggionato}). We give the details
+for the contractions and the removal of other components.
+The minimum in \eqref{eq:merged-cell} equals
+\begin{equation}
+ \sup_{j\in V^\perp}
+       \{2\langle Tp,j\rangle-\|rj\|^2\}.
+ \label{eq:merged-dual}
+\end{equation}
+The inequality follows by completing the square with any
+admissible $g$. For equality the minimizer in $W$ is orthogonal
+to $V\cap W$. Within $W$ the orthogonal complement of
+$rV^\perp$ is exactly $W\cap V$. Thus the minimizer can be
+approximated by $rj$.
+
+A stationary $j\in V^\perp$ has zero lattice divergence almost
+surely, by testing against all finite patterns and translating.
+Give the crossed honeycomb edge its value from right to left
+relative to $d$. The sum around each hexagon vanishes. Thus $j$
+integrates to a potential on the two types of triangles of the
+plane. Its three mean increments are uniquely those of an
+affine slope $b$ plus a constant offset between the two types.
+Indeed the edge displacements are $Jd/\sqrt3$ for a positive
+quarter turn $J$, and the offset has signs $(1,-1,1)$ up to
+orientation. The offset is orthogonal to $Tp$. Hence
+\[
+ \langle Tp,j\rangle=\tfrac{\sqrt3}{2} b\cdot Jp,
+ \qquad \sum_d |b\cdot Jd/\sqrt3|^2=|b|^2/2.
+\]
+
+For clarity, these forms are approximated in mean square by
+affine slopes plus gradients of bounded finite-pattern
+potentials, one per triangle type. After subtracting the means
+integrate the remainder to $U$. From $U(x,i)$ subtract the
+average of $U(x+z,0)$ over translations $z$ in a growing square,
+using the first type as reference. This difference is stationary
+and in $L^2$ for every finite square. Its gradient differs from
+the desired one by averages of a fixed mean-zero increment on
+the first type. They tend to zero in $L^2$ by translation
+ergodicity. Approximate the two resulting functions by bounded
+finite-pattern functions. The approximants are exactly
+divergence free on the crossed lattice, even on a different
+enrollment.
+
+At fixed $b$ the infimum of $\|rj\|^2$ is unchanged if $r$ is
+replaced by the indicator $O$ of all enrolled edges. For one
+inequality use $r\le O$. For the other start with a bounded
+corrector to the affine slope. Flatten the total potential
+to its average on each finite enrolled component. This changes
+no increment on the exterior. The change is stationary and in
+$L^2$ by the diameter bound for the surrounding drawings.
+Approximate the change as before. Define $\sigma |b|^2/2$ to
+be this infimum, again isotropic. Maximizing
+$\sqrt3\,b\cdot Jp-\sigma |b|^2/2$ gives $c_0^2 |p|^2/\sigma$.
+Finiteness for $p\ne0$ excludes $\sigma=0$.
+
+Here is an explicit trial for the upper bound on $\sigma$.
+Write $P=1-\rho$, $\eta=O-P$ and $B_e=b\cdot Jd_e/\sqrt3$.
+Project the edge noise $\eta_e B_e$ onto the closure of
+honeycomb gradients, writing $Z=\Pi(\eta B)$. On the linear
+span of the independent centered bond variables the projection
+acts by the deterministic lattice gradient projection on their
+coefficients. Indeed translation shifts those coefficients,
+so the stationary gradient on this span is the ordinary
+difference on square-summable kernels, up to reversal of the
+translation convention. The diagonal entry $\alpha$ of the
+projection is $2/3$. The Fourier difference matrix has three
+rows and two columns, with rank two except at zero, since its
+rows up to signs and phases are $(1,-1),(e^{ik_1},-1)$ and
+$(e^{ik_2},-1)$. The average trace is two and the three edges
+are equivalent by rotation.
+
+Put $S=\sum_d B_d^2$. Orthogonal projection gives
+$\|Z\|^2=\langle\eta B,Z\rangle=P\rho\alpha S$.
+In $\mathbb E\sum_e\eta_e Z_e^2$ per cell, only the term using
+the same edge three times survives, giving
+$P\rho(\rho-P)\alpha^2 S$. The identity passes from finite
+kernels by $L^2$ convergence and bounded $\eta$. Hence the
+trial $B-tZ$ gives
+\[
+ \sigma\le P-2tP\rho\alpha+
+ t^2 P\rho\{P\alpha+(\rho-P)\alpha^2\}.
+\]
+At $t=3/(1+\rho)$ the right side is $P^2/(1+\rho)$.
+\end{proof}
+
+\begin{lemma}[Approximating admissible slopes]
+\label{lem:merged-recovery}
+In \eqref{eq:merged-cell} it suffices to average the affine
+coordinate on each class and add the class average of a bounded
+function of a finite pattern at each site. This is a density
+statement in the gradient norm.
+\end{lemma}
+\begin{proof}
+Subtract the averaged affine gradient from the minimizer. The
+remainder $G\in V\cap W$ has zero mean and zero circulation
+around every elementary triangle by $L^2$ closure. Integrate
+it on the plane to $F$ with $F(0)=0$. It is constant on each
+class. In the square $Q_{2m}$ of radius $2m$ in lattice
+coordinates let $c_m$ be its mean. Then almost surely
+\[
+ \frac1{|Q_{2m}|}\sum_{x\in Q_{2m}}
+       |(F(x)-c_m)/m|^2\ \longrightarrow\ 0.
+\]
+Indeed interpolate linearly on the triangles after dividing
+lengths and heights by $m$. Ergodicity bounds the integral of
+the squared gradient and gives weak convergence of gradients
+to zero, first on rational boxes and then by density. Poincaré
+and compactness in $L^2$ give a constant as every limit. The
+discrete mean fixes it to zero. Here the discrete and continuous
+square norms are uniformly equivalent on each triangle, so
+convergence to a constant passes to the sites.
+
+Choose a nonnegative smooth cutoff $\eta$ supported in the unit
+square of radius one with positive integral. Write $\bar x$
+for the centroid of the class of $x$. For $\delta>0$ put
+\[
+ U_m(x)=\eta(\bar x/m)\,
+       \operatorname{clip}_{[-\delta m,\delta m]}(F(x)-c_m).
+\]
+Set the whole function to zero if a class with centroid in
+$Q_m$ meets the outside of $Q_{2m}$ or a class meeting $Q_{2m}$
+has diameter exceeding $m/4$. This event has probability tending
+to zero by the path and surrounding-cycle bounds. The function
+is supported in $Q_{2m}$ and constant on classes.
+
+Compare its gradient on each bond with $\eta(x/m)G_d(x)$.
+Where clipping changes the increment, the error in that
+increment is bounded by $|G_d(x)|$. For fixed $\delta$ the
+fraction of such sites tends to zero in expectation by the
+displayed limit (the outer layer costs a vanishing fraction).
+Their averaged expected squared error tends to zero too, by
+first truncating $|G|^2$ and then using stationarity for the
+tail. The same argument treats the exceptional event and
+replacing $\eta(\bar x/m)$ by $\eta(x/m)$ in the main term,
+using $d_x/m\to0$ in probability. The derivative of the cutoff
+times the clipped height costs at most
+$C\delta(1+d_x+d_{x+d})$. Thus the mean square error summed
+over the lattice and divided by $m^2$ has upper limit at most
+$C'\delta^2$.
+
+Turn this estimate into a stationary potential by setting
+\[
+ \psi_m(\xi)=
+ \frac{\sum_x U_m(x,\tau_{-x}\xi)}{\sum_x\eta(x/m)} .
+\]
+Reindexing at a neighbouring site shows that its stationary
+gradient is the same normalization of the sum of recentered
+gradients of $U_m$. The main term gives exactly $G$.
+Cauchy--Schwarz on $O(m^2)$ terms gives a norm error of
+upper limit at most $C''\delta$. Every translated potential
+agrees at the ends of a contracted bond. Let $\delta$ decrease
+along a diagonal sequence. Finally approximate each $\psi_m$
+in $L^2$ by a bounded finite-pattern function and average this
+approximation over its class. Class averaging fixes $\psi_m$
+and is a contraction. Indeed Jensen bounds the square by the
+average of squares, and translating each summand back to the
+origin preserves expectation since each class member receives
+weight $1/|[x]|$ from each of its members. Gradients are
+bounded operators on $L^2$. This proves the density claim.
+\end{proof}
+
+\begin{theorem}[Limit of the merged chart]
+\label{thm:merged-limit}
+Assume (i)--(iii). In coordinates of mesh size $a$, set
+$H_a=M/(c_0^2 a^2)$ on mass coordinates. On the compact
+sphere every fixed eigenvalue of $H_a$ tends to $s\mu_j$,
+where $\mu_j$ is the corresponding eigenvalue in
+Theorem~\ref{thm:refinement}, including multiplicity.
+For the planar windows, resolvent comparisons of smooth
+compactly supported tests converge to those of $-s\Delta$
+on each plane, with zero cross terms between windows receding
+from one another in rescaled units.
+\end{theorem}
+\begin{proof}
+Use continuous piecewise linear interpolation on the original
+triangles with values constant on the identified classes.
+In nodal coordinates the energy and lumped squared norm are
+\[
+ \mathcal E_a(u)=\frac1{\sqrt3}\sum_{\{x,y\}}(u_y-u_x)^2,
+ \qquad
+ \|u\|_a^2=v_0a^2\sum_x \frac{\deg(x)}6 u_x^2 .
+\]
+These are the form and norm of $H_a$ since
+$\sqrt3 v_0=c_0^2$. There is one term per original unoriented
+bond, and a collapsed bond contributes zero.
+Equation~\eqref{eq:fem} remains an exact identity on the
+restricted space. The lumped squared norm exceeds the squared
+integral by $a^2\mathcal E_a/8$. Bounded energies and norms
+therefore give local strong $L^2$ compactness and weak $H^1$
+compactness. Piecewise constant samples have the same local
+limits by the triangle estimate with error $O(a)$ in norm.
+
+First prove a lower bound. In the interior of a face set
+$G_d(x)=(u_{x+d}-u_x)/a$. Test with a sum $j(x)$ of the
+finite-pattern divergence-free forms of
+Proposition~\ref{prop:merged-dual}, each multiplied by a
+smooth compactly supported function of $ax$. On every bond
+\[
+ |G_d|^2\ge 2 G_d j_d-|r_d j_d|^2
+\]
+with the actual indicator $r_d$ on this mesh.
+In $v_0a^2\sum_x G\cdot j$, summation by parts cancels the
+terms of order $1/a$ exactly for each unweighted form.
+For instance a weight $\zeta$ leaves
+$u_x j_d^{\,0}(x-d)[\zeta(a(x-d))-\zeta(ax)]/a$, where
+$j^0$ is the unweighted form. Strong local convergence of
+$u$, boundedness of the pattern test and (i) give, after
+integration by parts in the plane, the integral of
+$\langle T\nabla u,j\rangle$. The quadratic term converges
+by Lemma~\ref{lem:merged-cells}. Divide by $c_0^2$ and use
+\eqref{eq:merged-dual}. Smooth weights suffice for the
+supremum, by approximating $\nabla u$ by simple functions
+and the corresponding finitely many trials on their regions
+by smooth cutoffs. Exhaust the interiors, discarding only
+nonnegative energy. This yields the lower bound
+$s\int|\nabla u|^2$, summed over the separated windows
+when there are several.
+
+For the matching upper bound start with a smooth function on
+a plane, or a continuous Lipschitz function smooth on the
+flat faces. On every class average its nodal values. In
+the face interiors add the class average of
+\[
+ a\,\zeta(ax)\sum_{i=1}^2
+       \partial_i u(ax)\,\psi_i(\tau_x\xi).
+\]
+Here $\zeta$ cuts off near the base sides and $\psi_i$ are
+the bounded finite-pattern functions of
+Lemma~\ref{lem:merged-recovery} for the two coordinate slopes.
+Take a common accuracy for both. On bounded classes Taylor
+expansion of the averaged values gives exactly the cell
+trial to leading order where $\zeta=1$. All difference
+quotients are bounded by $C(1+d_x+d_{x+d})$, using the
+Lipschitz bound and bounded correctors. They have uniformly
+integrable squares by the lemma on the classes.
+Thus one may truncate the sizes of the determining drawings,
+apply (i), and remove the truncation. The averages converge
+in norm to $u$. The energy in a shrinking collar can be
+made arbitrarily small by uniform integrability, first
+with the correctors fixed. Then improve the two trials.
+This gives the upper bound by a diagonal sequence. Such
+functions are dense in $H^1$ on the polyhedron by regular
+triangular refinement, and smooth functions of compact
+support suffice in a plane. For finitely many test functions
+use the same correctors. The construction is linear and
+also gives the upper bound on their span.
+
+On the sphere apply min--max with these approximations for
+the upper bound and compactness of each finite family of
+orthonormal low modes for the lower bound. On growing
+windows minimize
+$\mathcal E_a(u)+z\|u\|_a^2-2(f,u)_a$ for $z>0$.
+A smooth source is sampled with the native area weights,
+equivalently projected by weighted averaging on each class.
+Its pairing has the local strong limit. The lower bound on
+each of any finite number of disjoint windows adds, and
+compactly supported upper trials there can be added too,
+since the maximum class diameter is $o(1/a)$. The limiting
+minimum is the sum of the separate plane minima. This
+argument requires no boundary condition at the remote
+parts of the sphere. Polarizing the minimum gives the
+resolvent comparisons. The same comparisons follow for
+continuous spectral functions vanishing at infinity by
+density of linear combinations of $(\lambda+z)^{-1}$
+(use partial fractions and approximate repeated poles).
+Norm convergence of projected smooth tests follows from
+the diameter bound, giving tightness of their spectral
+measures as well.
+\end{proof}
+
+\subsection{The field compared by observers on a partially enrolled sphere}
+\label{sec:merged-field}
+
+\begin{corollary}[Scalar and electromagnetic comparisons]
+\label{cor:merged-field}
+Use the planar hypotheses of Theorem~\ref{thm:merged-limit},
+the calibrated counts and ordered readings of
+Section~\ref{sec:merged-reading}, and the Gaussian preparation
+of Proposition~\ref{prop:patch-scalar}. The substitutions
+\[
+ T=n h c_0\sqrt{s}\,a,\qquad
+ \Phi_a=\sqrt{\frac{c_0\sqrt{s}}{\kappa v_0a}}\,q
+\]
+give the same free scalar comparison in $2+1$ dimensions and
+the same free Maxwell comparison in $3+1$ dimensions as on a
+fully enrolled surface. The scalar itself uses the expanding
+reference of Proposition~\ref{prop:patch-scalar}. The Maxwell
+construction uses the shared bearing, delay and current
+measurements of Theorem~\ref{thm:sky-maxwell}.
+\end{corollary}
+\begin{proof}
+Use the area element $v_0a^2\deg(x)/6$ on native sites.
+For a smooth test correct the discrete sum to zero in the
+support box as in Proposition~\ref{prop:patch-scalar}.
+In the lumped inner product the ordered covariance of the
+normalized field uses the multiplier
+\[
+ \frac{\sqrt{s}}{2\sqrt\lambda}
+ \frac{\exp[-2in\arcsin(hc_0a\sqrt\lambda/2)]}
+      {\sqrt{1-h^2 c_0^2 a^2\lambda/4}},
+ \qquad \lambda\in\operatorname{spec}(H_a)\setminus\{0\}.
+\]
+It converges on compact positive bands to
+$\sqrt{s}\exp(-iT\sqrt{\lambda/s})/(2\sqrt\lambda)$.
+The denominator correction is uniformly bounded since the
+restriction to class-constant functions cannot increase the
+full Rayleigh upper bound $M\le9$ (sum the three squared
+differences on each triangle). Thus the tail above $B$ costs
+$O(B^{-1/2})$ for bounded test norms. At zero there is a
+uniform bound on $(f,H_a^{-1}f)_a$ with the constant removed.
+Indeed in $(f,u)_a$ subtract the mean of $u$ on a fixed box
+containing the sampled test. The ordinary mesh Poincaré
+inequality there bounds the result by $C_f\sqrt{\mathcal E_a(u)}$
+even for restricted $u$. It follows by interpolation on the
+box and norm equivalence on triangles. Duality gives the
+inverse bound. The band below $\epsilon$ therefore costs
+$O(\sqrt\epsilon)$. Polarization or Cauchy--Schwarz gives
+the corresponding mixed bounds.
+
+At $\lambda=s|p|^2$ the limiting multiplier is
+$e^{-iT|p|}/(2|p|)$. Theorem~\ref{thm:merged-limit} gives
+the full ordered kernel $D_3^+$ of
+Proposition~\ref{prop:patch-scalar}, including its commutator,
+and zero cross contractions between receding windows. In
+one plane two observers with a finite relative displacement
+must instead use their translated tests in this same kernel.
+Gaussianity gives all joint moments. Subtract a unit average
+on a disk of increasing radius to extend to the scalar, as
+before. For any finite list of bearings choose separated
+windows and apply the two angular projections of
+Section~\ref{sec:surface-sky}. There is room for any fixed
+finite number since $R/N\to0$. After this limit refine the
+angular mesh. The current contractions and hence the field
+strength contractions are those of
+Theorem~\ref{thm:sky-maxwell}. These steps also specify the
+order in which support and frequency cuts are removed.
+\end{proof}
+
+\paragraph{Which observers can apply the result?}
+Take any named receivers in the exterior component who receive
+the same signed reports with the preparation, aperture, clock
+and orientation labels. They agree on \eqref{eq:merged-count}
+when their two expansions give the same class coefficients.
+A change of sky frame uses the transformation in
+Theorem~\ref{thm:sky-maxwell}. A missing report can leave a
+whole channel undetermined. If an owner has no transverse
+address, all three of its native corners belong to one class.
+Adjacent such owners belong to that same class. There are at
+most $2|[x]|$ such triangles in a class, by counting corners.
+Provided the component has a radiative address, each blind
+owner is therefore within $2|[x]|$ enrolled links of a reader.
+This is $O(\log^4 N)$ uniformly in the independent ensemble
+by the disk estimate. It does not bound the time for a
+message on a local clock. An observer on an isolated island
+has no such path to the exterior. Even within the exterior,
+delivery of the new experiments must be specified. The
+settled enrollment journal alone does not contain them.
+
+\subsection{Two teams predict three later comparisons}
+\label{sec:merged-test}
+
+Keep the enrollment of Level 8, seed 2026120113 of the
+3 December release. Rebuild the chart from the two endpoints
+of every gateway. The shortest enrolled distances from 0
+agree with every recorded first version in its journal,
+including the set of absent origins. Of $1{,}310{,}720$
+owners, $1{,}307{,}271$ are in its component. The chart has
+$419{,}638$ faces, $1{,}661{,}870$ radiative addresses and
+$65{,}037$ bridges. Of the component, $64{,}956$ owners
+have no local radiative address. The maximum distance to
+one is eight links. On Levels 1 to 4 the respective counts
+are $4,26,76,263$ and the maxima are $2,4,3,5$. The Level 8
+missing fraction is $0.12134145$. The largest raw and filled
+classes both contain 30 vertices. These are checks on a finite
+preparation. They cannot certify (i) or (ii) on a sequence.
+
+\paragraph{The new experiment.}
+At the centre of each of the twenty base triangles choose
+the nearest member as a station. Station 65535 is the first.
+Its reports and the other nineteen are intended for observer 0
+and any other receiver with access to the same comparisons.
+Use two real tests proportional to $X_i\exp(-|X|^2/2)$ for
+$X$ in units of $R$ mesh bonds from the base centre. Cut
+at radius five in these units, enforce exact zero sum,
+project onto the merged classes and orthonormalize by the
+inverse square root of the two by two Gram matrix of the
+$W$ vectors. All forty columns together have identity Gram
+matrix at lag zero to $10^{-10}$. Team A sums the first
+columns on even numbered triangles starting at zero.
+Team B sums the second columns on the odd triangles. Both
+divide by $\sqrt{10}$. Each uses only its own self response
+$H(n)$ in \eqref{eq:merged-count} to set the speed.
+
+With $m=6R^2$, form
+\[
+ B_R=\sum_{n=-m}^{m} 4^{-m}\binom{2m}{m+n} H(n).
+\]
+On an eigenvalue $w$ of $M$ this filter gives
+$\cos^{2m}(\phi/2)=(1-w/36)^m$. Using $|n|\le12R$ costs
+at most $2e^{-24}$ by the binomial tail and $|H|\le1$.
+For the limiting prediction take the plane limit and remove
+the spatial cut, with the full binomial average. In polar
+momentum the squared derivative test has normalized radial
+weight $2k^3e^{-k^2}\,dk$ and $w/a^2\to c_0^2 s k^2$ in
+the spectral comparison, with $a=1/R$. Consequently
+\begin{align*}
+ B_R&\longrightarrow
+     \int_0^\infty 2k^3e^{-k^2} e^{-sk^2/4}\,dk=(1+s/4)^{-2},
+ &\widehat s&=4(B_R^{-1/2}-1),\\
+ H(n)&\longrightarrow J_s(t)
+   =\int_0^\infty 2k^3 e^{-k^2}\cos(\sqrt{s}\,kt)\,dk
+   ={}_1F_1(2;1/2;-st^2/4),
+ &t&=\frac n{\sqrt6 R}.
+\end{align*}
+The bounded multipliers converge on compact spectral bands
+and the measures are tight. The series for the last integral
+follows by integrating the cosine series with Gaussian weight.
+The $k^3$ weight also gives the normalized electric correlation
+for a Gaussian Maxwell aperture by the field strength formula.
+The factor in \eqref{eq:merged-count} matters here. A raw
+position covariance would give a different radial weight.
+If $B_R$ has absolute error $u<B_R$, the speed factor error
+from this operation is at most $2u/(B_R-u)^{3/2}$. This
+does not include the continuum approximation.
+
+Assign the twenty unit directions $n_j$ of a regular
+dodecahedron and a transverse orthonormal pair to each
+station. For an electric component $i$ project that pair on
+axis $i$ with factor $\sqrt{3/40}$. Compare the sum at zero
+delay with the sum at the signed integer delays
+$l_j=\operatorname{round}(1.5\sqrt6 R\, n_{j,z})$.
+A common shift makes all stops nonnegative. The predicted
+diagonal entries for the two separately calibrated teams are
+\[
+ P_i(\widehat s)=\frac3{40}
+ \sum_j (1-n_{j,i}^2)J_{\widehat s}(l_j/(\sqrt6 R)).
+\]
+The displacement is fixed in bare delay units. In the
+calibrated continuum description it is $1.5\sqrt{s}$
+aperture widths. The directions are instrument labels.
+The calculation of the held readings retains every mixed
+term on the same sphere, including between stations.
+The prediction uses their vanishing in the separated limit.
+It uses no held electric sum in the calibration.
+
+\begin{center}
+\small
+\begin{tabular}{rrrrrr}
+\toprule
+ $R$ & $\widehat s_A$ & $\widehat s_B$ &
+ $\max_i|E_i-P_i(\widehat s_A)|$ &
+ $\max_i|E_i-P_i(\widehat s_B)|$ &
+ $\max_i|E_i-P_i(1)|$\\
+\midrule
+4&1.60554&1.52255&0.01991&0.01437&0.19829\\
+8&1.60143&1.57699&0.00867&0.01454&0.22441\\
+12&1.61478&1.58769&0.00833&0.00476&0.21869\\
+\bottomrule
+\end{tabular}
+\end{center}
+At $R=12$ the three calculated correlations are
+$(0.20028,0.14097,0.49100)$. Reversing the sign of the
+first ten delayed reports changes them to
+$(0.22741,0.15651,0.39423)$. The ideal continuous angular
+integral at the mean fitted factor gives
+$(0.15939,0.15939,0.49634)$. Direction sampling and integer
+rounding are visible at this resolution. These are simulated
+expectations on archived wiring, without sampling noise.
+The original journal contains no such electric experiment.
+An independent chart construction and staggered first-order
+update reproduce all the reported responses to within
+$5.2\,10^{-14}$ of the stored values. This numerical comparison
+measures agreement of calculations, separate from any detector
+uncertainty.
+
+\paragraph{A finite comparison with a proposed gap.}
+Let $p_R$ be the fraction of the normalized self response at
+angles below $1/R$ per matched write. For $\phi\ge 1/R$,
+$\cos^{12R^2}(\phi/2)\le e^{-3/2}$ by
+$\log\cos x\le-x^2/2$ on $[0,\pi/2)$. For a measured
+truncated average $\widehat B_R$ with additional error $u$,
+\begin{equation}
+ p_R\ \ge\
+ \frac{\widehat B_R-u-2e^{-24}-e^{-3/2}}{1-e^{-3/2}} .
+ \label{eq:merged-soft}
+\end{equation}
+The two $R=12$ averages are $0.507522$ and $0.512455$.
+Even allowing $10^{-5}$ in each gives more than $36$ percent
+of the spectral weight below $1/12$ radian per matched write
+in both tests. This comparison uses no assumption about a
+tower of charts. Converting an angle to an energy requires
+the duration of that write in the proposed energy convention.
+In particular the comparison alone does not exclude a fixed
+physical floor if the duration shrinks as $1/R$.
+
+In the limiting free theory one can instead dilate the
+aperture by $D$ at fixed physical units. The normalized
+electric weight becomes $2D^4 k^3 e^{-D^2k^2}\,dk$.
+The fraction below any $m_*>0$ is
+$1-(1+D^2m_*^2)e^{-D^2m_*^2}$, tending to one. This
+excludes a positive Minkowski mass gap even on these common
+comparisons. Neither finite repair times nor gaps between
+modes on a compact screen imply such a gap. To infer a
+Yang--Mills gap from repair would require a different
+physical evolution with a positive lower bound in the
+same units through refinement and increasing volume.
+
+The files \path{merged_chart.py}, \path{merged_source.py},
+\path{merged_sky.py} and \path{check_merged.py} with their
+data are in the same \path{conformal_path} directory as the
+earlier experiments. The chart and response inputs carry the release and
+manifest digests. The file
+\path{MergedLimit.lean} checks the bond inequality, the
+reciprocal square, the trial cost, the numerical lower bound,
+the centred difference, the delay filter and the finite
+low-frequency inequality.
+The plane and sphere limits are the arguments above.
+\subsection{One expanding aperture per observer}
+\label{sec:merged-one}
+
+There is a second construction on the same merged charts.
+It replaces access to many distant stations by access to
+an expanding set of signed differences around one observer.
+It also predicts a distinction between matching distributions
+and matching the same reading in one preparation.
+
+\begin{proposition}[A sky in one plane]
+\label{prop:merged-one}
+Under the hypotheses of Corollary~\ref{cor:merged-field} on
+a single plane, one expanding patch with all the indicated
+comparisons suffices for the free Maxwell field. The observer
+chooses a fixed angular identification. For the identification
+below, two centres at distinct finite planar positions share
+no nonzero linear mode of their respective centred constructions.
+They can recover the same modes by translating the aperture
+on the common part of the records.
+\end{proposition}
+\begin{proof}
+In a measurable transverse frame use the real angular space
+$L^2(S^2,d\Omega;\mathbb R^2)$. Map a real orthonormal basis
+onto the real Hilbert space with basis
+\[
+ \frac{i}{\sqrt\pi}\cos((2l+1)\theta),\quad
+ \frac{i}{\sqrt\pi}\sin((2l+1)\theta),\qquad l=0,1,\ldots .
+\]
+For example take first the three orthonormal electric patterns
+$\sqrt{3/(8\pi)}\,(\mathbf e_{\lambda,i})_{\lambda=1,2}$,
+$i=x,y,z$, and complete by orthonormalizing the successive
+two-polarization step functions on nested latitude and
+longitude meshes. The imaginary odd functions obey
+$u(\theta+\pi)=\overline{u(\theta)}$, as required for real
+spatial tests. The complex extension preserves inner products.
+
+For any finite list of orthonormal angular inputs, first
+approximate their images in finitely many harmonics. Use the
+multiplier $2\pi\sqrt{2k}\,u(\theta)$ of the current calculation
+with a smooth cut to an annulus. These Fourier tests have zero
+mean in space and can be approximated with growing finite
+apertures, correcting the discrete mean as before. The scalar
+measure $dk\,d\theta/(8\pi^2)$ gives exactly the current inner
+product $k\,dk$ times the angular inner product in the limit.
+In particular one may take the normalized indicators of the
+sky cells in each polarization. On refinement the coarse
+indicator is the sum of the finer ones with coefficients the
+square roots of the area ratios. The same map implements every
+refinement. Apply Theorem~\ref{thm:sky-maxwell} and remove the
+cuts on smooth tests. This gives all six components with their
+mixed contractions. It supplies an angular convention and
+does not infer physical directions from a planar image.
+
+To compare two receivers, express both planar axes and
+clocks in a common calibration. A shift by $d$ on the plane
+multiplies a positive-frequency amplitude by
+$\exp(ik\,d\cdot v_\theta)$ with
+$v_\theta=(\cos\theta,\sin\theta)$. Multiply the two angular
+images in the ordered inner product with this relative phase.
+Equality as linear fluctuations is exactly zero squared
+norm of the difference. Before recentering at a displacement
+$d\ne0$, if $u$ and $\exp(ik\,d\cdot v_\theta)u$ are both
+odd under the half turn, then
+$\sin(k\,d\cdot v_\theta)u=0$. For each $k>0$ the zero set
+of the sine has angular measure zero. This proves the claimed
+intersection statement. A time shift common to all angles
+does not change it. Translating the tests back cancels the
+phase. The observers can do this on any support they both
+cover, or for each fixed translated test as their domains
+expand. Separation $o(R)$ in mesh units gives identity
+in the limit by dominated convergence. This statement about
+the odd angular subspaces leaves the full surface algebras
+unrestricted.
+\end{proof}
+
+\paragraph{A comparison with a zero and a sign.}
+Use the first two angular images with the radial weight of
+Section~\ref{sec:merged-test}. These are the two derivative
+apertures there, up to a common frequency phase which cancels
+in the comparison. The two separate Gram matrices are both
+the identity for any shift. Their mixed matrix is
+\[
+ C_{ij}(d)=
+ \frac{\int_{\mathbb R^2} p_i p_j e^{-|p|^2}e^{ip\cdot d}\,d^2p}
+      {\int_{\mathbb R^2} p_1^2 e^{-|p|^2}\,d^2p}
+ =(\delta_{ij}-d_i d_j/2)e^{-|d|^2/4},
+\]
+by two derivatives of the Gaussian transform. At
+$d=(\sqrt2,0)$ the first diagonal entry vanishes and the
+second is $e^{-1/2}$. At $d=(1,1)$ the off-diagonal entries
+are $-e^{-1/2}/2$.
+
+On the Level 8 wiring with $R=11$, stations 65535 and 61950
+give diagonal entries $0.00103$ and $0.60692$ in the first
+comparison. Stations 65535 and 63029 give off-diagonal
+entries $-0.30312$ and $-0.30338$ in the second. The largest
+entry error over these and the four comparisons at widths
+4 and 8 is $0.00376$ or less. After translating the tests
+back, the two coefficient matrices agree to within
+$5\,10^{-16}$ in Frobenius norm. These are simulated
+zero-lag responses from \eqref{eq:merged-count} on the same
+chart, evaluated as inner products in \path{merged_overlap.py}.
+The two receivers need the common centre comparison and
+access to the indicated reports. A single owner's existing
+home record gives neither. In particular this is an embedding
+of the measured linear fields. The construction does not
+identify planar supports with local regions of a reconstructed
+three-dimensional space or prove that the angular map is unique.

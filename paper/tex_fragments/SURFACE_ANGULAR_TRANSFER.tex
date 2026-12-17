@@ -1,0 +1,144 @@
+\subsection{Predicting an omitted pair from the other 44 comparisons}
+\label{sec:ten-face-transfer}
+
+How far can the ten teams of Section~\ref{sec:angular-bound}
+predict each other's readings without knowing their positions?
+Use the same two signs of launch, held charges, 210 returns and
+one free field step per matched local write. The launch fixes the
+origin of each trial. The teams compare records afterwards.
+The sine response follows from their pulse differences. Its use
+as an ordered correlation assumes the stationary Gaussian vacuum
+and the integration convention of that section. A pulse alone
+does not measure the symmetric fluctuations.
+
+For each of the 45 unordered pairs omit both directions of its
+cross response. Keep the local returns for normalization. Fit
+ten planar points to the other 44 normalized single responses
+on $p=.040,.041,\ldots,.159$ radians per write. Minimize the
+mean square discrepancy with the separately normalized, Gaussian
+smoothed $J_0(pT)$, using Euclidean distances $T$ in travel time
+units. Two starts give numerical fits, with no uniqueness claim.
+For the omitted pair keep its fitted $T$ unchanged throughout
+$.160\le p\le .320$ at the same step. No shell index enters
+the fit. The roles of the aperture positions and the angular
+kernel are distinct.
+
+\paragraph{A local check on the mode measure.}
+On the three faces of observer 0 the ratios of local cosine
+weight in $[.08,.16]$ to that in $[.04,.08]$ are $4.355$,
+$4.452$ and $4.373$ at Gaussian width $.032$ radians per write.
+Use $2T_n=U_n-U_{n-2}$ for $n\ge1$ with $U_{-1}=0$ and
+$T_0=1$. With the same width the raw flux spectrum gives
+$7.288$, $7.519$ and $7.344$. The latter weights the sine
+response by the additional eigenvalue $18(1-\cos\theta)$
+before smoothing. The difference is large enough to change
+a dimension estimate based on doubling. Only the cosine
+weight counts local projections of the modes.
+
+\paragraph{Which signal passes through the filter?}
+At width $\sigma=.032$ write $G$ for convolution with the
+Gaussian after odd extension from positive frequencies and $*$
+for convolution on positive frequencies. A single angular
+function $K$ predicts $G[pK(pT)]/G[p]$. Two separately observed
+planar signals predict
+\[
+ \frac{(GJ_T)*(GJ_T)}{(G1)*(G1)},\qquad J_T(p)=J_0(pT).
+\]
+Use the same operations on each cross response and normalize by
+the geometric mean of the two local paired powers. The root mean
+square discrepancies over the 45 omitted pairs and 161 frequencies
+are
+\[
+\begin{array}{lr}
+ \text{One planar wave, final filter} & .15143\\
+ \text{Spherical wave, final filter} & .03405\\
+ \text{Two planar waves, separate filters} & .02292\\
+ \text{Two planar waves, forced equal shares} & .09247
+\end{array}
+\]
+The spherical curve improves on one planar wave on 44 pairs.
+It does so on all 45 in a control made entirely from planar waves,
+summing 128 equally spaced bearings on a circle for each leg and
+then summing the frequency splits. The planar pair improves on the
+spherical curve on 36 measured pairs. The fits share measurements
+and the choice of band followed exploration. These counts carry
+no independent trial probabilities.
+
+Allowing a third position coordinate in the fit while keeping the
+planar kernel changes the paired error from $.02292$ to $.02327$.
+Keeping planar positions and fitting a common speed per angular
+dimension on the lower band changes the spherical error to $.03296$.
+The four-dimensional angular average then gives $.02693$ with travel
+times multiplied by $1.170$ to $1.176$ across fits. A smaller mean
+error can coexist with the pointwise failure of a homogeneous
+kernel in Proposition~\ref{prop:angular-bound}. That proposition
+uses a different width and a maximum error test.
+
+\paragraph{The second reading needed for depth.}
+The normal derivative has its own prediction. On the ideal
+plane the fourth convolution of $J_T$ has Laplace transform
+$(s^2+T^2)^{-2}$. Invert by differentiating
+$(s^2+T^2)^{-1}$ with respect to $T^2$ and normalize at
+zero separation. With $z=pT$ the result is
+\[
+ K_4(z)=3\frac{\sin z-z\cos z}{z^3},\qquad K_4(0)=1 .
+\]
+This is also the normalized angular average weighted by the
+square of a direction cosine perpendicular to the plane.
+On a Gaussian reference, Wick subtraction removes the local
+contractions. The two-point comparisons of the square and
+fourth power then have factors $2!$ and $4!$ multiplying
+the corresponding powers of the covariance. Normalization
+cancels these factors. On the same 45 omitted pairs the
+fourth convolution of the separately filtered planar signals
+gives a root mean square error of $.00699$. This tests a
+calculation from pulse responses. An independent measurement
+of the higher moments would test the Gaussian assumption.
+
+Normalization also cancels the relative gain needed for a
+translation. To check that gain, divide each local signal by
+the face area before forming products. For a flat planar density
+the fourth to second convolution ratio is $p^2/6$ before
+filtering. Apply the same filter to each flat signal and call
+the resulting ratio $r(p)$. For local second and fourth
+convolutions $P_2,P_4$ compare $\sum P_4/\sum rP_2$ between
+$[.08,.16)$ and $[.16,.32]$. Using each incident face's
+own lower-band gain gives upper to lower ratios $1.051,.978,1.006$.
+Using the first face's gain for all ten gives $.937$ to
+$1.518$. The normalized angular agreement therefore supplies
+no common derivative calibration across these apertures.
+
+\paragraph{Timing on the same records.}
+For the nine comparisons with the aperture of holder 1597177189,
+slot 1, multiply each normalized upper-band curve by
+$p\exp[-16^2(p-.24)^2/2]$. Sum with phase $e^{-inp}$ and half
+weight at both endpoints. Read the maximum modulus over integer
+counts $0$ through $160$. The root mean square errors in these
+peak counts are $2.16$ for the separately filtered pair, $4.35$
+for the spherical curve and $8.91$ for the pair with $T$ replaced
+by $1.17T$. This timing statistic reuses the angular data.
+
+In a separate driven comparison the teams multiply the outputs
+of two imposed Gaussian packets at $.10$ and $.14$ radians per
+write, each of temporal width $16\sqrt{2}$, and compare them
+with one at $.24$ of width $16$. Opposite launches cancel the
+common field. Average the two directions and interpolate the
+squared envelope about its highest sample using three points.
+The slope of product delay against single delay
+through the origin is $.921$ with matched input envelopes and
+$.887$ after removing the constant component of each drive.
+Direct field evolution on $539{,}023$ local seams reproduces the
+convolved product within $2.4\times10^{-13}$. A driven product
+and an ordered fluctuation use different preparations. Neither
+timing test calibrates light speed in physical units.
+
+The spherical correlation is thus a calculable reading on the
+surface. To identify a normal displacement, two teams need a
+comparison that changes when one moves away from the common
+plane while the projected separation is held fixed. The
+square and fourth power construction in the executable observer
+paper~\cite{ophmodel} supplies such a comparison in its regular scalar limit.
+The pulse records here give no independent normal displacement.
+The registration, omitted distances and numerical comparisons
+are in the version 4 research package \path{surface_readings},
+with the signed returns in \path{carrier_motion/angular_pulses.json}.

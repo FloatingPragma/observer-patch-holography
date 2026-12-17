@@ -1,0 +1,243 @@
+\section{Three distances from paired surface records}
+\label{sec:paired-observer-space}
+
+Two observers send marked signals on separate surface patches. A second
+pair compares the two phases and asks how early both signals could
+arrive. Under a specific matching rule these two comparisons give the
+same three spatial directions. The third measures a relative displacement
+of the two signals. The result concerns positions of joint reports.
+Identifying such a report with a local matter detection requires another
+comparison.
+
+\subsection{What can be matched}
+
+Use the regular planar limit of the face measurements in
+\cite[Proposition 20.1]{ophmodel}. Take two distinguishable patches
+receding from each other and the exceptional faces in lattice units,
+then refine the two planar charts. This order gives independent free
+probes. On each patch supply calibrated planar axes, coherent phase
+comparisons and an identification of a launch, a longitudinal direction
+and a unit between the two teams. Each $t_i$ counts that team's matched
+writes in its own calibrated units, with signal speed one. A common
+record of these settings and access to both reports are required.
+The transverse readings $y_i$ have separate origins.
+
+A positive frequency signal on arm $i=A,B$ has phase
+$p_i x_i+k_i y_i-E_i t_i$, with $E_i^2=p_i^2+k_i^2$. Measure
+$q_i=E_i+p_i>0$ by scanning against the ray $dx_i=-dt_i$, or by
+separate time and spatial phase comparisons. Select a fixed ratio
+$a=q_A/Q$, $b=q_B/Q=1-a$, $Q=q_A+q_B$. Allow the two transverse
+frequencies and $Q$ to vary. Match the receipts at
+$s=t_A+x_A=t_B+x_B$, and put $w_i=t_i-x_i$. This matching is an
+experimental choice. Local clock records are needed to implement it.
+
+\begin{proposition}[Distance of joint reports]
+\label{prop:paired-distance}
+Two such pairs give the same summed phases for an open band of probes
+exactly when they agree in $s,w=a w_A+b w_B,y_A,y_B$.
+Assume that both arms can use their full planar signal cones and that
+the participants can vary the unresolved longitudinal split. Order two
+reports by whether both arms can transmit between some representatives.
+With
+\[
+ T=(s+w)/2,\qquad X=(s-w)/2,\qquad
+ Y=a y_A+b y_B,\qquad Z=\sqrt{ab}(y_A-y_B),
+\]
+the order is precisely
+\[
+ \Delta T\ge d,\qquad
+ d^2=(\Delta X)^2+(\Delta Y)^2+(\Delta Z)^2 .
+\]
+Among Euclidean descriptions preserving these ranges on an open set,
+the least spatial dimension is three.
+\end{proposition}
+
+\begin{proof}
+Each phase is $-q_i w_i/2-k_i^2s/(2q_i)+k_i y_i$. Thus the sum is
+\[
+ -Qw/2-\frac{s}{2Q}(k_A^2/a+k_B^2/b)+k_A y_A+k_B y_B .
+\]
+If two sums agree modulo $2\pi$ throughout a connected open band,
+their difference is constant there. The quadratic and linear coefficients
+in $k_A,k_B$ and then the variation in $Q$ give the four equalities.
+In particular, the longitudinal weights are measured by the phase.
+
+The planar signal cone follows, for example, when the observers have
+the scalar response of \cite[Proposition 20.1]{ophmodel}. With exponential
+frequency cutoff $\epsilon>0$ its positive frequency kernel, up to a
+positive constant, is
+\[
+ \int_0^\infty e^{-(\epsilon+i t)u}J_0(u r)\,du
+ =\{(\epsilon+i t)^2+r^2\}^{-1/2}.
+\]
+Angular integration of the plane waves gives the Bessel function.
+Integrating the exponential first gives the right side with the branch
+positive at $t=0$. The limiting imaginary part vanishes for $r>|t|$
+and is nonzero for $0\le r<|t|$. Use the closure of the retarded support.
+This timing comparison permits broadband pulses. A frequency selection
+on its own would give no sharp front.
+
+Write $h=\Delta s$, $u=\Delta y_A$, $v=\Delta y_B$. For $h>0$
+the respective lower bounds on $\Delta w_A,\Delta w_B$ are $u^2/h,v^2/h$.
+Every surplus in $\Delta w$ can be allocated to either arm. Thus
+$h\,\Delta w\ge a u^2+b v^2$ is necessary and sufficient. For $h=0$
+one needs $u=v=0$ and $\Delta w\ge0$. Negative $h$ is excluded. A lift
+of each increment works from any representative of the first report,
+so successive transmissions compose. The two identities are
+\[
+ h\,\Delta w=(\Delta T)^2-(\Delta X)^2,\qquad
+ a u^2+b v^2=(a u+b v)^2+ab(u-v)^2 .
+\]
+This proves the order including its time orientation. A return between
+stationary joint addresses has infimum duration $2d$ after subtracting
+known turnaround time. The three spatial variables can be varied
+independently because $ab>0$. The origin and three equal orthogonal
+increments of length $l>0$ have range Gram determinant $l^6$.
+No plane realizes them.
+\end{proof}
+
+Finite sets of distinct report classes with this order are causal sets.
+Their clocks and the infima above require extra readings
+\cite{pairedRideout}. The return compares two independently timed
+transmissions, allowing the final split to differ from the initial one.
+Requiring delivery to two particular original devices, or including the
+time to collate both answers at another device, changes the test.
+For example, with $a=b=1/2$, $\Delta X=0$, $u=2$, $v=0$, the earliest
+joint interval is $\sqrt2$. Allowing separate increments $h_i$ with
+only their weighted mean fixed gives $1$. Indeed Cauchy's inequality
+gives $(\sum a_i h_i)(\sum a_i\Delta w_i)\ge(\sum a_i|u_i|)^2$,
+attained in the closure by taking $h_i$ proportional to $|u_i|$.
+This distinction tests the matching rule.
+
+\subsection{A second determination from the measured frequencies}
+
+Write $P=p_A+p_B$, $K=k_A+k_B$, $L=(b k_A-a k_B)/\sqrt{ab}$,
+$E=E_A+E_B$. The summed phase is $PX+KY+LZ-ET$ and
+\[
+ E^2=P^2+K^2+L^2
+     =(p_A+p_B)^2+k_A^2/a+k_B^2/b .
+\]
+These light front coordinates are related to the bilocal transformation
+of de Mello Koch and collaborators \cite[eqs.~(68)--(72)]{pairedKoch}.
+Here the order and the phase are comparisons on the same labelled
+reports. No gravitational field equation enters the construction.
+
+\begin{proposition}[Number of independent frequency readings]
+On the stated open band there is just one homogeneous quadratic form
+in the four measured spatial frequencies giving $E^2$. Its rank is
+three.
+\end{proposition}
+\begin{proof}
+Substitute $2p_i=q_i-k_i^2/q_i$ at fixed $Q$. In a quadratic form
+vanishing on the band the three longitudinal products have different
+leading monomials of degree four. Their coefficients vanish. The four
+mixed products have different leading monomials of degree three.
+The three remaining transverse products are independent. The displayed
+form works since $E+P=Q$ and $E-P=(k_A^2/a+k_B^2/b)/Q$.
+Its eigenvalues are $0,2,1/a,1/b$.
+\end{proof}
+
+This lower bound concerns linear combinations of frequencies with one
+quadratic propagation law. Two separate surface laws account for
+all the data. The null vector of the quadratic form by itself implies
+no invariance under opposite spatial shifts at fixed individual times.
+Such shifts would break the matching of $s$.
+
+\subsection{Where a packet goes and what a second observer checks}
+
+Every future massless momentum with $E+P>0$ occurs. Set
+$Q=E+P$, $k_A=aK+\sqrt{ab}L$, $k_B=bK-\sqrt{ab}L$ and recover
+the two longitudinal momenta as in the proof. The two positive
+frequency measures satisfy
+\[
+ \prod_{i=A,B}\frac{dp_i\,dk_i}{(2\pi)^2\,2E_i}
+ =\frac{dP\,dK\,dL}{(2\pi)^3\,2E}\,
+   \frac{da}{4\pi\sqrt{ab}}.
+\]
+Indeed $dp_i/E_i=dq_i/q_i$ at fixed $k_i$, the two changes of
+variables have absolute Jacobians $Q$ and $\sqrt{ab}$, and
+$dQ/Q=dP/E$ at fixed $K,L$. An exact ratio denotes a conditional
+comparison. For finite bands bounded away from the endpoints, a
+ratio error $\delta$ changes the predicted $E^2$ at fixed spatial
+frequencies by at most
+$|\delta|(k_A^2+k_B^2)/\eta^2$ when both weights stay above $\eta$.
+
+On each arm follow the group ray. It has
+$dy_i/ds=k_i/q_i$ and $dw_i/ds=(k_i/q_i)^2$ by the planar velocities
+$(p_i,k_i)/E_i$. Consequently
+\[
+ dT/ds=E/Q,\qquad
+ d(X,Y,Z)/dT=(P,K,L)/E .
+\]
+A calibrated coherent detector can instead scan translated packets.
+Write $\mathbf p=(P,K,L)$, $\mathbf x=(X,Y,Z)$. Supply a normalized
+smooth amplitude $f(\mathbf p)$ with compact support away from $Q=0$,
+including the change to flat measure in the detector weighting.
+For the squared modulus of the unitary Fourier transform with phase
+$\mathbf p\cdot\mathbf x-ET$, the measured centroid moves by
+\[
+ \overline{\mathbf x}(T)-\overline{\mathbf x}(0)
+ =T\int |f(\mathbf p)|^2\,\mathbf p/E\,d^3\mathbf p .
+\]
+This follows by applying $i\nabla_{\mathbf p}$ to $f e^{-iET}$ and
+integrating by parts. A finite window needs its own truncation error.
+
+A timelike comparison is possible by resolving two components of arm
+$A$ at the same address. Give them fractions $ac,a(1-c)$ of $Q$ with
+$0<c<1$, and frequencies $k_1,k_2$ summing to $k_A$.
+Completing the square adds
+\[
+ \mu^2=\frac{((1-c)k_1-c k_2)^2}{a c(1-c)}
+\]
+to $E^2$ at fixed $P,K,L$. Selecting a common $\mu$ gives the same
+centroid formula with $E=\sqrt{|\mathbf p|^2+\mu^2}$. This is an
+internal relative frequency. It provides neither a binding mechanism
+nor a rest mass measurement for a single released colour.
+
+Two teams using stationary beacons can compare their reconstructions
+without exchanging coordinate choices. Match time units and origins
+by repeated labelled exchanges with reciprocal delays and known waits.
+From four shared addresses use
+\[
+ G_{ij}=(d_{0i}^2+d_{0j}^2-d_{ij}^2)/2,\qquad 1\le i,j\le3 .
+\]
+If $G$ is positive definite the three displacement columns in the two
+frames, $U,V$, give $R=VU^{-1}$ with $R^{\mathsf T}R=I$. The shared
+origin fixes the translation. Differences of squared ranges to the four
+beacons give the three inner products with these columns and hence a
+unique position. A fifth range tests it. Repeated positions give
+velocities related by $R$. Reflections are allowed unless handedness is
+compared. For moving frames one needs additional clock and motion data.
+With finite errors the comparison must hold across all admitted fits.
+
+\subsection{Which parts the finite records test}
+
+In a prepared follow-up on the registered Level~4 wiring, holders
+416 and 1826 supply pilot readings and 2581 and 3152 the independent
+check. They use the inherited free face step on fresh copies with one
+matched write per visit. Six adjacent launches calibrate the local
+axes. A scan equalizes $q_A,q_B$ using the first three signed readings.
+On each regular neighbourhood the first four central readings agree
+with the plane recurrence. Three successive values $B_0,B_1,B_2$
+give $\cos\theta=(B_0+B_2)/(2B_1)$. The check uses the shifted triple
+on the other two copies. At $q_A=q_B=0.05$ the worst relative error on
+eight withheld sums of frequencies is $0.000045$ or less. Dropping
+$L$ gives an error above $0.78$ on one pair. With $q_B=0.6q_A$,
+keeping the equal-weight rule gives an error above $0.095$.
+Two separate planar frequencies also predict the matched readings
+within $0.000041$. This experiment checks short phase records.
+The infinite regular patches, continuous timing survey and material
+identification do not follow from four successive writes.
+
+A separate return experiment on holders 288, 291, 290, 481, 483 and
+480 uses the registered colour exchanges. All thirty directed returns
+at the reference and at both signs of a stationary perturbation give
+one wait plus twice the separation in contacts. The inferred guide
+ranges have Gram entries $ij$ from the first holder, of rank one.
+All six see one face, and the sole enrolled exit is through 483.
+A remote observer using shortest paths through that exit adds a common
+delay to the individual paths from 483. These readings supply no
+transverse scale for either overlapping triple centred at 290 and 481.
+The two experiments are reproduced in
+\path{model/candidate_laws/reciprocal_seam_v4/research/paired_space}.
+

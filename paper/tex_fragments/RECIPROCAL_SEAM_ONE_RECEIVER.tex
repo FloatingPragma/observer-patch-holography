@@ -1,0 +1,415 @@
+\subsection{What one receiver can infer from the same pair}
+\label{sec:one-receiver}
+
+On Level 1, can observer 1 using the pair with 3 predict what observer
+25 will measure on the pair with 66? Can observer 10 using the pair
+with 11 make the same prediction? We use the registered enrolment
+and the three strict addresses. Prepare one pair at a time with the
+same initial field law, a zero background in word 0 and fixed
+spectators. Each receiver reads the joint code on its own incident
+seam. At each stop the receiver writes a phase or a quadrature result.
+The two settings use separate copies. We give both a prediction from
+single stops and an extension using repeated readings within a trial.
+These are follow-up experiments. The archived home catalogues have
+sealed before these trials.
+
+\begin{proposition}[The ordered correlation on one seam]
+\label{prop:one-seam}
+Use the field step of Section~\ref{sec:field}, a charge increment
+$d=3$, and $\kappa=18$. Let $P_n,Q_n$ be the phase and quadrature
+probabilities of Theorem~\ref{thm:readerlaw}. Put
+$K_n=2P_n-1-i(2Q_n-1)$, $K_0=1$, $K_{-1}=\overline{K_1}$.
+For the radiative electric reading $E_s$ on this seam the ordered
+covariance in the vacuum is
+\[
+ C_s(n)=\langle E_s(n)E_s(0)\rangle
+ =-\frac{\kappa^2}{h^2d^2}
+ \log\frac{K_{n+1}K_{n-1}}{K_n^2},\qquad n\ge0 .
+ \]
+Use the principal logarithm. The same formula holds for independent
+stationary Gaussian modes with arbitrary finite mean occupations.
+\end{proposition}
+
+\begin{proof}
+Write $b_{sj}=(CA^{-1/2}u_j)_s$ for the signed response of the
+receiver to mode $j$ and $N_j$ for the mean occupation. Then
+\[
+ C_s(n)=\sum_j\frac{\kappa b_{sj}^2}{2\Omega_j}
+ \big[(1+N_j)e^{-in\phi_j}+N_je^{in\phi_j}\big].
+\]
+In the logarithm of the visibility, the mode contributes the same
+bracket minus $1+2N_j$, multiplied by
+$d^2 b_{sj}^2/(2\kappa w_j\Omega_j)$. Indeed the Gaussian variance
+is multiplied by $1+2N_j$ and the commutator is unchanged. The
+second difference cancels the linear Coulomb phase and multiplies
+each exponential by $-h^2w_j$. Also
+$\sum b_{sj}^2/w_j\le1$ by orthogonal projection on the radiative
+seams and $w_j/\Omega_j\le2\sqrt3$ by stability. The imaginary part
+of the differenced logarithm is bounded by $\sqrt3/\kappa<\pi$.
+This fixes even a phase that has made many complete turns.
+\end{proof}
+
+\paragraph{The algebra and clock that a receiver can resolve.}
+At each distinct positive frequency the receiver sees one oscillator
+in the direction of the vector of $b_{sj}$ in that eigenspace,
+provided it is nonzero. If there are $r$ such frequencies, the
+first $2r$ time translates of $E_s$ span both coordinates of every
+visible oscillator. In the complex coordinates the matrix is
+Vandermonde on the $2r$ distinct numbers $e^{\pm i\phi_j}$,
+since $0<\phi_j\le\pi/3$. The orthogonal modes are invisible on
+this seam. This is an algebra of possible comparisons over the
+history. Its generators do not have simultaneous sharp values.
+
+On a faithful independent Gaussian calibration the two ordered
+spectral weights at one visible frequency have ratio
+$(1+N)/N$, where $N$ is the occupation in that direction. The
+logarithm of this ratio is the gap of the modular Hamiltonian
+of that oscillator, since the successive number probabilities
+have ratio $N/(1+N)$. If the measured gaps equal the respective
+$\phi_j$, the modular parameter $-1$ advances this history algebra
+one Heisenberg step. Each tick is one write. This test does not
+assume that the static register of clicks has a nontrivial modular
+flow. The signal vacuum is pure on the full visible history.
+Section~\ref{sec:write-clock} uses a smaller algebra for each interval.
+
+The frequencies themselves can be read without the chart. A matrix
+$C_s(i+3j)$ factors through the distinct spectral lines, with a
+Vandermonde matrix on each side. The angles of opposite signs
+in the experiment have magnitude strictly less than $\pi/3$, so
+the stride three separates them. With enough rows and columns,
+shifting the row index by one on the column space gives the
+eigenvalues $e^{\pm i\phi_j}$. The weights then follow by linear
+inversion. For the two Level 1 receivers, $512$ rows and $171$
+columns resolve $26$ lines on the signal and $52$ on the
+calibration, at singular value threshold $10^{-8}$. The largest
+difference between a recovered modular gap and the corresponding
+signal angle is below $1.4\times10^{-6}$. Doubling the modular
+interval gives an error above one radian. These computed probabilities
+use the declared faithful reference of Proposition~\ref{prop:patch-scalar}.
+This tests its recovery from the records. It gives no independent
+selection of that reference.
+
+\begin{theorem}[Common field algebra on four enrolled charts]
+\label{thm:history-access}
+On the component of observer 0 in each of the four complete registered
+charts below, any non-bridge seam has $r=F-1$. Thus the field history
+on that seam generates the full radiative Weyl algebra in the regular
+representation after weak closure. A bridge has $r=0$.
+\end{theorem}
+\begin{proof}
+Let $B=A^{-1}C^{\mathsf T}C$, a rational matrix similar to $M$.
+Factor the monic polynomial $\det(tI-B)/t$ modulo the primes shown.
+None divides a corner count. A rational monic factor of degree at
+most half the degree has coefficients integral at each such prime
+by Gauss's lemma. Its degree must be a sum of degrees in each
+modular factorization, counting multiplicity. The intersection of
+the possible positive degrees up to half is empty in each row.
+The calculation in \path{receiver.py} gives all the factor degrees
+in \path{history.json}. For example at Level 1 the three lists are
+$(1,5,20)$, $(6,7,13)$ and $(1,2,11,12)$. The first two allow
+only $6$ and the third excludes it.
+
+\begin{center}
+\begin{tabular}{@{}rrrrrl@{}}
+\toprule
+Level & Owners in component & With a live seam & $F-1$ & Bridges & Primes\\
+\midrule
+1 & 80 & 76 & 26 & 4 & 101, 103, 107\\
+2 & 317 & 291 & 93 & 26 & 109, 137\\
+3 & 1278 & 1202 & 394 & 76 & 103\\
+4 & 5113 & 4850 & 1677 & 263 & 101, 103, 109, 113\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The reduced polynomial is therefore irreducible over the rationals
+and separable. A nonzero seam row of $C$ kills the constant mode.
+Its minimal polynomial under right multiplication by $B$ is a
+nonconstant rational divisor of the reduced polynomial. Hence the
+row sees every positive mode. On a bridge the row vanishes.
+The time-translate argument gives the result.
+\end{proof}
+
+Here a live seam means an available non-bridge address, whether or
+not it carried a strict birth in the original preparation. Of the
+$3,20,61,218$ strict addresses, respectively $3,20,57,210$ have
+this property. On the fully enrolled Level 1 control the $41$
+positive modes have only ten different frequencies. A single seam
+there cannot recover them all. The four irreducibility results make
+no assertion on a refinement tail.
+
+\paragraph{A prediction at another receiver.}
+Calibrate real coefficients $a_j$ on the common chart so that
+$\sum_j a_j e^{-ij\phi_l}=b_{tl}/b_{sl}$ for each positive mode $l$.
+This gives the operator identity $E_t(n)=\sum_j a_j E_s(n+j)$.
+For a stationary preparation predict
+\[
+ C_t(n)=\sum_{j,k}a_ja_k C_s(n+j-k),\qquad
+ \log K_t(1)=-C_t(0)/(2\kappa^2)-i/12 .
+\]
+Use conjugation at negative lags, then integrate the second
+difference. The chart fixes the transfer coefficients. Only the
+source probabilities specify the fluctuations. In the Level 1
+experiment the shortest square matrix of length $52$ is numerically
+unresolved. Using $1024$ translates instead gives a condition number
+below two for the real sine and cosine matrix. With stops through
+$1056$, both receivers predict the two probabilities on $25$--$66$
+at all stops $1$ to $32$ within $2\times10^{-11}$ of a separate
+calculation. At stop $32$ the predictions are $(0.336166,0.953609)$
+on the vacuum and $(0.346517,0.924949)$ on the calibration.
+Reversing the ordered covariance misses a vacuum probability by
+more than $0.58$. The bridge $0$--$16$ gives zero radiative covariance.
+
+For absolute probability errors at most $\epsilon$ and true
+visibility at least $v$, put
+$L=-4\log(1-2\sqrt2\epsilon/v)$ when $2\sqrt2\epsilon<v$.
+If $L+\sqrt3/\kappa<\pi$, the logarithm series bounds the error
+of each second difference by $L$. With exact chart coefficients,
+each target probability at stop $n$ has error at most
+$(\exp(n^2\|a\|_1^2L/2)-1)/2$ by summing the differences.
+The two coefficient norms are $55.76$ and $213.41$ to two decimals.
+An input error of $10^{-12}$ gives bounds below $0.00017$ through
+stop $32$. These are precision requirements. No finite shot count
+is inferred from agreement of calculated probabilities.
+
+\paragraph{Can the two receivers make a prediction with finite counts?}
+For one held visibility the two receivers can pool a shorter list.
+For a stop $(s,n)$ use the chart row
+$R_{sn,l}=b_{sl}^2(1-\cos(n\phi_l))$.
+Each $\log|K_s(n)|$ is this row applied to the same vector of
+occupation-dependent coefficients by Theorem~\ref{thm:readerlaw}
+and Proposition~\ref{prop:one-seam}. Before using the probabilities
+choose $26$ rows from the two sources and solve $\sum_i g_iR_i=R_{t,32}$.
+The list in \path{pool.py} uses stops through $457$, with
+$\|g\|_1<28$. Its two predictions for pair $25$--$66$ are
+\[
+\begin{array}{lccc}
+ &\text{estimate}&\text{simultaneous interval}&\text{held visibility}\\
+ \text{vacuum}&0.96389 &[0.95306,0.97484]&0.96458\\
+ \text{calibration}&0.90387 &[0.89280,0.91508]&0.90363 .
+\end{array}
+\]
+Each row uses $180{,}800{,}030$ independent binary trials simulated
+as binomial counts. The intervals have joint coverage at least
+$99\%$ for the sampling error, at exact chart and instrument calibration.
+The held value is computed separately.
+
+For the bound take $\alpha=0.005$ per row and $m=26$ stops. At
+stop $i$ average $N_i$ signs per axis, obtaining a two-vector of
+length $\widehat v_i$. With failure probability at most $\alpha/2$,
+all vector errors are at most $e_i=\sqrt{4\log(8m/\alpha)/N_i}$
+by Hoeffding's inequality. Put $v_i^-=\widehat v_i-e_i$, returning
+the full visibility interval if any lower bound is nonpositive.
+For $\log|x|$ the gradient and Hessian norms are $1/|x|$ and
+$1/|x|^2$. Apply the same inequality to the independent signs in
+the linear term with the fixed true gradients, then bound the
+gradient norms by $1/v_i^-$ on the first event. The remaining
+failure probability is at most $\alpha/2$. A radius for the
+predicted log visibility $\sum_i g_i\log\widehat v_i$ is therefore
+\[
+ \sqrt{2\log(4/\alpha)\sum_i g_i^2/(N_i(v_i^-)^2)}
+       +\sum_i |g_i|e_i^2/(2(v_i^-)^2).
+\]
+
+\subsection{From repeated clicks to the Weyl comparisons}
+
+The two-point inference used Gaussianity. How much could the same
+detector distinguish without it? Allow one booked equatorial read per
+visit, with the axis of the next read conditioned on the previous
+outcome. The pair is held through the trial. This is an additional
+continuing measurement program using the phase gates and pointer
+of Theorem~\ref{thm:echo} and Proposition~\ref{prop:instrument}.
+A terminal read alone does not implement the program.
+
+\begin{theorem}[A fixed charge and a repeated local pointer]
+\label{thm:single-pair-weyl}
+On the four charts of Theorem~\ref{thm:history-access}, the complete
+joint outcome probabilities of this program at one non-bridge seam,
+on identically prepared trials of arbitrary finite length, determine
+the expectation of every radiative Weyl operator for any regular
+initial field preparation. The chart, charge sector and schedule
+are held fixed. On other charts it applies to the visible subspace whenever all
+visible angles are strictly below $\pi/3$.
+\end{theorem}
+\begin{proof}
+Use the reference of word 0 with zero background. In the two word
+coordinates of the strict write the free magnetic factors cancel
+in the relative step. Expanding $(E_s+d)^2-E_s^2$ gives, in the
+interaction picture at visit $j$,
+\[
+ D_j=e^{-i\alpha}W(a_j),\qquad
+ \alpha=hd^2/(2\kappa),\qquad W(a_j)=\exp[-ihdE_s(j)/\kappa].
+\]
+The common evolution is removed only in the calculation. Each
+projective equatorial read leaves the code in its measured
+equatorial vector, by Proposition~\ref{prop:instrument}. Correct
+its known relative phase in the next axis. With outcomes $r=\pm1$
+the two settings give field operators
+\[
+ M_{r,b}=(I+r i^bD_j)/2,\qquad b=0,1 .
+\]
+The pair reference follows the two word coordinates at every
+flux value. Only multiples of a quarter turn are used. Write $S_b$ for the
+difference of the two unnormalized conditional maps, and $A$ for
+their sum. Direct multiplication gives
+\[
+ (S_0-iS_1)(\rho)=D_j\rho,\quad
+ (S_0+iS_1)(\rho)=\rho D_j^*,\quad
+ A(\rho)=(\rho+D_j\rho D_j^*)/2.
+\]
+Their compositions followed by a trace are linear combinations of
+complete recorded probabilities, including both outcomes at each
+visit. No complex operation is requested of a pointer.
+
+Starting from the identity effect, apply the dual maps backwards.
+With $W(a)W(b)=e^{-i\sigma(a,b)/2}W(a+b)$, a selected sign $s=\pm1$
+sends $W(b)$ to $W(b+s a_j)$ times
+$\exp(i\sigma(a_j,b)/2-is\alpha)$. An unselected visit leaves
+$W(b)$ times $(1+e^{i\sigma(a_j,b)})/2$. This last factor is nonzero.
+In the original face and flux coordinates the step, bracket, charge
+and gains are rational. Thus $\sigma(a_j,b)$ is rational for an
+integer combination $b$ of pulses and cannot be an odd multiple of
+$\pi$. Dividing out the known factors gives the characteristic
+function at every finite signed sum with coefficients $0,\pm1$.
+This division can amplify errors. For $k$ selected visits, absolute
+errors at most $\epsilon$ in total variation per complete setting
+give error at most $2^{k+1}\epsilon$ divided by the product of the
+unselected factor moduli.
+
+To see density, no positive mode with $w<9$ has a root of unity
+as its step multiplier $\zeta$. Otherwise $w/9=2-\zeta-\zeta^{-1}$
+is an algebraic integer. All its conjugates belong to $(0,1)$
+since $B$ is rational, its spectrum lies in $[0,9]$ and a rational
+endpoint cannot be conjugate to an interior point. The nonzero
+integer norm would have modulus less than one. In the four rows
+irreducibility of degree greater than one excludes $w=9$.
+
+In the oscillator metric the step is orthogonal. Arbitrarily late
+positive powers return arbitrarily close to the identity by compactness
+of the torus of angles. Any finite integer combination can therefore
+be approximated by signed sums at distinct positive times. Let $G$
+be the closed additive group generated by the orbit of the pulse,
+and $V$ the largest vector space contained in $G$. Both are
+invariant under the step and its inverse by recurrence. The part
+of $G$ orthogonal to $V$ is discrete. Otherwise a sequence tending
+to zero there, normalized along a convergent subsequence, produces
+a whole new line in $G$ by taking integer multiples. In that discrete
+part the projected orbit lies in a compact set, hence is periodic.
+The absence of roots of unity makes the projection zero. The real
+span of the orbit is the visible phase space, so it equals $V$.
+Regularity extends the characteristic function by continuity.
+\end{proof}
+
+For four visits on $1$--$3$ use signs $(1,1,0,-1)$ and sum the
+sixteen outcomes on each of eight settings. Two controls displace
+the vacuum along the first pulse's standardized quadrature.
+The displacement is either Gaussian of variance one or equally
+likely to be $+1$ or $-1$. The mean and covariance agree. The
+recovered characteristic values are $0.949655$ and $0.949451$,
+respectively, against $0.973912$ in the vacuum. An independent
+evaluation at the combined displacement agrees within $10^{-14}$.
+Thus the joint readings retain information beyond the covariance.
+The density proof gives no uniform time or sample cost.
+
+\subsection{A single seam in the planar limit}
+\label{sec:temporal-sky}
+
+There is an alternative to assigning a distant patch to each
+bearing. A receiver can allocate different intervals of its own
+history to different filters. This gives a field from local
+comparisons even on the symmetric charts that fail the full-rank
+test. The price is a growing duration and a chosen assignment of
+windows to bearings.
+
+\begin{theorem}[Temporal reconstruction at a regular owner]
+\label{thm:temporal-sky}
+Use a receiver of a strict pair on any one regular seam of the
+fully enrolled planar limit of Proposition~\ref{prop:patch-scalar}.
+On the declared Gaussian vacuum its single-stop probabilities
+determine a family of comparisons with all the limiting Maxwell
+vacuum functions of Theorem~\ref{thm:sky-maxwell}. Use first the
+planar and long-wave limits, then large separations between windows,
+then the angular limit. The two ends of the same seam recover the
+same comparisons after correcting the outward sign. Parallel
+seams at a fixed lattice separation give the same limiting linear
+readings in mean square.
+\end{theorem}
+
+\begin{proof}
+With $T=ahc_0 n$, orient the seam in the unit direction $e$ between
+face centres. The rescaled reading
+$Y_a(T)=\sqrt{c_0/(\kappa v_0 a^3)}\,E_s(n)$ is a difference
+quotient of the surface scalar. At fixed physical frequency cutoffs
+the symbol of the quotient tends to $ip\cdot e$ up to orientation.
+The angular integral of $\cos^2\theta$ is $\pi$. The limiting
+ordered temporal covariance is therefore
+\[
+ \langle Y(T)Y(0)\rangle=
+ \frac1{8\pi}\int_0^\infty k^2 e^{-ikT}\,dk .
+\]
+The time tests can be implemented by finite sums on the record
+grid. On a compact frequency band use a smooth transform extended
+by conjugation at negative frequency. Its periodic extension on the
+grid frequency circle has a uniformly convergent Fourier series at
+each fixed $a$. Finite truncation approximates the variance to any
+specified tolerance, since the total spectral mass at fixed $a$ is
+finite. Translate all finite supports together to positive counts.
+Stationarity leaves the comparisons unchanged. The weights apply
+to ordered correlations recovered by Proposition~\ref{prop:one-seam}.
+No simultaneous record of sharp fields at different times is used.
+
+Filter each reading with multiplier $\sqrt{8\pi/k}$ on the positive
+band. This gives the current measure $k\,dk$ with delay $y=-T$.
+Assign successive time shifts $jB$ to the finitely many requested
+current channels. Every cross contraction between distinct channels
+is an integral of an integrable function times
+$\exp(ik(j-l)B)$ and tends to zero by the Riemann--Lebesgue lemma.
+At equal channel the shifts cancel. Remove band cutoffs on smooth
+tests in the current norm. Gaussianity gives independence in the
+limit, including vanishing mixed commutators. For example with one
+derivative at each end and Fourier aperture $e^{-k/2}$ the cross
+kernel at offset $s$ is $6/(1-is)^4$. With any fixed finite list
+of apertures a common time translation just translates all windows.
+The two currents of Proposition~\ref{prop:path-current} are thus
+available, as are the finitely many independent pairs needed before
+taking the angular limit in Theorem~\ref{thm:sky-maxwell}.
+
+For parallel seams separated by physical vector $z$, the cross
+density acquires the factor
+\[
+ \frac1\pi\int_0^{2\pi}(e\cdot n_\theta)^2
+             e^{ik n_\theta\cdot z}\,d\theta,\qquad
+ n_\theta=(\cos\theta,\sin\theta).
+\]
+It tends to one as $z\to0$. Equivalently the variance of a difference
+on a band is at most $k_{\max}^2|z|^2$ times the original variance.
+Thus the claimed agreement holds before summing the common filters.
+At nonzero limiting separation the displayed factor predicts a
+different comparison. For different orientations replace the square
+by $(e\cdot n_\theta)(e'\cdot n_\theta)$. At a regular holder the
+three outward differences sum to zero and two independent directions
+span the tangent plane. By using two calibrated directions the holder
+can align a chosen derivative with that of its neighbour. The third
+variance fixes the mixed term by polarization since the signed
+response matrix is symmetric at each lag in the vacuum.
+\end{proof}
+
+At $72$ bearings the temporal calculation retains every cross
+term between $144$ windows. At spacing $1/16$ the largest change
+of a diagonal electric correlation on dropping cross terms is
+$0.01055$ for $B=1$ and $6.46\times10^{-7}$ for $B=12$.
+At spacing $1/128$ and $B=24$ the transverse and longitudinal
+comparisons of Section~\ref{sec:surface-sky} give $0.025782$ and
+$0.054753$ against $0.025782$ and $0.054749$ for independent
+currents at the same angular resolution.
+
+This construction predicts distributions from a single receiver's
+experiments. The windows do not locate physical incoming rays.
+A single record horizon cannot be exchanged for an arbitrary number
+of independent directions. A common angular convention, delay
+calibration and identification of paired pointer outcomes remain
+necessary when two receivers describe the same event. No equivalence
+of the registered irregular refinement with the regular planar limit
+has been used. The computations in \path{history.py}, \path{receiver.py},
+\path{local_clock.py}, \path{sequence.py} and \path{one_seam.py} are in
+\path{model/candidate_laws/reciprocal_seam_v4/research/conformal_path}.

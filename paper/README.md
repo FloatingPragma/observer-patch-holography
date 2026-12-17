@@ -27,6 +27,42 @@ and that the port currents span su(3) ⊕ su(2) ⊕ u(1), and reports what obser
 1,342,177,280 observers and in a simulated region of the pinned level-202 sphere. The [basis](../docs/BASIS.md) distinguishes
 closure, operational agreement, and the adopted state and response principles.
 
+Sections 19 and 20 of the construction paper give three effective fields on
+[prepared observer comparisons](../model/candidate_laws/reciprocal_seam_v4/research/conformal_path/README.md).
+They construct the diagonal SU(2) level-one theory on a v4 path, a free
+scalar on an expanding surface patch and the free Maxwell field from two
+current channels per bearing. The last construction specifies which
+measurements observers can recover from the shared records.
+[One receiver on a seam](executable_observer_construction.pdf#page=69)
+predicts a second pair’s readings on the registered Level 1 chart.
+[Two phase readers](executable_observer_construction.pdf#page=75) can
+calibrate this prediction without supplying the wiring to the estimator.
+On fully enrolled spheres [every owner](executable_observer_construction.pdf#page=78)
+can reconstruct the Maxwell distributions using an assigned angular
+convention and sufficiently long calibrated histories.
+[Shared boundary comparisons](executable_observer_construction.pdf#page=81)
+let the receivers reconstruct the same linear readings. Two sets of
+[boundary data](executable_observer_construction.pdf#page=83) predict
+both hit probabilities on a withheld pair.
+On [partially enrolled charts](executable_observer_construction.pdf#page=85),
+the squared speed changes by the reciprocal relative conductivity.
+The [limit theorem](executable_observer_construction.pdf#page=89) specifies
+the required enrollment statistics. In a [Level 8 follow-up](executable_observer_construction.pdf#page=91)
+two teams calibrate the speed independently and predict three electric
+correlations. [One expanding patch](executable_observer_construction.pdf#page=93)
+suffices for the Maxwell construction under a fixed angular convention.
+The mixed readings test whether two observers have identified the same
+fluctuation. On [one triangle](executable_observer_construction.pdf#page=95)
+a station with two independent components can recover the ordered field
+comparisons in the specified limit. [Four stations](executable_observer_construction.pdf#page=100)
+use five pair comparisons to predict the sixth. [The local clock](executable_observer_construction.pdf#page=102)
+uses successive differences on a single incident seam, and the
+second lag tests the need to update its algebra at each write.
+[Three filter widths](executable_observer_construction.pdf#page=104)
+bound the weight at low frequencies using each station’s self readings. The
+[Yang–Mills supplement](../extra/yang_mills_gap_clay_problem.pdf) explains
+why these free-field comparisons exclude a positive mass gap.
+
 The carrier is hardware of the computation and no physical space: every test compares distributions of admissible
 observer records with what observers in our world record. The [specification](../model/candidate_laws/reciprocal_seam/SPEC.md)
 sits beside the code, and the [experiment pages](https://floatingpragma.ai/experiments/reciprocal-seam.html)

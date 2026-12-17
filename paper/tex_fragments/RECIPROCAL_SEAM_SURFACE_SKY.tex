@@ -1,0 +1,512 @@
+\section{What a surface patch and a sky of observers can reconstruct}
+\label{sec:surface-sky}
+
+Two teams of holders can obtain the same field difference by adding the signed
+seam readings along different routes. On a fully enrolled sphere at
+level 3, the direct reading from face 1 to face 4 and the sum through
+face 2 have variance $0.438629$ in action units. Reversing the second
+sign gives $1.313952$. The same agreement holds for each individual
+comparison with the correct signs because $E=Cq$ in the transverse
+sector. Here the participating owners are 1 on the direct seam and
+0 and 2 on the two other seams. We ask how far this agreement extends
+to effective continuum fields. We use the inherited free face step
+and its declared vacuum, with the material sources held fixed.
+There is no coupling of a moving colour path to that vacuum in the proof.
+
+\subsection{Two spatial coordinates on the surface}
+
+\begin{proposition}[Regular planar patch]
+\label{prop:patch-scalar}
+In the fully enrolled vacuum of Section~\ref{sec:field}, take patches
+whose distance in faces from every pentagon tends to infinity.
+First take the planar lattice limit, then send its rescaled spacing
+$a$ to zero. Observers comparing signed differences obtain the
+derivative and difference correlations of the $2+1$-dimensional free
+scalar. If they can compare to an average over an expanding region,
+their limiting readings include the scalar itself, of dimension $1/2$.
+The latter extension is conformal.
+\end{proposition}
+
+\begin{proof}
+Write $M=A^{-1/2}C^{\mathsf T}CA^{-1/2}$,
+$\omega^2=M(1-h^2M/4)$, $h=1/3$. In canonical coordinates the
+centred momentum is $\bar\pi=\pi-hMx/2$ and the vacuum position
+covariance is $\kappa/(2\omega)$ off the constant mode. A fixed
+difference test is $A^{-1/2}C^{\mathsf T}b$ for finitely many seam
+weights $b$. Its squared projection on $0<M<\epsilon$ is at most
+$\epsilon\|b\|^2$, by the singular value decomposition. Its variance
+there is at most $\kappa\sqrt\epsilon\|b\|^2/(2\sqrt{1-9h^2/4})$.
+Cut off that band smoothly. At fixed counts every remaining spectral
+multiplier is uniformly approximable by polynomials on $[0,9]$.
+Each polynomial uses only a finite neighbourhood. This proves the
+planar limit on fixed difference tests, and zero cross covariance
+for any fixed number of such patches receding from each other in
+lattice distance. The same argument applies to the commutator, or
+one can use the finite propagation bound. Gaussianity gives joint
+convergence and independence of the separated patches. The order
+of limits matters for this conclusion.
+
+In orthonormal planar coordinates let $u_1,u_2$ be unit vectors at
+$60$ degrees, $v_0=\sqrt3/2$, $c_0=\sqrt{3/2}$. At physical wave
+vector $p$ the three edge phases are $k_i=ap\cdot u_i$ and
+$k_1-k_2$. The symbol and the angular frequency per record are
+\[
+ M(p)=6-2\{\cos k_1+\cos k_2+\cos(k_1-k_2)\}
+       =c_0^2 a^2|p|^2+O(a^4|p|^4),\qquad
+ \theta=2\arcsin(h\sqrt M/2).
+\]
+One visit rotates $(\sqrt\omega x,\bar\pi/\sqrt\omega)$ through
+$\theta$ towards increasing position for positive momentum. In
+$T=ahc_0 r$ units for $r$ matched records, $\theta/(ahc_0)$ tends
+to $|p|$. This uses the stated correspondence of the step to
+the participants' records. For an observer who can compare a finite
+set of complete normal modes there is a modular calibration. In separate
+calibration runs take the faithful reference proportional to
+$\exp(-\sum_\alpha\theta_\alpha N_\alpha)$, with $N_\alpha$ the
+oscillator number and the constant mode removed. Its modular parameter
+$-1$ gives the Heisenberg step on that algebra. Count one tick at the
+write of the corresponding comparison. The vacuum used for the signal
+is a different preparation. This identity alone gives no such
+calibration on the restricted algebra of a single owner.
+
+Use field normalization
+$\sqrt{c_0/(\kappa v_0a)}\,q$ with area element $v_0a^2$.
+The lattice Fourier measure is $v_0a^2 d^2p/(2\pi)^2$.
+Consequently the limiting positive-frequency contraction is
+\[
+ D_3^+(T,X)=\int\frac{d^2p}{(2\pi)^2\,2|p|}
+ e^{ip\cdot X-i|p|T}
+ =\frac{1}{4\pi\sqrt{|X|^2-(T-i0)^2}} .
+\]
+These are smeared equalities. For fixed smooth tests the scaled
+density is bounded by a constant times $1/|p|$ on the primitive
+reciprocal cell since $M$ vanishes quadratically only at zero.
+The sampled Fourier tests have uniform rapid decay there by summing
+their reciprocal translates. This gives dominated convergence.
+For integral-zero tests correct the small sampling error by subtracting
+a normalized smooth discrete average, making every finite comparison
+an exact difference.
+
+For general $f$ compare $f-(\int f)b_R$ with
+$b_R(X)=R^{-2}b(X/R)$, $b$ smooth of integral one. The limiting
+variance of $b_R$ is $R^{-1}$ times that of $b$. Cauchy--Schwarz
+then gives independence of this reference as $R\to\infty$.
+This is a regional measurement with growing reach. A fixed local
+algebra of differences alone need not contain the absolute scalar
+or its conformal improvement \cite{pathMaxwell}. In the extended
+description Wick's rule and the displayed kernel give conformal
+covariance, including under inversion. The stress tensor is the
+canonical scalar tensor plus
+$(\eta_{\mu\nu}\Box-\partial_\mu\partial_\nu):\!\phi^2\!:/8$.
+Its divergence and trace vanish by the wave equation away from contact.
+The positive mass-shell measure gives positivity, and the antisymmetric
+part of the contraction vanishes at spacelike separation.
+\end{proof}
+
+For two normalized Gaussian apertures of widths one and two, the
+variance of their difference tends to
+$(3/2-2\sqrt{2/5})/(8\sqrt\pi)=0.0165793$.
+Planar spectral quadrature for $1/a=1,2,4,8$ gives
+$0.0177394,0.0168652,0.0166505,0.0165971$.
+These are planar calculations. A conformal chart can also express
+the result on a domain of the round cylinder. In Euclidean radial
+coordinates $X=e^s n$ in three dimensions the rescaled kernel is
+$[4\pi\sqrt{2(\cosh(s-s')-n\cdot n')}]^{-1}$. The global vacuum
+on the compact polyhedral surface in Theorem~\ref{thm:refinement}
+has a different geometry and a removed constant mode. The plane
+calculation gives no equivalence with that global vacuum.
+
+\subsection{From surface readings to a shared field in three space dimensions}
+
+An observer can report a list of delays in different directions.
+In one explicit instrument the delays of a test event are
+$y_j=n_j\cdot X-T$, where the $n_j$ are calibrated unit bearings.
+Four affinely independent bearings determine $X,T$ by a linear
+inverse. For tetrahedral bearings
+$\sum_j n_j=0$ and $\sum_j n_jn_j^{\mathsf T}=4I/3$, so
+$T=-\sum_jy_j/4$ and $X=3\sum_jn_jy_j/4$.
+Every further delay is a prediction. Errors at most $\epsilon$ on
+the four records contribute at most $4\epsilon$ to that prediction
+at an exact bearing. The bearings, common
+delay convention and the availability of the reports are assumptions
+of the instrument. They do not follow from causal order. We construct
+the field that observers with this information can compare. The
+relation to reconstruction from radiation data is close to the
+bulk and boundary construction in \cite{pathBoundary}.
+
+\begin{lemma}[Two independent currents per direction]
+For any finite set of bearings, assign one receding regular patch
+per bearing in Proposition~\ref{prop:patch-scalar}. Two projections of
+its surface readings realize the two currents of
+Proposition~\ref{prop:path-current} on the time records of that patch.
+\end{lemma}
+\begin{proof}
+In polar momenta $p=k(\cos\theta,\sin\theta)$ the surface measure is
+$dk\,d\theta/(8\pi^2)$. Use the real orthonormal angular functions
+$u_1=1/\sqrt{2\pi}$ and $u_2=\cos(2\theta)/\sqrt\pi$. Weight the
+spatial Fourier reading by $2\pi\sqrt{2k}\,u_\lambda(\theta)$.
+A smooth cut to a compact annulus makes each a real even spatial
+test of integral zero. It can be approximated by bounded apertures
+with the same zero integral. Removing the cut after smooth time
+smearing gives, for delay difference $s$,
+\[
+ \delta_{\lambda\lambda'}\int_0^\infty k e^{iks}\,dk .
+\]
+The orientation of delay is negative elapsed time. The angular
+integral kills cross terms. The same formula fixes the commutator
+and every Gaussian moment. This identifies the current comparisons
+on the two preparations without equating their microscopic operations.
+For example a temporal weight $\exp(-k^2/2)$ gives variance $1/2$
+on each channel and zero cross term. For $a=1/8$ the planar
+quadrature gives $0.50041,0.49982$ and $0.00025$, respectively.
+\end{proof}
+
+\begin{theorem}[Maxwell comparisons on common domains]
+\label{thm:sky-maxwell}
+Let each composite observer have the two calibrated current
+comparisons on the required bearing and delay sets, with matching
+records on overlaps. Take a sky quadrature of positive solid angles
+$w_j$ and vanishing mesh, after the finite set of patch limits.
+The following comparisons realize the source-free Maxwell
+conformal field in $3+1$ dimensions. Use metric $(-+++)$,
+$\ell_j=(1,n_j)$, and two orthonormal transverse vectors
+$e_{j\lambda}=(0,\mathbf e_{j\lambda})$. In the sense of spacetime
+tests put
+\[
+ F^{\mu\nu}(T,X)=\lim
+ \frac{1}{4\pi^{3/2}}\sum_{j,\lambda}\sqrt{w_j}\,
+ (\ell_j\wedge e_{j\lambda})^{\mu\nu}
+ J'_{j\lambda}(n_j\cdot X-T).
+\]
+For any observer, the accessible test domain consists of tests
+whose projected weights are available on its records. Two observers
+predict the same tensor measurements on their common domain after
+transforming the test and the polarizations.
+\end{theorem}
+
+\begin{proof}
+On a smooth compact test each derivative can act on the projected
+test by parts. The projection integrates on planes of constant delay.
+Its Fourier transform decreases rapidly on the null cone, uniformly
+in angle. The factors $\sqrt{w_j}$ arise because the normalized
+channels are independent. The ordered covariance tends to
+\[
+ \int\frac{d^3p}{(2\pi)^3\,2k}
+ \sum_{\lambda=1}^2
+ (p\wedge e_\lambda)^{\mu\nu}(p\wedge e_\lambda)^{\rho\sigma}
+ e^{i\mathbf p\cdot\Delta X-ik\Delta T},\quad
+ k=|\mathbf p|,\quad p=k\ell .
+\]
+Indeed the radial weight is $k^3dk$, one factor of $k$ from
+the current and two from differentiation. The polarization sum
+is smooth through any change of transverse basis. A fixed finite
+family of Weyl readings therefore converges by
+Proposition~\ref{prop:observablemap}. The two transverse amplitudes
+give a positive Hilbert space. Both Maxwell equations follow from
+$p^2=p\cdot e_\lambda=0$. In the polarization sum one can replace
+$\sum e_\lambda^\alpha e_\lambda^\beta$ by
+$\eta^{\alpha\beta}$ since the difference terms contain $p$ on
+at least one index and vanish in the wedges. The commutator is
+therefore a derivative of the massless causal propagator.
+In Euclidean signature differentiation of $1/(4\pi^2|x|^2)$ gives
+\[
+ \frac{I_{\mu\rho}(x)I_{\nu\sigma}(x)-
+       I_{\mu\sigma}(x)I_{\nu\rho}(x)}{\pi^2|x|^4},
+ \qquad I_{\mu\nu}=\delta_{\mu\nu}-2x_\mu x_\nu/|x|^2 .
+\]
+This is the inversion law for a dimension-two two-form. Wick's rule
+extends it to all separated correlations. The local conserved stress
+$:\!F_{\mu\alpha}F_\nu{}^\alpha-\eta_{\mu\nu}F^2/4\!:$
+has zero trace. This proves a nonzero free conformal field.
+
+For the overlap let observer B use $x'=\Lambda x+b$, with $\Lambda$
+proper orthochronous. Put $D=(\Lambda\ell)^0$, $\ell'=\Lambda\ell/D$.
+Then $y'=y/D+\ell'\cdot b$, and $d\Omega'=D^{-2}d\Omega$ by
+invariance of the cone measure. Transform each polarization by
+$\Lambda$ and remove its time component by adding a multiple of
+$\ell'$. The two resulting vectors differ from B's basis by an
+orthogonal matrix. Apply that same mixing to the currents. In
+corresponding bases the comparison rule is
+\[
+ J'_B(y')=D^2 J'_A\big(D(y'-\ell'\cdot b)\big)
+\]
+where primes on currents denote derivatives. The current covariance
+is invariant under the corresponding weight-one rescaling.
+The two factors $D^{-1}$ from the square root of the solid angle
+and the wedge cancel $D^2$. Thus matched readings transform term by
+term. Nonaligned partitions may be compared by a common refinement
+using solid-angle weighted projections of the same current data.
+When a pointer outcome itself is shared, the two parties copy the
+same signed record. Independent preparations predict agreement in
+distribution. Equality of distributions alone never pairs individual
+random clicks.
+\end{proof}
+
+\begin{corollary}[Which information can be recovered in reverse?]
+\label{cor:sky-inverse}
+Given all spacetime tests, the Maxwell comparisons recover the two
+selected currents in the norm of vacuum fluctuations. They leave
+orthogonal surface comparisons undetermined.
+\end{corollary}
+\begin{proof}
+In the angular limit the current norm squared of a positive-frequency
+weight $g$ is
+$\int d\Omega\int_0^\infty k\,dk\sum_\lambda |g_\lambda(k,n)|^2$.
+The electric components alone, tested against a spatial vector
+function $f(T,X)$, give the weights
+\[
+ g_\lambda(k,n)=\frac{ik}{4\pi^{3/2}}\,
+ \mathbf e_\lambda(n)\cdot\widehat f(k,kn),\qquad
+ \widehat f(k,p)=\int f(T,X)e^{ip\cdot X-ikT}\,dT\,d^3X .
+\]
+Work on a smooth angular chart and a compact frequency band
+away from zero. For any smooth weights supported inside them set
+$\widehat f(k,kn)=4\pi^{3/2}\sum_\lambda
+\mathbf e_\lambda g_\lambda/(ik)$. Extend smoothly off the cone
+with compact support near this band and by conjugation on the
+negative cone. This is the transform of a real Schwartz test.
+Smooth spacetime cutoffs approximate it in Schwartz topology
+and hence in the displayed norm. Partitions of unity and removal
+of the frequency cutoffs give density. There is no zero-frequency
+atom. Differences in this norm bound the root mean square error
+of the linear readings. Thus the global comparison, modulo null
+tests and after completion, preserves the whole selected current
+space. A third patch filter $\sin(2\theta)/\sqrt\pi$, for example,
+is independent of both selected filters and is invisible to this
+bulk field. The inverse may require arbitrarily large spacetime
+support.
+\end{proof}
+
+\paragraph{How much of the surface is needed?}
+For a test supported in $|T|+|X|<R$, only delays in $(-R,R)$
+are needed at every bearing. The required comparison can be made
+from that strip of current histories. If a set of bearings of
+positive area is lost, its independent modes are invisible to the
+remaining records. A displacement in one lost mode changes any
+bulk reader with nonzero pairing there. Hence the reconstruction
+of arbitrary tests from a proper angular subset fails for this
+instrument. For example the fraction of the $03$ component's
+vacuum variance lost by deleting $n_3>1/2$ at a common isotropic
+time resolution is
+$\int_{1/2}^1(1-u^2)\,du/\int_{-1}^1(1-u^2)\,du=5/32$.
+At relative speed $0.6$ along the first axis, with $288$ directions,
+a separation $0.6$ along the third axis and unit imaginary-time
+smoothing transformed with the test, the maximum discrepancy of the
+two covariance matrices is below $10^{-14}$. Omitting the solid-angle
+transformation gives $0.1820$. This is a check on the translation
+between frames in the constructed instrument.
+
+The patches, angular weights and delay rule specify regional access.
+A native observer of the settled sphere would have to obtain those
+comparisons from its own history. No theorem here assigns a whole
+sky to a single cell, forces a unique bulk geometry, or obtains a
+non-Abelian magnetic interaction from independent currents.
+
+\subsection{Can surface measurements supply the third translation?}
+\label{sec:normal-translation}
+
+Start with the $2+1$ dimensional scalar of
+Proposition~\ref{prop:patch-scalar}. Two teams measure fluctuations
+of its square and fourth power. Can they displace a test in a third
+direction using these same records? The time variable is the one
+calibrated on the surface. The construction uses neither an
+assigned bearing for each patch nor a second time variable.
+
+A free four-dimensional scalar at a plane admits two boundary modes
+of dimensions one and two, the field and its normal derivative
+\cite[Section 2]{surfaceBoundaryPair}. A spectral reconstruction
+from generalized free boundary fields also occurs for anti-de Sitter
+space \cite{surfaceRehren}. We ask the converse measurement question.
+Can the observers produce both modes, with the relative strength
+needed to remove the reflected image?
+
+\begin{theorem}[A third translation from two surface readings]
+\label{thm:normal-translation}
+Use the regular patch limit with the regional scalar reference.
+At corresponding test settings of $N$ mutually receding patches
+measure
+\[
+ A_N=N^{-1/2}\sum_j\sqrt{2}\,:\!\phi_j^2\!:,\qquad
+ B_N=N^{-1/2}\sum_j(4\pi/\sqrt{3})\,:\!\phi_j^4\!: .
+\]
+The colons prescribe subtraction of all contractions internal to
+one reading, with the same vacuum calibration. Use spacetime tests.
+Take the independent patch limit at fixed $N$ before $N\to\infty$.
+The two-point comparisons below hold for each $N$ in the patch
+limit. In the last limit the joint field comparisons are Gaussian.
+
+Consider a continuous group of translations of the two readings,
+real and linear at fixed surface frequency and momentum, preserving
+their joint spectral covariance. Choose its parameter $z$ by requiring
+that the derivative of the first reading be the second. In this
+class the translation is unique on the timelike spectral support.
+With access to the resulting filters the translated first readings
+have all the vacuum correlations of the massless free scalar CFT in
+$3+1$ dimensions in the last limit.
+\end{theorem}
+
+\begin{proof}
+For a smooth resolution of the scalar on each patch subtract the
+local variance $v$ from the square. For the fourth power the
+combination is $\phi^4-6v\phi^2+3v^2$. Use joint tests with
+the required order. Remove the resolution in the sense of
+Wick distributions. Indeed each contraction has future massless
+spectral measure. In an ordered product of Wick powers, the
+energy crossing each cut of the ordered list is a sum of
+nonnegative energies. On a bounded set of external energies
+all internal energies are bounded. The planar radial measure
+is locally finite including at zero, and these bounds grow
+only polynomially. Rapid test decay thus permits removal of
+the smooth cutoff.
+
+Put $S=|X|^2-(T-i0)^2$ with $X$ planar. Each surface contraction
+is $D=1/(4\pi\sqrt S)$. The ordered two-point functions are
+\[
+ W_A=4D^2=\frac{1}{4\pi^2 S},\qquad
+ W_B=128\pi^2D^4=\frac{1}{2\pi^2 S^2},\qquad W_{AB}=0.
+\]
+The factors count the $2!$ and $4!$ pairings with the indicated
+gains. Independence multiplies each connected comparison of
+order $r$ by $N^{1-r/2}$ relative to one patch. The centered
+first moments vanish, the second moments persist and every
+higher connected moment vanishes in the limit. These assertions
+concern each fixed family of tests. The Gaussian field is
+identified by its limiting ordered moments.
+
+Write $p$ for planar momentum and $E$ for frequency.
+For $E>|p|$ put $q=\sqrt{E^2-|p|^2}$. In measure
+$dE\,d^2p/(2\pi)^3$ the two densities are $1/q$ and $q$, zero
+outside the forward cone. One way to check the first transform
+is to insert $E=\sqrt{|p|^2+k^2}$ for both signs of a real integration
+variable $k$. The resulting integral is
+$\int d^2p\,dk\,e^{ip\cdot X-iET}/((2\pi)^3\,2E)$, whose radial
+integral gives $1/(4\pi^2 S)$. Applying the planar
+$-\partial_T^2+\nabla_X^2$ gives $W_B$, including the boundary
+value prescription. Equivalently the observers add two or four
+planar null momenta. The sum can be timelike even though each
+summand is null.
+
+Let $G$ be the infinitesimal matrix and $C=\operatorname{diag}(1/q,q)$.
+The first row of $G$ is $(0,1)$ by the choice of reading. The
+condition $GC+CG^{\mathsf T}=0$ fixes the second row to
+$(-q^2,0)$. Thus the translated first reading is
+\[
+ \widehat\Phi_z=\cos(qz)\widehat A+
+                      \frac{\sin(qz)}q\widehat B.
+\]
+At zero use the continuous value $z$ for the second multiplier.
+Apply the filters on smooth compact frequency windows inside
+the cone first. In the limiting Gaussian comparison their
+covariance bound extends the result to spacetime tests by
+completion. In particular there is no need to evolve spacelike
+transfer momenta of a composite field.
+The two channels give
+\[
+ \frac{\cos(qz)\cos(qz')+\sin(qz)\sin(qz')}{q}
+       =\frac{\cos(q(z-z'))}{q}.
+\]
+Changing variables back to the two signs of $k$ proves
+\[
+ \langle\Phi_z(T,X)\Phi_{z'}(0,0)\rangle
+     =\frac{1}{4\pi^2\{S+(z-z')^2\}} .
+\]
+The positive mass shell, spacelike commutativity and wave equation
+follow from this kernel and Wick's rule. It has scaling dimension
+one with the scalar conformal transformation law. The improved
+stress tensor adds
+$(\eta_{\mu\nu}\Box-\partial_\mu\partial_\nu):\!\Phi^2\!:/6$
+to the canonical tensor. Its divergence and trace vanish by the
+wave equation away from contact. This identifies the free field
+on the domain of accessible projected tests.
+\end{proof}
+
+\paragraph{What is decided by the comparison?}
+A single linear surface field has $E=|p|$ and hence $q=0$.
+The two powers access a continuum of nonzero $q$. The ratio
+$W_B/W_A$ in frequency space gives $q^2$. The relative gain can
+be calibrated by comparing $B$ with the tangential derivative of
+$A$ perpendicular to a nonzero planar separation at equal time.
+Both two-point readings are $1/(2\pi^2|X|^4)$.
+An alternative relative gain $g$ on the second term gives a
+coefficient $(1-g^2)/2$ on the image at $z+z'$ and $(1+g^2)/2$
+on the direct term. A sign reversal chooses the opposite normal.
+
+\paragraph{When is the derivative forced?}
+Assume a nonzero infinitesimal comparison acts within the span
+of $A,B$ by real constant-coefficient differential operators on
+the surface. Let it commute with the surface Lorentz group,
+preserve the two-point readings and raise scaling dimension by
+one without another scale. The only possible first row is then
+$(0,k)$ for a constant $k$. Indeed, the output on $A$ must be a
+scalar of dimension two. A single derivative of $A$ has a free
+index and no invariant vector contracts it. Only $B$ remains.
+On $B$ the only scalar of dimension three in this differential
+span is a multiple of the surface wave operator on $A$. Spectral
+stationarity fixes the second row to $(-kq^2,0)$. Hence $k\ne0$
+and a choice of unit and orientation gives the theorem.
+The existence of a comparison with these properties, in particular
+closure on these two readings, is the physical premise to test.
+Locality here concerns the infinitesimal operation. A finite
+translation can require an extended history.
+
+If another length $L$ is allowed, multiplying the generator by
+$(1+L^2q^2)/2$ preserves the two-point readings under common
+translation and agrees at $Lq=1$. At $Lq=2$ the negative second
+derivative in $z/L$ of the normalized correlation with a fixed
+reference at zero gives 25 instead of 4. Two frequency bands
+therefore distinguish these operations.
+
+The third moment exposes a restriction. Test at the vertices
+of an equal-time equilateral triangle of side one. Let
+$D=1/(4\pi)$ there. A single $AAA$ reading is
+$16\sqrt2 D^3$ and each $BAA$ reading is
+$64\sqrt3\pi D^4$. In units of the pair reading to power $3/2$,
+the triple and its derivative under a common displacement at zero are
+\[
+             2\sqrt{2/N},\qquad 6\sqrt{3/N}.
+\]
+Thus even translation invariance of this triple fails for every
+finite $N$ with the stated first derivative. The test uses the
+local products at zero displacement. Access to growing regions,
+the prescribed order of limits and Wick subtraction all matter.
+
+\paragraph{Two planar calculations.}
+Use energy resolution $e^{-E}$ and divide all readings by the
+zero-offset $A$ comparison. Each constituent wave then has uniform
+planar angle and exponential radial weight. At fixed total frequency
+its share is one coordinate of a uniform simplex. For $k=2,4$
+waves put $P=\sum_j s_j e^{i\theta_j}$ with these shares $s_j$.
+Averaging angles first gives
+\[
+ \mathbb E|P|^{2m}=
+ \frac{(m!)^2(k-1)!}{(k+2m-1)!}
+ \sum_{\sum a_j=m}\prod_j\binom{2a_j}{a_j}.
+\]
+The sum is the coefficient of $x^m$ in $(1-4x)^{-k/2}$.
+Consequently $\mu=q/E=\sqrt{1-|P|^2}$ has moments
+$\mathbb E\mu^{2m}=1/(2m+1)$ for the square and
+$3/(2m+3)$ for the fourth power. The first distribution is uniform
+on $[0,1]$, precisely the absolute direction cosine in three
+isotropic spatial dimensions. The second weights it by $3\mu^2$.
+
+Two teams integrate total frequency analytically and use separate
+scrambled quadratures of the planar shares and angles.
+For $262144$ samples per branch the maximum discrepancy on eight
+complex comparisons is below $0.000151$ from the formula and $0.000164$
+between teams. At zero planar separation and equal times the
+settings $z=z'=3/4$ and $z=-z'=3/4$ give $1$ and $4/13$.
+Using only the square gives $17/26$ in both. These are numerical
+checks of the limiting formula. The differences have no statistical
+interpretation. The calculations and finite identities are in
+\texttt{normal\_translation.py} and \texttt{NormalTranslation.lean}
+under the version 4 \texttt{conformal\_path} experiments.
+
+A $2+1$ dimensional theory has the boundary dimension used in
+AdS$_4$/CFT$_3$ \cite{surfaceWitten}. The proposed dS$_4$/CFT$_3$
+relation instead uses three Euclidean boundary dimensions
+\cite{surfaceStrominger}. Our readout retains the surface time.
+It constructs a conformal scalar with a normal translation.
+A comparison of absolute clock and field gains is needed to
+choose a physical metric within a conformal class. No gravitational
+dynamics or duality of the full algebras follows from this scalar
+calculation.
