@@ -16,7 +16,7 @@ Thomas Young gave the number its modern name in 1807: the term energy, he wrote,
 
 ## The rate a region is worked through
 
-Chapter nine left this world with one move. Two neighbors share a seam, each holds a reading of it, the readings disagree, and both readings go to their midpoint. Nothing else happens anywhere. Repair drives the outstanding disagreement down toward zero, which is what the seams read when every pair of neighbors agrees.
+Chapter nine left this world with one move. Two neighbors share a seam, each holds a reading of it, the readings disagree, and both readings go to their midpoint. Nothing else happens anywhere, apart from what the repairs write down: on the reciprocal seam law, the fair bit a tie leaves in its seam and the journal each cell keeps of what its neighbors first read. Repair drives the outstanding disagreement down toward zero, which is what the seams read when every pair of neighbors agrees.
 
 The machine holds one move, one kind of seam and two readings at each seam. The descent of the outstanding disagreement is the only quantitative thing any of it does, so energy is made out of that descent, there being nothing else to make it out of.
 
@@ -28,7 +28,7 @@ Every region in this world advances along a clock of its own. Something generate
 
 The word behaves identically wherever physics uses it. What generates turning about an axis is the angular momentum about that axis, and what generates sliding sideways is the momentum in that direction. Advance along a clock has the energy for its generator, and quantum mechanics has run on exactly that definition since the 1920s without ever saying what does the advancing.
 
-A clock of a region's own is the only kind this world has. Chapter ten's network ran with no tick anywhere in the machinery, nothing waiting for the next round and nothing counting rounds; the cycles in its trace belong to whoever reads the trace. What a region has instead is a clock its own state manufactures, out of nothing but what it holds, and the events at its own ports to count against it. Two regions worked through at different rates differ in a fact about themselves, since no clock outside them has a setting they could differ in.
+A clock of a region's own is the only kind this world has. Chapter ten's network ran with no tick anywhere in the machinery, nothing waiting for the next round and nothing counting rounds; the versions in its journals are each observer's own count. What a region has instead is a clock its own state manufactures, out of nothing but what it holds, and the events at its own ports to count against it. Two regions worked through at different rates differ in a fact about themselves, since no clock outside them has a setting they could differ in.
 
 A frozen instantaneous state has no changing records. A settled region is a different thing: its odds hold still while repairs go on happening inside it, the way a busy shop can keep the same stock on its shelves all day. The clock such a region keeps is the flow its own state determines, chapter twenty-one's modular flow, and that flow is the one every calorimeter is ultimately read against.
 
@@ -62,11 +62,11 @@ In August 1834 John Scott Russell was riding along the Union Canal near Edinburg
 
 What he chased was a shape. The water in the heap changed the entire way: each stretch of canal rose, moved forward a little and settled back down, while the heap went past it. The thing that traveled was an arrangement re-establishing itself out of new material at every point along the route. It held together because two effects that each ruin an ordinary wave were canceling. A tall crest runs faster than the water beneath it and steepens the front. Spreading pulls the crest apart into a train of ripples. Balance the two against each other and the heap keeps the shape it left the bow with.
 
-The seam network holds patterns of that kind. A bounded set of records reproduces itself after every round of repair, because flattening it would open larger disagreements at the boundary of the set than it closes inside. Repair works on such a pattern at every event and gets nowhere with it, so holding the pattern costs repair work at every event, and what the work buys is the pattern being there for the next one. Chapter twenty-eight says which patterns these are. They are knots in the way records are carried from patch to patch, held in place because a loop drawn around one carries a twist that no repair along the loop can undo. Chapter six met the simplest of them, the leftover that could be moved and never removed.
+The seam network holds patterns of that kind. A bounded set of records reproduces itself after every round of repair, because flattening it would open larger disagreements at the boundary of the set than it closes inside. Repair works on such a pattern at every event and gets nowhere with it, so holding the pattern costs repair work at every event, and what the work buys is the pattern being there for the next one. Chapter twenty-eight says which patterns these are: what repair cannot remove, read by observers as charges that come in whole units. Chapter six met the simplest of them, the leftover that could be moved and never removed.
 
-Mass is that standing cost: the rate a pattern demands while its records go nowhere. Nothing about a stone on a table is idle. The arrangement that makes it a stone is being re-asserted at every event, at a rate the stone's own clock sets. That rate, counted above the rate of the empty space around it, is what a balance reads off when you put the stone on one.
+Counted against the pattern's own clock, that standing cost is energy the pattern holds while it goes nowhere, energy at rest, and the next section finds that every observer agrees on it. Nothing about a stone on a table is idle. The arrangement that makes it a stone is being re-asserted at every event, at a rate the stone's own clock sets. That rate, counted above the rate of the empty space around it, is what a balance reads off when you put the stone on one.
 
-A pattern of that kind turns its material over, exactly as the heap in the canal did, and the charge falls on the arrangement rather than on whichever records are holding the arrangement at a given event. The cost stays steady while the material under it changes. The proton shows how much of a mass can be upkeep. Its laboratory mass is 1.0072764665789 atomic mass units, and the three quarks inside it account for about one percent of that. The rest is the strong interaction holding the arrangement together, event after event.
+A pattern of that kind turns its material over, exactly as the heap in the canal did, and the charge falls on the arrangement rather than on whichever records are holding the arrangement at a given event. The cost stays steady while the material under it changes. Laboratory physics knows how much of a weight can be holding-together of this kind: the three quarks inside a proton account for about one percent of its mass, and the rest is the energy of the strong interaction holding the arrangement together, event after event.
 
 ## Four numbers
 
@@ -82,7 +82,7 @@ $$E^2 = m^2 + p^2$$
 
 Here E, m and p are the energy, the mass and the momentum, in units where the speed of light is one.
 
-Energy is positive, so the relation has one branch that matters. Set the momentum to zero and E equals m. Chapter seventeen turned one reach per round into the speed of light; put that speed back in, and a region at rest has E equal to m times c squared.
+Energy is positive, so the relation has one branch that matters. Set the momentum to zero and E equals m. Chapter seventeen turned one contact per version into the speed of light; put that speed back in, and a region at rest has E equal to m times c squared.
 
 The corner is worth something because the conversion is squared. A helium-4 nucleus falls short of the two protons and two neutrons that make it by 0.0304 atomic mass units, and the energy released when those four combine, measured in the laboratory, is 28.3 million electronvolts, which is that shortfall multiplied by the square of the speed of light.
 

@@ -68,13 +68,17 @@ Every theory anyone has written down begins by assuming a great deal: a space fo
 
 The everyday picture of the world is that there is a three-dimensional container, time runs inside it at one rate for everybody, objects occupy positions in it, and physics describes how the objects move.
 
+That picture is the natural view from where each of us stands, the way a flat Earth is the natural view from the middle of a field. A flat map is right for walking across town. It fails only at the edges: ships that sink hull first over the horizon, the round shadow the Earth throws on the Moon in an eclipse, noon arriving at different hours in different towns. Each of those looked like its own oddity until the picture was turned around, and then each had a plain reason. Nobody who drew a flat map was foolish. They drew what the ground showed them.
+
+This book proposes the same turn for space and time. Put the observers and their records first, and let space, time, fields and facts be what the observers reconstruct and agree on. The six symptoms above then each get a plain reason, and each reason is a theorem, or a run of the model that anyone can repeat, set out in the chapters that follow. General relativity and quantum field theory stay right as the descriptions observers make from inside, the way the flat map stays right for the walk to the shops. Where a step rests on a premise that a measurement has to settle, the chapter says which.
+
 In 2002 the programmer Joel Spolsky wrote down a rule about descriptions of that shape. All non-trivial abstractions, to some degree, are leaky. An abstraction is a simplified account that lets you work without knowing what is underneath it. It holds until the thing underneath does something the simplification has no words for, at which point it leaks. The container picture of space and time is a **leaky abstraction** and it leaks in at least six places, which you have just finished reading. What comes back through each leak is not noise. It is a wrong answer, delivered confidently, and reproducible to as many decimal places as you care to measure.
 
 ## One equation at a time
 
 The framework is called Observer Patch Holography. It starts with bounded systems that read their boundaries, keep records and repair disagreements with their neighbors, and it treats agreement between them as a mathematical constraint. The algebra of questions such a system can read carries the rules of quantum probability, and complete reversible response at its ports fixes the local symmetries of the forces. Objects that ordinary calculations introduce separately become parts of one connected argument.
 
-The full version lives outside this book, in papers that carry the theorems and in machine-checked proofs for the parts that bear weight. Appendix C says where all of it sits. None of that is reproduced here, because reproducing it would produce a different book. What follows is the argument without the apparatus, down to the points at which a number falls out with nothing fed in to produce it. Where a step carries real load you will be told what it rests on and where the checkable version can be found.
+The full version lives outside this book, in papers that carry the theorems and in machine-checked proofs for the parts that bear weight. Appendix C says where all of it sits. None of that is reproduced here, because reproducing it would produce a different book. What follows is the argument without the apparatus, down to the points at which a number comes out of it, with the two inputs it uses named: the number of times the screen is split, read off the sky, and the measured strength of electromagnetism. Where a step carries real load you will be told what it rests on and where the checkable version can be found.
 
 There are equations in this book, not many, and every one of them is doing work. Each one is introduced by a sentence saying what it is about to say and followed by a sentence saying what it said. Every symbol in it is explained in words on the same page.
 
@@ -94,6 +98,6 @@ There is a single line that working physicists write down when somebody asks wha
 
 Nobody derives that line. It is written down and then adjusted until it matches experiment. The symmetry group inside it was selected because it matched what the detectors reported. The number of particle families in it is three because experiments have found three. Somewhere between nineteen and twenty-six of the numbers in it were measured in laboratories and typed in. The line is a transcription of those results, and the most successful description of anything human beings have ever produced.
 
-By the last third of this book you will be able to read that line and say where every symbol in it came from.
+By the last third of this book you will be able to read that line and say where its symmetry group, its charges and its three directions of space come from, and which of its numbers enter as measured inputs.
 
 That is the promise. This prologue makes no other.

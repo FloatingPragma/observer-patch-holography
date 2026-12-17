@@ -40,7 +40,7 @@ It reads the packets exposed on its ports. It compares them against its own, thr
 
 Read, compare, choose, write, expose, verify. Those are the operations of this finite repair service. No move reaches a patch on the far side of its network, none consults a clock, and its menu has an end to it. A complete quantum measurement also retains the conditional quantum states and every complementary outcome. A classical repair trace alone does not specify that instrument or the intervening matter and field dynamics.
 
-Chapter ten's repair construction was running that loop at 122,880 seams at once. A patch reads what its neighbor has put on their shared seam. It applies the dictionary sitting on that seam, which tells it which of the neighbor's three labels answers which of its own. Suppose they do not answer each other. The menu on that patch holds the six ways of permuting three labels, and the entry that gets taken is the one the dictionary names: the neighbor's label carried across the seam and written down at this end as its own. The dictionary is not on the menu, and no move in the run rewrites it. The patch takes one entry, writes down that it took it, and puts the resulting packet back on the port for the neighbor's next read. Nothing in that sequence required knowing anything at all about the far side of the network, which is the property that lets 81,920 of these run at once with no coordination between them.
+The reciprocal seam law runs that loop at every gateway of its sphere. A cell reads the load its neighbor reports across their shared gateway and writes down both numbers. The dictionary on that seam is the simplest there is: the electric flux one end reads is minus what the other end reads, a debit at one bank and a credit at the other. Suppose the loads differ. The menu holds two entries and the rule names one: a cell holding two units and an empty neighbor end with one unit each, and a difference of one is settled by the fair bit kept in the seam. The seam's flux moves by the charge that crossed, and no move rewrites the dictionary. The cell writes down what it did, and the next comparison sees the new load. Nothing in that sequence requires knowing anything about the far side of the network, which is why the 292,008,385 cells of the region of the level-202 sphere described in chapter ten could run it with no coordinator. The one thing two contacts at a shared cell need is the sealed priority that both ends can read.
 
 The sixth move is the one engineers recognize on sight. A patch can be wrong. It can have run its comparison against a stale packet, or chosen a move that was not available, or written a record that does not follow from what it read. What settles the matter is a check performed on the readings themselves, which either passes or does not, and which anybody holding the same data performs identically. Anything that runs that check is a verifier. The data it runs on is chapter eleven's list everybody can check, the seam entries and nothing private to either end of a seam, so a verifier needs no access to the inside of the patch whose work it settles.
 
@@ -50,7 +50,7 @@ Each seam can score itself. Take the two packets, apply the seam's dictionary to
 
 Sum the seam scores and accept a move only when it lowers that sum. The sum takes finitely many values, and a quantity that strictly falls through finitely many values can fall only finitely many times, so the moves terminate.
 
-Chapter ten watched that number come down. Of the 122,880 seams in that run, 102,415 were scoring above zero at the start, and at cycle 1 out of 16 none of them were. The trace counted the seams contributing anything at all. The quantity the machine was working against was their sum.
+Chapter ten met two such numbers on the law. The readings that some journal lacks fall at every new version, and the contacts waiting for their turn fall at every write of the repair pass. Each strict repair also lowers the sum of the squared loads by exactly two. The Lean module [Consensus.lean](https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/Consensus.lean) checks both descents for every finite set of cells.
 
 So every sequence of repairs stops. Wherever it stops, no patch has a move available: each one has read its ports, compared, and found nothing its menu can improve. That is a local normal form, exactly as much as the descent argument buys.
 
@@ -86,7 +86,7 @@ A great deal of what a running system holds is outside that list. Worker identif
 
 ## A code with no distance in it
 
-Look at what the seams do to the space of configurations. Each one demands that its two packets answer each other under its dictionary. A configuration that satisfies every one of those demands at once is legal, and one that fails any of them is not. Chapter ten's repair construction had 81,920 patches holding one of six labelings apiece, which is finitely many possibilities, though writing out their number takes 63,747 digits, and that is before any seam dictionary is counted.
+Look at what the seams do to the space of configurations. Each one demands that its two packets answer each other under its dictionary. A configuration that satisfies every one of those demands at once is legal, and one that fails any of them is not. The law's sphere of 5,120 cells holds one of seven labels in each cell, an empty cell, one of five singles or a double, which is finitely many possibilities, though writing out their number takes 4,327 digits, and that is before any seam flux is counted.
 
 An object of that description has a standard name in engineering: it is a **constraint code**, the same kind of thing as the codes that protect a hard drive or a deep-space link, where a handful of parity checks pick the legal words out of all the possible words. This carrier is a finite constraint code.
 
@@ -100,7 +100,7 @@ Take a patch and ask what anything outside it can determine about it.
 
 Everything arrives through the ports. What arrives at a port is one packet from a finite set. So two interior states that expose the same packets on every port are the same state to every neighbor, to every neighbor's neighbor, and to the whole network. They can differ internally in any way you like. The difference has nowhere to be read.
 
-Which turns the amount that can be known about a region into a count of arrangements of its boundary. The number of values one port can show, multiplied by itself once for every port the patch has. In chapter ten's repair construction the freedom each patch held was one of the six ways of permuting three labels, so a reading in that arrangement is one of six things, and the bound is six multiplied by itself once per port.
+Which turns the amount that can be known about a region into a count of arrangements of its boundary. The number of values one port can show, multiplied by itself once for every port the patch has. In the reciprocal seam law what a cell shows across a gateway is its load, zero, one or two, so a reading there is one of three things, and the bound is three multiplied by itself once per outward port.
 
 Assemble many patches into one observer and the same argument applies to the assembly. Adding a patch deep inside adds state and adds nothing to what an outsider can read, because every port it has is routed to another patch inside the assembly. The count moves only when a patch puts a port on the outside. Two assemblies with the same outward-facing ports and very different interiors are one object to everything beyond them, with the same list of possible readings.
 
@@ -108,7 +108,7 @@ The interior does not appear in that product anywhere. However much a patch hold
 
 So what can an outsider hold about the interior? Odds spread over the interiors its boundary readings allow, and nothing besides, because anything more would be a claim no port reports. The spread that adds nothing to the readings is the even one. That is chapter two's third requirement applied to a single patch, and it is the state an unread region settles into. Its entropy is the logarithm of the number of interiors an outsider can tell apart, and the boundary count caps that number. The entropy a region can carry is a fact about its edge.
 
-Six, multiplied by itself once per port. The six is an accident of one arrangement's three labels. The exponent is a count of holes in a connector. The six moves do not fix it.
+Three, multiplied by itself once per port. The three is the law's choice of loads. The exponent is a count of holes in a connector. The six moves do not fix it.
 
 The connector is a closed surface, its ports have to be arranged so that every one of them sees the same thing, and the seams have to pair up with nothing left over. Impose them all at once and the arithmetic permits one count and no other.
 

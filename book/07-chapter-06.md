@@ -98,7 +98,7 @@ Frustration is the coin problem in a material, and a measurable one. It changes 
 
 ## Twelve patches
 
-The triangle is small enough to be dismissed as a puzzle. So take the smallest thing that deserves to be called a universe and check every state of it.
+The triangle is small enough to be dismissed as a puzzle. So take a small universe built for teaching, large enough to have loops worth the name and small enough to check every state of it.
 
 Twelve observers. Wire them as the corners of an icosahedron, the twenty-sided solid, so that each observer has exactly five neighbors and there are thirty edges in all. Each edge is an overlap in chapter four's sense: two observers with something they can both check, and no way to reach each other except by checking it. Alice and Bob's overlap was the stretch of Barcelona street they could both see. Here it is one comparison, which is as small as an overlap can get and still be one. Twelve corners, thirty edges. The count above says the graph has thirty minus twelve plus one, which is nineteen independent loops, so nineteen conditions have to hold at once for the thing to be settable.
 
@@ -110,19 +110,19 @@ Two thousand and forty-eight is a number you can exhaust. So exhaust it.
 
 First the machine needs a move. The one used here is the spanning tree of two sections ago, run as a procedure: take eleven of the thirty edges, enough to reach all twelve observers without closing a loop, and root them at one observer. An observer repairs by copying its parent's bit through the record on the edge between them. That is the whole move. The remaining nineteen edges are never repaired against. They are the conditions being checked.
 
-That move is a demonstration engine rather than a law. Nothing so far says repair has to work this way, and chapter nine is where the move an observer actually makes gets derived from what a repair is allowed to cost. What this one buys is a machine small enough to enumerate.
+That move is a demonstration engine rather than a law. Nothing so far says repair has to work this way, and chapter nine is where the move an observer actually makes gets derived from what a repair is allowed to cost. What this one buys is a machine small enough to enumerate. The wiring is borrowed from further on: the native observers of the simulated world have three neighbors each, and twelve corners wired five to a corner are what sits inside a single one of them, the twelve ports of one cell that chapter thirteen opens up.
 
 It also stops. Repairs run outward from the root. An observer that has just been fixed can be unsettled again if its parent changes later, but its parent sits nearer the root, and nothing unsettles the root at all, so agreement sets from the root outward and every run runs out of work. A run can only stop when every observer agrees with its parent, and with the root pinned that leaves exactly one assignment.
 
-Start in every one of the two thousand and forty-eight states and repair until nothing is left to do. That is one **run**: one starting state, one order of working through the observers, carried to a stop. Do it in every order. Sixteen schedules apiece, which for observers with no clock, no leader and no queue are sixteen different worlds as far as anyone inside can tell. Counted over every state, the machine has eleven thousand two hundred and sixty-four repairs available to it.
+Start in every one of the two thousand and forty-eight states and repair until nothing is left to do. That is one **run**: one starting state, one order of working through the observers, carried to a stop. Do it in sixteen different orders. Sixteen schedules apiece, which for observers with no clock, no leader and no queue are sixteen different worlds as far as anyone inside can tell. Counted over every state, the machine has eleven thousand two hundred and sixty-four repairs available to it.
 
-Two thousand and forty-eight states, sixteen schedules apiece, and eleven thousand two hundred and sixty-four repairs is not a sample. It is the whole space. Nothing here rests on a well-chosen starting configuration or a lucky order, because there was no choosing and no luck: every configuration this universe admits was started, and every order these observers could repair in was run.
+Two thousand and forty-eight states, sixteen schedules apiece, and eleven thousand two hundred and sixty-four repairs is not a sample of the states. It is all of them. Nothing here rests on a well-chosen starting configuration, because there was no choosing: every configuration this universe admits was started, and each was run in sixteen orders. The orders nobody ran are covered by an argument rather than a count, and chapter ten gives it.
 
 Two results come out. The first is the boring one that has to be true before the second means anything.
 
 Exactly one of the two thousand and forty-eight states is globally consistent. That one is arithmetic. The spanning tree argument already settled it: the nineteen loop sums are zero, so fix one observer's bit and every other bit is forced, which leaves one free choice, two assignments, and one distinct state once the all-over flip is divided out.
 
-The second result is the machine's. Every single run lands on that state. Every starting point, every schedule, every order of repair. The answer does not depend on who went first. This machine's indifference is bought by the score, which falls whichever order you work in. Whether a repair rule has to behave that way in general is chapter ten's subject. The leftover at the end is zero, which is to say the observers end up in complete agreement and no observer's position decided it.
+The second result is the machine's. Every single run lands on that state. Every starting point, every one of the sixteen schedules. The answer does not depend on who went first. This machine's indifference is bought by the score, which falls whichever order you work in. Whether a repair rule has to behave that way in general is chapter ten's subject. The leftover at the end is zero, which is to say the observers end up in complete agreement and no observer's position decided it.
 
 ## One edge
 
@@ -138,7 +138,7 @@ That arrangement has a leftover of exactly one.
 
 Every repair the observers can perform has been performed. Every disagreement that could be pushed somewhere else has been pushed somewhere else. And when the pushing stops, one unit of disagreement sits in the system. It cannot be removed by working harder, it cannot be removed by choosing a better order, and it cannot be pushed off the edge of the world, because a system of twelve observers wired into a closed surface has no edge to push it off.
 
-You can move it. Repair in a different order and it sits somewhere else. What you cannot do is get rid of it. The total is one wherever it happens to be sitting.
+You can move it. Grow the tree from a different root, or through different edges, and it sits somewhere else. What you cannot do is get rid of it. The total is one wherever it happens to be sitting.
 
 ## The leftover
 

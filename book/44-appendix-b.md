@@ -56,7 +56,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Derived.** Obtained by arithmetic from the structure, with nothing measured fed in to produce it. A number fitted to a measurement and then read back out has been derived from the measurement rather than from the structure.
 
-**Direction.** The one-way character of time: the loss inside a single repair, where seven arrangements of a seam collapse into one and quantum coherence drains away for good. It is separate from causal order, which says what depends on what, and from flow, which runs both ways.
+**Direction.** The one-way character of time: the loss inside a single repair, where several arrangements of a seam collapse into one, seven on chapter sixteen's teaching seam, and quantum coherence drains away for good. It is separate from causal order, which says what depends on what, and from flow, which runs both ways.
 
 **Direction split.** The fork at every repair: spend your own capacity on a private update, or spend the capacity shared out on the overlap. Some outcomes are reachable only the second way.
 
@@ -70,7 +70,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Electric flux.** The number with a direction that every seam of the simulated screen carries as its account of charge. The two ends of a seam read it with opposite signs, and each repair shifts it by exactly the charge that crossed, so observers on a closed ring around a region whose fluxes started balanced against its charges add up the fluxes on their seams and read the charge inside.
 
-**Energy.** The quantity that generates a region's clock evolution. When the region is thermal, its own modular flow is that evolution rescaled by the inverse temperature, so the generator is minus the logarithm of the state times the temperature, up to an additive constant. A particle's rest energy is the excess maintenance of its core, read on the same clock.
+**Energy.** The quantity that generates a region's clock evolution. When the region is thermal, its own modular flow is that evolution rescaled by the inverse temperature, so the generator is minus the logarithm of the state times the temperature, up to an additive constant. In this account a particle's rest energy is the excess maintenance of its core, read on the same clock.
 
 **Entanglement.** Content living in the relation between two halves of a thing rather than in either half. Cut a definite whole in two, look at one side alone, and what comes back is vague by exactly the amount the cut severed.
 
@@ -78,7 +78,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Equivalence principle.** What a thing costs to hold together sets both how hard it is to push and how hard gravity pulls on it, so the two readings never come apart. The MICROSCOPE satellite spent five months of free fall trying to catch a titanium cylinder and a platinum one falling at different rates, and reached one part in a thousand million million without catching them.
 
-**Excess maintenance.** The work repair spends holding a defect's core inside settled surroundings, over and above what the same region costs without it. Read on the region's clock it is the particle's rest energy, and divided by the square of the speed of light it is the mass.
+**Excess maintenance.** The work repair spends holding a defect's core inside settled surroundings, over and above what the same region costs without it. Read on the region's clock, this account takes it as the particle's rest energy.
 
 **Exclusion principle.** Two identical matter particles cannot occupy the same state. Exchanging two identical particles is the same loop as turning one of them once, the turn returns a sign, and the sign makes the doubled amplitude vanish. Matter stacks into shells and solids because of it, while a laser piles any number of photons into one mode.
 
@@ -88,7 +88,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Field.** The word names two objects. One is a value assigned at every place, like the temperature through a room or the wind over an ocean; the other is a net of algebras, which is the sense the Standard Model is written in. Both are descriptions observers fit to their records once the records agree. The records come first, and the field is the compressed account that predicts them.
 
-**Fine-structure constant.** The dimensionless strength of electromagnetic interaction, near 1/137 at low energy. The same-cell loop, with the weak and strong forces taking their shared width of the cell, gives inverse coupling 137.035660, two and a half parts per million from the laboratory value. Wissner-Gross's entangled-pair expression gives 137.035999189566 and returns the same grain to seven decimal places.
+**Fine-structure constant.** The dimensionless strength of electromagnetic interaction, near 1/137 at low energy. One equation ties it to the area of one cell of the screen, and the measured value fixes the cell at about 1.631 Planck areas. Run from the cell back to the coupling, the two declared maps give 137.035660 and 136.994835, and measured hadronic data give 136.383, which excludes the measured value, so the coupling is an input.
 
 **Fixed point.** An object x left unchanged by a specified map F: F(x)=x. The object may be an instantaneous state, a reduced record, a probability law or a complete history. A fixed complete history can contain changing local states; a stationary law can support changing realizations. Fixedness alone establishes neither attraction nor uniqueness.
 
@@ -106,7 +106,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Gauge.** A symmetry whose convention is picked afresh at every place rather than once for the world. Twelve observers each choosing for themselves make twelve of them, and what settles between them is the relation rather than the values.
 
-**Generation.** One complete list of matter states, fifteen of them, ten from picking two slots out of five and five from picking four. The world runs three copies and no more. Fewer than three leaves matter and antimatter with no physical difference between them, more than five and three eighths costs the strong force its weakening at short range, and the cheapest band of the carrier able to carry a face's threefold turn has exactly three directions, one per family.
+**Generation.** One complete list of matter states, fifteen of them, ten from picking two slots out of five and five from picking four. The world runs three copies and no more. Fewer than three leaves matter and antimatter with no physical difference between them, more than five and three eighths costs the weak force its weakening at short range, and in this account the cheapest band of the carrier able to carry a face's threefold turn has exactly three directions, one per family.
 
 **Geodesic.** Where you end up by going straight ahead and never turning. On a floor it draws a straight line; on a globe, the flight path from London to Tokyo, up over the Arctic.
 
@@ -114,7 +114,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Group.** A collection of changes that is closed, so that two of them give a third from the same collection, and that holds a do-nothing move and an undo for every move. The eight ways of picking a square up and putting it down are one.
 
-**Higgs field.** The settled reference read as a field: the background every particle's core is maintained against. It points in the two weak slots and its magnitude is the stiffness of the reference, about 246 billion electron-volts. The three weak carriers have to drag it and acquire mass; the photon leaves it alone and stays massless. A ripple in its magnitude is the Higgs boson.
+**Higgs field.** In this account, the settled reference read as a field: the background every particle's core is maintained against. It points in the two weak slots and its magnitude is the stiffness of the reference, measured at about 246 billion electron-volts. The three weak carriers have to drag it and acquire mass; the photon leaves it alone and stays massless. A ripple in its magnitude is the Higgs boson.
 
 **Hilbert space.** The arrows an algebra of questions acts on, given their lengths and angles by the state. Physics courses start there and the order runs the other way, because what an observer holds is a list of questions.
 
@@ -122,7 +122,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Homeostasis.** Keeping a bounded set of internal readings where they were against a world that keeps pushing them off, at the observer's own expense. Walter Cannon gave the steady states of the body's fluids that name in 1926.
 
-**Incident clock.** A counter that advances once whenever a repair meets a region, idle visits included. Normalized by how often each part is touched, the counts of every part of one observer's region converge to that observer's own parameter, and the change from one tick to the next is positive, so the clock can be read at any fraction of a tick. A clock that counts only changes has a mode that flips sign at every tick and cannot.
+**Incident clock.** A counter that advances once whenever a repair meets a region, idle visits included. Counting every matched visit makes the steps one continuous family whose parameter counts matched contacts, so the clock can be read at any fraction of a visit. A clock that counts only changes skips the calm stretches and is a different clock.
 
 **Inertia.** What it costs to change a pattern's drift, proportional to what the pattern costs to hold together and to nothing else about it. Redirecting it means renegotiating every seam on its boundary instead of reconfirming them.
 
@@ -140,9 +140,9 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Leaky abstraction.** An account that lets you get on with the work while the machinery stays out of sight, good until the machinery does something the account has no words for. Joel Spolsky wrote the rule down in 2002, and the everyday container picture of space and time leaks in at least six places.
 
-**Mass.** A particle's rest energy divided by the square of the speed of light: the excess maintenance its core costs per tick, read on the region's clock. In the relativistic description it is the invariant in \(m^2c^4=E^2-c^2p^2\). Weighing it takes a push that transfers a known momentum, or the cost of making the thing out of a calibrated vacuum.
+**Mass.** A particle's rest energy divided by the square of the speed of light; in this account, the excess maintenance its core costs, read on the region's clock. In the relativistic description it is the invariant in \(m^2c^4=E^2-c^2p^2\). Weighing it takes a push that transfers a known momentum, or the cost of making the thing out of a calibrated vacuum.
 
-**Memory law.** The rule for what a continuing observer keeps. Each repair's record enters a small working buffer, older records leave it for an exported archive, and the observer chooses where to look next from what the buffer holds. Archive and buffer together reconstruct the whole history.
+**Memory law.** The rule for what a continuing observer keeps, worked on chapter nineteen's laptop observer. Each repair's record enters a small working buffer, older records leave it for an exported archive, and the observer chooses where to look next from what the buffer holds. Archive and buffer together reconstruct the whole history.
 
 **Mismatch.** The disagreement on a seam: what is left when one reading, passed through the seam's dictionary, is held against the other. It is zero when the two answer each other and positive when they do not. Every seam can read zero while a loop carries a residue, which is chapter six's leftover of one.
 
@@ -174,7 +174,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Packet.** What appears at a port: one reading drawn from a finite list, available to whatever sits on the far side. It is what a patch's state looks like from outside at one interface rather than the state itself.
 
-**Particle.** A stable topological defect of the transport between carriers: a small core whose surrounding records have settled, with a loop around it carrying a twist no local repair can undo. Its charges are the twist and its mass is what the core costs to maintain. A particle of matter also holds a two-setting pointer that a full turn negates, which is its spin. It is carried from seam to seam with its charge intact and read at a commit as one count at one place.
+**Particle.** A stable topological defect of the transport between carriers: a small core whose surrounding records have settled, with a loop around it carrying a twist no local repair can undo. Its charges are the twist, and in this account its rest energy is what the core costs to maintain. A particle of matter also holds a two-setting pointer that a full turn negates, which is its spin. It is carried from seam to seam with its charge intact and read at a commit as one count at one place.
 
 **Patch.** A bounded local system with its own state, its ports and a printed menu of moves: read, compare, choose, write, expose, verify. A patch carries no coordinates; positions come out of what patches record about each other. The patch of an observer is also the region of surface whose readings have reached it, which makes it that observer's history.
 
@@ -196,7 +196,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Record map.** The map from the full state of the world to the part that survives comparison: every seam entry and nothing private to either end. Its fibers are what the records leave unresolved.
 
-**Reference.** The settled state that repair maintains everything against: the least informative state compatible with what observers can check. A particle is a core that differs from the reference, its mass is what holding that difference costs, and read as a field the reference is the Higgs field.
+**Reference.** The settled state that repair maintains everything against: the least informative state compatible with what observers can check. A particle is a core that differs from the reference, in this account its rest energy is what holding that difference costs, and read as a field the reference is the Higgs field.
 
 **Refinement.** Describing something at ever finer resolution with no completed infinite object at the end, the way 3, 3.1, 3.14 describes pi and nobody ever holds pi. Smooth space is a limit of that kind. Carriers joined into ever finer spheres have a smooth limit of their own, and it lives on a two-dimensional screen. The smooth version is a limit nobody occupies.
 
@@ -206,11 +206,11 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Repair load.** How much of an observer's state fails to lie along the field its neighbors have written on its boundary. It cannot go below zero and it reaches zero exactly when the two agree, which is the reading a tuner is listening for when the beat disappears.
 
-**Repair tick.** One repair event. Ticks put the history in order and carry no duration: stretch every tick by the same factor and no record law changes. Durations come from clocks that count ticks, and the conversion to seconds is one number fixed in a metrology laboratory.
+**Repair tick.** One repair event. Ticks put the history in order and carry no duration: stretch every tick by the same factor and no record law changes. Durations come from clocks that count ticks, and the conversion to seconds is a declaration or a comparison with a laboratory clock between the same two events.
 
 **Running coupling.** A force strength is one number only if nothing surrounds the charge. Screening puts more of the charge in view the closer an experiment gets, so every strength quoted carries a distance with it.
 
-**Schedule independence.** Every order of repairs that keeps going until nothing is left to do lands, from the same start and the same boundary data, on the same settled state. The routes there differ, and so do their lengths.
+**Schedule independence.** Every order of repairs that keeps going until nothing is left to do lands, from the same start and the same boundary data, on the same settled state. On the reciprocal seam law this holds for the journals in every order and for the stocks in every order that respects the sealed priority. The routes there differ, and so do their lengths.
 
 **Screen.** Every reading on every port an observer has facing outward. Nobody looks at it, it points nowhere, and its size is counted in readings rather than measured in meters. Carriers joined into a sphere make a screen whose smooth limit is two-dimensional, the surface a hologram is written on.
 
@@ -220,11 +220,11 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Self-reference.** The demand that a universe explain itself, written $T(U) = U$: recover its rules from its records, build the machine that runs them, and the same universe comes back, builders included. Every consistent solution is a valid universe. The hypothesis is that ours is the sphere split 202 times; OPH shows that the world emerging there would be indistinguishable, to its observers, from ours.
 
-**Spacetime.** The shared order of the observers' records, drawn as a smooth geometry with one time and three directions of space, the three each observer reconstructs from its patch of the screen. Every finite order can be drawn that way, with the curvature chosen by the drawing, and two directions of space or more than three work as well. The same drawing carries every finite network of quantum instruments with all its odds intact, so spacetime and each observer's quantum predictions are two descriptions of one recorded history. Which drawing matches what instruments read in every small region is work in progress.
+**Spacetime.** The shared order of the observers' records, drawn as a smooth geometry with one time and three directions of space, the three each observer reconstructs from its patch of the screen. Every finite order can be drawn that way, with the curvature chosen by the drawing, and two directions of space or more than three work as well. The same drawing carries every finite network of quantum instruments with all its odds intact, so spacetime and each observer's quantum predictions are two descriptions of one recorded history. Within the tested charts the law's journals need three directions of space. The measurement that settles which drawing matches what instruments read is a set of clocks, rulers and light signals in every small region.
 
-**Spin.** A two-outcome measurement with a direction attached. Aim the magnet however you like and the atom answers with one of exactly two deflections, and the aim is the only thing you choose. Every quantum of matter holds one such direction, a pointer with two settings, and a full turn negates it. Gauss's law cancels the signs on its slots, its transport and the reference, so the world comes back with one minus sign for each quark and lepton, which is spin one half. A twist with no quantum in it, a ripple and the reference come back unchanged, with whole-number spin. Since exchanging two identical particles is the same loop as turning one of them once, identical fermions anticommute and exclude each other.
+**Spin.** A two-outcome measurement with a direction attached. Aim the magnet however you like and the atom answers with one of exactly two deflections, and the aim is the only thing you choose. In the effective description every quantum of matter holds one such direction, a pointer with two settings, and a full turn negates it. Gauss's law cancels the signs on its slots, its transport and the reference, so the world comes back with one minus sign for each quark and lepton, which is spin one half. A twist with no quantum in it, a ripple and the reference come back unchanged, with whole-number spin. Since exchanging two identical particles is the same loop as turning one of them once, identical fermions anticommute and exclude each other.
 
-**Static rule.** The repair, its record law and its memory law, which do not change anywhere in the history. What changes is the history. Every law of physics is a pattern the static rule cannot erase: conserved totals, the slow band, loop residues and settled records.
+**Static rule.** The repair, the record it writes and the journal each observer keeps, which do not change anywhere in the history. What changes is the history. Every law of physics is a pattern the static rule cannot erase: conserved totals, the slow band, loop residues and settled records.
 
 **Superposition.** A system described in terms of questions it was not prepared for, carrying one number for each answer. The numbers are amplitudes, two of them can arrive with opposite signs, and a dark band is where that happens.
 
@@ -232,7 +232,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Temperature.** The exchange rate between energy and questions, in joules per bit. Three hundred kelvin sets that rate at 2.87 joules divided by ten to the twenty-first, for each yes-or-no question a record settles.
 
-**Tick.** One committed record of an observer, one Planck time. No record fixes that length; the construction declares it. Each observer's clock reads zero at its own first record, and no clock belongs to the world as a whole.
+**Tick.** One committed record of an observer. No record fixes its length; the level-202 calibration declares one record to be one Planck time, and every value in seconds inherits that declaration. Each observer's clock reads zero at its own first record, and no clock belongs to the world as a whole.
 
 **Tsirelson ceiling.** The quantum ceiling on the four-question score, 2 times the square root of 2, a winning fraction of about 85.36 percent. Answer sheets, and every written record with its answers fixed on each side, top out at 2, or 75 percent. A world that only forbade signalling would allow scores above the ceiling; non-commuting questions and a state put it at 2√2 exactly.
 

@@ -64,7 +64,7 @@ The fifteen states can be read back without their names. Measure each state's el
 
 Observers in the simulated world read part of the roster that way. Chapter ten's single unit carries one of five labels, and the five are the four-slot picks of the table: three colors at plus one third, the table's last row, and a weak pair at zero and minus one, the row above it. Observers on the level-202 sphere read those charges back off the field, in experiments run on fresh copies of its records. One observer fits how the field changes against how the occupancy changes, a second checks the fit at eight later stops in four charts, and with the unit and the sign of charge fixed once, the readings come out as minus one, zero and plus one third. All 12,740 withheld comparisons agree, and reversed or substituted charges fail every check. Across the archived field, 896,813 centers keep one charge and one intensity in all four of the observers' charts: 179,437 negative, 178,689 neutral and 538,687 positive. The Collider's [Holographic World](https://ldc.floatingpragma.ai/v5/?mode=world&view=fields) shows the field readings.
 
-Each of the fifteen is one way a particle can twist. Chapter twenty-eight builds a particle as a knot in the transport between carriers: a small core that local repair cannot untie, because the loop around it carries a twist. The twist passes through some of the five slots. A twist through two of them is one of the ten, a twist through four is one of the five, and the hypercharge turn it carries is the sum of the tags of the slots it passes through. The table above is the list of twists that exist.
+Each of the fifteen is one pick of slots. A pick of two slots is one of the ten, a pick of four is one of the five, and the hypercharge it carries is the sum of the tags of the slots it uses. The table above is the list of picks the sums allow. On the reciprocal seam law the table is declared in the specification, and a single unit carries one of the five four-slot picks. Chapter twenty-eight follows what observers record of the charges the table assigns.
 
 ## Dirac's holes
 
@@ -98,7 +98,7 @@ Of 1,024 lists, exactly two survive.
 
 The two survivors are the even picks and the odd picks: the objects built from an even number of slots, and the objects built from an odd number. Charge conjugation, which swaps every particle for its antiparticle, carries each of the two onto the other, so they are one list and its mirror image, and a world taking either one gets the same physics with matter and antimatter labeled the other way round. The even one is the two-slot picks and the four-slot picks: ten plus five, and the roster above.
 
-The search asked each list for chirality and four vanishing sums. What came back divides by the number of slots a pick uses: all even, or all odd. The even list is the matter list. The minus sign two identical fermions pick up when they are exchanged has its own source, the sign a full turn puts on every quantum of matter, and chapter twenty-eight follows it there.
+The search asked each list for chirality and four vanishing sums. What came back divides by the number of slots a pick uses: all even, or all odd. The even list is the matter list. The minus sign two identical fermions pick up when they are exchanged is the subject of the spin-statistics theorem, which ties it to the sign a full turn puts on a quantum of matter, and chapter twenty-eight says which premises of that theorem the law's records discharge.
 
 ## Four sums and a count
 
@@ -160,7 +160,7 @@ Which leaves three, four or five: a floor set by the difference between matter a
 
 The carrier supplies a rank for a family response. The twelve ports of chapter fourteen sit on a solid with twenty triangular faces, the sixty rotations carry any face to any other, and each face has its own threefold rotation cycling its three corners. A family is a direction a particle's core can occupy in a band of the carrier's response that carries that threefold turn. Chapter fifteen inventoried what is available: the twelve directions break into uncuttable pieces of sizes one, three, three and five, and the piece of size one takes the same value under every rotation and so carries no phase whatever. There is no piece of size two or four among them.
 
-The three eligible pieces have prices. Ask what it costs the screen to carry a family band in each of them, and the three answers are five minus the square root of five, six, and five plus the square root of five: 2.7639, 6 and 7.2361. The lowest nontrivial response band has rank three. The ordering is exact. Finding the three families on the three directions of that band, with their currents and interactions, is work in progress.
+The three eligible pieces have prices. Ask what it costs the screen to carry a family band in each of them, and the three answers are five minus the square root of five, six, and five plus the square root of five: 2.7639, 6 and 7.2361. The lowest nontrivial response band has rank three. The ordering is exact. The measurement that would find the three families on the three directions of that band reads their currents and interactions off the law's records.
 
 The count has been read off from the other side as well. Through the 1990s the four detectors at CERN's Large Electron-Positron collider measured how often the Z boson decays into things nobody sees, which is neutrinos, and divided by the rate for a single species. The full data set gives 2.9840 plus or minus 0.0082 light neutrino species, which is three to within a percent.
 
@@ -169,6 +169,6 @@ Every entry on that roster is a set of charges. A charge is an answer: what the 
 
 ## Three copies
 
-The forces act on the five slots, and the family band sits outside them, so nothing the forces do can tell the three copies apart. The simulated observers find the copies tied in every reading they hold. A single on the reciprocal seam law carries one of five levels and nothing more, so no reading of a single says which copy it belongs to. What separates the copies has to come from outside the slots, from how a core sits on the three directions of the family band against the settled reference. Reading that off the records, together with spin and handedness, is work in progress.
+The forces act on the five slots, and the family band sits outside them, so nothing the forces do can tell the three copies apart. The simulated observers find the copies tied in every reading they hold. A single on the reciprocal seam law carries one of five levels and nothing more, so no reading of a single says which copy it belongs to. What separates the copies has to come from outside the slots, from how a single sits on the three directions of the family band against the settled reference. The measurement that would separate them reads that placement off the law's records, together with spin and handedness.
 
-What a core is, and why a twist through five slots behaves as a particle at all, is the next chapter's question.
+What observers record as a particle, and why it behaves as one at all, is the next chapter's question.

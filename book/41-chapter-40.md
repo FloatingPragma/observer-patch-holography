@@ -90,7 +90,7 @@ The story is about who was watching. The watchers are not the ones holding the l
 
 Where a harm is hidden by a falsified record rather than by an unread one, the arithmetic is chapter six's flipped edge exactly. Change one entry from what happened to what did not, two of the loops through it stop closing, and the reading goes unrealizable, chapter eleven's verdict on a record with no world under it. A cover-up buys the offender a record that describes no world at all. Every loop running through the false entry picks up the residue.
 
-A residue with an address gets moved by every repair that runs near it. Chapter six shifted its leftover around the twelve-patch net by reordering the repairs. It weighed one at every address it landed on. That is the mechanism by which an unrepaired harm turns up in people who did nothing: the residue settles on whoever's seams the repairs happen to reach, which in a family or a town is rarely the person who wrote the entry.
+A residue with an address gets moved by every repair that runs near it. Chapter six shifted its leftover around the twelve-patch net by growing the repairs along a different tree. It weighed one at every address it landed on. That is the mechanism by which an unrepaired harm turns up in people who did nothing: the residue settles on whoever's seams the repairs happen to reach, which in a family or a town is rarely the person who wrote the entry.
 
 Hidden harm is deferred repair. It changes which continuations can truthfully hold the offender, the victim and the community around them, and it goes on changing that whether or not anybody has read the entry.
 

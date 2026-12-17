@@ -98,7 +98,7 @@ Einstein got to the same place from the opposite direction in 1905. He started f
 
 Coming the other way, an observer begins with dependencies among records it can check, and those dependencies select no shared present. A logical numbering or a global coordinate can be built on top of them with further choices, and building one makes nothing simultaneous. What is missing is a preferred present, and every common ordering anybody constructs leaves it missing.
 
-Einstein's route needs the speed of light to come out the same for inertial observers, a measured input to his argument. The records' route gets the same fact from the sky: chapter seventeen finds one invariant speed in the transformations that keep an observer's sky intact. Independent records need no canonical interleaving, even when an executor or a coordinate convention chooses one.
+Einstein's route needs the speed of light to come out the same for inertial observers, a measured input to his argument. The records' route gets the same fact from the sky: chapter seventeen finds one invariant speed in the transformations that keep an observer's sky intact, and says what calibration of rulers and clocks that step takes. Independent records need no canonical interleaving, even when an executor or a coordinate convention chooses one.
 
 Which is why the only numbers Hafele and Keating could bring home were differences taken at a meeting. Two clocks compare where they meet. Each trip gave the flying clocks two meetings with the bench clocks, one on the way out of the Naval Observatory and one on the way back in. Everything between those two events belongs to a route rather than to a moment. The two routes, east and west, gave answers about a third of a microsecond apart.
 
@@ -110,6 +110,6 @@ Calling them schedules was generous. The sixteen are sixteen lists, each naming 
 
 That is why all sixteen had to be run. Taking turns properly has nothing behind it here, so the agreement the twelve reach cannot be an artifact of a well-behaved order. The same answer comes out of all sixteen lists.
 
-Which leaves the twelve of them in the position the generals were in. Each sees five neighbors and nothing else. Each holds an order over its own records and over nobody else's. A message from a neighbor lands after an unbounded number of intervening moves, out of the sequence it was sent in, and sometimes it does not land at all. A leader would have to be recognized as one by observers with no way of comparing what they hold, and a vote would have to be taken in a present that none of them share.
+Which leaves the twelve of them in the position the generals were in. Each sees five neighbors and nothing else. Each holds an order over its own records and over nobody else's. A message from a neighbor lands after an unbounded number of intervening moves, in an order nobody arranged. A leader would have to be recognized as one by observers with no way of comparing what they hold, and a vote would have to be taken in a present that none of them share.
 
-They converge anyway. Every state, every order, one answer, arrived at under exactly the conditions that a branch of engineering has been designing systems to survive since 1975.
+They converge anyway. Every state, every one of the sixteen orders, one answer, arrived at with no leader, no vote and no shared present, the conditions that a branch of engineering has been designing systems to survive since 1975. Chapter ten shows why the orders nobody ran give the same answer.

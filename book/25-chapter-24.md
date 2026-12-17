@@ -86,7 +86,7 @@ What Hamming had beyond his list of checks was seven relays bolted in a row on a
 
 ## Counting a cut and measuring an area
 
-The scalar wave description makes one connection precise. The measure multiplying its action is also the area measure of a screen slice in the associated spacetime metric. Proper three-dimensional volume contains an additional clock factor. Holding the count fixed therefore does not automatically hold physical volume fixed.
+A count of patches is a number, and an area is a number with a unit. The effective spacetime that observers fit to their readings assigns each patch an area, and a three-dimensional volume carries one more factor, which comes from the clock. Holding the count fixed therefore does not automatically hold physical volume fixed.
 
 A second distinction guards against a tempting shortcut. The seams that cross the edge of a region drawn on the screen are one count, and the amount of screen the region holds is another, and a region's entropy follows the second, as the last section of this chapter shows. The boundary of a region on a screen and the area of the screen itself are different quantities, and the entropy theorem needs the one actually appearing in its statement.
 
@@ -104,7 +104,7 @@ That count is what a surface has in place of a material. The area of a horizon i
 
 Draw a closed curve on a horizon, dividing the surface into two pieces. The curve can be routed along seams, between patches, so that every patch belongs to one piece or to the other. The two counts add up to the count for the whole.
 
-Entropy divides the way the patches divide. The memory of a piece of screen is set by how much of the screen it holds, and the seams along its edge do not enter. On finer screens the information a piece shares with the rest of the screen stays a sliver, growing far more slowly than the seams along its edge, so the memories of the pieces add up to the memory of the whole to within that sliver. Halving the surface halves the number, and a piece with twice the area of another gets twice the count. Equal areas carry equal counts, on any horizon, whatever sits behind them, because the area is the count.
+Entropy divides the way the patches divide. In this theory that is the starting premise about the screen, the one chapter twenty-five builds gravity on: the memory of a piece of screen is set by how much of the screen it holds, the same amount for every cell, and the seams along its edge do not enter. The memories of the pieces then add up to the memory of the whole. Halving the surface halves the number, and a piece with twice the area of another gets twice the count. Equal areas carry equal counts, on any horizon, whatever sits behind them, because the area is the count.
 
 So the number belongs to the piece rather than to the whole surface, putting a figure on a square you can cover with your hand. Ten centimeters on a side, drawn anywhere on any boundary in the world, and the memory it holds comes to about ten to the sixty-seventh natural units.
 

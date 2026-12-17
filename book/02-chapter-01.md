@@ -60,7 +60,7 @@ Look at what survived. The theory arrived with a space of states, a rule for how
 
 That is not the elephant problem. Fermi's complaint was that four knobs let you fit anything. The Standard Model's parameters are not knobs in that sense: they are measured quantities, each pinned down by many independent experiments, and turning any of them breaks a hundred other predictions. The Standard Model is not overfitted. Every one of those twenty-six numbers is an input. No part of the theory has an opinion about why any of them has the value it does. Ask why the electron weighs what it weighs and the correct answer from inside the Standard Model is that somebody measured it.
 
-Nineteen numbers is few for a theory covering every non-gravitational phenomenon ever observed, so the trouble is not the count. The trouble is direction. Numbers go into the Standard Model and predictions come out. There is no arrangement of the theory in which any of those numbers comes out instead. A framework that produced even one of them, from structure, with nothing fed in, would be doing something categorically different from fitting.
+Nineteen numbers is few for a theory covering every non-gravitational phenomenon ever observed, so the trouble is not the count. The trouble is direction. Numbers go into the Standard Model and predictions come out. There is no arrangement of the theory in which any of those numbers comes out instead. A framework that ran even one of them the other way, from structure, would be doing something different from fitting. The account in this book runs a few items the other way, the symmetry group, the steps in which charges come, the three directions of space, and the vacuum term from the size of the screen, and it names its inputs where it takes them.
 
 **The seam.** The two theories do not fit, and the way they fail is one you have just been given the equipment to read. It is a parameter-counting failure.
 
@@ -122,7 +122,7 @@ The rule. One rule, drawn from a space of candidates that is not small, wanted b
 
 Which is Fermi's objection arriving one floor up. Four parameters will fit an elephant. A free rule carries more freedom than any list of parameters does, because the parameters are what a rule has once somebody has chosen one. The arena came off the board and the largest adjustable thing anybody has written down went on in its place.
 
-So the tally closes on a question rather than a fifth entry. Delete the arena, and what fixes the rule? It cannot be a search run from outside, because the outside is the thing that was just deleted. Whatever fixes it has to be inside, and has to be something the world does to itself.
+So the tally closes on a question rather than a fifth entry. Delete the arena, and what fixes the rule? It cannot be a search run from outside, because the outside is the thing that was just deleted. Whatever fixes it has to be inside, and has to be something the world does to itself. The answer this book gives does not pick one rule out of all rules either. The self-reference it calls T(U) = U can have many solutions, and every consistent one is a valid universe. What the condition does is make each solution rigid: once its conditions are granted, the ports, the directions and the algebra of the forces have no dials left, and which solution is ours is read off our own records.
 
 ## What is left
 

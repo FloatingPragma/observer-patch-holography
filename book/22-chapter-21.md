@@ -52,7 +52,7 @@ In finite dimensions the generator has a one-line recipe. Take the logarithm of 
 
 $$K = -\log \rho$$
 
-Here rho is chapter nineteen's density matrix, the array standing for the state the observer holds, and K is the generator of the flow that state determines. Chapter sixteen's logarithm counted questions and so ran in base two. The one in this recipe is the natural logarithm, the kind chapter ten used for the spread of eighty-two thousand records, where a doubling is worth 0.693 instead of 1. In an eigenbasis of the density matrix it applies the logarithm to each positive eigenvalue; it is not the entrywise logarithm of an arbitrary array.
+Here rho is chapter nineteen's density matrix, the array standing for the state the observer holds, and K is the generator of the flow that state determines. Chapter sixteen's logarithm counted questions and so ran in base two. The one in this recipe is the natural logarithm, the kind chapter sixteen used to write the seam's 2.807 bits as 1.946, where a doubling is worth 0.693 instead of 1. In an eigenbasis of the density matrix it applies the logarithm to each positive eigenvalue; it is not the entrywise logarithm of an arbitrary array.
 
 ## One system, two outcomes
 
