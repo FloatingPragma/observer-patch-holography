@@ -1,5 +1,11 @@
 # OW-27 · One signal, its direction and a clock
 
+[One clock and a moving mirror](../row_26/RADAR.md) · [Three observers on one light ray](../row_26/OPTICAL_RAY.md) · [A second azimuth gap held back](../row_26/THREE_ARC.md)
+
+U can [predict what T records](../row_26/SHORT_CLOCK.md). Its [probe signs](../row_26/RAY_TRANSPORT.md) fail a light-direction test. A matched light path and calibrated durations remain open.
+
+[Measure a local exchange phase](visit_phase.md). Four links keep a quarter turn per visit as the source changes. Two detectors agree at HY. The comparison counts active exchange and leaves idle duration open.
+
 [Three clocks and a fourth prediction](three_clocks.md). A pair can miss a nonzero mass. Within the static exterior hypothesis T, H and Y separate that mass from a uniform term.
 
 [Where the seven receivers place H and Y](probe_geometry.md). The 28 views agree on the ratio of the distances from C. Equal displacements elsewhere can take different numbers of contacts.

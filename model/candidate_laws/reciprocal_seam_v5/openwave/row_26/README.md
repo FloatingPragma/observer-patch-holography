@@ -1,12 +1,37 @@
 # OW-26 · What attraction would the World survey predict?
 
-[How three clocks could separate a compact source from uniform curvature](../row_27/three_clocks.md) · [Why the duration and delivery price matter](exposure_duration.md)
+**One clock, one moving mirror.** A [radar test](RADAR.md) isolates
+the sign of an inverse-square contribution under a stated static
+exterior hypothesis. The [shorter test](RADAR_RANGE.md) uses the first
+64 synthetic intervals. A [transverse mark](RADAR.md#what-the-clock-cannot-settle)
+tests whether the radar range gives the right spatial geometry.
+Alternatively, [three inclinations](OPTICAL_RAY.md) on one outgoing
+ray with pulse spacings and [one azimuth gap](THREE_ARC.md) give
+a second, independent test. These are conditional implications.
+
+**On the registered release.** [Seven visits at U](SHORT_CLOCK.md)
+match launches and predict T's readings. Keeping the [whole sequence](VISIT_STRINGS.md)
+accounts for disturbance. With separate releases, [one home](ONE_HOME.md)
+recovers the source and probe statistics and [two homes](JOINT_RAY.md)
+predict the other two. The [direction test](RAY_TRANSPORT.md)
+excludes identifying these probe signs with light by a fixed linear
+calibration. Light, free motion and the unfitted source strength
+remain open.
+
+**On the same opening.** [Matched source and pilot signs](../../research/holography/common/settled/raytensor/cone/DIPOLE.md)
+predict a polarization at a new bearing. [One cone](../../research/holography/common/settled/raytensor/matter/SHELLS.md)
+can preserve every angular shell while allowing different central
+curvatures. The [paired balance](../../research/holography/common/settled/raytensor/matter/BALANCE.md)
+uses additional physical identifications. The static tests above
+would need matched measurements on successive signals.
+
+[Three stationary clocks](../row_27/three_clocks.md) · [Why the duration and delivery price matter](exposure_duration.md)
 
 [Two parity readings](logical_effects.md) recover the aperture change at fixed route frequencies. [Four terminal settings](HELD_PHASE.md) predict the H and Y histories even with interference.
 
 [Without the route label](UNTAGGED.md), observers recover six preparation frequencies and predict the spatial response. Three separate deliveries reproduce the eight cuts of one journal. A [clock that only ticks forward](RECORD_CLOCK.md) repeats the spatial gradient and leaves the physical time comparison open.
 
-**New comparison.** [Three entropy readings](ENCLOSING.md) separate moving a source from adding to it. [Two delivery programs](ROUTE_PRICE.md) distinguish the price of the measured interval from the cost of reaching it. The [single-scale area test](area_reader.md) fails. A physical area response on those same releases would test the [exterior prediction](../row_27/exterior_clocks.md).
+[Three entropy readings](ENCLOSING.md) separate moving a source from adding to it. [Two delivery programs](ROUTE_PRICE.md) distinguish the price of the measured interval from the cost of reaching it. The [single-scale area test](area_reader.md) fails. A physical area response on those same releases would test the [exterior prediction](../row_27/exterior_clocks.md).
 
 **Research only.** The [published M10 cell][test] is 🚧 on the official pin.
 It records an inherited lapse coupling and a failed joint unit attachment.
