@@ -38,9 +38,9 @@ absolute differences to the seven anchors.
 [The replay](frames.py) checks **1,148 inversions and 8,036 counts**.
 The [Collider reader](verify_ldc.mjs) separately applies its own
 `position` and `recover` to the same extended selection. All agree.
-These are checks of a reversible reading of matched reports, including
-ones used to construct the charts. The experiments use a separate
-continuing clock for the later outcomes.
+These checks recover matched reports, including ones used to construct
+the charts. They give no independent prediction of unseen reports.
+The experiments use a separate continuing clock for the later outcomes.
 
 ## What can be read from the projection?
 
@@ -48,8 +48,10 @@ continuing clock for the later outcomes.
   0, ½, 1, ½. Pooling the two homes by the original projected location
   gives 1, 1, 1, 1. Changing the common direction separates the homes
   again. Both results hold in the wide chart too. The two holders'
-  records and a separate one-visit echo settle the distinction on all
-  four charts. A bright point alone cannot show the motion.
+  records distinguish them on all four charts. In a separate direct
+  echo test, the sender sees the return one additional active visit
+  after its first completed contact. A bright point alone cannot show
+  the motion.
 * **[13](../row_13/README.md), [14](../row_14/README.md), 15.** Four
   pairs on the ten-home guide agree even in all seven opening counts.
   A holder can locate the centre and compute the **radial** sums below
@@ -87,10 +89,34 @@ agree with summing by path positions to within one last stored digit.
 
 Exchanging a centre and neighbour label preserves total charge and
 reverses the N core sign. Summing the centre and first shell also
-reverses it. The radial result is retrospective and specific to the
-chosen path. A shorter chord, a different aperture or a different
-launch tests a different claim. No spherical symmetry, proper radius
-or gravitational mass is inferred.
+reverses it. The charge result is retrospective and depends on the
+aperture and launch. The [contact radii](RULER.md) are stronger. At
+all ten homes, including the companion, each receiver gives a lower
+bound met by an actual walk. [The proof](Radius.lean) allows every
+exterior path. A different ruler needs an independent calibration.
+
+## Which field readings resolve motion?
+
+* **[A cycle hidden from individual readings](CLOCK.md).** Two holders
+  with identical opening counts can tell which of four stops they share.
+  Two paired rates distinguish all eight combinations of preparation
+  and offset. Shuffling the copies loses the clock.
+* **[A prediction from the field](FIELD.md).** Two cuts per shot recover
+  the [central comparison](PAIRS.md). The decoded readings predict
+  the centre charge after recording one bit at any of ten thresholds.
+* **[A gravitational control](METRIC.md).** Even granting ideal clocks,
+  equal shell areas and matched light travel at these stations, a family
+  of compatible geometries predicts different radial accelerations.
+  A measured source needs a theorem relating it to a physical response.
+
+## How could observers test entropy balance?
+
+On the separate fifteen-home panel [a second visit](STRESS.md)
+distinguishes two preparations with equal mean work and equal return
+at another receiver. On the same registered route, keeping only
+[outside reports](EXIT.md) distinguishes them too. The sign of the
+exit difference changes with survey duration. A geometric interpretation
+must explain which reading calibrates physical volume.
 
 ## Replay
 

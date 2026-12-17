@@ -12,10 +12,19 @@ The [scorecard](../SCORECARD.md) and [forecasts](assessments.json)
 separate local evidence from likely reviewer credit. Only the maintainers
 award marks under the [published tests](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#simplest-test-per-criterion).
 
+All 31 rows have assessments. [Particles and families](review/PARTICLES.md)
+and [fields and bound systems](review/FIELDS.md) cover the other 21.
+Six findings are locally Partial. The declared charge inputs keep 09
+and 12 at 🚧. The [four scoped packets](../../../../openwave/README.md)
+for 04, 13, 14 and 30 each have a ⚠️ forecast and remain on hold.
+No row is forecast full credit.
+
 ## 2a · What can survive a release?
 
 * [04 · Colour](row_04/README.md). One early report decides the origin.
-  The tag is readable at every free stop in the prepared pair.
+  The [load selector](row_04/SELECTOR.md) recovers that route inside
+  the chosen panel without using the colour or seed. The tag is
+  readable at every free stop in the prepared pair.
   [Tests on trees](row_04/TREES.md) cover 10,014 launches. Access to
   the preparation and detectors limits the [review](row_04/REVIEW.md).
 * [13 · Three signals](row_13/README.md). On the fully occupied guide
@@ -37,6 +46,14 @@ award marks under the [published tests](https://github.com/openwave-labs/openwav
 
 ## 2b · What can those observers use as a ruler?
 
+On the [ten named homes](world/RULER.md) every receiver fixes the
+distance from the same centre in contacts. [Two holders](world/CLOCK.md)
+at equal radius can distinguish all four stages of a prepared cycle
+using coincidences even though single readings stay fixed. The
+[electric readings](world/FIELD.md) predict ten central charge responses.
+The [metric control](world/METRIC.md) shows why sampled clocks and
+ranges can still leave the response of free motion undetermined.
+
 The [return experiment](echo/README.md) measures 105 reciprocal distances
 on 15 registered stations in visits to the sending contact after the
 first send. The table admits sixteen integer placements with six fixed
@@ -49,6 +66,11 @@ measurements without refitting.
 | 26 | [Entropy and capacity](../research/holography/entropy/Boundary.lean) have a stationary sum in one experiment. [Independent angles and clocks](../research/holography/entropy/area/README.md) on granted seats stay fixed. | Relate the response to area at equal physical volume and the same measured stress. Infer inverse-square attraction and its unfitted strength. |
 | 27 | [Opposite reply orders](echo/Replies.lean) discriminate two otherwise pooled addresses. A change of electric setting affects the probability while the onset stays fixed. | Predict bending and a clock or light delay in one source-dependent geometry. |
 | 28 | [Receipt clocks](../research/holography/clocks/README.md) constrain a proposed de Sitter reading. | Establish a horizon scale independently and predict a separate cosmological observation with no fitted constant. |
+
+On the fifteen-home panel a [second visit](world/STRESS.md) gives
+an independent way to resolve an entropy variation hidden from
+fully recorded position histories. An [exit survey](world/EXIT.md)
+changes direction as observers extend the comparison.
 
 The [gravity premises](../theorem_assessments.json) explain why the
 Level 10 capacity comparison and Level 202 return experiment cannot

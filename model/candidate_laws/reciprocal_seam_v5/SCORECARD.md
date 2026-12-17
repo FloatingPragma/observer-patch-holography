@@ -114,58 +114,60 @@ Apply the 31 published OpenWave criteria to each declared candidate. RER assessm
 
 Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137) · [MODELS.md L426-L468](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L426-L468)
 
-**Reciprocal Seam v5** · 10 of 31 assessed · 4 partial, 6 open.
+**Reciprocal Seam v5** · 6 partial, 25 open of 31.
+
+Local forecast for OpenWave · 0 full (✅), 4 partial (⚠️), 27 uncredited (🚧). Only OpenWave maintainers award marks.
 
 ### PARTICLE - ELECTRON
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-01](../../evaluation/EVIDENCE.md#ow-01) Charge quantization (static) |  |
-| [OW-02](../../evaluation/EVIDENCE.md#ow-02) Electron rest energy (mass) (static) |  |
-| [OW-03](../../evaluation/EVIDENCE.md#ow-03) de Broglie clock (Zitterbewegung) (dynamic) |  |
-| [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Partial**. An early load report excludes replacements. A released colour remains recoverable at every visit and shows a coherence contrast. Select the release and detector access independently of the return. [Evidence](openwave/row_04/REVIEW.md) · Expected ⚠️ |
-| [OW-05](../../evaluation/EVIDENCE.md#ow-05) Magnetic moment μ (g ≈ 2, magnetostatics) (dynamic) |  |
-| [OW-06](../../evaluation/EVIDENCE.md#ow-06) Angular momentum J (spin ℏ/2) (dynamic) |  |
-| [OW-07](../../evaluation/EVIDENCE.md#ow-07) Spin-½ statistics (720° double cover) (static) |  |
+| [OW-01](../../evaluation/EVIDENCE.md#ow-01) Charge quantization (static) | **Open**. A whole charge moves under a prescribed electric update. Resolve two separated halves in a control and exclude them through separation and reunion on the tested law. [Evidence](openwave/review/PARTICLES.md) · Expected 🚧 |
+| [OW-02](../../evaluation/EVIDENCE.md#ow-02) Electron rest energy (mass) (static) | **Open**. A prepared charge has a background-dependent frequency gap. Identify a localized return, anchor it at 511 keV and test the energy of two distant copies. [Evidence](openwave/review/PARTICLES.md) · Expected 🚧 |
+| [OW-03](../../evaluation/EVIDENCE.md#ow-03) de Broglie clock (Zitterbewegung) (dynamic) | **Open**. Two holders resolve four offsets in a prepared cycle. Test spontaneous frequency rigidity against an independent rest energy. [Evidence](openwave/review/PARTICLES.md) · Expected 🚧 |
+| [OW-04](../../evaluation/EVIDENCE.md#ow-04) Particle stability (Derrick escape) (dynamic) | **Partial**. A load history excludes replacements. A released colour stays readable at every visit and shows a coherence contrast. Select the release and detector access independently of the return. [Evidence](openwave/row_04/REVIEW.md) · Expected ⚠️ |
+| [OW-05](../../evaluation/EVIDENCE.md#ow-05) Magnetic moment μ (g ≈ 2, magnetostatics) (dynamic) | **Open**. Electric detuning reverses a charge contrast. Predict Larmor precession from an independent static dipole reading and check the gyromagnetic factor near two. [Evidence](openwave/review/PARTICLES.md) · Expected 🚧 |
+| [OW-06](../../evaluation/EVIDENCE.md#ow-06) Angular momentum J (spin ℏ/2) (dynamic) | **Open**. Signed probes resolve three calibrated directions. Measure spin transfer of ℏ/2 on the same electron across independent axes. [Evidence](openwave/review/PARTICLES.md) · Expected 🚧 |
+| [OW-07](../../evaluation/EVIDENCE.md#ow-07) Spin-½ statistics (720° double cover) (static) | **Open**. A charge detector distinguishes coherent split orders from a copied link. Interfere one full turn and two turns against an unchanged reference with a polar control. [Evidence](openwave/review/PARTICLES.md) · Expected 🚧 |
 
 ### PARTICLE - FULL SPECTRUM
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-08](../../evaluation/EVIDENCE.md#ow-08) Antimatter + annihilation (both) |  |
-| [OW-09](../../evaluation/EVIDENCE.md#ow-09) Neutrinos (neutral states) (both) |  |
-| [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) |  |
-| [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) |  |
-| [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) |  |
+| [OW-08](../../evaluation/EVIDENCE.md#ow-08) Antimatter + annihilation (both) | **Open**. A strict encounter splits one double into two singles. Identify conjugate partners and close the charge and radiation budget against simple loss. [Evidence](openwave/review/PARTICLES.md) · Expected 🚧 |
+| [OW-09](../../evaluation/EVIDENCE.md#ow-09) Neutrinos (neutral states) (both) | **Partial**. A split gives a neutral arrival rate distinct from a directly placed sharp order. Link the neutral arrival to an independently timed decay and bound its mass against a charged control. [Evidence](openwave/review/PARTICLES.md) · Expected 🚧 |
+| [OW-10](../../evaluation/EVIDENCE.md#ow-10) Neutrino oscillations (PMNS) (both) | **Open**. Neutral arrival and interaction are resolved for one label. Tag three flavours at both ends and predict held conversion rates and mixing angles. [Evidence](openwave/review/PARTICLES.md) · Expected 🚧 |
+| [OW-11](../../evaluation/EVIDENCE.md#ow-11) Lepton mass spectrum (μ, τ) (static) | **Open**. Changing the background changes one charged gap. Resolve exactly three charged-lepton minima and test the mass ratios 1, 207 and 3477. [Evidence](openwave/review/PARTICLES.md) · Expected 🚧 |
+| [OW-12](../../evaluation/EVIDENCE.md#ow-12) Quarks (static) | **Partial**. A single positive transfer gives one declared third and a distinct charged response. Force the ratio independently and test whole exterior charges as the constituents separate. [Evidence](openwave/review/PARTICLES.md) · Expected 🚧 |
 | [OW-13](../../evaluation/EVIDENCE.md#ow-13) Baryons: bound state (p, n) (static) | **Partial**. Three paired signals persist above 59.8% on four prepared motions below the tested split threshold. Identify quark constituents and establish a physical breakup energy. [Evidence](openwave/row_13/REVIEW.md) · Expected ⚠️ |
-| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. All seven receivers recover a positive centre and two negative shells on a held neutral nine. The rim is positive. Identify the bodies and measure the mass ordering independently. [Evidence](openwave/row_14/REVIEW.md) · Expected ⚠️ |
-| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. On the same guide, the duration price and short phase give opposite orderings. Predict both rest energies on one independent scale. [Evidence](openwave/row_14/README.md) · Expected 🚧 |
-| [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) |  |
-| [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) |  |
-| [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) |  |
+| [OW-14](../../evaluation/EVIDENCE.md#ow-14) Baryons: mass ordering + charge profile (static) | **Partial**. Seven receivers fix the contact radii of the prepared nine. The neutral centre is positive, two shells negative and the rim positive. Identify the bodies and measure the mass ordering independently. [Evidence](openwave/row_14/REVIEW.md) · Expected ⚠️ |
+| [OW-15](../../evaluation/EVIDENCE.md#ow-15) Baryons: exact masses (static) | **Open**. Two paired readings distinguish preparations and cycle offsets. Duration price and short phase order the preparations oppositely. Predict both rest energies on one independent scale. [Evidence](openwave/row_14/README.md) · Expected 🚧 |
+| [OW-16](../../evaluation/EVIDENCE.md#ow-16) Deuteron (binding + quadrupole) (static) | **Open**. A joined guide has a conserved separation bound. Weigh a proton–neutron pair together and apart and vary probe orientation on the bound pair. [Evidence](openwave/review/FIELDS.md) · Expected 🚧 |
+| [OW-17](../../evaluation/EVIDENCE.md#ow-17) Nuclear structure (levels, halos) (both) | **Open**. Four stationary motions share one inventory. Compare binding and excitation gaps across nuclei and time an extended halo against a compact control. [Evidence](openwave/review/FIELDS.md) · Expected 🚧 |
+| [OW-18](../../evaluation/EVIDENCE.md#ow-18) Mesons (π, K) (static) | **Open**. Colour tags can move and recombine. Resolve pion and kaon channels separately and identify both daughters of a strange decay. [Evidence](openwave/review/FIELDS.md) · Expected 🚧 |
 | [OW-19](../../evaluation/EVIDENCE.md#ow-19) Dark matter candidate (static) | **Open**. A local source predicts message availability. The panel gives no excess attraction profile. Derive the excess inferred from motion and light without fitting its amount or shape. [Evidence](openwave/README.md) · Expected 🚧 |
 
 ### FORCES
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) |  |
-| [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) |  |
-| [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) |  |
+| [OW-20](../../evaluation/EVIDENCE.md#ow-20) Electric force (Coulomb 1/r, electrostatics) (static) | **Open**. Terminal charges distinguish a joint electric price. Measure signed static work from one charge at independently ranged far stations and predict a held distance. [Evidence](openwave/review/FIELDS.md) · Expected 🚧 |
+| [OW-21](../../evaluation/EVIDENCE.md#ow-21) Lorentz covariance (+ Coulomb = EM) (dynamic) | **Open**. One guide gives a common low-pitch slope. Compare boosted lengths, clocks and signal fronts from both moving observers. [Evidence](openwave/review/FIELDS.md) · Expected 🚧 |
+| [OW-22](../../evaluation/EVIDENCE.md#ow-22) Strong force: confinement (static) | **Open**. An equal-charge colour tag moves with unchanged links. Measure reversible work versus separation for conjugate colours and a screened control. [Evidence](openwave/review/FIELDS.md) · Expected 🚧 |
 | [OW-23](../../evaluation/EVIDENCE.md#ow-23) Running coupling (static) | **Open**. Two charge frequencies predict a third on a different contact. The calibrated link price is fixed. Test the coupling at independent probe lengths across a measured core. [Evidence](openwave/action/README.md) · Expected 🚧 |
-| [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) |  |
-| [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) |  |
-| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. A source changes access to a detector. The conditional clock and angular readings stay fixed. Connect the measured source to physical area and derive inverse-square attraction with unfitted strength. [Evidence](openwave/README.md) · Expected 🚧 |
-| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Both ends agree on 105 local distances. Electric changes affect reply rates without shifting onset on two guides. Predict bending and a clock or light delay from one source-dependent geometry. [Evidence](openwave/echo/README.md) · Expected 🚧 |
+| [OW-24](../../evaluation/EVIDENCE.md#ow-24) Weak force: muon decay (dynamic) | **Open**. A prepared strict encounter yields charged and neutral stocks. Time tagged muon loss with coincident electron and neutral arrivals against a stable parent. [Evidence](openwave/review/FIELDS.md) · Expected 🚧 |
+| [OW-25](../../evaluation/EVIDENCE.md#ow-25) Weak force: beta decay (n → p) (dynamic) | **Open**. The neutral and positive nines use different held companions. Resolve all three daughters from one neutron and test the electron asymmetry under spin reversal. [Evidence](openwave/review/FIELDS.md) · Expected 🚧 |
+| [OW-26](../../evaluation/EVIDENCE.md#ow-26) Gravity: Newton limit (GEM) (both) | **Open**. The second visit resolves an entropy change at equal mean work. Extending an exit survey reverses its contrast. Calibrate area at matched volume and derive inverse-square attraction with unfitted strength. [Evidence](openwave/world/STRESS.md) · Expected 🚧 |
+| [OW-27](../../evaluation/EVIDENCE.md#ow-27) Gravity: local metric phenomena (both) | **Open**. Sampled ranges and clock readings admit zero, inward and outward acceleration. Predict bending and delay together for a measured source. [Evidence](openwave/world/METRIC.md) · Expected 🚧 |
 | [OW-28](../../evaluation/EVIDENCE.md#ow-28) Cosmology: Λ / cosmic acceleration (static) | **Open**. The local return ruler distinguishes addresses pooled by receipt counts. Neither gives a measured horizon scale. Predict an unfitted cosmological constant and reserve a separate expansion test. [Evidence](openwave/README.md) · Expected 🚧 |
 
 ### WAVES + QUANTUM EMERGENCE
 
 | Requirement | Assessment |
 | --- | --- |
-| [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) |  |
+| [OW-29](../../evaluation/EVIDENCE.md#ow-29) EM waves (Maxwell) (dynamic) | **Open**. A charge pilot has resolved outward and return records. Follow a released transverse field at separated listeners and compare with the independent speed limit. [Evidence](openwave/review/FIELDS.md) · Expected 🚧 |
 | [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Partial**. One receiver resolves a gap and signed waves. Squared frequencies match within 0.026% at small gradients and miss by over 0.48% farther out. Derive the calibration and extend propagation beyond the prepared guide. [Evidence](openwave/row_30/REVIEW.md) · Expected ⚠️ |
-| [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) |  |
+| [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) | **Open**. The colour return depends on the path boundary. Resolve three bound orbitals and predict a withheld spacing as the boundary recedes. [Evidence](openwave/review/FIELDS.md) · Expected 🚧 |
 
 ## Hypothetical gravitational particle
 

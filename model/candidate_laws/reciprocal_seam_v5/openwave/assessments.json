@@ -1,7 +1,55 @@
 {
+  "OW-01": {
+    "status": "open",
+    "note": "A whole charge moves under a prescribed electric update. Resolve two separated halves in a control and exclude them through separation and reunion on the tested law.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "A whole charge moves under a prescribed electric update.",
+      "limit": "Resolve two separated halves in a control and exclude them through separation and reunion on the tested law.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-02": {
+    "status": "open",
+    "note": "A prepared charge has a background-dependent frequency gap. Identify a localized return, anchor it at 511 keV and test the energy of two distant copies.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "A prepared charge has a background-dependent frequency gap.",
+      "limit": "Identify a localized return, anchor it at 511 keV and test the energy of two distant copies.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-03": {
+    "status": "open",
+    "note": "Two holders resolve four offsets in a prepared cycle. Test spontaneous frequency rigidity against an independent rest energy.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/CLOCK.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/clock.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_clock.py"
+    ],
+    "row_review": {
+      "reading": "Two holders resolve four offsets in a prepared cycle.",
+      "limit": "Test spontaneous frequency rigidity against an independent rest energy.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "expected_mark": "🚧"
+    }
+  },
   "OW-04": {
     "status": "partial",
-    "note": "An early load report excludes replacements. A released colour remains recoverable at every visit and shows a coherence contrast. Select the release and detector access independently of the return.",
+    "note": "A load history excludes replacements. A released colour stays readable at every visit and shows a coherence contrast. Select the release and detector access independently of the return.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/REVIEW.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/README.md",
@@ -16,13 +64,141 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/TREES.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/trees.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/SELECTOR.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/selector.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_selector.py"
     ],
     "row_review": {
-      "reading": "An early load report excludes replacements. A released colour remains recoverable at every visit and shows a coherence contrast.",
+      "reading": "A load history excludes replacements. A released colour stays readable at every visit and shows a coherence contrast.",
       "limit": "Select the release and detector access independently of the return.",
       "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/REVIEW.md",
       "expected_mark": "⚠️"
+    }
+  },
+  "OW-05": {
+    "status": "open",
+    "note": "Electric detuning reverses a charge contrast. Predict Larmor precession from an independent static dipole reading and check the gyromagnetic factor near two.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "Electric detuning reverses a charge contrast.",
+      "limit": "Predict Larmor precession from an independent static dipole reading and check the gyromagnetic factor near two.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-06": {
+    "status": "open",
+    "note": "Signed probes resolve three calibrated directions. Measure spin transfer of ℏ/2 on the same electron across independent axes.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "Signed probes resolve three calibrated directions.",
+      "limit": "Measure spin transfer of ℏ/2 on the same electron across independent axes.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-07": {
+    "status": "open",
+    "note": "A charge detector distinguishes coherent split orders from a copied link. Interfere one full turn and two turns against an unchanged reference with a polar control.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "A charge detector distinguishes coherent split orders from a copied link.",
+      "limit": "Interfere one full turn and two turns against an unchanged reference with a polar control.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-08": {
+    "status": "open",
+    "note": "A strict encounter splits one double into two singles. Identify conjugate partners and close the charge and radiation budget against simple loss.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "A strict encounter splits one double into two singles.",
+      "limit": "Identify conjugate partners and close the charge and radiation budget against simple loss.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-09": {
+    "status": "partial",
+    "note": "A split gives a neutral arrival rate distinct from a directly placed sharp order. Link the neutral arrival to an independently timed decay and bound its mass against a charged control.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/strict_price.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_strict_price.py"
+    ],
+    "row_review": {
+      "reading": "A split gives a neutral arrival rate distinct from a directly placed sharp order.",
+      "limit": "Link the neutral arrival to an independently timed decay and bound its mass against a charged control.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-10": {
+    "status": "open",
+    "note": "Neutral arrival and interaction are resolved for one label. Tag three flavours at both ends and predict held conversion rates and mixing angles.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "Neutral arrival and interaction are resolved for one label.",
+      "limit": "Tag three flavours at both ends and predict held conversion rates and mixing angles.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-11": {
+    "status": "open",
+    "note": "Changing the background changes one charged gap. Resolve exactly three charged-lepton minima and test the mass ratios 1, 207 and 3477.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "Changing the background changes one charged gap.",
+      "limit": "Resolve exactly three charged-lepton minima and test the mass ratios 1, 207 and 3477.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-12": {
+    "status": "partial",
+    "note": "A single positive transfer gives one declared third and a distinct charged response. Force the ratio independently and test whole exterior charges as the constituents separate.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/strict_price.json"
+    ],
+    "row_review": {
+      "reading": "A single positive transfer gives one declared third and a distinct charged response.",
+      "limit": "Force the ratio independently and test whole exterior charges as the constituents separate.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/PARTICLES.md",
+      "expected_mark": "🚧"
     }
   },
   "OW-13": {
@@ -51,7 +227,7 @@
   },
   "OW-14": {
     "status": "partial",
-    "note": "All seven receivers recover a positive centre and two negative shells on a held neutral nine. The rim is positive. Identify the bodies and measure the mass ordering independently.",
+    "note": "Seven receivers fix the contact radii of the prepared nine. The neutral centre is positive, two shells negative and the rim positive. Identify the bodies and measure the mass ordering independently.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/REVIEW.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md",
@@ -64,10 +240,23 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/guide.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/ruler.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/RULER.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/ruler.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/Radius.lean",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/FIELD.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/field.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/field.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_field.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/PAIRS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/pairs.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_pairs.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/CLOCK.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/clock.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_clock.py"
     ],
     "row_review": {
-      "reading": "All seven receivers recover a positive centre and two negative shells on a held neutral nine. The rim is positive.",
+      "reading": "Seven receivers fix the contact radii of the prepared nine. The neutral centre is positive, two shells negative and the rim positive.",
       "limit": "Identify the bodies and measure the mass ordering independently.",
       "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/REVIEW.md",
       "expected_mark": "⚠️"
@@ -75,7 +264,7 @@
   },
   "OW-15": {
     "status": "open",
-    "note": "On the same guide, the duration price and short phase give opposite orderings. Predict both rest energies on one independent scale.",
+    "note": "Two paired readings distinguish preparations and cycle offsets. Duration price and short phase order the preparations oppositely. Predict both rest energies on one independent scale.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/crossing.json",
@@ -84,12 +273,60 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/README.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/profile.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/REVIEW.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/CLOCK.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/clock.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_clock.py"
     ],
     "row_review": {
-      "reading": "On the same guide, the duration price and short phase give opposite orderings.",
+      "reading": "Two paired readings distinguish preparations and cycle offsets. Duration price and short phase order the preparations oppositely.",
       "limit": "Predict both rest energies on one independent scale.",
       "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-16": {
+    "status": "open",
+    "note": "A joined guide has a conserved separation bound. Weigh a proton–neutron pair together and apart and vary probe orientation on the bound pair.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "A joined guide has a conserved separation bound.",
+      "limit": "Weigh a proton–neutron pair together and apart and vary probe orientation on the bound pair.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-17": {
+    "status": "open",
+    "note": "Four stationary motions share one inventory. Compare binding and excitation gaps across nuclei and time an extended halo against a compact control.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "Four stationary motions share one inventory.",
+      "limit": "Compare binding and excitation gaps across nuclei and time an extended halo against a compact control.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-18": {
+    "status": "open",
+    "note": "Colour tags can move and recombine. Resolve pion and kaon channels separately and identify both daughters of a strange decay.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "Colour tags can move and recombine.",
+      "limit": "Resolve pion and kaon channels separately and identify both daughters of a strange decay.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
       "expected_mark": "🚧"
     }
   },
@@ -102,12 +339,65 @@
       "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/STRESS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/METRIC.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/metric.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_metric.py"
     ],
     "row_review": {
       "reading": "A local source predicts message availability. The panel gives no excess attraction profile.",
       "limit": "Derive the excess inferred from motion and light without fitting its amount or shape.",
       "source": "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-20": {
+    "status": "open",
+    "note": "Terminal charges distinguish a joint electric price. Measure signed static work from one charge at independently ranged far stations and predict a held distance.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "Terminal charges distinguish a joint electric price.",
+      "limit": "Measure signed static work from one charge at independently ranged far stations and predict a held distance.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-21": {
+    "status": "open",
+    "note": "One guide gives a common low-pitch slope. Compare boosted lengths, clocks and signal fronts from both moving observers.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/CLOCK.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/clock.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_clock.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/RULER.md"
+    ],
+    "row_review": {
+      "reading": "One guide gives a common low-pitch slope.",
+      "limit": "Compare boosted lengths, clocks and signal fronts from both moving observers.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-22": {
+    "status": "open",
+    "note": "An equal-charge colour tag moves with unchanged links. Measure reversible work versus separation for conjugate colours and a screened control.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "An equal-charge colour tag moves with unchanged links.",
+      "limit": "Measure reversible work versus separation for conjugate colours and a screened control.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
       "expected_mark": "🚧"
     }
   },
@@ -131,31 +421,72 @@
       "expected_mark": "🚧"
     }
   },
+  "OW-24": {
+    "status": "open",
+    "note": "A prepared strict encounter yields charged and neutral stocks. Time tagged muon loss with coincident electron and neutral arrivals against a stable parent.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "A prepared strict encounter yields charged and neutral stocks.",
+      "limit": "Time tagged muon loss with coincident electron and neutral arrivals against a stable parent.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-25": {
+    "status": "open",
+    "note": "The neutral and positive nines use different held companions. Resolve all three daughters from one neutron and test the electron asymmetry under spin reversal.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "The neutral and positive nines use different held companions.",
+      "limit": "Resolve all three daughters from one neutron and test the electron asymmetry under spin reversal.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "expected_mark": "🚧"
+    }
+  },
   "OW-26": {
     "status": "open",
-    "note": "A source changes access to a detector. The conditional clock and angular readings stay fixed. Connect the measured source to physical area and derive inverse-square attraction with unfitted strength.",
+    "note": "The second visit resolves an entropy change at equal mean work. Extending an exit survey reverses its contrast. Calibrate area at matched volume and derive inverse-square attraction with unfitted strength.",
     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/STRESS.md",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/README.md",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/Boundary.lean",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/Seat.lean",
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/stress.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_stress.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/EXIT.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/exit.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/exit.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_exit.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_exit_interval.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/METRIC.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/metric.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_metric.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/README.md"
     ],
     "row_review": {
-      "reading": "A source changes access to a detector. The conditional clock and angular readings stay fixed.",
-      "limit": "Connect the measured source to physical area and derive inverse-square attraction with unfitted strength.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
+      "reading": "The second visit resolves an entropy change at equal mean work. Extending an exit survey reverses its contrast.",
+      "limit": "Calibrate area at matched volume and derive inverse-square attraction with unfitted strength.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/world/STRESS.md",
       "expected_mark": "🚧"
     }
   },
   "OW-27": {
     "status": "open",
-    "note": "Both ends agree on 105 local distances. Electric changes affect reply rates without shifting onset on two guides. Predict bending and a clock or light delay from one source-dependent geometry.",
+    "note": "Sampled ranges and clock readings admit zero, inward and outward acceleration. Predict bending and delay together for a measured source.",
     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/METRIC.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/survey.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/readings.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/Replies.lean",
@@ -163,12 +494,19 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/Six.lean",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/RULER.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/ruler.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/Radius.lean",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/metric.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_metric.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/STRESS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/README.md"
     ],
     "row_review": {
-      "reading": "Both ends agree on 105 local distances. Electric changes affect reply rates without shifting onset on two guides.",
-      "limit": "Predict bending and a clock or light delay from one source-dependent geometry.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
+      "reading": "Sampled ranges and clock readings admit zero, inward and outward acceleration.",
+      "limit": "Predict bending and delay together for a measured source.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/world/METRIC.md",
       "expected_mark": "🚧"
     }
   },
@@ -181,12 +519,31 @@
       "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/README.md",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/ClockBounds.lean",
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/METRIC.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/metric.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_metric.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/RULER.md"
     ],
     "row_review": {
       "reading": "The local return ruler distinguishes addresses pooled by receipt counts. Neither gives a measured horizon scale.",
       "limit": "Predict an unfitted cosmological constant and reserve a separate expansion test.",
       "source": "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
+      "expected_mark": "🚧"
+    }
+  },
+  "OW-29": {
+    "status": "open",
+    "note": "A charge pilot has resolved outward and return records. Follow a released transverse field at separated listeners and compare with the independent speed limit.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "A charge pilot has resolved outward and return records.",
+      "limit": "Follow a released transverse field at separated listeners and compare with the independent speed limit.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
       "expected_mark": "🚧"
     }
   },
@@ -207,6 +564,21 @@
       "limit": "Derive the calibration and extend propagation beyond the prepared guide.",
       "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/REVIEW.md",
       "expected_mark": "⚠️"
+    }
+  },
+  "OW-31": {
+    "status": "open",
+    "note": "The colour return depends on the path boundary. Resolve three bound orbitals and predict a withheld spacing as the boundary recedes.",
+    "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+    ],
+    "row_review": {
+      "reading": "The colour return depends on the path boundary.",
+      "limit": "Resolve three bound orbitals and predict a withheld spacing as the boundary recedes.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md",
+      "expected_mark": "🚧"
     }
   }
 }

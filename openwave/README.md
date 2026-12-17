@@ -46,8 +46,10 @@ copies. Each package keeps its own inputs, controls and limitations.
 | [14 · Charge by radius](14/v5/PR.md) | Partial | ⚠️ | Seven receivers agree on a positive centre and two negative shells. The rim is positive and the mass ordering is open. [Checks](14/v5/DATA.md) |
 | [30 · Matter waves](30/v5/PR.md) | Partial | ⚠️ | One receiver resolves a short dispersive band. Extend the calibrated wave beyond the finite prepared guide. [Checks](30/v5/DATA.md) |
 
-Of [ten v5 assessments](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md#openwave-empirical-criteria),
-four currently forecast partial credit and none full. These replace no
+Of [31 v5 assessments](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md#openwave-empirical-criteria),
+four currently forecast partial credit and none full. Local partial
+findings on 09 and 12 rely on declared inputs and carry 🚧 forecasts.
+These replace no
 prior version or official entry. A receipt from a different candidate
 requires a fresh identification of the law, observer preparation and reading.
 
