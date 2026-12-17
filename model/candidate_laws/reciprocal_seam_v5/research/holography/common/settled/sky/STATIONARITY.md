@@ -99,3 +99,21 @@ The two arguments in [Response.lean](Response.lean) use different premises.
 * `fromRecords` uses `stationarity` directly. Take a matched detector in each of the ten OPH frames with the same $L,\eta$ and the same tensor pair. If the calibrated entropy derivative in each frame is $2\pi I_i T_{nn}$ and the independently reconstructed area derivative is $-I_i(K_{nn}-\Lambda)$, $I_i\ne0$, uniqueness of the derivative gives $K_{nn}-\Lambda=(2\pi/\eta)T_{nn}$. The OPH decoder then gives $K+\Lambda g=(2\pi/\eta)T$. This implication permits different nonzero weights in the ten frames. It assumes neither pressure isotropy nor a prior de Sitter metric. For derivatives in corresponding orthonormal frames with fixed cosmological term take $\Lambda=0$ in this residual. For finite errors see [the quantitative implication](../relay/README.md#three-comparisons-for-the-einstein-implication).
 
 Neither argument treats one comparison as ten measured frames. A strictly traceless stress increment in fixed orthonormal frames cannot be the first route's $-\rho g$ for nonzero $\rho$. Identifying a trace or vacuum contribution and its modular weight would be necessary to use a conformal matter argument there. The [surprise variance](../skyvariance/README.md) also rules out identifying the full modular observable with one weighted BD activation. That stronger identification is unnecessary for the derivative theorem. A matched first moment and the physical survey would suffice.
+
+## Direct finite bound for the 19-answer reader
+
+[Fixed.lean](Fixed.lean), `fixedReaderTensor`, uses [Tangent.area_rate](Tangent.lean) and [OPH's quantitative theorem](../../../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean). This is a separate implementation of the first variation using the fixed table on **every** matched frame. It uses neither a moving reference bank nor an assumption about the derivative of the work ledger.
+
+For observer team $i$ let $s_i$ be its public entropy derivative and $\alpha_i$ its angular area derivative on the same intervention at fixed volume. Start each calibrated detector at the stated reference. The incoming slopes $q'_i,z'_i$ predict $-s_i/\ln2=(9/16)q'_i+(3/4)z'_i$. The theorem discharges the stationarity error exactly. Two independent comparisons remain. In the chosen units, for a common weight $I>0$ and ten calibrated timelike directions require
+$$
+ |s_i-2\pi I T_{nn,i}|\le e_b,\qquad
+ |\alpha_i+I(K_{nn,i}-\Lambda)|\le e_a .
+$$
+Then entry by entry
+$$
+ |K+\Lambda g-(2\pi/\eta)T|_{ij}\le
+ \frac{17}{8}\,\frac{e_b+\eta e_a}{\eta I}.
+$$
+In particular zero errors give exact equality without measuring a gravitational acceleration. Observation and calibration uncertainties enter the two errors. Local detector turns are not ten distinct timelike frames. The measured rates alone give neither bound on physical $T$ or $K$.
+
+**Finite radius matters.** OPH writes the positive scalar coefficient as $4\pi\ell^4/15$. To use the bound with an independently justified common curved weight $I$, take its scalar parameter $\ell=(15I/(4\pi))^{1/4}$. This only evaluates the algebraic coefficient. It does not identify that parameter with a measured geodesic radius. At the middle survey in $L=1$ units the geodesic radius is 0.59967045. Its flat small-ball coefficient is 0.10833510, about 6.8% above the integrated weight 0.10144132. Substituting the physical radius into the flat formula instead requires carrying that mismatch through both error terms. No continuum convergence follows from one such radius.

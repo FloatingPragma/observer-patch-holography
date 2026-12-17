@@ -44,4 +44,4 @@ m=model.candidate_laws.reciprocal_seam_v5.research.holography.common.settled.sky
 .venv/bin/python -B -m "$m.verify_tangent"
 ~~~
 
-The Python tests regenerate the [analyzers](sky.py), [equal-volume measurements](balls.py), [receiver](report.py) and [fixed readout](tangent.py). The two Lean drivers combine the local proofs with the relevant unmodified OPH proof bodies in temporary files and use narrower imports. They check [the entropy derivative](Sky.lean), [the tensor implication](Response.lean) and [the fixed capacity](Tangent.lean). They do not certify the simulator inputs or the physical identifications.
+The Python tests regenerate the [analyzers](sky.py), [equal-volume measurements](balls.py), [receiver](report.py) and [fixed readout](tangent.py). The two Lean drivers combine the local proofs with the relevant unmodified OPH proof bodies in temporary files and use narrower imports. They check [the entropy derivative](Sky.lean), [the tensor implication](Response.lean), [the fixed capacity](Tangent.lean) and [the combined finite error bound](Fixed.lean). They do not certify the simulator inputs or the physical identifications.
