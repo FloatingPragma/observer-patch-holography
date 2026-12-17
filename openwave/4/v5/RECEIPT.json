@@ -1,114 +1,34 @@
 {
-  "status": "HOLD",
-  "kind": "One primary draw, retrospective exact fresh counts and conditional release predictions",
-  "command": "python3 -I -B openwave/4/v5/headline.py",
-  "python": "3.13.7",
+  "date": "2026-12-17",
+  "system": "Darwin",
   "machine": "arm64",
-  "os": "Darwin",
-  "dependencies": "Python 3.10+ standard library",
-  "wall_seconds": 0.394,
-  "repeat_wall_seconds": 0.4165,
-  "exit_code": 0,
-  "consecutive_stdout_identical": true,
-  "stdout_sha256": "7f8392bdabee72237300786a6519019dcf4c33246676144ffc7e797f43de8625",
-  "absolute_tolerance": 3e-12,
-  "scope": "Only the 13 saved floating-point terminal readings use tolerance. All other rates and amplitudes are exact.",
-  "headline": {
-    "fresh_by_launch_colour": {
-      "1": [
-        [
-          0,
-          3,
-          2,
-          "21/16384"
-        ],
-        [
-          1,
-          1,
-          2,
-          "219/8192"
-        ]
-      ],
-      "3": [
-        [
-          0,
-          3,
-          2,
-          "21/16384"
-        ],
-        [
-          1,
-          3,
-          2,
-          "219/8192"
-        ]
-      ]
+  "python": "3.12.6",
+  "command": "python3 -I -B headline.py",
+  "seconds": 0.07128,
+  "exit": 0,
+  "stdout_sha256": "3dda44243a429a5ff027f6f2aa21d6066a60d0a8612d8c775156b6966b6ed62a",
+  "reader_sha256": "1d5a2c67d77433a2c8a8de3b2764f72b61e82d80b6b5dff7be44424004b8e55e",
+  "output": {
+    "copied_rejected": 352,
+    "held": 704,
+    "largest_allowance": 6.4102075e-05,
+    "largest_error": 2.5274466e-05,
+    "largest_law_error": 1.00051e-07,
+    "minimum_copy_gap": 0.003492826361,
+    "minimum_wrong_contrast_error_at_two": 0.002776687633,
+    "opening_aliases_with_charge": 19,
+    "pairs": 352,
+    "per_contrast": {
+      "1": 146,
+      "3": 60,
+      "4": 146
     },
-    "guides": {
-      "directed_routes": 678,
-      "example_012_reset_return": "1/2",
-      "example_012_start_0_home": [
-        "1",
-        "1/2",
-        "1/8",
-        "1/8",
-        "1/8",
-        "1/4",
-        "1/4",
-        "1/4",
-        "1/8",
-        "1/8",
-        "1/8",
-        "1/2",
-        "1"
-      ],
-      "first_split_copied_return": "1/2",
-      "five_site_end_return": "176069/2097152",
-      "four_routes": 62,
-      "least_two_stop_gap": "1/2",
-      "order_start_cases": 24
-    },
-    "release": {
-      "copied_witness": "0",
-      "sign_error_strictly_below": "219/32768",
-      "signed_odd_1_3_all_starts": [
-        "219/8192",
-        "-219/8192"
-      ],
-      "tag_at_A": [
-        "0",
-        "1/2",
-        "1",
-        "1/2"
-      ]
-    },
-    "replacement_given_terminal": "7/153",
-    "shot_zero": {
-      "appointment_F_A": [
-        9,
-        4
-      ],
-      "currents": [
-        [
-          1597151114,
-          1597151115,
-          1
-        ],
-        [
-          1597151114,
-          1597151117,
-          -4
-        ]
-      ],
-      "early": 1,
-      "guard_C_A_F_H": [
-        6,
-        2,
-        1,
-        6
-      ]
-    },
-    "terminal_absent": "15925/16384",
-    "true_arrival": "219/8192"
-  }
+    "per_rate_allowance": 1.63736e-07
+  },
+  "checks": {
+    "command": "python3 -I -B test_headline.py",
+    "count": 6,
+    "exit": 0
+  },
+  "evidence_revision": "0499dbd8718a269f3dd5be2ab4c5ea8c370d62e6"
 }

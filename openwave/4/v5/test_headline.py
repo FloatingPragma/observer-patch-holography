@@ -1,95 +1,117 @@
-"""Check the saved output, independent counts and real failures on temporary copies."""
+"""Standalone OW-04 checks, including counterexamples on in-memory copies."""
 
 import json
 import runpy
-import shutil
 import subprocess
 import sys
-import tempfile
 import unittest
-from fractions import Fraction as Q
-from hashlib import sha256
+from math import hypot, pi, sin
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
-API = runpy.run_path(str(ROOT / "headline.py"))
+SCRIPT = Path(__file__).resolve().with_name("headline.py")
+api = runpy.run_path(str(SCRIPT))
 
 
-class Replay(unittest.TestCase):
-    def test_receipt(self):
-        receipt = json.loads((ROOT / "RECEIPT.json").read_bytes())
-        result = API["replay"]()
-        self.assertEqual(receipt["headline"], result)
-        payload = json.dumps(result, indent=2, sort_keys=True) + "\n"
-        self.assertEqual(sha256(payload.encode()).hexdigest(), receipt["stdout_sha256"])
-
-    def test_separate_arms(self):
-        # X enters its prior service single with probability 9/16.
-        # Its partner's single and colour-3 masses are 7/8 and 3/8.
-        x_single = Q(9, 16) * Q(7, 8) + Q(7, 16) / 2
-        x_three = Q(7, 16) * Q(3, 8) / 2
-        true, wrong = (1 + x_single) / 64, x_three / 64
-        self.assertEqual((true, wrong), (Q(219, 8192), Q(21, 16384)))
-        self.assertEqual(wrong / (true + wrong), Q(7, 153))
-
-    def test_signed_and_copied(self):
-        p = Q(219, 8192)
-        score = API["witness"]
-        for a, b in ((p, 0), (0, p)):
-            self.assertEqual(score(0, a, b, 0), p)
-        self.assertEqual(score(0, p / 2, p / 2, 0), 0)
-        # Leakage pays both equal-colour rates. At the error threshold a
-        # worst-direction perturbation of the four rates can erase the sign.
-        e = p / 4
-        self.assertEqual(score(e, e, p - e, e), 0)
-        self.assertEqual(score(2 * e, e, p - e, e), -e)
-        self.assertEqual(score(e, e, p - e, 2 * e), -e)
-
-    def test_optimised_cli_rejects_altered_measurements(self):
-        # No dependence on assert or on the caller's imports. Only temporary
-        # copies change. The named diagnostic must come from the scientific gate.
-        cases = (
-            ("panel", ("homes", str(API["T"]), "visits"), "00", "initial stock"),
-            ("custody", ("shot_zero", "early"), 0, "shot zero"),
-            ("custody", ("fresh_by_launch_colour", "3", 0, 3), "0", "fresh guard bins"),
-            ("custody", ("release", 2, 1), 0.5, "terminal probabilities"),
-            (
-                "returns",
-                ("order_start_homeprob_gap", 0, 3, 1),
-                "0",
-                "four-home histories",
-            ),
-            (
-                "returns",
-                ("end_return_per_length", "5", "176069/2097152"),
-                81,
-                "all-length census",
-            ),
+class PairReplay(unittest.TestCase):
+    def test_offline(self):
+        out = subprocess.check_output(
+            [sys.executable, "-B", "-W", "error", str(SCRIPT)]
         )
-        with tempfile.TemporaryDirectory() as tmp:
-            script = Path(tmp) / "headline.py"
-            shutil.copyfile(ROOT / "headline.py", script)
-            target = Path(tmp) / "data"
-            shutil.copytree(ROOT / "data", target)
-            for key, path, value, reason in cases:
-                with self.subTest(key=key, path=path):
-                    p = target / f"{key}.json"
-                    original = p.read_bytes()
-                    obj = row = json.loads(original)
-                    for k in path[:-1]:
-                        row = row[k]
-                    row[path[-1]] = value
-                    p.write_text(json.dumps(obj))
-                    result = subprocess.run(
-                        [sys.executable, "-I", "-B", "-O", str(script)],
-                        check=False,
-                        capture_output=True,
-                        text=True,
-                        timeout=30,
-                    )
-                    p.write_bytes(original)
-                    self.assertNotEqual(result.returncode, 0)
-                    self.assertIn("ValueError: " + reason, result.stderr)
+        result = json.loads(out)
+        self.assertEqual(
+            out.decode(),
+            json.dumps(result, sort_keys=True, separators=(",", ":")) + "\n",
+        )
+        self.assertEqual(result["per_contrast"], {"1": 146, "3": 60, "4": 146})
+        self.assertEqual(
+            (result["pairs"], result["held"], result["copied_rejected"]),
+            (352, 704, 352),
+        )
+        self.assertEqual(result["opening_aliases_with_charge"], 19)
+        self.assertLess(result["largest_error"], 0.00002528)
+        self.assertLess(result["largest_allowance"], 0.00006411)
+        self.assertLess(result["largest_law_error"], 0.000000101)
+        self.assertGreater(result["minimum_copy_gap"], 0.00349)
+        self.assertGreater(result["minimum_wrong_contrast_error_at_two"], 0.00277)
+
+    def test_digest_enforced(self):
+        pins = api["PINS"]
+        old = pins["pair_sites"]
+        try:
+            pins["pair_sites"] = "0" * 64
+            with self.assertRaisesRegex(ValueError, "digest"):
+                api["replay"]()
+        finally:
+            pins["pair_sites"] = old
+
+    def test_neighbour_alias_and_exit(self):
+        sites = api["read"]("pair_sites")
+        x, y = sites["homes"][15]
+        z = 1511052295
+        rows = {r[0]: r for r in sites["rows"]}
+        self.assertEqual((x, y), (1511052293, 1511052301))
+        self.assertEqual(rows[y][6][8:], rows[z][6][8:])
+        self.assertEqual((rows[y][4][4], rows[z][4][4]), (-3, -3))
+        sites["homes"][15][1] = z
+        with self.assertRaisesRegex(ValueError, "unique partner"):
+            api["registrations"](sites)
+        sites["homes"][15][1] = y
+        # A new single of the same charge as the double opens an additional exit.
+        raw = bytearray.fromhex(rows[z][3])
+        self.assertEqual(raw[1], 2)
+        raw[1] = 1
+        rows[z][3] = raw.hex()
+        with self.assertRaisesRegex(ValueError, "unique partner"):
+            api["registrations"](sites)
+
+    def test_partner_exit(self):
+        sites = api["read"]("pair_sites")
+        rows = {r[0]: r for r in sites["rows"]}
+        by_id = {r[1]: r for r in sites["rows"]}
+        # First enrolled exterior double at the partner, now a lower single.
+        wall = next(
+            by_id[i]
+            for _, b in sites["homes"]
+            for i, e in zip(rows[b][2], rows[b][4][:3], strict=True)
+            if e != -128 and bytes.fromhex(by_id[i][3])[1] == 2
+        )
+        raw = bytearray.fromhex(wall[3])
+        raw[1] = 1
+        wall[3] = raw.hex()
+        with self.assertRaisesRegex(ValueError, "closed component"):
+            api["registrations"](sites)
+
+    def test_unsplit_and_substituted_banks(self):
+        for stay_or_swap in (0, 1):
+            with self.assertRaisesRegex(ValueError, "first visit"):
+                api["forecast"](stay_or_swap, 0)
+        cases = api["registrations"](api["read"]("pair_sites"))
+        for column, why in ((-1, "copied control"), (-2, "held forecast")):
+            windows = api["read"]("pair_window")
+            row = windows["samples"][0]
+            row[column] = row[-3 - column]
+            with self.assertRaisesRegex(ValueError, why):
+                api["compare"](cases, windows)
+
+    def test_matrix_and_interruption(self):
+        for q in (1, 3, 4):
+            g = pi / 4
+            r = hypot(g, q * q / 216)
+
+            def hit(n, g=g, r=r):
+                return (g * sin(n * r) / r) ** 2
+
+            expected = [hit(n) for n in (1, 2, 103, 257)]
+            # Interchanging 1 and 256 gives the same terminal marginal only.
+            expected.append(hit(256) + (1 - 2 * hit(256)) * hit(1))
+            for p, v in zip(expected, api["native"](q), strict=True):
+                self.assertAlmostEqual(p, v, delta=1e-12)
+            for n in range(1, 258):
+                gaps = [
+                    abs(hit(j) - hit(1) - (1 - 2 * hit(1)) * hit(j - 1))
+                    for j in (n, n + 1)
+                ]
+                self.assertGreater(max(gaps), 0.34)
 
 
 if __name__ == "__main__":

@@ -52,8 +52,8 @@
     }
   },
   "OW-04": {
-    "status": "partial",
-    "note": "Two appointment reports identify a ready pair. A released tag stays readable at every visit in the tested preparation. Establish how free motion starts and the detector stays accessible. On twelve resolved World paths, the charge contrast persists and phase controls distinguish copying at arbitrary delays. Release activation and repeated access are supplied. A separate prepared four-position test resolves three directions.",
+    "status": "demonstrated",
+    "note": "On all 352 complete two-home components from the Level 202 spectroscopy study, the charge contrast remains distinguishable from one unread copy in every two-visit window. The first home predicts both later reversal rates on every pair. The release start, fixed exterior and terminal trials are supplied. No binding or renewed primary repair is claimed.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/REVIEW.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/README.md",
@@ -119,17 +119,47 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/field_bend.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/field_extra.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_field_bend.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_field_extra.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_field_extra.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/FIELD_PLANES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/FIELD_PREFIX.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_REVIEW.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_SITES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PairWindow.lean",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/field_prefix.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/field_prefix.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_screen.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_sites.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_sites.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_window.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_window.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_field_planes.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_field_prefix.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_pair_sites.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_pair_window.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_AGE.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_age.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_age.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_pair_age.py"
     ],
     "row_review": {
-      "reading": "A charge persists on twelve paths. Two detectors predict a third.",
-      "limit": "Establish autonomous release and continuing access.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/FIELD.md",
-      "expected_mark": "⚠️",
+      "reading": "Coherent charge exchange persists on all 352 closed pairs.",
+      "limit": "Check larger complete components.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md",
+      "expected_mark": "✅",
       "ldc_experiment": {
         "label": "LDC replay",
-        "url": "https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=third-observer"
+        "url": "https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge"
       }
+    },
+    "full_credit": {
+      "kind": "record",
+      "scope": "Persistent charge contrast and late interference on the 352 complete two-home components, sharp start with fixed exterior, no intermediate reads.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_window.json",
+      "observer": "First home in each record, including 1510228861",
+      "instrument": "Terminal charge change in the holographic field on fresh simulated releases and a matched one-copy control",
+      "clock": "One continuing shared contact per local visit at each end",
+      "outcomes": "All 704 predictions at 103 and 257 agree. Recording the first answer defeats all 352 forecasts at 257. The finite implication covers every two-visit window."
     }
   },
   "OW-05": {
@@ -263,7 +293,7 @@
   },
   "OW-13": {
     "status": "partial",
-    "note": "Three pair signals persist above 59.8% on four prepared motions. Rejoining a companion changes the measured charge pattern. Identify the quarks and measure a physical breakup threshold. On the nine active positions of the profile experiment a delayed terminal reading excludes complete separation into two alternating triples anywhere on the tested evolution. Other channels remain open.",
+    "note": "On two prepared lines three distinct tags appear together above 16.55% at every count. Two terminal colour settings and a delayed end reading rule out independent fragments across all 31 partitions under the stated tolerances. Identify the constituents and test separation that retains entanglement.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/REVIEW.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/README.md",
@@ -287,18 +317,22 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/split_cost.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/split_cost.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_end_watch.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_split_cost.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_split_cost.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/COLOUR_GUARD.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/colour_guard.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/colour_guard.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/test_colour_guard.py"
     ],
     "row_review": {
-      "reading": "One delayed reading excludes complete colour separation in a prepared guide.",
-      "limit": "Identify constituents and test other breakup channels.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/END_WATCH.md",
+      "reading": "Two colour settings exclude independent fragments on the prepared guide.",
+      "limit": "Identify constituents and test breakup with entangled fragments.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/COLOUR_GUARD.md",
       "expected_mark": "⚠️"
     }
   },
   "OW-14": {
     "status": "partial",
-    "note": "The prepared neutral nine has a positive centre, two negative shells and a positive rim. Charge offsets leave its mass ordering ambiguous. Identify the bodies and measure their ordering independently. A delayed end reading also tests persistence of the local signs on this supplied singlet family.",
+    "note": "The earlier neutral line has a positive rim. With uniform initial charge layouts and split colour triples, the neutral nine starts at zero mean on each holder. A delayed reading gives five positive inner means and four negative outer means. Equal sharp launch rates with coherent layouts reverse the profile. The neutral excess cost is higher on matched references, while raw totals order oppositely. Identify both bodies and their common rest-energy reference.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/REVIEW.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md",
@@ -335,12 +369,16 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/split_cost.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/split_cost.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_end_watch.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_split_cost.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_split_cost.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/UNIFORM.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/uniform.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/uniform.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_uniform.py"
     ],
     "row_review": {
-      "reading": "A delayed charge reading predicts a positive centre and negative neighbours.",
-      "limit": "Identify both bodies and establish mass ordering.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/END_WATCH.md",
+      "reading": "A flat neutral preparation develops a positive core and negative outer shell.",
+      "limit": "Establish an independent rest-mass ordering.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/UNIFORM.md",
       "expected_mark": "⚠️"
     }
   },
@@ -497,7 +535,7 @@
   },
   "OW-23": {
     "status": "open",
-    "note": "Observer 0 separates the initial field from a constant interaction price on all 16 contacts of the prepared panel. Test for a change of coupling across independently measured probe sizes. A later charge reading resolves the guest position on the six-home preparation. Equal first increments do not distinguish running.",
+    "note": "On 352 whole components two charge contrasts recover a common relative electric action. All 265 longer links exclude inverse scaling with display length. Every link is one contact. Physical scale dependence remains open.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/openwave/action/hidden_price.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/action/README.md",
@@ -514,12 +552,20 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/action/pair_range.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/action/pair_range.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/action/pair_range.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_pair_range.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_pair_range.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/pair_spectrum.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/pair_spectrum.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_pair_spectrum.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_SITES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_sites.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_sites.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_window.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/pair_window.py"
     ],
     "row_review": {
-      "reading": "Two separations give equal first increments for additive prices.",
-      "limit": "Measure running across independently calibrated physical scales.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/action/pair_range.md",
+      "reading": "Two pairs predict 700 further rates across two chart lengths.",
+      "limit": "Test independently calibrated physical separations.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/action/pair_spectrum.md",
       "expected_mark": "🚧"
     }
   },
@@ -555,7 +601,7 @@
   },
   "OW-26": {
     "status": "open",
-    "note": "Boundary reports predict an interior charge rate. Local entropy balances a count on the same overlap. Calibrate proper area at fixed volume and derive inverse-square attraction with unfitted strength. On an isolated five-home release the entropy changes at fixed destination split and mean count. One extra arrival frequency detects the missing variation.",
+    "note": "Two local exchange rates fix a regional entropy change. A further accessible answer at C changes the required exterior capacity. Identify the physical rim for the same observer records, establish stationarity and predict the gravitational response without fitting its strength.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/LENS.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/STRESS.md",
@@ -605,12 +651,14 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_fork_consent.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_fork_current.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_fork_diameter.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_fork_loads.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_fork_loads.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/fork_capacity.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/test_fork_capacity.py"
     ],
     "row_review": {
-      "reading": "Two local exchange rates predict regional entropy change.",
-      "limit": "Test proper area at fixed volume and derive unfitted inverse-square strength.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/world/FORK.md",
+      "reading": "One later record changes the exterior entropy budget.",
+      "limit": "Test physical area at fixed volume and predict unfitted inverse-square strength.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/world/fork_capacity.md",
       "expected_mark": "🚧"
     }
   },
@@ -702,7 +750,7 @@
   },
   "OW-30": {
     "status": "partial",
-    "note": "One receiver resolves a gap and signed waves. Squared frequencies match within 0.026% at small gradients and miss by over 0.48% farther out. Derive the calibration and extend propagation beyond the prepared guide.",
+    "note": "Two receivers bound the common phase drift using three repeatable settings without calibrated angles. The short branches retain the 0.026% small-gradient test under the stated rate errors. The guide ends disrupt later predictions. Derive the calibration and extend the wave beyond the prepared guide.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/REVIEW.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/README.md",
@@ -710,12 +758,19 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/wave.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/test_wave.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/world/views.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/free_phase.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/free_phase.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/test_free_phase.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/cross_pitch.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/cross_pitch.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/cross_pitch.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/test_cross_pitch.py"
     ],
     "row_review": {
-      "reading": "Squared frequencies agree within 0.026% at small gradients.",
-      "limit": "Derive the calibration and test beyond the guide.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/REVIEW.md",
+      "reading": "Two receivers bound frequency drift without knowing the launch angles.",
+      "limit": "Extend the short wave test beyond the guide.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/free_phase.md",
       "expected_mark": "⚠️",
       "ldc_experiment": {
         "label": "LDC gap",

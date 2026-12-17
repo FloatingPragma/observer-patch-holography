@@ -1,5 +1,7 @@
 # Which record changes the sign at the neutral centre?
 
+[Start with zero mean charge at every holder](UNIFORM.md) · [Delayed end test](../baryons/END_WATCH.md)
+
 **OW-14 · 2a with a separate 2b ruler.** On one fully occupied v5
 release, the central holder 1557804352 reads mean charge **+0.008564 e**
 on a neutral nine, with negative first and second shells. Copying just

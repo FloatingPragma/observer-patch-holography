@@ -1,31 +1,31 @@
-# OW-04 · Local repository and packet checks
+# Replay without the slice
 
-17 December 2026. Repository checks on the ten-assessment revision in [source inputs](SOURCE_INPUTS.json). Packet checks used CPython 3.12.6 in a fresh temporary directory with isolated imports. They apply to this retrospective packet.
+With standard Python 3.10 or later, start in `openwave/4/v5/`.
 
-```text
-$ python -m model evaluate --check
-evaluation files are current
+~~~sh
+python3 -I -B verify_manifest.py
+python3 -I -B headline.py
+python3 -I -B test_headline.py
+~~~
 
-$ python tools/check_private_links.py
-private links: 0 file(s)
+The first command verifies the [inventory](MANIFEST.sha256) in place.
+Only maintainers intentionally renewing a draft use `--write`.
+The [headline](headline.py) makes no writes. It reads the two bounded
+extracts, uses the supplied isolation index, follows the unique eligible
+neighbour, checks the reverse registration and computes the two-order
+predictions from the first two counts. No large data, downloads or Lean
+installation are needed.
 
-$ python tools/check_docs_policy.py
-docs policy OK: 21 files, 0 known violation(s) exempted
+Expect 352 pairs and 704 successful comparisons. All 352 once-copied
+controls miss the free prediction at 257. [Recorded output](RECEIPT.json)
+includes the largest error and allowance. An input digest failure, lost
+exit barrier, wrong charge or incompatible reading must stop verification.
+[Six tests](test_headline.py) exercise the replay and counterexamples on
+separate copies, including deterministic exchanges and substituted counts.
 
-$ python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v5/openwave
-.............................................................            [100%]
-61 passed in 30.60s
-
-$ python -I -B headline.py
-Two byte-identical runs. Standard output SHA-256 matches RECEIPT.json.
-7f8392bdabee72237300786a6519019dcf4c33246676144ffc7e797f43de8625
-
-$ python -I -B test_headline.py
-....
-----------------------------------------------------------------------
-Ran 4 tests in 4.121s
-
-OK
-```
-
-Run `python -I -B verify_manifest.py` beside the replay to check the final file set. Recheck the exact outgoing version before filing.
+[Source](PIN.md) · [Run the full registration checks](DATA.md#verification)
+· [Check the formal inequalities](METHOD_NOTE.md) · [Selection audit](REVIEW.md).
+The research commands run at the pinned repository root. Rerunning
+the excluded-start census requires the external two-ring extract.
+An offline pass confirms the retained components. The independent
+selection check supplies the claim about completeness of that screen.

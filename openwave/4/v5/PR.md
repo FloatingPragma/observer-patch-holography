@@ -1,81 +1,25 @@
-# OW-04 · Can a released excitation still be identified?
+# M10.4 · A charge signal that survives free evolution
 
-**HOLD · Reciprocal Seam v5 · Local Partial · Expected ⚠️.** Scoped
-persistence is proved on the specified preparation. No full credit,
-filing or change of pin is requested. [Independent scientific review](https://github.com/FloatingPragma/observer-patch-holography/blob/d3023afd6ac0c7599c79e24c0ef73ad638041bdd/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/REVIEW.md)
-· [Proposed cell](CELL.md) · [Replay](DATA.md) · [Checklist](CHECKLIST.md)
-· [Illustrated comparison](https://floatingpragma.ai/experiments/reciprocal-seam-v5-openwave-04.html)
+**HOLD · Reciprocal Seam v5 · Demonstrated on 352 complete pairs · Expected ✅ on this scope.** This is a local assessment. No credit, submission or pin change is requested.
 
-The [dynamic criterion](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#L105) asks whether “the particle
-state persists in free evolution”. Our test asks if the two observers
-who receive a distinguishable colour excitation can recover it at
-**every** later free stop, even while its location changes. A second
-comparison can distinguish coherent motion from repeatedly tossing a
-fair coin. The preparation, repeated exposure and terminal access are
-supplied. The [standing decision](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md)
-leaves independent selection of the decisive ingredients to be shown.
+[Replay in Holographic World](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge) · [Illustrated explanation](https://floatingpragma.ai/experiments/reciprocal-seam-v5-openwave-04.html#paired-charge) · [Independent research review](REVIEW.md) · [Filing checks](CHECKLIST.md)
 
-## Which excitation reached the observers?
+## What survives
 
-The [v5 Level 202 extract](data/panel.json) fixes a shared route in the
-[seven receivers' reconstruction](https://github.com/FloatingPragma/observer-patch-holography/blob/d3023afd6ac0c7599c79e24c0ef73ad638041bdd/model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/README.md).
-Add 1597150000 to these addresses. Observer 0 is C at 1118. The two
-terminal holders F at 1117 and A at 1119 are distinguishable by their
-records even though their first projected positions coincide. T at 1115
-sends a colour to H at 1114. Before forwarding to F, H records its
-incoming load at the encounter with X at 1161. This early record matters.
+The [test](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#L105) asks whether “the particle state persists in free evolution”. Here the particle signal is a localized, coherent exchange between two homes with different charges. The first home can distinguish the free signal from an exchange with the same two charges whose order was recorded just once. The distinction survives arbitrarily long waits counted by that home's own encounters.
 
-On fresh copies with the same 22 initial labels, the 23 primary
-comparisons give doubles at C and H and positive singles at F and A
-on 459/16384 of all attempts. The [primary replay](https://github.com/FloatingPragma/observer-patch-holography/blob/d3023afd6ac0c7599c79e24c0ef73ad638041bdd/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/custody.py)
-keeps every failure. H reaching X single identifies the original on
-438/16384 = **219/8192** of starts. The 21 other apparent successes
-are replacements from X. Even final labels can agree after a change
-of launch colour. Shot zero contains the original handoff. Its
-appointment codes 9 and 4 give no sibling readout or subsequent free run.
+For example, home 1510228861 starts at −3 in thirds and 1510228858 at zero. Prepare fresh copies, release both homes and ask the first for its charge after a chosen number of visits. At visit 257 it changes on about 76.67% of uninterrupted trials and 49.97% with a single ignored record after visit one. Each group of trials stops once.
 
-## Release and proof
+Seven receivers locate every first home in four reconstructions of the settled Level 202 records. Local terminal loads pick the single eligible neighbour. Opening positions and charge alone leave 19 ambiguous cases. Every other enrolled exit ends double. These are the complete eligible components under [v5 release](https://github.com/FloatingPragma/observer-patch-holography/blob/0499dbd8718a269f3dd5be2ab4c5ea8c370d62e6/model/candidate_laws/reciprocal_seam_v5/SPEC.md#release-and-detection). We supply activation, fixed exterior, repetitions and the terminal meter. After activation every eligible encounter runs freely.
 
-On new copies selected **before** release, F and A are the whole
-eligible connected component. Their only other enrolled neighbours,
-H and C, end double. The remaining gateways abstain.
-With one colour 1 at F and colour 2 at A, all charges agree,
-so the link stays fixed. On the two orders 12 and 21 the
-[free interaction](https://github.com/FloatingPragma/observer-patch-holography/blob/d3023afd6ac0c7599c79e24c0ef73ad638041bdd/model/candidate_laws/reciprocal_seam_v5/SPEC.md#release-and-detection) has stay amplitude
-$(1-i)/2$ and exchange amplitude $(1+i)/2$. Its square exchanges the
-orders and its fourth power restores them. On independent copies at
-any count $n$ of shared visits exactly one end reads the original tag.
-A reads it with probabilities 0, ½, 1, ½ repeated. An absent tag with
-the same charge fails the search. A fixed tag or classical coin fails
-the motion comparison.
+## Why the contrast must recur
 
-At an odd stop, compare one more visit with and without a prior order
-record. Count each label pair on all starts, assigning failed preparations
-zero weight. The score $|P_{21}-P_{12}|-P_{11}-P_{22}$ equals 219/8192.
-An unread position record leaves the earlier sharp probabilities intact
-and gives zero on this test. For any separable input to the calibrated
-last operation the score is nonpositive. [Derivation and formal steps](METHOD_NOTE.md)
-· [Premises and errors](PREMISES.md) · [All recorded rates](data/custody.json)
+The two orders close under exchange, including the change of link when the charge changes. For a charge difference $q$ in thirds, put $g=\pi/4$, $d=q^2/216$ and $r^2=g^2+d^2$. Removing a common phase leaves a two-order generator with square $r^2 I$. Its reversal rate at visit $n$ is $p_n=(g/r)^2(1-\cos(2nr))/2$. A copy at one gives $p_1+(1-2p_1)p_n$ at $n+1$. The [calculation](METHOD_NOTE.md) and [premises](PREMISES.md) show how the measured charges and first rates meet the [finite theorem](https://github.com/FloatingPragma/observer-patch-holography/blob/0499dbd8718a269f3dd5be2ab4c5ea8c370d62e6/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PairWindow.lean#L65). At least one stop in **every two successive visits** separates the free rate by more than 34 percentage points from the copied arm. The same bound holds for any mixture of the orders just before the last encounter. A deterministic swap would fail this test.
 
-## Where the proof stops
+The first two rates predict visits 103 and 257 on all 352 pairs. **704 of 704** agree within the propagated sampling allowance. At visit 257 copying defeats all 352 forecasts. The starts are archived observations. Later counts are earlier simulations of fresh continuations on these starts. The reuse is retrospective and checks a calculation on this law. [Data and checks](DATA.md) · [Run the bounded check](CHECKS.md)
 
-A separate [test of all 678 directed paths](https://github.com/FloatingPragma/observer-patch-holography/blob/d3023afd6ac0c7599c79e24c0ef73ad638041bdd/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/RETURNS.md) on the
-central panel finds certain recovery at the launch address after twelve
-periods on every four-home path. On each five-home path the probability
-of return at that stop is 176069/2097152 (about 8.4%).
-Returning to one address is a stronger test than retaining identity.
-This result establishes neither binding nor survival under arbitrary
-outside interactions. The release was chosen retrospectively. Establish
-a selection rule independent of the persistence result and show who
-can initiate the release and read the terminal comparison.
+## Scope and selection
 
-From the repository root run the three offline checks.
+The [earlier spectroscopy](https://github.com/FloatingPragma/observer-patch-holography/blob/0499dbd8718a269f3dd5be2ab4c5ea8c370d62e6/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_SITES.md) required a single link to resolve its frequency. We reuse every pair it selected. The screen uses no later counts. Of 1,302,367 directed starts, 1,302,001 admit another exit, one lacks a witness and 13 of the remaining 365 repeat a pair. The excluded starts say nothing about a survival fraction. No conclusion here requires autonomous ignition, three controllable launch directions, a binding energy or survival with a mobile exterior.
 
-~~~sh
-python3 -I -B openwave/4/v5/verify_manifest.py
-python3 -I -B openwave/4/v5/headline.py
-python3 -I -B openwave/4/v5/test_headline.py
-~~~
-
-[Evidence revision](PIN.md) · [Execution receipt](RECEIPT.json) ·
-[Review and remaining gates](REVIEW.md)
+[OpenWave's finite example](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#L167) and the [M10 choice test](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/openwave/xperiments/m10_oph/research/findings/m10_4_maintainer_review.md#5-the-two-decisions) motivate this scope. The spectroscopy selection predates this analysis. Its timing relative to the original draws is unverified. The [maintainer's answer](https://github.com/openwave-labs/openwave/issues/783#issuecomment-7554634690) permits an observer record and checked implication. [Interval Echo's mark](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#L394) remains in place. [Evidence pin](PIN.md) · [Proposed cell](CELL.md)

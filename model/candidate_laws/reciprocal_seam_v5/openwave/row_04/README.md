@@ -1,11 +1,26 @@
-# Which positive stock reached the first neighbour of observer 0?
+# Which signal persists after release?
+
+**OW-04 · Demonstrated on 352 closed charge pairs · Expected ✅ on
+that scope · HOLD.** [Two-visit test and proof](PAIR_WINDOW.md) ·
+[Independent review](PAIR_REVIEW.md) ·
+[Play the charge experiment](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge)
+
+The first detector can still distinguish free evolution from a single
+unread copy after any wait. The later reports come from simulated
+continuations. Release begins on archived terminal readings.
+
+[Compare both local clocks](PAIR_AGE.md) ·
+[Three directions with surrounding contacts](FIELD_PREFIX.md) ·
+[Which directions depend on the map?](FIELD_PLANES.md) ·
 
 [Field trial on twelve complete paths](FIELD.md) ·
 [Play the third observer comparison](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=third-observer) ·
 [Three directions at observer 0](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=three-directions)
 
-The earlier preparation below tests colour. The new releases follow
+The [earlier packet](colour_submission/README.md) tests colour. The new releases follow
 one localized difference of charge in the reconstructed World field.
+
+## Which positive stock reached the first neighbour of observer 0?
 
 **One early load report rejects a replacement.** On a Level 202 v5 route,
 the terminal charge pattern alone would accept a different source on

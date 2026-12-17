@@ -1,5 +1,7 @@
 # OpenWave measurements inside the v5 holographic world
 
+[One more exterior bit](fork_capacity.md) changes the capacity required on the same five-home experiment. The restricted primary count cannot account for every later record at unchanged area.
+
 **Which world?** The 3+1D field under study is the one observers
 reconstruct holographically from their records on the settled sphere.
 The [Collider's Holographic world](https://ldc.floatingpragma.ai/v5/?mode=world)

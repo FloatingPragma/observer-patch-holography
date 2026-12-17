@@ -6,7 +6,7 @@
 [Copy the position after every turn](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=third-observer&launch=copied) ·
 [Original review](REVIEW.md)
 
-**OW-04 · Local Partial · Expected ⚠️ · HOLD.** A localized difference
+**OW-04 longer paths · Local Partial · Expected ⚠️ · HOLD.** A localized difference
 in charge persists in the reconstructed field under the specified
 release. Two detectors can predict the later signal at a third.
 The same finite model distinguishes free evolution from a succession
@@ -121,9 +121,10 @@ preparations at every finite stop. The proof uses a single charge
 contrast on a common background and the recorded restrictions on
 neighbouring contacts. The experiment establishes no preferred size
 of a freely moving body, lifetime beyond this domain, autonomous
-release or Standard Model identity. The earlier [held submission](../../../../../openwave/4/v5/PR.md)
-concerns a different preparation. This extension remains with the
-research until independent packet review.
+release or Standard Model identity. The [scoped row result](PAIR_WINDOW.md)
+uses the separate spectroscopic pairs. The twelve longer paths keep
+their own assessment. See also the [fifth visit with all preceding
+contacts](FIELD_PREFIX.md) and the [projection controls](FIELD_PLANES.md).
 
 ## Check the player against the research code
 

@@ -1,366 +1,197 @@
-"""Bounded OW-04 replay for Reciprocal Seam v5. Python 3.10+, standard library."""
+"""OW-04. Archived v5 starts, simulated first-end counts, supplied free release.
+
+This bounded replay takes the full-stream uniqueness index as an input. It
+identifies the partner by reciprocal records, without assuming a unique point.
+"""
 
 import json
-from collections import Counter, defaultdict
-from fractions import Fraction
+from collections import Counter
+from fractions import Fraction as Q
 from hashlib import sha256
-from itertools import pairwise, permutations
+from math import acos, cos, hypot, log, pi, sin, sqrt
 from pathlib import Path
-from struct import pack, unpack, unpack_from
+from struct import unpack, unpack_from
 
 DATA = Path(__file__).resolve().parent / "data"
-PIN = "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a"
+PINS = {
+    "pair_sites": "55b9ce8599cc34c2a89cbbc88426204fffd9e885ef3609e2a309433fb3992a66",
+    "pair_window": "c736124b4157a7a98bc7cf4aa495646983da15a7f4d09935fc83c6cde7679402",
+}
+MANIFEST = "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a"
+BANK = "ffd874575516b24d321ec003f1a6e6b0f547b99af1cd0967c54b0c90a7f79522"
 JOIN = "3a599b0734dccb36c7b883f4596f3f28225eeebbaa343ae7e8cdcb4375cf5387"
-C, A, F, H, T, X = (1597150000 + k for k in (1118, 1119, 1117, 1114, 1115, 1161))
-GUARD = (C, A, F, H)
-LOAD = (0, 1, 1, 1, 1, 1, 2)
-Q = (0, 1, 1, 1, 0, -3, -3)  # thirds
-SEED = 2026120202
-TOL = 3e-12
+N = 2**48
+EPS = sqrt(log(2 * 1760 / 0.001) / (2 * N)) + 1e-10
 
 
-def require(ok, message):
+def require(ok, reason):
     if not ok:
-        raise ValueError(message)
+        raise ValueError(reason)
 
 
-def addressed(domain, i, j):
-    return sha256(domain + b"\0" + pack("<4Q", SEED, 0, i, j)).digest()[0]
+def read(name):
+    raw = (DATA / (name + ".json")).read_bytes()
+    require(sha256(raw).hexdigest() == PINS[name], name + " digest")
+    doc = json.loads(raw)
+    require(doc["manifest"] == MANIFEST, "v5 run")
+    return doc
 
 
-def stock(load, k):
-    if load != 1:
-        return 3 * load
-    trial = 0
-    while (r := addressed(b"reciprocal-seam-electric-stock", k, trial)) == 255:
-        trial += 1
-    return 1 + r % 5
-
-
-def sharp(x, y, bit):
-    """One contact. Sum over any unused collar bit on sharp copies."""
-    if LOAD[x] == LOAD[y]:
-        return x, y
-    if abs(LOAD[x] - LOAD[y]) == 2:
-        return 5 - bit, 4 + bit
-    left = (LOAD[x] + LOAD[y]) // 2 + bit
-    return (x, y) if left == LOAD[x] else (y, x)
-
-
-def primary(panel, central, custody):
-    require(panel["manifest"] == PIN and panel["join_pin"] == JOIN, "extract source")
-    ranks, ballots, visits, links, initial, code = {}, {}, {}, {}, {}, {}
-    for key, rec in panel["homes"].items():
-        k = int(key)
-        row = bytes.fromhex(rec["row24"])
-        visits[k] = bytes.fromhex(rec["visits"])
-        initial[k] = stock(row[0], k)
-        require(initial[k] == visits[k][0], "initial stock")
-        code[k], ballots[k] = row[22], int.from_bytes(row[14:22], "little")
-        currents = unpack("8b", bytes.fromhex(rec["electric"]))
-        for s, j in enumerate(rec["neighbors"]):
-            depth = unpack_from("<H", row, 8 + 2 * s)[0]
-            require(
-                (depth == 0) == (row[4 + s] >> 4 == 3) == (currents[s] == -128),
-                "abstention",
-            )
-            ranks[k, j] = depth
-            links[k, j] = (visits[k][2 + s], visits[k][5 + s], currents[s])
-
-    versions = {}
-    for name, (_, raw) in panel["first"].items():
-        k, c, b, lag, reports = unpack("<IHHBH", bytes.fromhex(raw))
-        require(int(name) == k and (reports & 3) == LOAD[initial[k]], "joined load")
-        signs = [lag // 3**s % 3 - 1 for s in range(5)]
-        versions[name] = [
-            c,
-            *(c - d for d in signs[:3]),
-            b,
-            *(b - d for d in signs[3:]),
-        ]
-    require(versions == custody["first_versions"], "initial deliveries")
-
-    # Only earlier appointments at an incident home can affect a comparison.
-    pending, needed = [(k, 65536) for k in GUARD], set()
-    while pending:
-        k, before = pending.pop()
-        for j in panel["homes"][str(k)]["neighbors"]:
-            pair = min(k, j), max(k, j)
-            depth = ranks[k, j]
-            if 0 < depth < before and pair not in needed:
-                require(depth == ranks[j, k], "unmatched depth")
-                needed.add(pair)
-                pending.extend((i, depth) for i in pair)
-    require(set(initial) == {i for p in needed for i in p}, "predecessor closure")
-    require(
-        len(needed) == custody["contacts"] == 23
-        and len(initial) == custody["homes"] == 22,
-        "panel size",
-    )
-    order = sorted(
-        needed, key=lambda p: sorted(map(ballots.get, p), reverse=True), reverse=True
-    )
-    for k in initial:
-        local = [ranks[p] for p in order if k in p]
-        require(local == sorted(set(local)), "incident priority")
-    require([j for i, j in order if i == H] == [T, X, F], "arrival order")
-
-    word, currents = initial.copy(), []
-    for a, b in order:
-        if (a, b) == (H, X):
-            early = LOAD[word[H]]
-        odd = abs(LOAD[word[a]] - LOAD[word[b]]) == 1
-        domain = b"reciprocal-seam-v5-odd" if odd else b"reciprocal-seam-electric"
-        u, v = sharp(word[a], word[b], addressed(domain, a, b) & 1)
-        flux = Q[u] - Q[word[a]]
+def registrations(doc):
+    require(doc["join"] == JOIN and doc["ldc"] == BANK, "archive pins")
+    require(len(set(doc["panel"])) == 7, "receiver panel")
+    rows = {r[0]: r for r in doc["rows"]}
+    names = {r[1]: r[0] for r in rows.values()}
+    require(len(rows) == len(names) == len(doc["rows"]) == 1723, "register")
+    raw = {k: bytes.fromhex(r[3]) for k, r in rows.items()}
+    slots = {k: unpack_from("<3H", b, 8) for k, b in raw.items()}
+    for k, b in raw.items():
+        home, _, _, _, reports = unpack("<IHHBH", bytes.fromhex(rows[k][6]))
+        e = rows[k][4]
+        require(home == k and reports & 3 == b[0], "receiver opening")
+        for load, q in zip(b[:2], e[3:], strict=True):
+            require(load <= 2 and q in ({0}, {-3, 0, 1}, {-3})[load], "load/charge")
         require(
-            links[a, b] == (word[a], u, flux) and links[b, a] == (word[b], v, -flux),
-            "primary labels or flux",
+            all((x == -128) == (s == 0) for x, s in zip(e[:3], slots[k], strict=True)),
+            "ports",
         )
-        if (a, b) in ((H, T), (H, F)):
-            currents.append([a, b, flux])
-        word[a], word[b] = u, v
-    for p in ((H, T), (H, F), (F, A), (C, A)):
-        require(
-            p in needed
-            and (ranks[p], links[p][2]) == (central[p]["depth"], central[p]["flux"]),
-            "central contact",
+        require(sum(x for x in e[:3] if x != -128) == e[4] - e[3], "current")
+
+    def neighbours(k):
+        for j, s in enumerate(slots[k]):
+            if not s:
+                continue
+            h = names[rows[k][2][j]]
+            t = rows[h][2].index(rows[k][1])
+            require(slots[h][t] == s and rows[h][4][t] == -rows[k][4][j], "link")
+            code = raw[k][4 + j] & 15
+            require(raw[h][4 + t] & 15 == 4 * (code & 3) + (code >> 2), "matched loads")
+            yield h, code
+
+    cases, walls = [], []
+    aliases = both = 0
+    for a, listed in doc["homes"]:
+        require(rows[a][7] >= 0 and rows[a][4][:3] == [0, 0, 0], "first end")
+        left = dict(neighbours(a))
+        require(len(left) == 3 and all(x & 3 == 1 for x in left.values()), "openings")
+        peers = [h for h in left if raw[h][1] != 2]
+        require(peers == [listed], "unique partner")
+        b = peers[0]
+        right = dict(neighbours(b))
+        require(raw[a][1] == raw[b][1] == 1, "both single")
+        require([h for h in right if raw[h][1] != 2] == [a], "closed component")
+        walls.extend(h for h in (*left, *right) if h not in (a, b))
+        qa, qb = rows[a][4][4], rows[b][4][4]
+        require(qa != qb, "charge detector blind")
+        cases.append([a, b, qa, qb])
+        both += rows[b][7] >= 0
+        aliases += sum(
+            h != b
+            and left[h] == left[b]
+            and rows[h][4][4] == qb
+            and rows[h][6][8:] == rows[b][6][8:]
+            for h in left
         )
-    for k, peers in ((F, {A, H}), (A, {C, F})):
-        require(
-            {j for (i, j), d in ranks.items() if i == k and d} == peers,
-            "extra enrolled contact",
-        )
-    guard = [word[k] for k in GUARD]
     require(
-        guard == [visits[k][1] for k in GUARD] == [6, 2, 1, 6] and links[F, A][2] == 0,
-        "sharp guard",
-    )
-    receipt = {
-        "currents": currents,
-        "guard_C_A_F_H": guard,
-        "early": early,
-        "appointment_F_A": [code[F], code[A]],
-    }
-    require(receipt == custody["shot_zero"] and early == 1, "shot zero")
-    return initial, order, receipt
-
-
-def fresh(initial, order, tag):
-    """All equally weighted effective bits, including the unused bit at equal loads."""
-    word = dict(initial)
-    word[T] = tag
-    idx = {k: i for i, k in enumerate(word)}
-    # The origin index audits substitutions. It never enters the observer's guard.
-    states = {(tuple(word.values()), None, None, idx[T]): 1}
-    for a, b in order:
-        i, j = idx[a], idx[b]
-        nxt = Counter()
-        for (w, early, link, origin), weight in states.items():
-            if (a, b) == (H, X):
-                early = LOAD[w[i]]
-            for bit in (0, 1):
-                u, v = sharp(w[i], w[j], bit)
-                z = list(w)
-                z[i], z[j] = u, v
-                fa = Q[u] - Q[w[i]] if (a, b) == (F, A) else link
-                # A positive single is never consumed by double-vacancy repair.
-                pos = origin
-                if origin in (i, j) and u != w[i]:
-                    pos = j if origin == i else i
-                nxt[tuple(z), early, fa, pos] += weight
-        states = nxt
-    den = 2 ** len(order)
-    require(sum(states.values()) == den, "unaccounted attempts")
-    out = Counter()
-    for (w, early, link, origin), weight in states.items():
-        c, a, f, h = (w[idx[k]] for k in GUARD)
-        if c == h == 6 and Q[a] == Q[f] == 1:
-            require(link == 0, "FA link at release")
-            require((origin == idx[F]) == (early == 1), "source of accepted tag")
-            out[early, f, a] += weight
-    return [[*key, str(Fraction(n, den))] for key, n in sorted(out.items())]
-
-
-def evolve(order, start, rounds, size=None):
-    """One distinct colour on equal-charge stock. Gaussian integers / common denominator."""
-    if size is None:
-        size = len(order) + 1
-    z = [(int(i == start), 0) for i in range(size)]
-    den = 1
-    for n in range(rounds + 1):
-        squares = [x * x + y * y for x, y in z]
-        require(sum(squares) == den**2, "one-tag norm")
-        yield z, den, [Fraction(t, den**2) for t in squares]
-        if n == rounds:
-            break
-        for i in order:
-            x, y = z[i]
-            u, v = z[i + 1]
-            # Keep the symmetric amplitude, rotate the antisymmetric one by -i.
-            z = [(2 * r, 2 * s) for r, s in z]
-            z[i] = (x + u + y - v, y + v - x + u)
-            z[i + 1] = (x + u - y + v, y + v + x - u)
-            den *= 2
-
-
-def witness(p11, p12, p21, p22):
-    return abs(p21 - p12) - p11 - p22
-
-
-def release(custody, success):
-    cols = [list(evolve([0], i, 4)) for i in (0, 1)]
-    for i, col in enumerate(cols):
-        for n in (2, 4):
-            z, den, _ = col[n]
-            require(z[i ^ (n == 2)] == (den, 0), "two visits swap, four restore")
-    cycle = [row[2][1] for row in cols[0][:4]]
-    require(cycle == [0, Fraction(1, 2), 1, Fraction(1, 2)], "FA cycle")
-    samples = custody["release"]
-    require(
-        [n for n, _ in samples] == [*range(9), 37, 1024, 1025, 1026], "terminal stops"
+        len(cases) == 352 and len({k for r in cases for k in r[:2]}) == 704, "pairs"
     )
     require(
-        all(abs(p - float(cycle[n % 4])) <= TOL for n, p in samples),
-        "terminal probabilities",
+        (len(walls), len(set(walls)), both, aliases) == (1021, 1019, 156, 19),
+        "controls",
     )
-    witnesses = []
-    for n in (1, 3):  # both odd residues; n+1 is one further free visit
-        ((x, y), (u, v)), den, prior = cols[0][n]
-        final = cols[0][n + 1][2]
-        signed = final[1] - final[0]
-        require(signed == Fraction(2 * (x * v - y * u), den**2), "coherence sign")
-        copied = [sum(prior[i] * cols[i][1][2][j] for i in (0, 1)) for j in (0, 1)]
-        # Both arms have zero 11 and 22 rates, so |P21-P12| is the witness.
-        require(
-            abs(signed) == 1 and copied == [Fraction(1, 2)] * 2, "copied order control"
-        )
-        require(
-            witness(0, *final, 0) == 1 and witness(0, *copied, 0) == 0, "pair witness"
-        )
-        witnesses.append(str(success * signed))
+    return cases
+
+
+def margin(q):
+    """Rational bounds for the exact gate. delta=2r-pi/2=2d²/(r+g)."""
+    g, h = Q(314159, 400000), Q(314160, 400000)
+    s = Q(q * q, 216) ** 2
+    lo, hi = 2 * s / (2 * h + s / (2 * g)), s / g
+    # c=-sin(delta), delta-delta³/6 <= sin(delta) <= delta.
+    amin, amax = g * g / (g * g + s), h * h / (h * h + s)
+    require(0 < lo <= hi < Q(8, 1000) and Q(99, 100) < amin <= amax <= 1, "split")
+    require(
+        amin * (1 + lo - hi**3 / 6) > Q(998, 1000) and amax * (1 + hi) < Q(1002, 1000),
+        "copy",
+    )
+    # x²+y²-2cxy=1-c² for consecutive cosines forces max(|x|,|y|)>.7.
+    t, c = Q(7, 10), Q(8, 1000)
+    require(2 * t * t * (1 + c) < 1 - c * c, "cosine invariant")
+    near, far = (1 - t) / 2, Q(99, 100) * (1 + t) / 2
+    require(min(Q(499, 1000) - near, far - Q(501, 1000)) > Q(34, 100), "two-visit gap")
+
+
+def native(q):
+    """Iterate the two orders, dropping the common phase exp(-i(g+d))."""
+    margin(q)
+    g, d = pi / 4, q * q / 216
+    r = hypot(g, d)
+    u, v = cos(r) + 1j * d * sin(r) / r, 1j * g * sin(r) / r
+    a, b, p = 1, 0, [0]
+    for _ in range(257):
+        a, b = u * a + v * b, v * a + u.conjugate() * b
+        require(abs(abs(a) ** 2 + abs(b) ** 2 - 1) < 1e-12, "order probability")
+        p.append(abs(b) ** 2)
+    return [p[1], p[2], p[103], p[257], (1 - p[1]) * p[256] + p[1] * (1 - p[256])]
+
+
+def forecast(p, y):
+    """Only two first-end frequencies enter. Bound the full early error box."""
+    require(abs(p - 0.5) + EPS < 0.001, "first visit")
+    c = y / (2 * p) - 1
+    lo, hi = (y - EPS) / (2 * (p + EPS)) - 1, (y + EPS) / (2 * (p - EPS)) - 1
+    require(-0.008 < lo <= c <= hi < 0.008, "second visit")
+    amin, amax = 2 * (p - EPS) / (1 - lo), 2 * (p + EPS) / (1 - hi)
+    require(0.99 < amin <= 1, "amplitude")
+    a, w = 2 * p / (1 - c), acos(c)
+    da, dw = max(a - amin, amax - a), max(w - acos(hi), acos(lo) - w)
+    return [
+        (a * sin(n * w / 2) ** 2, da + n * dw / 2 + EPS + 1e-10) for n in (103, 257)
+    ]
+
+
+def compare(cases, doc):
+    require(doc["trials"] == N and doc["source"] == BANK, "shot bank")
+    exact = {q: native(q) for q in (1, 3, 4)}
+    counts = Counter()
+    error = allowance = law = 0
+    gap = wrong = 1
+    for case, row in zip(cases, doc["samples"], strict=True):
+        require(case == row[:4], "matched appointments")
+        require(all(type(h) is int and 0 <= h <= N for h in row[4:]), "counts")
+        rates = [h / N for h in row[4:]]
+        p, y, short, long, copied = rates
+        predictions = forecast(p, y)
+        for observed, (pred, radius) in zip((short, long), predictions, strict=True):
+            require(abs(observed - pred) < radius, "held forecast")
+            error, allowance = max(error, abs(observed - pred)), max(allowance, radius)
+        require(abs(copied - predictions[1][0]) > predictions[1][1], "copied control")
+        gap = min(gap, abs(long - copied))
+        q = abs(case[2] - case[3])
+        counts[q] += 1
+        law = max(law, *(abs(x - z) for x, z in zip(rates, exact[q], strict=True)))
+        wrong = min(wrong, *(abs(y - v[1]) for j, v in exact.items() if j != q))
+    require(
+        counts == {1: 146, 3: 60, 4: 146} and law < EPS < wrong / 2, "native controls"
+    )
     return {
-        "tag_at_A": list(map(str, cycle)),
-        "signed_odd_1_3_all_starts": witnesses,
-        "copied_witness": "0",
-        "sign_error_strictly_below": str(success / 4),
-    }
-
-
-def routes(central):
-    """Directed simple routes in the enrolled component containing observer 0."""
-    adj = defaultdict(set)
-    for (a, b), rec in central.items():
-        if rec["depth"] > 0:
-            adj[a].add(b)
-            adj[b].add(a)
-    reached, pending = set(), [C]
-    while pending:
-        i = pending.pop()
-        if i not in reached:
-            reached.add(i)
-            pending.extend(adj[i] - reached)
-    require(len(reached) == 15, "central component")
-    stack = [(i,) for i in reached]
-    while stack:
-        path = stack.pop()
-        for j in adj[path[-1]].difference(path):
-            route = (*path, j)
-            stack.append(route)
-            depths = [central[tuple(sorted(pair))]["depth"] for pair in pairwise(route)]
-            yield sorted(range(len(depths)), key=depths.__getitem__)
-
-
-def endpoint(sequence, start, finish):
-    _, (_, _, p) = evolve(sequence, start, 1, size=4)
-    return p[finish]
-
-
-def guides(central, checks):
-    census = defaultdict(Counter)
-    for order in routes(central):
-        n = len(order) + 1
-        *_, (_, _, probs) = evolve(order, 0, 12)
-        census[str(n)][str(probs[0])] += 1
-    require(
-        checks["manifest"] == PIN and census == checks["end_return_per_length"],
-        "all-length census",
-    )
-    require(
-        census["4"] == {"1": 62} and census["5"] == {"176069/2097152": 82},
-        "length control",
-    )
-    table, floor = [], Fraction(1)
-    for order in permutations(range(3)):
-        for start in range(4):
-            home, gaps = [], []
-            for z, den, p in evolve(order, start, 12):
-                home.append(str(p[start]))
-                gaps.append(1 - sum(t * t for t in p))
-            # Unit norm and the exact amplitude imply identity on each basis vector.
-            require(z[start] == (den, 0), "12-period identity")
-            # After the first incident visit the two occupied branches have
-            # weight 1/2 each. Ignore the order record and continue the suffix.
-            first = next(i for i, e in enumerate(order) if start in (e, e + 1))
-            peer = 2 * order[first] + 1 - start
-            tail = (order * 12)[first + 1 :]
-            copied = sum(endpoint(tail, i, start) for i in (start, peer)) / 2
-            require(copied == Fraction(1, 2), "first split control")
-            floor = min(floor, min(max(i, j) for i, j in pairwise(gaps)))
-            table.append(["".join(map(str, order)), start, home, list(map(str, gaps))])
-    require(table == checks["order_start_homeprob_gap"], "four-home histories")
-    require(str(floor) == checks["least_two_stop_gap"] == "1/2", "two-stop bound")
-    reset = endpoint((0,) + ((0, 1, 2) * 12)[:-1], 0, 0)
-    require(reset < Fraction(999, 1000), "resetting the interrupted order")
-    return {
-        "first_split_copied_return": str(copied),
-        "example_012_reset_return": str(reset),
-        "four_routes": 62,
-        "order_start_cases": len(table),
-        "least_two_stop_gap": str(floor),
-        "example_012_start_0_home": table[0][2],
-        "five_site_end_return": next(iter(census["5"])),
-        "directed_routes": sum(c.total() for c in census.values()),
+        "pairs": len(cases),
+        "per_contrast": dict(counts),
+        "held": 2 * len(cases),
+        "copied_rejected": len(cases),
+        "opening_aliases_with_charge": 19,
+        "largest_error": round(error, 12),
+        "largest_allowance": round(allowance, 12),
+        "minimum_copy_gap": round(gap, 12),
+        "largest_law_error": round(law, 12),
+        "minimum_wrong_contrast_error_at_two": round(wrong, 12),
+        "per_rate_allowance": round(EPS, 12),
     }
 
 
 def replay():
-    manifest = (DATA / "manifest.json").read_bytes()
-    run = json.loads(manifest)
-    require(
-        sha256(manifest).hexdigest() == PIN and (run["seed"], run["shot"]) == (SEED, 0),
-        "manifest",
-    )
-    raw = (DATA / "central.json").read_bytes()
-    require(
-        sha256(raw).hexdigest()
-        == run["files"][run["run"] + "/catalogue/central.json"]["sha256"],
-        "central digest",
-    )
-    central = {tuple(r["owners"]): r for r in json.loads(raw)}
-    panel, custody, checks = (
-        json.loads((DATA / f"{key}.json").read_bytes())
-        for key in ("panel", "custody", "returns")
-    )
-    initial, order, shot = primary(panel, central, custody)
-    counts = {str(tag): fresh(initial, order, tag) for tag in (1, 3)}
-    require(counts == custody["fresh_by_launch_colour"], "fresh guard bins")
-    bad, good = (Fraction(row[-1]) for row in counts["1"])
-    require(
-        counts
-        == {str(t): [[0, 3, 2, "21/16384"], [1, t, 2, "219/8192"]] for t in (1, 3)},
-        "arrival control",
-    )
-    return {
-        "shot_zero": shot,
-        "fresh_by_launch_colour": counts,
-        "replacement_given_terminal": str(bad / (good + bad)),
-        "terminal_absent": str(1 - good - bad),
-        "true_arrival": str(good),
-        "release": release(custody, good),
-        "guides": guides(central, checks),
-    }
+    return compare(registrations(read("pair_sites")), read("pair_window"))
 
 
 if __name__ == "__main__":
-    print(json.dumps(replay(), indent=2, sort_keys=True))
+    print(json.dumps(replay(), sort_keys=True, separators=(",", ":")))

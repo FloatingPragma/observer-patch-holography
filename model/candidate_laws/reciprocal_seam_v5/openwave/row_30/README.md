@@ -1,5 +1,7 @@
 # OW-30 · Can one receiver read a massive matter wave?
 
+[Compare two wavelengths](cross_pitch.md) · [Remove the launch angle calibration](free_phase.md)
+
 [Specification](../../SPEC.md#release-and-detection) · [Seven-receiver reconstruction](../../research/holography/receivers/README.md) · [Preparation and decoder](wave.py) · [Raw probabilities](wave.json) · [Checks](test_wave.py) · [Independent review](REVIEW.md)
 
 **2a · Finite follow-up.** On each charged copy receiver 1597150790 asks one binary question. Is the negative charge here? A sharp local launch gives the gap. With moving launches the same receiver reads the signed spatial phase at count 2 and the temporal frequency separately at counts 4, 5, 7 and 8. A separate run asks for colour 2 among 1s, with no charge contrast, to calibrate the speed. Across the two backgrounds and twelve nonzero signed settings through $|k|=.1$, the squared frequency agrees with $\delta^2+c^2 k^2$ within **.026%**. At $|k|=.4$ it falls short by over **.48%**. Frequencies are half the relative rotation per three continuing writes.

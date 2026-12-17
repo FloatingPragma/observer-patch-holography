@@ -1,5 +1,7 @@
 # Three simultaneous signs on the v5 ten-home release
 
+[Test the six colours in two settings](COLOUR_GUARD.md) · [Delayed end test](../baryons/END_WATCH.md)
+
 [Independent review](REVIEW.md) · [Official holographic reconstruction](../world/README.md)
 
 **2a · A terminal prediction at any chosen age.** On four calibrated

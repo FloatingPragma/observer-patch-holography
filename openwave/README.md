@@ -41,13 +41,19 @@ copies. Each package keeps its own inputs, controls and limitations.
 
 | Draft PR | Local grade | Expected | Reading and first missing comparison |
 |---|---|---|---|
-| [4 · Colour persistence](4/v5/PR.md) | Partial | ⚠️ | A guarded colour remains recoverable at every free visit. Establish independent selection and access to the release. [Checks](4/v5/DATA.md) |
+| [4 · Coherent charge persistence](4/v5/PR.md) | Demonstrated | ✅ | Every two visits reveal interference on 352 complete pairs. Test a mobile exterior separately. [Checks](4/v5/DATA.md) · [Earlier colour packet](../model/candidate_laws/reciprocal_seam_v5/openwave/row_04/colour_submission/README.md) |
 | [13 · Three simultaneous signals](13/v5/PR.md) | Partial | ⚠️ | The prepared signals persist below the tested split threshold. Identify the constituents and physical breakup cost. [Checks](13/v5/DATA.md) |
 | [14 · Charge by radius](14/v5/PR.md) | Partial | ⚠️ | Seven receivers agree on a positive centre and two negative shells. The rim is positive and the mass ordering is open. [Checks](14/v5/DATA.md) |
 | [30 · Matter waves](30/v5/PR.md) | Partial | ⚠️ | One receiver resolves a short dispersive band. Extend the calibrated wave beyond the finite prepared guide. [Checks](30/v5/DATA.md) |
 
+Further tests in the [research directory](../model/candidate_laws/reciprocal_seam_v5/openwave/README.md#four-comparisons-inside-holographic-world)
+compare the two local clocks, test 31 possible colour divisions, start
+the neutral profile at zero mean and vary the wave reference. The
+negative rim uses a different preparation from the held row 14 packet.
+These follow-ups await separate package review.
+
 Of [31 v5 assessments](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md#openwave-empirical-criteria),
-four currently forecast partial credit and none full. Local partial
+one forecasts full credit on a limited domain and three forecast partial credit. Local partial
 findings on 09 and 12 rely on declared inputs and carry 🚧 forecasts.
 These replace no
 prior version or official entry. A receipt from a different candidate

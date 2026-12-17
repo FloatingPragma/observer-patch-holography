@@ -22,13 +22,34 @@ award marks under the [published tests](https://github.com/openwave-labs/openwav
 
 All 31 rows have assessments. [Particles and families](review/PARTICLES.md)
 and [fields and bound systems](review/FIELDS.md) cover the other 21.
-Six findings are locally Partial. The declared charge inputs keep 09
-and 12 at 🚧. The [four scoped packets](../../../../openwave/README.md)
-for 04, 13, 14 and 30 each have a ⚠️ forecast and remain on hold.
-No row is forecast full credit.
+OW-04 is Demonstrated on the 352 closed pairs. Five rows are locally
+Partial. The declared charge inputs keep 09 and 12 at 🚧. The
+[four scoped packets](../../../../openwave/README.md) remain on hold.
+The forecasts are ✅ for 04 on its stated scope and ⚠️ for 13, 14 and 30.
+
+## Four comparisons inside Holographic World
+
+* **04** · [The second holder](row_04/PAIR_AGE.md) can recover five
+  stopping ages using reversal rates from the first. One additional
+  comparison of durations rejects all the copied controls.
+* **13** · [Two terminal colour settings](row_13/COLOUR_GUARD.md)
+  test for independent fragments across all 31 divisions.
+* **14** · [Flat starting charges](row_14/UNIFORM.md) yield a positive
+  centre and negative outer shell. This launch differs from the
+  long-lived preparations in 13. Their conclusions cannot be combined.
+* **30** · [Two receivers](row_30/cross_pitch.md) test wave frequencies
+  against a common reference. [Repeated settings](row_30/free_phase.md)
+  suffice without a calibrated launch angle.
 
 ## Named World experiments
 
+* [Paired charge](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge)
+  tests [persistence](row_04/PAIR_WINDOW.md) and
+  [relative electric action](action/pair_spectrum.md) with one detector.
+  The [review](row_04/PAIR_REVIEW.md) checks why the sites were chosen.
+* [The fifth visit](row_04/FIELD_PREFIX.md) includes every eligible
+  contact that can affect the vacancy reading. [Changing coordinates](row_04/FIELD_PLANES.md)
+  tests how far the three-direction interpretation extends.
 * [The third observer](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=third-observer) follows a charge difference on
   [twelve fully resolved paths](row_04/FIELD.md). Compare an end
   detector with its neighbour or use each separately.
