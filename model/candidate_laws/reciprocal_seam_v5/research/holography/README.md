@@ -44,6 +44,17 @@ One home can compare [two recorded programmes](common/settled/raytensor/returnpa
 
 ## Measurements on the same registration
 
+**2a · Clocks, charged motion and inertia.** On prepared copies the observers can recover charge and load measurements at individual dates even when the clock samples a mixture of flight lengths. The [continuous comparison](singlet_clock/source_time/motion/simultaneous/README.md) keeps the material moving through each clock reset. The following tests separate the calibration of the clock from the interpretation of a particle.
+
+| What the observers ask | What the comparison establishes |
+|---|---|
+| Does each operation give the same duration? | [Two markers](common/settled/raytensor/markers/README.md) return the same phase on two programs while an electric clock distinguishes their durations. [Counting retries](common/settled/raytensor/elapsed/README.md) changes the inferred rate. |
+| Can the flight itself reveal a clock error? | [A returning charge](singlet_clock/source_time/README.md) reads the neutral preparation and a separate electric interval. [Changing a delay](singlet_clock/source_time/TICKS.md) exposes a calibration that predicts later ticks with the wrong rate. |
+| Does a frequency gap identify a mass? | [Charged recoil](common/settled/velocity/recoil/README.md) and [frequency scans](common/settled/velocity/recoil/gap/README.md) distinguish an effect of the prepared links. A constant phase per conserved charge cancels in the measured probabilities. |
+| Do both marks of a moving pair have one response? | [The bound packet](singlet_clock/dimer/README.md) is a result on a repeated line. The [finite response at zero gradient](singlet_clock/source_time/motion/LIMIT.md) depends on the mark, the field and the observation window. |
+
+**2b · Particle identification.** The [charge signal](singlet_clock/README.md) and the [joint arrival test](singlet_clock/dimer/PERSISTENCE.md) distinguish transport from persistence. A common species with independently measured spatial spin, exchange and a rest energy on the same preparation remains open.
+
 On [a route with a side detector](exchange_loop/README.md), two negative signals can pass one another. Observer 0 and the other end ask for joint returns. One extra reading keeps the sign of their interference fixed even when the four surrounding singles share a quantum reference. These are prepared releases. Identifying that sign with the statistics of a freely moving particle requires further observations.
 
 **2b · First receipts and prepared returns.** In a [local experiment at 15 stations](cycle/README.md), a sender's first changed return is timed in further visits to that sender. Of 105 reciprocal minimum delays, **29 determine the other 76** by triangle bounds. With six sites pinned, 16 integer placements give exactly the same local distances. The [reversible comparison](cycle/panel.py) connects any of these placements to the original four-coordinate lift on the whole overlap. Six sites agree directly and nine require explicit calibration. The two measurement protocols have different clocks. A display of travel distances needs the local calibration and the matched station names. The receipt geometry remains valid for the archive.
