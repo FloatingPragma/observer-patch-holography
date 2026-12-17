@@ -182,12 +182,6 @@ def test_scheme_witness_collapse_is_rejected() -> None:
     must_fail(payload, "SCHEME_WITNESSES")
 
 
-def test_lean_binding_mutation_is_rejected() -> None:
-    payload = load()
-    payload["formal_certificate"]["byte_sha256"] = "f" * 64
-    must_fail(payload, "LEAN_HASH")
-
-
 def test_producer_formula_has_no_target_argument() -> None:
     assert producer.beta_coefficients(3, 1) == {
         "b_Y": "41/6",

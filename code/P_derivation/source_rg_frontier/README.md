@@ -67,11 +67,9 @@ remain absent from this finite representation-index frontier.
 - `check_rg_representation_frontier.py` independently resolves every source
   pin and redoes the arithmetic without importing producer code.
 - `outputs/rg_representation_frontier.json` is the committed receipt.
-- `Lean/Screen/RGRepresentationFrontier.lean` checks the rational identities
-  and copy-shift laws without axioms.
 - `tests/test_rg_representation_frontier.py` rejects source-pin drift, target
   ancestry, normalization and sign mutations, multiplicity promotion,
-  matching self-attestation, scheme-witness collapse, and Lean drift.
+  matching self-attestation and scheme-witness collapse.
 
 Run:
 

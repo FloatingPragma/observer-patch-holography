@@ -19,7 +19,6 @@ HERE = Path(__file__).resolve().parent
 OUTPUT = HERE / "runtime/seam_maxwell_continuum_receipt.json"
 SOURCE = ROOT / "code/a5_fingerprint/runtime/seam_current_edge_prediction_receipt.json"
 SOURCE_SHA = "0b8f0f7573f556ef0f47158fe07eca002c5b35790231d1ef2b75518057d12915"
-LEAN = ROOT / "Lean/Screen/SeamMaxwellContinuum.lean"
 SCHEMA = "oph.seam_maxwell_continuum.v1"
 STATUS = "ANALYTIC_CONTINUUM_ON_SUPPLIED_DOMAIN__PHYSICAL_ATTACHMENT_OPEN"
 MOMENTA = [(0, 0, 0), (1, 0, 0), (1, 2, -2), (2, -1, 3),
@@ -103,7 +102,7 @@ def build() -> dict:
         "schema": SCHEMA, "status": STATUS,
         "source": {"path": SOURCE.relative_to(ROOT).as_posix(), "sha256": SOURCE_SHA},
         "implementation": {p.relative_to(ROOT).as_posix(): digest(p) for p in
-                           [Path(__file__).resolve(), HERE / "verify_seam_maxwell_continuum.py", LEAN]},
+                           [Path(__file__).resolve(), HERE / "verify_seam_maxwell_continuum.py"]},
         "universal_bounds": {
             "symbol": "0 <= |k|^2 - Lambda_a(k) <= a^2 |k|^4 / 20",
             "frequency": "0 <= |k| - sqrt(Lambda_a(k)) <= a^2 |k|^3 / 20",

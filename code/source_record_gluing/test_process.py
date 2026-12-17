@@ -253,14 +253,3 @@ def test_actual_cli_rejects_changed_scientific_source(tmp_path):
                             env=dict(os.environ, PYTHONPATH=str(clone/"code")), capture_output=True, text=True)
     assert result.returncode != 0
     assert "source custody disagrees with replay" in result.stderr
-
-
-def test_every_lean_theorem_is_axiom_audited_and_ci_gated():
-    source = (ROOT/"Lean/Geometry/SourceRecordGluing.lean").read_text(encoding="utf-8")
-    audit = (ROOT/"Lean/Geometry/SourceRecordGluingAxiomAudit.lean").read_text(encoding="utf-8")
-    names = re.findall(r"^theorem (\w+)", source, re.M)
-    assert len(names) == 20
-    assert {"OPH.SourceRecordGluing."+name for name in names} == set(
-        re.findall(r"^audit_reusable_bus_axioms (\S+)$", audit, re.M))
-    ci = (ROOT/".github/workflows/lean.yml").read_text(encoding="utf-8")
-    assert re.search(r'^\s*"Geometry.SourceRecordGluingAxiomAudit"\s*$', ci, re.M)

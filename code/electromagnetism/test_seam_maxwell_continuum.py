@@ -47,7 +47,7 @@ def test_false_green_receipts_fail(receipt, geometry, mutation):
     elif mutation == "changed_source":
         value["source"]["sha256"] = "0" * 64
     else:
-        value["implementation"].pop("Lean/Screen/SeamMaxwellContinuum.lean")
+        value["implementation"].pop("code/electromagnetism/verify_seam_maxwell_continuum.py")
     with pytest.raises(ValueError):
         verifier.verify(value, geometry=geometry)
 

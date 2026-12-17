@@ -5,7 +5,7 @@ import jet_action as a
 HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1];OUTPUT=HERE/'local_action_receipt.json'
 OWN=('jet_action.py','build_local_action.py','verify_local_action.py','test_local_action.py')
 PARENTS=('code/a5_closure/exterior_sm_completion.json','code/e9_kinetic/gauge_kinetic_invariant_forms.certificate.json',
- 'Lean/Screen/WeylYukawaConventions.lean','Lean/Screen/LocalGaugeJetAction.lean','paper/tex_fragments/LOCAL_SM_JET_ACTION.tex',
+ 'paper/tex_fragments/LOCAL_SM_JET_ACTION.tex',
  'code/particles/calibration/wz_upstream_completion/outputs/sm_eft_action_1.json')
 SCOPE={'conditional_local_classical_action':True,'three_families_declared':True,'fermions_anticommuting':True,'all_complex_Yukawa_entries_symbolic':True,
  'local_parameter_derivatives_retained':True,'same_action_variational_matter_current':True,'source_connection_selected':False,

@@ -24,7 +24,6 @@ REPO_ROOT = PACKAGE.parents[2]
 POLICY_PATH = PACKAGE / "data" / "source_rg_policy_v1.json"
 DEFAULT_OUTPUT = PACKAGE / "outputs" / "rg_representation_frontier.json"
 SCHEMA = "oph.rg_representation_frontier.v1"
-LEAN_PATH = REPO_ROOT / "Lean" / "Screen" / "RGRepresentationFrontier.lean"
 
 
 class FrontierError(ValueError):
@@ -475,7 +474,6 @@ def build_frontier() -> dict[str, Any]:
             "#638 source-to-FJ coordinate map",
         ],
     }
-    lean_raw = LEAN_PATH.read_bytes()
     payload: dict[str, Any] = {
         "schema": SCHEMA,
         "issue": 32,
@@ -491,19 +489,6 @@ def build_frontier() -> dict[str, Any]:
             **policy["imported_qft_premises"][0],
             "oph_native_one_loop_beta_theorem": False,
             "external_593_packet_consumed": False,
-        },
-        "formal_certificate": {
-            "path": LEAN_PATH.relative_to(REPO_ROOT).as_posix(),
-            "bytes": len(lean_raw),
-            "byte_sha256": hashlib.sha256(lean_raw).hexdigest(),
-            "theorems": [
-                "representation_indices",
-                "declared_three_one_evaluation",
-                "family_copy_shift",
-                "scalar_copy_shift",
-                "zero_gauge_index_direct_sum_invariance",
-            ],
-            "scope": "axiom-free rational arithmetic after the imported one-loop QFT functional; no physical multiplicity or matching selection",
         },
         "representation_indices": indices,
         "parametric_one_loop_law": parametric_law(),

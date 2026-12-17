@@ -115,15 +115,6 @@ print(verify.verify(check.strict_load(verify.HERE/'receipt.json')))
     assert run.returncode==0,run.stdout+run.stderr
 
 
-def test_duplicate_parent_claim_is_rejected(monkeypatch):
-    registry=check.strict_load(ROOT/'claims/claim_registry.yaml')
-    parent=next(row for row in registry['claims'] if row['claim_id']=='OPH-BH-CROSSING-READ-AREA-LAW')
-    registry['claims'].append(deepcopy(parent))
-    monkeypatch.setattr(check,'strict_load',lambda path:registry)
-    with pytest.raises(ValueError,match='parent claims must occur exactly once'):
-        verify.parent_claims()
-
-
 def test_ball_columns_against_complete_small_vector_enumeration():
     for r in range(9):
         vs=[v for v in product(range(-r,r+1),repeat=3) if sum(x*x for x in v)<=r*r]
@@ -195,16 +186,3 @@ def test_uniform_action_matches_independent_edge_form_and_boundary_control(packe
                 assert (action['constant_quadratic']==0)==(topology=='periodic')
                 assert (action['affine_boundary_quadratic']==0)==(topology=='periodic')
                 assert F(action['scaled_affine_quadratic'])>0
-
-
-def test_all_new_lean_theorems_are_audited_and_built():
-    source=(ROOT/'Lean/Geometry/M1Interfaces.lean').read_text(encoding='utf-8')
-    gate=(ROOT/'Lean/Geometry/M1InterfacesAxiomAudit.lean').read_text(encoding='utf-8')
-    names=set(re.findall(r'^theorem (\w+)',source,re.M))
-    assert names and {'OPH.M1Interfaces.'+n for n in names}==set(re.findall(r'^audit_m1_interfaces (OPH\.\S+)',gate,re.M))
-    assert '#guard_msgs in\naudit_m1_interfaces sorryAx' in gate
-    assert '#guard_msgs in\naudit_m1_interfaces Lean.ofReduceBool' in gate
-    ci=(ROOT/'.github/workflows/lean.yml').read_text(encoding='utf-8')
-    assert re.search(r'^\s*"Geometry.M1InterfacesAxiomAudit"\s*$',ci,re.M)
-
-

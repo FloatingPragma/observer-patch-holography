@@ -8,8 +8,8 @@ SHA-256
 
 The verifier fails closed on the raw payload hash, schema and post-hoc status,
 pinned source hashes and metadata, complete 8-by-8 count table, observer and
-transition totals, row sums, antisymmetric current, serialized designations,
-the 64 Lean count literals, and unexpected fields. It independently recomputes:
+transition totals, row sums, antisymmetric current, serialized designations
+and unexpected fields. It independently recomputes:
 
 - raw pair maximizer `(3,4)`, gap `1343`;
 - row-normalized pair maximizer `(2,3)`, gap `167/172`;

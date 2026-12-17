@@ -15,7 +15,7 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
 OUTPUT=HERE/"runtime"/"protected_memory_receipt.json"
 SOURCES=("protected_memory.py","verify_protected_memory.py","test_protected_memory.py")
-PARENTS=("Lean/Thermodynamics/GreenKubo.lean","Lean/Thermodynamics/FiniteConditionalRepair.lean",
+PARENTS=("Lean/Thermodynamics/FiniteConditionalRepair.lean",
          "code/thermodynamics/common_reference_obstruction/verify_common_reference_obstruction.py",
          "paper/tex_fragments/PROTECTED_RECORD_MEMORY.tex")
 

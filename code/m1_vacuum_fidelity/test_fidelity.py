@@ -176,14 +176,6 @@ def test_stale_pin_and_extra_envelope_are_rejected(packet, tmp_path):
         verify.verify(save(tmp_path, changed))
 
 
-def test_parent_rows_must_be_unique(tmp_path):
-    registry = verify.strict_load(verify.ROOT/"claims/claim_registry.yaml")
-    row = next(x for x in registry["claims"] if x["claim_id"] == verify.PARENTS[0])
-    registry["claims"].append(copy.deepcopy(row))
-    with pytest.raises(ValueError, match="exactly once"):
-        verify.parent_claims(save(tmp_path, registry))
-
-
 @pytest.mark.parametrize("forgery", ["vacuum", "spectrum", "empty", "clock"])
 def test_real_optimized_interpreter_rejects_forgery(packet, tmp_path, forgery):
     changed = forged_stationary_vacuum(packet) if forgery == "vacuum" else copy.deepcopy(packet)

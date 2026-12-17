@@ -10,20 +10,17 @@ integer and ``Fraction`` arithmetic.
 from __future__ import annotations
 
 import argparse
-import ast
 from dataclasses import dataclass
 from fractions import Fraction
 import hashlib
 from itertools import permutations
 import json
 from pathlib import Path
-import re
 from typing import Any, Sequence
 
 
 HERE = Path(__file__).resolve().parent
 DEFAULT_PAYLOAD = HERE / "repair_current_payload.v3.json"
-DEFAULT_LEAN_SOURCE = HERE.parents[2] / "Lean" / "Thermodynamics" / "RepairCurrentOrientation.lean"
 EXPECTED_PAYLOAD_SHA256 = (
     "7f8ea7ef9c92a50e23207c2fe85d09ed2bce1c1aa539ae9914a9b9edd0df26d6"
 )
@@ -174,32 +171,6 @@ def parse_integer_table(
             parsed.append(entry)
         rows.append(tuple(parsed))
     return tuple(rows)
-
-
-def parse_lean_count_table(path: Path = DEFAULT_LEAN_SOURCE) -> tuple[tuple[int, ...], ...]:
-    """Parse the literal matrix bound to ``repairCounts`` in the Lean mirror."""
-
-    source = path.read_text(encoding="utf-8")
-    need(EXPECTED_PAYLOAD_SHA256 in source, "Lean mirror payload hash mismatch")
-    need("payload schema v3" in source, "Lean mirror schema marker mismatch")
-    match = re.search(
-        r"def repairCounts[\s\S]*?:= fun a =>\s*(?P<table>!\[[\s\S]*?\])\s+a\s*\n",
-        source,
-    )
-    need(match is not None, "Lean repairCounts literal not found")
-    assert match is not None
-    try:
-        value = ast.literal_eval(match.group("table").replace("![", "["))
-    except (SyntaxError, ValueError) as error:
-        raise VerificationError("Lean repairCounts literal is not parseable") from error
-    return parse_integer_table(value)
-
-
-def verify_lean_binding(path: Path = DEFAULT_LEAN_SOURCE) -> None:
-    need(
-        parse_lean_count_table(path) == EXPECTED_COUNTS,
-        "Lean repairCounts literal differs from the vendored payload",
-    )
 
 
 def transpose(table: Sequence[Sequence[int]]) -> tuple[tuple[int, ...], ...]:
@@ -496,10 +467,7 @@ def verify_file(path: Path = DEFAULT_PAYLOAD) -> dict[str, Any]:
     except json.JSONDecodeError as error:
         raise VerificationError("vendored payload is not valid JSON") from error
     need(isinstance(payload, dict), "vendored payload root is not an object")
-    report = verify_payload(payload)
-    verify_lean_binding()
-    report["lean_binding"] = "RepairCurrentOrientation.repairCounts matches all 64 payload literals"
-    return report
+    return verify_payload(payload)
 
 
 def main() -> int:

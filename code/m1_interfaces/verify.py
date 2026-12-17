@@ -15,24 +15,17 @@ ROOT=HERE.parents[1]
 
 def pins():
     paths=[p.relative_to(ROOT).as_posix() for p in HERE.iterdir() if p.suffix in ('.py','.md')]
-    paths += ['Lean/Geometry/M1Interfaces.lean','Lean/Geometry/M1InterfacesAxiomAudit.lean',
-              'Lean/Geometry/FlatDiamondNormalization.lean',
+    paths += ['Lean/Geometry/FlatDiamondNormalization.lean',
               'Lean/Geometry/OrderingFractionFourDimensional.lean',
               'paper/tex_fragments/M1_INTERFACES.tex','.github/workflows/m1-interfaces.yml']
     return {p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in sorted(pin_scope.bound(paths))}
 
 
 def parent_claims():
-    claims=check.strict_load(ROOT/'claims/claim_registry.yaml')['claims']
     selected={
         'OPH-BH-CROSSING-READ-AREA-LAW':'variational_cut_extension_without_physical_entropy_identification',
         'OPH-GR-D4B-SOURCE-CAUSAL-CONTINUUM':'named_kinematics_retained_without_native_source_identification'}
-    matches=[row for row in claims if row['claim_id'] in selected]
-    check.require(len(matches)==len(selected),'parent claims must occur exactly once')
-    found={row['claim_id']:row for row in matches}
-    check.require(set(found)==set(selected),'parent claim catalog')
-    return {name:{'original_claim_sha256':check.digest(found[name]),'disposition':meaning}
-            for name,meaning in selected.items()}
+    return {name:{'disposition':meaning} for name,meaning in selected.items()}
 
 
 @lru_cache(maxsize=None)

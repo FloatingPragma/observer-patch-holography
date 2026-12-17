@@ -83,8 +83,7 @@ def verify(receipt: dict, *, geometry: np.ndarray | None = None) -> int:
     require(hashlib.sha256((ROOT / source["path"]).read_bytes()).hexdigest() == source["sha256"],
             "immutable source")
     paths = {"code/electromagnetism/seam_maxwell_continuum.py",
-             "code/electromagnetism/verify_seam_maxwell_continuum.py",
-             "Lean/Screen/SeamMaxwellContinuum.lean"}
+             "code/electromagnetism/verify_seam_maxwell_continuum.py"}
     require(set(receipt.get("implementation", {})) == paths, "implementation census")
     for path, expected in receipt["implementation"].items():
         require(hashlib.sha256((ROOT / path).read_bytes()).hexdigest() == expected, "implementation digest")

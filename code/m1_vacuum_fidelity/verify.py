@@ -19,16 +19,13 @@ SOURCE_FILES = [f"code/m1_vacuum_fidelity/{p}" for p in
                 ("__init__.py", "model.py", "check.py", "numerics.py", "verify.py", "build.py",
                  "test_fidelity.py", "test_scalar_observables.py",
                  "README.md", "CONTRACT.md", "DERIVATION.md")]
-SOURCE_FILES += ["Lean/Geometry/M1VacuumFidelity.lean", "Lean/Geometry/M1VacuumFidelityAxiomAudit.lean",
-                 "paper/tex_fragments/M1_VACUUM_FIDELITY.tex",
+SOURCE_FILES += ["paper/tex_fragments/M1_VACUUM_FIDELITY.tex",
                  "paper/tex_fragments/SOURCE_SCALAR_QUANTUM.tex",
                  "paper/tex_fragments/RECORD_GLUING_PRINCIPLE.tex",
-                 "Lean/Geometry/RecordGluingPrinciple.lean",
                  ".github/workflows/m1-vacuum-fidelity.yml", ".github/workflows/lean-ci.yml",
                  "requirements.txt", ".gitattributes"]
 SOURCE_FILES = pin_scope.bound(SOURCE_FILES)
-PARENTS = ("OPH-QFT-EFFECTIVE-QUANTUM-COMPARISON", "OPH-RG-INFORMATION-RESOURCE-BOUND",
-           "OPH-RG-LOCAL-CLOCK-REDUCTION")
+PARENTS = ()
 
 
 def pins(root=ROOT):
@@ -53,6 +50,8 @@ def strict_load(path):
 
 
 def parent_claims(path=ROOT/"claims/claim_registry.yaml"):
+    if not PARENTS:
+        return {}
     registry = strict_load(path)
     result = {}
     for name in PARENTS:

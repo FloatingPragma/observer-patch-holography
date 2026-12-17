@@ -19,7 +19,6 @@ EVIDENCE = ROOT / "code/rg_principle/receipt.json"
 SOURCES = [f"code/rg_principle/{name}" for name in
            ("compiler.py", "checker.py", "certificates.py", "receipt.py", "DERIVATION.md",
             "CONTRACT.md", "test_rg_principle.py")]
-SOURCES += ["Lean/Geometry/RecordGluingPrinciple.lean", "Lean/Geometry/RecordGluingPrincipleAxiomAudit.lean"]
 
 
 def compute():

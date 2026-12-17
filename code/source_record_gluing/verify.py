@@ -16,7 +16,7 @@ ROOT = HERE.parents[1]
 def pins():
     paths = {str(path.relative_to(ROOT)).replace("\\", "/") for path in HERE.glob("*.py")}
     paths.update({"code/source_record_gluing/capture.json",
-                  "code/source_record_gluing/README.md", "Lean/Geometry.lean",
+                  "code/source_record_gluing/README.md",
                   "paper/tex_fragments/SOURCE_RECORD_GLUING.tex",
                   "code/source_selection_model/RECORD_GLUING.md",
                   "code/source_selection_model/CONTRACT.md",

@@ -85,7 +85,7 @@ def test_canonical_rational_values(packet,value):
 def test_custody_and_complete_inventory(packet,kind):
     p=copy.deepcopy(packet)
     if kind=="source":p["source_pins"]["protected_memory.py"]["sha256"]="0"*64
-    elif kind=="parent":p["parent_pins"]["Lean/Thermodynamics/GreenKubo.lean"]["bytes"]+=1
+    elif kind=="parent":p["parent_pins"]["Lean/Thermodynamics/FiniteConditionalRepair.lean"]["bytes"]+=1
     elif kind=="missing_lag":p["green_kubo"]["correlations"].pop()
     elif kind=="count_bool":p["green_kubo"]["cutoff"]=True
     else:p["model"]["operations"][1]["reads"]=["c"]

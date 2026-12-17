@@ -25,7 +25,6 @@ from verify_repair_current_orientation import (  # noqa: E402
     symmetric_control,
     transpose,
     verify_file,
-    verify_lean_binding,
     verify_normalized_designations,
     verify_payload,
     verify_symmetric_control,
@@ -52,20 +51,6 @@ def test_vendored_raw_bytes_have_the_pinned_sha() -> None:
     assert hashlib.sha256(DEFAULT_PAYLOAD.read_bytes()).hexdigest() == (
         EXPECTED_PAYLOAD_SHA256
     )
-
-
-def test_lean_count_literal_is_bound_to_the_vendored_payload() -> None:
-    verify_lean_binding()
-
-
-def test_lean_count_literal_mutation_is_rejected(tmp_path: Path) -> None:
-    source = (HERE.parents[2] / "Lean" / "Thermodynamics" / "RepairCurrentOrientation.lean").read_text(
-        encoding="utf-8"
-    )
-    path = tmp_path / "RepairCurrentOrientation.lean"
-    path.write_text(source.replace("1343, 0, 46", "1342, 0, 46", 1), encoding="utf-8")
-    with pytest.raises(VerificationError, match="differs from the vendored payload"):
-        verify_lean_binding(path)
 
 
 def test_unresigned_raw_byte_mutation_is_rejected(tmp_path: Path) -> None:

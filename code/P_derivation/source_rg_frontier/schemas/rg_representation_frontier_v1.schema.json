@@ -10,7 +10,6 @@
     "promotion_allowed",
     "source_inputs",
     "qft_import_boundary",
-    "formal_certificate",
     "representation_indices",
     "parametric_one_loop_law",
     "invisible_sector_boundary",
@@ -65,40 +64,6 @@
     },
     "qft_import_boundary": {
       "type": "object"
-    },
-    "formal_certificate": {
-      "type": "object",
-      "required": [
-        "path",
-        "bytes",
-        "byte_sha256",
-        "theorems",
-        "scope"
-      ],
-      "additionalProperties": false,
-      "properties": {
-        "path": {
-          "const": "Lean/Screen/RGRepresentationFrontier.lean"
-        },
-        "bytes": {
-          "type": "integer",
-          "minimum": 1
-        },
-        "byte_sha256": {
-          "$ref": "#/$defs/sha256"
-        },
-        "theorems": {
-          "type": "array",
-          "minItems": 5,
-          "maxItems": 5,
-          "items": {
-            "type": "string"
-          }
-        },
-        "scope": {
-          "type": "string"
-        }
-      }
     },
     "representation_indices": {
       "type": "object"

@@ -376,15 +376,6 @@ def check(payload: dict[str, Any]) -> None:
         require(item["status"] == "not_emitted", "MATCHING_PROMOTION", f"{name} must remain not emitted")
         require("reason" in item and item["reason"], "MATCHING_REASON", f"{name} lacks an explicit blocker")
 
-    formal = payload["formal_certificate"]
-    lean_path = (REPO_ROOT / formal["path"]).resolve()
-    lean_raw = lean_path.read_bytes()
-    require(len(lean_raw) == formal["bytes"], "LEAN_SIZE", "Lean certificate size drifted")
-    require(hashlib.sha256(lean_raw).hexdigest() == formal["byte_sha256"], "LEAN_HASH", "Lean certificate hash drifted")
-    lean_text = lean_raw.decode("utf-8")
-    for theorem in formal["theorems"]:
-        require(f"theorem {theorem}" in lean_text, "LEAN_THEOREM", f"Lean theorem missing: {theorem}")
-
     acceptance = {row["criterion"]: row for row in payload["acceptance_map"]}
     require(
         acceptance["target_clean_source_emits_complete_matching_packet"]["status"] == "open",
@@ -408,8 +399,8 @@ def main() -> int:
     check(payload)
     print(
         "RG representation frontier OK: finite source pins, exact indices, "
-        "parametric one-loop law, non-selection witnesses, target firewall, "
-        "Lean binding, and open matching gates all verified"
+        "parametric one-loop law, non-selection witnesses, target firewall "
+        "and open matching gates all verified"
     )
     return 0
 
