@@ -64,10 +64,11 @@ continuum certificate. A \(\mathbb Z_2\) lattice test shows that
 the receipt holds in the free limit and fails for the Wilson
 transfer at the tested couplings. Without the receipt, conditional
 replacement of one link bounds the physical gap at fixed spacing:
-\(SU(3)\) boxes have gaps between \(\alpha/4\) and \(24\alpha\) in
-infinite volume, and two noisy equal-time reports of one \(SU(2)\)
-square bound its gap. Under refinement the short-distance limit is
-the colour-invariant part of free Maxwell fields, and calibrated
+\(SU(3)\) boxes with small magnetic coefficients have gaps between
+\(\alpha/4\) and \(24\alpha\) in infinite volume, and two noisy
+equal-time reports of one \(SU(2)\) square bound its gap. Under
+refinement at small couplings the short-distance limit is the
+colour-invariant part of free Maxwell fields, and calibrated
 families at fixed physical separations keep a changing signal for
 every group. On these families one mixing estimate gives a positive
 gap. That estimate, Lorentz covariance and the identification with
@@ -133,7 +134,7 @@ problem. Section~\ref{sec:remaining-link} states the open link.
 
 
 
-\section{Standing Setup}
+\section{Standing setup}
 
 Fix a compact simple gauge group \(G\) carried by an OPH compact-gauge zero-obstruction vacuum
 branch, realized at fixed cutoff by the declared compact-gauge patch-carrier architecture. The
@@ -341,7 +342,7 @@ positive-residue massless spectral pole; none of those quantum receipts is part 
 Yang--Mills gap statement.
 \end{remark}
 
-\section{Fixed-Cutoff Repair Equals Projection}
+\section{Fixed-cutoff repair equals projection}
 
 \begin{proposition}[Local exact repair equals conditional expectation]
 \label{prop:local-repair}
@@ -374,7 +375,7 @@ orthogonal projection of \(x\) onto the \(\rho_C\)-measurable subspace, uniquely
 expectation \(E_C\).
 \end{proof}
 
-\section{Exact Euclidean-Consensus Law}
+\section{Exact Euclidean-consensus law}
 
 \begin{lemma}[Fiber-homogeneous orbit condition]
 \label{lem:fiber-symmetry}
@@ -528,7 +529,7 @@ identify precisely a finite image with a positive finite minimum, while item \te
 prevents refinement from producing a new or rate-degenerate type.
 \end{proof}
 
-\section{Finite-Stage Gap}
+\section{Finite-stage gap}
 
 \begin{theorem}[Uniform collar-projection and transfer gap]
 \label{prop:finite-gap}
@@ -589,7 +590,7 @@ angles.  A numerical receipt must certify outward-rounded bounds \(c_*^{\rm lo}>
 \(\delta_*^{\rm lo}=c_*^{\rm lo}(1-\eta_*^{\rm hi})\).  Point estimates do not qualify.
 \end{remark}
 
-\section{Machine-Checked Boundaries and a Finite Gauge Diagnostic}
+\section{Machine-checked boundaries and a finite gauge diagnostic}
 \label{sec:boundaries}
 
 Three finite results constrain how the receipts of
@@ -603,7 +604,8 @@ an analytic free-limit control~\cite{ophz2}.
 The formalization contains the commuting-projection special case of
 Theorem~\ref{prop:finite-gap}, in which pairwise commuting collar projections
 give \(L^{\Rep}_r\ge c_*(I-P_0)\).  In that Lean theorem,
-\texttt{thm\_7\_3\_finite\_gap}, the strictly positive collar rates are direct
+\texttt{thm\_7\_3\_finite\_gap} in
+\path{Lean/ObserverPatchHolography/YangMillsGap.lean}, the strictly positive collar rates are direct
 hypotheses.  The separately machine-checked uniform-fiber lemma proves a positive
 scalar for its own uniform-fiber matrix datum, but no Lean
 theorem bridges that matrix and scalar to the collar projections and rates of
@@ -712,7 +714,7 @@ Theorem~\ref{thm:ec-law} is what cross-fiber equality buys; the floor
 itself does not require scalar rates.
 
 
-\section{Continuum Extraction}
+\section{Continuum extraction}
 \label{sec:continuum-extraction}
 
 \begin{definition}[Finite compact-gauge state spaces and local cylinders]
@@ -1007,11 +1009,6 @@ identifications and satisfy
 \sup_r q_r^{\mathrm{phys}}(A_r\Omega_r)<\infty .
 \]
 \end{enumerate}
-The explicit multiresolution reference branch of the Standard Model gauge paper~\cite{oph2}, with
-its fixed-cutoff regulator certificate in the screen microphysics paper~\cite{oph5}, supplies a
-model for items (Y1)--(Y2) and an exact transfer tower when its shell identities are implemented. Identification
-of its continuum limit with the four-dimensional Yang--Mills OS theory is the additional content
-of (Y3)--(Y6).
 \end{assumption}
 
 \begin{theorem}[Conditional continuum transfer identification]
@@ -1240,7 +1237,7 @@ original weights vanish in every limiting local test can disappear from the
 cyclic continuum representation. Conversely, decay for a single fast probe
 does not exclude slower spectrum outside its generated subspace.
 
-\section{Axiomatic Reconstruction and Nontriviality}
+\section{Axiomatic reconstruction and nontriviality}
 
 \begin{theorem}[Conditional Osterwalder--Schrader reconstruction on the support-visible compact-gauge branch]
 \label{thm:os}
@@ -1277,12 +1274,10 @@ contains the vacuum scalars and admits a non-vacuum finite-energy local excitati
 \end{proposition}
 
 \begin{proof}
-The compact-gauge witness theorem of the Standard Model gauge paper supplies finite
-support-visible gauge-invariant local observables on the receipt-conditional compact-gauge
-branch~\cite{oph2}. The executable model has no non-abelian link variable, its seam flux being an abelian electric field, and supplies neither these Wilson
-cylinder observables nor non-Abelian Yang--Mills dynamics~\cite{ophmodel}. At finite cutoff the witness gives a
-support-visible gauge-invariant local observable, such as a nonconstant Wilson/plaquette cylinder
-observable, whose vacuum variance is positive. Its GNS vector is orthogonal to the vacuum after
+The cylinder algebra of Definition~\ref{def:finite-cylinders} contains support-visible
+gauge-invariant local observables, such as nonconstant Wilson-loop and plaquette characters.
+Item (Y6) supplies renormalized images \(A_r\) of one such test whose vacuum variance is bounded
+below uniformly in \(r\). Each GNS vector is orthogonal to the vacuum after
 subtracting its expectation value. The finite-range local-Gibbs generator assigns finite energy to
 finite-cylinder excitations. The continuum nontriviality step is not a consequence of weak-\(*\)
 state convergence alone; it is the variance-floor and finite-energy item (Y6) in
@@ -1291,7 +1286,7 @@ survive in the support-visible continuum, so the continuum local algebra is stri
 \(\C I\) and contains non-vacuum finite-energy local excitations.
 \end{proof}
 
-\section{Main Theorem}
+\section{Main theorem}
 
 \begin{theorem}[Conditional positive four-dimensional compact-gauge Yang--Mills mass gap]
 \label{thm:main}
@@ -1360,10 +1355,10 @@ proves \(\Delta_{\mathrm{rep}}\ge\delta_*>0\) for that same quantity.
 Without the continuum certificate the same equations are
 finite-regulator repair accounting.
 
-\section{Relation to the 2D Yang--Mills Bridge}
+\section{Relation to the 2D Yang--Mills bridge}
 \label{sec:twod-bridge}
 
-The companion OPH results also contain an exact edge-sector identity:
+The gauge paper~\cite{oph2} contains an exact edge-sector identity:
 \[
 Z_{\mathrm{edge}}(t)=\sum_R d_R^2e^{-tC_2(R)}=K_t(1),
 \]
@@ -1535,28 +1530,11 @@ energy to a single mixing estimate.
 \section{Physical scope}
 \label{sec:physical-scope}
 
-In the conformal comparison of Section~\ref{sec:colour-cft} the
-field strengths are free. Exact dilations rescale positive
-translation energies arbitrarily close to zero. Thus a nontrivial
-conformal vacuum theory with such excitations on infinite flat space
-has no positive mass gap. A first level on a fixed compact region
-does not change this argument.
-
-A Clay-level conclusion through the stated repair-transfer route requires
-the finite transfer receipt and a uniform
-positive rate and approximate-tensorization floor, followed by the
-Schwinger-function, reflection-positivity, covariance, locality,
-nontriviality and transfer/intertwiner convergence requirements in
-Assumption~\ref{ass:ym-continuum-certificate}. The projective weak-* / GNS
-extraction alone does not supply them. Under all those premises the same
-Hamiltonian satisfies
-\[
-\Delta_{\YM}=\Delta_{\mathrm{rep}}\ge c_*/A_*>0.
-\]
-This is a conditional statement for pure Yang--Mills with compact simple
-$G$. The full theory with an unbroken electromagnetic sector and a massless
-photon has no positive global vacuum gap. Its sector gaps must specify
-the state, sector and limiting procedure.
+Theorem~\ref{thm:main} and the refinement results concern pure
+Yang--Mills with compact simple $G$. The full theory with an unbroken
+electromagnetic sector and a massless photon has no positive global
+vacuum gap. Its sector gaps must specify the state, sector and
+limiting procedure.
 
 A stationary prepared state is distinct from the exact
 vacua in Theorem~\ref{thm:local-correlation-gap}. For example,
@@ -1583,7 +1561,7 @@ are the hardware of a computation and no space, and a test of the
 model compares what its observers record with what observers in
 our world record. Each seam carries one oriented integer electric
 reading, read with opposite signs at its two ends. A repair shifts
-it by the calibrated charge entering an end, so the outward sum
+it by the declared charge entering an end, so the outward sum
 minus the local charge is invariant at each end. On a balanced
 preparation, observers enclosing a region read the charge inside by
 summing their seam readings. The link variable of the law is
@@ -1598,9 +1576,9 @@ statement about the readings at one home cell. The law has no non-abelian
 link variable, no Wilson action and no Yang--Mills dynamics, so it
 supplies no compact-gauge repair generator \(L^{\Rep}_r\), vacuum
 projector, ground-state transform or uniform cofinal bound. Other
-positive gaps of the construction, such as that of the sign-twisted
-graph Laplacian of one observer-visible seam complex~\cite{oph5},
-are different objects and discharge none of the receipts.
+positive gaps of the construction, such as the gap \(5-\sqrt5\) of
+the port Laplacian of one cell~\cite{oph5}, are different objects
+and discharge none of the receipts.
 
 A Yang--Mills source on this carrier begins with a non-abelian link
 variable whose holonomy a singlet detector reads as nontrivial. A

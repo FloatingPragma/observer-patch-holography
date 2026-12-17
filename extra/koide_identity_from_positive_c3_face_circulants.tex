@@ -308,12 +308,21 @@ spectral parameter. The half-turn fixes neither splitting nor scalar part.
 \section{Formal proof boundary}
 
 The algebraic core is formalized in the Lean~4 module
-\path{Lean/ObserverPatchHolography/KoideCirculant.lean}. It proves the root
-sum and square sum (\texttt{root\_sum}, \texttt{root\_square\_sum}), the
-quotient formula (\texttt{koide\_formula}), its independence of the phase for
-every \(\delta\) (\texttt{koide\_quotient\_phase\_independent}), the
-reciprocal-square-root identity, and the nonnegative-modulus equivalence
-(\texttt{koide\_eq\_two\_thirds\_iff})
+\begin{center}
+\path{Lean/ObserverPatchHolography/KoideCirculant.lean}.
+\end{center}
+It proves
+\begin{itemize}
+\item the root sum and square sum, \texttt{root\_sum} and
+\texttt{root\_square\_sum};
+\item the quotient formula, \texttt{koide\_formula};
+\item its independence of the phase for every \(\delta\),
+\texttt{koide\_quotient\_phase\_independent};
+\item the reciprocal-square-root identity,
+\texttt{balance\_eq\_inv\_sqrt\_two};
+\item the nonnegative-modulus equivalence,
+\texttt{koide\_eq\_two\_thirds\_iff},
+\end{itemize}
 \[
 \frac13+\frac23r^2=\frac23
 \quad\Longleftrightarrow\quad
