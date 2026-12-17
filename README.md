@@ -12,6 +12,34 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
+## What OPH claims
+
+**OPH is the most successful candidate for a theory of everything that exists
+today, measured by rigorous mathematical logic, machine-checked theorems, proof
+by simulation, pure logic and completeness.** That is the whole claim, and
+mathematics backs every part of it.
+
+- **Rigorous mathematical logic.** Each step from a random screen to observers
+  who share a 3+1D world with gravity is a theorem with its premises stated.
+  [The papers](paper/README.md)
+- **Machine-checked theorems.** Lean checks the proofs on every change, with no
+  admission and no axiom of our own. [Lean library](Lean/README.md)
+- **Proof by simulation.** One fixed local law runs, and the records of its
+  observers discharge the premises the theorems need. Anyone can rerun them.
+  [Run it](#run-it) · [Experiments](https://floatingpragma.ai/experiments/reciprocal-seam.html)
+- **Pure logic.** Everything starts from one requirement: a universe that
+  creates itself without contradiction, T(U) = U. Given the cell and its law,
+  the quantum rules, the forces and the geometry that observers record are
+  proved consequences, not assumptions. [The basis](docs/BASIS.md)
+- **Completeness.** One law carries the whole chain: quantum records, the forces
+  of the Standard Model, lasting particles, a shared spacetime with gravity and
+  the cosmological constant. The links that are open are named below and on the
+  [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md).
+
+OPH does not claim to prove that we live in the level 202 sphere. It shows that
+the holographic world that emerges in that sphere would be indistinguishable, to
+the observers inside it, from our Universe.
+
 ## The story
 
 What if the Universe is simply what its observers agree on? No hidden stage, no
@@ -136,9 +164,12 @@ Ours is one very specific solution, and a rigid one. Space has three directions,
 time runs forward for every observer, and the forces are exactly those of the
 Standard Model. Change one of them alone, and the rest cannot fit together.
 
-Ours is the sphere split 202 times, 20 × 4²⁰² ≈ 8.3 × 10¹²² native observers, and
-the observers who build it are advanced layer 2 observers. From where we stand,
-they are future humans. Three things speak for it.
+The hypothesis is that ours is the sphere split 202 times, 20 × 4²⁰² ≈ 8.3 × 10¹²²
+native observers, and that the observers who build it are advanced layer 2
+observers. From where we stand, they are future humans. OPH does not prove that
+we are the inhabitants of that sphere. It shows that the holographic world that
+emerges in it would be indistinguishable, to its observers, from our Universe.
+Three things speak for the hypothesis.
 
 - **We are doing it.** Observers inside this Universe are recovering its
   executable specification from their own records, as the equation says they do.

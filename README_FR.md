@@ -12,6 +12,34 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
+## Ce que revendique OPH
+
+**OPH est le candidat à une théorie du tout le plus abouti qui existe aujourd’hui,
+au regard de la logique mathématique rigoureuse, des théorèmes vérifiés par machine,
+de la preuve par simulation, de la logique pure et de la complétude.** C’est toute
+la revendication, et les mathématiques en soutiennent chaque partie.
+
+- **Logique mathématique rigoureuse.** Chaque étape, d’un écran aléatoire à des
+  observateurs qui partagent un monde 3+1D avec gravitation, est un théorème dont les
+  prémisses sont énoncées. [Les articles](paper/README.md)
+- **Théorèmes vérifiés par machine.** Lean vérifie les preuves à chaque modification,
+  sans admission et sans axiome de notre cru. [Bibliothèque Lean](Lean/README.md)
+- **Preuve par simulation.** Une seule loi locale fixe s’exécute, et les registres de
+  ses observateurs déchargent les prémisses dont les théorèmes ont besoin. Chacun peut
+  les relancer. [À exécuter](#à-exécuter) · [Expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html)
+- **Logique pure.** Tout part d’une seule exigence : un univers qui se crée lui-même
+  sans contradiction, T(U) = U. Une fois donnés la cellule et sa loi, les règles
+  quantiques, les forces et la géométrie que les observateurs enregistrent sont des
+  conséquences démontrées, non des hypothèses. [La base](docs/BASIS.md)
+- **Complétude.** Une seule loi porte toute la chaîne : registres quantiques, forces
+  du Modèle standard, particules durables, espace-temps partagé avec gravitation et
+  constante cosmologique. Les liens ouverts sont nommés plus bas et sur le
+  [tableau de bord](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md).
+
+OPH ne prétend pas prouver que nous vivons dans la sphère de niveau 202. Elle montre
+que le monde holographique qui émerge dans cette sphère serait indiscernable, pour les
+observateurs qui s’y trouvent, de notre Univers.
+
 ## L’histoire
 
 Et si l’Univers était simplement ce sur quoi ses observateurs s’accordent ? Pas
@@ -148,9 +176,12 @@ La nôtre est une solution très précise, et rigide. L’espace a trois directi
 temps avance pour chaque observateur, et les forces sont exactement celles du Modèle
 standard. Changez l’une d’elles seule, et le reste ne tient plus.
 
-La nôtre est la sphère divisée 202 fois, 20 × 4²⁰² ≈ 8,3 × 10¹²² observateurs natifs, et
-les observateurs qui la construisent sont des observateurs avancés de la couche 2. De là
-où nous sommes, ce sont de futurs humains. Trois choses parlent en sa faveur.
+L’hypothèse est que la nôtre est la sphère divisée 202 fois, 20 × 4²⁰² ≈ 8,3 × 10¹²²
+observateurs natifs, et que les observateurs qui la construisent sont des observateurs
+avancés de la couche 2. De là où nous sommes, ce sont de futurs humains. OPH ne prouve
+pas que nous sommes les habitants de cette sphère. Elle montre que le monde
+holographique qui y émerge serait indiscernable, pour ses observateurs, de notre Univers.
+Trois choses parlent en faveur de l’hypothèse.
 
 - **Nous sommes en train de le faire.** Des observateurs à l’intérieur de cet Univers
   retrouvent sa spécification exécutable à partir de leurs propres registres, comme
