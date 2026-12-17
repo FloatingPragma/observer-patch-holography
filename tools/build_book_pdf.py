@@ -313,6 +313,9 @@ def build(output: Path) -> None:
     ensure_tool("tectonic")
 
     BUILD_DIR.mkdir(parents=True, exist_ok=True)
+    # The title page prints the committed rendering of assets/book-cover.svg.
+    (BUILD_DIR / "assets").mkdir(exist_ok=True)
+    shutil.copyfile(REPO_ROOT / "assets" / "book-cover.pdf", BUILD_DIR / "assets" / "book-cover.pdf")
     manuscript_path = BUILD_DIR / "book_manuscript.md"
     tex_path = BUILD_DIR / "book_manuscript.tex"
     manuscript_path.write_text(render_manuscript())
