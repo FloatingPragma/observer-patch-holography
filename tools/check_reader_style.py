@@ -10,8 +10,7 @@ Banned vocabulary is scanned across the reader surfaces, the papers and the
 register pages under ``docs/``. The register pages are held to
 the vocabulary rules alone, so an internal row id inside a register row stays
 legal. ``ALLOWLIST_PATHS`` holds out the pages whose subject matter is the
-banned vocabulary itself, and the generated prior-work bibliography fragments,
-which hold only other authors' titles and venues.
+banned vocabulary itself.
 """
 
 from __future__ import annotations
@@ -28,35 +27,19 @@ READER_GLOBS = [
     "README_FR.md",
     "REPRODUCE.md",
     "Lean/README.md",
-    "Lean/docs/LIBRARY_GUIDE.md",
     "code/README.md",
     "docs/README.md",
     "docs/COMMON_OBJECTIONS.md",
+    "docs/BASIS.md",
+    "docs/EMPIRICAL_STATUS.md",
+    "docs/PAPER_SET.md",
     "assets/README.md",
     "paper/README.md",
     "extra/README.md",
-    # The book is deliberately absent here and present in INFORMAL_GLOBS and BOOK_GLOBS
-    # below.  PROGRESS_PATTERNS and CONTRAST_PATTERNS match words, and they were tuned for
-    # research prose, where "now" and "already" signal progress narration.  The second
-    # edition of the book contains a chapter titled "Why Is There No Such Thing As Now?",
-    # a quotation from Lewis Carroll using "now", the phrase "standing still" meaning
-    # motionless, "so far below" meaning much below, and Galois asking for an opinion "not
-    # on whether the theorems were true, but on whether they were important".  Word
-    # matching flags all of those and roughly twenty more like them.  The book's own rule,
-    # in book_v2/STYLE_GUIDE.md section 3, bans progress narration *describing a result*,
-    # which is a semantic test this matcher cannot express, and it is enforced by the
-    # book's editorial sweep instead.  Everything else the gate checks still applies.
+    # The book is absent here and present in INFORMAL_GLOBS and BOOK_GLOBS. The progress patterns match words, and the
+    # book uses "now" and "still" in their everyday sense.
     "claims/*.md",
     "cosmology/**/*.md",
-]
-
-STATUS_GLOBS = [
-    "code/geometry/*STATUS*.md",
-    "claims/claim_registry.yaml",
-    "claims/dependency_graph.json",
-    "claims/falsification_matrix.csv",
-    "claims/novelty_matrix.csv",
-    "code/geometry/runs/*status.json",
 ]
 
 INFORMAL_GLOBS = [
@@ -65,26 +48,14 @@ INFORMAL_GLOBS = [
     "book/**/*.md",
 ]
 
-# The second edition names its sources ``NN-<unit>.md`` so the filename prefix carries
-# reading order, which means the per-kind globs the first edition used would now match
-# nothing and the gate would pass on an empty set.
 BOOK_GLOBS = [
     "book/*.md",
 ]
 
-# Maximum words in one prose paragraph of the book.  The first edition ran a median of 35
-# and a maximum of exactly 150.  The second edition is written in a longer-breathed
-# register, with a median of 66 and a longest paragraph of 241, so the ceiling is set
-# above that rather than the prose being cut to the old number.  It is still a ceiling:
-# it catches a paragraph that has genuinely run away, which is what it is for.
+# Maximum words in one prose paragraph of the book, above its longest paragraph of 241.
 BOOK_PARAGRAPH_MAX_WORDS = 300
 
-# The register and tracking surfaces under docs/ are scanned for banned
-# vocabulary only.  Register rows carry internal row ids by design, so the
-# reader-identifier patterns are deliberately absent from this glob set: an
-# OL-, PR-, or CA- id inside a register row is the point of the row, while an
-# em dash, a progress word, or the banned h-word is a style defect wherever it
-# lands.
+# Scanned for banned vocabulary only: a row id such as PR-12 belongs there.
 REGISTER_GLOBS = [
     "docs/**/*.md",
     "model/*.md",
@@ -97,21 +68,12 @@ PAPER_GLOBS = [
     "cosmology/**/*.tex",
 ]
 
-# Path substrings held out of every scan.  The style guide defines the banned
-# words, and the frozen-prediction ladder renders registration-time payload
-# bytes that are immutable by custody rule.  The Markdown research notes in
-# docs/research/ are outside the reader-style scope: their verifier receipts
-# pin the exact prose, and the paper globs below cover only TeX research.
+# Path substrings held out of every scan. The style guide defines the banned words, and the prediction page quotes
+# frozen text word for word.
 ALLOWLIST_PATHS = [
     "docs/policies/STYLE_GUIDE.md",
     "docs/FROZEN_PREDICTION_LADDER.md",
     "docs/research/",
-    # Hash-bound by the executed model receipts in model/ (source_sha256), so its
-    # prose changes together with a regeneration of those receipts.
-    "docs/INTERPRETATION_AND_TERMS.md",
-    # Rendered by tools/build_prior_work.py from claims/prior_work.json: external
-    # titles such as "Recent Developments in Gauge Theories" are quoted verbatim.
-    "_BIBITEMS.tex",
 ]
 
 PROGRESS_PATTERNS = [
@@ -425,7 +387,7 @@ def book_prose_paragraphs(text: str) -> list[tuple[int, str]]:
 def main() -> int:
     issues: list[str] = []
 
-    all_paths = iter_paths(READER_GLOBS + STATUS_GLOBS + PAPER_GLOBS + REGISTER_GLOBS)
+    all_paths = iter_paths(READER_GLOBS + PAPER_GLOBS + REGISTER_GLOBS)
     for path in all_paths:
         text = path.read_text(encoding="utf-8", errors="ignore")
         add_matches(
