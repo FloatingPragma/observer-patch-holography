@@ -29,3 +29,9 @@ The research commands run at the pinned repository root. Rerunning
 the excluded-start census requires the external two-ring extract.
 An offline pass confirms the retained components. The independent
 selection check supplies the claim about completeness of that screen.
+
+## Longer paths
+
+Run the [additional replay](PATHS.md#reproduce) separately. Expect
+38 readers, 688 remote frequencies, 296 resolved positions including
+207 away, eight abstentions and seven passing controls.

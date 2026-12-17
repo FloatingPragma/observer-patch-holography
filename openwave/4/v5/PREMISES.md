@@ -1,7 +1,8 @@
 # From a single charge reading to a persistent exchange
 
 The claimed object is one coherent charge contrast per complete pair.
-All statements concern matched fresh preparations of the same two homes.
+The table concerns matched fresh preparations of the same two homes.
+See the [separate premises for three and five homes](PATHS.md#the-observer-comparison).
 [Method](METHOD_NOTE.md) · [Review](REVIEW.md) · [Receipt](RECEIPT.json)
 
 | Premise | Class and evidence | Role |

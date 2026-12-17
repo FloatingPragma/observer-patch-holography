@@ -41,7 +41,7 @@ copies. Each package keeps its own inputs, controls and limitations.
 
 | Draft PR | Local grade | Expected | Reading and first missing comparison |
 |---|---|---|---|
-| [4 · Coherent charge persistence](4/v5/PR.md) | Demonstrated | ✅ | Every two visits reveal interference on 352 complete pairs. Test a mobile exterior separately. [Checks](4/v5/DATA.md) · [Earlier colour packet](../model/candidate_laws/reciprocal_seam_v5/openwave/row_04/colour_submission/README.md) |
+| [4 · Coherent charge persistence](4/v5/PR.md) | Demonstrated | ✅ | Every two visits reveal interference on 352 complete pairs. [Twelve longer paths](4/v5/PATHS.md) have a separate test. [Checks](4/v5/DATA.md) · [Earlier colour packet](../model/candidate_laws/reciprocal_seam_v5/openwave/row_04/colour_submission/README.md) |
 | [13 · Three simultaneous signals](13/v5/PR.md) | Partial | ⚠️ | The prepared signals persist below the tested split threshold. Identify the constituents and physical breakup cost. [Checks](13/v5/DATA.md) |
 | [14 · Charge by radius](14/v5/PR.md) | Partial | ⚠️ | Seven receivers agree on a positive centre and two negative shells. The rim is positive and the mass ordering is open. [Checks](14/v5/DATA.md) |
 | [30 · Matter waves](30/v5/PR.md) | Partial | ⚠️ | One receiver resolves a short dispersive band. Extend the calibrated wave beyond the finite prepared guide. [Checks](30/v5/DATA.md) |
