@@ -37,6 +37,7 @@ import Geometry.FlatDiamondNormalization
 import Geometry.SourceNetCausalCone
 import Geometry.SourceNetLayeredOrder
 import Geometry.ObserverReceiptShells
+import Geometry.PatchObserver
 import Geometry.SourceNetClockSeparation
 import Geometry.FiniteLayerQuadrature
 import Geometry.SourceNetConformalRecordDensity
