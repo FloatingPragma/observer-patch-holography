@@ -16,7 +16,7 @@ A second experiment used a hundred and fifty students and one film of a multiple
 
 Loftus and Palmer called the paper "Reconstruction of Automobile Destruction". Nobody in those rooms was lying, and nobody was playing back a stored recording. Each of them was assembling an account out of the material available, and the material available included the verb.
 
-Chapter ten put eighty-two thousand patches through the repair process and the last of their 102,415 disagreements went at cycle 1, whatever order the repairs ran in. That settles the schedule. It says nothing about what any patch is holding at cycle 2. Each finished the run holding its own state, visible to nobody else, connected to the rest through what crosses its seams. So what do they end up holding in common, and how much of the world does it pin down?
+Chapter ten put the eighty-two thousand patches of its independent repair construction through the repair process and the last of their 102,415 disagreements went at cycle 1, whatever order the repairs ran in. That settles the schedule. It says nothing about what any patch is holding at cycle 2. Each finished the run holding its own state, visible to nobody else, connected to the rest through what crosses its seams. So what do they end up holding in common, and how much of the world does it pin down?
 
 ## The list everybody can check
 

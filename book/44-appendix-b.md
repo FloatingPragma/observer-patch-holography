@@ -22,7 +22,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Carrier.** The finite wiring of the model: twelve ports at the corners of a twenty-sided solid, thirty seams joining them, twenty triangular faces. The structural numbers of the physics are read off that arrangement.
 
-**Causal diamond.** Everything after one event and before another: two cones joined at the rim. Count the completed records inside one and the count approaches its volume, and the fourth root of a ratio of two such counts is a ratio of durations.
+**Causal diamond.** Everything after one event and before another: two cones joined at the rim. In a population of records whose count measures volume, the count inside one approaches its volume, and the fourth root of a ratio of two such counts is a ratio of durations. Whether a given population's counts measure volume is a measurement of its own.
 
 **Causal set.** A partial order in which any two related events have only finitely many others between them. The 1987 proposal is that spacetime, looked at finely, is one of these, with the order supplying the light cones and the number of elements supplying volume. The observers' records form one.
 
@@ -33,8 +33,6 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 **Checkpoint.** The four things that have to travel for an interrupted observer to be the same observer when it resumes: its records, its accessible state, its interfaces, and the law saying which moves it may make.
 
 **Chirality.** Handedness. A pattern with a heading and a spin either turns the way a right-handed screw advances or turns the other way; a mirror swaps the two cases, and the world treats them differently.
-
-**Clock hand.** The second clock each simulated cell carries, beside the record tick: two of its modes turning against each other, read by counting arrivals at one port. The cell's shape fixes the rate at \((5-\sqrt5)/2\) radians per unit of exposure, and a calibration taken on one simulated sphere predicts the clicks on another.
 
 **Collar.** The thin band of patches wrapped around a region's edge, with the region inside it and everything else beyond. When a collar screens, the inside can be rebuilt from the collar alone, and whatever the outside learns about the inside crosses that band.
 
@@ -120,7 +118,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Homeostasis.** Keeping a bounded set of internal readings where they were against a world that keeps pushing them off, at the observer's own expense. Walter Cannon gave the steady states of the body's fluids that name in 1926.
 
-**Incident clock.** A counter that advances once whenever a repair meets a region, idle visits included. Normalized by how often its region is touched, every region's count converges to one parameter, and the change from one tick to the next is positive, so the clock can be read at any fraction of a tick. A clock that counts only changes has a mode that flips sign at every tick and cannot.
+**Incident clock.** A counter that advances once whenever a repair meets a region, idle visits included. Normalized by how often each part is touched, the counts of every part of one observer's region converge to that observer's own parameter, and the change from one tick to the next is positive, so the clock can be read at any fraction of a tick. A clock that counts only changes has a mode that flips sign at every tick and cannot.
 
 **Inertia.** What it costs to change a pattern's drift, proportional to what the pattern costs to hold together and to nothing else about it. Redirecting it means renegotiating every seam on its boundary instead of reconfirming them.
 
@@ -131,8 +129,6 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 **Invariant.** Whatever a given change of description leaves the same. Naming it comes first and the symmetry second: a rotation preserves length, and without length there is nothing for the rotation to be a symmetry of.
 
 **Journal.** What a simulated observer keeps of the readings that reach it. Version 0 holds its own reading, and each later version copies every reading its neighbors' previous versions held and it lacked, with the supplier noted. At version r it holds the readings of exactly the cells within r gateways, and the first comparison that adds nothing seals it.
-
-**Lag record.** A comparison of a field with itself some number of repairs later. Lag records give space its third direction: weighting the longer lags more heavily carries the screen's field inward, the deeper the coordinate the longer the lags, as the exponential of minus the depth times the square root of the screen operator. On the complete small spheres the stored history spreads over the screen's two directions, and like every finite order it can also be drawn in three directions of space.
 
 **Lagrangian.** A function of configurations and their rates, or a field density, whose action gives equations of motion. It compresses dynamics, and it comes last: every symbol on the Standard Model's line has an account in the structure before the line is written. Different lines can compress the same histories, so the line is a summary and the histories are the evidence.
 
@@ -148,7 +144,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Momentum.** What a pattern carries as it drifts across the seam network, conserved because the laws do not care where you are. Newton listed it second among his definitions and called it the quantity of motion.
 
-**Native observer.** The smallest observer the model runs: one triangular cell of the screen, holding twelve ports and joined to three neighboring cells by gateways. It compares material across a gateway only after both ends have enrolled it. It keeps a journal of every reading its neighbors' earlier versions supplied and closes it at the first comparison that adds nothing. The journal's version number counts gateways crossed, and each committed record is one tick of the observer's clock. Its second clock is a separate instrument: the turning phase of two of its cell's own modes, read from arrivals at one port.
+**Native observer.** The smallest observer the model runs: one triangular cell of the screen, holding twelve ports and joined to three neighboring cells by gateways. It compares material across a gateway only after both ends have enrolled it. It keeps a journal of every reading its neighbors' earlier versions supplied and closes it at the first comparison that adds nothing. The journal's version number counts gateways crossed, and each committed record is one tick of the observer's clock.
 
 **Natural selection.** Variation, heredity and differential persistence running together. The list closes at three, and nothing on it decides anything. At the bottom it runs on patterns under one static rule: what persists under repair is physics, from conserved totals to stable defects. Self-repairing patterns built from those persist and copy, and the same arithmetic runs on them.
 
@@ -186,7 +182,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Quotient.** Sweeping up everything that counts as the same into one bundle and working with the bundles. The twelve hours on a clock face are the whole numbers with twelve counting as nothing.
 
-**Rank.** The number of independent directions in a table of comparisons. The carrier's slow band has rank three, which is the count of directions in space, and the plane perpendicular to a light ray has rank two, which is why light has two polarizations.
+**Rank.** The number of independent directions in a table of comparisons. The carrier's slow band has rank three, the same count as the directions of space an observer reconstructs from its patch of the screen, and the plane perpendicular to a light ray has rank two, which is why light has two polarizations.
 
 **Record.** A write into the center of an observer's algebra, where everything commutes. It reads the same the second time, copies to a neighbor without loss, and stays put under the flow until another write moves it.
 
@@ -216,7 +212,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Selector.** What settles an ambiguous fiber, where every record in existence is already satisfied and repair has nothing left to bite on. Which repair law gets run by the observers capable of running one is a selector.
 
-**Spacetime.** The shared order of the observers' records, drawn as a smooth geometry with one time and three directions of space. Every finite order can be drawn that way, with the curvature chosen by the drawing, and two directions of space or more than three work as well. The same drawing carries every finite network of quantum instruments with all its odds intact, so spacetime and each observer's quantum predictions are two descriptions of one recorded history. Which drawing matches what instruments read in every small region is work in progress.
+**Spacetime.** The shared order of the observers' records, drawn as a smooth geometry with one time and three directions of space, the three each observer reconstructs from its patch of the screen. Every finite order can be drawn that way, with the curvature chosen by the drawing, and two directions of space or more than three work as well. The same drawing carries every finite network of quantum instruments with all its odds intact, so spacetime and each observer's quantum predictions are two descriptions of one recorded history. Which drawing matches what instruments read in every small region is work in progress.
 
 **Spin.** A two-outcome measurement with a direction attached. Aim the magnet however you like and the atom answers with one of exactly two deflections, and the aim is the only thing you choose. Every quantum of matter holds one such direction, a pointer with two settings, and a full turn negates it. Gauss's law cancels the signs on its slots, its transport and the reference, so the world comes back with one minus sign for each quark and lepton, which is spin one half. A twist with no quantum in it, a ripple and the reference come back unchanged, with whole-number spin. Since exchanging two identical particles is the same loop as turning one of them once, identical fermions anticommute and exclude each other.
 
@@ -228,7 +224,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Temperature.** The exchange rate between energy and questions, in joules per bit. Three hundred kelvin sets that rate at 2.87 joules divided by ten to the twenty-first, for each yes-or-no question a record settles.
 
-**Tick.** One committed record of an observer, one Planck time. No record fixes that length; the construction declares it. Each observer's clock reads zero at its own first record, and no clock belongs to the world as a whole. On the simulated law extended by a mass, readers compared at equal numbers of ticks gather different phases, which is how gravity shows up on these clocks.
+**Tick.** One committed record of an observer, one Planck time. No record fixes that length; the construction declares it. Each observer's clock reads zero at its own first record, and no clock belongs to the world as a whole.
 
 **Tsirelson ceiling.** The quantum ceiling on the four-question score, 2 times the square root of 2, a winning fraction of about 85.36 percent. Answer sheets, and every written record with its answers fixed on each side, top out at 2, or 75 percent. A world that only forbade signalling would allow scores above the ceiling; non-commuting questions and a state put it at 2√2 exactly.
 

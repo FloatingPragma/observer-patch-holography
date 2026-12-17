@@ -36,12 +36,7 @@ E is the energy released as heat when one bit is erased, T is the temperature of
 
 Put a room temperature into it, three hundred kelvin, and the bill for erasing one bit comes to 2.87 divided by ten to the twenty-first, in joules. A single photon of green light at a wavelength of 550 nanometers carries 3.61 divided by ten to the nineteenth, in joules, which is enough energy to erase about a hundred and twenty-six bits.
 
-Charles Bennett finished the demon in a review of the thermodynamics of computation in
-1982. The demon's memory is finite. It can run a few cycles free, filling that memory with
-records of which side each molecule was on, and then it is full, and to take another
-measurement it has to clear space. Clearing the space costs at least the temperature times the logarithm of two per bit, which is everything the molecule paid it. The demon was never
-an engine. It was a machine borrowing against its own memory, and clearing that memory cost the
-same every cycle.
+Charles Bennett finished the demon in a review of the thermodynamics of computation in 1982. The demon's memory is finite. It can run a few cycles free, filling that memory with records of which side each molecule was on, and then it is full, and to take another measurement it has to clear space. Clearing the space costs at least the temperature times the logarithm of two per bit, which is everything the molecule paid it. The demon was never an engine. It was a machine borrowing against its own memory, and clearing that memory cost the same every cycle.
 
 Antoine Bérut and colleagues put the number on a bench in 2012 and published it in *Nature*. A silica bead about two micrometers across, held in an optical trap shaped into two wells, one well for zero and one for one. Push the bead into a known well and you have erased a bit. Measure the heat that leaves. As the erasure cycles were slowed down, the mean heat per erasure came down onto that value and did not go below it.
 

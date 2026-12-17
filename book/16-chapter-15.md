@@ -56,7 +56,7 @@ A rule that commutes with all sixty rotations acts on each uncuttable piece as m
 
 So a rule respecting this wiring, however elaborate its 144 entries look, has at most four distinct answers in it. One for each uncuttable piece.
 
-The two pieces of size three are not copies of each other. The sixty rotations move the directions inside one of them along a different pattern from the other, which is why the two get separate numbers and why the count is four rather than three. Two pieces of size three went into the wiring. The world is built on one of them.
+The two pieces of size three are not copies of each other. The sixty rotations move the directions inside one of them along a different pattern from the other, which is why the two get separate numbers and why the count is four rather than three. Two pieces of size three went into the wiring. Each carrier's frame is built on one of them.
 
 ## The three rates
 
@@ -162,7 +162,7 @@ The slow band and the completion each have a limit in them, and nothing in the w
 
 Run the repair grid any finite number of passes and count the independent directions in what it does. The answer is eleven. Every time, at ten passes and at ten million, because all three bands are present, none of them has reached zero. Three appears when the overall size is divided out and the number of passes is allowed to grow: the fast and middle bands vanish against the slow one, and the rank of what survives is three. At any actual number of passes it is eleven.
 
-Space gets sampled at a finite resolution. Choose a region and a minimum separation between records, and keep adding records until no more fit without breaking that separation. Because the tallies are packed everywhere, the records chosen leave no gap wider than a fixed multiple of the separation. Their number grows as the inverse cube of the separation, which is the three directions showing up in a count.
+The completed band gets sampled at a finite resolution. Choose a region and a minimum separation between records, and keep adding records until no more fit without breaking that separation. Because the tallies are packed everywhere, the records chosen leave no gap wider than a fixed multiple of the separation. Their number grows as the inverse cube of the separation, which is the band's three directions showing up in a count.
 
 A field can live on a population like that. Give each record point a real value, weight it by the volume nearest to it, and couple nearby values with a positive interaction. One action, in chapter twelve's sense of the word, then fixes the motion. Refine the population quickly enough compared with the shrinking reach of the interaction and the field approaches an ordinary continuous wave. The error in any smooth reading of it goes to zero over a fixed stretch of time, before anything from the boundary arrives. No grid of little cubes was put in anywhere.
 

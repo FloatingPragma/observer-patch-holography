@@ -102,7 +102,7 @@ A theory that starts with a spacetime can explain how its geometry changes and w
 
 OPH moves the line all the way over. Consider the sentence: *these two records agree*. It relates two bounded record-keepers without giving either of them a coordinate or a distance, and sentences of that kind are the only ones the theory starts with. The patch architecture makes such comparisons precise through its states, ports and repair laws.
 
-Everything else is built out of that sentence. A distance turns out to be how long a disturbance takes to be answered, a duration is a count of the repairs that touch a region, and curvature is what the geometry has to do so that every small region stays settled. The chapters that follow build each of them out of records, their relations and their dynamics.
+Everything else is built out of that sentence. A distance turns out to be how long a disturbance takes to be answered, a duration is an observer's own count of the records it writes, and curvature is what the geometry has to do so that every small region stays settled. The chapters that follow build each of them out of records, their relations and their dynamics.
 
 ## The bill
 

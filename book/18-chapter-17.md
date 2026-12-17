@@ -34,8 +34,6 @@ How much more is a right-angled triangle and nothing else. The gap between the m
 
 Cosmic rays supply the check. A muon is a heavy relative of the electron, manufactured in quantity when a cosmic ray hits the upper atmosphere ten or fifteen kilometers up. Left alone it survives 2.2 millionths of a second on average, which at almost the speed of light carries it about 660 meters, so almost none of them should reach the ground. In 1941 Bruno Rossi and David Hall counted muons at Denver and again at Echo Lake, 1,624 meters higher, sorted them by how fast they were traveling, and found the slower ones thinning out over that drop faster than the quicker ones did. Read backwards, their counts gave the muon a lifetime of its own of about 2.4 millionths of a second, against the 2.2 that later measurements settled on. The fast ones were not sturdier. They were running on longer ticks.
 
-A clock built out of records shows the same slowing with no mirrors in it. Let a quantum walk carry two packets with slightly different masses and let a small detector read their interference. The beat between them is a clock, and when the packets move, the beat slows by exactly the relativistic factor for the walk's own top speed, which is a third of the fastest speed a record can travel at in it. A finite detector, a finite preparation and an explicit error bound leave the swing plainly visible through a complete moving cycle.
-
 ## The train and the lightning
 
 Lightning strikes both ends of the train at once. A guard stands on the platform at the midpoint between the two strike marks, and a passenger sits at the midpoint of the train, and the passenger is traveling toward the front.
@@ -196,7 +194,7 @@ Fitting proves less than it seems to. A theorem shows that every finite order of
 
 Counting does not settle the dimension either. The records inside the order's diamonds grow in number as the volume of a diamond with two directions of space and one of time, within about one and a half percent at observer 0, where the best four-dimensional de Sitter volume misses by seventy percent. The journals are no random scattering of events, and those counts tell where the history is stored, on the screen. They measure no dimension of space, and they fail as a clock that counts four-dimensional volume. The three directions are the holographic reading of chapter fifteen.
 
-A field needs more than a drawing: a dictionary from regional readings to the field. Chapter fifteen's reconstruction supplies one. Given the calibrated surface field, one record precedes another exactly when the field measurements attached to the first lie inside those attached to the second. The archive gives observer 0 no strip of surface long enough for that dictionary, and supplying one is a measurement chapter fifteen named.
+A field needs more than a drawing: a dictionary from regional readings to the field. Chapter fifteen's reconstruction supplies one. Given the calibrated surface field, one record precedes another exactly when the field measurements attached to the first lie inside those attached to the second. The archive gives observer 0 no strip of surface long enough for that dictionary, and supplying one is work in progress.
 
 The order fixes the cones and leaves distance and duration open. The same seven tables allow observer 0 and the far group to sit anywhere from 2 to 837 units apart, and rescaling the whole chart, distances and times together, leaves every relation in place. Distances need an instrument.
 

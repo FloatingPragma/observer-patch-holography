@@ -24,7 +24,7 @@ Local choice has a price and it is charged at the seams. Two patches sharing a s
 
 A rule that lives on an edge and translates one end into the other is called a **connection**. Chain the dictionaries around a closed loop and you come back holding a translation from your own conventions into your own conventions, which is chapter six's holonomy, and the one thing it tells you is whether the trip returned you unchanged.
 
-Notice where the information went. Each observer's own labels are its private business. The thirty dictionaries are the only content the arrangement holds that anybody can check. In the large runs the freedom each patch holds is one of the six ways of permuting three labels, and every seam's dictionary is one of the same six. If a patch decides to swap the names of two of its labels, the dictionary reading into it picks up that swap, the dictionary reading out of it picks up the reverse, and every round trip through the patch comes back with what it came back with before. Redenominate one city's currency and each rate into and out of it changes, while the round-trip factor does not move.
+Notice where the information went. Each observer's own labels are its private business. The thirty dictionaries are the only content the arrangement holds that anybody can check. In chapter ten's independent repair construction the freedom each patch holds is one of the six ways of permuting three labels, and every seam's dictionary is one of the same six. If a patch decides to swap the names of two of its labels, the dictionary reading into it picks up that swap, the dictionary reading out of it picks up the reverse, and every round trip through the patch comes back with what it came back with before. Redenominate one city's currency and each rate into and out of it changes, while the round-trip factor does not move.
 
 ## One number for the whole arrangement
 
@@ -82,7 +82,7 @@ On a twelve-port graph all of this is exact arithmetic rather than approximation
 
 ## One hundred and two thousand three hundred and thirty-three seams
 
-The same behavior is visible in the large runs, where nothing about it was arranged. In the run of chapter ten, 81,920 observers wired into 122,880 seams, the raw labels began by disagreeing across 102,519 seams and ended disagreeing across 102,333, while the transport-corrected disagreement began at 102,415 and ended at zero. The dictionaries themselves were never touched on the way: a repair rewrites the label at one end of a seam and leaves the translation between the ends exactly as it found it.
+The same behavior is visible in chapter ten's independent repair construction, where nothing about it was arranged. In that run, 81,920 patches wired into 122,880 seams, the raw labels began by disagreeing across 102,519 seams and ended disagreeing across 102,333, while the transport-corrected disagreement began at 102,415 and ended at zero. The dictionaries themselves were never touched on the way: a repair rewrites the label at one end of a seam and leaves the translation between the ends exactly as it found it.
 
 At the finish, 102,333 of the 122,880 seams have two ends holding different labels, and no seam in the network is in disagreement. Both counts came off the same run.
 

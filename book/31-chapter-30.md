@@ -154,13 +154,11 @@ The third term holds the couplings: the invariant channels through which the sca
 
 The fourth term belongs to the scalar field itself, which is the settled reference read as a field. Its spin is zero and it points in the two weak slots. Its magnitude is the stiffness of the reference, 246.22 billion electron-volts in laboratory units, and the shape of the term is what it costs to push the reference away from where it settled. A ripple in that magnitude is the Higgs boson.
 
-One charged scalar component of the line reduces consistently to a classical system, with both diagonal gauge fields aligned by their kinetic weights. A local execution on 64 spatial sites records a phase disturbance, the current it drives and the electric feedback on it. A gauge transformation of the same starting state leaves every invariant reading unchanged. Bounds on the exact continuous evolution also resolve the current and a response at a neighboring detector, and at the final observation times the error on the intensity is smaller than the response itself.
-
 Alongside the four sits the gravitational term. Chapter twenty-five reads its coupling as a screen area, the area that carries one unit of boundary entropy, and the laboratory value of Newton's constant expresses that area in square meters. Its field equation says that the generalized entropy of every small region has settled. The light-ray balance leaves one constant times the metric undetermined, and chapter twenty-nine reads that constant off the area of the level-202 screen.
 
 The prologue promised that every symbol would have an account, and these are the accounts. The spacetime is the record geometry of chapters fifteen, seventeen and twenty-two: three directions and one minus sign. The group is chapter twenty-six's one plus three plus eight. The matter fields are chapter twenty-seven's fifteen twists, three times over, each with the two-setting pointer whose full turn makes it a fermion. The couplings are the channels through which those twists trade against the reference. The scalar is the reference itself. The strength of the electromagnetic part is chapter twenty-nine's grain.
 
-The family band has three directions because repair settles into the cheapest band that can carry a threefold turn, and that is why every matter term on the line comes three times over.
+Every matter term on the line comes three times over, and chapter twenty-seven's family band has three directions, the cheapest band that can carry a threefold turn. Tying the three copies to the three directions of that band is work in progress.
 
 ## What a compression costs
 
@@ -169,8 +167,6 @@ A compression is allowed to be lossy, and the useful ones generally are.
 This one presumes a continuum. The running total runs over space and time, the fields are smooth, and the handle-turning that produces the equations of motion needs slopes to exist at every point of every path. Chapter fifteen was careful about that limit for a reason that bites here: an observer holds six whole numbers and sits at some finite number of passes, which is a scatter of isolated points with gaps between them that never close at any stage. Smoothness stands to that scatter as pi stands to 3.1416. The line is written where the tally is heading. No observer's tally has ever been there.
 
 The approach to that limit is under control. On chapter fifteen's record points, one positive nearest-neighbor action gives classical waves and, quantized in the usual way, the full state space of a quantum field, with any number of quanta in each mode. Compare it with a massive scalar field in a cube with fixed boundary values. Refine the points while shrinking each local time step faster than the smallest gap between coordinates, and the smeared classical and coherent quantum readouts converge to those of the smooth field.
-
-The same calculation resolves a compact disturbance at a detector confined to a separate slab. At 233 source coordinates per axis and a time step of 1/131072, reading the nearest update inside the window keeps the total probability error below 0.050078 and the induced signal above 0.137746 throughout the stretch of time from 0.95 to 1. The error includes spatial localization, every spectral mode, time stepping and the change in vacuum fluctuations caused by discretizing time. Tensor factorization keeps the calculation small.
 
 The second loss is sharper, and can be written down exactly.
 

@@ -128,11 +128,7 @@ So free will is self-reading participation in repair. An observer that reads coo
 
 ## Pavia, 524
 
-Boethius was consul in 510 and master of the offices under Theodoric, and in 522 his two sons
-held the consulship together, which is the top of a Roman career of that period. He then
-defended the senator Albinus, who was accused of writing to the emperor Justin in
-Constantinople against Theodoric's rule. He was taken to Pavia, held there, and executed in
-524. In the prison he wrote the *Consolation of Philosophy*. Its fifth and last book is about the question above.
+Boethius was consul in 510 and master of the offices under Theodoric, and in 522 his two sons held the consulship together, which is the top of a Roman career of that period. He then defended the senator Albinus, who was accused of writing to the emperor Justin in Constantinople against Theodoric's rule. He was taken to Pavia, held there, and executed in 524. In the prison he wrote the *Consolation of Philosophy*. Its fifth and last book is about the question above.
 
 He puts it in the vocabulary of divine foreknowledge. If the whole order is possessed at once, entire, by something that does not take it a piece at a time, then it is settled, and a settled order leaves nothing for anybody inside it to decide.
 

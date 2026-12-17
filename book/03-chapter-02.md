@@ -104,17 +104,13 @@ Start with seven and you get 1.142857, then 1.875, then 1.533333, then 1.652174,
 
 Start with a thousand instead. Or with 0.001. Or with the number of stairs in your building. Same destination, every time, to as many decimal places as you have patience for.
 
-There is a small bonus in the arithmetic if you look at the fractions rather than the
-decimals. Starting from seven you get 8/7, then 15/8, then 23/15, then 38/23, then
-61/38, then 99/61, then 160/99. Read the numbers down the page: 7, 8, 15, 23, 38, 61, 99,
-160. Each one is the sum of the two before it. You did not ask for that and the rule you
-were applying says nothing about addition.
+There is a small bonus in the arithmetic if you look at the fractions rather than the decimals. Starting from seven you get 8/7, then 15/8, then 23/15, then 38/23, then 61/38, then 99/61, then 160/99. Read the numbers down the page: 7, 8, 15, 23, 38, 61, 99, 160. Each one is the sum of the two before it. You did not ask for that and the rule you were applying says nothing about addition.
 
 What is 1.6180339887, and why does everything land on it?
 
 It is the number that the operation leaves alone. If you feed in a number and get the same number back, then that number satisfies x equals one plus one over x. Only one positive number does. Multiply through by x and it reads x squared equals x plus one, which is a quadratic. Its positive root is one plus the square root of five, all over two. Which is 1.6180339887, and which people have called the golden ratio since long before anybody could write it down that way.
 
-The hunting has a mechanism. When your number is too big, one over it is too small, so the answer comes out below the target. When your number is too small, one over it is large, so the answer overshoots above. Every step lands on the far side of the destination from where you started, and lands closer. The error does not merely shrink, it changes sign each time and shrinks, which is why the decimals settle from both directions at once.
+The hunting has a mechanism. When your number is too big, one over it is too small, so the answer comes out below the target. When your number is too small, one over it is large, so the answer overshoots above. Every step lands on the far side of the destination from where you started, and lands closer. The error changes sign each time and shrinks, which is why the decimals settle from both directions at once.
 
 A number that a process leaves alone is called a **fixed point**. This is the first of many in this book. Where it came from is the part that matters. Nothing was measured. No experiment was performed and no data existed at any point in the procedure. A single demand, that the operation return what it is given, reached into the continuum of real numbers and picked out exactly one.
 
