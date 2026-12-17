@@ -1,6 +1,6 @@
 # Which observer measurements the Einstein proof needs
 
-The Einstein implication concerns entropy, geometry and stress on the same observer regions. Its minimal direct proof uses three measured residuals. Conservation of a fixed microscopic charge and identification with the exchange-clock generator are separate interpretations; they are not additional premises of that implication. The specified pressureless sphere supplies the complete chain. The native stationary-head experiment supplies a finite entropy–area comparison, with a different regional domain. [Actual-field map](premises.json) · [Map checker](premises.py)
+The Einstein implication concerns entropy, geometry and stress on the same observer regions. Its minimal direct proof uses three measured residuals. Conservation of a fixed microscopic charge and identification with the exchange-clock generator are separate interpretations; they are not additional premises of that implication. The specified pressureless sphere supplies the complete chain. The native stationary-head experiment supplies a finite entropy–area comparison, with a different regional domain. [Actual-field map](premises.json) · [Map checker](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/native_overlap_stress/physical_attachment/premises.py)
 
 ## Actual theorem fields
 

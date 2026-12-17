@@ -47,7 +47,7 @@ by exact rational comparison. This is a population bound on the ideal
 reference. For an approximate laboratory realization, its own lower
 confidence bound on $|z|$ can be substituted in the same inequality.
 The quantity bounded here is ordinary stored-head entropy. The separate
-fixed-volume theorem maximizes $S+\eta A$. [Native correlation and rational certificate](pulse_bath.json) · [Verifier](pulse_bath.py)
+fixed-volume theorem maximizes $S+\eta A$. [Native correlation and rational certificate](pulse_bath.json) · [Verifier](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_algebra/pulse_bath.py)
 
 Run from the repository root:
 

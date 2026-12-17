@@ -19,7 +19,7 @@ redundant reverse orientations. The two mobile species give 50 distinct
 means, each with terminal misses carrying zero. The ten selected
 species/edge pairs were chosen using just the material responses. Each
 measures interference between native ports with the usual outward sign.
-[Oriented operators and interval propagation](measure.py) · [All 50 measured effects](effects.json)
+[Oriented operators and interval propagation](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_algebra/correlation_rank/spatial_cuts/measure.py) · [All 50 measured effects](effects.json)
 
 ## Rank, source and precision
 
@@ -61,7 +61,7 @@ to the regional means. It reads a signed entropy slope of 0.0015940293
 from the material channels. Direct differencing of the two state entropies
 gives 0.0015940511. These numerical arms use the published central
 direction, while the rank and response bounds cover the exact equilibrium.
-[Held preparations and independent flight](held.py)
+[Held preparations and independent flight](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_algebra/correlation_rank/spatial_cuts/held.py)
 
 ## The complete signed response on one source
 
@@ -110,7 +110,7 @@ Both arm volumes are 2.763471836788309 to the reported numerical
 precision. The material derivative of 17.6617753854 and local derivative
 of −17.3273213219 sum to 0.3344540635 nats per unit tangent. Independently,
 the spectrum gives 0.3344540613 and the calibrated area gives 0.3344540641.
-[All coefficients and held results](full_source.json) · [Native reconstruction](full_source.py)
+[All coefficients and held results](full_source.json) · [Native reconstruction](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_algebra/correlation_rank/spatial_cuts/full_source.py)
 
 ## A fixed spatial weighting
 

@@ -11,7 +11,7 @@ $$
 C_{qb}=\frac1{10}\sum_{\ell=1}^{10} W_{qb\ell}^\dagger F_{qb} W_{qb\ell},\qquad
 m_{q,bi}=\operatorname{Tr}(C_{qb} B_i).
 $$
-The sum runs over both five-port launch rings with equal weight. The mean force is $\sum_b\operatorname{Tr}(C_{qb}\chi_b)$, including all launches and outcomes. Consequently its response to an incoming source change is exactly affine. The directly calibrated delayed eight-pair read implements the same full operator. The force gradient uses the declared chart, active native action, and fixed exchange-time appointment. [Four Hermitian effects and two gradient rows](force_gradients.py) · [Independent delayed read](late_read.py)
+The sum runs over both five-port launch rings with equal weight. The mean force is $\sum_b\operatorname{Tr}(C_{qb}\chi_b)$, including all launches and outcomes. Consequently its response to an incoming source change is exactly affine. The directly calibrated delayed eight-pair read implements the same full operator. The force gradient uses the declared chart, active native action, and fixed exchange-time appointment. [Four Hermitian effects and two gradient rows](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/directional_stress/connection/force_gradients.py) · [Independent delayed read](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/directional_stress/connection/late_read.py)
 
 Stack the twelve charge-pooled range rows and the two force rows in the $14\times18$ matrix $A$. All are population expectations on fresh copies of the source. The exact range and force effects are approximated by rational matrices with certified errors. Each of the two force rows has Euclidean error below $6\times10^{-15}$. The operator norm error of the entire stack is below $2.494\times10^{-14}$.
 
@@ -19,7 +19,7 @@ The verifier builds a rational approximate right inverse $K$ and a proposal $d$ 
 $$
 D=d-K(AK)^{-1}Ad.
 $$
-Then $AD=0$ exactly and $\|D-d\|_2<5.676\times10^{-7}$. Each of the fourteen native means is affine along $\chi(t)=\chi_*+tD$. All fourteen coincide on the entire feasible chord, including at finite displacement. Since the tetrahedral area and volume are computed from the twelve ranges, both are constant there. [Right-inverse and exact-kernel certificate](force_entropy.py) · [Bounds, direction and complete force rows](force_entropy.json)
+Then $AD=0$ exactly and $\|D-d\|_2<5.676\times10^{-7}$. Each of the fourteen native means is affine along $\chi(t)=\chi_*+tD$. All fourteen coincide on the entire feasible chord, including at finite displacement. Since the tetrahedral area and volume are computed from the twelve ranges, both are constant there. [Right-inverse and exact-kernel certificate](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/directional_stress/connection/force_entropy.py) · [Bounds, direction and complete force rows](force_entropy.json)
 
 ## Entropy and a direct head read
 
@@ -38,7 +38,7 @@ Full arrival-time records contain more information than these fourteen summaries
 $$
 M_q=M_{q,*}+(R^{-T}m_q)\cdot(y-y_*).
 $$
-This assumes fixed hardware and the same incoming preparation on fresh copies, and uses unconditional clock-bin frequencies. A known reference supplies the constant offset. The independent force meter can test that prediction. A rank condition on measurement records does not specify an observer's proper metric or the stress tensor entering a null equation. [Timestamp effects](../../full_algebra/reuse/clock_history.py)
+This assumes fixed hardware and the same incoming preparation on fresh copies, and uses unconditional clock-bin frequencies. A known reference supplies the constant offset. The independent force meter can test that prediction. A rank condition on measurement records does not specify an observer's proper metric or the stress tensor entering a null equation. [Timestamp effects](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_algebra/reuse/clock_history.py)
 
 From the repository root, regenerate the certificate with `OPENBLAS_NUM_THREADS=1 PYTHONPATH=code:. .venv/bin/python -m matched_einstein_limit.source_implication.directional_stress.connection.force_entropy --write`. The focused test is `OPENBLAS_NUM_THREADS=1 PYTHONPATH=code:. .venv/bin/python -m pytest -q code/matched_einstein_limit/source_implication/directional_stress/connection -k changes_at_exactly_equal`.
 

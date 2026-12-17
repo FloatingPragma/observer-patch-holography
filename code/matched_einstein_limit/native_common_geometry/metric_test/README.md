@@ -2,7 +2,7 @@
 
 A randomized native waiting program gives a bounded extension of the original parked head reading. Its launch calibration is exact, and an independent two-bank instrument reads a signed regional statistic. The finite return map is invertible with gain below ten even though it is not selfadjoint. The extension predicts a particular intercell response rather than choosing its sign from a geometric target. This is an optional source-identification test. It supplies no proper-ball entropy kernel, responsive proper-area identity or Newton coupling beyond the complete spherical construction.
 
-[Calibration and finite records](results.json) · [Analytic rule and Lean statements](../../../../Lean/ObserverPatchHolography/EinsteinBranch/NativeCommonMetricTest.lean) · [Complete regional-meter model](meter.py)
+[Calibration and finite records](results.json) · [Analytic rule and Lean statements](../../../../Lean/ObserverPatchHolography/EinsteinBranch/NativeCommonMetricTest.lean) · [Complete regional-meter model](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/native_common_geometry/metric_test/meter.py)
 
 ## Existing Einstein premises and their receipts
 

@@ -92,7 +92,7 @@ The two compact charts $t=4s$ and $t=4/s$, $|s|\le1$, cover all
 prices. In the reciprocal chart the certificate uses $sA_b-4V_b$. Division by $|s|\le1$ preserves the lower bound. Directed interval
 arithmetic verifies the bounds on 37 and 4 subintervals. Assigning the
 same range panels to both parities introduces a common singular price
-and the verifier rejects the control. [Certificate program](measure.py) · [Independent range replay and control](test_measure.py)
+and the verifier rejects the control. [Certificate program](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_algebra/correlation_rank/measure.py) · [Independent range replay and control](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_algebra/correlation_rank/test_measure.py)
 
 ## A material measurement on the same preparation
 
@@ -132,7 +132,7 @@ preparation contains a neighborhood in that slice. The submersion theorem
 therefore integrates $D/\|D\|_2$ to a local curve of positive preparations
 with exactly equal volume and exactly equal material means on both arms.
 The constrained local level surface has dimension nine.
-[Native effects and exact-kernel construction](translation.py) · [Enclosures and preparation direction](translation.json)
+[Native effects and exact-kernel construction](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_algebra/correlation_rank/translation.py) · [Enclosures and preparation direction](translation.json)
 
 Any scalar computed solely from those twelve material means is constant
 on this curve. It cannot give the measured entropy slope, even with freely

@@ -2,7 +2,7 @@
 
 Summing the calibrated native contact works does not identify the held modular source on the eighty-cell preparation. Scaling contact and site actions together gives **exactly zero collar work** by conservation. A more permissive class, with arbitrary globally common exchange, diagonal, site and parked-energy coefficients, also fails after its coefficients are fixed on ordinary apparatus controls. Allowing an additional multiplier of the actual registered radar-volume derivative does not repair the held comparison.
 
-With that volume term and the complete-entropy uncertainty included, every coefficient set compatible with the four selected ordinary controls predicts **[0.025958030, 0.029198717] nats** on the held collar. The independently measured complete source is **[0.033888257, 0.035321826] nats**. Prediction minus observation is **[−0.009363796, −0.004689540] nats**. The certificate permits all real coefficients; this is not a best-fit residual. [Calibration, raw counts and portable boxes](calibration.json) · [Native action calculation](results.json) · [Executable](calibration.py)
+With that volume term and the complete-entropy uncertainty included, every coefficient set compatible with the four selected ordinary controls predicts **[0.025958030, 0.029198717] nats** on the held collar. The independently measured complete source is **[0.033888257, 0.035321826] nats**. Prediction minus observation is **[−0.009363796, −0.004689540] nats**. The certificate permits all real coefficients; this is not a best-fit residual. [Calibration, raw counts and portable boxes](calibration.json) · [Native action calculation](results.json) · [Executable](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/calibration.py)
 
 ## Declared action family and an exact reduction
 
@@ -69,7 +69,7 @@ Combining this with the certified logarithm norms bounds the complete receiving 
 
     0.001911355 ||D_even||op + 0.002037993 ||D_odd||op,
 
-plus the separately enclosed, negligible clock-overflow term. The fair-bank factor1/2 is already included. This stronger source-local envelope retains every rare outcome and does not substitute a postselected entropy. Major-block reference-log errors are propagated with the source trace norm. [Source-local support and error certificate](rare.json) · [Receiving proof calculation](rare_envelope.py)
+plus the separately enclosed, negligible clock-overflow term. The fair-bank factor1/2 is already included. This stronger source-local envelope retains every rare outcome and does not substitute a postselected entropy. Major-block reference-log errors are propagated with the source trace norm. [Source-local support and error certificate](rare.json) · [Receiving proof calculation](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/native_overlap_stress/physical_attachment/uniform_work/rare_envelope.py)
 
 The work, volume, source, pullback, reference-log and acquisition uncertainties all enter the coefficient enclosure. Its exact rational midpoint inverse and a Neumann bound enclose every compatible coefficient. The largest matrix perturbation norm is below1.25×10⁻⁷. The selected control columns, control-response intervals, coefficients and held native columns in `calibration.json` are the same portable floating endpoint boxes consumed by the calculation.
 

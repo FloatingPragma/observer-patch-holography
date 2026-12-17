@@ -4,7 +4,7 @@ At 62.71 and 291.07 kpc the four measured lens stacks have outer-to-inner equiva
 
 For a uniform radial line density with total additional-to-baryon mass ratio $q$, the enclosed dark fractions at $r$ and $sr$ obey $y\le sx$ and $y\le1$. The Newtonian relation $v^2=GM(<r)/r$ then gives
 $$\frac{v^2(sr)}{v^2(r)}=\frac{1+qy}{s(1+qx)}\le\frac{1+q}{s+q}.$$
-This is sharp when the outer radius is the cutoff. The finite transfer instead uses the actual edge midpoints. It enumerates all breakpoints and the intervals between them in the unknown hop-to-kpc conversion. A positive cumulative deficit $D_j$ reduces $8.5j$ by at most 16.25 at any radius during free flight. Its monotonicity supplies the more generous all-time envelope. The discrete calculation even allows a separate optimum hop length for each comparison. [Radial comparison code](measure.py) · [Finite inequalities](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/TrailAperture.lean)
+This is sharp when the outer radius is the cutoff. The finite transfer instead uses the actual edge midpoints. It enumerates all breakpoints and the intervals between them in the unknown hop-to-kpc conversion. A positive cumulative deficit $D_j$ reduces $8.5j$ by at most 16.25 at any radius during free flight. Its monotonicity supplies the more generous all-time envelope. The discrete calculation even allows a separate optimum hop length for each comparison. [Radial comparison code](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/cosmology/rar_deep_regime/compensation/trail_profile/measure.py) · [Finite inequalities](../../../../../Lean/ObserverPatchHolography/EinsteinBranch/TrailAperture.lean)
 
 | Outward records | 14 | 32 | 64 |
 | --- | ---: | ---: | ---: |

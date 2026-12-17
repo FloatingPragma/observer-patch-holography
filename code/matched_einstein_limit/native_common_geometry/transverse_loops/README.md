@@ -2,7 +2,7 @@
 
 Six transverse loop-clock readings recover the missing directional curvature in the smooth completions of the native station ranges. The decoder uses integer clock counts and a radial-clock calibration, with no entropy or Einstein-equation fit. On two completions agreeing on all fifteen projected station distances and every centered rest-ball area and volume, the extra records resolve a boosted Einstein contraction difference of **32/3**. This specifies a sufficient regional query; it does not claim that native hopping clocks implement the added proper-loop instrument.
 
-[Clock records and decoder](results.json) · [Analytic finite inversion and error bounds](../../../../Lean/ObserverPatchHolography/EinsteinBranch/NativeTransverseLoops.lean) · [Forward metric model and bounded replay](measure.py)
+[Clock records and decoder](results.json) · [Analytic finite inversion and error bounds](../../../../Lean/ObserverPatchHolography/EinsteinBranch/NativeTransverseLoops.lean) · [Forward metric model and bounded replay](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/native_common_geometry/transverse_loops/measure.py)
 
 ## What the admitted native records determine
 

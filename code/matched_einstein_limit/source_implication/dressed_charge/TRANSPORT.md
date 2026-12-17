@@ -1,6 +1,6 @@
 # Intercell transport of the same parked charge
 
-On the 80-cell board the full parked collar logarithm at port 5 admits an exactly conserved extension with nonzero current into a neighboring cell. Another extension with the same compression and conservation gives the opposite initial current slope. A third gives zero slope. The three use the same native flight, source and couplings. Their spatial operators differ. This proves that conserved extension and source calibration alone leave even the sign of intercell transport undetermined. [Exact integer matrices and verification](transport.py) · [Receipts](transport.json)
+On the 80-cell board the full parked collar logarithm at port 5 admits an exactly conserved extension with nonzero current into a neighboring cell. Another extension with the same compression and conservation gives the opposite initial current slope. A third gives zero slope. The three use the same native flight, source and couplings. Their spatial operators differ. This proves that conserved extension and source calibration alone leave even the sign of intercell transport undetermined. [Exact integer matrices and verification](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/dressed_charge/transport.py) · [Receipts](transport.json)
 
 ## Two independent matrix blocks on one flight
 

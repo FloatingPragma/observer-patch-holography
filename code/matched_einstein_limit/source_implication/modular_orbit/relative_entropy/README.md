@@ -29,7 +29,7 @@ comes from the source tables. The lower estimate uses the larger of the two endp
  \le D_B(z\Vert r)\le
  \frac{22}{12285}\,q_B(z-r)^2 .
 \]
-The two constants and all three reference slopes are independently computed from the native writer. [Exact fractions and enclosures](written.py)
+The two constants and all three reference slopes are independently computed from the native writer. [Exact fractions and enclosures](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/modular_orbit/relative_entropy/written.py)
 
 For the full routed balls, incidence bounds give \(q_B=\Theta(\ell^4)\) when the radius in microscopic swap units tends to infinity and its ratio \(\ell\) to the maximal station range tends to zero. This holds both for the global tag and the twenty-ancestor preparation. Thus the divided first-order error \(D_B/(|z-r|\ell^4)\) tends to zero uniformly with \(|z-r|\). At any fixed nonzero finite transfer \(D_B/\ell^4\) is bounded away from zero. Only the small-source limit eliminates that error at the retained order. [Uniform incidence and dimension bounds](../../../../../model/experiments/interval_echo_einstein_station/collar_scaling/README.md)
 
@@ -53,7 +53,7 @@ Relative to a chosen pole, give its axial triplet ray probability \(p(1+x)\) and
  f(x)=(1+x)\log(1+x)+(2-x)\log(1-x/2)
        =\tfrac34 x^2+O(x^3).
 \]
-Endpoint expressions use continuity. A single terminal measurement can attain this information. A sequence of thirty calibrated rotations along actual adjacent ports maps the three real orthogonal modes to three sharps. Final occupation distinguishes axial, either transverse, and all other words, including all other load sectors. Their probabilities are \(p(1+x),p(2-x),1-3p\), giving the same relative entropy as the full density matrices. The implementation verifies the two-port rotations against the native exchange and addressed phases, and samples those three outcome probabilities. [Analyzer construction and regional spectra](angular.py)
+Endpoint expressions use continuity. A single terminal measurement can attain this information. A sequence of thirty calibrated rotations along actual adjacent ports maps the three real orthogonal modes to three sharps. Final occupation distinguishes axial, either transverse, and all other words, including all other load sectors. Their probabilities are \(p(1+x),p(2-x),1-3p\), giving the same relative entropy as the full density matrices. The implementation verifies the two-port rotations against the native exchange and addressed phases, and samples those three outcome probabilities. [Analyzer construction and regional spectra](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/modular_orbit/relative_entropy/angular.py)
 
 For any region or complete observation channel \(\Phi\), including a sequence of controlled measurements with every outcome retained, data processing bounds the finite entropy remainder
 \[

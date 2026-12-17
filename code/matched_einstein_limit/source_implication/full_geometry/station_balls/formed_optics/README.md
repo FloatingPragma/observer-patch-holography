@@ -16,7 +16,7 @@ $C_s=(1-s)\tau+s\rho$. The receiver receives no preparation labels.
 The incoming mobile, two material marks, initial coins, exposure, removal
 and later camera appointments are controlled. The interaction during formation
 is free. Translation of the stored heads and a measurement of their inertia
-are outside this experiment. [Formation and partial trace](../../../full_algebra/native_precision.py) · [Original mobile experiment](../../../../../../model/experiments/interval_echo_einstein_station/mobile_collar_source/README.md)
+are outside this experiment. [Formation and partial trace](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_algebra/native_precision.py) · [Original mobile experiment](../../../../../../model/experiments/interval_echo_einstein_station/mobile_collar_source/README.md)
 
 The head entropies are $S(\rho)\simeq0.45146624$ and
 $S(\tau)\simeq0.49319119$ nats. The encounter stores
@@ -26,7 +26,7 @@ at the product is exactly zero because $K_\tau$ is the sum of its one-head
 generators. At the formed source the slope is
 $-I(L:R)-D(\tau\Vert\rho)\simeq-0.29384843$ nats. The area responds at both
 endpoints. The projected camera area cannot supply a universal measurement of
-this modular slope on this preparation family. [Source logarithm and enclosures](certificate.py) · [Independent numerical source readout](measure.py)
+this modular slope on this preparation family. [Source logarithm and enclosures](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_geometry/station_balls/formed_optics/certificate.py) · [Independent numerical source readout](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_geometry/station_balls/formed_optics/measure.py)
 
 ## Two independent material probes and an ordinary-energy calibration
 
@@ -62,7 +62,7 @@ transpose. Transposition and cyclicity of the trace give the same hit
 probability in reverse for each populated sector. This proof uses the
 registered stocks with the same conditional coin state in both sectors.
 Source and reference are independent draws, including their reversal
-lotteries. [Native parity tests](../reciprocal_screen/live_reference/apparatus.py) · [Parked meter](../../../null_operator/measure.py)
+lotteries. [Native parity tests](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_geometry/station_balls/reciprocal_screen/live_reference/apparatus.py) · [Parked meter](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/null_operator/measure.py)
 
 ## A comparison that survives changes of station frame
 
@@ -79,7 +79,7 @@ stock. Both point in the increasing-$s$ direction, with one-sided limits
 at the physical endpoints. The independent ordinary slope is
 $2[P(s,1/2)-P(s,0)]$. Differentiating the image after constructing these
 probability slopes retains the throughput normalization.
-[Image and native bearings](../../../beam_response/measure.py) · [Interval propagation](bounds.py)
+[Image and native bearings](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/beam_response/measure.py) · [Interval propagation](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_geometry/station_balls/formed_optics/bounds.py)
 
 The area-equivalent ordinary units are
 $(\partial_s\det J)/(\partial_f\det J)$. Both numerator and denominator
@@ -129,7 +129,7 @@ both kernel factors changes a probability by less than $2\times10^{-18}$.
 The archived decimal centers include a further rounding allowance, giving
 radius $4\times10^{-18}$. Interval arithmetic carries the resulting pixel
 boxes through both derivatives. A denominator interval containing zero is
-reported as unresolved. [Integer wave calculation](certificate.py)
+reported as unresolved. [Integer wave calculation](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/code/matched_einstein_limit/source_implication/full_geometry/station_balls/formed_optics/certificate.py)
 
 Two independent, seeded **synthetic** acquisitions retain the complete
 five-pixel plus miss multinomial counts in each direction. The first

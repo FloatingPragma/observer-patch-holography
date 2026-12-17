@@ -1,0 +1,588 @@
+{
+  "schema": "oph.curated_evidence_package.v1",
+  "archive_id": "source_net_causal_poset",
+  "source": {
+    "repository": "https://github.com/muellerberndt/oph-physics-sim",
+    "commit": "6aa6e9f25de732fe4a7f7c51fc6c0c97e8c7217e",
+    "working_tree_base_commit": "6aa6e9f25de732fe4a7f7c51fc6c0c97e8c7217e",
+    "simulator_worktree_clean": true,
+    "producer_files": {
+      "oph_exact/source_net.py": "7599c955954a913f98906caf30fafb3d8a39c5096ef0240e8a85df4e81604977",
+      "oph_exact/verify_source_net_independent.py": "7d297450f26493824b68778f47a9a6ff3cecb8cedf3d57c44962cf2ae6873b7b",
+      "tests/test_exact_source_net.py": "f335ef8f32e46051fb040cee0bc9a92476688e1427aa04fe7ed22e867ee78470",
+      "oph_exact/carrier.py": "83354f120a0d40d9fd3c04721bbbb3c6140cc3c5bf10655d899e9aa4325804bb",
+      "oph_exact/carrier_source_net.py": "633fb0020cf8fe823c962a16c2a4be8693fd5424cd61a4c988a6696bf044341d",
+      "oph_exact/verify_carrier_source_net_independent.py": "a64098e79427d8aea9fe2a6ed70946e44f058f3c0169ec8c32c148aa3cde0c94",
+      "tests/test_exact_carrier_source_net.py": "ecd267d1b6c2f33efc7284a90b1fe23477f6ce199d8641ac650ea83e53c510f6"
+    },
+    "research_repository": "https://github.com/FloatingPragma/observer-patch-holography",
+    "research_commit": "1f37f2e8759be8ce12b9d318a94944db4cd1504a",
+    "research_files_pinned_by_the_receipts": [
+      "Lean/Geometry/SourceNetCausalCone.lean",
+      "code/causal_refinement/source_net_causet.py",
+      "code/causal_refinement/source_net_causet_receipt.json",
+      "paper/tex_fragments/SOURCE_NET_CAUSAL_LIMIT.tex"
+    ]
+  },
+  "curated_archive": {
+    "file_count": 37,
+    "total_bytes": 4800997,
+    "inventory_sha256": "7b669cacc25de14ba861052f7ad43e7cca51a9a30f01fc817f1ff1a994ddcabd",
+    "is_complete_copy_of_original_receipts": true,
+    "selection": "Two receipt generations, both byte-exact mirrors of the simulator receipts at their recorded commits: the 2026-09-24 generation (exact all-pairs counts through q=89, carriers through q=89) is the current record; the 2026-09-09 generation is retained under its original names because other packages pin its bytes. The q5/q8 logs and the standalone generator serve both."
+  },
+  "result": {
+    "levels": [
+      5,
+      8,
+      13,
+      21,
+      34,
+      55,
+      89
+    ],
+    "carrier_levels": [
+      5,
+      8,
+      13,
+      21,
+      34,
+      55,
+      89
+    ],
+    "central_diamond_myrheim_meyer_dimension_3d": [
+      2.634,
+      2.932,
+      4.149,
+      3.612,
+      4.099,
+      4.093,
+      4.071
+    ],
+    "ordering_fraction_3d": [
+      0.3063,
+      0.2414,
+      0.08816,
+      0.1383,
+      0.09199,
+      0.09248,
+      0.09419
+    ],
+    "count_clock_relative_deviation": {
+      "q34": 0.04423,
+      "q55": -0.0464,
+      "q89": 0.02551
+    },
+    "carrier_realization": {
+      "readback_metric_scale_to_source_metric": "1",
+      "neighbour_digest_equal_at_every_level": true,
+      "provenance_order_equals_layered_order_at_every_level": true,
+      "intervention_support_equals_future_cone": true
+    },
+    "rer_replay_byte_equal_levels": [
+      5,
+      6,
+      7
+    ],
+    "rer_compared_fields": 28,
+    "source_net_receipt_sha256": "sha256:1e8a11162ad772e7f9f9bef4dbe93c17fb0e5cc76fa43833d73f6028d9e920de",
+    "carrier_receipt_sha256": "sha256:c93cecf2bcc4a30834e61e04a1bceaf9992613a87d5fabf64953582a0839a2e6",
+    "central_diamond_inside_cube_3d": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "largest_interior_diamond_myrheim_meyer_dimension_3d": [
+      4.044,
+      5.02,
+      2.828,
+      4.379,
+      3.555,
+      3.84,
+      3.915
+    ],
+    "vertical_pair_counting_3d": {
+      "q5": "exact_all_pairs",
+      "q8": "exact_all_pairs",
+      "q13": "exact_all_pairs",
+      "q21": "exact_all_pairs",
+      "q34": "exact_all_pairs",
+      "q55": "exact_all_pairs",
+      "q89": "exact_all_pairs"
+    },
+    "moving_tip_q8": {
+      "ordering_fraction": 0.25,
+      "dimension": 2.889,
+      "pair_counting": "exact_all_pairs"
+    },
+    "moving_tip_q13": {
+      "ordering_fraction": 0.1349,
+      "dimension": 3.642,
+      "pair_counting": "exact_all_pairs"
+    },
+    "moving_tip_q21": {
+      "ordering_fraction": 0.121,
+      "dimension": 3.772,
+      "pair_counting": "exact_all_pairs"
+    },
+    "moving_tip_q34": {
+      "ordering_fraction": 0.1151,
+      "dimension": 3.833,
+      "pair_counting": "exact_all_pairs"
+    },
+    "moving_tip_q55": {
+      "ordering_fraction": 0.1077,
+      "dimension": 3.911,
+      "pair_counting": "exact_all_pairs"
+    },
+    "moving_tip_q89": {
+      "ordering_fraction": 0.1024,
+      "dimension": 3.971,
+      "pair_counting": "exact_all_pairs"
+    },
+    "controls_q55_dimension": {
+      "2d": 3.017,
+      "1d": 2.005
+    },
+    "normalized_count_q55": {
+      "count": 0.172,
+      "flat_diamond": 0.1772
+    },
+    "controls_q89_dimension": {
+      "2d": 3.022,
+      "1d": 2.008
+    },
+    "normalized_count_q89": {
+      "count": 0.1626,
+      "flat_diamond": 0.1653
+    }
+  },
+  "known_boundaries": {
+    "population_selected_by_native_repair": false,
+    "read_law_selected_by_native_repair": false,
+    "physical_clock_identified": false,
+    "spacetime_identified": false,
+    "continuum_limit_demonstrated": false,
+    "dimension_statistic_used_as_acceptance": false,
+    "poisson_sprinkling": false,
+    "dynamic_population_under_repairs": false,
+    "isotropy_and_curvature_readouts": "isotropy of link directions and interval abundance at q <= 34, chain counts and interval spectrum at q <= 144 are computed; curvature estimators are not supplied"
+  },
+  "inventory": [
+    {
+      "path": "build_causal_poset.py",
+      "bytes": 46841,
+      "sha256": "d82750cf95e368db9fee7fafd7905c4d235e62173701184a4a56bc1f33495aeb"
+    },
+    {
+      "path": "build_causal_poset_2026-09-24.py",
+      "bytes": 48438,
+      "sha256": "7dff92d2342485ce0c90aedc11a1fb465a70fd8958807e6814ac3c8aba07534e"
+    },
+    {
+      "path": "carrier_source_net_logs/q5_event_log.json.gz",
+      "bytes": 10915,
+      "sha256": "afc5ad6461788ba27b477104ca95c4d9b927dd4e7c25efc2d0699787971dbd59"
+    },
+    {
+      "path": "carrier_source_net_logs/q8_event_log.json.gz",
+      "bytes": 92768,
+      "sha256": "253ab71d0583dd91324a169cb01617e42c76f88c487bf3f4179f04cd5a8ba17b"
+    },
+    {
+      "path": "carrier_source_net_receipt.json",
+      "bytes": 50549,
+      "sha256": "755c7721f719dcf6811f602afa108589dce3fb6bacc92530e6958c6b8b358f64"
+    },
+    {
+      "path": "carrier_source_net_receipt_2026-09-24.json",
+      "bytes": 77888,
+      "sha256": "c93cecf2bcc4a30834e61e04a1bceaf9992613a87d5fabf64953582a0839a2e6"
+    },
+    {
+      "path": "flrw_record_density_readout_2026-09-24.json",
+      "bytes": 43672,
+      "sha256": "aa9fe5a1b3b06ede1baa0e0a93ab297f444a29e7d2b106615e930fc31f2f84c7"
+    },
+    {
+      "path": "flrw_record_density_readout_2026-09-24.py",
+      "bytes": 12367,
+      "sha256": "14ccb68d1b32f2319824b69e002bbd3363eb19045ab93d2da493bf8dc5fbe98d"
+    },
+    {
+      "path": "manifold_observations_2026-09-25.py",
+      "bytes": 83421,
+      "sha256": "c276918ca08969eccc878fc1a303cbdaef3b0299e8b239e05cd079e7bdb920c0"
+    },
+    {
+      "path": "manifold_observations_receipt_2026-09-25.json",
+      "bytes": 577405,
+      "sha256": "28b9fc9eecc5456a836afeda640feec9f71f000e1f0a7fee90998eb510f69c67"
+    },
+    {
+      "path": "manifold_refinement/README.md",
+      "sha256": "6929915f909763544a561ecfc56c7323ab63225de8fbadda4d488d5088f2460c",
+      "bytes": 2737
+    },
+    {
+      "path": "manifold_refinement/build.py",
+      "sha256": "85d25edbe8b4e66da0c77bbc484712d916de4ea8dcbf41cad0d5895280e2037c",
+      "bytes": 9925
+    },
+    {
+      "path": "manifold_refinement/clock_control_receipt.json",
+      "bytes": 231551,
+      "sha256": "3c4a57ce11dcdc9b6244c1eede9e903044757c2faa1f55cf91af47c1bb3b6120"
+    },
+    {
+      "path": "manifold_refinement/receipt.json",
+      "sha256": "b9140bef8a594ecc5b265d9c195641c57b57162821832a6a1fb2e6f2e6db24a6",
+      "bytes": 1886106
+    },
+    {
+      "path": "manifold_refinement/refinement.csv",
+      "sha256": "c79dec6ad5936f604ae2305f5692cfd755ed09df3cb806918447ebd6c6cd41f8",
+      "bytes": 528282
+    },
+    {
+      "path": "manifold_refinement/test_verify.py",
+      "sha256": "a240af86a469ab147ee7df3cc4371f480c81776477c78c5481bb9bdbbce33b2c",
+      "bytes": 3485
+    },
+    {
+      "path": "manifold_refinement/verify.py",
+      "sha256": "f9655d7d8a88c77463239d8cd2fa21a2d9a45d8460b12abc7316eb1b01f33f36",
+      "bytes": 14326
+    },
+    {
+      "path": "manifold_sampled/README.md",
+      "bytes": 1520,
+      "sha256": "51ba11ee8c82411c140da0f0d490c193020a7c978e4d703e2b4d0ee366345b56"
+    },
+    {
+      "path": "manifold_sampled/manifest.json",
+      "bytes": 2099,
+      "sha256": "40835dfc46da3bff600bc168e14cd6d499e02e12977b29544e2883a5456056c9"
+    },
+    {
+      "path": "manifold_sampled/oph_exact/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "manifold_sampled/oph_exact/source_net.py",
+      "bytes": 53470,
+      "sha256": "7599c955954a913f98906caf30fafb3d8a39c5096ef0240e8a85df4e81604977"
+    },
+    {
+      "path": "manifold_sampled/oph_exact/source_net_manifold_sampled.py",
+      "bytes": 39986,
+      "sha256": "946f36404a6e614f32f14539e9a855f3f1fcd2aefa8f4ccf5d81e22855782709"
+    },
+    {
+      "path": "manifold_sampled/oph_exact/verify_source_net_manifold_sampled_independent.py",
+      "bytes": 8868,
+      "sha256": "1a7f5233fd5800c99a1364556a70582df8d06d5342504d31f3a7a63334d899d3"
+    },
+    {
+      "path": "manifold_sampled/oph_fpe/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "manifold_sampled/oph_fpe/bulk/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "manifold_sampled/oph_fpe/bulk/causet_likeness.py",
+      "bytes": 53076,
+      "sha256": "876e66eda377cfbf69814e81fb42f393ae41537c1adba83c79aff5ab9b0b4aeb"
+    },
+    {
+      "path": "manifold_sampled/tests/test_exact_source_net_manifold_sampled.py",
+      "bytes": 4424,
+      "sha256": "2e7e42c0b046adca75854c3cdd72d156d347354b5cf5afc32401a59788320b70"
+    },
+    {
+      "path": "manifold_sampled/tests/test_retained_receipt_mutations.py",
+      "bytes": 1078,
+      "sha256": "19206f13f623f0ec3bdc27c83942cd0ea9d407b1be72854ed0ada1040e45b4f8"
+    },
+    {
+      "path": "manifold_sampled/verification.json",
+      "bytes": 1174,
+      "sha256": "4395d1647a4ac5a4b78605be1aac590cdced7cc5ab952dab2b0679b1724a93b0"
+    },
+    {
+      "path": "q144_driver_2026-09-24.py",
+      "bytes": 1270,
+      "sha256": "dad317ba4fa9a6ef260c67ddc183da0a6d5329095bda23c70bf33a0cbad112ad"
+    },
+    {
+      "path": "source_net_causal_limit_q144_sampled_2026-09-24.json",
+      "bytes": 102596,
+      "sha256": "2a3c687272883dc219b1dd7a643f632c0b2e104fde65996321f191c54cb360ee"
+    },
+    {
+      "path": "source_net_causal_limit_receipt.json",
+      "bytes": 216420,
+      "sha256": "97c837913b75b2b019428028e114259caedd54345bd5a2efb78abd040f7e11f3"
+    },
+    {
+      "path": "source_net_causal_limit_receipt_2026-09-24.json",
+      "bytes": 283548,
+      "sha256": "1e8a11162ad772e7f9f9bef4dbe93c17fb0e5cc76fa43833d73f6028d9e920de"
+    },
+    {
+      "path": "source_net_manifold_sampled_2026-09-25.py",
+      "bytes": 39986,
+      "sha256": "946f36404a6e614f32f14539e9a855f3f1fcd2aefa8f4ccf5d81e22855782709"
+    },
+    {
+      "path": "source_net_manifold_sampled_q144_2026-09-25.json",
+      "bytes": 92539,
+      "sha256": "a3ca8a2b743631a75f9d6433ab4d12f0536763698d56ca3fb8e8ec505ba210b4"
+    },
+    {
+      "path": "source_net_manifold_sampled_q55_q89_2026-09-25.json",
+      "bytes": 175357,
+      "sha256": "8dba828403e6d6da9ba16dcec28e53a2271bb26ca68682a70dee17f5d6ae23e0"
+    },
+    {
+      "path": "verify_sampled_manifold.py",
+      "bytes": 2910,
+      "sha256": "f00e69565967310ac913eaec234cca573ea59420a705d429555673e1f50129d2"
+    }
+  ],
+  "extensions": [
+    {
+      "kind": "flrw_record_density_readout",
+      "label": "2026-09-24",
+      "file": "flrw_record_density_readout_2026-09-24.json",
+      "generator": "flrw_record_density_readout_2026-09-24.py",
+      "source_receipt": "source_net_causal_limit_receipt_2026-09-24.json",
+      "scope": "The FLRW count measure M_sigma = sum sigma_j^4 n_j read off the per-layer counts of the current generation's vertical diamonds for four supplied profiles (constant, de Sitter, radiation, matter; sigma_0 = 1, sigma_K = 2): sandwich, expanding count clock with enclosure and proper-time ratio, redshift reading between congruent reference diamonds. Every identity of Lean/Geometry/SourceNetConformalRecordDensity holds at every level through q = 89.",
+      "nonclaims": "the profile is a supplied datum; the finite orders are the flat comoving orders; uniform cells and unit tick; no physical clock; no curvature; finite K",
+      "verifier": "check_flrw_readout recomputes every mass, clock, enclosure and redshift reading from the family receipt"
+    },
+    {
+      "kind": "sampled_level_extension",
+      "label": "2026-09-24",
+      "file": "source_net_causal_limit_q144_sampled_2026-09-24.json",
+      "generator": "q144_driver_2026-09-24.py",
+      "q": 144,
+      "fibonacci_index": 12,
+      "scope": "The record-metric lane at q = 144 (2,985,984 sites, twelve rounds) with stratified sampled pair counting on the three-dimensional family (exact-support limit 500,000) and exact counting on the two- and one-dimensional controls; produced on an r7i.16xlarge in 6,291 s (neighbour table of 1.96e10 entries). Readings: ordering fraction 0.0955 +- 0.0002 at K = 12 (even-K ladder 0.0600, 0.0803, 0.0887, 0.0932, 0.0955), Myrheim-Meyer 4.055, largest interior diamond 3.946, moving tip 0.1024 +- 0.0004, count clock 1.959 against 2, controls 3.017 and 2.004.",
+      "nonclaims": "sampled estimates with standard errors, not exact counts; the exact family receipt's claim boundary (q <= 89) is unchanged; the level has no theory replay row (rer_cross_check levels compared is empty)",
+      "verifier": "check_sampled_extension checks schema, level, counting modes, cone probes, clock arithmetic and the even-K ladder"
+    },
+    {
+      "kind": "manifold_observations",
+      "label": "2026-09-25",
+      "file": "manifold_observations_receipt_2026-09-25.json",
+      "generator": "manifold_observations_2026-09-25.py",
+      "source_receipt": "source_net_causal_limit_receipt_2026-09-24.json",
+      "levels": [
+        8,
+        13,
+        21,
+        34
+      ],
+      "scope": "The manifold-observations lane at q = 8, 13, 21, 34 (produced on an r7i.16xlarge with exact between-count profiles at every level): Myrheim-Meyer dimension on interior diamonds of three sizes at the centre and at up to sixteen off-centre tips, moving-tip diamonds at four rapidities, interval-abundance profiles against fixed-count sprinklings of flat diamonds in 3+1 and 2+1 dimensions, the Benincasa-Dowker action, link-direction multipoles against a uniform reference, and count clocks, all from the event order and cardinalities alone. Readings at q = 34: dimension 4.10 at the centre (six layers), the same reading to within 0.03 at every off-centre tip of the same size; moving-tip diamonds at tip separations 0.23 to 0.81 of T read ordering fractions 0.108 to 0.125 (dimensions 3.73 to 3.92) against 0.145 for the five-layer vertical diamond; the abundance of intervals of 64 to 1024 events matches the sprinkling within 14 percent while links are 23 percent of related pairs against 8.6 percent for the sprinkling; the odd link multipoles vanish and the l = 4 power falls 0.036, 0.023, 0.0060, 0.0016 over the four levels; the two- and one-dimensional controls read 3.01 and 2.00.",
+      "nonclaims": "the family is a layered order, not a sprinkling: links, small intervals and the Benincasa-Dowker action read the lattice scale and are reported as controls; sprinklings are imported comparison controls; no physical clock, spacetime, curvature or continuum limit; the Hawking-King-McCarthy and Malament statements are declared citations, not computed",
+      "verifier": "check_manifold_observations checks the generator pin, the scope flags, every centre diamond's event and pair counts against the exact family receipt, the dimension inversions, the abundance ratios, the action arithmetic, the link count against the edge count, the vanishing odd multipoles and the trend rows"
+    },
+    {
+      "kind": "manifold_sampled",
+      "label": "2026-09-25",
+      "file": "source_net_manifold_sampled_q55_q89_2026-09-25.json",
+      "generator": "source_net_manifold_sampled_2026-09-25.py",
+      "source_receipt": "source_net_causal_limit_receipt_2026-09-24.json",
+      "sampled_receipt": "source_net_causal_limit_q144_sampled_2026-09-24.json",
+      "levels": [
+        55,
+        89
+      ],
+      "scope": "Chain counts C_2, C_3, C_4 and the interval spectrum of the centre diamond, the moving-tip diamond of the causal-limit lane and fourteen off-centre diamonds displaced by L/8, at q = 55 and 89 (4,000 / 3,000 / 800 uniformly drawn events per region, one uniformly drawn partner each, breadth-first searches with the causal-limit lane's exact cone pruning; 3,451 s on an r7i.16xlarge with 56 workers), with the two- and one-dimensional golden controls. Readings at q = 89 (1,081,730 events): the sampled C_2 is 5.40e10 +- 0.15e10 against the exact strict pair count 5.5109e10; the dimensions inverted from C_2, C_3, C_4 are 4.094, 4.034, 4.017 (moving tip 3.88, 3.96, 3.93; controls 3.007, 2.997, 3.014 and 1.99, 2.02, 2.04); the distribution of |I(y,z)|/N over related pairs is closest to the flat 3+1 law of (tau/T)^4 among the flat laws in two to six dimensions, with maximum CDF difference 0.025 (0.076 at q = 55) and mean 0.0103 against 1/105; over fourteen six-layer diamonds plus the centre the C_3 dimension is 4.078 with standard deviation 0.016 and the count-volume coefficient 1.0627 with standard deviation 0.0013.",
+      "nonclaims": "sampled estimates with standard errors from declared seeds, not exact counts (exact enumeration only at q <= 8 in the tests); flat-diamond expectations are comparison values of the declared limit; the family is a layered order, not a sprinkling; no physical clock, spacetime, curvature or continuum limit",
+      "verifier": "check_manifold_sampled checks the generator pin, the scope flags, the flat coefficients and their inversions, the spectrum distances and closest dimension, the continuum references against their closed forms, the centre and moving event counts and tip sites against the family receipts, and the sampled C_2 against the exact (or sampled) strict pair count"
+    },
+    {
+      "kind": "manifold_sampled",
+      "label": "2026-09-25",
+      "file": "source_net_manifold_sampled_q144_2026-09-25.json",
+      "generator": "source_net_manifold_sampled_2026-09-25.py",
+      "source_receipt": "source_net_causal_limit_receipt_2026-09-24.json",
+      "sampled_receipt": "source_net_causal_limit_q144_sampled_2026-09-24.json",
+      "levels": [
+        144
+      ],
+      "scope": "The same chain counts and interval spectra at q = 144 at half the q = 55, 89 sample sizes (4,605,145 events in the centre diamond; 13,188 s on an r7i.16xlarge). The three-dimensional site graph was built chunk-parallel with the per-chunk arithmetic of the pinned module; its neighbour digest equals the sampled q = 144 family receipt and the chunked build equals the sequential build at q = 21 and 34. Readings: the sampled C_2 is 9.95e11 +- 0.38e11 against the sampled strict pair count 1.0128e12 +- 0.0025e12; the dimensions inverted from C_2, C_3, C_4 are 4.076, 4.016, 3.971 (moving tip 3.99, 4.00, 4.03; controls 3.04, 3.02, 3.00 and 2.00, 2.01, 2.03); the centre spectrum is closest to the flat 3+1 law with maximum CDF difference 0.032; over fourteen eight-layer diamonds plus the centre the C_3 dimension is 4.061 with standard deviation 0.045 and the count-volume coefficient 1.0224 with standard deviation 0.0027.",
+      "nonclaims": "sampled estimates with standard errors from declared seeds, not exact counts; the reference pair count at q = 144 is itself a sampled estimate; the chunk-parallel graph driver is not retained, its output is tied to the archived receipt by the neighbour digest; flat-diamond expectations are comparison values of the declared limit; the family is a layered order, not a sprinkling; no physical clock, spacetime, curvature or continuum limit",
+      "verifier": "check_manifold_sampled runs the q = 55, 89 checks at q = 144 against the sampled family receipt, and checks that the graph builder names that receipt by digest, that its neighbour digest equals the receipt's, and that the small-q identity checks hold"
+    },
+    {
+      "kind": "manifold_refinement_reconciliation",
+      "file": "manifold_refinement/receipt.json",
+      "generator": "manifold_refinement/build.py",
+      "table": "manifold_refinement/refinement.csv",
+      "verifier": "manifold_refinement/verify.py",
+      "levels": [
+        55,
+        89,
+        144
+      ],
+      "scope": "Arithmetic reconciliation of all 96 retained sampled regions and dimensional controls, all five sampled flat references, reported marginal chain errors, missing joint/ratio/CDF uncertainty, and all 120 outcomes of the separate q8/q13/q21/q34 clock control. No new sampled execution.",
+      "nonclaims": "Descriptive failure of uniform monotone point-estimate improvement, not statistical rejection of continuum convergence, recovered raw draws, recovered q144 driver, physical population/read-law selection or clock calibration."
+    }
+  ],
+  "current_generation": {
+    "label": "2026-09-24",
+    "family": "source_net_causal_limit_receipt_2026-09-24.json",
+    "carrier": "carrier_source_net_receipt_2026-09-24.json",
+    "family_levels": [
+      5,
+      8,
+      13,
+      21,
+      34,
+      55,
+      89
+    ],
+    "carrier_levels": [
+      5,
+      8,
+      13,
+      21,
+      34,
+      55,
+      89
+    ],
+    "note": "byte-exact mirrors of data/exact/source_net_causal_limit_receipt.json and data/exact/carrier_source_net_receipt.json at the simulator commit in `source`; exact all-pairs counts at every level; carriers through q=89",
+    "generator": "build_causal_poset_2026-09-24.py"
+  },
+  "historical_generations": [
+    {
+      "label": "2026-09-09",
+      "family": "source_net_causal_limit_receipt.json",
+      "carrier": "carrier_source_net_receipt.json",
+      "family_levels": [
+        5,
+        8,
+        13,
+        21,
+        34,
+        55
+      ],
+      "carrier_levels": [
+        5,
+        8,
+        13,
+        21,
+        34
+      ],
+      "source": {
+        "repository": "https://github.com/muellerberndt/oph-physics-sim",
+        "commit": "6870893aa0c05fb2e8e84d8492802027d2f2c3da",
+        "working_tree_base_commit": "0cdc4e5ad693422f3f710e79f4513b25c136fc67",
+        "simulator_worktree_clean": true,
+        "producer_files": {
+          "oph_exact/source_net.py": "33a07d51814e29c5d6a0f206543543fc15819422166d00f24809e76042308e14",
+          "oph_exact/verify_source_net_independent.py": "60b9f6ce31662e3491e7e656a902547ef71f2857477101c241c2136bb5675284",
+          "tests/test_exact_source_net.py": "69a288437a786e94c3315cd1e31dbb6b8f42bb3be508f5ab322ad2668d8298ff",
+          "oph_exact/carrier_source_net.py": "9ad6bb389dc2f53e9442370a4d61603576fae9d0ff5810683740c08672f42bd2",
+          "oph_exact/verify_carrier_source_net_independent.py": "b217b8a27eee823045d13937f897c8d5836cbc784911d62e7df2dc55b6fd0030",
+          "tests/test_exact_carrier_source_net.py": "06939f36e14549db4f4ba51aee67785523ab6db26441fbd6c8eea2d11d4151e7",
+          "oph_exact/carrier.py": "83354f120a0d40d9fd3c04721bbbb3c6140cc3c5bf10655d899e9aa4325804bb"
+        },
+        "research_repository": "https://github.com/FloatingPragma/observer-patch-holography",
+        "research_commit": "af457d6726281e4a979cf9507d6cb2e23088bb13",
+        "research_files_pinned_by_the_receipts": [
+          "code/causal_refinement/source_net_causet.py",
+          "code/causal_refinement/source_net_causet_receipt.json",
+          "paper/tex_fragments/SOURCE_NET_CAUSAL_LIMIT.tex",
+          "Lean/Geometry/SourceNetCausalCone.lean"
+        ]
+      },
+      "result": {
+        "levels": [
+          5,
+          8,
+          13,
+          21,
+          34,
+          55
+        ],
+        "carrier_levels": [
+          5,
+          8,
+          13,
+          21,
+          34
+        ],
+        "central_diamond_myrheim_meyer_dimension_3d": [
+          2.634,
+          2.932,
+          4.149,
+          3.612,
+          4.099,
+          4.091
+        ],
+        "ordering_fraction_3d": [
+          0.3063,
+          0.2414,
+          0.0882,
+          0.1383,
+          0.092,
+          0.0926
+        ],
+        "moving_tip_q55": {
+          "ordering_fraction": 0.1057,
+          "standard_error": 0.0015,
+          "dimension": 3.934
+        },
+        "controls_q55_dimension": {
+          "2d": 3.017,
+          "1d": 2.005
+        },
+        "normalized_count_q55": {
+          "count": 0.172,
+          "flat_diamond": 0.1772
+        },
+        "count_clock_relative_deviation": {
+          "q34": 0.0442,
+          "q55": -0.0464
+        },
+        "carrier_realization": {
+          "readback_metric_scale_to_source_metric": 1,
+          "neighbour_digest_equal_at_every_level": true,
+          "provenance_order_equals_layered_order_at_every_level": true,
+          "intervention_support_equals_future_cone": true
+        },
+        "rer_replay_byte_equal_levels": [
+          5,
+          8,
+          13
+        ],
+        "rer_compared_fields": 28,
+        "source_net_receipt_sha256": "sha256:97c837913b75b2b019428028e114259caedd54345bd5a2efb78abd040f7e11f3",
+        "carrier_receipt_sha256": "sha256:755c7721f719dcf6811f602afa108589dce3fb6bacc92530e6958c6b8b358f64",
+        "central_diamond_inside_cube_3d": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "retained_because": "evidence/support_wiring_776, code/causal_refinement/crossing_read_area_law, code/source_feedback_transport, code/source_native_programs and the particle postdiction ledger pin these bytes and re-hash them in their verifiers; its q=55 pair counts are stratified estimates and its carriers run through q=34",
+      "generator": "build_causal_poset.py"
+    }
+  ]
+}
