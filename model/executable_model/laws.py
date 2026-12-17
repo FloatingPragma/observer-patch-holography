@@ -1,32 +1,13 @@
-"""The registry of candidate laws: every package in model/candidate_laws that has a candidate.py."""
+"""The executable law of the model: the reciprocal seam law in model/candidate_laws/reciprocal_seam_v5."""
 from __future__ import annotations
 
 import importlib
-from pathlib import Path
 
-CANDIDATES = Path(__file__).resolve().parents[1] / 'candidate_laws'
-PACKAGE_ALIASES = {'n4_register': 'mamenas_visser'}
+NAME = 'reciprocal_seam_v5'
 
 
-def package_name(name: str) -> str:
-    """Resolve a stored law identifier or command-line name to its current package."""
-    return PACKAGE_ALIASES.get(name, name)
-
-
-def names() -> list[str]:
-    return sorted(p.parent.name for p in CANDIDATES.glob('*/candidate.py') if p.parent.name not in PACKAGE_ALIASES)
-
-
-def load(name: str):
-    """The candidate.py module of one candidate law."""
-    name = package_name(name)
-    if name not in names():
-        raise SystemExit(f'unknown candidate law {name!r}; candidates: {", ".join(names())}')
-    return importlib.import_module(f'model.candidate_laws.{name}.candidate')
-
-
-def main_candidate() -> str:
-    mains = [n for n in names() if load(n).ROLE == 'main']
-    if len(mains) != 1:
-        raise SystemExit(f'exactly one candidate must have ROLE "main", found {mains}')
-    return mains[0]
+def load(name: str = NAME):
+    """The candidate.py module of the reciprocal seam law."""
+    if name != NAME:
+        raise SystemExit(f'unknown law {name!r}; the model runs {NAME}')
+    return importlib.import_module(f'model.candidate_laws.{NAME}.candidate')

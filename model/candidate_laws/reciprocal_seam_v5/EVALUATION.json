@@ -1,9 +1,8 @@
 {
  "schema": "oph.law_evaluation.v2",
  "candidate": "reciprocal_seam_v5",
- "title": "Reciprocal Seam",
- "role": "main",
- "summary": "The reciprocal seam law records both incoming loads and a fair placement on each odd total. A charged exchange changes the measured link. One pass can leave strict repairs available.",
+ "title": "the reciprocal seam law",
+ "summary": "Each row names one property that OPH needs and grades the reciprocal seam law on it, in the order of the five parts of the story. Demonstrated: a theorem or the records establish it on the stated domain. Partial: a proved or recorded part and a named open link. Open link: the material leaves it undecided. Clocks, fields and spacetime mean the world that observers reconstruct from the records of the settled sphere.",
  "parameters": {
   "port_register": {
    "value": [
@@ -32,25 +31,40 @@
    "provenance": "designed",
    "quantity": "finite primary and terminal scheduling rule"
   },
-  "coupled_current": {
-   "value": "one common setting H_p = P_p - Q_p on the transported five-level stock",
+  "primary_record": {
+   "value": "both incoming loads, one paired report per mutually enrolled gateway",
    "provenance": "designed",
-   "quantity": "geometric port-to-stock coupling, with calibrated signed exposure and proper chart pulses"
+   "quantity": "retained sharp comparison before each material write"
+  },
+  "tie_return": {
+   "value": "fresh independent fair bit and signed incoming contrast retained on the private seam",
+   "provenance": "designed",
+   "quantity": "placement on odd total load"
+  },
+  "work_supply": {
+   "value": "admit both arms with sufficient external work for positive changes of E²/18",
+   "provenance": "designed",
+   "quantity": "no price veto or copying of the internal level"
   },
   "electric_seam": {
    "value": "oriented flux in thirds of e, with charge spectrum [0,1,1,1,0,-3,-3]; a conserving repair or full exchange shifts the same link by the charge entering its first observer",
    "provenance": "designed",
    "quantity": "reciprocal endpoint flux, conserved divergence minus charge and independent sharp comparison cohort"
   },
-  "terminal_analyzers": {
-   "value": "24 held-code coordinates or two axes on the formed weak stock and its original partner, tracing over the electric links after the receiver-frame turn and return; independent clock and collar cohorts",
-   "provenance": "designed",
-   "quantity": "registered internal detector settings"
-  },
   "versioned_observation": {
    "value": "start with each owner’s first jointly read home load or isolated seal, append unseen readings from the previous local versions on enrolled gateways, select the lowest native slot for a duplicate, and seal after one empty update",
    "provenance": "designed",
    "quantity": "classical observer journal rule"
+  },
+  "coupled_current": {
+   "value": "one common setting H_p = P_p - Q_p on the transported five-level stock",
+   "provenance": "designed",
+   "quantity": "geometric port-to-stock coupling, with calibrated signed exposure and proper chart pulses"
+  },
+  "terminal_analyzers": {
+   "value": "24 held-code coordinates or two axes on the formed weak stock and its original partner, tracing over the electric links after the receiver-frame turn and return; independent clock and collar cohorts",
+   "provenance": "designed",
+   "quantity": "registered internal detector settings"
   },
   "settled_contacts": {
    "value": "vacancy and five singles on a finite tree with fixed exterior fluxes",
@@ -81,2739 +95,416 @@
    "value": "on separate preparations, check load after release and use the common booked receiver on arrival",
    "provenance": "designed",
    "quantity": "held reference with an optional calibrated diagonal filter, retaining every refusal"
-  },
-  "primary_record": {
-   "value": "both incoming loads, one paired report per mutually enrolled gateway",
-   "provenance": "designed",
-   "quantity": "retained sharp comparison before each material write"
-  },
-  "tie_return": {
-   "value": "fresh independent fair bit and signed incoming contrast retained on the private seam",
-   "provenance": "designed",
-   "quantity": "placement on odd total load"
-  },
-  "work_supply": {
-   "value": "admit both arms with sufficient external work for positive changes of E²/18",
-   "provenance": "designed",
-   "quantity": "no price veto or copying of the internal level"
   }
  },
  "checks": {
   "native_cell": {
+   "title": "The cell has 12 ports and 30 seams with the incidence of the icosahedron",
+   "why": "Twelve ports carry the twelve gauge currents.",
    "status": "pass",
    "detail": "the labelling is the fixed cell",
    "scorecard_summary": "Each holder has twelve ports, thirty seams and three exterior gateways.",
    "source": "model/candidate_laws/reciprocal_seam_v5/SPEC.md#instruments"
   },
   "seam_cptp": {
+   "title": "Every seam write is a complete quantum operation",
+   "why": "The probabilities of every repair add to one.",
    "status": "pass",
    "detail": "300 complete Kraus families on the directed cell seams",
    "scorecard_summary": "All 300 directed checks use the 49 ordered inputs and trace out both load reports, the private seam and the outgoing field.",
    "source": "model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary"
   },
   "hermitian": {
+   "title": "The port generator of the cell is Hermitian",
+   "why": "Quantum evolution needs real energies and conserved probability.",
    "status": "pass",
    "detail": "largest asymmetry 0.0e+00",
    "scorecard_summary": "The booked one-stock generator is real symmetric. The primary comparison is a recorded channel.",
    "source": "model/candidate_laws/reciprocal_seam_v5/SPEC.md#cell"
   },
   "locality": {
+   "title": "Every coupling joins two ports that share a seam",
+   "why": "A cell acts on its neighbours only.",
    "status": "pass",
-   "detail": "every coupling joins incident registers of one cell",
+   "detail": "every coupling joins ports that share a seam",
    "scorecard_summary": "The booked generator couples adjacent ports. A release uses disjoint layers of enrolled contacts.",
    "source": "model/candidate_laws/reciprocal_seam_v5/SPEC.md#cell"
   },
   "rotations": {
+   "title": "All 60 rotations of the cell preserve the generator",
+   "why": "The gauge theorem uses every turn of the cell.",
    "status": "pass",
    "detail": "commutes with the sixty rotations of the cell (largest defect 0.0e+00)",
    "scorecard_summary": "All sixty proper rotations preserve the booked hand. Fixed ballots select particular contacts.",
    "source": "model/candidate_laws/reciprocal_seam_v5/SPEC.md#cell"
   },
   "rank_three_response": {
+   "title": "The first level above the ground level is a triplet",
+   "why": "The turns of the cell sort its port patterns into pieces of sizes 1, 3, 3 and 5.",
    "status": "pass",
    "detail": "levels above the lowest: 1.381966 x3, 3.000000 x5, 3.618034 x3",
    "scorecard_summary": "The booked generator has a triplet at the first gap. The independent unit-rate instrument and the ordered sweep have different responses.",
    "source": "model/candidate_laws/reciprocal_seam_v5/SPEC.md#cell"
   },
   "federation": {
+   "title": "One local write per gateway covers complete spheres of 20, 80 and 320 cells",
+   "why": "The screen is a sphere of many cells.",
    "status": "pass",
    "detail": "one write on each of the 30, 120 and 480 gateways of the 20-, 80- and 320-cell spheres",
    "scorecard_summary": "One local write per gateway covers all 30, 120 and 480 gateways of the three spheres.",
    "source": "model/evaluation/evaluate.py"
   },
   "parameters": {
+   "title": "Every input is declared, and none is a mass, gauge group or space dimension",
+   "why": "These come out of the law and are never put in.",
    "status": "pass",
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
    "scorecard_summary": "The price, work provision and clock exposures are declared settings. Physical units require calibration.",
    "source": "model/candidate_laws/reciprocal_seam_v5/candidate.py"
   }
  },
- "joint": {
-  "one-law": {
-   "requirement": "Every premise assigned to the law is fulfilled by one unchanged law on one process.",
-   "why": "One process has to produce everything observers see.",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  "einstein-together": {
-   "requirement": "The stress that observers infer from modular flow is the stress carried by the excitations that propagate and interact under the law.",
-   "why": "Gravity and matter have to refer to the same excitations.",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  "matter-together": {
-   "requirement": "Gauge currents act on those excitations through the law's operations; detector, generator, clock and currents refer to the same object.",
-   "why": "Charge belongs to the particles that observers detect.",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  "patch-measurement": {
-   "requirement": "Finite patches measure both the current response and the stress of one bound excitation with their own clocks and records.",
-   "why": "Observers inside the world have to be able to measure both.",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  "relativistic-matter": {
-   "requirement": "The rest energy and the inertia of every bound excitation follow one dictionary.",
-   "why": "Rest energy and inertia agree in our world.",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  }
- },
- "premise_counts": {
-  "law": {
-   "fulfilled": 2,
-   "partial": 2,
-   "open": 138,
-   "fails": 0
-  },
-  "designer": {
-   "fulfilled": 2,
-   "partial": 1,
-   "open": 30,
-   "fails": 0
-  },
-  "import": {
-   "fulfilled": 1,
-   "partial": 0,
-   "open": 2,
-   "fails": 0
-  }
- },
- "premises": [
-  {
-   "id": "PR-01",
-   "name": "confluent terminating repair contract",
-   "statement": "Declared repair moves close every covered local mismatch, overlapping moves complete to a common local diamond on the protected observation quotient, and every accepted nontrivial transaction strictly lowers one declared well-founded measure. Normal endpoints from sources with equal protected observation then agree exactly when the observation identifies consistent states.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "fulfilled",
-   "evidence": [
-    "FOUNDATIONS.md#consensus",
-    "Consensus.lean",
-    "foundations.py"
-   ],
-   "note": "The journals are complete for agreement between enrolled neighbours, ready updates commute and each version lowers the number of missing readings. The proof covers every finite sphere."
-  },
-  {
-   "id": "PR-02",
-   "name": "algebra-state representation of public records",
-   "statement": "Public records are the span of the mutually orthogonal projectors of a projective partition inside a finite complex matrix star algebra. States are read through the trace pairing, and record events use that algebraic readout.",
-   "type": "representation_choice",
-   "role": "designer",
-   "status": "fulfilled",
-   "evidence": [
-    "FOUNDATIONS.md#records",
-    "spheres.py"
-   ],
-   "note": "The nine load pairs are orthogonal projectors that add to the identity on the 49 stocks. Both ends store the pair."
-  },
-  {
-   "id": "PR-03",
-   "name": "operational effect additivity",
-   "statement": "A public frame valuation is additive on every required coexistent effect sum, v(A + B) = v(A) + v(B) whenever A + B is an effect, across measurement contexts. With it the finite Busch-Gleason theorem forces the Born trace form.",
-   "type": "selection_rule",
-   "role": "designer",
-   "status": "partial",
-   "evidence": [
-    "FOUNDATIONS.md#probabilities",
-    "foundations.py"
-   ],
-   "note": "Every compiled history of one contact has additive probabilities and equal values for equal effects. The trace rule belongs to the registered law."
-  },
-  {
-   "id": "PR-04",
-   "name": "declared phase-sensitive effect",
-   "statement": "The matrix I/2 - (2*sqrt(3)/3)*i*(QP - PQ), the Pauli-Y plus projector (I+Y)/2, is one declared phase-sensitive effect; with the two committed real effects it completes fixed-trace two-by-two tomography. The declaration supplies an effect only, not an instrument.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-05",
-   "name": "counting path reference",
-   "statement": "The path-space reference is a supplied initial law times the uniform-step counting weight. Axiom 3 takes this reference as an input; among row-stochastic kernels it is characterized by invariance under relabeling of transition targets at fixed source.",
-   "type": "selection_rule",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-06",
-   "name": "real Legendre enrichment",
-   "statement": "The finite source law fixes its four-corner log-transition action and a bilinear real extension affine in the velocity slot; selecting one real velocity curvature a in L_a = L_0 + (a/2)y(y-1) is a representation choice, since every a > 0 leaves all realized histories unchanged and gives different Legendre-Hamilton systems.",
-   "type": "representation_choice",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-07",
-   "name": "common reference for state and transition selection",
-   "statement": "One common faithful reference serves both Axiom 3 instantiations, and the transition feasible set is the fibre of the complete repaired visible datum of the active collar. On these inputs the state projection selects the Gibbs family and the transition projection selects weighted conditional resampling from the same reference, giving the finite four-law package.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-08",
-   "name": "refinement-uniform low-temperature control",
-   "statement": "A declared indexed regulator family carries one uniform low-temperature tail bound that drives the off-minimum Gibbs mass, and where claimed the entropy excess, to zero with one inverse-temperature threshold across the family. It is needed for regulator-uniform and continuum statements, not for the finite four-law clauses.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-09",
-   "name": "equal-face-weight and barycentric one-third port-dual rules",
-   "statement": "The port-dual measure places equal normalized weights on the twenty faces of the oriented carrier and shares each face weight one third to each incident port, giving port weight 1/12.",
-   "type": "selection_rule",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-10",
-   "name": "port-weight metric and nearest compact-family verdict",
-   "statement": "The normalized port-dual measure is read as the diagonal carrier inner product on port functions, and the discriminator verdict is the nearest classified compact family in the induced bracket-space metric.",
-   "type": "selection_rule",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-11",
-   "name": "compact-Lie classification inputs",
-   "statement": "Three classical facts enter the gauge classification: the splitting L = Z(L) + [L, L] of a compact Lie algebra, surjectivity of the exponential map on compact connected groups, and the classification of compact simple Lie algebras with its dimension list. The bridge steps declared as classical inputs in A5OPH.lean and TrichotomyCases.lean fall under this row.",
-   "type": "external_mathematics",
-   "role": "import",
-   "status": "fulfilled",
-   "evidence": [
-    "../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
-    "../reciprocal_seam_v4/charts.py",
-    "FOUNDATIONS.md#currents"
-   ],
-   "note": "The one-cell classification uses the compact Lie inputs of the gauge paper. The exact booked generators also span the traceless block algebra directly."
-  },
-  {
-   "id": "PR-12",
-   "name": "matter candidate grammar",
-   "statement": "A matter candidate is a pair (S, M): S a stratum of the classified compact locus of the fourteen-parameter equivariant Jacobi variety on the twelve-port carrier, and M a nonempty Z/2-graded complex module of the complexified semisimple bracket at S with zero abelian charges and total dimension at most twelve. The grammar, budget and decision rule are frozen in code/b15_matter_freeze/matter_class_freeze_v1.json.",
-   "type": "selection_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-14",
-   "name": "hadronic transport packet",
-   "statement": "The hadronic vacuum-polarization and spectral input is the pinned KNT19 e+e- hadronic payload (arXiv:1911.00367) registered in code/particles/hadron/empirical_ee_hadrons_sources.yaml. It is compare and transport data for the alpha(m_Z) anchor transport.",
-   "type": "empirical_import",
-   "role": "import",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-15",
-   "name": "clock and energy calibration anchors",
-   "statement": "The construction declares one committed record of an observer to be one Planck time of its clock. Internal modular charge, energy gaps and repair-step counts carry no laboratory units. The attachment to measured clock and energy standards, including conversion to SI units, is an empirical calibration input.",
-   "type": "empirical_import",
-   "role": "import",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-16",
-   "name": "Lorentzian continuum limit of the finite event order",
-   "statement": "Promotion of the finite source event order and the one-plus-three Lorentz carrier to a physical continuum needs one source-selected refinement family with physical event and link identification, two-way order-cone-faithful placements, dense isotropic link directions, calibrated count-to-volume, independent dimension, manifoldlikeness and topology tests, a unique Lorentzian limit and convergent curvature estimators. Stable causality or global hyperbolicity is a further condition wherever a theorem invokes it.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-17",
-   "name": "Local screen-grain calibration",
-   "statement": "The local screen-grain ratio P specifies the area per cell in Planck areas once physical map selection, typed same-quantity identification and Thomson endpoint transport are established.",
-   "type": "numerical_input",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-18",
-   "name": "spherically symmetric radial readout",
-   "statement": "A source distribution on the three-dimensional completion carrier is read through one radial strength profile: the flux through a shell depends on the shell radius alone.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-19",
-   "name": "shell-flux normalization",
-   "statement": "The radial strength times the shell content is the constant source charge on every positive shell, a Gauss-type conservation declaration; with it the inverse-square law follows with the exponent fixed by the carrier dimension.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-20",
-   "name": "equal source-counting measure on the sixty directed source seams",
-   "statement": "The seam move law is selected by an A2-natural, A3-unique projection on the sixty directed source seams: a feasible move simplex, a naturality-invariant objective and a unique minimizer. Given these data the committed theorems force weight 1/60 and one Dirichlet completion generator.",
-   "type": "selection_rule",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-21",
-   "name": "auxiliary oscillator lift of the seam-current generator",
-   "statement": "The dynamics of one transverse mode on the carrier completion is the first-order oscillator lift (A', Pi') = (Pi, -Lambda A) of the spatial symbol. The spatial generator is derived; the second-order evolution shape is declared.",
-   "type": "representation_choice",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-22",
-   "name": "physical-frequency identification for the seam-current symbol",
-   "statement": "A readout frequency omega(k) satisfies omega(k)^2 = dilatedCompletionFourierSymbol(a, k) at a positive chart scale a. Identifying a with a physical length and omega with a laboratory frequency consumes PR-15.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-23",
-   "name": "modular first law for regional entropy",
-   "statement": "The finite first-law pairings satisfy the typed modular flow package: the entropy differential equals the modular pairing, the modular generator splits as 2*pi times the bulk pairing plus the central pairing, and the central pairing equals the edge differential. The continuum diamond-kernel identification reads the bulk entropy variation as the modular charge of the same symmetric regional stress that governs matter propagation, with its energy scale fixed independently of the area response. A stationary ordinary contact-marker reference on the free fixed-double sector has an exact regional modular derivative. After the measured exterior-stock and crossing-contact corrections it gives the action of the native contact clock, with the likelihood gain calibrated by an independent ordinary exchange. Its attachment to the proper-ball kernel still requires a physical clock and geometry identification.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-24",
-   "name": "Independent conservation of regional matter stress",
-   "statement": "The symmetric stress of the propagating matter satisfies the weak Ward conservation identity on the reconstructed chart independently of the Einstein equation. Modular translation measurements give one way to test this identity.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-26",
-   "name": "stationary generalized entropy at fixed volume",
-   "statement": "The first-order bulk entropy variation balances the fixed-volume area variation over 4G, and the declared MaxEnt family has zero normalization rate, unit constraint speed and the Gibbs differential equation.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-27",
-   "name": "small-ball area law with positive Newton constant",
-   "statement": "The fixed-volume small-geodesic-ball area identity holds with coefficient 4*pi*ell^4/15, the ten timelike frames use the same source and a cofinal shrinking family of proper balls carrying the collar, kernel and chart error terms as o(ell^4), the geometric side satisfies the contracted Bianchi identity, and the Newton constant and ball radius are positive.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-28",
-   "name": "physical refinement tower with Newton coupling",
-   "statement": "An Einstein-admissible tower exists with protected boundary fibre, typed common-domain readouts and refinement naturality; the chart is connected, the vacuum reference fixes the metric residue at the chart base, and the coupling carries kappa = 8*pi*G_N.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-29",
-   "name": "layered shell-cardinality law",
-   "statement": "The layered readout graph has exactly shellCoeff * n^2 outward boundary edges at shell n for every positive layer index up to a declared depth. The 20 * n^2 face count of the refinement tower is a subdivision count on one screen, and identifying subdivision frequency with radial layer distance is the declared step.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-30",
-   "name": "layered shell equidistribution",
-   "statement": "Within one shell of the layered readout graph, up to the declared depth, every outward boundary edge carries the same outward flux. It is the discrete counterpart of PR-18.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-31",
-   "name": "layered steady sourcing",
-   "statement": "On the layered readout graph the vertex outflow of the flux equals a declared source supported in the layer-zero ball for every vertex up to the declared depth, so the flux is divergence-free outside the source region.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-32",
-   "name": "Cartesian joint carrier of an observer pair",
-   "statement": "The joint index space of a two-observer regional construction is the Cartesian product of the two observers' label alphabets, with committed instances Fin 13 x Fin 14 for pair (86, 88) and Fin 13 x Fin 13 for pair (86, 247).",
-   "type": "representation_choice",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-33",
-   "name": "two-slot diamond region map",
-   "statement": "The region system of the committed net is the four-region diamond bot < left, right < top, with the scalars at the bottom, the two slot-factor algebras at the sides and the joint algebra at the top.",
-   "type": "selection_rule",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-34",
-   "name": "two-observer slot split",
-   "statement": "Two observers of a pair are read as the two tensor factors of the joint carrier through A -> A (x) 1 and B -> 1 (x) B. For the support-disjoint pair (86, 247) the split rests on a kernel-checked disjointness theorem; the designated pair (86, 88) has overlapping supports.",
-   "type": "representation_choice",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-35",
-   "name": "same-source loop-to-kernel identity",
-   "statement": "The carrier loop classes realized by the source are the six-axis screen gluing classes, and their image under the committed intertwiner sixAxisToKernel generates the full Z6 tensor-action kernel, whose maximal faithful image is (SU(3) x SU(2) x U(1))/Z6.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-36",
-   "name": "family band-selection rules: single complete faithful band and operational cost order",
-   "statement": "The family multiplicity object is a single complete faithful spectral band of the twelve-port adjacency with complex dimension in [3, 5], and the admissible band of least Laplacian seam cost per unit norm is selected. On the carrier the costs are 5 - sqrt(5) < 6 < 5 + sqrt(5), so the rules select the rank-three band.",
-   "type": "selection_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-37",
-   "name": "fine-structure closure map selection",
-   "statement": "The P-closure map of the fine-structure route is a declared selection: one-loop running and matching conventions, the tree-level m_Z closure and continuation masses enter as declared map data.",
-   "type": "selection_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-38",
-   "name": "same-quantity bridge for the P closure",
-   "statement": "The screen detuning reading of P and the electromagnetic return reading are the same typed quantity, so the closure fixed point and the fine-structure return value factor through one invariant.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-39",
-   "name": "physical Thomson readback contract",
-   "statement": "The Thomson endpoint transport attaches to the physical Thomson scheme through a declared readback contract recorded as the anchor alpha_in_thomson.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-42",
-   "name": "horizon record central-charge identification",
-   "statement": "Over the declared repair law (PR-07) the modular weight of the reference splits as -log ref = 2*pi*B + Z, with Z measurable through the repaired visible datum. B is identified with a physical boost energy and Z with the edge record of a physical horizon.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-43",
-   "name": "pointwise-continuous public star-automorphism flow",
-   "statement": "A real-parameter group of star automorphisms of one represented finite matrix algebra is supplied, with identity at zero, the group law and pointwise continuity. The finite Stone converse then represents it by conjugation with a time-independent self-adjoint generator, unique up to a real scalar.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "fulfilled",
-   "evidence": [
-    "FOUNDATIONS.md#locality",
-    "foundations.py"
-   ],
-   "note": "The generator of one matched contact is real symmetric. Its exponential is a continuous group whose unit step is the registered release."
-  },
-  {
-   "id": "PR-44",
-   "name": "finite subsystem split and normalized local-operation interface",
-   "statement": "The finite locality results are read on a supplied bipartite carrier split with a designated local factor and a normalized local operation, a row-normalized classical kernel or a Kraus-complete quantum family; adaptive variants take a supplied scheduler and consultation region. The data give algebraic no-signalling and dependency-cone identities, not spacelike regions.",
-   "type": "representation_choice",
-   "role": "designer",
-   "status": "fulfilled",
-   "evidence": [
-    "FOUNDATIONS.md#locality",
-    "checks.py"
-   ],
-   "note": "The write is complete on two stocks and their link, at 13 incoming fields. Every other register is a separate factor."
-  },
-  {
-   "id": "PR-45",
-   "name": "source-selected real variational dynamics and symmetry data",
-   "statement": "The variational surface is supplied with a positive initial law and transition kernel, a history length, a real record embedding, a real Lagrangian or stiffness and potential, and for Noether transport a differentiable one-parameter transformation with an exact invariance law.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-46",
-   "name": "physical global-form selection attachments",
-   "statement": "Selecting the physical global gauge group among the four quotients compatible with the realized local weights requires a source-complete character category, an instanton or topological normalization and a laboratory flux or line-operator attachment.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-47",
-   "name": "spacetime Spin and fermion-chirality attachment",
-   "statement": "The parity-graded exterior component table is attached to a physical Lorentzian Spin structure, odd-Weyl fermion typing and fermion parity, so that the table grading has spacetime chirality meaning.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-48",
-   "name": "one-Higgs scalar carrier and kinetic-action attachment",
-   "statement": "One complex weak doublet of hypercharge one half is the physical scalar carrier, identified with the declared weak block and given a gauge-covariant kinetic action and normalization.",
-   "type": "representation_choice",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-49",
-   "name": "physical Higgs potential and vacuum attachment",
-   "statement": "The scalar sector carries the renormalizable quadratic-plus-quartic Higgs potential, a stable symmetry-breaking branch and a vacuum attached to the physical electroweak scale.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-50",
-   "name": "physical Yukawa matrices on the declared interaction lines",
-   "statement": "The gauge-invariant up, down and charged-lepton interaction lines are selected on the one-Higgs matter package and carry complete Yukawa matrices with family labels and physical chiral attachment.",
-   "type": "selection_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-51",
-   "name": "common screen-electroweak load and capacity bridge",
-   "statement": "The A5-invariant screen-load line and the electroweak scalar order-unit line are identified by one refinement-natural positive unital readout.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-52",
-   "name": "observer-to-physical-spacetime and causal attachment",
-   "statement": "The finite informational order, the constructed Lorentz target and the event placements are identified with one observer-produced physical spacetime. This needs causal faithfulness, a faithful embedding, a calibrated count or volume measure, manifoldlikeness, independent dimension and topology, compatible rods and operational clocks, stability across a continuum family, a unique limit and convergence of metric, curvature and stress data.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-53",
-   "name": "physical finite-carrier propagation, frame, and comparison attachment",
-   "statement": "A named finite-carrier propagation action is identified with a physical photon or other field sector, with a coherent frame and boost law, a calibrated clock and length scale, a cofinal gluing or continuum domain and an operational wave-packet readout with nuisance and comparison semantics.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-54",
-   "name": "source gauge-field, current, and action attachment",
-   "statement": "The selected compact bracket and matter representation are realized by one source-produced gauge connection, current algebra, field strength, covariant matter operator and local action on one spacetime carrier.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-55",
-   "name": "declared baryon- and lepton-number labels",
-   "statement": "The ten one-generation Weyl-field labels carry the accidental baryon number B and lepton number L used to classify baryon-violating dimension-six multisets and to state Delta B = Delta L.",
-   "type": "selection_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-56",
-   "name": "dimension-six baryon-operator eligibility and contraction grammar",
-   "statement": "Candidate dimension-six baryon operators are ordered four-field multisets on the declared one-generation Weyl table, filtered by hypercharge neutrality, colour triality, weak parity, chirality parity and nonzero baryon label, and tested in the supplied contraction and exterior-algebra grammar.",
-   "type": "representation_choice",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-57",
-   "name": "physical proton state and baryon-violating effective-action attachment",
-   "statement": "The declared fields, baryon labels and operator census are attached to a physical proton state and one low-energy effective action with Wilson coefficients, renormalization conventions, QCD matrix elements and decay readout.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-58",
-   "name": "time-indexed net evolution and time-slice generation interface",
-   "statement": "A source-selected time-indexed or Cauchy-region interface is realized together with net-compatible evolution and a proof that its slice algebra generates the evolved regional algebra.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-59",
-   "name": "declared five-mode exterior component and mask-selection grammar",
-   "statement": "The exterior-matter receipts use the five-mode carrier V = C^3 + C^2 with charges q = 6Y = (-2, 3), the ten nontrivial isotypic rows of its exterior algebra, and the 2^10 subsets of that table; admissibility requires nonemptiness, no row with its conjugate and vanishing of the four displayed anomaly sums.",
-   "type": "selection_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-60",
-   "name": "admissible scheduler class: mismatch non-increase clause",
-   "statement": "Every supported step of an admissible scheduler on the two-register repair carrier does not increase the declared defect mismatch, one unit per raised private defect flag. The all-scheduler defect cut consumes exactly this clause.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-61",
-   "name": "admissible scheduler class: single-register locality clause",
-   "statement": "Every supported step of an admissible scheduler writes at most one of the two registers of the repair carrier.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-62",
-   "name": "admissible scheduler class: unit expected capacity clause",
-   "statement": "The expected declared capacity spend of every step, privateCost plus sharedCost integrated against the kernel row, is at most one unit.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-63",
-   "name": "two-register capacity-split reading",
-   "statement": "The first register of the two-bit repair carrier is the shared network-facing record and the second the private defect flag; privateCost and sharedCost charge one unit per private or shared write.",
-   "type": "representation_choice",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-64",
-   "name": "operational phase-instrument channel realization",
-   "statement": "A phase-sensitive measurement is given by context- and outcome-indexed completely positive trace-nonincreasing state-update maps whose sum in each context is trace preserving, whose induced effects agree with the declared effect table and whose outcome readback agrees with the recorded public outcome. A matrix effect or a Born table alone is no such instrument.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "partial",
-   "evidence": [
-    "FOUNDATIONS.md#probabilities",
-    "foundations.py"
-   ],
-   "note": "On one contact, zero, one or two free steps before the paired report give complete families of updates, and both ends read the recorded outcome. The report after one free step reads phase. It is a separate preparation, because the registered pass makes one report per contact."
-  },
-  {
-   "id": "PR-65",
-   "name": "source-produced phase preparation and readback provenance",
-   "statement": "One source construction supplies the common preparation across the phase and real contexts, selects the phase-sensitive effect or instrument, produces the public outcomes through it, and binds preparation, context, operation, readback and receipt custody to one run.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "partial",
-   "evidence": [
-    "FOUNDATIONS.md#currents",
-    "clicks.json",
-    "foundations.py"
-   ],
-   "note": "The archive binds preparation, setting, outcome and file digest of each booked trial. An instrument selected without the registered detector table is open."
-  },
-  {
-   "id": "PR-66",
-   "name": "declared discrete kinetic term of the temporal Maxwell action",
-   "statement": "The temporal Maxwell packet is the Euler-Lagrange system of one declared discrete action: the local sourced face action with its seam-current coupling, the kinetic term (h/2)|E_n|^2 with E_n = -(A_{n+1}-A_n)/h - d phi_n, and the coupling h <rho_n, phi_n>. The kinetic term and the step h are the declared inputs.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-67",
-   "name": "declared finite one-doublet electroweak grammar",
-   "statement": "The finite electroweak composition uses one declared complex doublet with q = 6Y = 3, a four-parameter weak-hypercharge infinitesimal action with declared positive couplings, and the displayed normalization.",
-   "type": "representation_choice",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-68",
-   "name": "declared finite quartic breaking packet",
-   "statement": "The finite composition declares lambda > 0, a model-shell radius r > 0, the potential lambda (normSq(h) - r^2)^2 and the chosen point (0, r).",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-69",
-   "name": "declared finite Yukawa-line coefficient",
-   "statement": "The finite electroweak composition selects one epsilon-paired doublet-singlet Yukawa line with one declared real coefficient y and evaluates its bilinear at the declared vacuum.",
-   "type": "selection_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-70",
-   "name": "source homogeneous edge position action",
-   "statement": "The physical position action of the compared regime is homogeneous, its direct support is the complete thirty-direction edge orbit of the seam current, and its weights are equal across the thirty directions.",
-   "type": "selection_rule",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-71",
-   "name": "continuous field same-operator sector attachment",
-   "statement": "The compared observable lives in a continuous field sector, and the comparison reads the same operator sector that the source theorem fixes for the seam-derived symbol.",
-   "type": "selection_rule",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-72",
-   "name": "cofinal gluing into the compared regime",
-   "statement": "The finite committed patch embeds cofinally into the compared regime, so that the edge-branch symbol governs propagation at the compared scales.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-73",
-   "name": "declared finite carrier scale",
-   "statement": "One declared positive carrier scale a fills the coefficient slot, giving C4 = -a^2/20, B0 = a^4/840 and B6 = -a^4/12600. The manifold ratios are scale free and select no value.",
-   "type": "numerical_input",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-74",
-   "name": "coherent frame and boost transport",
-   "statement": "One coherent frame carries the comparison, and a boost transport connects it to the source frame of the symbol, so that the intrinsic coefficients are read in a resolved frame.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-75",
-   "name": "preregistered nuisance and coverage readout rules",
-   "statement": "The readout of every eligible comparison isolates nuisance parameters and calibrates joint coverage under rules fixed before exposure.",
-   "type": "representation_choice",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-76",
-   "name": "source-derived positive exclusivity lower bound",
-   "statement": "A pre-exposure same-action, same-sector source theorem fixes a positive lower bound a_min for the admissible scales in comparison units, and the preregistered sensitivity covers every admissible scale at or above it. A null verdict is conditional on this bound.",
-   "type": "numerical_input",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-77",
-   "name": "pathwise weak fairness for canonical adaptive repair",
-   "statement": "Along one canonical adaptive repair run, every site enabled at every step of a tail is eventually selected on that tail. The premise suffices for the eventual constant record to be normal.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-78",
-   "name": "work-conserving canonical adaptive choice",
-   "statement": "At every canonical adaptive repair state, whenever some site has an effective repair, the selected site has an effective repair. This gives a normal horizon bounded by the initial mismatch count.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-79",
-   "name": "bounded waste between canonical adaptive changes",
-   "statement": "From every scheduler index and every reducible canonical repair record, at least one genuine record change occurs among the next q+1 attempts for one declared natural q. The normal horizon is then at most (q+1) times the initial mismatch count.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-80",
-   "name": "sufficient cumulative attempt budget",
-   "statement": "The declared attempt budget B is at least (q+1) times the initial mismatch count for the same bounded-waste value q; every scheduler invocation, including equality stutter, costs one unit.",
-   "type": "numerical_input",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-81",
-   "name": "certified causal read support",
-   "statement": "Every semantic commit declares the register versions on which its enablement, payload, visible label or continuation depends, and the declared support is sound and complete for that dependence; parent edges require parent write-membership, the matching writer and value continuity.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-82",
-   "name": "abstract semantic ancestry acyclicity rank",
-   "statement": "An inhabitant of the abstract SemanticEventLog interface supplies a natural rank strictly increasing across every authenticated direct parent edge, as an acyclicity and well-foundedness witness. The rank is no schedule, clock reading or time coordinate.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-84",
-   "name": "pathwise weak fairness for fixed node attempts",
-   "statement": "Along one attempt run of an input-independent fixed node federation, if one node fails at every step of a tail, that node is eventually selected on the tail.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-85",
-   "name": "bounded waste between fixed node changes",
-   "statement": "From every scheduler index and every non-consensus state of one input-independent fixed node federation, at least one genuine state change occurs among the next q+1 attempts for one declared natural q.",
-   "type": "structural_rule",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-86",
-   "name": "Supplied volume deformation and work convention",
-   "statement": "The energy of a held state is extended to a family H(V) over volumes (for example H(V) = C + A (V/V0)^-alpha or a supplied Hamiltonian dilation), and pressure is read as p = -dH/dV. A complete fixed-volume energy history does not determine this response, so the deformation law, volume metrology and work convention are supplied inputs.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-87",
-   "name": "radial observation map and refinement family",
-   "statement": "A specified radial interval with Dirichlet boundary, a hyperbolic field service and the finite admissible observer readout menu are realized on the native process, together with the refinement family that the smooth effective (1+3) field-description proposition consumes; the native screen operator alone has spectral dimension two and supplies no bulk radial direction.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-88",
-   "name": "second-order boost-null selection clause",
-   "statement": "Every boost difference of a boost difference of the selected two-slot enrichment is a discrete null Lagrangian; the clause is declared and selects the committed mode-extremal Lagrangian over the quartic continuation.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-90",
-   "name": "uniform collar strong conditional-mixing envelope",
-   "statement": "The physical collar family is a faithful finite-range Gibbs regulator family with a uniform boundary-anchor strong conditional or matrix log-density mixing envelope and a sharp collar rate receipt.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-91",
-   "name": "de Sitter capacity-horizon and shock-coefficient dictionary",
-   "statement": "On the inhabited source-bound Einstein branch of the declared level-202 carrier, whose fixed total screen capacity and horizon area are supplied by the census, the pixel calibration and the horizon identification, the capacity ledger is identified with observer mass and the shock coefficient with a physical scale.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-92",
-   "name": "cyclic and standard null-line algebras",
-   "statement": "A uniform cofinal cyclicity receipt holds for every half-line used, every nested pair consumed by Borchers-Wiesbrock is standard with a cyclic relative commutant, and weak additivity holds cofinally on the null blow-up net.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-94",
-   "name": "Protected-defect register on the native process",
-   "statement": "The protected defects of the native process carry the declared five-level code C^3 + C^2 as a commuting record register whose classes are Z6 face fluxes of seam links, with the vector and spinor levels carrying port loads 2 and -3, so that each defect's flux class is a record that observers read and that the native dynamics conserves.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-95",
-   "name": "Gauss-sector central action and antisymmetric occupation",
-   "statement": "On a Gauss-invariant state the code, register and link-end factors of the central element z = -1 of the binary icosahedral group multiply to +1, so the 2pi rotation equals (-1)^(number of quanta) (P2); occupations of the five-level code are lifted antisymmetrically, and the filled reference that would force the antisymmetric lift is not computed (P4).",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-96",
-   "name": "Continuous port phases on the twelve ports",
-   "statement": "Independent continuous phases on the twelve ports extend the finite group of native transports; read on the five-level code they generate S(U(3) x U(2)).",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-97",
-   "name": "Stable one-particle interpretation of a carrier mode",
-   "statement": "For a stable asymptotic interpretation, Q1 requires positive-energy quantization on a physical Hilbert space, Q2 a positive-residue isolated one-particle contribution to the spectral measure, and Q3 the scattering or asymptotic hypotheses of the specified phase.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-98",
-   "name": "native realization of the declared scalar oscillator and quantum walk",
-   "statement": "The declared positive finite scalar oscillator Hamiltonian with its original vacuum and symmetric kick/drift programs (code/m1_vacuum_fidelity) and the declared three-axis unitary Pauli walk on the three-torus with its quasienergy vacuum (code/m1_quantum_transport) are realized by the native process of the executable model on its own carrier, with a physical step duration.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-99",
-   "name": "fixed finite local patch as a domain of the model",
-   "statement": "The frozen finite local domain of 8662 carriers and 11816 seams, with its declared reversing seam transport and unit-counting measure, on which Lean/OphGap/OphOrigWitness.lean proves the sign-twisted incidence operator has full rank, is a domain of the native process of the executable model.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-100",
-   "name": "anomalous collar charge as physical gravitating stress",
-   "statement": "Anomalous modular charge retained on unrecovered overlap collars is a physical local stress that gravitates with the Newton coupling measured on ordinary matter, and the location, density per proper length and per-cut variance per unit baryonic mass of the gravitating collars around galaxies are supplied by one physical source (Premise Collar scale of the dark-sector paper).",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-104",
-   "name": "fixed global record capacity",
-   "statement": "The global record capacity N(a) is positive and constant for every scale factor in the scored range.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-105",
-   "name": "record capacity equals de Sitter horizon entropy",
-   "statement": "The correctable public-record capacity of the declared level-202 screen equals, in nats, the quarter-area entropy A/(4 l*^2) of the same horizon. At fixed census this is the statement that the correctable public epsilon-capacity rate per carrier cell, under a frozen continuation menu, equals P/4 nats and that the whole-screen capacity is extensive, log M = (P/4) C + o(C).",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-106",
-   "name": "physical primordial source map",
-   "statement": "One finite source on the executable process emits the geometric screen scalar, the primitive collar release law and release energy, the conformal precision on the round sphere, conserved stress, a common clock and release surface, a physical scale and a radial observation map, and these map the screen covariance into physical primordial curvature modes entering standard CMB transfer.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-107",
-   "name": "collar generator density as the scalar spectral tilt",
-   "statement": "The infinitesimal reserve generator of the collar has full-collar density P/24, and the weighted orientation-reversal coarea identity assigns its source-facing half P/48 as the tilt of the survival cocycle.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-108",
-   "name": "common bulk field behind the screens",
-   "statement": "One homogeneous isotropic scalar field on a common Euclidean three-dimensional slice, with locally integrable off-diagonal covariance and no contact terms, restricts in one normalization to the observed screens at an unbounded sequence of radii.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-109",
-   "name": "physical dilation intertwiner",
-   "statement": "A physical dilation intertwiner transfers the source survival cocycle with one fixed exponent to the curvature covariance on a homogeneous radial source family, on a common compact log-wavenumber core.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-110",
-   "name": "zero primordial tensor data",
-   "statement": "Primordial tensor modes have zero initial amplitude and zero initial velocity and no tensor forcing on the declared background.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-111",
-   "name": "one common release clock",
-   "statement": "All species are released by a rank-one Gaussian single-clock source on one common release clock.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-112",
-   "name": "flat clock-slice FLRW identification",
-   "statement": "The cosmological background is a clocked FLRW continuation whose spatial Levi-Civita connection has vanishing area-normalized small-loop holonomy.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-113",
-   "name": "horizon-scale coherence of the primordial source",
-   "statement": "The primordial source is coherent across scales larger than the causal horizon of the record-density background at release.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-114",
-   "name": "hot radiation state on a common clock",
-   "statement": "The early federation is prepared in a hot thermal radiation state of declared species, read on one common physical clock.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-115",
-   "name": "source Euclidean slab data for a vacuum",
-   "statement": "The source supplies reversible Euclidean slab data (Q_r, m_r^0, J_r, V_r, a_t,r), with symmetric nonnegative conductance, local potential and slab thickness derived without the target law or sampler output, and compatible refinement.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-116",
-   "name": "screen-to-sky template map",
-   "statement": "A source-derived map carries the A5-symmetric angular template of the screen to the observed CMB sky with a fixed frame and a nonzero transfer at the compared multipoles.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-117",
-   "name": "Integer port counting grammar and quadratic readback cost",
-   "statement": "Port loads on a twelve-port cell are integer record counts with total load twelve, generated by signed append-only events and changed only by conservative whole-unit seam repairs. The physical readback cost of a load vector q is H(q) = sum_i q_i^2. Under these realization premises the all-one split is the unique minimizer, with floor 12 and gap 2.",
-   "type": "declared",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-118",
-   "name": "compact charge maps and sector realizations under refinement",
-   "statement": "A cofinal refinement tail supplies finite-state extendability, center-compatible block-multiplicity embeddings, coherent surjective compact-group maps intertwining the stagewise representatives, and finite collar realizations of every tensor word and projector of the sector category. On the zero-obstruction strict-transport branch the seed carriers with trivial loop action generate the full rigid tensor category of finite-dimensional boundary-group representations, so Doplicher-Roberts and Tannaka reconstruction yield a compact gauge group.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-119",
-   "name": "Geometric cap modular flow on the support-visible subnet",
-   "statement": "On one cofinal refinement tower the support-visible geometric subnet emits nondegenerate oriented round caps with one sphere orientation and one preserved future null cone. The modular automorphism of each cap converges to its cap-preserving conformal flow with the 2*pi normalization, certified by finite cap Bisognano-Wichmann and mixed-GNS receipts on the same tower.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-120",
-   "name": "Transactional commit contract of overlap repair",
-   "statement": "Transaction read sets contain every finite support whose acceptance can change under the write and are revalidated at commit; enabled repairs in one read/write conflict component commit as one aggregate with one restriction-compatible union-collar payload, and aggregate supports are semantically closed. A prepared aggregate survives disjoint commits, every payload is a function of its declared read snapshot, and same-boundary uniqueness uses the preserved boundary-sector map.",
-   "type": "declared",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-121",
-   "name": "Fair-block contraction of noisy repair",
-   "statement": "A noisy asynchronous repair process on the observer-facing quotient has fair blocks of bounded length L that expose and act on every active mismatch class. Each complete block contracts the expected distance D to the exact normal-form set, E[D(B(q))] <= lambda*D(q) + epsilon with 0 < lambda < 1, and within a block E[D(q_t)] <= A*D(q at block start) + beta.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-122",
-   "name": "Prepared-lock quorum certificate protocol",
-   "statement": "Observers run the raw-prepared, lock and decision certificate protocol: certificates carry a quorum of distinct authenticated votes for one value and view, a nonfaulty validator supports one value per view, never signs for a lower view after entering a higher one, records a durable lock only from an assembled lock certificate before committing, and finalizes only on a valid decision certificate. A new leader proposes the value of the highest valid lock certificate under a checked q-message justification, with quorum thresholds 2q >= n + f + 1 for safety and q <= n - f for liveness.",
-   "type": "declared",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-123",
-   "name": "Byzantine fault budget and partial synchrony",
-   "statement": "At most f validators behave Byzantine. After global stabilization time one declared bound Theta absorbs route length, per-edge delay, local processing and the fixed message steps of a protocol phase, and once the pacemaker timeout bound is active a fair view change reaches a nonfaulty leader within boundedly many consecutive views.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-124",
-   "name": "screen cells as independent record carriers",
-   "statement": "The screen record count treats the cells of the screen as independent record carriers, so the count is the product of cell counts (reading (i) of the capacity construction). The alternative reading (ii) refuses the product structure and derives no count.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-125",
-   "name": "public-record definition fixed before evaluation",
-   "statement": "One nonempty family of authorized observer sets is frozen before evaluation and defines which records count as public. Collective, universal-local and quorum publicness are distinct contracts and are not interchanged after the result is seen.",
-   "type": "declared",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-126",
-   "name": "Complete target-blind finite capacity readback",
-   "statement": "For a declared finite instrument, the observable record atoms, authorized joint checkpoint kernels and complete support-overlap graph determine the correctable capacity, without reading a target capacity.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-128",
-   "name": "Declared settings of a finite capacity instrument",
-   "statement": "Capacity comparisons retain the preparation, allowed readings and continuations, marking and relabeling convention of the same finite instrument.",
-   "type": "declared",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-129",
-   "name": "Repair-count orientation statistic and phase-completion pairing",
-   "statement": "A post-hoc raw repair-count product-gap statistic, with its maximizing cycle and tie-break rule, yields a Bool orientation, and one of the two pairings of that Bool with the conjugate pair of complex phase completions is declared physical.",
-   "type": "declared",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-130",
-   "name": "public records are broadcast to their readers",
-   "statement": "Every public record family of the native process is broadcastable: one physical record state yields, for every observer that reads it, a copy whose outcome statistics equal those of the original. The finite no-broadcasting step then forces the effects of an objective family to commute.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-131",
-   "name": "measurement leaves outcome-certain states unchanged",
-   "statement": "Each outcome operation of a native measurement instrument leaves unchanged every state that is certain of that outcome. In the finite-probe form, the instrument returns the n coordinate states and their uniform superposition with probability one.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-132",
-   "name": "six-axis clock stencil resolves the lapse Laplacian",
-   "statement": "On a static region the Laplacian of the clock lapse equals three times the mean of the six icosahedral-axis second-difference clock readings at the probe spacing, so the higher Taylor terms of the lapse are negligible on the stencil.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-133",
-   "name": "quadratic admission scaling of routed balls under refinement",
-   "statement": "Along the native refinement family of routed balls of radius r on N host cells, the admitted fraction n/(N r^2) converges to a constant a while 1/(N r^2) and 1/N tend to zero, so the distinct-pair admission fraction tends to a^2.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-134",
-   "name": "geometry couples to the total modular charge",
-   "statement": "The stress contraction entering the rest-frame Einstein relation equals the total modular charge of all screen sources, luminous or not, with no readout-dependent weight. A geometric excess over the luminous stress is then a non-luminous modular source.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-135",
-   "name": "dark stress lives on the cap collar and is bounded by the recovery defect",
-   "statement": "The cap state has Gibbs bulk weights for 2 pi times a boost datum that is the physical boost generator and vanishes on collar microstates, so the anomalous modular energy of a cap sits on its overlap collar. That energy is bounded by a collar constant times the collar recovery defect, with fixed collar radius and a collar constant bounded uniformly over the physical family.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-136",
-   "name": "collar recovery defect: dense screening and sparse erasure",
-   "statement": "Along the physical family the collar recovery defect at depth delta obeys an exponential recovery envelope kappa B exp(-(delta rho^(1/3) - r0)/zeta) with record density rho and family-common constants, and rho grows without bound in dense regions, so the defect and the dark stress vanish there. In sparsely recorded regions the collar record process acts as a one-bit erasure channel of density p with defect (1 - p)/2.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-137",
-   "name": "deep-regime collar defect law",
-   "statement": "In the sparse-record deep regime the collar defect of a baryonic source is a sum of pairwise independent atomic contributions with common positive variance, one per unit of baryonic mass. Settled cuts around a point source are separated and dense, n r of them within radius r, and each carries anomalous mass equal to the standard deviation of its defect. Hence the anomalous enclosed mass is degree-one covariant in radius, adds in quadrature over independent sources, is nonnegative and nondecreasing in source mass, and grows as r sqrt(Mb a0/G).",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-138",
-   "name": "static spherical halo field equations",
-   "statement": "The exterior of a static spherical halo obeys the radial Einstein equation with zero radial pressure, (r - 2m) beta^2 = m, and radial stress conservation rho beta^2 = 2 p_tan for one effective source on the annulus.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-139",
-   "name": "dark-energy density inverse to record capacity",
-   "statement": "The dark-energy density is kappa/N(a) with one constant kappa (the de Sitter capacity relation Lambda l_P^2 = 3 pi/N with constant l_P), and the physical equation of state is the FRW continuity-defined effective fluid w = -1 - (1/3) dln rho/dln a.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-143",
-   "name": "native repair acts as the declared census quotients",
-   "statement": "On an initially blank connected Interval Echo screen with a reserved blank spanning tree and enough blank chords, every accepted routed strict write maps the census (vacancies v, doubles d, occupied collars m) by (v+1, d+1, m) to (v, d, m+1), and refused requests and all-open native flight leave the census unchanged. At total load two with blank collars and a complete uninterrupted priority sweep, native states map to the three classes blank binary, blank double and marked binary, with one protected bit read from the source occupation on blank inputs and from the published marks on marked outputs.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-144",
-   "name": "unique event labels and one commit per conflict",
-   "statement": "The instrumented native execution log starts with no writer label colliding with scheduled event identifiers, uses each event identifier once and covers the finite event carrier; every certified causal support lies in the quotient-visible registers; and the transaction layer treats mutually overlapping proposals as conflicting and commits one aggregate label per conflict component.",
-   "type": "declared",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-145",
-   "name": "six native axis steps commute on interpreted endpoints",
-   "statement": "The native source emits six accepted positive port-axis step maps whose action descends to the observers' meaning quotient, and for every pair of them and every native presentation state the two orders give the same interpreted endpoint (fifteen endpoint diamonds).",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-146",
-   "name": "primitive repair moves are scalar pair averaging",
-   "statement": "The primitive repair attempts of the native process are exactly the seam moves of the cell, listed once each up to the observer quotient, and each acts on a real scalar load workspace as a linear map supported on its two endpoints that conserves their sum and leaves them equal.",
-   "type": "declared",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-147",
-   "name": "every schedule word law is admissible",
-   "statement": "Every probability law on every finite word space of the native attempt alphabet is a temporally admissible schedule: the native process imposes no state-dependent deletion of attempts and no cross-position coupling on schedules.",
-   "type": "declared",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-148",
-   "name": "Yang-Mills collar repair generator",
-   "statement": "The repair generator of the Yang-Mills construction is a finite sum of collar repairs, each an exact orthogonal conditional expectation onto its repaired subspace, pairwise commuting, with a strictly positive rate floor over finitely many collar types; on a uniform hidden collar fiber the relaxation is positive semidefinite, invariant under the full symmetric group of the fiber, with kernel the fiber-constant functions.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-149",
-   "name": "continuum transfer of the repair gap to Yang-Mills",
-   "statement": "The continuum repair generator has nonzero spectrum bounded below by the finite-stage floor c_*, and the continuum Yang-Mills Hamiltonian has the same nonzero spectrum as that generator (Schwinger-function convergence, reflection positivity, Osterwalder-Schrader reconstruction, nontriviality).",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-150",
-   "name": "model values of the gateway and loop lemma inputs",
-   "statement": "The finite data that the gateway and loop-vacuum lemmas take as inputs are those of Interval Echo: the gateway columns of the isolated-cell triplet projector have Gram diagonal 1/4, antipodal entries -1/4 and other entries plus or minus 1/(4 sqrt 5) on the stored 20-, 80- and 320-cell boards, and on the ordered excess-vacancy sector the triangular-exchange read obeys 0 <= A_{r,ab} <= P_r with P_r the vacancy-at-root projector.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-151",
-   "name": "written-field values of the charge lemma inputs",
-   "statement": "The written-field extension of Interval Echo supplies the inputs of the SourceLaw charge lemmas: an enabled contact at exposure pi/8 swaps its two material occupations, reverses the written seam head and has unit amplitude; the energy on a single signed end is a sum of positive edge weights times squared amplitude differences plus a nonnegative degree-five occupation cost; the stay amplitudes of the two opposite charge preparations add to a ground state that free flight fixes and every ring-energy projector annihilates; and on the 420 cells of the stored boards the degree-preserving rotation has four three-port orbits with head counts minus charge occupations summing to 30 - q.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-154",
-   "name": "register-Clebsch boundary relations",
-   "statement": "At the register boundary the down-type and charged-lepton Yukawa couplings obey y_s = y_mu/3 and y_d = 3 y_e, and transporting the boundary ratio to another scale uses one flavor-universal factor.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-155",
-   "name": "lepton register branch weights",
-   "statement": "The singlet and centred-plane coefficients of the charged-lepton register carry the branch weights idle 1 - p, agree p/2 and each oriented repair p/4, with equal activity in the two factors.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-156",
-   "name": "Body mass parameter and observer frame on the Lorentz module",
-   "statement": "A free body is represented by one positive mass parameter times a future unit-timelike frame of the Hermitian Lorentz module, and one further unit-timelike frame is the observer whose rest space carries the spatial readout. The physical reading takes the mass parameter as the rest energy of one model excitation, the same parameter as its inertia, and the frames as the motion of that excitation and of a model observer.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-157",
-   "name": "Plane-wave phase and free translation flow of a body",
-   "statement": "The state of a free body of declared mass carries the plane-wave phase p.x - E t of its four-momentum, and free evolution is translation along a declared frame worldline acting on wave functions by precomposition. The physical reading takes the phase rate along the worldline as the internal clock of the body and the spatial phase gradient as its momentum readout.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-158",
-   "name": "Discrete worldline clock action of a body",
-   "statement": "The kinematic sector of a body is governed by the discrete worldline action that sums the (+---) Lorentz square of the step increments of its path, added with relative coefficient one to the seam Maxwell window action, and varied with endpoints fixed on a declared step window.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-159",
-   "name": "Bodies move by seam steps of the embedded cell",
-   "statement": "Bodies move along seam-step worldlines of the embedded carrier: at each step a body rests or crosses one signed seam of the twelve-port cell, its spatial position is the cumulative sum of the embedded seam vectors in Z[phi]^3, and its dynamics is compared only within the declared closed two-step, shifted one-step and in-block rest-diluted variation classes.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-160",
-   "name": "Step index to proper-time dictionary (source clock and duration)",
-   "statement": "In the declared chart the shared step advances coordinate time by tau, with the Maxwell step h equal to tau under rest-clock calibration. A hosted rest process uses that step index, and a moving clock accumulates the proper intervals of its trajectory, including sqrt(tau^2-4) on a timelike hop of spatial length two. The schedule declares one field step per comparison round, with joint readings at equal record counts, and the clock declares one tick per committed record, so a resting observer's step index counts its record ticks while it commits records; a sealed catalogue adds no tick.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-161",
-   "name": "Hopping point charge coupled to the seam Maxwell field",
-   "statement": "A charged body is a point charge hopping along the ports of the cell and coupled to the seam Maxwell field by the declared minimal-coupling shape with the committed source weights. The alternative E-paired interaction pairs the worldline increment with the seam electric field through the embedded seam directions at a free relative normalization, and its induced port load is identified with a declared charge at kappa = -(q h)/(12 - 4 phi).",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-162",
-   "name": "Screen ports and Gram quotient as rest-space directions",
-   "statement": "The twelve ports and thirty seams of the screen cell are spatial directions of an observer rest space: ports map to the icosahedral rays (0, +-1, +-phi) by the canonical equivariant assignment, and the rank-three port Gram quotient maps isometrically onto the rest space of a selected frame. The negated assignment satisfies every fidelity clause, so the identification is a selection among equivariant embeddings.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-163",
-   "name": "One record for the phase instrument and the repair reference",
-   "statement": "The common-world record carries one state that is a fixed point of the pinching by the diagonal record partition, and the reference law of the declared repair law equals, entry by entry, the diagonal of the preparation state of the phase instrument, so that the first-law datum and the phase instrument refer to the same preparation.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-164",
-   "name": "Lorentz event atlas with coincidence classes and frames",
-   "statement": "Model events carry coordinates of the Hermitian Lorentz module in a family of charts: raw record germs form an event-coincidence equivalence on which the coordinate readback is constant, every event is visible in every chart, chart overlaps are related by one time-oriented affine Lorentz cocycle with identity and triple-overlap laws, record displacements used for celestial soldering are future-null, and every event carries a future unit-timelike observer frame transported by the cocycle.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-165",
-   "name": "Order-faithful placement of executed events",
-   "statement": "The authenticated executed events of the model admit a placement in the Lorentz module, with spatial readback in the rank-three source quotient and time coordinate equal to a positive scale times canonical source height, such that every authenticated parent edge stays inside the future cone and causally unrelated events lie at spacelike separation; generated ancestry then coincides with the future-causal cone order in both directions.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-166",
-   "name": "Observer-net regions placed in the Lorentz module",
-   "statement": "The regions of the committed finite observer nets (the rich-fibre and partition nets), with their order and disjointness relation, are regions of the model records, and the declared vertex maps place them in the Lorentz module so that region inclusion is the causal order of their vertices.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-167",
-   "name": "Metric coarsening of the event population into a kernel action",
-   "statement": "The conductances and volume masses of the scalar field action come from the finite event population of the model by the declared metric coarsening: a source-word menu in a response-metric ball, clipped Voronoi volume weights, the radial kernel 45(1 - r/epsilon)_+/(pi epsilon^5) and a declared scalar mass and speed, with epsilon -> 0 and h/epsilon^2 -> 0 under refinement.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-168",
-   "name": "Linearized vacuum wave chart for tidal reads",
-   "statement": "Far from sources the effective geometry of the model is a linearized Minkowski chart carrying a plane metric perturbation with null wave covector (s, 0, 0, -s) and transverse-traceless plus and cross amplitudes, read by observers through relative accelerations of test arms.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-169",
-   "name": "Integer-division black-hole emission and ringdown comb template",
-   "statement": "A black-hole emission step divides the horizon record dimension by an integer k >= 2, lowering the entropy log d by log k, and the ringdown comb reads tooth frequencies f_k = f0 + s ln k with scale s proportional to c^3 g(chi)/(16 pi^2 G M) and offset f0 = m Omega_H/(2 pi) in one detector frame; the integer-division selection, normalization, linewidth and synthetic reference are imported.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-170",
-   "name": "Comoving record production at constant event density",
-   "statement": "On an expanding layered source history each comoving cell produces n_j = kappa sigma_j^4 records per layer for a supplied scale-factor profile sigma_j, which is one constant physical event density, and the redshift of a signal emitted at layer e and received at layer 0 is 1 + z = sigma_0/sigma_e.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-171",
-   "name": "One nat of cut entropy per crossing read",
-   "statement": "Each unordered one-layer read that crosses a surface carries one nat of cut entropy, so the crossing count of a surface is its entropy, and the coefficient of the resulting area law equals 1/(4 l^2) for the physical Planck length l.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-172",
-   "name": "faithful native lowering of classical record processes",
-   "statement": "One complete source law realizes the generated graded process theory of cofinal independent classical registers, protected versions and finite local maps, with one retained-record flight and its translated, rotated and positively scaled family, waits, and finite sequential and parallel composition; every finite process has an intervention-faithful, refinement-compatible native lowering that keeps all intermediate events and costs.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-173",
-   "name": "composition rules for local clocks and records",
-   "statement": "Local clocks and records compose as declared: independent classical preparation, a clean cofinal workspace, reversible NOT and Toffoli gates and finite simultaneous composition with vanishing whole-program overhead (LC1); an affine operational attachment to the response ideal with local directional coverage, carrier-covariant latency and a positive uniform quadratic expansion of its square (LC2); complete dependency accounting, time-faithful small-step refinement and localized intermediate interventions with all other caches fixed (LC3).",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-174",
-   "name": "Lossless independent interventions and dense observation",
-   "statement": "Every named input tuple is independently variable at its publication boundary while all other records and caches stay fixed, and a decoder recovers it from the complete finite transcript including control, timing and metadata; the dense specialization supplies q = n^2 sites per axis, radius L/sqrt(q), layer duration L/(c sqrt(q)) and horizon L/c.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-175",
-   "name": "Ranked observer history on an affine timelike line",
-   "statement": "The records of an observer carry a rank that strictly increases along its record order, and in one chart of a Lorentz event atlas its events lie on one affine future unit-timelike line parametrized by that clock reading.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-176",
-   "name": "Two clocks compared at shared public events",
-   "statement": "Records of two observer clocks are identified with the same public events, and the two clocks are related by a positive affine map on those events, so that two ordered shared events fix rate and origin and a third shared event tests the relation.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-177",
-   "name": "Publicization as a pinching generator with a rate",
-   "statement": "Publicization of records acts on the observer algebra as the conditional-expectation generator L = gamma (E - id), where E is the pinching onto a finite projective record partition and gamma >= 0 a common repair rate, written in GKSL form with the partition projectors as jump operators; several collars act with nonnegative rates.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-178",
-   "name": "Conjugation-equivariant record kernel and even preparation",
-   "statement": "The native record kernel intertwines a declared record conjugation that exchanges particle and antiparticle classes on its input and output records, and the preparation is conjugation-even.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-179",
-   "name": "Finite charge continuity promoted to a Ward identity",
-   "statement": "The finite continuity identity of a protected charge comes from the native source at each regulator, charge and current transport together along a directed cofinal refinement family with a positive regulator scale tending to zero, and the finite continuity converges to a continuum Ward identity on a realized chart and tower.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-180",
-   "name": "pair-mean repair machine running declared observer programs",
-   "statement": "The native repair acts as the deterministic scalar pair mean on seam-adjacent real registers, and observers run declared finite programs on it with supplied preparations, rail embeddings, routes and supported layouts, schedules, controllers, publication instruments, possible-observation relations and error allowances, as in the source-native accumulator, bank, bus, shuttle, checkpoint, publication, read-selection and routing constructions.",
-   "type": "declared",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-181",
-   "name": "Compiled Boolean node federations run on the native repair",
-   "statement": "The native repair process realizes the compiled fixed node federations of the computation library: Boolean registers held as records, one node observer per compiled formula constraint that checks and repairs only its own constraint, and a scheduler that selects failing nodes.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-182",
-   "name": "Native refinement tower of observer and record fibres",
-   "statement": "The native process supplies a nonconstant directed refinement tower. At every refinement level it has finite observer and record fibres, commutative public record algebras inside finite private matrix algebras, one selected density state and one generator per observer, and functorial refinement maps that preserve record order, public algebras, record representatives, state pairings and generators.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-183",
-   "name": "Regional observer net with access cuts, coverage and descent",
-   "statement": "At each refinement level the native process assigns star subalgebras to a finite system of observer regions with isotony, commutation on disjoint regions and state-compatible conditional-expectation restrictions. Each observer has an access cut (a support region and an accessible algebra containing its own records), a region is covered by its declared subregions, and compatible local sections glue uniquely.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-184",
-   "name": "Operational observers of the native process",
-   "statement": "Every observer patch of the native process satisfies the seven operational clauses at every refinement level: an accessible algebra containing its public records, a self-readback that fixes its records, records preserved by its persistence generator, record-conditioned interventions that preserve the accessible interface, a non-regressing record prediction map, continuation of label, readback and prediction under refinement, and readable evidence that agrees with an overlapping observer on restricted records.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-185",
-   "name": "Refinement naturality of native repair, readback and settled endpoint",
-   "statement": "Raw refinement maps between regulators cover the public quotient maps and intertwine the public readbacks, the labelled repair moves and the normalizers. Regional restriction agrees with the natural repair map, and the settled public endpoints form one branch that is coherent under the fine-to-coarse maps.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-186",
-   "name": "Coherent state on the completed observer colimit",
-   "statement": "The native process selects a coherent observer family across refinements and a normalized positive functional on the C*-completion of the observer-algebra colimit that restricts to every stage state. Its GNS representation carries the regional algebras and the dynamics used by the QFT attachments.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-187",
-   "name": "Euclidean cone geometry as the physical field metric",
-   "statement": "The screen's field sector lives on the 13-vertex, 42-edge, 20-tetrahedron cone over the icosahedral surface with the Euclidean embedding of its vertices. The Whitney edge and face mass pairings of that embedding, and shape-regular refinements of the same cone, are the physical metric and continuum family of the electromagnetic and charged-matter fields.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-188",
-   "name": "Canonical quantization of the classical field modes",
-   "statement": "The quantum field sector of the native process is the canonical bosonic quantization, with a positive Planck parameter, of the positive classical normal modes of the declared Whitney field action, so that photon states are occupation states of those modes with energies ħω(n + 1/2).",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-202",
-   "name": "Common source for photon and baryon transport",
-   "statement": "The same physical spacetime and matter history supply a perturbed FLRW metric, photon and baryon distributions, Thomson scattering with polarization, baryon loading and recombination visibility, on the domain of the tight-coupling and line-of-sight derivations.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-203",
-   "name": "Minimal spin coupling on the identified charged sector",
-   "statement": "On the identified spin-one-half charged sector the weak-field kinetic term is the minimal Dirac operator with calibrated covariant momenta and curvature, and at tree level there is no independent Pauli dipole operator or additional spin interaction at the order being compared.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-204",
-   "name": "Physical resonance interpretation of an unstable electroweak mode",
-   "statement": "The same physical sector supplies production and decay amplitudes with a gauge-independent complex resonance pole, a positive width and channel residues compatible with its quantum numbers and predicted couplings.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-205",
-   "name": "Observation-selected spherical subdivision level 202",
-   "statement": "The cosmological simulator is supplied with the observation-selected uniform level L=202: four child triangles per parent, twenty root faces, and one echosahedron per triangle. The observational selection uses the common area and horizon calibration with the stated flat dust-plus-vacuum clock and tracer model.",
-   "type": "calibration",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-206",
-   "name": "Present matter fraction in the flat background benchmark",
-   "statement": "The radiation-free benchmark sets the matter fraction at a=1 to the Planck 2018 base flat Lambda-CDM benchmark value 0.3153 and conserves pressureless matter thereafter.",
-   "type": "calibration",
-   "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  },
-  {
-   "id": "PR-207",
-   "name": "Calibrated level-202 screen is the observer's de Sitter horizon",
-   "statement": "The complete level-202 screen, with calibrated area P l*^2 per cell, is the causal horizon of the observer's four-dimensional de Sitter branch: its total area C P l*^2 equals 12 pi / Lambda as observers measure it on the same process, for example by static-shell lapse, ingoing null tangency or causal-diamond waist readbacks.",
-   "type": "derivable",
-   "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
-  }
- ],
- "measurement": {
-  "label": "Probability of label 5 at observer 0 after the strict 16–12 offer, the recorded 0–16 tie and two free contacts on the prepared Level 1 path",
-  "value": 0.28366961631,
-  "standard_error": null,
-  "source": "model/candidate_laws/reciprocal_seam_v5/readings.json",
-  "pointer": "/strict_source/2/after_both_offers",
-  "error_pointer": null
- },
  "requirements": [
   {
-   "id": "axioms",
-   "title": "The three OPH axioms",
-   "purpose": "Full foundational contracts. A finite witness can establish a clause while common-regime completeness and refinement remain open. The PR identifiers are related ledger entries.",
-   "sources": [
-    "claims/axiom_registry.yaml",
-    "docs/AXIOM_REFERENCE.md"
-   ],
+   "id": "history",
+   "title": "1 · A patch is a history",
+   "intro": "On the settled sphere the patch of surface around an observer holds that observer's history, and the history on a patch reads as a quantum field in two space dimensions and one time.",
    "criteria": [
     {
-     "id": "A1",
-     "title": "Oriented observer-patch federation and spherical support",
-     "why": "The screen: observers hold overlapping patches of one sphere.",
-     "requires": "Exhibit the local patch algebras and state/record/refinement maps on fielded oriented icosahedral cells, the degree-one spherical support bridge, and a faithful closed twelve-port current response exhausting observable response directions naturally on the declared cover.",
-     "sources": [
-      "claims/axiom_registry.yaml",
-      "docs/AXIOM_REFERENCE.md"
-     ],
-     "premises": [
-      "PR-02",
-      "PR-11"
-     ],
-     "status": "partial",
-     "note": "On Levels 1 to 4 the rings of homes close into one oriented sphere, and each sphere from Level 2 up covers the next coarser one once. Every home has the same booked twelve-current service. A rule that carries this service between sphere levels on the same records is open.",
-     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#support",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
-      "model/candidate_laws/reciprocal_seam_v5/SPEC.md#instruments",
-      "model/candidate_laws/reciprocal_seam_v4/charts.py"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Homes on four complete spheres form one oriented screen. Carrying the twelve currents to the next finer sphere is open."
-    },
-    {
-     "id": "A2",
-     "title": "Observer agreement",
-     "why": "Public facts exist because overlapping observers agree.",
-     "requires": "Transport the same public effects and outcomes across overlapping observers, translations, chains of refinements, and proper carrier rechartings. Derive accepted overlap holonomy and its projective implementer in the connected response group on the same histories, modulo the centralizer.",
-     "sources": [
-      "claims/axiom_registry.yaml",
-      "docs/AXIOM_REFERENCE.md"
-     ],
-     "premises": [],
-     "status": "partial",
-     "note": "Seven Level 202 observers recover the same opening histories across 1,594,628,602 entries and share 152,773,440 origins. Both ends of every accepted contact hold the same report. On each complete sphere of Levels 1 to 4, closed routes of accepted contacts from observer 0 realize all sixty rotations of the cell. The registered pulses implement them by 120 operations generated by the twelve currents. The routes compare charts and no archived stock has travelled around one. The registered reporting cut, matched services and anchors are supplied. Transport of every public effect between sphere levels is open.",
-     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#agreement",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/PREFIX.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/prefix.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/interface/Interface.lean",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/collar5.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/collar4.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/LOADS.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/decisions.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/interface/FairBits.lean",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/SURFACE.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/surface.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/stock.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/InsideOut.lean",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/bridge/README.md"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Observers agree on every shared report, and closed routes realize all sixty cell rotations. Agreement between sphere levels is open."
-    },
-    {
-     "id": "A3",
-     "title": "Conditional maximum randomness",
-     "why": "Observers assume nothing beyond what their records say.",
-     "requires": "From the repair and record grammar supply the feasible family, faithful reference and positive weights. Realize its unique weighted relative-entropy minimizer on the jointly separating accessible cover with exact constraint satisfaction and compatibility under overlap and refinement.",
-     "sources": [
-      "claims/axiom_registry.yaml",
-      "docs/AXIOM_REFERENCE.md"
-     ],
-     "premises": [],
-     "status": "partial",
-     "note": "At each contact the known total and the least square sum fix the possible load pairs. The law spreads evenly over them for all 49 inputs at 13 fields. This is the unique relative-entropy minimum against the uniform reference for every positive weighting of the two ends. One projection for the history of a whole sphere and its behaviour between levels are open.",
-     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#randomness",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
-      "model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary",
-      "model/candidate_laws/reciprocal_seam_v5/marginals.py"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Given both reports, every balanced outcome is equally likely. The same choice for a whole sphere is open."
-    }
-   ]
-  },
-  {
-   "id": "finite-theorems",
-   "title": "Finite theorem premises and executable witnesses",
-   "purpose": "Each bounded row names its source, menu and sector. The confluence, public probability and global gauge rows make explicit the additional premises needed to transfer those witnesses.",
-   "sources": [
-    "paper/executable_observer_construction.tex",
-    "paper/reality_as_consensus_protocol.tex",
-    "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex"
-   ],
-   "criteria": [
-    {
-     "id": "FT-SEAM",
-     "title": "Exact directed seam write",
-     "why": "The repair step that every settled record comes from.",
-     "requires": "On the blank seam register preserve total integer load, minimize the two squared endpoint loads, use a load-independent fair tie bit, and respect endpoint exchange. Verify the exact decrease for strict classical writes.",
-     "sources": [
-      "paper/executable_observer_construction.tex",
-      "Lean/ObserverPatchHolography/DirectedSeamRepair.lean"
-     ],
-     "premises": [],
+     "id": "H-BALL",
+     "title": "A journal is a ball of contacts",
+     "why": "An observer's history is what reached it, one contact per round.",
+     "requires": "Version r of every journal holds exactly the first readings of the cells within r contacts.",
      "status": "demonstrated",
-     "note": "On a blank primary seam the two sharp reports conserve the total. Each odd total has a fresh independent fair bit selecting the nearest integer pair. Reversing the ends complements this bit. Every strict input lowers the quadratic sum by two. The analytic formula holds for every integer incoming flux. The replay checks 49 ordered stock inputs at each of 13 fields. This is local balancing under the declared work provision. A complete pass can leave strict pairs.",
+     "note": "Proved for every contact graph. Observer 0 of the level 202 cut holds 284,099,809 readings at version 13,952.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary",
-      "model/candidate_laws/reciprocal_seam_v5/dynamics.py",
-      "model/candidate_laws/reciprocal_seam_v5/checks.py",
-      "model/candidate_laws/reciprocal_seam_v5/readings.json",
-      "model/candidate_laws/reciprocal_seam_v5/test_instrument.py",
-      "Lean/ObserverPatchHolography/DirectedSeamRepair.lean"
-     ],
-     "full_credit": {
-      "kind": "construction",
-      "scope": "Sharp ordered inputs of the blank primary seam, with access to the declared work supply.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/checks.py"
-     },
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "All 49 inputs reach the pair minimum. Each strict repair lowers the squared load sum by two."
-    },
-    {
-     "id": "FT-BAND",
-     "title": "Native repair selects and the candidate carries the rank-three Gram band",
-     "why": "Repair itself singles out the three directions of space.",
-     "requires": "Use the oriented 12-port incidence and the balanced binary repair sector with independent unit-rate seam attempts. Derive the centered mean −L/2 and identify the slow projector G/4. Supply an explicit map intertwining the candidate’s finite response with L/2 on this sector and verify it carries all three directions on the cell.",
-     "sources": [
-      "paper/screen_microphysics_and_observer_synchronization.tex",
-      "Lean/Screen/PortGramRepairBand.lean",
-      "paper/executable_observer_construction.tex"
-     ],
-     "premises": [],
-     "status": "demonstrated",
-     "note": "The criterion supplies independent repairs at unit rate on one cell. The primary write then gives the mean drift −L/2 on all 924 balanced words. The map b → bP carries it to the booked hand L/2 with the exact projector P = G/4 of rank three. The sealed sphere pass offers each gateway once and makes no claim to these rates.",
-     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/SPEC.md#cell",
-      "model/candidate_laws/reciprocal_seam_v5/checks.py",
-      "model/candidate_laws/reciprocal_seam_v5/readings.json",
-      "Lean/Screen/PortGramRepairBand.lean"
-     ],
-     "full_credit": {
-      "kind": "construction",
-      "scope": "One twelve-port cell in the balanced binary sector, with the independent unit rates of the criterion.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/checks.py"
-     },
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Independent repairs on one cell relax slowest in exactly three directions, on all 924 balanced words."
-    },
-    {
-     "id": "FT-RECORD",
-     "title": "Orthogonal local pointer records",
-     "why": "A fact gives the same answer when it is read again.",
-     "requires": "For a declared finite reader, implement distinguishable orthogonal outcome labels retained in physical registers with a certain immediate reread on the same record.",
-     "sources": [
-      "paper/executable_observer_construction.tex",
-      "Lean/EventAlgebra/NoBroadcastingAdapter.lean"
-     ],
-     "premises": [
-      "PR-02"
-     ],
-     "status": "demonstrated",
-     "note": "The nine load pairs are orthogonal projectors that add to the identity on 49 stocks. Each end stores the pair. The home reading has its own register and returns the same value after the pass. Both ends agree on every accepted contact of four complete spheres, and a changed report is rejected.",
-     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#records",
-      "model/candidate_laws/reciprocal_seam_v5/spheres.py",
-      "model/candidate_laws/reciprocal_seam_v5/spheres.json",
-      "model/candidate_laws/reciprocal_seam_v5/test_spheres.py",
-      "Lean/EventAlgebra/PublicRecordAlgebra.lean"
-     ],
-     "full_credit": {
-      "kind": "record",
-      "scope": "Paired load reports and home readings on the complete spheres of Levels 1 to 4.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/spheres.py",
-      "observer": "The two ends of each accepted contact.",
-      "instrument": "The primary comparison of both incoming loads, then a second reading of the stored fields.",
-      "clock": "Each home’s own order of visits.",
-      "outcomes": "Equal pairs at both ends of every accepted contact and an unchanged home reading after the pass."
-     },
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Both ends keep the same pair of loads, and the home reading stays unchanged through the pass."
-    },
-    {
-     "id": "FT-LOCAL",
-     "title": "Disjoint finite operations preserve a remote marginal",
-     "why": "No observer can signal without contact.",
-     "requires": "Give a tensor-factor split and a complete normalized operation acting on finite support. An observer whose registers are entirely disjoint retains its marginal after outcomes are summed.",
-     "sources": [
-      "paper/executable_observer_construction.tex",
-      "paper/reality_as_consensus_protocol.tex"
-     ],
-     "premises": [
-      "PR-44"
-     ],
-     "status": "demonstrated",
-     "note": "The write acts on two stocks and their link. Its outcomes add to the identity on 637 joint input columns. The locality theorem then keeps every marginal of a disjoint register when the outcomes are summed.",
-     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#locality",
-      "model/candidate_laws/reciprocal_seam_v5/checks.py",
-      "model/candidate_laws/reciprocal_seam_v5/readings.json",
-      "Lean/ObserverPatchHolography/Locality/NoSignalling.lean"
-     ],
-     "full_credit": {
-      "kind": "construction",
-      "scope": "One primary contact with 49 stocks and 13 incoming fields, beside any disjoint register.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/checks.py"
-     },
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Every write on a contact is complete, so the statistics of a distant observer stay the same."
-    },
-    {
-     "id": "FT-FLOW",
-     "title": "Finite continuous free evolution",
-     "why": "Quantum theory evolves continuously between readings.",
-     "requires": "On the declared finite free sector identify a Hermitian generator and its continuous automorphism flow. The laboratory clock and time-dependent interventions are separate measurements.",
-     "sources": [
-      "paper/executable_observer_construction.tex",
-      "paper/observers_are_all_you_need.tex"
-     ],
-     "premises": [
-      "PR-43"
-     ],
-     "status": "demonstrated",
-     "note": "The generator is real symmetric for all 252 combinations of vacancies, singles and fields. Its exponential is a continuous group whose unit step equals the release. The parameter counts matched contacts. A clock reading is a separate measurement.",
-     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#locality",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
-      "model/candidate_laws/reciprocal_seam_v5/dynamics.py",
-      "Lean/Dynamics/StoneConverse.lean"
-     ],
-     "full_credit": {
-      "kind": "construction",
-      "scope": "One fixed matched contact on vacancies and singles.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/foundations.py"
-     },
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "One matched contact has a Hermitian generator. Its continuous flow reproduces the registered release."
-    },
-    {
-     "id": "FT-CONFLUENCE",
-     "title": "Consensus on the declared observation quotient",
-     "why": "Every order of repairs leads to the same shared facts.",
-     "requires": "Declare the repair relation and protected record equivalence. Prove completeness of normal forms for consistency, joinability of every overlap fork on that quotient, and strictly well-founded descent for accepted nontrivial transactions.",
-     "sources": [
-      "paper/reality_as_consensus_protocol.tex",
-      "Lean/ObservableNormalForms/ObservableNormalForms/ObserverConfluence.lean",
-      "docs/registers/OBSERVABLES.json"
-     ],
-     "premises": [
-      "PR-01"
-     ],
-     "status": "demonstrated",
-     "note": "The journals stop exactly when enrolled neighbours agree, ready updates commute and each version lowers the number of missing readings. A pass that respects the sealed priority leaves the same stocks and receipts in every order. The archived spheres reproduce both results. The priority belongs to the preparation, and one pass can leave strict pairs.",
-     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#consensus",
+      "Lean/Geometry/ObserverReceiptShells.lean",
       "model/candidate_laws/reciprocal_seam_v5/Consensus.lean",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
-      "model/candidate_laws/reciprocal_seam/engine.py"
+      "model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md",
+      "paper/reality_as_consensus_protocol.pdf"
      ],
-     "full_credit": {
-      "kind": "construction",
-      "scope": "Home journals and the receipts of one sealed pass on every finite enrolled sphere.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/Consensus.lean"
-     },
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Proved in Lean for every finite sphere. Every order of service that keeps the sealed priority gives the same journals and receipts."
+     "collider": "https://ldc.floatingpragma.ai/v5/journal.html"
     },
     {
-     "id": "FT-BORN",
-     "title": "Operational probability and event additivity",
-     "why": "Measured frequencies in our world follow the Born rule.",
-     "requires": "Recover a normalized positive state on public effects with common values for operationally equivalent readings and additive probabilities for jointly realized disjoint effects. Track which quantum instrument and state structure the law supplies.",
-     "sources": [
-      "paper/observers_are_all_you_need.tex",
-      "Lean/EventAlgebra/OperationalBornBridge.lean",
-      "docs/registers/OBSERVABLES.json"
-     ],
-     "premises": [
-      "PR-02",
-      "PR-03",
-      "PR-64",
-      "PR-65"
-     ],
+     "id": "H-SURFACE",
+     "title": "Journals are recovered from the surface",
+     "why": "A patch of the surface holds the whole history of its observer.",
+     "requires": "Every journal entry of a named observer follows from the contacts recorded on the surface of its cut.",
      "status": "demonstrated",
-     "note": "The event grammar gives every history of free steps and paired reports one positive effect. Equal effects agree across both ends and across later reports, and disjoint events add. The quantum state, the writes and the trace rule are supplied by the law. Their derivation from observers’ frequencies alone is open.",
+     "note": "Proved for every entry below the depth that the cut fixes. Seven named observers recover all 1,594,628,602 entries of their level 202 journals from surface comparisons alone.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#probabilities",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
-      "Lean/EventAlgebra/NativePublicEventGrammar.lean",
-      "model/experiments/interval_echo_consensus/public_event_grammar/grammar.py"
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/PREFIX.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/SURFACE.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/interface/Interface.lean",
+      "paper/executable_observer_construction.pdf"
      ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Equal readings have equal probabilities, and separate outcomes add. The law supplies the quantum state."
+     "collider": "https://ldc.floatingpragma.ai/v5/observer-records.html"
     },
     {
-     "id": "FT-CURRENT",
-     "title": "Faithful twelve-current response on the declared finite sector",
-     "why": "Twelve independent currents force the Standard Model gauge algebra.",
-     "requires": "On one cell specify the prepared finite sector and the exact allowed current service. Verify twelve independent visible operators, positive trace form, commutator closure and the proper rotational action needed by the finite Lie-type classification.",
-     "sources": [
-      "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
-      "paper/executable_observer_construction.tex"
-     ],
-     "premises": [
-      "PR-11"
-     ],
-     "status": "demonstrated",
-     "note": "The booked service has twelve independent generators, a positive trace form, closed commutators and all sixty rotations. A stock delivered after a recorded tie keeps all twelve. In the Level 202 archive the weakest direction stands 14.6 standard errors from zero, and the twelve detectors between the triplet and the doublet stay silent. The clicks are seeded draws from the registered service.",
-     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
-      "model/candidate_laws/reciprocal_seam_v5/clicks.json",
-      "model/candidate_laws/reciprocal_seam_v5/checks.py",
-      "model/candidate_laws/reciprocal_seam_v4/charts.py",
-      "model/candidate_laws/reciprocal_seam_v4/CHARTS.md",
-      "Lean/Screen/A2HolonomyBridge.lean"
-     ],
-     "full_credit": {
-      "kind": "construction",
-      "scope": "The booked port service on one five-level stock.",
-      "source": "model/candidate_laws/reciprocal_seam_v5/foundations.py"
-     },
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Level 202 clicks resolve twelve independent currents, which the finite theorem turns into su(3) + su(2) + u(1)."
-    },
-    {
-     "id": "FT-GLOBAL",
-     "title": "Global gauge group and representation attachment",
-     "why": "The global gauge group decides which charges can occur.",
-     "requires": "Supply the common-source loop action and exact central kernel, normalization/cover and faithful response on physical carriers. Certify the hypotheses selecting the global quotient and the action on matter.",
-     "sources": [
-      "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "docs/registers/OBSERVABLES.json"
-     ],
-     "premises": [
-      "PR-11",
-      "PR-35",
-      "PR-46",
-      "PR-54"
-     ],
+     "id": "H-FIELD",
+     "title": "A patch reads as a free quantum field in 2+1 dimensions",
+     "why": "The fields of physics are how observers read their histories.",
+     "requires": "On finer screens the readings of a patch converge to a quantum field in two space dimensions and one time.",
      "status": "partial",
-     "note": "The kernel of the action on the stock has six elements. Some closed routes of accepted contacts return the cell unturned and reverse the sign of the doublet, so the rotations act through their double cover. Measurements of loops, flux and charged lines that select the quotient on physical carriers are open.",
+     "note": "Proved for the declared face step, its quantization and its vacuum. No record of the law returns the step. Open link: read the two surface channels on the law's own histories.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
-      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
-      "Lean/Screen/Z6Descent.lean",
-      "model/candidate_laws/reciprocal_seam_v4/CHARTS.md"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "On a stock the currents act through (SU(3) × SU(2) × U(1))/Z₆. Loop, flux and line measurements are open."
-    },
-    {
-     "id": "FT-MATTER",
-     "title": "Matter-sector and fermion premises",
-     "why": "Quarks and leptons make up the matter of our world.",
-     "requires": "Realize on the same source the proposed sector-selection grammar and transport, its physical spin and chirality, and the response under the measured global gauge group. These are prerequisites for interpreting the visible states as matter multiplets.",
-     "sources": [
-      "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "docs/registers/OBSERVABLES.json"
-     ],
-     "premises": [
-      "PR-12",
-      "PR-36",
-      "PR-47",
-      "PR-59"
-     ],
-     "status": "partial",
-     "note": "The stock has a triplet of charge 1/3 and a doublet of charges 0 and −1. Strict repairs form the doublet pair, and the registered delivery moves a single with its internal state. Spin, chirality, families and the response under the measured global group are open.",
-     "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents",
-      "model/candidate_laws/reciprocal_seam_v5/checks.py",
-      "model/candidate_laws/reciprocal_seam_v5/readings.json",
-      "model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary",
-      "Lean/Screen/ExteriorSelection.lean"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "A single holds a colour triplet and a weak doublet. Spin, chirality and families need the reconstructed field."
+      "Lean/Screen/AreaWeightedFaceStep.lean",
+      "Lean/Screen/FaceStepCone.lean",
+      "paper/screen_microphysics_and_observer_synchronization.pdf",
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
+     ]
     }
    ]
   },
   {
-   "id": "einstein",
-   "title": "Einstein realization on one physical source",
-   "purpose": "G1–G6 score the ten-timelike-observer theorem on one candidate-generated source and refinement. Proper geometry, regional entropy and independently measured matter stress must describe the same balls and source variations. Uniform bounds on the bulk, area and stationarity errors determine the tensor error.",
-   "sources": [
-    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
-    "docs/registers/OBSERVABLES.json",
-    "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
-   ],
+   "id": "world",
+   "title": "2 · The patches hold a shared world",
+   "intro": "From the same surface records observers reconstruct a ball of space around themselves, one order of events and gravity. The gravity rows G1 to G6 are the premises of the finite Einstein tower, which is proved.",
    "criteria": [
+    {
+     "id": "W-BALL",
+     "title": "Each observer reconstructs a ball around itself",
+     "why": "Space is how observers read their records.",
+     "requires": "Each observer keeps one count and three coordinates. At each count the coordinates fill a ball about the observer, the balls are nested, and one fixed shift turns one observer's view into another's.",
+     "status": "demonstrated",
+     "note": "Proved, and exact on all 1,069,414,080 comparisons of seven level 202 observers. The coordinates become distances after one further comparison.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/InsideOut.lean",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/FourReadings.lean",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/README.md",
+      "paper/executable_observer_construction.pdf"
+     ],
+     "collider": "https://ldc.floatingpragma.ai/v5/?mode=world"
+    },
+    {
+     "id": "W-FIELD",
+     "title": "Two surface channels give a field in a ball of 3+1 dimensions",
+     "why": "Observers see three dimensions of space, and their records lie on a surface.",
+     "requires": "Two readings of one patch generate the free field in the causal diamond over the observer's ball.",
+     "status": "partial",
+     "note": "Proved from the patch field of H-FIELD. Open link: read the two channels on the law's own histories.",
+     "evidence": [
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
+     ]
+    },
+    {
+     "id": "W-ORDER",
+     "title": "Who read whose record is one causal order",
+     "why": "Observers agree on which event came before which.",
+     "requires": "The reads between journal versions form one partial order, and every observer reads the same order off its own journal.",
+     "status": "demonstrated",
+     "note": "Proved for every contact graph. On 86,527 recorded events of eight observers the order fits charts with three space dimensions and none with two, within the stated family of charts. An order supplies no durations.",
+     "evidence": [
+      "Lean/Geometry/SourceNetLayeredOrder.lean",
+      "Lean/EventAlgebra/ObserverProtocol.lean",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/diamonds/README.md",
+      "paper/reality_as_consensus_protocol.pdf"
+     ]
+    },
     {
      "id": "G1",
      "title": "Common proper geometry and observer frames",
      "why": "Einstein's equation compares regions of one shared geometry.",
-     "requires": "Reconstruct one differentiable, stably causal Lorentzian metric on a local domain from the source’s authenticated event order, clocks and volume records. Enroll the theorem’s ten future unit timelike directions in a common orthonormal frame and identify their equal-proper-volume geodesic balls. Control the metric, slices and curvature readout on the same refinement.",
-     "sources": [
-      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
-      "docs/registers/OBSERVABLES.json",
-      "code/matched_einstein_limit/PROOF.md",
-      "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
-     ],
-     "premises": [
-      "PR-16",
-      "PR-28",
-      "PR-52",
-      "PR-72",
-      "PR-74"
-     ],
+     "requires": "Observers place their records in one geometry with calibrated distances and clocks, and they relate their frames.",
      "status": "partial",
-     "note": "The seven first-delivery tables admit an exact four-dimensional normed representation. Three contrasts and each observer’s own version recover the table. Other compatible placements put the same pair between 2 and 837 local units apart. A second set of differences bounds all attended displacements but occupies six parallel lines. A common Lorentzian metric with proper clocks, ten timed directions and equal-volume balls remains open.",
+     "note": "Every observer has coordinates and nested balls. Under three stated calibrations a ball reads as a static de Sitter patch on prepared continuations. Open link: calibrate the coordinates as distances on independent rulers.",
      "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/scopes/OVERLAP.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/scopes/Overlap.lean",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/FourReadings.lean",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/InsideOut.lean",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/glue.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/LOCALITY.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/audit/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/wide/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/survey.json",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/Six.lean"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Seven receiver histories admit three coordinates. Calibrate the 105 measured return distances as physical ranges."
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
+     ]
     },
     {
      "id": "G2",
-     "title": "Regional entropy measures the propagating matter stress",
+     "title": "Regional entropy measures the matter stress",
      "why": "Gravity follows from entropy when entropy measures matter.",
-     "requires": "On each observer’s ball, identify the regional bulk entropy variation with 2π Cℓ times the energy density T(u,u) of the matter that propagates and interacts under the law, with Cℓ = 4πℓ⁴/15. Calibrate the matter readout independently of entropy and curvature and bound the difference on the admitted source variations.",
-     "sources": [
-      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
-      "docs/registers/OBSERVABLES.json",
-      "code/matched_einstein_limit/PROOF.md",
-      "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
-     ],
-     "premises": [
-      "PR-23",
-      "PR-24",
-      "PR-53"
-     ],
+     "requires": "The entropy change of a ball is the flux of the stress of the matter that moves through it.",
      "status": "partial",
-     "note": "Five Level 10 routes admit a preparation in which a stock receiver’s accepted-load readings recover the source’s electric price and the grant rate. At the native reference the incident load entropy has derivative 8 log(5) times the price derivative. The measured price describes this one comparison. The common regional matter stress, its independent calibration and the small-ball coefficient have yet to be established. On the Level 202 overlap, two separately calibrated charge tests recover the same entropy response per unit of sharp exchange action for a specified three-outcome comparison. The joint register has a different derivative. The first exchange rates on two arms determine the regional entropy slope for every placement change. A signed later record survives, while positive averages of these action terms fail.",
+     "note": "On prepared continuations an entropy gain at fixed volume costs boundary area, and a source removes the predicted area. Open link: one area survey and one independent clock on the source's own events.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/FORK.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/Fork.lean",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/fork_current.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/fork_diameter.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/LOCAL_EXCHANGE.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/balance.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/stock.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/stock.json",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/action/hidden_price.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/LocalExchange.lean"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Two arm readings predict regional entropy change. Establish a conserved physical stress."
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/sky/STATIONARITY.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/relay/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/relay/Fork.lean",
+      "Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean"
+     ]
     },
     {
      "id": "G3",
      "title": "Independent conservation of the regional matter stress",
      "why": "Energy and momentum are conserved in our world.",
-     "requires": "Establish covariant conservation of that same stress tensor from matter dynamics in the common metric. Together with the contracted Bianchi identity this fixes a single vacuum term on each connected domain.",
-     "sources": [
-      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
-      "docs/registers/OBSERVABLES.json"
-     ],
-     "premises": [
-      "PR-24",
-      "PR-28"
-     ],
+     "requires": "A stress tensor measured on the same balls is conserved independently of the entropy readings.",
      "status": "open",
-     "note": "Load histories and 1,695 charge differences recover the signed changes on 8,976 visits on Levels 1 through 4. Later paired readings test exact charge cancellation. These comparisons do not identify a covariantly conserved stress tensor for the matter entering G2.",
+     "note": "Every repair keeps the local charge balance. Open link: a conserved regional energy and momentum on the same events.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/radial/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/radial/results.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/radial/next/README.md"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "The charge records close across each contact. A conserved regional energy and momentum tensor remains unidentified."
+      "paper/screen_microphysics_and_observer_synchronization.pdf"
+     ]
     },
     {
      "id": "G4",
      "title": "Stationary generalized entropy at fixed proper volume",
      "why": "Stationary entropy at fixed volume gives Einstein's equation.",
-     "requires": "At the physically selected reference, identify the regional entropy and boundary contribution with a common area normalization. On the admitted source variations and the same fixed-proper-volume balls bound the first variation of bulk entropy plus η times the independently measured area variation.",
-     "sources": [
-      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
-      "docs/registers/OBSERVABLES.json",
-      "code/matched_einstein_limit/PROOF.md",
-      "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
-     ],
-     "premises": [
-      "PR-26",
-      "PR-27",
-      "PR-28"
-     ],
+     "requires": "At the bound, the first variation of entropy plus area vanishes at fixed proper volume.",
      "status": "open",
-     "note": "On five Level 10 routes a binary booking capacity has the exact slope required to balance one source entropy. A different operational entropy changes the slope. At fixed conditioning the booked clock and angular readings are source independent. Equal proper volume, the regional entropy choice and a common area coefficient remain unproved. In a Level 202 overlap of two measured contact balls, three crossing records determine the entropy variation at observer 0. Fixed membership leaves proper volume and the conversion from the count to area open. A regional record changes at fixed arrival split and mean count. The second arrival frequency resolves the missing variation. Proper volume, area and their relation to that record remain open.",
+     "note": "Calibrated readers find a vanishing first variation and a held contraction of -0.097548 against the forecast -0.096757. Open link: the same reading in proper area at fixed proper volume.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/FORK.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/Fork.lean",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/fork_current.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/fork_diameter.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/LENS.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/Boundary.lean",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/stock.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/Seat.lean",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/LocalExchange.lean",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/lens_archive.md",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/world/rim.md"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Two arrival averages miss a change in entropy. Calibrate proper area at fixed volume."
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/sky/STATIONARITY.md",
+      "Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean"
+     ]
     },
     {
      "id": "G5",
      "title": "Ten timelike observers and shrinking-ball error control",
-     "why": "Ten observers fix all ten components of Einstein's equation.",
-     "requires": "On the ten spanning timelike directions establish the fixed-volume area–curvature expansion, including any slice correction. Bound the bulk, area and stationarity errors uniformly by o(ℓ⁴) on the same shrinking proper balls, and control convergence of the common metric, stress and observer frames so the tensor limit is the Einstein tensor of that metric.",
-     "sources": [
-      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
-      "docs/registers/OBSERVABLES.json",
-      "code/matched_einstein_limit/PROOF.md",
-      "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
-     ],
-     "premises": [
-      "PR-27",
-      "PR-28"
-     ],
+     "why": "Ten frames fix all ten components of Einstein's equation.",
+     "requires": "Observers in ten states of motion read the same small balls with bounded errors.",
      "status": "open",
-     "note": "De Sitter volume comparisons using consultation counts need at least 70.368 percent tolerance at observer 0. A paired count improves one local comparison and fails transfer. The observations leave open the common metric, ten spanning timelike probes, slice correction and uniform fourth-order control.",
+     "note": "The finite tower bounds every component from ten frames. The records supply ten detector settings inside one static patch. Open link: ten moving observers on the same events.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/results.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/ClockBounds.lean"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "The seven receivers do not supply the required ten timelike comparisons or shrinking-ball bounds."
+      "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean",
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
+     ]
     },
     {
      "id": "G6",
      "title": "Universal coupling and one positive Newton constant",
      "why": "One Newton constant holds for all matter.",
-     "requires": "Calibrate the positive area coefficient on ordinary matter and establish one spacetime-independent positive limit η across observers, probes and admitted excitations. With one vacuum convention, independently test the signed geometry response to collar stress at that same coupling on the matched balls.",
-     "sources": [
-      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
-      "docs/registers/OBSERVABLES.json",
-      "code/matched_einstein_limit/PROOF.md",
-      "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
-     ],
-     "premises": [
-      "PR-15",
-      "PR-28"
-     ],
+     "requires": "One positive coupling converts entropy into area for every source.",
      "status": "open",
-     "note": "The slope between the source entropy and admission depends on the measured alphabet and the entropy selected. Neither fixes a proper-area coefficient for ordinary matter or a signed gravitational response under the same calibration.",
+     "note": "The coupling G_N = 1/(4η) enters through the calibration G_N ln 2 = πL². Open link: an independent measurement of the coupling.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/stock.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/evidence.json"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "A conversion between two records has been measured. A universal positive area coupling remains uncalibrated."
+      "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean",
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf"
+     ]
     }
    ]
   },
   {
-   "id": "observer_benchmarks",
-   "title": "Moving clocks, three-dimensional fields, signals and bound matter",
-   "purpose": "Observers measure how a moving clock runs, whether a field varies along three independent spatial directions, and when a message can first be decoded. They also test whether separated loads form a lasting pair and how the frequency of a matter wave depends on its momentum.",
-   "reference": "The archived positive and negative controls ran on an eight-slot periodic routing architecture. The historical numbers belong to that apparatus. The candidate columns use the current spherical law and state which preparations, sectors and services produced their records.",
-   "sources": [
-    "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers",
-    "model/benchmarks/eight_slot_torus/README.md"
-   ],
+   "id": "law",
+   "title": "3 · Layer 1 computes the laws",
+   "intro": "The native observers are the cells, icosahedral cells with twelve ports. Each executes the reciprocal seam law, and the laws of physics are what their repairs leave.",
    "criteria": [
     {
-     "id": "OBS-01",
-     "title": "Time dilation of a moving clock",
-     "why": "Moving clocks run slow in our world.",
-     "requires": "Measure speed independently. Read a returning finite patch’s evolving hand and its rest companion at home. Reproduce the clock forecast and its tolerance on held journeys, clock constructions and speeds.",
-     "context": "On the torus five long-wave moving/rest residuals were at most 0.00371 against a 0.035 limit. A broad packet missed by 0.06546. Two clocks agreed on five journeys. Six bound-clock flights passed the finite-packet correction.",
-     "sources": [
-      "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers"
-     ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
-    },
-    {
-     "id": "OBS-02",
-     "title": "Three spatial directions in a field measured by observers",
-     "why": "Fields in our world spread in three directions.",
-     "requires": "Infer three independent directions and scales from timed patch records. Predict withheld field measurements across stations and refinements and test whether dropping any direction spoils them.",
-     "context": "The torus supplied its three spatial routing axes. Nine stations predicted 120 held field values with RMS 0.001103. Omitting successive spatial derivatives raised RMS to 0.3123, 0.3246 and 0.3246. RER also recovered a three-dimensional Gram matrix from native cell records and, in a separate free-field inverse experiment, a supplied cube from eight relabelled channels.",
-     "sources": [
-      "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers",
-      "https://github.com/FloatingPragma/observer-patch-holography/blob/374b2390801842d38de9b9c326e79a8ab29a6be5/model/observer_reconstruction/README.md"
-     ],
-     "status": "partial",
-     "note": "A Level 10 pilot and separate booked sign counts reject rank two in the specified slow projection. Sharp cross-family transfers predict later charge readings, while a coherent comparison would be needed to establish relative axes. The same three spatial scales have not predicted a field at withheld stations under refinement. A shared crossing predicts 1,067 pairs of later charge readings. Two fresh signed settings would distinguish the prepared relative rotations, and the archive lacks this coherent measurement. A native three-component launch with held combinations and with rank-two and sham controls remains open.",
+     "id": "FT-SEAM",
+     "title": "One fair repair rule",
+     "why": "Every settled record comes from this repair.",
+     "requires": "Locality, conservation, fairness and recording leave one quantum operation on two loads, and the law performs it on every input.",
+     "status": "demonstrated",
+     "note": "Proved, with a counterexample for each dropped requirement. All 49 inputs reach the pair minimum, and each strict repair lowers the squared load sum by two.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/results.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/bridge/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/radial/continuum/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/bridge/archive.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/bridge/turns.json"
+      "model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary",
+      "model/candidate_laws/reciprocal_seam_v5/checks.py",
+      "paper/screen_microphysics_and_observer_synchronization.pdf"
      ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "The booked slow band resolves three components. Independent spatial scales and timed field transfer are open."
+     "collider": "https://ldc.floatingpragma.ai/v5/instruments.html"
     },
     {
-     "id": "OBS-03",
-     "title": "Earliest decodable message in observer time",
-     "why": "No message outruns light in our world.",
-     "requires": "Choose a bit after setup. The receiver commits its answer by independently ranged early and late deadlines on its own patch clock. Test passive signals, every allowed relay and quiet controls. Record both accuracy and rare early clicks.",
-     "context": "The torus passive receiver had early probability at most 5.878 × 10⁻³⁵, early balanced decoding at 50% and late decoding at 100%. An addressed relay decoded all 512 bits early. A pulse peak measures a different event from the first usable message.",
-     "sources": [
-      "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers"
+     "id": "FT-CONFLUENCE",
+     "title": "Every order of service gives one history",
+     "why": "Shared facts cannot depend on who repairs first.",
+     "requires": "Every order of service that respects the sealed priority leaves the same stocks, records and journals.",
+     "status": "demonstrated",
+     "note": "Proved in Lean for every finite sphere, level 202 included. The priority belongs to the preparation.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/Consensus.lean",
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#consensus",
+      "Lean/ObserverPatchHolography/AbstractRewriting.lean",
+      "paper/reality_as_consensus_protocol.pdf"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "collider": "https://ldc.floatingpragma.ai/v5/slices.html"
     },
     {
-     "id": "OBS-04",
-     "title": "Bound matter forms in an ordinary encounter",
-     "why": "Atoms, nuclei and observers are bound matter.",
-     "requires": "Start with separated constituents. A patch records a birth and later an intact pair. Distinguish formation from binding after a measurement or deliberate preparation, report all quiet starts and compare disabled capture.",
-     "context": "The archived simple routed encounter formed a pair with probability 1/2 and gave zero when its capture vertex was disabled. Preparation and capture rates depend on the experiment.",
-     "sources": [
-      "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers",
-      "model/benchmarks/eight_slot_torus/formation.py"
-     ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "id": "FT-LOCAL",
+     "title": "No signal without contact",
+     "why": "An observer learns of a distant change only through contacts.",
+     "requires": "A write on one contact leaves the statistics of every separate register unchanged.",
+     "status": "demonstrated",
+     "note": "Every write is a complete quantum operation on its 49 inputs at 13 fields, so a distant observer's statistics stay the same.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#locality",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.json"
+     ]
     },
     {
-     "id": "OBS-07",
-     "title": "Relativistic dispersion of matter waves",
-     "why": "Moving particles obey the relativistic energy–momentum relation.",
-     "requires": "Independently measure rest frequency, signal speed and spatial phase gradient. Predict the moving object’s frequency in held directions and at multiple wavelengths with a changed-law control.",
-     "context": "The archived routed pair passed 14 signed directions at periods 64, 128 and 256, with a 3.5% kinetic tolerance. Halving the spatial weight failed all 42 comparisons. The higher-momentum runs left the smooth regime.",
-     "sources": [
-      "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers",
-      "model/benchmarks/eight_slot_torus/matter_wave.py"
+     "id": "FT-BORN",
+     "title": "Records obey the quantum rules",
+     "why": "Measured frequencies follow the Born rule.",
+     "requires": "Weights of outcomes are traces against one state, an outcome updates by the Lüders rule, and two observers reach at most 2√2 in a Bell test.",
+     "status": "demonstrated",
+     "note": "Proved in Lean for every finite quantum system. The law writes its records by complete quantum operations.",
+     "evidence": [
+      "Lean/EventAlgebra/FiniteBuschGleason.lean",
+      "Lean/EventAlgebra/Lueders.lean",
+      "Lean/EventAlgebra/Tsirelson.lean",
+      "extra/machine_checked_finite_event_algebras.pdf",
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#probabilities"
+     ]
+    },
+    {
+     "id": "FT-CURRENT",
+     "title": "Twelve faithful port answers force su(3) + su(2) + u(1)",
+     "why": "The gauge algebra of the Standard Model comes out of the cell.",
+     "requires": "The twelve port answers are faithful, reversible and closed, and every turn of the cell acts through them.",
+     "status": "demonstrated",
+     "note": "Proved from these four conditions. On the declared port service the level 202 clicks resolve twelve independent directions, and closed routes return all sixty turns.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents",
+      "model/candidate_laws/reciprocal_seam_v5/clicks.json",
+      "Lean/Screen/A5Commutant.lean",
+      "Lean/Screen/A5OPH.lean",
+      "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf"
+     ]
+    },
+    {
+     "id": "FT-GLOBAL",
+     "title": "Global gauge group",
+     "why": "The global group decides which charges can occur.",
+     "requires": "Loops, fluxes and charged lines of the law select one global form of the gauge group.",
+     "status": "partial",
+     "note": "On the five-level code the group is (SU(3) × SU(2) × U(1))/Z₆, and with the declared charges every colour-neutral pattern carries a whole charge. Open link: which global form loops and fluxes select.",
+     "evidence": [
+      "Lean/Screen/Z6Descent.lean",
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents",
+      "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf"
+     ]
+    },
+    {
+     "id": "FT-PAIRS",
+     "title": "Paired unlike charges stay distinguishable",
+     "why": "Particles are differences that comparisons keep finding.",
+     "requires": "Two neighbours whose charges differ keep a charge reading that differs from a once-copied order at arbitrarily late visits.",
+     "status": "demonstrated",
+     "note": "Proved, and read on all 352 closed pairs of the level 202 archive.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PairWindow.lean",
+      "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "collider": "https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge"
+    },
+    {
+     "id": "FT-MATTER",
+     "title": "Which excitation is which particle",
+     "why": "Quarks and leptons make up the matter of our world.",
+     "requires": "Each lasting pattern of the law is identified with one particle type by its records.",
+     "status": "partial",
+     "note": "A single carries a colour triplet and a weak doublet, and a strict repair makes the doublet pair. Open link: spin, families and light.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents",
+      "paper/deriving_the_particle_zoo_from_observer_consistency.pdf"
+     ],
+     "collider": "https://ldc.floatingpragma.ai/v5/catalogue.html"
     }
    ]
   },
   {
-   "id": "patch_measurements",
-   "title": "Patch clocks, stable excitations and a spacetime description",
-   "purpose": "Record what the spherical candidates have already demonstrated at finite size and which ingredients a full spacetime reconstruction still needs.",
-   "reference": "A patch can own one or several echosahedra and may share cells with another observer. Supplied references, detectors and local schedules belong to each experiment. A source comparison may use an unchanged reducing sector when the preparation, generator and readout coincide.",
-   "sources": [
-    "model/candidate_laws/interval_echo/SPEC.md",
-    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
-    "https://github.com/FloatingPragma/observer-patch-holography/blob/374b2390801842d38de9b9c326e79a8ab29a6be5/model/observer_reconstruction/README.md"
-   ],
+   "id": "layer2",
+   "title": "4 · Layer 2 lives in that world",
+   "intro": "Composite observers are patches of many cells. That stars, life and minds form on the level 202 sphere is the hypothesis; a sphere of that size is beyond simulation.",
    "criteria": [
     {
-     "id": "PATCH-01",
-     "title": "A fixed observer reads a material timing record",
-     "why": "Time in OPH is what an observer's own clock records.",
-     "requires": "A finite patch reads a local hand or periodic reference from physical registers at more than one setting. State how the source, cadence and readout are supplied.",
-     "context": "This finite test credits a readable clock resource with its preparation and range. A universal clock rate or a shared screen-wide history is outside its scope.",
-     "sources": [
-      "model/candidate_laws/interval_echo/SPEC.md",
-      "model/experiments/contrast_clock/README.md",
-      "model/experiments/cage/README.md"
-     ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
-    },
-    {
-     "id": "PATCH-03",
-     "title": "A prepared excitation persists and is locally detectable",
-     "why": "Particles in our world last.",
-     "requires": "Give a fixed preparation, a patch readout, delays and a perturbation or interaction-off control. Demonstrate persistence of internal binding or protected local support and specify which is tested.",
-     "context": "Later torus work added persistence as an eighth observation. Survival of a prepared state is independently testable and does not imply that the same state forms in a typical encounter.",
-     "sources": [
-      "model/benchmarks/eight_slot_torus/pair_persistence.py",
-      "model/candidate_laws/contrast_memory_spherical_v1/PROOF.md",
-      "model/experiments/cage/PROOF.md"
-     ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
-    },
-    {
-     "id": "PATCH-04",
-     "title": "Propagation of a localized defect or bound excitation",
-     "why": "Particles in our world travel and stay the same.",
-     "requires": "After a local excitation is identified, another local site or patch detects it with its identifying property intact. Specify whether transport is passive or serviced and keep disappearance and quiet outcomes.",
-     "context": "Motion of a bound pair to another seam, transport of a registered load between patches and motion of a phase-carrying particle are distinct measurements. Only the first two meet this bounded location-change test.",
-     "sources": [
-      "model/candidate_laws/contrast_memory_spherical_v1/PROOF.md",
-      "model/candidate_laws/interval_echo/observations.py",
-      "model/experiments/cage/PROOF.md"
-     ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
-    },
-    {
-     "id": "PATCH-05",
-     "title": "Smooth 3+1D description of a finite observer menu",
-     "why": "Observers describe their world as a smooth 3+1D spacetime.",
-     "requires": "On the same candidate identify the recorded source, clock, positive angular form, radial propagation and refinement assumptions of the smooth-description proposition, or directly verify a declared family of held four-dimensional predictions with quantified errors.",
-     "context": "RER’s smooth-effective-descriptions proposition proves approximation of every fixed finite admissible menu on bounded times by a free scalar on a smooth static 1+3 metric under S1 and S2 with radial Dirichlet interval. An earlier eight-channel free-field reconstruction inferred 12 cube edges and rank three, and predicted 16 withheld settings below 3 × 10⁻¹⁴ in probability. A separate 720-branch echosahedral experiment recovered a rank-three Gram matrix from repair records. In the separate 1+3 fresh-seed signature replication the high-carrier arm recovered its threshold signature in 5/5 replicates and the lower arm in 2/5. The margin and ancestry controls failed. The small eigenvalue was about 3 × 10⁻⁵ relative to the largest and the robust signature lost a direction.",
-     "sources": [
-      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
-      "paper/executable_observer_construction.tex",
-      "https://github.com/FloatingPragma/observer-patch-holography/blob/374b2390801842d38de9b9c326e79a8ab29a6be5/model/observer_reconstruction/README.md",
-      "docs/registers/OBSERVABLES.json"
-     ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
-    },
-    {
-     "id": "PATCH-06",
-     "title": "Three independent spatial response components in local patch records",
-     "why": "An observer finds the three directions in its own records.",
-     "requires": "Infer the multiplicity and Gram matrix of the slowest nonconstant response from records of an observer with a finite spatial aperture. Predict new local readouts and bound the loss from a two-component description.",
-     "context": "The source supplies one native cell, sharp preparations, complete local detectors, the weak-exposure branch and relative dwell settings. The inverse receives relabelled probabilities and a uniform-hopping model class. It receives no coordinates, spatial dimension, seams or Hamiltonian. The measurement concerns the local angular response. OBS-02 asks whether three directions propagate between observers.",
-     "sources": [
-      "model/evaluation/patch_spatial_readout.py",
-      "model/evaluation/patch_spatial_readout.json",
-      "model/evaluation/repair_band.py"
-     ],
-     "status": "partial",
-     "note": "The response of the calibrated twelve-port detector gives a Gram matrix with three nonzero eigenvalues of four. A rank-two approximation has Frobenius error at least four. The pooled Level 10 test resolves the three components conditional on the measured cohort and a specified projector. The multiplicity and Gram matrix of the slowest response from a single aperture alone remain open.",
+     "id": "PATCH-OBSERVER",
+     "title": "A patch of observers is an observer",
+     "why": "A composite observer has one history, like a cell.",
+     "requires": "The pooled journals of a set of cells at version r are the ball of radius r around the set, and two patches agree on every entry both hold.",
+     "status": "demonstrated",
+     "note": "Proved in Lean for every contact graph, and the law's journals are contact balls.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/counts.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/results.json"
-     ],
-     "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Signed readings resolve three calibrated components. Identify the same band independently from one local patch."
-    },
+      "Lean/Geometry/PatchObserver.lean",
+      "paper/reality_as_consensus_protocol.pdf"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "self",
+   "title": "5 · The loop closes",
+   "intro": "The basic equation of OPH is self-reference, T(U) = U. Every consistent solution is a valid universe. The hypothesis is that ours is exactly the level 202 sphere, and the comparison with the vacuum is its support.",
+   "criteria": [
     {
-     "id": "PATCH-10",
-     "title": "Excess gravity predicted from retained patch records",
-     "why": "Galaxies show more gravity than their visible matter supplies.",
-     "requires": "Specify the cut charge and its fluctuations on physical observer records. Use the gravitational response calibrated on ordinary matter to predict excess orbital and lensing signals on independent galaxies with one source law, geometry and uncertainty model.",
-     "sources": [
-      "cosmology/oph_dark_matter_paper.pdf",
-      "code/cosmology/rar_deep_regime/README.md"
-     ],
-     "context": "OW-19 accepts a stable neutral massive state or galactic excess gravity from the model’s own source with amount and profile never fitted. This comparison addresses the second clause.",
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "id": "SIZE-202",
+     "title": "The level 202 sphere and the observed vacuum",
+     "why": "The size of the sphere sets the cosmological constant that observers measure.",
+     "requires": "With one cell area and the whole screen read as the observers' horizon, the level 202 sphere gives the cosmological constant, the vacuum expansion rate and, with the measured share of matter, the present rate.",
+     "status": "partial",
+     "note": "The sphere gives Λ = 1.0708 × 10⁻⁵² m⁻², 55.27 km/s/Mpc for empty space and 66.8 km/s/Mpc with the measured matter share. The cell area and the horizon reading are supplied, the level is chosen from data, and with galaxy distances the vacuum density lies 4.3 standard deviations low.",
+     "evidence": [
+      "model/cosmology.py",
+      "cosmology/oph_cosmological_vacuum_and_structure_formation.pdf",
+      "cosmology/oph_cosmology_data_likelihood_contracts.pdf",
+      "code/cosmology/level202_screen/ruler_free_vacuum.py"
+     ]
     }
    ]
   },
   {
    "id": "openwave",
    "title": "OpenWave empirical criteria",
-   "purpose": "Assess the 31 OpenWave physical targets locally on every registered RER law. The public M10 column at the cited revision pins Interval Echo. OpenWave partially validated Row 4 and marked the other 30 rows as not yet tested. Each RER grade describes the measurement and scope named in its entry. OpenWave credits an alternative route to the same observer reading. Every specified outcome and unfitted-strength clause still applies.",
    "source_revision": "43a8491195102d0313f08cfff7d0ba50e6bbec13",
    "source_sha256": "af8259d6b9e5e1ead367cbaf31793b237953dcd6bcf55a1d12fec909fe20ef00",
    "sources": [
     "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L94-L137",
     "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L426-L468"
    ],
+   "intro": "The 31 published OpenWave criteria, read on the reciprocal seam law. Each grade describes the measurement and scope named in its entry. A reading by another route counts, and every outcome and unfitted-strength clause of a criterion applies.",
    "criteria": [
     {
      "id": "OW-01",
@@ -4363,335 +2054,6 @@
       "source": "model/candidate_laws/reciprocal_seam_v5/openwave/review/FIELDS.md#ow-31-hydrogenic-levels",
       "expected_mark": "🚧"
      }
-    }
-   ]
-  },
-  {
-   "id": "gravitational_particle",
-   "title": "Gravitational waves",
-   "purpose": "Detectors in our world record passing gravitational waves. The row asks for the same readings in the world that observers reconstruct. A quantum of the gravitational field has no observation behind it and carries no score.",
-   "sources": [
-    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex"
-   ],
-   "criteria": [
-    {
-     "id": "GR-waves",
-     "title": "Gravitational waves",
-     "why": "Detectors in our world have recorded gravitational waves.",
-     "requires": "Record a passing disturbance of the mutual ranges of independent observers with two transverse tidal polarizations. Show that it travels at the speed of light and that its strength follows the stress of its source.",
-     "sources": [
-      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
-      "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
-      "Lean/Geometry/VacuumTidalRead.lean"
-     ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
-    }
-   ]
-  },
-  {
-   "id": "sm-inventory",
-   "title": "Standard Model particle identifications",
-   "purpose": "Our world contains these 17 elementary particle types. Identify all of them on one frozen candidate. Each species has a local preparation or production channel, reproducible detection statistics, and a dictionary that distinguishes its nearest alternatives. A declaration of a field or an input mass cannot identify the excitation.",
-   "reference": "Count six quark flavours, three charged leptons, three active neutrino flavour channels, four gauge-boson types and the Higgs. W covers both signs, and the gluon entry covers the eight colour components. Resolve conjugate partners where distinct. Neutrino flavour is defined by weak production and detection; its propagation can mix mass eigenstates. Composite hadrons provide evidence for confined quarks and gluons. A graviton and a sterile neutrino have not been observed and are outside this inventory.",
-   "sources": [
-    "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-    "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-    "code/defect_particle_classes/PROOF.md",
-    "claims/physical_identification_registry.json",
-    "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-    "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-   ],
-   "criteria": [
-    {
-     "id": "SM-u",
-     "title": "Up",
-     "domain": "Quarks",
-     "requires": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Light up-type flavour, charge +2/3.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-d",
-     "title": "Down",
-     "domain": "Quarks",
-     "requires": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Light down-type flavour, charge −1/3.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-s",
-     "title": "Strange",
-     "domain": "Quarks",
-     "requires": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Distinguish strangeness from light down flavour.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-c",
-     "title": "Charm",
-     "domain": "Quarks",
-     "requires": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Identify charm production or weak transitions separately from up.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-b",
-     "title": "Bottom",
-     "domain": "Quarks",
-     "requires": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Resolve bottom-flavoured production and decay.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-t",
-     "title": "Top",
-     "domain": "Quarks",
-     "requires": "Recover the spin-half colour-triplet sector, its electric and weak responses, and a flavour discriminator in colour-singlet production, decay or scattering records. Resolve the conjugate sector. Resolve the heavy up-type resonance and its weak decay.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-e",
-     "title": "Electron",
-     "domain": "Charged leptons",
-     "requires": "Resolve spin half, unit negative charge, colour neutrality and weak interactions. Discriminate the three generations and their positive-charge conjugates through spectral or decay measurements. Light stable charged-lepton branch.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-mu",
-     "title": "Muon",
-     "domain": "Charged leptons",
-     "requires": "Resolve spin half, unit negative charge, colour neutrality and weak interactions. Discriminate the three generations and their positive-charge conjugates through spectral or decay measurements. Distinct mass and leptonic decay channel.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-tau",
-     "title": "Tau",
-     "domain": "Charged leptons",
-     "requires": "Resolve spin half, unit negative charge, colour neutrality and weak interactions. Discriminate the three generations and their positive-charge conjugates through spectral or decay measurements. Third charged-lepton branch, with its weak decay channels.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-nu-e",
-     "title": "Electron neutrino",
-     "domain": "Active neutrinos",
-     "requires": "Resolve a neutral spin-half weak sector, tag flavour by the accompanying charged lepton, and relate production, propagation and detection with the same mixing dictionary. Distinguish neutrino and antineutrino interaction channels where measurable. Electron-tagged weak current.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-nu-mu",
-     "title": "Muon neutrino",
-     "domain": "Active neutrinos",
-     "requires": "Resolve a neutral spin-half weak sector, tag flavour by the accompanying charged lepton, and relate production, propagation and detection with the same mixing dictionary. Distinguish neutrino and antineutrino interaction channels where measurable. Muon-tagged weak current.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-nu-tau",
-     "title": "Tau neutrino",
-     "domain": "Active neutrinos",
-     "requires": "Resolve a neutral spin-half weak sector, tag flavour by the accompanying charged lepton, and relate production, propagation and detection with the same mixing dictionary. Distinguish neutrino and antineutrino interaction channels where measurable. Tau-tagged weak current.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-photon",
-     "title": "Photon",
-     "domain": "Gauge bosons",
-     "requires": "Identify polarization, charge and the current coupled to the same propagating vector excitation. Massless transverse electromagnetic response and its coupling to the measured electric current.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-gluon",
-     "title": "Gluon",
-     "domain": "Gauge bosons",
-     "requires": "Identify polarization, charge and the current coupled to the same propagating vector excitation. Colour-octet strong-current response and non-Abelian couplings in gauge-invariant signals.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-W",
-     "title": "W boson",
-     "domain": "Gauge bosons",
-     "requires": "Identify polarization, charge and the current coupled to the same propagating vector excitation. Both signs of the massive charged weak vector and charged-current transitions.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-Z",
-     "title": "Z boson",
-     "domain": "Gauge bosons",
-     "requires": "Identify polarization, charge and the current coupled to the same propagating vector excitation. Massive neutral weak vector, its polarizations and neutral-current couplings.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
-    },
-    {
-     "id": "SM-H",
-     "title": "Higgs boson",
-     "domain": "Scalar boson",
-     "requires": "Identify a neutral spin-zero resonance with independently distinguished couplings in the same electroweak sector. Electroweak symmetry-breaking scalar and its characteristic production or decay responses.",
-     "sources": [
-      "https://pdg.lbl.gov/2026/listings/contents_listings.html",
-      "paper/deriving_the_particle_zoo_from_observer_consistency.tex",
-      "code/defect_particle_classes/PROOF.md",
-      "claims/physical_identification_registry.json",
-      "model/experiments/interval_echo_defect_catalogue/particle_search/README.md",
-      "model/experiments/mamenas_visser_defect_catalogue/particle_search/README.md"
-     ],
-     "status": "open",
-     "note": "No species assignment is registered.",
-     "evidence": []
     }
    ]
   }

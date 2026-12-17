@@ -13,7 +13,7 @@ the format and the rules. This check keeps the file loadable and its references 
 - a Demonstrated observable names no premise the model does not demonstrate;
 - `lean` holds Lean files, `model` holds model/ and code/ files, `papers` holds the rest,
   and every path exists;
-- every PR id that the claim registry or the scorecard's theorem criteria cite is a premise row;
+- every premise row is used by at least one observable;
 - prose rules: no em-dash, no forms of "honest", no link to the private OpenWave repository.
 
 It prints the counts and the completion score the status page shows.
@@ -36,8 +36,6 @@ else:
 
 ROOT = Path(__file__).resolve().parents[1]
 LEDGER = ROOT / "docs" / "registers" / "OBSERVABLES.json"
-CLAIMS = ROOT / "claims" / "claim_registry.yaml"
-THEOREM_CRITERIA = ROOT / "model" / "evaluation" / "theorem_criteria.json"
 
 SCHEMA = "oph.observables.v1"
 STATUSES = ("Demonstrated", "Conditional", "Partial", "Open")
@@ -148,17 +146,9 @@ def main() -> int:
                 if pattern.search(r.get(key) or ""):
                     errors.append(f"{rid}: {key} contains {label}")
 
-    cited: set[str] = set()
-    for claim in load(CLAIMS)["claims"]:
-        deps = claim.get("premise_dependencies") or {}
-        for key in ("consumed", "open", "boundary"):
-            cited.update(x for x in deps.get(key, []) if isinstance(x, str) and x.startswith("PR-"))
-    if THEOREM_CRITERIA.exists():
-        for group in load(THEOREM_CRITERIA)["groups"]:
-            for criterion in group["criteria"]:
-                cited.update(criterion.get("premises", []))
-    for p in sorted(cited - set(premise_status)):
-        errors.append(f"premise {p} is cited by the claim registry or the theorem criteria but has no row")
+    used = {p for r in rows if r.get("kind") == "observable" and isinstance(r.get("premises"), list) for p in r["premises"]}
+    for p in sorted(set(premise_status) - used):
+        errors.append(f"premise {p} is used by no observable")
 
     if errors:
         for e in errors:

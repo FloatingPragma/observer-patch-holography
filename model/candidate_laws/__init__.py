@@ -1,1 +1,1 @@
-"""Native repair laws. Reciprocal Seam v3 is the reference and v5 the research lead."""
+"""The repair law of the model: the reciprocal seam law, in reciprocal_seam_v5."""

@@ -1,29 +1,28 @@
-# The executable model
+# The fixed carrier
 
-Everything here is fixed for every candidate law.
+The cells and spheres on which the reciprocal seam law runs.
 
 | File | What it fixes |
 | --- | --- |
-| [carrier.py](carrier.py) | one cell, the echosahedron: 12 ports, 30 seams and 20 faces with the incidence of the icosahedron; the federations of 20, 80 and 320 cells, in which every cell is complete and external seams join three ports of each cell; the emitter seam of each carrier; the checks of these facts |
-| [validation.py](validation.py) | the carrier command, candidate evaluator and contrast-memory verification count external ports on every owner and check the labelled seam list against its registered digest at each level |
-| [carriers/](carriers/) | the federation arrays `FEDERATION_LEVEL{0,1,2}.npz` and `CELL.npz`, one cell with its seams and its 120 wedges |
-| [refinement.py](refinement.py) | optional reader for a supplied Openwave L0–L7 refinement at its deposited SHA-256. It returns read-only labelled external seams and the shared cell incidence. |
-| [symmetry.py](symmetry.py) | the sixty rotations of the cell as port permutations, and the incidence of ports, seams and wedges that decides which registers a local term may couple |
-| [laws.py](laws.py) | the registry of candidate laws: every package in [candidate_laws/](../candidate_laws/CANDIDATE.md) with a `candidate.py` |
+| [carrier.py](carrier.py) | one cell, the echosahedron: 12 ports, 30 seams and 20 faces with the incidence of the icosahedron; the spheres of 20, 80 and 320 cells, in which every cell is complete and external seams join three ports of each cell; the checks of these facts |
+| [validation.py](validation.py) | counts the external ports of every cell and checks the labelled seam list of each sphere against its registered digest |
+| [carriers/](carriers/) | the sphere arrays `FEDERATION_LEVEL{0,1,2}.npz` and `CELL.npz`, one cell with its seams and its 120 wedges |
+| [symmetry.py](symmetry.py) | the sixty rotations of the cell as port permutations, and the incidence of ports, seams and wedges |
+| [spherical_carrier.py](spherical_carrier.py) | the census of the level 202 sphere, 20 × 4²⁰² cells |
+| [refinement.py](refinement.py) | a reader for a supplied L0–L7 refinement at its deposited SHA-256 |
+| [laws.py](laws.py) | loads the law, [reciprocal_seam_v5](../candidate_laws/reciprocal_seam_v5/README.md) |
 
-A port `12 k + j` of a federation is port `j` of cell `k`, and every cell keeps its 30 seams with the labelling of
-`CELL_SEAMS`. The carrier is computational architecture: ports, seams and cells are no physical space, and every
-test compares what observers record.
+Port `12 k + j` of a sphere is port `j` of cell `k`, and every cell keeps its 30 seams with the labelling of
+`CELL_SEAMS`. Ports, seams and cells are computational architecture and no physical space: space is how observers
+read their records.
 
 ```sh
-python -m model carrier                       # the checks of the fixed carrier
-python -m model run --law NAME                # a candidate law on it
-python -m model evaluate                      # every candidate against the requirements
+python -m model carrier    # the checks of the fixed carrier
 ```
 
-Large runs can supply a file from Openwave revision `b189afa2420912c02e2ab5cee9808490ee6dd4d9`.
-The reader checks the file's SHA-256 for the requested level, the three gateways per cell and, at
-levels 0 through 2, every labelled external seam against the bundled federation.
+Large runs can supply a refinement file from Openwave revision `b189afa2420912c02e2ab5cee9808490ee6dd4d9`. The reader
+checks the file's SHA-256 for the requested level, the three gateways per cell and, at levels 0 through 2, every
+labelled external seam against the bundled sphere.
 
 ```python
 from model.executable_model.refinement import load_refinement

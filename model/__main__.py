@@ -1,49 +1,34 @@
-"""Run the executable model with a candidate law, list the candidates, evaluate them, or check the carrier.
+"""Run the reciprocal seam law, score it, check the fixed carrier or print the level 202 cosmology.
 
-    python -m model                         # the main candidate against its stored results
-    python -m model --full                  # the main candidate, recomputing every result
-    python -m model run --law NAME [ARGS]   # any candidate law; ARGS go to its replay
-    python -m model list                    # the candidate laws and their roles
-    python -m model evaluate [--write | --check] [--law NAME] [--criterion ID]
+    python -m model                         # the law against its stored readings
+    python -m model --full                  # recompute every result, the four complete spheres included
+    python -m model --level 1 --observer 0  # the home journal of one observer; see python -m model -h
+    python -m model evaluate [--write | --check | --criterion ID]
     python -m model carrier                 # the checks of the fixed carrier
-    python -m model cosmology               # the declared level-202 cosmology benchmark
+    python -m model cosmology               # the level 202 sphere read as the observers' horizon
 """
 from __future__ import annotations
 
 import json
 import sys
 
-COMMANDS = ('run', 'list', 'evaluate', 'carrier', 'cosmology')
+COMMANDS = ('evaluate', 'carrier', 'cosmology')
 
 
 def main(argv=None):
-    from .executable_model import laws
     argv = list(sys.argv[1:] if argv is None else argv)
-    if not argv or argv[0] not in COMMANDS + ('-h', '--help'):
-        return laws.load(laws.main_candidate()).run(argv)
-    command, rest = (argv[0], argv[1:]) if argv[0] in COMMANDS else ('help', [])
-    if command == 'help':
-        print(__doc__)
-        return 0
-    if command == 'run':
-        name = laws.main_candidate()
-        if rest[:1] == ['--law']:
-            if len(rest) < 2:
-                raise SystemExit('run --law needs a candidate name')
-            name, rest = rest[1], rest[2:]
-        return laws.load(name).run(rest)
-    if command == 'list':
-        primary = laws.main_candidate()
-        for name in sorted(laws.names(), key=lambda n: (n != primary, n)):
-            cand = laws.load(name)
-            print(f'{name:32s} {cand.ROLE:8s} {cand.TITLE}')
-        return 0
+    command, rest = (argv[0], argv[1:]) if argv[:1] and argv[0] in COMMANDS else (None, argv)
+    if command is None:
+        if rest[:1] in (['-h'], ['--help']):
+            print(__doc__)
+        from .executable_model import laws
+        return laws.load().run(rest)
     if command == 'evaluate':
         from .evaluation.evaluate import main as evaluate
         return evaluate(rest)
+    if rest:
+        raise SystemExit(f'usage: python -m model {command}')
     if command == 'cosmology':
-        if rest:
-            raise SystemExit('usage: python -m model cosmology')
         from .cosmology import postdictions
         print(json.dumps(postdictions(), indent=2, default=str))
         return 0
