@@ -27,6 +27,22 @@ and 12 at 🚧. The [four scoped packets](../../../../openwave/README.md)
 for 04, 13, 14 and 30 each have a ⚠️ forecast and remain on hold.
 No row is forecast full credit.
 
+## Named World experiments
+
+* [The third observer](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=third-observer) follows a charge difference on
+  [twelve fully resolved paths](row_04/FIELD.md). Compare an end
+  detector with its neighbour or use each separately.
+* [Three directions at observer 0](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=three-directions) uses a supplied
+  four-position preparation. [The census](row_04/FIELD_RANK.md)
+  explains why the spatially unique complete paths are planar.
+* [A delayed charge report](baryons/END_WATCH.md) and the
+  [split comparison](baryons/SPLIT_COST.md) test two-body separation
+  and energy ordering. [Two charges in motion](action/pair_range.md)
+  distinguish the effects of distance and timing.
+* [Two exchange readings](world/FORK.md) predict a regional entropy
+  derivative. [A later signed record](world/fork_current.md) recovers
+  the source split. A physical area comparison remains open.
+
 ## 2a · What can survive a release?
 
 * [04 · Colour](row_04/README.md). One early report decides the origin.

@@ -39,7 +39,7 @@ def links(row):
     }
 
 
-def extract(folder=stream.DEFAULT.parent):
+def extract(folder=stream.DEFAULT.parent, *, radii=None):
     """Optional indexed reads on the mounted run. No scan of a full material array."""
     assert sha256((folder / "manifest.json").read_bytes()).hexdigest() == stream.PIN
 
@@ -73,7 +73,7 @@ def extract(folder=stream.DEFAULT.parent):
             ]
         return links(chosen[x])
 
-    for h, r in RADII.items():
+    for h, r in (RADII if radii is None else radii).items():
         ball(read, h, r)
     return {
         "manifest": stream.PIN,

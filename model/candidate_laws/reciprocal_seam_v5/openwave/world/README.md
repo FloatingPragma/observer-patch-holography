@@ -27,6 +27,11 @@ The opening time is never used as a duration for free motion.
 [Collider Holographic world](https://ldc.floatingpragma.ai/v5/?mode=world) ·
 [Source records](origins.json) · [Observer comparison](views.json)
 
+[Play the twelve charge comparisons](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=third-observer) ·
+[Registration, clocks and forecasts](../row_04/FIELD.md) ·
+[Direction test](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=three-directions) ·
+[What selects a plane](../row_04/FIELD_RANK.md)
+
 ## One count and three coordinates
 
 Use the [published v5 run](../../cloud/receipts/level202-r13952/manifest.json)
@@ -124,6 +129,10 @@ exterior path. A different ruler needs an independent calibration.
   equal shell areas and matched light travel at these stations, a family
   of compatible geometries predicts different radial accelerations.
   A measured source needs a theorem relating it to a physical response.
+
+[Two local records](FORK.md) predict the source variation on
+a five-position release. [A signed late inference](fork_current.md)
+survives where a positive sum of action terms fails.
 
 ## How could observers test entropy balance?
 

@@ -1,5 +1,12 @@
 # Which positive stock reached the first neighbour of observer 0?
 
+[Field trial on twelve complete paths](FIELD.md) ·
+[Play the third observer comparison](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=third-observer) ·
+[Three directions at observer 0](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=three-directions)
+
+The earlier preparation below tests colour. The new releases follow
+one localized difference of charge in the reconstructed World field.
+
 **One early load report rejects a replacement.** On a Level 202 v5 route,
 the terminal charge pattern alone would accept a different source on
 7/153 of the accepted copies. The archived run has the original. After
