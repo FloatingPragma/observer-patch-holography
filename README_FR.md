@@ -103,8 +103,8 @@ reconstructions s’accordent, et les observateurs partagent un même ordre des
 - **L’espace de de Sitter.** Le volume que chaque observateur reconstruit grandit :
   vu de l’intérieur, c’est l’espace vide avec une constante cosmologique positive.
   Une règle et une horloge étant données, les lectures forment la parcelle statique de
-  de Sitter, ce qui est démontré ; que ce soient la règle et l’horloge d’instruments
-  indépendants n’est pas encore démontré formellement.
+  de Sitter, ce qui est démontré ; la preuve que ce sont la règle et l’horloge
+  d’instruments indépendants reste à faire.
 - **La gravitation.** Ce qui est dans une boule doit tenir sur sa frontière. Quand
   la frontière est pleine, plus d’entropie à l’intérieur signifie moins de frontière
   autour du même volume, et c’est cela, la courbure. Lu sur de petites boules par dix

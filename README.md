@@ -92,9 +92,8 @@ together.
   [Holographic world](https://ldc.floatingpragma.ai/v5/?mode=world)
 - **De Sitter space.** The volume each observer reconstructs grows, so it is seen
   from inside as empty space with a positive cosmological constant. Given a ruler
-  and a clock, the readings make the static de Sitter patch, which is proved; that
-  these are the ruler and clock of independent instruments is not yet formally
-  proved.
+  and a clock, the readings make the static de Sitter patch, which is proved; the
+  proof that these are the ruler and clock of independent instruments is open.
 - **Gravity.** What is inside a ball has to fit on its boundary. When the
   boundary is full, more entropy inside means less boundary around the same
   volume, and that is curvature. Read on small balls by ten observers in
