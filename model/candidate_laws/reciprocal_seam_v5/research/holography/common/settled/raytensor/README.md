@@ -1,10 +1,14 @@
 # From a signed angular signal to ten normal readings
 
+**The sharp signal at a common event.** [A fresh central reference](coincidence/CENTRE.md) gives an exact finite-drive [local tensor and small-ball equality](centred/README.md) in the reconstructed geometry. The [earlier equilibrium reference](coincidence/README.md) matches only to first order. [Two tilted readings](coincidence/OVERLAP.md) constrain extension to a region. Compare [angular distinguishability](affinity/README.md), [a gate-independent radial probe](transpose/README.md), [source phase](modtime/README.md), [charge response](coupled/README.md) and [a five-clock curvature test](radar/ISOTROPY.md) before identifying any of them with proper measurements.
+
 **What the records establish.** An angular experiment on v5 reproduces the response pattern of a directional, massless signal at one common event. Ten unsigned comparisons predict **1.37248 ± .00246** for a new tilt. A spatial reconstruction from paired signs gives **1.35733 ± .05501**, and a nested entropy comparison gives **1.36712 ± .06908**. These are normalized first derivatives for specified instruments. Mixing opposite signals breaks the agreement. Away from the centre two tilted readings of the same displaced aperture can have opposite signs.
 
 **What the theorem establishes.** With the stated ruler and source calibrations one obtains a linearized Einstein equation for a signed perturbation on a de Sitter background. Its central angular pattern has a [Lean tensor decoder](Ray.lean). Its [extension across the chart](REGION.md) fails the positive null beam test away from the centre. A [second construction](ENVELOPE.md) has an exact nonlinear Einstein solution with positive radiation and the same central first derivative. The two rulers disagree on a displaced comparison. The physical choice of ruler, normalization of stress and origin of the common background remain open.
 
 [Plan](PLAN.md) · [Pilots and filters](panel.py) · [Count experiment](experiment.py) · [Counts](receipt.json) · [Tests](test_experiment.py) · [Entropy](APERTURE.md) · [Displaced cuts](REGION.md) · [Action and units](ACTION.md) · [Alternative metric](ENVELOPE.md)
+
+**The field on the same opening.** [D's two-word return](returnpair/README.md) determines a de Sitter interval comparison on a calibrated statistical chart. An [independent waiting cost](returnpair/SCALAR.md) gives the dimension-four conformal scalar kernel at spacelike separation. [The section with zero Y mean](returnpair/DEPTH.md) predicts both signs of a displacement with supplied depth labels. The observer's ordered channels and a common physical clock are still to be identified.
 
 ## How to read the follow-ups
 

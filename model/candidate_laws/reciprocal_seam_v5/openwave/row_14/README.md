@@ -1,10 +1,13 @@
 # Which record changes the sign at the neutral centre?
 
 [Before and after one visit](BLIND_LINES.md). Two readings at 1557806464
-forecast the four-line price and the charge profile. An earlier unread
+forecast the four-line price and the centre and rim charges. An earlier unread
 record can preserve the detector statistics and change that price.
 [Eight further probabilities](CROSS_LINES.md) recover the missing
 phase comparisons across the two arms using a shared preparation.
+[Two launches agree on all 17 training probabilities](SUPPORT_LIMIT.md)
+but disagree on a held comparison. The detector needs a separate
+check of the four-line assumption.
 
 [Balance the two end transfers](BALANCED_VISIT.md). Their mean switch
 cost cancels. A later energy difference survives and changes sign

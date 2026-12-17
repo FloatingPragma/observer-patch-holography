@@ -1,5 +1,7 @@
 # Can the observers measure the vacuum scale?
 
+With one unknown rate per observer, [24 two-launch readings on five clocks](../radar/ISOTROPY.md) recover the constant-curvature test and, on nonzero shared planes, the relative clock rates. The comparison includes an explicit non-de Sitter geometry with the same central radial echoes.
+
 **Result.** One proper area comparison and one mean clock comparison at the same event give the scalar curvature without choosing a de Sitter radius. The sharp scalar family predicts the same scale for both source signs. It also predicts a directional difference between clocks that survives averaging the two signs. Five matched velocities suffice to test the full constant-curvature condition with no source equation. If independent comparisons have fixed Ricci, three suffice.
 
 [Small-ball proof](POLE.md) · [Paired balance](BALANCE.md) · [Polynomial data](MOMENT.md) · [Exact rank and derivative checks](test_vacuum.py)

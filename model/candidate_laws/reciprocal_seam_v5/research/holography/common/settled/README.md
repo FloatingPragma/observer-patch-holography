@@ -1,5 +1,7 @@
 # What the recorded entropy implies for gravity on v5
 
+[The latest reconstruction](raytensor/coincidence/README.md) makes an exact local prediction at a common event. Two [independently verified rulers](raytensor/affinity/README.md) give the same central curvature for the [sharp signal](raytensor/centred/README.md). The [overlap test](raytensor/coincidence/OVERLAP.md) identifies why a single conformal continuation fails. A [clock-independent tidal contrast](raytensor/radar/COMMUTATOR.md) tests the physical interpretation.
+
 **The full Einstein inference is open.** A sharp local record satisfies OPH's finite first law. A separate construction from a continuing history realizes the conformal ball weight. The [proper area comparison](returns/AREA.md) shows why even perfect radial ranges and several exact volumes do not select the required area change. An independent implication from calibrated measurements would suffice. Direct detection of a tiny force is unnecessary.
 
 The common input is [Reciprocal Seam v5](../../../../SPEC.md) job `20261216-v5-r13952-02`, seed 2026120202, Level 202 shot 0, [manifest](../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the completed primary visit list. The name of this directory refers to those written outcomes. It does not assert that every remaining strict edge has been resolved. Neither schedule order nor the version on a different home sets an observer's elapsed time.

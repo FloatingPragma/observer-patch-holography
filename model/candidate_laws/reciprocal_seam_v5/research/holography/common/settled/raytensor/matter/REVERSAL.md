@@ -1,5 +1,7 @@
 # Ten paired clocks test both nonlinear equations throughout a region
 
+[The phase comparison](../modtime/README.md) targets the clock ratio. The [two-launch observable](../radar/COMMUTATOR.md) gives an independent tidal test with unknown clock scale. Matching physical launches and comparing rates between opposite drives remain prerequisites.
+
 **2b · Conditional equivalence.** Ten pairs of light-cone measurements and the variation of the local ratio of two proper time readings suffice to test the full Einstein–scalar equations at an arbitrary matched event. The ten comparisons determine the scalar potential and its force separately. An eleventh comparison is available as a check. No central symmetry, de Sitter subtraction, small scalar amplitude or assumed spatial profile enters this test.
 
 **2a · Status.** These are required physical measurements. The [calibrated v5 source](MASK.md) is available on the H, D and B fork 204 follow-ups, Level 202 job `20261216-v5-r13952-02`, shot 0, [manifest](../../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. No matched proper-time ratios or small-light-cone data have been identified on that fork. The [independent numerical controls](test_reversal.py) evaluate local metrics with and without the field equations. They are geometric tests of the implication.

@@ -40,8 +40,8 @@ The forecasts are ✅ for 04 on its stated scope and ⚠️ for 13, 14 and 30.
   cancel the mean cost of opening a link and still change the later
   energy reading. Binding and a common
   [clock for the costs](row_14/LINE_CLOCKS.md) remain open.
-  [Two local readings](row_14/BLIND_LINES.md) forecast the prepared
-  four-line charge profile.
+  [Two local readings](row_14/BLIND_LINES.md) forecast the centre
+  and rim charges on four prepared lines.
 * **23.** [Moving charges](action/site_free.md) reveal an interaction.
   [Observer 0](action/dc_modes.md) sees different gains for two
   patterns even with one constant electric coefficient. [Two end counters](action/paired_kernel.md)

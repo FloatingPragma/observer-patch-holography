@@ -37,6 +37,7 @@ def run():
             body(Path(__file__).parent.parent / "raytensor/cone/Cone.lean"),
             body(Path(__file__).parent.parent / "raytensor/matter/Pole.lean"),
             body(Path(__file__).parent.parent / "raytensor/matter/Reversal.lean"),
+            body(Path(__file__).parent.parent / "raytensor/coincidence/Agreement.lean"),
         ]
     )
     with tempfile.TemporaryDirectory() as temp:

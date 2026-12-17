@@ -1,5 +1,7 @@
 # One receiving journal, five apertures and two different entropy readings
 
+**Follow-up with the original action ticket.** Counting [opportunities and disagreement stops](coincidence/PROOF.md) produces the two background measures. A new geometry comparison gives [the same first variation at fixed volume](coincidence/README.md) as the unscaled ticket. A [central reference](coincidence/CENTRE.md) also matches its signed shrinking-ball coefficient at finite drive in the calibrated metric. The discrepancy below remains for the original instrument.
+
 **What closes.** A single sequence of admitted offers gives consistent public marks for moving and overlapping apertures. On the [one-exposure angular instrument](LOCAL.md) a positive disclosure rule gives exact entropy stationarity at fixed volume for a family of small balls. It preserves both the input and receiver frequencies. The proof is for centred quadratic transfers in a calibrated round chart.
 
 **What the same records decide against.** With the [proposed units](ACTION.md) the full two-bank action of an accepted label gives **$1/(3\pi)$** of this entropy variation. Both readings are available from the same reports, addresses, shutter actions and disclosure ranks. Treating that label alone as the full gravitational source at the specified duration and coupling fails on every ball with nonzero contrast. This leaves a specific source and ruler identification to establish.
