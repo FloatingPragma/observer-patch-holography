@@ -26,7 +26,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3]
+        include:
+          - {shard: 1, index: 0}
+          - {shard: 2, index: 1}
+          - {shard: 3, index: 2}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Reject admissions and axioms
@@ -63,7 +66,7 @@ jobs:
           ! grep -F 'declaration uses `sorry`' lake-build.log
       - name: Check the proofs kept beside the experiments
         env:
-          EXPERIMENT_LEAN_SHARD: ${{ matrix.shard - 1 }}
+          EXPERIMENT_LEAN_SHARD: ${{ matrix.index }}
           EXPERIMENT_LEAN_SHARDS: '3'
         run: timeout 8m python3 tools/check_experiment_lean.py
       - name: Save the build
