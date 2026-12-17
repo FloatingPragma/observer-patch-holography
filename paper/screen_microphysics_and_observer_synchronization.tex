@@ -50,10 +50,12 @@ for repairing a seam, and the reciprocal seam law uses this rule between
 cells, keeping each tie as a recorded fair bit. Every repair shifts the
 electric reading of its seam by the charge it moves, so each observer keeps a
 local Gauss balance. Each observer's journal is the ball of contacts around
-it, and every order of service gives the same journals. On the level-202
-screen named observers recover their journals from surface comparisons alone.
-The data of one patch form a free quantum field in two space dimensions and
-one time, and clocks stay with the observers.
+it, and every order of service gives the same journals. On a simulated cut of
+the Level 202 screen seven named observers recover their journals from surface
+comparisons alone.
+Under a declared free field on the screen, the data of one patch form a free
+quantum field in two space dimensions and one time. Each clock is an
+observer's own count of its records.
 \end{abstract}
 
 
@@ -62,7 +64,7 @@ one time, and clocks stay with the observers.
 
 Observer Patch Holography (OPH) describes physics through what observers
 measure, compare and record as shared facts. Our Universe runs on the
-level-202 sphere: \(20\cdot4^{202}\simeq8.2632\times10^{122}\) triangular
+Level 202 sphere: \(20\cdot4^{202}\simeq8.2632\times10^{122}\) triangular
 cells, one observer per cell, a size that belongs to premise A1 of the
 programme~\cite{ophobservers}. This paper asks what the screen supplies to the
 observers who read it: which directions, repairs and currents a single cell
@@ -76,9 +78,9 @@ They select its incidence, its rotation group \(A_5\) and its rank-three
 response frame, classify its seam rules, and derive its currents, actions and
 stability bounds. The executable model of the programme~\cite{ophmodel} runs
 the reciprocal seam law on this carrier~\cite{rsLaw}, on complete simulated
-spheres and on a cut of the level-202 sphere around its central observer,
+spheres and on a cut of the Level 202 sphere around its central observer,
 observer~0, which repeats the measurements on the screen of our
-Universe~\cite{rsResults}. The journals of these observers and their
+Universe~\cite{rsdata}. The journals of these observers and their
 comparisons on the surface give the synchronization results.
 
 A few words carry the model. Each cell holds one \emph{load} of zero, one or
@@ -105,11 +107,11 @@ and gives the current record and the electric balance.
 Section~\ref{sec:angular-rank-isotropy} gives angular isotropy and the seam
 symbol, Section~\ref{sec:seam-electromagnetism} the seam fields, the declared
 field of the screen and the field of one patch, and
-Section~\ref{sec:federations-screens} the federation and the level-202 screen.
+Section~\ref{sec:federations-screens} the federation and the Level 202 screen.
 Section~\ref{sec:federation-synchronization} shows that journals are contact
 balls with one final history, how named observers recover them from the
 surface, what order their records carry and how their clocks compare. The
-later sections give the record, measurement, gauge and ensemble layers. The
+later sections treat records, measurement, edge sectors and quotient ensembles. The
 state of the simulation is no spacetime: position, seconds, field strength
 and gravitational source each need a calibrated reader on the same
 records~\cite{ophEinstein,ophGauge,ophobservers}.
@@ -373,8 +375,8 @@ The endpoints become the floor and the ceiling of their mean; when their
 total is odd the coin decides which endpoint receives the extra unit, so we
 also call it the fair rule.
 The rule conserves the total and never increases \(\sum_px_p^2\). At difference
-one it waits or swaps, so the balanced binary shell keeps moving instead of
-settling pathwise. Accepted whole-unit repairs at difference at least two
+one it waits or swaps, so pathwise the balanced binary shell keeps moving and
+never settles. Accepted whole-unit repairs at difference at least two
 are the strict-descent moves of
 Theorem~\ref{thm:echosahedral-source-selector-microphysics}.
 
@@ -408,12 +410,13 @@ between cells. Each cell holds one home load of zero, one or two units,
 prepared with probabilities \(1/7\), \(5/7\) and \(1/7\), and a single carries
 a declared five-level code with a three-level and a two-level block. Each end
 enrolls each of its three gateways with probability \(15/16\), a contact needs
-both ends, and sealed ballot words order the contacts. The primary service
-makes one offer per mutually enrolled gateway, and both ends record the two
-incoming loads without resolving a single's internal label. Equal loads stay.
-At contrast one the two balanced placements each have amplitude
-\(1/\sqrt2\), and a private seam stores the contrast and the placement bit
-\(c\): this is the fair rule with a recorded coin. At contrast two a double
+both ends, and sealed ballot words order the contacts, larger first. The
+primary service makes one offer per mutually enrolled gateway, and both ends
+record the two incoming loads without resolving a single's internal label.
+Equal loads stay. At contrast one the two balanced placements each have
+amplitude \(1/\sqrt2\), and a private seam stores the contrast and a fresh
+fair placement bit \(c\), which the public comparison of loads does not read:
+this is the fair rule with a recorded coin. At contrast two a double
 meets a vacancy, and the outputs are two singles on the two levels of the
 two-level block, with amplitude \(1/2\) for one order of those levels and
 \(-1/2\) for the other at each placement bit; this \emph{strict pair} keeps
@@ -428,7 +431,7 @@ Definition~\ref{def:certified-echosahedral-lineage}(iv), each lowering the
 squared-load sum by two (Lean \texttt{DirectedSeamRepair}). Twenty of the
 \(49\) ordered stock pairs have an odd total. On the Level 202 cut,
 \(71{,}534{,}086\) ties kept their placement and \(71{,}538{,}184\) exchanged
-it~\cite{rsResults,rsFoundations}.
+it~\cite{rsdata,rsFoundations}.
 
 One pass exhausts only the offer list. From loads \((0,1,2)\), visiting the
 left link and then the right one, keeping the first placement and exchanging
@@ -441,7 +444,7 @@ stocks and receipts (Lean \texttt{commute} and \texttt{one\_outcome} in
 \texttt{ReciprocalSeamV5.Pass})~\cite{rsFoundations}. On the complete spheres
 of Levels \(1\), \(2\), \(3\) and \(4\) the pass makes \(2\), \(10\), \(44\)
 and \(183\) strict repairs, and on the Level 202 cut \(11{,}779{,}822\), with
-\(5{,}019{,}099\) strict comparisons left at its end~\cite{rsResults}.
+\(5{,}019{,}099\) strict comparisons left at its end~\cite{rsdata}.
 
 
 \paragraph{Binary repair as conditional resampling.}
@@ -647,7 +650,7 @@ additivity gives the local read \(X/12\).
 \end{proof}
 
 \begin{remark}[Scope of the variational selector]
-On the level-202 screen the sieve's twelve unit defects are the twelve
+On the Level 202 screen the sieve's twelve unit defects are the twelve
 fivefold corners of the subdivided icosahedron, the only vertices of the
 screen at which five cells meet instead of six. The D-optimal vector/quadrupole functional is a
 branch premise; a strictly completely monotonic pair cost is another
@@ -840,7 +843,7 @@ order. A continuum Ward identity additionally needs a source-derived family
 of these witnesses under cofinal refinement, realization as components of one
 stress tensor, weak convergence, and residual convergence from an independent
 compatibility estimate (Lean \texttt{WardLimitManifest}). Screen refinement
-ends at the level-202 cell, whose calibrated area \(P_\star\ell_P^2\),
+ends at the Level 202 cell, whose calibrated area \(P_\star\ell_P^2\),
 \(P_\star=1.6309682414\), gives the link
 \(\sqrt{P_\star}\,\ell_P\approx2.06\times10^{-35}\,\mathrm m\), so on the
 physical carrier this limit is a finite-level approximation. The metric of
@@ -1344,9 +1347,9 @@ After one step, a unit kick on a seam \(s\) therefore changes the reading of a
 seam \(j\) that shares a face with \(s\) by \(-h^2(C^{\mathsf T}A^{-1}C)_{js}\)
 at one end and by its opposite at the other, whatever the field holds, and a
 pulse delayed by \(k\) steps translates the trace by \(k\) steps, since the
-step does not depend on its index. On a regular patch the field is a free wave
-with two spatial directions and one propagating oscillator per nonzero
-primitive momentum.
+step does not depend on its index. On a regular patch the declared field is a
+free wave with two spatial directions and one propagating oscillator per
+nonzero primitive momentum.
 
 
 \begin{theorem}[Regular refinement]
@@ -1455,13 +1458,14 @@ signed differences inside a patch obtain the derivative and difference
 correlations of the free massless scalar in \(2+1\) dimensions. If they can
 compare to an average over an expanding region, their readings include the
 scalar itself, of dimension \(1/2\), and that extension is
-conformal~\cite{ophmodel}. The hypotheses are the declared chart, schedule,
+conformal~\cite{ophmodel,ophEinstein}. The hypotheses are the declared chart, schedule,
 quantization and vacuum of Section~\ref{subsec:sphere-field}, patches that
 recede from every pentagon, the planar lattice limit taken before the spacing
 goes to zero, and one step per corresponding write.
 
-From such patch data an observer reconstructs a field in three dimensions
-about itself~\cite{ophEinstein,rsHolography}. Two surface channels, the Wick
+On the same declared field, written proofs reconstruct from such patch data a
+field in three dimensions about the observer~\cite{ophEinstein,rsHolography}.
+Two surface channels, the Wick
 square and the Wick fourth power of the patch scalar, summed over many
 mutually receding patches with the independent-patch limit taken first, carry
 a unique third translation under which their vacuum correlations are those of
@@ -1495,9 +1499,9 @@ from the law's records.
 \subsection{Overlap transport and the defect obligation}
 \label{subsec:carrier-transport-defects}
 
-The matter hypothesis of layer~5 places stable massive matter in localized
-defects whose boundary transport carries a holonomy that admitted repairs
-cannot erase. On one carrier that transport lives on the seams, and the
+The matter hypothesis of the particle paper~\cite{ophparticles} places
+matter in localized defects whose boundary transport carries a holonomy that
+admitted repairs cannot erase. On one carrier that transport lives on the seams, and the
 finite results above fix what the native complex supplies.
 
 \begin{proposition}[First cohomology of the carrier complexes]
@@ -1535,7 +1539,7 @@ summing all face boundaries counts every seam once in each direction.
 \end{proof}
 
 The face complex is a triangulated sphere, so flat transport on it is gauge
-trivial, and each of the nineteen seam holonomies is carried by face fluxes. The consensus layer
+trivial, and each of the nineteen seam holonomies is carried by face fluxes. The consensus paper
 proves that on a fixed graph with positive mismatch weights and fixed edge
 offsets, nonzero cycle holonomy forces a strictly positive minimum
 mismatch~\cite{ophconsensus}. That theorem supplies no update of the offsets,
@@ -1576,7 +1580,7 @@ Section~\ref{subsec:native-seam-rule}. Grouping
 strict visits across shared native faces, observers on the cut find
 \(8{,}355{,}278\) complete formations whose original members of every visit
 stay at their birth homes, with the required reference, through the end of the
-pass~\cite{rsResults}. The remaining link is a release that starts itself
+pass~\cite{rsdata}. The remaining link is a release that starts itself
 under the registered law and follows a conserved defect class through it.
 
 \section{Federations, screens and refinement}
@@ -1591,7 +1595,7 @@ the controlled scaling branch, through the classical isomorphisms
 these are imported and not source-derived. Attaching the chart to a
 populated \(3+1\)-dimensional event spacetime is conditional on the
 physical-causality, manifoldlikeness, dimension and volume certificates of
-the spacetime layer~\cite{ophEinstein}.
+the spacetime paper~\cite{ophEinstein}.
 
 \paragraph{Federations and cross-carrier routing.}
 The executable model joins complete cells through gateways that form a
@@ -1602,11 +1606,15 @@ corner form a ring, neighbouring rings share two homes, and the rings close
 into one oriented sphere with twelve rings of five homes and all others of
 six. Each ring of a finer sphere sits at a ring of the next coarser sphere or
 between two of them, and sending it there covers the coarser sphere exactly
-once with the same orientation~\cite{rsFoundations}. The reciprocal seam law
-runs on these spheres, on the complete spheres of Levels \(8\) and \(10\), and
-on a cut of the level-202 sphere of radius \(13{,}952\) gateway hops around
-observer~0 with \(96\) halo rings, whose \(292{,}008{,}385\) owners
-report~\cite{rsResults}. Federations join the same elementary factors and
+once with the same orientation~\cite{rsFoundations}. Release
+\texttt{20261216-recorded-seam-v5} of the reciprocal seam law holds six whole
+spheres of Levels \(1\), \(2\), \(3\), \(4\), \(8\) and \(10\) (seed
+2026120113) and a cut of the Level 202 sphere of radius \(13{,}952\) contacts
+about observer~0 with \(96\) halo rings, whose \(292{,}008{,}385\) owners
+report (campaign \texttt{20261216-v5-r13952-02}, seed 2026120202, sharp shot
+0, Level 202 manifest SHA-256
+\nolinkurl{e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a})~\cite{rsdata}.
+Federations join the same elementary factors and
 introduce no different kind of elementary observer. One carrier suffices for
 the local observer and finite geometry results; joined carriers serve larger
 regions, distant interventions and refinement.
@@ -1667,7 +1675,7 @@ expectation.
 \begin{figure}[!htb]
 \centering
 \input{tex_fragments/figures/FIG_SCREEN_LEVELS.tex}
-\caption{Nested geodesic icosahedral subdivisions of $S^2$ at depths $m=0,1,2$, with $20\cdot4^m$ triangular cells: the reference multiresolution carrier of Definition~\ref{def:microphysics-multiresolution-carrier}. The executable model runs this family, and our Universe runs on its level-202 member.}
+\caption{Nested geodesic icosahedral subdivisions of $S^2$ at depths $m=0,1,2$, with $20\cdot4^m$ triangular cells: the reference multiresolution carrier of Definition~\ref{def:microphysics-multiresolution-carrier}. The executable model runs this family, and our Universe runs on its Level 202 member.}
 \label{fig:screen-levels}
 \end{figure}
 
@@ -1697,7 +1705,7 @@ limit with its vacuum-sector condition.
 \input{tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex}
 
 \paragraph{What one cell of the screen holds.}
-Each of the \(20\cdot4^{202}\) cells of the level-202 screen is the
+Each of the \(20\cdot4^{202}\) cells of the Level 202 screen is the
 twelve-port carrier of Section~\ref{sec:twelve-port-carrier} and one
 observer, and each carries the calibrated area \(P_\star\ell_P^2\). The area
 theorem turns the total area \(C_{202}P_\star\ell_P^2\) into the vacuum values
@@ -1945,7 +1953,7 @@ transitive twelve-port set \(\mathsf P_{12}=A_5/C_5\) an irreducible
 so the geometry carries one orientation gap and cannot supply twenty-four
 independent energy levels. A physical gauge-current algebra additionally
 requires the current lift and refinement-natural descent of the gauge and
-particle layers~\cite{ophGauge,ophparticles}.
+particle papers~\cite{ophGauge,ophparticles}.
 
 \section{Patch federation and overlap synchronization}
 \label{sec:federation-synchronization}
@@ -2016,7 +2024,7 @@ follows from finite descent alone.
 OPH has no global clock, no universal time zero and no spacetime state
 independent of observers. An observer of the reciprocal seam law keeps a home
 journal of initial readings by origin. It starts with its own load at its
-first local comparison. At each local version the owner compares the previous
+first local comparison, or at the preparation seal of an isolated owner. At each local version the owner compares the previous
 versions available at its enrolled gateways, accepts each unseen origin once,
 resolves duplicate deliveries by native slot and seals after an empty update.
 Only initial readings and enrollment enter the journal, and neither the final
@@ -2055,7 +2063,7 @@ and \(96\). The engine reproduces the proved journal entry by entry on Levels
 \(1\) and \(2\), with one digest in four orders of
 service~\cite{rsFoundations}. On the Level 202 cut observer~0 receives
 \(284{,}099{,}809\) origins; its last exact version is \(13{,}952\), and its
-first possible receipt from the halo is at version \(13{,}953\)~\cite{rsResults}.
+first possible receipt from the halo is at version \(13{,}953\)~\cite{rsdata}.
 The first-delivery records are identical under competing rules for ties, so a
 reconstruction from first deliveries does not decide which tie rule describes
 nature; the content specific to the law enters through signed currents, later
@@ -2068,7 +2076,7 @@ are their own home records, and it marks no beginning of the universe. The
 cosmic time of the comoving clocks of the standard cosmological model is a
 separate coordinate, joined to observer~0's records only by a measured or
 proved correspondence. Neither a dependency depth nor a pass nor a journal
-version measures elapsed proper time~\cite{rsResults}. Synchronization is
+version measures elapsed proper time~\cite{rsdata}. Synchronization is
 agreement on recorded facts over a named domain: on order from the journals,
 and on durations from each observer's own clock
 (Section~\ref{subsec:clocks-agree}).
@@ -2134,8 +2142,8 @@ while their count difference stays \(3{,}728\). Seven first counts distinguish
 at most \(32(R+1)^2\) profiles up to radius \(R\) (Lean \texttt{bound} and
 \texttt{localStep} in \texttt{SignedSteps}), fewer than the order of \(R^3\)
 positions of a filled ball. Later public load comparisons carry more: a fixed
-selection of \(12{,}571{,}851\) contacts has stay-or-exchange decisions that
-later loads reveal, while the opening journals are identical for either choice
+packing selects \(12{,}571{,}851\) centres, each tagging one tie whose
+stay-or-exchange decision later loads reveal, while the opening journals are identical for either choice
 at each tie, so at least \(2^{12{,}571{,}851}\) public histories agree with the
 same opening journals (Lean \texttt{adaptiveBound} and \texttt{adaptiveFair}
 in \texttt{FairBits})~\cite{rsLoads}. The remaining links are one two-way
@@ -2228,12 +2236,12 @@ the duration of a tick.\footnote{Lean \nolinkurl{calibration_unique},
 \nolinkurl{Time.ClockComparison}; \nolinkurl{tick_declaration_not_forced} in
 \nolinkurl{Thermodynamics.PhysicalCalibrationImport}.}
 
-A conversion to seconds is therefore a declaration. The level-202
+A conversion to seconds is therefore a declaration. The Level 202
 calibration may declare one committed record to be one Planck time, and the
 optional Planck panel of the Collider declares one Planck time per continuing
 contact at the centre; the two conventions count different events, and every
 value in seconds derived from either is conditional on its
-declaration~\cite{ophRegionSim}. A measured conversion compares a count with
+declaration~\cite{ldcworld}. A measured conversion compares a count with
 an identified frequency standard between the same two events; that
 comparison is open on the law's records.
 
@@ -2258,11 +2266,11 @@ On the complete spheres of Levels \(1\) to \(4\) observer~0 holds \(80\) of
 \(80\), \(317\) of \(320\), \(1{,}278\) of \(1{,}280\) and \(5{,}113\) of
 \(5{,}120\) origins at its last exact versions \(11\), \(24\), \(48\) and
 \(95\), and \(284{,}099{,}809\) on the Level 202 cut at version
-\(13{,}952\)~\cite{rsResults}. The growth of the surveyed region, the growth
+\(13{,}952\)~\cite{rsdata}. The growth of the surveyed region, the growth
 of distances between bodies and the inferred horizon radius are three separate
 observations. Expansion is the growth of a separation that freely falling
 observers agree on, read by ranging the same comoving targets at two readings
-of a calibrated clock. Under the hypothesis that the level-202 screen is the
+of a calibrated clock. Under the hypothesis that the Level 202 screen is the
 horizon of the same observers, the area theorem gives their vacuum rate
 \(H_\Lambda=55.26745\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\)
 (Table~\ref{tab:level202-constants}).
@@ -2338,7 +2346,7 @@ between observers and interfaces, a semantic event order of public records
 and joint checkpoint kernels. These are an interface contract and no
 automatic output of a local checkpoint: the visible algebra maps do not
 supply the record-atom maps, and observer-by-observer marginals do not
-determine the joint kernels. The observers layer~\cite{ophobservers} reads
+determine the joint kernels. The synthesis paper~\cite{ophobservers} reads
 the multiplicative readback \(M_0(q)=\alpha(G_q)\) from such a packet, where
 \(G_q\) is the compound confusability graph of reachable public records.
 
@@ -2352,8 +2360,8 @@ Let \(\mathcal Z_{\mathrm{rec}}(t)\) be the commutative algebra generated by the
 observer-accessible record projectors at cycle \(t\). An event \(E\) is a projector in
 \(\mathcal Z_{\mathrm{rec}}(t)\). Declare a finite-dimensional
 \(*\)-algebra \(\mathcal A_t\), a normalized state \(\rho\), and an embedding
-of \(\mathcal Z_{\mathrm{rec}}(t)\) into its center. These quantum
-representation data are inputs rather than outputs of the repair process.
+of \(\mathcal Z_{\mathrm{rec}}(t)\) into its center. The repair process takes
+these quantum representation data as inputs.
 The declared operational measurement rule is:
 \[
 \Pr(E)=\mathrm{Tr}(\rho E),
@@ -2440,7 +2448,7 @@ overlap, record and repair interface, the finite edge-sector law, and local
 repair semantics read in controlled quotient form. Complete reversible port
 response and endogenous overlap transport force the abstract Lie-algebra type
 \(\mathfrak u(1)\oplus\mathfrak{su}(2)\oplus\mathfrak{su}(3)\) under the
-premises of the gauge layer~\cite{ophGauge}. The reciprocal seam law
+premises of the gauge paper~\cite{ophGauge}. The reciprocal seam law
 registers a booked port service whose exact certificate gives twelve
 independent traceless generators \(H_p=P_p-Q_p\) on a single stock, on the
 three-level and two-level blocks of the code, with a positive trace form. All
@@ -2457,7 +2465,7 @@ sign of the doublet, so the sixty rotations act through their double cover.
 The archived trials show the twelve directions. On the Level 202 cut,
 \(33{,}600{,}427\) stock trials and \(2{,}570{,}658\) strict-pair trials run
 over \(157\) pulse programs; reversing one port pulse changes the clicks in
-twelve independent directions, the weakest \(14.6\) standard errors from zero,
+twelve independent directions, the weakest \(14.58\) standard errors from zero,
 and the twelve detectors between the triplet and the doublet stay at one half
 in every program. The clicks are seeded draws, so they test the archive and
 its reader against the registered service~\cite{rsFoundations}. Which global
@@ -2475,7 +2483,7 @@ reconstruction of Section~\ref{sec:finite-quotient-ensemble}.
 
 \input{tex_fragments/FINITE_QUOTIENT_ENSEMBLE_THEOREMS.tex}
 
-\section{What observers on the level-202 screen read}
+\section{What observers on the Level 202 screen read}
 \label{sec:physical-scope}
 
 Every cell of the screen of our Universe is the declared carrier. Observers
@@ -2492,8 +2500,8 @@ through angular rank five and the possible rank-six residue, and the seam
 incidence gives an integer current image, continuity, a Coulomb solution and
 local quadratic actions with a sharp stability bound. On complete spheres the
 declared face step is stable below \(h=2/3\), regular refinement carries its
-vacuum to the free field of the two-dimensional screen, and the patches of
-that field are free scalar fields in \(2+1\) dimensions whose two surface
+vacuum to the free field of the two-dimensional screen, and by written proofs
+the patches of that field are free scalar fields in \(2+1\) dimensions whose two surface
 channels encode a field in a ball.
 
 Every observer's journal is the contact ball about it, and every order of
@@ -2997,7 +3005,8 @@ Available at \url{https://github.com/FloatingPragma/observer-patch-holography/bl
 
 \bibitem{ophobservers}
 B.\ M\"uller, M.\ Poneder, A.\ Osika, K.\ Xue, B.\ Cassie, P.\ Nguyen, and D.\ A.\ Friedman,
-\emph{Observers Are All You Need}.
+\emph{Observers Are All You Need: Records, Consensus, Holography and Gravity
+for Continuing Observers}.
 Available at \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/observers_are_all_you_need.pdf}.
 
 \bibitem{ophconsensus}
@@ -3038,7 +3047,7 @@ processes and applications to simple exclusions,''
 \url{https://doi.org/10.1007/BF01210789}.
 
 \bibitem{ophmodel}
-B.~M\"uller, M.~Poneder, J.~Kim, and D.~A.~Friedman,
+B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
 \emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure},
 2026.
 Available at \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}.
@@ -3055,14 +3064,13 @@ FloatingPragma,
 consensus, locality and currents}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md}.
 
-\bibitem{rsResults}
-FloatingPragma,
-\emph{The reciprocal seam law: one recorded pass on six complete spheres and
-a level-202 cut}, release \nolinkurl{20261216-recorded-seam-v5}, job
-\nolinkurl{20261216-v5-r13952-02}, seed \nolinkurl{2026120202}, manifest
-SHA-256 \nolinkurl{e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a},
-2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md}.
+\bibitem{rsdata}
+Pragma Research (2026). \emph{Simulation data of the reciprocal seam law:
+complete spheres of Levels 1, 2, 3, 4, 8 and 10 and the Level~202 cut},
+release \nolinkurl{20261216-recorded-seam-v5}.
+\url{https://floatingpragma.ai/experiments/lss202-data.html?law=v5}; run
+counts and SHA-256 digests:
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md}
 
 \bibitem{rsHolography}
 FloatingPragma,
@@ -3071,7 +3079,7 @@ FloatingPragma,
 
 \bibitem{rsReceivers}
 FloatingPragma,
-\emph{Seven receivers on the level-202 cut: records, the inside-out map and
+\emph{Seven receivers on the Level 202 cut: records, the inside-out map and
 the minimum of four coordinates}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/README.md}.
 
@@ -3116,12 +3124,11 @@ FloatingPragma,
 \emph{Identifying the radial field from the booked line}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/research/holography/radial/identification/README.md}.
 
-\bibitem{ophRegionSim}
-FloatingPragma,
-\emph{The Large Defect Collider: the simulator of Observer Patch Holography,
-with the holographic world of the reciprocal seam law}, 2026.
-\url{https://ldc.floatingpragma.ai/v5/?mode=world}; source
-\url{https://github.com/muellerberndt/large-defect-collider}.
+\bibitem{ldcworld}
+Pragma Research (2026). \emph{The Large Defect Collider: Holographic World
+of the reciprocal seam law}. \url{https://ldc.floatingpragma.ai/v5/?mode=world};
+source:
+\url{https://github.com/muellerberndt/large-defect-collider/tree/main/science/reciprocal_seam_v5}
 
 \bibitem{Boffi2010}
 D.~Boffi, ``Finite element approximation of eigenvalue problems,''
@@ -3131,7 +3138,7 @@ D.~Boffi, ``Finite element approximation of eigenvalue problems,''
 \end{thebibliography}
 
 
-\section*{AI Assistance Disclosure}
+\section*{AI assistance disclosure}
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
 development, editing, and synthesis. The authors are responsible for the
