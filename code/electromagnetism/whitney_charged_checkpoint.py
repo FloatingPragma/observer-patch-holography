@@ -24,11 +24,11 @@ OWN = [PREFIX + name for name in (
     "test_whitney_charged_checkpoint.py")]
 PARENTS = {
     "enclosure": (PREFIX + "runtime/whitney_charged_enclosure_receipt.json",
-                  "88cdc380032628e57e4f452ec5e6762a0da156043b1b3db466742cff74694e54"),
+                  "51ef7023f5d615d0136ed48a4e28f1f89284fb3ab355c282591e73bd231d271c"),
     "instrument": (PREFIX + "runtime/whitney_charged_instrument_receipt.json",
-                   "d4a40859a5c50cbfc473f005b41c60548b3f873a7587b3340d71c52fbaf19d2a"),
+                   "f08d803f2aa11e01c9b453f31261d3442cf3d8e5a018a87709c48ca544d87a79"),
     "historical": (PREFIX + "runtime/whitney_charged_dynamics_receipt.json",
-                   "f247f4b9e2b46e588bca006389346730ffc91359af218370d60688734ef4f4b9"),
+                   "bc41dbef7fc8f9c9835c3e1740c58bda8bb88d18d11663ab6ae7d8dc0f7c246d"),
 }
 COORDINATES = ["alpha", "Re(center)", "Im(center)", "Re(boundary)",
                "Im(boundary)", "alpha_dot", "Re(center_dot)",
