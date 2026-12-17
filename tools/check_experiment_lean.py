@@ -117,7 +117,8 @@ if __name__ == "__main__":
         sys.exit("Invalid experiment proof shard")
     every = sources()
     files = every[index::count]
-    with ThreadPoolExecutor(max_workers=2) as pool:
+    # One Lean process per core; each holds Mathlib's oleans mapped, which fits a hosted runner's memory.
+    with ThreadPoolExecutor(max_workers=max(2, os.cpu_count() or 2)) as pool:
         passed = sum(pool.map(partial(check, local=local_modules(every)), files))
     print(f"Experiment Lean files checked: {passed}/{len(files)}")
     sys.exit(int(passed != len(files)))

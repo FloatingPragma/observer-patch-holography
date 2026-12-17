@@ -19,9 +19,14 @@ concurrency:
 
 jobs:
   build:
-    name: Lean
+    # Three runners build the library from the shared cache and each checks a third of the proofs beside the experiments.
+    name: Lean (part ${{ matrix.shard }} of 3)
     runs-on: ubuntu-latest
     timeout-minutes: 29
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Reject admissions and axioms
@@ -57,10 +62,13 @@ jobs:
           timeout 24m lake build 2>&1 | tee lake-build.log
           ! grep -F 'declaration uses `sorry`' lake-build.log
       - name: Check the proofs kept beside the experiments
-        run: timeout 6m python3 tools/check_experiment_lean.py
+        env:
+          EXPERIMENT_LEAN_SHARD: ${{ matrix.shard - 1 }}
+          EXPERIMENT_LEAN_SHARDS: '3'
+        run: timeout 8m python3 tools/check_experiment_lean.py
       - name: Save the build
         # A pull request saves only an interrupted build, so that its next run resumes.
-        if: always() && (github.event_name != 'pull_request' || steps.build.outcome == 'failure')
+        if: always() && matrix.shard == 1 && (github.event_name != 'pull_request' || steps.build.outcome == 'failure')
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: Lean/.lake/build

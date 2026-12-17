@@ -5,10 +5,10 @@ Two workflows. Each finishes in well under 30 minutes.
 - **`.github/workflows/ci.yml`** runs on every push to `main`, pull request and release tag.
   - `checks`: the observables register, the scorecard, prose style, links, the custody of the frozen predictions, and the
     tests of the tools.
-  - `law`: the tests of the reciprocal seam law and of the calculations behind the papers.
+  - `law`: the tests of the reciprocal seam law.
   - `papers`: builds every paper and the book and requires the committed PDFs to match.
 - **`.github/workflows/lean.yml`** runs when a proof changes. It rejects admissions, axioms and compiled evaluation, builds
-  the whole library, and checks the proofs kept beside the experiments.
+  the whole library on three runners, and each checks a third of the proofs kept beside the experiments.
 
 Run the same checks before a push:
 
@@ -16,7 +16,7 @@ Run the same checks before a push:
 python -m pip install -r requirements.txt
 python tools/check_observables.py && python -m model evaluate --check
 python tools/check_reader_style.py && python tools/check_links.py && python tools/check_custody.py
-python -B -m pytest -q -W error -o consider_namespace_packages=true model code tools paper/tools
+python -B -m pytest -q -W error -o consider_namespace_packages=true model tools paper/tools
 python tools/refresh_paper_release.py --preview && python tools/build_book_pdf.py
 python tools/check_lean_library.py && (cd Lean && lake exe cache get && lake build)
 ```

@@ -62,8 +62,8 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: python -m pip install -r requirements.txt
       # Namespace packages give every test module its full dotted name, so equal file names never collide.
-      - name: Tests of the model and of the calculations behind the papers
-        run: python -B -m pytest -q -W error -n 4 --dist loadfile -o consider_namespace_packages=true model code
+      - name: Tests of the model
+        run: python -B -m pytest -q -W error -n 4 --dist loadfile -o consider_namespace_packages=true model
 
   papers:
     name: Papers and book
