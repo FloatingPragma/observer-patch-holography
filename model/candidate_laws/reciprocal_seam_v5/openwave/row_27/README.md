@@ -8,6 +8,8 @@
 
 **[Independent exterior clock check](../row_26/CLOCK.md).** Holding admission fixed gives a second distinction. Continuing the spherical clock law beyond a proposed rim gives zero excess mass in the matched static vacuum. This would leave no localized mass to produce the claimed exterior bending. The two prepared radii have no independent identification as exterior stations.
 
+**[Independent angle and timing test](../../research/holography/common/settled/scopes/OVERLAP.md).** Three prepared apertures admit a shared de Sitter calibration. The same angular observations with a different timing reference fail the overlap comparison. The [delay control](../../research/holography/common/settled/skyframe/DELAY.md) isolates the contribution from retries. Bending and delay of a freely propagating signal from the same independently identified source remain open.
+
 ## The chain
 
 The [World source](../world/FORK.md) supplies a recorded neutral and the sharp arm flag. The [angular analyzer](../../research/holography/common/settled/sky/directions.md), [coherent return](../../research/holography/common/settled/echoport/README.md) and [paired clock](../../research/holography/common/settled/skytime/README.md) predict the joint reading below. [Pair.lean](Pair.lean) verifies the direction identity and quadratic bound. Independent [marker oscillations](../../research/holography/common/settled/redshift/README.md) also illustrate why an exchange duration needs a proper-time calibration.

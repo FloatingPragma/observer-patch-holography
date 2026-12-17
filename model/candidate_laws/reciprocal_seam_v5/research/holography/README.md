@@ -8,6 +8,10 @@ The evidence is one recorded primary pass of Reciprocal Seam v5, job `20261216-v
 
 ## Entropy and the measured volume response
 
+**[A clock on the delivered signal](common/settled/scatter/ECHO.md).** Two contact exposures realize a modular step on three distinguishable alternatives. Retaining each active label gives the predicted radial action slope. [An independent detector](common/settled/scatter/LOAD.md) can read its transfer. The proper-time interpretation and the [frame-dependent energy test](common/settled/scatter/FRAMES.md) remain essential.
+
+**[What makes the observer's metric de Sitter?](common/settled/scopes/OVERLAP.md)** A measured exchange chord supplies a round ruler. If the same lengths and clock offsets agree on three overlapping survey rims, three shared depths force the de Sitter coefficients. [Four planes through a shared event](common/settled/scopes/FOUR.md) determine all ten metric components even without a symmetry assumption. [The Einstein implication](common/settled/scopes/README.md) needs an open region, matching proper clocks and the local stress of the same source. The [held area experiment](common/settled/scopes/HELD.md) tests the calibrated homogeneous variation.
+
 **[Angular area and the Einstein test](common/settled/sky/README.md).** One fixed receiver gives an exact first-order balance between entropy and measured angular area. The [clock and optical comparisons](common/settled/sky/METRIC.md) give a static de Sitter interpretation for the specified calibrations. The [moving-source control](common/settled/skystress/SORTER.md) leaves physical strain and stress open. See [the tensor implication](common/settled/sky/STATIONARITY.md).
 
 **[Minimal Einstein implication](common/settled/relay/CAPACITY.md).** The measured exterior count cancels the [monitored entropy differential](common/settled/journey/README.md). Independent saturation of the proper-area budget at the reference would establish stationarity. The [unmarked detector control](common/settled/journey/QUANTUM.md) separates current from pulse action on the same fork.

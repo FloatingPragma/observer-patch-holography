@@ -15,6 +15,8 @@ exclude a joint static vacuum interpretation on either registered line,
 even with an unknown increasing areal ruler. This is a different
 apparatus from the angular comparison below.
 
+**[Homogeneous source test](../../research/holography/common/settled/scopes/HELD.md).** BD flips predict the change of the calibrated area at fixed volume. The [Einstein calculation](../../research/holography/common/settled/scopes/README.md) concerns a homogeneous first variation. A fixed-radius control changes the slope with identical flip counts. A localized mass, free exterior attraction and its independently determined strength remain open.
+
 ## 1 · The observation
 
 The [complete test][test] asks for “attractive 1/r² between masses, via the

@@ -6,6 +6,8 @@ The shortest proof is the [eligibility identity](loggate/README.md), followed by
 
 ## Gravity first
 
+**[Tilts, exchange and the tensor equation](settled/scopes/README.md).** Sharp BD flip counts predict a held tilted area change on the prepared fixed-volume family. [Metric recovery](settled/scopes/OVERLAP.md) and [four-plane uniqueness](settled/scopes/FOUR.md) show which shared readings could establish the geometry. The [source comparison](settled/skycurrent/README.md) distinguishes a transported reference from a local exchange score. The [radial test](settled/scatter/README.md) cannot identify stress by itself.
+
 **[Angular area and the Einstein test](settled/sky/README.md).** One fixed receiver gives an exact first-order balance between entropy and measured angular area. The [clock and optical comparisons](settled/sky/METRIC.md) give a static de Sitter interpretation for the specified calibrations. The [moving-source control](settled/skystress/SORTER.md) leaves physical strain and stress open. See [the tensor implication](settled/sky/STATIONARITY.md).
 
 **[Minimal Einstein implication](settled/relay/CAPACITY.md).** The measured exterior count cancels the [monitored entropy differential](settled/journey/README.md). Independent saturation of the proper-area budget at the reference would establish stationarity. The [unmarked detector control](settled/journey/QUANTUM.md) separates current from pulse action on the same fork.

@@ -4,6 +4,13 @@
 
 The common input is [Reciprocal Seam v5](../../../../SPEC.md) job `20261216-v5-r13952-02`, seed 2026120202, Level 202 shot 0, [manifest](../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the completed primary visit list. The name of this directory refers to those written outcomes. It does not assert that every remaining strict edge has been resolved. Neither schedule order nor the version on a different home sets an observer's elapsed time.
 
+## Overlapping surveys and the measured exchange line
+
+[Summary and Lean proofs](scopes/README.md) · [Independent chord](scopes/CHORD.md) · [De Sitter inference](scopes/OVERLAP.md) · [Four planes](scopes/FOUR.md) · [Held area test](scopes/HELD.md)
+
+* **2a.** [Ten calibrated settings](skyboost/README.md) reach a [paired action](skysource/BOOSTED.md). Moving the [reference](skycurrent/README.md) changes the inferred stress. The [eight-home experiment](scatter/README.md) supplies a radial distribution from local contact choices, with the same limit for alternative source tags.
+* **2b.** The [tilted surveys](scopes/VIEWS.md) fit in a single calibrated patch and the [cone comparison](skyframe/README.md) checks angular transformations. The [two-reception delay](skyframe/DELAY.md) includes retries. A [phase test](skyframe/TRANSFER.md) excludes the tested identification of modular duration with the closed transfer. Common physical events and local stress on calibrated clocks remain necessary.
+
 ## A fixed receiver on the holographic reconstruction
 
 [Measurements and bounds](sky/README.md) · [Fixed first variation](sky/TANGENT.md) · [Einstein implication](sky/STATIONARITY.md) · [Attraction](../../../../openwave/row_26/README.md) · [Light and clocks](../../../../openwave/row_27/README.md)
