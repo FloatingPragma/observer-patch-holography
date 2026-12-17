@@ -1,110 +1,15 @@
-# OPH Claim Registry
+# Claims registry
 
-The reference law of the executable model is [the reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md).
-[Interval Echo](../model/candidate_laws/interval_echo/README.md), the reference binding
-[A-contrast-memory-spherical-v1](../model/candidate_laws/contrast_memory_spherical_v1/README.md) and the
-[scalar channel](../model/candidate_laws/scalar_channel/README.md) are comparison laws on the same carrier.
-The [executable-model paper](../paper/executable_observer_construction.tex)
-states the law and its theorems, and
-`python -m model run --law NAME` recomputes the evidence of a candidate. Other claims keep their stated
-source, preparation, reference, clock and observation domains; a common name
-supplies no transfer.
+Machine-readable bookkeeping for the papers. Readers find the argument in the
+[README](../README.md), the [basis](../docs/BASIS.md) and the papers; the checks
+of this repository read the files here.
 
-The papers are the standalone source for their theorems, assumptions,
-falsifiers and claim boundaries. Executed constructions may instead name a
-self-contained protocol record as their owner. This directory contains the
-machine-readable scientific registry that keeps those statements synchronized
-across the public stack.
-It is not public reading-path material. Do not link the registry
-from the top-level public README files; point readers to the papers, falsifiability map, and public
-explainers instead.
-README numeric summaries should distinguish source-only rows, empirical closures, compare-only
-rows, and SI convention/display rows.
+| File | Content |
+| --- | --- |
+| [`frozen_prediction_register.json`](frozen_prediction_register.json) | Every target that was fixed before its data, with its decision rule and its custody files. `python3 tools/check_custody.py` confirms that their bytes are unchanged and replays the Bitcoin proofs. The readable form is the [frozen prediction ladder](../docs/FROZEN_PREDICTION_LADDER.md). |
+| [`claim_registry.yaml`](claim_registry.yaml) | One row per claim of the papers: its statement, its assumptions, the premises it uses and its evidence. `python3 tools/check_observables.py` confirms that every premise it names has a row in the [observables register](../docs/registers/README.md). |
+| [`axiom_registry.yaml`](axiom_registry.yaml) | The three premises A1, A2 and A3 in fixed wording. The [basis](../docs/BASIS.md#the-three-premises) states them for readers. |
 
-`claims/claim_registry.yaml` is written as JSON, which YAML 1.2 also accepts.
-The validator parses it as strict JSON and rejects duplicate keys; a YAML loader
-reads the same data but lets a duplicate key through silently, so consumers
-should parse it as JSON.
-
-## The five ledgers
-
-The repository keeps its scientific bookkeeping in five ledgers. Each ledger
-has one machine source; the other files are views rendered from it or
-sub-registers validated with it, and the checks fail when a view drifts from
-its source.
-
-| Ledger | Machine source | Views and sub-registers |
-| --- | --- | --- |
-| Claims | `claims/claim_registry.yaml`: the claim rows and a `claim_context` section with each claim's prior work and citations, owner section, falsifiers and dependencies; `claims/prior_work.json`, the verified bibliography of that prior work; `claims/assumption_dictionary.md`, the assumption names | `claims/novelty_matrix.csv`, `claims/falsification_matrix.csv` and `claims/dependency_graph.json` (rendered by `tools/build_claim_views.py`); the credited-prior-work section of each paper (`tools/build_prior_work.py`); the physical-identification register `claims/physical_identification_registry.json`, whose selector menus name the selections that the premise rows of `docs/registers/OBSERVABLES.json` record; the public quantitative-display policy `claims/public_surface_quantitative_claims.json` |
-| Premises | `docs/registers/OBSERVABLES.json`: the rows of kind `premise`, with ids `PR-nn`; the theorem-library premises A1-A3 in `claims/axiom_registry.yaml`, stated in `docs/AXIOM_REFERENCE.md` | `tools/check_observables.py` validates the register; the public status page reads it directly |
-| Predictions and tests | `claims/frozen_prediction_register.json`, the custody record of frozen predictions, and `docs/registers/OBSERVABLES.json`, whose rows of kind `observable` list what the theory must reproduce with their status | `docs/FROZEN_PREDICTION_LADDER.md`, `code/P_derivation/null_model_scorecard.md`; `docs/OPH_FALSIFICATION_PROGRAM.md` summarizes the falsification rules for readers |
-| Evidence | the per-package manifests and verifiers under `evidence/`, `code/` and `model/`, the receipt-promotion and external-data registries under `code/audit/`, and `Lean/docs/PROOF_INDEX.md` | `evidence/README.md` |
-| Papers | `paper/content_inventory.yml` and the paper list in `tools/build_tex_papers.py` | `paper/paper_release_manifest.json`, `docs/PAPER_SET.md` |
-
-The executable model uses the existing claim identities and premises through
-its [specification](../model/candidate_laws/reciprocal_seam_v5/SPEC.md) and the
-premise rows of the [observables register](../docs/registers/OBSERVABLES.json). Candidate
-hypotheses and issue closure do not change a registered claim's scientific
-status. Change this registry when the established claim or its evidence
-changes.
-
-Finite theorem validity, realization of its hypotheses by an executable
-instance, observational equivalence to an effective field description, and
-agreement with physical data are separate claims. An `emitted_artifact` row
-can establish the second without establishing the last two. Its evidence
-must identify the actual state sector, instruments, scheduler, observer access
-and retained outputs. The [executable-model hypothesis](../docs/OPH_EXECUTABLE_HYPOTHESIS.md#how-the-model-is-tested)
-states the operational comparison: distributions of admissible observer
-records against what observers in our world record; counts of theorem references do not
-discharge its physical hypotheses. Retrospective conditional fits belong in
-the observation/postdiction ledgers and cannot become prospective prediction
-successes through a status or wording change.
-
-The validator is:
-
-```bash
-python3 tools/check_claim_registry.py
-```
-
-It checks that the registry release ID matches `paper/release_info.tex`, that every claim has an
-owner file and falsifier, that the novelty/falsification matrices and dependency graph contain
-every canonical claim ID with no unknown IDs, that the one-row-per-claim novelty and DAG node
-projections have no duplicates, that those three views match their rendering from the registry,
-that every established result a claim uses is cited from a verified entry of
-`claims/prior_work.json` or marked as a result of the project itself, that the papers'
-credited-prior-work sections are current, and that paper sources do not depend on direct paths
-to this registry. The falsification matrix may keep several independently scoped rows for one claim.
-
-Two row-level contracts carry their own machine-checked declaration:
-
-- Evidence medium. The artifact medium of every evidence path is read from its suffix, and an
-  unlisted suffix fails closed. A theorem-asserting row (`conditional_implication`,
-  `branch_entry`, `empirical_implementation`, `physical_establishment`) whose entire evidence
-  list is prose declares `proof_medium: paper_prose`; the validator rejects that field on every
-  other row, so a Lean-backed or run-backed row cannot acquire the prose label. An empty
-  evidence list fails.
-- Owner medium. An owner file under `paper/`, `extra/`, `cosmology/`, `flagship/` or
-  `docs/research/` is a paper source and declares no medium. An owner outside those roots declares
-  `owner_medium: protocol_record`, which is admissible only for
-  `claim_class: emitted_artifact`.
-
-The GitHub workflow runs the validator on registry changes and on public claim-surface changes.
-When a pull request changes paper TeX or the README claim narrative, it must also touch this
-registry/check surface. That rule keeps the registry from becoming a stale snapshot.
-
-## Executable model
-
-The executable-model paper states the [reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md)
-and proves that every order of service gives the same journals and the same
-pass, that each journal is a contact ball, and that the recorded order of
-receipts matches the inclusion of field algebras on reconstructed diamonds.
-The registry's `official_executable_model` entry names the law, its
-[specification](../model/candidate_laws/reciprocal_seam_v5/SPEC.md) and its
-runtime. No registered claim is owned by the executable-model paper.
-
-Every test of the model compares distributions of admissible observer records
-with what observers in our world record. The state of the simulation is no
-physical space, and the theory proves that observers who inhabit the
-simulation can describe their experiences as relativistic 3+1D continuum
-spacetimes. Finite theorem validity, realization of a theorem's hypotheses by
-the model, and agreement with physical data stay separate claims.
+A claim holds with its stated construction, preparation and domain. A common name
+transfers nothing from one construction to another. A fit to public data never
+becomes a prediction, and a frozen target is never edited after its registration.

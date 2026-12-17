@@ -46,7 +46,7 @@ Apply the [choice test](#the-forced-or-chosen-test) at design time. [Row 4 decis
 
 - The platform's claims are the cells of [MODELS.md][models] and the scripts behind them. In the words of the
   [column's consumption rules][canon8]: "Statuses on the author's own site or papers are the author's estimates."
-  A grade in a [candidate scorecard](../model/candidate_laws/CANDIDATE.md), such as Demonstrated or Partial, is a
+  A grade in a [candidate scorecard](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md), such as Demonstrated or Partial, is a
   local assessment of a local candidate law. It is no OpenWave mark and does not make a row submittable.
 - Codex audits every upstream submission against the checklist of section 10, on the exact outgoing version. When
   Codex produced the work, a separate Codex reviewer within the project performs the independent audit. Codex marks
@@ -76,7 +76,7 @@ Before work on a row:
    its outcome clauses ([section 3](#readings-routes-and-theorem-led-rows)). The local copy in
    [openwave_criteria.json](../model/evaluation/openwave_criteria.json) names the upstream revision it was taken
    from; the upstream text at the recorded head decides.
-3. Read the candidate's folder under [model/candidate_laws](../model/candidate_laws/CANDIDATE.md): its
+3. Read the candidate's folder under [model/candidate_laws](../model/candidate_laws/reciprocal_seam_v5/README.md): its
    specification, its `candidate.py`, its `EVALUATION.json` and its OpenWave evidence in the `openwave/` subfolder.
    Identify the existing results, their hypotheses and the precise unresolved obligation before designing work.
 4. Read the [M10 specification of record][canonical], with the pinned candidate in its § 1 and the consumption rules
