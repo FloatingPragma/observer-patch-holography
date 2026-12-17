@@ -13,7 +13,7 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 ```sh
 python -m model                                                     # the law against its stored readings
 python -m model --full                                              # add the four complete small spheres
-python -m model run --level 1 --observer 0                          # the journal of observer 0 on 80 cells
+python -m model --level 1 --observer 0                              # the journal of observer 0 on 80 cells
 python -m model cosmology                                           # the values that follow from 202 splits
 python -m pytest -q -n auto --dist loadfile model                   # every test of the law and its readings
 ```

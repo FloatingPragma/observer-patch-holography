@@ -15,7 +15,7 @@ and every result in this folder is a statement about what named observers on tha
 ## Run it
 
 ```sh
-pip install -r model/requirements-tests.txt
+pip install -r requirements.txt
 python -m model                          # the law against its stored readings
 python -m model --full                   # recompute every result, the four complete spheres included
 python -m model --level 1 --observer 0   # the home journal of observer 0 on the level 1 sphere

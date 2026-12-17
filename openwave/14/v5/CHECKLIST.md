@@ -208,7 +208,7 @@ For a theorem-backed claim, trace each published clause to the conclusion it req
   A second Codex worker within the project can perform the independent audit. Each blocking finding is resolved and
   its retest recorded.
 - [x] **E5. Repository checks pass.** The packet files, manifests, the candidate's `EVALUATION.json`, its entry in
-  [openwave_criteria.json](../../../model/evaluation/openwave_criteria.json) and the review records agree. The packet's
+  [openwave_criteria.json](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/evaluation/openwave_criteria.json) and the review records agree. The packet's
   replay and tests pass, and these checks pass from the repository root, with their output attached:
 
   ```sh

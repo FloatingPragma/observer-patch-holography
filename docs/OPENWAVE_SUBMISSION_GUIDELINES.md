@@ -73,9 +73,9 @@ Before work on a row:
    head. A verdict standard is written from the head of the day, never from notes taken at an older one.
 2. Read the row's literal clause in the [simplest-test table][simplest784], its regime, the M10 cell, and every
    maintainer decision that applies to it. Split the clause into its reading, any named mechanism or route and
-   its outcome clauses ([section 3](#readings-routes-and-theorem-led-rows)). The local copy in
-   [openwave_criteria.json](../model/evaluation/openwave_criteria.json) names the upstream revision it was taken
-   from; the upstream text at the recorded head decides.
+   its outcome clauses ([section 3](#readings-routes-and-theorem-led-rows)). The local reading in
+   [assessment.json](../model/candidate_laws/reciprocal_seam_v5/assessment.json) is a working copy; the upstream
+   text at the recorded head decides.
 3. Read the candidate's folder under [model/candidate_laws](../model/candidate_laws/reciprocal_seam_v5/README.md): its
    specification, its `candidate.py`, its `EVALUATION.json` and its OpenWave evidence in the `openwave/` subfolder.
    Identify the existing results, their hypotheses and the precise unresolved obligation before designing work.
@@ -1185,7 +1185,7 @@ For a theorem-backed claim, trace each published clause to the conclusion it req
   A second Codex worker within the project can perform the independent audit. Each blocking finding is resolved and
   its retest recorded.
 - [ ] **E5. Repository checks pass.** The packet files, manifests, the candidate's `EVALUATION.json`, its entry in
-  [openwave_criteria.json](../model/evaluation/openwave_criteria.json) and the review records agree. The packet's
+  [assessment.json](../model/candidate_laws/reciprocal_seam_v5/assessment.json) and the review records agree. The packet's
   replay and tests pass, and these checks pass from the repository root, with their output attached:
 
   ```sh
