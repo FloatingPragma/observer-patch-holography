@@ -36,20 +36,22 @@
 
 \begin{abstract}
 Can observers predict whether two patterns on the sky vary together or
-in opposite directions? We study this question first in a released
-observer network and then in the microwave background measured by
-Planck. In the network, nearly four million pairs of observers report
-charge changes that cancel pair by pair. Two simple checks on their reports determine
-exactly how the paired signal changes when one varies the weight given
-to later arrivals. In the sky, temperature and polarization have a
-cross-correlation that changes sign with angle. We use the two
-auto-powers to calibrate one gain and reserve their cross-power for
-comparison. Standard radiation transport gives nearly identical scores
-for the reference primordial slope and a conditional slope from Observer
-Patch Holography. Reversing the predicted signs gives a large discrepancy.
-We prove when a set of measured covariances determines a particular sky
-band. Applying that result to the network requires a calibration from
-the recorded changes to radiation received in a specified direction.
+in opposite directions? We study this question first in the archived
+observer network of the reciprocal seam law and then in the microwave
+background measured by Planck. In the network every exchange writes
+opposite charge changes at the two ends of its seam, so a weighted sum of
+charge changes over any journal selection reduces to a sum over its
+boundary, and paired reports arriving one version apart have a fixed power
+\(1-\cos\omega\) at every weighting of later arrivals. In the sky,
+temperature and polarization have a cross-correlation that changes sign
+with angle. We use the two auto-powers to calibrate one gain and reserve
+their cross-power for comparison. Standard radiation transport gives
+nearly identical scores for the reference primordial slope and a
+conditional slope from Observer Patch Holography, and reversing the
+predicted signs gives a large discrepancy. We prove when a set of
+measured covariances determines a particular sky band. Applying that
+result to the network requires a calibration from the recorded changes
+to radiation received in a specified direction.
 \end{abstract}
 
 \section{What does the sign tell an observer?}
@@ -193,27 +195,26 @@ In Observer Patch Holography, an observer can use its own record
 and the records another observer can corroborate. The effective geometry
 and sources must reproduce those comparisons. We ask which covariance a
 released implementation supplies before any astronomical conversion.
-The Reciprocal Seam law~\cite{ophmodel} uses a sphere of
+The reciprocal seam law~\cite{ophmodel} uses a sphere of
 \(20\cdot4^L\) triangular cells at level \(L\). Each cell has one
 observer with three gateways to neighbours. The prepared load is a
 vacancy, single or double, with probabilities \(1/7,5/7,1/7\).
-A strict comparison of a double and a vacancy leaves two singles.
-For each enrolled path a journal relays first loads and their suppliers.
-The observer receives the initial load of each reachable origin once.
+Two neighbours that both enrol a gateway make one comparison there and
+record both incoming loads. Loads that differ by one take either balanced
+placement with probability one half, and a double meeting a vacancy
+becomes two singles. For each enrolled path a journal relays first loads
+and their suppliers. The observer receives the initial load of each
+reachable origin once.
 
-We use the public Reciprocal Seam release
-\texttt{20261203-electric-seams-v1}, seed \(2026120202\), at Level 202.
-Its central receiver, observer 0, occupies row \(82{,}550{,}383\), native
-offset \(1{,}597{,}151{,}118\) in the radius-\(7{,}904\) archive.
-Its first home record defines zero on its own journal. It hears from
-\(91{,}149{,}110\) distinct origins through version \(7{,}904\).
-The first possible arrival from outside the certified core is at
-\(7{,}905\). The journal has no seal there~\cite{records,ophatlas}.
+We use the archived run of the law on a cut of the Level 202 sphere of
+radius \(13{,}952\), seed \(2026120202\), sharp shot zero. Its central
+receiver, observer 0, has native offset \(1{,}597{,}151{,}118\).
+Its first home record defines zero on its own journal. It holds
+\(284{,}099{,}809\) distinct origins through version \(13{,}952\).
+The first possible arrival from outside the cut is at
+\(13{,}953\)~\cite{records}.%
 \footnote{The run manifest has SHA-256
-\nolinkurl{c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac}.
-The analysis checks the public file hashes and both producer hashes.
-The electric cohort is shot zero. Booked exchanges use a separate
-preparation and do not enter the paired statistic.}
+\nolinkurl{e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a}.}
 
 \subsection{Checking the correspondence at both ends}
 
@@ -223,77 +224,40 @@ comparison supplies \(q_{0i},q_{1i}\) before and after primary repair.
 Let \(\Delta q_i=q_{1i}-q_{0i}\) in units of \(e/3\), with \(e>0\)
 the elementary charge magnitude. The two records share a preparation and
 address. A journal arrival does not date the electric comparison.
-The Large Defect Collider~\cite{ophcollider} reads the paired records
-directly from the public archive.
-
-\begin{table}[htbp]
-\centering\small
-\caption{The earliest fully heard example of each charge outcome, with
-ties broken by the double's address. Addresses are native offsets. The
-two entries on each line are ordered by their prepared loads, \(2,0\).}
-\label{tab:pairs}
-\begin{tabular}{@{}lrrcc@{}}
-\toprule
-Outcome & Double & Vacancy & Versions & Charges before and after\\
-\midrule
-Transfer & 1597151117 & 1597151114 & \(2,3\) & \((-3,0)\to(0,-3)\)\\
-No transfer & 1597150810 & 1597150811 & \(8,7\) & \((-3,0)\to(-3,0)\)\\
-\bottomrule
-\end{tabular}
-\end{table}
-
-Let \(S_v\) be the origins heard by version \(v\). Assign
-\(w_i=\mathbf{1}_{S_v}(i)(n_i-1)\).
-Each completed seam has opposite signed changes \(F_{ij}=-F_{ji}\).
-Each endpoint's sum equals its measured stock change. Summing once per
-oriented representative gives
+Every exchange moves the whole stock with its charge and writes opposite
+changes \(F_{ij}=-F_{ji}\) at the two ends of its seam, and each endpoint's
+sum equals its measured stock change. Summing once per oriented
+representative gives, for any weights \(w_i\),
 \begin{equation}
- \sum_i w_i\Delta q_i=\sum_{i\to j}(w_i-w_j)F_{ij}
-     =6M_2(v)+3M_1(v).
+ \sum_i w_i\Delta q_i=\sum_{i\to j}(w_i-w_j)F_{ij}.
  \label{eq:seam-covariance}
 \end{equation}
-Here \(M_k\) counts nonzero transfers with \(k\) ends in \(S_v\).
-A strict transfer has \(+3\) at the double and \(-3\) at the vacancy,
-so each endpoint included contributes \(3\). A completed quiet service
-contributes zero. An abstention supplies no measurement and is excluded.
-
-\begin{table}[htbp]
-\centering\small
-\caption{Nested journal selections from the same preparation.
-The last two columns are in thirds of \(e\). The net change counts the
-signed imbalance of transfers across the selected boundary.}
-\label{tab:prefix}
-\begin{tabular}{@{}rrrrrr@{}}
-\toprule
-\(v\)&Heard origins & \(M_2\)& \(M_1\) & Net & Load-weighted\\
-\midrule
-1,976 & 5,684,613 & 122,163 & 129 & \(+51\) & 733,365\\
-3,952 & 22,768,107 & 487,847 & 245 & \(+3\) & 2,927,817\\
-7,904 & 91,149,110 & 1,951,846 & 515 & \(+81\) & 11,712,621\\
-\bottomrule
-\end{tabular}
-\end{table}
-
-The public files pass Eq.~\eqref{eq:seam-covariance} at all \(7{,}905\)
-prefixes~\cite{records}. Centering both variables on the last selection
-gives an empirical load--charge covariance of \(0.128500\) in the same
-charge units. The centering subtracts \(9101\cdot81/|S_v|^2\) from
-\(11{,}712{,}621/|S_v|\). As a boundary control, receiver 0 of the complete
-Level 4 sphere hears \(5{,}113\) origins by its last productive version
-95. The net change vanishes there while the weighted sum is \(696\)
-from 116 complete transfers~\cite{ophatlas}.
+For the journal selection \(w_i=\mathbf{1}_{S_v}(i)(n_i-1)\), with \(S_v\)
+the origins heard by version \(v\), seams with both ends outside \(S_v\)
+contribute nothing. A strict repair of a double and a vacancy moves
+\(-3\) thirds of charge or none: when the double's end takes the neutral
+member of the doublet its change is \(+3\) and the vacancy's is \(-3\),
+and otherwise both changes vanish. Both outcomes have probability one
+half. On all seven archived runs the census of eligible comparisons, strict
+pairs and ties between unlike charges, finds a transfer in
+\(62{,}204{,}405\) of \(124{,}406{,}054\), and the eligibility identity of
+the fair rule holds with residual \(-0.00004431\) nats against a
+simultaneous 99\% allowance of \(\pm0.00088270\)~\cite{rsholography}.
+An abstention supplies no measurement and is excluded.
 
 \subsection{What the two reports predict at any journal weighting}
 
-For each fully heard strict pair, write the two changes in units of \(e\)
-as \(X,Y\), ordered from the prepared double to the vacancy. We measure
-\(Y=-X\), with \(X=1\) on \(1{,}951{,}846\) of the \(3{,}908{,}152\)
-pairs and zero otherwise. For the observed fraction \(f=0.4994294\),
-the empirical covariance is \(-f(1-f)=-0.2499997\).
-The product of the same two marginal distributions would have covariance
-zero. The electric reader uses a shared binary outcome for the two ends.
-This check establishes the correlation in the records. A classical
-shared bit with the same two outcomes is indistinguishable on this reader.
+For a strict pair, write the two changes in units of \(e\) as \(X,Y\),
+ordered from the prepared double to the vacancy. The write rule gives
+\(Y=-X\) with \(X\in\{0,1\}\), so for a transfer fraction \(f\) the
+covariance is \(-f(1-f)\), while the product of the same two marginal
+distributions has covariance zero. The electric reader uses a shared
+binary outcome for the two ends, and a classical shared bit with the same
+two outcomes is indistinguishable on this reader. A free release
+distinguishes them: on fresh copies of \(352\) archived components of two
+singles with unlike charges, free exchange and an order recorded once
+after the first visit differ by more than \(0.34\) in at least one of
+every two successive visits~\cite{pairs}.
 
 \begin{proposition}[Power of matched reports]
 \label{prop:pair}
@@ -312,15 +276,12 @@ The two hypotheses make this \(-(X_p^2+Y_p^2)\cos\omega\) term by term.
 The finite sum identity is checked in Lean~\cite{finite}.
 \end{proof}
 
-All \(3{,}908{,}152\) recorded pairs have \(|r_p-s_p|=1\).
-Constant and alternating weights directly give raw powers 0 and
-\(7{,}807{,}384\) in \(e^2\), against \(3{,}903{,}692\) for the separate
-ends. These comparisons discharge the hypotheses on this finite set.
-The frequency is in radians per journal version. Power is computed
-within each pair before summing. Squaring a sum over the whole sample
-would also retain correlations between distinct pairs. Neither the
-angular variable \(\ell\) nor the detector axes of Fig.~\ref{fig:te}
-are specified by this journal statistic.
+The hypothesis on arrival versions is checked pair by pair on the
+journal. The frequency is in radians per journal version. Power is
+computed within each pair before summing. Squaring a sum over the whole
+sample would also retain correlations between distinct pairs. Neither the
+angular variable \(\ell\) nor the detector axes of Fig.~\ref{fig:te} are
+specified by this journal statistic.
 
 \section{Which bandpower can the records determine?}
 \label{subsec:finite-bandpower}
@@ -407,18 +368,20 @@ has those weights is a separate empirical question.
 An observer's journal records the first arrival of each initial reading
 together with its supplier. At version \(r\) it holds exactly the readings
 that originate within \(r\) enrolled gateways, so the arrival version of a
-reading counts its enrolled gateway distance~\cite{ophatlas}. Each origin
-appears once, and observer 0's journal on the radius-7,904 slice contains
-no repeated emission by any source, so it carries no crest-interval
-redshift. Growth roughly quadratic in the version also occurs on a static
-network. Constant, doubling and halving scale factors all fit every
-recorded first arrival when the initial distances of the sources are free.
-An added hand instrument on the journal of the radius-3,000 core, whose
-hands count booked exposure, identifies seven turns of one beacon at observer 0. Their period ratio \(0.99997528\), with simultaneous 99\% bounds
-\([0.99910304,1.00084828]\), contains one, so flat and de Sitter
-geometries fit the same records~\cite{ophvacuum}. A determination of expansion from this beacon would require
-both a resolved period shift between calibrated clocks and an independent
-range to the same source.
+reading counts its contact distance~\cite{ophatlas}. Each origin appears
+once, so a journal carries no repeated emission by any source and no
+crest-interval redshift. The counts of a journal grow like a surface: on
+the complete Level 4 sphere doubling the count radius from 11 to 22
+multiplies the observed population by \(3.973\), the storage of the history
+on the screen~\cite{rsholography}. The three-dimensional view comes from
+the holographic reading of several receivers' comparisons. The archived
+order of seven receivers admits both a static and a de Sitter conformal
+chart, and conditional on prompt optical access, comoving senders and
+equal proper mark periods \(\delta_L\), two guides bound any exponential
+expansion by \(H\delta_L<0.000655892139\) while the same readings fit
+static space~\cite{rsholography,ophvacuum}. A determination of expansion
+requires both a resolved period shift between calibrated clocks and an
+independent range to the same source.
 
 \paragraph{A timing bound from the level alone.}
 Let each base vertex carry its edge distance to the nearest vertex of a
@@ -432,11 +395,11 @@ share an edge. The opposite end sums differ by \(6\cdot2^L\). Every route
 between descendants of the two faces therefore crosses at least \(3\cdot2^L\)
 gateways between observers. Each journal version crosses one enrolled
 gateway, so a reading from the opposite base face reaches a journal no
-earlier than version \(3\cdot2^L\). Observer 0 on the complete level-13 sphere
-sealed at version \(49{,}152\), above \(3\cdot2^{13}=24{,}576\)~\cite{ophatlas}.
-At level 202 the bound is \(3\cdot2^{202}\simeq1.93\times10^{61}\) versions.
-Observer 0's journal on the radius-7,904 slice is certified through version
-\(7{,}904\).
+earlier than version \(3\cdot2^L\). Observer 0 on the complete level-10 sphere
+receives its last origin at version \(6{,}143\), above
+\(3\cdot2^{10}=3{,}072\)~\cite{records}. At level 202 the bound is
+\(3\cdot2^{202}\simeq1.93\times10^{61}\) versions. Observer 0's journal on
+the cut of radius \(13{,}952\) is certified through version \(13{,}952\).
 
 The assignment $c=299\,792\,458\,{\rm m\,s^{-1}}$ preserves every
 echo under $(\tau,c\tau)\mapsto(b\tau,bc\tau)$ for $b>0$. An independent
@@ -548,8 +511,8 @@ A cosmological source must supply this metric/record interface as well as
 its spatial and temporal calibration.
 
 At the endpoints of a strict comparison the prepared double loses
-one unit of load in either example of Table~\ref{tab:pairs}. The
-electric changes differ. A meter enclosing both ends reads zero total
+one unit of load whether or not charge crosses the seam. The electric
+changes differ. A meter enclosing both ends reads zero total
 load and charge change in either case. A regional energy calibration
 must distinguish such separate responses. Measuring only the whole pair
 cannot identify their additive coefficients.
@@ -686,149 +649,6 @@ the phases and the conversion to \(\mu{\rm K}^2\). A conclusion about
 primordial physics requires the source and transfer hypotheses as well
 as the comparison with measured bins~\cite{ophcontracts}.
 
-\subsection{A stationarity test at observer 0}
-\label{sec:early-stationarity}
-
-Does the repair pulse itself furnish a stationary radiation
-spectrum? Use the level-202 Reciprocal Seam v4 cut of radius
-\(13{,}952\), shot zero. Observer 0 at \(1597151118\) records
-its first home report at its own time zero. The opening journal
-allows four different first field increments from two nearby
-transfers. The separate electric record selects one. For a
-simulated follow-up supply a trigger after the writes, one free
-field step per continuing local record and an ensemble of
-independent fair choices at the strict contacts, with zero
-initial magnetic shift. A single fixed shot supplies no such
-ensemble variance.
-
-Observer 0 and \(1597151119\) correct their opposite signs on
-the shared seam. At matched counts 2 through 4, take the two
-electric differences with weights \(a=(-1,0,1)\) and
-\(b=(1,-2,1)\). For a stationary excess with nonnegative mode
-weights, each line of phase \(\theta\) obeys
-\[
- \frac{|1-2e^{i\theta}+e^{2i\theta}|^2}{|e^{2i\theta}-1|^2}
- =\tan^2(\theta/2)\le\frac12 .
-\]
-Indeed the squared difference across each edge is at most
-twice the sum of the endpoint squares. Summing over a face
-with at most six times its area in incident edges bounds the
-area-normalized eigenvalue by 12. Thus
-\(\cos\theta=1-m/18\ge1/3\). Both filters annihilate the
-static line. The inequality survives summation with positive
-weights in the same absolute units.
-
-The excess variances above the respective blanks are
-\(.00264630\) and \(.04480356\). A rational propagation over
-327 seams gives their ratio
-\(1735781685780577/102523139853457=16.93063\) to five decimals.
-This link was selected after inspecting nine comparisons.
-Repeating the same sharp transfers removes the excess.
-The stationary addition fails for this immediate pulse ensemble
-and trigger. Radiation at later times and a prepared spectral
-detector require separate comparisons.
-
-\subsection{Can a prepared observer predict the microwave dipole spectrum?}
-\label{sec:guide-firas}
-
-A frequency comparison tests more than the location of a maximum.
-We use the 43 measured dipole intensities of the Far Infrared
-Absolute Spectrophotometer on the Cosmic Background Explorer
-satellite~\cite[Table 3]{fixsenDipole}. This is a retrospective
-comparison with the intensity column. The instrument calibration
-and Galactic cuts enter those data. We do not reconstruct a
-monopole by adding residuals to a chosen blackbody.
-
-The model input is a simulated follow-up to the radius \(13{,}952\)
-level-202 registration of Reciprocal Seam v4, shot zero.
-Group \(A\) measures two prepared colour paths, each of
-\(3088\) holders. On sites \(1542\)--\(1545\) the two
-launch profiles are \((1,1,0,0)/\sqrt 2\) and
-\((1,1,-1,-1)/2\). Multiply their ordered sign returns at
-equal lags, counting two local writes per sweep from release.
-Use the interval thermometer of~\cite{ophEinstein} with 768
-positive lags, \(r_n=\operatorname{artanh}(n/768.5)/\pi\)
-and phase averaging over the outer half of the sampling cells.
-For the weaker response \(R\), set
-\(b=\log[R(-1)/R(1)]\), \(s=b k_{\rm B}T/h\), \(x=\nu/s\).
-Supply the two-polarization gain and invariance of \(I_\nu/\nu^3\)
-under a boost. The rest intensity and first-order dipole are
-\[
- I_\nu=\frac{2hs^3}{c^2}
- \left[\frac{2\sin(xr_1/2)}{r_1}\right]^2 R(x),\qquad
- A_\nu=\frac{\Delta T}{T}
- \left(3I_\nu-\nu\frac{d I_\nu}{d\nu}\right).
-\]
-For this comparison take \(T=2.725\) K and the independent
-radiometer amplitude \(3.353\) mK with the beam correction
-undone, \(\Delta T=3.350\) mK~\cite[Section 5.2]{fixsenDipole}.
-No dipole intensity is fitted. Sample the nominal grid of
-spacing \(0.4538\,{\rm cm}^{-1}\).
-
-\begin{center}
-\begin{tabular}{lrrr}
-\hline
-Intensity in \({\rm kJy\,sr}^{-1}\) & Satellite & Guide & Blackbody\\
-\hline
-Lowest channel, \(2.27\,{\rm cm}^{-1}\) & \(458\pm7\) & 423.147 & 423.147\\
-Peak channel, \(7.26\,{\rm cm}^{-1}\) & \(1645\pm6\) & 1619.632 & 1619.628\\
-\hline
-\end{tabular}
-\end{center}
-All three maxima fall in the same channel, centred near
-\(217.67\) GHz. The dipole maximum differs from the maxima of
-the rest spectrum. Equal sweep intervals in the guide estimator
-move the peak to \(6.81\,{\rm cm}^{-1}\) and give negative rest
-intensities in 36 channels.
-
-For residuals \(d\) the quadratic discrepancy
-\(d^{\mathsf T}\Sigma^{-1}d\) is \(90.35\) for the guide and
-\(90.46\) for the blackbody on the 29 channels with
-\(h\nu/(k_{\rm B}T)\le8\). Including the 14 channels beyond
-this band gives \(106.76\) and \(106.53\).
-Use the published approximate correlation by channel separation
-and quoted errors, adding coherent amplitude, temperature and
-frequency shifts in quadrature. The scales are
-\(\sqrt{24^2+6^2}\,\mu{\rm K}\), \(.001\) K and
-\(.03\) percent. With one common Gaussian covariance, the
-distance between the two predicted vectors in units of the
-whitened noise is \(.01760\) on the 29 channels. Projection
-along their difference gives optimal equal-prior accuracy
-\(\Phi(.01760/2)=.5035\), where \(\Phi\) is the standard
-normal distribution function. The two predictions are hard
-to distinguish even though both miss the low channel.
-The rounded historical covariance limits the interpretation
-of these scores.
-
-\paragraph{A coincidence distinguishes equal spectra.}
-Take the same two paths and form the ordered matrix \(C\)
-of twelve consecutive product readings \(J_j\). Select the
-weaker line nearest unit frequency by solving
-\(i\Im(C)f=\lambda\Re(C)f\) with frequency
-\(2\operatorname{artanh}|\lambda|\).
-For \(B=\sum_j f_jJ_j\) on the blank \(\Omega\), the line has
-\(\langle BB\rangle=0\). Propagating both marks on each path
-gives
-\[
- G=\frac{\|B^2\Omega\|^2}{\|B\Omega\|^4}=2.28995 .
-\]
-Restrict the detector on each path to the blank and one mark.
-Its action on the blank is unchanged, so the complete matrix
-\(C\) agrees. A second insertion can return only the blank,
-giving \(G=0\). For a coherent sum of \(M\) independent copies
-normalized by \(\sqrt M\), the two possible pairings of
-distinct copies give \(G_M=2+(G-2)/M\). Thus even a common
-limiting coincidence of two does not identify the finite
-detector. A photon interpretation requires a correspondence
-between these operations and those of the counters.
-
-The channel table and calibration checks are in
-\path{model/candidate_laws/reciprocal_seam_v4/research/surface_readings}.
-This comparison tests a prepared detector and a supplied
-radiation law. It does not identify the emitted signals or
-the sky received by observer 0 with those measured by the
-satellite.
-
 \section{How far does the agreement extend?}
 \label{sec:agreement}
 
@@ -865,7 +685,9 @@ transfer therefore cannot be used as evidence for the entire
 area-based cosmology.
 
 \section{Conclusion}
-The paired reports fix \(1-\cos\omega\) at every journal weighting in
+Opposite changes at the two ends of every seam reduce a weighted charge
+sum to its boundary, and paired reports one version apart fix
+\(1-\cos\omega\) at every journal weighting in
 Proposition~\ref{prop:pair}. The signed Planck bands test a different
 correlation. Their alternating signs are resolved, while the two fixed
 slopes have separation only \(0.302\) in the measured covariance norm.
@@ -874,7 +696,7 @@ band if the same preparation supplied the physical source covariances,
 the calibrated transport row and the certificate in
 Theorem~\ref{thm:finite-bandpower}. The finite theorem would then
 carry the measured premises to the band even if no microscopic meter
-could resolve its final amplitude. The public records establish the
+could resolve its final amplitude. The archived records establish the
 pair statistic. The physical response connecting those records to
 the telescope remains undetermined.
 
@@ -904,17 +726,27 @@ Journals and What Observers Measure}.
 \href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}{Paper}.
 
 \bibitem{records}
-FloatingPragma. \emph{Public Level 202 journal and paired electric reports}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/6cbc7031ed695db121a0e11225bb8aaa29c82139/model/candidate_laws/reciprocal_seam/cosmology/public_pairs}{Reader, signed records and Collider replay}.
+FloatingPragma. \emph{The reciprocal seam law: one recorded pass on six
+spheres and one cut}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md}{Run counts, manifests and digests}.
 \href{https://floatingpragma.ai/experiments/lss202-data.html}{Release catalogue and downloads}.
 
 \bibitem{ophatlas}
-FloatingPragma. \href{https://floatingpragma.ai/experiments/reciprocal-seam-history.html}{\emph{Reciprocal Seam observer histories}}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/6cbc7031ed695db121a0e11225bb8aaa29c82139/model/candidate_laws/reciprocal_seam/openwave/row_28/inflation_comparison}{Panel measurements and comparisons across scales}.
+FloatingPragma. \emph{The reciprocal seam law: specification and home
+journal}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md}{Specification};
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/Geometry/ObserverReceiptShells.lean}{receipt shells in Lean}.
 
-\bibitem{ophcollider}
-FloatingPragma. \href{https://ldc.floatingpragma.ai/}{\emph{Large Defect Collider}}.
-\href{https://github.com/muellerberndt/large-defect-collider/blob/736daf0e2fa632e872e5f5d8527545fa06176667/docs/LSS/electric-archive.js}{Versioned electric archive reader}.
+\bibitem{rsholography}
+FloatingPragma. \emph{Holographic reconstruction, clocks and the fair gate
+on the reciprocal seam records}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5/research/holography}{Surface growth, receiver order, expansion bounds and the archived gate census}.
+
+\bibitem{pairs}
+FloatingPragma. \emph{Coherent charge exchange on archived two-single
+pairs}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md}{Registration, detector counts and finite proof};
+\href{https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge}{Collider replay}.
 
 \bibitem{finite}
 FloatingPragma. \href{https://github.com/FloatingPragma/observer-patch-holography/blob/6cbc7031ed695db121a0e11225bb8aaa29c82139/Lean/Screen/FiniteCmbBandpower.lean}{\emph{Finite bandpower, consecutive reports and the shared area identity}}. Formal proofs in Lean.
@@ -937,12 +769,6 @@ FloatingPragma. \href{https://github.com/FloatingPragma/observer-patch-holograph
 \bibitem{ophobservers}
 B.~M\"uller et al., \emph{Observers Are All You Need}.
 \href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/observers_are_all_you_need.pdf}{Paper}.
-
-\bibitem{fixsenDipole}
-D.~J.~Fixsen et al.,
-\emph{The Cosmic Microwave Background Spectrum from the Full
-COBE FIRAS Data Set}, Astrophysical Journal \textbf{473}, 576 (1996).
-\href{https://lambda.gsfc.nasa.gov/data/cobe/firas/doc/FES4_APP_A.pdf#page=21}{Dipole spectrum, Table 3}.
 
 \bibitem{fixsen}
 D.~J.~Fixsen. \emph{The temperature of the cosmic microwave background}.

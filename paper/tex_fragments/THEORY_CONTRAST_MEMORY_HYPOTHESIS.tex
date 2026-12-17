@@ -1,54 +1,53 @@
 % Shared statement of the executable-model hypothesis for the cosmology papers.
 % Including papers define the bibliography keys ophmodel (the executable-model
-% paper), ophobservers (Observers Are All You Need), ophatlas (the observer records
-% and replays of the reciprocal seam law) and ophcollider (the Large Defect
-% Collider).
+% paper), ophobservers (Observers Are All You Need), ophatlas (the specification,
+% archived runs and observer records of the reciprocal seam law) and ophcollider
+% (the Large Defect Collider).
 \paragraph{Executable-model hypothesis.}
 The executable model of the programme~\cite{ophmodel} runs the reciprocal
 seam law on a fixed sphere of level \(L\), tiled by \(20\cdot4^L\)
 triangular cells. Each cell carries one observer, a register with twelve
-ports; a seam joins two ports, and the seams through three of the ports,
-the gateways, join the observer to its three neighbours. Each observer
-starts with a sharp load of \(0\), \(1\) or \(2\) units (a vacancy, a single
-or a double) with probabilities \(1/7\), \(5/7\) and \(1/7\). Two
-neighbours that both enrol a gateway compare their loads there. Every seam
-carries an oriented electric flux, read with opposite signs at its two
-ends. When a double meets a vacancy, the strict write turns them into two
-singles with opposite weak $Z$ labels, a weak pair, and shifts the flux on
-their seam by the charge that crossed it; read jointly with that seam, the
-pair gives opposite weak signs on every common axis. Every other contact
-leaves loads and flux unchanged. Because every repair moves the flux with
-the charge, observers who enclose a region of a balanced preparation read
-its charge by summing the outward fluxes of their seams.
+ports, thirty internal seams and three exterior gateways to its
+neighbours. Each observer starts with a load of \(0\), \(1\) or \(2\)
+units (a vacancy, a single or a double) with probabilities \(1/7\),
+\(5/7\) and \(1/7\); the loads, the five-level code of a single and its
+charges are declared inputs. Two neighbours that both enrol a gateway
+make one comparison there and jointly record both incoming loads. Equal
+loads stay. Loads that differ by one take either balanced placement with
+probability one half, and a private seam keeps the choice. A double
+meeting a vacancy becomes two singles, which lowers the sum of squared
+loads by two. Every exchange moves the whole stock with its charge and
+writes opposite electric changes at the two ends of its seam, so the
+outward electric sum minus the local charge is the same before and after
+at each end.
 
-Each observer also keeps a journal. At version \(r\) it holds exactly the
-initial readings that originate within \(r\) enrolled gateways, each with
-the neighbour that supplied it; it seals at the first comparison that adds
-nothing, and every admissible order of the comparisons gives the same
-completed journal. Versions order arrivals and count gateway distance; they
-are no elapsed time. A duration is read on a separate material clock, the
-hand of each cell, which turns with booked exposure at the gap
-\((5-\sqrt5)/2\) of two spatial modes of the cell, and the law fixes no
-duration per journal version.
+Each observer also keeps a journal. At its own version \(k\) it holds
+exactly the initial readings that originate within \(k\) enrolled
+gateways, so the version at which a reading first arrives is its contact
+distance; every admissible order of the comparisons gives the same
+completed journal. Versions order arrivals and count contact distance;
+they are no elapsed time. An observer's clock is its own count of
+records, and observer 0's first home record is time zero for observer 0
+only. OPH has no global clock, and any shared time or geometry is
+reconstructed from compared records. Assigning one Planck time to a
+record is a declared convention.
 
-Three kinds of evidence enter. Finite theorems, many checked in Lean, state
-what agreed records must satisfy under stated premises. Complete
-simulations up to the level-13 sphere of \(1{,}342{,}177{,}280\) observers
-record every observer's material and electric readings; on levels 1 to 4
-every journal is archived, and observer 0 of the level-13 sphere sealed at
-version \(49{,}152\) with \(1{,}338{,}637{,}098\) origins. Our Universe runs
-on the level-202 sphere, \(20\cdot4^{202}\) cells with one observer per
-cell, whose size belongs to premise A1 of the design~\cite{ophobservers}. A
-slice of that sphere of radius \(7{,}904\) around a central receiver,
-observer 0, holds \(93{,}721{,}681\) reporting observers; observer 0's
-journal holds \(91{,}149{,}110\) origins through version \(7{,}904\), with
-\(23{,}099\) new arrivals at that version, so the slice is not
-sealed~\cite{ophatlas,ophcollider}. Observer 0's first home record is time
-zero for observer 0 only. OPH has no global clock, and any shared time or
-geometry is reconstructed from compared records. The cells are hardware of
-the computation; fields, particles and spacetime are effective
-descriptions of what observers record, and a test of the model compares
-those records with what observers in our world record. The cosmological
-results below also consume regional and refinement data that the model
-does not produce; they are component theorems with their own declared
-sources and hypotheses.
+Three kinds of evidence enter. Finite theorems, many checked in Lean,
+state what agreed records must satisfy under stated premises. Complete
+simulations of the spheres of levels 1, 2, 3, 4, 8 and 10 record every
+observer's material and electric readings. Our Universe runs on the
+level-202 sphere, \(20\cdot4^{202}\) cells with one observer per cell,
+whose size belongs to premise A1 of the design~\cite{ophobservers}. A cut
+of that sphere of radius \(13{,}952\) around a central receiver,
+observer 0, holds \(292{,}008{,}385\) reporting observers, and observer
+0's journal holds \(284{,}099{,}809\) origins through its version
+\(13{,}952\)~\cite{ophatlas,ophcollider}. Seven named receivers of the cut
+recover all seven of their journals from comparisons on the surface
+alone, and each keeps its own count and three relative coordinates, in
+which the positions allowed at count \(t\) form nested balls about that
+receiver. The cells are hardware of the computation; fields, particles
+and spacetime are effective descriptions of what observers record, and a
+test of the model compares those records with what observers in our world
+record. The cosmological results below also consume regional and
+refinement data that the model does not produce; they are component
+theorems with their own declared sources and hypotheses.

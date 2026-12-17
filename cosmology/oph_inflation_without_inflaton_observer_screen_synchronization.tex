@@ -45,9 +45,11 @@ The microwave sky is nearly uniform, yet its small variations are
 correlated across angles. Could an agreement process among observers
 explain both features without an early period of accelerated expansion?
 We test a proposal from Observer Patch Holography against public
-records. Local repair reduces fluctuations at individual sites. On
-larger regions almost all the initial variation survives. Paired reports
-show an exact local correlation, but a shared history over the sky
+records. One pass of local repair removes extreme readings at individual
+sites, and it moves at most one unit of load across each boundary
+gateway, so it cannot smooth the contrasts of large regions. Paired
+reports show an exact local correlation, and named receivers agree on a
+large common set of initial readings, but a shared history over the sky
 requires a separate argument. We derive a second test from the proposed
 connection between early fluctuations and late expansion. If the same
 cell area determines both, the scalar tilt and the vacuum density obey
@@ -92,39 +94,37 @@ is uncertain.
 \section{What observers share on the released sphere}
 \label{sec:repair}
 
-The Reciprocal Seam law~\cite{ophmodel} has one observer per triangular
-cell and three gateways to adjacent observers. A strict comparison
-between a double and a vacancy turns them into two singles.
-A journal relays the first sharp loads of accessible origins along
-mutually enrolled gateways. At version \(v\) the receiving observer has
-those origins within \(v\) such steps. A complete component seals when
-the next comparison adds nothing. In particular the journal can grow
-while the local material readings have ceased to change.
+The reciprocal seam law~\cite{ophmodel} has one observer per triangular
+cell and three gateways to adjacent observers. Two neighbours that both
+enrol a gateway make one comparison there in a pass and jointly record both
+incoming loads. Equal loads stay. Loads that differ by one take either
+balanced placement with probability one half. A double meeting a vacancy
+becomes two singles. A journal relays the first sharp loads of accessible
+origins along mutually enrolled gateways. At version \(v\) the receiving
+observer has those origins within \(v\) such steps. A complete component
+seals when the next comparison adds nothing. In particular the journal can
+grow while the local material readings have ceased to change.
 
-We use the public Reciprocal Seam release
-\texttt{20261203-electric-seams-v1}, seed \(2026120202\), at Level 202.
-Its central receiver, observer 0, occupies row \(82{,}550{,}383\), native
-offset \(1{,}597{,}151{,}118\) in the radius-\(7{,}904\) archive.
-Its first home record defines zero on its own journal. It hears from
-\(91{,}149{,}110\) distinct origins through version \(7{,}904\).
-The first possible arrival from outside the certified core is at
-\(7{,}905\). The journal has no seal there~\cite{records,ophatlas}.
+We use the archived run of the law on a cut of the Level 202 sphere of
+radius \(13{,}952\), seed \(2026120202\), sharp shot zero. Its central
+receiver, observer 0, has native offset \(1{,}597{,}151{,}118\). Its first
+home record defines zero on its own journal. It holds
+\(284{,}099{,}809\) distinct origins through version \(13{,}952\). The first
+possible arrival from outside the cut is at \(13{,}953\)~\cite{records}.%
 \footnote{The run manifest has SHA-256
-\nolinkurl{c13ed79a95c83f92dfc2f181ffbe23c0950550cdb9551cc4770e94538aed1cac}.
-The analysis checks the public file hashes and both producer hashes.
-The electric cohort is shot zero. Booked exchanges use a separate
-preparation and do not enter the paired statistic.}
+\nolinkurl{e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a}.}
 
 \subsection{Does repair smooth a large region?}
 
 A home load \(n_i\) takes values \(0,1,2\) with respective probabilities
 \(1/7,5/7,1/7\) in the independent preparation. The ensemble has
 a spatially uniform mean of one. A strict comparison lowers
-\(\sum_i(n_i-1)^2\) by two. It conserves total load on the pair, and no
-single can enter another strict comparison. In a fixed group \(U\)
-the only change of \(Q_U=\sum_{i\in U} n_i\) comes from strict
-comparisons across its boundary. Each such gateway contributes at most
-one unit. For a triangle of \(m=4^k\) descendants,
+\(\sum_i(n_i-1)^2\) by two. A tie moves a single load to the other end or
+leaves it, and keeps that sum. Every comparison conserves the total load
+on its pair and moves at most one unit across its gateway, and a pass
+makes one offer per mutually enrolled gateway. In a fixed group \(U\)
+the only change of \(Q_U=\sum_{i\in U} n_i\) comes from comparisons across
+its boundary. For a triangle of \(m=4^k\) descendants,
 \begin{equation}
  |\Delta Q_U|\le B_U\le 3\cdot2^k,\qquad
  |\Delta\bar n_U|\le 3\cdot2^{-k}.
@@ -134,45 +134,16 @@ Here \(B_U\) counts enrolled boundary gateways. Each subdivision doubles
 the number of edge segments on the three sides. Even a triangle initially
 filled with doubles and surrounded by vacancies must retain mean at
 least \(2-3/1024\) at \(k=10\). This finite bound rules out smoothing
-arbitrary bulk contrasts by a single primary settlement.
-
-\begin{table}[htbp]
-\centering\small
-\caption{Root-mean-square fluctuations about load one after repair,
-divided by those before repair on the same addresses. Each sample
-uses 655,360 sites, grouped into 40 panels of 16,384 for the last
-two columns~\cite{ophatlas}.}
-\label{tab:repair}
-\begin{tabular}{@{}lrrr@{}}
-\toprule
-Archive & Single sites & Panel means & Largest \(|\Delta Q_U|\)\\
-\midrule
-Level 8 & 0.838 & 0.990 & 7\\
-Level 10 & 0.837 & 1.000 & 8\\
-Level 13 & 0.836 & 1.000 & 9\\
-Level 202, radius 7,904 & 0.837 & 0.988 & 9\\
-\bottomrule
-\end{tabular}
-\end{table}
-
-The Level 202 panel means have root-mean-square deviations \(0.004415\)
-and \(0.004362\), compared with
-\(\sqrt{2/(7\cdot16{,}384)}=0.004176\) for independent preparation.
-The boundary bound here is 384 units. The measured largest change is
-nine. Equation~\eqref{eq:boundary} allows changes comparable to a random
-fluctuation, since both scale as \(m^{-1/2}\) in the mean. The small
-measured reduction of the panel fluctuations is therefore additional
-information. The panels share a preparation and supply no independent
-cosmological realizations.
-
-On the complete Level 13 sphere \(383{,}479{,}781\) observers initially
-read a vacancy or a double. Exactly \(57{,}481{,}380\) strict writes leave
-\(268{,}517{,}021\) such readings. The identity counts two lost extremes
-per write. On the Level 202 reporting core, the fraction of sites
-that became singles by repair is \(8.576\%\) among addresses observer 0 heard
-and \(7.878\%\) among those it did not hear. A sample chosen by
-receipt is thus a different population from a geometrical region.
-Neither proportion is an angular temperature fluctuation.
+arbitrary bulk contrasts by a single primary pass. It allows changes
+comparable to a random fluctuation, since both scale as \(m^{-1/2}\) in the
+mean, so the size of the remaining panel fluctuations is a separate
+measurement. On the Level 202 cut the pass makes \(11{,}779{,}822\) strict
+repairs among \(292{,}008{,}385\) reporting observers, each removing two
+extreme readings, and leaves \(5{,}019{,}099\) strict comparisons available
+at its end; \(71{,}534{,}086\) ties keep their placement and
+\(71{,}538{,}184\) exchange it~\cite{records}. The ties are independent fair
+choices. They add randomness to the local record and no correlation
+across a region.
 
 \subsection{What demonstrates a shared history?}
 
@@ -182,60 +153,47 @@ same bit or independent bits yields the same marginal probabilities and
 connected covariance \(1/4\) or zero respectively. A comparison must keep
 which records belong together.
 
-For an actual comparison join observer 0's journal to the endpoints'
-sharp electric records by native origin. The Large Defect Collider
-reads the two outward signs and charges separately~\cite{ophcollider,records}.
-At offsets \(1597151117\) and \(1597151114\), for example, the double and
-vacancy are first reported at versions 2 and 3. Their charge changes
-are \(+e,-e\), with \(e>0\) the elementary charge magnitude. Another
-double and vacancy first reported at versions 8 and 7 both give zero
-charge change. The journal orders the reports. The matched electric
-readings supply the changes.
-
-There are \(3{,}908{,}152\) complete strict pairs, with \(1{,}951{,}846\)
-nonzero transfers. In units of \(e\), the two readings \(X,Y\) obey
-\(Y=-X\), with \(X\in\{0,1\}\) on the initially double side.
-Thus the empirical covariance is \(-f(1-f)=-0.2499997\), where \(f\)
-is the measured transfer fraction. The shared draw in the electric
-reader explains it. Opposite sharp signs alone cannot distinguish
-entanglement from a shared classical draw. All pairs arrive one journal
-version apart. The exact normalized power of the two changes weighted
-by a phase \(\omega\) per version is \(1-\cos\omega\) when powers are
-summed pair by pair~\cite{ophcmb,finite}. Even its small-\(\omega\)
-quadratic behavior concerns report order. It gives no exponent in
-physical wavenumber \(k\).
+Matched records do keep it. On the Level 202 cut seven named receivers,
+observer 0 among them, share \(152{,}773{,}440\) origins: each holds the
+same initial loads of those origins, received at its own versions, and
+they recover all seven of their journals from comparisons on the surface
+alone~\cite{rsholography}. This agreement concerns relayed initial
+readings. A strict repair adds a correlation of its own. Its two ends read
+the neutral and the negative member of the weak doublet with antisymmetric
+amplitudes, and the electric changes at the two ends are opposite. Opposite
+sharp signs alone cannot distinguish a coherent pair from a shared
+classical draw. A free release can: on fresh copies of \(352\) archived
+components of two singles with unlike charges, free exchange and an order
+recorded once after the first visit differ in at least one of every two
+successive visits (Lean \nolinkurl{PairWindow.distinguish})~\cite{pairs}. The
+visit count is each pair's own record. It gives no exponent in physical
+wavenumber \(k\).
 
 Agreement between many receivers on a common set of first loads is
-a separate property. Observer 0 on the complete Level 13 sphere heard
-\(1{,}338{,}637{,}098\) origins and sealed at \(49{,}152\).
-On the Level 202 cut, \(23{,}099\) origins arrive in the last certified
-version alone. A report crossing between opposite base faces requires
-at least \(3\cdot2^{202}\) versions by the edge-distance bound
-of~\cite{ophcmb}. This excludes direct relaying between those faces
-within the archived prefix. An angular correlation could have a
-common cause outside that comparison. Establishing it requires a measured
-map from the records to sky directions and emission events.
+a separate property from a common cause over the sky. A report crossing
+between opposite base faces requires at least \(3\cdot2^{202}\) versions
+by the edge-distance bound of~\cite{ophcmb}. This excludes direct relaying
+between those faces within the archived prefix. An angular correlation
+could have a common cause outside that comparison. Establishing it
+requires a measured map from the records to sky directions and emission
+events.
 
 \section{Clocks, radiation and spatial curvature}
-\subsection{What the clock transfer calibrates}
+\subsection{What an observer's clock counts}
 
-The material clock uses a phase gap \((5-\sqrt5)/2=1.381966\) radians
-per unit of booked exposure. A separate public material-only archive,
-\texttt{20261201-versioned-v3}, tests the transfer of this calibration
-across levels~\cite{ophclocks}. On \(3{,}528{,}248\) Level 10 bookings the
-calibration gives \(0.11516563\) turns per booked pulse. Without
-refitting it predicts all 32 reserved clock counts at \(2{,}438{,}364\)
-Level 202 appointments in the radius-3,000 core. Rates \(0.1\%\) slower
-or faster miss 13 or nine of them. This comparison transfers phase per
-exposure. The exposure per pulse is part of the protocol.
-
-Counting committed records gives a local sequence of ticks. Converting
-a tick to a Planck time would be a separate scale assignment. The
-correspondence needed for cosmology compares a sequence of identified
-emissions on the source clock to the sequence received on another
-clock, with an independently calibrated path. Each initial origin
-appears just once in the Level 202 journal. No repetition period can be
-read from that sequence alone.
+Counting committed records gives each observer a local sequence of
+ticks from its own home record. Converting a tick to a Planck time is a
+declared convention. The correspondence needed for cosmology compares a
+sequence of identified emissions on the source clock to the sequence
+received on another clock, with an independently calibrated path. Each
+initial origin appears just once in a journal. No repetition period can be
+read from that sequence alone. Clocks added on the same registration do
+repeat. A written clock on a fork of the Level 202 registration ticks at
+the static de Sitter lapse relative to the centre. On two seven-station
+guides, prompt optical access, comoving senders and equal proper mark
+periods \(\delta_L\) bound any exponential expansion by
+\(H\delta_L<0.000655892139\), and the same readings fit static
+space~\cite{rsholography}. No record selects an expansion rate.
 
 \subsection{The temperature requirement}
 An observed microwave spectrum gives a temperature by comparing
@@ -247,7 +205,7 @@ detailed balance the upward and downward transition rates satisfy
  \log(\Gamma_{\downarrow}/\Gamma_{\uparrow})=\Delta E/(k_{\rm B}T).
 \]
 Two calibrated gaps must give the same \(T\). A pair of opposite sharp
-charges supplies neither a gap nor these rates. Furthermore the primary
+charges supplies neither a gap nor these rates. The primary
 load rule has no reverse transition from two singles to a double and a
 vacancy. Primary load relaxation alone supplies no reversible bath with
 positive equilibrium weights on both configurations.
@@ -508,7 +466,7 @@ The archived tilt templates use the distinct comparison area
 \(P_C=1.630968209403959\)~\cite{cal}. Substitution in both predictions
 shifts \(n_s\) by \(6.7\times10^{-10}\) and \(V\) by
 \(6.0\times10^{-9}\). None of the posterior threshold counts below
-changes. Level 202 was selected with astronomical scale information.
+changes. Astronomical scale information selects level 202.
 Adjacent levels differ by a factor of two in \(H_\Lambda\). Identifying
 a preferred integer at that resolution cannot establish the accuracy
 of its particular vacuum rate.
@@ -694,8 +652,8 @@ and sufficiently small tensor power. Neither this upper limit nor a
 nearly power-law scalar spectrum selects a unique early mechanism.
 
 The finite repair rule explains the loss of two extreme readings per
-strict comparison and the observed cancellation of charge changes.
-It leaves most of the measured large-panel variation intact. A common
+strict comparison and the opposite charge changes at its two ends. Its
+boundary bound leaves the bulk contrasts of large regions intact. A common
 initial cause of horizon-scale coherence and a hot radiation history
 have to be established in the same observer calibration. With supplied
 standard transport the signed Planck bands accommodate the conditional
@@ -727,29 +685,27 @@ Journals and What Observers Measure}.
 \href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}{Paper}.
 
 \bibitem{records}
-FloatingPragma. \emph{Public Level 202 journal and paired electric reports}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/6cbc7031ed695db121a0e11225bb8aaa29c82139/model/candidate_laws/reciprocal_seam/cosmology/public_pairs}{Reader, signed records and Collider replay}.
+FloatingPragma. \emph{The reciprocal seam law: one recorded pass on six
+spheres and one cut}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md}{Run counts, manifests and digests}.
 \href{https://floatingpragma.ai/experiments/lss202-data.html}{Release catalogue and downloads}.
 
-\bibitem{ophatlas}
-FloatingPragma. \href{https://floatingpragma.ai/experiments/reciprocal-seam-history.html}{\emph{Reciprocal Seam observer histories}}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/6cbc7031ed695db121a0e11225bb8aaa29c82139/model/candidate_laws/reciprocal_seam/openwave/row_28/inflation_comparison}{Panel measurements and comparisons across scales}.
+\bibitem{rsholography}
+FloatingPragma. \emph{Holographic reconstruction and clocks on the
+reciprocal seam records}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5/research/holography}{Opening histories, surface replay and clock bounds}.
 
-\bibitem{ophcollider}
-FloatingPragma. \href{https://ldc.floatingpragma.ai/}{\emph{Large Defect Collider}}.
-\href{https://github.com/muellerberndt/large-defect-collider/blob/736daf0e2fa632e872e5f5d8527545fa06176667/docs/LSS/electric-archive.js}{Versioned electric archive reader}.
+\bibitem{pairs}
+FloatingPragma. \emph{Coherent charge exchange on archived two-single
+pairs}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md}{Registration, detector counts and finite proof};
+\href{https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge}{Collider replay}.
 
 \bibitem{ophcmb}
 B.~M\"uller. \href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmology_finite_source_cmb_program.pdf}{\emph{Finite-Source Cosmology from Observer Patch Holography. Paired records and the signed microwave sky}}.
 
 \bibitem{finite}
 FloatingPragma. \href{https://github.com/FloatingPragma/observer-patch-holography/blob/6cbc7031ed695db121a0e11225bb8aaa29c82139/Lean/Screen/FiniteCmbBandpower.lean}{\emph{Finite bandpower, consecutive reports and the shared area identity}}. Formal proofs in Lean.
-
-\bibitem{ophclocks}
-FloatingPragma (2026). \emph{The reciprocal seam law: cell clocks across
-levels}, measured on the release \texttt{20261201-versioned-v3} of the same
-preparation.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam/clocks}.
 
 \bibitem{fixsen}
 D.~J.~Fixsen. \emph{The temperature of the cosmic microwave background}.
