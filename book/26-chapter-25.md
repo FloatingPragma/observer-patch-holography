@@ -50,6 +50,24 @@ Matter crossing such a horizon carries energy, so it delivers heat. The horizon'
 
 Jacobson brought the area law and the temperature in from outside, and the third ingredient, the demand that the books balance on every horizon at once, he postulated. This world supplies all three. Chapter twenty-four counted a region's memory on the screen around it and found a quarter of the area in Planck units. Chapter twenty-one showed that the flow a region's own state determines is the boost of an accelerating observer, running at the temperature that observer reads. That leaves the demand, and it is the interesting part, because here it is no demand at all. It is something repair has finished doing.
 
+## Two maps of one town
+
+One thing has to be cleared away first. It is tempting to think that observers who agree on every record they share have thereby agreed on everything, curvature included. They have not. Two maps of the same town can agree on every street name and disagree about how steep the streets are. The spacetime paper builds two geometries on exactly the same shared records, one obeying Einstein's equation and one violating it, and the construction is checked in Lean. Agreement fixes what observers share. Gravity needs one more fact about the records, and the fact is chapter twenty-four's full boundary.
+
+## Holography, entropy, gravity
+
+With that fact the chain runs in four steps, and each of them is plain once the container is gone.
+
+The ball is read off a surface. Chapter fifteen reconstructed each observer's ball from the waves and records on its own patch, so everything the ball holds is written on the surface around it.
+
+The surface holds so many records and no more. Chapter twenty-four counted them. What the inside records and what the boundary leaves open draw on one stock, area counts bits at a fixed rate, and the law prepares its records with the stock full.
+
+More inside means less boundary. Let the inside of a full ball gain entropy while its volume stays the same. The stock cannot grow, so less is left open, and the area that counts what is left open has to shrink. Picture a flat round sheet that bends into a bowl: the same sheet, with a shorter rim. Less boundary around the same volume is curved space.
+
+Every observer's ball balances at once. Observers passing through one event at different speeds each have a ball around it, and all of their books balance together only in a geometry that bends where energy is, by the amount Einstein's equation says.
+
+That is the holographic principle of 't Hooft and Susskind run together with Jacobson's thermodynamics of spacetime, on the records of observers instead of on a spacetime given in advance. The rest of the chapter takes the steps one at a time.
+
 ## Why every small ball has settled
 
 Chapter fifteen read a ball off a patch, and chapter twenty-four put its memory on the surface around it. Every observer reconstructs a three-dimensional ball around itself from the records on its own patch of the screen, and whatever that ball holds was written on the surface around it, so its information has to fit there. Gravity lives on the scale of those balls, large compared with a single contact of repair, where every small region has finished settling: whatever could relax has relaxed. It is a statement about settled regions, which is why it appears when the description is coarse-grained and has nothing to say at the grain itself.
@@ -100,6 +118,12 @@ The response is specific. If the area of a spherical slice is four pi times a ra
 
 The balance counts energy and has no other column. The ball's own clock weighs whatever is inside by the energy that clock assigns. Heat counts, light counts, the pressure of a gas counts, and so does the upkeep of a particle. Chapter eighteen read energy at rest as the standing cost of a pattern repair cannot flatten, and chapter twenty-eight follows those patterns as the charges repair cannot remove. The area answers to that cost exactly as it answers to light. The geometry has no way to ask whether the energy is titanium or platinum, which is the equivalence principle, and why MICROSCOPE found nothing at one part in a thousand million million.
 
+## Every observer at its own center
+
+The balance is local. It concerns small balls around one event, and each observer surveys its own ball, centered on itself, with its own reference at the center. So the theorem holds at the event of every observer who makes the comparison, and no observer has to borrow anybody else's map to read the law of gravity where it stands.
+
+The spacetime paper works this through on the law itself. At the center of an observer's ball, the curvature of the reconstruction that the observers share equals the source their journals record, exactly, at a finite strength of the source and in every frame, and at the order where the balance is taken the entropy gained inside and the area lost at fixed volume cancel. Further out, one observer's map has to stretch to cover events that are the centers of other observers' maps. How it stretches is a question about the ruler, and a clock at the far event answers it. Gravity itself is read where each observer stands.
+
 ## A gas law without molecules
 
 Jacobson ended his abstract with a sentence that has been argued over for thirty years: it may be no more appropriate to canonically quantize the Einstein equation than it would be to quantize the wave equation for sound in air.
@@ -138,7 +162,7 @@ The single direction the light rays cannot see is exactly the direction the vacu
 
 A naive Planck-scale cutoff on quantum zero-point energies gives a vacuum energy density around a hundred and twenty orders of magnitude larger than the one inferred from the sky, whose cosmological constant is about 1.1 times ten to the minus fifty-second per square meter. The local balance never sees that number, so nothing ever had to cancel it.
 
-The hypothesis this book proposes places our Universe on the sphere of level 202, the one level that astronomical distances and the ages of old stars admit, since one level more or fewer changes the cosmological constant by a factor of four. Identifying its calibrated area entropy with the recoverable records on one horizon fixes the tenth number on that branch. Chapter twenty-nine follows the count through to the sky.
+Chapter fifteen fixed it from the other side. The horizon of every observer's ball is the screen, and a horizon of area A belongs to a de Sitter space whose cosmological constant is twelve pi divided by A, so the tenth number is set by the size of the screen, with no condition attached. The hypothesis this book proposes places our Universe on the sphere of level 202, the one level that astronomical distances and the ages of old stars admit, since one level more or fewer changes the cosmological constant by a factor of four. Chapter twenty-nine follows the count through to the sky.
 
 ## Newton's constant is an area
 
@@ -172,9 +196,11 @@ Six readings carry the chain: proper geometry and clocks, the entropy response o
 
 On a fork of the level-202 records, a neutral charge comes to rest at one of three places, and an observer called D records which. A second observer, C, elsewhere on the sphere, counts the ways the world outside D could have completed that record. Move probability toward one of the places, in simulated continuations of the fork, and D's entropy rises by the logarithm of two, one bit, for every unit moved, while C's count of completions falls by exactly the same bit, for each of the three ways of moving it. The two slopes cancel. The budget balances to first order, and that is an instance of the tower's finite first law, checked in Lean, earned without any detector of gravity. A third observer on the same fork holds an entropy which, added to a calibrated multiple of the area of the ball it reconstructs, has no first-order slope at the settled reference.
 
-In prepared continuations of that fork, read on fresh simulated copies, the reconstructed ball does what the chain says it must. Hold its volume at 0.7819 in units of a common length cubed and shift the weight toward one place, and its boundary area falls from 3.7791 to 3.5343 to 3.2230 in units of that length squared. The holographic volume contracts.
+In prepared continuations of that fork, read on fresh simulated copies, the reconstructed ball does what the chain says it must. Hold its volume at 0.782 in units of a common length cubed and shift the weight toward one place, and three surveys find its boundary area falling from 3.781 to 3.534 to 3.222 in units of that length squared, where the formula gives 3.779, 3.534 and 3.223. The holographic volume contracts.
 
-That ball is a geometry of distinguishable records. Laying a ruler along it in meters is the remaining link, and the chain names what the ruler must find. One bit of memory is worth an area of four times Newton's constant times the logarithm of two. A survey taken around three balls along the fork, measuring area and keeping volume fixed, has to find their areas move by two thirds of a bit's worth, by nothing, and by minus two thirds of a bit's worth for every unit moved, and the stress of the same source has to be read on the same balls in ten frames. Chapter twenty-four showed why radial readings cannot stand in for that survey: ranges, clocks and volumes leave the area free. The survey and the ten frames are the measurements that complete the chain. The theorem states what they must find, and once they find it the chain earns Einstein's equation on that fork even where the pull lies below anything a detector could resolve.
+A second test keeps the forecast and the survey apart. The inner pair counts only how often its unit changes seats, and from that count alone it forecasts how fast the area at fixed volume must fall: by 0.0968 per unit of weight moved, in units of four pi times the square of the common length. Other observers survey the boundary independently, along a slanted equator, and find 0.0975. A control that uses the same count but holds the radius fixed in place of the volume reads 0.5622 and misses, so the agreement belongs to the volume.
+
+That ball is a geometry of distinguishable records. Laying a ruler along it in meters is the remaining link, and the chain names what the ruler must find. One bit of memory is worth an area of four times Newton's constant times the logarithm of two. A survey taken around three balls along the fork, measuring area and keeping volume fixed, has to find their areas move by two thirds of a bit's worth, by nothing, and by minus two thirds of a bit's worth for every unit moved, and the stress of the same source has to be read on the same balls in ten frames. Chapter twenty-four showed why radial readings cannot stand in for that survey: ranges, clocks and volumes leave the area free. The survey and the ten frames are the measurements that complete the chain. The status is plain: the exchange of entropy for area and the contraction are proved and read on the law, and Einstein's equation follows by theorem in ten frames. That observers carry free rulers and clocks in those ten frames is the open premise, and the survey is the measurement that discharges it. The theorem states what they must find, and once they find it the chain earns Einstein's equation on that fork even where the pull lies below anything a detector could resolve.
 
 ## Extra gravity without a new particle
 

@@ -52,6 +52,22 @@ Set the surface and the ball side by side. Everything the observer reads into th
 
 Black holes were where that ceiling showed itself first. In this world every region an observer reconstructs sits under it, for the same reason, and the name observer patch holography says so. Two measurements stand between the reading and its meters, and chapter fifteen named both: the two field quantities read off the law's own histories, and one light comparison that fixes how far apart two observers sit.
 
+## One stock for inside and outside
+
+A surface that holds the records of a ball keeps a budget with two columns. Some of its notes say what is inside. The others are left open: they count how many ways the outside could be, given what the inside recorded. Both columns draw on one stock. The more the inside says, the less is left open.
+
+The smallest example fits in a row of six cells on the archived sphere, at a place that seven observers can all find in their journals. The row shares one unit of load. Take the inner pair of cells as the inside. Its records come in three forms: the unit never came, the unit came and stayed in the first cell, or the unit came and went on to the second. The first leaves two possibilities open outside, because the unit then sits in one of two outer seats. The other two leave one each. That makes four joint records in all, and if each of them is equally likely, the three inside records carry the weights one half, one quarter and one quarter. Those are the weights the law gives them. No joint record lies idle, and that is what **full** means.
+
+The arithmetic generalizes in one line. Write S for the entropy of the inside records, and write K, the **openness**, for the average logarithm of the number of possibilities each inside record leaves outside. Then S plus K can never exceed the logarithm of the number of joint records, and it reaches that ceiling exactly when the weights are the ones the row has. From a full boundary, a small gain of entropy inside is an equal loss of openness outside. The statement is checked in Lean. The archive holds 482 rows of this kind, in 249 of them a unit moving among empty cells and in the rest a gap moving among full ones.
+
+Openness has a size. Throw sand evenly at a ball from every side, and how many grains hit it depends on how large its surface is and on nothing else. A receiver built so that every hit leaves a little more open outside counts openness in units of area: much for a large boundary, little for a small one. The spacetime paper builds that receiver out of the cells of the row, and the openness comes out as a fixed amount plus a constant times the area of the boundary. The constant is the entropy per unit of area. Observers agree on it the way they agree on a unit of length.
+
+## Why area counts bits
+
+Why should openness grow with area at all? Ralph Hartley asked the corresponding question about telegraph lines in 1928, in the *Bell System Technical Journal*, and answered it with a logarithm: a line that can carry one of s symbols at each of n moments can send s to the n different messages, so the information it carries grows as n times the logarithm of s, and two lines together carry the sum of what each carries alone.
+
+The same argument works for pieces of surface, given two plain assumptions. Areas add for independent patches, and a patch that can hold more alternatives needs at least as much area. A row of m patches with two alternatives each holds two to the m arrangements, and a row of n patches with three alternatives each holds three to the n. Whenever the first number is at most the second, every arrangement of the first row can be written into the second, so the m two-way patches can take up no more area than the n three-way ones. Run m and n up together and the ratio of the two areas gets squeezed onto the logarithm of three divided by the logarithm of two, which is 1.585. Keeping one of four alternatives costs twice the area of keeping one of two, and keeping one of three costs 1.585 times as much. Area behaves exactly like a count of bits. That is why a boundary can carry the records of its inside at all, and why entropy and area trade at a fixed rate.
+
 ## The doorway
 
 Two rooms and a doorway between them. You are in the near room with instruments, and every signal from the far room comes through the doorway, so anything you can learn about what is happening over there arrives as something happening in the doorway. Tell somebody exactly what the doorway is doing, in full detail. What does the far room then add?
@@ -104,7 +120,7 @@ That count is what a surface has in place of a material. The area of a horizon i
 
 Draw a closed curve on a horizon, dividing the surface into two pieces. The curve can be routed along seams, between patches, so that every patch belongs to one piece or to the other. The two counts add up to the count for the whole.
 
-Entropy divides the way the patches divide. In this theory that is the starting premise about the screen, the one chapter twenty-five builds gravity on: the memory of a piece of screen is set by how much of the screen it holds, the same amount for every cell, and the seams along its edge do not enter. The memories of the pieces then add up to the memory of the whole. Halving the surface halves the number, and a piece with twice the area of another gets twice the count. Equal areas carry equal counts, on any horizon, whatever sits behind them, because the area is the count.
+Entropy divides the way the patches divide. That is the count of bits above, applied to the screen, and it is the fact chapter twenty-five builds gravity on: the memory of a piece of screen is set by how much of the screen it holds, the same amount for every cell, and the seams along its edge do not enter. The memories of the pieces then add up to the memory of the whole. Halving the surface halves the number, and a piece with twice the area of another gets twice the count. Equal areas carry equal counts, on any horizon, whatever sits behind them, because the area is the count.
 
 So the number belongs to the piece rather than to the whole surface, putting a figure on a square you can cover with your hand. Ten centimeters on a side, drawn anywhere on any boundary in the world, and the memory it holds comes to about ten to the sixty-seventh natural units.
 
