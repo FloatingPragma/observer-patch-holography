@@ -25,7 +25,11 @@ On the [separate charged probes](../baryons/ruler.json) sent from
 1557806147 and 1557806850, the two ends of the isolated nine, each
 successive mirror adds one sender visit. The earliest mirror-induced
 changes exceed .00147 in magnitude. The fifth holder is four visits
-from either end. The alternative direct 1–6 contact takes one visit
+from either end. Subtracting each receiver's earliest count in the
+nine-origin sample gives the same shell number as half the difference
+in end delays in absolute value. I independently verified all 63
+[agreements](../world/README.md#a-radial-prediction-that-survives-the-four-ambiguities).
+The alternative direct 1–6 contact takes one visit
 where the isolated guide takes five. The profile therefore uses the
 supplied isolation and transfer of this calibration to the material
 preparations. No three-dimensional shell follows from the first reports.
@@ -49,7 +53,9 @@ the active visit. Every attempt counts. Only a cut's own visit can
 change it. Thus a repeating input restores each cut distribution at
 that visit and the ordinary **means** of the sites persist at every
 offset. This argument assumes the selected exact lines and the stated
-numerical calibration.
+numerical calibration. The offline cross-check
+uses integer colour swaps in a different basis and reproduces the all-arm
+readings from supplied amplitudes.
 
 ## What remains to distinguish
 
