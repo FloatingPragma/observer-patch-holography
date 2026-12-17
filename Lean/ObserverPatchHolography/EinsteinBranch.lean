@@ -73,6 +73,7 @@ import ObserverPatchHolography.EinsteinBranch.ReferenceClockInvariant
 import ObserverPatchHolography.EinsteinBranch.ClockGeneratorReadout
 import ObserverPatchHolography.EinsteinBranch.AgreementEnergy
 import ObserverPatchHolography.EinsteinBranch.SharedRecordGravity
+import ObserverPatchHolography.EinsteinBranch.SurfaceHistoryReconstruction
 
 /-!
 # Einstein-branch formalisation (GitHub #578)
