@@ -7,7 +7,7 @@ from math import asin, pi, sqrt
 import numpy as np
 from flint import arb, ctx
 
-from ....reciprocal_seam.coupled.electric_audit import held_pointers
+from ...base.delivery import held_pointers
 from . import site_phase as m
 
 
@@ -38,13 +38,13 @@ def test_detector_and_held_phase():
             check = [np.vdot(z[:, i], z[:, j]) for i, j in combinations((0, 3, 4), 2)]
             np.testing.assert_allclose(m.extract(measured), check, atol=1e-13, rtol=0)
             # An unread charge mark kills the three coherences.
-            erased = np.concatenate([z * (m.cell.Q == q) for q in (1, 0, -3)])
+            erased = np.concatenate([z * (m.delivery.Q == q) for q in (1, 0, -3)])
             assert np.max(abs(m.extract(m.rates(erased)))) < 1e-13
 
 
 def control(beta, cancel=False):
     g, chi = m.sharp_calibration()
-    q = m.cell.Q
+    q = m.delivery.Q
     data = []
     for e in m.BIAS:
         # Arbitrary input origins vary with the electric setting and charge.
@@ -101,8 +101,8 @@ def test_reference_assignment_and_blade_gap():
         b = {0: [4, 4, 4], -1: [5, 1, 1], -2: [5, 1, 4]}[e]
         assert sum(m.law.Q[j] for j in b) == e
         assert sum(m.law.Q[j] for j in a) == -e
-        for i in m.cell.LABELS:
-            ref, links = m.cell.reference(i)
+        for i in m.delivery.LABELS:
+            ref, links = m.delivery.reference(i)
             q = m.law.Q[i]
             assert np.array_equal(np.diff([*links, 0]), [m.law.Q[j] for j in ref])
             assert links[0] == q
@@ -110,5 +110,5 @@ def test_reference_assignment_and_blade_gap():
                 assert h + links[0] - e == (q if h == e else 0)
                 assert -h + e == (0 if h == e else q)
     z = m.columns(0, 1)
-    rival = z * np.exp(-1j * 0.01 * (pi / 4) * (2 * m.cell.Q**2))
+    rival = z * np.exp(-1j * 0.01 * (pi / 4) * (2 * m.delivery.Q**2))
     assert abs(m.rates(rival)[0] - m.rates(z)[0]) > 0.014

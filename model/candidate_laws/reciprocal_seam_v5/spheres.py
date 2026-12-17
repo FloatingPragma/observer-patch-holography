@@ -7,10 +7,10 @@ from pathlib import Path
 
 import numpy as np
 
-from ..reciprocal_seam import engine
-from ..reciprocal_seam.electric_archive import ABSENT
-from ..reciprocal_seam_v4 import source
 from . import RELEASE, detector
+from .base import archive
+from .base.archive import ABSENT
+from .base.journal import native_inputs, observer_journal, simulate
 from .dynamics import LOADS, Q
 from .sharp import decision, draw, stock
 
@@ -19,23 +19,23 @@ PINS = json.loads((HERE / "preparations.json").read_bytes())
 
 
 def preparation(level, mounted=False):
-    """Read primary inputs. Keep v3 outputs for controls only."""
+    """Read the stored wiring, ballots, home loads and first electric reading of a complete sphere."""
     pin = PINS["levels"][str(level)]
-    file = source.RUNS / f"level{level}-seed{source.SEED}.npz"
+    file = archive.RUNS / f"level{level}-seed{archive.SEED}.npz"
     if (
-        PINS["seed"] != source.SEED
-        or PINS["release"] != source.RELEASE
-        or source.digest(file) != pin["archive"]
+        PINS["seed"] != archive.SEED
+        or PINS["release"] != archive.RELEASE
+        or archive.digest(file) != pin["archive"]
     ):
         raise ValueError("Preparation does not match the released archive")
     if mounted:
-        f = source.MANIFEST.parent.parent / f"level{level}" / "manifest.json"
+        f = archive.MANIFEST.parent.parent / f"level{level}" / "manifest.json"
         m = json.loads(f.read_bytes())
         if (
-            source.digest(f) != pin["manifest"]
-            or m["seed"] != source.SEED
-            or m["release"] != source.RELEASE
-            or source.digest(f.parent / file.name) != pin["archive"]
+            archive.digest(f) != pin["manifest"]
+            or m["seed"] != archive.SEED
+            or m["release"] != archive.RELEASE
+            or archive.digest(f.parent / file.name) != pin["archive"]
             or m["files"][f"level{level}/{file.name}"]["sha256"] != pin["archive"]
         ):
             raise ValueError("Mounted preparation did not match")
@@ -103,8 +103,8 @@ def sharp_pass(board, shot=0):
         board["primary_rows"].copy(),
     )
     n = len(rows)
-    seed = source.SEED
-    ports, loads = engine.native_inputs(graph, back, rows)
+    seed = archive.SEED
+    ports, loads = native_inputs(graph, back, rows)
     initial = [stock(x, seed, shot, i) for i, x in enumerate(loads)]
     if shot == 0 and [Q[a] for a in initial] != board["electric"][:, 5].tolist():
         raise ValueError("Initial electric meter disagrees with archive")
@@ -197,7 +197,7 @@ def journal_inputs(graph, back, rows):
     # Only the sharp preparation loads, enrollment and order enter the journal.
     home = rows.copy()
     home[:, 4:7] &= np.where(tags == 2, 15, 255).astype("u1")
-    return engine.native_inputs(graph, back, home)
+    return native_inputs(graph, back, home)
 
 
 def measured(board, rows, visits, electric):
@@ -364,17 +364,7 @@ def census(level, mounted=False, collider=None):
             if array.tobytes() != (folder / name).read_bytes():
                 raise ValueError(f"Collider Level {level} {name} mismatch")
     ports, loads, ordered, stats = measured(board, rows, visits, electric)
-    ref = board["primary_rows"]
-    matched = (ref[:, 22] == 1) & (rows[:, 22] == 1)
-    old = (ref[:, 22] == 1) & (ref[:, 2] == 1)
-    previous = {
-        "all_grants": int(np.sum(ref[:, 22] == 1)),
-        "grants_at_same_address": int(matched.sum()),
-        "held_grants": int(old.sum()),
-        "original_held_source_missing": int(np.sum(old & (visits[:, 11] != 1))),
-        "source_no_single": int(np.sum(old & (rows[:, 1] != 1))),
-    }
-    journal = engine.simulate(ports, loads)
+    journal = simulate(ports, loads)
     if journal["journal_sha256"] != PINS["levels"][str(level)]["journal"]:
         raise ValueError("The preparation journal changed")
     return {
@@ -383,10 +373,9 @@ def census(level, mounted=False, collider=None):
         "sha256": {k: sha256(v.tobytes()).hexdigest() for k, v in records.items()},
         "home_seals": journal["terminal_seals"],
         "components": journal["component_sizes"],
-        "observer_0_seal": engine.observer_journal(ports, loads, 0)["seal_version"],
+        "observer_0_seal": observer_journal(ports, loads, 0)["seal_version"],
         "observer_0": public_home(board, rows, electric, 0),
         "sharp": stats,
-        "archive_control": previous,
         "exact": exact(board, ordered),
     }
 

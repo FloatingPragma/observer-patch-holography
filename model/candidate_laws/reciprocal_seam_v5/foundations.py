@@ -12,20 +12,18 @@ from pathlib import Path
 import numpy as np
 from scipy.linalg import expm
 
-from model.experiments.interval_echo_consensus.public_event_grammar import grammar
-
-from ..reciprocal_seam import engine
-from ..reciprocal_seam_v4 import delivery
-from ..reciprocal_seam_v4.cell import port_service
-from ..reciprocal_seam_v4.dynamics import Sector
 from . import detector, dynamics, sharp, spheres
+from .base import archive, delivery, journal
+from .base.cell import port_service
+from .base.release import Sector
 from .checks import close
+from .events import Halt, Step, compile_program, event_effect, runtime_law, unitary
 from .runner import verify
 
 HERE = Path(__file__).resolve().parent
 LEVELS = (1, 2, 3, 4)
 CLICKS = HERE / "clicks.json"
-TRIALS = json.loads((detector.RUNS.parent / "coupled/table-contract.json").read_bytes())
+TRIALS = archive.contract()
 # Detectors between the triplet and the doublet, and the ten that read one block.
 CROSS = [i for i, s in enumerate(TRIALS["analyzers"]) if s[:2] in "03 04 13 14 23 24"]
 BLOCK = [i for i in range(22) if i not in CROSS]
@@ -59,18 +57,18 @@ def table(peers, home):
 def journals(level):
     board = spheres.preparation(level)
     g = board["neighbors"]
-    ports, loads = engine.native_inputs(g, board["reverse"], board["primary_rows"])
+    ports, loads = journal.native_inputs(g, board["reverse"], board["primary_rows"])
     expected = table([[k for _, k in row] for row in ports], loads)
 
     def same(owner, distance, slot):
-        known = np.flatnonzero(distance != engine.UNREACHABLE).tolist()
+        known = np.flatnonzero(distance != journal.UNREACHABLE).tolist()
         assert expected[owner] == {
             o: (loads[o], int(distance[o]), None if o == owner else int(g[owner, slot[o]]))
             for o in known
         }
 
-    runs = [engine.simulate(ports, loads, on_owner=same)]
-    runs += [engine.simulate(ports, loads, schedule=s) for s in ("descending", 1, 2)]
+    runs = [journal.simulate(ports, loads, on_owner=same)]
+    runs += [journal.simulate(ports, loads, schedule=s) for s in ("descending", 1, 2)]
     (digest,) = {r["journal_sha256"] for r in runs}
     assert digest == spheres.PINS["levels"][str(level)]["journal"]
     return {"level": level, "orders": len(runs), "components": runs[0]["component_sizes"]}
@@ -105,7 +103,7 @@ def orders(level, trials=8):
     board = spheres.preparation(level)
     rows, visits, electric, _ = spheres.sharp_pass(board)
     contacts = spheres.measured(board, rows, visits, electric)[2]
-    seed = spheres.source.SEED
+    seed = archive.SEED
     runs = [settle(visits[:, 0].tolist(), contacts, seed, random.Random(n)) for n in range(trials)]
     assert all(r == runs[0] for r in runs) and runs[0][0] == visits[:, 1].tolist()
     return {"level": level, "contacts": len(contacts), "orders": trials}
@@ -293,13 +291,13 @@ def events():
     def program(end, n, again):
         """n free steps and the paired report. Unequal loads can call a second report."""
         arms, free = contact(end)
-        more = grammar.unitary("free", free, program(end, 0, False)) if again else None
-        step = grammar.Step(
+        more = unitary("free", free, program(end, 0, False)) if again else None
+        step = Step(
             "report",
-            tuple((k, m, more if again and k[0] != k[1] else grammar.Halt()) for k, m in arms.items()),
+            tuple((k, m, more if again and k[0] != k[1] else Halt()) for k, m in arms.items()),
         )
         for _ in range(n):
-            step = grammar.unitary("free", free, step)
+            step = unitary("free", free, step)
         return step
 
     seed = np.random.default_rng(5).normal(size=(2, 49, 49))
@@ -308,17 +306,17 @@ def events():
     histories = 0
     for n in range(3):
         runs = [
-            grammar.compile_program(program(*c), 49)
+            compile_program(program(*c), 49)
             for c in product((False, True), (n,), (False, True))
         ]
-        laws = [grammar.runtime_law(r, rho) for r in runs]
+        laws = [runtime_law(r, rho) for r in runs]
         histories += sum(map(len, runs))
         for loads in product(range(3), repeat=2):
 
             def shown(h, n=n, loads=loads):
                 return h[n][:2] == loads
 
-            effects = [grammar.event_effect(r, shown) for r in runs]
+            effects = [event_effect(r, shown) for r in runs]
             close(effects[1:], effects[:1] * 3)
             weight = np.trace(rho @ effects[0]).real
             close([sum(p for h, p in q.items() if shown(h)) for q in laws], weight)

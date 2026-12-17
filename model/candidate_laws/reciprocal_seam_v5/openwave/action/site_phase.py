@@ -9,9 +9,9 @@ from pathlib import Path
 
 import numpy as np
 
-from ....reciprocal_seam_v4 import cell, delivery
 from ... import detector
 from ... import dynamics as law
+from ...base import delivery
 from ...research.holography.band.bridge.passage import paired_chart
 from . import site_gate as base
 
@@ -46,7 +46,7 @@ def columns(e, count):
     """Amplitude of being at A for each supplied label. Keep the two routes separate."""
     assert e in BIAS
     z = defaultdict(lambda: np.zeros(5, complex))
-    for i in cell.LABELS:
+    for i in delivery.LABELS:
         prim = law.primary([i, 0], [(0, 1)], [e])
         out = law.release(prim, [(0, 1)], count)
         for (word, field, tape), amp in out.items():
@@ -56,7 +56,7 @@ def columns(e, count):
     assert len(z) == 2
     # Reference chain waits with its own diagonal, counted at every free visit.
     return np.array(list(z.values())) * np.exp(
-        -1j * count * cell.reference_prices() / 108
+        -1j * count * delivery.reference_prices() / 108
     )
 
 
@@ -78,7 +78,7 @@ def rates(z):
 @cache
 def calibration():
     """Calibrate six real coordinates of the three charge coherences."""
-    vs = np.array([cell.Q == q for q in (1, 0, -3)], dtype=complex)
+    vs = np.array([delivery.Q == q for q in (1, 0, -3)], dtype=complex)
     d = [rates([v]) for v in vs]
     probes = [
         rates([vs[i] + s * vs[j]]) - d[i] - d[j]

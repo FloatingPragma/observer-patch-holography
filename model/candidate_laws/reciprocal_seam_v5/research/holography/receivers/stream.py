@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam_v4.openwave.slice202 import ranges as decoder
+from model.candidate_laws.reciprocal_seam_v5.base import ranges as decoder
 from model.candidate_laws.reciprocal_seam_v5.cloud.archive import (
     JOB,
     RECEIPTS,

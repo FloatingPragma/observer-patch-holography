@@ -5,8 +5,8 @@ from itertools import permutations
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam.coupled.native import HERE as SERVICE
 from model.candidate_laws.reciprocal_seam_v5 import detector
+from model.candidate_laws.reciprocal_seam_v5.base.archive import TABLES
 from model.candidate_laws.reciprocal_seam_v5.candidate import BOOKED_CELL
 from model.candidate_laws.reciprocal_seam_v5.cloud import archive
 from model.executable_model.carrier import cell
@@ -24,7 +24,7 @@ def calibration():
     pin = archive.read_verified("inputs.json", archive.INPUTS)["sources"][
         "tables.bin.gz"
     ]
-    assert sha256((SERVICE / "tables.bin.gz").read_bytes()).hexdigest() == pin
+    assert sha256((TABLES / "tables.bin.gz").read_bytes()).hexdigest() == pin
     table = detector.table()
     code = table["code"].copy()
     code[:, :, 22:, :] = 0.5

@@ -9,7 +9,7 @@ from pathlib import Path
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam.electric import flux_after
+from model.candidate_laws.reciprocal_seam_v5.base.electric import flux_after
 from model.candidate_laws.reciprocal_seam_v5 import marginals, sharp
 from model.candidate_laws.reciprocal_seam_v5.dynamics import LOADS, Q, price, write
 

@@ -11,19 +11,19 @@ import numpy as np
 from scipy.sparse import eye
 from scipy.sparse.linalg import expm_multiply, splu
 
-from ....reciprocal_seam_v4.openwave.row_15 import nine_meter as source
 from ... import dynamics as v5
+from ...base import nine as source
 from ...research.holography.receivers import assess, stream
 from ..world.frames import admit
 
 HERE = Path(__file__).resolve().parent
 ARCHIVE = HERE.parent / "baryons" / "guide.json"
-METER = Path(source.__file__).with_suffix(".json")
+METER = HERE / "nine_meter.json"
 UNIT = 10**9
 
 
 def register(ref):
-    """Match actual v5 records to the historical address and exposure recipe."""
+    """Match the recorded homes to the addresses and exposures of the calculated meter."""
     data = json.loads(ARCHIVE.read_bytes())
     assert (
         data["manifest"]

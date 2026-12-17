@@ -1,4 +1,4 @@
-"""Identify the v5 tape, field and swap on the whole signed sector."""
+"""Identify the tape, field and swap of the law on the whole signed sector."""
 
 import json
 from itertools import combinations, pairwise, permutations, product
@@ -7,8 +7,9 @@ from pathlib import Path
 import numpy as np
 from sympy import Matrix
 
-from ....reciprocal_seam_v4 import dynamics as release
 from ... import dynamics as v
+from ...base import release
+from ...base.electric import swap_term
 from ...research.holography.receivers import stream
 from ..row_04.panel import ranks
 from ..world.frames import admit
@@ -31,7 +32,7 @@ def chart():
     assert min(depths) > 0 and len(set(depths)) == 9
     order = sorted(range(9), key=depths.__getitem__)
     edges = [(homes[k], homes[k + 1]) for k in order]
-    layers = [[order[t] for t in layer] for layer in release._layers(edges)]
+    layers = [[order[t] for t in layer] for layer in release.layers(edges)]
     return {
         "manifest": stream.PIN,
         "holders": homes,
@@ -89,7 +90,7 @@ def embedding(guide):
             None,
             1,
         )
-        flip = release.swap_term(a, b, e)
+        flip = swap_term(a, b, e)
         assert (flip.left, flip.right, flip.flux) == (b, a, e + v.Q[b] - v.Q[a])
     words, _, _, cuts = guide.data
     assert len(set(map(tuple, words))) == 1260

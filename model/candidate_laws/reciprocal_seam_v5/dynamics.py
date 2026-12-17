@@ -4,19 +4,19 @@ from collections import defaultdict
 from fractions import Fraction
 from functools import lru_cache
 from itertools import product
-from math import isclose
+from math import isclose, sqrt
 from operator import index
 
 import numpy as np
 
 from model.executable_model.carrier import CELL_SEAMS
-from model.experiments.joined_seam.replay import LOADS, charged_write
 
-from ..reciprocal_seam.electric import CHARGE_THIRDS, LinkTerm, flux_after, repair_terms
-from ..reciprocal_seam_v4.dynamics import Sector
+from .base.electric import CHARGE_THIRDS, LOADS, LinkTerm, flux_after
+from .base.release import Sector
 
 Q = CHARGE_THIRDS
 STOCKS = tuple(product(range(7), repeat=2))
+UP, DOWN = 4, 5
 
 
 @lru_cache(maxsize=4096, typed=True)
@@ -25,14 +25,19 @@ def write(a, b, field=0):
     a, b, field = map(index, (a, b, field))
     if (a, b) not in STOCKS:
         raise ValueError("Expected two stock labels in 0..6")
-    if abs(LOADS[a] - LOADS[b]) != 1:
-        return tuple(
-            LinkTerm(t.left, t.right, t.flux, complex(t.amplitude), t.collar, field)
-            for t in repair_terms(a, b, field)
-        )
+    x, y = LOADS[a], LOADS[b]
+    if x == y:
+        return (LinkTerm(a, b, field, 1 + 0j, None, field),)
+    if abs(x - y) == 2:
+        # A vacancy and a double leave one weak pair with opposite signs.
+        arms = [(c, *pair) for c in (0, 1) for pair in ((UP, DOWN, 0.5), (DOWN, UP, -0.5))]
+    else:
+        # An odd total rests on either side. The bit c is the load added on the left.
+        stays = {x: (a, b), y: (b, a)}
+        arms = [(c, *stays[(x + y) // 2 + c], sqrt(2) / 2) for c in (0, 1)]
     return tuple(
-        LinkTerm(x, y, flux_after(a, b, x, y, field), complex(z), (coin, d), field)
-        for (coin, d, x, y), z in charged_write(a, b).items()
+        LinkTerm(left, right, flux_after(a, b, left, right, field), complex(z), (c, x - y), field)
+        for c, left, right, z in arms
     )
 
 

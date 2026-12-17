@@ -1,39 +1,8 @@
 """Booked trials on stationary references, with a separate collar control cohort."""
 
-import gzip
-import json
-from functools import cache
-from hashlib import sha256
-
 import numpy as np
 
-from ..reciprocal_seam.coupled.spin_test.archive import choices, random_words
-from ..reciprocal_seam_v4.source import RUNS, SEED
-
-
-@cache
-def table():
-    """Read the shared signed chart, pulse probabilities and held pair correlations."""
-    folder = RUNS.parent / "coupled"
-    data = gzip.decompress((folder / "tables.bin.gz").read_bytes())
-    if (
-        sha256(data).hexdigest()
-        != json.loads((folder / "table-contract.json").read_bytes())["tables_sha256"]
-    ):
-        raise ValueError("Detector charts do not match the table contract")
-    layout = np.dtype(
-        [
-            ("magic", "S8"),
-            ("frame", "u1", (12,) * 4),
-            ("product", "u1", (60, 60)),
-            ("inverse", "u1", 60),
-            ("length", "u1", 120),
-            ("permutation", "u1", (120, 12)),
-            ("code", "<f8", (120, 157, 24, 2)),
-            ("pair", "<f8", (120, 157, 3, 3, 2)),
-        ]
-    )
-    return np.frombuffer(data, dtype=layout)[0]
+from .base.archive import SEED, choices, random_words, table
 
 
 def read(rows, graph, back, mouths):

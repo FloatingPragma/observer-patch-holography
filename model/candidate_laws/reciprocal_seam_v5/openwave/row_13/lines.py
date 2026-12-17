@@ -1,4 +1,4 @@
-"""Replay the four prepared columns by sparse exponentials on the v5 tree."""
+"""Replay the four prepared columns by sparse exponentials on the registered path."""
 
 import json
 from hashlib import sha256
@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 from scipy.sparse.linalg import expm_multiply
 
-from ....reciprocal_seam_v4.openwave.row_13 import steady_floor as solve
+from ...base import calendar as solve
 from .embedding import chart, embedding
 
 HERE = Path(__file__).resolve().parent
@@ -25,15 +25,15 @@ def settings(effect):
 
 
 def report():
-    guide = solve.s.Guide()
+    guide = solve.Guide()
     registration = chart()
-    assert registration["layers"] == list(map(list, solve.s.LAYERS))
+    assert registration["layers"] == list(map(list, solve.LAYERS))
     embedding(guide)
-    # The previous eigensolver runs on precisely the compressed generators just checked.
+    # The eigensolver runs on precisely the compressed generators just checked.
     solution = solve.read()
-    solve.verify(
-        solution, json.loads(Path(solve.__file__).with_suffix(".json").read_bytes())
-    )
+    stored = json.loads((HERE / "steady_floor.json").read_bytes())
+    assert all(stored[k] == registration[k] for k in ("holders", "priorities", "layers"))
+    solve.verify(solution, stored)
     w = guide.data[0]
     sites = np.nonzero(w == 1)[1].reshape(-1, 6)
     adjacent = (sites[:, 1::2] - sites[:, ::2] == 1).all(1)
@@ -73,9 +73,7 @@ def report():
         unit=UNIT,
         price=np.rint(UNIT * prices).astype(int).tolist(),
         calibration={
-            f: sha256(
-                Path(solve.__file__).with_name(f + ".json").read_bytes()
-            ).hexdigest()
+            f: sha256((HERE / (f + ".json")).read_bytes()).hexdigest()
             for f in ("steady_floor", "steady_bridge", "steady_end")
         },
         stops=readings,

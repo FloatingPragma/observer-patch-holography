@@ -8,14 +8,14 @@ from itertools import combinations
 import numpy as np
 from flint import acb, acb_mat, arb, ctx
 
-from model.candidate_laws.reciprocal_seam.coupled.native import HERE as TABLES
-from model.candidate_laws.reciprocal_seam_v4 import delivery
 from model.candidate_laws.reciprocal_seam_v5 import dynamics
+from model.candidate_laws.reciprocal_seam_v5.base import delivery
+from model.candidate_laws.reciprocal_seam_v5.base.archive import TABLES
+from model.candidate_laws.reciprocal_seam_v5.base.cell import ROOT, oriented_cell_frames
 from model.candidate_laws.reciprocal_seam_v5.research.holography.band.orientation import (
     ORDERS,
     calibration,
 )
-from model.experiments.joined_seam.current_epoch import ROOT, oriented_cell_frames
 
 from .passage import HERE
 
@@ -142,7 +142,7 @@ def calculate():
     named = json.loads((HERE / "archive.json").read_bytes())["levels"][0]["named"]
     central = named["links"][1]
     assert central["pointed_word"] == 30 and central["owners"] == [5008, 5088]
-    atomic = (TABLES / "gauge/atomic-rechart.json").read_bytes()
+    atomic = (TABLES / "atomic-rechart.json").read_bytes()
     entries = json.loads(atomic)["port_maps_and_native_word_witnesses"]
     row = entries[15]
     assert row["map"] == words[30].tolist()

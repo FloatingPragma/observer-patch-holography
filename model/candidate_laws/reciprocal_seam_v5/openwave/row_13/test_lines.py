@@ -3,22 +3,21 @@
 import json
 from hashlib import sha256
 from itertools import combinations, permutations
-from pathlib import Path
 
 import numpy as np
 from scipy.sparse.linalg import expm_multiply
 
-from ....reciprocal_seam_v4.openwave.row_13 import steady_bridge as split
 from ... import dynamics as v
+from ...base import calendar
 from ..baryons import guide
 from . import embedding as e
 from . import lines
 
-BANK = json.loads(Path(lines.__file__).with_suffix(".json").read_bytes())
+BANK = json.loads((lines.HERE / "lines.json").read_bytes())
 
 
 def calibration(name):
-    raw = Path(split.__file__).with_name(name + ".json").read_bytes()
+    raw = (lines.HERE / (name + ".json")).read_bytes()
     assert sha256(raw).hexdigest() == BANK["calibration"][name]
     return json.loads(raw)
 
@@ -30,13 +29,12 @@ def test_identification_and_primary():
     assert {(i, i + 1): p for i, p in enumerate(route["priorities"])} | {
         (1, 6): 34
     } == links
-    old = calibration("steady_floor")
+    floor = calibration("steady_floor")
     assert all(BANK[k] == x for k, x in route.items())
-    assert all(old[k] == route[k] for k in ("holders", "priorities", "layers"))
-    assert old["manifest"] != route["manifest"]
-    assert lines.solve.s.G == e.release.RATE
-    assert list(map(list, lines.solve.s.LAYERS)) == route["layers"]
-    g = split.s.Guide()
+    assert all(floor[k] == route[k] for k in ("holders", "priorities", "layers"))
+    assert calendar.G == e.release.RATE
+    assert list(map(list, calendar.LAYERS)) == route["layers"]
+    g = calendar.Guide()
     frame = e.embedding(g)
     # A concrete neutral 6+4 division, complete colour tensor, field and tape.
     order = sorted(range(9), key=route["priorities"].__getitem__)
@@ -62,7 +60,7 @@ def test_identification_and_primary():
         out = v.visit(out, (i, j, k))
     tape = tuple((i, j, 1, 1, None) for i, j in edges)
     assert out == {(w, f, tape): a for (w, f, _), a in launch.items()}
-    # One vacancy activates the recorded v5 branch.
+    # One vacancy activates the recorded branch.
     tie = v.primary([1, 0], [(0, 1)], [0])
     assert len({tape for _, _, tape in tie}) == 2
     np.testing.assert_allclose(
@@ -103,14 +101,14 @@ def test_two_different_floors():
     base = calibration("steady_bridge")
     cuts = []
     for n, row in enumerate(base["divisions"], 4):
-        halves = [split.half(n, 0), split.half(10 - n, n)]
+        halves = [calendar.half(n, 0), calendar.half(10 - n, n)]
         f = [np.linalg.eigvalsh(a)[0] for _, a, _ in halves]
         np.testing.assert_allclose(
             f, np.array(row["minima"]) / base["unit"], rtol=0, atol=1e-9
         )
         cuts.append(sum(f))
     np.testing.assert_allclose(cuts, [4.284052, 4.105034, 4.284052], rtol=0, atol=1e-6)
-    a, b = split.CASES
+    a, b = calendar.CASES
     differences = [
         (row["mean"][a] - row["mean"][b]) * 32 / base["unit"]
         for row in base["divisions"][:2]
@@ -133,7 +131,7 @@ def test_last_two_homes():
     assert len(controls["limits"]) == 12
     assert max(t["neutral"] for t in controls["limits"]) + 1e-5 < 0.061
     # Replay the sharp counterexample twelve counts earlier with the full layer sum.
-    g = split.s.Guide()
+    g = calendar.Guide()
     w = g.data[0]
     index = np.flatnonzero((w == controls["rival"]).all(1)).item()
     x = np.zeros((len(w), 5), complex)

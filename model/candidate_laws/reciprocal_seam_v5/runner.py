@@ -4,9 +4,8 @@ import argparse
 import json
 from pathlib import Path
 
-from ..reciprocal_seam import engine
-from ..reciprocal_seam_v4 import source
 from . import NAME, checks, spheres
+from .base import archive, journal
 
 HERE = Path(__file__).resolve().parent
 
@@ -68,13 +67,13 @@ def main(argv=None):
         rows, v, e, _ = spheres.sharp_pass(board)
         ports, loads, _, _ = spheres.measured(board, rows, v, e)
         home = spheres.public_home(board, rows, e, args.observer)
-        home["seal_version"] = engine.observer_journal(ports, loads, args.observer)[
+        home["seal_version"] = journal.observer_journal(ports, loads, args.observer)[
             "seal_version"
         ]
         print(json.dumps(home, indent=2))
         return 0
     result = checks.run()
-    result["chart"] = source.check_chart(args.mounted)
+    result["chart"] = archive.check_chart(args.mounted)
     verify(HERE / "readings.json", result, args.write)
     print(
         f"{NAME} verified {result['local']['columns']} joint input columns and {result['delivery']['probabilities']} booked detector probabilities."

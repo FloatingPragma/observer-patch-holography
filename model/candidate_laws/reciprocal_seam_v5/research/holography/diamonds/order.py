@@ -10,7 +10,7 @@ from pathlib import Path
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam_v4.openwave.row_28 import expansion
+from model.candidate_laws.reciprocal_seam_v5.base import ranges
 
 from ..receivers import assess, spheres, stream
 
@@ -121,13 +121,9 @@ def compare(records):
     ids = stream.PANEL
     pin = stream.read_verified("manifest.json", stream.PIN, stream.ROOT)
     sources = {}
-    legacy = (
-        Path(expansion.__file__).resolve().parents[1] / "slice202/receipts/journals"
-    )
     for name in ("histories.json", "exchanges.json"):
         h = stream.digest(stream.ROOT / "journals" / name)
         assert h == pin["files"][stream.SLICE + "/journals/" + name]["sha256"]
-        assert h == stream.digest(legacy / name)
         sources[name] = h
     assert tuple(r["key"] for r in records) == TARGETS
     stops = [hist[k]["productive_ticks"] for k in ids]
@@ -144,8 +140,8 @@ def compare(records):
         for r in records[1:]
     ]
     panel = {"offsets": list(ids), "direct_records": dist, "productive_ticks": stops}
-    obstruction = expansion.bounds(panel, rows)
-    relaxed = expansion.control(panel, rows)["extra"]
+    obstruction = ranges.bounds(panel, rows)
+    relaxed = ranges.control(panel, rows)["extra"]
     cross = []
     for i, j in permutations(ids[1:4], 2):
         t, slot, load = pairs[j, i]

@@ -6,12 +6,12 @@ from itertools import product
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam import electric
-from model.candidate_laws.reciprocal_seam_v4 import cell, delivery, runner
 from model.executable_model import carrier
 
 from . import candidate
 from . import dynamics as p
+from .base import delivery
+from .base.release import Sector
 
 
 def close(x, y):
@@ -27,13 +27,13 @@ def local(law):
         for a, b in p.STOCKS:
             x, y = p.LOADS[a], p.LOADS[b]
             ts = law.write(a, b, e)
-            old = electric.repair_terms(a, b, e)
-            if abs(x - y) != 1:
+            if x == y:
+                assert ts == (p.LinkTerm(a, b, e, 1 + 0j, None, e),)
+            elif abs(x - y) == 2:
                 assert ts == tuple(
-                    electric.LinkTerm(
-                        t.left, t.right, t.flux, complex(t.amplitude), t.collar, e
-                    )
-                    for t in old
+                    p.LinkTerm(u, v, e + p.Q[u] - p.Q[a], z + 0j, (c, x - y), e)
+                    for c in (0, 1)
+                    for u, v, z in ((4, 5, 0.5), (5, 4, -0.5))
                 )
             elif e == 0:
                 changes += 1
@@ -184,7 +184,7 @@ def receiver(law):
         "coherent_control": no_mark,
         "upper_at_16": series,
         "conjugate_coherent_control": control,
-        "archived_protocol_upper_at_1": probability(
+        "upper_at_1_without_comparison": probability(
             law.release(pair, [(0, 16)], 1), 1, 4
         ),
     }
@@ -221,16 +221,26 @@ def wedges(law):
     }
 
 
+def formed_pair(edges, n):
+    """Chance of label 5 at home 0 for one unrecorded orientation of the weak pair at 12 and 16."""
+    s = Sector(edges, {0: 0, 12: 5, 16: 4}, (3, 3))
+    start = np.zeros(len(s.words), complex)
+    for upper, lower, z in ((16, 12, 1), (12, 16, -1)):
+        word = {0: 0, upper: 4, lower: 5}
+        start[s.words.index(tuple(word[h] for h in s.owners))] = z / np.sqrt(2)
+    arrived = [w[0] == 5 for w in s.words]
+    return float((abs(s.evolve(n, start)) ** 2)[arrived].sum())
+
+
 def birth(law):
     # Word indices follow owners 0, 12, 16. First link is 16->12.
     edges = [(16, 12), (0, 16)]
     original = law.visit(p.launch((0, 6, 0), (3, 3)), (2, 1, 0))
     both = law.visit(original, (0, 2, 1))
     result = []
-    for ref in runner.strict_source(edges)["banks"]:
-        n = ref["count"]
+    for n in (0, 1, 2, 3, 4, 5, 6, 13):
         first = probability(law.release(original, edges, n), 0, 5)
-        close(first, ref["lower_at_0"])
+        close(first, formed_pair(edges, n))
         final = probability(law.release(both, edges, n), 0, 5)
         result.append(
             {"free_contacts": n, "after_strict_only": first, "after_both_offers": final}
@@ -244,7 +254,7 @@ def birth(law):
 def code(law):
     """On separate copies condition the signed detector on a received stock.
 
-    Retain the electric link and supply the same compensated reference as v4.
+    Retain the electric link and supply the compensated held reference.
     Keep distinct private routes as different Kraus arms. Never sum them as amplitudes.
     """
     charts, trials = delivery.operator_state_tables()
@@ -252,7 +262,7 @@ def code(law):
     raw = trials @ np.asarray(charts)[:, None]
     corrected = np.asarray(charts).conj().transpose(0, 2, 1)[:, None] @ raw
     arms = defaultdict(lambda: np.zeros(5, complex))
-    for i in cell.LABELS:
+    for i in delivery.LABELS:
         state = law.visit(p.launch((i, 0), (0,)), (0, 1, 0))
         for (w, links, record), z in state.items():
             if w == (0, i):

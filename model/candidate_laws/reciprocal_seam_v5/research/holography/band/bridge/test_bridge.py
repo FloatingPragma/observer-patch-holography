@@ -8,8 +8,8 @@ import numpy as np
 import pytest
 from scipy.linalg import expm
 
-from model.candidate_laws.reciprocal_seam_v4.delivery import probe_blades
-from model.candidate_laws.reciprocal_seam_v4.dynamics import RATE, Sector
+from model.candidate_laws.reciprocal_seam_v5.base.cell import probe_blades
+from model.candidate_laws.reciprocal_seam_v5.base.release import RATE, Sector
 from model.candidate_laws.reciprocal_seam_v5.research.holography.band.bridge import (
     passage,
 )
