@@ -127,6 +127,15 @@ class Sector:
             v = expm(-1j * self._generator(active)) @ v
         return v
 
+    def distribution(self, n, initial=None):
+        """Probabilities of the words after n matched comparisons."""
+        return dict(zip(self.words, abs(self.evolve(n, initial)) ** 2, strict=True))
+
+    def simultaneous(self, n):
+        """Control with all contacts coupled at once within a single count."""
+        v = expm(-1j * index(n) * self.hamiltonian) @ self.launch()
+        return dict(zip(self.words, abs(v) ** 2, strict=True))
+
     def work(self, v, active):
         """Fresh charge and exchange banks for one specified live matching."""
         signs = [float(np.vdot(v, v[self.swaps[k]]).real) for k in active]
