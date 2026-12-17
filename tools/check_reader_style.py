@@ -364,6 +364,23 @@ def without_nonrendered_tex_commands(text: str) -> str:
     return pattern.sub(lambda match: " " * len(match.group(0)), text)
 
 
+def without_cited_titles(text: str) -> str:
+    """Blank the quoted titles of cited works, which are other authors' words.
+
+    A cited title such as ``On an open question about functions of bounded
+    variation'' is the title of someone else's paper, not a statement of where this
+    project stands. Offsets and line numbers are preserved.
+    """
+
+    entry = re.compile(r"\\bibitem.*?(?=\\bibitem|\\end\{thebibliography\}|\Z)", re.DOTALL)
+    title = re.compile(r"``.*?''", re.DOTALL)
+
+    def blank(match: re.Match[str]) -> str:
+        return title.sub(lambda inner: re.sub(r"[^\n]", " ", inner.group(0)), match.group(0))
+
+    return entry.sub(blank, text)
+
+
 def book_prose_paragraphs(text: str) -> list[tuple[int, str]]:
     """Return line-numbered prose paragraphs from a Markdown book source."""
 
@@ -420,7 +437,7 @@ def main() -> int:
 
     for path in iter_paths(PAPER_GLOBS):
         text = path.read_text(encoding="utf-8", errors="ignore")
-        rendered_text = without_nonrendered_tex_commands(without_tex_comments(text))
+        rendered_text = without_cited_titles(without_nonrendered_tex_commands(without_tex_comments(text)))
         add_matches(issues, path, rendered_text, PAPER_TRACKING_PATTERNS)
         for offset, abstract in abstracts(text):
             for pattern, label in ABSTRACT_IDENTIFIER_PATTERNS:
