@@ -2317,10 +2317,13 @@
       "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/glue.json",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/LOCALITY.md",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/audit/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/wide/README.md"
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/wide/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/survey.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/Six.lean"
      ],
      "show_evidence_on_scorecard": true,
-     "scorecard_summary": "A common three-coordinate description recovers the seven clocks’ version counts. Physical range remains ambiguous."
+     "scorecard_summary": "Seven receiver histories admit three spatial coordinates. Separate return tests give 105 local distances. Their conversion to physical range remains open."
     },
     {
      "id": "G2",
@@ -2787,9 +2790,28 @@
       "https://github.com/openwave-labs/openwave/pull/754",
       "https://github.com/openwave-labs/openwave/blob/a592cc61258c1f786aa7d8ceec5b17746bc5de3f/MODELS.md"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "An early load report excludes replacements. A released colour remains recoverable at every visit and shows a coherence contrast. Select the release and detector access independently of the return.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/REVIEW.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/Custody.lean",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/custody.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/panel.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/custody.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_custody.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/RETURNS.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/returns.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/test_returns.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/TREES.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/trees.json"
+     ],
+     "row_review": {
+      "reading": "An early load report excludes replacements. A released colour remains recoverable at every visit and shows a coherence contrast.",
+      "limit": "Select the release and detector access independently of the return.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/REVIEW.md",
+      "expected_mark": "⚠️"
+     }
     },
     {
      "id": "OW-05",
@@ -2923,8 +2945,20 @@
       "https://github.com/openwave-labs/openwave/blob/a592cc61258c1f786aa7d8ceec5b17746bc5de3f/MODELS.md"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "At count eight, three tags transfer. Fewer than 40% of these transfers retain the tags a period later. Identify the constituents and bound breakup under free release.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/crossing.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/crossing.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_crossing.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_04/TREES.md"
+     ],
+     "row_review": {
+      "reading": "At count eight, three tags transfer. Fewer than 40% of these transfers retain the tags a period later.",
+      "limit": "Identify the constituents and bound breakup under free release.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-14",
@@ -2937,8 +2971,20 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L116"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The neutral preparation changes its central charge sign during release and when the aperture changes. Resolve a persistent radial profile and mass order on the same bodies.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/crossing.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_crossing.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/survey.json"
+     ],
+     "row_review": {
+      "reading": "The neutral preparation changes its central charge sign during release and when the aperture changes.",
+      "limit": "Resolve a persistent radial profile and mass order on the same bodies.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-15",
@@ -2952,8 +2998,20 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L117"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The two prepared inventories have the same total contents. Local prices leave the mobile energy difference ambiguous. Predict both rest energies on one independent scale.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/crossing.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/test_crossing.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/README.md"
+     ],
+     "row_review": {
+      "reading": "The two prepared inventories have the same total contents. Local prices leave the mobile energy difference ambiguous.",
+      "limit": "Predict both rest energies on one independent scale.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/README.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-16",
@@ -3018,8 +3076,19 @@
       "https://github.com/openwave-labs/openwave/blob/3b8e70c20af310738568c9a94ff2d75aff651dab/MODELS.md#L454"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "A local source predicts message availability. The panel gives no excess attraction profile. Derive the excess inferred from motion and light without fitting its amount or shape.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md"
+     ],
+     "row_review": {
+      "reading": "A local source predicts message availability. The panel gives no excess attraction profile.",
+      "limit": "Derive the excess inferred from motion and light without fitting its amount or shape.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-20",
@@ -3076,8 +3145,21 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L127"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Two charge frequencies predict a third on a different contact. The calibrated link price is fixed. Test the coupling at independent probe lengths across a measured core.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/strict_price.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/strict_price.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_strict_price.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/readings.json"
+     ],
+     "row_review": {
+      "reading": "Two charge frequencies predict a third on a different contact. The calibrated link price is fixed.",
+      "limit": "Test the coupling at independent probe lengths across a measured core.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/action/README.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-24",
@@ -3120,8 +3202,21 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L130"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "A source changes access to a detector. The conditional clock and angular readings stay fixed. Connect the measured source to physical area and derive inverse-square attraction with unfitted strength.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/Boundary.lean",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/Seat.lean",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md"
+     ],
+     "row_review": {
+      "reading": "A source changes access to a detector. The conditional clock and angular readings stay fixed.",
+      "limit": "Connect the measured source to physical area and derive inverse-square attraction with unfitted strength.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-27",
@@ -3135,8 +3230,22 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L131"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "Both ends agree on 105 local distances. Electric changes affect reply rates without shifting onset on two guides. Predict bending and a clock or light delay from one source-dependent geometry.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/survey.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/readings.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/Replies.lean",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/Ratio.lean",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/Six.lean",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/entropy/area/README.md"
+     ],
+     "row_review": {
+      "reading": "Both ends agree on 105 local distances. Electric changes affect reply rates without shifting onset on two guides.",
+      "limit": "Predict bending and a clock or light delay from one source-dependent geometry.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-28",
@@ -3150,8 +3259,19 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L132"
      ],
      "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "note": "The local return ruler distinguishes addresses pooled by receipt counts. Neither gives a measured horizon scale. Predict an unfitted cosmological constant and reserve a separate expansion test.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/echo/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/clocks/ClockBounds.lean"
+     ],
+     "row_review": {
+      "reading": "The local return ruler distinguishes addresses pooled by receipt counts. Neither gives a measured horizon scale.",
+      "limit": "Predict an unfitted cosmological constant and reserve a separate expansion test.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/README.md",
+      "expected_mark": "🚧"
+     }
     },
     {
      "id": "OW-29",
@@ -3180,9 +3300,21 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#L467",
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L467"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "One receiver resolves a gap and signed waves. Squared frequencies match within 0.026% at small gradients and miss by over 0.48% farther out. Derive the calibration and extend propagation beyond the prepared guide.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/REVIEW.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/wave.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/wave.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/test_wave.py"
+     ],
+     "row_review": {
+      "reading": "One receiver resolves a gap and signed waves. Squared frequencies match within 0.026% at small gradients and miss by over 0.48% farther out.",
+      "limit": "Derive the calibration and extend propagation beyond the prepared guide.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/openwave/row_30/REVIEW.md",
+      "expected_mark": "⚠️"
+     }
     },
     {
      "id": "OW-31",

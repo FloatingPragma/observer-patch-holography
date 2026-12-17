@@ -1,0 +1,56 @@
+# OpenWave in the v5 holographic reconstruction
+
+The [seven receivers](../research/holography/receivers/README.md) can
+match the opening reports. They reconstruct each shared origin's arrival
+counts. A later question can distinguish two addresses that look identical
+on an opening map. Preserve the names in every comparison.
+The [scorecard](../SCORECARD.md) and [forecasts](assessments.json)
+separate local evidence from likely reviewer credit. Only the maintainers
+award marks under the [published tests](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#simplest-test-per-criterion).
+
+## 2a · What can survive a release?
+
+* [04 · Colour](row_04/README.md). One early report decides the origin.
+  The tag is readable at every free stop in the prepared pair.
+  [Tests on trees](row_04/TREES.md) cover 10,014 launches. Access to
+  the preparation and detectors limits the [review](row_04/REVIEW.md).
+* [13–15 · Three tags](baryons/README.md). A transfer through observer 0
+  can retain three distinguishable tags. Test them after release,
+  compare with independent fragments and vary the aperture before
+  assigning a body, a charge profile or a rest energy.
+* [23 · Source and action](action/README.md). Two local probabilities
+  constrain the electric term of the finite release action. The eighth
+  reading at observer 0 distinguishes it from two competing prices.
+  A running coupling needs a measured change of probe scale.
+* [30 · Dispersion](row_30/README.md). One receiver measures a gap and a
+  separate colour comparison fixes speed. Different dates give spatial
+  and temporal phases. A wider pitch breaks the small-gradient approximation.
+  The [review](row_30/REVIEW.md) limits the claim to a supplied guide.
+
+## 2b · What can those observers use as a ruler?
+
+The [return experiment](echo/README.md) measures 105 reciprocal distances
+on 15 registered stations in visits to the sending contact after the
+first send. The table admits sixteen integer placements with six fixed
+anchors. A physical metric must survive changes of apparatus and predict
+measurements without refitting.
+
+| Row | What is established on v5 | First missing comparison |
+|---|---|---|
+| 19 | A [source reading](../research/holography/entropy/README.md) predicts a message rate on five Level 10 paths. | Predict the excess inferred from motion and light without fitting its strength or profile. |
+| 26 | [Entropy and capacity](../research/holography/entropy/Boundary.lean) have a stationary sum in one experiment. [Independent angles and clocks](../research/holography/entropy/area/README.md) on granted seats stay fixed. | Relate the response to area at equal physical volume and the same measured stress. Infer inverse-square attraction and its unfitted strength. |
+| 27 | [Opposite reply orders](echo/Replies.lean) discriminate two otherwise pooled addresses. A change of electric setting affects the probability while the onset stays fixed. | Predict bending and a clock or light delay in one source-dependent geometry. |
+| 28 | [Receipt clocks](../research/holography/clocks/README.md) constrain a proposed de Sitter reading. | Establish a horizon scale independently and predict a separate cosmological observation with no fitted constant. |
+
+The [gravity premises](../theorem_assessments.json) explain why the
+Level 10 capacity comparison and Level 202 return experiment cannot
+yet be combined. They lack a common preparation, proper-volume calibration
+and conserved stress identification. Vary the source on one preparation
+and compare independent light and clock readings with the predicted
+fixed-volume area response. A proved implication from those readings
+could establish an attraction below direct resolution.
+
+Run `python -B -m pytest -q -W error -o consider_namespace_packages=true model/candidate_laws/reciprocal_seam_v5/openwave`
+from the repository root. The archive supplies the named contacts.
+The follow-ups use the [registered primary and free comparison](../SPEC.md).
+The official pin is unchanged.
