@@ -80,8 +80,9 @@ the numbers behave like one smooth wave in two directions of space.
 
 After \(k\) rounds the journal of a native observer holds the first readings of exactly the cells within \(k\) contacts
 \cite{ophConsensus}. So the patch of surface around an observer and the history of what it has heard are the same
-collection of records. \tagLean\ The same holds for a patch of many cells that acts as one observer: its pooled journal
-is the ball of contacts around the patch \cite{ophFlagship}. On the level-\(202\) archive observer~\(0\) holds
+collection of records. \tagLean\ The same holds for a patch of many cells that acts as one observer. A cell lies within
+\(k\) contacts of the patch exactly when it lies within \(k\) contacts of one of its cells, so the pooled journal is the ball of
+contacts around the patch. \tagProved\ On the level-\(202\) archive observer~\(0\) holds
 \(284{,}099{,}809\) readings from within \(13{,}952\) contacts, and the complete journals of seven named observers are
 recovered from comparisons made on the surface, with the journals themselves withheld \cite{ophExecutable}. \tagRecorded
 
@@ -1004,6 +1005,12 @@ difference of the ball changes by
 If the energy density is continuous at the centre, this is \(s_u=2\pi C_\ell\,\delta\langle T_{ab}u^au^b\rangle+o(\ell^4)\). \tagProved
 \end{lemma}
 
+\begin{intuition}
+An observer who reads only the ball finds its quiet state warm, because the ripples continue across the rim and their other part is hidden. It is hot close to the rim and
+coolest in the middle. A little energy added to something warm adds a little entropy, and it adds more where it is cooler. So energy in the middle
+counts most, and energy at the rim counts nothing. In a small ball the energy is spread evenly, and the entropy that enters tells how much energy there is.
+\end{intuition}
+
 \begin{proof}
 Let \(\mathcal H\) be \(2\pi\) times the integral in \eqref{eq:first-law}, without the \(\delta\). Hislop and Longo \cite{HislopLongo1982} show that the quiet state
 of this field, restricted to the diamond of the ball, is thermal with respect to \(\mathcal H\), at temperature one. The entropy difference of a state \(\rho\) against the quiet state
@@ -1110,6 +1117,68 @@ place of \(\frac{17}8\) in \eqref{eq:tensor-bound}.
 \tagLean\ The cells of the row realize these ten settings on their detectors, and six counts on one side predict the signed
 readings on the other. \tagPrepared\ They are settings of detectors. An observer who moves
 through the event with such a velocity is a further step.
+
+\subsection{Angles are not enough}
+
+A ball is read by its angles, by its area at a given volume, and by clocks. Angles compare marks that lie at the same distance
+from the observer. They are the easiest to read, and they leave the curvature open.
+
+\begin{proposition}[Angles alone do not decide, a clock or an area does]
+\label{prop:angles-open}
+Let \(g\) be a smooth metric around an event \(P\). Sort the nearby events into shells, each at one interval from \(P\) in the metric \(g\). The light cone of \(P\) is one
+shell, and every sphere around \(P\) in the rest space of any observer lies in a shell. Let \(Q_{ab}\) be any symmetric matrix.
+\begin{enumerate}[label=(\alph*),itemsep=1pt,topsep=3pt]
+\item There is a smooth metric \(\tilde g\) near \(P\), equal to \(g\) at \(P\), that gives every curve within a shell the same length as \(g\) and
+has the same light rays through \(P\). All angles, lengths and areas on every shell are the same, and yet at \(P\)
+\begin{equation}
+ (\tilde G_{ab}+\Lambda\tilde g_{ab})-(G_{ab}+\Lambda g_{ab})=Q_{ab} .
+ \label{eq:open-curvature}
+\end{equation}
+\item Let an observer with velocity \(u\) fall freely through \(P\). From \(g\) to \(\tilde g\) the area of its ball at fixed volume changes by
+\(-C_\ell\,Q_{ab}u^au^b+o(\ell^4)\). Let it also send signals in all directions, each to a clock that waits where a narrow beam of
+opening \(\omega\) has the area \(r^2\omega\), and let \(\mathcal N\) be the time between two arrivals divided by the time between the two departures.
+The mean of \(\mathcal N^2\) over the directions changes by \(\frac{r^2}3\bigl(Q_{ab}u^au^b+\frac12\operatorname{tr}Q\bigr)+o(r^2)\). Read by the ten observers
+of \eqref{eq:ten}, the areas alone or the clocks alone detect every \(Q\ne0\). \tagProved
+\end{enumerate}
+\end{proposition}
+
+\begin{intuition}
+Draw rings on a rubber sheet and measure only along the rings. Between one ring and the next the sheet can be stretched or tilted, and
+no ring notices: each keeps its length and all its marks. What has changed is the way from ring to ring. Somebody has to
+cross it. A clock can time signals on their way out, or somebody can compare the length of a ring with what lies inside it.
+Each of these finds the change, and ten observers in different states of motion find every change there is.
+\end{intuition}
+
+\begin{proof}
+(a) Take normal coordinates \(Y\) of \(g\) at \(P\), so that \(g_{ab}=\eta_{ab}\) and \(\partial g=0\) there, with \(\eta=\operatorname{diag}(-1,1,1,1)\). The shells
+are the level sets of \(\sigma=\frac12\eta_{ab}Y^aY^b\). Write \(\operatorname{tr}\) for the trace with \(\eta\), and put
+\[
+ A=Q-\tfrac13\eta\operatorname{tr}Q,\qquad \beta=A_{ab}Y^a\,dY^b,\qquad
+ \tilde g=g+h,\qquad h=\tfrac12(d\sigma\otimes\beta+\beta\otimes d\sigma) .
+\]
+On two vectors tangent to a shell \(h\) vanishes, because \(d\sigma\) does. It is quadratic in \(Y\), so near \(P\) the metric \(\tilde g\) is Lorentzian, and at \(P\) it
+has the same value and first derivatives as \(g\). In normal coordinates \(g(Y,\cdot)=d\sigma\), and \(d\sigma(Y)=2\sigma\) vanishes on the cone. So for both metrics
+\(Y\) is null there and orthogonal to the cone. This makes the cone a null surface with the same rays. At \(P\) the Ricci tensors
+differ only by the second derivatives of \(h\), and \(h_{ab}=\frac12(\eta_{ac}A_{bd}+\eta_{bc}A_{ad})Y^cY^d\) gives
+\[
+ \tfrac12(\partial^c\partial_ah_{cb}+\partial^c\partial_bh_{ca}-\partial^c\partial_ch_{ab}-\partial_a\partial_b\operatorname{tr}h)
+ =\tfrac12\bigl(2\,(3A+\tfrac12\eta\operatorname{tr}A)-2A-2A\bigr)_{ab}=\bigl(A+\tfrac12\eta\operatorname{tr}A\bigr)_{ab} .
+\]
+The scalar curvature changes by \(3\operatorname{tr}A\), so the Einstein tensor changes by \(A-\eta\operatorname{tr}A\). This is \(Q\), since
+\(\operatorname{tr}A=-\frac13\operatorname{tr}Q\).
+
+(b) The area is Lemma~\ref{lem:small-ball} for both metrics. For the clock let \(k=u+e\) be the tangent at \(P\) of the ray in the direction \(e\), with parameter
+\(\lambda\). The separation \(J\) of neighbouring rays starts with \(J=u\), \(J'=0\), and \(J''=-R(J,k)k\). Hence
+\(-g(J,J)=1+\lambda^2g(R(u,e)e,u)+O(\lambda^3)\). The beam has \(r=\lambda+O(\lambda^3)\). Holding \(r\) fixed adds a multiple \(O(r^3)\) of \(k\) to \(J\), which
+changes \(g(J,J)\) by \(O(r^3)\). The mean over \(e\) gives
+\begin{equation}
+ \overline{\mathcal N^2}=1+\tfrac{r^2}3R_{ab}u^au^b+O(r^3) ,
+ \label{eq:clock-ricci}
+\end{equation}
+which for de Sitter space is the rate \eqref{eq:clock-rate}. By (a) the Ricci tensor changes by \(Q-\frac12\eta\operatorname{tr}Q\), and \(\eta_{ab}u^au^b=-1\). Ten readings
+determine a symmetric matrix by the proof of Theorem~\ref{thm:regional-einstein-bound}. If the ten areas show no change, \(Q=0\). If the ten
+clocks show none, \(Q=\frac12\eta\operatorname{tr}Q\). Its trace is \(\operatorname{tr}Q=2\operatorname{tr}Q\), so \(\operatorname{tr}Q=0\) and again \(Q=0\).
+\end{proof}
 
 %======================================================================
 \section{What observers around a source read}
@@ -1264,10 +1333,8 @@ Observers on the screen would see three directions around themselves, a horizon,
 fall.
 
 The theorems about gravity are complete, and their inputs are readings. These readings are taken on one row of cells, with the ruler, the
-clock and the rate \(\eta\) that the observers agreed on, and this leaves a freedom. The angular readings fit a whole family of
-four-dimensional metrics. One of them is the undisturbed space in other coordinates, and another obeys Einstein's equation.
-Readings at rest are not enough either: two sources of the same strength at rest can press differently in different directions, and
-only observers in motion tell them apart.
+clock and the rate \(\eta\) that the observers agreed on. By Proposition~\ref{prop:angles-open} more angles would not settle what this leaves open,
+while an area or a clock would, in ten states of motion.
 
 One link remains. One area survey and one independent clock have to read the same events as the counter of the source, in ten
 frames. \tagOpen\ Until then the shrinking of the ball is a property of the observers' calibrated statistical geometry.
@@ -1301,8 +1368,8 @@ The stock as area (Proposition~\ref{prop:full-surface})&\tagLean\ \tagPrepared&\
 Entropy for area (Theorems~\ref{thm:record-stationarity}, \ref{thm:record-area-response})&\tagLean&\leanref{ObserverPatchHolography/EinsteinBranch/StationarityReadout}{saturated\_ceiling\_on\_fixed\_volume\_path}, \leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{two\_stock\_area\_interval}\\
 Same volume, less area (Proposition~\ref{prop:fisher-contraction})&\tagProved\ \tagPrepared&\lawref{research/holography/common/settled/sky/balls.json}{three balls}, \lawref{research/holography/common/settled/scopes/HELD.md}{forecast and survey}\\
 Ten balls (Theorem~\ref{thm:regional-einstein-bound}, Corollary~\ref{thm:record-einstein-limit})&\tagLean\ \tagPrepared&\leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{small\_ball\_tensor\_bound}, \leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{tensor\_tendsto\_zero}, \lawref{research/holography/common/settled/skyboost/README.md}{ten settings}, \lawref{research/holography/common/settled/scopes/Window.lean}{\texttt{usable}, \texttt{bound}}\\
+Angles are not enough (Proposition~\ref{prop:angles-open})&\tagProved&\lawref{research/holography/common/settled/raytensor/matter/SHELLS.md}{shells and their symbolic check}, \lawref{research/holography/common/settled/raytensor/matter/POLE.md}{clock and area at one event}\\
 Around a source (Theorem~\ref{thm:source-ball}, Propositions~\ref{thm:record-newton-attraction}, \ref{prop:clock-echo-bearing})&\tagProved\ \tagPrepared&\lawref{research/holography/common/settled/survival/README.md}{area from lengths}, \lawref{research/holography/common/settled/survival/JOIN.md}{comparison with the journal}\\
-What the angular readings leave free (Section~\ref{sec:end})&\tagProved&\lawref{research/holography/common/settled/raytensor/COMPLETION.md}{family of metrics}\\
 \end{longtable}
 \end{center}
 
@@ -1310,6 +1377,8 @@ The command \texttt{python3 -m model -{}-full} in the repository replays the law
 its counts, the program that produced them and a test.
 
 \begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
 
 \bibitem{ophConsensus}
 B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko, and J.~Hill,
@@ -1325,11 +1394,6 @@ B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
 B.~M\"uller, A.~Osika, K.~Xue, B.~Cassie, B.~de La Fourni\`ere, and D.~A.~Friedman,
 \emph{Twelve-Port Icosahedral Carriers and Native Seam Repair: The Carrier Layer of Observer Patch Holography}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/screen_microphysics_and_observer_synchronization.pdf}.
-
-\bibitem{ophFlagship}
-B.~M\"uller et al.,
-\emph{From Observer Consensus to Standard Physics}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/flagship/from_observer_consensus_to_standard_physics.pdf}.
 
 \bibitem{Stein1993}
 E.~M.~Stein,
