@@ -4,7 +4,7 @@ Bob's kitchen table is oak, scratched, and a hundred and twelve centimeters alon
 
 Alice, coming in behind him, turns on the light and sees the whole thing at once.
 
-Two accounts of the table. The physical signals behind them have nothing in common. Alice receives photons, scattered off the oak in a band of wavelengths a few hundred nanometers wide, focused onto a patch of light-sensitive cells at the back of each eye. Bob receives mechanical deformation of the skin of his palm, transduced by pressure receptors that would not respond to a laser shone directly at them. No signal either of them receives is available to the other. The two channels do not overlap anywhere in the physics.
+Two accounts of the table. The physical signals behind them have nothing in common. Alice receives light, scattered off the oak in a band of wavelengths a few hundred nanometers wide, focused onto a patch of light-sensitive cells at the back of each eye. Bob receives mechanical deformation of the skin of his palm, transduced by pressure receptors that would not respond to a laser shone directly at them. No signal either of them receives is available to the other. The two channels do not overlap anywhere in the physics.
 
 They agree about the table instantly and without discussion. Neither of them experiences the agreement as an achievement.
 
@@ -83,9 +83,9 @@ That is an invariant, in your hand, on a scrap of paper. Something the moves lea
 
 Look again at the three conditions.
 
-Chapter four asked what has to hold between two record-keepers before they can be said to share a world. It came back with conditions on the translations between their records. A translation had to be computable from inside, using only what the observer holds. It had to be undoable, so that going from Alice's account to Bob's and back returns Alice's account. Translations had to chain, so that a route through a third party gives the same answer as the direct one. And every closed loop of them had to come back where it started.
+Chapter four asked what has to hold between two record-keepers before they can be said to share a world. It came back with conditions on the translations between their records. A translation had to be computable from inside, using only what the observer holds. It had to be undoable, so that going from Alice's account to Bob's and back returns Alice's account. Translations had to chain, so that one translation followed by another is a translation too. And each party could rename what it holds without changing any comparison.
 
-Those are the conditions on the paper square. Undoable is the inverse. Chaining is closure. Coming back where you started is the do-nothing move sitting at the end of every loop.
+Those are the conditions on the paper square. Undoable is the inverse. Chaining is closure. Translating a party's account into its own terms, which changes nothing, is the do-nothing move.
 
 The overlap rule of chapter four and the symmetry of a square are one thing seen from two directions. The translations between observers form a group, in the way the moves of a square do. The question "what do Alice and Bob agree about" is the question "what does that group leave alone".
 
@@ -117,7 +117,7 @@ A physicist in Vienna measures how fast a ball falls. A physicist on the Interna
 
 Do it again a hundred and fifty kilometers to the west. Same law. Do it in the Cretaceous: same law, and a version of this can actually be checked, because light arriving from a quasar eleven billion years old carries the spectral fingerprint of hydrogen behaving exactly as hydrogen behaves in a lamp in a basement in Vienna.
 
-The laws do not depend on where you are. They do not depend on when you are. Those are two symmetries. Shifting everything sideways in space leaves the laws alone, and shifting everything along in time leaves the laws alone. Galileo's cabin is a third change of the same kind: put the whole laboratory into smooth motion and the laws do not notice that either, which is why the flies stayed where they were.
+The laws do not depend on where you are. They do not depend on when you are. Those are two symmetries. Shifting everything sideways in space leaves the laws alone, and shifting everything along in time leaves the laws alone. Galileo's cabin is a third change of the same kind: put the whole laboratory into smooth motion and the laws do not notice that either, which is why the flies stayed where they were. In the account of this book that third one holds above the scale of a single cell of the machine, and chapter seventeen says what a cell would show.
 
 Strip them out and watch what happens to the idea of an experiment. If the law of falling depended on where you stood, a result obtained in Vienna would say nothing about a ball in Graz, and the Graz result would say nothing about the next street. If it depended on when, a measurement made on Tuesday would say nothing about Wednesday, which is to say it would say nothing at all, because a measurement is finished before anybody can use it. Repeating an experiment would be pointless. The word "law" would have no work to do.
 

@@ -4,7 +4,7 @@ In 1883 a science teacher at the state normal school in Whitewater, Wisconsin, s
 
 The thing he built is on your wall. It has a sensor, a number you set, and a switch. It does one thing forever: it looks at what the temperature is, looks at what you asked for, and if those two disagree it does something about it.
 
-Chapter two ended by discovering that consistency is a property of descriptions, and that descriptions have to be held by something. The obvious next move is to reach for a person. It is the wrong move, because reaching for a person means assuming a brain, a body, a planet, several billion years of chemistry and a spacetime for all of it to happen in, which is every assumption chapter one deleted arriving back through the side door.
+Chapter two found that consistency is a property of descriptions, and that descriptions have to be held by something. The obvious next move is to reach for a person. It is the wrong move, because reaching for a person means assuming a brain, a body, a planet, several billion years of chemistry and a spacetime for all of it to happen in, which is every assumption chapter one deleted arriving back through the side door.
 
 The right move is to ask what the job actually requires, and then find the cheapest object in the universe that can do it. The answer is the thermostat on the wall. Nothing has to be added to it.
 
@@ -102,7 +102,7 @@ A theory that starts with a spacetime can explain how its geometry changes and w
 
 OPH moves the line all the way over. Consider the sentence: *these two records agree*. It relates two bounded record-keepers without giving either of them a coordinate or a distance, and sentences of that kind are the only ones the theory starts with. The patch architecture makes such comparisons precise through its states, ports and repair laws.
 
-Everything else is built out of that sentence. A distance turns out to be how long a disturbance takes to be answered, a duration is an observer's own count of the records it writes, and curvature is what the geometry has to do so that every small region stays settled. The chapters that follow build each of them out of records, their relations and their dynamics.
+Everything else is built out of that sentence. A distance turns out to be how long a disturbance takes to be answered, a duration is an observer's own count of the records it writes, and curvature is how a reconstructed ball gives way when entropy comes in, because everything inside it has to fit on its surface. The chapters that follow build each of them out of records, their relations and their dynamics.
 
 ## The bill
 

@@ -82,13 +82,31 @@ Here x is whatever is being solved for and f is the operation applied to it. On 
 
 Chapter eleven's three verdicts apply here as well. A description can fit no world, one, or several. Closure asks for the case where realizing the structure's own description gives back that same structure, with every observation and intervention inside it preserved.
 
-A finite log does not pin down the whole network that produced it. The recorded repairs and reads of a finite run can leave connections of the network unused. Two unused pairs can be reconnected so that every recorded operation survives while the complete network changes shape, and then no renaming carries one network into the other. Their local states, ports, readback and protected records support the same observed history. A self-reading world reads more than one log, and closure asks that everything the structure records, across the whole of its history, fixes the structure.
-
 The requirement constrains a world and its self-description together. A finite observer inside it keeps a useful partial account without recovering the whole architecture, and every observer does.
 
 Nothing outside supplies the description. Asking what switched the universe on assumes an outside to switch it on from. The demand made of this object is the demand that there is no outside. Anybody asking has to supply the outside themselves. Every outside anybody has supplied has needed one of its own.
 
-Chapter twenty-nine gives two examples of what observers can do with a self-description. The grain of a cell and the fine-structure constant are tied by one equation, so the measured coupling fixes the grain. The cosmological sphere, on this book's hypothesis, is the level-202 screen, the one level that distance and clock records admit, and its cell count and calibrated area fix the vacuum term.
+Nor does the inside need a first content that says something. Chapter two let the screen start uniformly random: every cell draws one of its seven labels with equal chance, so no label tells anything about another, and a screen like that says nothing. Repair runs until nothing is left to repair or add, and whatever the settled screen holds, the repairs made.
+
+Chapter twenty-nine gives two examples of what observers can do with a self-description. The grain of a cell and the fine-structure constant are tied by one demand, that one cell read as an area and as a coupling give one answer. With a declared chain of steps for the inside reading the demand leaves one grain, two declared chains give two, and the coupling taken from the laboratory fixes the grain until a measurement on the law's own records says which chain is right. The cosmological sphere, on this book's hypothesis, is the level-202 screen, the one level that distance and clock records admit, and its cell count and calibrated area fix the vacuum term.
+
+## The loop closes
+
+A demand can be written down that nothing meets. So it needs a solution in hand, and the reciprocal seam law supplies one.
+
+Write the whole account of a sphere as one short text: the number of splits, the rule, and a key. In the runs the key has 64 bits, and every first reading, every contact with its turn and every coin is computed from the key and the address of the cell or contact it belongs to. Run the account and it produces a history: for every cell its contacts in their order, its readings, its coins and its journal. The [flagship paper](https://github.com/FloatingPragma/observer-patch-holography/blob/main/flagship/from_observer_consensus_to_standard_physics.pdf) proves three facts about it in one proposition, "The loop closes".
+
+The premises cannot contradict each other, because something satisfies them. The rule is a finite program. It has run on the complete spheres of levels 1, 2, 3, 4, 8 and 10 and on a cut of the level-202 sphere, and its premises have been checked on those runs one by one. A machine that obeyed two contradictory rules would have to do two things at once.
+
+One account gives one history, because chapter ten proved that every order of work ends with the same loads, charges, seam readings and journals.
+
+And $T(U) = U$ holds exactly when the observers inside recover an account that gives the same history. Two accounts give the same history exactly when they give the same cells, the same first readings, the same contacts with the same turn at every cell, and the same coin wherever one was tossed. Recover the account itself, and the equation holds.
+
+A book is fixed by its first page, the rule of its language and the coins that fell while it was written. Whoever finds all three in the finished book can have it written again, and not a letter will differ. Whoever finds only the rule gets another book in the same language. Builders who found the reciprocal seam law and drew a different key would start another history with the same laws, and everything this book says about laws holds for every key.
+
+Can the key be found from inside? It can at least be recognized. If its draws behave like independent chances, then among all the keys of 64 bits the expected number of wrong ones that also fit the first readings of a hundred cells is below one in a million. A journal holds more than one might think. A finished journal holds the first reading of every cell that a chain of contacts joins to its observer, which is proved and checked in Lean, and on the complete spheres of levels 1 to 4 observer 0 ends with 80, 317, 1,278 and 5,113 of the 80, 320, 1,280 and 5,120 cells. Anonymous words about who sits next to whom, with no names in them, fix the whole network of contacts once they tell the cells apart, also checked in Lean, and on the recorded cut words reaching nine contacts deep tell apart all 152,773,440 cells that the seven journals share. A journal has limits as well. It holds no coins, no later loads, no charges and no seam readings: the two cells of each contact keep those, and a builder has to ask there. Cells that no chain of contacts reaches stay unknown.
+
+That observers of layer 2 arise on a sphere of this size and recover the account is the hypothesis, and none of the three facts needs it.
 
 ## Three orders
 
@@ -104,7 +122,7 @@ Set the three side by side. First they work out the architecture, later they bui
 
 ## A thousand machines and one machine
 
-Run the network on one computer. One process, one memory, one loop that picks a seam, checks it, repairs it if the two sides disagree, and goes round again. It ends where chapter ten said it ends. The endpoint does not depend on which seam it picked first: on the reciprocal seam law every order of reading gives the same journals, and every order of service that respects the sealed priority gives the same stocks.
+Run the network on one computer. One process, one memory, one loop that picks a seam, checks it, repairs it if the two sides disagree, and goes round again. It ends where chapter ten said it ends. The endpoint does not depend on which seam it picked first: on the reciprocal seam law every order of reading gives the same journals, and every order of service that respects the sealed priority gives the same loads, charges and seam readings.
 
 Then run the same network across a thousand computers, which is what anybody does in practice with a sphere of twenty million cells. Cut the patches into a thousand pieces, one per machine. Each machine holds its own patches plus a copy of the seam data along its border, refreshed by messages that arrive late and out of order. Machines take checkpoints. One dies and restarts from its last checkpoint, replaying updates it had applied before it fell over. A supervisor notices another machine falling behind and re-cuts the entire partition to move work off it.
 
