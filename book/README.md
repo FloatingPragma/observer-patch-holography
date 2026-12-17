@@ -40,15 +40,20 @@ to the renderer. Straight quotes, American spelling. Bold marks a key term at fi
 and is not used for emphasis. There are no em-dashes anywhere, by rule.
 
 
-## Interpretation and source scope
+## Where the claims come from
 
-The book follows the proposed observer history described in its front matter. The executable model runs [the reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md). Each triangular cell of a fixed spherical screen holds one observer with twelve ports and three gateways. A strict seam repair turns a double beside a vacancy into two paired single loads and shifts the seam's electric flux by the charge that crossed. Each observer renews a journal from its neighbors' previous versions until a comparison adds nothing. Chapter 10 follows one repair and one journal on an 80-cell sphere, a complete level-10 sphere and seven receivers of the level-202 sphere. Chapters 15 to 17 show how an observer reconstructs a three-dimensional ball from the records on its patch of the screen, and later chapters report what those observers measure about causal order and range, clocks, gravity, gauge currents, charges and the horizon, beside the theorems each measurement tests. The [Collider](https://ldc.floatingpragma.ai/v5/?mode=world) shows the archived records and the reconstructed world. Its ports, seams and cells are the hardware of a computation and no space, and a test compares what its observers record with what we record. The papers distinguish its theorems, its computed records and the parts that its makers supply. Independent repair and clock examples retain their own source assumptions. Statements about experience and ethics rest on further steps named in the last chapters.
+The book tells the story of one law, [the reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md).
+Chapter 10 follows one repair and one journal on a sphere of 80 cells. Chapters 15 to 17 show how an
+observer turns the records on its patch of the surface into a ball of space, and the later chapters
+report what such observers measure about order, range, clocks, gravity, charges and the horizon. The
+[Collider](https://ldc.floatingpragma.ai/v5/?mode=world) shows the same records as a world to look at.
 
-The shared criteria state what the correct law must do. Each candidate has a scorecard, and the observables register lists what the project reproduces. Physical spectra, a common continuum and the regional entropy and stress estimates required for Einstein dynamics need their own source attachment. [Shared criteria](../model/evaluation/SCORECARD.md) · [Candidate scorecards](../model/candidate_laws/CANDIDATE.md) · [Observables register](../docs/registers/OBSERVABLES.json)
+The papers keep apart what is proved, what is computed and what its makers supply. The law's
+[scorecard](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) lists which comparisons are still
+missing, and the [observables register](../docs/registers/OBSERVABLES.json) lists what the project
+reproduces. Statements about experience and ethics rest on further steps named in the last chapters.
 
-[Chapter 29](30-chapter-29.md#counting-the-sphere-from-inside) explains the
-pinned level-202 screen, the band of astronomical distances and stellar ages
-that admits only that level, and which calibrations enter its age and vacuum
-predictions.
+[Chapter 29](30-chapter-29.md#counting-the-sphere-from-inside) explains why the sphere has 202 splits:
+the band of galaxy distances and stellar ages that admits only that level, and what is measured first.
 
-[Appendix D](46-appendix-d.md) explains reproduction and the scope of the checks.
+[Appendix D](46-appendix-d.md) explains how to repeat the checks.
