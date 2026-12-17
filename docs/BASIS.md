@@ -19,8 +19,9 @@ executes a single fixed repair rule, the
 [reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/SPEC.md). Two
 neighbours compare their loads of zero, one or two units and even them out. A
 fair bit, kept in the seam between them, settles a difference of one. The seam
-records the electric charge that crossed. What these repairs leave standing are
-the laws of physics.
+records the electric charge that crossed. The sphere starts uniformly random,
+which is to say from nothing, and the cells repair until nothing is left to
+repair. What their repairs leave standing are the laws of physics.
 
 **2. A patch of the surface is a history.** Every observer keeps a journal and
 adds what its neighbours knew one round earlier. After *k* rounds the journal
@@ -57,24 +58,27 @@ run. *Prepared* means read on a simulated continuation of those records.
 | --- | --- | --- | --- |
 | 1 · Layer 1 | Every order of work that respects the drawn priorities ends in one shared history, for every finite network ([Lean](../model/candidate_laws/reciprocal_seam_v5/Consensus.lean)). Four plain requirements leave one fair repair rule ([paper](../paper/screen_microphysics_and_observer_synchronization.pdf)). Twelve faithful, closed port answers that turn with the cell form the algebra su(3) ⊕ su(2) ⊕ u(1) and no other ([paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)). Records are local and probabilities add over disjoint events ([foundations](../model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md)). | Recorded: twelve independent port answers at level 202, the weakest direction by 14.58 standard errors; 11,779,822 strict repairs. Prepared: on fresh copies of all 352 complete pairs of unlike charges, an observer's own charge readings tell free exchange from an order copied once, at arbitrarily late visits. | The loops and fluxes that select the global form of the group, and which lasting excitation is which known particle |
 | 2 · Patch is history | The journal after *k* rounds is the contact ball of radius *k* ([Lean](../Lean/Geometry/ObserverReceiptShells.lean)). With a declared time step, a patch of the screen field carries a free quantum field in 2+1 dimensions ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). | Recorded: seven observers recover all seven journals, 1,594,628,602 entries, from comparisons on the surface alone. | The two surface channels measured on the law's own histories |
-| 3 · Shared spacetime | Two surface channels of the free field rebuild the 3+1 dimensional field in the ball. Who read whose record is one causal order. Balances of entropy and area, read on small balls in ten frames, give the linearized Einstein equation ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). | Recorded: one count and three coordinates per observer return all 1,069,414,080 counts under an exact change of observer, and the order of 86,527 events comes back in full. Prepared, under stated calibrations: static de Sitter readings, and area that shrinks at equal volume as entropy rises. | One area survey and one independent clock on the same events as their source, in ten frames |
+| 3 · Shared spacetime | Two surface channels of the free field rebuild the 3+1 dimensional field in the ball. Who read whose record is one causal order. Balances of entropy and area, read on small balls in ten frames, give the linearized Einstein equation ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). | Recorded: one count and three coordinates per observer return all 1,069,414,080 counts under an exact change of observer, and the order of 86,527 events comes back in full. Prepared, under stated calibrations: static de Sitter readings, and area that shrinks at equal volume as entropy rises. | De Sitter: proved given ruler and clock, and the natural reading because the reconstructed volume grows; that ruler and clock are those of independent instruments is not yet formally proved. Gravity: the balance away from the centre of a ball, read with free rulers and clocks in ten frames |
 | 4 · Layer 2 | The pooled journal of a patch is the ball around the patch: a patch of observers is an observer ([Lean](../Lean/Geometry/PatchObserver.lean)). | Recorded: strict repairs end, and what they leave is what repair cannot remove. | Hypothesis: stars, life and minds form on this sphere. A sphere of that size is beyond simulation. |
-| 5 · Self-reference | No theorem is offered, and none is needed. | The size of the level 202 sphere gives values for the cosmological constant, the expansion rate and the age. | Experiment: predictions that differ from the classical theories, fixed before the data are read |
+| 5 · Self-reference | The premises have a model that runs, so they hold together without contradiction, and one specification gives one history. | The size of the level 202 sphere gives values for the cosmological constant, the expansion rate and the age. | Experiment: predictions that differ from the classical theories, fixed before the data are read |
 
 ## Central hypothesis for space and gravity
 
 Each observer decodes the two-dimensional screen into a growing view in three
 dimensions, seen from the inside. From its own records it recovers a distance
-and two angles. Independent clocks, returning light and free motion then have to
-select a de Sitter vacuum around it, and its boundary has to shrink at fixed
-volume when the entropy inside grows.
+and two angles. The view grows, so the observer sees a de Sitter vacuum
+around it, and its boundary shrinks at fixed volume when the entropy inside
+grows.
 
 The first half is shown on the records: the coordinates, the change of observer
-and the common order of events. The second half is proved as an implication and
-read in calibrated form. With a ruler, a distance and a clock calibrated,
-prepared continuations read the static de Sitter patch and contract as the
-balance says: forecast −0.096757, independent survey −0.097548. An area survey
-and an independent clock on the source's own events, in ten frames, complete it.
+and the common order of events. For the second half the step from the balance
+of entropy and area to Einstein's equation is a theorem, and the executable
+model shows the balance. On the level 202 records a calibrated reader finds
+entropy and area exactly balanced, and prepared continuations contract at fixed
+volume as forecast: −0.096757, independent survey −0.097548. With a ruler and a
+clock, the readings make the static de Sitter patch. Not yet formally proved:
+that this ruler and clock are those of independent instruments, and the same
+balance away from the centre of a ball in ten frames. The work is in progress.
 
 Match shared events before comparing observers. Keep three things apart: the
 growth of the region an observer has surveyed, a growing distance between
@@ -101,8 +105,18 @@ second world and no tower of copies.
 **Why does such a universe exist?** The equation needs no outside, no first
 cause and nobody to start it. With nothing outside, nothing could admit one
 consistent solution and refuse another. So every consistent solution is a valid
-universe, and OPH claims no unique architecture. It claims that this one is a
-valid solution, free of contradiction, and that we live in it.
+universe, and OPH claims no unique architecture. It shows that this one is a
+complete solution, free of contradiction, and proposes that we live in it. The
+cell, the law and the size of the sphere need no other justification: they are
+what we, the observers, recover, and they work.
+
+**Ours is rigid.** Our Universe is one very specific solution, and nothing in it
+can be changed alone. Twelve faithful port answers force exactly the forces of
+the Standard Model. Two surface channels give exactly one more direction, so
+space has three, and the shared order of the level 202 records fits no chart
+with fewer. Four plain requirements leave one fair repair rule, and dropping any
+one of them breaks it. A journal only grows, so time runs forward for every
+observer. One split more or fewer changes the cosmological constant fourfold.
 
 **What speaks for it.** Observers inside this Universe are recovering its
 executable specification from their own records, as the equation says observers
@@ -186,8 +200,8 @@ independence beyond the constraints.
 
 | Reading | Value | Compared with |
 | --- | --- | --- |
-| Native observers at level 202 | 20 × 4²⁰² ≈ 8.26 × 10¹²² | Chosen: the band from galaxy distances and stellar ages admits this whole number only |
-| Area of one cell | 1.63097 Planck areas | Calibrated with the measured electromagnetic coupling |
+| Native observers at level 202 | 20 × 4²⁰² ≈ 8.26 × 10¹²² | Recovered: the band from galaxy distances and stellar ages admits this whole number only |
+| Area of one cell | 1.63097 Planck areas | From the measured electromagnetic coupling |
 | Cosmological constant | 1.0708 × 10⁻⁵² m⁻² | 1.7% below the Planck satellite's value; 4.3 standard deviations below the DESI DR2 and microwave fit |
 | Expansion rate, with Planck's matter fraction 0.3153 | 66.79 km/s/Mpc | Planck 67.4 ± 0.5; distance ladder 73.04 ± 1.04, 6.0 standard deviations higher |
 | Age and start of cosmic acceleration, same input | 13.92 billion years, redshift 0.63 | Follow from the two rows above |

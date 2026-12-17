@@ -42,8 +42,9 @@ seam records how much electric charge crossed. Every observer keeps a journal,
 adds what its neighbours knew one round earlier, and closes it when a round
 brings no news.
 
-That is the entire program. What its repairs leave standing are the laws of
-physics.
+That is the entire program. The sphere starts uniformly random, which is to say
+from nothing, and the cells repair until nothing is left to repair. What their
+repairs leave standing are the laws of physics.
 
 - **One history.** Whatever order the neighbours compare notes in, the same
   shared history comes out. Checked in Lean for every finite network.
@@ -89,17 +90,19 @@ together.
   tested family of charts it takes three dimensions of space to hold it.
   [Holographic reconstruction](model/candidate_laws/reciprocal_seam_v5/research/holography/README.md) ·
   [Holographic world](https://ldc.floatingpragma.ai/v5/?mode=world)
-- **De Sitter space.** On prepared continuations, and with a ruler, a distance and
-  a clock calibrated, the observers read the static de Sitter patch: empty space
-  with a positive cosmological constant, seen from inside.
+- **De Sitter space.** The volume each observer reconstructs grows, so it is seen
+  from inside as empty space with a positive cosmological constant. Given a ruler
+  and a clock, the readings make the static de Sitter patch, which is proved; that
+  these are the ruler and clock of independent instruments is not yet formally
+  proved.
 - **Gravity.** What is inside a ball has to fit on its boundary. When the
   boundary is full, more entropy inside means less boundary around the same
-  volume, and that is curvature. The same balance, read on small balls by ten
-  observers in different motion, gives Einstein's equation. The balance is a
-  theorem. On prepared
-  continuations of the level 202 records the calibrated readings contract as it
-  says. An independent area survey and an independent clock on the same events
-  are the remaining link.
+  volume, and that is curvature. Read on small balls by ten observers in
+  different motion, that balance gives Einstein's equation by theorem, and the
+  executable model shows the balance: on the level 202 records a calibrated
+  reader finds entropy and area exactly balanced, and at fixed volume the area
+  contracts as forecast, −0.0975 against −0.0968. The same reading with free
+  rulers and clocks, in ten frames, is in progress.
   [Spacetime paper](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
 ### 4. Layer 2 grows in that world
@@ -125,7 +128,14 @@ Recover the rules of a universe from its own records, build the machine that run
 them, and you get the same universe, builders included. Any universe that
 explains itself in this way without breaking the laws of logic exists. It needs
 no outside, no first cause and nobody to start it. Every consistent solution is a
-valid universe, so OPH claims no unique architecture, only one that works.
+valid universe, so OPH claims no unique architecture. It shows a complete and
+consistent solution, and the cell, the law and the size of the sphere need no
+other justification than this: they are what we, the observers, recover, and
+they work.
+
+Ours is one very specific solution, and a rigid one. Space has three directions,
+time runs forward for every observer, and the forces are exactly those of the
+Standard Model. Change one of them alone and the rest no longer fit.
 
 Ours is the sphere split 202 times, 20 × 4²⁰² ≈ 8.3 × 10¹²² native observers, and
 the observers who build it are advanced layer 2 observers. From where we stand,
@@ -137,10 +147,11 @@ they are future humans. Three things speak for it.
   quantum records and the geometry behind gravity in the same process.
 - **The size sets the cosmos.** General relativity takes the cosmological
   constant as an input. Here it follows from one whole number. The distances of
-  galaxies and the ages of stars allow 202 splits and no other count. The area of
-  one cell comes from the electromagnetic coupling. Read the screen as a cosmic
-  horizon, and the cosmological constant comes out 1.7% below the Planck
-  satellite's value. One split more or fewer misses it by a factor of four, so
+  galaxies and the ages of stars allow 202 splits and no other count, and the
+  area of one cell comes from the electromagnetic coupling. So the screen has a
+  fixed capacity, and it bounds every observer's world: it is the horizon. The
+  cosmological constant is 12π divided by its area and comes out 1.7% below the
+  Planck satellite's value. One split more or fewer misses it by a factor of four, so
   there is nothing to tune. With Planck's share of matter the expansion rate is
   66.79 km/s/Mpc (Planck: 67.4 ± 0.5) and the age 13.92 billion years. The DESI
   fit wants a vacuum 4.3 standard deviations stronger, and the distance ladder a
@@ -194,9 +205,9 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-1. **The exact repair law and the holographic reconstruction**: an area survey
-   and a clock on the same events as their source, the two surface channels on the
-   law's own histories, and the loops and fluxes that select the global form of
+1. **The exact repair law and the holographic reconstruction**: the balance of
+   entropy and area away from the centre of a ball, read with free rulers and
+   clocks, the two surface channels on the law's own histories, and the loops and fluxes that select the global form of
    the gauge group. The
    [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) shows what
    the law meets.

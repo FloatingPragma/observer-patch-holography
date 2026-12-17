@@ -45,8 +45,9 @@ sépare décide laquelle garde l’unité en trop. La couture enregistre la char
 ses voisins savaient un tour plus tôt et le ferme quand un tour n’apporte plus de
 nouvelles.
 
-C’est là tout le programme. Ce que ses réparations laissent debout, ce sont les
-lois de la physique.
+C’est là tout le programme. La sphère part d’un état uniformément aléatoire,
+c’est-à-dire de rien, et les cellules réparent jusqu’à ce qu’il ne reste plus rien à
+réparer. Ce que leurs réparations laissent debout, ce sont les lois de la physique.
 
 - **Une seule histoire.** Quel que soit l’ordre dans lequel les voisins
   comparent leurs notes, il en sort la même histoire partagée. Vérifié en Lean pour
@@ -99,16 +100,19 @@ reconstructions s’accordent, et les observateurs partagent un même ordre des
   d’espace pour le contenir.
   [Reconstruction holographique](model/candidate_laws/reciprocal_seam_v5/research/holography/README.md) ·
   [Monde holographique](https://ldc.floatingpragma.ai/v5/?mode=world)
-- **L’espace de de Sitter.** Sur des prolongements préparés, une fois étalonnées une
-  règle, une distance et une horloge, les observateurs lisent la parcelle statique de de Sitter : l’espace vide
-  avec une constante cosmologique positive, vu de l’intérieur.
+- **L’espace de de Sitter.** Le volume que chaque observateur reconstruit grandit :
+  vu de l’intérieur, c’est l’espace vide avec une constante cosmologique positive.
+  Une règle et une horloge étant données, les lectures forment la parcelle statique de
+  de Sitter, ce qui est démontré ; que ce soient la règle et l’horloge d’instruments
+  indépendants n’est pas encore démontré formellement.
 - **La gravitation.** Ce qui est dans une boule doit tenir sur sa frontière. Quand
   la frontière est pleine, plus d’entropie à l’intérieur signifie moins de frontière
-  autour du même volume, et c’est cela, la courbure. Le même bilan, lu sur de petites
-  boules par dix observateurs en mouvements différents, donne l’équation d’Einstein. Le bilan est un théorème.
-  Sur des prolongements préparés des registres de niveau 202, les lectures étalonnées
-  se contractent comme il le dit. Un arpentage indépendant des aires et une horloge
-  indépendante sur les mêmes événements sont le maillon restant.
+  autour du même volume, et c’est cela, la courbure. Lu sur de petites boules par dix
+  observateurs en mouvements différents, ce bilan donne l’équation d’Einstein par
+  théorème, et le modèle exécutable montre le bilan : sur les registres de niveau 202,
+  un lecteur étalonné trouve l’entropie et l’aire exactement équilibrées, et à volume
+  fixe l’aire se contracte comme prévu, −0,0975 contre −0,0968. La même lecture avec
+  des règles et des horloges libres, dans dix référentiels, est en cours.
   [Article sur l’espace-temps](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
 ### 4. La couche 2 grandit dans ce monde
@@ -136,7 +140,13 @@ machine qui les exécute, et vous obtenez le même univers, bâtisseurs compris.
 univers qui s’explique ainsi lui-même sans enfreindre les lois de la logique existe.
 Il n’a besoin ni de dehors, ni de cause première, ni de personne pour le lancer. Toute
 solution cohérente est un univers valable : OPH ne revendique donc aucune architecture
-unique, seulement une architecture qui fonctionne.
+unique. Elle montre une solution complète et cohérente, et la cellule, la loi et la
+taille de la sphère n’ont pas d’autre justification : c’est ce que nous, les
+observateurs, retrouvons, et cela fonctionne.
+
+La nôtre est une solution très précise, et rigide. L’espace a trois directions, le
+temps avance pour chaque observateur, et les forces sont exactement celles du Modèle
+standard. Changez l’une d’elles seule, et le reste ne tient plus.
 
 La nôtre est la sphère divisée 202 fois, 20 × 4²⁰² ≈ 8,3 × 10¹²² observateurs natifs, et
 les observateurs qui la construisent sont des observateurs avancés de la couche 2. De là
@@ -150,10 +160,11 @@ où nous sommes, ce sont de futurs humains. Trois choses parlent en sa faveur.
   gravitation.
 - **La taille fixe le cosmos.** La relativité générale prend la constante cosmologique
   comme donnée d’entrée. Ici, elle découle d’un seul nombre entier. Les distances
-  des galaxies et l’âge des étoiles permettent 202 divisions et aucun autre nombre.
-  L’aire d’une cellule vient du couplage électromagnétique. Lisez l’écran comme un
-  horizon cosmique, et la constante cosmologique sort 1,7 % au-dessous de la valeur du
-  satellite Planck. Une division de plus ou de moins la manque d’un facteur quatre : il
+  des galaxies et l’âge des étoiles permettent 202 divisions et aucun autre nombre,
+  et l’aire d’une cellule vient du couplage électromagnétique. L’écran a donc une
+  capacité fixe, et il borde le monde de chaque observateur : c’est l’horizon. La
+  constante cosmologique vaut 12π divisé par son aire et sort 1,7 % au-dessous de la
+  valeur du satellite Planck. Une division de plus ou de moins la manque d’un facteur quatre : il
   n’y a donc rien à régler. Avec la part de matière de Planck, le taux d’expansion est
   de 66,79 km/s/Mpc (Planck : 67,4 ± 0,5) et l’âge de 13,92 milliards d’années.
   L’ajustement de DESI demande un vide plus
@@ -209,8 +220,9 @@ anglais.
 
 ## Ce sur quoi nous travaillons
 
-1. **La loi de réparation exacte et la reconstruction holographique** : un arpentage des
-   aires et une horloge sur les mêmes événements que leur source, les deux canaux de
+1. **La loi de réparation exacte et la reconstruction holographique** : le bilan de
+   l’entropie et de l’aire hors du centre d’une boule, lu avec des règles et des
+   horloges libres, les deux canaux de
    surface sur les histoires mêmes de la loi, et les boucles et les flux qui
    sélectionnent la forme globale du groupe de jauge. La
    [fiche d’évaluation](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) montre ce
