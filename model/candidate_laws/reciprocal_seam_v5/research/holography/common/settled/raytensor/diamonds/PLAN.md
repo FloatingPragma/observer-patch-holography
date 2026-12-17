@@ -3,7 +3,7 @@
 **1 · Registration.** Use [World fork 204](../coincidence/README.md)
 and the [D returns](../returnpair/README.md) on the same enrollment.
 The Level 202 primary job is `20261216-v5-r13952-02`, seed 2026120202,
-shot 0, [manifest](../../../../../../../cloud/receipts/level202-r13952/manifest.json)
+shot 0, [manifest](../../../../../../cloud/receipts/level202-r13952/manifest.json)
 SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Add 1600534000 to D, B, A, C, X, Z, U, T, H, Y at
 782, 777, 730, 731, 728, 776, 729, 550, 556, 559.

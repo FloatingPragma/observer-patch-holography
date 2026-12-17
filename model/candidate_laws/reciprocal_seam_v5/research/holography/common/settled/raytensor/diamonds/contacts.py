@@ -57,12 +57,16 @@ def registered():
     return rates
 
 
-def collider(root):
-    p = subprocess.run(["node", str(HERE / "return.mjs"), str(root)], input=json.dumps(programs()),
+def run(root, request):
+    p = subprocess.run(["node", str(HERE / "return.mjs"), str(root)], input=json.dumps(request),
                        text=True, capture_output=True)
     if p.returncode:
         raise RuntimeError(p.stderr[-1000:])
-    tables = np.array(json.loads(p.stdout))
+    return json.loads(p.stdout)
+
+
+def collider(root):
+    tables = np.array(run(root, programs()))
     for rates in tables[:2]:
         np.testing.assert_allclose(rates, registered(), rtol=0, atol=1e-12)
     w = mixtures()

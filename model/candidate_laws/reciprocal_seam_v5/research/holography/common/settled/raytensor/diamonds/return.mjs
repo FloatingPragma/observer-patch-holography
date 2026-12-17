@@ -17,7 +17,7 @@ const release=source('v5-release.js',
   'ea17eda7da716e9a383d2326124a7a6cedfd5a34d06b367a7205f5b6bd11bc68');
 const {input,free}=await import(url(
   release.replace("'./v5-kernel.js'",JSON.stringify(url(kernel)))+'\nexport {input,free};\n'));
-const {edges,words,middle}=JSON.parse(readFileSync(0,'utf8'));
+const {edges,words,middle,clock}=JSON.parse(readFileSync(0,'utf8'));
 const weight=({z:[x,y]})=>x*x+y*y;
 
 function measure(label,background,initial,delta) {
@@ -38,7 +38,50 @@ function measure(label,background,initial,delta) {
   const starts=words.map(seq=>walk([odd(0),odd(1)],seq));
   return starts.map(v=>words.map(seq=>middle.map(m=>atD(walk(v,[...m,...seq.toReversed()])))));
 }
-console.log(JSON.stringify([
+function durations({delivery,plans,fields}) {
+  const tree=[...edges,[7,8],[8,9]];
+  const visit=(v,k)=>free(v,tree[k],k);
+  function layer(v,active) {
+    // The seven neutral-tree fields and the link to H stay fixed.
+    // Each call pays the full spectator price. Restore the excess
+    // copies of that phase in a disjoint bank of simultaneous turns.
+    assert.ok(active.every(k=>k<7));
+    for (const k of active) v=visit(v,k);
+    return v.map(t=>{
+      const a=(active.length-1)*t.fields.reduce((s,e)=>s+e*e,0)/108;
+      const [x,y]=t.z,c=Math.cos(a),s=Math.sin(a);
+      return {...t,z:[x*c-y*s,x*s+y*c]};
+    });
+  }
+  function launch(i,amplitude) {
+    const word=[0,0,0,0,0,0,0,0,1,4];
+    word[i]=4;
+    return input(word,fields,[amplitude,0]);
+  }
+  function atY(v) {return v.filter(t=>t.word[9]===1).reduce((s,t)=>s+weight(t),0);}
+  const first=visit([launch(0,1)],8);
+  const service=visit(first,0);
+  const response=visit(service,8);
+  const results={pulse:atY(first),zero:atY(visit(first,8)),first:atY(response),
+    yes:atY(response.filter(t=>t.word[0]===4)),
+    hit:service.filter(t=>t.word[0]===4).reduce((s,t)=>s+weight(t),0),
+    copied:atY(visit(service.map(t=>({...t,tape:[t.word[9]]})),8))};
+  for (const [name,plan] of Object.entries(plans)) {
+    results[name]=[];
+    for (const i of [0,2,4]) {
+      let v=[launch(i,Math.SQRT1_2),launch(i+1,i===4?Math.SQRT1_2:-Math.SQRT1_2)];
+      for (const k of delivery) v=visit(v,k);
+      v=visit(v,8);
+      for (const active of plan) v=layer(v,active);
+      v=visit(v,8);
+      assert.ok(Math.abs(v.reduce((s,t)=>s+weight(t),0)-1)<1e-10);
+      results[name].push(atY(v));
+    }
+  }
+  return results;
+}
+
+console.log(JSON.stringify(clock?durations(clock):[
   measure(4,0,[0,0,0,0,1,0,-1],0),
   measure(5,1,Array(7).fill(-2),4),
   measure(5,0,Array(7).fill(-2),3),

@@ -1,9 +1,10 @@
 """First common responses on fresh copies of the v5 fork 204 comparison."""
 
 import argparse
+from decimal import Decimal
 from hashlib import sha256
 import json
-from math import exp, log, log1p, sqrt
+from math import log, sqrt
 from pathlib import Path
 
 import numpy as np
@@ -24,7 +25,9 @@ def content(s2, services):
     """Mean opportunities per intensity. Integrate both legs of D's comparison."""
     q = 2.0**(-services)
     x = s2 * (1 - q)**2 / (4 * q)
-    return log1p(x) - x / (1 + x)
+    # Keep cancellation in the small aperture integral independent of libm.
+    u = Decimal(1) + Decimal(str(x))
+    return float(u.ln() - (u - 1)/u)
 
 
 def beta():
@@ -39,8 +42,22 @@ def reply(p, ref, local):
 
 
 def empty(rng, mu):
-    p = round(exp(-mu), 13)
+    p = float(round(Decimal(str(-mu)).exp(), 13))
     return int(rng.binomial(BATCH, p, size=N // BATCH).sum())
+
+
+class RetrySampler:
+    """Binomial thinning avoids platform-dependent gamma draws at large retry counts."""
+    def __init__(self, seed):
+        self.binomial = np.random.default_rng(seed).binomial
+
+    def negative_binomial(self, n, p, size=None):
+        left = np.broadcast_to(n, size).copy() if size else np.array(n, copy=True)
+        total = np.zeros_like(left)
+        while np.any(left):
+            left -= self.binomial(left, p)
+            total += left
+        return total
 
 
 def tests():
@@ -122,7 +139,7 @@ def run(root=None):
             bank.append(row)
     control = reader.source(settings[0], "sharp", contacts.POINTS[5], 1, central=True)
     literal_bank = literal(rng, control, float(widths[5]), ref)
-    held = reader.trial(np.random.default_rng(SEED+1), settings[0], "sharp",
+    held = reader.trial(RetrySampler(SEED+1), settings[0], "sharp",
                         contacts.POINTS[5], 1, ref, central=True)
     return dict(manifest=reference.SHA, seed=SEED, trials=N,
                 reference=sha256((reference.ROOT / "reference.json").read_bytes()).hexdigest(),

@@ -10,6 +10,8 @@
 
 **The field on the same opening.** [D's two-word return](returnpair/README.md) determines a de Sitter interval comparison on a calibrated statistical chart. An [independent waiting cost](returnpair/SCALAR.md) gives the dimension-four conformal scalar kernel at spacelike separation. [The section with zero Y mean](returnpair/DEPTH.md) predicts both signs of a displacement with supplied depth labels. The observer's ordered channels and a common physical clock are still to be identified.
 
+**An independent timing comparison.** [The first shared reply](diamonds/README.md) agrees with the angular and renewal clocks on the prepared comparisons. At the displaced rest setting it distinguishes the two rulers at unit gain. A [running charge clock](diamonds/DURATION.md) excludes a common conversion for a fair service and the proposed two-exposure report under the specified timing rules.
+
 ## How to read the follow-ups
 
 * **What would close gravity at one event?** [Paired entropy and proper area](matter/BALANCE.md) give a two-observer test within a [nonlinear scalar family](matter/NONLINEAR.md). [Different continuation rules](matter/POLE.md) agree at first order. [Light-cone clocks](cone/README.md), [an independent phase probe](clockpath/README.md) and [a three-link comparison](matter/FOCUS.md) distinguish different parts of the hypothesis.
