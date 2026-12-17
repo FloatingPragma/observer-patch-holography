@@ -15,52 +15,6 @@ The map \(n_r\) is a normal-form map, not a probability law. Any physical branch
 this firewall: it must declare the quotient-intrinsic source law or action before a normal form can
 be read as a selection or prediction claim.
 
-\paragraph{Observable algebras and reference states.}
-In the finite classical case the quotient observable algebra is
-\[
-\mathcal O_r=\ell^\infty(Q_r).
-\]
-In the finite quantum case the physical algebra is a declared quotient algebra
-\(\mathcal A^{\rm phys}_r\) with state
-\[
-\omega_r(A)=\operatorname{Tr}(\rho_r A).
-\]
-When the reference object is obtained from a finite lifted carrier, the load-bearing data are not
-an abstract groupoid cardinality alone.  They are a tracially pointed quotient
-\[
-\left(\mathcal A^{\rm phys}_{r,b},\tau^0_{r,b}\right),
-\qquad
-\mathcal A^{\rm phys}_{r,b}
-=
-z_{r,b}B(\widetilde{\mathcal H}_r)^{G_r}z_{r,b},
-\]
-where \(U_r:G_r\to U(\widetilde{\mathcal H}_r)\) is the compact gauge action and \(z_{r,b}\) is
-the central projection for the declared boundary or superselection sector.  The reference trace is
-\[
-\tau^0_{r,b}(A)
-=
-\frac{\operatorname{Tr}_{\widetilde{\mathcal H}_r}(A)}
-{\operatorname{Tr}_{\widetilde{\mathcal H}_r}(z_{r,b})}.
-\]
-If
-\[
-z_{r,b}\widetilde{\mathcal H}_r
-\cong
-\bigoplus_\alpha V_\alpha\otimes M_\alpha,
-\]
-with \(d_\alpha=\dim V_\alpha\) and \(m_\alpha=\dim M_\alpha\), then
-\[
-\mathcal A^{\rm phys}_{r,b}
-\cong
-\bigoplus_\alpha I_{V_\alpha}\otimes B(M_\alpha),
-\qquad
-p_{r,\alpha}
-=
-\frac{d_\alpha m_\alpha}{\sum_\beta d_\beta m_\beta}.
-\]
-These are the induced central-sector weights only after the carrier representation and boundary
-sector have been fixed.
-
 \paragraph{OPH quotient ensemble.}
 An OPH quotient ensemble is specified by a quotient-intrinsic base weight and action
 \[
@@ -82,12 +36,10 @@ law \(\mu_r^{\rm nf}=(n_r)_\#\nu_r\). These constructions agree only if
 \[
  \sum_{x:\,n_r(x)=q}\nu_r(x)=\mu_r(q)\qquad(q\in N_r)
 \]
-and \(\mu_r\) has no mass outside \(N_r\). For example, a retraction
-\(n(0)=0,n(1)=n(2)=1\) sends the uniform law on three states to weights
-\((1/3,2/3)\), whereas uniform counting on its two normal forms gives
-\((1/2,1/2)\). Uniform quotient counting, uniform representative counting
-pushed to the quotient, groupoid weights, and tracial central-sector weights
-are different physical claims, and a physical branch declares which one it uses.
+and \(\mu_r\) has no mass outside \(N_r\). Uniform quotient counting, uniform
+representative counting pushed to the quotient, groupoid weights and tracial
+central-sector weights are different physical claims, and a physical branch
+declares which one it uses.
 
 \paragraph{Normal-form projector non-selection.}
 For any retraction \(N:Q\to Q_{\rm nf}\) onto a subset \(Q_{\rm nf}\subseteq Q\), that is, any map
@@ -126,23 +78,11 @@ has the full-support solution, when the feasible full-support surface is nonempt
 \mu(q)=
 \frac{m(q)\exp[-\sum_a\theta_aF_a(q)]}{Z(\theta)}.
 \]
-Boundary optima obey the same formula after restricting to their support.  On a finite
-noncommutative quotient algebra with faithful reference state \(\sigma_r\),
-self-adjoint constraints and a feasible set containing a faithful state,
-\[
-\rho_r=
-\frac{\exp(\log\sigma_r-\sum_a\theta_aF_{r,a})}
-{\operatorname{Tr}\exp(\log\sigma_r-\sum_a\theta_aF_{r,a})}.
-\]
-If the feasible states lie in a proper support projection \(P\), first
-restrict to their joint support. The same multiplier argument uses
-\(P(\log\sigma_r)P\) and \(PF_{r,a}P\), exponentiated and normalized on
-\(P\mathcal H\); replacing the reference by \(P\sigma_rP\) before taking
-its logarithm is not valid without a commutation condition. An empty feasible
-set has no selected state.
-The finite constraint ledger must name every \(F_{r,a}\), its units and support, the target
-expectation and source, sector or zero-mode treatment, refinement transformation, and proof that no
-run output or observational output entered the source definition.
+Boundary optima obey the same formula after restricting to their support,
+and a finite noncommutative quotient algebra with a faithful reference state
+gives the corresponding Gibbs density. The constraint ledger names every
+\(F_a\), its units and support, the target expectation and its source, and
+shows that no run output entered the source definition.
 
 \paragraph{Refinement compatibility and RG closure.}
 For \(s\succeq r\), let \(c_{sr}:Q_s\to Q_r\) be the physical coarse maps, with
@@ -169,65 +109,6 @@ then
 \le
 \sum_{k=r}^{n-1}\delta_{k+1,k}.
 \]
-For exponential-family refinement, exact closure requires the fine conditional free energy
-\[
-G_{sr,\theta}(q_r)
-=
--\log\mathbb E_{m_s^0}\left[
-\exp[-\theta\cdot F_s(Q_s)]\mid c_{sr}(Q_s)=q_r
-\right]
-\]
-to equal \(\kappa_{sr}(\theta)+R_{sr}(\theta)\cdot F_r(q_r)\).  If the residual is uniformly
-bounded by \(\varepsilon\), the induced total-variation defect is bounded by \(\tanh\varepsilon\).
-
-\paragraph{Implementation invariance and representative lifting.}
-If implementations \(A,B\) have quotient bijections \(h_r:Q_r^A\to Q_r^B\) satisfying
-\[
-m_r^B(h_rq)=m_r^A(q),\qquad
-S_r^B(h_rq)=S_r^A(q),
-\qquad
-h_r\circ c_{sr}^A=c_{sr}^B\circ h_s,
-\]
-then
-\[
-(h_r)_\#\mu_r^A=\mu_r^B.
-\]
-For tracially pointed quantum quotients the corresponding equivalence is a trace-preserving
-quotient equivalence.  It is invariant under unitary intertwiners preserving the gauge action and
-sector, and under inert trivial ancillas \(A\mapsto A\otimes I_{\rm anc}\).  It is not invariant
-under arbitrary changes of gauge-representation multiplicities.
-
-If an implementation stores representatives, a representative-level law must be a conditional lift
-\[
-\widetilde\mu_r(x)=\mu_r(\pi_r x)\kappa_r(x\mid \pi_r x),
-\qquad
-\sum_{x:\pi_r(x)=q}\kappa_r(x\mid q)=1.
-\]
-Then \((\pi_r)_\#\widetilde\mu_r=\mu_r\).  Uniform representative sampling yields orbit-size
-weights and is physical only if representative counting is the declared base measure.
-
-\paragraph{Quotient-lumpable kernels and sampler correctness.}
-A representative kernel \(\widetilde P(x,y)\) descends to \(Q_r\) only when
-\[
-P_Q(q,q')
-=
-\sum_{y:\pi(y)=q'}\widetilde P(x,y)
-\]
-is independent of the chosen representative \(x\in\pi^{-1}(q)\).  For
-\(w(q)=m(q)e^{-S(q)}\) and proposal \(R(q,q')\) with reciprocal support, the
-Metropolis--Hastings acceptance rule
-\[
-a(q,q')=\min\left\{1,
-\frac{w(q')R(q',q)}{w(q)R(q,q')}
-\right\}
-\]
-gives detailed balance
-\[
-\mu(q)R(q,q')a(q,q')=\mu(q')R(q',q)a(q',q).
-\]
-Repair-informed proposals must include the Hastings asymmetry term; otherwise the stationary law is
-generically changed.
-
 \paragraph{Repair generators are not selectors.}
 A repair generator of the form
 \[
@@ -256,26 +137,9 @@ fixed, the displayed operator inequality is vacuous. Replacing
 condition \(\mathcal F_r=\operatorname{span}\{1\}\); a conserved nonconstant
 record otherwise makes that infimum zero. A uniform refinement lower
 bound \(\inf_r\kappa_r>0\) is a separate theorem or receipt.
-Multiplying all rates by \(s>0\) rescales the generator and gap by \(s\),
-while leaving the fixed space, stationarity and detailed balance unchanged.
-Numerical recognition therefore tests identities after removing a common
-rate scale and restores that scale to reported gaps. An unresolved positive
-gap is a precision limitation, not evidence that changing clock units
-changed the equilibrium.
-
-\paragraph{Finite evidence accuracy.}
-For bounded coarse observables \(O\), if
-\[
-\|\widehat\mu_s-\mu_s\|_{\mathrm{TV}}\le\epsilon_{\rm samp}
-\]
-and the refinement defects sum to \(\epsilon_{\rm ref}\), then
-\[
-\left|\mathbb E_{\widehat\mu_s}[O\circ c_{sr}]-\mathbb E_{\mu_r}[O]\right|
-\le
-2\|O\|_\infty(\epsilon_{\rm samp}+\epsilon_{\rm ref}).
-\]
-Continuum-facing observables require a realization map and correlation Cauchy bound in addition to a
-finite histogram.
+Multiplying all rates by \(s>0\) rescales the generator and the gap by
+\(s\) and leaves the fixed space, stationarity and detailed balance
+unchanged.
 
 \paragraph{Physical-vacuum requirement.}
 A stationary sampler is not a physical vacuum.  For any faithful target law one can build a
@@ -303,23 +167,3 @@ positivity improving.  Perron--Frobenius gives a unique positive normalized grou
 For \(T_r=e^{-a_{t,r}(H_r^E-E_{0,r})}\), the Doob kernel is stochastic and detailed-balanced with
 \(\mu_r^{\rm vac}\).  A continuum interpretation additionally requires reflection positivity or
 equivalent reconstruction plus refinement compatibility of the transfer family.
-
-\paragraph{Primordial and cosmological prediction firewall.}
-A screen covariance contains incomplete radial information. The complete
-one-shell map
-\[
-C_\ell
-=
-4\pi
-\int_0^\infty
-\frac{dk}{k}
-\Delta_\zeta^2(k)j_\ell^2(k\chi_\star)
-\]
-has an infinite-dimensional kernel that persists under positivity. OPH
-physical primordial interpretation requires the source-only stress, single-clock,
-entropy-repair, curvature-evolution, adiabatic-mode, phase-coherence, physical
-mode, radial-null-space, and forward-projection receipts together with a
-scale-natural physical dilation intertwiner or complete radial cross-covariance
-tomography. A finite radial prior produces a conditional continuation.
-Observable CMB comparison also requires declared source, solver,
-dataset, covariance, nuisance, data-use, and pooled-reducer provenance.

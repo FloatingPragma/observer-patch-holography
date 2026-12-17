@@ -85,9 +85,7 @@ depth of refinement, and compatible finite levels define a limit that
 does not depend on the solver. For a finite scheduler, four nested tests
 separate the ways in which settling can fail. Under canonical adaptive
 repair, weak fairness makes the stable state normal and the time to
-settle is bounded by the initial number of mismatches. Counting every
-scheduler call, a bound on wasted attempts gives a sharp horizon, and no
-bound by the initial mismatch alone covers all schedulers. For systems
+settle is bounded by the initial number of mismatches. For systems
 compiled from Boolean functions, one round-robin cycle reaches the exact
 output in \(n\) attempts and accepted repair paths have length of order
 \(n^2\); for succinct systems the main decision problems are NP-, coNP-
@@ -164,41 +162,36 @@ model of the theory \citep{ophExecutable} renews its observers' public
 records by such a repair. Its reciprocal seam law runs on a fixed sphere of
 triangular cells, one observer per cell, and three gateways join each cell to
 neighbouring observers; a gateway counts once both observers it joins have
-enrolled it. Each observer keeps a journal. Version 0 holds its own home
-reading. Version \(r\) compares the previous catalogue with the enrolled
-neighbours' version-\((r-1)\) catalogues and appends each new origin with its
-value, supplier and supplier version, and the first comparison that adds
-nothing seals the journal. By induction on the version, the catalogue at
-version \(r\) holds exactly the origins within \(r\) enrolled gateways
-\citep{ophReceiptShells}, so observer \(i\) makes exactly \(e_i\) productive
-updates, its enrolled eccentricity, and seals at version \(e_i+1\). Protected
-home readings, a strictly decreasing count of missing origins, a local
-diamond and consistency at irreducibility meet the premises of the finite
-quotient normal-form theorem
+enrolled it \citep{ophSeamLaw}. Each observer keeps a home journal. Version 0
+holds its own home reading. At version \(r\) the observer compares the
+version-\((r-1)\) journals of its enrolled neighbours and accepts each unseen
+origin once with its initial reading and first supplier, and the first
+comparison that adds nothing seals the journal. By induction on the version,
+the journal at version \(r\) holds exactly the origins within \(r\) enrolled
+gateways \citep{ophReceiptShells}, so observer \(i\) makes exactly \(e_i\)
+productive updates, its enrolled eccentricity, and seals at version
+\(e_i+1\). Protected home readings, a strictly decreasing count of missing
+origins, a local diamond and consistency at irreducibility meet the premises
+of the finite quotient normal-form theorem
 \citep[Definition~3.5 and Theorem~3.9]{ophConsensusProtocol}: every maximal
-accepted schedule gives each observer one complete public history. The
-simulations match this prediction. Eight dispatch orders on the
-320-observer sphere return one journal with 7,540 productive updates and 320
-seals. On the complete level-13 sphere of 1,342,177,280 observers, observer 0
-holds 1,338,637,098 origins, its own included, and seals at version 49,152,
-one more than the 49,151 handoffs of its longest supplying route. In the
-slice of the level-202 sphere of radius 7,904 around observer 0, with
-93,721,681 reporting observers, observer 0's journal holds 91,149,110 origins
-through version 7,904, 23,099 of them arriving at that version, and
-independent breadth-first replays reproduce every first receipt
-\citep{ophSimulationData}. The
-local diamond carries this uniqueness. Comparing against whatever version a
-neighbour holds at the request keeps the final catalogues but makes the
-journals schedule-dependent, with 4 or 317 readings in observer 0's first
-comparison; the local diamond fails once the history belongs to the public
-output. The same seams carry the law's material repair, which keeps an
-observation of its own. A strict write turns a double and a vacancy into
-two single loads and shifts the oriented electric flux of their seam, read
-with opposite signs at its two endpoints, by the charge entering an
-endpoint. Every repair therefore leaves the Gauss residual, outward flux
-divergence minus charge, unchanged, and on a balanced preparation the
-outward fluxes summed over a closed cut read the enclosed charge whichever
-repairs ran inside \citep{ophExecutable}.
+accepted schedule gives each observer one complete public history. On the
+archived level-202 run, cut at radius 13,952 around observer 0, observer 0
+records the first reports of 284,099,809 origins, its own included, and
+seven receivers around it share the first reports of 152,773,440 origins;
+a reader that withholds observer 0's reported port recovers its first
+supplier on all 284,031,758 origins that reach observer 0 and its three
+neighbours \citep{ophSimulationData}. The local diamond carries the
+uniqueness of the history. Comparing against whatever version a neighbour
+holds at the request keeps the final journals but makes their versions
+schedule-dependent, so the local diamond fails once the history belongs to
+the public output. The same seams carry the law's material repair, which
+keeps an observation of its own. A comparison of a double and a vacancy
+turns them into two single loads and shifts the oriented electric flux of
+their link, read with opposite signs at its two endpoints, by the charge
+that crosses it. Every repair therefore leaves the Gauss residual, outward
+flux minus local charge, unchanged at each end, and on a balanced
+preparation the outward fluxes summed over a closed cut read the enclosed
+charge whichever repairs ran inside \citep{ophSeamLaw}.
 
 \subsection{The certificate and its scope}
 
@@ -2428,8 +2421,8 @@ accepted step chooses a failing node and performs exactly that node's declared
 write.  The broader patch-frame relation is not used as the accepted
 relation.
 
-Read the node defects in increasing register order, with every earlier bit
-more significant than all later bits together.  This superincreasing natural
+Read the node defects in increasing register order, with every lower-indexed bit
+more significant than all higher-indexed bits together.  This superincreasing natural
 rank strictly decreases at every canonical accepted step.  An upstream repair
 may expose several later defects: the machine-checked fanout control raises
 the raw failing-node count from one to two, so ordinary defect count is not the
@@ -2592,9 +2585,8 @@ These exclusions are necessary for mathematical correctness.
 The repository contains the PDF, LaTeX source, bibliography, reproducible build
 receipt, archive manifest, and SHA-256 checksums. The mathematical proofs in
 this manuscript are self-contained. No empirical dataset is used. The
-simulation records of the executable model quoted in
-Section~\ref{sec:intro} are published with the model
-\citep{ophSimulationData}.
+records of the executable model quoted in Section~\ref{sec:intro} are
+published with the law \citep{ophSimulationData}.
 
 \section{Conclusion}
 
@@ -2612,11 +2604,9 @@ an observer's enrolled component, and the settled output is its sealed
 journal. The journal theorem makes that output a function of the protected
 observation alone, so two observers of one component who compare sealed
 journals find the same home readings, whatever order the comparisons ran in.
-The complete journals of every observer on the spheres of levels 1 to 4,
-observer 0's sealed journal on the level-13 sphere and the certified central
-prefix of the level-202 slice all have this form. A version counts enrolled
-gateways between an origin and its reader. Elapsed time is a separate reading
-of a cell clock, which the normal-form calculus does not supply.
+A version counts enrolled gateways between an origin and its reader.
+Elapsed time is a calibrated reading of an observer's own clock, which the
+normal-form calculus does not supply.
 
 \section*{Statements and Declarations}
 
