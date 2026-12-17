@@ -50,6 +50,14 @@ def test_exact_line():
 
     assert gcd(poly, sp.diff(poly, x)) == 1
     assert gcd(poly, poly.subs(x, -q*x)) == x-1
+    # A different count of complete lists can only bring an additional pair to
+    # a quarter turn if its original eigenvalue ratio is a root of unity.
+    y = sp.Symbol("y")
+    ratios = sp.resultant(poly, poly.subs(x, x*y), x)
+    norm = sp.Poly((ratios*ratios.xreplace({q: -q})).expand(), y, domain=sp.QQ)
+    assert norm.degree() == 128
+    unit = {f.monic().as_expr(): n for f, n in norm.factor_list()[1] if f.is_cyclotomic}
+    assert unit == {y-1: 16, y**2+1: 2}
     for name in ("neutral", "negative"):
         layers, actual, both = p.operators(name)
         assert layers == [[6, 1], [5, 0], [3], [4, 2]]

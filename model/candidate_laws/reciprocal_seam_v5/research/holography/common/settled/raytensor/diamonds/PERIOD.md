@@ -92,6 +92,54 @@ since it advances the two selected columns accordingly. Other
 frequencies remain in the raw occupations. There is no claim
 that every probability repeats after four lists.
 
+## Can several lists implement one whole report?
+
+**No fixed encoding of the three launch alternatives works on
+this eight-seat single-tracer space.** This statement concerns
+the complete coherent action at exact list boundaries. One
+report has two independent active columns turning by −i relative
+to the blank. One list has only one such ordered pair. The
+obstruction survives every positive integer number of complete
+lists, even with a different contact priority on the same tree
+held fixed from list to list.
+
+For the count argument, form the resultant of p(x) and p(xy)
+in x. Its roots are all ordered eigenvalue ratios y. Multiply by
+its coefficient conjugate and factor over the rationals. The
+[exact calculation](test_period.py) gives the cyclotomic part
+(y−1)^16 (y²+1)^2 of this degree 128 polynomial. A ratio with
+a positive integer power equal to −i must be a root of unity.
+Only i and −i can do this here. Each occurs once in the
+unmultiplied resultant by the simple spectrum and gcd above.
+At any fixed power at most one contributes. The two independent
+active to blank transitions are therefore impossible. The same
+argument excludes two independent observable coherences with
+this exact frequency under that power of the list.
+
+For priority independence, let D have as columns the seven edge
+differences in visit order. Write DᵀD = 2I+L+Lᵀ with L strictly
+lower triangular and put a = (1+i)/2. At visit j the vector loses
+a times column j times the incoming difference at j. Collecting
+these seven differences gives (I+aL)⁻¹Dᵀ applied to the start.
+Consequently U = I−aD(I+aL)⁻¹Dᵀ. The determinant identity
+det(I+AB) = det(I+BA) gives
+
+    p(x) = (x−1) det[(x−1+2a)I + a(xL+Lᵀ)].
+
+Two different columns have nonzero inner product just when
+their edges meet. The graph of these incidences consists of
+one triangle at C with paths attached. In the determinant
+expansion a transposition contributes the same product a²x
+for either order. The two orientations of the triangle together
+give a³(x+x²), since the three incidence signs multiply to one.
+All other factors are diagonal. The polynomial is independent
+of the visit order, although the visible phases can change.
+
+This leaves approximate returns, additional degrees of freedom,
+an intervening measurement or a different number of visits to
+individual links outside the exclusion. In particular, applying
+the two banks separately remains a valid controlled experiment.
+
 ## Two finite windows
 
 Take n = n₀ plus the sum of four independent uniform integers
