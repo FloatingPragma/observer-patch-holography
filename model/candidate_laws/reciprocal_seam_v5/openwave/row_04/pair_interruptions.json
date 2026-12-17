@@ -1,0 +1,38 @@
+{
+  "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "bank": "ffd874575516b24d321ec003f1a6e6b0f547b99af1cd0967c54b0c90a7f79522",
+  "stop": 103,
+  "trials": 281474976710656,
+  "unit": 1000000000,
+  "error": 168,
+  "columns": [
+    "pairs",
+    "gap_lower",
+    "fraction_upper",
+    "matched_fraction_upper",
+    "adaptive_margin_lower"
+  ],
+  "charges": {
+    "1": [
+      146,
+      53233,
+      687078665,
+      8570907,
+      249194963
+    ],
+    "3": [
+      60,
+      4293982,
+      8091503,
+      99051,
+      188833230
+    ],
+    "4": [
+      146,
+      10391221,
+      3062816,
+      39692,
+      70472324
+    ]
+  }
+}

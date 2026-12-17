@@ -1,0 +1,499 @@
+{
+  "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "extract": "1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110",
+  "homes": [
+    1600534782,
+    1600534777,
+    1600534730,
+    1600534731,
+    1600534728,
+    1600534776
+  ],
+  "relay": {
+    "open": "D",
+    "continue": "D",
+    "stop": "B",
+    "recoverable_positions": [
+      2,
+      4,
+      5
+    ]
+  },
+  "angular_sha256": "747e79acffad19829cc80fc378041dc108696436e003e48836e09be81829a6dc",
+  "seed": 202612171249,
+  "trials": 131072,
+  "flat_slope_ceiling": 2.6996450442361315,
+  "flat_slope_floor": 3.0076593601311448,
+  "records": [
+    {
+      "setting": "dark",
+      "rule": "fixed",
+      "leg_survival": [
+        0.0,
+        0.0
+      ],
+      "measured_r": 0.0,
+      "radial_error": 0.0,
+      "replies": 131072,
+      "passed": 0,
+      "coupled_flat_replies": 131072,
+      "additional_replies": 0,
+      "survival_orders": [
+        0,
+        0,
+        0
+      ],
+      "ticks": 92586,
+      "ticks_through_first_pair": 92586,
+      "extra_ticks": 0,
+      "zero_tick_intervals": 38486,
+      "first_pairs": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mean_interval": 0.9989652777547865,
+      "predicted": 1.0,
+      "rms_bound": 0.0021147024565945196,
+      "half_width": 0.05791351189442039
+    },
+    {
+      "setting": "quarter",
+      "rule": "fixed",
+      "leg_survival": [
+        0.24999999999999994,
+        0.25000000000000044
+      ],
+      "measured_r": 0.2504112112638989,
+      "radial_error": 0.002880152353022968,
+      "replies": 197552,
+      "passed": 49322,
+      "coupled_flat_replies": 196222,
+      "additional_replies": 1330,
+      "survival_orders": [
+        32575,
+        638,
+        26
+      ],
+      "ticks": 140035,
+      "ticks_through_first_pair": 139092,
+      "extra_ticks": 943,
+      "zero_tick_intervals": 30113,
+      "first_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "mean_interval": 1.5109206863930995,
+      "predicted": 1.5108256237659905,
+      "rms_bound": 0.0035922229093004613,
+      "half_width": 0.09837707595053485
+    },
+    {
+      "setting": "low",
+      "rule": "fixed",
+      "leg_survival": [
+        0.1015625000000001,
+        0.10156250000000037
+      ],
+      "measured_r": 0.10156061394008502,
+      "radial_error": 0.0028811772777243955,
+      "replies": 157796,
+      "passed": 15993,
+      "coupled_flat_replies": 157736,
+      "additional_replies": 60,
+      "survival_orders": [
+        13332,
+        30,
+        0
+      ],
+      "ticks": 111724,
+      "ticks_through_first_pair": 111686,
+      "extra_ticks": 38,
+      "zero_tick_intervals": 35040,
+      "first_pairs": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "mean_interval": 1.2054565127759678,
+      "predicted": 1.2038277620149185,
+      "rms_bound": 0.0028633317918179005,
+      "half_width": 0.07841557060001753,
+      "flat_forecast": 1.2066017703416105,
+      "static_forecast": 1.2028897806009013
+    },
+    {
+      "setting": "high",
+      "rule": "fixed",
+      "leg_survival": [
+        0.9140625000000009,
+        0.9140625000000022
+      ],
+      "measured_r": 0.9144648867325496,
+      "radial_error": 0.0028810570053797698,
+      "replies": 538608,
+      "passed": 492561,
+      "coupled_flat_replies": 370972,
+      "additional_replies": 167636,
+      "survival_orders": [
+        119950,
+        33261,
+        16787
+      ],
+      "ticks": 380824,
+      "ticks_through_first_pair": 262357,
+      "extra_ticks": 118467,
+      "zero_tick_intervals": 7757,
+      "first_pairs": [
+        [
+          5,
+          4
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "mean_interval": 4.108936047952053,
+      "predicted": 4.103362937746367,
+      "rms_bound": 0.010698596949363759,
+      "half_width": 0.2929931441411243,
+      "flat_forecast": 2.8685510778856336,
+      "static_forecast": 4.108765132650756
+    },
+    {
+      "setting": "high",
+      "rule": "redraw",
+      "leg_survival": [
+        0.9140625000000009,
+        0.9140625000000022
+      ],
+      "measured_r": 0.9144648867325496,
+      "radial_error": 0.0028810570053797698,
+      "replies": 463136,
+      "passed": 423479,
+      "coupled_flat_replies": 370902,
+      "additional_replies": 92234,
+      "survival_orders": [
+        119915,
+        33329,
+        9261
+      ],
+      "ticks": 327539,
+      "ticks_through_first_pair": 262337,
+      "extra_ticks": 65202,
+      "zero_tick_intervals": 7732,
+      "first_pairs": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "mean_interval": 3.534012573288888,
+      "predicted": 3.5337957871584513,
+      "rms_bound": 0.00594392228330805,
+      "half_width": 0.16278101573127157,
+      "flat_forecast": 2.8685510778856336,
+      "static_forecast": 4.108765132650756
+    },
+    {
+      "setting": "high",
+      "rule": "absorbing",
+      "leg_survival": [
+        0.9140625000000009,
+        0.9140625000000022
+      ],
+      "measured_r": 0.9144648867325496,
+      "radial_error": 0.0028810570053797698,
+      "replies": 370574,
+      "passed": 338764,
+      "coupled_flat_replies": 370574,
+      "additional_replies": 0,
+      "survival_orders": [
+        119751,
+        0,
+        0
+      ],
+      "ticks": 262038,
+      "ticks_through_first_pair": 262038,
+      "extra_ticks": 0,
+      "zero_tick_intervals": 9289,
+      "first_pairs": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "mean_interval": 2.827283427864998,
+      "predicted": 2.8281250000000018,
+      "rms_bound": 0.003878369254415354,
+      "half_width": 0.10621351634888909,
+      "flat_forecast": 2.8685510778856336,
+      "static_forecast": 4.108765132650756
+    }
+  ]
+}

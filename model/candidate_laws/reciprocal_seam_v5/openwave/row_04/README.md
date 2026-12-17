@@ -9,6 +9,7 @@ The first detector can still distinguish free evolution from a single
 unread copy after any wait. The later reports come from simulated
 continuations. Release begins on archived terminal readings.
 
+[Hidden copies at visit 103](PAIR_INTERRUPTIONS.md) ·
 [Compare both local clocks](PAIR_AGE.md) ·
 [Three directions with surrounding contacts](FIELD_PREFIX.md) ·
 [Which directions depend on the map?](FIELD_PLANES.md) ·

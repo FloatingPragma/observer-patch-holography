@@ -1,5 +1,9 @@
 # OW-27 · One signal, its direction and a clock
 
+[Which clock reading would a static vacuum require?](relay_lapse.md) · [Compare ordered signs at neighbouring stations](tally_gradient.md)
+
+[Which end saw the return?](TWO_PORT.md) · [One early route record](first_arm.md) · [Clock and bearing predictions from an exterior total](exterior_clocks.md)
+
 [Published test, revision 54a6e479](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#simplest-test-per-criterion) · [World](../world/README.md) · [Assessment](../assessments.json) · [Plan](PLAN.md) · [Experiment](compare.py) · [Receipts](readings.json) · [Checks](test_compare.py)
 
 **2a · What observers record.** At Level 202 fork 204, A and C send a signed signal to D and B. Changing one measured return on A's side turns the receiving sky direction by −16.26° and slows a local record clock by 4%. The incoming sign is recoverable on 98% of arrivals. Reversing the affected side reverses the turn and keeps the same clock rate. The unmarked phase still repeats every four comparisons.
@@ -7,6 +11,8 @@
 **2b · The observation to establish.** OW-27 asks for *light bending* together with *gravitational time dilation or Shapiro delay*. Here a local filter accounts for both readings. A weak-field test below separates this pair from the proposed gravitational interpretation. The sky axes need calibration against incoming light directions and the rate against proper clock comparisons. The experiment establishes neither a gravitational deflection nor a Shapiro delay.
 
 **[Independent exterior clock check](../row_26/CLOCK.md).** Holding admission fixed gives a second distinction. Continuing the spherical clock law beyond a proposed rim gives zero excess mass in the matched static vacuum. This would leave no localized mass to produce the claimed exterior bending. The two prepared radii have no independent identification as exterior stations.
+
+**[Independent angle and timing test](../../research/holography/common/settled/scopes/OVERLAP.md).** Three prepared apertures admit a shared de Sitter calibration. The same angular observations with a different timing reference fail the overlap comparison. The [delay control](../../research/holography/common/settled/skyframe/DELAY.md) isolates the contribution from retries. Bending and delay of a freely propagating signal from the same independently identified source remain open.
 
 ## The chain
 

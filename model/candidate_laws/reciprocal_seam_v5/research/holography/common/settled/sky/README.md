@@ -4,6 +4,8 @@
 
 [Reader and proof](TANGENT.md) · [Metric and clock](METRIC.md) · [Entropy and Einstein](STATIONARITY.md) · [OW-26](../../../../../openwave/row_26/README.md) · [OW-27](../../../../../openwave/row_27/README.md)
 
+**[Ten directions in the same patch](../scopes/README.md).** The [overlap calculation](../scopes/OVERLAP.md) recovers the de Sitter coefficients from intrinsic lengths, angular signs and first-return offsets under an explicit matching premise. The [held test](../scopes/HELD.md) compares sharp BD changes with the independent tilted area. The [exposure theorem](../scopes/Exposure.lean) states the remaining proper-time and source assumptions.
+
 ## The shortest chain
 
 1. **2a · Read the surface.** On [Level 202 fork 204](METRIC.md), A and C distinguish a signed outcome or a blank. D and B recover its three signed means on separate preparations. Observer 0 and six other receivers distinguish all six home names in every registered projection. The [direction proof](directions.md) gives arbitrarily accurate settings by finite releases. The archive provides the opening. The following experiments use simulated continuations.

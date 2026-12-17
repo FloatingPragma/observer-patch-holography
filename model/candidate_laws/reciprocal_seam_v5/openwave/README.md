@@ -27,6 +27,23 @@ Partial. The declared charge inputs keep 09 and 12 at 🚧. The
 [four scoped packets](../../../../openwave/README.md) remain on hold.
 The forecasts are ✅ for 04 on its stated scope and ⚠️ for 13, 14 and 30.
 
+## What the same observers can distinguish
+
+* **04, 13–15.** [Visit 103](row_04/PAIR_INTERRUPTIONS.md) tests hidden
+  copies on the closed pairs. On a separate ten-home release,
+  [five holders](row_13/gap_channel.md) identify a separated channel.
+  [Two internal beats](row_14/LINE_CLOCKS.md) disagree with a common
+  conversion from the measured excitation costs over the tested range.
+* **23.** [Two moving tags](action/feedback.md) predict a
+  [third return on another guide](action/reverse_step.md).
+  One constant electric coefficient still accounts for the readings.
+* **19, 26–28.** [Three apertures](row_26/ENCLOSING.md) distinguish
+  redistribution from loading. [Matched deliveries](row_26/ROUTE_PRICE.md)
+  isolate the interval price. A [clock ratio](row_27/exterior_clocks.md)
+  would constrain bending under an extra pressure condition. The
+  [electrical comparison](row_27/TWO_PORT.md) loses its signal for
+  equal charges. None supplies a physical area change on those releases.
+
 ## Four comparisons inside Holographic World
 
 * **04** · [The second holder](row_04/PAIR_AGE.md) can recover five
@@ -78,7 +95,10 @@ The forecasts are ✅ for 04 on its stated scope and ⚠️ for 13, 14 and 30.
 * [13 · Three signals](row_13/README.md). On the fully occupied guide
   all four low motions retain three pair comparisons below the measured
   split threshold. The [mobile trial](baryons/README.md) is a different
-  preparation with much weaker recovery.
+  preparation with much weaker recovery. [Opening contact 8](row_13/OUTWARD_WORK.md)
+  tests the work of one crossing. [Six comparisons](row_13/branch_energy.md)
+  check local balance on coherent inputs. The cost of keeping the
+  fragments apart remains open.
 * [14–15 · Charge and energy](row_14/README.md). Each receiver
   identifies the same positive centre and two negative shells of a
   prepared neutral nine. The rim is positive. Two proposed energy
@@ -86,13 +106,23 @@ The forecasts are ✅ for 04 on its stated scope and ⚠️ for 13, 14 and 30.
   fails a two-line test. A [reaction](baryons/REACTION.md),
   [pair detector](baryons/TRANSFER.md) and [reversed encounter](baryons/REVERSE.md)
   fix interaction readings while allowing different rest assignments.
+  [Parity selection](row_14/SELECTOR.md) identifies a low sweep cost.
+  [Changing charge](row_14/accepted_transfer.md) usually leaves the
+  destination excited. [Two visits](row_14/reference_phase.md) resolve
+  relative phase shifts at one contact while a uniform shift per unit
+  of charge remains invisible.
 * [23 · Source and action](action/README.md). Two local probabilities
   constrain the electric term of the finite release action. The eighth
   reading at observer 0 distinguishes it from two competing prices.
   A [local return calculation](action/return_kernel.md) and
   [matched stock changes](action/hidden_price.md) separate the initial
   field from the link price. A running coupling needs a measured change
-  of probe scale.
+  of probe scale. [Polarization](action/polarization.md) and the
+  [measured rotation](action/rotation.md) constrain the same ratio.
+  [Three exact rates](action/three_rates.md) identify both coefficients
+  up to a common sign within the family. [Six finite rates](action/lifts.md)
+  test the turn count with a stated ceiling.
+  [One detuned contact](action/resistance.md) can imitate running.
 * [30 · Dispersion](row_30/README.md). One receiver measures a gap and a
   separate colour comparison fixes speed. Different dates give spatial
   and temporal phases. A wider pitch breaks the small-gradient approximation.
@@ -113,6 +143,17 @@ on 15 registered stations in visits to the sending contact after the
 first send. The table admits sixteen integer placements with six fixed
 anchors. A physical metric must survive changes of apparatus and predict
 measurements without refitting.
+
+[Monitored arrivals](row_26/ARRIVAL.md) predict an inverse-square count.
+[Four timed returns](row_26/logconvex.md) exclude reading the tested clock
+and signal as a static vacuum metric in either radial direction.
+[Different geometries](row_26/alternative.md) and [different source
+profiles](row_26/enclosed.md) fit the same radial readings.
+[Signed measurements](row_27/AIM.md) resolve a useful detector angle.
+The [transverse branch](row_27/bearing_candidates.md) lacks a distinct
+near return for each arm. [Positive route tags](row_27/occupied_mirrors.md)
+resolve the two paths but give equal first-return distributions.
+Each test states its own equipment and clocks.
 
 | Row | What is established on v5 | First missing comparison |
 |---|---|---|

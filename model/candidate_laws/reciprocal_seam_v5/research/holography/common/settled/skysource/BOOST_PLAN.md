@@ -1,0 +1,5 @@
+# Ordered pair test
+
+**2a · Same release for both measurements.** Use both [published aperture lists](../skyboost/filters.py), with both neutral signals present for the ordered AC then DB helper tests. Carry primary blanks, preparation misses, every helper failure and both terminal exchange signs. Test the predicted gain of the 2k line against signed readings on the 15-word sector and check the changed incidence and the rates conditional on acceptance separately.
+
+**2b · An independent area test.** Keep both signals and the same filters. Instead of turning on the exchange matching, ask only for the delivered DB sign on a joint pass. Probe a small displacement of the first input and the opposite displacement of the other around the same centre. Test whether transverse and radial Fisher readings per opportunity transform by the same factor as the exchange line. Compare a raw single input, a visible failure history, and a sign conditional on success. Use the reciprocal-filter control to check a matched entropy comparison at one declared gain without losing blanks. Distinguish an operational equality with a chosen moving-frame and proper-stress interpretation.

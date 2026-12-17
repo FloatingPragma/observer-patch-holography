@@ -1,0 +1,5 @@
+# Can ten independent frames share the measured aperture?
+
+**2b.** Fix the angular reference $r=3/4$, $q=1/2$ on the [same six World homes](../sky/METRIC.md). Under the static de Sitter interpretation require the entire centered causal diamond of each proposed timelike probe to be visible to the reference observer. Test the ten OPH probes first. Use a second design with six signed axis directions $(5/4,\pm3/4)$ and three pair directions $(9/7,4/7,4/7)$, on the corresponding axes. Check unit time orientation, common visibility with strict margin, exact inversion, tensor error amplification and two independent control failures. Distinguish a frame specified geometrically from a frame realized by an actual observer. Neither timelike motion nor changing the calibrated length scale is a supplied result.
+
+Compare the angular projection of the rim with the proper area that includes the varying clock readings. Control by dropping the time correction. Use source and clock comparisons from the same reconstruction only. Never treat which contact was scheduled next as elapsed time.

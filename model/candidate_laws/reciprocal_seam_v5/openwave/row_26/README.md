@@ -1,5 +1,7 @@
 # OW-26 · What attraction would the World survey predict?
 
+**New comparison.** [Three entropy readings](ENCLOSING.md) separate moving a source from adding to it. [Two delivery programs](ROUTE_PRICE.md) distinguish the price of the measured interval from the cost of reaching it. The [single-scale area test](area_reader.md) fails. A physical area response on those same releases would test the [exterior prediction](../row_27/exterior_clocks.md).
+
 **Research only.** The [published M10 cell][test] is 🚧 on the official pin.
 It records an inherited lapse coupling and a failed joint unit attachment.
 The [v5 assessment](../assessments.json) remains open. The new result is a
@@ -8,6 +10,14 @@ require. Three survey readings exclude **any fixed additive weight per
 primary trial** as the full mass of that proposed isolated source.
 
 **[Further clock at fixed admission](CLOCK.md).** Continuing the same paired-clock calibration from a proposed rim to one larger radius forces zero excess Schwarzschild mass on the static vacuum match, even with unknown background curvature. This tests that particular identification of the source and stations.
+
+**[Arrival and clock test](ARRIVAL.md).** A second instrument gives an
+inverse-square count. Its [prompt returns](PROMPT.md) and clock rates
+exclude a joint static vacuum interpretation on either registered line,
+even with an unknown increasing areal ruler. This is a different
+apparatus from the angular comparison below.
+
+**[Homogeneous source test](../../research/holography/common/settled/scopes/HELD.md).** BD flips predict the change of the calibrated area at fixed volume. The [Einstein calculation](../../research/holography/common/settled/scopes/README.md) concerns a homogeneous first variation. A fixed-radius control changes the slope with identical flip counts. A localized mass, free exterior attraction and its independently determined strength remain open.
 
 ## 1 · The observation
 
