@@ -45,3 +45,24 @@ same cuts. Check whether the alternate clock can preserve that
 order. Name each transfer needed to apply the result to independent
 freely propagating clocks or to rest energy. Test whether a neutral
 and a charged comparator would have to see the same rate.
+
+## Can the same running clock time a source report?
+
+**2a · Additional comparison after the empty intervals.** Use the
+[H,Y charge fringe](../clockpath/README.md) on the same registered
+fork. Start the fringe at the prepared report and end it after the
+two complementary exposures. Independently start the fringe at a
+sharp D service with one neutral at D. Read D on the first DB
+opportunity. Keep the two answers. Later trials, if needed to
+complete a service, cost nonnegative time on a running clock.
+Record separately a reset after a miss and a direct retry. Include
+the parallel implementation of the source as a control.
+
+Compare the independently measured phase per report to the phase
+per fair service. Test whether a common phase-to-duration constant
+could give both a service interval of log 2 and a report duration
+of π²/log 2 in central radius units. Use the first opportunity
+alone to bound the latter without choosing a retry cost. Test a
+copied clock. Fix the short phase branch with the charged link,
+include the open fringe and calibrate the pulse contrast. Take
+2⁴⁶ independent copies per question, seed 202612171812.
