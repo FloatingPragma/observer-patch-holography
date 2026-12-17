@@ -53,34 +53,6 @@
       "outcomes": "Each lab recovered all 60 hidden addresses at all stops. Neither quarter-exchange nor internal erasure returned a single correct address at 150 bookings."
     }
   },
-  "PATCH-02": {
-    "status": "demonstrated",
-    "demonstrated_measurement": {
-      "label": "Two owners read both hands and the full moving history through one local reunion register",
-      "source": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
-      "kind": "record",
-      "observer": "Each of two simulated laboratories hosts a stationary and a returning patch owner.",
-      "instrument": "An adjacent-port whole-register exchange carries the hand, count, owner token and complete segment records. Both owners have access to the retained local reunion memory.",
-      "clock": "A local counter reads two passed serial trains per inertial segment. Two material triplet hands turn when its reading crosses a whole tick.",
-      "outcomes": "All 16 held material forecasts pass. The fast trip returns home and traveller counts of 20 and 16. The slower trip returns 24 and 22 whole ticks, with the complete record recovering the traveller duration of 16√2. Withholding transport stops the travelling register. Both owners obtained identical full local records in 1,523 of 1,536 reunion starts. The other 13 were recorded erasures."
-    },
-    "note": "Fixed-home and returning travellers on the stated adjacent-port exchange, independent pulse trains, moving registers and gated material hands. All 16 held material forecasts pass. The fast trip returns home and traveller counts of 20 and 16. The slower trip returns 24 and 22 whole ticks, with the complete record recovering the traveller duration of 16√2. Withholding transport stops the travelling register. Of 1,536 reunion starts, 1,523 gave identical complete records and 13 gave erasures.",
-    "evidence": [
-      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
-      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/results.json",
-      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/custody.py",
-      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/PulseMetric.lean"
-    ],
-    "full_credit": {
-      "source": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/results.json",
-      "scope": "Fixed-home and returning travellers on the stated adjacent-port exchange, independent pulse trains, moving registers and gated material hands.",
-      "kind": "record",
-      "observer": "Each of two simulated laboratories hosts a stationary and a returning patch owner.",
-      "instrument": "An adjacent-port whole-register exchange carries the hand, count, owner token and complete segment records. Both owners have access to the retained local reunion memory.",
-      "clock": "A local counter reads two passed serial trains per inertial segment. Two material triplet hands turn when its reading crosses a whole tick.",
-      "outcomes": "All 16 held material forecasts pass. The fast trip returns home and traveller counts of 20 and 16. The slower trip returns 24 and 22 whole ticks, with the complete record recovering the traveller duration of 16√2. Withholding transport stops the travelling register. Both owners obtained identical full local records in 1,523 of 1,536 reunion starts. The other 13 were recorded erasures."
-    }
-  },
   "PATCH-04": {
     "status": "demonstrated",
     "demonstrated_measurement": {
@@ -116,11 +88,12 @@
       "label": "Two returning material hands on a common pulse clock at independently ranged speeds",
       "source": "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md"
     },
-    "note": "Four held out-and-back journeys at speeds 1/3 and 3/5 have two separately counted material hands on a common pulse trigger. Independent home radar events measure the speed, and the holders reunite at the stationary patch. All 16 phase forecasts pass. An ungated hand on identical proper durations resolves a different rate. Common time dilation across independent native clock mechanisms remains open.",
+    "note": "Four held out-and-back journeys at speeds 1/3 and 3/5 have two separately counted material hands on a common pulse trigger. Independent home radar events measure the speed, and the holders reunite at the stationary patch. All 16 phase forecasts pass. An ungated hand on identical proper durations resolves a different rate. Common time dilation across independent native clock mechanisms remains open. At reunion both owners obtained identical complete local records in 1,523 of 1,536 starts, and the other 13 were recorded erasures. Withholding transport stops the travelling register.",
     "evidence": [
       "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/README.md",
       "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/results.json",
-      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/PulseMetric.lean"
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/PulseMetric.lean",
+      "model/candidate_laws/mamenas_visser/openwave/row_21/pulse_clock/custody.py"
     ]
   }
 }

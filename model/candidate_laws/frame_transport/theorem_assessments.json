@@ -26,7 +26,8 @@
     "note": "With no framed load the candidate is Interval Echo, whose two-observer projection moves rails of loads 0 and 2. A framed load holds at most one unit on a port and has no such rail. No projection, reference or constraint family was built on a framed load.",
     "evidence": [
       "model/candidate_laws/frame_transport/results.json",
-      "model/candidate_laws/interval_echo/projection.json"
+      "model/candidate_laws/interval_echo/projection.json",
+      "model/candidate_laws/interval_echo/projection.py"
     ]
   },
   "FT-SEAM": {
@@ -77,29 +78,13 @@
       "model/candidate_laws/frame_transport/flux_audit.json"
     ]
   },
-  "FT-PROJECTION": {
-    "status": "demonstrated",
-    "note": "The projection holds on the registered load, where the candidate is Interval Echo: its two-observer replay moves rails of loads 0 and 2 through the registered seam. A framed load holds at most one unit on a port and takes no part in the replay.",
-    "evidence": [
-      "model/candidate_laws/frame_transport/results.json",
-      "model/candidate_laws/interval_echo/projection.json",
-      "model/candidate_laws/interval_echo/projection.py"
-    ]
-  },
   "FT-CONFLUENCE": {
     "status": "demonstrated",
     "note": "The repair relation acts on the registered load, where the candidate is Interval Echo with its registered consensus evidence. A framed load has no input and no memory label of contrast two, so the strict service accepts no request on it and it enters no fork. The link phase of a framed load reads the registered loads and changes none of them.",
     "evidence": [
       "model/candidate_laws/frame_transport/results.json",
       "model/candidate_laws/interval_echo/consensus.json",
-      "model/candidate_laws/interval_echo/CONSENSUS.md"
-    ]
-  },
-  "FT-STRICT-WEDGE": {
-    "status": "demonstrated",
-    "note": "The strict two-request service holds on the registered load, where the candidate is Interval Echo with its registered wedge and phase records on 20, 80 and 320 cells. A framed load has no input and no memory label of contrast two, so the service accepts no request on it.",
-    "evidence": [
-      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/interval_echo/CONSENSUS.md",
       "model/experiments/interval_echo_consensus/results.json",
       "model/experiments/interval_echo_consensus/phase.json"
     ]

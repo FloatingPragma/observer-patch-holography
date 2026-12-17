@@ -8,6 +8,12 @@ This folder grades candidate laws. The program-wide status of every observable a
 
 Every registered law has a `SCORECARD.md` in its candidate folder. The shared template supplies the criteria and grading vocabulary. Each criterion ID opens its acceptance test, the reason for each grade and the original evidence. Overlapping observers own their local physical registers. A material-clock test specifies which patch reads each register and when. [Scorecard template](SCORECARD.md) · [Individual scorecards](../candidate_laws/CANDIDATE.md) · [Evidence ledger](EVIDENCE.md)
 
+**Every row is there because OPH needs it.** A row states an axiom, a premise of a theorem in the chain, or something observers record in our world. The card prints that reason beside the requirement. A special case of another row, or a property of one law or apparatus, belongs in the evidence of the row it serves. Identifiers that frozen receipts cite stay listed in the ledger with the row that covers them.
+
+For a screen law, rows about fields, clocks and spacetime concern the world that observers reconstruct from their records on the settled sphere. The carrier checks concern the screen itself.
+
+Keep a scorecard cell to one or two short sentences. Put the detail in the ledger note and link one source. Links to stored [Collider](https://ldc.floatingpragma.ai/) experiments go into the optional `collider` map of the law's `scorecard.json`.
+
 Run these commands from the repository root with the model dependencies installed.
 
 ```sh
@@ -28,7 +34,7 @@ For each Reciprocal Seam row, keep the reading, limit, expected mark and source 
 
 ## What is executed
 
-For generator laws the common harness constructs the cell generator and checks hermiticity, native coupling supports, the action of the 60 proper rotations, and the multiplicity of the first nonconstant response level. It builds these laws on the 20-, 80- and 320-cell federations where implemented and validates basis coverage and coupling locality. For a discrete seam law it checks Kraus completeness in both directions of all 30 cell seams at five contrasts across the declared range. It checks parameter declarations and reads the headline numerical quantities from the measured files. The JSON receipts retain the numerical values, standard errors when supplied, and exact source pointers.
+For generator laws the common harness constructs the cell generator and checks hermiticity, native coupling supports, the action of the 60 proper rotations, and the multiplicity of the first nonconstant response level. It builds these laws on the 20-, 80- and 320-cell federations where implemented and validates basis coverage and coupling locality. For a law of local writes it applies the registered write once to every gateway of the three spheres. For a discrete seam law it checks Kraus completeness in both directions of all 30 cell seams at five contrasts across the declared range. It checks parameter declarations and reads the headline numerical quantities from the measured files. The JSON receipts retain the numerical values, standard errors when supplied, and exact source pointers.
 
 A candidate can deposit measured premise assessments in `premise_results.json` beside its law module. Each entry gives the premise ID, status, evidence paths relative to the candidate, and scope in the same format as `PREMISES`. To revise an existing law-module assessment, include `supersedes_sha256` with the SHA-256 of the prior entry serialized as compact, key-sorted JSON (ASCII escaping, UTF-8 bytes). The evaluator retains the earlier evidence and scope and rejects ambiguous or stale revisions. This allows a run to pin the law module while subsequent measurements grade its premises.
 
@@ -79,9 +85,9 @@ The dark-sector test starts at the Einstein tower. One finite experiment varies 
 | Source | Coverage |
 | --- | --- |
 | [Theorem criteria](theorem_criteria.json) | A1–A3, finite repair, consensus, quantum probabilities, current and matter premises, G1–G6 for the ten-timelike-observer Einstein theorem |
-| [Observer criteria](observer_criteria.json) | Seven historical field, clock and pair experiments, plus finite patch measurements with their preparations and transfer limits |
+| [Observer criteria](observer_criteria.json) | Moving clocks, three-dimensional fields, signal speed, bound matter and dispersion, plus finite patch measurements with their preparations and limits |
 | [OpenWave criteria](openwave_criteria.json) | One row for each of 31 phenomena in the pinned OpenWave table, with its upstream number, dynamics, accepted outcome and local candidate evidence |
-| [Gravitational particle](gravitational_particle.json) | Separate assessment of the hypothetical graviton. The native contact and ideal tidal readers test different parts of the assignment |
+| [Gravitational waves](gravitational_particle.json) | Two tidal polarizations, travel at the speed of light and a strength set by the source |
 | [Particle criteria](particles.json) | A discriminator for each of 17 Standard Model particle types. A candidate can declare a species assignment in `PARTICLE_IDENTIFICATIONS` with a grade, evidence and explanation |
 | Premise rows of the [observables register](../../docs/registers/OBSERVABLES.json) and [roles](roles.json) | Complete formal assumption inventory and its law, designer or import owner. Each plugin declares evidence in `PREMISES` and same-process claims in `JOINT` |
 

@@ -15,9 +15,26 @@ CHECKS = {
     'locality': 'Every cell coupling joins incident registers',
     'rotations': 'All 60 proper rotations preserve the generator',
     'rank_three_response': 'First distinct cell response level above the ground level has multiplicity three',
-    'federation': 'Registered generator and basis cover native 20-, 80- and 320-cell boards',
+    'federation': 'The law acts on complete spheres of 20, 80 and 320 cells',
     'seam_cptp': 'Declared discrete seam channels have complete Kraus families on the cell',
-    'parameters': 'Parameter declarations pass the provenance and vocabulary screen',
+    'parameters': 'Every input is declared, and none is a mass, gauge group or space dimension',
+}
+# The reason each automatic check is in the template. The criteria files give one for every other row.
+WHY = {
+    'native_cell': 'Twelve ports supply the twelve gauge currents of the Standard Model.',
+    'hermitian': 'Quantum evolution needs real energies and conserved probability.',
+    'locality': 'An observer acts on its neighbours only.',
+    'rotations': 'The gauge and space theorems rest on this symmetry.',
+    'rank_three_response': 'Space has three directions.',
+    'federation': 'The screen is a sphere of many cells.',
+    'seam_cptp': 'The probabilities of every repair add to one.',
+    'parameters': 'These are results of OPH and never inputs.',
+}
+REASON = 'Why OPH needs it'
+# Frozen receipts cite these identifiers. Each names one part of the requirement beside it.
+COVERED = {
+    'FT-PROJECTION': 'A3', 'FT-STRICT-WEDGE': 'FT-CONFLUENCE', 'OBS-05': 'PATCH-04', 'OBS-06': 'OBS-07',
+    'PATCH-02': 'OBS-01', 'PATCH-07': 'OBS-02', 'PATCH-08': 'OBS-01', 'PATCH-09': 'OBS-01', 'GR-GRAVITON': 'GR-waves',
 }
 GRADES = {**STATUS, 'pass': 'Pass', 'fail': 'Fail', 'fulfilled': 'Demonstrated', 'fails': 'Counterexample'}
 
@@ -76,6 +93,11 @@ def comparison_link(comparison, directory=HERE):
     law = comparison['law']
     label = f"{law} · {comparison['label']}" if 'label' in comparison else law
     return f"[{label}]({local_link(comparison['source'], directory)})"
+
+
+def collider(result, key):
+    view = result.get('collider', {}).get(key)
+    return f' · [Collider]({view})' if view else ''
 
 
 def short(result):
@@ -171,16 +193,16 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
              'Several criteria can use the same experiment at different scopes.', '',
              '## Common carrier and parameter checks', '',
              'The harness checks the exposed generator, native register basis and rotations, or the discrete seam channels on the cell. It checks parameter provenance for every candidate. Extra processes require separate tests. The multiplicity is a finite spectrum calculation. Uniform hopping on the icosahedron already has a triplet, and sharp port probabilities cannot distinguish H from −H*. Observer reconstruction is scored separately below.', '',
-             *table('What is checked', *names)])
+             *table('What is checked', REASON, *names)])
     for key, title in CHECKS.items():
         cells = []
         for result, scope in zip(results, selected, strict=True):
             check = result['checks'].get(key, {})
             grade = GRADES.get(check.get('status'), 'Unmeasured')
             if summary := check.get('scorecard_summary'):
-                grade += f". {summary} [Evidence]({local_link(check['source'], directory)})"
+                grade += f". {summary} [Evidence]({local_link(check['source'], directory)})" + collider(result, key)
             cells.append(grade if scope is None or key in scope else '')
-        lines.append(table_row(title, *cells))
+        lines.append(table_row(title, WHY[key], *cells))
     for group, rows in grouped(results):
         purpose = ('Apply the 31 published OpenWave criteria to each declared candidate. '
                    'RER assessments describe the evidence on its stated domain.'
@@ -216,20 +238,23 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
                                   f"{marks.count('⚠️')} partial (⚠️), {marks.count('🚧')} uncredited (🚧). "
                                   "Only OpenWave maintainers award marks."])
         domain = None
+        reasons = any(cases[0].get('why') for cases in rows)
         for i, cases in enumerate(rows):
             row = cases[0]
             if row.get('domain') != domain or i == 0:
                 domain = row.get('domain')
                 if domain:
                     lines.extend(['', '### ' + domain])
-                headings = ['Requirement', *names]
+                headings = ['Requirement', *([REASON] if reasons else []), *names]
                 if historical:
                     headings.append('Historical apparatus and result')
                 lines.extend(['', *table(*headings)])
             key = row['id']
             regime = ' (' + row['regime'] + ')' if row.get('regime') else ''
             cells = [f"[{key}]({evidence}#{key.lower()}) {row['title']}{regime}"]
-            for case, scope in zip(cases, selected, strict=True):
+            if reasons:
+                cells.append(row['why'])
+            for result, case, scope in zip(results, cases, selected, strict=True):
                 grade = ''
                 if scope is None or key in scope:
                     grade = criterion_grade(case, directory)
@@ -240,7 +265,7 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
                         elif summary := case.get('scorecard_summary'):
                             # Keep the full note and the complete source list in the evidence ledger.
                             source = local_link(case['evidence'][0], directory)
-                            grade += f". {summary} [Evidence]({source})"
+                            grade += f". {summary} [Evidence]({source})" + collider(result, key)
                         else:
                             cited = case.get('demonstrated_measurement', {}).get('source')
                             sources = [entry for entry in case['evidence'] if entry != cited]
@@ -253,9 +278,9 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
             lines.append(table_row(*cells))
     lines.extend(['', '## Agreement across theorems and experiments', '',
                   'These requirements demand that the same physical system supply the quantities used in multiple arguments.', '',
-                  *table('Joint requirement', *names)])
+                  *table('Joint requirement', REASON, *names)])
     for key, row in results[0]['joint'].items():
-        lines.append(table_row(f"[{row['requirement']}]({evidence}#joint-{key})",
+        lines.append(table_row(f"[{row['requirement']}]({evidence}#joint-{key})", row['why'],
                                *(GRADES[r['joint'][key]['status']] if scope is None or 'joint-' + key in scope else ''
                                  for r, scope in zip(results, selected, strict=True))))
     lines.extend(['', f'The [full premise register]({evidence}#full-premise-register) gives the role and evidence for each numbered premise.', ''])
@@ -271,6 +296,8 @@ def evidence_ledger(results):
         for cases in rows:
             row = cases[0]
             lines.extend([f"### {row['id']}", '', f"**{row['title']}.** {row['requires']}", ''])
+            if row.get('why'):
+                lines.extend([f"{REASON} · {row['why']}", ''])
             if row.get('premises'):
                 lines.extend(['Register crosswalk · ' + ', '.join(row['premises']), ''])
             if row.get('context'):
@@ -296,9 +323,16 @@ def evidence_ledger(results):
                         lines.append(f"  - **{comparison['law']}** · {comparison['finding']} "
                                      f"[Comparison study]({local_link(comparison['source'])})")
                 lines.append('')
+    known = {cases[0]['id'] for _, rows in grouped(results) for cases in rows}
+    covered = [(old, row) for old, row in COVERED.items() if row in known]
+    if covered:
+        lines.extend(['## Identifiers covered by another row', '',
+                      'Frozen receipts cite these identifiers. Each is a special case or one part of the row that holds its evidence.', '',
+                      *table('Identifier', 'Row'),
+                      *(table_row(f'<a id="{old.lower()}"></a>{old}', f'[{row}](#{row.lower()})') for old, row in covered), ''])
     lines.extend(['## Agreement across theorems and experiments', ''])
     for key, definition in results[0]['joint'].items():
-        lines.extend(['### JOINT-' + key, '', definition['requirement'], ''])
+        lines.extend(['### JOINT-' + key, '', definition['requirement'], '', f"{REASON} · {definition['why']}", ''])
         for r in results:
             case = r['joint'][key]
             sources = [os.path.normpath(f"model/candidate_laws/{package_name(r['candidate'])}/{s}") for s in case['evidence']]

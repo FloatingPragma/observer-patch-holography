@@ -30,7 +30,7 @@
   },
   "A3": {
     "status": "partial",
-    "note": "On two overlapping readers the constrained projection follows by strict concavity. Separate private coins or a shared mismatch give identical patch frequencies with different joint reports. The observer grammar has yet to select the full constraint set, a faithful reference, positive weights and a separating family under refinement.",
+    "note": "On two overlapping readers the constrained projection follows by strict concavity. Separate private coins or a shared mismatch give identical patch frequencies with different joint reports. The observer grammar has yet to select the full constraint set, a faithful reference, positive weights and a separating family under refinement. Both tables are (3,1,1,3)/8 on all 32 branches in both orders. A common private mismatch keeps them and changes private disagreement from 12/32 to zero.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#projection",
       "model/candidate_laws/reciprocal_seam_v4/foundations.py",
@@ -142,36 +142,17 @@
       "outcomes": "Hermitian generator, group composition and both unit-step columns verified."
     }
   },
-  "FT-PROJECTION": {
-    "status": "demonstrated",
-    "note": "The shared fair bit and private one-quarter mismatches give the unique weighted projection relative to uniform on the two accessible tables. All 32 branches agree in both orders. A common mismatch preserves those tables but changes private disagreement from 12/32 to zero.",
-    "evidence": [
-      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#projection",
-      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
-      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
-      "model/candidate_laws/reciprocal_seam_v4/foundations.mjs"
-    ],
-    "show_evidence_on_scorecard": true,
-    "scorecard_summary": "Both patch readers obtain (3,1,1,3)/8 in either order. Changing the private correlation leaves each table fixed. The controller supplies the constraints.",
-    "full_credit": {
-      "kind": "mixed",
-      "scope": "The two retained tables of the supplied finite two-patch controller",
-      "source": "model/candidate_laws/reciprocal_seam_v4/foundations.py",
-      "observer": "P covers 12 and 16. Q covers 16 and 0.",
-      "instrument": "One shared colour result, two private colour bits per end and a supplied conditional flip.",
-      "clock": "Each independently prepared pair is read at its first matched contact.",
-      "outcomes": "Both tables have exact counts 12, 4, 4, 12 per 32 branches."
-    }
-  },
   "FT-CONFLUENCE": {
     "status": "demonstrated",
-    "note": "Three dispatches reproduce all 80 and 320 seals and both complete journal digests. Protected histories agree within each enrolled component by immutable inputs and strict descent. Continuing releases lie outside this terminating relation.",
+    "note": "Three dispatches reproduce all 80 and 320 seals and both complete journal digests. Protected histories agree within each enrolled component by immutable inputs and strict descent. Continuing releases lie outside this terminating relation. For competing material contacts at 12–16–0, fixed priority agrees in both arrival orders on 78 sharp inputs, and first arrival changes the winner of a middle double.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v4/SPEC.md",
       "model/candidate_laws/reciprocal_seam_v4/test_records.py",
       "model/candidate_laws/reciprocal_seam/engine.py",
       "model/candidate_laws/reciprocal_seam_v4/foundations.json",
-      "model/candidate_laws/reciprocal_seam_v4/foundations.py"
+      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#competing-contacts",
+      "model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp#L269-L274"
     ],
     "show_evidence_on_scorecard": true,
     "full_credit": {
@@ -184,18 +165,6 @@
       "outcomes": "All 400 seals agree across dispatches on two spheres. The changed reader admits 4 or 80 origins at observer 0 on Level 1."
     },
     "scorecard_summary": "Every legal update order gives the same sealed home records on a fixed graph. Check agreement after release separately."
-  },
-  "FT-STRICT-WEDGE": {
-    "status": "partial",
-    "note": "At 12–16–0 each of three sharp doubles descends by two and all 75 labelled two-single inputs stay quiet. Two sorted arrival orders agree. The archived phase comparison uses its own collar cohort. Establish equal channels on every input coherence and read the surviving phase at the winning address.",
-    "evidence": [
-      "model/candidate_laws/reciprocal_seam_v4/FOUNDATIONS.md#competing-contacts",
-      "model/candidate_laws/reciprocal_seam_v4/foundations.py",
-      "model/candidate_laws/reciprocal_seam_v4/foundations.json",
-      "model/candidate_laws/reciprocal_seam/coupled/coupled_run.cpp#L269-L274"
-    ],
-    "show_evidence_on_scorecard": true,
-    "scorecard_summary": "Fixed priority agrees on 78 sharp inputs. First arrival changes the middle double’s winner. A coherent phase test on the competing wedge remains open."
   },
   "FT-BORN": {
     "status": "partial",

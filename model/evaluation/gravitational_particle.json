@@ -2,26 +2,26 @@
   "groups": [
     {
       "id": "gravitational_particle",
-      "title": "Hypothetical gravitational particle",
-      "purpose": "Track a quantum of the gravitational field alongside the Standard Model inventory. A classical spin-two wave and a quantum excitation receive distinct tests.",
+      "title": "Gravitational waves",
+      "purpose": "Detectors in our world record passing gravitational waves. The row asks for the same readings in the world that observers reconstruct. A quantum of the gravitational field has no observation behind it and carries no score.",
       "sources": [
-        "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
-        "claims/physical_identification_registry.json"
+        "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex"
       ],
       "criteria": [
         {
-          "id": "GR-graviton",
-          "title": "Graviton",
-          "requires": "Tie a prepared or emitted neutral excitation to two transverse tidal polarizations on independent observers, a massless spin-two propagation law, universal coupling to stress and a positive quantum one-particle response on the same construction.",
+          "id": "GR-waves",
+          "title": "Gravitational waves",
+          "why": "Detectors in our world have recorded gravitational waves.",
+          "requires": "Record a passing disturbance of the mutual ranges of independent observers with two transverse tidal polarizations. Show that it travels at the speed of light and that its strength follows the stress of its source.",
           "sources": [
+            "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
             "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
-            "paper/archive/observer_patch_holography_as_string_vacuum_selector.tex",
             "Lean/Geometry/VacuumTidalRead.lean"
           ],
           "results": {
             "reciprocal_seam_v4": {
               "status": "open",
-              "note": "The two-rim angular comparison can retain its relations at zero gain. The measured transverse wake has an electric source and no independent tidal identification. Compare two tidal polarizations on shared clocks and require stress-normalized propagation and a one-quantum response on the same preparation.",
+              "note": "The two-rim angular comparison can retain its relations at zero gain. The measured transverse wake has an electric source and no independent tidal identification. Compare two tidal polarizations on shared clocks and require stress-normalized propagation on the same preparation.",
               "evidence": [
                 "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/sky_tensor.md",
                 "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/sky_tensor.json",
@@ -29,11 +29,11 @@
                 "model/candidate_laws/reciprocal_seam_v4/openwave/row_26/stress_balance.json"
               ],
               "show_evidence_on_scorecard": true,
-              "scorecard_summary": "A conditional angular response permits zero coupling. No quantum signal establishes two tidal polarizations, massless spin two and universal coupling."
+              "scorecard_summary": "A conditional angular response permits zero coupling. No signal establishes two tidal polarizations, light-speed travel and universal coupling."
             },
             "interval_echo": {
               "status": "open",
-              "note": "On 20 native cells, a material receiver gives identical histories for the tested equal-energy quadrupole settings until ordinary material contact is restored. A remote contact signal can distinguish the orientations. Independent differential arm records tied to propagated curvature and a quantum-gravity response remain open. The registered one-load spectrum has a five-dimensional orbital quadrupole at a gap of three native units relative to the uniform one-load state. A bright combination crosses a boundary, while two or three independent combinations per cell remain trapped on each tested board. In the free one-load sector the normalized local orbital quadrupole weight is at most one third of the energy above the uniform reference. Face-wide releases give sampled peak weights of 1.10%, 0.66% and 0.34% across the three resolutions. A material orbital measurement has restricted sensitivity to low-energy modes.",
+              "note": "On 20 native cells, a material receiver gives identical histories for the tested equal-energy quadrupole settings until ordinary material contact is restored. A remote contact signal can distinguish the orientations. Independent differential arm records tied to propagated curvature remain open. The registered one-load spectrum has a five-dimensional orbital quadrupole at a gap of three native units relative to the uniform one-load state. A bright combination crosses a boundary, while two or three independent combinations per cell remain trapped on each tested board. In the free one-load sector the normalized local orbital quadrupole weight is at most one third of the energy above the uniform reference. Face-wide releases give sampled peak weights of 1.10%, 0.66% and 0.34% across the three resolutions. A material orbital measurement has restricted sensitivity to low-energy modes.",
               "evidence": [
                 "model/candidate_laws/interval_echo/openwave/graviton_identity/README.md",
                 "model/candidate_laws/interval_echo/openwave/mediator_controls/README.md",
@@ -49,21 +49,21 @@
             },
             "contrast_memory_spherical_v1": {
               "status": "open",
-              "note": "The contrast law supplies the material-contact dynamics of the native control. Free tidal reception and a quantum spin-two excitation require additional measurements.",
+              "note": "The contrast law supplies the material-contact dynamics of the native control. Free tidal reception requires additional measurements.",
               "evidence": [
                 "model/candidate_laws/interval_echo/openwave/graviton_identity/README.md"
               ]
             },
             "scalar_channel": {
               "status": "open",
-              "note": "The candidate oscillator and cage preparations have no registered stress source and quantum tidal detector for this species.",
+              "note": "The candidate oscillator and cage preparations have no registered stress source or tidal detector.",
               "evidence": [
                 "model/candidate_laws/scalar_channel/README.md"
               ]
             },
             "private_record_walk": {
               "status": "open",
-              "note": "The two-load position and comparison-sign instrument reads material transport and parity. A propagated vacuum tidal response and a gravitational quantum counter require independent measurements.",
+              "note": "The two-load position and comparison-sign instrument reads material transport and parity. A propagated vacuum tidal response requires independent measurements.",
               "evidence": [
                 "model/candidate_laws/private_record_walk/README.md"
               ]

@@ -4,7 +4,7 @@
 
 [Raw counts and controls](receipt.json) · [Native transfer](transfer.py) · [Collider comparison](collider.mjs) · [Independent checks](test_transfer.py) · [Prior receiver calibration](../../openwave/row_27/rail_match.md)
 
-## 2a · PATCH-07
+## 2a · The three-direction launch
 
 Use the enrolled GABCDEHJKLF tree from [the survey](../../openwave/row_27/eleven_faces.json). The contact table and endpoints come from Level 202, r3000, seed 2026120202, shot 0 of release `20261203-electric-seams-v1`. Manifest SHA-256 `4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47`. These are simulated v4 follow-ups. The preparation, registration, terminal readout, stopping conditions and repeated copies are supplied. The counts were sampled in aggregate from channel probabilities. The choices of guide and exposure followed exploratory transfer calculations.
 

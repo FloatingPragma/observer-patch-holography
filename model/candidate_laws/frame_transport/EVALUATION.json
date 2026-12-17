@@ -182,30 +182,35 @@
  "joint": {
   "one-law": {
    "requirement": "Every premise assigned to the law is fulfilled by one unchanged law on one process.",
+   "why": "One process has to produce everything observers see.",
    "status": "open",
    "evidence": [],
    "note": ""
   },
   "einstein-together": {
    "requirement": "The stress that observers infer from modular flow is the stress carried by the excitations that propagate and interact under the law.",
+   "why": "Gravity and matter have to refer to the same excitations.",
    "status": "open",
    "evidence": [],
    "note": ""
   },
   "matter-together": {
    "requirement": "Gauge currents act on those excitations through the law's operations; detector, generator, clock and currents refer to the same object.",
+   "why": "Charge belongs to the particles that observers detect.",
    "status": "open",
    "evidence": [],
    "note": ""
   },
   "patch-measurement": {
    "requirement": "Finite patches measure both the current response and the stress of one bound excitation with their own clocks and records.",
+   "why": "Observers inside the world have to be able to measure both.",
    "status": "open",
    "evidence": [],
    "note": ""
   },
   "relativistic-matter": {
    "requirement": "The rest energy and the inertia of every bound excitation follow one dictionary.",
+   "why": "Rest energy and inertia agree in our world.",
    "status": "fails",
    "evidence": [
     "results.json",
@@ -2055,6 +2060,7 @@
     {
      "id": "A1",
      "title": "Oriented observer-patch federation and spherical support",
+     "why": "The screen: observers hold overlapping patches of one sphere.",
      "requires": "Exhibit the local patch algebras and state/record/refinement maps on fielded oriented icosahedral cells, the degree-one spherical support bridge, and a faithful closed twelve-port current response exhausting observable response directions naturally on the declared cover.",
      "sources": [
       "claims/axiom_registry.yaml",
@@ -2077,6 +2083,7 @@
     {
      "id": "A2",
      "title": "Observer agreement",
+     "why": "Public facts exist because overlapping observers agree.",
      "requires": "Transport the same public effects and outcomes across overlapping observers, translations, chains of refinements, and proper carrier rechartings. Derive accepted overlap holonomy and its projective implementer in the connected response group on the same histories, modulo the centralizer.",
      "sources": [
       "claims/axiom_registry.yaml",
@@ -2096,6 +2103,7 @@
     {
      "id": "A3",
      "title": "Conditional maximum randomness",
+     "why": "Observers assume nothing beyond what their records say.",
      "requires": "From the repair and record grammar supply the feasible family, faithful reference and positive weights. Realize its unique weighted relative-entropy minimizer on the jointly separating accessible cover with exact constraint satisfaction and compatibility under overlap and refinement.",
      "sources": [
       "claims/axiom_registry.yaml",
@@ -2106,7 +2114,8 @@
      "note": "With no framed load the candidate is Interval Echo, whose two-observer projection moves rails of loads 0 and 2. A framed load holds at most one unit on a port and has no such rail. No projection, reference or constraint family was built on a framed load.",
      "evidence": [
       "model/candidate_laws/frame_transport/results.json",
-      "model/candidate_laws/interval_echo/projection.json"
+      "model/candidate_laws/interval_echo/projection.json",
+      "model/candidate_laws/interval_echo/projection.py"
      ]
     }
    ]
@@ -2124,6 +2133,7 @@
     {
      "id": "FT-SEAM",
      "title": "Exact directed seam write",
+     "why": "The repair step that every settled record comes from.",
      "requires": "On the blank seam register preserve total integer load, minimize the two squared endpoint loads, use a load-independent fair tie bit, and respect endpoint exchange. Verify the exact decrease for strict classical writes.",
      "sources": [
       "paper/executable_observer_construction.tex",
@@ -2143,6 +2153,7 @@
     {
      "id": "FT-BAND",
      "title": "Native repair selects and the candidate carries the rank-three Gram band",
+     "why": "Repair itself singles out the three directions of space.",
      "requires": "Use the oriented 12-port incidence and the balanced binary repair sector with independent unit-rate seam attempts. Derive the centered mean −L/2 and identify the slow projector G/4. Supply an explicit map intertwining the candidate’s finite response with L/2 on this sector and verify it carries all three directions on the cell.",
      "sources": [
       "paper/screen_microphysics_and_observer_synchronization.tex",
@@ -2162,6 +2173,7 @@
     {
      "id": "FT-RECORD",
      "title": "Orthogonal local pointer records",
+     "why": "A fact gives the same answer when it is read again.",
      "requires": "For a declared finite reader, implement distinguishable orthogonal outcome labels retained in physical registers with a certain immediate reread on the same record.",
      "sources": [
       "paper/executable_observer_construction.tex",
@@ -2181,6 +2193,7 @@
     {
      "id": "FT-LOCAL",
      "title": "Disjoint finite operations preserve a remote marginal",
+     "why": "No observer can signal without contact.",
      "requires": "Give a tensor-factor split and a complete normalized operation acting on finite support. An observer whose registers are entirely disjoint retains its marginal after outcomes are summed.",
      "sources": [
       "paper/executable_observer_construction.tex",
@@ -2200,6 +2213,7 @@
     {
      "id": "FT-FLOW",
      "title": "Finite continuous free evolution",
+     "why": "Quantum theory evolves continuously between readings.",
      "requires": "On the declared finite free sector identify a Hermitian generator and its continuous automorphism flow. The laboratory clock and time-dependent interventions are separate measurements.",
      "sources": [
       "paper/executable_observer_construction.tex",
@@ -2217,25 +2231,9 @@
      ]
     },
     {
-     "id": "FT-PROJECTION",
-     "title": "Two-overlapping-patch information projection",
-     "requires": "On two overlapping two-cell observers with a shared fair record and private mismatch probability 1/4, implement the unique weighted projection to a uniform reference. Check all branches in both orders and distinguish accessible marginals from the unobserved joint coupling.",
-     "sources": [
-      "claims/axiom_registry.yaml",
-      "docs/AXIOM_REFERENCE.md"
-     ],
-     "premises": [],
-     "status": "demonstrated",
-     "note": "The projection holds on the registered load, where the candidate is Interval Echo: its two-observer replay moves rails of loads 0 and 2 through the registered seam. A framed load holds at most one unit on a port and takes no part in the replay.",
-     "evidence": [
-      "model/candidate_laws/frame_transport/results.json",
-      "model/candidate_laws/interval_echo/projection.json",
-      "model/candidate_laws/interval_echo/projection.py"
-     ]
-    },
-    {
      "id": "FT-CONFLUENCE",
      "title": "Consensus on the declared observation quotient",
+     "why": "Every order of repairs leads to the same shared facts.",
      "requires": "Declare the repair relation and protected record equivalence. Prove completeness of normal forms for consistency, joinability of every overlap fork on that quotient, and strictly well-founded descent for accepted nontrivial transactions.",
      "sources": [
       "paper/reality_as_consensus_protocol.tex",
@@ -2250,24 +2248,7 @@
      "evidence": [
       "model/candidate_laws/frame_transport/results.json",
       "model/candidate_laws/interval_echo/consensus.json",
-      "model/candidate_laws/interval_echo/CONSENSUS.md"
-     ]
-    },
-    {
-     "id": "FT-STRICT-WEDGE",
-     "title": "Strict repair with an order-independent endpoint and a retained phase on an intercell wedge",
-     "requires": "Realize strictly descending accepted writes and a common endpoint channel for all blank-collar two-unit inputs on two competing native seams, including coherences. At a fixed winning address perform a local phase read after the write.",
-     "sources": [
-      "model/experiments/interval_echo_consensus/PROTOCOL.md",
-      "model/experiments/interval_echo_consensus/FOLLOWUP.md"
-     ],
-     "premises": [
-      "PR-01"
-     ],
-     "status": "demonstrated",
-     "note": "The strict two-request service holds on the registered load, where the candidate is Interval Echo with its registered wedge and phase records on 20, 80 and 320 cells. A framed load has no input and no memory label of contrast two, so the service accepts no request on it.",
-     "evidence": [
-      "model/candidate_laws/frame_transport/results.json",
+      "model/candidate_laws/interval_echo/CONSENSUS.md",
       "model/experiments/interval_echo_consensus/results.json",
       "model/experiments/interval_echo_consensus/phase.json"
      ]
@@ -2275,6 +2256,7 @@
     {
      "id": "FT-BORN",
      "title": "Operational probability and event additivity",
+     "why": "Measured frequencies in our world follow the Born rule.",
      "requires": "Recover a normalized positive state on public effects with common values for operationally equivalent readings and additive probabilities for jointly realized disjoint effects. Track which quantum instrument and state structure the law supplies.",
      "sources": [
       "paper/observers_are_all_you_need.tex",
@@ -2298,6 +2280,7 @@
     {
      "id": "FT-CURRENT",
      "title": "Faithful twelve-current response on the declared finite sector",
+     "why": "Twelve independent currents force the Standard Model gauge algebra.",
      "requires": "On one cell specify the prepared finite sector and the exact allowed current service. Verify twelve independent visible operators, positive trace form, commutator closure and the proper rotational action needed by the finite Lie-type classification.",
      "sources": [
       "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
@@ -2324,6 +2307,7 @@
     {
      "id": "FT-GLOBAL",
      "title": "Global gauge group and representation attachment",
+     "why": "The global gauge group decides which charges can occur.",
      "requires": "Supply the common-source loop action and exact central kernel, normalization/cover and faithful response on physical carriers. Certify the hypotheses selecting the global quotient and the action on matter.",
      "sources": [
       "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
@@ -2348,6 +2332,7 @@
     {
      "id": "FT-MATTER",
      "title": "Matter-sector and fermion premises",
+     "why": "Quarks and leptons make up the matter of our world.",
      "requires": "Realize on the same source the proposed sector-selection grammar and transport, its physical spin and chirality, and the response under the measured global gauge group. These are prerequisites for interpreting the visible states as matter multiplets.",
      "sources": [
       "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
@@ -2383,6 +2368,7 @@
     {
      "id": "G1",
      "title": "Common proper geometry and observer frames",
+     "why": "Einstein's equation compares regions of one shared geometry.",
      "requires": "Reconstruct one differentiable, stably causal Lorentzian metric on a local domain from the source’s authenticated event order, clocks and volume records. Enroll the theorem’s ten future unit timelike directions in a common orthonormal frame and identify their equal-proper-volume geodesic balls. Control the metric, slices and curvature readout on the same refinement.",
      "sources": [
       "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
@@ -2404,6 +2390,7 @@
     {
      "id": "G2",
      "title": "Regional entropy measures the propagating matter stress",
+     "why": "Gravity follows from entropy when entropy measures matter.",
      "requires": "On each observer’s ball, identify the regional bulk entropy variation with 2π Cℓ times the energy density T(u,u) of the matter that propagates and interacts under the law, with Cℓ = 4πℓ⁴/15. Calibrate the matter readout independently of entropy and curvature and bound the difference on the admitted source variations.",
      "sources": [
       "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
@@ -2423,6 +2410,7 @@
     {
      "id": "G3",
      "title": "Independent conservation of the regional matter stress",
+     "why": "Energy and momentum are conserved in our world.",
      "requires": "Establish covariant conservation of that same stress tensor from matter dynamics in the common metric. Together with the contracted Bianchi identity this fixes a single vacuum term on each connected domain.",
      "sources": [
       "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
@@ -2439,6 +2427,7 @@
     {
      "id": "G4",
      "title": "Stationary generalized entropy at fixed proper volume",
+     "why": "Stationary entropy at fixed volume gives Einstein's equation.",
      "requires": "At the physically selected reference, identify the regional entropy and boundary contribution with a common area normalization. On the admitted source variations and the same fixed-proper-volume balls bound the first variation of bulk entropy plus η times the independently measured area variation.",
      "sources": [
       "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
@@ -2458,6 +2447,7 @@
     {
      "id": "G5",
      "title": "Ten timelike observers and shrinking-ball error control",
+     "why": "Ten observers fix all ten components of Einstein's equation.",
      "requires": "On the ten spanning timelike directions establish the fixed-volume area–curvature expansion, including any slice correction. Bound the bulk, area and stationarity errors uniformly by o(ℓ⁴) on the same shrinking proper balls, and control convergence of the common metric, stress and observer frames so the tensor limit is the Einstein tensor of that metric.",
      "sources": [
       "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
@@ -2476,6 +2466,7 @@
     {
      "id": "G6",
      "title": "Universal coupling and one positive Newton constant",
+     "why": "One Newton constant holds for all matter.",
      "requires": "Calibrate the positive area coefficient on ordinary matter and establish one spacetime-independent positive limit η across observers, probes and admitted excitations. With one vacuum convention, independently test the signed geometry response to collar stress at that same coupling on the matched balls.",
      "sources": [
       "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
@@ -2495,8 +2486,8 @@
   },
   {
    "id": "observer_benchmarks",
-   "title": "Clock dilation, three-dimensional fields, signal timing and bound-pair dynamics",
-   "purpose": "Observers measure how a moving clock runs, whether a field varies along three independent spatial directions, and when a message can first be decoded. They also test whether separated loads form a lasting pair, where it travels and whether it returns, how its clock phase advances, and how its wave frequency depends on momentum.",
+   "title": "Moving clocks, three-dimensional fields, signals and bound matter",
+   "purpose": "Observers measure how a moving clock runs, whether a field varies along three independent spatial directions, and when a message can first be decoded. They also test whether separated loads form a lasting pair and how the frequency of a matter wave depends on its momentum.",
    "reference": "The archived positive and negative controls ran on an eight-slot periodic routing architecture. The historical numbers belong to that apparatus. The candidate columns use the current spherical law and state which preparations, sectors and services produced their records.",
    "sources": [
     "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers",
@@ -2506,6 +2497,7 @@
     {
      "id": "OBS-01",
      "title": "Time dilation of a moving clock",
+     "why": "Moving clocks run slow in our world.",
      "requires": "Measure speed independently. Read a returning finite patch’s evolving hand and its rest companion at home. Reproduce the clock forecast and its tolerance on held journeys, clock constructions and speeds.",
      "context": "On the torus five long-wave moving/rest residuals were at most 0.00371 against a 0.035 limit. A broad packet missed by 0.06546. Two clocks agreed on five journeys. Six bound-clock flights passed the finite-packet correction.",
      "sources": [
@@ -2518,6 +2510,7 @@
     {
      "id": "OBS-02",
      "title": "Three spatial directions in a field measured by observers",
+     "why": "Fields in our world spread in three directions.",
      "requires": "Infer three independent directions and scales from timed patch records. Predict withheld field measurements across stations and refinements and test whether dropping any direction spoils them.",
      "context": "The torus supplied its three spatial routing axes. Nine stations predicted 120 held field values with RMS 0.001103. Omitting successive spatial derivatives raised RMS to 0.3123, 0.3246 and 0.3246. RER also recovered a three-dimensional Gram matrix from native cell records and, in a separate free-field inverse experiment, a supplied cube from eight relabelled channels.",
      "sources": [
@@ -2525,17 +2518,20 @@
       "https://github.com/FloatingPragma/observer-patch-holography/blob/374b2390801842d38de9b9c326e79a8ab29a6be5/model/observer_reconstruction/README.md"
      ],
      "status": "partial",
-     "note": "For every species the relabelled local port records recover a rank-three Gram, and on complete 20-, 80- and 320-cell screens the neighbouring patches decode all 144 held three-sign preparations of one load under the seam law. The forecast at held senders and untested dwell times was run on the registered load only: the arrival table of a framed load needs the flux through the triangles in the model of the reader. The signal is an occupation-probability contrast, and timing and addresses are supplied. A three-dimensional field with independently ranged physical scales and corresponding refined stations remains open.",
+     "note": "For every species the relabelled local port records recover a rank-three Gram, and on complete 20-, 80- and 320-cell screens the neighbouring patches decode all 144 held three-sign preparations of one load under the seam law. The forecast at held senders and untested dwell times was run on the registered load only: the arrival table of a framed load needs the flux through the triangles in the model of the reader. The signal is an occupation-probability contrast, and timing and addresses are supplied. A three-dimensional field with independently ranged physical scales and corresponding refined stations remains open. A two-component description of the neighbours' joint response is off by at least 17.894% for the +2 load and 18.4069% for the −3 load. At exposure 2 no single neighbour resolves all three components.",
      "evidence": [
       "model/candidate_laws/frame_transport/results.json",
       "model/candidate_laws/frame_transport/witness.py",
       "model/evaluation/patch_spatial_readout.py",
-      "model/experiments/interval_echo_space/instrument.py"
+      "model/experiments/interval_echo_space/instrument.py",
+      "model/experiments/interval_echo_space/PROTOCOL.md",
+      "model/experiments/interval_echo_space/result.json"
      ]
     },
     {
      "id": "OBS-03",
      "title": "Earliest decodable message in observer time",
+     "why": "No message outruns light in our world.",
      "requires": "Choose a bit after setup. The receiver commits its answer by independently ranged early and late deadlines on its own patch clock. Test passive signals, every allowed relay and quiet controls. Record both accuracy and rare early clicks.",
      "context": "The torus passive receiver had early probability at most 5.878 × 10⁻³⁵, early balanced decoding at 50% and late decoding at 100%. An addressed relay decoded all 512 bits early. A pulse peak measures a different event from the first usable message.",
      "sources": [
@@ -2547,7 +2543,8 @@
     },
     {
      "id": "OBS-04",
-     "title": "Formation of an enduring pair in an ordinary encounter",
+     "title": "Bound matter forms in an ordinary encounter",
+     "why": "Atoms, nuclei and observers are bound matter.",
      "requires": "Start with separated constituents. A patch records a birth and later an intact pair. Distinguish formation from binding after a measurement or deliberate preparation, report all quiet starts and compare disabled capture.",
      "context": "The archived simple routed encounter formed a pair with probability 1/2 and gave zero when its capture vertex was disabled. Preparation and capture rates depend on the experiment.",
      "sources": [
@@ -2559,32 +2556,9 @@
      "evidence": []
     },
     {
-     "id": "OBS-05",
-     "title": "Direction, coverage and return of a formed pair",
-     "requires": "Register direction by the time order of local station records. Report intended and wrong-way crossings per enrolled start and per crossing for both launch senses. Read the marker and pair at return and include losses.",
-     "context": "The archived late train reached 96.56% in the intended direction among crossings. Early coverage was 9.680% against 10% required. The closed-wire example had about 0.53% breakup after its marker’s second return.",
-     "sources": [
-      "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers"
-     ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
-    },
-    {
-     "id": "OBS-06",
-     "title": "Phase rate of a clock on the formed pair",
-     "requires": "Read the same internal phase at several declared elapsed intervals using local reference records. Include visibility, rate uncertainty, source width, receiver aperture and quiet outcomes.",
-     "context": "At width five the torus array reported 0.000439509–0.000440033 radians per home tick across six durations. The central layer failed. Widening the preparation from three to five changed the array rate by about 31%.",
-     "sources": [
-      "https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers"
-     ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
-    },
-    {
      "id": "OBS-07",
-     "title": "Relativistic matter-wave dispersion of the same formed object",
+     "title": "Relativistic dispersion of matter waves",
+     "why": "Moving particles obey the relativistic energy–momentum relation.",
      "requires": "Independently measure rest frequency, signal speed and spatial phase gradient. Predict the moving object’s frequency in held directions and at multiple wavelengths with a changed-law control.",
      "context": "The archived routed pair passed 14 signed directions at periods 64, 128 and 256, with a 3.5% kinetic tolerance. Halving the spatial weight failed all 42 comparisons. The higher-momentum runs left the smooth regime.",
      "sources": [
@@ -2611,6 +2585,7 @@
     {
      "id": "PATCH-01",
      "title": "A fixed observer reads a material timing record",
+     "why": "Time in OPH is what an observer's own clock records.",
      "requires": "A finite patch reads a local hand or periodic reference from physical registers at more than one setting. State how the source, cadence and readout are supplied.",
      "context": "This finite test credits a readable clock resource with its preparation and range. A universal clock rate or a shared screen-wide history is outside its scope.",
      "sources": [
@@ -2623,21 +2598,9 @@
      "evidence": []
     },
     {
-     "id": "PATCH-02",
-     "title": "Own-history clock transport and fixed-home reunion",
-     "requires": "A finite moving patch physically carries its hand, elapsed count and interval history. At reunion both owners recover the same home/traveller readings through a shared local register. State all supplied movement and gating services.",
-     "context": "This measures local register custody and agreement at one event. A distribution over completed travel schedules also tests the closing filter over its declared finite capacity.",
-     "sources": [
-      "model/candidate_laws/interval_echo/SPEC.md",
-      "model/candidate_laws/interval_echo/clock.py"
-     ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
-    },
-    {
      "id": "PATCH-03",
      "title": "A prepared excitation persists and is locally detectable",
+     "why": "Particles in our world last.",
      "requires": "Give a fixed preparation, a patch readout, delays and a perturbation or interaction-off control. Demonstrate persistence of internal binding or protected local support and specify which is tested.",
      "context": "Later torus work added persistence as an eighth observation. Survival of a prepared state is independently testable and does not imply that the same state forms in a typical encounter.",
      "sources": [
@@ -2655,6 +2618,7 @@
     {
      "id": "PATCH-04",
      "title": "Propagation of a localized defect or bound excitation",
+     "why": "Particles in our world travel and stay the same.",
      "requires": "After a local excitation is identified, another local site or patch detects it with its identifying property intact. Specify whether transport is passive or serviced and keep disappearance and quiet outcomes.",
      "context": "Motion of a bound pair to another seam, transport of a registered load between patches and motion of a phase-carrying particle are distinct measurements. Only the first two meet this bounded location-change test.",
      "sources": [
@@ -2675,6 +2639,7 @@
     {
      "id": "PATCH-05",
      "title": "Smooth 3+1D description of a finite observer menu",
+     "why": "Observers describe their world as a smooth 3+1D spacetime.",
      "requires": "On the same candidate identify the recorded source, clock, positive angular form, radial propagation and refinement assumptions of the smooth-description proposition, or directly verify a declared family of held four-dimensional predictions with quantified errors.",
      "context": "RER’s smooth-effective-descriptions proposition proves approximation of every fixed finite admissible menu on bounded times by a free scalar on a smooth static 1+3 metric under S1 and S2 with radial Dirichlet interval. An earlier eight-channel free-field reconstruction inferred 12 cube edges and rank three, and predicted 16 withheld settings below 3 × 10⁻¹⁴ in probability. A separate 720-branch echosahedral experiment recovered a rank-three Gram matrix from repair records. In the separate 1+3 fresh-seed signature replication the high-carrier arm recovered its threshold signature in 5/5 replicates and the lower arm in 2/5. The margin and ancestry controls failed. The small eigenvalue was about 3 × 10⁻⁵ relative to the largest and the robust signature lost a direction.",
      "sources": [
@@ -2690,6 +2655,7 @@
     {
      "id": "PATCH-06",
      "title": "Three independent spatial response components in local patch records",
+     "why": "An observer finds the three directions in its own records.",
      "requires": "Infer the multiplicity and Gram matrix of the slowest nonconstant response from records of an observer with a finite spatial aperture. Predict new local readouts and bound the loss from a two-component description.",
      "context": "The source supplies one native cell, sharp preparations, complete local detectors, the weak-exposure branch and relative dwell settings. The inverse receives relabelled probabilities and a uniform-hopping model class. It receives no coordinates, spatial dimension, seams or Hamiltonian. The measurement concerns the local angular response. OBS-02 asks whether three directions propagate between observers.",
      "sources": [
@@ -2707,53 +2673,9 @@
      ]
     },
     {
-     "id": "PATCH-07",
-     "title": "Three spatial response components reach neighbouring patches",
-     "requires": "Use native evolution to transmit independently prepared components from one sender to real neighbouring patches. Decode held combinations from local port/quiet counts, test rank-two and sham controls, and check predictions at untrained stations or exposure times.",
-     "context": "This section tests the transfer of prepared local load-probability contrasts on a one-load source. The exposures are externally set. The three receivers contribute separate local inboxes.",
-     "sources": [
-      "model/experiments/interval_echo_space/PROTOCOL.md",
-      "model/experiments/interval_echo_space/FORECAST_PROTOCOL.md"
-     ],
-     "status": "demonstrated",
-     "note": "The registered neighbour readout runs unchanged on one sharp load of each species under the seam law: its sender sites on 20, 80 and 320 cells, its relabellings, its exposures 2 and 4, its gates and its 4,194,304 trials per setting. On the registered load it reproduces the registered result. On each framed load three components are inferred from the home table at all nine sender sites, all nine exact gates pass at both exposures, and all 72 held words are decoded from finite counts at both exposures. The smallest singular value of the neighbours' joint response is 0.250252 to 0.491434 of the largest for the +2 load and 0.263249 to 0.534569 for the −3 load at exposure 2, and a two-component description is off by at least 17.894% and 18.4069%. At exposure 2 no single neighbour resolves all three components. The exposures and addresses are supplied, the signal is an occupation-probability contrast of one load, and the declared service of a gateway takes no part. An independent spatial dimension remains open.",
-     "evidence": [
-      "model/candidate_laws/frame_transport/results.json",
-      "model/candidate_laws/frame_transport/witness.py",
-      "model/experiments/interval_echo_space/instrument.py",
-      "model/experiments/interval_echo_space/PROTOCOL.md",
-      "model/experiments/interval_echo_space/result.json"
-     ]
-    },
-    {
-     "id": "PATCH-08",
-     "title": "Two kinds of material hand agree on the same accepted repair events",
-     "requires": "Compare a transported oscillator with a registered event hand on the same guided journeys and local accepted repair histories. Use independent phase readout, a frozen equivalence margin, rest calibration and a distinct raw-event control.",
-     "context": "The accepted-event oscillator and event hand implement distinct transducers of a common tick stream. The alternative oscillator counts every positive primary. Their comparison isolates the physical event selection.",
-     "sources": [
-      "model/experiments/interval_echo_clock/PROTOCOL.md",
-      "model/experiments/interval_echo_clock/REPLICATION.md"
-     ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
-    },
-    {
-     "id": "PATCH-09",
-     "title": "Optically ranged reunion on held native links and motion schedules",
-     "requires": "A finite home patch measures a reciprocal light time, receives a physical arrival report and reads both elapsed words at reunion. Compare the optical forecast with the material hand for prospectively held schedules on different native links. Require all in-domain tests to meet their frozen uncertainty band, and report overflow and raw-event controls separately.",
-     "sources": [
-      "model/experiments/interval_echo_optics/PROTOCOL.md",
-      "model/experiments/interval_echo_optics/CAPACITY_PROTOCOL.md"
-     ],
-     "context": "The relative pace of the reciprocal light guide and transfer opportunities is provided. Physical link installations with identical service timelines share their statistical cohort.",
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
-    },
-    {
      "id": "PATCH-10",
      "title": "Excess gravity predicted from retained patch records",
+     "why": "Galaxies show more gravity than their visible matter supplies.",
      "requires": "Specify the cut charge and its fluctuations on physical observer records. Use the gravitational response calibrated on ordinary matter to predict excess orbital and lensing signals on independent galaxies with one source law, geometry and uncertainty model.",
      "sources": [
       "cosmology/oph_dark_matter_paper.pdf",
@@ -3255,20 +3177,20 @@
   },
   {
    "id": "gravitational_particle",
-   "title": "Hypothetical gravitational particle",
-   "purpose": "Track a quantum of the gravitational field alongside the Standard Model inventory. A classical spin-two wave and a quantum excitation receive distinct tests.",
+   "title": "Gravitational waves",
+   "purpose": "Detectors in our world record passing gravitational waves. The row asks for the same readings in the world that observers reconstruct. A quantum of the gravitational field has no observation behind it and carries no score.",
    "sources": [
-    "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
-    "claims/physical_identification_registry.json"
+    "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex"
    ],
    "criteria": [
     {
-     "id": "GR-graviton",
-     "title": "Graviton",
-     "requires": "Tie a prepared or emitted neutral excitation to two transverse tidal polarizations on independent observers, a massless spin-two propagation law, universal coupling to stress and a positive quantum one-particle response on the same construction.",
+     "id": "GR-waves",
+     "title": "Gravitational waves",
+     "why": "Detectors in our world have recorded gravitational waves.",
+     "requires": "Record a passing disturbance of the mutual ranges of independent observers with two transverse tidal polarizations. Show that it travels at the speed of light and that its strength follows the stress of its source.",
      "sources": [
+      "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
       "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
-      "paper/archive/observer_patch_holography_as_string_vacuum_selector.tex",
       "Lean/Geometry/VacuumTidalRead.lean"
      ],
      "status": "open",
@@ -3280,8 +3202,8 @@
   {
    "id": "sm-inventory",
    "title": "Standard Model particle identifications",
-   "purpose": "Identify all 17 elementary particle types on one frozen candidate. Each species has a local preparation or production channel, reproducible detection statistics, and a dictionary that distinguishes its nearest alternatives. A declaration of a field or an input mass cannot identify the excitation.",
-   "reference": "Count six quark flavours, three charged leptons, three active neutrino flavour channels, four gauge-boson types and the Higgs. W covers both signs, and the gluon entry covers the eight colour components. Resolve conjugate partners where distinct. Neutrino flavour is defined by weak production and detection; its propagation can mix mass eigenstates. Composite hadrons provide evidence for confined quarks and gluons. The hypothetical graviton has its own gravitational-particle assessment. A sterile neutrino is outside this inventory.",
+   "purpose": "Our world contains these 17 elementary particle types. Identify all of them on one frozen candidate. Each species has a local preparation or production channel, reproducible detection statistics, and a dictionary that distinguishes its nearest alternatives. A declaration of a field or an input mass cannot identify the excitation.",
+   "reference": "Count six quark flavours, three charged leptons, three active neutrino flavour channels, four gauge-boson types and the Higgs. W covers both signs, and the gluon entry covers the eight colour components. Resolve conjugate partners where distinct. Neutrino flavour is defined by weak production and detection; its propagation can mix mass eigenstates. Composite hadrons provide evidence for confined quarks and gluons. A graviton and a sterile neutrino have not been observed and are outside this inventory.",
    "sources": [
     "https://pdg.lbl.gov/2026/listings/contents_listings.html",
     "paper/deriving_the_particle_zoo_from_observer_consistency.tex",

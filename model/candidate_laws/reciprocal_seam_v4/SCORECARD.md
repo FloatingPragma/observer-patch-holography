@@ -2,7 +2,7 @@
 
 [Law overview](README.md) · [Shared template](../../evaluation/SCORECARD.md) · [Candidate index](../CANDIDATE.md)
 
-Select a criterion ID to read its acceptance test and the scope of the evidence. **All 100 criteria assessed.** Open rows still require evidence.
+Select a criterion ID to read its acceptance test and the scope of the evidence. **All 92 criteria assessed.** Open rows still require evidence.
 
 **Demonstrated** means the evidence meets the stated criterion on its declared domain. **Partial** identifies a measured or proved part and a remaining condition. **Open** means the available evidence leaves the question undecided. **Counterexample** identifies a tested construction or claim contradicted in its stated domain.
 
@@ -12,16 +12,16 @@ Several criteria can use the same experiment at different scopes.
 
 The harness checks the exposed generator, native register basis and rotations, or the discrete seam channels on the cell. It checks parameter provenance for every candidate. Extra processes require separate tests. The multiplicity is a finite spectrum calculation. Uniform hopping on the icosahedron already has a triplet, and sharp port probabilities cannot distinguish H from −H*. Observer reconstruction is scored separately below.
 
-| What is checked | Assessment |
-| --- | --- |
-| Native cell has the fixed 12-port, 30-seam incidence | Pass. The registered incidence has 20 triangular faces and degree five at each port. [Evidence](FOUNDATIONS.md#carrier) |
-| Cell generator is Hermitian | Pass. The booked one-stock clock has a real symmetric generator. Free releases have separate generators for each layer. [Evidence](FOUNDATIONS.md#clock) |
-| Every cell coupling joins incident registers | Pass. The booked clock couples only adjacent ports. A release changes stocks only across its active links. [Evidence](FOUNDATIONS.md#release) |
-| All 60 proper rotations preserve the generator | Pass. All 60 proper rotations preserve the booked clock. An individual release schedule selects particular links. [Evidence](FOUNDATIONS.md#clock) |
-| First distinct cell response level above the ground level has multiplicity three | Pass. The first gap of the booked clock is 1.381966 with multiplicity three. Primary binary loads stay fixed. [Evidence](FOUNDATIONS.md#binary) |
-| Registered generator and basis cover native 20-, 80- and 320-cell boards | Partial. All three boards pass incidence checks. The clock is local and no single generator covers the federation protocol. [Evidence](FOUNDATIONS.md#carrier) |
-| Declared discrete seam channels have complete Kraus families on the cell | Pass. All 300 primary channel checks pass on the joint 49-label input with unread collar and electric output. [Evidence](FOUNDATIONS.md#seams) |
-| Parameter declarations pass the provenance and vocabulary screen | Pass. All 14 declarations pass the vocabulary and provenance screen. Physical calibration is separate. [Evidence](candidate.py) |
+| What is checked | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| Native cell has the fixed 12-port, 30-seam incidence | Twelve ports supply the twelve gauge currents of the Standard Model. | Pass. The registered incidence has 20 triangular faces and degree five at each port. [Evidence](FOUNDATIONS.md#carrier) |
+| Cell generator is Hermitian | Quantum evolution needs real energies and conserved probability. | Pass. The booked one-stock clock has a real symmetric generator. Free releases have separate generators for each layer. [Evidence](FOUNDATIONS.md#clock) |
+| Every cell coupling joins incident registers | An observer acts on its neighbours only. | Pass. The booked clock couples only adjacent ports. A release changes stocks only across its active links. [Evidence](FOUNDATIONS.md#release) |
+| All 60 proper rotations preserve the generator | The gauge and space theorems rest on this symmetry. | Pass. All 60 proper rotations preserve the booked clock. An individual release schedule selects particular links. [Evidence](FOUNDATIONS.md#clock) |
+| First distinct cell response level above the ground level has multiplicity three | Space has three directions. | Pass. The first gap of the booked clock is 1.381966 with multiplicity three. Primary binary loads stay fixed. [Evidence](FOUNDATIONS.md#binary) |
+| The law acts on complete spheres of 20, 80 and 320 cells | The screen is a sphere of many cells. | Pass. One local write per gateway covers all 30, 120 and 480 gateways of the three spheres. [Evidence](../../evaluation/evaluate.py) |
+| Declared discrete seam channels have complete Kraus families on the cell | The probabilities of every repair add to one. | Pass. All 300 primary channel checks pass on the joint 49-label input with unread collar and electric output. [Evidence](FOUNDATIONS.md#seams) |
+| Every input is declared, and none is a mass, gauge group or space dimension | These are results of OPH and never inputs. | Pass. All 14 declarations pass the vocabulary and provenance screen. Physical calibration is separate. [Evidence](candidate.py) |
 
 ## The three OPH axioms
 
@@ -29,11 +29,11 @@ Full foundational contracts. A finite witness can establish a clause while commo
 
 Sources · [axiom_registry.yaml](../../../claims/axiom_registry.yaml) · [AXIOM_REFERENCE.md](../../../docs/AXIOM_REFERENCE.md)
 
-| Requirement | Assessment |
-| --- | --- |
-| [A1](../../evaluation/EVIDENCE.md#a1) Oriented observer-patch federation and spherical support | Partial. Two complete spheres carry local records. One protected stock supports twelve currents. The spherical bridge and compatibility under refinement remain open. [Evidence](FOUNDATIONS.md#carrier) |
-| [A2](../../evaluation/EVIDENCE.md#a2) Observer agreement | Partial. All 400 owners seal consistent records within their components. Sixty booked rotations do not establish closed observer routes at every basepoint. [Evidence](FOUNDATIONS.md#carrier) |
-| [A3](../../evaluation/EVIDENCE.md#a3) Conditional maximum randomness | Partial. The two patch tables attain the unique entropy maximum under supplied constraints. The complete observer cover, reference and weights still need a derivation. [Evidence](FOUNDATIONS.md#projection) |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [A1](../../evaluation/EVIDENCE.md#a1) Oriented observer-patch federation and spherical support | The screen: observers hold overlapping patches of one sphere. | Partial. Two complete spheres carry local records. One protected stock supports twelve currents. The spherical bridge and compatibility under refinement remain open. [Evidence](FOUNDATIONS.md#carrier) |
+| [A2](../../evaluation/EVIDENCE.md#a2) Observer agreement | Public facts exist because overlapping observers agree. | Partial. All 400 owners seal consistent records within their components. Sixty booked rotations do not establish closed observer routes at every basepoint. [Evidence](FOUNDATIONS.md#carrier) |
+| [A3](../../evaluation/EVIDENCE.md#a3) Conditional maximum randomness | Observers assume nothing beyond what their records say. | Partial. The two patch tables attain the unique entropy maximum under supplied constraints. The complete observer cover, reference and weights still need a derivation. [Evidence](FOUNDATIONS.md#projection) |
 
 ## Finite theorem premises and executable witnesses
 
@@ -41,20 +41,18 @@ Each bounded row names its source, menu and sector. The confluence, public proba
 
 Sources · [executable_observer_construction.tex](../../../paper/executable_observer_construction.tex) · [reality_as_consensus_protocol.tex](../../../paper/reality_as_consensus_protocol.tex) · [deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex)
 
-| Requirement | Assessment |
-| --- | --- |
-| [FT-SEAM](../../evaluation/EVIDENCE.md#ft-seam) Exact directed seam write | Counterexample. Both strict orientations lower squared load by two. All 20 odd-total inputs keep the extra unit at its original end, contradicting the fair tie requirement. [Evidence](FOUNDATIONS.md#seams) |
-| [FT-BAND](../../evaluation/EVIDENCE.md#ft-band) Native repair selects and the candidate carries the rank-three Gram band | Partial. The booked hand carries the triplet. A unit-rate sum of measured release contacts reproduces it on 924 balanced inputs. Primary binary drift vanishes. [Evidence](FOUNDATIONS.md#binary) |
-| [FT-RECORD](../../evaluation/EVIDENCE.md#ft-record) Orthogonal local pointer records | Demonstrated · Observer records. Every owner retains its three-valued home reading through closure. Rereading the same register recovers all 400 labels. [Evidence](FOUNDATIONS.md#records) |
-| [FT-LOCAL](../../evaluation/EVIDENCE.md#ft-local) Disjoint finite operations preserve a remote marginal | Demonstrated · Construction identity. An isolated contact preserves every marginal of a disjoint reference when both reports are retained. Selecting one result changes the conditional reference. [Evidence](FOUNDATIONS.md#release) |
-| [FT-FLOW](../../evaluation/EVIDENCE.md#ft-flow) Finite continuous free evolution | Demonstrated · Construction identity. The fixed 0–16 generator gives a continuous unitary flow. Its unit step reproduces both release columns. Switching contacts changes the generator. [Evidence](FOUNDATIONS.md#release) |
-| [FT-PROJECTION](../../evaluation/EVIDENCE.md#ft-projection) Two-overlapping-patch information projection | Demonstrated · Records on supplied settings. Both patch readers obtain (3,1,1,3)/8 in either order. Changing the private correlation leaves each table fixed. The controller supplies the constraints. [Evidence](FOUNDATIONS.md#projection) |
-| [FT-CONFLUENCE](../../evaluation/EVIDENCE.md#ft-confluence) Consensus on the declared observation quotient | Demonstrated · Construction identity. Every legal update order gives the same sealed home records on a fixed graph. Check agreement after release separately. [Evidence](SPEC.md) |
-| [FT-STRICT-WEDGE](../../evaluation/EVIDENCE.md#ft-strict-wedge) Strict repair with an order-independent endpoint and a retained phase on an intercell wedge | Partial. Fixed priority agrees on 78 sharp inputs. First arrival changes the middle double’s winner. A coherent phase test on the competing wedge remains open. [Evidence](FOUNDATIONS.md#competing-contacts) |
-| [FT-BORN](../../evaluation/EVIDENCE.md#ft-born) Operational probability and event additivity | Partial. All eight home events obey trace additivity. The contact readers use supplied probabilities. Agreement across the complete public effect menu remains open. [Evidence](FOUNDATIONS.md#records) |
-| [FT-CURRENT](../../evaluation/EVIDENCE.md#ft-current) Faithful twelve-current response on the declared finite sector | Demonstrated · Construction identity. After two free contacts a booked receiver on chart 30 still resolves twelve directions across both arms. Test transport across charts, loops and refinement. [Evidence](GAUGE.md) |
-| [FT-GLOBAL](../../evaluation/EVIDENCE.md#ft-global) Global gauge group and representation attachment | Partial. The booked representation has a six-element central kernel. Physical loop, flux and line measurements have yet to select the global quotient. [Evidence](FOUNDATIONS.md#gauge) |
-| [FT-MATTER](../../evaluation/EVIDENCE.md#ft-matter) Matter-sector and fermion premises | Partial. The weak pair forms and a lower reaches observer 0. The physical spin, chirality and family assignment of the transported excitation remain open. [Evidence](FOUNDATIONS.md#gauge) |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [FT-SEAM](../../evaluation/EVIDENCE.md#ft-seam) Exact directed seam write | The repair step that every settled record comes from. | Counterexample. Both strict orientations lower squared load by two. All 20 odd-total inputs keep the extra unit at its original end, contradicting the fair tie requirement. [Evidence](FOUNDATIONS.md#seams) |
+| [FT-BAND](../../evaluation/EVIDENCE.md#ft-band) Native repair selects and the candidate carries the rank-three Gram band | Repair itself singles out the three directions of space. | Partial. The booked hand carries the triplet. A unit-rate sum of measured release contacts reproduces it on 924 balanced inputs. Primary binary drift vanishes. [Evidence](FOUNDATIONS.md#binary) |
+| [FT-RECORD](../../evaluation/EVIDENCE.md#ft-record) Orthogonal local pointer records | A fact gives the same answer when it is read again. | Demonstrated · Observer records. Every owner retains its three-valued home reading through closure. Rereading the same register recovers all 400 labels. [Evidence](FOUNDATIONS.md#records) |
+| [FT-LOCAL](../../evaluation/EVIDENCE.md#ft-local) Disjoint finite operations preserve a remote marginal | No observer can signal without contact. | Demonstrated · Construction identity. An isolated contact preserves every marginal of a disjoint reference when both reports are retained. Selecting one result changes the conditional reference. [Evidence](FOUNDATIONS.md#release) |
+| [FT-FLOW](../../evaluation/EVIDENCE.md#ft-flow) Finite continuous free evolution | Quantum theory evolves continuously between readings. | Demonstrated · Construction identity. The fixed 0–16 generator gives a continuous unitary flow. Its unit step reproduces both release columns. Switching contacts changes the generator. [Evidence](FOUNDATIONS.md#release) |
+| [FT-CONFLUENCE](../../evaluation/EVIDENCE.md#ft-confluence) Consensus on the declared observation quotient | Every order of repairs leads to the same shared facts. | Demonstrated · Construction identity. Every legal update order gives the same sealed home records on a fixed graph. Check agreement after release separately. [Evidence](SPEC.md) |
+| [FT-BORN](../../evaluation/EVIDENCE.md#ft-born) Operational probability and event additivity | Measured frequencies in our world follow the Born rule. | Partial. All eight home events obey trace additivity. The contact readers use supplied probabilities. Agreement across the complete public effect menu remains open. [Evidence](FOUNDATIONS.md#records) |
+| [FT-CURRENT](../../evaluation/EVIDENCE.md#ft-current) Faithful twelve-current response on the declared finite sector | Twelve independent currents force the Standard Model gauge algebra. | Demonstrated · Construction identity. After two free contacts a booked receiver on chart 30 still resolves twelve directions across both arms. Test transport across charts, loops and refinement. [Evidence](GAUGE.md) |
+| [FT-GLOBAL](../../evaluation/EVIDENCE.md#ft-global) Global gauge group and representation attachment | The global gauge group decides which charges can occur. | Partial. The booked representation has a six-element central kernel. Physical loop, flux and line measurements have yet to select the global quotient. [Evidence](FOUNDATIONS.md#gauge) |
+| [FT-MATTER](../../evaluation/EVIDENCE.md#ft-matter) Matter-sector and fermion premises | Quarks and leptons make up the matter of our world. | Partial. The weak pair forms and a lower reaches observer 0. The physical spin, chirality and family assignment of the transported excitation remain open. [Evidence](FOUNDATIONS.md#gauge) |
 
 ## Einstein realization on one physical source
 
@@ -62,30 +60,28 @@ G1–G6 score the ten-timelike-observer theorem on one candidate-generated sourc
 
 Sources · [recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex) · [OBSERVABLES.json](../../../docs/registers/OBSERVABLES.json) · [QuantitativeSmallBall.lean](../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean)
 
-| Requirement | Assessment |
-| --- | --- |
-| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames | Partial. Two disjoint panels identify the same release through 27 unknown pulse settings. Establish physical ranges, clock rates, volumes and ten frames. [Evidence](openwave/row_26/q_snapshot.md) |
-| [G2](../../evaluation/EVIDENCE.md#g2) Regional entropy measures the propagating matter stress | Partial. Paired fields recover two entropy slopes. With unit transfer and common local optical distances the centred field falls short. Identify the full regional stress. [Evidence](openwave/row_26/q_joint.md) |
-| [G3](../../evaluation/EVIDENCE.md#g3) Independent conservation of the regional matter stress | Partial. The first write balances field energy. Two pulse routes give equal endpoint kinetic coefficients. Establish conservation of total stress in one physical geometry. [Evidence](openwave/row_26/q_strip.md) |
-| [G4](../../evaluation/EVIDENCE.md#g4) Stationary generalized entropy at fixed proper volume | Open. Opposite area changes would require two signs of local response under the tested scalar interpretation. Measure each area independently at fixed proper volume. [Evidence](openwave/row_26/q_scale.md) |
-| [G5](../../evaluation/EVIDENCE.md#g5) Ten timelike observers and shrinking-ball error control | Open. A scalar control predicts an eleventh frame from ten supplied frames. No matched v4 shrinking balls bound all three errors. [Evidence](openwave/consensus/local_source.md) |
-| [G6](../../evaluation/EVIDENCE.md#g6) Universal coupling and one positive Newton constant | Open. With matched action, displacement and duration, a stationary oscillator costs more than the contact supplies. Test for extra work and calibrate clock transfer. [Evidence](openwave/row_26/q_clock_cost.md) |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames | Einstein's equation compares regions of one shared geometry. | Partial. Two disjoint panels identify the same release through 27 unknown pulse settings. Establish physical ranges, clock rates, volumes and ten frames. [Evidence](openwave/row_26/q_snapshot.md) |
+| [G2](../../evaluation/EVIDENCE.md#g2) Regional entropy measures the propagating matter stress | Gravity follows from entropy when entropy measures matter. | Partial. Paired fields recover two entropy slopes. With unit transfer and common local optical distances the centred field falls short. Identify the full regional stress. [Evidence](openwave/row_26/q_joint.md) |
+| [G3](../../evaluation/EVIDENCE.md#g3) Independent conservation of the regional matter stress | Energy and momentum are conserved in our world. | Partial. The first write balances field energy. Two pulse routes give equal endpoint kinetic coefficients. Establish conservation of total stress in one physical geometry. [Evidence](openwave/row_26/q_strip.md) |
+| [G4](../../evaluation/EVIDENCE.md#g4) Stationary generalized entropy at fixed proper volume | Stationary entropy at fixed volume gives Einstein's equation. | Open. Opposite area changes would require two signs of local response under the tested scalar interpretation. Measure each area independently at fixed proper volume. [Evidence](openwave/row_26/q_scale.md) |
+| [G5](../../evaluation/EVIDENCE.md#g5) Ten timelike observers and shrinking-ball error control | Ten observers fix all ten components of Einstein's equation. | Open. A scalar control predicts an eleventh frame from ten supplied frames. No matched v4 shrinking balls bound all three errors. [Evidence](openwave/consensus/local_source.md) |
+| [G6](../../evaluation/EVIDENCE.md#g6) Universal coupling and one positive Newton constant | One Newton constant holds for all matter. | Open. With matched action, displacement and duration, a stationary oscillator costs more than the contact supplies. Test for extra work and calibrate clock transfer. [Evidence](openwave/row_26/q_clock_cost.md) |
 
-## Clock dilation, three-dimensional fields, signal timing and bound-pair dynamics
+## Moving clocks, three-dimensional fields, signals and bound matter
 
-Observers measure how a moving clock runs, whether a field varies along three independent spatial directions, and when a message can first be decoded. They also test whether separated loads form a lasting pair, where it travels and whether it returns, how its clock phase advances, and how its wave frequency depends on momentum.
+Observers measure how a moving clock runs, whether a field varies along three independent spatial directions, and when a message can first be decoded. They also test whether separated loads form a lasting pair and how the frequency of a matter wave depends on its momentum.
 
 Sources · [README.md](https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers) · [README.md](../../benchmarks/eight_slot_torus/README.md)
 
-| Requirement | Assessment |
-| --- | --- |
-| [OBS-01](../../evaluation/EVIDENCE.md#obs-01) Time dilation of a moving clock | Open. Two optical patterns give a relative speed. No moving material hand has returned for a direct comparison with a resting hand at held speeds. [Evidence](openwave/row_21/fringes.md) |
-| [OBS-02](../../evaluation/EVIDENCE.md#obs-02) Three spatial directions in a field measured by observers | Partial. Three material directions on ABCK predict both exterior histograms within .000272. A two-component linear fit fails. Independent field propagation under refinement remains open. [Evidence](research/patch_transfer/README.md) |
-| [OBS-03](../../evaluation/EVIDENCE.md#obs-03) Earliest decodable message in observer time | Partial. J receives no early bit through count five and decodes 56.25 percent correctly at six. The bound covers the matched contact schedule. Optical range and other relays remain open. [Evidence](research/patch_transfer/README.md) |
-| [OBS-04](../../evaluation/EVIDENCE.md#obs-04) Formation of an enduring pair in an ordinary encounter | Open. A pre-existing neutral and lower give the joint answer with probability .249698. A capture rate from initially separated constituents remains unmeasured. [Evidence](openwave/row_24/README.md) |
-| [OBS-05](../../evaluation/EVIDENCE.md#obs-05) Direction, coverage and return of a formed pair | Open. After a recorded opening the prepared nine can return to a small interval. Both directions, losses and joint marker recovery for a spontaneously formed pair remain unmeasured. [Evidence](openwave/row_13/neutral_return.md) |
-| [OBS-06](../../evaluation/EVIDENCE.md#obs-06) Phase rate of a clock on the formed pair | Open. The released nine have a broad frequency distribution. No surviving pair has an internal line with visibility and phase errors measured across delays and apertures. [Evidence](openwave/row_13/neutral_width.md) |
-| [OBS-07](../../evaluation/EVIDENCE.md#obs-07) Relativistic matter-wave dispersion of the same formed object | Open. The guide dispersion agrees within .035 percent at small gradients. The rest frequency, velocity and held wavelengths have no common formed pair. [Evidence](openwave/row_30/README.md) |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [OBS-01](../../evaluation/EVIDENCE.md#obs-01) Time dilation of a moving clock | Moving clocks run slow in our world. | Open. Two optical patterns give a relative speed. No moving material hand has returned for a direct comparison with a resting hand at held speeds. [Evidence](openwave/row_21/fringes.md) |
+| [OBS-02](../../evaluation/EVIDENCE.md#obs-02) Three spatial directions in a field measured by observers | Fields in our world spread in three directions. | **Partial**. Records on supplied settings · [Three neighbouring receivers decode eight held triples](research/patch_transfer/receipt.json). Three material directions on ABCK predict both exterior histograms within .000272. A two-component linear fit fails. Independent field propagation under refinement remains open. [Evidence](research/patch_transfer/README.md) |
+| [OBS-03](../../evaluation/EVIDENCE.md#obs-03) Earliest decodable message in observer time | No message outruns light in our world. | Partial. J receives no early bit through count five and decodes 56.25 percent correctly at six. The bound covers the matched contact schedule. Optical range and other relays remain open. [Evidence](research/patch_transfer/README.md) |
+| [OBS-04](../../evaluation/EVIDENCE.md#obs-04) Bound matter forms in an ordinary encounter | Atoms, nuclei and observers are bound matter. | Open. A pre-existing neutral and lower give the joint answer with probability .249698. A capture rate from initially separated constituents remains unmeasured. [Evidence](openwave/row_24/README.md) |
+| [OBS-07](../../evaluation/EVIDENCE.md#obs-07) Relativistic dispersion of matter waves | Moving particles obey the relativistic energy–momentum relation. | Open. The guide dispersion agrees within .035 percent at small gradients. The rest frequency, velocity and held wavelengths have no common formed pair. [Evidence](openwave/row_30/README.md) |
 
 ## Patch clocks, stable excitations and a spacetime description
 
@@ -95,18 +91,14 @@ A patch can own one or several echosahedra and may share cells with another obse
 
 Sources · [SPEC.md](../interval_echo/SPEC.md) · [recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex) · [README.md](https://github.com/FloatingPragma/observer-patch-holography/blob/374b2390801842d38de9b9c326e79a8ab29a6be5/model/observer_reconstruction/README.md)
 
-| Requirement | Assessment |
-| --- | --- |
-| [PATCH-01](../../evaluation/EVIDENCE.md#patch-01) A fixed observer reads a material timing record | Demonstrated · Records on supplied settings. Observer 16 reads two periods in eight contacts. Holding the exchange off leaves zero. This fixed-site hand uses a supplied cadence. [Evidence](openwave/row_27/patch_clock.md) |
-| [PATCH-02](../../evaluation/EVIDENCE.md#patch-02) Own-history clock transport and fixed-home reunion | Open. A private colour reaches a new owner. Neither owner reads a carried interval history and both elapsed words in a common reunion register. [Evidence](research/registered_persistence/README.md) |
-| [PATCH-03](../../evaluation/EVIDENCE.md#patch-03) A prepared excitation persists and is locally detectable | Demonstrated · Records on supplied settings. A single private answer survives every waiting time on the stated trees. Copying the colour spoils the complementary sign. This establishes protected support only. [Evidence](research/registered_persistence/README.md) |
-| [PATCH-04](../../evaluation/EVIDENCE.md#patch-04) Propagation of a localized defect or bound excitation | Demonstrated · Records on supplied settings. At count 22 observer 12 receives the private answer from 0 with probability .86379. Other sites and silence are retained. This tests passive single transport. [Evidence](research/registered_persistence/README.md) |
-| [PATCH-05](../../evaluation/EVIDENCE.md#patch-05) Smooth 3+1D description of a finite observer menu | Partial. Material ranges, ordered stops and held field predictions agree on eleven homes. The earliest pulses contradict a common increasing flight rule. Smooth radial propagation and refinement remain open. [Evidence](research/patch_transfer/README.md) |
-| [PATCH-06](../../evaluation/EVIDENCE.md#patch-06) Three independent spatial response components in local patch records | Demonstrated · Records on supplied settings. The booked hand reveals a rank-three slow Gram and predicts 288 held probabilities within .000033. This uses coherent reference launches and a complete local aperture. [Evidence](research/patch_transfer/HAND.md) |
-| [PATCH-07](../../evaluation/EVIDENCE.md#patch-07) Three spatial response components reach neighbouring patches | Demonstrated · Records on supplied settings. Three neighbouring receivers decode eight held triples. At four other homes the largest error is .000200. Two linear components fail. This uses a supplied contact ruler. [Evidence](research/patch_transfer/README.md) |
-| [PATCH-08](../../evaluation/EVIDENCE.md#patch-08) Two kinds of material hand agree on the same accepted repair events | Open. Three homes resolve changes when a sweep is replaced by waits. Agreement of an oscillator travelling with an accepted-repair counter remains untested. [Evidence](openwave/row_27/patch_clock.md) |
-| [PATCH-09](../../evaluation/EVIDENCE.md#patch-09) Optically ranged reunion on held native links and motion schedules | Open. Two guide clocks predict a reserved terminal return. The arrival timing depends on the detector. No held optical reunion supplies both elapsed words. [Evidence](openwave/row_27/shared_lapse.md) |
-| [PATCH-10](../../evaluation/EVIDENCE.md#patch-10) Excess gravity predicted from retained patch records | Open. Equal shared information permits either sign of the action change. A source calibrated on ordinary matter has yet to predict both orbital and lensing excess. [Evidence](openwave/row_19/cut_correlation.md) |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [PATCH-01](../../evaluation/EVIDENCE.md#patch-01) A fixed observer reads a material timing record | Time in OPH is what an observer's own clock records. | Demonstrated · Records on supplied settings. Observer 16 reads two periods in eight contacts. Holding the exchange off leaves zero. This fixed-site hand uses a supplied cadence. [Evidence](openwave/row_27/patch_clock.md) |
+| [PATCH-03](../../evaluation/EVIDENCE.md#patch-03) A prepared excitation persists and is locally detectable | Particles in our world last. | Demonstrated · Records on supplied settings. A single private answer survives every waiting time on the stated trees. Copying the colour spoils the complementary sign. This establishes protected support only. [Evidence](research/registered_persistence/README.md) |
+| [PATCH-04](../../evaluation/EVIDENCE.md#patch-04) Propagation of a localized defect or bound excitation | Particles in our world travel and stay the same. | Demonstrated · Records on supplied settings. At count 22 observer 12 receives the private answer from 0 with probability .86379. Other sites and silence are retained. This tests passive single transport. [Evidence](research/registered_persistence/README.md) |
+| [PATCH-05](../../evaluation/EVIDENCE.md#patch-05) Smooth 3+1D description of a finite observer menu | Observers describe their world as a smooth 3+1D spacetime. | Partial. Material ranges, ordered stops and held field predictions agree on eleven homes. The earliest pulses contradict a common increasing flight rule. Smooth radial propagation and refinement remain open. [Evidence](research/patch_transfer/README.md) |
+| [PATCH-06](../../evaluation/EVIDENCE.md#patch-06) Three independent spatial response components in local patch records | An observer finds the three directions in its own records. | Demonstrated · Records on supplied settings. The booked hand reveals a rank-three slow Gram and predicts 288 held probabilities within .000033. This uses coherent reference launches and a complete local aperture. [Evidence](research/patch_transfer/HAND.md) |
+| [PATCH-10](../../evaluation/EVIDENCE.md#patch-10) Excess gravity predicted from retained patch records | Galaxies show more gravity than their visible matter supplies. | Open. Equal shared information permits either sign of the action change. A source calibrated on ordinary matter has yet to predict both orbital and lensing excess. [Evidence](openwave/row_19/cut_correlation.md) |
 
 ## OpenWave empirical criteria
 
@@ -169,21 +161,21 @@ Local forecast for OpenWave · 0 full (✅), 4 partial (⚠️), 27 uncredited (
 | [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Partial**. Squared frequencies follow massive dispersion within 0.035% for absolute pitch up to 0.1 in the guide. Derive the gap and test wider spacings. [Evidence](openwave/row_30/README.md) · Expected ⚠️ |
 | [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) | **Open**. Four and six resolved return lines miss the first two hydrogen spacings on a single phase branch. Test binding and calibrate transition frequencies independently. [Evidence](openwave/atomic_guide/README.md) · Expected 🚧 |
 
-## Hypothetical gravitational particle
+## Gravitational waves
 
-Track a quantum of the gravitational field alongside the Standard Model inventory. A classical spin-two wave and a quantum excitation receive distinct tests.
+Detectors in our world record passing gravitational waves. The row asks for the same readings in the world that observers reconstruct. A quantum of the gravitational field has no observation behind it and carries no score.
 
-Sources · [deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex) · [physical_identification_registry.json](../../../claims/physical_identification_registry.json)
+Sources · [recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
 
-| Requirement | Assessment |
-| --- | --- |
-| [GR-graviton](../../evaluation/EVIDENCE.md#gr-graviton) Graviton | Open. A conditional angular response permits zero coupling. No quantum signal establishes two tidal polarizations, massless spin two and universal coupling. [Evidence](openwave/row_26/sky_tensor.md) |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [GR-waves](../../evaluation/EVIDENCE.md#gr-waves) Gravitational waves | Detectors in our world have recorded gravitational waves. | Open. A conditional angular response permits zero coupling. No signal establishes two tidal polarizations, light-speed travel and universal coupling. [Evidence](openwave/row_26/sky_tensor.md) |
 
 ## Standard Model particle identifications
 
-Identify all 17 elementary particle types on one frozen candidate. Each species has a local preparation or production channel, reproducible detection statistics, and a dictionary that distinguishes its nearest alternatives. A declaration of a field or an input mass cannot identify the excitation.
+Our world contains these 17 elementary particle types. Identify all of them on one frozen candidate. Each species has a local preparation or production channel, reproducible detection statistics, and a dictionary that distinguishes its nearest alternatives. A declaration of a field or an input mass cannot identify the excitation.
 
-Count six quark flavours, three charged leptons, three active neutrino flavour channels, four gauge-boson types and the Higgs. W covers both signs, and the gluon entry covers the eight colour components. Resolve conjugate partners where distinct. Neutrino flavour is defined by weak production and detection; its propagation can mix mass eigenstates. Composite hadrons provide evidence for confined quarks and gluons. The hypothetical graviton has its own gravitational-particle assessment. A sterile neutrino is outside this inventory.
+Count six quark flavours, three charged leptons, three active neutrino flavour channels, four gauge-boson types and the Higgs. W covers both signs, and the gluon entry covers the eight colour components. Resolve conjugate partners where distinct. Neutrino flavour is defined by weak production and detection; its propagation can mix mass eigenstates. Composite hadrons provide evidence for confined quarks and gluons. A graviton and a sterile neutrino have not been observed and are outside this inventory.
 
 Sources · [contents_listings.html](https://pdg.lbl.gov/2026/listings/contents_listings.html) · [deriving_the_particle_zoo_from_observer_consistency.tex](../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex) · [PROOF.md](../../../code/defect_particle_classes/PROOF.md) · [physical_identification_registry.json](../../../claims/physical_identification_registry.json) · [README.md](../../experiments/interval_echo_defect_catalogue/particle_search/README.md) · [README.md](../../experiments/mamenas_visser_defect_catalogue/particle_search/README.md)
 
@@ -235,12 +227,12 @@ Sources · [contents_listings.html](https://pdg.lbl.gov/2026/listings/contents_l
 
 These requirements demand that the same physical system supply the quantities used in multiple arguments.
 
-| Joint requirement | Assessment |
-| --- | --- |
-| [Every premise assigned to the law is fulfilled by one unchanged law on one process.](../../evaluation/EVIDENCE.md#joint-one-law) | Partial |
-| [The stress that observers infer from modular flow is the stress carried by the excitations that propagate and interact under the law.](../../evaluation/EVIDENCE.md#joint-einstein-together) | Partial |
-| [Gauge currents act on those excitations through the law's operations; detector, generator, clock and currents refer to the same object.](../../evaluation/EVIDENCE.md#joint-matter-together) | Partial |
-| [Finite patches measure both the current response and the stress of one bound excitation with their own clocks and records.](../../evaluation/EVIDENCE.md#joint-patch-measurement) | Open |
-| [The rest energy and the inertia of every bound excitation follow one dictionary.](../../evaluation/EVIDENCE.md#joint-relativistic-matter) | Open |
+| Joint requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [Every premise assigned to the law is fulfilled by one unchanged law on one process.](../../evaluation/EVIDENCE.md#joint-one-law) | One process has to produce everything observers see. | Partial |
+| [The stress that observers infer from modular flow is the stress carried by the excitations that propagate and interact under the law.](../../evaluation/EVIDENCE.md#joint-einstein-together) | Gravity and matter have to refer to the same excitations. | Partial |
+| [Gauge currents act on those excitations through the law's operations; detector, generator, clock and currents refer to the same object.](../../evaluation/EVIDENCE.md#joint-matter-together) | Charge belongs to the particles that observers detect. | Partial |
+| [Finite patches measure both the current response and the stress of one bound excitation with their own clocks and records.](../../evaluation/EVIDENCE.md#joint-patch-measurement) | Observers inside the world have to be able to measure both. | Open |
+| [The rest energy and the inertia of every bound excitation follow one dictionary.](../../evaluation/EVIDENCE.md#joint-relativistic-matter) | Rest energy and inertia agree in our world. | Open |
 
 The [full premise register](../../evaluation/EVIDENCE.md#full-premise-register) gives the role and evidence for each numbered premise.

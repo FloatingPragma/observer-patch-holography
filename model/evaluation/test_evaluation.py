@@ -343,13 +343,64 @@ def test_every_existing_law_has_an_explicit_assessment_for_each_required_id():
     assert {'A1', 'A2', 'A3', 'FT-BAND', 'FT-CONFLUENCE'} <= ids
     gravity = next(group for group in assessment.definitions() if group['id'] == 'einstein')
     assert [row['id'] for row in gravity['criteria']] == [f'G{i}' for i in range(1, 7)]
-    assert {key for key in ids if key.startswith('OBS-')} == {f'OBS-{i:02}' for i in range(1, 8)}
+    assert not {key.upper() for key in ids} & set(ev.report.COVERED)
+    assert set(ev.report.COVERED.values()) <= ids
     ow = assessment.read_json(assessment.HERE / 'openwave_criteria.json')['groups'][0]['criteria']
     assert [(row['id'], row['upstream_number']) for row in ow] == [(f'OW-{i:02}', i) for i in range(1, 32)]
 
     for name in laws.names():
         particles = assessment.species_group(laws.load(name))['criteria']
         assert len(particles) == len({r['id'] for r in particles}) == 17
+
+
+def test_every_row_says_in_one_short_sentence_why_oph_needs_it():
+    reasons = {**ev.report.WHY, **ev.JOINT_WHY}
+    assert set(ev.report.WHY) == set(ev.report.CHECKS) and set(ev.JOINT_WHY) == set(ev.JOINT)
+    for group in ev.assessment.definitions():
+        if group['id'] != 'openwave':  # an external benchmark, printed with its own purpose
+            reasons.update({row['id']: row['why'] for row in group['criteria']})
+    assert all(text.endswith('.') and 3 < len(text.split()) <= 12 for text in reasons.values()), reasons
+    assert len(set(reasons.values())) == len(reasons)
+    card = (ev.INDEX.parent / 'reciprocal_seam_v5' / 'SCORECARD.md').read_text(encoding='utf-8')
+    assert all(f'| {text} |' in card for text in reasons.values())
+
+
+def test_identifiers_in_frozen_receipts_lead_to_the_row_that_covers_them():
+    ledger = (ev.HERE / 'EVIDENCE.md').read_text(encoding='utf-8')
+    for old, row in ev.report.COVERED.items():
+        assert f'<a id="{old.lower()}"></a>{old} | [{row}](#{row.lower()})' in ledger
+        assert f'\n### {row}\n' in ledger
+
+
+def test_local_writes_cover_every_gateway_of_three_spheres():
+    from model.executable_model import carrier
+
+    check = ev.sphere_write_check(laws.load('reciprocal_seam_v5'), carrier)
+    assert check['status'] == 'pass' and '30, 120 and 480 gateways' in check['detail']
+
+    class Leaky:
+        PORT_DIMENSION, LABELLING = 49, carrier.CELL_SEAMS
+
+        @staticmethod
+        def seam_kraus(edge, contrast):
+            return (ev.np.eye(49) * 0.9,)
+
+    assert ev.sphere_write_check(Leaky, carrier)['status'] == 'fail'
+
+
+def test_collider_links_open_stored_experiments_on_assessed_rows(tmp_path, monkeypatch):
+    monkeypatch.setattr(ev, 'INDEX', tmp_path / 'CANDIDATE.md')
+    config = tmp_path / 'scalar_channel' / 'scorecard.json'
+    config.parent.mkdir()
+    result = {'candidate': 'scalar_channel', 'requirements': [{'criteria': [{'id': 'A1'}, {'id': 'A2'}]}], 'joint': {}}
+    view = 'https://ldc.floatingpragma.ai/v5/spheres.html'
+    config.write_text(ev.json.dumps({'assessed': ['A1'], 'collider': {'A1': view}}))
+    assert ev.scorecard_scopes([result]) == {'scalar_channel': {'A1'}}
+    assert ev.report.collider(result, 'A1') == f' · [Collider]({view})' and ev.report.collider(result, 'A2') == ''
+    for bad in ({'A2': view}, {'A1': 'https://example.org/x'}, {'A1': 'http://ldc.floatingpragma.ai/v5/'}, [view]):
+        config.write_text(ev.json.dumps({'assessed': ['A1'], 'collider': bad}))
+        with pytest.raises(SystemExit, match='Collider link'):
+            ev.scorecard_scopes([result])
 
 
 def test_mamenas_visser_package_and_historical_id_recover_the_same_evidence():
@@ -379,8 +430,8 @@ def test_readout_matches_the_original_measurement_and_scope_is_preserved():
     original = ev.json.loads((ev.ROOT / m['source']).read_text())
     measured = original['cohorts']['panels']['alternating_2_6']['three_bits']
     assert (m['value'], m['standard_error']) == (measured['ratio'], measured['standard_error'])
-    assert 'supplied' in rows['PATCH-02']['note'].lower()
     assert rows['OBS-01']['status'] == 'partial'
+    assert 'Gate windows and movement are supplied.' in rows['OBS-01']['note']
     assert rows['SM-e']['status'] == 'open'
     assert ev.criterion(result, 'JOINT-relativistic-matter')['status'] == 'fails'
     assert ev.criterion(result, 'pr-43')['status'] == 'fulfilled'

@@ -26,7 +26,7 @@ for both $x$. All choices give the same optimal local records. Thus restriction 
 
 The terminal comparison on the aligned detector yields $q=1/8$ and $P(Y_1=Y_2)=3/4$. With the declared reversed decoder it yields $q=0$ and $P(Y_1=Y_2)=1/2$. This controls what the coarse constraints omit using the same underlying stock and raw read protocol. Including the setting or raw private detectors would change the cover and the feasible family. The counterexample applies to the displayed coarse cover.
 
-The joined overlap therefore supplies the bounded observable content of FT-PROJECTION with a declared detector. Full finite A3 still requires the source-generated observer grammar and factorization theorem, the complete constraints and exact reference and weights derived on that domain, and an injective cover there. The run does not establish optimizer selection by the unaugmented joined law. [FT-PROJECTION](../../evaluation/EVIDENCE.md#ft-projection) · [Finite A3 premise](../../../paper/tex_fragments/PREMISE_BASIS.tex)
+The joined overlap therefore supplies a bounded two-patch case of A3 with a declared detector. Full finite A3 still requires the source-generated observer grammar and factorization theorem, the complete constraints and exact reference and weights derived on that domain, and an injective cover there. The run does not establish optimizer selection by the unaugmented joined law. [A3 criterion](../../evaluation/EVIDENCE.md#a3) · [Finite A3 premise](../../../paper/tex_fragments/PREMISE_BASIS.tex)
 
 Replay from the RER root.
 

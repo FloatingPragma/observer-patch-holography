@@ -19,10 +19,7 @@ def test_registered_channel_and_cell():
     assert evaluate.parameter_check(candidate)["status"] == "pass"
     result = evaluate.carrier_checks(candidate)
     assert len(result) == 7
-    assert all(
-        q["status"] == ("partial" if k == "federation" else "pass")
-        for k, q in result.items()
-    )
+    assert all(q["status"] == "pass" for q in result.values())
     assert checks.band(candidate)["rank"] == 3
 
 

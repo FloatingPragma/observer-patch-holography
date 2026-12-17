@@ -21,7 +21,7 @@ The [release audit](release/README.md) records the Mamenas–Visser nomination, 
 | Criterion | What two observers can now establish |
 | --- | --- |
 | [PATCH-01 · Clock rate](row_03/clock_standard/README.md) | One independent calibration of two material hands predicts their relative accumulated readings on every finite word of the commissioned internal services. |
-| [PATCH-02 · Clock reunion](row_21/pulse_clock/README.md) | A supplied adjacent-port exchange conveys the physical spin hand and its full owner history. Four held round trips give 1,523 agreed local reunion records in 1,536 starts, with all 13 erasures retained. Sixteen held phase forecasts pass. |
+| [OBS-01 · Clock reunion](row_21/pulse_clock/README.md) | A supplied adjacent-port exchange conveys the physical spin hand and its full owner history. Four held round trips give 1,523 agreed local reunion records in 1,536 starts, with all 13 erasures retained. Sixteen held phase forecasts pass. |
 | [PATCH-03 · Protected support](row_04/independent_release/README.md) | Terminal local measurements recover the hidden polarization in every orientation through 150 free services. |
 | [PATCH-04 · Excitation transport](stock_transport/README.md) | Retaining the full comparison stocks carries a marked spin and its quantum correlation with an untouched reference across four links. Four-basis measurements bound arrival fidelity above 0.99998. Discarding the stocks gives zero arrivals. |
 

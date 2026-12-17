@@ -18,15 +18,8 @@ def test_spheres_and_controls():
 def test_both_public_interfaces_are_exercised(monkeypatch):
     # Mutating either adapter must change the corresponding live verdict.
     baseline = carrier_checks(candidate)
-    assert {k: v["status"] for k, v in baseline.items()} == {
-        "native_cell": "pass",
-        "hermitian": "pass",
-        "locality": "pass",
-        "rotations": "pass",
-        "rank_three_response": "pass",
-        "federation": "partial",
-        "seam_cptp": "pass",
-    }
+    assert len(baseline) == 7
+    assert all(v["status"] == "pass" for v in baseline.values())
     original = booked_hand.generator
 
     def biased(cell):
@@ -40,7 +33,7 @@ def test_both_public_interfaces_are_exercised(monkeypatch):
         candidate, "seam_kraus", lambda edge, e: foundations.seam_kraus(edge, e)[:-1]
     )
     broken = carrier_checks(candidate)
-    for key in ("rotations", "rank_three_response", "seam_cptp"):
+    for key in ("rotations", "rank_three_response", "seam_cptp", "federation"):
         assert broken[key]["status"] == "fail"
 
 

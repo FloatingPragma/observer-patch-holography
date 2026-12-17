@@ -12,16 +12,16 @@ Several criteria can use the same experiment at different scopes.
 
 The harness checks the exposed generator, native register basis and rotations, or the discrete seam channels on the cell. It checks parameter provenance for every candidate. Extra processes require separate tests. The multiplicity is a finite spectrum calculation. Uniform hopping on the icosahedron already has a triplet, and sharp port probabilities cannot distinguish H from −H*. Observer reconstruction is scored separately below.
 
-| What is checked | Assessment |
-| --- | --- |
-| Native cell has the fixed 12-port, 30-seam incidence |  |
-| Cell generator is Hermitian |  |
-| Every cell coupling joins incident registers |  |
-| All 60 proper rotations preserve the generator |  |
-| First distinct cell response level above the ground level has multiplicity three |  |
-| Registered generator and basis cover native 20-, 80- and 320-cell boards |  |
-| Declared discrete seam channels have complete Kraus families on the cell |  |
-| Parameter declarations pass the provenance and vocabulary screen |  |
+| What is checked | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| Native cell has the fixed 12-port, 30-seam incidence | Twelve ports supply the twelve gauge currents of the Standard Model. |  |
+| Cell generator is Hermitian | Quantum evolution needs real energies and conserved probability. |  |
+| Every cell coupling joins incident registers | An observer acts on its neighbours only. |  |
+| All 60 proper rotations preserve the generator | The gauge and space theorems rest on this symmetry. |  |
+| First distinct cell response level above the ground level has multiplicity three | Space has three directions. |  |
+| The law acts on complete spheres of 20, 80 and 320 cells | The screen is a sphere of many cells. |  |
+| Declared discrete seam channels have complete Kraus families on the cell | The probabilities of every repair add to one. |  |
+| Every input is declared, and none is a mass, gauge group or space dimension | These are results of OPH and never inputs. |  |
 
 ## The three OPH axioms
 
@@ -29,11 +29,11 @@ Full foundational contracts. A finite witness can establish a clause while commo
 
 Sources · [axiom_registry.yaml](../../../claims/axiom_registry.yaml) · [AXIOM_REFERENCE.md](../../../docs/AXIOM_REFERENCE.md)
 
-| Requirement | Assessment |
-| --- | --- |
-| [A1](../../evaluation/EVIDENCE.md#a1) Oriented observer-patch federation and spherical support |  |
-| [A2](../../evaluation/EVIDENCE.md#a2) Observer agreement |  |
-| [A3](../../evaluation/EVIDENCE.md#a3) Conditional maximum randomness |  |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [A1](../../evaluation/EVIDENCE.md#a1) Oriented observer-patch federation and spherical support | The screen: observers hold overlapping patches of one sphere. |  |
+| [A2](../../evaluation/EVIDENCE.md#a2) Observer agreement | Public facts exist because overlapping observers agree. |  |
+| [A3](../../evaluation/EVIDENCE.md#a3) Conditional maximum randomness | Observers assume nothing beyond what their records say. |  |
 
 ## Finite theorem premises and executable witnesses
 
@@ -41,20 +41,18 @@ Each bounded row names its source, menu and sector. The confluence, public proba
 
 Sources · [executable_observer_construction.tex](../../../paper/executable_observer_construction.tex) · [reality_as_consensus_protocol.tex](../../../paper/reality_as_consensus_protocol.tex) · [deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex)
 
-| Requirement | Assessment |
-| --- | --- |
-| [FT-SEAM](../../evaluation/EVIDENCE.md#ft-seam) Exact directed seam write |  |
-| [FT-BAND](../../evaluation/EVIDENCE.md#ft-band) Native repair selects and the candidate carries the rank-three Gram band |  |
-| [FT-RECORD](../../evaluation/EVIDENCE.md#ft-record) Orthogonal local pointer records |  |
-| [FT-LOCAL](../../evaluation/EVIDENCE.md#ft-local) Disjoint finite operations preserve a remote marginal |  |
-| [FT-FLOW](../../evaluation/EVIDENCE.md#ft-flow) Finite continuous free evolution |  |
-| [FT-PROJECTION](../../evaluation/EVIDENCE.md#ft-projection) Two-overlapping-patch information projection |  |
-| [FT-CONFLUENCE](../../evaluation/EVIDENCE.md#ft-confluence) Consensus on the declared observation quotient |  |
-| [FT-STRICT-WEDGE](../../evaluation/EVIDENCE.md#ft-strict-wedge) Strict repair with an order-independent endpoint and a retained phase on an intercell wedge |  |
-| [FT-BORN](../../evaluation/EVIDENCE.md#ft-born) Operational probability and event additivity |  |
-| [FT-CURRENT](../../evaluation/EVIDENCE.md#ft-current) Faithful twelve-current response on the declared finite sector | **Counterexample**. Observer records · [Two readers resolve six native current directions](../../experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md) |
-| [FT-GLOBAL](../../evaluation/EVIDENCE.md#ft-global) Global gauge group and representation attachment |  |
-| [FT-MATTER](../../evaluation/EVIDENCE.md#ft-matter) Matter-sector and fermion premises |  |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [FT-SEAM](../../evaluation/EVIDENCE.md#ft-seam) Exact directed seam write | The repair step that every settled record comes from. |  |
+| [FT-BAND](../../evaluation/EVIDENCE.md#ft-band) Native repair selects and the candidate carries the rank-three Gram band | Repair itself singles out the three directions of space. |  |
+| [FT-RECORD](../../evaluation/EVIDENCE.md#ft-record) Orthogonal local pointer records | A fact gives the same answer when it is read again. |  |
+| [FT-LOCAL](../../evaluation/EVIDENCE.md#ft-local) Disjoint finite operations preserve a remote marginal | No observer can signal without contact. |  |
+| [FT-FLOW](../../evaluation/EVIDENCE.md#ft-flow) Finite continuous free evolution | Quantum theory evolves continuously between readings. |  |
+| [FT-CONFLUENCE](../../evaluation/EVIDENCE.md#ft-confluence) Consensus on the declared observation quotient | Every order of repairs leads to the same shared facts. |  |
+| [FT-BORN](../../evaluation/EVIDENCE.md#ft-born) Operational probability and event additivity | Measured frequencies in our world follow the Born rule. |  |
+| [FT-CURRENT](../../evaluation/EVIDENCE.md#ft-current) Faithful twelve-current response on the declared finite sector | Twelve independent currents force the Standard Model gauge algebra. | **Counterexample**. Observer records · [Two readers resolve six native current directions](../../experiments/mamenas_visser_family_measurements/gauge_symmetry/README.md) |
+| [FT-GLOBAL](../../evaluation/EVIDENCE.md#ft-global) Global gauge group and representation attachment | The global gauge group decides which charges can occur. |  |
+| [FT-MATTER](../../evaluation/EVIDENCE.md#ft-matter) Matter-sector and fermion premises | Quarks and leptons make up the matter of our world. |  |
 
 ## Einstein realization on one physical source
 
@@ -62,30 +60,28 @@ G1–G6 score the ten-timelike-observer theorem on one candidate-generated sourc
 
 Sources · [recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex) · [OBSERVABLES.json](../../../docs/registers/OBSERVABLES.json) · [QuantitativeSmallBall.lean](../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean)
 
-| Requirement | Assessment |
-| --- | --- |
-| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames | Open |
-| [G2](../../evaluation/EVIDENCE.md#g2) Regional entropy measures the propagating matter stress | Open |
-| [G3](../../evaluation/EVIDENCE.md#g3) Independent conservation of the regional matter stress | Open |
-| [G4](../../evaluation/EVIDENCE.md#g4) Stationary generalized entropy at fixed proper volume | Open |
-| [G5](../../evaluation/EVIDENCE.md#g5) Ten timelike observers and shrinking-ball error control | Open |
-| [G6](../../evaluation/EVIDENCE.md#g6) Universal coupling and one positive Newton constant | Open |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [G1](../../evaluation/EVIDENCE.md#g1) Common proper geometry and observer frames | Einstein's equation compares regions of one shared geometry. | Open |
+| [G2](../../evaluation/EVIDENCE.md#g2) Regional entropy measures the propagating matter stress | Gravity follows from entropy when entropy measures matter. | Open |
+| [G3](../../evaluation/EVIDENCE.md#g3) Independent conservation of the regional matter stress | Energy and momentum are conserved in our world. | Open |
+| [G4](../../evaluation/EVIDENCE.md#g4) Stationary generalized entropy at fixed proper volume | Stationary entropy at fixed volume gives Einstein's equation. | Open |
+| [G5](../../evaluation/EVIDENCE.md#g5) Ten timelike observers and shrinking-ball error control | Ten observers fix all ten components of Einstein's equation. | Open |
+| [G6](../../evaluation/EVIDENCE.md#g6) Universal coupling and one positive Newton constant | One Newton constant holds for all matter. | Open |
 
-## Clock dilation, three-dimensional fields, signal timing and bound-pair dynamics
+## Moving clocks, three-dimensional fields, signals and bound matter
 
-Observers measure how a moving clock runs, whether a field varies along three independent spatial directions, and when a message can first be decoded. They also test whether separated loads form a lasting pair, where it travels and whether it returns, how its clock phase advances, and how its wave frequency depends on momentum.
+Observers measure how a moving clock runs, whether a field varies along three independent spatial directions, and when a message can first be decoded. They also test whether separated loads form a lasting pair and how the frequency of a matter wave depends on its momentum.
 
 Sources · [README.md](https://github.com/FloatingPragma/observer-patch-holography/blob/cea95a7e62df1059bc55b299339ea45c09159977/model/README.md#measured-on-simulated-observers) · [README.md](../../benchmarks/eight_slot_torus/README.md)
 
-| Requirement | Assessment |
-| --- | --- |
-| [OBS-01](../../evaluation/EVIDENCE.md#obs-01) Time dilation of a moving clock | **Partial**. Records on supplied settings · [Two returning material hands on a common pulse clock at independently ranged speeds](openwave/row_21/pulse_clock/README.md) |
-| [OBS-02](../../evaluation/EVIDENCE.md#obs-02) Three spatial directions in a field measured by observers |  |
-| [OBS-03](../../evaluation/EVIDENCE.md#obs-03) Earliest decodable message in observer time |  |
-| [OBS-04](../../evaluation/EVIDENCE.md#obs-04) Formation of an enduring pair in an ordinary encounter |  |
-| [OBS-05](../../evaluation/EVIDENCE.md#obs-05) Direction, coverage and return of a formed pair |  |
-| [OBS-06](../../evaluation/EVIDENCE.md#obs-06) Phase rate of a clock on the formed pair |  |
-| [OBS-07](../../evaluation/EVIDENCE.md#obs-07) Relativistic matter-wave dispersion of the same formed object |  |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [OBS-01](../../evaluation/EVIDENCE.md#obs-01) Time dilation of a moving clock | Moving clocks run slow in our world. | **Partial**. Records on supplied settings · [Two returning material hands on a common pulse clock at independently ranged speeds](openwave/row_21/pulse_clock/README.md) |
+| [OBS-02](../../evaluation/EVIDENCE.md#obs-02) Three spatial directions in a field measured by observers | Fields in our world spread in three directions. |  |
+| [OBS-03](../../evaluation/EVIDENCE.md#obs-03) Earliest decodable message in observer time | No message outruns light in our world. |  |
+| [OBS-04](../../evaluation/EVIDENCE.md#obs-04) Bound matter forms in an ordinary encounter | Atoms, nuclei and observers are bound matter. |  |
+| [OBS-07](../../evaluation/EVIDENCE.md#obs-07) Relativistic dispersion of matter waves | Moving particles obey the relativistic energy–momentum relation. |  |
 
 ## Patch clocks, stable excitations and a spacetime description
 
@@ -95,18 +91,14 @@ A patch can own one or several echosahedra and may share cells with another obse
 
 Sources · [SPEC.md](../interval_echo/SPEC.md) · [recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex) · [README.md](https://github.com/FloatingPragma/observer-patch-holography/blob/374b2390801842d38de9b9c326e79a8ab29a6be5/model/observer_reconstruction/README.md)
 
-| Requirement | Assessment |
-| --- | --- |
-| [PATCH-01](../../evaluation/EVIDENCE.md#patch-01) A fixed observer reads a material timing record | **Demonstrated**. Observer records · [Two local material clocks predict each other's held readings on changing seams](openwave/row_03/clock_standard/README.md) |
-| [PATCH-02](../../evaluation/EVIDENCE.md#patch-02) Own-history clock transport and fixed-home reunion | **Demonstrated**. Observer records · [Two owners read both hands and the full moving history through one local reunion register](openwave/row_21/pulse_clock/README.md) |
-| [PATCH-03](../../evaluation/EVIDENCE.md#patch-03) A prepared excitation persists and is locally detectable | **Demonstrated**. Observer records · [Terminal purity census identifies a protected local excitation through 150 free bookings](openwave/row_04/independent_release/README.md) |
-| [PATCH-04](../../evaluation/EVIDENCE.md#patch-04) Propagation of a localized defect or bound excitation | **Demonstrated**. Observer records · [Reference-entangled marked material detected after four serviced hops](openwave/stock_transport/README.md) |
-| [PATCH-05](../../evaluation/EVIDENCE.md#patch-05) Smooth 3+1D description of a finite observer menu |  |
-| [PATCH-06](../../evaluation/EVIDENCE.md#patch-06) Three independent spatial response components in local patch records |  |
-| [PATCH-07](../../evaluation/EVIDENCE.md#patch-07) Three spatial response components reach neighbouring patches |  |
-| [PATCH-08](../../evaluation/EVIDENCE.md#patch-08) Two kinds of material hand agree on the same accepted repair events |  |
-| [PATCH-09](../../evaluation/EVIDENCE.md#patch-09) Optically ranged reunion on held native links and motion schedules |  |
-| [PATCH-10](../../evaluation/EVIDENCE.md#patch-10) Excess gravity predicted from retained patch records | Open |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [PATCH-01](../../evaluation/EVIDENCE.md#patch-01) A fixed observer reads a material timing record | Time in OPH is what an observer's own clock records. | **Demonstrated**. Observer records · [Two local material clocks predict each other's held readings on changing seams](openwave/row_03/clock_standard/README.md) |
+| [PATCH-03](../../evaluation/EVIDENCE.md#patch-03) A prepared excitation persists and is locally detectable | Particles in our world last. | **Demonstrated**. Observer records · [Terminal purity census identifies a protected local excitation through 150 free bookings](openwave/row_04/independent_release/README.md) |
+| [PATCH-04](../../evaluation/EVIDENCE.md#patch-04) Propagation of a localized defect or bound excitation | Particles in our world travel and stay the same. | **Demonstrated**. Observer records · [Reference-entangled marked material detected after four serviced hops](openwave/stock_transport/README.md) |
+| [PATCH-05](../../evaluation/EVIDENCE.md#patch-05) Smooth 3+1D description of a finite observer menu | Observers describe their world as a smooth 3+1D spacetime. |  |
+| [PATCH-06](../../evaluation/EVIDENCE.md#patch-06) Three independent spatial response components in local patch records | An observer finds the three directions in its own records. |  |
+| [PATCH-10](../../evaluation/EVIDENCE.md#patch-10) Excess gravity predicted from retained patch records | Galaxies show more gravity than their visible matter supplies. | Open |
 
 ## OpenWave empirical criteria
 
@@ -167,21 +159,21 @@ Sources · [MODELS.md L94-L137](https://github.com/openwave-labs/openwave/blob/4
 | [OW-30](../../evaluation/EVIDENCE.md#ow-30) Quantum wave equation (Klein-Gordon) (dynamic) | **Partial**. Records on supplied settings · [Dispersion of ordinary matter and the range of its public booking signal](openwave/row_30/autonomous_modes/README.md) |
 | [OW-31](../../evaluation/EVIDENCE.md#ow-31) Orbital quantization (atomic structure) (static) | **Demonstrated**. Records on supplied settings · [Four hydrogen-like bound standing modes on the supplied radial probe, with all three higher bindings within 5%](openwave/row_31/coulomb_spectrum/README.md). OpenWave · [🚧 M10 Interval Echo](https://github.com/openwave-labs/openwave/blob/88bc21747808ac6acca23d35e8f2c2372a4906e5/MODELS.md#L468). Mamenas–Visser full-credit submission · [HOLD](openwave/review_packets/row_31_source_review/README.md) |
 
-## Hypothetical gravitational particle
+## Gravitational waves
 
-Track a quantum of the gravitational field alongside the Standard Model inventory. A classical spin-two wave and a quantum excitation receive distinct tests.
+Detectors in our world record passing gravitational waves. The row asks for the same readings in the world that observers reconstruct. A quantum of the gravitational field has no observation behind it and carries no score.
 
-Sources · [deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex) · [physical_identification_registry.json](../../../claims/physical_identification_registry.json)
+Sources · [recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex)
 
-| Requirement | Assessment |
-| --- | --- |
-| [GR-graviton](../../evaluation/EVIDENCE.md#gr-graviton) Graviton |  |
+| Requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [GR-waves](../../evaluation/EVIDENCE.md#gr-waves) Gravitational waves | Detectors in our world have recorded gravitational waves. |  |
 
 ## Standard Model particle identifications
 
-Identify all 17 elementary particle types on one frozen candidate. Each species has a local preparation or production channel, reproducible detection statistics, and a dictionary that distinguishes its nearest alternatives. A declaration of a field or an input mass cannot identify the excitation.
+Our world contains these 17 elementary particle types. Identify all of them on one frozen candidate. Each species has a local preparation or production channel, reproducible detection statistics, and a dictionary that distinguishes its nearest alternatives. A declaration of a field or an input mass cannot identify the excitation.
 
-Count six quark flavours, three charged leptons, three active neutrino flavour channels, four gauge-boson types and the Higgs. W covers both signs, and the gluon entry covers the eight colour components. Resolve conjugate partners where distinct. Neutrino flavour is defined by weak production and detection; its propagation can mix mass eigenstates. Composite hadrons provide evidence for confined quarks and gluons. The hypothetical graviton has its own gravitational-particle assessment. A sterile neutrino is outside this inventory.
+Count six quark flavours, three charged leptons, three active neutrino flavour channels, four gauge-boson types and the Higgs. W covers both signs, and the gluon entry covers the eight colour components. Resolve conjugate partners where distinct. Neutrino flavour is defined by weak production and detection; its propagation can mix mass eigenstates. Composite hadrons provide evidence for confined quarks and gluons. A graviton and a sterile neutrino have not been observed and are outside this inventory.
 
 Sources · [contents_listings.html](https://pdg.lbl.gov/2026/listings/contents_listings.html) · [deriving_the_particle_zoo_from_observer_consistency.tex](../../../paper/deriving_the_particle_zoo_from_observer_consistency.tex) · [PROOF.md](../../../code/defect_particle_classes/PROOF.md) · [physical_identification_registry.json](../../../claims/physical_identification_registry.json) · [README.md](../../experiments/interval_echo_defect_catalogue/particle_search/README.md) · [README.md](../../experiments/mamenas_visser_defect_catalogue/particle_search/README.md)
 
@@ -231,12 +223,12 @@ Sources · [contents_listings.html](https://pdg.lbl.gov/2026/listings/contents_l
 
 These requirements demand that the same physical system supply the quantities used in multiple arguments.
 
-| Joint requirement | Assessment |
-| --- | --- |
-| [Every premise assigned to the law is fulfilled by one unchanged law on one process.](../../evaluation/EVIDENCE.md#joint-one-law) |  |
-| [The stress that observers infer from modular flow is the stress carried by the excitations that propagate and interact under the law.](../../evaluation/EVIDENCE.md#joint-einstein-together) | Open |
-| [Gauge currents act on those excitations through the law's operations; detector, generator, clock and currents refer to the same object.](../../evaluation/EVIDENCE.md#joint-matter-together) |  |
-| [Finite patches measure both the current response and the stress of one bound excitation with their own clocks and records.](../../evaluation/EVIDENCE.md#joint-patch-measurement) |  |
-| [The rest energy and the inertia of every bound excitation follow one dictionary.](../../evaluation/EVIDENCE.md#joint-relativistic-matter) |  |
+| Joint requirement | Why OPH needs it | Assessment |
+| --- | --- | --- |
+| [Every premise assigned to the law is fulfilled by one unchanged law on one process.](../../evaluation/EVIDENCE.md#joint-one-law) | One process has to produce everything observers see. |  |
+| [The stress that observers infer from modular flow is the stress carried by the excitations that propagate and interact under the law.](../../evaluation/EVIDENCE.md#joint-einstein-together) | Gravity and matter have to refer to the same excitations. | Open |
+| [Gauge currents act on those excitations through the law's operations; detector, generator, clock and currents refer to the same object.](../../evaluation/EVIDENCE.md#joint-matter-together) | Charge belongs to the particles that observers detect. |  |
+| [Finite patches measure both the current response and the stress of one bound excitation with their own clocks and records.](../../evaluation/EVIDENCE.md#joint-patch-measurement) | Observers inside the world have to be able to measure both. |  |
+| [The rest energy and the inertia of every bound excitation follow one dictionary.](../../evaluation/EVIDENCE.md#joint-relativistic-matter) | Rest energy and inertia agree in our world. |  |
 
 The [full premise register](../../evaluation/EVIDENCE.md#full-premise-register) gives the role and evidence for each numbered premise.

@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import operator
 import re
 import sys
@@ -28,6 +29,7 @@ SCORECARD = HERE / 'SCORECARD.md'
 INDEX = ROOT / 'model' / 'candidate_laws' / 'CANDIDATE.md'
 BEGIN, END = '<!-- CANDIDATES:BEGIN -->', '<!-- CANDIDATES:END -->'
 STATUSES = ('fulfilled', 'partial', 'open', 'fails')
+COLLIDER = re.compile(r'https://ldc\.floatingpragma\.ai/\S+')
 PROVENANCE = ('designed', 'calibrated', 'derived')
 FORBIDDEN = ('particle mass', 'mass ratio', 'mixing angle', 'spatial dimension', 'number of dimensions',
              'spacetime metric', 'lattice', 'gauge group')
@@ -41,6 +43,13 @@ JOINT = {
     'patch-measurement': 'Finite patches measure both the current response and the stress of one bound excitation '
                          'with their own clocks and records.',
     'relativistic-matter': 'The rest energy and the inertia of every bound excitation follow one dictionary.',
+}
+JOINT_WHY = {
+    'one-law': 'One process has to produce everything observers see.',
+    'einstein-together': 'Gravity and matter have to refer to the same excitations.',
+    'matter-together': 'Charge belongs to the particles that observers detect.',
+    'patch-measurement': 'Observers inside the world have to be able to measure both.',
+    'relativistic-matter': 'Rest energy and inertia agree in our world.',
 }
 
 
@@ -184,6 +193,7 @@ def carrier_checks(cand):
         return out
     if hasattr(cand, 'seam_kraus'):
         out['seam_cptp'] = seam_channel_check(cand)
+    writes = None
     if not hasattr(cand, 'generator') and (getattr(cand, 'BOOKED_PROTOCOL', False) or 'seam_cptp' in out):
         # A booked hand can have a generator even when the full protocol has none.
         hand = getattr(cand, 'BOOKED_CELL', None)
@@ -191,6 +201,7 @@ def carrier_checks(cand):
             return out
         if tuple(hand.LABELLING) != tuple(cand.LABELLING):
             fail(f'{cand.NAME}: booked hand uses different port labels')
+        writes = cand if 'seam_cptp' in out else None
         cand = hand
     cell = fixed.cell()
     H = dense(cand.generator(cell))
@@ -234,8 +245,49 @@ def carrier_checks(cand):
         out['rotations'] = {'status': 'pass' if worst < 1e-10 else 'fail',
                             'detail': f'commutes with the sixty rotations of the cell (largest defect {roundoff(worst)})'}
     out['rank_three_response'] = rank_check(cand.response(cell), H, labels)
-    out['federation'] = federation_check(cand, cell_keys, iso, fixed)
+    # A law of local writes needs no generator for the whole sphere, which would be a global clock.
+    out['federation'] = sphere_write_check(writes, fixed) if writes else federation_check(cand, cell_keys, iso, fixed)
     return out
+
+
+def sphere_write_check(cand, fixed):
+    """Visit every gateway of each registered sphere once with the law's own seam write."""
+    from model.executable_model.validation import registered_seam_digest
+
+    size = math.isqrt(cand.PORT_DIMENSION)
+    if size * size != cand.PORT_DIMENSION:
+        return {'status': 'partial', 'detail': 'the seam write does not act on two equal stocks'}
+    family = [np.asarray(k) for k in cand.seam_kraus(cand.LABELLING[0], 0.0)]
+    for edge in cand.LABELLING[1:]:
+        other = [np.asarray(k) for k in cand.seam_kraus(edge, 0.0)]
+        if len(other) != len(family) or any(not np.array_equal(a, b) for a, b in zip(family, other, strict=True)):
+            return {'status': 'partial', 'detail': 'the seam write depends on the seam'}
+    weight = np.abs(np.stack(family)) ** 2
+    covered = []
+    for level in (0, 1, 2):
+        sphere = fixed.federation(level)
+        try:
+            registered_seam_digest(sphere, level)
+        except ValueError as exc:
+            return {'status': 'fail', 'detail': str(exc)}
+        rng = np.random.default_rng(level)
+        stock = rng.integers(size, size=sphere.n // 12)
+        visits = np.zeros_like(stock)
+        gateways = [(a // 12, b // 12) for a, b in sphere.seams if a // 12 != b // 12]
+        for k in rng.permutation(len(gateways)):
+            pair = list(gateways[k])
+            branch = weight[:, :, size * stock[pair[0]] + stock[pair[1]]].ravel()
+            if abs(branch.sum() - 1) > 1e-12:
+                return {'status': 'fail', 'detail': f'level {level}: a write loses probability'}
+            stock[pair] = divmod(rng.choice(branch.size, p=branch / branch.sum()) % cand.PORT_DIMENSION, size)
+            visits[pair] += 1
+        if not (visits == 3).all():
+            return {'status': 'fail', 'detail': f'level {level}: a cell misses one of its three gateways'}
+        covered.append(len(gateways))
+    counts = f'{covered[0]}, {covered[1]} and {covered[2]}'
+    return {'status': 'pass', 'detail': f'one write on each of the {counts} gateways of the 20-, 80- and 320-cell spheres',
+            'scorecard_summary': f'One local write per gateway covers all {counts} gateways of the three spheres.',
+            'source': 'model/evaluation/evaluate.py'}
 
 
 def rank_check(response, generator, labels):
@@ -421,7 +473,7 @@ def joint_rows(cand, premises):
             pending = [r['id'] for r in premises if r['role'] == 'law' and r['status'] != 'fulfilled']
             if pending:
                 fail(f'{cand.NAME} {key}: undischarged law premises {pending}')
-        out[key] = {'requirement': text, 'status': status, 'evidence': decl.get('evidence', []),
+        out[key] = {'requirement': text, 'why': JOINT_WHY[key], 'status': status, 'evidence': decl.get('evidence', []),
                     'note': decl.get('note', ''),
                     **({'counterexample': decl['counterexample']} if 'counterexample' in decl else {})}
     return out
@@ -436,7 +488,7 @@ def evaluate(name, shared=None):
         if key not in checks or not summary.strip():
             fail(f'{name}: scope note without a live carrier result for {key}')
         evidence_ok(cand, [source])
-        if checks[key]['status'] != 'fail':
+        if checks[key]['status'] != 'fail' and 'scorecard_summary' not in checks[key]:
             checks[key].update(scorecard_summary=summary, source=f'model/candidate_laws/{name}/{source}')
     premises = premise_rows(cand, premise_register(), roles)
     summary = {role: {s: sum(1 for r in premises if r['role'] == role and r['status'] == s) for s in STATUSES}
@@ -464,7 +516,8 @@ def scorecard_scopes(results):
             if setting['blank']:
                 scopes[name] = set()
             continue
-        if not isinstance(setting, dict) or set(setting) != {'assessed'} or not isinstance(setting['assessed'], list):
+        if (not isinstance(setting, dict) or set(setting) - {'collider'} != {'assessed'}
+                or not isinstance(setting['assessed'], list)):
             fail(f'{name}: scorecard.json requires a Boolean blank or a list of assessed row IDs')
         rows = setting['assessed']
         known = {row['id'] for group in result['requirements'] for row in group['criteria']}
@@ -473,6 +526,11 @@ def scorecard_scopes(results):
         if any(not isinstance(row, str) or row not in known for row in rows) or len(rows) != len(set(rows)):
             fail(f'{name}: assessed scorecard rows must be distinct known IDs')
         scopes[name] = set(rows)
+        views = setting.get('collider', {})
+        if not isinstance(views, dict) or not set(views) <= scopes[name] or not all(
+                isinstance(v, str) and COLLIDER.fullmatch(v) for v in views.values()):
+            fail(f'{name}: a Collider link belongs to an assessed row and opens a stored experiment')
+        result['collider'] = views
     return scopes
 
 
@@ -481,7 +539,7 @@ def outputs(results):
     files = {SCORECARD: report.scorecard(results[:1], template=True)}
     for result in results:
         directory = INDEX.parent / laws.package_name(result['candidate'])
-        files[directory / 'EVALUATION.json'] = dumps(result)
+        files[directory / 'EVALUATION.json'] = dumps({k: v for k, v in result.items() if k != 'collider'})
         files[directory / 'SCORECARD.md'] = report.scorecard([result], directory, scopes=scopes)
     files[HERE / 'EVIDENCE.md'] = report.evidence_ledger(results)
     text = INDEX.read_text(encoding='utf-8')
@@ -517,6 +575,8 @@ def main(argv=None):
     args = ap.parse_args(argv)
     if (args.write or args.check) and (args.law or args.criterion):
         ap.error('--write and --check evaluate every candidate')
+    if args.criterion:
+        args.criterion = report.COVERED.get(args.criterion.upper(), args.criterion)
     order = sorted(laws.names(), key=lambda n: (laws.load(n).ROLE != 'main', n))
     shared = assessment.definitions()
     results = [evaluate(n, shared) for n in ([args.law] if args.law else order)]

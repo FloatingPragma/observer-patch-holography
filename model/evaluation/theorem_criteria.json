@@ -18,6 +18,7 @@
         {
           "id": "A1",
           "title": "Oriented observer-patch federation and spherical support",
+          "why": "The screen: observers hold overlapping patches of one sphere.",
           "requires": "Exhibit the local patch algebras and state/record/refinement maps on fielded oriented icosahedral cells, the degree-one spherical support bridge, and a faithful closed twelve-port current response exhausting observable response directions naturally on the declared cover.",
           "sources": [
             "claims/axiom_registry.yaml",
@@ -57,6 +58,7 @@
         {
           "id": "A2",
           "title": "Observer agreement",
+          "why": "Public facts exist because overlapping observers agree.",
           "requires": "Transport the same public effects and outcomes across overlapping observers, translations, chains of refinements, and proper carrier rechartings. Derive accepted overlap holonomy and its projective implementer in the connected response group on the same histories, modulo the centralizer.",
           "sources": [
             "claims/axiom_registry.yaml",
@@ -111,6 +113,7 @@
         {
           "id": "A3",
           "title": "Conditional maximum randomness",
+          "why": "Observers assume nothing beyond what their records say.",
           "requires": "From the repair and record grammar supply the feasible family, faithful reference and positive weights. Realize its unique weighted relative-entropy minimizer on the jointly separating accessible cover with exact constraint satisfaction and compatibility under overlap and refinement.",
           "sources": [
             "claims/axiom_registry.yaml",
@@ -176,6 +179,7 @@
         {
           "id": "FT-SEAM",
           "title": "Exact directed seam write",
+          "why": "The repair step that every settled record comes from.",
           "requires": "On the blank seam register preserve total integer load, minimize the two squared endpoint loads, use a load-independent fair tie bit, and respect endpoint exchange. Verify the exact decrease for strict classical writes.",
           "sources": [
             "paper/executable_observer_construction.tex",
@@ -224,6 +228,7 @@
         {
           "id": "FT-BAND",
           "title": "Native repair selects and the candidate carries the rank-three Gram band",
+          "why": "Repair itself singles out the three directions of space.",
           "requires": "Use the oriented 12-port incidence and the balanced binary repair sector with independent unit-rate seam attempts. Derive the centered mean −L/2 and identify the slow projector G/4. Supply an explicit map intertwining the candidate’s finite response with L/2 on this sector and verify it carries all three directions on the cell.",
           "sources": [
             "paper/screen_microphysics_and_observer_synchronization.tex",
@@ -305,6 +310,7 @@
         {
           "id": "FT-RECORD",
           "title": "Orthogonal local pointer records",
+          "why": "A fact gives the same answer when it is read again.",
           "requires": "For a declared finite reader, implement distinguishable orthogonal outcome labels retained in physical registers with a certain immediate reread on the same record.",
           "sources": [
             "paper/executable_observer_construction.tex",
@@ -393,6 +399,7 @@
         {
           "id": "FT-LOCAL",
           "title": "Disjoint finite operations preserve a remote marginal",
+          "why": "No observer can signal without contact.",
           "requires": "Give a tensor-factor split and a complete normalized operation acting on finite support. An observer whose registers are entirely disjoint retains its marginal after outcomes are summed.",
           "sources": [
             "paper/executable_observer_construction.tex",
@@ -461,6 +468,7 @@
         {
           "id": "FT-FLOW",
           "title": "Finite continuous free evolution",
+          "why": "Quantum theory evolves continuously between readings.",
           "requires": "On the declared finite free sector identify a Hermitian generator and its continuous automorphism flow. The laboratory clock and time-dependent interventions are separate measurements.",
           "sources": [
             "paper/executable_observer_construction.tex",
@@ -529,42 +537,9 @@
           }
         },
         {
-          "id": "FT-PROJECTION",
-          "title": "Two-overlapping-patch information projection",
-          "requires": "On two overlapping two-cell observers with a shared fair record and private mismatch probability 1/4, implement the unique weighted projection to a uniform reference. Check all branches in both orders and distinguish accessible marginals from the unobserved joint coupling.",
-          "sources": [
-            "claims/axiom_registry.yaml",
-            "docs/AXIOM_REFERENCE.md"
-          ],
-          "premises": [],
-          "results": {
-            "interval_echo": {
-              "status": "demonstrated",
-              "note": "The controller sets Y=X xor (c1 and c2), giving mismatch 1/4. Its 32 branches implement the entropy-maximizing table for the imposed marginals; no native selection of that projection was measured. On the 20-cell sphere, 32 native branches per order give (3/8, 1/8, 1/8, 3/8) for each owner. Independent and common private errors give the same accessible tables and different external agreement.",
-              "evidence": [
-                "model/candidate_laws/interval_echo/projection.json",
-                "model/candidate_laws/interval_echo/projection.py"
-              ]
-            },
-            "contrast_memory_spherical_v1": {
-              "status": "open",
-              "note": "The contrast-memory package supplies the seam write. The complete two-owner projection instrument has been replayed in the Interval Echo configuration.",
-              "evidence": [
-                "model/candidate_laws/contrast_memory_spherical_v1/SPEC.md"
-              ]
-            },
-            "scalar_channel": {
-              "status": "open",
-              "note": "The scalar instruments do not implement this two-patch projection experiment.",
-              "evidence": [
-                "model/candidate_laws/scalar_channel/OBLIGATIONS.json"
-              ]
-            }
-          }
-        },
-        {
           "id": "FT-CONFLUENCE",
           "title": "Consensus on the declared observation quotient",
+          "why": "Every order of repairs leads to the same shared facts.",
           "requires": "Declare the repair relation and protected record equivalence. Prove completeness of normal forms for consistency, joinability of every overlap fork on that quotient, and strictly well-founded descent for accepted nontrivial transactions.",
           "sources": [
             "paper/reality_as_consensus_protocol.tex",
@@ -671,41 +646,9 @@
           }
         },
         {
-          "id": "FT-STRICT-WEDGE",
-          "title": "Strict repair with an order-independent endpoint and a retained phase on an intercell wedge",
-          "requires": "Realize strictly descending accepted writes and a common endpoint channel for all blank-collar two-unit inputs on two competing native seams, including coherences. At a fixed winning address perform a local phase read after the write.",
-          "sources": [
-            "model/experiments/interval_echo_consensus/PROTOCOL.md",
-            "model/experiments/interval_echo_consensus/FOLLOWUP.md"
-          ],
-          "premises": [
-            "PR-01"
-          ],
-          "results": {
-            "interval_echo": {
-              "status": "demonstrated",
-              "note": "The buffered program never consults arrival order when servicing the two requests. This guarantees identical channels across orders. Strict descent on accepted inputs and the local phase read are independently testable. A buffered two-request priority service on two cells tests absolute written contrast. It excludes balanced inputs, accepts only energy-lowering writes, and gives identical channels under reversed arrivals. Relative-phase preparations give rail probabilities 0 and 1; the control which interrogates both seams gives 1/2 for both preparations.",
-              "evidence": [
-                "model/experiments/interval_echo_consensus/results.json",
-                "model/experiments/interval_echo_consensus/phase.json",
-                "model/experiments/interval_echo_consensus/README.md"
-              ]
-            },
-            "contrast_memory_spherical_v1": {
-              "status": "open",
-              "note": "The reference supplies the underlying native echo. This assessment also requires a registered priority service and a phase-sensitive terminal reader.",
-              "evidence": []
-            },
-            "scalar_channel": {
-              "status": "open",
-              "note": "No such two-unit strict-write and terminal-phase instrument is registered for the scalar channel.",
-              "evidence": []
-            }
-          }
-        },
-        {
           "id": "FT-BORN",
           "title": "Operational probability and event additivity",
+          "why": "Measured frequencies in our world follow the Born rule.",
           "requires": "Recover a normalized positive state on public effects with common values for operationally equivalent readings and additive probabilities for jointly realized disjoint effects. Track which quantum instrument and state structure the law supplies.",
           "sources": [
             "paper/observers_are_all_you_need.tex",
@@ -821,6 +764,7 @@
         {
           "id": "FT-CURRENT",
           "title": "Faithful twelve-current response on the declared finite sector",
+          "why": "Twelve independent currents force the Standard Model gauge algebra.",
           "requires": "On one cell specify the prepared finite sector and the exact allowed current service. Verify twelve independent visible operators, positive trace form, commutator closure and the proper rotational action needed by the finite Lie-type classification.",
           "sources": [
             "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
@@ -880,6 +824,7 @@
         {
           "id": "FT-GLOBAL",
           "title": "Global gauge group and representation attachment",
+          "why": "The global gauge group decides which charges can occur.",
           "requires": "Supply the common-source loop action and exact central kernel, normalization/cover and faithful response on physical carriers. Certify the hypotheses selecting the global quotient and the action on matter.",
           "sources": [
             "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
@@ -978,6 +923,7 @@
         {
           "id": "FT-MATTER",
           "title": "Matter-sector and fermion premises",
+          "why": "Quarks and leptons make up the matter of our world.",
           "requires": "Realize on the same source the proposed sector-selection grammar and transport, its physical spin and chirality, and the response under the measured global gauge group. These are prerequisites for interpreting the visible states as matter multiplets.",
           "sources": [
             "paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
@@ -1114,6 +1060,7 @@
         {
           "id": "G1",
           "title": "Common proper geometry and observer frames",
+          "why": "Einstein's equation compares regions of one shared geometry.",
           "requires": "Reconstruct one differentiable, stably causal Lorentzian metric on a local domain from the source’s authenticated event order, clocks and volume records. Enroll the theorem’s ten future unit timelike directions in a common orthonormal frame and identify their equal-proper-volume geodesic balls. Control the metric, slices and curvature readout on the same refinement.",
           "sources": [
             "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
@@ -1320,6 +1267,7 @@
         {
           "id": "G2",
           "title": "Regional entropy measures the propagating matter stress",
+          "why": "Gravity follows from entropy when entropy measures matter.",
           "requires": "On each observer’s ball, identify the regional bulk entropy variation with 2π Cℓ times the energy density T(u,u) of the matter that propagates and interacts under the law, with Cℓ = 4πℓ⁴/15. Calibrate the matter readout independently of entropy and curvature and bound the difference on the admitted source variations.",
           "sources": [
             "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
@@ -1524,6 +1472,7 @@
         {
           "id": "G3",
           "title": "Independent conservation of the regional matter stress",
+          "why": "Energy and momentum are conserved in our world.",
           "requires": "Establish covariant conservation of that same stress tensor from matter dynamics in the common metric. Together with the contracted Bianchi identity this fixes a single vacuum term on each connected domain.",
           "sources": [
             "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
@@ -1641,6 +1590,7 @@
         {
           "id": "G4",
           "title": "Stationary generalized entropy at fixed proper volume",
+          "why": "Stationary entropy at fixed volume gives Einstein's equation.",
           "requires": "At the physically selected reference, identify the regional entropy and boundary contribution with a common area normalization. On the admitted source variations and the same fixed-proper-volume balls bound the first variation of bulk entropy plus η times the independently measured area variation.",
           "sources": [
             "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
@@ -2020,6 +1970,7 @@
         {
           "id": "G5",
           "title": "Ten timelike observers and shrinking-ball error control",
+          "why": "Ten observers fix all ten components of Einstein's equation.",
           "requires": "On the ten spanning timelike directions establish the fixed-volume area–curvature expansion, including any slice correction. Bound the bulk, area and stationarity errors uniformly by o(ℓ⁴) on the same shrinking proper balls, and control convergence of the common metric, stress and observer frames so the tensor limit is the Einstein tensor of that metric.",
           "sources": [
             "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
@@ -2221,6 +2172,7 @@
         {
           "id": "G6",
           "title": "Universal coupling and one positive Newton constant",
+          "why": "One Newton constant holds for all matter.",
           "requires": "Calibrate the positive area coefficient on ordinary matter and establish one spacetime-independent positive limit η across observers, probes and admitted excitations. With one vacuum convention, independently test the signed geometry response to collar stress at that same coupling on the matched balls.",
           "sources": [
             "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",

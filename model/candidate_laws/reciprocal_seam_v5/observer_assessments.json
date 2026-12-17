@@ -1,12 +1,14 @@
 {
   "OBS-02": {
     "status": "partial",
-    "note": "A Level 10 pilot and separate booked sign counts reject rank two in the specified slow projection. Sharp cross-family transfers predict later charge readings, while a coherent comparison would be needed to establish relative axes. The same three spatial scales have not predicted a field at withheld stations under refinement.",
+    "note": "A Level 10 pilot and separate booked sign counts reject rank two in the specified slow projection. Sharp cross-family transfers predict later charge readings, while a coherent comparison would be needed to establish relative axes. The same three spatial scales have not predicted a field at withheld stations under refinement. A shared crossing predicts 1,067 pairs of later charge readings. Two fresh signed settings would distinguish the prepared relative rotations, and the archive lacks this coherent measurement. A native three-component launch with held combinations and with rank-two and sham controls remains open.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/research/holography/band/README.md",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/band/results.json",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/band/bridge/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/radial/continuum/README.md"
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/radial/continuum/README.md",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/bridge/archive.json",
+      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/bridge/turns.json"
     ],
     "show_evidence_on_scorecard": true,
     "scorecard_summary": "The booked slow band resolves three components. Independent spatial scales and timed field transfer are open."
@@ -21,16 +23,5 @@
     ],
     "show_evidence_on_scorecard": true,
     "scorecard_summary": "Signed readings resolve three calibrated components. Identify the same band independently from one local patch."
-  },
-  "PATCH-07": {
-    "status": "open",
-    "note": "A shared crossing predicts 1,067 pairs of later charge readings. Two fresh signed settings would distinguish the prepared relative rotations, but the archive lacks this coherent measurement. A native three-component launch with held combinations, rank-two and sham controls and station transfer remains open.",
-    "evidence": [
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/bridge/README.md",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/bridge/archive.json",
-      "model/candidate_laws/reciprocal_seam_v5/research/holography/band/bridge/turns.json"
-    ],
-    "show_evidence_on_scorecard": true,
-    "scorecard_summary": "The recorded charge transfers do not yet establish three independent spatial combinations at neighbouring detectors."
   }
 }
