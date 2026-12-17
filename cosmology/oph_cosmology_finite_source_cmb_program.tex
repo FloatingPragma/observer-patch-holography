@@ -3,795 +3,417 @@
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
-\usepackage{booktabs,tabularx}
+\usepackage{booktabs,array}
 \usepackage{graphicx}
 \graphicspath{{../code/cosmology/public_sky/figures/}{code/cosmology/public_sky/figures/}}
 \usepackage{enumitem}
-\usepackage{xcolor}
+\usepackage{framed}
 \usepackage{hyperref}
 \usepackage{xurl}
+\makeatletter\def\input@path{{../paper/}}\makeatother
+\input{tex_fragments/figures/FIGURE_STYLE.tex}
+\input{tex_fragments/LEAN_STYLE.tex}
 
 \hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal}
 \hypersetup{pdftitle={Finite-Source Cosmology from Observer Patch Holography - Paired records and the signed microwave sky},pdfauthor={Bernhard Mueller}}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0.55em}
 \setlength{\emergencystretch}{3em}
-
-\newcommand{\OPH}{\mathrm{OPH}}
-\newcommand{\dd}{\,\mathrm d}
-\newcommand{\pathref}[1]{\nolinkurl{#1}}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
-\newtheorem{corollary}[theorem]{Corollary}
-\theoremstyle{remark}
-\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\kms}{\,\mathrm{km\,s^{-1}\,Mpc^{-1}}}
 
 \title{Finite-Source Cosmology from Observer Patch Holography\\[3pt]
 \large Paired records and the signed microwave sky}
 \author{B.\ M\"uller\\[-1pt]\small Pragma Research Inc.}
 \date{12 December 2026}
+
 \begin{document}
 \maketitle
 
 \begin{abstract}
-Can observers predict whether two patterns on the sky vary together or
-in opposite directions? We study this question first in the archived
-observer network of the reciprocal seam law and then in the microwave
-background measured by Planck. In the network every exchange writes
-opposite charge changes at the two ends of its seam, so a weighted sum of
-charge changes over any journal selection reduces to a sum over its
-boundary, and paired reports arriving one version apart have a fixed power
-\(1-\cos\omega\) at every weighting of later arrivals. In the sky,
-temperature and polarization have a cross-correlation that changes sign
-with angle. We use the two auto-powers to calibrate one gain and reserve
-their cross-power for comparison. Standard radiation transport gives
-nearly identical scores for the reference primordial slope and a
-conditional slope from Observer Patch Holography, and reversing the
-predicted signs gives a large discrepancy. We prove when a set of
-measured covariances determines a particular sky band. Applying that
-result to the network requires a calibration from the recorded changes
-to radiation received in a specified direction.
+The microwave sky is brighter in some directions than in others, and it is polarized. The two patterns are related: at some angular
+sizes they rise together, at others one rises where the other falls. When do measurements of one kind determine such a relation,
+its sign and its size? We prove a complete answer for finitely many sources. The wanted number is determined exactly when its
+recipe is a combination of the measured recipes. A one-sided version of the same condition fixes the sign alone, and measurement
+errors enter through the combination in a known way. We then run a test that can fail. Planck's brightness and polarization
+powers fix one number, the overall strength. Their relation in 155 bands follows, and it agrees, with a score of 155. A prediction
+without the relation scores forty-one thousand. The same data cannot distinguish two close values for the slope of the first ripples.
+Standard transport of light is supplied.
 \end{abstract}
 
-\section{What does the sign tell an observer?}
-\label{sec:public-comparison}
+\section{The argument in one page}
 
-A microwave receiver records an intensity and the response of a pair of
-polarization analyzers in a known frame. An observer comparing observations
-of the same directions can reconstruct temperature fluctuations \(T\) and
-the even-parity component \(E\) of linear polarization. On an angular
-scale labelled by spherical harmonic degree \(\ell\), the auto-powers
-\(C_\ell^{TT}\) and \(C_\ell^{EE}\) count squared amplitudes. Their
-cross-power \(C_\ell^{TE}\) keeps a sign. Replacing \(E\) by \(-E\) in
-one prediction leaves both auto-powers intact and reverses this sign.
-The polarization convention throughout is Planck's~\cite{planckV}.
+\begin{intuition}
+You find old grocery bills, but every bill shows its total and no prices. Can you tell what your own basket will cost? If your basket
+is a mixture of the baskets on the bills, yes, to the cent, although no single price is known. If it is no mixture, two price
+lists fit all bills and give you two totals. Sometimes all price lists at least agree on which of two baskets is the dearer one.
+The early universe is such a shop: the sky shows the totals, and the prices stay hidden.
+\end{intuition}
 
-In the standard account, density and velocity perturbations of the
-photon--baryon fluid oscillate with different phases. Temperature receives
-both density and velocity contributions. Scattering near last scattering
-converts a local radiation quadrupole into polarization. The relative
-phase, the projection to the receiver and the visibility of scattering
-events determine the sequence of positive and negative bands. A
-proposed source of the fluctuations must account for that sequence.
-A common initial variance alone cannot do so.
+\begin{enumerate}[leftmargin=2em,itemsep=2pt,topsep=4pt]
+\item Every power measured on the sky is a sum over hidden sources with known weights. A wanted power is determined exactly when
+its weights are a combination of the measured weights (Theorem~\ref{thm:finite-bandpower}). \tagLean
+\item Its sign is determined exactly when some combination stays below its weights and is positive on the data
+(Theorem~\ref{thm:sign}). \tagProved
+\item Measurement errors and a small mismatch of the weights give an error that can be read off from the combination
+(Theorem~\ref{thm:error}). \tagLean
+\item For the microwave sky the weights come from standard transport of light, and the sources from a standard law with one
+unknown strength. \tagSupplied
+\item With one strength measured on brightness and polarization, their relation is a prediction with a known error
+(Theorem~\ref{thm:reserved}). \tagProved
+\item On Planck's data the prediction passes in all 155 bands together. With the relation missing or reversed it would have failed
+(Section~\ref{sec:planck}). \ophtag{ophnative}{measured}
+\item The observers of our model record a relation of known sign: opposite charge changes at the two ends of a contact. One total
+fixes a whole curve (Proposition~\ref{prop:pair}). \tagProved
+\item The remaining link is the weight with which such a charge change becomes light received from a direction. \tagOpen
+\end{enumerate}
 
-\subsection{Calibrating the gain with the two auto-powers}
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=7.2cm,y=0.29cm]
+  \fill[ophfail!7] (0,-7) rectangle (1,0);
+  \draw[black!14] (0,-6) grid[xstep=0.25,ystep=2] (1,6);
+  \draw[black!70,line width=0.6pt] (0,-7)--(0,7.2);
+  \draw[black!70,line width=0.6pt,->,>=Stealth] (0,-7)--(1.06,-7);
+  \draw[black!55,line width=0.6pt] (0,0)--(1,0);
+  \foreach \y in {-6,-4,-2,0,2,4,6} \node[font=\footnotesize,anchor=east] at (-0.01,\y) {\(\y\)};
+  \draw[ophchecked,line width=1.6pt] (0,5)--(1,5);
+  \draw[ophnative,line width=1.6pt] (0,5)--(1,1);
+  \draw[ophfail,line width=1.6pt] (0,6)--(1,-6);
+  \node[font=\footnotesize,rotate=90,anchor=south] at (-0.085,0) {what the basket costs};
+  \node[font=\footnotesize,anchor=north] at (0.5,-7.3) {what the bills leave open: from one end of the possible price lists to the other};
+  \node[font=\footnotesize,text=ophchecked,anchor=west,align=left] at (1.03,5) {determined: a mixture\\of the bills};
+  \node[font=\footnotesize,text=ophnative,anchor=west,align=left] at (1.03,1) {sign determined,\\size open};
+  \node[font=\footnotesize,text=ophfail,anchor=west,align=left] at (1.03,-5.4) {sign open};
+\end{tikzpicture}
+\caption{Three hidden prices \(p_1,p_2,p_3\ge0\) and two bills, \(p_1+p_2\) and \(p_2+p_3\). Green: the basket \(p_1+2p_2+p_3\) for bills of
+\(4\) and \(1\). It costs their sum. Blue: the basket \(p_1-2p_2+p_3\) for the same bills. Red: the same basket for bills of \(3\) and
+\(3\). In Section~\ref{sec:determine} the green basket is the power of brightness or polarization, and the other is their
+relation.}
+\label{fig:bills}
+\end{figure}
 
-We take the foreground-marginalized Plik-lite spectra from Planck's
-third public release, with all complete common bins between \(\ell=100\)
-and \(1500\). This gives 155 bins per channel, ending at \(1494\).
-We use the covariance of all 465 entries, including correlations between
-channels. The archive's map processing, sky masks and foreground
-marginalization are inherited~\cite{planckV,sky}. We use the displayed
-units \(D_\ell=\ell(\ell+1)C_\ell/(2\pi)\) at each bin's effective
-multipole, transforming the covariance with the same factors.
+In Observer Patch Holography (OPH) the native observers are the cells of a sphere, and observers read their settled records as one
+shared four-dimensional spacetime with gravity. This paper serves that reconstruction: it says how much of a sky a set of shared
+records determines. The theorems hold for any sources. The Planck satellite provides the test.
 
-We test the conditional Observer Patch Holography (OPH) tilt against a reference. The two archived predictions use the Code for Anisotropies in the
-Microwave Background (CAMB), version 1.6.6. Both use a spatially flat
-background with \(H_0=67.36\ {\rm km\,s^{-1}\,Mpc^{-1}}\),
-\(\Omega_b h^2=0.02237\), \(\Omega_c h^2=0.120\), total neutrino mass
-\(0.06\ {\rm eV}/c^2\), optical depth \(0.0544\), and scalar amplitude
-\(2.1\times10^{-9}\). Here \(h\) is \(H_0\) in units of
-\(100\ {\rm km\,s^{-1}\,Mpc^{-1}}\). We hold the standard adiabatic
-initial modes, recombination, lensing and projection fixed. The sole
-change is the scalar spectral index \(n_s\), from the Planck reference
-\(0.9649\) to \(0.966021496\) from the conditional area
-law~\cite{planckVI,cal}. This comparison isolates the slope.
-The independent test of the OPH vacuum scale uses joint parameter samples in Section~\ref{sec:agreement}.
+\section{Which bands are determined?}
+\label{sec:determine}
 
-Let \(A\) collect the two auto-powers, \(B\) the cross-power and \(a,b\)
-the corresponding predictions before gain calibration. For covariance
-blocks \(C_{AA},C_{BA},C_{BB}\), put
-\begin{align}
- s_g^2&=(a^{\mathsf T}C_{AA}^{-1}a)^{-1},&
- g&=s_g^2 a^{\mathsf T}C_{AA}^{-1}A,\\
- L&=C_{BA}C_{AA}^{-1},& u&=b-La.
-\end{align}
-The prediction for the reserved cross-power and the covariance of its error are
+\begin{intuition}
+A total is a recipe applied to the prices: one of this, two of that. If your recipe can be cooked from the recipes on the bills, the
+answer is cooked the same way from the totals. If it cannot, there is a change of prices that no bill notices and your basket does.
+Add this change to a price list or subtract it, and you have two shops that nobody can tell apart by the bills.
+\end{intuition}
+
+Let the first ripples have powers \(p_1,\dots,p_m\ge0\), one for each range of wavelengths, independent of each other. A wave of unit
+strength in range \(i\) contributes \(t_i\) to the brightness \(T\) and \(e_i\) to the polarization pattern \(E\) at one angular
+size. These two numbers have signs, because sound swings. The sky then shows
 \begin{equation}
- \widehat B=LA+gu,\qquad
- V=C_{BB}-LC_{AB}+s_g^2uu^{\mathsf T}.
- \label{eq:predict-cross}
+\label{eq:rows}
+ TT=\sum_it_i^2\,p_i ,\qquad EE=\sum_ie_i^2\,p_i ,\qquad TE=\sum_it_ie_i\,p_i .
 \end{equation}
-Indeed the noise in \(B-LA\) has zero covariance with that in \(A\).
-The error in \(g\) therefore contributes the last term exactly in this
-linear model. The score is
-\((B-\widehat B)^{\mathsf T}V^{-1}(B-\widehat B)\).
-Equivalently it is the minimum joint quadratic score less the minimum
-auto-only score, profiling a single common gain in each. The two
-calculations agree~\cite{sky}.
+In general a measurement \(j\) reads \(y_j=\sum_iA_{ji}p_i\), and the wanted number is \(b\cdot p\).
 
-\begin{table}[htbp]
-\centering\small
-\caption{One comparison on the same Planck entries. The fixed column
-uses unit gain. The last column reserves all 155 cross-power entries
-from the gain calibration.}
-\label{tab:te-scores}
-\begin{tabular}{@{}lrrr@{}}
-\toprule
-Input slope & Fixed joint \(\chi^2\) & Auto-power gain & Reserved \(TE\) score\\
-\midrule
-Reference & 445.0595 & \(0.99934\pm0.00178\) & 154.6405\\
-OPH conditional & 445.1949 & \(0.99926\pm0.00178\) & 154.6173\\
-\bottomrule
-\end{tabular}
-\end{table}
+\begin{theorem}[What is determined]
+\label{thm:finite-bandpower}
+The readings \(y=Ap\) determine \(b\cdot p\) for all powers \(p>0\) exactly when \(b=A\T c\) for some vector \(c\), and then
+\(b\cdot p=c\cdot y\). Otherwise some direction \(v\) has \(Av=0\) and \(b\cdot v\ne0\), and the two positive lists
+\[
+ p_i=1+\max(v_i,0) ,\qquad p'_i=1+\max(-v_i,0)
+\]
+give the same readings and different values of \(b\cdot p\).
+\end{theorem}
 
-\begin{figure}[!t]
+\begin{intuition}
+There is nothing in between. Either a mixture of the bills reproduces your basket, and then you know its price exactly, or someone
+can name two shops that agree on every bill and disagree on your basket. No cleverer analysis of the same bills can help in
+the second case. Only a new bill or a rule about prices can.
+\end{intuition}
+
+\begin{proof}
+If \(b=A\T c\), then \(b\cdot p=c\cdot Ap=c\cdot y\). If \(b\) is no combination of the rows of \(A\), it is not orthogonal to all
+vectors that the rows annihilate, so a \(v\) as stated exists. Since \(\max(v_i,0)-\max(-v_i,0)=v_i\), the two lists differ by
+\(v\). All their entries are positive, \(Ap=Ap'\), and \(b\cdot p-b\cdot p'=b\cdot v\ne0\).
+\end{proof}
+
+\paragraph{A sky in miniature.} Take three ranges with \(t=(1,\sqrt2,1)\) and \(e=(1,-\sqrt2,1)\), and two measured sums \(p_1+p_2\)
+and \(p_2+p_3\). By~\eqref{eq:rows} both \(TT\) and \(EE\) have the weights \((1,2,1)\), the sum of the measured weights, so both are
+determined. The relation \(TE\) has the weights \((1,-2,1)\), which are no combination. The powers \((2,1,2)\) and \((1,2,1)\)
+both give the sums \((3,3)\) and both powers \(6\), and the relation is \(+2\) for one and \(-2\) for the other. Knowing how strong
+two patterns are does not tell whether they go together. Changing the sign of all \(e_i\) makes the same point: it reverses
+\(TE\) and leaves \(TT\) and \(EE\) alone.
+
+\section{The sign, and the errors}
+
+\begin{intuition}
+Often you need no exact price. You want to know whether you get money back. Find a mixture of the bills that charges less than your
+basket for every single item. If even this cheaper mixture costs something, your basket does too. And if the bills are blurred, the
+blur goes through the same mixture: each bill counts as often as you used it.
+\end{intuition}
+
+\begin{theorem}[When the sign is determined]
+\label{thm:sign}
+Let the readings \(y\) be possible, \(y=Ap\) for some \(p\ge0\). Then \(b\cdot p>0\) for every \(p\ge0\) with \(Ap=y\) exactly when
+some \(c\) satisfies \(A\T c\le b\) in every entry and \(c\cdot y>0\). The largest such \(c\cdot y\) is the smallest possible value of
+\(b\cdot p\).
+\end{theorem}
+
+\begin{intuition}
+Looking for a cheaper mixture and looking for the cheapest possible shop are two sides of one search. They meet at the same number.
+So if no mixture of the bills proves that your basket costs something, there is a shop that matches every bill and hands it to you
+for nothing or pays you for taking it.
+\end{intuition}
+
+\begin{proof}
+Given such a \(c\), \(b\cdot p\ge(A\T c)\cdot p=c\cdot y>0\) because \(p\ge0\). Conversely, if \(b\cdot p>0\) for all allowed \(p\), the
+problem of minimizing \(b\cdot p\) under \(p\ge0\), \(Ap=y\) is linear, has allowed points and is bounded from below. It therefore has a
+minimum, which is positive, and by linear duality this minimum is the maximum of \(c\cdot y\) under \(A\T c\le b\).
+\end{proof}
+
+In the miniature sky let the measured sums be \(4\) and \(1\). Then \(c=(1,-3)\) gives \(A\T c=(1,-2,-3)\le(1,-2,1)\) and
+\(c\cdot y=1\). So the relation \(TE\) is at least \(1\), and the two patterns rise together, whatever the hidden powers are. The same
+argument from above gives at most \(5\). For the sums \(3\) and \(3\) the bounds are \(-6\) and \(6\), and the sign is open
+(Figure~\ref{fig:bills}).
+
+\begin{theorem}[Errors]
+\label{thm:error}
+Let each reading be known up to \(\varepsilon_j\), let \(b=A\T c+r\) with all \(|r_i|\le\delta\), and let the total power be at most
+\(M\). Then
+\[
+ |\,b\cdot p-c\cdot y\,|\le\sum_j|c_j|\,\varepsilon_j+\delta M .
+\]
+\end{theorem}
+
+\begin{intuition}
+A mixture that uses a bill ten times repeats its blur ten times. So a basket can be determined in principle and useless in practice:
+the weights \(c\) tell which. A sign may be announced once the mixture's total is larger than the blur on the right side. Both
+sides can be computed before the wanted band is measured, and this is what makes the comparison a test.
+\end{intuition}
+
+\begin{proof}
+With \(y'=Ap\) the exact readings, \(b\cdot p-c\cdot y=c\cdot(y'-y)+r\cdot p\). The first term is at most
+\(\sum_j|c_j|\varepsilon_j\), the second at most \(\delta\sum_ip_i\le\delta M\).
+\end{proof}
+
+\section{The microwave sky as a test}
+\label{sec:planck}
+
+\begin{intuition}
+In the hot early universe sound swung light and matter back and forth. Brightness shows mostly how squeezed a region was,
+polarization shows how fast it moved. A swing is fast in the middle and slow at the ends, so the two patterns are out of step, and
+their product changes sign again and again along the scale of sizes. Two strengths say nothing about that order of signs. If
+it comes out right, the picture of one sound is right.
+\end{intuition}
+
+For general sources the two powers leave the relation open. The standard account closes the gap with a rule about the prices. The
+first ripples have one random strength per wave and the spectrum
+\(\Delta^2(k)=g\,(k/k_*)^{n_s-1}\), so with a given slope \(n_s\) the whole list is known up to the factor \(g\). One bill then fixes
+everything. The weights of temperature and polarization follow from the transport of light through the
+early universe~\cite{ophBoltzmann,camb}, for the matter and radiation that Planck infers~\cite{planckVI}.
+
+Let \(y_A\) collect the measured brightness and polarization powers, \(y_B\) the measured relation, and let \(a\), \(b\) be their
+predictions for \(g=1\). Let \(C_{AA},C_{AB},C_{BA},C_{BB}\) be the blocks of the error covariance.
+
+\begin{theorem}[Predicting the reserved band]
+\label{thm:reserved}
+Let the errors be Gaussian. From \(y_A\) alone the strength is
+\(\hat g=s^2\,a\T C_{AA}^{-1}y_A\) with variance \(s^2=1/(a\T C_{AA}^{-1}a)\). With \(L=C_{BA}C_{AA}^{-1}\) and \(u=b-La\) the prediction
+for \(y_B\) and its covariance are
+\[
+ \hat y_B=L\,y_A+\hat g\,u ,\qquad V=C_{BB}-L\,C_{AB}+s^2\,uu\T .
+\]
+If the account is true, the score \((y_B-\hat y_B)\T V^{-1}(y_B-\hat y_B)\) has the \(\chi^2\) distribution with as many degrees of
+freedom as \(y_B\) has entries. It equals the best score of all data together minus the best score of \(y_A\) alone.
+\end{theorem}
+
+\begin{intuition}
+Read one thing, predict the other, then look. The first term passes on what the errors of both have in common. The second is the
+prediction proper, with the strength found in the first reading. The covariance keeps book of both uncertainties. Nothing is
+adjusted after the relation has been looked at, so a wrong account has no way to hide.
+\end{intuition}
+
+\begin{proof}
+Put \(d=y_B-Ly_A\). Its errors are uncorrelated with those of \(y_A\), its mean is \(gu\) and its covariance is
+\(S=C_{BB}-LC_{AB}\). So \(d-\hat gu\) has mean zero and covariance \(S+s^2uu\T=V\), which gives the distribution. The score of all data
+at strength \(g\) is the best score of \(y_A\) plus \((g-\hat g)^2/s^2+(d-gu)\T S^{-1}(d-gu)\). The minimum of the last two terms over \(g\) is
+\((d-\hat gu)\T(S+s^2uu\T)^{-1}(d-\hat gu)\).
+\end{proof}
+
+\begin{figure}[ht]
 \centering
 \includegraphics[width=.97\linewidth]{planck-cross.png}
-\caption{Planck temperature--polarization cross-power. Both predictions
-use the measured auto-powers through Eq.~\eqref{eq:predict-cross}.
-The upper bars are marginal measurement errors. Below, each residual for
-the OPH tilt is divided by its own predictive standard deviation. The
-shaded band spans one such deviation. The scores use the full covariance.}
+\caption{The relation between temperature and polarization measured by Planck, and its prediction from the two powers with one common
+strength, for two slopes \(n_s\) of the first ripples. The bars are the measurement errors of single bins. Below: each miss in units of its predicted error. The scores in the
+text use the full covariance.}
 \label{fig:te}
 \end{figure}
 
-\begin{table}[htbp]
-\centering\small
-\caption{Signs at five fixed angular windows. The first column gives the
-actual edges of the complete bins. The reported errors use the full
-covariance of the measured entries within each window. All values are
-in \(\mu{\rm K}^2\).}
-\label{tab:te-windows}
-\begin{tabular}{@{}lrrr@{}}
-\toprule
-Multipoles & Planck & Reference prediction & OPH tilt prediction\\
-\midrule
-127--162   & \( -44.73\pm1.31\)  & \( -44.09\) & \( -44.09\)\\
-271--324   & \( 112.25\pm1.79\)  & \( 112.47\) & \( 112.47\)\\
-406--477   & \( -57.58\pm1.20\)  & \( -55.77\) & \( -55.77\)\\
-730--810   & \(-111.85\pm1.44\)  & \(-114.96\) & \(-114.96\)\\
-1000--1098 & \( -63.96\pm1.27\)  & \( -63.99\) & \( -64.01\)\\
-\bottomrule
-\end{tabular}
-\end{table}
+\paragraph{The data and the outcome.} We use Planck's third release, with the contributions of our own Galaxy and other foregrounds
+removed by the collaboration, in 155 bins for each of \(TT\), \(EE\) and \(TE\) between the multipoles 100 and 1494, and the
+covariance of all 465 numbers~\cite{planckV,sky}. The weights are computed with the CAMB program for \(H_0=67.36\kms\),
+\(\Omega_bh^2=0.02237\), \(\Omega_ch^2=0.120\) and \(n_s=0.9649\)~\cite{camb,planckVI}. The two powers give
+\(\hat g=0.99934\pm0.00178\), where \(1\) is the strength \(2.1\cdot10^{-9}\) used for the computation. The relation then scores \(154.6\) for 155 bins. A true account exceeds
+\(185\) in one case out of twenty. The test is passed (Figure~\ref{fig:te}).
 
-\newpage
-The means in Table~\ref{tab:te-windows} use inverse marginal variance
-weights fixed by the data covariance. If \(b\) is set to zero in the
-second template, the reserved score rises to \(41{,}078\). Reversing
-\(b\) gives \(118{,}024\). Both controls keep the data and covariance
-fixed. They diagnose sensitivity to a missing or reversed correlation.
-They are not likelihood fits of other physical cosmologies.
+\paragraph{Could it have failed?} The errors are small enough for a clear failure. If the relation is absent, \(b=0\), the score is
+\(4.1\cdot10^4\). With all signs reversed it is \(1.2\cdot10^5\). Between the multipoles 271 and 324 the measured relation is
+\(+112.3\pm1.8\) and between 406 and 477 it is \(-57.6\pm1.2\), in units of \(\mu\mathrm K^2\), where \(+112.5\) and \(-55.8\) are
+predicted. One limit remains. Planck's standard parameters were fitted to data that include these bins. So the test
+asks whether one account fits all three patterns at once, with one number left to move.
 
-The two sky templates are close. For their fixed difference \(d\),
-every linear contrast \(w\) obeys
+\section{What this sky cannot tell}
+
+\begin{intuition}
+Two recipes that differ by a pinch of salt taste the same to anyone who tastes coarsely. The question is how coarse the best possible
+taster is. One can compute it: among all ways to weigh the bands, one is the most sensitive to the difference. If even that one
+fails to notice, nobody needs to argue about which recipe the data prefer.
+\end{intuition}
+
+OPH contains a proposal for the slope, \(n_s=1-P/48=0.96602\) with \(P\) the area of a cell in Planck units~\cite{ophInflation}.
+Its relation scores \(154.6\) too, with the strength \(0.99926\pm0.00178\). This is no success of the proposal.
+
+\begin{proposition}[The best taster]
+\label{prop:resolve}
+Let two predictions for the same data differ by \(d\). In every weighted sum \(w\cdot y\) the difference is at most
+\(\sqrt{d\T C^{-1}d}\) standard errors, and \(w=C^{-1}d\) reaches this value.
+\end{proposition}
+
+\begin{proof}
+\((w\cdot d)^2=\big((C^{1/2}w)\cdot(C^{-1/2}d)\big)^2\le(w\T Cw)\,(d\T C^{-1}d)\), with equality for \(C^{1/2}w\) parallel to
+\(C^{-1/2}d\).
+\end{proof}
+
+For the slopes \(0.9649\) and \(0.96602\) and all 465 numbers the bound is \(0.30\) standard errors. The errors would have to
+shrink tenfold before the two came three standard errors apart, with everything else held fixed. Distances of galaxies help, because
+they move the other parameters. That comparison is made in~\cite{ophInflation}, under the rules of~\cite{ophData}.
+
+\section{What the model's observers can measure}
+\label{sec:pairs}
+
+\begin{intuition}
+One coin changes hands. One purse is up by one, the other down by one, and nobody has to tell you the sign of the relation between the
+two changes. If you hear of the two purses one day apart, the two reports partly cancel in any slow summary of the news and add up in
+a quick one. How much, for every rhythm, follows from a single number: how many coins moved.
+\end{intuition}
+
+In the model, the reciprocal seam law, native observers compare loads with their neighbours and even them out, and each keeps a
+journal in which readings of other cells arrive, one contact farther with every version~\cite{ophExecutable}. A repair that moves
+charge writes opposite changes \(X\) and \(-X\) at its two ends~\cite{ophMicro}. So the two changes have the covariance
+\(-\operatorname{Var}X\), negative for every distribution. When a double meets an empty cell, \(X\) is \(0\) or \(1\) elementary
+charge with equal probability, and the covariance is \(-\frac14\). On the archived cut of the level 202 sphere charge could move in
+\(124{,}406{,}054\) comparisons and moved in \(62{,}204{,}405\).
+
+Let an observer order these changes by the journal version at which it first hears of the cell. For contact \(p\) let \(r_p\) and
+\(s_p\) be the versions for its two ends, and let
 \[
- \frac{|w^{\mathsf T}d|}{\sqrt{w^{\mathsf T}Cw}}
- \le \sqrt{d^{\mathsf T}C^{-1}d}=0.30235
+ B(\omega)=\sum_p\big|X_pe^{i\omega r_p}-X_pe^{i\omega s_p}\big|^2
 \]
-by Cauchy--Schwarz after whitening. Even the optimal linear combination
-of these 465 bins has little resolving power for this change of slope.
-Planck fits set the common background and the reference
-slope. Reserving the cross-power from a single gain fit makes this a
-retrospective check of the sign and shape on that background.
+be the power of the paired reports at \(\omega\) radians per version.
 
-\section{A correlation measured by the observers themselves}
-
-In Observer Patch Holography, an observer can use its own record
-and the records another observer can corroborate. The effective geometry
-and sources must reproduce those comparisons. We ask which covariance a
-released implementation supplies before any astronomical conversion.
-The reciprocal seam law~\cite{ophmodel} uses a sphere of
-\(20\cdot4^L\) triangular cells at level \(L\). Each cell has one
-observer with three gateways to neighbours. The prepared load is a
-vacancy, single or double, with probabilities \(1/7,5/7,1/7\).
-Two neighbours that both enrol a gateway make one comparison there and
-record both incoming loads. Loads that differ by one take either balanced
-placement with probability one half, and a double meeting a vacancy
-becomes two singles. For each enrolled path a journal relays first loads
-and their suppliers. The observer receives the initial load of each
-reachable origin once.
-
-We use the archived run of the law on a cut of the Level 202 sphere of
-radius \(13{,}952\), seed \(2026120202\), sharp shot zero. Its central
-receiver, observer 0, has native offset \(1{,}597{,}151{,}118\).
-Its first home record defines zero on its own journal. It holds
-\(284{,}099{,}809\) distinct origins through version \(13{,}952\).
-The first possible arrival from outside the cut is at
-\(13{,}953\)~\cite{records}.%
-\footnote{The run manifest has SHA-256
-\nolinkurl{e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a}.}
-
-\subsection{Checking the correspondence at both ends}
-
-The journal supplies the native origin, first load \(n_i\) and version
-\(r_i\) at first receipt. At that same origin the sharp electric
-comparison supplies \(q_{0i},q_{1i}\) before and after primary repair.
-Let \(\Delta q_i=q_{1i}-q_{0i}\) in units of \(e/3\), with \(e>0\)
-the elementary charge magnitude. The two records share a preparation and
-address. A journal arrival does not date the electric comparison.
-Every exchange moves the whole stock with its charge and writes opposite
-changes \(F_{ij}=-F_{ji}\) at the two ends of its seam, and each endpoint's
-sum equals its measured stock change. Summing once per oriented
-representative gives, for any weights \(w_i\),
-\begin{equation}
- \sum_i w_i\Delta q_i=\sum_{i\to j}(w_i-w_j)F_{ij}.
- \label{eq:seam-covariance}
-\end{equation}
-For the journal selection \(w_i=\mathbf{1}_{S_v}(i)(n_i-1)\), with \(S_v\)
-the origins heard by version \(v\), seams with both ends outside \(S_v\)
-contribute nothing. A strict repair of a double and a vacancy moves
-\(-3\) thirds of charge or none: when the double's end takes the neutral
-member of the doublet its change is \(+3\) and the vacancy's is \(-3\),
-and otherwise both changes vanish. Both outcomes have probability one
-half. On all seven archived runs the census of eligible comparisons, strict
-pairs and ties between unlike charges, finds a transfer in
-\(62{,}204{,}405\) of \(124{,}406{,}054\), and the eligibility identity of
-the fair rule holds with residual \(-0.00004431\) nats against a
-simultaneous 99\% allowance of \(\pm0.00088270\)~\cite{rsholography}.
-An abstention supplies no measurement and is excluded.
-
-\subsection{What the two reports predict at any journal weighting}
-
-For a strict pair, write the two changes in units of \(e\) as \(X,Y\),
-ordered from the prepared double to the vacancy. The write rule gives
-\(Y=-X\) with \(X\in\{0,1\}\), so for a transfer fraction \(f\) the
-covariance is \(-f(1-f)\), while the product of the same two marginal
-distributions has covariance zero. The electric reader uses a shared
-binary outcome for the two ends, and a classical shared bit with the same
-two outcomes is indistinguishable on this reader. A free release
-distinguishes them: on fresh copies of \(352\) archived components of two
-singles with unlike charges, the reversal rates under free exchange and
-under an order recorded once after the first visit differ by more than
-\(0.34\) in at least one of every two successive visits~\cite{pairs}.
-
-\begin{proposition}[Power of matched reports]
+\begin{proposition}[One total, a whole curve]
 \label{prop:pair}
-If opposite changes \(X_p,Y_p\) arrive one version apart at \(r_p,s_p\)
-and some change is nonzero, their normalized sum of pair powers satisfies
+For every observer and every set of enrolled contacts
 \[
- B(\omega)=
- \frac{\sum_p |X_p e^{i\omega r_p}+Y_p e^{i\omega s_p}|^2}
-      {\sum_p(X_p^2+Y_p^2)}
- =1-\cos\omega .
+ B(\omega)=2\,(1-\cos\omega)\,S ,\qquad S=\sum_{p:\,r_p\ne s_p}X_p^2 .
 \]
 \end{proposition}
+
 \begin{proof}
-The cross term is \(2X_pY_p\cos(\omega(r_p-s_p))\).
-The two hypotheses make this \(-(X_p^2+Y_p^2)\cos\omega\) term by term.
-The finite sum identity is checked in Lean~\cite{finite}.
+A journal entry arrives at the version that equals its distance in contacts~\cite{ophConsensus}. The ends of a contact are
+neighbours, so their distances differ by at most one. If \(r_p=s_p\), the term vanishes. Otherwise it is
+\(X_p^2\,|1-e^{\pm i\omega}|^2=2X_p^2(1-\cos\omega)\).
 \end{proof}
 
-The hypothesis on arrival versions is checked pair by pair on the
-journal. The frequency is in radians per journal version. Power is
-computed within each pair before summing. Squaring a sum over the whole
-sample would also retain correlations between distinct pairs. Neither the
-angular variable \(\ell\) nor the detector axes of Fig.~\ref{fig:te} are
-specified by this journal statistic.
+This is Theorem~\ref{thm:finite-bandpower} at work on the model's own records. The single reading \(S\) determines every point
+of the curve, with the weight \(c=2(1-\cos\omega)\). The curve is a relation between records, ordered by versions of a journal. A
+version is no duration and no angle on a sky, so the curve is no microwave spectrum.
 
-\section{Which bandpower can the records determine?}
-\label{subsec:finite-bandpower}
-A detector can make a prediction for one band even when several
-radial spectra agree with the measured data. On a
-declared finite model of independent source bins with powers \(p_i>0\),
-let the observers' covariance readouts be \(y=Ap\) and one calibrated
-band be \(b\cdot p\). In this section \(A\) is the response matrix
-of the source readings. If the linear gains of one independent mode
-are \(t,e'\) for temperature and polarization, that mode enters the
-three target rows with coefficients \(t^2,te',(e')^2\) before applying
-the detector window.
+\section{What is proved, and what remains}
 
-\begin{theorem}[Finite bandpower certificate]
-\label{thm:finite-bandpower}
-Over all strictly positive bin powers with no fixed normalization, the
-readouts determine \(b\cdot p\) exactly when \(b=A^{\mathsf T}c\) for some
-coefficient vector \(c\), and the prediction is then \(c\cdot y\). If a
-readout-invisible direction \(v\) changes the band, the positive spectra
-\(1+\max(v,0)\) and \(1+\max(-v,0)\) give the same readouts and different
-bands. For readouts with coordinate errors at most \(\varepsilon_j\), a
-residual \(r=b-A^{\mathsf T}c\) with \(\max_i|r_i|\le\delta\) and certified
-total power \(\sum_ip_i\le M\), the prediction error is at most
-\(\sum_j|c_j|\varepsilon_j+\delta M\).
-\end{theorem}
-\begin{proof}
-If \(b=A^{\mathsf T}c\), substitution suffices. Otherwise some vector
-in \(\ker A\) has nonzero pairing with \(b\) by finite-dimensional
-duality. The two displayed spectra differ by this vector. For measured
-\(\widetilde y\) the error is \(c\cdot(y-\widetilde y)+r\cdot p\).
-The triangle inequality and nonnegative powers give the bound.
-All three statements are formally verified~\cite{finite}.
-\end{proof}
+\begin{intuition}
+A sky is a set of totals. A claim to predict one of them should name its mixture: which measured totals, with which weights. If the mixture exists, the prediction follows, sign and size and error, and can be checked. If it does not, two
+different worlds share all the data, and the claim is empty.
+\end{intuition}
 
-With correlated bins or species the same row-span test acts on the full
-symmetric source covariance whenever the positive cone of admitted
-covariances has interior relative to the stated linear domain.
-A small perturbation in an invisible direction about an interior point
-then remains feasible. A fixed normalization can be included as an
-additional row. For a nonlinear constraint the two alternatives must
-be checked inside the allowed set.
+A band of the sky follows from measured powers exactly when its weights are a combination of theirs, its sign when a one-sided
+combination is positive, and the error is known in advance. Planck's observers measured two powers, and with one strength the relation
+in 155 bands came out, sign by sign. The transport of light, the matter content and the form of the first spectrum are supplied.
 
-For example let the measured rows be \((1,1,0)\) and \((0,1,1)\), and
-the possible powers \((2,1,2)\) and \((1,3,1)\). Both give \((3,3)\).
-With temperature gains \((1,1,1)\), use polarization gains \((0,1,2)\)
-or \((1,-1,1)\) in separate comparisons. Directly summing the squares and
-products shows that the same two measured rows fix
-\(\mathrm{TT}=\mathrm{TE}=5\) and leave \(\mathrm{EE}=9\) or \(7\), or fix
-\(\mathrm{TT}=\mathrm{EE}=5\) and leave \(\mathrm{TE}=3\) or \(-1\), so
-the sign of the cross-power can be undetermined even with both
-auto-powers known. These are algebraic counterexamples. The conditional
-mean in Eq.~\eqref{eq:predict-cross} uses the independently supplied
-transfer response \(b\) as well as the measured auto-powers.
+The remaining link is a set of weights for the model's own sources: the response of light, received from a given direction, to a
+charge or load change at a given place in the observers' shared spacetime. With it the theorems say at once which bands follow from the
+records. The errors follow too, even where no instrument resolves a single source.
 
-\section{From source readings to physical scales}
+\Needspace{14\baselineskip}
+\section*{Where to check each step}
 
-Let \(\mathcal R_r\) be the records of specified observers at refinement
-\(r\), with the correspondences by which they identify a common event.
-An effective source reconstruction has the form
-\begin{equation}
- \mathsf S_r(\mathcal R_r)
- =\bigl(g_{\mu\nu},T_{\mu\nu},\mathcal I,\mathcal B\bigr)_r .
- \label{eq:source-map}
-\end{equation}
-Here the metric reproduces the observers' ranges and elapsed times,
-\(T_{\mu\nu}\) is conserved in that metric, \(\mathcal I\) contains
-gauge-invariant perturbation data, and \(\mathcal B\) specifies the
-background and boundary conditions. All reconstructions must agree on
-overlapping measured comparisons. A test of a reserved sky band requires
-its calibration to be specified without that band.
-
-A causal order identifies which readings can be relayed. The duration
-between them needs a clock. Under suitable covariance hypotheses the
-observer spacetime construction derives a Lorentzian cone and a count
-measure on a specified population~\cite{ophEinstein}.
-The following finite construction represents an assumed spatially
-flat expansion profile. Its conformal ticks and volume weights describe
-that construction. Whether a given observer's actual record production
-has those weights is a separate empirical question.
-
-\input{../paper/tex_fragments/SOURCE_NET_FLRW_RECORD_DENSITY.tex}
-
-\subsection{What one observer's journal can time}
-An observer's journal records the first arrival of each initial reading
-together with its supplier. At version \(r\) it holds exactly the readings
-that originate within \(r\) enrolled gateways, so the arrival version of a
-reading counts its contact distance~\cite{ophatlas}. Each origin appears
-once, so a journal carries no repeated emission by any source and no
-crest-interval redshift. The counts of a journal grow like a surface: on
-the complete Level 4 sphere doubling the count radius from 11 to 22
-multiplies the observed population by \(3.973\), the storage of the history
-on the screen~\cite{rsholography}. The three-dimensional view comes from
-the holographic reading of several receivers' comparisons. The archived
-order of seven receivers admits both a static and a de Sitter conformal
-chart. On two prepared guides, and conditional on prompt optical access,
-comoving senders and equal proper mark periods \(\delta_L\), simulated
-readings bound any exponential expansion by \(H\delta_L<0.000655892139\),
-and the same readings fit static space~\cite{rsholography,ophvacuum}. A determination of expansion
-requires both a resolved period shift between calibrated clocks and an
-independent range to the same source.
-
-\paragraph{A timing bound from the level alone.}
-Let each base vertex carry its edge distance to the nearest vertex of a
-chosen base face. That face has three zeros and the opposite face three
-twos. At each subdivision, double each old value and assign a midpoint the
-sum of its two endpoint values. The endpoints of every fine edge differ by
-at most one. This follows by subtraction for a corner-to-midpoint edge and
-for two midpoints sharing a corner. Across adjacent fine triangles, the
-sums on their three vertices differ by at most two, since the triangles
-share an edge. The opposite end sums differ by \(6\cdot2^L\). Every route
-between descendants of the two faces therefore crosses at least \(3\cdot2^L\)
-gateways between observers. Each journal version crosses one enrolled
-gateway, so a reading from the opposite base face reaches a journal no
-earlier than version \(3\cdot2^L\). Observer 0 on the complete level-10 sphere
-receives its last origin at version \(6{,}143\), above
-\(3\cdot2^{10}=3{,}072\)~\cite{records}. At level 202 the bound is
-\(3\cdot2^{202}\simeq1.93\times10^{61}\) versions. Observer 0's journal on
-the cut of radius \(13{,}952\) is certified through version \(13{,}952\).
-
-The assignment $c=299\,792\,458\,{\rm m\,s^{-1}}$ preserves every
-echo under $(\tau,c\tau)\mapsto(b\tau,bc\tau)$ for $b>0$. An independent
-Planck calibration could compare the quantum gap $\Delta E$ of a source
-with the change in its gravitational mass $\Delta M$. In radar units,
-$w=\Delta E\,\tau/\hbar$ and $g=G\Delta M/(c^3\tau)$. Provided
-$\Delta E=\Delta M c^2$ and the radar signal realizes the effective light
-cone, $g/w=(t_{\rm P}/\tau)^2$. An independent gravitational measurement
-of one calibrated gap therefore fixes the clock unit.
-
-\subsection{Conditional source spectrum}
-
-Suppose independent readings of stress and a common clock identify a
-uniform-density release surface. Let \(J_{X,r}>0\) measure a small overlap
-volume with reference \(\bar J_{X,r}\) fixed independently. Subtract the
-monopole and dipole in the calibrated angular quadrature to obtain
-\begin{equation}
-q_r=\Pi_{\ge2,r}\left[\frac13\log\frac{J_{X,r}}{\bar J_{X,r}}\right].
-\end{equation}
-Let \(M_r\) be the quadrature, \(K_{\theta,r}\) a positive precision
-operator on the \(d_r\) retained modes and \(\nu_r^{\rm rel}\) a release
-law fixed without sky amplitudes. Maximizing entropy on a continuous
-screen with zero mean and the same expected quadratic energy gives
-covariance \(A_{q,r}K_{\theta,r}^{-1}\) in an orthonormal basis. Each
-mode contributes \(A_{q,r}/2\) to that energy, hence
-\begin{equation}
-A_{q,r}=\frac1{d_r}\mathbb E_{\nu_r^{\rm rel}}
-[q_r^{\mathsf T}M_rK_{\theta,r}q_r]
-=\frac{2E_{q,r}^{\rm src}}{d_r}.
-\end{equation}
-The conformal precision and angular spectrum are
-\begin{align}
-K_\theta
-&=\frac{\Gamma(\sqrt{-\Delta_{S^2}+1/4}+3/2+\theta/2)}
-{\Gamma(\sqrt{-\Delta_{S^2}+1/4}-1/2-\theta/2)},\\
-C_\ell^q
-&=A_q\frac{\Gamma(\ell-\theta/2)}
-{\Gamma(\ell+2+\theta/2)},\qquad \ell\ge2.
-\end{align}
-The round-sphere Laplacian \(-\Delta_{S^2}\) is a premise of this spectrum.
-Suppose the infinitesimal loss rate of covariance over a complete
-overlap is \(P_\star/24\) per logarithmic scale, where \(P_\star\) is
-cell area in Planck units. If the two orientations have equal integrated
-weight, the source-facing rate is one half of this. The scalar slope
-then follows on the physical dilation branch~\cite{inflat},
-\begin{equation}
-\theta=\frac{P_\star}{48},\qquad
-n_s=1-\frac{P_\star}{48}.
-\end{equation}
-A finite one-step survival probability has exponent
-\(-\log u_q(\log b)/\log b\) and does not supply this infinitesimal density.
-
-To transfer this exponent to a physical wavenumber \(k\), the embedding
-\(U_r\) of source records must carry their scale action \(R_{s,r}\)
-to logarithmic dilation \(D_{s,r}\) on curvature modes,
-\begin{equation}
-D_{s,r}U_r=U_rR_{s,r},\qquad
-C_{\zeta,r}=U_rC_{{\rm src},r}U_r^*.
-\end{equation}
-On every fixed compact band of \(\ln k\), require convergence of both
-covariance and dilation action with vanishing residual. A uniform
-bound on the covariance over all \(k>0\) would be incompatible with a
-nonzero tilt. On the common domain the required identity is
-\begin{equation}
-D_s^{-1}C_\zeta D_s=e^{-\theta s}C_\zeta.
-\end{equation}
-For a measurable nonnegative radial multiplier and
-\(D_s f(k)=f(e^{-s}k)\), this makes \(k^\theta\Delta_\zeta^2(k)\)
-constant almost everywhere. If
-\(q=Z_q\Pi_{\ge2}\zeta(R_\star\hat n)\) on a thin shell with
-\(Z_q\ne0\), its projection by the spherical Bessel kernel
-\(4\pi Z_q^2 j_\ell^2(kR_\star)\,d\ln k\) fixes the amplitude for
-\(-2<\theta<4\)~\cite{inflat},
-\begin{equation}
-\Delta_\zeta^2(k)=A_\zeta(k/k_\star)^{-\theta},\qquad
-A_\zeta=\frac{A_q}{\pi^{3/2}Z_q^2(k_\star R_\star)^\theta}
-\frac{\Gamma(3/2+\theta/2)}{\Gamma(1+\theta/2)}.
-\end{equation}
-Refinement supplies the dilations only in steps \(s\in(\ln2)\mathbb Z\).
-Unless the identity is shown for continuous \(s\), the spectrum is fixed
-only up to a factor periodic in \(\ln k\) with period \(\ln2\), and Planck
-searches for log-periodic primordial features can test that modulation.
-The tomography branch obtains uniqueness from complete radial cross-covariances.
-With finitely many radial rows the ambiguity is their null space.
-Theorem~\ref{thm:finite-bandpower} specifies exactly when this ambiguity
-drops out of a particular detector band.
-
-\subsection{Load records and geometric identification}
-\label{subsec:native-cosmology-source-boundary}
-\label{subsec:native-geometric-source-identification}
-Every strict write lowers the sum of squared load deviations from
-one by two. The bounded primary process thus exhausts its strict writes.
-Two exact controls distinguish a geometric source from a load label.
-If every repair preserves the chart \(\Gamma\), a geometric volume
-\(V_i(\Gamma)\) relative to its prepared value has log contrast zero at
-every history. On the isolated twelve-port icosahedral graph, write
-\(L\) for the graph Laplacian and \(\Pi=I-\mathbf{1}\mathbf{1}^{\mathsf T}/12\).
-Normalized load and seam drive covariances are respectively \(\Pi/11\) and \(L^2/360\).
-Both have diagonal \(1/12\), but antipodal covariances are \(-1/132\)
-and zero, and adjacent covariances are \(-1/132\) and \(-1/45\).
-Thus equal local variance, locality and icosahedral symmetry do not select
-spatial power. Since \(L_{ii}=5\), adjacent vertices share two neighbors,
-and \(\operatorname{tr}L^2=360\), these entries follow directly by
-squaring \(L\). Assigning \(J_i/\bar J_i=e^{3u_i}\) to a load observable
-\(u_i\) would supply the missing volume relation by assumption.
-The finite-history proof and exact enumeration are retained in
-\texttt{Geometry.NativeGeometricSourceIdentification}~\cite{ophlean}.
-A cosmological source must supply this metric/record interface as well as
-its spatial and temporal calibration.
-
-At the endpoints of a strict comparison the prepared double loses
-one unit of load whether or not charge crosses the seam. The electric
-changes differ. A meter enclosing both ends reads zero total
-load and charge change in either case. A regional energy calibration
-must distinguish such separate responses. Measuring only the whole pair
-cannot identify their additive coefficients.
-
-\subsection{Exact Fourier control for the golden source population}
-For an independent example take the golden ratio
-\(\varphi=(1+\sqrt5)/2\). The deterministic Cartesian population
-\(x_b=\mathcal L(\{b_1\varphi\},\{b_2\varphi\},\{b_3\varphi\})\),
-\(0\le b_i<q\), has an exact fixed-cube Fourier response. Here
-\(\varphi=(1+\sqrt5)/2\), \(\mathcal L\) is the declared cube size,
-and the integer mode \(n\) has wave vector \(2\pi n/\mathcal L\).
-Its normalized amplitude factors as
-\[
- F_q(n)=q^{-3}\sum_b e^{2\pi i n\cdot x_b/\mathcal L}
-       =\prod_{j=1}^3 a_q(n_j),\qquad a_q(0)=1,
-\]
-\[
- a_q(m)=e^{\pi i m\varphi(q-1)}
-       \frac{\sin(\pi mq\varphi)}{q\sin(\pi m\varphi)}
-       \quad(m\ne0).
-\]
-This follows by separating the three finite sums, using integer-mode
-periodicity to remove fractional parts, and evaluating each geometric
-series. For \(q=F_j\), the Fibonacci identity
-\(\varphi F_j-F_{j+1}=(-1)^{j+1}\varphi^{-j}\), with
-\(F_j\varphi^{-j}\to1/\sqrt5\), gives for fixed \(n\)
-with \(h\) nonzero coordinates
-\[
- q^{4h}|F_q(n)|^2\longrightarrow
- \prod_{n_a\ne0}\frac{(\pi n_a)^2}{5\sin^2(\pi n_a\varphi)}.
-\]
-The denominator is nonzero by irrationality. The small-angle limit of
-each numerator proves the rate. It concerns fixed integer modes in a
-fixed cube. It implies neither infinite-volume hyperuniformity nor a
-primordial tilt. Finite directional power ratios can be large while both
-powers vanish. Some finite modes remain above the independent-uniform
-structure-factor reference. No physical length or curvature
-amplitude is selected by this supplied coordinate population. The Lean
-module \texttt{Geometry.GoldenSourceFourier}~\cite{ophlean} checks tensor
-factorization, fractional-coordinate phase equality and the finite
-geometric-series identity. The fixed-mode asymptotic argument above is
-analytical.
-
-\subsection{Common-bulk consistency beyond a single screen}
-A further sufficient uniqueness route uses an unbounded sequence of round
-radii, on one common Euclidean time slice and in one fixed normalization.
-If one homogeneous isotropic generalized bulk covariance has exact screen
-spectra \(C_\ell(R_j)=2\pi A_j/[\ell(\ell+1)]\) for all \(\ell\ge1\),
-then overlapping chord intervals force all \(A_j=A\),
-\(\xi(s)=-A\log s+c\) almost everywhere, and
-\(P_3(k)=2\pi^2A/k^3\) for \(k>0\).
-The radial theorem assumes well-defined restrictions, a locally integrable
-off-diagonal covariance and no contact terms. Removing the dipole retains
-\(c+ds^2\) freedom. For a bounded set of measured chords take a smooth radial
-perturbation of the correlation supported beyond the largest chord.
-Its Fourier transform is a rapidly decreasing signed function. A
-strictly positive integrable spectrum with a sufficiently slow polynomial
-tail dominates a sufficiently small multiple of that transform. Adding
-or subtracting the multiple preserves positivity and the measured
-correlations. Infinitely many disjoint supports give independent
-ambiguities. Thus finite angular coverage alone cannot select the
-three-dimensional source.
-
-\section{Which source distinctions survive transport?}
-\subsection{Matter density and perturbations}
-
-The dark-matter paper proposes anomalous modular charge on overlap collars.
-For a conserved total charge \(Q_A\) in a comoving region of physical volume
-\(V_0a^3\), its homogeneous density satisfies
-\begin{equation}
-\rho_A=\frac{Q_A}{V_0a^3}\propto a^{-3}.
-\label{eq:dust-branch}
-\end{equation}
-Under the separate homogeneous continuity equation with no exchange, this
-dilution is the pressureless background law. It does not determine the
-abundance, initial perturbations, relativistic stress, gravitational slip,
-sound speed, nonlinear evolution or coupling to the visible sector. A
-cosmological use needs a covariant completion that supplies them from one
-physical source.
-
-\subsection{Does a degree-six screen contrast reach a detector?}
-Two equal-flux preparations use the directions of one icosahedral cell.
-The first illuminates the twelve vertex directions uniformly, the second
-the twenty triangular face normals. Each orbit is isotropic through degree
-five. For the score
-\[
- H_6(n)=\frac{1}{12}\sum_{v\,\mathrm{vertex}}P_6(v\cdot n),
-\]
-the two source means are \(11/25\) and \(-11/45\). Their difference
-therefore has a nonzero degree-six component in a fixed frame.
-
-Direct propagation preserves the source contrast. A transverse analyzer
-proposes an outgoing direction uniformly and registers either
-of its two transverse polarizations or a rejection. For unpolarized
-input the hit probability is \((1+\mu^2)/2\), with \(\mu\) the
-direction cosine. Both source orbits have the same total weight and
-second moment, so all outgoing probabilities of this analyzer coincide for the
-two preparations, and the degree-six gain per original launch is zero.
-If half the launches bypass the analyzer, the contrast has gain \(1/2\)
-per original launch and \(3/5\) per accepted detection. Two independent
-fair shutters on successive encounters give \(1/4\), and the same shutter
-read twice gives \(1/2\). A finite source pattern can thus reach the
-detector with calculable strength, a single angular redistribution can
-erase it, and the visibility history depends on conditional encounter
-rates along a path, which on the physical sky run on the thermal clock in
-an independently fixed sky frame.
-
-\subsection{Radiation and the interpretation of a sky fit}
-\label{sec:transfer-interface}
-
-The relevant transfer is a prediction for intensities and analyzer
-responses. In a linear scalar model with dimensionless primordial power
-\(\Delta_\zeta^2(k)\) and real transfer functions \(T_\ell^X(k)\) it is
-\[
- C_\ell^{XY}=4\pi\int d\ln k\,\Delta_\zeta^2(k)
-        T_\ell^X(k)T_\ell^Y(k),\qquad X,Y\in\{T,E\}.
-\]
-This expression describes the linear, unlensed input. Lensing, the
-experimental window and the conversion to detector units must then
-be applied consistently. The transfer needs the species, equations of
-state, collision terms, ionization history, initial modes and a metric
-on one set of calibrated clocks. Even the pressure is independent
-information. Energies \(H_\alpha(V)=Q(V/V_0)^{-\alpha}\) agree at
-\(V_0\) but give \(p/\rho=\alpha\) for \(\rho=H_\alpha/V\) and
-\(p=-dH_\alpha/dV\)~\cite{ophobservers}.
-
-The mean microwave temperature from combined determinations
-is \(2.72548\pm0.00057\) K~\cite{fixsen}. Standard recombination puts
-photon decoupling near redshift \(1090\)~\cite{planckVI}.
-The archive contains initial loads and charge comparisons, with no
-calibrated blackbody spectrum, last-scattering clock or polarization
-basis. In Table~\ref{tab:te-scores} the standard transfer supplies
-the phases and the conversion to \(\mu{\rm K}^2\). A conclusion about
-primordial physics requires the source and transfer hypotheses as well
-as the comparison with measured bins~\cite{ophcontracts}.
-
-\section{How far does the agreement extend?}
-\label{sec:agreement}
-
-The scalar slope in our archived template uses
-\(1-P_C/48\) with \(P_C=1.630968209403959\)~\cite{cal}.
-The horizon calculation uses \(P_\star=1.6309682414\).
-The indices differ by \(6.7\times10^{-10}\), well below the precision of
-this comparison. In the Planck 2018 six-parameter flat cosmology with
-a cosmological constant and cold dark matter (\(\Lambda\)CDM), the
-inferred \(n_s=0.9649\pm0.0042\) is close to both~\cite{planckVI}.
-
-A different combination includes the primary spectra of the Atacama
-Cosmology Telescope with selected Planck spectra, lensing and the
-first release of baryon acoustic oscillation distances from the Dark
-Energy Spectroscopic Instrument. In this P-ACT-LB posterior, only
-\(3{,}114\) of \(508{,}985\) units of retained weight lie at or below
-the proposed tilt~\cite{act2025,sky}. The mean and standard deviation
-are \(0.97426\pm0.00338\). This is a marginal distribution in a
-specified model. It uses more information than the fixed-template
-test, overlaps Planck and varies the background parameters.
-
-The same assumed cell area also fixes a vacuum density if the screen
-is a de Sitter horizon. For \(N\) cells each of area \(P_\star\ell_{\rm P}^2\),
-the horizon gives \(\Lambda=12\pi/(N P_\star\ell_{\rm P}^2)\).
-Together with the scalar law this implies
-\((1-n_s)\Lambda\ell_{\rm P}^2=\pi/(4N)\)~\cite{finite}. At Level 202 the conditional value is
-\(\Omega_\Lambda h^2=0.30545\). With Planck primary spectra and
-Planck--ACT lensing the corresponding public posterior gives
-\(0.30797\pm0.00724\). Adding the second DESI distance release gives
-\(0.32406\pm0.00434\)~\cite{desi,sky}. The accompanying analysis
-derives the joint condition and checks the distance conversion
-directly~\cite{inflat}. Agreement with the signed bands under a shared
-transfer therefore cannot be used as evidence for the entire
-area-based cosmology.
-
-\section{Conclusion}
-Opposite changes at the two ends of every seam reduce a weighted charge
-sum to its boundary, and paired reports one version apart fix
-\(1-\cos\omega\) at every journal weighting in
-Proposition~\ref{prop:pair}. The signed Planck bands test a different
-correlation. Their alternating signs are resolved, while the two fixed
-slopes have separation only \(0.302\) in the measured covariance norm.
-A prediction from the observer law itself would follow for a given
-band if the same preparation supplied the physical source covariances,
-the calibrated transport row and the certificate in
-Theorem~\ref{thm:finite-bandpower}. The finite theorem would then
-carry the measured premises to the band even if no microscopic meter
-could resolve its final amplitude. The archived records establish the
-pair statistic. The physical response connecting those records to
-the telescope remains undetermined.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.50\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}@{}}
+\toprule
+step & kind & source\\
+\midrule
+what is determined (Theorem~\ref{thm:finite-bandpower}) & proved, Lean &
+\leanref{Screen/FiniteCmbBandpower}{determines\_iff\_\allowbreak row\_certificate}\\
+two lists that no reading tells apart & proved, Lean &
+\leanref{Screen/FiniteCmbBandpower}{positive\_spectra\_\allowbreak hide\_direction}\\
+the sign, the reserved band, the best taster (Theorems~\ref{thm:sign} and~\ref{thm:reserved},
+Proposition~\ref{prop:resolve}) & proved & this paper\\
+the errors (Theorem~\ref{thm:error}) & proved, Lean & \leanref{Screen/FiniteCmbBandpower}{target\_error\_budget}\\
+transport of light, matter content, form of the spectrum & supplied & \cite{camb,planckVI}\\
+the scores on Planck's 465 numbers & measured & \coderef{cosmology/public_sky/polarization.py}{comparison with Planck},
+\cite{planckV}\\
+one total, a whole curve (Proposition~\ref{prop:pair}) & proved, Lean &
+\leanref{Screen/FiniteCmbBandpower}{consecutive\_pair\_power}\\
+charge moved in 62,204,405 of 124,406,054 comparisons & recorded &
+\lawref{research/holography/common/loggate/archives/README.md}{census of the archive}\\
+\bottomrule
+\end{tabular}
+\end{center}
 
 \begin{thebibliography}{99}
 \small\raggedright
-\setlength{\itemsep}{3pt}
-\setlength{\parskip}{0pt}
-\bibitem{planckV}
-Planck Collaboration. \emph{Planck 2018 results. V. CMB power spectra and likelihoods}. \href{https://arxiv.org/abs/1907.12875}{arXiv:1907.12875}.
-\href{https://pla.esac.esa.int/pla/aio/product-action?COSMOLOGY.FILE_ID=COM_Likelihood_Data-baseline_R3.00.tar.gz}{Planck Legacy Archive, baseline likelihood data R3.00}.
 
-\bibitem{sky}
-FloatingPragma. \emph{Two conditional predictions against public sky data}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/6cbc7031ed695db121a0e11225bb8aaa29c82139/code/cosmology/public_sky}{Ordered projections, likelihood checks, input hashes and reproduction code}.
+\bibitem{planckV} Planck Collaboration, \emph{Planck 2018 results. V. CMB power spectra and likelihoods}, Astron. Astrophys. 641
+(2020) A5. \url{https://arxiv.org/abs/1907.12875}.
 
-\bibitem{planckVI}
-Planck Collaboration. \emph{Planck 2018 results. VI. Cosmological parameters}. \href{https://arxiv.org/abs/1807.06209}{arXiv:1807.06209}.
+\bibitem{planckVI} Planck Collaboration, \emph{Planck 2018 results. VI. Cosmological parameters}, Astron. Astrophys. 641 (2020) A6.
+\url{https://arxiv.org/abs/1807.06209}.
 
-\bibitem{cal}
-FloatingPragma. \href{https://github.com/FloatingPragma/observer-patch-holography/blob/6cbc7031ed695db121a0e11225bb8aaa29c82139/model/cosmology.py}{\emph{Horizon calibration and conditional vacuum scale}} and
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/6cbc7031ed695db121a0e11225bb8aaa29c82139/code/cosmology/tilt_posterior}{\emph{Ordered tilt comparison}}.
+\bibitem{camb} A.~Lewis, A.~Challinor and A.~Lasenby, \emph{Efficient computation of CMB anisotropies in closed FRW models},
+Astrophys. J. 538 (2000) 473--476.
 
-\bibitem{ophmodel}
-B.~M\"uller, M.~Poneder, J.~Kim and D.~A.~Friedman (2026). \emph{An Executable
-Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed
-Journals and What Observers Measure}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}{Paper}.
+\bibitem{sky} FloatingPragma (2026). \emph{Two conditional predictions against public sky data}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/public_sky}.
 
-\bibitem{records}
-FloatingPragma. \emph{The reciprocal seam law: one recorded pass on six
-spheres and one cut}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md}{Run counts, manifests and digests}.
-\href{https://floatingpragma.ai/experiments/lss202-data.html}{Release catalogue and downloads}.
+\bibitem{ophExecutable} B.~M\"uller, M.~Poneder, J.~Kim and D.~A.~Friedman (2026). \emph{An Executable Observer for Observer
+Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}.
 
-\bibitem{ophatlas}
-FloatingPragma. \emph{The reciprocal seam law: specification and home
-journal}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/SPEC.md}{Specification};
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/Lean/Geometry/ObserverReceiptShells.lean}{receipt shells in Lean}.
+\bibitem{ophConsensus} B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko and J.~Hill (2026). \emph{Reality as a Consensus
+Protocol: The Fixed-Point Computation That Implements Physics}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/reality_as_consensus_protocol.pdf}.
 
-\bibitem{rsholography}
-FloatingPragma. \emph{Holographic reconstruction, clocks and the fair gate
-on the reciprocal seam records}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5/research/holography}{Surface growth, receiver order, expansion bounds and the archived gate census}.
+\bibitem{ophMicro} B.~M\"uller, A.~Osika, K.~Xue, B.~Cassie, B.~de La Fourni\`ere and D.~A.~Friedman (2026).
+\emph{Twelve-Port Icosahedral Carriers and Native Seam Repair: The Carrier Layer of Observer Patch Holography}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/screen_microphysics_and_observer_synchronization.pdf}.
 
-\bibitem{pairs}
-FloatingPragma. \emph{Coherent charge exchange on archived two-single
-pairs}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md}{Registration, detector counts and finite proof};
-\href{https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge}{Collider replay}.
+\bibitem{ophBoltzmann} B.~M\"uller (2026). \emph{Standard Photon--Baryon Transport as the Transfer Interface for OPH Sources}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_boltzmann_transport_derivation.pdf}.
 
-\bibitem{finite}
-FloatingPragma. \href{https://github.com/FloatingPragma/observer-patch-holography/blob/6cbc7031ed695db121a0e11225bb8aaa29c82139/Lean/Screen/FiniteCmbBandpower.lean}{\emph{Finite bandpower, consecutive reports and the shared area identity}}. Formal proofs in Lean.
+\bibitem{ophData} B.~M\"uller (2026). \emph{Observer Patch Holography Cosmology Data and Likelihood Contracts}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmology_data_likelihood_contracts.pdf}.
 
-\bibitem{ophEinstein}
-B.~M\"uller et al.,
-\emph{Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}{Paper}.
-
-\bibitem{ophvacuum}
-B.~M\"uller, \emph{Observer Patch Holography Cosmological Vacuum and Structure Formation}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}{Paper}.
-
-\bibitem{inflat}
-B.~M\"uller. \href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf}{\emph{Can Shared Records Explain the Early Sky? A test of synchronization without an inflaton}}.
-
-\bibitem{ophlean}
-FloatingPragma. \href{https://github.com/FloatingPragma/observer-patch-holography/tree/6cbc7031ed695db121a0e11225bb8aaa29c82139/Lean}{\emph{Observer Patch Holography, mathematical proofs in Lean}}.
-
-\bibitem{ophobservers}
-B.~M\"uller et al., \emph{Observers Are All You Need}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/observers_are_all_you_need.pdf}{Paper}.
-
-\bibitem{fixsen}
-D.~J.~Fixsen. \emph{The temperature of the cosmic microwave background}.
-\href{https://arxiv.org/abs/0911.1955}{arXiv:0911.1955}.
-
-\bibitem{ophcontracts}
-B.~M\"uller, \emph{Observer Patch Holography Cosmology Data and Likelihood Contracts}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmology_data_likelihood_contracts.pdf}{Paper}.
-
-\bibitem{act2025}
-T.~Louis et al. \emph{The Atacama Cosmology Telescope. DR6 power spectra, likelihoods and \(\Lambda\)CDM parameters}.
-\href{https://arxiv.org/abs/2503.14452}{arXiv:2503.14452}.
-\href{https://portal.nersc.gov/project/act/dr6.02/chains/README_chains.html}{Likelihood combinations and chain cuts}.
-
-\bibitem{desi}
-DESI Collaboration. \emph{DESI DR2 Results II. Measurements of baryon acoustic oscillations and cosmological constraints}.
-\href{https://arxiv.org/abs/2503.14738}{arXiv:2503.14738}.
-\href{https://data.desi.lbl.gov/public/papers/y3/bao-cosmo-params/}{Chains and checksums}.
-\href{https://github.com/CobayaSampler/bao_data/tree/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2}{Distance vector and covariance}.
+\bibitem{ophInflation} B.~M\"uller (2026). \emph{Can Shared Records Explain the Early Sky? A test of synchronization without an
+inflaton}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf}.
 
 \end{thebibliography}
 
-\section*{AI Assistance Disclosure}
+\def\Needspace#1{}\section*{AI Assistance Disclosure}
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
 development, editing, and synthesis. The authors are responsible for the

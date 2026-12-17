@@ -3,35 +3,26 @@
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
-\usepackage{booktabs,array,longtable}
+\usepackage{booktabs,array}
 \usepackage{enumitem}
-\usepackage{needspace}
+\usepackage{framed}
 \usepackage{hyperref}
 \usepackage{xurl}
-
-\IfFileExists{paper/release_info.tex}{
-  \input{paper/release_info.tex}
-}{
-  \input{../paper/release_info.tex}
-}
+\makeatletter\def\input@path{{../paper/}}\makeatother
+\input{release_info.tex}
+\input{tex_fragments/figures/FIGURE_STYLE.tex}
+\input{tex_fragments/LEAN_STYLE.tex}
 
 \hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
 \hypersetup{pdftitle={Standard Photon-Baryon Transport as the Transfer Interface for OPH Sources},pdfauthor={Bernhard Mueller}}
 \setlength{\emergencystretch}{3em}
-\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
-\newtheorem{lemma}[theorem]{Lemma}
-\newtheorem{corollary}[theorem]{Corollary}
-\newtheorem{definition}[theorem]{Definition}
-\newtheorem{assumption}[theorem]{Assumption}
-\theoremstyle{remark}
-\newtheorem{remark}[theorem]{Remark}
 
-\newcommand{\Dd}{\mathrm{d}}
-\newcommand{\ah}{\frac{\dot a}{a}}
-\newcommand{\kdot}{\dot\kappa}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
 
 \title{Standard Photon--Baryon Transport as the\\
 Transfer Interface for OPH Sources}
@@ -47,658 +38,425 @@ Transfer Interface for OPH Sources}
 \end{center}
 
 \begin{abstract}
-The microwave background is computed with the photon--baryon Boltzmann
-equations, and we derive them as the transfer stage of a cosmology built
-from observers' records. A photon record process converges to Liouville
-transport when its generator approaches the flow along light rays and its
-scaled fluctuations vanish. Adding the electromagnetic vertex, polarized
-Thomson scattering, the recombination history and the cosmological
-background gives the standard multipole hierarchy, acoustic oscillator,
-diffusion scale and line-of-sight solution. A passive stationary repair
-process has decaying correlations and cannot be such a photon flow. A
-declared three-rail analyzer gives the angular polarization map, and
-keeping the polarization through two encounters gives seven times the
-intensity quadrupole of a randomized control. Under the reciprocal seam
-law, the local repair rule of the executable model of Observer Patch
-Holography, every exchange writes the charge it moves onto its seam with
-opposite signs at the two ends, so Gauss balance holds at each end. The
-remaining link is a transverse gapless signal timed at separated
-receivers; a prediction for the sky also needs a primordial source.
+The microwave sky is computed with equations for light that streams freely between meetings with electrons. Suppose a photon is
+known only by the records it leaves, one place and one direction after another. When may such a chain of records be replaced by
+the standard equations? We give two conditions and an explicit error. The average step has to follow a light ray, and the random
+scatter that piles up per unit time has to vanish. Steps that are right on average are insufficient, because leftover scatter
+turns the beam into a slowly spreading cloud. Adding electrons that pass on the sideways part of the light gives the full
+polarized equations, the speed of sound in the hot early universe, and the rate at which small ripples fade. A process in
+which every step is as likely as the step back can never play the photon. Spacetime, electrons and their strength of
+scattering are supplied.
 \end{abstract}
 
-\section{Branch inputs}
-We use conformal Newtonian-gauge conventions for the scalar
-perturbations~\cite{mabertschinger,dodelson}.
+\section{The argument in one page}
 
-\input{../paper/tex_fragments/THEORY_CONTRAST_MEMORY_HYPOTHESIS.tex}
+\begin{intuition}
+A hiker signs a book at every hut along a trail. From the signatures alone you want to say that she followed the trail. Two
+things matter. Her average step must point along the trail. And her random sidesteps must not pile up: many small ones, each
+harmless, carry her far off in the end. If both hold, trail and signatures agree, and you may calculate with the trail. A photon
+known by its records is in the same position.
+\end{intuition}
 
-The question is which transfer equations carry an observer-patch source to
-the microwave sky that observers measure, and whether the model's own
-records supply the photon that travels along them. The finite theorems
-below reduce transfer to the standard hierarchy under stated premises.
-Section~\ref{s:premises} states what the electric records of the
-executable law fix and which comparison would supply the photon.
+\begin{enumerate}[leftmargin=2em,itemsep=2pt,topsep=4pt]
+\item A chain of records stays close to a ray when its average step follows the ray and its scatter per unit time is small. The
+error bound is explicit, and the second condition cannot be dropped (Theorem~\ref{thm:ray}). \tagProved
+\item A free electron answers light like a ball on a spring: it is shaken across the light's path and sends light out across its
+own motion. This is the Thomson pattern, with its measured strength. \tagSupplied
+\item Chains with such meetings converge to the polarized transport equation that microwave codes solve
+(Theorem~\ref{thm:meetings}). \tagProved
+\item A meeting keeps part of the pattern it receives. It multiplies the uneven part of the incoming field by \(7/10\), and the
+total unevenness grows by \(4/3\) (Theorem~\ref{thm:memory}). \tagProved
+\item Frequent meetings make light and matter one fluid with sound speed \(1/\sqrt{3(1+R)}\), and ripples fade at a rate that
+carries the memory of step~4 (Theorem~\ref{thm:sound}). \tagProved
+\item A process in which every step is as likely as the step back never becomes a ray
+(Proposition~\ref{prop:reversible}). \tagProved
+\item The remaining link is a chain of the model's own records that meets the two conditions of step~1. \tagOpen
+\end{enumerate}
 
-\begin{assumption}[Einstein branch]\label{a:geom}
-A common physical clock and Lorentzian metric satisfy
-\(G_{ab}+\Lambda g_{ab}=8\pi G_{\rm geom}\langle T_{ab}\rangle\)
-with local conserved stress. Identifying \(G_{\rm geom}=\ell_\star^2\)
-and \(\Lambda=12\pi/A_{202}\) additionally assumes the area dictionary,
-a physical region map identifying the whole screen with one de Sitter
-horizon. The screen is the level-202 sphere of the design, with
-\(20\cdot4^{202}\) cells of calibrated area
-\(P_\star\ell_\star^2\), \(P_\star=1.6309682414\), so
-\(A_{202}=20\cdot4^{202}P_\star\ell_\star^2\). The band of vacuum rates from BAO
-distances and stellar ages admits only level 202 on the integer grid; the
-resulting \(\Lambda\) tests the cell area and the horizon identification.
-The smooth Einstein law needs compatible causal, volume and clock limits
-and tensor-curvature convergence or the small-ball/null-balance identification
-of the spacetime construction~\cite{ophEinstein}.
-\end{assumption}
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}
+\begin{scope}[x=1.22cm,y=1.55cm]
+  \fill[ophnative!13] plot[smooth] coordinates {(0,0.000) (0.5,0.304) (1,0.572) (1.5,0.822) (2,1.050) (2.5,1.253) (3,1.429)
+    (3.5,1.578) (4,1.702) (4.5,1.804) (5,1.889) (5.5,1.964) (6,2.035)}
+    -- plot[smooth] coordinates {(6,1.695) (5.5,1.638) (5,1.579) (4.5,1.508) (4,1.424) (3.5,1.318) (3,1.189) (2.5,1.033)
+    (2,0.854) (1.5,0.652) (1,0.434) (0.5,0.206) (0,0.000)} -- cycle;
+  \draw[black!70,line width=0.6pt,->,>=Stealth] (0,0)--(6.5,0);
+  \draw[black!70,line width=0.6pt,->,>=Stealth] (0,0)--(0,2.35);
+  \draw[black!38,line width=2.6pt] plot[smooth] coordinates {(0,0)(0.5,0.255)(1,0.503)(1.5,0.737)(2,0.952)(2.5,1.143)
+    (3,1.309)(3.5,1.448)(4,1.563)(4.5,1.656)(5,1.734)(5.5,1.801)(6,1.865)};
+  \draw[ophdeclared,line width=0.9pt] (0.00,0.000)--(0.15,0.079)--(0.30,0.254)--(0.45,0.419)--(0.60,0.458)--(0.75,0.511)
+    --(0.90,0.547)--(1.05,0.661)--(1.20,0.729)--(1.35,0.853)--(1.50,0.788)--(1.65,0.968)--(1.80,1.026)--(1.95,1.138)
+    --(2.10,1.189)--(2.25,1.220)--(2.40,1.310)--(2.55,1.423)--(2.70,1.460)--(2.85,1.498)--(3.00,1.595)--(3.15,1.577)
+    --(3.30,1.509)--(3.45,1.577)--(3.60,1.566)--(3.75,1.463)--(3.90,1.437)--(4.05,1.435)--(4.20,1.378)--(4.35,1.297)
+    --(4.50,1.326)--(4.65,1.415)--(4.80,1.422)--(4.95,1.390)--(5.10,1.439)--(5.25,1.512)--(5.40,1.510)--(5.55,1.568)
+    --(5.70,1.663)--(5.85,1.667)--(6.00,1.628);
+  \draw[ophnative,line width=0.9pt] (0.00,0.000)--(0.15,0.104)--(0.30,0.147)--(0.45,0.228)--(0.60,0.297)--(0.75,0.365)
+    --(0.90,0.436)--(1.05,0.482)--(1.20,0.550)--(1.35,0.609)--(1.50,0.722)--(1.65,0.792)--(1.80,0.852)--(1.95,0.911)
+    --(2.10,0.963)--(2.25,1.007)--(2.40,1.058)--(2.55,1.119)--(2.70,1.167)--(2.85,1.229)--(3.00,1.273)--(3.15,1.318)
+    --(3.30,1.381)--(3.45,1.428)--(3.60,1.459)--(3.75,1.492)--(3.90,1.533)--(4.05,1.590)--(4.20,1.616)--(4.35,1.640)
+    --(4.50,1.680)--(4.65,1.693)--(4.80,1.712)--(4.95,1.746)--(5.10,1.775)--(5.25,1.796)--(5.40,1.825)--(5.55,1.807)
+    --(5.70,1.840)--(5.85,1.846)--(6.00,1.843);
+  \node[font=\footnotesize,anchor=north] at (3.2,-0.08) {time};
+  \node[font=\footnotesize,rotate=90,anchor=south] at (-0.08,1.15) {place};
+  \node[font=\footnotesize,text=ophnative,anchor=west,align=left] at (0.35,1.95) {scatter small:\\the records follow the ray};
+  \node[font=\footnotesize,text=ophdeclared,anchor=north west,align=left] at (3.45,0.95) {same average step,\\scatter piles up};
+  \node[font=\small\bfseries] at (3.1,2.62) {from records to a ray};
+\end{scope}
+\begin{scope}[shift={(10.0,0)},x=1cm,y=1.06cm]
+  \draw[black!70,line width=0.6pt,->,>=Stealth] (0,0)--(5.0,0);
+  \draw[black!70,line width=0.6pt] (0,0)--(0,3.3);
+  \foreach \y/\l in {3/1,2/{0.1},1/{0.01},0/{0.001}} {\draw[black!14] (0,\y)--(4.8,\y);
+    \node[font=\footnotesize,anchor=east] at (-0.05,\y) {\l};}
+  \fill[ophnative!75] (0.45,0) rectangle (0.95,3);
+  \fill[ophnative!75] (1.35,0) rectangle (1.7,2);       \fill[ophdeclared!70] (1.7,0) rectangle (2.05,2);
+  \fill[ophnative!75] (2.45,0) rectangle (2.8,1.845);   \fill[ophdeclared!70] (2.8,0) rectangle (3.15,1);
+  \fill[ophnative!75] (3.55,0) rectangle (3.9,1.690);   \fill[ophdeclared!70] (3.9,0) rectangle (4.25,0.03);
+  \foreach \x/\l in {0.7/0,1.7/1,2.8/2,3.9/3} \node[font=\footnotesize,anchor=north] at (\x,-0.05) {\l};
+  \node[font=\footnotesize,anchor=north] at (2.4,-0.42) {meetings with electrons};
+  \node[font=\footnotesize,text=ophnative,anchor=west] at (1.3,2.72) {polarization kept};
+  \node[font=\footnotesize,text=ophdeclared,anchor=west] at (1.3,2.36) {polarization scrambled};
+  \node[font=\small\bfseries] at (2.4,3.84) {what a meeting remembers};
+\end{scope}
+\end{tikzpicture}
+\caption{Left: two chains of records with the same average step as the grey ray. The shaded band is \(\pm2\sqrt{\varepsilon T}\)
+for the blue chain, whose scatter per unit time is \(\varepsilon\). The orange chain has thirty times more and drifts away.
+Right: the unevenness of the light's brightness after 0, 1, 2 and 3 meetings, with the polarization carried on and with the
+polarization scrambled before every meeting (Theorem~\ref{thm:memory}).}
+\label{fig:ray}
+\end{figure}
 
-\begin{assumption}[Electromagnetic action and photon pole]\label{a:qed}
-The branch has the Maxwell action and a physical electromagnetic vertex
-of strength \(\alpha\), positive-energy quantization, two transverse
-states, and a positive-residue massless photon pole in the unbroken
-Lorentz-vacuum phase. These pole and state properties do not follow from
-the abstract gauge group. A declared source-map root can be used for
-\(\alpha\) only after its current response and renormalization scheme
-are identified with this vertex. The Thomson cross-section
-\(\sigma_T\) is an imported physical scale.
-\end{assumption}
+In Observer Patch Holography (OPH) the native observers are the cells of a sphere. They compare and repair by one rule, the
+reciprocal seam law~\cite{ophExecutable}, and their settled records on the surface are read as one four-dimensional spacetime with
+gravity that all observers share. This paper serves that reconstruction: it says when records inside the shared spacetime may be
+treated as light. The theorems do not use the model. They hold for photon records of any origin. The standard transport equations
+and their use are textbook material~\cite{mabertschinger,dodelson}.
 
-\begin{assumption}[Cosmological background]\label{a:bg}
-The homogeneous limit of the branch is spatially flat FRW,
-$\Dd s^2=a^2(\tau)\,[-\Dd\tau^2+\delta_{ij}\Dd x^i\Dd x^j]$, with Friedmann
-dynamics from Assumption~\ref{a:geom}. Scalar perturbations are written in
-the conformal Newtonian gauge,
+\section{From records to a ray}
+
+\begin{intuition}
+Toss a coin for a sidestep left or right at every hut. After a hundred huts you are typically ten sidesteps off the trail, after ten
+thousand huts a hundred. Making every sidestep smaller helps only if it shrinks faster than the number of huts grows. What counts
+is the scatter collected per hour of walking. If that number goes to zero, the whole walk closes in on the trail.
+\end{intuition}
+
+A photon is followed through places and momenta, \(Z=(x,p)\). A ray is a solution of \(\dot z=b(\tau,z)\). Records come at times
+\(\tau_j=jh\) up to \(T=Nh\), and a chain of records has the form
 \[
-\Dd s^2=a^2(\tau)\left[-(1+2\psi)\,\Dd\tau^2+(1-2\phi)\,\delta_{ij}\Dd
-x^i\Dd x^j\right],
+ Z_{j+1}=Z_j+h\,b(\tau_j,Z_j)+h\,e_j+\xi_{j+1} ,
 \]
-with conventions of Ma--Bertschinger (1995). Overdots are $\partial_\tau$.
-The background densities $\bar\rho_\gamma$ and $\bar\rho_b$ are supplied.
-\end{assumption}
+with a systematic error \(e_j\) of the average step and a random part \(\xi_{j+1}\) whose mean is zero, whatever happened
+before.
 
-\begin{assumption}[Recombination import]\label{a:rec}
-The free-electron history $n_e(\tau)$ (equivalently $x_e(\tau)$) is computed
-from standard atomic physics (Saha/Peebles-class) using imported atomic data.
-It contains no CMB-target information, so it is a permissible declared
-input under the anti-fitting rule; it is an import and no branch output.
-\end{assumption}
-
-\begin{assumption}[Conditional initial spectrum]\label{a:init}
-Initial curvature perturbations $\zeta(\mathbf k)$ are Gaussian with spectrum
-$\Delta^2_\zeta(k)=A_s\,(k/k_\ast)^{\,n_s-1}$. The Gaussian and
-statistically isotropic character is the maximum-entropy screen-covariance
-theorem. A finite tilt certificate requires a source generator, the weighted
-orientation-half identity, and a physical clock receipt. The radial theorem
-proves that one-shell inversion is nonunique and supplies physical
-source-dilation and cross-covariance tomography as conditional uniqueness
-routes. Finite source instantiation is not supplied here. This note consumes
-\(A_s\) and \(n_s\) as gated inputs and derives no initial spectrum. The
-declared branch \(n_s=1-P/48\) evaluates \(P\) at the calibrated cell area
-\(P_\star=1.6309682414\) of the pinned level-202 design~\cite{ophpublicdata},
-with no derivation from joint observer records.
-\end{assumption}
-
-\section{Conditional refinement Liouville transport}
-
-\begin{definition}[One-photon record density]
-Conditional on the physical pole in Assumption~\ref{a:qed}, let
-$\mathcal E_\gamma$ be its positive-energy photon sector. Between record
-commits, a single excitation is a record continued
-across patch overlaps. Coarse-graining patch position and overlap momentum
-labels defines the phase-space record density $f(x^i,q,\hat n,\tau)$ on the
-forward mass shell, where $q$ is comoving momentum magnitude and $\hat n$ the
-direction.
-\end{definition}
-
-\begin{theorem}[Refinement Liouville]\label{t:liouville}
-On a branch with the Maxwell action, quantum photon-pole receipt, and overlap
-Lorentz kinematics from Assumptions~\ref{a:qed} and~\ref{a:geom}, let $P_r$ be the quotient-lumpable
-free-flow transition kernel at step $h_r$. For every frozen smooth compactly
-supported test function $\phi$, set
+\begin{theorem}[Two conditions for a ray]
+\label{thm:ray}
+Let \(b\) change by at most \(\Lambda|z-z'|\) between two points, let the ray satisfy \(|\ddot z|\le K\), and let
+\(|e_j|\le\delta\) and \(\E\big[|\xi_{j+1}|^2\,\big|\,\text{past}\big]\le\varepsilon h\). Then
 \[
-L_r\phi=\frac{P_r\phi-\phi}{h_r},
-\qquad
-\Gamma_r(\phi)=
-\frac{P_r(\phi^2)-(P_r\phi)^2}{h_r}.
+ \Big(\E\max_{j\le N}|Z_j-z(\tau_j)|^2\Big)^{1/2}\ \le\ e^{\Lambda T}\Big[\big(\E|Z_0-z(0)|^2\big)^{1/2}
+ +T\big(\delta+\tfrac12Kh\big)+2\sqrt{\varepsilon T}\Big] .
 \]
-The photon refinement convergence condition consists of compact containment/tightness,
-convergence of initial laws, uniform-on-compact generator convergence
-$L_r\phi\to X_H\phi$ to the null-geodesic Hamiltonian vector field,
-vanishing quadratic variation $\Gamma_r(\phi)\to0$, uniqueness of the
-Hamiltonian ODE, refinement and schedule naturality, and vanishing boundary
-and phase-space-measure defects. Under this receipt, the
-between-commit record flow satisfies, in the refinement limit,
-\[
-\frac{Df}{\Dd\tau}\;\equiv\;
-\frac{\partial f}{\partial\tau}
-+\frac{\Dd x^i}{\Dd\tau}\frac{\partial f}{\partial x^i}
-+\frac{\Dd q}{\Dd\tau}\frac{\partial f}{\partial q}
-+\frac{\Dd\hat n}{\Dd\tau}\cdot\frac{\partial f}{\partial\hat n}
-\;=\;C[f],
-\]
-where the characteristics are the null geodesics of $g_{ab}$ and $C[f]$ is
-supported on record commits only. In particular the collisionless flow
-preserves the Liouville measure.
+The last term cannot be removed: for \(b=0\), \(e=0\) and \(\E|\xi_{j+1}|^2=\varepsilon h\) the mean square distance at time
+\(T\) is exactly \(\varepsilon T\).
 \end{theorem}
 
-\begin{proof}[Proof sketch under the convergence condition]
-For every test function, the discrete process minus the time integral of
-$L_r\phi$ is a martingale whose quadratic variation is controlled by
-$\Gamma_r(\phi)$. Tightness gives subsequential limits and vanishing
-quadratic variation makes every limiting martingale deterministic. Generator
-convergence says that each limit solves the martingale problem for $X_H$,
-equivalently the null-geodesic Hamiltonian ODE. Uniqueness identifies the
-whole limit, independently of the accepted repair schedule. Thus
-$\Dd x/\Dd\tau$, $\Dd q/\Dd\tau$, and $\Dd\hat n/\Dd\tau$ are the
-geodesic-flow coefficients. On the background of Assumption~\ref{a:bg},
-$\Dd q/\Dd\tau=q[\dot\phi-\ldots]$ has the form used in
-\S\ref{s:hierarchy}.
-
-\emph{Measure preservation.} The identified limit is Hamiltonian flow on the
-mass shell, so it preserves the canonical Liouville measure. The finite
-measure-defect clause checks that the quotient measures converge to that
-canonical measure and to no other coarse volume form. Accepted repair confluence
-only removes schedule dependence of committed endpoints. It supplies neither
-an inverse between-commit dynamics nor a phase-space Jacobian. The
-orientation doubling of a finite label register is bookkeeping and does not
-produce either property.
-
-\emph{Convergence premise.} Photon-sector convergence of the finite patch flow to
-the displayed generator and zero-quadratic-variation limits is not supplied here.
-Section~\ref{s:premises} gives the corresponding simulator test. Theorem~\ref{t:liouville} is conditional on this convergence
-premise.
-\end{proof}
-
-\begin{remark}[Scalar control and photon scope]\label{r:scalar-continuum}
-On the supplied golden population, the positive scalar action
-\(\ddot q+c^2Lq+m^2q=0\) converges at finite times to
-\(u_{tt}-c^2\Delta u+m^2u=0\) when \(\epsilon\to0\) and
-\(h/\epsilon^2\to0\), with an explicit detector bound and a controlled
-kick--drift--kick discretization. For \(m=0\), its high-frequency Wigner
-measures follow flat null-geodesic flow~\cite{lionspaul}. Equating the action speed to the
-read-law ratio \(a/\Delta\) makes their limiting cones coincide; this is
-a common-model condition. The result supplies neither photon polarization,
-record-process lumpability nor transport on the perturbed metric. Finite
-Whitney Maxwell evolution preserves constraints on its supplied domain
-but supplies no photon continuum theorem.
-\end{remark}
-
-\subsection{A finite realization of the auxiliary transverse mode}
-Each of the thirty seams of one icosahedral cell has a displacement \(d_e\)
-between unit vertex coordinates. For an incident Fourier phase \(k\), let
-\(b_e=(1-\exp(i k\cdot d_e))/\sqrt{60}\) and \(B=(b_e)_e\).
-A declared pair of signed exchanges couples a vertex amplitude to each edge
-rail. Their magnitudes are fixed across the spectrum. The translated
-exchange carries the input phase \(k\cdot d_e\). Two disjoint rail sets
-carry the two components perpendicular to \(k\). For either component,
-\[
- H=\begin{pmatrix}0&B^\dagger\\ B&0\end{pmatrix},
- \qquad B^\dagger B=\frac{1}{30}\sum_e(1-\cos(k\cdot d_e))=\Lambda(k).
-\]
-Writing \(A\) for the vertex amplitude and \(j\) for the edge amplitudes
-gives \(\dot A=-iB^\dagger j=\Pi\) and \(\dot\Pi=-\Lambda A\).
-This implements the declared auxiliary oscillator on the completion.
-Its stiffness follows from the exchanges before any frequency is read; for
-the wavevector of magnitude \(1.7\) along a vertex,
-\(\sqrt\Lambda=0.673239\) in inverse exchange units. The Bloch phases and
-the time unit are supplied. Physical photon propagation also requires a
-spatial and temporal calibration and a source that selects this sector.
-
-\begin{corollary}[Collision and diffusion alternatives]
-If the finite generator decomposes as $L_r=L_r^{\rm free}+C_r$ and
-$C_r\phi\to C\phi$, then the limiting density obeys
-\[
-\partial_\tau f+\{f,H\}=C^*f.
-\]
-A nonzero limit of $\Gamma_r$ excludes the deterministic Liouville
-conclusion. A diffusion conclusion additionally requires vanishing jumps and
-a local second-order limiting generator. A jump limit instead contributes
-its jump operator to the transport equation.
-\end{corollary}
-
-For example, on two states let $Q\phi(i)=\phi(1-i)-\phi(i)$ and
-$P_h=I+hQ$, $0<h\leq1$. For $\phi(i)=i$, the scaled conditional
-variance is $\Gamma_h(\phi)=1-h\to1$, while the limiting generator
-$Q$ describes rate-one jumps between the two states. Thus nonzero
-quadratic variation alone does not identify a diffusion.
-
-\begin{remark}
-The transport model places the collision functional at record commits and
-uses the independently certified measure-preserving flow between them. Claims
-about entropy production therefore refer to the commit terms counted by
-$C[f]$. The accepted repair relation and the reversible equilibrium or
-between-commit dynamics are separate structures.
-\end{remark}
-
-\section{Record commits and the Thomson collision functional}
-
-\begin{theorem}[Scalar-intensity commit-collision functional]\label{t:collision}
-Let commits between photon-class and electron-class records occur with the
-soft-limit matrix element of the recovered $\mathrm U(1)$ vertex from
-Assumption~\ref{a:qed}.
-Then, to first order in perturbations and at low occupancy, the collision
-functional in Theorem~\ref{t:liouville} is the Thomson functional: in the
-electron rest frame,
-\[
-C[f](q,\hat n)\;=\;a\,n_e\sigma_T\left[
-\frac{3}{16\pi}\int \Dd\Omega'\,(1+(\hat n\cdot\hat n')^2)\,f(q,\hat n')
-- f(q,\hat n)\right],
-\qquad
-\sigma_T=\frac{8\pi}{3}\frac{\alpha^2}{m_e^2},
-\]
-boosted to the frame where baryons move with velocity $v_b$. The
-source-derived reversible proposal kernel is assumed to obey detailed balance
-on the angular state space. Write/check orientation labels alone do not imply
-that property, and the accepted strict-descent repair relation is not the
-equilibrium kernel. For every fixed photon energy $q$, isotropic angular
-distributions are stationary under this Thomson operator. This displayed
-scalar-intensity kernel does not by itself derive the Stokes-space Thomson
-matrix needed for polarization.
-\end{theorem}
-
-\begin{proof}[Proof sketch]
-At low occupancy the commit rate between momentum cells is bilinear in the
-occupancies with kernel given by the squared vertex; the soft
-(photon energy $\ll m_e$) limit of the recovered $\mathrm U(1)$ vertex is
-classical Thomson scattering with the stated total cross-section and
-$1+\cos^2$ angular kernel; this step is standard QED evaluated on the branch
-couplings and is not repeated here. The detailed-balance receipt equates the
-stationary weights of each reversible proposal pair. The resulting symmetric
-rest-frame kernel damps angular anisotropy at each fixed
-$q$. It does not mix frequencies, so its stationary kernel contains every
-isotropic spectrum $f(q)$, and no unique Bose or Planck occupancy is selected.
-Momentum conservation per commit, summed over
-commits, gives equal and opposite momentum transfer densities to the
-electron--baryon fluid, with coefficient fixed by
-$\bar\rho_\gamma/\bar\rho_b$ bookkeeping; this is the Compton drag used in
-\S\ref{s:hierarchy}.
-\end{proof}
-
-\begin{remark}[Polarization provenance]
-The polarization hierarchy used below imports the standard polarized
-Thomson scattering matrix acting on Stokes brightness.  The scalar
-$1+\cos^2\theta$ kernel displayed in Theorem~\ref{t:collision} is its
-intensity projection and derives no $Q/U$ collision terms.  A
-source-level OPH derivation of the polarized commit kernel from the recovered
-vertex is not supplied here. The polarization sector and the associated $16/15$
-diffusion factor are textbook imports; the displayed operator does not
-yield them.
-\end{remark}
-
-\subsection{Finite polarized transport through a declared analyzer}
-A declared three-rail analyzer realizes the angular projection at a
-specified encounter. For each of 32 incident directions \(s\) and outgoing
-directions \(t\), let \(E_s,E_t\) be orthonormal transverse frames.
-A one-load state is rotated into the chosen frame. A sharp read of the
-normal rail rejects the longitudinal component. The two surviving
-components remain coherent and are carried to a separate detector. Four
-incident polarizations and three output bases read the unnormalized map
-\[
- J_{ts}=E_t^\mathsf{T}E_s,\qquad \rho\longmapsto J_{ts}\rho J_{ts}^\dagger .
-\]
-The unpolarized acceptance is \((1+(s\cdot t)^2)/2\). The vertex and
-face directions each integrate the isotropic second and fourth moments
-exactly. Their equal-weight union has survival \(2/3\) per proposal.
-An incident \(P_2(v\cdot s)\) modulation gives accepted intensity gain
-\(1/10\). Per outgoing proposal its linear polarization amplitude is
-\((1-(v\cdot t)^2)/10\), and the circular signal is zero.
-
-A second encounter distinguishes transport of the transverse state from
-transport of its intensity alone. Write \(P_t=I-tt^\mathsf T\) and let
-\(M\) be the traceless incident quadrupole coherency matrix. The outgoing
-fourth moment gives
-\[
- \langle P_t M P_t\rangle_t
- =M-\tfrac{2}{3}M+\tfrac{2}{15}M=\tfrac{7}{15}M .
-\]
-Retaining the intermediate polarization gives an accepted intensity
-quadrupole of \(7/100\) of its initial value after two encounters.
-Randomizing the two transverse components with four equally weighted
-unitaries gives \(1/100\). Both retain \(4/9\) of all original
-launches.
-
-The same fourth-moment identity gives every subsequent gain when the
-analyzer repeats with a fresh uniform direction and retains the transverse
-state. For a three-rail coherency matrix \(X\), the unnormalized mean
-after projection is
-\[
- \mathcal T(X)=\langle P_t X P_t\rangle_t
- =\frac{6X+X^{\mathsf T}+\operatorname{tr}(X)I}{15}.
-\]
-Indeed, the constant and quadratic terms in \(t\) give \(X/3\), and
-the fourth moment contributes
-\((X+X^{\mathsf T}+\operatorname{tr}(X)I)/15\).
-The scalar, symmetric traceless, and antisymmetric parts therefore have
-eigenvalues \(2/3,7/15,1/3\), respectively. Dividing by survival
-\(2/3\) gives conditional multipliers \(1,7/10,1/2\).
-For the stated incident intensity quadrupole the first encounter gives
-\(1/10\). After \(n\ge1\) encounters its conditional coefficient is
-\((1/10)(7/10)^{n-1}\), with survival \((2/3)^n\) over original
-launches. Randomizing polarization between encounters gives
-\((1/10)^n\) on the same denominator of accepted detections.
-These are predictions for repetition of the specified finite angular map.
-This finite calculation supplies the
-dimensionless angular map for a declared analyzer. Identifying a
-physical scattering rate requires the electromagnetic sector,
-cross-section and electron abundance in the cosmological clock units.
-
-\begin{remark}[Blackbody provenance]
-The Planck background spectrum is an initial-condition and thermal-history
-import in this note; the displayed Thomson functional does not produce it.
-Even recoil-inclusive Comptonization conserves photon number and generically
-approaches a Bose--Einstein spectrum with a chemical potential. Selecting
-the zero-chemical-potential Planck spectrum requires the appropriate early
-thermalization history, including photon-number-changing channels such as
-double Compton scattering and bremsstrahlung, or an independently justified
-blackbody initial condition. An OPH derivation of the blackbody spectrum
-requires those channels and their rates; angular detailed balance
-alone gives no spectral uniqueness.
-\end{remark}
-
-\begin{remark}[Provenance of the normalization]
-$\alpha_{\rm root}$ is an exact declared-map root. Its use as the physical
-vertex strength is conditional on the three bridge premises in
-Assumption~\ref{a:qed}. The normalization of $\sigma_T$ is an explicit
-import (Assumption~\ref{a:qed}). The recombination history $n_e(\tau)$ is imported under
-Assumption~\ref{a:rec}.
-\end{remark}
-
-\begin{remark}[OPH-specific channels]\label{r:channels}
-The declared two-channel continuation permits the following modifications
-at linear order:
-(i) a number-changing repair-exchange channel $\Gamma_{\rm rec}(k,a)$ adds a
-monopole source and a spectral-distortion term; it enters $C[f]$
-additively and requires an active fiber, a physical clock, and a
-common-parent response;
-(ii) a collar-packet stress $\rho_A,B_A(k,a)$ enters only the gravitational
-source side (the Einstein constraints in \S\ref{s:hierarchy}), never $C[f]$.
-Setting both declared corrections to zero recovers standard transport.
-\end{remark}
-
-\section{The linear multipole hierarchy}\label{s:hierarchy}
-
-\begin{theorem}[Reduction to the standard hierarchy]\label{t:hierarchy}
-Linearize Theorems~\ref{t:liouville}--\ref{t:collision} on the background of
-Assumption~\ref{a:bg} with scalar perturbations, expand the fractional
-intensity brightness $F_\gamma(\mathbf k,\hat n,\tau)$ and polarization
-brightness $G_\gamma$ as
-$F_\gamma=\sum_\ell(-i)^\ell(2\ell+1)F_{\gamma\ell}P_\ell(\mu)$,
-and likewise for $G_\gamma$, with $\mu=\hat k\cdot\hat n$. Writing
-$\delta_\gamma=F_{\gamma0}$, $\theta_\gamma=\tfrac34 kF_{\gamma1}$,
-$\sigma_\gamma=\tfrac12F_{\gamma2}$, and $\kdot\equiv a n_e\sigma_T$, the
-system is (Ma--Bertschinger 1995, eq.~64):
-\begin{align*}
-\dot\delta_\gamma &= -\tfrac43\theta_\gamma+4\dot\phi,\\
-\dot\theta_\gamma &= k^2\!\left(\tfrac14\delta_\gamma-\sigma_\gamma\right)
-+k^2\psi+\kdot\,(\theta_b-\theta_\gamma),\\
-2\dot\sigma_\gamma &= \tfrac{8}{15}\theta_\gamma-\tfrac35 kF_{\gamma3}
--\tfrac95\kdot\,\sigma_\gamma
-+\tfrac{1}{10}\kdot\,(G_{\gamma0}+G_{\gamma2}),\\
-\dot F_{\gamma\ell} &= \frac{k}{2\ell+1}\left[\ell F_{\gamma(\ell-1)}
--(\ell+1)F_{\gamma(\ell+1)}\right]-\kdot F_{\gamma\ell},
-\qquad \ell\ge3,\\
-\dot G_{\gamma\ell} &= \frac{k}{2\ell+1}\left[\ell G_{\gamma(\ell-1)}
--(\ell+1)G_{\gamma(\ell+1)}\right]
-+\kdot\left[-G_{\gamma\ell}
-+\tfrac12\left(F_{\gamma2}+G_{\gamma0}+G_{\gamma2}\right)
-\left(\delta_{\ell0}+\tfrac{\delta_{\ell2}}{5}\right)\right],
-\end{align*}
-coupled to baryons,
-\[
-\dot\delta_b=-\theta_b+3\dot\phi,\qquad
-\dot\theta_b=-\ah\theta_b+c_b^2k^2\delta_b+k^2\psi
-+\frac{4\bar\rho_\gamma}{3\bar\rho_b}\,\kdot\,(\theta_\gamma-\theta_b),
-\]
-and to the Einstein constraints of Assumption~\ref{a:geom},
-\[
-k^2\phi+3\ah\!\left(\dot\phi+\ah\psi\right)=-4\pi G a^2\,\delta\rho_{\rm tot},
-\qquad
-k^2(\phi-\psi)=12\pi G a^2(\bar\rho+\bar p)\sigma_{\rm tot},
-\]
-where $\delta\rho_{\rm tot}$ and $\sigma_{\rm tot}$ include the gated
-$\rho_A,B_A$ contributions of Remark~\ref{r:channels}. On the standard branch the additional contributions are set to zero.
-With $\Gamma_{\rm rec}=B_A=0$ this is the standard
-Einstein--Boltzmann system.
-\end{theorem}
+\begin{intuition}
+Every number in the bound is one way to miss the trail: a wrong start, a wrong average step, steps too long for a bend in the
+trail, and sidesteps that pile up. The first three can be repaired by care. The last needs a process whose scatter per unit time
+really goes away. A photon that keeps even a little of it belongs to a spreading cloud, and a sharp flash would arrive blurred.
+\end{intuition}
 
 \begin{proof}
-For scalar intensity, insert the geodesic characteristics of
-Theorem~\ref{t:liouville} on the perturbed metric, the collision functional
-of Theorem~\ref{t:collision}, keep first order, and project on Legendre
-multipoles. The $G_{\gamma\ell}$ equations additionally use the imported
-polarized Thomson matrix stated above. The subsequent calculation is the
-textbook computation (Ma--Bertschinger 1995; Dodelson, \emph{Modern
-Cosmology}). The two conditional OPH channels appear at their unique insertion
-points.
+Put \(D_j=Z_j-z(\tau_j)\). Over one step the ray moves by \(h\,b(\tau_j,z(\tau_j))\) up to \(\frac12Kh^2\). Adding up,
+\[
+ |D_n|\le|D_0|+h\Lambda\sum_{j<n}|D_j|+T\big(\delta+\tfrac12Kh\big)+\max_{m\le N}|M_m| ,\qquad M_m=\sum_{j\le m}\xi_j .
+\]
+Iterating the inequality multiplies the remaining terms by at most \((1+h\Lambda)^N\le e^{\Lambda T}\). The sums \(M_m\) have mean
+zero given the past, so \(\E|M_N|^2\le\varepsilon T\), and Doob's inequality gives
+\((\E\max_m|M_m|^2)^{1/2}\le2\sqrt{\varepsilon T}\). The triangle inequality for the root mean square finishes the bound. In the
+special case \(Z_N-Z_0=M_N\) with \(\E|M_N|^2=\varepsilon T\).
 \end{proof}
 
-\section{Acoustic normal form, damping, and the line of sight}
+\paragraph{Many photons.} Let \(f\) count photons per volume of places and momenta. Light on a smooth background follows
+\(\dot x=\partial H/\partial p\), \(\dot p=-\partial H/\partial x\) for some \(H(\tau,x,p)\), and such a flow preserves volume.
+So \(f\) is constant along every ray,
+\[
+ \partial_\tau f+b\cdot\nabla f=0 ,
+\]
+and a swarm of record chains reproduces this cloud within the distance of the theorem.
 
-\begin{proposition}[Acoustic oscillations]\label{p:acoustic}
-In the tight-coupling regime $\kdot\gg k,\ \ah$, neglect baryon thermal
-pressure and define
-$R\equiv 3\bar\rho_b/4\bar\rho_\gamma$ and $\Theta_0=\delta_\gamma/4$. To
-leading order in $1/\kdot$,
+\paragraph{Rays in the early universe.} We supply the metric of a nearly uniform expanding universe,
+\(\dd s^2=a^2[-(1+2\psi)\dd\tau^2+(1-2\phi)\dd x^2]\), with small potentials \(\psi,\phi\). To first order
+\(H=|p|(1+\psi+\phi)\). For the direction \(n\) and the energy \(q\) that a resting observer measures, times \(a\), this gives
 \[
-\frac{\Dd}{\Dd\tau}\!\left[(1+R)\,\dot\Theta_0\right]
-+\frac{k^2}{3}\,\Theta_0
-=-\frac{k^2}{3}(1+R)\,\psi
-+\frac{\Dd}{\Dd\tau}\!\left[(1+R)\,\dot\phi\right],
+ \dot x=(1+\psi+\phi)\,n ,\qquad \dot q=q\,(\dot\phi-n\cdot\nabla\psi) ,\qquad \dot n=-\nabla_{\!\perp}(\psi+\phi) ,
 \]
-a driven oscillator with sound speed $c_s^2=1/[3(1+R)]$. Its homogeneous
-WKB phase, when the coefficients vary slowly compared with an oscillation,
-is $k r_s$, where
+the gravitational shift of the light's energy and the bending of its path.
+
+\paragraph{What a receiver can test.} With \(b\) known, the spread of arrival times of a short flash measures \(\varepsilon\).
+Light that has travelled for \(2\cdot10^{17}\) seconds, more than six billion years, and arrives within one second requires
+\(\varepsilon\) below \(5\cdot10^{-18}\) seconds. Short gamma-ray bursts reach this class~\cite{grb}. The second condition is
+therefore a sharp demand on every proposal in which light is made of steps.
+
+\section{Meeting an electron}
+
+\begin{intuition}
+Picture an electron as a ball on a spring. Light shakes it across the light's path, never along it. The shaken ball sends
+light out in all directions, strongest to where its motion is seen from the side, and none along its own swing. So the new light
+depends on how the old light was shaking. Its direction is new. Its energy is the old one. Part of the pattern of the shaking is
+passed on.
+\end{intuition}
+
+The polarization of a photon with direction \(n\) is a positive \(3\times3\) matrix \(\rho\) with trace one and \(\rho n=0\). Let
+\(P_t=1-tt^{\mathsf T}\) remove the part along a direction \(t\). Thomson scattering on a resting electron sends the photon into
+direction \(t\) with density and new polarization
 \[
-r_s(\tau_\ast)=\int_0^{\tau_\ast}\!c_s\,\Dd\tau,
+ \frac{3}{8\pi}\Tr(P_t\rho) ,\qquad \rho'=\frac{P_t\,\rho\,P_t}{\Tr(P_t\rho)} .
 \]
-at last scattering $\tau_\ast$. A cosine initial phase gives the approximate
-unforced extrema $k_n r_s\simeq n\pi$. Baryon loading changes the
-equilibrium offset and relative compression and rarefaction amplitudes;
-evolving gravitational potentials drive the oscillator. Initial phases,
-free-streaming species, finite visibility and angular projection shift the
-observed peak positions and heights~\cite{bashinskyseljak}. The oscillator therefore identifies the
-acoustic mechanism without fixing exact peaks of a measured TT spectrum.
+The density integrates to one because \(\int P_t\,\dd\Omega_t=\frac{8\pi}3\). Electrons are met at the rate
+\(\Gamma(\tau)=a\,n_e\sigma_T\), with free-electron density \(n_e\) and the measured cross-section \(\sigma_T\). A cloud of
+polarized photons is a matrix \(F(\tau,x,p)\): its trace is the number of photons per volume and per \(\dd\Omega_n/4\pi\), and
+\(F/\Tr F\) is their mean polarization. Write \(X=\int F\,\dd\Omega_n/4\pi\) for the average over directions at equal \(|p|\).
+
+\begin{theorem}[Chains with meetings]
+\label{thm:meetings}
+Let photons follow chains as in Theorem~\ref{thm:ray}, with polarization turned along with the direction, and let a step that
+begins at \(\tau_j\) be replaced by a meeting with probability \(h\,\Gamma(\tau_j)\). Let \(b\) and \(\Gamma\) be smooth
+with bounded derivatives. Then every smooth reading of the photons at time \(T\) has a mean that differs by at most \(C(h+\delta+\varepsilon)\) from
+its value in the cloud \(F\) with the same start and
+\begin{equation}
+\label{eq:transport}
+ \frac{\mathrm DF}{\mathrm D\tau}=\Gamma\Big[\tfrac32\,P_n\,X\,P_n-F\Big] ,
+\end{equation}
+where \(\mathrm D/\mathrm D\tau\) is the rate of change along the ray. The constant \(C\) depends on \(T\), \(b\), \(\Gamma\) and
+the reading, and not on \(h,\delta,\varepsilon\).
+\end{theorem}
+
+\begin{intuition}
+The right side keeps books. Light leaves a direction because it meets electrons there. Light enters a direction from all others,
+after the part along the new direction has been taken away. Between meetings nothing happens except the walk along the ray. The
+theorem says that this bookkeeping may be trusted for a chain of records as soon as the walk may be trusted. Nothing else about
+the chain matters.
+\end{intuition}
+
+\begin{proof}
+A reading is a smooth matrix function \(G(x,p)\), with value \(\Tr\rho G\) for one photon. For the process that follows exact rays
+and meets electrons at rate \(\Gamma\), let \(u(\tau,z,\rho)\) be the mean final reading of a photon that is at \(z\) with
+polarization \(\rho\) at time \(\tau\). Sort its histories by the number of meetings. Each meeting replaces a reading \(G\) by the
+average
+\[
+ (JG)(x,p)=\frac3{8\pi}\int P_t\,G(x,|p|t)\,P_t\,\dd\Omega_t ,
+\]
+and the resulting series converges, because \(m\) meetings have a weight of at most \((T\max\Gamma)^m/m!\). So \(u\) is linear in
+\(\rho\), has bounded second derivatives, and obeys \(\partial_\tau u=-b\cdot\nabla u-\Gamma(Ju-u)\).
+
+Follow \(u\) along the chain. In one step its mean changes by \(h\,[\partial_\tau u+b\cdot\nabla u+\Gamma(Ju-u)]=0\) and by
+corrections of second order: the systematic error contributes at most a multiple of \(h\delta\), the random part has mean zero and
+contributes a multiple of \(\E|\xi|^2\le\varepsilon h\), and the step itself a multiple of \(h^2\). There are \(T/h\) steps, so the
+mean final reading of the chain differs from \(u(0)\) by at most \(C(h+\delta+\varepsilon)\).
+
+For the cloud, a reading has the value \(\int\Tr(FG)\). The flow preserves volume, so moving \(b\cdot\nabla\) from \(G\) to \(F\)
+gives the rate of change along the ray. Exchanging the two integrals over directions moves \(J\) from \(G\) to \(F\) and turns it
+into \(\frac32P_nXP_n\).
+\end{proof}
+
+\paragraph{Moving electrons.} An electron with small velocity \(v_b\) sees the light ahead of it slightly brighter. For the
+energy-weighted cloud, whose relative brightness we write \(1+F(\tau,x,n)\), the meetings then add \(\Gamma\,4\,n\cdot v_b\), and the gravitational
+shift adds \(4(\dot\phi-n\cdot\nabla\psi)\). Equation~\eqref{eq:transport} with these two terms is the photon part of the system
+that microwave codes integrate~\cite{mabertschinger,camb}.
+
+\section{What a meeting remembers}
+
+\begin{intuition}
+Let the light be a little brighter from the left and right than from above and below. The ball shakes a little more up and down,
+so the light it sends out is uneven too, at a tenth of the original strength. The new light carries its own direction of
+shaking, and that memory is worth more than the tenth: at the next meeting seven tenths of the unevenness of the shaking
+survive. Throw the shaking away between meetings and the pattern dies much faster.
+\end{intuition}
+
+\begin{theorem}[The memory of one meeting]
+\label{thm:memory}
+Let light with averaged matrix \(X\) be scattered once. The averaged matrix after the meeting is
+\[
+ X'=\tfrac1{10}\big(6X+X^{\mathsf T}+\Tr(X)\,1\big) .
+\]
+It keeps the trace, multiplies the symmetric traceless part by \(7/10\) and the antisymmetric part by \(1/2\). Unpolarized light
+with brightness \(1+a\,P_2(\cos\theta)\) leaves with brightness \(1+\frac a{10}P_2(\cos\theta)\). When unevenness is added at a
+constant rate between meetings, its total is \(4/3\) of what is added per mean time between meetings, and \(10/9\) if the polarization
+is scrambled before every meeting.
+\end{theorem}
+
+\begin{intuition}
+Three kinds of pattern behave differently. The brightness as a whole survives fully, the uneven shaking by seven tenths, the
+sense of rotation by one half. Because seven tenths is far more than one tenth, the memory sits mostly in the polarization. An
+observer who measures brightness alone sees less unevenness than the light carries, and a sky without polarization
+would have a different strength of damping.
+\end{intuition}
+
+\begin{proof}
+The average of \(\frac32P_nXP_n\) over directions follows from \(\langle n_in_j\rangle=\frac13\delta_{ij}\) and
+\(\langle n_in_jn_kn_l\rangle=\frac1{15}(\delta_{ij}\delta_{kl}+\delta_{ik}\delta_{jl}+\delta_{il}\delta_{jk})\):
+\(\frac32[X-\frac23X+\frac1{15}(X+X^{\mathsf T}+\Tr X)]=X'\). The three factors are read off from \(X=1\), a symmetric traceless
+\(X\) and an antisymmetric \(X\). For the unpolarized ripple \(F=\frac12(1+aP_2)P_n\), and
+\(X=\frac13-\frac a{30}\,\mathrm{diag}(-1,-1,2)\). The outgoing brightness is
+\(\frac32\Tr(P_nX)=1+\frac a{20}(3\cos^2\theta-1)\). In the next meetings the matrix pattern is multiplied by \(7/10\) each
+time, so the brightness collects \(1+\frac1{10}\sum_{m\ge0}(\frac7{10})^m=\frac43\). With scrambled polarization it collects
+\(\sum_{m\ge0}(\frac1{10})^m=\frac{10}9\).
+\end{proof}
+
+\section{Sound in the early universe}
+
+\begin{intuition}
+When meetings are frequent, light cannot run away from the matter. Both move as one fluid. Light pushes, matter adds weight, and a
+squeezed region swings back and forth: that is sound. Between two meetings a photon flies a little way and carries brightness from
+crests into troughs. The shorter the wave, the more of it is washed out. The peaks of the microwave sky are this sound, and their
+fading at small angles is the washing.
+\end{intuition}
+
+Take one wave with wave number \(k\). Let \(\delta\) be the relative change of the light's energy density, \(\theta\) and
+\(\theta_b\) the divergences of the velocities of light and matter, \(F_l\) the parts of the brightness pattern that belong to
+the Legendre polynomial \(P_l\), and \(R=3\bar\rho_b/4\bar\rho_\gamma\) the weight of matter per light. Let \(\Pi\) be the
+uneven part of the averaged matrix \(X\), in units that give \(\Pi=F_2\) for unpolarized light. The first angular averages of the transport equation are
+\[
+\begin{aligned}
+ \dot\delta&=-\tfrac43\theta+4\dot\phi , &
+ \dot\theta&=k^2\big(\tfrac14\delta-\tfrac12F_2\big)+k^2\psi+\Gamma(\theta_b-\theta) ,\\
+ \dot F_2&=\tfrac8{15}\theta-\tfrac35kF_3-\Gamma\big(F_2-\tfrac1{10}\Pi\big) , &
+ \dot\theta_b&=-\tfrac{\dot a}a\theta_b+k^2\psi+\tfrac\Gamma R(\theta-\theta_b) .
+\end{aligned}
+\]
+The last one is momentum conservation: what the light loses in a meeting the matter gains.
+
+\begin{theorem}[Sound speed and fading]
+\label{thm:sound}
+Let the background and the potentials be constant, and let meetings be frequent, \(k\ll\Gamma\). The fluid has two waves
+\(e^{\pm ikc_s\tau-\gamma\tau}\) with
+\[
+ c_s=\frac1{\sqrt{3(1+R)}} ,\qquad
+ \gamma=\frac{k^2}{6(1+R)\,\Gamma}\Big[\frac{R^2}{1+R}+\frac{16}{15}\Big] ,
+\]
+both up to relative corrections of order \(k^2/\Gamma^2\). With scrambled polarization \(16/15\) is replaced by \(8/9\).
+\end{theorem}
+
+\begin{intuition}
+The sound speed is the number that microwave observers read from the spacing of the peaks. More matter makes the fluid heavier
+and the sound slower. The fading has two causes: light slips a little past the matter, and light leaks from crest to trough. The
+second part carries the memory of the meetings. So one number on the sky tests whether photons keep their polarization from
+one meeting to the next.
+\end{intuition}
+
+\begin{proof}
+Meetings have a gap: every pattern other than brightness and common motion decays at least at the rate \(\frac3{10}\Gamma\), by
+Theorem~\ref{thm:memory} and because the relative velocity decays at the rate \(\Gamma(1+1/R)\). Free flight is a bounded perturbation
+of size \(k\). Hence the two slow rates are power series in \(k/\Gamma\), and reversing the direction of \(k\) shows that their
+imaginary parts are odd and their real parts even in \(k\). It is enough to find the first two terms.
+
+For slow motion Theorem~\ref{thm:memory} gives \(F_2=\frac43\cdot\frac8{15}\frac\theta\Gamma=\frac{32}{45}\frac\theta\Gamma\), and the
+matter equation gives \(\Gamma(\theta_b-\theta)=-R\,\dot\theta+\frac{R^2}\Gamma\ddot\theta\). Insert both into the equation for
+\(\dot\theta\) and use \(\theta=-\frac34\dot\delta\):
+\[
+ \ddot\delta+\frac{k^2}{3(1+R)}\,\delta+\frac{16}{45}\,\frac{k^2}{(1+R)\Gamma}\,\dot\delta
+ -\frac{R^2}{(1+R)\Gamma}\,\dddot\delta=0 .
+\]
+The first two terms are an oscillation with \(\omega=kc_s\). In the last, \(\dddot\delta=-\omega^2\dot\delta\) to this order, so
+\(2\gamma=\frac{k^2}{(1+R)\Gamma}\big[\frac{16}{45}+\frac{R^2}{3(1+R)}\big]\). Scrambling replaces \(\frac43\) by \(\frac{10}9\)
+and so \(\frac{16}{15}\) by \(\frac89\).
+\end{proof}
+
+For the matter density inferred from the microwave sky \(R\approx0.62\) when the light was released. The sound speed is then
+\(0.45\) of the speed of light. Scrambled polarization would lower the fading rate \(\gamma\) by \(14\%\).
+
+\section{Who cannot play the photon}
+
+\begin{intuition}
+In a glass of water that has settled, every small move of a molecule is as likely as the move back. A slight excess on one side
+drains away and never overshoots to the other. A light wave does the opposite. At one place it swings up, through zero and
+down, and up again, because a photon remembers where it was going. No mixing process does that, however cleverly it is built.
+\end{intuition}
+
+\begin{proposition}[A relaxing process is no ray]
+\label{prop:reversible}
+Let a stationary process choose each step from its present state alone, and let every step be as likely as the step back.
+Compare a reading \(g\) with itself an even number \(m\) of steps later. The correlation
+\(c_m=\E\,[(g_0-\bar g)(g_m-\bar g)]\) is nonnegative and never increases with \(m\). For a ray with uniformly distributed start
+and the reading \(g=\cos(k\cdot x)\) the correlation over a time \(\tau\) is \(\frac12\cos(k\cdot n\,\tau)\), which changes sign.
+So no sequence of such processes with ever shorter steps converges to a ray.
 \end{proposition}
 
-\begin{proposition}[Silk damping]\label{p:damping}
-At next order in $1/\kdot$ the oscillator acquires the diffusion envelope
-$e^{-k^2/k_D^2}$ with
-\[
-k_D^{-2}=\int_0^{\tau}\frac{\Dd\tau'}{6(1+R)\,\kdot}
-\left[\frac{R^2}{1+R}+\frac{16}{15}\right],
-\]
-the $16/15$ arising from the standard polarization terms~\cite{huwhite} of
-Theorem~\ref{t:hierarchy}; photon diffusion between commits is the physical
-mechanism, and its OPH reading is transparent: on scales crossed by a random
-walk of commit-free transport legs, the record field cannot maintain
-contrast.
-\end{proposition}
+\begin{proof}
+Let \(\bar g=0\), and let \(Pg\) be the mean of \(g\) one step later, as a function of the state. Every step is as likely as
+the step back, so \(\E[f\,Pg]=\E[(Pf)\,g]\), and averaging gives \(\E[(Pg)^2]\le\E[g^2]\). Hence \(c_{2j}=\E[(P^jg)^2]\) is
+nonnegative and at most \(c_{2j-2}\). Both properties survive limits, and even numbers of short steps reach every time. For the
+ray, \(\cos\alpha\cos(\alpha+k\cdot n\tau)\) averaged over \(\alpha\) is \(\frac12\cos(k\cdot n\tau)\).
+\end{proof}
 
-\begin{proposition}[Line-of-sight solution]\label{p:los}
-For $k>0$, with visibility $g(\tau)=\kdot\,e^{-\kappa(\tau,\tau_0)}$ and an
-optically thick initial endpoint, the temperature multipoles today, for
-$\ell\geq2$, are
-\[
-\Theta_\ell(k,\tau_0)=\int_0^{\tau_0}\!\Dd\tau\;
-\Big\{
-g\left[\Theta_0+\psi+\tfrac{\Pi}{4}\right]
-j_\ell\big(k(\tau_0-\tau)\big)
-+\Big(\frac{g\,v_b}{k}\Big)^{\!\cdot} j_\ell
-+\frac{3}{4k^2}\big(g\Pi\big)^{\!\cdot\cdot}j_\ell
-+e^{-\kappa}\big(\dot\psi+\dot\phi\big)\,j_\ell
-\Big\},
-\]
-($\Theta_\ell=F_{\gamma\ell}/4$,
-$\Pi=(F_{\gamma2}+G_{\gamma0}+G_{\gamma2})/4$,
-$v_b=\theta_b/k$; every unlabelled
-$j_\ell$ has argument $k(\tau_0-\tau)$), and
-\[
-C_\ell^{TT}=4\pi\!\int\!\frac{\Dd k}{k}\,
-\Delta_\zeta^2(k)\,\left|\frac{\Theta_\ell(k,\tau_0)}{\zeta(k)}\right|^2 .
-\]
-Given the conditional $(A_s,n_s)$ of Assumption~\ref{a:init} and the imports of
-Assumptions~\ref{a:qed}--\ref{a:rec}, this is the standard linear transfer
-formula. Agreement of an independent implementation with CAMB at identical
-inputs and sub-percent tolerances is a separate numerical acceptance test.
-\end{proposition}
+A medium that evens out differences and does nothing else therefore carries no light. The photon of a model has to come from a
+process that keeps its direction of motion, such as a field whose two parts drive each other.
 
-The normalization can be checked directly from the stated hierarchy.
-Dividing the intensity collision term of Ma--Bertschinger by four gives
-$-\kdot\Pi P_2(\mu)/2$ and the Doppler term $-i\mu\kdot\theta_b/k$.
-Along the line of sight, $P_2(\mu)=(3\mu^2-1)/2$ and
-$\partial_\tau e^{ik\mu(\tau-\tau_0)}=ik\mu e^{ik\mu(\tau-\tau_0)}$.
-Integration by parts therefore gives $g\Pi/4+3(g\Pi)^{\cdot\cdot}/(4k^2)$
-and $(g\theta_b)^{\cdot}/k^2$, respectively. The initial boundary terms
-vanish by optical thickness, and the observer terms affect only the
-monopole and dipole. These conventions specify the signs and factors in
-the Seljak--Zaldarriaga line-of-sight construction~\cite{seljakzaldarriaga}.
+\section{What is proved, and what remains}
 
-\section{Source tests and physical scope}\label{s:premises}
-A finite source implementation must verify quotient lumpability, tightness,
-initial-law convergence, first conditional moments approaching \(X_H\),
-vanishing scaled quadratic variation, and controlled boundary, measure,
-mass-shell and schedule defects. These conditions must hold for the photon process itself. A nonzero
-second-moment limit excludes deterministic Liouville transport; jump sizes
-and the limiting generator distinguish diffusion from jump transport.
+\begin{intuition}
+The equations behind the microwave sky do not care what light is made of. They care about two things on the way, a true average step
+and vanishing scatter, and about one thing at every meeting, the sideways shake. Whoever proposes a deeper account of light can
+check these three and then use everything that is known about the sky.
+\end{intuition}
 
-At matched inputs an independent numerical implementation should reproduce
-temperature and polarization transfer to stated tolerances. That test does
-not derive its imported Thomson cross-section, recombination history, primordial
-amplitude, radial lift or geometric background. A physical prediction also
-requires the collision kernel and the same current/clock normalization.
-Neither a source-map root nor the conditional formula \(n_s=1-P/48\)
-establishes those identifications.
+Records that keep to a ray on average and lose their scatter per unit time may be replaced by the ray, with the error of
+Theorem~\ref{thm:ray}. With Thomson meetings they become the polarized transport equation, and with frequent meetings sound and
+its fading. Observers would see the first condition as light that arrives when expected and the second as flashes that stay
+short. The smooth spacetime, the density of free electrons through time, the cross-section and the first ripples are supplied.
 
-\paragraph{Passive repair and the photon interface.}
-For a passive repair whose mean modes decay as \(\exp[-\lambda t/2]\), a
-nondecreasing global change of time keeps every positive mean mode
-positive and decreasing, so it cannot supply an oscillatory wave
-propagator. For a current-state centered observable of a stationary
-reversible continuous-time repair chain the autocorrelation is a
-nonnegative sum of decaying exponentials; the discrete-time conclusion
-needs a nonnegative spectrum, and a nonlazy two-state flip is a
-counterexample. These restrictions concern the stated generator and
-readout.
+The remaining link is a signal in the model's own electric records: timed at two separated receivers, with two sideways
+polarizations, an average step along a ray in the observers' three-dimensional view, and a scatter per unit time that falls as the
+sphere is refined. On the two-dimensional screen a wave follows from a declared field step~\cite{ophMicro}. No record
+returns that step from the law itself.
 
-\paragraph{The electric records of the reciprocal seam law.}
-Each seam carries an oriented integer electric reading, read with opposite
-signs at its two ends. An exchange moves the whole stock and charge of its
-ends and writes the charge difference on the seam, and the inverse exchange
-restores the field, so the outward sum minus the local charge is invariant
-at each end~\cite{ophatlas}. These are declared rules of the law. The local
-Maxwell selection theorem fixes the field law on such records: a
-gauge-invariant, face-local, rotation-covariant quadratic action has the
-Maxwell form, and on a supplied three-direction domain its continuum limit
-carries two transverse polarizations at one limiting
-speed~\cite{ophGauge}. The face-local action and the three-direction domain
-enter that theorem as premises. Each observer reads arrivals on its own
-clock, which counts the records it commits from its home record on;
-scheduler order and the common version label supply no ticks, and there is
-no global clock. A journal gains the reports of one further contact shell
-per version~\cite{ophatlas}, so first receipts fix an order and a contact
-distance. An ideal first-detection reader returns the same first receipts
-for a gapped and a gapless wave. The remaining link on this law is a
-transverse gapless signal, timed at separated receivers against an
-independent speed limit, that meets the convergence premise of
-Theorem~\ref{t:liouville}.
+\Needspace{14\baselineskip}
+\section*{Where to check each step}
 
-The hierarchy and its acoustic consequences are standard plasma physics
-under the stated imports. Observers in our Universe measure that
-radiation at \(2.72548\pm0.00057\) K, decoupled near redshift
-\(1{,}090\); the level-202 cut records no radiation bath or recombination
-to compare with. A physical OPH microwave prediction follows once the
-source-level photon and polarized collision limits, blackbody
-thermalization, curvature initial data, the radial observation map and one
-likelihood with the same background and nuisance conventions hold on one
-process. The radial observation map starts at each observer. In simulated
-continuations of one archived fork, three calibrations (the static proper
-slice, the logarithmic comparison as optical distance and a paired clock
-as lapse) make the reconstructed ball exactly a static de Sitter patch
-about the observer, and the archived order of the receivers admits flat
-and de Sitter charts alike~\cite{rsholography}. A comparison at two radii
-separates them: the lapse ratio must equal the paired clock rates, and
-the light time must equal the optical difference on one length standard.
-The echo of a reflector at known areal radius \(r\), timed on the
-observer's own clock, reads \(cT=2R\,\mathrm{artanh}(r/R)\) in the de
-Sitter patch and \(cT=2r\) in flat space. The two additional response
-terms are absent on the standard branch; a failed
-source identification does not prove their physical value is zero.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.50\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}@{}}
+\toprule
+step & kind & source\\
+\midrule
+two conditions for a ray, with the error (Theorem~\ref{thm:ray}) & proved & this paper\\
+the metric of the early universe and its rays & supplied & \cite{mabertschinger}\\
+the Thomson pattern, its strength, the density of free electrons & supplied & \cite{dodelson}\\
+chains with meetings, the memory of a meeting (Theorems~\ref{thm:meetings} and~\ref{thm:memory}) & proved & this paper\\
+sound speed and fading (Theorem~\ref{thm:sound}) & proved & this paper, equations as in~\cite{mabertschinger}\\
+who cannot play the photon (Proposition~\ref{prop:reversible}) & proved & this paper\\
+the wave on the two-dimensional screen & proved, step supplied & \cite{ophMicro}\\
+\bottomrule
+\end{tabular}
+\end{center}
 
-\begin{thebibliography}{99}
+\begin{thebibliography}{9}
+\small\raggedright
 
-\bibitem{mabertschinger}
-C.-P. Ma and E. Bertschinger, \emph{Cosmological Perturbation Theory
-in the Synchronous and Conformal Newtonian Gauges}, ApJ 455, 7 (1995).
+\bibitem{mabertschinger} C.-P. Ma and E.~Bertschinger, \emph{Cosmological perturbation theory in the synchronous and conformal
+Newtonian gauges}, Astrophys. J. 455 (1995) 7--25.
 
-\bibitem{dodelson}
-S. Dodelson and F. Schmidt, \emph{Modern Cosmology}, 2nd ed., Academic
-Press (2020).
+\bibitem{dodelson} S.~Dodelson and F.~Schmidt, \emph{Modern Cosmology}, 2nd ed., Academic Press (2020).
 
-\bibitem{seljakzaldarriaga}
-U. Seljak and M. Zaldarriaga, \emph{A Line-of-Sight Integration
-Approach to Cosmic Microwave Background Anisotropies}, ApJ 469, 437 (1996).
+\bibitem{camb} A.~Lewis, A.~Challinor and A.~Lasenby, \emph{Efficient computation of CMB anisotropies in closed FRW models},
+Astrophys. J. 538 (2000) 473--476.
 
-\bibitem{lionspaul}
-P.-L. Lions and T. Paul, \emph{Sur les mesures de Wigner}, Rev. Mat.
-Iberoam. 9, 553 (1993).
+\bibitem{grb} A.~A. Abdo et al. (Fermi LAT and GBM), \emph{A limit on the variation of the speed of light arising from quantum
+gravity effects}, Nature 462 (2009) 331--334.
 
-\bibitem{bashinskyseljak}
-S. Bashinsky and U. Seljak, \emph{Signatures of Relativistic Neutrinos
-in CMB Anisotropy and Matter Clustering}, Phys. Rev. D 69, 083002 (2004).
-
-\bibitem{huwhite}
-W. Hu and M. White, \emph{CMB Anisotropies: Total Angular Momentum
-Method}, Phys. Rev. D 56, 596 (1997).
-
-\bibitem{ophEinstein}
-B.~M\"uller et al., \emph{Recovering Observer Spacetime and Einstein
-Dynamics from Overlap Consistency}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}.
-
-\bibitem{ophmodel}
-B.~M\"uller, M.~Poneder, J.~Kim and D.~A.~Friedman (2026). \emph{An Executable
-Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed
-Journals and What Observers Measure}.
+\bibitem{ophExecutable} B.~M\"uller, M.~Poneder, J.~Kim and D.~A.~Friedman (2026). \emph{An Executable Observer for Observer
+Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure}.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}.
 
-\bibitem{ophatlas}
-FloatingPragma (2026). \emph{The reciprocal seam law: specification,
-archived runs and observer records}. Data register
-\url{https://floatingpragma.ai/experiments/lss202-data.html} and model folder
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5}.
-
-\bibitem{rsholography}
-FloatingPragma (2026). \emph{Holographic reconstruction, clocks, entropy
-and area on the reciprocal seam records}. Level-202 run manifest
-SHA-256
-\nolinkurl{e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5/research/holography}.
-
-\bibitem{ophcollider}
-FloatingPragma (2026). \emph{The Large Defect Collider}, the simulator of the
-executable model. \url{https://github.com/muellerberndt/large-defect-collider}
-and \url{https://ldc.floatingpragma.ai/}.
-
-\bibitem{ophpublicdata}
-FloatingPragma (2026). Cosmology postdiction ledger: conditional values
-against public measurements, with an independent verifier.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/postdiction_ledger}.
-
-\bibitem{ophobservers}
-B.~M\"uller et al., \emph{Observers Are All You Need}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/observers_are_all_you_need.pdf}.
-
-\bibitem{ophGauge}
-B.~M\"uller et al., \emph{Standard Model Gauge Structure under Complete-Response and Observer-Transport Premises}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf}.
+\bibitem{ophMicro} B.~M\"uller, A.~Osika, K.~Xue, B.~Cassie, B.~de La Fourni\`ere and D.~A.~Friedman (2026).
+\emph{Twelve-Port Icosahedral Carriers and Native Seam Repair: The Carrier Layer of Observer Patch Holography}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/screen_microphysics_and_observer_synchronization.pdf}.
 
 \end{thebibliography}
 
-\section*{AI Assistance Disclosure}
+\def\Needspace#1{}\section*{AI Assistance Disclosure}
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
 development, editing, and synthesis. The authors are responsible for the

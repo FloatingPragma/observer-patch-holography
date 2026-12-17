@@ -3,16 +3,15 @@
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
-\usepackage{booktabs,array,longtable}
+\usepackage{booktabs,array}
 \usepackage{enumitem}
+\usepackage{framed}
 \usepackage{hyperref}
 \usepackage{xurl}
-
-\IfFileExists{paper/release_info.tex}{
-  \input{paper/release_info.tex}
-}{
-  \input{../paper/release_info.tex}
-}
+\makeatletter\def\input@path{{../paper/}}\makeatother
+\input{release_info.tex}
+\input{tex_fragments/figures/FIGURE_STYLE.tex}
+\input{tex_fragments/LEAN_STYLE.tex}
 
 \hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
 \hypersetup{pdftitle={A Finite Black-Hole Information Ledger for Observer Patch Holography},pdfauthor={Bernhard Mueller}}
@@ -20,19 +19,10 @@
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
-\newtheorem{lemma}[theorem]{Lemma}
-\newtheorem{corollary}[theorem]{Corollary}
-\newtheorem{definition}[theorem]{Definition}
-\newtheorem{assumption}[theorem]{Assumption}
-\newtheorem{conjecture}[theorem]{Conjecture}
-\newtheorem{known}[theorem]{Known theorem}
-\theoremstyle{remark}
-\newtheorem{remark}[theorem]{Remark}
 
-\newcommand{\dd}{\mathrm{d}}
 \newcommand{\Tr}{\operatorname{Tr}}
 \newcommand{\KL}[2]{D\!\left(#1\,\middle\|\,#2\right)}
-\newcommand{\Ent}{S}
+\newcommand{\Rec}{\mathcal R}
 
 \title{A Finite Black-Hole Information Ledger for\\
 Observer Patch Holography}
@@ -48,446 +38,357 @@ Observer Patch Holography}
 \end{center}
 
 \begin{abstract}
-To track where information goes, a finite observer model keeps two
-accounts apart: the unitary evolution of a system with its environment,
-and the information that a public record channel discards. For a supplied
-split into outcomes, the discarding step is an exact average over
-independent sign flips, and its entropy gain equals the relative entropy
-to the recorded state, with supports handled exactly. Reading this
-identity as a black-hole ledger needs stated assumptions about access,
-state and geometry. On a supplied layered population, the reads that
-cross a surface obey an area law with coefficient \((\pi/4)n^2a^4\). In
-the executable model of Observer Patch Holography the observers' journals
-form such a public channel. On a cut of the level-202 sphere they keep
-every opening reading and discard the fair repair choices: at least
-\(2^{12{,}571{,}851}\) histories share the same opening journals, and
-later public comparisons recover the choices. On one fork of that
-registration the record entropy and the count of exterior completions
-balance exactly to first order, the counting identity of the ledger. The
-finite identities supply no horizon, Hawking flux or evaporation
-dynamics.
+Does a black hole destroy information? We show that two different accounts answer, and that they never mix. The first
+follows the complete state of the hole and everything it has emitted. It evolves without loss, so its entropy stays the
+same. The second holds what observers have written down. A written record leaves out how the recorded alternatives belong
+together, and its entropy exceeds that of the complete state by an exact amount, the relative entropy between the two. If a
+hole gives up its contents piece by piece, the recorded entropy of the pieces can only grow, as in Hawking's calculation,
+while their complete entropy has to return to zero, as in Page's. The difference is information held in the relations
+between the pieces. We compute it exactly for random dynamics, and we point to the same two accounts in a running model of
+observers, where a later comparison returns what the first journals leave out. Lossless evolution of a real horizon is
+assumed.
 \end{abstract}
 
+\section{The argument in one page}
 
-\section{Unitary evolution and public records}
-For a finite density matrix \(\rho\), distinguish evolution of the full
-system and record environment from the channel obtained by discarding part
-of that environment. Within the continuous star-automorphism class, the
-finite Stone theorem gives blockwise unitary evolution. A public record
-need not preserve quantum information: for a supplied partition
-\(I=\sum_{j=1}^kP_j\), its pinching is
+\begin{intuition}
+Someone hands you a jigsaw puzzle one piece at a time, and you write down what is printed on each piece. Your list gets
+longer with every piece. The puzzle behaves differently. At first the pieces have nothing to do with each other. Later
+each new piece fits the ones on the table, and in the end there is one complete picture. List and puzzle are two accounts of
+the same pieces. A long list and a complete picture do not contradict each other, because the list never says how the pieces
+fit.
+\end{intuition}
+
+\begin{enumerate}[leftmargin=2em,itemsep=2pt,topsep=4pt]
+\item Writing a record is one lossless step: a device takes on a different position for each alternative. The system and the
+device together keep their entropy. The system alone loses the relations between the alternatives
+(Theorem~\ref{thm:record}). \tagProved
+\item The entropy that the written version has in excess is the relative entropy between the state and its written version,
+to the last digit (Theorem~\ref{thm:gap}). \tagProved
+\item Let a closed system give up its contents piece by piece, and let every piece be recorded when it leaves. The recorded
+entropy of the pieces never falls. Their complete entropy is bounded by what is left inside, so it has to come down
+(Theorem~\ref{thm:pieces}). \tagProved
+\item For random dynamics both curves are known exactly (Proposition~\ref{prop:random}, Figure~\ref{fig:two}). \tagProved
+\item On a horizon of area \(A\) the theorem reads: the emitted quanta hold at least the recorded entropy minus \(A/4\) in
+the relations between them. This takes lossless evolution and the area count of states as given. \tagSupplied
+\item In a running model of observers, the opening journals and the later repairs are such a pair of accounts
+(Section~\ref{sec:model}). \tagRecorded
+\end{enumerate}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=0.52cm,y=0.235cm]
+  \draw[black!12,line width=0.4pt] (0,0) grid[xstep=5,ystep=5] (20,20);
+  \fill[ophdeclared!14] (9,9.00)--(10,10.00)--(11,11.00)--(12,12.00)--(13,12.99)--(14,13.99)--(15,14.98)--(16,15.96)
+    --(17,16.91)--(18,17.83)--(19,18.67)--(20,19.39)--(20,0)--(19,1)--(18,2)--(17,3)--(16,4.00)--(15,5.00)--(14,6.00)
+    --(13,6.99)--(12,7.95)--(11,8.82)--(10,9.28)--(9,8.82)--cycle;
+  \draw[ophdeclared,line width=1.2pt] (0,0)--(1,1)--(2,2)--(3,3)--(4,4)--(5,5)--(6,6)--(7,7)--(8,8)--(9,9.00)--(10,10.00)
+    --(11,11.00)--(12,12.00)--(13,12.99)--(14,13.99)--(15,14.98)--(16,15.96)--(17,16.91)--(18,17.83)--(19,18.67)--(20,19.39);
+  \draw[ophnative,line width=1.2pt] (0,0)--(1,1)--(2,2)--(3,3)--(4,4.00)--(5,5.00)--(6,6.00)--(7,6.99)--(8,7.95)--(9,8.82)
+    --(10,9.28)--(11,8.82)--(12,7.95)--(13,6.99)--(14,6.00)--(15,5.00)--(16,4.00)--(17,3)--(18,2)--(19,1)--(20,0);
+  \draw[black!70,line width=0.6pt,->,>=Stealth] (0,0)--(21.2,0);
+  \draw[black!70,line width=0.6pt,->,>=Stealth] (0,0)--(0,21.6);
+  \foreach \x in {0,5,10,15,20} \node[font=\footnotesize,anchor=north] at (\x,-0.4) {\x};
+  \foreach \y in {0,5,10,15,20} \node[font=\footnotesize,anchor=east] at (-0.2,\y) {\y};
+  \node[font=\footnotesize,anchor=north] at (10,-2.5) {two-state pieces handed out, of 20};
+  \node[font=\footnotesize,rotate=90,anchor=south] at (-1.7,10) {entropy (bits)};
+  \node[font=\footnotesize,text=ophdeclared,anchor=east,align=right,fill=white,inner sep=2pt] at (12.2,15.9) {what is written down\\(the list)};
+  \node[font=\footnotesize,text=ophnative,anchor=west,align=left,fill=white,inner sep=1.5pt] at (3.9,1.85) {the complete state\\of the pieces (the puzzle)};
+  \draw[<->,>=Stealth,black!75,line width=0.6pt] (16,4.5)--(16,15.5);
+  \node[font=\footnotesize,anchor=west,align=left] at (16.15,9.7) {held in the\\relations};
+\end{tikzpicture}
+\caption{Twenty two-state pieces in a random joint state leave a closed system one by one. Both curves are the exact means of
+Proposition~\ref{prop:random}. They agree to \(0.72\) bit up to the half-way point. At the end the list holds \(19.39\) of
+\(20\) bits of uncertainty, and the complete state holds none.}
+\label{fig:two}
+\end{figure}
+
+The question goes back to Hawking, whose calculation gives thermal radiation, and to Page, who showed how the entropy of the
+radiation must behave if a hole evolves like any other closed quantum system~\cite{hawking,page1993}. In Observer Patch Holography
+(OPH) observers read the settled records on the surface of a sphere as one shared four-dimensional spacetime with gravity. This
+paper serves that reconstruction: it says what records can and cannot tell about a horizon in it. The theorems hold for every
+finite quantum system and need no gravity.
+
+\section{Writing something down}
+
+\begin{intuition}
+To record which of several things is the case, a device only has to end up in a different position for each of them. Nothing
+else is touched, and the step could be undone. The cost appears when you look at the system alone. A delicate relation between
+two alternatives is then shared with the device. The system by itself behaves as if somebody had flipped a secret coin for
+each alternative and changed its sign accordingly.
+\end{intuition}
+
+A state of a system with finitely many levels is a density matrix \(\rho\), with entropy \(S(\rho)=-\Tr\rho\ln\rho\). The
+alternatives that a record distinguishes are projections \(P_1,\dots,P_k\) with \(P_iP_j=0\) for \(i\ne j\) and
+\(\sum_iP_i=1\). A recording device has positions \(|1\rangle,\dots,|k\rangle\). Recording is the map
 \[
- \mathcal E(\rho)=\sum_jP_j\rho P_j
- =2^{-k}\sum_{\epsilon\in\{\pm1\}^k}
- U_\epsilon\rho U_\epsilon^*,\qquad U_\epsilon=\sum_j\epsilon_jP_j.
+ V|\psi\rangle=\sum_iP_i|\psi\rangle\otimes|i\rangle ,\qquad V^*V=\sum_iP_i=1 ,
 \]
-This is the outcome-averaged L\"uders update of the finite public-record
-identities~\cite{eventalgebraLean},
-\(\mathcal E(\rho)=\sum_j\Pr(E_j)\,\rho|E_j\) with
-\(\Pr(E_j)=\operatorname{Tr}(\rho P_j)\), and one device copies only
-orthogonal alternatives~\cite{wootterszurek1982,dieks1982}. A
-black-hole interpretation requires an actual access algebra, a physical
-state and stress, and horizon dynamics on the same model.
-
-\input{../paper/tex_fragments/THEORY_CONTRAST_MEMORY_HYPOTHESIS.tex}
-
-\paragraph{What one observer's records keep.}
-The question of this paper, in observers' terms, is what a public record
-channel keeps, what it discards, and what a horizon hides from it. The
-journals of the reciprocal seam law are such a channel. A journal carries
-the initial reading of every origin within reach, each exactly once, at
-the version equal to its contact distance (Lean
-\nolinkurl{ObserverReceiptShells.new_receipt_iff_graph_shell}~\cite{ophlean}).
-It carries none of the fair choices that settle a tie: every opening
-journal is the same whichever balanced placement each tie takes. On the
-level-202 cut, seven named receivers share \(152{,}773{,}440\) origins, and
-a fixed packing selects \(12{,}571{,}851\) centres whose stay-or-exchange
-choice a later public load comparison reads. Under the fair primary rule
-all \(2^{12{,}571{,}851}\) choice vectors have the same probability given
-the opening, so the opening journals cannot predict them, and any
-lossless supplement encoding these public readings needs at least
-\(12{,}571{,}851\) bits (Lean \nolinkurl{FairBits.adaptiveFair}). Of the
-\(75{,}021{,}487\) internal ties within that shared set,
-\(65{,}334{,}835\) choices appear in subsequent incoming reports alone, and
-\(9{,}686{,}652\) further binary answers, one terminal load each, are
-necessary and sufficient for the rest within the stated class of
-measurements~\cite{rsholography}. The discarded information is relocated
-into later public comparisons, the finite counterpart of the relocation
-statement of Conjecture~\ref{tgt:ledger}. The same comparisons on the
-surface reconstruct the observers' three-dimensional view: the seven
-receivers recover all seven of their journals, \(1{,}594{,}628{,}602\)
-entries, from service comparisons alone, and each keeps its own count and
-three relative coordinates~\cite{rsholography}.
-
-\section{Machine-checked inputs}\label{sec:checked-inputs}
-
-Each input below is a machine-checked result in the repository, cited by
-module. The first two are standard finite-dimensional facts: the first is
-the Skolem--Noether theorem combined with Stone's theorem on each Wedderburn
-block, and the second is character orthogonality on the group of diagonal
-signs. They enter as checked inputs to the finite information identities. Their joint consequence and the precise conjectures are stated in
-Section~\ref{sec:targets}.
-
-\begin{theorem}[Finite Stone packet]
-Every continuous one-parameter group of star automorphisms of a unital,
-finite-dimensional private star subalgebra containing the ambient identity
-acts by blockwise unitary conjugation. On each Wedderburn block it is generated
-by a fixed self-adjoint Hamiltonian, unique up to a real scalar.
-\end{theorem}
-
-\begin{theorem}[Publicization is a uniform mixture of sign unitaries]
-For every supplied $k$-block projective partition, the pinching map is
-the uniform average of the $2^{k}$ diagonal sign unitaries
-(Lean module \texttt{EventAlgebra.RecordMajorization}~\cite{ophlean});
-averaging only the two
-global signs does not pinch, so the independence of the signs is
-load-bearing.
-\end{theorem}
-
-\begin{theorem}[Exact data processing and second law]
-Every stochastic kernel preserving a faithful stationary reference
-contracts Kullback--Leibler divergence to that reference
-(\texttt{kl\_push\_le}), the conditional heat bath obeys the second law
-(\texttt{heatBath\_secondLaw}). For finite real-valued distributions and
-kernels, the integral fluctuation identity holds under its positivity,
-normalization and stationary-reference hypotheses; the pointwise Crooks
-identity additionally assumes detailed balance.
-The proofs are in the Lean modules
-\texttt{Thermodynamics.FiniteConditionalRepair} and
-\texttt{Thermodynamics.FluctuationTheorems}~\cite{ophlean}.
-\end{theorem}
-
-\begin{theorem}[Support boundary for entropy architecture]
-The totalized continuous-functional-calculus logarithm sends every
-projection to zero, so the raw finite trace formula for relative entropy
-assigns the value zero to an orthogonal pair of density projections whose
-support inclusion fails
-(\texttt{EventAlgebra.SpectralEntropyBoundary}~\cite{ophlean}). A support-aware
-extended-value layer is therefore mandatory.
-\end{theorem}
-
-\begin{theorem}[Conditional rich-fibre regional packet]
-A declared adapter for four pairwise-disjoint observer windows constructs
-noncommutative regional blocks, each with a nonunital two-by-two designated
-corner, elementwise commutation across blocks, four-window coverage and
-unique restriction gluing. The source supplies split-fibre labels; the
-matrix units, state, restrictions and repair are adapter data. The corner
-is not a tensor factor or a tensor-split theorem
-(\texttt{QFT.RichFibreWitness}, \texttt{QFT.RichFibreRegionalNet})~\cite{ophlean}.
-\end{theorem}
-
-\begin{theorem}[Finite KMS identity, degenerate inheritance boundary]
-The finite algebraic KMS identity holds for Gibbs states of
-support-graded flows, and the truncation-8 nets inherit KMS
-structure only degenerately
-(\texttt{QFT.StructuralInheritance}~\cite{ophlean}).
-The nondegenerate continuation on the rich-fibre net is
-Conjecture~\ref{tgt:kms}.
-\end{theorem}
-
-\section{Finite conjectures}
-\label{sec:targets}
-
-Throughout, $\rho$ is a finite density matrix on the ambient algebra,
-$\mathcal E$ the pinching of a supplied projective partition, $\Ent$ the
-support-aware von Neumann entropy, and $\KL{\cdot}{\cdot}$ the
-support-aware relative entropy. The statements of this section add finite
-hypotheses to the preceding theorems and do not follow from them. Two statements of this section are known theorems that the
-library has not formalized; they are labeled accordingly.
-
-\begin{known}[Support-aware entropy core]
-\label{tgt:core}
-For the pinching $\mathcal E$ of a projective partition,
+so it preserves all inner products and is one step of a lossless evolution of system and device. The \emph{written version}
+of \(\rho\) is
 \[
-  \Ent(\mathcal E(\rho))-\Ent(\rho)=\KL{\rho}{\mathcal E(\rho)}\ge 0 ,
+ \Rec(\rho)=\sum_iP_i\,\rho\,P_i .
 \]
-with equality exactly at the public fixed states, where
-($\mathcal E(\rho)=\rho$), and the sign-unitary mixture is
-entropy-nondecreasing. This core is the subset of the
-spectral-information chain required by the ledger; the more general
-majorization, maximum-entropy, and H-theorem scope is not used here.
-\end{known}
 
-\begin{proof}[Standard proof]
-The pinching is the uniform average of $2^k$ sign conjugations, so
-$\mathcal E(\rho)\ge2^{-k}\rho$ and the support of $\rho$ lies in that of
-$\mathcal E(\rho)$; the relative entropy is finite. The operator
-$\log\mathcal E(\rho)$ is block diagonal, and $\mathcal E$ is a
-trace-preserving conditional expectation onto block-diagonal operators, so
-$\operatorname{Tr}\rho\log\mathcal E(\rho)=\operatorname{Tr}\mathcal E(\rho)
-\log\mathcal E(\rho)$. Hence
-$\Ent(\mathcal E(\rho))-\Ent(\rho)=\operatorname{Tr}\rho\log\rho
--\operatorname{Tr}\rho\log\mathcal E(\rho)=\KL{\rho}{\mathcal E(\rho)}$,
-which is nonnegative with equality exactly when $\rho=\mathcal E(\rho)$ by
-Klein's inequality. The library does not formalize this support-aware extended-value identity;
-the support boundary theorem explains why the raw logarithm formula is insufficient.
+\begin{theorem}[One act, two accounts]
+\label{thm:record}
+Let \(\sigma=V\rho V^*\) be the joint state after recording.
+\begin{enumerate}[label=(\alph*),leftmargin=2em,itemsep=0pt,topsep=2pt]
+\item \(S(\sigma)=S(\rho)\).
+\item The system alone is left in \(\Rec(\rho)\), and the device shows position \(i\) with probability \(p_i=\Tr\rho P_i\).
+\item \(\Rec(\rho)\) is the average of \(U\rho U^*\) over the \(2^k\) operators \(U=\sum_i\epsilon_iP_i\) with signs
+\(\epsilon_i=\pm1\).
+\item \(\Tr\rho A=\Tr\Rec(\rho)A\) for every observable \(A\) that commutes with all \(P_i\).
+\end{enumerate}
+\end{theorem}
+
+\begin{intuition}
+The pair of system and device has learned nothing and forgotten nothing, so its entropy stays. Whoever looks only at the
+recorded alternatives, or at anything compatible with them, finds the same statistics before and after. The written version is
+a faithful account of everything it talks about. What it leaves out is how the alternatives belong together.
+\end{intuition}
+
+\begin{proof}
+(a) \(V\) preserves inner products, so \(\sigma\) has the eigenvalues of \(\rho\) and otherwise zeros.
+(b) \(\sigma=\sum_{ij}P_i\rho P_j\otimes|i\rangle\langle j|\). Tracing out the device keeps the terms \(i=j\). Tracing out the
+system leaves \(\sum_i\Tr(P_i\rho)\,|i\rangle\langle i|\), because \(\Tr P_i\rho P_j=0\) for \(i\neq j\).
+(c) Expand \(U\rho U^*=\sum_{ij}\epsilon_i\epsilon_jP_i\rho P_j\). The average of \(\epsilon_i\epsilon_j\) over independent
+signs is \(1\) for \(i=j\) and \(0\) otherwise.
+(d) \(\Tr P_i\rho P_iA=\Tr\rho P_iAP_i=\Tr\rho AP_i\). Sum over \(i\).
 \end{proof}
 
-\begin{known}[Finite no-loss statement]
-\label{tgt:noloss}
-For a specified finite unitary dilation retaining its record environment,
-joint entropy is preserved. Co-evolving two states under the same unitary
-also preserves their support-aware relative entropy and trace distance.
-\end{known}
-This is unitary invariance. Its physical premise is the specified dilation
-and access to its environment; it is not a statement about arbitrary
-coordinate-dependent divergences or channels that discard the records.
+The rules for repeated and refined records are proved in~\cite{ophEvents}.
 
-\begin{conjecture}[Ledger identity and relocation]
-\label{tgt:ledger}
-For the specified record channel, the public entropy gain equals
-$\KL{\rho}{\mathcal E(\rho)}$; the quantity is nonnegative, vanishes
-exactly at the public fixed states, and is carried entirely by the off-block
-coherences that no access cut of the specified net exposes. Information
-is relocated, never destroyed, and the relocation is exactly quantified.
-\end{conjecture}
+\section{The gap between the two accounts}
 
-The equality and its sign follow from Known theorem~\ref{tgt:core}.
-Inaccessibility to every cut of the specified net is an additional assumption.
+\begin{intuition}
+Put a state next to its written version. Where they agree, nothing was lost. Where they differ, the difference is the way the
+alternatives belonged together. Relative entropy measures how easily two states can be told apart, so it is the natural size of
+this difference. The written version is always the more uncertain of the two, and the surplus is exactly this size.
+\end{intuition}
 
-\begin{conjecture}[Generalized-second-law-shaped monotone]
-The composition of the cap first law with Kullback--Leibler contraction
-yields one exact monotone combining record entropy and the area
-ledger under repair, with finite constants and a negative control
-exhibiting failure of the monotone when unitality of the record channel
-is dropped.
-\end{conjecture}
+For states \(\rho,\tau\) the relative entropy is \(\KL{\rho}{\tau}=\Tr\rho(\ln\rho-\ln\tau)\). It is finite when the support
+of \(\rho\) lies in that of \(\tau\), never negative, and zero only for \(\rho=\tau\) (Klein's inequality).
 
-A classical sector-level instance follows from the joint counting identity
-\(S_{\rm count}(p,d)=H(p)+\sum_ip_i\log d_i=\log M-\KL{p}{d/M}\): a repair
-kernel on sectors that preserves \(d/M\) contracts the divergence by
-\texttt{kl\_push\_le}, so \(S_{\rm count}\) does not decrease, while a reset
-kernel with stationary law \((1/4,3/4)\) on two equal sectors does not
-preserve \(d/M\) and lowers \(S_{\rm count}\) from its maximum~\cite{ophentropy}.
-The records of the reciprocal seam law realize this identity. On a fork of
-the level-202 registration an observer D records where a neutral charge
-arrived, in one of three outcomes with \(2\), \(1\) and \(1\) exterior
-completions, and
+\begin{theorem}[The gap is exact]
+\label{thm:gap}
+For every state \(\rho\) and every set of recorded alternatives,
 \[
- S(P)+q\ln2=\ln4-\KL{P}{(1/2,1/4,1/4)},
+ S(\Rec(\rho))-S(\rho)=\KL{\rho}{\Rec(\rho)}\ \ge 0 ,
 \]
-with \(q\) the weight of the first outcome. The ceiling \(\ln4\) is
-saturated at the reference that the primary rule selects, so the first
-variation of record entropy plus exterior completions vanishes there:
-D's entropy slope \(\ln2\) per unit of probability moved to one arm cancels
-the slope of the exterior completion count that a second observer C reads
-from matched simulated copies, for all three redistributions of the four endpoints (Lean
-\nolinkurl{Register.balance}). This is an instance of the finite first law
-of the Einstein tower of OPH. On the archived records of seven runs, the
-eligibility identity of the fair gate,
-\(H(p)+\sum_jp_ja_j=-\ln c-\KL{p}{q}\), holds with residual
-\(-0.00004431\) nats against a simultaneous 99\% allowance of
-\(\pm0.00088270\)~\cite{rsholography}. Controls fail: dropping D's incoming
-comparison gives \(\ln3\) in place of \(\ln2\), and loads alone give a
-residual of \(+0.39838\) nats.
-The conjecture concerns the quantum record channel and the cap first law.
+with equality exactly when \(\Rec(\rho)=\rho\). After recording, system and device share the mutual information
+\(H(p)+\KL{\rho}{\Rec(\rho)}\), where \(H(p)=-\sum_ip_i\ln p_i\).
+\end{theorem}
 
-\begin{conjecture}[Complementarity receipts]
-There is a composition of the generic operational access-cut interface, the
-supplied rich-fibre data, and a justified operator/local-channel adapter
-that forms a two-observer ledger in which each accessible algebra determines its own
-record entropy, the declared block-commutation theorem supplies an algebraic
-locality receipt, and a glued top observable is uniquely reconstructed within
-the declared restriction system. No physical no-signalling or
-refinement-natural interpretation follows before that attachment.
-\end{conjecture}
+\begin{intuition}
+Whoever knows the state and the recorded alternatives can say to the last bit what the record omits. A record that omits nothing
+costs nothing, and this happens only when the state had no relations between the alternatives to begin with. The device ends up
+sharing with the system the plain answer, which of them it was, and on top of it exactly the omitted part.
+\end{intuition}
 
-\begin{conjecture}[Nondegenerate finite KMS receipt]
-\label{tgt:kms}
-The modular data of a restricted state on one genuinely noncommutative
-rich-fibre region satisfies the finite KMS identity at an area-linked
-inverse temperature, nondegenerately. This receipt supplies a finite KMS
-input but does not establish structural QFT thermality.
-\end{conjecture}
+\begin{proof}
+The term with all signs \(+\) in Theorem~\ref{thm:record}(c) gives \(\Rec(\rho)\ge2^{-k}\rho\), so the support of \(\rho\)
+lies in that of \(\Rec(\rho)\). The operator \(\ln\Rec(\rho)\), taken on this support, commutes with every \(P_i\), because
+\(\Rec(\rho)\) does. Theorem~\ref{thm:record}(d) gives
+\(\Tr\rho\ln\Rec(\rho)=\Tr\Rec(\rho)\ln\Rec(\rho)=-S(\Rec(\rho))\). Hence
+\(\KL{\rho}{\Rec(\rho)}=-S(\rho)+S(\Rec(\rho))\), and Klein's inequality settles the sign and the case of equality. The mutual
+information is \(S(\text{system})+S(\text{device})-S(\sigma)=S(\Rec(\rho))+H(p)-S(\rho)\).
+\end{proof}
 
-\begin{conjecture}[Finite Page-crossover inequality]
-For a bipartition of the specified finite net, the exact $2^{k}$ sign-unitary
-average obeys a finite inequality that locates the crossover of
-accessible-record information without Haar integration.
-\end{conjecture}
+\paragraph{One bit by hand.} Take a two-level system in the state \((|0\rangle+|1\rangle)/\sqrt2\) and record which level it
+is in. Its entropy is zero. Its written version is an even mixture with entropy \(\ln2\), one bit, and the gap is one bit. The
+device also shows an even mixture. Each of the two looks completely random, the pair is in one definite state, and they share
+two bits, the most that two two-level systems can share. Nothing has left the pair.
 
-\begin{remark}[Conditional finite implication]
-Known theorems~\ref{tgt:core} and~\ref{tgt:noloss} with Conjectures~\ref{tgt:ledger}--\ref{tgt:kms} would imply simultaneous ambient
-unitarity and a thermal public record, with the inaccessible information equal
-to the computable functional $\KL{\rho}{\mathcal E(\rho)}$ and localized in
-observer-inaccessible coherences. The implication supplies no physical
-black-hole attachment. A source-selected order embedding with calibrated
-density (a causal-set faithful embedding), manifoldlikeness, and a
-calibrated identification of native event clocks with proper time are
-additional hypotheses. To identify Einstein dynamics on that same
-family, ten timelike observers can compare modular stress and boundary
-area at fixed proper volume. With a common vacuum and coupling, the
-tensor follows if the bulk, area and stationarity errors are
-$o(\ell^4)$ at proper radius $\ell$. Its null contractions follow from
-that result. An alternative construction measures tensor curvature
-and stress along nine null directions. Conservation makes the
-coefficient of the remaining metric term constant, and a vacuum
-measurement fixes its value~\cite{ophEinstein}.
-\end{remark}
+\section{Giving up the contents piece by piece}
 
-\input{../paper/tex_fragments/CROSSING_READ_AREA_LAW.tex}
+\begin{intuition}
+Back to the puzzle. Your list can only grow, since every piece adds an entry and no entry goes away. The puzzle on the table
+is limited by the box: whatever remains undecided about the pieces you hold must be decided by the pieces you do not hold. When
+the box is nearly empty there is little left to decide, and when it is empty nothing is. So the list ends long, the puzzle ends
+complete, and the difference is the way the pieces fit.
+\end{intuition}
 
-\paragraph{Declared cut entropy.}
-The population, its read radius and the layer read law of the preceding
-section are specified inputs, and the cut entropy is a declared count on
-read links; the seam-count wording of that section refers to these read
-links. It is distinct from the regional entropy of observer records on the
-carrier of the executable model. A reading of a whole screen's cell count as
-the area of a three-dimensional region's boundary is a separate premise with
-its own region map. The
-Lean statements of the preceding section are in the module
-\texttt{Geometry.CrossingReadAreaLaw}~\cite{ophlean}.
+Start with a closed system in a definite (pure) state. In step \(n\) a lossless evolution of the inside moves one piece to the
+outside, and the pieces that are outside are left alone. Let \(d_n\) be the number of levels left inside after step \(n\) and
+\(\rho_n\) the state of the \(n\) pieces outside. Each piece is recorded in a complete set of alternatives when it leaves, so
+that the list holds outcomes \(X_1,\dots,X_n\). The recorded entropy is \(w_n=S(\Rec_n(\rho_n))=H(X_1,\dots,X_n)\).
 
-\section{Physical interpretation}
-The Page, Hayden--Preskill and island analyses concern specified random,
-holographic or gravitational systems~\cite{page1993,haydenpreskill,islands}.
-The finite identities here supply no evaporating horizon or gravitational
-state. Their attachment requires a common causal geometry, calibrated clock,
-conserved stress and horizon-dependent access algebra. Neither a declared
-read count nor a finite thermal state proves Hawking radiation.
-
-The cosmological horizon of the level-202 screen gives the same
-distinction in numbers. If the whole screen is one de Sitter horizon, its
-entropy, a quarter of its area in Planck units, is
-\(4.8608\times10^{122}\) bits and its temperature
-\(2.1774\times10^{-30}\) K, and an observer of mass \(m\) lowers that
-horizon entropy by \(2\pi mc^2/(\hbar H_\Lambda)\), the sign of the de Sitter
-time advance~\cite{ophvacuum}. An observer measures the horizon through a
-shell area \(A_s\) and a stationary-beacon lapse \(q\), with
-\(A_{\rm H}=A_s/(1-q^2)\). On the reciprocal seam records, in simulated
-continuations of a fork of the level-202 registration, matched receiver
-comparisons form a round three-ball, and a written clock ticks at the static lapse; under three
-stated calibrations (a static proper slice, the log comparison as optical
-distance, the paired clock as lapse) these readings are exactly the static
-de Sitter patch about the observer~\cite{rsholography}. The archived order
-of the receivers admits a flat and a de Sitter chart alike, so no record
-selects a horizon radius. The remaining link is the comparison at two
-radii in which the lapse ratio equals the paired clock rates and the light
-time equals the optical difference on one length standard.
-
-\section{Conditional ringdown template}
-A separate transition template assumes positive integer record dimensions
-\(d_{\rm before}=k d_{\rm after}\). Thus \(k\) divides the initial
-dimension and the black-hole entropy change is \(-\log k\). Combining
-this assumption with the leading small-transition Kerr first law gives
+\begin{theorem}[The list grows, the puzzle closes]
+\label{thm:pieces}
+Under these assumptions
 \[
- x_k=\frac{\log k}{8\pi},\qquad
- x=\frac{GM}{c^3g(\chi)}(\omega-m\Omega_H),\qquad
- g(\chi)=\frac{2\sqrt{1-\chi^2}}{1+\sqrt{1-\chi^2}}.
+ w_n\le w_{n+1},\qquad S(\rho_n)\le\ln d_n,\qquad
+ \KL{\rho_n}{\Rec_n(\rho_n)}\ \ge\ w_n-\ln d_n .
 \]
-For \(M>0\), \(|\chi|<1\), and denominator tooth \(k_b\ge2\),
-offset-subtracted ratios are \(\log k_a/\log k_b\). Observed frequencies
-require the same detector-frame mass \(M_{\rm det}=(1+z)M_{\rm source}\)
-in both frequency terms. At extremality \(g=0\): the teeth collapse to
-the rotation line and the rescaled ratios are undefined.
+If the inside is used up, \(d_n=1\), the outside is in one definite state, and the whole recorded entropy \(w_n\) is the gap.
+\end{theorem}
 
-The declared linewidth-to-spacing ratio is
-\(64\pi^2p_0/[a g(\chi)^2\log k]\); it is mass-independent and
-spin-dependent, with no controlled constant-Page-coefficient approximation
-near extremality. The factor \((k-1)/k\) is a within-line KMS response,
-not a probability over transitions. No source-derived transition rule,
-finite-step correction or event likelihood is supplied. The finite
-\(2\le k\le12\) ladder excludes neither other integers nor the full
-family if rejected. A test requires a detector likelihood, nuisance model,
-normalized integer prior or finite submodel, selection and trials rule,
-greybody normalization, no-comb reference and numerical convergence
-criterion. Posterior samples alone do not supply that likelihood.
-The template and its exact algebraic controls are retained in the prediction
-register~\cite{ophladder}; it establishes no black-hole observation.
+\begin{intuition}
+The last inequality is the ledger. Take what is written down, subtract what the remaining inside can account for, and the rest
+has to sit in the relations between the pieces outside. No list of single pieces shows it, and by the first theorem no
+observer who looks only at such lists can notice that anything is missing.
+\end{intuition}
 
-\section{Verification surface}
+\begin{proof}
+Step \(n+1\) acts on the inside alone, so the state of the first \(n\) pieces stays \(\rho_n\) and the outcomes
+\(X_1,\dots,X_n\) keep their distribution. A joint distribution has at least the entropy of its part, which gives
+\(w_n\le w_{n+1}\). Inside and outside together are in a pure state. In its Schmidt form the two sides have the same nonzero
+eigenvalues, so \(S(\rho_n)\) equals the entropy of the inside, which is at most \(\ln d_n\). Theorem~\ref{thm:gap} gives
+\(\KL{\rho_n}{\Rec_n(\rho_n)}=w_n-S(\rho_n)\ge w_n-\ln d_n\).
+\end{proof}
 
-The theorems of Section~\ref{sec:checked-inputs} carry \texttt{\#print axioms}
-receipts with only the standard axioms in the modules named inline; Known
-theorems~\ref{tgt:core} and~\ref{tgt:noloss} and Conjectures~\ref{tgt:ledger}--\ref{tgt:kms} are not proved by those receipts.
+\paragraph{Reading it on a horizon.} Two things have to be supplied: that the hole and its radiation evolve without loss from
+a pure state, and that a hole with horizon area \(A\), in Planck units, has at most \(e^{A/4}\) distinguishable states. The
+recorded alternatives are the occupation numbers of the outgoing modes. In Hawking's calculation the modes are independent and
+thermal, so the recorded entropy \(w\) is the sum of their thermal entropies. The ledger then reads
+\[
+ \KL{\rho}{\Rec(\rho)}\ \ge\ w-\frac A4 .
+\]
+For a large hole without charge and spin that emits photons and gravitons into empty space, Page finds that \(w\) grows by
+\(1.4847\) units while \(A/4\) falls by one~\cite{page2013}. The right-hand side becomes positive when
+\(1.4847\,(A_0-A)=A\), which is at \(A/A_0=0.5975\), at \(0.7730\) of the initial mass and, because the lifetime goes with the
+cube of the mass, after \(0.5381\) of the lifetime. Up to this moment list and puzzle may agree. After it the quanta must be
+related to each other, although each of them, and every list of them, looks thermal. When the hole is gone the gap is
+\(1.4847\,A_0/4\).
+
+Hawking's growing curve and Page's returning curve therefore describe different things. One is the entropy of the list, the
+other the entropy of the state. They would contradict each other only if the list were complete.
+
+\section{Exact curves for random dynamics}
+
+\begin{intuition}
+What does the gap look like when nothing special is arranged? Shuffle the closed system at random. A few pieces then look
+independent, and the list tells all there is to tell. Once more than half of the pieces are out, the few left inside cannot
+account for the uncertainty in the list any more, and each further piece adds about two bits to the gap: one that the list
+gains and one that the puzzle loses.
+\end{intuition}
+
+\begin{proposition}[Mean curves]
+\label{prop:random}
+Let the outside have \(M\) levels and the inside \(N\), and let the joint pure state be drawn uniformly from the unit sphere.
+The outside is recorded in a complete set of \(M\) alternatives. The mean recorded entropy and the mean gap are
+\[
+ \overline{w}=\sum_{k=N+1}^{MN}\frac1k ,\qquad
+ \overline{D}=
+ \begin{cases}
+ \dfrac{M-1}{2N}, & M\le N,\\[2mm]
+ \displaystyle\sum_{k=N+1}^{M}\frac1k+\frac{N-1}{2M}, & M\ge N .
+ \end{cases}
+\]
+\end{proposition}
+
+\begin{proof}
+The \(MN\) squared amplitudes of a uniform unit vector are distributed like independent exponential variables divided by their
+sum. The probability \(p\) of one outcome adds \(N\) of them, so
+\(\mathbb E\,p^{1+s}=\Gamma(N+1+s)\,\Gamma(MN)/[\Gamma(N)\,\Gamma(MN+1+s)]\). The derivative at \(s=0\) is
+\(\mathbb E\,p\ln p=-\frac1M\sum_{k=N+1}^{MN}\frac1k\). Summing \(-p\ln p\) over the \(M\) outcomes gives \(\overline w\). The
+mean entropy of the state itself is Page's formula
+\(\sum_{k=n+1}^{mn}\frac1k-\frac{m-1}{2n}\) with \(m=\min(M,N)\) and \(n=\max(M,N)\)~\cite{page1993,foongkanno}. By
+Theorem~\ref{thm:gap} the gap is the difference.
+\end{proof}
+
+So Page's formula has a direct reading. Its sum is the entropy of the list, and its correction \((m-1)/(2n)\) is the mean
+information that the list misses while the larger part is inside. The same value appears as the mean coherence of random
+states~\cite{zhang}. Figure~\ref{fig:two} shows both curves for twenty two-state pieces. After ten pieces the gap is
+\(0.72\) bit, after fifteen \(9.98\) bits, and after all twenty \(19.39\) bits.
+
+\section{The two accounts in a running model}
+\label{sec:model}
+
+\begin{intuition}
+A diary of first impressions tells you how a day began. Whether a coin that was tossed at noon came up heads is nowhere in
+it, however carefully you read. You learn it from what people say in the evening. Nothing was lost in between: the answer was
+in another record, and a comparison brings it back.
+\end{intuition}
+
+OPH is studied on an executable model, the reciprocal seam law~\cite{ophExecutable}. Its native observers are the cells of a
+sphere, icosahedral cells with twelve ports called echosahedra. Each compares its load with three neighbours, evens out
+differences, with a fair coin where an odd unit has to go to one side, and keeps a journal of the first reading of every cell it
+hears of. The journals are one account and the coins are another.
+
+The archived run contains a cut of radius \(13{,}952\) contacts through a sphere of \(20\cdot4^{202}\) cells. Seven named
+observers there share the first readings of \(152{,}773{,}440\) cells. Their journals are the same for every outcome of every
+coin. A fixed selection of \(12{,}571{,}851\) coin tosses in this region is read by a later public comparison of loads at the
+same places. Given the opening, every one of the \(2^{12{,}571{,}851}\) outcomes of these tosses is equally likely, so the opening journals contain no hint of them, and an account that
+adds them needs at least \(12{,}571{,}851\) bits. The later comparisons supply each of these bits~\cite{rsholography}.
+
+This is the classical half of the ledger. An observer who holds the journals alone finds an uncertainty of more than twelve
+million bits about what happened. An observer who also holds the later comparisons finds none on this selection. Neither is
+wrong, and what one account leaves out is located, bit by bit, in the other.
+
+\section{What is proved, and what remains}
+
+\begin{intuition}
+Ask of every claim about lost information which account it speaks about. If it speaks about the list, it is right that the
+entropy grows. If it speaks about the puzzle, it is right that the entropy returns. The paradox needs one sentence that uses
+both accounts at once.
+\end{intuition}
+
+For finite quantum systems the two accounts are exact. Recording is a lossless act, its written version has an entropy
+surplus equal to a relative entropy, and a system that empties itself piece by piece has a growing list and a closing puzzle.
+Observers who compare single quanta of a black hole would find thermal radiation to the end. Observers who could compare all
+quanta jointly would find, under the two supplied premises, at least \(w-A/4\) of information in their relations.
+
+The remaining link is a horizon made of the model's own records: a region of the screen whose outgoing records carry the
+thermal flux, with a number of states that follows the area of its edge.
+
+\Needspace{14\baselineskip}
+\section*{Where to check each step}
+
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.50\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}@{}}
+\toprule
+step & kind & source\\
+\midrule
+writing down is lossless, what it leaves out (Theorem~\ref{thm:record}) & proved & this paper\\
+the written version as a sign average & proved, Lean &
+\leanref{EventAlgebra/RecordMajorization}{recordSignAverage\_\allowbreak eq\_\allowbreak partitionPinching}\\
+the gap, the two curves, their means (Theorems~\ref{thm:gap} and~\ref{thm:pieces}, Proposition~\ref{prop:random}) & proved &
+this paper, with Page's formula~\cite{page1993,foongkanno}\\
+lossless horizon with \(e^{A/4}\) states, the emission ratio \(1.4847\) & supplied & \cite{page2013}\\
+the selected tosses and their later reading & recorded &
+\lawref{research/holography/receivers/LOADS.md}{loads from the surface}, \cite{rsholography}\\
+all outcomes of these tosses are equally likely & proved, Lean &
+\href{\ophrepo/model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/interface/FairBits.lean}{\texttt{adaptiveFair}}\\
+\bottomrule
+\end{tabular}
+\end{center}
 
 \begin{thebibliography}{9}
+\small\raggedright
 
-\bibitem{page1993} D.~N. Page,
-\emph{Average entropy of a subsystem},
-Phys. Rev. Lett. 71 (1993) 1291--1294.
+\bibitem{hawking} S.~W. Hawking, \emph{Breakdown of predictability in gravitational collapse}, Phys. Rev. D 14 (1976)
+2460--2473.
 
-\bibitem{haydenpreskill} P.~Hayden and J.~Preskill,
-\emph{Black holes as mirrors: quantum information in random subsystems},
-JHEP 09 (2007) 120.
+\bibitem{page1993} D.~N. Page, \emph{Average entropy of a subsystem}, Phys. Rev. Lett. 71 (1993) 1291--1294.
 
-\bibitem{islands} A.~Almheiri, T.~Hartman, J.~Maldacena, E.~Shaghoulian,
-and A.~Tajdini,
-\emph{The entropy of Hawking radiation},
-Rev. Mod. Phys. 93 (2021) 035002.
+\bibitem{foongkanno} S.~K. Foong and S.~Kanno, \emph{Proof of Page's conjecture on the average entropy of a subsystem}, Phys.
+Rev. Lett. 72 (1994) 1148--1151.
 
-\bibitem{dousorkin2003} D.~Dou and R.~D. Sorkin,
-\emph{Black-hole entropy as causal links},
-Found. Phys. 33 (2003) 279--296.
+\bibitem{page2013} D.~N. Page, \emph{Time dependence of Hawking radiation entropy}, JCAP 09 (2013) 028.
+\url{https://arxiv.org/abs/1301.4995}.
 
-\bibitem{ophmodel}
-B.~M\"uller, M.~Poneder, J.~Kim and D.~A.~Friedman (2026). \emph{An Executable
-Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed
-Journals and What Observers Measure}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}.
+\bibitem{zhang} L.~Zhang, U.~Singh and A.~K. Pati, \emph{Average subentropy, coherence and entanglement of random mixed
+quantum states}, Ann. Phys. 377 (2017) 125--146. \url{https://arxiv.org/abs/1510.08859}.
 
-\bibitem{ophvacuum}
-B.~M\"uller, \emph{Observer Patch Holography Cosmological Vacuum and Structure Formation}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}.
-
-\bibitem{ophatlas}
-FloatingPragma (2026). \emph{The reciprocal seam law: specification,
-archived runs and observer records}. Data register
-\url{https://floatingpragma.ai/experiments/lss202-data.html} and model folder
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5}.
-
-\bibitem{rsholography}
-FloatingPragma (2026). \emph{Holographic reconstruction, clocks, entropy
-and area on the reciprocal seam records}: opening histories, later repair
-outcomes, the fair gate and the fork registers. Level-202 run manifest
-SHA-256
-\nolinkurl{e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5/research/holography}.
-
-\bibitem{ophcollider}
-FloatingPragma (2026). \emph{The Large Defect Collider}, the simulator of the
-executable model. \url{https://github.com/muellerberndt/large-defect-collider}
-and \url{https://ldc.floatingpragma.ai/}.
-
-\bibitem{ophobservers}
-B.~M\"uller et al., \emph{Observers Are All You Need}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/observers_are_all_you_need.pdf}.
-
-\bibitem{eventalgebraLean}
-B.~M\"uller, \emph{Verified Projection-Event Calculus in Lean~4: Bundled
-Arbitrary-Partition Pinching, L\"uders Retractions, and CHSH Interoperability}.
+\bibitem{ophEvents} B.~M\"uller, \emph{Verified Projection-Event Calculus in Lean~4: Bundled Arbitrary-Partition Pinching,
+L\"uders Retractions, and CHSH Interoperability}.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/extra/machine_checked_finite_event_algebras.pdf}.
 
-\bibitem{wootterszurek1982}
-W.~K.~Wootters and W.~H.~Zurek, A single quantum cannot be cloned,
-\emph{Nature} \textbf{299}, 802--803 (1982).
-\url{https://doi.org/10.1038/299802a0}.
+\bibitem{ophExecutable} B.~M\"uller, M.~Poneder, J.~Kim and D.~A.~Friedman (2026). \emph{An Executable Observer for Observer
+Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}.
 
-\bibitem{dieks1982}
-D.~Dieks, Communication by EPR devices, \emph{Physics Letters A}
-\textbf{92}, 271--272 (1982).
-\url{https://doi.org/10.1016/0375-9601(82)90084-6}.
-
-\bibitem{ophentropy}
-FloatingPragma (2026). Tangent first laws and finite entropy changes:
-native reference entropy and region boundaries.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/code/geometry/ENTROPY_FIRST_LAW_AUDIT.md}.
-
-\bibitem{ophladder}
-FloatingPragma (2026). Frozen prediction register.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/claims/frozen_prediction_register.json}.
-
-\bibitem{ophEinstein}
-B.~M\"uller et al., \emph{Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}.
-
-\bibitem{ophlean}
-FloatingPragma (2026). Observer Patch Holography Lean formalization.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/r2082/Lean}.
+\bibitem{rsholography} FloatingPragma (2026). \emph{Holographic reconstruction on the reciprocal seam records}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5/research/holography}{Reports
+and data in the public repository}.
 
 \end{thebibliography}
 
-\section*{AI Assistance Disclosure}
+\def\Needspace#1{}\section*{AI Assistance Disclosure}
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
 development, editing, and synthesis. The authors are responsible for the
