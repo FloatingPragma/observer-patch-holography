@@ -134,7 +134,7 @@ they work.
 
 Ours is one very specific solution, and a rigid one. Space has three directions,
 time runs forward for every observer, and the forces are exactly those of the
-Standard Model. Change one of them alone and the rest no longer fit.
+Standard Model. Change one of them alone, and the rest cannot fit together.
 
 Ours is the sphere split 202 times, 20 × 4²⁰² ≈ 8.3 × 10¹²² native observers, and
 the observers who build it are advanced layer 2 observers. From where we stand,
