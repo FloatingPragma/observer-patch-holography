@@ -6,20 +6,15 @@ of interest? For the compact link Hamiltonians of
 Section~\ref{sec:repair-comparison}, equal-time vacuum readings,
 the electric metric and its clock calibration suffice to recover
 the whole Euclidean transfer. Below we give a quantitative
-construction. Its repair gap approaches the physical gap from
-within an explicit interval. It does not require the conditional
-link distribution to have a fixed finite range.
-
-At one cutoff, observers 1 and 10 repeat the same preparation.
-Each records a joint gauge-invariant configuration reading on
-a finite box. The law on gauge orbits determines its invariant
-lift $\pi$ as in Section~\ref{sec:repair-comparison}. The receivers
-can have different colour frames. They use the same electric metric
-and the same correspondence between operations and their own
-modular advances. The experiment below requires access to a growing
-family of the joint readings. A few separate loop histograms need
-not suffice. The clock unit, electric metric, vacuum preparation
-and form of the kinetic term are essential assumptions.
+construction whose repair gap approaches the physical gap from
+within an explicit interval. At one cutoff, observers A and B repeat
+the same preparation and each records a joint gauge-invariant
+configuration reading on a finite box. The law on gauge orbits
+determines its invariant lift $\pi$. The observers can have
+different colour frames; they use the same electric metric and the
+same clock calibration. The experiment requires a growing family of
+the joint readings, and a few separate loop histograms need not
+suffice.
 
 \subsection{A conditional repair with a recorded intermediate outcome}
 
@@ -56,7 +51,7 @@ so $Q_s$ is a positive self-adjoint Markov contraction on
 $L^2(\pi)$. All operations are equivariant. For invariant tests,
 conditioning on the orbit of $Y$ gives the same answer as
 conditioning on $Y$. One may thus apply the channel directly on
-orbit readings. The receiver can also obtain the joint law of
+orbit readings. The observer can also obtain the joint law of
 $(Y_1,Y_2)$ by two independent randomizations of the \emph{same}
 $X$. Neither the heat noise nor a count of synthetic updates
 is a physical clock. The relation of $\tau$ to a delay in
@@ -169,7 +164,7 @@ partition of the output into positive-measure cells with
 Uniform continuity of the log kernel gives such partitions up to
 null sets, even at orbits with a stabilizer. Let $a_i(x)$ be the
 probability of cell $i$ given $X=x$. From the two randomized
-reports the receivers record
+reports the observers record
 \[
  p_i=\mathbb E a_i(X),\qquad
  W_{ij}=\mathbb E[a_i(X)a_j(X)],\qquad D=\operatorname{diag}(p_i).
@@ -226,31 +221,20 @@ If all joint frequencies lie between $1-\zeta$ and $1+\zeta$
 times the reported positive entries, with $0\le\zeta<1$, the
 true $\widehat\gamma$ lies between the empirical quotient times
 $(1-\zeta)/(1+\zeta)$ and its counterpart with the factor
-inverted. Use the same comparison for the row sums and minimize
-over $c$. The table should be symmetrized before this calculation.
-For example, for $m$ cells and $n$ independent paired trials, an
-absolute error $\sqrt{\log(2m^2/\beta)/(2n)}$ on every entry holds
-with probability at least $1-\beta$ by the bounded-variable
-inequality and a union bound. One can convert this into the
-relative condition only at sufficient resolution. Preparation
-bias and kernel implementation errors must also be included.
-This is a finite prescription. It gives no affordable lower bound
-on the smallest observable frequency.
+inverted, after symmetrizing the table. For $m$ cells and $n$
+independent paired trials, an absolute error
+$\sqrt{\log(2m^2/\beta)/(2n)}$ on every entry holds with probability
+at least $1-\beta$ by the bounded-variable inequality and a union
+bound. Preparation bias and kernel implementation errors add to it.
+
 
 \paragraph{An unused delay.}
 Let $A$ denote either $B_{\cal P}$ or $B_s$, using $\epsilon=0$
-for $B_s$. At $u>0$, inversion of \eqref{eq:heat-cells} after
-adding the identity gives
-\[
- \|(I+u A)^{-1}-(I+uK)^{-1}\|
- \le \max\left\{\frac{\sqrt C-1}{\sqrt C+1},
-                           \frac{\tau}{u+\tau}\right\}.
-\]
-Indeed the lower resolvent comparison is $(I+u C K)^{-1}$.
-The upper comparison has scalar value $(1+\tau x)/(1+(u+\tau)x)$
-at energy $x$. Subtract $(1+ux)^{-1}$ in both cases and take
-scalar suprema. No commutation of $A$ and $K$ is required.
-For a fixed physical lag $h>0$ and integer $j\ge1$ this proves
+for $B_s$. Inverting \eqref{eq:heat-cells} after adding the identity
+bounds $\|(I+uA)^{-1}-(I+uK)^{-1}\|$ by
+$\max\{(\sqrt C-1)/(\sqrt C+1),\tau/(u+\tau)\}$ at every $u>0$,
+with no commutation of $A$ and $K$. Telescoping $j$ resolvent factors
+gives, for a fixed physical lag $h>0$,
 \begin{equation}\label{eq:heat-lag}
  \|e^{-h A}-e^{-hK}\|
  \le 2d_j+j\max\left\{\frac{\sqrt C-1}{\sqrt C+1},
@@ -258,31 +242,19 @@ For a fixed physical lag $h>0$ and integer $j\ge1$ this proves
  \qquad
  d_j=\sup_{x\ge0}|(1+x/j)^{-j}-e^{-x}|.
 \end{equation}
-Use the spectral theorem and telescope the $j$ resolvent factors.
-The scalar $d_j$ tends to zero by uniform convergence on compact
-intervals and monotonicity of each function in $x$ to control
-the tail beyond any fixed interval. First fix $j$ and improve the
-record resolution, then let $j$ grow.
-
-For actual repair powers let $m=\lfloor h/\tau\rfloor\ge1$.
-Replacing $e^{-hA}$ by $(I-\tau A)^m$ costs at most
-\[
- \sup_{0\le x\le1}|(1-x)^m-e^{-mx}|+1/(em),
-\]
-which tends to zero by the same argument with $mx$ fixed.
-The last term accounts for the fractional step.
-For the finite table put $b_i(f)=\mathbb E[a_i(X)f(X)]$.
-The predicted mixed reading is
+The scalar $d_j$ tends to zero. First improve the record resolution
+at fixed $j$, then let $j$ grow. Replacing $e^{-hA}$ by the repair
+power $(I-\tau A)^m$, $m=\lfloor h/\tau\rfloor$, costs a further
+term that tends to zero. For the finite table put
+$b_i(f)=\mathbb E[a_i(X)f(X)]$. The predicted mixed reading is
 \begin{equation}\label{eq:heat-power}
  \langle f,Q_{\cal P}^m g\rangle_\pi
    = b(f)^* D^{-1}(W D^{-1})^{m-1} b(g).
 \end{equation}
-All entries on the right are equal-time averages. Errors in
-these entries or in the clock are additional to \eqref{eq:heat-lag}.
-The formula for the exact table follows by multiplication.
-The receivers can test the left side against an independent
-inference of the physical Euclidean comparison from real-time
-orders, with the error budget in Theorem~\ref{thm:one-lag}.
+All entries on the right are equal-time averages. The observers can
+test the left side against an independent inference of the physical
+Euclidean comparison from real-time orders, with the error budget of
+Theorem~\ref{thm:one-lag}.
 
 \paragraph{The role of the clock.}
 The one-time readings alone cannot distinguish $H$ from $cH$
@@ -299,167 +271,50 @@ second derivative. Resolving a slope requires correspondingly
 resolved advances on each observer's modular flow. The derivative
 uses the same signal and energy convention as the transfer.
 A tick remains a written record.
-
-\subsection{How fine must a cell be?}
+\paragraph{Cells of finite width.}
 \label{sec:heat-width}
-
-The log-kernel criterion can be very conservative. It is enough
-that the conditional law of the noisy configuration given an
-output cell satisfies a variance inequality
-\[
- \mathbb E\operatorname{Var}(u(Y)\mid{\rm cell})
-       \le D_0\int|\nabla u|^2\rho_s\,dU
-\]
-on invariant functions. In this case use
+The log-kernel criterion can be conservative. If the conditional
+law of the noisy configuration given an output cell satisfies
+$\mathbb E\operatorname{Var}(u(Y)\mid{\rm cell})\le
+D_0\int|\nabla u|^2\rho_s\,dU$ on invariant functions, then
+\eqref{eq:heat-cells}--\eqref{eq:heat-lag} hold with
 \begin{equation}\label{eq:heat-width-factor}
- C=(1+D_0/(2s))(1-\eta)^{-2}
+ C=(1+D_0/(2s))(1-\eta)^{-2},
 \end{equation}
-in \eqref{eq:heat-cells}--\eqref{eq:heat-lag}. Indeed the extra
-mean squared error on discarding the position within the cell
-is exactly the left side at $u=F_s f$, by conditional projection.
-The gradient estimate in the proof of Theorem~\ref{thm:record-heat}
-gives $\|\nabla F_s f\|_{\rho_s}\le\sqrt{{\cal E}(f)}/(1-\eta)$.
-The same proof works with randomized labels obtained from $Y$.
-For invariant inputs, independent gauge randomization of the frame
-of $Y$ before labeling preserves the conditional mean $F_s f$.
-
-For example, use a maximal $\ell$-separated set on one group
-and cover by translated exponential coordinate cubes of half-side
-$2\ell$ about these points. Work below a fixed normal coordinate
-radius depending on $G$. The balls of radius $\ell$ cover, and
-the packing bound from the disjoint balls of radius $\ell/2$
-gives bounded overlap depending only on the metric. At each link
-choose a containing cube uniformly. Use independent choices in a
-freshly randomized gauge frame for each of the two reports.
-These are conditional trials on the orbit of $X$. Their joint
-law is the table above with the gauge-averaged probabilities $a_i$.
-
-Before multiplying by $\rho_s$, the distribution given the labels
-is a product of Haar restrictions weighted at each link by reciprocal
-overlap. In one cube its coordinate density has a bounded ratio of
-maximum to minimum, and metric comparison with a Euclidean cube is
-uniform. The one-dimensional variance inequality on each coordinate
-and conditioning successively give a variance constant $C_G\ell^2$
-for this product, independent of the number of links. Indeed the
-one-link variance constants tensorize by the variance decomposition
-and Jensen's inequality. Only after this step multiply by the joint
-density $\rho_s$. Since $|\nabla\rho_s|\le M\rho_s$ by commutation
-with the heat flow, the density ratio on a product cube is at most
-$\exp(C_G M\sqrt N\ell)$. Consequently one can take
-\[
- D_0=C_G\ell^2\exp(C_G M\sqrt N\ell).
-\]
-This controls the width required per link. The total number of
-possible joint labels can be exponential in the box volume.
-
-\subsection{Changing one link in a repair}
-
-The whole-box update can also be replaced in the operator estimate
-by a sum of updates changing only one link. Such an update may
-\emph{read} the entire complement. Condition on all other
-links, apply the continuous heat repair at time $s$ on link $e$,
-and call its generator $B_{s,e}$ in the same units $\tau$.
-Use the lifted law here. The operators commute with gauge changes,
-so their sum can be restricted to the physical sector.
-
-\begin{proposition}[Single-link comparison]
-Let $d=\dim G$. For $\eta<1$ one has
-\[
- K\big[(1+(4d+2)\eta^2)I+6d\tau K\big]^{-1}
- \ \preceq\ \sum_e B_{s,e}\ \preceq\ (1-\eta)^{-2}K .
-\]
-\end{proposition}
-\begin{proof}
-Write $L_e$ for the conditional operator
-$-\Delta_e-\nabla_e\log\rho\cdot\nabla_e$, so $L=\sum_e L_e$.
-Theorem~\ref{thm:record-heat} applies on each fiber, giving
-the upper bound and the lower bound by
-$\alpha\sum_e L_e(I+2sL_e)^{-1}$. In general these operators
-do not commute across links.
-
-For smooth $v$, put $A=\int|\nabla^2 v|^2d\pi$.
-Integration of the ordinary Bochner identity against $\rho$,
-dropping the nonnegative Ricci term, gives
-\[
- A\le M\sqrt{{\cal E}(v)}\sqrt A
-           +\|Lv\|^2+M\sqrt{{\cal E}(v)}\|Lv\|.
-\]
-Indeed the integral of $\Delta|\nabla v|^2/2$ gives the first
-term after integration by parts. The other integral is
-$-\operatorname{Re}\langle Lv,\Delta v\rangle_\pi$.
-Thus $A\le3\|Lv\|^2+2M^2{\cal E}(v)$. Each link Laplacian is
-a trace over $d$ diagonal Hessian entries. It follows that
-\[
- \sum_e\|L_e v\|^2\le 2d A+2M^2{\cal E}(v)
- \le 6d\|Lv\|^2+(4d+2)M^2{\cal E}(v).
-\]
-For each $e$, completion of the square bounds
-$\langle f,L_e(I+2sL_e)^{-1} f\rangle$ below by
-$2\operatorname{Re}\langle f,L_e v\rangle-
-\langle v,L_e v\rangle-2s\|L_e v\|^2$.
-Use the same $v$ on all links and sum. Maximizing the resulting
-lower bound over $v$ gives the claimed resolvent by spectral
-calculus on $L$. Smooth functions are a graph core by compact
-elliptic regularity.
-\end{proof}
+since the extra mean squared error from discarding the position
+within the cell is the left side at $u=F_sf$, and the proof of
+Theorem~\ref{thm:record-heat} gives
+$\|\nabla F_s f\|_{\rho_s}\le\sqrt{{\cal E}(f)}/(1-\eta)$.
 
 \subsection{A criterion on records in the continuum limit}
 
-Choose the resolutions at successive cutoffs so that $\tau\to0$, $\eta\to0$ and $C\to1$ along
-the family, using either resolution estimate. These requirements
-can be met without knowing the physical gap. For example choose
-$s$ so that $s/\alpha$ and $s(1+M^2)$ tend to zero and take
-$\ell^2=o(s/N)$ for the cube cover. If a full regulator gap
-has a finite limit, so does the table gap and they agree, by
-\eqref{eq:heat-cell-gap} and the lower resolvent bound. The same
-holds in the reverse direction. This does not identify the gap
-of a limiting local theory with the limit of box gaps. A slow
-box mode can lose all its local matrix elements.
+Choose the resolutions at successive cutoffs so that $\tau\to0$,
+$\eta\to0$ and $C\to1$, for example with $s/\alpha$ and $s(1+M^2)$
+tending to zero. These requirements can be met without knowing the
+physical gap. If a full regulator gap has a finite limit, so does the
+table gap and they agree, by \eqref{eq:heat-cell-gap} and the lower
+resolvent bound. This does not identify the gap of a limiting local
+theory with the limit of box gaps, since a slow box mode can lose
+all its local matrix elements.
 
-There is a test that permits such loss. For each fixed list
-of bounded invariant multiplications, at fixed positive Euclidean
-separations, replace each transfer in its vacuum word by the
-corresponding power of the finite repair. Equation~\eqref{eq:heat-lag}
-and telescoping give an error tending to zero for every word
-with uniformly bounded individual norms. The intermediate
-multiplications require the additional equal-time tables
-$\mathbb E[a_i(X) f(X) a_j(X)]$, by the same multiplication
-as in~\eqref{eq:heat-power}. No prediction uses a choice of
-subsequence that depends on the word.
-
-The same conclusion holds for ordered real-time words smeared
-in every time variable by a fixed joint $L^1$ density. Change
-variables to successive time differences and one common origin,
-integrate out that origin by stationarity, and approximate the
-remaining density in $L^1$ by finite sums of products of
-one-variable densities. The error is bounded by the $L^1$ error
-times the product of the operator bounds. Each factor then gives
-a Fourier transform of an $L^1$ function of one time difference.
-It is continuous and tends to zero at infinite energy. On
-$0\le E\le\infty$ it can be uniformly approximated by polynomials
-in $e^{-h_0 E}$ for any fixed $h_0>0$, by compactifying with this
-variable. Thus only Euclidean words are needed. This argument
-uses operator norms at each transfer. It requires no bound on
-the total variation of a joint spectral distribution for
-noncommuting insertions.
-
-In particular, this produces the same limiting comparisons as
-Theorem~\ref{thm:fixed-net} from the corresponding equal-time
-records. For its centered local words the two matrices at zero
-and one fixed positive lag in Theorem~\ref{thm:one-lag} can be
-formed this way. A Euclidean factor at the join merely multiplies
-the corresponding spectral function by $e^{-hE}$. If these words
-span the vacuum complement densely in the reconstructed theory,
-a common ceiling $T\preceq qG$ with $q<1$ over all lists is
-necessary and sufficient for a unique vacuum and a positive
-gap of at least $-\log(q)/h$ on this domain. This concerns the
-\emph{limiting local} matrices. It does not demand a lower bound
-on modes unseen by every local observer. Higher precision as the
-limit is taken, the same physical law and the correspondence
-between the clock and the electric coefficient are essential.
-The argument for bounded words by itself gives no error estimate
-for local fields with divergent normalization.
-
+A test that permits such loss replaces each transfer in a vacuum
+word of bounded invariant multiplications, at fixed positive
+Euclidean separations, by the corresponding power of the finite
+repair. Equation~\eqref{eq:heat-lag} and telescoping give an error
+tending to zero for every word with uniformly bounded individual
+norms. The intermediate multiplications need the additional
+equal-time tables $\mathbb E[a_i(X)f(X)a_j(X)]$, as
+in~\eqref{eq:heat-power}. Ordered real-time words smeared by a fixed
+joint $L^1$ density reduce to Euclidean words, since each smeared
+factor is uniformly approximated by polynomials in $e^{-h_0E}$. In
+particular this produces the limiting comparisons of
+Theorem~\ref{thm:fixed-net} from equal-time records. If these words
+span the vacuum complement densely, a common ceiling $T\preceq qG$
+with $q<1$ over all lists is necessary and sufficient for a unique
+vacuum and a gap of at least $-\log(q)/h$ on this domain, by
+Theorem~\ref{thm:one-lag}. This concerns the limiting local
+matrices and demands no lower bound on modes unseen by every local
+observer.
 \subsection{A finite table for an interacting square}
 \label{sec:heat-su2}
 
@@ -505,210 +360,29 @@ Angle bins & Repair gap & Physical gap interval\\
 \bottomrule
 \end{tabular}
 \end{center}
-
-Here is the error accounting in \path{code/yang_mills/heat_table.py}.
-
-\paragraph{Preparing the frequencies.}
-In the characters $\chi_n=\sin((n+1)\theta)/\sin\theta$, the
-diagonal of $H$ is $n(n+2)+4$ and its two off-diagonals are $-2$.
-A trial vector through $n=27$ is rounded to integer coordinates
-up to normalization. Integer arithmetic includes the missing
-edge to $28$ in the squared residual. Its energy is below $2.91$
-and the residual norm is below $10^{-40}$. The second energy
-is at least three by the nonnegative potential and the first
-electric excitation. Spectral projection bounds the normalized
-vector error up to sign by $3\cdot10^{-39}$. This check of the
-preparation uses no estimate of the gap obtained from the table.
-Compute moments by
-$\chi_i\chi_j=\sum_{a=0}^{\min(i,j)}\chi_{i+j-2a}$.
-The likelihood of an output interval $I$ is
-\[
- a_I(\theta)=\sum_{n\ge0}(1023/1024)^{n(n+2)}
- \chi_n(\theta)\left[
-  \frac{\sin(n\phi)}{\pi n}-
-  \frac{\sin((n+2)\phi)}{\pi(n+2)}\right]_{\partial I},
-\]
-with the first term $\phi/\pi$ at $n=0$. The bracket is the
-integral of $\chi_n$ over the cell with Haar weight. The table
-is the Gram matrix of these likelihoods in the prepared law.
-
-For $n>256$ bound each kernel term by
-$(n+1)^2(1023/1024)^{n(n+2)}$. The first omitted term times
-three is below $10^{-22}$ and the successive ratio is below
-$2/3$. At scale $S=10^{38}$, flooring each power multiplication
-loses at most $n(n+2)/S$. Machin's formula with 40 terms in each
-arctangent and alternating remainders brackets $\pi$ to $1/S$.
-Reflect the sines to the first quadrant and use the polynomial
-through degree 53 with remainder at most $2^{55}/55!<1/S$.
-Including argument and rounding error bounds each sine error by
-$3/S$. The four endpoint terms, power error and final rounding
-therefore cost less than $10^6/S$ per retained coefficient.
-Multiply by $n+1$ and sum to bound the extra likelihood error
-by $10^{-25}$. The two likelihoods, preparation error and rounding
-of each joint frequency to a grid of $10^{-27}$ are covered by
-absolute radius $10^{-20}$ per entry. Clipping a negative center
-to zero preserves this bound.
-
-\paragraph{From the table alone.}
-Use the dimensionless trial gap $r\in(0,1)$ and delete the last
-row and column of
-\[
- D-W-r(D-pp^*).
-\]
-This fixes the additive constant of the test vector. With entry
-error $a=10^{-20}$ the matrix error in operator norm is at most
-$10m^2a$, by row summation and the outer product bound. For a
-lower bound subtract this amount from the diagonal, for an upper
-test add it. Clear denominators. At each positive Schur pivot round
-each quotient down to an integer and shift the remaining diagonal
-by $-m$ for the lower test and $+m$ for the upper. This covers
-the operator norm of all rounding errors at that step. Positive
-pivots throughout the lower test prove positivity by successive
-completion of squares. A nonpositive pivot in the upper test
-excludes strict positivity. The stored 128-bin table gives
+The table and its error budget are computed in
+\path{code/yang_mills/heat_table.py} in exact rational arithmetic.
+The prepared vacuum is a character expansion through $n=27$
+with energy below $2.91$ and residual norm below $10^{-40}$.
+The second energy is at least three, so the vector error is
+below $3\cdot10^{-39}$, and this check uses no estimate of the
+gap obtained from the table. The likelihood of an output
+interval is a character series truncated at $n=256$, with total
+truncation and rounding error below $10^{-25}$. Each joint
+frequency is covered by an absolute radius $10^{-20}$.
+Positivity of $D-W-r(D-pp^*)$, with the last row and column
+deleted to fix the additive constant, is decided by exact
+Schur pivots with rounding shifts that cover the entry and
+arithmetic errors. The stored 128-bin table gives
 \[
  \frac{587877}{67108864}\le \tau\widehat\gamma
- \le\frac{4703017}{536870912}.
+ \le\frac{4703017}{536870912},
 \]
-Here the bounded quantity is $\tau\widehat\gamma=1-\lambda_2$,
-where $\lambda_2$ is the second eigenvalue of the normalized
-table. The logarithm in $\tau$ is enclosed by the first thirteen
-terms of the positive series for $-2\log(1-1/1024)$ and the
-geometric tail. The physical intervals follow from
-\eqref{eq:heat-cell-gap} with the interval variance factor.
-
+where $\tau\widehat\gamma=1-\lambda_2$ and $\lambda_2$ is the
+second eigenvalue of the normalized table. The physical
+intervals follow from \eqref{eq:heat-cell-gap} with the
+interval variance factor.
 Two controls preserve the one-report frequencies. Copying the
 first noisy report gives $W=D$ and zero repair gap. Using two
 independent inputs gives $W=pp^*$ and $\tau\widehat\gamma=1$.
 Neither protocol obeys the required joint preparation.
-
-\subsection{A delayed colour reading held out of the input}
-\label{sec:record-heat-su3}
-
-On the $SU(3)$ square of Section~\ref{sec:colour-scaling} take
-$g=1/2$. In the reduced metric the electric coefficient is
-$\alpha=2g^2=1/2$. Use the centered real trace of the holonomy,
-normalized to variance one, and ask for the comparison at
-$h=1/4$. The predictor in \path{code/yang_mills/record_heat.py}
-receives the electric calibration and a list of equal-time
-character means. The list is computed separately from a trial
-vacuum through degree 24, averaged at the amplitude level with
-its conjugate representation, using integer character products.
-The reference computation in Section~\ref{sec:colour-scaling}
-uses the same Hamiltonian and a spectral enclosure.
-
-Here the intermediate report is projected onto characters through
-degree $p+q\le n$, in place of a partition with a proved error
-bound. Write $G$ for the covariance of the input characters,
-$S$ for the covariance after noise and $D$ for the diagonal matrix
-of $\exp(-s c_{pq})$ with $c_{pq}$ the Casimir. Omit the constant
-character. The input and output cross covariance is $G D$.
-The noisy covariance uses the character decomposition of each
-product, multiplying each mean by its own heat factor before
-centering. For $m$ repairs take $s=\alpha h/(2m)$. The generalized
-eigenvalues of
-\[
- \frac{m}{h}(S-D G D)v=\lambda S v
-\]
-are the rates on the retained output directions. Indeed the
-orthogonal predictor of a centered input with coefficient vector
-$u$ has output coefficients $S^{-1}D G u$. For an $S$-orthonormal
-basis of eigenvectors the $m$-step comparison is
-\[
- \frac{\sum_i |v_i^*D G u|^2(1-h\lambda_i/m)^{m-1}}{u^*G u}.
-\]
-The test vector adds the fundamental and conjugate characters.
-Some directions have very small variance. The calculation takes
-the matrix difference and reduces the metric to the identity
-using 55 decimal digits before the real symmetric eigensolve.
-
-\begin{center}
-\begin{tabular}{rrcc}
-\toprule
-Degree & Repairs & Lowest retained rate & Predicted reading\\
-\midrule
-10 & 4 & 3.137551 & 0.416966\\
-10 & 64 & 3.630403 & 0.400120\\
-10 & 1024 & 3.665692 & 0.399020\\
-10 & 262144 & 3.668056 & 0.398946\\
-\bottomrule
-\end{tabular}
-\end{center}
-
-The last reading lies inside the independent interval
-$[0.398407,0.399710]$. The rate differs from the independently
-enclosed physical gap by about $9.3\cdot10^{-6}$.
-Haar input gives $0.846482$. Keeping the input and halving the
-calibration gives $0.631491$ at degree six. These are numerical
-checks on one square. Truncating the output space can discard a
-slow direction, and a finite noise step can shift a retained rate.
-The displayed rates have no certified truncation error. The
-$SU(2)$ table above controls all directions for a different
-group and preparation.
-
-\subsection{What the two colour refinements imply for repair}
-\label{sec:heat-refinements}
-
-Let $\lambda(g,L)$ denote the full gauge-invariant gap of the
-dimensionless operator in \eqref{eq:colour-K}. Use
-$\tau\to0$ and $C\to1$ for the physical generators indicated below.
-
-\begin{corollary}[Vanishing rate in detector units]
-Under \eqref{eq:colour-window} both $n\lambda(g,L)$ and the
-corresponding finite table gap in detector units tend to zero.
-In particular for $n=\lfloor g^{-1/240}\rfloor$ and
-$L\ge8n^6$,
-\[
- \lambda(g,L)=o(g^{1/240})\qquad(g\downarrow0).
-\]
-\end{corollary}
-\begin{proof}
-Apply the physical spectral bound to the centered bounded
-magnetic comparisons of Section~\ref{sec:colour-cft} at a fixed
-Euclidean lag $h>0$ in detector units. The normalized correlation
-is at most $\exp[-hn\lambda(g,L)]$. Take the cutoff limit
-for each fixed compact test. Then take the aperture approximation
-and recover the centered square by difference quotients of the
-bounded Gaussian comparisons in the limiting mean-square norm.
-The limiting variance is nonzero. For every fixed radius $r>0$
-this gives
-\[
- \limsup n\lambda(g,L)
- \le \frac8h\log(1+h/(2r)).
-\]
-Let $r$ grow after taking the limsup. The table estimate
-$\widehat\gamma\le Cn\lambda(g,L)$ proves the other assertion.
-\end{proof}
-
-At fixed physical size on the distinct calibration of
-Proposition~\ref{prop:fixed-tune}, the generator is again
-$n(K-E_0)$ with $K$ in lattice units. This time the centered,
-time-smoothed vector of Theorem~\ref{thm:fixed-net} obeys
-$\liminf C_{v_n}(1)\ge3\delta/8$ and $\|v_n\|^2\le1/4$,
-where $v_n$ includes the time smearing.
-Indeed the estimate holds before extraction by the same spectral
-multiplier bound. Thus
-\[
- \limsup\widehat\gamma\ \le\
- \limsup n\lambda(g_n,L_n)\ \le\ \log(2/(3\delta))<30 .
-\]
-The same upper bound on the physical spectral edge holds on
-every extracted local theory by the surviving vector.
-This excludes sending all nonconstant modes to infinite
-physical energy along that calibration. It leaves the lower
-edge open. On a logarithmic trajectory with shrinking detector
-width $an$, the first corollary bounds the physical gap times
-$an$. It does not force a vanishing gap in fixed physical units.
-
-\paragraph{Scope.}
-The two constructions use the gauge vacuum and kinetic metric
-specified in the laboratory program. The form estimates hold at
-every finite box, including weak coupling. The limiting statement
-requires comparable records across refinements. The estimates
-do not show that spontaneous seam repair supplies the vacuum
-frequencies, that their limiting local comparisons obey the
-Yang--Mills axioms or that a common gap ceiling holds.
-In the conformal sector of Section~\ref{sec:colour-cft} the
-normalized comparisons at growing apertures preclude
-such a ceiling. A mass gap there would contradict the recorded
-scaling law.

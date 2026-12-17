@@ -40,9 +40,8 @@ $e^{-tL}=e^{-tA}e^{-tB}$ also for complex $t$, giving the
 constant $\langle v,w\rangle$. Equivalently, every
 positive power of $A+B$ applied to $w$ is the same power
 of $A$ applied to $w$, orthogonal to $v$. The finite
-power argument and the four-error inequality below are
-checked in \path{SeparatedRepair.lean} in the
-\path{conformal_path} directory.
+power argument is elementary. The rational form of the four-error
+inequality below is checked in \path{code/yang_mills/separated_repair.py}.
 \end{proof}
 
 For a sum of collar repairs $c_j(I-E_j)$ with orthogonal
@@ -108,32 +107,15 @@ line of \eqref{eq:repair-contrast}. The result is a lower
 bound on an operator commutator. It supplies no lower bound
 on the spectral gap.
 
-\paragraph{How exceptional can an exact commuting fit be?}
-For each sufficiently large fixed $n$, zeros of the actual
-$D_n(g)$ are isolated on $0<g<\infty$. Indeed $K(g)$ in
-\eqref{eq:colour-K} is $g^2$ times a fixed nonnegative
-kinetic operator plus $g^{-2}$ times a bounded smooth
-multiplication on this finite link product. Near any
-positive $g$ the resolvent on a contour surrounding the
-simple lowest eigenvalue is analytic by a Neumann series
-after factoring out $g^2$. Its contour projection gives
-a real analytic normalized ground vector locally by
-projecting the vector at the centre and normalizing for
-real $g$. The heat operator at a fixed positive time is
-analytic there as well. Expand in the bounded potential
-in time order. For complex $g$ close to the positive
-centre the kinetic heat operators are contractions since
-$\Re g^2>0$. The terms have a uniform exponential-series
-majorant and are holomorphic in matrix elements by integration
-over the time simplex. The detector is a bounded analytic
-multiplication locally in $g$, by the finite sum of smooth
-magnetic components proportional to $1/g$ in its exponent
-before squaring. Thus $D_n$ is real analytic. The endpoint
-bound excludes the identically zero case. Outside a
-countable set of fixed couplings the exact exclusion holds
-at every sufficiently large stage. This statement gives no
-uniform positive contrast at such fixed couplings, and a
-sequence of varying couplings requires its own estimate.
+\paragraph{How exceptional is an exact commuting fit?}
+For each sufficiently large fixed $n$, the contrast $D_n(g)$ is real
+analytic on $0<g<\infty$. The kinetic term of \eqref{eq:colour-K}
+scales as $g^2$ and the potential as $g^{-2}$, so the simple ground
+projection, the heat operator at a fixed positive time and the
+detector are analytic in $g$. The endpoint bound excludes the
+identically zero case. Outside a countable set of fixed couplings
+the exact exclusion therefore holds at every sufficiently large
+stage.
 
 \begin{theorem}[A continuum obstruction independent of the group]
 \label{thm:separated-continuum}
@@ -176,16 +158,10 @@ The obstruction concerns its simultaneous use as the
 physical evolution of the separated probes.
 
 \paragraph{A control that breaks the support condition.}
-For a finite check take three signs $x,y,z$ with probability
-$(1+rxy)/8$, $|r|<1$. Each repair resamples one sign
-conditionally at rate one. Use $v=x/2$ and the two comparison
-vectors $y/2,z/2$. The repair of $x$ alone has generator $B$,
-and those of $y,z$ sum to $A$. On $x+y$ and $x-y$ the
-total rates are $1-r$ and $1+r$. Indeed $x$ is replaced
-in conditional mean by $ry$, and $y$ by $rx$. On the
-centred product $xy-r$ the rate is two. The independent
-third sign adds one on its odd sector. The gap is
-$1-|r|$, and the two readings are
+Take three signs $x,y,z$ with probability $(1+rxy)/8$, $|r|<1$,
+each resampled conditionally at rate one, with $v=x/2$ and comparison
+vectors $y/2,z/2$. The repair of $x$ alone has generator $B$ and those
+of $y,z$ sum to $A$. The gap is $1-|r|$, and the two readings are
 \[
  R_1(t)=\tfrac18[(1+r)e^{-(1-r)t}-(1-r)e^{-(1+r)t}],
  \qquad R_2(t)=0 .

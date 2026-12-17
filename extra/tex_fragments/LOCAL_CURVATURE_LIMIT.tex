@@ -1,587 +1,65 @@
-\section{Local curvature fields from the readings of one observer}
+\subsection{Local curvature fields for every compact simple group}
 \label{sec:local-curvature-limit}
 
-The aperture in Section~\ref{sec:colour-scaling} extends over
-many cells before the colour average. Here each insertion uses
-only a fixed finite neighbourhood of its location. The receiver
-divides by measured one-point readings and combines the results.
-We prove convergence to local fields, including all invariant
-Wick products of field strengths and their derivatives. Time
-smearing alone suffices at a fixed spatial location. The full
-family on one observer's history determines the joint spacetime
-comparisons. These statements concern the conformal limit.
-The scales on which they apply to the changing-signal family
-are given below.
-
-\subsection{The group, scale and local operations}
-
-Let $G$ be any compact connected simple Lie group with a chosen
-faithful finite-dimensional unitary representation. Use its
-matrices for the links. In the induced metric choose Hermitian
-generators with $\operatorname{tr}(t^a t^b)=\delta_{ab}/2$,
-and write $d=\dim G$. Retain every link representation in the
-Hilbert space. Take
-\[
- K=\tfrac12\sum_{e,a}(p_e^a)^2+
-        g^{-2}\sum_p\|U_p-I\|_{\rm HS}^2,\qquad
- p_e^a=-ig\partial_e^a,\qquad
- b_p^a=(2/g)\operatorname{Im}\operatorname{tr}(t^a U_p).
-\]
-For the fundamental $SU(3)$ case this is exactly
-\eqref{eq:colour-K}. Use the positive normalized ground
-function on a periodic cube of side $L$ links. The representation
-selects the face potential and the electric normalization.
-Nothing in the argument selects $G$ from ordinary seam repair.
-
-Write $N$ for the number of spacings in one unit of the
-comparison chart. Positions are rounded to the nearest site.
-A time difference $t$ in this chart corresponds to $Nt$ for $K$,
-using the clock calibration of Section~\ref{sec:colour-labels}.
-Let
+The aperture in Section~\ref{sec:colour-scaling} extends over many
+cells before the colour average. Here each insertion uses only a
+fixed finite neighbourhood of its location, and the group is any
+compact connected simple Lie group $G$ with a faithful unitary
+representation, $d=\dim G$. The Hamiltonian is \eqref{eq:colour-K}
+with $d$ colour components, which for $SU(3)$ is exactly that
+equation. Write $N$ for the number of spacings in one unit of the
+comparison chart, so that a time difference $t$ corresponds to $Nt$
+for $K$ in the calibration of Section~\ref{sec:observer-clock}, and
+take
 \begin{equation}\label{eq:local-scale}
  M=\left\lfloor\min(g^{-1/40},L/8)\right\rfloor,\qquad
  N\to\infty,\qquad N^k/M\to0\quad\text{for every fixed }k>0 .
 \end{equation}
-This is a sufficient condition for a single sequence working
-for all finite orders. No limit of a physical coupling is
-inferred from it.
-
-A slot $z$ at a site specifies a magnetic component $B$ or
-electric momentum $P$ of Section~\ref{sec:colour-labels}, an
-adjoint colour vector and a spatial multi-index $\beta$.
-Take ordinary forward differences of order $\beta$ of that
-component, transporting the finitely many terms to the site
-before adding. Use unscaled differences here and put the
-powers of $N$ in the output. Use the symmetrization for momentum as before. A fixed
-slot has fixed length paths in lattice units. Its intended
-continuum field is $F_z$, the indicated derivative of $B$ or
-$P$ with the indicated colour vector. Our physical electric
-field is $-P$. Put $w(z)=2+|\beta|$.
-
-For a sum $v$ of slots write
-\[
- O(v)=\int_G e^{i Z(\operatorname{Ad}_r v)}\,dr,\qquad
- D(v)=\frac{O(v)}{\langle O(v)\rangle}.
-\]
-The denominator is the individual vacuum mean of this same
-operation. It is bounded away from zero for any fixed finite
-choice of slots at large stages, as proved below. Set
-$D(0)=I$. For a nonempty list of $k$ slots at the site,
-use the linear combination of ordered readings obtained by
-placing
+A slot $z$ at a site specifies a magnetic or electric component, an
+adjoint colour vector and a spatial multi-index $\beta$, read by
+forward differences transported to the site. Its continuum field
+$F_z$ is the indicated derivative of $B$ or $P$, of dimension
+$w(z)=2+|\beta|$. For a sum $v$ of slots put
+$O(v)=\int_G e^{iZ(\operatorname{Ad}_r v)}\,dr$ and
+$D(v)=O(v)/\langle O(v)\rangle$, dividing by the measured one-point
+mean. For $k$ slots at one site the observer places
 \begin{equation}\label{eq:local-difference}
  \mathcal X_N(z_1,\ldots,z_k)=
  N^{\sum_j w(z_j)} i^{-k}
  \sum_{S\subseteq\{1,\ldots,k\}}(-1)^{k-|S|}
-             D\left(\sum_{j\in S}z_j\right)
+             D\Big(\sum_{j\in S}z_j\Big)
 \end{equation}
 at that insertion. This is a signed postprocessing of bounded
-interference comparisons, with a separate rotation at every
-insertion. A coefficient such as $N^4$ is an amplification of
-errors as well as of the signal. For one word of total weight
-$W$ and fixed labels, uniform absolute errors $\epsilon$ on the
-unscaled entries and one-point means propagate as
-$O(N^W\epsilon)$ once the denominators are bounded below.
-The same statement uses integrated absolute errors for smeared
-entries. Imaginary parts and adjoints use the two specified
-orders of the experiment.
+interference comparisons. The factor $N^{\sum w}$ amplifies errors
+as well as the signal: uniform errors $\epsilon$ on the entries
+propagate as $O(N^{W}\epsilon)$ for a word of total weight $W$.
 
 \begin{theorem}[Local invariant Wick fields]
 \label{thm:local-wick}
-Under \eqref{eq:local-scale}, all finite ordered vacuum words
-of \eqref{eq:local-difference} and their adjoints converge to
-those of
-\begin{equation}\label{eq:local-wick}
-             \int_G :\!F_{\operatorname{Ad}_r z_1}
-                   \cdots F_{\operatorname{Ad}_r z_k}\!:\,dr
-\end{equation}
-in $d$ independent free Maxwell fields. The colons denote Wick
-ordering in the limiting vacuum. The convergence holds at
-strictly positive successive Euclidean delays and as distributions
-of the individual real times with smooth compact tests, even at
-fixed, possibly identical, spatial locations. It also holds with
-smooth compact spacetime smearing. The operations span the
-invariant Wick polynomials of the field strengths and their
-spacetime derivatives. In particular the square of a single
-magnetic component summed over colour is obtained at one
-plaquette without an extended choice of transport paths.
+Under \eqref{eq:local-scale}, all finite ordered vacuum words of
+\eqref{eq:local-difference} and their adjoints converge to those of
+$\int_G :\!F_{\operatorname{Ad}_r z_1}\cdots
+F_{\operatorname{Ad}_r z_k}\!:\,dr$
+in $d$ independent free Maxwell fields, with Wick ordering in the
+limiting vacuum. The convergence holds at strictly positive
+successive Euclidean delays and as distributions of the individual
+real times with smooth compact tests, even at fixed, possibly
+identical, spatial locations. The operations span the invariant
+Wick polynomials of the field strengths and their spacetime
+derivatives.
 \end{theorem}
-
-\begin{proof}
-We separate the approximation of the bounded comparisons, the
-effect of dividing by their means and the distributional limit.
-
-\paragraph{Uniform accuracy for microscopic labels.}
-The comparison calculation of Section~\ref{sec:colour-scaling}
-applies before taking its continuum Riemann sum. We spell out
-the changes for the group and length scales here. In exponential
-coordinates the leading face term is
-$i(DX)^a t^a$, of squared matrix norm $|DX|^2/2$.
-Orthogonal projection on the Hermitian generators gives
-$\sum_a(b_p^a)^2\le2\|U_p-I\|_{\rm HS}^2/g^2$.
-Differentiating the potential in a scaled link direction gives
-the corresponding signed transported $b_p^a$ since
-$\operatorname{Re}\operatorname{tr}(it^a)=0$.
-All commutator bounds use the fixed representation norms,
-fixed structure constants, the product rule and orthogonal
-adjoint rotations. The representation is isometric for the chosen
-Lie algebra metric, and the inverse chart and Haar density have
-bounded derivatives on a sufficiently small closed ball.
-Thus the trial estimate \eqref{eq:colour-trial} has $d$ in
-place of eight. The positive free frequencies, with two
-transverse directions per colour, have the same multiplicities
-per colour. In particular the volume cancellation in
-Lemma~\ref{lem:colour-defect} holds with this $d$.
-No fundamental-representation completeness identity is needed
-in these estimates.
-
-For each word restrict the real time arguments to $|t_j|\le N$.
-The total lattice time is $O(N^2)$. Use a propagation box of
-radius $R=\lfloor M^{1/8}\rfloor$ in the support argument after
-\eqref{eq:colour-product}. All starting labels lie well inside
-it for positions in a fixed compact set. The labels have bounded
-$\ell^2$ norm. Escape errors are bounded by a polynomial in $M$
-times $e^{-cR}$ since $N^2=o(R)$ and escape needs at least
-a constant times $R$ matrix factors. The evolved cut labels have
-$\ell^1$ norm $O(R^{3/2})$. Keep the auxiliary periodic curl
-on the larger $M$ cube. Lemma~\ref{lem:colour-energy} uses
-only intervals of total length $O(M)$, and moving the bases,
-changing paths and combining pulses costs $O(gM^{25})$.
-The averaged error in \eqref{eq:colour-avg} is at most
-\[
- C R^{3/2}(\sqrt g+M^{-1}+gM^{24})^{1/2}
-                        =O(M^{-5/16}).
-\]
-The estimate on the final characteristic function uses
-$\|S z_b\|_1=O(M^{3/2})$ here. This proves, for every fixed
-word of bounded operations, an error $O(M^{-5/16})$ against
-the Gaussian Weyl formula on the auxiliary $M$ torus.
-The estimate is uniform in all the independent rotations.
-In particular it tends to zero faster than every inverse
-power of $N$.
-
-The same conclusion holds at fixed positive Euclidean delays.
-For each increment $h>0$ choose a Schwartz function of energy
-equal to $e^{-hE}$ on $E\ge0$, by smoothly cutting off its
-continuation below $-1$. Fourier inversion implements the
-transfer by real-time shifts of the ordered word, separately
-for each successive increment, in both positive-energy
-representations. Outside $|t_j|\le N$ the integrated tail is
-smaller than every inverse power, by the uniform bounds on
-the unscaled operations. This step avoids multiplying a slowly
-decaying time tail by the field normalization.
-
-\paragraph{Removing contractions at a single insertion.}
-On the Gaussian torus the mean of each pulse is
-$\exp[-(v,|J_M|v)/4]$. It is independent of the rotation
-and uniformly positive for each fixed label. The one-point
-comparison therefore proves the claimed lower bound on the
-measured denominators. Replacing these by their Gaussian
-values in a word costs less than every inverse power of $N$.
-For fixed rotations the normalized Gaussian word is exactly
-\[
-              \exp\left[-\sum_{a<b} C_{ab}\right],
- \qquad C_{ab}=\langle Z(v_a,t_a)Z(v_b,t_b)\rangle_{\rm free}.
-\]
-Here the labels include their rotations. There are no
-contractions within a vertex. For the real time difference
-$t_a-t_b$ replace each successive difference by
-$u_j-i h_j$, $h_j>0$. Then the cross contraction is
-\[
- C_{ab}=\tfrac12\big(v_a,
-  e^{-N\sum_{a\le j<b}(h_j+i u_j)|J_M|}
-       (|J_M|+iJ_M)v_b\big)
-\]
-in the complexified label space. This uses $J_M(|J_M|+iJ_M)
-=-i|J_M|(|J_M|+iJ_M)$ and the ordering convention in
-\eqref{eq:colour-weyl}. It is bilinear on real input labels.
-
-For one slot $z$ against one slot $z'$ write $q=w(z)+w(z')$.
-With $h=\min(1,h_1,\ldots,h_{l-1})$ for $l$ insertions, one has
-\begin{equation}\label{eq:local-cross}
- |C(z,z')|\le C\min\{1,(Nh)^{-q}\}.
-\end{equation}
-Indeed the multiplier of each forward difference contains a
-factor $e^{ik_i}-1$, and the field covariance has norm at most
-$\omega(k)$. A sum with measure $M^{-3}$ of
-$C\omega^{1+|\beta|+|\beta'|}e^{-Nh\omega}$ gives the bound.
-For $Nh\ge1$ group momenta in shells of width $(Nh)^{-1}$,
-using $\omega(k)\ge c|k|$ in the momentum cube and
-$M\ge N$. The shell counts divided by $M^3$ are bounded by
-$C(j+1)^3(Nh)^{-3}$ and the exponential decays geometrically
-in the shell index $j$. For $Nh<1$ use the bounded symbol.
-For fixed positive imaginary separations the rescaled contraction
-$N^q C(z,z')$ converges by Riemann sums at $\xi=Nk$ to the
-ordered Maxwell contraction of the corresponding fields and
-derivatives. The factors of $N$ on the differences give the
-spatial derivatives of the location labels. The transverse
-symbol and the electric sign are those of
-Section~\ref{sec:colour-cft}. The exponential bounds the tails
-uniformly on compact sets of real positions and times.
-
-\paragraph{The surviving terms.}
-Expand the normalized exponential in individual cross
-contractions, with slots distinguished even if their labels
-coincide. The alternating sums in \eqref{eq:local-difference}
-kill exactly the monomials missing at least one slot, by
-inclusion and exclusion. Each remaining monomial has total
-edge weight at least $W$, the sum of all slot weights in the
-word. Equality holds precisely for pairings with one edge
-at every slot. Edges within one insertion are absent. Each
-pair contributes a minus sign, cancelled by the corresponding
-two powers of $i^{-1}$. The exponential factorial cancels the
-permutations of the edges. Thus the surviving limits are
-exactly the Wick contractions of \eqref{eq:local-wick}.
-Taking an adjoint reverses the sign of each involved input
-label and conjugates the powers of $i$, giving the same
-field for real slots.
-
-To control the whole series at once, when $Nh\ge1$ pull out
-$(Nh)^{-W}$ using \eqref{eq:local-cross}. The absolute
-remaining series is bounded by the exponential of a constant
-depending only on the finite slots. At fixed positive delays
-terms of larger weight vanish after the rescaling. When
-$Nh<1$, the unscaled series is bounded, and $N^W\le h^{-W}$.
-Thus throughout the lower half-planes the rescaled Gaussian
-word is bounded by $C h^{-W}$. This bound applies also after
-the compact rotation integrals. A one-insertion nonempty
-difference has zero mean directly.
-
-\paragraph{Real times, including a single spatial position.}
-For completeness take the same imaginary part $-iy$ on every
-successive difference, and integrate away the common time
-origin. For a compact smooth test $\phi$ of the differences
-write $I_N(y)$ for the integral of the rescaled Gaussian word
-against $\phi$. Differentiating $j$ times in $y$ transfers
-$j$ derivatives to the test by holomorphy and integration by
-parts. Thus $|I_N^{(j)}(y)|\le C_{\phi,j} y^{-W}$ on
-$0<y\le1$, with the same bound after compact spatial smearing.
-Taylor's formula from one down to zero with integral remainder
-of order $J>W$ uses the integrable majorant
-$C y^{J-1-W}$. For finite $N$ the Gaussian expressions extend
-to $y=0$. At each $y>0$ the integrals and their differentiated
-versions converge by the preceding estimates. Dominated
-convergence in this Taylor formula gives the distributional
-boundary limit and identifies it with the real-time Wick
-word. The microscopic error on the real test support tends
-to zero even after multiplication by $N^W$.
-No value of an unsmeared square at coincident real times has
-been inferred.
-
-Finally, pure colour tensors span every tensor power and
-averaging projects onto its invariant part. The free Maxwell
-equations express time derivatives by spatial ones. The
-available components and differences therefore give all
-the stated invariant Wick fields, with the linear identities
-of the Maxwell equations understood.
+\begin{proof}[Proof outline]
+The trial, commutator and oscillator estimates in the proof of
+Theorem~\ref{thm:colour-scaling} hold for $G$ with $d$ colour
+components, uniformly for labels of fixed length in lattice units
+under \eqref{eq:local-scale}. Each bounded comparison $D(v)$
+therefore converges to the averaged Weyl functional of $d$ free
+fields, and its one-point mean stays bounded away from zero. The
+signed sum \eqref{eq:local-difference} with the factor
+$N^{\sum_j w(z_j)}$ is a finite difference of these characteristic
+functions. The terms with contractions at a single insertion cancel
+in the inclusion and exclusion, which leaves the Wick-ordered
+product of Theorem~\ref{thm:local-wick}. Real times enter as distributions
+against smooth compact tests through the Cauchy integral, which
+also covers identical spatial positions.
 \end{proof}
-
-The order condition has a finite version. For a fixed list of
-total weight $W$ it suffices that $N^2=o(M^{1/8})$ and
-$N^W=o(M^{5/16})$ in the proof. In particular on the very
-trajectory of Proposition~\ref{prop:fixed-tune}, with $n$
-links per unit of the fixed physical chart, $M$ is bounded
-below by a positive constant times $n^{1/80}$ for large $n$.
-One may take $N=\lfloor\log n\rfloor$ for all orders or
-$N=\lfloor n^{1/3000}\rfloor$ for a pair of squares of total
-weight eight. On $g^2=1/\log n$ and $L=8n^6$, one may take
-$N=\lfloor\log\log n\rfloor$ for all orders. In both examples
-the physical length $N/n$ tends to zero. The former result
-uses the same link Hamiltonians and vacua as the separated
-signal. It does not change the detector width in that signal
-or assert that a gap in fixed physical units vanishes.
-
-\subsection{What one history determines}
-
-The local fields in \eqref{eq:local-wick} constitute a
-nontrivial conformal Wightman theory. In the free Maxwell
-Fock space each field strength transforms with dimension
-two. Its derivatives and normal products transform by the
-chain rule and vacuum Wick subtraction, because the vacuum
-contractions transform with the two external tests.
-The diagonal adjoint action commutes with these transformations.
-The sum of the Maxwell stress tensors is among the invariant
-fields. The Wick distributions are tempered, have forward
-spectrum, and commute at spacelike separation by the free
-commutator. Positivity follows in Fock space. We give the
-cyclicity argument explicitly since the receiver uses a much
-smaller domain than general spacetime tests. For background
-on restriction of fields to a timelike curve see~\cite{keylCurve}.
-
-\begin{theorem}[Spatial derivatives on an open segment of one history]
-\label{thm:local-line}
-Take all the fields of Theorem~\ref{thm:local-wick} at one
-spatial location with arbitrary smooth time smearings in any
-nonempty open interval. Their single applications to the
-vacuum, together with the vacuum, span a dense subspace of the
-invariant Maxwell Fock space. All the ordered line comparisons
-on that interval determine the ordered spacetime distributions
-of this family. The determination of distributions uses only
-temperedness, translation invariance, forward spectrum and
-access to the spatial derivatives of the insertions.
-\end{theorem}
-\begin{proof}
-First consider particle number $k>0$. A Wick product of $k$
-linear slots acting on the vacuum creates just $k$ particles.
-The one-particle factors in momentum space are the two
-transverse polarization amplitudes of the chosen component,
-times a factor proportional to $|p|^{1/2}$ in Lebesgue
-normalization. Spatial derivatives multiply by powers of
-the individual momentum coordinates with the appropriate
-Fourier signs. At a fixed spatial point a common temporal
-smearing multiplies the product by the Fourier transform
-of the test at $E=\sum_j |p_j|$. These vectors have finite
-norm by rapid decay. We set the spatial origin at the receiver.
-
-Suppose an invariant symmetric $k$-particle vector is
-orthogonal to all of them. In pairing against this vector
-we can omit both symmetrization and colour averaging.
-Fix the components and colours. The pairing in time for
-any polynomial in the individual momentum coordinates is
-a tempered distribution with one-sided spectrum. It vanishes
-on the interval, hence everywhere. To see the uniqueness,
-convolve with a smooth approximate identity of sufficiently
-small compact support. The result is a continuous boundary
-value, analytic on the appropriate half-plane by the spectral
-support and rapid decay of the Fourier multiplier. It vanishes
-on a smaller interval. Reflection through zero there and
-analytic uniqueness give zero everywhere. Remove the convolution.
-
-We can therefore use any smooth compact cutoff in total energy
-instead of the Fourier transform of a time test. With this cutoff
-the individual momenta are bounded. All polynomial moments of
-the pairing measure vanish. The measure is finite by
-Cauchy--Schwarz and compact momentum support, so polynomial
-density implies it is zero. Exhaust the energies and vary
-the components. For each nonzero momentum the electric
-components span the transverse polarizations. Thus the
-orthogonal vector vanishes almost everywhere. Taking all
-particle numbers proves density. In particular, degree one
-has no invariant colour vector for a simple Lie algebra.
-
-For the second assertion use successive spacetime differences
-in a word of length $l$. Its joint Fourier distribution has
-support on a product of forward cones, one for each of the
-$l-1$ successive momenta, by inserting the translation
-representation between operations. With time frequency
-variables $E_j$ the support condition gives $|p_j|\le E_j$.
-Pairing against a Schwartz function of the $E_j$ times a
-polynomial in all $p_j$ is well defined. Insert smooth cutoffs
-equal to one near that support and zero for
-$|p_j|>2(1+|E_j|)$ to obtain a Schwartz test in all variables.
-This also justifies the restriction to a line by spatial
-mollification, with derivatives of every finite order.
-
-These polynomial tests give exactly spatial derivatives of the
-individual insertions on the line, using the invertible change
-to successive differences and the common translation symmetry.
-The product rule supplies the derivatives of Wick products
-from the slot list. Differences of times in the interval
-contain an open rectangle around zero. The one-variable
-uniqueness argument with the other variables tested in the
-rectangle extends the line data one difference at a time
-to all real times. After a compact smooth cutoff in the $E_j$,
-the full distribution has compact support. Its spatial Fourier
-transform paired with any remaining time-frequency test is
-entire in all spatial differences, with every Taylor coefficient
-determined by the line data. Remove the cutoffs. This proves
-uniqueness of the spacetime distributions.
-\end{proof}
-
-The density statement concerns vectors prepared by this family.
-It does not equate the algebra of an arbitrarily short interval
-with the algebra of all spacetime. Nor is continuation at fixed
-finite precision uniform. A receiver allowed only the
-undifferentiated trace of one square need not be cyclic.
-
-For each $d$ the conformal comparison can also be made on the
-prepared regular seam of Section~\ref{sec:colour-sky}. Use $d$
-disjoint sets of temporal windows, two polarizations per
-bearing, and the stated colour projection. To obtain local
-fields first use smooth spatial mollifiers, with derivatives
-on their location labels. At this fixed resolution take mixed
-differences in the pulse strengths of the mean-normalized
-Weyls at zero. The Gaussian exponential in the proof of
-Theorem~\ref{thm:local-wick} gives precisely the Wick products.
-The derivatives here can be taken after the bounded comparison
-limit, with their existence given by that exponential.
-Then shrink the mollifiers with smooth time tests. The same
-positive-imaginary-time bound \eqref{eq:local-cross}, with
-the continuum power $C h^{-q}$ and no lattice factor, holds
-uniformly since a unit-mass nonnegative mollifier has Fourier
-modulus at most one. The real-time boundary argument therefore
-applies. All ordered inner products agree with those from
-the compact links. This extends the isometry in
-Section~\ref{sec:colour-sky} to the local field vectors.
-
-Thus observers 1 and 10 can reconstruct the same predictions
-from their separate ordered histories on the stated tests,
-after matching the origin, unit, spatial axes, test tensors
-and the correspondence between their calibrated intervals.
-They can transform the tensors between inertial frames by
-Maxwell covariance. Section~\ref{sec:colour-clock} gives a
-modular calibration on this conformal domain. Different written
-ticks may subtend different translation intervals. The clock
-identification for the finite link preparation, the directional
-channels on the seam and the preparation of the required
-window families are hypotheses of the comparison. Neither
-an absolute colour frame nor simultaneous writes at different
-observers are required.
-
-\subsection{One prediction withheld from the home laboratory}
-
-Choose $B_3$ from the $12$ face. For a unit adjoint label $z$
-in this component with no derivatives put
-\[
- X=\sum_{a=1}^d :\!B_{3,a}^2\!: .
-\]
-The two slots $(z,z)$ give $X/d$ since the average rank-one
-projector commutes with the adjoint action and the Lie algebra
-is simple. One can also measure $-2d N^4(\operatorname{Re}
-D(z)-I)$ by using $(z,-z)$ and changing the sign to obtain
-$X$. Its finite inputs are one local operation, its adjoint
-and the vacuum normalization. No common path to the other
-receiver occurs in this reading.
-
-For Euclidean delay $h>0$ the covariance is
-\begin{equation}\label{eq:local-square}
- C(h,x)=\frac{2d}{\pi^4}
-  \left(\frac{h^2+x_3^2-x_1^2-x_2^2}{(h^2+|x|^2)^3}\right)^2 .
-\end{equation}
-This follows by the magnetic contraction in
-Proposition~\ref{prop:fixed-tune} and the two cross pairings.
-The state vector notation $v=e^{-hH/2}X(0)\Omega/\sqrt{C(h,0)}$
-means the exponentially damped creation amplitude in the
-proof above. It has unit norm. The unregularized point vector
-itself is not used. In particular
-\[
- \|Hv\|^2=72/h^2,\qquad
- \sum_i\|P_i v\|^2=40/h^2 .
-\]
-These numbers come from two delay derivatives and minus
-the spatial Laplacian of $C$ at $x=0$, divided by $C(h,0)$.
-For a control change the spatial calibration in the test family
-from $x$ to $2x$ with the clock held fixed. Every reading of
-the undifferentiated field on the central line is identical.
-The second number changes to $160/h^2$, violating the
-forward cone test even at zero mass. Directional readings
-distinguish these alternatives.
-
-In fact the sharp speed in the spectral inequality can be
-recovered on this domain. In the units of \eqref{eq:local-square}
-let $c$ be any constant with $E\ge c|p|$. For every integer
-$j\ge1$ the home measurements require
-\[
- c^{2j}\le
- \frac{\|H^j v\|^2}{\|P_3^j v\|^2}
- =\frac{\binom{2j+7}{7}}{\binom{j+3}{3}} .
-\]
-Differentiate $h^{-8}$ in delay and $(1+y^2)^{-4}$ in
-$y=x_3/h$ to obtain the two moments. The common factor is
-$(2j)!\,h^{-2j}$. The quotient grows only polynomially, so
-its $2j$th root tends to one. The forward spectrum of the
-Maxwell fields attains this bound in the sense that $c=1$
-works for all the readings. Thus even this single component
-with its derivatives excludes any larger coefficient at a
-finite order. For instance the upper bound from $j=32$
-is below $1.211$. In independent local units the ratio of
-the temporal and spatial derivative scales multiplies this
-answer. This determines their relative calibration on the
-conformal theory and does not determine an absolute length
-or supply the observer's writes.
-
-The home laboratory predicts the comparison at distance $h/2$
-along axis 3 by shifting its two copies by $\pm h/4$.
-Use only the Gram entries of
-$v_j=(ihP_3)^j v$ at that laboratory. Put
-\[
- v_\pm^{(K)}=\sum_{j=0}^{K-1}\frac{(\pm1/4)^j}{j!}v_j,\qquad
- r_K^2=4^{-2K}\frac{\|v_K\|^2}{(K!)^2}.
-\]
-The real-axis remainder of \eqref{eq:home-remainder} bounds
-the error of $\langle v_-^{(K)},v_+^{(K)}\rangle$ by
-$2r_K+r_K^2$. In the stated theory
-\[
- \|v_K\|^2=(2K)!\binom{K+3}{3},
-\]
-by the Taylor coefficients of $(1+y^2)^{-4}$ at zero.
-For $K=32$ the error is below $1.2\,10^{-8}$. If each
-normalized Gram entry has additional absolute uncertainty
-$\epsilon$, the inner product error increases by at most
-$e^{1/2}\epsilon$. Use an upper enclosure of $\|v_K\|^2$
-in the remainder. This comparison requires high derivative
-precision. It is an inference from the indicated entries,
-not a claim of that precision on an archived run.
-
-The held-out prediction is
-\[
- \frac{C(h,(h/2)\mathbf e_3)}{C(h,0)}=\frac{256}{625}.
-\]
-The changed spatial calibration gives $1/16$. The home
-calculation in \path{code/yang_mills/local_curvature.py}
-uses the derivative table and checks the separate value at
-the translated location. The algebra of the finite estimates
-is checked in \path{ObserverDerivatives.lean} in
-\path{conformal_path}. These are predictions on the conformal
-domain. The dilation argument of Section~\ref{sec:colour-cft}
-and the $h^{-2}$ energy moment above both exclude a positive
-translation gap in that theory on infinite flat space.
-
-\paragraph{A check using one prepared seam.}
-The calculation in \path{curvature_history.py} in the
-\path{conformal_path} directory uses the regular planar
-comparison of Section~\ref{sec:colour-sky} with eight families
-of temporal windows. At lag one write $k$ for the frequencies
-of the finite quadrature, $w_k$ for the filtered power
-including the factor $e^{-k}$ and the integration weight,
-$c_j$ for the magnetic angular coefficients and $u_j$ for
-the third direction cosine. With $J$ windows per family
-and window separation $D$, the finite frequency vectors are
-\[
- A_a(x)_k=\sqrt{w_k}\sum_{j=0}^{J-1}
-   c_j e^{-ikD(aJ+j)+ik u_j x},\qquad
- V(x)=\sqrt{2}\sum_{a=0}^7 A_a(x)\otimes A_a(x).
-\]
-The comparison is the inner product of $V(-1/4),V(1/4)$
-divided by $\|V(0)\|^2$. Wick contraction keeps the squares
-of the complex overlaps, including pairs of different
-families. The home calculation uses only $V^{(j)}(0)$
-through order 31, obtained by the frequency and angular
-factors of the home filters. The separate direct sum inserts
-the two phases before the frequency summation.
-
-Finite windows need not implement an exact spatial translation
-group. To bound the Taylor error on this grid, replace the
-norm of $V^{(K)}(0)$ in the remainder by the following upper
-bound uniform along both shifts:
-\[
- 8\sqrt2\sum_{i,j}|c_i c_j|
- \left[\sum_{k,l}w_k w_l
-       (k|u_i|+l|u_j|)^{2K}\right]^{1/2}.
-\]
-This follows by differentiating the finite tensor product
-and using the triangle inequality. If $r$ bounds each normalized
-vector error, the inner product error is bounded by
-$r(\|v_-^{(K)}\|+\|v_+^{(K)}\|+r)$ with the normalized
-finite Taylor vectors. The reported bounds concern truncation
-on the grid before roundoff. They do not bound the difference
-from the continuum.
-
-\begin{center}
-\begin{tabular}{rrrrrr}
-\toprule
-Spacing & $D$ & Windows & Home prediction & Direct & Taylor bound\\
-\midrule
-$1/64$ & 4 & 512 & 0.40127779 & 0.40127779 & $1.5\,10^{-7}$\\
-$1/128$ & 16 & 1152 & 0.40946973 & 0.40946973 & $7.5\,10^{-7}$\\
-$1/256$ & 20 & 2048 & 0.40958885 & 0.40958885 & $1.3\,10^{-6}$\\
-\bottomrule
-\end{tabular}
-\end{center}
-These are numerical evaluations with a frequency cut at 40.
-The imaginary residuals are below $10^{-12}$. The missing
-angular and temporal resolution, and the supplied preparation
-and filters, are distinct from the accuracy of predicting the
-withheld entry on each grid. The comparison concerns repeated
-observer measurements on the prepared chart. It uses no
-archived vacuum on an interacting three-dimensional box.

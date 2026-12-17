@@ -1,8 +1,8 @@
 \section{A gap for noncommuting repairs and a test at growing separation}
 \label{sec:conditional-repair}
 
-Observers 1 and 10 use their own written records to calibrate the
-electric coefficient $\alpha$ as in Section~\ref{sec:colour-labels}.
+Two observers, A and B, use their own written records to calibrate the
+electric coefficient $\alpha$ as in Section~\ref{sec:observer-clock}.
 They can ask two questions of the joint, equal-time readings of
 Section~\ref{sec:record-heat}. How fast would conditional replacement
 of one link at a time erase a perturbation? How far can the effect
@@ -11,12 +11,9 @@ transfer? Both answers depend on how changing one reading changes
 the conditional law of another. The two generators need not coincide.
 
 We prove a volume-independent result for the full interacting link
-Hamiltonian. On cubic $SU(3)$ boxes it extends the sufficient range
-of magnetic coefficients in Theorem~\ref{thm:ym-colour-bound} by
-a factor of 32. We then show that the same bound on the spatial
+Hamiltonian, with explicit constants on cubic $SU(3)$ boxes. We then show that the same bound on the spatial
 dependence of the conditional laws cannot persist on the calibration
-of Proposition~\ref{prop:fixed-tune}. Neither calculation identifies
-ordinary seam repair with conditional replacement.
+of Proposition~\ref{prop:fixed-tune}.
 
 \subsection{Two estimates from the same conditional readings}
 
@@ -90,7 +87,7 @@ is positive self-adjoint. Use $\mathcal R=N(I-P)$.
 \end{proof}
 
 The number $\gamma$ uses a unit replacement rate per link.
-The factor $\alpha c$ is needed to infer a gap in the receivers'
+The factor $\alpha c$ is needed to infer a gap in the observers'
 energy units. No timing of synthetic replacements enters a clock.
 
 \subsection{Bounds from the magnetic potential}
@@ -124,69 +121,23 @@ $\max_e\sum_f z^{\ell(e,f)}M_{ef}<r$.
 In particular if $2(d+r)<\kappa$, the physical gap is at
 least $\alpha(\kappa-2d-2r)$.
 \end{theorem}
-\begin{proof}
-Replace $W$ by $t W$, $0\le t\le1$. All bounds on its derivatives
-apply throughout. The positive ground function varies continuously
-in $C^2$ in each finite box. Indeed use the isolated simple
-eigenprojection locally in $t$ and bootstrap the ground equation
-in Sobolev norms by elliptic regularity. The minimum of each
-ground function is positive. All the maxima below are continuous
-and start at zero.
 
-Write $\mathcal D=\Delta+2\nabla u\cdot\nabla$, using the rough
-Laplacian and covariant drift on tensors. Put
-$D=\max_{e,X,U}|\nabla_e D_X u|$. Since the integral curves of $X$
-are geodesics, $D_X^2 u=H_{ee}(X,X)$, so $d_0\le D$.
-The flow of $X$ is isometric. Differentiating the ground equation
-$\Delta u+|\nabla u|^2=tW-E_0(t)/\alpha$ gives
-$\mathcal D v=t D_X W$ for $v=D_X u$.
-For the diagonal estimate apply the partial Bochner identity
-\[
- \tfrac12\mathcal D|\nabla_e v|^2
- =|\nabla\nabla_e v|^2+\kappa|\nabla_e v|^2+
- \left\langle\nabla_e v,\nabla_e\mathcal D v-
-    2\sum_j H_{ej}\nabla_j v\right\rangle .
-\]
-At a maximum attaining $D$ the left side is nonpositive.
-For $j\ne e$, $|\nabla_j v|\le M_{je}$. Dropping the square
-and dividing by $D$ if positive gives
-\[
- \kappa D\le A+2D^2+2\sum_{j\ne e}M_{ej}^2 .
-\]
-
-For $e\ne f$, differentiating the ground equation once on each
-link gives
-\[
- \mathcal D H_{ef}=t\nabla_e\nabla_f W+2\kappa H_{ef}
-                  -2\sum_j H_{ej} H_{jf}.
-\]
-Indeed each gradient commuted through its own Laplacian gives
-one Ricci term. The two gradients are on distinct factors, so
-the third derivatives from the squared gradient give the
-covariant drift without a mixed curvature term.
-Take an input and output unit pair attaining the positive
-maximum $M_{ef}$ of a matrix element. Extend both fields by
-parallel transport on radial geodesics from that point.
-Their first derivatives and traced second derivatives vanish
-there. The scalar maximum principle gives
-\[
- 2\kappa M_{ef}\le B_{ef}+4D M_{ef}+2(M^2)_{ef}.
-\]
-This also holds at zero. Multiplying by $z^{\ell(e,f)}$ bounds
-the last matrix product by the square of the matrix with entries
-$z^{\ell(i,j)}M_{ij}$, by the triangle inequality.
-Call its largest entry $S$ and its largest row sum $R$.
-Consequently
-\[
- \kappa D\le A+2D^2+2SR,\quad
- 2\kappa S\le B_*+4DS+2RS,\quad
- 2\kappa R\le B_\Sigma+4DR+2R^2.
-\]
-At the first contact of $(D,S,R)$ with any side of the box
-$[0,d]\times[0,s]\times[0,r]$, the corresponding strict
-inequality in \eqref{eq:conditional-box} is contradicted.
-This proves the bounds. Apply Theorem~\ref{thm:conditional-repair}.
+\begin{proof}[Proof outline]
+Replace $W$ by $tW$, $0\le t\le1$. In each finite box the positive
+ground function varies continuously in $C^2$, and the maxima $D$,
+$S$, $R$ of the three derivative bounds of $u$ in the conclusion
+start at zero. Write $\mathcal D=\Delta+2\nabla u\cdot\nabla$.
+Differentiating the ground equation
+$\Delta u+|\nabla u|^2=tW-E_0(t)/\alpha$ along the isometric flow of
+a unit field $X$ gives $\mathcal D(D_Xu)=tD_XW$. At a maximum of
+each bound, a partial Bochner identity and the maximum principle
+give the three inequalities of \eqref{eq:conditional-box} with
+$(D,S,R)$ in place of $(d,s,r)$ and $\ge$ in place of $<$.
+At the first contact of $(D,S,R)$ with a side of the box
+$[0,d]\times[0,s]\times[0,r]$ this is a contradiction. Apply
+Theorem~\ref{thm:conditional-repair}.
 \end{proof}
+
 
 For a fixed group and a fixed bound on the number and size of
 faces meeting a link, these conditions hold for sufficiently small
@@ -201,7 +152,7 @@ classical lattice Yang--Mills measure see~\cite{shenStrong}.
 
 \begin{corollary}[A cubic box at fixed spacing]
 \label{cor:conditional-colour}
-Use the normalization of Theorem~\ref{thm:ym-colour-bound}
+Use the Hamiltonian \eqref{eq:haar-H} with $G=SU(3)$ on a graph
 with simple squares, at most four per link and at most one per
 pair of distinct links. Take at least one square. For all
 $0\le b_p\le1/16$,
@@ -209,7 +160,8 @@ $0\le b_p\le1/16$,
  \gamma\ge25/57,\qquad
  \alpha/4\le\Delta_{\rm phys}\le24\alpha .
 \]
-For the centred real square reading in that theorem,
+For a square $p$ put $v=(W_p-\langle W_p\rangle)\Omega$ and
+$C(t)=\langle v,e^{-t(H-E_0)}v\rangle$. Then
 \[
  C(0)>1/36,\qquad
  e^{-24\alpha t}\le C(t)/C(0)\le e^{-\alpha t/4}
@@ -266,7 +218,7 @@ spectral measure and the lower gap give the two delayed bounds.
 \end{proof}
 For instance at delay $4/\alpha$, the Cauchy average of the
 ordered comparison divided by the equal-time variance is at most
-$e^{-1}$. Each receiver uses the real-time prescription following
+$e^{-1}$. Each observer uses the real-time prescription following
 Theorem~\ref{thm:one-lag}. They must agree on the ratio for the
 same prepared square with matching calibrated delays. This is a
 prediction with no delayed input. The graph, vacuum preparation,
@@ -293,41 +245,18 @@ circuit up to conjugation. Write $w(X)=\operatorname{Re}
 Thus the comparison in Corollary~\ref{cor:conditional-colour}
 includes noncommutation on invariant tests.
 \end{proposition}
-\begin{proof}
-The ground density depends only on the conjugacy class of $A$.
-Indeed the inactive private links have constant ground function,
-and gauge transformations on the remaining square reduce its
-invariant functions to class functions. Reversal of holonomy
-preserves the reduced Hamiltonian (the electric part is four
-times the group Casimir), so the density is inversion symmetric.
-Consequently the matrix mean of $A$ and of $A^{-1}$ is $mI$.
-The same law for $A$ holds conditional on all links except any
-one of its four links, by Haar invariance. The upper bound on $m$
-was proved in the corollary. For the lower bound test the ground
-energy in electric units against $1+\lambda w(A)$, with
-$\lambda=b/6$. The ground energy is at least $b(1-m)$ by
-electric positivity. Using $|w|\le1$ and the electric eigenvalue
-$16/3$ on $w(A)$ gives
-\[
- b m \ge
- \frac{2b\lambda-(b+16/3)\lambda^2}{18+\lambda^2}
- > b^2/108.
-\]
-
-The outside circuit is unchanged when $j$ is replaced. Averaging
-over $e$ keeps $B$ fixed. Averaging over $j$ writes
-$B=A^{-1}(AB)$ with outside circuit fixed, using the common
-base at one end of $j$ and cancelling the two occurrences of
-$j$ in the middle of the product. Thus
-\[
- P_j w(AB)=w(AB),\quad P_e w(AB)=m w(B),\quad P_j w(B)=m w(AB).
-\]
-Both $B$ and $AB$ have Haar law by an inactive private link.
-Use orthogonal projection by $P_j$ on $w(B)$ to obtain the
-norm formula. At $b=0$ this particular difference vanishes.
-For positive $b$ the measured mean of the active square predicts
-the order dependence of the conditional readings on the outside
-circuit without a measurement of an absolute colour.
+\begin{proof}[Proof outline]
+The ground density depends only on the conjugacy class of $A$ and
+is inversion symmetric, so the matrix means of $A$ and $A^{-1}$ are
+$mI$, also conditionally on all links but one of its four. The upper
+bound on $m$ is in Corollary~\ref{cor:conditional-colour}. For the
+lower bound, test the ground energy against $1+\lambda w(A)$ with
+$\lambda=b/6$, using electric positivity and the electric eigenvalue
+$16/3$ of $w(A)$. Averaging over $e$ keeps $B$ fixed, and averaging
+over $j$ writes $B=A^{-1}(AB)$ with the outside circuit fixed. Hence
+$P_jw(AB)=w(AB)$, $P_ew(AB)=mw(B)$ and $P_jw(B)=mw(AB)$, and $B$ and
+$AB$ have Haar law. Orthogonal projection of $w(B)$ by $P_j$ gives
+the norm formula.
 \end{proof}
 
 \subsection{What the separated signal forces under refinement}
@@ -402,35 +331,18 @@ The same bound applies to their equal-time covariance and to
 the change between any two Euclidean delays. It is independent
 of the positive value of $\alpha$.
 \end{corollary}
-\begin{proof}
-Here $T\succeq\alpha\theta I$ on \emph{all} one-forms, with
-$\theta=1/4$. Indeed the weighted Bochner formula gives the
-nonnegative covariant gradient form plus
-$\alpha(\kappa I-2\nabla^2 u)$, bounded below by the row
-estimate. Put $q_e$ equal to distance from the first support
-capped at $l$, $z=26/25$, and $p_e=z^{q_e}$. Use the same
-double commutator computation with $\chi=p-1$. Its initial
-weighted gradient vanishes. This time bound the quadratic
-form of the double commutator in terms of $pY$ using
-\[
- \frac{(p_e-p_f)^2}{p_ep_f}
- =z^{q_e-q_f}+z^{q_f-q_e}-2\le z^{\ell(e,f)} .
-\]
-The weighted row bound $r=4/25$ of the cubic calculation gives
-\[
- \frac{d}{dt}\|(p-1)Y\|_2^2
- \le -2\alpha\theta\|(p-1)Y\|_2^2+2\alpha r\|pY\|_2^2.
-\]
-Integrate in time, dropping the terminal square. In the norm
-over time and configurations this gives
-$\|(p-1)Y\|\le\sqrt{r/\theta}\|pY\|=(4/5)\|pY\|$.
-Consequently $\|pY\|\le5\|Y\|$. For the second support the
-same reasoning gives $\|z^l p^{-1}Z\|\le5\|Z\|$.
-Insert these reciprocal weights in the formula for $F'$.
-Cauchy--Schwarz in time, the change of variable $t/2$ and the
-two energy integrals give the claimed factor 25.
-At infinite delay the transfer projects onto constants.
+
+\begin{proof}[Proof outline]
+Here $T\succeq\alpha\theta I$ on all one-forms with $\theta=1/4$,
+by the weighted Bochner formula and the row estimate. Let $q_e$ be
+the distance from the first support capped at $l$, $z=26/25$ and
+$p_e=z^{q_e}$. The double commutator computation in the proof of
+Theorem~\ref{thm:conditional-spread}, with $\chi=p-1$, shows that
+the weighted gradient of $e^{-tK}v$ decays exponentially at a rate
+proportional to $\alpha$. Integrating $|F'|$ over $t$ removes the
+factor $\alpha$ and gives $25(25/26)^l$.
 \end{proof}
+
 
 Thus even allowing the clock conversion to vary with the cutoff,
 this entire range of couplings fails a necessary test of a
@@ -481,23 +393,15 @@ It does not imply long-range dependence on its own.
 
 Since $\alpha_n$ is bounded on this tuning, a uniform bound on
 the weighted row sums of Theorem~\ref{thm:conditional-bootstrap}
-with any fixed $z>1$ would contradict the result. Indeed
-$\sup_{j\ge1} j^2 z^{-j}<\infty$. Even a uniform unweighted
-row sum could work here only with sufficient weight at increasing
-distances. Thus applying the small-interaction calculation at
-every cutoff with its constants unchanged cannot prove a physical
-gap for this calibration. In the normalization of
-\eqref{eq:colour-K}, the actual coefficient $12/g_n^4$ also
-leaves the proved interval. The separated signal forces a change
-in the conditional comparisons themselves, independently of that
-parameter observation. A positive gap is compatible with this
-necessary growth condition. Its proof on a nontrivial relativistic
-limit remains open.
+with any fixed $z>1$ would contradict the result, because
+$\sup_{j\ge1} j^2 z^{-j}<\infty$. The small-interaction calculation
+with its constants unchanged at every cutoff therefore gives no
+physical gap for this calibration. The separated signal forces a
+change in the conditional comparisons themselves. A positive gap is
+compatible with this necessary growth condition.
 
-The algebraic bounds and the four-reading error are checked in
-\path{ConditionalRepair.lean} in \path{conformal_path}. The
-rational margins and controls are in
-\path{code/yang_mills/conditional_repair.py}.
+The rational margins, the four-reading error and the controls are
+checked in \path{code/yang_mills/conditional_repair.py}.
 
 \subsection{A common infinite-volume answer at fixed spacing}
 \label{sec:conditional-volume}
@@ -538,121 +442,29 @@ words has a simple vacuum and gap between $\alpha/4$ and
 $24\alpha$ in physical units. Ordered real-time readings for
 the same bounded local operations converge as well.
 \end{theorem}
-\begin{proof}
-For any link function $q_e$ with
-$|q_e-q_f|\le\ell(e,f)$ put $p_e'=z^{q_e}$ and $U=T/\alpha$,
-with $T$ the one-form operator of Theorem~\ref{thm:conditional-spread}.
-In the symmetric part of $p' U(p')^{-1}$ the off-diagonal
-change from $U$ has block norms bounded by
-\[
- M_{ef}\big(z^{q_e-q_f}+z^{q_f-q_e}-2\big).
-\]
-The diagonal blocks do not change. The row bound $4/25$
-and $U\succeq I/4$ give a lower bound $1/4-4/25=\nu$ on the
-symmetric part. Apply this also with $-q$. Differentiating
-the squared norm under the conjugated semigroup gives
-\[
- \|p'\,\mathrm d P_t f\|_2
- \le e^{-\nu t}\|p'\,\mathrm d f\|_2 .
-\]
-On functions the transfer preserves constants and positivity by
-the ground transformation, so it contracts the supremum norm.
-
-Interpolate the coefficients linearly. In the derivative of
-$F$, a coefficient change at face $p$ inserts
-$W_p-\langle W_p\rangle$ at a time $\tau$ integrated over the
-whole line, multiplied by $b_{p,1}-b_{p,0}$. To see the sign
-and the two tails, differentiate each transfer in the original
-Haar space. The derivative of the ground energy subtracts the
-vacuum mean from the insertion of $W_p$ because the potential
-is $b_p(1-W_p)$. On each exterior interval differentiate the
-normalized positive ground vector. Its derivative for unit
-coefficient change is the inverse of $(H-E_0)/\alpha$ on the
-vacuum complement applied to $(W_p-\langle W_p\rangle)\Omega$.
-The integral of the transfer there gives the two exterior
-insertions. All derivatives exist by bounded perturbation of the
-finite-box Hamiltonian and simplicity of the ground eigenvalue.
-
-Cut the word at $\tau$. After the ground transformation its
-insertion is a covariance of $W_p$ with a product $h_\tau$
-of a left and a right function. To construct each function
-start at one end with one, multiply by successive tests and
-propagate to the cut, conjugating as required on the left.
-Both functions have supremum norm at most one.
-Take $q_e$ equal to distance from $S$. Multiplication by $f_i$
-increases the weighted gradient norm by at most
-$\|\nabla f_i\|_\infty$ since the weight is one on its support.
-Consequently, if $I$ is the time interval containing the word,
-\[
- \|p'\,\mathrm d h_\tau\|_2\le L_F
-             e^{-\nu\,{\rm dist}(\tau,I)}.
-\]
-For the covariance integrate the derivative of
-$\langle P_t W_p,h_\tau\rangle_\pi$ from zero to infinity.
-The absolute value is at most
-\[
- \int_0^\infty\|(p')^{-1}\mathrm d P_t W_p\|_2
-                 \|p'\,\mathrm d h_\tau\|_2\,dt
- \le \frac{\sqrt{2/3}}{\nu}\,z^{-l_p}
-                  L_F e^{-\nu\,{\rm dist}(\tau,I)} ,
-\]
-since the squared gradient of the normalized trace is at most
-$4/6$. Integration in $\tau$ and in the interpolation parameter
-proves \eqref{eq:conditional-volume}.
-
-To compare boxes, keep the faces in a common interior cube and
-turn off the rest in each box. Unused links factor out in the
-constant ground function. The number of faces at distance $j$
-is bounded by $C|S|(1+j)^3$ uniformly even on the periodic
-boxes, by lifting paths to the covering cubic lattice.
-The exponential tail therefore tends to zero. This proves
-convergence uniformly on bounded time intervals for each word.
-
-For clarity, take formal vectors obtained from the vacuum by
-finite words of multiplications and positive transfers. Their
-limiting Gram matrices are positive by the finite construction.
-Quotient the zero vectors and complete. Left concatenation by
-each multiplication or transfer is bounded by its finite norm
-bound. The transfer semigroup is self-adjoint, positive and
-strongly continuous, the last assertion by uniform convergence
-on compact time intervals and density. The finite centred
-inequality at any fixed positive delay passes to all finite
-linear combinations, proving simplicity and the lower gap by
-Theorem~\ref{thm:one-lag}. The square variance and lower
-correlation in Corollary~\ref{cor:conditional-colour} pass to
-the limit and give the finite upper bound.
-
-Finally on any such word vector, moments of the unit-time
-transfer converge, hence its spectral measures converge weakly
-on $[0,1]$. The limiting measure has no atom at zero since the
-transfer is the exponential of a self-adjoint generator.
-For any real $s$, $x^{is}$ can thus be approximated in vector
-norm by polynomials, uniformly in the tail of the boxes and
-in the limit. Cut off near zero first, then approximate the
-continuous function uniformly. Starting at the rightmost
-real-time factor of a word, do this on the resulting finite
-linear combination of Euclidean word vectors at each step.
-The other factors to its left are contractions. This proves
-convergence of the ordered readings without analytically
-continuing a noisy data table.
+\begin{proof}[Proof outline]
+For a link function $q$ with $|q_e-q_f|\le\ell(e,f)$, conjugate the
+one-form operator of Theorem~\ref{thm:conditional-spread} by the
+weight $z^{q_e}$. The off-diagonal blocks change by at most
+$M_{ef}(z^{q_e-q_f}+z^{q_f-q_e}-2)$ and the diagonal blocks do not
+change. The row bound $4/25$ and the lower bound $1/4$ of
+Corollary~\ref{cor:conditional-colour} leave $\nu=1/4-4/25$, so the
+weighted gradient of $P_tf$ decays as $e^{-\nu t}$, while the
+transfer contracts the supremum norm. Differentiate the ordered
+expectation along the linear interpolation of the coefficients.
+A changed face contributes its coefficient change times the
+weighted gradient at distance $l_p$, and integration in time and
+in the interpolation parameter gives \eqref{eq:conditional-volume}.
+The number of faces at distance $j$ is at most $C|S|(1+j)^3$, also
+on periodic boxes, so the tail vanishes and each word converges
+through boxes that agree on growing neighbourhoods. The limiting
+Gram matrices are positive, the transfer extends to the completed
+space, and the bounds of Corollary~\ref{cor:conditional-colour}
+pass to the limit. Real-time readings converge by the same
+estimate for the unitary group.
 \end{proof}
-
-The proof applies to other compact connected simple groups
-when the bounds along the interpolation give
-$\kappa-2d-2r>r$ with $z>1$. Replace $\nu$ by
-$\kappa-2d-3r$ and the face gradient bound by that of the
-chosen potential. For a nonconstant local reading the
-conditional density ratio of Section~\ref{sec:repair-comparison}
-bounds its variance below for fixed support. Indeed successively
-conditioning, the joint conditional density on the support
-is bounded below by the product of the one-link lower bounds
-relative to Haar. The bounded gradient then gives a finite
-upper bound on the bottom of its centred spectral support by
-the Rayleigh quotient. The uniform constants $1/4$ and $24$ above are for
-the specified $SU(3)$ example.
-
-For example, let observer 1 use a box in which one remote
-coefficient is zero and observer 10 use the same box with that
+For example, let observer A use a box in which one remote
+coefficient is zero and observer B use the same box with that
 coefficient $1/16$. The laboratories match a single real square
 reading at least 512 link steps from that face. The predicted
 difference in means has absolute value at most

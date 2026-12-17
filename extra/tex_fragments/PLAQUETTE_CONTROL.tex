@@ -1,4 +1,4 @@
-\section{Direct magnetic readings and the scope of conditional repair}
+\subsection{Direct magnetic readings and conditional repair}
 \label{sec:plaquette-control}
 
 A laboratory can record the real trace of a single square.
@@ -10,7 +10,6 @@ it to take a limit of the magnetic energy itself, and identify
 a restriction which applies if the conditional comparison
 must work on \emph{every} exterior configuration.
 
-\subsection{An exponential estimate on one face}
 
 Use the compact link Hamiltonian of
 Section~\ref{sec:local-curvature-limit} on an even periodic
@@ -37,70 +36,21 @@ sufficiently small $g$,
                  \le 3 L^3 C e^{-r^2/8}.
 \]
 \end{theorem}
-\begin{proof}
-First, in any unit direction of an incident link the derivative
-of the face matrix has Hilbert--Schmidt norm $1/\sqrt2$.
-Differentiating its squared distance gives
-$g^2|\nabla_e V_p|^2\le 2 V_p$. Each link has four faces and
-each face has four links. Thus $g^2|\nabla W|^2\le32W$.
+\begin{proof}[Proof outline]
+A derivative of the face matrix in a unit direction of an incident
+link has Hilbert--Schmidt norm $1/\sqrt2$, so
+$g^2|\nabla_e V_p|^2\le 2V_p$ and $g^2|\nabla W|^2\le 32W$.
 Apply the ground transformation to $e^{sW/2}$ and discard the
 nonnegative kinetic energy of $e^{sW/2}\Omega$. For
 $Z(s)=\mathbb E_\pi e^{sW}$ this gives
-\[
- Z'(s)-E_0Z(s)\le
-       \tfrac18s^2g^2\mathbb E_\pi e^{sW}|\nabla W|^2
-                 \le4s^2 Z'(s).
-\]
-All differentiations are at finite cutoff. Hence
-$Z(s)\le\exp(2sE_0)$ in the indicated range.
-
-We give the spatial reflection step to specify its use for
-a Hamiltonian vacuum. For a coordinate plane through lattice
-sites and the opposite plane, take a finite auxiliary time
-interval with constant end vectors and the free Brownian
-path weight multiplied by $\exp(-\int W)$. Conditional on
-the entire paths of the links in the two planes, the two
-halves are independent and are images by the spatial
-reflection. Indeed each face lies in one closed half or on
-its boundary, the free link motions are independent, and
-reflection with inversion of reversed links preserves both
-the bi-invariant heat kernels and the real trace. Thus the
-expectation of a product on opposite halves is bounded by
-the geometric mean of the two expectations obtained by
-reflecting either half onto the other, by conditional
-Cauchy--Schwarz. Observables on the planes can be assigned
-to either half with their multiplicities retained. Sending
-both time ends to infinity gives the same inequality for
-bounded time-zero insertions in $\pi$, by the positive
-simple ground projection.
-
-Apply the chessboard estimate for these reflections
-\cite{biskupChess} to the unit cube containing the chosen
-face, with insertion $F=e^{s V_p/2}$. Here is the argument
-for a single insertion. Transport it by successive reflections
-to each unit cube, reversing the pattern in alternating
-layers. Even side length makes this consistent. Divide
-each copy by the $L^3$-th root of the expectation of the
-product of all copies. Among expectations of products on
-subsets of cubes take a maximum. Empty and full products
-both have value one. If the maximum exceeds one, a maximizing
-subset is nonempty and proper. Duplicating either half across
-a pair of opposite planes preserves maximality by the
-geometric mean bound. Starting with one occupied cube,
-enlarge an occupied rectangular block in one coordinate
-by reflecting about its end plane. The doubled block is
-occupied until that direction is full. For a length at
-least $L/2$ use an occupied half instead. Repeat in all
-coordinates, contradicting the full product value one.
-This proves the estimate including for observables on
-the boundary of a cube.
-
-Each face occurs at most twice in the full product, so
-$\mathbb E_\pi F\le Z(s)^{1/L^3}$. This proves the first
-claim. Use the trial energy bound \eqref{eq:colour-trial},
-$s=1/4$ and the union bound for the second.
+$Z'(s)-E_0Z(s)\le 4s^2Z'(s)$, hence $Z(s)\le\exp(2sE_0)$ for
+$s\le1/4$. Spatial reflections through lattice planes give a
+chessboard estimate for the vacuum~\cite{biskupChess}, and since
+each face occurs at most twice in the full product,
+$\mathbb E_\pi e^{sV_p/2}\le Z(s)^{1/L^3}$. The trial energy
+bound in the proof of Theorem~\ref{thm:colour-scaling} and a union
+bound give the tail estimate.
 \end{proof}
-
 For example on the family of Theorem~\ref{thm:group-fixed}
 take $r=\sqrt{8(18+b)\log n}$ for fixed $b>0$. Outside an event
 of probability $O(n^{-b})$, every square has chord distance
@@ -110,289 +60,7 @@ $q g r$ in that norm, by telescoping with unitary factors.
 This permits arbitrary correlations among the links.
 It does not control a macroscopic loop solely by smallness
 of its individual faces.
-
-\subsection{The energy of a square as a local field}
-
-\begin{lemma}[Smooth delays between unbounded readings]
-\label{lem:magnetic-delays}
-On probability spaces let $H\ge0$ be self-adjoint on $L^2$
-with Markov transfer $e^{-tH}$ for $t\ge0$. Consider words
-applied to $1$, made of multiplications $A$ and spectral
-multipliers $F(H)$. Suppose for each multiplication that
-\[
- |A|\le C(1+V)^r,\qquad V\ge0,\qquad
-             \mathbb E e^{aV}\le C,\qquad a>0,
-\]
-where $V$ may differ between slots. Let $F$ be Schwartz on
-the positive energy half-line, smooth at zero. Each such
-word of fixed length has bounded $L^2$ norm uniformly in
-the spaces and generators with these constants. The bound
-uses finitely many Schwartz seminorms per slot. Replacing
-one multiplication by an error bounded by
-$\epsilon C(1+V)^r$ gives an $O(\epsilon)$ bound.
-\end{lemma}
-\begin{proof}
-Call a family of vectors approximable here if for all
-dyadic integers $J\ge2$ it admits approximants $w_J$ with
-\[
- \|w-w_J\|_2\le C_q J^{-q}\quad(q=1,2,\ldots),\qquad
- \|w_J\|_\infty\le C\exp(C J^2).
-\]
-Start with the constant one. For a multiplication use
-$A\mathbf1_{V\le J^3}w_J$. To justify convergence, write
-$w$ as $w_2$ plus the sum of $w_{2J}-w_J$. On $V\le J^3$
-multiplying a difference by $A$ costs at most $C' J^{3r}$
-in $L^2$. On the complement its product norm is at most
-\[
-             C'\exp(C' J^2-aJ^3/4)
-\]
-by the exponential moment and supremum bound. Thus the
-multiplied series converges with tails smaller than every
-inverse power. Closedness of multiplication identifies its
-sum with $Aw$. Cutting off $Aw_J$ costs the same exponential
-error. This step also bounds the new norm.
-
-For a spectral multiplier approximate $F(E)$ on $E\ge0$
-by a polynomial in $x=e^{-E/J}$ of degree at most $J^2$.
-Indeed multiply $F(-J\log x)$ by a fixed smooth function
-equal to zero for $x\le e^{-2}$ and one for $x\ge e^{-1}$.
-The discarded values are $O_q(J^{-q})$ for every $q$.
-Set $x=(1+\cos\theta)/2$. The resulting smooth even periodic
-function has derivatives of order $k$ bounded by $C_k J^k$.
-Its cosine series through degree $J^2$ has uniform error
-$O_k(J^{2-k})$ by integration by parts for $k>1$.
-The sum of the absolute monomial coefficients of this
-polynomial is at most $C\exp(CJ^2)$ by the recursion
-$T_{j+1}(2x-1)=2(2x-1)T_j(2x-1)-T_{j-1}(2x-1)$
-for Chebyshev polynomials. Apply it to $w_J$. The spectral
-theorem gives the required $L^2$ error, and each monomial
-is a Markov contraction in supremum norm. This proves
-stability under the spectral step.
-
-At each step a bound at any fixed accuracy order uses only
-finitely many preceding error orders and derivatives.
-The coefficient bound uses only the supremum of $F$.
-Normalize these finitely many seminorms to be at most
-one, then use multilinearity. This gives the asserted
-dependence on each multiplier and on the error.
-\end{proof}
-
-The lemma applies also when the successive real-time
-differences have a joint smooth compact test. First use a
-product of tests, taking their Fourier transforms for $F$.
-For a general test integrate away the common time origin,
-extend by zero to a larger periodic box and expand in its
-Fourier series. Multiply each mode by fixed one-variable
-cutoffs inside the box equal to one on the test support.
-The required seminorms grow at most polynomially in the
-mode numbers, while the coefficients decay faster than
-every inverse power. This gives an absolutely summable
-estimate uniform in the generators. For Gaussian oscillator
-coordinates the smeared polynomial words also agree with
-ordinary vacuum matrix elements, since at finite volume
-polynomials on the vacuum have finite particle number and
-free evolution preserves it.
-
-For a $12$ square based at the nearest site to $Nx$ in
-the units of \eqref{eq:local-scale}, use the reading
-\[
-         Y_N(x)=N^4(V_p-\langle V_p\rangle).
-\]
-The subtraction uses a measured mean. The normalization is
-inferred below from the quadratic response at the identity.
-
-\begin{theorem}[Untruncated magnetic energy]
-\label{thm:raw-strength}
-Under \eqref{eq:local-scale} with even $L$, all finite
-ordered Euclidean words of $Y_N$ at strictly positive successive
-delays converge to those of
-\[
-                  \tfrac12 X(x)=
-                  \tfrac12\sum_{a=1}^d:\!B_{3,a}(x)^2\!: .
-\]
-All finite ordered real-time words have the same limit as
-distributions against smooth compact tests of the times,
-including at fixed spatial positions. In particular the
-centred pair at Euclidean delay $h>0$ tends to
-$C(h,x)/4$ with $C$ as in \eqref{eq:local-square}.
-The other orientations follow by permutation of axes.
-\end{theorem}
-\begin{proof}
-For the local magnetic vector $b=b_{12}$ one has everywhere
-\[
-       0\le 2 V_p-|b|^2\le C g^2 V_p^2 .
-\]
-The first bound is the matrix projection inequality. Near
-identity put $U_p=e^{iY^a t^a}$. The quadratic terms in
-$g^2(2 V_p-|b|^2)$ cancel by the metric normalization.
-There is no cubic term because the real trace is even in
-$Y$ and the vector of imaginary traces is odd. The fourth
-order remainder is controlled by the fourth power of the
-chord. Outside that chart use compactness and faithfulness.
-
-For a unit magnetic colour slot $z$ on this face let
-$B_\lambda=\operatorname{Re} O(\lambda z)$ with the notation
-of Section~\ref{sec:local-curvature-limit}. Since the adjoint
-average gives second moment $|b|^2/d$, Taylor's formula gives
-\[
- \left|\,\frac{d}{\lambda^2}(1-B_\lambda)-V_p\right|
-                       \le C(\lambda^2+g^2)V_p^2,\qquad
- 0\le\frac{d}{\lambda^2}(1-B_\lambda)\le V_p .
-\]
-These comparisons concern actual single-face measurements.
-Theorem~\ref{thm:face-tail} bounds every fixed $L^p(\pi)$
-moment on the right independently of the stage.
-
-Consider a word of length $l\ge2$ and choose
-$\lambda=M^{-1/(32l)}$. In the stationary Euclidean path
-law, centre each reading and replace $V_p$ by the indicated
-cosine response. Telescoping and H\"older with the time-zero
-marginals bound the change in the scaled word by
-$C_l N^{4l}(\lambda^2+g^2)=o(1)$. Replace each unscaled
-bounded pulse comparison, including its mean, by the
-auxiliary Gaussian torus used in Theorem~\ref{thm:local-wick}.
-Those estimates are uniform on the bounded set of strengths
-$|\lambda|\le1$ since the pulse and derivative bounds use
-only upper norms. The real-time comparison error contributes
-at most
-\[
-             C_l N^{4l}\lambda^{-2l}M^{-5/16}
-                         = C_l N^{4l} M^{-1/4}.
-\]
-For positive Euclidean delays use the Schwartz transfer
-representation there with the real-time cutoff increased
-to $M^{1/32}$ in comparison units. The total lattice time
-is $O(N M^{1/32})=o(M^{1/8})$, so the same propagation
-estimate holds. The tails decay faster than every power
-of $M$, including after the factor $\lambda^{-2l}$.
-This use of the larger cutoff is needed because the pulse
-strength tends to zero.
-
-Undo the cosine approximation in the Gaussian model, with
-error $O_l(N^{4l}\lambda^2)$ by the bounded single-face
-Gaussian moments. Its magnetic coordinates at ordered
-Euclidean times have a joint real Gaussian law, since their
-cross covariance is the magnetic block of
-the contraction preceding \eqref{eq:local-cross} with $u_j=0$,
-a positive sum of spatial modes with factors
-$e^{-N\omega|t-t'|}$. The resulting reading is exactly the
-centred half square on that lattice. Each pair contraction
-after scaling by $N^4$ tends to the continuum one by
-\eqref{eq:local-cross}. Wick contraction between different
-insertions gives the asserted words.
-
-For real times apply Lemma~\ref{lem:magnetic-delays} to the
-ground transformation with $H=N(K-E_0)$ and separately to
-the Gaussian model. In the latter take the independent
-real harmonic oscillator coordinates for the transverse
-modes. Their vacuum transfer after the ground transformation
-is Markov, as follows also from the Gaussian transition
-with mean multiplier $e^{-N\omega h}$ and stationary variance.
-The magnetic variables are linear coordinate combinations.
-Their single-face variances are uniformly bounded, so
-their half squares have a common positive exponential moment.
-In both models the centred cosine approximation and the
-centred energy have a bound $C(1+V)$, with $V$ the energy
-or Gaussian half square. Dividing their difference by
-$\lambda^2+g^2$ in the first case or by $\lambda^2$ in the
-second gives a bound $C(1+V)^2$. Thus telescoping costs at
-most $C_l N^{4l}(\lambda^2+g^2)$ against each smooth compact
-test, including for interior insertions. All estimates are
-uniform for positions in compact sets. The bounded pulses
-between these replacements are compared on the real test
-support by the same $O_l(N^{4l} M^{-1/4})$ estimate above.
-
-Finally, the Gaussian centred half squares contract only
-between distinct slots. The bound on each scaled contraction
-in Section~\ref{sec:local-curvature-limit} gives $C_l y^{-4l}$
-for a common imaginary displacement $-iy$ of the successive
-differences. The boundary argument of
-Theorem~\ref{thm:local-wick} therefore gives the ordered
-real-time Wick distributions. The one-point identity holds
-by centering. No pointwise value at coincident real times
-is used.
-\end{proof}
-
-Each observer can therefore make the axial comparison of
-Section~\ref{sec:local-curvature-limit} on a single real
-plaquette trace with the normalization $N^4/g^2$ applied
-to the centred squared chord. The ratio at distance $h/2$
-to that at zero distance is again $256/625$. The prediction
-uses distinct positive-time insertions and their common
-preparation. An error in the centred squared chord is amplified
-by $N^4/g^2$ per insertion. The theorem gives no finite
-precision guarantee at arbitrary refinement.
-
-\paragraph{A sign fixed by a third reading.}
-There is a comparison in which knowing only the three
-pair magnitudes leaves out an observable sign. In the
-comparison chart put the first insertion at observer 1's
-location. Put the second and third at observer 10's location,
-a distance $3h/2$ along direction 3, with successive Euclidean
-delays $h,h$. The observers use the ordered protocols on their
-own clocks and match their records by these settings.
-Use the same magnetic component $i$ throughout each run,
-first transverse ($i=1$), then axial ($i=3$).
-Let $P_{jk}$ be the centred energy pairs and $T$ the
-centred third moment. All statements below are for the
-limit in Theorem~\ref{thm:raw-strength}.
-
-Write $k_{jk}$ for the one-colour magnetic contraction.
-In units of $1/(\pi^2h^4)$ the three contractions are
-\[
-  (k_{12},k_{23},k_{13})\,\pi^2h^4=
-  \begin{cases}
-    (-80/2197,1,112/15625) & i=1,\\
-    (16/169,1,16/625) & i=3 .
-  \end{cases}
-\]
-Indeed at displacement $r$ in the third direction the
-numerator of the kernel in Proposition~\ref{prop:fixed-tune}
-is $t^2-r^2$ or $t^2+r^2$ respectively. There are two
-contractions for a pair and eight for the triangle.
-With the factor $1/2$ per reading the analogue of
-\eqref{eq:colour-third} is
-\[
- P_{jk}=\tfrac d2 k_{jk}^2,\qquad T=d k_{12}k_{23}k_{13},
- \qquad
- \frac{T}{\sqrt{P_{12}P_{23}P_{13}}}=
- \begin{cases}
- -\sqrt{8/d} & i=1,\\
- +\sqrt{8/d} & i=3 .
- \end{cases}
-\]
-In particular one can withhold the triple and predict
-its sign and magnitude from the settings, $d$ and the three
-pairs. Positive independent gains at the three insertions
-cancel. For errors, bound each positive pair above and below
-and take the corresponding products and square roots. Test
-the prediction only if every lower endpoint is positive and
-the triple resolves its sign. The comparison can distinguish
-a single channel repeated $d$ times, which gives magnitude
-$\sqrt8$. It cannot distinguish different groups of the same
-dimension or exclude $d$ independent free Maxwell fields.
-
-The prepared planar seam of Section~\ref{sec:colour-scaling}
-gives a separate check with eight families of temporal windows.
-The calculation in \path{square_triangle.py} in the conformal
-path directory uses the actual derivative spectrum of that
-chart. For ordered cross matrices $K_{jk}$ of the magnetic
-windows the triple is
-$\sum_{a,c}(K_{12}K_{23})_{ac}(K_{13})_{ac}$.
-This retains complex cross terms. At spacing $1/256$,
-window separation 12, angular order 14 and 16384 frequency
-bins per period the real parts of $\pi^6 h^{12}T$ are
-$-0.00209019$ and $0.01938809$, with $h=1$.
-The limiting values above are $-0.00208808$ and $0.01938935$.
-The imaginary parts of the scaled readings have magnitude
-below $6\cdot10^{-7}$ on this grid. The normalized real
-parts are within $10^{-9}$ of $-1$ and $+1$. These are
-numerical sums with a supplied chart and Gaussian preparation.
-They give neither an error bound on the continuum extrapolation
-nor a measurement of a nonabelian interaction in ordinary
-seam repair.
-
-\subsection{Typical and uniform conditional readings}
+\paragraph{Typical and uniform conditional readings.}
 
 Fix a link $e$ from $s$ to $t$ and a three-link alternative
 $B_e$ between the same vertices around a square containing it.
@@ -453,82 +121,27 @@ On an open cube take $e$ on its central vertical axis with a
 quarter-turn symmetry about that axis and free ends. Then
 \eqref{eq:uniform-fibre} is impossible for $c>c_*$.
 \end{theorem}
-\begin{proof}
-Apply \eqref{eq:uniform-fibre} to all real and imaginary
-matrix coordinates. The sum of their squared gradients is
-$d/2$ by the generator normalization. Hence
-\[
- {\rm dist}_{\rm HS}(M_e(y),G)^2\le
- \mathbb E(\|U_e-M_e(y)\|_{\rm HS}^2\mid y)\le d/(2c).
-\]
-For sufficiently large $c_*$ the whole image lies in a
-tubular neighbourhood with unique nearest point in the
-embedded compact group. Denote this point by $F_e(y)$.
-Left and right unitary multiplication preserve the
-Hilbert--Schmidt distance. Thus $F_e$ is a continuous
-group-valued prediction transforming as $U_e$, and is
-invariant under the lattice quarter turn fixing $e$. The
-vacuum has these symmetries by positivity and uniqueness.
-At the all-identity exterior $F_e(1)=z$ is central by
-simultaneous conjugation.
-
-Orient links in the positive coordinate directions and take
-$e$ upward. Use $\pi_3(G)\simeq\mathbb Z$ for a compact
-connected simple group~\cite{neebWockel}. For each other
-link $f$ let $k_f$ be the integer induced on $\pi_3$ by
-varying just $U_f$ from the identity in $F_e(1)^{-1}F_e(y)$,
-keeping the other inputs identity. Reversing an input
-orientation changes the sign because inversion acts by
-negation. On a product, the induced homomorphism is the sum
-of its restrictions to the factors. Vary a gauge rotation
-at a single vertex $v$ in the all-identity exterior. Outgoing
-links acquire the rotation, incoming ones its inverse.
-Covariance of the output gives
-\begin{equation}\label{eq:axis-div}
- \sum_{f\ne e\ {\rm out\ of}\ v} k_f
-     -\sum_{f\ne e\ {\rm into}\ v} k_f
-          =\mathbf1_{v=s}-\mathbf1_{v=t}.
-\end{equation}
-At each vertex on the axis the four horizontal contributions,
-oriented outward, are equal by the quarter turn. They sum
-to a multiple of four. At $s$ the incoming axial integer is
-therefore $-1$ modulo four. Continue backwards on the axis.
-Every other axial link on the periodic line has this same
-residue by \eqref{eq:axis-div}. On the open cube one reaches
-a free end where there is no further axial link, contradicting
-the residue. This also covers an initial vertex at the free end.
-
-Choose a contractible neighbourhood of $z$ containing
-all group elements at chord distance less than $\rho_*>0$
-from $z$, with the radius independent of $z$ by translation.
-For each of those nonzero integers, varying the indicated
-link alone must take $F_e$ at least this far from $z$,
-since a map into the neighbourhood induces zero on
-$\pi_3$. At that input
-$\operatorname{Re}\operatorname{tr}(z^* F_e)$ drops by at
-least $\rho_*^2/2$ from its identity-exterior value.
-By increasing $c_*$ so
-$2\sqrt{D}\sqrt{d/(2c_*)}\le \rho_*^2/4$, the trace of
-$z^*M_e$ drops by at least $\rho_*^2/4$.
-For both exteriors the chosen $B_e$ is identity since it
-avoids the other axial links. The actual invariant reading is
-the conditional mean of
-$\operatorname{Re}\operatorname{tr}(z^* U_e B_e^*)$.
-Thus $a_*=\rho_*^2/(4\sqrt{D})$ suffices. Continuity lets
-one test with small neighbourhoods of the two orbits, with
-arbitrarily small loss in the bound. It gives no lower
-probability for those neighbourhoods.
-
-Finally the derivative of the mean of a real linear functional
-of $U_e$ of Hilbert--Schmidt norm one in a unit direction
-of link $f$ is its conditional covariance with twice the
-corresponding derivative of $\log\Omega$. The two bounds from
-\eqref{eq:uniform-fibre} on their standard deviations are
-$1/\sqrt{2c}$ and $2M_{ef}/\sqrt c$. Thus the derivative
-of $M_e$ has norm at most $\sqrt2 M_{ef}/c$. Integrate along
-a shortest group path between the two choices for $f$.
+\begin{proof}[Proof outline]
+Applied to all matrix coordinates, \eqref{eq:uniform-fibre}
+places $M_e(y)$ within distance $\sqrt{d/(2c)}$ of the embedded
+group. For large $c$ the nearest point $F_e(y)$ is unique,
+continuous, covariant like $U_e$ and invariant under the quarter
+turn fixing $e$, and $F_e$ at the all-identity exterior is a
+central element $z$. Varying one other link $f$ alone induces an
+integer $k_f$ on $\pi_3(G)\simeq\mathbb Z$~\cite{neebWockel}.
+Gauge covariance at a vertex gives a discrete divergence identity
+for these integers with sources at the two ends of $e$. By the
+quarter-turn symmetry the four horizontal contributions at an axial
+vertex are equal, so every axial link carries the residue $-1$
+modulo four. On the periodic axis each such $k_f$ is nonzero, so
+varying $U_f$ alone moves $F_e$ out of a contractible
+neighbourhood of $z$, which a real trace in the frame of $B_e$
+detects; this gives $a_*$. On the open cube the residue reaches a
+free end with no further axial link, a contradiction. The
+conditional covariance formula bounds the derivative of $M_e$ in a
+unit direction of $f$ by $\sqrt2M_{ef}/c$, which gives the bound on
+$M_{ef}$.
 \end{proof}
-
 On the periodic family of Theorem~\ref{thm:group-fixed},
 a positive lower bound obtained by multiplying the uniform
 conditional value $\alpha_n c_n$ by the replacement gap
@@ -537,18 +150,14 @@ therefore demands
  \alpha_n\max_e\sum_{f\ne e} M_{ef}
        \ \ge\ {\rm const.}\,(L-1)
 \]
-at large stages. Indeed $\gamma_n\le4$ forces $\alpha_n c_n$
-to stay positive, hence $c_n\to\infty$. In particular,
-an exact conditional law reading only a neighbourhood missing
-one of those axial links cannot furnish this proof. The estimate
-\eqref{eq:mean-tail} makes a fixed departure of the conditional
-mean from the three-link alternative exponentially rare.
-The topology concerns uniform control, including rare
-exteriors. It neither proves rapid mixing on the typical set
-nor rules out a spectral gap obtained by an integrated
-comparison.
+at large stages, since $\gamma_n\le4$ forces $c_n\to\infty$. The
+topology concerns uniform control, including rare exteriors; by
+\eqref{eq:mean-tail} a fixed departure of the conditional mean from
+the three-link alternative is exponentially rare. It neither proves
+rapid mixing on the typical set nor excludes a spectral gap obtained
+by an integrated comparison.
 
-\subsection{A comparison allowing exceptional conditioning data}
+\paragraph{A comparison allowing exceptional conditioning data.}
 
 There is a way to retain every limiting bounded local word even
 if the microscopic estimate discards rare fibres. Take measurable
@@ -577,125 +186,28 @@ then the limiting local representation of
 Theorem~\ref{thm:group-fixed} has simple vacuum and energy
 gap at least $m$.
 \end{proposition}
-\begin{proof}
-Write $K_n'$ for $H_n$ after the ground transformation.
-For a bounded centred function $f$, sum the conditional
-variance bounds over good exteriors and use $\|f\|_\infty^2$
-on the bad ones. Thus
-\[
- \langle f,K_n'f\rangle\ge
-   \alpha_n c_n(\gamma_n\|f\|_2^2-B_n\|f\|_\infty^2).
-\]
-Apply this to $f_t=e^{-tK_n'/2} f$ for $t>0$. The transfer
-is Markov and preserves centering, so $\|f_t\|_\infty\le
-\|f\|_\infty$. Differentiating $\|f_t\|_2^2$ and integrating
-the scalar inequality gives
+\begin{proof}[Proof outline]
+Write $K_n'$ for $H_n$ after the ground transformation. For a
+bounded centred function, summing the conditional variance bounds
+over good exteriors and using $\|f\|_\infty^2$ on the bad ones gives
+$\langle f,K_n'f\rangle\ge\alpha_nc_n(\gamma_n\|f\|_2^2
+-B_n\|f\|_\infty^2)$. Apply this to $e^{-tK_n'/2}f$; the transfer is
+Markov and preserves centring, so integrating the scalar inequality
+gives
 \[
  \langle f,e^{-tK_n'} f\rangle\le
  e^{-t\alpha_n c_n\gamma_n}\|f\|_2^2+
  (1-e^{-t\alpha_n c_n\gamma_n})
                  (B_n/\gamma_n)\|f\|_\infty^2 .
 \]
-Here smoothing at positive time and continuity from zero
-suffice for bounded measurable input.
-
-Apply this to centred finite sums of Euclidean word vectors
-made with uniformly bounded multiplication tests and positive
-transfers. Their transformed functions have uniformly bounded
-supremum norm by the Markov property. To see that this suffices
-for the real-time smeared representation, approximate each
-word in the successive real-time differences as in
-Section~\ref{sec:record-heat}. Approximation of the smearing
-by sums of product densities costs at most its $L^1$ error
-times the uniform norm bounds. Each integrable factor gives
-a continuous spectral multiplier vanishing at infinity and
-is approximated uniformly on nonnegative energies by polynomials
-in $e^{-hH_n}$ for a fixed $h>0$. For a vector on the vacuum
-include the outer translation as a time variable. Thus the
-Hilbert norm error of these approximations is uniform in $n$,
-while the supremum bound may depend on the chosen approximation.
-Centring costs at most twice the norm error. First pass to the
-limit at fixed accuracy, then send the error to zero. The
-original smeared inner products with a transfer inserted
-converge by the Cauchy integral for its time difference.
-The resulting bound on the dense centred family gives the
-claim by Theorem~\ref{thm:one-lag}.
+The smeared local words of Theorem~\ref{thm:group-fixed} are
+approximated uniformly in $n$ by polynomials in $e^{-hH_n}$ applied
+to bounded words. Passing to the limit at fixed accuracy and then
+sending the error to zero gives the bound on the dense centred
+family, and Theorem~\ref{thm:one-lag} gives the claim.
 \end{proof}
 
-This criterion permits vanishing regulator gaps caused by
-vectors with unbounded normalized amplitudes on exceptional
-sets. It applies to the specified limiting comparisons.
-A mean conditional prediction close to $B_e$ does not decide
-its conditional variance inequality or the replacement gap.
-The estimate alone therefore supplies neither a mass gap
-nor a relativistic identification.
-
-\subsection{Checks on the constants and on one square}
-
-The checks in \path{code/yang_mills/transported_aperture.py}
-separate the rotation calculation from an interacting
-single-square calculation. For $d=3,8,14,248$ the lower
-bound used at the small endpoint in
-Theorem~\ref{thm:group-fixed}, divided by $\delta_d$, is
-$2.26123317248$ in each case.
-
-For a control on the leading term of
-\eqref{eq:transport-noise} take $n^2$ columns, each with
-$n$ independent $SU(2)$ ball rotations and $n$ independent
-horizontal ball samples. Use unit profile and an adjacent
-offset cancelling exactly in the absence of rotations.
-In the defining representation the mean adjoint rotation
-of one ball is $(1-q)I$ with
-\[
- q=\tfrac23\int_0^1 3r^2(1-\cos(gr))\,dr,\qquad
-       g^2/5-g^4/84\le q\le g^2/5\quad (0\le g\le1).
-\]
-A horizontal ball has covariance $I/5$. Thus the expected
-conditional variance along a unit direction, summing the
-linear terms, is $(2n/5)(1-(1-q)^n)$. For $g=n^{-3/4}$,
-$n^{-1}$ and $n^{-5/4}$ it tends respectively to infinity,
-$2/25$ and zero. Commuting rotations give zero throughout.
-This checks the mechanism in the linear term. The mixture
-weights and the surrounding links of the interacting vacuum
-are absent from this control.
-
-On one open $SU(2)$ square let $\theta$ be the eigenangle.
-Then $V=4(1-\cos\theta)/g^2$, $|b|^2=4\sin^2\theta/g^2$
-and $2V-|b|^2=g^2V^2/4$ exactly. In the orthonormal
-character basis indexed by $j=0,1,\ldots$, the four electric
-Casimirs and the product rule for the fundamental character
-give diagonal $j(j+2)/c+2c$ and off-diagonal $-c$ for $K$,
-where $c=2/g^2$. The code computes the following intervals,
-rounded outwards to six decimals.
-\[
-\begin{array}{c|cc}
-g&\langle V\rangle&\langle 2V-|b|^2\rangle\\ \hline
-1/2 &[1.500298,1.500299]&[0.230759,0.230760]\\
-1/4 &[1.500017,1.500018]&[0.058365,0.058366]\\
-1/8 &[1.500001,1.500002]&[0.014634,0.014635]\\
-1/16 &[1.500000,1.500001]&[0.003661,0.003662]
-\end{array}
-\]
-For the certificate cut before index $16/g$. Deleting the
-crossing edge and subtracting $c$ from both adjacent diagonal
-entries lowers the form by a nonnegative square. The tail
-magnetic form stays nonnegative and the tail electric
-energy exceeds five. The integer determinant recursion for
-the remaining block shifted by five gives exactly one sign
-change and no zero pivot. Thus the second energy is at least
-five in the full space. For a normalized trial vector with
-energy $E<5$ and residual $r<5-E$, including the first
-omitted entry, the spectral theorem puts the ground energy
-within $r$ of $E$ and the ground vector within $2r/(5-E)$
-after phase choice. Use $\|V\|\le4c$ and square this bound
-for $V^2$. The residual and expectations are checked by
-integer arithmetic on the unnormalized trial coefficients.
-This tests the local reading with all electric representations.
-It gives no estimate on mixing on growing boxes.
-
-The file \path{TransportedAperture.lean} in
-\path{model/candidate_laws/reciprocal_seam_v4/research/conformal_path}
-checks the offset inequality, the spectral split with errors,
-the axial recurrence, the moment inequality, the exceptional
-term, the square identity and the signed triangle constants. The analytic comparison,
-topological input and passage to the limit are paper arguments.
+This criterion permits vanishing regulator gaps caused by vectors
+with unbounded normalized amplitudes on exceptional sets. A mean
+conditional prediction close to $B_e$ does not decide its
+conditional variance inequality or the replacement gap.

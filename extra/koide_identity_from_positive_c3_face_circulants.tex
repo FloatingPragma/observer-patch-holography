@@ -52,26 +52,25 @@ for Icosahedral Face Circulants}}
 \end{center}
 
 \begin{abstract}
-The cells of Observer Patch Holography are icosahedra. The rotations that
-fix an oriented face cycle its three corners, so every Hermitian response
-that respects them is a circulant \(C=aI+bR+\overline bR^2\). We prove
-that when its eigenvalues \(\lambda_k\) are nonnegative, the Koide
-quotient of the squared spectrum is
+The executable model of Observer Patch Holography builds its screen from
+icosahedral cells. The rotations that fix one face of an icosahedron cycle
+its three corners, so every Hermitian response that respects them is a
+circulant matrix \(C=aI+bR+\overline bR^2\). We prove a short identity for
+these matrices. When the three eigenvalues \(\lambda_k\) are nonnegative,
+the Koide quotient of the squared spectrum is
 \[
 Q=\frac{\sum_k\lambda_k^2}{\bigl(\sum_k\lambda_k\bigr)^2}
  =\frac13+\frac23\left(\frac{|b|}{a}\right)^2 .
 \]
-So \(Q=2/3\) holds exactly at the balance \(|b|/a=1/\sqrt2\), and the
-phase \(\delta\) of \(b\) sets the two scale-free ratios of the spectrum
-without changing \(Q\). At balance the eigenvalues are nonnegative exactly
-when \(|\delta|\le\pi/12\) modulo \(2\pi/3\). Conditioning the trace of a
-six-dimensional event algebra on one declared event and reading the
-result through a cyclic response map produces the balance exactly; the
-event treats its two blocks unequally, and that choice carries the
-balance. A leftover threefold or fivefold rotation symmetry forces two
-equal eigenvalues, while a twofold symmetry leaves one coordinate for the
-spectrum and one for the orientation of its eigenvectors. The algebraic
-core is checked in Lean~4.
+The value \(2/3\) therefore means exactly the balance \(|b|/a=1/\sqrt2\).
+The phase \(\delta\) of \(b\) moves the spectrum and leaves \(Q\)
+unchanged, and at balance the eigenvalues stay nonnegative for
+\(|\delta|\le\pi/12\) modulo \(2\pi/3\). A six-dimensional event algebra,
+conditioned on one declared event, produces the balance exactly, and the
+balance comes from the event treating its two blocks unequally. A leftover
+threefold or fivefold rotation forces two equal eigenvalues, while a
+twofold rotation leaves room for three distinct ones. The algebraic core is
+checked in Lean~4.
 \end{abstract}
 
 \noindent\textbf{Keywords:} Koide relation, circulant matrices, cyclic
@@ -308,48 +307,33 @@ spectral parameter. The half-turn fixes neither splitting nor scalar part.
 
 \section{Formal proof boundary}
 
-The algebraic core has a Lean~4 formalization. It proves the root sum, square
-sum, quotient formula, reciprocal-square-root identity, and the
-nonnegative-modulus equivalence
+The algebraic core is formalized in the Lean~4 module
+\path{Lean/ObserverPatchHolography/KoideCirculant.lean}. It proves the root
+sum and square sum (\texttt{root\_sum}, \texttt{root\_square\_sum}), the
+quotient formula (\texttt{koide\_formula}), its independence of the phase for
+every \(\delta\) (\texttt{koide\_quotient\_phase\_independent}), the
+reciprocal-square-root identity, and the nonnegative-modulus equivalence
+(\texttt{koide\_eq\_two\_thirds\_iff})
 \[
 \frac13+\frac23r^2=\frac23
 \quad\Longleftrightarrow\quad
 r=\frac1{\sqrt2}.
 \]
-The formal module deliberately does not identify signed eigenvalues with
-nonnegative square roots. Positivity of all three eigenvalues and the phase
-selection are outside its statement. This division matches
-Theorem~\ref{thm:koide}: the checked algebra is exact, and the positive
-chamber is a separate premise.
+The module states the signed quotient. Positivity of all three eigenvalues
+is outside its statement. This division matches Theorem~\ref{thm:koide}:
+the checked algebra is exact, and the positive chamber is a separate
+premise.
 
 \paragraph{The face in the executable model.}
 The icosahedron of this paper is the cell of the executable model of
-Observer Patch Holography~\cite{ophmodel}, one observer per cell, with its
-twelve vertices as ports. A face circulant needs a three-dimensional
-register, read by the same observers, on which the face rotation acts
-regularly. The single weak stock of the model's five-level matter code
-supplies none: on a connected twelve-port guide its only conserved
-projectors are \(0\) and the identity in each internal sector, while three
-weak copies carry nine conserved operators~\cite{ophregion}.
-Theorem~\ref{thm:gns} states the event structure such a register needs for
-the balance.
-
-In the radius-3,000 cut of the level-202 slice, three persistent formations
-occupy alternating edges of 299 of 6,745,500 closed faces. Eleven have a named third
-observer who recorded the lower weak branch. The three outward readings on
-footprint 30004293383343 were $(0,+3,0)$ in thirds of $e$. At this named
-face two positive circulant controls, with two and three distinct squared
-rates, have equal probabilities for the admitted electrode labels and flux
-readings. The same face reader on the radius-7,904
-cut of that preparation found 2,129 alternating triples on 46,843,056 closed faces.
-Sixty-two had a linked lower $Z$ result. Footprint 79044096602096
-had fluxes $(0,0,+3)$ in thirds of $e$ and the same ambiguity between
-two and three distinct squared rates.
-\href{https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/audits/level202-r7904-defect-catalogue/assays/lepton-triple.json}{The large-cut comparison} gives its native addresses and controls. To apply the theorem to such a face, a reader must establish its
-coherent three-position register and distinguish the spectral rates, or
-measure another premise which implies them. The
-\href{https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/audits/level202-r3000-defect-catalogue/assays/lepton-triple.json}{signed face census and distinguishing controls}
-retain the measured source and receiver addresses.
+Observer Patch Holography~\cite{ophmodel}, which runs the reciprocal seam
+law~\cite{ophseamlaw}: one observer per cell, twelve ports at the vertices,
+thirty internal seams and twenty faces. A face circulant needs a
+three-dimensional register, read by the same observers, on which the face
+rotation acts regularly. Theorem~\ref{thm:gns} states the event structure
+such a register needs for the balance. The remaining link is a record of
+the law that realizes such a register and resolves its three spectral
+levels.
 
 \begin{thebibliography}{9}
 
@@ -363,14 +347,12 @@ Physical Review D \textbf{28}, 252 (1983).
 B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
 \emph{An Executable Observer for Observer Patch Holography: The Reciprocal
 Seam Law, Agreed Journals and What Observers Measure}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}
 
-\bibitem{ophregion}
-Pragma Research,
-\emph{The Large Defect Collider}, simulator of the executable model, 2026.
-\url{https://github.com/muellerberndt/large-defect-collider},
-\url{https://ldc.floatingpragma.ai/}; family-label proof at
-\url{https://github.com/muellerberndt/large-defect-collider/tree/65227738cf94125d9d795f996941efe260d80925/science}.
+\bibitem{ophseamlaw}
+FloatingPragma,
+\emph{The reciprocal seam law: specification and observer records}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5}
 
 \end{thebibliography}
 

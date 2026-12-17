@@ -134,48 +134,21 @@ translation give every ordered comparison in the generated
 theory. This predicts agreement for matched operations in
 the same preparation. Two independent trials need not give
 the same individual outcome.
-
 \subsection{Applying the test on the changing-signal trajectory}
 
-Use the limit in Theorem~\ref{thm:fixed-net}. Keep a prescribed
-family of the local apparatuses, including the compact magnetic
-one in \eqref{eq:fixed-contrast}. For each, allow smooth
-spacetime setting densities supported in an arbitrarily small
-open neighbourhood of its home placement. Include complex
-linear combinations. Derivatives of translated densities are
-obtained by differentiating the weights used to average the
-recorded settings. Norm differentiability follows from the
-$L^1$ bound and the uniform operator bound. The same estimates
-hold before the limit for continuously shifted densities with
-the prescribed rounding of lattice placements. These derivatives
-move the entire apparatus including its paths.
-
-All translated setting densities in the construction of
-Theorem~\ref{thm:fixed-net} are covered in the generated space
-for these apparatuses. Partition a compact smooth density into
-pieces supported in translates of the home neighbourhood, then
-use $L^1$ approximation. For the full space one must include
-every generating apparatus, which need not fit a uniform
-laboratory radius. A single specified small apparatus gives the
-result for its translated algebra.
-
-Consequently the missing forward spectrum test for this family
-has precisely the form \eqref{eq:one-lab-cone} at $m=0$.
-The test at positive $m$ combines it with a lower invariant
-mass. The nonzero comparison of Theorem~\ref{thm:fixed-net}
-ensures that the translated algebra of the magnetic aperture
-is nontrivial. For example, the time-smoothed vector there has
-$\|v\|^2\le1/4$ and
-$\langle v,e^{-H}v\rangle\ge3\delta/8$, $\delta=10^{-13}$.
-It follows that any successful $m$ satisfies
-\[
-                  m\le\log(2/(3\delta)).
-\]
-Neither the sign of $Q-R$ for all lists nor a positive lower
-bound for its ratio to $G$ has been assumed or established on
-this tuning. Boost covariance and the identification of the
-local Yang--Mills fields require separate arguments.
-
+Use the limit in Theorem~\ref{thm:fixed-net} with a prescribed family
+of local apparatuses, including the compact magnetic one in
+\eqref{eq:fixed-contrast}, and smooth spacetime setting densities
+supported near each home placement. Derivatives of translated
+densities are obtained by differentiating the weights used to
+average the recorded settings, and partitions of unity cover every
+translated setting of the construction. The forward spectrum test
+for this family is then \eqref{eq:one-lab-cone} at $m=0$, and the
+test at positive $m$ combines it with a lower invariant mass. The
+time-smoothed vector of Theorem~\ref{thm:fixed-net} has
+$\|v\|^2\le1/4$ and $\langle v,e^{-H}v\rangle\ge3\delta/8$ with
+$\delta=10^{-13}$, so any successful $m$ satisfies
+$m\le\log(2/(3\delta))$.
 A single failed inequality is decisive on its domain.
 For coefficient vector $a$, if the entry errors in $Q,R,G$
 are bounded by $\epsilon_Q,\epsilon_R,\epsilon_G$, a negative
@@ -185,38 +158,3 @@ $\|a\|_1^2(\epsilon_Q+\epsilon_R+m^2\epsilon_G)$.
 Include clock, spatial calibration, centering, smearing and
 limit errors. A finite list passing this test gives no verdict
 on the remaining directions.
-
-\subsection{An error bound for a withheld translation}
-
-Given a home word vector $v$, a unit direction $u$ and $s\in\R$,
-choose a finite linear combination $w$ of its small time
-translates in the same interval. Form the home vector
-\[
- w_N=\sum_{j=0}^{N-1}\frac{(is)^j}{j!}(u\cdot P)^j w .
-\]
-Even without a cone condition,
-\begin{equation}\label{eq:home-remainder}
- \|U(0,su)v-w_N\|\le
- \|v-w\|+\frac{|s|^N}{N!}\|(u\cdot P)^N w\|.
-\end{equation}
-This follows from unitarity and the real-axis Taylor remainder
-on the joint spectrum. Both terms on the right are sums of
-home comparisons followed by square roots. The target does
-not enter the bound. If the cone test holds, these errors can
-be made arbitrarily small. First choose a finite energy cut
-with small discarded norm. For $w=F_b v$ the last term is
-at most $(|s|b)^N\|v\|/N!$. Choose $N$ and then replace
-$F_b v$ by finite time combinations in the norm weighted by
-$1+|u\cdot p|^{2N}$ using the same positive-energy argument.
-The ordering of the choices avoids any claim that Taylor
-series of every unsmoothed home vector converge.
-
-In particular, split a separation into opposite half shifts
-of a unit vector. If each replacement has error at most $r$,
-the inner product of the two home approximations predicts the
-withheld comparison within $2r+r^2$ before errors in its Gram
-entries. One can use \eqref{eq:home-remainder} as a sufficient
-record test even when \eqref{eq:one-lab-cone} is undecided.
-A clock tick here is a write. A delay is a calibrated sum of
-the observer's modular advances. The series index $N$ counts
-derivatives and supplies no elapsed time.

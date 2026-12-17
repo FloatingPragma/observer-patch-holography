@@ -1,4 +1,4 @@
-\section{A comparison at fixed physical separations}
+\subsection{A comparison at fixed physical separations}
 \label{sec:fixed-separation}
 
 Does a pair of laboratories of fixed size retain any time-dependent
@@ -14,8 +14,7 @@ subsequential limit with a different calibration of $g$. The last
 construction sets one comparison by calibration. We derive separate
 predictions for the remaining readings. Neither the calibration nor
 the propagation estimate establishes a positive mass gap.
-
-\subsection{A propagation estimate uniform in the bare coupling}
+\paragraph{A propagation estimate uniform in the bare coupling.}
 \label{sec:rotor-speed}
 
 Count distance between links using a step between any two links
@@ -49,51 +48,22 @@ $\gamma=\sqrt{32e^\mu}$. Then
 \]
 In particular the speed $\gamma/\mu$ is independent of $g$.
 \end{theorem}
-\begin{proof}
-The transpose in $U$ puts all derivatives on one side. On
-smooth vectors the product rule gives
-\[
- i[K,U]=iU(\Pi_e+g^2 C_F I/2),\qquad C_F=4/3.
-\]
-Indeed $D_e^a U=U_e^{\mathsf T}(t^a)^{\mathsf T}$ when the
-derivative acts only on the matrix. The link Casimir commutes
-with $\Pi_e$. The commutator $i[K,\Pi_e]$ is multiplication by
-a sum over the incident faces. Each summand is, up to sign, the
-transpose of the trace-free part of
-$(Q-Q^*)/(2i)$, with $Q$ the four links multiplied from the
-insertion point, reversing a path when needed. This follows from
-$g^2\partial_e^a V_p=\pm2\operatorname{Im}\operatorname{tr}(t^a Q)$
-and generator completeness. Its commutator with $A(t)$ has norm
-at most $2\sum_{f\in p}u_f(t)$. The transposed product is a reversed
-product of unitary transposes, adjoints give the same bound, and
-subtracting the normalized partial trace costs at most a factor two.
 
-For $X_e=[U,A(t)]$, Jacobi's identity yields
-\[
- \dot X_e=iK X_e-i X_e(K+\Pi_e+g^2 C_F I/2)
-                   -iU[\Pi_e,A(t)] .
-\]
-The first two terms give norm-preserving left and right evolutions.
-The right generator is $U^*KU$. Similarly the equation for
-$[\Pi_e,A(t)]$ has free commutator evolution and the bounded
-forcing just estimated. These Duhamel identities hold first
-between smooth vectors. For fixed finite volume $i[K,\Pi_e]$
-is bounded, so the integrated equation for this second commutator
-gives its bounded extension directly. Inserting it in the first
-identity and using density justifies the norm estimates without
-a cutoff on the Casimir.
-
-For $t\ge0$ it follows that
+\begin{proof}[Proof outline]
+The transpose puts all derivatives on one side, so
+$i[K,U]=iU(\Pi_e+g^2C_FI/2)$ on smooth vectors, and $i[K,\Pi_e]$ is
+a multiplication by a sum over the incident faces of trace-free
+matrices bounded independently of $g$. Duhamel identities then give
 \[
  u_e(t)\le\int_0^t p_e(s)\,ds,\qquad
- p_e(t)\le p_e(0)+2\sum_{p\ni e}\sum_{f\in p}\int_0^t u_f(s)\,ds .
+ p_e(t)\le p_e(0)+2\sum_{p\ni e}\sum_{f\in p}\int_0^t u_f(s)\,ds
 \]
-The same inequalities hold for the reversed evolution.
-Weight by $e^{\mu\,{\rm dist}(e,X)}$ and take maxima.
-Each step costs at most $e^\mu$ and at most four faces with
-four links enter. Iteration of the two scalar integral inequalities
-gives the displayed hyperbolic functions.
+for $t\ge0$, and the same for the reversed evolution. Weighting by
+$e^{\mu\,{\rm dist}(e,X)}$ costs at most $e^\mu$ per step with sixteen
+face and link pairs, and iterating the two scalar inequalities
+gives the hyperbolic functions.
 \end{proof}
+
 
 Let $B$ be any bounded observable supported on links $Y$ disjoint
 from $X$. Delete the magnetic terms on squares meeting both $Y$
@@ -115,8 +85,7 @@ The bound is a sufficient causal cone, with no claim of a sharp
 light velocity. The proof uses the special derivative structure
 of the group rotors. For related propagation methods with unbounded
 local Hamiltonians see~\cite{oscillatorLR}.
-
-\subsection{When a transported aperture loses its contrast}
+\paragraph{When a transported aperture loses its contrast.}
 \label{sec:aperture-loss}
 
 Choose a smooth compactly supported real spatial test $f$ that
@@ -146,191 +115,29 @@ In particular these tests lose their continuous characteristic
 function at the origin on $g^2=1/\log n$. This conclusion concerns
 the specified thin parallel transports and normalization.
 \end{theorem}
-
-We give the estimates in detail. Equal-time Gauss correlations
-do not license treating different links as independent.
-
-\paragraph{Conditional comparisons on pairs of links.}
-Select $N\ge c n^3$ faces within a ball where $|f|\ge c_f>0$,
-away from the plane of the first two path segments. Thin the
-set by a fixed lattice factor so that no elementary face touches
-two different selected pairs. The pair for a selected face is
-its two positive links from the initial corner, in directions
-1 and 2. Neither belongs to any of the transport paths. Among
-the measured faces exactly one uses both links of a pair.
-Translating the base to the center of the aperture gives the
-same construction.
-
-Use the ground-state Euclidean path law in the auxiliary interval
-$[-1,1]$ in lattice units. Equivalently sandwich the heat transfer
-with the two ground vectors and divide by its ground eigenvalue.
-The time-zero marginal is $|\Omega|^2$ times product Haar measure.
-By the Feynman--Kac formula the paths are weighted free group
-Brownian motions with density proportional to
-$\exp[-\int\sum V_p]$ times the endpoint factors. At each finite
-cutoff the potential is smooth and bounded. Given all endpoint
-values and all paths outside the selected links, the pairs are
-independent. Their conditional laws are independent free bridges
-within each pair reweighted by the exponential of minus the
-integrated incident potential. The latter is counted once per
-face. The interval is a proof of a statement about the same
-vacuum. It is not an observer clock.
-
-For every $\eta>0$, except on an event of probability at most
-$\eta$, at least half the pairs satisfy the following bounds
-with one constant $R=R(\eta)$ independent of $n,g,L$.
-\begin{enumerate}[(i)]
-\item Both endpoint displacements on the pair are at most $Rg$
-in group distance.
-\item Replacing the two links by their values at $-1$ for the
-whole interval gives integrated incident potential at most $R$.
-\end{enumerate}
-Indeed \eqref{eq:colour-trial} bounds the mean potential on a
-face uniformly by translation symmetry and positivity. For any
-entry $u$ of a link the stationary path gives
-\[
- \mathbb E|u(s)-u(t)|^2
- \le 2|s-t|\langle u\Omega,(K-E_0)u\Omega\rangle
- =g^2 |s-t|\int|\nabla u|^2|\Omega|^2 .
-\]
-The inequality uses $1-e^{-x}\le x$ and the equality is the
-ground-state transform. Here $E_0$ denotes the lowest energy
-of $K$. This calculation is on the full link space, where
-the same $\Omega$ is the ground vector. Group distance is
-bounded by a constant times matrix chord distance by compactness
-and the local chart. The triangle inequality on the products
-forming a face proves a uniform mean bound also for the frozen
-cost. Markov's inequality on the fraction of failures gives
-(i)--(ii), without requiring independence of that fraction.
-
-\paragraph{Spread of the conditional measure.}
-For a good pair with initial values $U_0,V_0$, the conditional
-midpoint distribution dominates a positive constant times
-ordinary normalized volume on the two unit balls in
-\[
- U=\exp(ig X)U_0,\qquad V=\exp(ig Y)V_0
-\]
-with $X,Y$ traceless Hermitian in generator coordinates.
-The constant may depend on $R$. To see this, the single-link
-free heat kernel over a time between $1/2$ and $2$ is bounded
-above by $C g^{-8}$ and below by $c_R g^{-8}$ at distances
-$\le (R+2)g$. Here and below $g$ is sufficiently small for
-the fixed $R$. For completeness the character sum at the
-identity is comparable to $g^{-8}$ by the dimension and Casimir
-formulas of Section~\ref{sec:ym-colour-bound}. The upper bound
-sums $C(j+1)^7e^{-c g^2 j^2}$ at total degree $j$.
-The lower bound restricts both highest-weight indices between
-$1/g$ and $2/g$. A first derivative costs at most an extra
-factor $\sqrt{c_{pq}}$ per representation by the generator
-square, hence its sum is $O(g^{-9})$. This proves the lower
-bound on a small fixed multiple of $g$. The same estimates with
-$g\sqrt t$ in place of $g$ at time $t$ extend it along a geodesic
-of length $(R+2)g$ by splitting the heat time into a fixed
-number of equal pieces depending on $R$. Integrate the
-intermediate positions over balls of a small fixed multiple
-of the step width. Their volumes cancel all but one inverse
-volume factor.
-
-The free midpoint density on the ball is therefore bounded
-below after the Jacobian of the chart. Conditional on that
-midpoint, the mean integrated incident potential on the
-remaining bridges is bounded by $C_R$. On either unit bridge,
-its first half is dominated by a constant times the free
-motion from the start, by the ratio of the remaining heat
-kernel to the endpoint kernel. Reverse the bridge for its
-second half. Free squared displacements have mean bounded by
-$Cg^2$ in unit time, for instance by the fundamental heat
-eigenvalue. Compare to (ii) by telescoping products. Jensen's
-inequality bounds the mean weight below by $e^{-C_R}$
-and the unconditional bridge normalization is at most one.
-This proves the claimed domination.
-
-\paragraph{Why first-order cancellations do not suffice.}
-Fix a unit colour direction with associated traceless Hermitian
-matrix $T$. On the two balls all terms in that component of
-$Z_n$ depending on this pair have oscillation at most $C/n$.
-Take the mixed difference at two independent choices of each
-coordinate. All faces using at most one link cancel. Up to
-unitary changes of the generator coordinates and a fixed
-nonzero normalization, the surviving term before taking mixed
-differences is
-\[
- \frac{f(x/n)}{ng}\operatorname{Im}\operatorname{tr}
-              (T'\exp(ig X) W\exp(-ig Y)).
-\]
-Here $T'$ is a conjugate of $T$ and $W$ is unitary. Thus its
-mixed difference has leading term $(g/n) f(x/n)$ times
-$\operatorname{Im}\operatorname{tr}(W T'(X-X')(Y-Y'))$
-after rotating one variable and cyclically reordering, with
-uniform error $O(g^2/n)$. Equivalently the matrix before the
-two differences may be any left and right unitary multiple
-of $T$. The bilinear term has mean square bounded away from
-zero over the independent balls. One can quantify this step. Put $C=A+iB$ with $A,B$ Hermitian
-and denote traceless parts by a subscript zero. The identity
-$\sum_a t^a M t^a=(\operatorname{tr}(M)I-M/3)/2$ and its
-trace pairing, applied to the square of the imaginary part, give
-\[
- \sum_{a,b}(\operatorname{Im}\operatorname{tr}(C t^a t^b))^2
- =\tfrac38\|A_0\|_{\rm HS}^2+\tfrac5{24}\|B_0\|_{\rm HS}^2
-                   +\tfrac29(\operatorname{tr} B)^2 .
-\]
-The symmetric and antisymmetric terms are orthogonal in $a,b$.
-This bounds the sum below by
-$\tfrac5{24}(\|C\|_{\rm HS}^2-(\operatorname{Re}\operatorname{tr} C)^2/3)$.
-The absolute trace is at most the sum of singular values.
-These are the magnitudes of three real numbers summing to zero,
-so their sum squared is at most $8\|C\|_{\rm HS}^2/3$.
-Indeed one magnitude is the sum of the other two, whose squares
-sum to at least half its square. For $\|T\|_{\rm HS}^2=1/2$ the
-bilinear coefficient sum is therefore at least $5/432$.
-The independent differences of ball samples have covariance a
-positive scalar times the identity in each argument. The variance
-of the pair contribution under uniform ball sampling is
-therefore at least $c g^2/n^2$, since the squared mixed
-difference is bounded in mean by sixteen times the variance.
-
-\begin{proof}[Proof of Theorem~\ref{thm:aperture-loss}]
-Given the outside data, the component of $Z_n$ is a constant
-plus a sum over independent pairs. For one good pair write
-$\phi$ for its conditional characteristic function at frequency
-$u$. The identity
-$1-|\phi|^2=\mathbb E[1-\cos(u(D-D'))]$ for two independent
-copies of its contribution $D$ allows restriction to the two
-ball samples by positivity. The oscillation bound there and
-$1-\cos v\ge c v^2$ for $|v|\le 1$ give
-\[
- |\phi|\le \exp(-c_R u^2g^2/n^2),\qquad |u|\le c n .
-\]
-Conditional multiplication and the exceptional event give
-$|\langle e^{iu Z_n^{\rm dir}}\rangle|\le
-\eta+\exp(-c_\eta u^2 n g^2)$ for a unit direction.
-Take the limit, then $\eta\downarrow0$. Integrating the
-bounded characteristic functions against the Gaussian
-coefficient distribution proves the assertion for $A_n$,
-and $A_n^2\le A_n$ gives the vector statement.
+\begin{proof}[Proof outline]
+Select $N\ge cn^3$ faces in a ball where $|f|$ is bounded below,
+thinned so that no face touches two selected pairs, whose two
+initial links lie on no transport path. Under the ground-state
+Euclidean path law, condition on everything except the midpoint
+values of the selected pairs. The conditional law of each pair
+dominates a positive multiple of volume on balls of radius of
+order $g$ about its given values. First-order contributions of a
+pair to a colour component of $Z_n$ cancel in mixed differences,
+and the surviving term that uses both links has a nonzero
+normalization. Summing the independent conditional contributions
+of the selected pairs gives a conditional variance of each colour
+component that diverges when $ng^2\to\infty$. Hence the characteristic
+function and the Gaussian aperture average tend to zero when
+$ng^2\to\infty$.
 \end{proof}
-
-There is also an exclusion for the gauge-invariant bounded
-phase $\int e^{i(\operatorname{Ad}_r\xi)\cdot Z_n}\,dr$.
-Its squared norm on $\Omega$ is the integral of the characteristic
-function at $\operatorname{Ad}_r\xi-\operatorname{Ad}_s\xi$
-over two independent rotations. The difference is nonzero almost
-everywhere for $\xi\ne0$, since the stabilizer is a proper closed
-subgroup of the connected group. Dominated convergence gives
-zero. Translating, evolving and averaging with uniformly bounded
-total weight preserves the vanishing vector norm. This rules out
-an attempt to rescue this particular comparison just by averaging
-more locations or times \emph{after} the phase readout. It leaves
-open different composite operators, different transports and
-smoothing before applying the nonlinear detector.
-
-\subsection{A calibration with two laboratories}
+\paragraph{A calibration with two laboratories.}
 \label{sec:fixed-contrast}
 
 Use $a=1/n$ in a fixed unit and $L=8 n^6$. Thus physical side
-length tends to infinity. For each receiver require the
+length tends to infinity. For each observer require the
 correspondence of its recorded advances with the combined
-generator in Section~\ref{sec:colour-labels}. Put
+generator in Section~\ref{sec:observer-clock}. Put
 $H_n=n(K-E_0)$ in these units. Let $T_n(x)$ translate the
 apparatus by the nearest lattice translation to $x$ in the
 chosen chart, using one fixed rounding convention. At lattice
@@ -370,74 +177,30 @@ the lower endpoint. Every such sequence has
 $\sup_n n g_n^2<\infty$ after discarding finitely many initial
 sizes. No monotonicity is assumed.
 \end{proposition}
-\begin{proof}
-At $g=n^{-240}$ the scaling theorem applies. Use Gaussian
-averaging of magnetic Weyls, the two spatial averages and
-Cauchy integration of the real-time readings, all bounded.
-Rounding a translation by a cell has vanishing effect on
-the limiting smooth labels as in the proof of
-Theorem~\ref{thm:colour-scaling}. The limiting covariance of a
-single colour component $B_3$ before averaging has kernel
-\[
- \frac{t^2+x_3^2-x_1^2-x_2^2}
-      {\pi^2(t^2+|x|^2)^3}
-\]
-at positive Euclidean lag $t$, by differentiating the massless
-propagator. The equal-time variance $\sigma^2$ of its $f$ test
-is at most $\|f_0\|_2\|\nabla f_0\|_2/3<4000$ by radial
-symmetry.
-Indeed the angular average of the transverse component is
-$2/3$, convolution does not increase either norm, and the
-squared norms of $f_0$ and its gradient are
-$15/(14\pi r^3)$ and $45/(4\pi r^5)$.
-
-For a fixed pair of location offsets write $c_{dt}$ for
-the covariance after smearing by $f$ at both ends. The offsets
-and smearings together perturb the separation vector by less
-than $1/4$. All four kernels are positive there. Bounding the
-transverse fraction and the distance gives
-\[
- \pi^2 c_{11}\ge
- \frac{1-2(1/4)^2/(1+(3/4)^2)}{(1+(5/4)^2)^2}>0.140,
-\]
-\[
- \pi^2 c_{21}\le\frac1{(1+(7/4)^2)^2}<0.061,\qquad
- \pi^2 c_{12}\le\frac1{(4+(3/4)^2)^2}<0.049.
-\]
-For eight colours the uncentered pair is
-$[(1+\sigma^2/m)^2-c_{dt}^2/m^2]^{-4}$. Its expansion has
-positive coefficients in $c_{dt}^2$. The constant cancels.
-Since $c_{11}^2>c_{21}^2+c_{12}^2$, every higher term has
-nonnegative contrast. Keeping just the linear term in the square,
-using $\pi^4<100$ and averaging the offsets bounds the limit below by
-\[
- \frac{4(0.140^2-0.061^2-0.049^2)}
-      {100 m^2 (5/4)^{10}}>2\delta .
-\]
-At the other endpoint Theorem~\ref{thm:aperture-loss} makes the
-contrast tend to zero. At fixed $n$ the uniformly elliptic
-family on any compact positive coupling interval has common
-operator domain and continuous resolvent. This follows also
-by factoring out the kinetic coefficient and using bounded
-perturbations. The simple ground projection is continuous,
-as are the bounded multiplication tests and positive-time
-transfers. Thus there is a crossing. An unbounded subsequence
-of $n g_n^2$ would have a further subsequence tending to
-infinity with $g_n\to0$, contradicting the same detector
-exclusion.
+\begin{proof}[Proof outline]
+At $g=n^{-240}$ Theorem~\ref{thm:colour-scaling} applies to the
+Gaussian averages of magnetic Weyls, the two spatial averages and
+the Cauchy integrals of the real-time readings, all bounded. The
+massless covariance of one magnetic component with these smearings
+gives $\pi^2c_{11}>0.140$, $\pi^2c_{21}<0.061$ and
+$\pi^2c_{12}<0.049$ for the four entries, and the eight-colour
+determinant bounds the limiting contrast below by
+$4(0.140^2-0.061^2-0.049^2)/(100m^2(5/4)^{10})>2\delta$. At
+$g=(\log n)^{-1/2}$ Theorem~\ref{thm:aperture-loss} makes the
+contrast tend to zero. At fixed $n$ the ground projection,
+multiplications and positive-time transfers depend continuously on
+$g$ on compact intervals, so a crossing exists. An unbounded
+subsequence of $ng_n^2$ would contradict the same detector
+exclusion. The rational margins are checked in
+\path{code/yang_mills/fixed_separation.py}.
 \end{proof}
+This chooses the bare parameter by a specified reading; it neither
+predicts that reading nor computes a running coupling. The fixed
+contrast lies below the free comparison for the same apertures, so
+no identification with that free theory preserving all the labels
+holds.
 
-This is a choice of the bare parameter by a specified reading,
-not a prediction of that reading or a computation of the
-physical running coupling. The endpoints come from different
-arguments. The fixed nonzero contrast is below the lower bound
-on the free comparison for the same apertures. In particular
-any identification with that free theory preserving all the
-specified labels fails. A different field normalization or
-operator dictionary could also change a contrast. This is
-not a proof of scattering.
-
-\subsection{A local positive-energy limit and an unused comparison}
+\paragraph{A local positive-energy limit.}
 \label{sec:fixed-net}
 
 Here we keep the same trajectory and allow more comparisons.
@@ -474,116 +237,25 @@ between two disjoint spatial laboratories has a nonzero vacuum
 reading at some finite delay. All these assertions hold for
 every limit of the specified kind.
 \end{theorem}
-
-\begin{proof}
-We first construct a single limit for the joint readings.
-Translating a smearing
-density changes the operator norm by at most its $L^1$ change
-times the original uniform norm bound. Use countable dense
-sets of smearings and words, including reflected and translated
-labels. A single diagonal extraction gives convergence of every
-word by boundedness, extending by these norm estimates. Positive
-squares remain positive. The GNS construction gives bounded
-operators, since the same argument applies to
-$X^*(\|A\|_{\rm bound}^2-A^*A)X$. Finite spacetime translations
-of the smearing densities preserve the limiting laws. At finite
-$n$ approximate the spatial translation by a lattice translation
-with error tending to zero in $L^1$ on each density. Actual
-lattice translations commute with evolution and preserve the
-vacuum. The resulting translations are strongly continuous on
-the cyclic vectors and hence on their completion. An integrable
-time filter whose transform vanishes on nonnegative energies
-annihilates every vector obtained by translating a word on
-$\Omega_n$. Passing the resulting quadratic forms to the limit
-by dominated convergence proves positive energy. This argument
-uses the spectral sign of $e^{-itH_n}$ for the ordered comparison.
-Time regularization by smooth densities gives a dense family
-of vectors with finite energy moments.
-
-For two factors, conjugate away a common time and apply
-\eqref{eq:rotor-cut} before integrating their smearing labels.
-For strictly separated compact regions the exponential beats
-the polynomial prefactors uniformly. The same holds for products
-by the commutator rule. Thus the algebras generated in bounded
-regions, with inclusion by construction, have the asserted
-locality. The definition uses no spatial rotation invariance
-beyond the available cubic rotations.
-
-\paragraph{A local vector with bounded energy.}
-For a specific member of this family take $C_n$ and smear in
-real time with a smooth nonnegative probability density $\psi$
-supported in $[-b,b]$, $b=\delta/16$. Denote the limit by $C$,
-$v=(C-\langle C\rangle)\Omega$ and its joint energy-momentum
-measure by $\nu$. Since $0\le C\le1$, $\nu$ has mass at most
-$1/4$. The smearing changes the contrast by at most $4b/e$.
-The spectral multiplier changes from one to $|\widehat\psi(E)|^2$,
-with difference bounded by $2bE$. The time difference contributes
-$e^{-E}-e^{-2E}$, the spatial difference has norm at most two,
-and $E e^{-E}\le1/e$. The Euclidean comparison passes to the
-limit by Cauchy integration of bounded real-time readings.
-Consequently
-\begin{equation}\label{eq:fixed-band}
- \int (e^{-E}-e^{-2E})(\cos p_3-\cos 2p_3)\,d\nu
-             \ge 3\delta/4 .
-\end{equation}
-Here $p_3$ is the third momentum in the stated physical chart.
-In particular $\|v\|^2\ge3\delta/2$ and
-$\|H v\|\le\|\psi'\|_1$ for the limiting time generator $H$.
-The same derivative bound holds before the limit.
-
-The absolute integrand in \eqref{eq:fixed-band} is at most
-$1/2$. It is at most $\delta/2$ off the set
-\[
- \delta/4\le E\le\log(4/\delta),\qquad |p_3|\ge\delta ,
-\]
-by $e^{-E}-e^{-2E}\le\min(E,e^{-E})$ and
-$|\cos p_3-\cos 2p_3|\le|p_3|$. Thus that set carries mass at
-least $5\delta/4$. The spatial smearing gives
-$\int |p|^2\,d\nu\le\sum_i\|\partial_i h\|_1^2$.
-Adding the cut $|p|\le2(\sum_i\|\partial_i h\|_1^2/\delta)^{1/2}$
-retains mass at least $\delta$. Cubic copies give tests along
-each axis. The test does not imply that all other spectral
-weight has a positive lower edge.
-
-\paragraph{An unused reading in one laboratory.}
-Write $C_v(t)=\langle v,e^{-tH}v\rangle$. Equation
-\eqref{eq:fixed-band} requires
-$C_v(1)-C_v(2)\ge 3\delta/8$.
-It follows that $C_v(1)\ge3\delta/8$ and by Cauchy--Schwarz
-$C_v(2)\ge9\delta^2/16$. These are comparison bounds at a
-single site after the additional real-time smearing. They
-were not used to choose $g_n$.
-
-\paragraph{An actual causal response.}
-Write $C(t)$ for the real-time translate and $C_{\pm d}$ for
-the two spatial translates by $\pm d\mathbf e_3$. Set
-\[
- S(d,t)=\frac i4\sum_{\pm}\langle[C(t),C_{\pm d}]\rangle .
-\]
-By the joint spectral theorem this is
-$\int\sin(tE)\cos(dp_3)\,d\nu$. The identity
-\[
- e^{-E}-e^{-2E}=\int_0^\infty
- k(t)\sin(tE)\,dt,\qquad
- k(t)=\frac{2}{\pi}\left(\frac{t}{1+t^2}-\frac{t}{4+t^2}\right)
-\]
-follows by sine inversion, including at zero. The kernel is
-positive with integral $2\log 2/\pi$. The left side of
-\eqref{eq:fixed-band} therefore equals the $k$-weighted
-integral of $S(1,t)-S(2,t)$. The kernel tail after $T$ is
-at most $3/(\pi T^2)$ and the response difference has modulus
-at most $1/2$. Take $T=2/\sqrt{\delta}$. The remaining integral
-through $T$ exceeds $\delta/2$. Thus for some $d=1$ or $2$
-and some delay satisfying
-\[
- 0.76/v_*-2b\le t\le 2/\sqrt{\delta}
- \quad\text{one has}\quad
- |S(d,t)|\ge \pi\delta/(8\log 2).
-\]
-The lower time cut follows by locality, using the two apparatus
-radii. This proves the real-time assertion.
+\begin{proof}[Proof outline]
+A diagonal extraction over countable dense sets of smearings and
+words gives convergence of every ordered word, and the GNS
+construction gives bounded operators. Lattice translations commute
+with the evolution and preserve the vacuum, so the limiting
+translations are strongly continuous. An integrable time filter
+whose transform vanishes on nonnegative energies annihilates every
+translated word at each $n$, which passes positive energy to the
+limit. Locality outside the cone of speed $v_*$ follows from
+\eqref{eq:rotor-cut}. For the time-smeared vector $v$ built from
+$C_n$, the calibration $D_n(g_n)=\delta$ and the spectral bound
+$Ee^{-E}\le1/e$ give $C_v(1)-C_v(2)\ge3\delta/8$, hence a
+nonconstant local vector with positive finite energy and positive
+weight at nonzero momentum. Writing the commutator of two spatial
+translates as $\int\sin(tE)\cos(dp_3)\,d\nu$ and using
+$e^{-E}-e^{-2E}=\int_0^\infty k(t)\sin(tE)\,dt$ with an explicit
+integrable kernel $k$, the same contrast forces a nonzero
+commutator at some finite delay.
 \end{proof}
-
 The sign and magnitude of the response can be compared using
 the two orders, or by differentiating a weak local unitary
 perturbation in the remote laboratory. In particular an array
@@ -592,21 +264,9 @@ same calibration and transfer law. The bounds are conservative.
 They do not assert that a finite instrument resolves their
 smallest values.
 
-\paragraph{What the extraction supplies.}
-The time and length labels here are those of a supplied cubic
-program with the calibrated correspondence to each receiver's
-modular advances. The limiting laws come from one subsequence
-for all the chosen comparisons. The construction proves neither
-uniqueness of that subsequence nor equality of different choices
-of routes at fixed physical size. The same matched labels give
-the same probabilities for the receivers on the chosen domain.
-These statements do not supply a Poincar\'e action, the
-relativistic spectrum condition, a unique vacuum in the limit,
-the ultraviolet operator products of pure Yang--Mills or a
-uniform positive lower edge for the full local spectrum.
-In particular the tuning forces $g_n^2=O(1/n)$. It does not
-construct a logarithmically running interacting theory.
-On that trajectory Theorem~\ref{thm:aperture-loss} shows the
-need for a renormalized local comparison surviving
-the accumulated fluctuations before the observer forms the
-nonlinear reading.
+The time and length labels are those of a supplied cubic program
+with the calibrated correspondence to each observer's modular
+advances, and the limiting laws come from one subsequence for all
+the chosen comparisons. The construction proves neither uniqueness
+of that subsequence nor a Poincar\'e action, and the tuning forces
+$g_n^2=O(1/n)$.

@@ -1,7 +1,7 @@
 \section{When does a repair gap imply a physical gap?}
 \label{sec:repair-comparison}
 
-Consider two distinct questions. Does the matter seen by receivers
+Consider two distinct questions. Does the matter seen by observers
 of one fixed law select a particular gauge group? Can one construct
 a family of observer comparisons for an arbitrary compact simple
 group $G$? Only the latter quantifier occurs in the Clay problem.
@@ -12,8 +12,7 @@ For a lower bound we can dispense with equality of the two
 generators. The measured premise concerns conditional readings
 on the same vacuum as the physical transfer. We illustrate
 this on the full compact link spaces of
-Section~\ref{sec:full-haar-finite-source}. No realization of these
-conditional operations by ordinary seam repair is presumed.
+Section~\ref{sec:full-haar-finite-source}.
 
 \subsection{A bound that depends on the faces at one link}
 
@@ -115,56 +114,6 @@ mixing problem for the actual conditional laws. Even at fixed
 volume an update with different conditional weights need not
 satisfy the estimate.
 
-\subsection{A repair with a direct energy comparison}
-
-There is a second choice which avoids a worst-case density ratio
-in the comparison. Let $\rho=\Omega^2$ and choose a probability
-law $\lambda$ on the Lie algebra invariant under the adjoint action
-and $X\mapsto-X$, supported on $\|X\|\le1$. A proposal changes
-one link along $U_e(t)=\exp(t\ell X)U_e$, with $\ell>0$ and
-$0\le t\le1$, leaving the other links fixed. Write $U(t)$ for
-the whole configuration and set
-\[
- w(U,X,e)=\min\left\{\rho(U),\rho(U(1)),
-       \left(\int_0^1\frac{dt}{\rho(U(t))}\right)^{-1}\right\}.
-\]
-Propose at rate $2\alpha/\ell^2$ per link and accept with
-probability $w/\rho(U)$. Only density ratios enter. This is a
-specific mathematical repair on the vacuum distribution.
-Its rate is in the physical units of $H$.
-
-\begin{proposition}[Comparison without a density-ratio prefactor]
-\label{prop:repair-path}
-This repair preserves the invariant sector, is reversible for
-$\pi$ and has quadratic form
-\[
- {\cal J}(f)=\frac{\alpha}{\ell^2}\sum_e
- \int w(U,X,e)|f(U(1))-f(U)|^2\,dU\,d\lambda(X)
- \le \langle\Omega f,(H-E_0)\Omega f\rangle .
-\]
-Thus a lower bound for its gap on invariant functions is a lower
-bound for the physical gap at the same cutoff.
-\end{proposition}
-\begin{proof}
-A gauge transformation conjugates the proposal at its initial
-vertex. Reversal sends $(U,X)$ to $(U(1),-X)$, preserves the
-product reference measure and reverses the interpolating path.
-The weight is unchanged, giving detailed balance and the displayed
-form with the usual factor one half. By Cauchy--Schwarz on the path,
-\[
- w|f(U(1))-f(U)|^2
- \le \ell^2\int_0^1 \rho(U(t))|\nabla_e f(U(t))|^2\,dt .
-\]
-For fixed $X,t$, the map $U\mapsto U(t)$ preserves product Haar
-measure. Integration and the ground equation give the result.
-\end{proof}
-
-The interpolation term matters. If the density in the middle
-of a path is very small, using only the endpoint densities can
-assign a large repair rate to a crossing with very small physical
-cost. Here that obstruction moves into the mixing estimate.
-Neither proposition supplies fast mixing of this distribution.
-
 \paragraph{A four-record control.}
 Even complete agreement on the stationary frequencies can conceal
 a failing comparison. Give the four outcomes on a cycle weights
@@ -186,50 +135,10 @@ $2\epsilon,2,2+2\epsilon$ and for $R$ they are
 $2+2\epsilon,2,2+2\epsilon$. Thus the repair gap is always two
 while the first gap tends to zero. The normalized delayed comparison
 of the first vector in the two dynamics is $e^{-2\epsilon h}$ and
-$e^{-(2+2\epsilon)h}$ respectively. Receivers can distinguish the
+$e^{-(2+2\epsilon)h}$ respectively. Observers can distinguish the
 dynamics even though every one-time histogram agrees.
 The two-step path through outcome 1 permits a shortcut conductance
 $\epsilon/2$ by Cauchy--Schwarz. With this weight the modified
 repair form is at most $2E$. This example concerns the logical
 implication and makes no identification with a gauge theory.
 
-\subsection{The observable test under refinement}
-
-Choose one of these repairs at every cutoff. For conditional
-resampling multiply its rate gap by the comparison factor in
-Theorem~\ref{thm:repair-comparison}. For the path update use the
-gap with the displayed proposal rate. Call the resulting physical
-lower bound $m_r$. The rates must use the generator calibrated
-against the receivers' modular advances. A recorded tick is a
-write. A simulated proposal count alone cannot set $\alpha$.
-
-Suppose the full ordered local comparisons converge on a common
-family reconstructing a positive-energy theory, including a dense
-span of centered local vectors in the vacuum complement. For a
-fixed physical Euclidean lag $h>0$, let $G_r,T_r$ be the zero-lag
-and delayed matrices of Theorem~\ref{thm:one-lag}. If
-$\liminf_r m_r\ge m>0$, then on every finite list
-\[
- T_r\preceq e^{-hm_r}G_r
- \quad\Longrightarrow\quad T\preceq e^{-hm}G .
-\]
-Indeed apply the finite spectral theorem to each linear combination
-and pass to the limit on that list. One surviving positive delayed
-diagonal entry gives a finite upper bound for the spectral edge.
-Observers 1 and 10 can compare both matrices through the ordered
-experiments of Theorem~\ref{thm:one-lag}. They must use the same
-preparation, translated tests and calibrated lag. This implication
-requires neither convergence of the repair generators nor equality
-of their spectra to the physical spectra.
-
-Two issues remain separate. First, a positive gap at every cutoff
-allows $m_r\to0$. Even a fixed unit repair gap can give a vanishing
-lower bound when the comparison factor tends to zero. Second,
-for each $G$ the limiting readings must actually define pure
-Yang--Mills on $\mathbb R^4$ with the required axioms. In particular
-one must identify local curvature observables and their
-short-distance behavior under renormalization~\cite{jaffe-witten}.
-A positive threshold for a different theory cannot supply that
-identification. A single finite sphere can test premises of this
-argument. The limiting statement requires a family and proof of
-the estimates along it.
