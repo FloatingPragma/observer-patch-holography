@@ -24,6 +24,9 @@ def run():
             body(Path(__file__).with_name("Four.lean")),
             body(Path(__file__).parent.parent / "scatter/Modular.lean"),
             body(Path(__file__).parent.parent / "scatter/Split.lean"),
+            body(Path(__file__).parent.parent / "inclusion/Journal.lean"),
+            body(Path(__file__).parent.parent / "survival/Flux.lean"),
+            body(Path(__file__).parent.parent / "survival/Balance.lean"),
         ]
     )
     with tempfile.TemporaryDirectory() as temp:

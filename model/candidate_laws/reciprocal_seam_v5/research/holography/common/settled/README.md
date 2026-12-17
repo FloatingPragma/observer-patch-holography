@@ -4,6 +4,11 @@
 
 The common input is [Reciprocal Seam v5](../../../../SPEC.md) job `20261216-v5-r13952-02`, seed 2026120202, Level 202 shot 0, [manifest](../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the completed primary visit list. The name of this directory refers to those written outcomes. It does not assert that every remaining strict edge has been resolved. Neither schedule order nor the version on a different home sets an observer's elapsed time.
 
+## A spatial prediction from a local action transfer
+
+* **2a.** [Two modular clock readings](clockmatch/README.md) fix the exposure comparison. With the same mean active count, the [nested public journal](inclusion/README.md) can distinguish transfers that are invisible to a pooled receiver. A [neutral probe](stationprobe/README.md) reads a separate phase shift whose sign depends on the bearing.
+* **2b.** [Relay visits](survival/README.md) predict a smaller area at fixed volume and a smaller volume at fixed range in the specified Fisher metric. [Eight tests](survival/JOIN.md) compare this response with the journal. [The finite proof](survival/BALANCE.md) explains the agreement, its grid correction and what depends on calibration. The [angular experiment](skywalk/README.md) derives the spatial differential operator from two different signal comparisons. The records leave the absolute coupling and the physical choice of ruler open.
+
 ## Overlapping surveys and the measured exchange line
 
 [Summary and Lean proofs](scopes/README.md) · [Independent chord](scopes/CHORD.md) · [De Sitter inference](scopes/OVERLAP.md) · [Four planes](scopes/FOUR.md) · [Held area test](scopes/HELD.md)

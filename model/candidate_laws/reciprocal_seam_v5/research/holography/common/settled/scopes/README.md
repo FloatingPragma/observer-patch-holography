@@ -2,6 +2,8 @@
 
 **The finite implication reaches all ten tensor components for the calibrated homogeneous variation. The physical identification remains open.** On the chosen v5 instruments, a count at B and D predicts the sign and size of a change of angular area reconstructed from separate signals and clock records. The area prediction fails when the same source counts accompany a different volume constraint. The proof requires a reason to use these comparisons for the same physical region.
 
+[A localized variation](../survival/JOIN.md) compares two separate observers' records at eight apertures. [Its implication](../survival/BALANCE.md) concerns one spatial slice. [The angular extension](../skywalk/README.md) identifies the corresponding normal constraint on a calibrated hemisphere.
+
 ## Registration
 
 All experiments here use the [Holographic World opening](../sky/METRIC.md) of [Reciprocal Seam v5](../../../../../SPEC.md#release-and-detection), job `20261216-v5-r13952-02`, seed 2026120202, shot 0, Level 202 fork 204. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [111-home extract](../returns/sites.json) has SHA-256 `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. Observer 0 and the six receivers in [the opening](views.json) agree on the addresses. Add 1600534000 to D,B,A,C,H,J = 782,777,730,731,728,776 in path order. The archive supplies those links, fields and one D outcome. The counts below are aggregated draws of simulated matched follow-ups. A turn specifies an operation, never a common time step.

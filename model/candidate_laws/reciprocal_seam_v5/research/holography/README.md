@@ -8,6 +8,8 @@ The evidence is one recorded primary pass of Reciprocal Seam v5, job `20261216-v
 
 ## Entropy and the measured volume response
 
+**[Does the statistical ruler contract?](common/settled/survival/JOIN.md)** With one set of v5 offers, polar signals predict an entropy slope of .12523 ± .00231. A [nested public journal](common/settled/inclusion/README.md) gives .12541 ± .01152. The [finite proof](common/settled/survival/BALANCE.md) names the calibration and the spatial discretization error. [A competing delay](common/settled/stationprobe/README.md) reverses when the bearing is changed. The physical ruler remains to be identified.
+
 **[Where did the same total action go?](common/settled/scatter/REDISTRIBUTION.md)** The local clock comparison resolves a transfer that the pooled receiver misses. [Two shell comparisons](common/settled/scatter/CUTS.md) would fix the corresponding curvature changes. [The Lean proof](common/settled/scatter/Split.lean) leaves the physical area, clock and source identifications explicit.
 
 **[A clock on the delivered signal](common/settled/scatter/ECHO.md).** Two contact exposures realize a modular step on three distinguishable alternatives. Retaining each active label gives the predicted radial action slope. [An independent detector](common/settled/scatter/LOAD.md) can read its transfer. The proper-time interpretation and the [frame-dependent energy test](common/settled/scatter/FRAMES.md) remain essential.
