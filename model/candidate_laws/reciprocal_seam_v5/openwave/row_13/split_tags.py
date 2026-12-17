@@ -52,11 +52,11 @@ def interrupt(g, ids, w, ket, b, selected, forms):
         assert np.max(abs(mass.sum(0).reshape(-1, 252).sum(0) - 1 / 252)) < 1e-13
         stats.append((y.sum(1), mass.reshape(252, -1, 252).sum(1)))
     np.testing.assert_allclose(stats[0][1], stats[1][1], rtol=0, atol=1e-13)
-    return dict(
-        odds_b=u.record(odds_b),
-        free=u.record(stats[0][0]),
-        marked=u.record(stats[1][0]),
-    )
+    return {
+        "odds_b": u.record(odds_b),
+        "free": u.record(stats[0][0]),
+        "marked": u.record(stats[1][0]),
+    }
 
 
 def trial(g, arm, held, frame, ref):
@@ -110,12 +110,12 @@ def trial(g, arm, held, frame, ref):
                 )
         if t < 128:
             x = gates[t % 4] @ x
-    return dict(
-        delayed=delayed,
-        direct=visits,
-        minima_27_128=u.record(np.min(window, axis=0)),
-        sign_at_a=control,
-    )
+    return {
+        "delayed": delayed,
+        "direct": visits,
+        "minima_27_128": u.record(np.min(window, axis=0)),
+        "sign_at_a": control,
+    }
 
 
 def report():
@@ -129,9 +129,11 @@ def report():
     frame = u.embedding(g)
     return {
         k: ref[k] for k in ("manifest", "homes", "draws", "width", "unit", "rows")
-    } | dict(
-        columns=FIELDS, N=trial(g, "N", 4, frame, ref), P=trial(g, "P", 5, frame, ref)
-    )
+    } | {
+        "columns": FIELDS,
+        "N": trial(g, "N", 4, frame, ref),
+        "P": trial(g, "P", 5, frame, ref),
+    }
 
 
 if __name__ == "__main__":

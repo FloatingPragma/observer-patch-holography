@@ -42,16 +42,16 @@ def test_exact_score_on_all_splits_and_whole_signed_space():
 def test_four_local_settings():
     # Sum the four same-answer effects for a pair: identity plus swap.
     # Fourier phases with linear and quadratic coefficients summed mod 3.
-    for i, j, k, l in product(range(3), repeat=4):
-        same = int(i == j == k == l)
+    for i, j, k, m in product(range(3), repeat=4):
+        same = int(i == j == k == m)
         powers = [
-            (a * (i * i + j * j - k * k - l * l) + b * (i + j - k - l)) % 3
+            (a * (i * i + j * j - k * k - m * m) + b * (i + j - k - m)) % 3
             for a, b in product(range(3), repeat=2)
         ]
         assert powers.count(1) == powers.count(2)
         assert 9 * same + powers.count(0) - powers.count(1) == 9 * (
-            (i, j) == (k, l)
-        ) + 9 * ((i, j) == (l, k))
+            (i, j) == (k, m)
+        ) + 9 * ((i, j) == (m, k))
     # With failure sum <=.0001 the product bound stays below .0005.
     assert 2 * 0.0001 / (1 - 1 / sqrt(3)) < 0.0005
 
