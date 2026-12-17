@@ -17,7 +17,7 @@ const release=source('v5-release.js',
   'ea17eda7da716e9a383d2326124a7a6cedfd5a34d06b367a7205f5b6bd11bc68');
 const {input,free}=await import(url(
   release.replace("'./v5-kernel.js'",JSON.stringify(url(kernel)))+'\nexport {input,free};\n'));
-const {edges,words,middle,clock}=JSON.parse(readFileSync(0,'utf8'));
+const {edges,words,middle,clock,period}=JSON.parse(readFileSync(0,'utf8'));
 const weight=({z:[x,y]})=>x*x+y*y;
 
 function measure(label,background,initial,delta) {
@@ -81,7 +81,47 @@ function durations({delivery,plans,fields}) {
   return results;
 }
 
-console.log(JSON.stringify(clock?durations(clock):[
+function releaseTrain({label,background,fields,layers,weights,offset}) {
+  const word=Array(8).fill(background);
+  word[0]=label;
+  const launches=[input(word,fields)];
+  function layer(terms,keys) {
+    // At most one exchange can move the sole tracer. Every term pays
+    // all electric prices once, including a tracer outside the matching.
+    const bank=new Map();
+    for (const t of terms) {
+      const position=t.word.indexOf(label);
+      const k=keys.find(j=>edges[j].includes(position)) ?? keys[0];
+      for (const out of free([t],edges[k],k)) {
+        const seat=out.word.indexOf(label);
+        const old=bank.get(seat);
+        if (old===undefined) bank.set(seat,out);
+        else {
+          assert.deepEqual(old.fields,out.fields);
+          assert.deepEqual(old.word,out.word);
+          old.z=[old.z[0]+out.z[0],old.z[1]+out.z[1]];
+        }
+      }
+    }
+    return [...bank.values()];
+  }
+  const rows=Array.from({length:2},()=>Array.from({length:4},()=>Array(8).fill(0)));
+  let v=launches;
+  for (let n=0;n<offset+weights.length;n++) {
+    if (n>=offset) {
+      const after=layer(layer(v,[0,2]),[4,6]);
+      for (const [j,terms] of [v,after].entries()) {
+        assert.ok(Math.abs(terms.reduce((s,t)=>s+weight(t),0)-1)<1e-10);
+        for (const t of terms)
+          rows[j][n%4][t.word.indexOf(label)]+=weights[n-offset]*weight(t);
+      }
+    }
+    for (const keys of layers) v=layer(v,keys);
+  }
+  return rows;
+}
+
+console.log(JSON.stringify(period?releaseTrain(period):clock?durations(clock):[
   measure(4,0,[0,0,0,0,1,0,-1],0),
   measure(5,1,Array(7).fill(-2),4),
   measure(5,0,Array(7).fill(-2),3),
