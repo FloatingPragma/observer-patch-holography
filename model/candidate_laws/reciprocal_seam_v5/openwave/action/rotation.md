@@ -22,6 +22,9 @@ preserves the flag across this visit and factors the same spectator
 turn out of both orders. The inverse assumes one common local operation
 independent of spectators.
 
+[Three contrasts on separate pairs](lifts.md) test the frequency
+ambiguity within the common exchange and electric action.
+
 ## Two output questions
 
 At B let the flagged components of N and P be $v|54⟩$ and $w|45⟩$.

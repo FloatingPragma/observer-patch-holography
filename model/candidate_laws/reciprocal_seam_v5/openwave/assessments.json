@@ -353,7 +353,13 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/outward_work.json",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/outward_work.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/test_branch_energy.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/test_outward_work.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_13/test_outward_work.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/lifts.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/lifts.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/lifts.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_lifts.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_three_rates.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/three_rates.md"
     ],
     "row_review": {
       "reading": "Six comparisons bound exchange and electric changes on one contact.",
@@ -427,7 +433,11 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/selector.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_accepted_transfer.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_bridge.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_selector.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_selector.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/reference_phase.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/reference_phase.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/reference_phase.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_reference_phase.py"
     ],
     "row_review": {
       "reading": "The neutral minimum has a positive outer rim.",
@@ -438,7 +448,7 @@
   },
   "OW-15": {
     "status": "open",
-    "note": "After the specified delay, over 98% of charge switches miss the opposite minimum. Excitation costs relative to controls in each destination survive unknown offsets. A common rest reference and independently predicted absolute masses remain open.",
+    "note": "Over 98% of charge switches miss the opposite minimum after a randomized delay. Two visits constrain relative phase shifts on one contact. A uniform shift per unit charge across the neutral ten is invisible. Predict both rest energies on one independent scale.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/openwave/baryons/REACTION.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/README.md",
@@ -472,7 +482,17 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/selector.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_accepted_transfer.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_bridge.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_selector.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_selector.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/lifts.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/lifts.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/lifts.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_lifts.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/reference_phase.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/reference_phase.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/reference_phase.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_14/test_reference_phase.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_three_rates.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/three_rates.md"
     ],
     "row_review": {
       "reading": "A charge switch usually excites the receiving system.",
@@ -643,7 +663,13 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/action/rotation.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_polarization.py",
       "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_resistance.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_rotation.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_rotation.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/lifts.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/lifts.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/lifts.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_lifts.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/test_three_rates.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/action/three_rates.md"
     ],
     "row_review": {
       "reading": "One detuned contact mimics a coupling that changes with distance.",
@@ -757,7 +783,17 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_26/alternative.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_26/enclosed.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_26/test_alternative.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/row_26/test_enclosed.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_26/test_enclosed.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/bearing_candidates.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/bearing_candidates.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/bearing_candidates.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/test_bearing_candidates.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/AIM.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/test_aim.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/occupied_mirrors.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/occupied_mirrors.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/occupied_mirrors.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/test_occupied_mirrors.py"
     ],
     "row_review": {
       "reading": "Monitored arrivals give inverse-square counts.",
@@ -768,7 +804,7 @@
   },
   "OW-27": {
     "status": "open",
-    "note": "The paired clock and tagged returns exclude a common static vacuum interpretation for either radial direction on both World lines. An oblique echo separates two remaining metrics. Test light delay and bending with one calibrated source.",
+    "note": "The paired clock and tagged returns exclude a common static vacuum interpretation on either guide. A sign comparison resolves a detector angle. Positive occupancy separates the two routes, whose first-return distributions agree on the monitored tree. Match those paths to a calibrated light signal, clock and bearing.",
     "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/openwave/world/METRIC.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/echo/survey.json",
@@ -827,7 +863,17 @@
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_26/alternative.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_26/enclosed.md",
       "model/candidate_laws/reciprocal_seam_v5/openwave/row_26/test_alternative.py",
-      "model/candidate_laws/reciprocal_seam_v5/openwave/row_26/test_enclosed.py"
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_26/test_enclosed.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/bearing_candidates.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/bearing_candidates.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/bearing_candidates.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/test_bearing_candidates.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/AIM.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/test_aim.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/occupied_mirrors.json",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/occupied_mirrors.md",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/occupied_mirrors.py",
+      "model/candidate_laws/reciprocal_seam_v5/openwave/row_27/test_occupied_mirrors.py"
     ],
     "row_review": {
       "reading": "The tested clocks and echoes exclude three static vacuum geometries.",

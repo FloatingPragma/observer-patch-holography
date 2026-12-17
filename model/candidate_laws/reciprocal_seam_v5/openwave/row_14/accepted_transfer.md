@@ -11,6 +11,10 @@ specified signed sector.
 | N → P | .01356 | .017 | 3.968 |
 | P → N | .01916 | .016 | 3.503 |
 
+[A separate phase comparison](reference_phase.md) resolves relative
+shifts on an active link. A uniform shift per charge across the whole
+neutral system remains invisible.
+
 **2b.** Use the [same ten World homes](../baryons/GUIDE.md), v5
 `20261216-v5-r13952-02`, shot zero. The [check](test_accepted_transfer.py)
 matches the manifest and addresses in both receipts. Supply the same

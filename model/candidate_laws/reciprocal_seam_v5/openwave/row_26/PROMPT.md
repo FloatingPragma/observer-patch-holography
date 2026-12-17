@@ -111,7 +111,10 @@ transverse area and radial distance measurements could distinguish
 it. The parked clock and the unoccupied mirror use different
 apparatus on separate copies. Their common physical interpretation
 requires evidence. A [matched oblique comparison](alternative.md)
-separates the two alternatives at the proposed resolution. With
+separates the two alternatives at the proposed resolution.
+[Signed directions](../row_27/AIM.md) meet the detector angle bound,
+but the [tested branches](../row_27/bearing_candidates.md) share one
+near response. With
 a [variable mass profile](enclosed.md), even a fixed ruler and
 positive active density leave the cosmological term undetermined.
 
