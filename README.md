@@ -45,8 +45,8 @@ brings no news.
 That is the entire program. What its repairs leave standing are the laws of
 physics.
 
-- **One history.** Whatever order the cells work in, the same shared history
-  comes out. Checked in Lean for every finite network.
+- **One history.** Whatever order the neighbours compare notes in, the same
+  shared history comes out. Checked in Lean for every finite network.
   [Consensus paper](paper/reality_as_consensus_protocol.pdf)
 - **The forces of the Standard Model.** Twelve ports that answer faithfully and
   turn with the cell leave exactly one algebra of forces, su(3) ⊕ su(2) ⊕ u(1):
@@ -56,9 +56,10 @@ physics.
 - **Quantum rules for records.** Each record is local, distant observers cannot
   signal to each other, and probabilities add over disjoint events.
   [Foundations](model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md)
-- **Particles are what repair cannot remove.** On all 352 complete pairs of
-  unlike charges in the records, an observer can tell its partner's charge from
-  a copied order at arbitrarily late visits.
+- **Particles are what repair cannot remove.** Take any of the 352 complete pairs
+  of unlike charges found in the records and let it run. However late an observer
+  of the pair looks, its own charge readings show the two partners trading places
+  as a wave does.
   [Particle paper](paper/deriving_the_particle_zoo_from_observer_consistency.pdf) ·
   [Excitations in the Collider](https://ldc.floatingpragma.ai/v5/catalogue.html)
 
@@ -88,13 +89,14 @@ together.
   tested family of charts it takes three dimensions of space to hold it.
   [Holographic reconstruction](model/candidate_laws/reciprocal_seam_v5/research/holography/README.md) ·
   [Holographic world](https://ldc.floatingpragma.ai/v5/?mode=world)
-- **De Sitter space.** With a ruler, a distance and a clock calibrated, the
-  observers read the static de Sitter patch: empty space with a positive
-  cosmological constant, seen from inside.
+- **De Sitter space.** On prepared continuations, and with a ruler, a distance and
+  a clock calibrated, the observers read the static de Sitter patch: empty space
+  with a positive cosmological constant, seen from inside.
 - **Gravity.** What is inside a ball has to fit on its boundary. When the
   boundary is full, more entropy inside means less boundary around the same
-  volume, and that is curvature. The same balance, read on small balls in ten
-  frames, is Einstein's equation. The balance is a theorem. On prepared
+  volume, and that is curvature. The same balance, read on small balls by ten
+  observers in different motion, gives Einstein's equation. The balance is a
+  theorem. On prepared
   continuations of the level 202 records the calibrated readings contract as it
   says. An independent area survey and an independent clock on the same events
   are the remaining link.
@@ -134,21 +136,22 @@ they are future humans. Three things speak for it.
 - **The pieces fit.** One local rule carries the forces of the Standard Model,
   quantum records and the geometry behind gravity in the same process.
 - **The size sets the cosmos.** General relativity takes the cosmological
-  constant as an input. Here one whole number is chosen, the 202 splits. Give
-  each cell its calibrated area, read the screen as a cosmic horizon, and out
-  come a cosmological constant 1.7% below the Planck satellite's value, an
-  expansion rate of 66.79 km/s/Mpc (Planck: 67.4 ± 0.5), an age of 13.92 billion
-  years and cosmic acceleration starting at redshift 0.63. One split more or
-  fewer misses the cosmological constant by a factor of four, so there is nothing
-  to tune. The DESI fit wants a vacuum 4.3 standard deviations stronger, and the
-  distance ladder a faster expansion.
+  constant as an input. Here it follows from one whole number. The distances of
+  galaxies and the ages of stars allow 202 splits and no other count. The area of
+  one cell comes from the electromagnetic coupling. Read the screen as a cosmic
+  horizon, and the cosmological constant comes out 1.7% below the Planck
+  satellite's value. One split more or fewer misses it by a factor of four, so
+  there is nothing to tune. With Planck's share of matter the expansion rate is
+  66.79 km/s/Mpc (Planck: 67.4 ± 0.5) and the age 13.92 billion years. The DESI
+  fit wants a vacuum 4.3 standard deviations stronger, and the distance ladder a
+  faster expansion.
   [Constants and comparisons](cosmology/README.md)
 
 The proof has to come from experiment, and that work is in progress. We study
 which fields observers reconstruct and where their predictions part from general
-relativity and the Standard Model. Such predictions are
+relativity and the Standard Model. Each prediction is
 [frozen on the Bitcoin blockchain](docs/FROZEN_PREDICTION_LADDER.md) before the
-comparison.
+data that decide it.
 [Main paper](flagship/from_observer_consensus_to_standard_physics.pdf) ·
 [The basis](docs/BASIS.md)
 

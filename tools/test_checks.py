@@ -31,6 +31,13 @@ def test_a_module_outside_every_library_is_reported(tmp_path: Path) -> None:
     assert check_lean_library.unreached(tmp_path) == ["Part.Two"]
 
 
+def test_the_page_quotes_frozen_text_word_for_word() -> None:
+    row = {"id": "FZ-99", "status": "frozen_attested", "content": "a", "kill_band": "b", "comparison_protocol": "c", "content_sha256": "d"}
+    assert check_custody.misquoted({"rows": [row]}, "a b c d") == []
+    assert len(check_custody.misquoted({"rows": [row]}, "a b c")) == 1
+    assert check_custody.misquoted({"rows": [row | {"status": "registered_pending_freeze"}]}, "") == []
+
+
 def test_custody_reads_paths_out_of_prose() -> None:
     value = {"a": ["evidence/custody/x/target.md: kept", "evidence/custody/y."], "b": 3}
     assert check_custody.named_files(value) == {"evidence/custody/x/target.md", "evidence/custody/y"}

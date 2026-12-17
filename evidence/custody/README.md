@@ -19,10 +19,10 @@ bytes from that revision and pass that file to `ots verify -f`. The FZ-02 custod
 erratum has a hash binding but no detached timestamp of its own. All other
 artifacts, including every target and decision rule, retain their original bytes.
 
-The append-only `bitcoin_upgrades_2026-10-04/` directory holds upgraded
-copies of all 23 archived FZ-02, FZ-10, FZ-11 and FZ-12 proofs. Its
-`upgrade_audit.json` binds each copy to the unchanged original proof and
-artifact and records six Bitcoin block headers. Run
+The append-only `bitcoin_upgrades_<date>/` directories hold completed copies of
+all 29 FZ-02, FZ-10, FZ-11, FZ-12, FZ-13 and FZ-15 proofs. Each
+`upgrade_audit.json` binds its copies to the unchanged original proofs and
+files and records the Bitcoin block headers they lead to. Run
 `python3 tools/verify_bitcoin_upgrade_receipt.py` to check those bindings,
 header hashes, Merkle roots and proof of work offline. Where the official
 OpenTimestamps client is installed, the checker also replays every proof path;

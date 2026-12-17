@@ -1,0 +1,90 @@
+{
+  "blocks": {
+    "969821": {
+      "best_chain_reported_by": [
+        "https://blockstream.info/api",
+        "https://mempool.space/api"
+      ],
+      "block_hash": "00000000000000000001214d0fc3570e17898318b8a03f2e74fa05ccdaf5145c",
+      "block_time_utc": "2026-10-04T09:22:45Z",
+      "header_hex": "0000b5287ea76e2cd0edc104060453ca179bb476e50e4598ac0100000000000000000000d868a460ae0db01b0def3ac43121d5c141c31a722205aa002f463c975320859ce51ac26af01e0217018c6b1d",
+      "header_pow_valid": true,
+      "merkle_root": "9c852053973c462f00aa0522721ac341c1d52131c43aef0d1bb00dae60a468d8"
+    }
+  },
+  "checked_at_utc": "2026-12-17T08:43:18Z",
+  "explorers": [
+    "https://blockstream.info/api",
+    "https://mempool.space/api"
+  ],
+  "full_chain_independently_verified": false,
+  "ots_client": "v0.7.2",
+  "packages": {
+    "FZ-13": {
+      "manifest_anchor_height": 969821,
+      "proof_count": 3
+    },
+    "FZ-15": {
+      "manifest_anchor_height": 969821,
+      "proof_count": 3
+    }
+  },
+  "proofs": [
+    {
+      "artifact_sha256": "60ae0827d652a5434046b5ce8ceb536cf75bdd0ced6b19e8e1005c3ed3d5fb89",
+      "height": 969821,
+      "merkle_root": "9c852053973c462f00aa0522721ac341c1d52131c43aef0d1bb00dae60a468d8",
+      "original_proof": "falsification/frozen_targets/fz13_2026-10-04/frozen_prediction.json.ots",
+      "original_proof_sha256": "f54269c8d9564ba1e28424809f28749f38d317e37c2e8db1d7fdd0cfbdfc3e1b",
+      "upgraded_proof": "bitcoin_upgrades_2026-12-17/fz13_2026-10-04/frozen_prediction.json.ots",
+      "upgraded_proof_sha256": "f9fb6c8c34c5544c077d4852407b37f73a14c8d9c1c7aa32df66e39beabe7caf"
+    },
+    {
+      "artifact_sha256": "d95e68b703661bad49f99839244bece3c4d449447e20e72ed4113a047c0d2f5d",
+      "height": 969821,
+      "merkle_root": "9c852053973c462f00aa0522721ac341c1d52131c43aef0d1bb00dae60a468d8",
+      "original_proof": "falsification/frozen_targets/fz13_2026-10-04/registration_manifest_2026-10-04.json.ots",
+      "original_proof_sha256": "bb19fc818dfbd1d314ede09a504dc4a776eba4d0261897f5da098e7717f697c3",
+      "upgraded_proof": "bitcoin_upgrades_2026-12-17/fz13_2026-10-04/registration_manifest_2026-10-04.json.ots",
+      "upgraded_proof_sha256": "eda83ef3bbf5e79552d0b5f7852c655f1238cfb5c5d41d8b80e0e9bb78c2985d"
+    },
+    {
+      "artifact_sha256": "b7648e51a505ea50ea0494e366f0e65e82811180b1b5bc50b20d565fc9f02366",
+      "height": 969821,
+      "merkle_root": "9c852053973c462f00aa0522721ac341c1d52131c43aef0d1bb00dae60a468d8",
+      "original_proof": "falsification/frozen_targets/fz13_2026-10-04/target.md.ots",
+      "original_proof_sha256": "7c8c7324d2f777ca99db50064eb00865170f5c338e09cd34d26210e4364da0d1",
+      "upgraded_proof": "bitcoin_upgrades_2026-12-17/fz13_2026-10-04/target.md.ots",
+      "upgraded_proof_sha256": "473d5de078983fb98dc87fb773b8d0a4774574117305cbc9f02325d1c7417dc4"
+    },
+    {
+      "artifact_sha256": "150f9f6f771bbde5ec0c3548756a83d8ab3499d9ff8c0e0364388883ccead1d8",
+      "height": 969821,
+      "merkle_root": "9c852053973c462f00aa0522721ac341c1d52131c43aef0d1bb00dae60a468d8",
+      "original_proof": "falsification/frozen_targets/fz15_2026-10-04/frozen_prediction.json.ots",
+      "original_proof_sha256": "0be51073476130b98ba189373037e3454c5807cfc8f4a4210b645a1ff7c5f27a",
+      "upgraded_proof": "bitcoin_upgrades_2026-12-17/fz15_2026-10-04/frozen_prediction.json.ots",
+      "upgraded_proof_sha256": "02d091796d92713a5592c89e9e684d3154f69919b7667ab21068116a98b6cb7e"
+    },
+    {
+      "artifact_sha256": "f2ab98661a5b14ae781991a0c269dcd12f7376761ecd3cac381d5246ede9d149",
+      "height": 969821,
+      "merkle_root": "9c852053973c462f00aa0522721ac341c1d52131c43aef0d1bb00dae60a468d8",
+      "original_proof": "falsification/frozen_targets/fz15_2026-10-04/registration_manifest_2026-10-04.json.ots",
+      "original_proof_sha256": "46ed7ac50e95dad03008c882822d7bb8fec6f195d5c31aafb47a6e45042a1531",
+      "upgraded_proof": "bitcoin_upgrades_2026-12-17/fz15_2026-10-04/registration_manifest_2026-10-04.json.ots",
+      "upgraded_proof_sha256": "7d355ecbd6d2eeeef2b5accda10c1f44502421c38ca956fb9084337e0066a578"
+    },
+    {
+      "artifact_sha256": "f80ce2d633032ae1510e0b86ea79f1193b8e7303b77bf7fe60abfbdc3b5a01e3",
+      "height": 969821,
+      "merkle_root": "9c852053973c462f00aa0522721ac341c1d52131c43aef0d1bb00dae60a468d8",
+      "original_proof": "falsification/frozen_targets/fz15_2026-10-04/target.md.ots",
+      "original_proof_sha256": "d474eee0d4809c7f213b32516db7dc8a471164061cb0f08ba74e2a4a25334719",
+      "upgraded_proof": "bitcoin_upgrades_2026-12-17/fz15_2026-10-04/target.md.ots",
+      "upgraded_proof_sha256": "49a8a2a9dc2d86347163272f5ee02b869bcaaadd38b3adbbc27ffb8436edc207"
+    }
+  ],
+  "schema": "oph.legacy_bitcoin_proof_upgrade.v1",
+  "verification_method": "explorer-assisted: two Esplora API reports agree at each height; OTS operation root, raw header hash and proof of work checked locally"
+}
