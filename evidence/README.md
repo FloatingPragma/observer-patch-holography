@@ -1,21 +1,8 @@
-# Computational evidence archives
+# Evidence that must not change
 
-This directory contains scientific data and receipt packages cited by the
-papers. Each package states its own replay and claim boundary.
+[`custody/`](custody/) holds the exact bytes of every prediction frozen before its data, with the
+timestamps that prove the date on the Bitcoin blockchain. `python tools/check_custody.py` checks
+them all. The predictions in plain words are on the
+[prediction page](../docs/FROZEN_PREDICTION_LADDER.md).
 
-- [`source_net_causal_poset/`](source_net_causal_poset/) is the expected OPH
-  causal poset: the source-record family receipts at `q <= 55`, the carrier
-  realization receipts and event logs, a property table with the status of
-  every property (proved in Lean, computed, or declared), a standard-library
-  generator that rebuilds the poset from its definitions, and a checker.
-- The [archived local-domain package](https://github.com/FloatingPragma/observer-patch-holography/tree/512b47075b0dd00a570b08cc9b576bec7559acb5/evidence/local_domain) contains the complete 11-file local-domain
-  family used by the spacetime, particle, and cosmology papers. It contains
-  the compressed stage-one arrays, all four staged receipts, the five
-  downstream finite-interface receipts, the binding manifest, and a
-  standard-library archive checker.
-- [`custody/`](custody/) holds byte-exact copies of the frozen-prediction
-  custody directories with their OpenTimestamps proofs; the frozen-prediction
-  validator verifies them in every clone.
-
-Evidence directories are not interchangeable. A carrier count shared by two
-packages does not make one run evidence for the observable tested by another.
+The readings of the model lie with its [law](../model/candidate_laws/reciprocal_seam_v5/README.md).
