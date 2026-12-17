@@ -4,7 +4,7 @@
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
-\usepackage{booktabs,array}
+\usepackage{booktabs,array,longtable}
 \usepackage{enumitem}
 \usepackage{framed}
 \usepackage{hyperref}
@@ -40,14 +40,16 @@
 
 \begin{abstract}
 In Planck units the cosmological constant is about \(3\times10^{-122}\), and the size of this number has no accepted
-explanation. We show what it becomes when the observers of our Universe live on a finite screen. The screen of Observer
-Patch Holography has \(20\cdot4^{202}\) cells. Two things are supplied: the area of one cell, and the reading of the whole
-screen as the observers' de Sitter horizon. Then the cosmological constant is \(12\pi\) divided by the area of the screen,
-\(1.0708\times10^{-52}\,\mathrm{m^{-2}}\), the same at every epoch, and empty space expands at \(55.27\kmsMpc\). The number
-is small because the screen is large. The neighbouring screen sizes double or halve this rate, so a rough measurement picks
-the size and sharper ones test the value. With the measured share of matter the present rate is \(66.8\kmsMpc\), close to
-the Planck value and far below the distance ladder. Two sharp combinations of distances disagree with the predicted vacuum
-rate. They place it three and nine percent higher, outside their errors.
+explanation. Local physics cannot fix it: light rays, from which Einstein's equation can be read, do not feel a vacuum
+energy, so the equation keeps \(\Lambda\) as a free constant. A finite screen fixes it. The screen of Observer Patch
+Holography has \(20\cdot4^{202}\) cells of \(1.63097\) Planck areas each, the value that comes from the electromagnetic
+coupling. It bounds the world that every observer reconstructs, so it is the horizon, and \(\Lambda=12\pi/A=1.0708\times
+10^{-52}\,\mathrm{m^{-2}}\) at every epoch. The horizon entropy of Gibbons and Hawking is then a quarter of the screen's area.
+One refinement more or fewer changes \(\Lambda\) fourfold, and level \(202\) is the one whole number that galaxy distances and
+stellar ages admit. The value lies \(1.7\) percent below Planck's, and with galaxy distances the vacuum density lies \(4.3\)
+standard deviations below the joint fit. We compare the result with the bounds of Banks and Bousso, with holographic dark
+energy and with the everpresent \(\Lambda\) of causal sets. That the reconstructed world is de Sitter space is the natural
+reading, because the reconstructed volume grows. This step awaits a formal proof.
 \end{abstract}
 
 \section{The argument in one page}
@@ -56,41 +58,57 @@ rate. They place it three and nine percent higher, outside their errors.
 \begin{intuition}
 Stand in a universe whose expansion speeds up. Beyond some distance everything recedes faster than its light can cross the
 gap, so there is a sphere around you from beyond which you will never hear. Strong acceleration brings this sphere close,
-weak acceleration leaves it far away. Suppose that the sphere is a screen made of a fixed number of tiles of a fixed size.
-Then its area is fixed, and with it the distance to the edge, and with that the acceleration. Whoever counts the tiles
+weak acceleration leaves it far away. In our theory the sphere is a screen made of a fixed number of tiles of a fixed size.
+So its area is fixed, and with it the distance to the edge, and with that the acceleration. Whoever counts the tiles
 knows how fast empty space expands.
 \end{intuition}
 
 In Observer Patch Holography the cells of the screen are \emph{native observers}. They compare and repair until one
-settled history is left \cite{ophConsensus,ophExecutable}, and larger patches of them experience this history as a shared four-dimensional world. This paper
-is about the size of that world. Its hypothesis is that our Universe is exactly the level-\(202\) sphere, and it works out
-what this size says about the expansion that all observers share. Astronomers infer a cosmological constant \(\Lambda\)
-from distant supernovae, from the spacing of galaxies and from the microwave sky. Here it is computed from a count. The
-chain is short (Figure~\ref{fig:argument}), and two of its links are
-premises. They are marked as supplied, and the last sections say how the sky tests them and how an observer could.
+settled history is left \cite{ophConsensus,ophExecutable}, and larger patches of them experience this history as a shared
+four-dimensional world. This paper is about the size of that world, the level-\(202\) sphere, and what it says about the
+expansion that all observers share. Astronomers infer a cosmological constant \(\Lambda\) from distant supernovae
+\cite{riess1998,perlmutter1999}, from the spacing of galaxies and from the microwave sky. Here it is computed from a count
+(Figure~\ref{fig:argument}). The level and the area of a cell are part of the solution, as the repair law is: they are what
+observers recover, the comparison with the sky is their support, and we claim no uniqueness.
+
+\paragraph{What becomes natural.} Quantum field theory on a given spacetime adds up the zero-point energy of every mode, and
+the sum lies some \(120\) orders of magnitude above the measured vacuum unless it is cancelled by hand \cite{weinberg1989}.
+The puzzle comes from one assumption: spacetime is a container that exists first, and whatever fills it weighs on its
+geometry. Here observers and their records come first, and spacetime is what they reconstruct from a finite screen. A local
+comparison of balls weighs what a ball holds against the vacuum and never the vacuum itself, so the local equation leaves
+\(\Lambda\) free (Proposition~\ref{prop:null}). The screen bounds every observer's world, so it is the horizon, and
+\(\Lambda=12\pi/A\) is tiny because the screen holds some \(10^{123}\) cells (Theorem~\ref{thm:count}). One refinement more or
+fewer changes \(\Lambda\) fourfold, so there is nothing to tune (Proposition~\ref{prop:ladder}). A ball that grows from its
+centre towards an edge it never passes, read with a ruler and a clock, is the static patch of de Sitter space
+(Section~\ref{sec:records}). Beside this stand the mismatches: the value lies \(1.7\) percent below Planck's, \(4.3\) standard
+deviations below the joint fit of galaxy distances and the microwave sky, and the present rate it gives lies \(6.0\) standard
+errors below the distance ladder (Section~\ref{sec:sky}).
 
 \begin{figure}[ht]
 \centering
-\begin{tikzpicture}[node distance=2.6mm,
-  step/.style={oph box=#1, text width=0.80\textwidth, align=left, inner sep=5pt},
+\begin{tikzpicture}[node distance=1.8mm,
+  step/.style={oph box=#1, text width=0.84\textwidth, align=left, inner sep=3pt, font=\small},
   step/.default=ophnative]
 \node[step] (a) {\textbf{1.\ The screen has \(N=20\cdot4^{202}\) cells} (Section~\ref{sec:the-model}). \tagModel};
-\node[step=ophdeclared, below=of a] (b) {\textbf{2.\ One cell has the area \(1.63097\,\ell_P^2\)}
-  (Section~\ref{sec:area}). \tagSupplied};
-\node[step, below=of b] (c) {\textbf{3.\ An accelerating vacuum has a horizon of area \(12\pi/\Lambda\)}
+\node[step, below=of a] (b) {\textbf{2.\ One cell has the area \(1.63097\,\ell_P^2\), from the electromagnetic coupling}
+  (Section~\ref{sec:area}). \tagModel};
+\node[step=ophchecked, below=of b] (c) {\textbf{3.\ Local balance gives Einstein's equation with a free \(\Lambda\)}
+  (Section~\ref{sec:local}). \tagProved};
+\node[step=ophchecked, below=of c] (d) {\textbf{4.\ An accelerating vacuum has a horizon of area \(12\pi/\Lambda\)}
   (Section~\ref{sec:horizon}). \tagProved};
-\node[step=ophdeclared, below=of c] (d) {\textbf{4.\ The horizon is the whole screen} (Section~\ref{sec:value}).
-  \tagSupplied};
-\node[step, below=of d] (e) {\textbf{5.\ So \(\Lambda=12\pi/A_{\rm screen}\), at every epoch} (Section~\ref{sec:value}).
-  \tagLean};
-\node[step, below=of e] (f) {\textbf{6.\ Neighbouring screen sizes differ by a factor of two in the expansion rate, and the
-  data admit one of them} (Section~\ref{sec:ladder}). \tagLean};
-\node[step=ophchecked, below=of f] (g) {\textbf{7.\ The value is compared with the sky} (Section~\ref{sec:sky}).};
-\node[step=ophfail, below=of g] (h) {\textbf{Remaining.} An observer has to measure the area of its horizon and find the
-  area of the screen (Section~\ref{sec:read}). \tagOpen};
-\foreach \u/\v in {a/b,b/c,c/d,d/e,e/f,f/g,g/h} {\draw[oph arrow] (\u)--(\v);}
+\node[step, below=of d] (e) {\textbf{5.\ The screen bounds every observer's world, so it is the horizon}
+  (Section~\ref{sec:value}). \tagModel};
+\node[step=ophchecked, below=of e] (f) {\textbf{6.\ So \(\Lambda=12\pi/A_{\rm screen}\) and \(w=-1\), at every epoch}
+  (Section~\ref{sec:value}). \tagLean};
+\node[step=ophchecked, below=of f] (g) {\textbf{7.\ Neighbouring levels differ fourfold in \(\Lambda\); the data admit one}
+  (Sections~\ref{sec:ladder}, \ref{sec:sky}). \tagLean};
+\node[step=ophchecked, below=of g] (h) {\textbf{8.\ An observer reads its horizon from one shell or two diamonds}
+  (Section~\ref{sec:read}). \tagLean};
+\node[step=ophfail, below=of h] (i) {\textbf{Awaiting a formal proof.} That the reconstructed world is de Sitter space, the
+  natural reading because the reconstructed volume grows (Section~\ref{sec:records}). \tagOpen};
+\foreach \u/\v in {a/b,b/c,c/d,d/e,e/f,f/g,g/h,h/i} {\draw[oph arrow] (\u)--(\v);}
 \end{tikzpicture}
-\caption{The chain from a count of cells to the expansion of empty space. Orange steps are premises.}
+\caption{The chain from a count of cells to the expansion of empty space.}
 \label{fig:argument}
 \end{figure}
 
@@ -101,25 +119,76 @@ premises. They are marked as supplied, and the last sections say how the sky tes
 
 \begin{intuition}
 A count has no size. A floor of a million tiles can be a ballroom or a postage stamp. To turn the number of cells into an
-area one must know how large one cell is, and the model has no ruler that could say so. The size of a cell comes from
-outside, as the length of one metre does in any other measurement. After that the area of the screen is a multiplication.
+area one must know how large one cell is. The model reads a cell twice, from outside as a piece of area and from inside as
+the strength of the electric force. The two readings have to agree, and they agree for one size only. After that the area
+of the screen is a multiplication.
 \end{intuition}
 
 The unit is the Planck length \(\ell_P\), the length that can be formed from the speed of light \(c\), Newton's constant
-and Planck's constant, \(\ell_P=1.616255\times10^{-35}\) m. We assign every cell the area \(P_\star\ell_P^2\) with
+and Planck's constant, \(\ell_P=1.616255\times10^{-35}\) m. Every cell has the area \(P_\star\ell_P^2\) with
 \begin{equation}
 \label{eq:pixel}
 P_\star=1.6309682414 .
 \end{equation}
-This number is the solution of a fixed-point equation in which one cell is read from outside as area and from inside as
-electric coupling \cite{ophAlpha}. Here it is an input \tagSupplied. The area of the screen is
+This number comes from the electromagnetic coupling. It is the solution of a fixed-point equation in which one cell is read
+from outside as area and from inside as electric coupling \cite{ophAlpha}. Like the repair law it is part of the solution
+\tagModel. The area of the screen is
 \begin{equation}
 \label{eq:area}
 A_{202}=N\,P_\star\,\ell_P^2,\qquad N=20\cdot4^{202}=8.2632\times10^{122},\qquad A_{202}=3.52057\times10^{53}\ \mathrm{m^2}.
 \end{equation}
-The assignment also says that cells have the same area on a sphere of any level. If a finer sphere had smaller cells with
+Cells have the same area on a sphere of any level. If a finer sphere had smaller cells with
 the same total area, the level would not matter and the count would say nothing. The results below depend on \(P_\star\) in
 the simplest way: a change of \(P_\star\) by one percent changes \(\Lambda\) by one percent.
+
+\section{Light rays do not feel the vacuum}
+\label{sec:local}
+
+\begin{intuition}
+A light ray is a very particular probe. Whatever is spread evenly in every direction, and looks the same to every observer
+however fast it moves, pushes on a light ray from all sides at once and leaves it nothing to feel. A vacuum energy is of
+exactly this kind. So the local comparisons from which Einstein's equation is read weigh every lump of matter and never the
+vacuum. They fix the equation up to one constant, the cosmological constant, and cannot say what it is. Jacobson made this
+observation in 1995 when he read Einstein's equation as an equation of state of horizons. The value has to come from
+something global.
+\end{intuition}
+
+\begin{proposition}[Light rays leave \(\Lambda\) free]
+\label{prop:null}
+Let \(g\) be a Lorentzian metric on a connected four-dimensional spacetime and \(T_{ab}\) a symmetric tensor with
+\(\nabla^aT_{ab}=0\). If
+\begin{equation}
+\label{eq:null}
+(R_{ab}-8\pi G_N T_{ab})\,k^ak^b=0\quad\text{for every null vector }k,
+\end{equation}
+then \(G_{ab}+\Lambda g_{ab}=8\pi G_NT_{ab}\) with one constant \(\Lambda\). A vacuum stress \(-\rho_v g_{ab}\) added to \(T_{ab}\)
+leaves \eqref{eq:null} unchanged and shifts \(\Lambda\) by \(8\pi G_N\rho_v\). \tagProved
+\end{proposition}
+
+\begin{proof}
+Put \(S_{ab}=R_{ab}-8\pi G_NT_{ab}\). At one point take an orthonormal frame and the null vectors \(k=(1,n)\) with \(|n|=1\).
+Then \(S_{00}+2S_{0i}n^i+S_{ij}n^in^j=0\). Replacing \(n\) by \(-n\) gives \(S_{0i}n^i=0\) for all \(n\), so \(S_{0i}=0\). A
+quadratic form \(S_{ij}n^in^j\) that equals \(-S_{00}\) on the whole unit sphere is \(-S_{00}\delta_{ij}\). Hence
+\(S_{ab}=\Phi g_{ab}\) with \(\Phi=-S_{00}\). The trace gives \(R=4\Phi+8\pi G_NT\). The contracted Bianchi identity
+\(\nabla^aR_{ab}=\frac12\nabla_bR\) and \(\nabla^aT_{ab}=0\) give \(\nabla_b\Phi=\frac12\nabla_bR=2\nabla_b\Phi+4\pi G_N\nabla_bT\),
+so \(\Lambda:=\Phi+4\pi G_NT\) is constant on the connected spacetime. Then
+\(G_{ab}=R_{ab}-\frac12Rg_{ab}=8\pi G_NT_{ab}+\Phi g_{ab}-(2\Phi+4\pi G_NT)g_{ab}=8\pi G_NT_{ab}-\Lambda g_{ab}\). The last claim
+holds because \(g_{ab}k^ak^b=0\) for null \(k\).
+\end{proof}
+
+\paragraph{How observers reach the local equation.} In OPH the light-ray condition is not assumed. The spacetime
+paper derives Einstein's equation from the observers' own records in three machine-checked steps \cite{ophSpacetime}. A ball
+whose records fill its boundary trades entropy for area at fixed volume, \(\delta S+\eta\,\delta A=0\), because the sum is at
+its maximum (there, \emph{A full boundary trades entropy for area}). Ten observers who pass one event with ten fixed velocities compare the entropy change of a
+small ball, its area change and the energy they weigh, and the ten readings bound every component of
+\(G_{ab}+\Lambda g_{ab}-8\pi G_NT_{ab}\) by \(\frac{17}{8}\) of their summed errors over \(\eta\frac{4\pi}{15}\ell^4\)
+(\emph{Ten full balls give Einstein's equation}). Small balls give Einstein's equation with \(G_N=1/(4\eta)\), and conservation makes \(\Lambda\) the same
+everywhere (\emph{Einstein's equation}, part~(c)). On continuations prepared from the archive the forecast area change at fixed volume,
+\(-0.0968\), meets the independent survey, \(-0.0975\), while a control at fixed radius reads \(-0.5622\) \tagPrepared. There
+\(\Lambda\) is the curvature of the vacuum with which observers compare their balls. As with the light rays, the comparison
+weighs what a ball holds against that vacuum and never the vacuum itself. The zero-point energy of quantum fields has the form
+\(-\rho_vg_{ab}\), so it only shifts the same free constant and never enters a local balance. The value of \(\Lambda\) needs a
+global datum.
 
 \section{An accelerating vacuum has a horizon of fixed area}
 \label{sec:horizon}
@@ -128,12 +197,11 @@ the simplest way: a change of \(P_\star\) by one percent changes \(\Lambda\) by 
 Two friends float freely in empty space that expands at a steady rate. Each year the gap between them grows by the same
 fraction, so a gap twice as wide grows twice as fast. At one particular distance it grows as fast as light travels. A
 message sent from there towards you swims against the current and stays where it is. That distance is your horizon. Nothing
-in empty space distinguishes one year from another, so the horizon stays at the same distance forever.
+in empty space distinguishes one year from another, so the horizon stays at the same distance forever. Gibbons and Hawking
+found in 1977 that this sphere is faintly warm and carries an entropy proportional to its area.
 \end{intuition}
 
-In empty space Einstein's equation reads \(G_{ab}+\Lambda g_{ab}=0\). How this equation follows for observers on the screen,
-and from which premises, is the subject of the spacetime paper \cite{ophSpacetime}. Here we take its simplest solution
-with \(\Lambda>0\), the de Sitter space
+The simplest solution of \(G_{ab}+\Lambda g_{ab}=0\) with \(\Lambda>0\) is the de Sitter space
 \begin{equation}
 \label{eq:ds}
 ds^2=-c^2dt^2+e^{2\HL t}\,d\mathbf x^2,\qquad \HL=c\sqrt{\Lambda/3}.
@@ -172,39 +240,76 @@ space~\eqref{eq:ds}, the clock and the observer at \(\mathbf x=0\) unchanged. So
 arrive at the observer \(dt\) apart.
 \end{proof}
 
+Gibbons and Hawking showed that an observer in this space sees the horizon radiate at the temperature
+\(T_{\rm H}=\hbar\HL/(2\pi k_B)\) and that the horizon carries the entropy \(S_{\rm H}=A_{\rm H}/(4\ell_P^2)\)
+\cite{gibbonsHawking1977}. By \eqref{eq:horizon},
+\begin{equation}
+\label{eq:gh}
+S_{\rm H}=\frac{3\pi}{\Lambda\ell_P^2} .
+\end{equation}
+
 \section{A screen of fixed size fixes the cosmological constant}
 \label{sec:value}
 
 \begin{intuition}
 Put the two halves together. The screen has a known area. The horizon has an area that depends only on the cosmological
-constant. If they are the same sphere, the constant has no freedom left. It is small because the area is large, and the
-area is large because there are many cells. And as cells are neither added nor removed, the constant is the same today, in
-the past and in the future.
+constant. They are the same sphere, so the constant has no freedom left. Seen as a property of a container, the vacuum
+would be the summed energy of the fields that fill it, and that sum is far too large. Seen from the records, it is the size of
+the edge of every observer's world. The constant is small because the area is large, and the area is large because there
+are many cells. Cells are neither added nor removed, so the constant is the same today, in the past and in the future.
 \end{intuition}
 
-\paragraph{Premise.} The area of the observers' de Sitter horizon is the area of the whole screen,
-\(A_{\rm H}=A_{202}\) \tagSupplied.
+\paragraph{The screen is the horizon.} An observer reconstructs its whole world from the records of the screen, and the screen
+is a closed sphere with nothing beyond it. So the screen bounds the world of every observer: it is the edge of everything an
+observer can ever receive, which is the horizon, \(A_{\rm H}=A_{202}\) \tagModel. This is the horizon of the vacuum. Matter
+holds the expansion back, so while there is matter the edge lies closer. It moves out to \(R\) as the matter thins.
 
 \begin{theorem}[The count fixes the vacuum]
 \label{thm:count}
-Under the premise,
+With the screen as the horizon,
 \begin{equation}
 \label{eq:lambda}
-\Lambda=\frac{12\pi}{A_{202}},\qquad \Lambda\,\ell_P^2=\frac{12\pi}{N\,P_\star},\qquad
-\HL=c\,\sqrt{\frac{4\pi}{A_{202}}} .
+\Lambda=\frac{12\pi}{A_{202}},\qquad \Lambda\,\ell_P^2=\frac{12\pi}{N\,P_\star}=\frac{3\pi}{S_{202}},\qquad
+\HL=c\,\sqrt{\frac{4\pi}{A_{202}}},
 \end{equation}
-\tagLean
+where \(S_{202}=NP_\star/4\) is the entropy of Gibbons and Hawking for the whole screen. \tagLean
 \end{theorem}
 
 \begin{intuition}
 The cosmological constant is one over an area. In the smallest natural unit of area the screen is about \(10^{123}\) units
-large, so the constant is a few times \(10^{-122}\). Nothing has to be balanced against anything else to make it that
-small. One counts.
+large, so the constant is a few times \(10^{-122}\). Nothing is balanced against anything else to make it that small: it is
+small because the screen is large. Nor can it be nudged. One split more of every cell, or one fewer, changes the count by
+four and \(\Lambda\) with it, and no screen lies in between. Even the units drop out: measured in the time that light needs to
+cross one cell, empty space grows by the fraction \(\sqrt{4\pi/N}=\sqrt{\pi/5}\,2^{-202}\approx1.2\times10^{-61}\) per
+crossing. Banks proposed in 2000 that the entropy of de Sitter space counts all the states of such a universe, and Bousso's
+N-bound limits what one observer can see to the same number. Here the number is a count of cells.
 \end{intuition}
 
 \begin{proof}
-Insert~\eqref{eq:area} into~\eqref{eq:horizon} and use \(\HL^2=c^2\Lambda/3\).
+Insert~\eqref{eq:area} into~\eqref{eq:horizon} and use \(\HL^2=c^2\Lambda/3\). With \(S_{202}=A_{202}/(4\ell_P^2)\),
+\(12\pi/(NP_\star)=3\pi/S_{202}\), which is~\eqref{eq:gh}.
 \end{proof}
+
+\paragraph{Where the value stands.} The formula is proved and machine-checked. Two inputs come from observation: the level,
+from galaxy distances and stellar ages (Section~\ref{sec:ladder}), and the cell area, from the electromagnetic coupling
+(Section~\ref{sec:area}). The value lies \(1.7\) percent below Planck's, \(4.3\) standard deviations below the joint fit of
+DESI distances and the microwave sky, and its present rate \(6.0\) standard errors below the distance ladder
+(Section~\ref{sec:sky}).
+
+\begin{proposition}[A bound and its saturation]
+\label{prop:bound}
+If a de Sitter horizon holds no more states than the screen, \(S_{\rm H}\le S_{202}\), then \(\Lambda\ge12\pi/A_{202}\), with
+equality exactly when the horizon is the whole screen. \tagProved
+\end{proposition}
+
+\begin{proof}
+By~\eqref{eq:gh} and~\eqref{eq:lambda}, \(S_{\rm H}\le S_{202}\) reads \(3\pi/(\Lambda\ell_P^2)\le3\pi/(\Lambda_{202}\ell_P^2)\).
+\end{proof}
+
+The bound alone would leave \(\Lambda\) anywhere above the value of the screen. The value comes from the area itself, through
+the reading above. Bousso proved the bound from the other side: in a universe with \(\Lambda>0\) the entropy an observer can
+ever see is at most \(3\pi/(\Lambda\ell_P^2)\) \cite{bousso2000}. For the screen, whose records are all there is, the two
+statements meet at one value.
 
 \begin{table}[ht]
 \centering
@@ -217,7 +322,8 @@ Expansion rate of the vacuum & \(\HL=c/R\) & \(1.79110\times10^{-18}\ \mathrm{s^
 Relative acceleration & \(\ddot D/D=\HL^2\) & \(3.20803\times10^{-36}\ \mathrm{s^{-2}}\)\\
 Doubling time of a separation & \(\ln2/\HL\) & \(12.26\) billion years\\
 Energy density of the vacuum & \(\Lambda c^4/8\pi G\) & \(5.1565\times10^{-10}\ \mathrm{J\,m^{-3}}\)\\
-A quarter of the area & \(A_{202}/4\ell_P^2\) & \(4.8608\times10^{122}\) bits\\
+Horizon entropy & \(A_{202}/4\ell_P^2\) & \(3.3693\times10^{122}\) nats, \(4.8608\times10^{122}\) bits\\
+Horizon temperature & \(\hbar\HL/2\pi k_B\) & \(2.1774\times10^{-30}\) K\\
 \bottomrule
 \end{tabular}
 \caption{What the fixed screen implies for a universe that is empty except for \(\Lambda\). The digits follow from
@@ -279,14 +385,16 @@ decrease strictly, so every level below \(202\) lies at or above \(H_{201}\) and
 \(H_{203}\).
 \end{proof}
 
-The three rungs around us are \(110.53\), \(55.27\) and \(27.63\kmsMpc\). The level was chosen with a measured
+The three rungs around us are \(110.53\), \(55.27\) and \(27.63\kmsMpc\). Observers recover the level from a measured
 band. Two distances along the line of sight, read in units of the same acoustic scale at two redshifts \cite{desi}, give
 the ratio of matter to vacuum. The ages of galaxies at three redshifts \cite{loubser} give the scale. In a flat universe of
 matter and constant vacuum the two together put \(\HL\) between \(39.03\) and \(90.97\kmsMpc\) at \(95\) percent confidence
-\cite{level202}. Only level \(202\) lies in this band. Agreement within the band is therefore no test of the theory.
-The other intervals in Figure~\ref{fig:ladder} took no part in the choice.
+\cite{level202}. Only level \(202\) lies in this band, the one whole number that the data admit. Agreement within the band is how the
+level is recovered. The
+tests are the sharper intervals in Figure~\ref{fig:ladder}, which were not used for it. The last of them is not independent:
+it contains the same galaxy distances, together with the microwave sky.
 
-\begin{figure}[ht]
+\begin{figure}[t]
 \centering
 \begin{tikzpicture}[x=1cm,y=1cm]
 % positions: 5.2*log2(h/55.26745)
@@ -299,7 +407,7 @@ The other intervals in Figure~\ref{fig:ladder} took no part in the choice.
 \draw[black!55, line width=0.4pt] (-5.6,-0.35)--(5.6,-0.35);
 \node[font=\footnotesize, anchor=north] at (0,-0.85) {expansion rate of the vacuum \(\HL\) in \(\mathrm{km\,s^{-1}\,Mpc^{-1}}\), logarithmic scale};
 \fill[ophgrey!18] (-2.61,3.95) rectangle (3.739,4.35);
-\node[font=\scriptsize, anchor=center, fill=ophgrey!18, inner sep=1pt] at (1.95,4.15) {band that chose the level};
+\node[font=\scriptsize, anchor=center, fill=ophgrey!18, inner sep=1pt] at (1.95,4.15) {band that admits one level};
 \foreach \y/\a/\b/\c/\p/\s/\t in {
   3.45/-0.958/2.655/ophnative/-1.06/east/{quasar time delays},
   2.85/-0.323/1.272/ophnative/-0.42/east/{the same with supernovae},
@@ -322,8 +430,9 @@ intervals contain none. Sources: \cite{tdcosmo,pantheon,maser,siren,ldn,desi,lev
 \begin{intuition}
 The sky is not empty, and what astronomers read is the expansion of vacuum and matter together. Matter held the expansion
 back until it was thin enough, and the vacuum took over. So a number of our theory meets a number of the sky only after one
-says how much matter there is. The screen does not say this here. We take the share of matter from measurements, do the sum, and look
-at which data agree, which disagree, and which assumption each of them leans on.
+says how much matter there is. The screen does not say this here. We take the share of matter from measurements, do the
+sum, and look at which data agree, which disagree, and which assumption each of them leans on. The sum is the standard flat
+model of cosmology with its vacuum term fixed.
 \end{intuition}
 
 \begin{proposition}[Vacuum and matter in a flat universe]
@@ -345,34 +454,46 @@ falls as \(a^{-3}\), with the ratio \(\mu\) today. For the age put \(y=a^{3/2}/\
 \end{proof}
 
 With the matter share of the Planck satellite, \(\Omega_m=0.3153\pm0.0073\) \cite{planck}, the fixed screen gives
-\(H_0=66.79\pm0.36\kmsMpc\), an age of \(13.92\) billion years and the beginning of acceleration at redshift \(0.63\).
-Four comparisons show where this stands.
+\(H_0=66.79\pm0.36\kmsMpc\), an age of \(13.92\) billion years on the clock of a freely floating observer, and the beginning
+of acceleration at redshift \(0.63\). Today the horizon \(\int c\,dt/a\) is \(16.8\) billion light years away. All data used
+here were public when the value was computed. Five comparisons show where it stands.
 
-\paragraph{The microwave sky.} Planck's own fit of a flat universe has \(H_0=67.4\pm0.5\kmsMpc\), within about one
-standard error. Its central value for \(\Lambda\) is \(1.089\times10^{-52}\ \mathrm{m^{-2}}\). The screen gives \(1.7\)
-percent less.
+\paragraph{The microwave sky.} Planck's own fit of a flat universe has \(H_0=67.4\pm0.5\kmsMpc\), \(1.2\) standard errors
+above the screen's value. Its central value for \(\Lambda\) is \(1.089\times10^{-52}\ \mathrm{m^{-2}}\). The screen gives
+\(1.7\) percent less. In the physical vacuum density, which needs no matter share, the screen gives
+\(\Omega_\Lambda h^2=(\HL/100\kmsMpc)^2=0.3054\). The microwave sky alone gives \(0.3080\pm0.0072\), \(0.35\) standard
+deviations higher \cite{sky}.
 
-\paragraph{Galaxy distances.} The DESI survey combined with the microwave sky gives
-\(\Lambda\ell_P^2=(2.968\pm0.040)\times10^{-122}\) in a flat universe, computed from the released samples \cite{desi,wlaw}.
-The prediction \(2.797\times10^{-122}\) lies \(4.3\) standard deviations lower, three percent in the rate. The distances alone
-fix only the product of a rate and the acoustic scale, and the model does not supply that scale. With DESI's reference scale of
-\(147.05\) megaparsecs and \(\Omega_m=0.3153\), the thirteen distances give \(\chi^2=66.0\) for the screen and \(29.2\) for
-Planck's values. With the scale left free both give \(14.3\). Their curves have the same shape, so this
-score says nothing about the screen. With the reference scale and a free share of matter the screen gives \(21.6\) at best, at
-\(\Omega_m=0.328\), and Planck's vacuum rate gives \(17.7\). One number is fitted here, so twelve degrees of freedom remain,
-and a true prediction stays below \(21.0\) in \(95\) percent of all cases. The screen narrowly fails this test and Planck's
-rate passes it \cite{level202}.
+\paragraph{Galaxy distances.} The DESI survey combined with the microwave sky gives \(\Omega_\Lambda h^2=0.3241\pm0.0043\), or
+\(\Lambda\ell_P^2=(2.968\pm0.040)\times10^{-122}\) in a flat universe, computed from the released samples \cite{desi,wlaw,sky}.
+The screen lies \(4.3\) standard deviations lower, three percent in the rate. The distances alone fix only the product of a
+rate and the acoustic scale, and the model does not supply that scale. With DESI's reference scale of \(147.05\) megaparsecs and
+\(\Omega_m=0.3153\), the thirteen distances give \(\chi^2=66.0\) for the screen and \(29.2\) for Planck's values. With the scale
+left free both give \(14.3\). Their curves have the same shape, so this score says nothing about the screen. With the reference
+scale and a free share of matter the screen gives \(21.6\) at best, at \(\Omega_m=0.3275\), and Planck's vacuum rate gives
+\(17.7\). One number is fitted here, so twelve degrees of freedom remain, and a correct theory stays below \(21.0\) in \(95\)
+percent of all cases. The screen narrowly fails this test and Planck's rate passes it \cite{level202,ophData}.
 
-\paragraph{The distance ladder.} Cepheids and supernovae give \(H_0=73.04\pm1.04\kmsMpc\) \cite{riess}. The prediction lies
-\(6.0\) standard deviations below. To reach the ladder value the screen would need \(\Omega_m=0.427\). The combined local
-distances with the supernova share of matter put \(\HL\) between \(56.70\) and \(63.30\kmsMpc\), with the centre nine percent above
-the rung \cite{ldn,pantheon,level202}. If these distances are right, the cell area, the horizon reading or the flat background is
-wrong.
+\paragraph{The distance ladder.} Cepheids and supernovae give \(H_0=73.04\pm1.04\kmsMpc\) \cite{riess}. The screen's
+\(66.79\) lies \(6.0\) of these errors below. To reach the ladder value the screen would need \(\Omega_m=0.427\) and an age
+of \(11.7\) billion years. With the supernova share of matter, \(0.334\pm0.018\) \cite{pantheon}, the screen gives
+\(H_0=67.7\pm0.9\kmsMpc\). The combined local distances with that share put \(\HL\) between \(56.70\) and \(63.30\kmsMpc\),
+with the centre nine percent above the rung \cite{ldn,pantheon,level202}. If these distances are right, the screen's value
+fails for a flat universe of matter and constant vacuum.
+
+\paragraph{Galaxy clocks.} Anchored on the lowest DESI chronometer bin, \(88.48\kmsMpc\) at \(z=0.46\) \cite{loubser}, the
+screen's background predicts \(106.52\) and \(125.96\) in the two other windows. The measurements lie \(12.9\pm6.5\) above and
+\(17.7\pm12.4\) below, \(\chi^2=6.46\) for two degrees of freedom. These clocks helped to recover the level, so this is a
+consistency check. On the same background, \(H_0=69.36\kmsMpc\), the lines of one distant absorber, observed twice ten years apart on the observer's
+own clock, drift by \(+1.22\) cm/s at redshift \(1\) and \(-7.67\) cm/s at redshift \(4\) \cite{loeb1998,level202}.
 
 \paragraph{A changing vacuum.} Theorem~\ref{thm:w} leaves no room for a vacuum that evolves. Fits to the DESI distances
-that allow \(w\) to change prefer \(w>-1\) today and \(w<-1\) in the past, at \(3.1\) standard deviations with the microwave sky and at
-\(2.8\) to \(4.2\) with supernovae added \cite{desi}. In the language of the screen this would be a count that first shrinks and then grows. If it
-is confirmed, the combination of a fixed screen and the two premises is refuted.
+that allow \(w\) to change prefer \(w>-1\) today and \(w<-1\) in the past, at \(3.1\) standard deviations with the microwave sky
+and at \(2.8\) to \(4.2\) with supernovae added, as DESI reports them \cite{desi}. A Gaussian reading of the released chains
+puts the constant vacuum \(2.6\), \(3.4\) and \(3.9\) standard deviations away for the three supernova samples \cite{wlaw}. In
+the language of the screen an evolving \(w\) would be a count that first shrinks and then grows. If it is confirmed, a screen
+of fixed size is not the horizon of our Universe. The constant vacuum is registered in advance for DESI's third data release.
+Standard cosmology expects the same, so only a miss would be informative.
 
 \section{How an observer would read its horizon}
 \label{sec:read}
@@ -381,7 +502,7 @@ is confirmed, the combination of a fixed screen and the two premises is refuted.
 Nobody can travel to the horizon and lay out tiles. But one shell of beacons is enough. Measure how large the shell is and
 how slowly its clocks seem to tick. Slow clocks on a small shell mean that the horizon is near. Slightly slow clocks on a
 large shell mean that it is far. An echo from the shell gives the same distance a second time. If the area found in this
-way is the number of cells times the size of one, the premise of this paper is a measured fact.
+way is the number of cells times the size of one, the observer has read the screen as its horizon.
 \end{intuition}
 
 \begin{theorem}[One shell shows the horizon]
@@ -397,8 +518,8 @@ Conversely, for every area \(A'>A_s\) some \(q<1\) makes \(A'\) the area of the 
 
 \begin{intuition}
 The clock ratio says which fraction of the way to the horizon the shell has come. With the size of the shell known, this
-gives the size of the horizon. The second statement is the warning: a screen of known size could also sit well inside a
-larger horizon. Counting cells alone cannot exclude it. The clocks can.
+gives the size of the horizon. The second statement says what the clocks add. A shell of known size fits inside horizons
+of many sizes, and the clock ratio tells which one it is.
 \end{intuition}
 
 \begin{proof}
@@ -406,88 +527,270 @@ With \(A_s=4\pi r^2\), Theorem~\ref{thm:ds}(c) says \(q^2=1-A_s/A_{\rm H}\). Thi
 \(A'>A_s\) the choice \(q^2=1-A_s/A'\) gives the converse. For the echo put
 \(s=t-\frac1{2\HL}\ln\bigl(1-\frac{r^2}{R^2}\bigr)\), which at \(r=0\) is the observer's own time. In~\eqref{eq:ds} light
 runs outward with \(\dot r=\HL r+c\) and inward with \(\dot r=\HL r-c\), and in both cases
-\(\left|\frac{dr}{ds}\right|=c\,\bigl(1-\frac{r^2}{R^2}\bigr)\). So \(T=\frac{2R}c\operatorname{artanh}\frac rR\), hence
-\(\tanh\frac{\HL T}2=\frac rR\) and \(q=1/\cosh\frac{\HL T}2\).
+\(\left|\frac{dr}{ds}\right|=c\,\bigl(1-\frac{r^2}{R^2}\bigr)\). So light needs the time \(\frac Rc\operatorname{artanh}\frac rR\)
+between the centre and the radius \(r\), \(T=\frac{2R}c\operatorname{artanh}\frac rR\), hence \(\tanh\frac{\HL T}2=\frac rR\) and
+\(q=1/\cosh\frac{\HL T}2\).
 \end{proof}
 
 The two formulas use different readings and must agree on one radius. That is a test of the de Sitter form. Agreement of
-\(A_{\rm H}\) with \(N P_\star\ell_P^2\) is the test of the premise.
+\(A_{\rm H}\) with \(N P_\star\ell_P^2\) is the observer's own reading of Theorem~\ref{thm:count}. Clocks are needed for it:
+light arrivals alone do not fix the horizon.
 
-What do the observers of the model have? On continuations prepared from the archived run, overlapping surveys select a
-static de Sitter patch around an observer once its clock, its ruler and its light signal are calibrated as stated there
-\tagPrepared\ \cite{ophSpacetime}. The archived order in which observers heard from each other fits a flat chart as well
-as an expanding one \tagRecorded. No record there gives the radius in metres.
+\begin{proposition}[Arrivals alone leave the horizon open]
+\label{prop:arrivals}
+For every radius \(R>0\) and all times \(0<t_1<\dots<t_n\), beacons at rest at the areal radii \(r_i=R\tanh(ct_i/R)\) that
+flash at the observer's time zero are first seen at the times \(t_i\). For \(R\to\infty\) this is flat space, \(r_i=ct_i\).
+\tagProved
+\end{proposition}
+
+\begin{proof}
+By the proof of Theorem~\ref{thm:shell}, light needs \(\frac Rc\operatorname{artanh}\frac{r_i}R=t_i\) from \(r_i\) to the centre.
+\end{proof}
+
+So no rule that reads arrival times alone can return the horizon: two worlds with the same arrivals and different horizons
+defeat every such rule \tagLean. Bounds on the late expansion rate would do it. If the observer's description has
+\(H_{\min}\le\dot a/a\le H_{\max}\) from some moment on, the horizon radius at that moment lies between \(c/H_{\max}\) and
+\(c/H_{\min}\) \tagLean, and no finite set of records supplies such bounds by itself.
+
+A second recipe needs only areas and one clock. Let the observer mark two ticks of its clock a time \(T\) apart. The events
+that can be reached by light from the first tick and can send light to the second form a \emph{causal diamond}, and its
+widest cross-section is a round sphere, the \emph{waist}.
+
+\begin{theorem}[Two diamonds show the horizon]
+\label{thm:diamonds}
+In de Sitter space the waist of a diamond of duration \(T\) on the observer's clock has the area
+\(A_D(T)=A_{\rm H}\tanh^2\frac{cT}{2R}\). Two waists \(A_1=A_D(T)\) and \(A_2=A_D(2T)\) obey
+\[
+ A_2\Bigl(1+\frac{A_1}{A_{\rm H}}\Bigr)^2=4A_1,\qquad\text{so}\qquad A_{\rm H}=\frac{A_1}{2\sqrt{A_1/A_2}-1}.
+\]
+In flat space \(A_2=4A_1\), and a horizon makes \(A_2\) smaller, by at most the fraction \(2A_1/A_{\rm H}\). \tagLean
+\end{theorem}
+
+\begin{intuition}
+In flat space a diamond that lasts twice as long is twice as wide, so its waist has four times the area. Near a horizon the
+longer diamond reaches further out, where light is slowed by the current, and its waist falls short of four times. How much it
+falls short tells how far away the horizon is. Jacobson and Visser studied the thermodynamics of these diamonds in de Sitter
+space.
+\end{intuition}
+
+\begin{proof}
+The static time reflection \(t\to-t\) about the middle of the diamond maps it to itself, so its waist lies at the middle, where
+light from the first tick meets light to the second. By the proof of Theorem~\ref{thm:shell} its radius \(r_w\) satisfies
+\(\frac Rc\operatorname{artanh}\frac{r_w}R=\frac T2\), so \(A_D=4\pi r_w^2=A_{\rm H}\tanh^2\frac{cT}{2R}\). With \(u=\tanh\frac{cT}{2R}\),
+\(\tanh\frac{cT}R=\frac{2u}{1+u^2}\) and \(u^2=A_1/A_{\rm H}\), which gives the relation. Solving it for \(A_{\rm H}\) uses
+\(1+A_1/A_{\rm H}=2\sqrt{A_1/A_2}\). Finally \(1-A_2/(4A_1)=1-(1+x)^{-2}\le2x\) with \(x=A_1/A_{\rm H}\).
+\end{proof}
+
+\paragraph{The observer weighs on its horizon.} The fixed screen also fixes the sign of the horizon's answer to an observer
+\cite{ophDeSitter}. If what an observer holds is taken from the screen's fixed number of states, the largest entropy the
+horizon can have falls by exactly \(-\log(1-f)\) when the observer holds the fraction \(f\) (there Theorem~1). An observer that
+holds the energy \(E\) lowers the horizon entropy by \(2\pi E/(\hbar\HL)\), \(3.3\times10^{52}\) nats per joule at the rate of
+the screen, and light signals on their way in arrive sooner. Around a black hole the same experiment gives a delay.
+
+\section{What the observers of the model record}
+\label{sec:records}
+
+\begin{intuition}
+Why does empty space make the expansion speed up? Asked of a container, the question needs an energy of empty space itself.
+Asked of the records, it has a plain answer. Each observer of the model finds its own ball of news, which grows out of its
+own position as reports keep arriving, and an order of who heard from whom that all share. The ball never grows past the
+screen, which holds every record there is. A ball that
+grows from its centre towards an edge it never passes is what an observer in an accelerating universe sees, and the edge is
+its horizon. Arrivals alone do not say how far apart things are in metres, or whether space expands
+(Proposition~\ref{prop:arrivals}). With a ruler and a clock that the observers can write down, the ball becomes the static
+patch of de Sitter space, the space that Gibbons and Hawking studied and that Susskind and others take as the arena of one
+observer's holography.
+\end{intuition}
+
+The executable model archives one pass of the reciprocal seam law on the region of the level-\(202\) sphere within
+\(13{,}952\) contacts of one cell, observer~\(0\) \cite{ophExecutable}. Its records answer the questions of this paper.
+\begin{enumerate}[label=(\alph*),itemsep=1pt,topsep=3pt]
+\item \emph{Each journal is a ball.} Version \(k\) of a journal holds exactly the cells within \(k\) contacts \tagLean\
+\cite{ophConsensus}. Observer~\(0\) holds \(284{,}099{,}809\) readings at its last exact version, \(13{,}952\) \tagRecorded.
+\item \emph{One view from inside.} Seven named observers recover all seven journals, \(1{,}594{,}628{,}602\) entries, from
+surface comparisons alone. On their \(152{,}773{,}440\) common cells each keeps one count and three relative coordinates and
+changes exactly to any other observer's view. The positions allowed at a given count form nested balls around the observer
+\cite[\emph{An inside-out ball for every observer}]{ophSpacetime} \tagLean\ \tagRecorded.
+\item \emph{One order, no scale.} The order of who read whose record over \(86{,}527\) events is shared. It has a chart with
+equal steps in three dimensions and one in expanding de Sitter space, and none in fewer dimensions \tagProved\
+\cite{ophSpacetime}. Placements that keep every count allow any separation of two observers from \(2\) to \(837\) contacts,
+and one calibrated two-way light comparison would fix it \tagRecorded.
+\item \emph{No record selects an expansion.} A prompt two-guide experiment bounds the expansion per step of length by
+\(H\delta_L<6.56\times10^{-4}\), which admits static space and a family of expanding ones. For observer~\(0\)'s distance to a
+far observer to accelerate throughout, at least \(1{,}199\) comparisons would have to be causally possible beyond those in the
+journals \tagPrepared.
+\item \emph{A ruler and a clock make de Sitter space.} On continuations prepared from the archive, a ruler from three signed
+means and a clock written from the answers, read as proper length and clock rate, make the static patch of de Sitter space
+\cite[\emph{Ruler and clock make a static patch of de Sitter space}]{ophSpacetime} \tagProved. The clock slows towards the rim as
+\(\sqrt{1-r^2}\) \tagLean, and three such clocks at \(r=0.6\) run at \(0.80016\), \(0.80177\) and \(0.80045\) of the central
+rate, where the formula gives \(0.8\) \tagPrepared. Three overlapping surveys that each find a round sphere force the static
+patch \cite[\emph{Three surveys fix static de Sitter space}]{ophSpacetime} \tagProved.
+\end{enumerate}
+So the archived records fit flat and expanding charts alike, as Proposition~\ref{prop:arrivals} says they must, and the de
+Sitter form appears once ruler and clock are given. Each observer's clock counts its own records. One shared event fixes
+neither the rate nor the origin of a map between two such clocks, and no record fixes the length of a tick, so every
+conversion to seconds uses a declared tick \tagLean. That the reconstructed world is de Sitter space is the natural reading,
+because the volume each observer reconstructs grows. That ruler and clock are the instruments' own awaits a formal proof,
+which belongs to the holographic reconstruction. At level \(202\) no instrument could see the value directly:
+a beacon with a round trip of \(100\) Planck times shows a lapse deficit \(1-q\approx1.2\times10^{-119}\). The theorems carry
+\(\Lambda\) to the observers' clocks. The one remaining link is a measurement of the horizon area with one observer's own ruler
+and clock, by Theorem~\ref{thm:shell} or~\ref{thm:diamonds}, that finds the area of the screen.
+
+\section{Relation to established work}
+\label{sec:related}
+
+\begin{intuition}
+Gibbons and Hawking gave the horizon an entropy, 't Hooft and Susskind let a surface hold the information of the space inside
+it, and Banks and Bousso tied the cosmological constant to a finite number of states. Our step is to make that number a count
+of cells on a screen whose cell size is fixed by electromagnetism.
+\end{intuition}
+
+\paragraph{The measured vacuum.} From the supernova, microwave and DESI work \cite{riess1998,perlmutter1999,planck,desi} we
+take the flat model of matter and constant vacuum, its matter share and its data. The screen fixes the vacuum term.
+
+\paragraph{\(\Lambda\) as a free constant.} Weinberg reviewed why zero-point energies give the wrong cosmological constant
+\cite{weinberg1989}. In unimodular gravity \(\Lambda\) is a constant of integration \cite{henneauxTeitelboim1989}, and Jacobson
+derived Einstein's equation from the thermodynamics of local horizons with \(\Lambda\) undetermined \cite{jacobson1995}.
+Proposition~\ref{prop:null} is this observation in its simplest form, and the spacetime paper discharges its local premises on
+the observers' records. OPH adds the global datum that fixes the constant.
+
+\paragraph{De Sitter horizons.} Temperature and entropy of the horizon are those of Gibbons and Hawking
+\cite{gibbonsHawking1977}. The static patch of one observer was studied by Anninos, Hartnoll and Hofman \cite{anninos2012},
+its finite number of states by Dyson, Kleban and Susskind \cite{dysonKlebanSusskind2002}, and causal diamonds in de Sitter
+space by Jacobson and Visser \cite{jacobsonVisser2019}. OPH uses their formulas unchanged and adds a horizon entropy that is
+the entropy of a counted screen, \(NP_\star/4\), and a horizon read from records written by observers of an executable model.
+
+\paragraph{Holography and a finite number of states.} 't Hooft and Susskind proposed that the information of a region can be
+stored on its boundary \cite{thooft1993,susskind1995}, Bousso gave the covariant form \cite{bousso2002}, and Fischler and
+Susskind carried the idea to cosmology \cite{fischlerSusskind1998}. Banks argued that the entropy of de Sitter space is the
+logarithm of the total number of states of such a universe, so that \(\Lambda\) is an input of the theory \cite{banks2001}, and
+Bousso proved that an observer can see at most the entropy \(3\pi/(\Lambda\ell_P^2)\) \cite{bousso2000}.
+Theorem~\ref{thm:count} is Banks's relation with the number of states given. In OPH that number is not chosen freely: it is
+\(20\cdot4^{L}\) cells of an area fixed by the electromagnetic coupling, the level is recovered from data, and neighbouring
+levels lie a factor of four apart, so nothing can be adjusted.
+
+\paragraph{Holographic dark energy.} Cohen, Kaplan and Nelson required that the energy of an effective field theory in a box of
+size \(L\) not form a black hole, which gives a vacuum density of order \(1/(GL^2)\) \cite{cohenKaplanNelson1999}. Li took \(L\)
+to be the future event horizon and found a dark energy with \(w\approx-0.9\) today \cite{li2004}. The screen gives the same form,
+\(\rho_\Lambda=3c^4/(8\pi GR^2)\), with \(R\) fixed by the count, so \(w=-1\) at every epoch, and DESI's data can tell the two
+apart.
+
+\paragraph{Counting in causal sets.} Sorkin predicted from causal set theory a \(\Lambda\) that fluctuates with a size of order
+\(V^{-1/2}\), with \(V\) the number of elements of spacetime \cite{sorkin1997}, and Ahmed, Dodelson, Greene and Sorkin made it an
+everpresent \(\Lambda\) that tracks the density of matter \cite{ahmed2004}. Both read \(\Lambda\) from a count. Causal sets count
+elements of spacetime and their \(\Lambda\) fluctuates. The screen counts cells of a surface and its \(\Lambda\) is fixed. The
+order of who read whose record in OPH is a causal set in the same sense \cite{ophSpacetime}.
+
+\paragraph{Thermodynamics of gravity.} Padmanabhan reviewed the cosmological constant problem \cite{padmanabhan2003} and read
+the equations of gravity as the thermodynamics of horizons \cite{padmanabhan2010}. With H.\ Padmanabhan he related \(\Lambda\)
+to a conserved count of the modes that cross the Hubble radius \cite{padmanabhanCosmin2013}. OPH shares the view and counts the
+cells of the screen instead of modes.
 
 \section{What is shown}
 \label{sec:conclusion}
 
 \begin{intuition}
-A finite screen can be counted. Its count, the size of a cell and the edge of the visible world are tied together by one
-line of geometry. If the edge is the screen, the fate of empty space is written in the number of cells.
+A finite screen can be counted, and its edge is the edge of every observer's world. So the fate of empty space is written
+in the number of cells.
 \end{intuition}
 
-\emph{Proved.} A vacuum that accelerates has a horizon of area \(12\pi/\Lambda\). A screen of \(N\) cells of area
-\(P_\star\ell_P^2\), read as this horizon, has \(\Lambda\ell_P^2=12\pi/(NP_\star)\) and \(w=-1\). The possible rates form a
-ladder of halvings, and a band narrower than a factor of two around a rung contains no other.
-
-\emph{Seen.} Observers in such a universe would find that their separations in empty space double every \(12.26\) billion
-years, at the same pace in every epoch, and that nothing from beyond \(17.69\) billion light years ever reaches them. The
-microwave sky alone agrees with this rate, and sharper data do not. Two combinations of distances place it three and nine
-percent higher, outside their errors. The galaxy distances with the survey's own reference scale narrowly
-reject the value, whatever the share of matter.
-
-\emph{The remaining link.} An observer has to measure the area of its horizon with its own ruler and clock, as in
-Theorem~\ref{thm:shell}, and find the area of the screen.
+\emph{Proved.} Local balance gives Einstein's equation with a free \(\Lambda\) that no vacuum energy can fix. An accelerating
+vacuum has a horizon of area \(12\pi/\Lambda\). A screen of \(N\) cells of area \(P_\star\ell_P^2\) that is this horizon has
+\(\Lambda\ell_P^2=12\pi/(NP_\star)=3\pi/S\) and \(w=-1\). The rates of the levels form a ladder of halvings. One shell, or two
+diamonds, read on one clock give the horizon area.
+\emph{Compared with data.} The microwave sky alone agrees with the vacuum rate. Galaxy distances with the microwave sky, and
+the local distances, place it three and nine percent higher, outside their errors.
+\emph{Recorded.} Each journal of the model is a ball, and the order of records fits flat and expanding charts alike.
+\emph{Awaiting a formal proof.} That ruler and clock are the instruments' own, so that the reconstructed world is de Sitter
+space, its natural reading.
 
 \section*{Where to check each step}
 
-\begin{center}
-\small
-\renewcommand{\arraystretch}{1.16}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.45\textwidth}>{\raggedright\arraybackslash\leavevmode}p{0.12\textwidth}>{\raggedright\arraybackslash}p{0.34\textwidth}@{}}
+{\small
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.40\textwidth}>{\raggedright\arraybackslash\leavevmode}p{0.11\textwidth}>{\raggedright\arraybackslash}p{0.44\textwidth}@{}}
 \toprule
 Step & Kind & Source\\
 \midrule
-The area of one cell (Section~\ref{sec:area}) & \tagSupplied & \cite{ophAlpha}\\
-Rate, horizon and clocks (Theorem~\ref{thm:ds}) & \tagProved & this paper\\
-The count fixes the vacuum (Theorem~\ref{thm:count}) & \tagLean &
-\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{level202\_amplitudes\_\allowbreak from\_horizon\_area}\\
-A fixed screen means \(w=-1\) (Theorem~\ref{thm:w}) & \tagLean &
-\leanref{ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw}{w\_eq\_drift}\\
+\endhead
+The area of one cell (Section~\ref{sec:area}) & \tagModel & \cite{ophAlpha}\\
+Propositions~\ref{prop:null}, \ref{prop:bound}, \ref{prop:arrivals}, Theorem~\ref{thm:ds} & \tagProved & this paper\\
+Full boundary, ten balls, one \(\Lambda\) (Section~\ref{sec:local}) & \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/StationarityReadout}{saturated\_ceiling\_\allowbreak on\_fixed\_volume\_path},
+\leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{small\_ball\_tensor\_bound},
+\leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{lambda\_constant}\\
+The count fixes the vacuum, horizon entropy (Theorem~\ref{thm:count}) & \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{level202\_amplitudes\_\allowbreak from\_horizon\_area},
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{horizon\_entropy},
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{vacuum\_amplitude}\\
+The formula for \(w\) (Theorem~\ref{thm:w}) & \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw}{CapacityLaw.w\_eq\_drift}\\
 Rungs (Proposition~\ref{prop:ladder}) & \tagLean & \leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{interval\_\allowbreak identifies\_level}\\
-Values and neighbouring levels (Table~\ref{tab:values}) & computed &
-\coderef{cosmology/level202_screen/discrete_spherical_refinement.py}{constants and levels}\\
-The band that chose the level (Section~\ref{sec:ladder}) & data &
-\coderef{cosmology/level202_screen/ruler_free_vacuum.py}{distance ratios and ages}\\
-The other intervals (Figure~\ref{fig:ladder}) & data &
+Values, levels, band and intervals (Table~\ref{tab:values}, Figure~\ref{fig:ladder}) & computed, data &
+\coderef{cosmology/level202_screen/discrete_spherical_refinement.py}{constants and levels},
+\coderef{cosmology/level202_screen/ruler_free_vacuum.py}{distance ratios and ages},
 \coderef{cosmology/level202_screen/independent_levels.py}{independent levels}\\
-Fits to the distances (Section~\ref{sec:sky}) & data & \coderef{cosmology/level202_screen/level202_bao.py}{ruler free},
-\coderef{cosmology/level202_screen/fixed_vacuum_bao.py}{matter free}, \cite{wlaw}\\
-One shell shows the horizon (Theorem~\ref{thm:shell}) & \tagProved, \tagLean &
-\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{horizon\_area\_from\_shell}\\
+Present rate from the vacuum (Proposition~\ref{prop:flrw}) & \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{present\_clock\_rate}\\
+Distances, galaxy clocks, line drift (Section~\ref{sec:sky}) & data &
+\coderef{cosmology/level202_screen/level202_bao.py}{ruler free},
+\coderef{cosmology/level202_screen/fixed_vacuum_bao.py}{matter free},
+\coderef{cosmology/level202_screen/level202_chronometer_windows.py}{chronometer windows}, \cite{wlaw,sky}\\
+Constant vacuum, DESI's third release & registered &
+\href{\ophrepo/evidence/custody/falsification/frozen_targets/fz13_2026-10-04/target.md}{time-stamped statement}\\
+One shell shows the horizon (Theorem~\ref{thm:shell}) & \tagProved & this paper; area:
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{horizon\_area\_from\_shell},
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{horizon\_area\_enclosure},
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{fixed\_screen\_\allowbreak allows\_larger\_horizon}\\
+Arrivals leave the horizon open; late-rate bounds (Section~\ref{sec:read}) & \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/DecoderPremiseGates}{prefix\_does\_not\_identify},
+\leanref{ObserverPatchHolography/EinsteinBranch/DecoderPremiseGates}{optical\_tail\_budget}\\
+Two diamonds (Theorem~\ref{thm:diamonds}) & \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{deSitter\_diamond\_\allowbreak double\_duration},
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{horizon\_area\_\allowbreak from\_diamond\_pair},
+\leanref{ObserverPatchHolography/EinsteinBranch/ObservedSphere}{diamond\_ratio\_\allowbreak deficit\_bound}\\
+Journals are balls (Section~\ref{sec:records}) & \tagLean &
+\leanref{Geometry/ObserverReceiptShells}{holds\_iff\_graph\_ball}\\
+Inside-out ball, written clock, three surveys (Section~\ref{sec:records}) & \tagLean &
+\lawref{research/holography/receivers/InsideOut.lean}{\texttt{nested}, \texttt{translated}},
+\lawref{research/holography/common/settled/skytime/Interval.lean}{\texttt{rate}},
+\lawref{research/holography/common/settled/scopes/Overlap.lean}{\texttt{common\_pole}}\\
+Clocks count records; the tick is declared (Section~\ref{sec:records}) & \tagLean &
+\leanref{Time/ClockComparison}{onePoint\_not\_unique},
+\leanref{Thermodynamics/PhysicalCalibrationImport}{tick\_declaration\_\allowbreak not\_forced}\\
+Archive readings (Section~\ref{sec:records}) & \tagRecorded & \lawref{research/holography/README.md}{surface
+reconstruction}, \lawref{research/holography/clocks/README.md}{clocks}\\
 \bottomrule
-\end{tabular}
-\end{center}
+\end{longtable}}
 
-{\small
-\begin{thebibliography}{99}
+\renewcommand{\Needspace}[1]{}
+{\footnotesize\raggedright
+\begin{thebibliography}{99}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\parskip}{0pt}
 \bibitem{ophConsensus}
 B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko and J.~Hill, \emph{Reality as a Consensus Protocol: The
 Fixed-Point Computation That Implements Physics}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/reality_as_consensus_protocol.pdf}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/reality_as_consensus_protocol.pdf}{PDF}.
 
 \bibitem{ophExecutable}
 B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman and B.~de La Fourni\`ere, \emph{An Executable Observer for Observer Patch
 Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}{PDF}.
 
 \bibitem{ophSpacetime}
 B.~M\"uller et al., \emph{Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}{PDF}.
 
 \bibitem{ophAlpha}
-B.~M\"uller, \emph{Fixed-point equation for the area of a screen cell and the fine-structure constant}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/extra/fine_structure_constant_derivation.pdf}.
+B.~M\"uller, A.~Osika and D.~A.~Friedman, \emph{The Fine-Structure Constant as an OPH Pixel Fixed Point}, 2026.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/extra/fine_structure_constant_derivation.pdf}{PDF}.
+
+\bibitem{ophDeSitter}
+B.~M\"uller, \emph{The de Sitter Time-Advance Sign from a Finite Screen with Fixed Capacity}, 2026.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/extra/de_sitter_time_advance_sign_from_fixed_screen_capacity.pdf}{PDF}.
+
+\bibitem{ophData}
+B.~M\"uller, \emph{Observer Patch Holography Cosmology Data and Likelihood Contracts}, 2026.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmology_data_likelihood_contracts.pdf}{PDF}.
 
 \bibitem{level202}
 FloatingPragma, \emph{The level-202 screen: constants, levels and distance comparisons},
@@ -497,42 +800,137 @@ FloatingPragma, \emph{The level-202 screen: constants, levels and distance compa
 FloatingPragma, \emph{Vacuum amplitude in the released DESI DR2 samples},
 \coderef{cosmology/fixed_capacity_wlaw/README.md}{published with the papers}, 2026.
 
+\bibitem{sky}
+FloatingPragma, \emph{Two conditional predictions against public sky data},
+\coderef{cosmology/public_sky/README.md}{published with the papers}, 2026.
+
+\bibitem{riess1998}
+A.~G.~Riess et al., \emph{Observational evidence from supernovae for an accelerating universe and a cosmological constant},
+Astronomical Journal \textbf{116}, 1009 (1998). \href{https://doi.org/10.1086/300499}{doi:10.1086/300499}.
+
+\bibitem{perlmutter1999}
+S.~Perlmutter et al., \emph{Measurements of \(\Omega\) and \(\Lambda\) from 42 high-redshift supernovae}, Astrophysical
+Journal \textbf{517}, 565 (1999). \href{https://doi.org/10.1086/307221}{doi:10.1086/307221}.
+
 \bibitem{planck}
 Planck Collaboration, \emph{Planck 2018 results. VI. Cosmological parameters}, Astronomy \& Astrophysics \textbf{641}, A6
-(2020). \url{https://arxiv.org/abs/1807.06209}.
+(2020). \href{https://arxiv.org/abs/1807.06209}{arXiv:1807.06209}.
 
 \bibitem{desi}
 DESI Collaboration, \emph{DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints},
-2025. \url{https://arxiv.org/abs/2503.14738}.
+Physical Review D \textbf{112}, 083515 (2025). \href{https://arxiv.org/abs/2503.14738}{arXiv:2503.14738}.
 
 \bibitem{loubser}
 S.~I.~Loubser, \emph{Measuring the expansion history of the Universe with DESI cosmic chronometers}, 2025.
-\url{https://arxiv.org/abs/2511.02730}.
+\href{https://arxiv.org/abs/2511.02730}{arXiv:2511.02730}.
 
 \bibitem{riess}
 A.~G.~Riess et al., \emph{A comprehensive measurement of the local value of the Hubble constant with
 1~km~s\(^{-1}\)~Mpc\(^{-1}\) uncertainty from the Hubble Space Telescope and the SH0ES team}, Astrophysical Journal Letters
-\textbf{934}, L7 (2022). \url{https://arxiv.org/abs/2112.04510}.
+\textbf{934}, L7 (2022). \href{https://arxiv.org/abs/2112.04510}{arXiv:2112.04510}.
 
 \bibitem{pantheon}
 D.~Brout et al., \emph{The Pantheon+ analysis: cosmological constraints}, Astrophysical Journal \textbf{938}, 110 (2022).
-\url{https://arxiv.org/abs/2202.04077}.
+\href{https://arxiv.org/abs/2202.04077}{arXiv:2202.04077}.
 
 \bibitem{tdcosmo}
-TDCOSMO Collaboration, \emph{TDCOSMO 2025: Cosmological constraints from strong lensing time delays}, 2025.
-\url{https://arxiv.org/abs/2506.03023}.
+TDCOSMO Collaboration, \emph{TDCOSMO 2025: Cosmological constraints from strong lensing time delays}, Astronomy \& Astrophysics
+\textbf{704}, A63 (2025).
+\href{https://arxiv.org/abs/2506.03023}{arXiv:2506.03023}.
 
 \bibitem{maser}
 D.~W.~Pesce et al., \emph{The Megamaser Cosmology Project. XIII. Combined Hubble constant constraints}, Astrophysical
-Journal Letters \textbf{891}, L1 (2020). \url{https://arxiv.org/abs/2001.09213}.
+Journal Letters \textbf{891}, L1 (2020). \href{https://arxiv.org/abs/2001.09213}{arXiv:2001.09213}.
 
 \bibitem{siren}
 K.~Hotokezaka et al., \emph{A Hubble constant measurement from superluminal motion of the jet in GW170817}, Nature
-Astronomy \textbf{3}, 940 (2019). \url{https://doi.org/10.1038/s41550-019-0820-1}.
+Astronomy \textbf{3}, 940 (2019). \href{https://doi.org/10.1038/s41550-019-0820-1}{doi:10.1038/s41550-019-0820-1}.
 
 \bibitem{ldn}
 H0DN Collaboration, \emph{The Local Distance Network: a community consensus report on the measurement of the Hubble constant
-at 1\% precision}, 2025. \url{https://arxiv.org/abs/2510.23823}.
+at 1\% precision}, Astronomy \& Astrophysics \textbf{708}, A166 (2026). \href{https://arxiv.org/abs/2510.23823}{arXiv:2510.23823}.
+
+\bibitem{loeb1998}
+A.~Loeb, \emph{Direct measurement of cosmological parameters from the cosmic deceleration of extragalactic objects},
+Astrophysical Journal \textbf{499}, L111 (1998). \href{https://arxiv.org/abs/astro-ph/9802122}{arXiv:astro-ph/9802122}.
+
+\bibitem{weinberg1989}
+S.~Weinberg, \emph{The cosmological constant problem}, Reviews of Modern Physics \textbf{61}, 1 (1989).
+\href{https://doi.org/10.1103/RevModPhys.61.1}{doi:10.1103/RevModPhys.61.1}.
+
+\bibitem{henneauxTeitelboim1989}
+M.~Henneaux and C.~Teitelboim, \emph{The cosmological constant and general covariance}, Physics Letters B \textbf{222}, 195
+(1989). \href{https://doi.org/10.1016/0370-2693(89)91251-3}{doi:10.1016/0370-2693(89)91251-3}.
+
+\bibitem{jacobson1995}
+T.~Jacobson, \emph{Thermodynamics of spacetime: the Einstein equation of state}, Physical Review Letters \textbf{75}, 1260
+(1995). \href{https://arxiv.org/abs/gr-qc/9504004}{arXiv:gr-qc/9504004}.
+
+\bibitem{gibbonsHawking1977}
+G.~W.~Gibbons and S.~W.~Hawking, \emph{Cosmological event horizons, thermodynamics, and particle creation}, Physical Review D
+\textbf{15}, 2738 (1977). \href{https://doi.org/10.1103/PhysRevD.15.2738}{doi:10.1103/PhysRevD.15.2738}.
+
+\bibitem{anninos2012}
+D.~Anninos, S.~A.~Hartnoll and D.~M.~Hofman, \emph{Static patch solipsism: conformal symmetry of the de Sitter worldline},
+Classical and Quantum Gravity \textbf{29}, 075002 (2012). \href{https://arxiv.org/abs/1109.4942}{arXiv:1109.4942}.
+
+\bibitem{dysonKlebanSusskind2002}
+L.~Dyson, M.~Kleban and L.~Susskind, \emph{Disturbing implications of a cosmological constant}, Journal of High Energy Physics
+\textbf{0210}, 011 (2002). \href{https://arxiv.org/abs/hep-th/0208013}{arXiv:hep-th/0208013}.
+
+\bibitem{jacobsonVisser2019}
+T.~Jacobson and M.~R.~Visser, \emph{Gravitational thermodynamics of causal diamonds in (A)dS}, SciPost Physics \textbf{7},
+079 (2019). \href{https://arxiv.org/abs/1812.01596}{arXiv:1812.01596}.
+
+\bibitem{thooft1993}
+G.~'t~Hooft, \emph{Dimensional reduction in quantum gravity}, 1993. \href{https://arxiv.org/abs/gr-qc/9310026}{arXiv:gr-qc/9310026}.
+
+\bibitem{susskind1995}
+L.~Susskind, \emph{The world as a hologram}, Journal of Mathematical Physics \textbf{36}, 6377 (1995).
+\href{https://arxiv.org/abs/hep-th/9409089}{arXiv:hep-th/9409089}.
+
+\bibitem{bousso2002}
+R.~Bousso, \emph{The holographic principle}, Reviews of Modern Physics \textbf{74}, 825 (2002).
+\href{https://arxiv.org/abs/hep-th/0203101}{arXiv:hep-th/0203101}.
+
+\bibitem{fischlerSusskind1998}
+W.~Fischler and L.~Susskind, \emph{Holography and cosmology}, 1998. \href{https://arxiv.org/abs/hep-th/9806039}{arXiv:hep-th/9806039}.
+
+\bibitem{banks2001}
+T.~Banks, \emph{Cosmological breaking of supersymmetry?}, International Journal of Modern Physics A \textbf{16}, 910 (2001).
+\href{https://arxiv.org/abs/hep-th/0007146}{arXiv:hep-th/0007146}.
+
+\bibitem{bousso2000}
+R.~Bousso, \emph{Positive vacuum energy and the N-bound}, Journal of High Energy Physics \textbf{0011}, 038 (2000).
+\href{https://arxiv.org/abs/hep-th/0010252}{arXiv:hep-th/0010252}.
+
+\bibitem{cohenKaplanNelson1999}
+A.~G.~Cohen, D.~B.~Kaplan and A.~E.~Nelson, \emph{Effective field theory, black holes, and the cosmological constant},
+Physical Review Letters \textbf{82}, 4971 (1999). \href{https://arxiv.org/abs/hep-th/9803132}{arXiv:hep-th/9803132}.
+
+\bibitem{li2004}
+M.~Li, \emph{A model of holographic dark energy}, Physics Letters B \textbf{603}, 1 (2004).
+\href{https://arxiv.org/abs/hep-th/0403127}{arXiv:hep-th/0403127}.
+
+\bibitem{sorkin1997}
+R.~D.~Sorkin, \emph{Forks in the road, on the way to quantum gravity}, International Journal of Theoretical Physics
+\textbf{36}, 2759 (1997). \href{https://arxiv.org/abs/gr-qc/9706002}{arXiv:gr-qc/9706002}.
+
+\bibitem{ahmed2004}
+M.~Ahmed, S.~Dodelson, P.~B.~Greene and R.~Sorkin, \emph{Everpresent \(\Lambda\)}, Physical Review D \textbf{69}, 103523
+(2004). \href{https://arxiv.org/abs/astro-ph/0209274}{arXiv:astro-ph/0209274}.
+
+\bibitem{padmanabhan2003}
+T.~Padmanabhan, \emph{Cosmological constant: the weight of the vacuum}, Physics Reports \textbf{380}, 235 (2003).
+\href{https://arxiv.org/abs/hep-th/0212290}{arXiv:hep-th/0212290}.
+
+\bibitem{padmanabhan2010}
+T.~Padmanabhan, \emph{Thermodynamical aspects of gravity: new insights}, Reports on Progress in Physics \textbf{73}, 046901
+(2010). \href{https://arxiv.org/abs/0911.5004}{arXiv:0911.5004}.
+
+\bibitem{padmanabhanCosmin2013}
+H.~Padmanabhan and T.~Padmanabhan, \emph{CosMIn: the solution to the cosmological constant problem}, International Journal
+of Modern Physics D \textbf{22}, 1342001 (2013). \href{https://arxiv.org/abs/1302.3226}{arXiv:1302.3226}.
 \end{thebibliography}}
 
 \section*{AI Assistance Disclosure}

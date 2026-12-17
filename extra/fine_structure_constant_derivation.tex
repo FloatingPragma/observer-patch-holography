@@ -25,6 +25,7 @@
 
 \newcommand{\SU}{\mathrm{SU}}
 \newcommand{\e}{\mathrm e}
+\newcommand{\Ppub}{P_{\mathrm C}}
 
 \title{\textbf{The Fine-Structure Constant as an OPH Pixel Fixed Point}}
 \author{Bernhard M\"uller \and Alexander Osika \and Daniel Ari Friedman}
@@ -53,17 +54,33 @@ the strength and the strength fixes the area, and the two must fit. We write thi
 outside reading is a formula, the inside reading a short chain of declared steps that contains only pure numbers. We prove that for two
 such declared chains the equation has exactly one solution, and we enclose it by interval arithmetic: the inverse coupling
 is \(136.9948\ldots\) for the first and \(137.0356601\ldots\) for the second. Neither equals the measured value
-\(137.0359992\). So the demand fixes the number once the chain is given. Which chain is the right one, self-reference alone does not settle.
-We name the measurement on the records of the model that would decide it.
+\(137.035999\). The second misses by \(2.5\) parts per million, and both chains were written down when the measured value was
+known, so no prediction is claimed. Measured data for the screening by quarks give \(136.383\), further away, and we prove that no count of
+states can supply the missing screening: it has to be read as a response. So the demand fixes the number once the chain
+is given, and which chain is right, self-reference alone does not settle. We name the measurement on the records of the
+model that would decide it.
 \end{abstract}
 
 \section{The argument in one page}
 
+\paragraph{The puzzle.} The fine-structure constant \(\alpha\approx1/137.036\) measures how strongly light couples to
+electric charge. It has no unit, so no choice of metres or seconds changes it, and it sets the size of atoms and the
+spacing of spectral lines. The Standard Model takes its value from measurement, and physicists have asked why it has this
+value since Sommerfeld introduced it in 1916~\cite{kragh2003}. Observer Patch Holography changes the question. A constant is
+no dial set from outside the world. It is what observers read on their records, and a quantity read twice on one cell has to
+agree with itself. This paper shows that the demand leaves exactly one value for each declared inside reading. With the
+chains declared here the value is \(137.03566\) against the measured \(137.035999\). The chains were written down when the
+measured value was known, so no prediction is claimed. A measured response of the model's own current would decide which
+inside reading is right.
+
 \begin{intuition}
+Why does a pure number close to \(1/137\) set the strength of every electric force? It looks arbitrary if a constant is a
+dial set from outside the world before anyone measures it. Drop the dial. A constant is what observers inside read, and here
+one cell is read twice: from outside as an area, from inside as an electric strength, and the two readings must fit.
 Picture a photograph of a room in which the same photograph hangs on the wall. The size of the picture on the wall decides
-how it looks in the photograph, and the photograph decides how large the picture on the wall appears. Most sizes lead to a
-contradiction. If every copy is a strongly reduced version of the last one, exactly one size fits. One cell that has to
-agree with itself is such a picture. Nobody needs to set its value from outside.
+how it looks in the photograph, and if every copy is a strongly reduced version of the last, exactly one size fits.
+Theorem~\ref{thm:unique} proves this for the cell: for each declared chain the equation has exactly one solution, enclosed
+by interval arithmetic.
 \end{intuition}
 
 \begin{figure}[ht]
@@ -84,8 +101,12 @@ area rule at the cell's edge, the change of couplings with scale, and the screen
 \item Both readings belong to one cell, so \(P=\varphi+\sqrt\pi/A(P)\). \tagSupplied
 \item The chain contains only pure numbers. No unit of length or energy enters (Lemma~\ref{lem:pure}). \tagProved
 \item For each of two declared chains the equation has exactly one solution (Theorem~\ref{thm:unique}). \tagProved
-\item Neither solution is the measured constant (Section~\ref{sec:compare}). \tagProved
-\item The response of the model's own electric current has to be read on its records to replace the declared chain. \tagOpen
+\item Neither solution is the measured constant, and measured screening by quarks does not close the gap
+(Section~\ref{sec:compare}). \tagProved
+\item No count of states fixes the screening. Any finite list of thresholds can be made to give any value
+(Theorem~\ref{thm:counts}). \tagProved
+\item A response of the model's own electric current, read on its records, would turn the equation into a prediction with a
+stated error (Theorem~\ref{thm:measured}). Reading that response is the link that remains. \tagOpen
 \end{enumerate}
 
 \paragraph{Where it belongs in Observer Patch Holography.} The basic equation of this theory is self-reference,
@@ -98,10 +119,12 @@ outside and from inside, has to give one number.
 \label{sec:readings}
 
 \begin{intuition}
-Weigh an apple and measure its width. If both numbers are to describe one apple, they are tied together by what apples are
-made of. Here the two instruments are very different. One measures area from far away. The other sits inside and asks how
-strongly charges feel each other. That both look at the same cell is the one assumption that turns two numbers into an
-equation.
+An area and an electric strength look unrelated, so it seems strange that one should fix the other. They look unrelated if
+each belongs to its own object in a fixed container, a patch of space here and a field there. Drop the container. Both are
+readings of one cell, one by an observer far away, the other by an observer inside who asks how strongly charges feel each
+other. Weigh an apple and measure its width: if both numbers describe one apple, they are tied by what apples are made of.
+That the two readings concern one cell is the single premise that turns them into equation~\eqref{eq:loop}. It is a premise,
+and a Lean check shows why: two readings on the same scale can disagree on every state.
 \end{intuition}
 
 \paragraph{From outside.} Let \(P\) be the area of the cell in units of the squared Planck length. The outside reading is
@@ -114,8 +137,9 @@ The golden ratio solves \(\varphi=1+1/\varphi\). A cell of this area is balanced
 \(P-\varphi\) counts, in the natural width \(\sqrt\pi\) of a bell curve.
 
 \paragraph{From inside.} Two unit charges at a large distance act on each other with a strength that does not depend on
-units, the fine-structure constant. Let \(A(P)\) be its inverse as computed from a trial area \(P\) by the chain of
-Section~\ref{sec:chain}, so that \(\alpha_{\rm in}(P)=1/A(P)\).
+units, the fine-structure constant at zero momentum. In Maxwell's equations \(dF=0\), \(d{*}F=g^2{*}J\) it is the coupling
+\(\alpha=g^2/4\pi\) of the electric current \(J\) in the limit of long distances, after all screening. Let \(A(P)\) be its
+inverse as computed from a trial area \(P\) by the chain of Section~\ref{sec:chain}, so that \(\alpha_{\rm in}(P)=1/A(P)\).
 
 \paragraph{One cell.} If both readings belong to one cell, \(\alpha_{\rm out}(P)=\alpha_{\rm in}(P)\), which is
 \begin{equation}
@@ -123,16 +147,26 @@ P=\varphi+\frac{\sqrt\pi}{A(P)} .
 \label{eq:loop}
 \end{equation}
 That the two readings concern one quantity is a premise. Two instruments with the same scale on their dial need not measure
-the same thing.
+the same thing: two readings with values in the same real numbers can disagree on every state, and a computer has checked
+the smallest example. \tagLean
+
+\paragraph{A loop that knows the answer proves nothing.} A fixed-point equation can hide its answer in its construction.
+Take a map \(r(v)=s\,(v/s)^k\) normalized at a seed \(s>0\), with an exponent \(k\ne1\). Its only positive fixed point is
+the seed, \(r(v)=v\) exactly when \(v=s\). \tagLean\ A loop normalized at the measured coupling would return the measured
+coupling whatever else it contains. The chains below contain no measured coupling: every number in them is declared in
+Table~\ref{tab:declared} and in the list of thresholds below it.
 
 \section{The inside reading, step by step}
 \label{sec:chain}
 
 \begin{intuition}
-Start at the edge of the cell, where three forces have one common strength. Walk outwards. With every step in scale the
-three strengths drift apart at fixed rates. At a certain distance the weak force drops out, and what is left over is
-electricity. Further out, charged pairs in the vacuum swing around and weaken the charge a little more. The number at the
-end of the walk is the inside reading. The length of the walk is itself fixed by the strengths along the way.
+How can a number measured in atoms come from a cell far smaller than any atom? It seems impossible if a coupling is a fixed
+property that a charge carries everywhere. Drop that. A coupling is what an observer reads at a given distance, and it
+changes with distance at rates that standard physics knows. Picture a walk outwards from the edge of the cell, where three
+forces have one strength. With every step the three drift apart, the weak force drops out, and charged pairs in the vacuum
+weaken the charge a little more. The number at the end of the walk is the inside reading. Lemma~\ref{lem:pure} proves that
+the walk uses only pure numbers, and the screening~\eqref{eq:screen} is the standard one-loop vacuum polarization, given
+below in closed form.
 \end{intuition}
 
 The chain has two unknowns besides \(P\): the inverse common coupling \(x=1/\alpha_U\) at the start and the number \(L\) of
@@ -167,14 +201,16 @@ In the area rule every edge of the cell carries a charge state \(R\) of a group,
 \end{equation}
 For \(\SU(2)\) the states are \(n=0,1,2,\ldots\) with \(d=n+1\) and \(C=\frac n2(\frac n2+1)\). For \(\SU(3)\) they are pairs
 \((p,q)\) with \(d=\frac12(p+1)(q+1)(p+q+2)\) and \(C=\frac13(p^2+q^2+pq)+p+q\). A weak coupling means a small \(t\) and lively
-edges, a strong one means that almost every edge is neutral and \(\bar\ell\) is small.
+edges, a strong one means that almost every edge is neutral and \(\bar\ell\) is small. Hypercharge has only states of size one
+and adds nothing.
 
 A threshold of charge \(Q\), multiplicity \(N\) and size \(c\) adds to the inverse coupling
 \begin{equation}
 K(c;Q,N)=\frac{2NQ^2}\pi\int_0^1y(1-y)\log\bigl(1+z\,y(1-y)\bigr)\,dy,\qquad z=\frac{\mu^2}{\vartheta^2}=\frac{\pi(\alpha_2+\alpha_Y)}{c^2} .
 \label{eq:screen}
 \end{equation}
-The eight declared sizes are
+This is the one-loop vacuum polarization of a charged pair. With \(a=z/4\) the integral is
+\(-\frac5{18}+\frac1{6a}+\frac{(2a-1)\sqrt{1+a}\,\operatorname{arsinh}\sqrt a}{6a^{3/2}}\). The eight declared sizes are
 \[
 \begin{array}{ll}
 Q=1,\ N=1: & c=2.0703011\times10^{-6},\ 4.2807682\times10^{-4},\ 7.1994160\times10^{-3},\\[2pt]
@@ -183,7 +219,9 @@ Q=-\frac13,\ N=3: & c=6^{-6}/\sqrt2,\ 6^{-4}/\sqrt2,\ 6^{-2}/\sqrt2 .
 \end{array}
 \]
 The three values for \(Q=1\) are rounded from \(c_k=2^{-1/3}6^{-14/3}\,r_k^2/(r_0r_1r_2)^{2/3}\) with
-\(r_k=1+\sqrt2\cos(\frac29+\frac{2\pi k}3)\).
+\(r_k=1+\sqrt2\cos(\frac29+\frac{2\pi k}3)\). These sizes are declared. Reading them from the model
+would need lasting patterns followed over very many rounds on a sphere of \(20\cdot4^{202}\) cells, far beyond any
+simulation.
 
 \begin{lemma}[Only pure numbers]
 \label{lem:pure}
@@ -203,6 +241,14 @@ A=\tfrac83x+\tfrac6\pi L+\sum_{Q=1}K+S\sum_{Q\ne1}K .
 Neither the Planck energy nor any other unit appears.
 \end{lemma}
 
+\begin{intuition}
+The chain starts from the Planck energy, yet it must return a number without units. That seems strange if an energy scale
+means something on its own. Drop that. Observers only compare scales, so only ratios enter: the \(\e\)-folds of the walk and
+the place of each threshold relative to its end. Enlarge a photograph and every length grows while every ratio stays.
+Lemma~\ref{lem:pure} proves it: the Planck energy cancels from \eqref{eq:L} to \eqref{eq:A}, so the chain makes pure numbers
+from pure numbers.
+\end{intuition}
+
 \begin{proof}
 From the table \(M/E_{\rm cell}=\e^{-2\pi}P^{2/3}\) and \(E_{\rm cell}/v=\e^{\pi x/2}\), and
 \(\mu/v=\sqrt{\pi(\alpha_2+\alpha_Y)}\). Since \(L=\log(M/\mu)\), taking logarithms gives \eqref{eq:L}. The electric
@@ -213,15 +259,54 @@ coupling below the weak scale is \(\alpha_2^{-1}+\alpha_Y^{-1}=\frac83x+\frac{12
 At the first solution below, \(x=24.3166\), \(L=33.2297\), the first two terms of \(A\) give \(128.3083\) and the screening
 gives \(8.6866\).
 
+\subsection{Where three of the numbers come from}
+
+\begin{intuition}
+The number four in the exponent, the factor \(4\pi^2\) and the stopping point of the walk look like arbitrary choices. They
+look arbitrary when the chain is read as formulas with no cell behind them. Read them on the cell instead, as properties of
+its turns, its cut and its weak directions. A recipe may ask for four eggs because the tin holds four: the number is written
+in the recipe, and the tin gives it a reason. The trace computation~\eqref{eq:trace} gives the four, the theorem of Bisognano and Wichmann
+gives \(4\pi^2\), and the stiffness of the neutral direction gives the stopping point. The numbers stay declared in
+Table~\ref{tab:declared}.
+\end{intuition}
+
+\paragraph{The four in the transmutation.} The exponent of \(v=E_{\rm cell}\,\e^{-2\pi/(4\alpha_U)}\) has a reading in the
+code group of the cell. The six elements \(\operatorname{diag}(\omega^k,\omega^k,\omega^k,(-1)^k,(-1)^k)\),
+\(\omega=\e^{2\pi i/3}\), are central for both the colour and the weak group. Let \(H_k\) be the shortest traceless
+generator with \(\e^{H_k}\) equal to the \(k\)-th one. A direct computation gives
+\begin{equation}
+\frac{8\pi^2}{\operatorname{tr}H_k^\dagger H_k}=\tfrac{12}5,\ 3,\ 4,\ 3,\ \tfrac{12}5\qquad(k=1,\dots,5).
+\label{eq:trace}
+\end{equation}
+The weak centre \(\operatorname{diag}(1,1,1,-1,-1)\), \(k=3\), has \(H_3=\operatorname{diag}(0,0,0,i\pi,-i\pi)\) and
+\(\operatorname{tr}H_3^\dagger H_3=2\pi^2\). With \(g^2=4\pi\alpha_U\),
+\[
+\frac{2\pi}{4\,\alpha_U}=\frac{\operatorname{tr}H_3^\dagger H_3}{g^2},
+\]
+so the exponent is the Gaussian plaquette action of one weak-centre flux. On the reciprocal seam law some closed routes of
+contacts return a cell unturned and reverse the sign of the weak pair~\cite{ophGauge}. \tagRecorded\ The weak centre is
+therefore realized by the cell's own turns.
+
+\paragraph{The factor \(4\pi^2\).} Near a cut, the vacuum weighs a state by \(\e^{-2\pi K}\), with \(K\) the generator
+of the local boost; this is the theorem of Bisognano and Wichmann~\cite{bisognanoWichmann}. A label \(R\) with electric energy
+\((g^2/2)\,C_R\) at unit distance from the cut therefore carries \(\e^{-2\pi(g^2/2)C_R}=\e^{-4\pi^2\alpha C_R}\). The product
+of distance and energy does not depend on the size of the cut, so the scale enters only through the couplings.
+
+\paragraph{The stopping point.} On a weak doublet the neutral direction is stiffer than the two charged ones, by the factor
+\((\alpha_2+\alpha_Y)/\alpha_2\), so it freezes first, at the point \(\mu=\frac v2\sqrt{4\pi(\alpha_2+\alpha_Y)}\) of
+Table~\ref{tab:declared}. Above it the three weak directions enter the edge weight with one coefficient, as \(d_R\e^{-tC_R}\)
+assumes, and the colour factor is read at the same point.
+
 \section{Exactly one solution}
 \label{sec:unique}
 
 \begin{intuition}
-Assume the coupling is one two-hundredth, and the inside answers \(1/136.7\). Assume it is one hundredth, and the inside
-answers \(1/137.4\). The assumption was changed by a factor of two, the answer by half a percent. The reason is the large
-number itself. The area depends on the coupling only through \(\sqrt\pi/A\), and when \(A\) is above a hundred, one whole
-unit more in \(A\) changes the area by only a ten-thousandth. A loop that damps every change so strongly forgets where it
-started.
+One equation for one unknown can have no solution or many, so a single answer needs a reason. A loop that refers to itself
+looks fragile if its answer is sensitive to the guess put in. Here it is not. Assume the coupling is \(1/200\) and the
+inside answers \(1/136.7\); assume \(1/100\) and it answers \(1/137.4\). A factor of two in the guess moves the answer by half
+a percent, because the area depends on the coupling only through \(\sqrt\pi/A\) with \(A\) above a hundred. A pendulum with
+strong friction comes to rest at the same point however hard it was pushed. Theorem~\ref{thm:unique} makes this exact by
+interval arithmetic: every round divides the error by more than three, and the window holds no second solution.
 \end{intuition}
 
 First the chain itself has to give one answer. We look for solutions in the declared window
@@ -248,7 +333,7 @@ each \(x\), and along the solutions \(0<L'(x)\le(\frac\pi2+0.04)/0.957<1.69\).
 minus the covariance of \(C\) and \(\log d\) in the weights \(d\,\e^{-tC}\). For \(\SU(2)\) both grow with \(n\), so the
 covariance is positive. For \(\SU(3)\) every state except the neutral one has \(C\ge\frac43\). The mean of \(C\log d\) is
 therefore at least \(\frac43\) times the mean of \(\log d\), and the covariance is positive whenever the mean of \(C\) is below \(\frac43\).
-This mean falls with \(t\) and is \(0.4618\) at \(t=2\).
+This mean falls with \(t\) and is \(0.4617\) at \(t=2\).
 
 \emph{For \(t_3<2\) there is no solution.} Every state except the neutral one has \(d\ge3\) for \(\SU(3)\) and \(d\ge2\) for
 \(\SU(2)\), so \(\bar\ell\ge\log3\,(1-1/Z)\) and \(\bar\ell\ge\log2\,(1-1/Z)\) with the sums \(Z\) of the weights, which fall with \(t\). At
@@ -279,9 +364,11 @@ and every round divides the error by more than three.
 \end{theorem}
 
 \begin{intuition}
-Once the chain is given, nothing is left to choose. There is one value at which the cell agrees with itself, and the loop
-finds it from any start. Another chain has another value, again only one. So a number that looks like a free setting can be
-the fixed point of a loop, and what has to be found out is the loop.
+If each chain has exactly one answer, why do the two chains give different numbers? The question assumes that a unique
+solution means unique physics. Drop that. The solution is unique once the chain is given, and which chain the cell carries
+is a separate question. Two thermostats each settle at one temperature, but not at the same one. Theorem~\ref{thm:unique}
+gives \(136.9948\ldots\) for the first chain and \(137.0357\ldots\) for the second, and Section~\ref{sec:compare} compares
+both with the measurement.
 \end{intuition}
 
 \begin{proof}
@@ -313,13 +400,19 @@ keeps the sequence inside the range and shrinks the error.
 \label{sec:compare}
 
 \begin{intuition}
-The second chain comes close. That means less than it seems. Somebody who knows the answer and may choose the steps can
-always come close. What would count is a chain that is read off the cell before anybody compares it with the answer. Then a
-miss would refute the idea, and a hit would support it.
+The second chain gives \(137.0357\) and the measurement \(137.0360\), so it seems strange to call that a miss. It looks
+like a success only if closeness counts whatever the history of the chain. Drop that, and count only what was fixed before
+anybody compared: these chains were written down when the measured value was known. An archer who paints the target after
+shooting always hits it. The table below states the misses, the second chain lies \(2.5\) parts per million below the
+measured value, and no prediction is claimed.
 \end{intuition}
 
-The measured value is \(\alpha^{-1}=137.035999177(21)\)~\cite{nist2022}. A single precise experiment gives
-\(137.035999206(11)\)~\cite{morel2020}.
+\paragraph{The measured value.} The recommended value is \(\alpha^{-1}=137.035999177(21)\)~\cite{codata2022}. It rests on
+two kinds of measurement. One holds a single electron in a trap, measures its magnetic moment and compares it with the
+theory of quantum electrodynamics; the newest such measurement gives \(137.035999166(15)\)~\cite{fan2023}. The other times the recoil of an atom that absorbs a
+photon: caesium gives \(137.035999046(27)\)~\cite{parker2018} and rubidium \(137.035999206(11)\)~\cite{morel2020}. The two
+recoil values differ by more than five of their combined standard deviations, so the eighth digit is under debate. None
+of this touches the comparison below, which fails in the fifth digit.
 
 \begin{center}
 \begin{tabular}{@{}L{0.46\textwidth}ll@{}}
@@ -333,32 +426,201 @@ First chain with measured screening by the strong force & \(136.3828\) & \(-0.65
 \end{tabular}
 \end{center}
 
-All three are excluded: the measurement is accurate to \(0.00000002\). The second chain misses by \(2.5\) parts in a
-million, which is sixteen thousand times the experimental uncertainty. The measured value was known when the chains were
-written down, so closeness is no evidence for a chain. The third line replaces the declared contribution of the five
-coloured thresholds by the value measured in collisions of electrons and positrons~\cite{knt2020}. It lies between
-\(136.367\) and \(136.399\). With the measured screening a gap of \(0.65\) remains. It belongs to the other steps of the chain, and the factor \(S\) hides most of it.
+All three are excluded: the measurement is accurate to \(0.00000002\). The second chain gives \(1/\alpha=137.03566\)
+against the measured \(137.035999\), a difference of \(2.5\) parts per million and sixteen thousand times the experimental
+uncertainty. Both chains were written down when the measured value was known, so no prediction is claimed.
 
-The root \(P=1.6309682414\) of the second chain serves as the calibrated cell area in other papers of this series. The two roots differ by
-\(2.4\) parts in a million, so at the precision of those papers nothing depends on which of them is used.
+\paragraph{The comparison pixel and the missing transport.} Set the measured value \(A_{\mathrm C}=137.035999177\) into
+\eqref{eq:loop}. The corresponding comparison pixel is
+\begin{equation}
+\Ppub
+=
+\varphi+\frac{\sqrt\pi}{A_{\mathrm C}}
+=
+1.63096820940395932487\ldots
+\label{eq:Ppub}
+\end{equation}
+It is a display of the measured value as an area and no output of the chain. The registered tilt \(n_s=1-P/48\) of the
+early sky is evaluated at this area, \(n_s=0.9660214956\ldots\)~\cite{ophInflation}. At this area the first two terms of
+\eqref{eq:A} give \(A_Z(\Ppub)=128.307965473\ldots\), and the measured value needs the transport
+\(A_{\mathrm C}-A_Z(\Ppub)=8.728033704\ldots\) from the weak scale down to zero momentum. The declared screening gives
+\(8.686567843\ldots\). The residual
+\begin{equation}
+R(\Ppub)=0.041465861\ldots
+\label{eq:residual}
+\end{equation}
+is what the hadronic screening and the remaining electroweak terms would have to add beyond the declared screening.
+
+\paragraph{Measured screening by quarks.} The rate of electron and positron collisions
+into hadrons, entered into a dispersion integral, gives the shift \(\Delta\alpha^{(5)}_{\rm had}(M_Z^2)=0.027609(112)\) of
+the coupling at the weak scale~\cite{knt2020}. Keep the first chain's terms of charge one, \(A_L=A_Z+\sum_{Q=1}K\) with
+\(\sum_{Q=1}K=4.309397866\ldots\) at \(\Ppub\), and replace the declared colour terms by this shift:
+\[
+A=\frac{A_L}{1-\Delta\alpha^{(5)}_{\rm had}}=136.3827548\ldots,
+\]
+between \(136.3670\) and \(136.3985\) over the measured range. The measured value would need the shift \(0.0322443\). So
+the declared factor \(S\) hides a gap of \(0.65\) that belongs to the other steps of the chain.
+
+\paragraph{The couplings at the stopping point.} At the first solution the chain gives \(1/\alpha_2=29.605\),
+\(\alpha_3=0.1183\), \(\sin^2\theta_W=\alpha/\alpha_2=0.2307\) and \(1/\alpha=128.308\) at its stopping point. The fit of the
+Standard Model at the \(Z\) pole gives \(29.589\), \(0.1187(17)\), \(0.23129(4)\) and \(127.930(8)\) in the
+\(\overline{\rm MS}\) scheme~\cite{pdg2024}. Put into the area rule \eqref{eq:close}, these measured couplings give
+\(0.4073\) against \(P/4=0.4077\). The chain is one loop, it was written down with these values known, and the agreement
+is retrospective.
+
+\paragraph{The cell area used elsewhere.} The root \(P_\star=1.6309682414\) of the second chain is the area of one cell in the
+other papers of this series. The level \(202\) screen has \(20\cdot4^{202}\) cells, its area is
+\(A_{202}=20\cdot4^{202}P_\star\ell_P^2=3.52057\times10^{53}\ \mathrm{m}^2\), and since the screen is every observer's horizon,
+\(\Lambda=12\pi/A_{202}=1.070823\times10^{-52}\ \mathrm m^{-2}\) and the vacuum rate is
+\(H_\Lambda=c\sqrt{\Lambda/3}=55.26745\ \mathrm{km\,s^{-1}\,Mpc^{-1}}\)~\cite{ophVacuum}. These values hardly depend on which
+area of this paper is used. The first root lies \(2.4\times10^{-6}\) above \(P_\star\) in relative terms and the comparison
+pixel \(2\times10^{-8}\) below it. So \(\Lambda\) moves by at most \(2.4\times10^{-6}\) and \(H_\Lambda\) by
+\(1.2\times10^{-6}\), a tenth of the relative uncertainty \(2.2\times10^{-5}\) that the Planck length alone gives \(\Lambda\).
+
+\section{Counting cannot fix the screening}
+\label{sec:counts}
+
+\begin{intuition}
+The Standard Model lists every charged particle, so it seems the list should fix how much they screen. That holds only if a
+list of states is all there is to the vacuum. Drop it. What observers read is a response, and each kind of charged pair
+screens according to where its threshold lies. A choir of twenty singers can be loud or quiet, because each voice can be
+near or far: the count fixes the voices and nothing about their distances. Theorem~\ref{thm:counts} proves it: a single
+state at the right place gives any value, and a finite chain of sites can be fitted to any residual.
+\end{intuition}
+
+The screening of the electric coupling at a scale \(m\) by charged states with spectral density \(\rho\ge0\) is, in
+inverse-coupling units and up to a finite remainder \(\Xi\) of the same scheme,
+\begin{equation}
+D(\rho)=\int_0^\infty K_m(s)\,\rho(ds),\qquad K_m(s)=\frac{m^2}{3\pi\,s\,(s+m^2)} .
+\label{eq:dispersion}
+\end{equation}
+This is the standard dispersion relation of vacuum polarization, and the measured shift of
+Section~\ref{sec:compare} is an integral of this form over the measured hadronic density.
+
+\begin{theorem}[Counts do not fix the screening]
+\label{thm:counts}
+Let \(m>0\).
+\begin{enumerate}
+\item[(a)] For every total weight \(w>0\) and every value \(r>0\) there is a density with total weight \(w\), a single atom,
+whose screening is \(D=r\). Two atoms of equal weight at different places screen differently.
+\item[(b)] Fix \(n\ge1\), distinct nodes \(s_1,\dots,s_n>0\) and weights \(u_j>0\) with \(\sum_ju_j=1\), and a remainder
+\(\Xi\). For every target \(R>\Xi\) there is one normalization \(\omega>0\) with \(\omega\sum_ju_jK_m(s_j)+\Xi=R\). The
+same number is \(\frac\omega{3\pi}\,e_1^\top\bigl[J^{-1}-(J+m^2)^{-1}\bigr]e_1+\Xi\) for an \(n\times n\) Jacobi matrix
+\(J\) with positive entries next to the diagonal.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) \(K_m\) is continuous and strictly decreasing on \((0,\infty)\), with limit \(\infty\) at \(0\) and \(0\) at \(\infty\).
+So \(wK_m(s)\) takes every positive value \(r\) at exactly one place \(s\), and the atom \(w\,\delta_s\) does it.
+
+(b) The sum \(\sum_ju_jK_m(s_j)\) is positive, so \(\omega=(R-\Xi)/\sum_ju_jK_m(s_j)\). For the second form apply the
+Lanczos process to the diagonal matrix \(\operatorname{diag}(s_1,\dots,s_n)\) and the unit vector with entries
+\(\sqrt{u_j}\). Because the nodes are distinct and the weights positive, the vector generates the whole space, and the
+process returns an orthogonal \(Q\) with \(Qe_1=(\sqrt{u_j})_j\) such that \(J=Q^\top\operatorname{diag}(s_j)\,Q\) is
+tridiagonal with positive neighbours of the diagonal. Then \(e_1^\top f(J)e_1=\sum_ju_jf(s_j)\) for every function \(f\) on
+the nodes. With \(f(s)=1/s-1/(s+m^2)=m^2/(s(s+m^2))\) the two forms agree.
+\end{proof}
+
+A finite list of thresholds, or a finite chain of sites with nearest-neighbour coupling, can therefore be fitted to any
+residual, including \eqref{eq:residual}. It predicts the residual only if its nodes, weights, normalization and remainder are
+fixed by rules that never see the measured value. So the factor \(S\) and the declared thresholds carry no evidence, and the
+remaining step is a measured response.
+
+\section{What a measured response would give}
+\label{sec:measured}
+
+\begin{intuition}
+If no count fixes the screening, it seems that nothing could fix the constant. That follows only if the number must come
+from a formula. Drop that. It can come from a reading: the response of the model's own current, measured on its records. A
+ball rolling into a bowl ends at the bottom, and a slightly bent bowl moves the bottom only slightly.
+Theorem~\ref{thm:measured} proves it: the loop is a contraction, so a response measured within \(\varepsilon\) gives the
+constant within \(\varepsilon/(1-\lambda)\), and here \(\lambda\) is below \(0.08\).
+\end{intuition}
+
+Write the loop in terms of the inverse coupling \(y\): \(F(y)=A(\varphi+\sqrt\pi/y)\), so that \eqref{eq:loop} becomes
+\(y=F(y)\).
+
+\begin{theorem}[From a measured response to the constant]
+\label{thm:measured}
+Let \(I\) be a closed interval of inverse couplings. Suppose that observers read on the records of the model a response
+\(A(P)\) of the electric current at zero momentum, in units of its smallest charge, for every \(P=\varphi+\sqrt\pi/y\) with
+\(y\in I\); that the two readings of Section~\ref{sec:readings} concern one cell; and that \(F\) maps \(I\) into itself with
+\(|F(y)-F(y')|\le\lambda|y-y'|\), \(\lambda<1\). Then there is exactly one \(y_*\in I\) with \(F(y_*)=y_*\), and the
+fine-structure constant of the model is
+\[
+\alpha=\frac1{y_*}=\frac{P_*-\varphi}{\sqrt\pi},\qquad P_*=\varphi+\frac{\sqrt\pi}{y_*}.
+\]
+If the response is known only within \(\varepsilon\), as a map \(\tilde F\) with \(|\tilde F-F|\le\varepsilon\) on \(I\), every
+fixed point \(\tilde y\in I\) of \(\tilde F\) satisfies \(|\tilde y-y_*|\le\varepsilon/(1-\lambda)\).
+\end{theorem}
+
+\begin{proof}
+\(I\) is complete and \(F\) a contraction on it, so Banach's fixed-point theorem gives exactly one fixed point. For the
+error, \(|\tilde y-y_*|=|\tilde F(\tilde y)-F(y_*)|\le|\tilde F(\tilde y)-F(\tilde y)|+|F(\tilde y)-F(y_*)|
+\le\varepsilon+\lambda|\tilde y-y_*|\).
+\end{proof}
+
+For the declared chains \(\lambda\) is below \(0.08\) near the solution, so the measured error passes to \(\alpha^{-1}\)
+almost unchanged. A prediction that competes with the rubidium measurement needs \(\varepsilon\) below about
+\(1.1\times10^{-8}\) in units of \(\alpha^{-1}\).
+
+\section{Relation to established work}
+\label{sec:prior}
+
+\begin{intuition}
+A century of attempts at \(1/137\) has produced formulas that hit the number and explain nothing. They assume the task is to
+find an expression equal to the number. Drop that task. Write an equation of self-consistency whose terms are the standard
+physics of running and screening, so that it can fail in a definite place. A riddle printed with its answer teaches nothing;
+a sum that could come out wrong teaches something. Section~\ref{sec:compare} shows where this equation fails, and
+Theorem~\ref{thm:unique} that it has one solution for each chain.
+\end{intuition}
+
+\paragraph{Earlier attempts at the number.} Eddington argued in 1929 that \(\hbar c/e^2\) is the number of symmetric entries of a
+\(16\times16\) array, \(136\)~\cite{eddington1929}, and later moved to \(137\)~\cite{kragh2003}. Kragh tells the history. Jentschura and
+N\'andori review the attempts from first principles, among them Wyler's ratio of volumes of symmetric domains from 1969,
+\(\alpha^{-1}=137.03608\)~\cite{jentschura2014}. Such formulas fix a number and have nothing left to test once it is printed.
+This paper differs in kind: its
+number solves an equation of self-consistency whose inside reading contains the running, thresholds and screening of the
+standard calculation down to zero momentum, so the equation can be wrong in a definite place (Section~\ref{sec:compare}).
+
+\paragraph{Unification and running.} One common coupling for the three forces is the proposal of Georgi and
+Glashow~\cite{gg1974}, and its drift to three different values at lower scales is the calculation of Georgi, Quinn and
+Weinberg~\cite{gqw1974}. The slopes \((33/5,1,-3)\) are those of the supersymmetric extension, where the three couplings meet
+more closely~\cite{drw1981}. This paper takes both as declared steps. Its new element is the starting point: the common
+coupling at the cell is fixed by the area rule, so the length of the walk follows from the cell.
+
+\paragraph{The area rule and edge entropy.} The quantity \(\bar\ell_G\) is the entropy of the electric labels on a cut. In
+lattice gauge theory the entanglement entropy of a region contains the term \(\sum_Rp_R\log d_R\) from the labels on the
+links that cross its boundary, as Buividovich and Polikarpov and Donnelly showed~\cite{buividovich2008,donnelly2012}. The
+area rule sets this entropy per cell equal to \(P/4\), the form of the Bekenstein--Hawking entropy~\cite{bekenstein1973}. The
+weight \(\e^{-tC_R}\) with \(t=4\pi^2\alpha\) is read as the modular weight of Bisognano and Wichmann~\cite{bisognanoWichmann}.
+
+\paragraph{Measurement and screening.} The recommended value~\cite{codata2022}, the measurements behind it
+\cite{fan2023,parker2018,morel2020}, the dispersion integral over measured cross sections~\cite{knt2020} and the global fit at
+the \(Z\) pole~\cite{pdg2024} enter as data, and this paper changes none of them.
 
 \section{What is proved and what would be measured}
 
 \begin{intuition}
-A cell that must agree with itself has no freedom left. What remains to be found is how it really answers from inside. That
-is a matter of reading records: put a region under a weak, slowly varying electric influence and count how much charge
-moves across its edge.
+A cell that must agree with itself has no freedom left, yet this paper claims no prediction of the measured value. That
+seems contradictory only if self-consistency alone fixes the physics. Drop that. Self-consistency fixes the number once the
+inside reading is known, and the inside reading is a matter of records. Put a region under a weak, slowly varying electric
+influence and count how much charge crosses its edge. Theorems~\ref{thm:unique}, \ref{thm:counts} and~\ref{thm:measured}
+say it together: one solution for each chain, no count of states chooses the chain, and a measured response would.
 \end{intuition}
 
-Equation \eqref{eq:loop} with a declared chain has exactly one solution in the declared window, and the digits printed above are
-proved. Supplied are the outside reading,
-all rows of Table~\ref{tab:declared} and the premise that both readings concern one cell. Self-reference alone does not settle
-which chain is the right one: every chain that closes is consistent, and a measurement has to decide.
+Equation \eqref{eq:loop} with a declared chain has exactly one solution in the declared window, and the printed digits are
+proved. Supplied are the outside reading, all rows of Table~\ref{tab:declared} and the premise that both readings concern one
+cell. Neither chain returns the measured value. The second gives \(1/\alpha=137.03566\) against the measured \(137.035999\),
+a difference of \(2.5\) parts per million, and both chains were written down when the measured value was known, so no
+prediction is claimed. Self-reference alone does not settle which chain is right: every chain that
+closes is consistent, a count of states cannot fix the screening, and a measurement has to decide.
 
 In the model every contact writes the charge that it transfers on the seam between two cells, so observers who surround a
-region can count its charge from the seam readings alone. The link that remains is to read, on these records, how strongly
-the electric current of the seams responds to an influence that varies slowly in space and time, in units of the model's
-smallest charge. This number would replace the declared chain, and equation \eqref{eq:loop} would become a test.
+region can count its charge from the seam readings alone. The link that remains is how strongly the seam current responds,
+on these records, to an influence that varies slowly in space and time, in units of the smallest charge. That number would
+replace the declared chain, and Theorem~\ref{thm:measured} would make equation \eqref{eq:loop} a test.
 
 \section*{Where to check each step}
 \begin{center}\small
@@ -367,12 +629,14 @@ smallest charge. This number would replace the declared chain, and equation \eqr
 Step & Kind & Source \\
 \midrule
 The chain of Table~\ref{tab:declared} & supplied & \coderef{P_derivation/paper_math.py}{program of the chain} \\
-Pure numbers and one answer, Lemmas \ref{lem:pure} and \ref{lem:inner} & proof & this paper \\
+Two readings can differ, Section~\ref{sec:readings} & Lean & \leanref{ObserverPatchHolography/ClosurePreflight}{unitReadouts\_fail\_sameQuantity} \\
+A seeded loop returns its seed, Section~\ref{sec:readings} & Lean & \leanref{ObserverPatchHolography/ClosurePreflight}{seededReadback\_fixedPt\_iff} \\
+Pure numbers, one answer, Lemmas \ref{lem:pure}, \ref{lem:inner} & proof & this paper \\
 No solution far away, Theorem~\ref{thm:unique} & interval proof & \coderef{P_derivation/global_uniqueness_extension_certificate.py}{program}, \coderef{P_derivation/runtime/p_global_uniqueness_extension_certificate_2026-07-17.json}{output} \\
 At most one solution, Theorem~\ref{thm:unique} & interval proof & \coderef{P_derivation/global_uniqueness_certificate.py}{program}, \coderef{P_derivation/runtime/p_global_uniqueness_certificate_2026-07-14.json}{output} \\
 Existence and digits, Theorem~\ref{thm:unique} & interval proof & \coderef{P_derivation/interval_contraction_certificate.py}{program}, \coderef{P_derivation/runtime/p_interval_contraction_certificate_2026-07-14.json}{output} \\
-Measured screening, Section~\ref{sec:compare} & data & \coderef{P_derivation/empirical_thomson_endpoint.py}{program} \\
-Two readings with one scale can differ, Section~\ref{sec:readings} & Lean & \leanref{ObserverPatchHolography/ClosurePreflight}{unitReadouts\_fail\_sameQuantity} \\
+Comparison pixel and screening, Section~\ref{sec:compare} & data & \coderef{P_derivation/empirical_thomson_endpoint.py}{program}, \coderef{P_derivation/runtime/empirical_thomson_endpoint_current.json}{output} \\
+Counts, measured response, Theorems \ref{thm:counts}, \ref{thm:measured} & proof & this paper \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -405,10 +669,81 @@ B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
 Agreed Journals and What Observers Measure}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}
 
-\bibitem{nist2022}
-P.~J.~Mohr, E.~Tiesinga, D.~B.~Newell, and B.~N.~Taylor,
-\emph{CODATA Recommended Values of the Fundamental Physical Constants: 2022}.
-\url{https://physics.nist.gov/cgi-bin/cuu/Value?eqalphinv=}
+\bibitem{ophGauge}
+B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, D.~Matscheko, and D.~A.~Friedman,
+\emph{Standard Model Gauge Structure under Complete-Response and Observer-Transport Premises}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf}
+
+\bibitem{ophInflation}
+B.~M\"uller, \emph{Can Shared Records Explain the Early Sky? A test of synchronization without an inflaton}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_inflation_without_inflaton_observer_screen_synchronization.pdf}
+
+\bibitem{ophVacuum}
+B.~M\"uller, \emph{The Cosmological Vacuum of a Fixed Screen}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}
+
+\bibitem{bekenstein1973}
+J.~D.~Bekenstein, \emph{Black holes and entropy}, Physical Review D \textbf{7}, 2333--2346 (1973).
+\url{https://doi.org/10.1103/PhysRevD.7.2333}
+
+\bibitem{bisognanoWichmann}
+J.~J.~Bisognano and E.~H.~Wichmann, \emph{On the duality condition for quantum fields},
+Journal of Mathematical Physics \textbf{17}, 303--321 (1976).
+
+\bibitem{buividovich2008}
+P.~V.~Buividovich and M.~I.~Polikarpov, \emph{Entanglement entropy in gauge theories and the holographic principle for
+electric strings}, Physics Letters B \textbf{670}, 141--145 (2008).
+\href{https://arxiv.org/abs/0806.3376}{arXiv:0806.3376}
+
+\bibitem{codata2022}
+P.~J.~Mohr, D.~B.~Newell, B.~N.~Taylor, and E.~Tiesinga,
+\emph{CODATA Recommended Values of the Fundamental Physical Constants: 2022}, Reviews of Modern Physics \textbf{97}, 025002 (2025).
+\href{https://arxiv.org/abs/2409.03787}{arXiv:2409.03787}
+
+\bibitem{drw1981}
+S.~Dimopoulos, S.~Raby, and F.~Wilczek, \emph{Supersymmetry and the scale of unification},
+Physical Review D \textbf{24}, 1681--1683 (1981).
+\url{https://doi.org/10.1103/PhysRevD.24.1681}
+
+\bibitem{donnelly2012}
+W.~Donnelly, \emph{Decomposition of entanglement entropy in lattice gauge theory},
+Physical Review D \textbf{85}, 085004 (2012).
+\href{https://arxiv.org/abs/1109.0036}{arXiv:1109.0036}
+
+\bibitem{eddington1929}
+A.~S.~Eddington, \emph{The charge of an electron}, Proceedings of the Royal Society of London A \textbf{122}, 358--369 (1929).
+\url{https://doi.org/10.1098/rspa.1929.0025}
+
+\bibitem{fan2023}
+X.~Fan, T.~G.~Myers, B.~A.~D.~Sukra, and G.~Gabrielse, \emph{Measurement of the electron magnetic moment},
+Physical Review Letters \textbf{130}, 071801 (2023).
+\href{https://arxiv.org/abs/2209.13084}{arXiv:2209.13084}
+
+\bibitem{gg1974}
+H.~Georgi and S.~L.~Glashow, \emph{Unity of all elementary-particle forces},
+Physical Review Letters \textbf{32}, 438--441 (1974).
+\url{https://doi.org/10.1103/PhysRevLett.32.438}
+
+\bibitem{gqw1974}
+H.~Georgi, H.~R.~Quinn, and S.~Weinberg, \emph{Hierarchy of interactions in unified gauge theories},
+Physical Review Letters \textbf{33}, 451--454 (1974).
+\url{https://doi.org/10.1103/PhysRevLett.33.451}
+
+\bibitem{jentschura2014}
+U.~D.~Jentschura and I.~N\'andori, \emph{Attempts at a determination of the fine-structure constant from first principles:
+a brief historical overview}, European Physical Journal H \textbf{39}, 591--613 (2014).
+\href{https://arxiv.org/abs/1411.4673}{arXiv:1411.4673}
+
+\bibitem{knt2020}
+A.~Keshavarzi, D.~Nomura, and T.~Teubner,
+\emph{The \(g-2\) of charged leptons, \(\alpha(M_Z^2)\) and the hyperfine splitting of muonium},
+Physical Review D \textbf{101}, 014029 (2020).
+\href{https://arxiv.org/abs/1911.00367}{arXiv:1911.00367}
+
+\bibitem{kragh2003}
+H.~Kragh, \emph{Magic number: a partial history of the fine-structure constant},
+Archive for History of Exact Sciences \textbf{57}, 395--431 (2003).
+\url{https://doi.org/10.1007/s00407-002-0065-7}
 
 \bibitem{morel2020}
 L.~Morel, Z.~Yao, P.~Clad\'e, and S.~Guellati-Kh\'elifa,
@@ -416,11 +751,15 @@ L.~Morel, Z.~Yao, P.~Clad\'e, and S.~Guellati-Kh\'elifa,
 Nature \textbf{588}, 61--65 (2020).
 \url{https://doi.org/10.1038/s41586-020-2964-7}
 
-\bibitem{knt2020}
-A.~Keshavarzi, D.~Nomura, and T.~Teubner,
-\emph{The \(g-2\) of charged leptons, \(\alpha(M_Z^2)\) and the hyperfine splitting of muonium},
-Physical Review D \textbf{101}, 014029 (2020).
-\url{https://arxiv.org/abs/1911.00367}
+\bibitem{parker2018}
+R.~H.~Parker, C.~Yu, W.~Zhong, B.~Estey, and H.~M\"uller,
+\emph{Measurement of the fine-structure constant as a test of the Standard Model}, Science \textbf{360}, 191--195 (2018).
+\url{https://doi.org/10.1126/science.aap7706}
+
+\bibitem{pdg2024}
+S.~Navas et al.\ (Particle Data Group), \emph{Review of Particle Physics}, Physical Review D \textbf{110}, 030001 (2024),
+review \emph{Electroweak model and constraints on new physics} by J.~Erler and A.~Freitas.
+\url{https://doi.org/10.1103/PhysRevD.110.030001}
 
 \end{thebibliography}}
 

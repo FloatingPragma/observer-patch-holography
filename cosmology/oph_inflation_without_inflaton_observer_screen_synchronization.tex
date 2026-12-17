@@ -3,7 +3,7 @@
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
-\usepackage{booktabs,array}
+\usepackage{booktabs,array,longtable}
 \usepackage{graphicx}
 \graphicspath{{../code/cosmology/public_sky/figures/}{code/cosmology/public_sky/figures/}}
 \usepackage{enumitem}
@@ -33,81 +33,54 @@
 \maketitle
 
 \begin{abstract}
-The early sky is almost uniform, and its faint ripples are coordinated over distances that light had no time to cross. Inflation
-explains this with a burst of expansion driven by a new field, the inflaton. Could observers who compare and repair their records do
-the job instead? We put the idea to two tests. The first is a theorem, and the idea in its simple form fails it: one pass of repair
-moves load across the rim of a region only, so large regions keep their opening differences, and news travels one contact at a time.
-A rule for the ripples has to be supplied. The second test takes a rule whose strength comes from the area of one cell. The same area
-also fixes the vacuum energy of today, so two measurements with nothing else in common must fit together. Microwave data agree. With
-galaxy distances added, the predicted vacuum density is too low by \(4.3\) standard deviations.
+The early sky is almost uniform, and its faint ripples are coordinated over distances that light had no time to cross. The puzzle
+arises from treating spacetime as a background container with one global time, in which distant regions could never have exchanged
+a signal; inflation answers it with an extra field, the inflaton, whose burst of expansion once joined them. In Observer Patch
+Holography observers and their records come first, and the sky is read from one finite screen. A theorem shows that comparing and
+repairing records cannot coordinate the ripples: one pass of repair moves load across the rim of a region only, and news travels
+one contact at a time. A law of the screen has to supply the ripples. The most random law that treats all sizes alike is a bell curve with a pure
+power spectrum, the screen's own pattern on the sphere where the light was released. If the area of one cell sets its slope, the same
+area fixes the vacuum energy, so two unrelated measurements must fit together. Microwave data agree; with galaxy distances added, the
+vacuum density is too low by \(4.3\) standard deviations.
 \end{abstract}
 
 \section{The argument in one page}
+\label{sec:argument}
 
 \begin{intuition}
-A huge choir sings almost one note, and even its slight wavering is coordinated. One explanation: all singers once stood in one small
-room and were then carried apart. That is inflation. Another: they listen to their neighbours and adjust. Two things can be checked
-without hearing the choir again. How fast can tuning travel from neighbour to neighbour? And if one tuning fork set the note, does
-the same fork fit everything else that was tuned with it?
+The oldest light looks like a conspiracy. It has one temperature in every direction, and its faint ripples are in step even
+between regions that light had no time to connect. The puzzle arises from treating spacetime as a
+background container with one global time: regions that sat apart in it from the start could never have exchanged a signal.
+Inflation keeps the container and adds an inflaton field whose burst of expansion carried apart regions that were once together
+(Starobinsky, Guth, Linde, Albrecht and Steinhardt). In Observer Patch Holography (OPH) the records of observers come first,
+and the sky is read from one finite screen of shared records. Picture a choir
+whose distant singers cannot hear each other. They sing one note all the same if they read one printed score. Neighbours who
+adjust cannot write that score, so it must be a law of the whole screen, and the simplest such law ties the tilt of the ripples to the vacuum
+energy, which public data test.
 \end{intuition}
 
-\begin{enumerate}[leftmargin=2em,itemsep=2pt,topsep=4pt]
-\item In the model each contact is served once, and news travels one contact per round. \tagModel
-\item One pass of repair changes the mean load of a region by at most its rim divided by its area. Differences between large regions
-survive (Theorem~\ref{thm:rim}). \tagProved
-\item No journal holds readings from opposite faces of the sphere before about \(10^{61}\) rounds
-(Theorem~\ref{thm:news}). \tagProved
-\item So repair cannot have made the pattern. Suppose a law of the screen that changes the strength of ripples by one factor at every
-doubling of size, with a rate given by the area of one cell. \tagSupplied
-\item Such a law is a pure power with slope \(n_s=0.96602\) and no bend (Theorem~\ref{thm:slope}). \tagProved
-\item The same area fixes the vacuum density, so slope and vacuum have a product without any free number
-(Proposition~\ref{prop:area}). \tagLean
-\item Outcome on public data: microwave sky alone passed, microwave sky with galaxy distances failed (Section~\ref{sec:test}). \ophtag{ophnative}{measured}
-\item The remaining link is a map from the model's records to the ripples, from which that law would follow. \tagOpen
-\end{enumerate}
+\paragraph{The two facts.} Once our own motion is taken out, the microwave sky has one temperature in all directions to a few parts
+in a hundred thousand, and at angles larger than light could have spanned its polarization and brightness are related as if every
+wave had started at once~\cite{wmap}. This paper asks whether the world of OPH needs an inflaton for its oldest light, and tests a number
+of the hypothesis that our Universe is the level 202 sphere.
 
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}
-\begin{scope}[x=0.53cm,y=0.30cm]
-  \draw[black!14] (0,-10) grid[xstep=2,ystep=2] (10,2);
-  \draw[black!70,line width=0.6pt,->,>=Stealth] (0,-10)--(10.8,-10);
-  \draw[black!70,line width=0.6pt] (0,-10)--(0,2.4);
-  \draw[ophnative,line width=1.6pt] (0,0)--(10,-10);
-  \draw[ophdeclared,line width=1.6pt] (0,0)--(10,0.17);
-  \foreach \x/\l in {0/1,2/4,4/16,6/64,8/256,10/1024} \node[font=\footnotesize,anchor=north] at (\x,-10.2) {\l};
-  \foreach \y/\l in {0/1,-2/{\frac14},-4/{\frac1{16}},-6/{\frac1{64}},-8/{\frac1{256}},-10/{\frac1{1024}}}
-    \node[font=\footnotesize,anchor=east] at (-0.1,\y) {\(\l\)};
-  \node[font=\footnotesize,anchor=north] at (5,-12.1) {size of the region};
-  \node[font=\footnotesize,rotate=90,anchor=south] at (-1.75,-4) {unevenness};
-  \node[font=\footnotesize,text=ophdeclared,anchor=north west] at (3.2,-0.2) {ripples of the sky};
-  \node[font=\footnotesize,text=ophnative,anchor=west,align=left,fill=white,inner sep=1.5pt] at (5.2,-3.5) {loads of the model,\\before and after repair};
-  \node[font=\small\bfseries] at (5,3.6) {first test};
-\end{scope}
-\begin{scope}[shift={(8.0,-3.2)}]
-  \node[font=\small\bfseries] at (3.15,4.28) {second test};
-  \node[oph box=ophdeclared,align=center,font=\small,minimum width=2.6cm] (P) at (3.15,3.1) {area \(P\) of one cell};
-  \node[oph box=ophnative,align=center,font=\small,minimum width=2.6cm] (n) at (1.35,1.35) {slope of the ripples\\\(n_s=1-P/48\)};
-  \node[oph box=ophnative,align=center,font=\small,minimum width=2.6cm] (L) at (4.95,1.35) {vacuum density\\\(\Lambda=12\pi/(NP\lP^2)\)};
-  \node[oph box=ophchecked,align=center,font=\small] (R) at (3.15,-0.45) {\((1-n_s)\,\Lambda\,\lP^2=\pi/4N\)\\no \(P\) left};
-  \draw[oph arrow] (P)--(n); \draw[oph arrow] (P)--(L); \draw[oph arrow] (n)--(R); \draw[oph arrow] (L)--(R);
-\end{scope}
-\end{tikzpicture}
-\caption{The two tests. Left: how strongly the average of a region differs from the overall average, as the region grows by factors
-of two. The loads of the model even out like dice rolls. The ripples of the sky have almost the same strength at all sizes. Right: if
-one cell area sets two numbers, their product depends only on the number \(N\) of cells.}
-\label{fig:tests}
-\end{figure}
-
-\paragraph{The two facts.} Once our own motion is taken out, the microwave sky has the same temperature in all directions up to a few
-parts in a hundred thousand. And
-its ripples are in step: at angles larger than a light signal could have spanned when the sky was released, polarization and
-brightness are related as if every wave had started at the same moment~\cite{wmap}. Inflation stretches a small,
-connected region over the whole visible sky, and the ripples start as its quantum fluctuations~\cite{planckX}.
-
-In Observer Patch Holography (OPH) native observers compare and repair, and observers read the settled records on the surface as one
-shared four-dimensional spacetime. This paper serves that reconstruction at its earliest page, and it tests a number
-that belongs to the hypothesis that our Universe is the level 202 sphere. No inflaton is added. The question is whether one is missed.
+\paragraph{What becomes natural.} Each item gives its theorem and its status.
+\begin{itemize}[leftmargin=1.5em,itemsep=1pt,topsep=2pt]
+\item \emph{One temperature everywhere.} The screen starts with the same odds in every cell, so large regions share one mean,
+and one pass of repair, which moves load only across a rim, neither makes nor removes it (Theorem~\ref{thm:rim}). \tagProved
+\item \emph{Ripples in step beyond the reach of light.} News travels one contact per round, and no journal holds readings from
+opposite faces of the sphere before about \(10^{61}\) rounds (Theorem~\ref{thm:news}). So the pattern belongs to the screen as a
+whole, as that of a crystal to the crystal: a screen law with one factor per doubling of size, at a rate set by the area of one
+cell. \tagProved\ \tagSupplied
+\item \emph{Nearly scale-free Gaussian seeds.} The most random such law is a bell curve (Theorem~\ref{thm:oph-screen-maxent})
+with a pure power and no bend (Theorem~\ref{thm:slope}), seen on the sphere of release as the screen's own pattern
+(Proposition~\ref{prop:shell}); the rate gives \(n_s=0.96602\). \tagLean
+\item \emph{Two unrelated numbers tied.} The same area fixes the vacuum density, so slope and vacuum have a product with no free
+number (Proposition~\ref{prop:area}). \tagLean\ The microwave sky alone passes; with galaxy distances the vacuum density is
+\(4.3\) standard deviations too low (Section~\ref{sec:test}); the sky allows no bend and no three-point pattern at the source
+(Section~\ref{sec:more}). \ophtag{ophnative}{measured}
+\item Flatness is read here, not derived. The remaining link is a map from the model's records to the ripples. \tagOpen
+\end{itemize}
 
 \input{tex_fragments/THE_MODEL.tex}
 
@@ -115,9 +88,9 @@ that belongs to the hypothesis that our Universe is the level 202 sphere. No inf
 \label{sec:rim}
 
 \begin{intuition}
-To change the average of a whole country, something has to cross its border. Trade inside the country moves goods around and leaves the
-total alone. The border grows like the size of the country and the area like the square. So for a large country a single round of
-trade, one parcel per border crossing, hardly touches the average. Two large countries that started out different stay different.
+To change the average of a whole country, something has to cross its border; trade inside leaves the total alone. The border grows
+like the size of the country and the area like its square, so one round of trade, one parcel per crossing, hardly touches the
+average of a large country. Two large countries that started out different stay different.
 \end{intuition}
 
 Take a triangle of \(4^k\) cells that arises from one cell by \(k\) subdivisions, and let \(\bar n\) be its mean load. At the start
@@ -129,12 +102,6 @@ One pass of repair changes \(\bar n\) by at most \(3/2^k\). Before and after the
 from \(1\) is at most \((\sqrt{2/7}+3)/2^k<3.54/2^k\).
 \end{theorem}
 
-\begin{intuition}
-Two consequences pull in the same direction. A large region that happened to start with a surplus keeps it, so repair does not create
-uniformity. And the surplus of a typical region shrinks with its size like the average of many dice. A doubling of the size halves
-it. The ripples in the sky do nothing of the kind. They have nearly the same strength at all sizes.
-\end{intuition}
-
 \begin{proof}
 A repair keeps the total of its two cells, so contacts inside the triangle leave the sum of its loads unchanged. A repair moves at
 most one unit, and each contact is served once. The rim of the triangle consists of \(3\cdot2^k\) cell edges, so the sum changes by at
@@ -142,18 +109,20 @@ most \(3\cdot2^k\), and the mean by at most \(3\cdot2^k/4^k\). The triangle ineq
 statement.
 \end{proof}
 
-A triangle of a million cells, \(k=10\), that starts with doubles only, in an empty neighbourhood, keeps a mean load above \(1.997\)
-after the pass. In the model the sky's uniformity is therefore put in by hand: every cell draws its load with the same odds. And the
-pattern is of the wrong kind. Over a factor of a thousand in size the unevenness of the loads falls a thousandfold, while the
-strength of the ripples in the sky changes by an eighth.
+A triangle of a million cells, \(k=10\), that starts with doubles only in an empty neighbourhood keeps a mean load above \(1.997\)
+after the pass: a surplus stays. The uniformity is put in by hand, since every cell draws its load with the same odds, and the
+pattern is of the wrong kind: over a factor of a thousand in size the unevenness of the loads falls a thousandfold, that of the sky by
+an eighth. On the archived cut of the level 202 sphere, the
+\(292{,}008{,}385\) cells within \(13{,}952\) steps of observer 0, the pass makes \(11{,}779{,}822\) strict repairs and leaves
+\(5{,}019{,}099\) strict comparisons open; \(71{,}534{,}086\) ties keep their placement and \(71{,}538{,}184\) exchange
+it~\cite{ophExecutable}. \tagRecorded\ The ties are fair coins. They add chance to each record and no correlation across a region.
 
 \section{Agreement travels, it does not jump}
+\label{sec:news}
 
 \begin{intuition}
-Could the journals do what the loads cannot? In the end all observers hold the same journal, so everyone agrees on everything. But a
-journal is a copy of old readings. A thousand people who all know the result of a dice roll have not made the dice agree with each
-other. And copies travel from neighbour to neighbour, so agreement between far places has to wait for the post, as it has to wait for
-light in any universe.
+The journals cannot do it either. In the end all observers hold the same journal, but a journal is a copy of old readings: a thousand people who know the result of a dice roll have not made the dice agree. And copies travel from neighbour to
+neighbour, so agreement between far places waits for the post, as it waits for light in any universe.
 \end{intuition}
 
 \begin{theorem}[How long the news takes]
@@ -164,41 +133,67 @@ On the whole sphere of level \(L\) let \(F\) and \(F'\) be two opposite faces of
 \end{theorem}
 
 \begin{intuition}
-Give every corner of the net a height: zero on one face and the top value on the opposite one. Each step from cell to cell can
-climb only a little, and the total climb is known. Refining the sphere doubles the climb and leaves the steps as they were. So the
-number of steps doubles with every level, and at level 202 it is a number with 62 digits.
+Give every corner a height, zero on one face and the top value on the opposite one. A step climbs only a little, and refining the
+sphere doubles the climb, so the number of steps doubles with every level.
 \end{intuition}
 
 \begin{proof}
-Give each corner of the icosahedron its edge distance from \(F\): \(0\) at the three corners of \(F\), \(2\) at the three corners of
-\(F'\), \(1\) at the other six. At each subdivision double all heights and give a midpoint the sum of the old heights of its two
-ends. Then the heights at the ends of every edge again differ by at most one: between a corner \(2a\) and a midpoint \(a+b\) the
-difference is \(|a-b|\), between two midpoints \(a+b\) and \(a+c\) it is \(|b-c|\). Let the height of a cell be the sum over its three
-corners. Two cells in contact share two corners and their third corners lie on edges with these, so their heights differ by at most
-two. Cells in \(F\) have height \(0\), cells in \(F'\) have \(3\cdot2\cdot2^L\). So there are at least \(3\cdot2^L\) steps. A journal
-receives a reading after as many rounds as there are contacts in between~\cite{ophConsensus}. If an observer holds readings from
-\(F\) and \(F'\) after \(r\) rounds, there is a chain of at most \(2r\) steps through it, so \(2r\ge3\cdot2^L\).
+Give each corner of the icosahedron its edge distance from \(F\): \(0\) at the corners of \(F\), \(2\) at those of \(F'\), \(1\) at
+the other six. At each subdivision double all heights and give a midpoint the sum of the old heights of its two ends. The heights at
+the ends of every edge again differ by at most one: \(|a-b|\) between a corner \(2a\) and a midpoint \(a+b\), \(|b-c|\) between
+midpoints \(a+b\) and \(a+c\). Let a cell's height be the sum over its three corners. Two cells in contact share two corners, and
+their third corners lie on edges with these, so their heights differ by at most two. Cells in \(F\) have height \(0\), cells in
+\(F'\) have \(3\cdot2\cdot2^L\), so there are at least \(3\cdot2^L\) steps. A journal receives a reading after as many rounds as there
+are contacts in between~\cite{ophConsensus}; an observer holding readings from \(F\) and \(F'\) after \(r\) rounds lies on a chain of
+at most \(2r\) steps, so \(2r\ge3\cdot2^L\).
 \end{proof}
 
-For the level 202 sphere \(3\cdot2^{202}\) is \(1.9\cdot10^{61}\). On the archived cut seven named observers agree on the first readings
-of \(152{,}773{,}440\) cells~\cite{ophExecutable}. Their agreement is perfect, and the readings are as random as they were
-drawn. Agreement is a relation between copies. The ripples ask for a relation between the things copied.
+For the level 202 sphere \(3\cdot2^{202}\) is \(1.9\cdot10^{61}\). On the complete spheres of levels \(1\) to \(4\), \(8\) and \(10\)
+observer 0 receives the last cell at versions \(11\), \(24\), \(48\), \(95\), \(1{,}535\) and \(6{,}143\) of its journal, each above
+\(3\cdot2^L\). On the archived cut it holds \(284{,}099{,}809\) readings at its last exact version, \(13{,}952\), and seven named
+observers agree on the first readings of \(152{,}773{,}440\) cells~\cite{ophExecutable}. \tagRecorded\ The agreement is perfect, and
+the readings are as random as drawn: two regions that each report a fair coin agree on every histogram whether they share one coin or
+toss two. A repair adds a correlation of its own across one contact: on fresh
+copies of \(352\) archived pairs of unlike singles, the first pair, asked at visit \(257\) whether its charge has changed, says yes in
+\(76.67\) percent of undisturbed copies and in \(49.97\) percent once its order has been copied~\cite{ophExecutable}. \tagPrepared\
+Such a correlation spans one contact and gives no exponent in the wave number, so the pattern is left to a law of the screen.
 
-\paragraph{Result of the first test.} Comparing, repairing and passing on do not produce a pattern that is coordinated over the sky.
-If OPH does without an inflaton, the pattern has to be a property of the settled screen as a whole, like the pattern in a crystal,
-which no atom has carried from one end to the other. This is a supplied law, and it needs a test of its own.
-
-\section{One factor per scale}
-\label{sec:slope}
+\section{The law of the screen}
+\label{sec:maxent}
 
 \begin{intuition}
-Suppose the screen treats all sizes alike: whenever you look at a pattern twice as large, its strength has changed by one and the same
-factor. Then four times as large means this factor twice, eight times means three times. There is only one family of curves that
-does this, the pure powers. Such a curve has a slope and nothing else. It cannot bend.
+If the screen supplies the pattern, it should say no more than it must. Suppose it fixes only the energy of the ripples and how it is
+shared among sizes. Of all ways to scatter ripples with that energy, the bell curve leaves the most to chance; any other choice would
+carry information that nothing has supplied. This is Jaynes' principle of maximum entropy~\cite{jaynes}.
 \end{intuition}
 
-Let \(\Delta^2(k)\) be the strength of the ripples per logarithmic range of the wave number \(k\). Its slope is called \(n_s-1\), and
-\(n_s=1\) means equal strength at all sizes.
+Let the pattern on the screen, with its mean and its dipole removed, be a vector \(q\) in a real space \(V\) of dimension \(d\), with
+the inner product in which each cell counts with its area. Let \(K\) be a positive symmetric operator on \(V\), so that
+\(\frac12\langle q,Kq\rangle\) is the energy of the pattern, and let \(E>0\) be the energy that the source releases.
+
+\begin{theorem}[Screen covariance]
+\label{thm:oph-screen-maxent}
+Among all probability densities on \(V\) with mean zero and expected energy \(\mathbb E\,\frac12\langle q,Kq\rangle=E\), the one of
+largest entropy is the Gaussian with covariance \(A\,K^{-1}\), where \(A=2E/d\). No other density reaches that entropy.
+\end{theorem}
+
+\begin{proof}
+Let \(g\) be this Gaussian. In an orthonormal basis of eigenvectors of \(K\), with eigenvalues \(\kappa_i\), its modes are independent
+with variances \(A/\kappa_i\), and each carries the energy \(A/2\), so the total is \(dA/2=E\). Since
+\(\log g(q)=\mathrm{const}-\langle q,Kq\rangle/(2A)\), every density \(f\) with the same expected energy has
+\(\int f\log g=\int g\log g\). Hence the entropy of \(f\) is
+\(-\int f\log f=-\int f\log g-D(f\|g)=-\int g\log g-D(f\|g)\), and the relative entropy \(D(f\|g)\) is positive unless \(f=g\).
+\end{proof}
+
+A bell curve is fixed by its pairs, so the ripples leave the screen with no three-point pattern. Any energy gives a bell curve, so
+the strength \(A\) has to come from elsewhere: the microwave sky measures it~\cite{ophCMB}. On a round sphere \(K\) depends on
+the rank \(\ell\) of a pattern, the number of its waves around the sphere; Section~\ref{sec:slope} shows how.
+
+\subsection{One factor per scale}
+\label{sec:slope}
+
+Let \(\Delta^2(k)\) be the strength of the ripples, the mean square of their height, per logarithmic range of the wave number \(k\).
+Its slope is called \(n_s-1\), and \(n_s=1\) means equal strength at all sizes.
 
 \begin{theorem}[A slope and no bend]
 \label{thm:slope}
@@ -208,9 +203,9 @@ doublings only, the power law may be multiplied by a function of \(\log_2k\) wit
 \end{theorem}
 
 \begin{intuition}
-A bend would mark a special size, at which the pattern starts to behave differently. A law that treats all sizes alike has no
-special size. If it treats only doublings alike, as a sphere refined in steps of two might, the strength may wave gently between one
-doubling and the next, always in the same rhythm. Observers of the sky can look for both, a bend and a rhythm.
+Only pure powers change by one factor at every change of size, and they cannot bend, since a bend would mark a special size; if
+only doublings are alike, the strength may wave within each doubling. Harrison and Zel'dovich proposed the spectrum with no special
+size, \(n_s=1\)~\cite{harrison,zeldovich}; one factor per doubling tilts it.
 \end{intuition}
 
 \begin{proof}
@@ -219,6 +214,42 @@ Two changes of scale give \(u(s+t)=u(s)\,u(t)\). The measurable positive solutio
 \(k\to2k\).
 \end{proof}
 
+\paragraph{From space to the sphere.} The ripples live in space, the screen is a sphere. Seen from the centre of a ball, the ripple
+field \(\zeta\) of space shows on the sphere of radius \(R\) where the light was released as the pattern \(q=Z\,\zeta(R\hat n)\), with
+its mean and dipole removed and a nonzero conversion factor \(Z\). Let \(C_\ell\) be the strength of \(q\) at rank \(\ell\).
+
+\begin{proposition}[A pure power seen on a sphere]
+\label{prop:shell}
+If \(\Delta^2(k)=A_\zeta(k/k_*)^{-\theta}\) with \(-2<\theta<4\), then for every \(\ell\ge2\)
+\[
+ C_\ell=\frac{A_q}{\Lambda_\ell(\theta)} ,\qquad
+ \Lambda_\ell(\theta)=\frac{\Gamma(\ell+2+\theta/2)}{\Gamma(\ell-\theta/2)} ,\qquad
+ A_q=\pi^{3/2}Z^2(k_*R)^{\theta}A_\zeta\,\frac{\Gamma(1+\theta/2)}{\Gamma(3/2+\theta/2)} .
+\]
+For \(\theta=0\), \(\Lambda_\ell=\ell(\ell+1)\), the Laplacian of the sphere.
+\end{proposition}
+
+\begin{intuition}
+Paint a soap bubble from inside with the waves of the room. A field that treats all sizes alike paints a pattern whose strength
+falls with the rank in one fixed way, the energy operator of a screen law: one statement, read on the surface and inside.
+\end{intuition}
+
+\begin{proof}
+The expansion of a plane wave in spherical waves gives \(C_\ell=4\pi Z^2\int_0^\infty\Delta^2(k)\,j_\ell(kR)^2\,dk/k\), with \(j_\ell\)
+the spherical Bessel function. With \(x=kR\), \(C_\ell=4\pi Z^2A_\zeta(k_*R)^\theta\int_0^\infty x^{-\theta-1}j_\ell(x)^2dx\). The
+integral converges at \(0\) because \(j_\ell(x)^2\) vanishes like \(x^{2\ell}\) and \(\theta<4\le2\ell\), and at infinity because
+\(j_\ell(x)^2\) falls like \(1/x^2\) and \(\theta>-2\). By the Weber--Schafheitlin integral for two equal Bessel functions~\cite{watson} it equals
+\(\pi\,2^{-3-\theta}\,\Gamma(2+\theta)\,\Gamma(\ell-\theta/2)/[\Gamma(\frac{3+\theta}2)^2\,\Gamma(\ell+2+\theta/2)]\). Legendre's
+duplication formula \(\Gamma(2+\theta)=2^{1+\theta}\pi^{-1/2}\Gamma(1+\theta/2)\Gamma(\frac32+\frac\theta2)\) turns the factor in front
+into \(A_q\). For \(\theta=0\), \(\Gamma(\ell+2)/\Gamma(\ell)=\ell(\ell+1)\).
+\end{proof}
+
+So a screen law with energy operator \(\Lambda_\ell(\theta)\) is exactly what a pure power of slope \(n_s=1-\theta\) looks like on the
+sphere of release. The converse needs the premise of Theorem~\ref{thm:slope}: one sphere leaves the field of space open, while spheres
+of every size fix a scale-free field. On the finite screen, relative errors \(\epsilon_K\) of its tones and \(\epsilon_A\) of its
+strength change each mode by at most \((\epsilon_A+\epsilon_K)/(1-\epsilon_K)\), and a release of width \(\sigma_R\) changes
+\(C_\ell\) by a Taylor remainder of order \(k^2\sigma_R^2\). The companion paper proves these four statements~\cite{ophCMB}.
+
 \paragraph{The supplied rate.} Let \(P\) be the area of a cell in units of \(\lP^2\), the square of the Planck length. The proposal is
 that the overlap of two patches loses strength at the rate \(P/24\) per unit of logarithmic scale, and that each of its two sides
 carries half. The side that faces the source then has \(\theta=P/48\),
@@ -226,22 +257,34 @@ carries half. The side that faces the source then has \(\theta=P/48\),
 \label{eq:slope}
  n_s=1-\frac P{48}=0.96602 \qquad\text{for } P=1.63097 .
 \end{equation}
-Neither the rate nor its division is derived from the repair rule. The value of \(P\) is the calibrated cell area of the model, fixed
-without the sky~\cite{ophVacuum}. The Planck satellite finds \(n_s=0.9649\pm0.0042\)~\cite{planckVI}. This agreement alone is weak
-evidence, since a rate can be chosen to fit a slope. A second use of the same \(P\) makes the proposal testable.
+Neither the rate nor its division is derived from the repair rule. \(P\) is the area of one cell of the level 202 screen, fixed by
+the measured electromagnetic coupling, an input, with no reading of the sky~\cite{ophVacuum}. To nine digits, \(P=1.6309682414\) gives
+\(n_s=0.966021495\): \(0.3\) standard deviations above Planck's \(0.9649\pm0.0042\)~\cite{planckVI}, \(0.7\) above \(0.9636\pm0.0035\)
+of the South Pole Telescope (SPT) with Planck~\cite{spt} and \(1.3\) below \(0.9709\pm0.0038\) of the Atacama Cosmology
+Telescope (ACT) with Planck~\cite{act2025}. The slope was known when the
+rate was proposed, so this is weak evidence. For a test without that weakness \(n_s=0.96602\) is registered in advance for the first
+cosmological release of the Simons Observatory. An earlier registration holds a second candidate. The alternate clock expression
+\(1-\exp(1)(P_C-\varphi)=0.96484\), with \(\varphi=(1+\sqrt5)/2\) and the comparison value \(P_C=1.630968209\) of the cell area, does
+not follow from the law of this section, and Theorem~\ref{thm:slope} allows every slope. In the ACT combination of
+Section~\ref{sec:test}, \(0.612\) percent of the posterior weight lies at or below \(0.96602\) and \(0.200\) percent at or below
+\(0.96484\)~\cite{tilt}.
 
 \section{One area, two measurements}
+\label{sec:area}
 
 \begin{intuition}
-Someone claims that a carpenter cut a chair and a table with one saw. You do not know the width of the saw blade. But both
-pieces show its trace, one in a way that grows with the width, the other in a way that shrinks with it. Multiply the two traces and the
-width drops out. What remains is a number you can check, without ever seeing the saw.
+A carpenter is said to have cut a chair and a table with one saw of unknown width. One piece shows a trace that grows with the
+width, the other one that shrinks with it. Their product drops the width and can be checked without seeing the saw. The step from
+area to vacuum is the horizon relation of Gibbons and Hawking.
 \end{intuition}
 
-If the whole screen of \(N=20\cdot4^{202}\) cells is read as the horizon of our expanding universe, its area fixes the vacuum density,
-\(\Lambda=12\pi/(NP\lP^2)\)~\cite{ophVacuum}. Astronomers quote it as
-\(\Omega_\Lambda h^2=c^2\Lambda/(3H_{100}^2)\), the vacuum's share of the energy times the square of \(h=H_0/H_{100}\), with
-\(H_{100}=100\kms\).
+The screen of \(N=20\cdot4^{202}\) cells has a fixed size, and it bounds the world that every observer reconstructs from it: it is
+the observers' horizon. A horizon of area \(A\) has \(\Lambda=12\pi/A\), so the area of the screen fixes the vacuum density,
+\(\Lambda=12\pi/(NP\lP^2)\)~\cite{ophVacuum}. Observers read this horizon as de Sitter space once they hold a ruler and
+a clock; the volume each of them reconstructs grows, and in simulated continuations a clock
+written from their own paired records runs at the static de Sitter rate~\cite{ophCMB}. That this ruler and clock are
+independent instruments awaits a formal proof~\cite{ophVacuum}. Astronomers quote
+\(\Omega_\Lambda h^2=c^2\Lambda/(3H_{100}^2)\), with \(h=H_0/H_{100}\) and \(H_{100}=100\kms\).
 
 \begin{proposition}[The product without the area]
 \label{prop:area}
@@ -256,133 +299,224 @@ If the slope~\eqref{eq:slope} and the vacuum density come from the same cell are
 \(\frac P{48}\cdot\frac{12\pi}{NP}=\frac{\pi}{4N}\). Multiplying by \(c^2/(3H_{100}^2\lP^2)\) gives the second form.
 \end{proof}
 
-So there are two predictions of different strength. The product has to be \(K\) for any cell area. With \(P=1.63097\) the pair has to
-be the point \(n_s=0.96602\), \(\Omega_\Lambda h^2=0.30545\).
+So the product has to be \(K\) for any cell area, and with \(P=1.63097\) the pair has to be the point \(n_s=0.96602\),
+\(\Omega_\Lambda h^2=0.30545\).
 
 \section{The test}
 \label{sec:test}
 
 \begin{intuition}
-The microwave sky shows the slope directly. It also knows the vacuum, less sharply. Galaxy distances sharpen the second number.
-So the two traces of the saw are read by different instruments, one looking at the oldest light, the other at the galaxies of later times. If
-the story of the single saw is right, the point where both readings meet lies on one fixed curve, at one fixed place.
+The microwave sky shows the slope sharply and the vacuum less so; galaxy distances sharpen the second. If one saw cut both pieces,
+the two readings meet on one fixed curve, at one fixed place.
 \end{intuition}
 
-We use three published joint analyses, each in the form of a large set of sampled parameter values. All assume a flat universe with
-constant vacuum and cold matter. The first uses the microwave sky alone: Planck, with lensing data from Planck and the
-Atacama Cosmology Telescope (ACT). The second adds the thirteen galaxy distances of the second release of the DESI
-survey~\cite{desi}. The third combines ACT and Planck spectra with lensing and the first DESI release~\cite{act2025}. We form the
-product for every sample and divide it by \(K\). Table~\ref{tab:test} and Figure~\ref{fig:joint} show the results.
+We use three published sets of sampled parameters, all public before this test and all for a flat universe with constant vacuum and
+cold matter: Planck with lensing from Planck and ACT; the same with the thirteen galaxy distances of the second release of the Dark Energy
+Spectroscopic Instrument (DESI)~\cite{desi}; ACT and Planck spectra with lensing and DESI's first release~\cite{act2025}. Each sample's product
+is divided by \(K\) (Table~\ref{tab:test}, Figure~\ref{fig:joint}).
 
 \begin{table}[ht]
 \centering\small
 \renewcommand{\arraystretch}{1.15}
 \begin{tabular}{@{}lccccc@{}}
 \toprule
-data & \(n_s\) & \(\Omega_\Lambda h^2\) & product\,/\,\(K\) & prediction for \(\Omega_\Lambda h^2\) & chance\\
+data & \(n_s\) & \(\Omega_\Lambda h^2\) & product\,/\,\(K\) & the rule's \(\Omega_\Lambda h^2\) & chance\\
 \midrule
 microwave sky & \(0.9635\pm0.0040\) & \(0.3080\pm0.0072\) & \(1.08\pm0.10\) & \(0.35\) too low & \(0.49\)\\
 \quad with DESI distances & \(0.9693\pm0.0033\) & \(0.3241\pm0.0043\) & \(0.96\pm0.10\) & \(4.28\) too low & \(6\cdot10^{-5}\)\\
 ACT combination & \(0.9743\pm0.0034\) & \(0.3243\pm0.0056\) & \(0.80\pm0.10\) & \(3.35\) too low & \(3\cdot10^{-3}\)\\
 \bottomrule
 \end{tabular}
-\caption{Means and standard deviations of the published samples. The fifth column is in standard deviations. The last column is the
-probability that a true point lies at least as far from the mean of both numbers as the prediction does, in a Gaussian description.}
+\caption{Means and standard deviations of the published samples; fifth column in standard deviations. Last column: Gaussian chance
+of a point as far from the mean as the rule's, from the squared distances \(1.41\), \(19.41\) and \(11.84\) in each covariance.}
 \label{tab:test}
 \end{table}
 
 \begin{figure}[ht]
 \centering
-\includegraphics[width=\linewidth]{common-area.png}
-\caption{Left: the predicted point (star) and the curve on which it moves when the cell area changes, with the 68 and 95 percent
-regions of the three analyses. Right: the product divided by its predicted value. P-ACT-LB is the ACT combination.}
+\includegraphics[width=.55\linewidth]{common-area.png}
+\caption{Left: the rule's point (``fixed area'') and its curve when the cell area changes (``common area''), with the 68 and 95
+percent regions of the three analyses. Right: the product divided by \(K\), written \(R\). P-ACT-LB is the ACT combination.}
 \label{fig:joint}
 \end{figure}
 
-\paragraph{Outcome.} The product passes twice and is marginal once. It agrees with the first two analyses, and
-the ACT combination puts \(1\) just outside its 95 percent interval, \(0.60\) to \(0.99\). The point passes with the microwave sky alone and fails
-with galaxy distances. There the slope agrees, within one standard deviation for the DESI samples and \(2.4\) for the ACT
-combination. The vacuum density does not. A cell area on the curve closer to the data would be about six percent smaller,
-and the calibrated area leaves no such freedom.
+\paragraph{Outcome.} The product agrees with the first two analyses; the ACT combination puts \(1\) just outside its 95 percent
+interval, \(0.60\) to \(0.99\). With DESI the offset of the vacuum density stays at \(4.26\) to \(4.32\) standard deviations with
+any one chain left out, and at \(4.27\) to \(4.28\) with the first 30 or 50 percent of each chain dropped. The slope misses by
+\(1.0\) and \(2.4\) standard deviations for DESI and ACT. The best cell area along the
+curve would be \(5.6\) and \(4.5\) percent smaller, a freedom the area does not have.
 
-\paragraph{Where the failure comes from.} Adding the thirteen distances moves the vacuum density from \(0.308\) to \(0.324\) and shrinks
-its error. The shift survives when the distances at any one redshift are left out: the mean then lies between \(0.320\) and
-\(0.325\). A different vacuum rate alone cannot bring the sphere back into agreement, because the ratio of distances across and
-along the line of sight does not contain it~\cite{ophData}. Within the standard model too, the same two data sets differ by \(2.3\) standard
-deviations~\cite{desi}. Should that tension dissolve towards the microwave value, the point would be back in the region. Should the
-vacuum turn out to change with time, the reading of a fixed screen as our horizon would fall, and the second test with it.
+\paragraph{Where the failure comes from.} The thirteen distances move the vacuum density from \(0.308\) to \(0.324\) and shrink its
+error; leaving out any one redshift keeps the mean between \(0.320\) and \(0.325\), with the matter share free~\cite{ophData}. Within
+the standard model the microwave sky and the DESI distances differ by \(2.3\) standard deviations~\cite{desi}; if that tension
+dissolves towards the microwave value, the point is back in the region. A vacuum that changes with time would refute a screen of fixed
+size, and DESI's third-year release decides that under a rule registered in advance~\cite{ophVacuum}.
+
+\section{What else the law fixes}
+\label{sec:more}
+
+\begin{intuition}
+A law that treats all sizes alike and leaves the most to chance cannot bend, leaves no pattern in triples of points and says nothing
+about waves of space itself. Each is a place where the sky could have said no.
+\end{intuition}
+
+A fixed exponent under continuous dilation gives zero running of the index. Planck finds
+\(-0.0045\pm0.0067\)~\cite{planckX}; if only doublings act, an oscillation of period \(\log2\) in \(\log k\) may ride on the power law.
+For the missing three-point pattern of the bell curve (Theorem~\ref{thm:oph-screen-maxent}) Planck finds
+\(f_{\rm NL}=-0.9\pm5.1\) for the local form~\cite{planckIX}, and the evolution after release adds a part of order one.
+
+That photons, neutrinos and matter share one local time displacement, the adiabatic initial condition, is a further premise, even
+with a single scalar seed. The law has no tensor part, and since a vanishing source admits homogeneous tensor waves in linear
+theory, a prediction of zero also requires zero initial displacement and velocity for every tensor mode; the BICEP (Background Imaging of Cosmic Extragalactic Polarization) and Keck telescopes find \(r<0.036\) at 95 percent confidence~\cite{bicep}.
+
+Inflation also explains why space is flat; here flatness is read, not derived. A direction carried around a small loop turns by the
+curvature \(\kappa/a^2\) of the slice times the enclosed area, so observers read \(\kappa=0\) within their errors; why they occupy
+this sector would need a selection rule. Planck with distance data finds \(\Omega_K=0.0007\pm0.0019\)~\cite{planckVI}.
+
+\section{Relation to established work}
+\label{sec:relation}
+
+\begin{intuition}
+Inflation and this paper share most of their answer: a nearly scale-free pattern of Gaussian ripples, carried to the telescope by
+the standard physics of light. They differ in where the pattern comes from and in which two numbers it ties together.
+\end{intuition}
+
+\paragraph{Inflation.} The horizon problem is the pair of facts of Section~\ref{sec:argument}. Starobinsky~\cite{starobinsky},
+Guth~\cite{guth}, Linde, Albrecht and Steinhardt~\cite{linde,albrecht} answer it with a phase of nearly exponential expansion, so that
+the visible sky was once one connected region, and Mukhanov and Chibisov showed that its quantum fluctuations become nearly
+scale-free ripples~\cite{mukhanov}; in slow roll \(n_s=1-6\epsilon+2\eta\) and \(r=16\epsilon\)~\cite{planckX}. This paper replaces
+the source: repair and journals cannot make the pattern (Sections~\ref{sec:rim} and~\ref{sec:news}), and a law of the whole screen
+supplies it, with no inflaton and no burst of expansion. It ties the slope to the vacuum density through one cell area, where slow roll ties it to the gravitational
+waves through one potential.
+
+\paragraph{Holographic cosmology and de Sitter holography.} In McFadden and Skenderis' holographic cosmology the correlators of a
+three-dimensional field theory without gravity give the primordial spectra~\cite{mcfadden}, tested against Planck's
+data~\cite{afshordi}; Strominger's de Sitter/conformal field theory (dS/CFT) correspondence relates gravity in de Sitter space to a field theory on its future
+boundary~\cite{strominger}. OPH shares the idea that the ripples belong to a description with one dimension less. In place of a
+field theory on the boundary of a given spacetime it has a finite screen of observers with one repair rule, read from inside, and a
+law of maximum entropy with one factor per scale.
+
+\paragraph{De Sitter entropy and the fits of Planck.} Gibbons and Hawking gave the horizon of de Sitter space the area
+\(12\pi/\Lambda\), a temperature and an entropy of a quarter of the area in Planck units~\cite{gibbons}. Section~\ref{sec:area} reads
+the relation the other way: the screen has the fixed area of its \(N\) cells, and \(\Lambda\) follows; the companion paper compares
+this with other accounts of \(\Lambda\) from a finite number of states~\cite{ophVacuum}. To the published six-parameter fits the
+test adds one relation, \((1-n_s)\,\Omega_\Lambda h^2=K\), which the standard model leaves free.
 
 \section{What is proved, and what remains}
 
-\begin{intuition}
-Neighbours who adjust to each other cannot tune a choir in one round, and the news of a note is not the note. If the choir is in tune
-without ever having stood in one room, the score itself must say so. We wrote down the simplest such score. Its tuning fork fits the
-oldest light, and it is off by three percent in the pitch that the galaxies hear.
-\end{intuition}
-
-Can agreement between observers replace an inflaton? Repair and the exchange of journals do not: this is proved for the model. A law
-of the screen that treats all scales alike gives a pure power law, and with one cell area for slope and vacuum it makes
-predictions without free numbers. Observers of the microwave sky alone would accept them. Observers who also survey the galaxies
-would reject the vacuum density, at \(4.3\) standard deviations and for a flat universe with constant vacuum.
-
-The remaining link is a measured map from the model's records to the ripples. It would take the settled loads or journals of
-a large region, return a strength for every size, and show one factor per doubling with a rate of \(P/48\), or show that there is
-none. Until then the law of Section~\ref{sec:slope} is a supplied piece.
+Repair and the exchange of journals cannot replace an inflaton: this is proved for the model. The remaining link is a measured map from
+the settled loads or journals of a large region to a strength of the ripples for every size, showing one factor per doubling with the
+rate \(P/48\), or none. Until then the law of Section~\ref{sec:slope} is a supplied piece.
 
 \section*{Where to check each step}
 
-\begin{center}
-\small
-\renewcommand{\arraystretch}{1.15}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.50\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}@{}}
+{\footnotesize
+\renewcommand{\arraystretch}{1.0}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.45\textwidth}>{\raggedright\arraybackslash}p{0.125\textwidth}>{\raggedright\arraybackslash}p{0.37\textwidth}@{}}
 \toprule
 step & kind & source\\
 \midrule
-the rim bound, the time the news takes (Theorems~\ref{thm:rim} and~\ref{thm:news}) & proved & this paper, with the journal theorem
-of~\cite{ophConsensus}\\
-seven observers agree on 152,773,440 first readings & recorded &
-\lawref{research/holography/receivers/README.md}{receivers of the archive}\\
-one factor per scale, with the rate \(P/24\), halved & supplied & Section~\ref{sec:slope}\\
-a slope and no bend (Theorem~\ref{thm:slope}) & proved & this paper\\
-the product without the area (Proposition~\ref{prop:area}) & proved, Lean &
-\leanref{Screen/FiniteCmbBandpower}{shared\_area\_product}\\
-cell area and horizon reading & supplied & \cite{ophVacuum}\\
+\endhead
+Theorems~\ref{thm:rim}, \ref{thm:news}, \ref{thm:oph-screen-maxent} and Proposition~\ref{prop:shell} & proved & this paper, using~\cite{ophConsensus}\\
+last cells, levels 1 to 10; the pass and the readings on the cut; pair release & recorded, prepared & \cite{ophExecutable},
+\lawref{cloud/RESULTS.md}{run counts}, \lawref{research/holography/receivers/README.md}{receivers}\\
+Theorem~\ref{thm:slope}; \(n_s=1-P/48\), half the supplied rate & proved, Lean &
+\leanref{ObserverPatchHolography/EinsteinBranch/EdgeCenterTiltCocycle}{SurvivalCocycle.\allowbreak u\_eq\_exp},
+\leanref{ObserverPatchHolography/EinsteinBranch/EdgeCenterTiltCocycle}{edgeCenter\_tilt}\\
+the two registered slopes and their ACT weights & registered, measured &
+\href{\ophrepo/evidence/custody/falsification/frozen_targets/fz15_2026-10-04/target.md}{statement},
+\href{\ophrepo/evidence/custody/falsification/frozen_targets/fz01_2026-07-17/frozen_target_scalar_tilt_2026-07-17.md}{candidates},
+\coderef{cosmology/tilt_posterior/README.md}{posterior}\\
+cell area, \(\Lambda=12\pi/A\); the product without the area (Proposition~\ref{prop:area}) & model; proved, Lean &
+\cite{ophVacuum}; \leanref{Screen/FiniteCmbBandpower}{shared\_area\_product}\\
 the test on three published analyses & measured & \coderef{cosmology/public_sky/compare.py}{comparison with public samples}\\
 \bottomrule
-\end{tabular}
-\end{center}
+\end{longtable}}
 
 \begin{thebibliography}{99}
-\small\raggedright
+\footnotesize\raggedright\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\setlength{\parskip}{0pt}
 
 \bibitem{wmap} H.~V. Peiris et al., \emph{First-year Wilkinson Microwave Anisotropy Probe (WMAP) observations: implications for
-inflation}, Astrophys. J. Suppl. 148 (2003) 213--231. \url{https://arxiv.org/abs/astro-ph/0302225}.
+inflation}, Astrophys. J. Suppl. 148 (2003) 213--231. \href{https://arxiv.org/abs/astro-ph/0302225}{arXiv:astro-ph/0302225}.
 
 \bibitem{planckX} Planck Collaboration, \emph{Planck 2018 results. X. Constraints on inflation}, Astron. Astrophys. 641 (2020) A10.
-\url{https://arxiv.org/abs/1807.06211}.
+\href{https://arxiv.org/abs/1807.06211}{arXiv:1807.06211}.
 
 \bibitem{planckVI} Planck Collaboration, \emph{Planck 2018 results. VI. Cosmological parameters}, Astron. Astrophys. 641 (2020) A6.
-\url{https://arxiv.org/abs/1807.06209}.
+\href{https://arxiv.org/abs/1807.06209}{arXiv:1807.06209}.
 
 \bibitem{desi} DESI Collaboration, \emph{DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological
-constraints}, Phys. Rev. D 112 (2025) 083515. \url{https://arxiv.org/abs/2503.14738}.
+constraints}, Phys. Rev. D 112 (2025) 083515. \href{https://arxiv.org/abs/2503.14738}{arXiv:2503.14738}.
 
 \bibitem{act2025} T.~Louis et al., \emph{The Atacama Cosmology Telescope: DR6 power spectra, likelihoods and \(\Lambda\)CDM
-parameters} (2025). \url{https://arxiv.org/abs/2503.14452}.
+parameters}, JCAP 11 (2025) 062. \href{https://arxiv.org/abs/2503.14452}{arXiv:2503.14452}.
 
 \bibitem{ophConsensus} B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko and J.~Hill (2026). \emph{Reality as a Consensus
 Protocol: The Fixed-Point Computation That Implements Physics}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/reality_as_consensus_protocol.pdf}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/reality_as_consensus_protocol.pdf}{PDF}.
 
-\bibitem{ophExecutable} B.~M\"uller, M.~Poneder, J.~Kim and D.~A.~Friedman (2026). \emph{An Executable Observer for Observer
+\bibitem{ophExecutable} B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman and B.~de La Fourni\`ere (2026). \emph{An Executable Observer for Observer
 Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}{PDF}.
 
 \bibitem{ophVacuum} B.~M\"uller (2026). \emph{The Cosmological Vacuum of a Fixed Screen}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}{PDF}.
+
+\bibitem{ophCMB} B.~M\"uller (2026). \emph{Finite-Source Cosmology from Observer Patch Holography: Paired records and the signed
+microwave sky}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmology_finite_source_cmb_program.pdf}{PDF}.
 
 \bibitem{ophData} B.~M\"uller (2026). \emph{Observer Patch Holography Cosmology Data and Likelihood Contracts}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmology_data_likelihood_contracts.pdf}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmology_data_likelihood_contracts.pdf}{PDF}.
+
+\bibitem{planckIX} Planck Collaboration, \emph{Planck 2018 results. IX. Constraints on primordial non-Gaussianity}, Astron.
+Astrophys. 641 (2020) A9. \href{https://arxiv.org/abs/1905.05697}{arXiv:1905.05697}.
+
+\bibitem{bicep} BICEP/Keck Collaboration, \emph{Improved constraints on primordial gravitational waves using Planck, WMAP, and
+BICEP/Keck observations through the 2018 observing season}, Phys. Rev. Lett. 127 (2021) 151301.
+\href{https://arxiv.org/abs/2110.00483}{arXiv:2110.00483}.
+
+\bibitem{watson} G.~N. Watson, \emph{A Treatise on the Theory of Bessel Functions}, 2nd ed., Cambridge University Press (1944).
+
+\bibitem{spt} E.~Camphuis et al., \emph{SPT-3G D{1}: CMB temperature and polarization power spectra and
+cosmology from 2019 and 2020 observations of the SPT-3G main field}, Phys. Rev. D 113 (2026) 083504.
+\href{https://arxiv.org/abs/2506.20707}{arXiv:2506.20707}.
+
+\bibitem{starobinsky} A.~A. Starobinsky, \emph{A new type of isotropic cosmological models without singularity}, Phys. Lett. B 91
+(1980) 99--102.
+
+\bibitem{guth} A.~H. Guth, \emph{The inflationary universe: a possible solution to the horizon and flatness problems}, Phys. Rev. D 23
+(1981) 347--356.
+
+\bibitem{linde} A.~D. Linde, \emph{A new inflationary universe scenario: a possible solution of the horizon, flatness, homogeneity,
+isotropy and primordial monopole problems}, Phys. Lett. B 108 (1982) 389--393.
+
+\bibitem{albrecht} A.~Albrecht and P.~J. Steinhardt, \emph{Cosmology for grand unified theories with radiatively induced symmetry
+breaking}, Phys. Rev. Lett. 48 (1982) 1220--1223.
+
+\bibitem{mukhanov} V.~F. Mukhanov and G.~V. Chibisov, \emph{Quantum fluctuations and a nonsingular universe}, JETP Lett. 33 (1981)
+532--535.
+
+\bibitem{mcfadden} P.~McFadden and K.~Skenderis, \emph{Holography for cosmology}, Phys. Rev. D 81 (2010) 021301.
+\href{https://arxiv.org/abs/0907.5542}{arXiv:0907.5542}.
+
+\bibitem{afshordi} N.~Afshordi, C.~Corian\`o, L.~Delle Rose, E.~Gould and K.~Skenderis, \emph{From Planck data to Planck era:
+observational tests of holographic cosmology}, Phys. Rev. Lett. 118 (2017) 041301. \href{https://arxiv.org/abs/1607.04878}{arXiv:1607.04878}.
+
+\bibitem{strominger} A.~Strominger, \emph{The dS/CFT correspondence}, JHEP 10 (2001) 034. \href{https://arxiv.org/abs/hep-th/0106113}{arXiv:hep-th/0106113}.
+
+\bibitem{gibbons} G.~W. Gibbons and S.~W. Hawking, \emph{Cosmological event horizons, thermodynamics, and particle creation}, Phys.
+Rev. D 15 (1977) 2738--2751.
+
+\bibitem{jaynes} E.~T. Jaynes, \emph{Information theory and statistical mechanics}, Phys. Rev. 106 (1957) 620--630.
+
+\bibitem{harrison} E.~R. Harrison, \emph{Fluctuations at the threshold of classical cosmology}, Phys. Rev. D 1 (1970) 2726--2730.
+
+\bibitem{zeldovich} Ya.~B. Zel'dovich, \emph{A hypothesis, unifying the structure and the entropy of the Universe}, Mon. Not. R.
+Astron. Soc. 160 (1972) 1P--3P.
+
+\bibitem{tilt} FloatingPragma (2026). \emph{Ordered tilt comparison in the ACT DR6 posterior}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/tilt_posterior}{Code and data}.
 
 \end{thebibliography}
 

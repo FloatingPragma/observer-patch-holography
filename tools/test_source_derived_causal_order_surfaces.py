@@ -356,10 +356,12 @@ def test_publication_surfaces_reject_the_retired_gluing_story() -> None:
         "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex"
     )
     combined = "\n".join((flagship, gravity))
-    assert "thm:source-causal-precursor" in flagship
-    assert "thm:source-causal-continuum" in flagship
-    assert "source-derived finite" in combined.lower()
-    assert "source-causal continuum" in combined.lower()
+    # The flagship states the order of who read whose record and the theorems
+    # that count four-volume on it.
+    for label in ("thm:order", "thm:counting", "prop:caps", "prop:three-directions"):
+        assert f"\\label{{{label}}}" in flagship
+    assert "Who read whose record" in flagship
+    assert "the fraction \\(1/10\\)" in flagship
     for stale in (
         "Sufficient gluing criterion",
         "Identifying commits with record germs is a named premise",

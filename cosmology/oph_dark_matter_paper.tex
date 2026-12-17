@@ -4,7 +4,7 @@
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
-\usepackage{booktabs,array}
+\usepackage{booktabs,array,longtable}
 \usepackage{enumitem}
 \usepackage{framed}
 \usepackage{hyperref}
@@ -46,33 +46,52 @@
 \end{center}
 
 \begin{abstract}
-Stars at the edges of galaxies move faster than the visible matter can explain, and light that passes by is bent too
-strongly. The usual inference is an unseen substance. In Observer Patch Holography observers share records, and a list of
-what shines in each region leaves out what the regions hold in common. We prove that where the records of a volume fill its
-surface, the entropy that such a list omits acts on clocks and orbits as matter does, at the ordinary strength of gravity.
-On the reciprocal seam law we prepare two mixtures that agree on the whole list and differ in what two observers share, and
-one named observer reads the difference. For galaxies, two composition rules fix the extra gravity up to one constant. With
-the constant fitted on some galaxies, the law predicts accelerations in others typically within a factor of \(1.4\). It also
-predicts speeds about twice too high for six slowly rotating dwarfs, and too little bending of light far from galaxies.
+Stars at the edges of galaxies move faster than the visible matter explains, and passing light is bent too strongly. The
+usual inference is an unseen substance. In Observer Patch Holography observers reconstruct each small ball of space from
+records stored on its surface, and a list of what shines in each region leaves out what the regions hold in common. We
+prove that where the surface is full and the listed matter carries its usual energy, the omitted entropy enters
+Einstein's equation at the ordinary strength, so clocks, orbits and light respond to it as to matter. On the reciprocal seam
+law two simulated mixtures agree on the list and differ in what two observers share, and a named observer reads the
+difference. For galaxies, two supplied rules fix the extra gravity up to one constant. Fitted on some galaxies, this
+constant gives the accelerations of others typically within a factor of \(1.4\). The law makes six slowly
+rotating dwarfs turn about twice too fast, bends light too little far from galaxies and admits no common constant inside
+ten of \(115\) galaxies. A flat expansion asks the same source for at least \(1.28\) times the mass of the baryons.
 \end{abstract}
 
 \section{The argument in one page}
 \label{sec:argument}
 
 \begin{intuition}
-Two clerks keep one ledger each, and each ledger is complete about its own room. Suppose that both have written down the
-same toss of a coin. Whoever checks the rooms one at a time finds two ordinary tosses and nothing odd. That they are one
-toss is written in neither book. It belongs to the two books together. Astronomers add up galaxies room by room: so many
-stars here, so much gas there. If gravity responds to everything that is written, the sum by rooms misses a part, and that
-part acts on stars and on light although no telescope finds it anywhere.
+Two clerks each keep a complete book about their own room, and both write down the same toss of a coin. Checked room by
+room, the books show two ordinary tosses. That they are one toss is written in neither book, only in the two together.
+Astronomers add up galaxies room by room. If gravity responds to everything that is written, that sum misses a part, and
+the part pulls on stars and light although no telescope finds it anywhere.
 \end{intuition}
 
-In Observer Patch Holography \cite{ophConsensus} native observers repair the loads of a screen until one settled history is left, and patches
+In Observer Patch Holography (OPH) \cite{ophConsensus} native observers repair the loads of a screen until one settled history is left, and patches
 of very many of them reconstruct from it one shared four-dimensional world with gravity. This paper is about the gravity of
 that shared record. It asks what an observer finds who counts matter region by region and misses what the regions hold in
-common. Figure~\ref{fig:argument} gives the chain. Its upper half is a theorem about gravity with a finite experiment
-beside it. Its lower half is a law for galaxies with two supplied rules and one fitted constant, which the data support in
-one place and contradict in two.
+common. Figure~\ref{fig:argument} gives the chain: a theorem about gravity with a finite experiment beside it, then a
+law for galaxies, then the amount of source that the expansion of the Universe needs.
+
+\paragraph{What becomes natural.} Stars at the edges of galaxies move too fast for the matter that is seen, and light is
+bent too strongly. If spacetime is a container and its source of gravity is an inventory of what sits in it, region by
+region, the only way out is more contents: an unseen substance. The puzzle comes from that one assumption. In OPH the
+observers come first. They reconstruct each ball of space from records stored on a finite screen, and where the surface
+of a ball is full it holds the ball's whole record. A list made region by region misses what the regions hold in common
+(Lemma~\ref{lem:list}). The full surface counts every record, listed or not, so the unlisted part pulls at the ordinary
+strength (Theorem~\ref{thm:omitted}), and observers around it see probes fall faster and clocks run slower
+(Corollary~\ref{cor:probe}). On the reciprocal seam law a named observer reads such a difference, which no list contains
+(Section~\ref{sec:matched}). A fully recovered overlap carries no source (Proposition~\ref{prop:screen}, given a supplied
+bound; that dense records recover fully is open), and an even ambient share pulls alike on every side, so the planets
+show no quadrupole (Proposition~\ref{prop:isotropic}). Here spacetime is reconstructed, and the extra gravity is part of
+what the records hold.
+
+\paragraph{What does not fit.} How much omitted entropy surrounds a galaxy is not derived: two rules are supplied and one
+constant, \(a_0\), is fitted (Section~\ref{sec:deep}). Held-out spirals then come out typically within a factor of \(1.4\);
+six slow dwarfs turn about twice too fast, light far outside isolated galaxies is bent too little, ten of \(115\) galaxies
+admit no common constant (Section~\ref{sec:galaxies}), and a flat expansion asks for at least \(1.28\) times the mass of
+the baryons (Proposition~\ref{prop:budget}). No particle is proposed.
 
 \begin{figure}[ht]
 \centering
@@ -95,9 +114,11 @@ one place and contradict in two.
   \tagLean};
 \node[step=ophchecked, below=of g] (h) {\textbf{8.\ The constant is fitted once and the law is compared with other
   galaxies} (Section~\ref{sec:galaxies}).};
-\node[step=ophfail, below=of h] (i) {\textbf{Remaining.} Area, clock and source have to be read on the same events
+\node[step=ophchecked, below=of h] (h2) {\textbf{9.\ The expansion of the Universe asks for the same source, in a
+  fixed least amount} (Section~\ref{sec:cosmos}).};
+\node[step=ophfail, below=of h2] (i) {\textbf{Remaining.} Area, clock and source have to be read on the same events
   (Section~\ref{sec:conclusion}). \tagOpen};
-\foreach \u/\v in {a/b,b/c,c/d,d/e,e/f,f/g,g/h,h/i} {\draw[oph arrow] (\u)--(\v);}
+\foreach \u/\v in {a/b,b/c,c/d,d/e,e/f,f/g,g/h,h/h2,h2/i} {\draw[oph arrow] (\u)--(\v);}
 \end{tikzpicture}
 \caption{The chain from a list of visible matter to the extra gravity of galaxies. Green steps are astronomical data. The
 orange step holds the two rules that we put in by hand.}
@@ -133,11 +154,15 @@ The galaxy NGC~1003 shows how little room the estimate of the visible matter lea
 contributions of its gas and of its stars both fall, while the measured speed rises from \(97.2\pm1.3\) to
 \(110.0\pm2.4\kms\) \cite{sparc2016}. Suppose that gas and stars may each be multiplied by any number, and that every speed
 may be wrong by five times its quoted error. Then at least \(34.5\) percent of the outer acceleration is missing from the
-account \cite{ophrar}.
+account \cite{ophrar}. NGC~1003 is not alone. Give each of \(136\) well-measured galaxies of the SPARC catalogue (Spitzer Photometry and Accurate Rotation Curves) its own nonnegative
+multipliers for gas, disk and bulge, and let each of their \(1{,}288\) outer speeds move by five quoted errors. The three
+visible shapes miss in \(23\) galaxies, and in seven when every speed may move by a further \(5\kms\). The missing
+pull has a radial shape of its own, which no rescaling of the visible matter supplies.
 
 Two readings of this are common. One adds a substance that gravitates and does not shine. The other changes the law of
-gravity or of motion. The reading studied here keeps Einstein's law and all the matter that is seen, and says that the
-account was drawn up in a way that cannot be complete. An astronomer's list goes region by region. The next section shows
+gravity or of motion. Both take the account itself for granted: the source of gravity is the sum of what each region
+holds. The reading studied here keeps Einstein's law and all the matter that is seen, and says that the account was drawn
+up in a way that cannot be complete. An astronomer's list goes region by region. The next section shows
 what no such list can contain.
 
 \section{What a list by regions leaves out}
@@ -235,7 +260,8 @@ A ball and its surface live on one budget of records. Everything undecided insid
 paid from it. When the budget is spent, one more undecided thing inside costs surface, so the same volume is enclosed by
 less area than before. A volume with too little surface around it is how space looks where there is matter. The budget does
 not ask whether the thing was on anybody's list. A record that no region reports is paid for like any other, and so it pulls
-like any other.
+like any other. That a region's whole content is written on its surface is the holographic principle of 't~Hooft and
+Susskind \cite{tHooft1993,Susskind1995}; here the observers' own reconstruction carries it.
 \end{intuition}
 
 \subsection{What the full surface gives}
@@ -253,7 +279,8 @@ the component of Einstein's curvature tensor, \(\Lambda\) for the cosmological c
 |s_u+\eta a_u|\le e_s .
 \end{equation}
 The first says that entropy measures energy, as it does for the ball of a quantum field near its vacuum. The second is
-the geometry of small balls. The third says that the surface is full, so that entropy gained inside is area lost.
+the geometry of small balls. The third says that the surface is full, so that entropy gained inside is area lost. These are
+the premises of this section.
 
 \begin{theorem}[A full surface obeys Einstein's equation, \cite{ophSpacetime}]
 \label{thm:einstein}
@@ -267,11 +294,21 @@ component of \(G+\Lambda g-(2\pi/\eta)T\) is at most \(\tfrac{17}{8}\varepsilon\
 \(G_N=1/(4\eta)\). \tagLean
 \end{theorem}
 
+\begin{intuition}
+Three facts are put in a row. A small ball of a quantum field near its quiet state is warm in a precise sense, so the
+entropy it gains measures the energy put into it. A full surface pays for that entropy with area. Area missing around a
+fixed volume is curvature. So the energy inside sets the curvature, and the area that one nat costs sets the strength of
+gravity. One observer reads one combination of the stress; a symmetric tensor has ten, so ten observers in different
+motion read all of it. This is Jacobson's 2016 argument from the entanglement of small balls \cite{jacobson2016}, here run
+on the records that observers keep.
+\end{intuition}
+
 The first line is the identity
 \(\eta C_\ell(G_{uu}-\Lambda)-2\pi C_\ell T_{uu}=\eta[a_u+C_\ell(G_{uu}-\Lambda)]-[s_u+\eta a_u]+[s_u-2\pi C_\ell T_{uu}]\).
-The rest is linear algebra: a symmetric tensor with ten components is fixed by its values in ten frames. The spacetime
-paper proves the theorem, derives the third bound from the count of records on a surface, and reads the balance on prepared
-continuations of the law in calibrated form.
+The rest is linear algebra: a symmetric tensor with ten components is fixed by its values in the ten frames, and in every
+row of the inverse the absolute weights sum to at most \(\tfrac{17}8\), which a direct inversion shows (Theorem `Ten full balls
+give Einstein's equation, with errors' of \cite{ophSpacetime}). Section~\ref{sec:premises} says where the three bounds come
+from.
 
 \subsection{Same list, different gravity}
 
@@ -287,7 +324,7 @@ component of \(E_j-8\pi G_NT_j\), with \(E_j=G[g_j]+\Lambda g_j\), be at most \(
 \]
 is at most \(\varepsilon_0+\varepsilon_1\). If some component of \(8\pi G_N(\Tov_1-\Tov_0)\) exceeds
 \(\varepsilon_0+\varepsilon_1\), the two geometries differ. If it exceeds \(2(\varepsilon_0+\varepsilon_1)\), no equation
-with \(\Tlum\) as its only source holds in both preparations within these errors. \tagLean
+with \(\Tlum\) as its only source holds in both preparations within these errors. \tagProved
 \end{theorem}
 
 \begin{intuition}
@@ -335,6 +372,15 @@ A symmetric tensor is fixed by its ten values \(J_{uu}\) in these velocities, wh
 Theorem~\ref{thm:einstein} gives both displays with \(8\pi G_N=2\pi/\eta\). If \(j_u>\eta C_\ell\varepsilon\), the last term
 of \eqref{eq:omitted} exceeds the error, so \(G_{uu}-\Lambda>8\pi G_N\Tlum_{uu}\).
 \end{proof}
+
+\paragraph{Where the omitted part sits.} At first order an entropy contrast is the change in the mean of the reference's
+modular generator \(K=-\ln\rho\). Near the quiet state the part of \(K\) that the list explains is \(2\pi\) times the boost,
+the energy that the ball's field assigns \cite{hislopLongo}. On a finite carrier whose states are labelled bulk or collar,
+with positive weights and a boost that vanishes on the collar, \(K=2\pi B+K^{\rm an}+c\) holds with exactly one constant
+\(c\) once \(K^{\rm an}\) has zero mean on the bulk. If the bulk weights are thermal for \(2\pi B\), then \(K^{\rm an}\)
+vanishes on the bulk and lives on the collar, the overlap with the neighbours \tagLean. So \(j_u\) is the change in the
+mean of \(K^{\rm an}\): the omitted entropy sits where regions meet. The boost and the thermal bulk are premises of this
+finite statement.
 
 \begin{figure}[t]
 \centering
@@ -393,7 +439,7 @@ of Lorentz factor \(2\) who move along the axes of a regular tetrahedron (mean c
 It attracts exactly when \(\bar\jmath>3j_0\). A source at rest without pressure has \(\bar\jmath=4j_0\) and
 \(\rho_A=15j_0/(8\pi^2\ell^4)\).
 \item If the source is spherical with \(\MA(r)\) inside \(r\), a released probe has the extra inward acceleration
-\(G_N\MA(r)/r^2\).
+\(G_N\MA(r)/r^2\). For a cold contrast \(j_0\) uniform inside \(R<r\) this is \(5j_0R^3/(8\pi\eta\ell^4r^2)\).
 \item Around any source of total \(\MA\) inside the smaller of two spheres of radii \(r<s\), clocks at rest on the smaller
 one run slower on average, by the extra fraction \(G_N\MA(1/r-1/s)\). \tagProved
 \end{enumerate}
@@ -403,7 +449,8 @@ one run slower on average, by the extra fraction \(G_N\MA(1/r-1/s)\). \tagProved
 part enters with \(\rho_A=J_{00}+\sum_iJ_{ii}\). The four velocities are \((2,\pm1,\pm1,\pm1)\) with an even number of minus
 signs. In the sum of the four values \(J_{uu}\) the mixed terms cancel and \(16J_{00}+4\sum_iJ_{ii}\) is left, so
 \(\sum_iJ_{ii}=\bar J-4J_{00}\) for their mean \(\bar J\), and \(\rho_A=\bar J-3J_{00}\). Without pressure \(J_{uu}=4J_{00}\)
-for each of the four. (b) Gauss' theorem for the sphere of radius \(r\). (c) By Gauss' theorem the average
+for each of the four. (b) Gauss' theorem for the sphere of radius \(r\); in the uniform case insert
+\(\MA=\tfrac43\pi R^3\rho_A\) with \(\rho_A=15j_0/(8\pi^2\ell^4)\) and \(G_N=1/(4\eta)\). (c) By Gauss' theorem the average
 \(\langle\Phi\rangle\) over a sphere of radius \(r'\) outside the source changes by \(G_N\MA/r'^2\) per unit radius, whatever
 the shape of the source. Integrate from \(r\) to \(s\). The rate of a clock at rest is \(1+\Phi\).
 \end{proof}
@@ -412,6 +459,118 @@ A number shows how small the effect is in units of records. Near the Sun astrono
 energy per cubic centimetre \cite{desalas2021}. By \eqref{eq:density} a ball of radius one metre then omits
 \(1.1\times10^{22}\) nats. Its surface can hold \(1.2\times10^{70}\). One part in \(10^{48}\) of the budget, left off the
 list, would do.
+
+Theorem~\ref{thm:omitted} is one case of a general fact. Gravity reads the sum of all sources, so a source that sends no
+light gravitates as much as one that does.
+
+\begin{proposition}[Dark and luminous sources gravitate alike]
+\label{thm:all-charge}
+Let the sources of a ball be finitely many contributions \(q_i\) to its stress, and let some of them carry light. Write
+\(Q_{\rm lum}\) for the sum of these and \(Q_{\rm dark}\) for the sum of the others. Suppose that Einstein's equation of the
+ball takes the total \(Q_{\rm lum}+Q_{\rm dark}\), with no weight that depends on whether a source shines. Then
+\(G_{00}-\Lambda=8\pi G_N(Q_{\rm lum}+Q_{\rm dark})\), and the equation with the luminous sources alone holds exactly when
+\(Q_{\rm dark}=0\). In a static spherical weak field a source whose density plus pressure has a positive integral inside
+\(r\) pulls a released probe inwards at \(r\). \tagLean
+\end{proposition}
+\begin{proof}
+Split the finite sum and insert it. Since \(8\pi G_N>0\), the luminous equation holds exactly when the dark part vanishes.
+For the last claim apply Gauss' theorem to \(\nabla^2\Phi=4\pi G_N(\rho+\sum_ip_i)\), as in Corollary~\ref{cor:probe}(a).
+\end{proof}
+
+\begin{intuition}
+A bridge does not ask whether a lorry carries lamps. It sags under its whole load. Einstein's equation is such a bridge:
+the curvature it returns depends on the total weight and on nothing else. So an equation that counts only what shines is
+right exactly when nothing dark is on the bridge. Theorem~\ref{thm:omitted} supplies the dark load: the entropy that the
+list leaves out.
+\end{intuition}
+
+\subsection{Where the three bounds come from}
+\label{sec:premises}
+
+\begin{intuition}
+The argument used three facts about a small ball. Its surface stores its whole budget. Matter on the list pays in
+entropy what it carries in energy. A ball with less surface around the same volume is curved. None of the three is about
+dark matter: they are the facts from which observers get ordinary gravity, and each has its own proof. The first is the
+one that holography adds, and it can be read on the law itself, even on its archive.
+\end{intuition}
+
+The spacetime paper \cite{ophSpacetime} supplies each bound of \eqref{eq:three} from the reconstruction that observers
+make of their surroundings.
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt,topsep=3pt]
+\item \emph{Entropy measures energy.} The ball that an observer reconstructs from its patch carries a quantum field. Near
+its quiet state the entropy of a small ball changes by \(2\pi C_\ell\) times its energy density, because the quiet state
+restricted to the ball is thermal, by the theorem of Hislop and Longo \cite{hislopLongo} (Lemma `Entropy and energy of a small ball' of \cite{ophSpacetime})
+\tagProved. Theorem~\ref{thm:omitted} needs this bound only for the matter on the list.
+\item \emph{A short rim means curvature.} At fixed volume the area of a small ball falls short of the area in empty space
+by \(C_\ell(G_{uu}-\Lambda)\), by Gauss' equation and the volume of geodesic balls (Lemma `Area at fixed volume' of
+\cite{ophSpacetime}) \tagProved.
+\item \emph{The surface is full.} Inside and outside of a ball draw on one stock of joint records. The entropy inside
+plus what the surface leaves open outside is at most the logarithm of the stock, with equality at one reference
+(Proposition `Inside and boundary share one stock') \tagLean. Read with a ruler made of records, what the surface leaves open
+is \(\eta\) times its area (Proposition `A full boundary measured by its area') \tagProved. At the maximum the first change
+vanishes, which is the third bound with \(e_s=0\) (Theorem `A full boundary trades entropy for area', all in
+\cite{ophSpacetime}) \tagLean.
+\end{itemize}
+The third bound has been read on the law. The archive holds \(482\) places at which a boundary is full \tagRecorded. On
+prepared continuations, the change of area at fixed volume forecast from the count of one pair of observers, \(-0.0968\),
+meets an independent survey of the boundary, \(-0.0975\), while a control that holds the radius in place of the volume
+reads \(-0.5622\) \tagPrepared. The ruler, the clock and the rate \(\eta\) are agreed by the observers and enter as
+calibrations \tagSupplied; with them \(G_N=\pi L^2/\ln2\) states a unit and predicts no number. A clock comparison on the
+same continuations also shows that the curvature of the reconstructed patch is the vacuum's: matched to a static vacuum
+with a mass \(\mu\) at its centre, the exact clock law forces \(\mu=0\), and \(2^{20}\) admitted pairs per word give
+\(\mu=0.0006\) inside \([-0.0136,0.0165]\) \tagPrepared. Extra attraction near a source therefore needs a source term, and
+Theorem~\ref{thm:omitted} names one.
+
+\paragraph{The register behind the count.} In the archived row the inside of a full place has three records: the unit never
+came, it came and stayed in the first cell, or it came and went on. The first leaves two possibilities outside and the
+others one each. The law gives the weights \(\tfrac12,\tfrac14,\tfrac14\), the counts divided by four, so the surface is full
+in the recorded state \tagModel. What it leaves open is \(q\ln2\), with \(q\) the chance that the unit never came, and the
+outer pair reads this alone: on one more free comparison its unit changes seats with probability \(q/2\). At the weight
+\(\tfrac9{16}\) the two pairs should change seats in \(\tfrac9{32}\) and \(\tfrac7{32}\) of the trials, and \(2^{26}\) trials give
+\(18{,}879{,}211\) and \(14{,}678{,}772\), that is \(0.2813\) and \(0.2187\) \tagPrepared. Proof and controls are in
+\cite{ophSpacetime}, Proposition `Inside and boundary share one stock' and the paragraph after it. The same register meets
+the premises of the finite first law of OPH, which splits a change of entropy into a bulk, an edge and a central term, and
+its measured bulk and edge terms cancel \tagLean.
+
+\paragraph{Angles do not fix an area.} Theorem~\ref{thm:einstein} reads the area of each ball at fixed volume, and this is a
+reading of its own. Marks at one interval from an event, with all their angles and lengths and the light rays through it,
+leave the Einstein tensor at the event free, while ten clocks or ten areas fix it (Proposition `Angles alone do not decide, a
+clock or an area does' of \cite{ophSpacetime}). The idea is a change of metric that vanishes along every shell and tilts
+only the way from one shell to the next. On the law the same holds for three balls on one line: every radial range, every
+clock rate and the volumes can be kept while the three areas change independently, by \(\epsilon_i\cdot16384/3006003\)
+\tagProved. A transverse survey decides it, since on a round ball a great circle of length \(C\) gives the area \(C^2/\pi\).
+
+The archive also shows a full bound at the level of a single repair.
+
+\begin{proposition}[The fair gate sits at its bound]
+\label{prop:gate}
+At a comparison of the law let \(R=1\) record that the incoming loads and charges allow a transfer of charge, and \(J=1\)
+that the repair made it. The rule gives \(J=0\) where \(R=0\) and tosses a fair coin where \(R=1\). Write \(q_j\) for the
+frequency of \(J=j\) and \(m_j\) for the frequency of \(R=1\) given \(J=j\). For every reweighting \(p\) of the two outcomes
+that keeps these conditional frequencies,
+\[
+ H(p)+\sum_jp_j\,(-\ln m_j)=-\ln c-D(p\,\|\,q),\qquad c=q_0m_0=q_1m_1 .
+\]
+The entropy of the outcome plus a surface term is at its ceiling at \(p=q\), and its first change vanishes there.
+\tagModel
+\end{proposition}
+
+\begin{intuition}
+Where a transfer is possible a fair coin decides it, so among those comparisons keeping and passing are equally common.
+An outcome whose possibility was rarer leaves more open, as a rare sight leaves more unsaid. With a fair coin the entropy
+of the outcome and this openness add up to a ceiling. Any other weighting lands lower, so at the fair weights the first
+change is zero.
+\end{intuition}
+\begin{proof}
+Fairness on \(R=1\) says \(\Pr(J=0,R=1)=\Pr(J=1,R=1)\), that is \(q_0m_0=q_1m_1=c\). Insert \(-\ln m_j=\ln q_j-\ln c\). The
+left side becomes \(-\sum_jp_j\ln(p_j/q_j)-\ln c\).
+\end{proof}
+
+On the \(384{,}942{,}354\) active comparisons of the archived level-\(202\) core the two products are counted as
+\(62{,}201{,}649\) inputs that keep their charge and \(62{,}204{,}405\) that pass it on. Their logarithmic difference, the
+residual of the identity, is \(-0.00004431\) nats, inside the simultaneous \(99\%\) band \(\pm0.00088270\) of fair draws. A
+gate that records unequal loads alone and ignores the charges misses by \(+0.39838\) nats \tagRecorded. The surface term
+is the logarithm of a probability here. That it is a proper area is the calibration named above.
 
 \section{Two mixtures with one list}
 \label{sec:matched}
@@ -450,7 +609,7 @@ entropy of the pair & \(-0.000418\) nats\\
 record shared by B and D & \(+0.000418\) nats\\
 \midrule
 charge found at D after one more B--D contact, per thousand attempts & \\
-\quad predicted from two other settings of the detector & \(1.275\)\\
+\quad inferred from two other settings of the detector & \(1.275\)\\
 \quad counted in \(2^{27}\) simulated attempts per mixture & \(1.260\)\\
 \quad exact value from the law & \(1.263\)\\
 \bottomrule
@@ -464,12 +623,12 @@ The second and third rows are one statement. B alone, or D alone, sees only how 
 B and of D are the same in both mixtures, and Lemma~\ref{lem:list} turns the missing entropy into shared record. The last
 rows show that the difference is measurable. D has no access to amplitudes and reads no state. It counts charges after one
 contact, and finds \(1.26\) more per thousand attempts in one mixture than in the other. Any source of gravity that is
-computed from the list alone predicts no difference between the two.
+computed from the list alone is the same for both.
 
 If this entropy is the whole contrast of a ball whose surface is full, with \(\eta=1/(4G_N)\), the area of its surface at
 fixed volume has to differ as well, by \(0.0083\,G_N\) per unit of \(\epsilon\), and reversing the sign of \(\epsilon\)
 reverses the change. The law thus prepares both signs of the source. No observer of the experiment surveys an area, so this
-number is a prediction.
+number has not been tested.
 
 \section{Two rules and one law for galaxies}
 \label{sec:deep}
@@ -480,7 +639,7 @@ supplies a length. Then a picture of the outskirts looks the same at every magni
 twice the missing mass. Suppose also that separate pieces of the source leave independent traces in the record, as separate
 errors do in a measurement. Independent errors add as the sides of a right triangle: three and four make five. Then four
 times the visible matter gives only twice the missing mass. One overall number is left to choose, and every galaxy must use
-the same.
+the same. The argument from magnification is Milgrom's; the right triangle is the step added here.
 \end{intuition}
 
 Theorem~\ref{thm:omitted} says that an omitted entropy gravitates. It does not say how much of it surrounds a galaxy. For that we
@@ -554,13 +713,88 @@ deviation of a sum of independent contributions, so that the variance \(V\) adds
 \end{proof}
 
 So \(a_0\) would follow from two numbers of the process, the density of layers and the variance per unit of mass. We have
-read neither, and \(a_0\) is fitted below.
+read neither, and \(a_0\) is fitted below. Exact profiles cannot separate the two: \(n\to\lambda n\) with
+\(c\to c/\lambda^2\) leaves every profile unchanged. Both inputs of Proposition~\ref{prop:cuts} have plain models
+\tagLean. Contributions that are pairwise uncorrelated, with one variance per unit of mass, give \(V(M)=cM\) on every
+finite collection. Layers with a positive first cut, gaps of at most \(s\) and spacing at least \(s\) are equally spaced,
+their number inside \(r\) lies between \(r/s-1\) and \(r/s+1\), and the counted extra mass departs from the linear law by at
+most one layer's amount. Each condition is needed: two perfectly correlated coins have variance \(1\), not
+\(\tfrac14+\tfrac14\), and cuts at \(1,4,7,\dots\), at least \(s=1\) apart but with gaps of three, put one cut inside \(r=3\)
+where the linear count asks for at least two.
 
-The law \eqref{eq:deep} is the weak-acceleration limit of Milgrom's modified dynamics, and the argument from magnification
-is his \cite{milgrom2009}. There it modifies how bodies move. Verlinde reaches the same form from an entropy that matter
-displaces \cite{verlinde2016}. Here \eqref{eq:deep} describes a source in Einstein's equation. It bends light, slows clocks
+One scale is at hand. The level-\(202\) screen gives the vacuum \(\Lambda=12\pi/A=1.0708\times10^{-52}\,\mathrm{m^{-2}}\)
+\cite{ophVacuum}, and with it the acceleration \(a_\Lambda=c^2\sqrt{\Lambda/3}=5.3696\times10^{-10}\mss\). The fitted
+\(a_0\) is a fraction of it: \(0.216\pm0.015\) for the empirical acceleration curve of \cite{mls2016} fitted to SPARC
+(\(0.178\) to \(0.270\) as the stellar mass per unit of light in disks runs from \(0.6\) to \(0.4\)), and \(0.14\) to
+\(0.17\) for the fits of the deep law in Section~\ref{sec:galaxies}. Nothing in this paper fixes the fraction. A prediction registered before this comparison holds the values
+\(1.1847\) and \(1.1790\times10^{-10}\mss\), fractions \(0.221\) and \(0.220\), to be decided by a determination better than
+one percent that does not use SPARC; the argument here does not derive them.
+
+The law \eqref{eq:deep} describes a source in Einstein's equation. It bends light, slows clocks
 and can in principle be anywhere that records are shared, so a galaxy that violates R1 or R2 is a failure of the rules and
-leaves Theorem~\ref{thm:omitted} standing.
+leaves Theorem~\ref{thm:omitted} standing. Section~\ref{sec:mond} compares it with modified dynamics and with the radial
+acceleration relation.
+
+\subsection{Where the rules apply}
+\label{sec:scope}
+
+\begin{intuition}
+Inside a star or a planet records are dense. Whatever lies across a boundary can be guessed from this side, so nothing is
+left between the regions for a list by regions to miss. In the thin outskirts of a galaxy records are sparse, and half the
+guesses fail. So the source belongs to the outskirts, and near the Sun only the thin ambient share of the Galaxy is left.
+Spread evenly in all directions, it pulls the same way on every side and leaves no lopsided trace in the orbits of
+planets.
+\end{intuition}
+
+The rules are asserted in the deep regime only, \(g_b\ll a_0\) or \(r\gg r_M\). They say nothing about the transition
+inside \(r_M\), and they cannot hold around compact bodies: around the Sun the deep law would add
+\(7\times10^{-7}\mss\) at the Earth's orbit, \(1.2\times10^{-4}\) of the Sun's pull, which the orbits of the planets do not
+show. Why compact bodies carry no source of their own follows from one supplied premise. Let the \emph{recovery defect} \(\eta\) of an overlap be the
+least error with which the records on one side predict a record on the other, and let the omitted entropy of a ball at rest
+obey \(|j_0|\le C\eta\) with a constant \(C\) \tagSupplied.
+
+\begin{proposition}[Dense records screen the source]
+\label{prop:screen}
+\begin{enumerate}[label=(\alph*),leftmargin=2em,itemsep=2pt]
+\item The energy density \(J_{00}=15j_0/(8\pi^2\ell^4)\) of the source obeys \(|J_{00}|\le15C\eta/(8\pi^2\ell^4)\), so a
+fully recovered overlap, \(\eta=0\), carries none. For a source at rest without pressure \(J_{00}\) is the density
+\(\rho_A\) of Corollary~\ref{cor:probe}.
+\item If a fair bit crosses the overlap with probability \(p\) and is erased otherwise, then \(\eta=(1-p)/2\): one half for an
+unrecorded cut, zero for a fully recorded one.
+\item Let \(\eta\le\kappa B\,e^{-(d-r_0)/\zeta}\), with \(d\) the depth of the collar counted in record spacings and positive
+\(\kappa B\), \(\zeta\). The envelope falls below any \(\varepsilon>0\) exactly when \(d>r_0+\zeta\ln(\kappa B/\varepsilon)\), and
+then \(|J_{00}|<15C\varepsilon/(8\pi^2\ell^4)\). The defect \(\eta=0\) satisfies every such envelope, so the premise never
+forces a source. An unrecorded cut with \(|j_0|=C\eta\) and \(C=\ell=1\) has \(J_{00}=15/(16\pi^2)\). \tagLean
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) Theorem~\ref{thm:omitted} gives \(J_{00}\), and Corollary~\ref{cor:probe}(a) gives \(\rho_A=J_{00}\) without pressure.
+(b) A guess that reads the carried bit errs only on erasures, half of the time, so its error is \((1-p)/2\). On an erasure
+the record says nothing about a fair bit, so every guess, randomized or not, errs there with probability at least one half.
+(c) \(\kappa B\,e^{-(d-r_0)/\zeta}<\varepsilon\) is \(-(d-r_0)/\zeta<\ln(\varepsilon/\kappa B)\). Then use (a). For the last
+claim put \(p=0\) in (b).
+\end{proof}
+
+That physical collars obey such an envelope, and with which \(r_0\) and \(\zeta\), is the premise of (c) \tagOpen. If both
+are microscopic, a planet or a star is screened completely, and the Solar System tests only the ambient density \(\rho_A\)
+of the Galaxy, which is uniform across the planetary orbits.
+
+\begin{proposition}[An even ambient density leaves no quadrupole]
+\label{prop:isotropic}
+A uniform density \(\rho_A\) adds the potential \(\tfrac{2\pi}3G\rho_Ar^2\). Its projection on the quadrupole weight
+\(P_2(\cos\theta)\) vanishes, and its only trace is the isotropic tidal rate \(\tfrac{4\pi}3G\rho_A\). \tagLean
+\end{proposition}
+\begin{proof}
+Poisson's equation with constant density has the solution \(\tfrac{2\pi}3G\rho_Ar^2\), which does not depend on direction,
+and \(\int_{-1}^1(\mu^2-\tfrac13)\,d\mu=\tfrac23-\tfrac23=0\).
+\end{proof}
+
+With the density \(6.8\times10^{-22}\,\mathrm{kg\,m^{-3}}\) inferred from the motions of stars near the Sun
+\cite{desalas2021}, the tidal rate is \(1.9\times10^{-31}\,\mathrm{s^{-2}}\). Cassini's radio tracking finds an anomalous trace-free quadrupole of the Sun's field of
+\((1.6\pm1.8)\times10^{-27}\,\mathrm{s^{-2}}\) \cite{park2026}, consistent with zero, four orders of magnitude above this rate
+and blind to its isotropic part. Within ten astronomical units the ambient source holds
+\(5\times10^{-15}\) solar masses. Laws that change how the Sun pulls inside the field of the Galaxy produce a quadrupole,
+and an even ambient source does not.
 
 \section{One constant against the galaxies}
 \label{sec:galaxies}
@@ -570,12 +804,14 @@ The law has one dial. We set it on one group of galaxies, as one sets a scale wi
 off. Ordinary spiral galaxies that took no part in the setting come out about right. Then we ask about a few slow dwarf galaxies,
 and the law makes them spin twice as fast as they do. We ask about light that passes far outside, and the law bends it too
 little. One complaint asks for a smaller number on the dial and the other for a larger one. No single setting serves both.
+The dial is Milgrom's acceleration, and the galaxies are those that Lelli, McGaugh and Schombert catalogued.
 \end{intuition}
 
 \paragraph{What is fitted and what is supplied.} One constant is fitted, \(a_0\). The luminous accelerations come from the
 SPARC catalogue of \(175\) disk galaxies \cite{sparc2016}, with \(0.5\) solar masses per solar luminosity in disks and
 \(0.7\) in bulges and with the catalogue's distances and inclinations. Total accelerations are compared with
-\(g=g_b+\sqrt{g_ba_0}\) where \(g_b<1.2\times10^{-11}\mss\). All comparisons are retrospective: the data were public
+\(g=g_b+\sqrt{g_ba_0}\) where \(g_b<1.2\times10^{-11}\mss\), in galaxies inclined by at least \(30\) degrees and at radii
+where the quoted error of the speed is at most ten percent. All comparisons are retrospective: the data were public
 before the tests were designed \cite{ophrar}.
 
 \begin{figure}[t]
@@ -599,7 +835,7 @@ before the tests were designed \cite{ophrar}.
  \foreach \x/\a/\b/\c in {0.59/2.73/2.83/2.92,1.26/2.87/2.98/3.09,1.94/3.31/3.41/3.51,2.62/3.44/3.56/3.67,3.30/3.79/3.91/4.03,3.98/4.09/4.22/4.34,4.66/4.05/4.22/4.38}
   {\draw[ophdeclared,line width=0.7pt] (\x,\a)--(\x,\c); \filldraw[fill=white,draw=ophdeclared,line width=0.9pt] (\x-0.075,\b-0.075) rectangle (\x+0.075,\b+0.075);}
  % rotation
- \foreach \x/\a/\b/\c in {3.09/2.96/3.40/4.91,3.68/3.25/3.97/4.19,4.16/3.75/4.10/4.69,4.69/4.09/4.43/4.87,5.20/4.42/4.80/5.28,5.76/4.84/5.17/5.51}
+ \foreach \x/\a/\b/\c in {3.09/3.14/3.66/4.96,3.68/3.48/4.02/4.66,4.20/3.65/4.10/4.44,4.71/4.19/4.51/4.93,5.22/4.50/4.85/5.29,5.76/4.86/5.19/5.59}
   {\draw[black!75,line width=0.7pt] (\x,\a)--(\x,\c); \fill[black!85] (\x,\b) circle (2.1pt);}
  % dwarf
  \foreach \x/\a/\b/\c in {3.61/1.67/2.13/2.52,3.74/1.78/2.05/2.29,3.74/2.01/2.20/2.37,3.74/1.79/2.00/2.20,3.63/1.49/1.66/1.83}
@@ -633,33 +869,67 @@ before the tests were designed \cite{ophrar}.
 \end{scope}
 \end{tikzpicture}
 \caption{One constant and four kinds of data. The blue curve is the deep law with \(a_0\) fitted on \(74\) galaxies, with
-its \(95\%\) range. (a) Black: medians of rotation data in bins of \(g_b\) with the central \(68\%\) of galaxies. Orange:
-light bending around isolated galaxies \cite{brouwer2021}. Red: five rings of one dwarf \cite{mancera2024}. Accelerations in
+its \(95\%\) range. (a) Black: rotation data in bins of \(g_b\) of width \(0.2\), averaged in each galaxy, with the median
+and the central \(68\%\) of the galaxies. Orange: light bending around isolated galaxies \cite{brouwer2021}, converted to the
+acceleration of an orbit with Proposition~\ref{prop:shear}(a). Red: five rings of one dwarf \cite{mancera2024}. Accelerations in
 \(\mathrm{m\,s^{-2}}\). (b) Black: flat speeds of \(123\) SPARC galaxies in mass bins. Red: six dwarfs
 \cite{mancera2019}.}
 \label{fig:galaxies}
 \end{figure}
 
-\paragraph{Spiral galaxies.} Divide \(115\) galaxies into five groups. Fit \(a_0\) on four groups and predict the fifth with the deep law, so
-that no galaxy helps to predict itself. The fitted values lie between \(7.8\) and \(8.5\times10^{-11}\mss\). Over the
-\(960\) radii the typical miss in acceleration is \(0.151\) dex, a factor of \(1.41\), or \(1.19\) in speed. Luminous matter
+\paragraph{Spiral galaxies.} Divide \(115\) galaxies into five groups. Fit \(a_0\) on four groups and apply the deep law to
+the fifth, so that no galaxy is tested with a constant that it helped to fit. The fitted values lie between \(7.8\) and
+\(8.5\times10^{-11}\mss\). Over the \(960\) radii the root-mean-square miss in acceleration is \(0.151\) in the decimal
+logarithm, a factor of \(1.41\), or \(1.19\) in speed. With the radii of larger speed errors included it is \(0.193\), a
+factor of \(1.56\). Luminous matter
 alone misses by a factor of \(4.9\). Luminous matter with a fitted multiplier misses by \(1.50\). The empirical curve of
 McGaugh, Lelli and Schombert \cite{mls2016}, which also has one constant, does as well as the deep law, so the test supports
 the form of the law and says nothing about what carries the excess.
 
 A harder question is asked of single rings far out. With \(a_0\) fixed on \(74\) galaxies at
-\(7.60\times10^{-11}\mss\) (\(95\%\) range \(6.19\) to \(9.22\)), the law is applied to \(151\) outer rings of \(41\) others. The
-outermost ring of NGC~24 turns at \(110.0\pm2.8\kms\). The law allows at most \(92.3\kms\), even if the distance and the
-inclination of the galaxy are each shifted by twice their quoted error and the mass of its stars by a fifth, all in the
-favourable direction.
+\(7.60\times10^{-11}\mss\) (\(95\%\) range \(6.19\) to \(9.22\)), the law is applied to \(151\) outer rings of \(41\) others.
+A miss of more than \(3.6\) quoted errors somewhere among \(151\) rings has a chance of five percent. With the catalogue's
+values as they stand, \(43\) rings in \(17\) galaxies miss by more. Let the distance and the inclination of each galaxy
+shift by up to twice their quoted error and the mass of its stars by a fifth. Then one choice per galaxy brings \(150\) rings
+within this limit. The one left is the outermost ring of NGC~24. It turns at \(110.0\pm2.8\kms\), and the law allows at most
+\(94.5\kms\). With another published distance and inclination, shifted in the same way, this ring comes within the limit
+too. The outer rings therefore strain the law and do not exclude it.
+
+\paragraph{One constant within each galaxy.} A weaker demand gives every galaxy its own \(a_0\) and asks only that one
+value serve all of its deep rings. Of the \(3{,}391\) rings of the catalogue, \(1{,}240\) pass the cuts, and \(115\) galaxies
+have at least two of them. Within one quoted error a single constant serves every deep ring of \(42\) of these galaxies,
+within three errors \(86\) and within five \(105\). Ten galaxies admit no common constant even at five errors. In
+UGC~5764 the rings at \(1.45\) and \(2.90\) kpc turn at \(48.35\pm0.44\) and \(54.55\pm0.71\kms\); at five errors the first
+asks for \(a_0>3.55\times10^{-10}\mss\) and the second for \(a_0<1.89\times10^{-10}\mss\). Freeing the mass of the stars as
+well, \(v^2=Ab+B\sqrt{rb}\) with \(b\) the luminous squared speed and \(A,B\ge0\), leaves a pair of rings that no
+choice serves in \(55\), \(18\) and \(8\) of the galaxies at one, three and five errors. The proof for one pair is short. If
+the second ring has both the smaller \(v^2/b=A+B\sqrt{r/b}\) and the smaller \(v^4/(rb)=(A\sqrt{b/r}+B)^2\), the first
+inequality needs \(B>0\) and a smaller \(r/b\), the second \(A>0\) and a larger \(r/b\).
 
 \paragraph{Speed and mass.} Equation \eqref{eq:btfr} says that the luminous mass grows as the fourth power of the flat
 speed. For \(123\) galaxies a fit gives the power \(3.75\pm0.09\). With the power set to four the constant is
-\(1.55\times10^{-10}\mss\), twice the value from the accelerations. Part of the difference is expected, since a
-measured speed at finite radius contains the luminous pull and \(v_\infty\) does not.
+\(1.55\times10^{-10}\mss\), twice the value from the accelerations. Part of the difference is expected. At a finite
+radius the measured speed contains the luminous pull, and ten percent too much speed is nearly fifty percent too much
+\(a_0\). Subtracting it, \(v_A^2=v^2-v_b^2\) at the outermost deep ring gives \(a_0=v_A^4/(GM)\). On the \(97\) galaxies where
+both readings exist this gives \(7.7\times10^{-11}\mss\) and the accelerations \(8.5\times10^{-11}\mss\). The logarithm of their
+ratio is \(-0.045\), with \(95\%\) range \(-0.117\) to \(+0.026\), so the two readings agree.
+
+\paragraph{The square root.} Equation \eqref{eq:deep} fixes the power \(\tfrac12\) with which the extra acceleration grows
+with \(g_b\). With the power left free, the \(960\) radii give \(0.46\), with \(95\%\) range \(0.35\) to \(0.60\) when galaxies
+are resampled. A looser cut, \(g_b<3.6\times10^{-11}\mss\) with \(1{,}519\) radii in \(141\) galaxies, gives \(0.45\)
+(\(0.38\) to \(0.53\)), and a tighter one, \(3.6\times10^{-12}\mss\) with \(203\) radii in \(40\) galaxies, gives \(0.24\)
+(\(-0.08\) to \(0.56\)). With the power fixed, the three cuts give \(a_0=8.4\), \(8.8\) and \(9.2\times10^{-11}\mss\). The
+square root lies in every range, and the deepest radii are too few to test it sharply.
+
+\paragraph{Layers.} Proposition~\ref{prop:cuts} counts the extra mass in layers, and a finite spacing \(s\) leaves steps of at
+most one layer in the enclosed extra mass. Fitting \(s\) with one unknown phase per galaxy on \(1{,}240\) deep rings of \(121\)
+galaxies, all five training folds choose \(s=0.5\) kpc, and the held-out galaxies gain \(0.470\) nats each over the smooth
+law (\(0.092\) to \(0.895\)). A smooth law with extra scatter at small radii brings the gain to \(0.052\) (\(-0.481\) to
+\(0.735\)). These data do not tell layers from scatter, and the shear of a lens, a linear average over phases, is the same
+for every spacing.
 
 \paragraph{Slow dwarfs.} Six faint dwarf galaxies, whose visible matter is mostly gas, rotate at \(19\) to \(37\kms\)
-\cite{mancera2019}. The law with the fixed constant predicts \(58\) to \(69\kms\). The median excess is a factor of \(2.27\).
+\cite{mancera2019}. The law with the fixed constant gives \(58\) to \(69\kms\). The median excess is a factor of \(2.27\).
 To match, the constant would have to be between nine and \(126\) times smaller. Shifting the
 inputs of every galaxy by twice their quoted errors in the favourable direction closes the gap for none of the six. The best measured of the six, AGC~114905, has a resolved curve
 \cite{mancera2024}: at \(9.95\) kpc it turns at \(26.9\pm1.8\kms\), where the law says \(62.9\kms\).
@@ -691,13 +961,110 @@ it contributes \(\pi A/R\) to \(\Delta\Sigma\), with \(4\pi A=\sqrt{Ma_0/G}\). T
 \end{proof}
 
 We use part (a) with \(a_0=8.75\times10^{-11}\mss\), fitted on rotation curves alone, and the measured shear around isolated
-galaxies from the Kilo-Degree Survey \cite{brouwer2021}. On seven bins the sum of squared misses in units of the errors,
-\(\chi^2\), falls from \(740\) for luminous matter alone to \(71\) with the law, and for a second lens sample from \(58\) to
-\(17\). A perfect law would give about seven. The misfit has a direction. Six of the seven points of the first sample lie above
+galaxies from the Kilo-Degree Survey (KiDS) \cite{brouwer2021}. On seven bins the sum of squared misses in units of the errors,
+\(\chi^2\), falls from \(740\) for luminous matter alone to \(71\) with the law, and for the lenses of the Galaxy And Mass Assembly (GAMA) survey from
+\(58\) to \(17\). A correct law would give about seven and exceed \(14.1\) in five percent of cases. It fails for both. The misfit has a direction. Six of the seven points of the first sample lie above
 the curve. Around these galaxies light is bent more than the rotation constant allows.
+Fitting the amplitude of the law's term together with a free compact term asks for \(1.73\pm0.12\) times the term
+fixed by the rotation curves, which by part (a) means about three times the constant. The stacks leave room, though. The
+survey quotes errors of \(0.2\) in the decimal logarithm of the lens masses, and each bin averages over a range of
+accelerations. Raising all lens masses by \(0.135\) and letting each bin weight its range freely lowers \(\chi^2\) on the
+six isolated bins of the first sample from \(40.7\) to \(4.9\). The shape speaks against the law all the same. By part (a)
+\(\Delta\Sigma/\sqrt{g_b}\) can only grow with \(g_b\) when every bin samples its range alike, and across the six bins of
+the first sample it falls, by \(2.44\) errors.
 
 Part (b) asks less of the law. It tests whether one source with a \(1/r^2\) density serves orbits and light, with no
 constant and no knowledge of the inner mass. It needs rotation and shear of the same galaxies at the same radii.
+
+Two further results ask how much shear any spherical source can give, whatever its law. The first cuts the deep profile off
+at a radius \(R_t\). The second lets one profile, scaled to the luminous mass, serve a dwarf and the lenses together.
+
+\begin{proposition}[Ceilings on the shear of a spherical source]
+\label{prop:ceiling}
+Let light respond to the same potential as orbits.
+\begin{enumerate}[label=(\alph*),leftmargin=2em,itemsep=2pt]
+\item The density \(A/r^2\) cut off at \(R_t\) has \(\Delta\Sigma(R)=F(R/R_t)\,\pi A/R\) with
+\[
+ F(y)=\tfrac2\pi\arccos y+\tfrac4\pi\,\frac{y}{1+\sqrt{1-y^2}}\ (y\le1),\qquad F(y)=\frac4{\pi y}\ (y\ge1).
+\]
+\(F\) rises from \(1\) to \(4/\pi\) at the edge and falls beyond it. A positive mixture of cut-off profiles of unit total
+weight has the same ceiling \(4/\pi\). \tagProved
+\item Every spherical density \(\rho\ge0\) obeys \(\Delta\Sigma(R)\le M(<R)/(\pi R^2)\), with \(M(<R)\) the mass inside the
+sphere of radius \(R\). If \(M_A(R)=M_bf(R/\sqrt{GM_b})\) in every galaxy with one \(f\) that is nondecreasing and has
+\(f(x)/x\) nonincreasing, and a galaxy at \(x_d\) has \(f(x_d)\le f_d\), then \(f(x)\le f_d\max(1,x/x_d)\) for every
+\(x\). \tagLean
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) For \(y\le1\) the line of sight at \(R\) meets the density over \(|z|<\sqrt{R_t^2-R^2}\), so
+\(\Sigma(R)=(2A/R)\arccos y\). Integrating, the cylinder of radius \(R\) holds
+\(4\pi AR_t\,[y\arccos y+1-\sqrt{1-y^2}]\), and dividing by \(\pi R^2\) and subtracting \(\Sigma\) gives \(F\), using
+\((1-\sqrt{1-y^2})/y=y/(1+\sqrt{1-y^2})\). For \(y\ge1\) the cylinder holds the whole mass \(4\pi AR_t\) and \(\Sigma=0\). With
+\(s=\sqrt{1-y^2}\), \(F'(y)=2(1-s)^2/(\pi sy^2)\ge0\) on \((0,1)\), \(F(0)=1\), \(F(1)=4/\pi\), and \(4/(\pi y)\) falls. A
+mixture is an average of values at most \(4/\pi\). (b) A thin shell of mass \(dM\) at radius \(r<R\) adds \(dM\) to
+\(\pi R^2\Delta\Sigma\). At \(r>R\), with \(z=\sqrt{1-R^2/r^2}\), it puts \(dM(1-z)\) inside the cylinder and the surface
+density \(dM/(2\pi r^2z)\) at \(R\), so it adds \(dM[(1-z)-(1-z^2)/(2z)]=-dM(1-z)^2/(2z)\le0\). For the bound on \(f\): below
+\(x_d\) use that \(f\) is nondecreasing, above it that \(f/x\) is nonincreasing.
+\end{proof}
+
+\begin{intuition}
+Shear compares the mass inside a circle on the sky with the mass on its rim. A shell of matter farther out puts a little mass
+inside the circle and relatively more on its rim, so it can only lower the reading. The most a sphere can show is everything inside it
+spread over the disk. A dwarf that turns slowly caps how much a common profile may hold, and the lenses ask for more.
+\end{intuition}
+
+The deep law has \(f(x)=x\sqrt{a_0}\) and lies in the family of (b), and so does any profile that tapers more slowly. For
+part (a) take the six isolated bins of each stack with \(a_0=8.75\times10^{-11}\mss\). Even the most favourable common
+distribution of edges leaves the measured shear \(4.00\) and \(2.78\) errors above the ceiling for the bright lenses of KiDS
+and for GAMA, and \(0.98\) and \(2.09\) errors when each bin may weight its range freely \cite{brouwer2021}. For part (b) assign
+the whole squared speed of the outer ring of AGC~114905, \(26.94\pm1.83\kms\) at \(9.95\) kpc with
+\((1.47\pm0.14)\times10^9\) solar masses \cite{mancera2024}, to the excess, and treat the lens galaxies as compact. The
+ceilings, in solar masses per square parsec, are far below the shear:
+
+\begin{center}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Lenses & Measured \(\Delta\Sigma\) & Ceiling, central inputs & Ceiling, generous inputs\\
+\midrule
+KiDS, bright & \(17.30\pm0.69\) & \(5.04\) & \(11.36\)\\
+GAMA & \(22.73\pm2.99\) & \(4.97\) & \(11.18\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent The generous inputs move the mass, distance and speed of the dwarf by two quoted errors, its inclination from
+\(31^\circ\) to \(27^\circ\), and each lens mass by \(0.2\) in the decimal logarithm. One profile scaled to the luminous mass
+cannot serve this dwarf and these lenses. A source whose amount depends on more than the luminous mass is not touched.
+
+Light and orbits read different masses when the source has pressure, and Theorem~\ref{thm:omitted} gives a full tensor
+\(J\) whose pressure nothing sets to zero. Let \(M_o=rv^2/G\) be the mass that circular orbits read and \(M_w\) the mass that
+bends light, and let \(\overline\Sigma_o\), \(\overline\Sigma_w\) be the mean surface densities inside \(R\) that the two give.
+
+\begin{proposition}[Orbits and light measure the pressure]
+\label{prop:pressure}
+In a static spherical source to leading order, with \(M_o=m+4\pi r^3p_r/c^2\) and \(M_w=(m+M_o)/2\) for the mass function
+\(m\) and the radial pressure \(p_r\) \cite{pressureOptics},
+\[
+ P(R)\equiv\int_{-\infty}^{\infty}p_r\bigl(\sqrt{R^2+z^2}\bigr)\,dz=c^2\bigl[\overline\Sigma_o(R)-\overline\Sigma_w(R)\bigr],
+\]
+and \(P(R_1)-P(R_2)=2c^2\int_{R_1}^{R_2}(\Delta\Sigma_o-\Delta\Sigma_w)\,dR/R\). \tagProved
+\end{proposition}
+\begin{proof}
+\(M_o-M_w=2\pi r^3p_r/c^2\), so the two densities differ by \((r^3p_r)'/(2r^2c^2)=\nabla\cdot(\mathbf x\,p_r)/(2c^2)\),
+since \(\nabla\cdot(\mathbf x\,p_r)=3p_r+rp_r'\). By Gauss's theorem on the infinite cylinder of radius \(R\), where
+\(\mathbf x\cdot\mathbf n=R\) on the side, the cylinder masses differ by \(\tfrac1{2c^2}\,R\cdot2\pi R\int p_r\,dz=\pi R^2P/c^2\).
+Divide by \(\pi R^2\). The contrast follows from \(d\overline\Sigma/dR=-2\Delta\Sigma/R\).
+\end{proof}
+
+\begin{intuition}
+A ball of gas held together by its own pull presses outwards. Light crossing it feels the mass and the pressure in one way,
+a body orbiting through it in another, so the two weigh the same ball differently. Their difference is the pressure. Faber
+and Visser found the relation for one radius; adding it along each line of sight turns it into a reading of lensing surveys.
+\end{intuition}
+
+Light bent more than orbits explain, as around the bright lenses, then reads as a negative column of radial pressure. The
+contrast drops a uniform sheet of mass. Applying it needs orbits and shear of the same galaxies at the same radii.
 
 \paragraph{A collision.} In the Bullet Cluster two clusters have passed through each other, and most of their visible
 matter, the hot gas, has been held back. Suppose that the extra mass consisted of two spherical clouds centred on the gas,
@@ -708,10 +1075,172 @@ the shared record has to be carried through the collision together with its hist
 nothing about that.
 
 \paragraph{What the comparison says.} In spirals the extra gravity has the form of the deep law over a decade of
-acceleration. Around slow dwarfs there is less of it, and far outside isolated galaxies there is more. Since \(a_0\) is one
-number for all, at least one of the rules R1 and R2 fails as a universal statement, if the catalogued distances,
-inclinations and masses are right. How much entropy a galaxy's list omits depends on more than its
-luminous mass.
+acceleration. Around slow dwarfs there is less of it, and far outside isolated galaxies there is more. If the catalogued
+distances, inclinations and masses are right, at least one of the rules R1 and R2 is not universal. How much entropy
+a galaxy's list omits then depends on more than its luminous mass.
+
+\section{The same source on the scale of the Universe}
+\label{sec:cosmos}
+
+\begin{intuition}
+Pour a fixed amount of ink into a balloon and blow it up. The ink thins as the balloon grows, by the cube of its size, and
+not by a hair more or less. The microwave sky checks that dark matter thins in just this way. The distances between
+galaxies and the ages of their stars then tell how much ink there must be: more than the ordinary matter can supply.
+The thinning test is the one Thomas, Kopp and Skordis made for dark matter of any kind.
+\end{intuition}
+
+The source of Theorem~\ref{thm:omitted} is a density like any other, and the expansion of the Universe reads densities.
+Suppose the omitted entropy in a region that moves with the expansion stays constant \tagOpen.
+
+\begin{theorem}[A conserved source thins as matter does]
+\label{thm:cold}
+If a comoving region of volume proportional to \(a^3\) holds a fixed amount of source, its density \(\bar\rho\) obeys
+\(\bar\rho\,a^3=\mathrm{const}\). A homogeneous component with constant ratio \(w\) of pressure to density thins as
+\(a^{-n}\) with \(n=3(1+w)\), so the conserved source has \(w=0\). \tagLean
+\end{theorem}
+\begin{proof}
+Density is amount divided by volume. For the second claim the continuity equation
+\(d\bar\rho/d\ln a=-3(1+w)\bar\rho\) integrates to \(\bar\rho\propto a^{-3(1+w)}\).
+\end{proof}
+
+Thomas, Kopp and Skordis left the equation of state of the dark component free in a flat cosmology and fitted the Planck
+spectra together with the acoustic scale of galaxy surveys \cite{thomasGDM}. Their \(99.7\%\) interval
+\(-0.000896<w<0.00238\) means \(2.997312<n<3.007140\). When the scale factor doubles, the density falls to between
+\(0.12438\) and \(0.12523\) of its value, against \(1/8\) for a conserved source. Cold particles thin the same way, so this
+test does not tell the carriers apart. Letting \(w\) take eight separate values over the history, Ili\'c, Kopp, Skordis and
+Thomas improve twice the logarithm of the best likelihood over \(w=0\) by \(11.09\) with the Planck spectra and by \(8.70\) with
+lensing and the acoustic scale added, and with sound speed and viscosity also free by \(10.56\) and \(8.25\)
+\cite{ilic2021}. Eight added parameters buy about eight to eleven, which shows no preference for a changing dilution. One bin,
+\(3161\lesssim z\lesssim9999\), has \(w\) between \(0.0005\) and \(0.0162\) at \(95\%\) with the acoustic scale and between
+\(-0.0003\) and \(0.0157\) without \cite{kopp2018}; a verdict on the whole history needs the joint distribution.
+
+The interval says how the source thins. When it is there is a separate reading. With the history free, the dark density at the time when
+matter and radiation are equally dense, scaled by \(a^3\), is measured as \(0.1193^{+0.0036}_{-0.0035}\) in units of the critical
+density times \(h^2\) \cite{kopp2018}. With the measured matter density \(\omega_m=0.143\), matter and radiation are equally
+dense at a redshift of about \(3400\). With the baryons alone this would happen at about \(530\),
+and the acoustic peaks of the microwave sky would come out different. If the source of Theorem~\ref{thm:omitted} first
+appeared in settled galaxies, it would miss this early contribution. The account needs overlaps that gravitate well before
+the microwave sky was emitted \tagOpen. Nor does the background alone fix how structure grows.
+
+\begin{proposition}[One background, two growths]
+\label{prop:compensated}
+Take a mode well inside the horizon in a flat matter-dominated universe, a baryon fraction \(0<b<1\), and contrasts
+\(\delta_b\), \(\delta_A\) of baryons and source, with primes for derivatives in \(\ln a\), obeying
+\(\delta_i''+\tfrac12\delta_i'=\tfrac32[b\delta_b+(1-b)\delta_A]\). Start at \(a=1\) with \(\delta_b=\epsilon\) and no
+velocities. If \(\delta_A=\epsilon\), both contrasts grow as \(\epsilon(3a/5+2a^{-3/2}/5)\). If \(\delta_A=-b\epsilon/(1-b)\),
+both stay constant. At \(a=4\) the baryons have \(49\epsilon/20\) in the first case and \(\epsilon\) in the second.
+\tagProved
+\end{proposition}
+\begin{proof}
+For \(\delta=\epsilon(3a/5+2a^{-3/2}/5)\), \(\delta'=\epsilon(3a/5-3a^{-3/2}/5)\) and
+\(\delta''=\epsilon(3a/5+9a^{-3/2}/10)\), so \(\delta''+\tfrac12\delta'=\tfrac32\delta\), with \(\delta(1)=\epsilon\) and
+\(\delta'(1)=0\). In the second case the right-hand side vanishes and the solution with zero initial velocity is constant.
+\end{proof}
+
+\begin{intuition}
+Mix sand and water in a tray so that wherever the sand is piled high the water is shallow, and every patch weighs the same.
+The tray has no heavy spots, so nothing slides together, although the sand alone is lumpy. One mean density can hide lumps of
+two parts that cancel. This is the compensated mode that Grin, Dor\'e and Kamionkowski studied in the microwave sky.
+\end{intuition}
+
+The second case is the compensated mode \cite{grinCompensated}. Both have the same homogeneous density and the same
+coupling. Which mode the records of the early overlaps select is a further physical claim. What the background does
+fix is an amount.
+
+\begin{proposition}[The expansion asks for a least amount of source]
+\label{prop:budget}
+Let the expansion obey \(H^2/(100\kms\,\mathrm{Mpc^{-1}})^2=\omega_m(1+z)^3+\omega_r(1+z)^4+\omega_k(1+z)^2+\omega_\Lambda\)
+with \(\omega_m,\omega_\Lambda\ge0\), \(\omega_r\le5\times10^{-5}\) and \(\omega_m=(1+f)\omega_b+\omega_\nu\), where
+\(\omega_b\le0.02383\), \(\omega_\nu\le0.003\) and \(f\) is the source per unit of baryon mass. Let the acoustic ruler be
+free.
+\begin{enumerate}[label=(\alph*),leftmargin=2em,itemsep=2pt]
+\item The six radial acoustic distances of the Dark Energy Spectroscopic Instrument (DESI) \cite{desidr2} and the three expansion rates from galaxy ages
+\cite{loubser2025}, each within \(2.774\) errors, need \(f\ge1.278\) in a flat universe and \(f\ge0.188\) at free curvature.
+With \(f\le1\) they need \(\omega_k\ge0.0314\). With the vacuum density \(\omega_\Lambda=0.305449\) of the level-202 screen
+\cite{ophVacuum} the floors are \(2.174\) flat and \(1.782\) at free curvature. \tagProved
+\item All thirteen DESI distances within \(Q\le25\) and the three rates within \(2.65\) errors admit no \(f\le1\), at any
+curvature and any ruler. \tagLean
+\end{enumerate}
+The two regions hold the truth with probability at least \(95.0\%\) and \(95.26\%\), whatever the correlations between the
+surveys.
+\end{proposition}
+\begin{proof}
+(a) A radial distance gives \(c/(Hr_d)\) between two bounds, and with \(t=(c/r_d)^2\) this is a pair of inequalities linear
+in \((\omega_m,\omega_r,\omega_k,\omega_\Lambda,t)\). A rate gives \(H^2\) between two bounds. The least \(\omega_m\) is therefore
+a linear programme. Its dual multipliers combine three bands with the caps on radiation and curvature into
+\(\omega_m\ge0.05729\) in the flat case, and the
+minimizing model attains it; \(f=(0.05729-0.003)/0.02383-1=1.278\). The other floors follow the same way. (b) For \(f\le1\) a
+rational combination of the bands forces \(\Omega_k=\omega_k/h^2>0.000374\). The remaining domain is split into \(128\) cells. In \(25\)
+of them a band fails. In each of the other \(103\) an integer contrast \(w\) of the thirteen distances is at most zero on
+every model of the cell at every positive ruler, while the data give \(w\cdot y>5\sqrt{w^\top Cw}\). If
+\(\mathrm{scale}\cdot\mathrm{shape}=w\cdot y+\sum_iw_ie_i\) with whitened residuals \(\sum e_i^2\le25\), Cauchy and
+Schwarz give \(|\sum w_ie_i|<w\cdot y\), so the left side would be positive and nonpositive at once. The coverages follow
+from the union bound over two-sided Gaussian tails and the chi-square tail of thirteen degrees of freedom.
+\end{proof}
+
+The full distance vector decides part (b). A model with \(f=0.331\) passes the six radial distances with \(Q=23.5\) and
+fails all thirteen with \(Q=551.7\). A model with \(f=5.549\) has \(Q=10.8\) on all thirteen and passes the three rates. The
+amount the source must supply therefore lies above the baryon mass, at about five and a half times it in the passing
+model. The argument here does not derive that amount from the records.
+
+\section{Relation to established work}
+\label{sec:mond}
+
+\begin{intuition}
+Two maps of one coast can agree on every bay and disagree on why the coast lies where it does. The deep law of this paper
+and Milgrom's law draw the same coast for the outskirts of galaxies. Behind it there stands here a source of gravity that a
+list leaves out, and there a change in the law of motion. The two part company where light passes, where clusters collide
+and before there were galaxies.
+\end{intuition}
+
+\paragraph{Modified dynamics.} Milgrom proposed in 1983 that below an acceleration \(a_0\) near \(10^{-10}\mss\) a body
+around a mass \(M\) accelerates by \(\sqrt{g_Na_0}\), where Newton gives \(g_N=GM/r^2\) \cite{milgrom1983}. This gives flat
+rotation curves with \(v^4=GMa_0\), the baryonic Tully--Fisher relation, whose scatter in the SPARC galaxies is small
+\cite{lelli2016btfr}. He later derived the deep limit from the invariance of its equations under a common scaling of space
+and time \cite{milgrom2009}. Corollary~\ref{cor:orbits} has the same deep limit, the same flat curves and the same
+\(v^4=GMa_0\), and rule R1 is this scale invariance stated for the extra mass. This paper adds the second rule, independent
+contributions in quadrature, so the two rules force the law with one constant (Theorem~\ref{thm:deep}) and \(a_0=Gn^2c\)
+(Proposition~\ref{prop:cuts}). The law of motion and Newton's constant stay as they are; the extra pull is a source in
+Einstein's equation. Milgrom's law passes from one regime to the other through a chosen function. Here the rules hold far
+out only, and dense records screen the source near compact bodies (Proposition~\ref{prop:screen}). In modified dynamics the
+field of the Galaxy deforms the field of the Sun into a quadrupole that Cassini's tracking constrains \cite{park2026}; an even
+ambient source has none (Proposition~\ref{prop:isotropic}).
+
+\paragraph{The radial acceleration relation.} McGaugh, Lelli and Schombert found that \(2{,}693\) points in \(153\) galaxies of
+the SPARC catalogue \cite{sparc2016} follow one relation between the observed and the luminous acceleration \cite{mls2016}.
+Lelli, McGaugh, Schombert and Pawlowski extended it to early-type galaxies and dwarf spheroidals, with an observed scatter
+below \(0.13\) in the decimal logarithm that comes largely from the errors of measurement \cite{lelli2017}. Their curve
+\(g=g_b/(1-e^{-\sqrt{g_b/a_0}})\) tends to \(\sqrt{g_ba_0}+g_b/2\) at small \(g_b\), and Corollary~\ref{cor:orbits} gives
+\(\sqrt{g_ba_0}+g_b\). The leading terms agree. The second terms differ, which is why the deep law takes a smaller constant
+on the same catalogue, \(0.84\) to \(0.92\times10^{-10}\mss\) against \(1.16\times10^{-10}\mss\) for their curve.
+Li, Lelli, McGaugh and Schombert fitted the relation galaxy by galaxy with distance, inclination and stellar mass free within
+their errors \cite{li2018}. The test of Section~\ref{sec:galaxies} holds these at the catalogue values and finds ten
+galaxies with no common constant. The diffuse dwarfs of Mancera Pi\~na and collaborators lie off the baryonic Tully--Fisher
+relation \cite{mancera2019,mancera2024}, so they challenge every law with \(v^4=GMa_0\), this one included.
+
+\paragraph{Entropy and gravity.} Jacobson derived Einstein's equation from the proportionality of entropy and area with the
+relation between heat and entropy at local horizons \cite{jacobson1995}, and later from the maximal entanglement entropy of
+small balls at fixed volume \cite{jacobson2016}. Theorem~\ref{thm:einstein} is the second argument run on the records that
+observers keep of one ball. The full surface is his condition of maximal entropy, and it is the holographic bound of
+'t~Hooft and Susskind \cite{tHooft1993,Susskind1995}, in the covariant form of Bousso \cite{Bousso1999}, at saturation on
+small balls; OPH reads it on the records of the law (Section~\ref{sec:premises}). In Jacobson's argument all
+entropy is heat carried by matter. Theorem~\ref{thm:omitted} keeps the list of matter and shows that an entropy which the list omits enters
+the same equation at the same strength. Verlinde also starts from entropy \cite{verlinde2016}. In his account matter displaces
+an entropy of de Sitter space that grows with volume, the elastic response of that medium acts as an extra force, and the
+scale is the Hubble acceleration \(a_0=cH_0\). This paper shares the idea that the excess gravity of galaxies is an effect of
+entropy. Its source is a positive term in Einstein's equation, read from shared records, no volume law of the vacuum enters,
+and \(a_0\) is fitted.
+
+\paragraph{Light and collisions.} Brouwer and collaborators analysed the shear of isolated lenses in KiDS-1000
+and GAMA \cite{brouwer2021} and found that early-type and late-type lenses differ by at least six standard deviations at
+fixed stellar mass. A split by type tests a source whose amount depends on the history of a galaxy, which one law with one
+constant cannot have. Clowe and collaborators found the lensing mass of the Bullet Cluster offset from the hot gas at eight
+standard deviations \cite{clowe2006}. Faber and Visser showed that rotation and lensing of one halo measure its pressure
+\cite{pressureOptics}. The cosmological tests and data are credited in Section~\ref{sec:cosmos}.
+
+\paragraph{What this paper adds.} The gap between a list by regions and the whole record is a source of gravity at the ordinary
+strength (Lemma~\ref{lem:list}, Theorem~\ref{thm:omitted}), a named observer of the law reads such a gap
+(Section~\ref{sec:matched}), and two rules force the deep law (Theorem~\ref{thm:deep}). No additional particle is proposed.
 
 \section{What is shown}
 \label{sec:conclusion}
@@ -721,62 +1250,120 @@ The books of the rooms were never wrong. They were added as if rooms had nothing
 once. So the missing matter of galaxies can be sought between the things we see, in how much they have written down together.
 \end{intuition}
 
-\emph{Proved.} Lists by regions leave the entropy of the whole open. Where the records of a ball fill its surface, the
-entropy that a list omits enters Einstein's equation as a stress at the ordinary strength. Two preparations with one list
-and different omitted stress have different geometries. Two rules about how the omitted part composes leave the deep galaxy
-law with one constant.
+\emph{Proved.} A list by regions leaves the entropy of the whole open, and where the records of a ball fill its surface
+the omitted entropy enters Einstein's equation at the ordinary strength. Two rules on how it composes leave the deep galaxy
+law with one constant. Dense records screen the source, an even ambient share leaves no quadrupole, a spherical source has
+two ceilings on its shear, orbits with light measure its pressure, and a conserved source thins as matter does.
 
-\emph{Seen.} Observers of such a source find no object where they look. They see clocks run slow, probes fall faster and
-light bend more than the list explains, all by amounts that belong to one density. In a finite experiment on the reciprocal seam law,
-observer D reads a difference between two sources with equal lists. In the sky the deep law with one fitted constant
-describes spiral galaxies, makes dwarfs rotate twice too fast and bends distant light too little.
+\emph{Seen.} On the reciprocal seam law observer D reads a difference between two sources with equal lists. In the sky
+the deep law with one fitted constant describes spirals and fails for slow dwarfs, distant light and ten single galaxies
+(Section~\ref{sec:argument}); the microwave sky asks for the source long before galaxies settled.
 
 \emph{The remaining link.} One area survey and one independent clock have to read the same events as the source counter,
 in ten frames. For galaxies the same counter has to return the amount and the spread of the omitted entropy. This would
-replace the two rules and the fit of \(a_0\) by readings of the process, and would have to tell a dwarf from a spiral.
+replace the two rules and the fit of \(a_0\) by readings of the process, and would have to tell a dwarf from a spiral. For
+the Universe it has to return the amount the expansion asks for, early enough.
 
-\section*{Where to check each step}
+\begingroup\renewcommand{\Needspace}[1]{\needspace{5\baselineskip}}
+\section*{Where to check each step}\endgroup
 
-\begin{center}
-\small
-\renewcommand{\arraystretch}{1.16}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.45\textwidth}>{\raggedright\arraybackslash\leavevmode}p{0.12\textwidth}>{\raggedright\arraybackslash}p{0.34\textwidth}@{}}
+{\small
+\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.37\textwidth}>{\raggedright\arraybackslash\leavevmode}p{0.11\textwidth}>{\raggedright\arraybackslash}p{0.47\textwidth}@{}}
 \toprule
 Step & Kind & Source\\
 \midrule
+\endhead
 Missing pull in NGC 1003 (Section~\ref{sec:account}) & data &
 \coderef{cosmology/rar_deep_regime/finite_halo/README.md}{orbits with free weights}, \cite{sparc2016}\\
+Outer shapes of 136 galaxies (Section~\ref{sec:account}) & data &
+\coderef{cosmology/rar_deep_regime/finite_halo/README.md}{outer rings}, \coderef{cosmology/rar_deep_regime/finite_halo/orbit_certificates.json}{certificates}\\
 Lists leave the entropy open (Lemma~\ref{lem:list}) & \tagProved & this paper\\
-Einstein's equation at a full surface (Theorem~\ref{thm:einstein}) & \tagLean &
+Full surface (Theorem~\ref{thm:einstein}) & \tagLean &
 \leanref{ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall}{small\_ball\_tensor\_bound}, \cite{ophSpacetime}\\
-Overlap stress (Theorem~\ref{thm:overlap}) & \tagLean &
+Overlap stress (Theorem~\ref{thm:overlap}) & \tagProved & this paper; its first bound in
 \leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{overlap\_response\_\allowbreak difference\_bound}\\
-The omitted entropy is the source (Theorem~\ref{thm:omitted}) & \tagLean &
+The omitted entropy (Theorem~\ref{thm:omitted}) & \tagLean &
 \leanref{ObserverPatchHolography/EinsteinBranch/SharedRecordGravity}{shared\_record\_\allowbreak tensor\_bound}\\
-Density, pull and clocks (Corollary~\ref{cor:probe}) & \tagProved, \tagLean &
+Where the omitted part sits (Section~\ref{sec:source}) & \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/FiniteCapGeneratorSplit}{split\_unique},
+\leanref{ObserverPatchHolography/EinsteinBranch/FiniteCapGeneratorSplit}{anomalousPart\_\allowbreak supported\_on\_collar}\\
+Density, pull and clocks (Corollary~\ref{cor:probe}) & \tagProved & this paper; also
+\leanref{ObserverPatchHolography/EinsteinBranch/SharedRecordGravity}{shared\_record\_\allowbreak scalar\_bound},
 \leanref{ObserverPatchHolography/EinsteinBranch/SharedRecordGravity}{decoder\_isotropic},
+\leanref{ObserverPatchHolography/EinsteinBranch/SharedRecordGravity}{uniform\_cold\_\allowbreak acceleration},
 \leanref{ObserverPatchHolography/EinsteinBranch/StaticMassFlux}{shell\_average}\\
+Dark and luminous alike (Proposition~\ref{thm:all-charge}) & \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{geometry\_responds\_\allowbreak to\_all\_charge},
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{luminousOnlyRelation\_\allowbreak iff\_darkStress\_eq\_zero},
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{inward\_\allowbreak acceleration\_of\_extra\_mass}\\
+The full surface on the law (Section~\ref{sec:premises}) & \tagLean, \tagRecorded &
+\leanref{ObserverPatchHolography/EinsteinBranch/StationarityReadout}{saturated\_ceiling\_\allowbreak on\_fixed\_volume\_path},
+\lawref{research/holography/common/settled/scopes/HELD.md}{full places},
+\lawref{research/holography/common/settled/relay/README.md}{forecast and survey}\\
+The vacuum clock (Section~\ref{sec:premises}) & \tagPrepared &
+\lawref{openwave/row_26/CLOCK.md}{clock law}, \lawref{openwave/row_26/Exterior.lean}{absence}\\
+The register and its first law (Section~\ref{sec:premises}) & \tagPrepared, \tagLean & \cite{ophSpacetime},
+\lawref{research/holography/common/settled/firstlaw/Register.lean}{passes and balance}\\
+Angles do not fix an area (Section~\ref{sec:premises}) & \tagProved & \cite{ophSpacetime},
+\lawref{research/holography/common/settled/returns/AREA.md}{three free rims}\\
+The fair gate (Proposition~\ref{prop:gate}) & \tagModel, \tagRecorded &
+\lawref{research/holography/common/loggate/Gate.lean}{fair}, \lawref{research/holography/common/loggate/README.md}{census}\\
 Two mixtures (Section~\ref{sec:matched}) & \tagPrepared &
 \lawref{research/holography/common/settled/journey/QUANTUM.md}{matched mixtures},
 \lawref{research/holography/common/settled/journey/held.json}{counts}\\
 The deep law (Theorem~\ref{thm:deep}, Corollary~\ref{cor:orbits}) & \tagLean &
-\leanref{ObserverPatchHolography/EinsteinBranch/DeepProfileClosure}{deepProfile\_\allowbreak characterization}\\
+\leanref{ObserverPatchHolography/EinsteinBranch/DeepProfileClosure}{deepProfile\_\allowbreak characterization}, for an extra mass
+that does not fall with \(M\);
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{deep\_radial\_\allowbreak acceleration},
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{baryonic\_tully\_fisher}\\
 Independent layers (Proposition~\ref{prop:cuts}) & \tagLean &
-\leanref{ObserverPatchHolography/EinsteinBranch/PerCutCollarComposition}{perCut\_a0\_dictionary}\\
+\leanref{ObserverPatchHolography/EinsteinBranch/PerCutCollarComposition}{perCut\_a0\_dictionary},
+\leanref{ObserverPatchHolography/EinsteinBranch/PerCutCollarComposition}{perCut\_\allowbreak nonidentifiability}\\
+Sufficient models of the rules (Section~\ref{sec:deep}) & \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/CollarPremiseDerivation}{composed\_deep\_law},
+\leanref{ObserverPatchHolography/EinsteinBranch/CollarPremiseDerivation}{correlated\_pair\_\allowbreak breaks\_variance\_additivity}\\
+The constant against the horizon (Section~\ref{sec:deep}) & data &
+\coderef{cosmology/rar_deep_regime/sparc_full_rar_calibration.py}{full calibration}, \cite{ophVacuum}\\
+Screening (Proposition~\ref{prop:screen}) & \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{anomalousStress\_abs\_le},
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{anomalousStress\_\allowbreak eq\_zero\_of\_recovered},
+\leanref{ObserverPatchHolography/EinsteinBranch/SparseRecordDefectWitness}{recordDefect\_isLeast},
+\leanref{ObserverPatchHolography/EinsteinBranch/CollarScaleSaturation}{envelopeBound\_lt\_iff},
+\leanref{ObserverPatchHolography/EinsteinBranch/CollarScaleSaturation}{recoveryEnvelope\_\allowbreak admits\_zero\_defect}\\
+No quadrupole (Proposition~\ref{prop:isotropic}) & \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{isotropic\_quadrupole\_\allowbreak projection\_zero},
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{localHaloTidal\_\allowbreak below\_cassini}\\
 Spirals and outer rings (Section~\ref{sec:galaxies}) & data &
 \coderef{cosmology/rar_deep_regime/held_galaxies.py}{held-out galaxies},
 \coderef{cosmology/rar_deep_regime/rar_deep_regime_diagnostic.py}{speed and mass}\\
+One constant within each galaxy (Section~\ref{sec:galaxies}) & data & \coderef{cosmology/rar_deep_regime/data/table2.dat}{rings}\\
+Speed against acceleration (Section~\ref{sec:galaxies}) & data &
+\coderef{cosmology/rar_deep_regime/matched_observable_diagnostic.py}{matched readings}\\
+Layers (Section~\ref{sec:galaxies}) & data & \coderef{cosmology/rar_deep_regime/cut_spacing/README.md}{spacing fit}\\
+The square root (Section~\ref{sec:galaxies}) & data &
+\coderef{cosmology/rar_deep_regime/receipts/sparc_deep_regime_diagnostic.json}{free power}\\
 Slow dwarfs (Section~\ref{sec:galaxies}) & data & \coderef{cosmology/rar_deep_regime/udg_transfer/README.md}{six dwarfs}\\
 Light (Section~\ref{sec:galaxies}, Proposition~\ref{prop:shear}) & data, \tagProved &
 \coderef{cosmology/rar_deep_regime/lensing_profile.py}{light bending}\\
-The collision (Section~\ref{sec:galaxies}) & data & \coderef{cosmology/rar_deep_regime/bullet_cluster.py}{Bullet Cluster}\\
+Shear ceilings (Proposition~\ref{prop:ceiling}) & data, \tagLean &
+\leanref{ObserverPatchHolography/EinsteinBranch/HaloStress}{exteriorShellContribution}, \leanref{ObserverPatchHolography/EinsteinBranch/HaloStress}{massTransfer},
+\coderef{cosmology/rar_deep_regime/finite_halo/README.md}{finite edges}\\
+Pressure (Proposition~\ref{prop:pressure}) & \tagProved & this paper, \cite{pressureOptics}\\
+The collision (Section~\ref{sec:galaxies}) & data, \tagLean & \coderef{cosmology/rar_deep_regime/bullet_cluster.py}{Bullet Cluster},
+\leanref{ObserverPatchHolography/EinsteinBranch/HaloStress}{twoCentrePeakProjection}\\
+Thinning (Theorem~\ref{thm:cold}) & \tagLean, data &
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{comovingDensity\_\allowbreak mul\_scale\_cubed}, \coderef{cosmology/cold_dilution/README.md}{dilution and
+binned histories}\\
+Least amount (Proposition~\ref{prop:budget}) & data, \tagLean &
+\coderef{cosmology/paid_trail_bao/astronomical_budget.py}{radial floors},
+\coderef{cosmology/curved_joint_budget/README.md}{curved certificate},
+\leanref{ObserverPatchHolography/EinsteinBranch/DarkSector}{free\_ruler\_\allowbreak contrast\_exclusion}\\
 \bottomrule
-\end{tabular}
-\end{center}
+\end{longtable}}
 
 \noindent The command \texttt{python3 -m model -{}-full} recomputes the results of the law from its archive
 \cite{ophExecutable}.
-
 {\small
 \begin{thebibliography}{99}\setlength{\itemsep}{0pt}
 \bibitem{ophConsensus}
@@ -834,6 +1421,82 @@ M.~Milgrom, \emph{The MOND limit from spacetime scale invariance}, Astrophysical
 \bibitem{verlinde2016}
 E.~Verlinde, \emph{Emergent gravity and the dark Universe}, SciPost Physics \textbf{2}, 016 (2017).
 \url{https://arxiv.org/abs/1611.02269}.
+
+\bibitem{ophVacuum}
+B.~M\"uller, \emph{The Cosmological Vacuum of a Fixed Screen}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}.
+
+\bibitem{park2026}
+R.~S.~Park et al., \emph{Improved constraints on modified Newtonian gravity from Cassini radio tracking data}, Physical
+Review D (2026). \url{https://arxiv.org/abs/2602.17884}.
+
+\bibitem{pressureOptics}
+T.~Faber and M.~Visser, \emph{Combining rotation curves and gravitational lensing: how to measure the equation of state of
+dark matter in the galactic halo}, Monthly Notices of the Royal Astronomical Society \textbf{372}, 136 (2006).
+\url{https://arxiv.org/abs/astro-ph/0512213}.
+
+\bibitem{thomasGDM}
+D.~B.~Thomas, M.~Kopp and C.~Skordis, \emph{Constraining dark matter properties with cosmic microwave background
+observations}, Astrophysical Journal \textbf{830}, 155 (2016). \url{https://arxiv.org/abs/1601.05097}.
+
+\bibitem{grinCompensated}
+D.~Grin, O.~Dor\'e and M.~Kamionkowski, \emph{Compensated isocurvature perturbations and the cosmic microwave background},
+Physical Review D \textbf{84}, 123003 (2011). \url{https://arxiv.org/abs/1107.5047}.
+
+\bibitem{desidr2}
+DESI Collaboration, \emph{DESI DR2 results II: measurements of baryon acoustic oscillations and cosmological constraints},
+Physical Review D \textbf{112}, 083515 (2025). \url{https://arxiv.org/abs/2503.14738}.
+
+\bibitem{loubser2025}
+S.~I.~Loubser, \emph{Measuring the expansion history of the Universe with DESI cosmic chronometers}, 2025.
+\url{https://arxiv.org/abs/2511.02730}.
+
+\bibitem{milgrom1983}
+M.~Milgrom, \emph{A modification of the Newtonian dynamics as a possible alternative to the hidden mass hypothesis},
+Astrophysical Journal \textbf{270}, 365 (1983). \url{https://doi.org/10.1086/161130}.
+
+\bibitem{lelli2016btfr}
+F.~Lelli, S.~S.~McGaugh and J.~M.~Schombert, \emph{The small scatter of the baryonic Tully--Fisher relation},
+Astrophysical Journal Letters \textbf{816}, L14 (2016). \url{https://doi.org/10.3847/2041-8205/816/1/L14}.
+
+\bibitem{lelli2017}
+F.~Lelli, S.~S.~McGaugh, J.~M.~Schombert and M.~S.~Pawlowski, \emph{One law to rule them all: the radial acceleration
+relation of galaxies}, Astrophysical Journal \textbf{836}, 152 (2017). \url{https://doi.org/10.3847/1538-4357/836/2/152}.
+
+\bibitem{li2018}
+P.~Li, F.~Lelli, S.~McGaugh and J.~Schombert, \emph{Fitting the radial acceleration relation to individual SPARC galaxies},
+Astronomy \& Astrophysics \textbf{615}, A3 (2018). \url{https://doi.org/10.1051/0004-6361/201732547}.
+
+\bibitem{jacobson1995}
+T.~Jacobson, \emph{Thermodynamics of spacetime: the Einstein equation of state}, Physical Review Letters \textbf{75}, 1260
+(1995). \url{https://arxiv.org/abs/gr-qc/9504004}.
+
+\bibitem{jacobson2016}
+T.~Jacobson, \emph{Entanglement equilibrium and the Einstein equation}, Physical Review Letters \textbf{116}, 201101 (2016).
+\url{https://arxiv.org/abs/1505.04753}.
+
+\bibitem{hislopLongo}
+P.~D.~Hislop and R.~Longo, \emph{Modular structure of the local algebras associated with the free massless scalar field
+theory}, Communications in Mathematical Physics \textbf{84}, 71 (1982). \url{https://doi.org/10.1007/BF01208372}.
+
+\bibitem{kopp2018}
+M.~Kopp, C.~Skordis, D.~B.~Thomas and S.~Ili\'c, \emph{The dark matter equation of state through cosmic history}, Physical
+Review Letters \textbf{120}, 221102 (2018). \url{https://arxiv.org/abs/1802.09541}.
+
+\bibitem{ilic2021}
+S.~Ili\'c, M.~Kopp, C.~Skordis and D.~B.~Thomas, \emph{Dark matter properties through cosmic history}, Physical Review D
+\textbf{104}, 043520 (2021). \url{https://arxiv.org/abs/2004.09572}.
+
+\bibitem{tHooft1993}
+G.~'t~Hooft, \emph{Dimensional reduction in quantum gravity}, 1993. \url{https://arxiv.org/abs/gr-qc/9310026}.
+
+\bibitem{Susskind1995}
+L.~Susskind, \emph{The world as a hologram}, Journal of Mathematical Physics \textbf{36}, 6377 (1995).
+\url{https://doi.org/10.1063/1.531249}.
+
+\bibitem{Bousso1999}
+R.~Bousso, \emph{A covariant entropy conjecture}, Journal of High Energy Physics \textbf{1999}(07), 004 (1999).
+\url{https://doi.org/10.1088/1126-6708/1999/07/004}.
 
 \bibitem{desalas2021}
 P.~F.~de Salas and A.~Widmark, \emph{Dark matter local density determination},

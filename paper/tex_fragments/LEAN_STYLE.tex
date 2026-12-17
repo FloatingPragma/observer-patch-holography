@@ -23,6 +23,7 @@
 \newcommand{\tagPrepared}{\ophtag{ophnative}{prepared}}    % read on simulated continuations prepared from archived records
 \newcommand{\tagSupplied}{\ophtag{ophdeclared}{supplied}}  % a calibration, clock, detector or field put in by hand
 \newcommand{\tagOpen}{\ophtag{ophfail}{open}}              % the remaining link
+\newcommand{\tagConditional}[1][]{\ophtag{ophfail}{conditional\if\relax\detokenize{#1}\relax\else\ on #1\fi}} % needs a numbered condition of the paper: \tagConditional[C1]
 % Where a step can be checked. Used in the closing table, never in running text.
 \newcommand{\ophrepo}{https://github.com/FloatingPragma/observer-patch-holography/blob/main}
 \newcommand{\leanref}[2]{\href{\ophrepo/Lean/#1.lean}{\texttt{#2}}}   % {module path without .lean}{declaration}

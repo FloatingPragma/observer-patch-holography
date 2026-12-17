@@ -5,7 +5,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage[shortlabels]{enumitem}
-\usepackage{booktabs,array}
+\usepackage{booktabs,array,longtable}
 \usepackage{framed}
 \usepackage{graphicx}
 \usepackage{hyperref}
@@ -48,19 +48,21 @@ The Carrier Layer of Observer Patch Holography}
 \end{center}
 
 \begin{abstract}
-A sphere is tiled with cells. Each is a native observer, an icosahedral cell with
-twelve ports, the echosahedron. It does not think. It compares a small whole
-number with a neighbour and evens the two out by one fixed rule. Which rule? We
-ask that it touches only the two numbers, keeps their total, favours nobody and
-writes down what happened. Exactly one rule is left, among all operations that
-quantum mechanics allows. Every repair writes the charge it moves on the seam it
-crosses, so the readings around any region tell what it has gained. This balance
-leaves one value free for every ring of cells around a corner. We give these
-values a step, the simplest discrete electrodynamics. The
-step is declared: no record of the model has returned it. We prove that its
-signals advance at most one ring per step, and that on ever finer screens its
-modes, pulses and quantum ground state become those of a free wave in two space
-dimensions and one time.
+A sphere is tiled with cells, each a native observer: an icosahedral cell with
+twelve ports, the echosahedron. It evens out a small whole number with a
+neighbour. If the rule is local, keeps the total, favours nobody and writes down
+what happened, one rule is left among all quantum operations, and each of
+the four requests is needed. A unit that this fair repair cannot share out is
+never removed and moves with its whole charge. Each repair writes the charge it
+moves on its seam, so the seams around a region read the charge inside. With the
+simplest step, the values that this balance leaves free form a field whose modes,
+pulses and quantum ground state become those of a free wave in two space
+dimensions and one time on finer screens. Inside one cell, its sixty turns fix
+three slow directions and Coulomb's law. Two common events fix
+how two observers' clocks compare. Records only accumulate, so every clock, a
+count of records, runs one way. No record shows the order in which the cells
+worked, and long waves single out no velocity, so above the scale of a cell
+nothing marks a state of rest.
 \end{abstract}
 
 \section{The argument in one page}
@@ -79,15 +81,35 @@ In the story that Observer Patch Holography tells, this paper carries layer~1, t
 native observers: their cell, and why the one rule they execute is the only one
 that meets four plain requirements. For the claim that a patch is a history it
 supplies the field: the settled seams of a patch, read in two space dimensions and
-one time. A native observer has no choice, no goal and no experience. Fairness is a
+one time. It ends with how observers without a common clock compare their clocks.
+A native observer has no choice, no goal and no experience. Fairness is a
 property of its rule. Figure~\ref{fig:glance} shows the argument in four pictures.
+
+\paragraph{What becomes natural.} Several old puzzles come from one picture:
+space and time exist first, as a container, and the world has one state in it
+whether or not anyone records it. In that picture a law is a free choice laid on
+the stage; there ought to be a true state of rest that nobody can find; matter
+comes in separate lumps with charges in fixed units for no stated reason; and
+time has a direction although the laws of motion run equally well backwards. The
+picture is the natural view from where we stand, and the field theories built in
+it stay right as the descriptions that observers make. This paper starts one step
+earlier. The screen holds cells, loads, seams and records, and no positions and
+no times. With the records first, the puzzles do not arise. The rule is what four
+plain requirements leave (Theorem~\ref{thm:fair}). A unit that fairness cannot
+share out is never removed, it moves with its whole charge, and the neighbours
+read that charge on their seams (Propositions~\ref{prop:lasting}
+and~\ref{prop:gauss}). A clock is a count of records, records only accumulate, and
+the motions that write no record can run backwards
+(Proposition~\ref{prop:arrow}). No record shows the order in which the cells
+worked, so above the scale of one cell nothing marks a state of rest
+(Section~\ref{sec:noframe}).
 
 \begin{figure}[!ht]
 \centering
 \resizebox{\textwidth}{!}{\input{tex_fragments/figures/FIG_SCREEN_GLANCE.tex}}
 \caption{The argument in four pictures. Triangles are cells. The rule in (a) is
 the only one that meets four requirements, (b) and (c) follow from it on a
-sphere, and (d) needs one added piece, the step of the field.}
+sphere, and (d) is the step of the field of Section~\ref{sec:step}.}
 \label{fig:glance}
 \end{figure}
 
@@ -97,6 +119,9 @@ observer, which compares a load of \(0\), \(1\) or \(2\) with three neighbours
 (Section~\ref{sec:the-model}). \tagModel
 \item \textbf{One fair rule.} Locality, conservation, fairness and recording
 leave exactly one way to repair a seam (Theorem~\ref{thm:fair}). \tagProved
+\item \textbf{What repair cannot remove.} A single unit is never destroyed and
+moves only whole, with its label and its charge
+(Proposition~\ref{prop:lasting}). \tagProved
 \item \textbf{A written field.} Each repair writes the charge it moves on its
 seam. This keeps the balance of readings and charge at every cell, and only
 this amount does (Proposition~\ref{prop:gauss}). \tagProved
@@ -107,11 +132,21 @@ exactly twelve corners keep five cells (Proposition~\ref{prop:twelve}).
 given by one value per corner (Lemma~\ref{lem:circulation}). \tagProved
 \item \textbf{A step for the free values.} We add the simplest exchange between
 seam and corner values. \tagSupplied\ It is reversible, keeps every balance and
-an energy, and has a finite speed (Theorem~\ref{thm:step}). \tagProved
+an energy, and has a finite speed (Theorem~\ref{thm:step}). Among local
+brackets it keeps exactly one (Theorem~\ref{thm:bracket}). \tagProved
 \item \textbf{The fine screen is a drum.} Frequencies and pulses of the step
 converge to those of the wave equation on the surface of the icosahedron
 (Theorem~\ref{thm:refinement}), and the quantum ground state of the field
 converges to that of a free field (Corollary~\ref{cor:regular-gaussian}).
+\tagProved
+\item \textbf{Inside one cell.} The sixty turns of the cell sort its twelve ports
+into four kinds of pairs. This leaves three slow directions, no preferred
+direction below angular rank six, Coulomb's law and one local action
+(Section~\ref{sec:cell}). \tagProved
+\item \textbf{Clocks without a common clock.} Two common events fix how two
+observers' clocks compare, and a third tests it (Section~\ref{sec:sync}). Records
+only accumulate, so every clock runs one way (Proposition~\ref{prop:arrow}), and
+no record shows a schedule or a state of rest (Section~\ref{sec:noframe}).
 \tagProved
 \item \textbf{The link that remains.} Reading the step from the records of the
 repair law (Section~\ref{sec:end}). \tagOpen
@@ -123,12 +158,18 @@ repair law (Section~\ref{sec:end}). \tagOpen
 \label{sec:fair}
 
 \begin{intuition}
+Why should the cells follow this rule and not another? The question assumes that
+a law is a free choice, laid on the world from outside. Here the rule is what is
+left of a comparison between two neighbours once four plain demands are made.
 Two neighbours pool their coins for a moment. They may use only what lies in
 front of them, and no coin is lost. Evening out then leaves at most one odd coin,
 so the only question is who takes it. If neither the names of the two nor their
 past may decide, a coin toss has to. One way out is left: to leave the question
 open, with the odd coin on both sides at once, as a quantum coin could be. The
-requirement that the outcome is written down closes it.
+requirement that the outcome is written down closes it. Nothing is left to
+choose, and each demand does work: drop one and another rule gets through
+(Figure~\ref{fig:fair}). The law meets all four on every one of its \(49\) pairs
+of contents.
 \end{intuition}
 
 \paragraph{What a repair may be.} Two neighbouring cells hold loads
@@ -210,7 +251,9 @@ screen in one stroke. Without conservation, both ends could take the larger load
 Without fairness, the odd unit could stay with the cell that brought it, or
 nothing could be done at all. Without recording, the repair could prepare
 \((\ket{l,u}+\ket{u,l})/\sqrt2\), which is local, conserving and fair, and
-in which the place of the odd unit is no fact.
+in which the place of the odd unit is no fact. So the rule cannot be changed
+alone: any other action on the loads breaks one of the four requirements, and
+none of the four can be spared.
 
 \begin{figure}[!ht]
 \centering
@@ -220,12 +263,80 @@ passes all four is one rule.}
 \label{fig:fair}
 \end{figure}
 
+\paragraph{What recording removes.} How much freedom does the last requirement
+take away? Drop it, forget the record, and ask instead that the repair ignores
+the phase of each load: \(\Phi(e^{i\theta}\rho e^{-i\theta})=e^{i\theta}\Phi(\rho)e^{-i\theta}\)
+with \(\theta=sN_a+tN_b\) for all real \(s,t\), where \(N_a,N_b\) count the two
+loads, and that swapping the two ends swaps the outcome. Call
+\(c\) the number of units that pass from the first end to the second, the
+\emph{current}, and \(p(c\,|\,j)\) its chance for the incoming pair \(j\) under
+Theorem~\ref{thm:fair}. Write \(D=(-1,1)\), so that the pair \(j\) leaves as
+\(j+cD\).
+
+\begin{proposition}[What a repair may keep coherent]
+\label{prop:coherent}
+The repairs that are local, conserving, fair and covariant in this sense are
+exactly the maps
+\begin{equation}
+\Phi(\ket j\bra{j'})=\sum_cG_c(j,j')\,\ket{j+cD}\bra{j'+cD},
+\label{eq:coherent}
+\end{equation}
+where for each current \(c\) the matrix \(G_c\), indexed by the incoming pairs
+that can send \(c\), is positive semidefinite, has the diagonal
+\(G_c(j,j)=p(c\,|\,j)\) and does not change when the two ends swap. In
+particular \(|G_c(j,j')|\le\sqrt{p(c\,|\,j)\,p(c\,|\,j')}\). If the record tells
+the incoming pair, every entry off the diagonal vanishes, and the map is that of
+Theorem~\ref{thm:fair}. \tagProved
+\end{proposition}
+
+\begin{intuition}
+A quantum repair could in principle leave two different arrivals in
+superposition. The phases of the loads keep track of how many units sit at each
+end. A superposition of two arrivals survives only if both send the same number
+of units across, since otherwise the phases would tell them apart. Even then it
+can only shrink. A note of the arrival in the record ends it. What is left
+without the note is a family of quantum repairs, all of which give the same
+counts for loads that came in definite.
+\end{intuition}
+
+\begin{proof}
+The covariance places \(\Phi(\ket j\bra{j'})\) among the \(\ket o\bra{o'}\) with
+\(o-o'=j-j'\). Collect the map into the positive matrix
+\(\Gamma=\sum_{j,j'}\ket j\bra{j'}\otimes\Phi(\ket j\bra{j'})\). Its diagonal
+entry at \((j,o)\) is the chance of \(o\) given \(j\), which by fairness and
+conservation vanishes unless \(o=j+cD\) with \(p(c\,|\,j)>0\). A positive matrix
+has no entry in a row or column whose diagonal entry is zero. So the entry at
+\((j,o),(j',o')\) vanishes unless \(o=j+cD\) and \(o'=j'+c'D\), and then
+\(o-o'=j-j'\) gives \(c=c'\). Hence \(\Gamma\) is the direct sum of the blocks
+\(G_c\), each positive, with the stated diagonal; this is~\eqref{eq:coherent},
+and the bound is that of a \(2\times2\) block. The swap of the ends permutes the
+pairs and reverses \(c\). Conversely, positive blocks with this diagonal give a
+completely positive map, and it keeps the trace because
+\(\sum_cp(c\,|\,j)=1\) and \(j+cD\ne j'+cD\) for \(j\ne j'\). If the record tells
+the incoming pair, the argument in the proof of Theorem~\ref{thm:fair} sets
+\(\Phi(\ket j\bra{j'})=0\) for \(j\ne j'\).
+\end{proof}
+
+All members give the same counts when definite loads come in. Only an
+interference experiment between two arrivals that send the same current tells
+them apart. For example, an empty pair \((0,0)\) and a waiting unit \((1,0)\) both
+send nothing with the chances \(1\) and \(\frac12\), so their coherence comes back
+at most \(1/\sqrt2\) of its size, and each further repair can only shrink it
+again. The reciprocal seam law writes both incoming loads at both ends, so all
+the blocks are diagonal.
+
 \paragraph{Repairs even out.} With \(d=a-b\) one has
 \(a^2+b^2=\frac12(s^2+d^2)\). A repair leaves \(d\) at \(0\) or \(\pm1\), so it
 never raises the sum of squared loads, and it lowers it by two exactly when a
-double meets an empty cell. Why many such repairs, served in any order that
-respects the sealed priorities, end in one outcome is shown in the consensus
-paper \cite{ophConsensus}.
+double meets an empty cell.
+
+The screen starts uniformly random: every cell draws its load by the same
+chances, independently of all others, and no seam holds a reading. Nothing
+singles out a place or a direction, so the start is nothing at all. Repair then
+runs until the screen is settled, and settled means quiet: nothing is left for
+the rule to repair. Why many repairs, served in any order that respects the
+sealed priorities, end in one outcome is shown in the consensus paper
+\cite{ophConsensus}.
 
 \paragraph{What carries the charge.} The seven labels of Section~\ref{sec:the-model}
 have the charges
@@ -259,6 +370,60 @@ of the two labels into each other. This sign is declared as well. It has no
 influence on the loads and charges used below; the particles paper
 \cite{ophParticles} shows what can be read from it.
 
+\paragraph{What repair cannot remove.} Fair repair evens out every difference it
+can. Which differences can it not remove?
+
+\begin{proposition}[What repair cannot remove]
+\label{prop:lasting}
+Under the rule of Theorem~\ref{thm:fair} with the labels and charges of the table:
+\begin{enumerate}[(a), itemsep=1pt, topsep=3pt]
+\item Every repair keeps the total load and the total charge of its two cells.
+The two loads end equal or one apart, and a pair with an odd total always ends
+one apart.
+\item No repair makes a double. A repair removes a double only at a double beside
+an empty cell, and then the sum of squared loads falls by two. So there are at
+most as many such strict repairs as there are doubles at the start.
+\item No repair removes a single or changes its label. A single moves only whole,
+when two cells exchange their entire contents, and its charge, a whole number of
+thirds, moves with it. Singles appear only at strict repairs, two at a time,
+with the labels \(4\) and \(5\).
+\end{enumerate}
+\tagProved
+\end{proposition}
+
+\begin{intuition}
+Why does matter come in separate lumps, with charges in fixed units and never a
+fraction of a lump in between? The question assumes that particles are small
+objects placed in a container, each carrying its charge as a property of its
+own. Here the screen holds whole units, and repair evens out every difference it
+can. Share seven coins between two people as fairly as possible. One coin is left
+over, and no amount of fair sharing makes it vanish: it can only change hands.
+The single of the law is such a leftover. Fair repair cannot remove it, so it
+lasts, and it can move only whole, with its label and its charge. The charges of
+the labels are declared; that charge moves only in whole labels, is never lost
+and is read by the neighbours (Section~\ref{sec:gauss}) is proved. Which lasting
+patterns observers can tell apart, and so name as particles, is the subject of
+the particles paper \cite{ophParticles}.
+\end{intuition}
+
+\begin{proof}
+Loads lie in \(\{0,1,2\}\); sort the pairs by their total \(s\). For \(s=0\) and
+\(s=4\) the pairs \((0,0)\) and \((2,2)\) stay. For \(s=1\) and \(s=3\) the odd
+unit is placed by the fair coin, so the cells keep or exchange their entire
+contents, \((1,0)\) or \((2,1)\). For \(s=2\) the pair \((1,1)\) stays, and
+\((2,0)\) becomes two singles, by Proposition~\ref{prop:strict} with the labels
+\(4\) and \(5\) and the charge \(-3\) of the double. This list gives (a) and (c),
+and it shows that a double is never made and is lost only at \((2,0)\). With
+\(a^2+b^2=\frac12(s^2+d^2)\) the step from \(d=2\) to \(d=0\) lowers the sum of
+squares by two, and an exchange leaves it alone. Every strict repair removes one
+double and no repair makes one, which bounds their number.
+\end{proof}
+
+A disagreement that runs around a closed loop of contacts is the other kind of
+thing repair cannot remove; the consensus paper shows that some contact of such a
+loop always disagrees \cite{ophConsensus}. The proposition is the local kind: a
+whole unit that no fair repair can share out.
+
 \section{Every repair writes an electric reading}
 \label{sec:gauss}
 
@@ -267,7 +432,8 @@ Whenever something passes a fence, mark the amount on the fence. Then a
 household that loses a coin sees one more mark on its own fence, and the two
 changes cancel in its books. Add up the books of a whole block. Every inner fence
 belongs to two households and drops out, and the outer fences alone tell what
-the block has gained. Nobody has to look inside.
+the block has gained. Nobody has to look inside. Lattice gauge theory imposes this
+law on its states; here every repair writes it.
 \end{intuition}
 
 Give every seam \(s\) a left and a right end and one number \(E_s\), zero at the
@@ -311,6 +477,12 @@ region read the charge it has gained since the first comparison, whatever
 happened inside and in whatever order. The readings are written by the law
 itself, and every run of the model contains them.
 
+Every repair moves whole labels (Proposition~\ref{prop:lasting}), so every seam
+reading and every boundary sum is a whole number of thirds. The neighbours count
+charge the way a ledger counts transfers: entry by entry, each one whole. Why
+patterns without colour carry whole units of charge follows from the group that
+acts on the labels, in the gauge paper \cite{ophGauge}.
+
 \section{A finer and finer sphere}
 \label{sec:refine}
 
@@ -352,6 +524,10 @@ seam has two cells, so there are \(\frac32N\) seams, and Euler's relation reads
 \(n_5+n_6-\frac32N+N=2\). Counting the corners of the triangles gives
 \(5n_5+6n_6=3N\). Six times the first relation minus the second is \(n_5=12\).
 \end{proof}
+
+With only fives the count gives \(12\) corners, \(30\) seams and \(20\)
+triangles: the icosahedron, which is also the shape of one cell
+(Section~\ref{sec:cell}).
 
 At level \(202\), the size we assign to the screen of our Universe, there are
 about \(8.3\cdot10^{122}\) cells. The twelve special corners are about
@@ -407,7 +583,8 @@ each stroke can be taken back.
 
 \paragraph{A declared piece.} The repair law of Section~\ref{sec:the-model}
 writes the seam readings and does nothing more to them. The field of this section
-is an addition of ours. Its state is a real value \(E_s\) on every seam and a real
+is an addition of ours, declared here once: the step below, and in
+Section~\ref{sec:quiet} its quantum form and quiet state. Its state is a real value \(E_s\) on every seam and a real
 value \(b_f\) on every face. Let \(A\) be the diagonal matrix of face areas,
 \(A_f=\frac16\times(\text{number of cells around }f)\), which is \(1\) for a ring
 of six and \(\frac56\) for a ring of five. With a fixed gain \(h\) one step is
@@ -469,7 +646,8 @@ in this alternating way keeps a slightly tilted version of its energy, which is
 \(Q\). The energy is worth something only if the tilt stays small. A cell sees
 three corners at once, and the differences between three numbers are limited by
 the numbers themselves. This keeps the tilt small, and the field stays bounded
-forever.
+forever. The alternating strokes are Yee's leapfrog for Maxwell's equations, here
+on the corners and seams of the screen.
 \end{intuition}
 
 \begin{proof}
@@ -510,6 +688,92 @@ further step adds one ring.
 Parts (b), (c) and (e) are also machine-checked. Part (a) lets repairs and field live together: a repair changes charge and reading by the
 same amount, the step changes neither balance nor charge, so the Gauss law of
 Proposition~\ref{prop:gauss} survives any interleaving of the two.
+
+\paragraph{One bracket.} Part (d) names a bracket that the step keeps. Could it
+keep a different one, and so carry a different quantum field? On the sphere it
+cannot.
+
+\begin{theorem}[One bracket]
+\label{thm:bracket}
+Consider antisymmetric brackets with \(\{E_s,E_t\}=0\),
+\(\{\Phi_f,\Phi_g\}=0\) and \(\{E_s,\Phi_f\}=X_{sf}\), where \(\Phi=Ab\) and
+\(X_{sf}=0\) unless \(f\) is one of the two faces of \(s\). On the sphere of
+any level with all contacts enrolled, the step with any \(h\ne0\) keeps such a bracket exactly when
+\(X=rC\) for a number \(r\). \tagProved
+\end{theorem}
+
+\begin{intuition}
+A bracket says which seam value is the partner of which face value, as a
+position is the partner of its speed. Each seam has two faces, and a priori it
+could weigh them differently, face by face. The step mixes every face with all of
+its seams and every seam with both of its faces. Any uneven weighting then shows
+up as a mismatch somewhere on the sphere. Only the plain pairing, one common
+factor everywhere, passes through every stroke unchanged. In lattice gauge theory
+this pairing is the Kogut--Susskind commutator of the electric field with the
+magnetic flux; here the step leaves no other.
+\end{intuition}
+
+\begin{proof}
+Repeat the computation of part (d) with \(X\) in place of \(C\). The first half
+changes \(\{\Phi_f,\Phi_g\}\) by \(h(X\T C-C\T X)_{fg}\), the second changes
+\(\{E_s,E_t\}\) by \(h(XA^{-1}C\T-CA^{-1}X\T)_{st}\). So the bracket is kept
+exactly when \(X\T C\) and \(XA^{-1}C\T\) are symmetric. On the sphere two faces
+share at most one seam, since they are corners of the triangulation and a seam
+crosses one of its edges. Let \(s\ne t\) be two seams of the face \(f\). They
+share no other face, so the \((s,t)\) entry of the second condition reads
+\(X_{sf}C_{tf}=X_{tf}C_{sf}\). With \(C_{sf}=\pm1\) the ratio
+\(r_f=X_{sf}/C_{sf}\) is the same for all seams of \(f\), so \(X=CR\) with
+\(R\) diagonal. Then \(X\T C=RC\T C\), and for two neighbouring faces
+\((C\T C)_{fg}=-1\), so symmetry gives \(r_f=r_g\). The faces of the sphere are
+connected, so \(R=rI\). Conversely \(X=rC\) is the bracket of part (d) times
+\(r\).
+\end{proof}
+
+The restriction to bordering faces matters. One ring wider the step also keeps
+\(X=CA^{-1}C\T C\): both conditions hold because \(C\T C\) and \(CA^{-1}C\T\) are
+symmetric. The quantum field of Section~\ref{sec:quiet} is therefore the one
+field that the step carries with a local pairing.
+
+\paragraph{The field and the records.} Part (e) counts rings of faces. What does
+a cell see? Let all contacts be enrolled. The readings of a cell \(X\) are its three seams. Let a change sit on
+a seam \(s\) of the cell \(Y\), and let \(d(X,Y)\) be the number of seams on a
+shortest path of cells from \(Y\) to \(X\). Ring \(0\) is the two faces of \(s\),
+and ring \(k+1\) the faces outside rings \(0\) to \(k\) that share a seam with
+ring \(k\).
+
+\needspace{4\baselineskip}
+\begin{corollary}[The field outruns a journal]
+\label{cor:cone}
+Let \(\rho\) be the least ring of a corner of \(X\). Apart from \(s\) itself, no
+reading of \(X\) changes before step \(\rho+1\), and
+\(\rho\le\lfloor d(X,Y)/2\rfloor\). \tagProved
+\end{corollary}
+
+\begin{intuition}
+A field disturbance travels from corner to corner, and every triangle has three
+corners, so a step can carry it across two cells at once. A journal copied from
+cell to cell crosses one contact per round. After the same number of rounds the
+field can reach every cell the journal reaches, and more.
+\end{intuition}
+
+\begin{proof}
+A seam of \(X\) has two corners of \(X\) as its faces, so by part (e) it is
+unchanged before step \(\rho+1\). Along a shortest path
+\(Y=o_0,o_1,\dots,o_d=X\), the seam of \(s\) and the seam between \(o_0\) and
+\(o_1\) are sides of one triangle and share a corner, which is in ring \(0\) and
+at \(o_1\). The seams from \(o_i\) to \(o_{i+1}\) and from \(o_{i+1}\) to
+\(o_{i+2}\) are two sides of \(o_{i+1}\) and share a corner, which is at all
+three cells. Any two corners of one cell are neighbouring faces, so the least
+ring at \(o_{i+2}\) exceeds that at \(o_i\) by at most one. Hence
+\(\rho(o_{2k})\le k\) and \(\rho(o_{2k+1})\le k\).
+\end{proof}
+
+An observer's journal gains one ring of contacts per version, so the journal of
+\(X\) holds the first reading of \(Y\) from version \(d(X,Y)\) on
+\cite{ophConsensus}, and \(\rho+1\le d(X,Y)\) for \(X\ne Y\). So, step for
+version, the region the field can touch contains the region the journal has
+reached. This bounds supports and says nothing about
+equal speeds: a first response may cancel by interference.
 
 \section{The fine screen is a drum}
 \label{sec:drum}
@@ -691,7 +955,7 @@ equation with the stated start.
 \begin{figure}[!ht]
 \centering
 \includegraphics[width=\textwidth]{figures/screen_field_drum.pdf}
-\caption{The declared step on the level-\(6\) screen of \(81{,}920\) cells, started
+\caption{The step on the level-\(6\) screen of \(81{,}920\) cells, started
 from a bump at rest. Blue is positive, orange negative, each picture on its own
 scale. After \(157\) steps the front has moved by one edge of the icosahedron. (d)
 The step frequencies of modes \(1\), \(4\) and \(9\), for edge length and \(c\)
@@ -718,15 +982,19 @@ their trembles agree. The modes near the size of a cell tremble differently, and
 reading that averages over many cells does not feel them.
 \end{intuition}
 
-The spacetime and gauge papers use the field in its quantum ground state. This is
-a second declared piece: the bracket of Theorem~\ref{thm:step} becomes the
-commutator
+The spacetime and gauge papers use the field in its quantum ground state, the
+quiet state of the field of Section~\ref{sec:step}. The bracket of
+Theorem~\ref{thm:step}, the only local one by Theorem~\ref{thm:bracket}, becomes
+the commutator
 \begin{equation}
 [E_s,A_fb_f]=i\kappa\,C_{sf}
 \label{eq:commutator}
 \end{equation}
 with a fixed unit of action \(\kappa>0\), and the state is the ground state of
-\(Q\). Take the field without charges and without total flux. By
+\(Q\). No finite matrices obey a relation of this kind: the trace of a commutator
+is zero, the trace of \(i\kappa\) times the identity is not. Each mode of the
+field is therefore an oscillator with infinitely many levels, while every record
+of the repair law is finite. Take the field without charges and without total flux. By
 Lemma~\ref{lem:circulation} \(E=C\varphi\) with \(\sum_fA_f\varphi_f=0\). For a
 function \(f\) on \(\Sigma\) of mean zero define the averaged readings
 \begin{equation}
@@ -793,6 +1061,910 @@ different times by those at equal times. Gaussian states are fixed by these
 products.
 \end{proof}
 
+\section{Inside one cell}
+\label{sec:cell}
+
+\begin{intuition}
+Hold an icosahedron by one corner. Five corners sit around it in a ring, five
+more in a lower ring, and one at the bottom. The solid can be turned in sixty ways
+that leave it looking the same, and a turn can bring any corner to the top. So
+from every corner the others look alike: one is itself, five are near, five are
+far and one is opposite. Whatever the cell does without singling out a port is
+built from these four kinds of pairs.
+\end{intuition}
+
+Each native observer is an echosahedron: twelve ports at the corners of an
+icosahedron, thirty inner seams along its edges and twenty triangular faces
+(Figure~\ref{fig:cell}a). The seams of the earlier sections join neighbouring
+cells; the seams of this section lie inside one cell. Write \(A\) for the
+adjacency matrix of the ports and \(L=5I-A\) for their Laplacian. Give every inner
+seam a direction, and let \(\partial\) be the \(12\times30\) matrix with \(+1\) at
+the end and \(-1\) at the start of each seam, so that \(\partial\partial\T=L\). Let
+\(K\) be the \(20\times30\) matrix that gives every face the three seams of its
+boundary, with the signs of a walk around it, so that \(K\partial\T=0\). Place
+the cell with its centre at the origin and let \(u_p\) be the unit vector to port
+\(p\).
+
+\begin{figure}[!ht]
+\centering
+\resizebox{0.97\textwidth}{!}{\input{tex_fragments/figures/FIG_CELL_BANDS.tex}}
+\caption{One cell. (a) The four kinds of pairs, seen from one port. (b) The bands
+of the port Laplacian (Proposition~\ref{prop:bands}) and the factor by which one
+repair at a random inner seam shrinks each of them on average. (c) The potential of
+one unit of charge, with the neutralizing background spread over all ports
+(Proposition~\ref{prop:coulomb}).}
+\label{fig:cell}
+\end{figure}
+
+\begin{proposition}[The cell and its turns]
+\label{prop:cell}
+\begin{enumerate}[(a), itemsep=1pt, topsep=3pt]
+\item From every port the other ports lie at \(1\), \(2\) and \(3\) seams, in
+numbers \(5\), \(5\) and \(1\). The port at three seams is the opposite one, with
+\(u_{\bar p}=-u_p\).
+\item The port graph has \(120\) symmetries. The \(60\) that are turns of the solid
+form the group \(A_5\) of even permutations of five things and take any port to
+any other.
+\item The Gram matrix \(G_{pq}=u_p\cdot u_q\) has the entries \(1\), \(1/\sqrt5\),
+\(-1/\sqrt5\), \(-1\) at distances \(0\) to \(3\), and \(G^2=4G\), of rank
+three. \tagLean
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Take the corners at \((0,\pm1,\pm\phi)\) and their cyclic permutations, with
+\(\phi=\frac12(1+\sqrt5)\). Two neighbours, such as \((0,1,\phi)\) and
+\((0,-1,\phi)\), have the cosine \(\phi/(1+\phi^2)=1/\sqrt5\), an angle of
+\(63.43^\circ\), and (a) and the entries of (c) are read off the coordinates. A
+symmetry of the graph is fixed by the image of one port and of the ring of its
+five neighbours, which it can place in ten ways, so there are at most
+\(12\cdot10=120\). The sixty rotations of the solid and the sixty rotations
+followed by the reflection \(u\mapsto-u\) realise all of them. The rotation group
+of the icosahedron is the alternating group \(A_5\). For (c) let \(U\) be the
+\(12\times3\) matrix with rows \(u_p\), so \(G=UU\T\) has rank at most three. The
+\(3\times3\) matrix \(U\T U=\sum_pu_pu_p\T\) is left unchanged by every turn, and
+the turns keep no line and no plane, so it is a multiple of the identity. Its trace
+is \(12\), so \(U\T U=4I\) and \(G^2=U(U\T U)U\T=4G\).
+\end{proof}
+
+\begin{intuition}
+Twelve arrows from the centre to the corners point evenly in all directions. Take
+any line, and add up the squares of how far each arrow reaches along it. The total
+is four, whatever the line. So for every question about one direction, the twelve
+arrows act like three perpendicular axes counted four times over.
+\end{intuition}
+
+\begin{theorem}[Four kinds of pairs]
+\label{thm:commutant}
+An operator on loads at the twelve ports commutes with all sixty turns exactly
+when its entry for two ports depends only on their distance. These operators are
+the polynomials of degree at most three in \(A\). The loads split into four pieces
+that no turn mixes or divides, of dimensions \(1\), \(3\), \(3\) and \(5\), on
+which \(A\) takes the values \(5\), \(\sqrt5\), \(-\sqrt5\) and \(-1\). The first
+piece holds the constant loads, the second the loads \(p\mapsto v\cdot u_p\) of a
+fixed vector \(v\). With an orientation bit at every port, the operators that
+commute with the turns and with reversing the bit are fixed by eight numbers.
+\tagLean
+\end{theorem}
+
+\begin{intuition}
+A rule that treats all ports alike can only ask how far apart two ports are, and
+there are four answers. So the rule has four knobs. The four pieces of the
+theorem are what the knobs move independently: an even push on all ports, a tilt
+along a direction in space, a twisted tilt and a stretch. Any symmetric repair of
+the cell acts on each piece by one number. Klein built his theory of the quintic
+on this group of sixty turns \cite{Klein1884}; here it acts on the ports of one
+observer.
+\end{intuition}
+
+\begin{proof}
+A turn permutes the ports, and an operator \(M\) commutes with it exactly when
+\(M\) takes equal values on a pair and its image. A turn brings any port to a
+fixed port \(p\), and the five turns about \(u_p\) move its near ring and its far
+ring around, so the pairs at one distance form one orbit, and there are four
+orbits. The commuting operators therefore form a space of dimension four.
+
+The five neighbours of \(p\) are permuted by the turn about \(u_p\), so their sum
+lies along \(u_p\), with length \(5/\sqrt5\). Hence \(AU=\sqrt5\,U\): the value
+\(\sqrt5\) belongs to the three loads \(Uv\). The entries of \(A\) are whole
+numbers, so \(-\sqrt5\) has the same multiplicity \(m\ge3\), and \(5\) belongs to
+the constants. The remaining \(11-2m\) values add up to \(-5\), since
+\(\Tr A=0\), and their squares to \(35-10m\), since \(\Tr A^2=60\). For \(m\ge4\)
+this is negative, so \(m=3\), and five values with sum \(-5\) and sum of squares
+\(5\) are all equal to \(-1\) by the Cauchy--Schwarz inequality. So \(A\) has four
+distinct values, its four spectral projectors are polynomials of degree three in
+\(A\), and they span the commuting operators. Each piece is kept by the turns, and
+a turn-invariant part of a piece would give a fifth independent commuting
+projector, so no piece divides. With the bit, the even and the odd combinations of
+the two orientations are two copies of the port loads, and reversal forbids
+mixing them: four numbers on each.
+\end{proof}
+
+\begin{proposition}[Three slow directions]
+\label{prop:bands}
+The Laplacian \(L=5I-A\) has the values \(0\), \(5-\sqrt5\), \(6\) and
+\(5+\sqrt5\), with multiplicities \(1\), \(3\), \(5\) and \(3\). The matrix
+\(G/4\) is the orthogonal projector onto the band \(5-\sqrt5\). Its Galois
+partner \(G'\), with \(\sqrt5\) replaced by \(-\sqrt5\) in every entry, obeys
+\(G'^2=4G'\), and \(G'/4\) is the projector onto the band \(5+\sqrt5\). A repair
+that chooses one of the thirty inner seams at random and evens out the loads at
+its two ends changes the mean loads by \(-L/60\). \tagLean
+\end{proposition}
+
+\begin{proof}
+The values follow from Theorem~\ref{thm:commutant}. By
+Proposition~\ref{prop:cell}, \(G/4\) is an orthogonal projector of rank three,
+and \(LG=(5-\sqrt5)G\) since \(AU=\sqrt5\,U\). Both identities hold in the
+numbers \(a+b\sqrt5\) with rational \(a,b\), and \(L\) is rational, so the
+exchange of \(\sqrt5\) and \(-\sqrt5\) gives \(G'^2=4G'\) and
+\(LG'=(5+\sqrt5)G'\); the trace \(12\) gives rank three. A port lies on five
+seams, each chosen with probability \(\frac1{30}\), and the repair of the seam
+\(\{p,q\}\) moves \(x_p\) by \(\frac12(x_q-x_p)\). The mean change at \(p\) is
+\(-\frac1{60}(Lx)_p\).
+\end{proof}
+
+\begin{intuition}
+Even out loads at random seams and every pattern fades. The patterns that fade
+slowest are the gentlest slopes across the cell: a little more load on one side,
+a little less on the other. A slope across the cell is an arrow with three
+components. So the slowest memory of a cell is an arrow, and the fastest is its
+Galois partner.
+\end{intuition}
+
+Per random repair the constant loads stay, the three slow directions shrink by the
+factor \(1-(5-\sqrt5)/60\approx0.9539\), the five stretches by \(0.9\) and the
+three fast directions by \(1-(5+\sqrt5)/60\approx0.8794\). The law writes the slow
+projector with whole numbers: with \(X\) equal to \(5\) on the diagonal and \(-5\)
+at opposite ports, and \(Y\) equal to \(1\) at distance one and \(-1\) at distance
+two, \(G/4=(X+\sqrt5\,Y)/20\). Its exact checks confirm that the images of all
+\(924\) half-filled loads span three directions. The service
+of the law uses both bands: every port \(p\) gives a rank-one projector \(P_p\) on
+the triplet of single labels from the frame of \(G\), and \(Q_p\) on the doublet
+from the frame of \(G'\). \tagModel
+
+\paragraph{Fair repair at rest.} What does the cell look like when fair repairs run
+on and on? Take any connected graph with \(p\) ports and rates \(w_e>0\) on its
+seams, with weighted Laplacian \(L\). Each port holds \(0\) or \(1\), with
+\(r\) ones in all, \(0<r<p\). At rate \(w_e\) the seam \(e\) is repaired by the
+fair rule: equal loads stay, and loads one apart are placed by a fair coin, so the
+two ends exchange their loads with probability \(\frac12\). Write
+\(z=n-\frac rp\mathbf1\) for the centred loads, \(\Pi=I-\frac1p\mathbf1\mathbf1\T\)
+and \(\kappa=\frac{r(p-r)}{p(p-1)}\).
+
+\begin{theorem}[Fair repair at rest]
+\label{thm:stationary}
+The uniform law on the sets of \(r\) occupied ports is the only stationary law,
+and the process is reversible. The mean loads move by \(\frac d{dt}\mathbb
+E\,z=-\frac12L\,\mathbb E\,z\). At rest
+\[
+\mathbb E[zz\T]=\kappa\Pi,\qquad \mathbb E[z(t)z(0)\T]=\kappa\,e^{-|t|L/2}\Pi .
+\]
+For every fixed matrix \(B\) and from any start,
+\(T^{-1/2}\int_0^TBz(t)\,dt\) tends in law to the Gaussian with covariance
+\(4\kappa BL^+B\T\). The time average \(f_T=T^{-1}\int_0^Tz\,dt\) has, along a
+unit eigenvector of \(L\) with value \(\lambda>0\), the variance
+\(\kappa\,g(\lambda T/2)\) with \(g(u)=2(u-1+e^{-u})/u^2\). On the cell with six
+of twelve ports occupied, \(\kappa=\frac3{11}\) on all \(924\) states, and the
+bands are those of Proposition~\ref{prop:bands}. \tagProved\ \tagSupplied
+\end{theorem}
+
+\begin{intuition}
+Keep repairing fairly and the loads never settle into one pattern; they wander
+through all patterns equally often. What survives is a memory of how fast each
+band forgets. The slow arrow of the cell is remembered longest. Average over a
+long watch and the wandering averages out like coin tosses, with a spread that
+the same bands fix. This is the central limit theorem of Kipnis and Varadhan for
+reversible processes, run on the fair repair of one cell.
+\end{intuition}
+
+\begin{proof}
+Every exchange has the same rate as its reverse, so the uniform law satisfies
+detailed balance, and the process can reach every set from every other on a
+connected graph, so this law is the only stationary one. On the seam \(\{i,j\}\)
+the load at \(i\) changes by \(n_j-n_i\) with probability \(\frac12\), so the mean
+drift is \(-\frac12Lz\). Drawing \(r\) of \(p\) ports without replacement gives
+variance \(\frac rp(1-\frac rp)\) and covariance \(-\frac rp(1-\frac rp)/(p-1)\),
+which is \(\kappa\Pi\). The drift equation gives
+\(\mathbb E[z(t)\mid z(0)]=e^{-tL/2}z(0)\), hence the covariance at two times. On
+centred loads \(H=2L^+z\) solves \(\mathcal GH=-z\), where \(\mathcal G\) is the
+generator of the process. So \(\int_0^Tz\,dt\) is a martingale plus a bounded
+term. The martingale has bounded jumps, its bracket grows like \(T\) times
+\(2\int_0^\infty\kappa e^{-tL/2}\Pi\,dt=4\kappa L^+\) by the ergodic theorem, and
+the martingale central limit theorem gives the Gaussian
+\cite{KipnisVaradhan1986}. Finally
+\(\int_0^T\!\int_0^Te^{-\lambda|t-s|/2}\,ds\,dt=T^2g(\lambda T/2)\). On the cell
+\(\kappa=\frac{6\cdot6}{12\cdot11}=\frac3{11}\).
+\end{proof}
+
+The rates are supplied: the law serves its contacts in sealed order, and one
+ordered sweep of the cell leaks from the slow band with Frobenius norm
+\(0.469602\). The theorem fixes no physical time unit, no
+geometric volume and no primordial amplitude.
+
+\paragraph{No preferred direction below rank six.} A rule built from the twelve
+port directions, such as a wave that hops along them, has the symmetry of the
+cell and no more. How much of a direction does it notice? Let \(P_l\) be the
+Legendre polynomial of degree \(l\), and \(w_1,\dots,w_{30}\) the unit vectors
+along the thirty inner seams, each seam in either direction.
+
+\begin{theorem}[The first direction the cell can tell]
+\label{thm:multipole}
+For every unit vector \(n\),
+\[
+\sum_{p=1}^{12}P_l(u_p\cdot n)=0\qquad(l=1,\dots,5),
+\]
+and \(\mathcal I_6(n)=\frac{25}{132}\sum_pP_6(u_p\cdot n)\) is \(1\) at the ports,
+\(-\frac5{16}\) at the midpoints of the seams and \(-\frac59\) at the centres of
+the faces. The four pieces \(1,3,3,5\) of Theorem~\ref{thm:commutant} first occur
+at angular rank \(0\), \(1\), \(3\) and \(2\). The two kernels built from ports and
+from seams expand as
+\[
+\begin{aligned}
+\frac1{2a^2}\sum_{p}\bigl[1-\cos(ak\,u_p\cdot n)\bigr]
+&=k^2-\frac{a^2}{20}k^4+\Bigl(\frac1{840}+\frac{2\,\mathcal I_6(n)}{7875}\Bigr)a^4k^6+O(a^6k^8),\\
+\frac1{5a^2}\sum_{e}\bigl[1-\cos(ak\,w_e\cdot n)\bigr]
+&=k^2-\frac{a^2}{20}k^4+\Bigl(\frac1{840}-\frac{\mathcal I_6(n)}{12600}\Bigr)a^4k^6+O(a^6k^8).
+\end{aligned}
+\]
+\tagLean
+\end{theorem}
+
+\begin{intuition}
+Twelve evenly spread arrows cannot tell up from sideways in any coarse way. A
+wave that hops along them runs at the same speed in every direction, and even its
+first correction for short waves is the same in every direction. Only at the next
+order does the grain of the icosahedron show, and then through one fixed pattern
+that peaks at the twelve corners. That pattern is the harmonic form of Klein's
+invariant of the twelve vertices.
+\end{intuition}
+
+\begin{proof}
+A sum \(\sum_pP_l(u_p\cdot n)\) is a function of \(n\) of angular rank \(l\) that
+the sixty turns leave unchanged. The number of such functions is
+\[
+m_l=\tfrac1{60}\Bigl[(2l+1)+15\,U_{2l}(0)+20\,U_{2l}(\tfrac12)+12\,U_{2l}(\tfrac\phi2)
++12\,U_{2l}(\tfrac{\phi-1}2)\Bigr],
+\]
+the average of the character \(U_{2l}(\cos\frac\theta2)\) of a rotation by
+\(\theta\) over the identity, the \(15\) half turns, the \(20\) turns by a third and
+the \(24\) turns by a fifth or two fifths, with \(U\) the Chebyshev polynomials of
+the second kind. It gives \(m_1=\dots=m_5=0\) and \(m_6=1\). The same characters
+split rank \(l\) into the pieces of \(A_5\): \(1\) at rank \(0\), \(3\) at rank
+\(1\), \(5\) at rank \(2\), \(3'\) and a piece of dimension four at rank \(3\).
+The values of \(\mathcal I_6\) are exact sums of Legendre values.
+
+For the kernels expand \(1-\cos x=\frac{x^2}2-\frac{x^4}{24}+\frac{x^6}{720}-\cdots\)
+and write \(x^2\), \(x^4\), \(x^6\) in Legendre polynomials. The vanishing sums
+leave \(\sum_p(u_p\cdot n)^2=4\), \(\sum_p(u_p\cdot n)^4=\frac{12}5\) and
+\(\sum_p(u_p\cdot n)^6=\frac{12}7+\frac{16}{231}\sum_pP_6=\frac{12}7+\frac{64}{175}\mathcal I_6\).
+The thirty seam vectors are, up to sign, the directions of the seam midpoints, a
+set kept by the turns, so the same argument gives
+\(\sum_eP_l(w_e\cdot n)=0\) for \(l=2,4\), the odd ranks cancel in pairs, and
+\(\sum_eP_6(w_e\cdot n)=\lambda\,\mathcal I_6(n)\). Count
+\(\sum_p\sum_eP_6(u_p\cdot w_e)\) in two ways: it is \(12\lambda\), and it is
+\(\frac{132}{25}\cdot30\cdot(-\frac5{16})\), so \(\lambda=-\frac{33}8\). Then
+\(\sum_e(w_e\cdot n)^2=10\), \(\sum_e(w_e\cdot n)^4=6\) and
+\(\sum_e(w_e\cdot n)^6=\frac{30}7-\frac27\mathcal I_6\). Insert the three sums.
+\end{proof}
+
+The coefficients \(\frac2{7875}\) and \(-\frac1{12600}\) are the size of the
+direction dependence that the cell leaves in a wave built from it. Observers
+compare them with dispersion only through a ruler for \(a\) and a clock for the
+frequency, which this paper does not supply.
+
+\paragraph{Currents on the seams.} An integer current on the thirty inner seams
+moves load from port to port. Pair each port with its opposite, and read on each of
+the six axes the difference between what the two ends receive.
+
+\begin{proposition}[What currents can move]
+\label{prop:d6}
+The six axis readings of all integer seam currents are exactly the integer
+vectors with an even sum. \tagLean
+\end{proposition}
+
+\begin{proof}
+Fix one end \(p_i\) of each axis \(i\). The argument is one about signed graphs
+\cite{Zaslavsky1982}. A seam joins two ports on different axes
+and adds \(\pm1\) to each of their readings, so every sum is even. A port is the
+neighbour of exactly one end of every other axis, so between axes \(i\) and \(j\)
+there are two seams, opposite to each other, and both give \(\pm(e_i-\sigma_{ij}e_j)\)
+with one sign \(\sigma_{ij}=\pm1\). Around a triangle of axes,
+\((e_i-\sigma_{ij}e_j)+\sigma_{ij}(e_j-\sigma_{jk}e_k)+\sigma_{ij}\sigma_{jk}(e_k-\sigma_{ki}e_i)
+=(1-\sigma_{ij}\sigma_{jk}\sigma_{ki})e_i\). If every triangle had the product
+\(+1\), the ends could be chosen with all \(\sigma_{ij}=+1\), that is, with the six
+chosen ends pairwise neighbours. A port has five neighbours, and they form a ring
+of five, so no six ports are pairwise neighbours. Some triangle therefore gives
+\(2e_i\). Subtracting the generators from multiples of it gives every \(2e_j\) and
+every \(e_i\pm e_j\), and these reach every vector with even sum.
+\end{proof}
+
+One parity bit is the only thing the seams cannot move: the six-by-thirty map has
+the elementary divisors \(1,1,1,1,1,2\).
+
+\paragraph{Coulomb's law in one cell.} The loads of the cell carry charge, and the
+seams carry field (Section~\ref{sec:gauss}). Which field does a given charge carry
+with the least energy?
+
+\begin{proposition}[Coulomb's law in one cell]
+\label{prop:coulomb}
+The symmetric matrix \(\Gamma\) with entries \(\frac7{36}\), \(\frac1{90}\),
+\(-\frac7{180}\), \(-\frac1{18}\) at distances \(0\) to \(3\) satisfies
+\(L\Gamma=\Gamma L=I-\frac1{12}\mathbf1\mathbf1\T\) and \(\Gamma\mathbf1=0\). For
+every load \(\rho\) with total zero, the seam field \(F_\rho=\partial\T\Gamma\rho\)
+solves \(\partial F_\rho=\rho\), and every other solution \(F\) has
+\(\|F\|^2=\|F_\rho\|^2+\|F-F_\rho\|^2\). So \(F_\rho\) is the one solution of
+least energy and the one that carries no circulation. \tagLean
+\end{proposition}
+
+\begin{intuition}
+Put one unit of charge on a port and spread the opposite charge evenly over the
+cell. The potential is highest at the charge and falls with every seam of distance:
+\(\frac7{36}\), \(\frac1{90}\), \(-\frac7{180}\), \(-\frac1{18}\). Any other field
+with the same charges adds a current that runs in circles, and circles only cost
+energy. This is Thomson's principle for electrical networks, applied to the thirty
+seams of one cell.
+\end{intuition}
+
+\begin{proof}
+On each band \(L\) acts as its value, so \(\Gamma\) is the sum of the band
+projectors divided by \(5-\sqrt5\), \(6\) and \(5+\sqrt5\); written out, these are
+the four entries. For neutral \(\rho\),
+\(\partial F_\rho=L\Gamma\rho=\rho\). Another solution differs by \(c\) with
+\(\partial c=0\), and \(\langle F_\rho,c\rangle=\langle\Gamma\rho,\partial
+c\rangle=0\) \cite{DoyleSnell1984}.
+\end{proof}
+
+The same matrix gives the mean repair of Proposition~\ref{prop:bands} as
+\(1-\frac1{60}L\): its fixed loads are exactly the constant ones.
+
+\paragraph{One local action.} The faces of the cell carry the circulation of a
+seam field \(a\), \((Ka)_f\), the analogue of a magnetic field. Changing \(a\) by a
+gradient \(\partial\T\chi\) changes no circulation.
+
+\begin{proposition}[One action and one motion]
+\label{prop:action}
+\begin{enumerate}[(a), itemsep=1pt, topsep=3pt]
+\item \(K\) has rank \(19\), and \(Ka=0\) exactly when \(a\) is a gradient. The
+matrix \(K\T K\) has five nonzero entries in every row and the diagonal \(2\).
+\item Let \(S(a)=c+\ell\T a+\frac12a\T Ha\) be a quadratic action with \(H\)
+symmetric. If \(S\) is unchanged by gradients and by the sixty turns, with the
+signs by which they move the directed seams, and \(H\) couples two seams only if
+they share a face, then \(S(a)=c+\frac\varkappa2\|Ka\|^2\) for a number
+\(\varkappa\).
+\item Let a seam field \(E\) and a face field \(B\) in the range of \(K\) evolve by
+a linear law with \(\dot B=-KE\). If the law keeps
+\(W=\frac12(\epsilon\|E\|^2+\beta\|B\|^2)\) for every start, with
+\(\epsilon,\beta>0\), and is unchanged when time is reversed with \(B\) changing
+sign, then \(\dot E=\frac\beta\epsilon K\T B\).
+\item The largest value of \(KK\T\) is \(3+\sqrt5\). The steps
+\(B'=B-hKE\), \(E'=E+hK\T B'\) keep the field bounded for every start exactly
+when \(h^2(3+\sqrt5)<4\). \tagLean
+\end{enumerate}
+\end{proposition}
+
+\begin{intuition}
+Three demands pin down the energy of a field in the cell. It must not see
+gradients, which change nothing measurable. It must look the same after every
+turn. And it may only compare seams of one face. What is left is the squared
+circulation around each face, the same weight for every face. Ask further that the
+motion keeps this energy and runs backwards as well as forwards, and the motion is
+fixed as well: the face values swing against the seam values like a pendulum.
+Wilson's lattice gauge theory starts from this plaquette energy; here three demands
+on one cell select it.
+\end{intuition}
+
+\begin{proof}
+(a) The kernel of \(K\) contains the gradients, a space of dimension \(11\)
+since \(\partial\) has rank \(11\) on a connected graph. Conversely, if \(Ka=0\),
+the sum of \(a\) along every closed walk vanishes, since every closed walk on the
+surface encloses faces; so \(a\) is a gradient, and rank \(30-11=19\). A seam
+borders two faces, each with two further seams, which gives five entries.
+
+(b) Unchanged by gradients means \(H\partial\T=0\) and \(\ell\T\partial\T=0\).
+Take a seam \(s\) and a port \(v\) that is the third corner of a face \(f\) on
+\(s\). The only seams at \(v\) that share a face with \(s\) are the two other sides
+of \(f\), so the \((s,v)\) entry of \(H\partial\T=0\) relates the two couplings of
+\(s\) within \(f\). Going around \(f\), all couplings inside \(f\) are
+\(w_f(K\T K)_{st}\) with one weight \(w_f\). Every pair of seams shares at most one
+face, so \(H-\sum_fw_fK_f\T K_f\) is diagonal, where \(K_f\) is the row of \(f\),
+and it annihilates gradients, so it is zero. The turns move every face to every
+other, so \(w_f=\varkappa\). An invariant linear term would be a vector on the
+directed seams fixed by the turns, and none exists: the half turn about the
+midpoint of a seam reverses it, so its entry would equal its own negative.
+
+(c) Write \(\dot E=PE+FB\). Then
+\(\dot W=\epsilon E\T PE+E\T(\epsilon F-\beta K\T)B\), which vanishes for all
+\(E\) and all \(B\) in the range of \(K\) exactly when \(P\) is antisymmetric and
+\(FB=\frac\beta\epsilon K\T B\). Reversal sends \(\dot E\) to \(-\dot E\) and
+\(B\) to \(-B\), so \(P=-P\), \(P=0\).
+
+(d) Faces of the icosahedron sharing a seam induce opposite signs on it, so
+\(KK\T=3I-A_{\mathrm{dod}}\) with \(A_{\mathrm{dod}}\) the adjacency of the
+dodecahedron, whose smallest value is \(-\sqrt5\). On a mode with value \(\mu\) of
+\(KK\T\) the step is a matrix of determinant \(1\) and trace \(2-h^2\mu\). Its
+powers stay bounded exactly when \(h^2\mu<4\), or \(\mu=0\); at \(h^2\mu=4\) they
+grow linearly. This is the condition of Courant, Friedrichs and Lewy
+\cite{CFL1928} for the cell.
+\end{proof}
+
+The theorem fixes the form of the action and of the motion. The coefficients
+\(\varkappa\), \(\epsilon\), \(\beta\), the step \(h\) and the meaning of the step
+count as a duration are inputs. Unequal face weights and the action
+\(\|K\T Ka\|^2\) show that the turns and the locality to one face both matter.
+
+\paragraph{Twelve settings.} The strict pair of
+Proposition~\ref{prop:strict} is the antisymmetric combination of two orders. Two
+wings that each hold a two-level system in the singlet state and measure it along
+a direction have the correlation \(-a\cdot b\) for the directions \(a\) and \(b\).
+Suppose each wing can only choose among the twelve port directions.
+
+\begin{proposition}[Twelve settings]
+\label{prop:bell}
+With settings from the twelve port directions, the largest value of
+\(|S|=|E(a,b)+E(a,b')+E(a',b)-E(a',b')|\) is \(1+3/\sqrt5\approx2.342\). It is
+reached by \(960\) of the \(12^4=20{,}736\) choices. \tagProved
+\end{proposition}
+
+\begin{intuition}
+Each side may point its detector only at one of the twelve corners. The best a
+side can do is to use two neighbouring corners, \(63.43^\circ\) apart, where the
+ideal choice would be \(45^\circ\). The pair then beats every local recipe, by a
+little less than quantum theory allows with free settings. This is the test of
+Clauser, Horne, Shimony and Holt, with the settings of one cell.
+\end{intuition}
+
+\begin{proof}
+\(|S|\le|a\cdot(b+b')|+|a'\cdot(b-b')|\). If \(b'=\pm b\), this is at most
+\(2\). If \(b,b'\) are neighbours, the first term is at most \(1+1/\sqrt5\), at
+\(a=b\), and \(a'\cdot b-a'\cdot b'\) is a difference of two Gram entries of
+\(a'\), at most \(2/\sqrt5\) in size, reached at a neighbour of \(b\) two seams
+from \(b'\). If \(b,b'\) are two seams apart, replace \(b'\) by its opposite. Both
+maxima are reached together. The count is a direct enumeration.
+\end{proof}
+
+The value exceeds the bound \(2\) of local hidden variables \cite{CHSH1969} and
+lies below the quantum bound \(2\sqrt2\) \cite{Cirelson1980}, which needs settings
+at \(45^\circ\) that the ports do not offer. This is a statement about the
+geometry of the cell. The law records only the loads of a strict pair at its two
+ends, and a Bell test on it is open: it needs the two members carried apart and
+read at settings chosen independently on each side.
+
+\paragraph{Six even channels.} Proposition~\ref{prop:cell} showed that the twelve
+port directions act like three perpendicular axes for every question about one
+direction. The same holds one order higher. A quadratic
+response in three directions, a stretch or squeeze along each direction and their
+mixtures, is a symmetric \(3\times3\) matrix \(X\), six numbers. Let a cell read it
+through channels: a unit direction \(u_i\), the reading \(u_i\cdot Xu_i\), and a
+weight \(w_i>0\), with \(\sum_iw_i=1\). Opposite directions give the same channel.
+With \(P_i=u_iu_i\T\) and the inner product \(\Tr(XY)\), the information of the
+readings is the operator \(\mathcal M=\sum_iw_i\,\ket{P_i}\bra{P_i}\) on the
+symmetric matrices, and its least eigenvalue \(\lambda_{\min}\) is the strength
+of the weakest reading.
+
+\begin{proposition}[Six even channels]
+\label{prop:channels}
+Reading every symmetric \(3\times3\) matrix needs at least six channels, and
+\(\lambda_{\min}\le\frac2{15}\) for any number of channels. Six channels reach
+\(\frac2{15}\) exactly when their weights are equal and their directions are the
+six axes of a regular icosahedron, up to rotation and reflection. The two ends of
+the six axes are twelve ports, and joining two ports whose directions have the
+cosine \(+1/\sqrt5\) gives the icosahedron of Proposition~\ref{prop:cell}.
+\tagProved
+\end{proposition}
+
+\begin{intuition}
+A symmetric matrix in three directions has six entries, so six readings are the
+fewest that fix it. Readings along two nearby directions repeat each other, and
+the matrix is then weakly read across them. The evenest six are six lines that all
+meet at one common angle, so that no pair is closer than any other. In three
+dimensions there is one such set, the six axes of the icosahedron, and their
+twelve ends are the ports of the cell.
+\end{intuition}
+
+\begin{proof}
+Each channel adds an operator of rank one on the six-dimensional space of
+symmetric matrices, so \(\mathcal M\) is invertible only with six channels or
+more. Let \(Q_i=P_i-\frac13I\), the part of \(P_i\) of trace zero, of squared
+length \(1-\frac23+\frac13=\frac23\). On the five-dimensional space of matrices of
+trace zero, \(\mathcal M\) is compressed to \(\sum_iw_i\ket{Q_i}\bra{Q_i}\), of
+trace \(\frac23\), so its least eigenvalue there, and with it \(\lambda_{\min}\),
+is at most \(\frac2{15}\). At equality the compression is \(\frac2{15}I\). Since
+\(\mathcal M-\frac2{15}I\) is positive and vanishes on that space, it does not mix
+that space with \(I\); so \(\sum_iw_iP_i=\frac13I\) and
+\(\mathcal M(X)=\frac1{15}(2X+\Tr(X)I)\), whose inverse is
+\(\mathcal M^{-1}(X)=\frac{15}2X-\frac32\Tr(X)I\). For six channels let \(F\) be
+the square matrix with the columns \(\sqrt{w_i}P_i\). Then \(\mathcal M=FF\T\) is
+invertible and \(F\T\mathcal M^{-1}F=I\). Its diagonal gives \(6w_i=1\), and its
+other entries give \((u_i\cdot u_j)^2=\frac15\) for \(i\ne j\): six lines at the
+one angle \(\arccos(1/\sqrt5)\approx63.43^\circ\). Choose the signs of the
+\(u_i\) so that \(u_1\cdot u_j>0\) for all \(j\), and write the Gram matrix as
+\(I+S/\sqrt5\) with \(S\) symmetric, zero on the diagonal and \(\pm1\) elsewhere.
+From \(\sum_iu_iu_i\T=2I\) the Gram matrix \(G\) obeys \(G^2=2G\), so
+\(S^2=5I\). The entries \((1,j)\) of \(S^2\) vanish, so among the other five lines
+each has the sign \(-1\) with exactly two others: the minus signs form a ring of
+five. This fixes \(S\) up to the numbering of the lines, hence the Gram matrix, hence the six lines up to rotation
+and reflection. The axes of the icosahedron have this Gram matrix by
+Proposition~\ref{prop:cell}. Among the twelve vectors \(\pm u_i\), each has the
+cosine \(+1/\sqrt5\) with exactly five others, which gives the stated incidence.
+\end{proof}
+
+The proposition takes the three directions, the readings along directions and the
+two goals, fewest channels first and then the strongest weakest reading, as given.
+It does not derive them. Given them, the twelve ports read three directions as
+evenly as any cell can. Each premise does work: four tetrahedral or three
+perpendicular axes cannot read all six entries, two turned copies of the six axes
+reach \(\frac2{15}\) with twelve axes and no icosahedron, and in two dimensions the same goals give
+three channels and six ports. An exact certificate checks the inequalities and all
+\(1{,}024\) sign patterns.
+
+\paragraph{Three directions from whole numbers.} The records of a cell are
+whole numbers, and three continuous directions arise from them as follows. Let \(u_1,\dots,u_6\) be one end of each of the six axes, and send a vector
+\(z\in\mathbb Z^6\) of axis readings to \(\iota(z)=\sum_iz_iu_i\in\mathbb R^3\).
+Write \(D_6\) for the integer vectors with an even sum, the axis readings of
+integer seam currents (Proposition~\ref{prop:d6}).
+
+\begin{theorem}[Three directions from whole numbers]
+\label{thm:completion}
+\begin{enumerate}[(a), itemsep=1pt, topsep=3pt]
+\item Under repeated mean repair \(M=I-\frac1{60}L\)
+(Proposition~\ref{prop:bands}) every load pattern \(x\) with total zero fades into
+the three slow directions:
+\(M^nx/\bigl(1-\frac{5-\sqrt5}{60}\bigr)^n\to\frac14Gx\).
+\item The map \(\iota\) is injective, and its image is dense in \(\mathbb R^3\).
+The same holds on \(D_6\).
+\item With the distance \(|\iota(z)-\iota(z')|\), the integer readings, and the
+readings in \(D_6\), form metric spaces whose completion is the Euclidean space
+\(\mathbb R^3\). The sixty turns act on it by rotations, and adding a record
+\(z'\) moves every point by the translation \(\iota(z')\).
+\end{enumerate}
+\tagLean
+\end{theorem}
+
+\begin{intuition}
+The axes of the cell point in directions whose coordinates involve the golden
+ratio \(\phi\). Whole numbers \(a\) and \(b\) give numbers \(a+b\phi\) that come as
+close as one likes to any real number, because \(\phi\) is no fraction. So the
+points that whole-number records reach crowd every region of three-dimensional
+space. Fill the gaps and the result is the ordinary space of three directions,
+with the sixty turns of the cell as its rotations and each further record as a
+shift. Repair, for its part, forgets every pattern of the cell except an arrow
+with three components, the slow band.
+\end{intuition}
+
+\begin{proof}
+(a) \(M\) multiplies the four bands of Proposition~\ref{prop:bands} by \(1\),
+\(1-\frac{5-\sqrt5}{60}\), \(\frac9{10}\) and \(1-\frac{5+\sqrt5}{60}\). A pattern
+with total zero has no constant part. After division by the second factor to the
+power \(n\), the slow part stays and the other two are multiplied by ratios below
+one, which tend to zero. The slow part is \(\frac14Gx\).
+
+(b) Take the axes along \((0,\pm1,\phi)\), \((\pm1,\phi,0)\) and
+\((\phi,0,\pm1)\), divided by \(\sqrt{\phi+2}\). Sums and differences of two
+axes in one group give \(2e_k\) and \(2\phi e_k\) for each coordinate direction
+\(e_k\), up to that factor. So the image contains every vector whose coordinates
+are \(2(a+b\phi)/\sqrt{\phi+2}\) with integers \(a,b\). These numbers are dense in
+the real line, so the image is dense. Write each axis as \(p+\phi q\) with
+rational \(p,q\in\mathbb Q^3\). The six vectors \((p,q)\in\mathbb Q^6\) are
+linearly independent, since the same sums and differences give twice every unit
+vector of \(\mathbb Q^6\). As \(\phi\) is irrational, \(\iota(z)=0\) forces both
+the rational part and the \(\phi\) part of \(\sum_iz_iu_i\) to vanish, so
+\(z=0\). The set \(D_6\) contains \(2\mathbb Z^6\), whose image is twice the image
+of \(\mathbb Z^6\) and so dense as well.
+
+(c) Since \(\iota\) is injective, the distance is a metric, and \(\iota\) is an
+isometry onto a dense subset of the complete space \(\mathbb R^3\), which is
+therefore the completion. A turn permutes the twelve ports, so it sends each
+\(u_i\) to some \(\pm u_j\) and maps the image to itself by a rotation of
+\(\mathbb R^3\). Finally \(\iota(z+z')=\iota(z)+\iota(z')\).
+\end{proof}
+
+The theorem concerns the response of one cell, a property of the computation. It
+gives no ruler and does not identify this completion with physical position. The
+three directions of space that observers describe come from their records, through
+the reconstruction of the spacetime paper \cite{ophEinstein}.
+
+\section{Agreeing without a common clock}
+\label{sec:sync}
+
+\begin{intuition}
+Two friends have no common watch. Each counts the pages of their own diary. They
+both saw the same lightning and, later, the same rainbow, and each wrote down the
+page. From these two entries each can translate the other's page numbers into
+their own. A third shared sight checks the translation: either its pages fit, or
+the two diaries do not run at one steady rate. Lamport's logical clocks order
+events by the messages between them \cite{Lamport1978}; shared events also fix
+the rate between two counts.
+\end{intuition}
+
+The model has no universal time (Section~\ref{sec:the-model}). An observer's clock
+is a count of its own records, and different counts are different clocks. Two
+observers compare clocks only at \emph{shared events}: records on both sides
+identified with the same public event. Let \(\tau_1\) and \(\tau_2\) be the readings of
+the two clocks at the records of a shared event, and suppose both clocks increase
+along each history.
+
+\begin{proposition}[Two shared events fix a comparison]
+\label{prop:clocks}
+\begin{enumerate}[(a), itemsep=1pt, topsep=3pt]
+\item One shared event \(e\) fixes no comparison: every map
+\(\tau\mapsto\tau_2(e)+\alpha(\tau-\tau_1(e))\) with \(\alpha>0\) matches it.
+\item Two shared events \(e,f\) with \(\tau_1(e)<\tau_1(f)\) and
+\(\tau_2(e)<\tau_2(f)\) fix exactly one map \(\tau\mapsto\alpha\tau+\beta\) with
+\(\alpha>0\) that matches both.
+\item A third shared event \(g\) agrees with this map exactly when
+\[
+\bigl(\tau_2(g)-\tau_2(e)\bigr)\bigl(\tau_1(f)-\tau_1(e)\bigr)
+=\bigl(\tau_2(f)-\tau_2(e)\bigr)\bigl(\tau_1(g)-\tau_1(e)\bigr).
+\]
+A pair of clocks that do not run at one steady rate relative to each other fails
+this test at some third event. \tagLean
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) Every such map sends \(\tau_1(e)\) to \(\tau_2(e)\). (b) The two conditions
+are two linear equations with
+\(\alpha=(\tau_2(f)-\tau_2(e))/(\tau_1(f)-\tau_1(e))>0\). (c) Insert
+\(\tau_1(g)\) in the map and multiply by \(\tau_1(f)-\tau_1(e)\ne0\). The Lean
+library gives a control pair of clocks, not affinely related, that the third
+event rejects.
+\end{proof}
+
+No theorem fixes the duration of one count: two declarations of the tick, one
+twice the other, give the same records and different frequencies in seconds. A
+value in seconds is a calibration. The level-\(202\) calibration counts one
+committed record as one Planck time, and every value in seconds carries it. How
+journals make shared events and agree on their order is the subject of the
+consensus paper \cite{ophConsensus}; how a patch of many cells reads a clock and a
+ruler from them is the subject of the spacetime paper \cite{ophEinstein}.
+
+\subsection{What an observer must keep}
+\label{sec:checkpoint}
+
+Suppose a computation of the screen is
+stopped and resumed elsewhere. What must be carried over so that the observers
+cannot tell? Call a \emph{checkpoint} of an observer its records, its state
+restricted to what it can access, its interface with its neighbours and the
+instruments that act on it in the future. Worker numbers, queue positions,
+timestamps and retries belong to the computation and are no part of it.
+
+\begin{theorem}[A checkpoint carries the future]
+\label{thm:checkpoint}
+Two checkpoints that agree give the same probabilities for every future history of
+records. If their accessible states differ by at most \(\varepsilon\) in trace
+distance and agree otherwise, every probability of a set of future histories
+differs by at most \(\varepsilon\). \tagProved
+\end{theorem}
+
+\begin{intuition}
+A paused game resumes the same on any machine if the board, the hands and the rules
+are copied. Which machine, which queue and which clock time the pause had do not
+enter. A small error in the copied board can never grow into a larger error in the
+odds of what happens next, since every move of the game can only blur differences.
+\end{intuition}
+
+\begin{proof}
+Every future probability is obtained by applying the same completely positive,
+trace-preserving maps of the future instruments to the accessible state and
+reading the records. Equal inputs give equal outputs. Such maps do not increase
+the trace distance, and the total variation distance of the record probabilities
+is at most the trace distance of the states.
+\end{proof}
+
+So the history an observer can record depends on its checkpoint alone, and the
+order in which a scheduler happens to serve other parts of the screen leaves no
+trace in it beyond what the checkpoint holds.
+
+\subsection{One direction of time}
+\label{sec:arrow}
+
+\begin{intuition}
+Why does time run one way, when the laws of motion run equally well backwards?
+The field step of this paper, too, can be undone stroke by stroke. The puzzle
+assumes that time is a line in a container along which one state of the world
+moves; then a direction has to be added by hand, for instance by a special start.
+Here time is no line in a container. An observer's clock is the count of its own
+records, as the page number of a diary is. Pages are added and never torn out, so
+the page number only grows. What leaves no page, such as the swing of the field,
+can run either way. The diary cannot.
+\end{intuition}
+
+\begin{proposition}[Records only accumulate]
+\label{prop:arrow}
+\begin{enumerate}[(a), itemsep=1pt, topsep=3pt]
+\item A repair writes a fresh record and changes no record written before it. A
+journal keeps every entry from each version to the next, and a version that adds
+nothing is never changed again.
+\item Along every history of repairs the sum of squared loads never rises. It
+falls by two at each strict repair, and no repair makes again the double that a
+strict repair removed.
+\item What the records leave out runs both ways. The field step is undone by its
+inverse, and under fair repair at rest the loads alone, read without their
+records, have the same statistics backwards as forwards.
+\end{enumerate}
+\tagProved
+\end{proposition}
+
+\begin{proof}
+(a) By locality a repair uses the two loads and its own fresh record and nothing
+else, so it writes on no earlier record. Version \(r+1\) of a journal is version
+\(r\) together with the entries it admits, and a version that admits nothing is
+final: this is part of the theorem on settled journals in the consensus paper
+\cite{ophConsensus}, checked in Lean for the law. (b) is
+Proposition~\ref{prop:lasting}(b). (c) Theorem~\ref{thm:step}(a) gives the
+inverse step. By Theorem~\ref{thm:stationary} the uniform law is in detailed
+balance, and a stationary process in detailed balance has the same law of paths
+when time is reversed.
+\end{proof}
+
+So the direction of time is the direction in which records grow. A clock counts
+records (Section~\ref{sec:the-model}), and the count can only rise. By (b) the
+settling of a uniformly random screen goes one way as well: doubles beside empty
+cells are used up and never come back. Two observers who both hold two shared
+events place them in the same order, because the order of records is one order
+for all observers and has no cycle \cite{ophConsensus}. So every comparison of
+Proposition~\ref{prop:clocks} has \(\alpha>0\), and all clocks of the screen run
+the same way. The proposition concerns records and clocks; the growth of entropy
+that large observers see around them is not derived here.
+
+\subsection{No frame to be at rest in}
+\label{sec:noframe}
+
+\begin{intuition}
+Every observer in uniform motion finds the same laws and the same speed of light,
+and nothing tells who is really at rest. This is a puzzle if space and time are a
+container: at rest then means at rest in the container, and somebody ought to be
+able to find it. The screen is no container. Picture pen friends who never meet
+and share no calendar. Each numbers the letters it writes, and each letter names
+the letters its writer had read. From the bundle anyone can tell who answered
+whom, and nothing else: not the hour at which a letter was written, and not who
+was at rest. A state of rest would be such an hour, and the letters do not
+contain it. A frame is a way of drawing the letters on a map, and every reader may
+draw its own.
+\end{intuition}
+
+\paragraph{The proof behind it.} Five steps carry the statement.
+\begin{enumerate}[leftmargin=*, itemsep=2pt, topsep=4pt]
+\item The state of the screen lists cells, loads, seams and records. It holds no
+position and no time (Section~\ref{sec:the-model}). \tagModel
+\item A clock is a count of one observer's records. One shared event fixes no
+comparison, two fix one increasing affine map, and the map from the second clock
+to the first is its inverse, so neither clock is singled out. No theorem fixes the
+duration of one count (Proposition~\ref{prop:clocks}). \tagLean
+\item The order in which the cells work leaves no trace. An observer's future
+records depend on its checkpoint alone (Theorem~\ref{thm:checkpoint}), and every
+order of work gives the same settled journals, with all their versions and
+suppliers \cite{ophConsensus}. So no record says which cells worked together, and
+no observer can read a schedule. \tagProved\ \tagLean
+\item The field singles out no velocity at long wavelengths. Long waves move at
+one speed in every direction (Proposition~\ref{prop:symbol}), and in the limit the
+field obeys the wave equation (Theorem~\ref{thm:refinement}). On a flat patch that
+equation keeps its form under rotations and under the Lorentz boosts of two space
+dimensions and one time with the speed \(c\): a wave pattern that moves uniformly
+obeys the same equation as one at rest. \tagProved, given the declared step.
+\item In the three dimensions that observers reconstruct, the sixty turns of the
+cell together with boosts along one direction leave only the round light cone, and
+the Lorentz group keeps the containment of the caps by which journals grow
+\cite{ophEinstein}. \tagProved
+\end{enumerate}
+Gorard made the same point for the models of Wolfram: when every order of updates
+gives one causal graph, a change of that order acts like a change of frame
+\cite{Wolfram2020,Gorard2020}. Zeeman showed that the maps keeping the causal order
+of Minkowski space are the Lorentz transformations, up to scale and translation
+\cite{Zeeman1964}. Here the order is read from records first, and the screen that
+writes them has no clock of its own.
+
+What is not claimed: the grid of the screen is visible at the scale of one cell. A
+wave of the step is slower by the fraction \(\frac7{288}\Delta^2|k|^2\)
+(Proposition~\ref{prop:symbol}), and balls of contacts on a flat patch are
+six-sided. A reading that resolves single cells could find the grid; a reading
+that averages over many cells meets corrections that fall as the square of the
+cell size over the wavelength. Causal set theory scatters its events at random
+for this reason \cite{BombelliHensonSorkin2009}; how the bounds from observation
+apply is treated in the spacetime paper \cite{ophEinstein}.
+
+\section{Relation to established work}
+\label{sec:relation}
+
+\begin{intuition}
+Most pieces of this paper have a long history: a world written on a surface,
+fields on the links of a lattice, the symmetry of the icosahedron, clocks that
+are compared by messages. OPH adds the place where they meet. Here one fair rule,
+executed by every cell, writes the field, and the cell that executes it has the
+icosahedral symmetry that shapes what the field can do.
+\end{intuition}
+
+\paragraph{The holographic principle.} 't~Hooft argued that the states of a region
+of space can be counted on its boundary, about one degree of freedom per Planck
+area \cite{tHooft1993}, and Susskind phrased this as the world being a hologram
+\cite{Susskind1995}; Bousso's review gives the covariant form and the evidence
+\cite{Bousso2002}. OPH takes the screen from this idea: a sphere of cells whose
+area counts what can be recorded. It differs in two ways. The screen is the
+computing substrate and the boundary of no given spacetime, and the
+three-dimensional world is what observers reconstruct from the screen's records,
+which the spacetime paper derives \cite{ophEinstein}. What this paper adds is the
+microphysics of the screen: one repair rule, forced by four requirements, and the
+field that its records carry.
+
+\paragraph{Holographic codes and tensor networks.} Almheiri, Dong and Harlow
+showed that bulk operators in AdS/CFT are encoded redundantly on the boundary, as
+in a quantum error-correcting code \cite{ADH2015}, and Pastawski, Yoshida, Harlow
+and Preskill built exact codes of this kind from networks of perfect tensors
+\cite{PYHP2015}. Swingle read the network of entanglement renormalization as a
+discrete geometry \cite{Swingle2012}. OPH shares the picture of a bulk recovered
+from boundary patches. In these constructions the network is a state that is given
+and the bulk is anti-de Sitter space; here the network is a fixed sphere of cells
+whose contents change by repair, no bulk is given, and the records that observers
+compare are the data from which any bulk is reconstructed.
+
+\paragraph{Toric code and string nets.} Kitaev's toric code imposes a vertex
+constraint and a plaquette constraint on spins on the links of a lattice, and its
+excitations are charges and fluxes \cite{Kitaev2003}. Levin and Wen generalised
+this to string nets, whose condensation yields gauge fields and anyons
+\cite{LevinWen2005}. The screen has the same skeleton: a balance at every cell
+(Proposition~\ref{prop:gauss}) and a circulation at every face
+(Lemma~\ref{lem:circulation}). In those models the constraints hold in a ground
+state of an energy; here every repair writes the balance exactly, so it is a
+property of the motion. On a sphere the circulations leave no topological
+degeneracy, and the field of this paper is a real number on every seam.
+
+\paragraph{Lattice gauge theory.} Wilson put gauge fields on the links of a
+lattice with the plaquette energy \cite{Wilson1974}, and Kogut and Susskind gave
+the Hamiltonian form, with the electric field on the links, Gauss's law at the
+sites and the magnetic flux on the plaquettes \cite{KogutSusskind1975}. Yee's
+leapfrog integrates Maxwell's equations on a staggered grid \cite{Yee1966}. The
+field of Section~\ref{sec:step} is the abelian Kogut--Susskind field on the graph
+of contacts, with the corner areas as weights and Yee's leapfrog as the step;
+discrete exterior calculus supplies the general frame
+\cite{Desbrun2005,TeixeiraChew1999}. This paper adds that the charges and the
+Gauss readings are written by the repair law itself, that the step keeps exactly
+one local bracket (Theorem~\ref{thm:bracket}), that three demands on one cell
+select the plaquette action (Proposition~\ref{prop:action}), and that the field
+converges to the wave equation on the surface of the icosahedron
+(Theorem~\ref{thm:refinement}).
+
+\paragraph{The icosahedron.} Klein studied the sixty turns of the icosahedron and
+their invariant forms, among them the form of the twelve vertices
+\cite{Klein1884}. Its harmonic version is the rank-six pattern of
+Theorem~\ref{thm:multipole}. The double cover of these turns, the binary
+icosahedral group, is the group that the McKay correspondence attaches to the
+affine diagram \(E_8\) \cite{McKay1980}. This paper uses the turns themselves:
+they sort the pairs of ports (Theorem~\ref{thm:commutant}), give the cell its
+three slow directions and fix the first direction a wave can notice. The six axes
+of the icosahedron are also the largest set of lines in space that meet at one
+common angle, which is why they read a quadratic response most evenly
+(Proposition~\ref{prop:channels}). Their coordinates contain the golden ratio, so the
+whole-number combinations of the six axes lie densely in space
+(Theorem~\ref{thm:completion}).
+
+\paragraph{Probability, Bell and clocks.} The averaging theorem of fair repair is
+the central limit theorem of Kipnis and Varadhan \cite{KipnisVaradhan1986}, the
+least-energy field is Thomson's principle \cite{DoyleSnell1984}, and the step
+bound is the condition of Courant, Friedrichs and Lewy \cite{CFL1928}. The
+settings of Proposition~\ref{prop:bell} enter the inequality of Clauser, Horne,
+Shimony and Holt \cite{CHSH1969} and stay below Tsirelson's bound
+\cite{Cirelson1980}. Lamport ordered the events of a distributed system by the
+messages between them \cite{Lamport1978}. OPH has no global clock either, and
+Proposition~\ref{prop:clocks} adds what two shared events fix and what a third
+tests.
+
+\paragraph{Frames and the direction of time.} Section~\ref{sec:noframe} rests on
+three earlier results: Gorard's observation that in the models of Wolfram a change
+in the order of updates acts like a change of reference frame
+\cite{Wolfram2020,Gorard2020}, Zeeman's theorem that causal order fixes the
+Lorentz group \cite{Zeeman1964}, and the theorem of Bombelli, Henson and Sorkin
+that a random sprinkling of events singles out no frame
+\cite{BombelliHensonSorkin2009}. The screen adds a state without positions or
+times and clocks that count records. For the direction of time OPH needs no
+special start: every clock counts records, and records only accumulate
+(Proposition~\ref{prop:arrow}).
+
+\paragraph{Lasting units.} The excitations of the toric code are violations of
+its constraints that local operations can move but not remove one at a time
+\cite{Kitaev2003}. The singles of the law share one property with them: no repair
+removes one, and they appear only in pairs (Proposition~\ref{prop:lasting}).
+The reason here is simpler, a whole unit that fair sharing cannot divide.
+
 \section{What is proved and what remains}
 \label{sec:end}
 
@@ -810,6 +1982,20 @@ on the corners of the screen. With the step~\eqref{eq:step} they form a reversib
 field of finite speed, and under refinement its modes, pulses and ground state
 converge to those of the free wave equation in two space dimensions and one time.
 
+Inside one cell, the sixty turns sort the twelve ports into four kinds of pairs.
+They leave three slow directions under fair repair, no preferred direction below
+angular rank six, one parity bit that seam currents cannot move, Coulomb's law
+with its least-energy field, and one local action with one reversible motion.
+Between cells, two shared events fix how two observers' clocks compare and a third
+tests it, and a checkpoint carries everything an observer's future depends on.
+A unit that fair repair cannot share out is never removed and moves with its whole
+charge. Records only accumulate while the motions that write none can run
+backwards, so every clock runs one way, and no record shows a schedule or, above
+the scale of a cell, a state of rest. Six channels read a quadratic response in
+three directions most evenly along the six axes of the icosahedron, whose twelve
+ends are the ports of the cell. Whole-number readings along these axes fill
+the space of three directions densely, and its completion is Euclidean space.
+
 In terms of records: observers around a region read its charge from their seams.
 If their seam and face values follow the step, a disturbance \(n\) rings away
 cannot reach them before step \(n\), long waves arrive equally fast from all
@@ -824,34 +2010,118 @@ Table~\ref{tab:check} says where each step can be checked. In the root folder of
 public repository \cite{ophrepo}, one command,
 \mbox{\texttt{python3 -m model -{}-full}}, repeats the checks of the law.
 
-\begin{table}[!ht]
-\centering
-\small
+{\small\setlength{\LTcapwidth}{\textwidth}
+\begin{longtable}{@{}L{5.5cm}L{1.6cm}L{8.4cm}@{}}
 \caption{Where to check each step. The entries on the right are links.}
-\label{tab:check}
-\begin{tabular}{@{}L{6.9cm}L{2.2cm}L{6.1cm}@{}}
+\label{tab:check}\\
 \toprule
 Step & Kind & Source\\
 \midrule
-One fair repair, Theorem~\ref{thm:fair} & proved & proof above\\
+\endfirsthead
+\toprule
+Step & Kind & Source\\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+One fair repair, Theorem~\ref{thm:fair}, and what a repair may keep coherent,
+Proposition~\ref{prop:coherent} & proved & proofs above\\
 The law repairs in this way, on all \(49\) pairs of contents & model &
 \lawref{SPEC.md}{specification}, \lawref{checks.py}{exact check of the rule}\\
 Pair from a double, local balance, Propositions~\ref{prop:strict}
 and~\ref{prop:gauss} & proved & proofs above; \lawref{checks.py}{exact check of the
 rule}\\
+What repair cannot remove, Proposition~\ref{prop:lasting} & proved, Lean & proof
+above; \leanref{ObserverPatchHolography/DirectedSeamRepair}{\lean{pairTotal\_forward},
+\lean{output\_agreement\_or\_unit\_residual}, \lean{two\_mul\_quadratic\_drop},
+\lean{quadraticLoad\_forward\_strict}}; \lawref{checks.py}{exact check of the rule}\\
 Twelve corners, free values, Proposition~\ref{prop:twelve} and
 Lemma~\ref{lem:circulation} & proved & proofs above\\
 The field step, Theorem~\ref{thm:step} & proved & proof above; in Lean
 \leanref{Screen/AreaWeightedFaceStep}{\lean{step\_conserves\_form}, \lean{area\_weighted\_identity},
 \lean{form\_lower\_bound}, \lean{step\_stable}},
 \leanref{Screen/FaceStepCone}{\lean{kick\_support\_le}}\\
+One bracket, the field outruns a journal, Theorem~\ref{thm:bracket} and
+Corollary~\ref{cor:cone} & proved & proofs above;
+\leanref{Screen/FaceStepCone}{\lean{support\_pow\_le}}\\
 The fine screen, Proposition~\ref{prop:symbol}, Theorem~\ref{thm:refinement} and
-Corollary~\ref{cor:regular-gaussian} & proved & proofs above\\
+Corollary~\ref{cor:regular-gaussian} & proved & proofs above; no finite canonical
+pair, \leanref{EventAlgebra/ObserverProtocol}{\lean{no\_finite\_ccr}}\\
 Figure~\ref{fig:drum}, and the identities of Theorem~\ref{thm:step} on levels \(0\)
 to \(4\) & computed & \coderef{screen_field/drum.py}{program for the figure}\\
-\bottomrule
-\end{tabular}
-\end{table}
+The cell and its turns, Proposition~\ref{prop:cell} & proved, Lean &
+\leanref{Screen/PortFrameGram}{\lean{degree\_five}, \lean{antipode\_fixed\_point\_free},
+\lean{gram\_sq}}, \leanref{Screen/A5PortAction}{\lean{perms\_length},
+\lean{adjacency\_preserved}, \lean{transitive\_on\_ports}};
+\coderef{a5_closure/echosahedral_selector_certificate.py}{incidence certificate}\\
+Four kinds of pairs, Theorem~\ref{thm:commutant} & proved, Lean &
+\leanref{Screen/A5Commutant}{\lean{commutant\_decomposition},
+\lean{orbitals\_independent}, \lean{equivariant\_iff\_commutes}},
+\leanref{Screen/PortGramRepairBand}{\lean{adjacency\_eigenvalues}}\\
+Three slow directions, Proposition~\ref{prop:bands} & proved, Lean &
+\leanref{Screen/PortGramRepairBand}{\lean{portGram\_eq\_four\_p3},
+\lean{portGram\_galois\_eq\_four\_p3prime}, \lean{laplacian\_eigenvalues}},
+\leanref{Screen/DiscreteCoulombGreen}{\lean{uniformSeamRepair\_eq\_id\_sub\_realLaplacian}}\\
+The slow projector, the \(924\) half-filled loads, the two frames of the service &
+model & \lawref{SPEC.md}{specification}, \lawref{checks.py}{exact checks}\\
+Fair repair at rest, Theorem~\ref{thm:stationary} & proved; rates supplied &
+proof above; a four-port witness in Lean,
+\leanref{Thermodynamics/NativeRepairFourCycle}{\lean{stationary\_uniform},
+\lean{static\_covariance}, \lean{poisson\_solution}, \lean{green\_covariance}}\\
+The first direction the cell can tell, Theorem~\ref{thm:multipole} & proved, Lean &
+\leanref{Screen/A5AngularMultiplets}{\lean{branching\_table},
+\lean{first\_nonconstant\_invariant\_at\_six}},
+\leanref{Screen/A5PrimitivePortPrediction}{\lean{b6\_over\_c4\_squared}},
+\leanref{Screen/SeamCurrentEdge30Moment}{\lean{I6\_vertex\_normalization},
+\lean{seamMoment6\_eq}, \lean{seam\_coefficients\_eq\_edge30}};
+\coderef{a5_fingerprint/a5_multipole_fixed_point_certificate.py}{multipole certificate},
+\coderef{a5_fingerprint/spin_six_primitive_port_prediction.py}{port kernel},
+\coderef{a5_fingerprint/seam_current_edge_prediction.py}{seam kernel}\\
+What currents can move, Proposition~\ref{prop:d6} & proved, Lean &
+\leanref{Screen/SeamCurrentCarrierQuotient}{\lean{exists\_seamCurrent\_iff\_even},
+\lean{axisParity\_eq\_zero\_iff\_in\_image}}\\
+Coulomb's law in one cell, Proposition~\ref{prop:coulomb} & proved, Lean &
+\leanref{Screen/DiscreteCoulombGreen}{\lean{laplacian\_mul\_green},
+\lean{greenNumZ\_distance}, \lean{coulombField\_gauss}, \lean{thomson\_minimum}};
+\coderef{electromagnetism/discrete_coulomb_green.py}{exact replay}\\
+One action and one motion, Proposition~\ref{prop:action} & proved, Lean &
+\leanref{Screen/LocalFaceMaxwellAction}{\lean{ker\_faceCurvature\_eq\_gradient},
+\lean{faceCurvature\_range\_finrank}, \lean{localKineticZ\_five\_per\_row},
+\lean{localSourcedAction\_gauge\_invariant\_iff}},
+\leanref{Screen/TemporalMaxwellEvolution}{\lean{energy\_conserved}},
+\leanref{Screen/ScaledMaxwellStability}{\lean{committed\_courant\_sharp},
+\lean{zeroCurrentElectricEnergyBounded\_iff\_window}};
+\coderef{maxwell_local_selection/certificate.py}{selection certificate},
+\coderef{electromagnetism/local_face_maxwell_action.py}{exact replay}\\
+Twelve settings, Proposition~\ref{prop:bell} & proved & proof above; the count by
+enumeration\\
+Six even channels, Proposition~\ref{prop:channels} & proved & proof above;
+\coderef{carrier_selection_reduction/certificate.py}{exact certificate},
+\coderef{carrier_selection_reduction/results.json}{receipt}\\
+Three directions from whole numbers, Theorem~\ref{thm:completion} & proved, Lean &
+\leanref{Screen/PortGramRepairBand}{\lean{portGram\_eq\_four\_p3}, \lean{p3\_repair\_eigen}},
+\leanref{Screen/PrimitivePortFrameQuotient}{\lean{integerFrame\_injective},
+\lean{integerFrame\_denseRange}, \lean{pointEuclideanFrame\_isometry}},
+\leanref{Screen/SeamCurrentCarrierQuotient}{\lean{d6Position\_injective},
+\lean{d6Position\_denseRange}, \lean{d6Position\_isometry}}\\
+Two shared events fix a comparison, Proposition~\ref{prop:clocks} & proved, Lean &
+\leanref{Time/ClockComparison}{\lean{onePoint\_not\_unique},
+\lean{calibration\_unique}, \lean{affineConsistent\_iff\_crossMultiplication},
+\lean{nonAffineControlThird\_isRejected}}; the tick,
+\leanref{Thermodynamics/PhysicalCalibrationImport}{\lean{tick\_declaration\_not\_forced}}\\
+A checkpoint carries the future, Theorem~\ref{thm:checkpoint} & proved & proof above\\
+Records only accumulate, Proposition~\ref{prop:arrow} & proved, Lean & journals
+keep their entries, \lawref{Consensus.lean}{\texttt{Journal.keeps}},
+\lawref{Consensus.lean}{\texttt{Journal.sealed\_forever}}; one order for all
+observers, \leanref{EventAlgebra/ObserverProtocol}{\lean{shared\_order\_least}},
+\leanref{ObserverPatchHolography/Provenance/SemanticEventProvenance}{\lean{generatedBeforeEq\_isPartialOrder}}\\
+No frame to be at rest in, Section~\ref{sec:noframe} & proved, Lean & every order
+of work gives one history,
+\leanref{ObserverPatchHolography/AbstractRewriting}{\lean{newman\_unique\_nf}},
+\lawref{Consensus.lean}{\texttt{Journal.consensus}}; the tick,
+\leanref{Thermodynamics/PhysicalCalibrationImport}{\lean{tick\_declaration\_not\_forced}};
+the light cone and the caps, spacetime paper \cite{ophEinstein}\\
+\end{longtable}}
 
 \begin{thebibliography}{99}
 \setlength{\itemsep}{2pt}
@@ -901,6 +2171,124 @@ Maxwell's equations in isotropic media,''
 D.~Boffi, ``Finite element approximation of eigenvalue problems,''
 \emph{Acta Numerica} \textbf{19} (2010), 1--120.
 \url{https://doi.org/10.1017/S0962492910000012}.
+
+
+\bibitem{KogutSusskind1975}
+J.~Kogut and L.~Susskind, ``Hamiltonian formulation of Wilson's lattice gauge
+theories,'' \emph{Physical Review D} \textbf{11} (1975), 395--408.
+\url{https://doi.org/10.1103/PhysRevD.11.395}.
+
+\bibitem{Wilson1974}
+K.~G.~Wilson, ``Confinement of quarks,''
+\emph{Physical Review D} \textbf{10} (1974), 2445--2459.
+\url{https://doi.org/10.1103/PhysRevD.10.2445}.
+
+\bibitem{Desbrun2005}
+M.~Desbrun, A.~N.~Hirani, M.~Leok, and J.~E.~Marsden, ``Discrete exterior
+calculus,'' 2005. arXiv:math/0508341.
+
+\bibitem{TeixeiraChew1999}
+F.~L.~Teixeira and W.~C.~Chew, ``Lattice electromagnetic theory from a
+topological viewpoint,'' \emph{Journal of Mathematical Physics} \textbf{40}
+(1999), 169--187. \url{https://doi.org/10.1063/1.532767}.
+
+\bibitem{CFL1928}
+R.~Courant, K.~Friedrichs, and H.~Lewy, ``\"Uber die partiellen
+Differenzengleichungen der mathematischen Physik,'' \emph{Mathematische Annalen}
+\textbf{100} (1928), 32--74. \url{https://doi.org/10.1007/BF01448839}.
+
+\bibitem{DoyleSnell1984}
+P.~G.~Doyle and J.~L.~Snell, \emph{Random Walks and Electric Networks},
+Mathematical Association of America, 1984. arXiv:math/0001057.
+
+\bibitem{KipnisVaradhan1986}
+C.~Kipnis and S.~R.~S.~Varadhan, ``Central limit theorem for additive functionals
+of reversible Markov processes and applications to simple exclusions,''
+\emph{Communications in Mathematical Physics} \textbf{104} (1986), 1--19.
+\url{https://doi.org/10.1007/BF01210789}.
+
+\bibitem{Zaslavsky1982}
+T.~Zaslavsky, ``Signed graphs,'' \emph{Discrete Applied Mathematics} \textbf{4}
+(1982), 47--74. \url{https://doi.org/10.1016/0166-218X(82)90033-6}.
+
+\bibitem{Klein1884}
+F.~Klein, \emph{Vorlesungen \"uber das Ikosaeder und die Aufl\"osung der
+Gleichungen vom f\"unften Grade}, Teubner, Leipzig, 1884.
+
+\bibitem{McKay1980}
+J.~McKay, ``Graphs, singularities, and finite groups,'' in \emph{The Santa Cruz
+Conference on Finite Groups}, American Mathematical Society, 1980, 183--186.
+\url{https://doi.org/10.1090/pspum/037/604577}.
+
+\bibitem{CHSH1969}
+J.~F.~Clauser, M.~A.~Horne, A.~Shimony, and R.~A.~Holt, ``Proposed experiment to
+test local hidden-variable theories,'' \emph{Physical Review Letters} \textbf{23}
+(1969), 880--884. \url{https://doi.org/10.1103/PhysRevLett.23.880}.
+
+\bibitem{Cirelson1980}
+B.~S.~Cirel'son, ``Quantum generalizations of Bell's inequality,''
+\emph{Letters in Mathematical Physics} \textbf{4} (1980), 93--100.
+\url{https://doi.org/10.1007/BF00417500}.
+
+\bibitem{Lamport1978}
+L.~Lamport, ``Time, clocks, and the ordering of events in a distributed system,''
+\emph{Communications of the ACM} \textbf{21} (1978), 558--565.
+
+\bibitem{tHooft1993}
+G.~'t~Hooft, ``Dimensional reduction in quantum gravity,'' 1993.
+arXiv:gr-qc/9310026.
+
+\bibitem{Susskind1995}
+L.~Susskind, ``The world as a hologram,'' \emph{Journal of Mathematical Physics}
+\textbf{36} (1995), 6377--6396. \url{https://doi.org/10.1063/1.531249}.
+
+\bibitem{Bousso2002}
+R.~Bousso, ``The holographic principle,'' \emph{Reviews of Modern Physics}
+\textbf{74} (2002), 825--874. \url{https://doi.org/10.1103/RevModPhys.74.825}.
+
+\bibitem{ADH2015}
+A.~Almheiri, X.~Dong, and D.~Harlow, ``Bulk locality and quantum error correction
+in AdS/CFT,'' \emph{Journal of High Energy Physics} \textbf{2015}, 163.
+\url{https://doi.org/10.1007/JHEP04(2015)163}.
+
+\bibitem{PYHP2015}
+F.~Pastawski, B.~Yoshida, D.~Harlow, and J.~Preskill, ``Holographic quantum
+error-correcting codes: toy models for the bulk/boundary correspondence,''
+\emph{Journal of High Energy Physics} \textbf{2015}, 149.
+\url{https://doi.org/10.1007/JHEP06(2015)149}.
+
+\bibitem{Swingle2012}
+B.~Swingle, ``Entanglement renormalization and holography,'' \emph{Physical
+Review D} \textbf{86} (2012), 065007. \url{https://doi.org/10.1103/PhysRevD.86.065007}.
+
+\bibitem{Kitaev2003}
+A.~Yu.~Kitaev, ``Fault-tolerant quantum computation by anyons,'' \emph{Annals of
+Physics} \textbf{303} (2003), 2--30. \url{https://doi.org/10.1016/S0003-4916(02)00018-0}.
+
+\bibitem{Wolfram2020}
+S.~Wolfram, ``A class of models with the potential to represent fundamental
+physics,'' \emph{Complex Systems} \textbf{29} (2020), 107--536.
+\url{https://doi.org/10.25088/ComplexSystems.29.2.107}.
+
+\bibitem{Gorard2020}
+J.~Gorard, ``Some relativistic and gravitational properties of the Wolfram
+model,'' \emph{Complex Systems} \textbf{29} (2020), 599--654.
+\url{https://doi.org/10.25088/ComplexSystems.29.2.599}.
+
+\bibitem{Zeeman1964}
+E.~C.~Zeeman, ``Causality implies the Lorentz group,'' \emph{Journal of
+Mathematical Physics} \textbf{5} (1964), 490--493.
+\url{https://doi.org/10.1063/1.1704140}.
+
+\bibitem{BombelliHensonSorkin2009}
+L.~Bombelli, J.~Henson, and R.~D.~Sorkin, ``Discreteness without symmetry
+breaking: a theorem,'' \emph{Modern Physics Letters A} \textbf{24} (2009),
+2579--2587. \url{https://doi.org/10.1142/S0217732309031958}.
+
+\bibitem{LevinWen2005}
+M.~A.~Levin and X.-G.~Wen, ``String-net condensation: a physical mechanism for
+topological phases,'' \emph{Physical Review B} \textbf{71} (2005), 045110.
+\url{https://doi.org/10.1103/PhysRevB.71.045110}.
 
 \end{thebibliography}
 

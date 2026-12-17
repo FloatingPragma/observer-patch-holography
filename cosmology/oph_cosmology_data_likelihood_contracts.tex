@@ -42,9 +42,9 @@ What has to be on the table before a theory meets cosmological data? We argue th
 measured, how the errors hang together, and what is left free. Each has a small theorem behind it. An interval that is wide
 enough always contains a member of a family of candidates. Galaxy surveys measure ratios, never lengths. Shared errors change the
 score of the same misses. Predictions that differ by a common factor cannot be told apart once that factor is free. One example
-shows the weight of the four answers. The same prediction, a cosmic vacuum rate from the size of a sphere, meets the same
+shows the weight of the four answers. The same value, a cosmic vacuum rate from the size of a sphere, meets the same
 thirteen galaxy distances and receives four verdicts, from excellent to excluded. All four are computed correctly. One of them
-answers the question that was asked, and there the prediction comes out too low by 4.3 standard deviations.
+answers the question that was asked, and there the value comes out too low by 4.3 standard deviations.
 \end{abstract}
 
 \section{The argument in one page}
@@ -60,20 +60,21 @@ place, and the four questions are the same.
 \item \emph{What was put in?} A family of candidates whose members differ by factors of two always has a member in an interval
 whose ends differ by two or more. Such a hit is an input and no success (Proposition~\ref{prop:ladder}). \tagProved
 \item \emph{What is measured?} Galaxy surveys compare distances with one common ruler. Their ratios fix the matter share and the
-product of expansion rate and ruler, and nothing else (Proposition~\ref{prop:map}). \tagProved
+product of expansion rate and ruler, and nothing else (Proposition~\ref{prop:map}); one ratio alone shows whether the expansion
+sped up (Proposition~\ref{prop:coast}). \tagProved
 \item \emph{How do the errors hang together?} The same two misses count for less when their errors tend to agree and for more when
 they tend to oppose each other (Proposition~\ref{prop:correlated}). \tagProved
 \item \emph{What is left free?} With one free common factor, predictions that differ by a factor score the same on all data
 (Theorem~\ref{thm:free-scale}). \tagProved
-\item One prediction is the example: the vacuum rate of a sphere of \(20\cdot4^{202}\) cells, with the cell area and the reading of
-the sphere as our horizon put in by hand. \tagSupplied
+\item One value is the example: the vacuum rate of a sphere of \(20\cdot4^{202}\) cells, the observers' horizon
+(Section~\ref{sec:input}). \tagSupplied
 \item Scored four times against the same survey, it receives four verdicts (Figure~\ref{fig:verdicts}).
 \ophtag{ophnative}{measured}
 \end{enumerate}
 
 \begin{figure}[ht]
 \centering
-\begin{tikzpicture}[x=-1.02cm,y=0.78cm]
+\begin{tikzpicture}[x=-1.02cm,y=0.66cm]
   \fill[ophfail!8] (-9,-0.55) rectangle (-1.301,3.55);
   \foreach \x/\l in {0/1,1/0.1,2/0.01,3/10^{-3},4/10^{-4},5/10^{-5},6/10^{-6},7/10^{-7},8/10^{-8},9/10^{-9}}
     {\draw[black!12] (-\x,-0.55)--(-\x,3.55); \node[font=\footnotesize,anchor=north] at (-\x,-0.6) {\(\l\)};}
@@ -87,20 +88,27 @@ the sphere as our horizon put in by hand. \tagSupplied
   \node[oph] at (-0.548,2.0) {}; \node[std,inner sep=3.6pt,fill=none] at (-0.548,2) {};
   \node[oph] at (-1.373,1) {};  \node[std] at (-0.903,1) {};
   \node[oph] at (-4.737,0) {};  \node[std] at (-2.564,0) {};
-  \node[font=\footnotesize,anchor=north] at (-4.5,-1.15) {probability of a fit at least this bad, if the prediction is true};
+  \node[font=\footnotesize,anchor=north] at (-4.5,-1.15) {probability of a fit at least this bad, if the value is true};
   \node[oph] at (-1.6,-2.15) {}; \node[font=\footnotesize,anchor=west] at (-1.75,-2.15) {\(55.27\), the sphere};
   \node[std] at (-4.9,-2.15) {}; \node[font=\footnotesize,anchor=west] at (-5.05,-2.15) {\(55.77\), Planck's central value};
 \end{tikzpicture}
-\caption{One prediction, four verdicts. The vacuum rate \(55.27\kms\) of the level 202 sphere (blue) meets the thirteen galaxy
-distances of the DESI survey. From row to row only the treatment of two other numbers changes, the share of matter and the length
-of the ruler. The open circles are Planck's central value in the same treatment.}
+\caption{One value, four verdicts. The vacuum rate \(55.27\kms\) of the level 202 sphere (blue) meets the thirteen galaxy
+distances of the Dark Energy Spectroscopic Instrument (DESI) survey. Rows differ in the treatment of the matter share and the ruler. Open circles:
+Planck's central value.}
 \label{fig:verdicts}
 \end{figure}
 
-In Observer Patch Holography (OPH) observers read the settled records on the surface of a sphere as one shared four-dimensional
-spacetime with gravity, and the hypothesis about us is that our Universe is the level 202 sphere, with \(20\cdot4^{202}\) cells.
-This paper serves both parts: it says how their cosmological numbers may be compared with data. The four questions hold for every
-theory.
+In Observer Patch Holography (OPH) observers read the settled records on a sphere as one shared four-dimensional spacetime
+with gravity, and the hypothesis is that our Universe is the level 202 sphere, with \(20\cdot4^{202}\) cells. This paper says how its cosmological
+numbers may be compared with data. In the example all data were public before the number was computed, so the comparison is a
+test and no prediction, and the first question comes first. Two numbers are registered as predictions before the data that
+decide them (Section~\ref{sec:ledger}).
+
+\medskip\noindent\textbf{What becomes natural.}\enspace Take a verdict as a property of the number alone, and
+Figure~\ref{fig:verdicts} is a puzzle: one value, four verdicts, all computed correctly. With the comparison first it has a plain
+reason: a verdict belongs to the number together with four answers, as with the stranger. The hard step is
+Theorem~\ref{thm:free-scale}: with a common factor free, a prediction and all its multiples score the same on any data. All are proved here in a few lines. In the treatment that answers the question asked, the sphere's
+rate is \(4.3\) standard deviations too low.
 
 \section{What was put in?}
 \label{sec:input}
@@ -108,12 +116,13 @@ theory.
 \begin{intuition}
 Drop a comb on a stick. If the stick is longer than the gap between two teeth, some tooth always lies on it. Nobody admires the
 comb. If the stick is much shorter than the gap, a tooth on it means something. So the first thing to ask about a hit is how long
-the stick was, compared with the gap.
+the stick was, compared with the gap. Particle physicists know this as the look-elsewhere effect.
 \end{intuition}
 
 A sphere of level \(L\) has \(20\cdot4^L\) cells of a fixed area \(P\,\ell_{\mathrm P}^2\), with \(\ell_{\mathrm P}\) the Planck
-length and \(P=1.63097\) a calibrated input. If its area \(A\) is read as the area of a cosmic horizon, the vacuum density and the
-expansion rate that remains when all matter has thinned out are
+length and \(P=1.63097\) the value that the measured electromagnetic coupling gives. The sphere bounds the world that every
+observer reconstructs from its records, so its area \(A\) is the area of the observers' horizon. The vacuum density and the
+expansion rate that remains when all matter has thinned out are then
 \[
  \Lambda=\frac{12\pi}{A} ,\qquad H_\Lambda=c\sqrt{\Lambda/3} .
 \]
@@ -132,10 +141,12 @@ On a logarithmic scale the candidates are points at distance one, and the interv
 length one or more meets every such set of points. A shorter one covers the fraction \(\log_2(b/a)\) of all positions.
 \end{proof}
 
-Ratios of galaxy distances together with the ages of old stars in distant galaxies confine \(H_\Lambda\) to
-\(39.03\)--\(90.97\kms\)~\cite{sky}. The ends differ by a factor \(2.33\), so some level had to fall inside. It is level 202, and
-this is how the level is chosen. The number 202 is an input taken from the sky. What the sky can test afterwards is the value
-\(55.27\) inside the band. The sharpest public data narrow the rate to \(56.18\)--\(57.67\kms\) (Section~\ref{sec:verdicts}). The
+Two distances along the line of sight, in units of one ruler, fix the ratio of matter to vacuum, and the ages of galaxies at
+three redshifts fix the scale; together they confine \(H_\Lambda\) to \(39.03\)--\(90.97\kms\) at \(95\%\)~\cite{ophVacuum}. The ends differ by a factor \(2.33\), so some level had to fall inside. It is level 202,
+the one whole number these data admit; one split more or fewer would change \(\Lambda\) by a factor of four. The number 202 is an
+input taken from the sky. What the sky can test afterwards is the value
+\(55.27\) inside the band. The sharpest public data narrow the rate to \(56.18\)--\(57.67\kms\), the \(95\%\) interval of the fourth treatment of
+Section~\ref{sec:verdicts}. The
 end points differ by \(2.7\%\). A ladder at random would hit so short an interval four times in a hundred. The ladder of
 spheres misses it, at \(2.9\%\) below its centre.
 
@@ -143,8 +154,8 @@ spheres misses it, at \(2.9\%\) below its centre.
 
 \begin{intuition}
 A photograph of a house without a person in it shows proportions. The door is a third of the wall, and no metre appears anywhere. A
-survey of galaxies is such a photograph. It compares distances with one ruler that is printed into the pattern of the galaxies, and
-the length of this ruler is not in the picture.
+survey of galaxies is such a photograph. It compares distances with one ruler printed into the pattern of the galaxies, whose length is
+not in the picture.
 \end{intuition}
 
 Sound in the early universe left a preferred distance between galaxies, the ruler \(r_d\). At a redshift \(z\) the survey reads
@@ -158,8 +169,7 @@ matter share \(\Omega_m\) and a constant vacuum,
 
 \begin{proposition}[What a galaxy survey can tell]
 \label{prop:map}
-All ratios of the survey depend on the two numbers \(\Omega_m\) and \(H_0r_d\) alone. The quotient \(D_M/D_H\) at one redshift
-depends on \(\Omega_m\) alone. The vacuum rate is \(H_\Lambda=H_0\sqrt{1-\Omega_m}\), so it becomes a statement about the survey only
+All ratios of the survey depend on \(\Omega_m\) and \(H_0r_d\) alone, and \(D_M/D_H\) at one redshift on \(\Omega_m\) alone. The vacuum rate is \(H_\Lambda=H_0\sqrt{1-\Omega_m}\), so it becomes a statement about the survey only
 after a matter share and a ruler have been supplied.
 \end{proposition}
 
@@ -171,6 +181,31 @@ matter term in \(E\) vanishes and \(H\to H_0\sqrt{1-\Omega_m}\).
 So the sentence ``the sphere predicts the galaxy distances'' is unfinished. A common choice finishes it with Planck's matter share
 \(\Omega_m=0.3153\)~\cite{planckVI} and the ruler \(r_d=147.05\) megaparsecs, which standard sound gives for Planck's
 densities~\cite{desi}. Then the sphere has \(H_0=66.79\kms\), next to Planck's own central value of \(67.4\kms\).
+
+One fact needs neither a ruler nor a matter share: whether the expansion has sped up.
+
+\begin{proposition}[Acceleration from one ratio]
+\label{prop:coast}
+In a flat universe whose expansion never sped up since redshift \(z\), \(D_M(z)/D_H(z)\ge(1+z)\ln(1+z)\). Constant speed
+gives equality.
+\end{proposition}
+
+\begin{intuition}
+The light of a far galaxy tells how fast space grew when it left and how far it has come since. If the growth never sped up, it
+was no faster on the way than at the start, and the light needed at least a certain path. A shorter path shows that the growth
+sped up. Both readings use the same ruler, so its length drops out. Sutherland proposed this test of acceleration.
+\end{intuition}
+
+\begin{proof}
+Let the scale factor be \(1\) today and \(\dot a\) its growth per unit time of observers at rest with the galaxies, so that
+\(\dot a=H(u)/(1+u)\) at redshift \(u\). If \(\dot a\) never grew, then \(H(u)/(1+u)\le H(z)/(1+z)\) for \(u\le z\), and
+\(D_M=c\int_0^z\mathrm du/H(u)\ge c(1+z)H(z)^{-1}\int_0^z\mathrm du/(1+u)=D_H(1+z)\ln(1+z)\). At constant \(\dot a\) every step is an
+equality.
+\end{proof}
+
+DESI reads both ratios at six redshifts. With the full covariance, the contrast \((1+z)\ln(1+z)D_H/r_d-D_M/r_d\) is largest at
+\(z=0.934\), \(0.929\pm0.348\), or \(2.67\) standard deviations above zero. The one-sided chance, times six for the choice among
+the redshifts, is \(0.023\). The survey favours an expansion that sped up, as a vacuum of fixed size makes it, given flatness and the usual reading of redshift~\cite{sutherland,herold}.
 
 \section{How do the errors hang together?}
 
@@ -199,7 +234,7 @@ In the DESI survey the readings across and along the line of sight at one redshi
 \(-0.49\)~\cite{desi}. Their errors tend to oppose each other. The rate of the sphere is a little low, so its distances are a little long in both
 directions, and misses with equal signs count for more. With the borrowed numbers of the last section the score of its
 thirteen misses is \(66.0\). Without the correlations it would be \(48.6\). For Planck's central value the two scores are \(29.2\) and
-\(24.2\), which a true prediction exceeds \(6\) and \(30\) times in a thousand. The correlations are data like the readings themselves.
+\(24.2\), which a true prediction exceeds \(6\) and \(30\) times in a thousand. The correlations are data too.
 
 \section{What is left free?}
 \label{sec:free}
@@ -223,8 +258,8 @@ best score has the \(\chi^2\) distribution with \(n-1\) degrees of freedom and t
 
 \begin{intuition}
 The best score measures how far the data lie from the line of all stretched copies of the drawing. Every stretched copy has the same
-line. So a free factor takes the size out of the test completely, and it uses up one of the readings to do so. Before you praise a
-prediction for a good score, ask whether the number it is famous for is in the score at all.
+line. So a free factor takes the size out of the test completely, and it uses up one of the readings to do so. Statisticians
+call this profiling out a nuisance parameter.
 \end{intuition}
 
 \begin{proof}
@@ -239,7 +274,7 @@ sphere and Planck's value both score \(14.28\), with rulers of \(149.98\) and \(
 make this an excellent score, and it says nothing about the sphere. It praises the matter share \(0.3153\), which both
 borrowed.
 
-\section{Four verdicts on one prediction}
+\section{Four verdicts on one value}
 \label{sec:verdicts}
 
 \begin{intuition}
@@ -264,7 +299,7 @@ matter share and ruler free, as far as the microwave sky allows & \(4.28\) stand
 \(\Omega_\Lambda h^2\) & the sphere in a standard universe\\
 \bottomrule
 \end{tabular}
-\caption{The same prediction and the same thirteen galaxy distances of DESI's second release~\cite{desi}. In brackets: Planck's
+\caption{The same value and the same thirteen galaxy distances of DESI's second release~\cite{desi}. In brackets: Planck's
 central value.}
 \label{tab:verdicts}
 \end{table}
@@ -274,59 +309,140 @@ prediction exceeds five times in a hundred is \(21.0\) for twelve degrees of fre
 fails the correct limit and passes the one that forgets the fit.
 
 The fourth row uses the published joint analysis of the microwave sky and the survey~\cite{desi}. It varies the matter share, the
-ruler and all other standard parameters together and keeps the sets of values that fit. The prediction concerns
+ruler and all other standard parameters together and keeps the sets of values that fit. The value concerns
 the product \(\Omega_\Lambda h^2\) with \(h=H_0/(100\kms)\), because \(H_\Lambda=100\sqrt{\Omega_\Lambda h^2}\kms\). The sphere
 gives \(0.3054\). The microwave sky alone gives \(0.3080\pm0.0072\), in agreement. With the galaxy distances it becomes
 \(0.3241\pm0.0043\), and the sphere is \(4.28\) standard deviations too low~\cite{sky}. Planck's central value \(0.3110\), treated as if it had
 no error, would be \(3.0\) too low. The two data sets pull against each other within the standard model too, at
 \(2.3\) standard deviations by the survey's own count~\cite{desi}.
 
-The fourth treatment is the one to quote. The prediction is about one number, so every other number has to move as freely as the
+The fourth treatment is the one to quote. The sphere fixes one number, so every other number has to move as freely as the
 evidence lets it move, and no more. Its assumptions are visible: a flat universe, a vacuum that stays constant and standard sound in
-the early universe. If they hold, the vacuum rate of the level 202 sphere is in strong tension with the data. The first treatment blames
-the sphere for two numbers that it never predicted, and the second cannot blame it for anything.
+the early universe. If they hold, the vacuum rate of the level 202 sphere is in strong tension with the data.
 
-\paragraph{The same data twice.} Distance ratios of this survey also helped to choose the level (Section~\ref{sec:input}). That use was coarse: it
-needed the rate to within a factor of two. The comparison here asks for percents. Such a second use is
-fair when the first one is named and leaves room for failure, as it does here.
+\paragraph{The same data twice.} Distance ratios of this survey also helped to choose the level (Section~\ref{sec:input}), but
+only within a factor of two. The comparison here asks for percents, so the second use is named and leaves room for failure.
+
+\section{The ledger}
+\label{sec:ledger}
+
+\begin{intuition}
+A shop writes every sale and every refund into one book, in ink. Whoever audits it later sees the bad days next to the good
+ones and can add up the columns himself. A theory that meets data needs the same book. Each line names a number, the data, the
+distance between them, and what had to be put in to compute the number. Blind analysis and pre-registration serve the same
+end.
+\end{intuition}
+
+Table~\ref{tab:ledger} lists every number of the level 202 sphere that has been compared with public data, with the answer to the
+first question on each line. The distance is the value of the sphere minus the measured value, in units of the quoted standard
+deviation. For the pair \((w_0,w_a)\), which describes how the vacuum would change with time, it is the Gaussian distance in the
+plane of both numbers, read from the official chains of the survey~\cite{desi}.
+
+\begin{table}[ht]
+\centering
+\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.10\textwidth}>{\raggedright\arraybackslash}p{0.11\textwidth}%
+>{\raggedright\arraybackslash}p{0.40\textwidth}>{\raggedright\arraybackslash}p{0.10\textwidth}%
+>{\raggedright\arraybackslash}p{0.17\textwidth}@{}}
+\toprule
+quantity & sphere & measured & distance & put in\\
+\midrule
+\(\Lambda\ \mathrm{(m^{-2})}\) & \(1.0708\times10^{-52}\) & Planck central value~\cite{planckVI} & \(1.7\%\) below & level, cell area\\
+\(\Omega_\Lambda h^2\) & \(0.3054\) & microwave sky alone, \(0.3080\pm0.0072\) & \(0.3\) below & the same\\
+ & & with DESI, \(0.3241\pm0.0043\)~\cite{desi} & \(4.3\) below & the same\\
+\(H_0\)\newline{\footnotesize km/s/Mpc} & \(66.79\) & Planck, \(67.4\pm0.5\) & \(1.2\) below & and the matter share \(0.3153\)\\
+ & & distance ladder, \(73.04\pm1.04\)~\cite{riess} & \(6.0\) below & the same\\
+\((w_0,w_a)\) & \((-1,0)\) & DESI with the microwave sky and Pantheon+, Union3, DES-Y5 supernovae & \(2.60\), \(3.38\),~\(3.93\) &
+a fixed screen, Friedmann's law\\
+\(n_s\) & \(0.96602\) & Planck, \(0.9649\pm0.0042\) & \(+0.3\) & a loss of \(P/48\) per step of scale\\
+ & & SPT-3G with Planck, \(0.9636\pm0.0035\)~\cite{spt} & \(+0.7\) & the same\\
+ & & ACT DR6 with Planck, \(0.9709\pm0.0038\)~\cite{act} & \(-1.3\) & the same\\
+ & & the same with lensing and DESI DR1, \(0.9743\pm0.0034\)~\cite{act} & \(-2.4\) & the same\\
+\(\mathrm dn_s/\mathrm d\ln k\) & \(0\) & Planck, \(-0.0045\pm0.0067\); ACT combination, \(0.0062\pm0.0052\)~\cite{actext} & \(+0.7\), \(-1.2\) &
+the same\\
+\(r\) & \(0\) & BICEP/Keck, below \(0.036\) at \(95\%\)~\cite{bk18} & below the bound & no gravitational waves at the start\\
+\bottomrule
+\end{tabular}
+\caption{Ledger of the level 202 sphere. All data were public before the numbers were computed. ACT: Atacama Cosmology Telescope; SPT: South Pole Telescope; DES-Y5: Dark Energy Survey, year 5; DR: data release; BICEP: Background Imaging of Cosmic Extragalactic Polarization.}
+\label{tab:ledger}
+\end{table}
+
+The four questions sort the lines. The vacuum density and the vacuum rate belong to the level and the cell area alone; the
+fourth treatment of Section~\ref{sec:verdicts} is their test. The present rate \(H_0\)
+also borrows Planck's matter share, so its distance of \(6.0\) from the ladder blames the sphere for a borrowed number too: at the sphere's rate the ladder value needs a matter share of \(0.427\). A constant vacuum is
+standard too, so its distances of \(2.6\) to \(3.9\) count against OPH and agreement would count for neither theory. The
+slope \(n_s=1-P/48\) adds a supplied loss rate per step of scale~\cite{ophInflation}. The zeros of the running and of \(r\)
+are those of the simplest models and decide little.
+
+The two registered lines, a constant vacuum for DESI's third release and \(n_s=0.966021\) for the Simons Observatory, are
+time-stamped in a Bitcoin block. A band for
+\(\Lambda\ell_{\mathrm P}^2\) registered earlier, \(2.84618\) to \(2.84878\times10^{-122}\), misses the sphere's
+\(2.797\times10^{-122}\); the two are scored separately.
+
+\section{Relation to established work}
+
+\begin{intuition}
+The instruments, the data and the statistics are the work of others. This paper adds a way of reading one theory's numbers
+against them that keeps the theory's own numbers apart from the borrowed ones.
+\end{intuition}
+
+The readings, covariances and chains are those of Planck~\cite{planckVI}, DESI~\cite{desi}, ACT~\cite{act,actext},
+SPT-3G~\cite{spt}, BICEP/Keck~\cite{bk18} and the SH0ES team (Supernovae and \(H_0\)
+for the Equation of State)~\cite{riess}, used unchanged. Their standard fits vary the six numbers of flat
+\(\Lambda\)CDM, a cosmological constant with cold dark matter, together, \(\Lambda\) among them; the fourth treatment of Section~\ref{sec:verdicts} reads such a fit at one fixed
+value, which is what a theory that fixes \(\Lambda\) needs. Why a finite screen fixes \(\Lambda\), and how
+this relates to the proposals of Banks, of Bousso and of holographic dark energy, is the subject of~\cite{ophVacuum}.
+Proposition~\ref{prop:ladder} is the look-elsewhere effect~\cite{grossvitells} for a ladder of candidates,
+Theorem~\ref{thm:free-scale} the profile of a linear nuisance parameter, and Proposition~\ref{prop:coast} Sutherland's
+test~\cite{sutherland}, read on DESI's second release as in~\cite{herold}. Registering numbers before the data follows blind
+analysis, which fixes the method while the result is hidden~\cite{kleinroodman}, and pre-registration, which fixes hypothesis and
+analysis before the data exist~\cite{nosek}. OPH adds the line of the ledger that names what was put in, so that a reader can tell
+a test from an input after the fact.
 
 \section{What is proved, and what remains}
 
 \begin{intuition}
-Four short answers, written down before anyone looks at the result, are worth more than a page of caution afterwards. They turn ``it
-fits'' into a sentence that can be checked by a stranger. They also protect the theory: they keep it from being blamed for numbers it
-borrowed, and from being praised for them.
+Four short answers, written down before anyone looks at the result, turn ``it fits'' into a sentence that a stranger can check.
+They keep a theory from being blamed for numbers it borrowed, and from being praised for them.
 \end{intuition}
 
-Before a theory meets data, four lines belong on the table. Here they read as follows. Put in: the cell area, the horizon reading, and the
-level, chosen within a factor of two from distance ratios and stellar ages. Measured: thirteen distance ratios and the microwave sky. Errors:
-the full table of correlations. Free: the matter share, the ruler and the other standard parameters, within the limits of the microwave
-data. With these lines the verdict is unique, and anyone can repeat it. The slope of the first
-ripples is compared under the same rules in~\cite{ophInflation}, the microwave cross-power in~\cite{ophCMB}.
+Here the four lines read as follows. Put in: the cell area, located with the electromagnetic coupling, and the level, recovered
+within a factor of two from distance ratios and stellar ages. Measured: thirteen distance ratios and the microwave sky. Errors: the
+full table of correlations. Free: the matter share, the ruler and the other standard parameters, within the limits of the
+microwave data. With these lines the verdict is unique and repeatable. The slope of the first ripples is compared under the same
+rules in~\cite{ophInflation}, the microwave cross-power in~\cite{ophCMB}.
 
 The remaining link is a matter share and a ruler that follow from the same sphere as the vacuum rate. Then the fourth line is empty, and
 all four verdicts become one.
 
-\Needspace{14\baselineskip}
 \section*{Where to check each step}
 
 \begin{center}
 \small
 \renewcommand{\arraystretch}{1.15}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.50\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.45\textwidth}>{\raggedright\arraybackslash}p{0.11\textwidth}>{\raggedright\arraybackslash}p{0.37\textwidth}@{}}
 \toprule
 step & kind & source\\
 \midrule
-the four theorems (Sections~\ref{sec:input} to~\ref{sec:free}) & proved & this paper\\
-cell area, horizon reading, rate of the sphere & supplied & \href{\ophrepo/model/cosmology.py}{calculation}, \cite{ophVacuum}\\
-the band that chooses the level & measured & \coderef{cosmology/level202_screen/ruler_free_vacuum.py}{distance ratios and stellar ages}\\
-rows 1, 2 and 4 of Table~\ref{tab:verdicts} & measured & \coderef{cosmology/public_sky/compare.py}{distances and published samples}\\
-row 3 of Table~\ref{tab:verdicts} & measured & \coderef{cosmology/level202_screen/fixed_vacuum_bao.py}{free matter share}\\
+the propositions and the theorem & proved & this paper\\
+the constant vacuum and the slope & registered &
+\href{\ophrepo/evidence/custody/falsification/frozen_targets/fz13_2026-10-04/target.md}{vacuum},
+\href{\ophrepo/evidence/custody/falsification/frozen_targets/fz15_2026-10-04/target.md}{slope}\\
+cell area, level and rate of the sphere & supplied & \href{\ophrepo/model/cosmology.py}{calculation}, \cite{ophVacuum}\\
+the band of the level; the acceleration test & measured & \coderef{cosmology/level202_screen/ruler_free_vacuum.py}{ratios
+and stellar ages}\\
+Table~\ref{tab:verdicts}, rows 1, 2 and 4; row 3 & measured & \coderef{cosmology/public_sky/compare.py}{published samples};
+\coderef{cosmology/level202_screen/fixed_vacuum_bao.py}{free matter}\\
+the scores \(48.6\) and \(24.2\) & computed & row 1, correlations set to zero\\
+every line of Table~\ref{tab:ledger} & measured & \coderef{cosmology/postdiction_ledger/build_cosmology_postdiction_ledger.py}{ledger
+and check}; \coderef{cosmology/public_sky/compare.py}{vacuum}\\
 \bottomrule
 \end{tabular}
 \end{center}
 
-\begin{thebibliography}{9}
+\renewcommand{\Needspace}[1]{}
+\begin{thebibliography}{99}\setlength{\itemsep}{1pt}
 \small\raggedright
 
 \bibitem{planckVI} Planck Collaboration, \emph{Planck 2018 results. VI. Cosmological parameters}, Astron. Astrophys. 641 (2020) A6.
@@ -335,8 +451,40 @@ row 3 of Table~\ref{tab:verdicts} & measured & \coderef{cosmology/level202_scree
 \bibitem{desi} DESI Collaboration, \emph{DESI DR2 results. II. Measurements of baryon acoustic oscillations and cosmological
 constraints}, Phys. Rev. D 112 (2025) 083515. \url{https://arxiv.org/abs/2503.14738}.
 
-\bibitem{sky} FloatingPragma (2026). \emph{Comparisons with public sky data}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology}.
+\bibitem{riess} A.~G. Riess et al., \emph{A comprehensive measurement of the local value of the Hubble constant with
+\(1\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\) uncertainty from the Hubble Space Telescope and the SH0ES team}, Astrophys. J. Lett. 934
+(2022) L7. \url{https://arxiv.org/abs/2112.04510}.
+
+\bibitem{act} T.~Louis et al. (ACT), \emph{The Atacama Cosmology Telescope: DR6 power spectra, likelihoods and
+\(\Lambda\)CDM parameters}, JCAP 11 (2025) 062. \url{https://arxiv.org/abs/2503.14452}.
+
+\bibitem{actext} E.~Calabrese et al. (ACT), \emph{The Atacama Cosmology Telescope: DR6 constraints on extended cosmological
+models}, JCAP 11 (2025) 063. \url{https://arxiv.org/abs/2503.14454}.
+
+\bibitem{spt} E.~Camphuis et al. (SPT-3G), \emph{SPT-3G D{}1: CMB temperature and polarization power spectra and
+cosmology from 2019 and 2020 observations of the SPT-3G main field}, Phys. Rev. D 113 (2026) 083504. \url{https://arxiv.org/abs/2506.20707}.
+
+\bibitem{bk18} BICEP/Keck Collaboration, \emph{Improved constraints on primordial gravitational waves using Planck, WMAP, and
+BICEP/Keck observations through the 2018 observing season}, Phys. Rev. Lett. 127 (2021) 151301.
+\url{https://arxiv.org/abs/2110.00483}.
+
+\bibitem{sutherland} W.~Sutherland, \emph{A cosmic speed-trap: a gravity-independent test of cosmic acceleration using
+baryon acoustic oscillations}, Mon. Not. R. Astron. Soc. 420 (2012) 3026. \url{https://arxiv.org/abs/1105.3838}.
+
+\bibitem{herold} L.~Herold, G.~E. Addison and A.~G. Riess, \emph{Model-independent and reconstruction-free evidence for cosmic
+acceleration from DESI baryon acoustic oscillations}. \url{https://arxiv.org/abs/2610.40785}.
+
+\bibitem{grossvitells} E.~Gross and O.~Vitells, \emph{Trial factors for the look elsewhere effect in high energy physics}, Eur.
+Phys. J. C 70 (2010) 525--530. \url{https://arxiv.org/abs/1005.1891}.
+
+\bibitem{kleinroodman} J.~R. Klein and A.~Roodman, \emph{Blind analysis in nuclear and particle physics}, Annu. Rev. Nucl.
+Part. Sci. 55 (2005) 141--163.
+
+\bibitem{nosek} B.~A. Nosek, C.~R. Ebersole, A.~C. DeHaven and D.~T. Mellor, \emph{The preregistration revolution}, Proc. Natl.
+Acad. Sci. USA 115 (2018) 2600--2606.
+
+\bibitem{sky} FloatingPragma (2026). \emph{Two conditional predictions against public sky data}.
+\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/cosmology/public_sky}.
 
 \bibitem{ophVacuum} B.~M\"uller (2026). \emph{The Cosmological Vacuum of a Fixed Screen}.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}.
@@ -349,7 +497,7 @@ constraints}, Phys. Rev. D 112 (2025) 083515. \url{https://arxiv.org/abs/2503.14
 
 \end{thebibliography}
 
-\def\Needspace#1{}\section*{AI Assistance Disclosure}
+\section*{AI Assistance Disclosure}
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
 development, editing, and synthesis. The authors are responsible for the

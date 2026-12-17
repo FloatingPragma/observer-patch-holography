@@ -5,7 +5,7 @@
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
-\usepackage{array,booktabs}
+\usepackage{array,booktabs,longtable}
 \usepackage[shortlabels]{enumitem}
 \usepackage{framed}
 \usepackage{hyperref}
@@ -22,6 +22,7 @@
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}[theorem]{Corollary}
 \theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
 \newtheorem{example}[theorem]{Example}
 \theoremstyle{plain}
 
@@ -29,6 +30,8 @@
 \newcommand{\none}{\mathsf{none}}
 \newcommand{\cB}{\mathcal B}
 \newcommand{\eps}{\varepsilon}
+\newcommand{\diam}{\operatorname{diam}}
+\newcommand{\rank}{\operatorname{rank}}
 
 \title{\Large\textbf{Observation-Determined Normal Forms: Stability, Obstructions, and Refinement in Constraint and Rewrite Systems}}
 \author{Bernhard Mueller\textsuperscript{1}\thanks{Corresponding author: Bernhard Mueller,
@@ -53,16 +56,18 @@
 \begin{abstract}
 In a picture puzzle some squares are printed, rules say which finished pictures are
 allowed, and you change the other squares until no rule is broken. When does the
-print settle the picture, whoever fills it in and in whatever order? Exactly when
+print settle the picture, from any scribbles and in any order of work? Exactly when
 no two allowed pictures have the same print. We prove this for every system of
-states, visible data and repairs, and ask what is left when nothing is perfect. Two
-quantities bound the error of every method: how far an almost allowed picture can
-be from an allowed one, and how far apart two allowed pictures with almost the same
-print can be. If the errors of all resolutions have a finite sum, finer and finer
-puzzles have one limit. Four tests say why a search fails. If every repair leaves
-less to repair, all work ends that neglects no broken square forever, and one sweep is
-enough when every square follows from earlier ones. In general, to tell whether the
-print settles the picture is coNP-complete.
+states, visible data and repairs. When print and work are only almost right, two
+quantities give an attainable bound on the error of every method. If the errors of all
+resolutions have a finite sum, finer and finer puzzles have one limit. A repair in one
+corner exists exactly when every border has an allowed inside, and no symmetric rule
+breaks a symmetric tie. Four tests say why a random search fails. If every repair
+leaves less to repair, all work ends that neglects no broken square forever, and we
+count the attempts. When every square follows from earlier ones, one sweep is enough
+and such puzzles compute whatever a circuit computes. Without such an order, telling
+whether the print settles the picture is as hard as showing that a puzzle has no
+solution.
 \end{abstract}
 
 \section{The argument in one page}
@@ -115,38 +120,207 @@ meets the curve once.}
 \item Let steps keep the visible data and stop exactly at consistent states. Then all
 starts with the same visible data settle alike, in every order of work, exactly when
 no two consistent states share these data (Theorem~\ref{thm:cross-source-modulo}).
-\tagLean
+A separate audit after the work is handled in the same way
+(Theorem~\ref{thm:audited-terminal}). \tagLean
 \item If states are almost consistent and look almost alike, two quantities of the
 system bound their distance (Theorem~\ref{thm:master-bound}), and the bound can be
-attained (Theorem~\ref{thm:sharpness}). \tagLean
+attained (Theorem~\ref{thm:sharpness}). The bound carries over to random orders of
+work, to families of systems and to systems side by side
+(Section~\ref{sec:stability}). \tagLean
 \item Solving and coarsening almost commute, and the errors of many levels add up
 (Theorem~\ref{thm:tower}) \tagLean. If the sum is finite, all solvers have one common
-limit under refinement (Theorem~\ref{thm:limit}). \tagProved
-\item A random search can fail in four ways. Each has its own test, and the tests
-look only at which steps are possible (Theorem~\ref{thm:protected-profile}).
+limit under refinement, and exact levels give a solver on the limit
+(Theorems~\ref{thm:limit} and~\ref{thm:inverse-limit}). \tagProved
+\item A repair that writes inside a region and keeps its border exists exactly when every
+border value has a consistent inside (Theorem~\ref{thm:collar-section}) \tagLean.
+A symmetric tie cannot be broken by any rule that respects the symmetry
+(Theorem~\ref{thm:equivariant-section}) \tagProved, and averaging over what the
+observation cannot see is the conditional expectation (Theorem~\ref{thm:fiber-average}).
 \tagLean
+\item A random search can fail in four ways. Each has its own test, the tests look only
+at which steps are possible, and they survive exact lumping of states
+(Theorems~\ref{thm:protected-profile} and~\ref{thm:protected-transport}). \tagLean
 \item When every repair lowers a count of defects, every order of work that neglects
 no defect forever settles, within a bound set by the count and the wasted attempts
 (Theorem~\ref{thm:oph-cumulative-attempt-capacity}). \tagLean
 \item When each part of the state is a function of earlier parts, one sweep
-settles everything (Theorem~\ref{thm:functional}) \tagLean. Without such an order
-the basic questions are complete for NP, coNP and \(\Pi_2^P\)
-(Theorem~\ref{thm:complexity}). \tagProved
+settles everything, every order of repairs ends, and a formula needs at most a
+triangular number of repairs (Theorems~\ref{thm:functional}
+and~\ref{thm:federation}). \tagLean
+\item Linear systems reduce the question to a rank (Section~\ref{sec:linear}).
+Without such structure it is as hard to tell whether a print settles the picture as to
+show that a puzzle has no solution (Theorem~\ref{thm:complexity}). \tagProved
 \end{enumerate}
 
-Step 1 is close to the classical theory of unique normal
-forms~\cite{Newman1942,Huet1980,BaaderNipkow1998,Terese2003}. Confluence compares
-runs from \emph{one} start. Here the start is hidden, and runs from \emph{all} starts
-that look alike are compared. The two quantities of step 2 are an error
-bound~\cite{Hoffman1952,Kruger2015,CibulkaDontchevKruger2018} and the continuity of an
-inverse map. A statement tagged \emph{Lean} also has a machine-checked proof, listed at
-the end.
+A statement tagged \emph{Lean} also has a machine-checked proof. The table at the end
+lists it and says where the checked statement is narrower than ours.
+Section~\ref{sec:related} says which parts are classical.
 
 \paragraph{Why Observer Patch Holography uses these results.}
-There the visible data are the first readings of the observers, the settled state is
-their shared history, and the consensus paper
-\citep[Theorems~4.1 and~7.3]{ophConsensusProtocol} proves that this history settles
-in every order of work.
+In the executable model of Observer Patch Holography~\cite{ophExecutable} the
+reciprocal seam law~\cite{ophSeamLaw} puts one observer on each triangular cell of a
+fixed sphere. Each observer keeps a journal in versions, and version \(r+1\) adds the
+first readings that its neighbours held at version \(r\). The first readings are the
+observation, and the settled journals are the consistent states. The consensus
+paper~\cite{ophConsensusProtocol} proves in its theorem \emph{A journal is a ball}
+that version \(r\) holds exactly the cells within \(r\) contacts, and in its theorem
+\emph{One set of settled journals} that each publication lowers a count by one, that
+two publications commute, and that the settled journals are the same for every order
+of work. This is Theorem~\ref{thm:cross-source-modulo} with equality, reached by the
+count of Section~\ref{sec:settling}. On the archived level-202 run, cut at
+\(13{,}952\) contacts around observer~\(0\), observer~\(0\) holds the first readings of
+\(284{,}099{,}809\) cells at version \(13{,}952\). Seven receivers around it share the
+first readings of \(152{,}773{,}440\) cells, and a reader that withholds observer~\(0\)'s reported port
+recovers its first supplier on all \(284{,}031{,}758\) cells that reach observer~\(0\)
+and its three neighbours~\cite{ophSimulationData}. \tagRecorded\ A version counts
+contacts. Elapsed time is a calibrated reading of an observer's own clock, which these
+theorems do not supply.
+
+\paragraph{What becomes natural.}
+A familiar picture of physics starts with a state of the world that exists before
+anyone looks and treats an observation as a reading of it. In that picture a fact is
+there before anyone records it, and the question of this paper does not come up: the
+shared world is given. Three puzzles come with the picture. When two states of the
+world fit every record, one of them is taken to be the real one, and nothing recorded
+says which. When the situation is symmetric, the world is taken to sit in one of the
+mirror images, though no record picks it. And nobody asks how agreement is reached,
+because the facts were there all along. Here nothing is given beforehand except what
+observers see and a rule for repairing the rest, and a shared state is what the work
+arrives at. Each puzzle then becomes a question with a theorem for an answer. What the
+observers see fixes one shared state exactly when no two consistent states look the
+same to them (Theorem~\ref{thm:cross-source-modulo}). When two do, nothing they see
+decides between them, and no amount of work will
+(Corollary~\ref{cor:empty-singleton}). A symmetric tie stays a tie under every rule
+that respects the symmetry, and whatever breaks it is extra to the rules and the
+observation (Theorem~\ref{thm:equivariant-section}). Agreement comes after a counted
+number of repairs, set by the defects at the start and the wasted attempts
+(Theorem~\ref{thm:oph-cumulative-attempt-capacity}). Where the records are almost
+right, the shared state is almost fixed, by a bound that can be attained
+(Theorems~\ref{thm:master-bound} and~\ref{thm:sharpness}), and finer and finer records
+agree on one limit when their errors have a finite sum (Theorem~\ref{thm:limit}).
+
+\section{Relation to established work}
+\label{sec:related}
+
+\begin{intuition}
+The classical theory of rewriting asks whether two people who start from the
+\emph{same} scribbles can always meet again. We ask whether two people who start from
+\emph{different} scribbles with the same print hand in the same picture. The first
+question is about paths, the second about the rules and the print. Most of the tools
+carry over. The question does not.
+\end{intuition}
+
+\paragraph{Abstract rewriting.}
+An abstract rewriting system is a set with a relation \(\to\). It is \emph{terminating}
+when no run is infinite, \emph{weakly normalizing} when every element has a run to a
+normal form, \emph{confluent} when two runs from one element can always be continued to a
+common element, and \emph{locally confluent} when this holds for runs of one step each.
+Newman's lemma~\cite{Newman1942} says that a terminating, locally confluent system is
+confluent. The proof~\cite{Huet1980} is a well-founded induction along \(\to^+\): close
+the first two steps of a peak by local confluence, then use the induction hypothesis at
+the two smaller elements. Church and Rosser~\cite{ChurchRosser1936} proved confluence of
+the lambda calculus. A system is Church--Rosser when any two elements that are linked by
+steps in either direction have a common descendant, which is equivalent to confluence. In
+a confluent system every element has at most one normal
+form~\cite{BaaderNipkow1998,Terese2003}.
+
+\emph{What is the same.} Corollary~\ref{cor:empty-singleton}(b) is the classical
+implication from weak normalization and at most one reachable normal form to
+confluence, read on one observation fibre. The consensus paper reaches its settled
+journals with the strongest form of local confluence, two steps that commute, together
+with a count that falls, which is Newman's setting.
+
+\emph{What is different.} Confluence compares runs from one start.
+Theorem~\ref{thm:cross-source-modulo} compares runs from all starts with the same
+observation, and it is a property of the consistent set and the observation alone.
+A confluent system can fail it (Example~\ref{ex:separations}(a)). No critical pair has
+to be examined. The nearest classical notion is confluence modulo an equivalence, studied
+for constraint handling rules~\cite{ChristiansenKirkeby2016,GallFruehwirth2018} and
+graph transformation~\cite{CampbellPlump2021}; here the equivalence is the one fixed by
+the observation. Quantitative rewriting~\cite{GavazzoDiFlorio2022} measures rewrite
+paths by a metric, while the bounds of Section~\ref{sec:stability} measure the distance
+between outputs. Knuth--Bendix completion~\cite{KnuthBendix1970} orients equations and
+adds critical pairs until a system is locally confluent. Here no step relation needs to
+be completed, because the property is checked on \(C\) and \(B\).
+
+\paragraph{Termination orders.}
+The count \(\mu\) of~(\ref{eq:rank}) is a termination function into the natural
+numbers. When a repair removes one defect and may create finitely many defects further
+down, the multiset orderings of Dershowitz and Manna~\cite{DershowitzManna1979} prove
+termination. Section~\ref{sec:functional} turns such an ordering into a count: the
+weight \(M(v)\) of a site bounds how often it can change, and the weights add up to an
+attempt bound, in the spirit of the complexity analyses of conditional and weighted
+rewriting~\cite{KopMiddeldorpSternagel2017,AvanziniYamada2025}.
+
+\paragraph{Distributed computing.}
+Dijkstra's self-stabilizing systems~\cite{Dijkstra1974} reach a legitimate state from
+every state under a daemon that picks the next move.
+Theorem~\ref{thm:oph-cumulative-attempt-capacity} is a self-stabilization theorem for a
+weakly fair daemon, with the consistent states as the legitimate ones. What is added is
+that the legitimate state reached is fixed by the observation. Fairness alone bounds no
+latency~\cite{Lamport2000Fairness,DuboisTixeuil2011}, and part (d) of the theorem shows
+this here. The order of the journals in the consensus paper is Lamport's order of
+events~\cite{Lamport1978}. Fischer, Lynch and Paterson~\cite{FLP1985} proved that no
+deterministic asynchronous protocol reaches consensus when one process may crash. The
+results here do not touch that theorem: no process fails, and the settled outcome is a
+function of an observation that is fixed before the work begins, so there is no choice
+among proposals to make. Kahn's deterministic networks~\cite{Kahn1974} compute one
+function whatever the scheduling, and Abramsky gave the principle an abstract
+form~\cite{Abramsky2011}. The functional systems of Section~\ref{sec:functional} are the
+finite acyclic case, with attempt bounds. Asynchronous fixing of Boolean
+networks~\cite{AracenaEtAl2019,GadouleauRichard2018} asks which networks reach a fixed
+point under some order of updates; Section~\ref{sec:settling} asks for every fair order.
+Hitting probabilities, closed classes and lumping of Markov chains are
+standard~\cite{Norris1997,KemenySnell1976,BaierKatoen2008,RogersPitman1981}; the four
+tests of Section~\ref{sec:profile} keep exactly the data that tells the four faults
+apart.
+
+\paragraph{Error bounds and observability.}
+Hoffman~\cite{Hoffman1952} proved that the distance to the solutions of linear
+inequalities is at most a constant times their violation. The function \(\eta\) of
+Section~\ref{sec:stability} is the smallest such bound for any residual, and its
+theory in variational analysis is metric
+subregularity~\cite{Kruger2015,CibulkaDontchevKruger2018,DontchevRockafellar2014}. The
+function \(\omega\) is the modulus of continuity of the inverse of \(B\) on \(C\). The
+linear case is observability in control theory~\cite{Kailath1980}, with functional
+observability~\cite{MontanariEtAl2023,Kravaris2024} as its nonlinear relative, and
+Section~\ref{sec:linear} states it modulo a gauge. Approximate inverse systems in the
+sense of Marde\v{s}i\'c, Segal and Rubin~\cite{MardesicSegal1989,MardesicRubin1989,
+Mardesic1993} have bonding maps that commute only up to small errors, which is the
+setting of Section~\ref{sec:refinement}. The repair question of Section~\ref{sec:repair},
+whether every local border has a consistent inside, is a local-to-global problem of the
+kind met in acyclic database schemes~\cite{BeeriEtAl1983}, consistent query
+answering~\cite{ArenasBertossiChomicki1999} and the sheaf-theoretic account of
+contextuality by Abramsky and Brandenburger~\cite{AbramskyBrandenburger2011}.
+
+\paragraph{Operator algebras and processes.}
+Haag and Kastler~\cite{haagkastler1964} attach an algebra of observables to each region
+of spacetime, as told in the books of Haag~\cite{haag1996} and Araki~\cite{araki1999}.
+Observer Patch Holography takes the idea that what can be observed forms an algebra
+with inclusions, and it attaches the algebras to observers and their journals rather
+than to regions of a given spacetime. Here the algebra of an observer is the
+commutative algebra of functions of its observation. Averaging over a fibre
+(Theorem~\ref{thm:fiber-average}) is the commutative case of Umegaki's conditional
+expectation~\cite{umegaki1954}, and the companion paper on event
+algebras~\cite{ophEventAlgebras} proves the matrix case. Tomita's modular
+theory~\cite{takesaki1970} gives every faithful state a flow of its algebra. Bisognano
+and Wichmann~\cite{bisognanowichmann1975} found it to be a Lorentz boost for the vacuum
+and a wedge, Connes and Rovelli~\cite{connesrovelli1994} proposed it as physical time,
+and Borchers~\cite{borchers2000} reviewed its role in field theory. Observer Patch
+Holography reads an observer's clock as its calibrated modular flow. The attempts and
+versions counted in this paper are no such clock: they bound work and contacts, not
+elapsed time. Abramsky and Coecke~\cite{abramskycoecke2004} describe protocols by
+composing processes in sequence and side by side. The bounds of this paper compose in
+the same two ways, side by side in Theorem~\ref{thm:product-calculus} and in sequence
+along a tower in Theorem~\ref{thm:tower}.
+
+\paragraph{What this paper adds.}
+The cross-source property as the right invariant, and its separation from confluence,
+normalization and realizability; the composition of \(\eta\) and \(\omega\) into a sharp
+bound that survives random orders, families, products and refinement towers; the
+separation of repair, symmetry and averaging; four tests that tell why a random search
+fails; attempt counts that include idle attempts; and the use of all of this for
+observers' journals.
 
 \section{When what you see settles what you get}
 \label{sec:exact}
@@ -164,12 +338,18 @@ A \emph{system} consists of a set \(Q\) of states, a set \(C\subseteq Q\) of
 \emph{consistent} states, a map \(B:Q\to\cB\), the \emph{observation}, and a relation
 \(x\to y\), a \emph{step} from \(x\) to \(y\). A \emph{run} is a finite sequence of
 steps, possibly empty, and \(x\to^*y\) means that a run leads from \(x\) to \(y\). A
-state is \emph{settled}, or a normal form, when no step leaves it. We assume:
+state is \emph{settled}, or a normal form, when no step leaves it. In the puzzle \(Q\)
+holds all filled-in pictures, right or wrong, \(C\) the allowed ones, \(B(x)\) is the
+print of \(x\), and a step changes some of the other squares. The set \(Q\) may itself
+be a quotient of descriptions by changes nobody can see, such as a renaming. We
+assume:
 \begin{description}[leftmargin=2.2em,itemsep=2pt]
 \item[(S1) Steps keep what you see.] If \(x\to y\), then \(B(x)=B(y)\).
 \item[(S2) Settled means consistent.] A state is settled exactly when it is in \(C\).
 \end{description}
-For an observation \(b\) let \(C_b=\{c\in C:\ B(c)=b\}\).
+For an observation \(b\) let \(C_b=\{c\in C:\ B(c)=b\}\). The observation \(b\) is
+\emph{unrealizable}, \emph{reconstructing} or \emph{ambiguous} when \(C_b\) has no, one
+or several elements.
 
 \begin{theorem}[What you see settles what you get]\label{thm:cross-source-modulo}
 Assume \textup{(S1)} and \textup{(S2)}, and let \(\approx\) be an equivalence relation
@@ -187,7 +367,9 @@ way there. One direction: both runs end at allowed pictures, and the print is th
 one they started with. The other direction: an allowed picture is a puzzle that is
 finished before anyone begins. Hand two of them with the same print to two people who
 do nothing, and (b) says that they must agree. The equivalence allows for
-differences nobody minds, such as the colour of the pencil.
+differences nobody minds, such as the colour of the pencil. Church and Rosser asked
+whether two runs from one start can always meet again; here the starts differ, the print
+is shared, and no run needs to be followed at all.
 \end{intuition}
 
 \begin{proof}
@@ -197,6 +379,22 @@ with \(B(c)=B(d)\). By (S2) the empty runs from \(c\) and \(d\) end at settled s
 so \(c\approx d\).
 \end{proof}
 
+\begin{corollary}[Differences nobody can see]\label{cor:silent-quotient}
+Assume in addition that \(c\approx d\) implies \(B(c)=B(d)\). Then
+\([c]\mapsto B(c)\) is a well-defined map from \(C/{\approx}\) onto \(B(C)\), and it is
+one-to-one exactly when the conditions of Theorem~\ref{thm:cross-source-modulo} hold.
+\tagProved
+\end{corollary}
+
+\begin{proof}
+The extra assumption makes the map well defined, and it is onto \(B(C)\) by
+definition. It is one-to-one exactly when \(B(c)=B(d)\) implies \(c\approx d\).
+\end{proof}
+
+For a quotient by renamings or by a gauge the classes of \(\approx\) are the orbits.
+Equality as \(\approx\) gives the plain statement: the observation fixes the settled
+state.
+
 \begin{corollary}[None, one or many]\label{cor:empty-singleton}
 Assume \textup{(S1)} and \textup{(S2)}, and let \(x\) be a state with observation
 \(b\).
@@ -204,7 +402,8 @@ Assume \textup{(S1)} and \textup{(S2)}, and let \(x\) be a state with observatio
 \item If \(C_b\) is empty, no run from \(x\) settles.
 \item If \(C_b=\{c\}\), every run from \(x\) that settles ends at \(c\). If every
 state with observation \(b\) has a run that settles, any two runs from such states can
-be continued to the common state \(c\).
+be continued to the common state \(c\). In particular \(\to\) is confluent on the
+states with observation \(b\).
 \item If \(C_b\) has two elements, two starts with observation \(b\) settle
 differently. \tagLean
 \end{enumerate}
@@ -223,8 +422,8 @@ There is a map \(N:Q\to C\cup\{\none\}\) with the properties
 \item \(N(x)=N(y)\) whenever \(B(x)=B(y)\),
 \item \(N(x)=\none\) exactly when \(C_{B(x)}\) is empty
 \end{enumerate}
-if and only if no two elements of \(C\) have the same observation. It is then unique.
-\tagLean
+if and only if no two elements of \(C\) have the same observation. There is then
+exactly one such map, and \(B(N(x))=B(x)\) whenever \(N(x)\ne\none\). \tagLean
 \end{proposition}
 
 \begin{proof}
@@ -234,14 +433,46 @@ If \(B(c)=B(c')\) for \(c,c'\in C\), then \(c=N(c)=N(c')=c'\). Conversely, let e
 way has the three properties.
 \end{proof}
 
-We call \(N\) the \emph{solver} of the system. Every run that settles computes it.
+We call \(N\) the \emph{solver} of the system. Every run that settles computes it. The
+value \(\none\) is a proof that no consistent state has this observation, and no failure
+of a search.
+
+The assumption (S2) is sometimes too strong. A computation may stop at a state and then
+fail a separate check, an \emph{audit}. The next theorem keeps the two apart.
+
+\begin{theorem}[An audit after the work]\label{thm:audited-terminal}
+Let \(T\) be the set of settled states and let \(C\subseteq T\) be those that pass the
+audit. Let steps keep \(B\), let every state have a run to \(T\), and let no two
+elements of \(T\) have the same observation. Then every \(x\) reaches exactly one
+settled state \(t_x\), and \(B(t_x)=B(x)\). It passes the audit exactly when
+\(C_{B(x)}\) is not empty. \tagLean
+\end{theorem}
+
+\begin{intuition}
+A pupil who always finishes, and always with one picture for one print, can hand in
+a picture that the teacher rejects. That happens exactly when the print has no
+allowed picture. A rejection is therefore an answer about the print and no sign that the
+pupil got lost.
+\end{intuition}
+
+\begin{proof}
+A run reaches some \(t_x\in T\), and \(B(t_x)=B(x)\) by (S1). Any other settled state
+reached from \(x\) has the same observation, so it equals \(t_x\). If \(t_x\in C\), then
+\(C_{B(x)}\) is not empty. If \(c\in C_{B(x)}\), then \(c\in T\) and \(B(c)=B(t_x)\),
+so \(c=t_x\).
+\end{proof}
 
 \begin{example}[What goes wrong without the assumptions]\label{ex:separations}
-\emph{One outcome per start is not enough.} Let \(Q=C=\{a,b\}\) with no steps and one
-observation for both. Every start has exactly one outcome, and the observation does not
-tell which. \emph{Steps have to keep what you see.} Let \(Q=\{x,c,d\}\),
-\(C=\{c,d\}\), \(B(x)=B(c)=0\), \(B(d)=1\), with the single step \(x\to d\). The only
-consistent state with observation \(0\) is \(c\), and \(x\) settles at \(d\).
+\emph{(a) One outcome per start is not enough.} Let \(Q=C=\{a,b\}\) with no steps and
+one observation for both. The relation is confluent and every start has exactly one
+outcome, but the observation does not tell which. \emph{(b) Steps have to keep what you
+see.} Let \(Q=\{x,c,d\}\), \(C=\{c,d\}\), \(B(x)=B(c)=0\), \(B(d)=1\), with the single
+step \(x\to d\). The only consistent state with observation \(0\) is \(c\), and \(x\)
+settles at \(d\). \tagLean\ \emph{(c) Settling everywhere is not enough.} Let \(Q=\{x,n\}\) with
+\(x\to n\) and \(C=\{x\}\). Every run ends, but at a state outside \(C\), so (S2)
+fails. \emph{(d) One answer per observation is not existence.} If \(C=\{c\}\) and \(B\)
+takes a second value \(1\ne B(c)\), no two consistent states share an observation, and
+the observation \(1\) is unrealizable. \tagProved
 \end{example}
 
 \section{Almost consistent, almost the same print}
@@ -252,9 +483,10 @@ Real print is smudged and real solvers stop a little early. Two hand-ins can the
 differ for two reasons. A picture that breaks the rules a little may lie far from
 every allowed one: the rules are slack there. And two allowed pictures may be very
 different although their print is almost the same: the print is a poor guide there.
-Put a number on each of the two. Every comparison goes from the first hand-in to
-its nearest allowed picture, across to the other allowed picture, and back down to
-the second hand-in. So the two numbers add up to a bound on any difference.
+Put a number on each of the two. There is no third way to differ, so the two numbers
+together bound the difference of any two hand-ins. The first number is the one that
+Hoffman bounded for linear inequalities: the distance to the solutions in terms of how
+badly they are violated.
 \end{intuition}
 
 Let \(Q\) and \(\cB\) be metric spaces, both distances written \(d\), and let \(Q\) be
@@ -268,18 +500,32 @@ measures how badly the rules are broken, with \(C=\{x:\ \Phi(x)=0\}\) not empty.
 The maxima are attained, because \(Q\) and \(C\) are compact. Both functions are
 nondecreasing, and \(\eta(0)=0\).
 
-\begin{lemma}[Both errors vanish in the limit]\label{lem:moduli}
-\(\eta(t)\to0\) as \(t\to0\). No two elements of \(C\) have the same observation exactly
-when \(\omega(0)=0\), and then \(\omega(r)\to0\) as \(r\to0\). \tagProved
-\end{lemma}
+\begin{proposition}[The two quantities]\label{lem:moduli}
+\leavevmode
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item \(\eta\) is the smallest nondecreasing function with
+\(\dist(x,C)\le\eta(\Phi(x))\) for all \(x\), and \(\omega\) is the smallest
+nondecreasing function with \(d(c,c')\le\omega(d(Bc,Bc'))\) for all \(c,c'\in C\).
+\tagLean
+\item No two elements of \(C\) have the same observation exactly when \(\omega(0)=0\).
+If \(C\) is finite and this holds, then \(\omega(r)=0\) for all \(r\) below the least
+distance between distinct observations of consistent states. \tagLean
+\item \(\eta(t)\to0\) as \(t\to0\). If \(\omega(0)=0\), then \(\omega(r)\to0\) as
+\(r\to0\). \tagProved
+\end{enumerate}
+\end{proposition}
 
 \begin{proof}
-If \(\eta(t)\) did not tend to zero, there would be \(x_n\) with \(\Phi(x_n)\to0\) and
-\(\dist(x_n,C)\ge a>0\). A limit point \(x\) of them has \(\Phi(x)=0\) and
-\(\dist(x,C)\ge a\), which is impossible. The second statement repeats the definition
-of \(\omega(0)\). If \(\omega(r)\) did not tend to zero, there would be pairs in \(C\)
-at distance at least \(a>0\) with \(d(Bc_n,Bc'_n)\to0\). A limit pair in \(C\) has equal
-observations and distance at least \(a\), which contradicts \(\omega(0)=0\).
+(a) If \(\eta'\) is nondecreasing with \(\dist(x,C)\le\eta'(\Phi(x))\) and
+\(\Phi(x)\le t\), then \(\dist(x,C)\le\eta'(t)\). Take the maximum over \(x\). The same
+argument works for \(\omega\). (b) The first statement repeats the definition of
+\(\omega(0)\). Below the least distance between distinct observations, only pairs with
+equal observations count, and these are equal. (c) If \(\eta(t)\) did not tend to zero,
+there would be \(x_n\) with \(\Phi(x_n)\to0\) and \(\dist(x_n,C)\ge a>0\). A limit point
+\(x\) of them has \(\Phi(x)=0\) and \(\dist(x,C)\ge a\), which is impossible. If
+\(\omega(r)\) did not tend to zero, there would be pairs in \(C\) at distance at least
+\(a>0\) with \(d(Bc_n,Bc'_n)\to0\). A limit pair in \(C\) has equal observations, since
+\(B\) is continuous, and distance at least \(a\), which contradicts \(\omega(0)=0\).
 \end{proof}
 
 \begin{figure}[ht]
@@ -321,6 +567,15 @@ If \(\Phi(x)\le\delta_x\), \(\Phi(y)\le\delta_y\) and \(d(Bx,By)\le\eps\), then 
 \end{equation}
 \end{theorem}
 
+\begin{intuition}
+Walk from one hand-in down to the nearest allowed picture, across to the allowed picture
+nearest to the other hand-in, and up to it. The walks down and up are at most as long as
+the slack of the rules permits, together \(h\). They also change the print a little, by at
+most \(L\) times their length. So the two allowed pictures in the middle may differ in
+print by slightly more than the hand-ins do, and at this slightly larger number the walk
+across has to be measured.
+\end{intuition}
+
 \begin{proof}
 Let \(c_x\) and \(c_y\) be nearest points of \(C\). Then
 \(d(x,c_x)\le\eta(\delta_x)\) and \(d(y,c_y)\le\eta(\delta_y)\). The observations of
@@ -329,13 +584,24 @@ Let \(c_x\) and \(c_y\) be nearest points of \(C\). Then
 three distances.
 \end{proof}
 
+\begin{corollary}[Rates carry over]\label{cor:rate-transfer}
+If \(\eta(t)\le a\,t^p\) and \(\omega(r)\le b\,r^q\) on the ranges in question, then
+\(d(x,y)\le a(\delta_x^p+\delta_y^p)+b\bigl(\eps+La(\delta_x^p+\delta_y^p)\bigr)^q\).
+A linear error bound and a Lipschitz inverse give a linear bound. \tagLean
+\end{corollary}
+
+\begin{proof}
+Insert the two rates into (\ref{eq:master-bound}).
+\end{proof}
+
 \begin{theorem}[The bound is sharp]\label{thm:sharpness}
 The bound \textup{(\ref{eq:master-bound})} is attained in two cases.
 \begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
 \item For exact states: the largest \(d(x,y)\) with \(\Phi(x)=\Phi(y)=0\) and
 \(d(Bx,By)\le r\) is \(\omega(r)\).
 \item For slack rules: some system with \(\omega=0\) has two states with \(\Phi\le1\),
-equal observations and distance \(2\eta(1)\). \tagLean
+equal observations and distance \(2\eta(1)\). So no bound of the form
+\(a\,\eta(\delta)+\omega(0)\) with \(a<2\) holds for all systems. \tagLean
 \end{enumerate}
 \end{theorem}
 
@@ -369,14 +635,119 @@ The bound applies to runs and to solvers. \tagLean
 \(\delta_y=0\).
 \end{proof}
 
+\subsection{Random orders of work}
+
+\begin{intuition}
+If the work is done in a random order, a run is only probably almost settled. The bound
+holds whenever both runs are almost settled, and the chance that one of them is
+not is at most the sum of the two failure chances. A drift, the tendency of the
+residual to shrink on average at every step, is one way to make this failure chance
+small.
+\end{intuition}
+
+\begin{corollary}[Probably almost the same]\label{cor:probabilistic}
+Let \(Q\) be finite, let two random runs start at states with equal observations, and
+let run \(i\) end at \(Z_i\) with \(\Phi(Z_i)\le\delta_i\) and an observation that moved
+by at most \(\beta_i\), with probability at least \(1-p_i\). Let \(D\) be the bound of
+Corollary~\ref{cor:schedule}(a). Then \(d(Z_1,Z_2)\le D\) with probability at least
+\(1-p_1-p_2\), and the mean distance is at most \(D+(p_1+p_2)\diam Q\). \tagProved
+\end{corollary}
+
+\begin{proof}
+The two events of being almost settled both hold with probability at least
+\(1-p_1-p_2\), and on both Corollary~\ref{cor:schedule} applies. Elsewhere the distance
+is at most \(\diam Q\).
+\end{proof}
+
+\begin{proposition}[A drift gives the failure chance]\label{prop:markov-receipt}
+Let \(K\) be a Markov kernel on a finite \(Q\), \((Kf)(x)=\sum_yK(x,y)f(y)\), and let
+\(V\ge0\) satisfy \(KV\le\kappa V+\xi\) with \(0\le\kappa<1\) and \(\xi\ge0\). For the
+chain \((X_n)\) started at \(x\) and every \(\delta>0\)
+\[
+ \mathbb E_x V(X_n)\le\kappa^nV(x)+\xi\,\frac{1-\kappa^n}{1-\kappa},\qquad
+ \Pr_x[V(X_n)>\delta]\le\frac{1}{\delta}\Bigl(\kappa^nV(x)+\xi\,\frac{1-\kappa^n}{1-\kappa}\Bigr).
+\]
+Every stationary law \(\pi\) has \(\mathbb E_\pi V\le\xi/(1-\kappa)\) and
+\(\pi\{V>\delta\}\le\xi/((1-\kappa)\delta)\), and the mean fraction of the first \(N\)
+times with \(V>\delta\) is at most \(V(x)/(N\delta(1-\kappa))+\xi/(\delta(1-\kappa))\).
+If \(V=\Phi\) and every step of positive probability keeps \(B\), the chain supplies the
+runs of Corollary~\ref{cor:probabilistic} with \(\beta_i=0\). \tagLean
+\end{proposition}
+
+\begin{proof}
+With \(a_n=\mathbb E_xV(X_n)\) the drift gives \(a_{n+1}\le\kappa a_n+\xi\), and
+induction gives the first bound. The second is Markov's inequality. Integrating the
+drift against \(\pi\) gives \(\mathbb E_\pi V\le\kappa\mathbb E_\pi V+\xi\). For the
+fraction use \(\mathbf 1_{\{V>\delta\}}\le V/\delta\), sum the first bound over
+\(n<N\) and use \(\sum_n\kappa^n\le(1-\kappa)^{-1}\).
+\end{proof}
+
+When \(\xi>0\) these bounds hold at single times and on average. They do not keep a run
+inside the tube for all times, because persistent noise permits repeated excursions.
+
+\subsection{Families, products and a changed rule book}
+
+\begin{intuition}
+A bound for each puzzle separately says nothing about a whole series of puzzles, because
+the series can get worse and worse. What a series needs is one bound for all its
+members. Two puzzles side by side, on the other hand, are exactly as good as the worse
+of the two, and printing more squares can only help.
+\end{intuition}
+
+\begin{theorem}[One bound for a family]\label{thm:uniform-family}
+Let a family of systems as above have one Lipschitz constant \(L\), and let
+\(H(t)=\sup_i\eta_i(t)\) and \(\Omega(r)=\sup_i\omega_i(r)\) be finite. Then every member
+satisfies \(d_i(x,y)\le2H(\delta)+\Omega(r+2LH(\delta))\) when
+\(\Phi_i(x),\Phi_i(y)\le\delta\) and \(d(B_ix,B_iy)\le r\). Every bound of this kind
+valid for all members is at least \(\Omega(r)\) at \(\delta=0\). \tagProved
+\end{theorem}
+
+\begin{proof}
+Apply Theorem~\ref{thm:master-bound} to each member and take suprema. The converse is
+Theorem~\ref{thm:sharpness}(a) for each member.
+\end{proof}
+
 \begin{example}[Good at every level, bad as a family]\label{ex:nonuniform}
 For \(n\ge1\) let \(Q_n=C_n=\{0,1\}\) with the two states at distance one, and let
 \(B_n(0)=0\), \(B_n(1)=1/n\). At every level the observation settles the state
 exactly. For every \(r>0\) all levels with \(1/n\le r\) have \(\omega_n(r)=1\). So one
 reading error \(r\), however small, is fatal at high resolution. The residual can fail
 in the same way: take \(C_n=\{0\}\), \(B_n\) constant, \(\Phi_n(0)=0\) and
-\(\Phi_n(1)=1/n\). Then \(\eta_n(t)=1\) for all \(n\ge1/t\).
+\(\Phi_n(1)=1/n\). Then \(\eta_n(t)=1\) for all \(n\ge1/t\). The two failures are
+independent of each other.
 \end{example}
+
+\begin{theorem}[Side by side]\label{thm:product-calculus}
+Let \(\mathfrak S_1,\dots,\mathfrak S_k\) be finite systems with nonempty \(C_i\), and
+form \(Q=\prod Q_i\), \(C=\prod C_i\), \(B=(B_i)\) and \(\Phi(x)=\max_i\Phi_i(x_i)\), with
+the maximum metrics. Then \(\eta=\max_i\eta_i\) and \(\omega=\max_i\omega_i\). Adding a
+further observation \(D\) to \(B\), with the maximum metric, gives
+\(\omega_{(B,D)}\le\omega_B\). \tagProved
+\end{theorem}
+
+\begin{proof}
+In the maximum metric \(\dist(x,C)=\max_i\dist(x_i,C_i)\), and \(\Phi(x)\le t\) holds
+exactly when \(\Phi_i(x_i)\le t\) for every \(i\). This gives \(\eta\le\max_i\eta_i\).
+Equality follows from a state that is worst in one component and consistent in all
+others. The same argument gives \(\omega\), with a worst pair in one component and equal
+consistent entries elsewhere. For the added observation, the pairs with
+\(d((B,D)c,(B,D)c')\le r\) are among those with \(d(Bc,Bc')\le r\).
+\end{proof}
+
+\begin{corollary}[A changed rule book]\label{cor:model-perturbation}
+Let \(Q\) carry two nonempty compact consistent sets \(C\) and \(\widetilde C\), two
+observations \(B\) and \(\widetilde B\), and solvers \(N\) and \(\widetilde N\) into
+\(C\) and \(\widetilde C\) that keep their own observation. If the Hausdorff distance of
+\(C\) and \(\widetilde C\) is at most \(\alpha\), \(d(Bq,\widetilde Bq)\le\beta\) for
+all \(q\), and \(B\) has Lipschitz constant \(L\), then
+\(d(Nx,\widetilde Nx)\le\alpha+\omega(2\beta+L\alpha)\) for all \(x\). \tagProved
+\end{corollary}
+
+\begin{proof}
+Choose \(c\in C\) with \(d(c,\widetilde Nx)\le\alpha\). Then
+\(d(Bc,BNx)\le d(Bc,B\widetilde Nx)+d(B\widetilde Nx,\widetilde B\widetilde Nx)
++d(\widetilde Bx,Bx)\le L\alpha+2\beta\). Both \(c\) and \(Nx\) lie in \(C\).
+\end{proof}
 
 \section{Finer and finer}
 \label{sec:refinement}
@@ -417,11 +788,11 @@ If both defects are zero, then \(\rho_nN_{n+1}=N_n\rho_n\). \tagLean
 
 \begin{proof}
 Put \(y=\rho_nN_{n+1}q\). Then \(\Phi_n(y)\le\delta_n\). The observation \(B_ny\) is
-within \(\eps_n\) of \(\beta_nB_{n+1}N_{n+1}q=\beta_nB_{n+1}q\), and this is within
+within \(\eps_n\) of \(\beta_nB_{n+1}N_{n+1}q=\beta_nB_{n+1}q\), which is within
 \(\eps_n\) of \(B_n\rho_nq\). So \(y\) is an approximate solution for the input
 \(\rho_nq\) with errors \(\delta_n\) and \(2\eps_n\), and
-Corollary~\ref{cor:schedule}(b) applies. For zero defects the bound is
-\(\omega_n(0)=0\).
+Corollary~\ref{cor:schedule}(b) applies. For zero defects both sides are consistent
+states with the same observation, so they are equal.
 \end{proof}
 
 \begin{figure}[ht]
@@ -468,7 +839,8 @@ distance is at most \(a_j\).
 \end{proof}
 
 If \(\rho_{j,n}\) only has a Lipschitz constant \(K_{j,n}\), the term \(a_j\) is
-multiplied by it.
+multiplied by it. The same telescope compares two implementations of the solvers
+through their error bounds at each level.
 
 \begin{theorem}[One limit for every solver]\label{thm:limit}
 Let all \(\rho_j\) be nonexpansive and \(\sum_ja_j<\infty\). Let \((q_n)\) be one input at
@@ -512,12 +884,166 @@ Take the first family of Example~\ref{ex:nonuniform} with \(\rho_n\) the identit
 \(\beta_n(0)=0\), \(\beta_n(1/(n+1))=1/n\). All defects vanish, so all \(a_n=0\). For
 the input \(0\) the methods \(\hat x_m=0\) and \(\hat x_m=1\) both break no rule, and
 the second has observation error \(1/m\to0\). The limits are \(0\) and \(1\), and a
-method that alternates has none. Exact uniqueness at every level does not make a
-limit.
+method that alternates has none. One consistent state per observation at every level
+does not make a limit.
 \end{example}
 
-\section{Four ways a search can fail}
+When all defects vanish exactly, the solvers of all levels fit together into one solver
+on the whole tower. Let \(Q_\infty\) be the set of sequences \((q_n)\) with
+\(\rho_nq_{n+1}=q_n\), and \(C_\infty\) the set of such sequences in the \(C_n\).
+
+\begin{theorem}[A solver on the limit]\label{thm:inverse-limit}
+Let \(\rho_n(C_{n+1})\subseteq C_n\), \(B_n\rho_n=\beta_nB_{n+1}\) and
+\(\rho_nN_{n+1}=N_n\rho_n\) for all \(n\). Then \(N_\infty(q_n)=(N_nq_n)\) maps
+\(Q_\infty\) into \(C_\infty\), fixes \(C_\infty\) and keeps the observation
+\((B_nq_n)\). Two sequences in \(C_\infty\) with the same observation are equal.
+\tagProved
+\end{theorem}
+
+\begin{proof}
+By the third assumption \((N_nq_n)\) is again a compatible sequence, and it lies in the
+\(C_n\). Each \(N_n\) fixes \(C_n\) and keeps \(B_n\), so \(N_\infty\) fixes
+\(C_\infty\) and keeps the observation. Two consistent sequences with the same
+observation agree at every level, because each \(B_n\) is one-to-one on \(C_n\).
+\end{proof}
+
+The theorem gives a solver on a given tower. Whether the tower is compact or nonempty,
+and whether it describes a continuum, are separate questions.
+
+\section{When a local repair can build it}
 \label{sec:repair}
+
+\begin{intuition}
+That the print allows exactly one picture does not mean that a repair working in one
+corner can find it. A repair in a corner may change the squares inside and must keep the
+squares on the border. It can do its job for every border exactly when every border
+has at least one allowed inside. And if the rules are symmetric, say under swapping
+black and white, and the border looks the same after the swap, no rule that treats
+black and white alike can choose between a picture and its swapped copy.
+\end{intuition}
+
+Let \(X_W\) be the values inside a region, the \emph{write space}, let \(X_D\) be the
+values on its border, the \emph{collar}, and let \(R\subseteq X_W\times X_D\) be the
+locally consistent pairs. A \emph{strong repair} is a map
+\(\mathsf R:X_W\times X_D\to R\) that keeps the collar,
+\(\mathsf R(w,d)\in X_W\times\{d\}\), and fixes every element of \(R\).
+
+\begin{theorem}[A repair exists exactly when every border has an inside]\label{thm:collar-section}
+Let \(X_W\) be nonempty. A strong repair exists exactly when every collar value \(d\)
+has some \(w\) with \((w,d)\in R\). A single collar value without such a \(w\)
+certifies that no repair keeping that collar exists. \tagLean
+\end{theorem}
+
+\begin{proof}
+A repair sends \((w,d)\) to an element of \(R\) with collar \(d\), so the condition is
+necessary. Conversely, choose for each \(d\) one \(s(d)\in R\) with collar \(d\), and
+let \(\mathsf R\) fix \(R\) and send every other \((w,d)\) to \(s(d)\).
+\end{proof}
+
+\begin{proposition}[A margin that no approximation crosses]\label{prop:stable-no-repair}
+Let \(X_W\) and \(X_D\) be metric spaces, \(R\) nonempty, and let the distance on
+\(X_W\times X_D\) be at least the distance of the collars. Put
+\(\mu_R(d)=\dist(d,\pi_D(R))\), where \(\pi_D(R)\) is the set of collars of \(R\). Then
+\(\dist((w,d),R)\ge\mu_R(d)\) for every \(w\). If \(R\) is compact and \(d\) has no
+consistent inside, then \(\mu_R(d)>0\): no procedure that keeps the collar \(d\) comes
+closer to consistency than \(\mu_R(d)\). \tagLean
+\end{proposition}
+
+\begin{proof}
+For \((w',d')\in R\) the distance of \((w,d)\) and \((w',d')\) is at least
+\(d(d,d')\ge\mu_R(d)\). If \(R\) is compact, so is \(\pi_D(R)\), and a point outside a
+closed set has positive distance from it.
+\end{proof}
+
+Let a finite family of possible regions \(W\) with costs \(c(W)\) be given, each with
+its own write space, collar and relation \(R_W\), and a set of collar values that are
+expected to occur. The \emph{repair width} is the least cost of a region whose expected
+collars all have a consistent inside, and it is infinite if there is none. A failure of
+small regions is then no global inconsistency: a larger region may repair what a smaller
+one cannot.
+
+\subsection{Symmetric ties}
+
+\begin{intuition}
+Leave the print blank and let the rules allow a pattern and its mirror image. Mirror
+the whole page: the blank print and the rules look the same as before. A recipe that
+reads only the print and treats mirror images alike must then give the same answer as
+before, and also the mirror image of that answer. So its answer is its own mirror
+image, and neither allowed picture is. A pencil balanced on its tip is the everyday
+case: it falls one way, and the laws of mechanics name no direction. In physics this is
+spontaneous symmetry breaking. The theorem says what it needs: whatever picks the
+outcome, a draught, a preference or a label, is extra to the rules and the observation.
+\end{intuition}
+
+Let a finite group \(G\) act on \(C\) and on \(B(C)\), with \(B(gc)=gB(c)\). For
+\(b\in B(C)\) let \(G_b=\{g:\ gb=b\}\) be its stabilizer.
+
+\begin{theorem}[A tie cannot be broken symmetrically]\label{thm:equivariant-section}
+A map \(s:B(C)\to C\) with \(B(s(b))=b\) and \(s(gb)=gs(b)\) for all \(g\) exists exactly
+when, for one \(b\) in each orbit of \(G\) on \(B(C)\), the fibre \(C_b\) contains a
+state fixed by \(G_b\). If some fibre \(C_b\) has no state fixed by \(G_b\), no rule
+that sees only the observation and respects the symmetry selects a consistent state
+there. \tagProved
+\end{theorem}
+
+\begin{proof}
+If \(s\) exists and \(g\in G_b\), then \(gs(b)=s(gb)=s(b)\). Conversely choose \(b\) in
+an orbit and a fixed state \(c_b\in C_b\), and set \(s(gb)=gc_b\). If \(gb=g'b\), then
+\(g^{-1}g'\in G_b\), so \(gc_b=g'c_b\), and the map is well defined. It is
+equivariant and \(B(gc_b)=gb\). Repeat on each orbit.
+\end{proof}
+
+For example, let black and white be swapped by \(G=\{1,g\}\), let the print be blank,
+and let the allowed pictures be a pattern and its swapped copy. The print is fixed by
+\(g\), the two pictures are swapped, and no fixed picture exists. An ordering of
+pictures, an energy, a prior or an extra label can break the tie. None of them follows
+from the rules and the print.
+
+\subsection{Averaging over what cannot be seen}
+
+\begin{intuition}
+Instead of choosing one picture among those with the same print, one can average over
+all of them. With weights on the pictures this is the familiar conditional expectation:
+it keeps every quantity that the print fixes, and it replaces every other
+quantity by its weighted mean over the pictures with the same print. A random step that
+does exactly this can be recognized from three checks on its table of probabilities.
+Umegaki carried this average to algebras of operators, where it is the same operation
+on matrices that do not commute.
+\end{intuition}
+
+\begin{theorem}[Averaging over a fibre]\label{thm:fiber-average}
+Let \(Q\) be finite with weights \(\mu(x)>0\), let \(F_b=B^{-1}(b)\), and define
+\[
+ (Pf)(x)=\frac{1}{\mu(F_{B(x)})}\sum_{y\in F_{B(x)}}\mu(y)f(y).
+\]
+Then \(P\) is the conditional expectation of \(\mu\) given \(B\). For
+\(\langle f,g\rangle_\mu=\sum_x\mu(x)f(x)g(x)\) it satisfies \(P^2=P\), \(P^*=P\) and
+\(\|Pf\|_\mu\le\|f\|_\mu\), and \(Pf=f\) exactly when \(f\) is constant on every fibre.
+A Markov matrix \(K\) on \(Q\) is the matrix of \(P\) exactly when
+\begin{enumerate}[label=\textup{(R\arabic*)},itemsep=1pt]
+\item \(K(x,y)=0\) when \(B(x)\ne B(y)\),
+\item \(K(x,\cdot)=K(x',\cdot)\) when \(B(x)=B(x')\),
+\item \(\mu(x)K(x,y)=\mu(y)K(y,x)\) for all \(x,y\). \tagLean
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+The average is constant on fibres and fixes the functions that are, which gives the
+conditional expectation, \(P^2=P\) and the fixed functions. Grouping both sums by fibres,
+\(\langle Pf,g\rangle_\mu=\sum_b\mu(F_b)^{-1}\bigl(\sum_{F_b}\mu f\bigr)\bigl(\sum_{F_b}\mu g\bigr)\),
+which is symmetric. So \(P\) is an orthogonal projection and does not enlarge the norm.
+Its matrix \(K(x,y)=\mathbf 1_{B(x)=B(y)}\mu(y)/\mu(F_{B(x)})\) satisfies (R1) to (R3).
+Conversely (R1) and (R2) give one probability row \(k_b\) on each fibre, and (R3) gives
+\(\mu(x)k_b(y)=\mu(y)k_b(x)\) there. Summing over \(y\) in the fibre gives
+\(k_b(x)=\mu(x)/\mu(F_b)\).
+\end{proof}
+
+The averaging chooses no picture and gives no rate at which another random repair comes
+close to it. To check (R1) to (R3) on a real table, the table has to be computed from the
+steps, not from the formula it is tested against.
+
+\section{Four ways a search can fail}
+\label{sec:profile}
 
 \begin{intuition}
 A pupil fills in the puzzle by chance moves and does not hand in the solution. Ask
@@ -540,6 +1066,12 @@ equivalence relation \(\approx\) on \(T\). The search ends when it first enters
 \item[Test 2.] From every start a target is entered with probability one.
 \item[Test 3.] All targets that can be entered first, from any start, are equivalent.
 \end{description}
+For a set \(P\) of protected observations, let \(L_j\subseteq P\) be the set of \(b\) that
+pass the tests up to \(j\), and \(K_j=P\setminus L_j\) the \emph{cut} of those that fail
+one of them. Then \(L_3\subseteq L_2\subseteq L_1\subseteq L_0\), and \(P\) is the
+disjoint union of \(K_0\), \(K_1\setminus K_0\), \(K_2\setminus K_1\),
+\(K_3\setminus K_2\) and \(L_3\): every observation either passes or fails at exactly
+one first test. \tagLean
 
 \begin{figure}[ht]
 \centering
@@ -613,18 +1145,54 @@ those with an arrow from \(U\).
 \end{proof}
 
 So all four tests are searches in a finite graph. If no two consistent states have the
-same observation, \(T\) has at most one element, and Test~3 follows from Test~2. For the first question there is also
-a static version, which asks whether a repair can exist at all.
+same observation, \(T\) has at most one element, and Test~3 follows from Test~2. Test~2
+gives no rate and no mean time of arrival, and equivalence in Test~3 need not be
+equality.
 
-\begin{lemma}[When a repair exists]\label{thm:collar-section}
-A map \(R:Q\to C\) that keeps the observation and leaves consistent states alone exists
-exactly when every observation \(B(x)\) belongs to some consistent state. \tagLean
-\end{lemma}
+The tests can also be read off a record of the search. Record each path of arrows as a
+trace and read the trace by its observation.
+
+\begin{proposition}[The cuts from the traces]\label{prop:behavior-cut-recovery}
+Let the arrows be exactly the steps of a rewrite relation that keeps \(B\), and let the
+targets be settled. Define four levels on traces: a target exists; a trace from a start
+enters a target; no trace from a start reaches a closed set of states outside \(T\); the
+traces from all starts end in one class of \(\approx\). The observations that pass these
+levels are exactly \(L_0,L_1,L_2,L_3\), and the cuts are exactly \(K_0,\dots,K_3\).
+\tagLean
+\end{proposition}
 
 \begin{proof}
-\(R(x)\) is a consistent state with observation \(B(x)\). Conversely, put \(R(c)=c\) for
-\(c\in C\) and choose \(R(x)\in C_{B(x)}\) for the other states.
+Level~0 is Test~0. Levels 1, 2 and 3 are the conditions of
+Theorem~\ref{thm:protected-profile}(a), (b) and (c), because the arrows and the
+observation-keeping steps are the same paths in both directions. A closed set outside
+\(T\) reachable from \(U\) is exactly a state of \(U\) without a path to \(T\). Taking
+complements in \(P\) gives the cuts.
 \end{proof}
+
+Two variants of a search are compared coordinate by coordinate:
+\((K_0,\dots,K_3)\le(K'_0,\dots,K'_3)\) when every \(K_j\subseteq K'_j\). This is a
+partial order and no score: two variants can each fail where the other passes.
+
+\begin{theorem}[The tests survive exact lumping]\label{thm:protected-transport}
+Let \(f:Q\to Q'\) and \(g:P\to P'\) map one search to another. Let protected
+observations, starts and targets correspond along \(f\) and \(g\) in both directions,
+let observations commute with \(f\) and \(g\), let \(c\approx d\) exactly when
+\(f(c)\approx'f(d)\), and let the kernels lump exactly,
+\(K'(f(q),y)=\sum_{x:\,f(x)=y}K(q,x)\). Then the probability of first entering a target
+at each endpoint is carried along \(f\), and \(b\in L_j\) exactly when \(g(b)\in L'_j\)
+for \(j=0,1,2,3\). \tagLean
+\end{theorem}
+
+\begin{proof}
+Induction on the time of the first entry carries the probability of first entering at
+each endpoint: the first step uses the correspondence of targets, every later one the
+exact lumping. Monotone limits carry the total probabilities. The correspondence of
+starts carries positive and certain entry in both directions, and the condition on
+\(\approx\) carries Test~3.
+\end{proof}
+
+The map \(f\) here is a lumping of states. It is no proof that a program implements the
+search.
 
 \section{How long it takes to settle}
 \label{sec:settling}
@@ -636,6 +1204,9 @@ change nothing. They cost time and do no harm. Two things can keep you from fini
 you may stop trying, or you may look forever at squares that are fine while a broken
 one waits. Forbid both and you finish. To say when, you also have to know how many
 looks one repair can take. The count of broken squares times that number is the bill.
+A count that falls is the classical tool for termination, as in Newman's lemma, and
+settling from every start under every fair order of moves is what Dijkstra called
+self-stabilization.
 \end{intuition}
 
 Let \(V\) be a finite set of \emph{sites}. Each \(v\in V\) has a repair \(R_v:Q\to Q\),
@@ -676,18 +1247,78 @@ that are on. Choose the switch \(w\) times before each lamp. The last lamp goes 
 attempt \((w+1)m\). With one lamp, choose the switch \(k\) times and then the lamp.
 \end{proof}
 
-Together with Section~\ref{sec:exact} this completes the exact part of the argument.
+The attempts are counted as steps of the order of work, idle ones included. They are no
+clock, rate or energy. Together with Section~\ref{sec:exact} this completes the exact
+part of the argument.
 
 \begin{corollary}[Every fair order, every start, one result]\label{cor:fair-one}
-Let the repairs keep \(B\), let the settled states be the consistent ones, and let
-\(C_b=\{c\}\). Then every fair order of work settles at \(c\) from every start with
-observation \(b\). \tagProved
+Let the repairs satisfy \textup{(\ref{eq:rank})} and keep \(B\), let the settled states be
+the consistent ones, and let \(C_b=\{c\}\). Then every fair order of work settles at
+\(c\) from every start with observation \(b\). \tagProved
 \end{corollary}
 
 \begin{proof}
 It settles by Theorem~\ref{thm:oph-cumulative-attempt-capacity}, and at \(c\) by
 Corollary~\ref{cor:empty-singleton}.
 \end{proof}
+
+\subsection{A ballot for agreement}
+
+\begin{intuition}
+Neighbours on a map each hold a light switch, on or off, and want to agree with their
+neighbours. A neighbour raises a hand when it disagrees with every one of its
+neighbours, and a raised hand may flip its switch. After a flip it agrees with all its
+neighbours, so they lower their hands too, and nobody raises a hand who had not done so
+at the start. The flips that happen form a set of raised hands of which no two are
+neighbours and to which no further raised hand can be added. Different orders pick
+different such sets, so the same start can end in different words.
+\end{intuition}
+
+Let \(G\) be a finite graph without loops, and let each vertex hold a bit. A vertex is
+\emph{lit} when it has a neighbour and disagrees with all of them. The repair at a lit
+vertex flips its bit, and the repair at any other vertex does nothing. Let \(\mu\) be
+the number of disagreeing edges, and \(L\) the set of vertices lit at the start.
+
+\begin{theorem}[The ballot]\label{thm:ballot}
+\leavevmode
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item Each flip lowers \(\mu\), so~(\ref{eq:rank}) holds, and an order that always
+chooses a lit vertex while there is one settles within \(\mu(x_0)\) attempts.
+\item The sets of vertices flipped by the orders of work that settle are exactly the
+maximal independent sets of the graph \(G[L]\) that \(L\) spans. So the start has
+exactly one settled word if and only if no two vertices of \(L\) are neighbours.
+\item A unanimous word with value \(c\) is reached by some order exactly when the
+vertices holding \(1-c\) at the start are pairwise not neighbours. It is reached by every
+fair order exactly when, in addition, no vertex holding \(c\) is lit at the start.
+\tagProved
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+A flip at a lit vertex \(v\) turns all edges at \(v\) from disagreeing to agreeing and
+touches no other edge. So edges only change from disagreeing to agreeing, which gives
+(a). No vertex becomes lit, and the lit set loses \(v\) and its neighbours. (b) The flipped vertices are therefore pairwise not
+neighbours, and the run settles when every vertex of \(L\) is flipped or next to a
+flipped one, so the set is a maximal independent set of \(G[L]\). Conversely, flipping
+the vertices of such a set first, in any order, keeps each of them lit until its turn
+and leaves no lit vertex. Distinct sets give distinct words, and a graph has exactly one
+maximal independent set exactly when it has no edge. (c) The vertices flipped to reach
+the unanimous word are those holding \(1-c\). If two of them are neighbours, the first
+to flip makes their edge agree, and neither can flip again. If no two are neighbours,
+each of them disagrees with all its neighbours, so it is lit, and flipping them reaches
+the word. A lit vertex holding \(c\) can be flipped first, and then it holds \(1-c\)
+for ever. If none is lit, \(L\) is the set of vertices holding \(1-c\), which has no
+edge, so by (b) every order flips exactly \(L\).
+\end{proof}
+
+On a path of four vertices the word \(0010\) settles at \(0000\) or at \(0011\),
+depending on the order. On the graph of the twenty triangular faces of an icosahedron,
+each joined to its three neighbours, \(133{,}630\) of the \(2^{20}\) words are settled,
+and two of them are unanimous. \(474{,}412\) words can settle in more than one way.
+The graph has \(5{,}828\) independent sets and an odd cycle, so exactly \(11{,}656\)
+words reach a unanimous word under some order, and \(7{,}736\) under every fair order.
+\tagModel\ A settled return is therefore guaranteed, and a common unanimous word needs
+the further condition of part~(c).
 
 \section{When one sweep is enough}
 \label{sec:functional}
@@ -697,72 +1328,247 @@ In a spreadsheet some cells are typed in and each other cell is a formula of cel
 further up. Whatever nonsense stands in the formula cells, recompute them once from top
 to bottom and everything is right, because each formula then reads finished cells. Work
 from the bottom up and you recompute the same cell over and over, each time a cell above
-it changes. The result is the same and the time is not: with \(n\) cells the good order
-takes \(n\) steps, the worst takes almost \(2^n\).
+it changes. The result is the same and the time is not: a cell can change at most once
+more than all the cells it reads together, and this count is all one needs. Kahn showed
+that networks of deterministic cells compute one result whatever the order; the count adds
+how long a bad order takes.
 \end{intuition}
 
-Let the state consist of \emph{given} sites, which are never changed and form the
-observation \(b\), and of \emph{computed} sites \(1,\dots,n\), each with a finite set of
-values. Site \(k\) has a rule \(x_k=F_k(b,x_1,\dots,x_{k-1})\). Consistent states are
-those in which all \(n\) rules hold. The repair \(R_k\) sets \(x_k\) to
-\(F_k(b,x_1,\dots,x_{k-1})\).
+A \emph{ranked system} has a finite set of sites \(V=V_0\cup V_1\cup\dots\cup V_m\). The
+sites of \(V_0\) are \emph{given}: they are never changed and form the observation \(b\).
+Each other site \(v\in V_k\) has a finite set of values, a set of \emph{parents}
+\(P(v)\subseteq V_0\cup\dots\cup V_{k-1}\) and a rule \(x_v=F_v(x|_{P(v)})\). In addition
+finitely many \emph{audits} \(A_j(x)\in\{0,1\}\) may check the whole state. A state is
+consistent when all rules hold and all audits return \(1\). The repair \(R_v\) sets
+\(x_v\) to \(F_v(x|_{P(v)})\). Define
+\[
+ M(v)=0\ \ (v\in V_0),\qquad M(v)=1+\sum_{u\in P(v)}M(u)\ \ (v\notin V_0).
+\]
 
-\begin{theorem}[Ordered systems]\label{thm:functional}
-For every system of this kind:
+\begin{theorem}[Ranked systems]\label{thm:functional}
+For every ranked system:
 \begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
-\item For every \(b\) there is exactly one consistent state \(E(b)\).
-\item From every start with observation \(b\), the \(n\) attempts \(1,2,\dots,n\) in this
-order reach \(E(b)\).
-\item Every order of work changes the state at most \(2^n-1\) times, and every fair order
-settles at \(E(b)\). For some rules, an order of work reaches \(2^n-1\) changes.
+\item For every \(b\) exactly one state \(E(b)\) with given sites \(b\) satisfies all
+rules. If all audits pass on \(E(b)\), it is the only consistent state with observation
+\(b\). Otherwise there is none.
+\item Recomputing all sites at once from the previous values reaches \(E(b)\) after \(m\)
+rounds, from every start. So does one sweep through the sites in the order of their
+ranks.
+\item In every order of work site \(v\) changes at most \(M(v)\) times, so every order
+changes the state at most \(\sum_vM(v)\) times, and every fair order settles at
+\(E(b)\).
+\item If every computed site is read by at most one other site,
+\(\sum_vM(v)\le n(n+1)/2\) for \(n\) computed sites, and a chain of negations makes that
+many changes in some order. If site \(k\) reads all earlier sites,
+\(\sum_vM(v)=2^n-1\), and with parity rules some order makes that many changes.
 \tagLean
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
-(a) The rules give \(x_1\), then \(x_2\), and so on. (b) After attempt \(k\) the sites
-\(1,\dots,k\) have their values in \(E(b)\): site \(k\) reads correct values, and later
-attempts do not touch it. (c) Let \(\mu(x)\) be the sum of \(2^{n-k}\) over the sites
-\(k\) whose rule is broken. A change at \(k\) removes \(2^{n-k}\) and can break only
-rules of later sites, which adds at most \(2^{n-k-1}+\dots+1=2^{n-k}-1\). So
-(\ref{eq:rank}) holds, and \(\mu\le2^n-1\).
-Theorem~\ref{thm:oph-cumulative-attempt-capacity} and (a) give the first sentence.
+(a) The rules give the sites of rank \(1\), then of rank \(2\), and so on. A second state
+with the same given sites that satisfies the rules agrees with it rank by rank. The
+audits accept or reject this one candidate.
 
-For the second let all values be \(0\) or \(1\), let \(F_k\) be the parity of
-\(x_1+\dots+x_{k-1}\), and start with all rules broken. Every change of a site breaks or
-mends the rule of every later site. Let \(S_1=(1)\), and let \(S_k\) arise from
-\(S_{k-1}\) by inserting \(k\) at the beginning, at the end and between any two
-consecutive entries: \(S_2=(2,1,2)\), \(S_3=(3,2,3,1,3,2,3)\). Site \(k\) is wrong at
-the start and after each change of an earlier site, so every attempt in \(S_n\) is a
-change. \(S_n\) has \(2^n-1\) entries.
+(b) After round \(k\) every site of rank at most \(k\) agrees with \(E(b)\), by induction:
+its parents were right in the previous round. In a sweep each site reads finished
+parents.
+
+(c) By induction on the rank. While the values of its parents stay the same, site \(v\)
+can change at most once, because after a change it agrees with its rule. Its parents
+change at most \(\sum_{u\in P(v)}M(u)\) times together, which gives at most
+\(1+\sum_uM(u)\) intervals. Let \(c_v\) be the number of changes of \(v\) made. Then
+\(\sum_v(M(v)-c_v)\) is a count that falls at every change, and Theorem~\ref{thm:oph-cumulative-attempt-capacity} applies. A
+settled state satisfies all rules and has observation \(b\), so it is \(E(b)\).
+
+(d) If every computed site has at most one reader, \(M(v)\) is the number of computed
+sites on which \(v\) depends, itself included, because no such site is counted twice. So
+\(\sum_vM(v)\) is the number of pairs \((u,v)\) with \(v\) depending on \(u\). List the
+computed sites with parents before readers. The \(i\)-th site \(u\) is depended on only by
+itself and the chain of its readers, which come later, so by at most \(n-i+1\) sites.
+Hence \(\sum_vM(v)\le n+(n-1)+\dots+1\). On the chain \(x_1=\neg b\), \(x_k=\neg x_{k-1}\), started with
+every rule broken, the sweeps \(n,n-1,\dots,1\), then \(n,\dots,2\), and so on, change the
+state at every attempt, \(n+(n-1)+\dots+1\) times. For the second statement
+\(M(k)=1+\sum_{j<k}M(j)=2^{k-1}\). Let all values be \(0\) or \(1\) and \(F_k\) the
+parity of \(x_1+\dots+x_{k-1}\). Every change of a site breaks or mends the rule of every
+later site. Let \(S_1=(1)\), and let \(S_k\) arise from \(S_{k-1}\) by inserting \(k\) at
+the beginning, at the end and between any two consecutive entries. Started with all
+rules broken, every attempt in \(S_n\) is a change, and \(S_n\) has \(2^n-1\) entries.
 \end{proof}
 
+\begin{corollary}[A solver that reports]\label{cor:certified-solver}
+``Settle the rules in any fair order, then run the audits'' returns either the only
+consistent state with observation \(b\) or the name of a failed audit. It cannot mistake
+an empty fibre for work that does not end. \tagProved
+\end{corollary}
+
 \begin{corollary}[Every Boolean function]\label{cor:boolean-circuit-compiler}
-Let a circuit with \(n\) gates compute \(f:\{0,1\}^k\to\{0,1\}\). The system with one
-given site per input and one computed site per gate settles with the value \(f(b)\) at
-the output gate, in every fair order and from every start, and \(n\) attempts in the
-order of the gates are enough. \tagLean
+Let a circuit with \(n\) gates and depth \(m\) compute \(f:\{0,1\}^k\to\{0,1\}\). The
+ranked system with one given site per input and one computed site per gate, ranked by
+the longest path from an input, settles with the value \(f(b)\) at the output gate, in
+every fair order and from every start. All gates at once need \(m\) rounds. \tagLean
 \end{corollary}
 
 \begin{proof}
-List the gates so that each reads only inputs and earlier gates, and apply
-Theorem~\ref{thm:functional}.
+Each gate reads inputs and gates of lower rank. Apply Theorem~\ref{thm:functional}.
 \end{proof}
 
 So repair by local rules can compute anything a circuit can, and what it returns is
-settled by its input alone.
+settled by its input alone. The repairs at different sites need not commute. The order
+does not matter because the dependence is well founded and the rules have one solution.
+
+\begin{theorem}[How errors travel]\label{thm:functional-lipschitz}
+Give every site a metric, and let
+\(d(F_v(p),F_v(p'))\le\sum_{u\in P(v)}L_{vu}\,d(p_u,p'_u)\). For a given site \(r\) put
+\(K_{rr}=1\), \(K_{vr}=0\) for the other given sites, and
+\(K_{vr}=\sum_{u\in P(v)}L_{vu}K_{ur}\) otherwise. Then
+\(d(E(b)_v,E(b')_v)\le\sum_{r\in V_0}K_{vr}\,d(b_r,b'_r)\) for every site \(v\). With the
+sums of the site metrics as metrics, \(d(E(b),E(b'))\le\Lambda\,d(b,b')\) with
+\(\Lambda=\max_r\sum_vK_{vr}\), so \(\omega(t)\le\Lambda t\) wherever the audits pass.
+\tagProved
+\end{theorem}
+
+\begin{proof}
+Induction on the rank: apply the bound of \(F_v\) and the bounds of the parents, and
+collect the coefficients.
+\end{proof}
+
+\subsection{Formulas as federations of repairs}
+
+\begin{intuition}
+Think of a company in which everyone works from the figures of the people who report to
+them and reports to exactly one manager. Anyone who notices that their figure does not
+follow from their reports' figures corrects it, at any moment, with nobody
+coordinating. A correction can make the manager's figure wrong, so the number of wrong
+figures need not fall. A budget falls instead: a person corrects at most once more than
+the people reporting to them together. Counting each person once for themselves and once
+for every manager above them gives at most \(1+2+\dots+n\), the most when the company is
+one long chain of command, and nested formulas of NAND gates use about a quarter of it.
+So the work grows like the square of the size. When one figure is used by many
+managers, the budget can double with every person, and so can the work. Going through
+the people from the bottom of the chart to the top takes one pass. In every order the
+top figure comes out the same, because each figure has one rule and nobody depends on
+themselves. Write a Boolean function as a formula, give each gate to one person, and
+leaderless local repair computes it.
+\end{intuition}
+
+A Boolean formula \(\varphi\) on \(k\) inputs is compiled to a list of \(n\) nodes. The
+inputs are given and form the observation, and each node holds one register, computed by
+one gate from inputs and earlier registers. Each register is read by at most one later
+node. An \emph{accepted step} chooses a node whose register disagrees with its gate and
+writes the gate's value. An \emph{attempt} chooses a node and is idle if the node
+agrees. This is a ranked system as above, with the node list as one fixed program for
+all inputs.
+
+\begin{theorem}[Federations of repairs]\label{thm:federation}
+For the compiled federation of a formula with \(n\) nodes:
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item Every Boolean function is computed by such a federation. Every run of accepted steps
+ends, with no fairness needed. A run of attempts reaches a stable consensus, in which no
+node disagrees, exactly when it is fair, and the output register then holds the value of
+the function. Two settled states with the same inputs agree on the output.
+\item Every run of accepted steps has at most \(n(n+1)/2\) steps. For a family of nested
+NAND formulas some run has \(m\) steps with \(8m+1=n^2+8n\), so the bound is of the right
+order \(n^2\).
+\item For node lists in which a register may be read many times, every run has fewer than
+\(2^n\) steps, and a fan-out chain has a run of \(2^n-1\). For \(n=3\) this is \(7\)
+steps against the triangular bound \(6\).
+\item The order that visits the nodes in turn reaches consensus within its first \(n\)
+attempts. Fairness alone gives no bound on the attempts. If every \(q+1\) consecutive
+attempts at a node list without consensus contain an accepted step, consensus comes
+within \((q+1)\,n(n+1)/2\) attempts. \tagLean
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a) and (b) are Theorem~\ref{thm:functional}(c), (d) with one reader per register: an
+accepted step lowers the count \(\sum_v(M(v)-c_v)\) of its proof, and a fair run ends at the only consistent state. Conversely, after
+a stable consensus no node disagrees, so the fairness condition holds trivially. The
+nested NAND family is counted in the Lean proof. (c) The bound is
+Theorem~\ref{thm:functional}(c) with \(\sum_vM(v)\le2^n-1\), and the chain is that of
+Theorem~\ref{thm:functional}(d). (d) In the order of the nodes each node reads finished
+registers. The attempt bounds are
+Theorem~\ref{thm:oph-cumulative-attempt-capacity}(c), (d) with the count of (b).
+\end{proof}
+
+So a fixed program with one reader per register settles in quadratically many repairs,
+whereas sharing of registers allows exponentially many. A raw count of failing nodes is no
+measure here, because a repair upstream can expose two failures downstream. The count
+\(\sum_v(M(v)-c_v)\) falls nevertheless.
+
+\section{Linear systems}
+\label{sec:linear}
+
+\begin{intuition}
+For linear rules the whole question becomes a rank count. The consistent states form a
+subspace, the hidden part of a state is a gauge that nobody can see, and the print
+settles the state up to the gauge when the only consistent states with blank print are
+gauge. Two smallest singular values then play the roles of \(\eta\) and \(\omega\).
+This is the observability of control theory, as in Kailath's account, with a gauge
+allowed.
+\end{intuition}
+
+Let \(V,W,Z\) be finite-dimensional real inner product spaces, \(A:V\to Z\) linear with
+\(C=\ker A\), \(G\subseteq C\) a subspace, the \emph{gauge}, and \(B:V\to W\) linear with
+\(B(G)=0\). Put \(H=C\cap G^\perp\), \(\kappa_A=\|A^+\|\) and \(\kappa_B=\|(B|_H)^+\|\),
+with \(^+\) the Moore--Penrose pseudoinverse.
+
+\begin{theorem}[Linear criterion and bound]\label{thm:linear-certificate}
+The induced map \(C/G\to W\) is one-to-one exactly when \(\ker(B|_C)=G\), that is,
+\(\rank(B|_C)=\dim C-\dim G\). This holds over every field. Over the reals, for all
+\(x,y\in V\),
+\[
+ d_{V/G}([x],[y])\le\kappa_A(\|Ax\|+\|Ay\|)
+ +\kappa_B\bigl(\|B(x-y)\|+\|B\|\kappa_A(\|Ax\|+\|Ay\|)\bigr). \tag*{\tagProved}
+\]
+\end{theorem}
+
+\begin{proof}
+The kernel of the induced map is \(\ker(B|_C)/G\). For the bound let \(c_x,c_y\) be the
+orthogonal projections of \(x,y\) onto \(C\). Then \(\|x-c_x\|\le\kappa_A\|Ax\|\), and the
+same for \(y\). Let \(h_x,h_y\) be the projections of \(c_x,c_y\) onto \(H\). Since
+\(C=G\oplus H\), they are the shortest representatives of \([c_x]\) and \([c_y]\), and
+\(B(h_x-h_y)=B(c_x-c_y)\) because \(B(G)=0\). So
+\(\|h_x-h_y\|\le\kappa_B\|B(c_x-c_y)\|\le\kappa_B(\|B(x-y)\|+\|B\|(\|x-c_x\|+\|y-c_y\|))\),
+and the triangle inequality in \(V/G\) finishes the proof.
+\end{proof}
+
+Here \(\kappa_A\) is Hoffman's constant for \(\ker A\), and \(\kappa_B\) is the inverse
+of the smallest singular value of \(B\) on \(H\). Over a finite field the rank criterion
+is the information-set condition of coding theory~\cite{HuffmanPless2003}.
+
+\begin{corollary}[Observing a linear evolution]\label{cor:observability}
+Let \(T:U\to U\) be linear, \(S:U\to Y\) a sensor, and \(G\subseteq U\) with
+\(T(G)\subseteq G\) and \(S(G)=0\). The record \(\mathcal O_kx=(Sx,STx,\dots,ST^kx)\)
+determines \(x\) modulo \(G\) exactly when \(\ker\mathcal O_k=G\). Over the reals the
+inverse of the smallest singular value of \(\mathcal O_k\) on \(G^\perp\) bounds the
+error. \tagProved
+\end{corollary}
+
+This is the rank test for observability~\cite{Kailath1980}, read modulo a gauge.
+
+\begin{example}[Rule 90 on three cells]\label{ex:rule90}
+Over the field with two elements let \(F(a,b,c)=(b,a+c,b)\), one step of the cellular
+automaton Rule~90. Then \(\ker F\) is spanned by \((1,0,1)\), and the image is
+\(\{(u,v,u)\}\). On the image the first two cells \((u,v)\) determine the row, and the
+first and third cells do not, since they repeat one bit. A repair that keeps an arbitrary
+next row and changes only the present row does not exist: in the sense of
+Theorem~\ref{thm:collar-section} the collar is the next row, and \((0,0,1)\) has no
+consistent inside. \tagProved
+\end{example}
 
 \section{How hard it is to tell}
 \label{sec:complexity}
 
 \begin{intuition}
 With an order of dependence everything is easy. Without one, look at the questions
-themselves. ``Is there a solution for this print?'' is easy to confirm, by showing one,
-and it can hide any search problem. ``Does the print settle the picture?'' is easy to
-refute, by showing two pictures, and a proof that there is no second one can be as hard
-as showing that a search has no result. ``Does every print have a solution?'' asks a
-search question once for each print. The three questions climb a ladder that nobody
-knows how to shorten.
+themselves. ``Is there a solution for this print?'' is easy to answer with yes, by showing
+one, and it can hide any search problem. ``Does the print settle the picture?'' is easy to
+answer with no, by showing two pictures. To be sure of a yes you have to know that no
+second picture exists, and a puzzle can be built in which a second picture appears exactly
+when some other search succeeds. ``Can a local repair always work?'' asks for an inside
+for every border, one level of quantifiers higher, the second level of Stockmeyer's
+polynomial hierarchy.
 \end{intuition}
 
 Let the rules be given by a formula or circuit \(F:\{0,1\}^n\to\{0,1\}\), and let the
@@ -777,15 +1583,14 @@ NP-complete.
 \item Given \((F,S)\): do no two consistent states have the same observation? This is
 coNP-complete, even if \(C\) is known not to be empty and \(S\) contains all
 coordinates but one.
-\item Given \((F,S)\): does every observation belong to a consistent state, so that a
-repair as in Lemma~\ref{thm:collar-section} exists? This is \(\Pi_2^P\)-complete.
-\tagProved
+\item Given a circuit \(R(w,d)\) on write bits \(w\) and collar bits \(d\): does a strong
+repair exist? This is \(\Pi_2^{\mathrm P}\)-complete. \tagProved
 \end{enumerate}
 \end{theorem}
 
 \begin{proof}
 (a) A solution can be checked quickly. For \(S=\varnothing\) the question is whether \(F\)
-can be satisfied.
+can be satisfied, the standard NP-complete question~\cite{Papadimitriou1994}.
 
 (b) Two consistent states with one observation refute the property and can be checked
 quickly, so it is in coNP. Let \(\varphi\) be a formula in \(x=(x_1,\dots,x_m)\). Add two
@@ -799,14 +1604,18 @@ the same observation. If \(\varphi\) cannot be satisfied, \((0,0,0)\) is the onl
 consistent state. So the property holds exactly when \(\varphi\) cannot be satisfied,
 which is a coNP-complete question.
 
-(c) Write \(d\) for the coordinates in \(S\) and \(w\) for the others. The question is
-whether for all \(d\) there is \(w\) with \(F(w,d)=1\). This is the standard complete
-problem for \(\Pi_2^P\)~\cite{Stockmeyer1976,Papadimitriou1994}.
+(c) By Theorem~\ref{thm:collar-section} a strong repair exists exactly when
+\(\forall d\,\exists w\,R(w,d)=1\). Deciding such formulas with one block of universal and
+one block of existential quantifiers is the standard
+\(\Pi_2^{\mathrm P}\)-complete problem~\cite{Stockmeyer1976,Papadimitriou1994}.
 \end{proof}
 
-If \(Q\) is given as a list, all three questions are answered by sorting the consistent
-states by their observation. The hardness comes from rules that are short and describe
-many states.
+If \(Q\), \(C\), \(B\), the metrics and \(\Phi\) are given as tables, everything is easy:
+sorting the consistent states by observation answers (a) and (b), \(\omega\) needs the
+\(\lvert C\rvert^2\) pairs, and \(\eta\) needs the distances to \(C\) sorted by residual.
+The hardness comes from rules that are short and describe many states. The ranked systems
+of Section~\ref{sec:functional} avoid it by their order of dependence, and the linear
+systems of Section~\ref{sec:linear} by a rank computation.
 
 \section{What is proved}
 \label{sec:conclusion}
@@ -816,49 +1625,70 @@ Two people, one newspaper, any scribbles, any order. They hand in the same pictu
 when the print leaves one allowed picture and neither of them neglects a broken square
 forever. They hand in almost the same picture when print and work are almost right and
 no bad spot turns small slips into large ones. If the slips of all resolutions have a
-finite sum, finer and finer pictures settle on one picture as well.
+finite sum, finer and finer pictures settle on one picture as well. Whether a repair in
+one corner can do the job, and whether a random search gets there, are further questions
+with their own answers.
 \end{intuition}
 
 What you see settles what you get exactly when no two consistent states look the same.
-This is a property of the rules and of the observation, and the order of work has no part
-in it. Two functions, \(\eta\) for the rules and \(\omega\) for the observation, turn the
-exact statement into an error bound for every method. If the errors of all levels have a
-finite sum, refinement has a limit that does not depend on the method. The order of work decides
-whether a search arrives, for which there are four tests, and how fast: within
-the count of defects times the attempts that one repair can take, and in one sweep when
-the parts depend on each other in an order. Without such an order no quick general way
-is known to tell whether the observation settles the state.
+This is a property of the rules and of the observation. Two functions, \(\eta\) for the
+rules and \(\omega\) for the observation, turn the exact statement into an error bound for
+every method, every random order with a drift, every uniform family and every product.
+Exact levels fit into one solver on the limit, and summable errors give one limit for every
+solver. Whether a consistent state exists, whether it is the only one, whether a local
+repair can build it, whether a random search reaches it surely, and whether it is selected
+are separate questions, and each has an exact test. The order of work decides only whether
+and how fast the work ends: within the count of defects times the attempts that one repair
+can take, in one sweep when the parts depend on each other in an order, and within a
+triangular number of repairs for a formula. A normal form is no probability law, a solver
+on an inverse limit is no continuum theory, and a count of attempts is no clock.
 
 \section*{Where to check each step}
 
-\begin{center}
-\footnotesize
+{\footnotesize
 \renewcommand{\arraystretch}{1.08}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.37\textwidth}l>{\raggedright\arraybackslash}p{0.46\textwidth}@{}}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.37\textwidth}l>{\raggedright\arraybackslash}p{0.46\textwidth}@{}}
 \toprule
 Step & Kind & Source\\
 \midrule
-What you see settles what you get, Theorem~\ref{thm:cross-source-modulo} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/ObserverConfluence}{boundaryIdentifiesModulo\_\allowbreak iff\_\allowbreak observerEndpointUniqueModulo}\\
-None, one or many, Corollary~\ref{cor:empty-singleton} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Exact}{singleton\_\allowbreak fiber\_\allowbreak forces\_\allowbreak normalForm}\\
-The solver, Proposition~\ref{thm:universal} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Exact}{observableDetermined\_\allowbreak iff\_\allowbreak unique\_\allowbreak partialNormalizer}\\
-Both errors vanish, Lemma~\ref{lem:moduli} & \tagProved & this paper\\
-The error bound, Theorem~\ref{thm:master-bound} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Stability}{heterogeneous\_\allowbreak two\_\allowbreak output\_\allowbreak estimate}\\
-The bound is sharp, Theorem~\ref{thm:sharpness} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Moduli}{settledModulus\_\allowbreak zero\_\allowbreak residual}, \leanref{ObservableNormalForms/ObservableNormalForms/Moduli}{coefficient\_\allowbreak two\_\allowbreak sharp}\\
-Nearly settled runs, Corollary~\ref{cor:schedule} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Stability}{approximate\_\allowbreak schedule\_\allowbreak independence}\\
-Solve and coarsen, Proposition~\ref{thm:one-step-naturality} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Refinement}{one\_\allowbreak step\_\allowbreak approximate\_\allowbreak naturality}\\
-Errors add up, Theorem~\ref{thm:tower} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Refinement}{telescoping\_\allowbreak refinement\_\allowbreak bound}\\
-One limit, Theorem~\ref{thm:limit} & \tagProved & this paper\\
-The tests, Theorem~\ref{thm:protected-profile} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/ProtectedObstructions}{endpointHitProbability\_\allowbreak pos\_\allowbreak iff}, \leanref{ObservableNormalForms/ObservableNormalForms/ProtectedObstructions}{hitProbability\_\allowbreak eq\_\allowbreak one\_\allowbreak iff\_\allowbreak no\_\allowbreak reachableClosedTrap}, \leanref{ObservableNormalForms/ObservableNormalForms/ProtectedObstructions}{t4\_\allowbreak selection\_\allowbreak iff\_\allowbreak endpointUnionCert}\\
-When a repair exists, Lemma~\ref{thm:collar-section} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Repair}{strongRepair\_\allowbreak exists\_\allowbreak iff\_\allowbreak collarProjection\_\allowbreak surjective}\\
-Fair work settles, Theorem~\ref{thm:oph-cumulative-attempt-capacity}(a), (b) & \tagLean & \leanref{ObserverPatchHolography/Execution/AdaptiveRunStratification}{pathwiseWeakFair\_\allowbreak eventual\_\allowbreak normalForm}\\
-How fast, Theorem~\ref{thm:oph-cumulative-attempt-capacity}(c), (d) & \tagLean & \leanref{ObserverPatchHolography/Execution/RankedAttemptCapacity}{boundedWaste\_\allowbreak exists\_\allowbreak quiescent\_\allowbreak by\_\allowbreak rank}, \leanref{ObserverPatchHolography/Execution/CumulativeAttemptCapacityExamples}{firstBroken\_\allowbreak attempt\_\allowbreak threshold\_\allowbreak iff}\\
-Every fair order, Corollary~\ref{cor:fair-one} & \tagProved & this paper\\
-Ordered systems, Theorem~\ref{thm:functional} & \tagLean & \leanref{ObservableNormalForms/ObservableNormalForms/Functional}{generatedExtension\_\allowbreak unique}, \leanref{Computation/FixedFederationExecution}{fixedRoundRobin\_\allowbreak stable\_\allowbreak after\_\allowbreak one\_\allowbreak cycle}, \leanref{Computation/FixedFederationFanoutControl}{fanoutChain\_\allowbreak sharp\_\allowbreak exponential}\\
-Every Boolean function, Corollary~\ref{cor:boolean-circuit-compiler} & \tagLean & \leanref{Computation/FixedFederationExecution}{fixedRoundRobin\_\allowbreak output\_\allowbreak after\_\allowbreak one\_\allowbreak cycle}\\
-Three questions, Theorem~\ref{thm:complexity} & \tagProved & this paper\\
+\endhead
 \bottomrule
-\end{tabular}
-\end{center}
+\endfoot
+Journals of the observers, Section~\ref{sec:intro} & \tagLean & \leanref{Geometry/ObserverReceiptShells}{holds\_\allowbreak iff\_\allowbreak graph\_\allowbreak ball}\\
+Archived journals, Section~\ref{sec:intro} & \tagRecorded & \lawref{research/holography/receivers/near.json}{receiver records near observer 0}, \lawref{research/holography/receivers/surface.json}{seven receivers}\\
+What you see settles what you get, Theorem~\ref{thm:cross-source-modulo} & \tagLean & \leanref{ObservableNormalForms/ObserverConfluence}{boundaryIdentifiesModulo\_\allowbreak iff\_\allowbreak observerEndpointUniqueModulo}\\
+None, one or many, Corollary~\ref{cor:empty-singleton} & \tagLean & \leanref{ObservableNormalForms/Exact}{empty\_\allowbreak fiber\_\allowbreak no\_\allowbreak reachable\_\allowbreak normalForm}, \leanref{ObservableNormalForms/Exact}{singleton\_\allowbreak fiber\_\allowbreak forces\_\allowbreak normalForm}, \leanref{ObservableNormalForms/Exact}{singleton\_\allowbreak fiber\_\allowbreak weakNormalization\_\allowbreak confluent}\\
+The solver, Proposition~\ref{thm:universal} & \tagLean & \leanref{ObservableNormalForms/Exact}{observableDetermined\_\allowbreak iff\_\allowbreak unique\_\allowbreak partialNormalizer}\\
+An audit after the work, Theorem~\ref{thm:audited-terminal} & \tagLean & \leanref{ObservableNormalForms/Exact}{existsUnique\_\allowbreak auditedTerminal}\\
+Separations, Example~\ref{ex:separations}(a), (b) & \tagLean & \leanref{ObservableNormalForms/ObserverConfluence}{coarse\_\allowbreak boundary\_\allowbreak does\_\allowbreak not\_\allowbreak identify}, \leanref{ObservableNormalForms/Exact}{singleton\_\allowbreak fiber\_\allowbreak insufficient\_\allowbreak without\_\allowbreak observation\_\allowbreak preservation}\\
+The two quantities, Proposition~\ref{lem:moduli}(a), (b), for finite \(Q\) & \tagLean & \leanref{ObservableNormalForms/Moduli}{residualModulus\_\allowbreak le\_\allowbreak of\_\allowbreak errorBoundWitness}, \leanref{ObservableNormalForms/Moduli}{inverseModulus\_\allowbreak le\_\allowbreak of\_\allowbreak inverseObservationBound}, \leanref{ObservableNormalForms/Moduli}{inverseModulus\_\allowbreak zero\_\allowbreak iff\_\allowbreak injOn}, \leanref{ObservableNormalForms/Moduli}{exists\_\allowbreak separation\_\allowbreak radius}\\
+The error bound, Theorem~\ref{thm:master-bound} & \tagLean & \leanref{ObservableNormalForms/Stability}{heterogeneous\_\allowbreak two\_\allowbreak output\_\allowbreak estimate}\\
+Rates carry over, Corollary~\ref{cor:rate-transfer} & \tagLean & \leanref{ObservableNormalForms/Moduli}{rate\_\allowbreak transfer}\\
+The bound is sharp, Theorem~\ref{thm:sharpness}, for finite \(Q\) & \tagLean & \leanref{ObservableNormalForms/Moduli}{settledModulus\_\allowbreak zero\_\allowbreak residual}, \leanref{ObservableNormalForms/Moduli}{coefficient\_\allowbreak two\_\allowbreak sharp}\\
+Nearly settled runs, Corollary~\ref{cor:schedule} & \tagLean & \leanref{ObservableNormalForms/Stability}{approximate\_\allowbreak schedule\_\allowbreak independence}\\
+A drift gives the failure chance, Proposition~\ref{prop:markov-receipt} & \tagLean & \leanref{ObservableNormalForms/Stochastic}{finite\_\allowbreak markov\_\allowbreak drift\_\allowbreak iteration}, \leanref{ObservableNormalForms/Stochastic}{finite\_\allowbreak markov\_\allowbreak tail\_\allowbreak bound}, \leanref{ObservableNormalForms/Stochastic}{stationary\_\allowbreak expectation\_\allowbreak bound}, \leanref{ObservableNormalForms/Stochastic}{stationary\_\allowbreak tail\_\allowbreak bound}, \leanref{ObservableNormalForms/Stochastic}{occupation\_\allowbreak tail\_\allowbreak bound}\\
+Side by side, Theorem~\ref{thm:product-calculus}, the added observation & \tagLean & \leanref{ObservableNormalForms/Stability}{inverse\_\allowbreak bound\_\allowbreak of\_\allowbreak sensor\_\allowbreak enrichment}\\
+Solve and coarsen, Proposition~\ref{thm:one-step-naturality} & \tagLean & \leanref{ObservableNormalForms/Refinement}{one\_\allowbreak step\_\allowbreak approximate\_\allowbreak naturality}, \leanref{ObservableNormalForms/Refinement}{exact\_\allowbreak naturality\_\allowbreak from\_\allowbreak uniqueness}\\
+Errors add up, Theorem~\ref{thm:tower}, and two implementations & \tagLean & \leanref{ObservableNormalForms/Refinement}{telescoping\_\allowbreak refinement\_\allowbreak bound}, \leanref{ObservableNormalForms/Refinement}{two\_\allowbreak implementations\_\allowbreak bound\_\allowbreak from\_\allowbreak tower\_\allowbreak receipts}\\
+A repair exists exactly when every border has an inside, Theorem~\ref{thm:collar-section} & \tagLean & \leanref{ObservableNormalForms/Repair}{strongRepair\_\allowbreak exists\_\allowbreak iff\_\allowbreak collarProjection\_\allowbreak surjective}, \leanref{ObservableNormalForms/Repair}{no\_\allowbreak strongRepair\_\allowbreak of\_\allowbreak missing\_\allowbreak collar}\\
+A margin, Proposition~\ref{prop:stable-no-repair} & \tagLean & \leanref{ObservableNormalForms/Repair}{robust\_\allowbreak no\_\allowbreak repair\_\allowbreak margin}, \leanref{ObservableNormalForms/Repair}{repairMargin\_\allowbreak pos\_\allowbreak of\_\allowbreak compact}\\
+Averaging over a fibre, Theorem~\ref{thm:fiber-average} & \tagLean & \leanref{ObservableNormalForms/ConditionalResampling}{resample\_\allowbreak eq\_\allowbreak self\_\allowbreak iff\_\allowbreak observationMeasurable}, \leanref{ObservableNormalForms/ConditionalResampling}{resample\_\allowbreak idempotent}, \leanref{ObservableNormalForms/ConditionalResampling}{resample\_\allowbreak weighted\_\allowbreak self\_\allowbreak adjoint}, \leanref{ObservableNormalForms/ConditionalResampling}{resample\_\allowbreak weighted\_\allowbreak energy\_\allowbreak le}, \leanref{ObservableNormalForms/ConditionalResampling}{kernel\_\allowbreak eq\_\allowbreak conditionalResamplingKernel\_\allowbreak iff\_\allowbreak recognition}\\
+The four tests and their partition, Section~\ref{sec:profile} & \tagLean & \leanref{ObservableNormalForms/ProtectedObstructions}{t0\_\allowbreak partition}\\
+The tests, Theorem~\ref{thm:protected-profile} & \tagLean & \leanref{ObservableNormalForms/ProtectedObstructions}{endpointHitProbability\_\allowbreak pos\_\allowbreak iff}, \leanref{ObservableNormalForms/ProtectedObstructions}{hitProbability\_\allowbreak eq\_\allowbreak one\_\allowbreak iff\_\allowbreak no\_\allowbreak reachableClosedTrap}, \leanref{ObservableNormalForms/ProtectedObstructions}{t4\_\allowbreak selection\_\allowbreak iff\_\allowbreak endpointUnionCert}\\
+The cuts from the traces, Proposition~\ref{prop:behavior-cut-recovery} & \tagLean & \leanref{ObservableNormalForms/ProtectedObstructions}{t7\_\allowbreak behaviorCut0}, \leanref{ObservableNormalForms/ProtectedObstructions}{t7\_\allowbreak behaviorCut1}, \leanref{ObservableNormalForms/ProtectedObstructions}{t7\_\allowbreak behaviorCut2}, \leanref{ObservableNormalForms/ProtectedObstructions}{t7\_\allowbreak behaviorCut3}\\
+The tests survive exact lumping, Theorem~\ref{thm:protected-transport} & \tagLean & \leanref{ObservableNormalForms/ProtectedObstructions}{firstHitAtMass\_\allowbreak pushforward}, \leanref{ObservableNormalForms/ProtectedObstructions}{layer0\_\allowbreak exact}, \leanref{ObservableNormalForms/ProtectedObstructions}{layer1\_\allowbreak exact}, \leanref{ObservableNormalForms/ProtectedObstructions}{layer2\_\allowbreak exact}, \leanref{ObservableNormalForms/ProtectedObstructions}{layer3\_\allowbreak exact}\\
+Fair work settles, Theorem~\ref{thm:oph-cumulative-attempt-capacity}(a), (b), for observers that repair broken overlaps & \tagLean & \leanref{ObserverPatchHolography/Execution/AdaptiveRunStratification}{adaptiveRun\_\allowbreak eventually\_\allowbreak constant}, \leanref{ObserverPatchHolography/Execution/AdaptiveRunStratification}{pathwiseWeakFair\_\allowbreak eventual\_\allowbreak normalForm}\\
+How fast, Theorem~\ref{thm:oph-cumulative-attempt-capacity}(c) & \tagLean & \leanref{ObserverPatchHolography/Execution/AdaptiveRunStratification}{workConserving\_\allowbreak exists\_\allowbreak normal\_\allowbreak by\_\allowbreak rank}, \leanref{ObserverPatchHolography/Execution/RankedAttemptCapacity}{boundedWaste\_\allowbreak exists\_\allowbreak quiescent\_\allowbreak by\_\allowbreak rank}, \leanref{ObserverPatchHolography/Execution/CumulativeAttemptCapacity}{boundedWaste\_\allowbreak reaches\_\allowbreak within\_\allowbreak attempt\_\allowbreak budget}\\
+The bound is attained, Theorem~\ref{thm:oph-cumulative-attempt-capacity}(d), for \(w=0\), and fairness alone gives none & \tagLean & \leanref{ObserverPatchHolography/Execution/CumulativeAttemptCapacityExamples}{firstBroken\_\allowbreak attempt\_\allowbreak threshold\_\allowbreak iff}, \leanref{ObserverPatchHolography/Execution/CumulativeAttemptCapacityExamples}{delayed\_\allowbreak normalizing\_\allowbreak attempt\_\allowbreak no\_\allowbreak go}\\
+Ranked systems, Theorem~\ref{thm:functional}(a), (b) & \tagLean & \leanref{ObservableNormalForms/Functional}{generatedExtension\_\allowbreak unique}, \leanref{ObservableNormalForms/Functional}{synchronous\_\allowbreak depth\_\allowbreak settling}\\
+Ranked systems, Theorem~\ref{thm:functional}(c), (d), for compiled formulas and fan-out chains & \tagLean & \leanref{Computation/FixedFederationProgress}{nodePathwiseWeakFair\_\allowbreak eventually\_\allowbreak consensus}, \leanref{Computation/FixedFederationComplexity}{fixedProgram\_\allowbreak acceptedSteps\_\allowbreak triangle}, \leanref{Computation/FixedFederationFanoutControl}{fanoutChain\_\allowbreak sharp\_\allowbreak exponential}\\
+Every Boolean function, Corollary~\ref{cor:boolean-circuit-compiler}, for formulas & \tagLean & \leanref{Computation/FixedFederationProgress}{fixed\_\allowbreak federation\_\allowbreak fair\_\allowbreak universality}, \leanref{Computation/RepairUniversality}{sweep\_\allowbreak consensus}\\
+Federations of repairs, Theorem~\ref{thm:federation}(a) & \tagLean & \leanref{Computation/FixedFederationProgress}{canonicalAcceptedStep\_\allowbreak wellFounded}, \leanref{Computation/FixedFederationExecution}{nodePathwiseWeakFair\_\allowbreak iff\_\allowbreak eventuallyStableConsensus}, \leanref{Computation/FixedFederationProgress}{fixedObserverEndpointUniqueOutput}\\
+Federations of repairs, Theorem~\ref{thm:federation}(b), (c) & \tagLean & \leanref{Computation/FixedFederationComplexity}{fixedProgram\_\allowbreak acceptedSteps\_\allowbreak triangle}, \leanref{Computation/FixedFederationExecutionExamples}{negComb\_\allowbreak size\_\allowbreak lowerSteps\_\allowbreak identity}, \leanref{Computation/FixedFederationFanoutControl}{canonicalAcceptedSteps\_\allowbreak lt\_\allowbreak pow}, \leanref{Computation/FixedFederationFanoutControl}{fanoutChain\_\allowbreak exceeds\_\allowbreak triangle}\\
+Federations of repairs, Theorem~\ref{thm:federation}(d) & \tagLean & \leanref{Computation/FixedFederationExecution}{fixedRoundRobin\_\allowbreak output\_\allowbreak after\_\allowbreak one\_\allowbreak cycle}, \leanref{Computation/FixedFederationExecutionExamples}{weakFair\_\allowbreak no\_\allowbreak uniform\_\allowbreak attempt\_\allowbreak bound}, \leanref{Computation/FixedFederationComplexity}{fixedProgram\_\allowbreak nodeBoundedWaste\_\allowbreak triangle}\\
+Corollary~\ref{cor:silent-quotient}, Proposition~\ref{lem:moduli}(c), Corollaries~\ref{cor:probabilistic} and~\ref{cor:model-perturbation}, Theorems~\ref{thm:uniform-family}, \ref{thm:product-calculus} (products), \ref{thm:limit}, \ref{thm:inverse-limit}, \ref{thm:equivariant-section}, \ref{thm:ballot}, \ref{thm:oph-cumulative-attempt-capacity}(d) for every \(w\), \ref{thm:functional-lipschitz}, \ref{thm:linear-certificate}, \ref{thm:complexity}, Corollaries~\ref{cor:fair-one}, \ref{cor:certified-solver} and~\ref{cor:observability}, Example~\ref{ex:rule90} & \tagProved & this paper\\
+Counts of the ballot on the icosahedron, Section~\ref{sec:settling} & \tagModel & exhaustive enumeration of the \(2^{20}\) words\\
+\end{longtable}}
 
 \noindent In the repository~\cite{ophrepository}, the command \texttt{lake build} checks
 the Lean proofs.
@@ -871,9 +1701,11 @@ the Lean proofs.
 \section*{Declarations}
 \textbf{Contributions.} Bernhard Mueller developed the framework and the results on
 stability, refinement, repair and complexity, and wrote the text. Jinwook Kim developed
-and formalized the four tests, the settling of fair orders with its attempt bounds, and
-the execution results for compiled Boolean functions, and contributed the corresponding
-sections. David Matscheko and Jonathan Hill contributed proof review.
+and formalized the four tests with their partition, the recovery of the cuts from traces
+and their transport under exact lumping, the settling of fair adaptive orders with its
+attempt bounds, and the progress and execution results for federations compiled from
+Boolean formulas, and contributed the corresponding sections. David Matscheko and
+Jonathan Hill contributed proof review and checking of the exact and stability results.
 \textbf{Funding.} No external funding was received. \textbf{Competing interests.} None.
 \textbf{AI assistance disclosure.} This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software

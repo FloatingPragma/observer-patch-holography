@@ -46,20 +46,21 @@ Complete-Response and Observer-Transport Premises}
 \end{center}
 
 \begin{abstract}
-A cell of the screen has twelve ports, and its observer reaches the inside of the cell
-only through them. What can twelve ports do? Let different settings have different
-effects, let every effect be undone, let effects done in two orders differ by an
-effect on the list, and let every turn of the cell be such an effect. We prove that
-these four conditions force the gauge algebra
-\(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\) of the Standard Model. The cells of the
-reciprocal seam law meet them. On their five-level code the group is
-\((\SU(3)\times\SU(2)\times\U(1))/\mathbb Z_6\), and with the declared charges every
-colour-neutral pattern carries a whole charge. Neighbours compare their insides by a
-carry rule and agree only on what closed routes return. On a fine screen, with a
-supplied field step, small carry rules become a quantum field in two space dimensions
-and one time, the free gauge field of this algebra. So observers who only compare
-records can reconstruct a continuum quantum field theory whose gauge algebra is forced
-to be that of the Standard Model.
+A cell of the screen has twelve ports, and its observer reaches the inside only through
+them. Let different port settings have different effects, let every
+effect be undone, let effects done in two orders differ by an effect on the list, and let
+every turn of the cell be such an effect. We prove that these four conditions force the
+gauge algebra \(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\) of the Standard Model. The
+cells of the reciprocal seam law meet them. On their five-level code the group is
+\((\SU(3)\times\SU(2)\times\U(1))/\mathbb Z_6\). With the declared charges every
+colour-neutral pattern carries a whole charge, and anomaly freedom picks one generation of
+matter. A doublet with a nonzero value leaves one charge unturned, the
+electric charge. Neighbours compare their insides by a carry rule and agree only on what
+closed routes return. On a fine screen, with a supplied field step, small carry rules
+become the free gauge field of this algebra in two space dimensions and one time. So
+observers who only compare records reconstruct a quantum field
+theory with the gauge algebra of the Standard Model. Which global form of the group
+physical loops select is open.
 \end{abstract}
 
 \section{The argument in one page}
@@ -94,6 +95,12 @@ law. \tagModel
 \item On the code the answers generate
 \((\SU(3)\times\SU(2)\times\U(1))/\mathbb Z_6\), and with the declared charges every
 colour-neutral pattern has a whole charge (Section~\ref{sec:global-form}). \tagProved
+\item Among the thirty-two patterns of the code, the four anomaly conditions select one
+generation of Standard Model matter and its mirror, and the \(\mathbb Z_6\) acts trivially
+on both (Section~\ref{sec:matter}). \tagProved
+\item A pattern that the turns of the cell keep shows no direction below angular
+rank six, and signals that hop along ports or along seams carry two distinct sixth-order
+signatures (Section~\ref{sec:angles}). \tagProved\ \tagConditional[a hop premise]
 \item Small carry rules with values in this algebra are twelve copies of one
 linear seam field, up to a common renaming of the twelve
 (Theorem~\ref{thm:first-order}). \tagProved
@@ -105,6 +112,15 @@ in two space dimensions and one time: the free gauge field of the algebra
 \item Observers who compare loops, and never agree on a name for any internal
 direction, count eight, three and one directions (Corollary~\ref{cor:count}).
 \tagProved
+\item The labels of the links that cross a cut weigh as \(d_R\,e^{-t\lambda_R}\) when the
+energy of a label is its Casimir number and the observer's state on its side is the one
+of greatest entropy (Proposition~\ref{prop:edge-law}). Gauge symmetry alone does not give
+this weight (Proposition~\ref{prop:edge-obstruction}). \tagProved
+\item One doublet with a nonzero value leaves exactly one direction of
+\(\su(2)\oplus\mathfrak u(1)\) unturned, the electric charge \(T_3+Y\)
+(Proposition~\ref{prop:one-charge}), and it meets a generation through exactly three
+couplings, whose strengths the group leaves free (Proposition~\ref{prop:yukawa-lines}).
+\tagProved\ \tagSupplied
 \item What large loops of the law return is the remaining link. It decides the global
 form of the group and the continuum limit of the field with interactions
 (Section~\ref{sec:gauge-conclusion}). \tagOpen
@@ -115,6 +131,28 @@ known~\cite{baezhuerta}, and gauge fields on seams are those of Wilson and of
 Kogut and Susskind~\cite{wilson1974,kogutsusskind}. The steps from twelve ports to
 the algebra, and from the algebra to a field that observers on a screen can read,
 are the subject of this paper.
+
+\paragraph{What becomes natural.} In the Standard Model the gauge group is an input.
+Its internal directions are taken as given on a stage, present whether or not anyone
+reads them. So the group looks like a free choice, and so do the charges it allows.
+These puzzles arise from treating the internal directions as part of a background
+container. Here the observers who read the directions also name them, and the puzzles do
+not arise. An observer knows the inside of its cell only through its own ports, and a
+neighbour compares only by a carry rule built from them. Nobody can check another's
+names, only round trips, and this is gauge freedom (Section~\ref{sec:carry}). Under the
+four conditions on twelve ports no algebra other than
+\(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\) fits, and half a cell carries none
+(Theorem~\ref{thm:current-algebra}, Proposition~\ref{prop:half-cell}). On the
+level-\(202\) cut the archive records twelve independent answers, the weakest
+\(14.58\) standard errors from zero (Section~\ref{sec:executable-current}). Every
+particle without colour, the proton included, carries a whole number of electron
+charges, because a colour operation hides inside every full turn of the charge
+(Theorem~\ref{thm:charge-quantization}, Proposition~\ref{prop:z6-matter}). Among the
+thirty-two patterns of one cell the quantum sums of the forces cancel for one generation
+and its mirror only. With one doublet they fix its charges up to a common factor
+(Proposition~\ref{prop:anomaly-sieve}, Theorem~\ref{thm:hypercharge}). On a fine screen
+the carry rules become a gauge field (Theorem~\ref{thm:continuum}). The Standard Model
+stays right as the observers' description. What changes is where its group comes from.
 
 In the story told by Observer Patch Holography this paper carries the inside of the
 laws. Native observers, icosahedral cells with twelve ports, execute one fixed repair
@@ -135,7 +173,9 @@ turn your dial, the rule changes with it, so the rule alone says nothing about t
 world. Send a direction around a ring of travellers until it comes back to you.
 Whatever each of them did to a dial has gone in on one side and out on the other.
 If the direction comes back turned, the turn is a fact about the ring, and
-everybody in it can check it.
+everybody in it can check it. Lattice gauge theory since Wilson keeps exactly these
+returns as its data. What changes here is who holds the dials: each one is an
+observer's own frame, and there is no common dial behind them.
 \end{intuition}
 
 \begin{figure}[ht]
@@ -182,6 +222,16 @@ do, the comparison needs outside help. We therefore ask what twelve ports can do
 \label{sec:lie-type}
 
 \begin{intuition}
+The Standard Model writes down three forces with the symmetries
+\(\su(3)\), \(\su(2)\) and \(\mathfrak u(1)\) and gives no reason for them. A
+symmetry like \(\su(5)\), or four copies of \(\su(2)\), would make a consistent theory
+just as well. The choice looks free because the internal directions are pictured as
+dials of a background, there whether or not anyone reads them. Drop that picture. An
+observer knows the inside of its cell only through the twelve handles at its corners:
+an internal direction is what pulling the handles does to it, and a neighbour can
+compare only by a rule made of such pulls. So the question is what twelve handles can
+do.
+
 Pull a handle a little and the inside turns a little. Make a list of everything
 that twelve handles can do. Doing A and then B differs from doing B and then A by
 another small turn, and a complete list contains that one too. A list with this
@@ -189,7 +239,11 @@ property is called a Lie algebra, and twelve entries leave few choices. The shap
 of the cell makes the choice. Turn the cell, and the handles trade places. One
 setting looks the same after every turn: the equal pull on all twelve. So one
 entry stands alone, eleven remain, and eleven can be built from simple blocks in
-one way only: eight and three.
+one way only: eight and three. Under these conditions that is
+\(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\).
+Theorem~\ref{thm:current-algebra} proves this, a computer checks its counting steps,
+and the cells of the law show twelve independent answers in their archived records
+(Section~\ref{sec:executable-current}).
 \end{intuition}
 
 \subsection{Four conditions on the answers}
@@ -292,6 +346,25 @@ five dimensions. No other sum of pieces has dimension five.
 That the matrices which respect all sixty turns form a space of dimension four, and that
 the settings kept by all turns form one line, is also machine-checked. \tagLean
 
+\paragraph{The neighbour count alone sorts the ports.}
+Let \(A\) be the neighbour matrix of the ports, with \(A_{pq}=1\) when \(p\) and \(q\) are
+neighbours and \(0\) otherwise, and let \(J\) send each port to its opposite. The four
+kinds of Lemma~\ref{lem:sorting} are the eigenspaces of \(A\): the equal push has
+eigenvalue \(5\), the tilt \(\sqrt5\), the stretch \(-1\) and the twisted tilt \(-\sqrt5\).
+Indeed the five neighbours of \(p\) have \(n_q\cdot n_p=1/\sqrt5\) and their parts across
+\(n_p\) cancel, so \(\sum_{q\sim p}n_q=\sqrt5\,n_p\), likewise
+\(\sum_{q\sim p}m_q=-\sqrt5\,m_p\), and the trace \(0\) of \(A\) leaves \(-1\) on the five
+stretches. Since \(J\) is \(+1\) on the even kinds and \(-1\) on the two tilts,
+\begin{equation}
+10J=A^3-4A^2-5A+10\cdot1,
+\label{eq:antipode}
+\end{equation}
+as the cubic takes the value \(10\) at \(5\) and \(-1\) and the value \(-10\) at
+\(\pm\sqrt5\). \tagLean\ A cell that knows only which ports touch therefore knows which
+are opposite, and it knows the four kinds with the costs \(0\), \(5-\sqrt5\), \(6\) and
+\(5+\sqrt5\) of the neighbour Laplacian \(5-A\), which return in
+Section~\ref{sec:matter}.
+
 \subsection{The theorem}
 
 \begin{theorem}[Twelve answers are the Standard Model algebra]
@@ -315,7 +388,12 @@ would be made of simple blocks, and the only way is four blocks of three. A turn
 of the cell acts on a block of three like a rotation of space. Sixty turns of an
 icosahedron keep all three directions of the block or none. The number of
 directions they keep would be a multiple of three. But it is one. So the equal
-push stands alone, and the other eleven are eight and three.
+push stands alone, and the other eleven are eight and three. The list of simple blocks
+is the classification of Killing and Cartan; here the turns of the cell choose from
+it. Doplicher and Roberts showed that the gauge group is what local
+observers can tell apart, and Chamseddine and Connes reached this algebra from a
+classification of finite geometries. Here the input is smaller: a cell with twelve
+handles whose turns are its own answers.
 \end{intuition}
 
 \begin{proof}
@@ -350,10 +428,14 @@ push, so it is one of the two triplets. The ideal \(\su(3)\) has the remaining
 \(3+5\).
 \end{proof}
 
-\paragraph{What is machine-checked.} Besides the line of kept answers, a computer has
-checked that \(12\) and \(11\) are sums of the numbers \(3\), \(8\), \(10\) only as
-\(3+3+3+3\) and as \(3+8\). \tagLean\ The classification of compact simple algebras is
-taken from the literature, and the argument on the four ideals is the written one above.
+\paragraph{What is machine-checked.} A computer has checked that the settings kept by
+all sixty turns form one line, that any space of settings on which every turn acts
+trivially therefore has dimension at most one, and that \(12\) and \(11\) are sums of the
+numbers \(3\), \(8\), \(10\) only as \(3+3+3+3\) and as \(3+8\). \tagLean\ The
+classification of compact simple algebras is taken from the literature, and the
+argument on the four ideals is the written one above. Status: proved for every cell
+that meets the four conditions; Section~\ref{sec:executable-current} checks them for the
+cell of the law.
 
 \paragraph{Where the conditions work.} Closure makes \(\g\) an algebra, and
 reversibility makes it a sum of a centre and simple blocks. The other two conditions
@@ -367,6 +449,40 @@ are reversible and closed and every turn is trivially an answer, and the algebra
 is \(\mathfrak u(1)\): here different settings have equal answers. Together
 the four conditions leave one algebra. They are conditions on a cell. Whether a given
 cell meets them has to be checked, and the next section does so for the law.
+
+\subsection{The algebra cannot be changed alone}
+
+Theorem~\ref{thm:current-algebra} makes the algebra rigid: change the gauge algebra
+alone, and the cell cannot carry it. Another algebra needs another cell, and the obvious
+smaller cell carries none.
+
+\begin{proposition}[Half a cell carries no answers]
+\label{prop:half-cell}
+Identify each port with its opposite, so that six ports remain, permuted by the sixty
+turns. No six answers on a finite-dimensional Hilbert space are faithful, reversible and
+closed with every turn an answer.
+\end{proposition}
+
+\begin{intuition}
+Glue every handle to the one on the far side, and six handles remain. Six entries would
+have to be a centre and simple blocks again. One entry in the centre leaves five, and no
+simple blocks add up to five. No entry in the centre leaves two blocks of three, and the
+turns keep all three directions of a block or none of them, never exactly one.
+\end{intuition}
+
+\begin{proof}
+The turns carry any of the six axes to any other, so the settings kept by all turns are
+the constants, a line. The proof of Theorem~\ref{thm:current-algebra} applies word for
+word: \(\g\) has dimension six, its centre lies in the kept line, and its simple ideals
+have dimensions among \(3\), \(8\) and \(10\). A centre of dimension one leaves five,
+which is no such sum. A centre of dimension zero gives \(\su(2)\oplus\su(2)\), whose kept
+directions number \(0\), \(3\) or \(6\), and never one.
+\end{proof}
+
+Topology changes here as well: the six axes triangulate the real projective plane, with
+fifteen edges and ten faces, and the neighbour matrix keeps only the even eigenvalues
+\(5\) and \(-1\) of (\ref{eq:antipode}). Forgetting the orientation of the twelve ports, by
+contrast, leaves the same sphere and the same theorem.
 
 \section{The cell of the law meets the conditions}
 \label{sec:executable-current}
@@ -470,11 +586,22 @@ back, since \(U_{\bar p}(-2\pi/5)\,U_p(2\pi/5)\) is the turn by \(72^\circ\) abo
 
 \paragraph{What the records show.}\label{sec:closed-routes}
 The archive of the level-\(202\) cut holds \(33{,}600{,}427\) trials of this service
-on single loads, in \(157\) pulse programs. Reversing one port pulse changes the
-clicks of the observers' detectors in twelve independent directions, and the
-weakest of the twelve stands \(14.58\) standard errors from
-zero~\cite{rsfound,rsdata}. \tagRecorded\ The clicks are random draws from the
-declared service, so they test the records and their reader. The closed routes of
+on single loads and \(2{,}570{,}658\) on strict pairs, in \(157\) pulse programs; the
+complete sphere of level \(10\) holds \(2{,}412{,}501\) and \(184{,}393\). Reversing one
+port pulse changes the clicks of the observers' detectors in twelve independent
+directions, and the weakest of the twelve stands \(14.58\) standard errors from
+zero~\cite{rsfound,rsdata}. \tagRecorded\ Precisely: for each of the twelve ports take
+the change of the click rate under the reversed pulse, divided by its standard error,
+at ten detectors on single loads and two on strict pairs. These numbers form a
+\(12\times12\) matrix with one row per port. Its singular values run from \(83.06\)
+down to \(14.58\), so all twelve rows are independent, and the smallest of them is far
+from zero. A reader can repeat this from the tallied clicks, which name the digest of
+the archived rows they count, with
+\texttt{python3 -m model.candidate\_laws.reciprocal\_seam\_v5.foundations}. The twelve detectors that compare a colour
+level with a weak level stay at one half in every program (\(\chi^2=171.5\) over the
+\(157\) programs), also for the \(132\) ordered pairs of ports, as block-diagonal answers
+require, and a load delivered after a recorded tie keeps all twelve directions. The clicks
+are random draws from the declared service, so they test the records and their reader. The closed routes of
 Section~\ref{sec:carry} say more. The operation \(u_R\) is fixed up to the sign of
 \(S_R\). On levels \(1\) to \(4\), \(2\) of \(26\), \(5\) of \(93\), \(17\) of
 \(394\) and \(47\) of \(1{,}677\) independent closed routes return the cell unturned
@@ -485,13 +612,18 @@ act through \(120\) operations, all of them made of the twelve answers.
 \label{sec:global-form}
 
 \begin{intuition}
+Why are electric charges whole numbers of the electron's, while quarks carry thirds?
+Nothing in the algebra forces it: \(\mathfrak u(1)\) allows any charge. The answer is
+in the group, the finite moves that the pulses build.
 Let the charge run through one full turn. A level with a whole charge comes back
 to where it was. The three colours have charge one third, so each comes back a
 third of a turn ahead, all three alike. But turning all three colours alike by a
 third of a turn is something that the colour group does on its own. A pattern that
 takes no notice of any colour operation takes no notice of this one. For such a
 pattern the full turn of charge changes nothing, and a charge that returns to
-where it was after one full turn is a whole number.
+where it was after one full turn is a whole number. That the quotient by
+\(\mathbb Z_6\) ties whole charges to colour neutrality is known from the work of Hucks
+and of Baez and Huerta; here the quotient is the group that twelve port pulses generate.
 \end{intuition}
 
 \begin{proposition}[The group on the code]
@@ -508,6 +640,14 @@ is onto with the six-element kernel generated by
 \(G\cong(\SU(3)\times\SU(2)\times\U(1))/\mathbb Z_6\).
 \end{proposition}
 
+\begin{intuition}
+A sixth of a turn of the common phase moves the colours by a third of a turn, since
+they carry it twice, and the weak pair by half a turn the other way, since it carries
+it three times. Both of these the colour and weak groups can also do on their own. So
+one combined move, a sixth of the common phase undone by a third of colour and a half
+of weak, does nothing at all, and its six powers are the kernel.
+\end{intuition}
+
 \begin{proof}
 Let \(X\oplus Y\in\mathrm S(\U(3)\times\U(2))\) and choose \(z\) with
 \(z^6=\det X\). Then \(A=z^{-2}X\) and \(B=z^3Y\) have determinant one. So \(\Psi\)
@@ -518,7 +658,10 @@ algebra, which is \(\g\). In the kernel \(A=z^{-2}1_3\) and \(B=z^31_2\) with
 
 With the colour levels labelled as an antitriplet, as particle tables do for a
 charge of \(+\frac13\), this is also the kernel on all matter fields of the Standard
-Model. \tagLean
+Model. \tagLean\ This is the group that the pulses generate on the five-level code.
+Three other groups have the same algebra and act on the code through \(G\); which of
+the four the loops of the law select, the global form of the gauge group, is open
+(Section~\ref{sec:gauge-conclusion}). \tagOpen
 
 The law declares the charges \(\frac13,\frac13,\frac13\) for the colours, \(0\) and
 \(-1\) for the pair, \(-1\) for a double and \(0\) for an empty cell. The charge of
@@ -557,6 +700,68 @@ patterns has \(e^{2\pi iq}=1\).
 
 The same line finds the thirds. If the colour operation \(\omega1_3\) multiplies a
 pattern by \(\omega^k\), its charge is \(k/3\) up to a whole number.
+
+The writes of the law respect this bookkeeping. Every write, the identity, a whole
+exchange or a strict write, keeps the number \(N_C\) of loaded colour levels and the
+number \(N_W\) of loaded weak levels, so it keeps \(6Y=2N_C-3N_W\), the generator of the
+centre of \(G\)~\cite{ophParticles}. \tagModel\ A colour single that crosses the edge of a
+region changes the charge of the region by a third; a colour-neutral region changes by
+whole units only.
+
+\paragraph{Finitely many pulse lengths.}
+Observers do not need pulses of every length. Let \(C_p=U_{\bar p}(-2\pi/5)U_p(2\pi/5)\)
+be the fifth turn about port \(p\) of Section~\ref{sec:executable-current}.
+
+\begin{proposition}[Finite pulse words]
+\label{prop:native-gate-closure}
+The closure of all finite words in the pulses \(U_p(\pm\pi/6)\) and the turns \(C_p\) is
+\[
+G_{12}=\{A\oplus B\in G:(\det A)^{12}=1\},
+\]
+a group with twelve components, each a copy of \(\SU(3)\times\SU(2)\). If the pulses
+\(U_p(\pm2\pi/5)\) may be used on their own as well, the closure is \(G_{60}\), defined with
+the exponent \(60\).
+\end{proposition}
+
+\begin{intuition}
+A pulse of a fixed length is one click of a ratchet. Two different ratchets, used in turn,
+never bring the colours back to where they started, because the angle by which they turn
+is no fraction of a circle. So the clicks fill out every colour turn and every weak turn.
+Only the common phase stays on a grid, and the grid has twelve points.
+\end{intuition}
+
+\begin{proof}
+The colour determinant of \(U_p(t)\) is \(e^{it}\), since \(P_p\) has rank one, and that of
+\(C_p\) is \(1\). So the closure \(K\) is a compact subgroup of \(G_{12}\), and the Lie
+algebra \(\mathfrak k\) of its identity component lies in \(\su(3)\oplus\su(2)\). It is
+carried into itself by \(\Ad U_p(\pm\pi/6)\). On the block-diagonal matrices \(H_p\) has
+eigenvalues in \(\{1,0,-1\}\) on each block, so \(D_p=\operatorname{ad}(iH_p)\) has
+eigenvalues \(0,\pm i\), \(D_p^3=-D_p\), and
+\(\Ad U_p(\pi/6)-\Ad U_p(-\pi/6)=2\sin(\pi/6)\,D_p=D_p\). Hence \(\mathfrak k\) is carried
+into itself by every \(D_p\), so it is an ideal of the algebra generated by the
+\(iH_p\), which is \(\g\) (Proposition~\ref{prop:gauge-realization}). The ideals of \(\g\)
+inside \(\su(3)\oplus\su(2)\) are \(0\), \(\su(3)\), \(\su(2)\) and their sum.
+
+For neighbouring ports \(p,q\) the word \(U_p(\pi/6)U_q(-\pi/6)\) has colour trace
+\(1+t_3\) and weak trace \(t_2\), with
+\[
+t_3=\tfrac1{10}\bigl(6+2\sqrt5+7\sqrt3-\sqrt{15}\bigr),\qquad
+t_2=1-\tfrac1{\sqrt5}+\tfrac{\sqrt3}2\bigl(1+\tfrac1{\sqrt5}\bigr),
+\]
+whose minimal polynomials over the integers, \(625x^4-1500x^3-925x^2+3240x-659\) and
+\(25x^4-100x^3+95x^2+40x-59\), are not monic. So neither is an algebraic integer. The
+trace of a unitary of finite order is a sum of roots of unity and an algebraic integer, so
+neither block of the word has finite order, and each block of \(K\) is infinite. A compact
+Lie group has finitely many components, so the identity component reaches into both
+blocks, and \(\mathfrak k=\su(3)\oplus\su(2)\). Then \(K\) contains
+\(\SU(3)\times\SU(2)\), and two elements of \(G\) with the same colour determinant differ
+by an element of it. The colour determinants of words are the powers of \(e^{i\pi/6}\), of
+order \(12\); with the pulses \(U_p(\pm2\pi/5)\) they are the products of powers of
+\(e^{i\pi/6}\) and \(e^{2\pi i/5}\), of order \(60\).
+\end{proof}
+
+The traces and the two polynomials are exact algebraic computations, recomputed for this
+paper. \tagProved
 
 \section{From carry rules to a field}
 \label{sec:field}
@@ -602,6 +807,14 @@ with \(X=X_3+X_2+X_1\) the parts in \(\su(3)\), \(\su(2)\) and
 \(\mathfrak u(1)\).
 \end{lemma}
 
+\begin{intuition}
+To compare the size of two turns, observers need a ruler that no renaming bends.
+Inside one block the renamings mix all directions and leave no smaller set of them
+alone, so the ruler must treat the block as a whole, and one number fixes it. The three blocks are never mixed by any
+renaming, so each block keeps a number of its own. Three blocks, three free numbers:
+these become the strengths of the three forces, and nothing here fixes them.
+\end{intuition}
+
 \begin{proof}
 The three parts are irreducible under \(G\), since an invariant subspace of a
 simple algebra is an ideal. They stay irreducible over the complex numbers, and no
@@ -620,7 +833,18 @@ function on \(G\), smooth, with \(W(e^X)=\frac12\langle X,X\rangle+O(|X|^3)\), a
 a strict quadratic minimum at \(U_f=1\) has this form for some choice of the three
 numbers. An example is a sum of \(3-\operatorname{Re}\Tr\) over the colour block,
 \(2-\operatorname{Re}\Tr\) over the weak block and \(1-\operatorname{Re}\det\) of the
-colour block, with positive weights. Let \(\nabla_sV\in\g\) be the gradient:
+colour block, with positive weights. The energy \(W(U)=1-\frac15\operatorname{Re}\Tr U\),
+which treats the five levels alike, is Wilson's plaquette energy on the
+code~\cite{wilson1974}. For it \(W(e^X)=-\frac1{10}\Tr X^2+O(|X|^3)\), so
+\(\lambda_3=\lambda_2=\lambda_1=\frac15\). With generators normalised by
+\(\Tr T^2=\frac12\) in each block, the hypercharge \(Y=\operatorname{diag}(\frac13,\frac13,
+\frac13,-\frac12,-\frac12)\) has \(\Tr Y^2=\frac56\), so its coupling is \(\sqrt{3/5}\) times
+the common one, and \(g_Y^2/(g_2^2+g_Y^2)=\frac38\). This is the value of the weak mixing
+angle that Georgi, Quinn and Weinberg found for unified couplings~\cite{georgiquinnweinberg},
+here for a supplied energy that the paper does not select. \tagSupplied\ The three
+couplings are equal for this energy at the scale of a cell; that makes them equal at no
+other scale, since each runs with scale in its own way. Let
+\(\nabla_sV\in\g\) be the gradient:
 \(V\) changes at the rate \(\langle\nabla_sV,X\rangle\) when \(U_s\) is replaced by
 \(U_se^{tX}\). With a step size \(h\) set
 \begin{equation}
@@ -659,7 +883,10 @@ products of two small numbers, and a product of two small numbers is nothing nex
 to a small number. So the full rule becomes twelve separate, simple ones, all the
 same. Renaming one observer's frame a little shifts the rules on its seams, and
 each loop through this observer gains on one seam what it loses on the next. The
-value \(b\) on a face is a loop. No renaming of a single observer changes it.
+value \(b\) on a face is a loop. No renaming of a single observer changes it. The pair
+of a rule and an electric reading on every seam, kept in step with Gauss's law, is the
+lattice gauge theory of Kogut and Susskind; here the seam rule is the comparison of two
+observers' frames, and the step is counted on an observer's own clock.
 \end{intuition}
 
 \begin{proof}
@@ -708,7 +935,12 @@ second order in \(\varepsilon\) counts.
 
 The law writes one of the twelve components itself. Every repair adds the charge
 that it moves to the seam that it crosses, and this is the component of \(E_s\)
-along the charge direction \(Q\). The other eleven components, the step
+along the charge direction \(Q\). So every repair keeps, at each cell, the outward sum
+of this component minus the charge of the cell. When the balance holds at the start,
+the outward readings around a closed region add up to the charge inside. A write that added any other multiple of
+the moved charge would break this balance for some repair. The screen paper proves
+both statements, and Coulomb's law and one local action for this component within one
+cell~\cite{ophMicro}. \tagProved\ The other eleven components, the step
 (\ref{eq:step}) and the quantum state below are supplied. \tagSupplied\ We list the
 pieces once. The screen is fully enrolled and its levels are refined regularly. The
 twelve components of (\ref{eq:step}) are taken in a basis of \(\g\) that is
@@ -800,7 +1032,9 @@ never end are contour lines: somewhere there is a hill whose height they trace
 electric field of one direction. The step lets the hill move. The slope on the
 seams pushes the height on the faces, and the height changes the slope, as in a
 drumhead. Seen from far away, the honeycomb of seams leaves no trace, a wave runs
-equally fast in every direction, and the rules for all twelve hills are the same.
+equally fast in every direction, and the rules for all twelve hills are the same. That
+a free Maxwell field in a plane is one scalar wave is a standard duality, and Polyakov
+used it to study compact gauge fields in two space dimensions.
 \end{intuition}
 
 \begin{proof}
@@ -923,6 +1157,14 @@ when the coefficients \(T\) are. These \(T\) are spanned by products of traces
 block and components of \(F\) in \(\mathfrak u(1)\).
 \end{proposition}
 
+\begin{intuition}
+Two observers who never agreed on names can agree on anything that does not depend
+on names. For a list of turns inside one block, the trace of their product is
+such a thing: renaming conjugates every factor, and a trace does not notice
+conjugation. Schur and Weyl showed that every quantity of this kind is built from such
+traces, so traces are all there is to share.
+\end{intuition}
+
 \begin{proof}
 The first claim holds because the products of free fields with different indices are
 linearly independent. For the second, \(G\) acts on \(\su(3)\) and \(\su(2)\) by
@@ -978,6 +1220,714 @@ loops and \(8d\,kk'k''\) for three. The quotient is
 \(8\cdot8d^3/(64d^2)=d\).
 \end{proof}
 
+\subsection{What the labels on a cut weigh}
+\label{sec:edge}
+
+\begin{intuition}
+Cut the screen along a line. Every seam that crosses the cut carries an electric
+reading, and the block of the group in which that reading lives is its \emph{label}.
+An observer on one side holds only its own end of each crossing seam. The question is
+how often it finds each label. A label of size \(d_R\) offers \(d_R\) states on one side, and it
+costs the energy of its electric reading. With no further prejudice, the number of
+ways times a falling exponential of the cost is the answer, as for any system in
+equilibrium. The proof below shows which two choices this needs: the cost, and the
+one-sided count. A three-state example shows that gauge symmetry alone supplies
+neither. The labels on a cut are the edge modes of gauge fields that Donnelly and
+Freidel describe~\cite{donnellyfreidel2016}, and the fine-structure paper reads a
+coupling from these weights~\cite{ophAlpha}.
+\end{intuition}
+
+Let \(K\) be a compact group, \(\widehat K\) its irreducible representations and
+\(d_R\) the dimension of \(R\). The observer's end of a seam that crosses the cut holds
+the \emph{one-sided edge algebra} \(\bigoplus_{R\in\widehat K}B(V_R)\), whose block of
+label \(R\) has a unit \(P_R\) of rank \(d_R\). The functions of the seam's group
+element form the \emph{two-sided} space \(L^2(K)=\bigoplus_RV_R\otimes V_R^*\), where the
+block of \(R\) has rank \(d_R^2\)~\cite{knapp2002}. Let \(\lambda_R\) be the eigenvalue of
+the Laplacian of \(K\) on the block of \(R\): for a compact Lie group the Casimir number,
+with one positive factor for each block of the algebra as in Lemma~\ref{lem:inner}, and \(\lambda_R=|S|-d_R^{-1}\sum_{s\in S}\chi_R(s)\) for a finite group
+with a generating set \(S\) that is closed under inverses and conjugation.
+
+\begin{proposition}[Edge weights from greatest entropy]
+\label{prop:edge-law}
+Suppose \textup{(E1)} the energy of a label is a positive multiple of its Laplacian
+eigenvalue, \(H=\sum_R\lambda_RP_R\), and \textup{(E2)} the observer's state is the
+state of greatest entropy on the one-sided edge algebra at a given mean energy. Then
+the labels have the probabilities
+\[
+p_R=\frac{d_R\,e^{-t\lambda_R}}{\sum_{R'}d_{R'}\,e^{-t\lambda_{R'}}}
+\]
+for one number \(t\). On the two-sided space the same reasoning gives the weights
+\(d_R^2e^{-t\lambda_R}\).
+\end{proposition}
+
+\begin{proof}
+At a fixed mean energy the state of greatest entropy is \(\rho=e^{-tH}/Z\) for one
+\(t\), by Gibbs's variational principle. For an infinite group \(t>0\), and the sum \(Z\)
+converges, since \(\lambda_R\) grows like the square of the highest weight of \(R\) and
+\(d_R\) only like a power of it. As \(H\) is a combination of the units
+\(P_R\), \(\rho=Z^{-1}\sum_Re^{-t\lambda_R}P_R\), and \(p_R=\Tr(\rho P_R)=d_R
+e^{-t\lambda_R}/Z\) because \(P_R\) has rank \(d_R\). On \(L^2(K)\) the rank is \(d_R^2\).
+\end{proof}
+
+The energy in (E1) is the electric energy of Kogut and Susskind, the square of the
+electric reading~\cite{kogutsusskind}. Gauge symmetry and the form \(e^{-tH}\) allow any
+energy \(\sum_Rh_RP_R\) that depends on the label alone, so (E1) is a choice, and so is
+the one-sided count of (E2). The next result shows that neither is automatic.
+
+\begin{proposition}[Symmetry alone does not give the weight]
+\label{prop:edge-obstruction}
+Let \(K=S_3\), with \(S\) the three transpositions, so that
+\(\lambda=0,6,3\) on the trivial, sign and standard representations. On one face with
+loop \(U\), take the gauge-invariant energy \(H(h)=4h\Delta-\chi_{\mathrm{std}}(U)\),
+\(h\ge0\), with \(\Delta\) the Laplacian and \(\chi_{\mathrm{std}}\) the character of the
+standard representation. In its ground state the label probabilities satisfy
+\[
+\frac{4\,p_{\mathrm{triv}}\,p_{\mathrm{sign}}}{p_{\mathrm{std}}^2}
+=\Bigl(\frac{z-1}{z}\Bigr)^2,\qquad z=x+12h,
+\]
+where \(-x\) is the ground energy, and this lies strictly between \(\frac14\) and \(1\) for
+every \(h>0\). The weights \(d_Re^{-t\lambda_R}\) give \(1\) and the weights
+\(d_R^2e^{-t\lambda_R}\) give \(\frac14\), for every \(t\). So at no \(h>0\) does the ground
+state follow either law.
+\end{proposition}
+
+\begin{intuition}
+The magnetic term of the energy mixes the labels: it multiplies by a character, and a
+product of characters spreads over several labels. The ground state settles where the
+mixing and the cost of each label balance, and that balance has its own shape. A
+heat-kernel weight links the three labels by one rule, \(\lambda_{\mathrm{sign}}=
+2\lambda_{\mathrm{std}}\), and the ground state does not obey it. A weight has to be
+argued for; it does not come with the symmetry.
+\end{intuition}
+
+\begin{proof}
+After Gauss's law the states of one face are the class functions of \(U\), with the
+characters \(\chi_{\mathrm{triv}},\chi_{\mathrm{sign}},\chi_{\mathrm{std}}\) as an
+orthonormal basis, and \(p_R\) is the squared coefficient of \(\chi_R\). Multiplication by
+\(\chi_{\mathrm{std}}\) sends \(\chi_{\mathrm{triv}}\) and \(\chi_{\mathrm{sign}}\) to
+\(\chi_{\mathrm{std}}\) and \(\chi_{\mathrm{std}}\) to the sum of all three, so in this basis
+\[
+H(h)=\begin{pmatrix}0&0&-1\\0&24h&-1\\-1&-1&12h-1\end{pmatrix}.
+\]
+For the ground state \((a,b,c)\) with energy \(-x\) the first two rows give \(a=c/x\) and
+\(b=c/(24h+x)\), and the third gives \(x+12h-1=1/x+1/(24h+x)=2z/(x(24h+x))\). Hence
+\(x(24h+x)=2z/(z-1)\), and
+\(4p_{\mathrm{triv}}p_{\mathrm{sign}}/p_{\mathrm{std}}^2=4a^2b^2/c^4
+=4/(x(24h+x))^2=((z-1)/z)^2\). Since \(x(24h+x)=z^2-144h^2\), the number \(z>1\) solves
+\(z^2-2z/(z-1)=144h^2\). The left side increases in \(z\) and vanishes at \(z=2\), so
+\(z>2\) for \(h>0\), and \(((z-1)/z)^2\) lies in \((\frac14,1)\). The weights
+\(d_Re^{-t\lambda_R}\) give \(4\cdot1\cdot e^{-6t}/(2e^{-3t})^2=1\), and with \(d_R^2\) in
+place of \(d_R\) the standard label carries \(4e^{-3t}\) and the quotient is \(\frac14\).
+\end{proof}
+
+The ground energy at \(h=0\) is \(-2\), and \(p_{\mathrm{std}}/p_{\mathrm{triv}}=x^2\)
+falls from \(4\) as \(h\) grows. A fit of the standard label alone to \(2e^{-3t}\) with
+\(t>0\) needs \(x^2<2\), which holds exactly for \(h>(1+\sqrt3-\sqrt2)/24\). A fit that uses
+one label never tests the weight; the three labels together do. Under (E1) and (E2)
+observers turn the frequencies of labels on a cut into one number \(t\): the differences
+\(\log(p_0/d_0)-\log(p_R/d_R)\) equal \(t\lambda_R\), so their ratios are fixed by the
+group alone. Proposition~\ref{prop:edge-law} with its two conditions is the step that the
+fine-structure paper declares~\cite{ophAlpha}. \tagProved\ \tagConditional[E1, E2]
+
+\section{Which matter the group admits}
+\label{sec:matter}
+
+\begin{intuition}
+A cell has five boxes, three colours and two weak levels, and each box is full or empty.
+That makes thirty-two patterns. The group turns colours into colours and weak levels into
+weak levels, so it never changes how many boxes of each kind are full, and the patterns
+fall into pieces. A gauge field may couple only to a set of pieces whose own quantum
+fluctuations do not spoil it: four sums of charges, three for the forces and one for
+gravity, must cancel. Try every set of pieces. One set passes, together with its mirror
+image, and it is one generation of quarks and leptons. That a generation fits the
+patterns of five boxes is the observation behind the \(\SU(5)\) of Georgi and Glashow, in
+the form that Baez and Huerta gave it; here the five boxes are the code of a cell.
+\end{intuition}
+
+The pieces are named as in particle tables, where a colour level of charge \(+\frac13\)
+is an antitriplet \(\bar3\) (Section~\ref{sec:global-form}). A piece \((r_3,r_2)_Y\) has
+colour representation \(r_3\), weak representation \(r_2\) and hypercharge \(Y\), and
+\(Q=T_3+Y\). The patterns with \(k\) full boxes form the exterior power \(\Lambda^kH\) of
+the code \(H=(\bar3,1)_{1/3}\oplus(1,2)_{-1/2}\).
+
+\begin{proposition}[Thirty-two patterns]
+\label{prop:exterior-packet}
+The patterns of one cell form \(\Lambda^*H\), of dimension \(32\). The empty and the full
+pattern are neutral singlets. The other thirty split into ten irreducible pieces in five
+conjugate pairs. The patterns with an odd number of full boxes are
+\[
+\Lambda^1H\oplus\Lambda^3H=(\bar3,1)_{1/3}\oplus(1,2)_{-1/2}\oplus(1,1)_{1}
+\oplus(3,2)_{1/6}\oplus(\bar3,1)_{-2/3},
+\]
+the labels \(d^c\), \(L\), \(e^c\), \(Q\), \(u^c\) of one generation of left-handed
+fields, and the patterns \(\Lambda^2H\oplus\Lambda^4H\) with an even number are their
+conjugates.
+\end{proposition}
+
+\begin{proof}
+\(\Lambda^k(A\oplus B)=\bigoplus_{i+j=k}\Lambda^iA\otimes\Lambda^jB\), and hypercharges
+add. On the colours \(\Lambda^2\bar3=3\) and \(\Lambda^3\bar3\) is a singlet, and
+\(\Lambda^2\mathbb C^2\) is a weak singlet. So
+\(\Lambda^3H=(1,1)_{1}\oplus(3,2)_{2/3-1/2}\oplus(\bar3,1)_{1/3-1}\). The full pattern
+has \(Y=1-1=0\), and the pairing \(\Lambda^k\otimes\Lambda^{5-k}\to\Lambda^5\) identifies
+\(\Lambda^{5-k}H\) with the conjugate of \(\Lambda^kH\).
+\end{proof}
+
+The loads of the law use seven of the patterns: the empty cell, the five single levels and
+the weak double \(\Lambda^2\mathbb C^2=(1,1)_{-1}\). Its answers are block-diagonal, so
+the algebra has no generator in \((3,2)_{\pm5/6}\). The patterns are those of the
+\(\SU(5)\) of Georgi and Glashow~\cite{georgiglashow}, while the forces are not: no
+answer of the ports turns a colour into a weak level, so the cell has none of the gauge
+fields of \(\SU(5)\) that would let a proton decay. This alone does not make the proton
+stable. Three fields with the label \(Q\) and one with the label \(L\), joined by the
+colour determinant and by pairing the four weak doublets, give a combination of
+hypercharge \(3\cdot\frac16-\frac12=0\) that every element of \(G\) leaves alone and that
+changes the number of quarks. The kernel \(\mathbb Z_6\) leaves every field alone
+(Proposition~\ref{prop:z6-matter}), so the quotient forbids no such term. Whether one
+occurs is a question about the dynamics, and the group does not answer it.
+
+\begin{proposition}[Anomaly freedom picks a generation]
+\label{prop:anomaly-sieve}
+From each conjugate pair of Proposition~\ref{prop:exterior-packet} choose one piece or
+none, and at least one piece in all. The four anomaly sums over the chosen pieces,
+\(\sum T(r_3)\dim r_2\,Y\), \(\sum\dim r_3\,T(r_2)\,Y\), \(\sum\dim r_3\dim r_2\,Y\) and
+\(\sum\dim r_3\dim r_2\,Y^3\), with \(T=\frac12\) on triplets and doublets and \(0\) on
+singlets, all vanish exactly when the choice is the odd patterns or the even patterns.
+Both choices also have a vanishing \(\SU(3)^3\) sum, and both hold four weak doublets.
+\end{proposition}
+
+\begin{intuition}
+Each piece puts a fixed weight on four scales, and its mirror image puts the opposite
+weight. A choice is a sign for each of five pairs: the piece, its mirror or nothing. The
+scales of the colour force and of the weak force tie three signs together, the scale of
+gravity ties the fourth, and the cubic scale the last. All five signs must agree. The
+four scales are the anomalies of Adler, Bell and Jackiw, which Bouchiat, Iliopoulos and
+Meyer and Gross and Jackiw used to test the Standard Model; here they sort the patterns of
+one cell.
+\end{intuition}
+
+\begin{proof}
+Give \(d^c,L,u^c,Q,e^c\) the signs \(d,l,u,q,e\in\{-1,0,1\}\), with \(-1\) for the
+conjugate piece. Conjugation reverses every sum, so the four conditions read
+\(d-2u+q=0\), \(q-l=0\), \(d-l-2u+q+e=0\) and \(24d-54l-192u+6q+216e=0\). The first
+two give \(l=q\) and \(d=2u-q\), the third then \(e=q\), and the fourth \(144(q-u)=0\).
+So all five signs are equal. On the odd patterns the \(\SU(3)^3\) sum is \(2-1-1=0\), and
+the doublets are the three of \(Q\) and the one of \(L\).
+\end{proof}
+
+A computer has also checked all \(1{,}024\) choices of pieces with both members of a pair
+allowed: the chiral anomaly-free ones are these two, and conjugation exchanges them.
+\tagLean\ Four doublets are an even number, so Witten's global anomaly of
+\(\SU(2)\)~\cite{witten82}, which forbids an odd number, is absent.
+
+The charges that the law declares are the ones that anomaly freedom allows. That the
+anomaly conditions fix the charges of a generation is known~\cite{gengmarshak}; with the
+couplings to a doublet the proof is short, and we give it for a general number of
+colours.
+
+\begin{theorem}[Hypercharges from anomaly freedom]
+\label{thm:hypercharge}
+Take \(\SU(N_c)\times\SU(2)\times\U(1)\), left-handed fields \(Q=(N_c,2)\),
+\(u^c,d^c=(\bar N_c,1)\), \(L=(1,2)\), \(e^c=(1,1)\), and a doublet \(H\) such that the
+couplings \(QHu^c\), \(QH^\dagger d^c\) and \(LH^\dagger e^c\) are invariant. If the four
+anomaly sums vanish, the hypercharges are fixed up to one common factor, and with
+\(Y_H=\frac12\)
+\[
+Y_Q=\tfrac1{2N_c},\quad Y_u=-\tfrac{N_c+1}{2N_c},\quad Y_d=\tfrac{N_c-1}{2N_c},\quad
+Y_L=-\tfrac12,\quad Y_e=1 .
+\]
+For \(N_c=3\) these are the charges of Proposition~\ref{prop:exterior-packet}.
+\end{theorem}
+
+\begin{intuition}
+Six unknown charges, five of matter and one of the doublet. Every coupling to the
+doublet ties one charge to two others, and three ties leave three unknowns, \(Y_Q\),
+\(Y_L\) and \(Y_H\). The weak sum ties \(Y_L\) to \(Y_Q\), since the three colours of \(Q\)
+must balance the one \(L\), and the gravitational sum ties \(Y_H\) to \(Y_L\). One overall
+scale is left, and choosing the doublet's charge
+to be one half gives the table. The other two sums then hold of their own accord.
+\end{intuition}
+
+\begin{proof}
+Invariance gives \(Y_u=-Y_Q-Y_H\), \(Y_d=-Y_Q+Y_H\) and \(Y_e=-Y_L+Y_H\). The weak sum
+gives \(N_cY_Q+Y_L=0\), and the gravitational sum
+\(2N_cY_Q+N_cY_u+N_cY_d+2Y_L+Y_e=Y_L+Y_H=0\). Hence \(Y_H=N_cY_Q\),
+\(Y_u=-(N_c+1)Y_Q\), \(Y_d=(N_c-1)Y_Q\) and \(Y_e=2N_cY_Q\). The colour sum
+\(2Y_Q+Y_u+Y_d\) and the cubic sum then vanish identically, so one factor stays free.
+\end{proof}
+
+The couplings to the doublet do real work here. Without them the four sums also allow
+other charges, for example \(Y_u\) and \(Y_d\) exchanged, or
+\(Y_Q=Y_L=Y_e=0\) with \(Y_u=-Y_d\) of any size.
+
+\begin{proposition}[The \(\mathbb Z_6\) leaves matter alone]
+\label{prop:z6-matter}
+In the names of particle tables the kernel of Proposition~\ref{prop:gauge-group} is
+generated by \((\omega1_3,-1_2,e^{i\pi/3})\), \(\omega=e^{2\pi i/3}\). A field of triality
+\(t\), with \(d=1\) for a weak doublet and \(d=0\) for a singlet or a triplet, and with
+\(q=6Y\), is multiplied by \(e^{2\pi i(2t+3d+q)/6}\), so it is left alone exactly when
+\[
+2t+3d+q\equiv0\pmod 6 .
+\]
+Every piece of Proposition~\ref{prop:exterior-packet}, the doublet \(H=(1,2)_{1/2}\) and
+the gauge field meet this. Of the thirty-six classes of \((t,d,q)\) six do. A
+colour-neutral field meets it exactly when its charges are whole.
+\end{proposition}
+
+\begin{intuition}
+The kernel is one combined move: a third of a turn of all colours, half a turn of the weak
+pair and a sixth of a turn of the charge, done together. On every field of the generation
+the three phases cancel. A colour-neutral particle with a charge of one third would be a
+field on which they do not cancel, and it would show that the group acting on matter is
+larger than the one that the ports generate.
+\end{intuition}
+
+\begin{proof}
+The colour part multiplies each index of a triplet by \(\omega\) and of an antitriplet by
+\(\bar\omega\), so a field of triality \(t\) by \(\omega^t=e^{2\pi i\,2t/6}\). The weak
+part gives \((-1)^d\), and \(z\) acts by \(z^{6Y}\) (Proposition~\ref{prop:gauge-group}),
+which for \(z=e^{i\pi/3}\) is \(e^{2\pi iq/6}\). The values \((t,d,q)\) are \((1,1,1)\)
+for \(Q\), \((2,0,-4)\) for \(u^c\), \((2,0,2)\) for \(d^c\), \((0,1,-3)\) for \(L\),
+\((0,0,6)\) for \(e^c\), \((0,1,3)\) for \(H\) and \((0,0,0)\) for the gauge field, and
+conjugation reverses all three. For each \((t,d)\) one class of \(q\) solves the
+congruence. For \(t=0\) and \(d=0\) the weak charge \(T_3\) is whole and the congruence
+says that \(Y\) is whole; for \(t=0\) and \(d=1\), \(T_3\) is half-odd and the congruence
+says that \(Y\) is half-odd. In both cases it says that \(T_3+Y\) is whole.
+\end{proof}
+
+A machine check confirms that the kernel on the realized fields has six elements and that
+one colour-neutral field of charge \(\frac13\) shrinks the kernel to the identity.
+\tagLean\ This is Theorem~\ref{thm:charge-quantization} seen from the fields.
+
+\paragraph{Reading the piece.}
+Observers who never agree on a frame can agree on the piece of a pattern.
+
+\begin{proposition}[A reader for the pieces]
+\label{prop:representation-readout}
+Let a pattern have \(a\) full colour boxes and \(b\) full weak boxes. Then \(6Y\) reads
+\(2a-3b\), which takes the eleven values \(\mathcal S=\{0,\pm1,\pm2,\pm3,\pm4,\pm6\}\),
+the value \(0\) only on the empty and the full pattern. Let a pointer of sixteen positions
+start at \(0\), and let each full colour box add \(2\) and each full weak box subtract
+\(3\), modulo \(16\), by five controlled additions. This is a repeatable instrument that
+every renaming leaves unchanged. Its outcome \(q\in\mathcal S\) has probability
+\(\rho(\Pi_q)\) in the observer's state \(\rho\), with
+\[
+\Pi_q=\prod_{r\in\mathcal S\setminus\{q\}}\frac{6Y-r}{q-r}.
+\]
+\end{proposition}
+
+\begin{intuition}
+Count the full colour boxes and the full weak boxes, add two for each colour, take away
+three for each weak level, and turn a dial of sixteen positions by the result. Different
+pieces stop the dial at different positions, and no renaming of the boxes changes the
+count, so all observers read the same piece. What the dial reads is a superselection sector
+in the sense of Doplicher, Haag and Roberts, here counted by a pointer that a cell can
+carry.
+\end{intuition}
+
+\begin{proof}
+With \(0\le a\le3\) and \(0\le b\le2\), the twelve values of \(2a-3b\) are those of
+\(\mathcal S\), and only \((0,0)\) and \((3,2)\) give \(0\). The residues of
+\(\mathcal S\) modulo \(16\) are distinct. Each controlled addition permutes the pointer
+states, so the five together act as \(W=\sum_q\Pi_q\otimes T^q\), with \(T\) the shift by
+one position, and \(\langle q\bmod16|W|0\rangle=\Pi_q\). Reading the pointer applies
+\(\rho\mapsto\Pi_q\rho\Pi_q\), which is repeatable and keeps interference inside a piece.
+The operator \(6Y\) generates the centre of \(G\), so the \(\Pi_q\) commute with every
+renaming.
+\end{proof}
+
+The values and the distinct residues are machine-checked. \tagLean\ The five controls and
+the pointer are an instrument supplied to the observer. \tagSupplied\ On the seven
+patterns of the law the reader shows \(0\) on the empty cell, \(2\) on a colour single,
+\(-3\) on a weak single and \(-6\) on the double.
+
+\subsection{How many generations}
+
+Anomaly freedom holds generation by generation, so it leaves their number free. Two
+further clauses bound it.
+
+\begin{proposition}[A window for the number of generations]
+\label{prop:generation-window}
+Take \(N_g\) copies of the generation, \(N_c=3\) colours and one doublet \(H\). If the
+quark mixing matrix carries a phase that tells matter from antimatter, and if the one-loop
+coefficient \(b=\frac{22}3-\frac13N_g(N_c+1)-\frac16\) of the weak coupling is positive, then
+\(3\le N_g\le5\).
+\end{proposition}
+
+\begin{intuition}
+With one or two families every phase in the quark mixing can be absorbed into the names
+of the quarks; Kobayashi and Maskawa showed that three are needed for a phase to survive.
+With six or more, the matter would make the weak force grow stronger at short distances
+instead of weaker. Three, four and five lie between, and the window picks none of them.
+\end{intuition}
+
+\begin{proof}
+A unitary mixing matrix of size \(N_g\) has \((N_g-1)(N_g-2)/2\) phases that no renaming
+of the quarks removes~\cite{kobayashimaskawa}, and this is zero for \(N_g\le2\). The
+coefficient \(b\) is positive exactly when \(N_g(N_c+1)<\frac{43}2\), that is
+\(N_g<5\tfrac38\).
+\end{proof}
+
+Both clauses are inputs. \tagConditional[the two clauses]\ The cell offers a candidate
+for three, and the costs of Section~\ref{sec:lie-type} order it.
+
+\begin{proposition}[The cheapest faithful band]
+\label{prop:band-selection}
+The neighbour Laplacian \(5-A\) of the ports has the four kinds of
+Lemma~\ref{lem:sorting} as bands, with costs \(0\) for the equal push, \(5-\sqrt5\) for
+the tilt, \(6\) for the stretch and \(5+\sqrt5\) for the twisted tilt. The turns act
+faithfully on every band except the equal push, and
+\[
+5-\sqrt5<6<5+\sqrt5 .
+\]
+So among the faithful bands with three to five directions the tilt band is the cheapest,
+and tensoring it with the fifteen states of a generation gives forty-five states.
+\end{proposition}
+
+\begin{intuition}
+Each kind of port pattern costs the seams something when they repair it. The equal push
+costs nothing, but every turn leaves it alone, so it cannot tell three things apart. Of
+the kinds that feel every turn the tilt is the cheapest, and it has three directions.
+\end{intuition}
+
+\begin{proof}
+The costs are \(5\) minus the eigenvalues found after Lemma~\ref{lem:sorting}. The group of
+turns is simple, so a nontrivial irreducible piece has no kernel. Finally
+\(5-\sqrt5\approx2.76\) and \(5+\sqrt5\approx7.24\).
+\end{proof}
+
+The order of the costs and the selection are machine-checked, and so is the fact that the
+tilt band is the band of the port Gram matrix \(G_{pq}=n_p\cdot n_q\), whose projector is
+\(G/4\). \tagLean\ The band appears in the law on one cell~\cite{rslaw}. When each of the
+thirty internal seams of a cell is attempted at an independent unit rate, \(G/4\) carries the
+slowest band, with gap \((5-\sqrt5)/2\), and the images of all \(924\) balanced words span
+its three directions. The rates are supplied, and one ordered sweep of the cell leaks from
+the band with Frobenius norm \(0.469602\). \tagModel\ That the cheapest band is chosen,
+and that its three directions are the three families, are inputs.
+\tagConditional[the cost rule]\ A reading of three distinct rates on owners of different
+shape would separate the role of the families from the three directions of the cell.
+\tagOpen
+
+\subsection{One doublet leaves one charge}
+\label{sec:one-charge}
+
+\begin{intuition}
+The electric charge is one direction among the four of
+\(\su(2)\oplus\mathfrak u(1)\), and a settled doublet singles it out. Let a doublet, a pair of complex numbers
+that the weak turns and the common phase both move, settle at some value that is not
+zero. Almost every turn moves the settled value. One combination does not: the weak
+turn that slows the lower member, together with the phase that speeds it up by the
+same amount. That combination is \(T_3+Y\), the electric charge. The settled doublet
+does not feel it: this direction stays free, while each of the other three moves the
+doublet. This is the electroweak pattern of Glashow,
+Weinberg and Salam, seen from the four directions of the cell.
+\end{intuition}
+
+\begin{proposition}[One doublet leaves one charge]
+\label{prop:one-charge}
+Let \(\su(2)\oplus\mathfrak u(1)\) act on a doublet \(h\in\mathbb C^2\) of hypercharge
+\(\frac12\) by \(D(a,b)=i\bigl(g\,a\cdot\boldsymbol\sigma+g'\,b\bigr)/2\), with
+\(a\in\mathbb R^3\), \(b\in\mathbb R\) and constants \(g,g'>0\), and let
+\(V(h)=\lambda(|h|^2-u^2)^2\) with \(\lambda,u>0\).
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item The minima of \(V\) are exactly the doublets with \(|h|=u\).
+\item At the minimum \(h_0=(0,u)\), \(D(a,b)h_0=0\) exactly on the line \(a=(0,0,g't)\),
+\(b=gt\), \(t\in\mathbb R\). There \(D(a,b)=i\,gg't\,(T_3+Y)\) with
+\(T_3=\sigma_3/2\) and \(Y=\frac12\), and \((T_3+Y)h_0=0\).
+\item The directions \(w\) in which \(V(h_0+sw)\) has no term in \(s^2\) are exactly the
+directions \(D(a,b)h_0\). They form a real space of dimension three.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) \(V\ge0\), with equality exactly when \(|h|=u\). (b) Since
+\((a\cdot\boldsymbol\sigma)h_0=u\,(a_1-ia_2,\,-a_3)\),
+\(D(a,b)h_0=\frac{iu}2\bigl(g(a_1-ia_2),\;g'b-ga_3\bigr)\). This vanishes exactly when
+\(a_1=a_2=0\) and \(ga_3=g'b\), that is \((a_3,b)=t(g',g)\). Then
+\(D=\frac i2gg't(\sigma_3+1)=i\,gg't\,(T_3+Y)\), which is zero on the lower member. (c)
+\(|h_0+sw|^2-u^2=2su\operatorname{Re}w_2+s^2|w|^2\), so the term in \(s^2\) of \(V\) is
+\(4\lambda u^2(\operatorname{Re}w_2)^2\). It vanishes exactly when
+\(\operatorname{Re}w_2=0\). By (b) the images \(D(a,b)h_0\) have an arbitrary complex first
+entry and an arbitrary imaginary second entry, which is the same real space of
+dimension three.
+\end{proof}
+
+A computer has checked (a), (b) and (c) on the doublet row of the exterior table.
+\tagLean\ The doublet, its potential and the constants \(g,g',\lambda,u\) are supplied,
+and the proposition fixes none of their values. \tagSupplied\ On the code of the law
+\(T_3+Y\) with \(Y=\operatorname{diag}(\frac13,\frac13,\frac13,-\frac12,-\frac12)\) and
+\(T_3=\operatorname{diag}(0,0,0,\frac12,-\frac12)\) is the declared charge
+(\ref{eq:charge}). So the charge that the law writes on its seams is the one direction
+that a settled doublet of this kind leaves unturned.
+
+The same doublet meets the matter of a generation in a few places only. It carries the
+labels \((1,2)_{1/2}\) of the pattern with four full boxes that is the conjugate of \(L\)
+(Proposition~\ref{prop:exterior-packet}).
+
+\begin{proposition}[Three couplings to one doublet]
+\label{prop:yukawa-lines}
+Let \(Q,u^c,d^c,L,e^c\) be the odd patterns of Proposition~\ref{prop:exterior-packet} and
+\(H=(1,2)_{1/2}\). A coupling is a linear form on \(\psi_a\otimes\psi_b\otimes H\) or on
+\(\psi_a\otimes\psi_b\otimes H^\dagger\), with \(\psi_a,\psi_b\) among the five odd
+patterns. The couplings that every element of \(G\) leaves alone span exactly three lines,
+\[
+Q\,u^c H,\qquad Q\,d^c H^\dagger,\qquad L\,e^c H^\dagger,
+\]
+each made of the colour pairing of a triplet with an antitriplet, or of two singlets, and
+the antisymmetric pairing of two weak doublets. If every field also carries a family label
+in \(\mathbb C^3\) on which \(G\) acts trivially, each line becomes a complex \(3\times3\)
+matrix of coefficients, and the group puts no condition on its entries.
+\end{proposition}
+
+\begin{intuition}
+A coupling joins three arrows so that no turn of the group can tell it is there. Colour
+arrows cancel only as a colour against its anticolour, weak arrows only two at a time, and
+the charges must add up to nothing. Go through the pairs of pieces: three joins survive,
+each in one way. They are the couplings of Yukawa type by which the doublet meets the
+quarks of each kind and the charged leptons, and they are the three couplings that
+Theorem~\ref{thm:hypercharge} assumes. Their strengths are numbers that the group leaves
+free, and this paper does not compute them.
+\end{intuition}
+
+\begin{proof}
+\(\Psi\) maps onto \(G\), so a coupling is left alone by \(G\) exactly when \(\SU(3)\),
+\(\SU(2)\) and the hypercharge circle each leave it alone. \(H\) is a colour singlet. A
+colour singlet in \(r_a\otimes r_b\) exists for \(3\otimes\bar3=1\oplus8\) and for
+\(1\otimes1\), once each, and for no other pair, since \(3\otimes3=\bar3\oplus6\),
+\(\bar3\otimes\bar3=3\oplus\bar6\) and a triplet with a singlet has none. This leaves
+\(\{Q,u^c\}\), \(\{Q,d^c\}\), and the pairs from \(\{L,e^c\}\). The element \(-1_2\) of
+\(\SU(2)\) multiplies a product with an odd number of doublets by \(-1\), so exactly one of
+\(\psi_a,\psi_b\) is a doublet, and \(2\otimes2=1\oplus3\) gives one weak singlet. This
+removes \(LL\) and \(e^ce^c\) and leaves \(Qu^c\), \(Qd^c\) and \(Le^c\). The circle
+acts on a product by the sum of the hypercharges, so the sum must vanish:
+\(Y_Q+Y_u=-\frac12\) asks for \(H\), while \(Y_Q+Y_d=\frac12\) and \(Y_L+Y_e=\frac12\)
+ask for \(H^\dagger\). Each survivor is the product of one colour pairing and one weak
+pairing, so it spans a line. A trivial family factor turns a line \(\ell\) into
+\(\ell\otimes(\mathbb C^3\otimes\mathbb C^3)^*\), the complex \(3\times3\) matrices.
+\end{proof}
+
+A computer has checked the balance of charges for the lepton line on the exterior table
+(\leanref{Screen/ElectroweakBreakingComposition}{selected\_sector\_supports\_yukawa\_line}).
+\tagLean\ The count of the three lines is proved here. \tagProved\ The doublet and the
+matrices of coefficients are supplied. \tagSupplied
+
+\section{What the turns leave in the angles}
+\label{sec:angles}
+
+\begin{intuition}
+Cut a glass ball into an icosahedron and draw how bright it looks from each direction. The
+drawing has the symmetry of the cut. Smooth drawings come in levels: a uniform glow, a
+glow with one bright side, one with a bright axis, and so on, with more and more structure.
+The sixty turns are so many that they forbid every level from one to five: no direction,
+axis or plane is singled out. The first level they allow is six, and there only one
+drawing.
+\end{intuition}
+
+Rotations act on the functions of degree \(l\) on the sphere, the harmonics of degree
+\(l\), through a multiplet of dimension \(2l+1\). The turns of the cell fall into five
+classes: the identity, \(15\) half turns, \(20\) turns by \(2\pi/3\) about faces, and
+\(12\) turns each by \(2\pi/5\) and \(4\pi/5\) about ports. With
+\(\varphi=(1+\sqrt5)/2\), the characters on these classes are
+\begin{center}
+\small
+\begin{tabular}{@{}lccccc@{\qquad}lccccc@{}}
+\toprule
+piece & \(1\) & \(15\) & \(20\) & \(12\) & \(12\) & degree & \(1\) & \(15\) & \(20\) & \(12\) & \(12\)\\
+\midrule
+\(1\) & \(1\) & \(1\) & \(1\) & \(1\) & \(1\) & \(l=1\) & \(3\) & \(-1\) & \(0\) & \(\varphi\) & \(1-\varphi\)\\
+\(3\) & \(3\) & \(-1\) & \(0\) & \(\varphi\) & \(1-\varphi\) & \(l=2\) & \(5\) & \(1\) & \(-1\) & \(0\) & \(0\)\\
+\(3'\) & \(3\) & \(-1\) & \(0\) & \(1-\varphi\) & \(\varphi\) & \(l=3\) & \(7\) & \(-1\) & \(1\) & \(-\varphi\) & \(\varphi-1\)\\
+\(4\) & \(4\) & \(0\) & \(1\) & \(-1\) & \(-1\) & \(l=4\) & \(9\) & \(1\) & \(0\) & \(-1\) & \(-1\)\\
+\(5\) & \(5\) & \(1\) & \(-1\) & \(0\) & \(0\) & \(l=5\) & \(11\) & \(-1\) & \(-1\) & \(1\) & \(1\)\\
+& & & & & & \(l=6\) & \(13\) & \(1\) & \(1\) & \(\varphi\) & \(1-\varphi\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\begin{theorem}[What the turns allow in the angles]
+\label{thm:angular}
+Restricted to the turns of the cell, the multiplets of degree \(0\) to \(6\) split as
+\[
+1,\quad 3,\quad 5,\quad 3'+4,\quad 4+5,\quad 3+3'+5,\quad 1+3+4+5 .
+\]
+A function on the sphere that every turn keeps therefore has no part of degree one to
+five, and its part of degree six is a multiple of one fixed harmonic \(I_6\). A turn by
+\(2\pi/3\) about a face acts with the eigenvalue \(e^{2\pi i/3}\) on \(0,1,1,1,2\)
+dimensions of the pieces \(1,3,3',4,5\), so a state that such a turn changes by a third of
+a phase lies in a piece of at least three dimensions.
+\end{theorem}
+
+\begin{proof}
+The character of degree \(l\) at a turn by \(\theta\) is
+\(\sum_{m=-l}^le^{im\theta}\), which gives the right half of the table. Each row there is
+the sum of the rows of the pieces named in the theorem, and characters determine
+representations~\cite{serre}. A function on the sphere is a sum of harmonics, and the
+turns keep a harmonic of degree \(l\) exactly when it lies in a copy of the piece \(1\).
+A turn \(g\) by \(2\pi/3\) has eigenvalues \(1\), \(e^{2\pi i/3}\) and \(e^{-2\pi i/3}\),
+the last two equally often on a real piece \(V\), so the second occurs
+\((\dim V-\chi_V(g))/3\) times.
+\end{proof}
+
+The table is machine-checked in exact arithmetic over \(\mathbb Z[\sqrt5]\). \tagLean\ A
+pattern on the sky inherited from a cell would show this: no preferred direction below
+angular rank six and one fixed shape at rank six. How a pattern of the screen reaches the
+sky is open. \tagOpen
+
+\begin{proposition}[Two hop signatures]
+\label{prop:hops}
+Let a signal of wave vector \(k\,\hat n\) hop from a cell to cells at distance \(a\) in
+the directions \(u_i\) of one orbit of the turns, with weights that the turns keep, and let
+\(\omega^2=\frac c{a^2}\sum_i\bigl(1-\cos(ak\,u_i\cdot\hat n)\bigr)\) with \(c\) fixed by
+\(\omega^2=k^2+O(a^2)\). Normalise \(I_6\) to \(1\) in the directions of the ports.
+\begin{enumerate}[label=\textup{(\alph*)},itemsep=1pt]
+\item Along the twelve ports,
+\(\omega^2=k^2-\frac{a^2}{20}k^4+a^4\bigl(\frac1{840}+\frac2{7875}I_6(\hat n)\bigr)k^6
++O(a^6k^8)\).
+\item Along the thirty seams, in the directions \(n_p-n_q\) of neighbouring ports,
+\(\omega^2=k^2-\frac{a^2}{20}k^4+a^4\bigl(\frac1{840}-\frac1{12600}I_6(\hat n)\bigr)k^6
++O(a^6k^8)\).
+\end{enumerate}
+The terms that do not depend on direction agree, and the ratios of the sixth-order
+coefficient of \(I_6\) to the square of the fourth-order coefficient are \(\frac{32}{315}\)
+and \(-\frac2{63}\).
+\end{proposition}
+
+\begin{intuition}
+A signal that hops feels the graininess of its hops at short wavelengths. Up to the fourth
+power of the wave number the average over hop directions is perfectly round, because the
+turns forbid any preferred direction of degree two or four. At the sixth power the shape
+of the cell shows through, in the one pattern that the turns allow, with a sign that tells
+hops along ports from hops along seams.
+\end{intuition}
+
+\begin{proof}
+The turns carry any port to any other and any seam to any other, so weights that they keep
+are equal. With \(1-\cos x=\frac{x^2}2-\frac{x^4}{24}+\frac{x^6}{720}-\cdots\) the
+coefficients are the moments \(M_j(\hat n)=\sum_i(u_i\cdot\hat n)^j\) of the unit
+directions. Each \(M_j\) is a polynomial of degree \(j\) that the turns keep, so by
+Theorem~\ref{thm:angular} \(M_2\) and \(M_4\) are constant and \(M_6\) is a constant plus a
+multiple of \(I_6\). The constants are the averages over the sphere, \(N/(j+1)\) for \(N\)
+directions. For the ports \(N=12\), and at a port
+\(M_6=1+1+10\cdot5^{-3}=\frac{12}7+\frac{64}{175}\). For the seams \(N=30\) and at a port
+\(M_6=4=\frac{30}7-\frac27\). So \(c=\frac12\) for the ports and \(c=\frac15\) for the seams,
+and the coefficients follow: \(-c\,M_4/24=-\frac1{20}\) in both cases, \(c\,N/(7\cdot720)=
+\frac1{840}\), and \(c\cdot\frac{64}{175}/720=\frac2{7875}\) and
+\(c\cdot(-\frac27)/720=-\frac1{12600}\).
+\end{proof}
+
+The seam moments, the equal weights, the coefficient ratios and the separation of the
+two signatures are machine-checked. \tagLean\ Special relativity has no term in \(k^4\) at all. The two
+expansions are registered predictions of the repository~\cite{ophrepo}, and they rest on
+the premise that a signal of the observers' reading moves by such hops, with one free
+length \(a\). \tagConditional[the hop premise]\ The link from hops of the law to light in
+a laboratory is open. \tagOpen
+
+\section{Relation to established work}
+\label{sec:prior}
+
+\begin{intuition}
+Most bricks of this paper are old. Lattice gauge fields, the list of simple algebras, the
+patterns of grand unification, the anomaly conditions and the quotient by six all come
+from the work named below. This paper adds where they come from: a cell with twelve ports,
+observers who can only compare, and the proof that these leave one algebra.
+\end{intuition}
+
+\paragraph{Lattice gauge theory.}
+Wilson put gauge fields on a lattice as group elements on links, with the plaquette energy
+and loops as the only gauge-invariant data~\cite{wilson1974}, and Kogut and Susskind gave
+the Hamiltonian form, with electric fields on links and Gauss's law as the generator of
+gauge transformations~\cite{kogutsusskind}. Section~\ref{sec:field} takes both: the pair
+\((U_s,E_s)\), the face energy and the Gauss reading are theirs, and
+(\ref{eq:gauge-step}) is a time step of their flow. In OPH the group
+is forced by the cell, the link is the rule by which two observers compare frames, and the
+lattice is the screen, so the continuum limit is a field in two space dimensions and one
+time. In that setting Polyakov showed that a compact abelian field confines through
+monopoles~\cite{polyakov1977}. The first-order limit of Theorem~\ref{thm:continuum} does
+not see this, and the limit with interactions is open.
+
+\paragraph{The algebra from axioms.}
+The list of compact simple algebras is the classification of Killing and
+Cartan~\cite{knapp2002}. Chamseddine and Connes obtain the algebra of the Standard Model
+by classifying finite spectral triples under a few axioms~\cite{chamseddineconnes2008},
+and their spectral action yields its couplings with the relations of \(\SU(5)\) at a fixed
+scale~\cite{chamseddineconnes1997}. Furey obtains
+\((\SU(3)\times\SU(2)\times\U(1))/\mathbb Z_6\) as the symmetry of ladder operators built
+from the division algebras, with some of the structure of \(\SU(5)\) and no channel for
+proton decay~\cite{furey2018}. Like these works, this paper derives the gauge structure
+from a small finite structure, and it reaches the same group, the same quotient and, for
+the trace energy, the same \(\sin^2\theta_W=\frac38\). Those works start from a
+spectral triple or an algebra of numbers. This paper starts from the twelve ports of a cell
+and the condition that observers can transport frames by the cell's own answers. Its own
+results are Theorem~\ref{thm:current-algebra}, Proposition~\ref{prop:half-cell} and the
+realization in an executable law with recorded evidence.
+
+\paragraph{Gauge fields that emerge.}
+Wen, and Levin and Wen, showed that gauge bosons and fermions can emerge from the
+correlations of a spin system with no gauge field at the outset, through string-net
+condensation~\cite{wen2002,levinwen2005}. OPH shares the view that the gauge field is not
+fundamental. In string-net models the gauge group depends on the chosen model; here it is
+fixed by the cell, and the gauge redundancy is the freedom of each observer to name its own
+frame.
+
+\paragraph{Superselection sectors.}
+Doplicher, Haag and Roberts read charges as superselection sectors of local
+observables~\cite{dhr1971}, and Doplicher and Roberts reconstructed from the sectors a
+compact gauge group acting on a field algebra~\cite{dr1989,dr1990}. In both, the group is
+what observers can distinguish, and that is the reading of this paper too: the group is
+reconstructed from answers and loops, and Proposition~\ref{prop:representation-readout}
+reads the sector of a pattern. The construction of Doplicher and Roberts starts from a net
+of observables on Minkowski space; this paper starts from twelve ports and has no
+spacetime to begin with.
+
+\paragraph{Edge modes.}
+Donnelly and Freidel showed that a region of a gauge theory carries extra boundary
+degrees of freedom, the edge modes, whose labels are the representations that cross
+its boundary~\cite{donnellyfreidel2016}. Proposition~\ref{prop:edge-law} is the
+statistics of these labels on one side of a cut, and it names the two conditions under
+which they weigh as a heat kernel. Proposition~\ref{prop:edge-obstruction} adds a
+gauge-invariant energy on one face of \(S_3\) whose ground state follows neither the
+one-sided nor the two-sided weight.
+
+\paragraph{Grand unification.}
+Georgi and Glashow placed one generation in the \(\bar5\oplus10\) of
+\(\SU(5)\)~\cite{georgiglashow}, Georgi, Quinn and Weinberg found
+\(\sin^2\theta_W=\frac38\) for unified couplings~\cite{georgiquinnweinberg}, and Pati and
+Salam treated lepton number as a fourth colour~\cite{patisalam}. Baez and Huerta showed
+that the exterior algebra of \(\mathbb C^5\) holds one generation and that the Standard
+Model group is the subgroup of \(\SU(5)\) that keeps the split \(\mathbb C^3\oplus\mathbb
+C^2\)~\cite{baezhuerta}. Proposition~\ref{prop:exterior-packet} is their observation on the
+code of the cell, and Proposition~\ref{prop:gauge-group} is their group. The difference is
+that the cell carries no \(\SU(5)\): its ports generate only the block-diagonal part, so
+the patterns of unification come without its forces. Pati and Salam join quarks and
+leptons in one \(\SU(4)\); the cell has three colours and no fourth, and quarks and leptons
+are different patterns of the same five boxes.
+
+\paragraph{Anomalies.}
+The anomaly of Adler and of Bell and Jackiw~\cite{adler1969,belljackiw1969}, its
+cancellation in the Standard Model~\cite{bouchiat1972,grossjackiw1972}, the global
+\(\SU(2)\) anomaly of Witten~\cite{witten82} and the result of Geng and Marshak that the
+anomaly conditions fix the charges of one generation~\cite{gengmarshak} are used as they
+stand in Proposition~\ref{prop:anomaly-sieve} and Theorem~\ref{thm:hypercharge}. This paper
+adds the finite sieve: the candidates are the thirty-two patterns of one cell, and the
+generation is selected among them.
+
+\paragraph{The global form.}
+Hucks related the global structure of the Standard Model group to anomalies and charge
+quantization~\cite{hucks1991}, Tong described its four candidate global forms through line
+operators~\cite{tong2017}, and Aharony, Seiberg and Tachikawa showed in general that the
+lines of a theory fix its global form~\cite{aharony2013}. Section~\ref{sec:gauge-conclusion}
+follows them: the group on the code is one of the four, and what large loops return
+selects it. This paper adds that the group is generated by port pulses and that the
+selecting measurement is a winding that observers can count.
+
+\paragraph{Internal and spacetime symmetry.}
+Coleman and Mandula proved that an interacting relativistic scattering theory cannot mix
+spacetime and internal symmetries in a nontrivial way~\cite{colemanmandula}. The turns of
+the cell act on the code as internal operations, through their double cover
+(Section~\ref{sec:executable-current}), and no central element of \(G\) acts by \(-1\) on
+all five pieces of a generation, which a computer has checked. \tagLean\ This paper
+identifies the turns with no rotation of space.
+
 \section{What is proved, and what remains}
 \label{sec:gauge-conclusion}
 
@@ -990,15 +1940,24 @@ and find a field that carries exactly these directions from cell to cell.
 
 Twelve ports that answer faithfully and reversibly, with no answer off the list, in a
 cell whose turns are its own answers, have the algebra
-\(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\) and no other. The cells of the reciprocal
-seam law are an example. On their code the group is
+\(\su(3)\oplus\su(2)\oplus\mathfrak u(1)\): under these four hypotheses no other
+algebra fits, so the algebra cannot be changed without changing the cell, and half the
+cell carries none. This does not say
+that our world had to have this cell; it says that with this cell nothing else fits. The cells of the
+reciprocal seam law are an example. On their code the group is
 \((\SU(3)\times\SU(2)\times\U(1))/\mathbb Z_6\), and colour-neutral patterns carry whole
-charges. Neighbours need a carry rule with values in this group. Where the rule is
+charges. Among the thirty-two patterns of the code the anomaly conditions select one
+generation and its mirror, the \(\mathbb Z_6\) leaves them alone, and a pointer that every
+observer reads alike tells the pieces apart. The turns that force the algebra also leave a
+mark in the angles: no direction below rank six, and two sixth-order signatures for
+signals that hop. Neighbours need a carry rule with values in this group. Where the rule is
 close to doing nothing, it is a field with twelve independent components, and with the
 supplied step and quiet state it becomes, inside a patch of a fine screen, the free
 gauge field of this algebra in two space dimensions and one time. Observers who send
 states around three overlapping loops, and compare how many come back unchanged, would
-find the numbers \(8\) and \(3\) without ever naming an internal direction.
+find the numbers \(8\) and \(3\) without ever naming an internal direction. The labels
+on a cut weigh as a heat kernel under two named conditions that symmetry alone does
+not supply, and one settled doublet leaves exactly the electric charge unturned.
 
 The remaining link is what large loops return: carry the five-level code itself around
 closed routes of the law of many sizes and compare. This decides two things. The first
@@ -1016,9 +1975,9 @@ always a multiple of \(6\), and for the other three groups it is a multiple of \
 \section*{Where to check each step}
 
 \begin{center}
-\small
+\footnotesize
 \renewcommand{\arraystretch}{1.18}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.31\textwidth}ll>{\raggedright\arraybackslash}p{0.33\textwidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\textwidth}ll>{\raggedright\arraybackslash}p{0.38\textwidth}@{}}
 \toprule
 Step & Where & Kind & Source\\
 \midrule
@@ -1029,16 +1988,43 @@ Four classes of pairs of ports & Lemma~\ref{lem:sorting} & \tagLean &
 \leanref{Screen/A5Commutant}{commutant\_decomposition}\\
 One line of settings kept by all turns & Lemma~\ref{lem:sorting} & \tagLean &
 \leanref{Screen/A5PortModule}{finrank\_fixed}\\
+The centre has dimension at most one & Theorem~\ref{thm:current-algebra} & \tagLean &
+\leanref{Screen/A5PortModule}{centrally\_trivial\_finrank\_le\_one}\\
+The neighbour count gives the opposite ports & Equation~(\ref{eq:antipode}) & \tagLean &
+\leanref{Screen/A5AngularBands}{response\_band\_values}\\
 Twelve is \(3+3+3+3\), eleven is \(3+8\) & Theorem~\ref{thm:current-algebra} & \tagLean &
 \leanref{Screen/A5OPH}{sum\_eq\_twelve}, \leanref{Screen/A5OPH}{sum\_eq\_eleven}\\
+Half a cell carries no answers & Proposition~\ref{prop:half-cell} & \tagProved & in the text\\
 The ports of the law & Proposition~\ref{prop:gauge-realization} & \tagModel &
 \lawref{SPEC.md}{specification of the law}\\
-Twelve directions in the clicks, turns on closed routes & Section~\ref{sec:executable-current} &
-\tagRecorded & \lawref{FOUNDATIONS.md}{finite foundations}, \lawref{foundations.json}{numbers}\\
+Twelve directions in the clicks, weakest \(14.58\) standard errors; turns on closed routes & Section~\ref{sec:executable-current} &
+\tagRecorded & \lawref{FOUNDATIONS.md}{finite foundations}, \lawref{clicks.json}{tallied clicks}, \lawref{foundations.py}{the check}, \lawref{foundations.json}{numbers}\\
 The kernel \(\mathbb Z_6\) & Proposition~\ref{prop:gauge-group} & \tagLean &
 \leanref{Screen/Z6Descent}{kernel\_on\_realized\_weights}\\
+Finite pulse words & Proposition~\ref{prop:native-gate-closure} & \tagProved & in the text\\
 The step is stable & Section~\ref{sec:supplied} & \tagLean &
 screen paper~\cite{ophMicro}, \leanref{Screen/AreaWeightedFaceStep}{step\_stable}\\
+Edge weights and their obstruction & Section~\ref{sec:edge} & \tagProved & in the text\\
+Anomaly freedom picks a generation & Proposition~\ref{prop:anomaly-sieve} & \tagLean &
+\leanref{Screen/ExteriorSelection}{selection\_unique}, \leanref{Screen/ExteriorSelection}{conj\_exchanges\_survivors}, \leanref{Screen/ExteriorSelection}{witten\_automatic}\\
+The \(\mathbb Z_6\) on matter & Proposition~\ref{prop:z6-matter} & \tagLean &
+\leanref{Screen/TraceBalancedKernel}{kernel\_card}, \leanref{Screen/Z6Descent}{fractional\_singlet\_kernel\_is\_trivial}\\
+A reader for the pieces & Proposition~\ref{prop:representation-readout} & \tagLean &
+\leanref{EventAlgebra/ObserverProtocol}{sector\_charges}, \leanref{EventAlgebra/ObserverProtocol}{sector\_pointer\_injective}\\
+The cheapest faithful band & Proposition~\ref{prop:band-selection} & \tagLean &
+\leanref{Screen/A5FamilyBand}{family\_band\_selected}, \leanref{Screen/PortGramRepairBand}{selected\_family\_band\_is\_port\_gram}\\
+The band on one cell of the law & Section~\ref{sec:matter} & \tagModel &
+\lawref{SPEC.md}{specification of the law}\\
+One doublet leaves one charge & Proposition~\ref{prop:one-charge} & \tagLean &
+\leanref{Screen/ElectroweakBreakingComposition}{minimizer\_iff}, \leanref{Screen/ElectroweakBreakingComposition}{stabilizer\_exactly\_one\_line}, \leanref{Screen/ElectroweakBreakingComposition}{broken\_directions\_exact}, \leanref{Screen/ElectroweakBreakingComposition}{goldstone\_exactly\_three\_parameters}\\
+Three couplings to one doublet & Proposition~\ref{prop:yukawa-lines} & \tagProved &
+\leanref{Screen/ElectroweakBreakingComposition}{selected\_sector\_supports\_yukawa\_line}\\
+What the turns allow in the angles & Theorem~\ref{thm:angular} & \tagLean &
+\leanref{Screen/A5AngularMultiplets}{branching\_table}, \leanref{Screen/A5AngularMultiplets}{first\_nonconstant\_invariant\_at\_six}, \leanref{Screen/A5AngularMultiplets}{face\_phase\_multiplicities}\\
+Two hop signatures & Proposition~\ref{prop:hops} & \tagLean &
+\leanref{Screen/A5PrimitivePortPrediction}{invariant\_port\_weights\_are\_equal}, \leanref{Screen/A5PrimitivePortPrediction}{b6\_over\_c4\_squared}, \leanref{Screen/SeamCurrentEdge30Moment}{seamMoment6\_eq}, \leanref{Screen/A5OrbitRaySeparation}{b6\_over\_c4\_squared\_injective}\\
+No central element is \(-1\) on all of matter & Section~\ref{sec:prior} & \tagLean &
+\leanref{Screen/Z6Descent}{no\_universal\_fermion\_minus\_one}\\
 Four groups with this algebra & Section~\ref{sec:gauge-conclusion} & \tagLean &
 \leanref{Screen/Z6Descent}{four\_admissible\_global\_forms}\\
 \bottomrule
@@ -1091,10 +2077,156 @@ J.~Kogut and L.~Susskind,
 \emph{Phys.\ Rev.\ D} \textbf{11} (1975), 395--408.
 \url{https://doi.org/10.1103/PhysRevD.11.395}
 
+\bibitem{polyakov1977}
+A.~M.~Polyakov,
+``Quark confinement and topology of gauge theories,''
+\emph{Nucl.\ Phys.\ B} \textbf{120} (1977), 429--458.
+\url{https://doi.org/10.1016/0550-3213(77)90086-4}
+
+\bibitem{georgiglashow}
+H.~Georgi and S.~L.~Glashow,
+``Unity of all elementary-particle forces,''
+\emph{Phys.\ Rev.\ Lett.} \textbf{32} (1974), 438--441.
+\url{https://doi.org/10.1103/PhysRevLett.32.438}
+
+\bibitem{georgiquinnweinberg}
+H.~Georgi, H.~R.~Quinn and S.~Weinberg,
+``Hierarchy of interactions in unified gauge theories,''
+\emph{Phys.\ Rev.\ Lett.} \textbf{33} (1974), 451--454.
+\url{https://doi.org/10.1103/PhysRevLett.33.451}
+
+\bibitem{patisalam}
+J.~C.~Pati and A.~Salam,
+``Lepton number as the fourth `color',''
+\emph{Phys.\ Rev.\ D} \textbf{10} (1974), 275--289.
+\url{https://doi.org/10.1103/PhysRevD.10.275}
+
+\bibitem{chamseddineconnes1997}
+A.~H.~Chamseddine and A.~Connes,
+``The spectral action principle,''
+\emph{Commun.\ Math.\ Phys.} \textbf{186} (1997), 731--750.
+\url{https://doi.org/10.1007/s002200050126}, arXiv:hep-th/9606001
+
+\bibitem{chamseddineconnes2008}
+A.~H.~Chamseddine and A.~Connes,
+``Why the Standard Model,''
+\emph{J.\ Geom.\ Phys.} \textbf{58} (2008), 38--47.
+\url{https://doi.org/10.1016/j.geomphys.2007.09.011}, arXiv:0706.3688
+
+\bibitem{furey2018}
+C.~Furey,
+``\(SU(3)_C\times SU(2)_L\times U(1)_Y(\times U(1)_X)\) as a symmetry of division algebraic
+ladder operators,''
+\emph{Eur.\ Phys.\ J.\ C} \textbf{78} (2018), 375.
+\url{https://doi.org/10.1140/epjc/s10052-018-5844-7}, arXiv:1806.00612
+
+\bibitem{wen2002}
+X.-G.~Wen,
+``Origin of gauge bosons from strong quantum correlations,''
+\emph{Phys.\ Rev.\ Lett.} \textbf{88} (2002), 011602.
+\url{https://doi.org/10.1103/PhysRevLett.88.011602}, arXiv:hep-th/0109120
+
+\bibitem{levinwen2005}
+M.~Levin and X.-G.~Wen,
+``Colloquium: Photons and electrons as emergent phenomena,''
+\emph{Rev.\ Mod.\ Phys.} \textbf{77} (2005), 871--879.
+\url{https://doi.org/10.1103/RevModPhys.77.871}, arXiv:cond-mat/0407140
+
+\bibitem{dhr1971}
+S.~Doplicher, R.~Haag and J.~E.~Roberts,
+``Local observables and particle statistics I,''
+\emph{Commun.\ Math.\ Phys.} \textbf{23} (1971), 199--230.
+\url{https://doi.org/10.1007/BF01877742}
+
+\bibitem{dr1989}
+S.~Doplicher and J.~E.~Roberts,
+``A new duality theory for compact groups,''
+\emph{Invent.\ Math.} \textbf{98} (1989), 157--218.
+\url{https://doi.org/10.1007/BF01388849}
+
+\bibitem{dr1990}
+S.~Doplicher and J.~E.~Roberts,
+``Why there is a field algebra with a compact gauge group describing the superselection
+structure in particle physics,''
+\emph{Commun.\ Math.\ Phys.} \textbf{131} (1990), 51--107.
+\url{https://doi.org/10.1007/BF02097680}
+
+\bibitem{adler1969}
+S.~L.~Adler,
+``Axial-vector vertex in spinor electrodynamics,''
+\emph{Phys.\ Rev.} \textbf{177} (1969), 2426.
+\url{https://doi.org/10.1103/PhysRev.177.2426}
+
+\bibitem{belljackiw1969}
+J.~S.~Bell and R.~Jackiw,
+``A PCAC puzzle: \(\pi^0\to\gamma\gamma\) in the \(\sigma\)-model,''
+\emph{Nuovo Cimento A} \textbf{60} (1969), 47--61.
+\url{https://doi.org/10.1007/BF02823296}
+
+\bibitem{bouchiat1972}
+C.~Bouchiat, J.~Iliopoulos and P.~Meyer,
+``An anomaly-free version of Weinberg's model,''
+\emph{Phys.\ Lett.\ B} \textbf{38} (1972), 519--523.
+\url{https://doi.org/10.1016/0370-2693(72)90532-1}
+
+\bibitem{grossjackiw1972}
+D.~J.~Gross and R.~Jackiw,
+``Effect of anomalies on quasi-renormalizable theories,''
+\emph{Phys.\ Rev.\ D} \textbf{6} (1972), 477--493.
+\url{https://doi.org/10.1103/PhysRevD.6.477}
+
+\bibitem{witten82}
+E.~Witten,
+``An SU(2) anomaly,''
+\emph{Phys.\ Lett.\ B} \textbf{117} (1982), 324--328.
+\url{https://doi.org/10.1016/0370-2693(82)90728-6}
+
+\bibitem{gengmarshak}
+C.~Q.~Geng and R.~E.~Marshak,
+``Uniqueness of quark and lepton representations in the standard model from the anomalies
+viewpoint,''
+\emph{Phys.\ Rev.\ D} \textbf{39} (1989), 693--696.
+\url{https://doi.org/10.1103/PhysRevD.39.693}
+
+\bibitem{kobayashimaskawa}
+M.~Kobayashi and T.~Maskawa,
+``CP-violation in the renormalizable theory of weak interaction,''
+\emph{Prog.\ Theor.\ Phys.} \textbf{49} (1973), 652--657.
+\url{https://doi.org/10.1143/PTP.49.652}
+
+\bibitem{hucks1991}
+J.~Hucks,
+``Global structure of the standard model, anomalies, and charge quantization,''
+\emph{Phys.\ Rev.\ D} \textbf{43} (1991), 2709--2717.
+\url{https://doi.org/10.1103/PhysRevD.43.2709}
+
+\bibitem{aharony2013}
+O.~Aharony, N.~Seiberg and Y.~Tachikawa,
+``Reading between the lines of four-dimensional gauge theories,''
+\emph{J.\ High Energy Phys.} \textbf{2013} (2013), 115.
+\url{https://doi.org/10.1007/JHEP08(2013)115}, arXiv:1305.0318
+
+\bibitem{colemanmandula}
+S.~Coleman and J.~Mandula,
+``All possible symmetries of the \(S\) matrix,''
+\emph{Phys.\ Rev.} \textbf{159} (1967), 1251--1256.
+\url{https://doi.org/10.1103/PhysRev.159.1251}
+
 \bibitem{streaterwightman}
 R.~F.~Streater and A.~S.~Wightman,
 \emph{PCT, Spin and Statistics, and All That},
 Benjamin, 1964.
+
+\bibitem{donnellyfreidel2016}
+W.~Donnelly and L.~Freidel,
+``Local subsystems in gauge theory and gravity,''
+\emph{J.\ High Energy Phys.} \textbf{2016} (2016), 102.
+\url{https://doi.org/10.1007/JHEP09(2016)102}, arXiv:1601.04744
+
+\bibitem{ophAlpha}
+B.~M\"uller, A.~Osika, and D.~A.~Friedman,
+\emph{The Fine-Structure Constant as an OPH Pixel Fixed Point}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/extra/fine_structure_constant_derivation.pdf}
 
 \bibitem{ophConsensus}
 B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko, and J.~Hill,
@@ -1119,6 +2251,16 @@ B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, M.~A.~Visser, D.~Matscheko
 \emph{Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency},
 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf}
+
+\bibitem{ophParticles}
+B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, and D.~A.~Friedman,
+\emph{Particles from Observer Consistency: The Excitations of the Reciprocal Seam Law},
+2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_the_particle_zoo_from_observer_consistency.pdf}
+
+\bibitem{rslaw}
+Pragma Research, \emph{The reciprocal seam law: specification, runs and observer tests}, 2026,
+\lawref{SPEC.md}{published with the law}.
 
 \bibitem{ophrepo}
 Pragma Research,

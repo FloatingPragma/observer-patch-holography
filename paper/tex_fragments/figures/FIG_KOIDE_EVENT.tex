@@ -1,0 +1,27 @@
+% Six states: three cyclic modes times two orientations. The accepted event is shaded.
+% (a) the asymmetric event of the tracial theorem, (b) the event that treats the two blocks alike.
+\begin{tikzpicture}[x=1.05cm, y=0.78cm]
+  \foreach \px/\lab/\turnboth in {0/{(a) two even, two turning}/0, 6.4/{(b) two even, four turning}/1} {
+    \begin{scope}[shift={(\px,0)}]
+      % column heads
+      \node[font=\scriptsize, text=ophgrey] at (1.5,3.55) {$+$};
+      \node[font=\scriptsize, text=ophgrey] at (2.5,3.55) {$-$};
+      \node[font=\scriptsize, text=ophgrey, align=flush center] at (2,4.15) {orientation};
+      % row labels
+      \node[font=\scriptsize, anchor=east] at (0.9,2.5) {even mode $f_0$};
+      \node[font=\scriptsize, anchor=east] at (0.9,1.5) {turning mode $f_1$};
+      \node[font=\scriptsize, anchor=east] at (0.9,0.5) {turning mode $f_2$};
+      % accepted cells
+      \fill[ophchecked!35] (1,2) rectangle (3,3);
+      \fill[ophdeclared!40] (1,0) rectangle (2,2);
+      \ifnum\turnboth=1 \fill[ophdeclared!40] (2,0) rectangle (3,2); \fi
+      \foreach \gx in {1,2,3} \draw[ophgrey, line width=0.5pt] (\gx,0) -- (\gx,3);
+      \foreach \gy in {0,1,2,3} \draw[ophgrey, line width=0.5pt] (1,\gy) -- (3,\gy);
+      \draw[ophgrey, line width=0.9pt] (1,2) -- (3,2);
+      \node[font=\scriptsize, anchor=west, text=ophchecked] at (3.15,2.5) {$p_0=\ifnum\turnboth=1 \tfrac13\else\tfrac12\fi$};
+      \node[font=\scriptsize, anchor=west, text=ophdeclared] at (3.15,1.0) {$p_c=\ifnum\turnboth=1 \tfrac23\else\tfrac12\fi$};
+      \node[font=\footnotesize, anchor=north] at (2,-0.25) {\lab};
+      \node[font=\footnotesize, anchor=north] at (2,-0.85) {$Q=\ifnum\turnboth=1 1\else\tfrac23\fi$};
+    \end{scope}
+  }
+\end{tikzpicture}

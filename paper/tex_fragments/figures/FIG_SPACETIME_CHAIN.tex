@@ -1,37 +1,37 @@
-% The argument of the spacetime paper on one page, in two steps.
+% The argument of the spacetime paper on one page, in three parts.
 \begin{tikzpicture}[x=1cm,y=1cm,
-  chain/.style={oph box=#1,text width=12.3cm,align=left,inner sep=4.5pt,minimum height=1.22cm},
+  chain/.style={oph box=#1,text width=12.3cm,align=left,inner sep=4.5pt,minimum height=1.05cm},
   num/.style={circle,draw=#1,fill=#1,text=white,font=\sffamily\bfseries\small,inner sep=0pt,minimum size=5.4mm}]
 \newcommand{\chainbox}[6]{% name, previous, colour, number, title, body
   \node[chain=#3,anchor=north west] (#1) at (#2) {\textbf{#5}\enspace #6};
   \node[num=#3] at ([xshift=-5.2mm]#1.west) {#4};}
 \node[anchor=west,font=\sffamily\bfseries,text=ophnative] (one) at (-0.15,0.4)
-  {Step one: a patch is a history, and it reads as a field};
-\chainbox{a}{0,0}{ophnative}{1}{The patch.}{News travels one contact per round, so an observer's journal is a ball of contacts
-  on the two-dimensional screen. \tagLean}
-\chainbox{b}{[yshift=-3.4mm]a.south west}{ophnative}{2}{A field on it.}{On a fine screen the readings of a patch are those of a quantum field
-  in two directions of space and one of time. \tagProved\ The wave step and its quiet state are put in by hand. \tagSupplied}
-\node[anchor=north west,font=\sffamily\bfseries,text=ophchecked] (two) at ([xshift=-1.5mm,yshift=-3mm]b.south west)
-  {Step two: the patches hold a shared world};
-\chainbox{c}{[xshift=1.5mm,yshift=-1mm]two.south west}{ophchecked}{3}{A third direction.}{Two readings on the patch are enough to move inward. Together they hold the
-  field of a whole ball. \tagProved}
-\chainbox{d}{[yshift=-3.4mm]c.south west}{ophchecked}{4}{A ruler and a clock.}{Records that are easy to tell apart are far apart, and paired records tick.
-  Read as length and time \tagSupplied\ they make the ball a static patch of de Sitter space. \tagProved\ \tagPrepared}
-\chainbox{e}{[yshift=-3.4mm]d.south west}{ophchecked}{5}{One order.}{Who read whose record is one order for all observers, and it needs three
-  directions of space. \tagRecorded\ \tagProved}
-\chainbox{f}{[yshift=-3.4mm]e.south west}{ophchecked}{6}{One spacetime.}{The order, and one clock through every event, leave exactly one metric in four
-  dimensions. \tagProved}
-\chainbox{g}{[yshift=-3.4mm]f.south west}{ophdeclared}{7}{The boundary is full.}{What is inside fits on the boundary: what the ball records and what
-  its boundary leaves open draw on one fixed stock. \tagProved\ \tagPrepared}
-\chainbox{h}{[yshift=-3.4mm]g.south west}{ophdeclared}{8}{Less boundary.}{When the boundary is full, more entropy inside means less boundary around the
-  same volume. \tagLean\ \tagPrepared}
-\chainbox{i}{[yshift=-3.4mm]h.south west}{ophdeclared}{9}{Gravity.}{Less boundary around the same volume is curvature. Read in ten states of motion, it is
-  Einstein's equation with \(G_N=1/(4\eta)\), errors included. \tagProved}
-\chainbox{j}{[yshift=-3.4mm]i.south west}{ophdeclared}{10}{Around a source.}{Balls of every size miss area, and clocks, echoes, light and released bodies
-  show the attraction. \tagProved\ \tagPrepared}
-\foreach \u/\v in {a/b,c/d,d/e,e/f,f/g,g/h,h/i,i/j} \draw[oph arrow] (\u.south) -- (\v.north);
-\node[draw=ophfail,densely dashed,line width=0.6pt,rounded corners=2pt,text width=12.3cm,align=left,inner sep=4.5pt,
-  font=\footnotesize,anchor=north west] (k) at ([yshift=-3.4mm]j.south west)
-  {\textbf{One link remains.}\enspace Steps 7 to 10 are read with the agreed ruler and clock, and angles alone cannot replace
-  them. An area survey and an independent clock have to read the same events as the counter of the source. \tagOpen};
+  {Part one: the causal set that all observers share};
+\chainbox{a}{0,0}{ophnative}{1}{Journals are balls.}{News travels one contact per round, so an observer's journal is a ball of contacts
+  on the two-dimensional screen. \tagLean\ \tagRecorded}
+\chainbox{b}{[yshift=-3.4mm]a.south west}{ophnative}{2}{One order.}{Who read whose record is one order for all observers. A map of it
+  needs three directions of space, and an earlier diamond is a contained one. \tagRecorded\ \tagProved}
+\chainbox{c}{[yshift=-3.4mm]b.south west}{ophnative}{3}{Counting.}{Event counts measure four-volume and their fourth roots measure duration. One
+  speed of light and the Lorentz group follow, and order with one clock leaves one metric. \tagProved\ \tagLean}
+\node[anchor=north west,font=\sffamily\bfseries,text=ophchecked] (two) at ([xshift=-1.5mm,yshift=-3mm]c.south west)
+  {Part two: the ball that each observer reconstructs};
+\chainbox{d}{[xshift=1.5mm,yshift=-1mm]two.south west}{ophchecked}{4}{The patch is a field.}{The patch is a history, and its readings are those of a
+  quantum field in two directions of space and one of time. \tagProved\ The wave step is declared. \tagSupplied}
+\chainbox{e}{[yshift=-3.4mm]d.south west}{ophchecked}{5}{A third direction.}{Two readings on the patch hold the field of a whole ball, with the observer at
+  its centre. \tagProved\ \tagLean}
+\chainbox{f}{[yshift=-3.4mm]e.south west}{ophchecked}{6}{A ruler and a clock.}{Records that are easy to tell apart are far apart, and paired records tick.
+  Read as length and time, they make a static patch of de Sitter space. \tagProved\ \tagPrepared}
+\node[anchor=north west,font=\sffamily\bfseries,text=ophdeclared] (three) at ([xshift=-1.5mm,yshift=-3mm]f.south west)
+  {Part three: gravity keeps the balls consistent};
+\chainbox{g}{[xshift=1.5mm,yshift=-1mm]three.south west}{ophdeclared}{7}{The boundary is full.}{What the ball records and what its boundary leaves open
+  draw on one fixed stock, and the law prepares its records where the stock is full. \tagLean\ \tagPrepared}
+\chainbox{h}{[yshift=-3.4mm]g.south west}{ophdeclared}{8}{Less boundary.}{More entropy inside means less boundary around the same volume: the ball
+  contracts. \tagLean\ \tagPrepared}
+\chainbox{i}{[yshift=-3.4mm]h.south west}{ophdeclared}{9}{Ten balls.}{Read in ten states of motion, less boundary is Einstein's equation with
+  \(G_N=1/(4\eta)\), errors included. \tagProved\ \tagLean}
+\chainbox{j}{[yshift=-3.4mm]i.south west}{ophdeclared}{10}{At every centre.}{In the common reconstruction the Einstein tensor equals the source
+  exactly at each observer's centre, which discharges the premises of step 9. \tagProved\ \tagPrepared}
+\chainbox{k}{[yshift=-3.4mm]j.south west}{ophdeclared}{11}{Around a source.}{Balls of every size miss area, and clocks, echoes, light and released
+  bodies show the attraction. \tagProved\ \tagPrepared}
+\foreach \u/\v in {a/b,b/c,d/e,e/f,g/h,h/i,i/j,j/k} \draw[oph arrow] (\u.south) -- (\v.north);
 \end{tikzpicture}

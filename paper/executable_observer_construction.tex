@@ -39,7 +39,7 @@ Jinwook Kim\textsuperscript{2}\\
 Daniel Ari Friedman\textsuperscript{3,4}\qquad Brieuc de La Fournière}
 \date{\OPHPaperReleaseDate}
 \setlength{\emergencystretch}{3em}
-\setlength{\belowcaptionskip}{4pt}
+\setlength{\belowcaptionskip}{6pt}
 \input{tex_fragments/figures/FIGURE_STYLE.tex}
 \input{tex_fragments/LEAN_STYLE.tex}
 \begin{document}
@@ -61,16 +61,18 @@ Daniel Ari Friedman\textsuperscript{3,4}\qquad Brieuc de La Fournière}
 We run the native observers of Observer Patch Holography as a program. Each is
 one cell of a sphere, an echosahedron: an icosahedral cell with twelve ports. It
 does not think. It executes one fixed rule, the reciprocal seam law: compare a
-small number with a neighbour, even the two out, and write down what was learned.
-We state the law in full and follow one run by hand on a sphere of eighty cells.
-Then we read the archive of \(292\) million cells around one observer on a
-sphere of the size we assign to our Universe. Seven observers there recover all their
-journals from comparisons on the surface. Each can keep one count and three
-coordinates. At every count the coordinates lie in a ball around the observer,
-the balls are nested, and one fixed shift turns one observer's view into
-another's, exactly, in more than a billion comparisons. Simulated continuations
-show what such records say about clocks, charges and entropy. Turning the
-coordinates into measured distances takes one further comparison.
+small number with a neighbour, even the two out, and write down what happened.
+We state the law in full, follow one run by hand and replay four complete
+spheres. On a cut of \(292\) million cells of the sphere we assign to our Universe,
+seven observers' journals follow entry by entry from comparisons on the surface
+alone, and each grows like the history of a surface.
+Once the seven compare their counts, each can describe every cell that all have
+read by one count and three coordinates. These lie in nested balls around the
+observer, and one fixed shift turns one view into another in over a billion
+comparisons. Simulated continuations show what such records say about clocks,
+charges and entropy. Measured distances take one further comparison. The
+program is the proof object: every number in the paper can be rerun from the
+public code and archive.
 \end{abstract}
 
 \section{The argument in one page}
@@ -92,6 +94,45 @@ world, and both come out of a machine of very simple observers, layer~1. This
 paper describes that machine completely and supplies the records on which the
 first two parts rest.
 
+\paragraph{A proof by simulation.} The object of this paper is a program. It
+runs the law on complete spheres of \(80\) to \(20{,}971{,}520\) cells and on a
+cut of \(292\) million cells of the level-\(202\) sphere, and it keeps every
+record the cells write. Premises that have a running model cannot contradict
+one another, and the run is such a model for every premise it executes. Each
+claim below is of one of two kinds. Either it is a theorem, proved here or in a
+cited paper and checked in Lean where it is so marked, or it is a number read
+from the records. Every number comes with the run it was read from, a receipt
+with its SHA-256 digest (the Secure Hash Algorithm fingerprint of its bytes),
+or a command: Table~\ref{tab:check} and the data
+statement at the end list them. One command replays the four complete spheres
+from their opening loads, and another checks the counts of every archived run,
+the level-\(202\) cut included, against the run manifests. A reader who doubts
+a number can produce it again.
+
+\paragraph{What becomes natural.} Four puzzles come from one assumption: that
+space and time exist first as a background container, with one state of the
+world in it whether or not anyone records it. That is the natural view from
+where we stand, and general relativity and quantum field theory stay right as
+the descriptions observers make. But with the container given first, observers
+and facts are late additions that need an explanation, a speed limit is an extra
+law laid on the stage, three directions are a property of the box, and an
+objective fact must be a copy of a state nobody reads. Here the records of
+observers come first, and spacetime is reconstructed from them, so the puzzles
+do not arise. \emph{Where do observers and facts come from?} In this machine
+there is nothing else: a record needs a writer, and a fact needs records that
+agree (Section~\ref{sec:carrier}; this is the starting hypothesis and a
+definition, and no theorem). \emph{Why can nothing outrun a signal?} News passes
+one contact per round, so after \(r\) rounds a journal holds exactly the cells
+within \(r\) contacts, and the edge of that ball is a light cone
+(Section~\ref{sec:journal}). \emph{What makes a fact objective?} A fact is a
+record on which all who can compare it agree, and the seven journals of the
+archive can be read back from the surface by anyone, entry for entry
+(Section~\ref{sec:surface}). \emph{Why three directions of space?} One
+observer's journal grows like a surface. When observers compare, each entry
+needs three numbers besides the observer's own count, and no fewer will do
+(Theorems~\ref{thm:insideout} and~\ref{thm:four},
+Section~\ref{sec:three}).
+
 \begin{figure}[!ht]
 \centering
 \resizebox{0.86\textwidth}{!}{\input{tex_fragments/figures/FIG_PATCH_TO_BALL.tex}}
@@ -106,7 +147,8 @@ in nested balls around the observer (Theorem~\ref{thm:insideout}).}
 \item \textbf{The machine.} One cell, one observer, one rule: compare, even out,
 write, pass on the news (Section~\ref{sec:law}). \tagModel
 \item \textbf{One run by hand.} All of it on eighty cells
-(Section~\ref{sec:worked}). \tagRecorded
+(Section~\ref{sec:worked}), and four complete spheres replayed byte for byte
+(Section~\ref{sec:spheres}). \tagRecorded
 \item \textbf{One history for every order of work.} The finished stocks and
 journals do not depend on the order in which contacts are served, and the journal
 after \(k\) rounds is the ball of \(k\) contacts \cite{ophConsensus}. \tagLean
@@ -116,7 +158,9 @@ of the level-\(202\) sphere, with seven named receivers
 \item \textbf{Histories from the surface.} The contacts of the cut fix every
 journal entry inside a computable radius (Proposition~\ref{prop:prefix}),
 \tagLean\ and all \(1{,}594{,}628{,}602\) entries of the seven journals come out
-right. \tagRecorded
+right. \tagRecorded\ Each journal counts like the history of a surface, and the
+coins it leaves out stay fair (Section~\ref{sec:surface-counts},
+Proposition~\ref{prop:coins}). \tagLean
 \item \textbf{One count, three coordinates.} If a count is the largest of four
 coordinate differences, then the count and three differences fix the place, the
 places at count \(t\) form a ball around the observer, and a change of observer is
@@ -139,7 +183,9 @@ either. A cell meets each neighbour once. It compares piles, evens them out as
 far as whole units allow, and tosses a coin when one unit is left over. What went
 through the door is marked on the door. After that it only copies news. Every
 statement in this paper about space, clocks or charge is a statement about what
-such notebooks contain.
+such notebooks contain. Machines of this kind go back to Zuse's computing space and
+Fredkin's reversible automata; here the fair coin is part of the rule, which
+'t~Hooft's deterministic automata leave out.
 \end{intuition}
 
 This section states the law in full. Figure~\ref{fig:law} shows its three acts.
@@ -166,12 +212,30 @@ no goal and no experience. Native observers are layer~1 of the theory. Observers
 like us are layer~2, patches of very many cells that act as one inside the world
 that layer~1 computes.
 
+\begin{intuition}
+Why is there anything, and why does it hold observers? The question feels hard
+because we picture a world that exists first, as a stage, with observers added
+later as an audience. Drop the stage. Call a fact a record on which the
+observers who can compare it agree. A world with no observers then has no
+records, so nothing in it is a fact. The basic equation of OPH, \(T(U)=U\), asks
+for a universe that explains itself, and such a universe has to contain the
+observers who read its rules from their records. Picture a ledger kept by its
+own clerks: it holds exactly what they write and check. In this machine every
+part is such a clerk, and there is nothing else. This is the starting
+hypothesis together with a definition of a fact, and no theorem of this paper
+proves it. What the paper shows is that a world made only of such observers
+runs without contradiction, and that its observers recover one shared view.
+Wheeler's ``it from bit'' put the registered answer of an observer at the root
+of physics \cite{Wheeler1990}, and Markus M\"uller derives physics from the
+states of observers by another route \cite{Mueller2020}.
+\end{intuition}
+
 The \emph{screen} of level \(L\) is an icosahedron whose twenty faces are
 subdivided \(L\) times into four. It has \(20\cdot4^L\) triangular cells. Three
 ports of every cell, its \emph{gateways}, numbered \(0,1,2\), each meet a port of
 one of the three cells next to it. Six cells meet at almost every corner and five
-at exactly twelve corners \cite{ophMicro}. The screen of our Universe has level
-\(202\), about \(8.3\cdot10^{122}\) cells. The screen is where records are stored.
+at exactly twelve corners \cite{ophMicro}. On the hypothesis that our Universe is the sphere of level
+\(202\), its screen has about \(8.3\cdot10^{122}\) cells. The screen is where records are stored.
 No cell has a place in space.
 
 \subsection{Loads, labels and charges}
@@ -191,13 +255,14 @@ carries one of five internal levels, so there are seven labels:
 \end{equation}
 Labels \(1,2,3\) form the colour triplet, \(4\) is the upper and \(5\) the lower
 weak level. In the sharp runs of the archive each single starts in one of the five
-levels at random.
+levels with equal chance. So all seven labels are equally likely at the start: the
+screen begins uniformly random, which is to say with nothing put into it.
 
 \subsection{Contacts and their order}
 \label{sec:contacts}
 
-At each of its gateways a cell enrolls with probability \(\frac{15}{16}\). Two
-neighbours form a \emph{contact} if both enroll; otherwise the gateway stays shut
+At each of its gateways a cell enrols with probability \(\frac{15}{16}\). Two
+neighbours form a \emph{contact} if both enrol; otherwise the gateway stays shut
 and measures nothing. Before any comparison every cell seals a random ballot
 word. The contact whose larger ballot is larger goes first, and among contacts
 with the same larger ballot the one whose other ballot is larger. Contacts that
@@ -233,19 +298,58 @@ each of \(c=0\) and \(c=1\). & \((c,d)\)\\
 
 Read sharply, a tie is a fair coin: the larger load goes left or right with
 probability \(\frac12\), whoever brought it. A strict repair gives each of its two
-orders with probability \(\frac12\). On the loads this is the only rule that acts
-locally, conserves the total, evens out fairly and records what happened; the
-proof is in the screen paper \cite{ophMicro}. Read from the other end, a contact
-shows the two loads swapped, \(d\) with the opposite sign and the bit \(c\) of a
-tie exchanged. Different inputs lead to orthogonal outputs, so the table defines a
-reversible operation on stocks, seam and reports together. The reports keep every
-superposition of internal levels of a single alive.
+orders with probability \(\frac12\). The screen paper proves that four plain
+requirements fix this action on the loads: the repair uses only the two loads,
+keeps their total, evens them out with a chance that depends on nothing but the
+total, and writes down what came in and what went out. Each of the four is
+needed \cite{ophMicro}. So the rule for the loads cannot be changed alone; any
+change breaks one of the four.
 
-An equal contact and a tie leave the sum of squared loads as it is, and a strict
-repair lowers it by two. One pass does not have to finish the work. From loads
-\((0,1,2)\), serving the left contact and then the right one leaves
-\((0,2,1)\) with probability \(\frac14\). The left contact, whose turn is over,
-then shows a double beside an empty cell.
+Read from the other end, a contact shows the two loads swapped, \(d\) and \(E\)
+with the opposite sign, the coin of a tie complemented and that of a strict
+repair kept. Each input has an output of norm one, and different inputs have
+orthogonal outputs, because the reports tell the loads and the outgoing labels
+with the field tell the incoming field. So the table defines a reversible
+operation on stocks, seam and reports together. A program checks this on all
+\(49\) ordered pairs of labels, at every field from \(-6\) to \(6\) and in both
+orientations. \tagModel\ The reports name loads and no internal level, so a
+superposition of the levels of a single survives them.
+
+\begin{intuition}
+Two neighbours with two units between them can hold one each, or two and none.
+The sum of the squares is two in the first case and four in the second, smaller
+for the even split. A repair moves every pair to the most even split there is,
+so this sum never grows, and it falls only when a full cell meets an empty one.
+An odd unit left over goes either way with even odds, whoever brought it, so the
+repair evens out and takes no side.
+\end{intuition}
+
+\begin{proposition}[Local balancing]
+\label{prop:balance}
+Let the left end leave a contact with load \(z\). Then
+\begin{equation}
+z^2+(s-z)^2=\tfrac12s^2+2\bigl(z-\tfrac s2\bigr)^2 ,
+\label{eq:cost}
+\end{equation}
+which is least at the whole numbers nearest \(\frac s2\). The repair always ends
+there, and for odd \(s\) at each of the two with probability \(\frac12\), whatever
+\(d\), \(E\) and the internal labels are. It lowers the sum of squared loads by
+\(\frac12\bigl(d^2-(s\bmod2)^2\bigr)\): by nothing at an equal contact or a tie,
+and by two at a strict repair. \tagLean
+\end{proposition}
+
+\begin{proof}
+Expand the square. An equal contact and a strict repair end at \(z=\frac s2\), a
+tie at \(z=\frac{s\pm1}2\), each with amplitude \(1/\sqrt2\). Before the contact
+the cost is \(\frac12(s^2+d^2)\), after it \(\frac12(s^2+(s\bmod2)^2)\).
+\end{proof}
+
+One pass does not have to finish the work. From loads \((0,1,2)\), serving the
+left contact and then the right one leaves \((0,2,1)\) with probability
+\(\frac14\). The left contact, whose turn is over, then shows a double beside an
+empty cell. The order of service therefore matters: on three cells in a row,
+reversing it changes the distribution of the final loads for \(216\) of the
+\(343\) labellings. \tagModel
 
 \subsection{What the seam records}
 \label{sec:electric}
@@ -260,13 +364,35 @@ E'=E+q(u)-q(a)=E+q(b)-q(v) .
 The reading changes by the charge that the left end gains. So at every cell the
 sum of the outward readings minus the charge of the cell never changes, and the
 readings around any region tell the charge it has gained: Gauss's law
-\cite{ophMicro}. The electric term of a seam is \(E^2/18\). Some ties raise it; at
-zero reading \(16\) of the \(20\) ordered ties do so on average, by at most
-\(\frac49\). The law serves them all the same and takes the difference from an
-outside supply.
+\cite{ophMicro}. The readings start from zero, so they tell changes; an absolute
+reading of an enclosed charge needs in addition a field that was balanced at the
+start, or a measured subtraction.
+
+The electric term of a seam is \(E^2/18\). A tie with \(j=q(b)-q(a)\) exchanges
+with probability \(\frac12\) and then moves \(E\) to \(E+j\), so it changes the
+term by \(j(2E+j)/36\) on average. At zero reading \(16\) of the \(20\) ordered
+ties raise it, by at most \(\frac49\). A rule that refused to pay would veto the
+exchange of a triplet single beside an empty cell and lose the fair coin. The law
+serves every tie and takes the difference from an outside supply that adds no
+record of the labels.
 
 \subsection{The journal}
 \label{sec:journal}
+
+\begin{intuition}
+Why can nothing outrun light? In the usual picture signals fly through a given
+space, and a speed limit is one more law laid on top. Here there is no space for
+anything to fly through. News moves only when two neighbours compare notebooks,
+one contact per round. A rumour passed from hand to hand has reached, after
+\(r\) handshakes, at most the people \(r\) handshakes away. So after \(r\) rounds
+a cell's journal holds exactly the cells within \(r\) contacts: a ball that grows
+by one contact per round. Nothing outside the ball has left a trace in the
+journal. The edge of the ball is the light cone, and one contact per round is
+the only speed there is. Whoever goes first at each door, the notebooks end the
+same. Wolfram's models call this independence of the order of updates causal
+invariance \cite{Wolfram2020,GorardRel2020}; for this law the consensus paper
+proves it.
+\end{intuition}
 
 Every cell keeps a \emph{journal} of first readings. Version \(0\) holds one entry,
 the cell's own load at its first comparison. (A cell whose three gateways are all
@@ -277,10 +403,24 @@ the neighbour that supplied it. A neighbour that has finished returns its last
 version. The journal is sealed by the first round that adds nothing.
 
 The entries are the loads before the pass and are the same for all outcomes of
-its coins. The consensus paper proves that the finished journals do not depend on
-the order of work, that every order of service that respects the ballots leaves
-the same stocks and the same seam records, and that version \(r\) holds exactly
-the cells within \(r\) contacts \cite{ophConsensus}. The number of rounds is the
+its coins. The consensus paper proves the shape of a journal exactly
+\cite{ophConsensus}. By its theorem ``A journal is a ball'', version \(r\) of a
+cell has an entry for cell \(o\) if and only if \(o\) lies within \(r\)
+contacts; the entry is the true first reading of \(o\), it arrives at the
+version equal to the contact distance, and the first neighbour on a shortest
+route supplies it. The same paper proves that nothing beyond the ball of
+\(r\) contacts can change what a cell holds after \(r\) rounds, that the
+finished journals do not depend on the order of work, and that every order of
+service that respects the ballots leaves the same stocks and the same seam
+records. \tagLean\ The records show the cone. On the level-\(1\) sphere
+observer~0 gains \(1\), \(3\), \(4\), \(5\), \dots\ readings per version, and a
+cell that touches one of its neighbours across a shut door arrives only in
+version \(8\) (Section~\ref{sec:worked}). On
+the level-\(202\) cut every one of the \(1{,}594{,}628{,}602\) journal entries
+of seven observers arrives at the version equal to its contact distance
+(Proposition~\ref{prop:prefix}). \tagRecorded\ The ball lives on the screen and
+is measured in contacts. Observers later read it as their past light cone,
+when they reconstruct space (Section~\ref{sec:insideout}). The number of rounds is the
 cell's own count. It is the only clock a native observer has, and it starts at
 zero with the cell's own first reading. Equal counts at two cells are not a common
 time.
@@ -296,41 +436,175 @@ Its results are no archived readings, and we mark them \tagPrepared.
 
 Two instruments belong to the law. Neither changes a stock or a journal of the pass.
 
-\emph{Port tests.} After the pass some cells are booked for a test on a copy. The
-screen falls into families of four cells, the quarters of one triangle of the
-next coarser screen. The middle cell of a family proposes one fixed cell of the
-other three, and each of these proposes the middle cell. Of the proposals whose
-contact is served, the one with the largest ballot is booked. The booking stands
-if the proposing cell holds a single that has never moved, or is one end of a
-strict pair that stands where it was made, and if the receiving cell holds no
-other pair's stock. On the copy the stock goes to the receiving cell, some of the
-twelve ports are pulsed in a listed order, the stock comes back through the same
-gateway, and a detector clicks or does not. Every refusal is kept with its reason.
+\paragraph{Port tests.} After the pass a cell can lend its stock to one neighbour
+for a test on a copy. The screen falls into families of four cells, the quarters
+of one triangle of the next coarser screen, and a family books at most one test.
+The middle cell points to one fixed cell of the other three, and each of these
+points to the middle cell. Of the proposals whose contact is served, the one with
+the largest ballot is booked, and a booking that fails is not passed on. A single
+may be lent only if it has never moved, even if it has come back; a strict pair
+only if both halves stand where they were made, and then its end with the smaller
+address lends. The receiving cell must hold no stock formed by another pair, and
+both of its mouths must admit the lender's chart. Every refusal is kept with its
+reason.
 
-\emph{The release.} Cells holding singles and empty cells can be left to trade
-without any record. Take a finite tree of contacts with a fixed outside, and in it
-some contacts of which no two share a cell. One release step changes the joint
-state by \(\exp(-iK)\) with
+The two oriented frames of the cell give each port \(p\) a projector \(P_p\) of
+rank one on the triplet and one, \(Q_p\), on the doublet. A pulse at \(p\) turns a
+stock by \(\exp(i\theta H_p)\) with \(H_p=P_p-Q_p\) and the contact angle
+\(\theta=\frac\pi6\). On the copy the stock crosses the gateway whole, and the
+lender keeps a reference. The receiver turns it into its own chart by a listed
+word of chart turns, each of \(+\frac{2\pi}5\) at one port and
+\(-\frac{2\pi}5\) at the opposite one, \(120\) words in all. It then applies one
+of \(157\) trials: nothing, a pulse of either sign at one of the twelve ports, or
+two positive pulses at an ordered pair of different ports. The stock returns, and
+one of \(24\) analysers \(B\), the traceless Hermitian coordinates of the five
+levels, compares it with the reference. For a total turn \(U\) the analyser says
+yes with probability
 \begin{equation}
-K=\frac\pi4\sum(1-S)+\frac1{108}\sum E^2 ,
+\tfrac12+\tfrac1{25}\operatorname{Im}\bigl[\,\overline{\operatorname{tr}U}\,
+\operatorname{tr}(BU)\bigr] .
+\label{eq:click}
+\end{equation}
+The archived detector leaves the seam unread, which sets the two analysers
+between labels \(4\) and \(5\) to \(\frac12\).
+
+The test sees the internal levels, which the pass never reports. A prepared single
+beside an empty cell reaches the receiver on half of the copies, at each of its
+five levels. With a reference that compensates the held phases, all
+\(904{,}320\) probabilities of the signed detector are half those of a full
+transfer. The joint answers of two arms have rank \(12\); copying the internal
+label first lowers the rank to \(6\). \tagModel
+
+The service carries a clock of its own: the two slow modes of the cell at port
+zero, whose gap \((5-\sqrt5)/2\) is that of half the Laplacian of the twelve
+ports on their band of three slow directions. \tagLean\ Its hand advances by the
+contact angle of every swap, chart turn and pulse. Waiting advances nothing.
+
+\paragraph{The release.} Cells holding singles and empty cells can be left to
+trade without any record. Take a finite tree of contacts with a fixed outside.
+On a contact the exchange
+\(S\lvert a,b,E\rangle=\lvert b,a,E+q(b)-q(a)\rangle\) moves the two stocks and writes the moved
+charge. For a set \(M\) of contacts of which no two share a cell, one release step
+changes the joint state by \(\exp(-iK_M)\) with
+\begin{equation}
+K_M=\frac1{108}\sum_eE_e^2+\frac\pi4\sum_{e\in M}(1-S_e) ,
 \label{eq:release}
 \end{equation}
-where \(S\) swaps the two stocks of a contact together with their electric write.
-The first sum runs over the chosen contacts and the second over all contacts of the
-tree. When a release starts and how many steps it takes is up to the experimenter.
+where the first sum runs over all contacts of the tree, so every seam pays its
+electric price at every step. The sets follow the ballots: each contact joins the
+earliest set that comes after all earlier contacts sharing a cell with it, and
+the list of sets repeats. Every participant counts its own records from the
+release, and comparisons are matched at equal counts. A count from the release
+is no duration. When a release starts is up to the experimenter.
+
+\begin{intuition}
+Two pendulums joined by a spring trade their swing back and forth. A released
+contact trades two stocks in the same way: the chance that they have changed
+places rises and falls with the count of steps. Unequal charges detune the
+trade, as unequal pendulums do, and then the exchange is never complete. A record
+of the placement stops the swinging, as the example after the proposition shows.
+\end{intuition}
+
+\begin{proposition}[One released contact]
+\label{prop:rabi}
+Let a tree consist of one contact, with unequal labels \(a,b\) at field \(E\).
+Put \(\Delta=q(b)-q(a)\), \(g=\frac\pi4\),
+\(\delta=\bigl((E+\Delta)^2-E^2\bigr)/216\) and \(w^2=g^2+\delta^2\). After \(n\)
+steps the stocks have exchanged with probability
+\(P(n)=\bigl(g\sin(nw)/w\bigr)^2\). \tagProved
+\end{proposition}
+
+\begin{proof}
+On the two states \(\lvert a,b,E\rangle\) and \(\lvert b,a,E+\Delta\rangle\) the operator
+\(K_M\), with \(M\) the one contact, is a multiple of the identity plus \(-g\sigma_x-\delta\sigma_z\), with
+\(\sigma_x\) the exchange and \(\sigma_z=\operatorname{diag}(1,-1)\). Its
+exponential turns the first state into the second with amplitude of modulus
+\(g|\sin(nw)|/w\).
+\end{proof}
+
+A record changes what a release does. Isolate the contact \(0\)--\(16\) of the
+level-\(1\) sphere and put a neutral upper single at \(0\) beside the empty cell
+\(16\). After a tie that was written down the single is at \(16\) with
+probability \(\frac12\), before and after one released step. A coherent control
+with amplitudes \(\frac{1-i}2\) and \(\frac{1+i}2\) for the two placements has
+the same chance \(\frac12\) in the pass, yet one released step brings the single
+to \(16\) for certain; the conjugate control never; and writing down the
+placement in between restores \(\frac12\). \tagModel
+
+\subsection{The records obey the quantum rules}
+\label{sec:quantum}
+
+\begin{intuition}
+Two people who each keep a diary can compare them later. Nothing one of them
+writes changes the odds of what the other finds. Readings that look alike have
+the same odds, and the odds of separate outcomes add. The diaries of the law
+behave so, and they do one thing more: a single that nobody wrote down can take
+two routes that cancel, as in the coherent control above, and writing it down
+removes the cancelling. These are the rules of quantum mechanics, obeyed by the
+records of a program. The rule for a record that is kept but not read is von
+Neumann's and L\"uders's; here the law writes the record itself.
+\end{intuition}
+
+Each end of a contact writes both incoming loads into a register of its own. The
+nine possible pairs of loads are orthogonal projectors that add up to the
+identity on the \(49\) pairs of labels, and the cell's own home reading has a
+further register, which the pass leaves alone. The write of one contact is
+complete on the \(49\) pairs at each of \(13\) incoming fields, \(637\) columns in
+all. \tagModel
+
+\begin{proposition}[What the records allow]
+\label{prop:quantum}
+\begin{enumerate}[(a), itemsep=1pt, topsep=3pt]
+\item An observer who holds other registers sees the same statistics whether or
+not the outcomes of a distant contact are summed over. \tagLean
+\item For every pair of empty cells and singles at seven fields, one released
+contact has a real symmetric generator, whose exponential is a continuous group
+with the release as its step of length one. A continuous group of such maps fixes
+its generator up to a constant. \tagLean
+\item Each public reading has one positive effect. Equal effects have equal
+probabilities, and the probabilities of disjoint events add. \tagLean
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) The writes of a complete family add up to the identity, so summing over the
+outcomes of the distant contact leaves the reduced state of the observer's
+registers unchanged. (b) is the converse of Stone's theorem in finite dimension:
+a continuous group of automorphisms of a matrix algebra is conjugation by
+\(\exp(itH)\) for a self-adjoint \(H\), and two such \(H\) with the same
+conjugations differ by a real multiple of the identity. (c) The probability of an
+event is the pairing of the state with its effect, a sum over the records of the
+event; so equal effects give equal probabilities, and disjoint events add.
+\end{proof}
+
+A program compiles \(1{,}188\) histories of a contact with up to two released
+steps, the paired report and a second report called by unequal loads. Each paired
+report has the same effect when either end computes it, with and without the
+second report. After one released step the report of a neutral upper single beside
+an empty cell is the phase-sensitive projector \((I-Y)/2\). \tagModel\ The law
+supplies the quantum state, the complete family of writes and the rule that
+probabilities are traces. That this trace rule follows from the frequencies that
+observers record, with nothing else supplied, is open. \tagOpen
 
 \subsection{Which parts are put in by hand}
 \label{sec:declared}
 
 The following is declared, and nothing below assumes that it could not be
-otherwise: the icosahedral screen and its level; the probabilities
-\(\frac17,\frac57,\frac17\) and \(\frac{15}{16}\); the ballots; the seven labels and
-their charges~\eqref{eq:charges}; the amplitudes of the strict repair; the outside
-supply for the electric term; the order of the gateways in the journal; the rules
-and pulses of the port tests; and the release~\eqref{eq:release} with its two
-coefficients. Given the labels and charges, plain requirements of fairness and
-conservation lead to the rest: the fair rule for the loads, the labels \(4\) and \(5\)
-made by a strict repair, and the write of exactly the moved charge \cite{ophMicro}.
+otherwise: the icosahedral screen and its level; the seven labels with their
+loads and charges~\eqref{eq:charges}; the preparation, with probabilities
+\(\frac17,\frac57,\frac17\), enrolment \(\frac{15}{16}\) per end, sealed distinct
+ballots and one pass; one fair coin per odd total, kept on the seam; the opposite
+signs of the two orders of a strict repair; the outside
+supply that pays every admitted branch; the order of the gateways in the journal;
+the port tests with their generators \(P_p-Q_p\), contact angle \(\frac\pi6\),
+chart angle \(\frac{2\pi}5\), \(157\) trials and \(24\) analysers; the clock of the
+service with its gap; and the release~\eqref{eq:release} with rate
+\(\frac\pi4\), price \(E^2/108\) and its order. Given the labels and charges,
+plain requirements of fairness and conservation lead to the rest: the fair rule
+for the loads, the labels \(4\) and \(5\) made by a strict repair, and the write of
+exactly the moved charge \cite{ophMicro}. A clock, a ruler, a unit of energy and
+the area of one cell are calibrations, and each reading below names those it
+uses.
 
 \section{Eighty cells, followed by hand}
 \label{sec:worked}
@@ -428,7 +702,7 @@ nothing about seconds.
 \label{sec:archive}
 
 \begin{intuition}
-The full screen of our Universe has more cells than any computer can hold. But
+A screen the size of our Universe has more cells than any computer can hold. But
 news travels one contact per round, so what an observer hears in its first
 thousand rounds is decided by the cells within a thousand contacts. A large enough
 cut around the observer gives its early journal exactly, as if the whole sphere had
@@ -446,41 +720,133 @@ from neighbour to neighbour; the positions of the five neighbours are exaggerate
 
 The archive holds one recorded pass on six complete spheres and on a cut of the
 level-\(202\) screen (Table~\ref{tab:runs}) \cite{rsdata}. The cut contains every
-cell within \(13{,}952\) steps of a chosen cell, \emph{observer~0}. A step leads
-from a cell to any neighbour, whether their gateway is served or shut. A rim of
-\(96\) further rings keeps the edge away from the recorded cells
-(Figure~\ref{fig:slice}). Observer~0 holds \(284{,}099{,}809\) readings when its
-last exact version, number \(13{,}952\), is made. Its first home reading is time
-zero for observer~0 and for nobody else.
+cell within \(13{,}952\) steps of a chosen cell, \emph{observer~0}, the cell
+\(1{,}597{,}151{,}118\) of the screen. A step leads from a cell to any neighbour,
+whether their gateway is served or shut. A rim of \(96\) further rings keeps the
+edge away from the recorded cells (Figure~\ref{fig:slice}). The cut holds
+\(1+3\cdot13{,}952\cdot13{,}953/2=292{,}008{,}385\) cells. Observer~0 holds
+\(284{,}099{,}809\) readings when its last exact version, number \(13{,}952\), is
+made. Its first home reading is time zero for observer~0 and for nobody else.
 
 \begin{table}[!ht]
 \centering
-\small
+\footnotesize
 \caption{The recorded pass. Every pair of neighbours is counted once; on the cut,
-pairs with both cells recorded.}
+pairs with both cells recorded. The last column counts the contacts that show a
+double beside an empty cell when the pass is over.}
 \label{tab:runs}
-\begin{tabular}{@{}lrrrrr@{}}
+\begin{tabular}{@{}lrrrrrr@{}}
 \toprule
-Level & Cells & Shut & Equal & Ties, stayed / exchanged & Strict\\
+Level & Cells & Shut & Equal & Ties, stayed / exchanged & Strict & Left strict\\
 \midrule
-1 & 80 & 15 & 66 & 19 / 18 & 2\\
-2 & 320 & 69 & 240 & 75 / 86 & 10\\
-3 & 1{,}280 & 249 & 1{,}013 & 294 / 320 & 44\\
-4 & 5{,}120 & 891 & 4{,}101 & 1{,}214 / 1{,}291 & 183\\
-8 & 1{,}310{,}720 & 238{,}567 & 1{,}032{,}862 & 321{,}318 / 320{,}506 & 52{,}827\\
-10 & 20{,}971{,}520 & 3{,}808{,}518 & 16{,}528{,}887 & 5{,}135{,}746 / 5{,}137{,}527 & 846{,}602\\
-202, cut & 292{,}008{,}385 & 53{,}038{,}830 & 230{,}090{,}262 & 71{,}534{,}086 / 71{,}538{,}184 & 11{,}779{,}822\\
+1 & 80 & 15 & 66 & 19 / 18 & 2 & 3\\
+2 & 320 & 69 & 240 & 75 / 86 & 10 & 9\\
+3 & 1{,}280 & 249 & 1{,}013 & 294 / 320 & 44 & 26\\
+4 & 5{,}120 & 891 & 4{,}101 & 1{,}214 / 1{,}291 & 183 & 100\\
+8 & 1{,}310{,}720 & 238{,}567 & 1{,}032{,}862 & 321{,}318 / 320{,}506 & 52{,}827 & 22{,}672\\
+10 & 20{,}971{,}520 & 3{,}808{,}518 & 16{,}528{,}887 & 5{,}135{,}746 / 5{,}137{,}527 & 846{,}602 & 361{,}142\\
+202, cut & 292{,}008{,}385 & 53{,}038{,}830 & 230{,}090{,}262 & 71{,}534{,}086 / 71{,}538{,}184 & 11{,}779{,}822 & 5{,}019{,}099\\
 \bottomrule
 \end{tabular}
 \end{table}
 
-The journals of seven receivers on the cut are stored entry by entry: observer~0,
-called C here; its neighbours \(A_0,A_1,A_2\), one at each gateway; a distant cell B
-at \(D=3{,}728\) contacts from C; and two neighbours of B, one contact nearer to C
-(\(B^-\)) and one farther (\(B^+\)). Their last exact versions are \(13{,}952\);
-three times \(13{,}951\); \(10{,}238\), \(10{,}237\) and \(10{,}239\). All seven
-have read \(152{,}773{,}440\) common cells. The run and its seed are public, and the
-Collider shows the same records interactively \cite{ldcworld}.
+The coins are fair: on the cut \(71{,}534{,}086\) ties stayed and
+\(71{,}538{,}184\) exchanged, \(0.34\) standard deviations apart. The count is
+complete: every recorded cell has three neighbours, and twice the
+\(437{,}981{,}184\) pairs of the table plus the \(62{,}787\) pairs that cross
+from a recorded cell to the rim make three times the cells. \tagRecorded
+
+\subsection{Four complete spheres}
+\label{sec:spheres}
+
+\begin{intuition}
+A recording of a concert can be checked by playing the score again. Here the score
+is the law, the opening loads, the open doors and the ballots. Played again by an
+independent program, it gives the same bytes. Because the spheres are small, the
+chances of every outcome can also be added up exactly over all coin tosses. The
+one recorded pass then shows where it lies among all the passes the law allows.
+\end{intuition}
+
+The spheres of levels \(1\) to \(4\) are small enough to check in full. An
+independent program replays their pass from the opening loads, the served
+gateways and the ballots, and all \(462{,}400\) bytes of the four recorded runs
+match, the outcomes of the port tests included. All \(6{,}800\) cells recover the
+first readings of their component. \tagRecorded\ Table~\ref{tab:spheres} sets the
+recorded pass beside the exact means over all coins, computed by summing each
+marginal over the contacts in its past.
+
+\begin{table}[!ht]
+\centering
+\footnotesize
+\caption{Four complete spheres: the recorded pass, with the exact mean over all
+coin outcomes in brackets. The bound is an upper bound on the probability that a
+pass leaves no strict contact.}
+\label{tab:spheres}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Level & Cells & Served & Strict & Left strict & Bound & Tests granted & Seal at
+observer~0\\
+\midrule
+1 & 80 & 105 & 2 (2.589) & 3 (2.163) & \(0.555\) & 6 (9.291) & 12\\
+2 & 320 & 411 & 10 (14.415) & 9 (6.792) & \(0.0817\) & 34 (39.156) & 25\\
+3 & 1{,}280 & 1{,}671 & 44 (50.610) & 26 (21.478) & \(7.01\cdot10^{-4}\) & 150
+(151.377) & 49\\
+4 & 5{,}120 & 6{,}789 & 183 (192.178) & 100 (90.261) & \(1.25\cdot10^{-13}\) & 612
+(623.250) & 96\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The bound comes from independent tests. \tagProved\ For a fixed preparation, take
+the contacts in order of falling chance \(p\) of being left strict, and keep a contact if the coins in its past are
+disjoint from those of the contacts kept before it. The kept contacts depend on
+disjoint coins and so are independent, and a pass that leaves none strict must
+miss each of them, which has probability \(\prod(1-p)\). On level \(4\) a pass
+that finishes the work has a chance below \(10^{-12}\).
+
+The spheres also carry the shape of the screen in their records. On each of them
+the cells around one corner form a ring, twelve rings of five cells and all others
+of six, and the rings close into one oriented sphere. Each ring sits at a ring of
+the next coarser sphere or between two, and this covers the coarser sphere
+exactly once. Closed routes of served contacts from observer~0 return its chart
+turned by every one of the sixty rotations of the cell. \tagRecorded
+
+\subsection{Seven receivers on the cut}
+
+The journals of seven receivers on the cut are stored entry by entry
+(Table~\ref{tab:receivers}): observer~0, called C here; its neighbours
+\(A_0,A_1,A_2\), one at each gateway; a distant cell B at \(D=3{,}728\) contacts
+from C; and two neighbours of B, one contact nearer to C (\(B^-\)) and one
+farther (\(B^+\)). All seven have read \(152{,}773{,}440\) common cells. The run
+and its seed are public, and the Collider shows the same records interactively
+\cite{ldcworld}.
+
+\begin{table}[!ht]
+\centering
+\small
+\caption{The seven receivers. A cell is named by its place in the list of cells of
+the screen.}
+\label{tab:receivers}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Receiver & Where & Cell & Readings & Last exact version\\
+\midrule
+C & observer~0 & \(1{,}597{,}151{,}118\) & \(284{,}099{,}809\) & \(13{,}952\)\\
+\(A_0\) & gateway \(0\) of C & \(1{,}597{,}151{,}106\) & \(284{,}072{,}118\) & \(13{,}951\)\\
+\(A_1\) & gateway \(1\) of C & \(1{,}597{,}151{,}119\) & \(284{,}049{,}564\) & \(13{,}951\)\\
+\(A_2\) & gateway \(2\) of C & \(1{,}597{,}151{,}113\) & \(284{,}073{,}174\) & \(13{,}951\)\\
+B & \(3{,}728\) contacts from C & \(1{,}565{,}594{,}273\) & \(152{,}777{,}979\) & \(10{,}238\)\\
+\(B^-\) & \(3{,}727\) contacts from C & \(1{,}565{,}594{,}284\) & \(152{,}777{,}979\) & \(10{,}237\)\\
+\(B^+\) & \(3{,}729\) contacts from C & \(1{,}565{,}594{,}275\) & \(152{,}777{,}979\) & \(10{,}239\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The cut also holds \(33{,}600{,}427\) port tests of singles and \(2{,}570{,}658\) of
+strict pairs, made as described in Section~\ref{sec:release}. The clicks are random
+draws from the declared pulses. Reversing a pulse at one of the twelve ports changes
+the click rates of singles in twelve independent directions. \tagRecorded\ The gauge paper
+\cite{ophGauge} starts from these twelve answers.
 
 \section{Histories recovered from the surface}
 \label{sec:surface}
@@ -528,10 +894,53 @@ inside the cut, the shortest ones included.
 
 On the archive the recomputed journals of all seven receivers,
 \(1{,}594{,}628{,}602\) entries over \(284{,}104{,}348\) different cells, agree with
-the stored ones in every entry. \tagRecorded\ An observer's history is written on
-its patch of the surface, and it can be read there by others.
+the stored ones in every entry. \tagRecorded\ For every receiver the last exact
+version of Table~\ref{tab:receivers} is \(m_o-1\), so the proposition covers each
+stored entry. The rule for the supplier is tested as well: recomputing the
+gateways of C by it matches all \(284{,}031{,}758\) readings that C and its three
+neighbours share, and swapping the priority of the first two gateways would change
+\(46{,}272{,}347\) of them. \tagRecorded\ An observer's history is written on its
+patch of the surface, and it can be read there by others.
 
-\paragraph{Names are not needed.} The recomputation uses labels for the cells. Could
+This is what makes the history a fact for them. The consensus paper proves that
+every order of repair, and every split of the work among machines with any
+restarts, ends at the same agreed records (its theorems ``One outcome for every
+order'' and ``Distributed runs compute the one outcome''), and that the given
+data fix those records whenever only one agreed state fits them (its corollary
+``When the given data fix the answer'') \cite{ophConsensus}. \tagLean\ The
+engine of the law gives one digest in four orders of work on the complete
+spheres of levels \(1\) and \(2\), and eight random orders of work end with the
+archived loads on levels \(1\) to \(3\) \cite{ophConsensus}. \tagRecorded
+
+\begin{intuition}
+What makes a fact objective, if every observation is someone's? The puzzle
+assumes a state of the world that exists apart from all observers, which their
+records copy more or less well. Drop it. A fact is a record on which every
+observer who can compare it agrees, and objectivity is that agreement. Think of
+the minutes of a meeting. Once everyone present has checked and signed them,
+they are the record, and nobody needs a second, hidden copy of the meeting to
+make them true. The shared world is the history that the observers agree on.
+The proof has two halves. The consensus
+paper shows that the agreed records do not depend on who worked first. This
+section shows that they are written where anyone can read them: whoever holds
+the contacts of the surface computes the seven journals, and every entry comes
+out as stored. Zurek's quantum Darwinism also ties objectivity to many records
+that agree \cite{Zurek2009}; here the agreeing records are the journals
+themselves.
+\end{intuition}
+
+\subsection{Names are not needed}
+
+\begin{intuition}
+In a town without street signs one can tell houses apart: this one has a
+red door and a blue neighbour, that one a red door and a green neighbour.
+Describe each house together with its neighbours, then with their neighbours,
+until every description differs. Then the descriptions alone tell which house
+stands next to which. The cells need no names to rebuild the map of who met
+whom.
+\end{intuition}
+
+The recomputation uses labels for the cells. Could
 the cells be told apart by what they recorded? Let the word \(W_0\) of a cell
 consist of its first load and, for each gateway in order, whether it was served,
 the electric reading on it and the gateway number at the other end. Let \(W_{j+1}\)
@@ -541,7 +950,7 @@ be \(W_j\) followed by the words \(W_j\) of the three neighbours in gateway orde
 \label{prop:identify}
 If the words \(W_h\) tell all cells of a finite region apart, then the unordered
 collection of the words \(W_{h+1}\) fixes the network of contacts of the region, up
-to the choice of names. \tagProved
+to the choice of names. \tagLean
 \end{proposition}
 
 \begin{proof}
@@ -553,6 +962,156 @@ named cell gives all contacts and no others.
 Among the \(152{,}773{,}440\) common cells the words of depth \(0\) take \(3{,}486\)
 values. Depth \(3\) singles out \(98.3\) per cent of the cells, and depth \(9\) all of
 them, so depth \(10\) returns the network. \tagRecorded
+
+\subsection{Rings in place of arrivals}
+
+\begin{intuition}
+A rumour reaches you along the shortest chain of friends. If you know only the
+friendships inside your town, you can trace it, unless the shortest chain left
+town and came back. Add the next ring of streets around the town, then the next,
+and at some width every shortest chain fits. For the seven journals five rings
+are enough. With four, one rumour comes out wrong for each of the four nearest
+listeners, so five is the least that works.
+\end{intuition}
+
+Withhold every journal entry, and keep the common set \(U\) of
+\(152{,}773{,}440\) cells with its served contacts. The \emph{height} of a cell is
+the least number of served contacts from it back to \(U\). The window of width
+\(w\) holds the served contacts among the cells of height at most \(w\). For a
+receiver \(o\) and a cell \(x\) of \(U\), the window returns the shortest route
+from \(o\) to \(x\) inside it and, among those, the least first gateway at \(o\).
+Let \(h_o(x)\) be the least, over the routes of the whole cut that give \(x\) its
+recorded version and supplier at \(o\), of the largest height on the route.
+
+\begin{proposition}[Rings in place of arrivals]
+\label{prop:rings}
+The window of width \(w\) returns the recorded version and supplier of \(x\) at
+\(o\) if and only if \(h_o(x)\le w\). \tagLean
+\end{proposition}
+
+\begin{proof}
+A window allows fewer routes, so it can only lengthen the shortest route or raise
+its least first gateway. If a route that gives the recorded pair has all heights at
+most \(w\), the window contains it and returns that pair. If the window returns
+the recorded pair, the route that gives it lies in the window, and its heights are
+at most \(w\).
+\end{proof}
+
+A window of width \(64\) returns every pair. For C and for each \(A_i\) the least
+widths are \(0\) for \(152{,}772{,}681\) cells, then \(1\), \(2\), \(3\), \(4\)
+and \(5\) for \(568\), \(144\), \(30\), \(16\) and \(1\) cells; for B and its
+neighbours they are all \(0\). So four rings leave one wrong version for each near
+receiver, all at the same cell, and five rings, \(149{,}160\) extra cells,
+return all \(1{,}069{,}414{,}080\) versions and suppliers with no error.
+\tagRecorded\ If instead the arrivals at the \(26{,}745\) cells of \(U\) with a
+served contact leading out are supplied, the other \(1{,}069{,}226{,}865\) pairs
+come out exact. \tagRecorded
+
+\paragraph{The observers' distances from the others' records.} The counts
+between the seven receivers are facts that others can read as well. Remove the
+receivers' own entries, and those of three further cells, from the table of the
+\(152{,}773{,}440\) common cells, and keep the reports of the remaining cells
+that reached some receiver at count one. These force the contacts of C with its
+three neighbours and of B with \(B^-\) and \(B^+\). Shortest routes through the
+remaining cells then return all \(42\) directed counts between the seven
+receivers; the largest count difference alone would underestimate six of the
+\(21\) distances by two. The \(21\) withheld counts of the three further cells
+return as well. For one of them, two of its neighbours alone decide all seven counts,
+\((9279,9278,9280,9280,7395,7394,7396)\): at each receiver they read two counts
+apart, and the withheld count lies within one of each, so it is the number in
+between. \tagLean\ \tagRecorded\ The masking is done after the fact. It tests
+what a smaller set of records decides and makes no statistical claim.
+
+\subsection{The coins the journals do not hold}
+
+\begin{intuition}
+A diary that notes only the first state of every neighbour misses every coin
+toss. But neighbours keep meeting. A cell that held one unit before a tie and two
+units at its next meeting has seen how the coin fell. Choose meeting points that
+share no neighbours, and every coin they read is a separate, fair coin. The
+journals keep the frame of the history, and the later readings keep its chance.
+\end{intuition}
+
+The journals hold first loads only and are the same for every outcome of the
+coins. The coins are not lost: every contact also writes the loads that come in.
+Call a cell a \emph{centre} if its first load is \(0\) or \(2\), it has at least
+two served contacts, all its served neighbours start as singles, and the centre,
+its neighbours and their partners lie in \(U\). Go through the centres by name
+and accept one if none of its neighbours belongs to a centre accepted before it.
+Let \(p\) be the first served neighbour of an accepted centre.
+
+\begin{proposition}[The coins the journals do not hold]
+\label{prop:coins}
+For each accepted centre a later incoming load at \(p\) or at the centre tells
+whether the first tie of \(p\) stayed or exchanged. For a fixed preparation and
+order of service, the answers for \(M\) accepted centres take each of the \(2^M\)
+possible values with probability \(2^{-M}\). \tagLean
+\end{proposition}
+
+\begin{proof}
+Until its first tie \(p\) stays a single: a strict repair needs a double and an
+empty cell, and an equal contact keeps the single. The centre has no contact
+before it meets \(p\), so it brings its load \(0\) or \(2\) there, and \(p\)
+has its first tie no later than that meeting. If the tie comes earlier, \(p\)
+has a further contact no later than the meeting; if the tie is the meeting, the
+centre has a further contact, since it has two. Nothing changes the load of the
+reader in between, and the two outcomes of the tie leave it different loads. Two
+accepted centres have different first neighbours, and one tie cannot be the first
+for two of them, since both would enter it as singles and be equal. At each
+contact the earlier outcomes and the fixed order decide whether a chosen \(p\)
+meets its first tie, so each centre is marked before its coin is tossed. Fixing
+the marked coins to any prescribed values leaves the others free, and each choice
+has probability \(2^{-M}\).
+\end{proof}
+
+Of \(17{,}087{,}291\) centres, \(12{,}571{,}851\) are accepted. The journals, the
+same for every outcome, thus leave at least \(12{,}571{,}851\) fair coins to the
+later records. Of the \(75{,}021{,}487\) ties within \(U\), \(65{,}334{,}835\) can
+be read from later incoming loads; the other \(9{,}686{,}652\), whose two ends meet
+nobody afterwards, need one final load each. Every reading agrees with the
+recorded coin. \tagRecorded
+
+\subsection{A journal grows like a surface}
+\label{sec:surface-counts}
+
+\begin{intuition}
+Draw circles on a sheet of paper and count the grains of sand inside. Doubling the
+radius gives four times as many grains. In a box of sand it gives eight. Counting
+the journals with rounds in place of the radius gives four. What one observer
+hears in its own rounds fills a growing surface, and its own counts never make a
+volume. Wolfram's models read dimension in the same way, from how balls grow in a
+network. The third direction appears only when several observers compare.
+\end{intuition}
+
+Among \(5{,}097\) cells of the complete level-\(4\) sphere, the ordered pairs
+whose first readings reach each other within \(11\) rounds number \(817{,}426\),
+and within \(22\) rounds \(3{,}247{,}704\): doubling the rounds multiplies the count by \(3.973\).
+If the pairs filled a flat volume evenly, the factor would be \(8\), and the
+counts would have to be off by \(33.63\) per cent. A flat surface, factor \(4\),
+needs \(0.34\) per cent. The smaller spheres give \(2.686\), \(3.272\) and
+\(3.779\) at their own scale. \tagRecorded
+
+The same holds in time. Let \(c_r\) cells first reach an observer in version
+\(r\). Then the versions \(s\) to \(s+n\) of the observer depend on
+\begin{equation}
+D(n)=\sum_{2r\le n}c_r\,(n+1-2r)
+\label{eq:diamond}
+\end{equation}
+pairs of a cell and one of its versions, whatever \(s\) is, because a cell first
+reached in version \(r\) contributes its versions \(s+r\) to \(s+n-r\). Cut the
+first \(64m\) versions of a journal into such diamonds of \(km\) versions,
+\(k=1,2,4,\dots,64\), and ask for one constant that turns every count into the
+volume of its diamond within a factor \(1\pm\varepsilon\). Volume grows with
+duration, so equal durations per version do best, and the test allows any
+durations. \tagProved\ For C the volume \(T^3\) of a diamond in flat \(2+1\)
+dimensions needs \(\varepsilon=1.461\) per cent. The best \(3+1\) de~Sitter
+diamond, of volume \(\frac{8\pi}{3H^4}f\bigl(\frac{HT}2\bigr)\) with
+\(f(x)=\ln\cosh x-\frac12\tanh^2x\), needs \(70.368\) per cent. The neighbours of
+C need \(0.944\) to \(1.782\) per cent against \(70.300\) to \(70.479\); B and its
+neighbours, whose journals end earlier, \(9.795\) to \(13.732\) per cent against
+\(67.509\) to \(68.496\). \tagRecorded\ One observer's journal is the history of a
+growing surface, \(2+1\)-dimensional. The third direction of the next section
+comes from comparing the journals of several observers.
 
 \section{One count and three coordinates}
 \label{sec:insideout}
@@ -567,6 +1126,9 @@ is the observer. Another observer has another address, which moves all three
 numbers by a fixed amount. One count, three coordinates, and everybody in the
 middle of their own ball.
 \end{intuition}
+
+We first prove that such addresses have this effect. Then we show that the seven
+journals of the archive admit them, and that three numbers would not have been enough.
 
 \subsection{The theorem}
 
@@ -607,7 +1169,9 @@ Think of the four differences as a point in a four-dimensional cube with half-si
 \(t\). Forgetting how far all four move together is like looking at the cube along
 its long diagonal: you see its shadow, a three-dimensional solid. The count says on
 which wall of the cube the point sits, and this restores what the shadow has lost. A
-larger count is a larger cube with a larger shadow around the same centre.
+larger count is a larger cube with a larger shadow around the same centre. The
+counts themselves are Lamport's logical clocks, which order news by who could have
+heard it from whom; the theorem turns four of them into a place.
 \end{intuition}
 
 \begin{proof}
@@ -645,7 +1209,7 @@ or one round later than C, so \(p_i=\frac12(r+1-t_i)\) is \(1\) or \(0\). Put C 
 B=(D,\;D-3,\;D-4,\;D-4),\qquad
 B^\pm=(D\pm1,\;D-3\pm1,\;D-5,\;D-4\mp1).
 \]
-All but six of the common cells get the code
+All but seven of the common cells get the code
 \begin{equation}
 x=\begin{cases}
 (D-b,\;r-2p_0,\;r-2p_1,\;r-2p_2)&\text{if some }p_i=0,\\
@@ -653,9 +1217,9 @@ x=\begin{cases}
 \end{cases}
 \label{eq:code}
 \end{equation}
-The remaining six, at and around B, have codes of their own. With these codes every
-count of C and the \(A_i\) reads its cell on the near side and every count of B and
-\(B^\pm\) on the far side. This has been checked for each of the
+The other seven are B, its two neighbours and four cells that \(B^+\) hears one
+round before B, and they have codes of their own. With these codes every count of C and the \(A_i\) reads its cell on the near
+side and every count of B and \(B^\pm\) on the far side. This has been checked for each of the
 \(7\times152{,}773{,}440=1{,}069{,}414{,}080\) counts, and each count with its three
 coordinates returns the code. \tagRecorded\ So the whole table of seven histories can
 be kept by each receiver as one count and three coordinates per cell, and a shift by
@@ -669,9 +1233,8 @@ numbers is C's count, \(9131\), and the coordinates are
 \(v=(12796,\,12798,\,12798)\). Observer B subtracts its own code
 \((3728,\,3725,\,3724,\,3724)\) and has \((-7395,\,5404,\,5407,\,5407)\). The smallest
 number gives B's count, \(7395\), and the coordinates are
-\(v'=(12799,\,12802,\,12802)\). The two views differ by \((3,4,4)\), and they differ by
-this triple for each of the common cells. The size of \(v\) is
-\(\rho=6399\), inside C's ball of size \(9131\).
+\(v'=(12799,\,12802,\,12802)\). The two views differ by \((3,4,4)\), as they do for every
+common cell. The size of \(v\) is \(\rho=6399\), inside C's ball of size \(9131\).
 
 The coordinates are made from the counts of several observers. The journal of one
 cell and its three neighbours does not suffice: two cells of the archive have the
@@ -680,6 +1243,14 @@ same four counts, suppliers and load around C and reach B in versions \(8{,}999\
 would test it in advance.
 
 \subsection{Four numbers are the fewest}
+
+\begin{intuition}
+A map of the Earth on paper must distort some distances, because the Earth is a
+ball. Recorded counts can likewise refuse to fit into too few directions. The
+three neighbours of C, the far cell B and two further cells pull apart in ways
+that no three directions can hold at once, whatever rule for length is used. So
+the view needs four numbers, and one of them is the observer's own count.
+\end{intuition}
 
 \begin{theorem}[Four readings]
 \label{thm:four}
@@ -717,28 +1288,91 @@ least the absolute value of the other, which contradicts one of the two. So \(z\
 lies outside the span of the \(a_i\). If \(\alpha a_0+\beta a_1+\gamma a_2=0\), then
 \(f\) and \(g\) give \(\alpha=0\) and \(\beta=-\gamma\), and
 \(\norm{a_1-a_2}=2\) gives \(\beta=0\). The four vectors are independent. The codes
-of the preceding subsection, with the largest coordinate difference as distance, use
-four dimensions.
+above, with the largest coordinate difference as distance, use four dimensions.
 \end{proof}
 
-One of the four numbers is the observer's own count. The other three are what observers have to add in order
-to agree, and this is the sense in which the view is three-dimensional.
+The same comparison runs on the complete spheres of levels \(1\) to \(4\), at every
+cell whose three neighbours are one round away and that has a distant receiver
+like B. There two further cells fit into three dimensions exactly when their direct
+count equals the sum of their counts from the centre. The direct count is shorter,
+and four dimensions are needed, at \(3{,}852\) of the \(3{,}915\) centres.
+\tagRecorded
+
+\subsection{Why three directions}
+\label{sec:three}
+
+\begin{intuition}
+Why does space have three directions? The question pictures a container that
+comes with its number of directions built in, so that three is a fact about the
+box. There is no box here. No cell has a place, and one observer's own journal
+grows like a surface (Section~\ref{sec:surface-counts}). Depth comes from
+comparison, as it does for a pair of eyes. Each eye sees a flat picture, and
+depth appears when the two pictures are matched. Each journal is a flat history.
+When neighbours match their counts entry by entry, every entry needs three
+numbers besides the observer's own count, and these three lie in a ball around
+the observer. Three directions are what a surface shows its own observers once
+they compare.
+\end{intuition}
+
+Three results carry this. First, one count and three coordinates in nested
+balls about each observer return every count of the seven receivers
+(Theorem~\ref{thm:insideout}, its premise read on all \(1{,}069{,}414{,}080\)
+counts), and no normed space of fewer than four dimensions holds them as
+distances (Theorem~\ref{thm:four}; on the complete spheres four are needed at
+\(3{,}852\) of \(3{,}915\) centres). One of the four numbers is the observer's
+own count. The other three are what observers have to add in order to agree.
+\tagLean\ \tagRecorded\ Second, the order of who read whose record, over the
+\(86{,}527\) events formed by all versions of the seven journals and the first
+record of one further cell, has a chart in three dimensions of space, at rest or
+in an expanding de~Sitter space, and none in fewer than three. The spacetime
+paper proves this with an integer check on all \(28\) distances between the
+placed records \cite{ophEinstein}, within charts that fix each observer at one
+point and give all observers one list of times whose steps never grow.
+\tagProved\ \tagRecorded\ Third, on fresh copies of fifteen connected cells near
+observer~0, return experiments give \(105\) shortest delays, the same in both
+directions; \(29\) of them fix the other \(76\) among all metrics, and the table
+needs at least three coordinates when distance is a sum of coordinate
+differences. \tagLean\ \tagPrepared\ On the field side, the spacetime paper
+proves that two readings of the screen field on a patch supply a third direction
+\cite{ophEinstein}.
+
+Each of the three is a fewest within its stated class: the normed space of
+Theorem~\ref{thm:four}, the charts of the order, the additive ruler of the
+returns. The records select no time axis and no Lorentz metric by themselves,
+and a direction is a coordinate until a timed signal turns it into a length
+(Section~\ref{sec:free}). Causal set theory estimates dimension from how many
+pairs of events are ordered \cite{Myrheim1978,Meyer1989}. Applied to one
+journal, such counts measure the surface on which the history is stored
+(Section~\ref{sec:surface-counts}); the three directions come from comparing
+observers.
 
 \subsection{What the counts leave free}
 \label{sec:free}
 
+\begin{intuition}
+Counts tell how many rounds the news took. They say nothing about how long the
+roads were. Stretch
+all roads along one direction by the same factor and every count stays as it
+was. So the records allow the coordinate distance from C to B to be anything from
+\(2\) to \(837\). A signal sent out and timed on its return would fix it, and that
+is a comparison the journals do not hold. Causal set theory counts events to obtain
+volumes; here the counts fix coordinates, and a distance needs one timed
+signal as well.
+\end{intuition}
+
 A coordinate is no measured length. Replace the third entry of B by
 \(D-4-1670\lambda\), shift the third entries of the other codes accordingly, and let
-\(\lambda\) run from \(0\) to \(1\). Every one of the \(1{,}069{,}414{,}080\) counts stays the same, and
-the coordinate distance between observer~0 and B runs from \(2\) to \(837\):
+\(\lambda\) run from \(0\) to \(1\). Every one of the counts
+above stays the same, and the coordinate distance between observer~0 and B runs from
+\(2\) to \(837\): \tagRecorded
 \begin{equation}
 \rho=\tfrac12(4+1670\lambda) .
 \label{eq:lambda}
 \end{equation}
-\tagRecorded\ Seven first counts also tell fewer cells apart than a volume holds. Up to count
+Seven first counts also tell fewer cells apart than a volume holds. Up to count
 \(R\) they take at most \(32(R+1)^2\) different values, since three neighbours of C
-and two neighbours of B each add one bit to two numbers. The places that the cells
-take in the ball grow in number like a surface. If signals run at constant speed
+and two neighbours of B each add one bit to two numbers. The places taken in the
+ball grow in number like a surface. If signals run at constant speed
 along the coordinates, the return time of one signal sent from C to B and back fixes
 \(\lambda\). This is a comparison that observers could make and that the journals do
 not contain.
@@ -748,7 +1382,7 @@ not contain.
 
 \begin{intuition}
 A clock needs events that happen again and again in a way the observer can
-recognize. Two observers with many copies of one question have such events: whenever
+recognise. Two observers with many copies of one question have such events: whenever
 their answers disagree, they tick. If the answers are mere coin tosses, they disagree
 half of the time and the clock runs fast. If the answers lean strongly to one side,
 they agree almost always and the clock hardly runs. So a clock slows down where its
@@ -757,24 +1391,30 @@ question has a one-sided answer.
 
 The journals count rounds. To compare rates, observers need a clock that repeats. On
 fresh copies of six neighbouring cells of the cut, two observers can write one. They
-ask one signed question whose answers \(\pm1\) have mean \(r\), and each gets a second,
-fair sign. After each pair of answers they tick and start again if the two first signs
+ask one signed question whose answers \(\pm1\) have mean \(r\), each on copies of its
+own, and each gets a second, fair sign. After each pair of answers they tick and start again if the two first signs
 disagree or if their running totals of second signs are equal. The first happens with
 probability \(\frac12(1-r^2)\). The second, a return of a fair random walk, has not
 happened through \(j\) pairs with probability \(\binom{2j}j4^{-j}\). With
-\(\delta=\frac12(1-r^2)\) the mean interval between ticks is
+\(\delta=\frac12(1-r^2)\) the mean interval between ticks, counted in pairs of answers,
+is \tagProved
 \begin{equation}
 \sum_{j\ge0}(1-\delta)^j\binom{2j}j4^{-j}=\frac1{\sqrt\delta},\qquad\text{so the rate is
 proportional to }\sqrt{1-r^2} .
 \label{eq:rate}
 \end{equation}
-\tagProved\ Three simulated clocks at \(r=0.6\) run at \(0.80016\), \(0.80177\) and \(0.80045\) of the
+Three simulated clocks at \(r=0.6\) run at \(0.80016\), \(0.80177\) and \(0.80045\) of the
 rate at \(r=0\); the formula gives \(0.8\). \tagPrepared
 
 A clock at rest in static de Sitter space slows by the same factor
 \(\sqrt{1-r^2}\) at the fraction \(r\) of the distance to the horizon. The spacetime
-paper \cite{ophEinstein} reads three such means as a position in a ball and shows
-which calibrations turn the resemblance into the static de Sitter metric.
+paper \cite{ophEinstein} reads three such means as a position in a ball and proves
+that, given a ruler and a clock, they give the static de Sitter metric. De Sitter is
+the natural reading, because the reconstructed volume grows. That the ruler and the
+clock are those of independent instruments awaits a formal proof, and the
+de Sitter reading is conditional on it. The archive itself holds no seconds: one
+record per Planck time is a declared convention, and every time in this paper is a
+count of an observer's own records.
 
 \section{Charges on fresh copies}
 \label{sec:charges}
@@ -788,24 +1428,20 @@ tosses. So a pair tells by its answers whether it has been looked at, however lo
 first cell waits with its question.
 \end{intuition}
 
-The cut contains \(352\) isolated pairs of singles with different charge. \tagRecorded\
-On fresh copies each pair is released, and the first cell asks after \(n\) further
+A search of the cut found \(352\) isolated pairs of neighbouring singles with different
+charge. \tagRecorded\ On fresh copies each pair is released, and the first cell asks after \(n\) further
 visits whether its charge has changed. The undisturbed pair answers with a probability
 that oscillates in \(n\). A control, in which the order is copied once after the first
 visit, stays near one half. From the rates at visits \(1\) and \(2\) the rates at
 visits \(103\) and \(257\) are predicted for all \(352\) pairs, and all \(704\)
 predictions are right within \(2.6\cdot10^{-5}\). At visit \(257\) the first pair
 answers yes in \(76.67\) per cent of the copies, and in \(49.97\) per cent after a single
-copied order. \tagPrepared\ The second cell can also tell, from its own charge and the
-first cell's rates, which visit the first cell made. \tagPrepared
+copied order. \tagPrepared\ The swing also counts. From its own charge and the first
+cell's rates at visits \(1\) and \(2\) the second cell can tell how many visits have
+passed: for all \(352\) pairs at five of the eight visits tested, and for \(206\) to
+\(223\) pairs at the other three. \tagPrepared
 
-The particles paper \cite{ophParticles} proves that the two cases can be told apart at
-arbitrarily late visits and asks which patterns last. The port tests of
-Section~\ref{sec:release} lead in another direction. The cut holds
-\(33{,}600{,}427\) tests of singles and \(2{,}570{,}658\) tests of strict pairs.
-Reversing a pulse at one of the twelve ports changes their click rates in twelve
-independent directions. \tagRecorded\ The gauge paper \cite{ophGauge} starts from
-these twelve answers.
+The particles paper \cite{ophParticles} proves the same for arbitrarily late visits.
 
 \section{Entropy on fresh copies}
 \label{sec:entropy}
@@ -818,11 +1454,12 @@ small change costs nothing in first order, so a small gain in one item is a loss
 same size in the other.
 \end{intuition}
 
-On six neighbouring cells in a row, a single starts in the middle. Observer D at one end
-records whether it went to the far side (probability \(q\)), or to its own side and
-there to the inner cell (\(b\)) or to D itself (\(d\)), with \(q+b+d=1\). The first
-outcome leaves two completions open to the cells on the far side, the others one each.
-Let \(S=-q\ln q-b\ln b-d\ln d\) be the entropy of D's record. Then
+Take four neighbouring cells C, A, B, D in a row. A single starts in the middle pair A, B
+and can end in any of the four. Observer D sees only its own side. It records whether the
+single went to the far side (probability \(q\)), stayed at B (\(b\)) or came to D itself
+(\(d\)), with \(q+b+d=1\). In the first case two completions are left open, C and A,
+which is worth \(\ln2\); in the others the place is known. Let
+\(S=-q\ln q-b\ln b-d\ln d\) be the entropy of D's record. Then
 \begin{equation}
 S+q\ln2=\ln4-\Bigl(q\ln\frac q{1/2}+b\ln\frac b{1/4}+d\ln\frac d{1/4}\Bigr)\le\ln4 ,
 \label{eq:ceiling}
@@ -832,16 +1469,35 @@ since the bracket is a relative entropy. Equality holds exactly at
 gives. There the first variation of the sum vanishes: what D's record gains in entropy
 is lost, to first order, by the completions on the other side. \tagLean
 
-The spacetime paper turns this balance into geometry. In the ball built from three
-signed means, one can move probability between the two sides, hold the volume fixed, and
-ask for the boundary area. The records of D and its neighbour forecast that the area
-falls by \(0.0968\) calibrated units for each unit of probability moved. A separate
-survey by other observers finds \(0.0975\), with a range from \(0.050\) to \(0.145\). A
-control that holds the radius fixed in place of the volume gives \(0.562\).
-\tagPrepared\ The unit of length and the
-fixed volume are set by the experimenter. How a finite chain of theorems leads from such a
-contraction to Einstein's equation, and which premises that takes, is the subject of
-\cite{ophEinstein}.
+\paragraph{The same balance on the archive.} Two cells that meet can record whether
+charge could cross before the repair (\(R=1\): a strict contact, or a tie between
+different charges) and whether it did cross (\(J=1\)). The fair coin makes
+\(J=0\) and \(J=1\) equally likely when \(R=1\), and \(J=0\) when \(R=0\). Write
+\(q_j\) for the chance of \(J=j\) and \(m_j\) for the chance of \(R=1\) given
+\(J=j\). Then \(q_0m_0=q_1m_1=c\), and with \(a_j=-\ln m_j\) every reweighting
+\(p\) of the two outcomes that keeps the \(m_j\) satisfies
+\begin{equation}
+H(p)+\sum_jp_ja_j=-\ln c-D(p\,\|\,q) ,
+\label{eq:gate}
+\end{equation}
+since \(a_j=\ln q_j-\ln c\). \tagLean\ The relative entropy \(D\) is least at
+\(p=q\), so there a gain of entropy is paid for by an equal loss of the log term,
+as in~\eqref{eq:ceiling}. On the \(384{,}942{,}354\) served contacts of the cut,
+\(62{,}201{,}649\) eligible contacts moved no charge and \(62{,}204{,}405\) moved
+some. The balance is off by \(-0.000044\) nats, within the fair allowance of
+\(\pm0.00088\). Counting every unequal load as eligible, a reader that sees loads
+and not charges, gives \(+0.398\) nats and fails. \tagRecorded
+
+\paragraph{From entropy to area.} The spacetime paper turns this balance into geometry.
+Three signed means, read as in Section~\ref{sec:clocks}, place an event inside a ball, and
+calibrated clocks give the ball a volume and a surface. The experimenter moves probability
+from the far side to D's side, holds the volume fixed, and asks for the surface. How often
+the stocks of B and D change forecasts the answer: the area falls by \(0.0968\) units for
+each unit of probability moved. A separate survey by other observers finds \(0.0975\), with
+a range from \(0.050\) to \(0.145\). With the radius held fixed in place of the volume it
+is \(0.562\). \tagPrepared\ The unit of length and the rule of fixed volume are set
+by the experimenter. The same paper says which premises lead from here to Einstein's
+equation \cite{ophEinstein}.
 
 \section{What is shown and what remains}
 \label{sec:end}
@@ -854,76 +1510,257 @@ not contain is a ruler. Counts say how many rounds the news took, and no count s
 long a round is.
 \end{intuition}
 
-The law is one rule on cells that compare, repair and write. Its finished stocks and
-journals are the same for every order of work. The journals of seven named observers are
-fixed by comparisons on the surface, to the last of \(1.6\) billion entries. Their counts
-can be written as one count and three coordinates, which lie in nested balls about each
-observer and change by a fixed shift between observers, and no description by distances
-gets along with fewer than four numbers. On fresh copies the same cells write clocks that
-slow by \(\sqrt{1-r^2}\), keep pairs of charges distinguishable from their copies, and
-balance entropy against open completions.
+The law is one rule on cells, replayed byte for byte on four complete spheres, and
+its finished stocks and journals are the same for every order of work. Its records
+obey the quantum rules. The journals of seven named observers are fixed, entry by
+entry, by comparisons on the surface; each grows like the history of a surface,
+and the coins it leaves out stay fair in later records. Their counts can be written
+as one count and three coordinates, which lie in nested balls about each observer
+and change by a fixed shift between observers, and no description by distances has
+fewer than four numbers. On fresh copies the same cells write clocks that slow by
+\(\sqrt{1-r^2}\), tell an undisturbed pair of charges from a copied one, and
+balance entropy against open completions, as the archive does on every contact.
 
 \paragraph{The remaining link.} The records give order, counts and coordinates. A measured
 length and a measured duration on the same events are open. For the view of
-Section~\ref{sec:insideout} this is one signal that returns from B. For gravity, one area
-survey and one independent clock have to read the same events as the source counter, in
-ten frames.
-
-\paragraph{Running the model.} In the root folder of the public repository
-\cite{ophrepo}, the first of the commands
-\begin{verbatim}
-python3 -m model --level 1 --observer 0
-python3 -m model --full
-\end{verbatim}
-prints what observer \(0\) of Section~\ref{sec:worked} met at its three gateways and the
-version that sealed its journal, and the second checks the law and the complete spheres of
-levels \(1\) to \(4\). Table~\ref{tab:check} says where every step
-can be checked.
+Section~\ref{sec:insideout} this is one signal that returns from B. For gravity, one
+survey of areas and one independent clock have to read the same events as the counter of
+the source, for observers in ten states of motion.
 
 \begin{table}[!ht]
 \centering
-\small
+\footnotesize
 \caption{Where to check each step. The entries on the right are links.}
 \label{tab:check}
-\begin{tabular}{@{}L{7.1cm}L{2.1cm}L{6.1cm}@{}}
+\begin{tabular}{@{}L{6.1cm}L{2.9cm}L{6.6cm}@{}}
 \toprule
 Step & Kind & Source\\
 \midrule
 The law, Section~\ref{sec:law} & model & \lawref{SPEC.md}{specification},
-\lawref{dynamics.py}{the rule as a program}\\
+\lawref{dynamics.py}{the rule as a program}, \lawref{checks.py}{its checks}\\
+Local balancing, Proposition~\ref{prop:balance} & proved, Lean &
+\leanref{ObserverPatchHolography/DirectedSeamRepair}{two\_mul\_quadratic\_drop}\\
+Port tests and release, Section~\ref{sec:release} & model; proved, Lean &
+\lawref{detector.py}{detector}, \lawref{base/release.py}{release},
+\lawref{readings.json}{recorded and coherent ties},
+\leanref{Screen/PortGramRepairBand}{p3\_repair\_eigen}\\
+Quantum rules, Proposition~\ref{prop:quantum} & proved, Lean; model &
+\leanref{ObserverPatchHolography/Locality/NoSignalling}{ptraceFst\_local\_kraus},
+\leanref{Dynamics/StoneConverse}{finiteStoneConverse\_of\_continuous},
+\leanref{EventAlgebra/NativePublicEventGrammar}{disjoint\_union},
+\lawref{FOUNDATIONS.md}{histories and open trace rule}\\
+A journal is a ball; one outcome for every order \cite{ophConsensus},
+Section~\ref{sec:journal} & proved, Lean &
+\lawref{Consensus.lean}{\lean{Journal.known\_iff}, \lean{Journal.consensus},
+\lean{Pass.one\_outcome}},
+\leanref{Geometry/ObserverReceiptShells}{new\_receipt\_iff\_graph\_shell},
+\leanref{ObserverPatchHolography/AbstractRewriting}{newman\_unique\_nf},
+\leanref{ObservableNormalForms/Exact}{singleton\_fiber\_forces\_normalForm}\\
 The run by hand, Section~\ref{sec:worked} & recorded &
 \lawref{cloud/receipts/level1/manifest.json}{level-\(1\) run}\\
 The archive, Table~\ref{tab:runs} & recorded & \lawref{cloud/RESULTS.md}{results of the
 recorded pass}\\
+Four complete spheres, Table~\ref{tab:spheres} & recorded; proved &
+\lawref{README.md}{replay and exact means}, \lawref{spheres.json}{receipt},
+\lawref{FOUNDATIONS.md}{rings and rotations}\\
+Seven receivers, Table~\ref{tab:receivers} & recorded &
+\lawref{research/holography/receivers/README.md}{receivers and stops},
+\lawref{cloud/receipts/level202-r13952/manifest.json}{level-\(202\) manifest}\\
 Journals fixed by the cut, Proposition~\ref{prop:prefix} & proved, Lean; recorded &
 \lawref{research/holography/receivers/interface/Interface.lean}{\lean{exactPrefix}},
 \lawref{research/holography/receivers/PREFIX.md}{entry by entry}\\
-The network from anonymous words, Proposition~\ref{prop:identify} & proved; recorded &
+Network from words, Proposition~\ref{prop:identify} & proved, Lean; recorded &
+\lawref{research/holography/receivers/interface/Interface.lean}{\lean{identify}},
 \lawref{research/holography/receivers/SURFACE.md}{surface comparisons}\\
+Rings in place of arrivals, Proposition~\ref{prop:rings} & proved, Lean; recorded &
+\lawref{research/holography/receivers/interface/Interface.lean}{\lean{collar},
+\lean{wider}, \lean{interface}}, \lawref{research/holography/receivers/SURFACE.md}{rings}\\
+The observers' distances from the others' records & proved, Lean; recorded &
+\lawref{research/holography/diamonds/Diamonds.lean}{\lean{bracket\_home}},
+\lawref{research/holography/diamonds/README.md}{masked comparison},
+\lawref{research/holography/diamonds/masked.json}{receipt}\\
+Coins the journals do not hold, Proposition~\ref{prop:coins} & proved, Lean; recorded &
+\lawref{research/holography/receivers/interface/FairBits.lean}{\lean{adaptiveFair},
+\lean{nextLoad}, \lean{noDoubleFirst}},
+\lawref{research/holography/receivers/LOADS.md}{readings}\\
+A journal grows like a surface, Section~\ref{sec:surface-counts} & recorded; proved &
+\lawref{research/holography/clocks/wide/README.md}{counts},
+\lawref{research/holography/clocks/README.md}{diamonds}\\
 One count and three coordinates, Theorem~\ref{thm:insideout} & proved, Lean &
 \lawref{research/holography/receivers/InsideOut.lean}{\lean{recover\_read}, \lean{ball},
 \lean{nested}, \lean{translated}, \lean{consistent}}\\
 Codes of all common cells, \eqref{eq:code} and~\eqref{eq:lambda} & recorded &
-\lawref{research/holography/receivers/README.md}{observer coordinates}\\
-Four numbers, Theorem~\ref{thm:four} & proved, Lean &
+\lawref{research/holography/receivers/README.md}{observer coordinates},
+\lawref{research/holography/receivers/glue.json}{receipt},
+\lawref{research/holography/receivers/LOCALITY.md}{the bound \(32(R+1)^2\)}\\
+Four numbers, Theorem~\ref{thm:four} & proved, Lean; recorded &
 \lawref{research/holography/receivers/FourReadings.lean}{\lean{fourIndependent},
-\lean{dimension}}\\
-Clock rate, \eqref{eq:rate} & proved; prepared &
+\lean{dimension}}, \lawref{research/holography/clocks/small/README.md}{complete
+spheres}\\
+Three directions, Section~\ref{sec:three} & proved, Lean; recorded; prepared &
+\lawref{research/holography/diamonds/order.py}{integer check of the order},
+\lawref{research/holography/diamonds/certificate.json}{certificate},
+\lawref{research/holography/cycle/README.md}{fifteen stations},
+\lawref{research/holography/cycle/Panel.lean}{\lean{bounds}},
+\lawref{openwave/echo/Six.lean}{\lean{atLeastThree}}\\
+Clock rate, \eqref{eq:rate}; its algebra in Lean & proved; prepared &
 \lawref{research/holography/common/settled/skytime/Interval.lean}{\lean{return\_rate},
-\lean{rate}}, \lawref{research/holography/common/settled/skytime/README.md}{the three clocks}\\
-Pairs of charges, Section~\ref{sec:charges} & prepared &
+\lean{rate}}, \lawref{research/holography/common/settled/skytime/README.md}{clocks}\\
+Pairs of charges, Section~\ref{sec:charges} & recorded; prepared &
+\lawref{openwave/row_04/PAIR_SITES.md}{the \(352\) pairs},
 \lawref{openwave/row_04/PAIR_WINDOW.md}{late visits},
 \lawref{openwave/row_04/PAIR_AGE.md}{which visit}\\
-Twelve port answers, Section~\ref{sec:charges} & recorded &
+Twelve port answers, Section~\ref{sec:archive} & recorded &
 \lawref{clicks.json}{click rates}\\
-Entropy balance, \eqref{eq:ceiling} & proved, Lean &
+Entropy balance, \eqref{eq:ceiling}; its slope in Lean & proved, Lean &
 \lawref{research/holography/common/settled/relay/Fork.lean}{\lean{full\_slope},
 \lean{count\_balance}}\\
+The same balance on the archive, \eqref{eq:gate} & proved, Lean; recorded &
+\lawref{research/holography/common/loggate/Gate.lean}{\lean{fair}},
+\lawref{research/holography/common/loggate/archives/README.md}{census}\\
 Area at fixed volume, Section~\ref{sec:entropy} & prepared &
-\lawref{research/holography/common/settled/scopes/HELD.md}{forecast, survey and control}\\
+\lawref{research/holography/common/settled/scopes/HELD.md}{forecast, survey and control},
+\lawref{research/holography/common/settled/scopes/held.py}{program},
+\lawref{research/holography/common/settled/scopes/held.json}{counts}\\
 \bottomrule
 \end{tabular}
 \end{table}
+
+\paragraph{Commands.} In the root folder of the public repository \cite{ophrepo}:
+\begin{itemize}[itemsep=1pt, topsep=3pt]
+\item \texttt{python3 -m model} checks the law with its \(637\) columns and
+\(904{,}320\) detector probabilities;
+\item \texttt{python3 -m model -{}-level 1 -{}-observer 0} prints the journal of
+observer~0 on the sphere of Section~\ref{sec:worked};
+\item \texttt{python3 -m model -{}-full} replays the four complete spheres with
+their journals and the exact means of Table~\ref{tab:spheres};
+\item \texttt{python3 -m model.candidate\_laws.reciprocal\_seam\_v5.cloud.report
+-{}-check}\newline checks Table~\ref{tab:runs} against the run manifests;
+\item \texttt{python3 -m pytest -q model/candidate\_laws/reciprocal\_seam\_v5}
+runs the readers of every section.
+\end{itemize}
+The folders linked in Table~\ref{tab:check} hold the program and the receipt of
+each reading. Where a reading needs the full archive, its page gives the command
+and the input digest.
+
+\section{Relation to established work}
+\label{sec:relation}
+
+\begin{intuition}
+The idea that the world might be a computation is older than this paper, and so
+is the idea that it might be written on a surface. What this paper adds is one
+small law that can be run in full, the records it writes, and the proofs that tie
+those records to what observers see. Each idea taken from others is named here,
+with what is the same and what is different.
+\end{intuition}
+
+\paragraph{Computing space.} Zuse proposed that physical space is a computing
+automaton whose cells pass information to their neighbours \cite{Zuse1969}.
+Fredkin built on reversible universal cellular automata a programme he called
+digital mechanics and later digital philosophy, in which the state of the world is
+finite and digital and its evolution is a reversible local rule
+\cite{Fredkin1990,Fredkin2003}. Wheeler's ``it from bit'' put the answers to
+yes-or-no questions, registered by observers, at the root of physics
+\cite{Wheeler1990}. OPH takes from them that a law of physics can be a local rule
+on finite records, and from Wheeler that what observers register comes first. The
+reciprocal seam law is a cellular automaton on the cells of a sphere. Its repair is
+reversible, as Fredkin's rules are, but it is no permutation of states: a tie has
+two outcomes with amplitude \(1/\sqrt2\) each, and the records obey the quantum
+rules of Section~\ref{sec:quantum}.
+
+\paragraph{Observers first, and objectivity as agreement.} Markus M\"uller
+proposes to start physics from the states of an observer and to derive the
+regularities of an external world from algorithmic probability
+\cite{Mueller2020}. Zurek's quantum Darwinism explains objectivity by the many
+fragments of an environment that hold redundant records of one pointer state
+\cite{Zurek2009}. OPH shares the order of explanation: observers and their
+records come first, and an objective fact is a record on which many agree. It
+differs in the means. Here the observers are the cells of one executed law,
+the agreed records are proved to be the same for every order of work
+\cite{ophConsensus}, and they are journals that anyone can recompute from the
+surface (Section~\ref{sec:surface}).
+
+\paragraph{A deterministic layer.} 't~Hooft holds that quantum mechanics describes a
+deterministic cellular automaton whose evolution permutes the states of an
+ontological basis \cite{tHooft2016}. The law shares his starting point, a local
+automaton with discrete states and a reversible step. It does not assume a
+deterministic layer under the coin: the coin is part of the law, and
+Proposition~\ref{prop:coins} counts the fair coins that later records keep.
+
+\paragraph{Wolfram's models and causal invariance.} Wolfram's book explored how
+simple programs produce complex behaviour \cite{Wolfram2002}. His class of models
+of 2020 takes space to be a hypergraph that a rewriting rule keeps changing, time
+to be the progress of the rewriting, and dimension to be the growth rate of balls
+in the hypergraph \cite{Wolfram2020}. Gorard showed that causal invariance, the
+property that every order of applying the rule gives the same causal graph,
+amounts to a discrete form of general covariance, and that a set of conditions on
+a discrete Ricci tensor gives a discrete form of the Einstein equations
+\cite{GorardRel2020}; a companion paper treats quantum mechanics on the multiway
+system, with observers as foliations of it \cite{GorardQM2020}. The executable
+model owes much to this programme: a fixed rule and no external time, observers
+inside the computation, an outcome that does not depend on the order of updates,
+and dimension read from the growth of balls. It differs in four places. The screen
+is a fixed finite sphere, the level-\(202\) icosahedron, and the law repairs the
+contents of its cells; no network grows. Independence of the order is no property
+to be checked rule by rule: the consensus paper proves that every order of service
+that respects the ballots leaves the same stocks, seam records and journals
+\cite{ophConsensus}. Space is not the network: the journal of one observer grows
+like a surface (Section~\ref{sec:surface-counts}), and a three-dimensional view
+appears only when several observers compare counts (Theorem~\ref{thm:insideout}).
+And the primary data are the records of named observers and their comparisons,
+from which any geometry is reconstructed.
+
+\paragraph{Logical clocks and causal sets.} Lamport ordered the events of a
+distributed system by the relation ``could have heard of'' and counted them with
+logical clocks \cite{Lamport1978}. A journal version is such a clock: version
+\(r\) holds what could have reached the cell in \(r\) rounds. Causal set theory
+proposes that a partial order of events, with their number as the measure of
+volume, is the whole of spacetime geometry \cite{BLMS1987}. The journals supply
+order and counts. This paper adds that four counts give one count and three
+coordinates in nested balls about each observer (Theorem~\ref{thm:insideout}),
+that fewer will not do (Theorem~\ref{thm:four}), and that counts leave distances
+free until a timed signal fixes them (Section~\ref{sec:free}).
+
+\paragraph{The holographic principle.} 't~Hooft and Susskind proposed that what
+happens in a region can be written on its boundary, about one degree of freedom
+per Planck area \cite{tHooft1993,Susskind1995}. OPH takes the screen from this
+idea. Here the screen is the computing substrate and the boundary of no given
+space, and Section~\ref{sec:insideout} shows how a three-dimensional view about
+each observer is read from records kept on a two-dimensional surface. The screen
+and spacetime papers develop the field and the geometry \cite{ophMicro,ophEinstein}.
+
+\subsection{Records, measurement and quantum field theory}
+
+A report of a contact is a measurement record in the sense of von~Neumann and
+L\"uders \cite{vonNeumann1932,Luders1951}. The nine load pairs are orthogonal
+projectors \(P_k\) that add up to the identity; outcome \(k\) has probability
+\(\operatorname{tr}(\rho P_k)\), and a report that is kept but not read leaves
+the stocks in \(\sum_kP_k\rho P_k\). A journal entry is the same kind of record,
+copied from neighbour to neighbour. The event-algebra paper proves these rules for
+finite partitions in Lean \cite{ophEvents}. What OPH adds is that the law writes
+its records itself, so a measurement is part of the dynamics and needs no outside
+apparatus, and that the trace rule is given with the law: its derivation from
+recorded frequencies alone is open (Section~\ref{sec:quantum}).
+
+Each register is a tensor factor, so the operators on a set of registers form a
+matrix algebra. The algebra of a larger set contains those of its parts, and the
+algebras of disjoint sets commute. These are the isotony and locality axioms of
+Haag and Kastler \cite{HaagKastler1964}, for a net indexed by sets of registers in
+place of regions of spacetime, and part (a) of Proposition~\ref{prop:quantum} is
+the no-signalling statement that goes with them. The axioms of covariance and of
+positive energy have no counterpart on the screen, where no spacetime is given.
+Part (b) is Stone's theorem \cite{Stone1932} read backwards in finite dimension.
+
+The electric readings of the seams make a field on the screen. With its declared
+step and quantization, the screen paper proves that the smeared readings of the
+ground state converge, as the screen is refined, to those of the free massless
+field on the surface of the sphere \cite{ophMicro}: a free field in \(2+1\)
+dimensions, two of surface and one of the observer's own count, which matches the
+growth of the journals in Section~\ref{sec:surface-counts}. The spacetime paper
+builds the \(3+1\)-dimensional description from the comparisons of many observers
+\cite{ophEinstein}. What is the same is the field equation and its correlations.
+What OPH adds is where the field comes from, the records written by the repair
+law, and whose count serves as time.
 
 \section*{Statements and declarations}
 
@@ -938,15 +1775,30 @@ benefit from this work. These relationships are disclosed. The authors declare
 no other competing interests.
 
 \noindent\textbf{Data availability.}
-The model documents, executable sources and computed results supporting this
-study are available in the public OPH repository \cite{ophrepo}, the run
-archives in the public data register \cite{rsdata}, and the reconstruction and
-replays in the Large Defect Collider \cite{ldcworld}. The manifest of the
-level-\(202\) run has the SHA-256 digest
-{\footnotesize\texttt{e19aabc637ba02465c032deec7656346\allowbreak8ba489a48b94d65d6d530af503b7459a}}.
+The model, its sources and the computed results are in the public OPH repository
+\cite{ophrepo}, the run archives in the public data register \cite{rsdata}, the replays in
+the Large Defect Collider \cite{ldcworld}. The whole spheres use seed
+\(2026120113\) and the cut seed \(2026120202\), shot \(0\). The SHA-256 digests of
+the run manifests are:
+
+\smallskip
+\noindent{\footnotesize
+\begin{tabular}{@{}lrrl@{}}
+Run & Files & Bytes & SHA-256 of the manifest\\
+\hline
+level 1 & 20 & 26{,}528 & \texttt{464bb991a20658c92f919cbe7994b8a3a74c897bb52b8b8f4645b283bd26accc}\\
+level 2 & 21 & 147{,}681 & \texttt{99e86256181f142248650516a51807caf5f6bbc4341a97c15328f0b4a718d807}\\
+level 3 & 21 & 1{,}591{,}228 & \texttt{27d2885e379fd3a3a09e00d6f90ce41de0528bd15fa675a27fdffa66bdc31c4e}\\
+level 4 & 21 & 25{,}112{,}156 & \texttt{74d873e58f2edb1e7c263de43d7ddc32ce76d0c77cc1700c37ca51548cc8cacf}\\
+level 8 & 20 & 164{,}381{,}493 & \texttt{0efad870003bf1f8ebaf2529adb8f1586a8a48688b923d940d2b25bb25a82eb7}\\
+level 10 & 20 & 2{,}629{,}732{,}225 & \texttt{f08c68dc0f6df2f934486bf2461edbc318283a85d58f12522b5bc876b05e7667}\\
+level 202, cut & 41 & 40{,}583{,}643{,}042 & \texttt{e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a}\\
+campaign & & & \texttt{444802462d61062fa3ce4969997db5b008208a4d37e0c8d08a8825509cea250b}\\
+\end{tabular}}\par
+\smallskip
 
 \noindent\textbf{Corresponding author.}
-Correspondence should be addressed to Bernhard Mueller,
+Bernhard Mueller,
 \href{mailto:info@floatingpragma.ai}{\nolinkurl{info@floatingpragma.ai}}.
 
 \begin{thebibliography}{99}
@@ -991,6 +1843,109 @@ spheres of levels 1, 2, 3, 4, 8 and 10 and the level-202 cut}, 2026.
 Pragma Research, \emph{The Large Defect Collider: Holographic World of the
 reciprocal seam law}, 2026.
 \href{https://ldc.floatingpragma.ai/v5/?mode=world}{\nolinkurl{https://ldc.floatingpragma.ai}}.
+
+\bibitem{ophEvents}
+B.~M\"uller,
+\emph{Verified Projection-Event Calculus in Lean~4: Bundled Arbitrary-Partition
+Pinching, L\"uders Retractions, and CHSH Interoperability}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/extra/machine_checked_finite_event_algebras.pdf}.
+
+\bibitem{Zuse1969}
+K.~Zuse, \emph{Rechnender Raum}, Schriften zur Datenverarbeitung~1, Vieweg,
+Braunschweig, 1969. \url{https://doi.org/10.1007/978-3-663-02723-2}.
+
+\bibitem{Fredkin1990}
+E.~Fredkin, ``An informational process based on reversible universal cellular
+automata,'' \emph{Physica D} \textbf{45} (1990), 254--270.
+\url{https://doi.org/10.1016/0167-2789(90)90186-S}.
+
+\bibitem{Fredkin2003}
+E.~Fredkin, ``An introduction to digital philosophy,'' \emph{International Journal
+of Theoretical Physics} \textbf{42} (2003), 189--247.
+\url{https://doi.org/10.1023/A:1024443232206}.
+
+\bibitem{Wheeler1990}
+J.~A.~Wheeler, ``Information, physics, quantum: the search for links,'' in
+W.~H.~Zurek (ed.), \emph{Complexity, Entropy and the Physics of Information},
+Addison-Wesley, 1990.
+
+\bibitem{Mueller2020}
+M.~P.~M\"uller, ``Law without law: from observer states to physics via
+algorithmic information theory,'' \emph{Quantum} \textbf{4} (2020), 301.
+\url{https://doi.org/10.22331/q-2020-07-20-301}. arXiv:1712.01826.
+
+\bibitem{Zurek2009}
+W.~H.~Zurek, ``Quantum Darwinism,'' \emph{Nature Physics} \textbf{5} (2009),
+181--188. \url{https://doi.org/10.1038/nphys1202}. arXiv:0903.5082.
+
+\bibitem{Myrheim1978}
+J.~Myrheim, \emph{Statistical geometry}, CERN preprint CERN-TH-2538, 1978.
+\url{https://cds.cern.ch/record/293594}.
+
+\bibitem{Meyer1989}
+D.~A.~Meyer, \emph{The dimension of causal sets}, PhD thesis, Massachusetts
+Institute of Technology, 1989. \url{https://hdl.handle.net/1721.1/14328}.
+
+\bibitem{tHooft2016}
+G.~'t~Hooft, \emph{The Cellular Automaton Interpretation of Quantum Mechanics},
+Fundamental Theories of Physics~185, Springer, Cham, 2016.
+\url{https://doi.org/10.1007/978-3-319-41285-6}. arXiv:1405.1548.
+
+\bibitem{Wolfram2002}
+S.~Wolfram, \emph{A New Kind of Science}, Wolfram Media, Champaign, 2002.
+ISBN 1-57955-008-8.
+
+\bibitem{Wolfram2020}
+S.~Wolfram, ``A class of models with the potential to represent fundamental
+physics,'' \emph{Complex Systems} \textbf{29} (2020), 107--536.
+\url{https://doi.org/10.25088/ComplexSystems.29.2.107}. arXiv:2004.08210.
+
+\bibitem{GorardRel2020}
+J.~Gorard, ``Some relativistic and gravitational properties of the Wolfram model,''
+\emph{Complex Systems} \textbf{29} (2020), 599--654.
+\url{https://doi.org/10.25088/ComplexSystems.29.2.599}. arXiv:2004.14810.
+
+\bibitem{GorardQM2020}
+J.~Gorard, ``Some quantum mechanical properties of the Wolfram model,''
+\emph{Complex Systems} \textbf{29} (2020), 537--598.
+\url{https://doi.org/10.25088/ComplexSystems.29.2.537}.
+
+\bibitem{Lamport1978}
+L.~Lamport, ``Time, clocks, and the ordering of events in a distributed system,''
+\emph{Communications of the ACM} \textbf{21} (1978), 558--565.
+\url{https://doi.org/10.1145/359545.359563}.
+
+\bibitem{BLMS1987}
+L.~Bombelli, J.~Lee, D.~Meyer and R.~D.~Sorkin, ``Space-time as a causal set,''
+\emph{Physical Review Letters} \textbf{59} (1987), 521--524.
+\url{https://doi.org/10.1103/PhysRevLett.59.521}.
+
+\bibitem{tHooft1993}
+G.~'t~Hooft, ``Dimensional reduction in quantum gravity,'' 1993.
+arXiv:gr-qc/9310026.
+
+\bibitem{Susskind1995}
+L.~Susskind, ``The world as a hologram,'' \emph{Journal of Mathematical Physics}
+\textbf{36} (1995), 6377--6396. \url{https://doi.org/10.1063/1.531249}.
+
+\bibitem{vonNeumann1932}
+J.~von~Neumann, \emph{Mathematische Grundlagen der Quantenmechanik}, Springer,
+Berlin, 1932.
+
+\bibitem{Luders1951}
+G.~L\"uders, ``\"Uber die Zustands\"anderung durch den Me\ss proze\ss,''
+\emph{Annalen der Physik} (6.~Folge) \textbf{8} (1951), 322--328.
+\url{https://doi.org/10.1002/andp.19504430510}.
+
+\bibitem{HaagKastler1964}
+R.~Haag and D.~Kastler, ``An algebraic approach to quantum field theory,''
+\emph{Journal of Mathematical Physics} \textbf{5} (1964), 848--861.
+\url{https://doi.org/10.1063/1.1704187}.
+
+\bibitem{Stone1932}
+M.~H.~Stone, ``On one-parameter unitary groups in Hilbert space,''
+\emph{Annals of Mathematics} \textbf{33} (1932), 643--648.
+\url{https://doi.org/10.2307/1968538}.
 
 \end{thebibliography}
 

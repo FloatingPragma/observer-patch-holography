@@ -19,6 +19,7 @@
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
 
 \newcommand{\Tr}{\operatorname{Tr}}
 \newcommand{\E}{\mathbb E}
@@ -40,12 +41,12 @@ Transfer Interface for OPH Sources}
 \begin{abstract}
 The microwave sky is computed with equations for light that streams freely between meetings with electrons. Suppose a photon is
 known only by the records it leaves, one place and one direction after another. When may such a chain of records be replaced by
-the standard equations? We give two conditions and an explicit error. The average step has to follow a light ray, and the random
-scatter that piles up per unit time has to vanish. Steps that are right on average are insufficient, because leftover scatter
-turns the beam into a slowly spreading cloud. Adding electrons that pass on the sideways part of the light gives the full
-polarized equations, the speed of sound in the hot early universe, and the rate at which small ripples fade. A process in
-which every step is as likely as the step back can never play the photon. Spacetime, electrons and their strength of
-scattering are supplied.
+the standard equations? We give two conditions and an explicit error: the average step has to follow a light ray, and the random
+scatter that piles up per unit time has to vanish; leftover scatter turns a beam into a spreading cloud. Adding electrons that pass
+on the sideways part of the light gives the polarized equations that microwave codes integrate, the speed of sound in the early
+universe, where its peaks fall and below which length ripples fade, and the integral along the line of sight that turns the sound
+into the sky. A process without memory in which every step is as likely as the step back can never play the photon. Spacetime,
+electrons and their strength of scattering are supplied.
 \end{abstract}
 
 \section{The argument in one page}
@@ -60,23 +61,24 @@ known by its records is in the same position.
 \begin{enumerate}[leftmargin=2em,itemsep=2pt,topsep=4pt]
 \item A chain of records stays close to a ray when its average step follows the ray and its scatter per unit time is small. The
 error bound is explicit, and the second condition cannot be dropped (Theorem~\ref{thm:ray}). \tagProved
-\item A free electron answers light like a ball on a spring: it is shaken across the light's path and sends light out across its
-own motion. This is the Thomson pattern, with its measured strength. \tagSupplied
-\item Chains with such meetings converge to the polarized transport equation that microwave codes solve
-(Theorem~\ref{thm:meetings}). \tagProved
-\item A meeting keeps part of the pattern it receives. It multiplies the uneven part of the incoming field by \(7/10\), and the
-total unevenness grows by \(4/3\) (Theorem~\ref{thm:memory}). \tagProved
+\item A free electron answers light like a ball on a spring, in the Thomson pattern with its measured strength. \tagSupplied
+\item Chains with such meetings converge to the polarized transport equation of the microwave codes (Theorem~\ref{thm:meetings}),
+whose angular hierarchy meetings feed only in its three lowest patterns (Proposition~\ref{prop:hierarchy}). \tagProved
+\item A meeting keeps \(7/10\) of the uneven part of the shake it receives, and repeated meetings raise the unevenness of the
+brightness by a factor of \(4/3\) (Theorem~\ref{thm:memory}). \tagProved
 \item Frequent meetings make light and matter one fluid with sound speed \(1/\sqrt{3(1+R)}\), and ripples fade at a rate that
-carries the memory of step~4 (Theorem~\ref{thm:sound}). \tagProved
-\item A process in which every step is as likely as the step back never becomes a ray
-(Proposition~\ref{prop:reversible}). \tagProved
-\item The remaining link is a chain of the model's own records that meets the two conditions of step~1. \tagOpen
+carries the memory of step~4 (Theorem~\ref{thm:sound}). The sound horizon places the peaks, the damping length ends them
+(Corollary~\ref{cor:peaks}), and one integral along the line of sight turns the sound into the sky (Proposition~\ref{prop:los}).
+\tagProved
+\item A memoryless process in which each step is as likely as the step back never becomes a ray (Proposition~\ref{prop:reversible}).
+\tagProved
+\item The remaining link is a chain of the model's own records that meets both conditions of step~1. \tagOpen
 \end{enumerate}
 
 \begin{figure}[ht]
 \centering
 \begin{tikzpicture}
-\begin{scope}[x=1.22cm,y=1.55cm]
+\begin{scope}[x=1.22cm,y=1.25cm]
   \fill[ophnative!13] plot[smooth] coordinates {(0,0.000) (0.5,0.304) (1,0.572) (1.5,0.822) (2,1.050) (2.5,1.253) (3,1.429)
     (3.5,1.578) (4,1.702) (4.5,1.804) (5,1.889) (5.5,1.964) (6,2.035)}
     -- plot[smooth] coordinates {(6,1.695) (5.5,1.638) (5,1.579) (4.5,1.508) (4,1.424) (3.5,1.318) (3,1.189) (2.5,1.033)
@@ -103,7 +105,7 @@ carries the memory of step~4 (Theorem~\ref{thm:sound}). \tagProved
   \node[font=\footnotesize,text=ophdeclared,anchor=north west,align=left] at (3.45,0.95) {same average step,\\scatter piles up};
   \node[font=\small\bfseries] at (3.1,2.62) {from records to a ray};
 \end{scope}
-\begin{scope}[shift={(10.0,0)},x=1cm,y=1.06cm]
+\begin{scope}[shift={(10.0,0)},x=1cm,y=0.86cm]
   \draw[black!70,line width=0.6pt,->,>=Stealth] (0,0)--(5.0,0);
   \draw[black!70,line width=0.6pt] (0,0)--(0,3.3);
   \foreach \y/\l in {3/1,2/{0.1},1/{0.01},0/{0.001}} {\draw[black!14] (0,\y)--(4.8,\y);
@@ -122,15 +124,22 @@ carries the memory of step~4 (Theorem~\ref{thm:sound}). \tagProved
 \caption{Left: two chains of records with the same average step as the grey ray. The shaded band is \(\pm2\sqrt{\varepsilon T}\)
 for the blue chain, whose scatter per unit time is \(\varepsilon\). The orange chain has thirty times more and drifts away.
 Right: the unevenness of the light's brightness after 0, 1, 2 and 3 meetings, with the polarization carried on and with the
-polarization scrambled before every meeting (Theorem~\ref{thm:memory}).}
+polarization scrambled before every meeting (Theorem~\ref{thm:memory}). After two meetings the first carries seven times as much.}
 \label{fig:ray}
 \end{figure}
 
-In Observer Patch Holography (OPH) the native observers are the cells of a sphere. They compare and repair by one rule, the
-reciprocal seam law~\cite{ophExecutable}, and their settled records on the surface are read as one four-dimensional spacetime with
-gravity that all observers share. This paper serves that reconstruction: it says when records inside the shared spacetime may be
-treated as light. The theorems do not use the model. They hold for photon records of any origin. The standard transport equations
-and their use are textbook material~\cite{mabertschinger,dodelson}.
+\paragraph{What becomes natural.} In Observer Patch Holography (OPH) the native observers are the cells of a sphere that compare
+and repair by one rule, the reciprocal seam law~\cite{ophExecutable}, and spacetime is what observers reconstruct from their
+settled records. Treat spacetime as a background container and a puzzle arises: why should records of exchanges obey the
+transport equations of a fluid of light on a given spacetime? With the records first it has a plain reason. A chain of records,
+one place and one direction after another, reads as a ray when its average step follows the ray and its sidesteps per unit time
+die out, as for the hiker (Theorem~\ref{thm:ray}). With meetings the same chain obeys the polarized
+equation of the codes (Theorem~\ref{thm:meetings}), a meeting remembers the sideways shake it receives
+(Theorem~\ref{thm:memory}), and frequent meetings give sound, its peaks and its fading (Theorem~\ref{thm:sound},
+Corollary~\ref{cor:peaks}). A process that only evens out differences cannot play light (Proposition~\ref{prop:reversible}). The
+theorems hold for photon records of any origin; the equations are textbook material~\cite{mabertschinger,dodelson}, and
+Section~\ref{sec:relation} names their authors. Whether the electric records of the reciprocal seam law form such a chain is the
+remaining link (Section~\ref{sec:remains}).
 
 \section{From records to a ray}
 
@@ -156,14 +165,15 @@ Let \(b\) change by at most \(\Lambda|z-z'|\) between two points, let the ray sa
  \Big(\E\max_{j\le N}|Z_j-z(\tau_j)|^2\Big)^{1/2}\ \le\ e^{\Lambda T}\Big[\big(\E|Z_0-z(0)|^2\big)^{1/2}
  +T\big(\delta+\tfrac12Kh\big)+2\sqrt{\varepsilon T}\Big] .
 \]
-The last term cannot be removed: for \(b=0\), \(e=0\) and \(\E|\xi_{j+1}|^2=\varepsilon h\) the mean square distance at time
-\(T\) is exactly \(\varepsilon T\).
+The last term cannot be removed: for \(b=0\), \(e=0\), an exact start and \(\E|\xi_{j+1}|^2=\varepsilon h\) the mean square
+distance at time \(T\) is exactly \(\varepsilon T\). \tagProved
 \end{theorem}
 
 \begin{intuition}
 Every number in the bound is one way to miss the trail: a wrong start, a wrong average step, steps too long for a bend in the
 trail, and sidesteps that pile up. The first three can be repaired by care. The last needs a process whose scatter per unit time
-really goes away. A photon that keeps even a little of it belongs to a spreading cloud, and a sharp flash would arrive blurred.
+really goes away. A photon that keeps even a little of it belongs to a spreading cloud, smooth if the single steps shrink and
+jumpy if they do not, and a sharp flash would arrive blurred. Nothing here asks what the photon is made of.
 \end{intuition}
 
 \begin{proof}
@@ -178,12 +188,9 @@ special case \(Z_N-Z_0=M_N\) with \(\E|M_N|^2=\varepsilon T\).
 \end{proof}
 
 \paragraph{Many photons.} Let \(f\) count photons per volume of places and momenta. Light on a smooth background follows
-\(\dot x=\partial H/\partial p\), \(\dot p=-\partial H/\partial x\) for some \(H(\tau,x,p)\), and such a flow preserves volume.
-So \(f\) is constant along every ray,
-\[
- \partial_\tau f+b\cdot\nabla f=0 ,
-\]
-and a swarm of record chains reproduces this cloud within the distance of the theorem.
+\(\dot x=\partial H/\partial p\), \(\dot p=-\partial H/\partial x\) for some \(H(\tau,x,p)\), a flow that preserves volume, so
+\(\partial_\tau f+b\cdot\nabla f=0\) along every ray, and a swarm of record chains reproduces this cloud within the distance of the
+theorem.
 
 \paragraph{Rays in the early universe.} We supply the metric of a nearly uniform expanding universe,
 \(\dd s^2=a^2[-(1+2\psi)\dd\tau^2+(1-2\phi)\dd x^2]\), with small potentials \(\psi,\phi\). To first order
@@ -195,16 +202,15 @@ the gravitational shift of the light's energy and the bending of its path.
 
 \paragraph{What a receiver can test.} With \(b\) known, the spread of arrival times of a short flash measures \(\varepsilon\).
 Light that has travelled for \(2\cdot10^{17}\) seconds, more than six billion years, and arrives within one second requires
-\(\varepsilon\) below \(5\cdot10^{-18}\) seconds. Short gamma-ray bursts reach this class~\cite{grb}. The second condition is
-therefore a sharp demand on every proposal in which light is made of steps.
+\(\varepsilon\) below \(5\cdot10^{-18}\) seconds; short gamma-ray bursts reach this class~\cite{grb}, a sharp demand on every
+proposal in which light is made of steps.
 
 \section{Meeting an electron}
 
 \begin{intuition}
-Picture an electron as a ball on a spring. Light shakes it across the light's path, never along it. The shaken ball sends
-light out in all directions, strongest to where its motion is seen from the side, and none along its own swing. So the new light
-depends on how the old light was shaking. Its direction is new. Its energy is the old one. Part of the pattern of the shaking is
-passed on.
+Picture an electron as a ball on a spring. Light shakes it across the light's path, never along it, and the shaken ball sends
+light out in all directions, strongest where its motion is seen from the side and none along its own swing. The new light has a
+new direction, the old energy, and part of the old pattern of shaking.
 \end{intuition}
 
 The polarization of a photon with direction \(n\) is a positive \(3\times3\) matrix \(\rho\) with trace one and \(\rho n=0\). Let
@@ -221,22 +227,23 @@ polarized photons is a matrix \(F(\tau,x,p)\): its trace is the number of photon
 \begin{theorem}[Chains with meetings]
 \label{thm:meetings}
 Let photons follow chains as in Theorem~\ref{thm:ray}, with polarization turned along with the direction, and let a step that
-begins at \(\tau_j\) be replaced by a meeting with probability \(h\,\Gamma(\tau_j)\). Let \(b\) and \(\Gamma\) be smooth
-with bounded derivatives. Then every smooth reading of the photons at time \(T\) has a mean that differs by at most \(C(h+\delta+\varepsilon)\) from
+begins at \(\tau_j\) be replaced by a meeting with probability \(h\,\Gamma(\tau_j)\). Let all photon energies
+stay between two fixed positive values, let \(b\) and \(\Gamma\) be smooth and bounded there with all derivatives, let the rays
+preserve volume as above, and let \(h,\delta,\varepsilon\le1\). Then every smooth reading of the photons at time \(T\) has a mean that differs by at most \(C(h+\delta+\varepsilon)\) from
 its value in the cloud \(F\) with the same start and
 \begin{equation}
 \label{eq:transport}
  \frac{\mathrm DF}{\mathrm D\tau}=\Gamma\Big[\tfrac32\,P_n\,X\,P_n-F\Big] ,
 \end{equation}
 where \(\mathrm D/\mathrm D\tau\) is the rate of change along the ray. The constant \(C\) depends on \(T\), \(b\), \(\Gamma\) and
-the reading, and not on \(h,\delta,\varepsilon\).
+the reading, and not on \(h,\delta,\varepsilon\). \tagProved
 \end{theorem}
 
 \begin{intuition}
 The right side keeps books. Light leaves a direction because it meets electrons there. Light enters a direction from all others,
 after the part along the new direction has been taken away. Between meetings nothing happens except the walk along the ray. The
-theorem says that this bookkeeping may be trusted for a chain of records as soon as the walk may be trusted. Nothing else about
-the chain matters.
+theorem says that this bookkeeping may be trusted for a chain of records as soon as the walk may be trusted. The bookkeeping is
+Chandrasekhar's polarized transfer with the Rayleigh pattern, here obtained as a limit of records.
 \end{intuition}
 
 \begin{proof}
@@ -283,14 +290,14 @@ Let light with averaged matrix \(X\) be scattered once. The averaged matrix afte
 It keeps the trace, multiplies the symmetric traceless part by \(7/10\) and the antisymmetric part by \(1/2\). Unpolarized light
 with brightness \(1+a\,P_2(\cos\theta)\) leaves with brightness \(1+\frac a{10}P_2(\cos\theta)\). When unevenness is added at a
 constant rate between meetings, its total is \(4/3\) of what is added per mean time between meetings, and \(10/9\) if the polarization
-is scrambled before every meeting.
+is scrambled before every meeting. \tagProved
 \end{theorem}
 
 \begin{intuition}
 Three kinds of pattern behave differently. The brightness as a whole survives fully, the uneven shaking by seven tenths, the
 sense of rotation by one half. Because seven tenths is far more than one tenth, the memory sits mostly in the polarization. An
 observer who measures brightness alone sees less unevenness than the light carries, and a sky without polarization
-would have a different strength of damping.
+would have a different strength of damping. Kaiser found the two factors \(10/9\) and \(4/3\) in 1983.
 \end{intuition}
 
 \begin{proof}
@@ -299,12 +306,12 @@ The average of \(\frac32P_nXP_n\) over directions follows from \(\langle n_in_j\
 \(\frac32[X-\frac23X+\frac1{15}(X+X^{\mathsf T}+\Tr X)]=X'\). The three factors are read off from \(X=1\), a symmetric traceless
 \(X\) and an antisymmetric \(X\). For the unpolarized ripple \(F=\frac12(1+aP_2)P_n\), and
 \(X=\frac13-\frac a{30}\,\mathrm{diag}(-1,-1,2)\). The outgoing brightness is
-\(\frac32\Tr(P_nX)=1+\frac a{20}(3\cos^2\theta-1)\). In the next meetings the matrix pattern is multiplied by \(7/10\) each
-time, so the brightness collects \(1+\frac1{10}\sum_{m\ge0}(\frac7{10})^m=\frac43\). With scrambled polarization it collects
+\(\frac32\Tr(P_nX)=1+\frac a{20}(3\cos^2\theta-1)\). Each further meeting multiplies the matrix pattern by \(7/10\), so the brightness collects \(1+\frac1{10}\sum_{m\ge0}(\frac7{10})^m=\frac43\). With scrambled polarization it collects
 \(\sum_{m\ge0}(\frac1{10})^m=\frac{10}9\).
 \end{proof}
 
 \section{Sound in the early universe}
+\label{sec:sound}
 
 \begin{intuition}
 When meetings are frequent, light cannot run away from the matter. Both move as one fluid. Light pushes, matter adds weight, and a
@@ -313,19 +320,54 @@ crests into troughs. The shorter the wave, the more of it is washed out. The pea
 fading at small angles is the washing.
 \end{intuition}
 
-Take one wave with wave number \(k\). Let \(\delta\) be the relative change of the light's energy density, \(\theta\) and
-\(\theta_b\) the divergences of the velocities of light and matter, \(F_l\) the parts of the brightness pattern that belong to
-the Legendre polynomial \(P_l\), and \(R=3\bar\rho_b/4\bar\rho_\gamma\) the weight of matter per light. Let \(\Pi\) be the
-uneven part of the averaged matrix \(X\), in units that give \(\Pi=F_2\) for unpolarized light. The first angular averages of the transport equation are
+Take one wave \(e^{ik\cdot x}\) with wave number \(k\), and write \(\mu=\hat k\cdot n\). Expand the relative brightness \(F\) and the
+linear polarization \(G\), measured in the plane that contains \(n\) and \(k\), in Legendre polynomials,
+\(F=\sum_l(-i)^l(2l+1)F_lP_l(\mu)\) and likewise \(G\). Then \(\delta=F_0\) is the relative change of the light's energy density,
+\(\theta=\frac34kF_1\) the divergence of its velocity, \(\theta_b\) that of the matter, \(R=3\bar\rho_b/4\bar\rho_\gamma\) the weight
+of matter per light, and \(\Pi=F_2+G_0+G_2\).
+
+\begin{proposition}[The hierarchy]
+\label{prop:hierarchy}
+For one wave, the transport equation with the two terms for moving electrons and gravity is the system
 \[
-\begin{aligned}
- \dot\delta&=-\tfrac43\theta+4\dot\phi , &
- \dot\theta&=k^2\big(\tfrac14\delta-\tfrac12F_2\big)+k^2\psi+\Gamma(\theta_b-\theta) ,\\
- \dot F_2&=\tfrac8{15}\theta-\tfrac35kF_3-\Gamma\big(F_2-\tfrac1{10}\Pi\big) , &
- \dot\theta_b&=-\tfrac{\dot a}a\theta_b+k^2\psi+\tfrac\Gamma R(\theta-\theta_b) .
-\end{aligned}
+ \dot F_l=\tfrac{k}{2l+1}\big[lF_{l-1}-(l+1)F_{l+1}\big]-\Gamma F_l+s_l ,\quad
+ \dot G_l=\tfrac{k}{2l+1}\big[lG_{l-1}-(l+1)G_{l+1}\big]-\Gamma G_l+\tfrac12\Gamma\Pi\big(\delta_{l0}+\tfrac15\delta_{l2}\big),
 \]
-The last one is momentum conservation: what the light loses in a meeting the matter gains.
+with \(s_0=4\dot\phi+\Gamma F_0\), \(s_1=\frac43k\psi+\frac{4\Gamma\theta_b}{3k}\), \(s_2=\frac1{10}\Gamma\Pi\) and \(s_l=0\) for \(l\ge3\).
+Its first three brightness equations read
+\[
+ \dot\delta=-\tfrac43\theta+4\dot\phi ,\qquad
+ \dot\theta=k^2\big(\tfrac14\delta-\tfrac12F_2\big)+k^2\psi+\Gamma(\theta_b-\theta) ,\qquad
+ \dot F_2=\tfrac8{15}\theta-\tfrac35kF_3-\Gamma\big(F_2-\tfrac1{10}\Pi\big) . \tag*{\tagProved}
+\]
+\end{proposition}
+
+\begin{intuition}
+Free flight moves a pattern of directions to its neighbours. Light that travels at an angle to the wave carries the pattern
+along at a speed that depends on the angle, and this shifts the pattern up or down by one step of angular detail. A meeting
+forgets the direction except for the sideways shake, which is a pattern of the second step. So meetings feed only the three
+lowest patterns and wipe out the rest, while free flight hands detail on to finer and finer patterns. This is the hierarchy of
+Ma and Bertschinger that the standard codes integrate.
+\end{intuition}
+
+\begin{proof}
+Along the ray the rate of change of one wave is \(\partial_\tau+ik\mu\). From \(\mu P_l=[(l+1)P_{l+1}+lP_{l-1}]/(2l+1)\) the part of
+\(ik\mu F\) that belongs to \((-i)^l(2l+1)P_l\) is \(-k[lF_{l-1}-(l+1)F_{l+1}]/(2l+1)\), and the same holds for \(G\). Gravity
+adds \(4(\dot\phi-ik\mu\psi)\), and moving electrons add \(4\Gamma\,n\cdot v_b=-4i\Gamma\mu\theta_b/k\); these are the terms \(4\dot\phi\)
+and \(s_1\). A meeting returns \(\frac32P_nXP_n\). For one wave \(X\) is symmetric about \(\hat k\), so \(X=\alpha+\beta\hat k\hat k^{\mathsf T}\).
+A cloud of brightness \(F\) and polarization \(G\) is the matrix \(\frac12(FP_n+GE_n)\) with
+\(E_n=e_\theta e_\theta^{\mathsf T}-e_\varphi e_\varphi^{\mathsf T}\), where \(e_\theta\) lies in the plane of \(n\) and \(k\).
+Both \(\hat k^{\mathsf T}P_n\hat k\) and \(\hat k^{\mathsf T}E_n\hat k\) equal \(1-\mu^2=\frac23(P_0-P_2)\), and
+\(\langle P_lP_m\rangle=\delta_{lm}/(2l+1)\). Hence \(\Tr X=F_0\), \(\hat k^{\mathsf T}X\hat k=\frac13(F_0+F_2+G_0+G_2)\) and
+\(\beta=\frac12(3\hat k^{\mathsf T}X\hat k-\Tr X)=\frac12\Pi\). The returned light has brightness
+\(\frac32\Tr(P_nX)=\frac32(\Tr X-\alpha-\beta\mu^2)=F_0-\frac12\Pi P_2\) and polarization
+\(\frac32\beta(1-\mu^2)=\frac12\Pi(P_0-P_2)\). Reading off the coefficients of \((-i)^l(2l+1)P_l\) gives \(\Gamma F_0\) and
+\(\frac1{10}\Gamma\Pi\) for the brightness and \(\frac12\Gamma\Pi\) and \(\frac1{10}\Gamma\Pi\) for the polarization. The three displayed
+equations are the cases \(l=0,1,2\), multiplied by \(1\), \(\frac34k\) and \(1\).
+\end{proof}
+
+The matter is pushed by what the light loses in a meeting, so momentum conservation gives
+\(\dot\theta_b=-\tfrac{\dot a}a\theta_b+k^2\psi+\tfrac\Gamma R(\theta-\theta_b)\), with the pressure of the matter neglected.
 
 \begin{theorem}[Sound speed and fading]
 \label{thm:sound}
@@ -335,14 +377,14 @@ Let the background and the potentials be constant, and let meetings be frequent,
  c_s=\frac1{\sqrt{3(1+R)}} ,\qquad
  \gamma=\frac{k^2}{6(1+R)\,\Gamma}\Big[\frac{R^2}{1+R}+\frac{16}{15}\Big] ,
 \]
-both up to relative corrections of order \(k^2/\Gamma^2\). With scrambled polarization \(16/15\) is replaced by \(8/9\).
+both up to relative corrections of order \(k^2/\Gamma^2\). With scrambled polarization \(16/15\) is replaced by \(8/9\). \tagProved
 \end{theorem}
 
 \begin{intuition}
-The sound speed is the number that microwave observers read from the spacing of the peaks. More matter makes the fluid heavier
+The sound speed sets the spacing of the peaks on the microwave sky. More matter makes the fluid heavier
 and the sound slower. The fading has two causes: light slips a little past the matter, and light leaks from crest to trough. The
 second part carries the memory of the meetings. So one number on the sky tests whether photons keep their polarization from
-one meeting to the next.
+one meeting to the next. The sound waves are those of Peebles and Yu, the fading is Silk's.
 \end{intuition}
 
 \begin{proof}
@@ -363,15 +405,84 @@ The first two terms are an oscillation with \(\omega=kc_s\). In the last, \(\ddd
 and so \(\frac{16}{15}\) by \(\frac89\).
 \end{proof}
 
-For the matter density inferred from the microwave sky \(R\approx0.62\) when the light was released. The sound speed is then
-\(0.45\) of the speed of light. Scrambled polarization would lower the fading rate \(\gamma\) by \(14\%\).
+The matter density inferred from the microwave sky gives \(R\approx0.62\) when the light was released. Then the sound speed is
+\(0.45\) of the speed of light, and scrambling would lower \(\gamma\) by \(14\%\).
+
+\begin{corollary}[Peaks and the damping length]
+\label{cor:peaks}
+Let meetings be frequent and let \(R\), \(\psi\) and \(\phi\) change slowly compared with one swing. To leading order in
+\(k/\Gamma\) the quarter \(\Theta=\delta/4\) obeys
+\[
+ \frac{\mathrm d}{\mathrm d\tau}\big[(1+R)\dot\Theta\big]+\frac{k^2}3\,\Theta
+ =-\frac{k^2}3(1+R)\,\psi+\frac{\mathrm d}{\mathrm d\tau}\big[(1+R)\dot\phi\big] .
+\]
+Its free swings are \((1+R)^{-1/4}\cos(kr_s+\varphi_0)\) with the \emph{sound horizon} \(r_s(\tau)=\int_0^\tau c_s\,\mathrm d\tau'\), and the
+next order multiplies them by \(e^{-k^2/k_D^2}\) with
+\[
+ k_D^{-2}=\int_0^\tau\frac{\mathrm d\tau'}{6(1+R)\,\Gamma}\Big[\frac{R^2}{1+R}+\frac{16}{15}\Big] . \tag*{\tagProved}
+\]
+\end{corollary}
+
+\begin{intuition}
+The same sound, in a universe that slowly grows. Every wave has swung through the angle \(kr_s\) when the light is released. Waves that
+are caught at the top or the bottom of a swing, \(kr_s\) near a multiple of \(\pi\) for a wave that started at rest, are the peaks of the
+microwave sky. Waves shorter than the damping length have been washed out. Driving by the potentials and the projection onto the
+sky shift the peaks a little, and the full hierarchy accounts for that.
+\end{intuition}
+
+\begin{proof}
+With \(\theta_b=\theta\) and \(F_2=0\) at leading order, add the light equation of Proposition~\ref{prop:hierarchy} to \(R\) times the
+matter equation. The meeting terms cancel, and \(\dot R=R\,\dot a/a\) because \(R\) grows with \(a\), so
+\(\frac{\mathrm d}{\mathrm d\tau}[(1+R)\theta]=\frac14k^2\delta+(1+R)k^2\psi\). The first equation gives \(\theta=-3(\dot\Theta-\dot\phi)\); inserting
+it and dividing by \(-3\) gives the oscillator. For \(\frac{\mathrm d}{\mathrm d\tau}(m\dot\Theta)+K\Theta=0\) with slowly changing \(m=1+R\) and
+\(K=k^2/3\), the free swings have phase \(\int\sqrt{K/m}\,\mathrm d\tau=kr_s\) and amplitude proportional to \((mK)^{-1/4}\). Theorem~\ref{thm:sound}
+gives the damping rate \(\gamma\) at each moment, and the amplitude collects the factor \(e^{-\int\gamma\,\mathrm d\tau}=e^{-k^2/k_D^2}\).
+\end{proof}
+
+\section{From the last meeting to the sky}
+
+\begin{intuition}
+Light that we receive today met its last electron at some moment and then flew freely. So our sky shows the pattern at the
+last meetings, seen from far away, where a ripple of one wave length covers one angle. Adding up the last meetings with their
+chances gives the sky. This is the line-of-sight integral of Seljak and Zaldarriaga.
+\end{intuition}
+
+Let \(\kappa(\tau)=\int_\tau^{\tau_0}\Gamma\,\mathrm d\tau'\) be the number of meetings ahead of a photon at time \(\tau\), today being
+\(\tau_0\), and let \(g=\Gamma e^{-\kappa}\) be the chance that the last meeting happens at \(\tau\). Let the light be opaque at the
+start, \(e^{-\kappa(0)}=0\), and let \(j_l\) be the spherical Bessel functions.
+
+\begin{proposition}[Along the line of sight]
+\label{prop:los}
+For every \(l\ge2\)
+\[
+ F_l(\tau_0)=\int_0^{\tau_0}\!\mathrm d\tau\,j_l\big(k(\tau_0-\tau)\big)\Big\{g\big[F_0+4\psi+\tfrac14\Pi\big]
+ +\frac4{k^2}\,\frac{\mathrm d(g\theta_b)}{\mathrm d\tau}+\frac3{4k^2}\,\frac{\mathrm d^2(g\Pi)}{\mathrm d\tau^2}
+ +4e^{-\kappa}\big(\dot\psi+\dot\phi\big)\Big\} . \tag*{\tagProved}
+\]
+\end{proposition}
+
+\begin{proof}
+By Proposition~\ref{prop:hierarchy} one wave obeys
+\(\dot F+ik\mu F=4(\dot\phi-ik\mu\psi)+\Gamma\big[F_0-\frac12\Pi P_2-F-4i\mu\theta_b/k\big]\). Multiply by
+\(e^{ik\mu(\tau-\tau_0)-\kappa}\), whose derivative brings in \(ik\mu+\Gamma\), and integrate from the opaque start to today:
+\(F(\tau_0)=\int\mathrm d\tau\,e^{ik\mu(\tau-\tau_0)}\big[4e^{-\kappa}(\dot\phi-ik\mu\psi)+g(F_0-\frac12\Pi P_2-4i\mu\theta_b/k)\big]\). Write
+every factor \(ik\mu\) as \(\partial_\tau\) acting on \(e^{ik\mu(\tau-\tau_0)}\) and integrate by parts, using
+\(P_2=\frac32\mu^2-\frac12\): \(-4ik\mu e^{-\kappa}\psi\) becomes \(4g\psi+4e^{-\kappa}\dot\psi\), \(-4ig\mu\theta_b/k\) becomes
+\(4(g\theta_b)^{\boldsymbol\cdot}/k^2\), and \(-\frac12g\Pi P_2\) becomes \(\frac14g\Pi+\frac3{4k^2}(g\Pi)^{\boldsymbol\cdot\boldsymbol\cdot}\). The
+terms at the start vanish because the light was opaque. Those at \(\tau_0\) are polynomials of degree at most one in \(\mu\) and
+touch only \(l\le1\). Finally \(e^{ik\mu(\tau-\tau_0)}=\sum_l(-i)^l(2l+1)j_l(k(\tau_0-\tau))P_l(\mu)\).
+\end{proof}
+
+The temperature contrast is \(\Theta_l=F_l/4\). Waves with independent random strengths and the spectrum
+\(\Delta^2_\zeta(k)\) of the first ripples give the sky power \(C_l=4\pi\int\frac{\mathrm dk}k\,\Delta^2_\zeta(k)\,|\Theta_l/\zeta|^2\), the
+formula that microwave codes evaluate~\cite{seljakzaldarriaga,camb}.
 
 \section{Who cannot play the photon}
 
 \begin{intuition}
-In a glass of water that has settled, every small move of a molecule is as likely as the move back. A slight excess on one side
-drains away and never overshoots to the other. A light wave does the opposite. At one place it swings up, through zero and
-down, and up again, because a photon remembers where it was going. No mixing process does that, however cleverly it is built.
+In settled water every small move of a molecule is as likely as the move back, and a slight excess on one side drains away
+without overshooting. A light wave swings up, through zero and down at one place, because a photon remembers where it was going.
+Mixing cannot do that.
 \end{intuition}
 
 \begin{proposition}[A relaxing process is no ray]
@@ -380,7 +491,7 @@ Let a stationary process choose each step from its present state alone, and let 
 Compare a reading \(g\) with itself an even number \(m\) of steps later. The correlation
 \(c_m=\E\,[(g_0-\bar g)(g_m-\bar g)]\) is nonnegative and never increases with \(m\). For a ray with uniformly distributed start
 and the reading \(g=\cos(k\cdot x)\) the correlation over a time \(\tau\) is \(\frac12\cos(k\cdot n\,\tau)\), which changes sign.
-So no sequence of such processes with ever shorter steps converges to a ray.
+So no sequence of such processes with ever shorter steps converges to a ray. \tagProved
 \end{proposition}
 
 \begin{proof}
@@ -390,49 +501,69 @@ nonnegative and at most \(c_{2j-2}\). Both properties survive limits, and even n
 ray, \(\cos\alpha\cos(\alpha+k\cdot n\tau)\) averaged over \(\alpha\) is \(\frac12\cos(k\cdot n\tau)\).
 \end{proof}
 
-A medium that evens out differences and does nothing else therefore carries no light. The photon of a model has to come from a
-process that keeps its direction of motion, such as a field whose two parts drive each other.
+So a medium that only evens out differences carries no light. A model's photon needs a process that keeps its direction of
+motion, such as a field whose two parts drive each other.
 
-\section{What is proved, and what remains}
+\section{Relation to established work}
+\label{sec:relation}
 
 \begin{intuition}
-The equations behind the microwave sky do not care what light is made of. They care about two things on the way, a true average step
-and vanishing scatter, and about one thing at every meeting, the sideways shake. Whoever proposes a deeper account of light can
-check these three and then use everything that is known about the sky.
+The equations of this paper are those that cosmologists have used for half a century. This paper adds where they come from: a
+chain of records under two conditions, in place of particles assumed in a given spacetime.
 \end{intuition}
 
-Records that keep to a ray on average and lose their scatter per unit time may be replaced by the ray, with the error of
-Theorem~\ref{thm:ray}. With Thomson meetings they become the polarized transport equation, and with frequent meetings sound and
-its fading. Observers would see the first condition as light that arrives when expected and the second as flashes that stay
-short. The smooth spacetime, the density of free electrons through time, the cross-section and the first ripples are supplied.
+Chandrasekhar wrote polarized radiative transfer with the Rayleigh phase matrix~\cite{chandrasekhar}; the term
+\(\frac32P_nXP_n\) of Theorem~\ref{thm:meetings} is that matrix for a \(3\times3\) polarization tensor. Peebles and Yu computed the
+sound waves of light and matter~\cite{peeblesyu}, Silk their damping by diffusion~\cite{silk}, and Kaiser the effect of
+polarization on it, the factors \(10/9\), \(4/3\) and \(16/15\) of Theorems~\ref{thm:memory} and~\ref{thm:sound}~\cite{kaiser}. Ma
+and Bertschinger set out the hierarchy~\cite{mabertschinger}, Seljak and Zaldarriaga the line-of-sight integral of
+CMBFAST~\cite{seljakzaldarriaga}, and the Code for Anisotropies in the Microwave Background (CAMB)~\cite{camb} and the Cosmic
+Linear Anisotropy Solving System (CLASS)~\cite{classI,classII} integrate them at the precision the data
+need. This paper takes all of it unchanged and recomputes no sky. It adds the step before the equations
+(Theorems~\ref{thm:ray} and~\ref{thm:meetings}, Proposition~\ref{prop:reversible}); spacetime and electrons, which OPH
+reconstructs from records, are supplied here.
 
-The remaining link is a signal in the model's own electric records: timed at two separated receivers, with two sideways
-polarizations, an average step along a ray in the observers' three-dimensional view, and a scatter per unit time that falls as the
-sphere is refined. On the two-dimensional screen a wave follows from a declared field step~\cite{ophMicro}. No record
-returns that step from the law itself.
+\section{What is proved, and what remains}
+\label{sec:remains}
 
-\Needspace{14\baselineskip}
+\begin{intuition}
+The equations behind the microwave sky do not care what light is made of, only about a true average step and vanishing scatter on
+the way and the sideways shake at every meeting. A deeper account of light that passes these checks inherits all that is known
+about the sky.
+\end{intuition}
+
+Records that keep to a ray on average and lose their scatter per unit time may be replaced by the ray, and all that the microwave
+codes compute follows. Observers would see the two conditions as light that arrives when expected and flashes that stay short.
+Supplied: the smooth spacetime, the density of free electrons through time, the cross-section, the first ripples and the
+black-body spectrum. A meeting with a resting electron keeps the photon's energy, so meetings alone cannot make the spectrum
+thermal.
+
+The model's records carry the charge side of light: every repair writes the charge it moves onto its seam with opposite
+signs at the two ends, so Gauss's law holds in whole numbers at every cell~\cite{ophMicro}. The remaining link is a signal in
+these electric records: timed at two separated receivers, with two sideways polarizations, an average step along a ray in the
+observers' three-dimensional view, and a scatter per unit time that falls as the sphere is refined. On the two-dimensional screen
+a wave follows from the declared step of the screen field~\cite{ophMicro}.
+
 \section*{Where to check each step}
 
 \begin{center}
 \small
 \renewcommand{\arraystretch}{1.15}
-\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.50\textwidth}>{\raggedright\arraybackslash}p{0.13\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.49\textwidth}l>{\raggedright\arraybackslash}p{0.33\textwidth}@{}}
 \toprule
-step & kind & source\\
+Step & Kind & Source\\
 \midrule
-two conditions for a ray, with the error (Theorem~\ref{thm:ray}) & proved & this paper\\
-the metric of the early universe and its rays & supplied & \cite{mabertschinger}\\
-the Thomson pattern, its strength, the density of free electrons & supplied & \cite{dodelson}\\
-chains with meetings, the memory of a meeting (Theorems~\ref{thm:meetings} and~\ref{thm:memory}) & proved & this paper\\
-sound speed and fading (Theorem~\ref{thm:sound}) & proved & this paper, equations as in~\cite{mabertschinger}\\
-who cannot play the photon (Proposition~\ref{prop:reversible}) & proved & this paper\\
-the wave on the two-dimensional screen & proved, step supplied & \cite{ophMicro}\\
+All theorems, propositions and the corollary & \tagProved & this paper, in the conventions of~\cite{mabertschinger}\\
+The metric and its rays; the Thomson pattern, its strength and the density of free electrons & \tagSupplied &
+\cite{mabertschinger,dodelson}\\
+Gauss's law in whole numbers on the law's electric records; the wave on the two-dimensional screen, from the declared step
+of the screen field & \tagProved & \cite{ophMicro}\\
 \bottomrule
 \end{tabular}
 \end{center}
 
-\begin{thebibliography}{9}
+\renewcommand{\Needspace}[1]{}
+\begin{thebibliography}{99}\setlength{\itemsep}{0pt}
 \small\raggedright
 
 \bibitem{mabertschinger} C.-P. Ma and E.~Bertschinger, \emph{Cosmological perturbation theory in the synchronous and conformal
@@ -440,13 +571,32 @@ Newtonian gauges}, Astrophys. J. 455 (1995) 7--25.
 
 \bibitem{dodelson} S.~Dodelson and F.~Schmidt, \emph{Modern Cosmology}, 2nd ed., Academic Press (2020).
 
+\bibitem{chandrasekhar} S.~Chandrasekhar, \emph{Radiative Transfer}, Clarendon Press, Oxford (1950).
+
+\bibitem{peeblesyu} P.~J.~E. Peebles and J.~T. Yu, \emph{Primeval adiabatic perturbation in an expanding universe}, Astrophys.
+J. 162 (1970) 815.
+
+\bibitem{silk} J.~Silk, \emph{Cosmic black-body radiation and galaxy formation}, Astrophys. J. 151 (1968) 459.
+
+\bibitem{kaiser} N.~Kaiser, \emph{Small-angle anisotropy of the microwave background radiation in the adiabatic theory}, Mon.
+Not. R. Astron. Soc. 202 (1983) 1169--1180.
+
+\bibitem{classI} J.~Lesgourgues, \emph{The Cosmic Linear Anisotropy Solving System (CLASS) I: Overview} (2011).
+arXiv:1104.2932.
+
+\bibitem{classII} D.~Blas, J.~Lesgourgues and T.~Tram, \emph{The Cosmic Linear Anisotropy Solving System (CLASS) II:
+Approximation schemes}, JCAP 07 (2011) 034. arXiv:1104.2933.
+
 \bibitem{camb} A.~Lewis, A.~Challinor and A.~Lasenby, \emph{Efficient computation of CMB anisotropies in closed FRW models},
 Astrophys. J. 538 (2000) 473--476.
+
+\bibitem{seljakzaldarriaga} U.~Seljak and M.~Zaldarriaga, \emph{A line-of-sight integration approach to cosmic microwave
+background anisotropies}, Astrophys. J. 469 (1996) 437--444.
 
 \bibitem{grb} A.~A. Abdo et al. (Fermi LAT and GBM), \emph{A limit on the variation of the speed of light arising from quantum
 gravity effects}, Nature 462 (2009) 331--334.
 
-\bibitem{ophExecutable} B.~M\"uller, M.~Poneder, J.~Kim and D.~A.~Friedman (2026). \emph{An Executable Observer for Observer
+\bibitem{ophExecutable} B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman and B.~de La Fourni\`ere (2026). \emph{An Executable Observer for Observer
 Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure}.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}.
 
@@ -456,10 +606,10 @@ Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Me
 
 \end{thebibliography}
 
-\def\Needspace#1{}\section*{AI Assistance Disclosure}
+\section*{AI Assistance Disclosure}
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
-development, editing, and synthesis. The authors are responsible for the
+development, editing, and synthesis. The author is responsible for the
 paper's claims, methods, and final text.
 
 \end{document}

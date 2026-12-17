@@ -62,25 +62,40 @@
 \end{center}
 
 \begin{abstract}
-Two observers hold the same record of a lattice gauge field except for one link, and each fills in that link from the
-statistics of the vacuum. How far their readings then differ defines a repair process, and the gap of this process can be
-read from records. We bound it from below whenever the links influence each other weakly. A transfer test states when the
-repair process is the time evolution of the lattice theory. If the test holds, the two gaps are equal. The
-\(\mathbb Z_2\) Hamiltonian passes at every coupling. Its Wilson transfer matrix fails at all small plaquette couplings. For
-continuous groups two-sided bounds replace the test. They give \(\SU(3)\) on a strongly coupled lattice a gap that does not
-depend on the box, and at every coupling they enclose the gap of a finite box with a table of simultaneous readings. One mixing
-estimate remains open as the spacing goes to zero, so this is no solution of the Clay problem.
+The classical waves of the strong force carry no mass, yet the quantum theory is expected to have a gap above its vacuum,
+and nobody has proved it. We read the gap from records. Two observers hold the same record of a lattice gauge field except
+for one link, and each fills in that link from the statistics of the vacuum. How far their readings then differ defines a
+repair process whose gap can be read from records of one moment. We bound it from below whenever the links influence each
+other weakly, and show that the bound is sharp. A transfer test states when the repair process is the time evolution of
+the lattice theory. If the test holds, the two gaps are equal. The \(\mathbb Z_2\) Hamiltonian passes at every coupling.
+Its Wilson transfer matrix fails at all small plaquette couplings. For continuous groups two-sided bounds replace the test:
+\(\SU(3)\) on a strongly coupled lattice has a gap that does not depend on the box, and at every coupling two blurred
+reports enclose the gap of a finite box. One observer can test a proposed gap, and its relativistic form, from ordered
+readings in a short window of its own clock. One mixing estimate is open as the spacing goes to zero, so this is no
+solution of the Clay problem.
 \end{abstract}
 
-\section{The argument in one page}
+\section{The puzzle and the argument in one page}
 \label{sec:argument}
 
 \begin{intuition}
-One letter of a long text is lost. Two readers who know everything else fill the hole from the context.
-If the context fixes the letter, they agree. If it leaves room, they often differ. The vacuum of a lattice gauge field is
-such a text, with links in place of letters. The size of the disagreement tells how freely each link can be redrawn. It also
-tells how fast a disturbance dies out, because every free redraw wipes out a piece of it.
+What seems strange: the classical gluon field has waves of every frequency, like light, yet its quantum theory should have
+no excitation below a fixed energy. The hidden assumption is that a gap lives in a container: it is the spectrum of an
+operator on all field configurations, so one must build the whole continuum theory before one can see it. Drop the
+container. A gap says how fast an observer's records of the vacuum at two moments stop depending on each other. Picture one
+lost letter in a long text. Two readers fill it in from the context. If the context fixes the letter, they agree; if it
+leaves room, they differ, and a misprint there is wiped out quickly. Theorem~\ref{thm:ident} proves this picture on a
+lattice whenever a stated test holds, and Sections~\ref{sec:repair} to~\ref{sec:observer} prove the bounds without it.
 \end{intuition}
+
+\textbf{The puzzle.} Jaffe and Witten ask for a quantum Yang--Mills theory on \(\R^4\), for every compact simple gauge
+group, that satisfies the axioms of quantum field theory and has a positive mass gap~\cite{jaffeWitten}. The classical
+equations have no gap: their waves travel at the speed of light with any frequency. The quantum theory is expected to
+have one. Part of the difficulty is how the gap is usually posed: as the bottom of the spectrum of a Hamiltonian that
+exists only after the whole theory has been constructed. Observer patch holography starts from what observers record
+and compare. In those terms a gap is a property of records: how fast two readings of the vacuum, taken at two moments of
+an observer's own clock, become independent. This paper shows how much of that can be read from records of a single
+moment, and names exactly what is missing for the continuum.
 
 \begin{figure}[ht]
 \centering
@@ -95,38 +110,45 @@ bounds.}
 \begin{enumerate}[1.,leftmargin=*]
 \item A lattice gauge theory in its Hamiltonian form has one lowest state, the vacuum, and a gap: the rate at which the
   slowest disturbance of the vacuum fades. \tagSupplied
+\item Records of one moment fix the vacuum and leave only the unit of time open. One delayed comparison on the observers'
+  clocks fixes it. \tagProved
 \item Redrawing one link from the others turns the vacuum into a repair process. Its energy is half the mean squared
   disagreement of two observers who redraw independently. \tagProved
 \item If the links influence each other by less than one in total, with sum \(\eta<1\), the repair process has a gap of at
-  least \(1-\eta\) in every box. \tagProved
-\item If the transfer test holds, the gap of the lattice theory equals the repair gap. \tagProved
+  least \(1-\eta\) in every box. The bound is sharp, and it fails if the repairs choose their link by reading the whole
+  configuration. \tagProved
+\item The transfer test asks the time evolution to be a sum of single-link pieces that treat all values of a link alike.
+  If the test holds, the gap of the lattice theory equals the repair gap. \tagLean
 \item The \(\mathbb Z_2\) Hamiltonian passes the test at every coupling. The Wilson time step fails it. \tagProved
 \item No theory with continuous links can pass exactly. Inequalities take over. At strong coupling \(\SU(3)\) has a gap
   between \(\alpha/4\) and \(24\,\alpha\) in every box, where \(\alpha\) is the electric unit. \tagProved
 \item At any coupling and in any finite box, two blurred reports of one configuration give an interval that contains the
   gap, and the interval can be made as narrow as one likes. \tagProved
+\item One observer reads the bottom of the spectrum from ordered readings in an arbitrarily short window of its own clock,
+  and the relativistic form of the gap from energy and momentum readings in one laboratory. A theory with exact dilations
+  has no gap. \tagProved
 \item If one mixing estimate holds uniformly while the lattice is refined, every limit of the local readings has a single
   vacuum and the gap survives. \tagProved{} The estimate itself is not proved. \tagOpen
 \end{enumerate}
 
 Observer patch holography needs this comparison because its observers read a gauge field from the records on their own patch
 of a screen, and a gap decides how quickly the records of distant observers stop depending on each other. The reciprocal seam
-law, the model of that programme, carries an abelian electric reading and no Yang--Mills dynamics~\cite{ophExecutable}. None
-of the theorems below is a statement about that law.
-
-The Clay problem asks for a quantum Yang--Mills theory on \(\R^4\) with a positive gap for every compact simple
-group~\cite{jaffeWitten}. The results below concern lattices and limits of local lattice readings. The title calls a passed
-transfer test a transfer receipt.
+law, the model of that programme, carries an abelian electric reading and no Yang--Mills dynamics~\cite{ophExecutable}.
+The twelve ports of one of its cells meet the conditions that force the gauge algebra
+\(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\)~\cite{ophGauge}, but no non-abelian link variable evolves
+under the law, so none of the theorems below is a statement about it. The title calls a passed transfer test a transfer
+receipt.
 
 \section{The lattice, its vacuum and two observers}
 \label{sec:setup}
 
 \begin{intuition}
-A lattice gauge field puts one rotation on every link of a grid. Two things cost energy: a link that changes quickly, and a
-small square whose four rotations do not cancel. The vacuum is the compromise between the two. Think of a large tent.
-Each rope may swing a little, and its neighbours pull it back. The gap says how quickly the slowest wobble of
-the whole tent dies out. Two observers find it when they compare what they read at one moment with what they read a little
-later.
+What seems strange: a gap is a statement about time, yet a vacuum that never changes offers nothing to watch. The hidden
+assumption is a global clock along which the field evolves. Drop it: two observers prepare the same vacuum and compare
+readings taken at one moment and after a delay on their own clocks. Picture a large tent. Each rope may swing a little,
+and its neighbours pull it back. The gap says how quickly the slowest wobble of the whole tent dies out, and the
+observers find it by comparing what they read at one moment with what they read a little later. Lemma~\ref{lem:clock} proves that
+readings of one moment fix everything except the unit of time, and that one delayed comparison fixes the unit.
 \end{intuition}
 
 \subsection{Links, squares and the Hamiltonian}
@@ -178,16 +200,34 @@ the spacing shrinks.
 
 \subsection{What two observers compare}
 
-Observers A and B prepare the same vacuum and know \(\alpha\) in units of their clocks. For centred readings
-\(f_1,\dots,f_n\) they form two tables,
+Observers A and B prepare the same vacuum. Each reads configurations at one moment and after delays on its own clock. The
+records of one moment are samples of \(\pi\). They fix the vacuum, and they leave exactly one number open.
+
+\begin{lemma}[One delay fixes the clock unit]\label{lem:clock}
+The vacuum \(\pi\) depends on the magnetic coefficients \(b_p\) and not on \(\alpha\). Given \(\pi\), the delayed comparison
+\(\langle f,e^{-hK}f\rangle_\pi\) of one nonzero centred reading at one delay \(h>0\) is a strictly decreasing function of
+\(\alpha\), so it fixes \(\alpha\) in units of the observers' clocks.
+\end{lemma}
+\begin{proof}
+\(\Omega\) is the lowest eigenfunction of \(-\Delta+W\), which contains no \(\alpha\). By \eqref{eq:K}, \(K=\alpha K_1\) with
+\(K_1=-(\Delta+2\nabla u\cdot\nabla)\), and \(K_1\) is fixed by \(\pi\). The form \(\langle f,K_1f\rangle_\pi=\int|\nabla f|^2d\pi\)
+vanishes only for constants, so the spectral measure \(\mu_f\) of a nonzero centred \(f\) for \(K_1\) puts no mass at zero.
+Then \(\langle f,e^{-hK}f\rangle_\pi=\int e^{-h\alpha\lambda}\,d\mu_f(\lambda)\) decreases strictly in \(\alpha\).
+\end{proof}
+
+For centred readings \(f_1,\dots,f_n\) the observers form two tables,
 \[
  G_{ij}=\langle f_i,f_j\rangle_\pi,\qquad T_{ij}(h)=\langle f_i,e^{-hK}f_j\rangle_\pi .
 \]
 The first compares readings of one moment. The second carries a delay \(h\) in imaginary time. It is an average of ordinary
 overlaps at clock difference \(t\), because
-\[
+\begin{equation}\label{eq:cauchy}
  e^{-h\lambda}=\int_{-\infty}^{\infty}\frac{h}{\pi(h^2+t^2)}\,e^{-it\lambda}\,dt\qquad(\lambda\ge0,\ h>0).
-\]
+\end{equation}
+So \(T_{ij}(h)\) is the Cauchy average of the real-time overlaps \(\langle f_i,e^{-itK}f_j\rangle_\pi\), which the observers read
+with interference experiments. Each overlap is at most \(\|f_i\|_\pi\|f_j\|_\pi\) in size, and the Cauchy weight outside
+\(|t|\le R\) is \(\frac2\pi\arctan(h/R)\). Recording the overlaps up to clock difference \(R\) therefore fixes \(T_{ij}(h)\) up to
+that share of \(\|f_i\|_\pi\|f_j\|_\pi\).
 
 \begin{lemma}[One delay is enough]\label{lem:onedelay}
 Let \(h>0\), \(\gamma\ge0\), and let a set of centred readings span a dense subspace of the centred invariant functions. Then
@@ -199,17 +239,24 @@ The condition says that \(\langle f,e^{-hK}f\rangle_\pi\le e^{-\gamma h}\langle 
 invariant functions. By the spectral theorem this means that \(K\) has no spectrum below \(\gamma\) there.
 \end{proof}
 
-A finite list therefore gives an upper bound on the gap. A lower bound needs control over all readings, including those
-nobody has thought of. The repair process supplies it.
+The test needs the whole matrix: its diagonal alone can pass while the matrix fails. Take \(G=I\) and \(T=\frac18\bigl(\begin{smallmatrix}3&2\\2&3\end{smallmatrix}\bigr)\).
+Each reading alone passes the ceiling \(e^{-\gamma h}=\frac12\) with the ratio \(\frac38\). Their sum has the ratio \(\frac58\) and
+fails. Nor is it enough that every finite list passes with a ceiling of its own: with diagonal ratios \(j/(j+1)\) every list
+passes some ceiling below one, and the best ceiling of the first \(m\) readings tends to one. A finite list therefore gives an
+upper bound on the gap. A lower bound needs control over all readings, including those nobody has thought of. The repair
+process supplies it.
 
 \section{Repairing one link at a time}
 \label{sec:repair}
 
 \begin{intuition}
-Take a rumour in a village. Every evening one villager forgets what he heard and asks his neighbours. If his answer depends
-only weakly on each of them, two versions of the rumour come closer every evening, because a difference between them has to pass through a
-weak channel again and again. The weak channels add up. As long as they add up to less than one, the difference
-shrinks by a fixed share, and the size of the village does not matter.
+What seems strange: a lower bound on a gap must hold for every reading, including ones nobody has thought of, and finitely
+many measurements never test them all. The hidden assumption is that one must follow the dynamics for a long time and
+watch the slowest mode. Drop it: one property of a single moment, how strongly the odds of each link depend on its
+neighbours, controls every reading at once. Picture a rumour in a village. Every evening one villager forgets what he heard
+and asks his neighbours. If his answer depends only weakly on each of them, two versions of the rumour come closer every
+evening, and the size of the village does not matter. Theorem~\ref{thm:floor} proves the floor, and
+Proposition~\ref{prop:needed} shows that neither condition can be dropped.
 \end{intuition}
 
 \subsection{Disagreement measures energy}
@@ -228,6 +275,8 @@ one. Its generator and gap are
  \Lrep=\sum_{e\in E}(I-P_e),\qquad
  \grep=\inf\{\langle f,\Lrep f\rangle_\pi:\ \pi(f)=0,\ \|f\|_\pi=1\}.
 \]
+In probability this is the heat-bath or Gibbs-sampler dynamics of Glauber~\cite{glauber63} and of Geman and
+Geman~\cite{gemanGeman84}.
 
 \begin{lemma}[Energy is disagreement]\label{lem:disagree}
 Let A and B share every entry of a sample of \(\pi\) except \(x_e\), and let each draw this entry
@@ -251,7 +300,8 @@ The influence of link \(i\) on link \(e\) is
  a_{ei}=\sup\bigl\{\|\pi_e(\cdot\,|\,x)-\pi_e(\cdot\,|\,x')\|:\ x=x'\text{ except at }i\bigr\},\qquad a_{ee}=0,
 \]
 where \(\|\mu-\nu\|=\sup_A|\mu(A)-\nu(A)|\). It says how much the odds for \(e\) can change when \(i\) changes. Put
-\(\eta=\max_e\sum_ia_{ei}\). The condition \(\eta<1\) is Dobrushin's; spectral gaps under this condition are treated in~\cite{wu06}.
+\(\eta=\max_e\sum_ia_{ei}\). The condition \(\eta<1\) is Dobrushin's uniqueness condition~\cite{dobrushin68}; spectral gaps
+under this condition are treated in~\cite{wu06}.
 
 The next lemma turns shrinking differences into a statement about spectra. It is used twice.
 
@@ -271,10 +321,13 @@ such that \(c_e\) does not depend on \(x_e\). Then \(\sum_ec_e(I-P_e)\) has a ga
 \end{theorem}
 
 \begin{intuition}
-A reading may change when a single link changes. Write down, for each link, the largest change it can cause, and add these numbers.
-Redrawing link \(e\) deletes the entry of \(e\) and spreads at most the share \(\eta\) of it over the other entries. The total drops.
-After many rounds nothing is left to change, so the reading has become its mean. A process that
-forgets every reading at this rate has no slow mode, and the rate is the same in a small box and in a huge one.
+What seems strange: the floor is the same in a small box and in a huge one, although large systems usually have slow
+collective modes. The hidden assumption is that slowness comes from size. Drop it: slowness comes from links that listen
+too closely to their neighbours. Write down, for each link, the largest change it can cause in a reading, and add these
+numbers. Redrawing link \(e\) deletes its entry and passes on at most the share \(\eta\) of it to the others, so the total
+drops every round, like a debt that is always paid down by more than it grows. When nothing is left to change, the reading
+has become its mean. This is Dobrushin's uniqueness condition, read as the disagreement of two observers. The proof below is
+complete; the rate comparison it uses is checked in Lean.
 \end{intuition}
 
 \begin{proof}
@@ -303,14 +356,65 @@ For the second claim, Lemma~\ref{lem:disagree} gives \(\langle f,c_e(I-P_e)f\ran
 For a gauge theory \(\pi\) is gauge invariant, so each \(P_e\) maps readings to readings, and the floor holds for readings in
 particular.
 
+\subsection{Both conditions are needed}
+
+The floor uses two things: the total influence stays below one, and each repair redraws a fixed link from the rest. Two
+small examples show that neither can go.
+
+\begin{proposition}[Sharpness and locality]\label{prop:needed}
+\begin{enumerate}[(a),leftmargin=2em]
+\item Two links with values in \(\{0,1\}\) and the law \(\pi_\varepsilon(00)=\pi_\varepsilon(11)=\frac{1-\varepsilon}2\),
+  \(\pi_\varepsilon(01)=\pi_\varepsilon(10)=\frac\varepsilon2\), \(0<\varepsilon\le\frac12\), have \(\eta=1-2\varepsilon\). Their
+  repair process has the spectrum \(\{0,\,2\varepsilon,\,2-2\varepsilon,\,2\}\), so its gap is exactly \(1-\eta\) and tends to
+  zero with \(\varepsilon\).
+\item Give \(\{0,1\}^m\) the uniform law, list its \(2^m\) configurations in a cyclic Gray code, so that neighbours in the list
+  differ in one entry, and let \(E_0\) and \(E_1\) average each configuration with its partner in the two alternating
+  perfect matchings of the cycle. The law is a product, so \(\eta=0\), and each \(E_k\) changes one entry. The gap of
+  \((I-E_0)+(I-E_1)\) is \(1-\cos(2\pi/2^m)\), which tends to zero.
+\end{enumerate}
+\end{proposition}
+
+\begin{intuition}
+What seems strange: a floor that never depends on the size of the system sounds too good to be true. The hidden
+assumption is that any local-looking repair will do. Drop it and look at what the proof really uses. Two neighbours who
+copy each other almost always forget their common value very slowly: that is example (a), and the floor catches it exactly.
+A clerk who decides which file to correct by reading the whole archive can be arbitrarily slow, even when the files are
+independent: that is example (b). Proposition~\ref{prop:needed} proves both by exact spectra, and the code in the closing
+table checks them.
+\end{intuition}
+
+\begin{proof}
+(a) Write \(s_i=2x_i-1\). The conditional law of one link given the other puts weight \(1-\varepsilon\) on equality, so
+flipping the other link changes it by \(1-2\varepsilon\) in total variation, and \(\eta=1-2\varepsilon\). With
+\(P_1f=\E[f\,|\,x_2]\) and \(P_2f=\E[f\,|\,x_1]\) one has \(P_1s_1=(1-2\varepsilon)s_2\), \(P_1s_2=s_2\),
+\(P_1(s_1s_2)=1-2\varepsilon\), and the same with the indices exchanged. Hence \(\Lrep=2I-P_1-P_2\) maps \(s_1+s_2\) to
+\(2\varepsilon(s_1+s_2)\), \(s_1-s_2\) to \((2-2\varepsilon)(s_1-s_2)\), and the centred product \(s_1s_2-(1-2\varepsilon)\) to twice
+itself. With the constants these four functions span all functions on four points.
+
+(b) Two neighbours of a reflected Gray code differ in one entry, also across the end of the list. With \(S\) the shift
+along the cycle, \(E_0+E_1=I+\frac12(S+S^{-1})\), so \((I-E_0)+(I-E_1)=I-\frac12(S+S^{-1})\) has the eigenvalues
+\(1-\cos(2\pi k/2^m)\), \(k=0,\dots,2^m-1\). Under the uniform law the odds of every entry are one half whatever the others
+are, so \(\eta=0\). Each \(E_k\) averages over pairs that differ in one entry, but which entry depends on the whole
+configuration.
+\end{proof}
+
+One more remark explains why the proof of Theorem~\ref{thm:floor} works with influences and never with commutation. If the
+projections \(P_e\) commuted, the spectrum of \(\sum_e(I-P_e)\) would consist of sums over subsets of the repairs, and a floor
+would follow at once. Single-link repairs of an interacting vacuum do not commute, and then subset sums fail on three
+states. Averaging a uniform three-point space over the partitions \(\{0\}\,|\,\{1,2\}\) and \(\{1\}\,|\,\{0,2\}\) gives two
+conditional expectations that do not commute, and the sum of the two repairs has the eigenvalues \(0\), \(\frac12\) and
+\(\frac32\) in place of \(0\), \(1\) and \(2\). The commuting floor and this example are checked in Lean.
+
 \section{The transfer test and the identification theorem}
 \label{sec:test}
 
 \begin{intuition}
-Two films can show the same pictures in the same proportions and yet run at different speeds. The vacuum fixes the pictures and
-how often each occurs. The repair process is one way to run the film: redraw one link, then another. The lattice theory has
-its own way. The transfer test asks whether the two films are the same, frame rate included. If they
-are, the slowest fade-out in one is the slowest in the other.
+What seems strange: the vacuum fixes every statistic of one moment, yet different dynamics share one vacuum, so how could a
+redraw of links ever be the quantum time evolution? The hidden assumption is that the vacuum fixes the dynamics. Drop it: a
+time evolution is extra information, and the test says which. Picture two films that show the same pictures in the same
+proportions and run at different speeds. The repair process is one way to run the film; the lattice theory has its own. The
+transfer test asks whether they are the same film, frame rate included. Lemma~\ref{lem:scalar} proves that a piece which
+treats all values of a link alike can only be a redraw, and Theorem~\ref{thm:ident} proves that the gaps then agree.
 \end{intuition}
 
 \begin{definition}[Transfer test]\label{def:test}
@@ -325,6 +429,30 @@ independent of the entry \(x_e\), such that on readings
 The left side is the time evolution of the theory, seen from its vacuum. The right side is a repair process whose rates may
 depend on the surroundings of a link and never on the link that is redrawn. A time step given by a positive transfer matrix
 \(T\) is included, with \(H=-\log T\) and one step as the unit of time.
+
+Where does the form of the right side come from? Suppose the time evolution is a sum of pieces \(D_e\), each of which
+changes link \(e\) alone and treats the other links as fixed parameters. At fixed values of the other links, \(D_e\) acts on
+functions of the single entry \(x_e\): on the \emph{fibre} of link \(e\), with the conditional law \(\pi_e\).
+
+\begin{lemma}[A symmetric piece is a redraw]\label{lem:scalar}
+Let \(F\) be a finite set with a probability law \(\nu\) that charges every point, and let \(D\) be self-adjoint and
+nonnegative on \(L^2(F,\nu)\), with kernel exactly the constants. Suppose that \(F\) has two points, or that \(\nu\) is uniform
+and \(D\) commutes with every permutation of \(F\). Then \(D=c\,(I-E_F)\) for exactly one \(c>0\), where \(E_Ff\) is the mean of
+\(f\).
+\end{lemma}
+\begin{proof}
+If \(F\) has two points, the functions on \(F\) form a plane, the constants a line in it, and \(D\) maps the orthogonal line to
+itself, since it is self-adjoint and kills the constants. So \(D\) is a number \(c\) times the projection \(I-E_F\) onto that
+line, and \(c>0\) because the kernel is no larger than the constants. If \(\nu\) is uniform, the matrix of \(D\) commutes with
+all permutation matrices. A permutation carries any ordered pair of distinct points to any other, so all diagonal entries
+of \(D\) are equal and all off-diagonal entries are equal: \(D=aI+bJ\) with \(J\) the matrix of ones. The constants lie in the
+kernel, so \(a+b|F|=0\) and \(D=a(I-J/|F|)=a(I-E_F)\). Since \(D\ge0\) and \(D\ne0\), \(a>0\). The scalar is unique because
+\(I-E_F\ne0\).
+\end{proof}
+
+Applied fibre by fibre, the lemma gives \(D_e=c_e(I-P_e)\) with a number \(c_e\) for each value of the other links: a rate that
+depends on the surroundings and not on the value that is replaced. That is the transfer test. It asks the time evolution to
+change one link at a time and to treat all values of a link alike.
 
 \begin{theorem}[Identification]\label{thm:ident}
 Suppose the theory passes the transfer test with rates \(c_e\).
@@ -341,10 +469,12 @@ Suppose the theory passes the transfer test with rates \(c_e\).
 \end{theorem}
 
 \begin{intuition}
-Once the two processes are one and the same, nothing is left to translate. The energy of a state is the disagreement
-of two observers who fill in single links, weighted with the local repair rates. The state that costs the least energy is the reading on
-which they differ the least. If no link listens too much to its neighbours, every reading meets a minimum of disagreement.
-This minimum is a gap, and the observers can write it down without waiting for anything to decay.
+What seems strange: an energy is read without any Hamiltonian in sight. The hidden assumption is that energy belongs to an
+evolving state. Drop it: once the two films are one film, the energy of a reading is the disagreement of two observers who
+fill in single links, weighted with the local rates. Picture two proofreaders who disagree least on the passages that the
+context fixes most firmly. The reading on which they disagree least is the slowest disturbance of the vacuum, and the
+observers write it down without waiting for anything to decay. Theorem~\ref{thm:ident} proves this from the test;
+nothing else is assumed.
 \end{intuition}
 
 \begin{proof}
@@ -354,8 +484,7 @@ their gaps. The formula in (b) is Lemma~\ref{lem:disagree}. Part (c) is Theorem~
 functions.
 \end{proof}
 
-The test is a demand on the dynamics and can fail. It asks the generator for two properties: it changes one link at a time,
-and the rate of a change does not depend on the value that is replaced. The next section shows one theory on each side. For continuous links
+The test is a demand on the dynamics and can fail. The next section shows one theory on each side. For continuous links
 the exact test is out of the question.
 
 \begin{proposition}[Continuous links]\label{prop:cont}
@@ -374,10 +503,12 @@ replaces the jump by a small blur and gets bounds from both sides.
 \label{sec:z2}
 
 \begin{intuition}
-Take the smallest gauge field: every link shows a plus or a minus. In the Hamiltonian version time is continuous, and in a very short moment at most
-one sign flips. That is exactly what a repair does. In Wilson's version time comes in finite steps. During one step
-neighbouring signs can flip together, as two people on a narrow bench move together when one leans over. No process that
-redraws one sign at a time moves in this way, so the test fails there.
+What seems strange: the Hamiltonian and Wilson's transfer matrix are two standard forms of the same lattice theory, yet only
+one passes. The hidden assumption is that a continuous time and a time that comes in finite steps describe the same
+dynamics. Drop it. Take the smallest gauge field: every link shows a plus or a minus. In continuous time, in a very short
+moment at most one sign flips, exactly as in a repair. In one finite step neighbouring signs can flip together, as two
+people on a narrow bench move together when one leans over. Proposition~\ref{prop:ks} proves the pass, with its rate
+identities checked in Lean, and Theorem~\ref{thm:wilson} proves the failure.
 \end{intuition}
 
 \begin{figure}[ht]
@@ -416,9 +547,12 @@ With \(\pi=\Omega^2\) the conditional probability of the flipped value is \(r_l^
 value of link \(l\). Finally \(r+1/r\ge2\). Theorem~\ref{thm:ident} gives the rest.
 \end{proof}
 
+Each fibre has two points here, so Lemma~\ref{lem:scalar} says by itself that any single-flip piece is a redraw; the proof
+computes its rate.
+
 \subsection{The Wilson time step fails}
 
-Wilson's transfer matrix for couplings \(\beta_t>0\) and \(\beta_s\ge0\) is
+Wilson's transfer matrix~\cite{wilson74} for couplings \(\beta_t>0\) and \(\beta_s\ge0\) is
 \[
  T=e^{\beta_sV/2}\,\mathcal K\,e^{\beta_sV/2},\qquad V=\sum_pU_p,\qquad
  \mathcal K(s,s')=\prod_le^{\beta_ts_ls'_l} .
@@ -437,10 +571,12 @@ together with amplitude
 \end{theorem}
 
 \begin{intuition}
-In a finite step the electric part wants to flip links and the magnetic part wants to keep squares intact. The two do not
-commute. While one link is flipped, its square is in the wrong state, and a second flip in the same square repairs it within the same
-step. Seen from outside, two links flipped at once. The shorter the step, the rarer this is, and in continuous time it
-disappears. A small magnetic coupling cannot hide it, because the pair flip grows in proportion to the coupling.
+What seems strange: a small magnetic coupling should be a small correction, yet it destroys the test at once. The hidden
+assumption is that the electric and magnetic parts of one step can be applied one after the other without interfering.
+Drop it: they do not commute. While one link is flipped, its square is in the wrong state, and a second flip in the same
+square repairs it within the same step. Seen from outside, two links flipped at once, like two dominoes that fall together
+because the first knocked the second. The pair flip grows in proportion to the coupling, so no small coupling hides it.
+Theorem~\ref{thm:wilson} computes its amplitude exactly.
 \end{intuition}
 
 \begin{proof}
@@ -503,17 +639,22 @@ rates that vary from place to place. At \(\lambda=2\) its gap is \(11.45\) and t
 \label{tab:z2}
 \end{table}
 
-The floor is safe and far from sharp. It is a statement about every box in which \(\eta\) stays below one, and
+The floor is safe and far from sharp here. It is a statement about every box in which \(\eta\) stays below one, and
 \(\eta\) is a number the two observers can read from the conditional laws of single links.
 
 \section{\texorpdfstring{\(\mathbf{SU(3)}\)}{SU(3)} at fixed spacing without the test}
 \label{sec:su3}
 
 \begin{intuition}
-Put a marble into a round bowl and tilt the bowl a little. The marble returns to the bottom. The space of colour rotations of one
-link is closed and curved like a sphere, and this curvature acts as the bowl: left to itself, a link forgets its position at a fixed rate. The magnetic squares couple the links and tilt the
-bowls. If the tilt is small compared with the curvature, every link keeps its own return force and the whole lattice
-forgets at a rate that does not depend on its size.
+What seems strange: a gap that does not depend on the size of the box, for a field with infinitely many directions on every
+link. The hidden assumption is that many coupled parts must have slow collective modes. Drop it: the space of colour
+rotations of one link is closed and curved like a sphere, and the curvature gives every link its own return force. Put a
+marble into a round bowl and tilt the bowl a little: the marble returns to the bottom. The magnetic squares tilt the
+bowls. If the tilt is small compared with the curvature, every link keeps its return force and the whole lattice forgets
+at a rate set by one link and its neighbours. This is the Bakry--\'Emery argument, run link by link. Both numbers of Theorem~\ref{thm:su3} come from one link and its
+neighbours: the lower one is the curvature of the group minus all the tilting the neighbouring squares can do, the upper one
+comes from a single square, whose reading fluctuates by a fixed amount at a bounded cost in energy. The proof gives both,
+and its inequalities are checked in exact fractions.
 \end{intuition}
 
 \begin{theorem}[A gap in every box]\label{thm:su3}
@@ -523,13 +664,6 @@ Let \(G=\SU(3)\) on a periodic cubic lattice with at least three links per side,
 \]
 Redrawing single links has a repair gap of at least \(25/57\) in the same vacuum.
 \end{theorem}
-
-\begin{intuition}
-The slowest reading of a lattice of any size fades at a rate between one quarter and twenty-four, in units of the electric energy. The
-lower number comes from the curvature of the group minus all the tilting the neighbours can do. The upper number comes
-from a single square: its reading fluctuates by a fixed amount and costs a bounded energy, so it cannot
-fade faster. Both numbers come from one link and its neighbours, which is why no box is too large.
-\end{intuition}
 
 Here \(b_p=12/g^4\), so the condition is \(g^4\ge192\). This is strong coupling, with a coarse lattice. Gaps and decay
 of correlations at strong coupling are known for Wilson's measure on space-time
@@ -636,10 +770,12 @@ at zero and move continuously. At a wall the three inequalities contradict the e
 \end{figure}
 
 \begin{intuition}
-A dog starts in the middle of a yard. Suppose we can show that it is never found exactly at the fence. Since it moves without
-jumps, it never gets out. Here the dog is the curvature of the vacuum, the walk is the slow increase of the magnetic term, and the
-fence is a short list of numbers. At the fence the pull of the group curvature exceeds everything the squares can do, and
-this contradicts the equation that the vacuum solves.
+What seems strange: the vacuum has no formula, yet its curvature is bounded by three numbers. The hidden assumption is that
+a bound on a function needs the function. Drop it: continuity and one equation are enough. A dog starts in the middle of a
+yard. If it can never be found exactly at the fence, and it moves without jumps, it never gets out. Here the dog is the
+curvature of the vacuum, the walk is the slow increase of the magnetic term, and the fence is the list \eqref{eq:box}. At the
+fence the pull of the group curvature exceeds everything the squares can do, which contradicts the equation the vacuum
+solves. Proposition~\ref{prop:box} proves this.
 \end{intuition}
 
 \begin{proof}
@@ -754,10 +890,12 @@ For a family of lattices of bounded degree these conditions hold for all suffici
 \label{sec:blur}
 
 \begin{intuition}
-Photograph a landscape slightly out of focus and ask someone to draw the sharp picture again. The broad features survive the
-blur, the fine ones are lost. How much of a feature is lost measures its energy: broad features cost little and fade slowly, fine ones
-cost much and fade quickly. So the errors of the restoration, read from pictures of one moment, tell how fast each feature
-fades. No picture at a later time is needed, only the conversion from blur to time.
+What seems strange: a rate in time is read from pictures of a single moment. The hidden assumption is that one must wait and
+watch something decay. Drop it: blur is a clock. Photograph a landscape slightly out of focus and ask someone to draw the
+sharp picture again. Broad features survive the blur and fade slowly; fine ones are lost and fade fast. How much of a
+feature the restoration loses measures its energy, and the heat equation converts the amount of blur into a time. So two
+blurred reports of one configuration, read at one moment, tell how fast every feature fades. Theorem~\ref{thm:blur} proves
+the two-sided bound, and Table~\ref{tab:square} is computed with rigorous error bounds.
 \end{intuition}
 
 The repair of Section~\ref{sec:repair} replaces a link completely. That is too coarse for an exact comparison. The finer version
@@ -783,10 +921,12 @@ as quadratic forms, on all functions and on readings. The first inequality holds
 \end{theorem}
 
 \begin{intuition}
-How badly can the sharp picture be restored? Any guess made from a blurred report varies smoothly from report to report, because
-blurring smooths. A reading with fine detail cannot be matched by a smooth guess, and this gives the lower bound. For the upper bound turn up
-the blur slowly. At every moment the loss grows with the slope of the best guess, and this slope is at most the slope of the
-reading plus a correction for the loss up to that moment. If the blur is small, the correction is small. Both bounds meet at the true energy.
+What seems strange: an inequality from both sides with no knowledge of the gap. The hidden assumption is that bounds on
+energy need the spectrum. Drop it and ask how badly the sharp picture can be restored. Any guess made from a blurred report
+varies smoothly from report to report, because blurring smooths, so a reading with fine detail cannot be matched: that is
+the lower bound. For the upper bound turn up the blur slowly, like turning a focus ring; at every moment the loss grows
+with the slope of the best guess, which is at most the slope of the reading plus a small correction. The proof below makes
+both steps exact.
 \end{intuition}
 
 \begin{proof}
@@ -854,10 +994,12 @@ Then
 \end{theorem}
 
 \begin{intuition}
-Two blurred photographs of one landscape agree best on its broadest feature, the one that blur hardly touches. This is also the
-feature that fades most slowly. The table shows how often the labels of the two photographs match, and its second eigenvalue is
-the best agreement beyond pure chance. Cells that are too wide hide some detail, and the factor \(C\) pays for that. No slow feature can
-escape the table, because the comparison was proved for every reading.
+What seems strange: a finite table of how often two labels match bounds the gap of an operator on an infinite-dimensional
+space. The hidden assumption is that a finite record can only test finitely many readings. Drop it: the comparison of
+Theorem~\ref{thm:blur} was proved for every reading at once, so no slow feature can escape the table. Two blurred
+photographs of one landscape agree best on its broadest feature, which is also the one that fades most slowly, and the
+second eigenvalue of the table is that best agreement beyond chance. Cells that are too wide hide some detail, and the
+factor \(C\) pays for it. Theorem~\ref{thm:table} proves the interval.
 \end{intuition}
 
 \begin{proof}
@@ -949,14 +1091,176 @@ In the basis \(\chi_j\) the operator \eqref{eq:square} is the matrix with diagon
 \(4.39297\). It lies in all four intervals. If both reports were copies of one report, or reports of two unrelated configurations, the table would be
 diagonal or a product, and \(\widehat g\) would be \(0\) or \(1/\tau\). The comparison needs the same configuration and independent noise.
 
+\section{What one observer can read on its own clock}
+\label{sec:observer}
+
+\begin{intuition}
+What seems strange: a gap concerns the slowest mode, which takes the longest to show itself, yet an observer holds only a
+short stretch of its own clock. The hidden assumption is that one must wait until the slowest mode has had time to
+appear. Drop it: energies are never negative, and that single fact ties every short stretch of a record to all later
+times. A tuner hears the pitch of a string within a fraction of a second if it listens precisely enough. In the same way
+ordered readings in any short window fix the lowest energy, and readings of energy and momentum in one laboratory fix its
+relativistic form. Theorems~\ref{thm:short} and~\ref{thm:cone} prove both, and Proposition~\ref{prop:dilation} proves that
+a theory with exact dilations has no gap.
+\end{intuition}
+
+This section concerns any theory with a Hilbert space, a vacuum \(\Omega\) and a nonnegative self-adjoint energy \(H\) with
+\(H\Omega=0\): the lattice theories above with \(H=K\), or the limits of Section~\ref{sec:limit}. The time \(t\) is a matched
+advance of the observers' calibrated clocks (Lemma~\ref{lem:clock}).
+
+\subsection{The lowest energy from a short window}
+
+For a centred vector \(v\), for example \(v=(A-\langle\Omega,A\Omega\rangle)\Omega\) for a local operation \(A\), write
+\[
+ C_v(t)=\langle v,e^{itH}v\rangle=\int_{[0,\infty)}e^{itE}\,d\mu_v(E) .
+\]
+Observers read \(C_v\) with a phase-sensitive interference experiment in two orders. For an open interval \(I\) of their
+clock and a smooth complex test \(\psi\) supported in \(I\) put
+\begin{equation}\label{eq:shortforms}
+ G_v(\psi)=\iint\overline{\psi(s)}\,\psi(t)\,C_v(t-s)\,ds\,dt,\qquad
+ D_v(\psi)=i\iint\overline{\psi(s)}\,\psi'(t)\,C_v(t-s)\,ds\,dt .
+\end{equation}
+The detector uses clock differences inside \(I-I\) only, and it differentiates its own weight, never the measured function.
+An error of at most \(\epsilon\) in the kernel changes the two forms by at most \(\epsilon\|\psi\|_1^2\) and
+\(\epsilon\|\psi\|_1\|\psi'\|_1\).
+
+\begin{theorem}[One open time interval]\label{thm:short}
+For \(v\ne0\) and every nonempty open interval \(I\),
+\[
+ \inf_{\psi\in C_c^\infty(I),\ G_v(\psi)>0}\ \frac{D_v(\psi)}{G_v(\psi)}\ =\ \inf\operatorname{supp}\mu_v .
+\]
+Suppose a family of centred preparations and their time translates span a dense subspace of the vectors orthogonal to
+\(\Omega\). There is a unique vacuum and a gap of at least \(m>0\) if and only if \(D_v(\psi)\ge m\,G_v(\psi)\) for every
+member of the family and every test. Each member may use its own interval.
+\end{theorem}
+
+\begin{intuition}
+What seems strange: the bottom of the spectrum, a statement about all times, is read from one short window. The hidden
+assumption is that a short record can be continued in many ways. Drop it: a record whose frequencies are all nonnegative
+is the boundary value of an analytic function, and an analytic function is fixed everywhere by any short piece of it, as a
+circle is fixed by any short arc. The ratio \(D/G\) is the mean energy seen through the test, so it never drops below the
+lowest energy, and good tests approach it. Theorem~\ref{thm:short} proves this with a complete argument.
+\end{intuition}
+
+\begin{proof}
+Write \(\widehat\psi(E)=\int e^{itE}\psi(t)\,dt\). Expanding \(C_v\) and integrating by parts once in \(t\) shows
+\(G_v(\psi)=\int|\widehat\psi|^2d\mu_v\) and \(D_v(\psi)=\int E\,|\widehat\psi|^2d\mu_v\). This proves that the left side is at least the
+right side, and that both forms are real.
+
+For the other direction we show that the transforms \(\widehat\psi\), \(\psi\in C_c^\infty(I)\), are dense in
+\(L^2((1+E)\,d\mu_v)\). Let \(g\) be orthogonal to all of them. Fix a smooth pulse \(\chi\) supported strictly inside \(I\), and
+translate it both ways by small amounts. The finite complex measure \(d\nu(E)=\overline{g(E)}\,\widehat\chi(E)\,(1+E)\,d\mu_v(E)\)
+then has a Fourier transform that vanishes on an open interval; finiteness follows from the Cauchy--Schwarz inequality and
+the rapid decay of \(\widehat\chi\). Because \(\nu\) lives on \([0,\infty)\), its transform is bounded and analytic in the upper
+half-plane and continuous up to the real line. Reflection across the interval of zeros and the identity theorem make it
+vanish identically, and uniqueness of Fourier transforms gives \(\nu=0\). Letting \(\chi\) run through pulses that tend to a
+point mass in \(I\), the transforms \(\widehat\chi\) tend pointwise to numbers of modulus one, so \(g=0\).
+
+Approximate, in this weighted norm, the indicator of a band of positive \(\mu_v\)-measure just above the lower edge of
+the support. Both forms converge, and the ratio approaches the edge. For the second claim, if the inequalities hold then
+the spectral projection of \(H\) for \([0,m)\) annihilates every member of the family. It commutes with time translations,
+so it annihilates their translates and, by density, every vector orthogonal to \(\Omega\). The converse follows from the
+first part.
+\end{proof}
+
+One laboratory suffices if its local operations, applied to the vacuum, give a family whose translates are dense. In a
+relativistic vacuum theory the operations of any open region have this property by the Reeh--Schlieder
+theorem~\cite{reehSchlieder61}; the region must leave room for the time translations inside the laboratory. Two observers
+who use the same preparation and their own calibrated clocks agree on the infimum even when their windows differ in length.
+
+\subsection{Energy and momentum in one laboratory}
+
+The Clay problem asks for a relativistic gap: every excitation has energy at least \(\sqrt{|p|^2+m^2}\) with momentum \(p\).
+Can one laboratory test that, without measuring correlations at every distance? Let space and time translations
+\(U(t,x)=\exp(itH+ix\cdot P)\) commute, with \(H\ge0\), strongly continuous, and an invariant unit vector \(\Omega\). No boost
+symmetry is assumed. Take a family of bounded operations at the home laboratory, closed under adjoints, depending smoothly
+on translations in operator norm, and containing their spatial derivatives at the home laboratory. Let \(\mathcal D_I\) be
+the finite combinations of words in these operations, with individual times in an open interval \(I\) of the observer's
+clock, applied to \(\Omega\). For vectors \(v_a\) of \(\mathcal D_I\) minus their vacuum components form
+\[
+ G_{ab}=\langle v_a,v_b\rangle,\qquad Q_{ab}=\langle Hv_a,Hv_b\rangle,\qquad R_{ab}=\sum_{i=1}^3\langle P_iv_a,P_iv_b\rangle .
+\]
+Translation moves the whole word, so \(iP_iv_a\) is a sum of words with a derivative on one factor, and \(iHv_a\) likewise.
+The entries are ordered vacuum readings at the home laboratory, including its local differences.
+
+\begin{theorem}[A local test of the joint spectrum]\label{thm:cone}
+For \(m\ge0\) the following are equivalent.
+\begin{enumerate}[(i),leftmargin=2em]
+\item For every finite list in \(\mathcal D_I\), \(Q-R\succeq m^2G\).
+\item On the whole cyclic space generated from \(\Omega\) by the family and all its translates, the joint spectrum
+  orthogonal to \(\Omega\) satisfies \(E\ge\sqrt{|p|^2+m^2}\).
+\end{enumerate}
+Either statement implies that \(\mathcal D_I\) is dense in that cyclic space. If \(m>0\), the vacuum is simple and the gap is
+at least \(m\). If the joint spectrum orthogonal to \(\Omega\) is invariant under Lorentz boosts, a gap of at least \(m\)
+also implies (ii).
+\end{theorem}
+
+\begin{intuition}
+What seems strange: a statement about all momenta, out to infinity, is tested in one room. The hidden assumption is that
+momentum must be measured by comparing distant places. Drop it: momentum is how a reading changes when the laboratory
+shifts it by a little, a local difference, and energy is how it changes when the clock shifts it. A spinning top shows its
+speed without leaving the table. The inequality \(Q-R\succeq m^2G\) says that the energy squared always exceeds the momentum
+squared by \(m^2\), and positivity of energy spreads that from the room to the whole theory. Theorem~\ref{thm:cone} proves it.
+\end{intuition}
+
+\begin{proof}
+(ii) gives (i) by the spectral theorem. For the boost claim: a boost takes a point with \(E>|p|\) to the energy
+\(\sqrt{E^2-|p|^2}\) at rest, a nonzero point with \(E=|p|\) to arbitrarily small energy, and a point with \(E<|p|\) to negative
+energy, which positivity forbids. So a gap of at least \(m\) leaves only points with \(E^2-|p|^2\ge m^2\).
+
+Suppose (i). Fix a centred \(v\in\mathcal D_I\). Its translates by small times stay in \(\mathcal D_I\), since the word list
+is finite. The finite measure \(d\sigma(E)=\int_p(1+E^2+|p|^2)\,d\mu_v(E,p)\) lives on \(E\ge0\), and the argument of
+Theorem~\ref{thm:short} shows that exponentials from any open time interval are total in \(L^2(\sigma)\). Hence combinations
+of time translates of \(v\) approximate \(f(H)v\), for any bounded Borel \(f\), in the joint graph norm of \(H\) and the
+\(P_i\), and (i) passes to these limits. Let \(F_s\) be the spectral projection of \(H\) for \([0,s]\). Applied to \(F_sv\), (i)
+gives \(\sum_i\|P_iF_sv\|^2\le(s^2-m^2)\|F_sv\|^2\). If \(s<m\), then \(F_sv=0\). For a unit direction \(u\) the vectors
+\((u\cdot P)^jv\) are again centred members of \(\mathcal D_I\), by the product rule, and the translations commute, so
+\[
+ \|(u\cdot P)^jF_sv\|^2\le(s^2-m^2)^j\|F_sv\|^2\qquad(s\ge m).
+\]
+Mass of \(\mu_v\) at \(|u\cdot p|>\sqrt{s^2-m^2}\) and \(E\le s\) would violate this for large \(j\). Running over a countable dense
+set of directions and rational \(s\) decreasing to \(E\) gives \(|p|^2\le E^2-m^2\) on the support of \(\mu_v\).
+
+It remains to show that \(\mathcal L=\overline{\mathcal D_I}\) is the whole cyclic space. The time approximation shows that
+\(\mathcal L\) is invariant under time translations and contains every \(F_s(u\cdot P)^jv\). On \(F_sv\) the Taylor series of
+\(e^{ix\cdot P}\) converges by the moment bound, so \(\mathcal L\) is invariant under space translations as well. Multiplication
+by a home operation at an interior time preserves \(\mathcal L\), and conjugating with translations shows that every
+operation at every place and time does. So \(\mathcal L\) is the cyclic space, and the joint spectral projection off the
+region \(E\ge\sqrt{|p|^2+m^2}\) annihilates a dense set of centred vectors.
+\end{proof}
+
+\subsection{Why a theory without a scale has no gap}
+
+\begin{proposition}[No gap under dilations]\label{prop:dilation}
+Suppose a unitary group \(D_\lambda\), \(\lambda>0\), fixes \(\Omega\) and satisfies \(D_\lambda HD_\lambda^{-1}=\lambda H\). If \(H\)
+has any spectrum orthogonal to \(\Omega\) other than zero, it has spectrum in \((0,\varepsilon)\) for every \(\varepsilon>0\). So
+either the vacuum is not unique or there is no gap.
+\end{proposition}
+\begin{proof}
+\(D_\lambda\) maps the vectors orthogonal to \(\Omega\) onto themselves and carries the spectral projection of \(H\) for a set \(S\)
+to that for \(S/\lambda\). A spectral point \(E>0\) therefore gives spectral points \(E/\lambda\) for every \(\lambda>0\). If the
+only spectrum orthogonal to \(\Omega\) is zero, those vectors have zero energy, and the vacuum is not unique unless there are none.
+\end{proof}
+
+The free Maxwell field has such dilations. Smooth its electric field at one point by \(e^{-rH}\), an imaginary-time
+resolution \(r\). The Euclidean two-point function of a field of dimension two falls as the inverse fourth power of the
+separation, and the smoothing adds \(r\) on each side, so \(G=c\,(2r)^{-4}\) and \(T(h)=c\,(2r+h)^{-4}\) for one constant \(c\).
+The ratio \(T/G=(2r/(2r+h))^4\) tends to one as \(r\) grows, so no ceiling below one holds in Lemma~\ref{lem:onedelay}: the gap
+fails exactly as the proposition says. This is why the gap of Yang--Mills theory cannot be read at short distances. There
+the coupling becomes weak, a property called asymptotic freedom~\cite{grossWilczek73,politzer73}, and the readings approach
+those of free fields without a scale. The gap is a property of readings at fixed physical separations.
+
 \section{Refining the lattice: one mixing estimate}
 \label{sec:limit}
 
 \begin{intuition}
-Build ever finer maps of one landscape. Each map has its own slowest motion. Will the landscape itself have a slowest motion? It can go wrong in two ways:
-the motions on the maps can become slower and slower, or something slow hides in a corner that no reading ever visits. The second case
-is harmless. The estimate below forbids the first and tolerates the second. Where it holds at every step, the limit has a gap. Without it the maps decide
-nothing about the landscape.
+What seems strange: every finite lattice has a gap, yet the continuum might have none. The hidden assumption is that the
+limit of the gaps is the gap of the limit. Drop it and follow the readings, not the gaps: what observers see in the
+continuum is the limit of their local comparisons. Build ever finer maps of one landscape. Two things can go wrong: the
+motions on the maps can become slower and slower, or something slow can hide in a corner that no reading visits. The second
+is harmless. The mixing estimate forbids the first and tolerates the second. This is the Osterwalder--Schrader
+construction, run on lattice words. Theorem~\ref{thm:limit} proves that the estimate carries the gap to every limit; the
+estimate itself is open.
 \end{intuition}
 
 \subsection{What survives in a limit}
@@ -1009,10 +1313,11 @@ Then in every limit of Proposition~\ref{prop:limit} the vacuum \(\mathbf 1\) is 
 \end{theorem}
 
 \begin{intuition}
-Follow one reading on each lattice and let it fade. Its largest value never grows. Its spread shrinks at the common rate, except for a remainder that goes to zero with
-the refinement. In the limit the remainder is gone, so the spread of every reading shrinks at the common rate or faster. A second
-vacuum would be a reading that never fades. There is no room for one. The observers need only one uniform fact about short blurs on every lattice, and they learn
-something about all later times.
+What seems strange: one inequality about a short blur, checked on each lattice, controls all later times in the continuum.
+The hidden assumption is that the limit could hide a slow mode the lattices never show. Drop it: follow one reading. Its
+largest value never grows, and its spread shrinks at the common rate up to a remainder that vanishes with the refinement,
+like a debt whose interest-free part disappears. In the limit every reading fades at the common rate or faster, and a
+second vacuum, a reading that never fades, has no room. Theorem~\ref{thm:limit} proves this; the estimate itself awaits a proof.
 \end{intuition}
 
 \begin{proof}
@@ -1063,41 +1368,111 @@ energy is at most \(24\,\alpha\,\sigma_n^2\). By Jensen's inequality for its spe
 \end{proof}
 
 For the theory of the Clay problem the spacing \(a_n\) goes to zero, the coupling \(g_n\) goes to zero with it, \(\alpha_n=g_n^2/(2a_n)\) and \(b_p=4N/g_n^4\) grow without bound, and the bounds of Section~\ref{sec:su3} say
-nothing. On each lattice of such a sequence Corollary~\ref{cor:closes} encloses the gap. What is missing is uniformity:
+nothing. On each lattice of such a sequence Corollary~\ref{cor:closes} encloses the gap. Three statements separate these
+results from the Clay problem.
+\begin{enumerate}[(i),leftmargin=2em]
+\item \emph{Mixing.} The estimate \eqref{eq:mix} holds with one rate \(\gamma>0\) for all \(n\), along spacings \(a_n\to0\), on
+  readings at fixed physical separations. Observers can test it on joint records of one moment, but finitely many tests do
+  not bound the infimum. \tagOpen
+\item \emph{Relativistic spectrum.} The limit carries space translations and boosts, and the test of
+  Theorem~\ref{thm:cone} holds with \(m>0\). \tagOpen
+\item \emph{Identification.} The limit of the local readings is pure Yang--Mills theory on \(\R^4\): its Euclidean words are
+  invariant under rotations that mix space and time, reflection positive, regular and clustering, so that the
+  Osterwalder--Schrader reconstruction~\cite{osterwalderSchrader73,osterwalderSchrader75} gives a relativistic quantum field
+  theory, and its local fields have the short-distance behaviour of Yang--Mills theory. \tagOpen
+\end{enumerate}
+A proof of these three statements for every compact simple group would answer the Clay problem. This paper proves the
+reductions above and does not prove the three statements.
 
-\begin{center}
-\emph{the mixing estimate \eqref{eq:mix} with one rate \(\gamma>0\) for all \(n\), along spacings \(a_n\to0\).} \tagOpen
-\end{center}
+\section{Relation to established work}
+\label{sec:related}
 
-A proof would give a gap to every limit of the local lattice readings. The Clay problem asks for more: the limit must be a relativistic quantum field theory on \(\R^4\) with nontrivial content, and it must be shown to be
-the Yang--Mills theory.
+\begin{intuition}
+What seems strange: a problem that has resisted decades of work is approached with records of one moment. The hidden
+assumption is that a new viewpoint must replace the old tools. Drop it: almost every step here is a known tool, read as a
+comparison between observers. Picture an old map redrawn from the traveller's own notes: the roads are the same, and the
+traveller sees which of them he has walked. The list below names each tool, its authors, what this paper takes, and what
+is added.
+\end{intuition}
+
+\textbf{The problem.} Jaffe and Witten state the problem and the axioms a solution must meet~\cite{jaffeWitten}. This paper
+takes that statement as it is and claims no solution.
+
+\textbf{Lattice gauge theory.} Wilson introduced the lattice regularization with plaquette action and transfer
+matrix~\cite{wilson74}; Kogut and Susskind gave the Hamiltonian form \eqref{eq:H}~\cite{ks1975}. Both enter unchanged. The new
+point is the transfer test: the Kogut--Susskind \(\mathbb Z_2\) Hamiltonian is exactly a repair process, while the
+logarithm of Wilson's transfer matrix contains pair flips (Theorem~\ref{thm:wilson}).
+
+\textbf{Constructive quantum field theory.} Osterwalder and Schrader gave the axioms for Euclidean correlations and the
+reconstruction of a relativistic theory from them~\cite{osterwalderSchrader73,osterwalderSchrader75}. Proposition~\ref{prop:limit}
+is their construction run on lattice words, without the full axioms. Osterwalder and Seiler proved reflection positivity
+of lattice gauge theories and a gap at strong coupling on space-time lattices~\cite{osterwalderSeiler}. Glimm and Jaffe
+built interacting theories in two and three dimensions with cluster expansions and correlation
+inequalities~\cite{glimmJaffe87}. Ba\l{}aban controlled lattice gauge theories under repeated block renormalization, in three
+dimensions~\cite{balaban85} and, in a small-field approximation, in four~\cite{balaban87}. A uniform mixing estimate along
+\(a_n\to0\) is exactly the kind of statement such multiscale control would have to deliver; nothing here replaces it.
+
+\textbf{Asymptotic freedom.} Gross and Wilczek and Politzer showed that the coupling of Yang--Mills theory vanishes at short
+distances~\cite{grossWilczek73,politzer73}. Proposition~\ref{prop:dilation} explains in observer terms why short-distance
+readings cannot show the gap.
+
+\textbf{Probability.} The repair process is the heat-bath dynamics of Glauber~\cite{glauber63} and the Gibbs sampler of
+Geman and Geman~\cite{gemanGeman84}. The floor is Dobrushin's uniqueness condition~\cite{dobrushin68} turned into a spectral
+gap, as in Wu's Poincar\'e inequalities~\cite{wu06}. The curvature bound is the criterion of Bakry and
+\'Emery~\cite{bakryEmery}. Shen, Zhu and Zhu use Langevin dynamics and the same criterion for Wilson's measure at strong
+coupling~\cite{shenStrong}, and Chatterjee surveys the probabilistic side of the problem~\cite{chatterjee19}. The blur and
+repair round is the proximal sampler on manifolds of Guan, Balasubramanian and Ma~\cite{heatGuan}. Here these tools act on the
+Hamiltonian vacuum, and the new point is that their energies are the disagreements of two observers who fill in a missing
+link, and that under the transfer test they are the quantum time evolution itself.
+
+\textbf{Quantum field theory of observers.} The Reeh--Schlieder theorem~\cite{reehSchlieder61} makes one laboratory enough in
+Theorem~\ref{thm:short}. That the bottom of the spectrum and the relativistic gap can be read from an arbitrarily short window
+of one observer's clock, and from local energy and momentum readings, is the observer form of the spectral condition.
+
+\textbf{What is new.} The gap as a comparison of records of one moment; the transfer test, with a theory on each side; the
+explicit \(\SU(3)\) Hamiltonian bounds from the curvature of the vacuum; the two-report enclosure at any coupling; the
+one-window and one-laboratory tests; and the reduction of the continuum step to one mixing estimate, which a uniform lattice
+gap implies.
 
 \section{What is proved}
 \label{sec:proved}
 
 \begin{intuition}
-Two people who compare notes about one moment can say how fast a disturbance dies, if they know how their small blurs convert into time. On one lattice this works at any coupling. On a
-coarse lattice it works for all sizes at once. To carry it to the finest lattices one must know that a small blur changes every reading by at least the same
-share, however fine the grid. That sentence is the open part.
+What seems strange: a famous unsolved problem, and a paper that proves many theorems about it without solving it. The hidden
+assumption is that a partial result must be vague about what is missing. Drop it: here the missing piece is one sentence.
+Two people who compare notes about one moment can say how fast a disturbance dies once their clocks are calibrated. On one
+lattice this works at any coupling; on a coarse lattice it works for all sizes at once. To carry it to the finest lattices
+one must know that a small blur changes every reading by at least the same share, however fine the grid, like a ruler
+that keeps its marks when the paper is enlarged. That sentence is the open part.
 \end{intuition}
 
 \begin{itemize}[leftmargin=*]
-\item Two observers who fill in one missing link measure the energy of a repair process. Its gap is at least \(1-\eta\) in every box, where \(\eta<1\) is the total influence on a link.
-\item If the transfer test holds, this gap is the gap of the lattice theory. The \(\mathbb Z_2\) Hamiltonian passes at every coupling and size. Its Wilson time step fails. Theories with continuous links cannot pass exactly.
+\item Records of one moment fix the vacuum, and one delayed comparison fixes the clock unit.
+\item Two observers who fill in one missing link measure the energy of a repair process. Its gap is at least \(1-\eta\) in every box, where \(\eta<1\) is the total influence on a link. The bound is sharp, and repairs that pick their link by reading everything can be arbitrarily slow.
+\item If the transfer test holds, this gap is the gap of the lattice theory. A single-link piece that treats all values of a link alike is a redraw. The \(\mathbb Z_2\) Hamiltonian passes at every coupling and size. Its Wilson time step fails. Theories with continuous links cannot pass exactly.
 \item For continuous links the repair comparison gives bounds. \(\SU(3)\) with \(b_p\le1/16\) has a gap between \(\alpha/4\) and \(24\,\alpha\) in every box and in the infinite lattice. At every coupling two blurred reports enclose the gap of a finite lattice, as closely as desired.
+\item One observer reads the bottom of the spectrum from a short window of its own clock, and the relativistic gap from energy and momentum readings in one laboratory. A theory with exact dilations has no gap.
 \item A mixing estimate that is uniform in the spacing would carry the gap to every limit of local readings.
 \end{itemize}
 
-Observers who share records of a lattice field would see this: the more freely a missing link can be redrawn from its context, the faster a disturbance of the field fades from their records. The paper is no solution of the Clay problem.
+Observers who share records of a lattice field would see this: the more freely a missing link can be redrawn from its context, the faster a disturbance of the field fades from their records. The gap concerns pure Yang--Mills theory. A theory with an unbroken electromagnetic field and a massless photon has no positive gap above its vacuum. The paper is no solution of the Clay problem.
 
 \section*{Where to check each step}
 \begin{center}\small
-\begin{tabular}{@{}p{0.47\textwidth}ll@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.33\textwidth}ll@{}}
 \toprule
 Step & Kind & Source \\
 \midrule
+One delay fixes the clock unit, Lemma~\ref{lem:clock} & proof & this paper \\
+Interference example and real-time conversion, Section~\ref{sec:setup} & calculation & \coderef{yang_mills/one_lag.py}{single-separation checks} \\
 Repair floor and identification, Theorems \ref{thm:floor} and \ref{thm:ident} & proof & this paper \\
 A rate floor passes to the sum of repairs, Theorem~\ref{thm:floor} & Lean & \leanref{Screen/KogutSusskindFiberRateComparison}{dirichlet\_domination\_family} \\
+Sharpness and locality, Proposition~\ref{prop:needed} & proof & this paper \\
+Commuting repairs: the floor from subset sums & Lean & \leanref{ObserverPatchHolography/YangMillsProp81}{prop\_8\_1} \\
+Noncommuting repairs: the eigenvalue one half & Lean & \leanref{ObserverPatchHolography/YangMillsGapWitness}{ncL\_low\_eigen} \\
+Noncommuting repairs: the eigenvalue three halves & Lean & \leanref{ObserverPatchHolography/YangMillsGapWitness}{ncL\_high\_eigen} \\
+A symmetric piece is a redraw, Lemma~\ref{lem:scalar} (uniform fibre) & Lean & \leanref{ObserverPatchHolography/YangMillsLemma72}{lemma\_7\_2} \\
+The rate of Lemma~\ref{lem:scalar} is unique & Lean & \leanref{ObserverPatchHolography/YangMillsGap}{collar\_rate\_unique} \\
 Rates \eqref{eq:ksrate}: the only choice & Lean & \leanref{Screen/KogutSusskindFiberRateComparison}{heatBath\_offdiagonal\_unique\_rate} \\
 Rates \eqref{eq:ksrate}: equal before and after a flip & Lean & \leanref{Screen/KogutSusskindFiberRateComparison}{fiberRate\_flip} \\
 Rates \eqref{eq:ksrate}: at least \(2\lambda\) & Lean & \leanref{Screen/KogutSusskindFiberRateComparison}{two\_mul\_le\_fiberRate} \\
@@ -1107,6 +1482,8 @@ Numbers of Table~\ref{tab:z2} & calculation & \coderef{yang_mills/z2_finite_tran
 The inequalities \eqref{eq:box} in exact fractions & calculation & \coderef{yang_mills/conditional_repair.py}{check of the numbers} \\
 Blur and repair, Theorems \ref{thm:blur} and \ref{thm:table} & proof & this paper \\
 Enclosures of Table~\ref{tab:square} & calculation & \coderef{yang_mills/heat_table.py}{integer enclosures} \\
+One window and one laboratory, Theorems \ref{thm:short} and \ref{thm:cone} & proof & this paper \\
+No gap under dilations: the scaling step of Proposition~\ref{prop:dilation} & Lean & \leanref{ObserverPatchHolography/DilationGapObstruction}{scaled\_finite\_excitation\_excludes\_positive\_gap} \\
 Gap in a limit, Theorem~\ref{thm:limit} & proof & this paper \\
 Mixing estimate \eqref{eq:mix} for \(a_n\to0\) & open & \\
 \bottomrule
@@ -1124,14 +1501,47 @@ paper's claims, methods, and final text.
 \setlength{\itemsep}{1pt}
 
 \bibitem{bakryEmery}
-D.~Bakry and M.~\'Emery, ``Diffusions hypercontractives,'' in \emph{S\'eminaire de Probabilit\'es XIX}, Lecture Notes in Mathematics \textbf{1123}, Springer (1985), 177--206.
+D.~Bakry and M.~\'Emery, ``Diffusions hypercontractives,'' in \emph{S\'eminaire de Probabilit\'es XIX, 1983/84}, Lecture Notes in Mathematics \textbf{1123}, Springer (1985), 177--206.
+\url{https://doi.org/10.1007/BFb0075847}
+
+\bibitem{balaban85}
+T.~Ba\l{}aban, ``Ultraviolet stability of three-dimensional lattice pure gauge field theories,'' \emph{Communications in Mathematical Physics} \textbf{102} (1985), 255--275.
+\url{https://doi.org/10.1007/BF01229380}
+
+\bibitem{balaban87}
+T.~Ba\l{}aban, ``Renormalization group approach to lattice gauge field theories. I. Generation of effective actions in a small field approximation and a coupling constant renormalization in four dimensions,'' \emph{Communications in Mathematical Physics} \textbf{109} (1987), 249--301.
+\url{https://doi.org/10.1007/BF01215223}
+
+\bibitem{chatterjee19}
+S.~Chatterjee, ``Yang--Mills for probabilists,'' in \emph{Probability and Analysis in Interacting Physical Systems}, Springer Proceedings in Mathematics and Statistics \textbf{283}, Springer (2019), 1--16.
+\url{https://doi.org/10.1007/978-3-030-15338-0_1}, \href{https://arxiv.org/abs/1803.01950}{arXiv:1803.01950}.
+
+\bibitem{dobrushin68}
+R.~L.~Dobrushin, ``The description of a random field by means of conditional probabilities and conditions of its regularity,'' \emph{Theory of Probability and its Applications} \textbf{13} (1968), 197--224.
+\url{https://doi.org/10.1137/1113026}
+
+\bibitem{gemanGeman84}
+S.~Geman and D.~Geman, ``Stochastic relaxation, Gibbs distributions, and the Bayesian restoration of images,'' \emph{IEEE Transactions on Pattern Analysis and Machine Intelligence} \textbf{6} (1984), 721--741.
+\url{https://doi.org/10.1109/TPAMI.1984.4767596}
+
+\bibitem{glauber63}
+R.~J.~Glauber, ``Time-dependent statistics of the Ising model,'' \emph{Journal of Mathematical Physics} \textbf{4} (1963), 294--307.
+\url{https://doi.org/10.1063/1.1703954}
+
+\bibitem{glimmJaffe87}
+J.~Glimm and A.~Jaffe, \emph{Quantum Physics: A Functional Integral Point of View}, 2nd edition, Springer (1987).
+\url{https://doi.org/10.1007/978-1-4612-4728-9}
+
+\bibitem{grossWilczek73}
+D.~J.~Gross and F.~Wilczek, ``Ultraviolet behavior of non-Abelian gauge theories,'' \emph{Physical Review Letters} \textbf{30} (1973), 1343--1346.
+\url{https://doi.org/10.1103/PhysRevLett.30.1343}
 
 \bibitem{heatGuan}
 Y.~Guan, K.~Balasubramanian and S.~Ma, \emph{Riemannian Proximal Sampler for High-accuracy Sampling on Manifolds},
 \href{https://arxiv.org/abs/2502.07265}{arXiv:2502.07265}.
 
 \bibitem{jaffeWitten}
-A.~Jaffe and E.~Witten, ``Quantum Yang--Mills Theory,'' official problem description, Clay Mathematics Institute.
+A.~Jaffe and E.~Witten, ``Quantum Yang--Mills theory,'' in J.~Carlson, A.~Jaffe and A.~Wiles (eds.), \emph{The Millennium Prize Problems}, Clay Mathematics Institute and American Mathematical Society (2006), 129--152.
 \url{https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf}
 
 \bibitem{kato}
@@ -1147,17 +1557,44 @@ B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
 Seam Law, Agreed Journals and What Observers Measure}, 2026.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}
 
+\bibitem{ophGauge}
+B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, D.~Matscheko, and D.~A.~Friedman,
+\emph{Standard Model Gauge Structure under Complete-Response and Observer-Transport Premises}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf}
+
+\bibitem{osterwalderSchrader73}
+K.~Osterwalder and R.~Schrader, ``Axioms for Euclidean Green's functions,'' \emph{Communications in Mathematical Physics} \textbf{31} (1973), 83--112.
+\url{https://doi.org/10.1007/BF01645738}
+
+\bibitem{osterwalderSchrader75}
+K.~Osterwalder and R.~Schrader, ``Axioms for Euclidean Green's functions II,'' \emph{Communications in Mathematical Physics} \textbf{42} (1975), 281--305.
+\url{https://doi.org/10.1007/BF01608978}
+
 \bibitem{osterwalderSeiler}
 K.~Osterwalder and E.~Seiler, ``Gauge field theories on a lattice,'' \emph{Annals of Physics} \textbf{110} (1978), 440--471.
 \url{https://doi.org/10.1016/0003-4916(78)90039-8}
 
+\bibitem{politzer73}
+H.~D.~Politzer, ``Reliable perturbative results for strong interactions?,'' \emph{Physical Review Letters} \textbf{30} (1973), 1346--1349.
+\url{https://doi.org/10.1103/PhysRevLett.30.1346}
+
+\bibitem{reehSchlieder61}
+H.~Reeh and S.~Schlieder, ``Bemerkungen zur Unit\"ar\"aquivalenz von Lorentzinvarianten Feldern,'' \emph{Il Nuovo Cimento} \textbf{22} (1961), 1051--1068.
+\url{https://doi.org/10.1007/BF02787889}
+
 \bibitem{shenStrong}
-H.~Shen, R.~Zhu and X.~Zhu, \emph{A stochastic analysis approach to lattice Yang--Mills at strong coupling},
-\href{https://arxiv.org/abs/2204.12737}{arXiv:2204.12737}.
+H.~Shen, R.~Zhu and X.~Zhu, ``A stochastic analysis approach to lattice Yang--Mills at strong coupling,''
+\emph{Communications in Mathematical Physics} \textbf{400} (2023), 805--851.
+\url{https://doi.org/10.1007/s00220-022-04609-1}, \href{https://arxiv.org/abs/2204.12737}{arXiv:2204.12737}.
+
+\bibitem{wilson74}
+K.~G.~Wilson, ``Confinement of quarks,'' \emph{Physical Review D} \textbf{10} (1974), 2445--2459.
+\url{https://doi.org/10.1103/PhysRevD.10.2445}
 
 \bibitem{wu06}
 L.~Wu, ``Poincar\'e and transportation inequalities for Gibbs measures under the Dobrushin uniqueness condition,''
-\emph{Annals of Probability} \textbf{34} (2006), 1960--1989, \href{https://arxiv.org/abs/math/0611635}{arXiv:math/0611635}.
+\emph{Annals of Probability} \textbf{34} (2006), 1960--1989.
+\url{https://doi.org/10.1214/009117906000000368}, \href{https://arxiv.org/abs/math/0611635}{arXiv:math/0611635}.
 
 \end{thebibliography}}
 

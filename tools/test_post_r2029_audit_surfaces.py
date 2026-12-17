@@ -214,7 +214,6 @@ def test_native_decision_and_coefficient_flow_trust_boundaries_are_public() -> N
     ]
 
     for relative_path in (
-        "flagship/from_observer_consensus_to_standard_physics.tex",
         "paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex",
         "paper/observers_are_all_you_need.tex",
         "paper/screen_microphysics_and_observer_synchronization.tex",
@@ -226,22 +225,21 @@ def test_native_decision_and_coefficient_flow_trust_boundaries_are_public() -> N
 def test_flagship_uses_mixed_verification_and_declared_closure_map_status() -> None:
     flagship = _text("flagship/from_observer_consensus_to_standard_physics.tex")
     assert "its proof machine-checked" not in flagship
-    assert "Lean theorem, exact executable certificate" in flagship
-    assert "conditional paper argument, numerical receipt, or explicit" in flagship
-    assert "unproved premise" in flagship
     assert "come from the closure hypothesis directly" not in flagship
-    # Compaction retains the mathematical and empirical boundaries without
-    # requiring the former historical comparison of two closure candidates:
-    # existence needs a specified domain and witness, and closure alone does
-    # not single out the observed Universe.
-    assert "A universe-level existence claim requires a specified history domain, an internal realization and a witness" in flagship
-    assert "To prove that closure singles out our observable Universe, every admitted fixed history would have to give the joint laws measured in our experiments" in flagship
-    assert "Two microscopically different realizations could agree on all of those laws" in flagship
-    assert "on the finite consensus branch the closure map is an affine idempotent" in flagship
-    assert "Its fixed points are exactly the packets supported on consensus normal forms" in flagship
-    assert "Declaring a primitive fixes the model under study" in flagship
-    assert "Its consequences require proofs, and its physical adequacy requires tests" in flagship
-    assert "a specified input must remain distinguishable from a consequence" in flagship
+    # Every step carries its kind: model, proof, Lean, record, preparation or a
+    # supplied unit, and the one undischarged premise is named as a condition.
+    for tag in ("\\tagModel", "\\tagProved", "\\tagLean", "\\tagRecorded", "\\tagPrepared", "\\tagSupplied"):
+        assert tag in flagship
+    assert "\\tagConditional[ruler and clock]" in flagship
+    assert "One premise of the chain is undischarged, and we name it wherever it enters." in flagship
+    assert "It awaits a formal proof." in flagship
+    assert "A proposal has no proof. It is run and tried out." in flagship
+    assert "Units assume nothing about the world." in flagship
+    # The loop closes as a consistent solution, with no claim of uniqueness.
+    assert "\\label{prop:loop}" in flagship
+    assert "The architecture is a complete and consistent solution" in flagship
+    assert "We claim no uniqueness." in flagship
+    assert "unique solution" not in flagship
 
 
 def test_exact_courant_boundary_is_field_energy_not_potential_boundedness() -> None:
@@ -266,7 +264,7 @@ def test_flagship_simulation_language_matches_actual_custody() -> None:
     )
     # The flagship cites the executable model's law and archive, and no evidence
     # directory that the repository no longer holds.
-    assert "candidate_laws/reciprocal_seam" in flagship
+    assert "\\lawref{" in flagship
     for retired in (
         "icosa_82k_protected_consensus",
         "vertex12_signed_record_feedback",
@@ -290,7 +288,7 @@ def test_measurement_claims_require_a_declared_instrument_and_state_support() ->
     flagship = _text("flagship/from_observer_consensus_to_standard_physics.tex")
     reality = _text("paper/reality_as_consensus_protocol.tex")
     screen = _text("paper/screen_microphysics_and_observer_synchronization.tex")
-    assert "swap-twisted instrument has the same effects and different updates" in flagship
+    assert "If it leaves every state alone that was sure of" in flagship
     assert "declare the selective outcome instrument to be the L\\\"uders map" in reality
     assert "an immediate reread with the same projector" in reality
     assert "explicit persistence hypothesis" in reality
