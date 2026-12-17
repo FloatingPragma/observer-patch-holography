@@ -6,6 +6,8 @@ The shortest proof is the [eligibility identity](loggate/README.md), followed by
 
 ## Gravity first
 
+**[Angular area and the Einstein test](settled/sky/README.md).** One fixed receiver gives an exact first-order balance between entropy and measured angular area. The [clock and optical comparisons](settled/sky/METRIC.md) give a static de Sitter interpretation for the specified calibrations. The [moving-source control](settled/skystress/SORTER.md) leaves physical strain and stress open. See [the tensor implication](settled/sky/STATIONARITY.md).
+
 **[Minimal Einstein implication](settled/relay/CAPACITY.md).** The measured exterior count cancels the [monitored entropy differential](settled/journey/README.md). Independent saturation of the proper-area budget at the reference would establish stationarity. The [unmarked detector control](settled/journey/QUANTUM.md) separates current from pulse action on the same fork.
 
 **A complete primary history and a changing cut.** On [fork 204](settled/README.md) D’s primary entropy satisfies the OPH first law. [Monitored returns](settled/returns/README.md) weight one continuing history on 55 cuts. [The three translated areas](settled/returns/AREA.md) are independent of the measured radial data even at fixed volumes. Their signs and their [two-radius ratio](settled/returns/CURVED.md) are separate predictions for a calibrated transverse survey. The example has its own five named observers and origin offset.

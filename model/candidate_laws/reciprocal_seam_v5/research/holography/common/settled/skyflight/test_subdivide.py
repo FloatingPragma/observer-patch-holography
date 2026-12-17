@@ -2,9 +2,7 @@ from math import atanh, tanh
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam_v5.research.holography.common.settled.skyflight import (
-    subdivide as s,
-)
+from . import subdivide as s
 
 
 def test_relative():

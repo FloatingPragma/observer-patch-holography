@@ -117,8 +117,8 @@ measurements without refitting.
 | Row | What is established on v5 | First missing comparison |
 |---|---|---|
 | 19 | A [source reading](../research/holography/entropy/README.md) predicts a message rate on five Level 10 paths. | Predict the excess inferred from motion and light without fitting its strength or profile. |
-| 26 | [Entropy and capacity](../research/holography/entropy/Boundary.lean) have a stationary sum in one experiment. [Independent angles and clocks](../research/holography/entropy/area/README.md) on granted seats stay fixed. | Relate the response to area at equal physical volume and the same measured stress. Infer inverse-square attraction and its unfitted strength. |
-| 27 | [Opposite reply orders](echo/Replies.lean) discriminate two otherwise pooled addresses. A change of electric setting affects the probability while the onset stays fixed. | Predict bending and a clock or light delay in one source-dependent geometry. |
+| 26 | [Attraction and strength](row_26/README.md). The [angular survey](../research/holography/common/settled/sky/README.md) has a stationary first variation. Three matched volumes exclude fixed additive weights per primary as the whole isolated mass in this model. | Establish the same physical area and stress, localized inverse-square attraction and unfitted strength. |
+| 27 | [Direction and clock](row_27/README.md). The signed turn and clock shift scale differently under a local filter. [Opposite reply orders](echo/Replies.lean) also distinguish addresses with the same onset. | Establish light bending and gravitational time dilation or Shapiro delay in one calibrated geometry. |
 | 28 | [Receipt clocks](../research/holography/clocks/README.md) constrain a proposed de Sitter reading. | Establish a horizon scale independently and predict a separate cosmological observation with no fitted constant. |
 
 On the [ten-home overlap](world/LENS.md), boundary reports predict

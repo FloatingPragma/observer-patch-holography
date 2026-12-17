@@ -6,6 +6,8 @@
 
 **2b · The observation to establish.** OW-27 asks for *light bending* together with *gravitational time dilation or Shapiro delay*. Here a local filter accounts for both readings. A weak-field test below separates this pair from the proposed gravitational interpretation. The sky axes need calibration against incoming light directions and the rate against proper clock comparisons. The experiment establishes neither a gravitational deflection nor a Shapiro delay.
 
+**[Independent exterior clock check](../row_26/CLOCK.md).** Holding admission fixed gives a second distinction. Continuing the spherical clock law beyond a proposed rim gives zero excess mass in the matched static vacuum. This would leave no localized mass to produce the claimed exterior bending. The two prepared radii have no independent identification as exterior stations.
+
 ## The chain
 
 The [World source](../world/FORK.md) supplies a recorded neutral and the sharp arm flag. The [angular analyzer](../../research/holography/common/settled/sky/directions.md), [coherent return](../../research/holography/common/settled/echoport/README.md) and [paired clock](../../research/holography/common/settled/skytime/README.md) predict the joint reading below. [Pair.lean](Pair.lean) verifies the direction identity and quadratic bound. Independent [marker oscillations](../../research/holography/common/settled/redshift/README.md) also illustrate why an exchange duration needs a proper-time calibration.

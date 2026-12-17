@@ -4,6 +4,15 @@
 
 The common input is [Reciprocal Seam v5](../../../../SPEC.md) job `20261216-v5-r13952-02`, seed 2026120202, Level 202 shot 0, [manifest](../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the completed primary visit list. The name of this directory refers to those written outcomes. It does not assert that every remaining strict edge has been resolved. Neither schedule order nor the version on a different home sets an observer's elapsed time.
 
+## A fixed receiver on the holographic reconstruction
+
+[Measurements and bounds](sky/README.md) · [Fixed first variation](sky/TANGENT.md) · [Einstein implication](sky/STATIONARITY.md) · [Attraction](../../../../openwave/row_26/README.md) · [Light and clocks](../../../../openwave/row_27/README.md)
+
+* **2a.** On fork 204 a [transmitted signal](ports/README.md) admits [three signed measurements](sky/directions.md). A [matched return](echoport/README.md) and a [one-echo receiver](skycontrol/README.md) test the variable record budget. With a moving preparation, the 19-bin fixed reader follows its first derivative. [Disjoint sign records](skytriple/README.md) show why the independence of successive answers matters.
+* **2b.** [Angular lengths](sky/METRIC.md), [a written clock](skytime/README.md) and [differential first arrivals](skyflight/README.md) agree with the static de Sitter form on specified calibrations. A [running clock](skyflight/SHARED.md) and [marker periods](redshift/README.md) distinguish elapsed time from detector delay. At equal reconstructed volume the angular area decreases for increased BD weight. The [fluctuation control](skyvariance/README.md) separates the calibrated entropy slope from full equality to a single [normal activation](skystress/README.md). [Switch work](skystress/BANK.md), [recoverable launch tags](skystress/SORTER.md) and the [current test](flux/README.md) locate the open stress and mechanical strain premises.
+
+The earlier D register below has different visible answers. Do not transfer the new receiver's entropy or area calibration to it.
+
 ## The shortest chain
 
 **[Short proof from the exterior capacity](relay/CAPACITY.md).** A physical area budget that can hold the remaining exterior records and is tight at the reference implies the required first variation. [Lean proof](relay/Capacity.lean). The capacity of the actual rim and the stress and geometry identifications remain open.

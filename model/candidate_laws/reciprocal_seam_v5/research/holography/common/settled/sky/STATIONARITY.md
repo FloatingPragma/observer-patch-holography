@@ -90,3 +90,12 @@ $$
  \max_{ij}|K_{ij}-8\pi G_N\partial_p T_{ij}|\le(17/8)\epsilon .
 $$
 For the static homogeneous family $\epsilon=0$ geometrically. This is an implication for a variation about the reference. A vacuum-like homogeneous source is degenerate with a change of cosmological term. It supplies no localized inverse-square prediction. A general inhomogeneous source requires the [separate OPH regional tests](../relay/CAPACITY.md), including local frame coverage and error control. The [current comparison](../flux/README.md) shows why one pulse reading need not exhaust the stress. The conditions above cannot be dropped on the strength of the observed first law.
+
+## A direct route without the work assumption
+
+The two arguments in [Response.lean](Response.lean) use different premises.
+
+* `response` uses the source, time and scale calibrations to compute the normal component directly. It needs local symmetry and work for the tensor inference. It also yields the same weighted entropy derivative as the observer comparison. It does not derive those calibrations from stationarity.
+* `fromRecords` uses `stationarity` directly. Take a matched detector in each of the ten OPH frames with the same $L,\eta$ and the same tensor pair. If the calibrated entropy derivative in each frame is $2\pi I_i T_{nn}$ and the independently reconstructed area derivative is $-I_i(K_{nn}-\Lambda)$, $I_i\ne0$, uniqueness of the derivative gives $K_{nn}-\Lambda=(2\pi/\eta)T_{nn}$. The OPH decoder then gives $K+\Lambda g=(2\pi/\eta)T$. This implication permits different nonzero weights in the ten frames. It assumes neither pressure isotropy nor a prior de Sitter metric. For derivatives in corresponding orthonormal frames with fixed cosmological term take $\Lambda=0$ in this residual. For finite errors see [the quantitative implication](../relay/README.md#three-comparisons-for-the-einstein-implication).
+
+Neither argument treats one comparison as ten measured frames. A strictly traceless stress increment in fixed orthonormal frames cannot be the first route's $-\rho g$ for nonzero $\rho$. Identifying a trace or vacuum contribution and its modular weight would be necessary to use a conformal matter argument there. The [surprise variance](../skyvariance/README.md) also rules out identifying the full modular observable with one weighted BD activation. That stronger identification is unnecessary for the derivative theorem. A matched first moment and the physical survey would suffice.
