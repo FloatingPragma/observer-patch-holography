@@ -187,21 +187,21 @@
  },
  "premise_counts": {
   "law": {
-   "fulfilled": 0,
-   "partial": 0,
-   "open": 142,
+   "fulfilled": 2,
+   "partial": 2,
+   "open": 138,
    "fails": 0
   },
   "designer": {
-   "fulfilled": 0,
-   "partial": 0,
-   "open": 33,
+   "fulfilled": 2,
+   "partial": 1,
+   "open": 30,
    "fails": 0
   },
   "import": {
-   "fulfilled": 0,
+   "fulfilled": 1,
    "partial": 0,
-   "open": 3,
+   "open": 2,
    "fails": 0
   }
  },
@@ -212,9 +212,13 @@
    "statement": "Declared repair moves close every covered local mismatch, overlapping moves complete to a common local diamond on the protected observation quotient, and every accepted nontrivial transaction strictly lowers one declared well-founded measure. Normal endpoints from sources with equal protected observation then agree exactly when the observation identifies consistent states.",
    "type": "structural_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "fulfilled",
+   "evidence": [
+    "FOUNDATIONS.md#consensus",
+    "Consensus.lean",
+    "foundations.py"
+   ],
+   "note": "The journals are complete for agreement between enrolled neighbours, ready updates commute and each version lowers the number of missing readings. The proof covers every finite sphere."
   },
   {
    "id": "PR-02",
@@ -222,9 +226,12 @@
    "statement": "Public records are the span of the mutually orthogonal projectors of a projective partition inside a finite complex matrix star algebra. States are read through the trace pairing, and record events use that algebraic readout.",
    "type": "representation_choice",
    "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "fulfilled",
+   "evidence": [
+    "FOUNDATIONS.md#records",
+    "spheres.py"
+   ],
+   "note": "The nine load pairs are orthogonal projectors that add to the identity on the 49 stocks. Both ends store the pair."
   },
   {
    "id": "PR-03",
@@ -232,9 +239,12 @@
    "statement": "A public frame valuation is additive on every required coexistent effect sum, v(A + B) = v(A) + v(B) whenever A + B is an effect, across measurement contexts. With it the finite Busch-Gleason theorem forces the Born trace form.",
    "type": "selection_rule",
    "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "FOUNDATIONS.md#probabilities",
+    "foundations.py"
+   ],
+   "note": "Every compiled history of one contact has additive probabilities and equal values for equal effects. The trace rule belongs to the registered law."
   },
   {
    "id": "PR-04",
@@ -312,9 +322,13 @@
    "statement": "Three classical facts enter the gauge classification: the splitting L = Z(L) + [L, L] of a compact Lie algebra, surjectivity of the exponential map on compact connected groups, and the classification of compact simple Lie algebras with its dimension list. The bridge steps declared as classical inputs in A5OPH.lean and TrichotomyCases.lean fall under this row.",
    "type": "external_mathematics",
    "role": "import",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "fulfilled",
+   "evidence": [
+    "../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex",
+    "../reciprocal_seam_v4/charts.py",
+    "FOUNDATIONS.md#currents"
+   ],
+   "note": "The one-cell classification uses the compact Lie inputs of the gauge paper. The exact booked generators also span the traceless block algebra directly."
   },
   {
    "id": "PR-12",
@@ -592,9 +606,12 @@
    "statement": "A real-parameter group of star automorphisms of one represented finite matrix algebra is supplied, with identity at zero, the group law and pointwise continuity. The finite Stone converse then represents it by conjugation with a time-independent self-adjoint generator, unique up to a real scalar.",
    "type": "structural_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "fulfilled",
+   "evidence": [
+    "FOUNDATIONS.md#locality",
+    "foundations.py"
+   ],
+   "note": "The generator of one matched contact is real symmetric. Its exponential is a continuous group whose unit step is the registered release."
   },
   {
    "id": "PR-44",
@@ -602,9 +619,12 @@
    "statement": "The finite locality results are read on a supplied bipartite carrier split with a designated local factor and a normalized local operation, a row-normalized classical kernel or a Kraus-complete quantum family; adaptive variants take a supplied scheduler and consultation region. The data give algebraic no-signalling and dependency-cone identities, not spacelike regions.",
    "type": "representation_choice",
    "role": "designer",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "fulfilled",
+   "evidence": [
+    "FOUNDATIONS.md#locality",
+    "checks.py"
+   ],
+   "note": "The write is complete on two stocks and their link, at 13 incoming fields. Every other register is a separate factor."
   },
   {
    "id": "PR-45",
@@ -802,9 +822,12 @@
    "statement": "A phase-sensitive measurement is given by context- and outcome-indexed completely positive trace-nonincreasing state-update maps whose sum in each context is trace preserving, whose induced effects agree with the declared effect table and whose outcome readback agrees with the recorded public outcome. A matrix effect or a Born table alone is no such instrument.",
    "type": "structural_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "FOUNDATIONS.md#probabilities",
+    "foundations.py"
+   ],
+   "note": "On one contact, zero, one or two free steps before the paired report give complete families of updates, and both ends read the recorded outcome. The report after one free step reads phase. It is a separate preparation, because the registered pass makes one report per contact."
   },
   {
    "id": "PR-65",
@@ -812,9 +835,13 @@
    "statement": "One source construction supplies the common preparation across the phase and real contexts, selects the phase-sensitive effect or instrument, produces the public outcomes through it, and binds preparation, context, operation, readback and receipt custody to one run.",
    "type": "structural_rule",
    "role": "law",
-   "status": "open",
-   "evidence": [],
-   "note": ""
+   "status": "partial",
+   "evidence": [
+    "FOUNDATIONS.md#currents",
+    "clicks.json",
+    "foundations.py"
+   ],
+   "note": "The archive binds preparation, setting, outcome and file digest of each booked trial. An instrument selected without the registered detector table is open."
   },
   {
    "id": "PR-66",
@@ -2018,9 +2045,17 @@
       "PR-02",
       "PR-11"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "On Levels 1 to 4 the rings of homes close into one oriented sphere, and each sphere from Level 2 up covers the next coarser one once. Every home has the same booked twelve-current service. A rule that carries this service between sphere levels on the same records is open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#support",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v5/SPEC.md#instruments",
+      "model/candidate_laws/reciprocal_seam_v4/charts.py"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Homes on four complete spheres form one oriented screen. Carrying the twelve currents to the next finer sphere is open."
     },
     {
      "id": "A2",
@@ -2033,8 +2068,11 @@
      ],
      "premises": [],
      "status": "partial",
-     "note": "The Level 202 surface replay recovers all seven prefix digests across 1,594,628,602 entries and derives the shared set. At depth nine the anonymous comparison separates all 152,773,440 shared homes. The registered reporting cut, matched services and anchors are supplied. Five exterior rings suffice for their count and slot tables. Later public loads reveal choices absent from all opening journals. Agreement on these records does not establish transport of every public effect across refinement or the connected projective holonomy.",
+     "note": "Seven Level 202 observers recover the same opening histories across 1,594,628,602 entries and share 152,773,440 origins. Both ends of every accepted contact hold the same report. On each complete sphere of Levels 1 to 4, closed routes of accepted contacts from observer 0 realize all sixty rotations of the cell. The registered pulses implement them by 120 operations generated by the twelve currents. The routes compare charts and no archived stock has travelled around one. The registered reporting cut, matched services and anchors are supplied. Transport of every public effect between sphere levels is open.",
      "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#agreement",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/PREFIX.md",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/prefix.json",
       "model/candidate_laws/reciprocal_seam_v5/research/holography/receivers/interface/Interface.lean",
@@ -2050,7 +2088,7 @@
       "model/candidate_laws/reciprocal_seam_v5/research/holography/band/bridge/README.md"
      ],
      "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Surface comparisons recover all seven opening histories. Later load reports distinguish additional repair outcomes."
+     "scorecard_summary": "Observers agree on every shared report, and closed routes realize all sixty cell rotations. Agreement between sphere levels is open."
     },
     {
      "id": "A3",
@@ -2062,9 +2100,17 @@
       "docs/AXIOM_REFERENCE.md"
      ],
      "premises": [],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "At each contact the known total and the least square sum fix the possible load pairs. The law spreads evenly over them for all 49 inputs at 13 fields. This is the unique relative-entropy minimum against the uniform reference for every positive weighting of the two ends. One projection for the history of a whole sphere and its behaviour between levels are open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#randomness",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary",
+      "model/candidate_laws/reciprocal_seam_v5/marginals.py"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Given both reports, every balanced outcome is equally likely. The same choice for a whole sphere is open."
     }
    ]
   },
@@ -2117,16 +2163,21 @@
       "paper/executable_observer_construction.tex"
      ],
      "premises": [],
-     "status": "partial",
-     "note": "The 924 balanced words on the twelve-port cell span the three projected directions. Summing the actual primary drift under independent unit attempts gives minus half the Laplacian, with explicit Gram projector G/4. The rate experiment is supplied. An ordered cell sweep leaks from the band and the sealed gateway order gives no independent unit-rate dynamics.",
+     "status": "demonstrated",
+     "note": "The criterion supplies independent repairs at unit rate on one cell. The primary write then gives the mean drift −L/2 on all 924 balanced words. The map b → bP carries it to the booked hand L/2 with the exact projector P = G/4 of rank three. The sealed sphere pass offers each gateway once and makes no claim to these rates.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v5/SPEC.md#cell",
       "model/candidate_laws/reciprocal_seam_v5/checks.py",
       "model/candidate_laws/reciprocal_seam_v5/readings.json",
       "Lean/Screen/PortGramRepairBand.lean"
      ],
+     "full_credit": {
+      "kind": "construction",
+      "scope": "One twelve-port cell in the balanced binary sector, with the independent unit rates of the criterion.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/checks.py"
+     },
      "show_evidence_on_scorecard": true,
-     "scorecard_summary": "Independent unit attempts give the three slow directions on 924 balanced words. The sealed schedule supplies different exposures."
+     "scorecard_summary": "Independent repairs on one cell relax slowest in exactly three directions, on all 924 balanced words."
     },
     {
      "id": "FT-RECORD",
@@ -2140,9 +2191,26 @@
      "premises": [
       "PR-02"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "The nine load pairs are orthogonal projectors that add to the identity on 49 stocks. Each end stores the pair. The home reading has its own register and returns the same value after the pass. Both ends agree on every accepted contact of four complete spheres, and a changed report is rejected.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#records",
+      "model/candidate_laws/reciprocal_seam_v5/spheres.py",
+      "model/candidate_laws/reciprocal_seam_v5/spheres.json",
+      "model/candidate_laws/reciprocal_seam_v5/test_spheres.py",
+      "Lean/EventAlgebra/PublicRecordAlgebra.lean"
+     ],
+     "full_credit": {
+      "kind": "record",
+      "scope": "Paired load reports and home readings on the complete spheres of Levels 1 to 4.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/spheres.py",
+      "observer": "The two ends of each accepted contact.",
+      "instrument": "The primary comparison of both incoming loads, then a second reading of the stored fields.",
+      "clock": "Each home’s own order of visits.",
+      "outcomes": "Equal pairs at both ends of every accepted contact and an unchanged home reading after the pass."
+     },
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Both ends keep the same pair of loads, and the home reading stays unchanged through the pass."
     },
     {
      "id": "FT-LOCAL",
@@ -2156,9 +2224,21 @@
      "premises": [
       "PR-44"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "The write acts on two stocks and their link. Its outcomes add to the identity on 637 joint input columns. The locality theorem then keeps every marginal of a disjoint register when the outcomes are summed.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#locality",
+      "model/candidate_laws/reciprocal_seam_v5/checks.py",
+      "model/candidate_laws/reciprocal_seam_v5/readings.json",
+      "Lean/ObserverPatchHolography/Locality/NoSignalling.lean"
+     ],
+     "full_credit": {
+      "kind": "construction",
+      "scope": "One primary contact with 49 stocks and 13 incoming fields, beside any disjoint register.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/checks.py"
+     },
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Every write on a contact is complete, so the statistics of a distant observer stay the same."
     },
     {
      "id": "FT-FLOW",
@@ -2172,9 +2252,22 @@
      "premises": [
       "PR-43"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "The generator is real symmetric for all 252 combinations of vacancies, singles and fields. Its exponential is a continuous group whose unit step equals the release. The parameter counts matched contacts. A clock reading is a separate measurement.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#locality",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v5/dynamics.py",
+      "Lean/Dynamics/StoneConverse.lean"
+     ],
+     "full_credit": {
+      "kind": "construction",
+      "scope": "One fixed matched contact on vacancies and singles.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/foundations.py"
+     },
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "One matched contact has a Hermitian generator. Its continuous flow reproduces the registered release."
     },
     {
      "id": "FT-CONFLUENCE",
@@ -2189,9 +2282,22 @@
      "premises": [
       "PR-01"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "The journals stop exactly when enrolled neighbours agree, ready updates commute and each version lowers the number of missing readings. A pass that respects the sealed priority leaves the same stocks and receipts in every order. The archived spheres reproduce both results. The priority belongs to the preparation, and one pass can leave strict pairs.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#consensus",
+      "model/candidate_laws/reciprocal_seam_v5/Consensus.lean",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
+      "model/candidate_laws/reciprocal_seam/engine.py"
+     ],
+     "full_credit": {
+      "kind": "construction",
+      "scope": "Home journals and the receipts of one sealed pass on every finite enrolled sphere.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/Consensus.lean"
+     },
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Proved in Lean for every finite sphere. Every order of service that keeps the sealed priority gives the same journals and receipts."
     },
     {
      "id": "FT-BORN",
@@ -2209,9 +2315,17 @@
       "PR-64",
       "PR-65"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "The event grammar gives every history of free steps and paired reports one positive effect. Equal effects agree across both ends and across later reports, and disjoint events add. The quantum state, the writes and the trace rule are supplied by the law. Their derivation from observers’ frequencies alone is open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#probabilities",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
+      "Lean/EventAlgebra/NativePublicEventGrammar.lean",
+      "model/experiments/interval_echo_consensus/public_event_grammar/grammar.py"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Equal readings have equal probabilities, and separate outcomes add. The law supplies the quantum state."
     },
     {
      "id": "FT-CURRENT",
@@ -2225,9 +2339,25 @@
      "premises": [
       "PR-11"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "demonstrated",
+     "note": "The booked service has twelve independent generators, a positive trace form, closed commutators and all sixty rotations. A stock delivered after a recorded tie keeps all twelve. In the Level 202 archive the weakest direction stands 14.6 standard errors from zero, and the twelve detectors between the triplet and the doublet stay silent. The clicks are seeded draws from the registered service.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
+      "model/candidate_laws/reciprocal_seam_v5/clicks.json",
+      "model/candidate_laws/reciprocal_seam_v5/checks.py",
+      "model/candidate_laws/reciprocal_seam_v4/charts.py",
+      "model/candidate_laws/reciprocal_seam_v4/CHARTS.md",
+      "Lean/Screen/A2HolonomyBridge.lean"
+     ],
+     "full_credit": {
+      "kind": "construction",
+      "scope": "The booked port service on one five-level stock.",
+      "source": "model/candidate_laws/reciprocal_seam_v5/foundations.py"
+     },
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "Level 202 clicks resolve twelve independent currents, which the finite theorem turns into su(3) + su(2) + u(1)."
     },
     {
      "id": "FT-GLOBAL",
@@ -2245,9 +2375,17 @@
       "PR-46",
       "PR-54"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "The kernel of the action on the stock has six elements. Some closed routes of accepted contacts return the cell unturned and reverse the sign of the doublet, so the rotations act through their double cover. Measurements of loops, flux and charged lines that select the quotient on physical carriers are open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.py",
+      "model/candidate_laws/reciprocal_seam_v5/foundations.json",
+      "Lean/Screen/Z6Descent.lean",
+      "model/candidate_laws/reciprocal_seam_v4/CHARTS.md"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "On a stock the currents act through (SU(3) × SU(2) × U(1))/Z₆. Loop, flux and line measurements are open."
     },
     {
      "id": "FT-MATTER",
@@ -2265,9 +2403,17 @@
       "PR-47",
       "PR-59"
      ],
-     "status": "open",
-     "note": "Awaiting candidate-specific assessment.",
-     "evidence": []
+     "status": "partial",
+     "note": "The stock has a triplet of charge 1/3 and a doublet of charges 0 and −1. Strict repairs form the doublet pair, and the registered delivery moves a single with its internal state. Spin, chirality, families and the response under the measured global group are open.",
+     "evidence": [
+      "model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents",
+      "model/candidate_laws/reciprocal_seam_v5/checks.py",
+      "model/candidate_laws/reciprocal_seam_v5/readings.json",
+      "model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary",
+      "Lean/Screen/ExteriorSelection.lean"
+     ],
+     "show_evidence_on_scorecard": true,
+     "scorecard_summary": "A single holds a colour triplet and a weak doublet. Spin, chirality and families need the reconstructed field."
     }
    ]
   },

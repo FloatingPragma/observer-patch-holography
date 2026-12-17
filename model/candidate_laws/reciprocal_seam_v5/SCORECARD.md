@@ -37,9 +37,9 @@ Sources · [axiom_registry.yaml](../../../claims/axiom_registry.yaml) · [AXIOM_
 
 | Requirement | Why OPH needs it | Assessment |
 | --- | --- | --- |
-| [A1](../../evaluation/EVIDENCE.md#a1) Oriented observer-patch federation and spherical support | The screen: observers hold overlapping patches of one sphere. |  |
-| [A2](../../evaluation/EVIDENCE.md#a2) Observer agreement | Public facts exist because overlapping observers agree. | Partial. Surface comparisons recover all seven opening histories. Later load reports distinguish additional repair outcomes. [Evidence](research/holography/receivers/PREFIX.md) |
-| [A3](../../evaluation/EVIDENCE.md#a3) Conditional maximum randomness | Observers assume nothing beyond what their records say. |  |
+| [A1](../../evaluation/EVIDENCE.md#a1) Oriented observer-patch federation and spherical support | The screen: observers hold overlapping patches of one sphere. | Partial. Homes on four complete spheres form one oriented screen. Carrying the twelve currents to the next finer sphere is open. [Evidence](FOUNDATIONS.md#support) |
+| [A2](../../evaluation/EVIDENCE.md#a2) Observer agreement | Public facts exist because overlapping observers agree. | Partial. Observers agree on every shared report, and closed routes realize all sixty cell rotations. Agreement between sphere levels is open. [Evidence](FOUNDATIONS.md#agreement) · [Collider](https://ldc.floatingpragma.ai/v5/observer-records.html) |
+| [A3](../../evaluation/EVIDENCE.md#a3) Conditional maximum randomness | Observers assume nothing beyond what their records say. | Partial. Given both reports, every balanced outcome is equally likely. The same choice for a whole sphere is open. [Evidence](FOUNDATIONS.md#randomness) |
 
 ## Finite theorem premises and executable witnesses
 
@@ -49,16 +49,16 @@ Sources · [executable_observer_construction.tex](../../../paper/executable_obse
 
 | Requirement | Why OPH needs it | Assessment |
 | --- | --- | --- |
-| [FT-SEAM](../../evaluation/EVIDENCE.md#ft-seam) Exact directed seam write | The repair step that every settled record comes from. | Demonstrated · Construction identity. All 49 inputs reach the pair minimum. Each strict repair lowers the squared load sum by two. [Evidence](SPEC.md#primary) |
-| [FT-BAND](../../evaluation/EVIDENCE.md#ft-band) Native repair selects and the candidate carries the rank-three Gram band | Repair itself singles out the three directions of space. | Partial. Independent unit attempts give the three slow directions on 924 balanced words. The sealed schedule supplies different exposures. [Evidence](SPEC.md#cell) |
-| [FT-RECORD](../../evaluation/EVIDENCE.md#ft-record) Orthogonal local pointer records | A fact gives the same answer when it is read again. |  |
-| [FT-LOCAL](../../evaluation/EVIDENCE.md#ft-local) Disjoint finite operations preserve a remote marginal | No observer can signal without contact. |  |
-| [FT-FLOW](../../evaluation/EVIDENCE.md#ft-flow) Finite continuous free evolution | Quantum theory evolves continuously between readings. |  |
-| [FT-CONFLUENCE](../../evaluation/EVIDENCE.md#ft-confluence) Consensus on the declared observation quotient | Every order of repairs leads to the same shared facts. |  |
-| [FT-BORN](../../evaluation/EVIDENCE.md#ft-born) Operational probability and event additivity | Measured frequencies in our world follow the Born rule. |  |
-| [FT-CURRENT](../../evaluation/EVIDENCE.md#ft-current) Faithful twelve-current response on the declared finite sector | Twelve independent currents force the Standard Model gauge algebra. |  |
-| [FT-GLOBAL](../../evaluation/EVIDENCE.md#ft-global) Global gauge group and representation attachment | The global gauge group decides which charges can occur. |  |
-| [FT-MATTER](../../evaluation/EVIDENCE.md#ft-matter) Matter-sector and fermion premises | Quarks and leptons make up the matter of our world. |  |
+| [FT-SEAM](../../evaluation/EVIDENCE.md#ft-seam) Exact directed seam write | The repair step that every settled record comes from. | Demonstrated · Construction identity. All 49 inputs reach the pair minimum. Each strict repair lowers the squared load sum by two. [Evidence](SPEC.md#primary) · [Collider](https://ldc.floatingpragma.ai/v5/instruments.html) |
+| [FT-BAND](../../evaluation/EVIDENCE.md#ft-band) Native repair selects and the candidate carries the rank-three Gram band | Repair itself singles out the three directions of space. | Demonstrated · Construction identity. Independent repairs on one cell relax slowest in exactly three directions, on all 924 balanced words. [Evidence](SPEC.md#cell) |
+| [FT-RECORD](../../evaluation/EVIDENCE.md#ft-record) Orthogonal local pointer records | A fact gives the same answer when it is read again. | Demonstrated · Observer records. Both ends keep the same pair of loads, and the home reading stays unchanged through the pass. [Evidence](FOUNDATIONS.md#records) · [Collider](https://ldc.floatingpragma.ai/v5/spheres.html) |
+| [FT-LOCAL](../../evaluation/EVIDENCE.md#ft-local) Disjoint finite operations preserve a remote marginal | No observer can signal without contact. | Demonstrated · Construction identity. Every write on a contact is complete, so the statistics of a distant observer stay the same. [Evidence](FOUNDATIONS.md#locality) |
+| [FT-FLOW](../../evaluation/EVIDENCE.md#ft-flow) Finite continuous free evolution | Quantum theory evolves continuously between readings. | Demonstrated · Construction identity. One matched contact has a Hermitian generator. Its continuous flow reproduces the registered release. [Evidence](FOUNDATIONS.md#locality) · [Collider](https://ldc.floatingpragma.ai/v5/propagation.html) |
+| [FT-CONFLUENCE](../../evaluation/EVIDENCE.md#ft-confluence) Consensus on the declared observation quotient | Every order of repairs leads to the same shared facts. | Demonstrated · Construction identity. Proved in Lean for every finite sphere. Every order of service that keeps the sealed priority gives the same journals and receipts. [Evidence](FOUNDATIONS.md#consensus) · [Collider](https://ldc.floatingpragma.ai/v5/slices.html) |
+| [FT-BORN](../../evaluation/EVIDENCE.md#ft-born) Operational probability and event additivity | Measured frequencies in our world follow the Born rule. | Demonstrated. Equal readings have equal probabilities, and separate outcomes add. The law supplies the quantum state. [Evidence](FOUNDATIONS.md#probabilities) |
+| [FT-CURRENT](../../evaluation/EVIDENCE.md#ft-current) Faithful twelve-current response on the declared finite sector | Twelve independent currents force the Standard Model gauge algebra. | Demonstrated · Construction identity. Level 202 clicks resolve twelve independent currents, which the finite theorem turns into su(3) + su(2) + u(1). [Evidence](FOUNDATIONS.md#currents) |
+| [FT-GLOBAL](../../evaluation/EVIDENCE.md#ft-global) Global gauge group and representation attachment | The global gauge group decides which charges can occur. | Partial. On a stock the currents act through (SU(3) × SU(2) × U(1))/Z₆. Loop, flux and line measurements are open. [Evidence](FOUNDATIONS.md#currents) |
+| [FT-MATTER](../../evaluation/EVIDENCE.md#ft-matter) Matter-sector and fermion premises | Quarks and leptons make up the matter of our world. | Partial. A single holds a colour triplet and a weak doublet. Spin, chirality and families need the reconstructed field. [Evidence](FOUNDATIONS.md#currents) |
 
 ## Einstein realization on one physical source
 

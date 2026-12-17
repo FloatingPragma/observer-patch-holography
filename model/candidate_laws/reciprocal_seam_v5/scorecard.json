@@ -8,9 +8,19 @@
     "federation",
     "seam_cptp",
     "parameters",
+    "A1",
+    "A2",
+    "A3",
     "FT-SEAM",
     "FT-BAND",
-    "A2",
+    "FT-RECORD",
+    "FT-LOCAL",
+    "FT-FLOW",
+    "FT-CONFLUENCE",
+    "FT-BORN",
+    "FT-CURRENT",
+    "FT-GLOBAL",
+    "FT-MATTER",
     "G1",
     "G2",
     "G3",
@@ -50,5 +60,12 @@
     "OW-29",
     "OW-30",
     "OW-31"
-  ]
+  ],
+  "collider": {
+    "A2": "https://ldc.floatingpragma.ai/v5/observer-records.html",
+    "FT-SEAM": "https://ldc.floatingpragma.ai/v5/instruments.html",
+    "FT-RECORD": "https://ldc.floatingpragma.ai/v5/spheres.html",
+    "FT-FLOW": "https://ldc.floatingpragma.ai/v5/propagation.html",
+    "FT-CONFLUENCE": "https://ldc.floatingpragma.ai/v5/slices.html"
+  }
 }

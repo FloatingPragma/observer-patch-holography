@@ -2,7 +2,7 @@
 
 **Lead research candidate.** Each primary contact records both incoming loads. If two placements minimize the local squared load, a fair bit retained by the seam selects the placement. A required exchange moves the full stock and writes opposite electric changes at its two ends. One ordered pass can leave strict repairs available.
 
-[Specification](SPEC.md) · [Candidate](candidate.py) · [Scorecard](SCORECARD.md) · [Candidate index](../CANDIDATE.md) · [Active reference v3](../reciprocal_seam/README.md) · [Comparison v4](../reciprocal_seam_v4/README.md)
+[Specification](SPEC.md) · [Candidate](candidate.py) · [Scorecard](SCORECARD.md) · [Foundations](FOUNDATIONS.md) · [Candidate index](../CANDIDATE.md) · [Active reference v3](../reciprocal_seam/README.md) · [Comparison v4](../reciprocal_seam_v4/README.md)
 
 ## Production observations
 
