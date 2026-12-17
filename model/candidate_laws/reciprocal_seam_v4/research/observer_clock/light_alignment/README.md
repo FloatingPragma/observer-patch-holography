@@ -26,7 +26,40 @@ A separate [reversible source](pair_source/README.md)
 compares the two arms against a blank. Its [finite modes](pair_source/LINES.md)
 resolve different costs at the same local contact price.
 The [field comparison](pair_source/FIELD.md) measures the
-extra work of a sharp local move.
+extra work of a sharp local move. The [depth test](depth/README.md)
+compares that payment with the fluctuations inferred from
+two closed excursions at the same charged contact.
+On the [continuous joint action](joint_price/README.md)
+two local path memories and a work store give compatible
+prices. The selected line has a minimum cost for the
+two turns needed to test a spin sign.
+In a [two-state extension](carrier_test/README.md)
+the observers can exclude a messenger traveling separately
+from the charge. Exchanging local memories on every
+charge transfer gives the same readings.
+On the [screen survey](bearings/README.md), three slow
+responses reconstruct a surface and a candidate volume.
+First arrivals exclude a point ruler based on straight
+distances between the assigned apertures.
+At three [remote apertures](remote/README.md) an observer
+can recover the positions of both charges within a
+calibrated set. The correlation distinguishes two
+fields that give the same four static prices.
+With [seven observers](isolation/README.md) at a time,
+the pair prices bound the extra cost of holding either
+sign even with an unknown passive electric interior.
+The [closed transport test](lift/README.md) connects
+the slow directions to a proposed two-state rotation.
+It distinguishes that signal from a change of basis at
+each site and from a central field phase.
+On the [same charged contacts](interchange/README.md)
+two inputs give a signed exchange after adding local
+port memories. The sign predicts a coincidence and
+selects a different minimum activation price.
+Opening [all 6787 available links](mobile/README.md)
+gives a positive floor for the cost of one mobile charge.
+Static payments explain how moving the parked partner
+changes the charged contact reading.
 
 [Design](PLAN.md) · [Reader](alignment.py) · [Idle contacts](contact.py) ·
 [Additional test](EXTRA.md) · [Independent checks](test_alignment.py) ·
