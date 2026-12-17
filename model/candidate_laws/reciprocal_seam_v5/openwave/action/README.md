@@ -1,5 +1,7 @@
 # Does the price on a charged link affect another encounter?
 
+[Recover both phases from two moving tags](feedback.md) · [Predict a third return on another guide](reverse_step.md)
+
 **2a · Two terminal charge frequencies at F− predict a comparison by observer 0.**
 On the eighth return, observer 0 records the lower charge with probability
 0.101319. Adding the separate electric prices of the two moving charges gives

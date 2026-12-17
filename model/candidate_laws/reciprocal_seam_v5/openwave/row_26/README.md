@@ -1,5 +1,7 @@
 # OW-26 · What attraction would the World survey predict?
 
+**New comparison.** [Three entropy readings](ENCLOSING.md) separate moving a source from adding to it. [Two delivery programs](ROUTE_PRICE.md) distinguish the price of the measured interval from the cost of reaching it. The [single-scale area test](area_reader.md) fails. A physical area response on those same releases would test the [exterior prediction](../row_27/exterior_clocks.md).
+
 **Research only.** The [published M10 cell][test] is 🚧 on the official pin.
 It records an inherited lapse coupling and a failed joint unit attachment.
 The [v5 assessment](../assessments.json) remains open. The new result is a

@@ -1,5 +1,7 @@
 # Three simultaneous signs on the v5 ten-home release
 
+[Five reports test the cost of separation](gap_channel.md) · [Compare the internal clocks](../row_14/LINE_CLOCKS.md)
+
 [Test the six colours in two settings](COLOUR_GUARD.md) · [Delayed end test](../baryons/END_WATCH.md)
 
 [Independent review](REVIEW.md) · [Official holographic reconstruction](../world/README.md)

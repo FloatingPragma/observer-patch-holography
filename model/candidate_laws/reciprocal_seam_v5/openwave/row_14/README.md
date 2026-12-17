@@ -1,5 +1,7 @@
 # Which record changes the sign at the neutral centre?
 
+[Can the same clock price both excitations?](LINE_CLOCKS.md) · [Cost of opening a gap](../row_13/gap_channel.md)
+
 [Start with zero mean charge at every holder](UNIFORM.md) · [Delayed end test](../baryons/END_WATCH.md)
 
 **OW-14 · 2a with a separate 2b ruler.** On one fully occupied v5

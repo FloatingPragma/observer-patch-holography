@@ -1,5 +1,9 @@
 # OW-27 · One signal, its direction and a clock
 
+[Which clock reading would a static vacuum require?](relay_lapse.md) · [Compare ordered signs at neighbouring stations](tally_gradient.md)
+
+[Which end saw the return?](TWO_PORT.md) · [One early route record](first_arm.md) · [Clock and bearing predictions from an exterior total](exterior_clocks.md)
+
 [Published test, revision 54a6e479](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#simplest-test-per-criterion) · [World](../world/README.md) · [Assessment](../assessments.json) · [Plan](PLAN.md) · [Experiment](compare.py) · [Receipts](readings.json) · [Checks](test_compare.py)
 
 **2a · What observers record.** At Level 202 fork 204, A and C send a signed signal to D and B. Changing one measured return on A's side turns the receiving sky direction by −16.26° and slows a local record clock by 4%. The incoming sign is recoverable on 98% of arrivals. Reversing the affected side reverses the turn and keeps the same clock rate. The unmarked phase still repeats every four comparisons.

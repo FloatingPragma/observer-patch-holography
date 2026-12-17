@@ -1,0 +1,83 @@
+{
+  "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "extension": "fd06d78f89b62c0e0b0a5701e39efa526c5e6f0c09df9a6aa53d887eab015cfb",
+  "attempts_per_bank": 262144,
+  "seed": 202612171331,
+  "cap": 64,
+  "ask": {
+    "refusals_H": 26173,
+    "H": {
+      "departures": 118328,
+      "first_four": [
+        0,
+        14846,
+        7352,
+        4642
+      ],
+      "still_away": 7,
+      "total_capped_visits": 1300020
+    },
+    "no": {
+      "departures": 117643,
+      "first_four": [
+        58680,
+        14671,
+        3655,
+        15577
+      ],
+      "still_away": 0,
+      "total_capped_visits": 353933
+    }
+  },
+  "omit": {
+    "refusals_silent": 26315,
+    "silent": {
+      "departures": 235829,
+      "first_four": [
+        58951,
+        59185,
+        18460,
+        36820
+      ],
+      "still_away": 7,
+      "total_capped_visits": 1174498
+    }
+  },
+  "fair": {
+    "refusals_H": 13218,
+    "H": {
+      "departures": 59001,
+      "first_four": [
+        0,
+        7143,
+        3745,
+        2300
+      ],
+      "still_away": 8,
+      "total_capped_visits": 651463
+    },
+    "no": {
+      "departures": 59067,
+      "first_four": [
+        29601,
+        7302,
+        1798,
+        7864
+      ],
+      "still_away": 0,
+      "total_capped_visits": 177754
+    },
+    "refusals_silent": 13150,
+    "silent": {
+      "departures": 117708,
+      "first_four": [
+        29476,
+        29199,
+        9069,
+        18467
+      ],
+      "still_away": 3,
+      "total_capped_visits": 591371
+    }
+  }
+}

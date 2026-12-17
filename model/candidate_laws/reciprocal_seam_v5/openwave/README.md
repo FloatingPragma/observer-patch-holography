@@ -27,6 +27,23 @@ Partial. The declared charge inputs keep 09 and 12 at 🚧. The
 [four scoped packets](../../../../openwave/README.md) remain on hold.
 The forecasts are ✅ for 04 on its stated scope and ⚠️ for 13, 14 and 30.
 
+## What the same observers can distinguish
+
+* **04, 13–15.** [Visit 103](row_04/PAIR_INTERRUPTIONS.md) tests hidden
+  copies on the closed pairs. On a separate ten-home release,
+  [five holders](row_13/gap_channel.md) identify a separated channel.
+  [Two internal beats](row_14/LINE_CLOCKS.md) disagree with a common
+  conversion from the measured excitation costs over the tested range.
+* **23.** [Two moving tags](action/feedback.md) predict a
+  [third return on another guide](action/reverse_step.md).
+  One constant electric coefficient still accounts for the readings.
+* **19, 26–28.** [Three apertures](row_26/ENCLOSING.md) distinguish
+  redistribution from loading. [Matched deliveries](row_26/ROUTE_PRICE.md)
+  isolate the interval price. A [clock ratio](row_27/exterior_clocks.md)
+  would constrain bending under an extra pressure condition. The
+  [electrical comparison](row_27/TWO_PORT.md) loses its signal for
+  equal charges. None supplies a physical area change on those releases.
+
 ## Four comparisons inside Holographic World
 
 * **04** · [The second holder](row_04/PAIR_AGE.md) can recover five
