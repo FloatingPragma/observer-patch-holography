@@ -1,7 +1,0 @@
-# Can the separated price minimum occur without booked rearrangements?
-
-Keep the signed ten, the [twelve-holder release](../../research/common_source/README.md) and both open exits exactly as tested before. Use the lower bound and the two independent colour determinants of the [one-matching floor](../consensus/BREAKUPS.md). The final matching of the enrolled schedule tests the middle two holders alone. If both are vacant and the signed readings give the minimum electric price, that contact is also at its exchange minimum.
-
-Use all six prepared minority columns before selecting the weak positions or the two initial classes. Test a terminal event after complete sweeps. Require the middle two vacancies, the least total electric price, a neutral five on each side and both colours in the three-name determinant. No swap to separate fragments, no intermediate detector, no conditioning away failures. Bound the event probability as a quadratic form on the six inputs. Compare occupancy alone, suppressing the electric term and blocking transport through the sides of the middle interval. Determine the earliest allowed signal and check the first few complete sweeps. The test is exploratory.
-
-A detection establishes a possible free breakup **reading**. Even a successful comparison has finite separation on an isolated path. It cannot establish unbounded separation, an invariant energy, or a threshold for the identified proton and neutron. A successful blocked control would invalidate the detector.

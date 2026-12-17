@@ -1,3 +1,0 @@
-# Test two free electric hands on a changed mark
-
-Try to keep each station's phase turning without a prescribed extra drive at each encounter. Use two disjoint cuts through the receiver addresses. Check all their neighbours for missing bridges. Keep the 722 supply and the three-encounter packet. Start the clocks just after the third encounter and before its changed reply reaches either station. Carry both hands through that change and three later marks. Compare phase intervals from measured parity and raw electric contrasts on fresh copies. Keep arbitrary transverse noise on the same Gauss support. Try a changed clock electrode with the same electric arrivals. Require a comparison that detects the altered reference independently of elapsed time.

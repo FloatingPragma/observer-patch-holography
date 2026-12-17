@@ -1,1 +1,0 @@
-🚧 A specified spherical light action predicts bending, clock redshift and radar delay at the ordinary calibrated mass. On an instrumented Interval Echo board two unchanged clock phases exclude a common stochastic retiming of the observed material transmission change. A native light signal and its universal coupling to the geometry remain open.
