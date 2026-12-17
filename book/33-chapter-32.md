@@ -92,6 +92,8 @@ Two theorems come with that arrangement. Finitely many patches, finitely many re
 
 A region's memory is set by its surface because everything anybody can learn about the region arrives through the ports on that surface, which chapter thirteen got out of a wiring diagram with no gravity in the argument. What drops out of the account is the outside boundary. The far side of any collar in this world is another interior with somebody in it, keeping its own records and repairing its own seams.
 
+The simulated sphere carries a claim of the kind with content in it. Chapter fifteen's seven observers rebuild their journals, all 1,594,628,602 entries, from comparisons made on the surface alone, which neighbor served which contact and what each opening load was, without reading a journal. Five complete rings of homes outside the shared region, in place of everything the seven reported about its interior, return all 1,069,414,080 of their counts. Four rings leave one wrong version at each near observer, so five is the fewest that do it. The summary was built from something other than the journals, and it fixes them.
+
 ## Eight short answers
 
 Why three families? Matter and antimatter differ, which takes at least three, and asymptotic freedom allows at most five. The cheapest band on the carrier able to carry a family's threefold turn has rank three.
@@ -104,11 +106,11 @@ How close is alpha? The screen-cell equation has one certified root, and the loo
 
 Why does light have two polarizations? Light is a ripple in the transport between patches along the one central direction. It has no core and nothing for repair to maintain, so it costs nothing at rest and travels at the speed of the cone. A ripple of that kind in one time and three space directions has four components, the redundancy in the transport removes two, and the two that travel are transverse.
 
-Why does space have three directions? Because the twelve readings of a patch split into blocks that fade at different rates under repair, and the slowest block, holding 0.9539 of what it carries per pass against nine tenths and 0.8794 for the others, has rank three.
+Why does space have three directions? Because each observer reads a ball off its own patch of a two-dimensional screen, and the ball has three. Inside every carrier the twelve readings of a patch split into blocks that fade at different rates under repair, and the slowest block, holding 0.9539 of what it carries per pass against nine tenths and 0.8794 for the others, has rank three as well.
 
-Why is there a speed limit at all? Because the four numbers of a two-by-two block carry the interval in their determinant, one sign for time against the opposite sign for the three directions of space, and where the determinant vanishes there is a cone whose directions make up an observer's sky. A separation is a count of seams crossed and a duration is a count of repairs committed, and the speed of light is the conversion between the two counts once each carries physical units, worked out by each observer from its own books and agreed on because every observer's sky is a sphere.
+Why is there a speed limit at all? Because the four numbers of a two-by-two block carry the interval in their determinant, one sign for time against the opposite sign for the three directions of space, and where the determinant vanishes there is a cone whose directions make up an observer's sky. A separation is a count of contacts and a duration is a count of an observer's own records, and an observer first holds the record of an origin at the version that equals the number of contacts between them. The speed of light is the conversion between the two counts once each carries physical units, worked out by each observer from its own books and agreed on because every observer's sky is a sphere.
 
-And the missing mass at galactic scales? OPH proposes that some of the extra pull comes from records shared across the boundaries between patches. A theorem makes the proposal testable: if a shared record carries a resting stress on the regions observers survey, at the ordinary gravitational coupling, then clocks and orbits around those regions must show the extra pull. Observers on the simulated spheres can detect a shared record, since a write that disturbs a correlated pair costs a different amount of work than one on an independent pair, and the same correlation moves no weight on any meter tried while it rests.
+And the missing mass at galactic scales? OPH proposes that some of the extra pull comes from records shared across the boundaries between patches. A theorem makes the proposal testable: if a shared record carries a resting stress on the regions observers survey, at the ordinary gravitational coupling, then clocks and orbits around those regions must show the extra pull. Weighing a shared record as a resting stress on the simulated sphere is work in progress.
 
 Galaxies ask more of the idea. Even if each galaxy can attach its own extra mass to its gas, disk and bulge, those three shapes miss the outer speeds in 23 of 136 galaxies, allowing each speed to move by five quoted errors. Explaining the missing pull requires a way to determine where the records carry gravitating mass before looking at the orbits.
 
@@ -124,7 +126,7 @@ Chapter one read three centuries of physics as a crash log: what was assumed, wh
 | Fine-tuning | An ensemble of worlds for this one to be improbable among | Two readings of one cell must agree, and the equation they give has one root |
 | The hierarchy | A fundamental scale entered by hand for a measured one to be compared against | A grain with nothing beneath it, joined to the reference's stiffness by an exponent |
 | Grand unification | A symmetry imposed on the world from outside it | Every relabeling performed by the patch itself, one central dial, and no simple group with room for it |
-| Holographic duality | A boundary at infinity taken as its own summary, so the assumption is the conclusion | A collar with an interior on both sides, and a constraint code carrying no distance |
+| Holographic duality | A boundary at infinity taken as its own summary, so the assumption is the conclusion | A collar with an interior on both sides, a constraint code carrying no distance, and a ball each observer reads off its own patch |
 
 Seven rows expose one recurring assumption: somebody wrote down the stage before writing down anything that happens on it. The wiring supplies records, seams and repair, and every row of the third column is built out of those three.
 

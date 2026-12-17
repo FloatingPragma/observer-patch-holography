@@ -20,6 +20,8 @@ The second is **direction**: why the relation runs one way round and never the o
 
 The third is **flow**: a parameterized evolution, the thing a clock reading is laid against. An order alone supplies no durations. Chapter twenty-one builds the flow out of an algebra and a state, and finds a clock in it.
 
+Whatever clock turns up belongs to somebody. In this world a clock is a named observer's own count of its records, or a flow calibrated against that count. On the simulated sphere of chapter ten, observer 0's first record is time zero for observer 0 and for nobody else, and every other observer counts from a first record of its own. No clock belongs to the world as a whole, and comparing two observers' counts takes records they can both read.
+
 ## What gets ordered
 
 Chapter seven taught partial orders on a kitchen counter, before this world contained anything to order, and chapter nine supplied the missing ingredient. The events are commits: committed repairs, whose reads and writes are recorded, together with the records, readbacks and feedback that observers write down.
@@ -112,4 +114,4 @@ The past is the set of commits that have been made, together with the certified 
 
 Chapter six left one unit of disagreement sitting in a world of twelve. One flipped record, thirty seams, nineteen loops, and a leftover of exactly one that no allowed repair removes. Repair in a different order and it sits somewhere else. Every move that put it where it sits was a commit, each one discarding the arrangement it came from. A defect that survives every repair the world can perform is a thing with a history. The history is the chain of writes that carried it, in an order that any observer holding two of those records can check.
 
-Every strand in that web was laid by one commit reading what another commit wrote. Chapter nine counted how fast that can spread: one seam per event, no faster, so a commit can only depend on commits within a certain number of seams of it. The edge of the web advances by at most one seam per event. Turn that count into meters and seconds and it is a speed. Every laboratory that has ever measured that speed has come back with the same number, whatever its own motion.
+Every strand in that web was laid by one commit reading what another commit wrote. Chapter nine counted how fast that can spread: one seam per event, no faster, so a commit can only depend on commits within a certain number of seams of it. The edge of the web advances by at most one seam per event. Calibrate that count in meters and seconds, with a ruler and a clock some observer holds, and it is a speed. Every laboratory that has ever measured that speed has come back with the same number, whatever its own motion.

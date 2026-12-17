@@ -10,7 +10,7 @@ Hand somebody an unfamiliar board and the first thing they look for is the port:
 
 Chapter twelve left twelve observers wired into thirty seams, nineteen independent loops, and one unit of charge sitting where no relabeling reached it. All of that came off a wiring diagram. A wiring diagram says which port is joined to which port and says nothing whatever about what sits behind either one.
 
-Open one. The finite repair example has six parts and six moves. They describe an observer service with specified rules. The common matter and field model adds quantum evolution between observations: fermionic occupations and electric flux interact with local registers for energy response, volume, capacity and memory. Its Hamiltonian specifies that evolution before a run. A repair step belongs to the preparation or observer apparatus when that step is explicitly installed. It is not an extra operation silently inserted between moments of free evolution.
+Open one. The finite repair example has six parts and six moves. They describe an observer service with specified rules. The reciprocal seam law of the simulated world fills the same parts with material. Behind one cell's twelve ports sit thirty internal seams and three gateways to its neighbors. The cell holds no unit, one or two, a single unit carries one of five internal labels, and every seam carries an electric flux. Between observations the law adds a free evolution, fixed before a run, in which single units and empty cells trade places across seams, each trade dressed by the flux on the seam it crosses. Repairs and free evolution are separate operations. A run states which of them happens where, and neither is slipped in between the steps of the other.
 
 ## The parts list
 

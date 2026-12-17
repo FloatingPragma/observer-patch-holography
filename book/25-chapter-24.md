@@ -44,6 +44,14 @@ Chapter six's coins hold a record of that shape, with no quantum mechanics in th
 
 In this world the cut around a region runs along a screen, a surface tiled with patches, and everything the region can show the rest of the world crosses it. The screen is two-dimensional, the surface chapter fifteen found when carriers were joined into a sphere. The region's memory is the capacity of that screen. Every patch on it is the same twelve-port carrier holding the same finite amount, so the number is a count of the screen's patches. Add a patch deep inside a region, wired only to other patches inside it, and the count does not move. It moves when the screen around the region grows.
 
+## A ball read off a patch
+
+The count has an inside to it, and chapter fifteen found it. An observer on the screen holds a patch, its journal at each version is a ball of contacts centered on itself, and from the field on that patch it reconstructs a ball three directions deep whose boundary is a sphere. On the archived level-202 records, seven observers rebuild their journals from comparisons made on the surface alone and read nested balls around themselves, with three directions left once one shared direction is set aside.
+
+Set the surface and the ball side by side. Everything the observer reads into the ball was written on a patch two directions wide, and the records stay where they were written: double the radius of a patch on a complete small sphere and its records grow by 3.973, the way a surface's do, where a filled volume would give eight. The volume is the observer's reading of a surface. Its information fits on the surface around it because that is where the information was written, so the memory of the region is the memory of the screen around it, whatever the reconstruction puts inside.
+
+Black holes were where that ceiling showed itself first. In this world every region an observer reconstructs sits under it, for the same reason, and the name observer patch holography says so. Two measurements stand between the reading and its meters, and chapter fifteen named both: the two field quantities read off the law's own histories, and one light comparison that fixes how far apart two observers sit.
+
 ## The doorway
 
 Two rooms and a doorway between them. You are in the near room with instruments, and every signal from the far room comes through the doorway, so anything you can learn about what is happening over there arrives as something happening in the doorway. Tell somebody exactly what the doorway is doing, in full detail. What does the far room then add?
@@ -62,7 +70,7 @@ If the collar screens exactly, a map acting on the collar can reconstruct the jo
 
 That is what local repair looks like in quantum form. A patch that disagrees with its neighbor rewrites itself from the data on the interface they share, and a recovery map says exactly how much such a rewrite can restore.
 
-Chapter ten ran eighty-two thousand patches into agreement across 122,880 seams with no patch consulting anything beyond its own neighbors. The quantum version asks the same of every patch, with the collar standing in for everything beyond it.
+Chapter ten ran a sphere of observers into agreement with no observer consulting anything beyond its own neighbors. The quantum version asks the same of every patch, with the collar standing in for everything beyond it.
 
 Screening need not be exact. Omar Fawzi and Renato Renner proved in 2015, in *Communications in Mathematical Physics* volume 340, that when it is nearly exact some recovery channel nearly works. If the conditional mutual information is $\varepsilon$ in natural-log units, the recovered state has squared fidelity at least $e^{-\varepsilon}$ and trace-norm error at most $2\sqrt{1-e^{-\varepsilon}}$.
 
@@ -82,7 +90,7 @@ The scalar wave description makes one connection precise. The measure multiplyin
 
 A second calculation tests a tempting shortcut. Forty-five four-port regions have the same entropy ledger under the chosen native reference, although their numbers of crossing seams run from ten to eighteen. That entropy cannot equal one universal nonzero constant times the crossing count. This does not refute the whole-screen area reading; it distinguishes the boundary of a region on a screen from the area of the screen itself. The entropy theorem needs the geometric quantity actually appearing in its statement.
 
-Observers in the simulated world meet the same distinction with instruments in hand. Grant them a perfect ruler along the radius, and three round geometries agree on every radial reading, every clock rate at rest and the enclosed volume, while their boundary areas come to 93.75, 100 and 106.25 percent of the flat value. Around one native repair in the level-202 region, three geometries of equal volume whose areas differ by 12.5 percent pass every count, clock and record stream the journal offers. An added instrument that surveys loops around the boundary separates them in all 432 of its trials. Area is a reading taken around a region, and the theorem asks for that reading.
+Observers in the simulated world meet the same distinction with instruments in hand. On a fork of the level-202 records, grant them every range along the radius, every delay of light along it, every clock rate at rest and the enclosed volumes of balls at two radii. A family of geometries keeps every one of those readings while the boundary areas of three balls at the larger radius respond independently of each other. Ranges, clocks and volumes leave the area free. A survey taken around the boundary separates the geometries. Area is a reading taken around a region, and the theorem asks for that reading.
 
 ## The exchange rate
 

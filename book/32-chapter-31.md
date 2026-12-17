@@ -104,7 +104,7 @@ Put d = 3 in. Three minus one is two, the strength falls as one over r squared, 
 
 The exponent is the number of directions in the carrier, less one.
 
-Chapter fifteen fixed that number and did not choose it. Twelve ports leave twelve shadows in the band that outlives every other band, all 144 comparisons between those shadows come out as 1, minus 1, or one over the square root of five with a sign in front, and the count of independent rows in that table is three. The exponent of the force law is that three, minus one. The most famous number in classical physics is a subtraction.
+Chapter fifteen fixed that number and did not choose it. Twelve ports leave twelve shadows in the band that outlives every other band, all 144 comparisons between those shadows come out as 1, minus 1, or one over the square root of five with a sign in front, and the count of independent rows in that table is three. The ball each observer reads off its own patch of the screen comes out with the same three. The exponent of the force law is that three, minus one. The most famous number in classical physics is a subtraction.
 
 Chapter twenty-six put that exponent at two out to the fifteenth decimal place. Edwin Williams, James Faller and Henry Hill measured it at Wesleyan University in 1971, on an apparatus built out of five concentric icosahedral shells, twelve corners and thirty edges apiece. Four megahertz at ten kilovolts peak to peak went across the outer two, and a battery-powered amplifier sitting inside the innermost shell listened for any trace of that signal appearing across the inner two. It heard nothing. A carrier whose surviving band held four directions instead of three would put the exponent at three rather than two. An instrument that sensitive could not have missed a whole integer.
 
@@ -126,7 +126,7 @@ $$F = ma$$
 
 F is the drop in the potential across one hop, m is the standing cost of holding the pattern together, and a is the rate at which the pattern's advance changes relative to its neighbors. Nothing in it was measured in a laboratory and typed in. The mass is what a self-re-asserting pattern demands while its records go nowhere, the acceleration is a difference of differences along a chain of readings, the force is the fall of chapter twenty-six's exact potential across one hop, and the equals sign is chapter thirty's condition that the score not move when a record is nudged.
 
-The left-hand side is a rate. A rate here is counted against repair events, at whatever pace a region's own state sets them, which was chapter twenty-one's answer to what a clock is made of. Textbooks write that side as a change of momentum per unit of time without saying what the time is made of.
+The left-hand side is a rate. A rate here is counted on an observer's own count of the contacts that reach it, converted at the pace a region's own state sets, which was chapter twenty-one's answer to what a clock is made of. Textbooks write that side as a change of momentum per unit of time without saying what the time is made of.
 
 Divide both sides by the standing cost. It goes from the left, and when the potential is gravity's it goes from the right as well, because the entry that priced the redirection is the entry that put the shape there. What is left is an acceleration with nothing about the pattern in it, which is why a lump of anything at a given place changes its advance at the same rate as a lump of anything else.
 
