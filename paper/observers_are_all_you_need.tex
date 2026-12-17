@@ -176,22 +176,21 @@ Alexander Osika, \href{mailto:alex@snrgystudios.com}{\texttt{alex@snrgystudios.c
 In Observer Patch Holography an observer is a process that keeps records,
 rereads them and acts on them, and physics is what such observers record and
 agree on. This paper gives the whole argument in one place. Each observer's
-records form a patch of a two-dimensional screen, and from that patch the
-observer reconstructs a three-dimensional ball around itself; read with its
-own clock under three stated calibrations, the reconstruction is a static
-de Sitter patch centred on that observer. Observers who repair disagreements
-with their neighbours reach one shared history whatever the order of
-repairs, and the agreed records obey the quantum rules: additive weights are
-Born weights, continuous symmetries have Hamiltonians and correlations obey
-the Tsirelson bound. Gravity comes from a budget. The information of the
-reconstructed volume has to fit on its boundary, entropy stationarity at that
-bound makes the volume lose boundary area when entropy is added, and a finite
-tower of theorems turns this into Einstein's equation. The twelve currents of
-one cell give the gauge algebra
+records form a patch of a two-dimensional screen, from which it reconstructs
+a three-dimensional ball around itself. On simulated continuations, its own
+clock and three stated calibrations make that ball a static de Sitter patch.
+Neighbours who repair their disagreements reach one shared history in any
+order of repairs, and its records obey the Born rule and the Tsirelson
+bound. Gravity
+is a budget. The information of the ball has to fit on its boundary; at the
+bound the first variation of entropy plus area vanishes, so an entropy gain
+costs boundary area at fixed volume, and a finite tower of theorems turns
+this contraction into Einstein's equation. The twelve currents of one cell
+give the gauge algebra
 \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\). The
-reciprocal seam law, an executable model run on the sphere of
-\(20\cdot4^{202}\) cells, supplies the records on which each step is tested,
-and the paper names the measurement that each remaining link requires.
+reciprocal seam law, an executable model on the sphere of
+\(20\cdot4^{202}\) cells, supplies the records for each step, and the paper
+names the measurement that each remaining link requires.
 \end{abstract}
 
 \input{tex_fragments/INTERPRETATION_CONVENTIONS.tex}
@@ -199,9 +198,8 @@ and the paper names the measurement that each remaining link requires.
 \section*{The argument of this paper}
 \label{sec:observers-hypothesis}
 
-This paper is layer~3 of the tower of OPH papers, the executable observer,
-and it states the argument of the whole tower in the observers' terms. Its
-hypothesis is the following.
+This paper states the argument of the whole set of OPH papers in the
+observers' terms. Its hypothesis is the following.
 \emph{Observers are continuing native processes with accessible algebras,
 retained records and record-controlled feedback. What they agree on is one
 public history. Their records live on a two-dimensional screen, each
@@ -232,9 +230,10 @@ itself from it (Section~\ref{sec:holography}).
 it enters the field and spacetime reconstruction, and what it leaves to
 clocks and rulers (Section~\ref{sec:causal-order}), with the de Sitter
 reading of the reconstructed ball (Section~\ref{sec:de-sitter}).
-\item Gravity: the information of the volume fits on its boundary, entropy
-stationarity at the bound makes the volume contract, and the finite Einstein
-tower gives Einstein's equation for named observers' readings
+\item Gravity: the information of the volume fits on its boundary, at the
+bound the first variation of entropy plus area vanishes, so an entropy gain
+makes the volume contract, and the finite Einstein tower gives Einstein's
+equation for named observers' readings
 (Section~\ref{sec:gravity}).
 \item Gauge structure and particles as observers record them
 (Sections~\ref{sec:gauge} and~\ref{sec:particles}), then histories and
@@ -993,7 +992,7 @@ declared screen field, with patches receding from the twelve pentagons and
 one tick per corresponding write, observers comparing signed differences
 obtain the correlations of the \(2+1\)-dimensional free massless scalar, and
 with a growing regional reference the scalar itself, of dimension \(1/2\),
-in a conformal description~\cite{ophmodel}. The face chart, its step, its
+in a conformal description~\cite{ophmodel,ophEinstein}. The face chart, its step, its
 quantization and its vacuum are declared inputs of that statement.
 
 \begin{theorem}[Record-level holography on the level-202 archive]
@@ -1061,7 +1060,7 @@ receding patches and \(A_N=N^{-1/2}\sum_j\sqrt2:\!\phi_j^2\!:\),
 translation that preserves their joint spectral covariance, with parameter
 \(z\) fixed by requiring the \(z\)-derivative of the first reading to be the
 second, gives translated readings with all vacuum correlations of the
-massless free scalar in \(3+1\) dimensions~\cite{ophmodel}. For any open
+massless free scalar in \(3+1\) dimensions~\cite{ophEinstein}. For any open
 surface region \(V\) containing the central time segment of a diamond
 \(D_R\), the two channels on \(V\) generate the von Neumann algebra of the
 \(3+1\) scalar on \(D_R\), and one channel alone misses a reflection sector;
@@ -1308,8 +1307,8 @@ its own patch of the screen (Section~\ref{sec:holography}).
 \item The information of that ball must fit on its bounding surface: for
 regional entropy \(S\), boundary area \(A\) and an ordinary area calibration
 \(\eta>0\), \(S+\eta A\le C(V)\) at proper volume \(V\).
-\item At saturation the generalized entropy is stationary at fixed volume:
-\(\delta S+\eta\,\delta A=0\).
+\item At saturation the first variation of the generalized entropy vanishes
+at fixed volume: \(\delta S+\eta\,\delta A=0\).
 \item A local entropy gain then forces the boundary to lose area at fixed
 volume, so the holographic volume contracts.
 \item Small-ball geometry, the modular first law and ten observer frames turn
@@ -1387,7 +1386,8 @@ In the sky ball of Section~\ref{sec:de-sitter}, at the equal volume
 \(0.781911\,L^3\), the reconstructed angular area falls from \(3.7791\) to
 \(3.5343\) and \(3.2230\,L^2\) as the weight of the \(BD\) arm rises; at
 \(q=1/2\), \(r=3/4\), \(dA/dp|_V=-1.21729579\,L^2\) while \(dS/dp=0.06714470\)
-nats. A fixed receiver with \(19\) answers and \(64\) joint completions has an
+nats. A fixed receiver with \(19\) answers and \(64\) possible joint reports,
+on a supplied routing table, has an
 exterior record whose variable part in bits lies below \(A/(4\pi L^2)\) by
 exactly \(q|u-u_0|^2\), so
 \[
@@ -1418,7 +1418,8 @@ boundary area at equal proper volume changes by
 \]
 per unit \(AC\to BD\) transfer, conditional on the area per unresolved bit.
 A clock held at fixed admission reads a squared rate ratio \(0.538392\)
-between \(r=3/4\) and \(7/8\), against \(15/28\) for the clock law; on the
+between \(r=3/4\) and \(7/8\), with \(99\%\) interval \([0.47678,0.60728]\),
+against the exact \(15/28\) of the static de Sitter reading; on the
 matched static vacuum reading this forces zero excess Schwarzschild mass, so
 a fitted static de Sitter clock alone gives no localized attraction.
 
@@ -2056,9 +2057,10 @@ carrier layer, the measurement and checkpoint packages.
 and Refinement in Constraint and Rewrite Systems}~\cite{observableNormalForms}:
 the presentation-invariant normal forms and conditional resampling used by
 the repair papers.
-\item \emph{Observer Patch Holography and the Dark
-Sector}~\cite{ophdarkmatter}: modular charge on overlap collars and the deep
-galaxy law.
+\item \emph{Observer Patch Holography and the Dark Sector: Shared Records,
+Entropy Stationarity and the Deep Galaxy Law}~\cite{ophdarkmatter}: shared
+records that no luminous inventory counts, their entropy at the holographic
+bound and the deep galaxy law.
 \end{enumerate}
 \begin{thebibliography}{99}
 
@@ -2145,8 +2147,8 @@ R.~Kubo, ``Statistical-Mechanical Theory of Irreversible Processes. I,''
 
 \bibitem{ophdarkmatter}
 B.~M\"uller and D.~Matscheko,
-\emph{Observer Patch Holography and the Dark Sector: Modular Charge,
-the Anomalous Collar Source, and the Deep Galaxy Law},
+\emph{Observer Patch Holography and the Dark Sector: Shared Records,
+Entropy Stationarity and the Deep Galaxy Law},
 2026.
 Available at \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/cosmology/oph_dark_matter_paper.pdf}.
 
@@ -2157,7 +2159,7 @@ B.~M\"uller,
 Available at \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/extra/machine_checked_finite_event_algebras.pdf}.
 
 \bibitem{ophmodel}
-B.~M\"uller, M.~Poneder, J.~Kim, and D.~A.~Friedman,
+B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
 \emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure},
 2026.
 Available at \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/executable_observer_construction.pdf}.
