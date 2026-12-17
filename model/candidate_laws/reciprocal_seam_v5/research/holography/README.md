@@ -8,6 +8,8 @@ The evidence is one recorded primary pass of Reciprocal Seam v5, job `20261216-v
 
 ## Entropy and the measured volume response
 
+**[Which reading would establish gravity?](common/settled/raytensor/COMPLETION.md)** A [shared journal](common/settled/raytensor/SCREEN.md) gives an entropy derivative for overlapping apertures. One metric perturbation matches the full accepted action at the proposed gravitational coupling. The same angular records allow zero gravitational response. The [longitudinal sign test](common/settled/raytensor/RANGE.md) selects a different statistical ruler. A clock crossing or independently matched range could tell which response observers actually infer. [All twelve initial fork records](common/settled/raytensor/CHART.md) now fit two placements of 86,550 shared events with different ranges.
+
 **[Does the statistical ruler contract?](common/settled/survival/JOIN.md)** With one set of v5 offers, polar signals predict an entropy slope of .12523 ± .00231. A [nested public journal](common/settled/inclusion/README.md) gives .12541 ± .01152. The [finite proof](common/settled/survival/BALANCE.md) names the calibration and the spatial discretization error. [A competing delay](common/settled/stationprobe/README.md) reverses when the bearing is changed. The physical ruler remains to be identified.
 
 **[Where did the same total action go?](common/settled/scatter/REDISTRIBUTION.md)** The local clock comparison resolves a transfer that the pooled receiver misses. [Two shell comparisons](common/settled/scatter/CUTS.md) would fix the corresponding curvature changes. [The Lean proof](common/settled/scatter/Split.lean) leaves the physical area, clock and source identifications explicit.

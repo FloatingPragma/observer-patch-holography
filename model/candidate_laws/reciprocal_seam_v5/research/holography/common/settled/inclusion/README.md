@@ -10,6 +10,8 @@ A distinct obstruction holds for the [three-answer replacement reports](../scatt
 
 ## What H receives
 
+The [moving-centre experiment](OFFCENTRE.md) compares two localized preparations. The [common receiver journal](../raytensor/SCREEN.md) instead uses one stationary supply of hidden pilots, with the same mark on every overlapping disclosure. Its [physical test](../raytensor/COMPLETION.md) distinguishes action and area conventions.
+
 Use [v5 Level 202 fork 204](../scatter/REDISTRIBUTION.md), job `20261216-v5-r13952-02`, shot 0. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. [Opening](../returns/sites.json) SHA-256 `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. Add 1600534000 to D,B,A,C,X,Z,U,T,H,Y = 782,777,730,731,728,776,729,550,556,559.
 
 The [source receipt](../scatter/redistribution.json) supplies the *offered* reports before retention, clock comparisons, and independent terminal signs and odd counts. The code verifies both 54-visit programs on all three label preparations and pins the receipt. It reuses those simulated counts exactly, adding a simulated disclosure protocol. No hidden chronology is inferred from aggregate counts. The archive supplies the opening. Each transfer direction has $N=2^{27}$ offers per program with $p_0=1/2+t,\ p_1=1/2-t$, $t=\pm1/16$, and label probabilities $P(p)=(p/2,p/2,1-p)$.

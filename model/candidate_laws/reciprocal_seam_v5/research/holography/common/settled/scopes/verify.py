@@ -27,6 +27,13 @@ def run():
             body(Path(__file__).parent.parent / "inclusion/Journal.lean"),
             body(Path(__file__).parent.parent / "survival/Flux.lean"),
             body(Path(__file__).parent.parent / "survival/Balance.lean"),
+            body(Path(__file__).parent.parent / "raytensor/Ray.lean"),
+            body(Path(__file__).parent.parent / "raytensor/Units.lean"),
+            body(Path(__file__).parent.parent / "raytensor/Local.lean"),
+            body(Path(__file__).parent.parent / "raytensor/Triple.lean"),
+            body(Path(__file__).parent.parent / "raytensor/Screen.lean"),
+            body(Path(__file__).parent.parent / "raytensor/Gap.lean"),
+            body(Path(__file__).parent.parent / "raytensor/Completion.lean"),
         ]
     )
     with tempfile.TemporaryDirectory() as temp:

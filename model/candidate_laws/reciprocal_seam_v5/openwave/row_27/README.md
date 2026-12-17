@@ -56,6 +56,8 @@ Each bank uses $2^{19}$ admitted signals. A simultaneous Hoeffding bound of .008
 
 ## The distinguishing comparison
 
+**[One independent clock target](../../research/holography/common/settled/raytensor/COMPLETION.md#a-clock-comparison-that-separates-them).** Two oppositely directed clocks crossing the displaced event would differ in their normalized rate changes by +.13545 for the accepted-action completion and by zero for the conformal statistical ruler. Matching those paths to physical clocks remains open. The angular family preserves null paths up to coordinate change at first order, so it supplies no independent bending measurement.
+
 **Order and coherence.** Words 0011 and 1010 use the same numbers of both contacts. The first gives no turn and unit relative rate. The second gives the full 01 effect. Reading position immediately after V destroys signed transmission, but the clock still slows. Keeping both arms equal changes the number of arrivals without changing the predicted conditional clock.
 
 **Weak source.** Expose A to the same source on an independently selected fraction t of trials. Write $w=1-t(1-h^2)/2$. Then

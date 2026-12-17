@@ -6,6 +6,8 @@ The common input is [Reciprocal Seam v5](../../../../SPEC.md) job `20261216-v5-r
 
 ## A spatial prediction from a local action transfer
 
+**[The shortest angular route](raytensor/COMPLETION.md)** starts with [two hidden pilot signs](raytensor/PAIRS.md) and a [single exposure](raytensor/LOCAL.md). The [same journal](raytensor/SCREEN.md) supports both the area-weighted and action-weighted readings. The [radial measurement](raytensor/RANGE.md) rejects the combination of the statistical sign ruler, full accepted action and proposed duration and coupling. The [alternative spacetime metric](raytensor/COMPLETION.md) predicts a distinct crossing-clock comparison. [The shared order](raytensor/CHART.md) alone leaves both possible.
+
 * **2a.** [Two modular clock readings](clockmatch/README.md) fix the exposure comparison. With the same mean active count, the [nested public journal](inclusion/README.md) can distinguish transfers that are invisible to a pooled receiver. A [neutral probe](stationprobe/README.md) reads a separate phase shift whose sign depends on the bearing.
 * **2b.** [Relay visits](survival/README.md) predict a smaller area at fixed volume and a smaller volume at fixed range in the specified Fisher metric. [Eight tests](survival/JOIN.md) compare this response with the journal. [The finite proof](survival/BALANCE.md) explains the agreement, its grid correction and what depends on calibration. The [angular experiment](skywalk/README.md) derives the spatial differential operator from two different signal comparisons. The records leave the absolute coupling and the physical choice of ruler open.
 

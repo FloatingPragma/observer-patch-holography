@@ -10,6 +10,8 @@ All experiments here use the [Holographic World opening](../sky/METRIC.md) of [R
 
 ## Shortest route through the results
 
+For a signed angular source see [the tensor decoder](../raytensor/README.md), the [two-bank normalization check](../raytensor/SCREEN.md) and the [mixed radial response](../raytensor/COMPLETION.md). The [combined verifier](verify.py) checks the finite entropy, exposure, normalization and ten-normal implications against the same OPH dependencies. The [spatial planes](../raytensor/PLANES.md) concern tangent lengths at one event. The [four spacetime planes](FOUR.md) concern separate slice restrictions.
+
 | Question | Result and scope |
 |---|---|
 | 2a · What is the signal? | A,B,C,D compare three sign means and AC incidence $q$. The [six-home transfers](../skyboost/README.md) and [two-neutral comparison](../skysource/BOOSTED.md) calibrate the signs, clock shutters and signed exchange line. Identification with a particular continuum stress operator remains open. |

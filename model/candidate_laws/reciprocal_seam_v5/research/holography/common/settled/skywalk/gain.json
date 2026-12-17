@@ -1,0 +1,1610 @@
+{
+  "registration": {
+    "manifest": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+    "extract": "1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110",
+    "homes": [
+      1600534782,
+      1600534777,
+      1600534730,
+      1600534731,
+      1600534728,
+      1600534776,
+      1600534729,
+      1600534550
+    ],
+    "fields": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      -1
+    ],
+    "ready": [
+      [
+        556,
+        559,
+        0,
+        1.0
+      ],
+      [
+        550,
+        556,
+        -1,
+        0.9999652538
+      ],
+      [
+        729,
+        550,
+        -1,
+        0.9999652538
+      ],
+      [
+        556,
+        545,
+        -1,
+        0.9999652538
+      ],
+      [
+        550,
+        556,
+        -2,
+        0.9996873178
+      ]
+    ],
+    "probability": 0.9995831155,
+    "lengths": [
+      10,
+      26,
+      26,
+      10,
+      10,
+      18
+    ],
+    "analyzers": {
+      "X": 114,
+      "Y": 108,
+      "Z": 0
+    },
+    "common_field_per_layer": 0.0185185185,
+    "first_half_loss_on_pure_odd": 0.25
+  },
+  "pins": {
+    "clockmatch/receipt.json": "6ded79815c7a04581db83f0b62f5e0a624a522e9969591297f52f54fc0bb9ba6",
+    "scatter/redistribution.json": "7a470e531463073ba9f1966dbe84bf03f0bfa9f390c52a6934f9c30929ad4f26"
+  },
+  "seed": 202612171415,
+  "shots": 67108864,
+  "paths": 8388608,
+  "codes": {
+    "squared_singular_values": {
+      "centre": {
+        "1": [
+          0.0,
+          0.0,
+          0.5
+        ],
+        "3": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "5": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "7": [
+          0.5,
+          1.0,
+          1.0
+        ],
+        "9": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "11": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "13": [
+          0.5,
+          0.5,
+          1.0
+        ]
+      },
+      "plus": {
+        "1": [
+          0.0,
+          0.25,
+          0.5
+        ],
+        "3": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "5": [
+          0.1464466094,
+          0.75,
+          0.8535533906
+        ],
+        "7": [
+          0.5,
+          1.0,
+          1.0
+        ],
+        "9": [
+          0.1464466094,
+          0.25,
+          0.8535533906
+        ],
+        "11": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "13": [
+          0.5,
+          0.75,
+          1.0
+        ]
+      },
+      "minus": {
+        "1": [
+          0.0,
+          0.25,
+          0.5
+        ],
+        "3": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "5": [
+          0.1464466094,
+          0.75,
+          0.8535533906
+        ],
+        "7": [
+          0.5,
+          1.0,
+          1.0
+        ],
+        "9": [
+          0.1464466094,
+          0.25,
+          0.8535533906
+        ],
+        "11": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "13": [
+          0.5,
+          0.75,
+          1.0
+        ]
+      }
+    },
+    "joint_splits": [
+      "3"
+    ],
+    "readback_pulses": [
+      80,
+      176
+    ]
+  },
+  "transverse": [
+    [
+      1.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -1.0
+    ]
+  ],
+  "control": {
+    "incidence": {
+      "retention": 0.25,
+      "record": [
+        {
+          "entry": [
+            16253429,
+            17302147,
+            33553288
+          ],
+          "exit": {
+            "opened": 3672613,
+            "closed": 4715995,
+            "offers": 267129887,
+            "absences": 133551221,
+            "longest": 465,
+            "mean_offers": 31.8443640471,
+            "theory": 0.437803457,
+            "mean_theory": 31.8446300017
+          },
+          "probe": {
+            "admit": 3672613,
+            "joint_counts": [
+              [
+                1378613,
+                2294000,
+                4715995
+              ],
+              [
+                2295660,
+                1376953,
+                4715995
+              ]
+            ],
+            "measured_fisher": 0.4367553091,
+            "q": 0.4378095865
+          }
+        },
+        {
+          "entry": [
+            17302191,
+            16251976,
+            33554697
+          ],
+          "exit": {
+            "opened": 4718246,
+            "closed": 3670362,
+            "offers": 267080370,
+            "absences": 133553518,
+            "longest": 429,
+            "mean_offers": 31.8384611607,
+            "theory": 0.562196543,
+            "mean_theory": 31.8446300017
+          },
+          "probe": {
+            "admit": 4718246,
+            "joint_counts": [
+              [
+                1767909,
+                2950337,
+                3670362
+              ],
+              [
+                2950177,
+                1768069,
+                3670362
+              ]
+            ],
+            "measured_fisher": 0.565042835,
+            "q": 0.5624587536
+          }
+        }
+      ],
+      "log_length": 0.1252668613,
+      "expected": 0.125040714,
+      "action_change": 0.0245401756,
+      "expected_action_change": 0.0245436926
+    },
+    "action": {
+      "retention": 0.318411976,
+      "record": [
+        {
+          "entry": [
+            16110288,
+            17447646,
+            33550930
+          ],
+          "exit": {
+            "opened": 3531008,
+            "closed": 4857600,
+            "offers": 266254908,
+            "absences": 133123060,
+            "longest": 408,
+            "mean_offers": 31.7400584221,
+            "theory": 0.4210217848,
+            "mean_theory": 31.7488421027
+          },
+          "probe": {
+            "admit": 3531008,
+            "joint_counts": [
+              [
+                1323692,
+                2207316,
+                4857600
+              ],
+              [
+                2207944,
+                1323064,
+                4857600
+              ]
+            ],
+            "measured_fisher": 0.4223606953,
+            "q": 0.4209289551
+          }
+        },
+        {
+          "entry": [
+            17435937,
+            16113988,
+            33558939
+          ],
+          "exit": {
+            "opened": 4856484,
+            "closed": 3532124,
+            "offers": 266352350,
+            "absences": 133170944,
+            "longest": 429,
+            "mean_offers": 31.7516744137,
+            "theory": 0.5789782152,
+            "mean_theory": 31.7488421027
+          },
+          "probe": {
+            "admit": 4856484,
+            "joint_counts": [
+              [
+                1820338,
+                3036146,
+                3532124
+              ],
+              [
+                3035747,
+                1820737,
+                3532124
+              ]
+            ],
+            "measured_fisher": 0.5801669953,
+            "q": 0.5789380074
+          }
+        }
+      ],
+      "log_length": 0.1593656684,
+      "expected": 0.1592901372,
+      "action_change": 0.0310191056,
+      "expected_action_change": 0.0312600226
+    }
+  },
+  "fixed_max": [
+    3.9794618694,
+    4.0192564881
+  ],
+  "calibration": [
+    {
+      "program": "centre",
+      "side": 0,
+      "local_phase": 1.570292695,
+      "gate": 1.0,
+      "readings": [
+        {
+          "change": -0.0625,
+          "active_even_absent": [
+            14682603,
+            18870545,
+            33555716
+          ],
+          "bank_action": 0.3435609376,
+          "presence": 0.4999808669,
+          "floating_prediction": 0.4705882353,
+          "susceptibility": 5.1754134487,
+          "bracket": [
+            5.050739877,
+            5.3059919126
+          ],
+          "floating_susceptibility": 3.7258659246,
+          "odd_first_hit": {
+            "ticks": 12751388,
+            "misses": 29968893,
+            "max_shots": 71
+          },
+          "even_first_hit": {
+            "ticks": 10646288,
+            "misses": 21454654,
+            "max_shots": 55
+          },
+          "log_contrast": -0.2509474754,
+          "gates": {
+            "1": {
+              "opened": 3671323,
+              "closed": 4717285,
+              "offers": 16773421,
+              "absences": 8384813,
+              "longest": 26,
+              "mean_offers": 1.9995476007,
+              "theory": 0.4375,
+              "mean_theory": 2.0,
+              "admit": 3671323,
+              "joint_counts": [
+                [
+                  1376847,
+                  2294476,
+                  4717285
+                ],
+                [
+                  2294658,
+                  1376665,
+                  4717285
+                ]
+              ],
+              "measured_fisher": 0.4376369728,
+              "q": 0.4376558065
+            },
+            "3": {
+              "opened": 2684002,
+              "closed": 5704606,
+              "offers": 144990320,
+              "absences": 72488288,
+              "longest": 221,
+              "mean_offers": 17.2841930389,
+              "theory": 0.3199626866,
+              "mean_theory": 17.2835820896,
+              "admit": 2684002,
+              "joint_counts": [
+                [
+                  1007200,
+                  1676802,
+                  5704606
+                ],
+                [
+                  1678096,
+                  1005906,
+                  5704606
+                ]
+              ],
+              "measured_fisher": 0.3198583947,
+              "q": 0.3199579716
+            },
+            "4": {
+              "opened": 2248104,
+              "closed": 6140504,
+              "offers": 249126974,
+              "absences": 124559674,
+              "longest": 392,
+              "mean_offers": 29.6982495785,
+              "theory": 0.2679089489,
+              "mean_theory": 29.7076545414,
+              "admit": 2248104,
+              "joint_counts": [
+                [
+                  843271,
+                  1404833,
+                  6140504
+                ],
+                [
+                  1404538,
+                  843566,
+                  6140504
+                ]
+              ],
+              "measured_fisher": 0.2672715352,
+              "q": 0.2679948807
+            },
+            "5": {
+              "opened": 1856667,
+              "closed": 6531941,
+              "offers": 373754289,
+              "absences": 186871547,
+              "longest": 586,
+              "mean_offers": 44.5549832582,
+              "theory": 0.2215645433,
+              "mean_theory": 44.5496730648,
+              "admit": 1856667,
+              "joint_counts": [
+                [
+                  695492,
+                  1161175,
+                  6531941
+                ],
+                [
+                  1161011,
+                  695656,
+                  6531941
+                ]
+              ],
+              "measured_fisher": 0.2226234403,
+              "q": 0.221331954
+            }
+          }
+        },
+        {
+          "change": 0.0,
+          "active_even_absent": [
+            16777597,
+            16776852,
+            33554415
+          ],
+          "bank_action": 0.3925820889,
+          "presence": 0.5000002533,
+          "floating_prediction": 0.5,
+          "susceptibility": 5.0945890381,
+          "bracket": [
+            4.9721095589,
+            5.2228674804
+          ],
+          "floating_susceptibility": 3.3963429925,
+          "odd_first_hit": {
+            "ticks": 11624833,
+            "misses": 25150966,
+            "max_shots": 55
+          },
+          "even_first_hit": {
+            "ticks": 11625211,
+            "misses": 25155964,
+            "max_shots": 59
+          },
+          "log_contrast": 4.50611e-05,
+          "gates": {
+            "1": {
+              "opened": 4194324,
+              "closed": 4194284,
+              "offers": 16782445,
+              "absences": 8393837,
+              "longest": 22,
+              "mean_offers": 2.0006233454,
+              "theory": 0.5,
+              "mean_theory": 2.0,
+              "admit": 4194324,
+              "joint_counts": [
+                [
+                  1572879,
+                  2621445,
+                  4194284
+                ],
+                [
+                  2621051,
+                  1573273,
+                  4194284
+                ]
+              ],
+              "measured_fisher": 0.4996124119,
+              "q": 0.5000023842
+            },
+            "3": {
+              "opened": 4192152,
+              "closed": 4196456,
+              "offers": 151027182,
+              "absences": 75520632,
+              "longest": 222,
+              "mean_offers": 18.0038430691,
+              "theory": 0.5,
+              "mean_theory": 18.0,
+              "admit": 4192152,
+              "joint_counts": [
+                [
+                  1572626,
+                  2619526,
+                  4196456
+                ],
+                [
+                  2619470,
+                  1572682,
+                  4196456
+                ]
+              ],
+              "measured_fisher": 0.4986054232,
+              "q": 0.4997434616
+            },
+            "4": {
+              "opened": 4196547,
+              "closed": 4192061,
+              "offers": 268519731,
+              "absences": 134264897,
+              "longest": 473,
+              "mean_offers": 32.0100463629,
+              "theory": 0.5,
+              "mean_theory": 32.0,
+              "admit": 4196547,
+              "joint_counts": [
+                [
+                  1571638,
+                  2624909,
+                  4192061
+                ],
+                [
+                  2620704,
+                  1575843,
+                  4192061
+                ]
+              ],
+              "measured_fisher": 0.5002004185,
+              "q": 0.5002673864
+            },
+            "5": {
+              "opened": 4193937,
+              "closed": 4194671,
+              "offers": 419569526,
+              "absences": 209777216,
+              "longest": 671,
+              "mean_offers": 50.0165851116,
+              "theory": 0.5,
+              "mean_theory": 50.0,
+              "admit": 4193937,
+              "joint_counts": [
+                [
+                  1574549,
+                  2619388,
+                  4194671
+                ],
+                [
+                  2623719,
+                  1570218,
+                  4194671
+                ]
+              ],
+              "measured_fisher": 0.5006109801,
+              "q": 0.4999562502
+            }
+          }
+        },
+        {
+          "change": 0.0625,
+          "active_even_absent": [
+            18879664,
+            14683527,
+            33545673
+          ],
+          "bank_action": 0.4417687426,
+          "presence": 0.5001305193,
+          "floating_prediction": 0.5333333333,
+          "susceptibility": 5.1741364105,
+          "bracket": [
+            5.0494952039,
+            5.3046809668
+          ],
+          "floating_susceptibility": 3.1497410104,
+          "odd_first_hit": {
+            "ticks": 10638367,
+            "misses": 21432663,
+            "max_shots": 56
+          },
+          "even_first_hit": {
+            "ticks": 12748280,
+            "misses": 29941952,
+            "max_shots": 60
+          },
+          "log_contrast": 0.2515212297,
+          "gates": {
+            "1": {
+              "opened": 4716932,
+              "closed": 3671676,
+              "offers": 16779122,
+              "absences": 8390514,
+              "longest": 25,
+              "mean_offers": 2.0002272129,
+              "theory": 0.5625,
+              "mean_theory": 2.0,
+              "admit": 4716932,
+              "joint_counts": [
+                [
+                  1768555,
+                  2948377,
+                  3671676
+                ],
+                [
+                  2947990,
+                  1768942,
+                  3671676
+                ]
+              ],
+              "measured_fisher": 0.5624947751,
+              "q": 0.5623021126
+            },
+            "3": {
+              "opened": 5702509,
+              "closed": 2686099,
+              "offers": 144950144,
+              "absences": 72469756,
+              "longest": 234,
+              "mean_offers": 17.2794036865,
+              "theory": 0.6800373134,
+              "mean_theory": 17.2835820896,
+              "admit": 5702509,
+              "joint_counts": [
+                [
+                  2136567,
+                  3565942,
+                  2686099
+                ],
+                [
+                  3565483,
+                  2137026,
+                  2686099
+                ]
+              ],
+              "measured_fisher": 0.682932065,
+              "q": 0.6797920465
+            },
+            "4": {
+              "opened": 6141987,
+              "closed": 2246621,
+              "offers": 249260961,
+              "absences": 124649065,
+              "longest": 369,
+              "mean_offers": 29.7142220736,
+              "theory": 0.7320910511,
+              "mean_theory": 29.7076545414,
+              "admit": 6141987,
+              "joint_counts": [
+                [
+                  2303433,
+                  3838554,
+                  2246621
+                ],
+                [
+                  3840290,
+                  2301697,
+                  2246621
+                ]
+              ],
+              "measured_fisher": 0.7334797754,
+              "q": 0.7321819067
+            },
+            "5": {
+              "opened": 6532239,
+              "closed": 1856369,
+              "offers": 373816638,
+              "absences": 186927692,
+              "longest": 528,
+              "mean_offers": 44.5624158382,
+              "theory": 0.7784354567,
+              "mean_theory": 44.5496730648,
+              "admit": 6532239,
+              "joint_counts": [
+                [
+                  2449200,
+                  4083039,
+                  1856369
+                ],
+                [
+                  4081986,
+                  2450253,
+                  1856369
+                ]
+              ],
+              "measured_fisher": 0.7784425441,
+              "q": 0.7787035704
+            }
+          }
+        }
+      ],
+      "action_change": 0.098207805,
+      "log_change": 0.5024687052,
+      "clock_secant": 5.1163826054,
+      "thermal_secant": 5.119735492,
+      "comparisons": {
+        "1": {
+          "length_contrast": 0.125496054,
+          "length_secant": 1.2778623243,
+          "predicted_contrast": 0.1256171763,
+          "admission_contrast": 0.1253032503
+        },
+        "3": {
+          "length_contrast": 0.3792585039,
+          "length_secant": 3.8617959529,
+          "predicted_contrast": 0.3768515289,
+          "admission_contrast": 0.3767986446
+        },
+        "4": {
+          "length_contrast": 0.5047674485,
+          "length_secant": 5.1397895361,
+          "predicted_contrast": 0.5024687052,
+          "admission_contrast": 0.5025305556
+        },
+        "5": {
+          "length_contrast": 0.6259067247,
+          "length_secant": 6.373289015,
+          "predicted_contrast": 0.6280858815,
+          "admission_contrast": 0.6289834094
+        }
+      }
+    },
+    {
+      "program": "centre",
+      "side": 1,
+      "local_phase": 1.5716304877,
+      "gate": 1.0,
+      "readings": [
+        {
+          "change": -0.0625,
+          "active_even_absent": [
+            14682067,
+            18878728,
+            33548069
+          ],
+          "bank_action": 0.3438410777,
+          "presence": 0.5000948161,
+          "floating_prediction": 0.4705882353,
+          "susceptibility": 5.1701334292,
+          "bracket": [
+            5.0456846354,
+            5.3004713748
+          ],
+          "floating_susceptibility": 3.7227922618,
+          "odd_first_hit": {
+            "ticks": 12743075,
+            "misses": 29944415,
+            "max_shots": 64
+          },
+          "even_first_hit": {
+            "ticks": 10639715,
+            "misses": 21427079,
+            "max_shots": 51
+          },
+          "log_contrast": -0.2507400513,
+          "gates": {
+            "1": {
+              "opened": 3669456,
+              "closed": 4719152,
+              "offers": 16775564,
+              "absences": 8386956,
+              "longest": 24,
+              "mean_offers": 1.9998030663,
+              "theory": 0.4375,
+              "mean_theory": 2.0,
+              "admit": 3669456,
+              "joint_counts": [
+                [
+                  1376991,
+                  2292465,
+                  4719152
+                ],
+                [
+                  2292812,
+                  1376644,
+                  4719152
+                ]
+              ],
+              "measured_fisher": 0.4359629648,
+              "q": 0.4374332428
+            },
+            "4": {
+              "opened": 2247186,
+              "closed": 6141422,
+              "offers": 249214622,
+              "absences": 124597772,
+              "longest": 366,
+              "mean_offers": 29.7086980343,
+              "theory": 0.2679089489,
+              "mean_theory": 29.7076545414,
+              "admit": 2247186,
+              "joint_counts": [
+                [
+                  842554,
+                  1404632,
+                  6141422
+                ],
+                [
+                  1403396,
+                  843790,
+                  6141422
+                ]
+              ],
+              "measured_fisher": 0.2669760185,
+              "q": 0.2678854465
+            }
+          }
+        },
+        {
+          "change": 0.0,
+          "active_even_absent": [
+            16772999,
+            16774679,
+            33561186
+          ],
+          "bank_action": 0.3928088635,
+          "presence": 0.4998993576,
+          "floating_prediction": 0.5,
+          "susceptibility": 5.0912798436,
+          "bracket": [
+            4.9689735446,
+            5.2193719129
+          ],
+          "floating_susceptibility": 3.3940721666,
+          "odd_first_hit": {
+            "ticks": 11629057,
+            "misses": 25155848,
+            "max_shots": 51
+          },
+          "even_first_hit": {
+            "ticks": 11630866,
+            "misses": 25177575,
+            "max_shots": 58
+          },
+          "log_contrast": 0.0002156496,
+          "gates": {
+            "1": {
+              "opened": 4196307,
+              "closed": 4192301,
+              "offers": 16775452,
+              "absences": 8386844,
+              "longest": 23,
+              "mean_offers": 1.9997897148,
+              "theory": 0.5,
+              "mean_theory": 2.0,
+              "admit": 4196307,
+              "joint_counts": [
+                [
+                  1573419,
+                  2622888,
+                  4192301
+                ],
+                [
+                  2623091,
+                  1573216,
+                  4192301
+                ]
+              ],
+              "measured_fisher": 0.5008066131,
+              "q": 0.5002387762
+            },
+            "4": {
+              "opened": 4192934,
+              "closed": 4195674,
+              "offers": 268383430,
+              "absences": 134184894,
+              "longest": 435,
+              "mean_offers": 31.9937980175,
+              "theory": 0.5,
+              "mean_theory": 32.0,
+              "admit": 4192934,
+              "joint_counts": [
+                [
+                  1572291,
+                  2620643,
+                  4195674
+                ],
+                [
+                  2621509,
+                  1571425,
+                  4195674
+                ]
+              ],
+              "measured_fisher": 0.5007760379,
+              "q": 0.4998366833
+            }
+          }
+        },
+        {
+          "change": 0.0625,
+          "active_even_absent": [
+            18876168,
+            14679996,
+            33552700
+          ],
+          "bank_action": 0.4420632291,
+          "presence": 0.5000258088,
+          "floating_prediction": 0.5333333333,
+          "susceptibility": 5.1708504731,
+          "bracket": [
+            5.0463832813,
+            5.301207695
+          ],
+          "floating_susceptibility": 3.1474146198,
+          "odd_first_hit": {
+            "ticks": 10640883,
+            "misses": 21445670,
+            "max_shots": 48
+          },
+          "even_first_hit": {
+            "ticks": 12752542,
+            "misses": 29963142,
+            "max_shots": 59
+          },
+          "log_contrast": 0.2517293692,
+          "gates": {
+            "1": {
+              "opened": 4716769,
+              "closed": 3671839,
+              "offers": 16776325,
+              "absences": 8387717,
+              "longest": 25,
+              "mean_offers": 1.9998937845,
+              "theory": 0.5625,
+              "mean_theory": 2.0,
+              "admit": 4716769,
+              "joint_counts": [
+                [
+                  1769728,
+                  2947041,
+                  3671839
+                ],
+                [
+                  2948020,
+                  1768749,
+                  3671839
+                ]
+              ],
+              "measured_fisher": 0.5614244881,
+              "q": 0.5622826815
+            },
+            "4": {
+              "opened": 6142474,
+              "closed": 2246134,
+              "offers": 249215832,
+              "absences": 124615096,
+              "longest": 346,
+              "mean_offers": 29.7088422775,
+              "theory": 0.7320910511,
+              "mean_theory": 29.7076545414,
+              "admit": 6142474,
+              "joint_counts": [
+                [
+                  2303774,
+                  3838700,
+                  2246134
+                ],
+                [
+                  3837458,
+                  2305016,
+                  2246134
+                ]
+              ],
+              "measured_fisher": 0.7303962706,
+              "q": 0.7322399616
+            }
+          }
+        }
+      ],
+      "action_change": 0.0982221514,
+      "log_change": 0.5024694204,
+      "clock_secant": 5.1156425845,
+      "thermal_secant": 5.119735492,
+      "comparisons": {
+        "1": {
+          "length_contrast": 0.126459993,
+          "length_secant": 1.2874895453,
+          "predicted_contrast": 0.1256173551,
+          "admission_contrast": 0.1255403046
+        },
+        "4": {
+          "length_contrast": 0.5032141937,
+          "length_secant": 5.123225123,
+          "predicted_contrast": 0.5024694204,
+          "admission_contrast": 0.5027744129
+        }
+      }
+    },
+    {
+      "program": "plus",
+      "side": 0,
+      "local_phase": 1.5709133615,
+      "gate": 0.7071625242,
+      "readings": [
+        {
+          "change": -0.0625,
+          "active_even_absent": [
+            14684584,
+            18874212,
+            33550068
+          ],
+          "bank_action": 0.343743104,
+          "presence": 0.5000650287,
+          "floating_prediction": 0.4705882353,
+          "susceptibility": 5.1725363099,
+          "bracket": [
+            5.0479781928,
+            5.3029914783
+          ],
+          "floating_susceptibility": 3.7240321227,
+          "odd_first_hit": {
+            "ticks": 12745762,
+            "misses": 29939529,
+            "max_shots": 63
+          },
+          "even_first_hit": {
+            "ticks": 10643742,
+            "misses": 21445932,
+            "max_shots": 50
+          },
+          "log_contrast": -0.2505803108,
+          "gates": {
+            "1": {
+              "opened": 3669982,
+              "closed": 4718626,
+              "offers": 16772852,
+              "absences": 8384244,
+              "longest": 23,
+              "mean_offers": 1.9994797707,
+              "theory": 0.4375,
+              "mean_theory": 2.0,
+              "admit": 3823351,
+              "joint_counts": [
+                [
+                  1434713,
+                  2388638,
+                  4565257
+                ],
+                [
+                  2389798,
+                  1433553,
+                  4565257
+                ]
+              ],
+              "measured_fisher": 0.4550614026,
+              "q": 0.4557789564
+            },
+            "4": {
+              "opened": 2246486,
+              "closed": 6142122,
+              "offers": 249142252,
+              "absences": 124556792,
+              "longest": 456,
+              "mean_offers": 29.700070858,
+              "theory": 0.2679089489,
+              "mean_theory": 29.7076545414,
+              "admit": 2816272,
+              "joint_counts": [
+                [
+                  1055964,
+                  1760308,
+                  5572336
+                ],
+                [
+                  1760042,
+                  1056230,
+                  5572336
+                ]
+              ],
+              "measured_fisher": 0.3357353241,
+              "q": 0.3357257843
+            }
+          }
+        },
+        {
+          "change": 0.0,
+          "active_even_absent": [
+            16777045,
+            16775801,
+            33556018
+          ],
+          "bank_action": 0.3927243375,
+          "presence": 0.4999763668,
+          "floating_prediction": 0.5,
+          "susceptibility": 5.0928194747,
+          "bracket": [
+            4.9704263648,
+            5.2210051367
+          ],
+          "floating_susceptibility": 3.3950755681,
+          "odd_first_hit": {
+            "ticks": 11625098,
+            "misses": 25165004,
+            "max_shots": 51
+          },
+          "even_first_hit": {
+            "ticks": 11628374,
+            "misses": 25151447,
+            "max_shots": 58
+          },
+          "log_contrast": 0.0003905296,
+          "gates": {
+            "1": {
+              "opened": 4195401,
+              "closed": 4193207,
+              "offers": 16770473,
+              "absences": 8381865,
+              "longest": 25,
+              "mean_offers": 1.9991961718,
+              "theory": 0.5,
+              "mean_theory": 2.0,
+              "admit": 4195895,
+              "joint_counts": [
+                [
+                  1573984,
+                  2621911,
+                  4192713
+                ],
+                [
+                  2622090,
+                  1573805,
+                  4192713
+                ]
+              ],
+              "measured_fisher": 0.4993624543,
+              "q": 0.500189662
+            },
+            "4": {
+              "opened": 4194726,
+              "closed": 4193882,
+              "offers": 268514602,
+              "absences": 134253066,
+              "longest": 404,
+              "mean_offers": 32.0094349384,
+              "theory": 0.5,
+              "mean_theory": 32.0,
+              "admit": 4194111,
+              "joint_counts": [
+                [
+                  1572286,
+                  2621825,
+                  4194497
+                ],
+                [
+                  2623306,
+                  1570805,
+                  4194497
+                ]
+              ],
+              "measured_fisher": 0.5023566748,
+              "q": 0.4999769926
+            }
+          }
+        },
+        {
+          "change": 0.0625,
+          "active_even_absent": [
+            18878986,
+            14685812,
+            33544066
+          ],
+          "bank_action": 0.4419274831,
+          "presence": 0.5001544654,
+          "floating_prediction": 0.5333333333,
+          "susceptibility": 5.1717207012,
+          "bracket": [
+            5.0471833454,
+            5.3021541182
+          ],
+          "floating_susceptibility": 3.1485653601,
+          "odd_first_hit": {
+            "ticks": 10640792,
+            "misses": 21440645,
+            "max_shots": 48
+          },
+          "even_first_hit": {
+            "ticks": 12749811,
+            "misses": 29957390,
+            "max_shots": 63
+          },
+          "log_contrast": 0.2514146566,
+          "gates": {
+            "1": {
+              "opened": 4717240,
+              "closed": 3671368,
+              "offers": 16776610,
+              "absences": 8388002,
+              "longest": 23,
+              "mean_offers": 1.9999277592,
+              "theory": 0.5625,
+              "mean_theory": 2.0,
+              "admit": 4563415,
+              "joint_counts": [
+                [
+                  1710935,
+                  2852480,
+                  3825193
+                ],
+                [
+                  2851573,
+                  1711842,
+                  3825193
+                ]
+              ],
+              "measured_fisher": 0.5437957458,
+              "q": 0.5440014601
+            },
+            "4": {
+              "opened": 6142302,
+              "closed": 2246306,
+              "offers": 249159561,
+              "absences": 124583553,
+              "longest": 437,
+              "mean_offers": 29.7021342516,
+              "theory": 0.7320910511,
+              "mean_theory": 29.7076545414,
+              "admit": 5570674,
+              "joint_counts": [
+                [
+                  2090385,
+                  3480289,
+                  2817934
+                ],
+                [
+                  3480601,
+                  2090073,
+                  2817934
+                ]
+              ],
+              "measured_fisher": 0.6617392651,
+              "q": 0.6640760899
+            }
+          }
+        }
+      ],
+      "action_change": 0.0981843791,
+      "log_change": 0.5019949675,
+      "clock_secant": 5.1127783457,
+      "thermal_secant": 5.119735492,
+      "comparisons": {
+        "1": {
+          "length_contrast": 0.0890706742,
+          "length_secant": 0.9071776485,
+          "predicted_contrast": 0.0885154489,
+          "admission_contrast": 0.0884719918
+        },
+        "4": {
+          "length_contrast": 0.3392742476,
+          "length_secant": 3.4554809092,
+          "predicted_contrast": 0.3404738983,
+          "admission_contrast": 0.3410510137
+        }
+      }
+    },
+    {
+      "program": "plus",
+      "side": 1,
+      "local_phase": 1.5717836033,
+      "gate": 0.7071625242,
+      "readings": [
+        {
+          "change": -0.0625,
+          "active_even_absent": [
+            14686888,
+            18874058,
+            33547918
+          ],
+          "bank_action": 0.3439874909,
+          "presence": 0.5000970662,
+          "floating_prediction": 0.4705882353,
+          "susceptibility": 5.1692347954,
+          "bracket": [
+            5.0448198763,
+            5.2995366719
+          ],
+          "floating_susceptibility": 3.721549932,
+          "odd_first_hit": {
+            "ticks": 12747651,
+            "misses": 29962612,
+            "max_shots": 70
+          },
+          "even_first_hit": {
+            "ticks": 10641878,
+            "misses": 21443267,
+            "max_shots": 48
+          },
+          "log_contrast": -0.2510277033,
+          "gates": {
+            "1": {
+              "opened": 3671037,
+              "closed": 4717571,
+              "offers": 16773125,
+              "absences": 8384517,
+              "longest": 22,
+              "mean_offers": 1.9995123148,
+              "theory": 0.4375,
+              "mean_theory": 2.0,
+              "admit": 3825326,
+              "joint_counts": [
+                [
+                  1434014,
+                  2391312,
+                  4563282
+                ],
+                [
+                  2390887,
+                  1434439,
+                  4563282
+                ]
+              ],
+              "measured_fisher": 0.4565309612,
+              "q": 0.4560143948
+            },
+            "4": {
+              "opened": 2245079,
+              "closed": 6143529,
+              "offers": 249105328,
+              "absences": 124556094,
+              "longest": 388,
+              "mean_offers": 29.6956691742,
+              "theory": 0.2679089489,
+              "mean_theory": 29.7076545414,
+              "admit": 2814928,
+              "joint_counts": [
+                [
+                  1056129,
+                  1758799,
+                  5573680
+                ],
+                [
+                  1758946,
+                  1055982,
+                  5573680
+                ]
+              ],
+              "measured_fisher": 0.3346935232,
+              "q": 0.335565567
+            }
+          }
+        },
+        {
+          "change": 0.0,
+          "active_even_absent": [
+            16780062,
+            16773325,
+            33555477
+          ],
+          "bank_action": 0.3930125581,
+          "presence": 0.4999844283,
+          "floating_prediction": 0.5,
+          "susceptibility": 5.0899178874,
+          "bracket": [
+            4.9676565151,
+            5.2179623244
+          ],
+          "floating_susceptibility": 3.3927891189,
+          "odd_first_hit": {
+            "ticks": 11626131,
+            "misses": 25167298,
+            "max_shots": 53
+          },
+          "even_first_hit": {
+            "ticks": 11633643,
+            "misses": 25176770,
+            "max_shots": 57
+          },
+          "log_contrast": 0.0008955002,
+          "gates": {
+            "1": {
+              "opened": 4191653,
+              "closed": 4196955,
+              "offers": 16785311,
+              "absences": 8396703,
+              "longest": 21,
+              "mean_offers": 2.0009649992,
+              "theory": 0.5,
+              "mean_theory": 2.0,
+              "admit": 4191578,
+              "joint_counts": [
+                [
+                  1572122,
+                  2619456,
+                  4197030
+                ],
+                [
+                  2621796,
+                  1569782,
+                  4197030
+                ]
+              ],
+              "measured_fisher": 0.5013736961,
+              "q": 0.4996750355
+            },
+            "4": {
+              "opened": 4195380,
+              "closed": 4193228,
+              "offers": 268455779,
+              "absences": 134210233,
+              "longest": 412,
+              "mean_offers": 32.0024226904,
+              "theory": 0.5,
+              "mean_theory": 32.0,
+              "admit": 4194969,
+              "joint_counts": [
+                [
+                  1571795,
+                  2623174,
+                  4193639
+                ],
+                [
+                  2623286,
+                  1571683,
+                  4193639
+                ]
+              ],
+              "measured_fisher": 0.5027041222,
+              "q": 0.5000792742
+            }
+          }
+        },
+        {
+          "change": 0.0625,
+          "active_even_absent": [
+            18873054,
+            14680307,
+            33555503
+          ],
+          "bank_action": 0.4420333627,
+          "presence": 0.4999840409,
+          "floating_prediction": 0.5333333333,
+          "susceptibility": 5.1706583455,
+          "bracket": [
+            5.0462065248,
+            5.3009988884
+          ],
+          "floating_susceptibility": 3.1474240734,
+          "odd_first_hit": {
+            "ticks": 10642950,
+            "misses": 21436365,
+            "max_shots": 53
+          },
+          "even_first_hit": {
+            "ticks": 12753995,
+            "misses": 29967669,
+            "max_shots": 60
+          },
+          "log_contrast": 0.2516561747,
+          "gates": {
+            "1": {
+              "opened": 4719621,
+              "closed": 3668987,
+              "offers": 16775022,
+              "absences": 8386414,
+              "longest": 24,
+              "mean_offers": 1.9997384548,
+              "theory": 0.5625,
+              "mean_theory": 2.0,
+              "admit": 4565231,
+              "joint_counts": [
+                [
+                  1711598,
+                  2853633,
+                  3823377
+                ],
+                [
+                  2854126,
+                  1711105,
+                  3823377
+                ]
+              ],
+              "measured_fisher": 0.5453822937,
+              "q": 0.5442179441
+            },
+            "4": {
+              "opened": 6139941,
+              "closed": 2248667,
+              "offers": 249058940,
+              "absences": 124542380,
+              "longest": 402,
+              "mean_offers": 29.6901392937,
+              "theory": 0.7320910511,
+              "mean_theory": 29.7076545414,
+              "admit": 5569720,
+              "joint_counts": [
+                [
+                  2089729,
+                  3479991,
+                  2818888
+                ],
+                [
+                  3481289,
+                  2088431,
+                  2818888
+                ]
+              ],
+              "measured_fisher": 0.6631329628,
+              "q": 0.6639623642
+            }
+          }
+        }
+      ],
+      "action_change": 0.0980458718,
+      "log_change": 0.5026838779,
+      "clock_secant": 5.1270274666,
+      "thermal_secant": 5.119735492,
+      "comparisons": {
+        "1": {
+          "length_contrast": 0.0889152421,
+          "length_secant": 0.9068738995,
+          "predicted_contrast": 0.0886362841,
+          "admission_contrast": 0.0884127114
+        },
+        "4": {
+          "length_contrast": 0.3418801301,
+          "length_secant": 3.4869405887,
+          "predicted_contrast": 0.3409023214,
+          "admission_contrast": 0.3412040497
+        }
+      }
+    }
+  ]
+}

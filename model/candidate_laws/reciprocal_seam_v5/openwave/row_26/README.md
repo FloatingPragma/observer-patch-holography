@@ -93,6 +93,8 @@ They separate curvature, pressure, support, missing energy and clock errors.
 
 ## 3 · Which premises have records?
 
+**[Angular source check on the same opening](../../research/holography/common/settled/raytensor/COMPLETION.md).** The full accepted two-bank action would require a particular mixed radial response. At sine radius 3/4 the [longitudinal sign experiment](../../research/holography/common/settled/raytensor/RANGE.md) gives −.001985 for the mean statistical slope. The accepted-action completion predicts −.033643 at the stated duration and gravitational coupling. This excludes identifying that detector with the required physical ruler under those assumptions. It measures no exterior acceleration.
+
 The primary contacts and public arm flag are archived. The response laws
 are computed follow-ups using isolated unmarked visits and final positions
 on separate copies. The mixtures, matched triggers, switching, chosen
