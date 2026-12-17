@@ -1,5 +1,10 @@
 # The second visit at 796
 
+**Which entropy?** This test uses a selected field register. The
+[local exchange test](LOCAL_EXCHANGE.md) compares it with the reports
+of two pairs. The [overlap experiment](LENS.md) measures a boundary
+count independently of an interior detector.
+
 The [full comparison](DETECTOR.md) extends this experiment to all
 432 field patterns. The second visit distinguishes all 98 matched
 pairs. [Four other readings](ELIGIBILITY.md) select the entropy slope.

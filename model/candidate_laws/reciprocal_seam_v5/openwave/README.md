@@ -4,6 +4,14 @@
 [Four contrasts on ten shared names](baryons/GUIDE.md) ·
 [All receiver records](world/views.json)
 
+**The physical target is the 3+1D field the observers reconstruct
+holographically from records on the settled sphere.** Follow a detector
+on its observer's own clock. Compare shared events before inferring a
+spacetime. The [LDC Holographic world](https://ldc.floatingpragma.ai/v5/?mode=world)
+and the [reconstruction guide](world/README.md) identify this setting.
+The experiments below distinguish sphere and slice records from fresh
+trials using the same reconstructed locations.
+
 The [seven receivers](../research/holography/receivers/README.md) can
 match the opening reports. They reconstruct each shared origin's arrival
 counts. A later question can distinguish two addresses that look identical
@@ -27,6 +35,9 @@ No row is forecast full credit.
   readable at every free stop in the prepared pair.
   [Tests on trees](row_04/TREES.md) cover 10,014 launches. Access to
   the preparation and detectors limits the [review](row_04/REVIEW.md).
+  [Two local records](row_04/APPOINTMENT.md) now identify a second
+  [complete pair](row_04/COMPONENT.md). A [separate test](row_04/wait.md)
+  detects a change of one matched wait at a strict birth.
 * [13 · Three signals](row_13/README.md). On the fully occupied guide
   all four low motions retain three pair comparisons below the measured
   split threshold. The [mobile trial](baryons/README.md) is a different
@@ -34,11 +45,17 @@ No row is forecast full credit.
 * [14–15 · Charge and energy](row_14/README.md). Each receiver
   identifies the same positive centre and two negative shells of a
   prepared neutral nine. The rim is positive. Two proposed energy
-  comparisons give opposite orders. The physical masses remain open.
+  comparisons give opposite orders. [Rejoining the companion](baryons/REJOIN.md)
+  fails a two-line test. A [reaction](baryons/REACTION.md),
+  [pair detector](baryons/TRANSFER.md) and [reversed encounter](baryons/REVERSE.md)
+  fix interaction readings while allowing different rest assignments.
 * [23 · Source and action](action/README.md). Two local probabilities
   constrain the electric term of the finite release action. The eighth
   reading at observer 0 distinguishes it from two competing prices.
-  A running coupling needs a measured change of probe scale.
+  A [local return calculation](action/return_kernel.md) and
+  [matched stock changes](action/hidden_price.md) separate the initial
+  field from the link price. A running coupling needs a measured change
+  of probe scale.
 * [30 · Dispersion](row_30/README.md). One receiver measures a gap and a
   separate colour comparison fixes speed. Different dates give spatial
   and temporal phases. A wider pitch breaks the small-gradient approximation.
@@ -66,6 +83,12 @@ measurements without refitting.
 | 26 | [Entropy and capacity](../research/holography/entropy/Boundary.lean) have a stationary sum in one experiment. [Independent angles and clocks](../research/holography/entropy/area/README.md) on granted seats stay fixed. | Relate the response to area at equal physical volume and the same measured stress. Infer inverse-square attraction and its unfitted strength. |
 | 27 | [Opposite reply orders](echo/Replies.lean) discriminate two otherwise pooled addresses. A change of electric setting affects the probability while the onset stays fixed. | Predict bending and a clock or light delay in one source-dependent geometry. |
 | 28 | [Receipt clocks](../research/holography/clocks/README.md) constrain a proposed de Sitter reading. | Establish a horizon scale independently and predict a separate cosmological observation with no fitted constant. |
+
+On the [ten-home overlap](world/LENS.md), boundary reports predict
+observer 0's third primary comparison. Its [local entropy](world/LOCAL_EXCHANGE.md)
+and a boundary count have a stationary sum. A [signed detector](world/rim.md)
+predicts a later charge change inside. The count still needs a
+proper-area calibration at fixed proper volume.
 
 On the fifteen-home panel a [second visit](world/STRESS.md) gives
 an independent way to resolve an entropy variation hidden from

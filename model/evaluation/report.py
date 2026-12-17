@@ -140,6 +140,19 @@ def scorecard(results, directory=HERE, *, template=False, scopes=None):
         common = local_link('model/evaluation/SCORECARD.md', directory)
         lines = [f"# {short(result)} scorecard", '',
                  f'[Law overview]({overview}) · [Shared template]({common}) · [Candidate index]({index})', '']
+        if result['candidate'] == 'reciprocal_seam_v5':
+            world = local_link(folder + '/openwave/world/README.md', directory)
+            lines.extend([
+                '**The observers’ holographic world.** The 3+1D field under study is the one observers '
+                'reconstruct from records on the settled sphere. A detector reports what an observer can '
+                'distinguish. Each clock follows that observer’s own records or calibrated modular flow. '
+                'Shared spacetime describes the events and measurements observers can agree on.', '',
+                f'[How the reconstruction works]({world}) · '
+                '[LDC Holographic world](https://ldc.floatingpragma.ai/v5/?mode=world)', '',
+                'The evidence distinguishes archived histories from fresh experiments at reconstructed '
+                'locations. The cell checks below test the underlying rule. Physical claims require a '
+                'prediction for the observers’ readings.', '',
+            ])
         if selected[0] is None:
             lines.extend([measured(result, directory), ''])
         elif selected[0]:

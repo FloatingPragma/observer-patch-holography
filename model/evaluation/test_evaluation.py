@@ -517,6 +517,17 @@ def test_off_axis_clock_receipt_is_attributed_to_the_published_record_dust():
         assert (receipt in evidence) == (candidate == 'interval_echo_published_records')
 
 
+def test_v5_scorecard_identifies_the_observers_world_before_any_grade():
+    directory = ev.INDEX.parent / 'reciprocal_seam_v5'
+    result = ev.evaluate('reciprocal_seam_v5')
+    rendered = ev.report.scorecard([result], directory, scopes=ev.scorecard_scopes([result]))
+    intro = rendered.split('## Common carrier', 1)[0]
+    assert '3+1D field' in intro and 'settled sphere' in intro
+    assert '(openwave/world/README.md)' in intro and '/v5/?mode=world' in intro
+    assert 'archived histories' in intro and 'fresh experiments' in intro
+    assert 'Each clock' in intro and 'Shared spacetime' in intro
+
+
 def test_v4_scorecard_keeps_brief_assessments_and_links_to_detailed_evidence():
     directory = ev.INDEX.parent / 'reciprocal_seam_v4'
     result = ev.evaluate('reciprocal_seam_v4')

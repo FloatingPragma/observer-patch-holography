@@ -1,5 +1,21 @@
 # OpenWave measurements inside the v5 holographic world
 
+**Which world?** The 3+1D field under study is the one observers
+reconstruct holographically from their records on the settled sphere.
+The [Collider's Holographic world](https://ldc.floatingpragma.ai/v5/?mode=world)
+and the [official reconstruction](../../research/holography/README.md)
+use those records. A detector is a question an observer can answer
+from a local reading or a specified comparison. A clock counts that
+observer's written records or a calibrated modular interval. Spacetime
+describes how observers match the events they share.
+
+Name the receiver, event, reading and control. Distinguish recorded
+sphere or slice histories from prepared follow-ups at reconstructed
+locations. State when a follow-up supplies a detector, a new start or
+an isolated route. Only the observations and implications established
+on that preparation enter the physical assessment. A displayed
+coordinate alone gives no proper duration, area or curvature.
+
 **2b · Shared records.** Each of seven receivers can use its own
 opening count and three relative coordinates to recover the opening
 counts of the other six at every one of the 41 origins used here.
