@@ -1,0 +1,51 @@
+{
+  "kind": "Exact test of geometry with supplied frame registration",
+  "design": {
+    "0": [
+      "X",
+      "Y",
+      "Z",
+      "XY",
+      "XZ",
+      "YZ"
+    ],
+    "1": [
+      "X",
+      "Y",
+      "Z",
+      "XY",
+      "XZ",
+      "YZ"
+    ],
+    "4": [
+      "Y",
+      "X",
+      "Z",
+      "XZ",
+      "YZ"
+    ],
+    "8": [
+      "XZ",
+      "X",
+      "Y",
+      "XY"
+    ],
+    "9": [
+      "YZ",
+      "X",
+      "Y"
+    ]
+  },
+  "samples": 24,
+  "anisotropy_rank_including_cyclic": [
+    6,
+    11,
+    15,
+    18,
+    20
+  ],
+  "cyclic_and_20_determinant": "-8658059625/144627327488",
+  "cyclic_reference_and_differences_determinant": "-8658059625/144627327488",
+  "calibrated_row_bound": "9532513/281520",
+  "residual_row_bound": "71111467/1876800"
+}

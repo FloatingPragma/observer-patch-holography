@@ -22,28 +22,38 @@ award marks under the [published tests](https://github.com/openwave-labs/openwav
 
 All 31 rows have assessments. [Particles and families](review/PARTICLES.md)
 and [fields and bound systems](review/FIELDS.md) cover the other 21.
-OW-04 is Demonstrated on the 352 closed pairs. Five rows are locally
+OW-04 is Demonstrated on 352 closed pairs and independently on
+[twelve closed paths](row_04/LOCAL_REVIEW.md). Five rows are locally
 Partial. The declared charge inputs keep 09 and 12 at 🚧. The
 [four scoped packets](../../../../openwave/README.md) remain on hold.
 The forecasts are ✅ for 04 on its stated scope and ⚠️ for 13, 14 and 30.
 
 ## What the same observers can distinguish
 
-* **04, 13–15.** [Visit 103](row_04/PAIR_INTERRUPTIONS.md) tests copied
-  records on closed pairs. On a separate ten-home release the middle
+* **04, 13–15.** On twelve paths [one late reader](row_04/LOCAL_MEMORY.md)
+  predicts later charge profiles. [Visit 103](row_04/PAIR_INTERRUPTIONS.md)
+  tests copied records on closed pairs. On a separate ten-home release the middle
   positives [meet after arbitrary delays](row_13/RANK_MEETING.md)
+  and [three groups](row_13/THREE_GROUPS.md) can return
   with positive probability. [Two holders](row_13/GAP_ESCAPE.md)
-  exclude certain escape into one grouping. Binding and a common
+  exclude certain escape into one grouping. [Opposed transfers](row_14/BALANCED_VISIT.md)
+  cancel the mean cost of opening a link and still change the later
+  energy reading. Binding and a common
   [clock for the costs](row_14/LINE_CLOCKS.md) remain open.
+  [Two local readings](row_14/BLIND_LINES.md) forecast the centre
+  and rim charges on four prepared lines.
 * **23.** [Moving charges](action/site_free.md) reveal an interaction.
   [Observer 0](action/dc_modes.md) sees different gains for two
-  patterns even with one constant electric coefficient.
+  patterns even with one constant electric coefficient. [Two end counters](action/paired_kernel.md)
+  see the extra response change sign after subtracting single transfers.
 * **19, 26–28.** [One receiver](row_26/ONE_HOME.md) can match repeated
-  launches to local appointments. [Active turns](row_27/visit_phase.md)
+  launches to local appointments. [Two ends](row_27/end_range.md)
+  align the same pulse by visit counts. [Active turns](row_27/visit_phase.md)
   leave idle duration open. A [three-observer test](row_26/OPTICAL_RAY.md)
   would separate a compact contribution from uniform curvature on an
   outward light ray. The [probe signs](row_26/RAY_TRANSPORT.md) fail
-  the proposed direction test.
+  the proposed direction test. [Opposite pulses](row_27/opposite_light.md)
+  test a common prediction for delay and bending at the calibrated centre.
 
 ## Four comparisons inside Holographic World
 

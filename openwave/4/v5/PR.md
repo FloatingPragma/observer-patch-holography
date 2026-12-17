@@ -18,6 +18,15 @@ The two orders close under exchange, including the change of link when the charg
 
 The first two rates predict visits 103 and 257 on all 352 pairs. **704 of 704** agree within the propagated sampling allowance. At visit 257 copying defeats all 352 forecasts. The starts are archived observations. Later counts are earlier simulations of fresh continuations on these starts. The reuse is retrospective and checks a calculation on this law. [Data and checks](DATA.md) · [Run the bounded check](CHECKS.md)
 
+## Separate comparison on longer paths
+
+The [twelve-path supplement](PATHS.md) tests the same persistence
+question with every eligible contact active in each component.
+All 38 holders can distinguish an ignored first record at any age.
+Each also predicts eight further profiles using its own early counts.
+The selection, independent review and bounds are separate. The
+[proposed cell](CELL.md) and its validation totals concern the pairs.
+
 ## Scope and selection
 
 The [earlier spectroscopy](https://github.com/FloatingPragma/observer-patch-holography/blob/0499dbd8718a269f3dd5be2ab4c5ea8c370d62e6/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_SITES.md) required a single link to resolve its frequency. We reuse every pair it selected. The screen uses no later counts. Of 1,302,367 directed starts, 1,302,001 admit another exit, one lacks a witness and 13 of the remaining 365 repeat a pair. The excluded starts say nothing about a survival fraction. No conclusion here requires autonomous ignition, three controllable launch directions, a binding energy or survival with a mobile exterior.

@@ -1,5 +1,7 @@
 # One scalar, a vacuum reference and three matched tilts
 
+**New tests.** A [contact phase](../modtime/README.md) and pilot signs give a candidate scalar ratio. The [retained charge](../coupled/README.md) responds to the preparation, but rejects a prediction from total action alone. A [centred geometry](../centred/README.md) realizes the same local tensor for a sharp ray and requires a separate [test away from the centre](../coincidence/OVERLAP.md).
+
 **Result.** The [signed tensor](../REGION.md) has a local, covariant linearized realization with one real scalar, positive kinetic energy and an everywhere positive potential. **The reference is unstable.** In this class the entire tensor forces the dimensionless Klein–Gordon coefficient $m^2 a^2=-18$. The effective stress comes from the coupling of the field to rulers. Its first variation can have either sign even though the canonical energy density is positive.
 
 The [count comparison](result.json) needs only four settings at three matched pilot positions. Under the stated calibration and rest profile it gives $[-19.372,-16.590]$. Without the rest hypothesis every coefficient can match these same readings. No oscillation, instability or curvature has been observed directly.

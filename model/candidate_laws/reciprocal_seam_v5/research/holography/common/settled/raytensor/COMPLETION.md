@@ -1,5 +1,7 @@
 # One angular field admits different gravitational responses
 
+[The new comparison](coincidence/README.md) obtains the required multiplier by changing the measured angular and radial response together. A [central reference](centred/README.md) removes the registration offset and gives a common metric at finite drive. [The overlap proof](coincidence/OVERLAP.md) and [two-launch curvature contrast](radar/COMMUTATOR.md) delimit the result beyond that event.
+
 **Main result.** There is an explicit four-dimensional metric perturbation for which the entropy of one receiving journal, the full two-bank action of its accepted marks and the **linearized** Einstein equation agree, without fitting $G_N$. It requires a specific radial and mixed response. A second perturbation gives the same angular records with zero change in the Einstein tensor including the cosmological term. A third agrees with the [longitudinal statistical ruler](RANGE.md). That ruler fails the two-bank source prediction at the proposed coupling and duration. This identifies a concrete missing physical comparison.
 
 [One-exposure measurements](LOCAL.md) · [Entropy and the factor of $3\pi$](SCREEN.md) · [Shared order](CHART.md) · [Unit and tensor proof](Completion.lean) · [Full tensor check](cross.py) · [Radial alternatives](RADIAL.md) · [Three surveys](PLANES.md)

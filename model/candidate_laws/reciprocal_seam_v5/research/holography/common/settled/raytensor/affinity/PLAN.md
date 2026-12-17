@@ -1,0 +1,5 @@
+# An independent check using the whole distribution
+
+**2a.** On the [centred fork 204 survey](../coincidence/CENTRE.md) use the sharp XY tilt (index 7) at the oblique pilot $(7,7,-7)/16$. Its two positive components align with the source and both boosts. Freeze the gain, reference tape and shutter. Before taking new counts use seed 202612171601, $2^{60}$ grouped completed settings per histogram, and both intervention signs. Keep separate ternary counts for each of the six probes $Z/2\pm i/4$, $i=X,Y,Z$, in its own analyzer. Count blanks. Ask whether these predict the same change as the independently recorded clock. Test a one-label gate, a single mark in place of a pair and dropping blanks. Retain retries. Prove the minimum cost for a lossless binary report from paired H labels under opposite interventions.
+
+**2b.** Compare the normalized product of the two transverse lengths and that of all three to independent two- and three-mark trials respectively. Keep the gate fixed over probe displacements. This tests a statistical metric and leaves transfer to a source-blind travel comparison open.

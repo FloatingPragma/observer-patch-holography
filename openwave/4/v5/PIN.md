@@ -10,4 +10,9 @@ at `09f062f7`. No change requested. This candidate is Reciprocal Seam v5.
 
 The original campaign supplies the registration. The bank supplies
 simulated continuations. [Scope and timing](PREREG.json) · [Controls](CHECKS.md).
+The [longer-path supplement](PATHS.md) uses the same campaign.
+Its [registration](https://github.com/FloatingPragma/observer-patch-holography/blob/da84257bff599983832f2a54d60f53f31c2752aa/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/field_sites.json),
+[simulated follow-ups](https://github.com/FloatingPragma/observer-patch-holography/blob/da84257bff599983832f2a54d60f53f31c2752aa/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/local_memory.json)
+and [independent review](https://github.com/FloatingPragma/observer-patch-holography/blob/da84257bff599983832f2a54d60f53f31c2752aa/model/candidate_laws/reciprocal_seam_v5/openwave/row_04/LOCAL_REVIEW.md)
+are pinned separately. Both data files are copied byte for byte.
 Revalidate paths and inputs against an outgoing diff before any filing.

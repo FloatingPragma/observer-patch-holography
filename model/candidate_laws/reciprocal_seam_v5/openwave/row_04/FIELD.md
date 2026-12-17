@@ -6,7 +6,12 @@
 [Copy the position after every turn](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=third-observer&launch=copied) ·
 [Original review](REVIEW.md)
 
-**OW-04 longer paths · Local Partial · Expected ⚠️ · HOLD.** A localized difference
+**Original third-observer study · Local Partial · Expected ⚠️ · HOLD.**
+The [later single-holder test](LOCAL_MEMORY.md) and its
+[independent review](LOCAL_REVIEW.md) extend the evidence to any late
+start on these twelve closed releases.
+
+A localized difference
 in charge persists in the reconstructed field under the specified
 release. Two detectors can predict the later signal at a third.
 The same finite model distinguishes free evolution from a succession

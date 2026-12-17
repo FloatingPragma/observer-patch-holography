@@ -1,13 +1,25 @@
 # Which signal persists after release?
 
-**OW-04 · Demonstrated on 352 closed charge pairs · Expected ✅ on
-that scope · HOLD.** [Two-visit test and proof](PAIR_WINDOW.md) ·
+**OW-04 · Demonstrated on 352 closed pairs and separately on twelve
+closed paths · Expected ✅ on those releases · HOLD.**
+
+[Two-visit test and proof](PAIR_WINDOW.md) ·
 [Independent review](PAIR_REVIEW.md) ·
 [Play the charge experiment](https://ldc.floatingpragma.ai/v5/?mode=world&view=replays&study=paired-charge)
 
 The first detector can still distinguish free evolution from a single
 unread copy after any wait. The later reports come from simulated
 continuations. Release begins on archived terminal readings.
+
+[On the longer paths](LOCAL_MEMORY.md) each of 38 holders can join
+arbitrarily late. Eight local frequencies on a triple or 25 on five
+homes separate coherent motion from a single ignored record.
+[Independent review](LOCAL_REVIEW.md) covers these sharp releases
+with every eligible contact active and a fixed exterior.
+[Blind preparations](BLIND_MEMORY.md) use additional local questions
+to forecast other homes without the initial position.
+[Reversing the contact order](BLIND_REVIEW.md) can preserve a central
+record and exchange the forecasts at the two ends.
 
 [Hidden copies at visit 103](PAIR_INTERRUPTIONS.md) ·
 [Compare both local clocks](PAIR_AGE.md) ·

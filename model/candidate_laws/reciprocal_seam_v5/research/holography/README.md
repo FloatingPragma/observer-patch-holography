@@ -1,10 +1,16 @@
 # How much of an inside-out view follows from the surface?
 
+**What closes at one event.** A [clock that redraws a word at each tick](common/settled/raytensor/coincidence/README.md) generates the background volume and the entropy sampling measure in a controlled limit. A [fresh central comparison](common/settled/raytensor/coincidence/CENTRE.md) gives exact signed small-ball balance and the full local Einstein tensor for one sharp signal **in the calibrated reconstruction**. [Two tilted cuts](common/settled/raytensor/coincidence/OVERLAP.md) expose a failure of the same conformal rule in a region. [Five independent clocks](common/settled/raytensor/radar/ISOTROPY.md) could test de Sitter curvature with 24 directional readings. Free echo identification, common proper units and a source law across the region are open.
+
 [Law](../../SPEC.md) · [Scorecard](../../SCORECARD.md) · [Seven runs](../../cloud/RESULTS.md) · [First histories](receivers/PREFIX.md) · [Surface reconstruction](receivers/SURFACE.md) · [Later reports](receivers/LOADS.md) · [Observer coordinates](receivers/README.md) · [Gravity experiment](entropy/README.md) · [Depth from surface records](surface/README.md)
 
 **What the observers recover.** Surface comparisons tell observer 0 which home first reached it, at which local version and through which of its three slots. Seven observers can compare the same origins. On their Level 202 overlap a single formula lets each retain one local count and three relative coordinates and reconstruct all seven counts. There is an exact change of observer. A different placement gives the same reports and very different distances. This difference is measurable in principle, and it is the present limit on the physical interpretation.
 
 The evidence is one recorded primary pass of the reciprocal seam law, job `20261216-v5-r13952-02`. The [campaign](../../cloud/receipts/campaign.json) has SHA-256 `444802462d61062fa3ce4969997db5b008208a4d37e0c8d08a8825509cea250b`. The [Level 202 manifest](../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Each smaller experiment names its own manifest and distinguishes archived observations from further preparations. The primary pass can leave strict comparisons outstanding.
+
+## A field measurement on a reconstructed chart
+
+One home can compare [two recorded programmes](common/settled/raytensor/returnpair/README.md) without knowing their angles. The joint returns and a local record clock give a three-space, one-time de Sitter representation. The [cost of waiting for a net return](common/settled/raytensor/returnpair/SCALAR.md) reproduces the separated conformal scalar kernel on its spacelike domain. A [two-dimensional section and signed depth labels](common/settled/raytensor/returnpair/DEPTH.md) predict eight off-section readings. The test identifies a pair statistic. It leaves independent local field measurements, their ordering and the correspondence to the OPH face patch open.
 
 ## Entropy and the measured volume response
 

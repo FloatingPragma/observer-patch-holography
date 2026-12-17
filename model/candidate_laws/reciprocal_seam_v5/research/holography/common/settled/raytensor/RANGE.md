@@ -1,5 +1,7 @@
 # What the longitudinal signs select
 
+[The confirmation experiment](affinity/README.md) tests a different aperture. Its three independent sign comparisons agree with powers of a renewal mark. The [central curvature result](coincidence/CENTRE.md) retains a separate comparison with unconstrained physical ranges.
+
 **2a · The longitudinal statistical ruler selects the conformal response.** H's mean log-length slope over six directions at $R=3/4$ was **−.001985**, with simultaneous count interval $[-.002916,-.001053]$. The sign and blank counts use the [measured renewal ratio](transverse.json). At the same source exposure, changing the sign calibration while leaving every blank count untouched moves the response to −.012027.
 
 **2b · This particular reader fails the accepted-action prediction of −.033643.** Taking its sign calibration as a physical length law, together with the specified duration, source ledger and gravitational coupling, is inconsistent with the [accepted-action completion](COMPLETION.md). A physical observer's independent light ranges and material lengths may respond differently. This is a test of one comparison rule.

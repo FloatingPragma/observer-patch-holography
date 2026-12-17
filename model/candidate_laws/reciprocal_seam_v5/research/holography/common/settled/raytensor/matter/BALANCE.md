@@ -1,5 +1,7 @@
 # A local Einstein equation from paired entropy, and its exact price
 
+[The fresh central reference](../coincidence/CENTRE.md) gives another exact realization of the paired small-ball equality for sharp signals. Its geometry uses independently compared score differences. This does not identify the full scalar evolution below with that geometry away from the common event.
+
 **Result.** There is a compact nonlinear Einstein–scalar model in which, at one common event, the entropy of the v5 action reader fixes the small-ball area response and the clock response **at finite source amplitude**. Two local calibrations select that model inside a specified two-parameter family. Two other models agree at first order and differ at finite drive. This is a conditional construction. The sign of an entropy change alone does not fix the calibration.
 
 The statement is local in the radius of the measured ball. It concerns the coefficient of its leading deficit. It is exact in the source amplitude on the specified interval. It does not assert equality on finite balls away from the centre or stationarity in every state.
