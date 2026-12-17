@@ -4,7 +4,7 @@
 
 The [research rule](../AGENTS.md#closing-a-physical-premise) applies to every candidate. Establish a finite theorem's premises from the specified observers' records on the same construction, then use the theorem to infer the physical readouts within its error bound. The [published simulations](https://floatingpragma.ai/experiments/lss202-data.html) identify the law and the records available to the observers in each run.
 
-The [Large Defect Collider](https://ldc.floatingpragma.ai/) is the main simulator. Run and replay experiments there, in its player or with its headless readers. Earlier simulators are deprecated, and the archived simulation data remain available for download. [Collider source and run guide](https://github.com/muellerberndt/large-defect-collider)
+The [Large Defect Collider](https://ldc.floatingpragma.ai/) is the main simulator. Run and replay experiments there, in its player or with its headless readers. Other simulators are deprecated, and the archived simulation data are available for download. [Collider source and run guide](https://github.com/muellerberndt/large-defect-collider)
 
 The theory says the Universe is a very large network of very simple observers. Each one holds a few records and
 compares them with its neighbours, and whenever two neighbours disagree they repair the difference between the two
@@ -13,8 +13,8 @@ that history contains the observers who work out how the network is built.
 
 This folder holds that network as a program. Its hardware is fixed: the spherical echosahedral federation. Its
 software is a repair law, the simple local rule by which neighbouring observers settle their disagreements. The
-reference law is the reciprocal seam law. Earlier versions of it, Interval Echo, Mamenas–Visser, frame transport,
-contrast memory and the scalar channel are comparison laws with their own folders. The shared template covers
+reference law is the reciprocal seam law. Its historic v3 and v4 versions and the comparison laws Interval Echo,
+Mamenas–Visser, frame transport, contrast memory and the scalar channel have their own folders. The shared template covers
 the axioms and finite theorem premises on one process, the patch-clock and field experiments, the 31 OpenWave
 phenomena and the Standard Model particle inventory. Each law's scorecard records its assessment on those
 criteria. [Scorecard template](evaluation/SCORECARD.md) · [Candidate scorecards](candidate_laws/CANDIDATE.md)
@@ -88,6 +88,7 @@ python -m pytest -q model                      # every test
 | Twelve currents | The twelve port currents close on su(3) ⊕ su(2) ⊕ u(1), and on one unit they generate (SU(3) × SU(2) × U(1))/Z₆. Reversing one port pulse changes the archived clicks in twelve independent directions. | [Foundations](candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents) |
 | Paired charges | On 352 complete pairs of unlike charges, one observer's charge reading tells a free exchange from a once-copied order at arbitrarily late visits. | [Paired charges](candidate_laws/reciprocal_seam_v5/openwave/row_04/PAIR_WINDOW.md) |
 | Finite first law | On one fork the entropy of a neutral arrival and the count of exterior completions balance exactly to first order, and the record ceiling holds. | [First law](candidate_laws/reciprocal_seam_v5/research/holography/common/settled/firstlaw/README.md) |
+| Area at fixed volume | In prepared continuations of the same fork the reconstructed ball loses boundary area at equal volume as weight shifts between two arms, and a receiver's entropy plus a calibrated area term has zero first variation. The finite Einstein tower turns such balances, read in ten frames, into Einstein's equation. | [Stationarity and contraction](candidate_laws/reciprocal_seam_v5/research/holography/common/settled/sky/STATIONARITY.md) |
 
 The last column links the evidence for each row. Each result is a statement about one construction, with everything its makers supplied listed beside it. Each comparison law has its own premise evaluation in its folder.
 

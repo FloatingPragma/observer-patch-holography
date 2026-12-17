@@ -1,4 +1,4 @@
-# Reciprocal Seam v5
+# Reciprocal Seam
 
 [Overview](README.md) · [Registration](candidate.py) · [Joint comparison](dynamics.py) · [Sharp reader](sharp.py) · [Receipts](readings.json)
 
@@ -32,7 +32,7 @@ Each input has a unit-norm column. Different load pairs have orthogonal public r
 
 ## Electric work
 
-The signed change of the electric term on a link is (E′²−E²)/18 in the [release convention](../reciprocal_seam_v4/dynamics.py). On a tie write j = q(b)−q(a). The mean change is j(2E+j)/36. At zero field 16 of the 20 ties have positive mean cost, with maximum 4/9. At a colour beside a vacancy, refusing any positive payment at zero field would veto the exchange and destroy the fair outcome. V5 allows payment on every admitted branch. An external supply sufficient to permit the write, without adding a which-label record, is a design assumption. The electric price does not give a complete work account or identify gravitational stress.
+The signed change of the electric term on a link is (E′²−E²)/18 in the [release convention](../reciprocal_seam_v4/dynamics.py). On a tie write j = q(b)−q(a). The mean change is j(2E+j)/36. At zero field 16 of the 20 ties have positive mean cost, with maximum 4/9. At a colour beside a vacancy, refusing any positive payment at zero field would veto the exchange and destroy the fair outcome. The law allows payment on every admitted branch. An external supply sufficient to permit the write, without adding a which-label record, is a design assumption. The electric price does not give a complete work account or identify gravitational stress.
 
 Primary sharp-cohort currents are measured changes from a zero link reference. The outward sum minus the local charge is invariant at each end. An absolute enclosed-charge reading also requires an initially balanced field or a measured subtraction. A return trial uses a fresh matched copy. The complete exchange to the receiver writes the charge difference on the route and the inverse exchange restores the field in the unpulsed electric control.
 

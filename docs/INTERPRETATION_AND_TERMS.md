@@ -85,7 +85,7 @@ and every further theorem premise must be counted.
 
 Physical spatial position, metric geometry, durations, fields and matter are
 intended to be readouts of a common realization. This is the programme's
-emergent-physics thesis. It does not mean every current construction derives
+emergent-physics thesis. It does not mean every construction derives
 those objects from the proposed primitives. A supplied graph, Euclidean field
 domain, Lorentz chart, matter representation, action, layer time or control
 clock is an explicit premise of that construction. A successful calculation

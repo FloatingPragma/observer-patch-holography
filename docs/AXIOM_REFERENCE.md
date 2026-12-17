@@ -513,7 +513,7 @@ The parameter here counts native attempts, not calibrated observer duration.
 
 The [repair-response Gram theorem](../Lean/Screen/PortGramRepairBand.lean) and
 [source-load quotient](../Lean/Screen/RepairWordCarrierReadout.lean) give a
-conditional local spatial construction. With the complete equally weighted
+conditional rank-three construction on one cell. With the complete equally weighted
 probe census, the normalized asymptotic response selects a rank-three Gram
 form. The signed antipodal load module and its conservative seam-current
 sublattice have the same abstract Euclidean completion in that limiting
@@ -522,15 +522,15 @@ transports this construction under the carrier symmetries. Interpreting that
 completion as observer position requires the declared readback and
 operational-distinguishability map; global gluing, physical scale and duration
 do not follow from the finite Gram alone. The nonlinear repair law also needs
-working state and event history beyond the signed quotient.
+working state and event history beyond the signed quotient. On the reciprocal
+seam law the [three slow directions](../model/candidate_laws/reciprocal_seam_v5/SPEC.md#cell)
+follow for a separate comparison at supplied independent unit rates, and one
+ordered cell sweep leaks from that band. The three relative coordinates that
+observers recover on the Level 202 overlap come from their own journal
+comparisons ([holographic reconstruction](../model/candidate_laws/reciprocal_seam_v5/research/holography/README.md)).
 
 The [empirical status](EMPIRICAL_STATUS.md) separates these finite results
-from physical identification. Common-record feedback and work-only detectors
-cannot distinguish native C/E even with initial reference correlations.
-Local history repair reproduces the supplied oscillator apparatus's complete
-endpoint laws, but it does not select the apparatus or implement the full
-consensus contract with native seam events. These results add no axiom and
-supply no empirical winner among the native repair rules.
+from physical identification. They add no axiom and select no repair law.
 
 ## Glossary
 
@@ -587,7 +587,10 @@ premises listed for each result.
 
 The screen-grain proposal
 \(P=\varphi+\sqrt{\pi}/A_T(P)\) has an interval-certified fixed
-point; its laboratory attachment awaits the same-scheme hadronic transport.
+point; its laboratory attachment is open. The
+[fine-structure paper](../extra/fine_structure_constant_derivation.pdf) names
+the remaining link: a reading, on the records of the reciprocal seam law, of
+the zero-momentum response of its seam current with the charge normalization.
 Our Universe runs on the level-202 sphere of A1, and its cell count is
 exact. The vacuum predictions require a physical cell area and the
 identification of the whole screen with one de Sitter horizon.
@@ -611,4 +614,4 @@ identification of the whole screen with one de Sitter horizon.
 
 ## Executable domain of the axioms
 
-A1 asks for central projections in the specified public algebra. Occupation projectors distinguish ports in the one-load address algebra. The full tensor matrix algebra has scalar centre. The selected current service has dimension twelve. Plain accessible controls exhibit seventeen visible directions, excluding exhaustion on that larger menu. The Lean basis records propositions and supplied witnesses for A1–A3. Those types alone select no repair law. Relative-entropy minimization requires an explicit feasible family and reference on the same process.
+A1 asks for central projections in the specified public algebra. Occupation projectors distinguish ports in the one-load address algebra. The full tensor matrix algebra has scalar centre. On the reciprocal seam law the booked port service acts on one load with twelve independent current directions spanning su(3) ⊕ su(2) ⊕ u(1). Port services built from the load of a port, the exchange of a seam and the twist of a port generate seventeen directions, so completeness of the physical control menu beyond the booked service is a separate premise. The Lean basis records propositions and supplied witnesses for A1–A3. Those types alone select no repair law. Relative-entropy minimization requires an explicit feasible family and reference on the same process.

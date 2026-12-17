@@ -121,8 +121,8 @@ dans notre propre avenir. La [base](docs/BASIS.md) énonce l’hypothèse en ent
   observateur compte ses propres registres, et aucune horloge n’appartient à
   l’univers tout entier : le premier registre domestique de l’observateur 0 est
   le temps zéro pour l’observateur 0 seul. Les journaux fixent un seul ordre
-  partagé des événements. Les réponses directes retenues, l’ordre de 86 527
-  événements de sept observateurs se retrouve en entier. Il s’accorde aussi bien
+  partagé des événements. Même quand les réponses directes sont masquées,
+  l’ordre de 86 527 événements de sept observateurs se retrouve en entier. Il s’accorde aussi bien
   avec une carte statique qu’avec une carte de de Sitter en expansion, et dans
   la classe de cartes énoncée il demande trois dimensions d’espace. Les comptes
   propres des journaux croissent comme une surface, comme le veut un stockage
@@ -143,7 +143,8 @@ dans notre propre avenir. La [base](docs/BASIS.md) énonce l’hypothèse en ent
   la charge que tient un observateur et le flux sur ses coutures. Sous une
   échelle de charge fournie, les observateurs retrouvent les classes de charge
   −1, 0 et +⅓ d’après la réponse du champ reconstruit à un changement
-  d’occupation.
+  d’occupation. Le lien restant est la mesure de boucles et de flux qui
+  sélectionne la forme globale du groupe.
   [Douze courants](model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents) (en anglais) ·
   [Tableau du Modèle standard](https://ldc.floatingpragma.ai/v5/standard-model.html) (en anglais)
 - **Des charges qui restent appariées.** Sur chacune des 352 paires complètes
@@ -176,9 +177,10 @@ dans notre propre avenir. La [base](docs/BASIS.md) énonce l’hypothèse en ent
 
 Le modèle exécutable fait tourner la
 [loi de la couture réciproque](model/candidate_laws/reciprocal_seam_v5/README.md),
-la loi de référence des articles et des sites du projet. Des versions
-antérieures de la loi de la couture réciproque, Interval Echo, Mamenas–Visser et
-le transport de repères restent dans le dépôt comme lois de comparaison.
+la loi de référence des articles et des sites du projet. Les versions
+historiques v3 et v4 de la loi de la couture réciproque restent dans le dépôt
+à côté des lois de comparaison Interval Echo, Mamenas–Visser et transport de
+repères.
 
 La recherche poursuit trois objectifs.
 
@@ -246,12 +248,14 @@ l’[échelle des prédictions gelées](docs/FROZEN_PREDICTION_LADDER.md).
 - **[Observers Who Read Their Universe into Existence](flagship/from_observer_consensus_to_standard_physics.pdf)**
   est l’article principal. Citez sa version publiée, la
   [fiche PhilPapers](https://philpapers.org/rec/MUEFOC).
-- **[An Executable Observer](paper/executable_observer_construction.pdf)**
+- **[An Executable Observer for Observer Patch Holography](paper/executable_observer_construction.pdf)**
   énonce la loi de la couture réciproque et rapporte ce que mesurent ses
   observateurs.
+- **[Observers Are All You Need](paper/observers_are_all_you_need.pdf)**
+  expose l’argument entier dans les termes des observateurs.
 - **La bibliothèque de théorèmes** contient les preuves longues :
   [consensus](paper/reality_as_consensus_protocol.pdf),
-  [observateurs et registres](paper/observers_are_all_you_need.pdf),
+  [le support](paper/screen_microphysics_and_observer_synchronization.pdf),
   [espace-temps et dynamique d’Einstein](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf),
   [structure de jauge](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)
   et [particules](paper/deriving_the_particle_zoo_from_observer_consistency.pdf).

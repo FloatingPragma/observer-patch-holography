@@ -33,13 +33,13 @@ In the Level 202 slice, call the central receiver **observer 0**. Its first home
 
 ## Reciprocal Seam data and Collider
 
-Use release `20261216-recorded-seam-v5`, campaign `20261216-v5-r13952-02`, for reciprocal seam readings. Check the run manifest and cite its SHA-256 with the preparation and observer address. Full arrays and journals belong on My Passport. The Large Defect Collider is the main simulator. Run new experiments there and save their replays. Earlier simulators are deprecated. [Replay and measurement guide](model/candidate_laws/reciprocal_seam_v5/cloud/README.md) · [Collider](https://github.com/muellerberndt/large-defect-collider)
+Use release `20261216-recorded-seam-v5`, campaign `20261216-v5-r13952-02`, for reciprocal seam readings. Check the run manifest and cite its SHA-256 with the preparation and observer address. Full arrays and journals belong on My Passport. The Large Defect Collider is the main simulator. Run new experiments there and save their replays. Other simulators are deprecated. [Replay and measurement guide](model/candidate_laws/reciprocal_seam_v5/cloud/README.md) · [Collider](https://github.com/muellerberndt/large-defect-collider)
 
 Double-check an exclusion with an independent derivation, implementation or detector control. State precisely which preparation, symmetry sector, observable and calibration it excludes. Keep hypotheses tied when the observer records cannot distinguish them.
 
 ## Closing a physical premise
 
-In a gravity comparison, freeze the reconstruction rule on ordinary records. Measure which shared report another observer can recover, how its signed modular contribution changes, and the independent proper geometry to which the theorem applies. Distinguish information retained within an overlap from the number of settled boundaries through a surveyed region. [A measured recovery source and its finite curvature bound](model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/GRAVITY_CHAIN.md)
+In a gravity comparison, freeze the reconstruction rule on ordinary records. Measure which shared report another observer can recover, how its signed modular contribution changes, and the independent proper geometry to which the theorem applies. Distinguish information retained within an overlap from the number of settled boundaries through a surveyed region. [A recovered entropy and the short proof to Einstein](model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/relay/CAPACITY.md)
 
 Ports, seams and cells are computing hardware. Observers reconstruct distance, time, fields and particles from their shared records. Compare those records with laboratory or astronomical observations through calibrated readers. An internal amplitude, coordinate, scheduler tick or cell count enters a physical inference through its demonstrated relation to what observers can read.
 
@@ -113,12 +113,12 @@ orthogonal classical record, not an arbitrary quantum state.
 
 The executable model in [model/](model/README.md) has a fixed carrier,
 [model/executable_model](model/executable_model/README.md), and candidate laws in
-[model/candidate_laws](model/candidate_laws/CANDIDATE.md). The main candidate is
-[the reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md), specified in its [specification](model/candidate_laws/reciprocal_seam_v5/SPEC.md). Its earlier versions v3 and v4 are historic laws. Interval Echo is an experimental candidate and the OpenWave pin. The contrast-memory seam is the reference candidate and the scalar channel is a separate candidate. The shared [scorecard template](model/evaluation/SCORECARD.md) specifies A1–A3, the finite theorem premises on one process, the observer experiments, the 31 OpenWave phenomena and the Standard Model particle inventory. Every calibration has declared provenance. A candidate gets a folder with a `candidate.py`. Run `python -m model evaluate --write`
+[model/candidate_laws](model/candidate_laws/CANDIDATE.md). The reference law is
+[the reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md), specified in its [specification](model/candidate_laws/reciprocal_seam_v5/SPEC.md). Its v3 and v4 versions are historic laws. Interval Echo is a comparison law and the OpenWave pin. The contrast-memory seam and the scalar channel are comparison laws. The shared [scorecard template](model/evaluation/SCORECARD.md) specifies A1–A3, the finite theorem premises on one process, the observer experiments, the 31 OpenWave phenomena and the Standard Model particle inventory. Every calibration has declared provenance. A candidate gets a folder with a `candidate.py`. Run `python -m model evaluate --write`
 to generate the template, each candidate's scorecard and its evaluation receipt. Use a candidate's law, carrier, emitter and reader for model claims. Independent
 component proofs retain their own hypotheses and require an explicit source map.
 
-Use the [main candidate specification](model/candidate_laws/reciprocal_seam_v5/SPEC.md)
+Use the [reciprocal seam specification](model/candidate_laws/reciprocal_seam_v5/SPEC.md)
 and [executable-model hypothesis](docs/OPH_EXECUTABLE_HYPOTHESIS.md).
 The carrier, code, repair law, scheduler, preparation and observer apparatus
 may be declared design choices. Do not make proof that these choices are
@@ -184,7 +184,7 @@ Progress is tracked in two places, described in
 Read both before choosing research work. The ledger shows which observables
 are Conditional on premises the executable model has not shown. The status page
 lists how many observables each premise supports. The Reciprocal Seam scorecard shows
-which criteria the main candidate leaves partial or open. [Reciprocal Seam scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
+which criteria the reciprocal seam law leaves partial or open. [Reciprocal Seam scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
 
 When a result changes the standing of an observable or a premise, update its
 row in the same change and run `python tools/check_observables.py`. Keep `what`

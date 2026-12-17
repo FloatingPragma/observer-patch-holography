@@ -1,19 +1,20 @@
 # OPH simulation archives
 
 The archives pair observer records with the repair law, preparation,
-schedule and verification for their simulation. Historical models and
-prepared experiments carry their own source and readout.
+schedule and verification for their simulation. The reciprocal seam law is the
+reference law; historic and comparison laws and prepared experiments carry
+their own source and readout.
 
 | Repair law | Sphere and coverage | Observers | Available records | Access |
 | --- | --- | ---: | --- | --- |
 | Reciprocal seam law | Levels 1–4, 8 and 10, whole spheres, and the radius 13,952 cut of Level 202 | 292,008,385 reporting owners on the cut | One recorded primary pass: loads, tie placements, strict repairs, signed electric changes, terminal detector dispositions and seven Level 202 receiver journals | [Campaign](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261216-v5-r13952-02/observations/campaign.json) · [Simulation data](https://floatingpragma.ai/experiments/lss202-data.html?law=v5) · [Details](#the-reciprocal-seam-law) |
 | Reciprocal Seam v3 (historic law), electric seams | Levels 1–4, 8, 10, 13, Level 15 patch, and three Level 202 slices | Every reporting owner at three native cuts | Material, sharp electric transfers, journal histories by coverage and a separately clocked Level 202 face chart | [Ten run manifests](https://dovybzrnzxfo1.cloudfront.net/local-replays/joined-law/20261203-electric-seams-v1/observations/catalogue.json) · [API](https://ka7e2gruk9.execute-api.us-east-1.amazonaws.com/v3) |
-| Interval Echo, strict sharp repair | Level 13, whole sphere | 1,342,177,280 | Complete histories through settlement at round 96 | [Public query and download](#interval-echo-strict-repair-on-level-13) |
-| Interval Echo, strict sharp repair | Level 202, LSS slice | 10,003,960 | Per-observer histories through round 1,000. Last repair at round 81. | [Private S3](#interval-echo-strict-repair-on-level-202) |
-| Interval Echo, streamed run | Level 11, whole sphere | 83,886,080 | Aggregate census over 12,287 services | [Private S3](#interval-echo-level-11-streamed-census) |
-| Mamenas–Visser, native formation | Level 202, LSS slice | 79,268,446 | Per-observer comparison and detector records for 48 booked sweeps | [Private S3](#48-sweep-archive-location) |
-| Mamenas–Visser, native formation | Level 202, LSS slice | 10,003,960 | Per-observer comparison and detector records for 1,000 booked sweeps | [Private S3](#1000-sweep-archive) |
-| Mamenas–Visser, native formation | Levels 0, 1, 2, 6, 12 and 13, whole spheres | Up to 1,342,177,280 | Formation records at the registered cuts | [Private S3](#mamenasvisser-full-sphere-formation) |
+| Interval Echo (comparison law), strict sharp repair | Level 13, whole sphere | 1,342,177,280 | Complete histories through settlement at round 96 | [Public query and download](#interval-echo-strict-repair-on-level-13) |
+| Interval Echo (comparison law), strict sharp repair | Level 202, LSS slice | 10,003,960 | Per-observer histories through round 1,000. Last repair at round 81. | [Private S3](#interval-echo-strict-repair-on-level-202) |
+| Interval Echo (comparison law), streamed run | Level 11, whole sphere | 83,886,080 | Aggregate census over 12,287 services | [Private S3](#interval-echo-level-11-streamed-census) |
+| Mamenas–Visser (comparison law), native formation | Level 202, LSS slice | 79,268,446 | Per-observer comparison and detector records for 48 booked sweeps | [Private S3](#48-sweep-archive-location) |
+| Mamenas–Visser (comparison law), native formation | Level 202, LSS slice | 10,003,960 | Per-observer comparison and detector records for 1,000 booked sweeps | [Private S3](#1000-sweep-archive) |
+| Mamenas–Visser (comparison law), native formation | Levels 0, 1, 2, 6, 12 and 13, whole spheres | Up to 1,342,177,280 | Formation records at the registered cuts | [Private S3](#mamenasvisser-full-sphere-formation) |
 
 The Large Slice Simulator (LSS) archives report a core cut of the level-202
 sphere. Observer counts in the table refer to the recorded core for a slice

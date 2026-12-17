@@ -127,7 +127,8 @@ lies in our own future. The [basis](docs/BASIS.md) states the hypothesis in full
   0 and −1, and every exchange keeps a local Gauss balance between the charge an
   observer holds and the flux on its seams. Under a supplied charge scale,
   observers recover the charge classes −1, 0 and +⅓ from how the reconstructed
-  field responds to a change of occupancy.
+  field responds to a change of occupancy. The remaining link is the
+  measurement of loops and fluxes that selects the global form of the group.
   [Twelve currents](model/candidate_laws/reciprocal_seam_v5/FOUNDATIONS.md#currents) ·
   [Standard Model table](https://ldc.floatingpragma.ai/v5/standard-model.html)
 - **Charges that stay paired.** On every one of 352 complete pairs of unlike
@@ -158,9 +159,9 @@ lies in our own future. The [basis](docs/BASIS.md) states the hypothesis in full
 
 The executable model runs the
 [reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md), the
-reference law of the papers and the project websites. Earlier versions of the
-reciprocal seam law, Interval Echo, Mamenas–Visser and frame transport stay in
-the repository as comparison laws.
+reference law of the papers and the project websites. The historic v3 and v4
+versions of the reciprocal seam law stay in the repository beside the comparison
+laws Interval Echo, Mamenas–Visser and frame transport.
 
 The research has three goals.
 
@@ -224,11 +225,13 @@ frozen before the data in the [frozen-prediction ladder](docs/FROZEN_PREDICTION_
 - **[Observers Who Read Their Universe into Existence](flagship/from_observer_consensus_to_standard_physics.pdf)**
   is the main paper. Cite its released version, the
   [PhilPapers record](https://philpapers.org/rec/MUEFOC).
-- **[An Executable Observer](paper/executable_observer_construction.pdf)**
+- **[An Executable Observer for Observer Patch Holography](paper/executable_observer_construction.pdf)**
   specifies the reciprocal seam law and reports what its observers measure.
+- **[Observers Are All You Need](paper/observers_are_all_you_need.pdf)**
+  gives the whole argument in the observers' terms.
 - **The theorem library** holds the long proofs:
   [consensus](paper/reality_as_consensus_protocol.pdf),
-  [observers and records](paper/observers_are_all_you_need.pdf),
+  [the carrier](paper/screen_microphysics_and_observer_synchronization.pdf),
   [spacetime and Einstein dynamics](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf),
   [gauge structure](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)
   and [particles](paper/deriving_the_particle_zoo_from_observer_consistency.pdf).

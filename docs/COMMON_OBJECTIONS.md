@@ -5,7 +5,7 @@ This note collects rebuttals to common objections to the OPH framework, with lon
 The [working terms](INTERPRETATION_AND_TERMS.md) separate the proposed intrinsic
 computation of a complete history from a repair algorithm's fixed point.
 Spacetime and matter are intended emergent readouts; supplied geometry, states
-and clocks remain premises of current constructions. A conditional symmetry
+and clocks are premises of the constructions that use them. A conditional symmetry
 theorem establishes its branch conclusion, not that the branch describes nature.
 
 The objections below meet a checkable core: a sorry-free Lean theorem subset
@@ -62,6 +62,10 @@ closing the gap would need the payload `0.032244`, outside the measured
 interval, or an anchor shift of `0.635`; the bookkeeping attributes the gap to
 the frozen anchor. This is recorded as a diagnostic; the physical attachment is
 open work in the [observables register](registers/OBSERVABLES.json).
+The [fine-structure paper](../extra/fine_structure_constant_derivation.pdf)
+names the remaining link: a reading, on the records of the reciprocal seam
+law, of the zero-momentum response of its seam current with the charge
+normalization.
 The hadronic payload itself is measured to `4×10⁻³` relative precision (see
 "Why The Hadronic Test Is Hard" in [HADRON.md](policies/HADRON.md)); the
 decisive endpoint test is a target-blind completion of the same-scheme
@@ -104,8 +108,8 @@ pixel and the horizon identification directly. The corpus does not prove that th
 closure hypothesis admits at most one physical pixel `P`; that statement is an open corollary of
 the closure program.
 
-Arming the exposure is open work. The historical v2 target is externally timestamped,
-but the V1 execution was not target-blind.
+Arming the exposure is open work. The v2 target carries an external timestamp,
+and its V1 execution is not target-blind.
 Current tests and their decision rules live in the
 [frozen-prediction ladder](FROZEN_PREDICTION_LADDER.md) and the
 [falsification program](OPH_FALSIFICATION_PROGRAM.md); a target-blind contract must be
@@ -164,9 +168,10 @@ In OPH:
   remainders can the finite directional identity be read as the **tensor
   Einstein equation**, `G_ab + Lambda g_ab = 8pi G <T_ab>`. Within that
   conditional smooth limit, the Newtonian relation is its weak-field limit.
-  This is the published chain in *Recovering Observer Spacetime and Einstein Dynamics*, sections
-  "Modular Flow and Lorentz Kinematics" and "Gravity from Fixed-Cap Generalized-Entropy Stationarity", with the short-form theorem statements
-  summarized in *Observers Are All You Need*, "Main Results".
+  This is the published chain in *Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency*, sections
+  "Caps, containment and the Lorentz group", "The modular input to gravitational response" and
+  "The finite Einstein tower", with the short-form statements in *Observers Are All You Need*,
+  "Gravity".
 
 ---
 
@@ -201,9 +206,9 @@ This distinction matters:
 1. A lattice in **physical spacetime** breaks Lorentz invariance unless a continuum limit restores it.
 2. A finite regulator for an algebraic screen theory does not automatically do so, because the physical symmetry can emerge in the refinement limit of the observable net.
 
-OPH is explicitly of the second kind. The published derivation formulates the relevant step through collar refinement, quasi-locality, and geometric modular action in the continuum/refinement limit. The observable symmetry is a symmetry of the **patch algebra net**, not of an imagined external crystal (*Recovering Observer Spacetime and Einstein Dynamics*, "Collar refinement and sufficient mechanisms" and "Modular Flow and Lorentz Kinematics").
+OPH is explicitly of the second kind. The published derivation formulates the relevant step through collar refinement, quasi-locality, and geometric modular action in the continuum/refinement limit. The observable symmetry is a symmetry of the **patch algebra net**, not of an imagined external crystal (*Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency*, "The modular input to gravitational response" and "Caps, containment and the Lorentz group").
 
-A Lorentz boost relates observer descriptions of the same correlation pattern at the level of the patch net and modular generators. It does not mechanically squeeze substrate pixels (*Recovering Observer Spacetime and Einstein Dynamics*, "Modular Flow and Lorentz Kinematics"; *Observers Are All You Need*, "Main Results").
+A Lorentz boost relates observer descriptions of the same correlation pattern at the level of the patch net and modular generators. It does not mechanically squeeze substrate pixels (*Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency*, "Caps, containment and the Lorentz group").
 
 ---
 
@@ -230,9 +235,9 @@ The area term is not "count visible squares in Euclidean coordinates." It is enc
 
 The geometric area scales as `A(C) ≈ N_Sigma a_cell`.
 
-Matching the two gives `G = a_cell / (4 lbar(t))`.
+Matching the two gives the entropy per unit area `eta = lbar(t) / a_cell`, and the refinement limit of the finite Einstein tower gives `G_N = 1/(4 eta) = a_cell / (4 lbar(t))`.
 
-So `a_cell` is the geometric area per UV cut element in the emergent metric. No pre-existing coordinate spacing in a preferred inertial frame is introduced (*Recovering Observer Spacetime and Einstein Dynamics*, "Model and Premises").
+So `a_cell` is the geometric area per UV cut element in the emergent metric. No pre-existing coordinate spacing in a preferred inertial frame is introduced (*Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency*, "From completions to area" and "The finite Einstein tower").
 
 ### 3.2 What transforms under a boost
 
@@ -267,11 +272,11 @@ That is exactly the structure needed to keep overlap consistency intact.
 
 ## 4. Why Lorentz invariance follows if the BW certificate holds
 
-The criticism says OPH has not proved Lorentz invariance. The published claim of the framework is conditional: Lorentz kinematics are forced by modular structure under a stated set of assumptions (the BW certificate), and exhibiting an explicit UV regulator that satisfies those assumptions with controlled errors is open (*Recovering Observer Spacetime and Einstein Dynamics*, "Modular Flow and Lorentz Kinematics"; *Observers Are All You Need*, "Main Results").
+The criticism says OPH has not proved Lorentz invariance. The published claim of the framework is conditional: Lorentz kinematics are forced by modular structure under a stated set of assumptions (the BW certificate), and exhibiting an explicit UV regulator that satisfies those assumptions with controlled errors is open (*Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency*, "The modular input to gravitational response").
 
 ### 4.1 The theorem-level statement
 
-The key steps in the main paper are:
+The key steps of the conditional cap modular normalization in the spacetime paper are:
 
 1. Markov locality localizes the modular generator to the collar around a cap boundary.
 2. Controlled cap-pair extraction and regularized modular transport identify the branch target: the extracted prime geometric cap pair, not the full finite regulator algebra.
@@ -342,7 +347,7 @@ From the null modular bridge, OPH obtains
 
 `K = 2pi ∫ v T_kk(v,Omega) dv + central term`.
 
-This is the same structural role played by boost generators in the standard Bisognano-Wichmann setting. With this structure, the theory operates in Lorentzian null kinematics, not in Galilean kinematics (*Recovering Observer Spacetime and Einstein Dynamics*, "Null-surface modular bridge").
+This is the same structural role played by boost generators in the standard Bisognano-Wichmann setting. With this structure, the theory operates in Lorentzian null kinematics, not in Galilean kinematics (*Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency*, "The modular input to gravitational response").
 
 So the criticism's conclusion, "therefore only Newtonian gravity," does not follow. The framework's actual derivation route goes through a boost algebra, null generators, and Lorentz-covariant stress reconstruction.
 
@@ -374,7 +379,7 @@ Apply a Lorentz transformation `Lambda`. Covariance gives `rho_C -> rho_(Lambda 
 
 Therefore `delta S_bulk(Lambda C) = delta <K_(Lambda C)> = delta Tr(U rho_C U^dagger U K_C U^dagger) = delta Tr(rho_C K_C) = delta S_bulk(C)`.
 
-So the first law is **frame-covariant**, not frame-violating, once boosts are represented as automorphisms of the cap net (*Recovering Observer Spacetime and Einstein Dynamics*, "Cap first law" and "Modular Flow and Lorentz Kinematics").
+So the first law is **frame-covariant**, not frame-violating, once boosts are represented as automorphisms of the cap net (*Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency*, "The modular input to gravitational response" and "Caps, containment and the Lorentz group").
 
 The criticism effectively assumes the opposite: it assumes the boost acts by physically squeezing a preferred pixel grid while leaving the entropy functional untouched. But that is not how the OPH construction compares observers.
 
@@ -434,9 +439,9 @@ dense and isotropic link-direction coverage, count-to-volume calibration,
 compatible refinement, the small-region and continuum identities, and one
 inhabited common-domain tower carrying the stress, entropy, reference, and
 scale data. The separate gravity composition returns an Einstein-form branch
-under those explicit inputs; it does not construct them (*Recovering Observer Spacetime and Einstein Dynamics*,
-"Null-surface modular bridge", "Einstein equation from fixed-cap generalized-entropy
-stationarity" and "Overlaps supply all timelike directions").
+under those explicit inputs; it does not construct them (*Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency*,
+"The modular input to gravitational response", "Entropy stationarity at the bound"
+and "The finite Einstein tower").
 
 ### 6.3 Relation to the Newtonian limit
 
@@ -474,7 +479,7 @@ There are two different questions here:
 
 ### 8.1 Strong UV background independence
 
-One can ask for a fully closed, nonperturbative theory in which no kinematical structure at all is presupposed. OPH does not attempt that maximal version of the program. Its theory fixes a screen net on `S^2` with algebraic and information-theoretic premises, and its [executable model](../model/candidate_laws/contrast_memory_spherical_v1/README.md) fixes a carrier of twelve-port cells; under the closure hypothesis, observers recover that specification from their records, and nothing outside the structure supplies it.
+One can ask for a fully closed, nonperturbative theory in which no kinematical structure at all is presupposed. OPH does not attempt that maximal version of the program. Its theory fixes a screen net on `S^2` with algebraic and information-theoretic premises, and its [executable model](../model/candidate_laws/reciprocal_seam_v5/README.md), the reciprocal seam law, fixes a carrier of twelve-port cells; under the closure hypothesis, observers recover that specification from their records, and nothing outside the structure supplies it.
 
 ### 8.2 Absence of a preferred observable inertial frame
 
@@ -489,7 +494,7 @@ That is enough to answer the specific "your fixed pixels pick a preferred frame"
 
 So the criticism asks for too much in the wrong place. A full UV completion would be desirable, but the Lorentz-invariance issue is addressed at the level of the emergent observable net.
 
-In the executable model, a preferred frame would be observable if internal clocks and signals could detect it. Which frame dependences survive is a question about those records. The flagship's smooth-field proposition supplies a radial interval, hyperbolic evolution and preparation. For a fixed finite menu on bounded wave times, a free scalar field on a smooth static (1+3)-dimensional metric approximates the joint records to any prescribed accuracy, up to source and clock errors. Testing frame dependence across other instruments requires their own predictions.
+In the executable model, a preferred frame would be observable if internal clocks and signals could detect it. Which frame dependences survive is a question about those records. The smooth-field proposition of *Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency* ("Smooth effective field descriptions") supplies a radial interval, hyperbolic evolution and preparation. For a fixed finite menu on bounded wave times, a free scalar field on a smooth static (1+3)-dimensional metric approximates the joint records to any prescribed accuracy, up to source and clock errors. Testing frame dependence across other instruments requires their own predictions.
 
 ---
 
@@ -529,12 +534,12 @@ That second statement confuses the UV regulator with the emergent observable geo
 ## Sources for Objection 3
 
 - [Observers Are All You Need PDF](../paper/observers_are_all_you_need.pdf)
-  Key sections used above: Abstract; "Main Results"; "Observable-identification boundary".
-- [Recovering Observer Spacetime and Einstein Dynamics PDF](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
-  Key sections used above: "Model and Premises"; "Collar refinement and sufficient mechanisms"; "Modular Flow and Lorentz Kinematics"; "Gravity from Fixed-Cap Generalized-Entropy Stationarity"; "Claim Boundaries, Tests, and Scope".
+  Key sections used above: Abstract; "The argument of this paper"; "Gravity".
+- [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency PDF](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
+  Key sections used above: "Caps, containment and the Lorentz group"; "From completions to area"; "Entropy stationarity at the bound"; "The finite Einstein tower"; "Smooth effective field descriptions"; "The modular input to gravitational response".
 - [Observers Are All You Need TeX](../paper/observers_are_all_you_need.tex)
 - [Reality as a Consensus Protocol PDF](../paper/reality_as_consensus_protocol.pdf)
-  Key section used above: "Connection to Observer-Patch Holography".
+  Key section used above: "Interfaces to the companion papers".
 - [Reality as a Consensus Protocol TeX](../paper/reality_as_consensus_protocol.tex)
 
 ---
@@ -588,9 +593,9 @@ Bisognano-Wichmann / Unruh / Hawking / half-sided-modular package.
 That part is fair.
 
 The OPH paper stack states the core modular-geometric surface as a
-conditional theorem: the recovered-core paper gives the controlled
-Bisognano-Wichmann scaling theorem and the downstream Lorentz / null-modular /
-Einstein branch under declared hypotheses, and exhibiting a regulator that
+conditional theorem: the spacetime paper gives the conditional cap modular
+normalization and the downstream Lorentz / null-modular / Einstein branch under
+declared hypotheses, and exhibiting a regulator that
 satisfies those hypotheses with controlled errors is open. The microphysics
 paper supplies an explicit fixed-cutoff reference architecture aimed at that
 same scaling theorem.
@@ -711,10 +716,10 @@ the modular-algebraic problem it raises; it answers a different question.
 ## Sources for Objection 4
 
 - [Samir Dzolota, "Technical Critique and Resolution of the OPH Framework" (Zenodo)](https://zenodo.org/records/18902120)
-- [Observers Are All You Need PDF](../paper/observers_are_all_you_need.pdf)
-  Key sections used above: the controlled Bisognano-Wichmann scaling theorem, the Lorentz branch, and the null modular bridge.
-- [Main manuscript source](../paper/observers_are_all_you_need.tex)
-  Key sections used above: the regulator premises, the controlled Bisognano-Wichmann cap theorem, and the null modular bridge.
+- [Recovering Observer Spacetime and Einstein Dynamics from Overlap Consistency PDF](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
+  Key sections used above: "The modular input to gravitational response" (the conditional cap modular normalization and the half-sided null inclusion); "Caps, containment and the Lorentz group".
+- [Twelve-Port Icosahedral Carriers and Native Seam Repair PDF](../paper/screen_microphysics_and_observer_synchronization.pdf)
+  Key sections used above: "Repair, equilibrium and modular structure on the carrier"; "Records, observers and checkpoints".
 
 ---
 
@@ -754,15 +759,16 @@ Zero obstruction itself does not select the Standard Model.
 The finite echosahedral route is independent:
 
 ```text
-certified twelve-port carrier
+twelve-port incidence
 -> incidence theorem: unique central graph involution J
--> target-blind impulse/readback: solve the common farthest-shell filter,
-   hence R = -J with exact relative response-band signs
--> complete compact port response plus endogenous overlap transport
+-> target-blind impulse/readback: R = -J with fixed relative response-band signs
+-> complete reversible port response (A1) and inner proper-carrier action (A2)
 -> abstract compact Lie type su(3)+su(2)+u(1)
--> declared matrix witness; source tomography and same-current holonomy open
+-> reciprocal seam law: the booked port service realizes A1 on the five-level code;
+   observers resolve its twelve currents on archived records
+-> closed routes of accepted contacts: the sixty cell rotations act through their double cover
 -> separately declared conjugate pair of fifteen-state exterior modules
--> common central kernel computed on every declared tensor
+-> common central kernel Z_6 computed in Lean on the realized weights
 -> conditional maximal faithful matter image
 ```
 
@@ -771,11 +777,19 @@ Incidence alone leaves a four-dimensional $A_5$-equivariant linear
 commutant. The target-blind producer adds the operational inverse-port
 readback rule and derives \(J\) from adjacency histories. No
 matter-content selection rule enters the abstract Lie-type implication.
-The matrix current is not reconstructed by the inverse-port receipt. Physical
-matter typing, complete source characters, the loop-to-kernel identity,
-global-form selection, laboratory current identification, three-family
-attachment, exclusion of extra light sectors, the common-group map to the
-Tannaka route, and quantum field-theory realization are open.
+The inverse-port receipt constructs no current. On the reciprocal seam law the
+booked port service supplies it: on the archived records of a Level 202 cut,
+reversing one port pulse changes the clicks in twelve independent directions,
+the weakest 14.58 standard errors from zero. The service is a declared part of
+the law, the clicks are seeded draws, and an independent physical apparatus
+and completeness of the physical control menu beyond that service are separate
+premises. On the complete spheres of Levels 1 to 4, closed routes of accepted
+contacts realize all sixty proper rotations through their double cover; no
+archived stock travels around a route. Open: the rule that carries the
+twelve-current service from one sphere to the next finer one, the global form
+that physical loops select, physical matter typing, three-family attachment,
+exclusion of extra light sectors, the common-group map to the Tannaka route,
+and quantum field-theory realization.
 
 ### The theorem-level bookkeeping
 
