@@ -9,6 +9,12 @@ primary trial** as the full mass of that proposed isolated source.
 
 **[Further clock at fixed admission](CLOCK.md).** Continuing the same paired-clock calibration from a proposed rim to one larger radius forces zero excess Schwarzschild mass on the static vacuum match, even with unknown background curvature. This tests that particular identification of the source and stations.
 
+**[Arrival and clock test](ARRIVAL.md).** A second instrument gives an
+inverse-square count. Its [prompt returns](PROMPT.md) and clock rates
+exclude a joint static vacuum interpretation on either registered line,
+even with an unknown increasing areal ruler. This is a different
+apparatus from the angular comparison below.
+
 ## 1 · The observation
 
 The [complete test][test] asks for “attractive 1/r² between masses, via the

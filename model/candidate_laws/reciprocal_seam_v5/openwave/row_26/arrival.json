@@ -1,0 +1,470 @@
+{
+  "source": "e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a",
+  "extension": "fd06d78f89b62c0e0b0a5701e39efa526c5e6f0c09df9a6aa53d887eab015cfb",
+  "seed": 202612171253,
+  "attempts": 524288,
+  "deadline": 1536,
+  "launches": {
+    "sharp": {
+      "leaves": 0.5,
+      "exchange": 0.7853981633974483
+    },
+    "plus": {
+      "leaves": 1.0,
+      "exchange": 0.7853981633974483
+    },
+    "minus": {
+      "leaves": 0.0,
+      "exchange": 0.7853981633974483
+    },
+    "even": {
+      "leaves": 0.5,
+      "exchange": 0.0
+    },
+    "odd": {
+      "leaves": 0.5,
+      "exchange": 1.5707963267948966
+    }
+  },
+  "calibration": 262124,
+  "blank": {
+    "arrivals": 0,
+    "changes": 261769,
+    "ticks": 370244,
+    "two_visit_empty": 524288,
+    "separate_ticks": 370961,
+    "no_memory": 393315
+  },
+  "guide": {
+    "homes": [
+      1557806147,
+      1557806144,
+      1557804672,
+      1557804864,
+      1557804352,
+      1557806464,
+      1557806848,
+      1557806851,
+      1557806850,
+      1557806862
+    ],
+    "priority": [
+      47,
+      23,
+      21,
+      29,
+      27,
+      25,
+      4,
+      5,
+      43
+    ],
+    "layers": [
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        1,
+        5
+      ],
+      [
+        4,
+        8,
+        0
+      ],
+      [
+        3
+      ]
+    ],
+    "survey": {
+      "furthest": [
+        261609,
+        131001,
+        44265,
+        21832,
+        13136,
+        8786,
+        6310,
+        4740,
+        32609
+      ],
+      "steps_given_far_sum": 716480
+    },
+    "stations": [
+      {
+        "range": 1,
+        "marked_writes": 3,
+        "free_writes": 3,
+        "marked_hit_given_departure": 1.0,
+        "free_hit_given_departure": 1.0,
+        "marked": {
+          "arrivals": 261936,
+          "changes": 130842,
+          "ticks": 261704,
+          "two_visit_empty": 262262,
+          "separate_ticks": 320265,
+          "no_memory": 327517
+        },
+        "free": {
+          "arrivals": 262449,
+          "changes": 130929,
+          "ticks": 262616,
+          "two_visit_empty": 261938,
+          "separate_ticks": 320691,
+          "no_memory": 327911
+        }
+      },
+      {
+        "range": 2,
+        "marked_writes": 6,
+        "free_writes": 6,
+        "marked_hit_given_departure": 0.5,
+        "free_hit_given_departure": 0.5,
+        "marked": {
+          "arrivals": 131202,
+          "changes": 196706,
+          "ticks": 321020,
+          "two_visit_empty": 393531,
+          "separate_ticks": 359932,
+          "no_memory": 360843
+        },
+        "free": {
+          "arrivals": 130727,
+          "changes": 196052,
+          "ticks": 320236,
+          "two_visit_empty": 393536,
+          "separate_ticks": 357767,
+          "no_memory": 360124
+        }
+      },
+      {
+        "range": 3,
+        "marked_writes": 85,
+        "free_writes": 85,
+        "marked_hit_given_departure": 0.33333333333303017,
+        "free_hit_given_departure": 0.33333333333303017,
+        "marked": {
+          "arrivals": 87562,
+          "changes": 218499,
+          "ticks": 338548,
+          "two_visit_empty": 437104,
+          "separate_ticks": 365309,
+          "no_memory": 371421
+        },
+        "free": {
+          "arrivals": 87596,
+          "changes": 218796,
+          "ticks": 338098,
+          "two_visit_empty": 436843,
+          "separate_ticks": 365922,
+          "no_memory": 371142
+        }
+      },
+      {
+        "range": 4,
+        "marked_writes": 164,
+        "free_writes": 164,
+        "marked_hit_given_departure": 0.24999999999954525,
+        "free_hit_given_departure": 0.29999999999972715,
+        "marked": {
+          "arrivals": 65355,
+          "changes": 228941,
+          "ticks": 346178,
+          "two_visit_empty": 458770,
+          "separate_ticks": 367473,
+          "no_memory": 376450
+        },
+        "free": {
+          "arrivals": 78598,
+          "changes": 222932,
+          "ticks": 341621,
+          "two_visit_empty": 445699,
+          "separate_ticks": 366389,
+          "no_memory": 373015
+        }
+      },
+      {
+        "range": 5,
+        "marked_writes": 263,
+        "free_writes": 292,
+        "marked_hit_given_departure": 0.1999999999994647,
+        "free_hit_given_departure": 0.2941176470582008,
+        "marked": {
+          "arrivals": 52324,
+          "changes": 235664,
+          "ticks": 352160,
+          "two_visit_empty": 472268,
+          "separate_ticks": 368992,
+          "no_memory": 380142
+        },
+        "free": {
+          "arrivals": 76817,
+          "changes": 223548,
+          "ticks": 342266,
+          "two_visit_empty": 446901,
+          "separate_ticks": 367222,
+          "no_memory": 373411
+        }
+      },
+      {
+        "range": 6,
+        "marked_writes": 384,
+        "free_writes": 480,
+        "marked_hit_given_departure": 0.166666666666066,
+        "free_hit_given_departure": 0.2931034482752224,
+        "marked": {
+          "arrivals": 43649,
+          "changes": 240120,
+          "ticks": 354410,
+          "two_visit_empty": 480299,
+          "separate_ticks": 369696,
+          "no_memory": 381940
+        },
+        "free": {
+          "arrivals": 77282,
+          "changes": 223182,
+          "ticks": 342260,
+          "two_visit_empty": 447522,
+          "separate_ticks": 366470,
+          "no_memory": 374018
+        }
+      },
+      {
+        "range": 7,
+        "marked_writes": 524,
+        "free_writes": 740,
+        "marked_hit_given_departure": 0.14285714285661102,
+        "free_hit_given_departure": 0.29292929292872016,
+        "marked": {
+          "arrivals": 37325,
+          "changes": 243190,
+          "ticks": 356912,
+          "two_visit_empty": 486605,
+          "separate_ticks": 369936,
+          "no_memory": 383810
+        },
+        "free": {
+          "arrivals": 76527,
+          "changes": 223669,
+          "ticks": 343091,
+          "two_visit_empty": 447862,
+          "separate_ticks": 366709,
+          "no_memory": 373992
+        }
+      },
+      {
+        "range": 8,
+        "marked_writes": 684,
+        "free_writes": 1088,
+        "marked_hit_given_departure": 0.12499999999949049,
+        "free_hit_given_departure": 0.2928994082835714,
+        "marked": {
+          "arrivals": 32959,
+          "changes": 245519,
+          "ticks": 359146,
+          "two_visit_empty": 491270,
+          "separate_ticks": 370762,
+          "no_memory": 385435
+        },
+        "free": {
+          "arrivals": 76594,
+          "changes": 224227,
+          "ticks": 342920,
+          "two_visit_empty": 447209,
+          "separate_ticks": 367017,
+          "no_memory": 374069
+        }
+      }
+    ]
+  },
+  "fork": {
+    "homes": [
+      1600534550,
+      1600534729,
+      1600534731,
+      1600534730,
+      1600534777,
+      1600534782,
+      1600534783,
+      1600534780
+    ],
+    "priority": [
+      1,
+      3,
+      31,
+      27,
+      28,
+      6,
+      5
+    ],
+    "layers": [
+      [
+        0,
+        6,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "survey": {
+      "furthest": [
+        262777,
+        131169,
+        43861,
+        21441,
+        13072,
+        8738,
+        43230
+      ],
+      "steps_given_far_sum": 547266
+    },
+    "stations": [
+      {
+        "range": 1,
+        "marked_writes": 1,
+        "free_writes": 1,
+        "marked_hit_given_departure": 1.0,
+        "free_hit_given_departure": 1.0,
+        "marked": {
+          "arrivals": 262560,
+          "changes": 130773,
+          "ticks": 262016,
+          "two_visit_empty": 261844,
+          "separate_ticks": 320344,
+          "no_memory": 327454
+        },
+        "free": {
+          "arrivals": 261840,
+          "changes": 131089,
+          "ticks": 262051,
+          "two_visit_empty": 262184,
+          "separate_ticks": 320185,
+          "no_memory": 327964
+        }
+      },
+      {
+        "range": 2,
+        "marked_writes": 3,
+        "free_writes": 3,
+        "marked_hit_given_departure": 0.5,
+        "free_hit_given_departure": 0.5,
+        "marked": {
+          "arrivals": 131618,
+          "changes": 196488,
+          "ticks": 320958,
+          "two_visit_empty": 393162,
+          "separate_ticks": 359149,
+          "no_memory": 360256
+        },
+        "free": {
+          "arrivals": 130885,
+          "changes": 196954,
+          "ticks": 321168,
+          "two_visit_empty": 393279,
+          "separate_ticks": 359079,
+          "no_memory": 360866
+        }
+      },
+      {
+        "range": 3,
+        "marked_writes": 60,
+        "free_writes": 60,
+        "marked_hit_given_departure": 0.33333333333303017,
+        "free_hit_given_departure": 0.33333333333303017,
+        "marked": {
+          "arrivals": 87327,
+          "changes": 218659,
+          "ticks": 338983,
+          "two_visit_empty": 436307,
+          "separate_ticks": 365864,
+          "no_memory": 371749
+        },
+        "free": {
+          "arrivals": 87143,
+          "changes": 218286,
+          "ticks": 338554,
+          "two_visit_empty": 436975,
+          "separate_ticks": 365307,
+          "no_memory": 371040
+        }
+      },
+      {
+        "range": 4,
+        "marked_writes": 120,
+        "free_writes": 120,
+        "marked_hit_given_departure": 0.24999999999954525,
+        "free_hit_given_departure": 0.29999999999972715,
+        "marked": {
+          "arrivals": 65508,
+          "changes": 229400,
+          "ticks": 346831,
+          "two_visit_empty": 458900,
+          "separate_ticks": 368260,
+          "no_memory": 376923
+        },
+        "free": {
+          "arrivals": 78743,
+          "changes": 222562,
+          "ticks": 341723,
+          "two_visit_empty": 445543,
+          "separate_ticks": 366640,
+          "no_memory": 373460
+        }
+      },
+      {
+        "range": 5,
+        "marked_writes": 195,
+        "free_writes": 219,
+        "marked_hit_given_departure": 0.1999999999994647,
+        "free_hit_given_departure": 0.29411764705837945,
+        "marked": {
+          "arrivals": 52280,
+          "changes": 236560,
+          "ticks": 352192,
+          "two_visit_empty": 471985,
+          "separate_ticks": 368668,
+          "no_memory": 380555
+        },
+        "free": {
+          "arrivals": 77231,
+          "changes": 222873,
+          "ticks": 342383,
+          "two_visit_empty": 446968,
+          "separate_ticks": 367203,
+          "no_memory": 373641
+        }
+      },
+      {
+        "range": 6,
+        "marked_writes": 285,
+        "free_writes": 357,
+        "marked_hit_given_departure": 0.16666666666621616,
+        "free_hit_given_departure": 0.293103448275416,
+        "marked": {
+          "arrivals": 43758,
+          "changes": 240201,
+          "ticks": 355001,
+          "two_visit_empty": 480261,
+          "separate_ticks": 369697,
+          "no_memory": 382391
+        },
+        "free": {
+          "arrivals": 76612,
+          "changes": 223731,
+          "ticks": 342826,
+          "two_visit_empty": 447565,
+          "separate_ticks": 366858,
+          "no_memory": 374003
+        }
+      }
+    ]
+  }
+}
