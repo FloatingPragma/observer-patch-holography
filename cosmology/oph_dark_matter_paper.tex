@@ -280,7 +280,7 @@ it. A complete astronomical hypothesis must predict their stress, sign,
 spatial distribution, pressures and history from records independent of the
 orbits and lensing used to test the prediction.
 
-\section{The Generic Dark Sector}
+\section{The generic dark sector}
 \label{sec:generic}
 
 Let a finite family of screen sources be indexed by \(i\), each with
@@ -318,7 +318,7 @@ The charges $q_i$ here are contributions converted to stress by the
 regional kernel and ordinary calibration. The raw modular reading is in
 nats; the conversion is part of the physical source identification.
 
-\section{The Modular-Anomaly Source}
+\section{The modular-anomaly source}
 \label{sec:source}
 
 On the support-visible branch the cap modular generator has the local form
@@ -934,11 +934,11 @@ by the union bound, including arbitrary cross-measurement correlations
 under those Gaussian margins. For these radial and age intervals alone,
 allowing curvature weakens the bound to 0.188; with at most one extra
 unit per baryon, the physical curvature density must satisfy
-$\omega_k\ge0.03144972$ under the same assumptions.
+$\omega_k\ge0.03144972$ under the same assumptions~\cite{ophcosmocode}.
 
 The pinned level-202 design, with its calibrated cell area and de Sitter
 horizon identification, predicts the physical vacuum density
-$\omega_\Lambda=\Omega_\Lambda h^2=0.305449$. With that value the
+$\omega_\Lambda=\Omega_\Lambda h^2=0.305449$. With that value fixed, the
 same linear program gives $\omega_m\ge0.07864$ in the flat branch, with
 $\omega_m$ as in the proposition below. This is a floor of 2.174 extra
 cold units per baryon and a flat total of 3.174. With free curvature it
@@ -993,7 +993,7 @@ The Lean declaration
 
 The transverse measurements decide the cap test. With the same errors
 and \(f=0.331\) rounded, an admitted model gives \(Q=23.517\) on the
-six radial coordinates and \(Q=551.70\) on all thirteen. A separate
+six radial coordinates and \(Q>551.70\) on all thirteen. A separate
 example with \(f=5.549\) rounded gives \(Q=10.777\) on all thirteen
 and passes the three age bands; this abundance is compatible with the
 records, and predicting it from OPH records is a separate physical claim.
@@ -1046,17 +1046,19 @@ nonnegative rescaling of the visible templates reproduces within five
 quoted speed errors, and less than the universal deep profile assigns in
 slowly rotating dwarfs and more in the outer lensing bins.
 
-The remaining link is the measurement that surveys the proper area of the
-same balls on the same fork at fixed proper volume, by transverse
-distances or two shell volumes, records the predicted slopes
-$(2/3,0,-2/3)\cdot4G_N\ln2$ of Section~\ref{sec:dark-area-free}, and
-weighs the stress of the same source in ten frames; with it, the amount
-and profile of the source in a galaxy follow from the law's own records,
-where the scale $a_0$ of Theorem~\ref{thm:char} enters every comparison
-of this paper as a fitted value. If a positive overlap stress, measured
-against an ordinary source that fixes the coupling on the same regions
-with the same clock and ruler, gave no corresponding geometric response,
-the identification would fail on that domain.
+If a positive overlap stress, measured against an ordinary source that
+fixes the coupling on the same regions with the same clock and ruler,
+gave no corresponding geometric response, the identification would fail
+on that domain. Two links remain. The first is the measurement that
+surveys the proper area of the same balls on the same fork at fixed
+proper volume, by transverse distances or two shell volumes, records the
+predicted slopes $(2/3,0,-2/3)\cdot4G_N\ln2$ of
+Section~\ref{sec:dark-area-free}, and weighs the stress of the same
+source in ten frames. The second is the amount and radial distribution
+of the source in a galaxy from overlap records, with
+Premises~\ref{pre:cov} and~\ref{pre:quad} as records of the process;
+until then the scale $a_0$ of Theorem~\ref{thm:char} enters every
+comparison of this paper as a fitted value.
 
 \appendix
 
@@ -1130,7 +1132,7 @@ falls below \(\varepsilon\) exactly when
 On the finite carrier the record density is bounded, so the second limit
 is unavailable; at the maximal density the envelope \eqref{eq:rate}
 screens compact sources, since each metre of collar depth spans about
-\(4.8\times10^{34}\) cell links. The delimitation is machine-checked in
+\(4.8\times10^{34}\) cell widths \(\sqrt{P_*}\,\ell_P\). The delimitation is machine-checked in
 both directions (\texttt{CollarScaleSaturation},
 \texttt{SparseRecordDefectWitness}, \texttt{CollarPremiseDerivation}).
 The identically zero defect satisfies every envelope hypothesis, so the
@@ -1161,11 +1163,13 @@ from Galactic kinematics~\cite{desalas2021}, the tidal scale is
 For a dimensional scale comparison, the Cassini trace-free quadrupole result
 is \(Q_2=(1.6\pm1.8)\times10^{-27}\,\mathrm{s^{-2}}\)~\cite{park2026}, four
 orders of magnitude above the isotropic scale. It is no direct bound on
-the traceful isotropic channel, whose quadrupole is identically zero. The
-anomalous mass enclosed within ten astronomical units is
-\(5\times10^{-15}\,M_\odot\). Both numbers are machine-checked inequalities
+the traceful isotropic channel, whose quadrupole is identically zero. Lean
+checks the vanishing projection and that the tidal scale lies below a
+thousandth of the Cassini uncertainty
 (\nolinkurl{DarkSector.isotropic_quadrupole_projection_zero},
-\nolinkurl{localHaloTidal_below_cassini}). The Solar System constrains the
+\nolinkurl{localHaloTidal_below_cassini}). The anomalous mass enclosed
+within ten astronomical units is \(5\times10^{-15}\,M_\odot\) in the
+galaxy comparison code~\cite{ophrar}. The Solar System constrains the
 premise of this appendix and nothing else in the construction.
 
 \section{Deep-regime relations}
@@ -1232,8 +1236,12 @@ requires \(a_0>3.55\times10^{-10}\,\mathrm{m/s^2}\) and the second
 18 and 8 of the same galaxies at one, three and five quoted errors. These
 conditional bounds test the deep profile with fixed baryon inputs; a
 galaxy-specific source calculation requires the signed overlap stress
-through the measured radii and its transition between
-regimes~\cite{ophrar}.
+through the measured radii and its transition between regimes.%
+\footnote{The exact interval tests, galaxy verdicts and the Lean
+two-radius certificate for UGC05764 are in
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/openwave/experiments/shared_source_closure/GRAVITY_CHAIN.md}{\nolinkurl{shared_source_closure/GRAVITY_CHAIN.md}};
+the catalogue records are those of the galaxy comparison
+code~\cite{ophrar}.}
 
 \section{Relativistic pressure and lensing}
 \label{sec:lensing}
@@ -1367,7 +1375,7 @@ source carried by transported overlap histories lies outside this test;
 its discriminator is the projected charge field predicted from the merger
 history before the lensing peaks are used to place it~\cite{ophrar}.
 
-\section{Comparison with Rotation-Curve Data}\label{sec:rotation-data}
+\section{Comparison with rotation-curve data}\label{sec:rotation-data}
 \label{sec:data}
 
 Theorems~\ref{thm:rar} and \ref{thm:btfr} are compared with the SPARC
@@ -1494,7 +1502,7 @@ inclination with an equal-correlation family
 The 123 quality-selected galaxies with positive flat velocity give
 \(a_0=v_f^4/(GM_b)=1.55\times10^{-10}\,\mathrm{m\,s^{-2}}\), with
 \(0.26\) dex scatter, for \(M_b=0.5L_{[3.6]}+1.33M_{\rm HI}\).
-The ordinary least-squares exponent is \(3.75\pm0.10\), placing the
+The ordinary least-squares exponent is \(3.75\pm0.09\), placing the
 fixed exponent \(4\) at \(+2.66\sigma\) in this diagnostic. Catalogued
 flat speeds retain a baryonic contribution at finite radius and need not
 measure the anomalous speed entering the theorem. A matched comparison
@@ -1545,12 +1553,14 @@ gives an outer amplitude of $1.730\pm0.123$ times the frozen SPARC
 amplitude for KiDS-bright. For common within-bin sampling the projected
 density divided by the square root of the bin-centre acceleration must be
 flat or increasing; across the six isolated bins the KiDS-bright contrast
-has the opposite sign at $2.44$ standard errors, and independent weights
-within each bin's published edges lower the statistic to 4.93. A
+has the opposite sign at $2.44$ standard errors. Independent nonnegative
+weights within each bin's published edges, together with a common
+$+0.135$ dex shift of the stellar masses inside the published $\pm0.2$ dex
+systematic, lower the six-bin $\chi^2$ from $40.7$ to $4.93$. A
 discriminating comparison needs the actual lens--source weights and
 matched orbital and lensing measurements~\cite{ophrar}.
 
-\section{Cosmological Scaling}
+\section{Cosmological scaling}
 \label{sec:cosmo}
 
 Theorem~\ref{thm:cold} gives \(\rho_A\propto a^{-3}\) for a conserved
@@ -1588,7 +1598,9 @@ The interpretation also carries a timing requirement. With every other
 input of the Planck fit held, setting the cold coefficient to zero in the
 standard transfer moves matter--radiation equality from $z\simeq3403$ to
 $534$ and raises the temperature covariance score from $152.86$ to
-$56{,}224.03$ over 155 bins; that control is no OPH model. An account in
+$56{,}224.03$ over 155 bins; that
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/reciprocal_seam/cosmology/modular_source_comparison.md}{control}
+is no OPH model. An account in
 which all anomalous stress first appears in settled galaxies would miss
 this early source in the assumed cosmological dynamics. An early
 population of gravitating overlaps, or an independently demonstrated
@@ -1682,8 +1694,8 @@ OPH spacetime and Einstein paper.
 
 \bibitem{ophconsensus}
 B. Mueller et al.,
-\emph{Reality as a Consensus Protocol},
-OPH consensus paper.
+\emph{Reality as a Consensus Protocol: The Fixed-Point Computation That
+Implements Physics}, OPH consensus paper.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/reality_as_consensus_protocol.pdf}
 
 \bibitem{ophrar}
@@ -1768,7 +1780,8 @@ Rep. Prog. Phys. 84, 104901 (2021), arXiv:2012.11477.
 \url{https://arxiv.org/abs/2012.11477}
 
 \bibitem{ophobservers}
-B.~M\"uller et al., \emph{Observers Are All You Need}.
+B.~M\"uller et al., \emph{Observers Are All You Need: Records, Consensus,
+Holography and Gravity for Continuing Observers}.
 \url{https://github.com/FloatingPragma/observer-patch-holography/blob/r2082/paper/observers_are_all_you_need.pdf}.
 
 \bibitem{ophlean}

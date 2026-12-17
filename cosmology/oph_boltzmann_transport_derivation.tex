@@ -123,9 +123,8 @@ The background densities $\bar\rho_\gamma$ and $\bar\rho_b$ are supplied.
 \begin{assumption}[Recombination import]\label{a:rec}
 The free-electron history $n_e(\tau)$ (equivalently $x_e(\tau)$) is computed
 from standard atomic physics (Saha/Peebles-class) using imported atomic data.
-It is in the same import class as the atomic clock unit of the gravity
-construction: it contains no CMB-target information, so it is a permissible declared input
-under the anti-fitting rule, but it is an import, not a branch output.
+It contains no CMB-target information, so it is a permissible declared
+input under the anti-fitting rule; it is an import and no branch output.
 \end{assumption}
 
 \begin{assumption}[Conditional initial spectrum]\label{a:init}
@@ -143,7 +142,7 @@ declared branch \(n_s=1-P/48\) evaluates \(P\) at the calibrated cell area
 with no derivation from joint observer records.
 \end{assumption}
 
-\section{Conditional Refinement Liouville Transport}
+\section{Conditional refinement Liouville transport}
 
 \begin{definition}[One-photon record density]
 Conditional on the physical pole in Assumption~\ref{a:qed}, let
@@ -202,17 +201,15 @@ $\Dd q/\Dd\tau=q[\dot\phi-\ldots]$ has the form used in
 \emph{Measure preservation.} The identified limit is Hamiltonian flow on the
 mass shell, so it preserves the canonical Liouville measure. The finite
 measure-defect clause checks that the quotient measures converge to that
-canonical measure rather than to a different coarse volume form. Accepted repair confluence
+canonical measure and to no other coarse volume form. Accepted repair confluence
 only removes schedule dependence of committed endpoints. It supplies neither
 an inverse between-commit dynamics nor a phase-space Jacobian. The
 orientation doubling of a finite label register is bookkeeping and does not
 produce either property.
 
 \emph{Convergence premise.} Photon-sector convergence of the finite patch flow to
-the displayed generator and zero-quadratic-variation limits is not supplied here. The abstract Lean
-layer proves the corresponding schedule-independence and refinement-naturality
-statement in its setting. Section~\ref{s:premises} gives the corresponding
-simulator test. Theorem~\ref{t:liouville} is conditional on this convergence
+the displayed generator and zero-quadratic-variation limits is not supplied here.
+Section~\ref{s:premises} gives the corresponding simulator test. Theorem~\ref{t:liouville} is conditional on this convergence
 premise.
 \end{proof}
 
@@ -277,7 +274,7 @@ $C[f]$. The accepted repair relation and the reversible equilibrium or
 between-commit dynamics are separate structures.
 \end{remark}
 
-\section{Record Commits and the Thomson Collision Functional}
+\section{Record commits and the Thomson collision functional}
 
 \begin{theorem}[Scalar-intensity commit-collision functional]\label{t:collision}
 Let commits between photon-class and electron-class records occur with the
@@ -313,7 +310,7 @@ couplings and is not repeated here. The detailed-balance receipt equates the
 stationary weights of each reversible proposal pair. The resulting symmetric
 rest-frame kernel damps angular anisotropy at each fixed
 $q$. It does not mix frequencies, so its stationary kernel contains every
-isotropic spectrum $f(q)$ rather than a unique Bose or Planck occupancy.
+isotropic spectrum $f(q)$, and no unique Bose or Planck occupancy is selected.
 Momentum conservation per commit, summed over
 commits, gives equal and opposite momentum transfer densities to the
 electron--baryon fluid, with coefficient fixed by
@@ -325,11 +322,11 @@ $\bar\rho_\gamma/\bar\rho_b$ bookkeeping; this is the Compton drag used in
 The polarization hierarchy used below imports the standard polarized
 Thomson scattering matrix acting on Stokes brightness.  The scalar
 $1+\cos^2\theta$ kernel displayed in Theorem~\ref{t:collision} is its
-intensity projection, not a derivation of the $Q/U$ collision terms.  A
+intensity projection and derives no $Q/U$ collision terms.  A
 source-level OPH derivation of the polarized commit kernel from the recovered
 vertex is not supplied here. The polarization sector and the associated $16/15$
-diffusion factor are textbook imports rather than consequences of the displayed
-operator.
+diffusion factor are textbook imports; the displayed operator does not
+yield them.
 \end{remark}
 
 \subsection{Finite polarized transport through a declared analyzer}
@@ -391,15 +388,15 @@ cross-section and electron abundance in the cosmological clock units.
 
 \begin{remark}[Blackbody provenance]
 The Planck background spectrum is an initial-condition and thermal-history
-import in this note, not a consequence of the displayed Thomson functional.
+import in this note; the displayed Thomson functional does not produce it.
 Even recoil-inclusive Comptonization conserves photon number and generically
 approaches a Bose--Einstein spectrum with a chemical potential. Selecting
 the zero-chemical-potential Planck spectrum requires the appropriate early
 thermalization history, including photon-number-changing channels such as
 double Compton scattering and bremsstrahlung, or an independently justified
 blackbody initial condition. An OPH derivation of the blackbody spectrum
-requires those channels and their rates rather than inferring
-spectral uniqueness from angular detailed balance.
+requires those channels and their rates; angular detailed balance
+alone gives no spectral uniqueness.
 \end{remark}
 
 \begin{remark}[Provenance of the normalization]
@@ -422,7 +419,7 @@ source side (the Einstein constraints in \S\ref{s:hierarchy}), never $C[f]$.
 Setting both declared corrections to zero recovers standard transport.
 \end{remark}
 
-\section{The Linear Multipole Hierarchy}\label{s:hierarchy}
+\section{The linear multipole hierarchy}\label{s:hierarchy}
 
 \begin{theorem}[Reduction to the standard hierarchy]\label{t:hierarchy}
 Linearize Theorems~\ref{t:liouville}--\ref{t:collision} on the background of
@@ -610,22 +607,25 @@ independent speed limit, that meets the convergence premise of
 Theorem~\ref{t:liouville}.
 
 The hierarchy and its acoustic consequences are standard plasma physics
-under the stated imports. Observers in our Universe measure the radiation
-it predicts at \(2.72548\pm0.00057\) K, decoupled near redshift
+under the stated imports. Observers in our Universe measure that
+radiation at \(2.72548\pm0.00057\) K, decoupled near redshift
 \(1{,}090\); the level-202 cut records no radiation bath or recombination
 to compare with. A physical OPH microwave prediction follows once the
 source-level photon and polarized collision limits, blackbody
 thermalization, curvature initial data, the radial observation map and one
 likelihood with the same background and nuisance conventions hold on one
-process. The radial observation map starts at each observer, whose view
-grows outward from its own cell as reports arrive. On one archived fork,
-three calibrations (the static proper slice, the logarithmic comparison as
-optical distance and a paired clock as lapse) make the reconstructed ball
-exactly a static de Sitter patch about the observer, and the archived order
-admits flat and de Sitter charts alike~\cite{rsholography}. The echo of a
-reflector at known areal radius \(r\), timed on the observer's own clock
-against \(cT=2R\,\mathrm{artanh}(r/R)\), separates the two. The two
-additional response terms are absent on the standard branch; a failed
+process. The radial observation map starts at each observer. In simulated
+continuations of one archived fork, three calibrations (the static proper
+slice, the logarithmic comparison as optical distance and a paired clock
+as lapse) make the reconstructed ball exactly a static de Sitter patch
+about the observer, and the archived order of the receivers admits flat
+and de Sitter charts alike~\cite{rsholography}. A comparison at two radii
+separates them: the lapse ratio must equal the paired clock rates, and
+the light time must equal the optical difference on one length standard.
+The echo of a reflector at known areal radius \(r\), timed on the
+observer's own clock, reads \(cT=2R\,\mathrm{artanh}(r/R)\) in the de
+Sitter patch and \(cT=2r\) in flat space. The two additional response
+terms are absent on the standard branch; a failed
 source identification does not prove their physical value is zero.
 
 \begin{thebibliography}{99}
