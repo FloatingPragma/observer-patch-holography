@@ -35,7 +35,8 @@ lowest stationary motions or any mixture or coherent combination of
 them. At every matched stop, the probability of three even signs together
 exceeds **59.8%**, including over **10.7%** where all three pairs are also
 adjacent. These bounds include every release. Separate terminal questions
-bound the probability of two alternating triples below 2.62%. With
+bound the probability of two alternating triples below 2.62%. Order the
+positive readings along the guide and take ranks 123 and 456. With
 only sharp colour readings, the three simultaneous matches exceed
 0.598/3 and the three adjacent matches exceed 0.107/3. They are
 separate readings from the exchange signs.
@@ -43,8 +44,10 @@ separate readings from the exchange signs.
 The four nominal stationary prices range from 3.006056 to 3.904695
 radians per period. The cheapest independent neutral division in this
 apparatus exceeds 4.10. With the guide kept connected, even a complete
-coherent split costs above 4.42. Conservation of the stationary mean
-precludes a complete split **under the unchanged joined release**.
+coherent split into those two ordered triples costs above 4.42.
+Conservation of the stationary mean precludes that complete split
+**under the unchanged joined release**. Other partitions require
+separate tests.
 Removing a contact changes the apparatus. Its independent minima
 supply a separate comparison. The [method](METHOD_NOTE.md)
 states which phases, measurements and calibration the inference uses.

@@ -62,7 +62,8 @@ generating columns.
   the probability of their even sign. The overall hit effect is
   therefore bounded by 1/2.
 
-For a complete split, subtract the eight possible discounts from 4.55,
+For a complete split into alternating triples on ordered positive
+ranks 123 and 456, subtract the eight possible discounts from 4.55,
 the calibrated price floor on the remaining lines. Use 10⁻⁴ price error
 and 5 × 10⁻⁶ projection error. The minimum resulting bound over the
 offsets is 4.42306116 to eight decimals. For isolated sides allow
