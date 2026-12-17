@@ -1,23 +1,23 @@
 \section{What a surface patch and a sky of observers can reconstruct}
 \label{sec:surface-sky}
 
-Two teams of holders can obtain the same field difference by adding the signed
-seam readings along different routes. On a fully enrolled sphere at
-level 3, the direct reading from face 1 to face 4 and the sum through
-face 2 have variance $0.438629$ in action units. Reversing the second
-sign gives $1.313952$. The same agreement holds for each individual
-comparison with the correct signs because $E=Cq$ in the transverse
-sector. Here the participating owners are 1 on the direct seam and
-0 and 2 on the two other seams. We ask how far this agreement extends
-to effective continuum fields. We use the inherited free face step
-and its declared vacuum, with the material sources held fixed.
-There is no coupling of a moving colour path to that vacuum in the proof.
+This appendix proves the field-level results of Section~\ref{sec:holography} on the declared
+screen field of the executable-model paper~\cite{ophmodel}: seams and faces, a value $E_s$ on each
+seam and $b_f$ on each face, the seam--face incidence $C$, the diagonal $A$ of face areas, the step
+$b'=b-hA^{-1}C^{\mathsf T}E$, $E'=E+hCb'$ with $h=1/3$, its quantization with commutator unit
+$\kappa$, and its vacuum. These are supplied pieces, the material sources are held fixed, and no
+coupling of a moving path to the vacuum enters the proofs. Two teams of holders can obtain the same
+field difference by adding the signed seam readings along different routes. On a fully enrolled
+sphere at level 3, the direct reading from face 1 to face 4 and the sum through face 2 have variance
+$0.438629$ in action units, and reversing the second sign gives $1.313952$. The same agreement holds
+for each comparison with the correct signs, because $E=Cq$ for a face potential $q$ in the
+transverse sector. The question is how far this agreement extends to effective continuum fields.
 
 \subsection{Two spatial coordinates on the surface}
 
 \begin{proposition}[Regular planar patch]
 \label{prop:patch-scalar}
-In the fully enrolled vacuum of Section~\ref{sec:field}, take patches
+In the fully enrolled declared vacuum, take patches
 whose distance in faces from every pentagon tends to infinity.
 First take the planar lattice limit, then send its rescaled spacing
 $a$ to zero. Observers comparing signed differences obtain the
@@ -112,8 +112,8 @@ These are planar calculations. A conformal chart can also express
 the result on a domain of the round cylinder. In Euclidean radial
 coordinates $X=e^s n$ in three dimensions the rescaled kernel is
 $[4\pi\sqrt{2(\cosh(s-s')-n\cdot n')}]^{-1}$. The global vacuum
-on the compact polyhedral surface in Theorem~\ref{thm:refinement}
-has a different geometry and a removed constant mode. The plane
+on the compact polyhedral surface of the regular refinement
+in~\cite{ophmodel} has a different geometry and a removed constant mode. The plane
 calculation gives no equivalence with that global vacuum.
 
 \subsection{From surface readings to a shared field in three space dimensions}
@@ -136,9 +136,9 @@ bulk and boundary construction in \cite{pathBoundary}.
 
 \begin{lemma}[Two independent currents per direction]
 For any finite set of bearings, assign one receding regular patch
-per bearing in Proposition~\ref{prop:patch-scalar}. Two projections of
-its surface readings realize the two currents of
-Proposition~\ref{prop:path-current} on the time records of that patch.
+per bearing in Proposition~\ref{prop:patch-scalar}. Two projections of its surface readings realize two current comparisons
+$J_{j\lambda}$, $\lambda=1,2$, on the time records of that patch, with ordered covariance
+$\delta_{\lambda\lambda'}\int_0^\infty k e^{iks}\,dk$ at delay difference $s$ after time smearing.
 \end{lemma}
 \begin{proof}
 In polar momenta $p=k(\cos\theta,\sin\theta)$ the surface measure is
@@ -199,9 +199,9 @@ channels are independent. The ordered covariance tends to
 \]
 Indeed the radial weight is $k^3dk$, one factor of $k$ from
 the current and two from differentiation. The polarization sum
-is smooth through any change of transverse basis. A fixed finite
-family of Weyl readings therefore converges by
-Proposition~\ref{prop:observablemap}. The two transverse amplitudes
+is smooth through any change of transverse basis. A fixed finite family of Weyl readings therefore converges, because
+a centred Gaussian Weyl expectation is the exponential of the covariance
+and the commutator of the summed test, and both converge. The two transverse amplitudes
 give a positive Hilbert space. Both Maxwell equations follow from
 $p^2=p\cdot e_\lambda=0$. In the polarization sum one can replace
 $\sum e_\lambda^\alpha e_\lambda^\beta$ by
@@ -498,8 +498,8 @@ settings $z=z'=3/4$ and $z=-z'=3/4$ give $1$ and $4/13$.
 Using only the square gives $17/26$ in both. These are numerical
 checks of the limiting formula. The differences have no statistical
 interpretation. The calculations and finite identities are in
-\texttt{normal\_translation.py} and \texttt{NormalTranslation.lean}
-under the version 4 \texttt{conformal\_path} experiments.
+\repopath{model/candidate_laws/reciprocal_seam_v4/research/conformal_path/normal_translation.py}
+and \repopath{model/candidate_laws/reciprocal_seam_v4/research/conformal_path/NormalTranslation.lean}.
 
 A $2+1$ dimensional theory has the boundary dimension used in
 AdS$_4$/CFT$_3$ \cite{surfaceWitten}. The proposed dS$_4$/CFT$_3$
