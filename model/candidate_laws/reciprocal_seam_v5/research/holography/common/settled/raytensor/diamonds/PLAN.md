@@ -1,0 +1,47 @@
+# Can a clock run on the first shared answer?
+
+**1 · Registration.** Use [World fork 204](../coincidence/README.md)
+and the [D returns](../returnpair/README.md) on the same enrollment.
+The Level 202 primary job is `20261216-v5-r13952-02`, seed 2026120202,
+shot 0, [manifest](../../../../../../../cloud/receipts/level202-r13952/manifest.json)
+SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
+Add 1600534000 to D, B, A, C, X, Z, U, T, H, Y at
+782, 777, 730, 731, 728, 776, 729, 550, 556, 559.
+The displaced setting called Y in the gravity calculation is a
+choice of probe at (0,1/2,0). Distinguish it from the named home Y.
+
+**2a · Selection before drawing counts.** A first reply in a causal
+interval defines a clock. D uses the two-word return and its local
+service to decide which proposals lie between two specified reports.
+Start with uniform scatter proposals per unit of D's statistical
+service. Hold the source setting at the receiver throughout one
+short test. Count a comparison when two separately prepared ends
+both have an answer. One copied answer and ignoring one end are
+controls. Keep the failures. Count intervals with no qualifying
+comparison. Use no angular Fisher reading or A,C renewal rate to
+start or stop this instrument.
+
+The joint rule is chosen because the comparison requires an answer
+at each end. It is also motivated by the predicted fourth power of
+the rate in four dimensions. It is an instrument choice. The
+[one-mark failure](../matter/COUNTS.md) remains in force on that
+instrument. Check the effect of correlating the ends while preserving
+both single rates.
+
+Test the eleven [filters](../matter/EQUAL.md) with the common gain
+7/128 against the independent [centred clock and aperture data](../coincidence/CENTRE.md).
+Keep the eleventh filter and the oblique bearing separate. Include
+the blind control. Use a second rest experiment at the displaced
+setting with gain one to resolve the two clock predictions directly.
+This gain is available at rest only. Test the original common gain
+there as well. Keep the finite interval error in the result. Use
+seed 202612171811, at most 2⁶⁰ virtual intervals per entry and a
+separate literal population for checking the counting rule.
+
+**2b · Physical interpretation.** Determine what geometry follows
+from the pair comparison and the density of shared responses.
+Derive a local spatial area and fixed-volume implication on the
+same cuts. Check whether the alternate clock can preserve that
+order. Name each transfer needed to apply the result to independent
+freely propagating clocks or to rest energy. Test whether a neutral
+and a charged comparator would have to see the same rate.
