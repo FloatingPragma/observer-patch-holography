@@ -1,5 +1,14 @@
 # Three simultaneous signs on the v5 ten-home release
 
+[Three groups after any delay](THREE_GROUPS.md) ·
+[Direct comparison with a split preparation](TRIPLE_CHECK.md) ·
+[One local detector on four lines](../row_14/BLIND_LINES.md)
+
+With all nine links released, three groups can recur even from
+separated starts. At count eight a split launch groups more often
+than its N line but has zero matching colour triples. The N line
+gives them on 15.4% of attempts.
+
 [Electric and colour tests against independent fragments](fragment_floor.md) · [Separation in four projected views](projected_split.md)
 
 [Five reports test the cost of separation](gap_channel.md) · [Compare the internal clocks](../row_14/LINE_CLOCKS.md)

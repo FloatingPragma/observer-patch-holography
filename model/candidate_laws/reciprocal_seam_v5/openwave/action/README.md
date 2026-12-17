@@ -1,5 +1,9 @@
 # Does the price on a charged link affect another encounter?
 
+[Compare the two ends after subtracting single transfers](paired_kernel.md).
+Changing the stopping rule reverses the extra contribution to the inverse
+response. A constant electric coefficient still fits both readings.
+
 [Three contact modes](cut_modes.md) · [A two-charge interaction](site_free.md) · [A check on the boundary contribution](site_gate.md) · [A phase measurement at the same entrance](site_phase.md)
 
 [Recover both phases from two moving tags](feedback.md) · [Predict a third return on another guide](reverse_step.md)

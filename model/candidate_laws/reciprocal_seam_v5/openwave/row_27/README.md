@@ -1,5 +1,14 @@
 # OW-27 · One signal, its direction and a clock
 
+[Compare opposite light returns](opposite_light.md). Under the proposed
+central calibration, delay and bending predict the same limiting X/Y
+ratio. Physical light, a matched beam area and a free clock remain open.
+
+[One pulse at both ends](end_range.md). Two holders recover arrivals
+at visits five and seven. Three consecutive colour readings fix the
+relative visit count. Equal time per contact and a common distance
+rule fail the mirror comparison in all 28 views.
+
 [One clock and a moving mirror](../row_26/RADAR.md) · [Three observers on one light ray](../row_26/OPTICAL_RAY.md) · [A second azimuth gap held back](../row_26/THREE_ARC.md)
 
 U can [predict what T records](../row_26/SHORT_CLOCK.md). Its [probe signs](../row_26/RAY_TRANSPORT.md) fail a light-direction test. A matched light path and calibrated durations remain open.

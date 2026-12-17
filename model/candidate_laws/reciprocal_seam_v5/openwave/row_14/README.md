@@ -1,5 +1,15 @@
 # Which record changes the sign at the neutral centre?
 
+[Before and after one visit](BLIND_LINES.md). Two readings at 1557806464
+forecast the four-line price and the charge profile. An earlier unread
+record can preserve the detector statistics and change that price.
+[Eight further probabilities](CROSS_LINES.md) recover the missing
+phase comparisons across the two arms using a shared preparation.
+
+[Balance the two end transfers](BALANCED_VISIT.md). Their mean switch
+cost cancels. A later energy difference survives and changes sign
+with an earlier phase. The companion still affects this measurement.
+
 [An electric threshold and two colour checks predict five signs](../row_13/fragment_floor.md) · [What four projected views can separate](../row_13/projected_split.md)
 
 [Can the same clock price both excitations?](LINE_CLOCKS.md) · [Cost of opening a gap](../row_13/gap_channel.md)
