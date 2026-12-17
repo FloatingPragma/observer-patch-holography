@@ -5,7 +5,7 @@ import json
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 
-from .archive import INPUTS, JOB, LAW, ORDER, PREFIX, RECEIPTS, RELEASE, check
+from .archive import INPUTS, JOB, LAW, ORDER, RECEIPTS, RELEASE, check
 from .records import compare, compare_exchanges
 
 
@@ -26,8 +26,8 @@ def run(action, names):
     import boto3
     from botocore.config import Config
 
-    from ...reciprocal_seam.cloud import electric_publish as public
-    from ...reciprocal_seam.cloud import electric_storage as storage
+    from . import electric_storage as storage
+    from . import objects as public
 
     assert __debug__ and action in {"publish", "check", "audit"}
     cfg = Config(
@@ -42,13 +42,11 @@ def run(action, names):
         == storage.ACCOUNT
     )
     client = boto3.client("s3", region_name=storage.REGION, config=cfg)
-    public.SOURCE_ROOT = f"runs/{JOB}/results/"
-    public.DEST_ROOT = PREFIX
 
     def transfer(task):
         key, stamp = task
         if action == "check":
-            where = public.params(storage.BUCKET, public.SOURCE_ROOT + key)
+            where = public.params(storage.BUCKET, public.SOURCE + key)
             public.verify(key, storage.head(client, where), stamp)
         else:
             public.promote(client, key, stamp, audit_only=(action == "audit"))
@@ -102,7 +100,7 @@ def run(action, names):
             )
             assert verified["bytes"] == files[object_key]["bytes"]
             raw = client.get_object(
-                **public.params(storage.BUCKET, public.SOURCE_ROOT + object_key)
+                **public.params(storage.BUCKET, public.SOURCE + object_key)
             )["Body"].read()
             assert sha256(raw).hexdigest() == verified["sha256"]
             dest = RECEIPTS / object_key
@@ -128,7 +126,7 @@ def run(action, names):
                 public.verify(
                     key,
                     storage.head(
-                        client, public.params(storage.BUCKET, public.SOURCE_ROOT + key)
+                        client, public.params(storage.BUCKET, public.SOURCE + key)
                     ),
                     stamp,
                 )

@@ -74,7 +74,7 @@ def test_refuse_inconsistent_release(bad):
     if bad == "parent":
         doc["primary_sha256"] = "0" * 64
     elif bad == "other-law":
-        doc["law"] = "reciprocal_seam_v4"
+        doc["law"] = "another_law"
     elif bad == "truncated":
         table[SLICE + "/material/rows.u8"]["bytes"] -= 1
     elif bad == "omission":
