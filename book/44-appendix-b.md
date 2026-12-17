@@ -218,7 +218,7 @@ Anode and cathode name a direction and a doorway. They say nothing whatever abou
 
 **Selector.** What settles an ambiguous fiber, where every record in existence is already satisfied and repair has nothing left to bite on. Which repair law gets run by the observers capable of running one is a selector.
 
-**Self-reference.** The demand that a universe explain itself, written $T(U) = U$: recover its rules from its records, build the machine that runs them, and the same universe comes back, builders included. Every consistent solution is a valid universe. Ours is the sphere split 202 times.
+**Self-reference.** The demand that a universe explain itself, written $T(U) = U$: recover its rules from its records, build the machine that runs them, and the same universe comes back, builders included. Every consistent solution is a valid universe. The hypothesis is that ours is the sphere split 202 times; OPH shows that the world emerging there would be indistinguishable, to its observers, from ours.
 
 **Spacetime.** The shared order of the observers' records, drawn as a smooth geometry with one time and three directions of space, the three each observer reconstructs from its patch of the screen. Every finite order can be drawn that way, with the curvature chosen by the drawing, and two directions of space or more than three work as well. The same drawing carries every finite network of quantum instruments with all its odds intact, so spacetime and each observer's quantum predictions are two descriptions of one recorded history. Which drawing matches what instruments read in every small region is work in progress.
 

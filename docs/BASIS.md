@@ -45,9 +45,11 @@ never changes. The patterns do.
 
 **5. The Universe reads itself into existence.** The basic equation of OPH is
 self-reference, T(U) = U. A universe that explains itself without breaking the
-laws of logic exists. Ours is the sphere split 202 times, 20 × 4²⁰² ≈ 8.3 × 10¹²²
-native observers, built by advanced layer 2 observers: future humans, seen from
-where we stand.
+laws of logic exists. The hypothesis is that ours is the sphere split 202 times,
+20 × 4²⁰² ≈ 8.3 × 10¹²² native observers, built by advanced layer 2 observers:
+future humans, seen from where we stand. OPH does not prove that we are its
+inhabitants. It shows that the holographic world that emerges in that sphere
+would be indistinguishable, to its observers, from our Universe.
 
 ## What carries each part
 
