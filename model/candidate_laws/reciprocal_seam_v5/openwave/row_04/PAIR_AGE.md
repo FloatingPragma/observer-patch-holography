@@ -56,7 +56,7 @@ reader uses integer bounds in units of $2^{-64}$. Each rounding error
 in the cosine recurrence propagates by a sine ratio of modulus below
 2. With central amplitude below 2, $2k+1$ units cover that recurrence
 and the final rounding. Use A's original intervals at 1 and 2. Tests
-independently enclose the v5 rates at all 90,816 pair and age choices.
+independently enclose the rates at all 90,816 pair and age choices.
 
 For 3,872 rates use half-widths $1.68\,10^{-7}$ at $2^{48}$ trials and
 $2.686\,10^{-6}$ at $2^{40}$. Both round up the simultaneous 99.9%

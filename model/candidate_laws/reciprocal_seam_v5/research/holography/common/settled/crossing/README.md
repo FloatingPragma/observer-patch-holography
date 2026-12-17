@@ -21,7 +21,7 @@ Activate just one additional path at a time.
 
 The two displacements agree in **all 28** placements and are nonparallel to the source. Each is the [line offset](../returns/prefix.json) minus two axial intervals. The seven journal differences are $(-2,-2,-2,-2,2,2,2)$. This checks a matched off-axis comparison. Orthogonality, straight optical propagation and a proper length do not follow. The rank-zero 779–778 pair is absent. The shorter route through 756 would include a terminal double, outside the release rule.
 
-The terminal stock reader starts from the archived initial labels. At each rank retain the possible outputs of the [v5 comparison](../../../../../SPEC.md) with the recorded incoming loads and signed link change. Project each surviving set to each output separately. Allow every compatible input at a missing exterior home. This can only enlarge the alternatives. Intersect with the terminal loads. Every used site has a singleton answer. In particular 548 holds **2**, distinct from 580's **1**. Equal charge cannot justify exchanging their colour identities in a coherent path.
+The terminal stock reader starts from the archived initial labels. At each rank retain the possible outputs of the [comparison](../../../../../SPEC.md) with the recorded incoming loads and signed link change. Project each surviving set to each output separately. Allow every compatible input at a missing exterior home. This can only enlarge the alternatives. Intersect with the terminal loads. Every used site has a singleton answer. In particular 548 holds **2**, distinct from 580's **1**. Equal charge cannot justify exchanging their colour identities in a coherent path.
 
 For a release preserve all internal electric readings. Prepare the same exterior, isolate each eight-site tree and repeat its contacts in the registered layers. These are calculations on prepared copies. The original archive records the primary. It contains no repeated free flights. A receiver's clock counts visits of its own detector contact. Inspect one pair and one local appointment per free copy. The monitored control sharply reads all outgoing positions after every layer and averages all outcomes.
 
@@ -68,7 +68,7 @@ This rejects the shared conversion for these windows. No measured volume constra
 
 ## Verification
 
-The free probabilities use the v5 ordered sector and an independent sparse exponential. A second calculation uses 208-bit complex balls, assigning each active link its own exact two-state exponential, with the remaining links contributing their electric phases. All reported free detector means and centroid slopes are within $6\cdot10^{-12}$ of the values in the receipt. The interval calculation certifies both strict calibration bounds. These are numerical errors on law predictions, without an empirical sampling claim.
+The free probabilities use the ordered sector and an independent sparse exponential. A second calculation uses 208-bit complex balls, assigning each active link its own exact two-state exponential, with the remaining links contributing their electric phases. All reported free detector means and centroid slopes are within $6\cdot10^{-12}$ of the values in the receipt. The interval calculation certifies both strict calibration bounds. These are numerical errors on law predictions, without an empirical sampling claim.
 
 From RER run
 

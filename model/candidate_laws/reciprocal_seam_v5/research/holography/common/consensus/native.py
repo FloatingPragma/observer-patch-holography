@@ -1,4 +1,4 @@
-"""Full cross-check using the v5 Sector basis after a recorded all-single primary."""
+"""Full cross-check using the Sector basis after a recorded all-single primary."""
 
 import json
 from hashlib import sha256

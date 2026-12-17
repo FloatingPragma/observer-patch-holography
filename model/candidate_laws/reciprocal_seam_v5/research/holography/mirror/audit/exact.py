@@ -1,4 +1,4 @@
-"""Integer Heisenberg audit of the v5 five-station central occupation instrument."""
+"""Integer Heisenberg audit of the five-station central occupation instrument."""
 
 import argparse
 import json

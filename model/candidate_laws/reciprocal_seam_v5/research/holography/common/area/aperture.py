@@ -1,4 +1,4 @@
-"""Flux and dwell at observer 0's radius-two cut of the field-complete v5 tree."""
+"""Flux and dwell at observer 0's radius-two cut of the field-complete tree."""
 
 import json
 import sys
@@ -142,7 +142,7 @@ def theory(field, j):
 
 
 def transfer(reg, field, j):
-    """Read one v5 release list from a common sector based at observer 0."""
+    """Read one release list from a common sector based at observer 0."""
     sites = reg["sites"]
     keys = reg["trees"][0]
     edges = [tuple(sites.index(x) for x in reg["order"][k][1:]) for k in keys]

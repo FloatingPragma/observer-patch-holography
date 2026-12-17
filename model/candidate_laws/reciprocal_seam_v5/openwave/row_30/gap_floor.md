@@ -12,7 +12,7 @@ The gap jumps from zero to a positive minimum on the high-transfer branch.
 ## What the two homes read
 
 Retain the twelve [admitted origins](../world/frames.py), layers and
-supplied matched stops of v5 Level 202, shot 0, `20261216-v5-r13952-02`
+supplied matched stops of Level 202, shot 0, `20261216-v5-r13952-02`
 (manifest digest in the rates). Use one distinct single among equal
 singles. Write $B$ for background charge in thirds, $q$ for background
 minus tag charge. Replace 3 by $q$ in the alternating fields and use

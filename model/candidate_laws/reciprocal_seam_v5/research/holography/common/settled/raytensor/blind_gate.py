@@ -1,4 +1,4 @@
-"""Positive post-launch thinning with two signs from a hidden v5 pilot."""
+"""Positive post-launch thinning with two signs from a hidden pilot."""
 
 import json
 from fractions import Fraction as F

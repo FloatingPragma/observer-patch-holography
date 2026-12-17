@@ -11,7 +11,7 @@
 | −1 | .034829 | .039059 | .049629 | .078814 | .284056 |
 | 0 | .104463 | .105950 | .110290 | .126161 | .300789 |
 
-The [v4 test](../../../reciprocal_seam_v4/openwave/row_30/README.md) used joint terminal phase analysers and an imposed cell ruler. Here the preparations carry relative phases, the terminal questions are local occupations, and observer 0 checks the guide ruler by returns. The v5 wait contributes to the gap.
+The preparations carry relative phases, the terminal questions are local occupations, and observer 0 checks the guide ruler by returns. The wait contributes to the gap.
 
 ## Which records set the ruler?
 

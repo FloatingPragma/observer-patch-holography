@@ -1,12 +1,12 @@
 # Two sources with the same exchange action and different entropy
 
-**2a · Observable prediction.** Two v5 mixtures match the acceptance rate, B and D populations and mean BD exchange action. An auxiliary pair of comparisons predicts **1.275 extra D detections per thousand attempts** in the second mixture. An independent simulated sample gives **1.260**. The exact probabilities predict 1.263. The control excludes explanations based solely on those matched quantities for this measured register.
+**2a · Observable prediction.** Two mixtures match the acceptance rate, B and D populations and mean BD exchange action. An auxiliary pair of comparisons predicts **1.275 extra D detections per thousand attempts** in the second mixture. An independent simulated sample gives **1.260**. The exact probabilities predict 1.263. The control excludes explanations based solely on those matched quantities for this measured register.
 
 [Preparation and replay](README.md) · [Unmarked release](free.py) · [Local reader](quantum.py) · [Interval calculation](certify.py) · [Matched mixtures](held.py) · [Counts](held.json) · [Checks](test_field.py)
 
 ## The regional record
 
-Use the [eight recorded homes and fixed exterior](README.md#which-readings-belong-to-the-archive) of v5 Level 202 shot 0. Retain the sharp primary tapes. On each fresh preparation run the three layers per pass without intermediate marks. Just before the final pair of arms at pass $n$, select zero charge on C,A,B,D. The selection probability $g$ can depend on the mixture. Keep the misses. Within the accepted sample, distinguish a single outside BD from one at B or D. The latter two alternatives can interfere. Six different assignments of the outer positive labels remain. The detector does not read which one occurred.
+Use the [eight recorded homes and fixed exterior](README.md#which-readings-belong-to-the-archive) of Level 202 shot 0. Retain the sharp primary tapes. On each fresh preparation run the three layers per pass without intermediate marks. Just before the final pair of arms at pass $n$, select zero charge on C,A,B,D. The selection probability $g$ can depend on the mixture. Keep the misses. Within the accepted sample, distinguish a single outside BD from one at B or D. The latter two alternatives can interfere. Six different assignments of the outer positive labels remain. The detector does not read which one occurred.
 
 Write $N$ for the conditional BD occupation and $Z$ for B minus D. With $b_i,d_i$ the amplitudes for a common outside assignment, let $X+iY=2\sum_i\overline b_i d_i/g$, including mixture weights in the sum. The regional matrix that summarizes the detector probabilities is
 $$

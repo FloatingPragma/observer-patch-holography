@@ -1,1 +1,1 @@
-"""Finite clock comparisons on the registered v5 receiver histories."""
+"""Finite clock comparisons on the registered receiver histories."""

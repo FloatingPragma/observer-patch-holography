@@ -9,7 +9,7 @@ appointments on HY. Its two questions do not establish two proper clocks.
 The [test](test_probe_geometry.py) checks the manifest and extract pins
 in the [material receipt](material_rate.json) against the
 [111-home panel](../../research/holography/common/settled/returns/sites.json)
-of Level 202 v5 job `20261216-v5-r13952-02`, shot zero, fork 204.
+of Level 202 job `20261216-v5-r13952-02`, shot zero, fork 204.
 Add 1600534000 to DBACXZUTHY = 782,777,730,731,728,776,729,550,556,559.
 C here is home 731. Subtract its displayed position separately in each
 of the [28 views](../world/lens_archive.py). For either lift the quotient

@@ -114,7 +114,7 @@ def test_certificate():
 
 
 @pytest.mark.skipif(
-    "OPH_V5_OBSERVATIONS" not in os.environ, reason="needs mounted v5 observations"
+    "OPH_V5_OBSERVATIONS" not in os.environ, reason="needs mounted observations"
 )
 def test_archive():
     for record in saved("archive.json")["levels"]:

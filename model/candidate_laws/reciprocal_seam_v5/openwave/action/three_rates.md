@@ -5,7 +5,7 @@ visit and three probabilities suffice to identify the magnitudes of
 both coefficients and their relative sign. No maximum frequency,
 second visit, balanced auxiliary link or short-time approximation
 is needed in the **ideal probability** argument. This is a theorem
-about the v5 prediction. A finite sample still needs error bounds
+about the prediction. A finite sample still needs error bounds
 and an allowed frequency range.
 
 [First two measurements](polarization.md) · [Third measurement](lifts.md)

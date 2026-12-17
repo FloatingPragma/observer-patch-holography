@@ -15,7 +15,7 @@ change that conclusion.
 ## A test outside the complete-component screen
 
 Add 1,565,594,000 to the names. On [Level 202](../../cloud/receipts/level202-r13952/manifest.json)
-v5 shot 0 use the sharp terminal loads and signed electric records.
+shot 0 use the sharp terminal loads and signed electric records.
 In path order B−, B, B+, J = 284, 273, 275, 274 the loads are
 $(1,1,1,0)$, charges $(-3,0,1,0)$ in thirds and successive outward
 internal links $(0,0,1)$ from the archive's zero reference.
@@ -25,7 +25,7 @@ Keep the exterior fixed, including J's double neighbour 286 **and
 B−'s single neighbour 287**. The latter has no four-chart singleton
 registration. Omitting this hold invalidates the four-site prediction.
 
-Apply the [v5 release](../../SPEC.md#release-and-detection) in recorded
+Apply the [release](../../SPEC.md#release-and-detection) in recorded
 order 15, 20, 28 along the path. On separate copies for each stop ask
 each home only whether it is vacant after its own list has repeated
 $n$ times. This gives $n,2n,2n,n$ visits respectively. The clock counts

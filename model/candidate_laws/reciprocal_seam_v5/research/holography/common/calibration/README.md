@@ -8,7 +8,7 @@
 
 ## Same records, separate clocks
 
-Use [v5 Level 202](../../../../cloud/receipts/level202-r13952/manifest.json), job `20261216-v5-r13952-02`, shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The registration comes from the archive. All preparations, releases and detector counts are simulated follow-ups. Add 1,597,150,000 to short addresses. Use the [first-arrival calibration](../echo/PLAN.md) at leaf 1104 to obtain the signed link settings from contrasts 3 and 4. Take each [held cohort](../echo/held.json) with its registered sender, tree and field setting. There are two trees, three field settings and six probes. The common reader works on each of these 36 settings separately.
+Use [Level 202](../../../../cloud/receipts/level202-r13952/manifest.json), job `20261216-v5-r13952-02`, shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The registration comes from the archive. All preparations, releases and detector counts are simulated follow-ups. Add 1,597,150,000 to short addresses. Use the [first-arrival calibration](../echo/PLAN.md) at leaf 1104 to obtain the signed link settings from contrasts 3 and 4. Take each [held cohort](../echo/held.json) with its registered sender, tree and field setting. There are two trees, three field settings and six probes. The common reader works on each of these 36 settings separately.
 
 | Sender | Contrasts in thirds | Cut on early tree | Cut on late tree |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Use the [finite modular action](../../../../../../../paper/executable_observer_c
 $$
 r_k\propto e^{-\phi_k/T},\qquad \rho_T=V\,{\rm diag}(r_k)V^\dagger.
 $$
-Then $\rho_T^{iT}$ equals $U^\dagger$ up to a scalar. The task is to prepare this reference using local comparisons. The following protocol extends the [post-hit construction](../../../../../reciprocal_seam_v4/research/carrier_motion/pace_clock.md).
+Then $\rho_T^{iT}$ equals $U^\dagger$ up to a scalar. The task is to prepare this reference using local comparisons. The following protocol does this.
 
 Choose a station and one of two continuations according to the recorded weights. Repeat the selected preparation until the tag is present at that station. Use the best of the five registered appointments at that location. Every selected frequency has lower bound .0007. Conditioning on a hit selects a unique word with the matching links. Continue for five returns and either leave the copy alone or ask at 1119 whether the tag is there and pool both answers. Select the protocol before rejection sampling and repeat that choice until success, so unequal acceptance rates do not change the desired mixing probabilities.
 

@@ -12,7 +12,7 @@ counted with the same exposure on the complete neutral apparatus.
 
 Use the last four [admitted homes](GUIDE.md) 1557806848, 1557806851,
 1557806850, 1557806862. They share the [seven receivers' records](../world/README.md)
-of Level 202 v5 job `20261216-v5-r13952-02`, shot 0, manifest SHA-256
+of Level 202 job `20261216-v5-r13952-02`, shot 0, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The archive supplies addresses and contact ranks 4,5,43. These are
 new simulations with supplied isolation and matched release counts,
@@ -55,7 +55,7 @@ z=e^{-i(5g+38\chi)}[\cos w-i(4\chi/w)\sin w],
 $$
 
 A stays unchanged. The last holder's positive frequency
-$(1-|z|^2)/2=.249880716$ agrees with the full v5 release to
+$(1-|z|^2)/2=.249880716$ agrees with the full release to
 $10^{-12}$. This is a held charge prediction. A mixture gives the
 same sharp result.
 
@@ -101,7 +101,6 @@ exposure, including on the coherent quartet and any balanced reference.
 On the nine alone N minus P changes by $-3\xi$ per comparison.
 This is a freedom in assigning parts of a measured total. It does
 not alter the [registered generator](../../SPEC.md#release-and-detection).
-See the [earlier fixed-inventory control](../../../reciprocal_seam_v4/openwave/row_15/companion_gap.md).
 An independent phase or work standard for a net charge relative to
 its supplier, or a verified differential exposure to the full local
 price, would have to constrain this direction. The records establish

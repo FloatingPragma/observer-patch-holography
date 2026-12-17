@@ -1,4 +1,4 @@
-"""Check integer primal and Farkas witnesses with Arb on the 98 v5 field pairs."""
+"""Check integer primal and Farkas witnesses with Arb on the 98 field pairs."""
 
 import argparse
 import json

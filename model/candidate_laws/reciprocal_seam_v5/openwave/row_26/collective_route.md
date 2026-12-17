@@ -6,7 +6,7 @@ one unlabelled delivery cannot give the required public journal under
 classical choice suffice **if a joint projective measurement of both
 deliveries is available**. The [three-delivery reader](route_prefix.py)
 uses separate inverse operations and classical comparisons. The
-joint measurement below is a mathematical control. No v5 construction
+joint measurement below is a mathematical control. No construction
 of that joint operation is claimed.
 
 The target specifies the whole distribution **on each of the six

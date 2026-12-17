@@ -1,4 +1,4 @@
-"""Run the registered v5 sector and optionally the Collider multinomial backend."""
+"""Run the registered sector and optionally the Collider multinomial backend."""
 
 import argparse
 import json

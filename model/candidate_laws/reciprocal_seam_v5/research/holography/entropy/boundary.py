@@ -1,4 +1,4 @@
-"""Compare a v5 source report to an independently acquired sibling reading."""
+"""Compare a source report to an independently acquired sibling reading."""
 
 import argparse
 import json

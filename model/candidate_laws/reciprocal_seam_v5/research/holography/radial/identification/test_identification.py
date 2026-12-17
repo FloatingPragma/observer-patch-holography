@@ -1,4 +1,4 @@
-"""Checks for the independently replayable v5 carrier comparison."""
+"""Checks for the independently replayable carrier comparison."""
 
 import json
 

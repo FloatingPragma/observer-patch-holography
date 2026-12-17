@@ -1,4 +1,4 @@
-"""Occupied rim return protocol at both 1113-centred balls on the joint v5 chart."""
+"""Occupied rim return protocol at both 1113-centred balls on the joint chart."""
 
 import json
 from fractions import Fraction as F

@@ -1,7 +1,6 @@
 # A single held comparison decides three or four directions
 
-**2b · Observer perspective and consensus.** On complete Reciprocal Seam
-v5 spheres, three independent real coordinates with any common norm
+**2b · Observer perspective and consensus.** On complete spheres of the reciprocal seam law, three independent real coordinates with any common norm
 predict an exact delay between two named observers. The held comparison
 rejects three coordinates at **3,852 of 3,915 eligible centres**.
 Every rejection admits four maximum coordinates. Every other selected

@@ -1,6 +1,6 @@
 # A signed difference from two neighbouring programmes
 
-**2a · Ordered AC follow-up.** Use v5 World fork 204, Level 202
+**2a · Ordered AC follow-up.** Use World fork 204, Level 202
 `20261216-v5-r13952-02`, shot 0. A and C are 1600534730 and 1600534731
 on the [registered path](../../research/holography/common/settled/sky/METRIC.md).
 On each fresh offer write admission or blank, and on admission a polar

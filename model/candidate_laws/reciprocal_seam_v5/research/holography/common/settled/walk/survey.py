@@ -1,4 +1,4 @@
-"""Two controls for a monitored neutral signal on v5: home acknowledgements and hidden excursions."""
+"""Two controls for a monitored neutral signal on the law: home acknowledgements and hidden excursions."""
 
 import argparse
 import json
@@ -67,7 +67,7 @@ def sources(mounted=False):
 
 
 def register(names, ranks):
-    """Check every full v5 release layer on either incident start and on all waits."""
+    """Check every full release layer on either incident start and on all waits."""
     edges = sorted(pairwise(range(len(names))), key=lambda ij: ranks[ij[0]])
     s = dynamics.Sector(
         edges, {h: 4 * int(h == 0) for h in range(len(names))}, [0] * len(edges)

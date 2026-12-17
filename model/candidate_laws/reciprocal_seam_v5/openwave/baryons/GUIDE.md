@@ -1,12 +1,12 @@
-# Can observers on the earlier matter guide count their own distances?
+# Can observers on the matter guide count their own distances?
 
-**2a → 2b.** All ten addresses from the earlier [OW-13 apparatus](../../../reciprocal_seam_v4/openwave/row_13/steady_pair.md)
-occur in the v5 Level 202 records. Their nine priority ranks agree.
+**2a → 2b.** All ten addresses of the [OW-13 apparatus](../row_13/CALIBRATION.md)
+occur in the Level 202 records with the same nine priority ranks.
 Four pairs are indistinguishable by the seven initial delivery counts
 alone. On a separate release the two end observers distinguish every
 seat by measuring changes in a terminal charge frequency.
 
-[Bounded v5 extract](guide.json) · [Reader](guide.py) · [All 36 replies](ruler.json) · [Checks](test_guide.py)
+[Bounded extract](guide.json) · [Reader](guide.py) · [All 36 replies](ruler.json) · [Checks](test_guide.py)
 
 ## What comes from the archive
 

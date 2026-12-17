@@ -65,7 +65,7 @@ from the incoherent one-contact hop at 5–6. Every outcome counts.
 
 On independently stopped copies before each layer sum the nine
 $E_j^2/108$ means and $\pi/2$ times each active odd swap rate, in
-radians per matched comparison under the [v5 convention](../../SPEC.md#release-and-detection).
+radians per matched comparison under the [convention](../../SPEC.md#release-and-detection).
 This uses a supplied joint odd analyser on the words and links.
 The full score $D$ is the sum over these four stops.
 

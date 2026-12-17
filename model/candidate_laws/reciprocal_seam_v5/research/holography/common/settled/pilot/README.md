@@ -8,7 +8,7 @@
 
 ## One extra home and a fixed preparation
 
-Use [v5 Level 202](../../../../../cloud/receipts/level202-r13952/manifest.json), job 20261216-v5-r13952-02, shot zero, SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. All 249 neutral-on-vacancy forks in the [compact records](../relay/examples.npz) have a distinct enrolled predecessor E of A. None of those 249 extra indices belongs to a saved fork. In the first example A,B,C,D are 1365493789, 1365493791, 1365493786, 1365493788. E is the peer at A's earlier appointment, joined row 1207468. The four service order keys are 36, 37, 38 and 40. These keys select the order.
+Use [Level 202](../../../../../cloud/receipts/level202-r13952/manifest.json), job 20261216-v5-r13952-02, shot zero, SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. All 249 neutral-on-vacancy forks in the [compact records](../relay/examples.npz) have a distinct enrolled predecessor E of A. None of those 249 extra indices belongs to a saved fork. In the first example A,B,C,D are 1365493789, 1365493791, 1365493786, 1365493788. E is the peer at A's earlier appointment, joined row 1207468. The four service order keys are 36, 37, 38 and 40. These keys select the order.
 
 Prepare fresh copies of the five-home tree with four blank links and a fixed exterior for each pilot. E has label 1 or 5, charge $q=1$ or $-3$ in thirds. A has label 4. B,C,D are vacant. This additional stock and the isolation are supplied. In particular, the archive at A's earlier appointment had a signed change of +3 on 123 panels and zero on 126. The pilot comparison changes that preparation. No charged fifth stock on the archive is inferred.
 

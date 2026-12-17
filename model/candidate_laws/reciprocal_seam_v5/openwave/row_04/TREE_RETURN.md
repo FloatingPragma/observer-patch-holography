@@ -16,7 +16,7 @@ arbitrarily late stops on a finite tree.
 ## Which histories enter?
 
 **2b.** Use the [twelve complete paths](FIELD_SITES.md) of the Level
-202 v5 [manifest](../../cloud/receipts/level202-r13952/manifest.json),
+202 [manifest](../../cloud/receipts/level202-r13952/manifest.json),
 `20261216-v5-r13952-02`, shot 0, SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 All seven receivers agree on the names of the 38 active positions and
@@ -87,7 +87,7 @@ from visits 1 and 2 on 1510291373–1510291365 and 1510635666–1510630497.
 Use common exposure, $g>0$ and the short frequency branch. The magnitudes
 are $.785398182\pm.000000266$ and $.009259188\pm.000000701$ respectively
 for $g$ and $\chi$. An isolated pair gives no relative sign or waiting
-rate. Fix the v5 choice for this forecast. Compare retrospectively with
+rate. Fix the choice for this forecast. Compare retrospectively with
 the sharp trials from the [third-home study](FIELD_FORECAST.md).
 Five paths occur twice with separate draws. These are 17 banks on
 twelve paths. Each bank uses 262,144 copies.

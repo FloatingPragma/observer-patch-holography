@@ -1,6 +1,6 @@
 # A clock test using only location reports
 
-**2a · What the observers can exclude.** On the field-complete v5 tree, a source change on link 11 or 15 changes the registered motion in a way that no random choice of elapsed time for a common autonomous reference clock can reproduce. This statement concerns the 15-location sector with the same identification of sharp reports. A second comparison of opposite charges also excludes common changes of the individual pulse durations with the reference fields held fixed.
+**2a · What the observers can exclude.** On the field-complete tree, a source change on link 11 or 15 changes the registered motion in a way that no random choice of elapsed time for a common autonomous reference clock can reproduce. This statement concerns the 15-location sector with the same identification of sharp reports. A second comparison of opposite charges also excludes common changes of the individual pulse durations with the reference fields held fixed.
 
 **2b · What follows for the rim.** The local 796→790 change predicts both decreases of the measured radius-two entrance flux. The registered electric action explains the clock test and the flux changes at fixed exposure. A simultaneous gravitational rate effect remains possible. Neither the flux nor the contact duration has been identified with a proper spacetime reading.
 
@@ -8,7 +8,7 @@
 
 ## One launch and two location readings
 
-Use [the v5 opening](../../consensus/README.md) and the [radius-two experiment](../../area/README.md), job `20261216-v5-r13952-02`, Level 202 shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1,597,150,000 to home numbers. Release the same tree with links 0 and 6 omitted, keeping the remaining 14 in priority order. The field words 347, 346, 341 and 340 are the $(J,B)=(00,01,10,11)$ alternatives of [the monitored primary](../../stationarity/README.md), with $E_{11}=-3J$ and $E_{15}=-4B$. Word 340 is the archive realization. The entire experiment below is a prepared follow-up.
+Use [the opening](../../consensus/README.md) and the [radius-two experiment](../../area/README.md), job `20261216-v5-r13952-02`, Level 202 shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1,597,150,000 to home numbers. Release the same tree with links 0 and 6 omitted, keeping the remaining 14 in priority order. The field words 347, 346, 341 and 340 are the $(J,B)=(00,01,10,11)$ alternatives of [the monitored primary](../../stationarity/README.md), with $E_{11}=-3J$ and $E_{15}=-4B$. Word 340 is the archive realization. The entire experiment below is a prepared follow-up.
 
 Observer 0 at 1118 launches tag 5 among 1, then on different copies 1 among 5 and 2 among 1. These are contrasts $+4,-4,0$. Keep the opening fields of each panel. The all-single primary retains them. Ask all homes who holds the tag after three coherent contact lists. Keep the answers, then ask again after one further list. The control waits two further lists with no intervening question. A list ends at the observer's last visit to its own enrolled neighbours. Remaining disjoint contacts leave that answer unchanged. In the ordinary run 796 counts 3 and 4 visits, 790 counts 6 and 8, and observer 0 counts 9 and 12. The order and phase of the lists are supplied.
 

@@ -1,1 +1,1 @@
-"""OpenWave comparisons in the official v5 receipt reconstruction."""
+"""OpenWave comparisons in the official receipt reconstruction."""

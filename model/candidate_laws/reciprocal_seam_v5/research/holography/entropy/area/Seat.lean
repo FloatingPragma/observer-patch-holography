@@ -5,7 +5,7 @@ import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Ring
 import Mathlib.Util.AssertNoSorry
 
-/-! Fixed-volume obstructions for two Euclidean readings of the booked v5 angular assay.
+/-! Fixed-volume obstructions for two Euclidean readings of the booked angular assay.
 No physical volume, straight ray or proper area calibration is inferred here. -/
 
 namespace V5Seat

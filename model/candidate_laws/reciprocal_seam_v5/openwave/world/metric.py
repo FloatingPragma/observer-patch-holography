@@ -1,4 +1,4 @@
-"""A conditional radial comparison. No metric enters the v5 release."""
+"""A conditional radial comparison. No metric enters the release."""
 
 import json
 from fractions import Fraction as F

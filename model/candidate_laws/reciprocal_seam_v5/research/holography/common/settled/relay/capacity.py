@@ -1,4 +1,4 @@
-"""Verify the two OPH implications together with the v5 capacity argument."""
+"""Verify the two OPH implications together with the capacity argument."""
 
 import subprocess
 from pathlib import Path

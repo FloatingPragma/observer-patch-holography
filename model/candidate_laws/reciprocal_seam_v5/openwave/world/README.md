@@ -1,4 +1,4 @@
-# OpenWave measurements inside the v5 holographic world
+# OpenWave measurements inside the holographic world
 
 [One more exterior bit](fork_capacity.md) changes the capacity required on the same five-home experiment. The restricted primary count cannot account for every later record at unchanged area.
 
@@ -36,7 +36,7 @@ The opening time is never used as a duration for free motion.
 
 ## One count and three coordinates
 
-Use the [published v5 run](../../cloud/receipts/level202-r13952/manifest.json)
+Use the [published run](../../cloud/receipts/level202-r13952/manifest.json)
 `20261216-v5-r13952-02`, Level 202 radius 13,952, seed 2026120202,
 shot zero, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.

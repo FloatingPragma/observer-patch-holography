@@ -23,7 +23,7 @@ count and spatial triple. The triple alone can coincide. Keep the isolated
 guide, two links per echo-calibrated cell and the matched continuing
 records from the earlier test. Opening counts supply no elapsed time.
 
-**2a · Prepared follow-up.** Use the [same v5 release](../../SPEC.md#release-and-detection),
+**2a · Prepared follow-up.** Use the [same release](../../SPEC.md#release-and-detection),
 a single 5 among 4s, and the earlier held exterior for either field.
 On fresh copies use just the even seats for 790 or just the odd seats
 for 796 immediately after the first A. In cell $j=0,\ldots,5$ the amplitude

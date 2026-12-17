@@ -1,4 +1,4 @@
-# Three simultaneous signs on the v5 ten-home release
+# Three simultaneous signs on the ten-home release
 
 [Electric and colour tests against independent fragments](fragment_floor.md) · [Separation in four projected views](projected_split.md)
 
@@ -18,9 +18,9 @@ conclusions tolerate some leakage outside the prepared motions.
 [Sector identification](embedding.py) · [Calculation](lines.py) ·
 [Probabilities](lines.json) · [Checks](test_lines.py) · [Review](REVIEW.md)
 
-## The exact preparation and the v5 record
+## The exact preparation and the record
 
-The [ten records](../baryons/guide.json) come from the Level 202 v5 job
+The [ten records](../baryons/guide.json) come from the Level 202 job
 `20261216-v5-r13952-02`, seed 2026120202, shot zero, radius 13,952,
 manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
@@ -34,7 +34,7 @@ seats 1 and 6 and all external contacts withheld. Seat 8 started double
 in the archive. Here **every seat starts single**. These are prepared
 follow-ups. Use zero exterior, parked faces, two of each label 1 through
 5, and oriented path fields equal to the cumulative charge in thirds.
-In the [v5 implementation](../../dynamics.py), permute words into sorted
+In the [implementation](../../dynamics.py), permute words into sorted
 address order and links into priority order. On release count four local
 records per sweep including waits. In order, the matched links by
 zero-based left seat are A (6,2), B (7,1,5), C (4,8,0), D (3).
@@ -61,10 +61,10 @@ leaves the others unchanged. This proves the 6,300-dimensional subspace
 is invariant under each exchange and the squared-field term. The
 [check](embedding.py) identifies all nine swap matrices, columns of
 the colour frame and every squared cut with the
-[earlier numerical representation](../../../reciprocal_seam_v4/openwave/row_13/steady_pair.py).
-Thus each [v5 layer](../../SPEC.md#release-and-detection), including
+[numerical representation](../../base/calendar.py).
+Thus each [layer](../../SPEC.md#release-and-detection), including
 waits, is represented there exactly by linearity and exponentiation.
-The two archives differ. Only the matrix calculation transfers.
+Only this matrix calculation enters from the calibration.
 
 ## Three terminal questions and one price
 
@@ -81,13 +81,13 @@ add the squared cuts divided by 108 and π/2 times each active odd
 frequency. Call the pulled-back sum D. For sweep U with distinct-phase
 projectors P, F = Σ P D P gives the stationary mean in radians per
 sweep. It commutes with U. Carry F to each offset by conjugation with the
-actual prefix. The [spectral check](../../../reciprocal_seam_v4/openwave/row_13/steady_floor.md)
+actual prefix. The [spectral check](CALIBRATION.md#numerical-scope)
 calibrates the true lines, with the following comparisons.
 
 * Withhold one dividing exchange throughout, retaining the electric
   waits and original four-count appointments. Give each side three
   alternating positives, one lower and its share of the uppers. The
-  [independent stationary minima](../../../reciprocal_seam_v4/openwave/row_13/steady_bridge.md)
+  [independent stationary minima](CALIBRATION.md#the-conserved-price)
   for 4+6, 5+5 and 6+4 are 4.284052, 4.105034 and 4.284052.
   They add even for entangled sides since the two local means add at
   every sweep. The ordering of two fixed inputs reverses between the
@@ -140,7 +140,7 @@ orbit check gives four times the equality form equal to the form of
 I plus the last rank swap when both seats are positive, and zero otherwise.
 Just after A compare the .072 lower bound with **less than .061** if
 the preparation was entirely split across a neutral cut zero to eleven
-counts earlier. The [earlier comparison](../../../reciprocal_seam_v4/openwave/row_13/steady_end.md)
+counts earlier. The [end comparison](CALIBRATION.md#what-two-end-homes-can-exclude)
 bounds the compressed effect on all 720 eligible layouts by absolute row
 sums. At lag twelve the neutral layout 1 5 4 1 4 1 | 5 1 1 1, where
 1 denotes a positive rank in the alternating triple, gives **.164591**
@@ -161,7 +161,7 @@ inputs, delay D by a sum of 21 independent uniform draws from 0 through
 2/(40,000,000 × 1.58×10⁻⁷), by geometric summation and the calibrated
 minimum phase chord. With ‖D‖ < 21 the total operator bias is below
 5×10⁻⁶ by row sums. This is a finite sufficiency bound, far beyond the
-archive. The [short delay](../../../reciprocal_seam_v4/openwave/row_13/steady_floor.md#a-shortest-finite-delay-protocol-on-the-four-lines)
+archive. The [short delay](CALIBRATION.md#a-delay-that-reads-f-directly)
 through 29 sweeps only works here with independently guaranteed
 four-line support.
 

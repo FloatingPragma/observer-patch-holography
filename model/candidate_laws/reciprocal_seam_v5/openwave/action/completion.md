@@ -12,7 +12,7 @@ slope from the sum of the three marginal entropies.
 
 ## A separate pair of detectors
 
-Use v5 Level 202 job `20261216-v5-r13952-02`, seed 2026120202, shot zero,
+Use Level 202 job `20261216-v5-r13952-02`, seed 2026120202, shot zero,
 manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Add 1597150000 to short names. The [shared records](../world/frames.py)
 identify each home. These are simulated follow-ups with supplied

@@ -6,7 +6,7 @@ no-hit frequencies at [H and Y](material_rate.md) within .000031. A
 coherent alternative preserves the inverse readings and mean delivery
 price yet reverses the middle waiting contrast at both receivers.
 
-Use World fork 204, v5 job `20261216-v5-r13952-02`, shot 0. The
+Use World fork 204, job `20261216-v5-r13952-02`, shot 0. The
 [replay](blind_wait.py) checks matching manifest and extract digests,
 the eight homes and the two 54-visit words. Both instruments receive
 the centre or plus program and a letter $d=(D-B)/\sqrt2$,

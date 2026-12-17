@@ -1,4 +1,4 @@
-"""Predict unread electric records in the v5 world from terminal pair readings."""
+"""Predict unread electric records in the world from terminal pair readings."""
 
 import json
 from collections import defaultdict
@@ -79,7 +79,7 @@ def differences(cuts, before, after):
 
 
 def trial(g, reference, arm, companion, radius):
-    # Same v5 stationary preparation as the charge experiment. No measured
+    # Same stationary preparation as the charge experiment. No measured
     # site charges, bin histograms or count-three data enter the predictor.
     x, _ = profile.line(g, reference, arm, companion)
     cuts = g.data[-1][:, :9]

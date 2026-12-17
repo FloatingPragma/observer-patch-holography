@@ -1,6 +1,6 @@
 # How much expansion can the recorded passages admit?
 
-**2a · Local signal.** On two seven-station v5 guides, a sender chooses whether to measure its load once. The outcome stays at home. The remote observer's terminal load probabilities reveal the choice. The three observers can align the two experiments using undisturbed local measurements and then predict **all 15 first changes** on the second route. One change in how the centre marks a passage breaks agreement.
+**2a · Local signal.** On two seven-station guides, a sender chooses whether to measure its load once. The outcome stays at home. The remote observer's terminal load probabilities reveal the choice. The three observers can align the two experiments using undisturbed local measurements and then predict **all 15 first changes** on the second route. One change in how the centre marks a passage breaks agreement.
 
 **2b · Conditional growth bound.** If those first changes bracket prompt optical access, the senders and receivers are comoving, and successive marks of L have constant proper duration $\delta_L$, any noncontracting scale factor satisfies
 $$
@@ -12,7 +12,7 @@ An exponentially expanding model then needs $H\delta_L<0.000655892139$ by the st
 
 ## What is measured
 
-Use [v5 Level 202](../../../../cloud/receipts/level202-r13952/manifest.json), radius 13,952, job 20261216-v5-r13952-02, seed 2026120202, shot 0. The manifest SHA-256 is `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive supplies the contact registration. The loads below are **simulated follow-ups**, using the [v5 recorded primary and free release](../../../../SPEC.md#release-and-detection). We keep the same endpoints and route selection as the two phase and motion panels. In station order these are
+Use [Level 202](../../../../cloud/receipts/level202-r13952/manifest.json), radius 13,952, job 20261216-v5-r13952-02, seed 2026120202, shot 0. The manifest SHA-256 is `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive supplies the contact registration. The loads below are **simulated follow-ups**, using the [recorded primary and free release](../../../../SPEC.md#release-and-detection). We keep the same endpoints and route selection as the two phase and motion panels. In station order these are
 
 | Guide | L | 1 | 2 | Observer 0, C | 4 | 5 | R |
 |---|---|---|---|---|---|---|---|
@@ -23,7 +23,7 @@ The [reader](pulses.py) checks both sides of every contact and recovers their or
 $$
 \tfrac12\begin{pmatrix}1-i&1+i\\1+i&1-i\end{pmatrix}.
 $$
-This is the exact v5 swap exponential in this sector. Disjoint gates commute. The number of disjoint layers differs between routes.
+This is the exact swap exponential in this sector. Disjoint gates commute. The number of disjoint layers differs between routes.
 
 Each endpoint marks its own service. C marks its service toward R. Label the first such passage after primary by 1 at each holder. A trial stops at a named receiver's mark. On matched copies the sender either does nothing or makes one sharp local load measurement at an earlier mark and discards the outcome. This supplies a local intervention with no change to subsequent offers. All other propagation is unmonitored. Repeating the trial at a different stop requires a fresh copy.
 
@@ -50,9 +50,9 @@ There is a structural reason. For each edge in the first sequence match occurren
 
 ## Can the observers share modular units?
 
-[Phase reader](phase.py) · [Earlier hit-mixture construction](../../../../../reciprocal_seam_v4/research/carrier_motion/pace_clock.md) · [Surface history reconstruction](../../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SurfaceHistoryReconstruction.lean)
+[Phase reader](phase.py) · [Surface history reconstruction](../../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/SurfaceHistoryReconstruction.lean)
 
-The phase calibration uses the same v5 guides on **separate coherent calibration copies**. The supplied uniform neutral mode $u$ and the normalized contrast $q_i=(e_i-u/\sqrt7)/\sqrt{6/7}$ at the sending station give the four launches $(u+zq_i)/\sqrt2$ for $z=1,i,-1,-i$. From the destination's occupations form
+The phase calibration uses the same guides on **separate coherent calibration copies**. The supplied uniform neutral mode $u$ and the normalized contrast $q_i=(e_i-u/\sqrt7)/\sqrt{6/7}$ at the sending station give the four launches $(u+zq_i)/\sqrt2$ for $z=1,i,-1,-i$. From the destination's occupations form
 $$
 m_n=\tfrac17+\tfrac{\sqrt6}{2}\left[(p_1-p_{-1})+i(p_{-i}-p_i)\right].
 $$

@@ -4,7 +4,7 @@
 
 **2b · Shared observation.** Observer 0 (C) and B have the very same ordered slots 10, 3, 1 in the Level 202 material registration. Their neighbours' reports preclude using identical equiangular bearings at both ends in the common clock reconstruction. The conclusion holds in every Euclidean spatial dimension. The registration is a property of the apparatus. Whether its ports actually give physical bearings is the hypothesis being tested.
 
-The observations are on v5 shot 0, job `20261216-v5-r13952-02`, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. [Archive extraction](read.py) verifies the full keys, neighbour and port files, takes their eight-byte keys at the seven panel offsets, and checks the addressed slot against the supplier report. Use C's three neighbours $A_0,A_1,A_2$ and B's first two $B^-,B^+$. The [journal comparison](../certificate.json) is reciprocal.
+The observations are on shot 0, job `20261216-v5-r13952-02`, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. [Archive extraction](read.py) verifies the full keys, neighbour and port files, takes their eight-byte keys at the seven panel offsets, and checks the addressed slot against the supplier report. Use C's three neighbours $A_0,A_1,A_2$ and B's first two $B^-,B^+$. The [journal comparison](../certificate.json) is reciprocal.
 
 | Pair | First count in either direction |
 |---|---:|

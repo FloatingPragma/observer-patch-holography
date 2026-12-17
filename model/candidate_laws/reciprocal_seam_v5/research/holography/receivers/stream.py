@@ -1,4 +1,4 @@
-"""Join the seven v5 journals on measured origin offsets, retaining record order and all ports."""
+"""Join the seven journals on measured origin offsets, retaining record order and all ports."""
 
 import argparse
 import json

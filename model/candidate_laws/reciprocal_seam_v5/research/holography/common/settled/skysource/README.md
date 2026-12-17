@@ -1,6 +1,6 @@
 # A measured exchange line with the fixed receiver's entropy slope
 
-**2a · Result.** Two neutral signals on the same v5 guide give three exchange readings in **one disjoint exposure**. In units $k=\pi/4$ the readings are $0,2,4$. The middle line, counted with its own price and compared between two probe preparations, gives
+**2a · Result.** Two neutral signals on the same guide give three exchange readings in **one disjoint exposure**. In units $k=\pi/4$ the readings are $0,2,4$. The middle line, counted with its own price and compared between two probe preparations, gives
 $$
  W=-kq|u|^2 .
 $$
@@ -12,7 +12,7 @@ The instrument uses exchange signs, blanks and independently measured filter acc
 
 ## Preparation and records
 
-Use [World fork 204](../sky/METRIC.md), v5 Level 202 shot 0, job 20261216-v5-r13952-02, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [opening](../returns/sites.json) has SHA-256 `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. The continuation is simulated. Add 1600534000 to D,B,A,C,H,J,U = 782,777,730,731,728,776,729.
+Use [World fork 204](../sky/METRIC.md), Level 202 shot 0, job 20261216-v5-r13952-02, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [opening](../returns/sites.json) has SHA-256 `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. The continuation is simulated. Add 1600534000 to D,B,A,C,H,J,U = 782,777,730,731,728,776,729.
 
 1. Prepare the spare neutral on U using the [registered preparation](../sky/report.py) before choosing the trial. The four successful transfers have joint probability 0.999583115465844 on the first attempt. All nine initial positive colour choices agree. Retry on fresh copies before admitting the trial, or multiply every reported rate by this factor and add a preparation failure. The stock used here also serves the communication experiment, so compare on separate copies.
 2. A BD primary gives a blank with probability $1-q$. Only AC supplies a signal. Prepare its independent signed-pole mixture with measured means $u$, apply the selected filter, and use the [permutation](../sky/sky.py) to deliver AC to DB. This frees AC. Bring the spare U to C over the verified zero-field contact. On it independently prepare the same distribution or its pole reversal, with means $v=u$ or $-u$. Apply the **same** filter again. Discard no failed tests. Signal and probe failures have separate entries. The probe is an extra supply per admitted signal, without a second primary incidence factor $q$.

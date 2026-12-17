@@ -1,6 +1,6 @@
 # Which regional entropy can supply the Jacobson comparison?
 
-**2a → 2b.** Use the same 98 pairs and natural conditional weights as the [v5 transfer test](../loggate/README.md). Keep the 15 other signed changes fixed. Count every outcome in these joint instruments.
+**2a → 2b.** Use the same 98 pairs and natural conditional weights as the [transfer test](../loggate/README.md). Keep the 15 other signed changes fixed. Count every outcome in these joint instruments.
 
 1. Signed changes at incident contacts. This includes whether transfer occurred at contact 11.
 2. Add the inside ends' own incoming loads and their terminal loads.

@@ -8,7 +8,7 @@ $1+2\operatorname{atanh}r$. The sign aperture independently measures $r$.
 One retained random priority suffices. Opening no further competition
 gives $1+2r$ on the same apertures and clock.
 
-Use the [registered six homes](README.md), v5 Level 202 job
+Use the [registered six homes](README.md), Level 202 job
 20261216-v5-r13952-02, shot 0, seed 2026120202,
 [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json)
 SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a.

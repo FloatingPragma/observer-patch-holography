@@ -1,4 +1,4 @@
-"""Calibrate against direct v5 propagation without reusing the reduced gate table."""
+"""Calibrate against direct propagation without reusing the reduced gate table."""
 
 import json
 from fractions import Fraction as F

@@ -12,7 +12,7 @@ Use [the eight homes](../journey/electric.py) in the [111-home opening](../retur
 
 Add 1600534000 to the home numbers 550,729,731,730,777,782,783,780. Their indices are 3 through 10. Contact $j$ joins $j$ to $j+1$. The initial electric links are zero except for $F_9=4$. To resolve colours, propagate all possible outputs of the measured primary loads and signed changes in service order. A missing exterior history admits all labels consistent with the incoming load. Keeping separate sets at each home enlarges the alternatives. After intersecting with the terminal loads the eight sets are singletons, giving $(2,1,0,0,0,4,1,2)$.
 
-The archive selected D. As in the [source comparison](../returns/README.md), keep the neutral guard, park E and vary only the placement weight on new primary copies. The neutral 4 is in C,A or B,D, indices 5,6 or 7,8, fair within either arm. Let $x$ be the weight of B,D. The derivative transfers one unit from AC to BD at $x=1/2$. No net stock is added. All repeated pulses below are [v5 follow-ups](../../../../../SPEC.md#release-and-detection).
+The archive selected D. As in the [source comparison](../returns/README.md), keep the neutral guard, park E and vary only the placement weight on new primary copies. The neutral 4 is in C,A or B,D, indices 5,6 or 7,8, fair within either arm. Let $x$ be the weight of B,D. The derivative transfers one unit from AC to BD at $x=1/2$. No net stock is added. All repeated pulses below are [follow-ups](../../../../../SPEC.md#release-and-detection).
 
 ## The pulse beside a charge, independently of entropy
 
@@ -40,7 +40,7 @@ The first row is the registered reading. A 190-bit interval calculation certifie
 
 ## Two actions and one flux
 
-For a sharp pair the activation reading is the generator with the exchange on minus the field-only generator. It is $g$ for unequal labels and zero for equal labels. In [the work reader](../../../../../../reciprocal_seam_v4/dynamics.py) the bank unit is six times the phase. All numbers here are radians. At the unique neutral single, any incident active edge has unequal labels. Let $N_i$ indicate a single at charge zero and $a_i=gN_i$. This is the pulse action that can be activated at the tagged home, measurable on fresh copies by the calibrated pair rule. On every sharp exchange the current is $g$ times the signed passage of this marker. In particular
+For a sharp pair the activation reading is the generator with the exchange on minus the field-only generator. It is $g$ for unequal labels and zero for equal labels. In [the work reader](../../../../../base/release.py) the bank unit is six times the phase. All numbers here are radians. At the unique neutral single, any incident active edge has unequal labels. Let $N_i$ indicate a single at charge zero and $a_i=gN_i$. This is the pulse action that can be activated at the tagged home, measurable on fresh copies by the calibrated pair rule. On every sharp exchange the current is $g$ times the signed passage of this marker. In particular
 $$
  a'_i-a_i=J_{i-1,i}-J_{i,i+1}.
 $$
@@ -101,7 +101,7 @@ Thus a common multiple of this stopped electric work cannot supply the missing s
 
 **Verification and scope.** The 2,520-state solve uses the recorded comparison order, neutral position and four charged positions. It sums to the first boundary mark, without truncating long paths. Rounding the candidate readings to $10^{-12}$ and using integer arithmetic with a $10^{-14}$ allowance on each hop gives Bellman errors below $10^{-10}$. The positive step-count solution bounds the inverse row sums by 400, so each expectation is accurate to $4\,10^{-8}$ and each slope to $8\,10^{-8}$ before weighting. These are numerical bounds on law predictions. They are not sampling errors on the one archived shot.
 
-The [regional entropy criterion](../../../../../../../evaluation/EVIDENCE.md#g2) still needs a physical bulk register, proper normalization and identified normal stress. [Conservation](../../../../../../../evaluation/EVIDENCE.md#g3) needs the momentum flux and covariant conservation of that same stress. A regional count of activation opportunities establishes neither by itself.
+The [regional entropy criterion](../../../../../SCORECARD.md#2--the-patches-hold-a-shared-world) still needs a physical bulk register, proper normalization and identified normal stress. [Conservation](../../../../../SCORECARD.md#2--the-patches-hold-a-shared-world) needs the momentum flux and covariant conservation of that same stress. A regional count of activation opportunities establishes neither by itself.
 
 Run from RER
 

@@ -8,13 +8,13 @@
 
 ## Registration
 
-Use [World fork 204](../sky/METRIC.md) of Reciprocal Seam v5, Level 202 shot 0. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 is `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [111-home extract](../returns/sites.json) SHA-256 is `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. Add 1600534000 to D,B,A,C,X,Z,U,T = 782,777,730,731,728,776,729,550. The archive gives D. The experiment is a simulated follow-up on fresh copies with those enrolled contacts and the first three complete 64-round choices in [the radial receipt](receipt.json).
+Use [World fork 204](../sky/METRIC.md) of the reciprocal seam law, Level 202 shot 0. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 is `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [111-home extract](../returns/sites.json) SHA-256 is `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. Add 1600534000 to D,B,A,C,X,Z,U,T = 782,777,730,731,728,776,729,550. The archive gives D. The experiment is a simulated follow-up on fresh copies with those enrolled contacts and the first three complete 64-round choices in [the radial receipt](receipt.json).
 
 Clear U,T by the [five opening transfers](path.py). Retain the sharp D or B primary. On AC route its sharp endpoint to A, then prepare the symmetric AC sign by two empty-helper tests. Their respective first failures are $1/4,1/4$ per attempt. The remaining half succeeds. Retry only **before** starting the word. The receipt counts opening and AC misses separately. No reset, herald, position check or replacement intervenes in the measured return.
 
 ## Complete dial
 
-Let $d_j$ be the four normalized pair differences, $P_j=d_jd_j^\dagger$ and $P=\sum P_j$. The oriented fields along DB, BA, AC, CX, XZ, CU, UT are $0,0,0,0,1,0,-1$. For each nonempty mask $S$ of DB, AC, XZ, UT the script checks the [v5 disjoint generator](../../../../../SPEC.md#release-and-detection) on all eight words,
+Let $d_j$ be the four normalized pair differences, $P_j=d_jd_j^\dagger$ and $P=\sum P_j$. The oriented fields along DB, BA, AC, CX, XZ, CU, UT are $0,0,0,0,1,0,-1$. For each nonempty mask $S$ of DB, AC, XZ, UT the script checks the [disjoint generator](../../../../../SPEC.md#release-and-detection) on all eight words,
 $$
  A_S=\epsilon I+2k\sum_{j\in S}P_j,\qquad \epsilon=2/108,\quad k=\pi/4.
 $$

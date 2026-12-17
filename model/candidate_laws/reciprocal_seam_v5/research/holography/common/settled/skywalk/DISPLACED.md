@@ -6,7 +6,7 @@
 
 ## 2a · A check on the original proposals
 
-Use [the same Level 202 v5 registration](README.md#2a--what-the-observers-read), fork 204 and the same eight homes D, B, A, C, X, Z, U and T. The replay verifies the opening, the matched sign programs, and the [skywalk receipt](receipt.json) with SHA-256 `decf877486a45e1c124d59c0e476e4013478a64448cb04711c9afce2b6da7fec`. All five admitted counts and their signed $x,xy$ means must reproduce. Each step counts a marked comparison. Matched clock pilots and sign pilots are distinct. The follow-ups are simulated. Only the opening is an archived primary.
+Use [the same Level 202 registration](README.md#2a--what-the-observers-read), fork 204 and the same eight homes D, B, A, C, X, Z, U and T. The replay verifies the opening, the matched sign programs, and the [skywalk receipt](receipt.json) with SHA-256 `decf877486a45e1c124d59c0e476e4013478a64448cb04711c9afce2b6da7fec`. All five admitted counts and their signed $x,xy$ means must reproduce. Each step counts a marked comparison. Matched clock pilots and sign pilots are distinct. The follow-ups are simulated. Only the opening is an archived primary.
 
 Let $y=(M,v)$ be the admitted report, normalized to length one **after** the original ticket has been evaluated. Put
 $$

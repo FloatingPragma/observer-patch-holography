@@ -8,7 +8,7 @@
 
 ## The reports
 
-Use the [v5 Level 202 manifest](../../../../../cloud/receipts/level202-r13952/manifest.json), job 20261216-v5-r13952-02, shot zero, SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. Add 1597150000 to four-digit and shorter names. Write $C=1118$ for observer 0, $A=1113$, $X=1106$, $B^-=1565594284$, $P=790$, $Q=796$. The [World records](../../../../../openwave/world/origins.json) in order $C,X,1119,A,B,B^-,B^+$ give
+Use the [Level 202 manifest](../../../../../cloud/receipts/level202-r13952/manifest.json), job 20261216-v5-r13952-02, shot zero, SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. Add 1597150000 to four-digit and shorter names. Write $C=1118$ for observer 0, $A=1113$, $X=1106$, $B^-=1565594284$, $P=790$, $Q=796$. The [World records](../../../../../openwave/world/origins.json) in order $C,X,1119,A,B,B^-,B^+$ give
 
 | Origin | C | X | 1119 | A | B | B⁻ | B⁺ |
 |---|---:|---:|---:|---:|---:|---:|---:|

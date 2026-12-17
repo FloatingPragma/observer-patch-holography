@@ -1,4 +1,4 @@
-"""Cross-gradient predictions from prior one-gradient readings inside v5 World."""
+"""Cross-gradient predictions from prior one-gradient readings inside World."""
 
 import json
 from math import asin, cos, hypot

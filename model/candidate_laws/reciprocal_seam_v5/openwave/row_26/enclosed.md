@@ -6,7 +6,7 @@ and light calibration. If the enclosed profile is free, the same
 readings admit both zero and positive cosmological term, even with
 the dominant energy condition on the band.
 
-Use the $+i/2$ launch on either registered World line, v5 Level 202
+Use the $+i/2$ launch on either registered World line, Level 202
 job `20261216-v5-r13952-02`, shot zero. The [records](ruler.json)
 give paired tick rates $t_j$ and direct tagged returns at $j=1,2,3,6$.
 For $k=.9$ the nominal $2t_j^2=1-k/j$ fits every raw tick band

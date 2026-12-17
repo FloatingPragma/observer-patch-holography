@@ -1,4 +1,4 @@
-"""Cross-check integer effects on coherent launches against the registered v5 evolution."""
+"""Cross-check integer effects on coherent launches against the registered evolution."""
 
 import json
 

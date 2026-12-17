@@ -1,4 +1,4 @@
-# OW-13 · Check against the shared v5 records
+# OW-13 · Check against the shared records
 
 **Independent verdict · Local Partial · Expected ⚠️ · HOLD.** The
 [published test](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L115)
@@ -28,7 +28,7 @@ the coherent electric register through release. Reading it separately
 could distinguish layouts. The rank-34 shortcut and exterior contacts
 are withheld. The [embedding](embedding.py) checks that the nine
 operators on this tree coincide with the matrices used to calibrate
-the earlier signed sector. The v5 admission and common tape are
+the earlier signed sector. The admission and common tape are
 necessary for this transfer. A vacant seat breaks that argument.
 
 ## Independent detector and counterexample
@@ -52,7 +52,7 @@ adjacent matches exceed .107/3** at every chosen age. The two
 alternating triples give zero on both at preparation. On the joined
 release a fully split input costs more than 4.42 against less than
 3.905 for every low combination, in stationary radians per sweep.
-The [spectral calibration](../../../reciprocal_seam_v4/openwave/row_13/steady_floor.md)
+The [spectral calibration](CALIBRATION.md)
 is conditional on its stated numerical allowances. I tested the
 embedding and receipts and did not repeat the full eigensolve.
 

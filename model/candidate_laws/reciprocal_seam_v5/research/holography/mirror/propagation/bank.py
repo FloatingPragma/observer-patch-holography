@@ -1,4 +1,4 @@
-"""Retain a small sufficient statistic from the v5 world-mode reference comparisons."""
+"""Retain a small sufficient statistic from the world-mode reference comparisons."""
 
 import argparse
 import json

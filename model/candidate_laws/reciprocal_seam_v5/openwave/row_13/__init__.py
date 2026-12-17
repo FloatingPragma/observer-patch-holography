@@ -1,1 +1,1 @@
-"""Registered v5 comparison on a ten-home tree."""
+"""Registered comparison on a ten-home tree."""

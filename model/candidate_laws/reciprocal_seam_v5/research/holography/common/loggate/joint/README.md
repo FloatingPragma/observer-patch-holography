@@ -1,6 +1,6 @@
 # Two exterior reports determine the joint entropy response
 
-[Exact table](proof.json) · [Reader](rim.py) · [Direct v5 replay](test_rim.py) · [Transfer identity](../Gate.lean) · [Observer 0's rim](../../area/README.md)
+[Exact table](proof.json) · [Reader](rim.py) · [Direct replay](test_rim.py) · [Transfer identity](../Gate.lean) · [Observer 0's rim](../../area/README.md)
 
 **2a · Joint readings.** On the registered opening, a Boolean comparison of two independent copies gives the entropy derivative for **all 31 directions** of the five activity flags. A different comparison covers **all 63 directions** of the signed rim word. Both use only the incoming loads and oriented electric changes that exterior homes can report. Two copies are minimal for a deterministic positive balancing test on this rim alphabet.
 
@@ -8,7 +8,7 @@
 
 ## Observers and preparation
 
-Use v5 Level 202 job 20261216-v5-r13952-02, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. Short names add 1597150000. Hold fixed the [15-site sharp opening](../../stationarity/ceiling.json), all 16 primary offers in their registered order and blank electric references. The radius-two tree about 1118 defines the inside and outside. Both parked links remain primary comparisons. The tree has the following five crossing contacts.
+Use Level 202 job 20261216-v5-r13952-02, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. Short names add 1597150000. Hold fixed the [15-site sharp opening](../../stationarity/ceiling.json), all 16 primary offers in their registered order and blank electric references. The radius-two tree about 1118 defines the inside and outside. Both parked links remain primary comparisons. The tree has the following five crossing contacts.
 
 | Link | Orientation of signed change | Exterior reporter | Eligibility from the ordered incoming loads |
 |---:|---|---:|---|
@@ -32,7 +32,7 @@ $$
 $$
 The test is symmetric. Its overall pass probability is $15/8192$.
 
-The mechanism applies to any sharp primary with independent fair eligibility decisions at a final antichain. Here is the general form. Split the selected contacts into their m maximal members and the rest with outcome label t. Write G for eligibility at all maximal members and $w_t=P(G,t)$. Suppose all retained t have $w_t>0$. Given the complete causal past of the antichain, eligible flags there are fresh independent fair outcomes by the [v5 primary rule](../../../../../SPEC.md#primary). Summing over that past gives $P(G,t,j)=2^{-m}w_t$ for every final flag pattern j. Correlated input loads are allowed. With h possible values of t use h independent reference copies, requiring G on each and the t labels all distinct. For every first word $(t,j)$ the joint mass is $2^{-m}(h-1)!\prod_s w_s$. This construction can be expensive and does not cover a prefix with zero joint eligibility. The present case uses $m=4,h=2$.
+The mechanism applies to any sharp primary with independent fair eligibility decisions at a final antichain. Here is the general form. Split the selected contacts into their m maximal members and the rest with outcome label t. Write G for eligibility at all maximal members and $w_t=P(G,t)$. Suppose all retained t have $w_t>0$. Given the complete causal past of the antichain, eligible flags there are fresh independent fair outcomes by the [primary rule](../../../../../SPEC.md#primary). Summing over that past gives $P(G,t,j)=2^{-m}w_t$ for every final flag pattern j. Correlated input loads are allowed. With h possible values of t use h independent reference copies, requiring G on each and the t labels all distinct. For every first word $(t,j)$ the joint mass is $2^{-m}(h-1)!\prod_s w_s$. This construction can be expensive and does not cover a prefix with zero joint eligibility. The present case uses $m=4,h=2$.
 
 ## Signed test
 

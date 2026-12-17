@@ -6,7 +6,7 @@ bent ray. Even with the spatial response granted, the clock law needs
 independent evidence. One clock ratio suffices if the residual radial
 pressure has one sign throughout this band.
 
-**2a · What the observers have.** At [v5 World fork 204](../../research/holography/common/settled/scatter/REDISTRIBUTION.md)
+**2a · What the observers have.** At [World fork 204](../../research/holography/common/settled/scatter/REDISTRIBUTION.md)
 the eight homes compare a neutral exchange, directional frequencies and
 a retained entropy. See the [enclosing protocol](../row_26/ENCLOSING_PLAN.md).
 In the [spatial inversion](../../research/holography/common/settled/scatter/CUTS.md)

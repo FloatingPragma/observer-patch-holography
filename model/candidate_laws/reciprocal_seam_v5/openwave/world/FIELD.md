@@ -5,12 +5,12 @@ can predict a later local mean charge after one extra bit is written
 and left unread. Each input shot needs at most two signed electric
 readings. In ten comparisons the predicted and directly calculated
 means agree to $10^{-11}$ e. This is a numerical comparison of two
-routes through the same v5 law. The original archive contains no such
+routes through the same law. The original archive contains no such
 trial series.
 
 **2b · Where the observers agree.** We use the [seven-receiver
 reconstruction](README.md) for the ten named origins in the
-[contact ruler](RULER.md). The source is Level 202 v5 job
+[contact ruler](RULER.md). The source is Level 202 job
 `20261216-v5-r13952-02`, shot zero, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Retain names and contact orientations even when positions project
@@ -52,7 +52,7 @@ selecting an outcome. This link waits until count three. At that
 contact its exchanged value is $M'=L+R-M$. If the two values give
 different answers, the two orders no longer interfere. With
 $g=\pi/4$, $w=\sqrt{g^2+[(M^2-M'^2)/216]^2}$, the
-[v5 transfer](../../SPEC.md#release-and-detection) changes the
+[transfer](../../SPEC.md#release-and-detection) changes the
 contribution to the central mean by
 $(M'-M)(g\sin(w)/w)^2/3$. Weight this change by the decoded
 probability and add it to the ordinary mean of $(M-L)/3$.

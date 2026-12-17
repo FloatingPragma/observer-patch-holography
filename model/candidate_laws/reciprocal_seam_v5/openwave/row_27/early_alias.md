@@ -5,7 +5,7 @@ infer a feasible redistribution that never happened. Even two local
 first-hit checks agree with it. A third check separates the two inputs
 at either home. These are [exact simulated predictions](test_early_alias.py)
 on the [ten-home station](../../research/holography/common/settled/stationprobe/README.md),
-v5 Level 202 job 20261216-v5-r13952-02, shot 0. Keep its supplied stock,
+Level 202 job 20261216-v5-r13952-02, shot 0. Keep its supplied stock,
 isolation, matched trials, exchange order and readouts.
 
 Use the centre and plus deliveries equally, with DB and AC differences

@@ -10,7 +10,7 @@ sharp-launch tests and fails the full comparison by almost one unit.
 ## Independent prediction
 
 **2b.** Use the [seven receivers' World ten](../baryons/GUIDE.md) and
-[polarization pair](../action/polarization.md) in v5 Level 202 job
+[polarization pair](../action/polarization.md) in Level 202 job
 20261216-v5-r13952-02, shot zero. The receipt pins the manifest.
 These are simulated follow-ups. At 1513561408 with 1513561920 the
 one-visit lower frequencies on sharp and strict launches are

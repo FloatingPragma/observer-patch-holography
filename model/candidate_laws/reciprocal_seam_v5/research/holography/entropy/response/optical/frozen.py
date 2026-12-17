@@ -1,4 +1,4 @@
-"""Sharp B marginals with matched electric moments on a Level 10 v5 release."""
+"""Sharp B marginals with matched electric moments on a Level 10 release."""
 
 import argparse
 import json

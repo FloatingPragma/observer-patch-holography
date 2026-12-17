@@ -4,7 +4,7 @@
 per contact, perfect station clocks and null signals, the sampled ranges
 leave the signed acceleration of a released neutral test body open. The
 construction below varies a proposed interpretation of the same data.
-The [v5 law](../../SPEC.md), inputs and output probabilities stay fixed.
+The [law](../../SPEC.md), inputs and output probabilities stay fixed.
 
 [Calculation](metric.py) · [Exact checks](test_metric.py) ·
 [Contact proof and return control](RULER.md)

@@ -14,7 +14,7 @@ departure from the continuum dispersion.
 ## Same records, independent price
 
 **2b · Scope.** Use the [same twelve admitted origins and return ruler](README.md#which-records-set-the-ruler)
-on v5 Level 202, shot 0, `20261216-v5-r13952-02`. The rate receipt includes
+on Level 202, shot 0, `20261216-v5-r13952-02`. The rate receipt includes
 the [manifest](../../cloud/receipts/level202-r13952/manifest.json) digest.
 The seven receivers' four charts identify the origins. Two isolated links
 define a cell. One return is three matched continuing writes including
@@ -38,7 +38,7 @@ Advancing one seat changes its electric price by $(6 f_j+9)\chi$.
 Use those differences with seat 2 as zero. Each active two-order block has
 diagonal entries $e_j+g,e_{j+1}+g$ and off-diagonal $-g$.
 Idle entries pay $e_j$. Exponentiating each block for one comparison
-gives the [v5 rule](../../SPEC.md#release-and-detection). From just after
+gives the [rule](../../SPEC.md#release-and-detection). From just after
 A apply B, C, A. In the [staggered convention](README.md#how-the-single-site-decoder-works)
 with $D_{ii}=(-1)^{\lfloor i/2\rfloor}G_{ii}$, remove the common phase
 by setting $U=e^{i(2g+3d)}D^\dagger ACB D$, $d=(6f+9)\chi/2$.

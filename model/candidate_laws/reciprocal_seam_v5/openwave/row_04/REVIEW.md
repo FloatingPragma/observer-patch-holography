@@ -1,4 +1,4 @@
-# Independent review of the v5 colour release
+# Independent review of the colour release
 
 **OW-04 · Local Partial. Expected OpenWave mark ⚠️.** The
 [criterion](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#L105)
@@ -34,8 +34,8 @@ did not rehash the full Level 202 arrays.
 
 ## What discriminates persistence
 
-Equal electric charges make the link phase common. The [release matrix](../../../reciprocal_seam_v4/dynamics.py)
-used by [v5](../../dynamics.py) has amplitudes (1−i)/2 and (1+i)/2.
+Equal electric charges make the link phase common. The [release matrix](../../base/release.py)
+used by [the law](../../dynamics.py) has amplitudes (1−i)/2 and (1+i)/2.
 [Custody.lean](Custody.lean) takes this single visit as its input.
 In `ReciprocalSeamV5.Custody`, `retained`, `readings` and `periodic` prove
 unit total probability, A's four readings 0, ½, 1, ½, and exact recurrence
@@ -68,7 +68,7 @@ The [maintainer review](https://github.com/openwave-labs/openwave/blob/54a6e4798
 and [pin decision](https://github.com/openwave-labs/openwave/pull/754)
 distinguish a persistence result from independent selection of its
 decisive ingredients. The 0.94 floor in that comparison was an author's
-benchmark. I apply no universal numerical floor. The v5 case selects a
+benchmark. I apply no universal numerical floor. The case selects a
 visible route retrospectively and supplies isolation, repetition and
 terminal access. Colour conservation holds beyond FA by the exchange
 symmetry. The four-count coherence cycle uses the declared half exchange.

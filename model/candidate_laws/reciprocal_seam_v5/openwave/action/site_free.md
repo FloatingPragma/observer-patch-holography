@@ -11,7 +11,7 @@ interaction that no choice of the individual prices can reproduce.
 [Native trials and reconstruction](site_free.py) · [Rates](site_free.json)
 · [Checks](test_site_free.py) · [Single-charge ambiguity](cut_modes.md#one-forecast-a-control-and-an-ambiguity)
 
-**2b · Registration.** Use the same echo survey, parked branches and v5
+**2b · Registration.** Use the same echo survey, parked branches and 
 Level 202 job `20261216-v5-r13952-02`, shot 0, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Add 1597150000 to 1115, 1113, 1118 and 1106 for seats 0 to 3.
@@ -108,7 +108,7 @@ The end entry of $(L+\mu I)^{-1}$ is $1/\det(L+\mu I)$. Thus
 $$
  I=-\int \frac{\mu}{\prod_j(\lambda_j+\mu)}\,d\nu(\mu).
 $$
-In the exact v5 law the two first-contact rates coincide for the two
+In the exact law the two first-contact rates coincide for the two
 guest settings since link 0 alone changes price and has the same input.
 Thus $I=0$ excludes every nonzero contribution of this form. Adding
 weight .01 at $\mu=2$ gives $I=-.02/56$ despite arbitrary site offsets.

@@ -4,7 +4,7 @@
 
 [Plan](PLAN.md) · [Initial reports](train.json) · [Reader](solve.py) · [Propagation](forward.py) · [Seal before later cohorts](seal.json) · [Held reports](held.json) · [Results](result.json) · [Independent replay](check.py)
 
-The [central catalogue](../../../../cloud/receipts/level202-r13952/catalogue/central.json) is pinned to the v5 Level 202 manifest `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Only the enrolled order, sites and matched link preparation come from the archive. These are fresh all-single trials, including reversed and random synthetic field controls. Suffixes add 1597150000. Greedy increasing and decreasing selection from the ordered links gives two spanning trees, both released in increasing order. The [registered law](../../../../SPEC.md#release-and-detection) supplies the exchange angle and electric coefficient.
+The [central catalogue](../../../../cloud/receipts/level202-r13952/catalogue/central.json) is pinned to the Level 202 manifest `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Only the enrolled order, sites and matched link preparation come from the archive. These are fresh all-single trials, including reversed and random synthetic field controls. Suffixes add 1597150000. Greedy increasing and decreasing selection from the ordered links gives two spanning trees, both released in increasing order. The [registered law](../../../../SPEC.md#release-and-detection) supplies the exchange angle and electric coefficient.
 
 ## Inverse
 

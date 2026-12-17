@@ -1,4 +1,4 @@
-"""Conditional strain recovery at a common spatial event. No v5 data are fitted."""
+"""Conditional strain recovery at a common spatial event. No data are fitted."""
 
 from itertools import combinations_with_replacement
 from math import sqrt

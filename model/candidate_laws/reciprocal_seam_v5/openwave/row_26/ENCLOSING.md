@@ -23,7 +23,7 @@ also need a common geometry and a clock comparison.
 ## Same offers, two ways of counting
 
 Use the [eight named World homes](../../research/holography/common/settled/scatter/README.md)
-D B A C X Z U T on fork 204, v5 Level 202, job
+D B A C X Z U T on fork 204, Level 202, job
 `20261216-v5-r13952-02` shot zero. The manifest SHA-256 is
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The archive supplies their registration. The following trials are

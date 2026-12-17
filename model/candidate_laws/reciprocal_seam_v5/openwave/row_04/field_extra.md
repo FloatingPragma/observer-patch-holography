@@ -34,7 +34,7 @@ visits to those registered homes.
 **1 · Which release is available?** The archived terminal loads are
 **2,1,2,1**. That shot fails. The following is a conditional prediction
 on fresh repetitions of its sharp initial inputs, unchanged enrolment,
-and the [v5 primary](../../SPEC.md#primary). Require two incoming singles
+and the [primary](../../SPEC.md#primary). Require two incoming singles
 at 1106–1118, four terminal singles on the path and terminal doubles at
 all five exits 787,796,1107,1113,1117. The [calculation](field_extra.py)
 closes the nine local lists under every earlier encounter, 41 offers

@@ -10,7 +10,7 @@
 
 **Research only.** The [published M10 cell][test] is 🚧 on the official pin.
 It records an inherited lapse coupling and a failed joint unit attachment.
-The [v5 assessment](../assessments.json) remains open. The new result is a
+The [assessment](../../assessment.json) remains open. The new result is a
 conditional prediction of the amount and a test of the source it would
 require. Three survey readings exclude **any fixed additive weight per
 primary trial** as the full mass of that proposed isolated source.
@@ -131,7 +131,7 @@ by half its residual. This excludes only fixed single-copy means as the
 complete mass. A changing physical aperture, binding energy, nonlinear
 collective weighing or additional support can change that conclusion.
 
-The [receipt](result.json) reuses the historical [simulation counts][counts].
+The [receipt](result.json) reuses the recorded [simulation counts][counts].
 It takes entrance from nonblank X outcomes, signed contrast times entrance
 from the Z difference and return from a separate bank. Nine simultaneous
 Hoeffding intervals with half-width 0.00051, doubled for the signed

@@ -1,12 +1,12 @@
 # A finite entropy gain implies a smaller exit survey
 
-**2a → 2b · Scope.** On each of 98 matched v5 preparations, increasing the compared charge flag's entropy reduces the expected number of interior launches detected outside by any fixed positive survey depth. The total number of accessible homes is unchanged. This is a statement about measured transport. A metric interpretation has the [separate rim test](../loggate/rim/README.md).
+**2a → 2b · Scope.** On each of 98 matched preparations, increasing the compared charge flag's entropy reduces the expected number of interior launches detected outside by any fixed positive survey depth. The total number of accessible homes is unchanged. This is a statement about measured transport. A metric interpretation has the [separate rim test](../loggate/rim/README.md).
 
 [Plan](PLAN.md) · [Predictions and counts](result.json) · [Experiment](survey.py) · [All-depth proof in Lean](Volume.lean) · [Entropy proof](../loggate/README.md) · [Observer 0 aperture](../area/README.md)
 
 ## Two ways to measure a volume
 
-Use v5 Level 202 job `20261216-v5-r13952-02`, manifest `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1597150000 to home names. The primary data give the [shared fields and order](../consensus/README.md). This follow-up replaces the original stocks. Use tag 1 among 5, charge contrast $j=-4$, and the registered fields when the tag is at the specified root. For a launch elsewhere use the Gauss-compatible field of that **same sector**. Keep the exterior fixed within one sector. A counterfactual field or a different root can select a different sector.
+Use Level 202 job `20261216-v5-r13952-02`, manifest `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1597150000 to home names. The primary data give the [shared fields and order](../consensus/README.md). This follow-up replaces the original stocks. Use tag 1 among 5, charge contrast $j=-4$, and the registered fields when the tag is at the specified root. For a launch elsewhere use the Gauss-compatible field of that **same sector**. Keep the exterior fixed within one sector. A counterfactual field or a different root can select a different sector.
 
 Read the tag location at the end of each registered list, continuing after the reading with the matching tag and links. Each home has one, two or three active contacts per list. These cuts are a declared synchronization of the experiment. For an interior set $P$ of $N$ sites write $U$ for one list, $W_{xy}=|U_{xy}|^2$ for the sharp transition and $K=W_{PP}$. The columns are launches. $W$ is doubly stochastic. Compare
 

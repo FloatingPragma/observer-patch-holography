@@ -1,4 +1,4 @@
-"""A bounded extraction from the authenticated Level 10 v5 material records."""
+"""A bounded extraction from the authenticated Level 10 material records."""
 
 import json
 from hashlib import sha256
@@ -39,7 +39,7 @@ LAYOUT = {
 def manifest():
     raw = (archive.RECEIPTS / RUN / "manifest.json").read_bytes()
     if sha256(raw).hexdigest() != PIN:
-        raise ValueError("Unexpected v5 Level 10 run")
+        raise ValueError("Unexpected Level 10 run")
     m = json.loads(raw)
     if m["job"] != archive.JOB or m["run"] != RUN or m["shot"] != 0 or m["passes"] != 1:
         raise ValueError("Run scope")

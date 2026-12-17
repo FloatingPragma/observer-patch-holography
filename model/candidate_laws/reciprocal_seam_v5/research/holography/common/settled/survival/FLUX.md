@@ -1,6 +1,6 @@
 # A mass comparison from two adjacent station reports
 
-**2a · Transfer.** [The relay](relay.py) compares visits divided by the local stationary weight and an independently calibrated count and action. [Flux.lean](Flux.lean) takes the resulting current equation as a hypothesis. Neither an admission response nor a curvature profile enters the walk. See the [registration and controls](PLAN.md) for the v5 World comparison on fork 204.
+**2a · Transfer.** [The relay](relay.py) compares visits divided by the local stationary weight and an independently calibrated count and action. [Flux.lean](Flux.lean) takes the resulting current equation as a hypothesis. Neither an admission response nor a curvature profile enters the walk. See the [registration and controls](PLAN.md) for the World comparison on fork 204.
 
 **2b · Reading.** For two consecutive interior stations the inferred mass is the drop of the depth comparison $H$ divided by the rise in $F$ below. In a region of constant flux the ratio is the same on any longer interval, by telescoping. A pressure or lapse equation is unnecessary.
 

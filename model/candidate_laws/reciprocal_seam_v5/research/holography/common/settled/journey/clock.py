@@ -1,4 +1,4 @@
-"""One v5 source supplies the journey, its clock, and the complementary reading."""
+"""One source supplies the journey, its clock, and the complementary reading."""
 
 import json
 from collections import defaultdict

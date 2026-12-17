@@ -12,7 +12,7 @@
 
 ## Which records are compared?
 
-Use [Holographic World, fork 204](../sky/METRIC.md), Reciprocal Seam v5 job `20261216-v5-r13952-02`, seed 2026120202, Level 202 shot 0. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The checked [111-home extract](../returns/sites.json) has SHA-256 `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. The seven opening views identify the original six homes. The extra addresses and fields are checked by [reciprocal records](../ports/channel.py). The archive gives a D outcome. All repetitions are simulated follow-ups using the [release law](../../../../../SPEC.md#release-and-detection).
+Use [Holographic World, fork 204](../sky/METRIC.md), the reciprocal seam law, job `20261216-v5-r13952-02`, seed 2026120202, Level 202 shot 0. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The checked [111-home extract](../returns/sites.json) has SHA-256 `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. The seven opening views identify the original six homes. The extra addresses and fields are checked by [reciprocal records](../ports/channel.py). The archive gives a D outcome. All repetitions are simulated follow-ups using the [release law](../../../../../SPEC.md#release-and-detection).
 
 Add 1600534000 to each suffix. The eight seats in order are D,B,A,C,X,Z,U,T = 782,777,730,731,728,776,729,550. The first six match the angular path, where X,Z were called H,J. Here H,Y,V = 556,559,545. Each read is ordered by local writes. Round numbers give no elapsed time.
 

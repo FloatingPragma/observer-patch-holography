@@ -1,4 +1,4 @@
-"""Ranges along and across two twelve-home v5 lines. No entropy or return weight enters."""
+"""Ranges along and across two twelve-home lines. No entropy or return weight enters."""
 
 import argparse
 import json

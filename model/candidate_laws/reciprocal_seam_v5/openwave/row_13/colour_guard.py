@@ -81,7 +81,7 @@ def report():
     ref = json.loads((profile.HERE / "profile.json").read_bytes())
     assert sha256(profile.ARCHIVE.read_bytes()).hexdigest() == ref["guide_sha256"]
     assert ref["manifest"] == guide.stream.PIN
-    # Only v5 launch phases, on the registered and checked reduced operators.
+    # Only launch phases, on the registered and checked reduced operators.
     g = profile.source.guide(False)
     frame = embedding(g)
     f, matched = certificate()

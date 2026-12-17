@@ -8,7 +8,7 @@ total predicts zero in all three cases. This is a calculation from the
 relay rules. No physical clock comparison has been observed.
 
 Use the [station experiment](../row_26/STATION_RATIO.md)
-on v5 World fork 204, Level 202 job `20261216-v5-r13952-02`, shot 0.
+on World fork 204, Level 202 job `20261216-v5-r13952-02`, shot 0.
 A and C are 1600534730 and 1600534731. The settings are angular
 programs, with no new physical homes. Compare the same offered centre
 and displaced neutral labels. On successive admitted reports, keep the

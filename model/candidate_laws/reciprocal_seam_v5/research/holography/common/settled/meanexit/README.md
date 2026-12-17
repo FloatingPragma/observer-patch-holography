@@ -8,7 +8,7 @@
 
 ## Distances from one local record
 
-Use v5 job 20261216-v5-r13952-02, Level 202 shot 0, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Apply the [walk preparation, acceptance and detector](../walk/README.md) to each of the nine-contact and seven-contact lines. The latter extends roster 204. Keep the sharp locations after every active operation. This is a supplied one-neutral release on registered links with all other active seats vacant. The archive supplies the registrations. The whole ensemble of repeated releases is a prediction.
+Use job 20261216-v5-r13952-02, Level 202 shot 0, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Apply the [walk preparation, acceptance and detector](../walk/README.md) to each of the nine-contact and seven-contact lines. The latter extends roster 204. Keep the sharp locations after every active operation. This is a supplied one-neutral release on registered links with all other active seats vacant. The archive supplies the registrations. The whole ensemble of repeated releases is a prediction.
 
 In a trial with accepted incoming signal at contact $x$, let $I_j$ denote another incoming signal at the same contact at local appointment $j$. Include $I_0=1$. Index every source appointment, including the empty ones. Stop when either boundary contact sees the signal and parks it. Treat later source reads as zero. Write
 $$

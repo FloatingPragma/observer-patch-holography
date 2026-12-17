@@ -1,4 +1,4 @@
-"""Register the two fixed v5 spanning trees. Verify the primary reports and colour reduction."""
+"""Register the two fixed spanning trees. Verify the primary reports and colour reduction."""
 
 import json
 from functools import cache

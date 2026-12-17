@@ -186,7 +186,7 @@ def check():
             h: str(mass[readout.ABCD.index(x)] / sum(mass.values()))
             for h, x in zip("CABD", GUIDE, strict=True)
         },
-        "instrument": "Supplied isolated choices, monitored v5 releases. Counts stop at C or D.",
+        "instrument": "Supplied isolated choices, monitored releases. Counts stop at C or D.",
         "hop_per_isolated_pulse": {
             str(n): {f"{x}->{y}": p for (x, y), p in v.items()}
             for n, v in banks.items()

@@ -20,19 +20,19 @@ Examples on the mounted release, with slots and ports numbered from zero, are
 | 10 | 2406 → 2407 | 1 → 1 | 1 → 2 | 30 | 18, 7 | 1, 1 |
 | 10 | 2191 → 2188 | 2 → 1 | 1 → 2 | 31 | 22, 5 | 1, 1 |
 
-The [signed comparison](../../../../reciprocal_seam/SPEC.md#material-repair-and-booked-measurements) uses a held five-level code, reversible transfer, the receiver's port pulse and a binary analyzer on return. In the corrected arm the receiver undoes its chart after the pulse. Initial and final link sectors are unread. The three colour levels carry the same charge, so their off-diagonal readings survive. The last two weak blades are set to one half in the release reader. No extra analyser, launch, tunable duration or access to another holder's basis is requested.
+The [signed comparison](../../../SPEC.md#booked-service) uses a held five-level code, reversible transfer, the receiver's port pulse and a binary analyzer on return. In the corrected arm the receiver undoes its chart after the pulse. Initial and final link sectors are unread. The three colour levels carry the same charge, so their off-diagonal readings survive. The last two weak blades are set to one half in the release reader. No extra analyser, launch, tunable duration or access to another holder's basis is requested.
 
 ## Probability inverse
 
-For coordinate unit vectors $e_j$, write $B_j=-i[e_j]_\times$ on colour and zero on weak. In the [registered blade list](../../../../../../model/experiments/joined_seam/current_epoch.py) use indices $(13,7,5)$ and negate the middle contrast. A minus pulse is the admitted opposite setting, with the declared longer exposure. For a given arm let $D_p$ be the three differences of plus-outcome probabilities between the positive and negative port pulses.
+For coordinate unit vectors $e_j$, write $B_j=-i[e_j]_\times$ on colour and zero on weak. In the [registered blade list](../../../base/cell.py) use indices $(13,7,5)$ and negate the middle contrast. A minus pulse is the admitted opposite setting, with the declared longer exposure. For a given arm let $D_p$ be the three differences of plus-outcome probabilities between the positive and negative port pulses.
 
 **Proposition.** Let $v_p$ be the unit vector of the receiver's colour projector, $R$ the real proper colour turn of the chart, and $x_p=R^T v_p$. Then
 
 $$x_p=\frac{25}{3+\sqrt 3} D_p^{\mathrm{corrected}},\qquad G_{pq}=x_p^Tx_q.$$
 
-Indeed the [pulse table](../../../../reciprocal_seam/coupled/make_tables.py) uses $P_x=(I-xx^T-i[x]_\times)/2$ and a weak rank-one projector $Q$. For a returned unitary $M$ the excess over one half on $B$ is $\operatorname{Im}(\overline{\operatorname{tr}M}\operatorname{tr}(BM))/25$. The corrected pulse has trace $3+2\cos\theta$ and $\operatorname{tr}(B_jP_x)=x_j$. Take the signed difference with $\theta=\pi/6$. The formula uses only measured probability differences after calibration. The actual clock instrument launches and reads at port zero. It does not supply a scan over twelve separate clock positions.
+Indeed the [pulse table](../../../base/cell.py) uses $P_x=(I-xx^T-i[x]_\times)/2$ and a weak rank-one projector $Q$. For a returned unitary $M$ the excess over one half on $B$ is $\operatorname{Im}(\overline{\operatorname{tr}M}\operatorname{tr}(BM))/25$. The corrected pulse has trace $3+2\cos\theta$ and $\operatorname{tr}(B_jP_x)=x_j$. Take the signed difference with $\theta=\pi/6$. The formula uses only measured probability differences after calibration. The actual clock instrument launches and reads at port zero. It does not supply a scan over twelve separate clock positions.
 
-Let $A$ be the booked adjacency. With $O$ the opposite permutation and $A_2$ distance-two adjacency, define $X=5(I-O)$ and $Y=A-A_2$. From the [v5 cell identities](../../../SPEC.md#cell),
+Let $A$ be the booked adjacency. With $O$ the opposite permutation and $A_2$ distance-two adjacency, define $X=5(I-O)$ and $Y=A-A_2$. From the [cell identities](../../../SPEC.md#cell),
 
 $$
 P_s=(X+\sqrt 5\,Y)/20,\qquad P_s^2=P_s,\qquad
@@ -40,7 +40,7 @@ P_s=(X+\sqrt 5\,Y)/20,\qquad P_s^2=P_s,\qquad
 \quad\lambda=(5-\sqrt5)/2.
 $$
 
-The [booked hand](../../../../reciprocal_seam_v4/booked_hand.py) and [Gram theorem](../../../../../../Lean/Screen/PortGramRepairBand.lean#L214) identify this band. The pulse construction uses the oriented slow eigenframe for colour. At its exact calibrated probabilities $G=4P_s$. Indeed each unit row of the orientation frame comes from an equal-norm tight basis of this eigenspace and $R$ preserves dots. Thus a pair has inner product $1, 1/\sqrt5,-1/\sqrt5,-1$ at graph distances $0,1,2,3$. Ports 0, 1 and 4 have Gram determinant $(2+2/\sqrt5)/5>0$. Every Euclidean realization needs at least three directions, and these readings fix the complete local frame up to a common orthogonal transformation. The identity checks all 120 corrected code calibrations. It assumes the specified analyzer and pulse model. The next check asks whether the archived bit counts actually resolve the three components.
+The [booked hand](../../../base/hand.py) and [Gram theorem](../../../../../../Lean/Screen/PortGramRepairBand.lean#L214) identify this band. The pulse construction uses the oriented slow eigenframe for colour. At its exact calibrated probabilities $G=4P_s$. Indeed each unit row of the orientation frame comes from an equal-norm tight basis of this eigenspace and $R$ preserves dots. Thus a pair has inner product $1, 1/\sqrt5,-1/\sqrt5,-1$ at graph distances $0,1,2,3$. Ports 0, 1 and 4 have Gram determinant $(2+2/\sqrt5)/5>0$. Every Euclidean realization needs at least three directions, and these readings fix the complete local frame up to a common orthogonal transformation. The identity checks all 120 corrected code calibrations. It assumes the specified analyzer and pulse model. The next check asks whether the archived bit counts actually resolve the three components.
 
 ## A counting certificate independent of the calibrated directions
 

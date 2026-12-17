@@ -1,6 +1,6 @@
 # Which observer records can supply the gravity comparison?
 
-**2a · A source observers can measure.** At 790 the incoming loads and signed transfer distinguish three outcomes. Two v5 preparations give the same increase in local entropy and available charge exchange at 790–796. One keeps **the entire distribution of signed fields unchanged**. No follow-up prepared solely from those fields can detect that change. The [controlled comparison](volume/README.md) identifies the extra record.
+**2a · A source observers can measure.** At 790 the incoming loads and signed transfer distinguish three outcomes. Two preparations give the same increase in local entropy and available charge exchange at 790–796. One keeps **the entire distribution of signed fields unchanged**. No follow-up prepared solely from those fields can detect that change. The [controlled comparison](volume/README.md) identifies the extra record.
 
 **2b · The test.** The [Lean implication](transfer/README.md) connects ordinary calibration, regional entropy and an independent area deficit to OPH’s ten-frame Einstein bound. The [two-volume test](volume/README.md) gives an alternative to measuring area directly when stationarity is required throughout a proper radial interval. The current measurements still admit different [proper areas](../lapse/rim/README.md).
 
@@ -8,7 +8,7 @@
 
 ## The registration
 
-Use v5 job 20261216-v5-r13952-02, [Level 202 manifest](../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1,597,150,000 to home numbers. Observer 0 is 1118. Of the 432 fields of the [opening](../consensus/README.md), 340 was archived on shot 0. The other histories are alternatives under that primary preparation. Tag releases are simulated follow-ups. A contact is a recorded comparison. Its proper duration is open.
+Use job 20261216-v5-r13952-02, [Level 202 manifest](../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1,597,150,000 to home numbers. Observer 0 is 1118. Of the 432 fields of the [opening](../consensus/README.md), 340 was archived on shot 0. The other histories are alternatives under that primary preparation. Tag releases are simulated follow-ups. A contact is a recorded comparison. Its proper duration is open.
 
 Use the [order fit](../join/README.md) to choose sets around 1113. Treating these lengths as proper radii on one rest slice is a hypothesis. Each region has its own reference volume. Fixed volume compares preparations of that region.
 

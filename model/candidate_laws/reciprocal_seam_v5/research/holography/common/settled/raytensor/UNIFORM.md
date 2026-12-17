@@ -12,7 +12,7 @@ It is at least $147/40000$ pointwise. The [stationary pilot supply](panel.py) gi
 
 For a supply that also preserves the hidden pilot marginal, see the [stationary receiver journal](SCREEN.md). Its weights and radius bound differ from the uniform comparison below.
 
-Use the [registered v5 World opening](../scatter/README.md#which-records-are-compared), fork 204, Level 202 job 20261216-v5-r13952-02, seed 2026120202 shot 0. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. The archive fixes the opening. This is a finite calculation of follow-up probabilities. H at 1600534556 asks for sharp high-bit signs from fresh, matched eight-home pilots. Only terminal grouped positions are read. No operation count gives elapsed time.
+Use the [registered World opening](../scatter/README.md#which-records-are-compared), fork 204, Level 202 job 20261216-v5-r13952-02, seed 2026120202 shot 0. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. The archive fixes the opening. This is a finite calculation of follow-up probabilities. H at 1600534556 asks for sharp high-bit signs from fresh, matched eight-home pilots. Only terminal grouped positions are read. No operation count gives elapsed time.
 
 For each of the six integer tuples in SEEDS, with sum of squares 256, compile the Hermitian involution
 $$

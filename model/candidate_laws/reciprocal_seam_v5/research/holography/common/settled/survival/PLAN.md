@@ -1,6 +1,6 @@
 # A distance comparison without a prescribed gravitational response
 
-**Registration.** [v5 Holographic World](../../../../../openwave/world/README.md), Level 202 job `20261216-v5-r13952-02`, seed 2026120202 shot 0 fork 204. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the [eight-home origin and displaced reports](../scatter/RADII.md). These are new simulated follow-ups on a registered opening. The clock, relaying rule, angular grid, detector and disclosure are apparatus. No sweep supplies elapsed time.
+**Registration.** [Holographic World](../../../../../openwave/world/README.md), Level 202 job `20261216-v5-r13952-02`, seed 2026120202 shot 0 fork 204. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the [eight-home origin and displaced reports](../scatter/RADII.md). These are new simulated follow-ups on a registered opening. The clock, relaying rule, angular grid, detector and disclosure are apparatus. No sweep supplies elapsed time.
 
 **2a · Source and relay.** Use the centre and plus programs equally. Preserve every blank and keep the D or B label. Use the same two interventions as [the entropy trial](../scatter/REDISTRIBUTION.md), changing the active fractions oppositely by ±1/16. Also load both in the same direction as a held test. Measure the active derivative from the separate odd read, without clock or angle information.
 

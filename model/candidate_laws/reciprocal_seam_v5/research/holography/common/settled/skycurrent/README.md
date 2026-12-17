@@ -1,6 +1,6 @@
 # Where is the reference set for the exchange measurement?
 
-**2a · Observation.** On v5 fork 204, four turns of a second signal let an observer measure the signed exchange contrast without preparing an opposite pilot. Put the turns before the common filters and the contrast stays fixed. Put them after the filters and one count and one exchange frequency determine the contrast for that direction. At the same reference aperture the two procedures agree. Under the negative Z filter the readings in units of $k=\pi/4$ are $-9/32$ and $-9/512$.
+**2a · Observation.** On fork 204, four turns of a second signal let an observer measure the signed exchange contrast without preparing an opposite pilot. Put the turns before the common filters and the contrast stays fixed. Put them after the filters and one count and one exchange frequency determine the contrast for that direction. At the same reference aperture the two procedures agree. Under the negative Z filter the readings in units of $k=\pi/4$ are $-9/32$ and $-9/512$.
 
 **2b · Consequence.** The first procedure carries the launch reference with the comparison. The second defines a unique additive tensor on pairs under the rest calibration and rotation symmetry below. Those choices have different implications even for the sign of a fixed-volume response. The calculation separates the two candidate sources on registered records. Identifying either with physical stress requires a comparison with moving clocks, a common proper volume and a measured energy calibration.
 

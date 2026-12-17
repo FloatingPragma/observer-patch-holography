@@ -15,7 +15,7 @@ instrument is nine. The ten-deep reports suffice for the joins.
 **2b · Agreement on first deliveries.** Fix one receiver \(o\) at a
 time, the measured member set \(U\), and the serviced connections
 among those members. A version is a count on that receiver's own
-journal. No shared elapsed time is supplied. The [v5 home rule](../../../../SPEC.md)
+journal. No shared elapsed time is supplied. The [home rule](../../../../SPEC.md)
 includes an origin once at the first productive comparison that delivers
 it. Its report is \(T(x)=(d(x),p(x))\) with home \(T(o)=(0,3)\).
 Here \(p(x)\) is the incoming slot **at \(o\)**, even for a remote \(x\).
@@ -29,7 +29,7 @@ service or reading off the last service. See
 [holds_iff_walk_le](../../../../../../../Lean/Geometry/ObserverReceiptShells.lean).
 At the first arrival the minimizing neighbours at \(o\) are precisely
 the first hops on shortest walks from \(o\) toward \(x\). Reversing
-the walk gives the delivery. The [registered tie rule](../../../../../reciprocal_seam/engine.py)
+the walk gives the delivery. The [registered tie rule](../../../../base/journal.py)
 chooses the lowest such receiver slot. This establishes the meaning of
 **Measured**, the premise of the Lean interface theorem. It concerns
 reachable entries under the rule. An unobserved target past a journal
@@ -139,7 +139,7 @@ is the public home, add the same amount to all offers to keep home zero.
 
 ## Measured controls
 
-[Reciprocal Seam v5](../../../../cloud/receipts/campaign.json), job
+[The reciprocal seam law](../../../../cloud/receipts/campaign.json), job
 20261216-v5-r13952-02, shot 0. The Level 202 manifest SHA-256 is
 ~~~text
 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a

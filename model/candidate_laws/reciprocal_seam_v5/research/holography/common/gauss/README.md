@@ -2,13 +2,13 @@
 
 [Certificate](proof.json) · [Observer comparison](../consensus/PLAN.md) · [Independent remote checks](../boundary/result.json) · [3+1 placement](../join/README.md)
 
-**2a · What the fifteen observers recover.** On the specified v5 opening, every sender's one local return frequency selects one of 432 signed link profiles. The four net cuts below would also distinguish them without a return experiment. A larger family retains both independent circulations. On that family 1104's unchanged test plus two fixed cuts suffices.
+**2a · What the fifteen observers recover.** On the specified opening, every sender's one local return frequency selects one of 432 signed link profiles. The four net cuts below would also distinguish them without a return experiment. A larger family retains both independent circulations. On that family 1104's unchanged test plus two fixed cuts suffices.
 
 **2b · What the field describes.** The same oriented numbers admit a smooth conserved current with precisely those fluxes on the fitted chart, common to all receivers. They even admit two retarded Maxwell completions with identical flux and charge tests and different radiation. The first statement is a finite representation. To identify the actual Maxwell response requires an additional measurement.
 
 ## Signed cuts and the remaining alternatives
 
-Use the v5 Level 202 [manifest](../../../../cloud/receipts/level202-r13952/manifest.json) with SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1597150000 to short station names. On each of the 16 enrolled contacts orient a link from a to b as listed. Use the [signed electric convention](../../../../SPEC.md#electric-work) in charge thirds. Let D have link row $e_a-e_b$. For a row f of measured changes from zero, $q=fD$ sums the changes at each end on these links. The exact enrolled flux through a subset S is
+Use the Level 202 [manifest](../../../../cloud/receipts/level202-r13952/manifest.json) with SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1597150000 to short station names. On each of the 16 enrolled contacts orient a link from a to b as listed. Use the [signed electric convention](../../../../SPEC.md#electric-work) in charge thirds. Let D have link row $e_a-e_b$. For a row f of measured changes from zero, $q=fD$ sums the changes at each end on these links. The exact enrolled flux through a subset S is
 $$
  q(S)=\sum_{a\in S}q_a=\sum_{a\to b} f_{ab}(1_S(a)-1_S(b)).
 $$
@@ -35,7 +35,7 @@ At this same precision **cuts A and C plus the 1104 reading** separate the large
 
 **One adaptive cut suffices.** After A and C the gap exceeds $2.42747379\times10^{-7}$, larger than $2r$. If a cut may be chosen after the 1104 count, the overlapping windows never include four candidates. For two, take a singleton with different balances. The only two possible triples, indexed by the order in the field census from zero, have distinct sums on the following pairs of homes. For (127, 32, 6) use (785, 796). For (295, 65, 68) use (1114, 1117). These cuts are only required if the ambiguity actually arises.
 
-On the 432 saved 1104 trials, seven allow a second candidate in the larger family before these cuts. All resolve after the cuts. The archived profile's prepared return count 208129531233554 is unique even before them. The [independent test](test_resolve.py) uses the other boundary propagation code across all 13,536 fields and the full v5 sector on the 20 matched alternatives. A colour control with no charge contrast fails to see the circulation changes. The comparison is retrospective. It leaves primary histories sharing the same field indistinguishable without the [additional load questions](../consensus/history.json).
+On the 432 saved 1104 trials, seven allow a second candidate in the larger family before these cuts. All resolve after the cuts. The archived profile's prepared return count 208129531233554 is unique even before them. The [independent test](test_resolve.py) uses the other boundary propagation code across all 13,536 fields and the full sector on the 20 matched alternatives. A colour control with no charge contrast fails to see the circulation changes. The comparison is retrospective. It leaves primary histories sharing the same field indistinguishable without the [additional load questions](../consensus/history.json).
 
 ## One spacetime construction, two responses
 

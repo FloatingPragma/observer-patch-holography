@@ -8,7 +8,7 @@
 
 ## 2a · One event for every shared reading
 
-Use [the eight-home preparation](README.md#2a--who-compares-what) in Reciprocal Seam v5 World, Level 202 job `20261216-v5-r13952-02`, shot 0, fork 204. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive supplies the opening. The counts simulate follow-up questions on fresh matched preparations.
+Use [the eight-home preparation](README.md#2a--who-compares-what) in the Holographic World, Level 202 job `20261216-v5-r13952-02`, shot 0, fork 204. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive supplies the opening. The counts simulate follow-up questions on fresh matched preparations.
 
 H (1600534556) records an admitted report at a chosen receiving setting $y$, with one fresh disclosure rank shared by all readers. Keep the finite mask of readers allowed to see the label. Write D or B with equal probability when active, and blank otherwise. Empty masks give wait. A smaller journal is obtained by restriction. Wherever two masks disclose, the observers compare the very same label. Within a geometric intersection one mask can show a mark while another waits. Between interventions compare histograms. The controller hides the rank, supplier's setting, sign answers and simulated pairing. Each accepted receipt indexes an event at H. No apparatus count supplies elapsed proper time.
 

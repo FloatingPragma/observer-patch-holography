@@ -4,7 +4,7 @@
 
 [Plan](PLAN.md) · [Predictions](issued.json) · [Reader](check.py) · [Results](measured.json) · [Independent projection](test_forecast.py)
 
-Start with the [propagating cohort](../propagation/README.md) on v5 Level 202 job 20261216-v5-r13952-02, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. All 29 interior and 84 exterior four-radius matches are included. At 1113 the next two regions add 785 at radius 2.1, then 787 at 2.4. These are withheld projections of the same theoretical position distributions. No independent physical observation is claimed. [`issue.py`](issue.py) used only the two previous responses. The SHA-256 of the forecast file posted in the team log before the test was `43803f94ed5cc15d3973d99d4d28357d419f7db426cc0721ea7f757517a6e417`.
+Start with the [propagating cohort](../propagation/README.md) on Level 202 job 20261216-v5-r13952-02, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. All 29 interior and 84 exterior four-radius matches are included. At 1113 the next two regions add 785 at radius 2.1, then 787 at 2.4. These are withheld projections of the same theoretical position distributions. No independent physical observation is claimed. [`issue.py`](issue.py) used only the two previous responses. The SHA-256 of the forecast file posted in the team log before the test was `43803f94ed5cc15d3973d99d4d28357d419f7db426cc0721ea7f757517a6e417`.
 
 ## A compact source makes an extrapolation
 
@@ -15,7 +15,7 @@ $$
 
 **Observer 0.** The only initial match involving the archive uses the exterior report, pair 346→340, −4 tag, 21 lists or 63 visits at 1118. The detector resolves each exterior home and pools all interior positions. Entries are entropy derivatives in nats per unit change of the transfer probability.
 
-| Fitted radius | Compact prediction | v5 follow-up |
+| Fitted radius | Compact prediction | follow-up |
 |---:|---:|---:|
 | 1.20 | input | 0.235743 |
 | 1.60 | input | 0.507355 |

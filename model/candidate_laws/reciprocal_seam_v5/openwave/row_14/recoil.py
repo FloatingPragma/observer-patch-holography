@@ -1,4 +1,4 @@
-"""Symmetric phase or unread charge intervention between two delayed v5 trials."""
+"""Symmetric phase or unread charge intervention between two delayed trials."""
 
 import json
 

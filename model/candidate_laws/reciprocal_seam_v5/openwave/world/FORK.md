@@ -20,7 +20,7 @@ Light, free fall and the strength of gravity remain separate tests.
 
 ## Who can prepare and recognize the comparison?
 
-Use the [v5 holographic reconstruction](README.md) of the Level 202
+Use the [holographic reconstruction](README.md) of the Level 202
 slice, job `20261216-v5-r13952-02`, shot 0, seed 2026120202, manifest
 SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Add 1,600,534,000 to these names.

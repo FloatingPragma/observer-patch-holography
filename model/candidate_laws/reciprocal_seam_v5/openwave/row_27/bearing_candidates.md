@@ -16,7 +16,7 @@ of Level 202 job `20261216-v5-r13952-02`, shot zero. The receipt pins
 the manifest and extract. Add 1600534000 to the names below. The archive
 supplies the enrollments, priorities and seven opening journals.
 Supply an isolated tree, fixed exterior, blank links, activation and fresh
-monitored copies under [v5 release](../../SPEC.md#release-and-detection).
+monitored copies under [release](../../SPEC.md#release-and-detection).
 Use all six tree contacts. Their priority list gives this repeated schedule.
 
 | Layer | Pairs |

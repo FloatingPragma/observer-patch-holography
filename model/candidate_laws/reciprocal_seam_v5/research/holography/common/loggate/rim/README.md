@@ -8,7 +8,7 @@
 
 ## Same regions and clocks
 
-Use the registered 19 positions from the [witness](../../join/placement.py) on v5 Level 202, job `20261216-v5-r13952-02`, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Start with its flat realization. Short home names add 1597150000. For the two preparations centred on 1113 the following **chosen** radar radii in fitted units enclose exactly the experimental homes. The choices are witnesses, with no measured radius claimed.
+Use the registered 19 positions from the [witness](../../join/placement.py) on Level 202, job `20261216-v5-r13952-02`, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Start with its flat realization. Short home names add 1597150000. For the two preparations centred on 1113 the following **chosen** radar radii in fitted units enclose exactly the experimental homes. The choices are witnesses, with no measured radius claimed.
 
 | Rim $L$ | Homes enclosed | Gap $[L-w,L+w]$ free of all 19 clocks |
 |---:|---|---:|
@@ -23,7 +23,7 @@ Set $c=1$. Consider positive, smooth, time-independent factors $\Omega(r)$ equal
 $$
  ds^2=\Omega(r)^2(-dt^2+dr^2+r^2d\omega^2).
 $$
-These metrics preserve the entire causal order, all fitted home clock rates, and coordinate paths and reception dates of null rays between the fixed homes. The v5 gate probabilities and the load histories are unaffected because their registered operations have no metric input. There is no assumption here that the guides are null geodesics, or that a new freely moving clock traversing the gap would record an unchanged reading.
+These metrics preserve the entire causal order, all fitted home clock rates, and coordinate paths and reception dates of null rays between the fixed homes. The gate probabilities and the load histories are unaffected because their registered operations have no metric input. There is no assumption here that the guides are null geodesics, or that a new freely moving clock traversing the gap would record an unchanged reading.
 
 At the fixed radar rim $L$ the proper radius, proper three-volume and proper area are
 $$

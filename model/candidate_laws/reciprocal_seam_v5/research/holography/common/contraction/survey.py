@@ -66,7 +66,7 @@ def transition(info, f, j):
 
 
 def physical(info, f, j):
-    """Actual matched v5 contact gates. Keep all field records in the same sector."""
+    """Actual matched contact gates. Keep all field records in the same sector."""
     guide, origin, _, _inside, _outside, _, layers = info
     sites = guide["sites"]
     indices = guide["trees"][0]

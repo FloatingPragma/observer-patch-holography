@@ -53,7 +53,7 @@ No timed intervention or measurement sustains the free motion.
 
 For charge difference $q$ in thirds, swapping the stocks changes the
 oriented link by the signed charge change at A. Swapping back restores
-the original link. Thus [v5 dynamics](../../dynamics.py) restricts
+the original link. Thus [dynamics](../../dynamics.py) restricts
 each compatible sharp colour to exactly two orders with their links.
 Their total weight is one by unitarity. The second stock supplies
 the other value in A's charge measurement. Identical charges would
@@ -135,7 +135,7 @@ Allow their absolute errors plus terminal error, multiplying the angle
 error by $n/2$. The largest allowance is below .00006411. The proof
 above works on exact probabilities independently of the draws. The
 held readings test the spectroscopy inference and are reused here.
-These are calculations on fresh continuations of Level 202 v5 job
+These are calculations on fresh continuations of Level 202 job
 `20261216-v5-r13952-02` shot zero, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 

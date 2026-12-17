@@ -7,7 +7,7 @@ gravitational clock. On either guide, with increasing or decreasing
 radii, those rates and times cannot both be the static clock and
 radial light readings of a Schwarzschild, de Sitter or
 Schwarzschild–de Sitter region with nonnegative mass. This result
-applies to these two instruments on v5.
+applies to these two instruments on the law.
 
 [First plan](ECHO_PLAN.md) · [Tagged paths](prompt.py) · [Counts](prompt.json)
 · [Second plan](RULER_PLAN.md) · [Two launches](ruler.py)

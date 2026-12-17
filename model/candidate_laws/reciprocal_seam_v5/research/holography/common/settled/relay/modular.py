@@ -34,7 +34,7 @@ def compress(weights=(0.25, 0.25, 0.25, 0.25)):
 def operators():
     local = compress()
     assert np.allclose(local, np.diag([0.5, 0.25, 0.25]), atol=2e-15, rtol=0)
-    # Use the pulse generator supplied by v5 in the one-stock sector.
+    # Use the pulse generator supplied by the law in the one-stock sector.
     pulse = dynamics.Sector([INSIDE], {1: 4, 3: 0}, [0])
     assert tuple(pulse.words) == ((4, 0), (0, 4))
     H = np.zeros((3, 3))

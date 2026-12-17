@@ -1,4 +1,4 @@
-"""Recover the selected v5 placements by the next public load comparison."""
+"""Recover the selected placements by the next public load comparison."""
 
 import argparse
 import json

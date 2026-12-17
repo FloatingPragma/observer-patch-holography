@@ -6,7 +6,7 @@
 
 ## Which records enter?
 
-Use [v5 Level 202](../../../../cloud/receipts/level202-r13952/manifest.json), job `20261216-v5-r13952-02`, shot 0, SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [survey](../../../../openwave/echo/survey.json) SHA-256 is `8f25c1afc21997f6be24f2600d18d419a986f8d4ae94ff9d99b10650326ff171`. Add 1,597,150,000 to each short address. C is observer 0 at 1118.
+Use [Level 202](../../../../cloud/receipts/level202-r13952/manifest.json), job `20261216-v5-r13952-02`, shot 0, SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [survey](../../../../openwave/echo/survey.json) SHA-256 is `8f25c1afc21997f6be24f2600d18d419a986f8d4ae94ff9d99b10650326ff171`. Add 1,597,150,000 to each short address. C is observer 0 at 1118.
 
 Each [prepared path](../../../../openwave/echo/pilot.py) is an isolated tree with one label 5 among labels 1, blank internal fields and a common fixed exterior. Use the recorded primary. On copies compare the sender's terminal charge frequency with and without a local unread charge question at the last station's first arrival. Read the sender's first change in visits to its own transmitting contact after its first completed one. The contact registration comes from the archive. The interventions and terminal probabilities are computed follow-ups. The clock is a count of visits.
 

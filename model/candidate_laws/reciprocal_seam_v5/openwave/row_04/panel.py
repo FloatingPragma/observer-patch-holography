@@ -1,4 +1,4 @@
-"""Extract the v5 local predecessors of both ends and their two exterior barriers."""
+"""Extract the local predecessors of both ends and their two exterior barriers."""
 
 import json
 from bisect import bisect_left

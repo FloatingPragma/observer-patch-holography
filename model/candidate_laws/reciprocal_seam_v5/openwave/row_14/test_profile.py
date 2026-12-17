@@ -1,4 +1,4 @@
-"""Check historical transfer, physical two-order probabilities and the held sign bit."""
+"""Check the local transfer, physical two-order probabilities and the held sign bit."""
 
 import json
 from fractions import Fraction
@@ -60,7 +60,7 @@ def test_move_to_even_odd():
 
 @pytest.mark.parametrize("group", ["N", "P"])
 def test_pre_only_predicts_bit(group):
-    # Compare each straddling bin with the native v5 finite release,
+    # Compare each straddling bin with the native finite release,
     # including the flux on the common cut. Non-straddling bins are unchanged.
     run = json.loads((p.HERE / "profile.json").read_bytes())
     rec = run[group]

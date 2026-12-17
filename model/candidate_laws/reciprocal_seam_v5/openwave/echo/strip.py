@@ -1,4 +1,4 @@
-"""Exact coordinates on the default v5 integral lift. Units here are 1/18."""
+"""Exact coordinates on the default integral lift. Units here are 1/18."""
 
 import json
 from hashlib import sha256

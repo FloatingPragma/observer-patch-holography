@@ -1,4 +1,4 @@
-"""One receiver journal for translated and overlapping apertures on the v5 fork."""
+"""One receiver journal for translated and overlapping apertures on the fork."""
 
 import argparse
 import json

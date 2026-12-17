@@ -317,4 +317,4 @@ if __name__ == "__main__":
     if args.write:
         path.write_text(text)
     assert path.read_text() == text
-    print("Matched v5 signals, transpose and signed calibration checked.")
+    print("Matched signals, transpose and signed calibration checked.")

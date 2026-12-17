@@ -1,4 +1,4 @@
-"""Recover sharp v5 transfer histories from public loads and selected charge differences."""
+"""Recover sharp transfer histories from public loads and selected charge differences."""
 
 from collections import Counter, defaultdict
 from dataclasses import dataclass

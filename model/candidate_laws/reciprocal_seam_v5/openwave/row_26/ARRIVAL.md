@@ -14,7 +14,7 @@ This leaves the strength and even the presence of a force undecided.
 
 ## Who compares what?
 
-Use the [two World lines][walk] from v5 job `20261216-v5-r13952-02`,
+Use the [two World lines][walk] from job `20261216-v5-r13952-02`,
 Level 202 shot 0. The [manifest](../../cloud/receipts/level202-r13952/manifest.json)
 has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The archive supplies the names and ordering. All dynamics below are

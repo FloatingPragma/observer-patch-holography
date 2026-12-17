@@ -13,7 +13,7 @@ layout, including joint correlations.
 ## What the observers compare
 
 Repeat the [flat split experiment](UNIFORM.md) without the random
-delay. The [registered homes](../baryons/GUIDE.md) come from v5 job
+delay. The [registered homes](../baryons/GUIDE.md) come from job
 20261216-v5-r13952-02, shot zero. The manifest digest is in the receipt.
 The preparations are follow-ups. Park stock 4 at the tenth home on N,
 stock 5 on P. For each of the 252 equally likely sharp charge layouts
@@ -83,7 +83,7 @@ that at $n$. There is no intermediate measurement. Both arms give
 
 Conservation requires $Mc=0$. Only $c=0$ works. The reductions are
 identities on the entire fixed-stock space, independent of colour.
-The [v5 embedding](../row_13/README.md) is needed only to propagate
+The [embedding](../row_13/README.md) is needed only to propagate
 the split test inputs. Thus conservation on the full sector cannot
 be rescued with another input. With just these launch tags, fewer
 consecutive differences have too few rows to prove this rank.

@@ -1,4 +1,4 @@
-"""One terminal vacancy question on a whole three-home v5 release component."""
+"""One terminal vacancy question on a whole three-home release component."""
 
 import json
 from bisect import bisect_left

@@ -8,7 +8,7 @@
 
 ## What the observers can turn
 
-Use the recorded v5 fork, D,B,A,C,H,J in [registered order](../sky/sky.py). Vary $p=\Pr(BD)$ on controlled copies keeping both conditional placements fair. All derivatives below refer to the fair reference, in one fixed frame. The measurements are computed follow-ups, with $10^{-12}$ numerical checks. No flight time is read from the scheduling order.
+Use the recorded fork, D,B,A,C,H,J in [registered order](../sky/sky.py). Vary $p=\Pr(BD)$ on controlled copies keeping both conditional placements fair. All derivatives below refer to the fair reference, in one fixed frame. The measurements are computed follow-ups, with $10^{-12}$ numerical checks. No flight time is read from the scheduling order.
 
 Write $U$ for one AC pulse, $F_C$ for the [balanced helper test](normal.py). Retain the success bit. On the four input sites the accepted operator of $F_C$ multiplies C by $i$ relative to the others, with common attenuation $1/\sqrt 2$. The AC pulse acts there as $\exp(i\pi X/4)$ up to phase. Compare $F_C U$ and $U F_C$ on the signed X,Y,Z inputs, with the two [inside and outside analyzers](../sky/sky.py). Each order has visit counts $(4,12,21,19,6,0)$ and success probability $1/2$ independent of the placement and $p$. The accepted BD block is the same scalar in both. The exterior means turn as
 

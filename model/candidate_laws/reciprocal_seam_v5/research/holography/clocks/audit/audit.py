@@ -1,4 +1,4 @@
-"""Exact clock and maximum-distance checks on seven v5 first-delivery records."""
+"""Exact clock and maximum-distance checks on seven first-delivery records."""
 
 import argparse
 import json

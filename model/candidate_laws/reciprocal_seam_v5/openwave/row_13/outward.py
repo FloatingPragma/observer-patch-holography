@@ -1,4 +1,4 @@
-"""Two terminal charge orders at the outward contact of the v5 World ten."""
+"""Two terminal charge orders at the outward contact of the World ten."""
 
 import json
 from hashlib import sha256

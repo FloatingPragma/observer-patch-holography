@@ -21,7 +21,7 @@ A supplied spherical atlas gives each triangular home two integer barycentric nu
 
 ## Recover the signed field
 
-**Proposition.** Fix the measured load history and the v5 charge table in thirds. Whenever the endpoint graph defined below is a forest, one charge difference per edge of that forest suffices to recover the field history. The ends sampled can be chosen from the load reports alone.
+**Proposition.** Fix the measured load history and the charge table in thirds. Whenever the endpoint graph defined below is a forest, one charge difference per edge of that forest suffices to recover the field history. The ends sampled can be chosen from the load reports alone.
 
 **Proof.** The next incoming load at each home gives its outgoing load at the preceding visit. For the last visit use the terminal load. Thus one knows whether an odd pair exchanged, without reading the stored coin. Where the pair was equal the transfer is zero. At a strict visit the charges before are $-3,0$ in known order and the two new single charges are $x,-3-x$ with $x\in\{-3,0\}$. At an opening single give its charge a variable $x\in\{-3,0,1\}$. Vacancies and doubles have fixed charge. Carry each variable forward through the identified exchanges. Independent orders of disjoint events give the same result.
 
@@ -61,7 +61,7 @@ $$
 
 These are angular mixtures on increasing neighbourhoods. The transform is invertible, so any three screen columns admit a unique opening under each fixed calibration. The forward propagation verifies all entries in exact integer arithmetic. A fourth layer is invisible through these stops. Since $A$ is a stochastic symmetric matrix with spectrum in $[0,1]$, the full transfer spectrum lies in $[-2\beta\cos(\pi/5),1+2\beta\cos(\pi/5)]\subset(-2,2)$. Each mode has bounded oscillatory evolution. At $\beta=1/2$ the induced maximum row bounds of the three inverse rows are 2, 12 and 68 for errors on the cumulative screen table. This is a finite conditioning statement.
 
-In each angular eigenmode this is the known-coefficient triangular step of [the finite boundary inverse](../../../../../../paper/tex_fragments/OBSERVER_SURFACE_DYNAMICS.tex#L1613), with [v4 implementation](../../../../reciprocal_seam_v4/research/carrier_motion/rail_radial.py). The separate [Jacobi uniqueness proof](../../../../reciprocal_seam_v4/research/carrier_motion/RailRadial.lean#L55) concerns pulse calibration. This v5 archive has no independent unit-pulse return series from which to identify the coefficients.
+In each angular eigenmode this is the known-coefficient triangular step of [the finite boundary inverse](../../../../../../paper/tex_fragments/OBSERVER_SURFACE_DYNAMICS.tex#L1613). The separate [Jacobi uniqueness proof](../surface/RailRadial.lean#L55) concerns pulse calibration. This archive has no independent unit-pulse return series from which to identify the coefficients.
 
 ## Which depth is forced within the class?
 
@@ -89,7 +89,7 @@ Using $d=A_0 c+B_1u_{1,2}-b$ now gives $0<|d_i|\le s(B_1 B_2 B_3 f_3)_i$. A two-
 
 Each of the 85 listed witnesses was also reconstructed with its **own** charge difference excluded, choosing that home as the omitted root whenever it occurs on a path. The list results from a scan of the complete records. It is an exact finite comparison, not a prospective statistical selection. Dropping the deepest layer of the $1/2$ reconstruction preserves the first two readings but changes 51, 265, 1,002 and 3,983 third entries respectively.
 
-**Limit of the inference.** The archived tests verify the signed screen histories. The wave round trip verifies the inverse. Two couplings reproduce those histories exactly. At Level 1 home 51 the deeper amplitude is −8 or −27. It is an effective coefficient, outside the range of any single charge difference. The fourth screen predictions of these closed three-layer models at home 43 are −1129/108 and −331/27, both outside the sharp cumulative range $[-4,4]$. There is no fourth visit in this pass. Extending either model as a literal continuation of that charge readout would fail its range constraint. A physical wave interpretation needs a calibrated source, matched clock readings, and a further independent response in the same units. An added layer or a drive changes that forecast. The actual ordered v5 exchanges remain a surface explanation of all three records.
+**Limit of the inference.** The archived tests verify the signed screen histories. The wave round trip verifies the inverse. Two couplings reproduce those histories exactly. At Level 1 home 51 the deeper amplitude is −8 or −27. It is an effective coefficient, outside the range of any single charge difference. The fourth screen predictions of these closed three-layer models at home 43 are −1129/108 and −331/27, both outside the sharp cumulative range $[-4,4]$. There is no fourth visit in this pass. Extending either model as a literal continuation of that charge readout would fail its range constraint. A physical wave interpretation needs a calibrated source, matched clock readings, and a further independent response in the same units. An added layer or a drive changes that forecast. The actual ordered exchanges remain a surface explanation of all three records.
 
 ## Reproduce
 

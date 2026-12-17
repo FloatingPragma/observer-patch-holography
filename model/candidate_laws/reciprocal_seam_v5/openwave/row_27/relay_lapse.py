@@ -1,4 +1,4 @@
-"""Independent finite comparison on the two v5 World fork 204 receiver settings."""
+"""Independent finite comparison on the two World fork 204 receiver settings."""
 
 from flint import arb, ctx
 

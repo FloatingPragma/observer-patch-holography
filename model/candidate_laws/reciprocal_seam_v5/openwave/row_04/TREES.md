@@ -1,6 +1,6 @@
 # A later home reading tests colour coherence on every finite tree
 
-[Arrival and guard](README.md) · [v5 release](../../SPEC.md#release-and-detection) · [Survey](trees.py) · [Exact results](trees.json) · [Tests](test_trees.py)
+[Arrival and guard](README.md) · [release](../../SPEC.md#release-and-detection) · [Survey](trees.py) · [Exact results](trees.json) · [Tests](test_trees.py)
 
 **2a · OW-04.** On **1,202** induced trees of the central registration, start at **every** home in turn. Compare the tag's later probability at that same home on fresh copies with and without an unread position record at the end of period one. All **10,014** launches show a difference by period four. The largest absolute difference across periods 2–4 is at least **1/64** for each launch. Both arms preserve the tag with certainty at every stop.
 

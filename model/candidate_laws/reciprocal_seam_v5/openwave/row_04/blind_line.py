@@ -1,4 +1,4 @@
-"""Fresh vacancy prediction after a fixed roster screen on the v5 archive."""
+"""Fresh vacancy prediction after a fixed roster screen on the archive."""
 
 import json
 from bisect import bisect_left

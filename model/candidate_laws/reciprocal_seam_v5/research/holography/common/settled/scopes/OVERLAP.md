@@ -8,7 +8,7 @@
 
 ## The readings
 
-Use the [same v5 registration](README.md#registration). Keep $q=1/2$ and the scale $a=L\sqrt q$ fixed. The different $q$ settings of [the source experiment](HELD.md) would not provide three views at one scale. For a reference visibility $R_i>0$ write $x_i=R_i^2$. Let $n$ be a unit bearing on the observer's sky. A calibrated aperture gives $w$, $\gamma^2=1+|w|^2$ and $M=I+ww^t/(1+\gamma)$. Thus $M^2=I+ww^t$. The two parts of the survey give
+Use the [same registration](README.md#registration). Keep $q=1/2$ and the scale $a=L\sqrt q$ fixed. The different $q$ settings of [the source experiment](HELD.md) would not provide three views at one scale. For a reference visibility $R_i>0$ write $x_i=R_i^2$. Let $n$ be a unit bearing on the observer's sky. A calibrated aperture gives $w$, $\gamma^2=1+|w|^2$ and $M=I+ww^t/(1+\gamma)$. Thus $M^2=I+ww^t$. The two parts of the survey give
 $$
  u=R_i M n,\qquad T=\operatorname{atanh}(s_i b)+T_{0i},
  \qquad b=w\cdot n .

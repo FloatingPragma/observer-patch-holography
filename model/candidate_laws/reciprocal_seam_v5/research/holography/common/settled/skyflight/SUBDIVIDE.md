@@ -4,7 +4,7 @@
 successive polar signs from one restored neutral. D supplies a new comparison
 service. The [clock rule](SHARED.md) runs once across all accepted reports,
 including across changes of service. No elapsed time is assigned to a booking.
-[Receipt](subdivide.json) checks the Level 202 v5 manifest
+[Receipt](subdivide.json) checks the Level 202 manifest
 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a.
 All new readings are simulated follow-ups.
 

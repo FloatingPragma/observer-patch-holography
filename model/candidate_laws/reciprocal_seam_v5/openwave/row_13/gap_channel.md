@@ -12,7 +12,7 @@ Moving a neutral group one contact farther away can nevertheless
 
 ## Five ordinary reports
 
-**2b.** Use the [ten World homes](../baryons/GUIDE.md) on v5
+**2b.** Use the [ten World homes](../baryons/GUIDE.md) on job
 `20261216-v5-r13952-02`, shot zero. The receipt repeats the manifest
 hash and addresses. The seven receivers register the homes. These
 are simulated follow-ups. Supply the occupied guide with its

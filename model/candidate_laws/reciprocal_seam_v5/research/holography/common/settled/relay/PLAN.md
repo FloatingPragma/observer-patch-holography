@@ -1,4 +1,4 @@
-# Terminal comparisons on the v5 overlap
+# Terminal comparisons on the overlap
 
 **2a · Source.** Select by service order, joint input loads and charge *certificates* from earlier readings alone. Do not consult a private bit, a terminal label, a seed prediction or the subsequent field to find these panels. Hold the preparation and the full primary outside fixed. A single on vacancies has charge 0. On doubles it has charge −3. Certify these from the last earlier non-single input and the intervening signed changes. The other inputs all have the same charge as the single.
 
@@ -8,4 +8,4 @@
 
 **2b · Geometry.** Reconstruct all seven opening reports in each of the four World charts. Count observable degeneracies, keep origin names and local order. Test if any area or volume based just on those opening charts and primary signed fields can respond. Compare a calibrated exterior capacity with proper-area requirements independently. No elapsed time from schedule.
 
-Use every complete pattern internal to successive blocks of $2^{23}$ material indices in the seven-receiver overlap on 20261216-v5-r13952-02, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use both possible orientations. Report overlaps before combining records. Keep the original compact receipts for all forks and examples of the relay lengths. All probabilities refer to fresh sharp v5 alternatives. The stored slice supplies one realization.
+Use every complete pattern internal to successive blocks of $2^{23}$ material indices in the seven-receiver overlap on 20261216-v5-r13952-02, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use both possible orientations. Report overlaps before combining records. Keep the original compact receipts for all forks and examples of the relay lengths. All probabilities refer to fresh sharp alternatives. The stored slice supplies one realization.

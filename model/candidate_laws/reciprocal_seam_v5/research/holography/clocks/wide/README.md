@@ -16,7 +16,7 @@ the recording of these integers.
 
 ## The teams and their held measurements
 
-Use the verified v5 [complete first receipts](../small/README.md)
+Use the verified [complete first receipts](../small/README.md)
 on [Levels 1 through 4](../../../../cloud/receipts/campaign.json),
 release 20261216-recorded-seam-v5, job 20261216-v5-r13952-02,
 shot 0, seed 2026120113. The [reader](../small/panels.py) checks the

@@ -25,7 +25,7 @@ def test_coverage_reverse_and_same_route_controls():
             fields = tuple(row["outward"])
             key = (tuple(path["contacts"]), fields)
             assert actual[key] == (path["homes"], row["profiles"])
-            # Independently regenerate the six input frequencies from the v5 release.
+            # Independently regenerate the six input frequencies from the release.
             got = source.observe(path["homes"], path["contacts"], fields, 4)
             assert got == pytest.approx(row["C_inputs"][j], abs=1e-12, rel=0)
     assert seen == expected and len(seen) == 3

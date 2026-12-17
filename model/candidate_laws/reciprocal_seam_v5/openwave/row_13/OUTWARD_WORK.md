@@ -13,7 +13,7 @@ second interference test.
 ## Two readings of the same visit
 
 **2b.** Use the [seven receivers' ten addresses](../baryons/GUIDE.md)
-in v5 Level 202 job `20261216-v5-r13952-02`, shot 0, manifest SHA-256
+in Level 202 job `20261216-v5-r13952-02`, shot 0, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Supply the same N and P line preparations, common load tape, coherent
 links, isolation and terminal analysers as in the outward test. These

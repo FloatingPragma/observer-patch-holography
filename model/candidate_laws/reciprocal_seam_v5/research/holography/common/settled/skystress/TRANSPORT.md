@@ -1,6 +1,6 @@
 # Does the same cell move?
 
-**2a · Yes on controlled launch records.** The [six-home v5 guide](README.md) permits a reversible translation of a whole unknown Cartesian cell using a retained launch flag. No local detector needs the radius or the unknown displacement. Erase the flag before control and even a single outward displacement at unchanged affine volume is impossible for a channel acting on this detector alone.
+**2a · Yes on controlled launch records.** The [six-home guide](README.md) permits a reversible translation of a whole unknown Cartesian cell using a retained launch flag. No local detector needs the radius or the unknown displacement. Erase the flag before control and even a single outward displacement at unchanged affine volume is impossible for a channel acting on this detector alone.
 
 **2b · The physical conclusion.** For the full records the translated cell has unchanged Fisher volume. For the detector with the flag hidden its Fisher volume changes. The two readings differ despite exactly the same BD pulse availability. Identifying the coarse detector volume with the mechanical strain of an adiabatically followed cell therefore needs a further comparison. The [pressure theorem](PRESSURE.md) remains conditional.
 

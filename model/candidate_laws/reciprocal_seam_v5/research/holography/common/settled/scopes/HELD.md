@@ -2,7 +2,7 @@
 
 [Plan](HELD_PLAN.md) · [Experiment](held.py) · [Counts](held.json) · [Checks](test_held.py) · [Implication](README.md)
 
-**2a → 2b.** Use [the same v5 Level 202 opening](README.md#registration). Change the BD fraction $p$ from $31/64$ to $33/64$. Hold the proposed proper volume fixed during the change. A sharp flip probability on the source arm, measured before any area analysis, gives a finite forecast of the relative area at the tilted XY equator. Separate measurements use AC incidence, DB signs and D's first-arrival clock. The same calculation fails for a different preparation that retains the identical flip counts. This establishes an observer prediction on a specified survey protocol. The volume constraint is enforced by the experimenter.
+**2a → 2b.** Use [the same Level 202 opening](README.md#registration). Change the BD fraction $p$ from $31/64$ to $33/64$. Hold the proposed proper volume fixed during the change. A sharp flip probability on the source arm, measured before any area analysis, gives a finite forecast of the relative area at the tilted XY equator. Separate measurements use AC incidence, DB signs and D's first-arrival clock. The same calculation fails for a different preparation that retains the identical flip counts. This establishes an observer prediction on a specified survey protocol. The volume constraint is enforced by the experimenter.
 
 ## Forecast and held measurements
 

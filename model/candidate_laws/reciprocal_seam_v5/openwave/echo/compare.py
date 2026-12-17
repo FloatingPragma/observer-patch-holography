@@ -1,4 +1,4 @@
-"""Two-ended timing and electric comparisons on the v5 Level 202 overlap."""
+"""Two-ended timing and electric comparisons on the Level 202 overlap."""
 
 import json
 from hashlib import sha256

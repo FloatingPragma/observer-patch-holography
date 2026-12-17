@@ -6,7 +6,7 @@
 
 ## 2a · The common record
 
-Use the [registered Level 202 v5 fork](SCREEN.md#2a--one-event-for-every-shared-reading), job `20261216-v5-r13952-02`, shot 0, fork 204, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive fixes the opening. Matched preparations and sign counts are simulated follow-ups.
+Use the [registered Level 202 fork](SCREEN.md#2a--one-event-for-every-shared-reading), job `20261216-v5-r13952-02`, shot 0, fork 204, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive fixes the opening. Matched preparations and sign counts are simulated follow-ups.
 
 H receives the admitted D/B/blank label. The two pilot answers refer to the same private preparation. D, B, A and C supply the exposure, sign and renewal comparisons. For one source direction, let $F_n(v)=|b|^2/6-(b\cdot v)^2$ be the [activation variation](README.md) in cut $n$. Its received contrast is $q_n=F_n/28$. The angular detector gives the log-length derivative
 $$

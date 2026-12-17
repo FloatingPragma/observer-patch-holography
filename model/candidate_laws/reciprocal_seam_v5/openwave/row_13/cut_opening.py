@@ -1,4 +1,4 @@
-"""Measured maximal opening and the limits of squared-cut prices on the v5 nine."""
+"""Measured maximal opening and the limits of squared-cut prices on the nine."""
 
 import json
 from hashlib import sha256

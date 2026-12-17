@@ -1,4 +1,4 @@
-"""Opening-plane census and one controlled nonplanar v5 vacancy trial."""
+"""Opening-plane census and one controlled nonplanar vacancy trial."""
 
 import argparse
 import json

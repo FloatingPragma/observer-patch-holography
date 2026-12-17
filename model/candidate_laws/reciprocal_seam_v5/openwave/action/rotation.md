@@ -10,7 +10,7 @@ single-line launches fails this transfer.
 [Calculation](rotation.py) · [Input rates](../row_13/branch_energy.json) ·
 [Rotation](rotation.json) · [Interval and transfer checks](test_rotation.py)
 
-**2b · Domain.** Use the [World ten](../baryons/GUIDE.md) in v5 job
+**2b · Domain.** Use the [World ten](../baryons/GUIDE.md) in job
 `20261216-v5-r13952-02`, Level 202, shot 0, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 These are simulated follow-ups with the [specified lines](../row_14/BRIDGE.md),

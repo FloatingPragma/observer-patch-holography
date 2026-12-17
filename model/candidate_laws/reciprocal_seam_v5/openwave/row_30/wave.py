@@ -1,4 +1,4 @@
-"""One binary receiver, independent spatial and temporal stops on a v5 path."""
+"""One binary receiver, independent spatial and temporal stops on a path."""
 
 import json
 from itertools import pairwise

@@ -10,7 +10,7 @@ from a loss of transmission through the same contacts.
 ## What is measured
 
 Use the [Level 202 shot 0 opening](../journey/README.md#which-readings-belong-to-the-archive)
-of v5 job 20261216-v5-r13952-02. [The receipt](result.json) binds the manifest
+of job 20261216-v5-r13952-02. [The receipt](result.json) binds the manifest
 and [111-home extract](../returns/sites.json) by SHA-256. Add 1600534000 to
 the suffixes below. The two ends check enrollment, priority, incoming loads
 and opposite electric readings. The terminal load and initial charge plus

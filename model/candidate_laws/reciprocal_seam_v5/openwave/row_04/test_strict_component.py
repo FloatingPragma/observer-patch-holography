@@ -1,4 +1,4 @@
-"""Independent public appointment, inherited gate, all-age and failed-arm controls."""
+"""Independent public appointment, calendar gate, all-age and failed-arm controls."""
 
 from collections import Counter
 from itertools import pairwise

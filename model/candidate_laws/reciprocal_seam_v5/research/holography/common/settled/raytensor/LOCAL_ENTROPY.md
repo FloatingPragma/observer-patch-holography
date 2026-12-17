@@ -8,7 +8,7 @@
 
 ## One response and two instruments
 
-Use [the v5 World registration](README.md#2a--who-compares-what), Level 202 job 20261216-v5-r13952-02, shot 0, fork 204. The [opening manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256
+Use [the World registration](README.md#2a--who-compares-what), Level 202 job 20261216-v5-r13952-02, shot 0, fork 204. The [opening manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256
 ~~~text
 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a
 ~~~

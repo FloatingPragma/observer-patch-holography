@@ -2,13 +2,13 @@
 
 [Plan](PAIR_PLAN.md) · [Count generator and decoder](pairs.py) · [Two public count tables per question](pairs.json) · [Independent tests](test_pairs.py) · [Addressed prediction](FOUR.md)
 
-**2a · Minimal comparison.** In the [v5 matched pilot family](README.md#2a--who-compares-what), hide all 57 addresses. Send the public active label or blank with two fresh high-bit answers from the same hidden setting. H can recover the whole six-coefficient angular profile from the resulting frequencies. One such answer cannot distinguish the two interventions. The result requires a common preparation of the pilots. Independently shuffling the second pilot destroys the signal.
+**2a · Minimal comparison.** In the [matched pilot family](README.md#2a--who-compares-what), hide all 57 addresses. Send the public active label or blank with two fresh high-bit answers from the same hidden setting. H can recover the whole six-coefficient angular profile from the resulting frequencies. One such answer cannot distinguish the two interventions. The result requires a common preparation of the pilots. Independently shuffling the second pilot destroys the signal.
 
 **2b · Prediction.** On the eleventh tilt the estimate changes from positive at the centre to negative on the displaced cut. This is a change in the calibrated fixed-volume response. There is no new identification of a proper ruler. Projecting a mean profile by signed arithmetic does not implement a positive admission rule on individual reports.
 
 ## What reaches H
 
-Use Level 202 v5 job `20261216-v5-r13952-02`, shot 0, fork 204. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 is `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the [same six-home signal and eight-home pilots](README.md). The AC shutters and their complementary pair set the marked exposure. Count one opportunity after preparation. Clock duration is absent from the decoder.
+Use Level 202 job `20261216-v5-r13952-02`, shot 0, fork 204. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 is `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the [same six-home signal and eight-home pilots](README.md). The AC shutters and their complementary pair set the marked exposure. Count one opportunity after preparation. Clock duration is absent from the decoder.
 
 The preparation controller selects $v$ privately with the four orbit masses and uniform settings within each orbit. Draw the activated D, B or blank report of the [paired experiment](experiment.py). On fresh independent copies at that $v$ ask two signed high-bit questions, one along each requested axis. Each copy is made by repeating the classical program. The signed convention and the routing are applied at the sending end. H at 1600534556 compares just the two binary answers, the ternary label and the public choice of axes. This is an ideal channel for the results of local questions. The simulation verifies the pilot programs and samples the outcomes. Transmission, preparation costs, delays and resets are outside this information comparison.
 

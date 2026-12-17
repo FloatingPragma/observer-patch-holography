@@ -8,7 +8,7 @@
 
 ## Occupied boundaries
 
-Use v5 job 20261216-v5-r13952-02, Level 202 [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. Add 1597150000 to short names. Keep the [joined chart](../../join/README.md), the [monitored regions](../../contraction/README.md) and their common 1113 reference. Choose the **closed** optical ball through its last included home. Exact squared distances put every other named home strictly inside or outside as claimed. These radii are fitted. No measured signal duration was used in the fit.
+Use job 20261216-v5-r13952-02, Level 202 [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. Add 1597150000 to short names. Keep the [joined chart](../../join/README.md), the [monitored regions](../../contraction/README.md) and their common 1113 reference. Choose the **closed** optical ball through its last included home. Exact squared distances put every other named home strictly inside or outside as claimed. These radii are fitted. No measured signal duration was used in the fit.
 
 | Sector at 1113 | Inside, including boundary | Rim clock | Fitted radius L | Shared contact |
 |---|---|---|---:|---|
@@ -30,7 +30,7 @@ All 2,592 contrasts for $d=0,1,2$ over the 432 profiles and both trees are nonze
 | 790 | [−.043318,.134401] | [−.105539,−.103923] |
 | 1118 | [−.033023,.025633] | [−.079127,−.042350] |
 
-These are pure-profile statements. In particular all 98 pairs holding the other 15 links fixed have the signed decrease. At 1118 the same comparison singles out the archive-matched 340 with gap greater than 0.0001267858 from every other profile. At 790 the archive and its $E_{15}$ control coincide at this precision. Terminal probabilities known to within $0.00003$ each would suffice for the 1118 separation. These are predicted readings with 192-bit interval arithmetic. No new shot counts were taken. Direct exponentiation of the v5 sector on the four registered arms verifies both probabilities and the preceding silence.
+These are pure-profile statements. In particular all 98 pairs holding the other 15 links fixed have the signed decrease. At 1118 the same comparison singles out the archive-matched 340 with gap greater than 0.0001267858 from every other profile. At 790 the archive and its $E_{15}$ control coincide at this precision. Terminal probabilities known to within $0.00003$ each would suffice for the 1118 separation. These are predicted readings with 192-bit interval arithmetic. No new shot counts were taken. Direct exponentiation of the sector on the four registered arms verifies both probabilities and the preceding silence.
 
 **Mixtures.** On the accepted 1118 preparations order the fields 347,346,341,340 as $(J,B)=(00,01,10,11)$ with $E_{15}=-4B$. The four by four matrix with rows one and $\Delta_2,\Delta_3,\Delta_4$ has determinant above 0.000037 and inverse infinity norm below 134. Thus the three comparisons identify every mixture over these arms. A contrast error $\epsilon$ gives component error at most $134\epsilon$ at fixed calibration. The unused $\Delta_5$ equals the following combination up to rounding,
 $$

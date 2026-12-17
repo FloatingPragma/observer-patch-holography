@@ -96,7 +96,7 @@ def test_receipt_totals_and_bounds():
 
 
 @pytest.mark.skipif(
-    not ranges.DEFAULT.is_dir(), reason="Requires the mounted v5 journals"
+    not ranges.DEFAULT.is_dir(), reason="Requires the mounted journals"
 )
 def test_hidden_entries_do_not_select_panels():
     for level, expected in enumerate(INFO, 1):
@@ -111,7 +111,7 @@ def test_hidden_entries_do_not_select_panels():
 
 
 @pytest.mark.skipif(
-    not ranges.DEFAULT.is_dir(), reason="Requires the mounted v5 journals"
+    not ranges.DEFAULT.is_dir(), reason="Requires the mounted journals"
 )
 def test_direct_held_pairs():
     _, d, _ = ranges.load(ranges.DEFAULT, 1)

@@ -1,4 +1,4 @@
-"""Cross-check the schedule ambiguity with explicit v5 sector steps."""
+"""Cross-check the schedule ambiguity with explicit sector steps."""
 
 import json
 

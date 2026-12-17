@@ -55,7 +55,7 @@ def test_counts_and_control():
 
 
 @pytest.mark.skipif(
-    "OPH_V5_OBSERVATIONS" not in os.environ, reason="needs mounted v5 release"
+    "OPH_V5_OBSERVATIONS" not in os.environ, reason="needs mounted release"
 )
 def test_manifest():
     data = detect.archive(Path(os.environ["OPH_V5_OBSERVATIONS"]))

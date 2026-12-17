@@ -1,7 +1,7 @@
 import ObservableNormalForms.ObserverConfluence
 
 /-!
-# Consensus of the records in Reciprocal Seam v5
+# Consensus of the records in the reciprocal seam law
 
 `Journal` treats the home journals and `Pass` the paired reports of the contacts. Both
 hold for every finite set of owners and every legal order of service.

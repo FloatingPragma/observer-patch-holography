@@ -86,7 +86,7 @@ An observer reading only the number of vacancies always gets one.
 
 Order the basis by the vacancy L,C,R. The two different colours can
 occur in either remaining order. Exchange of the colour names commutes
-with the [v5 law](../../SPEC.md#release-and-detection) and with L's
+with the [law](../../SPEC.md#release-and-detection) and with L's
 question. Thus the sharp inputs average symmetric and antisymmetric
 colour sectors equally for this measurement. In either sector the
 initial vacancy matrix is $M=\mathrm{diag}(0,1,1)/2$. Its fields by

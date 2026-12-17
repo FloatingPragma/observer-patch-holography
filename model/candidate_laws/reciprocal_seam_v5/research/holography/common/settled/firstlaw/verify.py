@@ -1,4 +1,4 @@
-"""Recheck the whole OPH Entropy proof and its measured v5 instance together."""
+"""Recheck the whole OPH Entropy proof and its measured instance together."""
 
 import subprocess
 import tempfile

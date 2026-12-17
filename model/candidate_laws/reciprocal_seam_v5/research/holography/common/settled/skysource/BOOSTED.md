@@ -8,7 +8,7 @@
 
 ## Registration and controller
 
-Use the [same World opening](README.md#preparation-and-records), v5 Level 202 shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The receiver and helpers add 1600534000 to D,B,A,C,H,J,U,R = 782,777,730,731,728,776,729,550. The primary guard gives AC probability $q=1/2$ on a fresh continuation. The archived sharp endpoint is D. Changes of $q$ are controlled reweightings of the recorded classes. All trials below are simulations on matched copies. The archive supplies the opening.
+Use the [same World opening](README.md#preparation-and-records), Level 202 shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The receiver and helpers add 1600534000 to D,B,A,C,H,J,U,R = 782,777,730,731,728,776,729,550. The primary guard gives AC probability $q=1/2$ on a fresh continuation. The archived sharp endpoint is D. Changes of $q$ are controlled reweightings of the recorded classes. All trials below are simulations on matched copies. The archive supplies the opening.
 
 First ready the U marker by the four [checked transfers](../sky/report.py). The receipt lists every first failure. Overall readiness is 0.9995831155. All following probabilities use **one ready primary** as denominator. To count from setup multiply by readiness and give an unready attempt its own failure. R cannot rely on U to report an unsuccessful setup.
 

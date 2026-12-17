@@ -1,10 +1,10 @@
 # Three sharp tags across observer 0
 
-[Separate calibration of the earlier ten-seat guide on v5](GUIDE.md)
+[Separate calibration of the earlier ten-seat guide on the law](GUIDE.md)
 
 [Law](../../SPEC.md#release-and-detection) · [Seven receivers](../../research/holography/receivers/README.md) · [Calculation](crossing.py) · [Results](crossing.json) · [Checks](test_crossing.py)
 
-**2a · OW-13.** Observer 0 and its neighbours can register three different tags together, a vacancy transfer across the centre, and later recovery of the same ordered triple contents. At eight continuing records the transfer with tags occurs on about two copies per ten thousand. Recovery after the full next period falls below 40% of these transfers. This is a fresh v5 calculation on recorded contacts. Both the preparation and the interpretation of a tag as a constituent are supplied.
+**2a · OW-13.** Observer 0 and its neighbours can register three different tags together, a vacancy transfer across the centre, and later recovery of the same ordered triple contents. At eight continuing records the transfer with tags occurs on about two copies per ten thousand. Recovery after the full next period falls below 40% of these transfers. This is a fresh calculation on recorded contacts. Both the preparation and the interpretation of a tag as a constituent are supplied.
 
 ## One registration, two placements
 
@@ -17,7 +17,7 @@ Use the [Level 202 manifest](../../cloud/receipts/level202-r13952/manifest.json)
 
 Each group of three successive + stocks starts in the normalized antisymmetric combination of 1,2,3. On N put 4,5,5 on the weak sites in a uniformly random order and park 4. On P use 5,4,4 and park 5. Both inventories agree. Orient links rightward and start each field at the sum of charges to its left, including the parked stock. The mobile charges 0 and +3 thirds follow from the declared dictionary. The complete balance is zero. This changes the archived stocks and selects a tree. We use the full panel's original receiver records as a common address calibration.
 
-On the nine edges make the v5 primary offers once in recorded order. All colour terms share the seven placement tapes, leaving the vacancy at positions 2 through 8 with probabilities $(2,2,4,4,2,1,1)/16$. Retain them separately. Each participant then counts continuing comparisons including waits from its own release. The matched layers repeat with left positions $(0,4,8),(1,3,5),(2,6),(7)$. Alignment and duration of the follow-up are supplied. No reference custody of a moved label is needed.
+On the nine edges make the primary offers once in recorded order. All colour terms share the seven placement tapes, leaving the vacancy at positions 2 through 8 with probabilities $(2,2,4,4,2,1,1)/16$. Retain them separately. Each participant then counts continuing comparisons including waits from its own release. The matched layers repeat with left positions $(0,4,8),(1,3,5),(2,6),(7)$. Alignment and duration of the follow-up are supplied. No reference custody of a moved label is needed.
 
 ## Transfer and loss
 

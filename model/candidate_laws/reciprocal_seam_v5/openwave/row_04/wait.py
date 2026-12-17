@@ -1,4 +1,4 @@
-"""One terminal charge on two nested releases of the same v5 strict product."""
+"""One terminal charge on two nested releases of the same strict product."""
 
 import itertools
 import json

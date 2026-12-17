@@ -5,7 +5,7 @@ transfer alone misses the additive phase of an occupied pair relative to
 a vacancy. On the same selected copies a third contact at B resolves it.
 The return probability is **1/8**. Removing this energy while preserving
 every isolated transfer gives **0.02145**. B's fifth contact predicts a
-return probability **29/32**. These are finite v5 release predictions.
+return probability **29/32**. These are finite release predictions.
 
 **2b · Which stress?** Suppose the two-home register supplies the entire
 bulk entropy variation for every nearby ball containing exactly B,D.
@@ -40,7 +40,7 @@ and changes no initial electric reading. The extra detector is applied
 on separate copies. No record of its intermediate path is required.
 
 Use B-terminal copies. Keep the neutral single and blank links, freeze C
-and isolate the A–B, B–D tree in that order. Use the [v5 release](../../../../../SPEC.md#release-and-detection)
+and isolate the A–B, B–D tree in that order. Use the [release](../../../../../SPEC.md#release-and-detection)
 and ask for the occupied position at a prescribed B appointment on each
 copy. Each active edge touches B. Trial lengths count B's own comparisons.
 

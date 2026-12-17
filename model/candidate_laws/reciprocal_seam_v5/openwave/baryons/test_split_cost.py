@@ -52,7 +52,7 @@ def test_detectors_and_held_charge(run):
             agrees = words[:, i].T == words[:, i + 1].T
             prob = abs(x.reshape(-1, 5)[both] @ frame.T) ** 2
             assert abs(prob[agrees].sum() - s.average(x, s.equal(g, k))) < 1e-12
-        # After an unread E5 mark, v5's one-contact hop gives the entire mean.
+        # After an unread E5 mark, the law's one-contact hop gives the entire mean.
         d = (cuts[:, 5] ** 2 - (cuts[:, 4] + q[:, 6]) ** 2) / 216
         omega = np.hypot(pi / 4, d)
         hop = ((pi / 4) * np.sin(omega) / omega) ** 2

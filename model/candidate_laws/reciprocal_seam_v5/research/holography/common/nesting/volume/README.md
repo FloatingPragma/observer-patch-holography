@@ -1,6 +1,6 @@
 # A volume measurement that could establish the entropy response
 
-**2a · What 790 can detect.** On the same v5 opening two different changes in preparation produce the same increase in local entropy and exchange. The first evades every one of the monitored inner exit surveys. The second is invisible even to complete knowledge of the signed fields. A joint incoming load measurement at 790 distinguishes it.
+**2a · What 790 can detect.** On the same opening two different changes in preparation produce the same increase in local entropy and exchange. The first evades every one of the monitored inner exit surveys. The second is invisible even to complete knowledge of the signed fields. A joint incoming load measurement at 790 distinguishes it.
 
 **2b · Consequence for the volume.** At fixed proper radius an increase of entropy under fixed-volume stationarity predicts a missing volume that grows **after division by the reference sphere area**. Two independent volume measurements can test this prediction. The monitored counts on this tree fail the test. No proper calibration is inferred from them.
 
@@ -8,7 +8,7 @@
 
 ## A source and a control that preserve every single-link marginal
 
-Use the [opening and home names](../README.md#the-registration) on v5 job 20261216-v5-r13952-02, Level 202 manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. These are exact alternatives, selected mixtures and simulated shots on the registered primary. Field 340 is the archived example. No additional large-slice run is used.
+Use the [opening and home names](../README.md#the-registration) on job 20261216-v5-r13952-02, Level 202 manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. These are exact alternatives, selected mixtures and simulated shots on the registered primary. Field 340 is the archived example. No additional large-slice run is used.
 
 Pool the opening with $E_4=3$. There are 208 fields. This is the [local exchange team's comparison](../../../../../openwave/world/LOCAL_EXCHANGE.md). At 790 the joint incoming loads at 11 and its transfer distinguish $(12,0),(12,-3),(11,0)$ with probabilities $3/8,3/8,1/4$. At 785 the analogous contact 7 reads $(21,0),(21,4),(11,0)$ with the same probabilities. The two contacts share eight equally likely pairs of outcomes. They cannot both have two singles. The last outcome at either contact permits a sharp exchange on its terminal stocks. Keep refusals in the denominator.
 
@@ -35,7 +35,7 @@ The exchange term is the probability-weighted initial diagonal of the isolated s
 
 Keep the same three local outcomes. Select the first endpoint with a single of charge 0 and its partner with charge −3 in thirds, either a single or a double. Orient by the archive's endpoint order, then separately take the other order. This is a broader preparation. The named home, its earlier +3 transfer, neighbouring histories and the requirement that this be the last appointment at both ends are no longer fixed. The readings refer to the instant of the comparison. Reusing the stocks for a release would require separate matched copies.
 
-For ready fraction $c$, the v5 probabilities on freshly repeated selected inputs are $((1-c)/2,(1-c)/2,c)$. Hence
+For ready fraction $c$, the probabilities on freshly repeated selected inputs are $((1-c)/2,(1-c)/2,c)$. Hence
 $$
  \frac{dH}{dc}=\ln\frac{1-c}{2c}.
 $$

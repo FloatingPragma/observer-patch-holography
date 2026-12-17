@@ -1,4 +1,4 @@
-# OpenWave in the v5 holographic reconstruction
+# OpenWave in the holographic reconstruction
 
 [Inside the holographic world](world/README.md) ·
 [Four contrasts on ten shared names](baryons/GUIDE.md) ·
@@ -16,7 +16,7 @@ The [seven receivers](../research/holography/receivers/README.md) can
 match the opening reports. They reconstruct each shared origin's arrival
 counts. A later question can distinguish two addresses that look identical
 on an opening map. Preserve the names in every comparison.
-The [scorecard](../SCORECARD.md) and [forecasts](assessments.json)
+The [scorecard](../SCORECARD.md) and [forecasts](../assessment.json)
 separate local evidence from likely reviewer credit. Only the maintainers
 award marks under the [published tests](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#simplest-test-per-criterion).
 
@@ -157,7 +157,7 @@ near return for each arm. [Positive route tags](row_27/occupied_mirrors.md)
 resolve the two paths but give equal first-return distributions.
 Each test states its own equipment and clocks.
 
-| Row | What is established on v5 | First missing comparison |
+| Row | What is established on the law | First missing comparison |
 |---|---|---|
 | 19 | A [source reading](../research/holography/entropy/README.md) predicts a message rate on five Level 10 paths. | Predict the excess inferred from motion and light without fitting its strength or profile. |
 | 26 | [Attraction and strength](row_26/README.md). The [angular survey](../research/holography/common/settled/sky/README.md) has a stationary first variation. Three matched volumes exclude fixed additive weights per primary as the whole isolated mass in this model. | Establish the same physical area and stress, localized inverse-square attraction and unfitted strength. |
@@ -175,7 +175,7 @@ an independent way to resolve an entropy variation hidden from
 fully recorded position histories. An [exit survey](world/EXIT.md)
 changes direction as observers extend the comparison.
 
-The [gravity premises](../theorem_assessments.json) explain why the
+The [gravity premises](../SCORECARD.md#2--the-patches-hold-a-shared-world) explain why the
 Level 10 capacity comparison and Level 202 return experiment cannot
 yet be combined. They lack a common preparation, proper-volume calibration
 and conserved stress identification. Vary the source on one preparation

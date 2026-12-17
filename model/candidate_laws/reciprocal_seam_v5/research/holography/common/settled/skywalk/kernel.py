@@ -1,4 +1,4 @@
-"""Transverse survivor comparison on v5. No metric or curvature fitted to the readings."""
+"""Transverse survivor comparison on the law. No metric or curvature fitted to the readings."""
 
 import argparse
 import json

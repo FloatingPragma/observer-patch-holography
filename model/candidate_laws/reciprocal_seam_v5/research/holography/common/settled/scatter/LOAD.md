@@ -2,7 +2,7 @@
 
 **2a · Plan and answer.** Keep the BD opening and the number of exposures on every edge fixed. Move a phase sequence from before to after the first split. Predict the odd reading on an independently filled AC pair from a signed comparison at the split. Test the prediction on separate copies with no intervening measurement. The two settings deliver **all or none** of the selected odd action to AC. For a sharp D opening the final joint site counts are identically distributed in both settings. A fair extra phase choice, pooled without its result, removes the difference.
 
-**2b · Scope.** These are simulated follow-ups on the [registered fork and fields](README.md#which-records-are-compared) of Holographic World 204, v5 job `20261216-v5-r13952-02`, Level 202, shot 0. D is the archived sharp answer. [The receipt](load.json) binds the manifest, site extract and word list by SHA-256. Each comparison uses the named homes' ordered writes. The exchange coefficient is $k=\pi/4$ in the [declared release generator](../../../../../SPEC.md#release-and-detection). No proper duration, energy in joules or identification of cells with spatial volumes follows.
+**2b · Scope.** These are simulated follow-ups on the [registered fork and fields](README.md#which-records-are-compared) of Holographic World 204, job `20261216-v5-r13952-02`, Level 202, shot 0. D is the archived sharp answer. [The receipt](load.json) binds the manifest, site extract and word list by SHA-256. Each comparison uses the named homes' ordered writes. The exchange coefficient is $k=\pi/4$ in the [declared release generator](../../../../../SPEC.md#release-and-detection). No proper duration, energy in joules or identification of cells with spatial volumes follows.
 
 ## Two independently filled pairs
 

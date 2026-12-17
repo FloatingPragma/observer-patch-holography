@@ -1,6 +1,6 @@
 # OW-30 · Does the charge packet move at the predicted speed?
 
-**2a · Yes, for two returns.** On the [same v5 guide](README.md#which-records-set-the-ruler)
+**2a · Yes, for two returns.** On the [same guide](README.md#which-records-set-the-ruler)
 the two packets move by **−.35059532 and +.35059532 cells per return**.
 Both predictions hold on each of the first two intervals within
 $10^{-12}$ in the nominal probabilities. The third misses by .00339.

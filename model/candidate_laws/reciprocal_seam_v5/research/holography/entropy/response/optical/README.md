@@ -8,19 +8,19 @@
 
 ## Preparation and detectors
 
-Use the [Level 10 manifest](../../../../../cloud/receipts/level10/manifest.json) SHA-256 `f08c68dc0f6df2f934486bf2461edbc318283a85d58f12522b5bc876b05e7667`, v5 job `20261216-v5-r13952-02`, shot 0, seed 2026120113. The [excerpt](../../level10.json) authenticates the enrolled order Y–D, X–B, Y–Z, Y–X for X, B, Y, Z, D at 14224917, 14224919, 14224950, 14224956, 14224951. These are **simulated isolated follow-ups**. Prepare Z vacant by the reserve permutation. Keep the labels at X, B, Y and D equal to 1, 3, 6 and 0. Choose the integer opening Y–Z field $E$ upstream. Other active links start blank. The [registered comparison](../../../../../SPEC.md#primary) accepts integer fields and external work. Different $E$ change the exterior sector. Each [release](../../../../../SPEC.md#release-and-detection) keeps its own exterior fixed.
+Use the [Level 10 manifest](../../../../../cloud/receipts/level10/manifest.json) SHA-256 `f08c68dc0f6df2f934486bf2461edbc318283a85d58f12522b5bc876b05e7667`, job `20261216-v5-r13952-02`, shot 0, seed 2026120113. The [excerpt](../../level10.json) authenticates the enrolled order Y–D, X–B, Y–Z, Y–X for X, B, Y, Z, D at 14224917, 14224919, 14224950, 14224956, 14224951. These are **simulated isolated follow-ups**. Prepare Z vacant by the reserve permutation. Keep the labels at X, B, Y and D equal to 1, 3, 6 and 0. Choose the integer opening Y–Z field $E$ upstream. Other active links start blank. The [registered comparison](../../../../../SPEC.md#primary) accepts integer fields and external work. Different $E$ change the exterior sector. Each [release](../../../../../SPEC.md#release-and-detection) keeps its own exterior fixed.
 
 Keep the lower Y–D opening and retention of the original single at X, a public selection of probability $3/8$ independent of $E$. Among these, Y–Z holds twice as often as it exchanges. Keep both outcomes, with no reweighting by what happened. Y reads the outgoing primary field $F=E+3J$ and Z its negative, with $J$ Bernoulli of mean $1/3$ on the selected ensemble. This follows from the two probabilities $1/4$ and $1/8$ in the [source test](../README.md). The work on this source link averages $(2\mathbb E E+3)/18$ and the total label inventory stays fixed. This controls one term of the energy account. Preparation costs, the external supply and all local stresses are separate observations.
 
 On each accepted copy B starts with 3. Activate X–B and Y–Z together, then Y–X, and repeat. Count B's consecutive release records including its waits. Measure B's terminal label once at the chosen count. Its X–B field equals one minus its charge in thirds. Denote the four population frequencies by $B_j(k)$ for $k=0,1,3,5$ and set $C_j=B_j(1)+B_j(3)$. These are separate pooled marginals, without the source tag, intermediate measurements or joint correlations with Z.
 
-The first activation expectation is controlled too. Each sharp launch has distinct labels, so both active swaps have zero mean. The [registered work reader](../../../../../../reciprocal_seam_v4/dynamics.py#L156) gives $F^2/18$ parked and $F^2/18+3\pi$ active, using six work units per phase. The replay checks both on every arm. Equal mean $F^2$ therefore controls the mean launch generator, without fixing later work.
+The first activation expectation is controlled too. Each sharp launch has distinct labels, so both active swaps have zero mean. The [registered work reader](../../../../../base/release.py) gives $F^2/18$ parked and $F^2/18+3\pi$ active, using six work units per phase. The replay checks both on every arm. Equal mean $F^2$ therefore controls the mean launch generator, without fixing later work.
 
 ## An exact family with the same early records
 
 Consider separately the opening alphabets
 
-* $L=(-6,-5,-4,-3,-2,0,3,5)$ within the v5 primary test range
+* $L=(-6,-5,-4,-3,-2,0,3,5)$ within the primary test range
 * $W=(-78,-53,-28,-3,0,25,50,75)$, a higher electric cost control.
 
 These settings were chosen by exploring supports and spacings for sensitivity. Each gives a deterministic comparison on the chosen domain. The prediction below is a mathematical implication within that domain. There is no independent field sample.
@@ -56,7 +56,7 @@ One further scalar $C_7$ recovers the missing coordinate and predicts
 $$
  C_9(t)-C_9(0)=(C_7(t)-C_7(0))\,C_9'/C_7'.
 $$
-The independent v5 replay agrees within $2\times10^{-12}$ with the calculated frequencies. For $W$ the two endpoint $C_7$ values differ by 0.01122968 and the $C_9$ values by 0.03390186. Resolving $L$ is much harder. An absolute frequency error $\epsilon$ alone gives uncertainty $\epsilon/|C_7'|$ in $t$ if the other calibrations are exact. The replay compares [native](../../../../../dynamics.py) primary and release with two independent propagated columns on the 24 permutations, using cumulative cut fields and 224-bit complex interval exponentials. It checks all four stock probabilities at all nine stops. The receipt rounds to 14 significant digits.
+The independent replay agrees within $2\times10^{-12}$ with the calculated frequencies. For $W$ the two endpoint $C_7$ values differ by 0.01122968 and the $C_9$ values by 0.03390186. Resolving $L$ is much harder. An absolute frequency error $\epsilon$ alone gives uncertainty $\epsilon/|C_7'|$ in $t$ if the other calibrations are exact. The replay compares [native](../../../../../dynamics.py) primary and release with two independent propagated columns on the 24 permutations, using cumulative cut fields and 224-bit complex interval exponentials. It checks all four stock probabilities at all nine stops. The receipt rounds to 14 significant digits.
 
 ### Two changes at one reference
 

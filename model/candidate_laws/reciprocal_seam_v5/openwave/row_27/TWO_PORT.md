@@ -8,7 +8,7 @@ unchanged. A different question on fresh launches tells the two sides
 apart. Its sign is already decisive at the fourth visit.
 
 **2b · Interpretation.** The experiment measures an electrical
-contrast in the [v5 holographic World](../world/README.md).
+contrast in the [holographic World](../world/README.md).
 It demonstrates a way to distinguish paths with identical sharp
 arrival records. The [published test](README.md) requires light bending
 and gravitational time dilation or delay. Those require an independently

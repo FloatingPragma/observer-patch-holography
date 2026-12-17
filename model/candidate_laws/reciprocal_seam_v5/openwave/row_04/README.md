@@ -23,7 +23,7 @@ one localized difference of charge in the reconstructed World field.
 
 ## Which positive stock reached the first neighbour of observer 0?
 
-**One early load report rejects a replacement.** On a Level 202 v5 route,
+**One early load report rejects a replacement.** On a Level 202 route,
 the terminal charge pattern alone would accept a different source on
 7/153 of the accepted copies. The archived run has the original. After
 a conditional release on its last contact, the two holders can recover
@@ -31,7 +31,7 @@ the tag at every age. At odd ages a further free visit tests coherence
 even though no charge or occupation changes.
 
 [Archive extract](panel.json) · [Reader](panel.py) · [Branch calculation](custody.py) ·
-[Results](custody.json) · [Checks](test_custody.py) · [v5 law](../../SPEC.md)
+[Results](custody.json) · [Checks](test_custody.py) · [law](../../SPEC.md)
 
 [All-time proof](Custody.lean) · [Every simple route on the panel](RETURNS.md) ·
 [Branched paths and later home readings](TREES.md) ·
@@ -62,7 +62,7 @@ custody for the sibling measurement and A's enrollment was declined
 (codes 9 and 4). No sibling grant or later free visit is in the archive.
 
 **Fresh comparison.** Keep the 22 initial sharp labels, priorities and
-zero-link preparation in the extract. Draw fresh v5 placements
+zero-link preparation in the extract. Draw fresh placements
 with all required work supplied. Count every start. Ask for doubles at H,C
 and two positive singles at F,A. On this event A must have retained 2.
 H's incoming load at its X comparison now decides the source at F.
@@ -105,7 +105,7 @@ terminal labels in the same colour basis. All detector access after the
 pass is a supplied follow-up. The primary currents are changes from the
 zero reference. No absolute field balance or rest energy is inferred.
 
-The [v5 release](../../dynamics.py) inherits the [tree operator](../../../reciprocal_seam_v4/dynamics.py).
+The [release](../../dynamics.py) uses the [tree operator](../../base/release.py).
 Equal charges keep the link fixed. With S exchanging the two labels,
 the n-visit amplitudes for original and reversed order are
 (1 + (−i)ⁿ)/2 and (1 − (−i)ⁿ)/2. Thus the probability that A

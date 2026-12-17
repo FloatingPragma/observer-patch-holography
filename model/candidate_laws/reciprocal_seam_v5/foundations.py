@@ -414,4 +414,4 @@ if __name__ == "__main__":
         cuts = {k: tally(args.tally / k) for k in ("level10", "level202-r13952")}
         CLICKS.write_text(json.dumps(cuts) + "\n")
     verify(HERE / "foundations.json", run(), args.write)
-    print("Verified the finite checks of Reciprocal Seam v5.")
+    print("Verified the finite checks of the reciprocal seam law.")

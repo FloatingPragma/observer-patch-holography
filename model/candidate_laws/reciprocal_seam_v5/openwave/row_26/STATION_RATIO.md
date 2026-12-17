@@ -22,7 +22,7 @@ absolute strength.
 
 ## Two records with the same source settings
 
-At fork 204 on v5 Level 202, job `20261216-v5-r13952-02` shot zero,
+At fork 204 on Level 202, job `20261216-v5-r13952-02` shot zero,
 use the **original 54-visit words** and the two complementary exposures.
 Both banks use the same centre and plus diagonal preparations with
 equal frequencies and shifts $t=\pm1/16$. The two banks use

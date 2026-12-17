@@ -1,4 +1,4 @@
-"""Joint three-tag and central transfer experiment, retaining every v5 primary tape."""
+"""Joint three-tag and central transfer experiment, retaining every primary tape."""
 
 import json
 from itertools import pairwise, permutations

@@ -1,4 +1,4 @@
-"""One source and two local tests in the Level 202 v5 Holographic World."""
+"""One source and two local tests in the Level 202 Holographic World."""
 
 import json
 from math import atan2, degrees, sqrt

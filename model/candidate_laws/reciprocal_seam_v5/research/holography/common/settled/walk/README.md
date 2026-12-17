@@ -1,6 +1,6 @@
 # Two local readings of the conformal weight
 
-**2a · Monitored release.** Put one neutral signal on an isolated v5
+**2a · Monitored release.** Put one neutral signal on an isolated 
 line. A source pair counts the visits on which the signal leaves its
 contact to the right, until either end contact detects it. From that
 mean K and the right-end probability p alone the two sides recover
@@ -19,7 +19,7 @@ three centred comparisons fail to distinguish these two instruments.
 
 ## Registrations
 
-Use v5 job 20261216-v5-r13952-02, Level 202, shot zero, seed 2026120202,
+Use job 20261216-v5-r13952-02, Level 202, shot zero, seed 2026120202,
 [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json)
 SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Call the contact between seats j and j+1 edge j. Each distance used below

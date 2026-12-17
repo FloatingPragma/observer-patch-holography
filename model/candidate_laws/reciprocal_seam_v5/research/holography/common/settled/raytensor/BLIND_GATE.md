@@ -6,7 +6,7 @@
 
 ## 2a · What the receiver gets
 
-Use the eight [registered homes and controls](../scatter/README.md#which-records-are-compared) on v5 Level 202 World fork 204, job 20261216-v5-r13952-02, seed 2026120202 shot 0. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. The archive supplies the opening. All further questions are simulated follow-ups on separate prepared copies. Program visits count operations. They assign no elapsed time.
+Use the eight [registered homes and controls](../scatter/README.md#which-records-are-compared) on Level 202 World fork 204, job 20261216-v5-r13952-02, seed 2026120202 shot 0. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. The archive supplies the opening. All further questions are simulated follow-ups on separate prepared copies. Program visits count operations. They assign no elapsed time.
 
 A supplier draws a pilot from the stationary panel, keeps its replay settings private and answers questions on fresh copies. A later label or activation must belong to that same proposal. The receiving controller gets only two signs, with the analyzer choices and a random ticket of its own. Write
 $$

@@ -12,7 +12,7 @@ positive-or-weak record at that home anywhere between visits.
 ## Which comparison?
 
 **2b.** Use the [ten addresses in seat order](../baryons/GUIDE.md)
-in the [seven-receiver World](../world/README.md), v5 Level 202 job
+in the [seven-receiver World](../world/README.md), Level 202 job
 `20261216-v5-r13952-02`, shot zero, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The archive fixes registration. These are simulated follow-ups on

@@ -100,7 +100,7 @@ def test_clock_of_a_waiting_link():
 
 
 def truth(sector, h, active_only):
-    """Direct v5 calculation. On the competing rule suppress every idle electric term."""
+    """Direct calculation. On the competing rule suppress every idle electric term."""
     u = np.eye(len(sector.words), dtype=complex)
     for layer in sector.layers:
         block = sector._generator(layer)

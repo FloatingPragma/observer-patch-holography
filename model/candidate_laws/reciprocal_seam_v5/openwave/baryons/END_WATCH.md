@@ -11,7 +11,7 @@ neutral centre and negative neighbours. It uses no duration price.
 ## The terminal report
 
 The [seven receiver records](../world/README.md) identify the
-[homes and priorities](GUIDE.md) in v5 job `20261216-v5-r13952-02`.
+[homes and priorities](GUIDE.md) in job `20261216-v5-r13952-02`.
 Use fresh simulations on the [OW-14 calendar](../row_14/README.md).
 Keep the balanced cuts, zero exterior, parked shortcut and faces, and
 fixed stock at seat 9. The other nine exchange at A (6,2), B (7,1,5),
@@ -101,9 +101,9 @@ on each row exceeds $p_-+.034$. The coupling vector to the target
 has norm below $10^{-6}$. Cauchy gives the displayed rate bound,
 including on mixtures. The chosen width works despite close pairs.
 
-The [v5 identification](../row_13/embedding.py) checks the primary,
+The [identification](../row_13/embedding.py) checks the primary,
 cuts and swaps. Only the numerical representation and target phase
-settings transfer from the [earlier calibration](../../../reciprocal_seam_v4/openwave/row_15/nine_meter.md#numerical-scope).
+settings come from the [nine-home calibration](../row_14/CALIBRATION.md).
 Diagonalizing a Hermitian part merely proposes trial columns. For each
 normalized column use its unit-phase residual plus $1.1\,10^{-10}$
 as radius $r_i$. Reduce each computed chord by $10^{-12}$ and let

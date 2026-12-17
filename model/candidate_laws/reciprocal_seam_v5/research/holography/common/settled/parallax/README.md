@@ -48,7 +48,7 @@ All 137 internal contacts are checked in both directions.
 **Reversible timing.** On fresh copies isolate a realizing route and
 retain its registered relative order. Prepare one neutral 4 at the
 sender, vacancies elsewhere, blank links and fixed exterior. Repeat
-the [v5 release](../../../../../SPEC.md#release-and-detection), recording
+the [release](../../../../../SPEC.md#release-and-detection), recording
 each comparison sharply. Count appointments on the sender's one
 active edge from the first one. The mirror records its first occupation.
 Compare reports to ask for a mirror hit followed by a return to the

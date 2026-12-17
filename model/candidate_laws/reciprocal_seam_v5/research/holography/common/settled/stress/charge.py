@@ -154,7 +154,7 @@ def receipt():
         "named_records": sources(),
         "coherent_followup": instrument(),
         "CFT_hypothesis": [response(k, 1, 0.25) for k in (0, 0.5, 1, 1.5)],
-        "scope": "v5 sharp terminal ensemble. Isolated coherent contacts on copies. Proper-time and CFT identifications conditional.",
+        "scope": "Sharp terminal ensemble. Isolated coherent contacts on copies. Proper-time and CFT identifications conditional.",
     }
 
 
@@ -168,7 +168,7 @@ def main():
         output.write_text(text)
     else:
         assert text == output.read_text()
-    print("Checked v5 phase and translated-ball responses")
+    print("Checked phase and translated-ball responses")
 
 
 if __name__ == "__main__":

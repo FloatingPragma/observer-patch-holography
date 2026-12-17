@@ -1,4 +1,4 @@
-"""Time-tagged charge and sign returns on the six-home v5 World fork."""
+"""Time-tagged charge and sign returns on the six-home World fork."""
 
 import json
 from math import pi

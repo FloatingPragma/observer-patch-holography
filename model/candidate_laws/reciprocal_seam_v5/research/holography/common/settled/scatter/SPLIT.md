@@ -2,7 +2,7 @@
 
 [Proof](Split.lean) · [Complementary shutters](ECHO.md) · [Reference](Modular.lean) · [Clock comparison](../skytime/README.md)
 
-**2a · Instrument.** Use the [same eight homes](DELIVERY.md) on the v5 Level 202 fork. On each opportunity choose cell $i$ with fixed probability $\lambda_i$. Retain its D, B or blank report with fixed probability $b_i$, independent of the answer. On rejection take a fresh reference report. Supply the selected report to the calibrated complementary interval on matched copies. The receiver sees exactly one report per opportunity. The controller keeps the cell and rejection flags private.
+**2a · Instrument.** Use the [same eight homes](DELIVERY.md) on the Level 202 fork. On each opportunity choose cell $i$ with fixed probability $\lambda_i$. Retain its D, B or blank report with fixed probability $b_i$, independent of the answer. On rejection take a fresh reference report. Supply the selected report to the calibrated complementary interval on matched copies. The receiver sees exactly one report per opportunity. The controller keeps the cell and rejection flags private.
 
 The calibrated inputs are $P(p)=(p/2,p/2,1-p)$, with common reference $p_*=1/2$. The balanced D/B split and incidence in each cell are preparation requirements. Every selection weight is nonnegative, $\sum\lambda_i=1$, and $0\le b_i\le1$. By `mixed` the receiver's three probabilities are $P(\bar p)$ with
 $$

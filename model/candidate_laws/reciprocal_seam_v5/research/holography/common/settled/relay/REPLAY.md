@@ -16,7 +16,7 @@ All readings of the primary signed electric field can be fixed by retaining the 
 
 These archive counts use all orientations. At length one 267 entries share at least one home with earlier entries. At fixed length taking only the smaller-index sender of the last comparison leaves a disjoint subfamily in `oriented`. The counts describe one deterministic file. The probabilities are from the fresh sharp law conditional on the specified inputs. They are not sampling error estimates for the archive.
 
-At length three a stay admits three locations of the earlier failure. Their unconditional probabilities are $1/4,1/8,1/16$. The single ready outcome has probability $1/8$. Consequently the logarithm of the exterior count ratio, $\ln3$, gives the wrong slope. This distinguishes the [uniform four-home proof](README.md) from counting all possible histories with the same weight. The [tests](test_relay.py) enumerate the actual v5 outcomes on each selected input class.
+At length three a stay admits three locations of the earlier failure. Their unconditional probabilities are $1/4,1/8,1/16$. The single ready outcome has probability $1/8$. Consequently the logarithm of the exterior count ratio, $\ln3$, gives the wrong slope. This distinguishes the [uniform four-home proof](README.md) from counting all possible histories with the same weight. The [tests](test_relay.py) enumerate the actual outcomes on each selected input class.
 
 **2b · Scope.** All seven opening versions can be reconstructed in 28 views. Respectively 44,415, 1,039 and 31 of the paths have separate markers in every chart. Position here names a receipt origin. A sender's last service and the receiver's following service give the order of a change. Those orderings alone do not supply its proper speed.
 
@@ -36,7 +36,7 @@ m=model.candidate_laws.reciprocal_seam_v5.research.holography.common.settled.rel
 
 [Lean replay](lean.py) checks the uniform-word declaration verbatim and the full Tensor and QuantitativeSmallBall proof bodies together with Fork using the available Mathlib modules. It fails on a warning or a dependency on `sorryAx`. No separate build of the complete RER library is claimed.
 
-For an independent full scan, first use the [verified seven-receiver files](../../../receivers/LOADS.md) on the mounted v5 volume. The scan reads the complete staged inputs, one block at a time. It produces no new simulation and writes only to the named temporary directory.
+For an independent full scan, first use the [verified seven-receiver files](../../../receivers/LOADS.md) on the mounted volume. The scan reads the complete staged inputs, one block at a time. It produces no new simulation and writes only to the named temporary directory.
 
 ~~~sh
 work=$(mktemp -d)

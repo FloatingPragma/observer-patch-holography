@@ -1,6 +1,6 @@
 # How a later public comparison reveals a placement
 
-**2a · Observable.** Use only the public pair of incoming loads at each service and the local succession of those services on the [v5 pass](../../../../../SPEC.md#primary). Opening loads for owners with services are their first local readings. [The detector](detect.py) receives the contact list, local order and these pairs. Depth orders contacts at one home. It supplies no elapsed time.
+**2a · Observable.** Use only the public pair of incoming loads at each service and the local succession of those services on the [pass](../../../../../SPEC.md#primary). Opening loads for owners with services are their first local readings. [The detector](detect.py) receives the contact list, local order and these pairs. Depth orders contacts at one home. It supplies no elapsed time.
 
 Select homes $w$ in increasing index with opening 0 or 2, at least two services and only initially single active neighbours. Accept if none of those neighbours belongs to a previously accepted star. Let $p$ be the first served neighbour of $w$. Before its first odd comparison, $p$ remains single. Since $w$ still has its opening load at that meeting, the first odd comparison at $p$ occurs by then.
 

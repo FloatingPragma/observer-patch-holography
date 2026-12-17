@@ -88,4 +88,4 @@ From RER run `python -B -m model.candidate_laws.reciprocal_seam_v5.openwave.worl
 Job 20261216-v5-r13952-02, seed 2026120202, shot zero,
 [manifest](../../cloud/receipts/level202-r13952/manifest.json) SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
-Only the registered shot is archived. The alternatives are v5 predictions.
+Only the registered shot is archived. The alternatives are predictions.

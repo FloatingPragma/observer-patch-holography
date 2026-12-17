@@ -1,4 +1,4 @@
-"""Stationary entry, squared-step cost and radial current at four v5 receivers."""
+"""Stationary entry, squared-step cost and radial current at four receivers."""
 
 import json
 from collections import defaultdict

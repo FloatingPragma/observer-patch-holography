@@ -1,4 +1,4 @@
-"""Independent local contact ruler and matched-ball test on sharp v5 forks."""
+"""Independent local contact ruler and matched-ball test on sharp forks."""
 
 import argparse
 import csv

@@ -1,7 +1,7 @@
 # Separated receivers and a reserved pair table
 
 **2b · Observer consensus.** Use the complete first-delivery comparisons
-on each Level 1 through 4 v5 sphere. These archives also supply the
+on each Level 1 through 4 sphere. These archives also supply the
 [local study](../small/README.md). Holding readings aside tests the
 deterministic prediction. It does not supply independent random samples.
 

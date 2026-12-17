@@ -12,7 +12,7 @@ groups. A control shows why it matters which ruler the observers use.
 ## Same source and clocks
 
 Use the [electric qualification](fragment_floor.md) on the [ten homes](../baryons/GUIDE.md)
-from v5 Level 202 job 20261216-v5-r13952-02, shot zero. The receipt
+from Level 202 job 20261216-v5-r13952-02, shot zero. The receipt
 gives addresses and manifest digest. Supply the same fresh single
 occupancies, coherent prefix fields, zero exterior, isolation, parked
 faces and withheld shortcut. Keep six positives and 455 on N or 544

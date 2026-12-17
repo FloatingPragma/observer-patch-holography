@@ -12,7 +12,7 @@
 
 [Which end saw the return?](TWO_PORT.md) · [One early route record](first_arm.md) · [Clock and bearing predictions from an exterior total](exterior_clocks.md)
 
-[Published test, revision 54a6e479](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#simplest-test-per-criterion) · [World](../world/README.md) · [Assessment](../assessments.json) · [Plan](PLAN.md) · [Experiment](compare.py) · [Receipts](readings.json) · [Checks](test_compare.py)
+[Published test, revision 54a6e479](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#simplest-test-per-criterion) · [World](../world/README.md) · [Assessment](../../assessment.json) · [Plan](PLAN.md) · [Experiment](compare.py) · [Receipts](readings.json) · [Checks](test_compare.py)
 
 **2a · What observers record.** At Level 202 fork 204, A and C send a signed signal to D and B. Changing one measured return on A's side turns the receiving sky direction by −16.26° and slows a local record clock by 4%. The incoming sign is recoverable on 98% of arrivals. Reversing the affected side reverses the turn and keeps the same clock rate. The unmarked phase still repeats every four comparisons.
 
@@ -66,7 +66,7 @@ $$
 $$
 The turn starts linearly and the clock drop quadratically. At quarter exposure the predicted turn is −3.34° and R is .99833. The simulated clock alone cannot reliably resolve that small drop. The finite identity fixes the different leading orders.
 
-For a conditional comparison suppose a stationary weak source has strength m, fixed impact b and a stationary clock at finite radius d relative to a distant one. Take the usual linearized spherical metric with lapse $1-m/d$ and optical index $1+2m/r$, in light-speed units. Its transverse integral $\int_{-\infty}^{\infty}2mb(b^2+s^2)^{-3/2}ds=4m/b$ and its fractional clock drop $m/d$ have a finite nonzero ratio. The measured pair fails that joint law at weak exposure for any fixed positive b,d. The result excludes this identification of the two readers. It leaves the physical v5 light and gravity question open. A decisive comparison would preserve the source while varying the incident ray and independently calibrating a clock that does not count the received polarization.
+For a conditional comparison suppose a stationary weak source has strength m, fixed impact b and a stationary clock at finite radius d relative to a distant one. Take the usual linearized spherical metric with lapse $1-m/d$ and optical index $1+2m/r$, in light-speed units. Its transverse integral $\int_{-\infty}^{\infty}2mb(b^2+s^2)^{-3/2}ds=4m/b$ and its fractional clock drop $m/d$ have a finite nonzero ratio. The measured pair fails that joint law at weak exposure for any fixed positive b,d. The result excludes this identification of the two readers. It leaves the physical light and gravity question open. A decisive comparison would preserve the source while varying the incident ray and independently calibrating a clock that does not count the received polarization.
 
 ## Replay from RER
 

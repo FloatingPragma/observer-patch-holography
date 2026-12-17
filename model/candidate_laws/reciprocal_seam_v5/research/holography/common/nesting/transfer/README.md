@@ -12,7 +12,7 @@ It requires no absolute normalization of area or entropy if each instrument reta
 
 On the [binary comparison](../../loggate/README.md), $q=\ln(m_1/m_0)$ applies to the flag. For the same pair with additional measurements include $H(Y|1)-H(Y|0)$ or bound the omitted term. For example 346→340 gives $\ln(4/3)$ on the flag, $-(\ln3)/4$ on the full two-home reading and zero on the three-home reading. A change in [pooled correlations](../volume/README.md) has its own reference and tangent. It is not one of those conditional derivatives.
 
-On a spherical, optically flat static comparison the [rim's return](../../lapse/rim/README.md) gives $L=\pi(T_0^2-T_1^2)$ for two sharp arms whose areas are averaged at fixed volume. The $T_j$ must be proper prompt return times. For a smooth family use the corresponding first derivative. General optical geometry requires the transverse factor or a separate [angular instrument](../angular/README.md). A v5 visit number alone cannot supply this area. The [timing test](../optics/README.md) gives a quantitative resolution target.
+On a spherical, optically flat static comparison the [rim's return](../../lapse/rim/README.md) gives $L=\pi(T_0^2-T_1^2)$ for two sharp arms whose areas are averaged at fixed volume. The $T_j$ must be proper prompt return times. For a smooth family use the corresponding first derivative. General optical geometry requires the transverse factor or a separate [angular instrument](../angular/README.md). A visit number alone cannot supply this area. The [timing test](../optics/README.md) gives a quantitative resolution target.
 
 ## Error transfer
 

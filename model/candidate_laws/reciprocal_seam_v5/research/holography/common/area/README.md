@@ -6,7 +6,7 @@
 
 ## Records and clocks
 
-Use v5 Level 202 job `20261216-v5-r13952-02`, shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1,597,150,000 to home numbers. The [opening](../consensus/PLAN.md) fixes the primary inputs and ordered contacts. The script checks the original catalogue digest, 1,150 public histories and the 6,480 individual field decodes. Only field 340 and its recorded history are from that archived realization. Other primary alternatives are on the same prepared local opening. Every pulse and stop below is a simulated follow-up.
+Use Level 202 job `20261216-v5-r13952-02`, shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1,597,150,000 to home numbers. The [opening](../consensus/PLAN.md) fixes the primary inputs and ordered contacts. The script checks the original catalogue digest, 1,150 public histories and the 6,480 individual field decodes. Only field 340 and its recorded history are from that archived realization. Other primary alternatives are on the same prepared local opening. Every pulse and stop below is a simulated follow-up.
 
 Use the tree omitting links 0 and 6, always zero on this opening. P includes observer 0 at 1118 and all homes within two links on this tree, namely 785, 790, 1106, 1107, 1113, 1117, 1118 and 1119. Q consists of 787, 796, 1104, 1105, 1112, 1114 and 1115. Distances here count links. A turn ends after one repetition of the prescribed contact list. Each observer reads at its **own last contact** and is idle on the remaining gates. A turn is three local visits for 1118. No proper period or simultaneous observer clock is assumed.
 

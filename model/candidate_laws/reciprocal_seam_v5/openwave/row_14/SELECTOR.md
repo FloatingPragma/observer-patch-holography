@@ -12,7 +12,7 @@ in this meter. Whether it prices physical rest mass remains open.
 
 ## A cut at the first third
 
-Use the [registered ten homes](../baryons/GUIDE.md) on v5 job
+Use the [registered ten homes](../baryons/GUIDE.md) on job
 20261216-v5-r13952-02, shot zero. The receipt repeats the manifest digest.
 Use the occupied [nine plus companion](README.md) in the signed colour
 sector. Park 4 on N or 5 on P at seat 9. Supply the input, zero exterior,
@@ -67,7 +67,7 @@ predictions for the extremal lines, determined by price alone.
 | N | .00856 | −.23967 | −.29971 | .14982 | .38099 | .17088 |
 | P | .15211 | .17361 | −.03306 | .25345 | .45389 | .16554 |
 
-The tests compare every shell and tag rate to the separate v5
+The tests compare every shell and tag rate to the separate 
 [profile](profile.json) and [three-tag](../row_13/colour_guard.json)
 receipts. Each consecutive third must have two positives with the
 same colour, the three colours all different. Every attempt counts.

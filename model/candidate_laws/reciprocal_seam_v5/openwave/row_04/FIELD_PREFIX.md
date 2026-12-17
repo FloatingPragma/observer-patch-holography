@@ -12,7 +12,7 @@ is dropped. A release of the entire cyclic component remains open.
 
 ## Which contacts enter?
 
-Use shot 0 of Level 202 v5 job `20261216-v5-r13952-02`, [manifest](../../cloud/receipts/level202-r13952/manifest.json)
+Use shot 0 of Level 202 job `20261216-v5-r13952-02`, [manifest](../../cloud/receipts/level202-r13952/manifest.json)
 SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Add 1,565,594,000 to the short names. The archive supplies terminal
 loads, charges, oriented fields and the order of contacts. On fresh

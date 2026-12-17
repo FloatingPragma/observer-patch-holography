@@ -2,7 +2,7 @@
 
 **2a · Recorded responses.** Compare the [three regional instruments](../PLAN.md) on the [same 98 paired changes](../records.json). The exterior and interior homes agree which field changed at their contact 11. The resulting four regional entropy derivatives depend on the instrument.
 
-**2b · Geometric inference.** For a positive compact perturbation of a conformal vacuum, **three proper radii** identify the static curvature within the flat and de Sitter models, with no energy or width normalization. For a signed perturbation, four suffice except for one explicit ambiguity even infinitely many radii cannot break. Of the tested 294 profiles, the 253 nonzero profiles all fail the four-radius fit even allowing signed sources. This tests a conditional identification of the records with a vacuum-ball first law. It does not rule out curved geometry in v5.
+**2b · Geometric inference.** For a positive compact perturbation of a conformal vacuum, **three proper radii** identify the static curvature within the flat and de Sitter models, with no energy or width normalization. For a signed perturbation, four suffice except for one explicit ambiguity even infinitely many radii cannot break. Of the tested 294 profiles, the 253 nonzero profiles all fail the four-radius fit even allowing signed sources. This tests a conditional identification of the records with a vacuum-ball first law. It does not rule out curved geometry in the law.
 
 [Reader](radial.py) · [Numerical receipt](result.json) · [Independent tests](test_radial.py)
 

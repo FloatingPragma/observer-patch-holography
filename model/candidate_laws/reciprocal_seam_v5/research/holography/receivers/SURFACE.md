@@ -4,7 +4,7 @@
 
 **2b · Scope.** Start with the measured intersection U of the seven Level 202 receiver lists, 152,773,440 origins. Fix the receiver identities. Their local records can be matched to one another. We ask whether the records of homes on the surface suffice to reconstruct the seven versions and supplier ports when the interior arrival reports are withheld. The surface is the operational network of three ordered gateways at each home. The boundary of U in this network is a different object from the sphere of an observer's reconstructed bearings.
 
-The [Level 202 v5 manifest](../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Read the names as offsets. The [input check](stock.json) verifies that each issued load is obtainable from the opening load of the originating home. It independently reads the sharp visit archive once and discards the internal label after projecting it to load. The seven lists agree on 21,818,714 vacancies, 109,125,040 single loads and 21,829,686 double loads. They report the home readings before primary exchanges.
+The [Level 202 manifest](../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Read the names as offsets. The [input check](stock.json) verifies that each issued load is obtainable from the opening load of the originating home. It independently reads the sharp visit archive once and discards the internal label after projecting it to load. The seven lists agree on 21,818,714 vacancies, 109,125,040 single loads and 21,829,686 double loads. They report the home readings before primary exchanges.
 
 ## Can anonymous comparisons identify every home?
 

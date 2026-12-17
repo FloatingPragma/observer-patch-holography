@@ -8,7 +8,7 @@
 
 ## A full reader at the destination
 
-Use the [same Holographic World opening](README.md#which-records-are-compared), Reciprocal Seam v5 job `20261216-v5-r13952-02`, Level 202 shot 0, seed 2026120202, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive pins the participating homes and one result. All further counts are simulated preparations. In order of seats DB, AC, XZ, UT, write $d_j$ for each normalized pair difference, $e_j$ for its sum, and $P_j$ for the difference projector.
+Use the [same Holographic World opening](README.md#which-records-are-compared), the reciprocal seam law, job `20261216-v5-r13952-02`, Level 202 shot 0, seed 2026120202, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive pins the participating homes and one result. All further counts are simulated preparations. In order of seats DB, AC, XZ, UT, write $d_j$ for each normalized pair difference, $e_j$ for its sum, and $P_j$ for the difference projector.
 
 Take sharp D and B reports and an AC blank with probabilities $p/2,p/2,1-p$. Encode them as $d_0,d_1,e_2$ in that order. The [negative](path.py) or [positive](delivery.py) X launch at AC followed by full exchanges suffices. For a specified active label prepare the negative sign from C, for a blank prepare the positive sign from A. Each preparation succeeds with probability $1/2$ and can be repeated from the sharp helper result. The [first delivery experiment](DELIVERY.md) used a sharp D or B itself and a different price. The two encodings must be kept distinct.
 

@@ -1,6 +1,6 @@
 # A positive core and a negative outer shell from flat initial charges
 
-**OW-14 · 2a.** In this fresh v5 preparation the neutral nine begins
+**OW-14 · 2a.** In this fresh preparation the neutral nine begins
 with zero mean charge at **every** holder. After free release the five
 inner holders read positive and all four outer holders read negative.
 The positive nine stays positive at every holder in the same delayed
@@ -110,7 +110,7 @@ the rest energies. The colour preparation itself starts split.
 
 ## Finite bound and replay
 
-The [v5 embedding](../row_13/README.md) checks each swap, price and
+The [embedding](../row_13/README.md) checks each swap, price and
 primary column. For each 1,260-dimensional sweep use the
 [residual disks](../baryons/END_WATCH.md#finite-calibration-and-limits)
 including the same numerical assembly allowances. Distinct exact

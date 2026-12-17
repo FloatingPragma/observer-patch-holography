@@ -13,7 +13,7 @@ is always $2k$. Here $k=\pi/4$ in the registered exchange units.
 ## The smallest change tested
 
 Use the [same eight homes and neutral inputs](ENCLOSING.md) in
-Level 202 v5 World fork 204, job `20261216-v5-r13952-02` shot zero,
+Level 202 World fork 204, job `20261216-v5-r13952-02` shot zero,
 manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 These are new simulated interventions. Use the original

@@ -1,4 +1,4 @@
-# A transverse test in the v5 Holographic World
+# A transverse test in the Holographic World
 
 **2a · Before the calculation.** Use the same Level 202 World primary at fork 204, job `20261216-v5-r13952-02` shot 0. Measure the remaining neutral signal at A,C with 728 and 776 as exterior helpers. Preserve the D report. Use an isolated follow-up on the recorded tree. Keep every primary in the denominator, including failures. Use the local recorded load to prepare or analyze two transverse contrasts, in addition to direct position. Verify the measurements using the actual release generator, including the 728–776 field. Intervening sharp marks must destroy the phase test. Keep the incidence rate, conditional angular efficiency and missed inputs separate.
 

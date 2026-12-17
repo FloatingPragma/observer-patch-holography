@@ -1,4 +1,4 @@
-"""Extract the shared opening records of every site in the v5 comparisons."""
+"""Extract the shared opening records of every site in the comparisons."""
 
 import json
 from bisect import bisect_left

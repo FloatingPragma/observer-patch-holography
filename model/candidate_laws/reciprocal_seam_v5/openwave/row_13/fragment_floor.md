@@ -12,7 +12,7 @@ fragments here may divide the six positive ranks in any way.
 
 ## What qualifies, and what to withhold
 
-Use the [ten v5 World homes](../baryons/GUIDE.md) on 20261216-v5-r13952-02,
+Use the [ten World homes](../baryons/GUIDE.md) on 20261216-v5-r13952-02,
 shot zero. The receipt gives the manifest digest and addresses. These
 are simulated follow-ups on the [all-single primary](README.md).
 Supply isolation, coherent prefix fields in thirds, zero exterior,

@@ -8,7 +8,7 @@
 
 ## What is counted
 
-Use the [World opening and matched arms](../sky/METRIC.md) of v5 Level 202 job `20261216-v5-r13952-02`, shot 0, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The homes D,B,A,C,H,J,U have suffixes 782,777,730,731,728,776,729 after subtracting 1600534000. The receipt verifies the opening and extract. The counts are simulated follow-ups.
+Use the [World opening and matched arms](../sky/METRIC.md) of Level 202 job `20261216-v5-r13952-02`, shot 0, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The homes D,B,A,C,H,J,U have suffixes 782,777,730,731,728,776,729 after subtracting 1600534000. The receipt verifies the opening and extract. The counts are simulated follow-ups.
 
 Prepare the spare neutral on U before the trial. Retain failed attempts and retry on fresh copies. On ready trials use the recorded AC eligibility with $q=1/2$. BD gives a blank. Prepare two independent mixtures with means $R n,R m$ on DB and AC as in [the ordered exposure](../skysource/boosted.py). Launch efficiency is $1/2$ on each rail. Use the common [XY filter](../skyboost/README.md), $K=(4I+X+Y)/8$, with a sharp question at every indicated helper. The surviving pair undergoes the disjoint comparison once. Count **both** odd outcomes, $+-$ and $-+$.
 

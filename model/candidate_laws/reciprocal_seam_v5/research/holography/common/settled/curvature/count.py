@@ -1,4 +1,4 @@
-"""Sum-of-delays histograms from the seven matched v5 journals."""
+"""Sum-of-delays histograms from the seven matched journals."""
 
 from hashlib import sha256
 from itertools import combinations_with_replacement

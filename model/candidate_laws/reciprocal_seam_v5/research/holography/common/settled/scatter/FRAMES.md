@@ -4,7 +4,7 @@
 
 **2b · A held pressure comparison.** Interpreting the unweighted transported prices in an aperture ball as a common homogeneous stress measurement fails on the second speed, even allowing arbitrary momentum and anisotropy. Four returns correct the census. Selecting events simultaneous for a moving observer is a separate geometric operation.
 
-[Reader](frames.py) · [Receipt](frames.json) · [Tests](test_frames.py). Use v5 job 20261216-v5-r13952-02, Level 202 seed 2026120202 shot 0, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. These are simulated follow-ups on fork 204. D,B,A,C,X,Z,U,T have suffixes 782,777,730,731,728,776,729,550 added to 1600534000. The archive supplies the D launch. The apparatus supplies the other preparations, switching, repeat words and comparison of local writes. No time in seconds is inferred.
+[Reader](frames.py) · [Receipt](frames.json) · [Tests](test_frames.py). Use job 20261216-v5-r13952-02, Level 202 seed 2026120202 shot 0, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. These are simulated follow-ups on fork 204. D,B,A,C,X,Z,U,T have suffixes 782,777,730,731,728,776,729,550 added to 1600534000. The archive supplies the D launch. The apparatus supplies the other preparations, switching, repeat words and comparison of local writes. No time in seconds is inferred.
 
 ## A coherent terminal detector
 

@@ -4,7 +4,7 @@
 
 **2a · Instrument.** A first-delivery journal transports initial loads. A participant at a service also records both incoming loads at its two named slots. Compare the next such reading at either end of the same contact. We ask whether observers pooling these public comparisons can distinguish stay from exchange. The private mark, electric value and later detector pulse are withheld. The order in this test is local service order. It has no duration calibration.
 
-**2b · Domain.** Use the seven receivers' shared 152,773,440-member set on [v5 Level 202](../../../cloud/receipts/level202-r13952/manifest.json), SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Hold initial loads, enrollment and priorities fixed. The [home rule](../../../SPEC.md#instruments) makes every opening journal independent of which odd placements occur. This is an exact limitation of that instrument. The larger history of public comparisons has additional information.
+**2b · Domain.** Use the seven receivers' shared 152,773,440-member set on [Level 202](../../../cloud/receipts/level202-r13952/manifest.json), SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Hold initial loads, enrollment and priorities fixed. The [home rule](../../../SPEC.md#instruments) makes every opening journal independent of which odd placements occur. This is an exact limitation of that instrument. The larger history of public comparisons has additional information.
 
 ## A guaranteed number of readable decisions
 

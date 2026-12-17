@@ -1,4 +1,4 @@
-"""Full local chart, with independent supplier port check on v5 home reports."""
+"""Full local chart, with independent supplier port check on home reports."""
 
 import argparse
 import json

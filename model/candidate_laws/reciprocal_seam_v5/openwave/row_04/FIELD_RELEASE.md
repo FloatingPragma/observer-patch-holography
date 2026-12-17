@@ -12,12 +12,12 @@ every phase of the prepared two-position launches below. The argument
 covers arbitrarily late starts without iterating a rounded propagator
 to that age.
 
-[Reader](field_release.py) · [Native comparisons and interval proof](test_field_release.py) · [Site checks](field_sites.py) · [v5 release](../../SPEC.md#release-and-detection)
+[Reader](field_release.py) · [Native comparisons and interval proof](test_field_release.py) · [Site checks](field_sites.py) · [release](../../SPEC.md#release-and-detection)
 
 ## The observer's field
 
 Use the [Level 202 manifest](../../cloud/receipts/level202-r13952/manifest.json),
-v5 job `20261216-v5-r13952-02`, shot zero, SHA-256
+job `20261216-v5-r13952-02`, shot zero, SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The seven receivers' opening records register each name in the four
 World charts. Keep the separate terminal load, charge, link and contact
@@ -50,7 +50,7 @@ edge reverses the previous increment when retraced. Thus only the
 unique path from $h$ to $x$ carries nonzero field, of magnitude
 $|q_t-q_b|$. In orientation $i$ to $j$ the field changes by the
 new charge at $i$ minus its previous charge. Every internal link starts
-at zero. Exterior values, some nonzero, stay fixed. Use the v5 internal
+at zero. Exterior values, some nonzero, stay fixed. Use the internal
 generator, including its electric term even on waiting links. For
 active contacts $L$ the exact equation is
 

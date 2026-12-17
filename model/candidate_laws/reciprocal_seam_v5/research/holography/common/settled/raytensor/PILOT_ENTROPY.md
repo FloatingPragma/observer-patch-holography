@@ -12,7 +12,7 @@
 
 ## What H records
 
-Use the [registered v5 World fork 204](README.md), Level 202 job 20261216-v5-r13952-02, shot 0. The [opening manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 is
+Use the [registered World fork 204](README.md), Level 202 job 20261216-v5-r13952-02, shot 0. The [opening manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 is
 ~~~text
 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a
 ~~~

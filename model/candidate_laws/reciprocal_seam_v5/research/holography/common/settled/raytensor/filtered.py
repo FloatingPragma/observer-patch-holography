@@ -1,4 +1,4 @@
-"""Positive two-copy relay at the aperture of a calibrated v5 filter."""
+"""Positive two-copy relay at the aperture of a calibrated filter."""
 
 import argparse
 import json

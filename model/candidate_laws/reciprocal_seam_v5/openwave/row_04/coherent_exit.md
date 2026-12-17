@@ -21,7 +21,7 @@ $1/(q_u+q_v)$, since each source departure chooses a side fairly.
 [Exact fractions](coherent_exit.py) · [Checks](test_coherent_exit.py) ·
 [World survey, registrations and direct finite tails](../../research/holography/common/settled/walk/README.md)
 
-**2b · Appointments.** The survey uses v5 Level 202 job
+**2b · Appointments.** The survey uses Level 202 job
 `20261216-v5-r13952-02`, shot zero, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Use the [ten homes](../baryons/GUIDE.md) or the eight through fork 204,

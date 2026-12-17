@@ -13,7 +13,7 @@ can even reverse the apparent sign. Four local frequencies expose it.
 ## One location, two incoming load reports
 
 **2b.** The [World registrations](../row_04/pair_sites.py) on Level 202
-v5 job `20261216-v5-r13952-02`, shot 0,
+job `20261216-v5-r13952-02`, shot 0,
 [manifest](../../cloud/receipts/level202-r13952/manifest.json)
 SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`
 give the first ascending pair in lexicographic order with charges

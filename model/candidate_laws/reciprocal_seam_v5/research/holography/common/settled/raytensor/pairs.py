@@ -1,4 +1,4 @@
-"""Decode signed quadratic profiles from unaddressed pilot pairs on the v5 fork."""
+"""Decode signed quadratic profiles from unaddressed pilot pairs on the fork."""
 
 import argparse
 import json

@@ -1,7 +1,7 @@
 # The same radial records admit different oblique echoes
 
 **OW-26 and OW-27 · 2b.** Use the [two World lines](ruler.py)
-in Level 202 v5 job `20261216-v5-r13952-02`, shot 0. On the
+in Level 202 job `20261216-v5-r13952-02`, shot 0. On the
 $+i/2$ launch, $α=.9$. The [clock and tagged return records](ruler.json)
 test squared relative rate $1-α/j$ and equal increments of prompt
 return time at contact indices $j$. These are separate simulated

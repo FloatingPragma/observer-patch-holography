@@ -6,7 +6,7 @@ on P is .062507. The two prepared lines allow at most .045150.
 One terminal electric bit per copy suffices for this comparison.
 
 [Rates in billionths](rejoin.json) · [Calculation](rejoin.py) ·
-[Checks](test_rejoin.py) · [v5 release](../../SPEC.md#release-and-detection)
+[Checks](test_rejoin.py) · [release](../../SPEC.md#release-and-detection)
 
 ## What the holders do
 
@@ -94,7 +94,7 @@ is inconclusive. The one-bit comparison above needs no inserted record.
 
 The signed cut change and the return contrast test the same contact.
 They exclude identifying the changed charge with the other prepared
-line. The [earlier one-visit beat](../../../reciprocal_seam_v4/openwave/row_15/nine_meter.md)
+line. The [one-visit beat](../row_14/CALIBRATION.md)
 compares coherent prepared inputs and remains a distinct question.
 No sequence of these exchanges fixes an energy zero per isolated label.
 Assigning $+s$ to each 4 and $-s$ to each 5 per list adds exactly zero

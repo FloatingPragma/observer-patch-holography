@@ -8,7 +8,7 @@
 
 ## Sites, clocks and preparation
 
-The v5 job `20261216-v5-r13952-02`, Level 202, seed 2026120202, shot 0 has manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1,597,150,000 to short station names. The [survey](../../../../openwave/echo/survey.json) has exactly two shortest paths between A₂ and 787.
+The job `20261216-v5-r13952-02`, Level 202, seed 2026120202, shot 0 has manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Add 1,597,150,000 to short station names. The [survey](../../../../openwave/echo/survey.json) has exactly two shortest paths between A₂ and 787.
 
 | Sender | X | Y | Z | Mirror |
 |---:|---:|---:|---:|---:|
@@ -31,7 +31,7 @@ Let $h$ be the first transfer probability of the charge tag. Write $g=\pi/4$, $b
 $$
  r=c(1-p).
 $$
-Both reduced inputs are diagonal on each sharp launch because the partners record orthogonal alternatives. Averaging over preparations keeps them diagonal. The swap expectation just before the first X–Y activation equals $r$. With the [registered exchange energy](../../../../../reciprocal_seam_v4/dynamics.py#L156), the expectation difference between the ordinary second layer and parking X–Y while retaining Z–787 and the electric term is
+Both reduced inputs are diagonal on each sharp launch because the partners record orthogonal alternatives. Averaging over preparations keeps them diagonal. The swap expectation just before the first X–Y activation equals $r$. With the [registered exchange energy](../../../../SPEC.md#release-and-detection), the expectation difference between the ordinary second layer and parking X–Y while retaining Z–787 and the electric term is
 $$
  W=\frac{3\pi}{2}(1-r),\qquad W'(p)=\frac{3\pi c}{2}=1.18034443 .
 $$
@@ -79,7 +79,7 @@ The first detected change thus gives five visits forward and four in reverse on 
 
 ## Verification and remaining premise
 
-The first calculation runs [v5](../../../../dynamics.py), carrying forward the layer phase. The independent 160-bit calculation uses the electric phase $16i/108$ for a tag at path position $i$ measured from the sender. On a tag contact remove the mean diagonal phase. The two resulting eigenvalues are $\pm b$. Other active pairs have the neutral swap amplitudes $(1-i)/2,(1+i)/2$ with $i$ here the imaginary unit. The resulting analytical transfer agrees with the numerical sector exponential within $2\times10^{-12}$. We selected the cancellation after exploring path orders and colour words.
+The first calculation runs [the law](../../../../dynamics.py), carrying forward the layer phase. The independent 160-bit calculation uses the electric phase $16i/108$ for a tag at path position $i$ measured from the sender. On a tag contact remove the mean diagonal phase. The two resulting eigenvalues are $\pm b$. Other active pairs have the neutral swap amplitudes $(1-i)/2,(1+i)/2$ with $i$ here the imaginary unit. The resulting analytical transfer agrees with the numerical sector exponential within $2\times10^{-12}$. We selected the cancellation after exploring path orders and colour words.
 
 On fresh simulated cohorts use $2^{40}$ copies per proportion. The [sample tables](receipt.json) order the counts as joint, ordinary, unread mark for delays 4 and 5. The inverse tables give ordinary and marked counts separately. Over 144 proportions the simultaneous error radius $4\times10^{-6}$ has Hoeffding risk below $2\times10^{-13}$. The finite detection cutoff $2\times10^{-5}$ gives the same delay choice. Neither this cutoff nor the finer numerical one certifies a physical clock duration.
 

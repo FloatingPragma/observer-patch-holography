@@ -100,7 +100,7 @@ def test_plot_and_ambiguity():
             assert np.array_equal(panel.patch(table, panel.patch(table, q)), q)
 
 
-@pytest.mark.skipif("OPH_STAGED_202" not in os.environ, reason="full v5 overlap")
+@pytest.mark.skipif("OPH_STAGED_202" not in os.environ, reason="full overlap")
 def test_mounted():
     assert chart.scan(Path(os.environ["OPH_STAGED_202"]), chart.ROBUST) == read(
         "robust"

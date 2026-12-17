@@ -1,6 +1,6 @@
 # Can a common duration absorb the delivery price?
 
-**2a · Same output, different cost.** On v5 World fork 204 compare the
+**2a · Same output, different cost.** On World fork 204 compare the
 [stopped odd readings](route_price.json) on two versions of the same
 delivery. They have identical counts on every link. If the whole
 exchange price sources the same nonzero geometric response, the

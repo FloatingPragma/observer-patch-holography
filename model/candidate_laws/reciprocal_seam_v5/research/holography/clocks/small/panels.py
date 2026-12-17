@@ -1,4 +1,4 @@
-"""All five-receiver tests of first-delivery dimensions on complete v5 spheres."""
+"""All five-receiver tests of first-delivery dimensions on complete spheres."""
 
 import argparse
 import json

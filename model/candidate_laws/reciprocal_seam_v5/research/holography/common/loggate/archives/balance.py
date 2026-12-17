@@ -1,4 +1,4 @@
-"""Adaptive signed-transfer tests at every archived v5 level."""
+"""Adaptive signed-transfer tests at every archived level."""
 
 import argparse
 import json

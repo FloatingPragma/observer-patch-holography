@@ -1,7 +1,7 @@
 # An exposure signal at fixed mean price on every link
 
 **2a · What the homes compare.** Use the [eight World homes](../../research/holography/common/settled/scatter/README.md#which-records-are-compared)
-on fork 204, v5 job `20261216-v5-r13952-02`, shot 0, manifest SHA-256
+on fork 204, job `20261216-v5-r13952-02`, shot 0, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The opening comes from the archive. These are predictions for supplied
 follow-ups. The [odd sign reader](ROUTE_PRICE.md) records a price on

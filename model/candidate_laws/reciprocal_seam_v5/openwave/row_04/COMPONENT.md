@@ -16,7 +16,7 @@ distinguishes free exchanges from an early unread measurement in
 **every three consecutive stops**, including arbitrarily late ones.
 
 [Eleven records](strict_component.json) · [Calculation](strict_component.py)
-· [Controls](test_strict_component.py) · [v5 rule](../../SPEC.md#release-and-detection)
+· [Controls](test_strict_component.py) · [rule](../../SPEC.md#release-and-detection)
 
 ## 2b · Select from local orders
 

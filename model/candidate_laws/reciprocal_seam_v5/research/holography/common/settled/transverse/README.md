@@ -20,7 +20,7 @@ actual home.
 
 ## Contact theorem and a held comparison
 
-Use the [matched v5 forks](../relay/PLAN.md) and
+Use the [matched forks](../relay/PLAN.md) and
 [verified public comparison records](../relay/examples.npz) from job
 20261216-v5-r13952-02, seed 2026120202, shot 0,
 [Level 202 manifest](../../../../../cloud/receipts/level202-r13952/manifest.json)

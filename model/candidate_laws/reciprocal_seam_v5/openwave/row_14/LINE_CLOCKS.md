@@ -13,7 +13,7 @@ parked companion, cancel separately.
 ## A single charge question
 
 **2b.** Use the [ten World homes](../baryons/GUIDE.md) at Level 202,
-v5 job `20261216-v5-r13952-02`, shot 0. The receipt repeats the manifest
+job `20261216-v5-r13952-02`, shot 0. The receipt repeats the manifest
 digest. Use the [occupied follow-up](README.md), including coherent
 electric writes, with shortcut and faces held, zero exterior and contact
 8 parked. The tenth label stays 4 on N, 5 on P. Count A (6,2),

@@ -1,4 +1,4 @@
-"""A disjoint charge reading after a monitored source placement on a v5 guide."""
+"""A disjoint charge reading after a monitored source placement on a guide."""
 
 import argparse
 import json

@@ -1,6 +1,6 @@
 # What crosses between two isolated bookings?
 
-[Local calibration](../README.md) · [V5 appointment and release rules](../../../../SPEC.md#appointment-and-custody) · [Archive comparison](passage.py) · [Records](archive.json) · [Prepared comparison](turn.py) · [Interval certificate](turns.json)
+[Local calibration](../README.md) · [Appointment and release rules](../../../../SPEC.md#appointment-and-custody) · [Archive comparison](passage.py) · [Records](archive.json) · [Prepared comparison](turn.py) · [Interval certificate](turns.json)
 
 **2b · Shared comparisons.** On Level 4, the final primary contact between receivers 5008 and 5088 predicts two later electric readings from different sibling families. This gives an actual shared charge comparison. Four proper colour-frame alignments still give exactly the same sharp readings on a released tree. A separate one-contact preparation distinguishes all 60 alignments with two signed probabilities. The probabilities for that preparation are predictions.
 
@@ -46,13 +46,13 @@ The four diagonal signs occur in the proper port symmetry group. Each other turn
 
 ## 2b · One prepared contact can fix the relative frame
 
-The physical mouths at 5008 and 5088 are 10 and 8. Their pointed chart in this direction is 30, checked from the two native triples. Make **fresh isolated copies** with a compensated held single at 5008 and a vacancy at 5088. Use the [V5 one-contact arrival instrument](../../../../SPEC.md#release-and-detection), retaining the link, reference and tape. All five inputs have a common arriving amplitude of squared modulus $1/2$ and identical arrival reports. The unobserved electric label causes no loss of interference between equal charges. Count arrival and plus jointly over all copies. This is an admitted preparation outside the sibling appointments. It does not confer a new grant on the moved stock.
+The physical mouths at 5008 and 5088 are 10 and 8. Their pointed chart in this direction is 30, checked from the two native triples. Make **fresh isolated copies** with a compensated held single at 5008 and a vacancy at 5088. Use the [one-contact arrival instrument](../../../../SPEC.md#release-and-detection), retaining the link, reference and tape. All five inputs have a common arriving amplitude of squared modulus $1/2$ and identical arrival reports. The unobserved electric label causes no loss of interference between equal charges. Count arrival and plus jointly over all copies. This is an admitted preparation outside the sibling appointments. It does not confer a new grant on the moved stock.
 
 Assume that the two earlier [local calibrations](../README.md) apply, that the same colour frame is available for this isolated test, and that the unknown relative registration is one of the **proper permutations of the twelve oriented slow vectors**. Fix the weak convention, the pointed detector and the reciprocal orientation of the return. Let $T=R\oplus I_2$ be the extra colour registration relative to the registered transfer. It acts on the outgoing code with its inverse on return. These are rival relative calibrations. The registered one has $R=I$. Arbitrary noise, independent changes of launch and readout bases, reflections and continuous rotations outside this menu are excluded.
 
 **Proposition.** Two raw signed probabilities identify $R$. One blade cannot do so even with all pulse choices. A third, corrected probability withheld from the inverse distinguishes every intact candidate from every complete input-label copy control.
 
-Use ordered trial 110, first port 7 then port 9, each at the declared positive exposure. With $C=C_{30}$ and $M=U_9 U_7 C$, set $V=T^t M T$, $W=T^t C^* M T$. From the [joint detector](../../../../../reciprocal_seam_v4/delivery.py), a real colour blade gives
+Use ordered trial 110, first port 7 then port 9, each at the declared positive exposure. With $C=C_{30}$ and $M=U_9 U_7 C$, set $V=T^t M T$, $W=T^t C^* M T$. From the [joint detector](../../../../base/delivery.py), a real colour blade gives
 
 $$
  p_{jk}(V)=\tfrac14+

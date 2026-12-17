@@ -2,7 +2,7 @@
 
 **2b · What the measured tilts constrain.** Use the fixed-incidence XY
 [plan](OVERLAP_PLAN.md), [reader](overlap.py) and [counts](overlap.json)
-on v5 Level 202 fork 204, manifest SHA-256
+on Level 202 fork 204, manifest SHA-256
 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a.
 These are prepared comparisons. The bound assumes shared events and one
 clock normalization across the three surveys.

@@ -15,7 +15,7 @@ A pair alone has no waiting interval. No absolute energy enters.
 
 **2b.** In the [World guide](../row_30/README.md#which-records-set-the-ruler)
 all seven receivers distinguish the twelve names in each of four charts.
-Use Level 202 v5 job `20261216-v5-r13952-02`, shot 0,
+Use Level 202 job `20261216-v5-r13952-02`, shot 0,
 [manifest](../../cloud/receipts/level202-r13952/manifest.json) SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The registered appointments locate the follow-up. Use one 5 among

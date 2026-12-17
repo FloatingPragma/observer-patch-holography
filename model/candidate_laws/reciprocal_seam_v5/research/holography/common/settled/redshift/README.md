@@ -8,7 +8,7 @@
 
 ## How to read the clock
 
-Use v5 job `20261216-v5-r13952-02`, Level 202 shot zero, seed 2026120202, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [archived inputs](../journey/electric.py) are fork 204 on seats 3 through 10, respectively 550,729,731,730,777,782,783,780 plus 1600534000. At the opening the four +1 charges in thirds occupy 3,4,9,10, the neutral finishes at 8 and the rightward field on 9 is +4. All other internal fields vanish. The archive contains one primary outcome. Use fresh conditional continuations on [the registered tree](../../../../../SPEC.md#release-and-detection) with the same electric guard and both primary branches. The isolation, measurements and selections are supplied.
+Use job `20261216-v5-r13952-02`, Level 202 shot zero, seed 2026120202, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [archived inputs](../journey/electric.py) are fork 204 on seats 3 through 10, respectively 550,729,731,730,777,782,783,780 plus 1600534000. At the opening the four +1 charges in thirds occupy 3,4,9,10, the neutral finishes at 8 and the rightward field on 9 is +4. All other internal fields vanish. The archive contains one primary outcome. Use fresh conditional continuations on [the registered tree](../../../../../SPEC.md#release-and-detection) with the same electric guard and both primary branches. The isolation, measurements and selections are supplied.
 
 Contact j joins seats j,j+1. Use the same [senders](../chronometry/bins.py) at x=3 and 9, qualified by direct delivery from contact 5 and 7 respectively. Each direct qualification has probability .249998136 conditional on its branch. Keep all seven ordinary contacts active, with 2 and 10 passive. Count all local appointments including empty ones. The ballot order supplies precedence. None of its ranks is an elapsed time.
 
@@ -56,7 +56,7 @@ For equal proper periods the observed triple 4,4,4 gives $\kappa=0$ and predicts
 
 ## The exact remaining freedom
 
-Equal exchange periods are measured here. The [isolated duration test](../optical/README.md) also calibrates active exposure in exchange units. Neither binds a complete recurrence to a position-independent proper duration. For any positive $H$ choose $F_z=Lz$ and $s_z=H^{-1}\arcsin(\tanh(HLz))$. Assign proper duration $2L N_z$ per appointment and $P_z=8L N_z$ per recurrence. Then both senders have $p=q=L$. Every direct date and delayed answer above is unchanged. Inverting the local frequency unit as the duration varies leaves the same recorded phases. This is a change of physical interpretation on identical v5 records.
+Equal exchange periods are measured here. The [isolated duration test](../optical/README.md) also calibrates active exposure in exchange units. Neither binds a complete recurrence to a position-independent proper duration. For any positive $H$ choose $F_z=Lz$ and $s_z=H^{-1}\arcsin(\tanh(HLz))$. Assign proper duration $2L N_z$ per appointment and $P_z=8L N_z$ per recurrence. Then both senders have $p=q=L$. Every direct date and delayed answer above is unchanged. Inverting the local frequency unit as the duration varies leaves the same recorded phases. This is a change of physical interpretation on identical records.
 
 **Sharp cost.** On the exact grid any such fit requires
 $$

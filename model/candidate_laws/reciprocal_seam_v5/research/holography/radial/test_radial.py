@@ -94,7 +94,7 @@ def test_two_mesh_inverses_and_causal_cone():
 
 
 @pytest.mark.skipif(
-    "OPH_V5_OBSERVATIONS" not in os.environ, reason="requires the v5 sharp archive"
+    "OPH_V5_OBSERVATIONS" not in os.environ, reason="requires the sharp archive"
 )
 def test_mounted_campaign():
     actual = results(Path(os.environ["OPH_V5_OBSERVATIONS"]))

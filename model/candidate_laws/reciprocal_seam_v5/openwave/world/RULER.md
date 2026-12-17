@@ -80,7 +80,7 @@ The shortest contact interpretation uses a realizing route. These
 readings do not identify a unique path, a physical length per contact,
 a proper duration or a three-dimensional metric.
 
-Use v5 job 20261216-v5-r13952-02, seed 2026120202, shot zero,
+Use job 20261216-v5-r13952-02, seed 2026120202, shot zero,
 [manifest](../../cloud/receipts/level202-r13952/manifest.json) SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 From the repository root with project dependencies run

@@ -1,4 +1,4 @@
-"""All 31 cuts, sharp controls and the registered undisturbed v5 motion."""
+"""All 31 cuts, sharp controls and the registered undisturbed motion."""
 
 import json
 from fractions import Fraction

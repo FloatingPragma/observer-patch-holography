@@ -12,7 +12,7 @@ $$
 $$
 since $H(Z)$ is fixed. Independent copies with a fresh arm lottery each give the same sum up to overall scale. Hiding $Z$, sharing a single hidden arm across multiple reports or postselecting on an outcome changes the problem.
 
-These are v5 follow-ups on prepared copies. [Primary replay](../../loggate/calibration/sharp.py) checks the Level 202 opening, job `20261216-v5-r13952-02` shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [receipt](verified.json) includes the field pairs, cuts, source digests and response table. No elapsed proper time is assigned to a list.
+These are follow-ups on prepared copies. [Primary replay](../../loggate/calibration/sharp.py) checks the Level 202 opening, job `20261216-v5-r13952-02` shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [receipt](verified.json) includes the field pairs, cuts, source digests and response table. No elapsed proper time is assigned to a list.
 
 ## 2b · Proof and scope
 

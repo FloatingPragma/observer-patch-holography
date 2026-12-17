@@ -1,4 +1,4 @@
-"""Repeat all interval proofs, compare against native v5 and test the public decoder."""
+"""Repeat all interval proofs, compare against the native law and test the public decoder."""
 
 import json
 from itertools import combinations

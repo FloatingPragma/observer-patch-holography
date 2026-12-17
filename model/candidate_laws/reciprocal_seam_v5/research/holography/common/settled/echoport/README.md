@@ -33,7 +33,7 @@ not use appointment priority as proper duration.
 
 Orient two disjoint triples from their starting seats, $(A,B,D)$ and
 $(C,H,J)$. In either triple digit 0 visits its first link and digit 1 its
-second. Read the word left to right. The [v5 release](../../../../../SPEC.md#release-and-detection)
+second. Read the word left to right. The [release](../../../../../SPEC.md#release-and-detection)
 on a neutral and vacancies gives the visit
 $T_j=((1-i)I+(1+i)S_j)/2$ up to a common phase. Here $S_j$ swaps those
 seats. The electric term is common even on HJ. Two visits implement the

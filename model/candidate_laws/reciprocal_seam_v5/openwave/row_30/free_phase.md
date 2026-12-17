@@ -12,7 +12,7 @@ fresh stops. A drift between stops can exactly impersonate the desired signal.
 ## Use one otherwise unreachable cell
 
 Keep the [same admitted origins and clocks](README.md#which-records-set-the-ruler)
-of v5 shot 0. On prepared copies 1597150790 and 1597150796 ask the same
+of shot 0. On prepared copies 1597150790 and 1597150796 ask the same
 charge question at 1, 4 and 7 writes. Use the same inverse first layer,
 gauge and staggered carrier as [before](cross_pitch.md). For cells 1 through
 5 the moving and reference profiles are $e^{ik(j-3)}$ and $1$. In cell 0

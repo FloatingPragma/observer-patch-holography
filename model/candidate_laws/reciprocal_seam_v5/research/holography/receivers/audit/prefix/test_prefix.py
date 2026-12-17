@@ -1,4 +1,4 @@
-"""Cross-check the v5 opening load, attendance, first exterior hit and journal byte order."""
+"""Cross-check the opening load, attendance, first exterior hit and journal byte order."""
 
 import json
 import os

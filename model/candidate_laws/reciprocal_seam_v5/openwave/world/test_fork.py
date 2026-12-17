@@ -1,4 +1,4 @@
-"""Rebuild the measurements from complete v5 words, transported fluxes and public records."""
+"""Rebuild the measurements from complete words, transported fluxes and public records."""
 
 import json
 from math import log

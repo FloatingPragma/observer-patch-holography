@@ -1,4 +1,4 @@
-"""Field-word ceiling and anonymous-mixture tomography at 1104, v5 Level 202."""
+"""Field-word ceiling and anonymous-mixture tomography at 1104, Level 202."""
 
 import json
 import sys

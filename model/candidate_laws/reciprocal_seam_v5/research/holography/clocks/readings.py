@@ -1,4 +1,4 @@
-"""The seven v5 journals projected to local interval counts. Standard library only."""
+"""The seven journals projected to local interval counts. Standard library only."""
 
 import gzip
 import json

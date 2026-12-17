@@ -1,4 +1,4 @@
-"""Which scalar comparisons follow from the released v5 hand and angular probes?"""
+"""Which scalar comparisons follow from the released hand and angular probes?"""
 
 import argparse
 import json

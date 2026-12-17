@@ -12,7 +12,7 @@ vary across repetitions. At visit 257 this discrimination can fail.
 ## What the holders compare
 
 Use the [first](PAIR_WINDOW.md) and [partner](PAIR_AGE.md) reports
-from the same Collider bank, Level 202 v5 job `20261216-v5-r13952-02`,
+from the same Collider bank, Level 202 job `20261216-v5-r13952-02`,
 shot zero. The receipt repeats both digests. The seven receivers
 identify the first home and the local terminal loads identify its
 partner. These are retrospective tests on simulated continuations.

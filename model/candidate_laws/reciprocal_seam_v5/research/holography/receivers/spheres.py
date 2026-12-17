@@ -1,4 +1,4 @@
-"""Measure all local panels in the complete v5 Level 1-4 home journals."""
+"""Measure all local panels in the complete Level 1-4 home journals."""
 
 import argparse
 import json

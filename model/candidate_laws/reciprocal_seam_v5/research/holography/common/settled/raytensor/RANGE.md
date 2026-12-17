@@ -8,7 +8,7 @@
 
 ## What the observer compares
 
-Use the [v5 World registration](SCREEN.md#2a--one-event-for-every-shared-reading), Level 202 job `20261216-v5-r13952-02`, shot 0, fork 204. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive supplies the opening. Everything below is simulated follow-up.
+Use the [World registration](SCREEN.md#2a--one-event-for-every-shared-reading), Level 202 job `20261216-v5-r13952-02`, shot 0, fork 204. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The archive supplies the opening. Everything below is simulated follow-up.
 
 1. Fix the rest ray $b=(3/5,4/5,0)$. At each receiving position $y=\pm R e_i$ let H use the [two-sign gate](UNIFORM.md) on the hidden pilot paired to D/B/blank. The conditional count generator sums over the hidden program. Average admission is $7/32$, including misses. The two interventions give active fractions $1/2\pm q_y/36$ per success, with $q_y=F_b(y)/28$. The generator obtains these by the [paired law](pairs.py) and the compiled gate.
 2. Apply the [odd/even exposure](LOCAL.md) and stop on reaching a signed tally of $\pm4$. A vacancy adds zero. The finite transition matrix gives both exit probabilities and costs. Each decision needs about 32 accepted offers, or about 146 raw proposals. These are expected costs. There is no sampled global elapsed time. As in the transverse test, mix the exit with a fair answer using the measured ratio $62{,}780{,}734/94{,}899{,}672$ from A,C. Call the opening probability $Q$.

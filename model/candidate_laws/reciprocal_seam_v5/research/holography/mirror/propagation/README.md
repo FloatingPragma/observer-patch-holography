@@ -1,14 +1,14 @@
-# A wave equation at the contacts of a v5 guide
+# A wave equation at the contacts of a guide
 
 **2a · The measured comparison.** Observer 0 can calibrate a local rule which predicts the signed response at other Level 202 receivers. Hide whole stretches of the records at those receivers. Supply the fields entering from the sides and one initial return. All 320 hidden complex comparisons agree, with largest discrepancy $4.93\times10^{-7}$. Delaying both neighbours by a return fails all 320. This uses no fitted global evolution matrix or interior position labels.
 
 **The field limit.** The exact rule gives a linear cone about a nonzero carrier. The speed tends to $\sqrt2$ guide spacings per complete return. There is a gapless difference frequency and a controlled one-dimensional wave limit on this sector. The lowest principal branch near zero wave number remains quadratic. The return rate per recorded write depends on the guide calendar.
 
-[Counts and provenance](bank.json) · [Prediction](result.json) · [Two-neutral check](two.json) · [Law](../../../../SPEC.md#release-and-detection) · [Related v4 carrier comparison](../../../../../reciprocal_seam_v4/research/carrier_motion/cut_carrier.md)
+[Counts and provenance](bank.json) · [Prediction](result.json) · [Two-neutral check](two.json) · [Law](../../../../SPEC.md#release-and-detection)
 
 ## One local rule from occupations
 
-Use the world-mode reference bank on v5 campaign `20261216-v5-r13952-02`, Level 202 manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The contacts and their priority are registered. The bank contains simulated follow-ups on fresh neutral guides, zero links and fixed exterior, with separate matched preparations. The original home journal does not contain these phases.
+Use the world-mode reference bank on campaign `20261216-v5-r13952-02`, Level 202 manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The contacts and their priority are registered. The bank contains simulated follow-ups on fresh neutral guides, zero links and fixed exterior, with separate matched preparations. The original home journal does not contain these phases.
 
 For each end prepare $x$, its normalized projection perpendicular to the uniform one-stock reference $u$. On independent copies launch $(u+s x)/\sqrt2$, $s=1,i,-1,-i$. Read one terminal occupancy. From frequencies at station $j$ and return $n$ form
 $$

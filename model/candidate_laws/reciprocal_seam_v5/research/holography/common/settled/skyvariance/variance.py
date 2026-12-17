@@ -109,7 +109,7 @@ def reading(sizes, counts, q):
 
 
 def echo():
-    # Recompute one-live conditional laws with the v5 pulses. Here q=0 or 1
+    # Recompute one-live conditional laws with the pulses. Here q=0 or 1
     # conditions on the original branch before either outcome is available.
     flags, marked = zip(*(one.triple(w) for w in one.WORDS), strict=True)
     ans = []

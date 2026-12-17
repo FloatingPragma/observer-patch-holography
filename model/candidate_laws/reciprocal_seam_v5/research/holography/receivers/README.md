@@ -10,7 +10,7 @@
 
 ## The records
 
-Use v5 run `20261216-v5-r13952-02`, Level 202 radius 13,952 with 96 halo rings, seed 2026120202 and shot 0. The [run manifest](../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. A name here is the published offset in that chart. Each observer starts with its own home record and counts productive local comparisons. It records one initial load and first supplier slot per origin. The issuer label matches reports across observers. The experiment supplies no shared start time, flight duration, position in a prior spacetime or angle calibration.
+Use run `20261216-v5-r13952-02`, Level 202 radius 13,952 with 96 halo rings, seed 2026120202 and shot 0. The [run manifest](../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. A name here is the published offset in that chart. Each observer starts with its own home record and counts productive local comparisons. It records one initial load and first supplier slot per origin. The issuer label matches reports across observers. The experiment supplies no shared start time, flight duration, position in a prior spacetime or angle calibration.
 
 | Receiver | Name | Role |
 |---|---:|---|
@@ -22,7 +22,7 @@ Use v5 run `20261216-v5-r13952-02`, Level 202 radius 13,952 with 96 halo rings, 
 | B⁻ | 1565594284 | D − 1 counts from C |
 | B⁺ | 1565594275 | D + 1 counts from C |
 
-The [reader](stream.py) checks the seven compressed inputs, every decoded row digest, versions through the respective stops, all 49 named exchange entries, membership and load equality. It uses the v4 file reader for the unchanged binary layout. All measured records come from the v5 run. The shared table contains each of the seven receiver names. Distances between two other names are unspecified.
+The [reader](stream.py) checks the seven compressed inputs, every decoded row digest, versions through the respective stops, all 49 named exchange entries, membership and load equality. The shared table contains each of the seven receiver names. Distances between two other names are unspecified.
 
 For one origin write $r=t_C$, $b=t_B$, $p_i=(r+1-t_{A_i})/2$, $k=\sum p_i$. On this overlap each $p_i$ is 0 or 1. The three flags give the earlier suppliers. The [first-port check](near.json) withholds C's reported port and returns the lowest leading slot, or the home marker at zero. It matches all 284,031,758 four-way reports, including the smaller seven-way overlap. Swapping the first two priorities changes 46,272,347 answers. C alone recorded 284,099,809 entries. The two incomplete four-way shells are 13,951 and 13,952. This checks a consequence of the registered delivery convention.
 

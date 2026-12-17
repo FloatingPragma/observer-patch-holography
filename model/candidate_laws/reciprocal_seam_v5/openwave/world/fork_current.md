@@ -1,6 +1,6 @@
 # A late field reading at A remembers the early split
 
-**2a · Same negative launch.** Start with the [guarded v5 fork](fork_audit.md).
+**2a · Same negative launch.** Start with the [guarded fork](fork_audit.md).
 Keep E's 5 and any classical mixture $(a,b,c,d)$ of the four neutral
 placements. Use the same isolated appointments EA, AB, then BD and AC
 together. A (1600534730) counts three contacts per sweep. Ignore any number
@@ -42,7 +42,7 @@ from the averaged effect. It commutes with the sweep and equals the
 infinite Cesàro mean. This holds for every added whole-sweep delay
 independent of the draws, including a different delay for each input.
 
-The [v5 law](../../SPEC.md#release-and-detection) supplies the spectrum
+The [law](../../SPEC.md#release-and-detection) supplies the spectrum
 for this calibrated wait. No phase measurement is needed on the unknown
 launch. The test encloses the spectral calculation with complex balls
 and replays the ordinary fields after another 37 sweeps. Rounding each

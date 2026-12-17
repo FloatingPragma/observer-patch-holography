@@ -8,7 +8,7 @@
 
 ## The station and the source
 
-Use [the registered v5 World fork 204](../scatter/README.md#which-records-are-compared), job `20261216-v5-r13952-02`, Level 202 shot 0, seed 2026120202. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 is `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [111-home extract](../returns/sites.json) SHA-256 is `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. Those records fix the enrolled contacts, stock and fields. The probes and all trial counts are simulated follow-ups under the [release rule](../../../../../SPEC.md#release-and-detection).
+Use [the registered World fork 204](../scatter/README.md#which-records-are-compared), job `20261216-v5-r13952-02`, Level 202 shot 0, seed 2026120202. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 is `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [111-home extract](../returns/sites.json) SHA-256 is `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. Those records fix the enrolled contacts, stock and fields. The probes and all trial counts are simulated follow-ups under the [release rule](../../../../../SPEC.md#release-and-detection).
 
 Add 1600534000 to the suffixes. The eight source homes are D,B,A,C,X,Z,U,T = 782,777,730,731,728,776,729,550. H,Y = 556,559 are the station. Use the [second neutral at H](../scatter/LOAD.md) and vacate Y and the two analyzer helpers 557,549 before enrollment. Move positive singles into vacancies in the following order, with a sharp field check after each two-turn transfer.
 

@@ -1,4 +1,4 @@
-"""Check the public v5 local inverse against four complete sharp releases."""
+"""Check the public local inverse against four complete sharp releases."""
 
 import argparse
 import json
@@ -66,7 +66,7 @@ def shell_summary(graph, rank, data):
     # No presumption about the reading preceding the three local visits.
     full = (rank > 0).all(axis=1)
     a, b2, c2 = b[full], c[full], d[full]
-    # Proposed discriminator for the two closed models. No fourth v5 visit.
+    # Proposed discriminator for the two closed models. No fourth visit.
     i = int(np.argmax(np.where(full, abs(extra[2] - extra[3]), 0)))
     assert full[i] and extra[2][i] != extra[3][i]
     return {

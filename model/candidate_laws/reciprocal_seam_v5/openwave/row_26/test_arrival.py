@@ -1,4 +1,4 @@
-"""Raw clock, controlled arrival and tagged-delay tests in the v5 World."""
+"""Raw clock, controlled arrival and tagged-delay tests in the World."""
 
 import json
 from math import pi

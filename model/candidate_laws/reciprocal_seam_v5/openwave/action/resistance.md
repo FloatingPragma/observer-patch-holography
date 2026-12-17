@@ -13,7 +13,7 @@ price never enters.
 
 **2b.** Use the surveyed ten homes starting at 1557806147 and eight
 starting at 1600534550 (fork 204). The [survey reader](../../research/holography/common/settled/walk/survey.py)
-checks the openings on Level 202 v5 job `20261216-v5-r13952-02`,
+checks the openings on Level 202 job `20261216-v5-r13952-02`,
 shot 0, [manifest](../../cloud/receipts/level202-r13952/manifest.json)
 SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The range unit is one interval between adjacent contacts. The ten-home

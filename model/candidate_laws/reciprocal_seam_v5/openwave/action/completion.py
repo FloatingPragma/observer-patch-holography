@@ -1,4 +1,4 @@
-"""Joint incoming loads and one held exchange after the v5 opening."""
+"""Joint incoming loads and one held exchange after the opening."""
 
 import json
 from collections import Counter

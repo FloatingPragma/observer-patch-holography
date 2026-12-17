@@ -10,7 +10,7 @@ under the reciprocal flight and clock assumptions below.
 
 ## Records
 
-Use [v5](../../../../SPEC.md), release 20261216-recorded-seam-v5,
+Use [the law](../../../../SPEC.md), release 20261216-recorded-seam-v5,
 job 20261216-v5-r13952-02, seed 2026120202, shot 0.
 [Level 202](../../../../cloud/receipts/level202-r13952/manifest.json)
 has manifest SHA-256

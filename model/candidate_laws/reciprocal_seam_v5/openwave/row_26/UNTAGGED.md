@@ -23,7 +23,7 @@ experiment predicts no new value of Newton's constant.
 
 ## An observer can test the route at the destination
 
-Use the [World opening](../world/README.md) on fork 204, v5 Level 202
+Use the [World opening](../world/README.md) on fork 204, Level 202
 job `20261216-v5-r13952-02`, shot 0. The receipts identify the manifest
 and extract by SHA-256. Add 1600534000 to the home suffixes in order
 D, B, A, C, X, Z, U, T = 782, 777, 730, 731, 728, 776, 729, 550.

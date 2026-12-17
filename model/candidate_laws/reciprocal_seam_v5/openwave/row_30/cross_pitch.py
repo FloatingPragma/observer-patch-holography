@@ -1,4 +1,4 @@
-"""Compare the common temporal phase of two gradients inside one v5 charge guide."""
+"""Compare the common temporal phase of two gradients inside one charge guide."""
 
 import json
 from math import cos

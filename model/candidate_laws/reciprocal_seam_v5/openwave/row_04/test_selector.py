@@ -1,4 +1,4 @@
-"""Seed-free route, load compression, substitution and held checks on v5."""
+"""Seed-free route, load compression, substitution and held checks on the law."""
 
 import json
 from collections import Counter

@@ -1,4 +1,4 @@
-"""Check the two-stock theorem against v5.Sector. No sampling or other detector records."""
+"""Check the two-stock theorem against the release sector. No sampling or other detector records."""
 
 import argparse
 import json
@@ -79,6 +79,6 @@ if __name__ == "__main__":
     text = json.dumps(verify(), indent=2) + "\n"
     if parser.parse_args().check:
         assert TARGET.read_text() == text
-        print("Predicted two-neutral probabilities agree with v5.Sector.")
+        print("Predicted two-neutral probabilities agree with the law.")
     else:
         print(text, end="")

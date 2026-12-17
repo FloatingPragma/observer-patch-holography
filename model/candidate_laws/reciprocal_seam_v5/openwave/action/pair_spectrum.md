@@ -15,7 +15,7 @@ detected by this comparison.
 
 ## What is supplied?
 
-Level 202 v5 job `20261216-v5-r13952-02`, shot 0,
+Level 202 job `20261216-v5-r13952-02`, shot 0,
 [manifest](../../cloud/receipts/level202-r13952/manifest.json) SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Use the 352 distinct two-single components with zero internal field,

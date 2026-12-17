@@ -8,7 +8,7 @@
 
 ## Same preparation, disjoint readers
 
-Use v5 World fork 204, Level 202 job 20261216-v5-r13952-02, shot 0, seed 2026120202. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. Add 1600534000 to D,B,A,C,X,Z,U,T = 782,777,730,731,728,776,729,550. The archive records D. These are fresh simulated preparations. Use the [three-alternative code](../scatter/ECHO.md) and the 54-visit centre, plus and minus programs. The [generators](../scatter/phase.py) include the field term on every exposure. Its common phase cancels. The paired programs, sharp launches, timing of the controls and matching of copies are apparatus.
+Use World fork 204, Level 202 job 20261216-v5-r13952-02, shot 0, seed 2026120202. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a. Add 1600534000 to D,B,A,C,X,Z,U,T = 782,777,730,731,728,776,729,550. The archive records D. These are fresh simulated preparations. Use the [three-alternative code](../scatter/ECHO.md) and the 54-visit centre, plus and minus programs. The [generators](../scatter/phase.py) include the field term on every exposure. Its common phase cancels. The paired programs, sharp launches, timing of the controls and matching of copies are apparatus.
 
 Let $V$ have the three transported columns DB difference, AC difference and XZ sum. Let $Q_L,Q_R$ project onto the first and last four seats. In each program
 $$

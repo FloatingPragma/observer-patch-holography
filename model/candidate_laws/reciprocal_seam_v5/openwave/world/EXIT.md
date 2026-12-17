@@ -18,7 +18,7 @@ proof using an independent area and proper-volume comparison.
 ## Preparation, clocks and reports
 
 Keep the [equal-work, equal-return pair](STRESS.md), its registered
-v5 Level 202 opening, the same four field words and the main tree
+Level 202 opening, the same four field words and the main tree
 with contacts 6 and 15 omitted. Job `20261216-v5-r13952-02`,
 manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.

@@ -6,7 +6,7 @@
 
 ## One extra question on each arm
 
-Use the [same v5 Level 202 primary](README.md#records-before-the-experiment) and [five-home pilot](../pilot/README.md). On independent copies isolate AC and BD for a single release each. Record positions sharply, then restore the pilot tree. Initially E holds the charge on blank links. Until it moves, one occupied neutral pair gives the two endpoint alternatives with equal probabilities. The empty pair gives a deterministic report. After recording, every starting mixture on one side therefore gives the same pilot probabilities. Retain the first E answer. At the second AB crossing read $J$, the probability of finding the pilot on the BD side.
+Use the [same Level 202 primary](README.md#records-before-the-experiment) and [five-home pilot](../pilot/README.md). On independent copies isolate AC and BD for a single release each. Record positions sharply, then restore the pilot tree. Initially E holds the charge on blank links. Until it moves, one occupied neutral pair gives the two endpoint alternatives with equal probabilities. The empty pair gives a deterministic report. After recording, every starting mixture on one side therefore gives the same pilot probabilities. Retain the first E answer. At the second AB crossing read $J$, the probability of finding the pilot on the BD side.
 
 | Stock at E | $J$ given A or C | $J$ given B or D | Fractional decrease per unit increase of $x$ at $1/2$ |
 |---|---:|---:|---:|

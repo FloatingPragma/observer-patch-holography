@@ -19,7 +19,7 @@ deflection acquired during flight.
 ## The detector
 
 Use the [ten registered homes](../../research/holography/common/settled/stationprobe/README.md)
-of World fork 204, v5 Level 202 job `20261216-v5-r13952-02`, shot 0.
+of World fork 204, Level 202 job `20261216-v5-r13952-02`, shot 0.
 Add 1600534000 to DBACXZUTHY = 782,777,730,731,728,776,729,550,556,559.
 The [receipt](paired_axes.json) pins both the manifest and the 111-home
 extract. All repeated launches are simulated follow-ups on the supplied

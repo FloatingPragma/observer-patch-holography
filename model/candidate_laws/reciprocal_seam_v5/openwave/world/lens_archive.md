@@ -44,7 +44,7 @@ appointment and repeat. This closes exactly on panel contacts
 The ranks do not measure time. Later interventions cannot alter retained
 incoming reports. This argument does not certify every panel outcome.
 
-Repeat the [v5 primary](../../SPEC.md#primary) on fresh sharp copies
+Repeat the [primary](../../SPEC.md#primary) on fresh sharp copies
 with the actual initial labels at these nine homes and zero initial
 fields. No vacancies enter this closure. A single beside a double costs
 one fair bit and equal loads keep both stocks. The guard at 790 passes

@@ -1,4 +1,4 @@
-"""Use v5 exponentials in parallel layers, independent of the dyadic serial reader."""
+"""Use exponentials in parallel layers, independent of the dyadic serial reader."""
 
 import json
 from decimal import Decimal, localcontext

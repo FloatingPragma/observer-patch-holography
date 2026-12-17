@@ -11,7 +11,7 @@ of the 28 World views, in the sense of positive projection.
 
 ## Read the transfer without estimating a speed
 
-Use the same [v5 Level 202](../../cloud/receipts/level202-r13952/manifest.json)
+Use the same [Level 202](../../cloud/receipts/level202-r13952/manifest.json)
 paths and matched releases. Let $i$ be the original home and $j$ its
 chosen neighbour. The two supplied launches have **identical** position
 rates $(4/5,1/5)$ and relative phase $+\pi/2$ or $-\pi/2$, including

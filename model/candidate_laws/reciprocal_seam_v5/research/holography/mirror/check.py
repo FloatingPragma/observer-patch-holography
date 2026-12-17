@@ -1,4 +1,4 @@
-"""Independent replay via registered v5 sectors and visible predictions from two separate panels."""
+"""Independent replay via registered sectors and visible predictions from two separate panels."""
 
 import json
 from fractions import Fraction as F

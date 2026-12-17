@@ -15,7 +15,7 @@ ten stocks at every count remains invisible.
 ## Two visits and one terminal word
 
 **2b.** Use the last three [World ten](../baryons/GUIDE.md) homes
-1557806851, 1557806850, 1557806862 in v5 job
+1557806851, 1557806850, 1557806862 in job
 `20261216-v5-r13952-02`, shot zero. The receipt pins the manifest.
 Contacts 7 and 8 have priorities 5 and 43. Supply the same neutral
 inventory, two of each label 1 through 5, in new sharp or coherent

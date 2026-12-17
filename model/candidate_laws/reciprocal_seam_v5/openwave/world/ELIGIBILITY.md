@@ -7,7 +7,7 @@ the ratio of the two reference probabilities. This verdict concerns a
 family of matched copies. It does not identify a particular hidden
 history or say whether the stocks in one trial could move.
 
-Use the [Level 202 v5 manifest](../../cloud/receipts/level202-r13952/manifest.json),
+Use the [Level 202 manifest](../../cloud/receipts/level202-r13952/manifest.json),
 job `20261216-v5-r13952-02`, seed 2026120202, shot zero, SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The [common receiver check](README.md) identifies the homes. Take the

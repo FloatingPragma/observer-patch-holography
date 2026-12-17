@@ -1,4 +1,4 @@
-"""One supplied charge crossing a neutral v5 fork at matched incident intensity."""
+"""One supplied charge crossing a neutral fork at matched incident intensity."""
 
 import json
 from collections import Counter

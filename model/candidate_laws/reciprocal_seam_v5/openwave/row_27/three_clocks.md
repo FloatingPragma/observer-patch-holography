@@ -1,6 +1,6 @@
 # One more clock separates two gravitational predictions
 
-**2a · What we have.** On v5 Level 202, job `20261216-v5-r13952-02`,
+**2a · What we have.** On Level 202, job `20261216-v5-r13952-02`,
 shot 0, fork 204, the [28 World views](probe_geometry.md) put U, T,
 H and Y one, two, three and four equal steps from C on the same
 ray. Add 1600534000 to 729, 550, 556, 559 and 731 respectively.

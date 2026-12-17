@@ -15,7 +15,7 @@ specified signed sector.
 shifts on an active link. A uniform shift per charge across the whole
 neutral system remains invisible.
 
-**2b.** Use the [same ten World homes](../baryons/GUIDE.md), v5
+**2b.** Use the [same ten World homes](../baryons/GUIDE.md), job
 `20261216-v5-r13952-02`, shot zero. The [check](test_accepted_transfer.py)
 matches the manifest and addresses in both receipts. Supply the same
 preparations, isolation and detectors. Qualify an ensemble by its

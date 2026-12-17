@@ -1,4 +1,4 @@
-"""Compare the two-time reconstruction to v5 exponentials and explicit monitored branches."""
+"""Compare the two-time reconstruction to exponentials and explicit monitored branches."""
 
 import json
 from itertools import product

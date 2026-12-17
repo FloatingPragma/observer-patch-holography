@@ -14,7 +14,7 @@ shorter routes in the action.
 Use seats 0 through 5 at 796, 790, 1113, 1118, 1106, 1107 respectively,
 adding 1597150000 to each name. Observer 0 is seat 3. The
 [seven-receiver reconstruction](../world/README.md) checks all six
-origins on the Level 202 v5 run `20261216-v5-r13952-02`, seed 2026120202,
+origins on the Level 202 run `20261216-v5-r13952-02`, seed 2026120202,
 shot zero, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The [independent echo survey](../echo/README.md) gives each directed

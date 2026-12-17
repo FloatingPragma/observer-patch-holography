@@ -8,7 +8,7 @@
 
 ## Which debit is measurable?
 
-Use the [same six registered homes](../sky/sky.py) of v5 Level 202 fork 204. Keep the signed field on HJ. The tagged preparations, switching, readout and nested selection are controlled follow-ups. Use the [v5 release](../../../../../SPEC.md#release-and-detection) and its [inherited switching convention](../../../../../../reciprocal_seam_v4/SPEC.md#switching-contacts). Divide `Sector.work` by six to express the account in phase units. The field part is always $1/108$ on this neutral sector. At the same switching event compare the two available matchings on separate copies. Positive work goes into the active contact.
+Use the [same six registered homes](../sky/sky.py) of Level 202 fork 204. Keep the signed field on HJ. The tagged preparations, switching, readout and nested selection are controlled follow-ups. Use the [release](../../../../../SPEC.md#release-and-detection) and its work reading. Divide `Sector.work` by six to express the account in phase units. The field part is always $1/108$ on this neutral sector. At the same switching event compare the two available matchings on separate copies. Positive work goes into the active contact.
 
 $$
  W_{M\to M'}=\langle H_{M'}-H_M\rangle,\qquad
@@ -35,7 +35,7 @@ for parked boundaries. The opposite signs hold in the aggregate as well as on ea
 
 ## Bounded controller and a phase control
 
-Here is one **supplied** implementation of the signed account. It uses a conserved launch bit, an off/on bit and a store with levels $0,2k$. There is no claim that v5 supplies this battery. The conditional switch acts on the AC exchange eigenspaces $+$ and $-$ with Hamiltonian
+Here is one **supplied** implementation of the signed account. It uses a conserved launch bit, an off/on bit and a store with levels $0,2k$. There is no claim that the law supplies this battery. The conditional switch acts on the AC exchange eigenspaces $+$ and $-$ with Hamiltonian
 $$
  H=2k\big(B+\Pi_-\,O\big).
 $$

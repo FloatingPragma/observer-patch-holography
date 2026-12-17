@@ -1,4 +1,4 @@
-"""Held normal and angular tests from the v5 paired terminal signs."""
+"""Held normal and angular tests from the paired terminal signs."""
 
 import argparse
 import json

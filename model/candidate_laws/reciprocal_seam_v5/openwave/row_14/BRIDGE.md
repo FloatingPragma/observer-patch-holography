@@ -9,7 +9,7 @@ on separate copies measures the overlap needed for that inference.
 [Calculation](bridge.py) · [Receipt](bridge.json) · [Checks](test_bridge.py)
 
 Use the [registered ten](../baryons/GUIDE.md) in the seven-receiver
-World, shot zero of v5 job 20261216-v5-r13952-02. The receipt repeats
+World, shot zero of job 20261216-v5-r13952-02. The receipt repeats
 the manifest digest. These are simulated follow-ups. Use the same
 [exact line inputs](README.md) as the stationary profile trial, with
 cumulative fields in thirds, zero exterior, faces and shortcut held.
@@ -49,7 +49,7 @@ $hb$. The direct local calibration gives the same $h=.499698$.
 
 Supply equal coherent launches $(N+zP)/\sqrt2$ including the links,
 with no distinguishing record. Let $p(z)$ be the frequency of $E_8=3$
-at C. As in the [terminal phase comparison](../../../reciprocal_seam_v4/openwave/row_15/nine_meter.md),
+at C. As in the [terminal phase comparison](CALIBRATION.md),
 measure
 $$
 J=\tfrac12 |p(1)-p(-1)+i[p(i)-p(-i)]|=.00729015 .

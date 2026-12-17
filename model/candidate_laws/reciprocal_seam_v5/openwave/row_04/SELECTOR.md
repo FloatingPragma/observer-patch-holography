@@ -1,6 +1,6 @@
 # Can A recognize a visitor without knowing its colour?
 
-**2b → 2a.** On the [v5 shared records](../world/README.md), local
+**2b → 2a.** On the [shared records](../world/README.md), local
 contact order selects the pair in the [arrival trial](README.md)
 without reading a colour or a later outcome. A load test certifies
 who arrived on **219/8192** of all fresh starts, for any sharp labels
@@ -110,7 +110,7 @@ For example, R₁ = G/4 and R₂ = 7G/8 each pass that bound separately
 but imply p = 1/8 and V = 2G, impossible on this panel. This check is
 on exact probabilities. With sampling error, test compatibility over
 the rate intervals. The sign and period aliases of θ remain. At R₁
-zero there is no inversion. The v5 value p = 1/2 predicts R₂ = 2R₁.
+zero there is no inversion. The value p = 1/2 predicts R₂ = 2R₁.
 Absolute rate errors at most ε < R₁ give an error in p at most
 3ε/[4(R₁−ε)] at that value.
 
@@ -118,7 +118,7 @@ For a computed example, supply A with 2 and mix T equally between
 1 and 2 without reporting the choice. The five
 all-start rates beginning at release are 0, G/4, G/2, G/4, 0. A
 comparison with p = 1/4 and V = G matches visit one but gives 3G/4
-at two. On v5 a copied and unread answer at one instead gives G/4
+at two. On the law a copied and unread answer at one instead gives G/4
 at two. Per-rate errors below G/8 preserve the sign of the latter
 contrast. The [tests](test_selector.py) use all nine positive pairs,
 including the three blind equal-colour controls. These are calculated

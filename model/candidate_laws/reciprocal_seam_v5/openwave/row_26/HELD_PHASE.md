@@ -20,7 +20,7 @@ would repeat the ruler.
 
 ## What a receiver can decide before the probe arrives
 
-Use the [same eight homes](UNTAGGED.md) on v5 Level 202 World fork 204,
+Use the [same eight homes](UNTAGGED.md) on Level 202 World fork 204,
 job `20261216-v5-r13952-02`, shot 0. The manifest and extract digests are
 in the counts. The starts, isolation, settings and repeated trials are
 supplied. The archived opening identifies the homes. The subsequent

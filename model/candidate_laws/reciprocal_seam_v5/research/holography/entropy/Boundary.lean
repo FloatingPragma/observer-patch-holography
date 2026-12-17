@@ -6,7 +6,7 @@ import Mathlib.Tactic.Ring
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Util.AssertNoSorry
 
-/-! Operational v5 capacity and source comparison for a protected sibling seat.
+/-! Operational capacity and source comparison for a protected sibling seat.
 The finite branch and eligibility hypotheses are checked on the worked examples in
 boundary.py. An implication for proper area has a separate calibration premise. -/
 

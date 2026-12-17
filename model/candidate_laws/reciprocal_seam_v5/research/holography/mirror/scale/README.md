@@ -2,13 +2,13 @@
 
 **2a · Yes for the comparison, conditional on calibration.** Four repeated readings at each of two comoving locations suffice in the conformal model below. The observers can infer signed expansion per mark, their relative clock origin and the distance in light periods. All eight detector gains can be unknown. The second location removes a sign ambiguity of a single clock.
 
-**2b · Result on v5.** Observer 0 predicts all **9,900** held occupation and two-mark probabilities from its one terminal history per preparation and a separate calibration bank. The predicted comparisons exclude interpreting the connected load correlations as the point scalar vacuum readings below for every tested preparation. The direct arm experiment confirms the exclusions. **These records do not select a physical expansion rate.** They also rule out the static limit of the same reader.
+**2b · Result on the law.** Observer 0 predicts all **9,900** held occupation and two-mark probabilities from its one terminal history per preparation and a separate calibration bank. The predicted comparisons exclude interpreting the connected load correlations as the point scalar vacuum readings below for every tested preparation. The direct arm experiment confirms the exclusions. **These records do not select a physical expansion rate.** They also rule out the static limit of the same reader.
 
 [Plan](PLAN.md) · [Preparation and detector](readings.py) · [Predictions](forecast.json) · [Seal](seal.json) · [Held counts](held.json) · [Results](result.json) · [Clock comparison](orientation.json) · [Finite identities](Orientation.lean) · [Exact arithmetic](exact.py)
 
 ## The same registered histories
 
-Use [v5 Level 202](../../../../cloud/receipts/level202-r13952/manifest.json), radius 13,952, seed 2026120202, shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the [mirror registration](../sites.json) on the path
+Use [Level 202](../../../../cloud/receipts/level202-r13952/manifest.json), radius 13,952, seed 2026120202, shot 0, manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Use the [mirror registration](../sites.json) on the path
 $1597151115,A_2,C,A_1,1597151117$, with $A_2=1597151113$, $C=1597151118$ and $A_1=1597151119$. Write $L=A_2$ and $R=A_1$ in this test. The [recorded primary preparations](../phase.py) and [central counts](../primary_train.json) are fixed. The archive supplies the contacts. The central counts and the two-time experiment are simulated follow-ups.
 
 On each arm initialize a vacancy triple or a neutral single at the near or spare end, make both primary comparisons, then continue the prescribed isolated arm contacts. Retain the unread records. Release the near and far holders of both arms on the five-site path with empty centre, fixed exterior and zero internal flux. Each holder marks its second contact of each return. The readings at the two arms can equivalently be taken at the end of that return because the remaining disjoint operations commute with the first reading. Use the first twelve returns. We have 24 marked events. A mark identifies the local comparison. Its proper duration needs independent calibration.
@@ -17,7 +17,7 @@ Use fresh copies to measure each occupation $p_i$, and separate copies per pair 
 $$
 K_{ij}=2p_{ij}^{=}-1-(2p_i-1)(2p_j-1).
 $$
-The first two terms $2p_{ij}^{=}-1$ give the symmetric product of the two occupation signs. Indeed, for the earlier sign $Z$, summing its signed projections of the later sign $Y$ gives $(ZY+YZ)/2$. The subtracted means use the single-measurement cohorts. The [independent calculation](test_scale.py) propagates both projected branches using the v5 layer exponentials. These real correlations provide no signal direction.
+The first two terms $2p_{ij}^{=}-1$ give the symmetric product of the two occupation signs. Indeed, for the earlier sign $Z$, summing its signed projections of the later sign $Y$ gives $(ZY+YZ)/2$. The subtracted means use the single-measurement cohorts. The [independent calculation](test_scale.py) propagates both projected branches using the layer exponentials. These real correlations provide no signal direction.
 
 Every new probability is a linear comparison on the same five-input basis per arm used by the [central inverse](../decoder.py). The inverse receives C's constant and 48 terminal counts, the 25 calibration histories and their [new arm measurements](train.json). It receives no held arm data. Its fixed width of 29 outputs is handled by independent blocks of columns. The five-by-five calibration spans the product comparisons. The same inverse therefore predicts each new linear reading. Form $K$ after prediction.
 
@@ -39,7 +39,7 @@ x=e^{-h},\qquad X(t)=(1-e^{-ht})/h,\quad X(t)=t\text{ at }h=0 .
 $$
 The conformal labels in period units are $X_n=X(n)$ and $b+qX_n=X(n+u)$, where $b=X(u)$ and $q=1-hb=e^{-hu}$. Let $\ell$ be separation in light periods at the first L mark. The equal-index squared spacelike interval in these optical units is $s_n=\ell^2-b^2x^{2n}>0$.
 
-The [one-clock projective comparison](../../../../../reciprocal_seam_v4/research/carrier_motion/rail_circle.md) applied on either line gives
+The projective comparison of four marks of one clock, applied on either line, gives
 $$
 C=\sqrt{\frac{D_{02}D_{13}}{D_{01}D_{23}}}
  =2+x+1/x=2+2\cosh h .
@@ -108,7 +108,7 @@ This decides the proposed direct load comparison. The positive reconstruction of
 
 ## Replay from RER
 
-The first two commands reproduce the sealed calibration and held experiment in this directory. The tests replay the arithmetic and the independent v5 sectors.
+The first two commands reproduce the sealed calibration and held experiment in this directory. The tests replay the arithmetic and the independent sectors.
 
 ~~~sh
 p=model.candidate_laws.reciprocal_seam_v5.research.holography.mirror.scale

@@ -12,7 +12,7 @@ under angular homogeneity. The radial cell rule is necessary as well as sufficie
 
 ## The clock comparison
 
-Use v5 job 20261216-v5-r13952-02, Level 202 shot 0. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [six-home reader](../sky/sky.py) checks 782,777,730,731,728,776 plus 1600534000, in D,B,A,C,H,J order. The external H–J field adds a common phase. All later trials are controlled continuations.
+Use job 20261216-v5-r13952-02, Level 202 shot 0. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [six-home reader](../sky/sky.py) checks 782,777,730,731,728,776 plus 1600534000, in D,B,A,C,H,J order. The external H–J field adds a common phase. All later trials are controlled continuations.
 
 Write $p=\Pr(BD)$ and $q=1-p$. At the fair primary, BD records blank, B or D with probabilities $(1/2,1/4,1/4)$. Let $N$ project onto the two occupied alternatives and $X$ exchange them. The [calibrated pulse](../ledger/README.md) is $k(N-X)$. In these diagonal mixtures its mean is $kp$. The occupation cost $kN$ and the pulse agree on this mean. They differ on coherent alternatives. In particular the recorded modular generator up to a constant is $(\ln2)N$. The bare pulse has a zero mode even within the occupied pair, so no temperature makes its Gibbs weights these three probabilities.
 

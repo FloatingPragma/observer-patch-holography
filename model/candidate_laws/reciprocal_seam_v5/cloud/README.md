@@ -1,4 +1,4 @@
-# Replaying Reciprocal Seam v5
+# Replaying the large runs
 
 [Measured counts and manifest hashes](RESULTS.md) · [Run manifests](receipts/campaign.json) · [Simulation data](https://floatingpragma.ai/experiments/lss202-data.html?law=v5) · [Collider](https://ldc.floatingpragma.ai/v5/) · [Law](../SPEC.md)
 
@@ -14,9 +14,9 @@ The scientific release is `20261216-recorded-seam-v5`, campaign `20261216-v5-r13
 
 ## Provenance and controls
 
-The four small inputs were rebuilt from the [registered preparations](../preparations.json). Larger runs reuse the checked wiring of the corresponding v4 preparation. Only the graph, slot and port arrays, and on Level 202 the key map, core mask and geometry certificates enter that reuse. The [inputs](receipts/inputs.json) bind their lengths and digests. The production worker generates fresh rows, visits, electric changes, journal records, groups and counts. Reference hashes of prior *home* journals are controls for unchanged enrollment. They do not determine the new material records.
+The four small inputs were rebuilt from the [registered preparations](../preparations.json). Larger runs read the checked wiring of their sealed preparation. Only the graph, slot and port arrays, and on Level 202 the key map, core mask and geometry certificates enter that reuse. The [inputs](receipts/inputs.json) bind their lengths and digests. The production worker generates fresh rows, visits, electric changes, journal records, groups and counts. Reference hashes of the *home* journals of that preparation check the enrollment. They do not determine the material records.
 
-The first allocation stopped after Level 4 when its prior private wiring was in archival storage. The second used verified copies of the 13 corresponding geometry files from the published preparation. All seven published runs were recomputed in the second allocation. No partial runs were spliced together. The [manifest validator](archive.py) checks a strict list of scientific paths, group sizes, receiver identities, measurement scopes and the cut boundary. [Publication](publish.py) verifies S3 checksums, including multipart copies, before promoting the campaign marker. The file SHA-256 and multipart S3 checksum are different fields.
+All seven published runs were computed in one allocation from verified copies of the 13 geometry files of the published preparation. No partial runs were spliced together. The [manifest validator](archive.py) checks a strict list of scientific paths, group sizes, receiver identities, measurement scopes and the cut boundary. [Publication](publish.py) verifies S3 checksums, including multipart copies, before promoting the campaign marker. The file SHA-256 and multipart S3 checksum are different fields.
 
 ## Local checks
 

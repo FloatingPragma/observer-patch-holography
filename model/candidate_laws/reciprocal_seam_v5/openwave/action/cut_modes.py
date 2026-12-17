@@ -1,4 +1,4 @@
-"""Recover a full three-link quadratic form from local placement questions on v5."""
+"""Recover a full three-link quadratic form from local placement questions on the law."""
 
 import json
 from itertools import pairwise, permutations, product

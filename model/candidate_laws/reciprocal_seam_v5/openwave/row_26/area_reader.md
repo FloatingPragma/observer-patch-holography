@@ -2,7 +2,7 @@
 
 **2a → 2b.** The [enclosing experiment](ENCLOSING_PLAN.md) and the
 [fixed-volume survey](../../research/holography/common/settled/scopes/HELD.md)
-use v5 Holographic World fork 204, Level 202 job
+use Holographic World fork 204, Level 202 job
 `20261216-v5-r13952-02`, shot 0. The latter estimates incidence and an
 angular area from independent recordings on its own preparations.
 It varies one common scale. Even an arbitrary differentiable scalar

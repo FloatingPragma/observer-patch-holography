@@ -14,7 +14,7 @@ signal. These counts do not show a bent ray.
 
 ## Reuse the signs and keep the reference uncertainty
 
-Use the [registered v5 fork](../../research/holography/common/settled/sky/sky.py)
+Use the [registered fork](../../research/holography/common/settled/sky/sky.py)
 on Level 202 job `20261216-v5-r13952-02` shot 0, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The A,C launch pair (1600534730, 1600534731) sends to D,B

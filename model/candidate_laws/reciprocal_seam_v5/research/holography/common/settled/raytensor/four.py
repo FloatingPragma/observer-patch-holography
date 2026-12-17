@@ -1,4 +1,4 @@
-"""Four through-centre profiles from v5 activation counts and seven omitted cuts."""
+"""Four through-centre profiles from activation counts and seven omitted cuts."""
 
 import argparse
 import hashlib

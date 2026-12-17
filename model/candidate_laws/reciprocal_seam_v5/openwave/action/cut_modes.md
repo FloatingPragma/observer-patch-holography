@@ -15,7 +15,7 @@ preserves every release on the reference exterior gives **.478687**.
 ## Four homes and three cut readings
 
 **2b · Scope.** Use the [seven-receiver World registration](../world/README.md)
-of v5 job `20261216-v5-r13952-02`, shot 0, manifest SHA-256
+of job `20261216-v5-r13952-02`, shot 0, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Along the line add 1597150000 to **1115, 1113, 1118, 1106**. Number these
 seats 0 to 3. Seat 2 is observer 0. The independent

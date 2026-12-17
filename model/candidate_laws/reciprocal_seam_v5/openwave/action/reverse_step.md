@@ -6,7 +6,7 @@ its electric price difference, including during a wait. The third
 prediction uses the [four-home endpoint probabilities](feedback.json)
 only, with no value for $χ$ and no fit to the fork.
 
-**2b · Matched events.** Both follow-ups use v5 Level 202 job
+**2b · Matched events.** Both follow-ups use Level 202 job
 `20261216-v5-r13952-02`, shot zero, manifest
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The [first guide](feedback.md) counts end visits at 1597151118 and

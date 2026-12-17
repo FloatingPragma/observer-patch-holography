@@ -1,6 +1,6 @@
 # Independent opening-load and cut check
 
-**2a · What can be read.** [The v5 worker bundle](../../../../../cloud/pack.py) pins the primary, [central reader](../../../../../../reciprocal_seam/level202_observer.cpp), [seven-receiver reader](../../../../../../reciprocal_seam_v4/openwave/slice202/peers.cpp), [packing rule](../../../../../../reciprocal_seam_v4/openwave/slice202/peers.py) and [small-sphere writer](../../../../../cloud/journal_all.cpp). The five source digests matched [the production inventory](../../../../../cloud/receipts/inputs.json).
+**2a · What can be read.** [The worker bundle](../../../../../cloud/pack.py) pins the primary, [central reader](../../../../../cloud/level202_observer.cpp), [seven-receiver reader](../../../../../cloud/peers.cpp), [packing rule](../../../../../cloud/peers.py) and [small-sphere writer](../../../../../cloud/journal_all.cpp). The five source digests matched [the production inventory](../../../../../cloud/receipts/inputs.json).
 
 The Collider source `science/reciprocal_seam_v5/primary.cpp` initializes visit byte 0 before the first comparison at every owner, including isolated and halo homes. Projection by $(0,1,1,1,1,1,2)$ gives precisely the initial load. At an attended home this is also the first public incoming load. At an isolate the preparation seal supplies that load. The journal uses only this coarse reading. A later label can have a different load.
 

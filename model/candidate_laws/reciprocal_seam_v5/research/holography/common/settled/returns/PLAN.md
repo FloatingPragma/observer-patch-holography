@@ -1,6 +1,6 @@
 # A local receiver for the ball weight
 
-Use the 111-home neighbourhood of the v5 Level 202 source on neutral roster 204. Keep the maximal common straight line found by extending C,A,B,D outward with equal unit increments in all seven journals within the sampled neighbourhood. The integration selects this example for the availability of all four comparisons, without using a containment-probe outcome to choose its radii.
+Use the 111-home neighbourhood of the Level 202 source on neutral roster 204. Keep the maximal common straight line found by extending C,A,B,D outward with equal unit increments in all seven journals within the sampled neighbourhood. The integration selects this example for the availability of all four comparisons, without using a containment-probe outcome to choose its radii.
 
 **2a.** Count, at a particular contact, the number of monitored survey visits returning the neutral stock to the right end before reaching either end contact. Include the first opportunity. Use independent sharp copies for a local stock question at each such receipt. Compare the expectation with the second difference equation and with the full registered gate. Test using the whole frozen source only once per run as a control.
 

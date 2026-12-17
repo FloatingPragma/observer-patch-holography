@@ -187,7 +187,7 @@ def sharp_pass(board, shot=0):
 
 
 def journal_inputs(graph, back, rows):
-    """Validate the v5 input flags before adapting the sharp home fields to the journal."""
+    """Validate the input flags before adapting the sharp home fields to the journal."""
     tags = rows[:, 4:7] >> 4
     pair = rows[:, 4:7].astype(int)
     gaps = np.abs((pair & 3) - ((pair >> 2) & 3))

@@ -4,7 +4,7 @@
 −3 thirds after the first continuing visit to 1597163456. On two nested
 paths the same strict preparation gives a **.019686845 increase**.
 Copy the birth link and forget the answer before release and the increase
-vanishes. These are conditional v5 predictions on fresh copies.
+vanishes. These are conditional predictions on fresh copies.
 
 | Release | Strict minus | Link copied | Plus control |
 |---|---:|---:|---:|

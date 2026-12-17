@@ -1,6 +1,6 @@
 # A signed hand and six angular scalar channels
 
-**2a · Observer measurements and effective fields.** The booked v5 hand supplies a signed line. Using it directly as the only positive-frequency Gaussian surface contraction fails a necessary scalar test. Its second and fourth Wick readings have disjoint spectra. A synchronized pair of copies supplies the missing frequency in a constructed comparison algebra. On six even angular modes a specified normalization yields the relative normal wave numbers squared $1$ and $4/5$. The native observations leave a flat alternative. They have not selected either scalar comparison.
+**2a · Observer measurements and effective fields.** The booked hand supplies a signed line. Using it directly as the only positive-frequency Gaussian surface contraction fails a necessary scalar test. Its second and fourth Wick readings have disjoint spectra. A synchronized pair of copies supplies the missing frequency in a constructed comparison algebra. On six even angular modes a specified normalization yields the relative normal wave numbers squared $1$ and $4/5$. The native observations leave a flat alternative. They have not selected either scalar comparison.
 
 [Receipt](result.json) · [Replay](identify.py) · [Tests](test_identification.py) · [Grant counts](../../band/counts.json) · [Instrument](../../../../detector.py) · [Scalar theorem](../../../../../../../paper/tex_fragments/RECIPROCAL_SEAM_SURFACE_SKY.tex)
 

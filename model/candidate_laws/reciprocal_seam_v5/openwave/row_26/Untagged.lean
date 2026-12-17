@@ -2,7 +2,7 @@ import Mathlib.Data.Real.Basic
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 
-/-! Classical randomized readout after v5 World route inversion.
+/-! Classical randomized readout after World route inversion.
     The preceding sharp probabilities are checked by integer arithmetic. -/
 namespace V5World.Untagged
 

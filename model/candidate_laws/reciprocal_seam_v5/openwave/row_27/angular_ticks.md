@@ -16,7 +16,7 @@ times at two areal stations.
 
 ## What to record
 
-Use fork 204 of v5 Level 202, job `20261216-v5-r13952-02`, shot 0.
+Use fork 204 of Level 202, job `20261216-v5-r13952-02`, shot 0.
 The [receipt](angular_ticks.json) pins the manifest and 111-home
 extract. Add 1600534000 to DBACXZUTHY = 782,777,730,731,728,776,729,550,556,559.
 Use the [station preparation](../../research/holography/common/settled/stationprobe/README.md)

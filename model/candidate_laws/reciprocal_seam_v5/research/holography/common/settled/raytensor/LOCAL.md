@@ -6,7 +6,7 @@
 
 ## 2a · A positive receiver with a hidden input setting
 
-Use [the same Level 202 v5 registration](README.md#2a--who-compares-what), job `20261216-v5-r13952-02`, shot 0, fork 204. Manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. These trials are simulated follow-ups. The source is **fixed at rest**. The eleven words here select the receiver's comparison. This differs from the [earlier experiment](README.md) in which they transform the source.
+Use [the same Level 202 registration](README.md#2a--who-compares-what), job `20261216-v5-r13952-02`, shot 0, fork 204. Manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. These trials are simulated follow-ups. The source is **fixed at rest**. The eleven words here select the receiver's comparison. This differs from the [earlier experiment](README.md) in which they transform the source.
 
 Choose the hidden pilot $v$ with the registered stationary weights. Produce its D/B or blank signal by the paired intervention. Prepare two **additional** matching pilot copies, independent of the signal conditional on $v$. The receiver can apply the following operations without knowing the address.
 

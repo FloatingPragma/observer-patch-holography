@@ -1,4 +1,4 @@
-# Charge, clocks and particle identification on Reciprocal Seam v5
+# Charge, clocks and particle identification on the reciprocal seam law
 
 These are local assessments against the [published tests](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#simplest-test-per-criterion).
 The [separate persistence review](../row_04/REVIEW.md) covers 04.

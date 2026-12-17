@@ -2,7 +2,7 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
-The shortest proof is the [eligibility identity](loggate/README.md), followed by the [monitored volume theorem](contraction/README.md). The [geometric test](loggate/rim/README.md) identifies the extra reading needed on a matched ball. These are distinct results. All refer to Reciprocal Seam v5, job `20261216-v5-r13952-02`, Level 202 manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a` unless another panel is specified. Home suffixes add 1597150000. Observer 0 is 1118.
+The shortest proof is the [eligibility identity](loggate/README.md), followed by the [monitored volume theorem](contraction/README.md). The [geometric test](loggate/rim/README.md) identifies the extra reading needed on a matched ball. These are distinct results. All refer to the reciprocal seam law, job `20261216-v5-r13952-02`, Level 202 manifest SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a` unless another panel is specified. Home suffixes add 1597150000. Observer 0 is 1118.
 
 ## Gravity first
 

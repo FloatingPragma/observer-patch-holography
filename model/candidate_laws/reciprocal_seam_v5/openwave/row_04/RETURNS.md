@@ -11,7 +11,7 @@ at the original address are two different claims.
 
 ## Experiment
 
-Use the [registered v5 offers](../../cloud/receipts/level202-r13952/catalogue/central.json)
+Use the [registered offers](../../cloud/receipts/level202-r13952/catalogue/central.json)
 and the [manifest and clock convention](README.md#replay) of observer 0.
 Take every simple path between ordered distinct addresses on its connected
 central panel. Each isolated path is a separate simulated preparation.

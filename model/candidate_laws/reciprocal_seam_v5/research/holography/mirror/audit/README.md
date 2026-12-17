@@ -1,6 +1,6 @@
 # What the central detector determines
 
-**2a · Exact observer comparison.** On the [registered five stations](../sites.json) use $F_-,A_2,C,A_1,F_+$ in order. Start with $C$ vacant. The other stations are vacant or carry neutral label 4, all four links are zero, and the exterior is fixed. Use the [v5 release](../../../../SPEC.md#release-and-detection) with no intermediate marks. A return is the four consecutive contacts from left to right. The observer at $C$ counts two continuing contacts per return. Read its terminal occupancy on a fresh copy at each stop. The comparison is between the resulting probabilities for a common preparation. No trajectory on a single trial is inferred.
+**2a · Exact observer comparison.** On the [registered five stations](../sites.json) use $F_-,A_2,C,A_1,F_+$ in order. Start with $C$ vacant. The other stations are vacant or carry neutral label 4, all four links are zero, and the exterior is fixed. Use the [release](../../../../SPEC.md#release-and-detection) with no intermediate marks. A return is the four consecutive contacts from left to right. The observer at $C$ counts two continuing contacts per return. Read its terminal occupancy on a fresh copy at each stop. The comparison is between the resulting probabilities for a common preparation. No trajectory on a single trial is inferred.
 
 [Exact replay](exact.py) · [Integer ranks](ranks.json) · [Registered-law check](test_exact.py)
 

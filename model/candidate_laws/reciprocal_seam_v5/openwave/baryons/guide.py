@@ -1,4 +1,4 @@
-"""Check the ten archived addresses against v5 receiver and contact records."""
+"""Check the ten archived addresses against receiver and contact records."""
 
 import json
 from bisect import bisect_left

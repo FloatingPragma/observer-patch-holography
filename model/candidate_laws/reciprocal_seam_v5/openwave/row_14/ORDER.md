@@ -13,7 +13,7 @@ Use the same 252-layout lottery and first random delay as in
 [the centre experiment](RECOIL.md), at a whole-sweep boundary.
 The [World records](../baryons/GUIDE.md) locate the centre.
 Local contacts and waits count the four layers. Copies, isolation
-and the interventions are supplied on those v5 homes. Have the centre
+and the interventions are supplied on those homes. Have the centre
 flip the phase of positive charge, or skip the flip. Copying only
 the positive bit and keeping both answers implements the equal
 mixture of these trials. On separately stopped copies the second

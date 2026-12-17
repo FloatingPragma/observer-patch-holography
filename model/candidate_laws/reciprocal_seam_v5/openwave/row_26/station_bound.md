@@ -1,6 +1,6 @@
 # Two spatial drops test an area contrast without filling in the cells
 
-**2a · Records.** On [v5 World fork 204](ENCLOSING.md), compare the same
+**2a · Records.** On [World fork 204](ENCLOSING.md), compare the same
 balanced centre and plus preparations on fresh copies, active changes
 $(t,-t)$ or $(t,t)$ at $t=\pm1/16$. The AC relay counts visits before
 the stop at 20 and uses a clock gate and angular admission including blanks.

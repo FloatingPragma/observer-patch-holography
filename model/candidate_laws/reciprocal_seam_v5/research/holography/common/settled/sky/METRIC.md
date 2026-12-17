@@ -4,7 +4,7 @@
 
 ## 2a · Which records cross the cut?
 
-Use [Reciprocal Seam v5](../../../../../SPEC.md#release-and-detection) in [Holographic World](../../../../../openwave/world/README.md). Level 202 job `20261216-v5-r13952-02`, seed 2026120202, shot 0, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [111-home extract](../returns/sites.json) has SHA-256 `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. The sites, their links, fields and one outcome are archived. Every trial below is a new simulated continuation or a calculation for such trials.
+Use [the reciprocal seam law](../../../../../SPEC.md#release-and-detection) in [Holographic World](../../../../../openwave/world/README.md). Level 202 job `20261216-v5-r13952-02`, seed 2026120202, shot 0, [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. The [111-home extract](../returns/sites.json) has SHA-256 `1cd50eb7958cbed07ce2a23c147255b22dd42020e21bd3d6f2a5b288e03c1110`. The sites, their links, fields and one outcome are archived. Every trial below is a new simulated continuation or a calculation for such trials.
 
 Match [fork 204](../../../../../openwave/world/FORK.md). Add 1600534000 to each home in the table.
 

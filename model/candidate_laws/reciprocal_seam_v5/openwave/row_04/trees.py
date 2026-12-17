@@ -1,4 +1,4 @@
-"""All induced trees of the central v5 panel. Exact one-colour contrasts."""
+"""All induced trees of the central panel. Exact one-colour contrasts."""
 
 import json
 from collections import Counter

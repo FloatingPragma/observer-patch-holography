@@ -6,7 +6,7 @@
 
 [Start with zero mean charge at every holder](UNIFORM.md) · [Delayed end test](../baryons/END_WATCH.md)
 
-**OW-14 · 2a with a separate 2b ruler.** On one fully occupied v5
+**OW-14 · 2a with a separate 2b ruler.** On one fully occupied 
 release, the central holder 1557804352 reads mean charge **+0.008564 e**
 on a neutral nine, with negative first and second shells. Copying just
 the sign of its right electric link into an unread register changes the
@@ -16,21 +16,21 @@ probabilities through the second reading. The positive comparison stays
 positive on all three arms.
 
 [Inputs and computation](profile.py) · [Terminal bins](profile.json) ·
-[Checks](test_profile.py) · [v5 law](../../SPEC.md#release-and-detection) ·
+[Checks](test_profile.py) · [law](../../SPEC.md#release-and-detection) ·
 [Path and ruler](../baryons/GUIDE.md)
 
 [Independent review](REVIEW.md) · [Seven separate radial reconstructions](../world/README.md)
 
-## What transfers through the recorded primary?
+## What the recorded pass supplies
 
-The [ten v5 records](../baryons/guide.json) have the same addresses and
-contact priorities as the [earlier preparation](../../../reciprocal_seam_v4/openwave/row_15/nine_meter.md).
+The [ten records](../baryons/guide.json) have the same addresses and
+contact priorities as the [calibrated preparation](CALIBRATION.md).
 They come from Level 202, job `20261216-v5-r13952-02`, seed 2026120202,
 shot 0, [manifest](../../cloud/receipts/level202-r13952/manifest.json)
 SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The material and field preparations below are fresh simulations.
 
-**A vacancy costs coherence.** The [mobile proposal](../../../reciprocal_seam_v4/openwave/row_14/mobile_charge.md)
+**A vacancy costs coherence.** A mobile preparation
 uses a symmetric sum over which of m neutral slots carries the vacancy,
 m = 2 on N and 3 on P. On this connected path the first visit touching
 each site reads its initial load. The record including every private
@@ -64,14 +64,14 @@ registers coherent. At release hold the tenth stock, 4 on N and 5 on P.
 The remaining nine have total 0 and +1 e respectively by construction.
 Their eight exchanges fire in four layers, by left index
 (6,2), (7,1,5), (4,0), (3). Keep the price of the parked link as in
-the earlier comparison. It adds only a common phase within each arm.
+the calibration. It adds only a common phase within each arm.
 
 Use the supplied least stationary duration line of the six-colour
-singlet on each arm. The [phase inputs](../../../reciprocal_seam_v4/openwave/row_15/nine_meter.json)
+singlet on each arm. The [phase inputs](nine_meter.json)
 specify these two preparations. The code reconstructs them by inverse
 iteration on the matched product, then uses a separate exponential
 of each full matching generator. It checks the profiles against the
-prior calculation. The calendar, preparation and isolation are supplied.
+stored calculation. The calendar, preparation and isolation are supplied.
 All observers count continuing comparisons including waits. Each
 terminal stop uses fresh copies with no selection on the final answer.
 
@@ -129,7 +129,7 @@ commutes with all other contacts. Assign its three idle phases to its
 own visit. Diagonal conjugation by exp(i Σᵢ(3/2−tᵢ)Dᵢ), with tᵢ the
 zero-based layer, puts equal idle durations on both sides of each
 visit. This leaves diagonal readings unchanged and makes each visit
-matrix symmetric. See the [path factorization](../../../reciprocal_seam_v4/openwave/transfer/calendar.md).
+matrix symmetric.
 
 Cycle the first available visits 6,2,7,5,4,6,1,3,7,5 to the back in
 that order, commuting each forward only through disjoint visits. This
@@ -145,7 +145,7 @@ simplicity argument.
 
 ## Scope and precision
 
-The [earlier numerical separation](../../../reciprocal_seam_v4/openwave/row_15/nine_meter.md#numerical-scope)
+The [numerical separation](CALIBRATION.md)
 is the assumption identifying the simple lines and bounding the
 selection error. The new one-period residuals are below 10⁻¹¹. The
 all-count statement concerns the exact lines. A preparation within trace

@@ -21,7 +21,7 @@ shows why the response of a probe to the preparation matters.
 
 ## What the receivers do
 
-Use v5 World fork 204, Level 202 job `20261216-v5-r13952-02`, shot 0.
+Use World fork 204, Level 202 job `20261216-v5-r13952-02`, shot 0.
 A and C are 1600534730 and 1600534731. The
 [station experiment](STATION_RATIO.md) fixes the eight-home preparation,
 both 54-visit programs and the two exposures. Compare the equal mixture

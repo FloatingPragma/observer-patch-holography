@@ -6,7 +6,7 @@
 
 ## Domain and units
 
-Use the Level 202 v5 receiver keys, horizons and manifest in the receipt. In a proposed representation let station $X$ have fixed Euclidean position and independent increasing labels $X(t)$ on its own consultation chain. Write $XY$ for the Euclidean range, in units with light speed one. Require the exact order in both directions. A threshold $k$ gives $Y(n+k)-X(n)\ge XY$ and $Y(n+k-1)-X(n)<XY$ where the events exist. These are order implications on fixed worldlines. They do not assume that a recorded count is a physical duration.
+Use the Level 202 receiver keys, horizons and manifest in the receipt. In a proposed representation let station $X$ have fixed Euclidean position and independent increasing labels $X(t)$ on its own consultation chain. Write $XY$ for the Euclidean range, in units with light speed one. Require the exact order in both directions. A threshold $k$ gives $Y(n+k)-X(n)\ge XY$ and $Y(n+k-1)-X(n)<XY$ where the events exist. These are order implications on fixed worldlines. They do not assume that a recorded count is a physical duration.
 
 Write $M=B^-$, $P=B^+$, $K=3728$, $L=3726$. The archived $CP$ threshold is $K+1$, each $A_iM$ threshold is $L$, and every local spoke has threshold one. Use units with $CP=K$. This range is positive by strict increase and the two missed comparisons at offset $K$. Let $a_i=CA_i$, $r=BM$, $s=BP$, $D=MP$ and $d_i=K-A_iM$.
 

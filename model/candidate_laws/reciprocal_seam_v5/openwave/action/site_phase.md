@@ -18,14 +18,14 @@ manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Send from B (1113) to A (1115), opposite the earlier orientation.
 Their mouths 8 and 10 and registered triples give chart 30.
-Use fresh copies with the [v5 signed arrival detector](../../SPEC.md#release-and-detection)
+Use fresh copies with the [signed arrival detector](../../SPEC.md#release-and-detection)
 at the end of the primary ($n=0$) or after one more isolated free
 comparison ($n=1$), without a placement read in between.
 The $n=1$ composition and its calibration are supplied follow-ups.
 There is no sibling appointment for a moved stock.
 
 * Give B one single coherently paired with the [compensating stocks and
-  links](../../../reciprocal_seam_v4/CELL.md#source-and-reference).
+  links](../../SPEC.md#release-and-detection).
   All five labels have equal weight. Park the four complementary
   singles in ascending order on 790,796,785,787 branching from B,
   with cumulative outward fields starting at the initial charge $q$.
@@ -54,7 +54,7 @@ up to the common phase of that label. Thus $z_q^*z_q=1/2$ even when
 the electric prices differ. With these diagonal entries known,
 the six plus rates are affine in the real and imaginary parts of
 $C_{qr}=z_q^*z_r$ for pairs $(1,0),(1,-3),(0,-3)$.
-The [response formula](../../../reciprocal_seam_v4/delivery.py)
+The [response formula](../../base/delivery.py)
 evaluated on basis vectors, sums and sums with $i$ fixes this matrix
 by polarization. Its least singular value exceeds .018. An unread
 charge copy kills all three coherences while preserving all arrivals.
@@ -97,7 +97,7 @@ $$
 $$
 At $β=.01$ the first rate at zero bias becomes .27087 with the same
 compensator. At bias −1 the three predicted residual angles are
-$.01g(2,8,6)$, and bias −2 must double each. The simulated v5
+$.01g(2,8,6)$, and bias −2 must double each. The simulated 
 residuals are all below $10^{-12}$ in absolute value.
 
 With $10^{-7}$ absolute error on every probability, including systematics,

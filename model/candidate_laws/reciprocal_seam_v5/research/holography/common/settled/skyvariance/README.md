@@ -2,7 +2,7 @@
 
 **2a · Observable.** R (1600534550) scores each complete public
 transcript by its reference surprise $K=-\log_2 P_0$ in bits. The comparison
-uses simulated follow-ups on [v5 fork 204](../sky/METRIC.md), Level 202
+uses simulated follow-ups on [fork 204](../sky/METRIC.md), Level 202
 job 20261216-v5-r13952-02, shot 0, seed 2026120202,
 [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json)
 SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a.

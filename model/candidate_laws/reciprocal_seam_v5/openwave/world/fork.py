@@ -1,4 +1,4 @@
-"""Read a neutral source and its charged partner on a five-home v5 fork."""
+"""Read a neutral source and its charged partner on a five-home fork."""
 
 import json
 import sys

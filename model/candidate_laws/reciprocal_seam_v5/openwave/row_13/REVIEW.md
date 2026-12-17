@@ -1,4 +1,4 @@
-# OW-13 · Independent assessment of the v5 ten-home release
+# OW-13 · Independent assessment of the ten-home release
 
 **Local Partial · Expected ⚠️ · HOLD.** The
 [OpenWave criterion](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L115)
@@ -18,7 +18,7 @@ positions that share opening counts. The chosen contacts, matched
 stops, coherent input, parked exterior and detector calibration are
 supplied. Shot zero did not prepare this release.
 
-I checked the [v5 primary and signed embedding](embedding.py), including
+I checked the [primary and signed embedding](embedding.py), including
 the public tape and the electric register, against the generators used
 for the spectral comparison. I reran the full 6,300-line calculation,
 then propagated the four low columns separately with sparse exponentials

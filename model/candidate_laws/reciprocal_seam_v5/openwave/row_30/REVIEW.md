@@ -1,4 +1,4 @@
-# OW-30 · Independent review of the v5 receiver
+# OW-30 · Independent review of the receiver
 
 **17 December 2026 · Local Partial · Forecast ⚠️ · HOLD.** The
 [OpenWave dynamic test](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#simplest-test-per-criterion)
@@ -6,8 +6,7 @@ asks for “emergent ω² = k² + m² for matter waves”. The released charge
 produces a measured gap and a dispersive band on this prepared guide.
 The [M10 entry](https://github.com/openwave-labs/openwave/blob/main/MODELS.md#oph-m10)
 concerns a separate installed kinetic law. Here the contact rule supplies
-no function of pitch. The finite, approximate band is a real improvement
-in readout over the [v4 package](../../../../../openwave/30/v4/PR.md).
+no function of pitch. The finite, approximate band is a reading of this process on local detectors.
 No official mark, submission or change of pin follows from this review.
 
 ## Independent reproduction
@@ -72,7 +71,7 @@ the shot count available in the archive.
   0.1595645654 to 0.1292303658. The early phase alone cannot stand in
   for the later matter propagation. This is a changed schedule control.
 * The archive supplies names, first receipts and contact order. The
-  [v5 follow-up](../../SPEC.md#release-and-detection) supplies isolation,
+  [follow-up](../../SPEC.md#release-and-detection) supplies isolation,
   boundary fluxes, coherent matter and link preparation, alignment of
   continuing records and the calibrated detector. Equal public load
   reports permit interference. Copying the absolute launch fields could

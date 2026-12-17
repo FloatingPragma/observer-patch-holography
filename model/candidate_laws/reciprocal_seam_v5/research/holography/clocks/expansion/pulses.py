@@ -1,4 +1,4 @@
-"""A discarded local load reading as a message. Exact dyadic release on two v5 paths."""
+"""A discarded local load reading as a message. Exact dyadic release on two paths."""
 
 import argparse
 import functools

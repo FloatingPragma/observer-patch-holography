@@ -4,7 +4,7 @@
 
 **2b · Scope.** The radius is the length of the three measured sign means. Both active labels agree, even if the receiver loses the D/B distinction. The displaced radius $1/\sqrt2$ lies inside the test cut $R=3/4$ in this calibration. This experiment does not determine proper distance or show that the controller moves between physical regions.
 
-Use the [World opening and registered edges](README.md#which-records-are-compared) on the v5 Level 202 fork 204, job `20261216-v5-r13952-02`, shot 0. The [receipt](radii.json) includes the manifest and extract SHA-256 digests. All counts are simulated follow-ups. [Code](radii.py) · [Independent dyadic check](test_radii.py).
+Use the [World opening and registered edges](README.md#which-records-are-compared) on the Level 202 fork 204, job `20261216-v5-r13952-02`, shot 0. The [receipt](radii.json) includes the manifest and extract SHA-256 digests. All counts are simulated follow-ups. [Code](radii.py) · [Independent dyadic check](test_radii.py).
 
 ## Three native words
 

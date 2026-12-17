@@ -8,7 +8,7 @@ calculated target, held out of the inverse.
 [Reader](reverse.py) · [Intervals](reverse.json) · [Checks](test_reverse.py)
 
 **2b · Match the electric setting.** Use the [seven receivers](../world/README.md)
-of v5 Level 202 job `20261216-v5-r13952-02`, shot 0, manifest SHA-256
+of Level 202 job `20261216-v5-r13952-02`, shot 0, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The opening supplies the names and contacts. The two releases are
 fresh, on different isolated paths with matched local visits.

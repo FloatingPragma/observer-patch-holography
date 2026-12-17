@@ -2,7 +2,7 @@
 
 **2a · Effective field.** A team with the two calibrated surface channels below can approximate a time-smoothed measurement at signed normal displacement $Z$ using the centre and six planar neighbours. The angular calculation needs just the twelve vectors of the [booked slow band](../../band/README.md). They serve as integration nodes. No identification of a colour port with a light ray is required.
 
-**What v5 supplies.** The [primary comparisons](../README.md) admit an inverse for the sharp electric transfers on Levels 1–4. The [booked detector](../../band/README.md) resolves three signed components on Level 10. Its exact calibration gives the icosahedral Gram matrix. Neither record measures the two ordered Wick channels or their clock calibration. A third interior coefficient in the fitted wave does not identify $Z$.
+**What the law supplies.** The [primary comparisons](../README.md) admit an inverse for the sharp electric transfers on Levels 1–4. The [booked detector](../../band/README.md) resolves three signed components on Level 10. Its exact calibration gives the icosahedral Gram matrix. Neither record measures the two ordered Wick channels or their clock calibration. A third interior coefficient in the fitted wave does not identify $Z$.
 
 **Additional hypotheses.** Use the regular planar face limit, its free Gaussian preparation, growing regional reference, and matched writes at unit signal speed in [prop:patch-scalar and thm:normal-translation](../../../../../../../paper/tex_fragments/RECIPROCAL_SEAM_SURFACE_SKY.tex). Compare $A=\sqrt2:\!\phi^2\!:$ and $B=(4\pi/\sqrt3):\!\phi^4\!:$ with the prescribed subtractions. Their ordered two-point functions suffice for the norm estimate. The joint Gaussian conclusion uses independent receding patches followed by normalized averaging, or the separate long filter on completed readings of [prop:history-filter](../../../../../../../paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex). In that sector [prop:seam-fold and prop:seam-diamond](../../../../../../../paper/tex_fragments/MATERIAL_CARRIER_MOTION.tex) identify $A=\Phi|_0,\ B=\partial_z\Phi|_0$ and match the scalar algebras on diamonds. The AdS interpretation folds both signs of $Z$ into two boundary conditions. The Maxwell sky theorem requires its own transverse currents and calibrated delays.
 
@@ -42,7 +42,7 @@ Then $Q/E\ge1-2/\sqrt5>0$. Substitution gives total momentum $En$ and energy $E$
 
 ## Reproduce the angular check
 
-At $E=1,\ Z=a=1/2$ and unit temporal amplitude, the bound is below .01851. Numerical angular RMS errors are .003407 with both channels, .281543 omitting $B$ and .563069 reversing its sign. Run from RER with the calibrated detector table. This checks the limiting formula, without a new v5 measurement.
+At $E=1,\ Z=a=1/2$ and unit temporal amplitude, the bound is below .01851. Numerical angular RMS errors are .003407 with both channels, .281543 omitting $B$ and .563069 reversing its sign. Run from RER with the calibrated detector table. This checks the limiting formula, without a new measurement.
 
 ~~~python
 import numpy as np

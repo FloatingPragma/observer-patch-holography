@@ -6,7 +6,7 @@
 
 ## Registration and comparison
 
-Use Level 202 v5 job 20261216-v5-r13952-02, seed 2026120202, shot 0. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256
+Use Level 202 job 20261216-v5-r13952-02, seed 2026120202, shot 0. The [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) has SHA-256
 ~~~text
 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a
 ~~~

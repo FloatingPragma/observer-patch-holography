@@ -1,6 +1,6 @@
 # An angular source that ten surveys can compare
 
-**Registration before response counts.** Use the [v5 World fork](../scopes/README.md#registration), the six-home filter and a separate eight-home pilot on matched repetitions. The archive sets the address and the fields. This is a simulated follow-up on controlled copies. No simulator step sets elapsed time.
+**Registration before response counts.** Use the [World fork](../scopes/README.md#registration), the six-home filter and a separate eight-home pilot on matched repetitions. The archive sets the address and the fields. This is a simulated follow-up on controlled copies. No simulator step sets elapsed time.
 
 **2a.** Prepare the sharp Y-plus input followed by the [two loops](../sky/sky.py). Use every successful preparation and retain all later filter misses. Keep a fair mixture of Y-plus and Y-minus through the same loops as a control. For each [gentle filter](../skyboost/filters.py) obtain two independent terminal signs, each multiplied by a fresh matched pilot sign along a uniformly chosen axis. Axis choices are independent. A miss scores zero. Multiply the two comparisons. Use an independent randomly located copy minus the local product to change a fair active fraction. Keep D and B equiprobable on activation. The marked interval uses [the two complementary exposures](../scatter/ECHO.md). Count unsigned double admissions separately. Randomly pairing different rays and dropping all filter misses are discriminating controls. Keep the filter gains from the word verification.
 

@@ -2,7 +2,7 @@
 
 [Four-dimensional solution](COMPLETION.md) · [Integrals](radial.py) · [Tests](test_radial.py) · [Local sign test](RANGE.md)
 
-**2b · One spatial cut.** Use the [same v5 fork and registered angular signal](SCREEN.md#2a--one-event-for-every-shared-reading). The calculations are conditional predictions. In a fixed endpoint registration, the mean change of distance to a shell distinguishes the source identifications even when the measured angular field is identical. One spatial normal constraint does not determine the individual metric components. This page exhibits a second solution on a single slice, with no mixed radial and angular term.
+**2b · One spatial cut.** Use the [same fork and registered angular signal](SCREEN.md#2a--one-event-for-every-shared-reading). The calculations are conditional predictions. In a fixed endpoint registration, the mean change of distance to a shell distinguishes the source identifications even when the measured angular field is identical. One spatial normal constraint does not determine the individual metric components. This page exhibits a second solution on a single slice, with no mixed radial and angular term.
 
 ## First variation of a small ball
 

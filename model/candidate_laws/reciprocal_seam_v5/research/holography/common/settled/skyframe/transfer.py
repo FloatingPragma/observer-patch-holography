@@ -1,4 +1,4 @@
-"""Time and phase controls on the actual v5 six-home transfer."""
+"""Time and phase controls on the actual six-home transfer."""
 
 import json
 from math import asin, atanh, cos, log, pi, sin, sqrt

@@ -1,4 +1,4 @@
-"""Compare measured v5 consultation thresholds with a fitted family of scalar diamonds."""
+"""Compare measured consultation thresholds with a fitted family of scalar diamonds."""
 
 import argparse
 import json

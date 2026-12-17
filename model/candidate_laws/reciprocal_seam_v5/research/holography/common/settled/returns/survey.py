@@ -73,7 +73,7 @@ def path_edges(stamps):
 
 
 def kernel(stamps):
-    """Integrate out the idle contacts using exact v5 one-link probabilities."""
+    """Integrate out the idle contacts using exact one-link probabilities."""
     edges = path_edges(stamps)
 
     def following(edge, home):

@@ -8,7 +8,7 @@
 
 ## Records and comparison
 
-Use the [same registered eight homes](README.md#which-records-are-compared) on v5 Holographic World fork 204, Level 202 job `20261216-v5-r13952-02`, seed 2026120202, shot 0. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. All repetitions here are simulated follow-ups, sampled in aggregate from checked transfer probabilities. A written sign or comparison belongs to the recording home. The accumulated counts do not form one history or a shared elapsed time.
+Use the [same registered eight homes](README.md#which-records-are-compared) on Holographic World fork 204, Level 202 job `20261216-v5-r13952-02`, seed 2026120202, shot 0. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. All repetitions here are simulated follow-ups, sampled in aggregate from checked transfer probabilities. A written sign or comparison belongs to the recording home. The accumulated counts do not form one history or a shared elapsed time.
 
 Use the [balanced centre and plus routes](RADII.md), each of 54 visits. Compare D and B on the encoded DB and AC differences, with the XZ sum as the blank. The [two complementary exposures](ECHO.md) deliver $2k,2k,0$ in that order. Transport through the measured interval costs $(19,19,5)k$ on either route, after subtracting the common electric term and including those exposures. This equality is for the diagonal preparations used here. Coherent superpositions, preparations, loading the apparatus and reading the result have separate costs.
 

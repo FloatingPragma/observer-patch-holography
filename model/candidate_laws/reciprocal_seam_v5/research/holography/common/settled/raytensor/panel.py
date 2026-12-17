@@ -1,4 +1,4 @@
-"""V5 holographic World. Four signed pilots and the exact cubic transition."""
+"""Holographic World. Four signed pilots and the exact cubic transition."""
 
 from fractions import Fraction as F
 from itertools import permutations, product

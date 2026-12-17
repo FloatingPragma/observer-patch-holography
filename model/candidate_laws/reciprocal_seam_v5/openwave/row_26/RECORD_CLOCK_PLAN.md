@@ -1,7 +1,7 @@
 # Can a clock tick at the rate inferred from two field readings?
 
 **2a · Before generating any ordered tapes.** Follow the same Level 202
-v5 World [relay](../../research/holography/common/settled/survival/README.md)
+World [relay](../../research/holography/common/settled/survival/README.md)
 on fork 204, shot 0. Use its existing three counts (positive, negative,
 blank) as a reset distribution. This tests what a new ordered comparison
 can do with that information under independent sampling. The aggregate

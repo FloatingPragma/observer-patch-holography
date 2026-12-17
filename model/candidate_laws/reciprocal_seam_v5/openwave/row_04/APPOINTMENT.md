@@ -66,7 +66,7 @@ from a free visit. These decisions use terminal comparison records,
 without inserting sharp measurements during coherent motion.
 [Release](../../SPEC.md#release-and-detection) still needs an
 independent start, fixed exterior, work and
-[continuing matched counts](../../../reciprocal_seam_v4/SPEC.md#which-clock-and-which-order).
+[continuing matched counts](../../SPEC.md#release-and-detection).
 The single link would be forced on every such count. The primary
 pass does not dispatch one. This settles recognition on this preparation,
 leaving autonomous persistence open.

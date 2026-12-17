@@ -30,7 +30,7 @@ $$
 $$
 Apply the left inverse to observation error plus frame error on $S$, then use the triangle inequality. If each scalar slope has error at most $e$, $\epsilon=\sqrt{30}\,e$ suffices.
 
-**Evidence boundary.** The [v5 angular detector](LOCAL.md) measures a controlled angular response. The [chord test](../scopes/CHORD.md) calibrates tangent lengths on a launch family. [Different aperture centres](SCREEN.md) share labels when both masks disclose. None of these records identifies three physical tangent restrictions on the same later event of one slice. The [fork chart](CHART.md) matches initial histories and still admits different positions. Matching those probes and their units is the remaining experiment. The tests here use deterministic examples only.
+**Evidence boundary.** The [angular detector](LOCAL.md) measures a controlled angular response. The [chord test](../scopes/CHORD.md) calibrates tangent lengths on a launch family. [Different aperture centres](SCREEN.md) share labels when both masks disclose. None of these records identifies three physical tangent restrictions on the same later event of one slice. The [fork chart](CHART.md) matches initial histories and still admits different positions. Matching those probes and their units is the remaining experiment. The tests here use deterministic examples only.
 
 From the RER root run
 

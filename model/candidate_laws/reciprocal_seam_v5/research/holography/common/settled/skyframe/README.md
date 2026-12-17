@@ -3,7 +3,7 @@
 [Plan](PLAN.md) · [Experiment](frame.py) · [Counts](result.json) · [Independent checks](test_frame.py)
 
 **2a · AC and DB on fork 204.** Use the [six registered homes](../sky/METRIC.md)
-of v5 Level 202, job 20261216-v5-r13952-02, shot 0, seed 2026120202,
+of Level 202, job 20261216-v5-r13952-02, shot 0, seed 2026120202,
 [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json)
 SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a.
 AC incidence is one half throughout. Match copies by launch class, direction

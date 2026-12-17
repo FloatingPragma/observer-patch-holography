@@ -23,7 +23,7 @@ names below. C is observer 0. Its first home record is its own time zero.
 | 2 | 1118 | 1113 | 1115 | 1114 | AF, then CA and FT together |
 
 The three experiments below are **simulated follow-ups**. Each uses
-fresh copies of one [isolated v5 tree](../../SPEC.md#release-and-detection)
+fresh copies of one [isolated tree](../../SPEC.md#release-and-detection)
 with a fixed exterior. The experimenter supplies the stocks, initial
 links and appointments. All primary offers record two singles and leave
 the labels in place. Release starts a new count of matched continuing

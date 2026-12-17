@@ -1,4 +1,4 @@
-"""Predict charged encounters on the v5 five-home route from two terminal rates."""
+"""Predict charged encounters on the five-home route from two terminal rates."""
 
 import json
 from collections import defaultdict

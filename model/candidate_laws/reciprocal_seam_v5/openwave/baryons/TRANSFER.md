@@ -8,7 +8,7 @@ of the electric prices fits every pair visit and fails that prediction.
 [Interval and reaction checks](test_transfer.py)
 
 **2b · What is shared.** The two tests use the seven receivers' records
-in the [v5 reconstruction](../world/README.md), Level 202 job
+in the [reconstruction](../world/README.md), Level 202 job
 `20261216-v5-r13952-02`, shot 0, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 They share the registered layer rule. They have different holders,
@@ -73,7 +73,7 @@ The tests enclose both with interval arithmetic. No sampling is claimed.
 
 ## Why exact uniqueness needs a precision caveat
 
-For the exact v5 rates the known total $S=\lambda_1+\lambda_4$ removes
+For the exact rates the known total $S=\lambda_1+\lambda_4$ removes
 even the short-branch restriction on magnitudes. Set
 $X_j=H_j(1)/(1-r_j)$. Substituting the two frequency equations gives
 $w_4^2/w_1^2=(256S-255X_1)/(S+255X_4)$. Thus any exact alternative

@@ -56,7 +56,7 @@ archived registration and remain separate.
 
 The detector choice and observation schedule precede the draws.
 These are [simulated measurements](field_forecast.json) after an
-archived opening. They test the inference and control under v5.
+archived opening. They test the inference and control under the law.
 They provide no later archived observations or physical particle data.
 
 ## What the comparison establishes

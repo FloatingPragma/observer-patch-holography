@@ -18,7 +18,7 @@ take the lexicographically first short pair of each absolute charge
 contrast $q=1,3,4$, in thirds. The first homes 1510291373, 1511135852
 and 1510635666 count switches at their first two local visits on
 separate copies. The [simulated banks](../row_04/pair_window.json) use
-zero internal field and fixed exteriors on Level 202 v5 job
+zero internal field and fixed exteriors on Level 202 job
 `20261216-v5-r13952-02`, shot 0, manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 Use the [simultaneous allowance](pair_spectrum.md) .000000175 per
@@ -70,7 +70,7 @@ original answers.
 
 ## An exact ambiguity even with different schedules
 
-Keep the v5 operation at every full visit. To test what its records
+Keep the operation at every full visit. To test what its records
 force **between** visits, relax the common two-coefficient assumption.
 On each active edge select the 45/54 order blocks where the two possible
 squared link readings are 0 and 9. In low/high order let $X$ be the
@@ -89,7 +89,7 @@ Waiting, changing the number of complete visits, controlling a visit
 against idle, and adaptive endpoint measurements cannot separate these
 interpolations. The [registered generator](../../SPEC.md#release-and-detection)
 is specified. This is a counterexample to inferring it uniquely from
-endpoints, not a second v5 generator.
+endpoints, not a second generator.
 
 The test uses all 45 orders of two 5s among eight 4s on the isolated
 [World ten](../baryons/GUIDE.md), initially at seats 3 and 7 with

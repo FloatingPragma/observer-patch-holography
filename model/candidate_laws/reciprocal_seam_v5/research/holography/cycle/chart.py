@@ -1,4 +1,4 @@
-"""Integer local echo positions with a portable inverse on the v5 receipt slab."""
+"""Integer local echo positions with a portable inverse on the receipt slab."""
 
 import json
 from pathlib import Path

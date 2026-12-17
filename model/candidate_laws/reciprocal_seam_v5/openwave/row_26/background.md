@@ -1,7 +1,7 @@
 # Does a third aperture distinguish a uniform excess?
 
 **2a · The available records.** Use the same [neutral experiment](ENCLOSING_PLAN.md)
-on the eight homes of v5 World fork 204, Level 202 job
+on the eight homes of World fork 204, Level 202 job
 `20261216-v5-r13952-02`, shot zero. [The receipt](enclosing.json)
 contains the manifest digest, route words, odd counts, clock calibrations
 and public reports. The [check](background.py) uses those aggregate

@@ -1,4 +1,4 @@
-# Fields, bound systems and decays on Reciprocal Seam v5
+# Fields, bound systems and decays on the reciprocal seam law
 
 These are local assessments and forecasts against the
 [OpenWave tests](https://github.com/openwave-labs/openwave/blob/54a6e47987a948829da9086a06579c59dbdfeb08/MODELS.md#simplest-test-per-criterion).

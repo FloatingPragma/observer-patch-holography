@@ -1,4 +1,4 @@
-# OW-14 · Independent review of the v5 held-nine measurement
+# OW-14 · Independent review of the held-nine measurement
 
 **Local Partial · Forecast ⚠️ · HOLD.** The
 [published test](https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L116)
@@ -12,7 +12,7 @@ neutron were required for any profile credit.
 
 ## The holographic reconstruction and its separate ruler
 
-On [the v5 Level 202 registration](../baryons/GUIDE.md) the
+On [the Level 202 registration](../baryons/GUIDE.md) the
 [seven receivers](../../research/holography/receivers/README.md)
 C (observer 0), A₀, A₁, A₂, B, B⁻ and B⁺ agree on ten named origins.
 Their first reports from the eventual central holder 1557804352 occur
@@ -36,11 +36,11 @@ preparations. No three-dimensional shell follows from the first reports.
 
 ## What I independently replayed
 
-I repeated the two [finite spectral calculations](../../../reciprocal_seam_v4/openwave/row_15/nine_meter.md#numerical-scope)
+I repeated the two [finite spectral calculations](CALIBRATION.md)
 with all 1,260 columns per sector. Their least-price vectors agreed to
 unit overlap within 10⁻¹² with the independently selected
-[v5 inputs](profile.py). The [single-load identity](../row_13/README.md)
-explains why this matrix calculation applies on v5. The tenth holder
+[inputs](profile.py). The [single-load identity](../row_13/README.md)
+explains why this matrix calculation applies on the law. The tenth holder
 is now parked. The common tape argument would fail with a mobile
 vacancy. These are supplied follow-ups on archival contacts.
 
@@ -64,7 +64,7 @@ though the full signed-sector mixture with the same inventory gives zero
 at every site. At radius two subtracting the uniform charge contribution
 gives −.299705 e on N versus −.255282 e on P. Including the first
 neighbours in the N core gives −.231108 e, and the N rim is positive.
-The comparison tests the stated aperture. The earlier v5
+The comparison tests the stated aperture. The earlier 
 [crossing trial](../baryons/README.md) has different preparations and
 offers no such stationary conclusion.
 

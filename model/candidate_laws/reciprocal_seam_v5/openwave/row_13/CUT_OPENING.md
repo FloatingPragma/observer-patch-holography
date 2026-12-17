@@ -11,7 +11,7 @@ visits' electric and exchange prices.
 [Checks](test_cut_opening.py)
 
 **2b · Appointments.** Use the [ten World homes](../baryons/GUIDE.md)
-in receipt order, v5 Level 202 job `20261216-v5-r13952-02`, shot 0,
+in receipt order, Level 202 job `20261216-v5-r13952-02`, shot 0,
 manifest SHA-256
 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`.
 The seven receivers identify the contacts. Use the same supplied

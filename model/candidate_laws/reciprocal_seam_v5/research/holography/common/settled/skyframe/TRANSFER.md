@@ -3,7 +3,7 @@
 [Plan](TRANSFER_PLAN.md) · [Reader](transfer.py) · [Receipt](transfer.json) · [Independent checks](test_transfer.py)
 
 **2a · One unmarked circuit.** On the [registered six homes](README.md)
-use v5 Level 202 job 20261216-v5-r13952-02, shot 0,
+use Level 202 job 20261216-v5-r13952-02, shot 0,
 [manifest](../../../../../cloud/receipts/level202-r13952/manifest.json)
 SHA-256 e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a.
 These are simulated continuations. Add 1600534000 to D,B,A,C,H,J =

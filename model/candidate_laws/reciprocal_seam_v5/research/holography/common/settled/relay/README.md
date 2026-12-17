@@ -1,5 +1,4 @@
-# A local entropy and an independent exterior reading on v5
-
+# A local entropy and an independent exterior reading on 
 **2a · What the observers recover.** At four named homes, D's full changing local record determines the entropy of the B,D material register. A and C can predict that entropy's first variation on separate copies by measuring their own exchange. Under fixed incident intensity a [further probe](PROBES.md) detects the side of the signal even if all its initial electric readings stay fixed.
 
 **2b · What the proof needs from geometry.** The measured contact ranges identify the two sides. To use the entropy in OPH's Einstein theorem, the response of proper area at fixed proper volume has to pass [three comparisons](#three-comparisons-for-the-einstein-implication). A [round three-dimensional space of report probabilities](PROBES.md#what-space-contracts) allows an exact test. Its geodesic balls contract. Its area fails the simplest common calibration to the two probes.
@@ -16,7 +15,7 @@ The receivers are 1597151118 (observer 0), 1597151106, 1597151119, 1597151113, 1
 2. A enters A–B single. B there, C before A–C and D before B–D have one common background load, zero or two. The entering charge at A is certified from an earlier non-single input and its subsequent signed increments. Require the same charge as the background. This selects the neutral 4 among vacancies or 5 among doubles. It requires no private label measurement.
 3. Hold all other primary alternatives fixed. There is no later primary contact through which a changed result could exit these three services. Earlier appointments at C and D are independent of the two intervening placements in this conditional calculation. No condition is placed on A's or B's **next** input or on a terminal answer. No further repair pass is assumed.
 
-One odd comparison chooses the side. On the selected side one more odd comparison selects the home, while the opposite pair has equal inputs. By [v5's amplitudes](../../../../../dynamics.py) and the orthogonality of the recorded alternatives, each location has probability $1/4$. Every signed electric change here is zero. All primary electric readings and all initial-load journals are identical on these alternatives. The two last input reports and terminal readings at A,B recover all four positions. The seed check is opened only after recovery. No alternative probabilities are inferred from access to the seed.
+One odd comparison chooses the side. On the selected side one more odd comparison selects the home, while the opposite pair has equal inputs. By [the law's amplitudes](../../../../../dynamics.py) and the orthogonality of the recorded alternatives, each location has probability $1/4$. Every signed electric change here is zero. All primary electric readings and all initial-load journals are identical on these alternatives. The two last input reports and terminal readings at A,B recover all four positions. The seed check is opened only after recovery. No alternative probabilities are inferred from access to the seed.
 
 | Archive, one shot | A | B | C | D | Panels |
 |---|---:|---:|---:|---:|---:|

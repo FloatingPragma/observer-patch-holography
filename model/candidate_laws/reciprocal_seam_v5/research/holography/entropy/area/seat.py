@@ -1,4 +1,4 @@
-"""Conditional booked angles, exposures and fixed-volume comparison on five v5 seats."""
+"""Conditional booked angles, exposures and fixed-volume comparison on five seats."""
 
 import argparse
 import cmath

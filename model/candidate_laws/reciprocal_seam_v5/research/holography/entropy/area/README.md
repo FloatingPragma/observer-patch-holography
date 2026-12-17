@@ -23,7 +23,7 @@ Here $s$ is the local detector setting. The conditional law $K$ is independent o
 
 ## 2a · Two independent detector challenges
 
-**Directions.** B applies each single signed pulse $\pm\pi/6$ on matched copies. X and B compare the corrected blade counts. Use blades 13, 7 and 5, reversing the sign on 7. Divide each three-component difference by its norm. No observation of $a$ enters. In [the registered apparatus](../../../../../reciprocal_seam/coupled/make_tables.py), the pulse trace is $3+2\cos\theta$. Its antisymmetric colour part comes from $-i[n]_\times/2$ in the rank-one projector. Thus the signed difference is the transported unit ray times $2(3+2\cos\theta)\sin\theta/25=(3+\sqrt3)/25$ at $\theta=\pi/6$. Scoring zero contrast on refusals merely multiplies every difference by $a$. We test both conventions on all nine source settings, including opposite changes at fixed mean signed charge.
+**Directions.** B applies each single signed pulse $\pm\pi/6$ on matched copies. X and B compare the corrected blade counts. Use blades 13, 7 and 5, reversing the sign on 7. Divide each three-component difference by its norm. No observation of $a$ enters. In [the registered apparatus](../../../../base/cell.py), the pulse trace is $3+2\cos\theta$. Its antisymmetric colour part comes from $-i[n]_\times/2$ in the rank-one projector. Thus the signed difference is the transported unit ray times $2(3+2\cos\theta)\sin\theta/25=(3+\sqrt3)/25$ at $\theta=\pi/6$. Scoring zero contrast on refusals merely multiplies every difference by $a$. We test both conventions on all nine source settings, including opposite changes at fixed mean signed charge.
 
 For B's three actual gateway ports the recovered comparisons are
 

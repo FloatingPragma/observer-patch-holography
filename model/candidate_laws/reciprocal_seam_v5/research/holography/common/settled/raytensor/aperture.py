@@ -1,4 +1,4 @@
-"""Station-only aperture calibration for the v5 follow-up panel's signed products."""
+"""Station-only aperture calibration for the follow-up panel's signed products."""
 
 import argparse
 import hashlib

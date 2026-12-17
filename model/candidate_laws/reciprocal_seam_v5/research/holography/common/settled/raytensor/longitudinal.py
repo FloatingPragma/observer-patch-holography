@@ -1,4 +1,4 @@
-"""Matched longitudinal and sign-flip control on a single v5 exposure."""
+"""Matched longitudinal and sign-flip control on a single exposure."""
 
 import json
 import sys

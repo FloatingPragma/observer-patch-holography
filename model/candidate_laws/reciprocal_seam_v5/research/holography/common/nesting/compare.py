@@ -1,4 +1,4 @@
-"""Compare nested outcome registers on the same v5 Level 202 opening."""
+"""Compare nested outcome registers on the same Level 202 opening."""
 
 import json
 from collections import Counter

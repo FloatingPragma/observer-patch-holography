@@ -1,1 +1,1 @@
-"""Three-tag follow-up on the v5 central receivers."""
+"""Three-tag follow-up on the central receivers."""

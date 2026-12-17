@@ -21,7 +21,7 @@ scaling test, but fails a comparison between two observers.
 
 ## What the seven receivers agree on
 
-Use registered [Reciprocal Seam v5](../../../SPEC.md), release
+Use the registered [reciprocal seam law](../../../SPEC.md), release
 [20261216-recorded-seam-v5](../../../cloud/receipts/campaign.json), job
 20261216-v5-r13952-02, shot 0, seed 2026120202.
 [Level 202, radius 13,952 plus 96 rings](../../../cloud/receipts/level202-r13952/manifest.json)

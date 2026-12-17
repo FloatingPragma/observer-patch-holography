@@ -1,7 +1,7 @@
 # Positive route tags give equal first-return clocks at every age
 
 **OW-27 · 2a.** Use the [same monitored fork](bearing_candidates.md)
-in v5 Level 202 job `20261216-v5-r13952-02`, shot zero. Add 1600534000
+in Level 202 job `20261216-v5-r13952-02`, shot zero. Add 1600534000
 to the names. Keep the isolated seven homes, blank links, exterior,
 $(2,i)/\sqrt5$ launch on 729–731, all position records and registered
 order. On fresh copies extend the deadline from two to 32 **source**

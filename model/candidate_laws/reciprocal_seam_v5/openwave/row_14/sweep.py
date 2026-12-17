@@ -1,4 +1,4 @@
-"""Which charge and exchange scores can be constant under free v5 sweeps?"""
+"""Which charge and exchange scores can be constant under free sweeps?"""
 
 import json
 

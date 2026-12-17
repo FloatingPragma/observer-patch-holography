@@ -6,7 +6,7 @@
 
 ## Same neutral from opening to readout
 
-Use [the registered eight-home preparation](README.md#which-records-are-compared) on v5 Level 202 shot 0, fork 204. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Keep all losses in the denominator of the relevant instrument. Read the BD arm sharply, use one BD visit and score the endpoint change. It is fair on either BD input. The AC alternative prepares the symmetric X+ on AC with empty helpers **before** the experiment. It can retry on a sharp failure. The choice of a symmetric inactive preparation is essential. There is no subsequent reset to a common state.
+Use [the registered eight-home preparation](README.md#which-records-are-compared) on Level 202 shot 0, fork 204. [Manifest](../../../../../cloud/receipts/level202-r13952/manifest.json) SHA-256 `e19aabc637ba02465c032deec76563468ba489a48b94d65d6d530af503b7459a`. Keep all losses in the denominator of the relevant instrument. Read the BD arm sharply, use one BD visit and score the endpoint change. It is fair on either BD input. The AC alternative prepares the symmetric X+ on AC with empty helpers **before** the experiment. It can retry on a sharp failure. The choice of a symmetric inactive preparation is essential. There is no subsequent reset to a common state.
 
 On DB, AC, XZ, UT write $d_j$ for the normalized pair difference and $P_j$ for its projector. Simultaneous exposure gives
 $$

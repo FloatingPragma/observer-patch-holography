@@ -8,7 +8,7 @@
 
 ## One receiver
 
-Use the [same six registered homes and manifest](README.md#a-pulse-the-receiver-can-follow) of Level 202 v5 fork 204. These are fresh experiments continuing the archived D outcome. D always sends the same neutral back to A. Use the [polar analyzer](../sky/sky.py) and search **all six ports** by complete transfers to D. A hit in D,B,C gives plus. The other three give minus. Exactly one is found per cycle. Reverse the order as a control. Neither a polarity tag nor a timeout is assigned at launch.
+Use the [same six registered homes and manifest](README.md#a-pulse-the-receiver-can-follow) of Level 202 fork 204. These are fresh experiments continuing the archived D outcome. D always sends the same neutral back to A. Use the [polar analyzer](../sky/sky.py) and search **all six ports** by complete transfers to D. A hit in D,B,C gives plus. The other three give minus. Exactly one is found per cycle. Reverse the order as a control. Neither a polarity tag nor a timeout is assigned at launch.
 
 From that D hit take a sharp DB comparison. This supplies a second, independent fair sign. Restore D on a B outcome. Use both signs in the [running paired clock](../skytime/README.md), writing on longitudinal disagreement or a return to equal transverse tallies. The clock continues across deliveries with no sign-selected resets. It needs no r, elapsed schedule time or second stock. Start with an empty tally. The finite-start transient does not affect the rate. Date both streams on this very same record, keeping consecutive hits on an unchanged date.
 

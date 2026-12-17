@@ -1,1 +1,1 @@
-"""Experiments read inside the holographic reconstruction of Reciprocal Seam v5."""
+"""Experiments read inside the holographic reconstruction of the reciprocal seam law."""

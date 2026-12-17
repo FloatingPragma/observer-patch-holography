@@ -75,7 +75,7 @@ def direct_chart(d, c, a, b):
 
 
 @pytest.mark.skipif(
-    not p.DEFAULT.is_dir(), reason="Requires the mounted complete v5 journals"
+    not p.DEFAULT.is_dir(), reason="Requires the mounted complete journals"
 )
 @pytest.mark.parametrize("level", [1, 2, 3, 4])
 def test_archived_panels(level):

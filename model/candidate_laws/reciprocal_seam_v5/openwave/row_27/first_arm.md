@@ -14,7 +14,7 @@ the fourth prediction while preserving the first two rates.
 
 Use the same seven homes, isolated tree, blank fields, held exterior
 and registered layers as [the fully marked experiment](occupied_mirrors.md).
-Add 1600534000 to each name. Level 202 shot zero of v5 job
+Add 1600534000 to each name. Level 202 shot zero of job
 `20261216-v5-r13952-02` supplies the names and priorities. The receipt
 pins the manifest and extract. Releases, reset, timing and questions
 are supplied follow-ups.

@@ -1,4 +1,4 @@
-"""Read the detuning without a field-dependent phase ramp on the v5 World guide."""
+"""Read the detuning without a field-dependent phase ramp on the World guide."""
 
 import json
 from math import asin, cos, hypot, sin, sqrt

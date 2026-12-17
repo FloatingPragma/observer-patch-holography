@@ -1,1 +1,1 @@
-"""Charge comparisons on the registered v5 nine plus one."""
+"""Charge comparisons on the registered nine plus one."""

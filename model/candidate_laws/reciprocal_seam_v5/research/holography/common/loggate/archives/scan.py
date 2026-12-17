@@ -1,4 +1,4 @@
-"""Stream immutable bilateral v5 contact records into an exact sharp-history census."""
+"""Stream immutable bilateral contact records into an exact sharp-history census."""
 
 import argparse
 import json

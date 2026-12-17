@@ -19,7 +19,7 @@ PAIRS = ((0, 0), (1, 1), (2, 2), (1, 2), (0, 1))
 
 
 def rotation(j, k, dephase):
-    # Read in chronological order. All inverses are positive v5 visits.
+    # Read in chronological order. All inverses are positive visits.
     q = P.move(0, 2) + P.move(1, 3)
     s = (4, 6)
     post = s * 2 if dephase else (0, 2, 4, 6)

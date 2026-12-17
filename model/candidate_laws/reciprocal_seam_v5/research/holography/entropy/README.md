@@ -12,7 +12,7 @@ A binary message on X has capacity $C=a\log 2$ nats per attempted comparison at 
 
 ## 1 · Substrate and registration
 
-The live v5 job is `20261216-v5-r13952-02`, complete Level 10, seed 2026120113, electric shot 0, one ordered pass. Its manifest SHA-256 is `f08c68dc0f6df2f934486bf2461edbc318283a85d58f12522b5bc876b05e7667`. These five cases were selected by their contact structure. The last was sought to show that the instrument also records a lost appointment. No frequency estimate uses this selection.
+The live job is `20261216-v5-r13952-02`, complete Level 10, seed 2026120113, electric shot 0, one ordered pass. Its manifest SHA-256 is `f08c68dc0f6df2f934486bf2461edbc318283a85d58f12522b5bc876b05e7667`. These five cases were selected by their contact structure. The last was sought to show that the instrument also records a lost appointment. No frequency estimate uses this selection.
 
 | X | Receiver B | Relay Y | Source Z | Partner D | Y's signed change on Y–Z | B's outward minus returned reading |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -34,7 +34,7 @@ The source bank can be prepared **at fixed total label inventory**. The seven [r
 
 Y reads the signed electric change $j$ on its Z contact and computes $j^2/18$ against the blank link. B compares the outward and returned fields on its X slot on a booked copy. On B's matched terminal stop record the refusal symbol if that slot received no booking. This uses an agreed stop and local slot accounting. No timeout from elapsed global time is presumed. The primary and booking orders specify the events. Their dependency ranks provide no elapsed times. The source and receiving endpoints are disjoint, and B needs neither Z's label nor a private coin.
 
-**Proof.** Write $\chi=p_0+p_2$. The strict opener gives Y a weak single with charge 0 or −3 equiprobably. Z's single holds with certainty. For a vacancy or double at Z, v5 exchanges with probability $1/2$. In that case the charge changes by three thirds in magnitude with probability $1/2$. The other orientation is electrically silent. Thus
+**Proof.** Write $\chi=p_0+p_2$. The strict opener gives Y a weak single with charge 0 or −3 equiprobably. Z's single holds with certainty. For a vacancy or double at Z, exchanges with probability $1/2$. In that case the charge changes by three thirds in magnitude with probability $1/2$. The other orientation is electrically silent. Thus
 
 $$
 \Pr(|j|=3)=\chi/4,\qquad \mathbb E j=3(p_0-p_2)/4,\qquad W=\mathbb E(j^2/18)=\chi/8.

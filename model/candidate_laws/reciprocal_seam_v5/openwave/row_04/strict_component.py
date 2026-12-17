@@ -30,7 +30,7 @@ def locate(order, b):
 
 
 def extract(folder=stream.DEFAULT.parent):
-    """Optional eleven-home verification against the mounted v5 run and joint table."""
+    """Optional eleven-home verification against the mounted run and joint table."""
     assert sha256((folder / "manifest.json").read_bytes()).hexdigest() == stream.PIN
 
     def table(name, dtype, width):
