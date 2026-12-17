@@ -66,3 +66,26 @@ alone to bound the latter without choosing a retry cost. Test a
 copied clock. Fix the short phase branch with the charged link,
 include the open fringe and calibrate the pulse contrast. Take
 2⁴⁶ independent copies per question, seed 202612171812.
+
+## Can the field set the duration independently?
+
+**3 · Statistical time.** Keep D's two-word programmes and
+fair-service timing. In the [signed waiting test](../returnpair/SCALAR.md)
+let either kind of success end the wait. Measure this positive
+response at separations of m quarter services for m from 0 to 128
+and at pairs (0,0), (0,1), (1,1), (1,2), (4,5) in the order of
+[the six settings](contacts.py). Use a separate bank of timing
+answers and one of comparisons. Take 2⁴⁸ grouped trials for each
+bank at each separation, seed 202612171813. Check the first
+setting by direct trials. Remove the second backward test as
+a control. Keep the final two pairs out of the calibration.
+
+Use the central spectrum and the [sealed source measurements](../../clockmatch/README.md)
+to ask whether the field and the three source alternatives admit
+one thermal time. Infer the conversion from the frequency at which
+the field response matches the ratio of midpoint and averaged
+modular correlations. Use no proposed duration, action constant or
+temperature in the inversion. Check the other bank and displaced
+spectra independently. Test the same condition on the durations
+that a running H,Y clock allows. State what thermal equilibrium
+would require in addition to the measured waiting laws.
