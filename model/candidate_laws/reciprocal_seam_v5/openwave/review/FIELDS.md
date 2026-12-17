@@ -47,7 +47,9 @@ each holder's own clock. Opening versions supply no physical duration.
 
 ## Bound systems and product identification
 
-**16 · Binding and quadrupole.** The [ten holders](../row_13/README.md)
+### OW-16 Binding and quadrupole
+
+The [ten holders](../row_13/README.md)
 on the supplied four motions have stationary price below 3.905 radians
 per sweep. The [split comparison](../row_13/test_lines.py) puts two
 alternating triples above 4.42 on the same connected apparatus.
@@ -56,7 +58,9 @@ neutron rest energies. Changing contacts changes the price. A radial
 charge sum also loses the directional information needed to distinguish
 an electric quadrupole from an isotropic response at equal range.
 
-**17 · Levels and halos.** The [four prices](../row_13/lines.json) label
+### OW-17 Levels and halos
+
+The [four prices](../row_13/lines.json) label
 selected motions. On a [different mobile preparation](../baryons/crossing.json)
 the conditional charge at C changes sign between counts 9 and 10.
 Neither comparison identifies a family of nuclei. A halo lifetime
@@ -64,7 +68,9 @@ requires repeated terminal estimates of survival including losses,
 with an independent extent measurement. A changing central mean can
 also come from redistribution inside an intact system.
 
-**18 · Pions, kaons and strange decay.** The
+### OW-18 Pions, kaons and strange decay
+
+The
 [crossing test](../baryons/README.md) supplies the grouping of singles
 into triples. Changing the positive order can change a tag while the
 entire first matching price distribution agrees. Use a second,
@@ -72,7 +78,9 @@ independently calibrated species detector before attributing a
 coincidence such as a proton and negative pion to a tagged Λ⁰.
 Ordinary rearrangement is a competing channel.
 
-**24 · Muon decay.** On the [five-home comparison](../action/README.md),
+### OW-24 Muon decay
+
+On the [five-home comparison](../action/README.md),
 F− (1597151115) reads lower 5 with probability 0.526510 after one
 return on the strict launch.
 Copying the first link gives 0.5. The supplied double and vacancy
@@ -81,7 +89,9 @@ reading can therefore occur without a muon. Match an independently
 identified parent stop to all outgoing products and balance charge and
 energy on that trial.
 
-**25 · Neutron decay and parity.** On the [held guide](../row_14/README.md),
+### OW-25 Neutron decay and parity
+
+On the [held guide](../row_14/README.md),
 N parks label 4 and P parks label 5. With two of each single, the
 positive nine uses both neutral 4s and one lower 5. A second 5 can be
 outside it, but no separate 4 remains for a neutral daughter in that
@@ -92,7 +102,9 @@ electron bearing against a detector reversal.
 
 ## Forces, propagation and orbital readings
 
-**20 · Coulomb potential.** At observer 0 the [eighth return](../action/strict_price.json)
+### OW-20 Coulomb potential
+
+At observer 0 the [eighth return](../action/strict_price.json)
 gives probability 0.101319 for the lower charge. Separate squares give 0.158705
 after the same two calibrations. This [held test](../action/test_strict_price.py)
 resolves an interaction on a fixed route. A static potential requires
@@ -100,7 +112,9 @@ range dependence. With one fixed probe, equal increments in inverse
 range should give equal work differences, reversing with source charge
 after blank subtraction. Strength credit also requires unfitted α.
 
-**21 · Moving frames.** At 1597150790 the [wave readings](../row_30/README.md)
+### OW-21 Moving frames
+
+At 1597150790 the [wave readings](../row_30/README.md)
 fit the squared-frequency relation within 0.026% through absolute pitch
 0.1 and miss by over 0.48% at 0.4. The colour calibration gives a
 small-gradient speed in guide units. Either sign of the pitch is seen
@@ -108,7 +122,9 @@ by the same receiver. A preferred frame can pass that comparison.
 Check longitudinal contraction against a transverse control, boosted
 electric responses and one limiting speed with the observers exchanged.
 
-**22 · Confinement.** The [equal-charge releases](../row_04/TREES.md)
+### OW-22 Confinement
+
+The [equal-charge releases](../row_04/TREES.md)
 change home probabilities when a position is copied, even though the
 electric price is common to every marker position. A linearly growing
 sum of imposed link costs would also leave the colour attribution
@@ -116,7 +132,9 @@ undecided. Compare independently identified conjugate sources at fixed
 electric background. Test constant work per unit length and calibrate
 the tension against 1 GeV/fm.
 
-**29 · Maxwell waves.** The [678 isolated routes](../echo/survey.json)
+### OW-29 Maxwell waves
+
+The [678 isolated routes](../echo/survey.json)
 give coincident first joint returns and first changes in the sender
 rate. The [clock proof](../echo/README.md) uses successive material
 contacts. A moving charge and its accompanying flux can give that
@@ -124,7 +142,9 @@ signal. Remove the drive, compare transverse electric and magnetic
 readings against a longitudinal control and test the Maxwell evolution
 and limiting speed on the same pulse.
 
-**31 · Hydrogenic levels.** On [four-home lines](../row_04/RETURNS.md)
+### OW-31 Hydrogenic levels
+
+On [four-home lines](../row_04/RETURNS.md)
 the tag returns with certainty at period 12. A five-home extension
 gives about 0.084. A finite guide can select a recurrence without an
 atom. Check localization and standing-wave patterns after moving the

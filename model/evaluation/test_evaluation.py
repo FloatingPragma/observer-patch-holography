@@ -528,6 +528,27 @@ def test_v5_scorecard_identifies_the_observers_world_before_any_grade():
     assert 'Each clock' in intro and 'Shared spacetime' in intro
 
 
+def test_v5_openwave_assessments_stay_brief_and_link_to_the_record():
+    directory = ev.INDEX.parent / 'reciprocal_seam_v5'
+    result = ev.evaluate('reciprocal_seam_v5')
+    rendered = ev.report.scorecard([result], directory, scopes=ev.scorecard_scopes([result]))
+    rows = [line for line in rendered.splitlines() if line.startswith('| [OW-')]
+    assert len(rows) == 31
+    for line in rows:
+        key = line.split(']')[0].split('[')[1]
+        case = ev.criterion(result, key)
+        review = case['row_review']
+        short = f"{review['reading']} {review['limit']}"
+        assert short in line and len(short.split()) <= 20, key
+        assert '<details>' not in line
+        assert f"[Evidence]({ev.report.local_link(review['source'], directory)})" in line
+        if experiment := review.get('ldc_experiment'):
+            assert experiment['url'].startswith('https://ldc.floatingpragma.ai/v5/')
+            assert f"[{experiment['label']}]({experiment['url']})" in line
+        if key in {'OW-02', 'OW-11', 'OW-30'}:
+            assert 'particles-leptons.html#guide-gap' in line
+
+
 def test_v4_scorecard_keeps_brief_assessments_and_links_to_detailed_evidence():
     directory = ev.INDEX.parent / 'reciprocal_seam_v4'
     result = ev.evaluate('reciprocal_seam_v4')

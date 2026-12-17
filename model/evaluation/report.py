@@ -51,8 +51,11 @@ def criterion_grade(case, directory=HERE):
     grade = STATUS[case['status']]
     if review := case.get('row_review'):
         source = local_link(review['source'], directory)
+        references = f"[Evidence]({source})"
+        if experiment := review.get('ldc_experiment'):
+            references = f"[{experiment['label']}]({experiment['url']}) · {references}"
         return (f"**{grade}**. {review['reading']} {review['limit']} "
-                f"[Evidence]({source}) · Expected {review['expected_mark']}")
+                f"{references} · Expected {review['expected_mark']}")
     measurement = case.get('demonstrated_measurement')
     if measurement is not None:
         source = local_link(measurement['source'], directory)

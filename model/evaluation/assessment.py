@@ -186,6 +186,16 @@ def validate_support(key, record, definition, premise_status):
                 or any(not isinstance(review.get(k), str) or not review[k].strip()
                        for k in ('reading', 'limit'))):
             raise ValueError(f"{key}: row review needs a reading, scope, expected mark and listed evidence")
+        # A stored experiment supplements the required repository evidence.
+        if 'ldc_experiment' in review:
+            experiment = review['ldc_experiment']
+            if (not isinstance(experiment, dict)
+                    or not isinstance(experiment.get('label'), str)
+                    or not re.fullmatch(r'\w[\w -]*', experiment['label'])
+                    or not isinstance(experiment.get('url'), str)
+                    or not re.fullmatch(r'https://ldc\.floatingpragma\.ai/v\d+/[\w./-]*[?#][\w&=%./#-]+',
+                                        experiment['url'])):
+                raise ValueError(f"{key}: identify the stored LDC experiment by label and direct link")
     if "show_evidence_on_scorecard" in record:
         show = record["show_evidence_on_scorecard"]
         if type(show) is not bool or (show and not evidence):
