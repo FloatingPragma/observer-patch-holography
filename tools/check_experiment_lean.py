@@ -1,16 +1,12 @@
-"""Type-check the experiment-local Lean evidence against the pinned project toolchain.
+"""Type-check the proofs kept beside the readings against the toolchain of the Lean library.
 
-An experiment proof may import another experiment-local module by its file
-name, as the row 11 lepton evidence imports ColdGraph. The checker compiles
-such a module from its experiment source into a temporary search path before
-it checks the importing proof. A dotted import such as ``capacity.Sandwich``
-resolves to that path below the importing file's folder when the file exists.
-Copies of one module must be byte-identical, and a file name that the Lean
-package uses never resolves to an experiment source.
+Such a proof may import another one by its file name. The check compiles the imported file into a temporary
+search path first. A dotted import such as ``capacity.Sandwich`` resolves to that path below the importing
+file's folder when the file exists. Copies of one module must be byte-identical, and a file name that the
+library uses never resolves to a file beside a reading.
 """
 from __future__ import annotations
 
-import json
 import os
 import subprocess
 import sys
@@ -24,14 +20,7 @@ LEAN = ROOT / "Lean"
 
 
 def sources() -> list[Path]:
-    # The GIFT snapshot is external comparison material with its own package.
-    external = ROOT / "code/angular_sprint/external"
-    files = {p for area in ("model", "code", "openwave", "evidence")
-             for p in (ROOT / area).rglob("*.lean")
-             if ".lake" not in p.parts and not p.is_relative_to(external)}
-    for row in json.loads((ROOT / "docs/registers/OBSERVABLES.json").read_text())["rows"]:
-        files.update(ROOT / p for p in row["lean"] if not p.startswith(("Lean/", "http")))
-    return sorted(files)
+    return sorted(p for area in ("model", "code", "openwave") for p in (ROOT / area).rglob("*.lean") if ".lake" not in p.parts)
 
 
 def imports(path: Path) -> list[str]:

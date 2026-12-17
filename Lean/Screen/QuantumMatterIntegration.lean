@@ -1,6 +1,6 @@
 import EventAlgebra.Superselection
-import ExteriorComponentBridge
-import Z6Descent
+import Screen.ExteriorComponentBridge
+import Screen.Z6Descent
 
 /-!
 # Typed integration of finite sectors, exterior components, and Z6 descent

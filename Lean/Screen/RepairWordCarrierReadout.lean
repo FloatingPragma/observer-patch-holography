@@ -1,4 +1,4 @@
-import PrimitivePortFrameQuotient
+import Screen.PrimitivePortFrameQuotient
 import ObserverPatchHolography.A2EndpointCommutator
 
 open scoped Topology

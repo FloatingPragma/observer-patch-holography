@@ -1,4 +1,4 @@
-import CapFirstLaw
+import Thermodynamics.CapFirstLaw
 import ObserverPatchHolography.EinsteinBranch.Entropy
 
 namespace OPH.Thermodynamics

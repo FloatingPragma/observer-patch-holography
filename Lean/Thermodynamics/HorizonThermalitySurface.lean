@@ -1,6 +1,6 @@
-import CapFirstLaw
-import EinsteinPremiseLink
-import FourLawAdequacySurface
+import Thermodynamics.CapFirstLaw
+import Thermodynamics.EinsteinPremiseLink
+import Thermodynamics.FourLawAdequacySurface
 import ObserverPatchHolography.DeSitterCapacityShock
 
 set_option autoImplicit false

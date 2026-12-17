@@ -1,4 +1,4 @@
-import LocalFaceMaxwellAction
+import Screen.LocalFaceMaxwellAction
 
 set_option autoImplicit false
 

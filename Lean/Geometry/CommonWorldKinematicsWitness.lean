@@ -1,8 +1,8 @@
 import Geometry.FreeEvolutionPersistence
 import Geometry.CausalOrderComposition
 import QFT.ObserverAccessCut
-import TemporalMaxwellEvolution
-import ElectroweakBreakingComposition
+import Screen.TemporalMaxwellEvolution
+import Screen.ElectroweakBreakingComposition
 
 set_option autoImplicit false
 

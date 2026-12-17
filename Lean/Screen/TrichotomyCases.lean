@@ -1,5 +1,5 @@
 import Mathlib
-import A5OPH
+import Screen.A5OPH
 
 namespace OPH.TrichotomyCases
 

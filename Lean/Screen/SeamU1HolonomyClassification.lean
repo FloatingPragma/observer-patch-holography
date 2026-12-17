@@ -1,5 +1,5 @@
-import DiscreteGauss
-import HolonomyInterference
+import Screen.DiscreteGauss
+import Screen.HolonomyInterference
 
 namespace OPH.SeamU1HolonomyClassification
 

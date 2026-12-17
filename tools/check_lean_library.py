@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Reject a Lean file that admits a proof, declares an axiom or trusts compiled evaluation.
 
-The build would also accept a module nobody imports, so the check requires that a library root reaches every
-module under Lean/.
+The build passes over a file that belongs to no library, so the check also requires that the lakefile builds the
+folder of every module under Lean/.
 """
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ FORBIDDEN = {
     "axiom": re.compile(r"^\s*(?:@\[[^\]]*\]\s*)?(?:(?:private|protected|noncomputable|unsafe)\s+)*axiom\s+\S", re.M),
     "compiled evaluation": re.compile(r"\bnative_decide\b"),
 }
-IMPORT = re.compile(r"^\s*(?:public\s+)?import\s+([\w.']+)", re.M)
+LIBRARY = re.compile(r"\.submodules `(\w+)")
 
 
 def lean_files(root: Path) -> list[Path]:
@@ -40,26 +40,16 @@ def findings(files: list[Path], root: Path = ROOT) -> list[str]:
     return found
 
 
-def unreached(lean: Path = LEAN) -> list[str]:
-    """Modules that no library root in the lakefile builds."""
-    modules = {}
-    for path in lean_files(lean):
-        modules[".".join(path.relative_to(lean).with_suffix("").parts)] = path
-    lakefile = (lean / "lakefile.lean").read_text(encoding="utf-8")
-    queue = [name for name in re.findall(r"`([\w.]+)", lakefile)]
-    seen = set()
-    while queue:
-        name = queue.pop()
-        if name in seen or name not in modules:
-            continue
-        seen.add(name)
-        queue += IMPORT.findall(code_view(modules[name].read_text(encoding="utf-8")))
-    return sorted(set(modules) - seen - {"lakefile"})
+def unbuilt(lean: Path = LEAN) -> list[str]:
+    """Modules in a folder that the lakefile does not build."""
+    built = set(LIBRARY.findall((lean / "lakefile.lean").read_text(encoding="utf-8")))
+    paths = [path.relative_to(lean) for path in lean_files(lean)]
+    return [path.as_posix() for path in paths if path.parts[0] not in built | {"lakefile.lean"}]
 
 
 def main() -> int:
     beside = [p for area in ("model", "code", "openwave") for p in lean_files(ROOT / area)]
-    problems = findings(lean_files(LEAN) + beside) + [f"{name}: no library builds this module" for name in unreached()]
+    problems = findings(lean_files(LEAN) + beside) + [f"Lean/{name}: no library builds this module" for name in unbuilt()]
     print("\n".join(problems) if problems else "Lean sources: no admission, no axiom, every module built")
     return 1 if problems else 0
 

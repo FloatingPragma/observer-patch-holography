@@ -1,6 +1,6 @@
 import Mathlib
-import Z6Exact
-import TraceBalancedKernel
+import Screen.Z6Exact
+import Screen.TraceBalancedKernel
 
 namespace OPH.Z6Descent
 

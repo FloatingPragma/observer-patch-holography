@@ -1,5 +1,5 @@
 import Geometry.CommonWorldInstrumentJoin
-import CertifiedScaledStepInstrument
+import Screen.CertifiedScaledStepInstrument
 
 set_option autoImplicit false
 

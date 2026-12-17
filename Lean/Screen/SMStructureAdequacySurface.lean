@@ -1,9 +1,9 @@
-import TrichotomyCases
-import PortDualMetricSelection
-import ExteriorSelection
-import Z6Descent
-import QuantumMatterIntegration
-import A5FamilyBand
+import Screen.TrichotomyCases
+import Screen.PortDualMetricSelection
+import Screen.ExteriorSelection
+import Screen.Z6Descent
+import Screen.QuantumMatterIntegration
+import Screen.A5FamilyBand
 
 open scoped BigOperators
 

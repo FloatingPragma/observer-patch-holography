@@ -1,5 +1,5 @@
-import SMStructureAdequacySurface
-import BaryonDimensionSix
+import Screen.SMStructureAdequacySurface
+import Screen.BaryonDimensionSix
 
 /-!
 # The matter-grammar index dictionary (V3, issue #734)

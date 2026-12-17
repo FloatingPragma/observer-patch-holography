@@ -1,5 +1,5 @@
-import FiniteConditionalRepair
-import CapFirstLaw
+import Thermodynamics.FiniteConditionalRepair
+import Thermodynamics.CapFirstLaw
 
 namespace OPH.InformationProjection
 

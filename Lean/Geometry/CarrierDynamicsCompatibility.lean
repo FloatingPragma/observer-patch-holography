@@ -1,5 +1,5 @@
 import Geometry.ScreenCarrierMapCandidate
-import CertifiedScaledStepInstrument
+import Screen.CertifiedScaledStepInstrument
 
 set_option autoImplicit false
 

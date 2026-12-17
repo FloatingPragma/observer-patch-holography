@@ -1,6 +1,6 @@
 import Variational.DiscreteNoether
 import Variational.FiniteRealTransfer
-import MixingChainRealization
+import Thermodynamics.MixingChainRealization
 
 namespace OPH.Variational
 

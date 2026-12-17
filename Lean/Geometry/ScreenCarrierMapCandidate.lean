@@ -1,8 +1,8 @@
-import PortFrameGram
-import SeamCurrentCarrierQuotient
-import LocalFaceMaxwellAction
-import A5PortAction
-import DiscreteRefinement
+import Screen.PortFrameGram
+import Screen.SeamCurrentCarrierQuotient
+import Screen.LocalFaceMaxwellAction
+import Screen.A5PortAction
+import Screen.DiscreteRefinement
 import Geometry.CanonicalLorentzModule
 
 set_option autoImplicit false

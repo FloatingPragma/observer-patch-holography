@@ -1,5 +1,5 @@
 import Geometry.EventFrameSoldering
-import PrimitivePortFrameQuotient
+import Screen.PrimitivePortFrameQuotient
 
 /-!
 # C2: local spatial readback in an observer rest space

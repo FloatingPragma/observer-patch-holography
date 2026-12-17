@@ -1,4 +1,4 @@
-import DiscreteCoulombGreen
+import Screen.DiscreteCoulombGreen
 
 set_option autoImplicit false
 

@@ -1,5 +1,5 @@
 import ObserverPatchHolography.EinsteinBranch.Composition
-import EinsteinPremiseLink
+import Thermodynamics.EinsteinPremiseLink
 
 /-!
 # Register surface for the composed Einstein branch

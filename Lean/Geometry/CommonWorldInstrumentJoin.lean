@@ -1,7 +1,7 @@
 import Geometry.CommonWorldIslandBridge
 import EventAlgebra.LuedersPhaseInstrument
 import EventAlgebra.PartitionPinching
-import ScaledMaxwellStability
+import Screen.ScaledMaxwellStability
 import Geometry.EinsteinBranchInhabitant
 
 set_option autoImplicit false

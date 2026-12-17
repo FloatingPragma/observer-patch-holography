@@ -1,4 +1,4 @@
-import ScaledMaxwellStability
+import Screen.ScaledMaxwellStability
 
 set_option autoImplicit false
 

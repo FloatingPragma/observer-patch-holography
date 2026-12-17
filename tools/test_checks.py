@@ -23,12 +23,11 @@ def test_lean_admissions_and_axioms_are_found_outside_comments(tmp_path: Path) -
 
 
 def test_a_module_outside_every_library_is_reported(tmp_path: Path) -> None:
-    (tmp_path / "lakefile.lean").write_text("lean_lib «Lib» where\n  roots := #[`Root]\n", encoding="utf-8")
-    (tmp_path / "Root.lean").write_text("import Part.One\n", encoding="utf-8")
-    (tmp_path / "Part").mkdir()
-    (tmp_path / "Part" / "One.lean").write_text("", encoding="utf-8")
-    (tmp_path / "Part" / "Two.lean").write_text("", encoding="utf-8")
-    assert check_lean_library.unreached(tmp_path) == ["Part.Two"]
+    (tmp_path / "lakefile.lean").write_text("lean_lib «Part» where\n  globs := #[.submodules `Part]\n", encoding="utf-8")
+    for folder in ("Part", "Other"):
+        (tmp_path / folder).mkdir()
+        (tmp_path / folder / "One.lean").write_text("", encoding="utf-8")
+    assert check_lean_library.unbuilt(tmp_path) == ["Other/One.lean"]
 
 
 def test_the_page_quotes_frozen_text_word_for_word() -> None:

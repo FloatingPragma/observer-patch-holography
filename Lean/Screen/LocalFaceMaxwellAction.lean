@@ -1,4 +1,4 @@
-import PositionSpaceMaxwellAction
+import Screen.PositionSpaceMaxwellAction
 import ObserverPatchHolography.CoreAxioms
 
 set_option autoImplicit false

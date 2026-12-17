@@ -1,4 +1,4 @@
-import FiniteConditionalRepair
+import Thermodynamics.FiniteConditionalRepair
 
 namespace OPH.Thermodynamics
 

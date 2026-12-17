@@ -1,6 +1,6 @@
 import Mathlib
-import MixingChainRealization
-import PhysicalCalibrationImport
+import Thermodynamics.MixingChainRealization
+import Thermodynamics.PhysicalCalibrationImport
 import ObserverPatchHolography.RateBridgeObstruction
 
 set_option autoImplicit false

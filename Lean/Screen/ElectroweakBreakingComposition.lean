@@ -1,5 +1,5 @@
-import SMStructureAdequacySurface
-import MatterGrammarIndexBridge
+import Screen.SMStructureAdequacySurface
+import Screen.MatterGrammarIndexBridge
 
 /-!
 # The composed electroweak-breaking/Yukawa inhabitant (V3, issue #735)

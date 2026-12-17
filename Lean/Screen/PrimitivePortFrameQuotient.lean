@@ -1,6 +1,6 @@
 import Mathlib
-import PrimitivePortTranslationBridge
-import PortFrameGram
+import Screen.PrimitivePortTranslationBridge
+import Screen.PortFrameGram
 
 open scoped BigOperators goldenRatio
 

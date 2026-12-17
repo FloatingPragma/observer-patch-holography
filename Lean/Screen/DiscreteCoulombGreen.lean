@@ -1,4 +1,4 @@
-import SeamU1HolonomyClassification
+import Screen.SeamU1HolonomyClassification
 import ObserverPatchHolography.ScalarSeamRepair
 
 set_option autoImplicit false

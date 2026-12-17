@@ -1,5 +1,5 @@
 import Mathlib.LinearAlgebra.ExteriorAlgebra.Basis
-import ExteriorSelection
+import Screen.ExteriorSelection
 
 /-!
 # Five-mode exterior basis and the finite matter component table

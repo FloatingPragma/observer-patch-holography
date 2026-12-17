@@ -1,4 +1,4 @@
-import SeamCurrentCarrierQuotient
+import Screen.SeamCurrentCarrierQuotient
 
 open scoped BigOperators
 

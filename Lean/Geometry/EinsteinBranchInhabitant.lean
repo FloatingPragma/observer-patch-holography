@@ -1,5 +1,5 @@
 import ObserverPatchHolography.EinsteinBranch.RegisterSurface
-import HorizonThermalitySurface
+import Thermodynamics.HorizonThermalitySurface
 import QFT.InhabitedTowerRow
 
 set_option autoImplicit false

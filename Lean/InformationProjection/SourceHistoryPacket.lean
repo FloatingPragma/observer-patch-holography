@@ -1,5 +1,5 @@
 import InformationProjection.HistoryLaw
-import MixingChainRealization
+import Thermodynamics.MixingChainRealization
 
 namespace OPH.InformationProjection
 

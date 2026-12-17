@@ -1,10 +1,10 @@
-import FiniteConditionalRepair
-import GibbsEntropyLimit
-import FirstLawIdentity
-import FluctuationTheorems
-import StationaryRealization
-import CapFirstLaw
-import LowTemperatureControl
+import Thermodynamics.FiniteConditionalRepair
+import Thermodynamics.GibbsEntropyLimit
+import Thermodynamics.FirstLawIdentity
+import Thermodynamics.FluctuationTheorems
+import Thermodynamics.StationaryRealization
+import Thermodynamics.CapFirstLaw
+import Thermodynamics.LowTemperatureControl
 
 set_option autoImplicit false
 

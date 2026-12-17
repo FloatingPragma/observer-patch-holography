@@ -1,6 +1,6 @@
 import Geometry.CommonWorldJointAction
-import CapFirstLaw
-import PhysicalCalibrationImport
+import Thermodynamics.CapFirstLaw
+import Thermodynamics.PhysicalCalibrationImport
 import Variational.RealizedHistoryLegendreNoGo
 
 set_option autoImplicit false

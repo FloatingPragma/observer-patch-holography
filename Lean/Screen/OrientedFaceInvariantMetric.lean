@@ -1,4 +1,4 @@
-import OrientedFaceBracketSelector
+import Screen.OrientedFaceBracketSelector
 
 /-!
 # Carrier-induced invariant-metric phase diagram for the face discriminator

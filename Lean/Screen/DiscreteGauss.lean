@@ -1,4 +1,4 @@
-import RegionalContinuity
+import Screen.RegionalContinuity
 
 namespace OPH.DiscreteGauss
 

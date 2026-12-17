@@ -1,5 +1,5 @@
-import PrimitivePortDualMeasure
-import OrientedFaceInvariantMetric
+import Screen.PrimitivePortDualMeasure
+import Screen.OrientedFaceInvariantMetric
 
 open scoped BigOperators
 

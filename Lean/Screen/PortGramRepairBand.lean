@@ -1,6 +1,6 @@
 import Mathlib
-import PortFrameGram
-import A5FamilyBand
+import Screen.PortFrameGram
+import Screen.A5FamilyBand
 
 namespace OPH.PortGramRepairBand
 

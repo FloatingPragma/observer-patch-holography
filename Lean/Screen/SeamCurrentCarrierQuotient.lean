@@ -1,4 +1,4 @@
-import RepairWordCarrierReadout
+import Screen.RepairWordCarrierReadout
 
 open scoped BigOperators Topology
 
