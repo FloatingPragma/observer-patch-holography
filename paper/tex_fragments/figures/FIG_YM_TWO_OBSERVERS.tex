@@ -1,0 +1,38 @@
+% Two observers share every link of a lattice record except one; their disagreement sets the repair gap.
+\begin{tikzpicture}[>={Stealth[length=2mm]}]
+  \foreach \ox/\col/\who/\k in {0/ophnative/A/0,3.7/ophdeclared/B/1}{
+    \begin{scope}[shift={(\ox,0)}]
+      \foreach \i in {0,1,2,3}{
+        \draw[ophgrey!75, line width=0.7pt] (0.8*\i,0) -- (0.8*\i,2.4);
+        \draw[ophgrey!75, line width=0.7pt] (0,0.8*\i) -- (2.4,0.8*\i);
+      }
+      \fill[\col!14] (0.8,0.8) rectangle (1.6,1.6);
+      \fill[\col!14] (0.8,1.6) rectangle (1.6,2.4);
+      \foreach \i in {1,2}{
+        \draw[ophgrey!75, line width=0.7pt] (0.8*\i,0.8) -- (0.8*\i,2.4);
+      }
+      \draw[ophgrey!75, line width=0.7pt] (0.8,0.8) -- (1.6,0.8) (0.8,2.4) -- (1.6,2.4);
+      \draw[white, line width=3pt] (0.84,1.6) -- (1.56,1.6);
+      \ifnum\k=0
+        \draw[\col, line width=1.6pt] (0.8,1.6) .. controls (1.0,1.84) and (1.4,1.84) .. (1.6,1.6);
+      \else
+        \draw[\col, line width=1.6pt] (0.8,1.6) .. controls (1.05,1.28) and (1.25,1.90) .. (1.6,1.6);
+      \fi
+      \fill[\col] (0.8,1.6) circle (1.4pt) (1.6,1.6) circle (1.4pt);
+      \node[font=\footnotesize, text=\col] at (1.2,2.72) {observer \who};
+    \end{scope}
+  }
+  \draw[ophfail, line width=0.8pt, <->] (2.55,1.6) -- node[above, font=\scriptsize, text=ophfail] {compare} (3.55,1.6);
+  \node[font=\scriptsize, align=flush center] at (3.05,-0.42) {same record on every grey link; each fills in the coloured one};
+  \node[font=\footnotesize] at (3.05,-0.95) {(a) one missing link};
+  \begin{scope}[shift={(7.5,0)}]
+    \node[oph box=ophnative, minimum width=5.5cm] (a) at (2.75,2.62) {mean squared disagreement, link by link};
+    \node[oph box=ophnative, minimum width=5.5cm] (b) at (2.75,1.75) {gap of the repair process};
+    \node[oph box=ophchecked, minimum width=2.55cm] (c) at (1.28,0.05) {equal to the gap\\of the lattice theory};
+    \node[oph box=ophdeclared, minimum width=2.55cm] (d) at (4.22,0.05) {bounds from\\both sides};
+    \draw[oph arrow] (a) -- (b);
+    \draw[oph arrow=ophchecked] (b.south -| c) -- node[left, font=\scriptsize, text=ophchecked] {test passed} (c.north);
+    \draw[oph arrow=ophdeclared] (b.south -| d) -- node[right, font=\scriptsize, text=ophdeclared] {no exact test} (d.north);
+    \node[font=\footnotesize] at (2.75,-0.95) {(b) what the comparison gives};
+  \end{scope}
+\end{tikzpicture}

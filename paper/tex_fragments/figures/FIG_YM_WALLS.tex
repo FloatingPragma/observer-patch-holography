@@ -1,0 +1,18 @@
+% The second derivatives of the vacuum start at zero and cannot cross the walls of a small box.
+\begin{tikzpicture}[>={Stealth[length=2mm]}]
+  \fill[ophlight] (0,0) rectangle (6.2,2.9);
+  \draw[ophnative, line width=1.2pt] (0,2.9) -- (6.2,2.9) -- (6.2,0);
+  \draw[->, line width=0.6pt] (0,0) -- (7.4,0);
+  \draw[->, line width=0.6pt] (0,0) -- (0,3.55);
+  \node[font=\scriptsize, anchor=west] at (7.45,0) {same link};
+  \node[font=\scriptsize, anchor=south] at (0,3.6) {sum over the other links};
+  \draw[ophdeclared, line width=1.4pt] (0,0) .. controls (1.2,0.8) and (2.2,1.5) .. (3.4,1.85) .. controls (3.9,2.0) and (4.2,2.05) .. (4.5,2.1);
+  \fill[ophdeclared] (0,0) circle (1.8pt) (4.5,2.1) circle (1.8pt);
+  \node[font=\scriptsize, text=ophdeclared, anchor=north west, inner sep=1.5pt] at (0.75,0.40) {no magnetic term};
+  \node[font=\scriptsize, text=ophdeclared, anchor=north west] at (3.05,1.5) {full magnetic term};
+  \foreach \x in {1.0,2.4,3.8,5.2} \draw[ophfail, line width=0.9pt, ->] (\x,2.9) -- (\x,2.5);
+  \foreach \y in {0.65,1.35,2.05} \draw[ophfail, line width=0.9pt, ->] (6.2,\y) -- (5.8,\y);
+  \node[font=\scriptsize, text=ophfail, anchor=west, align=left] at (6.35,1.75) {at a wall the curvature of\\the group wins: no path\\can get there};
+  \node[font=\scriptsize, anchor=north] at (6.2,-0.06) {$9/100$};
+  \node[font=\scriptsize, anchor=east] at (-0.06,2.9) {$4/25$};
+\end{tikzpicture}

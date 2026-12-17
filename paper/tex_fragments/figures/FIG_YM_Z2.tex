@@ -1,0 +1,26 @@
+% One time step of the Z2 theory: single flips only, or direct flips of two links as well.
+\begin{tikzpicture}[>={Stealth[length=1.9mm]}]
+  \newcommand{\ymcell}[4]{% x, y, first link flipped, second link flipped
+    \begin{scope}[shift={(#1,#2)}]
+      \fill[white] (-0.42,-0.42) rectangle (0.42,0.42);
+      \draw[ophgrey!80, line width=0.8pt] (-0.3,-0.3) -- (-0.3,0.3) (0.3,-0.3) -- (0.3,0.3);
+      \ifnum#3=1 \draw[ophfail, line width=1.8pt] (-0.3,0.3) -- (0.3,0.3);\else \draw[ophgrey!80, line width=0.8pt] (-0.3,0.3) -- (0.3,0.3);\fi
+      \ifnum#4=1 \draw[ophfail, line width=1.8pt] (-0.3,-0.3) -- (0.3,-0.3);\else \draw[ophgrey!80, line width=0.8pt] (-0.3,-0.3) -- (0.3,-0.3);\fi
+    \end{scope}}
+  \foreach \ox/\t in {0/0,7.2/1}{
+    \begin{scope}[shift={(\ox,0)}]
+      \ymcell{0}{0}{0}{0}
+      \ymcell{2.2}{1.25}{1}{0}
+      \ymcell{2.2}{-1.25}{0}{1}
+      \ymcell{4.4}{0}{1}{1}
+      \draw[ophnative, line width=0.8pt, <->] (0.5,0.3) -- (1.7,1.0);
+      \draw[ophnative, line width=0.8pt, <->] (0.5,-0.3) -- (1.7,-1.0);
+      \draw[ophnative, line width=0.8pt, <->] (2.7,1.0) -- (3.9,0.3);
+      \draw[ophnative, line width=0.8pt, <->] (2.7,-1.0) -- (3.9,-0.3);
+      \ifnum\t=1
+        \draw[ophfail, line width=1pt, dashed, <->] (0.55,0) -- node[above, font=\scriptsize, text=ophfail] {both at once} (3.85,0);
+      \fi
+    \end{scope}}
+  \node[font=\footnotesize] at (2.2,-2.1) {(a) Hamiltonian: one link at a time, test passed};
+  \node[font=\footnotesize] at (9.4,-2.1) {(b) Wilson time step: pairs as well, test failed};
+\end{tikzpicture}

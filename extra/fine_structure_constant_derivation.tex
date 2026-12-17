@@ -4,10 +4,10 @@
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
-\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
-\usepackage{longtable,booktabs,array,tabularx}
-\usepackage[shortlabels]{enumitem}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,tabularx}
 \usepackage{xcolor}
+\usepackage{framed}
 \usepackage{hyperref}
 \usepackage{xurl}
 \usepackage{microtype}
@@ -21,36 +21,22 @@
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 
 \newtheorem{theorem}{Theorem}
-\newtheorem{definition}{Definition}
-\newtheorem{proposition}{Proposition}
-\theoremstyle{remark}
-\newtheorem{remark}{Remark}
+\newtheorem{lemma}[theorem]{Lemma}
 
-\newcommand{\OPH}{\mathrm{OPH}}
-\newcommand{\U}{\mathrm{U}}
 \newcommand{\SU}{\mathrm{SU}}
-\newcommand{\A}{\mathcal A}
-\newcommand{\R}{\mathbb R}
-\newcommand{\dd}{\,\mathrm d}
 \newcommand{\e}{\mathrm e}
-\newcommand{\alphainv}{\alpha^{-1}}
-\newcommand{\ATh}{A_{\mathrm{Th}}}
-\newcommand{\AZ}{A_Z}
-\newcommand{\Ppub}{P_{\mathrm C}}
-\newcommand{\Rq}{R_Q}
-\newcommand{\Dcalc}{\Delta_{\mathrm{calc}}}
-\newcommand{\Dlep}{\Delta_{\mathrm{lep}}}
-\newcommand{\Dhad}{\Delta_{\mathrm{had}}}
-\newcommand{\DEW}{\Delta_{\mathrm{EW}}}
-\newcommand{\Dreq}{\Delta_{\mathrm{req}}}
-\newcommand{\Nc}{N_c}
-\newcommand{\Ng}{N_g}
-\newcommand{\muZ}{\mu_Z}
 
 \title{\textbf{The Fine-Structure Constant as an OPH Pixel Fixed Point}}
 \author{Bernhard M\"uller \and Alexander Osika \and Daniel Ari Friedman}
 \date{\OPHPaperReleaseDate}
+\makeatletter\def\input@path{{../paper/}}\makeatother
 \input{../paper/release_info}
+\input{../paper/tex_fragments/figures/FIGURE_STYLE.tex}
+\input{../paper/tex_fragments/LEAN_STYLE.tex}
+% Keep an intuition box on one page.
+\makeatletter
+\AddToHook{env/intuition/before}{\if@nobreak\else\Needspace{8\baselineskip}\fi}
+\makeatother
 
 \begin{document}
 \maketitle
@@ -61,939 +47,381 @@
 \end{center}
 
 \begin{abstract}
-The fine-structure constant, close to $1/137$, sets the strength of
-electromagnetism. In Observer Patch Holography one cell of the screen can
-be read in two ways: from outside as a small piece of area, and from inside
-as the electromagnetic coupling at zero momentum. If the two readings have
-to agree, the area of the cell in Planck units solves a fixed-point
-equation, and the coupling follows from it. We write out that equation and
-every map it uses, from the running of the gauge couplings down to the
-zero-momentum (Thomson) limit. For two explicit declared maps the fixed
-point exists, is unique and is certified by interval arithmetic, at inverse
-couplings $136.994835\ldots$ and $137.035660\ldots$; neither equals the
-measured $137.035999$. Measured hadronic data in place of the declared
-quark screening give $136.3828$, and we prove that coarse counts of the
-cell's registers cannot fix the missing hadronic term. The remaining link
-is a reading, on the records of the reciprocal seam law, of the
-zero-momentum response of its seam current with the charge normalization.
+One cell of a screen can be read twice. From outside it is a small piece of area. From inside it is a place where electric
+charge acts with a certain strength, the fine-structure constant. If both readings describe the same cell, the area fixes
+the strength and the strength fixes the area, and the two must fit. We write this demand as an equation for one number. The
+outside reading is a formula, the inside reading a short chain of declared steps that contains only pure numbers. We prove that for two
+such declared chains the equation has exactly one solution, and we enclose it by interval arithmetic: the inverse coupling
+is \(136.9948\ldots\) for the first and \(137.0356601\ldots\) for the second. Neither equals the measured value
+\(137.0359992\). So the demand fixes the number once the chain is given. Which chain is the right one, self-reference alone does not settle.
+We name the measurement on the records of the model that would decide it.
 \end{abstract}
 
-\noindent\textbf{Keywords:} fine-structure constant, Observer Patch Holography, pixel fixed
-point, electromagnetic coupling, hadronic vacuum polarization, interval certificate
+\section{The argument in one page}
 
+\begin{intuition}
+Picture a photograph of a room in which the same photograph hangs on the wall. The size of the picture on the wall decides
+how it looks in the photograph, and the photograph decides how large the picture on the wall appears. Most sizes lead to a
+contradiction. If every copy is a strongly reduced version of the last one, exactly one size fits. One cell that has to
+agree with itself is such a picture. Nobody needs to set its value from outside.
+\end{intuition}
 
-\section{The conditional response problem}
+\begin{figure}[ht]
+\centering
+\resizebox{\textwidth}{!}{\input{../paper/tex_fragments/figures/FIG_ALPHA_FIXED_POINT.tex}}
+\caption{(a) The area \(P\) of a cell sets the electric response inside, and the response fixes the area. (b) Assume any
+coupling for the cell. The blue line gives it back unchanged, the orange curve is what the inside of the cell answers. The
+answer hardly depends on the assumption, so the two lines cross once. The dashed arrows show that one round of the loop
+leads almost to the crossing.}
+\label{fig:loop}
+\end{figure}
 
-A pixel closure identifies two readings only after a physical map is
-supplied: a geometric coordinate $(P-\varphi)/\sqrt\pi$ and the
-Thomson-limit response $1/\ATh(P)$ of the same electromagnetic current.
-The carrier and gauge-response premises constrain the current algebra
-\cite{oph-smgr}; they do not determine its two-point function, its
-thresholds or its finite matching terms. A chosen map is an admissible
-mathematical input. A source-only prediction additionally needs the
-ancestry of every parameter and an independent physical validation.
-
-The two transport maps specified below state the endpoint problem. They
-use declared charged thresholds, the one-loop MSSM running coefficients and
-a declared quark-screening ansatz. Their certified inverse couplings are
-$136.994835177413\ldots$ and $137.035660136947\ldots$; neither is the
-measured endpoint $137.035999177(21)$. Replacing the screening ansatz by the
-measured hadronic payload gives $136.3827548$, outside the measured
-interval. These maps are explicit test kernels of the endpoint equation.
-Their certificates verify the specified functions and bound no omitted
-physical contribution. The hadronic comparison uses the standard dispersion
-framework \cite{dhmz,knt19,pdg-xsect}.
-
-\begin{proposition}[Maxwell normalization of the endpoint branch]
-On the declared electromagnetic branch used by the fixed-point equation, the Ward-projected
-\(\U(1)_Q\) channel carries
-\[
-F_Q=dA_Q,\qquad dF_Q=0,\qquad d{*}F_Q=g_Q^2(q^2;P){*}J_Q,
-\]
-with
-\[
-g_Q^2(q^2;P)=4\pi\alpha_{\mathrm{em}}(q^2;P),
-\qquad
-\ATh(P)=\alpha_{\mathrm{em}}^{-1}(0;P).
-\]
-Thus the inside reading in the pixel equation is the Thomson-limit Maxwell coupling of the same
-electromagnetic current.
-\end{proposition}
-
-\begin{proof}
-On the declared unbroken Maxwell action of the gauge paper, the electromagnetic branch is the
-abelian factor \(\U(1)_Q\). There the compact-gauge curvature reduces to \(F_Q=dA_Q\), and the
-quadratic field action gives \(d{*}F_Q=g_Q^2{*}J_Q\). That action is a branch premise. The
-declared Ward-current transport premise identifies the same \(g_Q(q^2;P)\) with the
-Ward-projected running electromagnetic coupling. Taking \(q^2\to0\) gives the endpoint quantity
-\(\ATh(P)\) used in the pixel fixed-point equation.
-\end{proof}
-
-\begin{longtable}{@{}L{0.22\textwidth}L{0.70\textwidth}@{}}
-\toprule
-Symbol & Meaning \\
-\midrule
-\endhead
-\(P=a_{\mathrm{cell}}/\ell_\star^2\) & Area of one screen cell in units of the scale-certificate length \(\ell_\star\) (the Planck length in SI display). \\
-\(\varphi\) & The golden ratio \((1+\sqrt5)/2\), the self-similar balance point. \\
-\(\ATh(P)\) & Inverse electromagnetic coupling at zero momentum returned by a declared map at trial \(P\). \\
-\(\alpha_U(P)\) & Unified coupling solved from the heat-kernel closure equation. \\
-\(\alpha_i(\mu;P)\) & Hypercharge, weak and colour couplings (\(i=1,2,3\)) at scale \(\mu\). \\
-\(\muZ(P)\) & Electroweak anchor scale, fixed by a self-consistency condition. \\
-\(\AZ(P)\) & Inverse electromagnetic coupling at the anchor scale. \\
-\(\Dcalc(P)\) & Charged transport from the anchor to the Thomson limit computed by a declared kernel. \\
-\(\Ppub\) & Comparison pixel obtained from the CODATA/NIST Thomson endpoint. \\
-\bottomrule
-\end{longtable}
-
-\section{The pixel coordinate and return condition}
-\subsection{The overlap rule}
-\label{sec:alpha-step-1}
-
-OPH starts from a finite screen covered by observer patches. If \(P_1\) and \(P_2\) overlap, then their induced states must agree on the shared algebra:
-\begin{equation}
-\omega_{P_1}|_{\A(P_1\cap P_2)}
-=
-\omega_{P_2}|_{\A(P_1\cap P_2)}.
-\label{eq:overlap}
-\end{equation}
-The fine-structure branch applies this rule to a single screen cell. The
-cell has one outside description, which is geometric, and one inside
-description, which is electromagnetic. A declared typed bridge identifies
-both as readings of one cell; the fixed-point theorem is conditional on
-that premise.
-
-The executable model of the programme~\cite{ophmodel} runs the reciprocal
-seam law~\cite{ophseamlaw} on a spherical federation of twelve-port cells,
-one observer per cell. The ports, seams and cells of the model are hardware
-of a computation and no space, and a test of the model compares what its
-observers record with what observers in our world record. A single carries
-a five-level code on which the law declares the charges
-\(\operatorname{diag}(1/3,1/3,1/3,0,-1)\) in units of the elementary
-electric charge. On every home the observers resolve twelve independent
-port currents, and the finite current theorem of the gauge
-paper~\cite{oph-smgr} turns them into
-\(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\). Every seam
-carries an oriented electric flux, and each contact writes the charge it
-transfers into the flux of its link, so the outward sum minus the local
-charge is the same at each end before and after the contact. On a balanced
-preparation, observers who enclose a region read its charge by summing
-their seam fluxes. These readings fix a current direction and a charge
-normalization; the fixed-point branch below is a statement about a
-declared cell map. The remaining link to a coupling value is the
-experiment that reads, on the law's own records, the zero-momentum
-response of that current with its charge normalization.
-
-\subsection{The pixel variable and the outside reading}
-\label{sec:alpha-step-2}
-
-Define the local pixel ratio
-\begin{equation}
-P:=\frac{a_{\mathrm{cell}}}{\ell_\star^2},
-\label{eq:Pdef}
-\end{equation}
-where \(a_{\mathrm{cell}}\) is the screen-cell area and \(\ell_\star^2\) is the area scale of
-the OPH gravity readback fixed point. The self-similar balance point is
-\begin{equation}
-\varphi=1+\frac{1}{\varphi},
-\qquad
-\varphi^2-\varphi-1=0,
-\qquad
-\varphi=\frac{1+\sqrt5}{2}.
-\label{eq:phi}
-\end{equation}
-The pixel sits at the detuning \(\Delta_P:=P-\varphi\), and a boundary
-Gaussian normalization of width \(\sqrt\pi\) converts the detuning into the
-outside coupling reading
-\begin{equation}
-\alpha_{\mathrm{ext}}(P):=\frac{P-\varphi}{\sqrt\pi}.
-\label{eq:alphaext}
-\end{equation}
-
-\subsection{The inside reading and the fixed-point equation}
-\label{sec:alpha-step-5}
-
-Let
-\begin{equation}
-\ATh(P):=\alpha_{\mathrm{em}}^{-1}(0;P)
-\label{eq:ATdef}
-\end{equation}
-be the inverse electromagnetic coupling at zero momentum returned by the
-declared map at trial pixel \(P\), and \(\alpha_{\mathrm{in}}(P):=1/\ATh(P)\).
-Conditional on the same-invariant bridge, closure requires
-\(\alpha_{\mathrm{ext}}(P)=\alpha_{\mathrm{in}}(P)\), that is
-\begin{equation}
-\boxed{
-H(P):=P-\varphi-\frac{\sqrt\pi}{\ATh(P)}=0
-}
-\label{eq:H}
-\end{equation}
-or
-\begin{equation}
-\boxed{
-P=G(P):=\varphi+\frac{\sqrt\pi}{\ATh(P)}.
-}
-\label{eq:G}
-\end{equation}
-Sharing one codomain does not make two readings one quantity. The Lean
-module \path{Lean/ObserverPatchHolography/ClosurePreflight.lean} gives two
-readouts into the same real line whose readback square fails to commute
-(\texttt{unitReadouts\_fail\_sameQuantity}), and a seeded readback whose
-fixed point is exactly its supplied seed (\texttt{seededReadback\_fixedPt\_iff}).
-The bridge is therefore a separate premise of every result below.
-
-
-\section{Scale, running and heat closure}
-\subsection{The source map}
-\label{sec:alpha-step-7}
-
-For a trial \(P\), the source map first emits the unification and cell
-scales
-\begin{align}
-M_U(P)&=E_P\,\e^{-2\pi}\,P^{1/6},
-\label{eq:MU}\\
-E_{\mathrm{cell}}(P)&=\frac{E_P}{\sqrt P}=\frac{\hbar c}{\sqrt{a_{\mathrm{cell}}}},
-\label{eq:Ecell}
-\end{align}
-with \(E_P\) the Planck energy of the selected scale certificate. Only the
-ratios of these scales to the anchor scale below enter the couplings.
-
-\subsection{Electroweak transmutation}
-\label{sec:alpha-step-8}
-
-The source branch uses \(\beta_{\mathrm{EW}}=\Nc+1=4\) with \(\Nc=3\). In
-the Standard Model gauge paper the selected exterior matter package contains
-four weak doublets, \(3+1\) from the quark and lepton sectors of one
-generation, so \(\Nc+1\) and the weak-doublet multiplicity name one
-coefficient. The branch defines the transmutation scale
-\begin{equation}
-v(P,\alpha_U)
-=
-E_{\mathrm{cell}}(P)
-\exp\!\left[-\frac{2\pi}{\beta_{\mathrm{EW}}\alpha_U}\right].
-\label{eq:v}
-\end{equation}
-
-The same integer is the inverse plaquette cost of the weak centre. The
-central element \(\operatorname{diag}(1,1,1,-1,-1)\) of the code group
-reverses the sign of the doublet. On the reciprocal seam law some closed
-routes of accepted contacts return the cell unturned and reverse the sign
-of the doublet, so the rotations of the cell act through their double
-cover~\cite{ophseamlaw}. Its shortest generator is
-\(H_3=\operatorname{diag}(0,0,0,i\pi,-i\pi)=2\pi i\,T_3\), with
-\(\operatorname{tr}_5H_3^\dagger H_3=2\pi^2\). For \(\alpha_U=g^2/4\pi\) the
-exponent of Eq.~\eqref{eq:v} is the Gaussian plaquette action of one
-weak-centre flux quantum,
-\begin{equation}
-\frac{2\pi}{\beta_{\mathrm{EW}}\alpha_U}
-=\frac{\operatorname{tr}_5H_3^\dagger H_3}{g^2},
-\end{equation}
-and the shortest generators of the five nontrivial central classes give
-\begin{equation}
-\frac{8\pi^2}{\operatorname{tr}_5H_k^\dagger H_k}
-=\frac{12}{5},\;3,\;4,\;3,\;\frac{12}{5}\qquad(k=1,\dots,5)
-\end{equation}
-\cite{oph-smgr,oph-particle}. The weak-centre reading fixes the integer; the
-prefactor \(E_{\mathrm{cell}}\) and the identification of the scale with the
-electroweak vacuum are the premises of Eq.~\eqref{eq:v}.
-
-\subsection{One-loop gauge running}
-\label{sec:alpha-step-9}
-
-For \(i=1,2,3\), define
-\begin{equation}
-(b_1,b_2,b_3)=\left(\frac{33}{5},\,1,\,-3\right),
-\label{eq:b}
-\end{equation}
-and run the couplings by
-\begin{equation}
-\alpha_i^{-1}(\mu;P,\alpha_U)
-=
-\alpha_U^{-1}
-+
-\frac{b_i}{2\pi}\log\!\left(\frac{M_U(P)}{\mu}\right).
-\label{eq:running}
-\end{equation}
-The triple \((33/5,1,-3)\) is the one-loop MSSM coefficient set. Its census
-requires superpartners beyond the fifteen-state matter carrier, and no
-supersymmetric threshold matching enters this map, so it is a declared
-running proxy.
-
-\subsection{The anchor scale}
-\label{sec:alpha-step-10}
-
-The hypercharge coupling in Standard Model normalization is
-\(\alpha_Y(\mu;P)=\tfrac35\alpha_1(\mu;P)\). The anchor scale is the
-tree-level freeze scale of the neutral weak direction,
-\begin{equation}
-\muZ(\mu;P,\alpha_U)
-=
-\frac{v(P,\alpha_U)}{2}
-\sqrt{4\pi\alpha_2(\mu;P,\alpha_U)+4\pi\alpha_Y(\mu;P,\alpha_U)},
-\label{eq:mZtree}
-\end{equation}
-taken at its self-consistent point
-\begin{equation}
-\mu=\muZ(\mu;P,\alpha_U).
-\label{eq:mZfixed}
-\end{equation}
-
-\subsection{Heat-kernel gauge closure}
-\label{sec:alpha-step-11}
-
-For \(\SU(2)\), the irreducible representations are labeled by \(j=n/2\), \(n=0,1,\ldots,N_2\), with
-\begin{equation}
-d_j=2j+1,
-\qquad
-C_2(j)=j(j+1).
-\label{eq:su2rep}
-\end{equation}
-For \(\SU(3)\), representations are labeled by highest weights \((p,q)\), \(0\le p,q\le N_3\), with
-\begin{align}
-d_{p,q}&=\frac{(p+1)(q+1)(p+q+2)}{2},
-\label{eq:su3dim}\\
-C_2(p,q)&=\frac{p^2+q^2+pq+3p+3q}{3}.
-\label{eq:su3casimir}
-\end{align}
-For a compact group \(G\) in this finite representation cutoff, define
-\begin{align}
-Z_G(t)&=\sum_R d_R\,\e^{-tC_2(R)},\\
-\bar\ell_G(t)&=
-\frac{1}{Z_G(t)}
-\sum_R d_R\,\e^{-tC_2(R)}\log d_R.
-\label{eq:ellbar}
-\end{align}
-The displayed evaluations use the representation cutoffs \(N_2=120\) and
-\(N_3=90\). At the closure arguments below, \(t_2\approx1.3\) and
-\(t_3\approx4.7\), the first omitted terms carry weights below
-\(\e^{-4000}\), and the interval certificate bounds the tails beyond any
-finite cutoff.
-
-The heat-kernel source parameters are
-\begin{equation}
-t_2=4\pi^2\alpha_2(\muZ;P,\alpha_U),
-\qquad
-t_3=4\pi^2\alpha_3(\muZ;P,\alpha_U).
-\label{eq:t23}
-\end{equation}
-In the modular reading of the collar the factor \(4\pi^2\) is the modular period
-times the electric normalization: a sector \(R\) with electric energy
-\((g^2/2)C_2(R)\) at unit distance from the cut has the modular weight
-\(\exp[-2\pi(g^2/2)C_2(R)]=\exp[-4\pi^2\alpha\,C_2(R)]\). The product of modular
-distance and electric energy does not depend on the size of the collar, so the
-scale enters only through the running couplings.
-The pixel-closure equation is
-\begin{equation}
-\boxed{
-\bar\ell_{\SU(2)}(t_2)+\bar\ell_{\SU(3)}(t_3)=\frac{P}{4}.
-}
-\label{eq:pixelclosure}
-\end{equation}
-For a trial \(P\), Eq.~\eqref{eq:pixelclosure} is solved for \(\alpha_U(P)\).
-Its right side \(P/4\) is a declared area reading of one cell; the physical
-region map that would carry an area law is a premise. Hypercharge carries no
-representation entropy: every irreducible representation of \(\mathrm U(1)\)
-has dimension one, so \(\bar\ell_{\mathrm U(1)}(t)=0\) for every \(t\).
-
-The couplings in Eq.~\eqref{eq:t23} are read at the first freeze of the weak
-currents. On a Higgs doublet the quadratic terms of the two charged weak
-directions are \(\pi\alpha_2v^2\) and that of the neutral direction is
-\(\pi(\alpha_2+\alpha_Y)v^2\), so the neutral direction freezes first, at
-the fixed point of Eq.~\eqref{eq:mZfixed}. Above that scale the three weak
-directions enter the collar generator with one coefficient, which is the
-hypothesis of the heat-kernel law \(d_R\,\e^{-tC_2(R)}\); below it the
-surviving generator separates the two members of a doublet. The colour
-factor of the same collar is read at the same scale. The reading has one
-premise: below the anchor the remaining transport and charge terms act on
-the fused label of a collar and on no factor of a single cell.
-
-\subsection{The electroweak anchor}
-\label{sec:alpha-step-12}
-
-Once \(\alpha_U(P)\) and \(\muZ(P)\) are solved, define
-\begin{equation}
-\alpha_{\mathrm{em}}(\muZ^2;P)
-=
-\left(
-\frac{1}{\alpha_2(\muZ;P)}
-+\frac{1}{\alpha_Y(\muZ;P)}
-\right)^{-1},
-\qquad
-\boxed{
-\AZ(P):=\alpha_{\mathrm{em}}^{-1}(\muZ^2;P),
-}
-\label{eq:AZ}
-\end{equation}
-with the weak mixing reading
-\(\sin^2\theta_W(\muZ;P)=\alpha_{\mathrm{em}}(\muZ^2;P)/\alpha_2(\muZ;P)\).
-
-\subsection{Outputs of the chain and the standing of its parts}
-\label{sec:chain-standing}
-
-At \(P=1.6309721\) the chain gives \(1/\alpha_U=24.3166\),
-\(1/\alpha_2(\muZ)=29.605\), \(\alpha_s(\muZ)=0.11834\),
-\(\sin^2\theta_W(\muZ)=0.23074\) and \(1/\alpha_{\rm em}(\muZ)=128.308\). The
-measured couplings at the \(Z\) pole are \(29.58\), \(0.1180(9)\),
-\(0.23122\) and \(127.95\). With the measured couplings the left side of the
-closure is \(0.407641\) against \(P/4=0.407743\).
-
-Three parts of the chain have a source reading: the count \(4\) of the
-transmutation law as the plaquette cost of one weak-centre flux quantum, the
-anchor at the first freeze of the weak currents under one premise on the
-collar generator below it, and the factors \(2\pi\) as the modular period.
-Four parts are declared: the cell scale \(E_{\mathrm{cell}}\), the one-loop
-slopes, the factor \(P^{2/3}\) by which \(M_U\) exceeds
-\(E_{\rm cell}\e^{-2\pi}\), and the collar weight \(d_R\) with unit shape
-number. The chain is evaluated at one loop, and its quoted precision
-requires control of higher-loop and threshold corrections. The chain is
-declared, and its comparisons with the measured couplings are
-retrospective.
-
-
-\section{Electromagnetic transport}
-\subsection{Declared thresholds and the exact one-loop kernel}
-\label{sec:alpha-step-13}
-
-For a fermion threshold \(\vartheta_f\), electric charge \(Q_f\), and multiplicity \(N_f\), define
-\begin{equation}
-K(Q^2;\vartheta_f,Q_f,N_f)
-=
-\frac{2N_fQ_f^2}{\pi}
-\int_0^1 x(1-x)
-\log\!\left(1+\frac{Q^2x(1-x)}{\vartheta_f^2}\right)\dd x.
-\label{eq:kernelint}
-\end{equation}
-With \(z=Q^2/\vartheta_f^2\) and \(a=z/4\), the integral has the closed form
-\begin{equation}
-\int_0^1 x(1-x)\log(1+zx(1-x))\dd x
-=
--\frac{5}{18}
-+\frac{1}{6a}
-+\frac{(2a-1)\sqrt{1+a}\,\operatorname{asinh}(\sqrt a)}
-{6a^{3/2}},
-\label{eq:kernelclosed}
-\end{equation}
-with \(\operatorname{asinh}(\sqrt a)=\log(\sqrt a+\sqrt{1+a})\).
-
-The kernel is exact for any finite list of thresholds. The two trial maps
-use one declared list: three thresholds of unit charge, and two of charge
-\(2/3\) and three of charge \(-1/3\) with colour multiplicity \(\Nc=3\)
-below the anchor. Each threshold is a declared function of \(P\), written
-out in the calculation code~\cite{oph-code}. The unit-charge contribution is
-\begin{equation}
-\Dlep(P)=
-\sum_{k=1}^3K(\muZ(P)^2;\vartheta_{e,k},1,1),
-\label{eq:Dlep}
-\end{equation}
-and the naive contribution of the five coloured thresholds is
-\begin{equation}
-\Delta_q^{\mathrm{naive}}(P)
-=
-\sum_{k=1}^2K(\muZ(P)^2;\vartheta_{u,k},2/3,3)
-+\sum_{k=1}^3K(\muZ(P)^2;\vartheta_{d,k},-1/3,3).
-\label{eq:Dqnaive}
-\end{equation}
-The declared hadronic screening ansatz is
-\begin{equation}
-S_{\mathrm{calc}}(P)=
-1-\frac{\Nc\alpha_3(\muZ;P)}{\pi}.
-\label{eq:Scalc}
-\end{equation}
-Its form is a declared selection and carries no perturbative derivation: the
-leading perturbative correction to quark vacuum polarization is the
-enhancement \(R\to R_0(1+\alpha_s/\pi+\cdots)\) with no \(\Nc\) factor, about
-\(+3.7\) percent at the anchor, while \(S_{\mathrm{calc}}\approx0.887\) is an
-\(11\) percent suppression standing in for confinement cutting off the
-light-quark logarithms. Thus
-\begin{equation}
-\Dcalc(P)
-=
-\Dlep(P)+S_{\mathrm{calc}}(P)\Delta_q^{\mathrm{naive}}(P).
-\label{eq:Dcalc}
-\end{equation}
-
-
-\section{Endpoint calculations}
-\subsection{The source endpoint}
-\label{sec:alpha-step-15}
-
-The calculated endpoint is
-\begin{equation}
-A_{\mathrm{calc}}(P)
-=
-\AZ(P)+\Dcalc(P),
-\qquad
-G_{\mathrm{calc}}(P)
-=
-\varphi+\frac{\sqrt\pi}{A_{\mathrm{calc}}(P)}.
-\label{eq:Gcalc}
-\end{equation}
-The numerical solve of \(G_{\mathrm{calc}}(P_{\mathrm{root}})=P_{\mathrm{root}}\) emits
-\begin{align}
-P_{\mathrm{root}}
-&=
-1.630972095858897376964513903506955628479\ldots,
-\label{eq:Prootnum}\\
-\alphainv_{\mathrm{root}}
-&=
-136.9948351774129372952894294644369028576\ldots.
-\label{eq:alpharoot}
-\end{align}
-The fixed point is interval-certified as existing and unique on its
-interval, with enclosure widths \(6.8\times10^{-28}\) in \(P\) and
-\(7.2\times10^{-24}\) in \(\alpha^{-1}\) and Lipschitz bound \(L\le0.0724\)
-\cite{oph-code}. At the root the anchor and the transport are
-\begin{equation}
-\AZ(P_{\mathrm{root}})
-=
-128.30826805798759734790\ldots,
-\qquad
-\Dcalc(P_{\mathrm{root}})
-=
-8.68656711942533994738\ldots.
-\label{eq:AZroot}
-\end{equation}
-
-The second declared map adds the unified gauge width to the inverse-alpha
-reading,
-\begin{equation}
-A_U(P)=A_{\mathrm{calc}}(P)+\alpha_U(P),
-\qquad
-G_U(P)=\varphi+\frac{\sqrt\pi}{A_U(P)}.
-\label{eq:GU}
-\end{equation}
-Its certified fixed point is \(\alpha^{-1}=137.035660136946577\ldots\), with
-relative residual \(2.5\times10^{-6}\) against the measured endpoint, about
-\(1.6\times10^{4}\) measurement standard deviations.
-
-\subsection{The measured endpoint and the comparison pixel}
-\label{sec:alpha-step-16}
-
-The CODATA/NIST 2022 inverse fine-structure constant \cite{nist-value,nist-wall} is
-\begin{equation}
-A_{\mathrm C}=137.035999177,
-\qquad
-\sigma_A=0.000000021,
-\label{eq:codata}
-\end{equation}
-with concise form \(137.035999177(21)\). The corresponding comparison pixel is
-\begin{equation}
-\Ppub
-=
-\varphi+\frac{\sqrt\pi}{A_{\mathrm C}}
-=
-1.63096820940395932487\ldots
-\label{eq:Ppub}
-\end{equation}
-It differs from \(P_{\mathrm{root}}\) by about \(3.9\times10^{-6}\) because it
-is defined from the measured Thomson endpoint. It is a measured-endpoint
-display, and quantities evaluated at \(\Ppub\) inherit that endpoint by
-definition, while quantities at \(P_{\mathrm{root}}\) are outputs of the
-declared map. The registered conditional primordial tilt
-\(n_s=1-P/48=0.9660214956\ldots\) is evaluated at \(\Ppub\) \cite{ophladder}.
-
-At \(P=\Ppub\) the source point gives
-\begin{equation}
-\AZ(\Ppub)=128.30796547328624820996\ldots,
-\qquad
-\Dcalc(\Ppub)=8.68656784270852840098\ldots.
-\label{eq:AZpub}
-\end{equation}
-The transport required by the measured endpoint is
-\[
-\Dreq(\Ppub)=A_{\mathrm C}-\AZ(\Ppub)=8.72803370371375179003\ldots,
-\]
-so the same-scheme residual at the comparison pixel is
-\begin{equation}
-\Rq(\Ppub)
-=
-\Dreq(\Ppub)-\Dcalc(\Ppub)
-=
-0.04146586100522338905\ldots.
-\label{eq:RQpub}
-\end{equation}
-The endpoint decomposes as
-\begin{equation}
-\ATh(P)
-=
-\AZ(P)+\Dlep(P)+\Dhad(P)+\DEW(P),
-\label{eq:ATsplit}
-\end{equation}
-and the residual is the pure source object
-\begin{equation}
-\Rq(P)
-=
-\Dhad(P)+\DEW(P)
--\bigl[\Dcalc(P)-\Dlep(P)\bigr],
-\label{eq:RQmeaning}
-\end{equation}
-in the same renormalization and endpoint scheme as \(\AZ(P)\). Closing it
-requires a source-derived hadronic spectral calculation.
-
-
-\section{Hadronic transport and identifiability}
-\subsection{The measured hadronic payload}
-\label{sec:pdg-step}
-\label{sec:raw-pdg}
-
-The standard hadronic vacuum-polarization relation is
-\begin{equation}
-\Delta\alpha_{\mathrm{had}}(q^2)
-=
--\frac{\alpha q^2}{3\pi}\,
-\mathrm{P.V.}\!\int \frac{R(s)}{s(s-q^2)}\dd s,
-\label{eq:dispersion}
-\end{equation}
-where \(R(s)\) is the measured ratio of the bare \(e^+e^-\to\mathrm{hadrons}\)
-cross section to the pointlike \(e^+e^-\to\mu^+\mu^-\) cross section. Its
-value at the \(Z\) pole is quoted as \(\Delta\alpha_{\mathrm{had}}^{(5)}(M_Z^2)\),
-for example \((275.7\pm1.0)\times10^{-4}\) from \(e^+e^-\) data \cite{dhmz} and
-\((276.29\pm0.38\pm0.62)\times10^{-4}\) from a perturbative update with
-low-energy cross-section input \cite{erler-ferro}.
-
-Insert the measured payload in place of the screening ansatz. With the
-unit-charge transport
-\[
-\Dlep(\Ppub)=4.30939786645220402713\ldots,
-\]
-form
-\begin{equation}
-A_L=\AZ+\Dlep,
-\qquad
-A_{\mathrm{PDG}}=\frac{A_L}{1-\Delta\alpha_{\mathrm{had}}^{(5)}(M_Z^2)}.
-\label{eq:pdgdiag}
-\end{equation}
-With \(\Delta\alpha_{\mathrm{had}}^{(5)}(M_Z^2)=0.02761\) this gives
-\(A_{\mathrm{PDG}}=136.38289507\ldots\), and the measured endpoint would need
-\(\Delta\alpha_{\mathrm{had,req}}=0.03224434\ldots\). With the KNT19 payload
-\(0.027609\pm0.000112\) \cite{knt19} the same construction gives
-\(\alpha^{-1}(0)=136.3827548\), inside the interval from \(136.3670481\) to
-\(136.3984652\), which excludes the measured value. The corresponding
-same-scheme anchor gap lies in \([0.6199,0.6506]\) inverse-alpha units and
-contains the standard on-shell reference deficit \(0.6309\); both numbers
-measure the same anchor gap, once with the declared transport and once with
-standard running, so their agreement checks the bookkeeping. The data
-machinery for a custom endpoint kernel, with covariance, is public
-\cite{alphaqed}.
-
-In the OPH endpoint convention the hadronic term is a same-current spectral
-functional,
-\begin{equation}
-\Dhad(P)
-=
-\frac{\muZ(P)^2}{3\pi}
-\int_0^\infty \frac{\rho_Q(s;P)}{s[s+\muZ(P)^2]}\dd s,
-\label{eq:ophhadron}
-\end{equation}
-plus the same-scheme finite remainder of Eq.~\eqref{eq:ATsplit}.
-
-\subsection{Two identifiability theorems}
-
-\begin{theorem}[Coarse 24-slot register data do not determine the Thomson residual]
-The specified OPH source objects \(P\), \(\alpha_U(P)\), \(N_c=3\), \(N_g=3\), and the
-24-slot repair-register count do not determine the exact low-energy Thomson residual.
-\end{theorem}
-
-\begin{proof}
-The hadronic endpoint contribution is Eq.~\eqref{eq:ophhadron} up to the
-same-scheme finite remainder. Its kernel
-\[
-K_P(s)=\frac{\muZ(P)^2}{3\pi s[s+\muZ(P)^2]}
-\]
-is strictly decreasing on positive support. For \(s_1\ne s_2\) the positive
-measures \(\rho_1=M\delta(s-s_1)\) and \(\rho_2=M\delta(s-s_2)\) have equal
-total weight, the same register count and the same electroweak branch data,
-while \(\int K_P\rho_1=MK_P(s_1)\ne MK_P(s_2)=\int K_P\rho_2\). Moving a
-positive atom toward zero or toward infinity makes its moment arbitrarily
-large or small, so a quantitative scale bound needs additional support or
-moment assumptions.
-\end{proof}
-
-\begin{theorem}[Tautological 24-Jacobi realization]
-For any positive residual \(R>0\), there is an exact 24-point Jacobi/Stieltjes representation that
-reproduces \(R\). Such a representation is non-predictive unless its nodes, weights,
-normalization, and finite remainder are emitted by OPH source rules before comparison with the
-Thomson endpoint.
-\end{theorem}
-
-\begin{proof}
-Fix \(m>0\). Choose pairwise distinct positive spectral nodes
-\(s_1,\ldots,s_{24}>0\) and positive normalized weights
-\(u_j>0\) with \(\sum_j u_j=1\). The finite inverse Stieltjes/Favard construction gives a
-positive \(24\times24\) Jacobi matrix \(J_{24,Q}\) whose \(e_1\)-spectral measure is
-\(\sum_{j}u_j\delta(s-s_j)\), so \(e_1^\top f(J_{24,Q})e_1=\sum_{j}u_j f(s_j)\)
-for every function \(f\) on the spectrum. Distinctness makes the moment
-inner product nondegenerate through degree 23, so the Jacobi matrix has 24
-sites with positive off-diagonals. Define
-\[
-D(J_{24,Q};m)
-=
-e_1^\top\!\left[J_{24,Q}^{-1}-(J_{24,Q}+m^2I)^{-1}\right]e_1
-=
-\sum_{j=1}^{24}u_j\left(\frac1{s_j}-\frac1{s_j+m^2}\right)>0.
-\]
-For any same-scheme finite remainder \(\Xi_Q<R\), set
-\(\omega_Q=3\pi(R-\Xi_Q)/D(J_{24,Q};m)\). Then
-\[
-\frac{\omega_Q}{3\pi}
-e_1^\top\!\left[J_{24,Q}^{-1}-(J_{24,Q}+m^2I)^{-1}\right]e_1
-+\Xi_Q
-=R.
-\]
-The freedom in \(s_j\), \(u_j\), \(\omega_Q\) and \(\Xi_Q\) makes this a
-back-solving theorem.
-\end{proof}
-
-The source-side object needed for a final endpoint theorem is therefore
-\begin{equation}
-\Rq(P)
-=
-\frac{\omega_Q(P)}{3\pi}
-e_1^\top\!\left[
-J_{24,Q}(P)^{-1}
--
-\bigl(J_{24,Q}(P)+\muZ(P)^2I\bigr)^{-1}
-\right]e_1
-+\Xi_Q(P),
-\label{eq:sourceJ24Q}
-\end{equation}
-or equivalently a source-emitted spectral density \(\rho_Q(s;P)\) with its
-same-scheme finite remainder, emitted by a dependency graph with no path
-from the measured Thomson endpoint into \(J_{24,Q}\), \(\omega_Q\), \(\Xi_Q\)
-or \(\rho_Q\). This two-current marginal closes the running-coupling
-transport only; the four-current and transition amplitudes of other
-hadronic precision observables need further spectral data from the same
-source law.
-
-
-\section{The conditional physical theorem}
-\label{sec:alpha-step-21}
-
-\begin{theorem}[OPH fine-structure endpoint, conditional pure source form]
-Assume:
-\begin{enumerate}[label=(\roman*)]
-\item the OPH overlap-consistency branch emits the source map \(P\mapsto \AZ(P)\) by Eqs.~\eqref{eq:MU}--\eqref{eq:AZ};
-\item the Ward-projected \(\U(1)_Q\) transport theorem emits a same-scheme endpoint map
-\[
-\ATh(P)=\AZ(P)+\Dlep(P)+\Dhad(P)+\DEW(P);
-\]
-\item a target-independent source law selects this source and transport map from the admitted map family;
-\item a typed same-quantity bridge identifies \((P-\varphi)/\sqrt\pi\) and \(1/\ATh(P)\) as readings of one physical screen cell, with \(1/\ATh(P)\) identified as its Thomson-limit electromagnetic coupling;
-\item \(G(P)=\varphi+\sqrt\pi/\ATh(P)\) is a self-map and a contraction on a nonempty closed branch interval \(I\subset\mathbb R\);
-\item the interval image contains the root and the residual bound is certified.
+\begin{enumerate}
+\item Seen from outside, a cell of area \(P\), measured in Planck areas, shows the coupling
+\((P-\varphi)/\sqrt\pi\) with the golden ratio \(\varphi\). \tagSupplied
+\item Seen from inside, it answers to a charge with the strength \(1/A(P)\), where \(A\) is a chain of declared steps: an
+area rule at the cell's edge, the change of couplings with scale, and the screening by charges. \tagSupplied
+\item Both readings belong to one cell, so \(P=\varphi+\sqrt\pi/A(P)\). \tagSupplied
+\item The chain contains only pure numbers. No unit of length or energy enters (Lemma~\ref{lem:pure}). \tagProved
+\item For each of two declared chains the equation has exactly one solution (Theorem~\ref{thm:unique}). \tagProved
+\item Neither solution is the measured constant (Section~\ref{sec:compare}). \tagProved
+\item The response of the model's own electric current has to be read on its records to replace the declared chain. \tagOpen
 \end{enumerate}
-Then there is a unique \(P_\star\in I\) satisfying \(G(P_\star)=P_\star\), and the fine-structure constant on that branch is
+
+\paragraph{Where it belongs in Observer Patch Holography.} The basic equation of this theory is self-reference,
+\(T(U)=U\): a universe is a solution when it gives itself back. This paper treats its smallest case. One cell, read from
+outside and from inside, has to give one number.
+
+\input{tex_fragments/THE_MODEL.tex}
+
+\section{Two readings of one cell}
+\label{sec:readings}
+
+\begin{intuition}
+Weigh an apple and measure its width. If both numbers are to describe one apple, they are tied together by what apples are
+made of. Here the two instruments are very different. One measures area from far away. The other sits inside and asks how
+strongly charges feel each other. That both look at the same cell is the one assumption that turns two numbers into an
+equation.
+\end{intuition}
+
+\paragraph{From outside.} Let \(P\) be the area of the cell in units of the squared Planck length. The outside reading is
+declared as
+\begin{equation}
+\alpha_{\rm out}(P)=\frac{P-\varphi}{\sqrt\pi},\qquad \varphi=\frac{1+\sqrt5}2 .
+\label{eq:out}
+\end{equation}
+The golden ratio solves \(\varphi=1+1/\varphi\). A cell of this area is balanced against itself and shows no coupling. Only the surplus
+\(P-\varphi\) counts, in the natural width \(\sqrt\pi\) of a bell curve.
+
+\paragraph{From inside.} Two unit charges at a large distance act on each other with a strength that does not depend on
+units, the fine-structure constant. Let \(A(P)\) be its inverse as computed from a trial area \(P\) by the chain of
+Section~\ref{sec:chain}, so that \(\alpha_{\rm in}(P)=1/A(P)\).
+
+\paragraph{One cell.} If both readings belong to one cell, \(\alpha_{\rm out}(P)=\alpha_{\rm in}(P)\), which is
+\begin{equation}
+P=\varphi+\frac{\sqrt\pi}{A(P)} .
+\label{eq:loop}
+\end{equation}
+That the two readings concern one quantity is a premise. Two instruments with the same scale on their dial need not measure
+the same thing.
+
+\section{The inside reading, step by step}
+\label{sec:chain}
+
+\begin{intuition}
+Start at the edge of the cell, where three forces have one common strength. Walk outwards. With every step in scale the
+three strengths drift apart at fixed rates. At a certain distance the weak force drops out, and what is left over is
+electricity. Further out, charged pairs in the vacuum swing around and weaken the charge a little more. The number at the
+end of the walk is the inside reading. The length of the walk is itself fixed by the strengths along the way.
+\end{intuition}
+
+The chain has two unknowns besides \(P\): the inverse common coupling \(x=1/\alpha_U\) at the start and the number \(L\) of
+\(\e\)-folds of scale from the start to the point where the weak force drops out. Table~\ref{tab:declared} lists every declared
+piece.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}L{0.24\textwidth}L{0.70\textwidth}@{}}
+\toprule
+Declared piece & Formula \\
+\midrule
+Scales of cell and start & \(E_{\rm cell}=E_P/\sqrt P\) and \(M=E_P\,\e^{-2\pi}P^{1/6}\), with the Planck energy \(E_P\) \\
+Drift of the couplings & \(\alpha_i^{-1}=x+\frac{b_iL}{2\pi}\) with \((b_1,b_2,b_3)=(\frac{33}5,1,-3)\), \(\alpha_Y=\frac35\alpha_1\) \\
+End of the weak force & \(\mu=\frac v2\sqrt{4\pi(\alpha_2+\alpha_Y)}\) with \(v=E_{\rm cell}\,\e^{-2\pi x/4}\), couplings taken at \(\mu=M\e^{-L}\) \\
+Area rule at the edge & \(\bar\ell_{\SU(2)}(4\pi^2\alpha_2)+\bar\ell_{\SU(3)}(4\pi^2\alpha_3)=P/4\) \\
+Screening by charges & eight thresholds \(\vartheta_j=c_jv\) and the one-loop response \eqref{eq:screen} \\
+Reduction for colour & factor \(S=1-3\alpha_3/\pi\) on the five coloured thresholds \\
+Second chain & adds the common coupling \(1/x\) to \(A\) \\
+\bottomrule
+\end{tabular}
+\caption{What is declared. The slopes \(b_i\) are the one-loop values of the minimal supersymmetric extension of the Standard
+Model, used as a trial. The factor \(S\) stands in for the strong force at long distances and has no derivation.}
+\label{tab:declared}
+\end{table}
+
+In the area rule every edge of the cell carries a charge state \(R\) of a group, of size \(d_R\) and with Casimir number \(C_R\), with the weight
+\(d_R\,\e^{-tC_R}\). The average logarithm of the size is
+\begin{equation}
+\bar\ell_G(t)=\frac{\sum_Rd_R\,\e^{-tC_R}\log d_R}{\sum_Rd_R\,\e^{-tC_R}} .
+\label{eq:ell}
+\end{equation}
+For \(\SU(2)\) the states are \(n=0,1,2,\ldots\) with \(d=n+1\) and \(C=\frac n2(\frac n2+1)\). For \(\SU(3)\) they are pairs
+\((p,q)\) with \(d=\frac12(p+1)(q+1)(p+q+2)\) and \(C=\frac13(p^2+q^2+pq)+p+q\). A weak coupling means a small \(t\) and lively
+edges, a strong one means that almost every edge is neutral and \(\bar\ell\) is small.
+
+A threshold of charge \(Q\), multiplicity \(N\) and size \(c\) adds to the inverse coupling
+\begin{equation}
+K(c;Q,N)=\frac{2NQ^2}\pi\int_0^1y(1-y)\log\bigl(1+z\,y(1-y)\bigr)\,dy,\qquad z=\frac{\mu^2}{\vartheta^2}=\frac{\pi(\alpha_2+\alpha_Y)}{c^2} .
+\label{eq:screen}
+\end{equation}
+The eight declared sizes are
 \[
-\alpha(0)=\frac{1}{\ATh(P_\star)}=\frac{P_\star-\varphi}{\sqrt\pi}.
+\begin{array}{ll}
+Q=1,\ N=1: & c=2.0703011\times10^{-6},\ 4.2807682\times10^{-4},\ 7.1994160\times10^{-3},\\[2pt]
+Q=\frac23,\ N=3: & c=6^{-6}/\sqrt2,\ 6^{-3}/\sqrt2,\\[2pt]
+Q=-\frac13,\ N=3: & c=6^{-6}/\sqrt2,\ 6^{-4}/\sqrt2,\ 6^{-2}/\sqrt2 .
+\end{array}
 \]
-\end{theorem}
+The three values for \(Q=1\) are rounded from \(c_k=2^{-1/3}6^{-14/3}\,r_k^2/(r_0r_1r_2)^{2/3}\) with
+\(r_k=1+\sqrt2\cos(\frac29+\frac{2\pi k}3)\).
+
+\begin{lemma}[Only pure numbers]
+\label{lem:pure}
+The chain is the pair of equations
+\begin{align}
+L&=-2\pi+\tfrac23\log P+\tfrac\pi2x-\tfrac12\log\bigl[\pi(\alpha_2+\alpha_Y)\bigr],
+\label{eq:L}\\
+\tfrac P4&=\bar\ell_{\SU(2)}(4\pi^2\alpha_2)+\bar\ell_{\SU(3)}(4\pi^2\alpha_3)
+\label{eq:close}
+\end{align}
+for \(x\) and \(L\), with
+\(\alpha_2^{-1}=x+\frac L{2\pi}\), \(\alpha_Y^{-1}=\frac53x+\frac{11L}{2\pi}\), \(\alpha_3^{-1}=x-\frac{3L}{2\pi}\), followed by
+\begin{equation}
+A=\tfrac83x+\tfrac6\pi L+\sum_{Q=1}K+S\sum_{Q\ne1}K .
+\label{eq:A}
+\end{equation}
+Neither the Planck energy nor any other unit appears.
+\end{lemma}
 
 \begin{proof}
-By assumption (v), \(I\) is nonempty and complete in the Euclidean metric,
-and \(G:I\to I\) is a contraction. Banach's fixed-point theorem gives a
-unique \(P_\star\in I\) with \(G(P_\star)=P_\star\), and Eq.~\eqref{eq:G}
-gives \((P_\star-\varphi)/\sqrt\pi=1/\ATh(P_\star)\). The left side is
-\(\alpha_{\mathrm{ext}}(P_\star)\) and the right side is
-\(\alpha_{\mathrm{in}}(P_\star)\). Assumptions (iii)--(iv) select this map and
-identify their common value with the Thomson-limit coupling \(\alpha(0)\).
+From the table \(M/E_{\rm cell}=\e^{-2\pi}P^{2/3}\) and \(E_{\rm cell}/v=\e^{\pi x/2}\), and
+\(\mu/v=\sqrt{\pi(\alpha_2+\alpha_Y)}\). Since \(L=\log(M/\mu)\), taking logarithms gives \eqref{eq:L}. The electric
+coupling below the weak scale is \(\alpha_2^{-1}+\alpha_Y^{-1}=\frac83x+\frac{12}{2\pi}L\), the first two terms of \eqref{eq:A}. In
+\eqref{eq:screen} the scale \(v\) cancels because every threshold is a fixed multiple of it.
 \end{proof}
 
-Assumptions (v)--(vi) have a direct interval form: on a nonempty closed
-interval \(I\) where interval arithmetic certifies \(G(I)\subseteq I\) and
-\(|G'|\le L<1\), the Banach theorem gives existence and uniqueness in \(I\).
-The public certificate \cite{oph-code} proves \(G(I)\subseteq\operatorname{int}(I)\)
-and \(L\le0.0724\) for both declared maps, in mean-value form with outward
-rounding on every elementary operation (\texttt{mpmath.iv}) and with the
-\(\SU(2)\) and \(\SU(3)\) tails bounded by geometric majorants, so the
-enclosure covers the infinite-cutoff sums. On the analytic domain
-\(\alpha^{-1}\in[100,200]\) a second certificate gives \(\sup|g'|<1\) on all
-256 pieces for both maps, and an extension certificate over the declared
-solver windows (\(\alpha_U\in[0.02,0.08]\) and
-\(\ln(M_U/\muZ)\in[0,50]\)) shows that every window-consistent fixed point lies
-inside the solver interval. Each declared map therefore has exactly one fixed
-point on its maximal analytic domain. The certificates concern the declared
-maps and relate neither root to the measured constant; both roots lie outside
-the measured comparison basin.
+At the first solution below, \(x=24.3166\), \(L=33.2297\), the first two terms of \(A\) give \(128.3083\) and the screening
+gives \(8.6866\).
 
-A source-only theorem requires a source-derived Ward-current spectral
-measure, the source Jacobi kernel, electromagnetic normalization, a
-same-scheme finite remainder, a target-independent rule selecting one
-physical map, a typed construction identifying its two sides as one
-quantity, a dependency graph excluding the Thomson target, a full
-contraction interval for the selected map, and a prediction interval
-narrower than the direct measurement. For the rubidium recoil result
-\(\alpha^{-1}=137.035999206(11)\) of Morel, Yao, Cladé and
-Guellati-Khélifa \cite{morel2020} this means
-\[
-\operatorname{rad}(\alpha_{\mathrm{pred}}^{-1})<1.1\times10^{-8}
-\]
-in inverse-alpha units.
+\section{Exactly one solution}
+\label{sec:unique}
 
-The fixed-point calculation runs from the code directory of
-\cite{oph-code}. The commands
-\begin{verbatim}
-python3 derive_p.py
-python3 derive_p.py --no-hadron-closure
-python3 fine_structure_fixed_point_demo.py --compare-alpha-inv 137.035999177
-\end{verbatim}
-print the chain, the source value, and the comparison with the measured
-hadronic payload of Section~\ref{sec:raw-pdg}.
+\begin{intuition}
+Assume the coupling is one two-hundredth, and the inside answers \(1/136.7\). Assume it is one hundredth, and the inside
+answers \(1/137.4\). The assumption was changed by a factor of two, the answer by half a percent. The reason is the large
+number itself. The area depends on the coupling only through \(\sqrt\pi/A\), and when \(A\) is above a hundred, one whole
+unit more in \(A\) changes the area by only a ten-thousandth. A loop that damps every change so strongly forgets where it
+started.
+\end{intuition}
 
-\input{../paper/tex_fragments/ENTANGLED_PAIR_ALPHA_CANDIDATE.tex}
+First the chain itself has to give one answer. We look for solutions in the declared window
+\begin{equation}
+\tfrac1{50}\le\alpha_U=\tfrac1x\le\tfrac2{25},\qquad 0\le L\le50 .
+\label{eq:window}
+\end{equation}
 
+\begin{lemma}[The chain has one answer]
+\label{lem:inner}
+For every \(P\) with \(0<P\le1.8\) the window \eqref{eq:window} contains at most one solution \((x,L)\) of \eqref{eq:L} and
+\eqref{eq:close} with \(\alpha_3>0\).
+\end{lemma}
 
-\section{Scope of a physical conclusion}
+\begin{proof}
+\emph{The length \(L\) is a function of \(x\).} In the window \(\alpha_2\le\frac1x\le0.08\) and
+\(\frac53\alpha_Y\le\frac1x\le0.08\). The derivative of (left side minus right side) of \eqref{eq:L} in \(L\) is
+\(1-\frac{\alpha_2^2+11\alpha_Y^2}{4\pi(\alpha_2+\alpha_Y)}\ge1-\frac{11\cdot0.048}{4\pi}>0.957\), so there is at most one \(L\) for
+each \(x\), and along the solutions \(0<L'(x)\le(\frac\pi2+0.04)/0.957<1.69\).
 
-The equation $P=\varphi+\sqrt\pi/\ATh(P)$ supplies a fixed-point test for a
-specified return map. The certificates establish existence and uniqueness
-for the declared maps; identifying $\ATh$ with the physical Thomson response
-is a separate step. A physical result requires the same current and
-interaction to generate the Ward-projected spectral measure, with consistent
-thresholds, finite matching, clock units and a same-cell map. The comparison
-coordinate $\Ppub$ and the residual $\Rq(\Ppub)$ are calibrations against
-the measured endpoint.
+\emph{All couplings fall with \(x\).} Hence \((\alpha_2^{-1})'>1\) and \((\alpha_3^{-1})'\ge1-\frac{3\cdot1.69}{2\pi}>0.19\).
 
-The calibrated cell area of the screen is the gauge-width root of this
-paper: the certified fixed point \(\alpha^{-1}=137.0356601\ldots\) sits at
-\(P_\star=1.6309682414\). That value sets the area
-\(A_{202}=20\cdot4^{202}P_\star\ell_P^2\) of the level-202 sphere on which the
-executable model places our Universe. With the identification of the screen
-as one de Sitter horizon it gives
-\(\Lambda=12\pi/A_{202}=1.070823\times10^{-52}\,\mathrm m^{-2}\) and the vacuum
-rate \(H_\Lambda=55.26745\,\mathrm{km\,s^{-1}\,Mpc^{-1}}\), which freely falling
-observers on the vacuum branch read as the relative acceleration
-\(\ddot a/a=H_\Lambda^2\) on their own clocks~\cite{ophdesitter}. These values
-hardly depend on which pixel of this paper is used. The source-map root lies
-\(2.36\times10^{-6}\) above \(P_\star\) in relative terms and the comparison
-pixel \(2.0\times10^{-8}\) below it, so \(\Lambda\) moves by at most
-\(2.4\times10^{-6}\) and \(H_\Lambda\) by \(1.2\times10^{-6}\), about a tenth of
-the relative uncertainty \(2.2\times10^{-5}\) that the Planck length alone
-gives \(\Lambda\). The cosmological values therefore test the cell area and
-the horizon identification by themselves. A determination of \(\alpha\) from
-the same cell additionally needs the same-cell bridge and the Thomson-limit
-transport of Section~\ref{sec:alpha-step-1}.
+\emph{The right side of \eqref{eq:close} grows with \(x\), as long as \(t_3=4\pi^2\alpha_3\ge2\).} The derivative of \(\bar\ell_G\) in \(t\) is
+minus the covariance of \(C\) and \(\log d\) in the weights \(d\,\e^{-tC}\). For \(\SU(2)\) both grow with \(n\), so the
+covariance is positive. For \(\SU(3)\) every state except the neutral one has \(C\ge\frac43\). The mean of \(C\log d\) is
+therefore at least \(\frac43\) times the mean of \(\log d\), and the covariance is positive whenever the mean of \(C\) is below \(\frac43\).
+This mean falls with \(t\) and is \(0.4618\) at \(t=2\).
+
+\emph{For \(t_3<2\) there is no solution.} Every state except the neutral one has \(d\ge3\) for \(\SU(3)\) and \(d\ge2\) for
+\(\SU(2)\), so \(\bar\ell\ge\log3\,(1-1/Z)\) and \(\bar\ell\ge\log2\,(1-1/Z)\) with the sums \(Z\) of the weights, which fall with \(t\). At
+\(t_3=2\) and at the largest possible \(t_2=4\pi^2\cdot0.08\) they are \(1.4528\) and \(1.1926\). The right side of
+\eqref{eq:close} is therefore above \(0.45\ge P/4\).
+
+The solutions \((x,L(x))\) of \eqref{eq:L} in the window with \(\alpha_3>0\) and \(t_3\ge2\) belong to an interval of \(x\),
+because \(L(x)\) and \(\alpha_3^{-1}\) increase. On it a strictly increasing function meets the value \(P/4\) at most once.
+\end{proof}
+
+\begin{theorem}[One solution for each declared chain]
+\label{thm:unique}
+Consider the equations \eqref{eq:loop}, \eqref{eq:L}, \eqref{eq:close} for the unknowns \(P>0\) and \((x,L)\) in the window
+\eqref{eq:window}, with \(A\) from \eqref{eq:A} for the first chain and \(A+\frac1x\) in its place for the second. Each
+chain has exactly one solution. The solutions are
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+ & area \(P\) & inverse coupling \(\alpha^{-1}\) \\
+\midrule
+first chain & \(1.630972095858897376964513\ldots\) & \(136.99483517741293729528\ldots\) \\
+second chain & \(1.630968241404526601762525\ldots\) & \(137.03566013694657656887\ldots\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+Starting from any coupling between \(\frac1{200}\) and \(\frac1{100}\), repeated rounds of the loop converge to the solution,
+and every round divides the error by more than three.
+\end{theorem}
+
+\begin{intuition}
+Once the chain is given, nothing is left to choose. There is one value at which the cell agrees with itself, and the loop
+finds it from any start. Another chain has another value, again only one. So a number that looks like a free setting can be
+the fixed point of a loop, and what has to be found out is the loop.
+\end{intuition}
+
+\begin{proof}
+The proof is computer-assisted. Every number is replaced by an interval that contains it, and every operation rounds
+outwards, so each inequality below is a theorem about the exact functions. The sums \eqref{eq:ell} are cut at \(n\le120\)
+and \(p,q\le90\), and the missing terms are bounded by geometric series and added to the intervals.
+
+\emph{No solution far away.} The range \(0.02\le\alpha_U\le0.08\) is cut into \(78\) pieces. On each piece the equations
+\eqref{eq:L} and \eqref{eq:close} confine \(L\), \(P\) and \(A\). On \(75\) pieces this leaves no \(L\) in the window or no
+\(P\) that satisfies \eqref{eq:loop}. The other three lie in \(0.041\le\alpha_U\le0.0412\), and there every solution has
+\(0.0054<\alpha<0.0099\). Here \(\alpha_3>0\) and \(P>0\) hold at every possible solution.
+
+\emph{At most one solution.} For \(0.005\le\alpha\le0.01\) the area \(P=\varphi+\sqrt\pi\,\alpha\) is below \(1.64\), so by
+Lemma~\ref{lem:inner} the chain gives a single value \(g(\alpha)=1/A\). On each of \(256\) equal pieces of this range the
+interval computation shows that \(g\) exists and is differentiable, and that \(|g'|\le0.3041\). If \(g(\alpha)=\alpha\) and
+\(g(\beta)=\beta\) with \(\alpha\ne\beta\), the mean value theorem gives \(|\alpha-\beta|\le0.3041\,|\alpha-\beta|\), a
+contradiction.
+
+\emph{At least one.} On an interval of half width \(4\times10^{-6}\) around the first value the computation shows that \(g\) maps the
+interval into its own interior, with \(|g'|\le0.0725\), and the same holds around the second value for the second chain. By Banach's fixed-point theorem there is a solution
+inside. Repeating the step on ever smaller intervals gives an enclosure of width \(7\times10^{-28}\) for \(P\) and
+\(8\times10^{-24}\) for \(\alpha^{-1}\), from which the digits are read.
+
+\emph{Convergence.} Both solutions \(\alpha_*\) lie between \(0.00729\) and \(0.00730\), so \(|g(\alpha)-\alpha_*|\le0.3041\,|\alpha-\alpha_*|\)
+keeps the sequence inside the range and shrinks the error.
+\end{proof}
+
+\section{Comparison with the measured constant}
+\label{sec:compare}
+
+\begin{intuition}
+The second chain comes close. That means less than it seems. Somebody who knows the answer and may choose the steps can
+always come close. What would count is a chain that is read off the cell before anybody compares it with the answer. Then a
+miss would refute the idea, and a hit would support it.
+\end{intuition}
+
+The measured value is \(\alpha^{-1}=137.035999177(21)\)~\cite{nist2022}. A single precise experiment gives
+\(137.035999206(11)\)~\cite{morel2020}.
+
+\begin{center}
+\begin{tabular}{@{}L{0.46\textwidth}ll@{}}
+\toprule
+Inside reading & \(\alpha^{-1}\) & minus measured value \\
+\midrule
+First chain & \(136.994835\) & \(-0.0412\) \\
+Second chain, with the common coupling added & \(137.035660\) & \(-0.00034\) \\
+First chain with measured screening by the strong force & \(136.3828\) & \(-0.65\) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+All three are excluded: the measurement is accurate to \(0.00000002\). The second chain misses by \(2.5\) parts in a
+million, which is sixteen thousand times the experimental uncertainty. The measured value was known when the chains were
+written down, so closeness is no evidence for a chain. The third line replaces the declared contribution of the five
+coloured thresholds by the value measured in collisions of electrons and positrons~\cite{knt2020}. It lies between
+\(136.367\) and \(136.399\). With the measured screening a gap of \(0.65\) remains. It belongs to the other steps of the chain, and the factor \(S\) hides most of it.
+
+The root \(P=1.6309682414\) of the second chain serves as the calibrated cell area in other papers of this series. The two roots differ by
+\(2.4\) parts in a million, so at the precision of those papers nothing depends on which of them is used.
+
+\section{What is proved and what would be measured}
+
+\begin{intuition}
+A cell that must agree with itself has no freedom left. What remains to be found is how it really answers from inside. That
+is a matter of reading records: put a region under a weak, slowly varying electric influence and count how much charge
+moves across its edge.
+\end{intuition}
+
+Equation \eqref{eq:loop} with a declared chain has exactly one solution in the declared window, and the digits printed above are
+proved. Supplied are the outside reading,
+all rows of Table~\ref{tab:declared} and the premise that both readings concern one cell. Self-reference alone does not settle
+which chain is the right one: every chain that closes is consistent, and a measurement has to decide.
+
+In the model every contact writes the charge that it transfers on the seam between two cells, so observers who surround a
+region can count its charge from the seam readings alone. The link that remains is to read, on these records, how strongly
+the electric current of the seams responds to an influence that varies slowly in space and time, in units of the model's
+smallest charge. This number would replace the declared chain, and equation \eqref{eq:loop} would become a test.
+
+\section*{Where to check each step}
+\begin{center}\small
+\begin{tabular}{@{}p{0.46\textwidth}ll@{}}
+\toprule
+Step & Kind & Source \\
+\midrule
+The chain of Table~\ref{tab:declared} & supplied & \coderef{P_derivation/paper_math.py}{program of the chain} \\
+Pure numbers and one answer, Lemmas \ref{lem:pure} and \ref{lem:inner} & proof & this paper \\
+No solution far away, Theorem~\ref{thm:unique} & interval proof & \coderef{P_derivation/global_uniqueness_extension_certificate.py}{program}, \coderef{P_derivation/runtime/p_global_uniqueness_extension_certificate_2026-07-17.json}{output} \\
+At most one solution, Theorem~\ref{thm:unique} & interval proof & \coderef{P_derivation/global_uniqueness_certificate.py}{program}, \coderef{P_derivation/runtime/p_global_uniqueness_certificate_2026-07-14.json}{output} \\
+Existence and digits, Theorem~\ref{thm:unique} & interval proof & \coderef{P_derivation/interval_contraction_certificate.py}{program}, \coderef{P_derivation/runtime/p_interval_contraction_certificate_2026-07-14.json}{output} \\
+Measured screening, Section~\ref{sec:compare} & data & \coderef{P_derivation/empirical_thomson_endpoint.py}{program} \\
+Two readings with one scale can differ, Section~\ref{sec:readings} & Lean & \leanref{ObserverPatchHolography/ClosurePreflight}{unitReadouts\_fail\_sameQuantity} \\
+\bottomrule
+\end{tabular}
+\end{center}
 
 \section*{Declarations}
-
-\textbf{Funding declaration.} This work received no funding.
-
-\textbf{Consent to Participate declaration.} Not applicable.
-
-\textbf{Consent to Publish declaration.} Not applicable.
-
-\textbf{Author Contribution declaration.} Bernhard M\"uller conceived the OPH fine-structure fixed-point formulation, prepared the mathematical derivation, wrote and checked the numerical calculation, wrote the manuscript, and prepared the reproducibility materials. Alexander Osika contributed conceptual framing, manuscript review, and approval of the final manuscript.
-
-\textbf{Data Availability declaration.} This work generates no experimental data. The manuscript cites the 2022 CODATA/NIST inverse fine-structure constant \cite{nist-value,nist-2022}, public hadronic cross-section and vacuum-polarization references \cite{pdg-xsect,dhmz,knt19}, and the OPH source materials cited below. The TeX source, OPH paper sources, and fixed-point calculation code are available in the public repository \cite{oph-code}.
-
-\textbf{Code Availability declaration.} The fixed-point code and runtime artifacts are available in the public repository \cite{oph-code}.
-
-\textbf{Ethics declaration.} Not applicable.
-
-\textbf{Competing Interests declaration.} The authors declare no competing interests.
-
-\begin{thebibliography}{99}
-
-\bibitem{oph-smgr}
-B.\ M\"uller, M.\ Poneder, A.\ Osika, K.\ Xue, P.\ Nguyen, D.\ Matscheko, and D.\ A.\ Friedman,
-\emph{Standard Model Gauge Structure under Complete-Response and Observer-Transport Premises}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf}.
-
-\bibitem{oph-particle}
-B.\ M\"uller, M.\ Poneder, A.\ Osika, K.\ Xue, and D.\ A.\ Friedman,
-\emph{Particles from Observer Consistency: Defect Classes, Statistics and the Excitations of the Reciprocal Seam Law}.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_the_particle_zoo_from_observer_consistency.pdf}.
-
-\bibitem{oph-code}
-OPH fixed-point calculation code,
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/P_derivation}.
-Primary files:
-\path{derive_p.py},
-\path{fine_structure_fixed_point_demo.py},
-\path{interval_contraction_certificate.py}.
-
-\bibitem{ophladder}
-FloatingPragma,
-\emph{The frozen-prediction register}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/claims/frozen_prediction_register.json}.
-
-\bibitem{ophmodel}
-B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
-\emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law,
-Agreed Journals and What Observers Measure}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}.
-
-\bibitem{ophseamlaw}
-FloatingPragma,
-\emph{The reciprocal seam law: specification and observer records}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5}.
-
-\bibitem{ophdesitter}
-B.\ M\"uller,
-\emph{The de Sitter Time-Advance Sign from a Finite Screen with Fixed Capacity}, 2026.
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/extra/de_sitter_time_advance_sign_from_fixed_screen_capacity.pdf}.
-
-\bibitem{dhmz}
-M.\ Davier, A.\ Hoecker, B.\ Malaescu, and Z.\ Zhang,
-\emph{Reevaluation of the Hadronic Contributions to the Muon \(g-2\) and to \(\alpha(M_Z)\)},
-Eur.\ Phys.\ J.\ C \textbf{71}, 1515 (2011).
-\url{https://arxiv.org/abs/1010.4180}.
-
-\bibitem{knt19}
-A.\ Keshavarzi, D.\ Nomura, and T.\ Teubner,
-\emph{The \(g-2\) of charged leptons, \(\alpha(M_Z^2)\) and the hyperfine splitting of muonium},
-Phys.\ Rev.\ D \textbf{101}, 014029 (2020).
-\url{https://arxiv.org/abs/1911.00367}.
-
-\bibitem{morel2020}
-L.\ Morel, Z.\ Yao, P.\ Cladé, and S.\ Guellati-Khélifa,
-\emph{Determination of the fine-structure constant with an accuracy of 81 parts per trillion},
-Nature \textbf{588}, 61--65 (2020).
-\url{https://doi.org/10.1038/s41586-020-2964-7}.
-
-\bibitem{erler-ferro}
-J.\ Erler and R.\ Ferro-Hernandez,
-\emph{Perturbative contributions to \(\Delta\alpha^{(5)}(M_Z^2)\)}.
-\url{https://arxiv.org/abs/2308.05740}.
-
-\bibitem{pdg-xsect}
-Particle Data Group,
-\emph{Data files and plots of cross-sections and related quantities in the Review of Particle Physics}.
-\url{https://pdg.lbl.gov/current/xsect/}.
-
-\bibitem{alphaqed}
-F.\ Jegerlehner,
-\emph{Software packages alphaQED and pQCDAdler}.
-\url{https://people.physik.hu-berlin.de/~fjeger/software.html}.
-
-\bibitem{nist-value}
-NIST,
-\emph{CODATA Value: inverse fine-structure constant},
-2022 CODATA recommended value.
-\url{https://physics.nist.gov/cgi-bin/cuu/Value?eqalphinv=}.
-
-\bibitem{nist-2022}
-P.\ J.\ Mohr, E.\ Tiesinga, D.\ B.\ Newell, and B.\ N.\ Taylor,
-\emph{CODATA Recommended Values of the Fundamental Physical Constants: 2022}.
-NIST publication page:
-\url{https://www.nist.gov/publications/codata-recommended-values-fundamental-physical-constants-2022}.
-
-\bibitem{nist-wall}
-NIST/CODATA,
-\emph{CODATA Recommended Values of the Fundamental Physical Constants: 2022},
-wall chart.
-\url{https://physics.nist.gov/cuu/pdf/wall_2022.pdf}.
-
-\bibitem{wissnergross2026pairs}
-A. D. Wissner-Gross, \emph{A Parameter-Free Candidate for the Fine-Structure
-Constant from Entangled Qudits}, preprint (2026).
-\url{https://alexwg.org/publications/ChainTheoryAlpha.pdf}.
-
-\end{thebibliography}
+\textbf{Funding.} This work received no funding. \textbf{Competing interests.} The authors declare no competing interests.
+\textbf{Author contributions.} Bernhard M\"uller conceived the fixed-point formulation, prepared the derivation, wrote and
+checked the calculation, wrote the manuscript and prepared the reproducibility materials. Alexander Osika contributed
+conceptual framing, manuscript review and approval of the final manuscript. \textbf{Data and code.} This work generates no
+experimental data. The code is in the public repository named above.
 
 \section*{AI Assistance Disclosure}
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
 development, editing, and synthesis. The authors are responsible for the
 paper's claims, methods, and final text.
+
+{\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1pt}
+
+\bibitem{ophConsensus}
+B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko, and J.~Hill,
+\emph{Reality as a Consensus Protocol: The Fixed-Point Computation That Implements Physics}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/reality_as_consensus_protocol.pdf}
+
+\bibitem{ophExecutable}
+B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
+\emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law,
+Agreed Journals and What Observers Measure}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}
+
+\bibitem{nist2022}
+P.~J.~Mohr, E.~Tiesinga, D.~B.~Newell, and B.~N.~Taylor,
+\emph{CODATA Recommended Values of the Fundamental Physical Constants: 2022}.
+\url{https://physics.nist.gov/cgi-bin/cuu/Value?eqalphinv=}
+
+\bibitem{morel2020}
+L.~Morel, Z.~Yao, P.~Clad\'e, and S.~Guellati-Kh\'elifa,
+\emph{Determination of the fine-structure constant with an accuracy of 81 parts per trillion},
+Nature \textbf{588}, 61--65 (2020).
+\url{https://doi.org/10.1038/s41586-020-2964-7}
+
+\bibitem{knt2020}
+A.~Keshavarzi, D.~Nomura, and T.~Teubner,
+\emph{The \(g-2\) of charged leptons, \(\alpha(M_Z^2)\) and the hyperfine splitting of muonium},
+Physical Review D \textbf{101}, 014029 (2020).
+\url{https://arxiv.org/abs/1911.00367}
+
+\end{thebibliography}}
 
 \end{document}

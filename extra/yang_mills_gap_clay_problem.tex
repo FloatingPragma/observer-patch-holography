@@ -4,9 +4,11 @@
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
 \usepackage[margin=1in]{geometry}
-\usepackage{amsmath,amssymb,amsthm,mathtools,bm}
-\usepackage{booktabs,longtable,array}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array}
 \usepackage[shortlabels]{enumitem}
+\usepackage{xcolor}
+\usepackage{framed}
 \usepackage{hyperref}
 \usepackage{xurl}
 \usepackage{microtype}
@@ -17,31 +19,39 @@
 \setlength{\parskip}{0.55em}
 \setlength{\emergencystretch}{3em}
 \renewcommand{\arraystretch}{1.12}
-\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \numberwithin{equation}{section}
 
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{corollary}[theorem]{Corollary}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
 \newtheorem{definition}[theorem]{Definition}
-\newtheorem{assumption}[theorem]{Assumption}
-\theoremstyle{remark}
-\newtheorem{remark}[theorem]{Remark}
 
-\newcommand{\OPH}{\mathrm{OPH}}
-\newcommand{\YM}{\mathrm{YM}}
-\newcommand{\Rep}{\mathrm{rep}}
-\newcommand{\A}{\mathcal A}
-\newcommand{\Hcal}{\mathcal H}
-\newcommand{\C}{\mathbb C}
+\newcommand{\SU}{\mathrm{SU}}
 \newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\gap}{\operatorname{gap}}
+\newcommand{\gYM}{\gap_{\mathrm{YM}}}
+\newcommand{\grep}{\gap_{\mathrm{rep}}}
+\newcommand{\Lrep}{\mathcal L}
+\newcommand{\Den}{\mathcal E}
+\newcommand{\Noise}{\mathsf N}
 
 \title{\textbf{A Conditional Identification of the Yang--Mills Gap with a Finite Repair Gap}\\
 \large Dobrushin Repair Floors and a \(\mathbb Z_2\) Test of the Transfer Receipt}
 \author{B.\ M\"uller \and Jonathan Hill}
 \date{\OPHPaperReleaseDate}
+\makeatletter\def\input@path{{../paper/}}\makeatother
 \input{../paper/release_info}
+\input{../paper/tex_fragments/figures/FIGURE_STYLE.tex}
+\input{../paper/tex_fragments/LEAN_STYLE.tex}
+% Keep an intuition box on one page.
+\makeatletter
+\AddToHook{env/intuition/before}{\if@nobreak\else\Needspace{8\baselineskip}\fi}
+\makeatother
 
 \begin{document}
 \maketitle
@@ -52,1728 +62,1103 @@
 \end{center}
 
 \begin{abstract}
-The Clay problem asks for a four-dimensional quantum Yang--Mills
-theory with a positive mass gap for every compact simple gauge
-group. We approach it from what observers record. Two observers
-prepare the same lattice vacuum, read gauge-invariant link
-configurations and compare their records at matched advances of
-their own clocks. We prove that the Yang--Mills gap equals the gap
-of a finite repair generator, and is at least its Dobrushin floor,
-on any branch that carries a finite transfer receipt and a
-continuum certificate. A \(\mathbb Z_2\) lattice test shows that
-the receipt holds in the free limit and fails for the Wilson
-transfer at the tested couplings. Without the receipt, conditional
-replacement of one link bounds the physical gap at fixed spacing:
-\(SU(3)\) boxes with small magnetic coefficients have gaps between
-\(\alpha/4\) and \(24\alpha\) in infinite volume, and two noisy
-equal-time reports of one \(SU(2)\) square bound its gap. Under
-refinement at small couplings the short-distance limit is the
-colour-invariant part of free Maxwell fields, and calibrated
-families at fixed physical separations keep a changing signal for
-every group. On these families one mixing estimate gives a positive
-gap. That estimate, Lorentz covariance and the identification with
-Yang--Mills on \(\R^4\) form the open link.
+Two observers hold the same record of a lattice gauge field except for one link, and each fills in that link from the
+statistics of the vacuum. How far their readings then differ defines a repair process, and the gap of this process can be
+read from records. We bound it from below whenever the links influence each other weakly. A transfer test states when the
+repair process is the time evolution of the lattice theory. If the test holds, the two gaps are equal. The
+\(\mathbb Z_2\) Hamiltonian passes at every coupling. Its Wilson transfer matrix fails at all small plaquette couplings. For
+continuous groups two-sided bounds replace the test. They give \(\SU(3)\) on a strongly coupled lattice a gap that does not
+depend on the box, and at every coupling they enclose the gap of a finite box with a table of simultaneous readings. One mixing
+estimate remains open as the spacing goes to zero, so this is no solution of the Clay problem.
 \end{abstract}
 
-\section{Introduction}
-\label{sec:introduction}
+\section{The argument in one page}
+\label{sec:argument}
 
-Jaffe and Witten ask for a nontrivial quantum Yang--Mills theory on
-\(\R^4\), for every compact simple gauge group, satisfying the
-Wightman or Osterwalder--Schrader axioms and with a positive mass
-gap~\cite{jaffe-witten,clay,clay-mpp}. This paper treats the problem from the
-records of observers. A gap is a statement about what observers can
-compare: how fast the vacuum correlation of a local reading decays
-in their own Euclidean time, or which energies their ordered
-real-time comparisons can resolve. Every time in this paper is a
-matched advance on the calibrated clocks of named observers, and a
-tick is one write on an observer's own record. No global time
-enters.
+\begin{intuition}
+One letter of a long text is lost. Two readers who know everything else fill the hole from the context.
+If the context fixes the letter, they agree. If it leaves room, they often differ. The vacuum of a lattice gauge field is
+such a text, with links in place of letters. The size of the disagreement tells how freely each link can be redrawn. It also
+tells how fast a disturbance dies out, because every free redraw wipes out a piece of it.
+\end{intuition}
 
-The paper proves the following.
-\begin{itemize}
-\item \emph{A conditional identification} (Theorem~\ref{thm:main}).
-On a branch that carries the finite ground-state-transform and
-cross-fiber receipt (Assumption~\ref{ass:finite-transfer-receipt}),
-a uniform approximate-tensorization floor and the continuum
-certificate (Assumption~\ref{ass:ym-continuum-certificate}), the
-Yang--Mills gap equals the repair gap,
-\(\Delta_{\YM}=\Delta_{\Rep}\ge c_*/A_*\). The receipt is the
-load-bearing physical input: it assumes the spectral structure whose
-gap the later sections account for.
-\item \emph{A test of the receipt} (Section~\ref{sec:boundaries}). On
-\(\mathbb Z_2\) lattice gauge theory the receipt holds in the free
-limit and fails for the Wilson transfer matrix on the tested
-\(L=2,3\) coupling grid. The Kogut--Susskind Hamiltonian has the
-exact fiber-dependent-rate form, with machine-checked floors.
-\item \emph{Gap tests on observers' records}
-(Sections~\ref{sec:continuum-extraction}, \ref{sec:local-gap}
-and~\ref{sec:one-lab-cone}). A common ceiling of delayed over
-equal-time comparison matrices is necessary and sufficient for a
-gap, and the bound can be read from one open time interval or from
-energy and momentum insertions in one laboratory.
-\item \emph{Physical gaps at fixed spacing without the receipt}
-(Sections~\ref{sec:full-haar-finite-source}--\ref{sec:conditional-repair}).
-Conditional replacement of one link bounds the full Haar-link
-Hamiltonian from below. On cubic \(SU(3)\) boxes with small
-magnetic coefficients the gap lies in \([\alpha/4,24\alpha]\),
-uniformly in the volume and in infinite volume. A finite table of
-two randomized equal-time reports bounds the full gap.
-\item \emph{Refinement} (Sections~\ref{sec:refinement}
-and~\ref{sec:separated-repair}). The short-distance limit on small
-couplings is the colour-invariant part of free Maxwell fields and
-has no gap. Families calibrated by one comparison at fixed physical
-separations have local positive-energy limits with a causal
-response for every compact simple group. One mixing estimate on
-these families gives a positive gap.
+\begin{figure}[ht]
+\centering
+\resizebox{\textwidth}{!}{\input{../paper/tex_fragments/figures/FIG_YM_TWO_OBSERVERS.tex}}
+\caption{(a) Observers A and B share the record of every grey link and each fills in the coloured link. The shaded squares
+are the part of the context that touches it. (b) Their mean squared disagreement, summed over the links, has a gap. If the
+transfer test holds, this is the gap of the lattice theory. If no exact test is possible, the same comparison gives
+bounds.}
+\label{fig:two}
+\end{figure}
+
+\begin{enumerate}[1.,leftmargin=*]
+\item A lattice gauge theory in its Hamiltonian form has one lowest state, the vacuum, and a gap: the rate at which the
+  slowest disturbance of the vacuum fades. \tagSupplied
+\item Redrawing one link from the others turns the vacuum into a repair process. Its energy is half the mean squared
+  disagreement of two observers who redraw independently. \tagProved
+\item If the links influence each other by less than one in total, with sum \(\eta<1\), the repair process has a gap of at
+  least \(1-\eta\) in every box. \tagProved
+\item If the transfer test holds, the gap of the lattice theory equals the repair gap. \tagProved
+\item The \(\mathbb Z_2\) Hamiltonian passes the test at every coupling. The Wilson time step fails it. \tagProved
+\item No theory with continuous links can pass exactly. Inequalities take over. At strong coupling \(\SU(3)\) has a gap
+  between \(\alpha/4\) and \(24\,\alpha\) in every box, where \(\alpha\) is the electric unit. \tagProved
+\item At any coupling and in any finite box, two blurred reports of one configuration give an interval that contains the
+  gap, and the interval can be made as narrow as one likes. \tagProved
+\item If one mixing estimate holds uniformly while the lattice is refined, every limit of the local readings has a single
+  vacuum and the gap survives. \tagProved{} The estimate itself is not proved. \tagOpen
+\end{enumerate}
+
+Observer patch holography needs this comparison because its observers read a gauge field from the records on their own patch
+of a screen, and a gap decides how quickly the records of distant observers stop depending on each other. The reciprocal seam
+law, the model of that programme, carries an abelian electric reading and no Yang--Mills dynamics~\cite{ophExecutable}. None
+of the theorems below is a statement about that law.
+
+The Clay problem asks for a quantum Yang--Mills theory on \(\R^4\) with a positive gap for every compact simple
+group~\cite{jaffeWitten}. The results below concern lattices and limits of local lattice readings. The title calls a passed
+transfer test a transfer receipt.
+
+\section{The lattice, its vacuum and two observers}
+\label{sec:setup}
+
+\begin{intuition}
+A lattice gauge field puts one rotation on every link of a grid. Two things cost energy: a link that changes quickly, and a
+small square whose four rotations do not cancel. The vacuum is the compromise between the two. Think of a large tent.
+Each rope may swing a little, and its neighbours pull it back. The gap says how quickly the slowest wobble of
+the whole tent dies out. Two observers find it when they compare what they read at one moment with what they read a little
+later.
+\end{intuition}
+
+\subsection{Links, squares and the Hamiltonian}
+
+Let \(G\) be a compact connected simple Lie group with a bi-invariant metric. For \(\SU(N)\) we use \(|X|^2=-2\tr X^2\) on the
+Lie algebra, the usual normalization of the generators. A finite lattice has a set \(E\) of links and a set of squares, each
+bounded by four different links. A configuration \(U=(U_e)\) assigns to every link an element of \(G\), \(dU\) is the product of
+the normalized invariant measures, and \(U_p\) is the product around the square \(p\). With \(\Delta=\sum_e\Delta_e\) the sum
+of the Laplacians of the links put
+\begin{equation}\label{eq:H}
+ H=\alpha\,(-\Delta+W),\qquad W=\sum_p b_p\,(1-W_p),\qquad W_p=\tfrac1N\,\mathrm{Re}\,\tr U_p ,\qquad b_p\ge0 .
+\end{equation}
+This is the Hamiltonian of Kogut and Susskind~\cite{ks1975}. The term \(-\Delta_e\) is the electric energy of a link.
+The unit \(\alpha\) is an inverse time, \(\alpha=g^2/(2a)\) at spacing \(a\) and coupling \(g\), and \(b_p=4N/g^4\) reproduces
+the magnetic energy of smooth fields. Large \(g\) means small \(b_p\). A gauge transformation rotates the frames at
+the corners. It changes neither \(dU\) nor \(H\), and a \emph{reading} is a bounded function \(f(U)\) that no gauge
+transformation changes.
+
+\begin{lemma}[One vacuum]\label{lem:vacuum}
+On a finite lattice \(H\) has discrete spectrum. Its lowest eigenvalue \(E_0\) is simple and has a smooth eigenfunction
+\(\Omega>0\), which is gauge invariant.
+\end{lemma}
+\begin{proof}
+The configuration space is a compact manifold and \(-\Delta\) is elliptic, so \(H\) has discrete spectrum and smooth
+eigenfunctions. The kernel of \(e^{-tH}\) is at least \(e^{-t\alpha\max W}\) times the heat kernel, which is strictly positive.
+An operator with strictly positive kernel has a simple top eigenvalue with a positive eigenfunction. A gauge transformation
+commutes with \(H\) and maps \(\Omega\) to a positive lowest eigenfunction of the same norm, hence to \(\Omega\).
+\end{proof}
+
+Normalize \(\int\Omega^2dU=1\) and write \(u=\log\Omega\). The probability of a configuration in the vacuum is
+\(\pi=\Omega^2dU\). Dividing states by \(\Omega\) turns \(H-E_0\) into the operator
+\begin{equation}\label{eq:K}
+ K=\Omega^{-1}(H-E_0)\,\Omega=-\alpha\,(\Delta+2\nabla u\cdot\nabla),\qquad
+ \langle f,Kf\rangle_\pi=\alpha\int|\nabla f|^2\,d\pi ,
+\end{equation}
+because the eigenvalue equation for \(\Omega\) reads
+\begin{equation}\label{eq:ground}
+ \Delta u+|\nabla u|^2=W-E_0/\alpha .
+\end{equation}
+The semigroup \(e^{-tK}\) preserves positive functions and the constant \(1\). It never increases the largest value of
+\(|f|\), and it is symmetric in \(L^2(\pi)\).
+
+A function is \emph{centred} if its mean under \(\pi\) is zero. The gap of the lattice theory is
+\[
+ \gYM=\inf\bigl\{\langle f,Kf\rangle_\pi:\ f\ \text{a centred reading in the domain of }K,\ \|f\|_\pi=1\bigr\}.
+\]
+It is positive on every finite lattice. What matters is how large it is, and whether it stays away from zero when the box grows or
+the spacing shrinks.
+
+\subsection{What two observers compare}
+
+Observers A and B prepare the same vacuum and know \(\alpha\) in units of their clocks. For centred readings
+\(f_1,\dots,f_n\) they form two tables,
+\[
+ G_{ij}=\langle f_i,f_j\rangle_\pi,\qquad T_{ij}(h)=\langle f_i,e^{-hK}f_j\rangle_\pi .
+\]
+The first compares readings of one moment. The second carries a delay \(h\) in imaginary time. It is an average of ordinary
+overlaps at clock difference \(t\), because
+\[
+ e^{-h\lambda}=\int_{-\infty}^{\infty}\frac{h}{\pi(h^2+t^2)}\,e^{-it\lambda}\,dt\qquad(\lambda\ge0,\ h>0).
+\]
+
+\begin{lemma}[One delay is enough]\label{lem:onedelay}
+Let \(h>0\), \(\gamma\ge0\), and let a set of centred readings span a dense subspace of the centred invariant functions. Then
+\(\gYM\ge\gamma\) exactly when the matrix \(e^{-\gamma h}G-T(h)\) has no negative eigenvalue for every finite list from the
+set.
+\end{lemma}
+\begin{proof}
+The condition says that \(\langle f,e^{-hK}f\rangle_\pi\le e^{-\gamma h}\langle f,f\rangle_\pi\) on a dense subspace, hence on all centred
+invariant functions. By the spectral theorem this means that \(K\) has no spectrum below \(\gamma\) there.
+\end{proof}
+
+A finite list therefore gives an upper bound on the gap. A lower bound needs control over all readings, including those
+nobody has thought of. The repair process supplies it.
+
+\section{Repairing one link at a time}
+\label{sec:repair}
+
+\begin{intuition}
+Take a rumour in a village. Every evening one villager forgets what he heard and asks his neighbours. If his answer depends
+only weakly on each of them, two versions of the rumour come closer every evening, because a difference between them has to pass through a
+weak channel again and again. The weak channels add up. As long as they add up to less than one, the difference
+shrinks by a fixed share, and the size of the village does not matter.
+\end{intuition}
+
+\subsection{Disagreement measures energy}
+
+The setting of this section is general. Let \(\mathcal X=\prod_{e\in E}\mathcal X_e\) be a finite product of compact metric
+spaces, for example of finite sets or of copies of \(G\). Let \(\pi\) be a probability measure with a strictly positive
+continuous density with respect to a product measure. For a link \(e\) let \(\pi_e(\cdot\,|\,x)\) be the
+conditional law of \(x_e\) given all other entries of \(x\), and let
+\[
+ P_ef(x)=\int f(z,x_{E\setminus e})\,\pi_e(dz\,|\,x)
+\]
+be the mean of \(f\) after link \(e\) has been filled in from the rest. The operator \(P_e\) is the orthogonal
+projection in \(L^2(\pi)\) onto the functions that do not depend on \(x_e\). The repair process redraws every link at rate
+one. Its generator and gap are
+\[
+ \Lrep=\sum_{e\in E}(I-P_e),\qquad
+ \grep=\inf\{\langle f,\Lrep f\rangle_\pi:\ \pi(f)=0,\ \|f\|_\pi=1\}.
+\]
+
+\begin{lemma}[Energy is disagreement]\label{lem:disagree}
+Let A and B share every entry of a sample of \(\pi\) except \(x_e\), and let each draw this entry
+independently from \(\pi_e\). Write \(U\) and \(U^{(e)}\) for the two completed records. For every real \(f\) and every function \(c\ge0\)
+that does not depend on \(x_e\),
+\[
+ \langle f,c\,(I-P_e)f\rangle_\pi=\tfrac12\,\E\bigl[c\,\bigl(f(U)-f(U^{(e)})\bigr)^2\bigr].
+\]
+\end{lemma}
+\begin{proof}
+Given the shared entries, \(f(U)\) and \(f(U^{(e)})\) are independent with the same law. Half the mean square of their difference is
+the conditional variance \(P_ef^2-(P_ef)^2\), and the mean of \(c\) times this variance is the left side.
+\end{proof}
+
+So \(\grep\) is a number about records of one moment: the smallest total disagreement of a reading of unit variance.
+
+\subsection{Weak influence gives a floor}
+
+The influence of link \(i\) on link \(e\) is
+\[
+ a_{ei}=\sup\bigl\{\|\pi_e(\cdot\,|\,x)-\pi_e(\cdot\,|\,x')\|:\ x=x'\text{ except at }i\bigr\},\qquad a_{ee}=0,
+\]
+where \(\|\mu-\nu\|=\sup_A|\mu(A)-\nu(A)|\). It says how much the odds for \(e\) can change when \(i\) changes. Put
+\(\eta=\max_e\sum_ia_{ei}\). The condition \(\eta<1\) is Dobrushin's; spectral gaps under this condition are treated in~\cite{wu06}.
+
+The next lemma turns shrinking differences into a statement about spectra. It is used twice.
+
+\begin{lemma}[Uniform decay bounds the spectrum]\label{lem:spectral}
+Let \(0\le P\le1\) be self-adjoint on a Hilbert space and \(0\le q<1\). If for every \(f\) in a dense set there is a number
+\(C_f\) with \(\langle f,P^nf\rangle\le C_fq^n\) for all \(n\), then \(P\le q\).
+\end{lemma}
+\begin{proof}
+Let \(\mu_f\) be the spectral measure of \(f\) in the dense set. For \(\delta>0\),
+\((q+\delta)^n\mu_f((q+\delta,1])\le\langle f,P^nf\rangle\le C_fq^n\) for all \(n\), so \(\mu_f((q+\delta,1])=0\). The spectral projection of
+\(P\) for \((q,1]\) vanishes on a dense set, hence everywhere.
+\end{proof}
+
+\begin{theorem}[The repair floor]\label{thm:floor}
+If \(\eta<1\), then \(\grep\ge1-\eta\), whatever the number of links. More generally let \(c_e\ge c_*>0\) be bounded functions
+such that \(c_e\) does not depend on \(x_e\). Then \(\sum_ec_e(I-P_e)\) has a gap of at least \(c_*(1-\eta)\) on centred functions.
+\end{theorem}
+
+\begin{intuition}
+A reading may change when a single link changes. Write down, for each link, the largest change it can cause, and add these numbers.
+Redrawing link \(e\) deletes the entry of \(e\) and spreads at most the share \(\eta\) of it over the other entries. The total drops.
+After many rounds nothing is left to change, so the reading has become its mean. A process that
+forgets every reading at this rate has no slow mode, and the rate is the same in a small box and in a huge one.
+\end{intuition}
+
+\begin{proof}
+It is enough to treat real functions. For a continuous function \(f\) let \(\delta_i(f)\) be the largest change of \(f\) when only \(x_i\) changes, and let
+\(S(f)=\sum_i\delta_i(f)\). Changing the entries one after the other shows \(\max f-\min f\le S(f)\).
+
+Let \(i\ne e\) and let \(x=x'\) except at \(i\). Then
+\[
+ P_ef(x)-P_ef(x')=\int\bigl(f(z,x)-f(z,x')\bigr)\pi_e(dz|x)+\int f(z,x')\bigl(\pi_e(dz|x)-\pi_e(dz|x')\bigr).
+\]
+The first integral is at most \(\delta_i(f)\). The second is at most \(a_{ei}\,\delta_e(f)\), since the difference of two
+probability measures sees only the oscillation of the integrand. Also \(\delta_e(P_ef)=0\). For the average
+\(P=|E|^{-1}\sum_eP_e\) this gives
+\[
+ S(Pf)\le\frac1{|E|}\sum_e\Bigl(\sum_{i\ne e}\delta_i(f)+\sum_ia_{ei}\,\delta_e(f)\Bigr)\le q\,S(f),\qquad
+ q=1-\frac{1-\eta}{|E|}.
+\]
+Let \(f\) be centred. Then \(P^nf\) is centred, so \(|P^nf|\le S(P^nf)\le q^nS(f)\) and
+\(\langle f,P^nf\rangle_\pi\le q^nS(f)\|f\|_\pi\). The continuous centred functions are dense among the centred functions and
+\(0\le P\le1\). Lemma~\ref{lem:spectral} gives \(P\le q\) on centred functions, and
+\(\Lrep=|E|(1-P)\ge|E|(1-q)=1-\eta\).
+
+For the second claim, Lemma~\ref{lem:disagree} gives \(\langle f,c_e(I-P_e)f\rangle\ge c_*\langle f,(I-P_e)f\rangle\). Sum over \(e\).
+\end{proof}
+
+For a gauge theory \(\pi\) is gauge invariant, so each \(P_e\) maps readings to readings, and the floor holds for readings in
+particular.
+
+\section{The transfer test and the identification theorem}
+\label{sec:test}
+
+\begin{intuition}
+Two films can show the same pictures in the same proportions and yet run at different speeds. The vacuum fixes the pictures and
+how often each occurs. The repair process is one way to run the film: redraw one link, then another. The lattice theory has
+its own way. The transfer test asks whether the two films are the same, frame rate included. If they
+are, the slowest fade-out in one is the slowest in the other.
+\end{intuition}
+
+\begin{definition}[Transfer test]\label{def:test}
+Let \(H\) be the Hamiltonian of a finite lattice with vacuum \(\Omega>0\), and let \(K=\Omega^{-1}(H-E_0)\,\Omega\) on
+\(L^2(\pi)\) with \(\pi=\Omega^2\). The theory \emph{passes the transfer test} if there are bounded functions \(c_e\ge0\), each
+independent of the entry \(x_e\), such that on readings
+\begin{equation}\label{eq:test}
+ K=\sum_{e\in E}c_e\,(I-P_e).
+\end{equation}
+\end{definition}
+
+The left side is the time evolution of the theory, seen from its vacuum. The right side is a repair process whose rates may
+depend on the surroundings of a link and never on the link that is redrawn. A time step given by a positive transfer matrix
+\(T\) is included, with \(H=-\log T\) and one step as the unit of time.
+
+\begin{theorem}[Identification]\label{thm:ident}
+Suppose the theory passes the transfer test with rates \(c_e\).
+\begin{enumerate}[(a),leftmargin=2em]
+\item Every delayed comparison of the theory is a comparison of the repair process:
+  \(e^{-hK}=\exp\bigl(-h\sum_ec_e(I-P_e)\bigr)\) on readings, for all \(h\ge0\).
+\item The gap of the theory is the gap of the repair process, and it is the least disagreement of a centred reading of unit
+  variance,
+  \[
+   \gYM=\inf_f\ \tfrac12\sum_{e\in E}\E\bigl[c_e\bigl(f(U)-f(U^{(e)})\bigr)^2\bigr].
+  \]
+\item If \(c_e\ge c_*>0\) and \(\eta<1\), then \(\gYM\ge c_*(1-\eta)\).
+\end{enumerate}
+\end{theorem}
+
+\begin{intuition}
+Once the two processes are one and the same, nothing is left to translate. The energy of a state is the disagreement
+of two observers who fill in single links, weighted with the local repair rates. The state that costs the least energy is the reading on
+which they differ the least. If no link listens too much to its neighbours, every reading meets a minimum of disagreement.
+This minimum is a gap, and the observers can write it down without waiting for anything to decay.
+\end{intuition}
+
+\begin{proof}
+Multiplication by \(\Omega\) is a unitary map from \(L^2(\pi)\) to the original state space, so \(K\) has the spectrum of
+\(H-E_0\). Equation \eqref{eq:test} says that the two self-adjoint operators agree on readings, hence so do their exponentials and
+their gaps. The formula in (b) is Lemma~\ref{lem:disagree}. Part (c) is Theorem~\ref{thm:floor}, applied to a smaller set of
+functions.
+\end{proof}
+
+The test is a demand on the dynamics and can fail. It asks the generator for two properties: it changes one link at a time,
+and the rate of a change does not depend on the value that is replaced. The next section shows one theory on each side. For continuous links
+the exact test is out of the question.
+
+\begin{proposition}[Continuous links]\label{prop:cont}
+The Hamiltonian \eqref{eq:H} of a lattice with at least one square never passes the transfer test.
+\end{proposition}
+\begin{proof}
+With bounded rates the right side of \eqref{eq:test} is a bounded operator. The functions of \(W_p\) for one square alone form
+an infinite-dimensional space of readings. \(K\) has discrete spectrum with finite multiplicities, so it is unbounded there.
+\end{proof}
+
+A continuous link drifts in small steps, and a redrawn link jumps. What can hold is a comparison. If
+\(K\ge c\,\Lrep\) as quadratic forms, the repair floor passes to the theory with the factor \(c\). Section~\ref{sec:su3} proves such a bound. Section~\ref{sec:blur}
+replaces the jump by a small blur and gets bounds from both sides.
+
+\section{A theory that passes and one that fails}
+\label{sec:z2}
+
+\begin{intuition}
+Take the smallest gauge field: every link shows a plus or a minus. In the Hamiltonian version time is continuous, and in a very short moment at most
+one sign flips. That is exactly what a repair does. In Wilson's version time comes in finite steps. During one step
+neighbouring signs can flip together, as two people on a narrow bench move together when one leans over. No process that
+redraws one sign at a time moves in this way, so the test fails there.
+\end{intuition}
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.88\textwidth}{!}{\input{../paper/tex_fragments/figures/FIG_YM_Z2.tex}}
+\caption{One square and its flipped links, drawn thick. (a) The Hamiltonian connects configurations that differ in one
+link. (b) The logarithm of the Wilson time step also connects configurations that differ in two opposite links, with a
+strength computed in Theorem~\ref{thm:wilson}.}
+\label{fig:z2}
+\end{figure}
+
+Let the lattice be the periodic \(L\times L\) square lattice, \(L\ge3\), with horizontal links \(h(x,y)\) and vertical links
+\(v(x,y)\). A configuration is a list of signs \(s_l=\pm1\). Write \(X_l\) for the flip of link \(l\), acting on functions by
+\((X_lf)(s)=f(X_ls)\), and \(U_p(s)\) for the product of the four signs around the square \(p\). A gauge transformation flips the
+four links at one corner.
+
+\subsection{The Hamiltonian passes}
+
+\begin{proposition}[Passed test]\label{prop:ks}
+For \(\lambda>0\) let \(H=-\lambda\sum_lX_l-\sum_pU_p\). This theory passes the transfer test on every finite lattice, with
+the rates
+\begin{equation}\label{eq:ksrate}
+ c_l(s)=\lambda\Bigl(r_l(s)+\frac1{r_l(s)}\Bigr)\ge2\lambda,\qquad r_l(s)=\frac{\Omega(X_ls)}{\Omega(s)} .
+\end{equation}
+Hence \(\gYM\) is the gap of this repair process, and \(\gYM\ge2\lambda(1-\eta)\) whenever \(\eta<1\).
+\end{proposition}
+\begin{proof}
+\(H\) has nonpositive entries off the diagonal and connects all configurations, so \(\Omega>0\) exists and is unique. Inserting
+\(H\Omega=E_0\Omega\) gives
+\[
+ Kf(s)=\lambda\sum_lr_l(s)\,\bigl(f(s)-f(X_ls)\bigr).
+\]
+With \(\pi=\Omega^2\) the conditional probability of the flipped value is \(r_l^2/(1+r_l^2)\), so
+\((I-P_l)f(s)=\frac{r_l^2}{1+r_l^2}(f(s)-f(X_ls))\). The factor that turns one into the other is
+\(c_l=\lambda(1+r_l^2)/r_l\). A flip of \(l\) replaces \(r_l\) by \(1/r_l\) and leaves \(c_l\) unchanged, so \(c_l\) does not depend on the
+value of link \(l\). Finally \(r+1/r\ge2\). Theorem~\ref{thm:ident} gives the rest.
+\end{proof}
+
+\subsection{The Wilson time step fails}
+
+Wilson's transfer matrix for couplings \(\beta_t>0\) and \(\beta_s\ge0\) is
+\[
+ T=e^{\beta_sV/2}\,\mathcal K\,e^{\beta_sV/2},\qquad V=\sum_pU_p,\qquad
+ \mathcal K(s,s')=\prod_le^{\beta_ts_ls'_l} .
+\]
+The middle factor is a constant times \(e^{b\sum_lX_l}\) with \(b=\frac12\log\coth\beta_t>0\). This follows from \(e^{\beta_t}+e^{-\beta_t}X=\text{const}\cdot e^{bX}\) with \(\tanh b=e^{-2\beta_t}\). \(T\) is positive definite, and
+\(H=-\log T\) is the generator of one time step. At \(\beta_s=0\) it is \(-b\sum_lX_l\) up to a constant. The vacuum is
+uniform, \(I-P_l=\frac12(1-X_l)\), and the test is passed with the constant rates \(2b\).
+
+\begin{theorem}[Failed test]\label{thm:wilson}
+Let \(L\ge3\) and \(\beta_t>0\). The Wilson transfer matrix fails the transfer test for all sufficiently small \(\beta_s>0\). It fails for all
+\(\beta_s>0\) with the possible exception of a discrete set. To first order in \(\beta_s\), \(\log T\) flips two opposite links of a square
+together with amplitude
+\[
+ \beta_s\,\kappa_b\,U_p(s),\qquad\kappa_b=\tfrac18\bigl(4b\coth4b-1\bigr)>0 .
+\]
+\end{theorem}
+
+\begin{intuition}
+In a finite step the electric part wants to flip links and the magnetic part wants to keep squares intact. The two do not
+commute. While one link is flipped, its square is in the wrong state, and a second flip in the same square repairs it within the same
+step. Seen from outside, two links flipped at once. The shorter the step, the rarer this is, and in continuous time it
+disappears. A small magnetic coupling cannot hide it, because the pair flip grows in proportion to the coupling.
+\end{intuition}
+
+\begin{proof}
+\emph{What the test demands.} The right side of \eqref{eq:test} couples a configuration to itself and to its single flips. On
+readings it couples the gauge class of \(s\) to itself and to the classes of the \(X_ls\). We show that
+\(\log T\) couples the class of \(s\) to the class of \(X_lX_ks\) for \(l=h(x,y)\) and \(k=h(x,y+1)\), two opposite links of the square
+\(p=(x,y)\).
+
+\emph{Gauge classes.} The product of the signs along a closed loop does not change under gauge transformations. The flips of \(l\) and \(k\)
+change the sign of the two straight horizontal loops in rows \(y\) and \(y+1\) and of no straight vertical loop. A single flip changes one straight loop,
+so \(X_lX_ks\) is not equivalent to a single flip of \(s\), nor to \(s\). Let \(A\) be an even set of links of some square
+\(p'=(x',y')\), and let \(X_As\), with all links of \(A\) flipped, be equivalent to \(X_lX_ks\). The square \(p'\) has one link in each of two rows and
+one in each of two columns. So \(A\) consists of its two horizontal links, and these lie in rows \(y\) and \(y+1\). For \(L\ge3\) this gives \(y'=y\). Flipping \(l\) and \(k\) changes the
+products of the squares \((x,y-1)\) and \((x,y+1)\) and of no other, and flipping \(A\) changes those of \((x',y-1)\) and \((x',y+1)\). So \(x'=x\) and \(A=\{l,k\}\).
+
+\emph{First order.} Put \(B=b\sum_lX_l\). Up to a constant, \(\log T=B+\beta_sY+O(\beta_s^2)\), where \(Y\) solves
+\(\int_0^1e^{tB}Ye^{(1-t)B}dt=\frac12(Ve^B+e^BV)\). In an eigenbasis of \(B\) this reads, for two eigenvalues with difference \(z\),
+\(Y_{jk}=\frac z2\coth\frac z2\;V_{jk}\). So \(Y=\phi(\operatorname{ad}_B)V\) with the even function
+\(\phi(z)=\frac z2\coth\frac z2\), \(\phi(0)=1\). The flip \(X_l\) anticommutes with \(U_p\) if \(l\) lies in \(p\) and commutes with it otherwise. Hence
+\([B,U_p]=2bS_pU_p\) with \(S_p=\sum_{l\in p}X_l\), and \(S_p\) commutes with \(B\). Therefore
+\[
+ Y=\sum_pg(S_p)\,U_p,\qquad g(S)=bS\coth(bS),\quad g(0)=1 .
+\]
+The operator \(S_p\) has the eigenvalues \(0,\pm2,\pm4\). Expand \(g(S_p)\) in products of flips. Only even products occur, and the product
+of two given flips has the coefficient
+\[
+ \frac1{16}\sum_{\sigma\in\{\pm1\}^4}\sigma_1\sigma_2\,g(\sigma_1+\sigma_2+\sigma_3+\sigma_4)=\frac{2g(4)-2g(0)}{16}=\kappa_b ,
+\]
+where the terms with sum \(\pm2\) cancel. Since \(z\coth z>1\) for \(z>0\), \(\kappa_b>0\). By the second step the only term of \(Y\) that leads from the
+class of \(s\) to the class of \(X_lX_ks\) is \(\kappa_bX_lX_kU_p\), and its entry is \(\kappa_bU_p(s)\ne0\). \(B\) has no such entry.
+
+\emph{Conclusion.} The entries of \(\log T\) are real-analytic functions of \(\beta_s\), because \(T\) is positive definite and analytic. The entry in question
+vanishes at \(\beta_s=0\) with nonzero derivative, so it is nonzero for small \(\beta_s>0\) and has only isolated zeros. Division by \(\Omega\) multiplies it by a positive number. Where it is nonzero, \eqref{eq:test} fails.
+\end{proof}
+
+\subsection{Numbers on a small box}
+
+Table~\ref{tab:z2} shows the complete calculation on the gauge classes of the \(3\times3\) box, \(1024\) in all. The column
+``pairs'' is the total weight of couplings beyond single flips in \(K\), divided by the weight of the single flips. It is zero for the
+Hamiltonian. The column ``misfit'' is the relative distance of \(K\) to the nearest repair process with constant rates.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Theory & Coupling & Pairs & Misfit & Largest rate\,/\,smallest & \(\eta\) \\
+\midrule
+Hamiltonian & \(\lambda=2\) & 0 & 0.005 & 1.04 & 0.82 \\
+ & \(\lambda=1\) & 0 & 0.019 & 1.17 & 1.75 \\
+ & \(\lambda=1/2\) & 0 & 0.070 & 2.05 & 4.11 \\
+\midrule
+Wilson & \(\beta_s=\beta_t=0.1\) & 0.10 & 0.038 & 1.02 & 0.59 \\
+ & \(\beta_s=\beta_t=0.3\) & 0.26 & 0.080 & 1.19 & 1.63 \\
+ & \(\beta_s=\beta_t=0.5\) & 0.31 & 0.084 & 1.57 & 2.53 \\
+ & \(\beta_s=\beta_t=0.7\) & 0.28 & 0.120 & 3.35 & 4.73 \\
+\bottomrule
+\end{tabular}
+\caption{The \(\mathbb Z_2\) theory on the \(3\times3\) box. The rates are read from the single flips. The Hamiltonian passes the test with
+rates that vary from place to place. At \(\lambda=2\) its gap is \(11.45\) and the floor \(2\lambda(1-\eta)\) is \(0.72\).}
+\label{tab:z2}
+\end{table}
+
+The floor is safe and far from sharp. It is a statement about every box in which \(\eta\) stays below one, and
+\(\eta\) is a number the two observers can read from the conditional laws of single links.
+
+\section{\texorpdfstring{\(\mathbf{SU(3)}\)}{SU(3)} at fixed spacing without the test}
+\label{sec:su3}
+
+\begin{intuition}
+Put a marble into a round bowl and tilt the bowl a little. The marble returns to the bottom. The space of colour rotations of one
+link is closed and curved like a sphere, and this curvature acts as the bowl: left to itself, a link forgets its position at a fixed rate. The magnetic squares couple the links and tilt the
+bowls. If the tilt is small compared with the curvature, every link keeps its own return force and the whole lattice
+forgets at a rate that does not depend on its size.
+\end{intuition}
+
+\begin{theorem}[A gap in every box]\label{thm:su3}
+Let \(G=\SU(3)\) on a periodic cubic lattice with at least three links per side, of any size. If \(0\le b_p\le1/16\) for all squares, then
+\[
+ \frac{\alpha}{4}\ \le\ \gYM\ \le\ 24\,\alpha .
+\]
+Redrawing single links has a repair gap of at least \(25/57\) in the same vacuum.
+\end{theorem}
+
+\begin{intuition}
+The slowest reading of a lattice of any size fades at a rate between one quarter and twenty-four, in units of the electric energy. The
+lower number comes from the curvature of the group minus all the tilting the neighbours can do. The upper number comes
+from a single square: its reading fluctuates by a fixed amount and costs a bounded energy, so it cannot
+fade faster. Both numbers come from one link and its neighbours, which is why no box is too large.
+\end{intuition}
+
+Here \(b_p=12/g^4\), so the condition is \(g^4\ge192\). This is strong coupling, with a coarse lattice. Gaps and decay
+of correlations at strong coupling are known for Wilson's measure on space-time
+lattices~\cite{osterwalderSeiler,shenStrong}. Here we obtain the gap of the Hamiltonian from the repair of
+single links, with numbers. The proof has three parts: curvature of the conditional laws gives repair, the curvature is
+controlled by a differential equation for the vacuum, and a trial reading gives the upper bound. It uses the following facts about the lattice and no others: every link
+lies in at most four squares, and two different links share at most one square.
+
+\subsection{Curvature gives repair}
+
+Let \(G\) be simple with a bi-invariant metric. Its Ricci curvature is a constant \(\kappa>0\) times the metric, with
+\(\kappa|\xi|^2=\frac14\sum_a|[X_a,\xi]|^2\) for an orthonormal basis \(X_a\) of the Lie algebra. In our normalization
+\(\kappa=N/4\) for \(\SU(N)\). For two different links let \(M_{ei}\) be the largest size of the mixed second derivative of \(u=\log\Omega\),
+\[
+ M_{ei}=\sup\,|YY'u|\quad\text{over all configurations and unit vectors }Y\text{ on link }e,\ Y'\text{ on link }i .
+\]
+Let \(D\) be a bound on the Hessian of \(u\) in each single link, \(|\operatorname{Hess}_eu(\xi,\xi)|\le D|\xi|^2\).
+
+\begin{lemma}[From curvature to repair]\label{lem:curvrep}
+Let \(\sum_{i\ne e}M_{ei}\le R\) for every link \(e\), and let \(c=\kappa-2D>2R\). Then
+\[
+ K\ \ge\ \alpha\,c\,\Lrep,\qquad \grep\ge1-\frac{2R}{c},\qquad \gYM\ge\alpha\,(c-2R).
+\]
+\end{lemma}
+\begin{proof}
+\emph{One link.} Fix all links but \(e\). The conditional law of \(U_e\) has the density \(e^{2u}\) up to a constant. Let
+\(\mathcal A=\Delta_e+2\nabla_eu\cdot\nabla_e\) be the operator that belongs to it. For smooth \(g\) on \(G\) the integrated Bochner formula reads
+\[
+ \int(\mathcal Ag)^2d\pi_e=\int\bigl(|\operatorname{Hess}g|^2+(\kappa|\nabla g|^2-2\operatorname{Hess}_eu(\nabla g,\nabla g))\bigr)d\pi_e\ \ge\ c\int|\nabla g|^2d\pi_e .
+\]
+Applied to an eigenfunction, \(-\mathcal Ag=\lambda g\), this says \(\lambda^2\ge c\lambda\). So every positive eigenvalue is at
+least \(c\), and
+\begin{equation}\label{eq:poincare}
+ \Var_e(f)\le\frac1c\int|\nabla_ef|^2d\pi_e .
+\end{equation}
+This is the argument of Bakry and \'Emery~\cite{bakryEmery}. Integrate and sum over \(e\). The left side becomes
+\(\langle f,\Lrep f\rangle_\pi\), the right side \((\alpha c)^{-1}\langle f,Kf\rangle_\pi\). This is the first claim.
+
+\emph{All links.} For smooth \(f\) let \(\beta_i(f)=\max|\nabla_if|\). Let \(Y\) be a unit vector field on link \(i\ne e\). Differentiating the mean under the
+density \(e^{2u}/\!\int e^{2u}\) gives
+\[
+ Y(P_ef)=P_e(Yf)+\operatorname{Cov}_e(f,2Yu).
+\]
+By \eqref{eq:poincare} the covariance is at most \(\frac1c\beta_e(f)\cdot2M_{ei}\). Also \(\beta_e(P_ef)=0\). So the sum
+\(S(f)=\sum_i\beta_i(f)\) satisfies, with \(P=|E|^{-1}\sum_eP_e\),
+\[
+ S(Pf)\le\frac1{|E|}\sum_e\Bigl(\sum_{i\ne e}\beta_i(f)+\frac{2}{c}\sum_{i\ne e}M_{ei}\,\beta_e(f)\Bigr)\le q\,S(f),\qquad
+ q=1-\frac{1-2R/c}{|E|} .
+\]
+A centred smooth function is at most \(S(f)\) times the diameter of \(G\). Hence
+\(\langle f,P^nf\rangle_\pi\le C_fq^n\) for smooth centred \(f\), and Lemma~\ref{lem:spectral} gives \(\Lrep\ge1-2R/c\) on centred functions. The last claim combines the two.
+\end{proof}
+
+This is the argument of Theorem~\ref{thm:floor} with slopes in place of jumps.
+
+\subsection{Bounding the second derivatives of the vacuum}
+
+The vacuum is not known explicitly. Its second derivatives can be bounded all the same, because \(u\) solves \eqref{eq:ground}.
+We need one geometric fact.
+
+\begin{lemma}[A symmetry at rest at one point]\label{lem:killing}
+Let \(x_0\in G\) and let \(\xi\) be a unit vector at \(x_0\). There is a vector field \(Z\) on \(G\) that generates isometries, with
+\(Z(x_0)=\xi\), \(\nabla Z(x_0)=0\), \(|Z|\le1\) everywhere, and \(\Delta|Z|=-\kappa\) at \(x_0\).
+\end{lemma}
+\begin{proof}
+Let \(Z\) be the mean of the left-invariant and the right-invariant field with value \(\xi\) at \(x_0\). Both generate isometries.
+In the left trivialization, \(Z(x_0g)=\frac12(\xi+\operatorname{Ad}_{g^{-1}}\xi)\), so
+\(|Z|^2=\frac12(1+\langle\xi,\operatorname{Ad}_g\xi\rangle)\le1\). The covariant derivative in the direction \(X_a\) of a field with left coordinates \(\zeta\)
+is \(\partial_a\zeta+\frac12[X_a,\zeta]\). At \(g=1\) this is \(-\frac12[X_a,\xi]+\frac12[X_a,\xi]=0\). Finally
+\[
+ \Delta|Z|^2=\tfrac12\sum_a\langle\xi,[X_a,[X_a,\xi]]\rangle=-\tfrac12\sum_a|[X_a,\xi]|^2=-2\kappa\quad\text{at }x_0 ,
+\]
+the gradient of \(|Z|^2\) vanishes at its maximum \(x_0\), and \(|Z|=1\) there. So \(\Delta|Z|=\frac12\Delta|Z|^2=-\kappa\).
+\end{proof}
+
+Consider the family of potentials \(tW\), \(0\le t\le1\), with vacua \(\Omega_t\) and \(u_t=\log\Omega_t\). At \(t=0\) the vacuum is constant and \(u_0=0\).
+For each \(t\) let
+\[
+ D_t=\sup|\nabla_e(Xu_t)|,\qquad S_t=\max_{e\ne i}M_{ei}(t),\qquad R_t=\max_e\sum_{i\ne e}M_{ei}(t),
+\]
+where the first supremum runs over links \(e\), unit left-invariant fields \(X\) on \(e\), and configurations. The symmetric part of the bilinear form
+\((Y,X)\mapsto YXu\) on a link is the Hessian, so \(D_t\) bounds \(\operatorname{Hess}_eu_t\). For the potential let
+\(A=\sup|\nabla_e(XW)|\), let \(B_{ei}=\sup|YY'W|\) over unit vectors on two different links, \(B_*=\max B_{ei}\) and
+\(B_\Sigma=\max_e\sum_{i\ne e}B_{ei}\).
+
+\begin{proposition}[The box that cannot be left]\label{prop:box}
+Suppose \(d,\sigma,r>0\) satisfy
+\begin{equation}\label{eq:box}
+\begin{aligned}
+ A+2d^2+2\sigma r&<\kappa d,\\
+ B_*+4d\sigma+2\sigma r&<2\kappa\sigma,\\
+ B_\Sigma+4dr+2r^2&<2\kappa r .
+\end{aligned}
+\end{equation}
+Then \(D_1<d\), \(S_1<\sigma\) and \(R_1<r\).
+\end{proposition}
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.8\textwidth}{!}{\input{../paper/tex_fragments/figures/FIG_YM_WALLS.tex}}
+\caption{The idea of Proposition~\ref{prop:box}, drawn for \(\SU(3)\). The magnetic term is switched on gradually. The second derivatives of the vacuum start
+at zero and move continuously. At a wall the three inequalities contradict the equation for the vacuum, so the path stays inside.}
+\label{fig:walls}
+\end{figure}
+
+\begin{intuition}
+A dog starts in the middle of a yard. Suppose we can show that it is never found exactly at the fence. Since it moves without
+jumps, it never gets out. Here the dog is the curvature of the vacuum, the walk is the slow increase of the magnetic term, and the
+fence is a short list of numbers. At the fence the pull of the group curvature exceeds everything the squares can do, and
+this contradicts the equation that the vacuum solves.
+\end{intuition}
+
+\begin{proof}
+\emph{The path is continuous.} The resolvent of \(-\Delta+tW\) depends analytically on \(t\) as an operator on every Sobolev space. The lowest eigenvalue is
+simple, so its spectral projection, a contour integral of the resolvent, is analytic in \(t\) on every Sobolev space~\cite{kato}. Hence \(\Omega_t\) is continuous in \(t\) together with all its derivatives, and so is
+\(u_t\), because \(\Omega_t>0\) on a compact space. The numbers \(D_t,S_t,R_t\) are continuous and vanish at \(t=0\).
+
+\emph{Two equations.} Write \(u=u_t\) and \(\mathcal D=\Delta+2\nabla u\cdot\nabla\). The vacuum equation is \(\Delta u+|\nabla u|^2=tW-\text{const}\). A field \(Z\) that
+generates isometries on one link commutes with \(\Delta\) and satisfies \(Z\langle\nabla f,\nabla h\rangle=\langle\nabla Zf,\nabla h\rangle+\langle\nabla f,\nabla Zh\rangle\). Apply
+\(Z\), and then a second such field \(Z'\) on another link:
+\begin{equation}\label{eq:twice}
+ \mathcal D(Zu)=t\,ZW,\qquad \mathcal D(ZZ'u)=t\,ZZ'W-2\langle\nabla Zu,\nabla Z'u\rangle .
+\end{equation}
+
+\emph{Same link.} Let \(X\) be a unit left-invariant field on \(e\) and \(w=Xu\). Bochner's formula on link \(e\), with ordinary commutation for the other links, gives
+\[
+ \tfrac12\mathcal D|\nabla_ew|^2=|\nabla\nabla_ew|^2+\kappa|\nabla_ew|^2+\langle\nabla_ew,\nabla_e(\mathcal Dw)\rangle
+ -2\sum_{i}\langle\nabla_ew,(\nabla_e\nabla_iu)\nabla_iw\rangle ,
+\]
+where \(\nabla_e\nabla_eu\) is the Hessian on link \(e\). Choose \(e\), \(X\) and the configuration so that \(|\nabla_ew|=D_t\) is the largest possible value. There the left side is at most zero. Use \(\mathcal Dw=tXW\) and \(|\nabla_iw|\le M_{ei}\) for
+\(i\ne e\), and divide by \(D_t\), if it is positive:
+\begin{equation}\label{eq:boxD}
+ \kappa D_t\le A+2D_t^2+2\sum_{i\ne e}M_{ei}^2 .
+\end{equation}
+
+\emph{Two links.} Let \(M=M_{ei}(t)\) be attained at a configuration \(x_0\) by unit vectors \(\xi\) on \(e\) and \(\xi'\) on \(i\), with positive sign. Take \(Z\) and \(Z'\) from
+Lemma~\ref{lem:killing}. The function \(ZZ'u-M|Z||Z'|\) is nowhere positive and vanishes at \(x_0\). There its gradient vanishes and its Laplacian is at most zero, so
+\[
+ \mathcal D(ZZ'u)\le M\,\Delta(|Z||Z'|)=-2\kappa M\quad\text{at }x_0 .
+\]
+Because \(\nabla Z=0\) at \(x_0\), the gradient of \(Zu\) on link \(e\) is the Hessian applied to \(\xi\) and is at most \(D_t\). On link \(i\) it is at
+most \(M\), and on any other link \(j\) at most \(M_{ej}\). The same holds for \(Z'u\) with \(e\) and \(i\) exchanged. The second equation of \eqref{eq:twice}
+gives
+\begin{equation}\label{eq:boxM}
+ 2\kappa M_{ei}\le B_{ei}+4D_tM_{ei}+2\sum_{j\ne e,i}M_{ej}M_{ij}.
+\end{equation}
+
+\emph{No wall is reached.} Suppose the claim fails. Then there is a first \(t\) at which \(D_t=d\) or \(S_t=\sigma\) or \(R_t=r\), and at this \(t\) all three numbers are at most \(d,\sigma,r\). If \(D_t=d\), \eqref{eq:boxD} gives
+\(\kappa d\le A+2d^2+2\sigma r\). If \(S_t=\sigma\), use \eqref{eq:boxM} for the pair that attains it: \(2\kappa\sigma\le B_*+4d\sigma+2\sigma r\). If \(R_t=r\), sum \eqref{eq:boxM} over \(i\):
+\(2\kappa r\le B_\Sigma+4dr+2r^2\). Each contradicts \eqref{eq:box}.
+\end{proof}
+
+\subsection{The numbers for squares}
+
+A unit vector \(X\) in the Lie algebra of \(\SU(3)\) is an antihermitian matrix with \(\tr X^\dagger X=\frac12\). Differentiating \(W_p=\frac13\mathrm{Re}\tr U_p\) once inserts one such matrix into the product, differentiating twice inserts two.
+The Cauchy--Schwarz inequality for traces gives
+\begin{equation}\label{eq:derivs}
+ |XW_p|\le\tfrac13\cdot\sqrt3\cdot\tfrac1{\sqrt2}=\tfrac1{\sqrt6},\qquad |XYW_p|\le\tfrac13\cdot\tfrac12=\tfrac16 ,
+\end{equation}
+for one link or two, in any order. With \(b_p\le\frac1{16}\), at most four squares at a link, three other links in each, and at most one square for a pair of links,
+\[
+ A\le4\cdot\tfrac1{16}\cdot\tfrac16=\tfrac1{24},\qquad B_*\le\tfrac1{96},\qquad B_\Sigma\le4\cdot3\cdot\tfrac1{96}=\tfrac18 .
+\]
+Take \((d,\sigma,r)=(\frac9{100},\frac3{200},\frac4{25})\) and \(\kappa=\frac34\). The three lines of \eqref{eq:box} read
+\[
+ 0.0627<0.0675,\qquad 0.0207<0.0225,\qquad 0.2338<0.24 .
+\]
+So \(D_1<\frac9{100}\) and \(R_1<\frac4{25}\). Lemma~\ref{lem:curvrep} applies with \(c=\frac34-\frac{18}{100}=\frac{57}{100}\) and \(2R=\frac{32}{100}\). It gives
+\(\gYM\ge\frac{25}{100}\alpha\) and \(\grep\ge1-\frac{32}{57}=\frac{25}{57}\). This proves the lower bound of Theorem~\ref{thm:su3}.
+
+\subsection{The upper bound}
+
+\begin{lemma}[The slope of the vacuum]\label{lem:slope}
+Let \(\Gamma=\max_e\sup|\nabla_eW|\). Then \(|\nabla_eu|\le\Gamma/\kappa\) for every link. This holds for every smooth potential \(W\).
+\end{lemma}
+\begin{proof}
+Bochner's formula for \(|\nabla_eu|^2\) and equation \eqref{eq:ground} give
+\[
+ \tfrac12\mathcal D|\nabla_eu|^2=|\nabla\nabla_eu|^2+\kappa|\nabla_eu|^2+\langle\nabla_eu,\nabla_eW\rangle ,
+\]
+because the terms from \(|\nabla u|^2\) cancel. At a maximum of \(|\nabla_eu|\) the left side is at most zero, so \(\kappa|\nabla_eu|\le\Gamma\).
+\end{proof}
+
+\begin{proof}[Proof of the upper bound in Theorem~\ref{thm:su3}]
+Take the reading \(W_p\) of one square, minus its mean. By \eqref{eq:derivs} its energy is at most \(\alpha\cdot4\cdot\frac16=\frac23\alpha\). We show
+\(\Var_\pi(W_p)\ge\frac1{36}\). Then \(\gYM\le\frac23\alpha\cdot36=24\,\alpha\).
+
+Fix all links except one link \(e\) of \(p\). It is enough to bound the conditional variance. Let \(v^2\), \(v>0\), be the conditional density with respect
+to the invariant measure \(dV\) on \(\SU(3)\), and \(w(V)=\frac13\mathrm{Re}\tr V\), where \(V\) is the product around the square. By invariance \(\int w\,dV=0\). The moments of the trace are
+\(\int|\tr V|^2dV=1\), \(\int|\tr V|^4dV=2\), and \(\int(\tr V)^m(\overline{\tr V})^n\,dV=0\) unless \(m-n\) is divisible by three. So
+\[
+ \textstyle\int w^2\,dV=\frac1{18},\qquad \int w^4\,dV=\frac1{108}.
+\]
+The function \(w\) satisfies \(-\Delta w=\frac43w\), and \(\frac43\) is the lowest positive eigenvalue on \(\SU(3)\). Lemma~\ref{lem:slope} with
+\(\Gamma\le4\cdot\frac1{16}\cdot\frac1{\sqrt6}\) gives \(|\nabla\log v|\le\frac1{3\sqrt6}\). Write \(\bar v=\int v\,dV\) and \(\|\cdot\|\) for the norm in \(L^2(dV)\). Then
+\[
+ \|v-\bar v\|^2\le\tfrac34\int|\nabla v|^2dV\le\tfrac34\cdot\tfrac1{54}=\tfrac1{72},\qquad \bar v^2=1-\|v-\bar v\|^2\ge\tfrac{71}{72}.
+\]
+The conditional mean \(a=\int wv^2dV=\frac34\int\nabla w\cdot\nabla v^2dV\) satisfies \(|a|\le\frac34\cdot\frac1{\sqrt6}\cdot\frac2{3\sqrt6}=\frac1{12}\).
+The conditional standard deviation is \(\|(w-a)v\|\). Testing \((w-a)v\) against \(w/\|w\|\) and splitting \(v=\bar v+(v-\bar v)\),
+\[
+ \|(w-a)v\|\ \ge\ \bar v\,\|w\|-\|v-\bar v\|\Bigl(\frac{\|w^2\|}{\|w\|}+|a|\Bigr)
+ \ \ge\ \sqrt{\tfrac{71}{72}\cdot\tfrac1{18}}-\sqrt{\tfrac1{72}}\Bigl(\tfrac1{\sqrt6}+\tfrac1{12}\Bigr)\ >\ 0.17\ >\ \tfrac16 .
+\]
+So the conditional variance is at least \(\frac1{36}\) for every choice of the other links.
+\end{proof}
+
+\subsection{Other groups and lattices}
+
+\begin{corollary}[Every compact simple group]\label{cor:groups}
+Let \(G\) be compact, connected and simple, with a smooth potential on any finite lattice that satisfies \(A<\frac3{64}\kappa^2\) and \(B_\Sigma\le\frac1{10}\kappa^2\). Then
+\(\gYM\ge\frac34\kappa\,\alpha\).
+\end{corollary}
+\begin{proof}
+Take \(d=\sigma=r=\kappa/16\). The three lines of \eqref{eq:box} become \(A<\frac3{64}\kappa^2\) and \(B_*,B_\Sigma<\frac{26}{256}\kappa^2\), and \(B_*\le B_\Sigma\). Lemma~\ref{lem:curvrep} gives
+\(c-2R\ge\kappa-\frac{4}{16}\kappa\).
+\end{proof}
+
+For a family of lattices of bounded degree these conditions hold for all sufficiently small \(b_p\), uniformly in the size and in any dimension.
+
+\section{Blur and repair: the gap from two noisy reports}
+\label{sec:blur}
+
+\begin{intuition}
+Photograph a landscape slightly out of focus and ask someone to draw the sharp picture again. The broad features survive the
+blur, the fine ones are lost. How much of a feature is lost measures its energy: broad features cost little and fade slowly, fine ones
+cost much and fade quickly. So the errors of the restoration, read from pictures of one moment, tell how fast each feature
+fades. No picture at a later time is needed, only the conversion from blur to time.
+\end{intuition}
+
+The repair of Section~\ref{sec:repair} replaces a link completely. That is too coarse for an exact comparison. The finer version
+changes every link a little. Let \(\Noise_s=e^{s\Delta}\), \(s>0\), be the free diffusion on all links. Draw a configuration \(X\) from the vacuum and
+let each link diffuse for a time \(s\). The result is a blurred report \(Y\). Then redraw \(X'\) from the conditional law of
+the configuration given \(Y\). With \(\rho=\Omega^2\) and \(\rho_s=\Noise_s\rho\), the conditional mean and the complete round are
+\[
+ F_sf=\E[f(X)\,|\,Y=\cdot\,]=\frac{\Noise_s(\rho f)}{\rho_s},\qquad Q_s=\Noise_sF_s,\qquad
+ \langle f,(I-Q_s)f\rangle_\pi=\tfrac12\,\E\bigl[(f(X)-f(X'))^2\bigr].
+\]
+This sampler is studied in~\cite{heatGuan}. The noise is symmetric under gauge transformations, so readings are mapped to readings. We compare the repair energy per unit of blur with
+the energy of the lattice theory. Put
+\[
+ \tau=\frac{2s}{\alpha},\qquad \mathcal B_s=\frac1\tau\,(I-Q_s),\qquad M=\sup|\nabla\log\rho|,\qquad \zeta=M\sqrt{2s}.
+\]
+
+\begin{theorem}[Blur and repair encloses the evolution]\label{thm:blur}
+For every lattice, every compact simple group, every smooth potential and every \(s>0\) with \(\zeta<1\),
+\begin{equation}\label{eq:sandwich}
+ K\,(I+\tau K)^{-1}\ \le\ \mathcal B_s\ \le\ \frac{1}{(1-\zeta)^{2}}\,K
+\end{equation}
+as quadratic forms, on all functions and on readings. The first inequality holds for every \(s>0\).
+\end{theorem}
+
+\begin{intuition}
+How badly can the sharp picture be restored? Any guess made from a blurred report varies smoothly from report to report, because
+blurring smooths. A reading with fine detail cannot be matched by a smooth guess, and this gives the lower bound. For the upper bound turn up
+the blur slowly. At every moment the loss grows with the slope of the best guess, and this slope is at most the slope of the
+reading plus a correction for the loss up to that moment. If the blur is small, the correction is small. Both bounds meet at the true energy.
+\end{intuition}
+
+\begin{proof}
+Write \(\Den(f)=\int|\nabla f|^2d\pi=\alpha^{-1}\langle f,Kf\rangle_\pi\). Let \(f\) be real and smooth and let
+\[
+ V_s(f)=\E\bigl[(f(X)-F_sf(Y))^2\bigr]=\langle f,(I-Q_s)f\rangle_\pi
+\]
+be the least mean squared error of a guess of \(f(X)\) made from \(Y\).
+
+\emph{Lower bound.} For any guess \(g(Y)\) the mean squared error is
+\[
+ \|f-\Noise_sg\|_\pi^2+\int\bigl(\Noise_s(g^2)-(\Noise_sg)^2\bigr)d\pi .
+\]
+Left-invariant derivatives commute with \(\Noise_t\), so by Jensen's inequality
+\[
+ \Noise_s(g^2)-(\Noise_sg)^2=2\int_0^s\Noise_t|\nabla\Noise_{s-t}g|^2dt\ \ge\ 2s\,|\nabla\Noise_sg|^2 .
+\]
+With \(h=\Noise_sg\) the error is at least \(\|f-h\|^2_\pi+2s\,\Den(h)=\|f-h\|_\pi^2+\tau\langle h,Kh\rangle_\pi\). The minimum of this expression over all functions \(h\) is
+\(\langle f,\tau K(I+\tau K)^{-1}f\rangle_\pi\), by completing the square in the spectral representation of \(K\). Divide by \(\tau\).
+
+\emph{Upper bound.} Let \(g_t=F_tf\) and \(n_t=\Noise_t(\rho f)=g_t\rho_t\). Then \(V_t(f)=\|f\|_\pi^2-\int n_t^2/\rho_t\,dU\). Both \(n_t\) and \(\rho_t\) solve the heat equation. Integration by parts gives
+\[
+ \frac{d}{dt}V_t(f)=-\int\bigl(2g_t\Delta n_t-g_t^2\Delta\rho_t\bigr)dU=2\int\nabla g_t\cdot(\nabla n_t-g_t\nabla\rho_t)\,dU=2\int|\nabla g_t|^2\rho_t\,dU .
+\]
+Differentiating the quotient \(g_t=n_t/\rho_t\) in a left-invariant frame gives
+\[
+ \nabla g_t(y)=\E\bigl[\nabla f(X)+(f(X)-g_t(y))\,\nabla\log\rho(X)\,\big|\,Y_t=y\bigr].
+\]
+Hence the norm of \(\nabla g_t\) in \(L^2(\rho_tdU)\) is at most \(\sqrt{\Den(f)}+M\sqrt{V_t(f)}\). \(V_0=0\) and \(V_t\) does not decrease. Integrating from \(0\) to \(s\),
+\[
+ V_s(f)\le2s\bigl(\sqrt{\Den(f)}+M\sqrt{V_s(f)}\bigr)^2,\qquad\text{so}\qquad
+ \sqrt{V_s(f)}\,(1-\zeta)\le\sqrt{2s\,\Den(f)} .
+\]
+Square and divide by \(\tau=2s/\alpha\). Smooth functions are dense in the form domain of \(K\).
+\end{proof}
+
+The size of the blur can be chosen before anything is known about the gap. By Lemma~\ref{lem:slope},
+\begin{equation}\label{eq:score}
+ M\le2\sqrt{|E|}\;\Gamma/\kappa ,
+\end{equation}
+and \(\Gamma\) is read from the potential.
+
+\subsection{A finite table}
+
+Real reports have finitely many outcomes. Divide the blurred configurations into finitely many gauge-invariant cells \(i=1,\dots,n\), and let
+the observers record the cell of \(Y\) only. A and B receive two blurred reports \(Y,Y'\) of the \emph{same} configuration \(X\), made with independent noise. They
+record the table
+\[
+ J_{ij}=\mathrm{Prob}(Y\text{ in cell }i,\ Y'\text{ in cell }j),\qquad p_i=\sum_jJ_{ij}.
+\]
+Let \(\lambda_2\) be the second largest eigenvalue of the matrix \(J_{ij}/\sqrt{p_ip_j}\), and \(\widehat g=(1-\lambda_2)/\tau\).
+
+\begin{theorem}[An interval for the gap from a finite table]\label{thm:table}
+Let \(\zeta<1\), let \(p_i>0\) and \(n\ge2\), and suppose one of the following holds.
+\begin{enumerate}[(a),leftmargin=2em]
+\item The noise kernel \(k_s(x,y)\) between gauge classes, taken with respect to the image of \(dU\), satisfies \(k_s(x,y)\le e^{\delta}k_s(x,y')\) for all \(x\) and all \(y,y'\) in one cell. Put
+  \(C=e^\delta(1-\zeta)^{-2}\).
+\item Inside the cells every smooth invariant \(g\) satisfies \(\E\bigl[\Var(g(Y)\,|\,\text{cell})\bigr]\le D_0\int|\nabla g|^2\rho_s\,dU\). Put
+  \(C=(1+\frac{D_0}{2s})(1-\zeta)^{-2}\).
+\end{enumerate}
+Then
+\begin{equation}\label{eq:interval}
+ \frac{\widehat g}{C}\ \le\ \gYM\ \le\ \frac{\widehat g}{1-\tau\widehat g}\qquad(\text{the upper bound if }\tau\widehat g<1).
+\end{equation}
+\end{theorem}
+
+\begin{intuition}
+Two blurred photographs of one landscape agree best on its broadest feature, the one that blur hardly touches. This is also the
+feature that fades most slowly. The table shows how often the labels of the two photographs match, and its second eigenvalue is
+the best agreement beyond pure chance. Cells that are too wide hide some detail, and the factor \(C\) pays for that. No slow feature can
+escape the table, because the comparison was proved for every reading.
+\end{intuition}
+
+\begin{proof}
+Let \(a_i(x)\) be the probability that a report of \(x\) falls into cell \(i\). Then \(J_{ij}=\langle a_i,a_j\rangle_\pi\) and \(p_i=\pi(a_i)\). Redrawing \(X\) from the cell alone gives
+\(Q f=\sum_ia_i\langle a_i,f\rangle_\pi/p_i\). With \(\mathcal B=(I-Q)/\tau\), the number \(\tau\langle f,\mathcal Bf\rangle_\pi\) is the least mean squared error of a guess of
+\(f(X)\) from the cell. We show
+\begin{equation}\label{eq:cells}
+ K(I+\tau K)^{-1}\le\mathcal B\le C\,K .
+\end{equation}
+Knowing less cannot reduce the error, so \(\mathcal B\ge\mathcal B_s\), and Theorem~\ref{thm:blur} gives the first inequality.
+
+In case (a) replace the report by a point of the recorded cell, drawn from the image of \(dU\). This adds no information about \(X\).
+The kernel of this replacement is the cell average of \(k_s(x,\cdot)\), which is at most \(e^\delta k_s(x,y)\). Use \(F_sf\) as the guess. The error is at most
+\(e^\delta V_s(f)\), and Theorem~\ref{thm:blur} gives the second inequality.
+
+In case (b) guess the mean of \(g=F_sf\) over the cell. Since \(g(Y)\) is the conditional mean of \(f(X)\), the error is exactly
+\(V_s(f)+\E[\Var(g(Y)|\text{cell})]\). The proof of Theorem~\ref{thm:blur} bounds the first term by \(2s\,\Den(f)(1-\zeta)^{-2}\). It also shows that the norm of \(\nabla F_sf\) is
+at most \(\sqrt{\Den(f)}+M\sqrt{V_s(f)}\le\sqrt{\Den(f)}/(1-\zeta)\), so the second term is at most \(D_0\,\Den(f)(1-\zeta)^{-2}\). The sum is
+\(2s\,C\,\Den(f)=\tau\,\langle f,CKf\rangle_\pi\).
+
+The nonzero eigenvalues of \(Q\) are those of the matrix \(J_{ij}/\sqrt{p_ip_j}\), because both are products of the same two maps in opposite order. The
+eigenvalue \(1\) belongs to the constants. So \(\mathcal B\) has the gap \(\widehat g\) on centred readings. The second inequality of \eqref{eq:cells} gives
+\(\widehat g\le C\,\gYM\). The operator \(K(I+\tau K)^{-1}\) has the gap \(\gYM/(1+\tau\gYM)\) on centred readings, and the first inequality says that this is at most \(\widehat g\). Solve for \(\gYM\).
+\end{proof}
+
+\begin{corollary}[The interval closes]\label{cor:closes}
+On every finite lattice and at every coupling, the two ends of \eqref{eq:interval} can be brought as close together as desired by a small blur and fine
+cells.
+\end{corollary}
+\begin{proof}
+By \eqref{eq:score} \(M\) is finite, so \(\zeta\to0\) and \(\tau\to0\) as \(s\to0\). For fixed \(s\) the kernel \(k_s\) between gauge classes is continuous and positive on a compact space,
+so a fine partition satisfies (a) with any \(\delta>0\). Then \(C\to1\). Since \(\widehat g\le C\gYM\) stays bounded, \(\tau\widehat g\to0\).
+\end{proof}
+
+\subsection{A worked square}
+
+One \(\SU(2)\) square with \(b_p=4\) has, after its gauge freedom is removed, a single variable: the angle \(\theta\in[0,\pi]\) of the
+rotation around it. Each of the four electric terms acts on it as one quarter of the Laplacian of the unit three-sphere. In units \(\alpha=1\)
+\begin{equation}\label{eq:square}
+ H=-\Delta_{S^3}+4\,(1-\cos\theta).
+\end{equation}
+Theorem~\ref{thm:table} applies to this one variable with the metric of the unit sphere.
+
+\begin{figure}[ht]
+\centering
+\resizebox{0.98\textwidth}{!}{\input{../paper/tex_fragments/figures/FIG_YM_BLUR.tex}}
+\caption{(a) One configuration, two blurred reports, one repaired configuration. (b) The intervals of Table~\ref{tab:square}. The dashed line is the
+gap of \eqref{eq:square} computed directly, \(4.39297\). It was not used for the intervals.}
+\label{fig:blur}
+\end{figure}
+
+\begin{proposition}[Four enclosures]\label{prop:square}
+For \eqref{eq:square}, blur \(s=\log\frac{1024}{1023}\) and \(n\) equal angle bins, the gap lies in the intervals of Table~\ref{tab:square}.
+\end{proposition}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}rcc@{}}
+\toprule
+Bins \(n\) & Gap of blur and repair \(\widehat g\) & Interval for the gap of \(H\) \\
+\midrule
+16 & \([10.83562,10.83563]\) & \([0.71056,11.07003]\) \\
+32 & \([6.15271,6.15272]\) & \([2.28585,6.22759]\) \\
+64 & \([4.81782,4.81783]\) & \([2.82415,4.86362]\) \\
+128 & \([4.48295,4.48296]\) & \([2.93478,4.52258]\) \\
+\bottomrule
+\end{tabular}
+\caption{Two blurred reports of one \(\SU(2)\) square. The table \(J\) is calculated from the vacuum with rigorous error bounds. It is not a sample.}
+\label{tab:square}
+\end{table}
+
+\begin{proof}
+The unit three-sphere has \(\kappa=2\), and \(\Gamma=\max|4\sin\theta|=4\). With one variable, \eqref{eq:score} gives \(M\le4\), so \(\zeta\le4\sqrt{2s}<0.177\).
+
+We use case (b) with \(D_0=e^{4\pi/n}/n^2\). On an interval of length \(\pi/n\) with the weight \(\sin^2\theta\), let \(\phi\) be a nonconstant function with
+\(-(\sin^2\theta\,\phi')'=\lambda\sin^2\theta\,\phi\) and \(\sin^2\theta\,\phi'=0\) at the ends. Then \(z=\sin\theta\,\phi'\) vanishes at the ends and satisfies
+\[
+ -z''+\Bigl(\frac{2}{\sin^2\theta}-1\Bigr)z=\lambda z .
+\]
+The potential is at least one, so \(\lambda\ge n^2+1\), and the variance on the cell is at most \(n^{-2}\int|\phi'|^2\) in the uniform
+measure of the sphere. The density \(\rho_s\) is a diffusion average of \(\rho\), so \(|\nabla\log\rho_s|\le M\le4\), and it varies inside a cell by a factor of at most \(e^{4\pi/n}\). This costs the factor \(e^{4\pi/n}\) in the variance bound.
+
+It remains to compute \(\widehat g\). The vacuum is expanded in the characters \(\chi_j(\theta)=\sin(j\theta)/\sin\theta\), on which the blur acts as multiplication by \((1023/1024)^{j^2-1}\). Every
+entry of \(J\) is enclosed within \(10^{-20}\). Whether \(1-\lambda_2\) lies above a given rational number is decided by the signs of the pivots in an elimination with exact integers and rounding shifts that cover all errors.
+The enclosure replaces \(e^x\) in \(D_0\) by the larger number \(1/(1-x)\), which lowers the lower ends.
+\end{proof}
+
+In the basis \(\chi_j\) the operator \eqref{eq:square} is the matrix with diagonal entries \(j^2+3\) and neighbouring entries \(-2\). A direct diagonalization gives the gap
+\(4.39297\). It lies in all four intervals. If both reports were copies of one report, or reports of two unrelated configurations, the table would be
+diagonal or a product, and \(\widehat g\) would be \(0\) or \(1/\tau\). The comparison needs the same configuration and independent noise.
+
+\section{Refining the lattice: one mixing estimate}
+\label{sec:limit}
+
+\begin{intuition}
+Build ever finer maps of one landscape. Each map has its own slowest motion. Will the landscape itself have a slowest motion? It can go wrong in two ways:
+the motions on the maps can become slower and slower, or something slow hides in a corner that no reading ever visits. The second case
+is harmless. The estimate below forbids the first and tolerates the second. Where it holds at every step, the limit has a gap. Without it the maps decide
+nothing about the landscape.
+\end{intuition}
+
+\subsection{What survives in a limit}
+
+Take a sequence of finite lattices, \(n=1,2,\dots\), with Hamiltonians \eqref{eq:H}, vacua \(\pi_n\) and generators \(K_n\). The spacing may go to zero, the box may grow, and \(\alpha_n\)
+and the \(b_p\) may change. Choose a countable list of names of local readings. Each name \(f\) stands for a reading \(f_n\) on every lattice, for example a loop of fixed shape and
+position, with \(\sup_n\max|f_n|<\infty\). The list contains \(1\) and is closed under products, complex conjugation and sums with rational coefficients, and these operations are
+carried out on each lattice. A word is a number
+\[
+ \langle1,\ f^{1}_n\,e^{-h_1K_n}f^{2}_n\,e^{-h_2K_n}\cdots f^{k}_n\,1\rangle_{\pi_n},\qquad h_j\ge0\text{ rational}.
+\]
+It is a comparison of \(k\) readings at \(k\) moments of imaginary time.
+
+\begin{proposition}[Limits exist]\label{prop:limit}
+There is a subsequence along which every word converges. The limits define a Hilbert space \(\mathcal H\), a unit vector \(\mathbf 1\) and a
+self-adjoint operator \(H_\infty\ge0\) with \(H_\infty\mathbf1=0\), such that \(\langle v,e^{-hH_\infty}w\rangle\) is the limit of the corresponding words for all rational \(h>0\).
+\end{proposition}
+\begin{proof}
+Each word is bounded by the product of the bounds of its readings, since \(e^{-hK_n}\) does not increase the largest value. There are countably many words, so a
+diagonal subsequence makes all of them converge. Consider the formal vectors \(v=e^{-h_0K}f^1e^{-h_1K}f^2\cdots f^k\mathbf1\) and their finite rational combinations. The inner product of two of them on lattice \(n\) is a combination of words,
+because \(e^{-hK_n}\) is symmetric. The limit is a positive semidefinite form. Divide by its null vectors and complete. The map \(v\mapsto e^{-hK}v\) is in the limit a symmetric
+contraction \(\mathcal T(h)\), with \(\mathcal T(h)\mathcal T(h')=\mathcal T(h+h')\) and \(\mathcal T(h)=\mathcal T(h/2)^2\ge0\). Positive roots are unique, so \(\mathcal T(h)=\mathcal T(1)^h\) for
+rational \(h>0\). Let \(\mathcal H\) be the orthogonal complement of the kernel of \(\mathcal T(1)\) and \(H_\infty=-\log\mathcal T(1)\) on it. Since \(e^{-hK_n}1=1\), the vector \(\mathbf1\)
+lies in \(\mathcal H\) and \(H_\infty\mathbf1=0\).
+\end{proof}
+
+A vector in the kernel of \(\mathcal T(1)\) has infinite energy: it is visible at one moment and at no later one.
+
+\subsection{The estimate and what it gives}
+
+\begin{definition}[Mixing estimate]\label{def:mix}
+The sequence has the \emph{mixing estimate} with rate \(\gamma>0\) if there are blurs \(s_n\) with \(M_n\sqrt{2s_n}\to0\) and numbers \(\varepsilon_n\to0\) such that for every
+\(n\) and every real centred reading \(f\) on lattice \(n\)
+\begin{equation}\label{eq:mix}
+ \tfrac12\,\E\bigl[(f(X)-f(X'))^2\bigr]\ \ge\ \tau_n\Bigl(\gamma\,\Var_{\pi_n}(f)-\varepsilon_n\max|f|^2\Bigr),\qquad\tau_n=\frac{2s_n}{\alpha_n},
+\end{equation}
+where \(X\) is drawn from the vacuum and \(X'\) is its blurred and repaired copy.
+\end{definition}
+
+In words: after one round of blur and repair every reading has changed by at least a fixed share of its spread, at a rate that does not depend on the spacing. Readings whose spread is tiny compared with their
+largest value are exempt. This leaves room for slow events that become ever rarer.
+
+\begin{theorem}[The gap survives]\label{thm:limit}
+Suppose there are \(\gamma_n\to\gamma>0\) and \(\varepsilon_n\to0\) with
+\begin{equation}\label{eq:formmix}
+ \langle f,K_nf\rangle_{\pi_n}\ge\gamma_n\|f\|^2_{\pi_n}-\varepsilon_n\max|f|^2\qquad\text{for every real centred reading }f .
+\end{equation}
+Then in every limit of Proposition~\ref{prop:limit} the vacuum \(\mathbf 1\) is the only vector of energy zero, up to a factor, and \(H_\infty\) has no other spectrum below \(\gamma\). The mixing estimate
+\eqref{eq:mix} implies \eqref{eq:formmix} with the same limit rate \(\gamma\).
+\end{theorem}
+
+\begin{intuition}
+Follow one reading on each lattice and let it fade. Its largest value never grows. Its spread shrinks at the common rate, except for a remainder that goes to zero with
+the refinement. In the limit the remainder is gone, so the spread of every reading shrinks at the common rate or faster. A second
+vacuum would be a reading that never fades. There is no room for one. The observers need only one uniform fact about short blurs on every lattice, and they learn
+something about all later times.
+\end{intuition}
+
+\begin{proof}
+Let \(v_n\) be the real or imaginary part of one of the formal vectors of Proposition~\ref{prop:limit} on lattice \(n\), minus its mean. It is bounded by a constant \(c\) that does not depend on \(n\), and so is
+\(v_n(t)=e^{-tK_n}v_n\). Let \(y(t)=\|v_n(t)\|^2_{\pi_n}\). By \eqref{eq:formmix}
+\[
+ y'(t)=-2\langle v_n(t),K_nv_n(t)\rangle\le-2\gamma_ny(t)+2\varepsilon_nc^2,\qquad\text{so}\qquad
+ y(t)\le e^{-2\gamma_nt}y(0)+\frac{\varepsilon_nc^2}{\gamma_n}.
+\]
+For rational \(t\) both \(y(t)\) and \(y(0)\) converge. The limit is \(\|\mathcal T(t)w\|^2\le e^{-2\gamma t}\|w\|^2\) for \(w=v-\langle\mathbf1,v\rangle\mathbf1\). These vectors are dense in the complement of \(\mathbf1\), so there
+\(e^{-tH_\infty}\le e^{-\gamma t}\), that is \(H_\infty\ge\gamma\).
+
+For the last claim, \eqref{eq:mix} says \(\langle f,\mathcal B_{s_n}f\rangle\ge\gamma\|f\|^2-\varepsilon_n\max|f|^2\). Theorem~\ref{thm:blur} gives \(K_n\ge(1-\zeta_n)^2\mathcal B_{s_n}\) with \(\zeta_n=M_n\sqrt{2s_n}\to0\).
+\end{proof}
+
+A limit with a gap could be empty: every reading might lose its fluctuations or its memory. The next statement excludes this from one measured comparison.
+
+\begin{proposition}[Something is there]\label{prop:nontrivial}
+Let \(f\) be a name whose centred readings satisfy \(\Var_{\pi_n}(f_n)\le C_0\) and \(\langle f_n,e^{-hK_n}f_n\rangle_{\pi_n}\ge c_0>0\) after centring, for one rational \(h>0\) and all large \(n\). Then
+\(\mathcal H\) contains vectors orthogonal to \(\mathbf1\), and on them \(H_\infty\) has spectrum at or below \(h^{-1}\log(C_0/c_0)\).
+\end{proposition}
+\begin{proof}
+In the limit the centred name is a vector \(v\perp\mathbf1\) with \(\langle v,\mathcal T(h)v\rangle\ge c_0\) and \(\|v\|^2\le C_0\). Its component in \(\mathcal H\) is not zero. If this spectrum began above
+\(h^{-1}\log(C_0/c_0)\), the left side would be smaller than \(c_0\).
+\end{proof}
+
+The mixing estimate is no detour. It follows from what one wants to know on the lattices themselves.
+
+\begin{proposition}[The estimate is necessary for a uniform lattice gap]\label{prop:converse}
+If \(\gYM\ge\gamma\) on every lattice of the sequence, then \eqref{eq:mix} holds for all blurs \(s_n\) with rate \(\gamma/(1+\tau_n\gamma)\) and \(\varepsilon_n=0\).
+\end{proposition}
+\begin{proof}
+By the first inequality of \eqref{eq:sandwich}, \(\mathcal B_{s_n}\ge K_n(I+\tau_nK_n)^{-1}\ge\gamma/(1+\tau_n\gamma)\) on centred readings.
+\end{proof}
+
+\subsection{What is known and what is missing}
+
+At fixed spacing and strong coupling the estimate holds, and the limit of growing boxes can be taken.
+
+\begin{corollary}[The infinite strongly coupled lattice]\label{cor:infinite}
+Let \(G=\SU(3)\), fix \(\alpha\) and let \(0\le b_p\le\frac1{16}\) be the same for all squares. Along periodic cubic boxes growing to the infinite lattice, every limit of the polynomials in local loops has a single
+vacuum, and the lowest excitation energy \(\gamma_\infty\) satisfies \(\alpha/4\le\gamma_\infty\le24\,\alpha\).
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:su3} gives \eqref{eq:formmix} with \(\gamma_n=\alpha/4\) and \(\varepsilon_n=0\), hence the lower bound. Let \(f\) be the centred reading of one square. Its variance \(\sigma_n^2\) is between \(\frac1{36}\) and \(1\) and its
+energy is at most \(24\,\alpha\,\sigma_n^2\). By Jensen's inequality for its spectral measure, \(\langle f,e^{-hK_n}f\rangle\ge\sigma_n^2e^{-24\alpha h}\). In the limit the same holds with the limit \(\sigma^2\ge\frac1{36}\) of the variances. So
+\(\mathcal H\) has an excited vector whose spectral measure reaches down to \(24\,\alpha\).
+\end{proof}
+
+For the theory of the Clay problem the spacing \(a_n\) goes to zero, the coupling \(g_n\) goes to zero with it, \(\alpha_n=g_n^2/(2a_n)\) and \(b_p=4N/g_n^4\) grow without bound, and the bounds of Section~\ref{sec:su3} say
+nothing. On each lattice of such a sequence Corollary~\ref{cor:closes} encloses the gap. What is missing is uniformity:
+
+\begin{center}
+\emph{the mixing estimate \eqref{eq:mix} with one rate \(\gamma>0\) for all \(n\), along spacings \(a_n\to0\).} \tagOpen
+\end{center}
+
+A proof would give a gap to every limit of the local lattice readings. The Clay problem asks for more: the limit must be a relativistic quantum field theory on \(\R^4\) with nontrivial content, and it must be shown to be
+the Yang--Mills theory.
+
+\section{What is proved}
+\label{sec:proved}
+
+\begin{intuition}
+Two people who compare notes about one moment can say how fast a disturbance dies, if they know how their small blurs convert into time. On one lattice this works at any coupling. On a
+coarse lattice it works for all sizes at once. To carry it to the finest lattices one must know that a small blur changes every reading by at least the same
+share, however fine the grid. That sentence is the open part.
+\end{intuition}
+
+\begin{itemize}[leftmargin=*]
+\item Two observers who fill in one missing link measure the energy of a repair process. Its gap is at least \(1-\eta\) in every box, where \(\eta<1\) is the total influence on a link.
+\item If the transfer test holds, this gap is the gap of the lattice theory. The \(\mathbb Z_2\) Hamiltonian passes at every coupling and size. Its Wilson time step fails. Theories with continuous links cannot pass exactly.
+\item For continuous links the repair comparison gives bounds. \(\SU(3)\) with \(b_p\le1/16\) has a gap between \(\alpha/4\) and \(24\,\alpha\) in every box and in the infinite lattice. At every coupling two blurred reports enclose the gap of a finite lattice, as closely as desired.
+\item A mixing estimate that is uniform in the spacing would carry the gap to every limit of local readings.
 \end{itemize}
 
-The executable model of the programme runs the reciprocal seam law.
-Section~\ref{sec:seam-law} states what that law supplies to this
-problem. Section~\ref{sec:remaining-link} states the open link.
+Observers who share records of a lattice field would see this: the more freely a missing link can be redrawn from its context, the faster a disturbance of the field fades from their records. The paper is no solution of the Clay problem.
 
-
-
-\section{Standing setup}
-
-Fix a compact simple gauge group \(G\) carried by an OPH compact-gauge zero-obstruction vacuum
-branch, realized at fixed cutoff by the declared compact-gauge patch-carrier architecture. The
-architecture supplies finite local Hilbert spaces, exact local constraints, patch and overlap
-algebras, overlap sector projectors, record layers, and local repair interfaces.
-
-Let \(r\) range over a cofinal refinement family of finite regulators. For each \(r\), let
-\[
-(\Hcal_r,\Omega_r,H_r),
-\qquad
-T_r(t)=e^{-tH_r},
-\]
-be the physical Euclidean Hilbert space, vacuum, Hamiltonian, and transfer semigroup.
-
-Let \(X_r:=X_r^{(0)}\) be the support-visible time-zero compact-gauge quotient configuration
-space, let \(\pi_r\) be the stationary time-zero measure, and set
-\[
-K_r:=L^2(X_r,\pi_r).
-\]
-Write \(\omega_r(a):=\int_{X_r}a\,d\pi_r\) for the associated state functional; \(K_r\)
-implements the finite \(\pi_r\)-null support reduction by definition.
-Let \(\mathcal C_r\) be the finite family of active repair collars. For each active collar
-\(C\in\mathcal C_r\), let
-\[
-\rho_C:=\rho_{C,r}:X_r\to Y_{C,r}
-\]
-be the complete repaired visible datum, and let
-\[
-E_C:K_r\to K_r
-\]
-be conditional expectation onto the \(\rho_C\)-measurable functions.
-
-The proof stays on the ordinary or central zero-obstruction vacuum branch. The genuinely
-noncentral higher-gauge branch is a different fixed-cutoff sector in the OPH
-framework and is not
-used for the ordinary compact-simple \(G\) theorem below.
-
-\begin{longtable}{@{}L{0.24\textwidth}L{0.68\textwidth}@{}}
+\section*{Where to check each step}
+\begin{center}\small
+\begin{tabular}{@{}p{0.47\textwidth}ll@{}}
 \toprule
-Notation & Meaning \\
+Step & Kind & Source \\
 \midrule
-\endhead
-\(X_r,\pi_r,K_r\) & support-visible time-zero quotient configuration space, stationary measure, and \(L^2(X_r,\pi_r)\). \\
-\(\mathcal C_r\) & finite active repair-collar family at regulator \(r\). \\
-\(\rho_C\) & complete repaired visible datum on collar \(C\). \\
-\(E_C\) & \(\pi_r\)-preserving conditional expectation onto \(\rho_C\)-measurable functions. \\
-\(L_r^{\Rep}\) & ground-state transformed Euclidean repair generator at cutoff \(r\). \\
-\(P_{0,r}\) & projection onto constants in \(K_r\), corresponding to the physical vacuum. \\
-\(U_r\) & finite-stage unitary from the physical Euclidean Hilbert space to the repair \(L^2\) space. \\
-\(K,\Hcal,U\) & support-visible continuum repair Hilbert space, physical Hilbert space, and limiting unitary. \\
-\(c_*\) & uniform active-collar repair-rate floor. \\
-\(A_*,\delta_*\) & uniform approximate-tensorization constant and certified global gap \(c_*/A_*\). \\
+Repair floor and identification, Theorems \ref{thm:floor} and \ref{thm:ident} & proof & this paper \\
+A rate floor passes to the sum of repairs, Theorem~\ref{thm:floor} & Lean & \leanref{Screen/KogutSusskindFiberRateComparison}{dirichlet\_domination\_family} \\
+Rates \eqref{eq:ksrate}: the only choice & Lean & \leanref{Screen/KogutSusskindFiberRateComparison}{heatBath\_offdiagonal\_unique\_rate} \\
+Rates \eqref{eq:ksrate}: equal before and after a flip & Lean & \leanref{Screen/KogutSusskindFiberRateComparison}{fiberRate\_flip} \\
+Rates \eqref{eq:ksrate}: at least \(2\lambda\) & Lean & \leanref{Screen/KogutSusskindFiberRateComparison}{two\_mul\_le\_fiberRate} \\
+Failure of the Wilson step, Theorem~\ref{thm:wilson} & proof & this paper \\
+Numbers of Table~\ref{tab:z2} & calculation & \coderef{yang_mills/z2_finite_transfer_receipt.py}{complete \(\mathbb Z_2\) calculation} \\
+\(\SU(3)\) bounds, Theorem~\ref{thm:su3} & proof & this paper \\
+The inequalities \eqref{eq:box} in exact fractions & calculation & \coderef{yang_mills/conditional_repair.py}{check of the numbers} \\
+Blur and repair, Theorems \ref{thm:blur} and \ref{thm:table} & proof & this paper \\
+Enclosures of Table~\ref{tab:square} & calculation & \coderef{yang_mills/heat_table.py}{integer enclosures} \\
+Gap in a limit, Theorem~\ref{thm:limit} & proof & this paper \\
+Mixing estimate \eqref{eq:mix} for \(a_n\to0\) & open & \\
 \bottomrule
-\end{longtable}
-
-\section{The conditional four-dimensional Yang--Mills form}
-
-\begin{assumption}[Support-visible compact-gauge Yang--Mills branch]
-\label{ass:ym-branch}
-The compact-gauge branch used below satisfies the following branch-local conditions.
-\begin{enumerate}[(i)]
-\item the ordinary or central zero-obstruction compact-gauge sector survives refinement with compact simple structure group \(G\);
-\item the cofinal regulator tail satisfies the Standard Model gauge paper's explicit compact-gauge refinement receipt;
-\item the support-visible quotient carries a four-dimensional Euclidean scaling chart;
-\item the ordinary vacuum sector is reflection positive and has topological angle \(\theta=0\);
-\item the local finite-constraint MaxEnt/Gibbs family is gauge-invariant, Euclidean local, rotation-invariant, and refinement-stable;
-\item on smooth connection probes the local action has a controlled expansion in curvature
-and covariant derivatives, with the ordinary engineering dimensions. The parity-even
-curvature square has a finite positive coefficient in the chosen renormalization
-convention. After field-independent subtraction the terms of dimension above four
-have vanishing remainder on the specified renormalized tests. This identification
-of the local action with the cylinder comparisons is a separate physical premise;
-\item the branch is carried on a separated cofinal regulator system with the finite compact-gauge
-cylinder data defined in Section~\ref{sec:continuum-extraction}.
-\end{enumerate}
-No continuum cylinder state, GNS space, transfer generator, or vacuum projection is assumed in
-this branch declaration.
-\end{assumption}
-
-\begin{theorem}[Conditional local action on smooth probes]
-\label{thm:ym-form}
-Under Assumptions~\ref{ass:ym-branch} and \ref{ass:ym-continuum-certificate}, on an extracted cylinder family from
-Proposition~\ref{prop:extraction} that lies on the declared local four-dimensional scaling branch,
-the dimension-four pure-gauge part of the Euclidean action on smooth probes is
-\[
-S_E[A]=\frac{1}{4g^2}\int_{\R^4}
-\langle F_{\mu\nu},F_{\mu\nu}\rangle\,d^4x,
-\qquad
-F=dA+A\wedge A,
-\tag{YM}
-\]
-with compact simple structure group \(G\). The extracted gauge-quotient cylinder family is denoted
-\[
-d\mu_{\YM}(A)=Z^{-1}e^{-S_E[A]}\,D A/G
-\]
-in the OPH support-visible GNS representation. This notation abbreviates the certified cylinder
-family. The formula defines no infinite-dimensional volume measure. Identifying a physical
-Yang--Mills theory requires the renormalized short-distance correlations and reconstruction
-on that same family.
-\end{theorem}
-
-\begin{proof}
-The reconstruction theorem in the gauge paper~\cite{oph2} concerns the group.
-We give the local action argument separately to specify what is additionally needed.
-
-The present Yang--Mills branch takes compact simple \(G\) as branch data. When \(G\) is imported
-from OPH reconstruction, that import is conditional on the compact-gauge refinement receipt; on
-that tail the zero-obstruction transportable bosonic sector category and its faithful forgetful
-fiber functor reconstruct \(G\)~\cite{oph2}. At fixed cutoff, the declared compact-gauge patch-carrier presentation gives
-support-visible link holonomies and plaquette holonomies. On a smooth test connection, composing the four
-parallel transports of an oriented square and Taylor expanding to second order gives
-\[
-U_{\mu\nu}(\varepsilon,x)
-=
-\mathbf 1+\varepsilon^2F_{\mu\nu}(x)+O(\varepsilon^3),
-\qquad
-F=dA+A\wedge A.
-\]
-
-The Euclideanized MaxEnt/local-Gibbs branch gives a local finite-range action density built from
-support-visible gauge-invariant collar data. Gauge quotienting permits only class functions of
-the curvature and its covariant derivatives. The four-dimensional scaling chart, Euclidean
-rotation invariance and parity leave the metric contraction on two-forms.
-A trace linear in the curvature or its derivatives vanishes for a simple Lie algebra.
-Each curvature costs two dimensions, and each covariant derivative one.
-The invariant symmetric form on a compact simple algebra is unique up to scale,
-so the only remaining marginal density is proportional to
-\[
-\langle F_{\mu\nu},F_{\mu\nu}\rangle.
-\]
-The possible topological density \(\langle F\wedge F\rangle\) is reflection odd and belongs to a
-separate topological-angle sector; it is absent on the ordinary reflection-positive
-zero-obstruction vacuum branch used here. Higher curvature powers and covariant-derivative terms
-are of higher engineering dimension. Their suppression on the renormalized tests is assumed
-in the branch declaration. It does not follow from compactness or (Y1)--(Y3). Normalizing
-the unique positive quadratic invariant defines the coupling \(g\) and gives (YM).
-
-The finite-stage cylinder measures are the gauge-register / quantum-link Gibbs measures pushed to
-the support-visible quotient. Proposition~\ref{prop:extraction} proves the compatible
-support-visible weak-\(*\) / GNS cylinder extraction. The generator and transfer-semigroup
-identification use the separate dynamic items (Y4)--(Y5) of
-Assumption~\ref{ass:ym-continuum-certificate}; weak-* compactness alone does not provide them.
-\end{proof}
-
-\begin{corollary}[Yang--Mills equations on the compact-gauge branch]
-\label{cor:ym-equations}
-With an external conserved gauge current \(J\), the OPH curvature-square action on the same
-support-visible compact-gauge branch gives
-\[
-DF=0,
-\qquad
-D{*}F=g^2{*}J,
-\]
-equivalently
-\[
-D_\mu F^{\mu\nu}=g^2J^\nu
-\]
-in local coordinates after the usual continuation to the Lorentzian field-equation convention.
-\end{corollary}
-
-\begin{proof}
-The curvature \(F=dA+A\wedge A\) obeys the covariant Bianchi identity \(DF=0\). Varying the
-quadratic curvature action
-\[
-S[A,J]
-=
--\frac{1}{2g^2}\int \langle F\wedge *F\rangle
-+\int \langle A\wedge *J\rangle
-\]
-with respect to compactly supported variations of \(A\) gives
-\[
-\delta S
-=
-\int \langle \delta A\wedge (g^{-2}D{*}F-{*}J)\rangle
-\]
-up to a boundary term. Stationarity gives \(D{*}F=g^2{*}J\). The source-free equation is the
-case \(J=0\).
-\end{proof}
-
-\begin{remark}[Two separate claims]
-The proof has two separate claims. Theorem~\ref{thm:ym-form} identifies the support-visible
-continuum gauge sector with four-dimensional Euclidean Yang--Mills under its branch hypotheses.
-The spectral argument applies to that Hamiltonian and proves a positive gap only when
-Assumption~\ref{ass:ym-continuum-certificate} supplies the OS/transfer/nontriviality bridge.
-\end{remark}
-
-\begin{remark}[Abelian boundary and Maxwell branch]
-The ordinary electromagnetic \(\mathrm U(1)_Q\) branch is the abelian boundary case of the same
-compact-gauge curvature package. Restricting \(F=dA+A\wedge A\) to \(\mathfrak u(1)_Q\) gives
-\[
-F_Q=dA_Q,
-\qquad
-dF_Q=0,
-\qquad
-d{*}F_Q=g_Q^2{*}J_Q
-\]
-after varying the quadratic electromagnetic action with current \(J_Q\). This recovers Maxwell's
-equations after canonical electromagnetic normalization. The Clay-facing mass-gap claim concerns
-compact simple nonabelian \(G\) on the support-visible branch above. On the separate abelian branch,
-the displayed Maxwell kinetic action, an ordinary Lorentz vacuum, and the absence of a Higgs,
-St\"uckelberg, or medium mass give two transverse classical modes with quadratic pole
-\(k^2=0\). The abstract group \(\mathrm U(1)_Q\) alone does not imply that action, phase, or pole.
-A photon particle additionally requires a positive-energy physical quantization and a
-positive-residue massless spectral pole; none of those quantum receipts is part of the Clay-facing
-Yang--Mills gap statement.
-\end{remark}
-
-\section{Fixed-cutoff repair equals projection}
-
-\begin{proposition}[Local exact repair equals conditional expectation]
-\label{prop:local-repair}
-For each active collar \(C\), the exact-Markov repair map on the support-visible quotient is the
-\(\pi_r\)-preserving conditional expectation \(E_C\).
-\end{proposition}
-
-\begin{proof}
-On the exact-Markov branch, repair preserves exactly the repaired visible datum \(\rho_C\), changes
-only complementary invisible fiber data, and acts on the quotient-first physical algebra rather
-than on microscopic representatives. Let \(\Phi_C\) be the Heisenberg repair map and let
-\(\mathcal N_C\) be the repaired local fixed algebra. Exact repair semantics require
-\(\mathcal N_C\) to be exactly the \(\rho_C\)-measurable subalgebra. They give
-\[
-\Phi_C(a)=a \quad (a\in\mathcal N_C),
-\]
-\[
-\Phi_C(\mathcal A_r^{G,\mathrm{sv}})\subseteq\mathcal N_C,
-\qquad
-\omega_r\circ\Phi_C=\omega_r,
-\]
-and \(\Phi_C\) is \(\mathcal N_C\)-bimodular. Therefore, for \(a\in\mathcal N_C\) and
-\(x\in\mathcal A_r^{G,\mathrm{sv}}\),
-\[
-\omega_r\!\left(a^*\Phi_C(x)\right)=\omega_r(a^*x).
-\]
-Since \(\Phi_C(x)\in\mathcal N_C\), this equation characterizes its class in \(K_r\) as the
-orthogonal projection of \(x\) onto the \(\rho_C\)-measurable subspace, uniquely modulo
-\(\pi_r\)-null functions. That orthogonal projection is the \(\pi_r\)-preserving conditional
-expectation \(E_C\).
-\end{proof}
-
-\section{Exact Euclidean-consensus law}
-
-\begin{lemma}[Fiber-homogeneous orbit condition]
-\label{lem:fiber-symmetry}
-Fix an active collar \(C\) and a repaired value \(y\in Y_{C,r}\). On the support-visible quotient,
-let the complete conditional fiber be
-\[
-F_C(y)=\rho_{C,r}^{-1}(y)
-\]
-with conditional law \(\nu_{C,y}\). If this is either finite uniform or standard atomless, has no
-remaining observable labels, and the primitive relaxation is invariant under every
-\(\nu_{C,y}\)-preserving automorphism, then the full fiber, including every holonomy coordinate
-actually resampled by repair, is homogeneous for the local repair receipt.
-\end{lemma}
-
-\begin{proof}
-This is the complete-fiber homogeneity receipt. Quotienting removes declared implementation
-labels, but the proof must also check that no remaining source constraint or relaxation rate
-distinguishes points in the fiber. Under that check, the conditioned state and primitive
-relaxation carry the stated full measure-preserving symmetry.
-\end{proof}
-
-\begin{lemma}[Scalar relaxation on a homogeneous conditional fiber]
-\label{lem:scalar-relaxation}
-Let \((F,\nu)\) be either a finite uniform probability space or a standard atomless probability
-space. Let \(E_F\) be expectation onto constants, and let \(D_F\) be a bounded positive
-self-adjoint Markov relaxation generator such that
-\[
-\ker D_F=\operatorname{Ran}(E_F)
-\]
-and \(D_F\) commutes with every measure-preserving automorphism of \((F,\nu)\). Then there is a scalar
-\(c_F>0\) such that
-\[
-D_F=c_F(I-E_F).
-\]
-\end{lemma}
-
-\begin{proof}
-For a finite uniform fiber, the symmetric-group representation on the mean-zero subspace is
-irreducible. For a standard atomless fiber, use equal-measure finite partitions. Automorphisms
-within pieces and permutations of pieces force every bounded commutant operator to be scalar on
-the mean-zero step functions; compatibility under refinements gives one scalar, and these step
-functions are dense in \(L^2_0(F,\nu)\). Positivity and the kernel condition make the scalar
-strictly positive. The formula follows.
-\end{proof}
-
-\begin{assumption}[Finite ground-state-transform and cross-fiber receipt]
-\label{ass:finite-transfer-receipt}
-For every regulator, the reflection-positive finite transfer matrix supplies a unitary
-\(U_r:\Hcal_r\to K_r\), with \(U_r\Omega_r=\mathbf 1_r\), such that
-\[
-U_rH_rU_r^{-1}=\sum_{C\in\mathcal C_r}D_C.
-\]
-Each \(D_C\) is a bounded positive self-adjoint detailed-balance Markov generator acting on the
-complete complementary conditional fiber, including every record or holonomy coordinate changed
-by repair; its fixed algebra is exactly the
-\(\rho_{C,r}\)-measurable algebra, and its fiberwise scalar \(c_C(y)\) is independent of the
-repaired value \(y\) on the support of \(\pi_r\). A Gibbs state by itself does not imply this
-finite transfer-matrix/decomposition receipt.
-\end{assumption}
-
-\begin{theorem}[Exact Euclidean repair law under homogeneous fibers]
-\label{thm:ec-law}
-\leavevmode\par
-Under the fiber-homogeneous orbit condition for every active collar and
-Assumption~\ref{ass:finite-transfer-receipt}, there are positive constants
-\(c_C>0\) such that the ground-state transformed physical Euclidean
-generator is exactly
-\[
-L_r^{\Rep}=\sum_{C\in\mathcal C_r} c_C(I-E_C),
-\tag{1}
-\]
-and therefore
-\[
-U_r e^{-tH_r}U_r^{-1}=e^{-tL_r^{\Rep}}
-\qquad(t\ge0),
-\tag{2}
-\]
-for a unitary \(U_r:\Hcal_r\to K_r\) with \(U_r\Omega_r=\mathbf 1_r\).
-\end{theorem}
-
-\begin{proof}
-The finite receipt supplies the ground-state transform and its primitive local pieces. Each
-\(D_C\) is supported on one collar \(C\), preserves exactly the repaired visible datum
-\(\rho_{C,r}\), and relaxes the complete complementary conditional fiber. Hence
-\[
-\ker D_C=\operatorname{Ran}(E_C).
-\]
-
-Lemma~\ref{lem:fiber-symmetry} gives the full hidden-fiber permutation symmetry. Applying
-Lemma~\ref{lem:scalar-relaxation} fiberwise gives
-\(D_{C,y}=c_C(y)(I-E_{C,y})\). The cross-fiber receipt makes \(c_C(y)=c_C\), so
-\[
-D_C=c_C(I-E_C).
-\]
-The scalar is positive because \(C\) is active. Branch homogeneity makes it a collar-type scalar,
-so summing over the active collars gives (1), and exponentiation of the positive self-adjoint
-generator gives (2).
-\end{proof}
-
-\begin{definition}[Source-defined admissible atomic collar tower]
-\label{def:admissible-collar-tower}
-For every regulator and allowed boundary condition \(b\), let the source give an atomic register
-set \(V_r\) with finite local alphabets, a finite-range Gibbs law \(\pi_{r,b}\), and one rooted active collar \(C(v)\) per
-\(v\in V_r\), with
-\[
-P_{v,r,b}f:=\mathbb E_{\pi_{r,b}}[f\mid x_{V_r\setminus\{v\}}].
-\]
-Its source type is the isomorphism class of the rooted interaction-radius neighbourhood,
-boundary/sector flags, local alphabets, nonzero potential templates, complete repaired readback,
-conditional kernel, and normalized rate.  The tower is admissible when:
-\begin{enumerate}[label=\textup{(G\arabic*)},leftmargin=2em]
-\item all active types over every location, allowed boundary, system size, and cofinal refinement
-stage belong to one printed finite set \(\mathfrak T_{\rm act}\);
-\item \(\mathcal C_r=\{C(v):v\in V_r\}\), \(E_{C(v)}=P_{v,r,b}\), and type-equivalent collars
-have the same rate \(c_{v,r,b}=c_{\tau(v)}\ge c_*>0\);
-\item if \(a_{vu}^{r,b}\) is the supremum total-variation change of the root-\(v\) conditional
-kernel when exterior configurations differ only at \(u\), outward-rounded rational bounds from
-the finite type table prove
-\[
-\sup_{r,b,v}\sum_{u\ne v}a_{vu}^{r,b}\le\eta_*<1.
-\tag{3}
-\]
-The Dobrushin Poincar\'e comparison~\cite{wu06} then derives the uniform
-approximate-tensorization bound
-\[
-\|f-\pi_{r,b}(f)\|_2^2\le A_*\sum_{v\in V_r}\|(I-P_{v,r,b})f\|_2^2,
-\qquad A_*=(1-\eta_*)^{-1};
-\tag{AT}
-\]
-\item coarse shadow preserves the listed type transitions and conditional kernels and creates no
-unlisted type.
-\end{enumerate}
-Qualitative finite-range mixing and collar-CMI decay are not item \textup{(G3)}.
-\end{definition}
-
-\begin{proposition}[Finite collar classification and local-rate floor]
-\label{lem:floor}
-The admissible collar classes are exactly the nonempty fibers of
-\(\tau:\bigsqcup_rV_r\to\mathfrak T_{\rm act}\).  Hence there are at most
-\(|\mathfrak T_{\rm act}|\) classes and
-\[
-c_{v,r,b}\ge c_*:=\min_{t\in\mathfrak T_{\rm act}}c_t>0
-\tag{4}
-\]
-uniformly across location, boundary condition, system size, and cofinal refinement.
-\end{proposition}
-
-\begin{proof}
-The type tuple is a complete source signature.  Items \textup{(G1)}--\textup{(G2)} therefore
-identify precisely a finite image with a positive finite minimum, while item \textup{(G4)}
-prevents refinement from producing a new or rate-degenerate type.
-\end{proof}
-
-\section{Finite-stage gap}
-
-\begin{theorem}[Uniform collar-projection and transfer gap]
-\label{prop:finite-gap}
-For an admissible collar tower satisfying the finite ground-state-transform receipt, set
-\[
-\delta_*:=c_*(1-\eta_*)=\frac{c_*}{A_*}>0
-\tag{5}
-\]
-in the influence-certified case.  Uniformly across the complete family,
-\[
-L_{r,b}^{\Rep}\ge\delta_*(I-P_{0,r,b}),
-\qquad
-\|e^{-tL_{r,b}^{\Rep}}-P_{0,r,b}\|_{2\to2}\le e^{-t\delta_*}.
-\tag{6}
-\]
-\end{theorem}
-
-\begin{proof}
-Every \(P_{v,r,b}\) is an orthogonal conditional expectation.  The Dobrushin comparison applied
-to item \textup{(G3)} gives (AT), so for \(f\perp\mathbf1\),
-\[
-\langle f,L_{r,b}^{\Rep}f\rangle
-=\sum_vc_{v,r,b}\|(I-P_{v,r,b})f\|_2^2
-\ge\frac{c_*}{A_*}\|f\|_2^2.
-\]
-This proves the operator bound, and the spectral theorem gives the transfer bound.  The four
-uniformities follow because items \textup{(G1)}--\textup{(G4)} use one type table and one
-approximate-tensorization modulus on the entire cofinal tower.
-\end{proof}
-
-\begin{proposition}[Finite countermodels for the two hypotheses]
-\label{prop:gap-countermodels}
-If uniform mixing is removed, the faithful two-site family, with
-\(0<\varepsilon\le1/2\),
-\[
-\pi_\varepsilon(00)=\pi_\varepsilon(11)=\frac{1-\varepsilon}{2},
-\qquad
-\pi_\varepsilon(01)=\pi_\varepsilon(10)=\frac{\varepsilon}{2}
-\]
-has exact heat-bath spectrum \(\{0,2\varepsilon,2(1-\varepsilon),2\}\), hence gap
-\(2\varepsilon\to0\).  If locality is removed,
-put the product fair-bit law on \(\{0,1\}^m\), list its \(2^m\) states in cyclic Gray-code order,
-and average over the two alternating perfect matchings, with projections \(E_0,E_1\).  Product
-mixing is exact and separated CMI is zero, but deciding which bit to change reads the whole
-configuration.  Exact cycle Fourier modes give
-\[
-\operatorname{gap}\bigl((I-E_0)+(I-E_1)\bigr)
-=1-\cos(2\pi/2^m)\longrightarrow0.
-\tag{7}
-\]
-Thus both countermodels are finite, and neither hypothesis can be deleted.
-\end{proposition}
-
-\begin{remark}[What the certificate must contain]
-Finite-range Gibbs form and collar-CMI decay do not imply (3) and do not control projection
-angles.  A numerical receipt must certify outward-rounded bounds \(c_*^{\rm lo}>0\) and
-\(\eta_*^{\rm hi}<1\), yielding the explicit certified floor
-\(\delta_*^{\rm lo}=c_*^{\rm lo}(1-\eta_*^{\rm hi})\).  Point estimates do not qualify.
-\end{remark}
-
-\section{Machine-checked boundaries and a finite gauge diagnostic}
-\label{sec:boundaries}
-
-Three finite results constrain how the receipts of
-Assumption~\ref{ass:finite-transfer-receipt} and
-Definition~\ref{def:admissible-collar-tower} can be discharged. Two are
-machine-checked theorems in the OPH Lean formalization~\cite{ophlean}; the third is
-a finite numerical computation on two small interacting gauge systems, with
-an analytic free-limit control~\cite{ophz2}.
-
-\paragraph{Noncommuting collars.}
-The formalization contains the commuting-projection special case of
-Theorem~\ref{prop:finite-gap}, in which pairwise commuting collar projections
-give \(L^{\Rep}_r\ge c_*(I-P_0)\).  In that Lean theorem,
-\texttt{thm\_7\_3\_finite\_gap} in
-\path{Lean/ObserverPatchHolography/YangMillsGap.lean}, the strictly positive collar rates are direct
-hypotheses.  The separately machine-checked uniform-fiber lemma proves a positive
-scalar for its own uniform-fiber matrix datum, but no Lean
-theorem bridges that matrix and scalar to the collar projections and rates of
-the commuting theorem.  The module's minimal zero-projection witness has joint
-fixed space \(\{0\}\); on its one-point coordinate type the constant functions
-are the whole space.  It therefore witnesses only the stripped finite operator
-premises and supplies neither a compact-gauge realization nor a continuum or
-physical mass gap. Section~\ref{sec:separated-repair} gives a
-separated comparison that excludes a local commuting transfer under
-an explicit support hypothesis.
-
-The same formalization also contains a three-state rational countermodel: two
-proper symmetric idempotent Markov projections that fail to commute, whose
-unit-rate generator has eigenvalues \(1/2\) and \(3/2\) in place of the
-commuting subset sums \(0\), \(1\), and \(2\). Spectral accounting by subset
-sums does not transfer to the noncommuting collars of
-Definition~\ref{def:admissible-collar-tower}. The Dobrushin route in
-Theorem~\ref{prop:finite-gap} is the route that applies, and commutation is
-used nowhere in it.  This provenance boundary does not rule out that route,
-the fiber-dependent-rate route below, or another receipt-complete tower.
-
-\paragraph{Uniform gap and carrier growth.}
-A second machine-checked theorem states that a refinement interface carrying
-a uniform bound on carrier cardinality cannot also carry a cofinal family with
-strict carrier growth. An admissible collar tower has strictly growing
-carriers along refinement, so the uniform floor (4) must be stated through
-the finite type table, as in Proposition~\ref{lem:floor}, and never through a
-bound on carrier size.
-
-\paragraph{The finite transfer receipt on \texorpdfstring{\(\mathbb Z_2\)}{Z2} gauge theory.}
-Assumption~\ref{ass:finite-transfer-receipt} can be evaluated by finite-matrix
-methods on a specified finite gauge system. The accompanying float64
-eigendecomposition and matrix-logarithm computation evaluates it for
-\(\mathbb Z_2\) lattice
-gauge theory on an \(L\times L\) periodic spatial torus, \(L\in\{2,3\}\), in
-the Gauss-law sector, with one collar per spatial link and the
-\(\pi_r\)-preserving heat bath on the fiber \(\{o,X_lo\}\), where \(X_l\)
-flips link \(l\) and \(o\) ranges over gauge orbits. The ground-state
-transform is the Doob transform by the Perron vector \(\Omega\), with
-\(\pi_r=\Omega^2\). Two transfer objects are tested: the reflection-positive
-Wilson transfer matrix \(T=e^{\beta_sP/2}Ke^{\beta_sP/2}\), with
-\(K(s,s')=\prod_l e^{\beta_ts_ls'_l}\), \(P\) the spatial plaquette sum, and
-\(H=-\log(T/\lambda_{\max})\); and the Kogut--Susskind Hamiltonian
-\(H=-\lambda\sum_lX_l-\sum_pU_p\).
-
-For the Wilson transfer matrix the receipt holds exactly at \(\beta_s=0\),
-where \(K=\prod_l(e^{\beta_t}I+e^{-\beta_t}X_l)\) is a constant multiple
-of \(\exp\bigl(\tfrac12\log\coth\beta_t\sum_lX_l\bigr)\) and every rate
-equals the dual coupling \(\log\coth\beta_t\); the relative residual is
-below \(10^{-12}\) for both tori. At every tested interacting point
-\(\beta_s=\beta_t\in\{0.1,0.3,0.5,0.7,1\}\) it fails. In these finite
-examples \(\log T\) couples configurations at multiple Hamming distances,
-and the best constant-rate approximant
-\(\sum_lc_l(I-E_l)\) leaves a relative Frobenius residual of \(0.038\) at
-\(\beta_s=\beta_t=0.1\), \(0.084\) at \(0.5\), and \(0.24\) at \(1.0\) on the
-\(L=3\) torus.
-
-For the Kogut--Susskind Hamiltonian the single-flip structure survives the
-transform exactly,
-\[
-L^{\Rep}=\sum_lc_l(o)\,(I-E_l),
-\qquad
-c_l(o)=\lambda\bigl(r_l(o)+r_l(o)^{-1}\bigr),
-\qquad
-r_l(o)=\frac{\Omega(o)}{\Omega(X_lo)},
-\]
-so the scalar cross-fiber condition of
-Assumption~\ref{ass:finite-transfer-receipt} holds only where
-\(\lvert\log\Omega(o)-\log\Omega(X_lo)\rvert\) has one fixed value under each
-flip of link \(l\). The measured spread
-\(\max_oc_l(o)/\min_oc_l(o)\) on the \(L=3\)
-torus is \(1.036\) at \(\lambda=2\), \(1.17\) at \(\lambda=1\), and \(2.05\)
-at \(\lambda=1/2\). The Dobrushin sum \(\eta_*\) of the single-link
-conditional kernels is below one, among the interacting test points, at
-\(\beta_s=\beta_t=0.1\), where \(\eta_*=0.59\), and at \(\lambda=2\), where
-\(\eta_*=0.82\); at the other tested interacting couplings item \textup{(G3)}
-fails on this system. The free control is assessed separately.
-
-
-The diagnostic fixes three facts on the two tested finite systems
-and coupling grid. It is exact in the free limit. The tested Wilson
-transfer matrices fail through multi-flip terms, and the tested
-local Hamiltonians fail the scalar cross-fiber clause through
-fiber-dependent rates. Anisotropic couplings, other transfer objects
-and other compact-gauge towers lie outside the grid. A receipt may
-admit fiber-dependent rates, replacing each scalar \(c_C\) by a
-positive fiber-constant function bounded below by \(c_*\). The floor
-in Theorem~\ref{prop:finite-gap} survives without change, since its
-proof uses only \(c_{v,r,b}\ge c_*\) and each rate function is
-constant on its own collar fiber. In the Kogut--Susskind transform
-\(c_l=\lambda(r_l+r_l^{-1})\ge2\lambda\) by AM--GM. The Lean module
-\texttt{KogutSusskindFiberRateComparison}~\cite{ophlean} proves this
-rate identity, with equality exactly at \(r=1\), and for a finite
-independent product of two-point fibers with fiber-dependent rates a
-product-generator gap equal to the minimum fiber rate, hence at least
-\(2\lambda\) uniformly in the fiber ratios. The module
-\texttt{GaugeOrbitQuotientGap}~\cite{ophlean} formalizes the
-\(\mathbb Z_2\) mask action of the committed \(L=2,3\) receipts and
-proves that, with fiber weights symmetric on every moved link, the
-product generator restricts to the gauge-invariant subspace with the
-same \(2\lambda\) floor. The orbit-space carrier formulation, the
-non-product orbit law with orbit-dependent rates and the
-approximate-tensorization comparison are steps of the receipt that
-these finite modules do not supply. The scalar form of
-Theorem~\ref{thm:ec-law} is what cross-fiber equality buys; the floor
-itself does not require scalar rates.
-
-
-\section{Continuum extraction}
-\label{sec:continuum-extraction}
-
-\begin{definition}[Finite compact-gauge state spaces and local cylinders]
-\label{def:finite-cylinders}
-At regulator \(r\), make the following construction both for the finite four-dimensional
-Euclidean slab \(\Lambda_r^{(4)}=(V_r^{(4)},E_r^{(4)})\) and for its time-zero spatial slice
-\(\Lambda_r^{(0)}=(V_r^{(0)},E_r^{(0)})\). In the formulas below
-\(\Lambda_r=(V_r,E_r)\) denotes either choice until the superscript is restored. Let \(D_r\) be
-the finite repaired-record and zero-obstruction sector register. In the gauge-register
-presentation, let
-\[
-\widetilde X_r\subseteq G^{E_r}\times D_r
-\]
-be the closed set obeying the finite Gauss, overlap, and repaired-record constraints. With
-\(\mathcal G_r=G^{V_r}\) acting at edge endpoints and
-\(\sim_{\mathrm{ov}}\) the closed relation of support-visible overlap/presentation
-indistinguishability, define
-\[
-X_r:=(\widetilde X_r/\mathcal G_r)/{\sim_{\mathrm{ov}}}
-\]
-as the support-visible quotient. This is compact Hausdorff. The regulator
-has finitely many cells, but \(X_r\) need not be a finite set when \(G\) is a compact Lie group.
-
-For each active collar \(C\), let
-\[
-\rho_{C,r}:X_r\to Y_{C,r}
-\]
-be the continuous complete repaired readback. The complementary conditional fiber contains every
-record or holonomy coordinate actually resampled by repair and is either finite uniform or a
-standard atomless probability space with its conditioned MaxEnt/Haar law. The readback retains
-exactly the repaired fixed datum, not every pre-repair holonomy. A quantum-link carrier enters this
-proposition only through its commuting Euclidean cylinder/readout subalgebra; the noncommutative
-carrier algebra would require a separate GNS-representation-kernel support reduction.
-
-For a bounded cell region \(O\subset\Lambda_r\), let
-\(\mathfrak C_r^{G,\mathrm{sv}}(O)\) be generated by the gauge-invariant Peter--Weyl matrix
-coefficients contracted into spin networks, Wilson-loop characters, and retained gauge-invariant
-boundary carriers in \(O\), together with the overlap-sector projectors and continuous functions
-of the complete repaired collar readbacks in \(O\). Define
-\[
-\mathcal A_r^{G,\mathrm{sv}}(O)
-:=\overline{\mathfrak C_r^{G,\mathrm{sv}}(O)}^{\|\cdot\|_\infty}
-\subseteq C(X_r).
-\]
-Equivalently, start from the freely presented gauge-invariant readout-generator \(^*\)-algebra,
-quotient by the kernel of its evaluation homomorphism on \(X_r\), and complete. This kernel is a
-closed two-sided overlap-trivial ideal chosen before a state and is distinct from the limiting GNS
-null ideal below.
-The relation \(\sim_{\mathrm{ov}}\) identifies exactly the configurations on which all declared
-spin-network, sector, and repaired-readback generators agree. The resulting self-adjoint unital
-algebra separates points of \(X_r\), so Stone--Weierstrass gives
-\[
-\mathcal A_r^{G,\mathrm{sv}}(\Lambda_r)=C(X_r).
-\]
-For any selected stage measure \(\pi_r\), its GNS cylinder closure is therefore the full
-\(L^2(X_r,\pi_r)\), after the finite \(\pi_r\)-null support reduction.
-
-Write the two resulting systems as
-\[
-(X_r^{(4)},\mathcal A_r^{G,\mathrm{sv},(4)}(O))
-\quad\hbox{and}\quad
-(X_r^{(0)},\mathcal A_{r,0}^{G,\mathrm{sv}}(B)).
-\]
-Euclidean-history restriction gives a continuous time-zero map
-\(\tau_{0,r}:X_r^{(4)}\to X_r^{(0)}\).
-
-For \(r\preceq s\), coarse shadow multiplies the ordered fine-edge holonomies above each coarse
-edge and restricts the repaired records and sector labels. Gauge covariance and refinement
-associativity give
-\[
-p_{sr}:X_s\to X_r,
-\qquad
-p_{tr}=p_{sr}\circ p_{ts},
-\]
-with the four-dimensional/time-zero commuting square
-\[
-\tau_{0,r}\circ p_{sr}^{(4)}
-=p_{sr}^{(0)}\circ\tau_{0,s},
-\]
-and unital local \(^*\)-maps on the separated support-visible quotient,
-\[
-\iota_{rs}^{O}:\mathcal A_r^{G,\mathrm{sv}}(O)\to
-\mathcal A_s^{G,\mathrm{sv}}(O_s),
-\qquad
-\iota_{rs}^{O}(a)=a\circ p_{sr},
-\qquad
-\iota_{rt}^{O}=\iota_{st}^{O_s}\iota_{rs}^{O}.
-\]
-These maps preserve local isotony, gauge invariance, repaired readbacks, and the
-zero-obstruction sector. When this cylinder system is used on the Standard Model gauge paper's refinement-limit
-gauge branch, its sector-projector restriction must match the separately certified
-block-multiplicity injection in the compact-gauge refinement receipt~\cite{oph2}; that injection is
-not a consequence of deterministic coarse shadow. We use a countable cofinal regulator
-sequence and countable bounded-region exhaustion. The unrestricted directed version uses a subnet
-and product compactness instead. If every declared coarse configuration has a fine extension,
-\(p_{sr}\) is surjective and the full pullback is injective. Otherwise the \(C^*\)-inductive limit
-automatically quotients the common refinement-null kernel; Proposition~\ref{prop:extraction} does
-not require prelimit injectivity. That noninjective quotient branch is not, by itself, the gauge
-paper's receipt-certified sector ladder. Write
-\(\mathcal A_r^{G,\mathrm{sv}}:=\mathcal A_r^{G,\mathrm{sv}}(\Lambda_r)\).
-\end{definition}
-
-\begin{proposition}[Projective weak-* extraction and support-visible GNS gluing]
-\label{prop:extraction}
-Let \(\mu_s^{(4)}\) be the declared finite quotient-Gibbs probability measure on \(X_s^{(4)}\),
-let
-\[
-\pi_s:=(\tau_{0,s})_\#\mu_s^{(4)},
-\qquad
-\mu_s^{(0)}:=\pi_s,
-\]
-and, for \(d\in\{4,0\}\), define
-\[
-\omega_s^{(d)}(a):=\int_{X_s^{(d)}}a\,d\mu_s^{(d)},
-\qquad
-\omega_{s\downarrow r}^{(d)}
-:=\omega_s^{(d)}\circ\iota_{rs}^{(d)}.
-\]
-The following statements hold for both values of \(d\); the superscript is suppressed in the
-proof.
-\begin{enumerate}[label=\textup{(\roman*)},leftmargin=2em]
-\item for \(q\preceq r\preceq s\),
-\[
-\omega_{s\downarrow r}\circ\iota_{qr}=\omega_{s\downarrow q};
-\]
-\item a cofinal subsequence, or subnet, has weak-* limits
-\(\omega_{s_\alpha\downarrow r}\to\overline\omega_r\) on every fixed local cylinder, and
-\[
-\overline\omega_r=\overline\omega_t\circ\iota_{rt}
-\qquad(r\preceq t);
-\]
-\item the local limits glue to a state \(\omega_\infty\) on
-\[
-\mathcal A_\infty^{G,\mathrm{cyl}}(O)
-:=\overline{\varinjlim_r\mathcal A_r^{G,\mathrm{sv}}(O_r)},
-\]
-and the union of these isotone local algebras is dense in the global cylinder algebra;
-\item after the separate support reduction
-\[
-\mathcal N_\omega(O):=\{a\in\mathcal A_\infty^{G,\mathrm{cyl}}(O):
-\omega_\infty(a^*a)=0\},
-\qquad
-\mathcal A_\infty^{G,\mathrm{supp}}(O)
-:=\mathcal A_\infty^{G,\mathrm{cyl}}(O)/\mathcal N_\omega(O),
-\]
-the induced state and representation are faithful. The compatible local GNS spaces have a Hilbert
-direct limit \((K^{(d)},\Pi^{(d)},\mathbf 1^{(d)})\), and the union of their cylinder images is
-dense. Write \(K^E:=K^{(4)}\) for the Euclidean-history GNS space and \(K:=K^{(0)}\) for the
-time-zero repair GNS space. The latter vector becomes the physical vacuum only through the
-transfer/OS certificate.
-\end{enumerate}
-If, in a finite quotient presentation, the four-dimensional measures have declared weights
-\[
-\mu_r^{(4)}(x)=Z_r^{-1}m_r(x)e^{-S_r(x)}
-\]
-and satisfy the fiber-sum identity
-\[
-\sum_{x':\,p_{sr}(x')=x}m_s(x')e^{-S_s(x')}
-=\alpha_{sr}m_r(x)e^{-S_r(x)}
-\tag{FS}
-\]
-with \(\alpha_{sr}\) independent of \(x\), then
-\((p_{sr}^{(4)})_\#\mu_s^{(4)}=\mu_r^{(4)}\). The time-zero square gives
-\((p_{sr}^{(0)})_\#\pi_s=\pi_r\), so both original state families are projective. Without
-(FS), compactness produces a projective cluster family; it does not prove
-\(\overline\omega_r=\omega_r\) or uniqueness of the continuum state. For continuous
-compact-holonomy stages, replace (FS) by the corresponding disintegration receipt
-\((p_{sr}^{(4)})_\#\mu_s^{(4)}=\mu_r^{(4)}\).
-\end{proposition}
-
-\begin{proof}
-For \(q\preceq r\preceq s\), coarse-shadow functoriality gives
-\[
-(\omega_s\circ\iota_{rs})\circ\iota_{qr}
-=\omega_s\circ\iota_{qs},
-\]
-proving \textup{(i)}.
-
-For a fixed local cylinder algebra, its state space is weak-* compact by Banach--Alaoglu. The
-chosen local algebras are separable because compact metrizable \(G\) has a countable Peter--Weyl
-test algebra and a finite regulator has only finitely many record and sector generators. Their
-state spaces are therefore weak-* metrizable. Successively extract a subsequence for the first,
-second, and later cylinders, choosing the \(k\)-th diagonal index beyond the \(k\)-th regulator
-stage. The diagonal subsequence is cofinal and converges on all cylinders. For a general
-directed regulator set, use a convergent subnet in the compact product of the local state spaces;
-unresolved early coordinates may be filled arbitrarily because each fixed coordinate is genuinely
-resolved on a cofinal tail. Weak-* continuity of precomposition and part \textup{(i)} yield
-\[
-\overline\omega_r\circ\iota_{qr}
-=\lim_\alpha\omega_{s_\alpha\downarrow r}\circ\iota_{qr}
-=\lim_\alpha\omega_{s_\alpha\downarrow q}
-=\overline\omega_q,
-\]
-which proves \textup{(ii)}.
-
-For a representative \([a]_r\) in the algebraic inductive limit, define
-\[
-\omega_\infty([a]_r):=\overline\omega_r(a).
-\]
-Compatibility makes this well defined. Positivity and normalization are checked in one finite
-algebra containing the element. For every \(t\succeq r\),
-\[
-|\overline\omega_r(a)|
-=|\overline\omega_t(\iota_{rt}(a))|
-\le\|\iota_{rt}(a)\|.
-\]
-Taking the infimum along the tail gives the inductive-limit norm bound even for noninjective
-bonding maps, so the state extends uniquely to the \(C^*\)-completion. This proves
-\textup{(iii)}.
-
-On a commutative local cylinder algebra, the Riesz representation theorem identifies the null
-ideal with the continuous functions that vanish on the measure support. The support quotient is
-therefore \(C(\operatorname{supp}\mu_O)\), where \(\mu_O\) is the representing local Radon
-measure, and its induced state is faithful. If \(O\subseteq O'\), state compatibility gives
-\[
-a\in\mathcal N_\omega(O)
-\quad\Longleftrightarrow\quad
-\iota_{OO'}(a)\in\mathcal N_\omega(O').
-\]
-Thus the inclusions descend injectively and the support quotients form an isotone faithful local
-net. For
-\(r\preceq t\), define
-\[
-V_{rt}[a]_r:=[\iota_{rt}(a)]_t.
-\]
-It is well defined and isometric because
-\[
-\|V_{rt}[a]_r\|^2
-=\overline\omega_t(\iota_{rt}(a^*a))
-=\overline\omega_r(a^*a).
-\]
-These maps compose, preserve \(\mathbf 1\), and intertwine the cylinder representations. Their
-Hilbert direct limit is the GNS completion of the cylinder union, proving \textup{(iv)}.
-
-Finally, suppressing the \(d=4\) superscript, summing (FS) over \(x\) gives
-\(Z_s=\alpha_{sr}Z_r\). Division by the partition functions then gives
-\((p_{sr}^{(4)})_\#\mu_s^{(4)}=\mu_r^{(4)}\), equivalently
-\(\omega_s^{(4)}\circ\iota_{rs}^{(4)}=\omega_r^{(4)}\). The commuting time-zero square gives the
-corresponding \(d=0\) identity.
-\end{proof}
-
-\begin{remark}[What compactness does not preserve]
-The overlap-trivial presentation quotient and the GNS support quotient are different. Even
-faithful finite states can converge to a nonfaithful state. Proposition~\ref{prop:extraction}
-constructs the cylinder algebra, its state, the repair-side GNS space \(K\), and the constant
-vacuum vector. It does not construct \(\Hcal\), a limit generator, a physical intertwiner, or
-vacuum-projection convergence. Those require the finite dynamic receipts below.
-\end{remark}
-
-\begin{assumption}[Four-dimensional Yang--Mills continuum certificate]
-\label{ass:ym-continuum-certificate}
-In addition to the finite compact-gauge repair data, one cofinal regulator family supplies all of
-the following.
-\begin{enumerate}[label=\textup{(Y\arabic*)},leftmargin=2em]
-\item For each bounded region \(O\), renormalized gauge-invariant cylinder maps from one fixed
-countable test \(^*\)-algebra \(\mathfrak C_0^G(O)\) to
-\(\mathcal A_r^{G,\mathrm{sv}}(O_r)\), with a uniform finite-volume/lattice-spacing Cauchy bound.
-The maps commute with the coarse-shadow \(\iota_{rs}\) up to those vanishing Cauchy defects. This
-makes the extracted cluster family unique on the declared tests.
-\item Exact finite reflection positivity, or a positive self-adjoint transfer matrix, with
-reflection-compatible renormalization maps.
-\item Uniform restoration of Euclidean covariance, locality, regularity, clustering, and the
-declared vacuum-sector condition.
-\item Generalized Mosco convergence of both the physical transfer forms
-\(q_r^{\mathrm{phys}}\) and repair forms \(q_r^{\mathrm{rep}}\) to closed nonnegative continuum
-forms, or exact coherent direct-limit semigroup identities under state-preserving repair and
-physical refinement isometries, with one refinement-independent physical Euclidean-time
-normalization. In the exact alternative the isometries send \(\mathbf 1_r\) to \(\mathbf 1_s\)
-and \(\Omega_r\) to \(\Omega_s\).
-\item Convergence of the finite intertwiners \(U_r\) and their inverses on dense form cores to a
-unitary \(U\), together with
-\(U_r\Omega_r=\mathbf 1_r\) and strong convergence of
-\(P_{0,r}=|\mathbf 1_r\rangle\langle\mathbf 1_r|\) to
-\(P_0^K=|\mathbf 1\rangle\langle\mathbf 1|\) under the declared Hilbert identifications. The
-physical vacuum projection is
-\(P_0^{\Hcal}:=U^{-1}P_0^KU=|\Omega\rangle\langle\Omega|\).
-On the dense time-zero cylinder core, the finite Markov/OS identity
-\[
-\omega_r^{(4)}\!\left(
-(\iota_{0,r}f)^*\tau_t^{(r)}(\iota_{0,r}g)
-\right)
-=\langle f,e^{-tL_r^{\Rep}}g\rangle_{K_r}
-=\langle U_r^{-1}f,e^{-tH_r}U_r^{-1}g\rangle_{\Hcal_r}
-\]
-holds and passes to the limit. Thus the OS-reconstructed time-zero Hilbert space and Hamiltonian
-are the same \((\Hcal,H)\) as the transfer-form limit, not a second pair with reused notation.
-\item A nontriviality certificate: renormalized local observables \(A_r\), all images of one fixed
-bounded cylinder test under the maps in (Y1), whose centered vectors converge under the Hilbert
-identifications and satisfy
-\[
-\inf_r\operatorname{Var}_{\omega_r}(A_r)>0,\qquad
-\sup_r q_r^{\mathrm{phys}}(A_r\Omega_r)<\infty .
-\]
-\end{enumerate}
-\end{assumption}
-
-\begin{theorem}[Conditional continuum transfer identification]
-\label{thm:continuum}
-Under Assumption~\ref{ass:ym-continuum-certificate}, the generalized Mosco limit, or the exact
-coherent direct limit in item (Y4), produces nonnegative self-adjoint generators \(H\) and
-\(L^{\mathrm{rep}}\) and a unitary \(U\) satisfying
-\[
-U e^{-tH}U^{-1}=e^{-tL^{\mathrm{rep}}}
-\qquad(t\ge0),
-\tag{8}
-\]
-and hence
-\[
-UHU^{-1}=L^{\mathrm{rep}}.
-\tag{9}
-\]
-If the finite repair generators satisfy
-\[
-L_r^{\Rep}\ge \delta_*(I-P_{0,r})
-\]
-with one \(\delta_*>0\) and the vacuum projections converge strongly, then
-\[
-H\ge \delta_*(I-P_0^{\Hcal}).
-\]
-\end{theorem}
-
-\begin{proof}
-Generalized Mosco convergence is equivalent to generalized strong-resolvent and
-transfer-semigroup convergence on the declared Hilbert identifications. In the exact alternative,
-the coherent finite contraction semigroups define strongly continuous direct-limit semigroups on
-the dense cylinder images, and uniform contractivity extends them to the completed Hilbert
-spaces. Their bounded operators are symmetric and positive on the dense finite-stage union, hence
-self-adjoint and positive after extension. Convergence of \(U_r\)
-and \(U_r^{-1}\) on dense form cores passes the finite-stage intertwining relation to the limit,
-so uniqueness of self-adjoint semigroup generators gives \(UHU^{-1}=L^{\mathrm{rep}}\). For a
-repair-form Mosco recovery sequence \(\psi_r\to\psi\),
-\[
-q_r^{\mathrm{rep}}(\psi_r)
-\ge \delta_*\bigl(\|\psi_r\|^2-\|P_{0,r}\psi_r\|^2\bigr).
-\]
-Taking the limit and using strong convergence of the vacuum projections gives the continuum form
-inequality. In the exact direct-limit alternative, the finite bound is equivalently
-\[
-\|e^{-tL_r^{\Rep}}(I-P_{0,r})\|\le e^{-\delta_*t};
-\]
-coherence passes this estimate to the direct-limit semigroup, and the spectral theorem gives the
-same continuum form inequality.
-\end{proof}
-
-\begin{theorem}[Spectral exclusion from local Euclidean correlations]
-\label{thm:local-correlation-gap}
-Let a reconstructed local theory have a nonnegative self-adjoint Hamiltonian
-\(H\), normalized vacuum \(\Omega\), and strongly continuous time translations,
-with \(H\Omega=0\). Suppose the centered local vectors
-\(v_A=(A-\langle\Omega,A\Omega\rangle I)\Omega\) have dense linear span in
-\(\Omega^\perp\). At each finite regulator use one declared source, ground state,
-and physical time normalization
-\[
-K_r=s_r(H_r^{\mathrm{source}}-E_{0,r}I),
-\]
-where \(s_r>0\) specifies source time units per physical time unit before the
-comparison. Compute finite Euclidean correlations using \(e^{-tK_r}\).
-For every fixed local test \(A\), suppose its
-centered Euclidean correlations satisfy, for fixed \(h>0\), \(\delta>0\), and
-every integer \(k\ge0\),
-\[
-C_{A,r}(kh)\longrightarrow
-C_A(kh):=\langle v_A,e^{-khH}v_A\rangle,
-\qquad
-0\le C_{A,r}(kh)\le B_Ae^{-\delta kh}+\varepsilon_{A,r}(k),
-\]
-where \(B_A<\infty\) is independent of the regulator and
-\(\varepsilon_{A,r}(k)\to0\) for each fixed \(k\). All implementation and
-record errors are included in \(\varepsilon_{A,r}(k)\). Then
-\[
-H\ge\delta\bigl(I-|\Omega\rangle\langle\Omega|\bigr).
-\]
-The vacuum is unique in this cyclic representation. No equality of finite
-and continuum spectra is assumed.
-\end{theorem}
-
-\begin{proof}
-First take the regulator limit at fixed \(k\), giving
-\(C_A(kh)\le B_Ae^{-\delta kh}\). If \(\mu_A\) is the positive spectral
-measure of \(H\) in \(v_A\), then for \(0\le E<\delta\),
-\[
-\mu_A([0,E])\le e^{khE}C_A(kh)
-\le B_Ae^{-kh(\delta-E)}\longrightarrow0.
-\]
-Thus \(\mathbf1_{[0,E]}(H)\) annihilates every centered local vector.
-Boundedness of this projection extends the conclusion to
-\(\Omega^\perp\); it acts as the identity on \(\Omega\). Increasing \(E\)
-to \(\delta\) proves the form inequality. The regulator limit precedes
-the large-time limit, so no uniform error bound at arbitrarily large time
-is inferred.
-\end{proof}
-
-\begin{theorem}[A single separation and a growing family of comparisons]
-\label{thm:one-lag}
-Keep the reconstructed theory, time calibration and density hypothesis
-of Theorem~\ref{thm:local-correlation-gap}. Choose a countable family
-of centered vectors $v_i$ with dense span in the vacuum complement,
-or use all finite subfamilies when necessary. Fix one physical
-Euclidean separation $h>0$ and $0<q<1$. On each finite list take the
-two matrices
-\[
- G_{ij}=\langle v_i,v_j\rangle,\qquad
- T_{ij}=\langle v_i,e^{-hH}v_j\rangle.
-\]
-The following are equivalent.
-\begin{enumerate}[(i)]
-\item The vacuum is unique and the spectrum on its complement is
-bounded below by $\delta=-\log(q)/h$.
-\item On every list $T\preceq qG$, with the same $q$ and $h$.
-\end{enumerate}
-If these conditions hold and some fixed test has $T_{ii}>0$,
-the theory has a nonzero excitation and the bottom of its positive
-spectrum is at most $h^{-1}\log(G_{ii}/T_{ii})$.
-\end{theorem}
-\begin{proof}
-The inequality tests the quadratic form of $e^{-hH}$ on every
-finite linear combination, including relations with zero Gram norm.
-Boundedness passes it to the closure. The spectral theorem on
-$\Omega^\perp$ gives both directions and excludes a second vacuum.
-One positive diagonal entry lower bounds the norm of the restricted
-semigroup by $T_{ii}/G_{ii}$. Taking logarithms gives the upper bound.
-\end{proof}
-
-A detector can recover the mixed entries by polarization on pairwise
-sums and sums with a relative quarter turn. Testing just the individual
-vectors misses interference. For example take $G=I_2$ and
-\[
- T=\tfrac18\begin{pmatrix}3&2\\2&3\end{pmatrix}.
-\]
-Both individual ratios pass $q=1/2$. The sum gives $5/8$ and fails.
-Even passing every finite list at its own $q_m<1$ is insufficient.
-For diagonal ratios $j/(j+1)$ the optimal bound on the first $m$
-vectors tends to one.
-
-Apply the criterion after the volume and cutoff limits on each fixed
-list. If the Hermitian estimates $\widehat G,\widehat T$ on $m$ tests
-have absolute entry errors at most $\epsilon_G,\epsilon_T$, it suffices that
-\[
- \limsup_r\big\{\lambda_{\max}(\widehat T_r-q\widehat G_r)
-             +m(\epsilon_{T,r}+q\epsilon_{G,r})\big\}\le0
-\]
-for every fixed list with convergent true entries. Indeed the operator
-norm of an entry error matrix is at most $m$ times its largest entry
-modulus. Singular Gram matrices need no inversion. The uniformity in
-the proposed gap has moved from arbitrarily long times to arbitrary
-linear combinations of local tests. A finite list alone cannot prove it.
-
-\paragraph{From written records to a Euclidean comparison.}
-On the positive-energy branch the observers can also use their
-calibrated real-time comparisons $A_{ij}(t)=\langle v_i,e^{-itH}v_j\rangle$.
-The spectral theorem and the Fourier transform of the Cauchy density
-give
-\[
- T_{ij}=\int_{\mathbb R}\frac{h}{\pi(h^2+t^2)}A_{ij}(t)\,dt .
-\]
-Indeed the scalar multiplier is $e^{-h|E|}$, equal to $e^{-hE}$ on
-the required spectrum. Negative times follow from the reverse
-comparison and complex conjugation. Truncating at $|t|\le R$ costs
-at most $2\arctan(h/R)\|v_i\|\|v_j\|/\pi$. Integrate the weight exactly
-per bin. With a largest displacement $d$ from a calibrated bin
-representative, including clock error, replacement by the measured
-value costs at most
-$d\|v_i\|\|Hv_j\|+\epsilon$ for $v_j$ in the operator domain and
-uniform amplitude error $\epsilon$. This follows by differentiating
-the unitary group. Thus one Euclidean lag can require a long sequence
-of real-time records. Neither a record count without a calibration
-nor a quasienergy modulo a period establishes the required spectrum.
-
-
-\paragraph{A conformal control.}
-A dilation acting unitarily on the vacuum sector with
-$D_\lambda H D_\lambda^{-1}=\lambda H$ for all $\lambda>0$ sends any
-positive spectral point arbitrarily close to zero, so an exact
-nontrivial conformal vacuum theory with positive-energy excitations
-on flat infinite space has no mass gap. For the free Maxwell electric
-component at one position with imaginary-time resolution $r_i$,
-\[
- G_{ij}=\frac{1}{\pi^2(r_i+r_j)^4},\qquad
- T_{ij}=\frac{1}{\pi^2(r_i+r_j+h)^4},\qquad
- \frac{T_{ii}}{G_{ii}}=
- \left(\frac{2r_i}{2r_i+h}\right)^4\longrightarrow1 ,
-\]
-which excludes every fixed $q<1$. The finite calculations in
-\path{code/yang_mills/one_lag.py} check the matrix control and the
-clock integration.
-
-\begin{corollary}[A finite threshold from correlation noncollapse]
-\label{cor:local-correlation-noncollapse}
-Under Theorem~\ref{thm:local-correlation-gap}, suppose one fixed local test
-also has correlation convergence at times \(t_j\downarrow0\), a finite-stage
-variance floor \(\|v_{A,r}\|^2\ge v_0>0\), and a uniform physical energy bound
-\(\langle v_{A,r},K_rv_{A,r}\rangle\le M<\infty\), in that same clock. Then
-\[
-0<\delta\le\inf\bigl(\operatorname{Spec}(H)\setminus\{0\}\bigr)
-\le M/v_0<\infty.
-\]
-\end{corollary}
-
-\begin{proof}
-Time-zero convergence preserves the variance floor. The elementary bound
-\(1-e^{-tE}\le tE\) gives
-\[
-0\le\frac{C_{A,r}(0)-C_{A,r}(t_j)}{t_j}\le M.
-\]
-Pass to the regulator limit at fixed \(j\). The spectral functions
-\((1-e^{-t_jE})/t_j\) increase to \(E\), so monotone convergence gives
-\(\|H^{1/2}v_A\|^2\le M\). Its nonzero spectral measure has mass at least
-\(v_0\), hence mean energy at most \(M/v_0\). The nonzero spectral threshold
-cannot exceed that mean.
-\end{proof}
-
-These results are an alternative route to a gap of the reconstructed physical
-Hamiltonian. Their correlation-identification premise requires the same
-local theory and time translations as the reconstruction. They establish
-neither the existence of that theory nor the equality
-\(\Delta_{\YM}=\Delta_{\mathrm{rep}}\), which retains the unitary-intertwining
-hypotheses of Theorem~\ref{thm:continuum}. A uniform finite gap is sufficient
-for the decay bound, but is not necessary: low-energy prelimit modes whose
-original weights vanish in every limiting local test can disappear from the
-cyclic continuum representation. Conversely, decay for a single fast probe
-does not exclude slower spectrum outside its generated subspace.
-
-\section{Axiomatic reconstruction and nontriviality}
-
-\begin{theorem}[Conditional Osterwalder--Schrader reconstruction on the support-visible compact-gauge branch]
-\label{thm:os}
-Under Assumptions~\ref{ass:ym-branch} and \ref{ass:ym-continuum-certificate}, the continuum
-support-visible compact-gauge cylinder family is Euclidean invariant, reflection positive,
-regular on gauge-invariant local cylinder observables, nontrivial, and cyclic for the vacuum
-sector. Hence Osterwalder--Schrader reconstruction gives a four-dimensional quantum Yang--Mills
-theory
-\[
-(\Hcal,\Omega,H,\A_{\mathrm{loc}}^{G})
-\]
-on the support-visible gauge-invariant local algebra, with \(H\ge0\) and
-\(e^{-tH}\) equal to the certified continuum Euclidean transfer semigroup.
-\end{theorem}
-
-\begin{proof}
-Euclidean covariance, locality, reflection positivity, regularity, clustering, transfer
-convergence, and nontriviality are precisely the certificate items in
-Assumption~\ref{ass:ym-continuum-certificate}. Proposition~\ref{prop:extraction} supplies the
-four-dimensional Euclidean cylinder state \(K^E\) and its time-zero GNS restriction \(K\); the
-certificate supplies the missing regularity and transfer controls. The finite/limiting time-zero
-identity in (Y5) identifies the OS time-zero inner product and translation semigroup with the
-transfer-form limit \((\Hcal,H)\). The standard Osterwalder--Schrader reconstruction theorem
-therefore produces the Hilbert space, vacuum, local algebra, and positive Hamiltonian, and
-identifies the physical time-translation semigroup with the certified Euclidean transfer
-semigroup~\cite{osterwalder-schrader1,osterwalder-schrader2}.
-\end{proof}
-
-\begin{proposition}[Nontriviality of the support-visible compact-gauge theory]
-\label{prop:nontriviality}
-Under Assumption~\ref{ass:ym-continuum-certificate},
-the support-visible compact-gauge local algebra on the zero-obstruction vacuum branch strictly
-contains the vacuum scalars and admits a non-vacuum finite-energy local excitation.
-\end{proposition}
-
-\begin{proof}
-The cylinder algebra of Definition~\ref{def:finite-cylinders} contains support-visible
-gauge-invariant local observables, such as nonconstant Wilson-loop and plaquette characters.
-Item (Y6) supplies renormalized images \(A_r\) of one such test whose vacuum variance is bounded
-below uniformly in \(r\). Each GNS vector is orthogonal to the vacuum after
-subtracting its expectation value. The finite-range local-Gibbs generator assigns finite energy to
-finite-cylinder excitations. The continuum nontriviality step is not a consequence of weak-\(*\)
-state convergence alone; it is the variance-floor and finite-energy item (Y6) in
-Assumption~\ref{ass:ym-continuum-certificate}. With that certificate, the local cylinder vectors
-survive in the support-visible continuum, so the continuum local algebra is strictly larger than
-\(\C I\) and contains non-vacuum finite-energy local excitations.
-\end{proof}
-
-\section{Main theorem}
-
-\begin{theorem}[Conditional positive four-dimensional compact-gauge Yang--Mills mass gap]
-\label{thm:main}
-Let \(G\) be a compact simple gauge group carried by a support-visible compact-gauge OPH vacuum
-branch satisfying the standing setup above and the continuum certificate of
-Assumption~\ref{ass:ym-continuum-certificate}, the finite transfer receipt of
-Assumption~\ref{ass:finite-transfer-receipt}, and all hypotheses of
-Theorem~\ref{thm:ec-law}, Proposition~\ref{lem:floor}, and
-Proposition~\ref{prop:finite-gap}. The theory reconstructed in
-Theorem~\ref{thm:os}
-is nontrivial, and its continuum support-visible Hamiltonian \(H\) satisfies
-\[
-H\ge \delta_*(I-P_0^{\Hcal}),
-\tag{10}
-\]
-where \(P_0^{\Hcal}\) projects onto the physical vacuum. Therefore
-\[
-\operatorname{Spec}(H)\cap(0,\delta_*)=\varnothing,
-\qquad
-\Delta_{\YM}\ge \delta_*>0.
-\tag{11}
-\]
-On that certified continuum branch the repair gap and Yang--Mills gap are exactly equal:
-\[
-\Delta_{\YM}=\Delta_{\mathrm{rep}}.
-\tag{12}
-\]
-\end{theorem}
-
-\begin{proof}
-At every finite stage, Proposition~\ref{prop:finite-gap} gives
-\[
-L_r^{\Rep}\ge \delta_*(I-P_{0,r}).
-\]
-By Theorem~\ref{thm:continuum}, on the extracted cylinder/GNS space, this lower bound passes to
-the support-visible continuum:
-\[
-L^{\mathrm{rep}}\ge \delta_*(I-P_0^K).
-\]
-Using (9), \(UHU^{-1}=L^{\mathrm{rep}}\). Conjugating the lower bound by \(U^{-1}\) gives (10),
-and the spectral statement (11) follows. Since unitary equivalence preserves the nonzero spectrum
-and identifies the vacuum with the constant sector, the infimum of the nonzero spectrum is the
-same on both sides, giving (12).
-\end{proof}
-
-\begin{remark}[Group-uniform form]
-The proof is group-uniform. Once a compact simple \(G\) is carried by a compact-gauge
-zero-obstruction OPH branch, no step uses special properties of the realized Standard Model
-quotient. The inputs are compact-gauge support-visible quotient locality, exact local repair on
-collars, the finite ground-state-transform/cross-fiber receipt, the source-type and uniform
-approximate-tensorization receipts, refinement coherence, projective cylinder extraction, the transfer/vacuum certificate,
-and the OS regularity/noncollapse certificate.
-\end{remark}
-
-The implication in this proof, from the finite floor and the
-equality of nonzero spectra to the gap identity, is checked in
-\path{Lean/ObserverPatchHolography/RepairGapChain.lean}
-(\texttt{mass\_gap}, \texttt{gap\_eq})~\cite{ophlean}. The module
-takes the finite gap and the continuum certificate as hypotheses.
-
-On the certified branch the proof identifies the Hamiltonian whose gap
-is measured, \(H=U^{-1}L^{\mathrm{rep}}U\), so the Yang--Mills gap is
-exactly the infimum of the nonzero repair spectrum,
-\(\Delta_{\YM}=\Delta_{\mathrm{rep}}\), and the finite-stage argument
-proves \(\Delta_{\mathrm{rep}}\ge\delta_*>0\) for that same quantity.
-Without the continuum certificate the same equations are
-finite-regulator repair accounting.
-
-\section{Relation to the 2D Yang--Mills bridge}
-\label{sec:twod-bridge}
-
-The gauge paper~\cite{oph2} contains an exact edge-sector identity:
-\[
-Z_{\mathrm{edge}}(t)=\sum_R d_R^2e^{-tC_2(R)}=K_t(1),
-\]
-which is the compact-group heat kernel at the identity and matches the standard
-two-dimensional Yang--Mills heat-kernel partition form. Peter--Weyl supplies the heat-kernel
-identity, and Gross--Taylor gives the standard large-\(N\) worldsheet dictionary when a separate
-large-\(N_{\mathrm{edge}}\) branch with remainder control is declared~\cite{peter-weyl,gross-taylor}.
-
-That 2D result is a normalization and worldsheet-effective bridge. The spectral theorem above
-concerns the support-visible compact-gauge Hamiltonian and obtains its lower bound by identifying
-Euclidean transfer with the repair generator.
-
-\section{Full Haar-link Yang--Mills sources}
-\label{sec:full-haar-finite-source}
-
-Let \(G\) be a compact connected simple Lie group with a fixed
-faithful unitary representation and a bi-invariant metric. On the
-full gauge-invariant Haar link space of a three-dimensional lattice
-with spacing \(a\), take the Kogut--Susskind Hamiltonian~\cite{ks1975}
-\begin{equation}\label{eq:haar-H}
- H=\alpha\left[\sum_e C_2(e)+\sum_p b_p(1-W_p)\right],
- \qquad \alpha=\frac{g^2}{2a},
-\end{equation}
-with link Casimirs \(C_2(e)\), normalized real traces \(W_p\) of the
-plaquette holonomies and magnetic coefficients \(b_p\ge0\). The
-Wilson normalization has \(b_p=4/g^4\) for \(SU(2)\) and
-\(b_p=12/g^4\) for \(SU(3)\). For \(SU(2)\) this is
-\(H=\alpha\sum_l C_l+\beta\sum_p(1-\operatorname{Re}\operatorname{Tr}U_p/2)\)
-with \(\beta=2/(g^2a)\). Every link representation is retained. At
-fixed coupling every term scales as the inverse spacing, so a
-positive lattice gap is no four-dimensional continuum mass gap.
-
-At sufficiently strong coupling and fixed spatial spacing the
-full-Haar source has a volume-independent gap. Grouping three
-outgoing links into each local Hilbert space and distributing the
-electric Casimir over four-site stars puts \(H\) in the form of
-\href{https://arxiv.org/abs/math-ph/0412040}{Yarotsky's stability theorem},
-and gauge invariance places the unique ground state in the Gauss
-sector. This argument is existential in the smallness constants.
-Corollary~\ref{cor:conditional-colour} gives explicit constants for
-\(SU(3)\).
-
-\subsection{Local propagation and compact gauge groups}
-For the full-Haar pure $SU(2)$ Hamiltonian, the electric Casimir is unbounded
-on each link, while a plaquette interaction has norm $\beta=2/(g^2a)$.
-Four plaquettes meet a link and at most sixteen overlap one plaquette.
-The interaction-picture commutator bound therefore gives, for disjoint
-unit-norm observables at link-graph distance $d$,
-\[
- \|[\tau_t(A),B]\|\leq
- \min\left\{2,\;2|X|\sum_{n\geq d}
-                  \frac{(32\beta|t|)^n}{n!}\right\}.
-\]
-A polynomial boundary count and the same factorial tail prove norm
-convergence of local finite-volume dynamics at fixed spacing, with every
-Haar representation retained. At fixed $g$, the
-Hamiltonian and its nonzero gaps scale as $1/a$; a finite physical mass needs
-a controlled changing-coupling or energy-unit trajectory. Scalar reference
-subtraction cannot change a gap. Infinite volume and continuous Hamiltonian
-time supply neither a four-dimensional spacetime-continuum construction nor
-a Clay mass-gap result.
-
-The propagation bound is independent of the compact gauge group. For a
-compact connected semisimple group with first Casimir eigenvalue $c_G>0$,
-the same electric-star proof has local perturbation norm at most
-$48/[c_G(g^2)^2]$ and retains an existential fixed-spacing uniform gap.
-For $SU(N)$, positivity of the inverse Cartan matrix gives
-$c_G=(N^2-1)/(2N)$; nonzero fundamental Wilson variance supplies physical
-excitations in a sufficiently small perturbation interval. This extends the
-fixed-spacing argument across the gauge groups without supplying a
-spatial-continuum construction.
-
-\subsection{Finite-volume bounds through two cutoff trajectories}
-
-Let $E,F$ count links and faces of an open cubic lattice. At every finite
-$b\ge0$ the gauge-invariant gap of the full Hamiltonian satisfies
-\[
- 3\alpha d\ \leq\ \Delta_{a,F}\ \leq\ 4\alpha/d,
- \qquad d=e^{-16bF}(3/5)^{2E}.
-\]
-For the lower bound use the single-link heat kernel at electric time four.
-Its departure from one is bounded by the character sum
-$\sum_{m\ge1}(m+1)^2 e^{-m(m+2)}<1/4$. The first term is below $1/5$
-and successive ratios are at most $9/400$. In the convention with potential
-$b\sum_p(1-W_p)$, the positive transfer kernel lies between the electric
-product kernel times $e^{-8bF}$ and the electric kernel by Feynman--Kac.
-Applying both bounds to the normalized positive vacuum compares its maximum
-and minimum amplitudes by a ratio at most $1/\sqrt d$. Its density weights
-both the gradient form of the ground-state transform and the variance.
-Comparison with the electric gap three on gauge-invariant functions gives
-the lower bound. A plaquette trace retains variance at least $d/4$ by the
-same density comparison with Haar. Its first physical energy moment is at
-most $\alpha$ by the electric double commutator, giving the upper bound.
-
-The finite-volume argument extends to any compact connected simple Lie group
-with a fixed bi-invariant Casimir normalization. Write $c_G>0$ for the first
-nonzero Casimir. The support of every nonconstant invariant spin network
-contains a cycle, giving electric gap at least $4c_G$ on these boxes.
-Choose heat time $s_G$ such that
-$\sum_{\lambda\ne\mathbf1}(\dim\lambda)^2 e^{-s_G c_\lambda}\le1/4$.
-Such a time exists by the compact-group heat trace and connectedness.
-For real normalized Wilson traces of a nontrivial representation the
-magnetic potential in the positive convention lies in $[0,2bF]$. The same
-comparison gives the full finite-volume gap floor
-$4c_G\alpha e^{-4s_G bF}(3/5)^{2E}$. A smooth nonconstant local trace retains
-positive variance by density comparison and has finite gradient energy.
-The group-dependent heat time and the whole-box exponent persist in the bound.
-
-For example take $n=2^j$, spatial spacing $1/n$ and $n^2+1$ vertices
-per direction. The physical side grows to infinity. In the convention
-$b=4/(g^2)^2$, choose $b=1/(512F)$. Min--max and the Haar vacuum trial
-state give the stronger physical gap floor $(3-1/512)\alpha$, which goes
-to infinity. At each fixed positive physical time every connected vacuum
-correlation with bounded variance tends to zero. Along the decreasing-coupling
-comparison $g^2=4/(1+j)$, the all-coupling floor $3\alpha d$ tends to zero
-and its ceiling diverges. This loss of control is explicit in the whole-box
-density comparison. The limiting correlations and spectrum on a physical
-weak-coupling trajectory remain undetermined. The finite estimates and Haar
-integrals are reproducible with
-\path{code/yang_mills/loop_vacuum_controls.py}.
-
-\subsection{Observers, clocks and the electric coefficient}
-\label{sec:observer-clock}
-
-The remaining sections compare the records of two observers, A and
-B. Each prepares the same vacuum, applies the same local operations
-and writes its outcomes. A tick is one write on the observer's own
-record. The time of a comparison is a matched advance of the two
-observers' calibrated clocks, and no common scheduler time enters.
-
-The calibration has two parts. On the resolved algebra each
-observer checks a faithful reference state whose energy-basis
-weight ratios satisfy \(\log(w_i/w_j)=\lambda(E_j-E_i)\). The
-modular action at parameter \(u\) is then the Heisenberg action at
-\(-\lambda u\), and the observer verifies that its advance agrees
-with that action, coherences included. For a separation \(t\) in
-units of \(n\) spacings the two observers match the relevant writes
-and require \(-\lambda\sum\Delta u=nt\) on their respective
-calibrations. Second, one-time readings cannot distinguish \(H\)
-from \(cH\) for \(c>0\). One calibrated ordered slope fixes the
-electric coefficient \(\alpha\) (Section~\ref{sec:record-heat}). A
-pure signal or a count of gates supplies no such calibration.
-
-\input{tex_fragments/REPAIR_COMPARISON}
-\input{tex_fragments/RECORD_HEAT}
-\input{tex_fragments/CONDITIONAL_REPAIR}
-
-\section{Refinement at fixed physical separations}
-\label{sec:refinement}
-
-The fixed-spacing gaps above scale as \(\alpha=g^2/(2a)\). This
-section follows the same comparisons as the spacing goes to zero.
-It first identifies the short-distance limit on small couplings,
-then calibrates the coupling by one comparison at fixed physical
-separations, and finally reduces a lower bound on the limiting
-energy to a single mixing estimate.
-
-\input{tex_fragments/COLOUR_SCALING}
-\input{tex_fragments/LOCAL_CURVATURE_LIMIT}
-\input{tex_fragments/FIXED_SEPARATION}
-\input{tex_fragments/TRANSPORTED_APERTURE}
-\input{tex_fragments/PLAQUETTE_CONTROL}
-\input{tex_fragments/CONDITIONAL_SLOPE}
-
-\input{tex_fragments/SEPARATED_REPAIR}
-\input{tex_fragments/LOCAL_GAP}
-\input{tex_fragments/OBSERVER_DERIVATIVES}
-
-\section{Physical scope}
-\label{sec:physical-scope}
-
-Theorem~\ref{thm:main} and the refinement results concern pure
-Yang--Mills with compact simple $G$. The full theory with an unbroken
-electromagnetic sector and a massless photon has no positive global
-vacuum gap. Its sector gaps must specify the state, sector and
-limiting procedure.
-
-A stationary prepared state is distinct from the exact
-vacua in Theorem~\ref{thm:local-correlation-gap}. For example,
-\(H=\operatorname{diag}(0,1)\),
-\(\rho=\operatorname{diag}(1-\epsilon,\epsilon)\), and
-\(A=|0\rangle\langle1|\) give
-\[
-\operatorname{Tr}\!\left(\rho A^*e^{-tH}Ae^{tH}\right)
-=\epsilon e^t.
-\]
-The ground-energy excess is \(\epsilon\), yet this ordered correlation
-contains a negative energy transfer. Ground-energy excess alone therefore
-supplies neither a vacuum correlation nor control of exponential moments
-as spectral widths grow. Prepared approximants require their own errors
-vanishing at each fixed Euclidean time; their source and retained
-reference cannot be replaced by a different vacuum during the limit.
-
-\section{What the reciprocal seam law supplies}
-\label{sec:seam-law}
-
-The executable model of the programme~\cite{ophmodel} runs the
-reciprocal seam law~\cite{ophseamlaw}. Its ports, seams and cells
-are the hardware of a computation and no space, and a test of the
-model compares what its observers record with what observers in
-our world record. Each seam carries one oriented integer electric
-reading, read with opposite signs at its two ends. A repair shifts
-it by the declared charge entering an end, so the outward sum
-minus the local charge is invariant at each end. On a balanced
-preparation, observers enclosing a region read the charge inside by
-summing their seam readings. The link variable of the law is
-therefore abelian.
-
-At every home cell of the law, observers resolve twelve
-independent port currents. The finite current theorem of the gauge paper turns their
-brackets into \(\mathfrak{su}(3)\oplus\mathfrak{su}(2)\oplus\mathfrak u(1)\),
-and on the five-level stock of a cell they generate
-\((SU(3)\times SU(2)\times U(1))/\mathbb Z_6\)~\cite{oph2}. This is a
-statement about the readings at one home cell. The law has no non-abelian
-link variable, no Wilson action and no Yang--Mills dynamics, so it
-supplies no compact-gauge repair generator \(L^{\Rep}_r\), vacuum
-projector, ground-state transform or uniform cofinal bound. Other
-positive gaps of the construction, such as the gap \(5-\sqrt5\) of
-the port Laplacian of one cell~\cite{oph5}, are different objects
-and discharge none of the receipts.
-
-A Yang--Mills source on this carrier begins with a non-abelian link
-variable whose holonomy a singlet detector reads as nontrivial. A
-three-colour singlet one of whose stocks is carried around a closed
-loop with colour transport \(W\) returns with amplitude
-\(\operatorname{tr}W/3\), so the detector reads
-\(|\operatorname{tr}W|^2/9\). The finite transfer receipt and the
-continuum certificate then concern its dynamics. The collar
-construction uses the consensus and compact-gauge
-interfaces~\cite{oph4,oph2}, which are distinct from the dynamics of
-the executable model.
-
-\section{The remaining link}
-\label{sec:remaining-link}
-
-The results reduce the gap question to three statements about the
-calibrated families of Theorem~\ref{thm:group-fixed}, on which
-\(g_n=O(1/n)\).
-\begin{enumerate}[(i)]
-\item \emph{Mixing.} The inequality \eqref{eq:slope-mixing},
-\(n\mathcal R(f)\ge a\|f\|_2^2-\eta_n\|f\|_\infty^2\) for bounded
-centred invariant readings, holds for some \(a>0\) and
-\(\eta_n\to0\). By Corollary~\ref{cor:slope-mixing} every local limit
-then has a simple vacuum and gap at least \(\beta a\), and
-Proposition~\ref{prop:exceptional-repair} gives a variant that
-discards rare conditioning data. Observers A and B can test the
-inequality on joint equal-time records, but finitely many tests do
-not bound the infimum. Corollary~\ref{cor:conditional-growth},
-Theorem~\ref{thm:conditional-axis} and the growth conditions of
-Section~\ref{sec:transported-aperture} show that the small-interaction
-constants of Section~\ref{sec:conditional-repair} cannot be carried
-unchanged to these families.
-\item \emph{Relativistic spectrum.} The limit carries a Poincar\'e
-action, and the joint spectral test of
-Theorem~\ref{thm:one-lab-cone} holds with \(m>0\).
-\item \emph{Identification.} The local limit is pure Yang--Mills on
-\(\R^4\): its local fields have the renormalized short-distance
-behaviour of the theory and satisfy the axioms of
-Assumption~\ref{ass:ym-continuum-certificate}. The tuned trajectory
-\(g_n=O(1/n)\) differs from the logarithmic trajectory of asymptotic
-freedom, so this step needs a renormalized local comparison that
-survives the fluctuations of Theorem~\ref{thm:aperture-loss}. On the
-conditional route of Theorem~\ref{thm:main} the same step is the
-finite transfer receipt together with the continuum certificate.
-\end{enumerate}
-A proof of these three statements for every compact simple group
-would answer the Clay problem. The paper proves the reductions above;
-the three statements are the open link.
-
-\begin{thebibliography}{99}
-
-\bibitem{oph2}
-B.~M\"uller, M.~Poneder, A.~Osika, K.~Xue, P.~Nguyen, D.~Matscheko, and D.~A.~Friedman,
-\emph{Standard Model Gauge Structure under Complete-Response and Observer-Transport Premises},
-2026.\\
-Source: \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex}.
-
-\bibitem{oph4}
-B.~M\"uller, K.~Xue, J.~Kim, K.~A.~Anirudha, D.~Matscheko, and J.~Hill,
-\emph{Reality as a Consensus Protocol: The Fixed-Point Computation That Implements Physics},
-2026.\\
-Source: \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/reality_as_consensus_protocol.tex}.
-
-\bibitem{oph5}
-B.~M\"uller, A.~Osika, K.~Xue, B.~Cassie, B.~de La Fourni\`ere, and D.~A.~Friedman,
-\emph{Twelve-Port Icosahedral Carriers and Native Seam Repair: The Carrier Layer of Observer Patch Holography},
-2026.\\
-Source: \url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/screen_microphysics_and_observer_synchronization.tex}.
-
-\bibitem{ophlean}
-B.~M\"uller et al.,
-\emph{Observer Patch Holography: machine-checked Lean formalization}, 2026.\\
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/Lean}.
-
-\bibitem{ophz2}
-B.~M\"uller,
-\emph{Finite \(\mathbb Z_2\) lattice-gauge diagnostic for the ground-state-transform receipt},
-2026.\\
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/code/yang_mills}.
-
-\bibitem{ophmodel}
-B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
-\emph{An Executable Observer for Observer Patch Holography: The Reciprocal Seam Law,
-Agreed Journals and What Observers Measure}, 2026.\\
-\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}.
-
-\bibitem{ophseamlaw}
-FloatingPragma,
-\emph{The reciprocal seam law: specification and observer records}, 2026.\\
-\url{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/reciprocal_seam_v5}.
-
-\bibitem{clay}
-Clay Mathematics Institute,
-``Yang--Mills \& the Mass Gap.''\\
-\url{https://www.claymath.org/millennium/yang-mills-the-maths-gap/}.
-
-\bibitem{jaffe-witten}
-A.~Jaffe and E.~Witten,
-``Quantum Yang--Mills Theory,''
-official Clay Mathematics Institute problem description.\\
-\url{https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf}.
-
-\bibitem{clay-mpp}
-J.~Carlson, A.~Jaffe, and A.~Wiles (eds.),
-\emph{The Millennium Prize Problems},
-Clay Mathematics Institute and American Mathematical Society.\\
-\url{https://www.claymath.org/library/monographs/MPPc.pdf}.
-
-\bibitem{osterwalder-schrader1}
-K.~Osterwalder and R.~Schrader,
-``Axioms for Euclidean Green's functions,''
-\emph{Communications in Mathematical Physics} \textbf{31} (1973), 83--112.
-
-\bibitem{osterwalder-schrader2}
-K.~Osterwalder and R.~Schrader,
-``Axioms for Euclidean Green's functions II,''
-\emph{Communications in Mathematical Physics} \textbf{42} (1975), 281--305.
-
-\bibitem{peter-weyl}
-F.~Peter and H.~Weyl,
-``Die Vollst\"andigkeit der primitiven Darstellungen einer geschlossenen kontinuierlichen Gruppe,''
-\emph{Mathematische Annalen} \textbf{97} (1927), 737--755.
-
-\bibitem{localCyclicity}
-E. Witten, \emph{Notes on Some Entanglement Properties of Quantum
-Field Theory}, \url{https://arxiv.org/abs/1803.04993}.
-
-\bibitem{biskupChess}
-M. Biskup, \emph{Reflection Positivity and Phase Transitions},
-\href{https://www.math.ucla.edu/~biskup/PDFs/papers/Prague-School.pdf}{Section 4.3}.
-
-\bibitem{neebWockel}
-K.-H. Neeb and C. Wockel,
-\emph{Central extensions of groups of sections}, Remark B.8(c),
-\href{https://arxiv.org/abs/0711.3437}{arXiv:0711.3437}.
-
-\bibitem{shenStrong}
-H. Shen, R. Zhu and X. Zhu,
-\emph{A stochastic analysis approach to lattice Yang--Mills at strong coupling},
-\href{https://arxiv.org/abs/2204.12737}{arXiv:2204.12737}.
-
-\bibitem{heatGuan}
-Y. Guan, K. Balasubramanian and S. Ma,
-\emph{Riemannian Proximal Sampler for High-accuracy Sampling on Manifolds},
-\href{https://arxiv.org/abs/2502.07265}{arXiv:2502.07265}.
-
-\bibitem{heatKlartag}
-B. Klartag and O. Ordentlich,
-\emph{The strong data processing inequality under the heat flow},
-\href{https://arxiv.org/abs/2406.03427}{arXiv:2406.03427}.
-
-\bibitem{liYauKernel}
-P. Li and S.-T. Yau,
-\emph{On the parabolic kernel of the Schr\"odinger operator},
-Acta Mathematica \textbf{156} (1986), 153--201.
-\href{https://doi.org/10.1007/BF02399203}{doi:10.1007/BF02399203}.
-
-\bibitem{oscillatorLR}
-B.~Nachtergaele, H.~Raz, B.~Schlein and R.~Sims,
-\emph{Lieb--Robinson Bounds for Harmonic and Anharmonic Lattice Systems},
-\url{https://arxiv.org/abs/0712.3820}.
-
-\bibitem{chatterjeeHiggs}
-S.~Chatterjee, \emph{A scaling limit of $\mathrm{SU}(2)$ lattice
-Yang--Mills--Higgs theory}, \url{https://arxiv.org/abs/2401.10507}.
-
-\bibitem{maxwellCFT}
-S.~El-Showk, Y.~Nakayama and S.~Rychkov,
-\emph{What Maxwell theory in $D\ne4$ teaches us about scale and
-conformal invariance}, \url{https://arxiv.org/abs/1101.5385}.
-
-\bibitem{ks1975}
-J.~Kogut and L.~Susskind,
-``Hamiltonian formulation of Wilson's lattice gauge theories,''
-\emph{Phys.\ Rev.\ D} \textbf{11} (1975), 395.
-\url{https://doi.org/10.1103/PhysRevD.11.395}
-
-\bibitem{gross-taylor}
-D.~J.~Gross and W.~Taylor,
-``Two-dimensional QCD is a string theory,''
-\emph{Nucl.\ Phys.\ B} \textbf{400} (1993), 181--208,
-arXiv:hep-th/9301068.
-
-\bibitem{wu06}
-L.~Wu,
-``Poincar\'e and transportation inequalities for Gibbs measures under the Dobrushin uniqueness condition,''
-\emph{Annals of Probability} \textbf{34} (2006), 1960--1989,
-arXiv:math/0611635.
-
-\end{thebibliography}
+\end{tabular}
+\end{center}
 
 \section*{AI Assistance Disclosure}
 This research project used research-grade commercial models, including
 Anthropic's Fable and OpenAI's GPT-6 Astra, for research support, software
 development, editing, and synthesis. The authors are responsible for the
 paper's claims, methods, and final text.
+
+{\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{1pt}
+
+\bibitem{bakryEmery}
+D.~Bakry and M.~\'Emery, ``Diffusions hypercontractives,'' in \emph{S\'eminaire de Probabilit\'es XIX}, Lecture Notes in Mathematics \textbf{1123}, Springer (1985), 177--206.
+
+\bibitem{heatGuan}
+Y.~Guan, K.~Balasubramanian and S.~Ma, \emph{Riemannian Proximal Sampler for High-accuracy Sampling on Manifolds},
+\href{https://arxiv.org/abs/2502.07265}{arXiv:2502.07265}.
+
+\bibitem{jaffeWitten}
+A.~Jaffe and E.~Witten, ``Quantum Yang--Mills Theory,'' official problem description, Clay Mathematics Institute.
+\url{https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf}
+
+\bibitem{kato}
+T.~Kato, \emph{Perturbation Theory for Linear Operators}, Springer (1995), Chapter VII.
+
+\bibitem{ks1975}
+J.~Kogut and L.~Susskind, ``Hamiltonian formulation of Wilson's lattice gauge theories,'' \emph{Physical Review D} \textbf{11} (1975), 395--408.
+\url{https://doi.org/10.1103/PhysRevD.11.395}
+
+\bibitem{ophExecutable}
+B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman, and B.~de La Fourni\`ere,
+\emph{An Executable Observer for Observer Patch Holography: The Reciprocal
+Seam Law, Agreed Journals and What Observers Measure}, 2026.
+\url{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}
+
+\bibitem{osterwalderSeiler}
+K.~Osterwalder and E.~Seiler, ``Gauge field theories on a lattice,'' \emph{Annals of Physics} \textbf{110} (1978), 440--471.
+\url{https://doi.org/10.1016/0003-4916(78)90039-8}
+
+\bibitem{shenStrong}
+H.~Shen, R.~Zhu and X.~Zhu, \emph{A stochastic analysis approach to lattice Yang--Mills at strong coupling},
+\href{https://arxiv.org/abs/2204.12737}{arXiv:2204.12737}.
+
+\bibitem{wu06}
+L.~Wu, ``Poincar\'e and transportation inequalities for Gibbs measures under the Dobrushin uniqueness condition,''
+\emph{Annals of Probability} \textbf{34} (2006), 1960--1989, \href{https://arxiv.org/abs/math/0611635}{arXiv:math/0611635}.
+
+\end{thebibliography}}
 
 \end{document}

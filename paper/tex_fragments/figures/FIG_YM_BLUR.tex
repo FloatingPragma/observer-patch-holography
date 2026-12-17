@@ -1,0 +1,32 @@
+% Blur and repair, and the intervals read from the table of two blurred reports.
+\begin{tikzpicture}[>={Stealth[length=2mm]}]
+  \begin{scope}
+    \foreach \k/\r in {1/0.95,2/0.72,3/0.5,4/0.3} \shade[inner color=ophnative!35, outer color=white, opacity=0.35] (2.3,1.6) circle (\r);
+    \fill[ophnative] (0.2,1.6) circle (2pt);
+    \node[font=\scriptsize, anchor=north] at (0.2,1.45) {$X$};
+    \draw[oph arrow] (0.4,1.6) -- node[above, font=\scriptsize] {blur} (1.3,1.6);
+    \fill[ophfail] (2.65,1.95) circle (1.6pt) node[font=\scriptsize, text=ophfail, anchor=south west, inner sep=1.5pt] {$Y$};
+    \fill[ophfail] (2.0,1.15) circle (1.6pt) node[font=\scriptsize, text=ophfail, anchor=north east, inner sep=1.5pt] {$Y'$};
+    \draw[oph arrow] (3.3,1.6) -- node[above, font=\scriptsize] {repair} (4.2,1.6);
+    \fill[ophdeclared] (4.5,1.75) circle (2pt);
+    \node[font=\scriptsize, anchor=north] at (4.5,1.6) {$X'$};
+    \node[font=\scriptsize, align=flush center] at (2.35,-0.1) {two independent blurred reports $Y$, $Y'$\\of one configuration $X$};
+    \node[font=\footnotesize] at (2.35,-1.25) {(a) blur and repair};
+  \end{scope}
+  \begin{scope}[shift={(6.9,-0.35)}, yscale=0.335, xscale=1.5]
+    \draw[line width=0.5pt] (0,0) -- (0,11.9);
+    \draw[line width=0.5pt] (0,0) -- (4.75,0);
+    \foreach \y in {0,2,4,6,8,10} {\draw (0,\y) -- (-0.05,\y); \node[font=\scriptsize, anchor=east] at (-0.07,\y) {\y};}
+    \draw[ophchecked, line width=0.9pt, dashed] (0,4.393) -- (4.75,4.393);
+    \foreach \x/\n/\lo/\hi/\g in {0.75/16/0.71056/11.07003/10.83562,1.75/32/2.28585/6.22759/6.15272,2.75/64/2.82415/4.86362/4.81783,3.75/128/2.93478/4.52258/4.48296}{
+      \draw[ophnative, line width=1.4pt] (\x,\lo) -- (\x,\hi);
+      \draw[ophnative, line width=1pt] (\x-0.1,\lo) -- (\x+0.1,\lo) (\x-0.1,\hi) -- (\x+0.1,\hi);
+      \fill[ophdeclared] (\x,\g) circle [x radius=0.045, y radius=0.2];
+      \node[font=\scriptsize, anchor=north] at (\x,-0.15) {\n};
+    }
+    \node[font=\scriptsize, text=ophchecked, anchor=south west, inner sep=1pt] at (4.02,4.55) {true gap};
+    \node[font=\scriptsize, text=ophdeclared, anchor=west] at (0.82,10.5) {gap of blur and repair};
+    \node[font=\scriptsize, text=ophnative, anchor=west, align=left] at (0.82,1.35) {proved\\interval};
+    \node[font=\footnotesize] at (2.3,-2.7) {(b) one $\mathrm{SU}(2)$ square, by number of bins};
+  \end{scope}
+\end{tikzpicture}
