@@ -42,7 +42,9 @@ One home can compare [two recorded programmes](common/settled/raytensor/returnpa
 
 [The scalar field tests](common/settled/raytensor/matter/README.md#shortest-paths-through-the-evidence) distinguish the [held entropy signal](common/settled/raytensor/matter/MASK.md) from the [physical area and duration comparison](common/settled/raytensor/matter/REVERSAL.md). Even the full induced metric on [one cone](common/settled/raytensor/matter/SHELLS.md) allows arbitrary changes to the central Einstein tensor. The [vacuum measurement](common/settled/raytensor/matter/VACUUM.md) gives a separate test of local de Sitter geometry.
 
-## Two measurements on the same registration
+## Measurements on the same registration
+
+On [a route with a side detector](exchange_loop/README.md), two negative signals can pass one another. Observer 0 and the other end ask for joint returns. One extra reading keeps the sign of their interference fixed even when the four surrounding singles share a quantum reference. These are prepared releases. Identifying that sign with the statistics of a freely moving particle requires further observations.
 
 **2b · First receipts and prepared returns.** In a [local experiment at 15 stations](cycle/README.md), a sender's first changed return is timed in further visits to that sender. Of 105 reciprocal minimum delays, **29 determine the other 76** by triangle bounds. With six sites pinned, 16 integer placements give exactly the same local distances. The [reversible comparison](cycle/panel.py) connects any of these placements to the original four-coordinate lift on the whole overlap. Six sites agree directly and nine require explicit calibration. The two measurement protocols have different clocks. A display of travel distances needs the local calibration and the matched station names. The receipt geometry remains valid for the archive.
 
