@@ -1,0 +1,135 @@
+{
+ "source": {
+  "level": 2,
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+ },
+ "files": {
+  "turn_records.json": "f6230bec95c50d05585709464dd50fa73b9477b1aee59925b01dfde76f1731e4",
+  "rim_readings.json": "7ff168350e4b902344e6e855bf7c30973dbad0b02fa5bcbd702012ecc2be24b9",
+  "lap_tapes.json.gz": "1fba960a75ee72f05520914db6ceead8077e1c4de11b6a81cb5a9d7ce9fb3d8c"
+ },
+ "raised_ends": 179,
+ "mismatches": 25,
+ "active_tours": [
+  3,
+  5,
+  9,
+  10,
+  11,
+  12,
+  17,
+  18,
+  21,
+  27,
+  35,
+  40,
+  63,
+  65,
+  67,
+  71,
+  72,
+  77,
+  78,
+  80,
+  84,
+  89
+ ],
+ "height": 0.5257311121191336,
+ "observations": [
+  {
+   "receiver": [
+    153,
+    158
+   ],
+   "training_contact": [
+    0,
+    3
+   ],
+   "certificate": {
+    "inverse_norm": 2370.8736477362,
+    "defect": 4.410148549478211e-05,
+    "weight_norm": 146.8282417558,
+    "correction_bound": 0.006483282322693333
+   },
+   "normal_prediction": -0.008271976345485406,
+   "field_radius": 0.00016363869196364507,
+   "wrong_stop": 0.3732105914684626,
+   "no_reversals": -0.06177872400139,
+   "minimum_determinant": 0.0036261588355591587,
+   "withheld": {
+    "write": 430,
+    "launch_index": 1,
+    "measured": 0.01239417136,
+    "predicted_and_radius": [
+     0.012394173025176897,
+     0.002486643354004662
+    ],
+    "planar_and_radius": [
+     0.1359649780152478,
+     0.00283714811482766
+    ]
+   },
+   "material_grid_allowance": 2.4193631157480146e-09,
+   "152": {
+    "material": -0.008271976224242916,
+    "stopped": -0.008272071723918917,
+    "stopped_radius": 0.00025687790295670515
+   },
+   "153": {
+    "material": -0.008271976224237865,
+    "stopped": -0.008271936799634949,
+    "stopped_radius": 0.00036716356277380845
+   }
+  },
+  {
+   "receiver": [
+    0,
+    3
+   ],
+   "training_contact": [
+    153,
+    158
+   ],
+   "certificate": {
+    "inverse_norm": 1652.4670094244,
+    "defect": 3.073851581850076e-05,
+    "weight_norm": 146.8282427457,
+    "correction_bound": 0.0045173960760152175
+   },
+   "normal_prediction": -0.006733015859530734,
+   "field_radius": 0.00012270402833310876,
+   "wrong_stop": -0.08806200660262548,
+   "no_reversals": -0.0361497636899853,
+   "minimum_determinant": 0.002956221321405801,
+   "withheld": {
+    "write": 430,
+    "launch_index": 3,
+    "measured": -0.0538529999,
+    "predicted_and_radius": [
+     -0.05385300001820243,
+     0.0019430212054918224
+    ],
+    "planar_and_radius": [
+     -0.15443406171078045,
+     0.0021416214566186407
+    ]
+   },
+   "material_grid_allowance": 2.4193631157480146e-09,
+   "152": {
+    "material": -0.006733015852941948,
+    "stopped": -0.006732859789813736,
+    "stopped_radius": 0.00025687790295670515
+   },
+   "153": {
+    "material": -0.00673301585294217,
+    "stopped": -0.0067331494242138246,
+    "stopped_radius": 0.00036716356277380845
+   }
+  }
+ ],
+ "scope": "Level 2. Prepared continuing pulses and colour comparisons on the same enrolments. Arm projection in material units."
+}

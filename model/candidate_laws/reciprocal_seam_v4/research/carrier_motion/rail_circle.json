@@ -1,0 +1,93 @@
+{
+ "source": {
+  "run": "level202-r3000",
+  "release": "20261203-electric-seams-v1",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "seed": 2026120202,
+  "guide": [
+   1597177767,
+   1597177764,
+   1597177784,
+   1597177736,
+   1597177739,
+   1597177737,
+   1597177742,
+   1597177432,
+   1597177787,
+   1597177738,
+   1597177414
+  ]
+ },
+ "return_sha256": "271a0584f607cb144554972d3b9cf3e874761867a8a77b4700db387feec3738c",
+ "return_risk_upper": 0.0024741119347275503,
+ "reference_sha256": "4efa5bf5efd2dbfc9b4a5958170171f23ff9d3a4ae3324678fa7cf761a52c4d5",
+ "scope": "2a. Predictions for independent optical readings on G appointments. No optical cross ratio measured.",
+ "visits": [
+  0,
+  3,
+  6,
+  9
+ ],
+ "panels": {
+  "P": {
+   "circle": [
+    3.9418829681464667,
+    4.056348334202838
+   ],
+   "G_control": {
+    "return_intensities": [
+     0.15256168693304062,
+     0.1178024485707283,
+     0.1339068040251732
+    ],
+    "intensity_error": 0.00022856962506833406,
+    "cross_ratio": [
+     1.1360542950139842,
+     1.1399673342934467
+    ],
+    "other_chord_ratio": [
+     1.0323162209272845,
+     1.0339719086263626
+    ],
+    "ptolemy_factor_lower": 1.782784611268635,
+    "minimum_relative_covariance_change": 0.2812954362686998
+   },
+   "interval": [
+    7.652875047013708,
+    7.943350299218897
+   ],
+   "ratio_error_limit": 0.30715330946544844,
+   "covariance_error_limit": 0.15738053867775584
+  },
+  "Q": {
+   "circle": [
+    3.945050104968251,
+    4.05962698034115
+   ],
+   "G_control": {
+    "return_intensities": [
+     0.15258990228176117,
+     0.11776360124349594,
+     0.13390826433897018
+    ],
+    "intensity_error": 0.00022856962506833406,
+    "cross_ratio": [
+     1.1363465180957524,
+     1.1402609778478163
+    ],
+    "other_chord_ratio": [
+     1.0323612095806816,
+     1.0340168165820722
+    ],
+    "ptolemy_factor_lower": 1.7823649577280618,
+    "minimum_relative_covariance_change": 0.2811870367886251
+   },
+   "interval": [
+    7.661548527121514,
+    7.9523780701366595
+   ],
+   "ratio_error_limit": 0.307300367995265,
+   "covariance_error_limit": 0.15745971955806948
+  }
+ }
+}

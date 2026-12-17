@@ -1,0 +1,107 @@
+{
+  "scope": "2b. Supplied free conformal scalar on a static de Sitter region. Two optical readings per cap direction. Complex numbers package independent real quadratures. No v4 law or field transfer assumed proved.",
+  "radius": 1.7,
+  "screen_optical_depth": 1.1,
+  "cap": [
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.6,
+      0.0,
+      0.8
+    ],
+    [
+      0.0,
+      0.6,
+      0.8
+    ],
+    [
+      -0.6,
+      0.0,
+      0.8
+    ]
+  ],
+  "absolute_determinant": 0.14399999999999996,
+  "frequencies": [
+    2.855993321445266,
+    0.8058823529411766,
+    2.0058823529411764
+  ],
+  "degree": 1,
+  "checks": 12,
+  "quadrature": "64 polar nodes, 128 azimuths. Absolute discrepancy from analytic solutions below 1e-10. Control at 40 by 80 below 1e-7.",
+  "flux_perturbation": 1e-05,
+  "queries": [
+    {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "date": 1.2,
+      "record_interval": [
+        0.09999999999999987,
+        0.09999999999999987
+      ],
+      "invisible_mode_recovered_magnitude": 4.855188646456963,
+      "invisible_without_normal": true,
+      "flux_error_observed": 1.1783819469730667e-05,
+      "roundoff_allowance": 1e-13,
+      "flux_error_bound": 1.1783819422617793e-05
+    },
+    {
+      "point": [
+        0.3,
+        0.0,
+        0.0
+      ],
+      "date": 1.5,
+      "record_interval": [
+        0.09999999999999992,
+        0.7
+      ],
+      "invisible_mode_recovered_magnitude": 4.260433487251497,
+      "invisible_without_normal": true,
+      "flux_error_observed": 1.03403147651759e-05,
+      "roundoff_allowance": 1e-13,
+      "flux_error_bound": 1.6732835257372512e-05
+    },
+    {
+      "point": [
+        0.2,
+        -0.4,
+        0.3
+      ],
+      "date": 1.4,
+      "record_interval": [
+        -0.23851648071345066,
+        0.8385164807134503
+      ],
+      "invisible_mode_recovered_magnitude": 3.102967047779548,
+      "invisible_without_normal": true,
+      "flux_error_observed": 7.531077787301945e-06,
+      "roundoff_allowance": 1e-13,
+      "flux_error_bound": 2.4286650357334854e-05
+    },
+    {
+      "point": [
+        -0.4,
+        0.2,
+        -0.6
+      ],
+      "date": 0.7999999999999999,
+      "record_interval": [
+        -1.0483314773547885,
+        0.4483314773547882
+      ],
+      "invisible_mode_recovered_magnitude": 1.856387790310316,
+      "invisible_without_normal": true,
+      "flux_error_observed": 4.5055589171088146e-06,
+      "roundoff_allowance": 1e-13,
+      "flux_error_bound": 3.920537674670492e-05
+    }
+  ]
+}

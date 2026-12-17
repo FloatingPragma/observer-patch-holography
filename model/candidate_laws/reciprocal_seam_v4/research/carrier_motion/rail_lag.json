@@ -1,0 +1,138 @@
+{
+ "scope": "2a. Simulated terminal sign probabilities on two prepared open colour paths. Separate from the Level 202 G release. No elapsed time supplied by sweep number.",
+ "guide_sha256": "245d9704eed47d1edcbe5ac6b6f4250362ebcd3b2c8aa07902267bb49736261c",
+ "source": {
+  "law": "reciprocal_seam_v4",
+  "preparation": "two supplied open A then B colour paths, fixed compensating exterior",
+  "holders_per_path": 3088,
+  "first_tap": 1542,
+  "writes_per_sweep": 2
+ },
+ "named_sign_lags": [
+  2,
+  3,
+  4,
+  7,
+  8,
+  16,
+  31,
+  32,
+  63,
+  64,
+  127,
+  128,
+  255,
+  256,
+  511,
+  512,
+  769
+ ],
+ "replay_all_lags": [
+  2,
+  770
+ ],
+ "number_recovered": 769,
+ "reversed_phase_rejected": 769,
+ "same_profile_rejected": 769,
+ "probability_tolerance": 1e-09,
+ "second_magnitude_lower": 2.6396598774008887e-05,
+ "worst_ratio_error_bound": 0.1651997789758647,
+ "equal_steps": {
+  "3": {
+   "ratio": 3.1999999999999975,
+   "prediction": 3.891225289296804,
+   "ratio_excess": -0.17763692356700322,
+   "endpoint_chart": [
+    0.0,
+    0.35857017363628724,
+    0.6414298263637127,
+    1.0
+   ],
+   "interior_error": 0.08887261149404962
+  },
+  "4": {
+   "ratio": 4.388571428571428,
+   "prediction": 4.183134280332761,
+   "ratio_excess": 0.04911081846082266,
+   "endpoint_chart": [
+    0.0,
+    0.32311307857751637,
+    0.6768869214224837,
+    1.0
+   ],
+   "interior_error": 0.0214480617946261
+  },
+  "8": {
+   "ratio": 4.154436601989049,
+   "prediction": 4.075113335513558,
+   "ratio_excess": 0.019465290887546338,
+   "endpoint_chart": [
+    0.0,
+    0.3291375418188445,
+    0.6708624581811554,
+    1.0
+   ],
+   "interior_error": 0.008593210142448323
+  },
+  "16": {
+   "ratio": 4.069324009281247,
+   "prediction": 4.034200389806383,
+   "ratio_excess": 0.008706463755150606,
+   "endpoint_chart": [
+    0.0,
+    0.3314269044487895,
+    0.6685730955512105,
+    1.0
+   ],
+   "interior_error": 0.00385811158674429
+  },
+  "32": {
+   "ratio": 4.032894776114899,
+   "prediction": 4.016339100111563,
+   "ratio_excess": 0.004122081226377583,
+   "endpoint_chart": [
+    0.0,
+    0.33242394818565146,
+    0.6675760518143486,
+    1.0
+   ],
+   "interior_error": 0.0018294962565833794
+  },
+  "64": {
+   "ratio": 4.01602886029372,
+   "prediction": 4.007988194886124,
+   "ratio_excess": 0.0020061599527301244,
+   "endpoint_chart": [
+    0.0,
+    0.332889125124543,
+    0.6671108748754571,
+    1.0
+   ],
+   "interior_error": 0.0008910277010503374
+  },
+  "128": {
+   "ratio": 4.00791256741015,
+   "prediction": 4.003949826382263,
+   "ratio_excess": 0.0009897079633158778,
+   "endpoint_chart": [
+    0.0,
+    0.33311379307156197,
+    0.666886206928438,
+    1.0
+   ],
+   "interior_error": 0.00043972476218185925
+  },
+  "256": {
+   "ratio": 4.003931155808626,
+   "prediction": 4.001963976075008,
+   "ratio_excess": 0.0004915535835350315,
+   "endpoint_chart": [
+    0.0,
+    0.33322419712137347,
+    0.6667758028786265,
+    1.0
+   ],
+   "interior_error": 0.00021843242235845513
+  }
+ }
+}

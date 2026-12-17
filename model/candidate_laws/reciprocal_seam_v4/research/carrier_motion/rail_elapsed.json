@@ -1,0 +1,173 @@
+{
+  "scope": "2a to 2b. Stationary replay of disjoint G calibration and query cohorts. Independent private panels. One registered return as unit. No inter-instrument trigger transfer.",
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r3000",
+    "seed": 2026120202,
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "guide": [
+      1597177767,
+      1597177764,
+      1597177784,
+      1597177736,
+      1597177739,
+      1597177737,
+      1597177742,
+      1597177432,
+      1597177787,
+      1597177738,
+      1597177414
+    ]
+  },
+  "inputs": {
+    "rail_signals.json": "955b80896fcce3fae101a4484d2a89b6788e2ac0f6865585b939691db586dbac",
+    "rail_lags.json": "bcb371cad40cde85c1832e24a6e234574009df218918b4b40a43b9bcdbfdac05"
+  },
+  "shots": 134217728,
+  "rate_error": 0.00027,
+  "failure_upper": 0.00014307204233233255,
+  "panels": {
+    "P": {
+      "stops": {
+        "candidates": 11,
+        "min_contrast": 0.0624038502573967,
+        "normalized_radius": 0.017300643569798255,
+        "max_fit_error": 0.0009226134930216956,
+        "max_holdout_error": 0.00016972001630127798,
+        "max_holdout_bound": 0.0017989475039361963,
+        "max_holdout_fraction": 0.12263161651782539,
+        "dates": {
+          "11b5afa453": 0,
+          "29454ef22e": 5,
+          "30a0a12c54": 2,
+          "8b2391352f": 1,
+          "957957e899": 9,
+          "a53660ff85": 3,
+          "b670ebe19f": 4,
+          "bf39d630bb": 10,
+          "c28d19a938": 6,
+          "f335b1b977": 8,
+          "fe29e0ee68": 7
+        }
+      },
+      "spans": {
+        "candidates": 1024,
+        "min_contrast": 0.09685739874839783,
+        "normalized_radius": 0.011145675970279309,
+        "max_fit_error": 0.0012613425297750558,
+        "max_holdout_error": 0.00041239054895569893,
+        "max_holdout_bound": 0.002899617925342494,
+        "max_holdout_fraction": 0.2205835470847679
+      },
+      "strides": {
+        "candidates": 86360,
+        "min_contrast": 0.04633951187133789,
+        "normalized_radius": 0.023294217195927475,
+        "max_fit_error": 0.0017650817540224573,
+        "max_holdout_error": 0.0005771620182479786,
+        "max_holdout_bound": 0.0042417946723980245,
+        "max_holdout_fraction": 0.292227815535102
+      },
+      "reset": {
+        "4": {
+          "layouts": 120,
+          "ratios": 1,
+          "max_match_fraction": 0.022308517721715302,
+          "min_wrong_fraction": 2.5770824878182643,
+          "target_ratio": 0.6792982691974567
+        },
+        "four_common": {
+          "layouts": 120,
+          "ratios": 3,
+          "max_match_fraction": 0.15027766782892385,
+          "min_wrong_fraction": 4.655662893808621
+        },
+        "5": {
+          "layouts": 210,
+          "ratios": 5,
+          "max_match_fraction": 0.11192437661397878,
+          "min_wrong_fraction": 4.887447873583633
+        },
+        "6": {
+          "layouts": 252,
+          "ratios": 11,
+          "max_match_fraction": 0.11192437661397878,
+          "min_wrong_fraction": 13.508742148140804,
+          "max_held_log_error": 0.0013991862150232182,
+          "max_held_fraction": 0.1261601206285024
+        }
+      }
+    },
+    "Q": {
+      "stops": {
+        "candidates": 11,
+        "min_contrast": 0.06240967661142349,
+        "normalized_radius": 0.017299411711288133,
+        "max_fit_error": 0.001095049515343005,
+        "max_holdout_error": 0.00013239189526914608,
+        "max_holdout_bound": 0.0017957645477389799,
+        "max_holdout_fraction": 0.11674168384647737,
+        "dates": {
+          "01667b405f": 10,
+          "1aefca7bea": 1,
+          "769d11f8df": 0,
+          "8955180a67": 8,
+          "8f3dd316e6": 7,
+          "97a011327f": 3,
+          "9afb873e34": 2,
+          "a5c549c843": 5,
+          "a8485334bc": 4,
+          "c36979a691": 6,
+          "e019b71ce2": 9
+        }
+      },
+      "spans": {
+        "candidates": 1024,
+        "min_contrast": 0.09684844315052032,
+        "normalized_radius": 0.011147201662709771,
+        "max_fit_error": 0.0012646139157538316,
+        "max_holdout_error": 0.00024248381031077848,
+        "max_holdout_bound": 0.0028984530335309936,
+        "max_holdout_fraction": 0.21878287131814336
+      },
+      "strides": {
+        "candidates": 86360,
+        "min_contrast": 0.046386003494262695,
+        "normalized_radius": 0.023275322901301375,
+        "max_fit_error": 0.0014310052587254152,
+        "max_holdout_error": 0.00039846569680523913,
+        "max_holdout_bound": 0.004244031449955555,
+        "max_holdout_fraction": 0.2789907835866038
+      },
+      "reset": {
+        "4": {
+          "layouts": 120,
+          "ratios": 1,
+          "max_match_fraction": 0.010570666535739914,
+          "min_wrong_fraction": 2.49114207227467,
+          "target_ratio": 0.6787173954342488
+        },
+        "four_common": {
+          "layouts": 120,
+          "ratios": 3,
+          "max_match_fraction": 0.08145793007923403,
+          "min_wrong_fraction": 4.6253106493459
+        },
+        "5": {
+          "layouts": 210,
+          "ratios": 5,
+          "max_match_fraction": 0.03269465698533819,
+          "min_wrong_fraction": 4.850437845529427
+        },
+        "6": {
+          "layouts": 252,
+          "ratios": 11,
+          "max_match_fraction": 0.03269465698533819,
+          "min_wrong_fraction": 13.526359798981785,
+          "max_held_log_error": 0.000901383195467842,
+          "max_held_fraction": 0.04082360238407124
+        }
+      }
+    }
+  }
+}

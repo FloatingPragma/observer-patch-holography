@@ -1,0 +1,181 @@
+{
+ "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+ "input_sha256": "63c6cb768bd3eb93d5f6b9aa26b4e9287d5e57e1b4380d5100f50e90056149b2",
+ "domain": "Planar field calculation at two named sightings, compared with signed bookings on the registered patch. Ages of bookings are separate from optical lags.",
+ "count": 11778,
+ "secants": 11777,
+ "fit": {
+  "gram": [
+   [
+    2.9999999999579927,
+    -6.079403647163417e-11,
+    -6.079403647163417e-11
+   ],
+   [
+    -6.079403647163417e-11,
+    0.9999999999614602,
+    -5.732658792112488e-11
+   ],
+   [
+    -6.079403647163417e-11,
+    -5.732658792112488e-11,
+    0.9999999999614602
+   ]
+  ],
+  "minimum_eigenvalue_lower": 0.9999999909041332,
+  "max_norm": 13.99999999993635,
+  "squared_residual": 1.5294972399715334e-08,
+  "projection_error": 6.819615301909159e-08,
+  "orthogonal_allowance": 0.0013880876274847758,
+  "raw_square_radius": 1.311748841475309e-09,
+  "pilot_min": 4.048435482107619e-06
+ },
+ "transformation": {
+  "material_units_per_field_unit": 1.7013016167159942,
+  "second_origin": [
+   -0.982246946376846,
+   0.0,
+   27.220825867265855
+  ],
+  "second_orientation": [
+   [
+    -1.0,
+    4.521156431059892e-16,
+    -6.028208574746523e-16
+   ],
+   [
+    -4.521156431059891e-16,
+    -1.0000000000000002,
+    1.1546319456101628e-16
+   ],
+   [
+    -6.028208574746522e-16,
+    -1.1102230246251565e-16,
+    1.0
+   ]
+  ],
+  "largest_position_discrepancy": 8.447922473357832e-10,
+  "largest_velocity_discrepancy_per_booking": 8.136303501395091e-11,
+  "max_dimensionless_steps": [
+   12.99038105691252,
+   12.50000000035213,
+   12.000000000369393
+  ]
+ },
+ "checks": {
+  "fifth_distance_error": 1.6694968962838175e-08,
+  "fifth_radius": 1.7120794564812889e-09,
+  "least_effect_of_reversing_one_pair": 207.99999999988256,
+  "fifth_phase_error": 2.913657795959534e-11,
+  "later_complex_error": 1.759862380096849e-11,
+  "one_bulk_pulse_error": 0.040922303553106554,
+  "tests_at_later_lag": 58890,
+  "coincident_fronts": 4480,
+  "removed_axis": [
+   270.75000000497454,
+   210.25000001087253,
+   225.00000000293807
+  ]
+ },
+ "momentum_filters": [
+  {
+   "centre": 0,
+   "half_width": 1,
+   "max_single_range_error": 0.004063448063875435,
+   "max_target_for_this_centre": 0.004063448063875435,
+   "max_unrestricted_error": 3.925231146709438e-17,
+   "above_one_part_in_a_million": 294
+  },
+  {
+   "centre": 0,
+   "half_width": 0.125,
+   "max_single_range_error": 4.211942196743857e-05,
+   "max_target_for_this_centre": 4.211942196743857e-05,
+   "max_unrestricted_error": 0.004021328684071839,
+   "above_one_part_in_a_million": 198
+  },
+  {
+   "centre": 0,
+   "half_width": 0.015625,
+   "max_single_range_error": 6.566807490880238e-07,
+   "max_target_for_this_centre": 6.566807490880238e-07,
+   "max_unrestricted_error": 0.004062791383793527,
+   "above_one_part_in_a_million": 0
+  },
+  {
+   "centre": 0,
+   "half_width": 0.001953125,
+   "max_single_range_error": 1.0259734884929954e-08,
+   "max_target_for_this_centre": 1.0259734884929954e-08,
+   "max_unrestricted_error": 0.004063437804151118,
+   "above_one_part_in_a_million": 0
+  },
+  {
+   "centre": 0.5,
+   "half_width": 0.001953125,
+   "max_single_range_error": 0.02727041163257622,
+   "max_target_for_this_centre": 3.819208552767286e-08,
+   "max_unrestricted_error": 0.030949362468249364,
+   "above_one_part_in_a_million": 294
+  }
+ ],
+ "filtered_sha256": "8ca24b5a96fa7e7d0de350600b5631180730d6c641e17386f8b540b470a8fdf6",
+ "selected": [
+  {
+   "report": 0,
+   "xyz": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "report": 2388,
+   "xyz": [
+    1.732050807556751,
+    -2.2252161745495433e-11,
+    -2.2252161745495468e-11
+   ]
+  },
+  {
+   "report": 1631,
+   "xyz": [
+    -2.2252161746968464e-11,
+    0.9999999999807299,
+    -2.8663289869401785e-11
+   ]
+  },
+  {
+   "report": 977,
+   "xyz": [
+    -2.225216174696847e-11,
+    -2.8663293963019368e-11,
+    0.9999999999807301
+   ]
+  },
+  {
+   "report": 5385,
+   "xyz": [
+    3.4641016151429738,
+    2.0000000000227836,
+    -2.9999999999543507
+   ]
+  },
+  {
+   "report": 42,
+   "xyz": [
+    -1.7320508075963794,
+    -1.0000000000458886,
+    0.9999999999022131
+   ]
+  },
+  {
+   "report": 34,
+   "xyz": [
+    -1.732050807622074,
+    -1.0000000001032152,
+    -1.0000000001032154
+   ]
+  }
+ ]
+}

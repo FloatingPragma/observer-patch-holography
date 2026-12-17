@@ -1,0 +1,299 @@
+{
+ "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+ "release": "20261203-electric-seams-v1",
+ "run": "level202-r13952",
+ "seed": 2026120202,
+ "first_taps": {
+  "A": 1542,
+  "B": 1546,
+  "C": 1610,
+  "D": 1674,
+  "F": 1738,
+  "G": 1802
+ },
+ "source_sha256": {
+  "cut_clock_signs.json": "8eee9a839cc0c5042685120ed0edc0505420fdc1838c859ab0860c1dad9f4977",
+  "cut_flight_signs.json": "77dee0881f3bb383a2ad905f5f9f0536ca423b4ec13a20ad046e6e9100f2bba6",
+  "cut_clock.json": "c90e195f0662fa4fc3067f059cdab2f8f9a97bf375ff44bb0a0c1a401f7a87d7"
+ },
+ "transmissions": {
+  "AB": [
+   2.828427125,
+   2.828427125
+  ],
+  "BA": [
+   2.828427125,
+   2.828427125
+  ]
+ },
+ "echoes": {
+  "AB": {
+   "sweeps": 5.656854362,
+   "peak": 6,
+   "amplitude": 14.37784177,
+   "response_error": 9.959831685e-06,
+   "no_carrier": 389.7264618
+  },
+  "AC": {
+   "sweeps": 96.16652225,
+   "peak": 96,
+   "amplitude": 14.37784177,
+   "response_error": 8.089660474e-06,
+   "no_carrier": 678.5138407
+  },
+  "AD": {
+   "sweeps": 186.6761902,
+   "peak": 187,
+   "amplitude": 14.37784177,
+   "response_error": 6.346858373e-06,
+   "no_carrier": 717.1507174
+  },
+  "AF": {
+   "sweeps": 277.1858582,
+   "peak": 277,
+   "amplitude": 14.37784177,
+   "response_error": 4.850047571e-06,
+   "no_carrier": 721.0855452
+  },
+  "AG": {
+   "sweeps": 367.6955262,
+   "peak": 368,
+   "amplitude": 14.37784177,
+   "response_error": 3.717859807e-06,
+   "no_carrier": 721.732393
+  },
+  "DA": {
+   "sweeps": 186.6761902,
+   "peak": 187,
+   "amplitude": 14.37784177,
+   "response_error": 6.346858373e-06,
+   "no_carrier": 717.1507174
+  },
+  "DB": {
+   "sweeps": 181.019336,
+   "peak": 181,
+   "amplitude": 14.37784177,
+   "response_error": 6.449807632e-06,
+   "no_carrier": 716.5322511
+  },
+  "DC": {
+   "sweeps": 90.509668,
+   "peak": 91,
+   "amplitude": 14.37784177,
+   "response_error": 8.204045281e-06,
+   "no_carrier": 671.4650511
+  },
+  "DF": {
+   "sweeps": 90.509668,
+   "peak": 91,
+   "amplitude": 14.37784177,
+   "response_error": 8.204045281e-06,
+   "no_carrier": 671.4650511
+  },
+  "DG": {
+   "sweeps": 181.019336,
+   "peak": 181,
+   "amplitude": 14.37784177,
+   "response_error": 6.449807632e-06,
+   "no_carrier": 716.5322511
+  }
+ },
+ "line": {
+  "positions": {
+   "A": 0.0,
+   "D": 93.3380951,
+   "B": 2.828427181,
+   "C": 48.08326112,
+   "F": 138.5929291,
+   "G": 183.8477631
+  },
+  "two_discrepancies": {
+   "B": [
+    5.5309755e-08,
+    5.656854307
+   ],
+   "C": [
+    1.935968896e-08,
+    96.16652223
+   ],
+   "F": [
+    1.610065681e-08,
+    186.6761902
+   ],
+   "G": [
+    2.65707456e-08,
+    186.6761902
+   ]
+  },
+  "home_offset": 0.0
+ },
+ "maximum_distance_error": 5.636411338e-08,
+ "timing": {
+  "echo_idle": 106.6592529,
+  "remote_idle": 109.6099279,
+  "rows": [
+   {
+    "cuts": [
+     7,
+     6
+    ],
+    "ratio": 0.8823499501,
+    "echo_ratio": 0.8772948493,
+    "echo_marker": 93.57161317,
+    "launch_marker": 93.57161328,
+    "ideal_launch": 94.10944093,
+    "direct_remote": 96.68704645,
+    "ideal_remote": 97.23078533,
+    "shape_shift": -0.5437388762,
+    "remote_bias": 0.516470933,
+    "outside_mass_share": 0.01722110016
+   },
+   {
+    "cuts": [
+     6,
+     5
+    ],
+    "ratio": 0.8666610527,
+    "echo_ratio": 0.8608683268,
+    "echo_marker": 91.81957255,
+    "launch_marker": 91.81957266,
+    "ideal_launch": 92.43588825,
+    "direct_remote": 94.95715417,
+    "ideal_remote": 95.58033062,
+    "shape_shift": -0.6231764461,
+    "remote_bias": 0.5856751385,
+    "outside_mass_share": 0.02050361217
+   },
+   {
+    "cuts": [
+     5,
+     4
+    ],
+    "ratio": 0.8461417146,
+    "echo_ratio": 0.8393753102,
+    "echo_marker": 89.52714346,
+    "launch_marker": 89.52714357,
+    "ideal_launch": 90.24706213,
+    "direct_remote": 92.69380081,
+    "ideal_remote": 93.42185534,
+    "shape_shift": -0.7280545296,
+    "remote_bias": 0.6763230321,
+    "outside_mass_share": 0.02504933204
+   },
+   {
+    "cuts": [
+     4,
+     3
+    ],
+    "ratio": 0.8181703367,
+    "echo_ratio": 0.8100744457,
+    "echo_marker": 86.40193514,
+    "launch_marker": 86.40193525,
+    "ideal_launch": 87.2633135,
+    "direct_remote": 89.60847064,
+    "ideal_remote": 90.47975477,
+    "shape_shift": -0.8712841267,
+    "remote_bias": 0.8001631727,
+    "outside_mass_share": 0.03201859433
+   },
+   {
+    "cuts": [
+     3,
+     2
+    ],
+    "ratio": 0.7777643291,
+    "echo_ratio": 0.7677909776,
+    "echo_marker": 81.89201203,
+    "launch_marker": 81.89201214,
+    "ideal_launch": 82.9531319,
+    "direct_remote": 85.15680079,
+    "ideal_remote": 86.23034468,
+    "shape_shift": -1.073543892,
+    "remote_bias": 0.9796526655,
+    "outside_mass_share": 0.04340140138
+   },
+   {
+    "cuts": [
+     2,
+     1
+    ],
+    "ratio": 0.7142699306,
+    "echo_ratio": 0.7016642597,
+    "echo_marker": 74.8389857,
+    "launch_marker": 74.83898581,
+    "ideal_launch": 76.18003511,
+    "direct_remote": 78.19755635,
+    "ideal_remote": 79.55438457,
+    "shape_shift": -1.356828219,
+    "remote_bias": 1.263308994,
+    "outside_mass_share": 0.06450867229
+   },
+   {
+    "cuts": [
+     1,
+     0
+    ],
+    "ratio": 0.5999896707,
+    "echo_ratio": 0.5852270453,
+    "echo_marker": 62.41987941,
+    "launch_marker": 62.41987952,
+    "ideal_launch": 63.98935506,
+    "direct_remote": 65.95954189,
+    "ideal_remote": 67.54464682,
+    "shape_shift": -1.585104928,
+    "remote_bias": 1.779822289,
+    "outside_mass_share": 0.1139666729
+   },
+   {
+    "cuts": [
+     7,
+     4
+    ],
+    "ratio": 0.6470431616,
+    "echo_ratio": 0.6325779148,
+    "echo_marker": 67.47028777,
+    "launch_marker": 67.47028788,
+    "ideal_launch": 69.00874319,
+    "direct_remote": 70.93281652,
+    "ideal_remote": 72.48847492,
+    "shape_shift": -1.5556584,
+    "remote_bias": 1.566120641,
+    "outside_mass_share": 0.09164818398
+   },
+   {
+    "cuts": [
+     4,
+     0
+    ],
+    "ratio": 0.2727080087,
+    "echo_ratio": 0.3208830549,
+    "echo_marker": 34.22514689,
+    "launch_marker": 34.225147,
+    "ideal_launch": 29.07483475,
+    "direct_remote": 38.58458563,
+    "ideal_remote": 33.21637324,
+    "shape_shift": 5.36821239,
+    "remote_bias": 3.324868071,
+    "outside_mass_share": 0.3790926983
+   },
+   {
+    "cuts": [
+     7,
+     0
+    ],
+    "ratio": 0.1764538521,
+    "echo_ratio": 0.2514872205,
+    "echo_marker": 26.82343905,
+    "launch_marker": 26.82343916,
+    "ideal_launch": 18.80447098,
+    "direct_remote": 31.51786513,
+    "ideal_remote": 23.14931867,
+    "shape_shift": 8.368546463,
+    "remote_bias": 3.808224666,
+    "outside_mass_share": 0.5279498552
+   }
+  ]
+ },
+ "precision": 1e-14,
+ "scope": "Travel of this E burst in sweeps on ordered guides. The clock comparison uses field 0 and the 01234 frame. It has no absolute proper-time or light identification."
+}

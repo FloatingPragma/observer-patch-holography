@@ -1,0 +1,102 @@
+{
+ "scope": "Level 1 registered chart. Two calculated follow-ups on a held Gaussian signal. The gains, selected bearings and Wick probes are supplied. Errors compare two-point matrices, not all ordered products.",
+ "release": "20261203-electric-seams-v1",
+ "seed": 2026120113,
+ "archive_sha256": "7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e",
+ "manifest_sha256": "af8af2c44fbe1e488c101cc5c00c36b556d5525c22e1cf24106615b139a4c7f3",
+ "probability_sha256": "97d32eb753cf7a4390627e046bdbea460f3611789ba0506dd51a7e0e6b5ba81a",
+ "per_probability_allowance": 1e-12,
+ "stops": [
+  0,
+  1,
+  2,
+  4,
+  8,
+  16,
+  32
+ ],
+ "comparisons": [
+  {
+   "team": [
+    1,
+    3
+   ],
+   "lines_per_write": [
+    0.3660065927042452,
+    0.9911327005075533,
+    1.0052936100806338,
+    1.0087489146790516
+   ],
+   "max_chart_discrepancy_selected": 1.6937029556629568e-10,
+   "max_filter_l1": 99.61046513455068,
+   "surface_allowance": 0.00015157309476416313,
+   "bulk_allowance": 0.0006064302394044319,
+   "observed_surface_error": [
+    3.520713908269299e-11,
+    0.1068362028487607,
+    0.21336733149358197,
+    0.42429929376188724,
+    0.8292820998953472,
+    1.5092686339978967,
+    1.9924048717811664
+   ],
+   "observed_bulk_error": [
+    3.52122578686087e-11,
+    0.10683620284874971,
+    0.21336733149356543,
+    0.42429929376189174,
+    0.8292820998953607,
+    1.50926863399792,
+    1.9924048717812026
+   ]
+  },
+  {
+   "team": [
+    10,
+    11
+   ],
+   "lines_per_write": [
+    0.3660065927042429,
+    0.9911327005071757,
+    1.0052936099117533,
+    1.0087489146794355
+   ],
+   "max_chart_discrepancy_selected": 4.898303984646191e-13,
+   "max_filter_l1": 10.664137001529433,
+   "surface_allowance": 1.7710792355121985e-06,
+   "bulk_allowance": 7.084335762241878e-06,
+   "observed_surface_error": [
+    2.2528580243807723e-13,
+    0.10683620284878217,
+    0.21336733149352272,
+    0.4242992937618722,
+    0.8292820998952248,
+    1.5092686339977432,
+    1.9924048718943308
+   ],
+   "observed_bulk_error": [
+    2.356285607322468e-13,
+    0.10683620284878978,
+    0.2133673314935331,
+    0.4242992937618673,
+    0.8292820998952156,
+    1.5092686339977255,
+    1.9924048718943046
+   ]
+  }
+ ],
+ "max_pair_discrepancy_surface": 3.0571887332487546e-10,
+ "max_pair_discrepancy_bulk": 3.0569614276950084e-10,
+ "opposite_pole_contrast_in_self_units": 1.3333333333333608,
+ "predicted_error_both": [
+  0.0,
+  0.10683620284879368,
+  0.21336733149351242,
+  0.42429929376188197,
+  0.8292820998952134,
+  1.5092686339977455,
+  1.9924048718944998
+ ],
+ "least_maximum_relative_line_error_free_clock": 0.05116288959251484,
+ "max_relative_dipole_error_slow_clock": 0.09734531174773156
+}

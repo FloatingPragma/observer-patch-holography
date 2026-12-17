@@ -1,0 +1,340 @@
+{
+ "source": {
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "seed": 2026120202
+ },
+ "guide": [
+  1597177764,
+  1597177784,
+  1597177736,
+  1597177739,
+  1597177737
+ ],
+ "inputs": {
+  "strand_chart.json": "63b2253c1f1c95d4955d876589801bb5530983976b4cd441b6259bb0e9f0bbad",
+  "strand_signs.json": "dab458b82643ebe1b46da6fc8f583fb393aa174d5c6b0da49054958874b583fb",
+  "field_control.json": "088308d2bdfff3979ecbdbcaac2903dce61dae2db20e0d7ff45bbbbe598fef0f",
+  "field_cross.json": "a65c91a97b9b83a492928e6aba2b51b9ec4a5c4dc9320112439f9c13da82e2bd"
+ },
+ "scope": "2a to 2b. Allow any integer face circulation in the prepared sharp experiment. The same charge is readable in the signed port sum after the free field stage. The extra local readings are finite predictions.",
+ "controls": [
+  {
+   "candidate_faces": 58,
+   "active_faces": 50,
+   "identical_by_write": [
+    20,
+    20,
+    20,
+    1
+   ]
+  },
+  {
+   "candidate_faces": 110,
+   "active_faces": 94,
+   "identical_by_write": [
+    20,
+    20,
+    20,
+    20
+   ]
+  }
+ ],
+ "support": [
+  1,
+  2,
+  3
+ ],
+ "checks": {
+  "max_distinct_fixed": [
+   1,
+   3,
+   7,
+   13,
+   20,
+   20
+  ],
+  "smallest_fixed_reject_blank": [
+   "BC"
+  ],
+  "all": [
+   {
+    "claim": "AB",
+    "matched_port_sums": [
+     0,
+     -3,
+     1,
+     1,
+     1
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "AC",
+    "matched_port_sums": [
+     0,
+     1,
+     -3,
+     1,
+     1
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "AD",
+    "matched_port_sums": [
+     0,
+     1,
+     1,
+     -3,
+     1
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "AE",
+    "matched_port_sums": [
+     0,
+     1,
+     1,
+     1,
+     -3
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "BA",
+    "matched_port_sums": [
+     -3,
+     0,
+     1,
+     1,
+     1
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "BC",
+    "matched_port_sums": [
+     1,
+     0,
+     -3,
+     1,
+     1
+    ],
+    "rejects_blank": false,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "BD",
+    "matched_port_sums": [
+     1,
+     0,
+     1,
+     -3,
+     1
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "BE",
+    "matched_port_sums": [
+     1,
+     0,
+     1,
+     1,
+     -3
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "CA",
+    "matched_port_sums": [
+     -3,
+     1,
+     0,
+     1,
+     1
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "CB",
+    "matched_port_sums": [
+     1,
+     -3,
+     0,
+     1,
+     1
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "CD",
+    "matched_port_sums": [
+     1,
+     1,
+     0,
+     -3,
+     1
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "CE",
+    "matched_port_sums": [
+     1,
+     1,
+     0,
+     1,
+     -3
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "DA",
+    "matched_port_sums": [
+     -3,
+     1,
+     1,
+     0,
+     1
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "DB",
+    "matched_port_sums": [
+     1,
+     -3,
+     1,
+     0,
+     1
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "DC",
+    "matched_port_sums": [
+     1,
+     1,
+     -3,
+     0,
+     1
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "DE",
+    "matched_port_sums": [
+     1,
+     1,
+     1,
+     0,
+     -3
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "EA",
+    "matched_port_sums": [
+     -3,
+     1,
+     1,
+     1,
+     0
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "EB",
+    "matched_port_sums": [
+     1,
+     -3,
+     1,
+     1,
+     0
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "EC",
+    "matched_port_sums": [
+     1,
+     1,
+     -3,
+     1,
+     0
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   },
+   {
+    "claim": "ED",
+    "matched_port_sums": [
+     1,
+     1,
+     1,
+     -3,
+     0
+    ],
+    "rejects_blank": true,
+    "single_min_candidates": 4,
+    "two_matches": 1
+   }
+  ]
+ },
+ "CABE_predicted_E_change": {
+  "4": {
+   "difference": -1,
+   "predicted_rate_interval": [
+    0.007392742861000929,
+    0.008194288980277147
+   ]
+  },
+  "5": {
+   "difference": -4,
+   "predicted_rate_interval": [
+    0.007382639873711501,
+    0.008184185992987718
+   ]
+  }
+ }
+}

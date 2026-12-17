@@ -1,0 +1,192 @@
+{
+ "scope": "Single-home first vacancy including all misses. Independent cohorts. Times in continuing local writes. No physical lapse inferred.",
+ "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+ "passages_sha256": "3fc6c34de9302e5dcc09c9b2fa30809f471f580a9ec600532566168b62988b46",
+ "meter_sha256": "3b57543d76e18e79b30a67041e22dc4bd960c0f63e08eeb3920ef3fc506b8038",
+ "arrival": {
+  "selected": {
+   "V": {
+    "first": 3,
+    "frequencies": [
+     0.5000037283347,
+     0.1249990679094,
+     0.0312618224446
+    ],
+    "mean": 12.0,
+    "elapsed_spacing_ratio": 3.0,
+    "relative_variance": 3.075855355
+   },
+   "H": {
+    "first": 3,
+    "frequencies": [
+     0.4999962716653,
+     0.2499999999861,
+     0.1250009320767
+    ],
+    "mean": 6.00004474035,
+    "elapsed_spacing_ratio": 1.00001491345,
+    "relative_variance": 1.999985087
+   },
+   "G": {
+    "first": 5,
+    "frequencies": [
+     0.2499962716792,
+     0.3112359474894,
+     0.108140821508
+    ],
+    "mean": 12.56040098101,
+    "elapsed_spacing_ratio": 2.52013366034,
+    "relative_variance": 1.691305263
+   },
+   "I": {
+    "first": 7,
+    "frequencies": [
+     0.1249972037698,
+     0.2793196168844,
+     0.1027394462307
+    ],
+    "mean": 25.42340796929,
+    "elapsed_spacing_ratio": 6.14113598976,
+    "relative_variance": 1.727866504
+   }
+  },
+  "remaining": {
+   "V": {
+    "first": 3,
+    "frequencies": [
+     0.5000037283347,
+     0.1249990679094,
+     0.0208492519401
+    ],
+    "mean": 12.0,
+    "elapsed_spacing_ratio": 3.0,
+    "relative_variance": 3.076531223
+   },
+   "H": {
+    "first": 3,
+    "frequencies": [
+     0.4999962716653,
+     0.2499999999861,
+     0.1250009320767
+    ],
+    "mean": 6.00004474035,
+    "elapsed_spacing_ratio": 1.00001491345,
+    "relative_variance": 1.999985087
+   },
+   "G": {
+    "first": 5,
+    "frequencies": [
+     0.2499962716792,
+     0.3112359474894,
+     0.0977329387113
+    ],
+    "mean": 13.06052259021,
+    "elapsed_spacing_ratio": 2.6868408634,
+    "relative_variance": 1.74901811
+   },
+   "I": {
+    "first": 7,
+    "frequencies": [
+     0.1249972037698,
+     0.2897321873889,
+     0.114442109166
+    ],
+    "mean": 25.43255491194,
+    "elapsed_spacing_ratio": 6.14418497065,
+    "relative_variance": 1.860413453
+   }
+  },
+  "blank": {
+   "V": {
+    "first": 3,
+    "frequencies": [
+     0.5000037283347,
+     0.1249990679094,
+     0.0277909656098
+    ],
+    "mean": 12.0,
+    "elapsed_spacing_ratio": 3.0,
+    "relative_variance": 3.076080644
+   },
+   "H": {
+    "first": 3,
+    "frequencies": [
+     0.4999962716653,
+     0.2499999999861,
+     0.1250009320767
+    ],
+    "mean": 6.00004474035,
+    "elapsed_spacing_ratio": 1.00001491345,
+    "relative_variance": 1.999985087
+   },
+   "G": {
+    "first": 5,
+    "frequencies": [
+     0.2499962716792,
+     0.3112359474894,
+     0.1046715272424
+    ],
+    "mean": 12.72710818407,
+    "elapsed_spacing_ratio": 2.57570272802,
+    "relative_variance": 1.714744196
+   },
+   "I": {
+    "first": 7,
+    "frequencies": [
+     0.1249972037698,
+     0.2827904737192,
+     0.1066403338758
+    ],
+    "mean": 25.42645695017,
+    "elapsed_spacing_ratio": 6.14215231672,
+    "relative_variance": 1.772078218
+   }
+  }
+ },
+ "mean_per_switch": {
+  "V": 0.0,
+  "H": 0.0,
+  "G": -3.0007296552,
+  "I": -0.0548816559
+ },
+ "fully_resolved_G": 14.000134221,
+ "tail_bound_448": 4.825853029743354e-13,
+ "held": {
+  "both": {
+   "predicted_G": {
+    "A": -0.0060199667,
+    "C": -0.0060188523
+   },
+   "measured_G": -0.00601952725,
+   "I_from_G": -0.000110093764,
+   "measured_I": -0.00011009377
+  },
+  "opposite": {
+   "predicted_G": {
+    "A": -0.0027799695,
+    "C": -0.0027776206
+   },
+   "measured_G": -0.00277786031,
+   "I_from_G": -5.0805501e-05,
+   "measured_I": -5.08055e-05
+  },
+  "GHI_only": {
+   "predicted_G": {
+    "A": -0.0038013514,
+    "C": -0.0037994796
+   },
+   "measured_G": -0.00380144804,
+   "I_from_G": -6.9526344e-05,
+   "measured_I": -6.952635e-05
+  },
+  "BFA_only": {
+   "predicted_G": {
+    "A": -2.3676e-06,
+    "C": -1.2e-08
+   },
+   "measured_G": 0.0,
+   "I_from_G": 0.0,
+   "measured_I": 0.0
+  }
+ }
+}

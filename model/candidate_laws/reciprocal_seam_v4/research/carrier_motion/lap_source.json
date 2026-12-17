@@ -1,0 +1,162 @@
+{
+ "scope": "2a and 2b. Simulated follow-ups. At each receiver subtract pilot off from on, then subtract the parked comparison. Guide exchanges after the delivery have zero projection on the two exterior contacts. A one percent higher price on one circuit after delivery is a changed generator for a sensitivity check only.",
+ "source": {
+  "level": 2,
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "sealed": 320,
+  "pilot_sha256": "43dd3f393de32a208daca76dbe4960062a882137d6412ef9a5736a1b1d51ec98",
+  "held_19_sha256": "b80abd8269db4b760be53f9ecd1fa7fbc5d30337c31b2208bd3eeb722ec5bdcd"
+ },
+ "links": [
+  [
+   0,
+   3
+  ],
+  [
+   153,
+   158
+  ]
+ ],
+ "lap": [
+  159,
+  157,
+  154,
+  155,
+  153,
+  158
+ ],
+ "face": 60,
+ "field_writes_after_delivery": [
+  0,
+  4,
+  12,
+  16
+ ],
+ "scale": 10000000,
+ "four_mean_error_units": 2,
+ "pilot_off_on": {
+  "parked": [
+   [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    [
+     -341299,
+     3790,
+     -585139,
+     795583
+    ],
+    [
+     -3579548,
+     1314109,
+     165283,
+     -82894
+    ]
+   ]
+  ],
+  "delivered": [
+   [
+    [
+     8007354,
+     5854057,
+     8001603,
+     4347574
+    ],
+    [
+     -23495427,
+     -9426773,
+     -16366090,
+     -13528120
+    ]
+   ],
+   [
+    [
+     7666055,
+     5857847,
+     7416463,
+     5143157
+    ],
+    [
+     -27074975,
+     -8112665,
+     -16200806,
+     -13611014
+    ]
+   ]
+  ],
+  "control": [
+   [
+    [
+     8007354,
+     5854063,
+     8001504,
+     4353436
+    ],
+    [
+     -23495427,
+     -9509177,
+     -16280932,
+     -13685128
+    ]
+   ],
+   [
+    [
+     7666055,
+     5857842,
+     7418873,
+     5144686
+    ],
+    [
+     -27074975,
+     -8099193,
+     -15940723,
+     -13927663
+    ]
+   ]
+  ]
+ },
+ "difference_units": [
+  [
+   0,
+   0,
+   -1,
+   0
+  ],
+  [
+   0,
+   -1,
+   1,
+   0
+  ]
+ ],
+ "exact_difference": 0,
+ "changed_generator_difference_units": [
+  [
+   0,
+   -11,
+   2508,
+   -4333
+  ],
+  [
+   0,
+   95875,
+   174926,
+   -159641
+  ]
+ ]
+}

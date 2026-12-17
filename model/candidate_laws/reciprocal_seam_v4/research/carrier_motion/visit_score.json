@@ -1,0 +1,21 @@
+{
+ "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+ "sources": {
+  "journal_motion.json": "41d0d9a2ec13eb5d4fbcbdc585bc20116a6e7c4402e76453afc47e6d62c2a3b8",
+  "journal_visits.json": "e9a3f11321d0e907143ba9d75539af1f187335d54e024dfca1848317911bcb9b",
+  "compass_forecast.json": "3718855b1fc44cd44170b64ae2b80993156705a73f7c3c10fd7077480092c449"
+ },
+ "count": 216,
+ "max_error": 1.7045318864705727e-07,
+ "min_current": 0.0050785769227897765,
+ "min_step_singular": 0.0026525473412472053,
+ "max_position_difference": 1.0290813254076804e-07,
+ "max_velocity_difference": 3.015038462864591e-10,
+ "launch_A_speeds": [
+  0.0016419535236350006,
+  0.0007898621418566468,
+  0.0007764217800463857
+ ],
+ "launch_A_concurrent_shift": 0.062151610161066316,
+ "failure": 3.987835648091357e-23
+}

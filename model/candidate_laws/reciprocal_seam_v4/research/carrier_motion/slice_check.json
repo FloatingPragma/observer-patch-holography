@@ -1,0 +1,54 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "run": "level202-r3000",
+ "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+ "pilot_sha256": "0fa174a50342fe770ff142e527e0a25be7ee0b0fbdbbe6f18848d89b33a5007a",
+ "contrasts_sha256": "a16b9c642d44f87db96ac0a8528e7c56e51f8d0fd2aa3d383407115bfc8a5296",
+ "receiver": "CD",
+ "other_group": "ABEFGHI",
+ "GH_odd": "1/3",
+ "cut": 12,
+ "principal_intervals": [
+  [
+   "0.00086",
+   "0.00087"
+  ],
+  [
+   "0.085",
+   "0.086"
+  ],
+  [
+   "0.399",
+   "0.400"
+  ]
+ ],
+ "determinant_signs": [
+  [
+   1,
+   -1
+  ],
+  [
+   -1,
+   1
+  ],
+  [
+   1,
+   -1
+  ]
+ ],
+ "first_d_log_N_interval": [
+  "0.5956",
+  "0.5958"
+ ],
+ "scope": "Slice obstruction for exact intrinsic angular lengths with one constant length factor.",
+ "alternative_with_flat_calibration": {
+  "log_length_slope": [
+   "0.07825",
+   "0.07826"
+  ],
+  "scalar_slope": [
+   "18.1615",
+   "18.1616"
+  ]
+ }
+}

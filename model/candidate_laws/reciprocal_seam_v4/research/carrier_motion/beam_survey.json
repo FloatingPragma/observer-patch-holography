@@ -1,0 +1,231 @@
+{
+ "scope": "Isolated GHI, two continuing writes per cycle. Principal frequencies in cycle units for Gaussian tests. No measured proper area or lapse.",
+ "rates_sha256": "8b234bdd0badf41f307485f8e6f9ce206624361f9b40a7b4f81d97863287fe6d",
+ "meter_sha256": "3b57543d76e18e79b30a67041e22dc4bd960c0f63e08eeb3920ef3fc506b8038",
+ "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+ "arms": {
+  "selected": {
+   "G_after_one": 0.28125,
+   "reciprocity_GH": 0.28125,
+   "cosine_defect_trace": 0.634277344,
+   "polynomial_ascending": [
+    0.0546875,
+    -0.4375,
+    -0.125,
+    1.0
+   ],
+   "cosines": [
+    1.0,
+    0.661437828,
+    0.125,
+    -0.661437828
+   ],
+   "ranks": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "visible_weights": [
+    1.214285714,
+    0.625,
+    0.535714286,
+    0.625
+   ],
+   "smallest_nonzero_eigenvalue": 0.076272204,
+   "held_error_below_1e-10": true,
+   "raw_three": [
+    1.901464058,
+    12.372627857
+   ],
+   "completed": [
+    4.94667403,
+    30.035771235
+   ],
+   "cosine_one_weight": [
+    [
+     0.476190476,
+     0.261904762,
+     0.261904762
+    ],
+    [
+     0.261904762,
+     0.369047619,
+     0.369047619
+    ],
+    [
+     0.261904762,
+     0.369047619,
+     0.369047619
+    ]
+   ],
+   "G_pi": 0.316666667
+  },
+  "remaining": {
+   "G_after_one": 0.1875,
+   "reciprocity_GH": 0.1875,
+   "cosine_defect_trace": 0.591796875,
+   "polynomial_ascending": [
+    0.0546875,
+    -0.4375,
+    -0.125,
+    1.0
+   ],
+   "cosines": [
+    1.0,
+    0.661437828,
+    0.125,
+    -0.661437828
+   ],
+   "ranks": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "visible_weights": [
+    1.142857143,
+    0.75,
+    0.357142857,
+    0.75
+   ],
+   "smallest_nonzero_eigenvalue": 0.091526645,
+   "held_error_below_1e-10": true,
+   "raw_three": [
+    1.888477628,
+    12.153469743
+   ],
+   "completed": [
+    4.94667403,
+    30.035771235
+   ],
+   "cosine_one_weight": [
+    [
+     0.428571429,
+     0.285714286,
+     0.285714286
+    ],
+    [
+     0.285714286,
+     0.357142857,
+     0.357142857
+    ],
+    [
+     0.285714286,
+     0.357142857,
+     0.357142857
+    ]
+   ],
+   "G_pi": 0.366666667
+  },
+  "blank": {
+   "G_after_one": 0.25,
+   "reciprocity_GH": 0.25,
+   "cosine_defect_trace": 0.625,
+   "polynomial_ascending": [
+    0.0546875,
+    -0.4375,
+    -0.125,
+    1.0
+   ],
+   "cosines": [
+    1.0,
+    0.661437828,
+    0.125,
+    -0.661437828
+   ],
+   "ranks": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "visible_weights": [
+    1.19047619,
+    0.666666667,
+    0.476190476,
+    0.666666667
+   ],
+   "smallest_nonzero_eigenvalue": 0.081357018,
+   "held_error_below_1e-10": true,
+   "raw_three": [
+    1.897135248,
+    12.299575152
+   ],
+   "completed": [
+    4.94667403,
+    30.035771235
+   ],
+   "cosine_one_weight": [
+    [
+     0.46031746,
+     0.26984127,
+     0.26984127
+    ],
+    [
+     0.26984127,
+     0.365079365,
+     0.365079365
+    ],
+    [
+     0.26984127,
+     0.365079365,
+     0.365079365
+    ]
+   ],
+   "G_pi": 0.333333333
+  }
+ },
+ "filtered_difference": {
+  "raw_three": {
+   "I_differences": [
+    0.01298643,
+    0.219158114
+   ],
+   "volume_estimate_difference": -0.193185254,
+   "Dirichlet_estimate_difference": -0.930559332
+  },
+  "completed": {
+   "I_differences": [
+    0.0,
+    0.0
+   ],
+   "volume_estimate_difference": 0.0,
+   "Dirichlet_estimate_difference": 0.0
+  }
+ },
+ "s": [
+  0.0625,
+  0.25
+ ],
+ "held": {
+  "both": {
+   "measured_G_pi_difference": -0.000601806,
+   "from_H_vacancy": {
+    "A": -0.00060185,
+    "C": -0.000601739
+   }
+  },
+  "opposite": {
+   "measured_G_pi_difference": -0.000277718,
+   "from_H_vacancy": {
+    "A": -0.000277929,
+    "C": -0.000277695
+   }
+  },
+  "GHI_only": {
+   "measured_G_pi_difference": -0.000380052,
+   "from_H_vacancy": {
+    "A": -0.000380043,
+    "C": -0.000379856
+   }
+  },
+  "BFA_only": {
+   "measured_G_pi_difference": 0.0,
+   "from_H_vacancy": {
+    "A": -2.37e-07,
+    "C": -1e-09
+   }
+  }
+ }
+}

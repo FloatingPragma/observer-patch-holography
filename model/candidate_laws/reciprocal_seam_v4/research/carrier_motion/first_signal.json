@@ -1,0 +1,98 @@
+{
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "registration_sha256": "121fd5fa1319699d1c54e5eb01de7e23279e71c60c644421071e7b7a1accf649",
+  "preparation_sha256": "86f71d4ca64ab7422b188a2dcc61bcd956129451e32f05db2b3eccaf05f4df5f",
+  "observers_A_to_E": [
+    1597151118,
+    1597151113,
+    1597151115,
+    1597151112,
+    1597150788
+  ],
+  "source_sites": [
+    "B",
+    "D"
+  ],
+  "priority": [
+    6,
+    3,
+    4,
+    42
+  ],
+  "clock_A": [
+    2,
+    5,
+    8,
+    11,
+    14,
+    17,
+    null
+  ],
+  "clock_E": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    null
+  ],
+  "grid": 100000000000000,
+  "panels": [
+    [
+      "F5",
+      "E5",
+      "F3",
+      "D3",
+      "F3i",
+      "0.3",
+      "0.7",
+      "1.3",
+      "1.7",
+      "2.3",
+      "2.7",
+      "3.3",
+      "3.7",
+      "4.3",
+      "4.7",
+      "5.3",
+      "5.7",
+      "6.3",
+      "6.7",
+      "7.3",
+      "7.7",
+      "8.3",
+      "8.7"
+    ]
+  ],
+  "indices": [
+    "direct or filtered",
+    "left",
+    "right",
+    "first A",
+    "first E"
+  ],
+  "calibration": [
+    "blank",
+    "left",
+    "right",
+    "same",
+    "orthogonal"
+  ],
+  "calibration_grid": 16777216,
+  "routing_counts": [
+    [
+      1108,
+      1110,
+      1110,
+      1112
+    ],
+    [
+      1236,
+      1238,
+      1238,
+      1240
+    ]
+  ],
+  "records_sha256": "f63a49adf6cbb41b813e058ac4b1166ec1d741905739e6cb0c0d622640aec4cf"
+}

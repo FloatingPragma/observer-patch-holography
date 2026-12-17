@@ -1,0 +1,218 @@
+{
+  "source": {
+    "run": "level202-r3000",
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "seed": 2026120202,
+    "guide": [
+      1597177767,
+      1597177764,
+      1597177784,
+      1597177736,
+      1597177739,
+      1597177737,
+      1597177742,
+      1597177432,
+      1597177787,
+      1597177738,
+      1597177414
+    ]
+  },
+  "independent_guide": {
+    "law": "reciprocal_seam_v4",
+    "preparation": "two supplied open A then B colour paths, fixed compensating exterior",
+    "holders_per_path": 3088,
+    "first_tap": 1542,
+    "writes_per_sweep": 2
+  },
+  "inputs": {
+    "rail_clock.json": "4efa5bf5efd2dbfc9b4a5958170171f23ff9d3a4ae3324678fa7cf761a52c4d5",
+    "rail_lag.json": "1591c02797c6998076c90131acf07c1e132fa61b6657689781d719ae4e5eb1d3",
+    "guide_current.json": "245d9704eed47d1edcbe5ac6b6f4250362ebcd3b2c8aa07902267bb49736261c"
+  },
+  "scope": "2a and conditional 2b. G modular dates and the guide terminal signs use different preparations. Two controls selected for equal projective ratio. No observed coincidence or proper duration.",
+  "G_sampling_failure_upper": 0.0004741119347275502,
+  "G_intervals": {
+    "geometric_ratio": [
+      0.17739446,
+      0.17830506
+    ],
+    "expanding_first_fraction": [
+      0.82637,
+      0.82723
+    ],
+    "neighbour_fractions": [
+      "3/17",
+      "5/28"
+    ],
+    "minimum_exact_drops_in_integer_sweeps": [
+      2025,
+      360,
+      64
+    ],
+    "nearby_with_quarter_sweep_tolerance": [
+      506,
+      90,
+      16
+    ]
+  },
+  "uniform_smoothed_error_including_sign_tolerance": 0.00203701119522449,
+  "inference_allowance": 0.0021,
+  "largest_ratio_discrepancy": 0.00128549188109095,
+  "controls": [
+    {
+      "gaps": [
+        550,
+        165,
+        33
+      ],
+      "gain": [
+        "189/325",
+        "189/325",
+        "189/325",
+        "189/325"
+      ],
+      "smoothed_magnitudes": [
+        3.558645126346215e-07,
+        2.1057011635229605e-07,
+        1.9240017639460952e-07,
+        3.9543323779866295e-06,
+        2.7459972041533672e-06,
+        9.90481233720112e-05
+      ],
+      "profile_split": {
+        "split": [
+          550,
+          748
+        ],
+        "D": 7.807590962232995,
+        "D_interval": [
+          7.7748677878347525,
+          7.840451863143184
+        ],
+        "r_interval": [
+          0.17655693831985816,
+          0.17869351518873378
+        ],
+        "kappa_times_step": [
+          1.722083192252095,
+          1.734111811279889
+        ],
+        "c_interval": [
+          0.715934562306823,
+          0.7403455537038345
+        ],
+        "normalized_initial_expansion": [
+          0.14919706022294224,
+          0.16554561545469548
+        ],
+        "future_tip_over_span": [
+          1.0094962367788987,
+          1.0099872834081034
+        ],
+        "past_endpoint_over_span": [
+          -1.4107256719188106,
+          -1.3635473975099377
+        ],
+        "held_sweeps_interval": [
+          164.89804840429952,
+          165.16278508302162
+        ],
+        "predicted_12": 165
+      },
+      "zero_lag_standards": [
+        0.3381869822485207,
+        0.3381869822485207
+      ],
+      "independent_prompt_split": {
+        "first_fraction": [
+          0.734685127398203,
+          0.7359113463734006
+        ],
+        "c_interval": [
+          0.710446205036692,
+          0.7458498693422965
+        ]
+      },
+      "chord_residual_over_outer_terms": 0.0010549243714388368,
+      "held_12": 165
+    },
+    {
+      "gaps": [
+        462,
+        231,
+        55
+      ],
+      "gain": [
+        "35721/105625",
+        "441/625",
+        "3969/4225",
+        "1"
+      ],
+      "smoothed_magnitudes": [
+        3.5586555347885746e-07,
+        2.1057017289299401e-07,
+        1.9240017639460952e-07,
+        3.954180350899938e-06,
+        2.745920050226907e-06,
+        9.892096127941679e-05
+      ],
+      "profile_split": {
+        "split": [
+          462,
+          748
+        ],
+        "D": 7.8026974774166336,
+        "D_interval": [
+          7.769994812584531,
+          7.835537782439231
+        ],
+        "r_interval": [
+          0.17671519681250553,
+          0.1788543978799638
+        ],
+        "kappa_times_step": [
+          1.721183269723077,
+          1.7332158532999868
+        ],
+        "c_interval": [
+          1.967941584319729,
+          2.011256211162568
+        ],
+        "normalized_initial_expansion": [
+          -0.3358253711141251,
+          -0.3261322818794119
+        ],
+        "future_tip_over_span": [
+          1.0164694900434905,
+          1.0173276091591394
+        ],
+        "past_endpoint_over_span": [
+          -0.5169501075514499,
+          -0.5053903522303015
+        ],
+        "held_sweeps_interval": [
+          230.8032809044389,
+          231.2311855020912
+        ],
+        "predicted_12": 231
+      },
+      "zero_lag_standards": [
+        0.11437043496236124,
+        0.9999999999999998
+      ],
+      "independent_prompt_split": {
+        "first_fraction": [
+          0.6169047589020953,
+          0.6183925800352092
+        ],
+        "c_interval": [
+          1.9584300050560501,
+          2.020897236351302
+        ]
+      },
+      "chord_residual_over_outer_terms": 0.0003913910111412733,
+      "held_12": 231
+    }
+  ]
+}

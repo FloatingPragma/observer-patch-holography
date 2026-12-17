@@ -1,0 +1,41 @@
+{
+  "scope": "2b. Supplied spherical conformal instruments only. No Level 202 field, angular symmetry, proper clock or radial profile is inferred by this control.",
+  "units": "c=1, central interval 1/4, local frequency 3/2, step inferred as one. Endpoint sums for radial distance and volume.",
+  "layers": 6,
+  "used_per_channel": 12,
+  "later_per_channel": 12,
+  "quadrupole_pilot_forecasts": 24,
+  "controls": [
+    {
+      "clock_at_third_shell": 0.8113178844886162,
+      "distance": 4.478883662815353,
+      "outer_area": 191.63497526074553,
+      "volume": 403.01845720783194,
+      "length_from_two_optical_shells": 4.48142011772455,
+      "all_patch_checks": true,
+      "max_residual_over_0.1": false
+    },
+    {
+      "clock_at_third_shell": 0.9735814613863394,
+      "distance": 4.641147239713076,
+      "outer_area": 191.63497526074553,
+      "volume": 453.9619859137498,
+      "length_from_two_optical_shells": 4.48142011772455,
+      "all_patch_checks": false,
+      "max_residual_over_0.1": true
+    }
+  ],
+  "massless_equal_at_every_angle_in_model": true,
+  "first_standard_difference_zero_based": 7,
+  "position": {
+    "shell_from_centre": 3,
+    "bearing": [
+      0.2857142857142857,
+      -0.42857142857142855,
+      0.8571428571428571
+    ],
+    "amplitude": -1.6666666666666667,
+    "quadrupole_entries_checked": 144
+  },
+  "absolute_comparison_tolerance": "1.0e-68"
+}

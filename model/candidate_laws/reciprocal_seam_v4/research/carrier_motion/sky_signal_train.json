@@ -1,0 +1,444 @@
+{
+ "run": "level202-r13952",
+ "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+ "input_sha256": "af93f01aae7bfa681abbfed8b1dc2679f0ab468642130205a7be15f4084c1310",
+ "scope": "Independent prepared strict writes on fully enrolled continuations. Angular basis and delay matching supplied.",
+ "limiting_aligned_means": {
+  "near": 0.009658551912207812,
+  "spare": -0.0071063653599767514,
+  "parallel": 0.019317103824415625,
+  "equal_area_z": 0.002414637978051953
+ },
+ "panels": [
+  {
+   "N": 2,
+   "R": 4,
+   "source_span_mesh": 4,
+   "near_spare_steps": 8,
+   "one_patch": {
+    "aligned": {
+     "near": {
+      "mean": 0.004692034471025329,
+      "write_sd": 0.002668155150804045
+     },
+     "spare": {
+      "mean": -0.002685803563947585,
+      "write_sd": 0.0023076192027575095
+     },
+     "parallel": {
+      "mean": 0.011506918508477147,
+      "write_sd": 0.0061928564536701865
+     }
+    },
+    "reversed": {
+     "near": {
+      "mean": -0.004692034471025329,
+      "write_sd": 0.002668155150804045
+     },
+     "spare": {
+      "mean": 0.002685803563947585,
+      "write_sd": 0.0023076192027575095
+     },
+     "parallel": {
+      "mean": -0.011506918508477147,
+      "write_sd": 0.0061928564536701865
+     }
+    },
+    "alternating": {
+     "near": {
+      "mean": 0.0011040563339233594,
+      "write_sd": 0.002668155150804045
+     },
+     "spare": {
+      "mean": -0.0016424458945852615,
+      "write_sd": 0.0023076192027575095
+     },
+     "parallel": {
+      "mean": 0.0019831183311402913,
+      "write_sd": 0.0061928564536701865
+     }
+    },
+    "blank": {
+     "near": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     },
+     "spare": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     },
+     "parallel": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     }
+    }
+   },
+   "equal_area_copies": {
+    "aligned": {
+     "z_field": 0.0021532856896619257,
+     "write_sd": 0.0007654258911883227,
+     "mean_total_squared_parallel": 0.0003674201815116779
+    },
+    "reversed": {
+     "z_field": -0.0021532856896619257,
+     "write_sd": 0.0007654258911883227,
+     "mean_total_squared_parallel": 0.0003674201815116779
+    },
+    "alternating": {
+     "z_field": 0.00022444397498856848,
+     "write_sd": 0.0007654258911883227,
+     "mean_total_squared_parallel": 0.00012600891232984613
+    },
+    "blank": {
+     "z_field": 0.0,
+     "write_sd": 0.0,
+     "mean_total_squared_parallel": 0.0
+    }
+   }
+  },
+  {
+   "N": 4,
+   "R": 16,
+   "source_span_mesh": 8,
+   "near_spare_steps": 32,
+   "one_patch": {
+    "aligned": {
+     "near": {
+      "mean": 0.008698364688674666,
+      "write_sd": 0.0030847367628776255
+     },
+     "spare": {
+      "mean": -0.004952552707646536,
+      "write_sd": 0.0018376234143360859
+     },
+     "parallel": {
+      "mean": 0.017665408560066792,
+      "write_sd": 0.006261224221450704
+     }
+    },
+    "reversed": {
+     "near": {
+      "mean": -0.008698364688674666,
+      "write_sd": 0.0030847367628776255
+     },
+     "spare": {
+      "mean": 0.004952552707646536,
+      "write_sd": 0.0018376234143360859
+     },
+     "parallel": {
+      "mean": -0.017665408560066792,
+      "write_sd": 0.006261224221450704
+     }
+    },
+    "alternating": {
+     "near": {
+      "mean": 0.00014515898493289593,
+      "write_sd": 0.0030847367628776255
+     },
+     "spare": {
+      "mean": -0.0003416859740555003,
+      "write_sd": 0.0018376234143360859
+     },
+     "parallel": {
+      "mean": 0.0002651689217361853,
+      "write_sd": 0.006261224221450704
+     }
+    },
+    "blank": {
+     "near": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     },
+     "spare": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     },
+     "parallel": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     }
+    }
+   },
+   "equal_area_copies": {
+    "aligned": {
+     "z_field": 0.002473475293170683,
+     "write_sd": 0.0004449417620492907,
+     "mean_total_squared_parallel": 0.0005456630524080085
+    },
+    "reversed": {
+     "z_field": -0.002473475293170683,
+     "write_sd": 0.0004449417620492907,
+     "mean_total_squared_parallel": 0.0005456630524080085
+    },
+    "alternating": {
+     "z_field": 1.4583301633841303e-05,
+     "write_sd": 0.0004449417620492907,
+     "mean_total_squared_parallel": 0.0001819045443684316
+    },
+    "blank": {
+     "z_field": 0.0,
+     "write_sd": 0.0,
+     "mean_total_squared_parallel": 0.0
+    }
+   }
+  },
+  {
+   "N": 8,
+   "R": 64,
+   "source_span_mesh": 16,
+   "near_spare_steps": 128,
+   "one_patch": {
+    "aligned": {
+     "near": {
+      "mean": 0.009463418485204815,
+      "write_sd": 0.0023661775055183153
+     },
+     "spare": {
+      "mean": -0.006104998486854835,
+      "write_sd": 0.0015352457932167197
+     },
+     "parallel": {
+      "mean": 0.018958300215599695,
+      "write_sd": 0.004740157271376145
+     }
+    },
+    "reversed": {
+     "near": {
+      "mean": -0.009463418485204815,
+      "write_sd": 0.0023661775055183153
+     },
+     "spare": {
+      "mean": 0.006104998486854835,
+      "write_sd": 0.0015352457932167197
+     },
+     "parallel": {
+      "mean": -0.018958300215599695,
+      "write_sd": 0.004740157271376145
+     }
+    },
+    "alternating": {
+     "near": {
+      "mean": 1.6548043626624792e-05,
+      "write_sd": 0.0023661775055183153
+     },
+     "spare": {
+      "mean": -7.185100474266628e-05,
+      "write_sd": 0.0015352457932167197
+     },
+     "parallel": {
+      "mean": 3.1371047924597106e-05,
+      "write_sd": 0.004740157271376145
+     }
+    },
+    "blank": {
+     "near": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     },
+     "spare": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     },
+     "parallel": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     }
+    }
+   },
+   "equal_area_copies": {
+    "aligned": {
+     "z_field": 0.002445236721079952,
+     "write_sd": 0.00022256495466166216,
+     "mean_total_squared_parallel": 0.000558838099065732
+    },
+    "reversed": {
+     "z_field": -0.002445236721079952,
+     "write_sd": 0.00022256495466166216,
+     "mean_total_squared_parallel": 0.000558838099065732
+    },
+    "alternating": {
+     "z_field": 8.958187367196046e-07,
+     "write_sd": 0.00022256495466166216,
+     "mean_total_squared_parallel": 0.00018627943302547046
+    },
+    "blank": {
+     "z_field": 0.0,
+     "write_sd": 0.0,
+     "mean_total_squared_parallel": 0.0
+    }
+   }
+  },
+  {
+   "N": 16,
+   "R": 256,
+   "source_span_mesh": 32,
+   "near_spare_steps": 512,
+   "one_patch": {
+    "aligned": {
+     "near": {
+      "mean": 0.009615387411876421,
+      "write_sd": 0.0016997887145814938
+     },
+     "spare": {
+      "mean": -0.006631804770609338,
+      "write_sd": 0.0011735115550006831
+     },
+     "parallel": {
+      "mean": 0.019234522577239045,
+      "write_sd": 0.003400238630087737
+     }
+    },
+    "reversed": {
+     "near": {
+      "mean": -0.009615387411876421,
+      "write_sd": 0.0016997887145814938
+     },
+     "spare": {
+      "mean": 0.006631804770609338,
+      "write_sd": 0.0011735115550006831
+     },
+     "parallel": {
+      "mean": -0.019234522577239045,
+      "write_sd": 0.003400238630087737
+     }
+    },
+    "alternating": {
+     "near": {
+      "mean": 1.9275327422510133e-06,
+      "write_sd": 0.0016997887145814938
+     },
+     "spare": {
+      "mean": -1.5991446215177143e-05,
+      "write_sd": 0.0011735115550006831
+     },
+     "parallel": {
+      "mean": 3.745161011049422e-06,
+      "write_sd": 0.003400238630087737
+     }
+    },
+    "blank": {
+     "near": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     },
+     "spare": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     },
+     "parallel": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     }
+    }
+   },
+   "equal_area_copies": {
+    "aligned": {
+     "z_field": 0.002426119169258835,
+     "write_sd": 0.00011104108597424374,
+     "mean_total_squared_parallel": 0.0005596702377411787
+    },
+    "reversed": {
+     "z_field": -0.002426119169258835,
+     "write_sd": 0.00011104108597424374,
+     "mean_total_squared_parallel": 0.0005596702377411787
+    },
+    "alternating": {
+     "z_field": 5.553080258203354e-08,
+     "write_sd": 0.00011104108597424374,
+     "mean_total_squared_parallel": 0.0001865567461743556
+    },
+    "blank": {
+     "z_field": 0.0,
+     "write_sd": 0.0,
+     "mean_total_squared_parallel": 0.0
+    }
+   }
+  },
+  {
+   "N": 32,
+   "R": 1024,
+   "source_span_mesh": 64,
+   "near_spare_steps": 2048,
+   "one_patch": {
+    "aligned": {
+     "near": {
+      "mean": 0.009648447841959007,
+      "write_sd": 0.0012060564818678063
+     },
+     "spare": {
+      "mean": -0.006876435886786221,
+      "write_sd": 0.000859727842903732
+     },
+     "parallel": {
+      "mean": 0.01929735132801567,
+      "write_sd": 0.0024121698912197695
+     }
+    },
+    "reversed": {
+     "near": {
+      "mean": -0.009648447841959007,
+      "write_sd": 0.0012060564818678063
+     },
+     "spare": {
+      "mean": 0.006876435886786221,
+      "write_sd": 0.000859727842903732
+     },
+     "parallel": {
+      "mean": -0.01929735132801567,
+      "write_sd": 0.0024121698912197695
+     }
+    },
+    "alternating": {
+     "near": {
+      "mean": 2.3123326983124498e-07,
+      "write_sd": 0.0012060564818678063
+     },
+     "spare": {
+      "mean": -3.737658193293022e-06,
+      "write_sd": 0.000859727842903732
+     },
+     "parallel": {
+      "mean": 4.5556761924317457e-07,
+      "write_sd": 0.0024121698912197695
+     }
+    },
+    "blank": {
+     "near": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     },
+     "spare": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     },
+     "parallel": {
+      "mean": 0.0,
+      "write_sd": 0.0
+     }
+    }
+   },
+   "equal_area_copies": {
+    "aligned": {
+     "z_field": 0.0024187495441135875,
+     "write_sd": 5.548252237611918e-05,
+     "mean_total_squared_parallel": 0.0005597222805793465
+    },
+    "reversed": {
+     "z_field": -0.0024187495441135875,
+     "write_sd": 5.548252237611918e-05,
+     "mean_total_squared_parallel": 0.0005597222805793465
+    },
+    "alternating": {
+     "z_field": 3.4600542012281444e-09,
+     "write_sd": 5.548252237611918e-05,
+     "mean_total_squared_parallel": 0.00018657409352746695
+    },
+    "blank": {
+     "z_field": 0.0,
+     "write_sd": 0.0,
+     "mean_total_squared_parallel": 0.0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "source": {
+  "release": "20261203-electric-seams-v1",
+  "campaign": "20261213-v4-r13952-01",
+  "seed": 2026120202,
+  "entry": "1235",
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "priority_sha256": "7443c922d9d8fcf5551ec9677c648d51e2c3f8f054916eb5f8b45f6513e63a28",
+  "guide_sha256": "1d7acf7e1dd4a2baf27f8ba54a28a153ebafd09b084a7c47bc73aac41ae730c9",
+  "holders": [
+   1370901816,
+   1370901768,
+   1370899716,
+   1370899719,
+   1370899718,
+   1370899724,
+   1370899760
+  ],
+  "balance": {
+   "path": [
+    1370899760,
+    1370899763,
+    1370899762,
+    1370899774
+   ],
+   "visitor": 1370899760,
+   "flux": {
+    "1": [
+     1,
+     2,
+     3
+    ],
+    "5": [
+     -3,
+     -2,
+     -1
+    ]
+   },
+   "price_numerator": 14
+  },
+  "layers": [
+   [
+    [
+     4,
+     5
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   [
+    [
+     5,
+     6
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "active_flux_at_launch": 0
+ },
+ "scope": "Predictions from disjoint delays and receivers on the calibrated symmetric sector. The integer lift and t=10 specify the chosen modular clock. No duration in SI is implied.",
+ "input_sha256": "9cd30a0791e553b5ce8dbe988d3446106e67eea94958385f389667e3229d8a56",
+ "panels": [
+  {
+   "training_interval": [
+    24,
+    1047
+   ],
+   "reporters": [
+    1370899719,
+    1370899724,
+    1370899760,
+    1370901768
+   ],
+   "least_sample_singular": 2.20630577011014,
+   "root_error": 5.220499069553499e-09,
+   "minimum_coefficient": 0.0013285609113500637,
+   "unitarity_error_before_projection": 1.1459172204207568e-12,
+   "pilot_alternatives": [
+    0.5624091473602869,
+    0.06259830932300184
+   ],
+   "hit_lottery": [
+    0.26395385025367124,
+    0.10787140822502063,
+    0.005477376398022217,
+    0.008743835871847584,
+    0.1935753549229458,
+    0.40666227870036853,
+    0.013715895628123915
+   ],
+   "duration": 10,
+   "phase": [
+    0.0,
+    0.5597890326407656,
+    -0.6162400221787978,
+    -2.674090931692085,
+    -1.239673507988902,
+    0.2939222911499412,
+    -1.848420626375032
+   ],
+   "weight_floor": 0.04934394609705091,
+   "law_mass": 1.000000000000048,
+   "predictions": {
+    "equal": 0.18909152988167743,
+    "any_positive_durations": 0.16072178375271667
+   },
+   "held_lottery_max_error": 7.941758362051132e-12
+  },
+  {
+   "training_interval": [
+    1048,
+    2071
+   ],
+   "reporters": [
+    1370899716,
+    1370899718,
+    1370901816
+   ],
+   "least_sample_singular": 2.123550024197657,
+   "root_error": 5.220698218310948e-09,
+   "minimum_coefficient": 0.0013285609113527202,
+   "unitarity_error_before_projection": 1.2421294785696761e-12,
+   "pilot_alternatives": [
+    0.2116267065593137,
+    0.1272231613814039
+   ],
+   "hit_lottery": [
+    0.263953850252442,
+    0.10787140822558179,
+    0.005477376398072748,
+    0.008743835871186973,
+    0.19357535492283146,
+    0.40666227870107735,
+    0.01371589562880767
+   ],
+   "duration": 10,
+   "phase": [
+    0.0,
+    0.5597890326407655,
+    -0.6162400221787976,
+    -2.674090931692085,
+    -1.2396735079889027,
+    0.293922291149941,
+    -1.8484206263750322
+   ],
+   "weight_floor": 0.04934394609705091,
+   "law_mass": 1.00000000000004,
+   "predictions": {
+    "equal": 0.18909152988166103,
+    "any_positive_durations": 0.16072178375269786
+   },
+   "held_lottery_max_error": 9.170997294916106e-12
+  }
+ ],
+ "largest_word_discrepancy": 6.4427629897778615e-15
+}

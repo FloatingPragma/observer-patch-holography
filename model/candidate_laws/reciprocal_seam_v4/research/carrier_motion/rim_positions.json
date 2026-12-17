@@ -1,0 +1,108 @@
+{
+ "scope": "2b. Compare the two anonymous contact sums before opening the separate survey of local colour turns. Same trit calibration and booked unit. Optical time and proper lengths require further calibration.",
+ "source": {
+  "level": 2,
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a"
+ },
+ "readings_sha256": "7ff168350e4b902344e6e855bf7c30973dbad0b02fa5bcbd702012ecc2be24b9",
+ "panels": [
+  {
+   "home": 152,
+   "position_radius": 0.00012843895147835257,
+   "minimum_range": 0.024636689796016065,
+   "range_lower": 0.02437981189305936,
+   "guide": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     -1.0,
+     5.03115293121063e-09,
+     1.548429653013441e-08
+    ],
+    [
+     -1.7236068,
+     -0.3618033949688896,
+     0.2628655723611329
+    ],
+    [
+     -1.7236068,
+     -1.1708203918594557,
+     0.5257311292379693
+    ],
+    [
+     -0.7236068,
+     -1.170820396890609,
+     0.5257311137536727
+    ]
+   ],
+   "independent_material_max_difference": 2.3466882595362185e-07
+  },
+  {
+   "home": 153,
+   "position_radius": 0.00018358178138690423,
+   "minimum_range": 0.024636671891176486,
+   "range_lower": 0.02426950832840268,
+   "guide": [
+    [
+     -0.4472136,
+     1.3944271937811066,
+     0.1624598438369765
+    ],
+    [
+     -0.8944272,
+     0.6708203887498686,
+     0.6881909421063527
+    ],
+    [
+     -0.8944272,
+     -0.13819660814069784,
+     0.951056498983189
+    ],
+    [
+     -0.4472136,
+     -0.723606805031238,
+     0.5257310982693759
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "independent_material_max_difference": 2.1441619029971007e-07
+  }
+ ],
+ "orthogonal": [
+  [
+   0.4472135955,
+   0.7236067977500851,
+   -0.5257311121189516
+  ],
+  [
+   -0.2763932022500325,
+   0.6708203932500526,
+   0.6881909602360875
+  ],
+  [
+   0.850650808352414,
+   -0.16245984811602665,
+   0.5000000000011136
+  ]
+ ],
+ "translation": [
+  -0.4472135531950879,
+  1.3944272171835626,
+  0.16245991586232988
+ ],
+ "maximum_frame_disagreement": 4.638985858012201e-07,
+ "ranges": 50086,
+ "maximum_range_difference": 5.087352409338664e-07,
+ "uncorrected_max_range_difference": 21.893786455979185
+}

@@ -1,0 +1,33 @@
+{
+ "scope": "One colour class and one lower on the closed five-holder guide. The local label is read once or twice. Site and cut references, boundary, visits and channel gains are fixed.",
+ "single_stops": 13,
+ "two_stop_settings": 78,
+ "effects": 741,
+ "prior_dimension_upper": 398,
+ "AE_BA_CB_DC": {
+  "rounded_column_probabilities": [
+   "15614400722727648428174729173/250000000000000000000000000000",
+   "152355346963475142360692743481/500000000000000000000000000000",
+   "24980246540183848431192195097/100000000000000000000000000000"
+  ],
+  "probability_lower": "59426443744173532025279208593307348920863830947391446213230257580593901808871800842661/12500000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+ },
+ "dimension": 400,
+ "matrix_entry_allowance": "3/25000000",
+ "integer_scale": 1000000000,
+ "weight_scale": 1000000,
+ "homes": {
+  "152": {
+   "weight_l1": "918218577/500000",
+   "grid_residual": "100511749209/500000000000000",
+   "row_error_bound": "44175003445209/500000000000000",
+   "max_probability_error_gain": 2015
+  },
+  "153": {
+   "weight_l1": "1667181527/1000000",
+   "grid_residual": "38713357579/200000000000000",
+   "row_error_bound": "16043656016779/200000000000000",
+   "max_probability_error_gain": 1813
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "source": {
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r3000",
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "seed": 2026120202
+ },
+ "history_sha256": "2e8fa2c69726069f7d65462604efd2564367b6b4934831e77f24410da998b765",
+ "scope": "2b. Only if marked visits track one causal signal. Calibrated G time, assumed length and expansion. Echoes are predictions.",
+ "bounds": "lower, displayed estimate, upper. Travel requires at least this speed. Eventual report requires strictly more.",
+ "panels": {
+  "P": {
+   "flat": {
+    "travel": [
+     35.975544303796035,
+     37.14986332640907,
+     38.40116543149468
+    ],
+    "eventual_report": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "steps_excluding_one": 171,
+    "k": 0,
+    "example_speed": 43.0,
+    "radar_inverse_error": 1.3322676295501878e-15,
+    "predicted_first_unit_return": 0.046511627906976744
+   },
+   "expanding_comoving": {
+    "travel": [
+     149.5549020694356,
+     154.57318448755575,
+     159.9164270019677
+    ],
+    "eventual_report": [
+     178.77189646397176,
+     180.46464365532609,
+     182.17340351820306
+    ],
+    "steps_excluding_one": 171,
+    "k": 6.283185307179586,
+    "example_speed": 201.0,
+    "radar_inverse_error": 3.552713678800501e-15,
+    "predicted_first_unit_return": 0.010274893826301104
+   },
+   "expanding_proper": {
+    "travel": [
+     40.08492449968908,
+     40.71171580471314,
+     41.33850710973719
+    ],
+    "eventual_report": [
+     32.05964402232447,
+     32.069008858585526,
+     32.07837369484659
+    ],
+    "steps_excluding_one": 196,
+    "k": 6.283185307179586,
+    "example_speed": 46.0,
+    "radar_inverse_error": 1.7763568394002505e-15,
+    "predicted_first_unit_return": 0.05078302160843592
+   }
+  },
+  "Q": {
+   "flat": {
+    "travel": [
+     36.012960376254256,
+     37.18962816638623,
+     38.44351153951114
+    ],
+    "eventual_report": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "steps_excluding_one": 171,
+    "k": 0,
+    "example_speed": 43.0,
+    "radar_inverse_error": 1.1102230246251565e-15,
+    "predicted_first_unit_return": 0.046511627906976744
+   },
+   "expanding_comoving": {
+    "travel": [
+     149.63167962471164,
+     154.65728508776257,
+     160.00867935162185
+    ],
+    "eventual_report": [
+     178.57484665477327,
+     180.2655943269327,
+     181.9723344896302
+    ],
+    "steps_excluding_one": 171,
+    "k": 6.283185307179586,
+    "example_speed": 201.0,
+    "radar_inverse_error": 2.6645352591003757e-15,
+    "predicted_first_unit_return": 0.010274893826301104
+   },
+   "expanding_proper": {
+    "travel": [
+     40.09319180164867,
+     40.720893627408834,
+     41.348595453169
+    ],
+    "eventual_report": [
+     32.05974901693693,
+     32.06911385319799,
+     32.07847868945905
+    ],
+    "steps_excluding_one": 196,
+    "k": 6.283185307179586,
+    "example_speed": 46.0,
+    "radar_inverse_error": 1.7763568394002505e-15,
+    "predicted_first_unit_return": 0.05078302160843592
+   }
+  }
+ }
+}

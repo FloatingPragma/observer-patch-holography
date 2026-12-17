@@ -1,0 +1,304 @@
+{
+  "release": "20261203-electric-seams-v1",
+  "run": "level202-r13952",
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "seed": 2026120202,
+  "first_taps": {
+    "A": 1542,
+    "D": 1674
+  },
+  "writes_per_sweep": 2,
+  "sources": {
+    "cut_carrier_signs.json": "96418f596e482b906085f6b69e2b664b54cd57ddcb4b797520fb85dab93273bc",
+    "cut_flight.json": "b1a14a14d22f78f1c1dfc5c8540d166d79c0b60b869f9583c1d5adc375888fb1",
+    "cut_speed_signs.json": "c551b052fb32e943fb1229581641d019282481e7992a7849fa65a2ba86cb7c3f",
+    "cut_speed.json": "d57ab5a788e121c9ae598050ac5005171b6e48e0c45852fa52b7952b18a358b0"
+  },
+  "sign_tolerance": 1e-12,
+  "measured_edges": [
+    0.225079079,
+    0.4501581581
+  ],
+  "expected_edges": [
+    0.225079079,
+    0.4501581581
+  ],
+  "frequency": {
+    "0": {
+      "measured": 2.506526294,
+      "predicted": 2.506628275,
+      "resolution": 1.293876161e-08
+    },
+    "1": {
+      "measured": 6.806148969,
+      "predicted": 6.806671848,
+      "resolution": 3.513480848e-08
+    },
+    "-1": {
+      "measured": 0.5234748718,
+      "predicted": 0.5234865407,
+      "resolution": 2.702142803e-09
+    }
+  },
+  "N64": {
+    "DB": {
+      "opposite": 1.348686738,
+      "matched": -0.1908219969,
+      "both_plus": [
+        -0.1908219969,
+        -1.634328908
+      ],
+      "reference": {
+        "observed": -2.878189085e-10,
+        "symmetric_delay": -0.1908337399,
+        "angular_delay": 1.34873586,
+        "prediction_error": 3.964112723e-05
+      }
+    },
+    "DG": {
+      "opposite": 1.348686738,
+      "matched": -0.1908219969,
+      "both_plus": [
+        -0.1908219969,
+        1.634328908
+      ],
+      "reference": {
+        "observed": -2.878189085e-10,
+        "symmetric_delay": -0.1908337399,
+        "angular_delay": 1.34873586,
+        "prediction_error": 3.964112723e-05
+      }
+    }
+  },
+  "upper_unpolarized": 0.578930397,
+  "retarded_shape": {
+    "N": 32,
+    "shapes": {
+      "0": {
+        "peak": 32,
+        "prediction": 32,
+        "height": 1.90516226,
+        "expected_height": 1.905472265,
+        "margin": 0.001830860411,
+        "fractional_profile_error": 0.00018504781
+      },
+      "2": {
+        "peak": 32,
+        "prediction": 32,
+        "height": 1.90020518,
+        "expected_height": 1.900515909,
+        "margin": 0.001669159154,
+        "fractional_profile_error": 0.0001861039626
+      },
+      "16": {
+        "peak": 35,
+        "prediction": 35,
+        "height": 1.622203065,
+        "expected_height": 1.622507634,
+        "margin": 0.001156899067,
+        "fractional_profile_error": 0.0002401017478
+      },
+      "17": {
+        "peak": 35,
+        "prediction": 35,
+        "height": 1.590247613,
+        "expected_height": 1.59055456,
+        "margin": 0.0003960118207,
+        "fractional_profile_error": 0.0002453425223
+      },
+      "32": {
+        "peak": 47,
+        "prediction": 47,
+        "height": 1.091463831,
+        "expected_height": 1.091660541,
+        "margin": 0.0002937430097,
+        "fractional_profile_error": 0.0002727468856
+      },
+      "33": {
+        "peak": 48,
+        "prediction": 48,
+        "height": 1.062396278,
+        "expected_height": 1.062587848,
+        "margin": 0.0004417056539,
+        "fractional_profile_error": 0.0002703871613
+      },
+      "34": {
+        "peak": 49,
+        "prediction": 49,
+        "height": 1.034282395,
+        "expected_height": 1.034469643,
+        "margin": 0.0004808079139,
+        "fractional_profile_error": 0.000267885733
+      },
+      "64": {
+        "peak": 91,
+        "prediction": 91,
+        "height": 0.5551815911,
+        "expected_height": 0.5552951171,
+        "margin": 1.573580671e-05,
+        "fractional_profile_error": 0.0003762030923
+      },
+      "65": {
+        "peak": 92,
+        "prediction": 92,
+        "height": 0.5466981819,
+        "expected_height": 0.5468147779,
+        "margin": 0.0002366796905,
+        "fractional_profile_error": 0.0003817804102
+      },
+      "66": {
+        "peak": 93,
+        "prediction": 93,
+        "height": 0.5383815282,
+        "expected_height": 0.5385011848,
+        "margin": 7.449789699e-05,
+        "fractional_profile_error": 0.0003873877953
+      },
+      "98": {
+        "peak": 139,
+        "prediction": 139,
+        "height": 0.3625756439,
+        "expected_height": 0.3626549773,
+        "margin": 4.422945658e-05,
+        "fractional_profile_error": 0.000558575508
+      },
+      "100": {
+        "peak": 141,
+        "prediction": 141,
+        "height": 0.3553125722,
+        "expected_height": 0.3553998241,
+        "margin": 1.590538457e-05,
+        "fractional_profile_error": 0.0005690125809
+      },
+      "130": {
+        "peak": 184,
+        "prediction": 184,
+        "height": 0.2733419184,
+        "expected_height": 0.2734050868,
+        "margin": 0.0001043839007,
+        "fractional_profile_error": 0.00072180105
+      },
+      "196": {
+        "peak": 277,
+        "prediction": 277,
+        "height": 0.1812928847,
+        "expected_height": 0.1813391021,
+        "margin": 4.376176132e-05,
+        "fractional_profile_error": 0.001052601719
+      },
+      "256": {
+        "peak": 362,
+        "prediction": 362,
+        "height": 0.1388054485,
+        "expected_height": 0.1388399904,
+        "margin": 5.060629364e-05,
+        "fractional_profile_error": 0.001350872601
+      }
+    },
+    "independent_arms": {
+      "AB": {
+        "half_echo": 2.828427181,
+        "delay_error_on_profile": 2.444510473e-07,
+        "peak": 32,
+        "prediction": 32,
+        "height": 1.90020518,
+        "expected_height": 1.900515909,
+        "margin": 0.001669159154,
+        "fractional_profile_error": 0.0001861038448
+      },
+      "AC": {
+        "half_echo": 48.08326112,
+        "delay_error_on_profile": 1.9855014e-07,
+        "peak": 49,
+        "prediction": 49,
+        "height": 1.034282395,
+        "expected_height": 1.034469643,
+        "margin": 0.0004808079139,
+        "fractional_profile_error": 0.000267885612
+      },
+      "AD": {
+        "half_echo": 93.3380951,
+        "delay_error_on_profile": 1.557753409e-07,
+        "peak": 93,
+        "prediction": 93,
+        "height": 0.5383815282,
+        "expected_height": 0.5385011849,
+        "margin": 7.449789699e-05,
+        "fractional_profile_error": 0.000387388176
+      },
+      "AF": {
+        "half_echo": 138.5929291,
+        "delay_error_on_profile": 1.190380767e-07,
+        "peak": 139,
+        "prediction": 139,
+        "height": 0.3625756439,
+        "expected_height": 0.3626549774,
+        "margin": 4.422945658e-05,
+        "fractional_profile_error": 0.0005585757772
+      },
+      "AG": {
+        "half_echo": 183.8477631,
+        "delay_error_on_profile": 9.125000826e-08,
+        "peak": 184,
+        "prediction": 184,
+        "height": 0.2733419184,
+        "expected_height": 0.2734050868,
+        "margin": 0.0001043839007,
+        "fractional_profile_error": 0.000721801224
+      },
+      "DA": {
+        "half_echo": 93.3380951,
+        "delay_error_on_profile": 1.557753409e-07,
+        "peak": 93,
+        "prediction": 93,
+        "height": 0.5383815282,
+        "expected_height": 0.5385011849,
+        "margin": 7.449789699e-05,
+        "fractional_profile_error": 0.000387388176
+      },
+      "DB": {
+        "half_echo": 90.509668,
+        "delay_error_on_profile": 1.583020959e-07,
+        "peak": 91,
+        "prediction": 91,
+        "height": 0.5551815911,
+        "expected_height": 0.5552951171,
+        "margin": 1.573580671e-05,
+        "fractional_profile_error": 0.0003762029032
+      },
+      "DC": {
+        "half_echo": 45.254834,
+        "delay_error_on_profile": 2.013575655e-07,
+        "peak": 47,
+        "prediction": 47,
+        "height": 1.091463831,
+        "expected_height": 1.091660541,
+        "margin": 0.0002937430097,
+        "fractional_profile_error": 0.0002727467742
+      },
+      "DF": {
+        "half_echo": 45.254834,
+        "delay_error_on_profile": 2.013575655e-07,
+        "peak": 47,
+        "prediction": 47,
+        "height": 1.091463831,
+        "expected_height": 1.091660541,
+        "margin": 0.0002937430097,
+        "fractional_profile_error": 0.0002727467742
+      },
+      "DG": {
+        "half_echo": 90.509668,
+        "delay_error_on_profile": 1.583020959e-07,
+        "peak": 91,
+        "prediction": 91,
+        "height": 0.5551815911,
+        "expected_height": 0.5552951171,
+        "margin": 1.573580671e-05,
+        "fractional_profile_error": 0.0003762029032
+      }
+    },
+    "max_repeat_difference": 1e-12,
+    "signal_error": 1.301392013e-08
+  },
+  "scope": "Prepared polarization and positive detuning. Two-sided ordered signs on one line. Time orientation and quadrature are supplied. No direct causal intervention or proper time identification."
+}

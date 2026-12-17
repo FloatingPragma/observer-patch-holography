@@ -4,6 +4,26 @@
 
 **Target.** On one identified family of small balls, prove that changing a material comparison forces a nonzero curvature change in the reconstructed spacetime. Use a finite implication from measured premises. A direct detection of a weak gravitational pull is unnecessary. A stationary mass, an inverse-square law with a predicted strength and a light-bearing prediction require additional results.
 
+## A comparison that cancels the unknown area unit
+
+Use the [three matched contacts](row_26/q_union.md) at one material
+visit. Keep the charge total as the observer question. Independently
+survey the same four pair regions and the four triples obtained by
+adding B. Test the volume constraint. On each set of four take the
+mixed contrast M of the physical area changes. With one positive
+normalization the prediction per unit agreement probability is
+
+    M(A′₂) < 0,      M(A′₃) / M(A′₂) = ln(3) / (2 ln(2)) ≈ 0.79248.
+
+The result also holds if a common volume multiplier on each table
+applies and its volume contrast vanishes. Fixed unions of cells
+predict equal contrasts. A [network that selects its internal cuts](row_26/q_submodular.md)
+can realize the ratio by construction. Reserve the third phase
+direction and its regional contrasts for the survey. Compare the
+cross-multiplied difference if the denominator is poorly resolved.
+Agreement would test relative area response. The absolute coupling,
+stress and the small-ball limit would still need independent tests.
+
 ## Which source is the physical one on Q?
 
 **Test the region assignment before estimating a coupling.** Reserve the

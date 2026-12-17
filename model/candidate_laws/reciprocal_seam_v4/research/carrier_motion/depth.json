@@ -1,0 +1,119 @@
+{
+  "small_spheres": [
+    {
+      "level": 1,
+      "contacts": 105,
+      "mixed": 14,
+      "nonzero_imbalance": 14,
+      "normal_rms": 0.11127090430359907
+    },
+    {
+      "level": 2,
+      "contacts": 409,
+      "mixed": 25,
+      "nonzero_imbalance": 48,
+      "normal_rms": 0.09128918306609124
+    },
+    {
+      "level": 3,
+      "contacts": 1671,
+      "mixed": 56,
+      "nonzero_imbalance": 102,
+      "normal_rms": 0.08698661093489105
+    },
+    {
+      "level": 4,
+      "contacts": 6789,
+      "mixed": 124,
+      "nonzero_imbalance": 248,
+      "normal_rms": 0.07327414495664196
+    }
+  ],
+  "outcomes": {
+    "closer": 111360,
+    "further": 111981,
+    "unchanged": 333899,
+    "apart_axially": 441841
+  },
+  "other_origin": 1597151106,
+  "max_frame_error": 1.3978201519327643e-12,
+  "trials": [
+    {
+      "writes": 34,
+      "peak_axial_variance": 5.684341886080801e-13,
+      "position_error": 7.364600646169855e-13,
+      "velocity_error": 2.56958474791159e-14,
+      "shift": [
+        -22.02211072753883,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "writes": 40,
+      "peak_axial_variance": 3.410605131648481e-13,
+      "position_error": 7.246425596679904e-13,
+      "velocity_error": 2.935023183045314e-14,
+      "shift": [
+        22.022110727538823,
+        -1.7763568394002505e-15,
+        3.552713678800501e-15
+      ]
+    },
+    {
+      "writes": 28,
+      "peak_axial_variance": 7.105427357601002e-15,
+      "position_error": 7.833378999149339e-13,
+      "velocity_error": 2.553030205341999e-14,
+      "shift": [
+        4.440892098500626e-16,
+        -13.610412933632919,
+        3.552713678800501e-15
+      ]
+    },
+    {
+      "writes": 26,
+      "peak_axial_variance": 8.881784197001252e-15,
+      "position_error": 7.865077240773119e-13,
+      "velocity_error": 2.553030205341999e-14,
+      "shift": [
+        -1.1102230246251565e-16,
+        13.610412933632919,
+        7.105427357601002e-15
+      ]
+    },
+    {
+      "writes": 30,
+      "peak_axial_variance": 7.105427357601002e-15,
+      "position_error": 7.063459457954707e-13,
+      "velocity_error": 2.5433559371059917e-14,
+      "shift": [
+        -1.5543122344752192e-15,
+        0.0,
+        -13.610412933632919
+      ]
+    },
+    {
+      "writes": 26,
+      "peak_axial_variance": 2.6645352591003757e-15,
+      "position_error": 1.0535462196520273e-12,
+      "velocity_error": 2.914795352890198e-14,
+      "shift": [
+        6.661338147750939e-16,
+        0.0,
+        13.610412933632926
+      ]
+    },
+    {
+      "writes": 1,
+      "peak_axial_variance": 0.47360679774998543,
+      "position_error": 6.998846299465095e-13,
+      "velocity_error": 1.6180715029684793e-14,
+      "shift": [
+        -0.16245984811645342,
+        0.4253254041760286,
+        -0.4253254041760286
+      ]
+    }
+  ]
+}

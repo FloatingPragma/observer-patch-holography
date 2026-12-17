@@ -1,0 +1,283 @@
+{
+ "scope": "Electric phase per idle contact on a one-vacancy path. No physical lapse or area identification.",
+ "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+ "fringes_sha256": "544473d686ef95e119060a1c03a1553d2709d0f3d7df20d1c55fe6e56107735b",
+ "arrival_sha256": "26522f50ca8659e64cd6c70508ea92ba7fb99e8a13c764c87d6a28928d027c72",
+ "signed_response_sha256": "5e7cd756141ad6c330ee2a0ad992a19db5832bb81ee985904793bc21d9ccb5b9",
+ "response_controls": {
+  "exchange-": {
+   "response": -0.041666666666666664,
+   "corrected": -0.018521427,
+   "corrected_ideal": -0.01851851852
+  },
+  "exchange+": {
+   "response": 0.041666666666666664,
+   "corrected": -0.0185173376,
+   "corrected_ideal": -0.01851851852
+  }
+ },
+ "probability_count": 440,
+ "frequency_allowance": 2.0000001e-06,
+ "union_bound": 4.614280852628624e-13,
+ "native_split": {
+  "VH": {
+   "change": -8.93e-07,
+   "bound": 4.91699e-05
+  },
+  "GH": {
+   "change": -4.7758e-06,
+   "bound": 0.0001357652
+  },
+  "GI": {
+   "change": 1.809e-06,
+   "bound": 0.0001457698
+  }
+ },
+ "control_spread": {
+  "VH": {
+   "change": 3.7e-08,
+   "bound": 4.91699e-05
+  },
+  "GH": {
+   "change": 0.0092617627,
+   "bound": 0.0001391592
+  },
+  "GI": {
+   "change": -9.37e-08,
+   "bound": 0.0001457694
+  }
+ },
+ "symmetric_wait_to_blank_transfer": {
+  "inferred_phase_price": 0.00926017275,
+  "predicted_transfer": 0.4999962709296359,
+  "measured_transfer": 0.49999611020643897
+ },
+ "held_G_mean_changes": {
+  "both": {
+   "prediction": -0.0060237904,
+   "bound": 0.0004639847,
+   "measured": -0.00601952725
+  },
+  "opposite": {
+   "prediction": -0.0027660435,
+   "bound": 0.000463985,
+   "measured": -0.00277786031
+  },
+  "GHI_only": {
+   "prediction": -0.003802308,
+   "bound": 0.0004639841,
+   "measured": -0.00380144804
+  },
+  "BFA_only": {
+   "prediction": 5.2903e-06,
+   "bound": 0.000463985,
+   "measured": 0.0
+  }
+ },
+ "trials": {
+  "native": {
+   "blank": {
+    "phase": -0.0185220864,
+    "phase_error_bound": 0.0003001562,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 0.999992677,
+    "ideal_magnitude": 1.0,
+    "middle_overlap": 0.5555583694,
+    "overlap_error_bound": 7.73118e-05
+   },
+   "selected": {
+    "phase": -0.0185268418,
+    "phase_error_bound": 0.0003137343,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 1.111112386,
+    "ideal_magnitude": 1.11111111111,
+    "middle_overlap": 0.4999976745,
+    "overlap_error_bound": 7.63689e-05
+   },
+   "remaining": {
+    "phase": -0.0185154581,
+    "phase_error_bound": 0.0002797929,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 0.83333966,
+    "ideal_magnitude": 0.83333333333,
+    "middle_overlap": 0.6666633957,
+    "overlap_error_bound": 7.91975e-05
+   },
+   "both+": {
+    "phase": -0.01852517,
+    "phase_error_bound": 0.0003003773,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 1.001812464,
+    "ideal_magnitude": 1.0018086845,
+    "middle_overlap": 0.5545539247,
+    "overlap_error_bound": 7.72948e-05
+   },
+   "opposite+": {
+    "phase": -0.0185098066,
+    "phase_error_bound": 0.0003002578,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 1.000837299,
+    "ideal_magnitude": 1.00083385018,
+    "middle_overlap": 0.5550944084,
+    "overlap_error_bound": 7.7304e-05
+   },
+   "GHI_only+": {
+    "phase": -0.0185218315,
+    "phase_error_bound": 0.0003002963,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 1.001150458,
+    "ideal_magnitude": 1.00114145855,
+    "middle_overlap": 0.5549199296,
+    "overlap_error_bound": 7.7301e-05
+   },
+   "BFA_only+": {
+    "phase": -0.0185232904,
+    "phase_error_bound": 0.0003001559,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 1.000004934,
+    "ideal_magnitude": 1.0,
+    "middle_overlap": 0.5555567099,
+    "overlap_error_bound": 7.73118e-05
+   },
+   "both-": {
+    "phase": -0.0185287067,
+    "phase_error_bound": 0.0002999368,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 0.998185856,
+    "ideal_magnitude": 0.9981978346,
+    "middle_overlap": 0.5565613666,
+    "overlap_error_bound": 7.73288e-05
+   },
+   "opposite-": {
+    "phase": -0.0185238203,
+    "phase_error_bound": 0.0003000557,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 0.999174795,
+    "ideal_magnitude": 0.99916753812,
+    "middle_overlap": 0.5560161987,
+    "overlap_error_bound": 7.73197e-05
+   },
+   "GHI_only-": {
+    "phase": -0.0185201872,
+    "phase_error_bound": 0.0003000189,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 0.998854984,
+    "ideal_magnitude": 0.99886114137,
+    "middle_overlap": 0.5561870574,
+    "overlap_error_bound": 7.73224e-05
+   },
+   "BFA_only-": {
+    "phase": -0.0185224473,
+    "phase_error_bound": 0.0003001575,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 1.000006336,
+    "ideal_magnitude": 1.0,
+    "middle_overlap": 0.5555549469,
+    "overlap_error_bound": 7.73119e-05
+   },
+   "S": {
+    "phase": -0.0185203455,
+    "phase_error_bound": 0.0002048541,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 0.999994841,
+    "ideal_magnitude": 1.0,
+    "middle_overlap": 1.0000018962,
+    "overlap_error_bound": 8.48545e-05
+   },
+   "M": {
+    "phase": -0.0185266526,
+    "phase_error_bound": 0.0004582095,
+    "ideal_phase": -0.01851851851,
+    "magnitude": 2.000022747,
+    "ideal_magnitude": 1.99999999999,
+    "middle_overlap": 0.2499973595,
+    "overlap_error_bound": 7.21262e-05
+   },
+   "A": {
+    "phase": -0.0185188771,
+    "phase_error_bound": 0.0002048535,
+    "ideal_phase": -0.01851851852,
+    "magnitude": 1.000001189,
+    "ideal_magnitude": 1.0,
+    "middle_overlap": 1.0000021261,
+    "overlap_error_bound": 8.48545e-05
+   },
+   "exchange+": {
+    "phase": 0.0478437284,
+    "phase_error_bound": 0.0003017993,
+    "ideal_phase": 0.04784254745,
+    "magnitude": 0.973360672,
+    "ideal_magnitude": 0.97335479679,
+    "middle_overlap": 0.5559442217,
+    "overlap_error_bound": 7.73185e-05
+   },
+   "exchange-": {
+    "phase": -0.0833060102,
+    "phase_error_bound": 0.0002981844,
+    "ideal_phase": -0.08330310175,
+    "magnitude": 1.029539831,
+    "ideal_magnitude": 1.02954312959,
+    "middle_overlap": 0.5559470841,
+    "overlap_error_bound": 7.73184e-05
+   }
+  },
+  "positive": {
+   "blank": {
+    "phase": -0.0092577809,
+    "phase_error_bound": 0.000300157,
+    "ideal_phase": -0.00925925926,
+    "magnitude": 1.000002348,
+    "ideal_magnitude": 1.0,
+    "middle_overlap": 0.555554344,
+    "overlap_error_bound": 7.73118e-05
+   },
+   "selected": {
+    "phase": -0.0092607335,
+    "phase_error_bound": 0.0003137318,
+    "ideal_phase": -0.00925925926,
+    "magnitude": 1.111119083,
+    "ideal_magnitude": 1.11111111111,
+    "middle_overlap": 0.5000010654,
+    "overlap_error_bound": 7.6369e-05
+   },
+   "remaining": {
+    "phase": -0.0092701547,
+    "phase_error_bound": 0.0002797916,
+    "ideal_phase": -0.00925925926,
+    "magnitude": 0.83333504,
+    "ideal_magnitude": 0.83333333333,
+    "middle_overlap": 0.6666674844,
+    "overlap_error_bound": 7.91974e-05
+   }
+  },
+  "negative": {
+   "blank": {
+    "phase": -0.0277814197,
+    "phase_error_bound": 0.0003001574,
+    "ideal_phase": -0.02777777778,
+    "magnitude": 1.000006938,
+    "ideal_magnitude": 1.0,
+    "middle_overlap": 0.5555517386,
+    "overlap_error_bound": 7.73117e-05
+   },
+   "selected": {
+    "phase": -0.0277863781,
+    "phase_error_bound": 0.0003137329,
+    "ideal_phase": -0.02777777778,
+    "magnitude": 1.11110334,
+    "ideal_magnitude": 1.11111111111,
+    "middle_overlap": 0.5000017445,
+    "overlap_error_bound": 7.63689e-05
+   },
+   "remaining": {
+    "phase": -0.0277873388,
+    "phase_error_bound": 0.0002797916,
+    "ideal_phase": -0.02777777778,
+    "magnitude": 0.833340651,
+    "ideal_magnitude": 0.83333333333,
+    "middle_overlap": 0.6666644648,
+    "overlap_error_bound": 7.91974e-05
+   }
+  }
+ }
+}

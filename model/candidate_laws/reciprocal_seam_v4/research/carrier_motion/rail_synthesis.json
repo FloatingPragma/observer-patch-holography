@@ -1,0 +1,76 @@
+{
+  "scope": "2a to 2b. Supplied reciprocal filters matching chosen static spherical potentials on the same calibrated Level 202 lag matrices. Existence of a finite description. No selection, common clock or source-dependent geometry inferred.",
+  "source": {
+    "run": "level202-r3000",
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "seed": 2026120202,
+    "inputs": {
+      "strand_chart.json": "63b2253c1f1c95d4955d876589801bb5530983976b4cd441b6259bb0e9f0bbad",
+      "rail_signals.json": "955b80896fcce3fae101a4484d2a89b6788e2ac0f6865585b939691db586dbac",
+      "rail_flux.json": "6236176755ea7648bbc37a6c70cabfb46d233137b1fc6bc2abf1d2976477eb7d",
+      "rail_response.json": "0f69d3bf6f0fc45cbd09de0ffa754004f4e9a1e130b06aef7464296889b5016b",
+      "q_conserved.json": "07c46033fe7ba536f4e5cc45969c81c8b0393a78acc7ba918343a65ce47814c2",
+      "q_weights.json": "a793290758f2abd3c0c8ce74e1d09103f009090dbcdc0dcc7e7931920a465953"
+    },
+    "shot": 0
+  },
+  "inputs": {
+    "rail_synthesis_weights.json": "4345cc81cb39419855a35a66e09bb6e08514a77579c440d608d8d37b5b524ca6",
+    "rail_isotropy.json": "f6bd3200799add851aa2ec4fbd27d3b8970c2ea09f14cb0abbc3df20623c7f92",
+    "rail_vacuum.json": "4c139fbdb15c9d90136d4314f793fd71b2cb2bdac940bb6a4cfd215ab7db8d24"
+  },
+  "orders": "Rows are the nine active columns within each Chebyshev degree 0 through 3, applied to Y=3X-2. Columns are one monopole and three dipoles.",
+  "screen_radius_in_clock_steps": 16,
+  "optical_spacing": 2,
+  "matched_lags": 6,
+  "withheld_lag": 7,
+  "withheld_monopole_error_below": "-17/364500",
+  "fits": {
+    "flat": {
+      "mass_over_R": "0",
+      "H2_R2": "0",
+      "screen_F": "1",
+      "shell_offsets_as_fractions_of_R": [
+        "0",
+        "1/8",
+        "1/4"
+      ],
+      "certificate": {
+        "coefficient_radius": "17/10000000000000",
+        "sixth_chebyshev_monopole_residual_ceiling": "-17/1000",
+        "sixth_chebyshev_monopole_residual_near": -0.017779834
+      }
+    },
+    "de_sitter": {
+      "mass_over_R": "0",
+      "H2_R2": "9/25",
+      "screen_F": "16/25",
+      "shell_offsets_as_fractions_of_R": [
+        "0",
+        "5281627064519910294701/50000000000000000000000",
+        "111211031032098395667691/500000000000000000000000"
+      ],
+      "certificate": {
+        "coefficient_radius": "17/10000000000000",
+        "sixth_chebyshev_monopole_residual_ceiling": "-17/1000",
+        "sixth_chebyshev_monopole_residual_near": -0.017978899
+      }
+    },
+    "exterior": {
+      "mass_over_R": "31/800",
+      "H2_R2": "9/25",
+      "screen_F": "9/16",
+      "shell_offsets_as_fractions_of_R": [
+        "0",
+        "12339130121842528697997/125000000000000000000000",
+        "206927699650012451161021/1000000000000000000000000"
+      ],
+      "certificate": {
+        "coefficient_radius": "17/10000000000000",
+        "sixth_chebyshev_monopole_residual_ceiling": "-17/1000",
+        "sixth_chebyshev_monopole_residual_near": -0.017805159
+      }
+    }
+  }
+}

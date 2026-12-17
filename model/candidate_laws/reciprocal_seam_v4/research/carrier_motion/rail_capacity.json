@@ -1,0 +1,107 @@
+{
+ "scope": "2a to conditional 2b. Sharp binary input channel at a fixed tetrahedron. The proper-area formula assumes the physical metric is a common multiple of the measured ruler on this region. No assumption of a horizon entropy law.",
+ "source": {
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120202,
+  "run": "level202-r3000",
+  "guide": [
+   1597177767,
+   1597177764,
+   1597177784,
+   1597177736,
+   1597177739,
+   1597177737,
+   1597177742,
+   1597177432,
+   1597177787,
+   1597177738,
+   1597177414
+  ],
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47"
+ },
+ "inputs": {
+  "rail_dials.json": "b8f5a22438b0a32e9670c66997a93de5f2a58908d2c2a42d7b3f033ad27a3ccd",
+  "rail_reconstruction.json": "68abb44b234c257809082b40cd74a5157787ea08e4123bc24ea2a4da90494b31",
+  "rail_nature.json": "ad58700b7d997683e3058e64006fa2742f1d2ea75c5796cc51efed48074e0034",
+  "rail_proper.json": "89eba8680bf67c23b06c8a2ac68825516383abe99fe1ffa013dbb2d89ee5500b"
+ },
+ "edges": [
+  "AG",
+  "AB",
+  "AJ",
+  "GB",
+  "GJ",
+  "BJ"
+ ],
+ "absolute_error": 4.266143027664344e-05,
+ "panels": {
+  "P": {
+   "capacity_curvatures": [
+    0.0033318126806989312,
+    0.003321838565170765,
+    0.003325627534650266,
+    0.009636859991587698,
+    0.009642233373597264,
+    0.009646635851822793
+   ],
+   "area": 2.5898202564282213,
+   "volume": 0.07668470527198475,
+   "shape": 14.348190084541244,
+   "bounds": {
+    "area": [
+     2.5401633671698693,
+     2.637989586163078
+    ],
+    "volume": [
+     0.054145710192036844,
+     0.09368519422174795
+    ],
+    "shape": [
+     12.314430761900654,
+     18.43162842482524
+    ]
+   },
+   "same_delay_range_gap": 0.6255730951066185,
+   "log_exterior_drop": 0.873537324246729,
+   "reweighting_only": 0.8735373242467289,
+   "fixed_mix_loss": 0.0
+  },
+  "Q": {
+   "capacity_curvatures": [
+    0.0033290021819993854,
+    0.0033226885134354234,
+    0.003335507120937109,
+    0.00963671738281846,
+    0.009641130804084241,
+    0.009637253009714186
+   ],
+   "area": 2.591685569642995,
+   "volume": 0.0779480393650724,
+   "shape": 14.202959437237412,
+   "bounds": {
+    "area": [
+     2.542111403198745,
+     2.639778952745714
+    ],
+    "volume": [
+     0.05595585175789817,
+     0.09470136748986169
+    ],
+    "shape": [
+     12.23555702870147,
+     18.04418290605884
+    ]
+   },
+   "same_delay_range_gap": 0.6257560914912397,
+   "log_exterior_drop": 0.8734369969767616,
+   "reweighting_only": 0.8734369969767616,
+   "fixed_mix_loss": 0.0
+  }
+ },
+ "held": {
+  "area": 2.5949645249050537,
+  "volume": 0.07837136697232977,
+  "shape": 14.16967243042655
+ },
+ "anisotropic_shape_at_equal_volume": 16.020315952142056
+}

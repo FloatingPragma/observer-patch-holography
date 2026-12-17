@@ -1,0 +1,56 @@
+{
+ "scope": "2b. Counterfactual at the reference contour using the changed charge histogram. Only the interior colour frequency is read at the unknown contour. Deficit is reference area minus changed area.",
+ "source": {
+  "level": 2,
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "sealed": 320,
+  "pilot_sha256": "43dd3f393de32a208daca76dbe4960062a882137d6412ef9a5736a1b1d51ec98",
+  "held_19_sha256": "b80abd8269db4b760be53f9ecd1fa7fbc5d30337c31b2208bd3eeb722ec5bdcd"
+ },
+ "constant_ceiling_nats": 1.0986122886681098,
+ "counterfactual_exterior_nats": 0.439993385006037,
+ "error_nats": 5.0815014439502634e-05,
+ "slope_nats_per_area": 0.0024908194326338983,
+ "forecasts": {
+  "reed": {
+   "interior_nats": 0.6212566119520025,
+   "excess_nats": -0.037362291710070224,
+   "ignoring_change_of_motion_nats": -0.05856416751532797,
+   "area_deficit_interval": [
+    -15.021744527438834,
+    -14.978259538875689
+   ],
+   "predicted_area": 220.00000008854988
+  },
+  "ash": {
+   "interior_nats": 0.6735638204387657,
+   "excess_nats": 0.014944916776692808,
+   "ignoring_change_of_motion_nats": -0.006256959028564819,
+   "area_deficit_interval": [
+    5.979064393867316,
+    6.020939496607234
+   ],
+   "predicted_area": 198.99999992737756
+  },
+  "oak": {
+   "interior_nats": 0.6586189041990959,
+   "excess_nats": 5.370230320548385e-10,
+   "ignoring_change_of_motion_nats": -0.021201875268234718,
+   "area_deficit_interval": [
+    -0.020402531756216615,
+    0.020402962996682813
+   ],
+   "predicted_area": 204.99999978439905
+  }
+ },
+ "input_sha256": "aa4111507ee1a50ffeab3aa917ea797b2d1e1cc106c45c3f3ae4f580d4d1a81f",
+ "opened_areas": {
+  "reed": 220.0,
+  "ash": 199.0,
+  "oak": 205.0
+ }
+}

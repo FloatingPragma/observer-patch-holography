@@ -1,0 +1,204 @@
+{
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "unpacked_sha256": "858113cfb853d6a97a03bec50e80871845bb463f93c71c791a156143bfb10c29",
+  "teams": [
+    {
+      "team": "ACE",
+      "errors": [
+        {
+          "bearings": 12,
+          "anchor_least_eigenvalue": -0.018504002774479823,
+          "max_central_echo_error": 0.07031508231020656,
+          "positions": null
+        },
+        {
+          "bearings": 128,
+          "anchor_least_eigenvalue": 0.01308385904925608,
+          "max_central_echo_error": 0.0004602345469608693,
+          "anchor_gram_det": 0.003468861185662895,
+          "max_shift_error": 0.0003908546623403843,
+          "max_held_distance_error": 0.00202974311432369,
+          "max_held_pulse_error": 1.8306433420957329,
+          "held_pairs": 24,
+          "motion_error": 0.0002532636292281136
+        },
+        {
+          "bearings": 512,
+          "anchor_least_eigenvalue": 0.013031208287808883,
+          "max_central_echo_error": 2.3158306383663785e-09,
+          "anchor_gram_det": 0.0034549180472339546,
+          "max_shift_error": 3.3574783062328564e-08,
+          "max_held_distance_error": 1.118299328695116e-07,
+          "max_held_pulse_error": 0.26263118411724623,
+          "held_pairs": 24,
+          "motion_error": 6.152496208483391e-08
+        },
+        {
+          "bearings": 2048,
+          "anchor_least_eigenvalue": 0.013031197098525453,
+          "max_central_echo_error": 8.96904772673679e-12,
+          "anchor_gram_det": 0.0034549150283730984,
+          "max_shift_error": 2.7381325191823475e-12,
+          "max_held_distance_error": 3.2921945170016897e-09,
+          "max_held_pulse_error": 0.0008949119720766363,
+          "held_pairs": 24,
+          "motion_error": 8.920159616925996e-12
+        },
+        {
+          "bearings": 8192,
+          "anchor_least_eigenvalue": 0.013031197098527292,
+          "max_central_echo_error": 8.96904772673679e-12,
+          "anchor_gram_det": 0.003454915028374074,
+          "max_shift_error": 1.5577261702759415e-12,
+          "max_held_distance_error": 3.3005749244807703e-09,
+          "max_held_pulse_error": 3.45361295117641e-10,
+          "held_pairs": 24,
+          "motion_error": 8.801396261658842e-12
+        }
+      ]
+    },
+    {
+      "team": "BD",
+      "errors": [
+        {
+          "bearings": 12,
+          "anchor_least_eigenvalue": -0.018504002774479823,
+          "max_central_echo_error": 0.07031508231020656,
+          "positions": null
+        },
+        {
+          "bearings": 128,
+          "anchor_least_eigenvalue": 0.013090112038974611,
+          "max_central_echo_error": 0.00022543651079098836,
+          "anchor_gram_det": 0.003470397680434979,
+          "max_shift_error": 0.00013964004891758863,
+          "max_held_distance_error": 0.0012027631723099397,
+          "max_held_pulse_error": 2.0436696349078485,
+          "held_pairs": 24,
+          "motion_error": 0.00047021827072652036
+        },
+        {
+          "bearings": 512,
+          "anchor_least_eigenvalue": 0.013031207654289551,
+          "max_central_echo_error": 6.460260770779769e-09,
+          "anchor_gram_det": 0.003454917867768483,
+          "max_shift_error": 4.4302329359207473e-08,
+          "max_held_distance_error": 1.3874486093357064e-07,
+          "max_held_pulse_error": 0.07905150441821628,
+          "held_pairs": 24,
+          "motion_error": 5.552815751177364e-08
+        },
+        {
+          "bearings": 2048,
+          "anchor_least_eigenvalue": 0.013031197098182182,
+          "max_central_echo_error": 8.96904772673679e-12,
+          "anchor_gram_det": 0.00345491502828391,
+          "max_shift_error": 2.2817303602096217e-12,
+          "max_held_distance_error": 3.2919671433262465e-09,
+          "max_held_pulse_error": 4.813059746013921e-05,
+          "held_pairs": 24,
+          "motion_error": 1.0649640312890307e-11
+        },
+        {
+          "bearings": 8192,
+          "anchor_least_eigenvalue": 0.013031197098527292,
+          "max_central_echo_error": 8.96904772673679e-12,
+          "anchor_gram_det": 0.003454915028374074,
+          "max_shift_error": 1.5577261702759415e-12,
+          "max_held_distance_error": 3.300477668943813e-09,
+          "max_held_pulse_error": 3.444236007510426e-10,
+          "held_pairs": 24,
+          "motion_error": 8.736787966070198e-12
+        }
+      ]
+    }
+  ],
+  "alignment_error": 6.135514318827973e-11,
+  "max_position_error": 1.1011866441898098e-11,
+  "max_team_gap": 3.3756331063727885e-13,
+  "coplanar_min_singular": 6.975790589978958e-13,
+  "AC_A_angle": 2.4099556569124904e-11,
+  "clock_range": [
+    [
+      "A",
+      0.5257311121191723,
+      2.5170055123273114,
+      0.8506508083562766
+    ],
+    [
+      "B",
+      0.866025403784286,
+      1.098612288663025,
+      0.5000000000002643
+    ],
+    [
+      "C",
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      "D",
+      0.866025403784286,
+      1.098612288663025,
+      0.5000000000002642
+    ],
+    [
+      "E",
+      0.5257311121191723,
+      2.5170055123273114,
+      0.850650808356276
+    ],
+    [
+      "F",
+      0.5257311121191723,
+      2.5170055123273114,
+      0.850650808352016
+    ],
+    [
+      "G",
+      0.5257311121191723,
+      2.5170055123273114,
+      0.8506508083522529
+    ],
+    [
+      "AC",
+      0.9050404966429925,
+      0.9083514601490991,
+      0.42532540417393566
+    ]
+  ],
+  "mean_velocity_per_write": [
+    [
+      0.007342377506822428,
+      1.0119650339983183e-14,
+      -4.647430010273901e-12
+    ],
+    [
+      7.402967128200544e-13,
+      0.012717370889682724,
+      -4.598729383409328e-12
+    ],
+    [
+      6.013245457126004e-13,
+      -2.56895582517572e-15,
+      0.0007011346648167372
+    ],
+    [
+      -0.007342377506296099,
+      -1.0147054992778874e-14,
+      -3.028237383073673e-13
+    ],
+    [
+      -1.9959034425198752e-13,
+      -0.012717370889682753,
+      -2.138168114784733e-12
+    ],
+    [
+      -4.27158308724529e-14,
+      2.5259156089945856e-15,
+      -0.0007011346614546332
+    ]
+  ],
+  "reference_inputs": "C as origin and the three independent directions B,D,F"
+}

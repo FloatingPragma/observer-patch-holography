@@ -1,0 +1,462 @@
+{
+  "source": {
+    "run": "level202-r3000",
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "seed": 2026120202,
+    "guide": [
+      1597177767,
+      1597177764,
+      1597177784,
+      1597177736,
+      1597177739,
+      1597177737,
+      1597177742,
+      1597177432,
+      1597177787,
+      1597177738,
+      1597177414
+    ]
+  },
+  "inputs": {
+    "rail_clock.json": "4efa5bf5efd2dbfc9b4a5958170171f23ff9d3a4ae3324678fa7cf761a52c4d5",
+    "rail_reference.json": "2ae0587cf802af31622e4a202ca90f76a9dab5b9e034dc1c2e0b0a2b14fc1f05"
+  },
+  "scope": "2b. Conditional tests for two-way light returns to a fixed comoving path. No measured echo or identification of modular rate with current flow.",
+  "clock_failure_upper": 0.0004741119347275502,
+  "reference_sign_control": {
+    "same_G_gap": [
+      2.2979763370796857,
+      2.3006860548186383
+    ],
+    "alternative_gap": [
+      -0.025292862710098563,
+      -0.022038506722289863
+    ],
+    "additional_failure_upper": 0.00039311951813320587
+  },
+  "fixed_2pi": {
+    "P": {
+      "ordered_comparisons": 825,
+      "earlier_drop_larger": 797,
+      "later_drop_larger": 28,
+      "minimum_larger_over_smaller_lower": 1.017090801,
+      "closest": [
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "X_at_2_upper": 0.318036117,
+      "if_0_to_1_repeat_at_1_return_in_modular_units": [
+        0.323641065,
+        0.339844581
+      ],
+      "if_0_to_1_repeat_at_2_required_over_available_lower": 1.366390302,
+      "if_return_from_2_interval_c_must_exceed": 0.283,
+      "if_return_from_10_initial_duration_upper": 0.000508621
+    },
+    "Q": {
+      "ordered_comparisons": 825,
+      "earlier_drop_larger": 797,
+      "later_drop_larger": 28,
+      "minimum_larger_over_smaller_lower": 1.01751215,
+      "closest": [
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "X_at_2_upper": 0.31811501,
+      "if_0_to_1_repeat_at_1_return_in_modular_units": [
+        0.323595888,
+        0.3397943
+      ],
+      "if_0_to_1_repeat_at_2_required_over_available_lower": 1.365993038,
+      "if_return_from_2_interval_c_must_exceed": 0.283,
+      "if_return_from_10_initial_duration_upper": 0.000508828
+    },
+    "joint": {
+      "ordered_comparisons": 825,
+      "earlier_drop_larger": 797,
+      "later_drop_larger": 28,
+      "minimum_larger_over_smaller_lower": 1.017603516,
+      "closest": [
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          10
+        ]
+      ],
+      "X_at_2_upper": 0.318036117,
+      "if_0_to_1_repeat_at_1_return_in_modular_units": [
+        0.323641065,
+        0.3397943
+      ],
+      "if_0_to_1_repeat_at_2_required_over_available_lower": 1.366390302,
+      "if_return_from_2_interval_c_must_exceed": 0.283,
+      "if_return_from_10_initial_duration_upper": 0.000508621
+    }
+  },
+  "common_step_unknown_gain": {
+    "number_of_feasible_patterns": {
+      "2": 330,
+      "3": 15,
+      "4": 2,
+      "5": 0
+    },
+    "three_and_four_echoes": [
+      {
+        "pattern": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            6
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "common_polynomial": "r**5 + r**4 + r**3 - 1"
+      },
+      {
+        "pattern": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            7
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            5,
+            9
+          ]
+        ],
+        "common_polynomial": "r**5 + r**4 + r**3 - r - 1"
+      },
+      {
+        "pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "common_polynomial": "r**5 + r**4 + r**3 - 1"
+      },
+      {
+        "pattern": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            6,
+            10
+          ]
+        ],
+        "common_polynomial": "r**5 + r**4 + r**3 - r - 1"
+      },
+      {
+        "pattern": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            9
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            10
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      },
+      {
+        "pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            10
+          ]
+        ],
+        "common_polynomial": "r**3 + r**2 - 1"
+      }
+    ]
+  },
+  "predictions": {
+    "fixed_2pi_with_two_constant_home_delays": {
+      "triples_above_one": 13,
+      "triples_below_one": 449,
+      "minimum_absolute_deviation_lower": 0.004312109,
+      "example_nearest": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          9
+        ]
+      ]
+    },
+    "per_return_modular_interval": [
+      0.0914748,
+      0.091746428
+    ],
+    "unknown_scale_r": [
+      0.754877664,
+      0.754877668
+    ],
+    "unknown_scale_kappa": [
+      3.064964878,
+      3.074065928
+    ],
+    "unknown_scale_relative_to_2pi": [
+      0.487804309,
+      0.489252789
+    ],
+    "if_ratio_at_most_1.01": {
+      "metric_factor_excess_upper": 0.014753398,
+      "expansion_rate_relative_error_upper": 0.014592133,
+      "spatial_curvature_relative_error_upper": 0.028971334,
+      "temporal_curvature_relative_error_upper": 0.014485668
+    }
+  }
+}

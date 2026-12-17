@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 926" width="1000" height="926" role="img" aria-labelledby="title desc">
+<title id="title">Nine stations span three directions on two planes</title>
+<desc id="desc">The same positions seen from above and edge on, in contact units. The second plane contains A, C, E, F and G. The first contains B, D, H and I. The distance from F to I is one despite the five transfers via B, C, D and G.</desc>
+<!-- Orthographic projections of the positions in joined_report.json, ACEFG frame. The vertical in the side view is the unit normal along BA + BC + BF. Horizontal axis is opposite the projected BA turned by -0.19 radians around that normal. Both views use 195 units per contact. -->
+<rect width="1000" height="926" fill="#fbfaf6"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#172f3a">
+<text x="46.000" y="54.000" font-size="35" font-weight="700" text-anchor="start" fill="#172f3a">Three directions, two planes</text>
+<text x="46.000" y="88.000" font-size="21" font-weight="400" text-anchor="start" fill="#172f3a">Nine stations reconstructed from transmitted colour. Both views use the same scale.</text>
+<line x1="46.000" y1="114.000" x2="954.000" y2="114.000" stroke="#c2cecb" stroke-width="1"/>
+<text x="46.000" y="154.000" font-size="23" font-weight="700" text-anchor="start" fill="#172f3a">From above</text>
+<circle cx="62.000" cy="199.000" r="10" fill="#007464" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="84.000" y="205.000" font-size="20" font-weight="600" text-anchor="start" fill="#007464">A, C, E, F, G</text>
+<circle cx="62.000" cy="233.000" r="10" fill="#205888" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="84.000" y="239.000" font-size="20" font-weight="600" text-anchor="start" fill="#205888">B, D, H, I</text>
+<line x1="52.000" y1="285.000" x2="99.000" y2="285.000" stroke="#71868e" stroke-width="4"/>
+<text x="115.000" y="292.000" font-size="19" font-weight="500" text-anchor="start" fill="#172f3a">Enrolled contact</text>
+<line x1="52.000" y1="323.000" x2="99.000" y2="323.000" stroke="#bb492a" stroke-width="4" stroke-dasharray="8 8"/>
+<text x="115.000" y="330.000" font-size="19" font-weight="500" text-anchor="start" fill="#172f3a">Measured FI distance</text>
+<text x="46.000" y="704.000" font-size="21" font-weight="500" text-anchor="start" fill="#172f3a">F and I are one contact length apart. The signal passes through B, C, D and G.</text>
+<line x1="46.000" y1="732.000" x2="954.000" y2="732.000" stroke="#c2cecb" stroke-width="1"/>
+<text x="46.000" y="773.000" font-size="23" font-weight="700" text-anchor="start" fill="#172f3a">From the side</text>
+<text x="954.000" y="773.000" font-size="20" font-weight="400" text-anchor="end" fill="#334e58">Plane spacing of 0.18759 contact lengths</text>
+<g id="top">
+<line x1="90.000" y1="384.263" x2="278.091" y2="420.436" stroke="#71868e" stroke-width="4"/>
+<line x1="278.091" y1="420.436" x2="403.464" y2="275.631" stroke="#71868e" stroke-width="4"/>
+<line x1="278.091" y1="420.436" x2="340.810" y2="601.415" stroke="#71868e" stroke-width="4"/>
+<line x1="403.464" y1="275.631" x2="591.556" y2="311.805" stroke="#71868e" stroke-width="4"/>
+<line x1="591.556" y1="311.805" x2="716.928" y2="167.000" stroke="#71868e" stroke-width="4"/>
+<line x1="591.556" y1="311.805" x2="654.274" y2="492.784" stroke="#71868e" stroke-width="4"/>
+<line x1="654.274" y1="492.784" x2="528.901" y2="637.589" stroke="#71868e" stroke-width="4"/>
+<line x1="654.274" y1="492.784" x2="842.365" y2="528.957" stroke="#71868e" stroke-width="4"/>
+<line x1="340.810" y1="601.415" x2="528.901" y2="637.589" stroke="#bb492a" stroke-width="4" stroke-dasharray="8 8"/>
+<circle cx="90.000" cy="384.263" r="22" fill="#007464" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="90.000" y="391.763" font-size="22" font-weight="700" text-anchor="middle" fill="white">A</text>
+<circle cx="278.091" cy="420.436" r="22" fill="#205888" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="278.091" y="427.936" font-size="22" font-weight="700" text-anchor="middle" fill="white">B</text>
+<circle cx="403.464" cy="275.631" r="22" fill="#007464" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="403.464" y="283.131" font-size="22" font-weight="700" text-anchor="middle" fill="white">C</text>
+<circle cx="591.556" cy="311.805" r="22" fill="#205888" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="591.556" y="319.305" font-size="22" font-weight="700" text-anchor="middle" fill="white">D</text>
+<circle cx="716.928" cy="167.000" r="22" fill="#007464" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="716.928" y="174.500" font-size="22" font-weight="700" text-anchor="middle" fill="white">E</text>
+<circle cx="340.810" cy="601.415" r="22" fill="#007464" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="340.810" y="608.915" font-size="22" font-weight="700" text-anchor="middle" fill="white">F</text>
+<circle cx="654.274" cy="492.784" r="22" fill="#007464" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="654.274" y="500.284" font-size="22" font-weight="700" text-anchor="middle" fill="white">G</text>
+<circle cx="842.365" cy="528.957" r="22" fill="#205888" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="842.365" y="536.457" font-size="22" font-weight="700" text-anchor="middle" fill="white">H</text>
+<circle cx="528.901" cy="637.589" r="22" fill="#205888" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="528.901" y="645.089" font-size="22" font-weight="700" text-anchor="middle" fill="white">I</text>
+</g>
+<g id="edge">
+<line x1="46.000" y1="823.419" x2="919.000" y2="823.419" stroke="#007464" stroke-width="1.7"/>
+<line x1="46.000" y1="860.000" x2="919.000" y2="860.000" stroke="#205888" stroke-width="1.7"/>
+<line x1="925.000" y1="823.419" x2="925.000" y2="860.000" stroke="#223e4c" stroke-width="2"/>
+<line x1="918.000" y1="823.419" x2="932.000" y2="823.419" stroke="#223e4c" stroke-width="2"/>
+<line x1="918.000" y1="860.000" x2="932.000" y2="860.000" stroke="#223e4c" stroke-width="2"/>
+<line x1="90.000" y1="823.419" x2="278.091" y2="860.000" stroke="#71868e" stroke-width="2.6"/>
+<line x1="278.091" y1="860.000" x2="403.464" y2="823.419" stroke="#71868e" stroke-width="2.6"/>
+<line x1="278.091" y1="860.000" x2="340.810" y2="823.419" stroke="#71868e" stroke-width="2.6"/>
+<line x1="403.464" y1="823.419" x2="591.556" y2="860.000" stroke="#71868e" stroke-width="2.6"/>
+<line x1="591.556" y1="860.000" x2="716.928" y2="823.419" stroke="#71868e" stroke-width="2.6"/>
+<line x1="591.556" y1="860.000" x2="654.274" y2="823.419" stroke="#71868e" stroke-width="2.6"/>
+<line x1="654.274" y1="823.419" x2="528.901" y2="860.000" stroke="#71868e" stroke-width="2.6"/>
+<line x1="654.274" y1="823.419" x2="842.365" y2="860.000" stroke="#71868e" stroke-width="2.6"/>
+<line x1="340.810" y1="823.419" x2="528.901" y2="860.000" stroke="#bb492a" stroke-width="2.6" stroke-dasharray="8 8"/>
+<circle cx="90.000" cy="823.419" r="18" fill="#007464" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="90.000" y="829.919" font-size="18" font-weight="700" text-anchor="middle" fill="white">A</text>
+<circle cx="278.091" cy="860.000" r="18" fill="#205888" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="278.091" y="866.500" font-size="18" font-weight="700" text-anchor="middle" fill="white">B</text>
+<circle cx="403.464" cy="823.419" r="18" fill="#007464" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="403.464" y="829.919" font-size="18" font-weight="700" text-anchor="middle" fill="white">C</text>
+<circle cx="591.556" cy="860.000" r="18" fill="#205888" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="591.556" y="866.500" font-size="18" font-weight="700" text-anchor="middle" fill="white">D</text>
+<circle cx="716.928" cy="823.419" r="18" fill="#007464" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="716.928" y="829.919" font-size="18" font-weight="700" text-anchor="middle" fill="white">E</text>
+<circle cx="340.810" cy="823.419" r="18" fill="#007464" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="340.810" y="829.919" font-size="18" font-weight="700" text-anchor="middle" fill="white">F</text>
+<circle cx="654.274" cy="823.419" r="18" fill="#007464" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="654.274" y="829.919" font-size="18" font-weight="700" text-anchor="middle" fill="white">G</text>
+<circle cx="842.365" cy="860.000" r="18" fill="#205888" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="842.365" y="866.500" font-size="18" font-weight="700" text-anchor="middle" fill="white">H</text>
+<circle cx="528.901" cy="860.000" r="18" fill="#205888" stroke="#fbfaf6" stroke-width="2.5"/>
+<text x="528.901" y="866.500" font-size="18" font-weight="700" text-anchor="middle" fill="white">I</text>
+</g>
+</g></svg>

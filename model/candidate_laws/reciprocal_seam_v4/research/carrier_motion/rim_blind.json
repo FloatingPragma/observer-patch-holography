@@ -1,0 +1,51 @@
+{
+ "scope": "Interior gains at the three masked questions conditional on terminal placement and the grid setting. Equal letter weights. No counts from the changed exterior. The applied survey is specified at the generator.",
+ "source": {
+  "level": 2,
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "sealed": 320,
+  "pilot_sha256": "43dd3f393de32a208daca76dbe4960062a882137d6412ef9a5736a1b1d51ec98",
+  "held_19_sha256": "b80abd8269db4b760be53f9ecd1fa7fbc5d30337c31b2208bd3eeb722ec5bdcd"
+ },
+ "scale": 1000000000,
+ "reference_area": 205.0,
+ "reference_outside_by_holder": [
+  0.0,
+  0.22777777777777777,
+  0.49060763888888886,
+  0.6277083333333333,
+  0.46659722222222216
+ ],
+ "reference_outside_rate": 0.38120045945280334,
+ "exterior_probability_per_area_by_holder": [
+  0.0,
+  0.0011111111111111111,
+  0.002638888888888889,
+  0.00375,
+  0.002638888888888889
+ ],
+ "later_frequency_units": [
+  169458013,
+  130215228,
+  177836584,
+  247026118,
+  275464057
+ ],
+ "later_interior": {
+  "reed": {
+   "nonblank_units": 565492138
+  },
+  "ash": {
+   "nonblank_units": 613104211
+  },
+  "oak": {
+   "nonblank_units": 599500762
+  }
+ },
+ "holder_error": 2e-05,
+ "nonblank_error": 1e-05
+}

@@ -1,0 +1,326 @@
+{
+ "scope": "2a and 2b. Simulated sharp sign and terminal trials on the same six holders. No survey result is supplied by the rate comparison. The proper chord ratio and conditional access are hypotheses.",
+ "release": "20261203-electric-seams-v1",
+ "entry": "1235",
+ "holders": [
+  1370901816,
+  1370901768,
+  1370899716,
+  1370899719,
+  1370899718,
+  1370899724
+ ],
+ "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+ "sha256": {
+  "offset_inputs.json": "ce53e48efe3df159c8b293d4c0f6aa2c9ca0bbc566831960f7755d7d649abe16",
+  "exterior_bins.json": "091153344f9a50179a9efab09cfa0cfb6b84c0f82d9de66f3c2f489ea1899d48",
+  "rim_time.json": "f7be8490eae494dc319b6266266067d5d1a31c0bd125f327b967afd9d2010a21",
+  "guide_scale.json": "1d7acf7e1dd4a2baf27f8ba54a28a153ebafd09b084a7c47bc73aac41ae730c9",
+  "blind_bins.json": "a25cd85384df12c46355290c9676a4a4d76d348e5c02943a054ad0396857ef2c"
+ },
+ "scale": 1048576,
+ "denominator": 21474836480,
+ "per_rate_allowance": 1e-06,
+ "declared_arm_over_rho": 0.03125,
+ "range_test": {
+  "scope": "The stopped field controls supply a plane in the holder 6 calibration. The three rest metrics are supplied alternatives on that plane. No changing clock or area is read from the stopped field.",
+  "twice_gram": [
+   [
+    2,
+    3,
+    5,
+    6,
+    8
+   ],
+   [
+    3,
+    6,
+    9,
+    9,
+    12
+   ],
+   [
+    5,
+    9,
+    14,
+    15,
+    20
+   ],
+   [
+    6,
+    9,
+    15,
+    18,
+    24
+   ],
+   [
+    8,
+    12,
+    20,
+    24,
+    32
+   ]
+  ],
+  "metrics": [
+   {
+    "amplitude": 0.0036769866943359374,
+    "volume_ratio": 1.0,
+    "equatorial_ratio": 1.0,
+    "area_ratio": 0.9996498107910157,
+    "polar_transverse_ratio": 0.9994745781524645
+   },
+   {
+    "amplitude": 0.0,
+    "volume_ratio": 1.0,
+    "equatorial_ratio": 1.0,
+    "area_ratio": 1.0,
+    "polar_transverse_ratio": 1.0
+   },
+   {
+    "amplitude": -0.0036769866943359374,
+    "volume_ratio": 1.0,
+    "equatorial_ratio": 1.0,
+    "area_ratio": 1.0003501892089843,
+    "polar_transverse_ratio": 1.0005251459243556
+   }
+  ]
+ },
+ "trials": {
+  "blank": {
+   "eight_numerators": [
+    2684354560,
+    2684354560,
+    2684354560,
+    2684354560,
+    2684354560,
+    2684354560,
+    2684354560,
+    2684354560
+   ],
+   "class_and_independently_written_letter": [
+    [
+     2684354560,
+     2684354560,
+     2684354560,
+     2684354560
+    ],
+    [
+     2684354560,
+     2684354560,
+     0,
+     0
+    ],
+    [
+     2684354560,
+     0,
+     0,
+     0
+    ],
+    [
+     2684354560,
+     0,
+     0,
+     0
+    ]
+   ],
+   "end_equal_odd_numerators": [
+    8589934592,
+    6442450944
+   ],
+   "blind_forecast": {
+    "relative_loss": 0.0,
+    "rate_allowance_in_loss": 4.2749999999999996e-05,
+    "short_chord_allowance": 8.138020833333333e-05,
+    "remaining_relative_margin": -0.00012413020833333332,
+    "area_ratio_upper_if_calibrated": 1.0001241403108978
+   },
+   "class_probabilities": [
+    0.5,
+    0.25,
+    0.125,
+    0.125
+   ],
+   "interior_gain_nats": 0.0,
+   "mean_log_count_nats": 0.8664339756999316,
+   "excess_if_class_reweighted_nats": -0.0,
+   "interior_only_margin_after_short_chords_nats": -7.051057744953871e-05
+  },
+  "plus_F": {
+   "eight_numerators": [
+    2695669760,
+    2695669760,
+    2689054720,
+    2689054720,
+    2647623680,
+    2647623680,
+    2638213120,
+    2771927040
+   ],
+   "class_and_independently_written_letter": [
+    [
+     2712888320,
+     2702208000,
+     2677176320,
+     2677176320
+    ],
+    [
+     2705648640,
+     2589598720,
+     0,
+     0
+    ],
+    [
+     2638213120,
+     0,
+     0,
+     0
+    ],
+    [
+     2771927040,
+     0,
+     0,
+     0
+    ]
+   ],
+   "end_equal_odd_numerators": [
+    8656781312,
+    6358892544
+   ],
+   "blind_forecast": {
+    "relative_loss": 0.000350189208984375,
+    "rate_allowance_in_loss": 4.2749999999999996e-05,
+    "short_chord_allowance": 8.138020833333333e-05,
+    "remaining_relative_margin": 0.0002260590006510417,
+    "area_ratio_upper_if_calibrated": 0.9997739226011232
+   },
+   "class_probabilities": [
+    0.5014915466308594,
+    0.24657917022705078,
+    0.12285137176513672,
+    0.12907791137695312
+   ],
+   "interior_gain_nats": 0.00019330287137742097,
+   "mean_log_count_nats": 0.866130559871344,
+   "excess_if_class_reweighted_nats": -0.0001101129572102272,
+   "interior_only_margin_after_short_chords_nats": 0.00012279229392788226
+  },
+  "minus_F": {
+   "eight_numerators": [
+    2673039360,
+    2673039360,
+    2679654400,
+    2679654400,
+    2721085440,
+    2721085440,
+    2730496000,
+    2596782080
+   ],
+   "class_and_independently_written_letter": [
+    [
+     2655820800,
+     2666501120,
+     2691532800,
+     2691532800
+    ],
+    [
+     2663060480,
+     2779110400,
+     0,
+     0
+    ],
+    [
+     2730496000,
+     0,
+     0,
+     0
+    ],
+    [
+     2596782080,
+     0,
+     0,
+     0
+    ]
+   ],
+   "end_equal_odd_numerators": [
+    8523087872,
+    6526009344
+   ],
+   "blind_forecast": {
+    "relative_loss": -0.000350189208984375,
+    "rate_allowance_in_loss": 4.2749999999999996e-05,
+    "short_chord_allowance": 8.138020833333333e-05,
+    "remaining_relative_margin": -0.0004743194173177083,
+    "area_ratio_upper_if_calibrated": 1.0004743580206723
+   },
+   "class_probabilities": [
+    0.4985084533691406,
+    0.2534208297729492,
+    0.12714862823486328,
+    0.12092208862304688
+   ],
+   "interior_gain_nats": -0.0004145552094170224,
+   "mean_log_count_nats": 0.8667373915285191,
+   "excess_if_class_reweighted_nats": -0.00011113938082935103,
+   "interior_only_margin_after_short_chords_nats": -0.0004850657868665611
+  },
+  "matched_control": {
+   "eight_numerators": [
+    2706636800,
+    2706636800,
+    2650931200,
+    2650931200,
+    2706636800,
+    2706636800,
+    2790522880,
+    2555904000
+   ],
+   "class_and_independently_written_letter": [
+    [
+     2631925760,
+     2622750720,
+     2730229760,
+     2730229760
+    ],
+    [
+     2713190400,
+     2700083200,
+     0,
+     0
+    ],
+    [
+     2790522880,
+     0,
+     0,
+     0
+    ],
+    [
+     2555904000,
+     0,
+     0,
+     0
+    ]
+   ],
+   "end_equal_odd_numerators": [
+    8589934592,
+    6442450944
+   ],
+   "blind_forecast": {
+    "relative_loss": 0.0,
+    "rate_allowance_in_loss": 4.2749999999999996e-05,
+    "short_chord_allowance": 8.138020833333333e-05,
+    "remaining_relative_margin": -0.00012413020833333332,
+    "area_ratio_upper_if_calibrated": 1.0001241403108978
+   },
+   "class_probabilities": [
+    0.49896240234375,
+    0.2520751953125,
+    0.12994384765625,
+    0.1190185546875
+   ],
+   "interior_gain_nats": -0.00025161867490886003,
+   "mean_log_count_nats": 0.8664339756999316,
+   "excess_if_class_reweighted_nats": -0.0002516186749091389,
+   "interior_only_margin_after_short_chords_nats": -0.0003221292523583987
+  }
+ }
+}

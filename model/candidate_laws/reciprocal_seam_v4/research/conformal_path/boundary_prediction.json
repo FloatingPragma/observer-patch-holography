@@ -1,0 +1,45 @@
+{
+  "domain": "Fully enrolled Level 2. Computed sign means on fresh copies at stops 0 through 4. Bound assumes absolute error 1e-10 per complex log coherence. No empirical noise model.",
+  "vertices_o_a_b_c_d_p_x_y": [
+    0,
+    2,
+    1,
+    4,
+    9,
+    3,
+    10,
+    5
+  ],
+  "direct": [
+    0.9752920496687367,
+    0.5709333432503934
+  ],
+  "A": {
+    "single": 15,
+    "joint": 30,
+    "coefficient_l1": "366/5",
+    "prediction": [
+      0.9752920496687026,
+      0.570933343250391
+    ],
+    "error_bound": 3.214944e-06,
+    "erase_mixed": [
+      0.5835414518643951,
+      0.43866114698306324
+    ]
+  },
+  "B": {
+    "single": 15,
+    "joint": 30,
+    "coefficient_l1": "366/5",
+    "prediction": [
+      0.9752920496687185,
+      0.5709333432503839
+    ],
+    "error_bound": 3.214944e-06,
+    "erase_mixed": [
+      0.5835414518643962,
+      0.4386611469830638
+    ]
+  }
+}

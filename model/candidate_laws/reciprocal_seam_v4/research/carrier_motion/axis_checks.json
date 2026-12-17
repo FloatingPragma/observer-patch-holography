@@ -1,0 +1,173 @@
+{
+ "source": {
+  "release": "20261203-electric-seams-v1",
+  "campaign": "20261213-v4-r13952-01",
+  "seed": 2026120202,
+  "entry": "1235",
+  "manifest_sha256": "da2481fb5502cd5e7dfe3a99d7962a596a7ad33af50034299f46ba4a97ee5c07",
+  "priority_sha256": "7443c922d9d8fcf5551ec9677c648d51e2c3f8f054916eb5f8b45f6513e63a28",
+  "guide_sha256": "1d7acf7e1dd4a2baf27f8ba54a28a153ebafd09b084a7c47bc73aac41ae730c9",
+  "holders": [
+   1370901816,
+   1370901768,
+   1370899716,
+   1370899719,
+   1370899718,
+   1370899724,
+   1370899760
+  ],
+  "balance": {
+   "path": [
+    1370899760,
+    1370899763,
+    1370899762,
+    1370899774
+   ],
+   "visitor": 1370899760,
+   "flux": {
+    "1": [
+     1,
+     2,
+     3
+    ],
+    "5": [
+     -3,
+     -2,
+     -1
+    ]
+   },
+   "price_numerator": 14
+  },
+  "layers": [
+   [
+    [
+     4,
+     5
+    ],
+    [
+     3,
+     0
+    ]
+   ],
+   [
+    [
+     5,
+     6
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "active_flux_at_launch": 0
+ },
+ "bulk_sha256": "ef6ff9b36ecda5aadaadfb4868642bccd739550e2ae90886294c4cca9aa649da",
+ "future_sha256": "bdb3f3c59645d7128a10fd3ea3857f93e8ebdd88215c4770386bbe3b6247f459",
+ "scope": "Fresh simulated, matched releases. All 16807 ordered five-event histories for each of eight launches, checked against two receivers. Five-letter controls are numerical.",
+ "forward": {
+  "ash": {
+   "noncoplanar": 0.20166955583241286,
+   "mean_spatial_volume": 0.018879293622307437,
+   "nonzero_simplex": 0.19554781798759288,
+   "mean_spacetime_volume": 0.018718407657699564
+  },
+  "ash_pooled": {
+   "noncoplanar": 0.20166955583241294,
+   "mean_spatial_volume": 0.018879293622307447,
+   "nonzero_simplex": 0.19554781798759294,
+   "mean_spacetime_volume": 0.018718407657699568
+  },
+  "oak": {
+   "noncoplanar": 0.18868759019157422,
+   "mean_spatial_volume": 0.017969376747457633,
+   "nonzero_simplex": 0.1820094336361997,
+   "mean_spacetime_volume": 0.017219373287436605
+  },
+  "oak_pooled": {
+   "noncoplanar": 0.18868759019157422,
+   "mean_spatial_volume": 0.017969376747457636,
+   "nonzero_simplex": 0.18200943363619976,
+   "mean_spacetime_volume": 0.017219373287436605
+  },
+  "alder": {
+   "noncoplanar": 0.18819870161535768,
+   "mean_spatial_volume": 0.01781967110786461,
+   "nonzero_simplex": 0.18202233199286974,
+   "mean_spacetime_volume": 0.01736609462477696
+  },
+  "larch": {
+   "noncoplanar": 0.19134692567904144,
+   "mean_spatial_volume": 0.018141559286311195,
+   "nonzero_simplex": 0.18485122389966985,
+   "mean_spacetime_volume": 0.01756259199275848
+  },
+  "beech": {
+   "noncoplanar": 0.19127334275215696,
+   "mean_spatial_volume": 0.018131817336425524,
+   "nonzero_simplex": 0.1848056032355035,
+   "mean_spacetime_volume": 0.01756615294379463
+  },
+  "elm": {
+   "noncoplanar": 0.19131051075360123,
+   "mean_spatial_volume": 0.018145944872326396,
+   "nonzero_simplex": 0.18478372604110888,
+   "mean_spacetime_volume": 0.017547377835804925
+  }
+ },
+ "max_error": {
+  "unmonitored_site": 5.985656414964069e-12,
+  "sampled_site": 5.403971784778694e-07,
+  "early_intervention": 6.653289030822407e-13,
+  "path_tv": 4.477512053480256e-12,
+  "site_marginal": 3.161748640678752e-12,
+  "simplex_distribution": 3.959055305813308e-13,
+  "spatial_distribution": 4.086730953645201e-13,
+  "mean_space_time": 3.5072639237299086e-14,
+  "mean_space": 3.5301622736128024e-14,
+  "sampled_path_tv": 6.533000975415014e-07,
+  "current": 1.6955992165890166e-11,
+  "sampled_current": 2.114602838609869e-06,
+  "exchange": 2.12683204381392e-11,
+  "neutral_joint": 7.229147835907668e-12
+ },
+ "uniform_event_bound_at_999_per_1000": 0.0024911072687918696,
+ "prefix_controls": [
+  {
+   "observer": 1370899760,
+   "position_1_at_57": {
+    "first_five_tv": 3.1504813729713405e-15,
+    "all_six_tv": 0.011208504678377404,
+    "later_difference": 0.053800246156798105
+   },
+   "nonzero_simplex": {
+    "first_five_tv": 1.858249387639115e-15,
+    "all_six_tv": 0.012988833716306422,
+    "later_difference": 0.015391923818260454
+   }
+  },
+  {
+   "observer": 1370901816,
+   "position_1_at_57": {
+    "first_five_tv": 1.0209634867368864e-15,
+    "all_six_tv": 0.013589693171987568,
+    "later_difference": 0.06361835296731842
+   },
+   "nonzero_simplex": {
+    "first_five_tv": 2.447013227778531e-15,
+    "all_six_tv": 0.014361832074404886,
+    "later_difference": 0.015116617154177978
+   }
+  }
+ ]
+}

@@ -1,5 +1,13 @@
 # Gravity in the spacetime observers reconstruct together
 
+**Which entropy balances across overlapping regions?** On a [six-holder
+release](row_26/q_union.md) the entropy of the reported charge plus the
+mean log number of compatible split orders is stationary on all 64
+regions. [One common network](row_26/q_submodular.md) can reproduce
+the changes if its internal cuts can move. Ordinary fixed cell unions
+fail. No proper area has been identified. [Returns on both rims](row_27/q_triangle.md)
+show why the endpoint delays matter for an independent survey.
+
 **Can two disjoint teams agree on the source?** Each recovers the
 [same four sharp outcomes](row_26/q_snapshot.md) at one field visit.
 Their scores remove 27 unknown early pulse settings. [A noise

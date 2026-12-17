@@ -1,0 +1,91 @@
+{
+ "scope": "2a and 2b. Compare recording charge once at 152 immediately and one sweep later. All outcomes retained. Read actual colour at sweep five. The round calculation uses uniform region questions in flat material units. Both geometries are fixed across interventions.",
+ "source": {
+  "level": 2,
+  "release": "20261203-electric-seams-v1",
+  "seed": 2026120113,
+  "archive_sha256": "81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb",
+  "manifest_sha256": "1224d7926950ec05890252f9d3f1fd155bd05520b7ec89dd8f98c8635c094594",
+  "index_sha256": "dd98ef3fee08a642666aa16e93f2113458f986dc3bd88e3c99f010314e80107a",
+  "sealed": 320,
+  "pilot_sha256": "43dd3f393de32a208daca76dbe4960062a882137d6412ef9a5736a1b1d51ec98",
+  "held_19_sha256": "b80abd8269db4b760be53f9ecd1fa7fbc5d30337c31b2208bd3eeb722ec5bdcd"
+ },
+ "input_sha256": {
+  "lap_record.json": "a039cc44a92d66a666a506100044613330196e201b11a4bcafada09e1fe53256",
+  "rim_boxes.json": "ade365ea9333c0dfb9b72bc2a3774ce78f9480030fc74e5e891f67559e0dc3b3",
+  "rim_positions.json": "1bfbc05e517766254bdb37a53a03160db463eb6ab0801b1254cb386bbe5729d4"
+ },
+ "probabilities": [
+  [
+   0.18416271839432324,
+   0.12977452054978286,
+   0.0932514897448896,
+   0.1817796528462215,
+   0.4110316184647828
+  ],
+  [
+   0.16945801308275227,
+   0.1302152279981681,
+   0.17783658374462874,
+   0.24702611819984324,
+   0.2754640569746078
+  ]
+ ],
+ "reweighting": [
+  [
+   1.0859961328968142,
+   1.5411345705821962,
+   2.1447378540240476,
+   1.1002331496869577,
+   0.4865805719448223
+  ],
+  [
+   1.1802333590582879,
+   1.5359186715305961,
+   1.1246279915453037,
+   0.8096309874334856,
+   0.7260475366426334
+  ]
+ ],
+ "largest_multiplier": 2.1447378540240476,
+ "controls": {
+  "middle_box": {
+   "by_holder": [
+    0.0,
+    0.22777777777777777,
+    0.49060763888888886,
+    0.6277083333333333,
+    0.46659722222222216
+   ],
+   "unmatched_nats": [
+    0.41879150920077923,
+    0.43999338499273394
+   ],
+   "matched_nats": [
+    0.3982889155282153,
+    0.3982889155282153
+   ]
+  },
+  "round_flat": {
+   "by_holder": [
+    0.0,
+    0.3671874999999999,
+    0.6236438495896767,
+    0.7283293702315428,
+    0.5275262326218634
+   ],
+   "unmatched_nats": [
+    0.49990453910748156,
+    0.5316745036424795
+   ],
+   "matched_nats": [
+    0.49364757894885525,
+    0.49364757894885525
+   ]
+  }
+ },
+ "common_slope_box": 0.002227741585354778,
+ "common_21_area_loss_nats": 0.04678257329245037,
+ "common_slope_round_flat": 0.007426357480246021
+}

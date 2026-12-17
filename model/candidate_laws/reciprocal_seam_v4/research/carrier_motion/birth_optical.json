@@ -1,0 +1,94 @@
+{
+ "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+ "inputs": {
+  "birth_beat_signs.json": "9f6ee8c05be6862221208b43ba785e65c2dacc30c1725d2f1296c21002d6254f",
+  "birth_paths_signs.json": "2c9971de36b5ca5fb60421708e650a7a0666ad3eb53aae225a8b155d3176a949"
+ },
+ "scope": "The forecast assumes the same modular parameter on the optical current and the end clock. The control tests only the bare BC return at one fixed width.",
+ "marks": [
+  74,
+  25,
+  98,
+  31
+ ],
+ "panels": [
+  {
+   "home": 1597171498,
+   "forecast": {
+    "second_over_first": [
+     9.724506221188592e-08,
+     1.036157442939315e-07
+    ],
+    "third_over_first": [
+     9.456603044201425e-15,
+     1.073622357802708e-14
+    ],
+    "negative_phase_at_reduced_width": [
+     1.5428639807644458,
+     1.6063079648657836
+    ]
+   },
+   "control": {
+    "bare": [
+     1.0,
+     0.24978065863306,
+     0.0147063590037,
+     0.08502980440794
+    ],
+    "first_in_widths": [
+     1.0004388753031008,
+     1.000438875303181
+    ],
+    "predicted_two": [
+     0.24978060684791542,
+     0.24978061003189742
+    ],
+    "two": [
+     0.014706359003680001,
+     0.01470635900372
+    ],
+    "two_miss": 0.23507424784419542,
+    "three_minus_two_lower": 0.0703234454042
+   }
+  },
+  {
+   "home": 1597171516,
+   "forecast": {
+    "second_over_first": [
+     9.72450626134387e-08,
+     1.036157438690828e-07
+    ],
+    "third_over_first": [
+     9.456603122299488e-15,
+     1.0736223489985037e-14
+    ],
+    "negative_phase_at_reduced_width": [
+     1.5428639848921222,
+     1.6063079607681359
+    ]
+   },
+   "control": {
+    "bare": [
+     1.0,
+     0.24978065863306,
+     0.0147063590037,
+     0.08502980440794
+    ],
+    "first_in_widths": [
+     1.0004388753031008,
+     1.000438875303181
+    ],
+    "predicted_two": [
+     0.24978060684791564,
+     0.2497806100318972
+    ],
+    "two": [
+     0.014706359003680001,
+     0.01470635900372
+    ],
+    "two_miss": 0.23507424784419564,
+    "three_minus_two_lower": 0.0703234454042
+   }
+  }
+ ]
+}

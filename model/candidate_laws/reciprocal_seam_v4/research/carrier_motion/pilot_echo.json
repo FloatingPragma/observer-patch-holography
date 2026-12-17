@@ -1,0 +1,72 @@
+{
+ "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+ "cut_sha256": "b2c1d67291a4c2a9d1a6dc236c629e008d6dd20a085c2d77a2e3e4e998dd6b93",
+ "input_sha256": "a1d80d608181bac591d21b1a6b5dd80acd4839f897d911868db033f2e5d7502e",
+ "receiver": 1549354425,
+ "positive_cut_results": [
+  [
+   1.70130161670408,
+   0.85065080835204
+  ],
+  [
+   1.70130161670408,
+   0.85065080835204
+  ],
+  [
+   1.70130161670408,
+   0.85065080835204
+  ]
+ ],
+ "C_radius_over_R": 0.25,
+ "C_round_trip_in_R_over_c": 0.5108256237659906,
+ "C_interval": [
+  0.24,
+  0.26
+ ],
+ "D_from_ports": {
+  "radius_ratio": 1.7013016167040798,
+  "angle_degrees": 31.71747441146101,
+  "D_round_trip_in_R_over_c": 0.9083514601438302,
+  "time_ratio": 1.7782026153017458,
+  "ratio_limits": [
+   1.771364945435843,
+   1.7854916710869253
+  ],
+  "C_radius_fraction_at_D_horizon": 0.5877852522924731
+ },
+ "D_from_field": {
+  "radius_ratio": 2.0,
+  "angle_degrees": 0.0,
+  "D_round_trip_in_R_over_c": 1.0986122886681098,
+  "time_ratio": 2.150660103087124,
+  "ratio_limits": [
+   2.1365996261180213,
+   2.1658081446590063
+  ],
+  "C_radius_fraction_at_D_horizon": 0.5
+ },
+ "disjoint_if_absolute_ratio_error_below": 0.17555397751554802,
+ "measured_mark_times": [
+  2,
+  3
+ ],
+ "mark_ratio": 1.5,
+ "growth_controls": {
+  "flat": {
+   "r3_over_r1": 3.0,
+   "first_rate_squared": 1.0,
+   "r1_over_R_squared": 0.0
+  },
+  "quarter_horizon": {
+   "r3_over_r1": 2.5789473684210527,
+   "first_rate_squared": 0.9375,
+   "r1_over_R_squared": 0.06250000000000001
+  },
+  "linear_area_forecast": {
+   "r3_over_r1": 1.5224077499274828,
+   "first_rate_squared": 0.5857864376269051,
+   "r1_over_R_squared": 0.414213562373095
+  },
+  "linear_area_actual_r3_over_r1": 1.7320508075688772
+ }
+}

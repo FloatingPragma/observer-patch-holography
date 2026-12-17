@@ -1,0 +1,55 @@
+{
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "unpacked_sha256": "e266ebe1b5ce04a48008d7dcea39ccad27cde4236510a81f058852c7f81209c4",
+  "banks": [
+    {
+      "team": "ACE",
+      "bearings": 512,
+      "anchor_least_eigenvalue": 0.0014479107892922502,
+      "max_central_echo_error": 1.6129209079451812e-11,
+      "anchor_gram_det": 4.73925244115741e-06,
+      "max_shift_error": 1.5033738143266362e-12,
+      "max_held_distance_error": 1.3798101550221986e-11,
+      "max_held_pulse_error": 8.039524601599624e-11,
+      "held_pairs": 24,
+      "motion_error": 3.595772631833396e-11,
+      "matched_twelve": {
+        "bearings": 12,
+        "anchor_least_eigenvalue": 0.001422959191596225,
+        "max_central_echo_error": 0.00012255891306178768,
+        "anchor_gram_det": 4.6585795419221385e-06,
+        "max_shift_error": 1.0291398557672055e-05,
+        "max_held_distance_error": 0.0008016276096200481,
+        "max_held_pulse_error": 1.2521696409847876,
+        "held_pairs": 24,
+        "motion_error": 0.00027566722577699167
+      },
+      "rescaled_coordinate_error": 8.14542645519884e-11
+    },
+    {
+      "team": "BD",
+      "bearings": 512,
+      "anchor_least_eigenvalue": 0.0014479107892922502,
+      "max_central_echo_error": 1.6129209079451812e-11,
+      "anchor_gram_det": 4.73925244115741e-06,
+      "max_shift_error": 1.5033738143266362e-12,
+      "max_held_distance_error": 1.3791051634015616e-11,
+      "max_held_pulse_error": 8.024692021990631e-11,
+      "held_pairs": 24,
+      "motion_error": 3.5980999979376943e-11,
+      "matched_twelve": {
+        "bearings": 12,
+        "anchor_least_eigenvalue": 0.001422959191596225,
+        "max_central_echo_error": 0.00012255891306178768,
+        "anchor_gram_det": 4.6585795419221385e-06,
+        "max_shift_error": 1.0291398557672055e-05,
+        "max_held_distance_error": 0.0008016276096200481,
+        "max_held_pulse_error": 1.2521696409847876,
+        "held_pairs": 24,
+        "motion_error": 0.0002756672240470265
+      },
+      "rescaled_coordinate_error": 8.175186025451522e-11
+    }
+  ],
+  "team_gap": 1.6732595337472276e-13
+}

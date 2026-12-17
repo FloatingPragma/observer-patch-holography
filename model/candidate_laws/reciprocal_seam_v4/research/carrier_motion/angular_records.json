@@ -1,0 +1,41 @@
+{
+  "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+  "links_sha256": "121fd5fa1319699d1c54e5eb01de7e23279e71c60c644421071e7b7a1accf649",
+  "records_sha256": "70e754978762712a0ccde9769de990bd06b482986d8a11d2045ceb295d6a4330",
+  "orders": [
+    6,
+    12,
+    24,
+    48
+  ],
+  "grid": 10000000000,
+  "arms": [
+    "left",
+    "right_filtered"
+  ],
+  "stops": [
+    "0.3",
+    "0.7",
+    "1.3",
+    "1.7",
+    "2.3",
+    "2.7",
+    "3.3",
+    "3.7",
+    "4.3",
+    "4.7",
+    "5.3",
+    "5.7",
+    "6.3",
+    "6.7",
+    "7.3",
+    "7.7",
+    "8.3",
+    "8.7"
+  ],
+  "answers": [
+    "positive",
+    "negative"
+  ],
+  "missing": "grid less the sum of the two frequencies"
+}

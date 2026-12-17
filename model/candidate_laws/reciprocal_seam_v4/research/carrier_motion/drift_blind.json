@@ -1,0 +1,211 @@
+{
+ "release": "20261203-electric-seams-v1",
+ "run": "level202-r3000",
+ "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+ "guide": [
+  1597171498,
+  1597171509,
+  1597171517,
+  1597171519,
+  1597171516
+ ],
+ "seed": 2026120202,
+ "pulse_seed": 202612160731,
+ "source": "Marked strict birth and replica pulse trains, using the regular planar scalar and supplied local controls at the stopped sightings.",
+ "paths_sha256": "2c9971de36b5ca5fb60421708e650a7a0666ad3eb53aae225a8b155d3176a949",
+ "pilots_sha256": "b16b40e62a2afa8a4662af352dbaa9e41eef9545bdfe04d38ad07f3bcf1c4d4e",
+ "pulse_taps_sha256": "9e0c8fdb3fedb4171c322c5fe19b2d198077852f87d07af958d5a1aad0a4ef13",
+ "times": [
+  4,
+  5,
+  8,
+  15,
+  32
+ ],
+ "absolute_reading_error": 1e-13,
+ "homes": [
+  {
+   "anchors": [
+    0,
+    1,
+    2
+   ],
+   "base_squared_ranges": [
+    0.0,
+    1.1664000000143018,
+    3.3760598755820754,
+    7.918519751184659,
+    9.805794595605422
+   ],
+   "minimum_separation": 0.32238503114701267,
+   "launch_error": 3.9191098432339427e-10,
+   "sum_error": 1.968178685258705e-08,
+   "clock_calibration": [
+    [
+     1,
+     0.8518518518434299,
+     -0.23648148147825204,
+     2.4397706077650128e-11,
+     3.0453865239697945e-08
+    ],
+    [
+     2,
+     1.0555555555594776,
+     -0.04694444444351664,
+     2.726907588623817e-11,
+     1.1089402681157544e-08
+    ]
+   ],
+   "plane_position_error": 1.681876451120918e-06,
+   "position_error": 9.70716821181098e-06,
+   "unseen_arm_bound": 0.0027152973149812162,
+   "least_half_extent": 0.45935024723077744,
+   "early": {
+    "predictions": 12816,
+    "detections": 2621,
+    "min_margin": 7.834823153835831e-05,
+    "single_arrival_excluded": 3346
+   }
+  },
+  {
+   "anchors": [
+    0,
+    1,
+    2
+   ],
+   "base_squared_ranges": [
+    0.0,
+    0.8130445979601483,
+    2.9416229898213944,
+    4.065222989773154,
+    9.445979773386648
+   ],
+   "minimum_separation": 0.3105554019916119,
+   "launch_error": 3.994700031715628e-10,
+   "sum_error": 2.0199767451199797e-08,
+   "clock_calibration": [
+    [
+     1,
+     0.9622641509185249,
+     0.11198113208004755,
+     3.4427877215748026e-11,
+     4.0054930053919154e-08
+    ],
+    [
+     2,
+     0.9056603773435755,
+     -0.07754716980745428,
+     3.245470558965735e-11,
+     1.2713875929432263e-08
+    ]
+   ],
+   "plane_position_error": 3.4491503459835053e-06,
+   "position_error": 2.0109185295818782e-05,
+   "unseen_arm_bound": 0.0038758358149209924,
+   "least_half_extent": 0.4508424895102877,
+   "early": {
+    "predictions": 12816,
+    "detections": 4508,
+    "min_margin": 0.00012021518923610706,
+    "single_arrival_excluded": 2906
+   }
+  }
+ ],
+ "matched": {
+  "receipts": [
+   7,
+   9,
+   4
+  ],
+  "permutation": [
+   4,
+   3,
+   2,
+   1,
+   0
+  ],
+  "clock_rows": [
+   454,
+   2102
+  ],
+  "rate": 0.9814814814810097,
+  "rate_error": 3.0598186975161022e-09,
+  "shift": -0.20268518518413306,
+  "max_time_residual": 2.6734697788910466e-11,
+  "axes": [
+   [
+    -0.5257311120311629,
+    -0.8506508084064088,
+    0.0
+   ],
+   [
+    0.8506508084064088,
+    -0.5257311120311629,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "origin": [
+   1.4589648354923057,
+   2.7050695707485315,
+   0.0
+  ],
+  "max_position_difference": 2.0498560437430885e-10
+ },
+ "trajectory": {
+  "velocity_error_per_home": [
+   0.0012073534229360477,
+   0.0011932557176844107
+  ],
+  "max_velocity_difference": 8.451207548549931e-06,
+  "max_direction_difference": 1.626165432231729e-10,
+  "bearing_error_per_home": [
+   4.1134046418121974e-05,
+   8.682029256107062e-05
+  ],
+  "common_modular_intervals": [
+   [
+    2.5590177332096515,
+    2.5703596907361916
+   ],
+   [
+    2.558956554358594,
+    2.5703308924454875
+   ],
+   [
+    5.118635153788382,
+    5.140095333993424
+   ]
+  ],
+  "least_certified_singular_value": 0.018125288344789398,
+  "nonplanar": 1196,
+  "sightings": 12816,
+  "secants": 9612,
+  "velocities": 7968
+ },
+ "electric": {
+  "permutation": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "separate_ordered_histories": 3204,
+  "different_pair_paths": 365,
+  "matched_copies": 281474976710656,
+  "next_permutation_rejects_at_least": 142345829346332,
+  "next_total_variation": 0.5057139750389155,
+  "material_units_per_home": 0.9259259259268192,
+  "largest_range_difference": 6.737199687023576e-11,
+  "nonplanar_weight": 0.41797627950057503
+ },
+ "after_reveal_launch_errors": [
+  1.5199314029601396e-11,
+  1.6078249842621517e-11
+ ]
+}

@@ -1,0 +1,210 @@
+{
+  "scope": "2a. Neutral sector of registered v4. Simulated terminal copies at four local homes. Joint reading requires the proposed common appointments, no time unit inferred.",
+  "source": {
+    "run": "level202-r3000",
+    "release": "20261203-electric-seams-v1",
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "seed": 2026120202,
+    "inputs": {
+      "strand_chart.json": "63b2253c1f1c95d4955d876589801bb5530983976b4cd441b6259bb0e9f0bbad",
+      "rail_signals.json": "955b80896fcce3fae101a4484d2a89b6788e2ac0f6865585b939691db586dbac",
+      "rail_flux.json": "6236176755ea7648bbc37a6c70cabfb46d233137b1fc6bc2abf1d2976477eb7d",
+      "rail_response.json": "0f69d3bf6f0fc45cbd09de0ffa754004f4e9a1e130b06aef7464296889b5016b",
+      "q_conserved.json": "07c46033fe7ba536f4e5cc45969c81c8b0393a78acc7ba918343a65ce47814c2",
+      "q_weights.json": "a793290758f2abd3c0c8ce74e1d09103f009090dbcdc0dcc7e7931920a465953"
+    },
+    "shot": 0
+  },
+  "inputs": {
+    "rail_scatter.json": "f4ff8940d0962ab34c4502c46592eab960d375843d8d04765ccc1774103c8caf",
+    "../../dynamics.py": "23e1387e6a95dd451222821df3fa17fb4aacb36c1f1f78fa3013ef4d74098e0a"
+  },
+  "seed": 2026121681,
+  "trials": 1048576,
+  "centre_probability": [
+    "0",
+    "1/2",
+    "1/4",
+    "5/8",
+    "1/16",
+    "1/32",
+    "17/64",
+    "41/128",
+    "145/256"
+  ],
+  "gap": "1/64",
+  "rows": [
+    {
+      "neutral_path": [
+        1597177420,
+        1597177409,
+        1597177411
+      ],
+      "home_counts": [
+        335261,
+        594105,
+        262083,
+        524472,
+        278176,
+        0,
+        32612,
+        654941,
+        65646
+      ],
+      "decoded": [
+        7,
+        8,
+        2,
+        1,
+        6,
+        0,
+        5,
+        3,
+        4
+      ],
+      "truth": [
+        7,
+        8,
+        2,
+        1,
+        6,
+        0,
+        5,
+        3,
+        4
+      ],
+      "max_error": "611/1048576"
+    },
+    {
+      "neutral_path": [
+        1597177413,
+        1597177415,
+        1597177412
+      ],
+      "home_counts": [
+        594072,
+        654615,
+        0,
+        523944,
+        336181,
+        66001,
+        32770,
+        261734,
+        278374
+      ],
+      "decoded": [
+        8,
+        3,
+        0,
+        1,
+        7,
+        4,
+        5,
+        2,
+        6
+      ],
+      "truth": [
+        8,
+        3,
+        0,
+        1,
+        7,
+        4,
+        5,
+        2,
+        6
+      ],
+      "max_error": "745/1048576"
+    },
+    {
+      "neutral_path": [
+        1597176963,
+        1597176962,
+        1597177729
+      ],
+      "home_counts": [
+        523484,
+        65616,
+        655425,
+        594575,
+        261970,
+        279279,
+        32912,
+        0,
+        335505
+      ],
+      "decoded": [
+        1,
+        4,
+        3,
+        8,
+        2,
+        6,
+        5,
+        0,
+        7
+      ],
+      "truth": [
+        1,
+        4,
+        3,
+        8,
+        2,
+        6,
+        5,
+        0,
+        7
+      ],
+      "max_error": "201/262144"
+    },
+    {
+      "neutral_path": [
+        1597174094,
+        1597174089,
+        1597174091
+      ],
+      "home_counts": [
+        336032,
+        32898,
+        593138,
+        65693,
+        655057,
+        525095,
+        262783,
+        0,
+        279020
+      ],
+      "decoded": [
+        7,
+        5,
+        8,
+        4,
+        3,
+        1,
+        2,
+        0,
+        6
+      ],
+      "truth": [
+        7,
+        5,
+        8,
+        4,
+        3,
+        1,
+        2,
+        0,
+        6
+      ],
+      "max_error": "807/1048576"
+    }
+  ],
+  "two_site_control": [
+    "1",
+    "1/2",
+    "0",
+    "1/2",
+    "1"
+  ],
+  "nonselective_centre_measurement_after_one_at_three": "3/8"
+}

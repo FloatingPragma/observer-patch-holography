@@ -1,0 +1,275 @@
+{
+  "source": {
+    "release": "20261203-electric-seams-v1",
+    "run": "level202-r3000",
+    "seed": 2026120202,
+    "shot": 0,
+    "manifest_sha256": "4c394867bb29e6f11a783817708eb7e04e65405d9b2185c72eda04bb01a3bb47",
+    "trace_sha256": "a71b1a979ffde4db89ca52dccc89ef3e5367af75c05ffe04e9b40208066e6056",
+    "listeners": {
+      "near": [
+        1597173408,
+        1597173411
+      ],
+      "far": [
+        1597173328,
+        1597173456
+      ],
+      "isolated": [
+        1597173337,
+        1597173339
+      ],
+      "connected": [
+        1597173384,
+        1597173432
+      ]
+    }
+  },
+  "inputs": {
+    "field/readings.json": "8012a90e38cede933b6b5ce6611320d3847016d36e198aa8466830be8a85958d",
+    "free_modes/modes.json": "b98b56353ce5d1aa4c0286e54d5aa2f2e1a53621ec528b9d9819c5ab5c096598",
+    "free_modes/rest_term/readings.json": "cca98b8033c2fb4a6766664e32a1976b1b998796ca30490c7f9b0a72f21ec150",
+    "free_modes/changed.json": "3765f0b0c17d09753f2b13cbe3e02f2de875a2a2f94cf2503c7546e3ced064cc"
+  },
+  "scope": "2a. Free electric changes on one 193-link cut with zero initial magnetic field. Near and Far archived for the reference. Extra listeners, closed pilots and changed launches are follow-ups. Visits order the comparison, with no proper time assigned.",
+  "calibration": {
+    "circuits": 27,
+    "links": 193,
+    "visits": 2,
+    "max_circulation_row_sum": 11,
+    "simple_spectrum": true,
+    "blind_eigenvalues": [
+      6,
+      7
+    ],
+    "joint_rank": 25,
+    "four_tap_rank_at_12_and_13": [
+      26,
+      27
+    ],
+    "static_dimension_before_constraints": 166
+  },
+  "decoders": {
+    "near": {
+      "scaled_determinant": "168652012971153031077300457660910505763968",
+      "delayed": {
+        "visits": [
+          2,
+          133,
+          149,
+          239,
+          264,
+          374,
+          499,
+          551,
+          606,
+          685,
+          721,
+          740,
+          765,
+          840,
+          891,
+          906,
+          978,
+          1000,
+          1189,
+          1282,
+          1318,
+          1325,
+          1413,
+          1459,
+          1493
+        ],
+        "residual_upper_billionths": 8,
+        "inverse_norm_upper": 571,
+        "integer_curl_abs_noise_strict_millionths": 79
+      }
+    },
+    "far": {
+      "scaled_determinant": "161223779303339812490754383279433215081262",
+      "delayed": {
+        "visits": [
+          2,
+          40,
+          89,
+          137,
+          153,
+          287,
+          309,
+          403,
+          418,
+          471,
+          520,
+          586,
+          756,
+          765,
+          831,
+          871,
+          887,
+          971,
+          993,
+          1101,
+          1246,
+          1332,
+          1356,
+          1379,
+          1429
+        ],
+        "residual_upper_billionths": 11,
+        "inverse_norm_upper": 802,
+        "integer_curl_abs_noise_strict_millionths": 56
+      }
+    }
+  },
+  "records": {
+    "reference": {
+      "recovered_signed_circulations": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        -3,
+        0,
+        0,
+        -3,
+        0,
+        3,
+        0,
+        0,
+        3,
+        0,
+        -3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra_first_scaled": [
+        0,
+        0
+      ],
+      "predicted_nonzero_links": 116,
+      "held_per_decoder": 10009
+    },
+    "minus": {
+      "recovered_signed_circulations": [
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        -3,
+        0,
+        0,
+        -3,
+        0,
+        3,
+        0,
+        0,
+        3,
+        0,
+        -3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra_first_scaled": [
+        -3,
+        0
+      ],
+      "predicted_nonzero_links": 122,
+      "held_per_decoder": 10009
+    },
+    "plus": {
+      "recovered_signed_circulations": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        -3,
+        -3,
+        0,
+        -3,
+        0,
+        3,
+        0,
+        0,
+        3,
+        0,
+        -3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra_first_scaled": [
+        0,
+        0
+      ],
+      "predicted_nonzero_links": 116,
+      "held_per_decoder": 10009
+    },
+    "joint": {
+      "recovered_signed_circulations": [
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        -3,
+        -3,
+        0,
+        -3,
+        0,
+        3,
+        0,
+        0,
+        3,
+        0,
+        -3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra_first_scaled": [
+        -3,
+        0
+      ],
+      "predicted_nonzero_links": 122,
+      "held_per_decoder": 10009
+    }
+  },
+  "verification": "--verify-mount checks the 27 pilots, blank, four 52-visit runs through the Collider and both archived paths through visit 3000. Each receiver withholds 2975 of its own archived changes."
+}
