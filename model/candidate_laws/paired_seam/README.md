@@ -18,6 +18,11 @@ The [Wilson comparison](wilson/README.md) puts a conversion clock
 on the full spin transport of Reciprocal Seam v6. It tests recovery
 of a supplied parity coupling and checks a proposed interaction
 on a four-component cell.
+The [port polarization law](polarization/README.md) replaces the
+supplied coupling with a neutral register at each home. On four
+spheres the observers can weigh an added fermion or a missing one
+in a prepared ground sector. The choice of electromagnetic axis
+and preparation from a random start remain open.
 
 This is an experimental law alongside [Reciprocal Seam v5](../reciprocal_seam_v5/README.md).
 The results below are finite implications and calculated outcome probabilities.

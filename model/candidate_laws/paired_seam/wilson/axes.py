@@ -19,10 +19,17 @@ def observe(g, control, *, tilt=(0, 0, 0), step=0.03, turns=16, origin=0):
     Each trial uses the same axis at preparation and readout. Mix the two
     initial spin directions with equal probability. No receiver is omitted.
     """
-    n = g["n"]
+    h = generator(build_wilson_dirac(g), control, "colour")
+    return pulses(h, tilt=tilt, step=step, turns=turns, origin=origin)
+
+
+def pulses(h, *, tilt, step, turns, origin, bisectors=True):
+    """Clock times matter response, in clock, parity, home and spin order."""
+    n = h.shape[0] // 8
+    if h.shape != (8*n, 8*n):
+        raise ValueError("Incompatible joint detector")
     if not 0 <= origin < n or step <= 0 or not 3 <= turns <= 64:
         raise ValueError("Invalid launch or detector setting")
-    h = generator(build_wilson_dirac(g), control, "colour")
     source = np.zeros((8*n, 4), complex)
     for i in range(4):
         source[2*n*(i // 2) + 2*origin + i % 2, i] = 1
@@ -30,7 +37,9 @@ def observe(g, control, *, tilt=(0, 0, 0), step=0.03, turns=16, origin=0):
     # gate, clock, final parity, receiver and spin, initial parity, initial spin
     states = vectors[1:].reshape(turns, 2, 2, 2*n, 2, 2)
     axes = Rotation.from_rotvec(tilt).as_matrix().T
-    directions = list(axes) + [(axes[i] + axes[j])/sqrt(2) for i, j in PAIRS]
+    directions = list(axes)
+    if bisectors:
+        directions.extend((axes[i] + axes[j])/sqrt(2) for i, j in PAIRS)
     outcomes = []
     for x, y, z in directions:
         _, basis = np.linalg.eigh([[z, x - 1j*y], [x + 1j*y, -z]])
