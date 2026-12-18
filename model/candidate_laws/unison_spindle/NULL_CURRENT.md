@@ -146,3 +146,6 @@ The [angular oscillator](THERMAL.md) and the incoming current
 are different descriptions of overlapping reports. Combining
 their noise or counting them as two independently detected
 holographic channels would require a further joint measurement.
+The [common clock test](CURRENT_CLOCK.md) checks one proposed
+identification against the oscillator commutator and the sealed
+delivery times.

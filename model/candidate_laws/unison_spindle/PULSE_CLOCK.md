@@ -9,6 +9,8 @@ calibrations below. This uses the measured L2 dipole noise.
 It needs no choice of source power. The three pulses and the
 analyser settings require additional apparatus. The recorded
 histories contain no such intervention.
+The [hand paths and resets](HAND_ROUTES.md) show which
+controls a sequence of native exchanges lacks.
 
 [Design and reader](pulse_clock.py) · [Wavefunction check](test_action_clock.py)
 · [Algebra](PulseClock.lean) · [Action and noise](ACTION_CLOCK.md)

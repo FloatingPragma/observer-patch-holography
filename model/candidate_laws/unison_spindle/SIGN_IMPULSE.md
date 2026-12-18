@@ -7,6 +7,8 @@ would give a positive mean in this test. Even a unit transfer
 gain at the primitive action shifts that mean by only 0.673
 native standard deviations. This gives a reason to consider a
 [controlled pulse measurement](PULSE_CLOCK.md).
+The [noise test](IMPULSE_NOISE.md) instead pairs two electric
+readings and covers the complete active histories.
 
 [Reader](sign_impulse.py) · [Checks](test_sign_impulse.py)
 · [Algebra](SignImpulse.lean)

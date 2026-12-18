@@ -204,6 +204,11 @@ limits](ACTION_CLOCK.md) constrain the clock rate relative to
 the public action. A [three-pulse comparison](PULSE_CLOCK.md)
 could measure that action with additional controls.
 
+**What can a travelling clock do to the field?** On the larger
+spheres the [measured hand routes](HAND_ROUTES.md) test all 480
+links. The [paired electric reports](IMPULSE_NOISE.md) limit
+reciprocal disturbances even without fixing the clock rate.
+
 ## How much of a three-dimensional world can a receiver reconstruct?
 
 On the eight [settled histories](manifest.json) the transfers
@@ -224,6 +229,12 @@ squared incoming signal. Under the conformal scalar source and null
 balance assumptions this requires [a change in beam expansion](FOCUSING.md).
 There is no independent beam area reading in the archive.
 
+**Can these fields use one action?** On L2-6093 a
+[common clock and current test](CURRENT_CLOCK.md) joins the
+two sealed arrivals to the angular impulse. Under the comoving
+placement, identifying the oscillator and bulk action fails even
+with a correlated auxiliary and the specified thermal reference.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
@@ -240,6 +251,9 @@ python -B -m "$p.flight"
 python -B -m "$p.seal"
 python -B -m "$p.meeting" --recompute
 python -B -m "$p.radar"
+python -B -m "$p.hand_routes"
+python -B -m "$p.impulse_noise"
+python -B -m "$p.current_clock"
 for part in thermal joint_meter extraction paired partner contact feedback reciprocal inboxes \
     boundary shell_wave memory_range incoming horizon outgoing null_current focusing
 do
