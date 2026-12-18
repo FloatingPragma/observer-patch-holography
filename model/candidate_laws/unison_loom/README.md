@@ -44,6 +44,28 @@ menu. [Replay the ball about the observer](MAXWELL.md#replay-a-history).
 · [A gravity comparison](SKY.md#step-6--a-physical-discriminator-for-gravity)
 · [Finite implications in Lean](SkyReadings.lean)
 
+## Can a moving load serve as a free probe?
+
+**The hand carries information that the load path misses.**
+With the L1 clock calibration, 714 [measured hand signs](FLIGHT_HAND.md)
+favour the correct three-bit word on three of four larger
+settlements. This exploratory comparison uses a distributed
+opening and extra shared parities. The same forward test with
+only home 0's bits hidden is inconclusive.
+
+Home 0 can follow a double through 147 holder readings on L2-6093.
+The [free flight test](FLIGHT.md) uses only their order. With the
+round sky directions, three readings require two changes of side
+across a plane through the observer. This survives 72° of error per
+visit. A free trajectory in de Sitter space cannot give those
+readings. Across the four larger settlements, reading every isolated
+track as free forces any one fixed address map onto a single ray
+or the centre. The field comparison above needs no identification
+of a home with a physical detector.
+
+[Replay the visits](FLIGHT.md#replay-the-turn) · [Bearings](bearings.json)
+· [Transfer readings](flight.json) · [Gravity premises](GRAVITY.md)
+
 ## Does the gauge interaction measure optical time?
 
 The [impulse and the following turn](PRODUCT.md) determine a
