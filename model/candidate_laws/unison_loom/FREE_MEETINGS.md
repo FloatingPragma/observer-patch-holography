@@ -18,7 +18,7 @@ Keep the four [level 2 deliveries](manifest.json), L2-6093,
 7093, 8093 and 9093, under the manifest
 [checked here](OPTICAL_BUDGET.md#1--what-is-available-to-the-two-observers).
 Homes 0 and 319 compare the active records. Every final
-[seal sign](SEAL_CLOCK.md) stays local. Use the same
+[seal sign](SEAL_RATES.md) stays local. Use the same
 transactions, contrasts, link and analyser rules throughout.
 Home, meeting and loop coordinates are proposed descriptions.
 The two receivers never read these numbers directly.

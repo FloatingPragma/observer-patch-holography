@@ -16,8 +16,8 @@ conversion from deliveries to proper time remain hypotheses.
 [Two returning vacancies](SEAL_RETURNS.md) show how an
 additional whole turn can change the answer.
 
-[Local reader](seal_clock.py) · [Travel comparison](seal_returns.py)
-· [Checks](test_seal_clock.py) · [Finite algebra](SealClock.lean)
+[Local reader](seal_rates.py) · [Travel comparison](seal_returns.py)
+· [Checks](test_seal_rates.py) · [Finite algebra](SealRates.lean)
 
 ## 1 · What is available at each home?
 
@@ -240,6 +240,6 @@ relative phase between loads would be a different instrument.
 Run from the root with
 
 ~~~sh
-python -B -m model.candidate_laws.unison_loom.seal_clock
+python -B -m model.candidate_laws.unison_loom.seal_rates
 python -B -m model.candidate_laws.unison_loom.seal_returns
 ~~~

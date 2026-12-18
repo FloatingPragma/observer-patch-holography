@@ -3,7 +3,7 @@ import json
 
 import numpy as np
 
-from . import flight, seal_clock, travel, travel_chart
+from . import flight, seal_rates, travel, travel_chart
 from .travel import HERE, cf
 
 ANGLE = np.pi/6
@@ -73,11 +73,11 @@ def same_level():
     """Compare rest and travel at L2 with no inputs from L1 or from charged seals."""
     from . import route_clock
 
-    seals = np.concatenate([seal_clock.record(k) for k in travel.KEYS])
+    seals = np.concatenate([seal_rates.record(k) for k in travel.KEYS])
     singles = seals[seals['charge'] == 0]
     # The likelihood numerator uses the declared angle, with no transfer of
     # a fitted clock rate. A second low-frequency band may remain.
-    accepted = seal_clock.cover(singles, ANGLE, depth=13, alpha=np.exp(-4.3))
+    accepted = seal_rates.cover(singles, ANGLE, depth=13, alpha=np.exp(-4.3))
     rows, caps, masks = route_clock.group()
     moving = rows[masks['single']]
     if len(seals) != 1280 or len(moving) != 4390:
@@ -99,7 +99,7 @@ def same_level():
 def run():
     scans = {key:trips(key) for key in travel.KEYS}
     key = 'L2-9093'
-    rows = seal_clock.record(key)
+    rows = seal_rates.record(key)
     # Both bases at 22 and the odd basis at 23. Include the second return's seal too.
     seals = rows[[274,13,199,20]]
     if (seals['delivery'].tolist() != [22,22,23,24]

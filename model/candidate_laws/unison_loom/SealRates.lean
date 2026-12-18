@@ -3,7 +3,7 @@ import Std
 /-! Finite algebra for the local Loom hand at seal and a two-leg return.
 The phase probabilities, transport, timing and spatial placement
 are inputs to these implications. -/
-namespace Loom.SealClock
+namespace Loom.SealRates
 
 /-- In turns let b be the rate less 1/12. Matching both bases at
 22 gives 22b=k. The odd basis at 23 gives 23b=n or n-10/3.
@@ -47,4 +47,4 @@ theorem gap (m t c x e : K) (hm : 0 < m) (cap : x ≤ c) (small : c < t)
   have := OrderedRing.mul_nonneg (show 0 ≤ m by grind) (show 0 ≤ c-x by grind)
   grind
 
-end Loom.SealClock
+end Loom.SealRates

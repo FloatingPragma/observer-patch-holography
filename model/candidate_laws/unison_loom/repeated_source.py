@@ -3,7 +3,7 @@ import json
 
 import numpy as np
 
-from . import polarity_clock as pc, polarity_region, product_replay, return_clock, seal_clock, travel
+from . import polarity_clock as pc, polarity_region, product_replay, return_clock, seal_rates, travel
 from .law import HERE
 
 END = return_clock.STOP
@@ -72,7 +72,7 @@ def spans(key, source, ambiguous):
         hits = int(ambiguous[start:stop,h].sum())
         out.append((h, start, stop, age, row['plus'], row['offset'], row['cross'],
                     False, hits, source[start:stop,h].sum()))
-    for row in seal_clock.record(key):
+    for row in seal_rates.record(key):
         h, start = row['home'], row['start']
         used[start:,h] += 1
         hits = int(ambiguous[start:,h].sum())
@@ -108,12 +108,12 @@ def cover(rows, *, limit=5., risk=.01, depth=8):
             h /= 2
             j = 2*np.repeat(j, 2)+np.tile([0,1], len(j))
             i = np.repeat(i, 2)
-        high = seal_clock.phase_bound(rows, a, d, (2*i+1)*w, (2*j+1)*h-limit, w, h)
+        high = seal_rates.phase_bound(rows, a, d, (2*i+1)*w, (2*j+1)*h-limit, w, h)
         i, j = i[high >= cutoff], j[high >= cutoff]
         if not len(i):
             raise ArithmeticError('lost the reference')
-    return dict(turn=seal_clock.intervals(i, 2*w),
-                response=[[lo-limit,hi-limit] for lo,hi in seal_clock.intervals(j, 2*h)])
+    return dict(turn=seal_rates.intervals(i, 2*w),
+                response=[[lo-limit,hi-limit] for lo,hi in seal_rates.intervals(j, 2*h)])
 
 
 def compare(rows, late):

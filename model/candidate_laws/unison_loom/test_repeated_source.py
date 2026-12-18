@@ -129,7 +129,7 @@ def test_signed_box_limits():
     a,d = r['age'],-r['shift']
     x,y = np.array([.524, 4.]),np.array([.15,-3.])
     w,h = .02,.15
-    upper = rs.seal_clock.phase_bound(r,a,d,x,y,w,h)
+    upper = rs.seal_rates.phase_bound(r,a,d,x,y,w,h)
     for i,j,z in zip(x,y,upper,strict=True):
         for theta in i+w*np.linspace(-1,1,7):
             for lam in j+h*np.linspace(-1,1,7):

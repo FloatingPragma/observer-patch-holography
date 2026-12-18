@@ -10,7 +10,7 @@ It tests only the central phase. Loom is a candidate.
 The final law has not been found.
 
 [Reader](arrival_phase.py) · [Checks](test_arrival_phase.py)
-· [Transport](TRAVEL.md) · [Local signs after repair](SEAL_CLOCK.md)
+· [Transport](TRAVEL.md) · [Local signs after repair](SEAL_RATES.md)
 
 ## 1 · Two waits for each arrival
 

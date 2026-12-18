@@ -154,7 +154,7 @@ small shifts allow a common fast clock to reproduce every
 sign probability while keeping the home positions fixed.
 
 **Does the hand stop when repair ends?** The [local signs at
-seal](SEAL_CLOCK.md) distinguish continued motion of the hand
+seal](SEAL_RATES.md) distinguish continued motion of the hand
 from a frozen reading. The single loads alone challenge a
 common first-turn clock in travel and at rest within level 2.
 For [two returning vacancies](SEAL_RETURNS.md) an additional

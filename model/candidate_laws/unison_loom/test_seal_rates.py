@@ -6,7 +6,7 @@ from scipy.sparse.csgraph import shortest_path
 from ..chime import sphere
 from ..unison import versions
 from ..unison_weave import law as weave
-from . import seal_clock as sc, seal_returns as sr, travel
+from . import seal_rates as sc, seal_returns as sr, travel
 
 
 @pytest.fixture(scope='module')

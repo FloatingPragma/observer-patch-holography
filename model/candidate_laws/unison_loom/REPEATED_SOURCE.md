@@ -85,7 +85,7 @@ contacts and commutes with the port and link rotations. Thus each
 increment contributes at its origin through the last write, even
 if the hand then moves. Sum S **within** the interval to get Z
 before evaluating its one sign. In a separate audit add each
-home's [private seal sign](SEAL_CLOCK.md) after its last reset.
+home's [private seal sign](SEAL_RATES.md) after its last reset.
 Those 1,280 signs are unavailable to the two receivers as a shared
 panel. Pooling assumes the same central increment in delivery.
 
@@ -132,7 +132,7 @@ likelihood ratio has expectation at most one. These are nominal
 their respective models, without adjustment for exploring these
 records.
 
-Use the [rectangle bound](seal_clock.py) with coefficients A and
+Use the [rectangle bound](seal_rates.py) with coefficients A and
 −Z. For half widths w and h the phase deviation is at most
 \(Aw+|Z|h\). Bound the quadratic remainder, sum log tangent slopes
 and maximize their linear part on the box. Split the turn 15 times

@@ -8,8 +8,8 @@ These are statements about measurement distributions. The
 few recorded signs cannot resolve the probability differences
 derived here.
 
-[Stationary signs and custody](SEAL_CLOCK.md) · [Reader](seal_returns.py)
-· [Checks](test_seal_clock.py) · [Finite implications](SealClock.lean)
+[Stationary signs and custody](SEAL_RATES.md) · [Reader](seal_returns.py)
+· [Checks](test_seal_rates.py) · [Finite implications](SealRates.lean)
 
 ## 2a · Find the returns before using the signs
 
