@@ -28,6 +28,11 @@ points of patches 43 and 319 are too far apart. This fails a necessary
 test of the proposed placement and timing. It leaves open a different
 assignment of the reports to events or a different clock.
 
+**Clock control.** A [fast alternative](WINDING.md) fits the travel
+budget with extreme redshift and arranged routes. Counting the
+recorded signs alone cannot reliably distinguish it from the
+ordinary branch used below.
+
 ## What does the reconstruction borrow?
 
 Start from the [clocks and echoes proposition](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1829).

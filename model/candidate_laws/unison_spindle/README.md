@@ -39,6 +39,7 @@ drive could test those rates.
 · [Continuous clock test](COAST.md) · [Two returns and the observer replay](ECHO.md) · [The Lean implications](Fringes.lean)
 · [Can one write carry both reports?](SPACING.md) · [A de Sitter sky](SHELL.md)
 · [Replay write 62](https://floatingpragma.ai/experiments/spindle-shell.html)
+· [What if the hand makes extra turns?](WINDING.md)
 
 ## 1 · What changes during settlement?
 
@@ -152,6 +153,13 @@ L2-6093 at write 62 even the nearest points of patches 43 and 319
 are too far apart. This tests a localized source and one common
 deadline. Whether these addresses represent physical detectors
 at those distances remains open.
+
+**A different clock changes that result.** A [control with 832,040
+extra turns](WINDING.md) admits a timetable with continuous travel
+under extreme redshift and carefully timed detours. Across the
+eight histories it changes the chance of any sign-based decision
+by at most 0.513 percentage points. A read at half a proper period
+would separate these clocks. The records lack that calibration.
 
 ## Replay
 
