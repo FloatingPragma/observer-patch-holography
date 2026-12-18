@@ -373,11 +373,6 @@ It makes no claim about a common translation of other observers.
 of fixed separations. Here one can identify a returning
 signal and check clock readings on the same events. An
 independent bound on its speed variation or on unrecorded
-delays is still missing. A useful next comparison is the
-arrival of that same unit through the separate loop response
-at more than one receiver, with the local contact contribution
-removed. The [late information](LATE_SIGNAL.md) already
-distinguishes some remote responses. A measured earliest
-arrival and a geometry identifying it with a null front
-remain open. These results provide no gravity measurement
-or particle assignment.
+delays is still missing. The [separate loop measurements](REMOTE.md)
+resolve a response away from the trip. They leave the
+light speed and the earliest detectable response open.

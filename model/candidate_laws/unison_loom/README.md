@@ -51,6 +51,17 @@ help distinguish physical expansion from waiting.
 · [Preview](loom_returns.png) · [Clock test](return_clock.json)
 · [Proof of the speed bound](LoadReturns.lean)
 
+## Can a sender reach the same listeners again?
+
+The [repeated repair test](REMOTE.md) uses 16 later choices on
+four settlements. On distant loop reports the actual choices
+rank 55th among 65,536 legal combinations. Home 0 can make this
+comparison after delivery. Its own detectors alone give an
+inconclusive result. With prompt light signals and the proposed
+modular clock conversion, a common hand rate would put the
+listeners out of reach. Allowing each sender its own rate leaves
+that conclusion open.
+
 ## Can a late repair still reach a distant listener?
 
 **Yes on the measured loop reports.** After removing information
@@ -279,7 +290,7 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage \
     inside_out modular_clock expansion sky sky_current windows residual echo_budget \
     latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky \
-    load_signal return_meter return_clock return_range
+    load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition
 do
     python -B -m "$r.$task"
 done
