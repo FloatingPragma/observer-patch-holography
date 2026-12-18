@@ -53,9 +53,18 @@ Where the case is weaker, we say so.
   the Planck satellite's value. The DESI fit wants a vacuum 4.3 standard
   deviations stronger, and the distance ladder wants a faster expansion than our
   66.79 km/s/Mpc.
-- **Two inputs from observation.** The distances of galaxies and the ages of
-  stars select the 202 splits of the sphere, and the electromagnetic coupling
-  sets the area of one cell.
+- **One choice: the size of the sphere.** The refinement level of the sphere is
+  chosen. The sphere split 202 times holds 20 × 4²⁰² ≈ 8.3 × 10¹²² cells and
+  4.86 × 10¹²² bits, and the holographic universe that emerges in it matches ours
+  in size, age, cosmological constant and expansion rate: a horizon 17.7 billion
+  light-years away, an age of 13.92 billion years with the measured share of
+  matter (Planck: 13.8), a cosmological constant 1.7% below the Planck value and
+  an expansion rate of 66.79 km/s/Mpc (Planck: 67.4 ± 0.5). Level 201 gives a
+  universe half as large and half as old, expanding at 133.6 km/s/Mpc, and level
+  203 one twice as large and twice as old, at 33.4 km/s/Mpc. From these
+  observations we conclude that we inhabit the level 202 sphere. The
+  electromagnetic coupling is no input from observation: self-consistency forces
+  it as a fixed point, and it sets the area of one cell, 1.63097 Planck areas.
 - **Conditional proofs.** De Sitter space is proved given a ruler and a clock;
   that the observers' own instruments are that ruler and clock awaits a formal
   proof. Einstein's equation follows by theorem from the balance of entropy and
@@ -69,9 +78,9 @@ Where the case is weaker, we say so.
   [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) lists every
   link with its standing.
 
-OPH does not claim to prove that we live in the level 202 sphere. It shows that
-the holographic world that emerges in that sphere would be indistinguishable, to
-the observers inside it, from our Universe.
+No theorem of OPH places us in the level 202 sphere; observation does. The
+holographic world that emerges in that sphere would be indistinguishable, to the
+observers inside it, from our Universe.
 
 ## The story
 
@@ -245,9 +254,10 @@ Standard Model. Change one of them alone, and the rest cannot fit together.
 
 The hypothesis is that ours is the sphere split 202 times, 20 × 4²⁰² ≈ 8.3 × 10¹²²
 native observers, and that the observers who build it are advanced layer 2
-observers. From where we stand, they are future humans. OPH does not prove that
-we are the inhabitants of that sphere. It shows that the holographic world that
-emerges in it would be indistinguishable, to its observers, from our Universe.
+observers. From where we stand, they are future humans. No theorem of OPH makes
+us the inhabitants of that sphere; the observed size, age and expansion of our
+Universe do. The holographic world that emerges in it would be indistinguishable,
+to its observers, from our Universe.
 Three things speak for the hypothesis.
 
 - **We are doing it.** Observers inside this Universe are recovering its
@@ -261,7 +271,8 @@ Three things speak for the hypothesis.
 - **The size sets the cosmos.** General relativity takes the cosmological
   constant as an input. Here it follows from one whole number. The distances of
   galaxies and the ages of stars allow 202 splits and no other count, and the
-  area of one cell comes from the electromagnetic coupling. So the screen has a
+  area of one cell is set by the electromagnetic coupling, a fixed point that
+  self-consistency forces. So the screen has a
   fixed capacity, and it bounds every observer's world: it is the horizon. The
   cosmological constant is 12π divided by its area and comes out 1.7% below the
   Planck satellite's value. It is tiny because the screen is large: about 10¹²²
