@@ -4,6 +4,8 @@
 representation fixes the group acting on the code. Even perfect versions
 of the recorded Loom measurements leave the global covering group open.**
 
+[How one port period generates the kernel](PERIOD.md) · [What a whole-sphere sweep can decide](SWEEP.md)
+
 [Gauge paper, four conditions](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L252)
 · [Group on the code](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L646)
 · [Finite pulse argument](../unison_weave/ALGEBRA.md)
