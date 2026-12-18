@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unison Loom · A second sighting</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1050px;background:#f6f5ef;color:#152f38;font:16px/1.45 system-ui;padding:22px}
+header,nav,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{font-size:13px;font-weight:600;letter-spacing:.06em;border-bottom:1px solid #bbc6c3;padding-bottom:12px}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.028em;line-height:1.13;margin:20px 0 8px}
+h1{font-size:clamp(34px,5vw,53px)}h2{font-size:29px}
+p{margin:6px 0 16px}small,.note{font-size:14px;color:#455d62}
+nav{justify-content:flex-start;margin:18px 0 12px}select,button{font:inherit;border:1px solid #aac0bf;background:white;padding:6px 10px;border-radius:7px;color:#163440}
+label{font-size:14px;font-weight:600}select{margin-left:5px}
+main,article{background:white;border:1px solid #cdd6d2;border-radius:14px;padding:18px 22px;margin-bottom:14px}
+article h2{margin:0 0 12px}canvas{width:100%;display:block}figure{margin:0;text-align:center}figcaption{font-size:14px;font-weight:600;margin-bottom:10px}
+.maps,.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+#legend{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;margin:14px auto}
+#legend span{background:linear-gradient(90deg,#135986,#f8f3e5,#bf481d);height:9px;width:140px;border-radius:4px}
+#scores{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0 14px}
+button{cursor:pointer}button:hover{background:#e9f3ee}
+#scores button{font-size:14px}#scores strong{display:block;font-size:21px;font-weight:550}
+button[aria-pressed=true]{background:#123e48;color:white}
+#answer{font-weight:650;font-size:17px;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums;margin:8px 0 12px}
+td,th{border-bottom:1px solid #dce4df;padding:7px 3px;text-align:right}td:first-child,th:first-child{text-align:left}
+article p:last-child,main p:last-child{margin-bottom:0}
+input{width:100%;accent-color:#16736e}
+#verdict{background:#eff4f1;border-left:4px solid #147063;padding:12px}
+#verdict.out{background:#fff2e9;border-color:#bb4511}
+#presets{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0 14px;font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:680px){body{padding:12px}.pair,.maps{grid-template-columns:1fr;gap:16px}#scores{grid-template-columns:1fr 1fr}main,article{padding:14px}nav{gap:6px}header{font-size:12px}h2{font-size:25px}}
+</style>
+<header><span>OPH &nbsp; / &nbsp; UNISON LOOM</span><span id="observer"></span></header>
+<h1>Would you recognize the same sky?</h1>
+<p>Match a later electric reading to four early ones. The reader has no transfer addresses, load histories or hand signs for this comparison.</p>
+<nav>
+<label>Homes<select id="level"><option value="primary">320</option><option value="short">80</option></select></label>
+<label>Later reading<select id="key"></select></label>
+</nav>
+<main>
+<div class="maps">
+<figure><figcaption id="train"></figcaption><canvas id="early" width="320" height="160"></canvas></figure>
+<figure><figcaption id="hold"></figcaption><canvas id="late" width="320" height="160"></canvas></figure>
+</div>
+<div id="legend">Negative <span></span> Positive</div>
+<p class="note">Both maps use the same scale. Colour shows the signed sum reconstructed from 48 angular moments on a supplied round sky. The comparison weights each direction by its measured quantity’s noise level.</p>
+<b>Select an early pattern</b>
+<div id="scores"></div>
+<p id="answer" aria-live="polite"></p>
+<p class="note" id="which"></p>
+</main>
+<article>
+<h2>What repeats?</h2>
+<p>Now reveal the recorded transfers. The table tests each contribution after allowing the other to vary separately at every angular degree and write. Entries are in standard errors of the later opening meter.</p>
+<table><thead><tr><th>Contribution</th><th>Predicted</th><th>Observed</th></tr></thead><tbody id="terms"></tbody></table>
+<p class="note">One term remembers how the sphere began. The other changes as repairs proceed. This comparison identifies signed distributions. It cannot track an individual body.</p>
+</article>
+<article id="ruler">
+<div class="pair">
+<div>
+<h2>Can one grow twice as far?</h2>
+<p>Suppose both terms have the same response per signed unit. Test whether the later loads stay at most half or at least twice as far from the observer as the initial pattern throughout each window.</p>
+<table><thead><tr><th>Labels</th><th>At most ½</th><th>At least 2</th></tr></thead><tbody id="relative"></tbody></table>
+<p class="note" id="cut"></p>
+</div>
+<div>
+<h2>Try a clock</h2>
+<p>For this separate test place both terms on one shell. Fix the angular calibration across labels. Allow brightness to vary. Try a constant log growth per local period relative to the ruler.</p>
+<label for="rate">Log growth &nbsp;<output id="amount"></output></label>
+<input id="rate" type="range" min="0" max="1000" value="0">
+<div id="presets"><button id="flat">Steady</button><button id="slow">0.001</button><button id="direct">Direct modular</button></div>
+<div id="verdict" aria-live="polite"></div>
+</div>
+</div>
+</article>
+<p class="note">Retrospective replay of eight fully settled deliveries. Labels count origin writes. The clock experiment additionally assumes synchronized sampling, equal proper periods and a specified radial response. A common expansion of the shell and ruler disappears from this comparison. No physical expansion, gravity or particle identity follows.</p>
+<script>
+const all=MOMENT_DATA, el=id=>document.getElementById(id);
+let group,row,index,choice;
+function draw(id,code){
+ const ctx=el(id).getContext("2d"),pic=ctx.createImageData(320,160),src=atob(code);
+ for(let j=0;j<src.length;j++){
+  const x=src.charCodeAt(j);if(!x)continue;
+  const u=Math.abs(x-128)/127, end=x>128?[191,72,29]:[19,89,134];
+  [248,243,229].forEach((v,i)=>pic.data[4*j+i]=(1-u)*v+u*end[i]);pic.data[4*j+3]=255;
+ }
+ ctx.putImageData(pic,0,0);
+}
+function score(k){
+ choice=k;
+ el("train").textContent=group.keys[k]+" · Closings 1–"+group.n;
+ draw("early",group.maps[k*2]);
+ const a=group.scores[index],best=a.indexOf(Math.max(...a));
+ [...el("scores").children].forEach((b,i)=>b.setAttribute("aria-pressed",i===k));
+ el("answer").textContent="Highest score on "+group.keys[best]+". "+(best===index?"The history matches.":"The history is misidentified.");
+ el("which").textContent="Scores in standard errors against zero overlap. "+(group.n===2?"One of four correct on the two-write test.":"Four of four correct on the 21-write test.")+" A match identifies a history within this menu.";
+}
+function growth(rate){
+ el("amount").value=rate.toFixed(5);
+ const s=row.scale,fail=rate>s.max_log_rate;
+ el("verdict").className=fail?"out":"";
+ el("verdict").textContent=(fail?"Above the conditional bound. ":"Within this upper bound. ")+"Degrees "+s.degrees.join(" and ")+" give at most "+s.max_log_rate.toPrecision(4)+" per period with a minimum gap of "+s.minimum_gap+" labels.";
+}
+function pick(){
+ index=group.keys.indexOf(el("key").value);row=group.records[index];
+ el("hold").textContent=group.keys[index]+" · Openings "+(group.n+2)+"–"+(2*group.n+1);
+ draw("late",group.maps[index*2+1]);
+ el("scores").replaceChildren();
+ group.scores[index].forEach((s,k)=>{
+  const b=document.createElement("button");b.innerHTML=group.keys[k]+"<strong>"+s.toFixed(2)+"</strong>";
+  b.onclick=()=>score(k);el("scores").append(b);
+ });
+ score(index);
+ const table=(name,x)=>"<tr><td>"+name+"</td><td>"+x.expected.toFixed(2)+"</td><td>"+x.observed.toFixed(2)+"</td></tr>";
+ el("terms").innerHTML=table("Initial memory",row.sources.initial)+table("Later loads",row.sources.current);
+ el("ruler").hidden=!row.relative;if(!row.relative)return;
+ const a=row.relative.tests;
+ el("relative").innerHTML=[0,2].map(j=>"<tr><td>"+a[j].labels.join("–")+"</td><td>"+a[j].statistic.toFixed(2)+"</td><td>"+a[j+1].statistic.toFixed(2)+"</td></tr>").join("");
+ el("cut").textContent="Above "+row.relative.cut.toFixed(3)+" excludes the stated alternative. Noise comes from meter differences at labels "+row.relative.reference.join("–")+". The 95% test covers all sixteen comparisons. A common change in both radii is invisible.";
+ el("rate").value=0;growth(0);
+}
+function level(){
+ group=all[el("level").value];el("observer").textContent="Receivers 0 and "+(group.n===2?79:319);
+ el("key").replaceChildren(...group.keys.map(k=>new Option(k,k)));pick();
+}
+el("level").onchange=level;el("key").onchange=pick;
+el("rate").oninput=e=>growth(Math.expm1(+e.target.value/1000*Math.log1p(all.direct*1e5))/1e5);
+for(const [id,v] of [["flat",0],["slow",.001],["direct",all.direct]]){
+ el(id).onclick=()=>{el("rate").value=1000*Math.log1p(v*1e5)/Math.log1p(all.direct*1e5);growth(v);};
+}
+level();
+</script>
+</html>
