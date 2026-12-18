@@ -12,6 +12,10 @@ independent flight calibration.
 · [Lean inequalities](ModularClock.lean) · [Matched hand](MODULAR_CLOCK.md)
 · [Expansion with different clock conventions](EXPANSION.md)
 
+The [later repair choices](LATE_SIGNAL.md) test a different
+consequence of this clock. A finite limit on causal reach can
+be tested even when the relay wait remains unknown.
+
 ## One observer, one relay and two messages
 
 **1 · Preparation.** Keep [L2-6093](manifest.json), home 0 and

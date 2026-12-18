@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- Loom choices -->
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading a distant repair · Unison Loom</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#122f37;font:16px/1.47 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1070px;margin:auto;padding:36px 34px 55px}header{display:flex;align-items:center;justify-content:space-between;gap:14px}
+select,button{font:inherit;color:inherit;cursor:pointer;border:1px solid #9eb1ac;border-radius:5px;padding:7px 12px;background:#fffef9}
+button:hover,select:hover{border-color:#087467}button:disabled{opacity:.6;cursor:default}
+.kicker{font-size:12px;letter-spacing:2px;color:#086e66;font-weight:700;text-transform:uppercase}
+h1{font:normal clamp(33px,4.8vw,53px)/1.06 Georgia,serif;letter-spacing:-.02em;margin:18px 0 10px}
+p{max-width:825px;margin:7px 0}h2{font-size:19px;margin:0}h3{font-size:16px;margin:0}
+.heading{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap;margin:22px 0 7px}
+.pulses{display:grid;grid-template-columns:repeat(6,1fr);gap:9px}
+.pulses button{text-align:left;padding:11px 13px;color:#163c43;font-size:14px;border-color:#a3b6b2}
+.pulses button b{font-size:21px;display:block;margin:3px 0}.pulses button.on{border-color:#b54f23;background:#fff0dd;color:#914115}
+.stage{margin:18px 0;background:#082833;color:#f3f4ea;padding:19px 22px;border-radius:10px}
+.panels{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.panel{min-width:0}.stat{color:#b4cecb;font-size:13px}.big{font-size:25px;font-weight:600;margin:9px 0 0}
+svg{width:100%;display:block;margin:12px 0 4px}.small{font-size:13px}
+.legend{display:flex;gap:19px;font-size:13px;flex-wrap:wrap;line-height:1.25;color:#d0dfde;align-items:center}
+.dot{width:9px;height:9px;display:inline-block;border-radius:50%;margin-right:4px;background:#60d4ba}
+.orange{background:#ffb877}.rule{border-top:1px solid #47656c;margin:15px 0 12px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+td,th{text-align:right;padding:6px 8px;border-bottom:1px solid #ccd4cf}th{font-size:13px;color:#446264}
+td:first-child,th:first-child{text-align:left}tr.alt{color:#98400d;background:#fff0dd}
+.note{font-size:14px;color:#3e5c62}.scroll{overflow-x:auto}
+#hint{font-size:15px;border-left:3px solid #b54f23;padding:1px 0 1px 13px;margin:16px 0}
+@media(max-width:740px){main{padding:22px 16px}.panels{grid-template-columns:1fr}.pulses{grid-template-columns:repeat(3,1fr)}.pulses button{padding:7px;font-size:13px}.kicker{font-size:10px}.stage{padding:18px 16px}.legend{gap:10px}table{min-width:530px}svg{max-height:90px}.big{font-size:21px}}
+</style></head>
+<body><main>
+<header><div class="kicker">OPH &nbsp; / &nbsp; Loom &nbsp; / &nbsp; 320 homes</div><select id="sphere" aria-label="Settled sphere"></select></header>
+<h1>Reading a distant repair</h1>
+<p>Each button changes who gets one extra unit. The next visit restores the same loads. Can the observers still tell which repair happened from loop readings elsewhere?</p>
+<div class="heading"><h2>Try a different allocation</h2><button id="reset">Restore recorded choices</button></div>
+<div id="pulses" class="pulses"></div>
+<div class="stage">
+<div id="panels" class="panels"></div>
+<div class="rule"></div>
+<div class="legend"><span><i class="dot"></i> Recorded</span><span><i class="dot orange"></i> Your selection</span><span>All alternatives from best to worst · Height shows log score above worst</span></div>
+</div>
+<div id="hint" aria-live="polite"></div>
+<div class="heading"><h2>Source measurements</h2><span class="note">Recorded values stay fixed when you change a choice.</span></div>
+<div class="scroll"><table><thead><tr><th>Write · Seam</th><th>Homes</th><th>Gains</th><th>Opening</th><th>Closing</th><th>Next opening</th></tr></thead><tbody id="table"></tbody></table></div>
+<p class="note">Gains are for the first listed home at two successive visits. The opening is the mean of the two homes’ seam reports. These source values are shown for verification. They are excluded from the loop scores.</p>
+<div class="heading"><h2>What the scores test</h2></div>
+<p class="note">All three comparisons use shared calibration and the same repair ledger with the tested bits concealed. Each local column uses only that receiver’s eligible loop outcomes. A sample has four measured quadratures. Scores are natural log likelihoods relative to the best choice within each column. The axes rescale independently. Rank counts ties against a choice.</p>
+<p class="note">The half-radius test keeps readings that a particular expanding chart puts beyond causal reach, with one Planck time per write, the area rule on 320 homes and comoving listeners initially at least half a horizon radius out. Identifying the choices challenges those assumptions together. The readings alone give no absolute radius.</p>
+</main><script>
+const book=/* CHOICES */null;
+const $=id=>document.getElementById(id);
+if(!book){document.querySelector('main').textContent='Build the inspector with the choice_view module.'}
+else{
+for(const key of Object.keys(book))$('sphere').add(new Option(key,key));
+let item,choice;
+function load(){item=book[$('sphere').value];choice=item.truth;draw()}
+function card(who,title){
+ const r=item.readings[who],v=r.scores,order=v.map((_,i)=>i).sort((a,b)=>v[b]-v[a]),n=v.length;
+ const rank=i=>v.filter(y=>y>=v[i]-1e-8).length,span=-Math.min(...v);
+ const bars=!r.n?'<text x="136" y="48" text-anchor="middle" font-size="13" fill="#b4cecb">No eligible readings</text>':order.map((k,i)=>{
+  const x=(i+.5)*268/n+2,y=76-59*(span>1e-8?1+v[k]/span:0);
+  const c=k===choice&&choice!==item.truth?'#ffb877':k===item.truth?'#60d4ba':'#668992';
+  return '<rect x="'+(x-96/n)+'" y="'+y+'" width="'+192/n+'" height="'+(79-y)+'" fill="'+c+'"/>'+
+   (k===choice||k===item.truth?'<circle cx="'+x+'" cy="'+(y-7)+'" r="3.6" fill="'+c+'"/>':'');
+ }).join('');
+ return '<section class="panel"><h3>'+title+'</h3><div class="stat">'+r.n.toLocaleString('en-US')+' samples · '+r.corners.length+(r.corners.length===1?' corner':' corners')+'</div>'+
+ '<svg viewBox="0 0 272 84" role="img" aria-label="Sorted relative scores for '+title+'">'+bars+'</svg>'+
+ '<div class="big">'+(r.n?'Rank '+rank(choice)+' of '+n:'No samples')+'</div><div class="stat">'+
+ (r.n?'Score '+v[choice].toFixed(3)+' nats · Recorded rank '+rank(item.truth):'No eligible outcomes in this view')+'</div></section>';
+}
+function draw(){
+ const flipped=choice^item.truth;
+ $('pulses').replaceChildren();$('table').replaceChildren();
+ let i=0;
+ for(const p of item.pulses){
+  const k=i++,alt=!!(flipped>>k&1),button=document.createElement('button');
+  button.className=alt?'on':'';button.setAttribute('aria-pressed',String(alt));
+  button.innerHTML='Write '+p.write+'<b>Home '+p.homes[1-(choice>>k&1)]+'</b>'+(alt?'Changed':'Recorded');
+  button.onclick=()=>{choice^=1<<k;draw();$('pulses').children[k].focus()};$('pulses').append(button);
+  const tr=document.createElement('tr');if(alt)tr.className='alt';
+  for(const field of [p.write+' · '+p.edge,p.homes.join(' / '),[p.transferred,p.next_transfer].join(', '),...p.detectors.map(x=>x.toFixed(3))]){
+   const td=document.createElement('td');td.textContent=field;tr.append(td)}
+  $('table').append(tr)
+ }
+ $('panels').innerHTML=card('shared','Shared loop reports')+card('0','Home 0 detectors')+card('319','Home 319 detectors');
+ $('reset').disabled=!flipped;
+ $('hint').textContent=flipped?'Your alternative leaves later loads unchanged. Compare the rank of your choice with the recorded rank for each set of detectors.':'The shared readings recover the recorded choices on this sphere. A single receiver can have much less information. Try changing one choice.';
+}
+$('sphere').onchange=load;$('reset').onclick=load;load();
+}
+</script></body></html>

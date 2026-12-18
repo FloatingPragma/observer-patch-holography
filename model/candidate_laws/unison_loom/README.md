@@ -35,6 +35,26 @@ distinguish the loop force. They leave the geometry open.
 · [A gravity comparison](SKY.md#step-6--a-physical-discriminator-for-gravity)
 · [Finite implications in Lean](SkyReadings.lean)
 
+## Can a late repair still reach a distant listener?
+
+**Yes on the measured loop reports.** After removing information
+about 22 later choices from the comparison records, the two
+receivers can identify all 22 using shared settings and remote
+detectors across four settlements. Home 0's own loop readings
+carry information too. They do not identify every choice.
+
+The [late signal comparison](LATE_SIGNAL.md) tests an expanding
+three-dimensional reading directly. At one Planck time per write
+with the area rule extended to 320 homes, placing all the selected
+comoving listeners initially at half a horizon radius or farther
+fails. The quarter-radius test is inconclusive. These restrictions
+assume local sources and detectors in the proposed chart. The
+[response timing](REPLIES.md) separates a loop kick from a delayed
+one. The physical range of an individual signal remains open.
+
+[Inspect an individual choice](LATE_SIGNAL.md#inspect-an-individual-choice)
+· [Preview](loom_choices.png)
+
 ## Can the observers use a relativistic field?
 
 **Yes for two smooth angular bands with a calibrated drive.**
@@ -233,11 +253,13 @@ python -B -m "$r.comparison"
 python -B -m "$r.radial"
 for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels slow_band carrier plane gravity_direct gravity_depth gravity_entropy \
     clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage \
-    inside_out modular_clock expansion sky sky_current windows residual echo_budget
+    inside_out modular_clock expansion sky sky_current windows residual echo_budget \
+    latency first_reply seam_reply return_turn later reach bearing_budget local_choices
 do
     python -B -m "$r.$task"
 done
 python -B -m "$r.sky_view" loom-observer.html
+python -B -m "$r.choice_view" loom-choices.html
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
@@ -256,4 +278,5 @@ lake env lean ../model/candidate_laws/unison_loom/RangeGeometry.lean
 lake env lean ../model/candidate_laws/unison_loom/Relativistic.lean
 lake env lean ../model/candidate_laws/unison_loom/ModularClock.lean
 lake env lean ../model/candidate_laws/unison_loom/SkyReadings.lean
+lake env lean ../model/candidate_laws/unison_loom/LateSignal.lean
 ~~~
