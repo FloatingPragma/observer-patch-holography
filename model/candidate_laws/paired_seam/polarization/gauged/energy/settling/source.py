@@ -16,10 +16,10 @@ def wilson(net, a):
     return np.tile(np.sqrt(net.on_site[a])*[1., -1.], 5)
 
 
-def controls(net, final, repair, ticks=(.011, .0095, .0125)):
+def controls(net, final, repair, ticks=(.011, .0095, .0125), *, star=None):
     """Generate two extra reference settings for each mode of A."""
-    cal, _, _ = challenge(net, final, repair, ticks)
-    a, _ = receivers(net)
+    cal, _, _ = challenge(net, final, repair, ticks, star=star)
+    a, _ = receivers(net) if star is None else star
     m = np.array(STRENGTH)*abs(final[a].counter)
     hop = wilson(net, a)
     # The other component at 0 couples only to the local mean at A.

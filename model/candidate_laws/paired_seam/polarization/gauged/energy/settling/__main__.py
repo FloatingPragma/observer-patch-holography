@@ -10,9 +10,11 @@ from ..law import Repair
 from ..order import WEAK
 from .bank import audit
 from .experiment import addresses, appointments, extent, face
+from .neutral import comparison as occupation_comparison
 from .phase import POWER, RADIUS, SHORT_RADIUS, counts
 from .process import certificate, check, settle, start
 from .reader import read
+from .routes import compare as route_comparison
 from .source import example
 from .transfer import predict
 from .words import carrier
@@ -46,6 +48,8 @@ def comparison(net, rule, verbose):
               "faces": {u: face(net, u) for u in homes},
               "diagonal": {"tick_settings": ticks, "contrast_radius": RADIUS,
                            "coherent": example(net, final, rule, verbose=verbose),
+                           "occupations": occupation_comparison(net, final, rule, exhaustive=verbose),
+                           "routes": route_comparison(net, final, rule),
                            "neighbours": audit(net, final, rule),
                            "means": records, "shots_per_mean": counts(records),
                            "inferred": locked},

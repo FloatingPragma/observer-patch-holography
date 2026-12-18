@@ -12,6 +12,10 @@ work of changing it without seeing its own readings. One clock
 alone can give the same reading for different costs.
 For a [coherent input](COHERENCE.md) sixteen choices of basis
 also recover the work hidden from the occupation probabilities.
+With [nine additional comparisons](OCCUPATIONS.md) the neighbours
+can distinguish a vacancy from a double occupation. In a
+[two-path transfer](ROUTES.md), two external witnesses predict
+the cost of the same pair on different electric paths.
 
 This is a new open preparation for the [local energy
 interaction](../README.md). It follows the separation of recorded

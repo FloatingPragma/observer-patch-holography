@@ -16,11 +16,11 @@ def receivers(net):
     return a, (x, c, b)
 
 
-def challenge(net, final, repair, ticks=(.011, .0095, .0125)):
+def challenge(net, final, repair, ticks=(.011, .0095, .0125), *, star=None):
     """Use local energy differences for the unknowns, separately book the standards."""
     if len(set(final)) != 1 or final[0].word not in (0, MAX_WORD) or not final[0].counter:
         raise ValueError("Need one settled background")
-    a, homes = receivers(net)
+    a, homes = receivers(net) if star is None else star
     q, w = final[a].counter, final[a].word
     varied = w ^ np.arange(MAX_WORD+1)
     k, ka = -q*HAND[w], -q*HAND[varied]
