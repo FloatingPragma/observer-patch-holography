@@ -1,0 +1,672 @@
+{
+  "frozen": 0.5253441048502933,
+  "individual": {
+    "L1-6092": {
+      "pairs": 120,
+      "later": 2760,
+      "mismatches": 0,
+      "rings": 42,
+      "nonclosing": 30,
+      "cycle": {
+        "corner": 0,
+        "homes": [
+          0,
+          4,
+          8,
+          12,
+          16
+        ],
+        "offsets": [
+          0,
+          -2,
+          0,
+          2,
+          -1
+        ],
+        "total": -1
+      },
+      "different_corners": 60,
+      "three_increases": 58,
+      "rejects": 51,
+      "example": {
+        "homes": [
+          0,
+          4
+        ],
+        "writes": [
+          1,
+          19,
+          20
+        ],
+        "counters": [
+          [
+            0,
+            0
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            15,
+            2
+          ]
+        ],
+        "cross": 13
+      },
+      "active_sha256": "bcd035a2e8281b1c31e6a8916f9825b4e683d562084542a286e42420cfb367e1"
+    },
+    "L1-7092": {
+      "pairs": 120,
+      "later": 480,
+      "mismatches": 0,
+      "rings": 42,
+      "nonclosing": 35,
+      "cycle": {
+        "corner": 0,
+        "homes": [
+          0,
+          4,
+          8,
+          12,
+          16
+        ],
+        "offsets": [
+          -2,
+          -2,
+          0,
+          2,
+          0
+        ],
+        "total": -2
+      },
+      "different_corners": 60,
+      "three_increases": 24,
+      "rejects": 11,
+      "example": {
+        "homes": [
+          49,
+          69
+        ],
+        "writes": [
+          1,
+          4,
+          6
+        ],
+        "counters": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "cross": 1
+      },
+      "active_sha256": "a14db47b5efef0033c51fc2f9685753fb5d5b95cb8aae6b3ac1f31de657a4791"
+    },
+    "L1-8092": {
+      "pairs": 120,
+      "later": 1920,
+      "mismatches": 0,
+      "rings": 42,
+      "nonclosing": 33,
+      "cycle": {
+        "corner": 1,
+        "homes": [
+          6,
+          9,
+          37,
+          78,
+          20
+        ],
+        "offsets": [
+          -2,
+          0,
+          1,
+          0,
+          0
+        ],
+        "total": -1
+      },
+      "different_corners": 60,
+      "three_increases": 42,
+      "rejects": 33,
+      "example": {
+        "homes": [
+          8,
+          12
+        ],
+        "writes": [
+          1,
+          12,
+          13
+        ],
+        "counters": [
+          [
+            0,
+            0
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            11,
+            2
+          ]
+        ],
+        "cross": 9
+      },
+      "active_sha256": "b880f063f56c3175e2efbe1aea3bcbe79a4dfda57790b0951da9b04d1a572e9d"
+    },
+    "L1-9092": {
+      "pairs": 120,
+      "later": 840,
+      "mismatches": 0,
+      "rings": 42,
+      "nonclosing": 31,
+      "cycle": {
+        "corner": 0,
+        "homes": [
+          0,
+          4,
+          8,
+          12,
+          16
+        ],
+        "offsets": [
+          -2,
+          1,
+          2,
+          0,
+          0
+        ],
+        "total": 1
+      },
+      "different_corners": 60,
+      "three_increases": 34,
+      "rejects": 22,
+      "example": {
+        "homes": [
+          8,
+          12
+        ],
+        "writes": [
+          1,
+          4,
+          6
+        ],
+        "counters": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "cross": -3
+      },
+      "active_sha256": "fcfc2016e9a0348f745be5d54669afee16beca8cc1be2366e6d93c10e53d72e1"
+    },
+    "L2-6093": {
+      "pairs": 480,
+      "later": 78240,
+      "mismatches": 0,
+      "rings": 162,
+      "nonclosing": 122,
+      "cycle": {
+        "corner": 0,
+        "homes": [
+          0,
+          16,
+          32,
+          48,
+          64
+        ],
+        "offsets": [
+          0,
+          -2,
+          -1,
+          0,
+          2
+        ],
+        "total": -1
+      },
+      "different_corners": 220,
+      "three_increases": 220,
+      "rejects": 179,
+      "example": {
+        "homes": [
+          0,
+          16
+        ],
+        "writes": [
+          1,
+          10,
+          11
+        ],
+        "counters": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "cross": -2
+      },
+      "active_sha256": "82b144fc94e65878a3b9065a91b997c9cfbfec46757b7feb9503a673cd6da6ab",
+      "matched": 307,
+      "stationary": 4,
+      "example_lag": {
+        "origin": 119,
+        "sign": 1,
+        "matches": [
+          [
+            2,
+            11,
+            20
+          ],
+          [
+            3,
+            12,
+            21
+          ]
+        ]
+      }
+    },
+    "L2-7093": {
+      "pairs": 480,
+      "later": 40800,
+      "mismatches": 0,
+      "rings": 162,
+      "nonclosing": 125,
+      "cycle": {
+        "corner": 1,
+        "homes": [
+          24,
+          36,
+          148,
+          312,
+          80
+        ],
+        "offsets": [
+          0,
+          0,
+          2,
+          -1,
+          0
+        ],
+        "total": 1
+      },
+      "different_corners": 220,
+      "three_increases": 207,
+      "rejects": 184,
+      "example": {
+        "homes": [
+          0,
+          16
+        ],
+        "writes": [
+          1,
+          3,
+          5
+        ],
+        "counters": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "cross": 1
+      },
+      "active_sha256": "f5ae77e6cd55ee7e9ab849db894b7049b6a46cd0ba02ef95903c830a6540fd7d",
+      "matched": 279,
+      "stationary": 4,
+      "example_lag": {
+        "origin": 244,
+        "sign": 1,
+        "matches": [
+          [
+            6,
+            20,
+            34
+          ],
+          [
+            7,
+            21,
+            35
+          ]
+        ]
+      }
+    },
+    "L2-8093": {
+      "pairs": 480,
+      "later": 30720,
+      "mismatches": 0,
+      "rings": 162,
+      "nonclosing": 119,
+      "cycle": {
+        "corner": 0,
+        "homes": [
+          0,
+          16,
+          32,
+          48,
+          64
+        ],
+        "offsets": [
+          0,
+          -1,
+          0,
+          -2,
+          1
+        ],
+        "total": -2
+      },
+      "different_corners": 220,
+      "three_increases": 219,
+      "rejects": 182,
+      "example": {
+        "homes": [
+          32,
+          48
+        ],
+        "writes": [
+          1,
+          4,
+          5
+        ],
+        "counters": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "cross": 1
+      },
+      "active_sha256": "e26a359a060a1cfa69d7cea4cecd50f0e9003e9afb8153679cb15bd8912c5f4c",
+      "matched": 237,
+      "stationary": 4,
+      "example_lag": {
+        "origin": 132,
+        "sign": 1,
+        "matches": [
+          [
+            1,
+            10,
+            19
+          ],
+          [
+            2,
+            11,
+            20
+          ]
+        ]
+      }
+    },
+    "L2-9093": {
+      "pairs": 480,
+      "later": 20160,
+      "mismatches": 0,
+      "rings": 162,
+      "nonclosing": 124,
+      "cycle": {
+        "corner": 0,
+        "homes": [
+          0,
+          16,
+          32,
+          48,
+          64
+        ],
+        "offsets": [
+          -1,
+          1,
+          0,
+          -2,
+          1
+        ],
+        "total": -1
+      },
+      "different_corners": 220,
+      "three_increases": 217,
+      "rejects": 188,
+      "example": {
+        "homes": [
+          0,
+          16
+        ],
+        "writes": [
+          1,
+          5,
+          11
+        ],
+        "counters": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            3
+          ]
+        ],
+        "cross": -9
+      },
+      "active_sha256": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695",
+      "matched": 243,
+      "stationary": 5,
+      "example_lag": {
+        "origin": 289,
+        "sign": -1,
+        "matches": [
+          [
+            1,
+            17,
+            33
+          ],
+          [
+            2,
+            18,
+            34
+          ]
+        ]
+      }
+    }
+  },
+  "omit": "L2-6093",
+  "all": {
+    "echo": {
+      "n": 1066,
+      "sites": 245,
+      "largest": 22,
+      "per_hop": [
+        15,
+        29,
+        54,
+        59,
+        86,
+        98,
+        100,
+        83,
+        70,
+        64,
+        57,
+        70,
+        70,
+        68,
+        56,
+        26,
+        21,
+        14,
+        10,
+        9,
+        5,
+        1,
+        1
+      ],
+      "depth": 12,
+      "half_gain_lower": 6.168728444019337,
+      "x_min": 0.91552734375,
+      "lower_at_13": 0.5768319415732123,
+      "lower_at_max": 0.28115778133863345
+    },
+    "stay": {
+      "n": 17,
+      "sites": 16,
+      "largest": 16,
+      "per_hop": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        4,
+        4,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "depth": 12,
+      "half_gain_lower": 0.27661128189362927,
+      "x_min": 0.0,
+      "lower_at_13": 0.0,
+      "lower_at_max": 0.0
+    },
+    "count": {
+      "n": 4088,
+      "4": {
+        "gain_lower": 181.81557562271132,
+        "grid_estimate": 0.725184304203644
+      },
+      "3": {
+        "gain_lower": 119.78176579073806,
+        "grid_estimate": 0.857829327355213
+      }
+    }
+  },
+  "shorter": {
+    "echo": {
+      "n": 759,
+      "sites": 214,
+      "largest": 22,
+      "per_hop": [
+        10,
+        21,
+        40,
+        38,
+        57,
+        64,
+        60,
+        52,
+        49,
+        46,
+        48,
+        48,
+        48,
+        60,
+        46,
+        19,
+        16,
+        13,
+        8,
+        9,
+        5,
+        1,
+        1
+      ],
+      "depth": 12,
+      "half_gain_lower": 2.817557917759814,
+      "x_min": 0.902099609375,
+      "lower_at_13": 0.4903480567241401,
+      "lower_at_max": 0.2051102532227142
+    },
+    "stay": {
+      "n": 13,
+      "sites": 12,
+      "largest": 16,
+      "per_hop": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        3,
+        2,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "depth": 12,
+      "half_gain_lower": 0.13743548612193557,
+      "x_min": 0.0,
+      "lower_at_13": 0.0,
+      "lower_at_max": 0.0
+    },
+    "count": {
+      "n": 3035,
+      "4": {
+        "gain_lower": 132.32283264609396,
+        "grid_estimate": 0.8063421144213803
+      },
+      "3": {
+        "gain_lower": 99.06245702079377,
+        "grid_estimate": 0.8560839981032187
+      }
+    }
+  }
+}
