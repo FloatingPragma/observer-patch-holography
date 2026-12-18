@@ -24,6 +24,12 @@ def map_times(times,ids,held,u,v,kind):
     if kind=='common':
         return times.mean(axis=1)
     if kind in ('slow','other'):
+        # With one omission the full hat matrix has leverage 1/3.
+        # Keep its two integer sums separate so a half-write stays exact.
+        if len(ids)==len(u)-1 and len(np.unique(ids))==len(ids):
+            rational = times @ (1+3*u[held,ids])
+            radical = times @ v[held,ids]
+            return (rational+(3 if kind=='slow' else -3)*radical/np.sqrt(5))/8
         a = design(frame(u,v if kind=='slow' else -v))
         return (times@np.linalg.pinv(a[ids]).T)@a[held]
     if kind=='surface':

@@ -120,9 +120,25 @@ distance. For a screen, try each vertex as the unknown source.
 Fit an intercept and a nonnegative slope against hop distance or
 angle. Average the predicted delay for tied best fits.
 
+For the two three-direction frames let \(U\pm V/\sqrt5\)
+be the [Gram matrix](delay_rank.py). The full fit has
+projection entries \(1/12+(U_{hj}\pm V_{hj}/\sqrt5)/4\).
+Its diagonal is \(1/3\). On deleting detector h divide
+the sum over the other eleven by \(1-1/3\), giving
+\[
+ \widehat t_h=\frac18\left[\sum_{j\ne h}(1+3U_{hj})t_j
+       \ \pm\ \frac{3}{\sqrt5}\sum_{j\ne h}V_{hj}t_j\right].
+\]
+Keep both sums integral until the last step. A half-write
+requires the second sum to vanish, so the half is exact.
+Round the lag \(\ell-\widehat t_h\) to the nearest integer
+with halves toward the larger integer. In the two bands
+the same two loop and eight electric omissions land on
+a half-write across the training and test histories.
+
 For each method and meter tabulate how often the majority sign agrees
-with a later contrast sign against rounded label minus predicted
-delay. Add one virtual hit and miss per observed lag. Fit a
+with a later contrast sign at each rounded lag.
+Add one virtual hit and miss per observed lag. Fit a
 nondecreasing probability by weighted least squares, with a floor of
 one half. Interpolate between lags and extend by the endpoint values.
 Use these fixed curves to forecast signs on the other two histories.
@@ -138,7 +154,7 @@ the paired squared error gain has range at most \(2|p-q|\) per sign.
 Sum these widths within each group to get \(r_h\). A one-sided
 95% Hoeffding lower bound for the expected gain subtracts
 \(\sqrt{\log(20)\sum_h r_h^2/2}/5760\) from its measured value.
-Against a common delay the loop gain of 0.00385 gives −0.00193.
+Against a common delay the loop gain of 0.00387 gives −0.00192.
 
 **Does direction matter at all?** Subtract the detector mean of the
 prefix probabilities at each question and future label to get \(w\).
@@ -150,9 +166,9 @@ a group. The Gaussian upper tail at \(z=\sum w_i x_i/D>0\) is
 at most \(\exp(-z^2/2)\). For a common sign probability use
 \(z=2\sum w_i 1[x_i>0]/D\) and the same bound by Hoeffding.
 
-The slow directions give 7.11 for loops and 3.26 using signs alone.
-The other band gives −0.30 on the continuous readings. Angle on the
-screen gives 9.33. The slow directions give only 0.35 on the electric
+The slow directions give 7.13 for loops and 3.26 using signs alone.
+The other band gives −0.36 on the continuous readings. Angle on the
+screen gives 9.33. The slow directions give only 0.26 on the electric
 readings. These are conditional diagnostics on a familiar archive.
 The direction test followed inspection of the scores. It cannot
 choose between screen and depth or measure variation across

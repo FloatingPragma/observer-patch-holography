@@ -111,6 +111,24 @@ def test_clock_and_censoring():
     assert panel['modular']['maximum']>13.4
 
 
+def test_half_write_omission():
+    db = saved('readings')
+    u,v,_ = rank.recover(dc.table(db,'loops')[0][:24])
+    for band,sign in [('slow',1),('other',-1)]:
+        design = dc.design(rank.frame(u,sign*v))
+        for held in range(12):
+            ids = np.delete(np.arange(12),held)[::-1]
+            times = np.full((2,11),10)
+            times[:,np.argmin(u[held,ids])] = [12,8]
+            delay = future.map_times(times,ids,held,u,v,band)
+            np.testing.assert_array_equal(delay,[9.5,10.5])
+            np.testing.assert_array_equal(future.lag(delay[:,None])[:,0,0],[16,15])
+            # Compare the algebraic formula with the full fit away from rounding.
+            basis = np.eye(11)
+            np.testing.assert_allclose(future.map_times(basis,ids,held,u,v,band),
+                                       design[held]@np.linalg.pinv(design[ids]),atol=1.e-13)
+
+
 def test_no_target_or_future_inputs():
     db = saved('readings')
     cal = saved('future')
@@ -121,6 +139,8 @@ def test_no_target_or_future_inputs():
         check = future.experiment(db,meter)
         for k in future.NAMES:
             assert abs(check['brier'][k]-panel['brier'][k])<1.e-7
+            assert check['calibration'][k]['hits']==panel['calibration'][k]['hits']
+            assert check['calibration'][k]['count']==panel['calibration'][k]['count']
         early = future.read_prefix(rows,meter)
         altered = deepcopy(rows)
         for q in altered:
