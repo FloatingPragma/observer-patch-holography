@@ -36,6 +36,11 @@ false returns in all four trials. The [force comparison](RESONANCE.md)
 finds a restoring response consistent with the pin alone on all six
 reserved launches at levels 2 to 4.
 
+On [eight new Collider settlements](BEARINGS.md) three homes
+identify six launch directions and date undated segments from
+their own local rates. The directions span three axes on a surface.
+The records leave physical depth open.
+
 ## 1 · What enters the comparison
 
 Use all 20 complete spheres of the [no-pulse preparation](../quiet.py).

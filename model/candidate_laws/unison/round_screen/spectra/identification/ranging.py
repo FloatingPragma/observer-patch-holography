@@ -49,10 +49,24 @@ def locate(response, trace, edges):
     if response.shape[0] < count or trace.shape[1] != response.shape[2]:
         raise ValueError("incomplete response dictionary")
     shapes = response[:count, edges[:, 0]] - response[:count, edges[:, 1]]
+    result = match(shapes, trace)
+    for fit in (result["estimate"], result["competitor"]):
+        if fit is not None:
+            i = fit.pop("source")
+            fit["edge"] = (edges[i] if fit["gain"] >= 0 else edges[i, ::-1]).tolist()
+            fit["gain"] = abs(fit["gain"])
+    return result
+
+
+def match(shapes, trace):
+    """Find a source, opening and signed amplitude among shifted local waveforms."""
+    count = len(trace)
+    if shapes.shape[0] != count or shapes.shape[2] != trace.shape[1] or shapes.shape[1] < 2:
+        raise ValueError("incomplete response dictionary")
     # For each possible start, shift the trace to the left and pad with zero.
     lag = np.arange(count)
     targets = np.vstack((trace, np.zeros_like(trace)))[lag[:, None] + lag]
-    products = targets.reshape(count, -1) @ shapes.transpose(1, 0, 2).reshape(len(edges), -1).T
+    products = targets.reshape(count, -1) @ shapes.transpose(1, 0, 2).reshape(shapes.shape[1], -1).T
     power = np.cumsum(np.sum(shapes**2, axis=2), axis=0)[::-1]
     amplitudes = np.divide(products, power, out=np.zeros_like(products), where=power > 0)
     score = products*amplitudes
@@ -64,8 +78,7 @@ def locate(response, trace, edges):
         gain = amplitudes[t, i]
         error = trace.copy()
         error[t:] -= gain*shapes[:count-t, i]
-        order = edges[i] if gain >= 0 else edges[i, ::-1]
-        fits.append(dict(opening=int(t+1), edge=order.tolist(), gain=float(abs(gain)),
+        fits.append(dict(opening=int(t+1), source=int(i), gain=float(gain),
                          error=float(np.linalg.norm(error))))
     fits.sort(key=lambda f: f["error"])
     best, other = fits
