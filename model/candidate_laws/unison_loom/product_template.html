@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom · Comparing the two clock readings</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f4ed;color:#162f35;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{margin:auto;max-width:1024px;padding:25px 30px}header{border-top:4px solid #164f53;padding-top:17px}small,label{font-size:12px;letter-spacing:.055em;font-weight:650}small{color:#176c65;text-transform:uppercase}h1{font:normal clamp(31px,4.7vw,46px)/1.14 Georgia,serif;margin:6px 0;letter-spacing:-1px}p{margin:6px 0;max-width:890px}
+nav{display:grid;grid-template-columns:1fr 1fr 1.9fr 2fr;gap:12px;margin:18px 0}
+select,button{background:white;border:1px solid #aab8b5;border-radius:6px;font:500 14px system-ui;color:inherit;padding:9px;cursor:pointer}select{width:100%;margin-top:6px}
+section{background:#122e3a;color:#f1f5f2;padding:18px 22px;border-radius:10px}
+.legend,.scrub{display:flex;align-items:center;flex-wrap:wrap;gap:9px 17px}
+.legend{font-size:14px;justify-content:center}.legend span:before{content:'';width:.8em;height:.8em;display:inline-block;border-radius:100%;background:currentColor;margin-right:6px}
+.fixed{color:#60e2ca}.trial{color:#ffad64}.meta{font-size:13px;color:#bbd5d9}
+canvas{width:100%;display:block;height:284px;cursor:crosshair;touch-action:pan-y}
+.scrub{margin:13px 0}#play{background:#176c65;color:white;min-width:76px}input{flex:1;accent-color:#176c65;min-width:90px}output{min-width:122px;font-weight:600}
+.values,.text{display:grid;gap:14px;grid-template-columns:repeat(4,1fr)}
+.values{padding-top:14px;border-top:1px solid #3e5963;font-size:13px}
+.values strong{display:block;font-size:22px;margin-top:3px}
+.text{grid-template-columns:1fr 1fr;margin-top:20px;gap:22px;font-size:14px}
+#reason{font-size:14px;color:#d2e1e2;margin:12px 0 2px}#warning{border-left:3px solid #ab6933;padding-left:13px}
+@media(max-width:700px){main{padding:16px}nav,.values{grid-template-columns:1fr 1fr}.text{grid-template-columns:1fr;gap:8px}section{padding:14px}canvas{height:245px}input{order:5;flex-basis:100%}select{font-size:13px;padding:9px 3px}.legend{font-size:12px}.values strong{font-size:18px}}
+</style></head>
+<body><main>
+<header><small>Unison Loom · Eight settled spheres · Local instruments</small>
+<h1>Which clock predicts my readings?</h1>
+<p>Follow one home’s electric and loop measurements during repair. Both predictions start from the same measured settings and transfers. The clock controls how far the gauge interaction advances between reports.</p></header>
+<nav>
+<label>Settlement<select id="run"></select></label>
+<label>Observer<select id="home"></select></label>
+<label>Instrument<select id="meter"></select></label>
+<label>Alternative<select id="model">
+<option value="0.0001/0">Growth · 0.0001</option>
+<option value="-0.0001/0">Contraction · 0.0001</option>
+<option value="1e-06/0">Growth · 0.000001</option>
+<option value="fixed0.0001">Constant offset · 0.0001</option>
+<option value="bits16">Round input to 16 bits</option>
+</select></label>
+</nav>
+<div class="scrub"><button id="play">Play</button><button id="prev" aria-label="Previous write">−</button><button id="next" aria-label="Next write">+</button><input id="step" type="range" min="1" value="1" aria-label="Local active write"><output id="number"></output></div>
+<section>
+<div class="legend"><span>Recorded</span><span class="fixed">Fixed step</span><span class="trial">Alternative</span></div>
+<canvas id="plot" aria-label="One recorded channel and two predicted means through this write"></canvas>
+<div class="values">
+<div>Recorded<strong id="reading"></strong></div><div class="fixed">Fixed mean<strong id="fixed"></strong></div>
+<div class="trial">Alternative mean<strong id="rival"></strong></div>
+<div>All local channels<strong id="score"></strong></div></div>
+<p id="reason"></p><p class="meta">Positive log likelihood favours the fixed step. The score adds all 18 local channels through this write. Meter noise has standard deviation √3.</p>
+</section>
+<div class="text">
+<div><small>Receiver and clock</small><p id="label"></p><p>Write numbers order this home’s three appointments. Interpreting a write as a fixed proper period is an assumption. Both forecasts use the shared records after delivery.</p></div>
+<div><small>What changes</small><p id="change"></p><p id="warning">A reaction to a clock change tests the assumed link between clocks and the gauge interaction. This comparison alone supplies no measurement of expanding distances.</p></div>
+</div>
+</main>
+<script>
+'use strict';
+const db=/* LOCAL */null;
+const $=id=>document.getElementById(id),put=(id,text)=>$(id).textContent=text;
+let h,max,timer;
+function stop(){clearInterval(timer);timer=null;put('play','Play')}
+function load(){
+ const item=db[$('run').value],k=Math.max(0,$('home').selectedIndex);
+ $('home').replaceChildren(...Object.keys(item).map(q=>new Option('Home '+q,q)));$('home').selectedIndex=k;
+ choose()
+}
+function choose(){
+ stop();h=db[$('run').value][$('home').value];max=h.observed.length;
+ const k=$('meter').selectedIndex;
+ $('meter').replaceChildren(...h.labels.map((q,i)=>new Option(q,i)));
+ $('meter').selectedIndex=k<0?3:k;
+ $('step').max=max;$('step').value=max;draw()
+}
+function draw(){
+ const i=+$('step').value,j=$('meter').selectedIndex,alt=$('model').value,vs=h[alt],a=h.reference,y=h.observed;
+ const n=i-1;
+ put('number','Write '+i+' / '+max);put('reading',y[n][j].toFixed(4));put('fixed',a[n][j].toFixed(4));put('rival',vs[n][j].toFixed(4));
+ let score=0,range=1;
+ for(let k=0;k<i;k++){
+  for(let c=0;c<18;c++)score+=((y[k][c]-vs[k][c])**2-(y[k][c]-a[k][c])**2)/6;
+  range=Math.max(range,Math.abs(y[k][j]),Math.abs(vs[k][j]),Math.abs(a[k][j]))
+ }
+ put('score',score.toFixed(3)+' nats');
+ put('reason',i*18+' reports through local write '+i+'. The chart shows '+h.labels[j].toLowerCase()+'.');
+ put('label','Home '+$('home').value+' sealed at local version '+h.seal+'. This replay covers '+max+' active writes, stopping at 60 or settlement.');
+ let text;
+ if(alt==='bits16')text='Only the opening settings are rounded to 16 fractional bits. Both time steps remain fixed.';
+ else if(alt==='fixed0.0001')text='Every time step is multiplied by exp(0.0001). There is no growth in this control.';
+ else{const g=parseFloat(alt);text='Log growth per write is '+g+'. With the first step fixed, both the impulse and turn factors at this write are '+Math.exp(-g*n).toFixed(7)+' times their original values.'}
+ put('change',text);
+ const graph=$('plot'),w=graph.clientWidth,H=graph.clientHeight,ctx=graph.getContext('2d'),left=34,right=w-17;
+ graph.width=2*w;graph.height=2*H;ctx.scale(2,2);ctx.font='12px system-ui';range=Math.ceil(range);
+ const X=k=>left+(right-left)*k/(max-1),Y=v=>20+(H-54)*(1-v/range)/2;
+ function line(x,y,u,v,colour){ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(u,v);ctx.strokeStyle=colour;ctx.stroke()}
+ ctx.fillStyle='#bdd9d7';ctx.lineWidth=1;
+ for(let v of [-range,0,range]){line(left,Y(v),right,Y(v),'#355462');ctx.fillText(v,3,Y(v)+4)}
+ line(X(n),Y(range),X(n),Y(-range),'#79929a');
+ for(let k of [0,Math.floor((max-1)/2),max-1])ctx.fillText(k+1,X(k)-4,H-12);
+ for(let [index,q] of [a,vs].entries()){
+  ctx.lineWidth=index?2.1:3.1;ctx.strokeStyle=index?'#ffad64':'#60e2ca';ctx.beginPath();
+  if(index)ctx.setLineDash([6,4]);
+  for(let k=0;k<i;k++)ctx.lineTo(X(k),Y(q[k][j]));
+  ctx.stroke();ctx.setLineDash([]);ctx.beginPath();ctx.arc(X(n),Y(q[n][j]),index?3:5,0,7);ctx.fillStyle=ctx.strokeStyle;ctx.fill()
+ }
+ ctx.fillStyle='white';
+ for(let k=0;k<i;k++){ctx.beginPath();ctx.arc(X(k),Y(y[k][j]),k===n?4.5:2.4,0,7);ctx.fill()}
+}
+function step(n){$('step').value=n;draw();if(n>=max)stop()}
+$('run').onchange=load;$('home').onchange=choose;$('meter').onchange=draw;$('model').onchange=draw;
+$('step').oninput=()=>{stop();draw()};$('prev').onclick=()=>step(+$('step').value-1);$('next').onclick=()=>step(+$('step').value+1);
+$('plot').onclick=e=>{stop();step(Math.round(1+(max-1)*(e.offsetX-34)/($('plot').clientWidth-51)))};
+$('play').onclick=()=>{
+ if(timer)return stop();if(+$('step').value===max)step(1);
+ put('play','Pause');timer=setInterval(()=>step(+$('step').value+1),250)
+};
+for(const q in db)$('run').add(new Option(q,q));$('run').value='L2-7093';load();window.addEventListener('resize',draw);
+</script></body></html>

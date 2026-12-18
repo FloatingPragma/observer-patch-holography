@@ -44,6 +44,21 @@ menu. [Replay the ball about the observer](MAXWELL.md#replay-a-history).
 · [A gravity comparison](SKY.md#step-6--a-physical-discriminator-for-gravity)
 · [Finite implications in Lean](SkyReadings.lean)
 
+## Does the gauge interaction measure optical time?
+
+The [impulse and the following turn](PRODUCT.md) determine a
+time step under one action normalization, even if that
+normalization varies. In the ideal conditional law the step
+is constant. Equating it to conformal time on a fixed comoving
+mesh with equal proper periods gives zero expansion. With
+noisy readings the bound depends on the calibration. The
+full response distinguishes even a small change of the step
+on the longer histories. Identifying it with a physical light
+clock remains open.
+
+[Replay one home’s readings](PRODUCT.md#see-what-home-0-recorded)
+· [Derivation](PRODUCT_CLOCK.md) · [Scores](product_replay.json)
+
 ## Can the journal paths time a detector signal?
 
 **The paths omit effects on actual measurements.** The
