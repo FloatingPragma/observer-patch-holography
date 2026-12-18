@@ -24,7 +24,13 @@ def test_bound_and_counts():
     archived = json.loads((HERE/'windows.json').read_bytes())
     for name,row in r.items():
         for k,x in row.items():
-            assert x==pytest.approx(archived[name][k],abs=0)
+            expected = archived[name][k]
+            # Keep all observed event counts exact across platforms.
+            for field in x.keys() | expected.keys():
+                if field=='upper':
+                    assert x[field]==pytest.approx(expected[field],rel=1.e-12,abs=0.)
+                else:
+                    assert x[field]==expected[field]
     assert [r['24_all'][k]['agree'] for k in ['closing','paired','difference']]==[50,67,26]
     counts = [r['full_L2-'+str(s)]['paired']['n']//8 for s in (6093,7093,8093,9093)]
     assert counts==[41,21,16,10]
