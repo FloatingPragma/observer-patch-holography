@@ -149,11 +149,25 @@ def basis_inputs(log, tape, J):
     )
 
 
-def score(k, y, z, p, d, s, n_edges, orth, ballot, h=1 / 3, use_transfers=True):
+def score(
+    k,
+    y,
+    z,
+    p,
+    d,
+    s,
+    n_edges,
+    orth,
+    ballot,
+    h=1 / 3,
+    use_transfers=True,
+    *,
+    opening_variance=1.5,
+):
     """All innovations in one pass. Constants common to every model cancel."""
     f = np.sqrt(k)
     mu = np.zeros((len(k), 2))
-    V = np.tile(1.5 * np.eye(2), (len(k), 1, 1))
+    V = np.tile(opening_variance * np.eye(2), (len(k), 1, 1))
     chi = 0.0
     logvar = 0.0
 

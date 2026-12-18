@@ -1,0 +1,178 @@
+{
+  "nominal": 1.5,
+  "hotter": 2.9142135623730945,
+  "rows": [
+    {
+      "address": 0,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 6,
+        "last_receipt": 11,
+        "seal": 12,
+        "active_sha256": "426f7e43c3a53c840fa2e4b3a0098892491cae834cb5b9a8cd2bf7b86b5faa6b",
+        "local_sha256": "262d8d5d1b3dd1449062b9e6f7ddf7448bb56450b43878f7d996fc27d5a209fa"
+      },
+      "directions": 23,
+      "interval95": [
+        1.66660536029992,
+        7.343635779676041
+      ],
+      "quiet_start_chi2": 76.3530538076409,
+      "nominal_chi2": 40.87967072413769,
+      "hotter_chi2": 25.315479255145085,
+      "central95": [
+        11.688551922452438,
+        38.07562725035579
+      ],
+      "log_nominal_over_hotter": -1.9111021693525574,
+      "expected_log_nominal_over_hotter": 1.3093703797822625
+    },
+    {
+      "address": 1,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 61,
+        "last_receipt": 72,
+        "seal": 73,
+        "active_sha256": "4b5521af47f106ac5ffadd25ff02b71e42682a6f51185409d9168bdfaf38e5ce",
+        "local_sha256": "0201b2fa589151e89a2d498b2a9a15283440ac51ec40ef6cac3fcc2f30f4fed3"
+      },
+      "directions": 83,
+      "interval95": [
+        1.1984030792144207,
+        2.6645644527334653
+      ],
+      "quiet_start_chi2": 193.0237499901654,
+      "nominal_chi2": 93.52078846071723,
+      "hotter_chi2": 55.44807045132177,
+      "central95": [
+        59.691753033533836,
+        110.09023807488876
+      ],
+      "log_nominal_over_hotter": 2.3618665279354403,
+      "expected_log_nominal_over_hotter": 4.776975856053072
+    },
+    {
+      "address": 2,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 65,
+        "last_receipt": 88,
+        "seal": 89,
+        "active_sha256": "4b56f08790a97950fb34d75eb7d85d8c012252128d2b7e472ae6a5a82021f1ba",
+        "local_sha256": "d073554cddda0bf7fc1744eba3d1b6069e8d1257fe90c01bf8e15e4bb6299ee6"
+      },
+      "directions": 323,
+      "interval95": [
+        1.3301640329376987,
+        2.0106743406925722
+      ],
+      "quiet_start_chi2": 699.0470046190899,
+      "nominal_chi2": 343.3793586755761,
+      "hotter_chi2": 204.26282345502142,
+      "central95": [
+        275.10500649432987,
+        374.68191484631734
+      ],
+      "log_nominal_over_hotter": 13.72042967103269,
+      "expected_log_nominal_over_hotter": 18.562505474664587
+    },
+    {
+      "address": 3,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 220,
+        "last_receipt": 267,
+        "seal": 268,
+        "active_sha256": "be255ef5186f5479d69a4d6e125e60af14fcf3e74f4523476850682c9e6f2ea6",
+        "local_sha256": "70055a2a599fc10fab45b00a2abe4aa6a4fbe7a0d669842240cc6f808372cc99"
+      },
+      "directions": 1283,
+      "interval95": [
+        1.3013441593060084,
+        1.6174620969340898
+      ],
+      "quiet_start_chi2": 2492.6127485679544,
+      "nominal_chi2": 1252.060948545453,
+      "hotter_chi2": 752.4328450395758,
+      "central95": [
+        1185.624319357001,
+        1384.1638675398417
+      ],
+      "log_nominal_over_hotter": 80.99434222194657,
+      "expected_log_nominal_over_hotter": 73.7128374109854
+    },
+    {
+      "address": "repeat",
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 98,
+        "last_receipt": 145,
+        "seal": 146,
+        "active_sha256": "da928b53f228893cf7bc4ef5d62ba7cd707f5b29df5f41548c28165b9e60d3da",
+        "local_sha256": "eb81bff07c3014d05b8172cb3ec5eead144287c2434fda0b191fe41c138f1122"
+      },
+      "directions": 1283,
+      "interval95": [
+        1.3888621459664323,
+        1.71600708739048
+      ],
+      "quiet_start_chi2": 2637.447624438276,
+      "nominal_chi2": 1309.3650495984948,
+      "hotter_chi2": 782.080568943303,
+      "central95": [
+        1185.624319357001,
+        1384.1638675398417
+      ],
+      "log_nominal_over_hotter": 67.15162237434419,
+      "expected_log_nominal_over_hotter": 73.70728785436438
+    },
+    {
+      "address": "prospective",
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 167,
+        "last_receipt": 214,
+        "seal": 215,
+        "active_sha256": "357541cba83948163537a54ccc05ef87b1fc4ba3892ff085b190572c7eee8e84",
+        "local_sha256": "03dd6a865c225589360515e36a18669543028502e908d7741adc7debf64a9596"
+      },
+      "directions": 1283,
+      "interval95": [
+        1.4138052482106993,
+        1.7477364505400963
+      ],
+      "quiet_start_chi2": 2656.9480833105845,
+      "nominal_chi2": 1326.553610458229,
+      "hotter_chi2": 794.4344411510003,
+      "central95": [
+        1185.624319357001,
+        1384.1638675398417
+      ],
+      "log_nominal_over_hotter": 64.74706297563512,
+      "expected_log_nominal_over_hotter": 73.71205966554935
+    }
+  ],
+  "pooled": {
+    "directions": 4278,
+    "interval95": [
+      1.455700987330196,
+      1.635480003001482
+    ],
+    "quiet_start_chi2": 8755.43226473371,
+    "nominal_chi2": 4365.759426462608,
+    "hotter_chi2": 2613.9742282953675,
+    "central95": [
+      4098.607657845711,
+      4461.180826545513
+    ],
+    "log_nominal_over_hotter": 227.06422160154148,
+    "expected_log_nominal_over_hotter": 245.78103664139906
+  }
+}

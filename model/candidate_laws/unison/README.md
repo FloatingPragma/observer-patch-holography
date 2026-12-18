@@ -23,12 +23,18 @@ All enrolled homes compare their corner memories while they balance loads. Two r
 
 **Scope.** The [passive record fit](PASSIVE.md) tests the dispersion and coupling. The [centered fluctuation test](COVARIANCE.md) shows one low result and a follow-up near the prediction. The [proof](FIELD.md) concerns a specified class of smooth effective measurements with detector and action calibration under refinement. The apparatus, full enrollment and equilateral surface are supplied. A raw load journal lacks the wave readings. The Reciprocal Seam v5 experiment and the [earlier paired patches](../chime_v2/PAIRED.md) are separate constructions.
 
+## How much of a history does the wave model cover?
+
+The [joint record bound](RECORD_LAW.md) covers every decision on the first eight nonconstant modes over 32 active writes on each of the three 1,280-home allocation paths. The maximum difference in event probability is at most 0.033 under the specified detector and [surface calibration](SURFACE.md), including the numerical spectral allowance. The bound concerns 768 recorded numbers jointly. It becomes uninformative for all 27 modes over the longest histories. The comparison is conditional on the supplied calibration and uses previously inspected records.
+
 ## Further checks on the same construction
 
 * [Five-level hand](ports/README.md) and [sharp operations](ports/INTEGRATION.md). The five-level implementation has an exact two-level compression on the baseline programs. Extra preparations distinguish its twelve port directions.
 * [Finite memory](capacity/README.md). A finite instrument approximates the complete binned field history on the specified domain. An undersized implementation fails.
-* [Two channels](channels/README.md). The observed spectral ratio changes with the window. Neither finite comparison establishes a third spatial coordinate.
-* [Diamond and clock comparisons](diamonds/README.md). The archived comparisons do not independently select a de Sitter geometry.
+* [Opening variance and maximum randomness](randomness/README.md). The six histories together distinguish the nominal thermal preparation from cold and hot controls even after binning. The smallest alone favors the hotter control. The entropy proof specifies the required opportunity and energy constraints.
+* [Current conservation](channels/WARD.md). Two portions of the active record distinguish the sign of the spatial current in the joint comparison.
+* [Two channels](channels/README.md). The lowest frequencies disagree on finite spheres. The [conditional limit](channels/LIMIT.md) gives predictions of a free 3+1 field for fixed smooth comparisons under growing resolution and a long filter.
+* [Diamond and clock comparisons](diamonds/README.md). The [gain check](diamonds/GAIN.md) constrains the conversion from rate to displacement. The archived comparisons do not independently select a de Sitter geometry.
 
 ## Reproduce
 
@@ -44,6 +50,8 @@ python -m model.candidate_laws.unison.modular
 python -m model.candidate_laws.unison.continuum
 python -m model.candidate_laws.unison.covariance
 python -m model.candidate_laws.unison.covariance --available
+python -m model.candidate_laws.unison.record_law
+python -m model.candidate_laws.unison.enclosure
 python -m pytest -q model/candidate_laws/unison
 ```
 

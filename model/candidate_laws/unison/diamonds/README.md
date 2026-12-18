@@ -2,7 +2,7 @@
 
 **No independent preference follows from these records.** Receiver 0 can compare actual private hand readings, elapsed commits and interval sizes in the previous-version links. The hand comparison favors a uniform phase per commit over either proposed flow for the inner interval. One area prediction comes close, but changing scale or the treatment of boundary records changes the inferred curvature. A calibrated field comparison that could settle the question is given below.
 
-[Reader](compare.py) · [Results and hashes](checks.json) · [Unison records](../records/) · [Clock and reference protocol](../SPEC.md)
+[Gain and timing tests](GAIN.md) · [Reader](compare.py) · [Results and hashes](checks.json) · [Unison records](../records/) · [Clock and reference protocol](../SPEC.md)
 
 ## Which comparison is missing?
 

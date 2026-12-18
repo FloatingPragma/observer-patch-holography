@@ -1,0 +1,37 @@
+{
+  "certificate": "66aaf8650a90fbbc11aa40126f3e0c76fd38c632cb0483cba2bb151d814cb594",
+  "width": 0.000244140625,
+  "directions": 4278,
+  "nominal_failure_bound": 6.300992368565111e-11,
+  "norm_change_bound": 0.05723396921669212,
+  "central95": [
+    4098.607657845711,
+    4461.180826545513
+  ],
+  "controls": [
+    {
+      "variance": 0.5,
+      "binned_chi2": 8755.429044079217,
+      "compatible_analog": [
+        8744.721503338946,
+        8766.143136273953
+      ]
+    },
+    {
+      "variance": 1.5,
+      "binned_chi2": 4365.7576936758705,
+      "compatible_analog": [
+        4358.197628509876,
+        4373.324310296329
+      ]
+    },
+    {
+      "variance": 2.9142135623730945,
+      "binned_chi2": 2613.973155022951,
+      "compatible_analog": [
+        2608.1240250744286,
+        2619.828836425938
+      ]
+    }
+  ]
+}
