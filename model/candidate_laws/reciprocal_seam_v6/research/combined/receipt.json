@@ -1,0 +1,285 @@
+{
+  "experiment": "v6_combined_unified_law",
+  "questions": [
+    "1 \u00b7 Substrate",
+    "2a \u00b7 Observer measurements",
+    "2b \u00b7 Emergent consensus universe"
+  ],
+  "part1_unified_carrier_and_cptp": {
+    "h7_masks": [
+      0,
+      1,
+      2,
+      4,
+      8,
+      16,
+      24
+    ],
+    "h7_loads": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "h7_charge_thirds": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      -3,
+      -3
+    ],
+    "exterior_1024_kraus_count": 293,
+    "exterior_1024_cptp_err": 2.220446049250313e-16,
+    "h7_49_cptp_err": 9.930136612989092e-16,
+    "h7_superop_diff_vs_v5": 0.0,
+    "all_1024_load_conservation_errors": 0,
+    "all_1024_charge_conservation_errors": 0
+  },
+  "part2_complete_sphere_settling": {
+    "1": {
+      "h7": {
+        "n_cells": 80,
+        "n_seams": 120,
+        "init_lyapunov_mu": 106,
+        "primary_lyapunov_mu": 102,
+        "final_lyapunov_mu": 102,
+        "mu_monotone_violations": 0,
+        "load_conserved": true,
+        "charge_conserved": true,
+        "extra_sweeps_to_quiet": 0,
+        "settled_quiet": true,
+        "observer0_reached_cells": 80,
+        "six_schedule_mismatches": 0
+      },
+      "exterior32": {
+        "n_cells": 80,
+        "n_seams": 120,
+        "init_lyapunov_mu": 616,
+        "primary_lyapunov_mu": 562,
+        "final_lyapunov_mu": 554,
+        "mu_monotone_violations": 0,
+        "load_conserved": true,
+        "charge_conserved": true,
+        "extra_sweeps_to_quiet": 1,
+        "settled_quiet": true,
+        "observer0_reached_cells": 80,
+        "six_schedule_mismatches": 0
+      }
+    },
+    "2": {
+      "h7": {
+        "n_cells": 320,
+        "n_seams": 480,
+        "init_lyapunov_mu": 401,
+        "primary_lyapunov_mu": 377,
+        "final_lyapunov_mu": 367,
+        "mu_monotone_violations": 0,
+        "load_conserved": true,
+        "charge_conserved": true,
+        "extra_sweeps_to_quiet": 1,
+        "settled_quiet": true,
+        "observer0_reached_cells": 320,
+        "six_schedule_mismatches": 0
+      },
+      "exterior32": {
+        "n_cells": 320,
+        "n_seams": 480,
+        "init_lyapunov_mu": 2450,
+        "primary_lyapunov_mu": 2222,
+        "final_lyapunov_mu": 2178,
+        "mu_monotone_violations": 0,
+        "load_conserved": true,
+        "charge_conserved": true,
+        "extra_sweeps_to_quiet": 1,
+        "settled_quiet": true,
+        "observer0_reached_cells": 320,
+        "six_schedule_mismatches": 0
+      }
+    },
+    "3": {
+      "h7": {
+        "n_cells": 1280,
+        "n_seams": 1920,
+        "init_lyapunov_mu": 1662,
+        "primary_lyapunov_mu": 1550,
+        "final_lyapunov_mu": 1486,
+        "mu_monotone_violations": 0,
+        "load_conserved": true,
+        "charge_conserved": true,
+        "extra_sweeps_to_quiet": 1,
+        "settled_quiet": true,
+        "observer0_reached_cells": 1280,
+        "six_schedule_mismatches": 0
+      },
+      "exterior32": {
+        "n_cells": 1280,
+        "n_seams": 1920,
+        "init_lyapunov_mu": 9627,
+        "primary_lyapunov_mu": 8651,
+        "final_lyapunov_mu": 8485,
+        "mu_monotone_violations": 0,
+        "load_conserved": true,
+        "charge_conserved": true,
+        "extra_sweeps_to_quiet": 2,
+        "settled_quiet": true,
+        "observer0_reached_cells": 1280,
+        "six_schedule_mismatches": 0
+      }
+    }
+  },
+  "part3_combined_pentagon_and_nosig": {
+    "pent_cells": [
+      0,
+      64,
+      48,
+      32,
+      16
+    ],
+    "dim": 1260,
+    "frozen_couplings": {
+      "r": 1.0,
+      "mu_0": 1.25,
+      "g_0": 1.0,
+      "e_em": 0.612372,
+      "beta_em": 2.6667
+    },
+    "E0": -10.529642,
+    "gap": 2.01712,
+    "load_fluctuation": 0.027806,
+    "chiral_condensate_sigma3_sq": 0.972194,
+    "plaquette_cos_Phi_em": 0.78158,
+    "control_mu0_zero": {
+      "gap": 1.872649,
+      "load_fluctuation": 0.079084,
+      "chiral_condensate_sigma3_sq": 0.920916
+    },
+    "cptp_01_err": 5.438959822042073e-15,
+    "cptp_23_err": 5.438959822042073e-15,
+    "nosignalling_t0_err": 2.7755575615628914e-17,
+    "seam01_click_contrast_vac_vs_dipole": 0.496325,
+    "causal_propagation_to_seam23": [
+      {
+        "t": 0.0,
+        "tvd_seam23_write_effect": 0.0
+      },
+      {
+        "t": 0.25,
+        "tvd_seam23_write_effect": 0.01302579
+      },
+      {
+        "t": 0.5,
+        "tvd_seam23_write_effect": 0.0525218
+      },
+      {
+        "t": 1.0,
+        "tvd_seam23_write_effect": 0.10851912
+      },
+      {
+        "t": 1.5,
+        "tvd_seam23_write_effect": 0.08765223
+      }
+    ]
+  },
+  "part4_color_confinement_tournament": {
+    "qqbar_singlet_C2": -0.0,
+    "qqbar_octet_C2": 3.0,
+    "M1_local_casimir_V_d0123": [
+      -0.0,
+      2.666667,
+      2.666667,
+      2.666667
+    ],
+    "M1_far_string_tension": 0.0,
+    "M3_SU3_seam_flux_V_d0123": [
+      0.0,
+      0.666667,
+      1.333333,
+      2.0
+    ],
+    "M3_string_tension_sigma": 0.666667,
+    "M3_linearity_r": 1.0,
+    "EM_to_SU3_electric_ratio_at_unified_g0": 0.28125,
+    "two_cell_baryon_tournament": {
+      "C1_load_evening_only": {
+        "su3_invariance_err": 0.0,
+        "E_vac": 5.625,
+        "dE_1q": -3.5,
+        "dE_baryon_singlet": -7.405125,
+        "dE_3q_nonsinglet": -6.0,
+        "singlet_over_nonsinglet_gap": 1.405125,
+        "binding_3dE1_minus_dE_baryon": -3.094875
+      },
+      "M1_local_casimir": {
+        "su3_invariance_err": 0.0,
+        "E_vac": 0.0,
+        "dE_1q": 0.333333,
+        "dE_baryon_singlet": -1.430501,
+        "dE_3q_nonsinglet": 1.666667,
+        "singlet_over_nonsinglet_gap": 3.097168,
+        "binding_3dE1_minus_dE_baryon": 2.430501
+      },
+      "M3_SU3_seam_flux": {
+        "su3_invariance_err": 0.0,
+        "E_vac": 0.0,
+        "dE_1q": -0.720759,
+        "dE_baryon_singlet": -2.522588,
+        "dE_3q_nonsinglet": -0.333333,
+        "singlet_over_nonsinglet_gap": 2.189255,
+        "binding_3dE1_minus_dE_baryon": 0.36031
+      }
+    }
+  },
+  "part5_static_mouth_3family_census": {
+    "level": 2,
+    "n_cells": 320,
+    "n_seams": 480,
+    "shared_seam_slot_mismatch_count": 400,
+    "shared_seam_slot_mismatch_fraction": 0.833333,
+    "lam_cyc": 1.0,
+    "max_hermiticity_err": 3.0165068689825977e-16,
+    "max_cyclic_relabel_err": 3.140379567725453e-16,
+    "max_parity_conjugation_err": 3.140376573195942e-16,
+    "cells_with_3_distinct_sym_control": 104,
+    "cells_with_3_distinct_static_H_mouth": 320,
+    "cells_with_nonzero_CP_commutator": 216,
+    "sample_equilateral_cell": {
+      "cell": 0,
+      "mouths": [
+        3,
+        1,
+        10
+      ],
+      "sym_eigs": [
+        1.32918,
+        1.32918,
+        1.487539
+      ],
+      "static_eigs": [
+        1.321371,
+        1.336989,
+        1.487539
+      ],
+      "J_CP": 0.036921,
+      "J_CP_parity_flipped": -0.036921
+    }
+  },
+  "part6_pure_fermion_3f_baryon_bulk": {
+    "level": 2,
+    "n_cells": 320,
+    "M_dyn": 1.0,
+    "E0_lowest_quark": 1.41216,
+    "baryon_threshold_3E0": 4.236479,
+    "bare_1f_peak_omega": 1.3806,
+    "bare_1f_participation_bins": 2.058,
+    "bare_1f_weight_above_3E0": 3.4624e-09,
+    "baryon_3f_participation_bins": 14.871,
+    "continuum_broadening_ratio": 7.228,
+    "baryon_3f_weight_above_3E0": 0.999996,
+    "baryon_3f_IR_cum_vs_kz2_r": 0.95201
+  }
+}

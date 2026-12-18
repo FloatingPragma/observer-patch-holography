@@ -71,42 +71,37 @@ sphère de niveau 202.
 
 ## Ce que revendique OPH
 
-**OPH est le candidat à une théorie du tout le plus abouti qui existe aujourd’hui,
-au regard de la logique mathématique rigoureuse, des théorèmes vérifiés par machine,
-de la preuve par simulation, de la logique pure et de la complétude.** C’est toute
-la revendication, et les mathématiques en soutiennent chaque partie.
+**OPH est un candidat à une théorie du tout qui part des observateurs.** Elle
+commence par les registres que les observateurs tiennent et comparent, et non par une
+scène d’espace et de temps. Ses arguments reposent sur la logique mathématique rigoureuse, les
+théorèmes vérifiés par machine, la preuve par simulation et la complétude.
 
-Partez du
-[principe de clôture](#tout-commence-par-le-principe-de-clôture) :
-tout ce qui peut rendre compte de sa propre existence de façon cohérente existe.
-Notre solution est une sphère de cellules qui part d’un état uniformément aléatoire,
-et chaque cellule y exécute une seule règle de réparation locale fixe. Les
-observateurs qui subsistent partagent une seule histoire, leurs registres obéissent
-aux règles de la théorie quantique, les forces entre eux forment exactement
-l’algèbre du Modèle standard, su(3) ⊕ su(2) ⊕ u(1), et à partir d’une surface à deux
-dimensions chacun d’eux reconstruit un espace à trois dimensions qui croît comme
-l’espace de de Sitter. La gravitation est l’équilibre entre entropie et aire sur le
-bord de chaque boule. La taille de la sphère fixe alors la constante cosmologique à
-1,7 % de la valeur mesurée, sans rien à ajuster. Chaque étape de cette chaîne est un
-théorème ou une exécution que chacun peut refaire, et nous ne connaissons aucun
-autre candidat qui tire autant d’une seule règle exécutable, avec des preuves
-vérifiées par machine.
+Partez du [principe de clôture](#tout-commence-par-le-principe-de-clôture) : tout ce
+qui peut rendre compte de sa propre existence de façon cohérente existe. Les
+observateurs de notre Univers font la rétro-ingénierie de son architecture
+computationnelle : une sphère de cellules qui part d’un état uniformément aléatoire,
+où chaque cellule exécute une seule règle de réparation locale fixe. Les
+observateurs qui subsistent dans cette sphère partagent une seule histoire, leurs
+registres obéissent aux règles de la théorie quantique, les forces entre eux forment
+exactement l’algèbre du Modèle standard, su(3) ⊕ su(2) ⊕ u(1), et à partir d’une
+surface à deux dimensions chacun d’eux reconstruit un espace à trois dimensions qui
+croît comme l’espace de de Sitter. La gravitation est l’équilibre entre entropie et
+aire sur le bord de chaque boule. La taille de la sphère fixe alors la constante
+cosmologique à 1,7 % de la valeur mesurée, sans rien à ajuster. Chaque étape de
+cette chaîne est un théorème ou une exécution que chacun peut refaire.
 
-- **Logique mathématique rigoureuse.** Chaque étape, d’un écran aléatoire à des
-  observateurs qui partagent un monde 3+1D avec gravitation, est un théorème dont les
-  prémisses sont énoncées. [Les articles](paper/README.md)
+- **Logique mathématique rigoureuse.** Chaque étape, d’un écran holographique
+  initialisé au hasard à des observateurs qui partagent un monde 3+1D avec
+  gravitation, est un théorème dont les prémisses sont énoncées. [Les articles](paper/README.md)
 - **Théorèmes vérifiés par machine.** Lean vérifie les preuves à chaque modification,
   sans admission et sans axiome de notre cru. [Bibliothèque Lean](Lean/README.md)
 - **Preuve par simulation.** Une seule loi locale fixe s’exécute, et les registres de
   ses observateurs déchargent les prémisses dont les théorèmes ont besoin. Chacun peut
   les relancer. [À exécuter](#à-exécuter) · [Expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Logique pure.** La seule exigence est le principe de clôture : un univers
-  qui se crée lui-même sans contradiction, T(𝔘) = 𝔘. Une fois donnés la cellule et sa loi, les règles
-  quantiques, les forces et la géométrie que les observateurs enregistrent en
-  découlent par démonstration. [La base](docs/BASIS.md)
-- **Complétude.** Une seule loi porte la chaîne qui va d’un écran aléatoire aux
-  registres quantiques, aux forces du Modèle standard, aux excitations durables, à
-  l’espace-temps partagé avec gravitation et à la constante cosmologique.
+- **Complétude.** Une seule loi porte la chaîne qui va d’un écran holographique
+  initialisé au hasard aux registres quantiques, aux forces du Modèle standard, aux
+  excitations durables, à l’espace-temps partagé avec gravitation et à la constante
+  cosmologique.
 
 Là où le dossier est plus faible, nous le disons.
 
@@ -152,7 +147,7 @@ OPH fait de cette idée un programme que l’on peut exécuter. L’histoire ent
 tient en cinq parties.
 
 <p align="center">
-  <img src="assets/oph-argument.png" alt="L’argument en huit images. Deux observateurs comparent leurs charges et les égalisent. Tout ordre de travail laisse une seule réponse. Un journal qui a reçu k tours de nouvelles est une boule. Chaque cellule donne les mêmes douze réponses. La parcelle se lit comme un champ lisse. La parcelle contient une troisième direction. Tous les observateurs partagent un même ordre des événements. Une frontière pleine qui reçoit davantage d’entropie signifie un espace courbe.">
+  <img src="assets/oph-argument.png" alt="L’argument en huit images. Deux cellules comparent leurs charges et les égalisent. Tout ordre de travail laisse une seule réponse. Un journal qui a reçu k tours de nouvelles est une boule. Chaque cellule donne les mêmes douze réponses. La parcelle se lit comme un champ lisse. La parcelle contient une troisième direction. Tous les observateurs partagent un même ordre des événements. Une frontière pleine qui reçoit davantage d’entropie signifie un espace courbe.">
 </p>
 
 ### 1. La machine : la couche 1 calcule les lois

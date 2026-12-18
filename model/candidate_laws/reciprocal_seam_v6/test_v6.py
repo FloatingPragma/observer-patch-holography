@@ -1,4 +1,4 @@
-"""Fast automated tests for reciprocal seam v6, its scorecard, and all nine research studies."""
+"""Fast automated tests for reciprocal seam v6, its scorecard, unified dynamics, and all ten research studies."""
 from __future__ import annotations
 
 import numpy as np
@@ -11,6 +11,14 @@ from model.candidate_laws.reciprocal_seam_v6.geometry import (
 from model.candidate_laws.reciprocal_seam_v6.research.causal_set.run import (
     build_panel_and_masked_recovery,
     run_part_a_confluence,
+)
+from model.candidate_laws.reciprocal_seam_v6.research.combined.run import (
+    run_part1_unified_carrier,
+    run_part2_sphere_settling,
+    run_part3_combined_pentagon_and_nosig,
+    run_part4_color_confinement_tournament,
+    run_part5_static_mouth_census,
+    run_part6_pure_fermion_baryon_bulk,
 )
 from model.candidate_laws.reciprocal_seam_v6.research.continuum_records.run import (
     run_2plus1d_observer_clicks,
@@ -208,3 +216,61 @@ def test_pillar4_desitter_returnpair_and_horizon_area_law():
     assert pc["hemisphere_symmetry_max_diff"] < 1e-6
     assert pc["first_law_scan"][0]["ratio_dS_over_dK"] > 0.85
     assert all(x["relative_entropy_dK_minus_dS"] > 0.0 for x in pc["first_law_scan"])
+
+
+def test_unified_carrier_settling_and_six_schedule_confluence():
+    p1 = run_part1_unified_carrier()
+    assert p1["exterior_1024_cptp_err"] < 1e-13
+    assert p1["h7_49_cptp_err"] < 1e-13
+    assert p1["h7_superop_diff_vs_v5"] < 1e-13
+    assert p1["all_1024_load_conservation_errors"] == 0
+    assert p1["all_1024_charge_conservation_errors"] == 0
+
+    p2 = run_part2_sphere_settling(levels=(1, 2))
+    for L, n in (("1", 80), ("2", 320)):
+        for sp in ("h7", "exterior32"):
+            r = p2[L][sp]
+            assert r["settled_quiet"] is True
+            assert r["mu_monotone_violations"] == 0
+            assert r["load_conserved"] is True
+            assert r["charge_conserved"] is True
+            assert r["observer0_reached_cells"] == n
+            assert r["six_schedule_mismatches"] == 0
+
+
+def test_combined_pentagon_nosignalling_confinement_mouth_and_baryon():
+    p3 = run_part3_combined_pentagon_and_nosig(loop_cutoff=1)
+    assert p3["cptp_01_err"] < 1e-12
+    assert p3["cptp_23_err"] < 1e-12
+    assert p3["nosignalling_t0_err"] < 1e-13
+    assert p3["chiral_condensate_sigma3_sq"] > p3["control_mu0_zero"]["chiral_condensate_sigma3_sq"]
+    # For loop_cutoff=1 (m_loop in {-1, 0, +1}), the operator norm of cos(Phi) is 1/sqrt(2) ~ 0.7071.
+    assert p3["plaquette_cos_Phi_em"] > 0.65
+    assert p3["seam01_click_contrast_vac_vs_dipole"] > 0.30
+    curve = p3["causal_propagation_to_seam23"]
+    assert curve[0]["tvd_seam23_write_effect"] < 1e-12
+    assert curve[3]["tvd_seam23_write_effect"] > 0.05
+
+    p4 = run_part4_color_confinement_tournament()
+    assert p4["M1_far_string_tension"] == 0.0
+    assert abs(p4["M3_string_tension_sigma"] - 2.0 / 3.0) < 1e-5
+    assert p4["M3_linearity_r"] > 0.999999
+    bt = p4["two_cell_baryon_tournament"]
+    assert bt["C1_load_evening_only"]["binding_3dE1_minus_dE_baryon"] < -1.0
+    assert bt["M3_SU3_seam_flux"]["su3_invariance_err"] < 1e-12
+    assert bt["M3_SU3_seam_flux"]["binding_3dE1_minus_dE_baryon"] > 0.2
+
+    p5 = run_part5_static_mouth_census()
+    assert p5["shared_seam_slot_mismatch_count"] == 400
+    assert p5["max_hermiticity_err"] < 1e-13
+    assert p5["max_cyclic_relabel_err"] < 1e-13
+    assert p5["max_parity_conjugation_err"] < 1e-13
+    assert p5["cells_with_3_distinct_sym_control"] == 104
+    assert p5["cells_with_3_distinct_static_H_mouth"] == 320
+    assert p5["cells_with_nonzero_CP_commutator"] == 216
+    assert abs(p5["sample_equilateral_cell"]["J_CP"]) > 0.01
+
+    p6 = run_part6_pure_fermion_baryon_bulk()
+    assert p6["bare_1f_weight_above_3E0"] < 1e-6
+    assert p6["baryon_3f_weight_above_3E0"] > 0.99
+    assert p6["continuum_broadening_ratio"] > 5.0

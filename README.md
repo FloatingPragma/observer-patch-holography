@@ -68,41 +68,38 @@ observations we conclude that we inhabit the level 202 sphere.
 
 ## What OPH claims
 
-**OPH is the most successful candidate for a theory of everything that exists
-today, measured by rigorous mathematical logic, machine-checked theorems, proof
-by simulation, pure logic and completeness.** That is the whole claim, and
-mathematics backs every part of it.
+**OPH is a candidate observers-first theory of everything.** It starts from the
+records that observers keep and compare, not from a stage of space and time. Its
+case rests on rigorous mathematical logic, machine-checked theorems, proof by
+simulation and completeness.
 
-Start from the
-[closure principle](#everything-starts-with-the-closure-principle):
-anything that can consistently account for its own existence exists. Our
-solution is a sphere of cells that begins in a uniformly random state, and every
-cell runs one fixed local repair rule. The observers who remain share one
-history, their records obey the rules of quantum theory, the forces between them
-form exactly the algebra of the Standard Model, su(3) ⊕ su(2) ⊕ u(1), and from a
-two-dimensional surface each of them reconstructs a three-dimensional space that
-grows as de Sitter space does. Gravity is the balance of entropy and area on the
-boundary of each ball. The size of the sphere then sets the cosmological
-constant within 1.7% of the measured value, with nothing to tune. Every step of
-that chain is a theorem or a run that anyone can repeat, and we know of no other
-candidate that derives as much from one executable rule with its proofs checked
-by machine.
+Start from the [closure
+principle](#everything-starts-with-the-closure-principle): anything that can
+consistently account for its own existence exists. Observers in our Universe
+reverse engineer its computational architecture: a sphere of cells that begins
+in a uniformly random state, in which every cell runs one fixed local repair
+rule. The observers who remain in that sphere share one history, their records
+obey the rules of quantum theory, the forces between them form exactly the
+algebra of the Standard Model, su(3) ⊕ su(2) ⊕ u(1), and from a two-dimensional
+surface each of them reconstructs a three-dimensional space that grows as de
+Sitter space does. Gravity is the balance of entropy and area on the boundary of
+each ball. The size of the sphere then sets the cosmological constant within
+1.7% of the measured value, with nothing to tune. Every step of that chain is a
+theorem or a run that anyone can repeat.
 
-- **Rigorous mathematical logic.** Each step from a random screen to observers
-  who share a 3+1D world with gravity is a theorem with its premises stated.
+- **Rigorous mathematical logic.** Each step from a randomly initialized
+  holographic screen to observers who share a 3+1D world with gravity is a
+  theorem with its premises stated.
   [The papers](paper/README.md)
 - **Machine-checked theorems.** Lean checks the proofs on every change, with no
   admission and no axiom of our own. [Lean library](Lean/README.md)
 - **Proof by simulation.** One fixed local law runs, and the records of its
   observers discharge the premises the theorems need. Anyone can rerun them.
   [Run it](#run-it) · [Experiments](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Pure logic.** The one requirement is the closure principle: a
-  universe that creates itself without contradiction, T(𝔘) = 𝔘. Given the cell and its law,
-  the quantum rules, the forces and the geometry that observers record follow
-  from them by proof. [The basis](docs/BASIS.md)
-- **Completeness.** One law carries the chain from a random screen to quantum
-  records, the forces of the Standard Model, lasting excitations, a shared
-  spacetime with gravity and the cosmological constant.
+- **Completeness.** One law carries the chain from a randomly initialized
+  holographic screen to quantum records, the forces of the Standard Model,
+  lasting excitations, a shared spacetime with gravity and the cosmological
+  constant.
 
 Where the case is weaker, we say so.
 

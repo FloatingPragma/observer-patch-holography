@@ -4,24 +4,35 @@
  "title": "the reciprocal seam v6 candidate law",
  "summary": "Each row grades the reciprocal seam v6 candidate on the five parts of OPH and the 31 published OpenWave criteria. Demonstrated: a theorem or direct v6 checks establish the property on the stated domain. Partial: a proved or measured prototype reading on v6 with a named missing comparison. Open: untested on v6. No result transfers from reciprocal seam v5 by ancestry.",
  "parameters": {
-  "port_register": {
-   "value": [
-    1,
-    5,
-    1
-   ],
+  "exterior_carrier": {
+   "value": "5-mode CAR exterior algebra on C^3 (+) C^2 (dim 32) paired with a 2-component tangent spinor",
    "provenance": "designed",
-   "quantity": "primary seam register multiplicities at material loads zero, one and two"
+   "quantity": "single fermionic local carrier per echosahedral cell"
   },
-  "exterior_code": {
-   "value": "5-mode CAR exterior algebra on C^3 (+) C^2 paired with a two-component tangent spinor",
-   "provenance": "designed",
-   "quantity": "local fermionic carrier per echosahedral cell"
+  "primary_subspace": {
+   "value": {
+    "masks": [
+     0,
+     1,
+     2,
+     4,
+     8,
+     16,
+     24
+    ],
+    "multiplicities": [
+     1,
+     5,
+     1
+    ]
+   },
+   "provenance": "derived",
+   "quantity": "exact isometric low-load subspace Lambda^0 (+) Lambda^1 (+) Lambda^2(C^2) inside Lambda^*(C^5)"
   },
   "seam_participation": {
-   "value": "all three exterior contacts per cell participate in coherent transport",
+   "value": "all three exterior contacts per cell participate in settling and coherent transport",
    "provenance": "designed",
-   "quantity": "complete trivalent contact graph without quenched seam punctures"
+   "quantity": "complete trivalent contact sphere without quenched seam punctures"
   },
   "spin_transport": {
    "value": "SU(2) geodesic parallel transport Omega_ij in Spin(2) on the Voronoi circumcenter dual",
@@ -37,29 +48,24 @@
   },
   "load_evening": {
    "value": {
-    "mu_0": "dimensionless on-site penalty above critical coupling kappa_c ~ 1.07"
+    "mu_0": 1.25
    },
    "provenance": "designed",
-   "quantity": "repulsive quadratic load-evening coefficient on each cell occupancy"
+   "quantity": "repulsive quadratic load-evening weight matching the integer settling unevenness functional"
   },
-  "electric_seam": {
+  "seam_flux_coupling": {
    "value": {
-    "kappa_E": "dimensionless squared oriented seam-flux coefficient"
+    "g_0": 1.0
    },
    "provenance": "designed",
-   "quantity": "electric flux energy per exterior seam under local charge balance"
+   "quantity": "single unified dimensionless seam-flux and dual-face plaquette coupling"
   },
-  "dual_plaquette": {
+  "mouth_orientation_commutator": {
    "value": {
-    "beta": "dimensionless dual-face cosine holonomy coefficient on 5- and 6-cell rings"
+    "lambda_cyc": 1.0
    },
    "provenance": "designed",
-   "quantity": "magnetic loop coupling around every closed dual corner face"
-  },
-  "gateway_order": {
-   "value": "oriented cyclic three-gateway Trotter order (0 -> 1 -> 2) with equal step tau",
-   "provenance": "designed",
-   "quantity": "local time-ordered gateway repair step on the twelve-port cell"
+   "quantity": "static Hermitian cyclic mouth-commutator weight on the cell-internal G/4 tilt band"
   },
   "coupled_current": {
    "value": "H_p = P_p - Q_p on the five-level port service",
@@ -86,24 +92,24 @@
    "why": "The probabilities of every repair add to one.",
    "status": "pass",
    "detail": "300 complete Kraus families on the directed cell seams",
-   "scorecard_summary": "All 300 directed primary seam checks form complete Kraus families on the 49 ordered inputs.",
-   "source": "model/candidate_laws/reciprocal_seam_v6/SPEC.md#primary"
+   "scorecard_summary": "All 300 directed primary seam checks form complete Kraus families obtained by restricting the full 1024-dim exterior write to H_7 x H_7.",
+   "source": "model/candidate_laws/reciprocal_seam_v6/SPEC.md#settling-and-record-writing"
   },
   "hermitian": {
    "title": "The port generator of the cell is Hermitian",
    "why": "Quantum evolution needs real energies and conserved probability.",
    "status": "pass",
    "detail": "largest asymmetry 0.0e+00",
-   "scorecard_summary": "The booked one-stock cell generator is real symmetric; the curved-sphere Dirac repair Hamiltonian is Hermitian.",
-   "source": "model/candidate_laws/reciprocal_seam_v6/SPEC.md#spinor-transport"
+   "scorecard_summary": "The booked one-stock cell generator, the static mouth operator, and the curved-sphere repair Hamiltonian are Hermitian.",
+   "source": "model/candidate_laws/reciprocal_seam_v6/SPEC.md#settled-screen-hamiltonian"
   },
   "locality": {
    "title": "Every coupling joins two ports that share a seam",
    "why": "A cell acts on its neighbours only.",
    "status": "pass",
    "detail": "every coupling joins ports that share a seam",
-   "scorecard_summary": "The booked cell generator couples adjacent ports; sphere repair acts strictly across shared exterior seams and dual rings.",
-   "source": "model/candidate_laws/reciprocal_seam_v6/SPEC.md#cyclic-plaquettes"
+   "scorecard_summary": "The booked cell generator couples adjacent ports; sphere settling and coherent repair act strictly across incident seams and dual rings.",
+   "source": "model/candidate_laws/reciprocal_seam_v6/SPEC.md#settled-screen-hamiltonian"
   },
   "rotations": {
    "title": "All 60 rotations of the cell preserve the generator",
@@ -118,8 +124,8 @@
    "why": "The turns of the cell sort its port patterns into pieces of sizes 1, 3, 3 and 5.",
    "status": "pass",
    "detail": "levels above the lowest: 1.381966 x3, 3.000000 x5, 3.618034 x3",
-   "scorecard_summary": "The booked generator has a triplet at the first gap, which splits into three rates under oriented cyclic gateway order.",
-   "source": "model/candidate_laws/reciprocal_seam_v6/SPEC.md#gateway-schedule"
+   "scorecard_summary": "The booked generator has a triplet at the first gap, which splits into three rates under the static oriented mouth operator.",
+   "source": "model/candidate_laws/reciprocal_seam_v6/SPEC.md#static-mouth-operator"
   },
   "federation": {
    "title": "One local write per gateway covers complete spheres of 20, 80 and 320 cells",
@@ -134,7 +140,7 @@
    "why": "These come out of the law and are never put in.",
    "status": "pass",
    "detail": "declared parameter descriptions pass provenance and forbidden-input checks",
-   "scorecard_summary": "All declared settings carry provenance and declare no rest scale, symmetry group or background geometry.",
+   "scorecard_summary": "All declared settings carry provenance and frozen numeric values, with no rest scale, symmetry group or background geometry.",
    "source": "model/candidate_laws/reciprocal_seam_v6/candidate.py"
   }
  },
@@ -308,10 +314,11 @@
      "why": "Every settled primary record comes from this repair.",
      "requires": "Locality, conservation, fairness and recording leave one quantum operation on two loads.",
      "status": "demonstrated",
-     "note": "Inherits the complete 49-input CPTP primary seam write verified across all 300 directed checks.",
+     "note": "One unified fair CAR seam write on all 1,024 two-cell exterior pairs forms a complete CPTP family (defect 2.22e-16), restricts identically (0.0 diff) to the 49-input primary write across all 300 directed checks on H_7 x H_7, and halts Levels 1-3 cleanly under the monotone integer Lyapunov functional mu = sum_x n_x^2.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/SPEC.md#primary",
-      "model/candidate_laws/reciprocal_seam_v6/candidate.py"
+      "model/candidate_laws/reciprocal_seam_v6/SPEC.md#settling-and-record-writing",
+      "model/candidate_laws/reciprocal_seam_v6/dynamics.py",
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/receipt.json"
      ]
     },
     {
@@ -319,10 +326,11 @@
      "title": "Every order of service gives one history",
      "why": "Shared facts cannot depend on who repairs first.",
      "requires": "Compatible schedules leave identical observer record distributions.",
-     "status": "partial",
-     "note": "Versioned classical observer journals are strictly confluent across six update schedules on complete v6 Levels 1-2 (0 mismatches across N^2 entries), and oriented cyclic 1-slot-per-tick journals correlate at r = 0.9805. Missing comparison: schedule invariance for non-commuting cyclic quantum unitaries.",
+     "status": "demonstrated",
+     "note": "Complete three-contact spheres on Levels 1-3 halt and settle from uniform random starts (both h7 and full exterior32) with 0 Lyapunov violations, 100% observer 0 reach, and 0 mismatches across six topological schedules; settled-screen evolution is one static symmetric Hamiltonian with zero shared-seam slot ordering ambiguity.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/research/causal_set/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/receipt.json",
       "model/candidate_laws/reciprocal_seam_v6/research/causal_set/receipt.json"
      ]
     },
@@ -332,10 +340,11 @@
      "why": "An observer learns of a distant change only through contacts.",
      "requires": "A local write leaves the statistics of every separate register unchanged.",
      "status": "demonstrated",
-     "note": "All 300 directed primary seam writes are CPTP, and spinor, load-evening and dual-plaquette couplings act strictly on incident seams and faces.",
+     "note": "All 300 directed primary checks and the full 1,024-dim exterior write are CPTP, the static repair Hamiltonian acts strictly on incident seams and dual faces, and local CPTP seam record-writing on the combined 1,260-dim Level 2 pentagon satisfies exact t=0 spacelike no-signalling (2.78e-17) with causal signal arrival for t > 0.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/SPEC.md#cyclic-plaquettes",
-      "model/candidate_laws/reciprocal_seam_v6/candidate.py"
+      "model/candidate_laws/reciprocal_seam_v6/SPEC.md#settled-screen-hamiltonian",
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/receipt.json",
+      "model/candidate_laws/reciprocal_seam_v6/dynamics.py"
      ]
     },
     {
@@ -395,11 +404,11 @@
      "why": "Quarks, leptons, gauge bosons and Higgs make up the matter of our world.",
      "requires": "Each lasting pattern of the law is identified with one particle type by its records.",
      "status": "partial",
-     "note": "Isolated Level 1-4 studies establish spin-1/2 Dirac multiplets, dynamical mass M/Lambda_UV = 0.0073, M_W^2/M_Z^2 = 5/8 with massless photon/gluons, and three oriented gateway family rates with nonzero J_CP. Missing comparison: unified interacting simulation and quantitative fermion mass ratios.",
+     "note": "The unified static law at frozen couplings (r=1, mu_0=1.25, g_0=1, lambda_cyc=1) establishes spin-1/2 Dirac multiplets, dynamical pairing (<sigma_3^2> = 0.972 on the combined 1,260-dim pentagon), M_W^2/M_Z^2 = 5/8 with massless photon/gluons, linear SU(3) string V(d) = (2/3) g_0^2 d with baryon binding (+0.360) and pure-fermion 3f bulk continuum, and 320/320 cells with 3 static H_mouth family rates and parity-odd J_CP. Missing comparison: full-sphere non-Abelian simulation and quantitative mass ratios.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/research/README.md",
-      "model/candidate_laws/reciprocal_seam_v6/research/mass/receipt.json",
-      "model/candidate_laws/reciprocal_seam_v6/research/families/receipt.json"
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/receipt.json",
+      "model/candidate_laws/reciprocal_seam_v6/research/mass/receipt.json"
      ]
     }
    ]
@@ -690,14 +699,14 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
      "status": "partial",
-     "note": "Oriented cyclic (0 -> 1 -> 2) gateway steps split the 3D tilt band into 3 rates with nonzero Jarlskog J_CP while T-even controls give zero. Derive quantitative PMNS mixing angles and oscillation probabilities on propagating states.",
+     "note": "Static Hermitian cell-internal H_mouth (lambda_cyc = 1) is cyclic-relabeling invariant (3.14e-16), splits 320/320 Level 2 cells into 3 rates, and yields parity-odd Jarlskog J_CP = +-0.0369 on all 216 equilateral cells while T-even controls give zero. Derive quantitative PMNS mixing angles and oscillation probabilities on propagating states.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-10-neutrino-oscillations",
-      "model/candidate_laws/reciprocal_seam_v6/research/families/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/receipt.json",
       "model/candidate_laws/reciprocal_seam_v6/research/families/receipt.json"
      ],
      "row_review": {
-      "reading": "Oriented cyclic (0 -> 1 -> 2) gateway steps split the 3D tilt band into 3 rates with nonzero Jarlskog J_CP while T-even controls give zero.",
+      "reading": "Static Hermitian H_mouth (lambda_cyc = 1) splits 320/320 Level 2 cells into 3 rates with parity-odd J_CP = +-0.0369 on equilateral cells while T-even controls give zero.",
       "limit": "Derive quantitative PMNS mixing angles and oscillation probabilities on propagating states.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-10-neutrino-oscillations",
       "expected_mark": "🚧"
@@ -714,15 +723,15 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L113"
      ],
      "status": "partial",
-     "note": "Oriented cyclic gateway evolution lifts prop:cyclic's two-rate limit into three distinct eigenvalues on the 12-port cell. Derive quantitative electron, muon and tau mass ratios from unified sphere dynamics.",
+     "note": "Static Hermitian cell-internal H_mouth (lambda_cyc = 1) lifts prop:cyclic's two-rate limit on 320/320 Level 2 cells without breaking SU(3) or SO(3). Derive quantitative electron, muon and tau mass ratios from full-sphere dynamics.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-11-lepton-mass-spectrum",
-      "model/candidate_laws/reciprocal_seam_v6/research/families/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/receipt.json",
       "model/candidate_laws/reciprocal_seam_v6/research/families/receipt.json"
      ],
      "row_review": {
-      "reading": "Oriented cyclic gateway evolution lifts prop:cyclic's two-rate limit into three distinct eigenvalues on the 12-port cell.",
-      "limit": "Derive quantitative electron, muon and tau mass ratios from unified sphere dynamics.",
+      "reading": "Static Hermitian H_mouth (lambda_cyc = 1) lifts prop:cyclic's two-rate limit on 320/320 Level 2 cells without breaking SU(3) or SO(3).",
+      "limit": "Derive quantitative electron, muon and tau mass ratios from full-sphere dynamics.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-11-lepton-mass-spectrum",
       "expected_mark": "🚧"
      }
@@ -763,14 +772,16 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L115",
       "https://github.com/openwave-labs/openwave/blob/a592cc61258c1f786aa7d8ceec5b17746bc5de3f/MODELS.md"
      ],
-     "status": "open",
-     "note": "No three-color bound-state simulation has been run on v6. Simulate interacting SU(3) color-singlet binding under physical separation.",
+     "status": "partial",
+     "note": "At g_0 = 1.0, exact two-cell SU(3) seam flux binds color-singlet baryons (+0.360 vs -3.095 for load-evening alone, singlet-nonsinglet gap 2.189), and the pure-fermionic 3-color spin-1/2 baryon decodes a continuous 3+1D bulk band (7.23x broadening, 99.9996% above 3E_0). Simulate multi-plaquette SU(3) baryon binding under physical separation.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-13-baryons-bound-state"
+      "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-13-baryons-bound-state",
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/receipt.json"
      ],
      "row_review": {
-      "reading": "No three-color bound-state simulation has been run on v6.",
-      "limit": "Simulate interacting SU(3) color-singlet binding under physical separation.",
+      "reading": "At g_0 = 1.0, exact two-cell SU(3) seam flux binds color-singlet baryons (+0.360) and pure-fermion 3f baryons decode a 3+1D bulk continuum (7.23x broadening).",
+      "limit": "Simulate multi-plaquette SU(3) baryon binding under physical separation.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-13-baryons-bound-state",
       "expected_mark": "🚧"
      }
@@ -977,16 +988,16 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L126",
       "https://github.com/openwave-labs/openwave/blob/4daf45964667ed6e8e0ebf7dd6001c7aa7581166/MODELS.md#simplest-test-per-criterion"
      ],
-     "status": "open",
-     "note": "Cyclic U(1) plaquettes break v5's 1D tree string and split flux 50/50 around a Level 2 two-plaquette patch. Measure non-Abelian SU(3) color separation work against a screened control.",
+     "status": "partial",
+     "note": "At g_0 = 1.0, SU(3) seam flux gives exact linear confinement V(d) = (2/3) g_0^2 d (r = 1.000) and singlet-octet gap 3.0 while cyclic U(1)_em plaquettes at e = sqrt(3/8) g_0 stay deconfined (<cos Phi_em> = 0.782). Measure multi-plaquette non-Abelian SU(3) color separation work and string tension in GeV/fm against a screened control.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-22-strong-force-confinement",
-      "model/candidate_laws/reciprocal_seam_v6/research/plaquettes/README.md",
-      "model/candidate_laws/reciprocal_seam_v6/research/plaquettes/receipt.json"
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/combined/receipt.json"
      ],
      "row_review": {
-      "reading": "Cyclic U(1) plaquettes break v5's 1D tree string and split flux 50/50 around a Level 2 two-plaquette patch.",
-      "limit": "Measure non-Abelian SU(3) color separation work against a screened control.",
+      "reading": "At g_0 = 1.0, SU(3) seam flux gives exact linear confinement V(d) = (2/3) g_0^2 d (r = 1.000) while U(1)_em plaquettes stay deconfined (<cos Phi_em> = 0.782).",
+      "limit": "Measure multi-plaquette non-Abelian SU(3) color separation work and string tension in GeV/fm against a screened control.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-22-strong-force-confinement",
       "expected_mark": "🚧"
      }

@@ -42,11 +42,11 @@ The fifth mode of $\mathbb{C}^3 \oplus \mathbb{C}^2$ carries electric charge $Q 
 
 ## OW-10 Neutrino oscillations
 
-Oriented cyclic `(0 → 1 → 2)` gateway Trotter updates split the 3D `G/4` tilt band into three distinct rates and generate a nonzero Jarlskog CP invariant (`J_CP = -0.00794` in 3×3) where simultaneous and palindromic controls give `J_CP = 0` ([families](../../research/families/README.md)). Deriving quantitative PMNS mixing angles and conversion oscillations on propagating states is untested.
+The static Hermitian cell-internal oriented-mouth operator $H_{\mathrm{mouth}}$ (`λ_cyc = 1.0`) is invariant under cyclic relabeling (`3.14e-16`), splits `320/320` Level 2 cells into three distinct tilt rates, and generates a parity-odd Jarlskog CP invariant (`J_CP = ±0.036921` on equilateral cells) where symmetric and T-even controls give `J_CP = 0` ([combined](../../research/combined/README.md), [families](../../research/families/README.md)). Deriving quantitative PMNS mixing angles and conversion oscillations on propagating states is untested.
 
 ## OW-11 Lepton mass spectrum
 
-Oriented cyclic `(0 → 1 → 2)` gateway coupling lifts the two-rate degeneracy of `prop:cyclic` into three distinct tilt eigenvalues (`[1.44380, 1.54615, 1.89911]` in full 12×12 at `τ = 0.60`, [families](../../research/families/README.md)). Predicting quantitative `e, μ, τ` rest-mass ratios from the unified sphere dynamics is untested.
+The static Hermitian mouth operator $H_{\mathrm{mouth}}$ (`λ_cyc = 1.0`) lifts the two-rate degeneracy of `prop:cyclic` across all `320/320` cells of Level 2 without breaking `SU(3)` color or spatial `SO(3)` ([combined](../../research/combined/README.md), [families](../../research/families/README.md)). Predicting quantitative `e, μ, τ` rest-mass ratios from full-sphere dynamics is untested.
 
 ## OW-12 Quarks
 
@@ -54,7 +54,7 @@ The triplet subspace $\mathbb{C}^3$ of the five-mode code carries declared color
 
 ## OW-13 Baryons bound state
 
-No interacting three-color bound-state simulation has been run on `reciprocal_seam_v6`. Testing proton and neutron binding under physical separation requires a multi-plaquette `SU(3)` extension of [plaquettes](../../research/plaquettes/README.md).
+At the unified coupling `g_0 = 1.0`, exact two-cell `SU(3)_c` seam flux binds color-singlet baryons (`binding = +0.3603`, singlet-over-nonsinglet gap `2.1893`, exact `SU(3)` invariance `0.0`), whereas load-evening alone unbinds baryons (`-3.0949`), and the pure-fermionic three-color spin-1/2 baryon $\varepsilon_{rgb}(\psi_r^T C \psi_g)\psi_b$ decodes a continuous 3+1D bulk spectrum (`7.23×` spectral broadening, `99.9996%` weight above `3 E_0`, zero auxiliary scalar) ([combined](../../research/combined/README.md)). Simulating multi-plaquette `SU(3)` proton and neutron binding under physical separation on a larger sphere is untested.
 
 ## OW-14 Baryons mass ordering and charge profile
 

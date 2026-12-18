@@ -18,7 +18,7 @@ Massless spin-1/2 Dirac modes and composite `:\phi\psi:` spectral thresholds exh
 
 ## OW-22 Strong force confinement
 
-On the Level 2 nine-cell pentagon+hexagon patch, `v5`'s acyclic tree exhibits linear electric confinement (`V(d) = 0.5 d`, `P(d ≥ 3) = 0.021`), whereas closing the loops with compact `U(1)` magnetic plaquettes splits flux `50/50` around the ring and raises far-side reach `8.0×–13.5×` ([plaquettes](../../research/plaquettes/README.md)). Measuring non-Abelian `SU(3)` color separation work against a screened control on a multi-plaquette sphere is untested.
+At the unified bare coupling `g_0 = 1.0`, exact Gauss-law `SU(3)_c` seam flux produces a linear confining potential $V(d) = \frac{2}{3} g_0^2 d$ (`r = 1.0000`) and singlet-over-octet gap `3.0`, whereas the local color Casimir alternative `M1` yields zero far string tension; at the same `g_0 = 1.0`, `sin^2 θ_W = 3/8` sets `e = 0.6124` (`β_em = 2.667`), keeping compact `U(1)_em` in the deconfined weak-coupling window (`<cos Φ_em> = 0.782` on the `1,260`-dim Level 2 pentagon, with `50/50` flux splitting and `8.0×–13.5×` deconfinement over `v5`'s tree) ([combined](../../research/combined/README.md), [plaquettes](../../research/plaquettes/README.md)). Measuring multi-plaquette non-Abelian `SU(3)` color separation work and physical string tension in GeV/fm against a screened control on a larger sphere is untested.
 
 ## OW-23 Running coupling
 
