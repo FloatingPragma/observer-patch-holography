@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom | Inside one observer’s past light cone</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f1ea;color:#183239;font:16px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1090px;margin:auto;padding:24px 28px 45px}
+header{border-top:4px solid #16393d;padding-top:16px}
+small,label,.cap{font-size:12px;font-weight:650;letter-spacing:.065em}
+small,.cap{text-transform:uppercase;color:#1d706c}
+h1{font:normal clamp(31px,4vw,48px)/1.13 Georgia,serif;margin:7px 0;letter-spacing:-1px}
+p{margin:5px 0;max-width:900px}
+select,button{border:1px solid #91a5a0;background:#fffcf6;border-radius:6px;color:inherit;padding:9px 8px;font:500 14px system-ui;cursor:pointer}
+button:disabled{opacity:.4}
+select{display:block;width:100%;margin-top:5px}
+.controls{display:grid;grid-template-columns:1.25fr 1fr 1.25fr 1.1fr .72fr .74fr;gap:10px;margin:17px 0}
+.range{display:flex;align-items:center;gap:9px}
+input{min-width:50px;accent-color:#147970;flex:1;cursor:pointer}
+#play{background:#146a62;color:white;min-width:77px}
+#count{min-width:110px;font-weight:650}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #a6bab5;padding:10px 0;gap:10px;margin-top:16px}
+.stats div{font-size:13px;color:#46635e}
+b{font:normal 23px/1.25 Georgia,serif;color:#193b40;display:block}
+section{background:#092635;color:#e1f2f2;padding:17px 22px;border-radius:10px}
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:center}
+h2{font:normal 24px Georgia,serif;margin:0 0 3px}
+.maps p,.note{color:#b4d0d4;font-size:13px}
+canvas{display:block;width:100%;max-width:400px;margin:auto;cursor:crosshair}
+.scale{display:flex;gap:10px;justify-content:center;align-items:center;font-size:13px}
+.key{height:8px;border-radius:5px;width:140px;background:linear-gradient(90deg,#279eda,#99e5ef,#fcf4db,#efab57,#d35337)}
+.readout{border-top:1px solid #31515e;display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:12px;padding-top:13px;margin:13px 0 10px;font-size:13px;color:#b4d0d4}
+.readout b{color:white;font-family:system-ui;font-size:18px}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:18px 0 10px;font-size:14px}
+details{border-top:1px solid #bccbc7;padding-top:12px;font-size:14px}
+summary{cursor:pointer;font-weight:600}
+@media(max-width:760px){main{padding:16px}.controls{grid-template-columns:repeat(3,1fr)}.range{flex-wrap:wrap}input{order:5;flex-basis:100%}.stats,.readout{grid-template-columns:1fr 1fr}section{padding:15px}.maps,.details{grid-template-columns:1fr}.details{gap:12px}canvas{max-width:315px}label{letter-spacing:0}select{padding:7px 2px;font-size:13px}}
+</style></head>
+<body><main>
+<header><small>Unison Loom &nbsp; / &nbsp; Eight settled spheres &nbsp; / &nbsp; Conditional Maxwell field</small>
+<h1>Inside one observer’s past light cone</h1>
+<p>Replay a delivered history. The centre is the observer at the selected write. Each ring samples an earlier time. The two maps use separate instruments on the same sphere.</p></header>
+<div class="controls">
+<label>Settlement<select id="key"></select></label>
+<label>Receiver<select id="home"></select></label>
+<label>Geometry<select id="geometry"><option value="flat">Flat</option><option value="slow">Slow de Sitter</option></select></label>
+<label>Transition<select id="ramp"><option value="middle">Centred</option><option value="early">Early</option></select></label>
+<label>Section<select id="plane"><option>xy</option><option>yz</option><option>zx</option></select></label>
+<label>Field<select id="channel"><option>Eₓ</option><option>Eᵧ</option><option>E𝓏</option><option>Bₓ</option><option>Bᵧ</option><option>B𝓏</option></select></label>
+</div>
+<div class="range"><button id="play">Play</button><button id="prev" aria-label="Previous write">−</button><button id="next" aria-label="Next write">+</button>
+<input id="tick" type="range" min="1" aria-label="Active write" value="17"><output id="count"></output><button id="centre">Centre</button></div>
+<div class="stats">
+<div>Hand time from opening<b id="time"></b></div><div>Outer comoving radius<b id="radius"></b></div>
+<div>Assumed scale factor<b id="factor"></b></div><div>Last receipt · seal<b id="receipt"></b></div>
+</div>
+<section>
+<div class="maps"><div><h2>Electric readings</h2><p>Closing reports only</p><canvas id="left" width="416" height="416" aria-label="Field from electric reports"></canvas></div>
+<div><h2>Independent prediction</h2><p>Transfers and noisy loop reports</p><canvas id="right" width="416" height="416" aria-label="Field from transfers and loops"></canvas></div></div>
+<div class="scale"><span>−3</span><div class="key"></div><span>+3</span> · field units, clipped</div>
+<div class="readout">
+<div>Selected radius<b id="depth"></b></div><div>From electric<b id="measure"></b></div>
+<div>From loops<b id="forecast"></b></div><div>Difference ± 1 SD<b id="error"></b></div>
+</div>
+<p class="note">Select a point on either map. The cross marks the same depth and bearing on both. Each map rescales to the current survey radius. Colours show the same field scale at every write.</p>
+</section>
+<div class="details">
+<div><span class="cap">What was recorded</span><p id="delivery"></p><p>Both receivers agree on the reports. The maps show the inferred mean with detector noise. The error uses the calibrated, independent Loom meters and accounts for accumulated loop noise.</p></div>
+<div><span class="cap">What was supplied</span>
+<p>One active write carries 0.47819 modular units under the common hand calibration. The optical conversion, bearings, plane waves and transition between measurements are choices. Radius uses light speed one.</p>
+<p>Try the early transition. It keeps every predicted instrument average and changes the interior. The expanding chart assumes log growth 0.0001 per write. The records also fit a flat chart.</p></div>
+</div>
+<details><summary>Reading the geometry and the clock</summary>
+<p>A point at comoving radius r samples the field at optical time T − r. Its plane waves need measurements between T − 2r and T. No point uses a later write. A larger surveyed ball can arise in a static geometry. The outer circle marks the extent of the records and gives no horizon measurement.</p>
+<p>Successive writes order matched reports. The hand phase runs between resets. Extending it through the history and aligning it between origins are extra assumptions. Only the sealed deliveries make the full replay available.</p>
+<p>These are distributed angular measurements. A conditional free Maxwell description and a classical signal with detector noise fit them. No direct interior detector, gravitational response or particle identification follows from these images.</p></details>
+</main>
+<script>
+'use strict';
+const data=/* RECORDS */null;
+const el=id=>document.getElementById(id), show=(id,x)=>el(id).textContent=x;
+const unit=data.period, A=data.A, dim=416, mid=dim/2, R=181;
+let cursor=[.5,0],timer,panels,N,g,end,first,k,book,ramps,early;
+const optical=t=>unit*(g===0?t:-Math.expm1(-g*t)/g);
+const dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2];
+const cross=(a,b,i)=>a[(i+1)%3]*b[(i+2)%3]-a[(i+2)%3]*b[(i+1)%3];
+function direction(x,y){
+ const a=[0,0,0],r=Math.hypot(x,y);a[first]=r?x/r:1;a[(first+1)%3]=r?y/r:0;return a;
+}
+const gauss=[[-Math.sqrt(.6),5/9],[0,8/9],[Math.sqrt(.6),5/9]];
+function moments(r){
+ const M=Array.from({length:4},()=>new Float64Array(N));
+ if(r===0){M[0][N-1]=1;return M}
+ const clamp=x=>Math.max(-1,Math.min(1,x));
+ for(let i=N-1;i>=0;i--){
+  const [a,b]=ramps[i],lo=clamp((end-r-b)/r),hi=clamp((end-r-a)/r);
+  if(lo===1){M[0].fill(1,0,i+1);break}
+  for(let [l,h,slope] of [[-1,lo,false],[lo,hi,true]]){
+   if(l===h)continue;
+   for(let [x,w] of gauss){
+    let v=(l+h+(h-l)*x)/2,alpha=w*(h-l)/4*(slope?(end-r-r*v-a)/(b-a):1);
+    M[0][i]+=alpha;M[1][i]+=alpha*v;M[2][i]+=alpha*(3*v*v-1)/2;M[3][i]+=alpha*v*(5*v*v-3)/2;
+   }
+  }
+ }
+ for(let a of M){
+  for(let i=0;i<N-1;i++)a[i]-=a[i+1];
+ }
+ return M;
+}
+function project(M,rows){
+ const m=M.map(weights=>{
+  let out=new Float64Array(16);
+  for(let i=0;i<weights.length;i++)if(weights[i])for(let j=0;j<16;j++)out[j]+=weights[i]*rows[i][j];
+  return out;
+ });
+ const swap=k>=3,p=swap?8:0,b=8-p;
+ function vec(l,i){return m[l].slice(i,i+3)}
+ function matrix(l,i){return [0,1,2].map(u=>[0,1,2].map(v=>A.reduce((s,a,j)=>s+a[u][v]*m[l][i+3+j],0)))}
+ return [vec(0,p),vec(2,p),vec(1,b),matrix(1,p),matrix(3,p),matrix(2,b)];
+}
+function field(q,d,r){
+ const [p,h,v,B,C,D]=q,i=k%3,sign=k>=3?-1:1;
+ const c=[dot(C[0],d),dot(C[1],d),dot(C[2],d)],s=[dot(D[0],d),dot(D[1],d),dot(D[2],d)];
+ let scaled=Math.sqrt(1.5)*(sign*((2*p[i]+h[i])/3-d[i]*dot(h,d))+cross(d,v,i))
+     +Math.sqrt(2/3)*(sign*((3*dot(B[i],d)+2*c[i])/5-d[i]*dot(c,d))+cross(d,s,i));
+ return scaled*(1-g*(end-r)/unit)**2;
+}
+const palette=[[39,158,218],[153,229,239],[252,244,219],[239,171,87],[211,83,55]];
+function picture(id,which){
+ const canvas=el(id),ctx=canvas.getContext('2d'),im=ctx.createImageData(dim,dim);
+ for(let y=0;y<dim;y++)for(let x=0;x<dim;x++){
+  const X=x-mid,Y=mid-y,r=Math.hypot(X,Y);if(r>R)continue;
+  const j=Math.round(2*r),q=panels[j][which],v=field(q,direction(X,Y),end*j/(4*R));
+  let f=Math.min(4,Math.max(0,2+2*v/3)),a=Math.min(3,Math.floor(f)),b=f-a,ix=4*(y*dim+x);
+  for(let c=0;c<3;c++)im.data[ix+c]=(1-b)*palette[a][c]+b*palette[a+1][c];
+  im.data[ix+3]=255;
+ }
+ const buffer=document.createElement('canvas');buffer.width=dim;buffer.height=dim;
+ buffer.getContext('2d').putImageData(im,0,0);canvas.background=buffer;
+}
+function mark(id){
+ let c=el(id),ctx=c.getContext('2d');ctx.clearRect(0,0,dim,dim);ctx.drawImage(c.background,0,0);
+ ctx.strokeStyle='#15243470';ctx.lineWidth=.9;ctx.setLineDash([3,5]);
+ for(let r of [.25,.5,.75,1]){ctx.beginPath();ctx.arc(mid,mid,R*r,0,2*Math.PI);ctx.stroke()}
+ ctx.setLineDash([]);ctx.fillStyle='#d7f1ef';ctx.font='14px system-ui';
+ ctx.fillText('+'+'xyz'[first],mid+R+4,mid+4);ctx.fillText('+'+'xyz'[(first+1)%3],mid-9,18);
+ ctx.beginPath();ctx.arc(mid,mid,3.5,0,2*Math.PI);ctx.fillStyle='#0c2736';ctx.fill();
+ const x=mid+R*cursor[0],y=mid-R*cursor[1];
+ for(let a of [3.5,1.7]){
+  ctx.lineWidth=a;ctx.strokeStyle=a===3.5?'white':'#0c2736';ctx.beginPath();ctx.moveTo(x-10,y);ctx.lineTo(x+10,y);ctx.moveTo(x,y-10);ctx.lineTo(x,y+10);ctx.stroke()
+ }
+}
+const num=x=>x.toFixed(4);
+function inspect(){
+ mark('left');mark('right');
+ const r=end*Math.hypot(...cursor)/2,d=direction(...cursor),M=moments(r);
+ let y=field(project(M,book.measured),d,r),p=field(project(M,book.predicted),d,r);
+ const zero=new Float64Array(16),co=[];
+ for(let j=0;j<16;j++){
+  let u=new Float64Array(16);u[j]=1;
+  co.push([0,1,2,3].map(i=>{
+   let weights=[zero,zero,zero,zero];weights[i]=u;
+   return field(project(weights,identity),d,r);
+  }))
+ }
+ let variance=0;
+ for(let j=0;j<16;j++){
+  let sum=0;for(let i=N-1;i>=0;i--){
+   let z=0;for(let a=0;a<4;a++)z+=co[j][a]*M[a][i];
+   sum+=z;variance+=3*z*z+sum*sum*book.var[j];
+  }
+ }
+ show('depth',num(r));show('measure',num(y));show('forecast',num(p));show('error',num(y-p)+' ± '+num(Math.sqrt(variance)));
+}
+function receiver(){
+ const [h,last,seal]=book.delivery[el('home').selectedIndex];
+ show('receipt',last+' · '+seal);show('delivery','Home '+h+' received the last packet at local version '+last+' and sealed at '+seal+'. This replay uses the first '+N+' active writes from each origin after delivery.');
+}
+function draw(){
+ N=+el('tick').value;g=data.rates[el('geometry').value];end=optical(N);k=el('channel').selectedIndex;first=el('plane').selectedIndex;
+ early=el('ramp').value==='early';ramps=Array.from({length:N},(_,i)=>{const a=optical(i),h=optical(i+1)-a;return [a+.375*h,a+(early?.5:.625)*h]});
+ show('time',num(N*unit));show('radius',num(end/2));show('factor',Math.exp(g*N).toFixed(6));
+ show('count',N+' / '+book.measured.length+' writes');el('prev').disabled=N===1;el('next').disabled=N===book.measured.length;
+ receiver();
+ panels=Array.from({length:2*R+1},(_,j)=>{let M=moments(end*j/(4*R));return [project(M,book.measured),project(M,book.predicted)]});
+ picture('left',0);picture('right',1);inspect();
+}
+function load(){
+ let i=Math.max(0,el('home').selectedIndex);
+ book=data.readings[el('key').value];el('home').replaceChildren(...book.delivery.map(x=>new Option('Home '+x[0],x[0])));el('home').selectedIndex=i;
+ el('tick').max=book.measured.length;el('tick').value=book.measured.length;draw()
+}
+function stop(){clearInterval(timer);timer=null;show('play','Play')}
+function step(by){el('tick').value=N+by;draw();if(N===book.measured.length)stop()}
+const identity=Array.from({length:16},(_,i)=>Array.from({length:16},(_,j)=>i===j?1:0));
+for(let key in data.readings)el('key').add(new Option(key,key));
+el('key').value='L2-7093';el('key').onchange=()=>{stop();load()};el('home').onchange=receiver;
+for(let s of ['geometry','ramp','plane','channel'])el(s).onchange=draw;
+el('tick').oninput=()=>{stop();draw()};
+el('next').onclick=()=>step(1);el('prev').onclick=()=>step(-1);
+el('centre').onclick=()=>{cursor=[0,0];inspect()};
+for(let id of ['left','right'])el(id).onclick=e=>{
+ let c=e.target.getBoundingClientRect(),x=((e.clientX-c.left)*dim/c.width-mid)/R,y=(mid-(e.clientY-c.top)*dim/c.height)/R;
+ const r=Math.max(1,Math.hypot(x,y));cursor=[x/r,y/r];inspect()
+};
+el('play').onclick=()=>{
+ if(timer)return stop();
+ if(N===book.measured.length){el('tick').value=1;draw()}
+ show('play','Pause');timer=setInterval(()=>step(1),375)
+};
+load();
+</script></body></html>
