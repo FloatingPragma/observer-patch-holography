@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home 133 · Two repairs on Loom</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:#162e3a;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1000px;margin:auto;padding:26px 24px 36px}header,nav,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header{justify-content:space-between}header,small{font-size:13px;letter-spacing:.04em;color:#45606a}h1{font:clamp(32px,5.6vw,54px)/1.15 Georgia,serif;margin:17px 0 7px;letter-spacing:-.025em}
+p{margin:4px 0 10px;max-width:820px}section{margin:14px 0;background:#fffefa;border:1px solid #d4ddd9;border-radius:12px;padding:18px}
+h2{font-size:19px;margin:0 0 6px}nav{margin:16px 0 10px}button{font:inherit;font-size:14px;padding:6px 10px;color:#163941;background:#fffefa;border:1px solid #94aaa8;border-radius:6px;cursor:pointer}
+button:hover,button[aria-pressed=true]{background:#125953;color:white}input{width:100%;accent-color:#125953;cursor:pointer;margin:0}
+#write{margin-right:auto;font:bold 22px Georgia,serif}#plot{width:100%;display:block}#legend{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#legend div{border-top:3px solid;padding-top:5px}b,output{font-variant-numeric:tabular-nums}strong{display:block;font-size:21px}
+#readings{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:5px}
+#readings b{display:block;font:20px ui-monospace,monospace}#hand{font-size:15px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pair section{margin:0}
+summary{color:#165b58;cursor:pointer;font-weight:650}details{margin:15px 0 0}#compare{background:#e6f2e9;padding:12px;border-radius:6px;margin-top:12px}
+[hidden]{display:none!important}
+@media(max-width:660px){main{padding:16px 12px}.pair{grid-template-columns:1fr}#legend{grid-template-columns:1fr 1fr}#write{width:100%}section{padding:12px}#readings div{width:43%}#plot{min-height:175px}header{font-size:12px}}
+</style></head><body><main>
+<header><span>LOOM &nbsp; / &nbsp; L2-6093</span><span>HOME 133 &nbsp; · &nbsp; LOOP 159</span></header>
+<h1>Can one listener read two choices?</h1>
+<p>Homes 301 and 303 split a unit twice on seam 474. Hide both winners.
+Step through the four numbers from one distant loop at each write. Which pair of winners best predicts those readings?</p>
+<nav aria-label="Jump to a record"><output id="write" for="tick"></output>
+<button data-at="1">Opening</button><button data-at="6">6</button><button data-at="32">32</button><button data-at="34">34</button><button data-at="51">51</button><button data-at="60">60</button></nav>
+<input type="range" aria-label="Home 133 local write" min="1" max="60" value="32" id="tick">
+<section><h2>Evidence for each pair</h2><small>Cumulative log likelihood relative to 303 winning twice. Higher is better.</small>
+<svg id="plot" role="img" aria-label="Accumulated evidence through the selected write"></svg>
+<div id="legend" aria-live="polite"></div>
+</section>
+<div class="pair"><section><h2>Measured at this write</h2><small>Real and imaginary parts of each loop trace</small><div id="readings"></div></section>
+<section><h2>Hand from home 133</h2><p id="hand"></p><small>Latest completed span, with L1 calibration and reference odds three. A reset starts a new span.</small></section></div>
+<details id="answers"><summary>Compare with the two source records</summary>
+<div id="compare">Home 301 won both times. At its write 3 it kept the unit. At 31 it received the unit from 303.
+The first possible responses at loop 159 are at its local labels 6 and 34. The second choice cannot separate the tied pairs at label 32.</div></details>
+<details open><summary>What can this example tell us?</summary>
+<p>The loop forecasts use recorded opening contrasts and the other transfers.
+The two source labels are local to their homes. Comparing them with the loop uses contact order. The horizontal axis counts receiver records. The chart uses no universal time.</p>
+<p>This example was selected because its calibrated sensitivity was high on both trials. The reader can use these records after settlement. The first visible change here gives no independent light speed, expansion rate or particle identity.</p></details>
+</main><script>
+const data=/* OBSERVATIONS */null;
+const by=id=>document.getElementById(id), tick=by('tick');
+const colors=['#64748b','#be4b18','#644aaa','#007469'];
+const pairs=['303 / 303','301 / 303','303 / 301','301 / 301'];
+const names=['3 real','3 imag','2 real','2 imag'];
+function draw(){
+ const n=Number(tick.value), i=n-1, s=data.scores[i];
+ by('write').textContent='Write '+n+' of 60';
+ document.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.at===n)));
+ by('legend').innerHTML=pairs.map((p,k)=>'<div style="border-color:'+colors[k]+'">'+p+'<strong>'+s[k].toFixed(3)+'</strong></div>').join('');
+ by('readings').innerHTML=names.map((p,k)=>'<div>'+p+'<b>'+data.readings[i][k].toFixed(3)+'</b></div>').join('');
+ const [w,e,a,plus]=data.hands.filter(v=>v[0]<=n).at(-1);
+ by('hand').textContent=(plus?'Plus':'Minus')+' at home '+e+' on write '+w+' after '+a+' increment'+(a===1?'':'s')+' ('+(a*data.unit).toFixed(3)+' modular units).';
+ const width=Math.max(240,by('plot').clientWidth),h=width<500?184:215;
+ const x=j=>30+j*(width-46)/59, y=v=>12+(8-v)*(h-40)/18;
+ let plot='<g fill="#47626d" font-family="system-ui" font-size="12">';
+ for (const v of [-10,-5,0,5,8]) plot+='<path stroke="#e2e5df" d="M30 '+y(v)+' H'+(width-16)+'"/><text x="4" y="'+(y(v)+4)+'">'+v+'</text>';
+ for (const w of [1,15,30,45,60]) plot+='<text text-anchor="middle" x="'+x(w-1)+'" y="'+(h-6)+'">'+w+'</text>';
+ plot+='<path stroke="#a5b8b5" stroke-dasharray="3 3" d="M'+x(i)+' 12V'+(h-28)+'"/>';
+ colors.forEach((color,k)=>{
+  const a=data.scores.slice(0,n).map((r,j)=>x(j)+','+y(r[k]));
+  plot+='<polyline points="'+a.join(' ')+'" fill="none" stroke="'+color+'" stroke-width="2.4"/><circle cx="'+x(i)+'" cy="'+y(s[k])+'" r="3" fill="'+color+'"/>';
+ });
+ by('plot').setAttribute('viewBox','0 0 '+width+' '+h);
+ by('plot').innerHTML=plot+'</g>';
+}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>{tick.value=b.dataset.at;draw()});
+tick.oninput=draw;window.onresize=draw;draw();
+</script></body></html>

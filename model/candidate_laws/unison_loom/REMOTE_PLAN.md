@@ -221,3 +221,31 @@ cycle conditions to that holder. Use the same time windows
 and all 16 alternatives on each history. Retain empty sets.
 This checks the difference between one's own detectors and
 the full set of comparisons after settlement.
+
+## Is the first permitted signal visible on a single report?
+
+The time bound assumes prompt response. Quantify the best
+possible discrimination on the stated loop instrument for
+each of the 16 paired offers. Reverse one allocation, leave
+all unrelated choices fixed and compare the two conditional
+Gaussian forecasts. Include both the early and the late offer
+at the same corner with the same local holder. Use the main
+detector set. Report the best possible equal-prior accuracy
+on the first permitted sample and through all available
+reports to 60 or earlier stop. For a practical comparison use
+90 percent as a declared accuracy threshold. Count the pairs
+that meet it twice. Give the corresponding results with all
+qualifying reports pooled, counting each copy once, and the
+actual likelihood winners. The power calculation assumes
+two calibrated alternatives. No selection or fair randomization
+claim for a flipped early choice. Keep this sensitivity check
+apart from the timing bound and from detection of an optical
+front.
+
+The equal duration check left one pair above 90 percent on
+both occasions, L2-6093 seam 474, corner 159 at home 133.
+Keep the choices hidden together and compare all four legal
+forecasts on that loop. Show the score after the first window
+and after both windows counting any overlap once. Keep the
+outcome even if a different pair of choices wins. This example
+is selected by conditional sensitivity.

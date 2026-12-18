@@ -115,6 +115,80 @@ do not account for the full search over readers. The controls
 overlap. Agreement across the panel does not identify every
 source or the route taken by its signal.
 
+## Can one local loop resolve both choices?
+
+**Yes in a selected example, with the shared settings.**
+On L2-6093, home 133 recorded loop 159. Home 301 won the
+comparison with 303 at its own writes 3 and 31 on seam 474.
+The first time it kept the unit. The second time it received
+the unit. Hide both winners together. With the first opening
+contrasts and other transfers supplied from the settled
+deliveries, which pair best predicts this one loop?
+
+| Through home 133 write | 303 then 303 | 301 then 303 | 303 then 301 | 301 then 301 |
+|---|---:|---:|---:|---:|
+| 32 | 0 | 2.319 | 0 | 2.319 |
+| 60 | 0 | −7.873 | −4.782 | 6.056 |
+
+The entries are cumulative log likelihoods relative to the
+first column. The source choices are in chronological order.
+The second outcome cannot affect this loop through label 33.
+By 60 the actual word leads all three alternatives. For example,
+the final four reported numbers are 0.573, −0.129, −0.720,
+−2.864 rounded. In a separate clock reading, the hand from
+133 was read minus at 141 on write 49 after 25 increments.
+Its 11.955 modular units use the earlier calibration. Neither
+the hand nor the source's local times enter the likelihood.
+
+[Reports and scores](visibility.json) · [Calculation](visibility.py)
+· [Direct checks](test_visibility.py) · [Offline reader](listener_view.py)
+
+Run the following command from the repository root and open
+the output file. Advance the local write slider to see how
+the four scores separate.
+
+~~~sh
+python -B -m model.candidate_laws.unison_loom.listener_view loom-listener.html
+~~~
+
+### Why this example and what it misses
+
+For each of the sixteen pairs, compare each offer separately
+against reversing that one allocation. Use the same distant
+corners and holders as in the main test. If the means differ
+by a vector of norm \(D\), the best probability of distinguishing
+two equally likely alternatives with independent variance
+three is \(\Phi(D/(2\sqrt{3}))\), with \(\Phi\) the standard
+normal distribution function. Project along the difference
+and split halfway between the means. This assumes known
+calibrated alternatives, including the other offer. It gives
+a sensitivity estimate for this detector.
+
+* On the first permitted report at each corner the best
+  single loop anywhere in the panel reaches only **50.067%**
+  accuracy, rounded up. Even pooling the first reports at
+  all selected corners gives at most 50.144%. The observed
+  scores favour the actual allocation on six of sixteen
+  early offers and nine of sixteen later offers.
+* Give each early offer as many subsequent writes as the
+  corresponding later one has through 60 or stop. At a
+  declared 90% accuracy threshold, just **one of 1,876**
+  source and corner pairs reaches the threshold twice.
+  It is the example above. Across all corners pooled per
+  source, four sources qualify twice.
+* Using the full remaining history after each offer gives
+  eleven qualifying pairs on five sources. With the loops
+  pooled, seven sources qualify twice. The extra exposure
+  improves discrimination of the earlier choice.
+
+The early and late windows can overlap. The four-word
+comparison counts each report once. We selected the example
+by sensitivity conditional on the recorded settings, so
+its success is descriptive. Its early and late two-choice
+accuracies reach 90% at labels 32 and 51. The first allowed
+effects are at 6 and 34. The lag between those labels and
+reliable discrimination cannot be used as a light travel time.
+
 ## 2b · An order comparison on one sender's clock
 
 Let an early offer occur at local write \(s\). At corner

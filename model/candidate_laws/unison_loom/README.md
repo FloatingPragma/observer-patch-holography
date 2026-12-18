@@ -62,6 +62,10 @@ modular clock conversion, a common hand rate would put the
 listeners out of reach. Allowing each sender its own rate leaves
 that conclusion open.
 
+[Step through one listener’s readings](REMOTE.md#can-one-local-loop-resolve-both-choices).
+With the other settings shared, home 133’s loop favours both
+recorded choices at home 301 in a selected example.
+
 ## Can a late repair still reach a distant listener?
 
 **Yes on the measured loop reports.** After removing information
@@ -290,13 +294,14 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage \
     inside_out modular_clock expansion sky sky_current windows residual echo_budget \
     latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky \
-    load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition
+    load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition visibility
 do
     python -B -m "$r.$task"
 done
 python -B -m "$r.sky_view" loom-observer.html
 python -B -m "$r.choice_view" loom-choices.html
 python -B -m "$r.return_view" loom-returns.html
+python -B -m "$r.listener_view" loom-listener.html
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
