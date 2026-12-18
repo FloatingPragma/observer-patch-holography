@@ -1,0 +1,414 @@
+{
+  "part_a_schedule_confluence": {
+    "1": {
+      "cells": 80,
+      "schedules_tested": 6,
+      "exact_confluence_all_schedules": true,
+      "journal_sha256": "20319809b972c6a4",
+      "max_receipt_shell_error": 0,
+      "observer0_seal_version": 11,
+      "oriented_cyclic_slot_ticks": {
+        "seal_tick": 19,
+        "mean_tick_per_hop": 1.9238,
+        "std_tick_per_hop": 0.3382,
+        "corr_with_graph_distance": 0.965703
+      }
+    },
+    "2": {
+      "cells": 320,
+      "schedules_tested": 6,
+      "exact_confluence_all_schedules": true,
+      "journal_sha256": "f2041b0bb58b024b",
+      "max_receipt_shell_error": 0,
+      "observer0_seal_version": 23,
+      "oriented_cyclic_slot_ticks": {
+        "seal_tick": 41,
+        "mean_tick_per_hop": 1.8628,
+        "std_tick_per_hop": 0.237,
+        "corr_with_graph_distance": 0.980514
+      }
+    }
+  },
+  "part_b_masked_recovery": {
+    "3": {
+      "level": 3,
+      "cells": 1280,
+      "panel": [
+        0,
+        256,
+        3,
+        64,
+        850,
+        801,
+        862
+      ],
+      "panel_names": [
+        "C",
+        "A0",
+        "A1",
+        "A2",
+        "B",
+        "B-",
+        "B+"
+      ],
+      "d_CB": 35,
+      "k3_far_observer": true,
+      "home_X": 1088,
+      "home_Y": 896,
+      "hahn_banach_gX": 27,
+      "hahn_banach_gY": 33,
+      "hahn_banach_4d_margin": 52,
+      "T_X": [
+        31,
+        30,
+        32,
+        32,
+        4,
+        3,
+        5
+      ],
+      "D_true": [
+        [
+          0,
+          1,
+          1,
+          1,
+          35,
+          34,
+          36
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          34,
+          33,
+          35
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          34,
+          33,
+          35
+        ],
+        [
+          1,
+          2,
+          2,
+          0,
+          34,
+          35,
+          35
+        ],
+        [
+          35,
+          34,
+          34,
+          34,
+          0,
+          1,
+          1
+        ],
+        [
+          34,
+          33,
+          33,
+          35,
+          1,
+          0,
+          2
+        ],
+        [
+          36,
+          35,
+          35,
+          35,
+          1,
+          2,
+          0
+        ]
+      ],
+      "retained_count1_count": 11,
+      "inferred_direct_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "masked_directed_recovered": 42,
+      "masked_directed_total": 42,
+      "withheld_X_recovered": 7,
+      "withheld_X_midpoint_pair": [
+        800,
+        1091
+      ]
+    },
+    "4": {
+      "level": 4,
+      "cells": 5120,
+      "panel": [
+        0,
+        1024,
+        3,
+        256,
+        3394,
+        3201,
+        3406
+      ],
+      "panel_names": [
+        "C",
+        "A0",
+        "A1",
+        "A2",
+        "B",
+        "B-",
+        "B+"
+      ],
+      "d_CB": 67,
+      "k3_far_observer": true,
+      "home_X": 4352,
+      "home_Y": 3584,
+      "hahn_banach_gX": 59,
+      "hahn_banach_gY": 65,
+      "hahn_banach_4d_margin": 116,
+      "T_X": [
+        63,
+        62,
+        64,
+        64,
+        4,
+        3,
+        5
+      ],
+      "D_true": [
+        [
+          0,
+          1,
+          1,
+          1,
+          67,
+          66,
+          68
+        ],
+        [
+          1,
+          0,
+          2,
+          2,
+          66,
+          65,
+          67
+        ],
+        [
+          1,
+          2,
+          0,
+          2,
+          66,
+          65,
+          67
+        ],
+        [
+          1,
+          2,
+          2,
+          0,
+          66,
+          67,
+          67
+        ],
+        [
+          67,
+          66,
+          66,
+          66,
+          0,
+          1,
+          1
+        ],
+        [
+          66,
+          65,
+          65,
+          67,
+          1,
+          0,
+          2
+        ],
+        [
+          68,
+          67,
+          67,
+          67,
+          1,
+          2,
+          0
+        ]
+      ],
+      "retained_count1_count": 11,
+      "inferred_direct_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "masked_directed_recovered": 42,
+      "masked_directed_total": 42,
+      "withheld_X_recovered": 7,
+      "withheld_X_midpoint_pair": [
+        3200,
+        4355
+      ]
+    }
+  },
+  "part_c1_local_4d_vs_3d_embedding": {
+    "3": {
+      "embed_2plus1D_flat": {
+        "curved": false,
+        "spacetime_dim": 3,
+        "worst_window_margin": -0.236905,
+        "faithful_causal_embedding": false,
+        "optimal_tX": -0.01446,
+        "comparable_pairs": 20213,
+        "incomparable_pairs": 68981,
+        "causal_order_violations": 529
+      },
+      "embed_3plus1D_flat": {
+        "curved": false,
+        "spacetime_dim": 4,
+        "worst_window_margin": -0.242425,
+        "faithful_causal_embedding": false,
+        "optimal_tX": -0.02812,
+        "comparable_pairs": 20213,
+        "incomparable_pairs": 68981,
+        "causal_order_violations": 169
+      },
+      "embed_2plus1D_curved_S2": {
+        "curved": true,
+        "spacetime_dim": 3,
+        "worst_window_margin": 0.046856,
+        "faithful_causal_embedding": true,
+        "optimal_tX": -0.00204,
+        "comparable_pairs": 20213,
+        "incomparable_pairs": 68981,
+        "causal_order_violations": 0,
+        "curvature_radius_R": 11.1559
+      },
+      "embed_3plus1D_curved_S3_dS4": {
+        "curved": true,
+        "spacetime_dim": 4,
+        "worst_window_margin": 0.046854,
+        "faithful_causal_embedding": true,
+        "optimal_tX": -0.00209,
+        "comparable_pairs": 20213,
+        "incomparable_pairs": 68981,
+        "causal_order_violations": 0,
+        "curvature_radius_R": 11.1559
+      }
+    },
+    "4": {
+      "embed_2plus1D_flat": {
+        "curved": false,
+        "spacetime_dim": 3,
+        "worst_window_margin": -0.248482,
+        "faithful_causal_embedding": false,
+        "optimal_tX": -0.00737,
+        "comparable_pairs": 55477,
+        "incomparable_pairs": 200597,
+        "causal_order_violations": 785
+      },
+      "embed_3plus1D_flat": {
+        "curved": false,
+        "spacetime_dim": 4,
+        "worst_window_margin": -0.249953,
+        "faithful_causal_embedding": false,
+        "optimal_tX": -0.01473,
+        "comparable_pairs": 55477,
+        "incomparable_pairs": 200597,
+        "causal_order_violations": 195
+      },
+      "embed_2plus1D_curved_S2": {
+        "curved": true,
+        "spacetime_dim": 3,
+        "worst_window_margin": 0.04629,
+        "faithful_causal_embedding": true,
+        "optimal_tX": -0.0025,
+        "comparable_pairs": 55477,
+        "incomparable_pairs": 200597,
+        "causal_order_violations": 0,
+        "curvature_radius_R": 21.3418
+      },
+      "embed_3plus1D_curved_S3_dS4": {
+        "curved": true,
+        "spacetime_dim": 4,
+        "worst_window_margin": 0.046171,
+        "faithful_causal_embedding": true,
+        "optimal_tX": -0.00253,
+        "comparable_pairs": 55477,
+        "incomparable_pairs": 200597,
+        "causal_order_violations": 0,
+        "curvature_radius_R": 21.3418
+      }
+    }
+  },
+  "part_c2_global_curved_4d_vs_flat": {
+    "3": {
+      "level": 3,
+      "observers": 15,
+      "mean_threshold": 23.676,
+      "max_threshold": 46,
+      "rel_rms_2plus1D_flat": 0.26446,
+      "rel_rms_3plus1D_flat": 0.13496,
+      "rel_rms_2plus1D_curved_S2": 0.02773,
+      "rel_rms_3plus1D_curved_S3_dS4": 0.02765,
+      "inferred_curvature_radius_S3": 14.947
+    },
+    "4": {
+      "level": 4,
+      "observers": 15,
+      "mean_threshold": 48.362,
+      "max_threshold": 94,
+      "rel_rms_2plus1D_flat": 0.26872,
+      "rel_rms_3plus1D_flat": 0.14229,
+      "rel_rms_2plus1D_curved_S2": 0.02899,
+      "rel_rms_3plus1D_curved_S3_dS4": 0.02891,
+      "inferred_curvature_radius_S3": 30.378
+    }
+  }
+}

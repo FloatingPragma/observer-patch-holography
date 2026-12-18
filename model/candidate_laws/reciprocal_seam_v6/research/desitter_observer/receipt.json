@@ -1,0 +1,158 @@
+{
+  "part_a_inside_out": {
+    "trivalent_census": {
+      "1": {
+        "total_trivalent_centers": 80,
+        "sampled_centers": 80,
+        "centers_forcing_3_axes": 80,
+        "fraction_forcing_3_axes": 1.0
+      },
+      "2": {
+        "total_trivalent_centers": 320,
+        "sampled_centers": 320,
+        "centers_forcing_3_axes": 320,
+        "fraction_forcing_3_axes": 1.0
+      },
+      "3": {
+        "total_trivalent_centers": 1280,
+        "sampled_centers": 128,
+        "centers_forcing_3_axes": 128,
+        "fraction_forcing_3_axes": 1.0
+      },
+      "4": {
+        "total_trivalent_centers": 5120,
+        "sampled_centers": 122,
+        "centers_forcing_3_axes": 122,
+        "fraction_forcing_3_axes": 1.0
+      }
+    },
+    "inside_out_inversion": {
+      "3": {
+        "d_CB": 35,
+        "eligible_inside_out_origins": 256,
+        "exact_7observer_inversions": 256,
+        "exact_nested_ball_bounds": 256,
+        "inversion_rate": 1.0
+      },
+      "4": {
+        "d_CB": 67,
+        "eligible_inside_out_origins": 1008,
+        "exact_7observer_inversions": 1008,
+        "exact_nested_ball_bounds": 1008,
+        "inversion_rate": 1.0
+      }
+    }
+  },
+  "part_b_returnpair_desitter": {
+    "horizon_control_lapse_s": 0.0,
+    "exact_v6_table": {
+      "spatial_3anchor_eigs": [
+        0.124864,
+        0.408525,
+        0.855611
+      ],
+      "spatial_rank": 3,
+      "max_spatial_heldout_err": 0.0,
+      "desitter_5anchor_eigs": [
+        -0.153836,
+        0.11794,
+        0.138381,
+        0.820522,
+        4.076993
+      ],
+      "ambient_signature": "(1 neg, 4 pos)",
+      "is_3plus1d_desitter": true,
+      "max_desitter_120pair_heldout_err": 0.0,
+      "spacelike_pairs": 153,
+      "timelike_pairs": 57
+    },
+    "finite_shot_N200k_clicks": {
+      "spatial_3anchor_eigs": [
+        0.12507,
+        0.42026,
+        0.84103
+      ],
+      "spatial_rank": 3,
+      "max_spatial_heldout_err": 0.020456,
+      "desitter_5anchor_eigs": [
+        -0.15231,
+        0.124133,
+        0.140863,
+        0.805097,
+        4.093387
+      ],
+      "ambient_signature": "(1 neg, 4 pos)",
+      "is_3plus1d_desitter": true,
+      "max_desitter_120pair_heldout_err": 0.026205,
+      "spacelike_pairs": 153,
+      "timelike_pairs": 57
+    },
+    "control_planar_2d_spatial_eigs": [
+      0.0,
+      0.127477,
+      0.781473
+    ],
+    "control_decohered_120pair_err": 0.93666
+  },
+  "part_c_horizon_entropy_L3": {
+    "level": 3,
+    "cells": 1280,
+    "faithful_modular_modes": 88,
+    "corr_S_vac_vs_horizon_perimeter": 0.995369,
+    "corr_S_vac_vs_cap_volume": 0.0,
+    "control_thermal_vs_perimeter": -0.0,
+    "control_thermal_vs_volume": 0.999891,
+    "horizon_entropy_density_eta": 1.98188,
+    "horizon_peak_angle_rad": 1.5708,
+    "equator_target_rad": 1.5708,
+    "hemisphere_symmetry_max_diff": 0.0,
+    "first_law_scan": [
+      {
+        "eps": 0.0001,
+        "delta_S_A": 0.01436174,
+        "delta_K_A": 0.01438171,
+        "ratio_dS_over_dK": 0.998612,
+        "relative_entropy_dK_minus_dS": 1.997e-05
+      },
+      {
+        "eps": 0.001,
+        "delta_S_A": 0.14200072,
+        "delta_K_A": 0.14381706,
+        "ratio_dS_over_dK": 0.98737,
+        "relative_entropy_dK_minus_dS": 0.00181635
+      },
+      {
+        "eps": 0.01,
+        "delta_S_A": 1.3176796,
+        "delta_K_A": 1.43817062,
+        "ratio_dS_over_dK": 0.916219,
+        "relative_entropy_dK_minus_dS": 0.12049102
+      },
+      {
+        "eps": 0.05,
+        "delta_S_A": 5.49254536,
+        "delta_K_A": 7.19085312,
+        "ratio_dS_over_dK": 0.763824,
+        "relative_entropy_dK_minus_dS": 1.69830776
+      },
+      {
+        "eps": 0.15,
+        "delta_S_A": 12.50039849,
+        "delta_K_A": 21.57255936,
+        "ratio_dS_over_dK": 0.579458,
+        "relative_entropy_dK_minus_dS": 9.07216087
+      }
+    ]
+  },
+  "part_d_receipt_clock_audit_L4": {
+    "level": 4,
+    "sphere_diameter": 95,
+    "d_CB": 20,
+    "T_U": 1992,
+    "T_V": 4469,
+    "T_actual_mid_return": 3288,
+    "convex_chord_upper_bound": 2640.74,
+    "satisfies_convex_accelerating_chord": false,
+    "note": "Raw cumulative report counts on a closed sphere saturate as shells shrink past the equator; just as in v5 clocks/README.md, an independent physical clock calibration is required to test acceleration."
+  }
+}
