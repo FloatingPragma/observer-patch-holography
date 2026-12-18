@@ -12,6 +12,7 @@ histories contain no such intervention.
 
 [Design and reader](pulse_clock.py) · [Wavefunction check](test_action_clock.py)
 · [Algebra](PulseClock.lean) · [Action and noise](ACTION_CLOCK.md)
+· [What existing signs can see](SIGN_IMPULSE.md)
 
 ## 1 · What would the apparatus have to do?
 

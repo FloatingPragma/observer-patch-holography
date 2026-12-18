@@ -193,6 +193,13 @@ increment for the free rotation. It still borrows the nonlinear
 drive, detector calibration and a choice of unmeasured turns.
 It leaves the physical clock and an expanding 3+1D reading open.
 
+**Can the sign identify the hand's own impulse?** On
+[8,177 carried hands](SIGN_IMPULSE.md) the response is within
+one standard deviation of zero. The [noise and transfer
+limits](ACTION_CLOCK.md) constrain the clock rate relative to
+the public action. A [three-pulse comparison](PULSE_CLOCK.md)
+could measure that action with additional controls.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
