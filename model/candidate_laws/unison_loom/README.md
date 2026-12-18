@@ -12,6 +12,29 @@ field evolution.
 · [Entropy and the same transfer](CUT.md) · [Three entropy contrasts](ROW.md) · [Lean proof](Cut.lean)
 · [Eight deliveries](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-loom)
 
+## Can an observer read a quantum field?
+
+**For a restricted set of surface measurements, yes.** Eight angular
+modes of the central electric and loop reports have a driven quantum
+description. A receiver with the delivered comparisons can predict
+3,672 withheld measurements in the stable numerical window. Removing
+the nonlinear response loses 1,387 nats. The classical calculation
+and a small-action quantum calculation differ by 0.0014 nats.
+The quantum reading retains the nonlinear Loom calculation as input.
+
+[Surface measurements and both plots](SURFACE.md) · [Quantum description and error bound](QUANTUM_SURFACE.md)
+· [Opening obstruction](QUANTUM_CHECK.md) · [Which depth and gravity premises hold?](DEPTH.md)
+
+![Loom electric measurements and predictions for the first 24 active writes of L2-7093](loom_forecast.svg)
+
+The [quantum comparison](QUANTUM_SURFACE.md) bounds the difference in
+probabilities for any test of 10,080 projected reports on these eight
+settlements, conditional on the settings and durations. At the chosen
+small action the bound is below 0.05. Exact agreement at positive
+action requires changing the independent additive instrument under
+the tested canonical interpretation. Higher angular bands, a
+relativistic continuum limit and physical gravity remain open.
+
 ## Why this law
 
 Start with [the OPH papers](../unison_weave/PAPERS.md) and the
@@ -81,6 +104,20 @@ can separate at long times. The direct balance test uses all writes.
 | [What reaches other homes?](RESULTS.md) | The source improves the log score by 87.03 nats across 552 ring observations without a prior boundary transfer. Including the link during carriage improves predictions for 5,272 signs by 1,044.87 nats. |
 | [What entropy is stationary?](CUT.md) | D's three possible reports and the calibrated AB impulse satisfy one finite first variation. The meter contrast is 0.320 ± 0.085 nats against 0.347 predicted. The result weakens without the longest sphere. |
 
+Additional checks address distinct premises on those same records.
+
+* [Local sign tables](HANKEL.md) give an exact five-level lower
+  bound for an isolated quantum memory within the stated class.
+  Only 18 eligible signs occur. They cannot establish the full
+  rank experimentally.
+* [Loop directions](AXES.md) give a [statistical ruler](RULER.md)
+  with three dimensions, even [without a phase reference](BLIND.md).
+  The [continued reading](LAPSE.md), [local ticks](TICK.md) and
+  [independent hand test](HAND_CLOCK.md) leave proper time open.
+* A [second entropy receiver](RIM.md) gives [an exact bound](Rim.lean)
+  for the statistical area of that ruler. Fixed physical volume,
+  stress on the same events and ten frames still need comparisons.
+
 Errors are model standard errors. The conditional signs and calibrated
 response do not establish a unique microscopic realization.
 
@@ -102,7 +139,7 @@ on these events supplies no proper volume or metric.
   pays the source work. A direct check would change a hand preparation
   at fixed transfers and measure subsequent circulation.
 * A finite entropy maximum on three reports leaves the proper area,
-  volume and stress comparisons open. The quiet quantum field limit,
+  volume and stress comparisons open. The complete quantum continuum limit,
   gravity, an expanding de Sitter reading and particle identities
   remain open. No benchmark standing changes.
 
@@ -126,10 +163,19 @@ python -B -m "$r.cut"
 python -B -m "$r.row"
 python -B -m "$r.comparison"
 python -B -m "$r.radial"
+for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels
+do
+    python -B -m "$r.$task"
+done
+# Optional figures, with Matplotlib
+python -B -m "$r.plot_surface"
+python -B -m "$r.plot_surface" --forecast
 python -B -m pytest -q model/candidate_laws/unison_loom
 cd Lean
 lake env lean ../model/candidate_laws/unison_loom/Cut.lean
 lake env lean ../model/candidate_laws/unison_loom/Row.lean
 lake env lean ../model/candidate_laws/unison_loom/Period.lean
 lake env lean ../model/candidate_laws/unison_loom/Sweep.lean
+lake env lean ../model/candidate_laws/unison_loom/Ruler.lean
+lake env lean ../model/candidate_laws/unison_loom/Rim.lean
 ~~~
