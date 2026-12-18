@@ -1,0 +1,198 @@
+{
+  "L2-6093": {
+    "homes": [
+      45,
+      181
+    ],
+    "launches": [
+      1,
+      144
+    ],
+    "gap": 20,
+    "readings": [
+      {
+        "home": 45,
+        "label": 1,
+        "sign": -1,
+        "target": 181,
+        "unchanged_through": 20,
+        "first_changed": 21
+      },
+      {
+        "home": 181,
+        "label": 1,
+        "sign": -1,
+        "target": 45,
+        "unchanged_through": 20,
+        "first_changed": 21
+      },
+      {
+        "home": 45,
+        "label": 144,
+        "sign": -1,
+        "target": 181,
+        "unchanged_through": 163,
+        "first_changed": 164
+      },
+      {
+        "home": 181,
+        "label": 144,
+        "sign": -1,
+        "target": 45,
+        "unchanged_through": 163,
+        "first_changed": 164
+      }
+    ],
+    "minimum_variable_wait": 18,
+    "minimum_fixed_wait": 19,
+    "mean_rate_cap": 0.0003667720692680705,
+    "common_rate_cap": 0.0003586943663465072
+  },
+  "L2-7093": {
+    "homes": [
+      40,
+      109
+    ],
+    "launches": [
+      1,
+      69
+    ],
+    "gap": 18,
+    "readings": [
+      {
+        "home": 40,
+        "label": 1,
+        "sign": -1,
+        "target": 109,
+        "unchanged_through": 18,
+        "first_changed": 19
+      },
+      {
+        "home": 109,
+        "label": 1,
+        "sign": -1,
+        "target": 40,
+        "unchanged_through": 18,
+        "first_changed": 19
+      },
+      {
+        "home": 40,
+        "label": 69,
+        "sign": -1,
+        "target": 109,
+        "unchanged_through": 86,
+        "first_changed": 87
+      },
+      {
+        "home": 109,
+        "label": 69,
+        "sign": -1,
+        "target": 40,
+        "unchanged_through": 86,
+        "first_changed": 87
+      }
+    ],
+    "minimum_variable_wait": 12,
+    "minimum_fixed_wait": 17,
+    "mean_rate_cap": 0.0008587529071266284,
+    "common_rate_cap": 0.000840564909411009
+  },
+  "L2-8093": {
+    "homes": [
+      32,
+      179
+    ],
+    "launches": [
+      1,
+      44
+    ],
+    "gap": 22,
+    "readings": [
+      {
+        "home": 32,
+        "label": 1,
+        "sign": -1,
+        "target": 179,
+        "unchanged_through": 22,
+        "first_changed": 23
+      },
+      {
+        "home": 179,
+        "label": 1,
+        "sign": -1,
+        "target": 32,
+        "unchanged_through": 22,
+        "first_changed": 23
+      },
+      {
+        "home": 32,
+        "label": 44,
+        "sign": -1,
+        "target": 179,
+        "unchanged_through": 65,
+        "first_changed": 66
+      },
+      {
+        "home": 179,
+        "label": 44,
+        "sign": -1,
+        "target": 32,
+        "unchanged_through": 65,
+        "first_changed": 66
+      }
+    ],
+    "minimum_variable_wait": 11,
+    "minimum_fixed_wait": 20,
+    "mean_rate_cap": 0.0010947389630808924,
+    "common_rate_cap": 0.0010818608287184383
+  },
+  "L2-9093": {
+    "homes": [
+      26,
+      276
+    ],
+    "launches": [
+      1,
+      24
+    ],
+    "gap": 20,
+    "readings": [
+      {
+        "home": 26,
+        "label": 1,
+        "sign": -1,
+        "target": 276,
+        "unchanged_through": 20,
+        "first_changed": 21
+      },
+      {
+        "home": 276,
+        "label": 1,
+        "sign": 1,
+        "target": 26,
+        "unchanged_through": 20,
+        "first_changed": 21
+      },
+      {
+        "home": 26,
+        "label": 24,
+        "sign": -1,
+        "target": 276,
+        "unchanged_through": 43,
+        "first_changed": 44
+      },
+      {
+        "home": 276,
+        "label": 24,
+        "sign": 1,
+        "target": 26,
+        "unchanged_through": 43,
+        "first_changed": 44
+      }
+    ],
+    "minimum_variable_wait": 6,
+    "minimum_fixed_wait": 17,
+    "mean_rate_cap": 0.0022399797062524172,
+    "common_rate_cap": 0.0022301432342413273
+  }
+}

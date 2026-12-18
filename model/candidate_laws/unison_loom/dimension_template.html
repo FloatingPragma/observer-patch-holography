@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom · Four measurements</title>
+<style>
+:root{--dark:#132f38;--teal:#006c62;--sand:#f7f6ef;--line:#c3cec9;--faint:#e0eae5;--bronze:#924410}
+*{box-sizing:border-box}body{margin:0;background:var(--sand);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:var(--dark)}
+header{background:var(--dark);color:white}header div,main{margin:auto;max-width:1020px;padding:22px 26px}
+.kicker{letter-spacing:.14em;font-size:.76rem;font-weight:750;color:#a7e5d4}
+h1,h2{font:normal 2.45rem/1.17 Georgia,serif;margin:.35em 0}h2{font-size:1.6rem}p{margin:.6em 0;max-width:79ch}
+.controls{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;padding:.25rem 0 .85rem;border-bottom:1px solid var(--line)}
+select,button{font:inherit;color:inherit;background:white;border:1px solid var(--line);padding:.42rem .55rem;border-radius:6px;cursor:pointer}
+label,summary{font-weight:650}label{font-size:.91rem}select{margin-left:.5rem}
+button[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+button:focus-visible,select:focus-visible{outline:3px solid #cd6719;outline-offset:2px}
+#menu{display:flex;gap:.38rem;flex-wrap:wrap;margin:1em 0}
+#menu button{min-width:2.9rem;letter-spacing:.05em;font-size:.9rem}
+.layout{display:grid;gap:1rem;grid-template-columns:1.35fr 1fr}
+section{padding:1em;background:white;border:1px solid var(--line);border-radius:9px}
+section h2{margin-top:0}.caption{font-size:.87rem;color:#445963}.tag{color:var(--teal);font-weight:650}
+svg{display:block;width:100%;max-height:322px}.row{display:grid;grid-template-columns:1fr 4rem 4rem;gap:.2rem;padding:.45rem 0;border-bottom:1px solid var(--line);font-size:.86rem}.row span:not(:first-child){text-align:right}
+.hot{color:var(--teal);font-weight:700}details{padding:.9rem 0;border-top:1px solid var(--line)}summary{cursor:pointer}footer{margin-top:1.1rem}
+#status{font-weight:600;color:var(--bronze);font-size:.9rem}input{width:100%;accent-color:var(--teal)}
+@media(max-width:740px){.layout{grid-template-columns:1fr}header div,main{padding:1rem}h1{font-size:2rem}section{padding:.75rem}.controls{gap:.55rem}}
+</style></head>
+<body><header><div><span class="kicker">UNISON LOOM &nbsp; / &nbsp; ORDER OF SIGN REPORTS</span>
+<h1>Can four measurements fit in a plane?</h1>
+One earlier sign changes some of the four commitments. The same group can change one later commitment.
+</div></header>
+<main>
+<div class="controls"><label>Settlement<select id="source"></select></label>
+<span class="caption">32 recorded measurements · 496 pairs checked</span></div>
+<h2>Choose a group of reports</h2>
+<p class="caption">A to D name the four middle measurements. All 14 nonempty groups smaller than the whole set occur on both sides.</p>
+<div id="menu" aria-label="Choose the reports to highlight"></div>
+<div class="layout">
+<section><h2>Which commitments change?</h2>
+<div id="receipt" aria-live="polite"></div>
+<svg id="diagram" viewBox="0 0 500 311" role="img" aria-label="The earlier and later comparisons and four measured signs"></svg>
+<p id="status"></p>
+<p class="caption">Lines show the effect of changing one sign in a replay. The signs are the actual outcomes. The columns show order alone. Each v is the local version at the named home.</p></section>
+<section><h2>One spatial reconstruction</h2>
+<svg id="shape" viewBox="0 0 340 265" role="img" aria-label="Tetrahedron with the chosen centroid marked"></svg>
+<label>Rotate the view<input id="turn" type="range" min="0" max="360" value="29"></label>
+<div id="gaps"></div>
+<p class="caption">A to D sit at the vertices. The orange dot gives the earlier and later positions. A separation below 2 fits the chosen time gap, in arbitrary units.</p></section>
+</div>
+<footer><details open><summary>What forces the third direction?</summary>
+<p>Suppose direct light cones describe exactly which measurements can affect which records. Four positions in a plane must have an affine dependence. The 14 groups on both sides contradict that dependence, even with different clock offsets. A tetrahedron in three spatial dimensions realizes every comparison shown.</p>
+<p>The order here follows the recorded imports. Unused physical channels could connect reports that have no such link. The result applies to these selected comparisons. It leaves expansion, gravity and the geometry of the rest of the history open.</p></details>
+<details><summary>What was checked?</summary><p>After each complete settlement, receivers 0 and 319 agree on the active records. The replay reverses one detector sign at a time and recomputes later commitments. The changed signs are alternatives. A receiver sees an authenticated dependency even when it cannot extract a remote sign from its hash alone.</p></details></footer>
+</main><script>
+const data=/* OBSERVATIONS */null, get=id=>document.getElementById(id), labels='ABCD';
+const points=[[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]];
+let mask=3;
+const active=i=>(mask>>i)&1, list=()=>Array.from(labels).filter((_,i)=>active(i)).join('');
+for(const key in data)get('source').add(new Option(key,key));
+for(const k of [1,2,4,8,3,5,9,6,10,12,7,11,13,14]){
+ const b=document.createElement('button');b.id='b'+k;
+ b.textContent=Array.from(labels).filter((_,i)=>k&(1<<i)).join('');
+ b.onclick=()=>{mask=k;draw()};get('menu').append(b)
+}
+function svg(id,kind,attrs,text){
+ const node=document.createElementNS('http://www.w3.org/2000/svg',kind);
+ for(const [key,v] of Object.entries(attrs))node.setAttribute(key,v);
+ if(text!==undefined)node.textContent=text;get(id).append(node);return node
+}
+function line(id,a,b,color,width=2){
+ svg(id,'line',{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:color,'stroke-width':width})
+}
+function write(id,x,y,name,color,size=16){
+ svg(id,'text',{x,y,fill:color,'text-anchor':'middle','font-size':size,'font-weight':'600'},name)
+}
+const teal='#006c62',dark='#132f38',soft='#cad5d0',rust='#ac500f';
+function chart(){
+ get('shape').replaceChildren();
+ const a=get('turn').value*Math.PI/180;
+ function project([x,y,z]){return [170+74*(x*Math.cos(a)-y*Math.sin(a)),134-76*(.37*(x*Math.sin(a)+y*Math.cos(a))+.88*z)]}
+ const centre=points[0].map((_,j)=>points.reduce((v,p,i)=>v+p[j]*active(i),0)/list().length);
+ const mid=project(centre), view=points.map(project);
+ for(let i=0;i<4;i++)for(let j=0;j<i;j++)line('shape',view[i],view[j],soft);
+ view.forEach((v,i)=>line('shape',v,mid,active(i)?teal:'#b5bfb9',active(i)?4:1));
+ view.forEach(([x,y],i)=>{svg('shape','circle',{cx:x,cy:y,r:15,fill:active(i)?teal:dark});write('shape',x,y+5,labels[i],'white')});
+ svg('shape','circle',{cx:mid[0],cy:mid[1],r:active(0)+active(1)+active(2)+active(3)===1?19:7,fill:list().length===1?'none':rust,stroke:rust,'stroke-width':3});
+ get('gaps').innerHTML='<div class="row"><b>Middle report</b><span>Distance</span><span>In cone</span></div>';
+ points.forEach((p,i)=>{
+   const d=Math.hypot(...p.map((x,j)=>x-centre[j]));
+   get('gaps').innerHTML+='<div class="row '+(active(i)?'hot':'')+'"><span>'+labels[i]+'</span><span>'+d.toFixed(3)+'</span><span>'+(d<2?'Yes':'No')+'</span></div>';
+ })
+}
+function draw(){
+ for(let k=1;k<=14;k++)get('b'+k).setAttribute('aria-pressed',String(k===mask));
+ const {events,effects}=data[get('source').value],u=mask-1,v=mask+17;
+ const [early,late]=[events[u],events[v]];
+ get('receipt').textContent='From home '+early[1]+' through '+list()+' to home '+late[1]+'.';
+ get('diagram').replaceChildren();
+ for(let i=0;i<4;i++){
+   const p=[250,63+65*i];
+   if(effects[u][14+i]==='1')line('diagram',[77,160],p,teal,3);
+   if(effects[14+i][v]==='1')line('diagram',p,[423,160],teal,3);
+ }
+ for(const [x,n] of [[77,'Earlier'],[250,'Middle'],[423,'Later']])write('diagram',x,21,n,dark,17);
+ function card([w,h,s],a,x,y,on){
+   svg('diagram','rect',{x:x-66,y:y-25,width:132,height:50,rx:6,fill:on?teal:'#e0eae5'});
+   write('diagram',x,y-4,a+'Home '+h,on?'white':dark,15);
+   write('diagram',x,y+15,'v'+w+'   '+(s>0?'Plus':'Minus'),on?'white':dark,14)
+ }
+ card(early,'',77,160,true);card(late,'',423,160,true);
+ for(let i=0;i<4;i++)card(events[14+i],labels[i]+' · ',250,63+65*i,active(i));
+ get('status').textContent='Changing each selected sign separately changes the later commitment.';
+ chart()
+}
+get('turn').oninput=chart;get('source').onchange=draw;draw();
+</script></body></html>

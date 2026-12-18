@@ -1,0 +1,178 @@
+{
+  "repeat": {
+    "steady": {
+      "scale": 0.9509310240929165,
+      "original_late": {
+        "exact": 15993,
+        "within_one": 39564,
+        "clipped_mae": 0.9122362869198313,
+        "absent": 0
+      },
+      "rescaled": {
+        "exact": 21771,
+        "within_one": 46674,
+        "clipped_mae": 0.626763110307414,
+        "absent": 0
+      },
+      "rescaled_late": {
+        "exact": 21771,
+        "within_one": 46674,
+        "clipped_mae": 0.626763110307414,
+        "absent": 0
+      }
+    },
+    "growing": {
+      "scale": 1.0348528261056185,
+      "original_late": {
+        "exact": 4242,
+        "within_one": 18165,
+        "clipped_mae": 2.3875828812537674,
+        "absent": 720
+      },
+      "rescaled": {
+        "exact": 22506,
+        "within_one": 44688,
+        "clipped_mae": 0.6619047619047619,
+        "absent": 0
+      },
+      "rescaled_late": {
+        "exact": 2481,
+        "within_one": 13398,
+        "clipped_mae": 2.8860156720916215,
+        "absent": 1482
+      }
+    },
+    "contracting": {
+      "scale": 0.8669077963936817,
+      "original_late": {
+        "exact": 21075,
+        "within_one": 45594,
+        "clipped_mae": 0.6702230259192284,
+        "absent": 0
+      },
+      "rescaled": {
+        "exact": 19200,
+        "within_one": 45213,
+        "clipped_mae": 0.707293550331525,
+        "absent": 0
+      },
+      "rescaled_late": {
+        "exact": 9894,
+        "within_one": 26832,
+        "clipped_mae": 1.5253164556962024,
+        "absent": 0
+      }
+    }
+  },
+  "known": 1270,
+  "n": 49770,
+  "radii": [
+    23,
+    23,
+    23,
+    21
+  ],
+  "diameter": 23.0,
+  "checks": {
+    "linear": {
+      "steady": {
+        "exact": 1215,
+        "within_one": 6336,
+        "clipped_mae": 4.698432790837854,
+        "absent": 1050
+      },
+      "growing": {
+        "exact": 4932,
+        "within_one": 13416,
+        "clipped_mae": 3.7556962025316456,
+        "absent": 1050
+      },
+      "contracting": {
+        "exact": 240,
+        "within_one": 1491,
+        "clipped_mae": 5.665400843881857,
+        "absent": 1050
+      }
+    },
+    "plane": {
+      "steady": {
+        "exact": 4864,
+        "within_one": 14988,
+        "clipped_mae": 3.4146071930882056,
+        "absent": 213
+      },
+      "growing": {
+        "exact": 6813,
+        "within_one": 18169,
+        "clipped_mae": 3.0649186256781196,
+        "absent": 213
+      },
+      "contracting": {
+        "exact": 3106,
+        "within_one": 10514,
+        "clipped_mae": 3.960478199718706,
+        "absent": 213
+      }
+    },
+    "chord": {
+      "steady": {
+        "exact": 14988,
+        "within_one": 34848,
+        "clipped_mae": 1.3001808318264014,
+        "absent": 0
+      },
+      "growing": {
+        "exact": 8970,
+        "within_one": 23019,
+        "clipped_mae": 2.066485834840265,
+        "absent": 0
+      },
+      "contracting": {
+        "exact": 10209,
+        "within_one": 33252,
+        "clipped_mae": 1.252983725135624,
+        "absent": 0
+      }
+    },
+    "arc": {
+      "steady": {
+        "exact": 15993,
+        "within_one": 39564,
+        "clipped_mae": 0.9122362869198313,
+        "absent": 0
+      },
+      "growing": {
+        "exact": 20280,
+        "within_one": 45687,
+        "clipped_mae": 0.6766726943942134,
+        "absent": 0
+      },
+      "contracting": {
+        "exact": 1491,
+        "within_one": 16206,
+        "clipped_mae": 1.9400241109101868,
+        "absent": 0
+      }
+    },
+    "shift": {
+      "steady": {
+        "exact": 7329,
+        "within_one": 21214,
+        "clipped_mae": 3.2920233072131806,
+        "absent": 0
+      },
+      "growing": {
+        "exact": 10872,
+        "within_one": 23825,
+        "clipped_mae": 3.102270444042596,
+        "absent": 0
+      },
+      "contracting": {
+        "exact": 2456,
+        "within_one": 11736,
+        "clipped_mae": 3.8156720916214586,
+        "absent": 0
+      }
+    }
+  }
+}

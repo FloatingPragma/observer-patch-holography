@@ -35,6 +35,34 @@ distinguish the loop force. They leave the geometry open.
 · [A gravity comparison](SKY.md#step-6--a-physical-discriminator-for-gravity)
 · [Finite implications in Lean](SkyReadings.lean)
 
+## How many spatial directions does the order require?
+
+**Exactly three for a finite comparison in one chart of direct
+light cones.** In each of the four L2 histories, 32 recorded
+hand measurements give a pattern that no plane can reproduce,
+even with freely chosen times. Receivers 0 and 319 can verify
+which later commitments depend on each sign. A replay changes
+the reference to an earlier sign while the later detector value
+stays fixed. The proof requires each missing dependency in
+this order to mean spacelike separation. Other communication
+paths remain possible.
+
+A larger selection of 644 commitments fits expanding, steady
+and contracting charts. The same positions fail between those
+labels. In 74 cases with a measured sign at both launches,
+the import lags repeat. The proposed expansion with a fixed
+clock predicts a delay that the second launch fails to show.
+For [homes 45 and 181](DIAMOND_SKY.md#what-can-two-repeated-sign-measurements-rule-out),
+assuming prompt reception and a common constant proper period,
+growth over 143 periods must be less than 5.27 percent even
+with unknown clock offsets. To fit the trial rate of 11/9
+per 13 periods, [at least one import would have to wait](DIAMOND_SKY.md#how-much-waiting-would-hide-the-trial-growth)
+18 or more of its 20 labels after first reach.
+
+[Follow one sign and open the interactive reader](DIMENSION.md)
+· [Proof](Diamond.lean) · [Repeated arrivals and paired clocks](DIAMOND_SKY.md)
+· [Counting shared events](DIAMONDS.md) · [Plan and controls](DIAMOND_PLAN.md)
+
 ## Does the modular clock fit that expanding world?
 
 **Direct clock matching fails a conditional test.** Suppose
@@ -355,7 +383,8 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky \
     load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition visibility \
     shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order consent_clock \
-    pair_duration rim_range rim_pairs rim_chain rim_static rim_growth
+    pair_duration rim_range rim_pairs rim_chain rim_static rim_growth \
+    diamonds diamond_geometry diamond_clock dimension diamond_sky diamond_pairs diamond_lags diamond_launch diamond_repeat
 do
     python -B -m "$r.$task"
 done
@@ -364,6 +393,7 @@ python -B -m "$r.choice_view" loom-choices.html
 python -B -m "$r.return_view" loom-returns.html
 python -B -m "$r.listener_view" loom-listener.html
 python -B -m "$r.crossing_view" loom-crossings.html
+python -B -m "$r.dimension_view" loom-dimension.html
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
@@ -387,4 +417,5 @@ lake env lean ../model/candidate_laws/unison_loom/LoadReturns.lean
 lake env lean ../model/candidate_laws/unison_loom/MovingHand.lean
 lake env lean ../model/candidate_laws/unison_loom/JointConsent.lean
 lake env lean ../model/candidate_laws/unison_loom/RimRange.lean
+lake env lean ../model/candidate_laws/unison_loom/Diamond.lean
 ~~~
