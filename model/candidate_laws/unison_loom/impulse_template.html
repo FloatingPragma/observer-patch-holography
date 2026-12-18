@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom · The next reading</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f2eb;color:#192e34;font:16px/1.5 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:30px 22px 55px}
+header,.block,.buttons,.selector,.stats{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}
+header{border-bottom:1px solid #a4b1ab;padding-bottom:12px}small,header,label,summary{font-size:13px;font-weight:650}header,.tag{text-transform:uppercase;letter-spacing:.13em;color:#176558}
+h1,h2,p{margin:0}h1{font:clamp(33px,5vw,54px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:25px 0 10px}
+p{max-width:76ch;margin-bottom:12px}button,select{font:inherit;color:inherit;border:1px solid #93aaa7;border-radius:5px;background:white;padding:9px 12px;cursor:pointer}button:disabled{opacity:.45}
+select{display:block;font-size:16px;font-weight:450;width:100%;margin-top:4px}label{flex:1;min-width:132px}
+.selector{margin:24px 0 14px}section{background:#fffefa;border:1px solid #cfd9d4;border-radius:12px;padding:21px}
+h2{font-size:19px}.tag{font-size:11px;display:block;font-weight:750;margin-bottom:5px}#reveal{background:#185c51;color:white;border-color:#185c51}#slider{width:100%;accent-color:#147065;margin:20px 0}
+.stats>div{flex:1;min-width:120px}strong{display:block;font-size:26px;font-variant-numeric:tabular-nums}#est{color:#006650}#readout{color:#923a1c}
+svg{width:100%;display:block;overflow:visible}#note,#caption{font-size:14px;color:#495b60;margin-top:10px}.stats{align-items:start}
+details{border-top:1px solid #b8cbc3;margin-top:18px;padding-top:16px}summary{cursor:pointer;font-size:16px}details p{margin-top:10px}
+@media(max-width:580px){main{padding:15px 12px}section{padding:16px}button{padding:8px}#reveal{flex-grow:1}.buttons{gap:6px}.stats>div{min-width:110px}strong{font-size:22px}}
+</style>
+<main>
+<header><span>Unison Loom</span><span>Observer journals · L2</span></header>
+<h1>What will the next record say?</h1>
+<p>Choose a receiver on one of four settled spheres. Step through forecasts made using only the inputs available by the indicated local version. Reveal the recorded electric opening to check each prediction.</p>
+<div class="selector">
+<label>History<select id="key"></select></label>
+<label>Observer<select id="home"><option>0</option><option>319</option></select></label>
+<label>Reading<select id="source"><option value="local">My contacts</option><option value="incoming">Incoming copies</option></select></label>
+</div>
+<section>
+<div class="block"><div><span class="tag" id="index"></span><h2 id="head"></h2></div><small id="dest"></small></div>
+<input id="slider" type="range" min="0" value="0" aria-label="Forecast">
+<div class="stats"><div><small>Last closing</small><strong id="last"></strong></div><div><small id="control"></small><strong id="alt"></strong></div><div><small>Prediction</small><strong id="est"></strong></div><div><small>Recorded</small><strong aria-live="polite" id="readout"></strong></div></div>
+<svg id="plot" role="img" aria-label="Forecast and two standard deviations"></svg>
+<p id="caption"></p>
+<div class="buttons"><button id="back">Previous</button><button id="reveal">Reveal reading</button><button id="next">Next</button></div>
+<p id="note"></p>
+</section>
+<details open><summary>Where does the forecast come from?</summary><p id="basis"></p>
+<p>These are replays of earlier journals. Calibration, detector noise and orientations are supplied. Multiple readings may arrive in one version. An arrival count measures order. It supplies no elapsed time on its own.</p></details>
+<details><summary>Can these records distinguish expansion or gravity?</summary>
+<p>For these clock and contact comparisons, expanding, steady and contracting placements give the same predictions with the specified bends in the hand routes. These motions are assumptions.</p>
+<p>Even on the expanding placement, two descriptions that preserve these records predict opposite changes in radar range for a new freely released probe. The probe has no recorded result here. No particle identification follows.</p></details>
+</main>
+<script>
+const db=__RECORDS__, el=id=>document.getElementById(id);
+let data=[],i=0,shown=false;
+for(const k in db) el('key').add(new Option(k,k));
+const fmt=x=>x.toFixed(3);
+function text(id,t){el(id).textContent=t}
+function draw(){
+ const [v,e,t,last,x,a,s,y]=data[i],local=el('source').value==='local';
+ text('index','Forecast '+(i+1)+' of '+data.length);
+ text('head','Version '+v+' → '+(v+1));
+ text('dest','Seam '+e+' · Origin write '+t);
+ text('last',fmt(last));text('alt',fmt(a));text('est',fmt(x));text('readout',shown?fmt(y):'Hidden');
+ text('control',local?'No loop force':'Delayed gain');
+ text('reveal',shown?'Hide reading':'Reveal reading');
+ el('back').disabled=i===0;el('next').disabled=i===data.length-1;el('slider').value=i;
+ const w=el('plot').clientWidth,mid=w/2,u=(w-40)/8;
+ el('plot').setAttribute('viewBox','0 0 '+w+' 100');
+ const pos=z=>mid+Math.max(-4,Math.min(4,(z-x)/s))*u;
+ let parts='<rect x="'+(mid-2*u)+'" y="28" width="'+(4*u)+'" height="38" fill="#d4eee4"/>';
+ for(let k=-4;k<=4;k+=2){let p=mid+u*k;parts+='<path d="M'+p+' 28V70" stroke="#82a79b"/><text font-size="12" text-anchor="middle" x="'+p+'" y="87">'+(x+k*s).toFixed(1)+'</text>'}
+ parts+='<path d="M'+mid+' 16V68" stroke="#006650" stroke-width="3"/><circle cx="'+pos(last)+'" cy="39" r="5" fill="#596871"/><path d="M'+pos(a)+' 49l6 10h-12z" fill="#192e34"/>';
+ if(shown)parts+='<circle cx="'+pos(y)+'" cy="47" r="7" fill="#b74f27" stroke="white" stroke-width="2"/>';
+ el('plot').innerHTML=parts;
+ text('caption','Green band covers two standard deviations on each side. Grey dot marks the last closing. Triangle marks the alternative. '+(shown?'Orange dot marks the reading. Error '+((y-x)/s).toFixed(2)+' standard deviations.':'')+' Markers beyond the scale sit at its ends.');
+ text('note','One standard deviation is '+fmt(s)+' electric units. '+(local?'The three forecasts at one write can have correlated errors.':'The first copy of this opening arrives at version '+(v+1)+'.'));
+ text('basis',local?'Use this observer’s three past opening and closing averages, transfers and the two imaginary loop readings at each corner. Combine them using their calibrated errors. The alternative drops the loop force.':'Use the first contrasts and transfer receipts in this observer’s earlier journal. Only show a forecast if every needed input has arrived. The alternative applies the gain partway through a common turn. The primary reading lets each seam start at its own comparison.');
+}
+function move(n){i=n;shown=false;draw()}
+function reset(){data=db[el('key').value][el('home').value][el('source').value];el('slider').max=data.length-1;move(0)}
+for(const id of ['key','home','source'])el(id).onchange=reset;
+el('slider').oninput=e=>move(+e.target.value);el('next').onclick=()=>move(i+1);el('back').onclick=()=>move(i-1);
+el('reveal').onclick=()=>{shown=!shown;draw()};window.onresize=draw;reset();
+</script></html>
