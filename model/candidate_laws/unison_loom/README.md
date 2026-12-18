@@ -14,6 +14,15 @@ field evolution.
 
 ## What can each observer see?
 
+**When can two travelling clocks exchange places?** Across
+1,009 [first-to-last exchanges](APPOINTMENT.md) the signs
+challenge three equal contact windows with one common
+frequency on its first turn. [Extra revolutions](APPOINTMENT_CHART.md)
+let free flights preserve all hand probabilities on both
+steady and expanding charts. With launch speeds held fixed,
+the signs [restrict the growth rate](APPOINTMENT_FLIGHT.md).
+[Replay the exchanges](APPOINTMENT.md#replay-an-exchange).
+
 **Does the clock run during final delivery?** Home 42 on
 L2-8093 [reads minus](SEAL.md) where a stopped ideal hand
 must read plus. Under one clock calibration the final signs
@@ -635,4 +644,5 @@ lake env lean ../model/candidate_laws/unison_loom/LocalRate.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalOptical.lean
 lake env lean ../model/candidate_laws/unison_loom/Exchange.lean
 lake env lean ../model/candidate_laws/unison_loom/SealClock.lean
+lake env lean ../model/candidate_laws/unison_loom/Appointment.lean
 ~~~
