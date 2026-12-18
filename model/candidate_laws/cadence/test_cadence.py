@@ -13,6 +13,28 @@ from . import candidate, engine, evaluate_law, premises, replay
 HERE = Path(__file__).resolve().parent
 
 
+def test_one_bit_filter_commutes_with_rotations_and_holds_out_the_second_half():
+    import numpy as np
+    from .decoder import _shared_residuals
+
+    rng = np.random.default_rng(1802)
+    clicks = rng.standard_normal((4, 6, 32))
+    target = rng.standard_normal((6, 32))
+    spectrum = np.array([1., 1., 1.+1e-14, 2., 2., 3.])
+    r, v = _shared_residuals(clicks, target, spectrum, 16)
+    rotation = np.eye(6)
+    for block in (slice(3), slice(3, 5)):
+        rotation[block, block], _ = np.linalg.qr(rng.standard_normal(rotation[block, block].shape))
+    changed, var = _shared_residuals(rotation @ clicks, rotation @ target, spectrum, 16)
+    np.testing.assert_allclose(changed, rotation @ r, rtol=0., atol=1e-12)
+    np.testing.assert_allclose(var, v, rtol=0., atol=1e-12)
+    # Altering one held target must leave all fitted filters unchanged.
+    target[0, -1] += 3
+    r[0, -1] += 3
+    moved, _ = _shared_residuals(clicks, target, spectrum, 16)
+    np.testing.assert_allclose(moved, r, rtol=0., atol=1e-12)
+
+
 def test_decoder_and_replay_strict_airgap_ast():
     """Verify via AST that BOTH decoder.py AND replay.py have ZERO simulator/law/geometry imports."""
     # 1. decoder.py: stdlib, numpy, scipy only (zero relative imports)
