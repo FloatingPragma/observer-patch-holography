@@ -11,7 +11,7 @@ theory itself.
 | **Native observer, layer 1** | One cell of the surface. It executes one fixed repair rule. It has no choice, goal, model or experience. |
 | **Echosahedron** | The shape of a native observer: an icosahedral cell with twelve ports. Three ports lead to its neighbours. |
 | **Composite observer, layer 2** | A patch of many cells that acts as one observer: a star, a molecule, an animal, a person. "Layer 1" and "layer 2" name these two kinds of observer and nothing else. |
-| **Seam** | The contact between two neighbouring cells. It keeps the fair bit of a tie and the charge that crossed. |
+| **Seam** | The contact between two neighbouring cells. Both ends keep the loads that crossed it and the two readings taken on it. |
 | **Screen** | The sphere on which the cells sit. Records are stored there. It is the hardware of the model and no place in space. |
 | **Level** | How often the twenty triangles of the icosahedron are split in four. Level *L* has 20 × 4^L cells. The hypothesis is that our Universe is the level 202 sphere. |
 | **Load** | What a cell holds: zero, one or two units. |
@@ -29,12 +29,15 @@ theory itself.
 | **Gauge field** | What a closed loop of comparisons returns and no change of local conventions can remove. |
 | **Calibration** | A measured value used to set a unit. It supports no prediction of that same value. |
 
-## Proved, recorded, prepared
+## Proved, computed, recorded, prepared
 
 - **Proved**: a theorem with its assumptions, often checked in Lean.
-- **Recorded**: read in the archive of the level 202 run.
-- **Prepared**: read on a simulated continuation of those records, with the
-  instrument stated.
+- **Computed**: a property of the law found by calculation from its rule. It is
+  labelled as a calculation and never as a reading.
+- **Recorded**: read from packets that named homes received on a sphere that the
+  law's own repair settled.
+- **Prepared**: read after an experimental operation recorded on such a sphere, a
+  pulse, a probe or a mirror, with the instrument stated.
 - **Hypothesis**: what OPH proposes and experiment has to decide.
 
 ## Observer measurements and operational objectivity

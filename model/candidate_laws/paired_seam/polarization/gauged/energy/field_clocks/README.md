@@ -38,7 +38,7 @@ python -B -W error -m pytest -q model/candidate_laws/paired_seam/polarization/ga
 
 The [report](__main__.py) gives the addresses, settings, forecasts,
 uncertainties and SHA-256 of each sphere. Only the wiring comes from
-[the archive](../../../../../reciprocal_seam_v5/preparations.json),
+[the archive](../../../../../common/preparations.json),
 release `20261203-electric-seams-v1`, seed 2026120113. These are
 calculated outcome probabilities. They use neither detector data
 from that release nor a Collider implementation of Paired Seam.

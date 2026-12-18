@@ -1,6 +1,6 @@
 # OpenWave Criteria Review for the Cadence Law
 
-This note records the standing of the 31 published OpenWave criteria strictly on the Cadence Law (`receipt.json`, `premises.py`, `engine.py`, `decoder.py`, `replay.py`, `TRANSFER_BOUND.md`, `Lean/Geometry/RepairEventJournal.lean`). No credit transfers by ancestry from `reciprocal_seam_v5`, `reciprocal_seam_v6`, or `phase_ledger`. All expected upstream marks stay at `🚧`; only the OpenWave maintainers award marks.
+This note records the standing of the 31 published OpenWave criteria strictly on the Cadence Law (`receipt.json`, `premises.py`, `engine.py`, `decoder.py`, `replay.py`, `TRANSFER_BOUND.md`, `Lean/Geometry/RepairEventJournal.lean`). No credit transfers by ancestry from `phase_ledger` or any other law. All expected upstream marks stay at `🚧`; only the OpenWave maintainers award marks.
 
 ## OW-01 Charge quantization
 Exact $\mathbb{Z}_6$ descent holds across all 32 exterior states of $\Lambda^*(\mathbb{C}^3 \oplus \mathbb{C}^2)$ with integer electric charge on all 8 color singlets (against a mis-calibrated hypercharge control giving fractional charges), and Move 1 settling conserves electric charge with exact cell Gauss law across all rounds. Missing: exclusion of separated fractional charges on full interacting non-Abelian dynamics.

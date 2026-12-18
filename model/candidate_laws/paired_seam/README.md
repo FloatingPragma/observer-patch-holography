@@ -72,7 +72,7 @@ python -B -m pytest -q -W error model/candidate_laws/paired_seam
 
 The first command prints the inputs, probabilities, inferred rates and
 precision tests. It uses only the wiring of the small spheres in
-[the deposited preparations](../reciprocal_seam_v5/preparations.json).
+[the deposited preparations](../common/preparations.json).
 The seed is 2026120113 in release `20261203-electric-seams-v1`.
 The level 1 input has SHA-256
 `7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e`.
@@ -83,7 +83,7 @@ wiring and odd-cycle checks. Each linked experiment gives its own command.
 
 ## 1 · Substrate
 
-Each home uses the [twelve signed port responses](../reciprocal_seam_v5/base/cell.py)
+Each home uses the [twelve signed port responses](../common/cell.py)
 $H_p=P_p\oplus(-Q_p)$ of the [gauge paper](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex).
 Take two sums. The cost $K=\sum_p H_p^2$ has weights 4 and 6 on the colour
 and weak blocks. The charge $Y_6=\frac12\sum_p H_p$ has weights 2 and $-3$.
@@ -273,7 +273,7 @@ weak pair sector without solving for the cut.
 ## 2b · Clock agreement and its boundary
 
 The two ends can share signs by encoding $D_x+1$ in the existing
-[home journal](../reciprocal_seam_v5/base/journal.py) on a separate
+[home journal](../common/journal.py) on a separate
 reporting pass with all links enrolled. The test checks both recovered
 lists for every pentagon endpoint pair. Journal depth supplies no duration.
 

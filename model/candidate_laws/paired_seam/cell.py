@@ -4,8 +4,8 @@ from functools import cache
 
 import numpy as np
 
-from ..reciprocal_seam_v5.base.cell import port_service
-from ..reciprocal_seam_v5.spheres import preparation
+from ..common.cell import port_service
+from ..common.spheres import preparation
 
 BLOCKS = {"colour": slice(0, 3), "weak": slice(3, 5)}
 

@@ -46,7 +46,7 @@ Apply the [choice test](#the-forced-or-chosen-test) at design time. [Row 4 decis
 
 - The platform's claims are the cells of [MODELS.md][models] and the scripts behind them. In the words of the
   [column's consumption rules][canon8]: "Statuses on the author's own site or papers are the author's estimates."
-  A grade in a [candidate scorecard](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md), such as Demonstrated or Partial, is a
+  A grade in a [candidate scorecard](../model/candidate_laws/README.md), such as Demonstrated or Partial, is a
   local assessment of a local candidate law. It is no OpenWave mark and does not make a row submittable.
 - Codex audits every upstream submission against the checklist of section 10, on the exact outgoing version. When
   Codex produced the work, a separate Codex reviewer within the project performs the independent audit. Codex marks
@@ -73,10 +73,9 @@ Before work on a row:
    head. A verdict standard is written from the head of the day, never from notes taken at an older one.
 2. Read the row's literal clause in the [simplest-test table][simplest784], its regime, the M10 cell, and every
    maintainer decision that applies to it. Split the clause into its reading, any named mechanism or route and
-   its outcome clauses ([section 3](#readings-routes-and-theorem-led-rows)). The local reading in
-   [assessment.json](../model/candidate_laws/reciprocal_seam_v5/assessment.json) is a working copy; the upstream
-   text at the recorded head decides.
-3. Read the candidate's folder under [model/candidate_laws](../model/candidate_laws/reciprocal_seam_v5/README.md): its
+   its outcome clauses ([section 3](#readings-routes-and-theorem-led-rows)). The local reading in the candidate's
+   `assessment.json` is a working copy; the upstream text at the recorded head decides.
+3. Read the candidate's folder under [model/candidate_laws](../model/candidate_laws/README.md): its
    specification, its `candidate.py`, its `EVALUATION.json` and its OpenWave evidence in the `openwave/` subfolder.
    Identify the existing results, their hypotheses and the precise unresolved obligation before designing work.
 4. Read the [M10 specification of record][canonical], with the pinned candidate in its § 1 and the consumption rules
@@ -227,8 +226,6 @@ The reply continues: "A reading the model declares is recorded in the cell and e
 comes with it". An account such as "no inside, as in standard quantum theory" is open to the column as cell text,
 "and a reading written into the law is a declared source all the same." Setting a route word aside removes no
 reading and no outcome clause (cautions 7.13 and 7.29).
-
-For a gravity example on the reciprocal seam law, a fixed receiver's measured exterior count cancels its monitored entropy differential and supplies the finite source premise. The proper-area budget, frame comparisons and the radial source carry their own evidence grades. [Short proof from a saturated exterior capacity to Einstein](../model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/relay/CAPACITY.md)
 
 **A theorem-led packet is read in two steps.**
 
@@ -861,11 +858,12 @@ every module it imports (section 14).
 ### 7.42 Do not leave the step from the law to the computed model unchecked
 
 The M10.3 review licensed its recomputation for the generator that the specification states and excluded the
-reduction from the seam law. The M10.4 filing shipped an exact check of the one fact its run uses, that a neutral
-record switches its seam off, and the review counted it. The addressed operations of the acquisition, the degree
-references on written memory and the detector stayed outside the licence, because the filing carried a reduced model
-of them. Every step between the pinned law and the computed model (the reduction, each addressed operation of the
-preparation, the detector) ships as a small exact check, or the filing names it as outside the claim.
+reduction from the pinned law to that generator. The M10.4 filing shipped an exact check of the one fact its run
+uses, that a neutral record switches its seam off, and the review counted it. The addressed operations of the
+acquisition, the degree references on written memory and the detector stayed outside the licence, because the filing
+carried a reduced model of them. Every step between the pinned law and the computed model (the reduction, each
+addressed operation of the preparation, the detector) ships as a small exact check, or the filing names it as
+outside the claim.
 
 ### 7.43 Do not stop the report at the edge of the window
 
@@ -1184,12 +1182,12 @@ For a theorem-backed claim, trace each published clause to the conclusion it req
   pull-request text. An award request also records the complete G6 audit and the applicable G0 to G8 confirmations.
   A second Codex worker within the project can perform the independent audit. Each blocking finding is resolved and
   its retest recorded.
-- [ ] **E5. Repository checks pass.** The packet files, manifests, the candidate's `EVALUATION.json`, its entry in
-  [assessment.json](../model/candidate_laws/reciprocal_seam_v5/assessment.json) and the review records agree. The packet's
-  replay and tests pass, and these checks pass from the repository root, with their output attached:
+- [ ] **E5. Repository checks pass.** The packet files, manifests, the candidate's `EVALUATION.json`, the row's entry in
+  its `assessment.json` and the review records agree. The packet's replay and tests pass, and these checks pass from
+  the repository root, with their output attached:
 
   ```sh
-  python -m model evaluate --check
+  python model/candidate_laws/<law>/evaluate_law.py --check
   python tools/check_private_links.py
   python tools/check_docs_policy.py
   python -B -m pytest -q model/candidate_laws/<law>/openwave
@@ -1297,7 +1295,7 @@ A prospective design is a valid deliverable before its execution. A negative or 
 result when its method and scope are sound. A reproduced known result is never relabelled as a blind prediction.
 Evidence is relocated with a path and digest manifest, and a frozen receipt is never rewritten to describe a
 different candidate. When the evidence changes an assessment, update the candidate's `PREMISES` or OpenWave entry and
-regenerate the evaluation with `python -m model evaluate --write`.
+regenerate the evaluation with `python model/candidate_laws/<law>/evaluate_law.py --write`.
 
 ## 12. The upstream pull request
 
@@ -1358,7 +1356,7 @@ What the maintainers do with a filing shapes it:
   beside every cell that carries a mark on it and to check that each stated reason leaves those cells where they
   are. A filing that argues for ✅ meets the same comparison.
 - **They license what they checked.** Each review ends with a list of what was not computed and a scope line. The
-  M10.3 licence excluded the reduction from the seam law. The M10.4 licence excluded the addressed operations of the
+  M10.3 licence excluded the reduction from the pinned law. The M10.4 licence excluded the addressed operations of the
   acquisition and the detector.
 - **They credit a filing that is easy to check.** The M10.4 review named three things that made it short: a result
   proved at every value of a parameter in place of one value, the controls that came out against the claim reported

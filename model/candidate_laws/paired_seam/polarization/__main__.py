@@ -3,7 +3,7 @@
 from dataclasses import asdict
 import json
 
-from ...reciprocal_seam_v5.spheres import PINS
+from ...common.spheres import PINS
 from ..wilson.geometry import load_sphere
 from .experiment import REFERENCE_STEP, REFERENCE_TURNS, SIGNAL_STEP, SIGNAL_TURNS, compare
 from .hole import release

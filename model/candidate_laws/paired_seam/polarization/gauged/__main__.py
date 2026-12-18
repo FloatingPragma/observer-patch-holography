@@ -3,7 +3,7 @@
 from dataclasses import asdict
 import json
 
-from ....reciprocal_seam_v5.spheres import PINS
+from ....common.spheres import PINS
 from ...wilson.geometry import load_sphere
 from ..law import Law, hopping
 from .balanced import release as balanced

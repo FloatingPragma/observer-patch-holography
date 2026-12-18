@@ -5,7 +5,7 @@ from math import hypot, pi
 
 import numpy as np
 
-from ...reciprocal_seam_v5.spheres import PINS, preparation
+from ...common.spheres import PINS, preparation
 from ..cell import weights
 from .ordered import Visit, transfer
 

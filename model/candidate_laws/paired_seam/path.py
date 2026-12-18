@@ -7,7 +7,7 @@ import networkx as nx
 import numpy as np
 from scipy.sparse.linalg import eigsh
 
-from ..reciprocal_seam_v5.spheres import preparation
+from ..common.spheres import preparation
 from .cell import weights
 from .conversion import empty_reading, read, spectator, trial
 from .reader import Band

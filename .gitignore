@@ -16,9 +16,5 @@ temp
 *.tgz
 *.7z
 
-# Lean outputs and local experiment data from archived candidates
+# Lean outputs
 /Lean/**/.lake/
-/model/candidate_laws/reciprocal_seam/openwave/flux_settling_20261203/private/
-/model/candidate_laws/reciprocal_seam_v4/openwave/rest_reference/private/
-/model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/particle_catalogue/*.sqlite3*
-/model/candidate_laws/reciprocal_seam/openwave/row_02/defect_comparison/particle_catalogue/lss_engine/target/

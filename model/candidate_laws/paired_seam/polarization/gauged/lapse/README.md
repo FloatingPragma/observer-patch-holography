@@ -32,7 +32,7 @@ python -B -W error -m pytest -q model/candidate_laws/paired_seam/polarization/ga
 ~~~
 
 These are calculated consequences of two specified rules. The
-[wiring](../../../../reciprocal_seam_v5/preparations.json) uses
+[wiring](../../../../common/preparations.json) uses
 release `20261203-electric-seams-v1`, seed 2026120113. All preparations
 are new. No archived detector or Collider run supplied these counts.
 

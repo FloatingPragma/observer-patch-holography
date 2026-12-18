@@ -1,6 +1,6 @@
 # Records and independent replay
 
-The receipt set is under [records](records/). All spheres are fresh simulations in this package. The seeds are chosen for reproducibility. No external array, v5 archive, fitted de Sitter metric, reference universe or trained model is loaded.
+The receipt set is under [records](records/). All spheres are fresh simulations in this package. The seeds are chosen for reproducibility. No external array or archive, fitted de Sitter metric, reference universe or trained model is loaded.
 
 ## Reading the evidence
 

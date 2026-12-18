@@ -1,5 +1,0 @@
-# One pair with two choices of reference
-
-**2a · Observer measurements.** Use the [six-home opening](../sky/METRIC.md) and the [two-rail matching](../skysource/README.md). Compare the middle exchange price to a counted outcome on the same attempts. Insert four independently calibrated pilot turns before or after a common filter. Retain the primary blank, unready apparatus, helper failures and successful exchange signs. Use the [ten slower filters](../skyboost/README.md). Introduce a controlled Y,Z label correlation with the same single-rail distributions in both arms. Reserve a mixed setting for a test of what the axial records determine.
-
-**2b · Shared reconstruction.** Characterize additive readings invariant under common output rotations with an independently measured rest calibration. Distinguish carrying the preparation reference through the filters from using one chosen at the receiver. Compare the predictions for a fixed-volume variation. State the extra premises for treating the filters as moving observers and the exchange price as stress.

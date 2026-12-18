@@ -16,11 +16,8 @@ next two at a distance of 3h/2 along axis 3. Both delays are h.
 Divide the centred triple by the square root of the product of the
 three centred pairs. The result for d colour components is −√(8/d)
 with magnetic component 1 and +√(8/d) with component 3. Independent
-positive detector gains cancel. For a supplied eight-component
-[prepared seam](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/research/conformal_path/square_triangle.json)
-the numerical sums give −1 and +1 to nine decimal places on the
-finest grid. Reusing one channel gives magnitudes √8. Free Maxwell
-components already give this comparison.
+positive detector gains cancel. Free Maxwell components give the same
+comparison.
 
 ## Fixed separation for each group
 
@@ -48,11 +45,8 @@ The estimates, relativistic covariance and identification of the
 continuum theory as pure Yang–Mills remain open.
 
 ```sh
-d=model/candidate_laws/reciprocal_seam_v4/research/conformal_path
 python -B code/yang_mills/transported_aperture.py
-python -B -m model.candidate_laws.reciprocal_seam_v4.research.conformal_path.square_triangle
-python -B -m pytest code/yang_mills/tests/test_transported_aperture.py "$d/test_square_triangle.py"
-(cd Lean && lake env lean "../$d/TransportedAperture.lean")
+python -B -m pytest code/yang_mills/tests/test_transported_aperture.py
 ```
 
 ## How one laboratory tests the energy and momentum bound
@@ -97,21 +91,12 @@ withheld [value](receipts/local_curvature.json) of 256/625. A doubled
 spatial calibration gives 1/16 despite agreement at zero distance.
 The clock alone cannot distinguish these calibrations.
 
-The [regular seam calculation](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/research/conformal_path/curvature_history.py)
-uses the actual frequency weights of the prepared planar chart and
-keeps all cross terms between windows. It gives 0.40958885 on the
-finest of the [three grids](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/research/conformal_path/curvature_history.json).
-[ObserverDerivatives.lean](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/research/conformal_path/ObserverDerivatives.lean)
-checks the algebraic steps. The proof of the distributional limit is
-in the paper. None of these checks establishes the massive continuum
-theory.
+The proof of the distributional limit is in the paper. None of these
+checks establishes the massive continuum theory.
 
 ```sh
-d=model/candidate_laws/reciprocal_seam_v4/research/conformal_path
 python -B code/yang_mills/local_curvature.py
-python -B -m model.candidate_laws.reciprocal_seam_v4.research.conformal_path.curvature_history
-python -B -m pytest code/yang_mills/tests/test_local_curvature.py "$d/test_curvature_history.py"
-(cd Lean && lake env lean "../$d/ObserverDerivatives.lean")
+python -B -m pytest code/yang_mills/tests/test_local_curvature.py
 ```
 
 ## What one conditional repair predicts
@@ -161,7 +146,7 @@ vanishes for any clock rescaling. The changing signal on the
 [separate tuning](../../extra/yang_mills_gap_clay_problem.pdf#page=55)
 forces growth of a distance-weighted mixed derivative of the joint law.
 Neither result establishes the relativistic continuum mass gap or
-identifies the replacements with ordinary Reciprocal Seam repair.
+identifies the replacements with native repair of the executable model.
 
 ```sh
 python -B code/yang_mills/conditional_repair.py
@@ -175,8 +160,7 @@ whether local repair can represent a changing correlation between
 separate laboratories. Group the terms that change the first probe
 and check that each leaves both translated probes fixed. Mutual
 commutation then makes every delay comparison constant, whatever
-the rates. The [finite coefficient proof](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/research/conformal_path/SeparatedRepair.lean)
-checks the cancellation and the four-error bound.
+the rates.
 
 [Corollary 22.2](../../extra/yang_mills_gap_clay_problem.pdf#page=83)
 uses the calibrated SU(3) contrast of Proposition 17.3. An exact
@@ -300,7 +284,7 @@ conformal sequence. On a logarithmic trajectory those units shrink.
 At fixed physical size the distinct calibration in section 17 gives
 an upper bound on the spectral edge. The positive lower bound under
 refinement and the identification of the interacting continuum
-theory remain open. No native v4 selection of the inputs follows.
+theory remain open. No native selection of the inputs follows.
 
 ~~~sh
 python code/yang_mills/heat_table.py
@@ -327,13 +311,12 @@ low weight. Both give lower bounds on the physical gap at finite
 cutoff. The [proof](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/extra/tex_fragments/REPAIR_COMPARISON.tex)
 leaves the rate estimates in physical units under refinement open.
 It assumes the gauge Hamiltonian and does not identify either repair
-with native Reciprocal Seam operations.
+with native operations of the executable model.
 
 The [four-record control](tests/test_repair_comparison.py) checks
 two processes with exactly the same frequencies. Adding a shortcut
 keeps the repair gap at two even as the physical comparison becomes
-arbitrarily slow. The [finite path inequality](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/research/conformal_path/RepairComparison.lean)
-checks how much shortcut rate the original path can support.
+arbitrarily slow.
 
 ~~~sh
 python -m pytest -q code/yang_mills/tests/test_repair_comparison.py
@@ -354,8 +337,7 @@ electric and magnetic generator.
   observers 1 and 10 can use different colour frames, base points and
   local transport paths. The [limiting joint probabilities](../../extra/yang_mills_gap_clay_problem.pdf#page=38)
   agree. The limiting conformal algebra is the colour-invariant part of
-  eight free Maxwell fields. [The one-seam calculation](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/research/conformal_path/colour_sky.json)
-  checks a common prediction including the third centered correlation.
+  eight free Maxwell fields.
 - **Which scales.** For detector widths of n lattice spacings the proof
   uses g ≤ n⁻²⁴⁰ and side length at least 8n⁶ links. For a logarithmically
   decreasing g this gives a short-distance result at shrinking physical
@@ -486,7 +468,7 @@ independent links brings this back to one half.
   It concerns classification of neighbours. The small terminal excess is
   inferred, with a separate direct mathematical check.
 
-These are programmed comparisons on the [v4 receiver](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/research/conformal_path/README.md).
+These are programmed comparisons.
 No archive is credited with performing them. The common readings fix
 incidences under the hypotheses. Different spatial embeddings give the
 same answer. Selection of this dynamics by ordinary repair, a physical
@@ -532,8 +514,8 @@ physical separation, the centered correlation matrix must be bounded by
 the same fraction of the zero-separation matrix for every finite list
 from a dense family. The [calculation](one_lag.py) integrates real-time
 readings with the Cauchy weight and bounds the truncation and bin errors.
-It tests a two-channel interference control and the free Maxwell
-comparison of the [v4 construction](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/reciprocal_seam_v4/research/conformal_path/README.md).
+It tests a two-channel interference control and a free Maxwell
+comparison.
 The Maxwell ratios approach one. The interacting Yang–Mills comparisons
 and a uniform bound on them remain open.
 

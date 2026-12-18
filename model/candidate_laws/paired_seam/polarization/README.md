@@ -29,7 +29,7 @@ python -B -W error -m pytest -q model/candidate_laws/paired_seam/polarization
 
 The [report](__main__.py) gives the input digests, controls, bounds,
 occupation contrasts and held-out comparisons. The wiring comes from
-[complete spheres](../../reciprocal_seam_v5/preparations.json) in
+[complete spheres](../../common/preparations.json) in
 release `20261203-electric-seams-v1`, seed 2026120113. The law uses
 fresh preparations. These are neither archive readings nor Collider
 runs.
@@ -43,7 +43,7 @@ Each home also carries the exterior algebra of twenty fermion modes,
 with five components times two parities times two spins. Each occupied
 mode carries its own spin.
 
-Use the twelve [booked port generators](../../reciprocal_seam_v5/base/cell.py)
+Use the twelve [booked port generators](../../common/cell.py)
 $H_p$. With $X,Y,Z$ the parity matrices, a port costs $q_x^2$
 and couples $q_x$ to the occupation difference on $X$ weighted
 by $H_p^2$. The [port sum](../cell.py) $K=\sum_p H_p^2$ gives
@@ -348,7 +348,7 @@ Enumeration gives $q=\pm2$ at energy $-48$. This choice uses
 only the local terms. The procedure checks separately that the
 winning magnitude agrees with the interacting bound.
 
-Reuse the sealed [v5 ballots](../../reciprocal_seam_v5/SPEC.md#instruments)
+Reuse the sealed [v5 ballots](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-reciprocal-seam-final-2026-12-18/model/candidate_laws/reciprocal_seam_v5/SPEC.md#instruments)
 on the fully connected carrier. Forward the highest ballot seen and
 its origin through all three gateways. After $j$ message rounds
 each home knows the maximum in its $j$-contact neighbourhood,

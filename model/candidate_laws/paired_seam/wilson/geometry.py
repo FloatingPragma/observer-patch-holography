@@ -1,6 +1,6 @@
 """Paired Seam uses the Wilson transport of the archived Reciprocal Seam v6.
 
-Adapted from model/candidate_laws/reciprocal_seam_v6/geometry.py at 6557f4a55
+Adapted from an earlier law's geometry module (commit 6557f4a55)
 with the two-chart and numerical fixes of 953ea5b3e and 5d7f6983f.
 Only the complete-sphere spin transport enters the comparison.
 """
@@ -13,7 +13,7 @@ from scipy.linalg import eigh
 from scipy.sparse import coo_matrix, diags
 from scipy.sparse.linalg import eigsh
 
-from model.candidate_laws.reciprocal_seam_v5 import spheres
+from model.candidate_laws.common import spheres
 
 
 def corners_of(nb: np.ndarray, back: np.ndarray):

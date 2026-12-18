@@ -1,1 +1,0 @@
-On a prepared v5 pair, an early load record distinguishes the original arrival from a replacement. Both holders together recover the released colour at every visit. An unread position measurement removes the next interference signal. The successful preparation occurs on 219/8192 of attempts. The route, repeated exposure and calibrated terminal access are supplied.

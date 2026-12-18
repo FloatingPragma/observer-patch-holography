@@ -1,6 +1,6 @@
 # The fixed carrier
 
-The cells and spheres on which the reciprocal seam law runs.
+The fixed cell and the spheres of the executable model.
 
 | File | What it fixes |
 | --- | --- |
@@ -10,7 +10,7 @@ The cells and spheres on which the reciprocal seam law runs.
 | [symmetry.py](symmetry.py) | the sixty rotations of the cell as port permutations, and the incidence of ports, seams and wedges |
 | [spherical_carrier.py](spherical_carrier.py) | the census of the level 202 sphere, 20 × 4²⁰² cells |
 | [refinement.py](refinement.py) | a reader for a supplied L0–L7 refinement at its deposited SHA-256 |
-| [laws.py](laws.py) | loads the law, [reciprocal_seam_v5](../candidate_laws/reciprocal_seam_v5/README.md) |
+| [laws.py](laws.py) | loads the law that `python -m model` runs |
 
 Port `12 k + j` of a sphere is port `j` of cell `k`, and every cell keeps its 30 seams with the labelling of
 `CELL_SEAMS`. Ports, seams and cells are computational architecture and no physical space: space is how observers

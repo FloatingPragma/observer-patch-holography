@@ -24,8 +24,8 @@ from pathlib import Path
 import numpy as np
 from scipy.linalg import eigh, expm
 
-from model.candidate_laws.reciprocal_seam_v5 import charts, detector, foundations, spheres
-from model.candidate_laws.reciprocal_seam_v5.base.cell import probe_blades
+from model.candidate_laws.common import charts, detector, foundations, spheres
+from model.candidate_laws.common.cell import probe_blades
 
 from . import law
 

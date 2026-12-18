@@ -1,6 +1,6 @@
 # Unison · law and clock
 
-**1 · Substrate.** This is a new construction. [Reciprocal Seam](EVIDENCE.md) supplies no measurements for these experiments. The [sampler](candidate.py) has no eigensolver, target spectrum, spacetime chart or release phase. The optional [forecast program](issued.py) works on a copy of the public data. No choice it makes is fed back to the sphere.
+**1 · Substrate.** The [sampler](candidate.py) has no eigensolver, target spectrum, spacetime chart or release phase. The optional [forecast program](issued.py) works on a copy of the public data. No choice it makes is fed back to the sphere.
 
 ## Start and repeat
 

@@ -20,7 +20,7 @@ from pathlib import Path
 import numpy as np
 from scipy.linalg import eigh, expm, schur
 
-from model.candidate_laws.reciprocal_seam_v5 import spheres
+from model.candidate_laws.common import spheres
 
 from . import law, pipeline
 from .spin_geometry import load_intrinsic_sphere

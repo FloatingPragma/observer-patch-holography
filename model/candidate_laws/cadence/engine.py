@@ -121,8 +121,8 @@ def run_settled_sphere_bundle(level: int, post_rounds: int, seed: int = 2026) ->
         nb, alt_recs, horizon=H_sett, schedule="sync", materialize_cells=[0], compute_digest=False
     )["final_journals"][0]
 
-    ctrl_v5 = law.settle_and_ring_sphere(level, seed=seed, schedule="ballot", post_rounds=post_rounds, tie_rule="frozen", corner_h=0.0)
-    ctrl_recs = list(ctrl_v5["cell_records"])
+    ctrl_run = law.settle_and_ring_sphere(level, seed=seed, schedule="ballot", post_rounds=post_rounds, tie_rule="frozen", corner_h=0.0)
+    ctrl_recs = list(ctrl_run["cell_records"])
     while len(ctrl_recs) <= H_full:
         ctrl_recs.append(ctrl_recs[-1])
     j0_ctrl = law.run_event_journals(
@@ -134,7 +134,7 @@ def run_settled_sphere_bundle(level: int, post_rounds: int, seed: int = 2026) ->
         j0_full, topo, settle_rounds=ref["settle_rounds"], post_rounds=post_rounds, j0_alt_tie=j0_alt
     )
     decoded_ctrl = decoder.decode_settling_and_radiation_from_journal(
-        j0_ctrl, topo, settle_rounds=ctrl_v5["settle_rounds"], post_rounds=post_rounds
+        j0_ctrl, topo, settle_rounds=ctrl_run["settle_rounds"], post_rounds=post_rounds
     )
 
     return {

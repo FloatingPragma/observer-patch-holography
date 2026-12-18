@@ -6,8 +6,8 @@ set_option autoImplicit false
 /-!
 # Finite facts of the observer protocol
 
-WHAT IS PROVED.  Exact statements behind the observer protocol of the reciprocal
-seam law, in the order an observer meets them.
+WHAT IS PROVED.  Exact statements behind the observer protocol, in the order an
+observer meets them.
 
 * `catalogue_eq_ball`: the journal recursion (version `r + 1` of an owner joins
   its version `r` with version `r` of every enrolled neighbour, version `0` is

@@ -23,7 +23,7 @@ python -B -m pytest -q -W error model/candidate_laws/paired_seam
 The output gives the preparations, reciprocal copies, calibration
 records, withheld probabilities, frequency bounds and screening costs.
 All probabilities are calculated. The only archive inputs are the
-small sphere contact lists from the [deposited preparations](../../reciprocal_seam_v5/preparations.json),
+small sphere contact lists from the [deposited preparations](../../common/preparations.json),
 release `20261203-electric-seams-v1`, seed 2026120113. The level 2
 archive has SHA-256
 `81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb`.

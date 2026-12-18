@@ -7,9 +7,9 @@ import pytest
 
 from model.executable_model.symmetry import rotations
 
-from ..reciprocal_seam_v5.base.cell import port_service
-from ..reciprocal_seam_v5.base.journal import observer_journal
-from ..reciprocal_seam_v5.spheres import preparation
+from ..common.cell import port_service
+from ..common.journal import observer_journal
+from ..common.spheres import preparation
 from .cell import corner, weights
 from .sector import Law, Pair
 

@@ -1,5 +1,0 @@
-# Ten aperture comparisons on the same fork
-
-**2a · Observer measurements.** Use the [registered Level 202 opening](../sky/sky.py) of fork 204 and its neutral single. Freeze two lists before comparing the outcomes. Use the exact ten [OPH tensor probes](../../../../../../../../Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean) and a slower set with time components 1, 5/4 and 9/7. Construct finite words of isolated visits with sharp empty-helper tests, preserving both AC alternatives on success. Check exact arithmetic, the release generator, both ends' terminal signs and every failure. Hold out a transverse coherent preparation and a reverse traversal. Insert a sharp position mark as a control.
-
-**2b · Shared reconstruction.** Ask which linear maps of the four unconditional signed counts the readers obtain. Test tensor rank and the common chart restriction at radial contrast 3/4. Compare a clock per admitted trial with its rate per incident opportunity. Keep the registration, acquisition cost, protocol choices and any identification with physically moving observers explicit.

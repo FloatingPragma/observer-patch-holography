@@ -1,3 +1,0 @@
-# First delivery through the polar detector
-
-Use both complementary acceptances on the same fork-204 neutral. At D test three designated receive slots per attempt. After three misses restore the same neutral and retry. D counts every failed attempt. On an independent D,B clock copy also count new record highs of fair local marks among the misses. Compare the mean difference of the two first-delivery dates to the optical prediction from the [polar survey](../sky/PLAN.md). Use short word 01 and reserve the other two [ball words](../sky/balls.py). Check the first opportunity, the full delay distribution, a phase-destroying position read and recovery of separate echo probabilities. Keep preparation, arrival, restart, time units and light interpretation separate.

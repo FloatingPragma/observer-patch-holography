@@ -4,7 +4,7 @@ import json
 
 import numpy as np
 
-from ...reciprocal_seam_v5.spheres import PINS
+from ...common.spheres import PINS
 from .geometry import build_wilson_dirac, load_sphere
 
 

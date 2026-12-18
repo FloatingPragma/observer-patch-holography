@@ -5,7 +5,7 @@ from math import fsum, sqrt
 
 import numpy as np
 
-from .....reciprocal_seam_v5.spheres import PINS
+from .....common.spheres import PINS
 from ....wilson.geometry import load_sphere
 from ....reader import Band
 from ...law import Law, hopping

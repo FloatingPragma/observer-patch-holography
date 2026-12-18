@@ -1,4 +1,4 @@
-"""Acquire deterministic receipts. No archived v5 inputs are used."""
+"""Acquire deterministic receipts. No archived inputs of another law are used."""
 
 from pathlib import Path
 import json

@@ -1,6 +1,7 @@
 name: CI
 
-# The registers, the tests of the reciprocal seam law and the paper build. The proofs run in lean.yml. See tools/CI.md.
+# The registers, the tests of the Unison Arc law and the other model code, and the paper build. The proofs run in
+# lean.yml. See tools/CI.md.
 
 on:
   push:
@@ -36,9 +37,8 @@ jobs:
           cache: pip
           cache-dependency-path: requirements.txt
       - run: python -m pip install -r requirements.txt
-      - name: Scorecard, prose, links and custody
+      - name: Prose, links and custody
         run: |
-          python -m model evaluate --check
           python tools/check_reader_style.py
           python tools/check_links.py
           python tools/check_custody.py
@@ -46,7 +46,7 @@ jobs:
         run: python -m pytest -q tools paper/tools
 
   law:
-    name: Reciprocal seam law
+    name: Unison Arc law and model tests
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:

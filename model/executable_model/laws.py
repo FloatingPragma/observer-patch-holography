@@ -1,13 +1,14 @@
-"""The executable law of the model: the reciprocal seam law in model/candidate_laws/reciprocal_seam_v5."""
+"""The law that ``python -m model`` runs: the Unison Arc law in model/candidate_laws/unison/round_screen, the reference
+member of the Unison family of repair laws."""
 from __future__ import annotations
 
 import importlib
 
-NAME = 'reciprocal_seam_v5'
+NAME = 'unison_arc'
 
 
 def load(name: str = NAME):
-    """The candidate.py module of the reciprocal seam law."""
+    """The adapter that settles the reference runs of the Unison Arc law again and checks them."""
     if name != NAME:
         raise SystemExit(f'unknown law {name!r}; the model runs {NAME}')
-    return importlib.import_module(f'model.candidate_laws.{NAME}.candidate')
+    return importlib.import_module('model.executable_model.arc')
