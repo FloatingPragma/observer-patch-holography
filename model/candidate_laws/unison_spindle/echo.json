@@ -1,0 +1,276 @@
+{
+  "L2-6093": {
+    "relay": 264,
+    "lag": 16,
+    "gap": 126,
+    "events": [
+      {
+        "launch": 1,
+        "sign": -1,
+        "relay_write": 9,
+        "return_write": 17,
+        "launch_root": "6a3b59e83753f651f52caffd5e18f5d372949ebaf44fc6a24ffa30fdd32728e5",
+        "relay_root": "05a7c75dd2b33173d47fdfcc61cae0867919c86ce255012223dfa3263203d2fb",
+        "return_root": "44b89d8d7b1b0bcec0177c2329fa50df508975c886036bf2fb870479e18be3d6"
+      },
+      {
+        "launch": 3,
+        "sign": -1,
+        "relay_write": 11,
+        "return_write": 19,
+        "launch_root": "bdbb97d558de12bccffe1132d809ee5d18da7b9f748311390d174e0843895f54",
+        "relay_root": "878bc716cf0f84e7e373839e5c4e2acfd598cdf822ec2855b0f2ec0109af2333",
+        "return_root": "b9945705814c100efed4cc7da4f4f7609d0ac3c63a8175b8c67b7a5a4d84c214"
+      },
+      {
+        "launch": 6,
+        "sign": -1,
+        "relay_write": 14,
+        "return_write": 22,
+        "launch_root": "ac3fd99c2768644969d6ce602bb432388496969446bf24891436ca1bae894fbc",
+        "relay_root": "c3da9c436f798b1d399404c36be9f5e04a3b17a5b5d2d1f9ee9d22b65be39e22",
+        "return_root": "ca741984e4000bafa19030dc2387022ef1746ed8afa77d106b16d473c8dde278"
+      },
+      {
+        "launch": 7,
+        "sign": -1,
+        "relay_write": 15,
+        "return_write": 23,
+        "launch_root": "e2effa1058ce8fea28cdefd87e569f8fac9552bce8582763b0d55cdee8f77d6b",
+        "relay_root": "7c86c50be59e44a28261c63d999f38cba5dc549672f3fc8be85dd3aee0cedf80",
+        "return_root": "4160d63cb985a4a3082153ec8fb38e2b25af664ac11844e401e00ed13381d61a"
+      },
+      {
+        "launch": 12,
+        "sign": 1,
+        "relay_write": 20,
+        "return_write": 28,
+        "launch_root": "e7e3182f482c667b6c0f3a71eb595232aa7626efa585b8e914e70b98533a0429",
+        "relay_root": "d84557591ca8465180801d7f038db2880c7d512a497a6b6f97ab49fea538615c",
+        "return_root": "22febb744aeb8ddb6f9666e9f6af781ef62bd08621d3c4b525fb4385bdaa4f2c"
+      },
+      {
+        "launch": 13,
+        "sign": -1,
+        "relay_write": 21,
+        "return_write": 29,
+        "launch_root": "a9336f4df44b1978ef91b9c7b842451586ce8dbfeefb2bf29dbd7df104e0fc20",
+        "relay_root": "6d0c00849e1af88616029b3031662df4cd7a0d339212e88af37bf997d6d44066",
+        "return_root": "b6fe95484ac2af1c356ddfb4d6ee78d6544724cc45bb2d0e7d6522f9e51a71c1"
+      },
+      {
+        "launch": 127,
+        "sign": -1,
+        "relay_write": 135,
+        "return_write": 143,
+        "launch_root": "7d39b69adad97afd6418bd67aa3618a91bbbb7f64e7f86c763801e7fbb996280",
+        "relay_root": "ed2d5f690cbe3e0647cf5a951e0497dca338c466689dd41b4a301f77e82be123",
+        "return_root": "5dbbe4e1e424be9a6c910102a7c89b0a6d9917997e6ae5fdce03cf296d3e180f"
+      }
+    ],
+    "upper_HP": 0.0005101885957731941,
+    "early_max_at_q999": 14.091522270807893,
+    "minimum_extra_periods": 0.9084777291921071
+  },
+  "L2-7093": {
+    "relay": 40,
+    "lag": 16,
+    "gap": 47,
+    "events": [
+      {
+        "launch": 2,
+        "sign": -1,
+        "relay_write": 10,
+        "return_write": 18,
+        "launch_root": "dc824e2e2f2045fb2d627a0092c86f9b33e817be2a15e5979353d9b04873cf7c",
+        "relay_root": "067cb675d7ab480f57b8a0e5de80fb8e75e9648884b06a8f17f3dbcddda7944b",
+        "return_root": "7e9d1781349472562cfec9c402ba9ebcc4c7424d6f1806313d6934c47b5b179f"
+      },
+      {
+        "launch": 4,
+        "sign": -1,
+        "relay_write": 12,
+        "return_write": 20,
+        "launch_root": "fa4e755842d45d1f9faff5803de1d8a46c0fac90a47e5511b2fb88909b0b7c58",
+        "relay_root": "353adad5eb73da7c7a8d2e4aa111a0370dfa0d1e151634443c2b337c6b4090fe",
+        "return_root": "c30eed141bf373d666fc3004b736f2a68bb8517c5f0bd9802bd328acc0fa76a9"
+      },
+      {
+        "launch": 5,
+        "sign": 1,
+        "relay_write": 13,
+        "return_write": 21,
+        "launch_root": "714020f19c97e85a04bd4c61de75c7346c368a996c76a44ed8b2ff20771b7054",
+        "relay_root": "bca03a10a6c345d217c2abea169fb3b3da53d5afd34063c480da57a298a2ecf5",
+        "return_root": "d6ab016365e9bc91b29c590f7baede5dcc522ec2e1a1961c1cfc1634007f088c"
+      },
+      {
+        "launch": 7,
+        "sign": 1,
+        "relay_write": 15,
+        "return_write": 23,
+        "launch_root": "486f4b3e0cb4592d39d02585113091e7cacce20172e9f6e545026f3baf18e398",
+        "relay_root": "45760b7ac40c82546aea240138ed38d6cac64930c60b42a4ba5210c2b7d3fba8",
+        "return_root": "8d28baa3075661937c555e2b903e39223045cecf4ffe833b2f8381a3699c121e"
+      },
+      {
+        "launch": 10,
+        "sign": -1,
+        "relay_write": 18,
+        "return_write": 26,
+        "launch_root": "e2bb9eee3a64c4a5449eeb26e24f2ccdd0107718b105babe3a19865953b3ed2d",
+        "relay_root": "2fa7739fff2d8483d1963f9b3ad02fadf895c453445a106a95cb338ef20efcb0",
+        "return_root": "d98bb0259e0bf7a1f7f16f9d410126c6084c5b163a64a0962730151cd5fa7b99"
+      },
+      {
+        "launch": 11,
+        "sign": -1,
+        "relay_write": 19,
+        "return_write": 27,
+        "launch_root": "afb17969fb4ca84cda9a47e733a3e80f0936ec1c7b17deedc18362a024734967",
+        "relay_root": "ec66b567f081ea47793fc0820c04fd3c10772e8135d6e690f17aa7ce40948c01",
+        "return_root": "cabcc33e1afc9487de9b9c01cfd8a61fc9872342084319b90c4f505c621ae934"
+      },
+      {
+        "launch": 40,
+        "sign": -1,
+        "relay_write": 48,
+        "return_write": 56,
+        "launch_root": "b806f3a6652be2041164c1d9cf49608595a4baa39f07ed7c3bdcf09f76359f97",
+        "relay_root": "a1fb5100a0c681cf380ea754d2ad46c5350dcd8318fbb15f49a6f7424e61f946",
+        "return_root": "e4acbbe84f53c0ed915c8d81c168df00ded00f719f4f52c888e9c55f2071e303"
+      },
+      {
+        "launch": 49,
+        "sign": -1,
+        "relay_write": 57,
+        "return_write": 65,
+        "launch_root": "05b48516abf34d17f5e3941b261995c4fe6c9638499e89e75d642818c0d3cf38",
+        "relay_root": "933d382ae3c4eff5dbc66c64728c947fb46b64e43bb726873766b793c19b1cfc",
+        "return_root": "36837c2b43a82e3e5713e1039f4b05f4315df24b9b0fe34dc142d14d907150ad"
+      }
+    ],
+    "upper_HP": 0.0013587559119532411,
+    "early_max_at_q999": 15.259399696448968,
+    "minimum_extra_periods": 0.0
+  },
+  "L2-8093": {
+    "relay": 85,
+    "lag": 20,
+    "gap": 40,
+    "events": [
+      {
+        "launch": 1,
+        "sign": -1,
+        "relay_write": 11,
+        "return_write": 21,
+        "launch_root": "cadffab0e490ba4f450b46ab6b70e525bba593256a2bb88bfa02f13554997d74",
+        "relay_root": "6bc6cfc54d43631afb27103bfd691eda43eeff6ad4ed2617156c380fd49cb57f",
+        "return_root": "9c6694b284e87b59b348ff56f6797ed9f351fb36664462e194dd734496d5c275"
+      },
+      {
+        "launch": 2,
+        "sign": -1,
+        "relay_write": 12,
+        "return_write": 22,
+        "launch_root": "b8cb2fc6520992d92503ba0b3dc19ea25cb3169eefed49e2415cfc4fefcc6d99",
+        "relay_root": "106c0f073eb0dc06111d649d639bf1c4a2980c4d565f7d26da1a5fbf80577435",
+        "return_root": "583247f397fd10a662bbda6d8da6c3281c4d01c6c3ff238a86248d54abf2ce12"
+      },
+      {
+        "launch": 20,
+        "sign": -1,
+        "relay_write": 30,
+        "return_write": 40,
+        "launch_root": "4c99c56c40e2c45d6f4238450b1f14bdce8648147d064087cf04cd6ff4e3e320",
+        "relay_root": "f19a366c7ed3a69f41e726dd364338344457e3f6e0d26dcffa93be2e9137983e",
+        "return_root": "a29132c9ecc626ad1cacd318d259e866062e4b82e5dcefe27fd88ab9aa14d8e9"
+      },
+      {
+        "launch": 30,
+        "sign": -1,
+        "relay_write": 40,
+        "return_write": 50,
+        "launch_root": "76b0346e7946d48da0b538bc1f0423bd7fb7e6fa8d22e056eef219fae4dbc822",
+        "relay_root": "bbe0936f67e1d6aa4a77c2bb358092d709d35453ae6bcd8ca534bcfd61010c78",
+        "return_root": "db3b389e4383c81519bdfb56455f7fef0d88660faa07499e51283c2629a351e7"
+      },
+      {
+        "launch": 39,
+        "sign": 1,
+        "relay_write": 49,
+        "return_write": 59,
+        "launch_root": "7e6f1ba3e623d6b6b4056de5fe1b73de140b29db3d204a1bbcdcac64e5c23ed6",
+        "relay_root": "10df2afcae2cb022c2c07a7d38fd7850c6622bd0556e77c56c75362e8635f389",
+        "return_root": "cb0a5d2fd30c78a89d0ba1c48b2770f70f5317718e16e05fbb9e37cc02d5d9a5"
+      },
+      {
+        "launch": 40,
+        "sign": -1,
+        "relay_write": 50,
+        "return_write": 60,
+        "launch_root": "a29132c9ecc626ad1cacd318d259e866062e4b82e5dcefe27fd88ab9aa14d8e9",
+        "relay_root": "b41b32dbb69283e67c12cf43dbcd270a6289ab3cc9ad2533ca0cd673e7048bfa",
+        "return_root": "9ffc0e04006b28745563fb6040c7385404f7906bfd0b9b6ada5a5f0d75adefea"
+      },
+      {
+        "launch": 41,
+        "sign": -1,
+        "relay_write": 51,
+        "return_write": 61,
+        "launch_root": "4ffb1975220be62845f0b58081d71e30ddb3f2d8db6ce21412fea5cb3f4332bd",
+        "relay_root": "5f16ebb0993fae22e7966221df9205cadc906b79fe048f811cb90f87247a1a1f",
+        "return_root": "10da768c9b9146a3828f3b6dfd70088434029dad40d1985dd9f0e074a28340af"
+      }
+    ],
+    "upper_HP": 0.001266565460904698,
+    "early_max_at_q999": 19.20781572746122,
+    "minimum_extra_periods": 0.0
+  },
+  "L2-9093": {
+    "relay": 40,
+    "lag": 16,
+    "gap": 9,
+    "events": [
+      {
+        "launch": 1,
+        "sign": -1,
+        "relay_write": 9,
+        "return_write": 17,
+        "launch_root": "0e7e071212c3132027f388939920b662b00abf90fa7639b7e031738df682f9d5",
+        "relay_root": "92b37c9a3c676b7cedcf4562835b51d26f04c7c596d6aed2d6a83c20f868fb5e",
+        "return_root": "e82fbb9d141a209e029bd2084c78b942b6f9e82c9823d26cc748fea1cd6861ce"
+      },
+      {
+        "launch": 2,
+        "sign": -1,
+        "relay_write": 10,
+        "return_write": 18,
+        "launch_root": "3e0fe39c43a961a2be0a81569f1c5994747dd104b7fbf1dc34c80d5656dda044",
+        "relay_root": "bf625d6d036cc00471c6adb44d8e4037c725dfdfe24f289ac8a6f8cc1e05959e",
+        "return_root": "7a5ee42b4cb3a04e9e6219da94f041660dc159ae68c29b2d633d9a503fc6322e"
+      },
+      {
+        "launch": 9,
+        "sign": 1,
+        "relay_write": 17,
+        "return_write": 25,
+        "launch_root": "da53d606ffcaec3641738aa0ab4aa46912440bbf380290bb7b7db78f10a8df50",
+        "relay_root": "262039c2805c05c340faf67f143e0a9b84d6d61b8acb24087822a8cbe97ca8b4",
+        "return_root": "83d4dbb20811693c81eaa470be6a14d532f5ff084ba27891cc370f345c22b4fd"
+      },
+      {
+        "launch": 10,
+        "sign": -1,
+        "relay_write": 18,
+        "return_write": 26,
+        "launch_root": "5a226469e22160a1929d5138b9add11d5eb44ec9bd139b1a12bd3b718d9cf7a1",
+        "relay_root": "0b73f5b8fbc6ed2a5fc98786ab82b40818865cab081407cfaaa1d012268aee24",
+        "return_root": "b33529d9c04f2469013b0e4967957986eff852a19c4953af025079e46daf0b89"
+      }
+    ],
+    "upper_HP": 0.006799814049667665,
+    "early_max_at_q999": 15.855430986826665,
+    "minimum_extra_periods": 0.0
+  }
+}
