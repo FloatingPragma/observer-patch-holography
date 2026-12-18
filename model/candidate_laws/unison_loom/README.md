@@ -26,6 +26,15 @@ clock. The electric and loop instruments agree within the measured
 errors on both a flat and an expanding de Sitter chart. The data
 distinguish the loop force. They leave the geometry open.
 
+The [Maxwell comparison](MAXWELL.md) goes directly from angular
+measurements to a conditional 3+1D field. Under that reading, all
+four 320-home histories require variation along three spatial
+directions, even allowing a change of inertial frame. A
+[quantum model](MAXWELL_WINDOWS.md) predicts 4,896 withheld
+electric readings from the calibrated Loom drive. Classical noise
+fits as well. The two charts are nearly indistinguishable on this
+menu. [Replay the ball about the observer](MAXWELL.md#replay-a-history).
+
 [Step through the journals](SKY.md#step-through-an-observers-history)
 · [Viewer preview](loom_reader.png)
 · [Modular hand clock](MODULAR_CLOCK.md)
