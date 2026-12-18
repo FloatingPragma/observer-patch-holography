@@ -40,12 +40,12 @@
     },
     "cooling_seam_gate": {
       "value": {
-        "gamma": 0.25,
-        "eta": 0.5,
-        "exact_eta": "1/2"
+        "gamma": "1/3",
+        "eta": "1/2",
+        "derived_kappa": "1/6"
       },
       "provenance": "designed",
-      "quantity": "1-qubit sharp projective cooling seam gate keeping unconditional energy bounded forever while conditioning purifies to 2+1D vacuum"
+      "quantity": "unified 1-qubit sharp projective cooling seam gate (kappa = gamma^2 / (2 h)) keeping unconditional energy bounded forever while conditioning purifies to 2+1D vacuum across all levels L0-L3"
     },
     "initial_corner_state": {
       "value": "uncorrelated local thermal MaxEnt product state (n_bar = 1, zero initial spatial correlations)",
@@ -160,7 +160,7 @@
           "why": "The fields of physics are how observers read their histories.",
           "requires": "On finer screens the readings of a patch converge to a quantum field in two space dimensions and one time.",
           "status": "partial",
-          "note": "Blindly decoded across an air gap with zero hand-injected vacuum: Move 1 settling radiation rings at the 2+1D icosahedral drum modes (l=1..3 within 0.13%-0.53% on L2 vs 0.0 for frozen h=0 control); starting from an uncorrelated local thermal product state (n_bar = 1) on settled L2, held-out conditioning on recorded seam clicks yields low-l mode slope -0.998 (vacuum -1.0), Vq/Vq_vac = 0.994, Vp/Vp_vac = 1.055, Heisenberg sqrt(Vq*Vp) = 0.511, 2+1D 1/chord r = 0.99963, and two-time ordered Re/Im correlator matching the causal response; full 12-corner Level 0 finite-Hilbert-space spheres resolve signed kicks at d=2 (4,096 dim) and d=3 (531,441 dim) with zero overflow flags. Missing comparison: full-sphere interacting non-Abelian continuum limit.",
+          "note": "Blindly decoded across an air gap with zero hand-injected vacuum on one unified law (h=1/3, gamma=1/3, eta=1/2, kappa=1/6): Move 1 settling radiation rings at 2+1D icosahedral drum modes (l=1..3 within 0.13%-0.53% on L2 vs 0.0 for frozen h=0 control); on an interleaved Move 1 + Move 2 L2 trajectory from an uncorrelated thermal start (n_bar = 1), independent 480-seam 4-bit clicks show 7.6x active-settling shift (0.8212 vs 0.1087 drift) and held-out conditioning yields low-l slope -0.980, Vq/Vq_vac = 0.9756, Vp/Vp_vac = 1.0601, Heisenberg 0.5088, 2+1D 1/chord r = 0.99966, and causal two-time C = 1.0011 - 0.3273i; literal 1-bit binary 480-seam clicks replayed from disk independently yield slope -1.116 and 1/chord r = 0.99973; full 12-corner Level 0 finite-Hilbert-space spheres resolve signed kicks at d=2 (4,096 dim) and d=3 (531,441 dim) with zero overflow flags and a certified 5-6 qubit/corner transfer bound on L2. Missing comparison: full-sphere interacting non-Abelian continuum limit.",
           "evidence": [
             "model/candidate_laws/cadence/receipt.json",
             "model/candidate_laws/cadence/SPEC.md#confluent-journals-and-blind-air-gap-decoding"
@@ -191,7 +191,7 @@
           "why": "Observers see three dimensions of space while their records lie on a two-dimensional sphere.",
           "requires": "Surface channels generate the 3+1D field inside the observer's causal diamond.",
           "status": "partial",
-          "note": "Strictly from 8,000 unseen held-out conditional residuals of settled L2 click journals (uncorrelated thermal start, zero hand-injected vacuum), the blind decoder forms alpha = sqrt(2) :r^2: and beta = (4pi/sqrt(3)) :r^4:, recovering 3+1D 1/chord^2 (r = 0.9281), 1/chord^4 (r = 0.98132), Lemma ratio <bb>/(8pi^2<aa>^2) = 1.0449 (target 1.0), and orthogonality 0.0273. Missing comparison: interacting massive composite bulk channels on a full sphere.",
+          "note": "Strictly from 8,000 unseen held-out residuals of 480-seam click journals on settled L2 (uncorrelated thermal start, zero hand-injected vacuum), the blind decoder forms alpha = sqrt(2) :r^2: and beta = (4pi/sqrt(3)) :r^4:, recovering equal-time 3+1D 1/chord^2 (r = 0.92537), 1/chord^4 (r = 0.97411), Lemma ratio 0.9655 (target 1.0), and orthogonality 0.0403, plus unequal-time ordered <aa> = [3.779, -2.621] +/- 0.258 vs 4 C^2 = [3.580, -2.621] and <bb>, <ab> consistent with 128 pi^2 C^4 and 0 within 0.7 sigma; literal 1-bit binary 480-seam clicks replayed from disk independently yield alpha 0.93534 and beta 0.99316. Missing comparison: interacting massive composite bulk channels on a full sphere.",
           "evidence": [
             "model/candidate_laws/cadence/receipt.json",
             "model/candidate_laws/cadence/SPEC.md#confluent-journals-and-blind-air-gap-decoding"
@@ -203,7 +203,7 @@
           "why": "Observers agree on which event came before which.",
           "requires": "The reads between journal versions form one partial order shared by every observer.",
           "status": "demonstrated",
-          "note": "Proved in Lean for repair-event journals and source-net layered orders, and verified with exact asynchronous schedule confluence, 0 overlap disagreements, exact 4,096-dim Level 0 quantum DAG confluence (6.1e-12), and 100% discrete journal-ball dS_3 causal order match at Level 3.",
+          "note": "Proved in Lean for repair-event journals and source-net layered orders, and verified with exact asynchronous schedule confluence, 0 overlap disagreements, exact 4,096-dim Level 0 quantum DAG confluence (4.96e-12), and 100% discrete journal-ball dS_3 causal order match at Level 3.",
           "evidence": [
             "Lean/Geometry/RepairEventJournal.lean",
             "model/candidate_laws/cadence/receipt.json"
@@ -215,7 +215,7 @@
           "why": "Einstein's equation compares regions of one shared geometry.",
           "requires": "Observers place their records in one geometry with calibrated distances and clocks and relate their frames.",
           "status": "partial",
-          "note": "Blindly decoded on settled L3 noisy 4-copy triggered relays (64/64 triggers, 0/128 passive false alarms): return tail scales as m^(-0.978) and the operational return-strength clock measures ratio 0.5932 +/- 0.0031 against de Sitter log prediction 0.5757 (3.03% err) at launches (6, 14), rejecting the flat constant-rate count clock (1.0), with raw empirical L2 hemisphere lapse corr 0.769 (RMS 0.271). Missing comparison: independent physical clock at nonzero bulk depth z > 0 and relativistic frame shifts across moving observers.",
+          "note": "Blindly decoded on cooled settled L3 (<n> = 0.0534, ||E_mat|| = 15.10) noisy 4-copy triggered relays across baselines d = 2, 3, 4 (64/64 triggers, 0/128 passive false alarms each, archived and replayed from disk): return tail scales as m^(-0.976) and the operational return-strength clock matches de Sitter log ratios within 0.93%-8.05% (d=4: 0.5811 +/- 0.0038 vs 0.5866; d=3: 0.5967 +/- 0.0038 vs 0.5757), rejecting the flat constant-rate count clock (1.0) at >90 sigma, with 12-hemisphere empirical L2 lapse median r = 0.8382 (RMS 0.2638). Missing comparison: independent physical clock at nonzero bulk depth z > 0 and relativistic frame shifts across moving observers.",
           "evidence": [
             "model/candidate_laws/cadence/receipt.json",
             "model/candidate_laws/cadence/SPEC.md#open-links-and-scope-boundaries"
@@ -227,7 +227,7 @@
           "why": "Gravity follows from entropy when entropy measures matter.",
           "requires": "The entropy change of a ball is the flux of the stress of the matter that moves through it.",
           "status": "partial",
-          "note": "Raw empirical held-out residual covariances on settled L2 show positive hemisphere modular lapse correlation (r = 0.769, abs RMS = 0.271) without hand-injecting a vacuum or substituting analytic mode variances. Missing comparison: independent regional stress-flux calibration on interacting states.",
+          "note": "Raw empirical held-out residual covariances on settled L2 show positive hemisphere modular lapse correlation across all 12 symmetric pentagon hemispheres (median r = 0.8382, range [0.612, 0.963], zero-fit abs RMS = 0.2638) without hand-injecting a vacuum or substituting analytic mode variances. Missing comparison: independent regional stress-flux calibration on interacting states.",
           "evidence": [
             "model/candidate_laws/cadence/receipt.json",
             "model/candidate_laws/cadence/SPEC.md#open-links-and-scope-boundaries"
@@ -291,7 +291,7 @@
           "why": "Every settled record and coherent tie comes from this single local rule.",
           "requires": "Locality, conservation, fairness and recording define one complete quantum seam operation.",
           "status": "demonstrated",
-          "note": "Exact CPTP completeness holds on 1,024 exterior pairs (2.22e-16), 49-dim H_7 (2.22e-16), minimal 3-Kraus H_7 (2.22e-16), and the 1-qubit cooling seam gate across d=2..16 (3.33e-16 to 1.55e-15) with exact 50/50 cyclic fair tie; complete settling leaves 0 strict pairs on Levels 0-3, and eta = 1/2 cools unconditional L2 occupation from 1.0 to 0.0373 forever (vs 14.35 heating runaway at eta = 0).",
+          "note": "Exact CPTP completeness holds on 1,024 exterior pairs (2.22e-16), 49-dim H_7 (2.22e-16), minimal 3-Kraus H_7 (2.22e-16), and the unified 1-qubit cooling seam gate (gamma=1/3, eta=1/2) across d=2..16 (2.22e-16 to 2.66e-15) with exact 50/50 cyclic fair tie; complete settling leaves 0 strict pairs on Levels 0-3, and eta = 1/2 cools unconditional L2 occupation from 1.0 to 0.0364 forever (vs 28.11 heating runaway at eta = 0).",
           "evidence": [
             "model/candidate_laws/cadence/receipt.json",
             "model/candidate_laws/cadence/law.py"
@@ -303,7 +303,7 @@
           "why": "Shared facts cannot depend on who repairs first.",
           "requires": "Compatible schedules leave identical observer record distributions.",
           "status": "demonstrated",
-          "note": "Proved in Lean for multi-round DAG settling and asynchronous repair-event journals; verified with 0 mismatches across 6 topological settling schedules on Levels 0-2, exact 4,096-dim Level 0 quantum DAG confluence (6.1e-12), and exact asynchronous journal SHA-256 confluence on Levels 1-2.",
+          "note": "Proved in Lean for multi-round DAG settling and asynchronous repair-event journals; verified with 0 mismatches across 6 topological settling schedules on Levels 0-2, exact 4,096-dim Level 0 quantum DAG confluence (4.96e-12), and exact asynchronous journal SHA-256 confluence on Levels 1-2.",
           "evidence": [
             "Lean/Geometry/RepairEventJournal.lean",
             "model/candidate_laws/cadence/receipt.json"
@@ -327,7 +327,7 @@
           "why": "Measured frequencies follow the Born rule.",
           "requires": "Outcome weights follow traces against one state with Lueders update and Tsirelson bound.",
           "status": "demonstrated",
-          "note": "Proved in Lean for every finite quantum system; directly verified on Cadence sharp projective Lueders readouts (repeatability 3.93e-17 on cells and 4.92e-16 on the 1-qubit seam flag), non-commuting finite corner [X_8, P_8] (norm 7.48), exact Tsirelson CHSH = 2.828427 (40,000 shots: 2.8284) on a strict-settled singlet vs 1.4136 classical control, and unique A3 MaxEnt local thermal minimizer at d=16.",
+          "note": "Proved in Lean for every finite quantum system; directly verified on Cadence sharp projective Lueders readouts (repeatability 3.93e-17 on cells and 5.05e-16 on the 1-qubit seam flag), non-commuting finite corner [X_8, P_8] (norm 7.48), exact Tsirelson CHSH = 2.828427 (40,000 shots: 2.8284) on a strict-settled singlet vs 1.4136 classical control, and unique A3 MaxEnt local thermal minimizer at d=16.",
           "evidence": [
             "Lean/EventAlgebra/FiniteBuschGleason.lean",
             "model/candidate_laws/cadence/receipt.json"
@@ -861,13 +861,13 @@
             "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L124"
           ],
           "status": "partial",
-          "note": "Move 1 strict settling obeys exact cell Gauss balance (1e-10) across all rounds in J_0, and held-out click conditioning recovers 2+1D 1/chord (0.99963) and 3+1D composite channels (alpha 1/r^2, beta 1/r^4). Measure static work between separated charges with unfitted alpha.",
+          "note": "Move 1 strict settling obeys exact cell Gauss balance (1e-10) across all rounds in J_0, and held-out 480-seam click conditioning recovers 2+1D 1/chord (0.99966 4-bit, 0.99973 literal 1-bit) and equal-time plus unequal-time 3+1D composite channels (alpha 1/r^2, beta 1/r^4). Measure static work between separated charges with unfitted alpha.",
           "evidence": [
             "model/candidate_laws/cadence/OPENWAVE.md#ow-20-electric-force",
             "model/candidate_laws/cadence/receipt.json"
           ],
           "row_review": {
-            "reading": "Exact Gauss balance (1e-10) in J_0 and dynamically conditioned 1/chord (0.99963) plus 3+1D (alpha, beta) channels.",
+            "reading": "Exact Gauss balance (1e-10) in J_0 and dynamically conditioned 1/chord (0.99966 4-bit, 0.99973 1-bit) plus 3+1D (alpha, beta) channels.",
             "limit": "Measure static work between separated charges with unfitted alpha.",
             "source": "model/candidate_laws/cadence/OPENWAVE.md#ow-20-electric-force",
             "expected_mark": "\ud83d\udea7"
@@ -995,13 +995,13 @@
             "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L130"
           ],
           "status": "partial",
-          "note": "Raw empirical held-out residual covariances on settled L2 show positive hemisphere modular lapse correlation (r = 0.769, RMS = 0.271) without hand-injecting a vacuum. Establish dynamical area contraction, ten-frame Einstein recovery, probe attraction and unfitted G_N.",
+          "note": "Raw empirical held-out residual covariances on settled L2 show positive hemisphere modular lapse correlation across all 12 symmetric pentagon hemispheres (median r = 0.8382, RMS = 0.2638) without hand-injecting a vacuum. Establish dynamical area contraction, ten-frame Einstein recovery, probe attraction and unfitted G_N.",
           "evidence": [
             "model/candidate_laws/cadence/OPENWAVE.md#ow-26-gravity-newton-limit",
             "model/candidate_laws/cadence/receipt.json"
           ],
           "row_review": {
-            "reading": "Raw empirical held-out residual covariances on settled L2 correlate with hemisphere modular lapse (r = 0.769).",
+            "reading": "Raw empirical held-out residual covariances on settled L2 correlate with hemisphere modular lapse across all 12 pentagon hemispheres (median r = 0.8382).",
             "limit": "Establish dynamical area contraction, ten-frame Einstein recovery, probe attraction and unfitted G_N.",
             "source": "model/candidate_laws/cadence/OPENWAVE.md#ow-26-gravity-newton-limit",
             "expected_mark": "\ud83d\udea7"
@@ -1018,13 +1018,13 @@
             "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L131"
           ],
           "status": "partial",
-          "note": "Noisy 4-copy triggered round-trip relays on settled L3 (64/64 hits, 0/128 false alarms) measure operational clock ratio 0.5932 +/- 0.0031 vs de Sitter log 0.5757 (flat 1.0). Measure optical light bending and clock delay around a localized mass, plus an independent clock at z > 0.",
+          "note": "Noisy 4-copy triggered round-trip relays on cooled settled L3 (<n> = 0.0534, 64/64 hits and 0/128 false alarms across d=2,3,4) match de Sitter log ratios within 0.93%-8.05% (d=4: 0.5811 +/- 0.0038 vs 0.5866; flat 1.0). Measure optical light bending and clock delay around a localized mass, plus an independent clock at z > 0.",
           "evidence": [
             "model/candidate_laws/cadence/OPENWAVE.md#ow-27-gravity-local-metric-phenomena",
             "model/candidate_laws/cadence/receipt.json"
           ],
           "row_review": {
-            "reading": "Noisy L3 triggered relays (0/128 false alarms) give operational clock ratio 0.5932 +/- 0.0031 vs de Sitter log 0.5757.",
+            "reading": "Cooled settled L3 triggered relays across d=2,3,4 (0/128 false alarms) match de Sitter log ratios within 0.93%-8.05%.",
             "limit": "Measure optical light bending and clock delay around a localized mass, plus an independent clock at z > 0.",
             "source": "model/candidate_laws/cadence/OPENWAVE.md#ow-27-gravity-local-metric-phenomena",
             "expected_mark": "\ud83d\udea7"
@@ -1087,13 +1087,13 @@
             "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L136"
           ],
           "status": "partial",
-          "note": "Held-out conditional residuals from an uncorrelated thermal start on settled L2 recover 2+1D massless scalar scaling (slope -0.998, Vq/Vq_vac = 0.994, Heisenberg 0.511) and two-time causal Re/Im response. Measure massive Klein-Gordon dispersion on interacting composite wavepackets.",
+          "note": "Held-out conditional residuals from an uncorrelated thermal start on settled L2 recover 2+1D massless scalar scaling (slope -0.980 4-bit and -1.116 literal 1-bit, Vq/Vq_vac = 0.9756, Heisenberg 0.5088) and two-time causal Re/Im response. Measure massive Klein-Gordon dispersion on interacting composite wavepackets.",
           "evidence": [
             "model/candidate_laws/cadence/OPENWAVE.md#ow-30-quantum-wave-equation",
             "model/candidate_laws/cadence/receipt.json"
           ],
           "row_review": {
-            "reading": "Held-out conditional residuals on settled L2 recover 2+1D massless scalar scaling (slope -0.998, Heisenberg 0.511) and two-time causal response.",
+            "reading": "Held-out conditional residuals on settled L2 recover 2+1D massless scalar scaling (slope -0.980, Heisenberg 0.5088) and two-time causal response.",
             "limit": "Measure massive Klein-Gordon dispersion on interacting composite wavepackets.",
             "source": "model/candidate_laws/cadence/OPENWAVE.md#ow-30-quantum-wave-equation",
             "expected_mark": "\ud83d\udea7"

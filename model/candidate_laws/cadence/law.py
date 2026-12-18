@@ -45,8 +45,8 @@ TIE_HALF_ANGLE = math.pi / 8.0         # symmetric half-layer angle
 SEAM_ELECTRIC_DIVISOR = 108.0          # local seam electric phase E_s^2 / 108 (in charge thirds)
 CORNER_STEP_H = 1.0 / 3.0              # reversible dual-corner beat step (0 < h < 2/3)
 COOLING_RATIO_ETA = 0.5                # cooling-to-monitoring ratio eta = 1/2
-SEAM_FLAG_GAMMA = 0.25                 # 1-qubit seam flag coupling gamma = 1/4
-SEAM_MONITOR_KAPPA = 0.12              # continuous-beat homodyne monitoring rate kappa
+SEAM_FLAG_GAMMA = 1.0 / 3.0            # unified 1-qubit seam flag coupling gamma = 1/3 across all levels
+SEAM_MONITOR_KAPPA = (SEAM_FLAG_GAMMA ** 2) / (2.0 * CORNER_STEP_H)  # derived: kappa = gamma^2 / (2 h) = 1/6
 
 # Five-mode exterior CAR register Lambda*(C^3 (+) C^2), dim = 32
 CHARGE_THIRDS_BITS = (1, 1, 1, 0, -3)
@@ -361,6 +361,56 @@ def local_fock_ops(d: int, omega_loc: float) -> tuple[np.ndarray, np.ndarray, np
     P2_x = Ux.conj().T @ P2_d @ Ux
     H_loc = 0.5 * (omega_loc * omega_loc * np.diag(x_vals ** 2) + P2_x)
     return x_vals, P_x, P2_x, H_loc
+
+
+def cooled_mode_covariances(
+    w: np.ndarray,
+    n_beats: int,
+    h: float = CORNER_STEP_H,
+    kappa: float = SEAM_MONITOR_KAPPA,
+    eta: float = COOLING_RATIO_ETA,
+    init_var: float = 1.5,
+    n_sub: int = 12,
+) -> dict:
+    """Exact unconditional and homodyne-conditional mode covariances after `n_beats` of the unified
+    Cadence cooling seam gate (h = 1/3, gamma = 1/3, eta = 1/2 -> kappa = 1/6) starting from an
+    uncorrelated local thermal product state (init_var = n_bar + 1/2 = 3/2).
+    """
+    F_nz = len(w)
+    vq_u = np.full(F_nz, init_var, dtype=float)
+    vp_u = np.full(F_nz, init_var, dtype=float)
+    cq_u = np.zeros(F_nz, dtype=float)
+    vq_c = np.full(F_nz, init_var, dtype=float)
+    vp_c = np.full(F_nz, init_var, dtype=float)
+    cq_c = np.zeros(F_nz, dtype=float)
+    cq_v = np.sqrt(2.0 * kappa * w)
+    cp_v = eta * cq_v
+    gd = cq_v * cp_v
+    ds = h / n_sub
+    for _ in range(n_beats * n_sub):
+        dvq_u = 2.0 * cq_u - 2.0 * gd * vq_u + cp_v ** 2
+        dvp_u = -2.0 * w * cq_u - 2.0 * gd * vp_u + cq_v ** 2
+        dcq_u = vp_u - w * vq_u - 2.0 * gd * cq_u
+        vq_u += ds * dvq_u
+        vp_u += ds * dvp_u
+        cq_u += ds * dcq_u
+
+        kq = 2.0 * cq_v * vq_c - cp_v
+        kp = 2.0 * cq_v * cq_c
+        dvq_c = 2.0 * cq_c - 2.0 * gd * vq_c + cp_v ** 2 - kq ** 2
+        dvp_c = -2.0 * w * cq_c - 2.0 * gd * vp_c + cq_v ** 2 - kp ** 2
+        dcq_c = vp_c - w * vq_c - 2.0 * gd * cq_c - kq * kp
+        vq_c += ds * dvq_c
+        vp_c += ds * dvp_c
+        cq_c += ds * dcq_c
+    return {
+        "vq_uncond": vq_u,
+        "vp_uncond": vp_u,
+        "cqp_uncond": cq_u,
+        "vq_cond": vq_c,
+        "vp_cond": vp_c,
+        "cqp_cond": cq_c,
+    }
 
 
 def cooling_seam_kraus_pair(

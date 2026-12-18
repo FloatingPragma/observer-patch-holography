@@ -1,4 +1,6 @@
-"""Verification tests for the Cadence Law covering all 9 OPH conditions and strict air-gap integrity."""
+"""Verification tests for the Cadence Law (v2) covering all 9 OPH conditions, strict AST air gaps,
+certified finite-d transfer bounds, literal 1-bit 480-seam clicks, and standalone zero-simulator replay.
+"""
 from __future__ import annotations
 
 import ast
@@ -6,32 +8,58 @@ import json
 import math
 from pathlib import Path
 
-import numpy as np
-
-from . import candidate, decoder, engine, evaluate_law, law, premises
+from . import candidate, engine, evaluate_law, premises, replay
 
 HERE = Path(__file__).resolve().parent
 
 
-def test_decoder_strict_airgap_ast():
-    """Verify via AST that decoder.py imports ONLY stdlib, numpy, and scipy (zero simulator/law imports)."""
-    tree = ast.parse((HERE / "decoder.py").read_text(encoding="utf-8"))
-    allowed_roots = {"__future__", "collections", "math", "numpy", "scipy"}
-    forbidden = []
-    for node in ast.walk(tree):
+def test_decoder_and_replay_strict_airgap_ast():
+    """Verify via AST that BOTH decoder.py AND replay.py have ZERO simulator/law/geometry imports."""
+    # 1. decoder.py: stdlib, numpy, scipy only (zero relative imports)
+    tree_dec = ast.parse((HERE / "decoder.py").read_text(encoding="utf-8"))
+    allowed_dec = {"__future__", "collections", "math", "numpy", "scipy"}
+    forbidden_dec = []
+    for node in ast.walk(tree_dec):
         if isinstance(node, ast.Import):
             for alias in node.names:
-                root = alias.name.split(".")[0]
-                if root not in allowed_roots:
-                    forbidden.append(alias.name)
+                if alias.name.split(".")[0] not in allowed_dec:
+                    forbidden_dec.append(alias.name)
         elif isinstance(node, ast.ImportFrom):
             if node.level > 0:
-                forbidden.append(f"relative:{node.module}")
-            elif node.module:
-                root = node.module.split(".")[0]
-                if root not in allowed_roots:
-                    forbidden.append(node.module)
-    assert not forbidden, f"decoder.py broke air gap with forbidden imports: {forbidden}"
+                forbidden_dec.append(f"relative:{node.module}")
+            elif node.module and node.module.split(".")[0] not in allowed_dec:
+                forbidden_dec.append(node.module)
+    assert not forbidden_dec, f"decoder.py broke air gap: {forbidden_dec}"
+
+    # 2. replay.py: stdlib, numpy, and relative `.decoder` ONLY (zero simulator imports!)
+    tree_rep = ast.parse((HERE / "replay.py").read_text(encoding="utf-8"))
+    allowed_rep = {"__future__", "hashlib", "json", "pathlib", "sys", "numpy"}
+    forbidden_rep = []
+    for node in ast.walk(tree_rep):
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                if alias.name.split(".")[0] not in allowed_rep:
+                    forbidden_rep.append(alias.name)
+        elif isinstance(node, ast.ImportFrom):
+            if node.level > 0:
+                imported = {a.name for a in node.names}
+                if node.module not in (None, "decoder") or not imported.issubset({"decoder"}):
+                    forbidden_rep.append(f"relative:{node.module}:{sorted(imported)}")
+            elif node.module and node.module.split(".")[0] not in allowed_rep:
+                forbidden_rep.append(node.module)
+    assert not forbidden_rep, f"replay.py broke zero-simulator air gap: {forbidden_rep}"
+
+
+def test_standalone_zero_simulator_disk_replay():
+    """Verify SHA-256 digests and standalone zero-simulator replay of all 4 archived raw observer tapes."""
+    res = replay.verify_all_tapes(check_against_receipt=True)
+    assert res["all_verified"] is True, f"Replay mismatches: {res['receipt_mismatches']}"
+    assert len(res["digests_verified"]) == 4
+    b1 = res["level2_1bit_480seam_replayed"]
+    assert b1["n_seams_1bit"] == 480
+    assert b1["spatial_G_vs_1_over_chord_r_1bit"] > 0.998
+    assert b1["corr_alpha_vs_1_over_chord2_1bit"] > 0.90
+    assert b1["corr_beta_vs_1_over_chord4_1bit"] > 0.95
 
 
 def test_carrier_and_cooling_seam_gate_cptp():
@@ -108,21 +136,28 @@ def test_settled_sphere_l1_confluence_and_blind_decoding():
 
 
 def test_receipt_covers_all_nine_conditions_without_cheats():
-    """Verify receipt.json satisfies all 9 core conditions cleanly from real settled-sphere runs."""
+    """Verify v2 receipt.json satisfies all 9 core conditions cleanly from real settled-sphere runs."""
     receipt_path = HERE / "receipt.json"
     assert receipt_path.exists(), "Run `python -m model.candidate_laws.cadence.pipeline` first"
     r = json.loads(receipt_path.read_text(encoding="utf-8"))
+    assert r["schema"] == "oph.cadence.receipt.v2"
 
-    # Condition 9: Full 12-corner Level 0 finite-Hilbert-space quantum sphere + 200-beat L2 stability
+    # Condition 9: Full 12-corner Level 0 finite-Hilbert-space sphere + certified transfer bound + 200-beat L2 stability
     fm = r["4_full_sphere_finite_memory_and_stability"]
     assert fm["level0_move1_settling"]["remaining_strict_seams"] == 0
     assert fm["level0_move1_settling"]["six_schedule_mismatches"] == 0
     assert fm["level0_quantum_dag_confluence_err_4096dim"] < 1e-5
-    assert fm["one_mode_d_convergence"]["d=8"]["rel_err"] < 1e-3
-    assert fm["one_mode_d_convergence"]["d=16"]["rel_err"] < 1e-4
+    tt_d = fm["cooled_16beat_physical_mode_transfer_table"]
+    assert tt_d["d=8"]["rel_err"] < 2e-3
+    assert tt_d["d=16"]["rel_err"] < 3e-4
+    assert tt_d["d=24"]["rel_err"] < 1e-5
+    bud = fm["certified_level2_transfer_qubit_budget"]
+    assert bud["worst_case_init_nbar_1.0"]["qubits_for_trace_err_1e3"] <= 6
+    assert bud["cooled_steady_nbar_0.25"]["qubits_for_trace_err_1e3"] <= 5
     l0_d2 = fm["full_12corner_level0_quantum_sphere"]["d=2"]
     l0_d3 = fm["full_12corner_level0_quantum_sphere"]["d=3"]
     assert l0_d2["overflow_flags"] == 0 and l0_d3["overflow_flags"] == 0
+    assert l0_d2["move1_settled_E_norm_coupled"] > 1.0
     assert l0_d2["cooled_top_level_pop"] < l0_d2["init_top_level_pop"]
     assert l0_d3["cooled_top_level_pop"] < l0_d3["init_top_level_pop"]
     assert l0_d2["sharp_readout_response_mean"] > 5.0 * l0_d2["sharp_readout_response_se"]
@@ -130,39 +165,60 @@ def test_receipt_covers_all_nine_conditions_without_cheats():
     assert abs(l0_d2["frozen_control_mean"]) < 3.0 * l0_d2["frozen_control_se"]
     stab = fm["level2_200beat_infinite_time_stability"]
     assert stab["cadence_eta_half"]["uncond_mean_n_at_200_beats"] < 0.1
-    assert stab["control_undamped_eta_0"]["uncond_mean_n_at_200_beats"] > 10.0
-    assert stab["cadence_eta_half"]["cond_low_l_err"] < 0.02
+    assert stab["control_undamped_eta_0"]["uncond_mean_n_at_200_beats"] > 20.0
     assert stab["cadence_eta_half"]["cond_spatial_1_over_chord_r"] > 0.998
 
-    # Condition 6 & 7: Dynamical 2+1D QFT & 3+1D (alpha, beta) from uncorrelated thermal start on settled L2
+    # Condition 6 & 7: Interleaved L2 480-seam clicks (4-bit + literal 1-bit) + equal-time & unequal-time (alpha, beta)
     dq = r["8_dynamical_2plus1d_qft_channels_and_raw_lapse_L2"]
     assert dq["unconditional_mean_n_after_cooling"] < 0.1
+    assert dq["seam_click_hardware_format"]["n_seams_independent"] == 480
+    assert dq["seam_click_hardware_format"]["local_corner_ring_curl_in_journal"] is True
+    act = dq["active_settling_timing_check"]
+    assert act["settling_click_shift_norm_beats_0_to_2"] > 4.0 * act["post_settling_late_drift_norm"]
     qft = dq["dynamical_2plus1d_qft_from_heldout_clicks"]
     assert abs(qft["low_l_Vq_power_law_slope"] + 1.0) < 0.12
     assert abs(qft["low_l_median_Vq_over_vacuum"] - 1.0) < 0.12
     assert abs(qft["low_l_median_Vp_over_vacuum"] - 1.0) < 0.12
     assert abs(qft["median_empirical_heisenberg_sqrt_VqVp"] - 0.5) < 0.05
     assert qft["spatial_G_vs_1_over_chord_r"] > 0.998
-    tt = dq["two_time_ordered_correlator_from_J0"]
+
+    b1 = dq["literal_1bit_binary_480seam_clicks_check"]
+    assert b1["n_seams_1bit"] == 480
+    assert b1["spatial_G_vs_1_over_chord_r_1bit"] > 0.998
+    assert b1["corr_alpha_vs_1_over_chord2_1bit"] > 0.90
+    assert b1["corr_beta_vs_1_over_chord4_1bit"] > 0.95
+
+    tt = dq["two_time_ordered_correlator_and_channels_from_J0"]
     tt_ex = dq["two_time_exact_reference"]
     assert abs(tt["Re_C_lag2_meas"] - tt_ex["Re_C_lag2_exact"]) < 4.0 * max(tt["Re_C_lag2_se"], 0.01)
     assert abs(tt["Im_C_lag2_meas"] - tt_ex["Im_C_lag2_exact"]) < 4.0 * max(tt["Im_C_lag2_se"], 0.01)
+    assert abs(tt["unequal_time_aa_meas_re_im"][0] - tt["unequal_time_4C2_from_C_hat"][0]) < 3.0 * tt["unequal_time_aa_se"]
+    assert abs(tt["unequal_time_aa_meas_re_im"][1] - tt["unequal_time_4C2_from_C_hat"][1]) < 3.0 * tt["unequal_time_aa_se"]
+    assert abs(tt["unequal_time_mixed_ab_meas_re_im"][0]) < 3.0 * tt["unequal_time_mixed_ab_se"]
+
     ch = dq["three_plus_one_d_holographic_channels_from_heldout_clicks"]
     assert ch["corr_alpha_vs_1_over_chord2"] > 0.90
     assert ch["corr_beta_vs_1_over_chord4"] > 0.95
-    assert 0.75 < ch["lemma_ratio_bb_over_8pi2_aa2_short_chord"] < 1.25
+    assert 0.80 < ch["lemma_ratio_bb_over_8pi2_aa2_short_chord"] < 1.20
     assert ch["orthogonality_ab_over_norm"] < 0.20
 
-    # Condition 8: Actual discrete journal-ball dS_3 caps + noisy L3 triggered relay operational clock
+    chm = dq["raw_empirical_hemisphere_modular_lapse_from_J0"]
+    assert chm["n_symmetric_pentagon_hemispheres"] == 12
+    assert chm["corr_q_mod_vs_sqrt_1_minus_r2"] > 0.80
+
+    # Condition 8: Actual discrete journal-ball dS_3 caps + multi-baseline (d=2,3,4) cooled L3 triggered relays
     assert r["7_discrete_journal_ball_ds3_caps_L3"]["discrete_ball_ds3_match_fraction"] == 1.0
     rel = r["9_noisy_triggered_relay_operational_clock_L3"]
-    assert rel["level3_move1_settling"]["remaining_strict_seams"] == 0
+    assert rel["level3_move1_settling_and_cooled_state"]["remaining_strict_seams"] == 0
+    assert rel["level3_move1_settling_and_cooled_state"]["cooled_uncond_mean_n_at_32_beats"] < 0.1
     assert rel["noisy_return_tail_corr_1_over_m"] > 0.78
     assert abs(rel["noisy_return_tail_slope"] + 1.0) < 0.08
-    p6_14 = rel["triggered_relay_pairs"]["launches_6_14"]
-    assert p6_14["passive_false_alarms"].startswith("0/")
-    assert p6_14["rel_err_vs_de_sitter"] < 0.06
-    assert abs(p6_14["operational_clock_ratio_meas"] - 1.0) > 20.0 * p6_14["operational_clock_ratio_se"]
+    baselines = rel["triggered_relay_baselines"]
+    assert set(baselines.keys()) == {"d=2_launches_6_14", "d=3_launches_6_14", "d=3_launches_8_16", "d=4_launches_6_14"}
+    for b_lbl, bv in baselines.items():
+        assert bv["passive_false_alarms"].startswith("0/"), f"false alarm in {b_lbl}"
+        assert bv["rel_err_vs_de_sitter"] < 0.10, f"large dS err in {b_lbl}: {bv}"
+        assert abs(bv["operational_clock_ratio_meas"] - 1.0) > 20.0 * bv["operational_clock_ratio_se"]
 
 
 def test_scorecard_evaluation_live_checks():

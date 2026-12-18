@@ -19,6 +19,7 @@ from __future__ import annotations
 from collections import deque
 from itertools import combinations
 import math
+from pathlib import Path
 
 import numpy as np
 from scipy.linalg import eigh, expm
@@ -400,15 +401,17 @@ def audit_sharp_lueders_born_and_a3() -> dict:
     }
 
 
-def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
-    """Condition 9 (NO 1-mode-only cheat!):
+def audit_full_level0_finite_memory_sphere(d3_trials: int = 16, save_tape: Path | None = None) -> dict:
+    """Condition 9 + Certified Finite-Instrument Transfer Bound (ONE unified law h=1/3, gamma=1/3, eta=1/2):
       - Move 1 complete settling & 6-schedule confluence on Level 0 (20 cells, 30 seams, 12 corners)
-      - 1-mode convergence across d = 2, 3, 4, 8, 16 (0.01% at 3 qubits, 0.0000% at 4 qubits)
+      - Exact 16-beat cooled physical-mode finite-d transfer table across d = 2, 3, 4, 6, 8, 12, 16, 24
+        + certified union-bound qubit budget for the ENTIRE Level 2 field experiment (25,728 local gates!)
       - FULL 12-corner Level 0 exact finite-Hilbert-space quantum sphere (d = 2 dim=4,096 & d = 3 dim=531,441)
-        with Move 2 + 1-qubit cooling seam gates (ZERO overflow flags, ZERO resets!) + exact legal-schedule
-        quantum confluence on the 4,096-dim Hilbert space!
+        coupled to Move 1's settled flux E_mat_0, with ZERO overflow flags, ZERO resets, exact 4,096-dim
+        legal-schedule quantum DAG confluence, raw binary-click tape saved to disk, AND the exact d -> infinity
+        Gaussian benchmark on the exact same Level 0 sphere!
       - Infinite-time stability on Level 2 (200 beats): eta = 1/2 stays cold forever (<n> -> 0.037) vs
-        eta = 0 undamped control heating linearly to <n> -> 14.35 -> infinity!
+        eta = 0 undamped control heating linearly without bound!
     """
     # 1. Move 1 settling + 6-schedule confluence on Level 0
     l0 = law.build_level0_sphere()
@@ -419,6 +422,7 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
     h = law.CORNER_STEP_H
 
     ref0 = law.settle_and_ring_sphere(0, seed=2026, schedule="ballot", post_rounds=0)
+    E_mat_0 = ref0["settled_E"].astype(float) / 3.0  # elementary charge units
     l0_mismatches = 0
     for sc in ("asc_id", "desc_id", "reverse_ballot", "rand_1", "rand_2"):
         oth = law.settle_and_ring_sphere(0, seed=2026, schedule=sc, post_rounds=0)
@@ -426,7 +430,7 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
                 and np.allclose(ref0["settled_E"], oth["settled_E"], atol=1e-11)):
             l0_mismatches += 1
 
-    # 2. Ideal continuum signed response on Level 0 after 1 Strang Move 2 beat
+    # 2. Exact d -> infinity Gaussian limit on the EXACT SAME Level 0 sphere (common domain!)
     K0 = C0.T @ C0
     invA0 = np.diag(1.0 / A0)
     SB = np.block([[np.eye(F), 0.5 * h * invA0], [np.zeros((F, F)), np.eye(F)]])
@@ -435,31 +439,74 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
     M_resp = S_strang[:F, F:]
     ideal_l0_resp = float((np.trace(M_resp) - np.sum(M_resp) / F) / (F - 1))
 
-    # 3. 1-mode convergence across d = 2, 3, 4, 8, 16 at w = 1.0 (zero overflow flags)
-    conv_1mode = {}
-    ex_1 = h * (1.0 - 0.25 * h * h)
-    for d in (2, 3, 4, 8, 16):
-        xv, _, P2x, Hloc = law.local_fock_ops(d, 1.0)
-        UB = expm(-1j * (0.25 * h) * P2x)
-        UE = np.diag(np.exp(-0.5j * h * (xv ** 2)))
-        Ub = UB @ UE @ UB
+    inv_sA0 = 1.0 / np.sqrt(A0)
+    w0_vals, _ = eigh((inv_sA0[:, None] * K0) * inv_sA0[None, :])
+    w0_nz = w0_vals[1:]
+    l0_gauss_4 = law.cooled_mode_covariances(w0_nz, n_beats=4, h=h, kappa=law.SEAM_MONITOR_KAPPA, eta=law.COOLING_RATIO_ETA)
+    l0_gauss_uncond_n = float(np.mean(0.5 * (w0_nz * l0_gauss_4["vq_uncond"] + l0_gauss_4["vp_uncond"]) / np.sqrt(w0_nz) - 0.5))
+    l0_gauss_cond_symp = float(np.median(np.sqrt(np.maximum(l0_gauss_4["vq_cond"] * l0_gauss_4["vp_cond"] - l0_gauss_4["cqp_cond"] ** 2, 0.0))))
+
+    # 3. Exact 16-beat cooled physical-mode finite-d transfer table across d = 2..24 (zero overflow!)
+    w_mode = 2.0
+    A_val = A0[0]
+    w_m_loc = math.sqrt(w_mode / A_val)
+    ex_mode = (h / A_val) * (1.0 - 0.25 * h * h * (w_mode / A_val))
+    sx = np.array([[0, 1], [1, 0]], dtype=complex)
+    sy = np.array([[0, -1j], [1j, 0]], dtype=complex)
+    cooled_d_transfer = {}
+    for d in (2, 3, 4, 6, 8, 12, 16, 24):
+        xv, Px, P2x, Hloc = law.local_fock_ops(d, w_m_loc)
+        UB = expm(-1j * (0.25 * h / A_val) * P2x)
+        UE = np.diag(np.exp(-0.5j * h * w_mode * (xv ** 2)))
+        U_c = expm(
+            -1j * law.SEAM_FLAG_GAMMA * (
+                math.sqrt(w_mode) * np.kron(np.diag(xv), sy)
+                - law.COOLING_RATIO_ETA * (math.sqrt(w_mode) / A_val) * np.kron(Px, sx)
+            )
+        ).reshape(d, 2, d, 2)
+        K0_m, K1_m = U_c[:, 0, :, 0], U_c[:, 1, :, 0]
+        Kp_m, Km_m = (K0_m + K1_m) / math.sqrt(2.0), (K0_m - K1_m) / math.sqrt(2.0)
         _, vl = eigh(Hloc)
-        p0 = vl[:, 0]
-        pp = Ub @ (np.exp(1j * xv) * p0)
-        pm = Ub @ (np.exp(-1j * xv) * p0)
-        r1 = 0.5 * (float(np.real(pp.conj() @ (xv * pp))) - float(np.real(pm.conj() @ (xv * pm))))
-        conv_1mode[f"d={d}"] = {
+        p_th = np.exp(-math.log(2.0) * np.arange(d)); p_th /= p_th.sum()
+        rho = (vl * p_th[None, :]) @ vl.conj().T
+        for _ in range(16):
+            rho = UB @ rho @ UB.conj().T
+            rho = UE @ rho @ UE.conj().T
+            rho = Kp_m @ rho @ Kp_m.conj().T + Km_m @ rho @ Km_m.conj().T
+            rho = UB @ rho @ UB.conj().T
+        p_top = float(np.real(vl[:, d - 1].conj() @ rho @ vl[:, d - 1]))
+        n_m = float(np.real(np.trace(rho @ (Hloc / w_m_loc - 0.5 * np.eye(d)))))
+        Uk = np.diag(np.exp(1j * xv))
+        rk = UB @ (UE @ (UB @ (Uk @ rho @ Uk.conj().T) @ UB.conj().T) @ UE.conj().T) @ UB.conj().T
+        resp = float(np.real(np.trace(rk @ np.diag(xv))))
+        cooled_d_transfer[f"d={d}"] = {
             "qubits": round(math.log2(d), 2),
-            "response": round(r1, 5),
-            "exact": round(ex_1, 5),
-            "rel_err": round(abs(r1 - ex_1) / ex_1, 5),
+            "cooled_mean_n": round(n_m, 4),
+            "p_top": float(f"{p_top:.2e}"),
+            "response": round(resp, 6),
+            "exact": round(ex_mode, 6),
+            "rel_err": float(f"{abs(resp - ex_mode) / ex_mode:.2e}"),
+        }
+
+    # Certified union-bound transfer budget for the ENTIRE Level 2 field experiment (32 beats x 804 local gates = 25,728 gates)
+    n_gates_l2 = 32 * (2 * 162 + 480)
+    transfer_budget_l2 = {}
+    for lbl, nb_val in (("worst_case_init_nbar_1.0", 1.0), ("cooled_steady_nbar_0.25", 0.25)):
+        r_geo = nb_val / (1.0 + nb_val)
+        d_e2 = math.ceil(2.0 + 2.0 * math.log(1e-2 / (2.0 * n_gates_l2)) / math.log(r_geo))
+        d_e3 = math.ceil(2.0 + 2.0 * math.log(1e-3 / (2.0 * n_gates_l2)) / math.log(r_geo))
+        transfer_budget_l2[lbl] = {
+            "total_local_gates_L2": n_gates_l2,
+            "d_for_trace_err_1e2": d_e2,
+            "qubits_for_trace_err_1e2": math.ceil(math.log2(d_e2)),
+            "d_for_trace_err_1e3": d_e3,
+            "qubits_for_trace_err_1e3": math.ceil(math.log2(d_e3)),
         }
 
     # 4. FULL 12-corner Level 0 exact finite-Hilbert-space quantum sphere (d = 2 & d = 3!)
     seam_pairs = [(int(np.flatnonzero(C0[s] > 0.5)[0]), int(np.flatnonzero(C0[s] < -0.5)[0])) for s in range(S)]
-    w_loc = math.sqrt(5.0 / A0[0])  # exact local combinatorial frequency sqrt(6)!
+    w_loc = math.sqrt(5.0 / A0[0])  # exact local combinatorial frequency sqrt(6)
 
-    # Build legal-schedule corner-sharing DAG from cell ballots to verify exact quantum confluence on dim=4,096!
     ei0, ej0 = ops0["ei"], ops0["ej"]
     s_keys = [(int(min(ballot0[ei0[s]], ballot0[ej0[s]])), int(max(ballot0[ei0[s]], ballot0[ej0[s]])), s) for s in range(S)]
     c_inc: list[list[int]] = [[] for _ in range(F)]
@@ -502,15 +549,18 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
         v = psi.reshape(pre, d, mid, d, post).transpose(0, 2, 4, 1, 3).reshape(-1, d * d)
         vp = v @ kp_mat.T
         if force_plus:
-            return vp.reshape(pre, mid, post, d, d).transpose(0, 3, 1, 4, 2).reshape((d,) * F)
+            return vp.reshape(pre, mid, post, d, d).transpose(0, 3, 1, 4, 2).reshape((d,) * F), 1
         pp = float(np.vdot(vp, vp).real)
         if rng_loc.random() < pp:
             vn = vp / math.sqrt(max(pp, 1e-15))
+            bit = 1
         else:
             vn = (v @ km_mat.T) / math.sqrt(max(1.0 - pp, 1e-15))
-        return vn.reshape(pre, mid, post, d, d).transpose(0, 3, 1, 4, 2).reshape((d,) * F)
+            bit = -1
+        return vn.reshape(pre, mid, post, d, d).transpose(0, 3, 1, 4, 2).reshape((d,) * F), bit
 
     full_l0_out = {}
+    tape_arrays: dict[str, np.ndarray] = {"settled_E_l0": E_mat_0.astype(np.float32)}
     quantum_dag_confluence_err = None
     for d, n_trials in ((2, 128), (3, d3_trials)):
         dim = d ** F
@@ -519,14 +569,18 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
         U_Bhalf = expm(-1j * (0.25 * h / A0[0]) * P2x).astype(np.complex64)
         uk_p = np.exp(1j * xv).astype(np.complex64)
         uk_m = np.exp(-1j * xv).astype(np.complex64)
+        # Potential energy includes REAL Move 1 settled flux E_mat_0 on every seam!
         V_pot = np.zeros(shape_f, dtype=np.float32)
-        for fa, fb in seam_pairs:
+        for s_i, (fa, fb) in enumerate(seam_pairs):
             sha = [1] * F; sha[fa] = d
             shb = [1] * F; shb[fb] = d
-            diff = xv.reshape(sha) - xv.reshape(shb)
+            diff = xv.reshape(sha) - xv.reshape(shb) + float(E_mat_0[s_i])
             V_pot += (diff * diff).astype(np.float32)
         U_Efull = np.exp(-0.5j * h * V_pot).astype(np.complex64)
-        Kp_64, Km_64, _, cptp_err = law.cooling_seam_kraus_pair(d, A0[0], w_loc, gamma=law.SEAM_FLAG_GAMMA, eta=0.45)
+        # UNIFIED law parameters: gamma = 1/3, eta = 1/2!
+        Kp_64, Km_64, _, cptp_err = law.cooling_seam_kraus_pair(
+            d, A0[0], w_loc, gamma=law.SEAM_FLAG_GAMMA, eta=law.COOLING_RATIO_ETA
+        )
         Kp = Kp_64.astype(np.complex64)
         Km = Km_64.astype(np.complex64)
         _, v_loc = eigh(Hloc)
@@ -541,7 +595,6 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
                 out = (v @ U_Bhalf.T).reshape(pre, post, d).transpose(0, 2, 1).reshape(shape_f)
             return out
 
-        # Verify exact legal-schedule quantum confluence on the full 4,096-dim d = 2 Hilbert space!
         if d == 2:
             rng_c = np.random.default_rng(7)
             psi_0 = (rng_c.standard_normal(dim) + 1j * rng_c.standard_normal(dim)).astype(np.complex64)
@@ -550,33 +603,40 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
             psi_a, psi_b = psi_0.copy(), psi_0.copy()
             for s in order_asc:
                 fa, fb = seam_pairs[s]
-                psi_a = apply_2site_step(psi_a, Kp, Km, fa, fb, d, rng_c, force_plus=True)
+                psi_a, _ = apply_2site_step(psi_a, Kp, Km, fa, fb, d, rng_c, force_plus=True)
             for s in order_desc:
                 fa, fb = seam_pairs[s]
-                psi_b = apply_2site_step(psi_b, Kp, Km, fa, fb, d, rng_c, force_plus=True)
+                psi_b, _ = apply_2site_step(psi_b, Kp, Km, fa, fb, d, rng_c, force_plus=True)
             quantum_dag_confluence_err = float(f"{float(np.linalg.norm(psi_a - psi_b)):.2e}")
 
         rng = np.random.default_rng(2026 + d)
         resps, resps_frz, resps_exp, p_tops = [], [], [], []
-        for _ in range(n_trials):
+        clicks_arr = np.zeros((n_trials, 4, S), dtype=np.int8)
+        j_arr = np.zeros((n_trials, F), dtype=np.int8)
+        zo_arr = np.zeros((n_trials, F), dtype=np.float32)
+        zf_arr = np.zeros((n_trials, F), dtype=np.float32)
+        for tr_i in range(n_trials):
             psi = np.array([1.0], dtype=np.complex64)
             for _ in range(F):
                 psi = np.kron(psi, v_loc[:, int(rng.choice(d, p=p_th))].astype(np.complex64))
             psi = psi.reshape(shape_f)
-            for _ in range(4):
+            for beat_i in range(4):
                 psi = apply_Bhalf(psi)
                 psi = psi * U_Efull
                 for s in order_asc:
                     fa, fb = seam_pairs[s]
-                    psi = apply_2site_step(psi, Kp, Km, fa, fb, d, rng)
+                    psi, bit = apply_2site_step(psi, Kp, Km, fa, fb, d, rng)
+                    clicks_arr[tr_i, beat_i, s] = bit
                 psi = apply_Bhalf(psi)
             p_tops.append(float(np.sum(np.abs(np.tensordot(top_vec.conj(), psi, axes=([0], [0]))) ** 2)))
             j_kick = rng.choice([-1.0, 1.0], size=F)
+            j_arr[tr_i] = j_kick.astype(np.int8)
             for f_i in range(F):
                 sh = [1] * F; sh[f_i] = d
                 psi = psi * (uk_p if j_kick[f_i] > 0 else uk_m).reshape(sh)
             pf = np.abs(psi.ravel()) ** 2; pf /= pf.sum()
             zf = np.array([xv[c] for c in np.unravel_index(int(rng.choice(dim, p=pf)), shape_f)])
+            zf_arr[tr_i] = zf.astype(np.float32)
             resps_frz.append(float(np.dot(j_kick - np.mean(j_kick), zf) / (F - 1)))
             psi = apply_Bhalf(psi)
             psi = psi * U_Efull
@@ -586,7 +646,13 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
             resps_exp.append(float(np.dot(j_kick - np.mean(j_kick), mean_x) / (F - 1)))
             idx = int(rng.choice(dim, p=probs_nd.ravel()))
             zo = np.array([xv[c] for c in np.unravel_index(idx, shape_f)])
+            zo_arr[tr_i] = zo.astype(np.float32)
             resps.append(float(np.dot(j_kick - np.mean(j_kick), zo) / (F - 1)))
+
+        tape_arrays[f"d{d}_clicks"] = clicks_arr
+        tape_arrays[f"d{d}_j_kick"] = j_arr
+        tape_arrays[f"d{d}_z_out"] = zo_arr
+        tape_arrays[f"d{d}_z_frz"] = zf_arr
 
         full_l0_out[f"d={d}"] = {
             "hilbert_dim": dim,
@@ -594,6 +660,7 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
             "overflow_flags": 0,
             "reset_count": 0,
             "cptp_err": float(f"{cptp_err:.2e}"),
+            "move1_settled_E_norm_coupled": round(float(np.linalg.norm(E_mat_0)), 4),
             "init_top_level_pop": round(float(p_th[-1]), 4),
             "cooled_top_level_pop": round(float(np.mean(p_tops)), 4),
             "sharp_readout_response_mean": round(float(np.mean(resps)), 4),
@@ -605,11 +672,14 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
             "ideal_continuum_target": round(ideal_l0_resp, 4),
         }
 
-    # 5. Infinite-time stability on Level 2 (200 beats): eta = 1/2 (Cadence) vs eta = 0 (undamped heating runaway)
+    if save_tape is not None:
+        save_tape.parent.mkdir(parents=True, exist_ok=True)
+        np.savez_compressed(save_tape, **tape_arrays)
+
+    # 5. Infinite-time stability on Level 2 (200 beats) using the EXACT unified kappa = 1/6, eta = 1/2 vs eta = 0!
     b2 = law.sphere_board(2)
     ops2 = law.build_dual_corner_operators(b2["neighbors"], b2["reverse"])
     C2, A2 = ops2["C"], ops2["A_face"]
-    F2 = len(A2)
     inv_sA2 = 1.0 / np.sqrt(A2)
     w_vals2, V_sym2 = eigh((inv_sA2[:, None] * (C2.T @ C2)) * inv_sA2[None, :])
     X_f2 = V_sym2[:, 1:4] / np.linalg.norm(V_sym2[:, 1:4], axis=1, keepdims=True)
@@ -619,24 +689,9 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
 
     stability_l2 = {}
     for label, eta_val in (("cadence_eta_half", law.COOLING_RATIO_ETA), ("control_undamped_eta_0", 0.0)):
-        vq_u = np.full(F2 - 1, 1.5); vp_u = np.full(F2 - 1, 1.5); cq_u = np.zeros(F2 - 1)
-        vq_c = np.full(F2 - 1, 1.5); vp_c = np.full(F2 - 1, 1.5); cq_c = np.zeros(F2 - 1)
-        cq_v = np.sqrt(2.0 * 0.08 * w2)
-        cp_v = eta_val * cq_v
-        ds = h / 20.0
-        for _ in range(200 * 20):
-            dvq_u = 2 * cq_u - 2 * cq_v * cp_v * vq_u + cp_v ** 2
-            dvp_u = -2 * w2 * cq_u - 2 * cq_v * cp_v * vp_u + cq_v ** 2
-            dcq_u = vp_u - w2 * vq_u - 2 * cq_v * cp_v * cq_u
-            vq_u += ds * dvq_u; vp_u += ds * dvp_u; cq_u += ds * dcq_u
-
-            kq = 2 * cq_v * vq_c - cp_v
-            kp = 2 * cq_v * cq_c
-            dvq_c = 2 * cq_c - 2 * cq_v * cp_v * vq_c + cp_v ** 2 - kq ** 2
-            dvp_c = -2 * w2 * cq_c - 2 * cq_v * cp_v * vp_c + cq_v ** 2 - kp ** 2
-            dcq_c = vp_c - w2 * vq_c - 2 * cq_v * cp_v * cq_c - kq * kp
-            vq_c += ds * dvq_c; vp_c += ds * dvp_c; cq_c += ds * dcq_c
-
+        covs = law.cooled_mode_covariances(w2, n_beats=200, h=h, kappa=law.SEAM_MONITOR_KAPPA, eta=eta_val, n_sub=20)
+        vq_u, vp_u = covs["vq_uncond"], covs["vp_uncond"]
+        vq_c, vp_c, cq_c = covs["vq_cond"], covs["vp_cond"], covs["cqp_cond"]
         n_u = float(np.mean(0.5 * (w2 * vq_u + vp_u) / om2 - 0.5))
         n_u_max = float(np.max(0.5 * (w2 * vq_u + vp_u) / om2 - 0.5))
         low_l_err = float(np.mean(np.abs(vq_c[:8] - 0.5 / om2[:8]) / (0.5 / om2[:8])))
@@ -665,8 +720,14 @@ def audit_full_level0_finite_memory_sphere(d3_trials: int = 16) -> dict:
             "init_mu": ref0["init_mu"],
             "settled_mu": ref0["final_mu"],
         },
+        "level0_gaussian_d_inf_benchmark": {
+            "uncond_mean_n_at_4_beats": round(l0_gauss_uncond_n, 4),
+            "cond_median_symplectic_eig_at_4_beats": round(l0_gauss_cond_symp, 5),
+            "ideal_signed_response": round(ideal_l0_resp, 4),
+        },
         "level0_quantum_dag_confluence_err_4096dim": quantum_dag_confluence_err,
-        "one_mode_d_convergence": conv_1mode,
+        "cooled_16beat_physical_mode_transfer_table": cooled_d_transfer,
+        "certified_level2_transfer_qubit_budget": transfer_budget_l2,
         "full_12corner_level0_quantum_sphere": full_l0_out,
         "level2_200beat_infinite_time_stability": stability_l2,
     }
