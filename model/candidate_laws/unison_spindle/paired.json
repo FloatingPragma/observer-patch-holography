@@ -1,0 +1,878 @@
+{
+  "groups": {
+    "L1": {
+      "tested": 1368,
+      "base": 1342.5052077376658,
+      "base_upper_tail": 0.683569701585423,
+      "full_reports": 1392,
+      "rates": {
+        "ordinary": {
+          "difference": -16.966056824164355,
+          "tv_field": 1.0,
+          "maximum_ratio": 7.983919149542048,
+          "reverse": -88.79354889966295,
+          "independent": -69.89203134954109,
+          "tv_total": 1.0
+        },
+        "F30": {
+          "difference": 4.3630857440782546e-06,
+          "tv_field": 1.2426722283081189e-06,
+          "maximum_ratio": 8.228567701572919e-07,
+          "reverse": -602.2604588894833,
+          "independent": -580.0797492753131,
+          "tv_total": 0.0006392206406420577
+        },
+        "F60": {
+          "difference": 2.345120994878599e-12,
+          "tv_field": 6.679245840460123e-13,
+          "maximum_ratio": 4.422777409977494e-13,
+          "reverse": -1064.2238075779915,
+          "independent": -1042.0430978000732,
+          "tv_total": 3.4357502172359444e-10
+        }
+      }
+    },
+    "L2": {
+      "tested": 2304,
+      "base": 2307.81763947773,
+      "base_upper_tail": 0.473677811930546,
+      "full_reports": 8688,
+      "rates": {
+        "ordinary": {
+          "difference": -17.289280182200102,
+          "tv_field": 1.0,
+          "maximum_ratio": 14.768717792951414,
+          "reverse": -121.90066369328194,
+          "independent": -100.86103109848787,
+          "tv_total": 1.0
+        },
+        "F30": {
+          "difference": -2.101363310095818e-06,
+          "tv_field": 2.1170858933071934e-06,
+          "maximum_ratio": 1.4910405854220195e-06,
+          "reverse": -636.8344649592216,
+          "independent": -614.6537552425026,
+          "tv_total": 0.005088312677752348
+        },
+        "F60": {
+          "difference": -1.1294629076553085e-12,
+          "tv_field": 1.137913668998704e-12,
+          "maximum_ratio": 8.014202298297374e-13,
+          "reverse": -1098.7978137502785,
+          "independent": -1076.6171039723604,
+          "tv_total": 2.7349197247005203e-09
+        }
+      }
+    },
+    "all": {
+      "tested": 3672,
+      "base": 3650.322847215396,
+      "base_upper_tail": 0.5970299576535066,
+      "full_reports": 10080,
+      "rates": {
+        "ordinary": {
+          "difference": -34.255337006364456,
+          "tv_field": 1.0,
+          "maximum_ratio": 14.768717792951414,
+          "reverse": -210.6942125929449,
+          "independent": -170.75306244802897,
+          "tv_total": 1.0
+        },
+        "F30": {
+          "difference": 2.2617224339824365e-06,
+          "tv_field": 2.4548496790330323e-06,
+          "maximum_ratio": 1.4910405854220195e-06,
+          "reverse": -1239.0949238487049,
+          "independent": -1194.7335045178158,
+          "tv_total": 0.005128506106428976
+        },
+        "F60": {
+          "difference": 1.2156580872232905e-12,
+          "tv_field": 1.3194585132042351e-12,
+          "maximum_ratio": 8.014202298297374e-13,
+          "reverse": -2163.02162132827,
+          "independent": -2118.6602017724335,
+          "tv_total": 2.756523310789013e-09
+        }
+      }
+    }
+  },
+  "scores": {
+    "L1-6092": {
+      "cases": {
+        "ordinary_difference": {
+          "gain": -3.7517076450236737,
+          "frobenius2": 683.6491247737514,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 0.05853807296449617,
+              "first_eigen": 48.960110777161,
+              "second_eigen": 49.10855973623639,
+              "exact_max": 0.020363048832444514
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 0.09589366340076262,
+              "first_eigen": 82.83705846169669,
+              "second_eigen": 83.25804715766604,
+              "exact_max": 0.012010851012470862
+            }
+          ]
+        },
+        "ordinary_reverse": {
+          "gain": -23.70017655122102,
+          "frobenius2": 144570.45029988865
+        },
+        "ordinary_independent": {
+          "gain": -18.83349421052484,
+          "frobenius2": 40946.615557027355
+        },
+        "F30_difference": {
+          "gain": 4.625160685855532e-06,
+          "frobenius2": 7.243107606359181e-12,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 5.924317751717597e-09,
+              "first_eigen": 48.960110777161,
+              "second_eigen": 49.10855973623639,
+              "exact_max": 0.020363048832444514
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 9.883210070962212e-09,
+              "first_eigen": 82.83705846169669,
+              "second_eigen": 83.25804715766604,
+              "exact_max": 0.012010851012470862
+            }
+          ]
+        },
+        "F30_reverse": {
+          "gain": -152.23544982284452,
+          "frobenius2": 1.3791642687191781e+19
+        },
+        "F30_independent": {
+          "gain": -146.69027240142807,
+          "frobenius2": 3.4479106717979494e+18
+        },
+        "F60_difference": {
+          "gain": 2.485983185012261e-12,
+          "frobenius2": 2.092505505342538e-24,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 3.184264828594246e-15,
+              "first_eigen": 48.960110777161,
+              "second_eigen": 49.10855973623639,
+              "exact_max": 0.020363048832444514
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 5.312132053256144e-15,
+              "first_eigen": 82.83705846169669,
+              "second_eigen": 83.25804715766604,
+              "exact_max": 0.012010851012470862
+            }
+          ]
+        },
+        "F60_reverse": {
+          "gain": -267.7262870128455,
+          "frobenius2": 4.773911074390906e+31
+        },
+        "F60_independent": {
+          "gain": -262.18110956836597,
+          "frobenius2": 1.1934777685977264e+31
+        }
+      },
+      "n": 576,
+      "base_chi2": 536.744269267589,
+      "labels": 25
+    },
+    "L1-7092": {
+      "cases": {
+        "ordinary_difference": {
+          "gain": -4.19450397243151,
+          "frobenius2": 39.378321773863114,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 0.05853807296449617,
+              "first_eigen": 11.687423927769307,
+              "second_eigen": 11.84905699544606,
+              "exact_max": 0.08439490166891164
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 0.09589366340076262,
+              "first_eigen": 19.880419875453764,
+              "second_eigen": 19.982405473193285,
+              "exact_max": 0.05004402504701028
+            }
+          ]
+        },
+        "ordinary_reverse": {
+          "gain": -20.68558794499357,
+          "frobenius2": 8327.392909175262
+        },
+        "ordinary_independent": {
+          "gain": -16.08840221196199,
+          "frobenius2": 2358.5609301730246
+        },
+        "F30_difference": {
+          "gain": -4.796338330873719e-07,
+          "frobenius2": 4.172043537128549e-13,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 5.924317751717597e-09,
+              "first_eigen": 11.687423927769307,
+              "second_eigen": 11.84905699544606,
+              "exact_max": 0.08439490166891164
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 9.883210070962212e-09,
+              "first_eigen": 19.880419875453764,
+              "second_eigen": 19.982405473193285,
+              "exact_max": 0.05004402504701028
+            }
+          ]
+        },
+        "F30_reverse": {
+          "gain": -148.89445973437242,
+          "frobenius2": 7.944117943443994e+17
+        },
+        "F30_independent": {
+          "gain": -143.34928234777402,
+          "frobenius2": 1.986029485861001e+17
+        },
+        "F60_difference": {
+          "gain": -2.5779864415209984e-13,
+          "frobenius2": 1.2052870873139598e-25,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 3.184264828594246e-15,
+              "first_eigen": 11.687423927769307,
+              "second_eigen": 11.84905699544606,
+              "exact_max": 0.08439490166891164
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 5.312132053256144e-15,
+              "first_eigen": 19.880419875453764,
+              "second_eigen": 19.982405473193285,
+              "exact_max": 0.05004402504701028
+            }
+          ]
+        },
+        "F60_reverse": {
+          "gain": -264.3852968895554,
+          "frobenius2": 2.7498183854266366e+30
+        },
+        "F60_independent": {
+          "gain": -258.84011944507586,
+          "frobenius2": 6.874545963566592e+29
+        }
+      },
+      "n": 144,
+      "base_chi2": 142.69545375318853,
+      "labels": 6
+    },
+    "L1-8092": {
+      "cases": {
+        "ordinary_difference": {
+          "gain": -8.348371258782937,
+          "frobenius2": 354.40337023701505,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 0.05853807296449617,
+              "first_eigen": 35.287358004088354,
+              "second_eigen": 35.32208476555776,
+              "exact_max": 0.028310899728520293
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 0.09589366340076262,
+              "first_eigen": 59.65322050852051,
+              "second_eigen": 59.93525553742064,
+              "exact_max": 0.016684670667261092
+            }
+          ]
+        },
+        "ordinary_reverse": {
+          "gain": -28.431455172387544,
+          "frobenius2": 74945.22482039999
+        },
+        "ordinary_independent": {
+          "gain": -23.543340561920523,
+          "frobenius2": 21226.698702556594
+        },
+        "F30_difference": {
+          "gain": -7.082255183094166e-07,
+          "frobenius2": 3.7548234335298145e-12,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 5.924317751717597e-09,
+              "first_eigen": 35.287358004088354,
+              "second_eigen": 35.32208476555776,
+              "exact_max": 0.028310899728520293
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 9.883210070962212e-09,
+              "first_eigen": 59.65322050852051,
+              "second_eigen": 59.93525553742064,
+              "exact_max": 0.016684670667261092
+            }
+          ]
+        },
+        "F30_reverse": {
+          "gain": -156.993476993943,
+          "frobenius2": 7.149578280684138e+18
+        },
+        "F30_independent": {
+          "gain": -151.4482995697483,
+          "frobenius2": 1.7873945701710367e+18
+        },
+        "F60_difference": {
+          "gain": -3.806641650038241e-13,
+          "frobenius2": 1.0847538285020316e-24,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 3.184264828594246e-15,
+              "first_eigen": 35.287358004088354,
+              "second_eigen": 35.32208476555776,
+              "exact_max": 0.028310899728520293
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 5.312132053256144e-15,
+              "first_eigen": 59.65322050852051,
+              "second_eigen": 59.93525553742064,
+              "exact_max": 0.016684670667261092
+            }
+          ]
+        },
+        "F60_reverse": {
+          "gain": -272.48431418672226,
+          "frobenius2": 2.4747922858442656e+31
+        },
+        "F60_independent": {
+          "gain": -266.9391367422427,
+          "frobenius2": 6.186980714610664e+30
+        }
+      },
+      "n": 432,
+      "base_chi2": 450.8190404213991,
+      "labels": 18
+    },
+    "L1-9092": {
+      "cases": {
+        "ordinary_difference": {
+          "gain": -0.6714739479262359,
+          "frobenius2": 88.60393833548066,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 0.05853807296449617,
+              "first_eigen": 17.64363807304944,
+              "second_eigen": 17.661083311773613,
+              "exact_max": 0.05662166823783445
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 0.09589366340076262,
+              "first_eigen": 29.700555567015122,
+              "second_eigen": 30.093682455955456,
+              "exact_max": 0.033229565755655895
+            }
+          ]
+        },
+        "ordinary_reverse": {
+          "gain": -15.976329231060813,
+          "frobenius2": 18736.758204275076
+        },
+        "ordinary_independent": {
+          "gain": -11.426794365133732,
+          "frobenius2": 5306.807152782676
+        },
+        "F30_difference": {
+          "gain": 9.257844096195109e-07,
+          "frobenius2": 9.387387424642731e-13,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 5.924317751717597e-09,
+              "first_eigen": 17.64363807304944,
+              "second_eigen": 17.661083311773613,
+              "exact_max": 0.05662166823783445
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 9.883210070962212e-09,
+              "first_eigen": 29.700555567015122,
+              "second_eigen": 30.093682455955456,
+              "exact_max": 0.033229565755655895
+            }
+          ]
+        },
+        "F30_reverse": {
+          "gain": -144.1370723383233,
+          "frobenius2": 1.7874371223651264e+18
+        },
+        "F30_independent": {
+          "gain": -138.5918949563628,
+          "frobenius2": 4.468592805912822e+17
+        },
+        "F60_difference": {
+          "gain": 4.976006190222624e-13,
+          "frobenius2": 2.7119795720834324e-25,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.33829786315431876,
+              "contrast_variance": 3.184264828594246e-15,
+              "first_eigen": 17.64363807304944,
+              "second_eigen": 17.661083311773613,
+              "exact_max": 0.05662166823783445
+            },
+            {
+              "modes": 5,
+              "theta": 0.5643635247522656,
+              "contrast_variance": 5.312132053256144e-15,
+              "first_eigen": 29.700555567015122,
+              "second_eigen": 30.093682455955456,
+              "exact_max": 0.033229565755655895
+            }
+          ]
+        },
+        "F60_reverse": {
+          "gain": -259.62790948886834,
+          "frobenius2": 6.187128006992885e+30
+        },
+        "F60_independent": {
+          "gain": -254.08273204438876,
+          "frobenius2": 1.5467820017482213e+30
+        }
+      },
+      "n": 216,
+      "base_chi2": 212.24644429548925,
+      "labels": 9
+    },
+    "L2-6093": {
+      "cases": {
+        "ordinary_difference": {
+          "gain": -3.180813976373731,
+          "frobenius2": 2332.6192510004475,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 0.03011647924137657,
+              "first_eigen": 167.03193246774717,
+              "second_eigen": 167.0800682223074,
+              "exact_max": 0.005985154367242991
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 0.051356175731173716,
+              "first_eigen": 287.5209090702279,
+              "second_eigen": 287.5743293320545,
+              "exact_max": 0.003477361843536898
+            }
+          ]
+        },
+        "ordinary_reverse": {
+          "gain": -27.623768886774123,
+          "frobenius2": 6149538.302207841
+        },
+        "ordinary_independent": {
+          "gain": -22.394673984700898,
+          "frobenius2": 1593205.6518758216
+        },
+        "F30_difference": {
+          "gain": -3.5536730289003797e-07,
+          "frobenius2": 2.3759699975538814e-11,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 3.0245768516302515e-09,
+              "first_eigen": 167.03193246774717,
+              "second_eigen": 167.0800682223074,
+              "exact_max": 0.005985154367242991
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 5.184887638911449e-09,
+              "first_eigen": 287.5209090702279,
+              "second_eigen": 287.5743293320545,
+              "exact_max": 0.003477361843536898
+            }
+          ]
+        },
+        "F30_reverse": {
+          "gain": -156.3252991499535,
+          "frobenius2": 6.056887191068355e+20
+        },
+        "F30_independent": {
+          "gain": -150.78012172401367,
+          "frobenius2": 1.5142217977670894e+20
+        },
+        "F60_difference": {
+          "gain": -1.9100656117163066e-13,
+          "frobenius2": 6.864084548523331e-24,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 1.6256814866546041e-15,
+              "first_eigen": 167.03193246774717,
+              "second_eigen": 167.0800682223074,
+              "exact_max": 0.005985154367242991
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 2.7868281278485e-15,
+              "first_eigen": 287.5209090702279,
+              "second_eigen": 287.5743293320545,
+              "exact_max": 0.003477361843536898
+            }
+          ]
+        },
+        "F60_reverse": {
+          "gain": -271.81613634447785,
+          "frobenius2": 2.0965624975646224e+33
+        },
+        "F60_independent": {
+          "gain": -266.2709588999983,
+          "frobenius2": 5.241406243911556e+32
+        }
+      },
+      "n": 576,
+      "base_chi2": 576.7269120348467,
+      "labels": 165
+    },
+    "L2-7093": {
+      "cases": {
+        "ordinary_difference": {
+          "gain": -6.502793022867739,
+          "frobenius2": 648.506733503621,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 0.03011647924137657,
+              "first_eigen": 88.01558507265536,
+              "second_eigen": 88.15256074573705,
+              "exact_max": 0.01134396994869328
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 0.051356175731173716,
+              "first_eigen": 151.60017819156738,
+              "second_eigen": 151.6318566023633,
+              "exact_max": 0.006594920239105046
+            }
+          ]
+        },
+        "ordinary_reverse": {
+          "gain": -34.675851374046616,
+          "frobenius2": 1709673.6656575147
+        },
+        "ordinary_independent": {
+          "gain": -29.371470056361343,
+          "frobenius2": 442937.5998403719
+        },
+        "F30_difference": {
+          "gain": -1.050302077012821e-06,
+          "frobenius2": 6.6055895782555095e-12,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 3.0245768516302515e-09,
+              "first_eigen": 88.01558507265536,
+              "second_eigen": 88.15256074573705,
+              "exact_max": 0.01134396994869328
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 5.184887638911449e-09,
+              "first_eigen": 151.60017819156738,
+              "second_eigen": 151.6318566023633,
+              "exact_max": 0.006594920239105046
+            }
+          ]
+        },
+        "F30_reverse": {
+          "gain": -163.4559961912923,
+          "frobenius2": 1.6839151221350918e+20
+        },
+        "F30_independent": {
+          "gain": -157.91081875736222,
+          "frobenius2": 4.209787805337731e+19
+        },
+        "F60_difference": {
+          "gain": -5.645274851040873e-13,
+          "frobenius2": 1.908329036337596e-24,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 1.6256814866546041e-15,
+              "first_eigen": 88.01558507265536,
+              "second_eigen": 88.15256074573705,
+              "exact_max": 0.01134396994869328
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 2.7868281278485e-15,
+              "first_eigen": 151.60017819156738,
+              "second_eigen": 151.6318566023633,
+              "exact_max": 0.006594920239105046
+            }
+          ]
+        },
+        "F60_reverse": {
+          "gain": -278.94683339380686,
+          "frobenius2": 5.8287915603851e+32
+        },
+        "F60_independent": {
+          "gain": -273.4016559493273,
+          "frobenius2": 1.4571978900962751e+32
+        }
+      },
+      "n": 576,
+      "base_chi2": 549.7981130165995,
+      "labels": 87
+    },
+    "L2-8093": {
+      "cases": {
+        "ordinary_difference": {
+          "gain": -5.031907052213476,
+          "frobenius2": 373.2191388372623,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 0.03011647924137657,
+              "first_eigen": 66.72246399698828,
+              "second_eigen": 66.92233627903354,
+              "exact_max": 0.014942694107845954
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 0.051356175731173716,
+              "first_eigen": 115.00180487165629,
+              "second_eigen": 115.03629048925666,
+              "exact_max": 0.008692908957225033
+            }
+          ]
+        },
+        "ordinary_reverse": {
+          "gain": -31.68646027104142,
+          "frobenius2": 983926.9450061837
+        },
+        "ordinary_independent": {
+          "gain": -26.413780852893957,
+          "frobenius2": 254913.11187797505
+        },
+        "F30_difference": {
+          "gain": -7.218028820592278e-07,
+          "frobenius2": 3.801552588422637e-12,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 3.0245768516302515e-09,
+              "first_eigen": 66.72246399698828,
+              "second_eigen": 66.92233627903354,
+              "exact_max": 0.014942694107845954
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 5.184887638911449e-09,
+              "first_eigen": 115.00180487165629,
+              "second_eigen": 115.03629048925666,
+              "exact_max": 0.008692908957225033
+            }
+          ]
+        },
+        "F30_reverse": {
+          "gain": -160.4334270767419,
+          "frobenius2": 9.691027601679902e+19
+        },
+        "F30_independent": {
+          "gain": -154.88824964618522,
+          "frobenius2": 2.4227569004199764e+19
+        },
+        "F60_difference": {
+          "gain": -3.879622455969884e-13,
+          "frobenius2": 1.0982536988874136e-24,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 1.6256814866546041e-15,
+              "first_eigen": 66.72246399698828,
+              "second_eigen": 66.92233627903354,
+              "exact_max": 0.014942694107845954
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 2.7868281278485e-15,
+              "first_eigen": 115.00180487165629,
+              "second_eigen": 115.03629048925666,
+              "exact_max": 0.008692908957225033
+            }
+          ]
+        },
+        "F60_reverse": {
+          "gain": -275.9242642758831,
+          "frobenius2": 3.3545027984848286e+32
+        },
+        "F60_independent": {
+          "gain": -270.3790868314036,
+          "frobenius2": 8.386256996212072e+31
+        }
+      },
+      "n": 576,
+      "base_chi2": 594.6634743370972,
+      "labels": 66
+    },
+    "L2-9093": {
+      "cases": {
+        "ordinary_difference": {
+          "gain": -2.5737661307451543,
+          "frobenius2": 165.8752091719901,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 0.03011647924137657,
+              "first_eigen": 44.44310717533012,
+              "second_eigen": 44.65342634201776,
+              "exact_max": 0.02239469805386524
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 0.051356175731173716,
+              "first_eigen": 76.66733711094196,
+              "second_eigen": 76.69139312966666,
+              "exact_max": 0.01303927284655321
+            }
+          ]
+        },
+        "ordinary_reverse": {
+          "gain": -27.914583161419785,
+          "frobenius2": 437301.4056644406
+        },
+        "ordinary_independent": {
+          "gain": -22.681106204531673,
+          "frobenius2": 113294.85391716422
+        },
+        "F30_difference": {
+          "gain": 2.6108951866268927e-08,
+          "frobenius2": 1.689579294905576e-12,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 3.0245768516302515e-09,
+              "first_eigen": 44.44310717533012,
+              "second_eigen": 44.65342634201776,
+              "exact_max": 0.02239469805386524
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 5.184887638911449e-09,
+              "first_eigen": 76.66733711094196,
+              "second_eigen": 76.69139312966666,
+              "exact_max": 0.01303927284655321
+            }
+          ]
+        },
+        "F30_reverse": {
+          "gain": -156.61974254123385,
+          "frobenius2": 4.3071287444648526e+19
+        },
+        "F30_independent": {
+          "gain": -151.0745651149415,
+          "frobenius2": 1.0767821861162136e+19
+        },
+        "F60_difference": {
+          "gain": 1.403338421739771e-14,
+          "frobenius2": 4.881128610043953e-25,
+          "blocks": [
+            {
+              "modes": 3,
+              "theta": 0.17271320154221628,
+              "contrast_variance": 1.6256814866546041e-15,
+              "first_eigen": 44.44310717533012,
+              "second_eigen": 44.65342634201776,
+              "exact_max": 0.02239469805386524
+            },
+            {
+              "modes": 5,
+              "theta": 0.29607399239016985,
+              "contrast_variance": 2.7868281278485e-15,
+              "first_eigen": 76.66733711094196,
+              "second_eigen": 76.69139312966666,
+              "exact_max": 0.01303927284655321
+            }
+          ]
+        },
+        "F60_reverse": {
+          "gain": -272.1105797361107,
+          "frobenius2": 1.4908919900545162e+32
+        },
+        "F60_independent": {
+          "gain": -266.56540229163113,
+          "frobenius2": 3.727229975136291e+31
+        }
+      },
+      "n": 576,
+      "base_chi2": 586.6291400891869,
+      "labels": 44
+    }
+  }
+}

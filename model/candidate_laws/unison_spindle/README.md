@@ -40,6 +40,8 @@ drive could test those rates.
 · [Can one write carry both reports?](SPACING.md) · [A de Sitter sky](SHELL.md)
 · [Replay write 62](https://floatingpragma.ai/experiments/spindle-shell.html)
 · [What if the hand makes extra turns?](WINDING.md)
+· [Thermal noise](THERMAL.md) · [A paired reading](PARTNER.md)
+· [Does the measured field carry the impulse?](RECIPROCAL.md)
 
 ## 1 · What changes during settlement?
 
@@ -161,6 +163,25 @@ eight histories it changes the chance of any sign-based decision
 by at most 0.513 percentage points. A read at half a proper period
 would separate these clocks. The records lack that calibration.
 
+## Can one measured field account for the impulses and the noise?
+
+**2a · The response is visible.** On all 420 active writes, subtract
+the opening electric reading from the closing one and account for
+the measured loop force. The remaining impulse tracks the recorded
+load transfers. Its [measured gain](RECIPROCAL.md) is 1.152 where
+the native rule predicts one. No numerical forecast of the loop
+or physical distance enters this comparison.
+
+**The calibration matters.** A [paired oscillator](PARTNER.md)
+can explain quiet reports at rapid clock rates if the transfer
+drives just one member. Coupling it to the same combination the
+observers read predicts too little response. A single oscillator
+per mode can instead fit both tests with a sufficiently small
+supplied action. This finite reading shares the hand's modular
+increment for the free rotation. It still borrows the nonlinear
+drive, detector calibration and a choice of unmeasured turns.
+It leaves the physical clock and an expanding 3+1D reading open.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
@@ -177,6 +198,10 @@ python -B -m "$p.flight"
 python -B -m "$p.seal"
 python -B -m "$p.meeting" --recompute
 python -B -m "$p.radar"
+for part in thermal joint_meter extraction paired partner contact feedback reciprocal
+do
+  python -B -m "$p.$part"
+done
 python -B -m "$p.view" spindle.html
 python -B -m pytest -q model/candidate_laws/unison_spindle
 ~~~
