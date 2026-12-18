@@ -170,10 +170,10 @@ rule out exact agreement at any constant rate. Arbitrarily
 small shifts allow a common fast clock to reproduce every
 sign probability while keeping the home positions fixed.
 
-**Does the hand stop when repair ends?** The [local signs at
-seal](SEAL_RATES.md) distinguish continued motion of the hand
-from a frozen reading. The single loads alone challenge a
-common first-turn clock in travel and at rest within level 2.
+**Does the same rate fit travel and rest?** On two proposed
+routes within level 2, the single loads alone challenge a
+common rate within the first turn. This [rate comparison](SEAL_RATES.md)
+uses the same final signs as the delivery test above.
 For [two returning vacancies](SEAL_RETURNS.md) an additional
 turn restores the sign probabilities on the second placement.
 

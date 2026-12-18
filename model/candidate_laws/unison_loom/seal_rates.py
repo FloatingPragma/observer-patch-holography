@@ -1,70 +1,26 @@
-"""What can a Loom home read after its last active reset?"""
-from hashlib import sha256
+"""Compare waiting and delivery rates using the local Loom seal reader."""
 import json
 from math import comb
 
 import numpy as np
 
-from ..chime import ports
-from ..unison import versions
-from ..unison_dwell.read import receive
-from . import clock_fit as cf, reader
+from . import clock_fit as cf, seal_clock
 from .gap_clock import HASH
-from .law import HERE, BOOKINGS
 
 FIELDS = [('home', int), ('start', int), ('tail', int), ('delivery', int),
           ('charge', int), ('offset', float), ('cross', complex), ('plus', bool)]
 
 
-def local_terms(info, tape, active):
-    """Last silent interval at every home. Every exchange triggers a reset."""
-    mesh = reader.layout(info)
-    t = len(active)
-    start = np.where(active != 0, np.arange(1, t+1)[:, None], 0).max(axis=0)
-    # Once reset, each following active write is silent at this home.
-    # No incoming link matrix or propagated electric estimate is needed.
-    psi = np.tile(reader.RESET, (mesh.n, 1))
-    edge = np.empty((mesh.n, 3), int)
-    side = np.empty_like(edge)
-    edge[mesh.pair, mesh.slot] = np.arange(len(mesh.pair))[:, None]
-    side[mesh.pair, mesh.slot] = [1, -1]
-    generators = ports.H[mesh.port]
-    for k in range(t):
-        home = np.flatnonzero(start <= k)
-        for slot in range(3):
-            s = edge[home, slot]
-            z = side[home, slot]*np.sqrt(reader.S)/2*(tape['lo'][k, s]-tape['hi'][k, s])
-            pulse = reader.pulses(generators[s], z)
-            psi[home] = (pulse @ psi[home, :, None])[..., 0]
-    x = psi[:, 0]
-    y = np.where(np.arange(mesh.n) % 2, -1j, 1)*psi[:, 3]
-    return start, (abs(x)**2+abs(y)**2)/2, x.conj()*y
-
-
 def record(key):
-    raw = (HERE/'manifest.json').read_bytes()
-    if sha256(raw).hexdigest() != HASH:
-        raise ValueError('unknown release')
-    manifest = json.loads(raw)[key]
-    folder = HERE/'records'/key
-    for name in ['home.json', 'pass.npz', 'versions.npz']:
-        if sha256((folder/name).read_bytes()).hexdigest() != manifest['files'][name]:
-            raise ValueError('different booking')
-    info, tape, active, receipts = receive(folder)
-    if receipts != manifest['receipts']:
-        raise ValueError('different inbox')
-    with np.load(folder/'versions.npz', allow_pickle=False) as f:
-        book = dict(f)
-    versions.audit(info, tape, book)
-    t, n = active.shape
-    home = np.arange(n)
-    start, offset, cross = local_terms(info, tape, active)
-    result = np.empty(n, dtype=FIELDS)
-    result['home'], result['start'], result['tail'] = home, start, t-start
-    result['delivery'] = book['seal']-t
+    """Keep the charge and two intervals alongside each terminal sign."""
+    info, diff, reset, delay, bits = seal_clock.delivered(key)
+    age, offset, cross = seal_clock.design(info, diff, reset)
+    result = np.empty(len(age), dtype=FIELDS)
+    result['home'] = np.arange(len(age))
+    result['start'], result['tail'] = info['passes']-age, age
+    result['delivery'], result['plus'] = delay, bits > 0
     result['charge'] = np.array(info['final_loads'])-1
     result['offset'], result['cross'] = offset, cross
-    result['plus'] = book['hand'][book['seal']-1, home] > 0
     return result
 
 
@@ -232,7 +188,7 @@ def panel(rows, reference):
 def run():
     from .travel import RATE
 
-    data = {f'L{l}-{s}':record(f'L{l}-{s}') for l,s in BOOKINGS}
+    data = {k:record(k) for k in seal_clock.KEYS}
     smaller, rows = [np.concatenate([x for k,x in data.items() if k.startswith(level)])
                      for level in ['L1-', 'L2-']]
     single = rows[rows['charge'] == 0]

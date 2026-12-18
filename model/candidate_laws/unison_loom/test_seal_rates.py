@@ -3,23 +3,31 @@ import numpy as np
 import pytest
 from scipy.sparse.csgraph import shortest_path
 
-from ..chime import sphere
+from ..chime import ports, sphere
 from ..unison import versions
+from ..unison_dwell.read import receive
 from ..unison_weave import law as weave
+from .law import HERE
 from . import seal_rates as sc, seal_returns as sr, travel
 
 
 @pytest.fixture(scope='module')
 def books():
-    return {f'L{l}-{s}':sc.record(f'L{l}-{s}') for l,s in sc.BOOKINGS}
+    return {k:sc.record(k) for k in sc.seal_clock.KEYS}
 
 
 def test_local_checks_and_trigger_times(books):
     for key, rows in books.items():
-        folder = sc.HERE/'records'/key
-        info, _, _, receipts = sc.receive(folder)
+        folder = HERE/'records'/key
+        info, tape, _, receipts = receive(folder)
         with np.load(folder/'versions.npz', allow_pickle=False) as f:
             book = dict(f)
+        versions.audit(info, tape, book)
+        base = sc.seal_clock.read(key)
+        for field in ('home', 'plus', 'offset', 'cross'):
+            np.testing.assert_array_equal(rows[field], base[field])
+        np.testing.assert_array_equal(rows['delivery'], base['delay'])
+        np.testing.assert_array_equal(rows['tail'], base['age'])
         t = info['passes']
         # Reconstruct each arrival shell by graph distance, independently
         # of the inbox's flooding or the synchronous hash replay.
@@ -44,7 +52,7 @@ def test_local_checks_and_trigger_times(books):
 def test_silent_exposure_without_tail_reader(books):
     theta, beta = .47, .81
     for key, rows in books.items():
-        info, tape, _, _ = sc.receive(sc.HERE/'records'/key)
+        info, tape, _, _ = receive(HERE/'records'/key)
         t, n = info['passes'], len(rows)
         codes = sphere._codes(info).reshape(n, t, 3)
         _, order, index, port = weave.setup(info)
@@ -59,7 +67,7 @@ def test_silent_exposure_without_tail_reader(books):
             psi[:,3:] *= np.exp(-1j*theta)
             z = (tape['lo'][k]-tape['hi'][k])/(2*np.sqrt(3))
             c = np.expm1(1j*z)[:,None,None]
-            U = np.eye(5)+c*sc.ports.P[port]+c.conj()*sc.ports.Q[port]
+            U = np.eye(5)+c*ports.P[port]+c.conj()*ports.Q[port]
             for ids,i,j,_,_ in layers:
                 gates = U[index[ids]]
                 psi[i] = (gates @ psi[i,:,None])[...,0]

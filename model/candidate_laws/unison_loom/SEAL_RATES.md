@@ -16,10 +16,16 @@ conversion from deliveries to proper time remain hypotheses.
 [Two returning vacancies](SEAL_RETURNS.md) show how an
 additional whole turn can change the answer.
 
-[Local reader](seal_rates.py) · [Travel comparison](seal_returns.py)
+[Local reader](seal_clock.py) · [Rate comparison](seal_rates.py)
+· [Travel comparison](seal_returns.py)
 · [Checks](test_seal_rates.py) · [Finite algebra](SealRates.lean)
 
 ## 1 · What is available at each home?
+
+These are the same 1,600 local signs as in the
+[flight and waiting comparison](SEAL.md). The two tests share
+one reader. Count each sign once. Here the question is whether
+the rate inferred at rest also accounts for the travelling hands.
 
 Use all eight [Loom settlements](manifest.json), manifest SHA-256
 `e3258697510fb6aa50601e39b25d72e198b694b72623e49ffa0cb7fb54b80902`.
