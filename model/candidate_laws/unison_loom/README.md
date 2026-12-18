@@ -14,6 +14,14 @@ field evolution.
 
 ## What can each observer see?
 
+**Does the clock run during final delivery?** Home 42 on
+L2-8093 [reads minus](SEAL.md) where a stopped ideal hand
+must read plus. Under one clock calibration the final signs
+and a five-contact return to 0 leave [over half a delivery
+step](SEAL_RANGE.md) for delay beyond a uniform flight.
+With waiting, a steady and an expanding chart both fit
+these timings. [Replay any of the 1,600 local readings](SEAL.md#replay-a-local-measurement).
+
 **Can a relay change the answer a sender receives?**
 On L2-6093 home 26 records two [replies through 30](ANSWERS.md)
 around the same six contacts in opposite directions. Each
@@ -626,4 +634,5 @@ lake env lean ../model/candidate_laws/unison_loom/PolarityClock.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalRate.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalOptical.lean
 lake env lean ../model/candidate_laws/unison_loom/Exchange.lean
+lake env lean ../model/candidate_laws/unison_loom/SealClock.lean
 ~~~
