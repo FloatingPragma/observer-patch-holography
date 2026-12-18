@@ -43,6 +43,9 @@ drive could test those rates.
 · [Thermal noise](THERMAL.md) · [A paired reading](PARTNER.md)
 · [Does the measured field carry the impulse?](RECIPROCAL.md)
 · [Two inboxes test expansion](INBOXES.md)
+· [A field inside the observer's sky](HORIZON.md)
+· [Do both horizons fit?](OUTGOING.md)
+· [Quantum current noise](NULL_CURRENT.md)
 
 ## 1 · What changes during settlement?
 
@@ -200,6 +203,24 @@ limits](ACTION_CLOCK.md) constrain the clock rate relative to
 the public action. A [three-pulse comparison](PULSE_CLOCK.md)
 could measure that action with additional controls.
 
+## How much of a three-dimensional world can a receiver reconstruct?
+
+On the eight [settled histories](manifest.json) the transfers
+and measured loop force predict the cumulative electric reports.
+A [transparent shell](SHELL_WAVE.md) forgets the pulses too soon.
+Taking those reports as [incoming data](HORIZON.md) instead lets
+observer 0 calculate a regular field in a ball. In three of four
+larger histories a fixed missing spatial direction fails the
+gradient and Hessian test at the proposed hand rate. Flat geometry
+also fits the measurements. The ball and its clock are conditional.
+
+Treating the second electric measurement as the [outgoing
+field](OUTGOING.md) at that same label fails at the hand rate.
+The [current fluctuations](NULL_CURRENT.md) fit for a small
+supplied normalization. A classical description still gives the
+same readings. The experiment bounds the squared incoming signal,
+leaving its gravitational response open.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
@@ -216,7 +237,8 @@ python -B -m "$p.flight"
 python -B -m "$p.seal"
 python -B -m "$p.meeting" --recompute
 python -B -m "$p.radar"
-for part in thermal joint_meter extraction paired partner contact feedback reciprocal inboxes
+for part in thermal joint_meter extraction paired partner contact feedback reciprocal inboxes \
+    boundary shell_wave memory_range incoming horizon outgoing null_current
 do
   python -B -m "$p.$part"
 done

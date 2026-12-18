@@ -168,3 +168,54 @@ theorem de_sitter (h t d L : ℝ) (pos : 0 < h) :
 assert_no_sorry two_deliveries
 assert_no_sorry de_sitter
 end Spindle.Inbox
+
+namespace Spindle.Incoming
+
+/-- A lower confidence limit for a projected electric increment implies a
+lower limit on the squared mean signal. The one-sided detector error bound
+is a premise. No stress, area response or gravity is inferred here. -/
+theorem signal_power {n : ℕ} (w current : Fin n → ℝ)
+    (reading error : ℝ)
+    (calibrated : reading - ∑ i, w i * current i ≤ error)
+    (positive : error ≤ reading) :
+    (reading - error)^2 ≤ (∑ i, (w i)^2) * (∑ i, (current i)^2) := by
+  have hp : 0 ≤ reading - error := sub_nonneg.mpr positive
+  have bound : reading - error ≤ ∑ i, w i * current i := by linarith
+  exact (pow_le_pow_left₀ hp bound 2).trans
+    (Finset.sum_mul_sq_le_sq_mul_sq Finset.univ w current)
+
+/-- Even choosing every tap after seeing the reports cannot evade the
+projected discrepancy. The error bound must be valid for the true taps. -/
+theorem lag_exclusion {n : ℕ} (B tap : Fin n → ℝ)
+    (reading error gain : ℝ) (bounded : ∀ i, |tap i| ≤ gain)
+    (measured : reading - ∑ i, tap i * B i ≤ error)
+    (gap : gain * (∑ i, |B i|) + error < reading) : False := by
+  have high : (∑ i, tap i * B i) ≤ gain * ∑ i, |B i| := by
+    rw [Finset.mul_sum]
+    refine Finset.sum_le_sum fun i _ => (le_abs_self _).trans ?_
+    rw [abs_mul]
+    exact mul_le_mul_of_nonneg_right (bounded i) (abs_nonneg _)
+  linarith
+
+assert_no_sorry signal_power
+assert_no_sorry lag_exclusion
+
+/-- Equal incoming and outgoing electric means give tail moments c-u and
+c-v at successive labels. A pulse that keeps its sign has a normalized
+moment between q = exp(-K) and one. The same c must meet every interval. -/
+theorem common_midpoint (c u v m q : ℝ) (positive : q < 1)
+    (low : q ≤ m) (high : m ≤ 1)
+    (propagate : c-u = m*(v-u) + q*(c-v)) :
+    |u+v-2*c| ≤ |v-u| := by
+  have bound : |1+q-2*m| ≤ 1-q := abs_le.mpr ⟨by linarith, by linarith⟩
+  have eq : (1-q)*(u+v-2*c) = (1+q-2*m)*(v-u) := by
+    linear_combination -2 * propagate
+  have hq : 0 < 1-q := by linarith
+  apply le_of_mul_le_mul_left _ hq
+  calc
+    (1-q) * |u+v-2*c| = |(1-q)*(u+v-2*c)| := by rw [abs_mul, abs_of_pos hq]
+    _ = |1+q-2*m| * |v-u| := by rw [eq, abs_mul]
+    _ ≤ _ := mul_le_mul_of_nonneg_right bound (abs_nonneg _)
+
+assert_no_sorry common_midpoint
+end Spindle.Incoming
