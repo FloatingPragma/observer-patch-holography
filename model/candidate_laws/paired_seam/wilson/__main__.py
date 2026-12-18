@@ -5,11 +5,12 @@ import json
 from pathlib import Path
 
 from ...reciprocal_seam_v5.spheres import PINS
-from ...reciprocal_seam_v6.geometry import load_sphere
+from ...reciprocal_seam_v6.geometry import build_wilson_dirac, load_sphere
 from .axes import observe, reconstruct
 from .exchange import compare
 from .reader import infer
 from .source import band_check, launch, tally
+from .stationarity import bounds
 
 
 def supplied(level):
@@ -27,7 +28,10 @@ def calculate(level, step, error=1e-8):
     for control in (0, supplied(level), 2, 4):
         counts = tally(launch(g, control, step=step))
         data[str(control)] = {"counts": counts, "reading": infer(counts, error)}
+    d = build_wilson_dirac(g)
+    sea = {str(m): bounds(d, g["cell_area"], m) for m in (0, supplied(level))}
     return {"level": level, "sha256": PINS["levels"][str(level)]["archive"],
+            "half_filled_release": {"load_bound": 1, "bounds": sea},
             "origin": 0, "source_step": step, "absolute_error": error, "interventions": data}
 
 

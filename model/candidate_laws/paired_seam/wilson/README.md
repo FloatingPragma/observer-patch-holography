@@ -254,3 +254,181 @@ The [controls](test_axes.py) also change the home, level and sign,
 perturb the frequencies and reject six identical positive traces.
 These measurements separate this particular alignment error from
 a uniform parity intervention. They leave the sign undetermined.
+
+## Can a density penalty sustain the massive preparation?
+
+**No, for the following trial on the Wilson carrier.** The observers
+can detect a change even if the parity phase varies randomly between
+launches. A separate local rotation also gives a competitor with
+strictly lower energy at unchanged load. Both conclusions concern
+a specified filled band. Neither excludes a gap in a different
+interacting state.
+
+### 1 · The release
+
+Use $n$ homes and one global charge block. Write $X,Y,Z$ for parity,
+$S$ for the spin sign and $J(A)=c^\dagger A c$ for the sum over
+orbitals. Fill the $2n$ negative orbitals of
+
+$$
+ k_M=Z\otimes D + M X\otimes I
+$$
+
+with the clock bit initially zero. This supplies a Slater determinant
+with one-body projector
+
+$$
+ P=\tfrac12(I-Z\otimes U-X\otimes V),\qquad
+ R=(D^2+M^2 I)^{-1/2},\quad U=DR,\quad V=MR.
+$$
+
+One can rotate $X$ by any common phase about $Z$ on each preparation.
+The trial uses the scalar ansatz of the
+[v6 gap calculation](../../reciprocal_seam_v6/research/mass/README.md).
+Its parameter $M$ only prepares the state. Release under
+
+$$
+ H=J(k_0)+\sum_x \mu_x(N_x-2)^2
+$$
+
+plus the colour conversion clock on every orbital. Count both clock
+values in the number $N_x$ and in each matter comparison. The clock
+rotation commutes with these terms and factors out. In its rotating
+frame the unused clock sector stays empty. This leaves four active
+modes per home. The theorem concerns continuous transport, full
+enrollment and no link dynamics.
+
+### 2a · A comparison independent of the preparation phase
+
+Every home measures the difference of the two parity occupations
+on a chosen axis for each spin. Zero includes both empty and full.
+Let $F_{A,u}=J(A\otimes\Pi_u)/n$ be the average signed count on
+axis $A$ for spin $u$. Here $\Pi_u$ selects that spin at all homes.
+On half the preparations multiply the $Y$ average for up by the $X$
+average for down. On the other half exchange axes and negate the
+product. The mean is the expectation of
+
+$$
+ Q=\tfrac12(F_{Y,\uparrow}F_{X,\downarrow}
+             -F_{X,\uparrow}F_{Y,\downarrow}).
+$$
+
+Choose the setting independently of the preparation. This determinant
+is invariant under a common rotation of the two axes.
+All the number terms commute with $Q$. At release the held preparation
+is stationary under $J(k_M)$, so
+
+$$
+ \frac{d\langle Q\rangle}{ds}(0)
+ =-iM\langle[J(X),Q]\rangle
+ =M\langle F_{Z,\uparrow}F_{X,\downarrow}
+          -F_{X,\uparrow}F_{Z,\downarrow}\rangle.
+$$
+
+For disjoint spin blocks the product of two counts in the initial
+Slater determinant has mean
+$\mathrm{tr}(PA)\mathrm{tr}(PB)-\mathrm{tr}(PAPB)$ before normalization.
+The exchange terms in the last difference agree. In either order the
+parity trace of $A C B D'$ for $A,B=Z,X$ and $C,D'$ drawn from
+$Z,X$ is two if $C,D'$ differ and zero otherwise. The off-diagonal
+spin blocks of $P$ contain just these two parity matrices.
+The remaining products give
+
+$$
+ \frac{M}{2n^2}
+ [\mathrm{tr}(S U)\mathrm{tr}(V)-\mathrm{tr}(U)\mathrm{tr}(S V)]
+ =\frac{M^2}{2n^2}\mathrm{tr}(W R)\mathrm{tr}(R),\qquad
+ W=(SD+DS)/2 .
+$$
+
+Indeed spin exchange followed by complex conjugation takes $D$ to
+$-D$, hence $\mathrm{tr}(U)=0$. Cyclicity gives
+$\mathrm{tr}(S U)=\mathrm{tr}(W R)$. In the Wilson operator the
+spin-changing derivative cancels from $W$. What remains is a positive
+sum of weighted squared spin transport differences. Thus for $M\ne0$
+and $W\ne0$ the derivative is **strictly positive**. The initial mean
+itself is zero by the same count identity. Only initial moments use
+the determinant formula. The evolution includes the full density cost.
+The slope holds for any finite function of the home numbers.
+
+There is a necessary test even without the Slater assumption. At
+fixed phase, the signed difference of the two spin readings on the
+$Y$ axis measures $J(Y\otimes S)/n$. Its derivative is exactly
+$2\langle J(X\otimes W)\rangle/n$ by the same commutator.
+Thus every stationary state has zero Wilson-weighted $X$ response,
+and likewise for $Y$ by rotation. In particular a one-body parity
+coherence of fixed sign in the eigenbasis of $W$ must vanish on all
+positive Wilson eigenvalues. Opposite signs on different modes can
+cancel. A random phase can also hide the single-hand response,
+which is why the joint test above matters.
+
+### A bound using just two traces of squared transport
+
+The [calculation](stationarity.py) uses sparse products. Put
+$b=\mathrm{tr}(D^2)/(2n)$, $c=\mathrm{tr}(WD^2)/\mathrm{tr}(W)$ and
+$d=\max_i\sum_j|D_{ij}|$. Convexity of $(t+M^2)^{-1/2}$ under the
+uniform and Wilson-weighted spectral measures bounds the slope below by
+
+$$
+ a=\frac{M^2\mathrm{tr}(W)}
+         {n\sqrt{b+M^2}\sqrt{c+M^2}} .
+$$
+
+For the quadratic load with $|\mu_x|\le\mu$ the absolute second
+derivative is bounded by $B=16d^2+48\mu d$. To see this, each hand
+has norm at most one. Under kinetic evolution its first two derivatives
+have norms at most $2d$ and $4d^2$. The one-body commutator multiplies
+trace norm by at most $2d$. The initial hand before dividing by $n$
+has trace norm $2n$, and a traceless Hermitian matrix lifts to an
+occupation operator of norm half its trace norm. The product rule
+gives $16d^2$. Only the commutator of the load with the first
+derivative remains. Each move changes the cost by at most $6\mu$.
+Each spin hand selects $2n$ rows or columns of the kinetic matrix,
+so the sum of absolute coefficients in its derivative is at most
+$4d$ after normalization. Two hands give the other $48\mu d$.
+
+The homes also count clock outcomes along the negative $Y$ axis
+of the **clock bit**. The excess probability over one half is
+$r=\sin(2\sqrt{17}s)/(2\sqrt{17})$. On its supplied first rising
+arc $r\le s\le\pi r/2$. For a measured interval $[l,h]$ evaluate
+$a s-B s^2/2$ at $l$ and $\pi h/2$. The smaller result bounds the
+increase in the mean product from below. The table uses $\mu=1$
+and accepts $r$ within ten percent of $a/B$. The release uses the
+three rounded study settings above.
+
+| Level | Slope exceeds | Clock target, approximate | Mean increase exceeds | Energy saving per home exceeds |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 0.00931 | $1.527\times10^{-6}$ | $3.34\times10^{-9}$ | 0.00392 |
+| 2 | 0.00929 | $3.257\times10^{-7}$ | $7.11\times10^{-10}$ | 0.00387 |
+| 3 | 0.00941 | $5.359\times10^{-8}$ | $1.18\times10^{-10}$ | 0.00384 |
+
+These are predictions on calculated means. To resolve the increase
+the sum of the two product errors must fall below it. A shot gives one
+value in $[-1,1]$ for the whole sphere. The homes within a shot need
+not be independent. For $k$ independent preparations per setting and
+$m$ simultaneous means, a sufficient absolute error at risk $\alpha$
+is $\sqrt{2\log(2m/\alpha)/k}$. The small bounds can make a direct
+counting experiment impractical.
+
+### A second check without timing
+
+At fixed phase rotate each occupied orbital by
+$\exp(-i\theta\,Y\otimes S/2)$. The rotation preserves each local
+load distribution and commutes with the spin-changing derivative.
+It sends the Wilson energy operator in the rotated expectation to
+$(Z\otimes S)\cos\theta\,W-X\sin\theta\,W$. The trial has
+$\langle J(X\otimes W)\rangle=-M\,\mathrm{tr}(RW)$ and
+$|\langle J(Z\otimes S W)\rangle|\le\mathrm{tr}(W)$.
+For $t=M/\sqrt{c+M^2}$ choose $\theta=-\arctan t$.
+The energy saving is at least
+$\mathrm{tr}(W)(\sqrt{1+t^2}-1)$. The comparison can be made before
+randomizing the phase. It is an energy bound in the declared
+generator units.
+
+The [independent calculation](test_stationarity.py) propagates the
+full four-particle sector of a two-home example and checks both
+inequalities. Removing the Wilson term kills the slope. Holding
+the trial with its imposed mixing and no load also gives no drift.
+A stationary interacting alternative must pass the product test
+on its own records. A root of the scalar gap equation alone does
+not provide those records.
