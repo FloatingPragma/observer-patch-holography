@@ -29,11 +29,12 @@ separately constrain the step. On level 3, home 0 can
 [locate a reply](RANGING.md) among 1,920 edges using its own record
 and compare its clock with the responding home.
 
-The paired calculation uses a common noise history. With separate
-settlements the observers can [set both scales](STANDARDS.md)
+With separate settlements the observers can [set both scales](STANDARDS.md)
 including calibration uncertainty. They can also [read the replies](SINGLE.md)
 from one complete calibration launch. A short calibration gives
-false returns in all four trials.
+false returns in all four trials. The [force comparison](RESONANCE.md)
+finds a restoring response consistent with the pin alone on all six
+reserved launches at levels 2 to 4.
 
 ## 1 · What enters the comparison
 
