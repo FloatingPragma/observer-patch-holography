@@ -32,12 +32,7 @@ def states(s):
 def main(level, seed=None, n_eq=200_000, n_pair=20_000, n_kick=20_000):
     seed = 1800 + level if seed is None else seed
     t0 = time.time()
-    import os, pickle
-    pk = f"/private/tmp/claude-501/s/798912977951/scratchpad/hush/settled_L{level}.pkl"
-    if os.path.exists(pk) and seed == 1800 + level:
-        s = pickle.load(open(pk, "rb"))
-    else:
-        s = settle_sphere(level, seed)
+    s = settle_sphere(level, seed)
     n, _ = memory.occupation(s.w, s.G)
     print(f"L{level} seed {seed}: rest at round {s.rest_round}, settled at round {s.settled_round}, "
           f"dwell {s.bank.tau}, {s.bank.n} qubits per corner, excess quanta mean {n.mean():.5f} "
