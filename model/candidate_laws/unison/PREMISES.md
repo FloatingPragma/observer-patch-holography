@@ -33,7 +33,7 @@ At the input, a thermal oscillator of mean occupation one minimizes divergence t
 
 ## 2a → 2b · Which implication survives
 
-The field theorem reconstructs ordered correlations for **fixed smooth tests** under the stated calibration and ordered limits. The [two-reading lemma](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1043) is applicable to that limiting field. For example, for real smooth tests f,g and D = ⟨φ(f)φ(g)⟩, Wick ordering each variable with its own variance gives
+The [finite probability bound](RECORD_LAW.md) covers every event on a calibrated subset of the reports, with a separate test of the frozen control. The field theorem reconstructs ordered correlations for **fixed smooth tests** under the stated calibration and ordered limits. The [two-reading lemma](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1043) is applicable to that limiting field. For example, for real smooth tests f,g and D = ⟨φ(f)φ(g)⟩, Wick ordering each variable with its own variance gives
 
     ⟨α(f) α(g)⟩ = 4 D²,    ⟨β(f) β(g)⟩ = 128 π² D⁴,    ⟨α(f) β(g)⟩ = 0,
 
