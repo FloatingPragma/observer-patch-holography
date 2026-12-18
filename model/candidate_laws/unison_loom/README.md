@@ -66,6 +66,13 @@ clock calibration from levels 1 to 2 through one turn per period.
 Two extra turns and changed motion fit exactly. Home endpoints
 alone give little constraint.
 
+**Does the hand stop when repair ends?** The [local signs at
+seal](SEAL_CLOCK.md) distinguish continued motion of the hand
+from a frozen reading. The single loads alone challenge a
+common first-turn clock in travel and at rest within level 2.
+For [two returning vacancies](SEAL_RETURNS.md) an additional
+turn restores the sign probabilities on the second placement.
+
 **When can the observer tell two openings apart?** The [decision
 times](DELAYS.md) recover the carrier's three slow directions from
 the loop reports. Eleven detectors predict the twelfth with an
