@@ -1,0 +1,1581 @@
+{
+  "law": "Unison Dwell, enabled, no launch",
+  "runs": [
+    {
+      "level": 1,
+      "seed": 1802,
+      "passes": 61,
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 61,
+          "last_receipt": 72,
+          "seal": 73,
+          "active_sha256": "6563fc55eaddb9add028fef933c76fb36b0501516b7527ef48694b1ba82d418f",
+          "local_sha256": "5d9d89547c9544f7ff2b1a5e5b51bbe51d3cf68df7af3ab3a2f98483fc3a203c"
+        },
+        "last": {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 61,
+          "last_receipt": 72,
+          "seal": 73,
+          "active_sha256": "6563fc55eaddb9add028fef933c76fb36b0501516b7527ef48694b1ba82d418f",
+          "local_sha256": "b1614311b6a3fc9bee8e5d673aa3840c7b6f854af5ec9af1f8f96ce4ca950d4f"
+        }
+      },
+      "motifs": [
+        {
+          "homes": [
+            22,
+            76,
+            23,
+            21
+          ],
+          "opening": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            68,
+            40,
+            70
+          ],
+          "end": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "dest": 2,
+          "moved": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "seed": 2802,
+      "passes": 3,
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 3,
+          "last_receipt": 14,
+          "seal": 15,
+          "active_sha256": "f28729042565604addcf45e8a1fd3f112c6aba38328e5f1fbc59d800345d2e5a",
+          "local_sha256": "59f1b70d03b8b3344a3c10088fd51354abeb9b144732cf862fd7c6eb9da44dd4"
+        },
+        "last": {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 3,
+          "last_receipt": 14,
+          "seal": 15,
+          "active_sha256": "f28729042565604addcf45e8a1fd3f112c6aba38328e5f1fbc59d800345d2e5a",
+          "local_sha256": "b7be1bf70fd6964d1da84d8f2255914b9137c4422406e43e9f7038a8680f8405"
+        }
+      },
+      "motifs": [
+        {
+          "homes": [
+            21,
+            23,
+            62,
+            63
+          ],
+          "opening": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            30,
+            40,
+            12
+          ],
+          "end": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "dest": 3,
+          "moved": [
+            0,
+            1
+          ]
+        },
+        {
+          "homes": [
+            36,
+            74,
+            39,
+            37
+          ],
+          "opening": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            52,
+            40
+          ],
+          "end": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "seed": 3802,
+      "passes": 5,
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 5,
+          "last_receipt": 16,
+          "seal": 17,
+          "active_sha256": "02845444de876de2b6562c6f6d154c4a892c824251c2c41af0933785e1314d59",
+          "local_sha256": "5524c053c39db36bd87ce3cadeda1b794315077fdf4d8d2f9eabcfb59ff34b6e"
+        },
+        "last": {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 5,
+          "last_receipt": 16,
+          "seal": 17,
+          "active_sha256": "02845444de876de2b6562c6f6d154c4a892c824251c2c41af0933785e1314d59",
+          "local_sha256": "cd9ae3f8b431a0cd0e1e1447bcba21fcf2b5d572df06633b4aff0a54edf11daf"
+        }
+      },
+      "motifs": [
+        {
+          "homes": [
+            14,
+            32,
+            17,
+            19
+          ],
+          "opening": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            30,
+            40,
+            10
+          ],
+          "end": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "dest": 2,
+          "moved": [
+            0,
+            0
+          ]
+        },
+        {
+          "homes": [
+            38,
+            72,
+            39,
+            37
+          ],
+          "opening": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            30,
+            40
+          ],
+          "end": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "dest": 1,
+          "moved": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "seed": 41002,
+      "passes": 7,
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 7,
+          "last_receipt": 18,
+          "seal": 19,
+          "active_sha256": "ca44499f3016ce9dbaa2a4a7f8461f9c51aca04e2c462f356f1fa0adfd159f82",
+          "local_sha256": "17d2ef4ebda864c4fdd00d32ae9e25ffdd957b3d8881f1bb8e90617f06b488a4"
+        },
+        "last": {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 7,
+          "last_receipt": 18,
+          "seal": 19,
+          "active_sha256": "ca44499f3016ce9dbaa2a4a7f8461f9c51aca04e2c462f356f1fa0adfd159f82",
+          "local_sha256": "1468b082bb7b1f13800a8d7ddeafbec77a199b7496da25a68b662ab9def587c2"
+        }
+      },
+      "motifs": [
+        {
+          "homes": [
+            1,
+            18,
+            25,
+            66
+          ],
+          "opening": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            52,
+            40
+          ],
+          "end": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            42,
+            43,
+            60,
+            26
+          ],
+          "opening": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            68,
+            40,
+            70
+          ],
+          "end": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "dest": 2,
+          "moved": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "seed": 1803,
+      "passes": 65,
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 65,
+          "last_receipt": 88,
+          "seal": 89,
+          "active_sha256": "34626314c9e2a9cc4029eb88e702aa3d980ab8948012b359f14ebf8cc70180fe",
+          "local_sha256": "f52a58baa408f922d8c54f4c6357f8df8cffe3ab4197f90fd3e7fdb0b5f29ecb"
+        },
+        "last": {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 65,
+          "last_receipt": 86,
+          "seal": 87,
+          "active_sha256": "34626314c9e2a9cc4029eb88e702aa3d980ab8948012b359f14ebf8cc70180fe",
+          "local_sha256": "678dad176843d137cfee72397f2916512f19216da2ff408762607f0eb0ab0433"
+        }
+      },
+      "motifs": [
+        {
+          "homes": [
+            37,
+            39,
+            150,
+            156
+          ],
+          "opening": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "group": "outside_tip",
+          "event_codes": [
+            40,
+            40,
+            50
+          ],
+          "end": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "dest": 3,
+          "moved": [
+            0,
+            0
+          ]
+        },
+        {
+          "homes": [
+            84,
+            20,
+            87,
+            85
+          ],
+          "opening": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            68,
+            40,
+            68
+          ],
+          "end": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "dest": 3,
+          "moved": [
+            0,
+            1
+          ]
+        },
+        {
+          "homes": [
+            94,
+            89,
+            95,
+            92
+          ],
+          "opening": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            10,
+            12,
+            40
+          ],
+          "end": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "dest": 1,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            97,
+            10,
+            99,
+            98
+          ],
+          "opening": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "group": "central",
+          "event_codes": [
+            28,
+            0,
+            28
+          ],
+          "end": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "dest": 3,
+          "moved": [
+            0,
+            1
+          ]
+        },
+        {
+          "homes": [
+            104,
+            107,
+            240,
+            168
+          ],
+          "opening": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            52,
+            40
+          ],
+          "end": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            124,
+            113,
+            127,
+            126
+          ],
+          "opening": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            52,
+            40
+          ],
+          "end": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            132,
+            135,
+            296,
+            144
+          ],
+          "opening": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            30,
+            40
+          ],
+          "end": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "dest": 1,
+          "moved": [
+            0,
+            0
+          ]
+        },
+        {
+          "homes": [
+            212,
+            200,
+            292,
+            295
+          ],
+          "opening": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            28,
+            40
+          ],
+          "end": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "seed": 2803,
+      "passes": 65,
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 65,
+          "last_receipt": 88,
+          "seal": 89,
+          "active_sha256": "790edb4fe0fad133446d185484813e87bccc87978c18a94b4406f9268ef28d64",
+          "local_sha256": "b80824a194808231683f00a4caa7d7e56c18bcc8bd7a4872fa7e36b88306b161"
+        },
+        "last": {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 65,
+          "last_receipt": 86,
+          "seal": 87,
+          "active_sha256": "790edb4fe0fad133446d185484813e87bccc87978c18a94b4406f9268ef28d64",
+          "local_sha256": "d9fb602172e8ea5741295987cee1812a510ce666922081ec758b91a45c087689"
+        }
+      },
+      "motifs": [
+        {
+          "homes": [
+            30,
+            25,
+            31,
+            28
+          ],
+          "opening": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            52,
+            40
+          ],
+          "end": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            32,
+            48,
+            35,
+            34
+          ],
+          "opening": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            52,
+            40
+          ],
+          "end": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            114,
+            115,
+            126,
+            121
+          ],
+          "opening": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "group": "outside_tip",
+          "event_codes": [
+            40,
+            40,
+            30
+          ],
+          "end": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "dest": 3,
+          "moved": [
+            0,
+            0
+          ]
+        },
+        {
+          "homes": [
+            153,
+            290,
+            155,
+            152
+          ],
+          "opening": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            28,
+            12,
+            40
+          ],
+          "end": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "dest": 1,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            196,
+            199,
+            276,
+            120
+          ],
+          "opening": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            10,
+            12,
+            40
+          ],
+          "end": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "dest": 1,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            210,
+            225,
+            211,
+            209
+          ],
+          "opening": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            10,
+            12,
+            40
+          ],
+          "end": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "dest": 1,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            212,
+            215,
+            292,
+            295
+          ],
+          "opening": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            52,
+            68,
+            40
+          ],
+          "end": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "dest": 1,
+          "moved": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "seed": 3803,
+      "passes": 134,
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 134,
+          "last_receipt": 157,
+          "seal": 158,
+          "active_sha256": "f1189e193268dfe5caf2a55b979e9f02934e01c86711bf7bb80a3f653427b216",
+          "local_sha256": "5d5f3e63599a84039708216b10e634fb96199c1bfcc241b094ee0399ccc5bb98"
+        },
+        "last": {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 134,
+          "last_receipt": 155,
+          "seal": 156,
+          "active_sha256": "f1189e193268dfe5caf2a55b979e9f02934e01c86711bf7bb80a3f653427b216",
+          "local_sha256": "a18363be67a2d53fc83bb8b4cce28a665ec3f2324cf37fcde892a8490db4b8c8"
+        }
+      },
+      "motifs": [
+        {
+          "homes": [
+            1,
+            66,
+            12,
+            15
+          ],
+          "opening": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "group": "outside_tip",
+          "event_codes": [
+            40,
+            40,
+            50
+          ],
+          "end": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "dest": 3,
+          "moved": [
+            0,
+            0
+          ]
+        },
+        {
+          "homes": [
+            58,
+            129,
+            61,
+            53
+          ],
+          "opening": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            70,
+            70,
+            40
+          ],
+          "end": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            0,
+            0
+          ]
+        },
+        {
+          "homes": [
+            114,
+            126,
+            265,
+            270
+          ],
+          "opening": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            28,
+            10,
+            40
+          ],
+          "end": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            0,
+            0
+          ]
+        },
+        {
+          "homes": [
+            137,
+            274,
+            142,
+            130
+          ],
+          "opening": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "group": "outside_tip",
+          "event_codes": [
+            40,
+            40,
+            28
+          ],
+          "end": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "dest": 2,
+          "moved": [
+            0,
+            1
+          ]
+        },
+        {
+          "homes": [
+            149,
+            314,
+            151,
+            148
+          ],
+          "opening": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            30,
+            40
+          ],
+          "end": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "dest": 1,
+          "moved": [
+            0,
+            0
+          ]
+        },
+        {
+          "homes": [
+            162,
+            174,
+            163,
+            161
+          ],
+          "opening": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "group": "outside_tip",
+          "event_codes": [
+            40,
+            40,
+            52
+          ],
+          "end": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "dest": 2,
+          "moved": [
+            0,
+            1
+          ]
+        },
+        {
+          "homes": [
+            228,
+            308,
+            231,
+            229
+          ],
+          "opening": [
+            1,
+            1,
+            1,
+            0
+          ],
+          "group": "outside_tip",
+          "event_codes": [
+            40,
+            40,
+            28
+          ],
+          "end": [
+            1,
+            1,
+            0,
+            1
+          ],
+          "dest": 2,
+          "moved": [
+            0,
+            1
+          ]
+        },
+        {
+          "homes": [
+            234,
+            237,
+            305,
+            307
+          ],
+          "opening": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            10,
+            10,
+            40
+          ],
+          "end": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "seed": 41003,
+      "passes": 93,
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 93,
+          "last_receipt": 116,
+          "seal": 117,
+          "active_sha256": "40a733f08d5b4933e95b5ce55e95afabf4746cd079af88b90666aa07e008d154",
+          "local_sha256": "af0b96d58972e49e9e16afaff22036b5385330d233a42668ceebecbb19907bac"
+        },
+        "last": {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 93,
+          "last_receipt": 114,
+          "seal": 115,
+          "active_sha256": "40a733f08d5b4933e95b5ce55e95afabf4746cd079af88b90666aa07e008d154",
+          "local_sha256": "c8ce7b08fe457efaa94929bbbd0c655bcdd2c1f3afc15dd656e020f01aa409d0"
+        }
+      },
+      "motifs": [
+        {
+          "homes": [
+            40,
+            43,
+            144,
+            296
+          ],
+          "opening": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            52,
+            40
+          ],
+          "end": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            114,
+            265,
+            115,
+            113
+          ],
+          "opening": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            52,
+            40
+          ],
+          "end": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            148,
+            151,
+            312,
+            80
+          ],
+          "opening": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            52,
+            40
+          ],
+          "end": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "dest": 0,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            153,
+            158,
+            290,
+            302
+          ],
+          "opening": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "group": "outside_tip",
+          "event_codes": [
+            40,
+            40,
+            50
+          ],
+          "end": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "dest": 3,
+          "moved": [
+            0,
+            0
+          ]
+        },
+        {
+          "homes": [
+            192,
+            176,
+            195,
+            193
+          ],
+          "opening": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            52,
+            68,
+            40
+          ],
+          "end": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "dest": 1,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            202,
+            273,
+            203,
+            201
+          ],
+          "opening": [
+            1,
+            1,
+            2,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            52,
+            68,
+            40
+          ],
+          "end": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "dest": 1,
+          "moved": [
+            1,
+            0
+          ]
+        },
+        {
+          "homes": [
+            237,
+            229,
+            239,
+            236
+          ],
+          "opening": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "group": "outside_tip",
+          "event_codes": [
+            0,
+            0,
+            10
+          ],
+          "end": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "dest": 3,
+          "moved": [
+            0,
+            0
+          ]
+        },
+        {
+          "homes": [
+            256,
+            184,
+            259,
+            257
+          ],
+          "opening": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "group": "inside_tip",
+          "event_codes": [
+            40,
+            30,
+            40
+          ],
+          "end": [
+            1,
+            0,
+            1,
+            1
+          ],
+          "dest": 1,
+          "moved": [
+            0,
+            0
+          ]
+        },
+        {
+          "homes": [
+            269,
+            261,
+            271,
+            270
+          ],
+          "opening": [
+            2,
+            1,
+            1,
+            1
+          ],
+          "group": "central",
+          "event_codes": [
+            68,
+            40,
+            68
+          ],
+          "end": [
+            1,
+            1,
+            1,
+            2
+          ],
+          "dest": 3,
+          "moved": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "slot_order": [
+    "inside_centre",
+    "inside_tip",
+    "outside_centre",
+    "outside_tip"
+  ],
+  "sign_enumeration_by_start": [
+    [
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      4,
+      4,
+      0,
+      0
+    ],
+    [
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      4,
+      4
+    ]
+  ],
+  "measured_classes": {
+    "central": {
+      "n": 17,
+      "destinations": [
+        3,
+        7,
+        3,
+        4
+      ],
+      "moves": [
+        7,
+        4
+      ],
+      "expected_destinations": [
+        4.25,
+        4.25,
+        4.25,
+        4.25
+      ],
+      "central_side_fair_tail": 0.629058837890625,
+      "terminal_transfer_fair_tail": 0.332305908203125,
+      "predicted_outside_nats": 0.34657359027997264,
+      "from_outer_moves_nats": 0.3261869084987978,
+      "outer_standard_error_nats": 0.14559002883573874
+    },
+    "inside_tip": {
+      "n": 14,
+      "destinations": [
+        10,
+        4,
+        0,
+        0
+      ],
+      "moves": [
+        10,
+        0
+      ],
+      "expected_destinations": [
+        7.0,
+        7.0,
+        0.0,
+        0.0
+      ],
+      "central_side_fair_tail": null,
+      "terminal_transfer_fair_tail": 0.1795654296875,
+      "predicted_outside_nats": 0.0,
+      "from_outer_moves_nats": 0.0,
+      "outer_standard_error_nats": 0.0
+    },
+    "outside_tip": {
+      "n": 8,
+      "destinations": [
+        0,
+        0,
+        3,
+        5
+      ],
+      "moves": [
+        0,
+        3
+      ],
+      "expected_destinations": [
+        0.0,
+        0.0,
+        4.0,
+        4.0
+      ],
+      "central_side_fair_tail": null,
+      "terminal_transfer_fair_tail": 0.7265625,
+      "predicted_outside_nats": 0.6931471805599453,
+      "from_outer_moves_nats": 0.5198603854199589,
+      "outer_standard_error_nats": 0.2450645358671368
+    }
+  },
+  "conditional_mixtures": [
+    {
+      "second_class": "outside_tip",
+      "prediction": {
+        "p": 0.25,
+        "inside_nats": 0.7356219397587946,
+        "outside_nats": 0.5198603854199589,
+        "slack_nats": 0.130812035941137,
+        "outside_change": 0.375
+      },
+      "from_outer_moves_nats": 0.42302364695937833
+    },
+    {
+      "second_class": "central",
+      "prediction": {
+        "p": 0.5,
+        "inside_nats": 1.0397207708399179,
+        "outside_nats": 0.34657359027997264,
+        "slack_nats": 0.0,
+        "outside_change": 0.25
+      },
+      "from_outer_moves_nats": 0.3261869084987978
+    },
+    {
+      "second_class": "inside_tip",
+      "prediction": {
+        "p": 0.75,
+        "inside_nats": 1.0821955300387671,
+        "outside_nats": 0.17328679513998632,
+        "slack_nats": 0.130812035941137,
+        "outside_change": 0.125
+      },
+      "from_outer_moves_nats": 0.1630934542493989
+    }
+  ],
+  "full_stock_nats": 1.3862943611198906,
+  "reference_slope_nats": 0.6931471805599453,
+  "hide_outer_destination": {
+    "completions": [
+      1,
+      1,
+      1
+    ],
+    "slack_nats": 0.05889151782819191
+  }
+}

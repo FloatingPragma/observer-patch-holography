@@ -34,7 +34,7 @@ def appointments(log):
     return visits, order, ind, sides, area
 
 
-def simulate(level=1, seed=None, *, receiver=None, meter=None, lab=None):
+def simulate(level=1, seed=None, *, receiver=None, meter=None, lab=None, drift_share=None):
     seed = 1801 + level if seed is None else seed
     rng = np.random.default_rng(seed)
     faces = sphere.sphere(level).tolist()
@@ -104,7 +104,9 @@ def simulate(level=1, seed=None, *, receiver=None, meter=None, lab=None):
         if meter is not None:
             opening, impulse = meter.kick(x, p, len(journal) + 1, True)
         rate = p + rng.normal(size=len(p)) / np.sqrt(2 * s)
-        x += h * p + np.sqrt(s / 2) * rng.normal(size=len(x))
+        # Experimental local exposures can weight the coherent drift alone.
+        step = h if drift_share is None else h * drift_share()
+        x += step * p + np.sqrt(s / 2) * rng.normal(size=len(x))
         delta = root_weight * memory.differences(x, sides, area)
         close = delta + rng.normal(size=edge_count) / np.sqrt(s)
         p += memory.divergence(
