@@ -1,0 +1,827 @@
+[
+  {
+    "level": 0,
+    "seed": 1801,
+    "records_sha256": {
+      "home.json": "df869578a8e5c0db257c10a3454619b8f27146d0943687f74df8a0190d0c8cee",
+      "counts.npz": "45e7c899afe09b2e97899ce4a047b2c68d3f1767b0196708f9959493c02a891a",
+      "meter.npz": "c6ec87074e7f07411323eacbc479751a5f92289cd438d4ef1f60ef421e99eed2"
+    },
+    "payload_sha256": "765d857d1141119e680850bbecf6a458e53c5765770026414c37d1bdcf19f72e",
+    "clock": {
+      "homes": 20,
+      "writes_per_home": 5,
+      "early": 4,
+      "late": 5,
+      "probe_interval": 1
+    },
+    "events": {
+      "load": 150,
+      "ack": 100,
+      "edge": 240,
+      "rate": 48,
+      "early": 12,
+      "kick": 12,
+      "late": 12,
+      "delivery": 120
+    },
+    "total": 694,
+    "delivery": {
+      "last_version": 5,
+      "comparable_pairs": 3320,
+      "incomparable_pairs": 3820,
+      "receivers_replayed": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        19
+      ]
+    },
+    "ack_witness_counts": [
+      1,
+      3
+    ],
+    "ack_extension_test_fits": false,
+    "dimension_witness": {
+      "origins": [
+        0,
+        8,
+        11,
+        19
+      ],
+      "version": 2,
+      "receivers_by_mask_1_to_14": [
+        0,
+        8,
+        3,
+        11,
+        6,
+        12,
+        7,
+        19,
+        1,
+        9,
+        2,
+        10,
+        15,
+        13
+      ],
+      "arrivals": [
+        [
+          0,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          0,
+          3,
+          3
+        ],
+        [
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          3,
+          3,
+          0,
+          3
+        ],
+        [
+          1,
+          4,
+          2,
+          3
+        ],
+        [
+          4,
+          2,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          2,
+          5
+        ],
+        [
+          3,
+          3,
+          3,
+          0
+        ],
+        [
+          1,
+          3,
+          4,
+          2
+        ],
+        [
+          3,
+          2,
+          4,
+          1
+        ],
+        [
+          2,
+          2,
+          5,
+          2
+        ],
+        [
+          3,
+          4,
+          1,
+          2
+        ],
+        [
+          2,
+          5,
+          2,
+          2
+        ],
+        [
+          5,
+          2,
+          2,
+          2
+        ]
+      ],
+      "comparable_pairs": 28,
+      "incomparable_pairs": 125,
+      "proper_masks_one_step": 4
+    },
+    "extension_failure": {
+      "homes": [
+        0,
+        13,
+        2,
+        11
+      ],
+      "arrivals": [
+        [
+          0,
+          5,
+          2,
+          3
+        ],
+        [
+          5,
+          0,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          0,
+          5
+        ],
+        [
+          3,
+          2,
+          5,
+          0
+        ]
+      ],
+      "nonincreasing_half_diagonal_square_sum_lower_strict": 16,
+      "nonincreasing_half_side_square_sum_upper": 13
+    }
+  },
+  {
+    "level": 1,
+    "seed": 1802,
+    "records_sha256": {
+      "home.json": "06d63fc574ead077ca51a92b6c8f5b7c4de24c1bb0ffc6fc58874b8cb76b9d63",
+      "counts.npz": "b3ee3ea90a46990595cc105c0fff251792ca6a34ed9b19e40b6cf6d6bfa616a9",
+      "meter.npz": "e1fe4c5f501961f3d671cd0342a814dd3cfc821ca69eeb63dde0521ecc3effbb"
+    },
+    "payload_sha256": "6768872365c07318adcd70f90edcd49f630df0454f76b2634a971428b57ec39a",
+    "clock": {
+      "homes": 80,
+      "writes_per_home": 22,
+      "early": 20,
+      "late": 22,
+      "probe_interval": 2
+    },
+    "events": {
+      "load": 14520,
+      "ack": 1760,
+      "edge": 4800,
+      "rate": 840,
+      "early": 42,
+      "kick": 42,
+      "late": 42,
+      "delivery": 960
+    },
+    "total": 23006,
+    "delivery": {
+      "last_version": 11,
+      "comparable_pairs": 174440,
+      "incomparable_pairs": 285880,
+      "receivers_replayed": [
+        0,
+        1,
+        2,
+        4,
+        8,
+        17,
+        22,
+        23,
+        26,
+        34,
+        38,
+        40,
+        46,
+        52,
+        71,
+        74,
+        79
+      ]
+    },
+    "ack_witness_counts": [
+      1,
+      6
+    ],
+    "ack_extension_test_fits": true,
+    "dimension_witness": {
+      "origins": [
+        0,
+        22,
+        46,
+        74
+      ],
+      "version": 5,
+      "receivers_by_mask_1_to_14": [
+        0,
+        22,
+        2,
+        46,
+        1,
+        40,
+        26,
+        74,
+        8,
+        38,
+        4,
+        34,
+        17,
+        52
+      ],
+      "arrivals": [
+        [
+          0,
+          6,
+          7,
+          6
+        ],
+        [
+          6,
+          0,
+          7,
+          7
+        ],
+        [
+          2,
+          4,
+          7,
+          8
+        ],
+        [
+          7,
+          7,
+          0,
+          7
+        ],
+        [
+          2,
+          6,
+          5,
+          8
+        ],
+        [
+          9,
+          4,
+          3,
+          7
+        ],
+        [
+          5,
+          4,
+          4,
+          11
+        ],
+        [
+          6,
+          7,
+          7,
+          0
+        ],
+        [
+          2,
+          6,
+          9,
+          4
+        ],
+        [
+          7,
+          4,
+          8,
+          3
+        ],
+        [
+          1,
+          5,
+          8,
+          5
+        ],
+        [
+          7,
+          8,
+          5,
+          3
+        ],
+        [
+          3,
+          9,
+          5,
+          5
+        ],
+        [
+          11,
+          5,
+          4,
+          5
+        ]
+      ],
+      "comparable_pairs": 28,
+      "incomparable_pairs": 125,
+      "proper_masks_one_step": 4
+    },
+    "extension_failure": {
+      "homes": [
+        0,
+        52,
+        23,
+        71
+      ],
+      "arrivals": [
+        [
+          0,
+          11,
+          5,
+          6
+        ],
+        [
+          11,
+          0,
+          6,
+          5
+        ],
+        [
+          5,
+          6,
+          0,
+          11
+        ],
+        [
+          6,
+          5,
+          11,
+          0
+        ]
+      ],
+      "nonincreasing_half_diagonal_square_sum_lower_strict": 100,
+      "nonincreasing_half_side_square_sum_upper": 61
+    }
+  },
+  {
+    "level": 2,
+    "seed": 1803,
+    "records_sha256": {
+      "home.json": "1747ebffa60e8dba53b84e50579a210e60334a8e3a3132c2e44680893d1ea183",
+      "counts.npz": "14c6f99e9ba7c81c5d53009ce3fd4e59e3b8cbb16cffabaa301afc607b7443b5",
+      "meter.npz": "aa5bedb76b36b8b63ec99a683096111c1d2713a7c729632aaadece1ce2ac5b88"
+    },
+    "payload_sha256": "a3a22228a77224c512eece880d39de9191c8f72bac88e5473fb96d2e04785fc5",
+    "clock": {
+      "homes": 320,
+      "writes_per_home": 100,
+      "early": 96,
+      "late": 100,
+      "probe_interval": 4
+    },
+    "events": {
+      "load": 26880,
+      "ack": 32000,
+      "edge": 92160,
+      "rate": 15552,
+      "early": 162,
+      "kick": 162,
+      "late": 162,
+      "delivery": 7680
+    },
+    "total": 174758,
+    "delivery": {
+      "last_version": 23,
+      "comparable_pairs": 10264140,
+      "incomparable_pairs": 19223220,
+      "receivers_replayed": [
+        0,
+        4,
+        8,
+        13,
+        18,
+        24,
+        56,
+        89,
+        104,
+        122,
+        160,
+        208,
+        244,
+        256,
+        296,
+        303,
+        319
+      ]
+    },
+    "ack_witness_counts": [
+      1,
+      12
+    ],
+    "ack_extension_test_fits": true,
+    "dimension_witness": {
+      "origins": [
+        0,
+        244,
+        256,
+        303
+      ],
+      "version": 11,
+      "receivers_by_mask_1_to_14": [
+        0,
+        244,
+        8,
+        256,
+        4,
+        104,
+        13,
+        303,
+        18,
+        89,
+        24,
+        122,
+        56,
+        160
+      ],
+      "arrivals": [
+        [
+          0,
+          14,
+          14,
+          14
+        ],
+        [
+          14,
+          0,
+          14,
+          14
+        ],
+        [
+          6,
+          8,
+          14,
+          18
+        ],
+        [
+          14,
+          14,
+          0,
+          14
+        ],
+        [
+          6,
+          14,
+          8,
+          18
+        ],
+        [
+          13,
+          7,
+          7,
+          19
+        ],
+        [
+          5,
+          11,
+          11,
+          17
+        ],
+        [
+          14,
+          14,
+          14,
+          0
+        ],
+        [
+          3,
+          12,
+          17,
+          11
+        ],
+        [
+          12,
+          3,
+          17,
+          11
+        ],
+        [
+          7,
+          8,
+          21,
+          11
+        ],
+        [
+          12,
+          17,
+          3,
+          11
+        ],
+        [
+          8,
+          22,
+          9,
+          10
+        ],
+        [
+          21,
+          7,
+          8,
+          11
+        ]
+      ],
+      "comparable_pairs": 28,
+      "incomparable_pairs": 125,
+      "proper_masks_one_step": 4
+    },
+    "extension_failure": {
+      "homes": [
+        0,
+        208,
+        296,
+        104
+      ],
+      "arrivals": [
+        [
+          0,
+          23,
+          10,
+          13
+        ],
+        [
+          23,
+          0,
+          13,
+          10
+        ],
+        [
+          10,
+          13,
+          0,
+          23
+        ],
+        [
+          13,
+          10,
+          23,
+          0
+        ]
+      ],
+      "nonincreasing_half_diagonal_square_sum_lower_strict": 484,
+      "nonincreasing_half_side_square_sum_upper": 269
+    }
+  },
+  {
+    "level": 3,
+    "seed": 1804,
+    "records_sha256": {
+      "home.json": "0972acf0054455f1cba669a85f29d55644c381bb80ddbf1403bd51dded249288",
+      "counts.npz": "0d9df04b8f567c45d9370f1d844e01c8d55ce99ba6a1ad6d11e9c4865906a7d3",
+      "meter.npz": "d99f9770252021752adaed37136f778116777a0bf5f82d7bc88d9bc0ac9357c0"
+    },
+    "payload_sha256": "96f65906cf78f2dba0748bd8391428f0736c5647a4096ab4eff54574033eedfa",
+    "clock": {
+      "homes": 1280,
+      "writes_per_home": 456,
+      "early": 448,
+      "late": 456,
+      "probe_interval": 8
+    },
+    "events": {
+      "load": 771840,
+      "ack": 583680,
+      "edge": 1720320,
+      "rate": 287616,
+      "early": 642,
+      "kick": 642,
+      "late": 642,
+      "delivery": 61440
+    },
+    "total": 3426822,
+    "delivery": {
+      "last_version": 47,
+      "comparable_pairs": 631941900,
+      "incomparable_pairs": 1255464180,
+      "receivers_replayed": [
+        0,
+        4,
+        8,
+        11,
+        133,
+        135,
+        200,
+        353,
+        416,
+        480,
+        608,
+        640,
+        832,
+        1029,
+        1173,
+        1184,
+        1279
+      ]
+    },
+    "ack_witness_counts": [
+      1,
+      24
+    ],
+    "ack_extension_test_fits": true,
+    "dimension_witness": {
+      "origins": [
+        0,
+        353,
+        1029,
+        1173
+      ],
+      "version": 23,
+      "receivers_by_mask_1_to_14": [
+        0,
+        353,
+        8,
+        1029,
+        4,
+        416,
+        11,
+        1173,
+        133,
+        608,
+        135,
+        480,
+        200,
+        640
+      ],
+      "arrivals": [
+        [
+          0,
+          28,
+          28,
+          28
+        ],
+        [
+          28,
+          0,
+          27,
+          27
+        ],
+        [
+          6,
+          22,
+          24,
+          32
+        ],
+        [
+          28,
+          27,
+          0,
+          28
+        ],
+        [
+          6,
+          28,
+          22,
+          28
+        ],
+        [
+          29,
+          18,
+          11,
+          37
+        ],
+        [
+          5,
+          23,
+          23,
+          31
+        ],
+        [
+          28,
+          27,
+          28,
+          0
+        ],
+        [
+          8,
+          24,
+          32,
+          22
+        ],
+        [
+          31,
+          16,
+          35,
+          13
+        ],
+        [
+          7,
+          23,
+          31,
+          23
+        ],
+        [
+          30,
+          34,
+          7,
+          23
+        ],
+        [
+          8,
+          35,
+          23,
+          20
+        ],
+        [
+          45,
+          18,
+          18,
+          21
+        ]
+      ],
+      "comparable_pairs": 28,
+      "incomparable_pairs": 125,
+      "proper_masks_one_step": 4
+    },
+    "extension_failure": {
+      "homes": [
+        0,
+        832,
+        1184,
+        416
+      ],
+      "arrivals": [
+        [
+          0,
+          47,
+          18,
+          29
+        ],
+        [
+          47,
+          0,
+          29,
+          18
+        ],
+        [
+          18,
+          29,
+          0,
+          47
+        ],
+        [
+          29,
+          18,
+          47,
+          0
+        ]
+      ],
+      "nonincreasing_half_diagonal_square_sum_lower_strict": 2116,
+      "nonincreasing_half_side_square_sum_upper": 1165
+    }
+  }
+]

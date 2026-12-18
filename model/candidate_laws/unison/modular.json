@@ -1,0 +1,56 @@
+{
+  "observer": {
+    "home": 0,
+    "version": 47,
+    "digest": "db51d0c819a12bf3b3f597090dab8b0675d75d0f9a03da08e5005abcfaf4b9e4"
+  },
+  "versions": 220,
+  "last_load_appointment": 660,
+  "level": 3,
+  "modes": 641,
+  "clock_eigenvalue": 2.0820414899721618,
+  "multiplicity": 5,
+  "h": 0.3322819116922848,
+  "estimated_input_variance": 1.5302498718710809,
+  "variance_estimate_se": 0.5407165668256463,
+  "prior_modular_speed": 0.6527350237440979,
+  "empirical_modular_speed": 0.6389257250911068,
+  "modular_increment": 0.7417624595905327,
+  "fitted_hand_radians": 0.4841743366733068,
+  "measured_hand_peak": 0.48551886464569527,
+  "bin_width": 0.028559933214452663,
+  "phase_comparisons": [
+    {
+      "lag": 1,
+      "measured": 0.4767930749901271,
+      "prediction": 0.4841743366733068,
+      "error": -0.007381261683179707,
+      "parked_error": 0.4767930749901271
+    },
+    {
+      "lag": 3,
+      "measured": 1.4344681244637916,
+      "prediction": 1.4525230100199202,
+      "error": -0.018054885556128664,
+      "parked_error": 1.4344681244637916
+    },
+    {
+      "lag": 7,
+      "measured": -2.8968080503589038,
+      "prediction": -2.8939649504664393,
+      "error": -0.0028430998924642062,
+      "parked_error": -2.8968080503589038
+    },
+    {
+      "lag": 11,
+      "measured": -0.9540181211532234,
+      "prediction": -0.957267603773212,
+      "error": 0.0032494826199889423,
+      "parked_error": -0.9540181211532234
+    }
+  ],
+  "added_clock_variance": 0.06192783616479473,
+  "common_rotation_rms": 0.2680828321549778,
+  "dispersive_peak_rms": 0.22135765728379822,
+  "nonzero_transfers": 13030
+}

@@ -1,0 +1,11 @@
+# 2a · Forward prediction on a fresh settlement
+
+Fixed before opening the 1,280-home repeat, seed 2804. The earlier seed 1804 is exploratory. Its one-pair amplitude predictor lost to predicting zero. Keep that result.
+
+Use the quadratic form of the continuum wave equation on the delivered piecewise flat surface with its supplied equilateral metric. Resolve the lowest modes by two extra finite element subdivisions. Use every projected difference mode with observed graph eigenvalue below 1. Estimate the clock conversion on modes at least 6 in the **first half only**. Fit each held oscillation to its last 16 complete versions of opening, rate and closing readings by weighted least squares. Predict the closing gradient 8 versions ahead in the second half. No future transfer, reading or target enters a prediction. Compare mean squared error with zero, a constant fitted to the same position reports, and a wave with reversed rate sign. Report 1, 2, 4, 16 and 32 as diagnostics. Require improvement over all three at 8 to call the forward prediction useful. A short history or unusable speed calibration is a missing comparison. No substitute seed.
+
+Test frequency separately on the full stopped history with calibration on the high modes. Retain every held shell and the two mesh answers. Forecast times are origin versions after decoding the journal. An origin can be remote. No claim that all the data were already available live to home 0 at the source date.
+
+## Additional live check
+
+After seeing the preceding settlements and testing the 47-version delay on them, run the unchanged receiver on **seed 3804**, level 3. On this preparation issue the forecasts on the very first simulation. At home 0 use only complete source rows through local version minus 47, calibrate once from 32 such rows, predict the 27 long-wave closing projections eight active commitments ahead. Compare squared error on every available forecast against zero, a constant and reversed rates. A target after the stop is unanswered. Count every issue through the stopping version. Also report the error of using the same low modes alone to predict the three raw home readings. No substitute if the history is short.
