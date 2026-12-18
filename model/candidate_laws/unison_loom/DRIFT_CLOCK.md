@@ -192,8 +192,8 @@ implementation checks the sums at nodes and inside cells.
 ## Can the same meters distinguish reversed drift?
 
 **2a · A sharper test on the same reports.** For immediate
-drift in [−1, 1], the full L2 outer set is [0.2808, 0.5234],
-rounded out. The [original test](PHASE_STEP.md) left a
+drift in [−1, 1], the full L2 outer set with the four-panel
+allowance is [0.285, 0.490]. The [original test](PHASE_STEP.md) left a
 negative interval and another at high positive drift. The
 new calculation uses both electric readings for the test
 and borrows its weights from neighbouring labels.
@@ -205,8 +205,10 @@ addresses a different family.
 [Calculation](phase_neighbors.py) · [Checks](test_phase_neighbors.py)
 
 Use the same orientation as [the phase reader](phase_records.py).
-Put \(m_t=(C_t+2O_t)/3\) since the opening average has
-half the closing variance. For consecutive pairs form
+Each [opening instrument](law.py) has error variance
+\(2/s\) per seam. The two independent readings average to
+variance \(1/s\), the same as the closing. Use
+\(m_t=(C_t+O_t)/2\). For consecutive pairs form
 \(n_t=(m_{t-1}+m_{t+1})/2\), using zero beyond the ends
 of each settlement. Let J denote the signed circulation
 of current gains. For each of
@@ -241,13 +243,19 @@ It does not cover the history of developing that procedure.
 
 | L2 panel | Pairs | Outer set with 24 channels and 5% per panel |
 |---|---:|---|
-| All | 57,996 | [0.2941, 0.4992] |
-| Without 6093 | 31,428 | [−1, −0.8674] or [0.2374, 0.5117] |
-| Pairs ending by 24 | 14,904 | [−1, −0.7566] or [0.1916, 0.5892] |
-| Later pairs | 43,092 | [0.2741, 0.6367] |
+| All | 57,996 | [0.2975, 0.4709] |
+| Without 6093 | 31,428 | [−1, −0.9775] or [0.2433, 0.4859] |
+| Pairs ending by 24 | 14,904 | [−1, −0.7900] or [0.1891, 0.6417] |
+| Later pairs | 43,092 | [0.2791, 0.5225] |
 
-On L1 the full panel leaves the whole range. On L2 with
-the four-panel allowance, the exponential bound alone still
+On L1 the full panel leaves the whole range.
+
+**Weight control.** The earlier \(m_t=(C_t+2O_t)/3\)
+overweighted the opening. This keeps the reflection symmetry
+but raises the per-seam variance from \(1/(2s)\) to \(5/(9s)\).
+It gives [0.2808, 0.5234] after the following calculation.
+The control reuses the data and has its own four-panel allowance.
+For this control the exponential bound alone still
 leaves [−1, −0.9825] on the full panel. To check those 21
 cells use the same sign tail for \(w=n_t+J_t/2,\ a=0.15\)
 at starts 1, 3, 5 and so on. This channel is included in

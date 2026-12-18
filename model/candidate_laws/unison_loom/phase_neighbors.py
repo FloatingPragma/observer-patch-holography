@@ -13,10 +13,11 @@ SELECTORS = ("neighbors", "neighbors_gain", "previous_gain")
 COUNT = 2400
 
 
-def inputs(d):
-    # The next opening measures this closing. The mean of the two opening
-    # meters has half the closing variance. Keep settlements separate.
-    pooled = (d.close[:-1] + 2*d.opening[1:])/3
+def inputs(d, *, overweight_opening=False):
+    # Each opening instrument has twice the closing variance. The opening
+    # average and closing have equal precision. Retain the old weighting as a control.
+    c, o = d.close[:-1], d.opening[1:]
+    pooled = (c+2*o)/3 if overweight_opening else (c+o)/2
     before = step.prev(pooled)
     after = np.vstack((pooled[1:], np.zeros_like(pooled[:1])))
     middle = (before+after)/2
@@ -65,8 +66,8 @@ def intervals(z, alpha, trials):
     return ranges(z <= np.sqrt(2*log(2*trials/alpha)))
 
 
-def run(series, count=COUNT):
-    rows = [inputs(d) for d in series]
+def run(series, count=COUNT, *, overweight_opening=False):
+    rows = [inputs(d, overweight_opening=overweight_opening) for d in series]
     product = np.vstack([r[0] for r in rows])
     phase = np.vstack([r[1] for r in rows])
     parity = np.concatenate([np.arange(len(r[0])) % 2 for r in rows])
@@ -106,4 +107,6 @@ def run(series, count=COUNT):
 
 
 if __name__ == "__main__":
-    print(json.dumps({level: run(group(level)) for level in (1, 2)}, indent=2))
+    second = group(2)
+    print(json.dumps({"L1": run(group(1)), "L2": run(second),
+                      "L2_control": run(second, overweight_opening=True)}, indent=2))

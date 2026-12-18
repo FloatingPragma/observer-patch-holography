@@ -31,20 +31,24 @@ def test_current_errors_do_not_weight_their_own_parity():
         o[1:][mask] += 6
         _, m, original = pn.inputs(d)
         _, altered, weights = pn.inputs(replace(d, close=c, opening=o))
-        np.testing.assert_allclose((altered-m)[mask], 2.5)
+        np.testing.assert_allclose((altered-m)[mask], 2.25)
         for old, new in zip(original, weights, strict=True):
             np.testing.assert_array_equal(old[mask], new[mask])
 
 
 def test_reversed_drift_and_deletion_control():
-    r = pn.run(pn.group(2))
+    series = pn.group(2)
+    r = pn.run(series)
     assert r["all"]["pairs"] == 57996
-    assert r["all"]["four_panels"][0][0] == -1
+    np.testing.assert_allclose(r["all"]["four_panels"], [[.285, .49]])
+    assert r["reversed_check"]["cells"] == 0
     control = r["omit_longest"]["separate"]
     assert control[0][0] == -1
     assert control[0][1] < -.86
     assert control[1][0] < 1/3 < control[1][1]
-    result = r["reversed_check"]
+    previous = pn.run(series, overweight_opening=True)
+    assert previous["all"]["four_panels"][0][0] == -1
+    result = previous["reversed_check"]
     assert result["cells"] == 21
     assert 0 < result["maximum_tail"] < .000100 < result["per_channel"] == .05/96
     np.testing.assert_allclose(result["full_panel"], [[.2808333333333333, .5233333333333333]])
