@@ -1,5 +1,7 @@
 # Hush · premises
 
+> ⚠️ [Record audit, 18 December](../audit_20261218/CHIME_HUSH.md#hush). No individual coin journal was sampled. The simulated whole and half-patch averages violate an identity required of one journal. Treat the field and sky entries below as forecasts. The finite bank count leaves the oscillator registers unaccounted for.
+
 [The law](SPEC.md) · [What the records show](README.md) · [Numbers](results.json)
 
 Each row names what Hush does for one premise of the OPH theorems and how that is established: **proved** on the law, **measured** on records of a settled sphere, **inherited** unchanged from the reciprocal seam law, **declared** as a piece of the construction or **open**.

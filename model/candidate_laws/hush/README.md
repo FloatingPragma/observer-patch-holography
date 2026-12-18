@@ -2,7 +2,7 @@
 
 [The law](SPEC.md) · [Premises](SCORECARD.md) · [Numbers](results.json) · [Observers' analysis](observers.py) · [Carrier](carrier.py) · [Tests](test_hush.py)
 
-**Observers on a settled Hush sphere record coin outcomes. Each observer can describe its records as measurements on a 2+1D massless quantum field in its vacuum. All observers agree on what caused what, and observer 0 can grow its description into a ball around itself.** The law has cells, seams, corner registers and coins. It holds no field and no spacetime. Both are descriptions that observers give of their records.
+**The exact statistics of the coin journals of a settled Hush sphere are those of measurements on a 2+1D massless quantum field in its vacuum. No observer history that can be generated on a small sphere is long enough to show it.** Each coin leans by about 10⁻⁶, so the description appears only after about 10¹⁴ counts per corner, and a generated journal of hours or days reads as fair coins. Every number below is computed from the law's settled state, with the sampling error of the stated record budget added; no coin journal was sampled. The law has cells, seams, corner registers and coins. It holds no field and no spacetime: both are descriptions that observers give of their records.
 
 ## The records
 

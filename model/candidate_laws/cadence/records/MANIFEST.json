@@ -1,23 +1,19 @@
 {
-  "schema": "oph.cadence.records.manifest.v2",
+  "schema": "oph.cadence.records.manifest.v4",
   "law": "cadence",
   "files": {
     "level0_finite_d2_d3.npz": {
       "bytes": 6321,
       "sha256": "cef40b0ebf52bd8eb69daa727a19f6a20ea1006e774678ce8d1a8389f8b11870"
     },
-    "level2_raw_480seam_1bit_tape.npz": {
-      "bytes": 4740431,
-      "sha256": "08683c1c3c2e6acb8be4447ff73c0ee97d42d61aab3651477227b906d174f8f9"
+    "level2_pure_1bit_480seam_tape.npz": {
+      "bytes": 31556834,
+      "sha256": "a7d4a463144223a79eea1fcf719b565b7f49958872a581ba07e4b08b5e902dae"
     },
-    "level2_twotime_triplet_tape.npz": {
-      "bytes": 6532775,
-      "sha256": "50959f68b643903a8ad23fda305beca94ed97ebdd26a33df554a57a04d897f0d"
-    },
-    "level3_multibaseline_relays.npz": {
-      "bytes": 385810,
-      "sha256": "f9909727cbac4a7effe1f455fb37c68345f4504a85577f15ffe84f0a6bf3d77c"
+    "live_cooling_echoes_l2_l3.npz": {
+      "bytes": 445598,
+      "sha256": "3f1f093f89429addbd3bf8b20da78487b9516135ce53368493fe03363e016b45"
     }
   },
-  "total_bytes": 11665337
+  "total_bytes": 32008753
 }

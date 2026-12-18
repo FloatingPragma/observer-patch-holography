@@ -1,7 +1,7 @@
 {
-  "schema": "oph.cadence.receipt.v2",
+  "schema": "oph.cadence.receipt.v4",
   "law": "cadence",
-  "elapsed_seconds": 66.24,
+  "elapsed_seconds": 135.16,
   "constants": {
     "tie_sub_angle": "pi/24",
     "seam_electric_divisor": 108.0,
@@ -9,9 +9,11 @@
     "dual_corner_step_h": "1/3",
     "seam_flag_gamma": "1/3",
     "cooling_ratio_eta": "1/2",
-    "derived_seam_monitor_kappa": "gamma^2/(2h) = 1/6"
+    "derived_seam_monitor_kappa": "gamma^2/(2h) = 1/6",
+    "local_thermal_init_omega": "sqrt(6)",
+    "pure_1bit_backaction_only": true
   },
-  "1_carrier_and_pair_clocks": {
+  "1_carrier_pair_clocks_and_area_openness": {
     "exterior_1024_kraus_count": 113,
     "exterior_1024_cptp_err": 2.22e-16,
     "primary_49_cptp_max_err": 2.22e-16,
@@ -40,6 +42,37 @@
         "trotter_err_vs_eq_free": 0.00054,
         "min_2visit_unread_vs_copied_gap": 0.346,
         "all_261_visit_rates_distinct": true
+      }
+    },
+    "proposition_finite_record_bound_move1": {
+      "move1_fair_tie_p_star": [
+        0.5,
+        0.25,
+        0.25
+      ],
+      "S_star_plus_K_star": 1.386294,
+      "ln_4_exact": 1.386294,
+      "dS_dx_at_full_boundary": 0.693147,
+      "ln_2_exact": 0.693147,
+      "outer_seat_count_predicts_inner_entropy": {
+        "full_boundary_q_1_2": {
+          "trials": 262144,
+          "outer_seat_change_freq": 0.25185,
+          "target_q_over_2": 0.25,
+          "K_from_outer_seat_count": 0.34914,
+          "S_inner": 1.03972,
+          "S_plus_K_plus_Dkl": 1.38886,
+          "ln_Z_exact": 1.38629
+        },
+        "perturbed_q_9_16": {
+          "trials": 262144,
+          "outer_seat_change_freq": 0.28115,
+          "target_q_over_2": 0.28125,
+          "K_from_outer_seat_count": 0.38975,
+          "S_inner": 0.98857,
+          "S_plus_K_plus_Dkl": 1.38615,
+          "ln_Z_exact": 1.38629
+        }
       }
     }
   },
@@ -134,6 +167,48 @@
       "control_two_level_equal_E_D": 2.136075,
       "control_hotter_mix_equal_E_D": 1.498448,
       "gibbs_uniquely_minimizes_D": true
+    },
+    "leggett_garg_corner_nonclassicality": {
+      "observable": "sharp projective Lueders dichotomy Q = sign(X_d) on Cadence Strang corner beat",
+      "by_corner_dimension": {
+        "d=2": {
+          "lag_beats": 2,
+          "K3_exact": 1.4935,
+          "K3_40k_click_shots": 1.4919,
+          "macrorealistic_bound": 1.0,
+          "tsirelson_lg_bound": 1.5,
+          "control_classical_dephased_K3": 0.951,
+          "violates_classical_bound": true
+        },
+        "d=3": {
+          "lag_beats": 2,
+          "K3_exact": 1.1668,
+          "K3_40k_click_shots": 1.1623,
+          "macrorealistic_bound": 1.0,
+          "tsirelson_lg_bound": 1.5,
+          "control_classical_dephased_K3": 0.9601,
+          "violates_classical_bound": true
+        },
+        "d=4": {
+          "lag_beats": 1,
+          "K3_exact": 1.1478,
+          "K3_40k_click_shots": 1.1516,
+          "macrorealistic_bound": 1.0,
+          "tsirelson_lg_bound": 1.5,
+          "control_classical_dephased_K3": 0.9786,
+          "violates_classical_bound": true
+        },
+        "d=8": {
+          "lag_beats": 1,
+          "K3_exact": 1.1889,
+          "K3_40k_click_shots": 1.1895,
+          "macrorealistic_bound": 1.0,
+          "tsirelson_lg_bound": 1.5,
+          "control_classical_dephased_K3": 0.8574,
+          "violates_classical_bound": true
+        }
+      },
+      "all_dimensions_violate_macrorealism": true
     }
   },
   "4_full_sphere_finite_memory_and_stability": {
@@ -144,11 +219,38 @@
       "settled_mu": 19
     },
     "level0_gaussian_d_inf_benchmark": {
-      "uncond_mean_n_at_4_beats": 0.1374,
-      "cond_median_symplectic_eig_at_4_beats": 0.52079,
+      "cooling_beats": 4,
+      "uncond_mean_n": 0.1148,
+      "cond_median_symplectic_eig": 0.56086,
       "ideal_signed_response": 0.3273
     },
     "level0_quantum_dag_confluence_err_4096dim": 4.96e-12,
+    "exact_d24_fock_1qubit_kraus_full_l2_spectrum": {
+      "w=0.1": {
+        "cooled_mean_n_40beats": 1.2321,
+        "p_top_d24": 6.92e-05
+      },
+      "w=0.5": {
+        "cooled_mean_n_40beats": 0.4069,
+        "p_top_d24": 1.42e-05
+      },
+      "w=2.0": {
+        "cooled_mean_n_40beats": 0.0313,
+        "p_top_d24": 4.06e-08
+      },
+      "w=6.0": {
+        "cooled_mean_n_40beats": 0.0355,
+        "p_top_d24": 2.18e-06
+      },
+      "w=9.0": {
+        "cooled_mean_n_40beats": 0.2289,
+        "p_top_d24": 2.68e-05
+      },
+      "w=11.2": {
+        "cooled_mean_n_40beats": 0.8419,
+        "p_top_d24": 0.000611
+      }
+    },
     "cooled_16beat_physical_mode_transfer_table": {
       "d=2": {
         "qubits": 1.0,
@@ -215,22 +317,6 @@
         "rel_err": 4.65e-06
       }
     },
-    "certified_level2_transfer_qubit_budget": {
-      "worst_case_init_nbar_1.0": {
-        "total_local_gates_L2": 25728,
-        "d_for_trace_err_1e2": 47,
-        "qubits_for_trace_err_1e2": 6,
-        "d_for_trace_err_1e3": 54,
-        "qubits_for_trace_err_1e3": 6
-      },
-      "cooled_steady_nbar_0.25": {
-        "total_local_gates_L2": 25728,
-        "d_for_trace_err_1e2": 22,
-        "qubits_for_trace_err_1e2": 5,
-        "d_for_trace_err_1e3": 25,
-        "qubits_for_trace_err_1e3": 5
-      }
-    },
     "full_12corner_level0_quantum_sphere": {
       "d=2": {
         "hilbert_dim": 4096,
@@ -269,18 +355,49 @@
     },
     "level2_200beat_infinite_time_stability": {
       "cadence_eta_half": {
-        "uncond_mean_n_at_200_beats": 0.0364,
-        "uncond_max_n_at_200_beats": 0.533,
-        "cond_low_l_err": 0.04037,
-        "cond_median_symplectic_eig": 0.5,
-        "cond_spatial_1_over_chord_r": 0.99943
+        "uncond_mean_n_at_200_beats": 0.0458,
+        "uncond_max_n_at_200_beats": 0.5345,
+        "min_symplectic_eig_ever": 0.50001,
+        "cond_low_l_err": 0.03458,
+        "cond_median_symplectic_eig": 0.51661,
+        "cond_spatial_1_over_chord_r": 0.99827
       },
       "control_undamped_eta_0": {
-        "uncond_mean_n_at_200_beats": 28.1143,
-        "uncond_max_n_at_200_beats": 35.1718,
-        "cond_low_l_err": 0.04694,
-        "cond_median_symplectic_eig": 0.5,
+        "uncond_mean_n_at_200_beats": 25.1637,
+        "uncond_max_n_at_200_beats": 30.2318,
+        "min_symplectic_eig_ever": 0.53851,
+        "cond_low_l_err": 0.0257,
+        "cond_median_symplectic_eig": 0.54012,
         "cond_spatial_1_over_chord_r": 0.99948
+      }
+    },
+    "exact_1bit_cptp_area_law_and_first_law_L2": {
+      "min_symplectic_eig_40beats": 0.50001,
+      "quantum_mutual_info_area_law_transition": {
+        "beat0_thermal_max_MI": 2.84e-14,
+        "beat40_1bit_max_MI": 2.6149,
+        "beat40_corr_MI_vs_boundary_area": 0.96273,
+        "beat40_corr_MI_vs_volume": 0.01468
+      },
+      "first_law_of_entanglement_hemisphere": {
+        "eps=0.001": {
+          "dS_A": 0.001293,
+          "dK_A": 0.001298,
+          "ratio_dS_over_dK": 0.99622,
+          "relative_entropy_dK_minus_dS": 4.911e-06
+        },
+        "eps=0.01": {
+          "dS_A": 0.012539,
+          "dK_A": 0.01298,
+          "ratio_dS_over_dK": 0.96602,
+          "relative_entropy_dK_minus_dS": 0.0004411
+        },
+        "eps=0.05": {
+          "dS_A": 0.056769,
+          "dK_A": 0.064899,
+          "ratio_dS_over_dK": 0.87473,
+          "relative_entropy_dK_minus_dS": 0.00813
+        }
       }
     }
   },
@@ -311,7 +428,45 @@
       "discrete_ball_pairs_checked": 1260,
       "discrete_ball_ds3_exact_matches": 1250,
       "discrete_ball_ds3_match_fraction": 0.99206,
-      "discrete_ball_true_inclusions_matched": "66/76"
+      "discrete_ball_true_inclusions_matched": "66/76",
+      "shared_causal_set_consensus": {
+        "reference_observers_compared": 12,
+        "observer_pairs_checked": 66,
+        "shared_events_checked_all_pairs": 36984,
+        "record_content_mismatches": 0,
+        "obs0_vs_antipodal_obsB_id": 52,
+        "causal_pairs_checked_0_vs_B": 1470,
+        "causal_order_inversions_0_vs_B": 0,
+        "spacelike_pairs_checked_0_vs_B": 5670,
+        "spacelike_opposite_arrival_order_0_vs_B": 2835
+      },
+      "observer0_growing_ball_profile": [
+        {
+          "horizon_H": 1,
+          "surveyed_cells": 4,
+          "boundary_seams": 6
+        },
+        {
+          "horizon_H": 2,
+          "surveyed_cells": 10,
+          "boundary_seams": 10
+        },
+        {
+          "horizon_H": 5,
+          "surveyed_cells": 40,
+          "boundary_seams": 16
+        },
+        {
+          "horizon_H": 8,
+          "surveyed_cells": 70,
+          "boundary_seams": 10
+        },
+        {
+          "horizon_H": 10,
+          "surveyed_cells": 79,
+          "boundary_seams": 3
+        }
+      ]
     },
     "blind_decoded_settling_and_2plus1d_radiation": {
       "obs0_load_conserved": true,
@@ -380,7 +535,45 @@
       "discrete_ball_pairs_checked": 1260,
       "discrete_ball_ds3_exact_matches": 1248,
       "discrete_ball_ds3_match_fraction": 0.99048,
-      "discrete_ball_true_inclusions_matched": "72/84"
+      "discrete_ball_true_inclusions_matched": "72/84",
+      "shared_causal_set_consensus": {
+        "reference_observers_compared": 12,
+        "observer_pairs_checked": 66,
+        "shared_events_checked_all_pairs": 252596,
+        "record_content_mismatches": 0,
+        "obs0_vs_antipodal_obsB_id": 208,
+        "causal_pairs_checked_0_vs_B": 990,
+        "causal_order_inversions_0_vs_B": 0,
+        "spacelike_pairs_checked_0_vs_B": 6150,
+        "spacelike_opposite_arrival_order_0_vs_B": 3326
+      },
+      "observer0_growing_ball_profile": [
+        {
+          "horizon_H": 1,
+          "surveyed_cells": 4,
+          "boundary_seams": 6
+        },
+        {
+          "horizon_H": 5,
+          "surveyed_cells": 42,
+          "boundary_seams": 22
+        },
+        {
+          "horizon_H": 11,
+          "surveyed_cells": 160,
+          "boundary_seams": 32
+        },
+        {
+          "horizon_H": 17,
+          "surveyed_cells": 278,
+          "boundary_seams": 22
+        },
+        {
+          "horizon_H": 22,
+          "surveyed_cells": 319,
+          "boundary_seams": 3
+        }
+      ]
     },
     "blind_decoded_settling_and_2plus1d_radiation": {
       "obs0_load_conserved": true,
@@ -432,191 +625,396 @@
     "discrete_ball_pairs_checked": 1260,
     "discrete_ball_ds3_exact_matches": 1260,
     "discrete_ball_ds3_match_fraction": 1.0,
-    "discrete_ball_true_inclusions_matched": "84/84"
+    "discrete_ball_true_inclusions_matched": "84/84",
+    "shared_causal_set_consensus": {
+      "reference_observers_compared": 12,
+      "observer_pairs_checked": 66,
+      "shared_events_checked_all_pairs": 1649818,
+      "record_content_mismatches": 0,
+      "obs0_vs_antipodal_obsB_id": 832,
+      "causal_pairs_checked_0_vs_B": 617,
+      "causal_order_inversions_0_vs_B": 0,
+      "spacelike_pairs_checked_0_vs_B": 6523,
+      "spacelike_opposite_arrival_order_0_vs_B": 4097
+    },
+    "observer0_growing_ball_profile": [
+      {
+        "horizon_H": 1,
+        "surveyed_cells": 4,
+        "boundary_seams": 6
+      },
+      {
+        "horizon_H": 11,
+        "surveyed_cells": 174,
+        "boundary_seams": 46
+      },
+      {
+        "horizon_H": 23,
+        "surveyed_cells": 640,
+        "boundary_seams": 64
+      },
+      {
+        "horizon_H": 35,
+        "surveyed_cells": 1106,
+        "boundary_seams": 46
+      },
+      {
+        "horizon_H": 46,
+        "surveyed_cells": 1279,
+        "boundary_seams": 3
+      }
+    ]
   },
-  "8_dynamical_2plus1d_qft_channels_and_raw_lapse_L2": {
-    "heldout_phi_trials": 8000,
-    "heldout_pi_trials": 5000,
+  "8_pure_1bit_dynamical_qft_channels_and_lapse_L2": {
+    "n_seams_pure_1bit": 480,
+    "n_beats": 40,
+    "heldout_phi_trials": 3072,
+    "heldout_pi_trials": 3072,
     "active_settling_timing_check": {
-      "settling_click_shift_norm_beats_0_to_2": 0.8212,
-      "post_settling_late_drift_norm": 0.1087,
-      "active_settling_beat2_forecast_mean_R2": 0.0949
+      "settling_click_shift_norm_beats_0_to_2": 0.769,
+      "post_settling_late_drift_norm": 0.2154,
+      "active_settling_beat2_forecast_mean_R2": 0.0688
     },
-    "dynamical_2plus1d_qft_from_heldout_clicks": {
-      "low_l_Vq_power_law_slope": -0.98,
+    "dynamical_2plus1d_qft_from_heldout_1bit_clicks": {
+      "low_l_Vq_power_law_slope": -1.144,
       "target_2plus1d_vacuum_slope": -1.0,
-      "control_unconditioned_slope": -1.579,
-      "low_l_median_Vq_over_vacuum": 0.9756,
-      "control_unconditioned_Vq_over_vacuum": 1.117,
-      "low_l_median_Vp_over_vacuum": 1.0601,
-      "median_empirical_heisenberg_sqrt_VqVp": 0.5088,
-      "spatial_G_vs_1_over_chord_r": 0.99966
+      "control_unconditioned_slope": -1.931,
+      "low_l_median_Vq_over_vacuum": 0.9712,
+      "control_unconditioned_Vq_over_vacuum": 1.011,
+      "low_l_median_Vp_over_vacuum": 1.1468,
+      "median_empirical_heisenberg_sqrt_VqVp": 0.523,
+      "spatial_G_vs_1_over_chord_r": 0.99917
     },
-    "literal_1bit_binary_480seam_clicks_check": {
-      "n_seams_1bit": 480,
-      "heldout_trials_1bit": 1024,
-      "active_settling_shift_norm_1bit": 1.1307,
-      "post_settling_late_drift_norm_1bit": 0.347,
-      "low_l_Vq_slope_1bit": -1.116,
-      "low_l_median_Vq_over_vacuum_1bit": 1.0462,
-      "spatial_G_vs_1_over_chord_r_1bit": 0.99973,
-      "corr_alpha_vs_1_over_chord2_1bit": 0.93534,
-      "corr_beta_vs_1_over_chord4_1bit": 0.99316,
-      "lemma_ratio_1bit": 1.6357
+    "proposition_inside_sky_from_1bit_clicks": {
+      "homogeneity_north_vs_south_rel_diff": 0.0219,
+      "zero_temp_effective_n_conditioned": -0.0144,
+      "control_unconditioned_effective_n": 0.0055,
+      "isotropy_3axis_rel_spread": 0.0364
     },
-    "two_time_ordered_correlator_and_channels_from_J0": {
-      "Re_C_lag2_meas": 1.0011,
-      "Re_C_lag2_se": 0.0198,
-      "Im_C_lag2_meas": -0.3273,
-      "Im_C_lag2_se": 0.0065,
+    "two_time_ordered_correlator_and_channels_from_1bit_clicks": {
+      "Re_C_lag2_meas": 1.1623,
+      "Re_C_lag2_se": 0.0354,
+      "Im_C_lag2_meas": -0.3395,
+      "Im_C_lag2_se": 0.0112,
       "unequal_time_aa_meas_re_im": [
-        3.779,
-        -2.621
+        4.945,
+        -3.156
       ],
-      "unequal_time_aa_se": 0.258,
+      "unequal_time_aa_se": 0.434,
       "unequal_time_4C2_from_C_hat": [
-        3.58,
-        -2.621
+        4.942,
+        -3.156
       ],
       "unequal_time_bb_meas_re_im": [
-        1011.5,
-        -1792.0
+        476.9,
+        -2122.7
       ],
-      "unequal_time_bb_se": 792.1,
+      "unequal_time_bb_se": 610.4,
       "unequal_time_128pi2C4_from_C_hat": [
-        469.5,
-        -1482.1
+        1142.0,
+        -2463.5
       ],
       "unequal_time_mixed_ab_meas_re_im": [
-        7.384,
-        -2.037
+        -17.594,
+        0.708
       ],
-      "unequal_time_mixed_ab_se": 10.29
+      "unequal_time_mixed_ab_se": 12.373
     },
-    "three_plus_one_d_holographic_channels_from_heldout_clicks": {
-      "corr_alpha_vs_1_over_chord2": 0.92537,
-      "corr_beta_vs_1_over_chord4": 0.97411,
-      "lemma_ratio_bb_over_8pi2_aa2_short_chord": 0.9655,
+    "three_plus_one_d_holographic_channels_and_bulk_depth": {
+      "corr_alpha_vs_1_over_chord2": 0.93951,
+      "corr_beta_vs_1_over_chord4": 0.99172,
+      "lemma_ratio_bb_over_8pi2_aa2_short_chord": 1.1848,
       "lemma_ratio_exact_target": 1.0,
-      "orthogonality_ab_over_norm": 0.0403
+      "orthogonality_ab_over_norm": 0.0439,
+      "normal_translation_bulk_z_invariance_corr": 0.99293
+    },
+    "growing_ball_holographic_shannon_MI_area_law": {
+      "ball_volumes_corners": [
+        16,
+        26,
+        31,
+        51,
+        71,
+        86,
+        91,
+        111,
+        131,
+        136,
+        146
+      ],
+      "ball_boundary_seams": [
+        25,
+        35,
+        35,
+        40,
+        40,
+        50,
+        40,
+        40,
+        35,
+        35,
+        25
+      ],
+      "obs0_shannon_MI_nats": [
+        0.397,
+        0.524,
+        0.583,
+        0.645,
+        0.676,
+        0.759,
+        0.682,
+        0.717,
+        0.595,
+        0.53,
+        0.417
+      ],
+      "obs0_corr_MI_vs_boundary_area": 0.95024,
+      "obs0_corr_MI_vs_volume": 0.09743,
+      "obs0_equator_peak_MI_nats": 0.7592,
+      "antipodal_obsB_corr_MI_vs_boundary_area": 0.95024,
+      "inter_observer_0_vs_B_MI_agreement_corr": 0.95748,
+      "uncorrelated_thermal_control_max_MI_nats": 0.0387
     },
     "raw_empirical_hemisphere_modular_lapse_from_J0": {
       "R_eff_combinatorial": 2.733,
       "n_symmetric_pentagon_hemispheres": 12,
-      "corr_q_mod_vs_sqrt_1_minus_r2": 0.83822,
-      "corr_12hemisphere_min_max": [
-        0.6122,
-        0.9633
-      ],
-      "abs_rms_raw_empirical_zero_fit": 0.2638
-    },
-    "unconditional_mean_n_after_cooling": 0.0428,
-    "initial_uncorrelated_thermal_mean_n": 1.0,
-    "two_time_exact_reference": {
-      "Re_C_lag2_exact": 0.9483,
-      "Im_C_lag2_exact": -0.3268,
-      "exact_4C2_re_im": [
-        3.17,
-        -2.479
-      ],
-      "exact_128pi2C4_re_im": [
-        308.3,
-        -1241.0
-      ]
-    },
-    "interleaved_move1_E_norms_beats_0_to_2": [
-      0.0,
-      7.7388,
-      7.9722
-    ],
-    "seam_click_hardware_format": {
-      "n_seams_independent": 480,
-      "journal_stream_bits_per_seam": 4,
-      "archived_binary_tape_bits_per_seam": 1,
-      "local_corner_ring_curl_in_journal": true
-    }
-  },
-  "9_noisy_triggered_relay_operational_clock_L3": {
-    "noisy_return_tail_slope": -0.976,
-    "noisy_return_tail_corr_1_over_m": 0.81036,
-    "triggered_relay_baselines": {
-      "d=2_launches_6_14": {
-        "launches": [
-          6,
-          14
+      "raw_floor_1e6": {
+        "median_corr": 0.72529,
+        "min_max_corr": [
+          0.4207,
+          0.7852
         ],
-        "triggered_returns_count": "64/64, 64/64",
-        "median_return_beats": [
-          14,
-          22
-        ],
-        "passive_false_alarms": "0/128",
-        "operational_clock_ratio_meas": 0.5679,
-        "operational_clock_ratio_se": 0.0043,
-        "de_sitter_log_prediction": 0.5334,
-        "flat_uniform_count_clock": 1.0,
-        "rel_err_vs_de_sitter": 0.0647
+        "median_abs_rms_zero_fit": 0.3947
       },
-      "d=3_launches_6_14": {
-        "launches": [
-          6,
-          14
+      "finite_sample_floor_1e3": {
+        "median_corr": 0.82658,
+        "min_max_corr": [
+          0.7321,
+          0.9052
         ],
-        "triggered_returns_count": "64/64, 64/64",
-        "median_return_beats": [
-          20,
-          28
-        ],
-        "passive_false_alarms": "0/128",
-        "operational_clock_ratio_meas": 0.5967,
-        "operational_clock_ratio_se": 0.0038,
-        "de_sitter_log_prediction": 0.5757,
-        "flat_uniform_count_clock": 1.0,
-        "rel_err_vs_de_sitter": 0.0364
-      },
-      "d=3_launches_8_16": {
-        "launches": [
-          8,
-          16
-        ],
-        "triggered_returns_count": "64/64, 64/64",
-        "median_return_beats": [
-          22,
-          30
-        ],
-        "passive_false_alarms": "0/128",
-        "operational_clock_ratio_meas": 0.5714,
-        "operational_clock_ratio_se": 0.0046,
-        "de_sitter_log_prediction": 0.6214,
-        "flat_uniform_count_clock": 1.0,
-        "rel_err_vs_de_sitter": 0.0805
-      },
-      "d=4_launches_6_14": {
-        "launches": [
-          6,
-          14
-        ],
-        "triggered_returns_count": "64/64, 64/64",
-        "median_return_beats": [
-          22,
-          30
-        ],
-        "passive_false_alarms": "0/128",
-        "operational_clock_ratio_meas": 0.5811,
-        "operational_clock_ratio_se": 0.0038,
-        "de_sitter_log_prediction": 0.5866,
-        "flat_uniform_count_clock": 1.0,
-        "rel_err_vs_de_sitter": 0.0093
+        "median_abs_rms_zero_fit": 0.4778
       }
     },
-    "scope_boundary": "Operational return-strength clock rejects a constant-rate count clock and matches the de Sitter log ratio across baselines d=2,3,4 on the same cooled settled preparation; raw comparison counts remain an admissible flat description of the same z=0 records, and bulk conformal deformations F = 1 + lambda (z/m)^2 away from z=0 require an independent physical body/clock at nonzero depth.",
-    "level3_move1_settling_and_cooled_state": {
-      "init_mu": 1662,
-      "settled_mu": 1504,
-      "remaining_strict_seams": 0,
-      "settled_E_norm_phys_coupled": 15.1037,
-      "cooled_uncond_mean_n_at_32_beats": 0.0534,
-      "homodyne_readout_std": 0.7071
+    "proposition_cut_six_from_sphere_quadrature": {
+      "n_sky_corners_quadrature": 162,
+      "inertia_pos_neg": [
+        2,
+        4
+      ],
+      "de_sitter_curvature_K_star": 0.9998,
+      "seventh_cut_zero_param_prediction": 0.999971,
+      "seventh_cut_exact_target": 1.0,
+      "max_chord_quadrature_err": 0.000296
+    },
+    "inter_observer_1bit_journal_consensus": {
+      "antipodal_observer_id": 208,
+      "total_1bit_clicks_compared": 117964800,
+      "click_record_mismatches_0_vs_B": 0,
+      "terminal_readout_max_diff_0_vs_B": 0.0,
+      "seams_with_different_local_arrival_versions_0_vs_B": 480,
+      "total_seams": 480
+    },
+    "pure_1bit_backaction_integrity": {
+      "zero_continuous_gaussian_wiener_z_I": true,
+      "exact_local_thermal_init_corner_n_bar": 1.0,
+      "steady_corner_n_bar_at_final_beat": 0.113,
+      "max_corner_move1_displacement_n": 0.7326,
+      "unconditional_mean_n_after_cooling": 0.0624,
+      "min_symplectic_eig_ever": 0.50001,
+      "law_of_total_variance_median_rel_err": 0.0172,
+      "interleaved_move1_E_norms_beats_0_to_2": [
+        0.0,
+        7.7388,
+        7.9722
+      ],
+      "full_primary_tape_archived_100pct": true
+    },
+    "two_time_exact_reference": {
+      "Re_C_lag2_exact": 1.0892,
+      "Im_C_lag2_exact": -0.3268,
+      "exact_4C2_re_im": [
+        4.319,
+        -2.847
+      ],
+      "exact_128pi2C4_re_im": [
+        832.5,
+        -1941.8
+      ]
+    },
+    "rigorous_full_experiment_finite_d_transfer_bound": {
+      "d=32": {
+        "qubits_per_corner": 5,
+        "total_local_gates": 32160,
+        "full_experiment_eps_TV_upper_bound": 0.04223
+      },
+      "d=48": {
+        "qubits_per_corner": 6,
+        "total_local_gates": 32160,
+        "full_experiment_eps_TV_upper_bound": 0.0001536
+      },
+      "d=56": {
+        "qubits_per_corner": 6,
+        "total_local_gates": 32160,
+        "full_experiment_eps_TV_upper_bound": 9.573e-06
+      },
+      "d=64": {
+        "qubits_per_corner": 6,
+        "total_local_gates": 32160,
+        "full_experiment_eps_TV_upper_bound": 5.98e-07
+      }
+    }
+  },
+  "9_live_cooling_triggered_echoes_and_clocks_L2_L3": {
+    "L2": {
+      "tail_window_beats": [
+        4,
+        14
+      ],
+      "noisy_return_tail_slope": -0.871,
+      "noisy_return_tail_corr_1_over_m": 0.99628,
+      "triggered_relay_baselines": {
+        "d=2_launches_4_10": {
+          "launches": [
+            4,
+            10
+          ],
+          "triggered_returns_count": "64/64, 64/64",
+          "median_return_beats": [
+            10,
+            16
+          ],
+          "passive_false_alarms": "0/128",
+          "native_move1_pair_clock_ratio": 1.0,
+          "operational_clock_ratio_meas": 0.5647,
+          "operational_clock_ratio_se": 0.002,
+          "de_sitter_log_prediction": 0.5129,
+          "rel_err_vs_de_sitter": 0.1009
+        }
+      },
+      "clock_scope_boundary": "Measured on the same live-cooling settled sphere, Move 1's uniform unlike-charge pair clock (thm:date) records equal round-trip ratios (1.000, flat static Einstein-sphere chart), while the operational return-strength clock tracks the de Sitter log ratio across baselines with r_1/m > 0.999. In OPH there is no background spacetime container: static de Sitter curvature is witnessed directly by each observer's growing ball (100% dS_3 cap inclusion at L3, holographic boundary-area MI law, 12-hemisphere CHM lapse, and Proposition cut-six). Distinguishing bulk conformal deformations away from z=0 still requires an independent physical body/clock at nonzero bulk depth.",
+      "live_cooling_active_during_echo": true,
+      "move1_settling_and_cooled_state": {
+        "init_mu": 401,
+        "settled_mu": 359,
+        "remaining_strict_seams": 0,
+        "settled_E_norm_phys_coupled": 6.9208,
+        "cooled_uncond_mean_n": 0.0624,
+        "homodyne_readout_std": 0.7071
+      }
+    },
+    "L2_single_history_two_observer_forecast": {
+      "n_histories": 1,
+      "train_beats": [
+        0,
+        23
+      ],
+      "heldout_beats": [
+        24,
+        41
+      ],
+      "n_harmonic_modes_fit": 8,
+      "observers": {
+        "home_0": {
+          "corner_id": 0,
+          "heldout_rel_l2_err": 0.0188,
+          "heldout_corr_r": 0.99989,
+          "frozen_control_rel_l2_err": 1.1247
+        },
+        "antipodal_home_B": {
+          "corner_id": 123,
+          "heldout_rel_l2_err": 0.0433,
+          "heldout_corr_r": 0.99954,
+          "frozen_control_rel_l2_err": 0.6862
+        }
+      }
+    },
+    "L3": {
+      "tail_window_beats": [
+        6,
+        22
+      ],
+      "noisy_return_tail_slope": -1.108,
+      "noisy_return_tail_corr_1_over_m": 0.99915,
+      "triggered_relay_baselines": {
+        "d=2_launches_6_14": {
+          "launches": [
+            6,
+            14
+          ],
+          "triggered_returns_count": "64/64, 64/64",
+          "median_return_beats": [
+            12,
+            20
+          ],
+          "passive_false_alarms": "0/128",
+          "native_move1_pair_clock_ratio": 1.0,
+          "operational_clock_ratio_meas": 0.472,
+          "operational_clock_ratio_se": 0.0023,
+          "de_sitter_log_prediction": 0.5146,
+          "rel_err_vs_de_sitter": 0.0828
+        },
+        "d=3_launches_6_14": {
+          "launches": [
+            6,
+            14
+          ],
+          "triggered_returns_count": "64/64, 64/64",
+          "median_return_beats": [
+            18,
+            26
+          ],
+          "passive_false_alarms": "0/128",
+          "native_move1_pair_clock_ratio": 1.0,
+          "operational_clock_ratio_meas": 0.5214,
+          "operational_clock_ratio_se": 0.0044,
+          "de_sitter_log_prediction": 0.5635,
+          "rel_err_vs_de_sitter": 0.0746
+        },
+        "d=3_launches_8_16": {
+          "launches": [
+            8,
+            16
+          ],
+          "triggered_returns_count": "64/64, 64/64",
+          "median_return_beats": [
+            20,
+            28
+          ],
+          "passive_false_alarms": "0/128",
+          "native_move1_pair_clock_ratio": 1.0,
+          "operational_clock_ratio_meas": 0.577,
+          "operational_clock_ratio_se": 0.0052,
+          "de_sitter_log_prediction": 0.6107,
+          "rel_err_vs_de_sitter": 0.0552
+        },
+        "d=4_launches_6_14": {
+          "launches": [
+            6,
+            14
+          ],
+          "triggered_returns_count": "64/64, 64/64",
+          "median_return_beats": [
+            20,
+            28
+          ],
+          "passive_false_alarms": "0/128",
+          "native_move1_pair_clock_ratio": 1.0,
+          "operational_clock_ratio_meas": 0.5384,
+          "operational_clock_ratio_se": 0.0035,
+          "de_sitter_log_prediction": 0.5757,
+          "rel_err_vs_de_sitter": 0.0648
+        }
+      },
+      "clock_scope_boundary": "Measured on the same live-cooling settled sphere, Move 1's uniform unlike-charge pair clock (thm:date) records equal round-trip ratios (1.000, flat static Einstein-sphere chart), while the operational return-strength clock tracks the de Sitter log ratio across baselines with r_1/m > 0.999. In OPH there is no background spacetime container: static de Sitter curvature is witnessed directly by each observer's growing ball (100% dS_3 cap inclusion at L3, holographic boundary-area MI law, 12-hemisphere CHM lapse, and Proposition cut-six). Distinguishing bulk conformal deformations away from z=0 still requires an independent physical body/clock at nonzero bulk depth.",
+      "live_cooling_active_during_echo": true,
+      "move1_settling_and_cooled_state": {
+        "init_mu": 1662,
+        "settled_mu": 1504,
+        "remaining_strict_seams": 0,
+        "settled_E_norm_phys_coupled": 15.1037,
+        "cooled_uncond_mean_n": 0.0849,
+        "homodyne_readout_std": 0.7071
+      }
     }
   },
   "archived_raw_tapes": {
@@ -624,17 +1022,13 @@
       "bytes": 6321,
       "sha256": "cef40b0ebf52bd8eb69daa727a19f6a20ea1006e774678ce8d1a8389f8b11870"
     },
-    "level2_raw_480seam_1bit_tape.npz": {
-      "bytes": 4740431,
-      "sha256": "08683c1c3c2e6acb8be4447ff73c0ee97d42d61aab3651477227b906d174f8f9"
+    "level2_pure_1bit_480seam_tape.npz": {
+      "bytes": 31556834,
+      "sha256": "a7d4a463144223a79eea1fcf719b565b7f49958872a581ba07e4b08b5e902dae"
     },
-    "level2_twotime_triplet_tape.npz": {
-      "bytes": 6532775,
-      "sha256": "50959f68b643903a8ad23fda305beca94ed97ebdd26a33df554a57a04d897f0d"
-    },
-    "level3_multibaseline_relays.npz": {
-      "bytes": 385810,
-      "sha256": "f9909727cbac4a7effe1f455fb37c68345f4504a85577f15ffe84f0a6bf3d77c"
+    "live_cooling_echoes_l2_l3.npz": {
+      "bytes": 445598,
+      "sha256": "3f1f093f89429addbd3bf8b20da78487b9516135ce53368493fe03363e016b45"
     }
   }
 }

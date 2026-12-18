@@ -2,7 +2,7 @@
 
 [The law](README.md) · [Specification](SPEC.md) · [Evaluation data](EVALUATION.json) · [Receipt](receipt.json)
 
-Each row grades the Phase Ledger Law strictly on its own receipts, tests and Lean proofs across the five parts of OPH and the 31 published OpenWave criteria. No result transfers from reciprocal seam v5 or v6 by ancestry.
+⚠️ [Record audit, 18 December](../audit_20261218/CADENCE_PHASE.md). The propagation test uses a separate preparation with independent detector ensembles. It cannot establish a field fit to the settling journal. The six-step product and the single exponential differ for unlike charges. These are the candidate authors’ grades. The [seven-law table](../README.md) gives the independent assessment.
 
 ## The cell and the seam rule
 

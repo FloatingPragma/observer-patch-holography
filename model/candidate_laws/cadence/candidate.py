@@ -23,11 +23,11 @@ SUMMARY = (
     "echosahedral spheres. Move 1 settles unbalanced H_7 loads to zero strict seams across all legal "
     "schedules while displacing seam electric flux E_s -> E_s + Delta q_s and preserving exact "
     "SU(3) x SU(2) x U(1) / Z_6 gauge forcing. Move 2 executes reversible dual-corner beats (h = 1/3) "
-    "interleaved with a sharp projective 1-qubit cooling seam gate (eta = 1/2), which cools the "
-    "unconditional field to a bounded finite-memory steady state forever (zero overflow flags) while "
-    "conditioning on recorded seam clicks purifies an uncorrelated local thermal product state into "
-    "the 2+1D massless QFT, 3+1D holographic (alpha, beta) channels, and operational de Sitter clocks "
-    "and echoes strictly across an air gap from observer journals."
+    "interleaved with a sharp projective 1-qubit cooling seam gate (gamma = 1/3, eta = 1/2), keeping "
+    "local register energy bounded forever (zero overflow flags) while each observer's recorded 1-bit "
+    "seam clicks from uncorrelated thermal memory admit an effective 2+1D massless QFT description, "
+    "shared causal-set consensus across observers, and a growing 3+1D holographic approximately "
+    "de Sitter ball decoded strictly across an air gap from observer journals."
 )
 LABELLING = CELL_SEAMS
 BOOKED_PROTOCOL = True
@@ -64,7 +64,7 @@ PARAMETERS = {
     "cooling_seam_gate": {
         "value": {"gamma": "1/3", "eta": "1/2", "derived_kappa": "1/6"},
         "provenance": "designed",
-        "quantity": "unified 1-qubit sharp projective cooling seam gate (kappa = gamma^2 / (2 h)) keeping unconditional energy bounded forever while conditioning purifies to 2+1D vacuum across all levels L0-L3",
+        "quantity": "unified 1-qubit sharp projective cooling seam gate (gamma = h = 1/3, kappa = gamma^2 / (2 h) = 1/6) driving pure 1-bit binary backaction across all levels L0-L3, keeping local register energy bounded forever while certifying a 6-qubit/corner full-experiment transfer bound on L2",
     },
     "initial_corner_state": {
         "value": "uncorrelated local thermal MaxEnt product state (n_bar = 1, zero initial spatial correlations)",

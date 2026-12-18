@@ -1,5 +1,7 @@
 # The Phase Ledger Law
 
+> ⚠️ [Record audit, 18 December](../audit_20261218/CADENCE_PHASE.md). The propagation test uses a separate preparation with independent detector ensembles. It cannot establish a field fit to the settling journal. The six-step product and the single exponential differ for unlike charges.
+
 [Specification](SPEC.md) · [Scorecard](SCORECARD.md) · [OpenWave audit](OPENWAVE.md) · [Receipt](receipt.json) · [Evaluation data](EVALUATION.json)
 
 The **Phase Ledger Law** (`phase_ledger`) is a standalone OPH candidate built on complete three-contact echosahedral spheres ($N = 20 \cdot 4^L$ cells, $30 \cdot 4^L$ seams, $F = 10 \cdot 4^L + 2$ dual corners). One local update rule connects all four links of the OPH chain in one pipeline:
