@@ -62,9 +62,9 @@ PARAMETERS = {
         "quantity": "reversible dual-corner beat step inside the stability bound 0 < h < 2/3",
     },
     "cooling_seam_gate": {
-        "value": {"gamma": SEAM_FLAG_GAMMA, "eta": COOLING_RATIO_ETA, "exact_eta": "1/2"},
+        "value": {"gamma": "1/3", "eta": "1/2", "derived_kappa": "1/6"},
         "provenance": "designed",
-        "quantity": "1-qubit sharp projective cooling seam gate keeping unconditional energy bounded forever while conditioning purifies to 2+1D vacuum",
+        "quantity": "unified 1-qubit sharp projective cooling seam gate (kappa = gamma^2 / (2 h)) keeping unconditional energy bounded forever while conditioning purifies to 2+1D vacuum across all levels L0-L3",
     },
     "initial_corner_state": {
         "value": "uncorrelated local thermal MaxEnt product state (n_bar = 1, zero initial spatial correlations)",

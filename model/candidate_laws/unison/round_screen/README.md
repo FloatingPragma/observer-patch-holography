@@ -2,7 +2,7 @@
 
 **Home 0 and home 15 can compare a low-frequency field, a clock signal and five round trips on one fully settled sphere.** The round wave description has a small joint error over a specified part of their records. The same data leave more than one physical clock possible. The two field channels give conditional predictions at depth. No observer has independently verified that depth or a physical de Sitter geometry.
 
-[Single settlement](records/series/) · [Conditional 3+1 decoder](BULK.md) · [Two clocks](NEIGHBOURS.md) · [What the echoes test](RADAR.md) · [Two field readings](READINGS.md) · [Mathematical limit](CONVERGENCE.md)
+[Single settlement](records/series/) · [Conditional 3+1 decoder](BULK.md) · [Six settings and two more](CHORDS.md) · [Two clocks](NEIGHBOURS.md) · [What the echoes test](RADAR.md) · [Two field readings](READINGS.md) · [Mathematical limit](CONVERGENCE.md)
 
 ## One rule and one additional instrument
 
@@ -57,4 +57,6 @@ python3 -B -m model.candidate_laws.unison.round_screen.repeat
 python3 -B -m model.candidate_laws.unison.round_screen.response
 python3 -B -m model.candidate_laws.unison.round_screen.neighbours
 python3 -B -m model.candidate_laws.unison.round_screen.bulk
+python3 -B -m model.candidate_laws.unison.round_screen.chords
+python3 -B -m model.candidate_laws.unison.round_screen.gain
 ```

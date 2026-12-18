@@ -1,6 +1,6 @@
 # OpenWave Criteria Review for the Cadence Law
 
-This note records the standing of the 31 published OpenWave criteria strictly on the Cadence Law (`receipt.json`, `premises.py`, `engine.py`, `decoder.py`, `Lean/Geometry/RepairEventJournal.lean`). No credit transfers by ancestry from `reciprocal_seam_v5`, `reciprocal_seam_v6`, or `phase_ledger`. All expected upstream marks stay at `🚧`; only the OpenWave maintainers award marks.
+This note records the standing of the 31 published OpenWave criteria strictly on the Cadence Law (`receipt.json`, `premises.py`, `engine.py`, `decoder.py`, `replay.py`, `TRANSFER_BOUND.md`, `Lean/Geometry/RepairEventJournal.lean`). No credit transfers by ancestry from `reciprocal_seam_v5`, `reciprocal_seam_v6`, or `phase_ledger`. All expected upstream marks stay at `🚧`; only the OpenWave maintainers award marks.
 
 ## OW-01 Charge quantization
 Exact $\mathbb{Z}_6$ descent holds across all 32 exterior states of $\Lambda^*(\mathbb{C}^3 \oplus \mathbb{C}^2)$ with integer electric charge on all 8 color singlets (against a mis-calibrated hypercharge control giving fractional charges), and Move 1 settling conserves electric charge with exact cell Gauss law across all rounds. Missing: exclusion of separated fractional charges on full interacting non-Abelian dynamics.
@@ -60,10 +60,10 @@ Open. No meson spectrum or decay calculation exists on the Cadence Law.
 Open. No dark-matter candidate or galactic profile exists on the Cadence Law.
 
 ## OW-20 Electric force
-Partial. Move 1 strict settling transfers quantized electric flux into $E_s^{\text{mat}}$ obeying exact cell Gauss balance across all rounds in observer 0's journal, and dynamical seam conditioning yields the 2+1D $1/\text{chord}$ propagator and 3+1D composite channels $(\alpha, \beta)$ on held-out clicks. Missing: direct static Coulomb work between separated interacting charges with unfitted $\alpha_{\text{em}}$.
+Partial. Move 1 strict settling transfers quantized electric flux into $E_s^{\text{mat}}$ obeying exact cell Gauss balance across all rounds in observer 0's journal, and dynamical 480-seam click conditioning yields the 2+1D $1/\text{chord}$ propagator (`0.99966` 4-bit, `0.99973` literal 1-bit) plus equal-time and unequal-time 3+1D composite channels $(\alpha, \beta)$ on held-out clicks. Missing: direct static Coulomb work between separated interacting charges with unfitted $\alpha_{\text{em}}$.
 
 ## OW-21 Lorentz covariance
-Partial. Actual discrete journal-ball inclusion matches $dS_3$ cap hyperboloid causal order (`99.21% -> 99.05% -> 100.00%` across Levels 1 to 3), and two-time ordered field correlations recover both real and imaginary causal response parts on settled Level 2. Missing: relativistic boost contraction and clock dilation across moving observer patches.
+Partial. Actual discrete journal-ball inclusion matches $dS_3$ cap hyperboloid causal order (`99.21% -> 99.05% -> 100.00%` across Levels 1 to 3), and two-time ordered field correlations recover both real and imaginary causal response parts plus unequal-time ordered $(\alpha, \beta)$ scaling on settled Level 2. Missing: relativistic boost contraction and clock dilation across moving observer patches.
 
 ## OW-22 Strong force confinement
 Open. Exact $SU(3)$ covariance holds on Move 1's seam channel; multi-plaquette non-Abelian $SU(3)$ string tension has not been simulated.
@@ -78,10 +78,10 @@ Open. No real-time muon decay simulation exists on the Cadence Law.
 Open. No real-time beta decay simulation exists on the Cadence Law.
 
 ## OW-26 Gravity Newton limit
-Partial. Raw empirical held-out residual covariances on settled Level 2 show positive correlation with the Casini-Huerta-Myers hemisphere modular lapse without hand-injecting a vacuum. Missing: dynamical fixed-volume proper-area backreaction, ten-frame Einstein recovery, probe attraction, and unfitted $G_N$.
+Partial. Raw empirical held-out residual covariances on settled Level 2 show positive correlation with the Casini-Huerta-Myers hemisphere modular lapse across all 12 symmetric icosahedral pentagon hemispheres (median `r = 0.8382`, range `[0.612, 0.963]`, zero-fit RMS `0.2638`) without hand-injecting a vacuum. Missing: dynamical fixed-volume proper-area backreaction, ten-frame Einstein recovery, probe attraction, and unfitted $G_N$.
 
 ## OW-27 Gravity local metric phenomena
-Partial. Noisy 4-copy triggered round-trip relays on settled Level 3 with zero passive false alarms reject a constant-rate count clock and match the de Sitter log echo ratio under the operational return-strength clock. Missing: optical light bending and clock delay around a localized mass, plus an independent clock at nonzero bulk depth $z > 0$.
+Partial. Noisy 4-copy triggered round-trip relays on cooled settled Level 3 (`<n> = 0.0534`, zero passive false alarms across `d = 2, 3, 4`) reject a constant-rate count clock and match the de Sitter log echo ratio (`0.93%` to `8.05%` err) under the operational return-strength clock. Missing: optical light bending and clock delay around a localized mass, plus an independent clock at nonzero bulk depth $z > 0$.
 
 ## OW-28 Cosmology
 Open. Uses the shared Level 202 screen-size calculation without Cadence dynamics.
@@ -90,7 +90,7 @@ Open. Uses the shared Level 202 screen-size calculation without Cadence dynamics
 Partial. Blindly decoded settling radiation in observer 0's journal rings at the exact 2+1D continuum icosahedral drum modes (`l = 1..3` within `0.13%` to `0.53%` on Level 2, against zero oscillation in the frozen $h = 0$ control) while conserving Gauss balance across every round, and full 12-corner Level 0 finite-memory quantum spheres resolve signed wave kicks with zero overflow flags. Missing: timed transverse EM exchange between separated interacting matter receivers.
 
 ## OW-30 Quantum wave equation
-Partial. Held-out conditional residuals from an uncorrelated thermal product state on settled Level 2 recover the 2+1D massless scalar mode spectrum $V_q(\omega) \propto \omega^{-1}$, minimum Heisenberg uncertainty $\sqrt{\hat{V}_q \hat{V}_p} \approx 0.51$, and two-time ordered quantum correlator $\text{Re } C + i\,\text{Im } C$. Missing: massive Klein-Gordon dispersion on interacting composite wavepackets.
+Partial. Held-out conditional residuals from an uncorrelated thermal product state on settled Level 2 recover the 2+1D massless scalar mode spectrum $V_q(\omega) \propto \omega^{-1}$ (slope `-0.980` 4-bit, `-1.116` literal 1-bit), minimum Heisenberg uncertainty $\sqrt{\hat{V}_q \hat{V}_p} = 0.5088$, and two-time ordered quantum correlator $\text{Re } C + i\,\text{Im } C$ (`1.0011 - 0.3273i`). Missing: massive Klein-Gordon dispersion on interacting composite wavepackets.
 
 ## OW-31 Orbital quantization
 Open. No atomic bound-state orbital spectrum exists on the Cadence Law.

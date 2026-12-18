@@ -17,14 +17,14 @@ The Hush coin sampler models pair averages with Gaussian errors. It cannot serve
 
 | Candidate | Starting point |
 | --- | --- |
-| [Cadence](cadence/SPEC.md) | [Settling and acquisition](cadence/engine.py) · [Decoder](cadence/decoder.py) |
+| [Cadence](cadence/SPEC.md) | [Settling and acquisition](cadence/engine.py) · [Decoder](cadence/decoder.py) · [Replay](cadence/replay.py) |
 | [Phase Ledger](phase_ledger/README.md) | [Law](phase_ledger/SPEC.md) · [Experiment record](phase_ledger/receipt.json) |
 | [Paired Seam](paired_seam/README.md) | [Preparation from one home](paired_seam/polarization/gauged/energy/settling/README.md) · [Vacancy transport with a monitored exterior](paired_seam/polarization/gauged/energy/settling/movement/ring/README.md) |
 | [Chime](chime/README.md) | [Comparison circuit](chime/SPEC.md) · [Field limit](chime/FIELD.md) |
 | [Chime II](chime_v2/README.md) | [Independent record check](chime_v2/WITNESS.md) · [Finite depth test](chime_v2/BAND.md) |
 | [Reciprocal Seam v5](reciprocal_seam_v5/README.md) | [Reference specification](reciprocal_seam_v5/SPEC.md) for the model command line |
 
-Cadence and Phase Ledger include experiments with additional preparations. In Cadence the finite Level 0 truncation, the Level 2 Gaussian field experiment and the Level 3 relay have separate domains. The receipt stores summaries. A common clock and a bound transferring the entire field experiment to the finite instrument remain to be shown.
+Cadence and Phase Ledger include experiments with additional preparations. In Cadence the finite Level 0 truncation, the Level 2 Gaussian field experiment and the Level 3 relay have separate domains. The [raw recordings](cadence/records/MANIFEST.json) support replay of the reported comparisons. See the [transfer argument](cadence/TRANSFER_BOUND.md) for the assumptions relating the finite registers to the Gaussian calculation. A common physical clock remains a separate question.
 
 Results belong to the law, measurement protocol and preparation that produced them. An entry here records a candidate for study. It confers no benchmark grade.
 
