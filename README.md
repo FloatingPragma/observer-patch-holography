@@ -19,14 +19,15 @@ The basic equation of OPH is self-reference:
 <p align="center"><b>T(U) = U</b></p>
 
 Here U is a complete history, everything that observers in it ever record, and
-T(U) is the history that results when those observers read off the
-specification of their world, build it and let it run. The equality means that
-no observer can tell the two apart. Informally the equation says: "I explain
-myself." Our hypothesis is that every consistent mathematical description that
-solves this equation is a universe that exists. It needs no outside, no first
-cause and nobody to start it. Our Universe reads itself into existence. It can be
-described as a timeless mathematical strange loop, or as the process of
-answering one question: what is a consistent self-creating universe like?
+T(U) is the history that results when those observers read off the specification
+of their world, build it and let it run. The equality means that no observer can
+tell the two apart. Informally the equation says: "I explain myself." Our
+hypothesis: anything that can consistently account for its own existence exists.
+Every consistent mathematical description that solves this equation is such a
+universe. It needs no outside, no first cause and nobody to start it. Our
+Universe reads itself into existence. It can be described as a timeless
+mathematical strange loop, or as the process of answering one question: what is
+a consistent self-creating universe like?
 
 To bring itself into existence, the Universe must evolve observers who reverse
 engineer its fundamental specifications and then build the substrate that it
@@ -57,10 +58,13 @@ today, measured by rigorous mathematical logic, machine-checked theorems, proof
 by simulation, pure logic and completeness.** That is the whole claim, and
 mathematics backs every part of it.
 
-Start a sphere of cells in a uniformly random state and let every cell run one
-fixed local repair rule. The observers who remain share one history, their
-records obey the rules of quantum theory, the forces between them form exactly
-the algebra of the Standard Model, su(3) ⊕ su(2) ⊕ u(1), and from a
+Start from the
+[self-simulation hypothesis](#everything-starts-with-the-self-simulation-hypothesis):
+anything that can consistently account for its own existence exists. Our
+solution is a sphere of cells that begins in a uniformly random state, and every
+cell runs one fixed local repair rule. The observers who remain share one
+history, their records obey the rules of quantum theory, the forces between them
+form exactly the algebra of the Standard Model, su(3) ⊕ su(2) ⊕ u(1), and from a
 two-dimensional surface each of them reconstructs a three-dimensional space that
 grows as de Sitter space does. Gravity is the balance of entropy and area on the
 boundary of each ball. The size of the sphere then sets the cosmological

@@ -18,16 +18,17 @@ L’équation fondamentale d’OPH est l’autoréférence :
 
 <p align="center"><b>T(U) = U</b></p>
 
-Ici, U est une histoire complète, tout ce que ses observateurs enregistrent jamais, et
-T(U) est l’histoire qui résulte quand ces observateurs lisent la spécification de leur
-monde, le construisent et le laissent tourner. L’égalité signifie qu’aucun
+Ici, U est une histoire complète, tout ce que ses observateurs enregistrent jamais,
+et T(U) est l’histoire qui résulte quand ces observateurs lisent la spécification de
+leur monde, le construisent et le laissent tourner. L’égalité signifie qu’aucun
 observateur ne peut distinguer les deux. De façon informelle, l’équation dit : « Je
-m’explique moi-même. » Notre hypothèse est que toute description mathématique
-cohérente qui résout cette équation est un univers qui existe. Il n’a besoin ni de
-dehors, ni de cause première, ni de personne pour le lancer. Notre Univers se donne
-l’existence en se lisant. On peut le décrire comme une boucle étrange mathématique
-hors du temps, ou comme le processus qui répond à une seule question : à quoi
-ressemble un univers cohérent qui se crée lui-même ?
+m’explique moi-même. » Notre hypothèse : tout ce qui peut rendre compte de sa propre
+existence de façon cohérente existe. Toute description mathématique cohérente qui
+résout cette équation est un tel univers. Il n’a besoin ni de dehors, ni de cause
+première, ni de personne pour le lancer. Notre Univers se donne l’existence en se
+lisant. On peut le décrire comme une boucle étrange mathématique hors du temps, ou
+comme le processus qui répond à une seule question : à quoi ressemble un univers
+cohérent qui se crée lui-même ?
 
 Pour se donner l’existence, l’Univers doit faire naître des observateurs qui font la
 rétro-ingénierie de ses spécifications fondamentales, puis construisent le substrat
@@ -60,17 +61,21 @@ au regard de la logique mathématique rigoureuse, des théorèmes vérifiés par
 de la preuve par simulation, de la logique pure et de la complétude.** C’est toute
 la revendication, et les mathématiques en soutiennent chaque partie.
 
-Partez d’une sphère de cellules dans un état uniformément aléatoire et laissez chaque
-cellule exécuter une seule règle de réparation locale fixe. Les observateurs qui
-subsistent partagent une seule histoire, leurs registres obéissent aux règles de la
-théorie quantique, les forces entre eux forment exactement l’algèbre du Modèle
-standard, su(3) ⊕ su(2) ⊕ u(1), et à partir d’une surface à deux dimensions chacun
-d’eux reconstruit un espace à trois dimensions qui croît comme l’espace de de Sitter.
-La gravitation est l’équilibre entre entropie et aire sur le bord de chaque boule. La
-taille de la sphère fixe alors la constante cosmologique à 1,7 % de la valeur mesurée,
-sans rien à ajuster. Chaque étape de cette chaîne est un théorème ou une exécution que
-chacun peut refaire, et nous ne connaissons aucun autre candidat qui tire autant d’une
-seule règle exécutable, avec des preuves vérifiées par machine.
+Partez de
+l’[hypothèse d’autosimulation](#tout-commence-par-lhypothèse-dautosimulation) :
+tout ce qui peut rendre compte de sa propre existence de façon cohérente existe.
+Notre solution est une sphère de cellules qui part d’un état uniformément aléatoire,
+et chaque cellule y exécute une seule règle de réparation locale fixe. Les
+observateurs qui subsistent partagent une seule histoire, leurs registres obéissent
+aux règles de la théorie quantique, les forces entre eux forment exactement
+l’algèbre du Modèle standard, su(3) ⊕ su(2) ⊕ u(1), et à partir d’une surface à deux
+dimensions chacun d’eux reconstruit un espace à trois dimensions qui croît comme
+l’espace de de Sitter. La gravitation est l’équilibre entre entropie et aire sur le
+bord de chaque boule. La taille de la sphère fixe alors la constante cosmologique à
+1,7 % de la valeur mesurée, sans rien à ajuster. Chaque étape de cette chaîne est un
+théorème ou une exécution que chacun peut refaire, et nous ne connaissons aucun
+autre candidat qui tire autant d’une seule règle exécutable, avec des preuves
+vérifiées par machine.
 
 - **Logique mathématique rigoureuse.** Chaque étape, d’un écran aléatoire à des
   observateurs qui partagent un monde 3+1D avec gravitation, est un théorème dont les
