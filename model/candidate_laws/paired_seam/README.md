@@ -6,6 +6,10 @@ Together they give a clock reading and a cost of separating the two signs.
 Observers on a pentagon and a hexagon can test that cost without fitting it again.
 In the [version with local conversion](#counting-pairs) the same comparison
 uses only occupation counts and gives the creation cost of two held signs.
+The [local clock comparisons](local_clock/README.md) test what a remote
+observer can recover. In a separate ordered version of the law, a third
+home separates the imbalance cost from the electric cost. A fourth home
+tests the result.
 
 This is an experimental law alongside [Reciprocal Seam v5](../reciprocal_seam_v5/README.md).
 The results below are finite implications and calculated outcome probabilities.
