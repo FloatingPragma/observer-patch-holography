@@ -26,6 +26,14 @@ the signs also challenge a clock that acquires its full
 turn in transit and at the final read. This leaves the
 in-flight contribution unresolved.
 
+**Can a faster clock recover the same readings at long
+distances?** On [three proposed geometries](FREE_TURNS.md)
+the signs challenge rates up to 79 low turns per period
+near full scale. At almost every scale from 99.9% to 100%,
+an arbitrarily fast clock can approach all the sign probabilities
+together, including the final readings. A proposed local
+drive could test those rates.
+
 [Eight settled spheres](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
 · [Clock evidence](CLOCK.md) · [Three-dimensional charts and radar](RADAR.md)
 · [Continuous clock test](COAST.md) · [Two returns and the observer replay](ECHO.md) · [The Lean implications](Fringes.lean)
