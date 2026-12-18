@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two homes, two directions · Loom</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102e46;--teal:#016758;--gold:#a34719;--stroke:#c9d6d4}
+body{margin:0;background:#f3f5f2;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main{max-width:1050px;margin:auto;padding:32px 26px}
+h1,h2,p{margin:0}h1{font:normal clamp(35px,5vw,50px)/1.1 Georgia,serif;margin:8px 0}
+h2{font:normal 25px Georgia,serif;margin-bottom:12px}
+small,.cap{font-size:12px;letter-spacing:.11em;text-transform:uppercase;font-weight:650;color:var(--teal)}
+header p{max-width:780px}
+nav{display:flex;gap:13px;align-items:end;flex-wrap:wrap;margin:23px 0}
+label{font-weight:600;font-size:14px;display:block}
+select,input,button{display:block;color:inherit;font:inherit;max-width:100%;border:1px solid #93a9a9;border-radius:6px;padding:8px 11px;background:white;margin:4px 0 0;cursor:pointer}
+select{min-height:40px}button{background:var(--ink);color:white;min-height:40px;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:18px}
+article{background:white;border-radius:10px;padding:20px;border:1px solid var(--stroke);min-width:0}
+.muted{color:#496275;font-size:14px}
+.event{padding:13px 0;border-bottom:1px solid #e0e7e5}
+.event:first-child{padding-top:0}
+.path{display:flex;align-items:center;gap:10px;margin:3px 0 6px;font-size:17px}
+.path>span{flex:1;border-top:1px solid #619088;position:relative}
+.path>span:after{content:"";position:absolute;right:0;top:-4px;border-left:6px solid #619088;border-top:4px solid transparent;border-bottom:4px solid transparent}
+.value{font-size:14px}.read{color:var(--teal)}.flip{color:var(--gold)}
+#math{background:#edf4f2;margin:15px 0;padding:11px;border-radius:6px;font-size:14px}
+#model{width:100%}.rail{position:relative;padding-top:18px}
+.track{background:#e6ebe9;height:10px;border-radius:3px;position:relative;margin:5px 0 6px}
+.bar{height:100%;border-radius:3px;transition:width .18s}
+#upper{background:var(--teal)}#lower{background:var(--gold)}
+.pair{display:flex;gap:6px;align-items:baseline;justify-content:space-between}
+.pair strong{font-size:23px;line-height:1.1}input[type=range]{width:100%;padding:0;margin:8px 0 12px;accent-color:var(--teal)}
+input:disabled{opacity:.4}#answer{border-left:3px solid var(--teal);padding-left:12px;margin-top:15px}
+.explain{margin:13px 0;font-size:14px}
+#flip{padding:7px 13px;font-size:14px;margin-top:12px}
+footer{font-size:14px;margin-top:16px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:18px 12px}article{padding:16px}.path{font-size:15px}nav{gap:10px}nav label{max-width:100%}nav select{max-width:100%}.pair strong{font-size:20px}}
+</style>
+</head>
+<body><main>
+<header><small>OPH &nbsp; / &nbsp; Unison Loom &nbsp; / &nbsp; 320 homes</small>
+<h1>Two homes, two directions</h1>
+<p>How far apart could two homes have been when a choice was still unknown? Later contacts put an upper bound on their earlier separation under the selected clock assumptions.</p></header>
+<nav>
+<label>Settled sphere<select id="key"></select></label>
+<label>Late comparison<select id="mode"><option value="both">Within two writes</option><option value="single">Same write</option></select></label>
+<label>Listener and partner<select id="pair"></select></label>
+<button id="reset">Reset assumptions</button>
+</nav>
+<div class="grid">
+<article>
+<h2 id="title"></h2>
+<div id="events"></div>
+<button id="flip" aria-pressed="false">Show reversed choices</button>
+<p class="muted" style="margin-top:9px" id="note"></p>
+</article>
+<article>
+<h2>Earlier separation</h2>
+<label>Optical interval per local write<select id="model">
+<option value="ordered">Nonincreasing</option><option value="geometric">Exponential decrease</option><option value="free">No timing constraint</option></select></label>
+<div id="math"></div>
+<label for="gain" class="pair">Allowed late duration factor <output id="g"></output></label>
+<input type="range" id="gain" min="1" max="10" value="1" step=".01">
+<label for="bits" class="pair">Assumed cost of the choice <output id="b"></output></label>
+<input type="range" id="bits" min="0" max="1" step=".001" value="1">
+<div class="rail">
+<div class="pair read">Signals allow at most <strong id="up"></strong></div>
+<div class="track"><div class="bar" id="upper"></div></div>
+</div>
+<div class="rail">
+<div class="pair flip">Area rule requires at least <strong id="down"></strong></div>
+<div class="track"><div class="bar" id="lower"></div></div>
+</div>
+<p class="muted" id="axis"></p>
+<p id="answer" aria-live="polite"></p>
+</article>
+</div>
+<footer><b>Scope.</b> Each side counts its own active writes. The bound assumes fresh local signals between comoving homes in a spatially flat chart with a finite remaining light range. The horizon capacity of 188.24 bits and the cost on a physical boundary are hypotheses. Neither the expansion rate nor a distance in metres was measured.</footer>
+</main>
+<script>
+const records=ARCHIVE, capacity=CAPACITY;
+const $=id=>document.getElementById(id), text=(id,s)=>$(id).textContent=s;
+let sample,changed=false;
+function list(){
+ const rows=records[$('key').value][$('mode').value];
+ $('pair').replaceChildren(...rows.map((v,i)=>new Option(v.early.D+' and '+v.early.C+'  ·  '+(i+1)+' of '+rows.length,i)));
+ choose();
+}
+function choose(){
+ sample=records[$('key').value][$('mode').value][+$('pair').value];
+ changed=false; draw(); compare();
+}
+function draw(){
+ const f=sample.early;
+ text('title','Homes '+f.D+' and '+f.C);
+ const rows=[f,sample.first.receipt,sample.send.receipt,sample.returning.receipt];
+ $('events').innerHTML=rows.map((p,i)=>{
+  const kind=['Unresolved at '+p.D+' on write '+p.w,'Earlier signal','Later signal','Other direction'][i];
+  const n=i?[0,sample.first,sample.send,sample.returning][i].u:p.w+1;
+  return '<div class="event"><div class="cap">'+kind+'</div><div class="path"><b>'+p.C+' · write '+p.w+'</b><span></span><b>'+p.D+' · write '+n+'</b></div><div class="value">Seam '+p.receiver_seam+' &nbsp; <b class="read">Recorded load '+p.incoming+'</b>'+(changed?' &nbsp; <b class="flip">Reversal gives '+p.alternative+'</b>':'')+'</div><div class="muted">Choice at seam '+p.seam+' with home '+p.third+'</div></div>';
+ }).join('');
+ text('flip',changed?'Hide reversed choices':'Show reversed choices');
+ $('flip').setAttribute('aria-pressed',String(changed));
+ text('note',changed?'Orange values come from reversing each indicated choice separately with the other offers fixed. Only green values were recorded.':'Both deliveries agree. The arrows identify which incoming load depends on a choice. They do not time a light ray.');
+}
+function compare(){
+ const r=sample, kind=$('model').value, cost=+$('bits').value;
+ const f=kind==='ordered'?+$('gain').value:1;
+ $('gain').disabled=kind!=='ordered';
+ text('g',kind==='ordered'?f.toFixed(2)+' ×':'Unused');
+ text('b',cost.toFixed(3)+(cost===1?' bit':' bits'));
+ const a=f*r.width/(r.ld+f*r.width), b=f*r.width/(r.lc+f*r.width);
+ let max=kind==='geometric'?r.geometric:(a+b)/(2+b);
+ if(kind==='free')max=1;
+ const min=Math.sqrt(cost/capacity), scale=Math.max(.10,Math.ceil(10*max)/10);
+ const pct=n=>(n*100).toFixed(3)+'%';
+ text('math','Before the late window, '+r.early.D+' counts '+r.ld+' writes and '+r.early.C+' counts '+r.lc+' from their respective reference events. The window covers '+r.width+(r.width===1?' write.':' writes.')+(kind==='ordered'&&f>1?' The late average can exceed the earlier average by the selected factor.':''));
+ text('up',pct(max));text('down',pct(min));
+ $('upper').style.width=100*max/scale+'%';$('lower').style.width=100*min/scale+'%';
+ text('axis','Both bars run from 0 to '+Math.round(100*scale)+'% of the earlier horizon radius.');
+ text('answer',min>max?'The bounds conflict. At this timing the cost could be at most '+(capacity*max**2).toFixed(4)+' bits.':kind==='free'?'Only the earlier reach condition remains.':'The bounds overlap. This comparison alone cannot select a geometry.');
+ $('answer').style.borderColor=min>max?'var(--gold)':'var(--teal)';
+}
+$('key').replaceChildren(...Object.keys(records).map(k=>new Option(k,k)));
+for(const id of ['key','mode'])$(id).onchange=list;
+$('pair').onchange=choose;
+$('flip').onclick=()=>{changed=!changed;draw()};
+for(const id of ['model','gain','bits'])$(id).oninput=compare;
+$('reset').onclick=()=>{$('model').value='ordered';$('gain').value='1';$('bits').value='1';compare()};
+list();
+</script></body></html>
