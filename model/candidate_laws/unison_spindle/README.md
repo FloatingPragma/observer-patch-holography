@@ -21,6 +21,11 @@ two faster clocks give nearly identical sign probabilities
 with different proper durations. A proposed comparison of
 arrival order there would distinguish the two flight rules.
 
+On [1,455 single crossings by charges](SPLIT_CLOCK.md)
+the signs also challenge a clock that acquires its full
+turn in transit and at the final read. This leaves the
+in-flight contribution unresolved.
+
 [Eight settled spheres](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
 · [Clock evidence](CLOCK.md) · [Three-dimensional charts and radar](RADAR.md)
 · [Continuous clock test](COAST.md) · [Two returns and the observer replay](ECHO.md) · [The Lean implications](Fringes.lean)
