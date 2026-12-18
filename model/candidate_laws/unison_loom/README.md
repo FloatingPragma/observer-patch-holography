@@ -37,6 +37,12 @@ rulers. The comparison allows a separate starting weight
 at every corner. It uses no later link evolution. Slower
 growth and a steady scale both survive.
 
+**What if the intervals change?** On four level 2 histories
+the [remaining electric response](OPTICAL_BUDGET.md) bounds
+the first interval under a fixed optical standard. Even
+with different home start dates, the 623 first signs
+challenge the direct conversion on that interval.
+
 **What arrives next?** On each of four 320-home spheres,
 every home can forecast some electric openings one local
 version before their first copies arrive. On [83,520 distinct
@@ -130,6 +136,12 @@ rotations and crossing count supplied.
 clock calibration from levels 1 to 2 through one turn per period.
 Two extra turns and changed motion fit exactly. Home endpoints
 alone give little constraint.
+
+**Can straight legs hide extra turns?** At the exact
+[meeting positions](FREE_MEETINGS.md) two repeated trips
+rule out exact agreement at any constant rate. Arbitrarily
+small shifts allow a common fast clock to reproduce every
+sign probability while keeping the home positions fixed.
 
 **Does the hand stop when repair ends?** The [local signs at
 seal](SEAL_CLOCK.md) distinguish continued motion of the hand
