@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom · A turn in the sky</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1040px;background:#f6f4ee;color:#162f3d;font:16px/1.48 system-ui;padding:28px 24px}
+h1,h2,p{margin:0 0 12px}h1{font:normal clamp(31px,5vw,53px)/1.1 Georgia,serif}h2{font-size:19px}
+.kicker{font-weight:750;letter-spacing:.12em;font-size:12px;text-transform:uppercase;color:#1d7260}
+nav,section,footer,.line{display:flex;align-items:center;gap:14px;flex-wrap:wrap}nav{margin:18px 0}
+label{display:grid;gap:5px;font-size:13px;font-weight:600}label:last-child{flex:1;min-width:165px}
+button,select{font:inherit;cursor:pointer;padding:8px;background:white;color:#173240;border-radius:6px;border:1px solid #bdcac9}
+button:hover,button:focus{background:#e6f2e6}input{accent-color:#cb7144;min-width:76px}
+section{align-items:stretch;display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+section button{padding:12px;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}
+b{display:block;font-size:19px}strong{font-weight:680}
+section button[aria-current=true]{border-color:#278174;box-shadow:inset 0 -3px #278174}
+#plot{padding:13px 14px;background:#102f3d;color:#f3f7f8;margin:12px 0;border-radius:10px}
+canvas{display:block;width:100%;height:235px;cursor:crosshair}#status{font-weight:700}
+.note{font-size:13px;color:#506473}.line{gap:8px}.line input{flex:1}output{font-weight:650}
+#events{background:white;padding:16px;margin:16px 0;border-radius:8px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}td,th{padding:6px;text-align:right;border-bottom:1px solid #e7ebec}td:nth-child(2),th:nth-child(2){text-align:left}
+footer{display:grid;grid-template-columns:1fr 1fr;align-items:start;font-size:14px}
+@media(max-width:575px){body{padding:16px 12px}section{gap:5px}section button{font-size:12px;padding:7px}b{font-size:16px}footer{display:block}td,th{padding:4px;font-size:12px}#events{padding:12px}.line output{width:100%}}
+.tabs{margin:8px 0 20px}.tabs button{font-size:14px}button[aria-pressed=true]{background:#185d59;color:white}#handBox{margin:18px 0;padding:20px;background:#102f3d;color:#ecf7fa;border-radius:10px}#weights{display:grid;grid-template-columns:36px 76px 1fr 62px;gap:10px;font-size:14px;align-items:center;font-variant-numeric:tabular-nums}.track{background:#395564;height:14px;border-radius:3px;overflow:hidden}.bar{height:100%}#result{font-size:18px;font-weight:600;color:#135951}#reveal{font-size:14px}#details{font-size:14px}
+@media(max-width:500px){.tabs button{font-size:13px}#handBox{padding:14px}#weights{grid-template-columns:27px 61px 1fr 55px;font-size:12px;gap:8px}}
+</style>
+<p class="kicker">OPH &nbsp; / &nbsp; Unison Loom &nbsp; / &nbsp; shared journals</p>
+<div class="tabs"><button id="pathTab">Test free flight</button><button id="signTab">Read a hidden word</button></div>
+<main id="handView" hidden>
+<h1>What did the hand bring back?</h1>
+<p>Fifteen opening comparisons share a three-bit question through known parities. Each later transfer below carries a hand across one seam, at least two loop steps from every masked seam. Reveal the measured signs one by one. Can you tell which opening the observers recorded?</p>
+<nav><label>Settled sphere<select id="sphere"></select></label>
+<label>Phase model<select id="phase"><option value="0">Clock calibrated on L1</option><option value="1">Zero phase</option><option value="2">Erased interference</option></select></label>
+<button id="reveal">Check the answer</button></nav>
+<div class="line"><button id="less" aria-label="Hide one sign">←</button>
+<input type="range" id="prefix" min="0" aria-label="Signs revealed">
+<button id="more" aria-label="Reveal one sign">→</button>
+<output id="count"></output><button id="finish">All signs</button></div>
+<div id="handBox"><h2 id="readout"></h2><p id="details"></p>
+<div id="weights"></div></div>
+<p id="result" aria-live="polite"></p>
+<footer>
+<div><h2>How to read the bars</h2><p>Start with eight equally likely words. The centre column gives the chance of the latest measured sign for each word. Each bar uses every sign revealed so far. It shows the relative likelihood of that opening under the selected model.</p></div>
+<div><h2>Whose clock?</h2><p>Homes 0 and 319 compare delivered records after settlement. The first model uses 0.52534 radians per active write since preparation or reset. Rows are sorted by origin label and address for display. There is no shared elapsed time here.</p></div>
+</footer>
+<p class="note">The extra parities, other settings and transfers are supplied. The test with only home 0’s opening hidden was inconclusive for the forward hands. This replay checks a distributed input. It gives no speed, physical location or change in proper time.</p>
+</main>
+<main id="pathView">
+<h1>A turn in the sky</h1>
+<p>Could one free probe visit these three bearings in order? Viewed from the centre, a free path in de Sitter space cannot switch sides of a plane through the observer twice. Check the strongest three readings from each settlement under a proposed sky map.</p>
+<nav>
+<label>Settled sphere<select id="run"></select></label>
+<label>Take readings every<select id="step"></select></label>
+<label><span>Allowed angular error per visit &nbsp; <output id="ang"></output></span><input id="tol" type="range" min="0" max="90" step=".5" value="20"></label>
+</nav>
+<section id="trio" aria-label="Three selected visits"></section>
+<div id="plot">
+<div id="status" aria-live="polite"></div>
+<canvas id="graph" aria-label="Angular distance above and below the dividing plane by local write"></canvas>
+<div style="font-size:13px;color:#ccdbdf">Dots show assigned angles at sampled writes. The shaded strip meets the plane within the allowed error. Hollow circles mark the three comparisons.</div>
+</div>
+<div class="line"><button id="prev" aria-label="Previous write">←</button><input id="at" type="range" aria-label="Local record"><button id="next" aria-label="Next write">→</button><output id="tick"></output></div>
+<div id="events"><h2 id="holder"></h2><p id="hand" class="note"></p>
+<table><thead><tr><th>Seam</th><th>Holder → peer</th><th>After</th><th>Gain</th><th>Meter</th></tr></thead><tbody id="rows"></tbody></table>
+<div id="detail" class="note"></div></div>
+<footer>
+<div><h2>What was recorded?</h2><p id="origin"></p>
+<p>The lower address records the gain. The meter independently estimates that gain from electric and loop readings. A single reading is noisy. A hand resets after its sign is read. Write labels preserve order and supply no travel duration here.</p></div>
+<div><h2>What was assumed?</h2><p>The angle comes from the round triangle used in the Maxwell analysis. The test treats its direction as the bearing of the holder, with any positive range. The observer supplied no such location. A failure can also mean a scattered probe or a change of identity.</p><p id="other"></p></div>
+</footer>
+</main>
+<script>
+const db=/*READINGS*/;
+const el=id=>document.getElementById(id), run=el('run'), step=el('step'), tol=el('tol'), at=el('at'), plot=el('graph');
+let record;
+const format=x=>(x>0?'+':'')+x.toFixed(2)+'°';
+function paint(){
+ const {series,test}=record, n=series.length, error=+tol.value;
+ const width=plot.clientWidth,height=plot.clientHeight,dpr=window.devicePixelRatio||1;
+ plot.width=width*dpr;plot.height=height*dpr;
+ const ctx=plot.getContext('2d');ctx.scale(dpr,dpr);
+ const x=i=>41+i*(width-56)/(n-1),y=a=>height/2-6-(height-46)*a/180;
+ ctx.fillStyle='#465967';ctx.fillRect(41,y(error),width-56,y(-error)-y(error));
+ ctx.font='12px system-ui';ctx.textAlign='right';
+ for(let a of [-90,-45,0,45,90]){
+  ctx.fillStyle='#d7e5e9';ctx.fillText(a+'°',34,y(a)+4);
+  ctx.fillStyle=a===0?'#ffffff':'#63828f';ctx.fillRect(41,y(a),width-56,1);
+ }
+ ctx.fillStyle='#ffffff90';ctx.fillRect(x(+at.value),10,1,height-32);
+ ctx.textAlign='center';
+ series.forEach(([w,h,a],i)=>{
+  ctx.fillStyle='#e2eef2';if(i===0||i===n-1)ctx.fillText(w,x(i),height-3);
+  if(a===null||w%Number(step.value))return;
+  const sel=test.writes.includes(w);
+  ctx.beginPath();ctx.arc(x(i),y(a),sel?6:n>55?2.3:3.3,0,2*Math.PI);
+  ctx.fillStyle=a>0?'#76e5d2':'#ffae76';ctx.strokeStyle=ctx.fillStyle;ctx.lineWidth=2;
+  if(sel)ctx.stroke();else ctx.fill();
+ });
+}
+function update(){
+ const {test,series}=record,i=+at.value,[w,h,a,s,entries]=series[i];
+ el('ang').textContent=(+tol.value).toFixed(1)+'°';
+ const conflict=test.degrees>+tol.value+1e-8;
+ el('status').textContent=(conflict?'Two side changes required':'This test is inconclusive')+' · margin '+test.degrees.toFixed(2)+'°';
+ el('tick').textContent='Write '+w+' of '+series.at(-1)[0];
+ el('prev').disabled=i===0;el('next').disabled=i===series.length-1;
+ [...el('trio').children].forEach((btn,j)=>btn.setAttribute('aria-current',test.writes[j]===w));
+ el('holder').textContent=(test.kind===1?'Double':'Vacancy')+' at home '+h+' · '+(a===null?'bearing omitted':format(a));
+ el('hand').textContent=(s?'Recorded hand sign '+(s>0?'+1':'−1'):'No hand sign')+' at this holder · '+(a!==null&&w%+step.value===0?'sampled':'outside angular sample');
+ el('rows').innerHTML=entries.map(([e,u,v,d,g,m])=>'<tr><td>'+e+'</td><td>'+u+' → '+v+'</td><td>'+(d===u?'held':d)+'</td><td>'+g+'</td><td>'+m.toFixed(2)+'</td></tr>').join('');
+ el('detail').textContent=entries.length?'All solitary contacts from the preceding write to this one.':'Start of the isolated track. No earlier identity assumed.';
+ paint();
+}
+function choose(){
+ record=db[run.value][step.value];
+ const {test,series,bound,eligible,last}=record;
+ at.max=series.length-1;at.value=test.writes[1]-series[0][0];el('trio').replaceChildren();
+ test.writes.forEach((w,j)=>{
+  let i=w-series[0][0],btn=document.createElement('button');
+  btn.innerHTML='Write '+w+'<b>'+format(series[i][2])+'</b>Home '+test.homes[j];
+  btn.onclick=()=>{at.value=i;update()};el('trio').append(btn);
+ });
+ el('origin').textContent='Receivers 0 and '+last+' agree on the active records. Each visit is the holder at a local write boundary. A meeting with a second vacancy or double ends the identification.';
+ el('other').textContent='At a fixed 20° tolerance, '+bound.segments+' of '+eligible+' eligible tracks on this sphere require at least '+bound.breaks+' interruptions in total at the selected sampling interval.';
+ update();
+}
+function reset(){step.replaceChildren();for(let k of Object.keys(db[run.value]))step.add(new Option(k+(k==='1'?' write':' writes'),k));choose()}
+for(let k of Object.keys(db))run.add(new Option(k,k));run.value='L2-6093';
+run.onchange=reset;step.onchange=choose;tol.oninput=at.oninput=update;
+el('prev').onclick=()=>{at.stepDown();update()};el('next').onclick=()=>{at.stepUp();update()};
+plot.onclick=e=>{at.value=Math.round((e.offsetX-41)/(plot.clientWidth-56)*Number(at.max));update()};
+window.onresize=paint;reset();
+const signs=/*HANDS*/, sphere=el('sphere'), prefix=el('prefix'), phase=el('phase');
+function showSigns(yes){
+ el('pathView').hidden=yes;el('handView').hidden=!yes;
+ el('pathTab').setAttribute('aria-pressed',!yes);el('signTab').setAttribute('aria-pressed',yes);
+ if(!yes)paint()
+}
+el('pathTab').onclick=()=>{location.hash='flight';showSigns(false)};
+el('signTab').onclick=()=>{location.hash='hands';showSigns(true)};
+window.onhashchange=()=>showSigns(location.hash==='#hands');
+const bin=n=>n.toString(2).padStart(3,'0');
+let shown=false;
+function handScores(){
+ const {records,truth}=signs[sphere.value], n=+prefix.value, p=+phase.value;
+ let sums=new Array(8).fill(0),latest=[];
+ for(const [w,a,b,age,positive,model] of records.slice(0,n)){
+  latest=model.map(r=>positive?r[p]:1-r[p]);
+  sums=sums.map((v,j)=>v+Math.log(latest[j]));
+ }
+ const max=Math.max(...sums), total=sums.reduce((s,x)=>s+Math.exp(x-max),0);
+ const best=sums.indexOf(max),tie=sums.filter(v=>v>max-1e-9).length>1;
+ el('less').disabled=n===0;el('more').disabled=n===records.length;
+ el('count').textContent=n+' of '+records.length+' signs';
+ el('readout').textContent='Before reading any sign';el('details').textContent='Each word starts with 12.5% of the weight.';
+ if(n){
+   const [w,a,b,age,positive]=records[n-1];
+   el('readout').textContent='Home '+a+' → '+b+' · sign '+(positive?'+1':'−1');
+   el('details').textContent='Origin write '+w+' · '+age+' active '+(age===1?'write':'writes')+' since preparation or reset';
+ }
+ const label=(v)=> (v*100).toFixed(2)+'%';
+ el('weights').innerHTML='<div>Bits</div><div>Last sign</div><div>All signs</div><div>Weight</div>'+sums.map((v,i)=>{
+   const mass=Math.exp(v-max)/total;
+   return '<strong>'+bin(i)+'</strong><span>'+(n?label(latest[i]):'·')+'</span><div class="track"><div class="bar" style="width:'+mass*100+'%;background:'+(shown&&truth===i?'#ffb078':'#6ed7c4')+'"></div></div><span>'+label(mass)+'</span>';
+ }).join('');
+ el('result').textContent=(tie?'No unique favourite.':'Highest weight for '+bin(best)+'.')+(shown?' Recorded word '+bin(truth)+'.':'');
+ el('reveal').textContent=shown?'Hide the answer':'Check the answer';
+}
+function startSigns(){prefix.max=signs[sphere.value].records.length;prefix.value=prefix.max;shown=false;handScores()}
+for(const k of Object.keys(signs))sphere.add(new Option(k,k));
+sphere.value='L2-7093';sphere.onchange=startSigns;
+el('reveal').onclick=()=>{shown=!shown;handScores()};
+el('less').onclick=()=>{prefix.stepDown();handScores()};el('more').onclick=()=>{prefix.stepUp();handScores()};
+el('finish').onclick=()=>{prefix.value=prefix.max;handScores()};
+phase.onchange=prefix.oninput=handScores;
+startSigns();showSigns(location.hash==='#hands');
+</script>
+</html>
