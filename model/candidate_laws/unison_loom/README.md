@@ -68,6 +68,27 @@ intermediate consent relays communicate.
 [Read one example and the bounds](MOVING_HAND.md)
 · [Duration proof](MovingHand.lean) · [Local detector controls](SHUTTER.md)
 
+## Would every observer measure growth?
+
+**The same 7,425 sign probabilities permit growth and no
+growth.** In one [de Sitter example](RIM_GROWTH.md) every
+observer would time a longer prompt light return to every
+other home near the end of its record. In a second example
+all the ranges stay fixed. A flat chart allows both readings
+too. Home 0's predicted difference for home 3 is less than
+one thousandth of a local period. The recorded returns of
+loads allow waiting.
+
+The [actual comparisons](RIM_RANGE.md) constrain these
+possibilities. On L2-6093 homes 206 and 207 have 16 later
+alternating readings. Only 13 fit at fixed comoving
+positions if each fresh result travels locally and an
+earlier unresolved choice costs a bit on the proposed
+physical rim at the small-sphere area scale.
+
+[Inspect the readings](RIM_RANGE.md#2a--what-home-206-reads)
+· [Hand clock limits](RIM_TIMING.md) · [Proof](RimRange.lean)
+
 ## Can a sender identify a reply?
 
 **Yes for a load transfer.** On L2-7093 home 0 recorded a
@@ -328,7 +349,8 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     inside_out modular_clock expansion sky sky_current windows residual echo_budget \
     latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky \
     load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition visibility \
-    shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order consent_clock
+    shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order consent_clock \
+    rim_range rim_pairs rim_chain rim_static rim_growth
 do
     python -B -m "$r.$task"
 done
@@ -336,6 +358,7 @@ python -B -m "$r.sky_view" loom-observer.html
 python -B -m "$r.choice_view" loom-choices.html
 python -B -m "$r.return_view" loom-returns.html
 python -B -m "$r.listener_view" loom-listener.html
+python -B -m "$r.crossing_view" loom-crossings.html
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
@@ -358,4 +381,5 @@ lake env lean ../model/candidate_laws/unison_loom/LateSignal.lean
 lake env lean ../model/candidate_laws/unison_loom/LoadReturns.lean
 lake env lean ../model/candidate_laws/unison_loom/MovingHand.lean
 lake env lean ../model/candidate_laws/unison_loom/JointConsent.lean
+lake env lean ../model/candidate_laws/unison_loom/RimRange.lean
 ~~~

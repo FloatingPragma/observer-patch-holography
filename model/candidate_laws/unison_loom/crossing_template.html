@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom · A return across the same pair</title>
+<style>
+:root{--ink:#182f39;--sea:#006c67;--line:#c6d0cb;--paper:#f6f6ee;--warn:#a1371b}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.5 system-ui,sans-serif}
+header{background:var(--ink);color:white}main,header div{max-width:1020px;margin:auto;padding:25px 28px}
+header p{color:#a8ddd1;margin:0;font-size:.77rem;font-weight:700;letter-spacing:.13em}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.16}
+h1{font-size:clamp(1.9rem,4vw,2.8rem);margin:.3rem 0}h2{font-size:1.55rem;margin:.2rem 0 .65rem}
+p{max-width:78ch;margin:.55em 0}section,details{border-top:1px solid var(--line);padding:1rem 0}button,select{font:inherit;border:1px solid var(--line);border-radius:5px;padding:.48rem .7rem;background:#fff;color:var(--ink);cursor:pointer;max-width:100%}
+button:disabled{opacity:.45;cursor:auto}button:hover:enabled{border-color:var(--sea)}
+label,small,.note{font-size:.85rem}.note,small{color:#455b60}.list,.tools,.nav{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.tools{margin:0 0 1.2rem;align-items:end}.tools label{font-weight:600}select{display:block;margin-top:.2rem;font-weight:400}
+.num{font-variant-numeric:tabular-nums}input[type=range]{accent-color:var(--sea);min-width:50px;flex:1;width:100%}
+.nav{margin:.8rem 0}.count{color:var(--sea);font-weight:650}
+.columns{display:grid;gap:1.8rem;grid-template-columns:1.05fr 1fr}
+.card{background:white;border:1px solid var(--line);border-radius:8px;padding:1rem}
+#path{display:flex;gap:.28rem;flex-wrap:wrap;margin:1rem 0}
+#path button{font-size:.79rem;padding:.3rem .32rem;border-radius:.28rem;font-variant-numeric:tabular-nums;min-width:2.75rem}
+#path button[aria-current=true]{background:var(--ink);color:white}
+.past{background:#d1eae3}.over{color:var(--warn);border-color:#c17c58}
+dl{display:grid;grid-template-columns:1fr auto;gap:.45rem;margin:0}dd{margin:0;font-weight:650}dt{color:#455b60}
+dd.real{color:var(--sea);font-size:1.12rem}.warning{color:var(--warn)}
+#scale{height:30px;margin:1.5rem 0 .8rem;background:#dae0de;position:relative}
+#used{height:100%;background:var(--sea);max-width:100%}#edge{height:44px;position:absolute;top:-7px;left:80%;border-left:2px dashed var(--ink)}
+table{width:100%;border-collapse:collapse;margin:1em 0;font-size:.92rem}
+td,th{text-align:right;padding:.55rem .25rem;border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}th{color:#455b60}
+@media(max-width:480px){table{font-size:.78rem}td,th{padding:.45rem .15rem}}
+summary{cursor:pointer;font-weight:650}a{color:var(--sea)}
+@media(max-width:720px){.columns{grid-template-columns:1fr;gap:1rem}main,header div{padding:18px 15px}.nav{gap:.6rem}.tools{gap:.6rem}.tools label{max-width:100%}.card{padding:.8rem}#path{gap:.23rem}.nav button{font-size:.87rem}.nav input{width:35%}}
+</style></head>
+<body class="num">
+<header><div><p>UNISON LOOM &nbsp; / &nbsp; OBSERVER RECORDS</p><h1>How often can a signal cross?</h1>
+Two homes compare their load readings on a settled sphere.</div></header>
+<main>
+<div class="tools">
+<label>Settlement<select id="sphere"></select></label>
+<label>Later evidence<select id="mode"><option value="same">Within a write</option><option value="next">Next meeting</option><option value="both">Either timing</option><option value="isolated">Next meeting, loads rejoin</option></select></label>
+<label>Assumed area cost<select id="bits"><option value="1">One bit</option><option value="0.5">Half a bit</option><option value="0">No local cost</option></select></label>
+</div>
+<section>
+<h2 id="title"></h2>
+<p id="early"></p>
+<p class="note">The first report establishes two possible incoming loads. The later readings alternate direction. Select a number to inspect one. Each number below is the receiver’s local version.</p>
+<div id="path"></div>
+<div class="nav"><button id="prev">← Earlier</button><input type="range" min="0" id="step" aria-label="Later comparisons counted"><button id="next">Later →</button></div>
+<div class="columns">
+<div class="card" aria-live="polite">
+<div class="count" id="which"></div><h2 id="leg"></h2><dl id="detail"></dl>
+<p id="handoff" class="note"></p></div>
+<div class="card">
+<div class="count">Conditional geometry</div>
+<h2 id="limit"></h2>
+<p id="fit" aria-live="polite"></p>
+<div id="scale"><div id="used"></div><div id="edge"></div></div>
+<p class="note">The dashed mark is the whole remaining light travel distance. Each crossing uses at least the separation at the early observation, in units of that horizon.</p>
+<p id="reading"></p></div>
+</div>
+</section>
+<section>
+<div class="count">Forecast only · A separate experiment</div>
+<h2>Would a light return take longer?</h2>
+<p id="place"></p>
+<label>Placement of the homes<select id="shape"><option value="3">Four groups in three dimensions</option><option value="2">Three groups in a plane</option></select></label>
+<table><thead><tr><th scope="col">Trial geometry</th><th scope="col">Early</th><th scope="col">Late</th><th scope="col">Change</th></tr></thead><tbody id="predictions"></tbody></table>
+<p class="note">Each range is half the time to receive a prompt reflection, in units of the trial horizon light time. The growing examples prescribe a 1% increase in the radius of the group over the active record. All the clocks use the same proper period. These positions can require acceleration.</p>
+<p id="resolution"></p>
+<p class="note">No calibrated prompt reflection was recorded. A change in range alone also fits motion in flat space.</p>
+</section>
+<details open><summary>What comes from these records?</summary>
+<p>The paired load digits, opening contrast and hand sign are measured. Both inboxes agree. The other load comes from reversing one earlier odd split and replaying the contacts. A version counts local commitments. No elapsed duration or assigned position enters the count.</p>
+<p>The calculation assumes local causal transmission, fixed comoving positions, a spatially flat expanding chart with a future event horizon, and a round physical boundary separating the two homes. It uses a supplied horizon capacity of 188.239 bits. A one-bit cost requires a radius of at least 7.289% of the horizon. A smaller cost relaxes the limit.</p>
+<p>Holding the homes at fixed physical distance changes the calculation. These measurements alone leave physical expansion, dimension and gravity open. Loom is a candidate. The final law is unknown.</p></details>
+<details><summary>How were these examples selected?</summary>
+<p>The first event has two legal branches with the same local report and the same stop. Their loads rejoin at the next visit. Among all such events, this example allows the most successive comparisons between one pair under the chosen timing. A later comparison can use a different decision at a different seam. Only its receiving home and sending home have to match. The longer relay paths involving several pairs are documented separately.</p></details>
+</main>
+<script>
+const data=/* RECORDS */null;
+const el=id=>document.getElementById(id);
+Object.keys(data.records).forEach(key=>el('sphere').add(new Option(key,key)));
+function forecast(){
+ const item=data.forecasts.records[el('sphere').value][el('shape').value];
+ el('place').textContent='Observer 0 times a return from home '+item.receiver+' at the start and again one period before version '+item.versions+'. Each placement gives identical probabilities for the '+item.signs.toLocaleString('en-US')+' hand signs tested in this settlement.';
+ el('predictions').replaceChildren();
+ const names={flat_fixed:'Flat, fixed',flat_growing:'Flat, growing',de_sitter_fixed:'De Sitter, fixed',de_sitter_growing:'De Sitter, growing'};
+ for(const [key,[a,b]] of Object.entries(item.radar)){
+   const row=el('predictions').insertRow();
+   for(const name of [names[key],a.toFixed(7),b.toFixed(7),key.endsWith('_growing')?'+'+((b/a-1)*100).toFixed(3)+'%':'0%']) row.insertCell().textContent=name;
+ }
+ const [early,late]=item.radar.de_sitter_growing;
+ const change=2*(late-early)/data.forecasts.gamma;
+ el('resolution').textContent='The growing de Sitter example adds '+change.toFixed(6)+' of a local period to the round trip. Errors below '+(Math.floor(change*250000)/1000000).toFixed(6)+' of a period per trip would separate that change from zero.';
+}
+el('shape').onchange=forecast;
+function draw(reset=false){
+ if(reset) forecast();
+ const item=data.records[el('sphere').value], rows=item.panels[el('mode').value], start=rows[0], last=rows.length-1;
+ const bits=Number(el('bits').value), distance=Math.sqrt(bits/data.bits);
+ el('step').max=last;
+ if(reset) el('step').value=last;
+ const i=Number(el('step').value), row=rows[i], cost=i*distance, fails=cost>=1;
+ el('prev').disabled=i===0;el('next').disabled=i===last;
+ el('title').textContent='Homes '+start.D+' and '+start.C+'  ·  '+last+' later crossings';
+ el('early').textContent='At version '+start.w+', home '+start.D+' cannot tell which load home '+start.C+' holds after its comparison with '+start.third+'. At version '+start.u+' it reads '+start.incoming+'. The alternative predicts '+start.alternative+'.';
+ el('path').replaceChildren();
+ rows.forEach((r,k)=>{
+   const b=document.createElement('button');
+   b.textContent=k?r.u:'Start';
+   b.setAttribute('aria-label',(k?'Crossing '+k:'Early choice')+', home '+r.D+', version '+r.u);
+   b.setAttribute('aria-current',String(k===i));
+   b.className=(k<i?'past ':'')+(k*distance>=1?'over':'');
+   b.onclick=()=>{el('step').value=k;draw();el('path').children[k].focus()};
+   el('path').append(b)
+ });
+ el('which').textContent=i?'Crossing '+i+' of '+last:'Early choice';
+ el('leg').textContent='Home '+row.C+' → home '+row.D;
+ const fields=[['Choice at local version',row.w],['Seam of the choice',row.seam],['Opening difference',row.contrast.toFixed(5)],['Receiving version',row.u],['Receiving slot',row.slot],['Recorded incoming load',row.incoming],['Replayed alternative',row.alternative],['Receiver’s hand sign',row.sign===0?'No trigger':row.sign>0?'Plus':'Minus']];
+ el('detail').replaceChildren();
+ fields.forEach(([label,value],k)=>{let a=document.createElement('dt'),b=document.createElement('dd');a.textContent=label;b.textContent=value;if(k===5)b.className='real';el('detail').append(a,b)});
+ el('handoff').textContent='On seam '+row.receiver_seam+', home '+row.D+' brought '+row.others[0]+'. The outgoing loads were '+row.others[1]+' at '+row.C+' and '+row.others[2]+' at '+row.D+'.';
+ el('limit').textContent=(100*cost).toFixed(1)+'% of the horizon';
+ el('fit').textContent=fails?'These crossings exceed the available distance.':'The necessary crossing bound is satisfied.';
+ el('fit').className=fails?'warning':'';
+ el('used').style.width=(80*cost)+'%';el('used').style.background=fails?'var(--warn)':'var(--sea)';
+ el('reading').textContent=bits?'At this cost at most '+(Math.ceil(1/distance)-1)+' crossings fit. Waiting consumes more of the available time.':'Without a minimum area, this comparison sets no upper limit on the crossing count.';
+}
+['sphere','mode'].forEach(k=>el(k).onchange=()=>draw(true));
+el('bits').onchange=()=>draw();el('step').oninput=()=>draw();
+el('prev').onclick=()=>{el('step').stepDown();draw()};el('next').onclick=()=>{el('step').stepUp();draw()};
+draw(true);
+</script></body></html>
