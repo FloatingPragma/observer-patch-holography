@@ -106,6 +106,12 @@ records gives upper tails of 0.00547 and 0.00177. These
 tests can resolve a term in a turn. They provide no
 independent standard of physical travel time.
 
+The [neighbouring-label test](DRIFT_CLOCK.md#can-the-same-meters-distinguish-reversed-drift)
+pools both electric meters at a time and uses the other
+parity to weight them. On the same four L2 settlements
+it separates forward and reversed immediate drift.
+Without the longest settlement the direction stays open.
+
 ## How an optical step would change with expansion
 
 Suppose the observed response has the description of a

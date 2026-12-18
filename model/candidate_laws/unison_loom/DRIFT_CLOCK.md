@@ -189,6 +189,97 @@ cutoff and intersect with the triangle. On the immediate
 axis use the one-dimensional version. A separate scalar
 implementation checks the sums at nodes and inside cells.
 
+## Can the same meters distinguish reversed drift?
+
+**2a · A sharper test on the same reports.** For immediate
+drift in [−1, 1], the full L2 outer set is [0.2808, 0.5234],
+rounded out. The [original test](PHASE_STEP.md) left a
+negative interval and another at high positive drift. The
+new calculation uses both electric readings for the test
+and borrows its weights from neighbouring labels.
+Leaving out the longest settlement still admits negative
+drift. This test assumes zero lag and a constant common
+coefficient. The [joint lag test](#the-electric-turn)
+addresses a different family.
+
+[Calculation](phase_neighbors.py) · [Checks](test_phase_neighbors.py)
+
+Use the same orientation as [the phase reader](phase_records.py).
+Put \(m_t=(C_t+2O_t)/3\) since the opening average has
+half the closing variance. For consecutive pairs form
+\(n_t=(m_{t-1}+m_{t+1})/2\), using zero beyond the ends
+of each settlement. Let J denote the signed circulation
+of current gains. For each of
+\(w=n_t,n_t+J_t/2,m_{t-1}+J_t\) and
+\(a=0.15,0.30,0.45,0.60\) compute
+\[
+ Y_t(d)=\sum_f \sin(a w_{ft})\,
+  \Im\{B_{f,t+1}\overline{B_{ft}}\exp(i d m_{ft}/2)\}.
+\]
+
+Separate even and odd starts **within each settlement**.
+For one parity hold the other parity's electric readings
+fixed. This fixes the weights given the load and contrast
+records. Test labels now use disjoint pairs of trace errors
+and independent electric errors. Within a label reflect
+all the trace and seam errors together as in the
+[phase test](PHASE_STEP.md). At the true d this negates
+Y, so conditional on magnitudes the signs are independent
+and fair, ignoring zeros. Combining both parities as if
+independent would invalidate this argument.
+
+Use the [same interval calculation](phase_step.py) with
+2,400 cells. For each channel bound the conditional
+two-sided sign tail by \(2\exp[-(\sum Y)^2/(2\sum Y^2)]\).
+Take the union bound across 12 weights and two parities,
+then across the four L2 panels. The simultaneous cutoff is
+0.05/96. A true d occupies one cell. This inversion requires
+no search penalty across d. Both this design and earlier
+variants were explored on the same records. The nominal
+allowance covers the listed comparisons for a fixed procedure.
+It does not cover the history of developing that procedure.
+
+| L2 panel | Pairs | Outer set with 24 channels and 5% per panel |
+|---|---:|---|
+| All | 57,996 | [0.2941, 0.4992] |
+| Without 6093 | 31,428 | [−1, −0.8674] or [0.2374, 0.5117] |
+| Pairs ending by 24 | 14,904 | [−1, −0.7566] or [0.1916, 0.5892] |
+| Later pairs | 43,092 | [0.2741, 0.6367] |
+
+On L1 the full panel leaves the whole range. On L2 with
+the four-panel allowance, the exponential bound alone still
+leaves [−1, −0.9825] on the full panel. To check those 21
+cells use the same sign tail for \(w=n_t+J_t/2,\ a=0.15\)
+at starts 1, 3, 5 and so on. This channel is included in
+the 96 above.
+
+Write v for the vector of cell-centre sums and e for the
+componentwise absolute interpolation errors. Put
+\(b=1024/\|v\|_2,\ q_i=\operatorname{round}(b|v_i|)\).
+For a fair-sign draw to match or exceed the observed
+absolute sum anywhere in the cell, its rounded absolute
+sum must reach
+\[
+ b\left(\left|\sum_i v_i\right|-2\sum_i e_i\right)
+ -\sum_i\big|q_i-b|v_i|\big|-10^{-6}.
+\]
+One error allowance applies to the observation and the
+other to the sign draw. A zero norm or nonpositive threshold
+retains the cell. Count the subsets with signed sum at
+least the threshold by the coefficients of
+\(\prod_i(1+X^{q_i})\). A subset of weight k gives
+\(2k-\sum_i q_i\). Double the upper count for symmetry
+and divide by the number of sign words. The largest upper
+tail is below 0.000100 across those cells, below 0.05/96.
+This tightens the bound on the same conditional tail.
+The exclusions concern the direction of a recorded turn.
+They do not calibrate a proper second.
+
+~~~sh
+python -B -m model.candidate_laws.unison_loom.phase_neighbors
+python -B -m pytest -q model/candidate_laws/unison_loom/test_phase_neighbors.py
+~~~
+
 ## Put three readings on one scale
 
 For the instantaneous comparison use the complete histories
