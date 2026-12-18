@@ -122,7 +122,13 @@ angle. Average the predicted delay for tied best fits.
 
 For each method and meter tabulate how often the majority sign agrees
 with a later contrast sign against rounded label minus predicted
-delay. Add one virtual hit and miss per observed lag. Fit a
+delay. Round the difference to nine decimal places and take the
+nearest integer, resolving half writes toward the larger lag.
+Different numerical bases of the same frame placed exact ties
+on different sides of that boundary in the initial release.
+The closest other case is more than 0.004 writes from a tie.
+The [scores](delay_future.json) use the corrected rounding.
+Add one virtual hit and miss per observed lag. Fit a
 nondecreasing probability by weighted least squares, with a floor of
 one half. Interpolate between lags and extend by the endpoint values.
 Use these fixed curves to forecast signs on the other two histories.
@@ -138,7 +144,7 @@ the paired squared error gain has range at most \(2|p-q|\) per sign.
 Sum these widths within each group to get \(r_h\). A one-sided
 95% Hoeffding lower bound for the expected gain subtracts
 \(\sqrt{\log(20)\sum_h r_h^2/2}/5760\) from its measured value.
-Against a common delay the loop gain of 0.00385 gives −0.00193.
+Against a common delay the loop gain of 0.00387 gives −0.00192.
 
 **Does direction matter at all?** Subtract the detector mean of the
 prefix probabilities at each question and future label to get \(w\).
@@ -150,9 +156,9 @@ a group. The Gaussian upper tail at \(z=\sum w_i x_i/D>0\) is
 at most \(\exp(-z^2/2)\). For a common sign probability use
 \(z=2\sum w_i 1[x_i>0]/D\) and the same bound by Hoeffding.
 
-The slow directions give 7.11 for loops and 3.26 using signs alone.
-The other band gives −0.30 on the continuous readings. Angle on the
-screen gives 9.33. The slow directions give only 0.35 on the electric
+The slow directions give 7.13 for loops and 3.26 using signs alone.
+The other band gives −0.36 on the continuous readings. Angle on the
+screen gives 9.33. The slow directions give only 0.26 on the electric
 readings. These are conditional diagnostics on a familiar archive.
 The direction test followed inspection of the scores. It cannot
 choose between screen and depth or measure variation across

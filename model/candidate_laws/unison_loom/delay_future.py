@@ -54,7 +54,10 @@ def predict_delays(readings,u,v,kind):
 
 
 def lag(times):
-    return np.floor(.5+np.arange(CUT+1,WINDOW+1)-times[:,:,None]).astype(int)
+    """Round half writes toward the later lag, including negative lags."""
+    # Equivalent bases of the recovered frame give different last bits at ties.
+    delta = np.arange(CUT+1,WINDOW+1)-times[:,:,None]
+    return np.floor(np.round(delta,9)+.5).astype(int)
 
 
 def calibrate(timing,votes,observed):

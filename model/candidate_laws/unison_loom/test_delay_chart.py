@@ -111,6 +111,15 @@ def test_clock_and_censoring():
     assert panel['modular']['maximum']>13.4
 
 
+def test_half_write_rounding():
+    # Labels 25 and 26 give -0.5 and +0.5 on the exact delay.
+    ties = 25.5+np.array([[-1.e-12,0,1.e-12]])
+    expected = np.broadcast_to(np.arange(future.WINDOW-future.CUT),(1,3,20))
+    np.testing.assert_array_equal(future.lag(ties),expected)
+    np.testing.assert_array_equal(future.lag(ties+1.e-6),expected-1)
+    np.testing.assert_array_equal(future.lag(ties-1.e-6),expected)
+
+
 def test_no_target_or_future_inputs():
     db = saved('readings')
     cal = saved('future')

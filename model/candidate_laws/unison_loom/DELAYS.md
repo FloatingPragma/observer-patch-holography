@@ -178,8 +178,8 @@ and 9093. Smaller mean squared probability error is better.
 | Prediction | Loop | Electric |
 |---|---:|---:|
 | Common delay | 0.08468 | 0.16555 |
-| Three slow directions | 0.08083 | 0.16427 |
-| Other band | 0.08454 | 0.16552 |
+| Three slow directions | 0.08082 | 0.16432 |
+| Other band | 0.08458 | 0.16550 |
 | Distance along screen edges | 0.07980 | 0.16447 |
 | Angle on a round screen | 0.07973 | 0.16455 |
 

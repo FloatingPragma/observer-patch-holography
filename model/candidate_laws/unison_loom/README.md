@@ -29,6 +29,16 @@ does as well. [Opposite pairs](DELAY_PROOF.md#opposite-pairs)
 rule out treating these decisions as exact light arrivals on
 one common clock. [Replay a held detector](DELAYS.md#replay-the-comparison).
 
+**How much of that delay belongs to the detector?** At 165.45
+degrees on the supplied chart, the combined late reports rank
+the recorded five-bit opening first on all four L2 spheres.
+The [full response curves](PROFILES.md) favour an expanding
+ball when the fitted arrival sets the first possible reading.
+Separate the earliest allowed signal from the later rise and
+steady and expanding balls give comparable predictions.
+[Clock bounds](PROFILE_CLOCK.md) · [Travel tests](PROFILE_FITS.md)
+· [Replay the two meters](PROFILES.md#replay-the-predictions)
+
 The [second route](SKY.md) gives the observer a scalar wave on a
 three-dimensional ball. Use two angular bands and a chosen optical
 clock. The electric and loop instruments agree within the measured
