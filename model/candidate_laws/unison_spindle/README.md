@@ -37,6 +37,8 @@ drive could test those rates.
 [Eight settled spheres](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
 · [Clock evidence](CLOCK.md) · [Three-dimensional charts and radar](RADAR.md)
 · [Continuous clock test](COAST.md) · [Two returns and the observer replay](ECHO.md) · [The Lean implications](Fringes.lean)
+· [Can one write carry both reports?](SPACING.md) · [A de Sitter sky](SHELL.md)
+· [Replay write 62](https://floatingpragma.ai/experiments/spindle-shell.html)
 
 ## 1 · What changes during settlement?
 
@@ -139,6 +141,17 @@ at the ordinary calibration. At one millionth of the distances
 an expanding chart and a line each reproduce the probability of
 any sign-based decision to within 0.286 percentage points, given
 the recorded settings. The full bound includes the private seals.
+
+**How far could one decision reach?** Observers 0 and 319 compare
+the records from 226 writes on four settled L2 spheres. With an
+[area inferred from the gauge action](SPACING.md) and an assumed
+redshift, a source inside a [round de Sitter shell](SHELL.md) could
+reach both selected patches in every test. Including every home
+whose report depends on the same choice leaves one failure. On
+L2-6093 at write 62 even the nearest points of patches 43 and 319
+are too far apart. This tests a localized source and one common
+deadline. Whether these addresses represent physical detectors
+at those distances remains open.
 
 ## Replay
 
