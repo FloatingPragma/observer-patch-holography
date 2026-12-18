@@ -1,5 +1,8 @@
 # Can home 0 locate a reply from its own two rates?
 
+The calibration here uses matched disturbances in two runs of
+the law. The [single settlement test](SINGLE.md) removes that input.
+
 **2a · Signal identification.** Home 0 recovers the signed edge and
 opening of each of five remote launches. At the first confirmed crest
 it can already distinguish them among all 1,920 edges and all elapsed

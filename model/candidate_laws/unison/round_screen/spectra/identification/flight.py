@@ -11,7 +11,7 @@ from ..verify import RELEASE, digest
 from . import archive, width
 
 
-def delivery(root, level, seed):
+def full_delivery(root, level, seed):
     key = f"L{level}-{seed}"
     entry = archive.index(root, archive.PULSE, RELEASE)[key]
     run = archive.manifest(root, entry)
@@ -44,7 +44,12 @@ def delivery(root, level, seed):
     receive.loads(active, tape)
     info = dict(run=key, manifest=entry["sha256"], receivers=receivers,
                 active=first["active_sha256"], writes=active["passes"])
-    return active["faces"], tape["rate"], signs, info
+    return active["faces"], tape, signs, info
+
+
+def delivery(root, level, seed):
+    faces, tape, signs, info = full_delivery(root, level, seed)
+    return faces, tape["rate"], signs, info
 
 
 def markers(series, source, threshold):

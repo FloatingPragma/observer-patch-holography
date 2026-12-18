@@ -1,5 +1,9 @@
 # What can one launch calibrate?
 
+This calculation on the law pairs the launch with a quiet history
+under the same disturbances. See the [ordinary launch](SINGLE.md)
+and [separate calibrations](STANDARDS.md) for observer tests.
+
 **2a · Measured surface response of Unison Arc.** Home 0 and the last
 home can recover a local rule for changes in rate and predict the two
 ends of a different signalling experiment. The rule uses an assumption

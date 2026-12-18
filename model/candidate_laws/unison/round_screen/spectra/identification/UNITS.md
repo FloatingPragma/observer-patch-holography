@@ -1,5 +1,9 @@
 # Can material transfers and fluctuations set the same clock scale?
 
+This calculation on the law uses a matched noise history for
+calibration. The [separate settlements](STANDARDS.md) test both
+readings with uncertainty in the response.
+
 **2a · Two calibrations of the Unison Arc step.** Home 0 and the last
 home can recover a step near one third from signed transfers and,
 separately, from fluctuations during drift. On levels 3 and 4 both

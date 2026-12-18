@@ -27,6 +27,12 @@ fluctuations](UNITS.md) separately set the scale of a step. Home 0 can
 also [locate a reply](RANGING.md) among all 1,920 edges on level 3
 and compare its clock with the responding home.
 
+The paired calculation uses a common noise history. With separate
+settlements the observers can [set both scales](STANDARDS.md)
+including calibration uncertainty. They can also [read the replies](SINGLE.md)
+from one complete calibration launch. A short calibration gives
+false returns in all four trials.
+
 ## 1 · What enters the comparison
 
 Use all 20 complete spheres of the [no-pulse preparation](../quiet.py).
