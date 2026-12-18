@@ -54,6 +54,12 @@ clock assumptions. Shortening the flight or changing the
 processing time can preserve the readings. A slower expansion
 and equal intervals remain hard to distinguish.
 
+On [one fourteen-label trip](FUTURE_LEGS.md), five subsequent
+crossings between the same two homes bound the expansion factor
+during the first light flights to less than 1.4 even if every
+wait changes. This requires fixed comoving locations and a
+causal interpretation of those later imports.
+
 The [second route](SKY.md) gives the observer a scalar wave on a
 three-dimensional ball. Use two angular bands and a chosen optical
 clock. The electric and loop instruments agree within the measured
@@ -596,4 +602,5 @@ lake env lean ../model/candidate_laws/unison_loom/HandSource.lean
 lake env lean ../model/candidate_laws/unison_loom/RingMemory.lean
 lake env lean ../model/candidate_laws/unison_loom/DelayHorizon.lean
 lake env lean ../model/candidate_laws/unison_loom/FrontDelay.lean
+lake env lean ../model/candidate_laws/unison_loom/FutureLegs.lean
 ~~~
