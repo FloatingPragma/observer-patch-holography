@@ -31,6 +31,12 @@ challenge the direct de Sitter clock conversion. An earlier chart
 [failed a detector check](CUTOFF_METERS.md).
 [Replay one home](CUTOFF.md#replay-the-comparison)
 
+**Does the hand tick at the same rate in motion?** On these
+[appointment routes](ROUTE_CLOCK.md) the signs challenge a rate
+of at most 0.60 radians per proper period, even when appointment
+times vary. Faster hands on different paths can agree on every
+sign probability. Home endpoints alone give little constraint.
+
 **When can the observer tell two openings apart?** The [decision
 times](DELAYS.md) recover the carrier's three slow directions from
 the loop reports. Eleven detectors predict the twelfth with an
