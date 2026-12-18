@@ -10,6 +10,11 @@ made from separate groups of detectors.
 These comparisons concern active records of the [reference law](../../README.md).
 The final law has not been found.
 
+The [single-home comparison](DRIFT.md) reads the drift inside each
+measurement and tests a clock that integrates field changes. The
+[interval test](INTERVAL.md) compares the private hand with the
+pin reading, allowing the proposed clock any placement and gain.
+
 ## 1 · What enters the comparison
 
 Use all 20 complete spheres of the [no-pulse preparation](../quiet.py).
@@ -227,5 +232,7 @@ pair and active digest. From the repository root run
 p=model.candidate_laws.unison.round_screen.spectra.identification
 python -B -m "$p" ROOT readings.json
 python -B -m "$p.windows" ROOT windows.json
+python -B -m "$p.local" ROOT local.json
+python -B -m "$p.width" ROOT width.json
 python -B -m pytest -q -o consider_namespace_packages=true model/candidate_laws/unison/round_screen/spectra/identification
 ~~~
