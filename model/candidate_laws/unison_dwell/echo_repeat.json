@@ -1,0 +1,543 @@
+{
+  "trials": [
+    {
+      "key": "L1-2402",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 25,
+          "last_receipt": 36,
+          "seal": 37,
+          "active_sha256": "24713f6a894ae5d60ed472bb71ea0e1877b502727c8dec6f42f45eb8499d90e7",
+          "local_sha256": "57a7332dc6d692c9272c0005ac8f534015b2d77fe4b665622d305273fc1211bc"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 25,
+          "last_receipt": 36,
+          "seal": 37,
+          "active_sha256": "24713f6a894ae5d60ed472bb71ea0e1877b502727c8dec6f42f45eb8499d90e7",
+          "local_sha256": "41568afa0cf0d9027fbc559f468817406a1b5636df64a09f2a226e44abcfc785"
+        }
+      ],
+      "writes": 25,
+      "terminal_odd": 52,
+      "with_next": 52,
+      "windows": 21,
+      "used": 52,
+      "pairs": 234,
+      "receivers": 208,
+      "first": {
+        "write": 1,
+        "edge": 88,
+        "corner": 4,
+        "source_corners": [
+          22,
+          25
+        ],
+        "sign": -1,
+        "half_difference": 0.07441101450589967,
+        "prediction": -0.07441101450589967,
+        "observed": 5.246639511515861
+      },
+      "sums": {
+        "cross": -1.3302257337765244,
+        "scale": 0.35856975604107116,
+        "expected_scale": 0.3522987277106592,
+        "raw_cross": -2.015167553084347,
+        "v0": 1.4043435590302205,
+        "v1": -0.023863592276241144,
+        "v2": 0.005517984918325617,
+        "now_cross": 2.7394131360246043,
+        "now_v": 1.3049201796900474,
+        "local_cross": 58.34664626492411,
+        "local_scale": 28.493386328700268,
+        "local_v0": 192.09612662124445,
+        "local_v1": 35.77884311523426,
+        "local_v2": 17.076227165428847
+      }
+    },
+    {
+      "key": "L1-3402",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 10,
+          "last_receipt": 21,
+          "seal": 22,
+          "active_sha256": "f44b14759ddc2aed217945c7ee338df6c86dc30e4fb04edef8a232de2472dcc7",
+          "local_sha256": "248144a24b265aad53cc6701fa30eb84a12a4dda0bf32a0e14d5e8d8d2392e95"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 10,
+          "last_receipt": 21,
+          "seal": 22,
+          "active_sha256": "f44b14759ddc2aed217945c7ee338df6c86dc30e4fb04edef8a232de2472dcc7",
+          "local_sha256": "ad4056f52b86ce77656eb4ba6d40d12124fd73c1c04ac36fe9a9541329a61d87"
+        }
+      ],
+      "writes": 10,
+      "terminal_odd": 27,
+      "with_next": 25,
+      "windows": 8,
+      "used": 25,
+      "pairs": 106,
+      "receivers": 91,
+      "first": {
+        "write": 1,
+        "edge": 36,
+        "corner": 1,
+        "source_corners": [
+          7,
+          18
+        ],
+        "sign": -1,
+        "half_difference": -0.08874105992255166,
+        "prediction": 0.08874105992255166,
+        "observed": 1.792265533834366
+      },
+      "sums": {
+        "cross": 1.0130070859635387,
+        "scale": 0.29526008975651574,
+        "expected_scale": 0.3469446966033768,
+        "raw_cross": 0.9011088894258267,
+        "v0": 1.3931962329639858,
+        "v1": 0.007541925522707233,
+        "v2": 0.005425147175436355,
+        "now_cross": 1.2597877212237083,
+        "now_v": 1.8720870889241548,
+        "local_cross": 21.562322834201943,
+        "local_scale": 15.454631202523409,
+        "local_v0": 109.55950364455934,
+        "local_v1": 13.436757168146782,
+        "local_v2": 9.985265886349186
+      }
+    },
+    {
+      "key": "L1-4402",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 10,
+          "last_receipt": 21,
+          "seal": 22,
+          "active_sha256": "1ba8529265c2f77b00f28c3ce7c33c136b868e4799210805a3cbd7cb5ebc3204",
+          "local_sha256": "39f11780adcc63524683e2bcca7d87ebe15b9f9a8a6275e34d304afeb3ad89e0"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 10,
+          "last_receipt": 21,
+          "seal": 22,
+          "active_sha256": "1ba8529265c2f77b00f28c3ce7c33c136b868e4799210805a3cbd7cb5ebc3204",
+          "local_sha256": "7b71910455211aac8864638f55cced716f3e7110d635fd1a48bf59855efb2fa3"
+        }
+      ],
+      "writes": 10,
+      "terminal_odd": 29,
+      "with_next": 27,
+      "windows": 7,
+      "used": 25,
+      "pairs": 87,
+      "receivers": 74,
+      "first": {
+        "write": 1,
+        "edge": 55,
+        "corner": 0,
+        "source_corners": [
+          11,
+          16
+        ],
+        "sign": 1,
+        "half_difference": -0.08874105992255166,
+        "prediction": -0.08874105992255166,
+        "observed": 2.819046757386498
+      },
+      "sums": {
+        "cross": 0.8293844558162833,
+        "scale": 0.16389940712049988,
+        "expected_scale": 0.14613896163120557,
+        "raw_cross": 0.8935669961724033,
+        "v0": 0.8385467603236914,
+        "v1": 0.005020772326665635,
+        "v2": 0.0015552285217104798,
+        "now_cross": -0.10140336403567497,
+        "now_v": 1.20522719994214,
+        "local_cross": 6.810158116946109,
+        "local_scale": 13.773189770838034,
+        "local_v0": 71.02573605229361,
+        "local_v1": 3.940759275981788,
+        "local_v2": 7.37707407967461
+      }
+    },
+    {
+      "key": "L1-41602",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 15,
+          "last_receipt": 26,
+          "seal": 27,
+          "active_sha256": "596de346835b087442b2d50051ca6372a411eaacd099641dec1b60e9679bf25d",
+          "local_sha256": "247105e51e0f76e0ea351838785a79cc999b8b06fa82f9fbb2e9fa4b1e114167"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 15,
+          "last_receipt": 26,
+          "seal": 27,
+          "active_sha256": "596de346835b087442b2d50051ca6372a411eaacd099641dec1b60e9679bf25d",
+          "local_sha256": "90feb446309825457182a71ae6b258c5134ec0d5a17a3c11f365a3d837fbb222"
+        }
+      ],
+      "writes": 15,
+      "terminal_odd": 30,
+      "with_next": 29,
+      "windows": 14,
+      "used": 29,
+      "pairs": 126,
+      "receivers": 117,
+      "first": {
+        "write": 1,
+        "edge": 59,
+        "corner": 10,
+        "source_corners": [
+          11,
+          41
+        ],
+        "sign": 1,
+        "half_difference": -0.08874105992255166,
+        "prediction": -0.08874105992255166,
+        "observed": 4.14044190923828
+      },
+      "sums": {
+        "cross": 0.17629919920029677,
+        "scale": 0.2779792826192892,
+        "expected_scale": 0.30553509288382746,
+        "raw_cross": -0.22590736932942995,
+        "v0": 1.828851141172023,
+        "v1": -0.005018156395222041,
+        "v2": 0.004453203892605212,
+        "now_cross": -0.20253878948259463,
+        "now_v": 0.8591721537038832,
+        "local_cross": 8.996910585723782,
+        "local_scale": 18.612884294742454,
+        "local_v0": 86.31155692384158,
+        "local_v1": 5.375926215420176,
+        "local_v2": 12.48073388682777
+      }
+    },
+    {
+      "key": "L2-2403",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 104,
+          "last_receipt": 127,
+          "seal": 128,
+          "active_sha256": "9859df8287c44aaca75f4fd9b2c5d0f9398fd4ff03cea2c589b1477af85de262",
+          "local_sha256": "85b2294a94b607275b7467ac875c3212f97d16d1b5136649035d43ba50681bba"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 104,
+          "last_receipt": 125,
+          "seal": 126,
+          "active_sha256": "9859df8287c44aaca75f4fd9b2c5d0f9398fd4ff03cea2c589b1477af85de262",
+          "local_sha256": "33aa3d11cf35a3c90b8dfc07a9c1c74ad378ca8d187c9f81196cb4e41e8f9022"
+        }
+      ],
+      "writes": 104,
+      "terminal_odd": 399,
+      "with_next": 399,
+      "windows": 94,
+      "used": 399,
+      "pairs": 1997,
+      "receivers": 1836,
+      "first": {
+        "write": 1,
+        "edge": 66,
+        "corner": 0,
+        "source_corners": [
+          13,
+          43
+        ],
+        "sign": 1,
+        "half_difference": -0.09665845078091172,
+        "prediction": -0.09665845078091172,
+        "observed": -0.9746669365275465
+      },
+      "sums": {
+        "cross": 2.302344465169667,
+        "scale": 1.7959744978937895,
+        "expected_scale": 1.838202589423262,
+        "raw_cross": -0.9924165252040628,
+        "v0": 8.926193039216976,
+        "v1": 0.05630908875306951,
+        "v2": 0.02447129899958878,
+        "now_cross": 2.503106277993726,
+        "now_v": 6.990322656402246,
+        "local_cross": 255.37931354076488,
+        "local_scale": 213.36379002190634,
+        "local_v0": 1137.6109044242817,
+        "local_v1": 140.85062462186164,
+        "local_v2": 121.76018585470842
+      }
+    },
+    {
+      "key": "L2-3403",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 60,
+          "last_receipt": 83,
+          "seal": 84,
+          "active_sha256": "16de6ab82485bad3ea06d3d5c7d2238ff1585ca9f8a1c81f1730035e7e4ea699",
+          "local_sha256": "a9bfd42143426e1263ccb52eff521d157170c51712ad31694c15d657eac11c58"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 60,
+          "last_receipt": 81,
+          "seal": 82,
+          "active_sha256": "16de6ab82485bad3ea06d3d5c7d2238ff1585ca9f8a1c81f1730035e7e4ea699",
+          "local_sha256": "3d68a46fb24e3cedaabc36735a2b5b1c8ce596edcd016ac61e70e54d939800b8"
+        }
+      ],
+      "writes": 60,
+      "terminal_odd": 324,
+      "with_next": 323,
+      "windows": 59,
+      "used": 323,
+      "pairs": 1620,
+      "receivers": 1470,
+      "first": {
+        "write": 1,
+        "edge": 257,
+        "corner": 1,
+        "source_corners": [
+          47,
+          104
+        ],
+        "sign": 1,
+        "half_difference": 0.09681974350048349,
+        "prediction": 0.19363948700096698,
+        "observed": 0.6089187710640486
+      },
+      "sums": {
+        "cross": 0.8755476935913442,
+        "scale": 1.8740236461474569,
+        "expected_scale": 1.7245383914657058,
+        "raw_cross": 3.564418010673806,
+        "v0": 9.758889109639842,
+        "v1": 0.057405461320580366,
+        "v2": 0.02872829459060589,
+        "now_cross": 2.0537739386820264,
+        "now_v": 8.216895269813287,
+        "local_cross": 186.79509760866083,
+        "local_scale": 169.82000714786213,
+        "local_v0": 899.2720990550846,
+        "local_v1": 99.63367116220536,
+        "local_v2": 94.10551733218199
+      }
+    },
+    {
+      "key": "L2-4403",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 42,
+          "last_receipt": 65,
+          "seal": 66,
+          "active_sha256": "51246a8a95208b9444e11f7b73d5a2b52e6ee96a9ab9e4f48028d9b8fc3254b6",
+          "local_sha256": "96d943bbaa7dd8bac9df87f3cba980dca0d01b894b5299645632da9ef65f9a4d"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 42,
+          "last_receipt": 63,
+          "seal": 64,
+          "active_sha256": "51246a8a95208b9444e11f7b73d5a2b52e6ee96a9ab9e4f48028d9b8fc3254b6",
+          "local_sha256": "fecc071d71fc57417f99d16b10f0914d6dce27ce6b57f788c1ba7fef82632b78"
+        }
+      ],
+      "writes": 42,
+      "terminal_odd": 312,
+      "with_next": 305,
+      "windows": 41,
+      "used": 304,
+      "pairs": 1491,
+      "receivers": 1354,
+      "first": {
+        "write": 1,
+        "edge": 257,
+        "corner": 1,
+        "source_corners": [
+          47,
+          104
+        ],
+        "sign": 1,
+        "half_difference": 0.09681974350048349,
+        "prediction": 0.09681974350048349,
+        "observed": -3.843410534678853
+      },
+      "sums": {
+        "cross": 1.2588210044782,
+        "scale": 1.4472263066125453,
+        "expected_scale": 1.4064125017750035,
+        "raw_cross": 0.533757093965918,
+        "v0": 7.0879004163857955,
+        "v1": 0.0518913844063839,
+        "v2": 0.019268692082254152,
+        "now_cross": -0.6155693362371385,
+        "now_v": 5.017051507096719,
+        "local_cross": 145.5378380071512,
+        "local_scale": 152.86752035508135,
+        "local_v0": 806.3272030780804,
+        "local_v1": 72.51715235289208,
+        "local_v2": 80.17959292904693
+      }
+    },
+    {
+      "key": "L2-41603",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 56,
+          "last_receipt": 79,
+          "seal": 80,
+          "active_sha256": "ed2bec04fb8d523c6802e8ee85dcb5e487123754b2d8c5d2569ad4fd20eb967c",
+          "local_sha256": "50ca9dbe8a2bdc266cb211c73fa4f2814b5ecfc524dddd2ac879fc05ab969036"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 56,
+          "last_receipt": 77,
+          "seal": 78,
+          "active_sha256": "ed2bec04fb8d523c6802e8ee85dcb5e487123754b2d8c5d2569ad4fd20eb967c",
+          "local_sha256": "f066f994451db3718a7618e1ab1d3ed25c7a1d109863255d147ed793d28f5c51"
+        }
+      ],
+      "writes": 56,
+      "terminal_odd": 317,
+      "with_next": 310,
+      "windows": 55,
+      "used": 310,
+      "pairs": 1625,
+      "receivers": 1513,
+      "first": {
+        "write": 1,
+        "edge": 261,
+        "corner": 1,
+        "source_corners": [
+          48,
+          117
+        ],
+        "sign": 1,
+        "half_difference": 0.09681974350048349,
+        "prediction": 0.09681974350048349,
+        "observed": 0.021557278039851108
+      },
+      "sums": {
+        "cross": -2.7411181557171433,
+        "scale": 1.4504084637471173,
+        "expected_scale": 1.3516678345472408,
+        "raw_cross": -3.0074065391388896,
+        "v0": 7.882997823093359,
+        "v1": -0.07814386903000177,
+        "v2": 0.02298516409338423,
+        "now_cross": 0.7251950998938905,
+        "now_v": 5.3001770263775105,
+        "local_cross": 145.17030759857687,
+        "local_scale": 162.31178820628543,
+        "local_v0": 723.1710900819644,
+        "local_v1": 76.72162366934866,
+        "local_v2": 88.4118036264904
+      }
+    }
+  ],
+  "totals": {
+    "writes": 322,
+    "terminal_odd": 1490,
+    "with_next": 1470,
+    "windows": 299,
+    "used": 1467,
+    "pairs": 7286,
+    "receivers": 6663
+  },
+  "result": {
+    "cross": 2.3840600147256623,
+    "scale": 7.663341449938285,
+    "expected_scale": 7.471738796040281,
+    "raw_cross": -0.3480469965187753,
+    "v0": 39.12091808182589,
+    "v1": 0.07114301462794169,
+    "v2": 0.11240501427391071,
+    "now_cross": 8.361764684062548,
+    "now_v": 30.765853081949988,
+    "local_cross": 828.5985945569497,
+    "local_scale": 774.6971973279394,
+    "local_v0": 4025.37421988135,
+    "local_v1": 448.2553575810907,
+    "local_v2": 431.3764007607082,
+    "apparent_gain": 0.31109928094680706,
+    "tests": [
+      {
+        "beta": -1,
+        "difference": 10.047401464663947,
+        "squared_weights": 39.37560912535569,
+        "log_e": -1.5565485848081142
+      },
+      {
+        "beta": 0,
+        "difference": 2.3840600147256623,
+        "squared_weights": 39.12091808182589,
+        "log_e": -2.1503889305152297
+      },
+      {
+        "beta": 1,
+        "difference": -5.2792814352126225,
+        "squared_weights": 39.09103706684392,
+        "log_e": -2.009883035880246
+      }
+    ],
+    "local_tests": [
+      {
+        "beta": -1,
+        "difference": 1603.2957918848892,
+        "squared_weights": 5353.26133580424,
+        "log_e": 115.39576248828675
+      },
+      {
+        "beta": 0,
+        "difference": 828.5985945569497,
+        "squared_weights": 4025.37421988135,
+        "log_e": 38.138366596335594
+      },
+      {
+        "beta": 1,
+        "difference": 53.901397229010286,
+        "squared_weights": 3560.239905479877,
+        "log_e": -4.231449673173563
+      }
+    ],
+    "simultaneous_log_e": -1.5087676093754456
+  }
+}
