@@ -23,6 +23,12 @@ The statistical curvature can have either sign at positive
 uncertainty in the electric kick. Their proposed common
 positive conversion fails. [Replay the five listeners](POLARITY.md#replay-five-listeners).
 
+**Would that difference change a clock?** The [electric and hand comparison](POLARITY_CLOCK.md)
+follows 132 travelling hands. Their records distinguish a
+missed increment. They give at most 54.60% success at equal
+odds for detecting the tested energy-dependent delay under
+the calibrated sign model.
+
 **What will appear in the next record?** On the four
 320-home histories, observer 0 uses its own three contacts
 and loop reports to [predict 1,074 openings](IMPULSE.md).
@@ -516,7 +522,7 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     diamonds diamond_geometry diamond_clock dimension diamond_sky diamond_pairs diamond_lags diamond_launch diamond_repeat \
     phase_choice phase_copies phase_step phase_optical phase_radius phase_brightness \
     impulse_home impulse_inbox impulse_order impulse_phase impulse_replay impulse_events impulse_radar \
-    polarity_scores polarity_hidden polarity_region polarity_forecast polarity_support polarity_resolution polarity_null
+    polarity_scores polarity_hidden polarity_region polarity_forecast polarity_support polarity_resolution polarity_null polarity_clock
 do
     python -B -m "$r.$task"
 done
@@ -555,4 +561,5 @@ lake env lean ../model/candidate_laws/unison_loom/Diamond.lean
 lake env lean ../model/candidate_laws/unison_loom/PhaseCopies.lean
 lake env lean ../model/candidate_laws/unison_loom/Impulse.lean
 lake env lean ../model/candidate_laws/unison_loom/Polarity.lean
+lake env lean ../model/candidate_laws/unison_loom/PolarityClock.lean
 ~~~

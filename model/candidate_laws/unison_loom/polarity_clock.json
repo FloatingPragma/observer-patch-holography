@@ -1,0 +1,2381 @@
+{
+  "phase": 0.5253441048502933,
+  "L1-6092": [
+    {
+      "home": 23,
+      "alternatives": 2,
+      "energy": -0.014179464346658049,
+      "pure": 0.0,
+      "measured": 0.09103219171436626,
+      "se": 0.09622504486493762,
+      "read": {
+        "write": 13,
+        "end": 21,
+        "age": 12,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 28,
+      "alternatives": 2,
+      "energy": -0.006334762328551964,
+      "pure": 0.0,
+      "measured": -0.00885422558956998,
+      "se": 0.0093121011159617,
+      "read": {
+        "write": 3,
+        "end": 18,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 59,
+      "alternatives": 2,
+      "energy": -0.0005307475562813112,
+      "pure": -0.00037037037037037035,
+      "measured": -0.0006396791859720539,
+      "se": 0.0006415002990995842,
+      "read": {
+        "write": 22,
+        "end": 56,
+        "age": 22,
+        "stay": false,
+        "plus": true
+      }
+    }
+  ],
+  "L1-7092": [
+    {
+      "home": 23,
+      "alternatives": 2,
+      "energy": -0.008577419002084946,
+      "pure": -0.007575757575757569,
+      "measured": -0.0008113996191944344,
+      "se": 0.01312159702703695,
+      "read": {
+        "write": 3,
+        "end": 7,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    }
+  ],
+  "L1-8092": [
+    {
+      "home": 62,
+      "alternatives": 2,
+      "energy": -0.0076983742235147016,
+      "pure": 7.401486830834377e-17,
+      "measured": 0.0009143742230696758,
+      "se": 0.011786144548545615,
+      "read": {
+        "write": 3,
+        "end": 24,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    }
+  ],
+  "L1-9092": [
+    {
+      "home": 23,
+      "alternatives": 2,
+      "energy": -0.0005304402615027254,
+      "pure": -0.00046428750690156545,
+      "measured": -0.0003800030731183115,
+      "se": 0.0008041695512730068,
+      "read": {
+        "write": 3,
+        "end": 22,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 29,
+      "alternatives": 2,
+      "energy": 0.01384295729544461,
+      "pure": 0.0,
+      "measured": 0.003276648745826798,
+      "se": 0.01924500897298752,
+      "read": {
+        "write": 3,
+        "end": 70,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 31,
+      "alternatives": 2,
+      "energy": -0.004872322122589562,
+      "pure": 0.0,
+      "measured": -0.01125963474024138,
+      "se": 0.025864674395829068,
+      "read": {
+        "write": 3,
+        "end": 19,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    }
+  ],
+  "L1": {
+    "energy": {
+      "gain": -1.9222150968554914,
+      "se": 2.36050513862526,
+      "power": 0.0005899535547292918
+    },
+    "cross": {
+      "gain": -2.2216356802521684,
+      "se": 2.685673006344005,
+      "power": 0.0005168518007941376
+    }
+  },
+  "L2-6093": [
+    {
+      "home": 4,
+      "alternatives": 3,
+      "energy": -0.00011179601374768875,
+      "pure": -0.0001876634034977028,
+      "measured": 0.00020433252235126957,
+      "se": 0.0002963350879355639,
+      "read": {
+        "write": 119,
+        "end": 7,
+        "age": 119,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 9,
+      "alternatives": 2,
+      "energy": -0.028126311999323375,
+      "pure": 0.0,
+      "measured": -0.02055430335940922,
+      "se": 0.05107329304369766,
+      "read": {
+        "write": 12,
+        "end": 11,
+        "age": 12,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 23,
+      "alternatives": 2,
+      "energy": -0.003862158489924766,
+      "pure": -0.002422480620155043,
+      "measured": 0.0005493518508605487,
+      "se": 0.0041958595144594895,
+      "read": {
+        "write": 3,
+        "end": 22,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 26,
+      "alternatives": 2,
+      "energy": -0.008358747316212967,
+      "pure": 0.0,
+      "measured": -0.03040745568982247,
+      "se": 0.029456646387225806,
+      "read": {
+        "write": 3,
+        "end": 86,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 29,
+      "alternatives": 2,
+      "energy": -0.018889018828684344,
+      "pure": 0.0,
+      "measured": 0.032094804883947045,
+      "se": 0.07216878364870322,
+      "read": {
+        "write": 3,
+        "end": 26,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 58,
+      "alternatives": 2,
+      "energy": 0.010925918776119047,
+      "pure": -0.023809523809523798,
+      "measured": 0.013646994317401236,
+      "se": 0.04123930494211612,
+      "read": {
+        "write": 6,
+        "end": 59,
+        "age": 4,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 63,
+      "alternatives": 2,
+      "energy": -0.0006851287884075156,
+      "pure": 0.0,
+      "measured": -0.0015748864112216975,
+      "se": 0.0045781396220705844,
+      "read": {
+        "write": 3,
+        "end": 62,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 64,
+      "alternatives": 2,
+      "energy": 0.20345644967938809,
+      "pure": 0.0,
+      "measured": 0.36148149510035077,
+      "se": 0.2415516241107745,
+      "read": {
+        "write": 3,
+        "end": 0,
+        "age": 2,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 72,
+      "alternatives": 2,
+      "energy": -0.0006309940095223539,
+      "pure": -0.0009074410163339245,
+      "measured": -0.0018605228103758822,
+      "se": 0.0015717339451623204,
+      "read": {
+        "write": 122,
+        "end": 4,
+        "age": 121,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 78,
+      "alternatives": 2,
+      "energy": 0.013606332937918256,
+      "pure": -0.02131782945736438,
+      "measured": 0.043480492331308254,
+      "se": 0.0369235637272435,
+      "read": {
+        "write": 8,
+        "end": 66,
+        "age": 6,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 79,
+      "alternatives": 4,
+      "energy": -0.0004821573241279522,
+      "pure": -0.0007348992340088974,
+      "measured": 0.039733320115250756,
+      "se": 0.014839715241242751,
+      "read": {
+        "write": 3,
+        "end": 76,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 92,
+      "alternatives": 2,
+      "energy": -0.0027547698359893943,
+      "pure": 0.0,
+      "measured": -0.005423635671117521,
+      "se": 0.0034889795563219582,
+      "read": {
+        "write": 3,
+        "end": 81,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 99,
+      "alternatives": 2,
+      "energy": 0.0008717631926575503,
+      "pure": 0.0,
+      "measured": 0.017080324694605103,
+      "se": 0.01924500897298752,
+      "read": {
+        "write": 3,
+        "end": 15,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 101,
+      "alternatives": 2,
+      "energy": -0.0020669658702696754,
+      "pure": -0.0010197144799456253,
+      "measured": -0.004042857996813816,
+      "se": 0.0017661972884794805,
+      "read": {
+        "write": 142,
+        "end": 103,
+        "age": 142,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 113,
+      "alternatives": 2,
+      "energy": -0.04081393720111469,
+      "pure": -0.026159732185557154,
+      "measured": -0.06530923002792172,
+      "se": 0.0453099852577798,
+      "read": {
+        "write": 3,
+        "end": 124,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 140,
+      "alternatives": 2,
+      "energy": -0.009373770693329089,
+      "pure": -0.013888888888888876,
+      "measured": -0.01863414453588671,
+      "se": 0.024056261216234404,
+      "read": {
+        "write": 7,
+        "end": 129,
+        "age": 7,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 142,
+      "alternatives": 2,
+      "energy": 0.002362248739952732,
+      "pure": 0.0,
+      "measured": 0.024563434652522274,
+      "se": 0.041239304942116126,
+      "read": {
+        "write": 36,
+        "end": 143,
+        "age": 36,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 143,
+      "alternatives": 2,
+      "energy": -0.035023950225272694,
+      "pure": 0.0,
+      "measured": 0.04115452091986008,
+      "se": 0.04811252243246881,
+      "read": {
+        "write": 34,
+        "end": 140,
+        "age": 34,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 156,
+      "alternatives": 2,
+      "energy": 0.0005111554293437755,
+      "pure": -0.002136752136752148,
+      "measured": -0.00039487670062306277,
+      "se": 0.0037009632640360624,
+      "read": {
+        "write": 31,
+        "end": 159,
+        "age": 30,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 188,
+      "alternatives": 2,
+      "energy": -0.0016452244491462686,
+      "pure": -0.0017543859649122862,
+      "measured": 0.0019796825764704933,
+      "se": 0.0030386856273138196,
+      "read": {
+        "write": 4,
+        "end": 191,
+        "age": 2,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 204,
+      "alternatives": 2,
+      "energy": -0.04065979153531171,
+      "pure": 0.14583333333333334,
+      "measured": -0.238704269566165,
+      "se": 0.2525907427704613,
+      "read": {
+        "write": 3,
+        "end": 206,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 206,
+      "alternatives": 2,
+      "energy": -0.007591642284901008,
+      "pure": -0.023809523809523725,
+      "measured": -0.009091580207434963,
+      "se": 0.04123930494211612,
+      "read": {
+        "write": 3,
+        "end": 201,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 207,
+      "alternatives": 2,
+      "energy": -0.059831297898325114,
+      "pure": 0.0,
+      "measured": -0.0024564527226447197,
+      "se": 0.12629537138523064,
+      "read": {
+        "write": 3,
+        "end": 204,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 210,
+      "alternatives": 2,
+      "energy": -0.006820455099675022,
+      "pure": 0.0,
+      "measured": -0.012369911078226712,
+      "se": 0.009954314986028024,
+      "read": {
+        "write": 4,
+        "end": 222,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 217,
+      "alternatives": 2,
+      "energy": -0.00020320728060212664,
+      "pure": -0.00010828292161761215,
+      "measured": -0.0006002708152013966,
+      "se": 0.00018755152183368577,
+      "read": {
+        "write": 3,
+        "end": 222,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 223,
+      "alternatives": 2,
+      "energy": -0.14011294864979926,
+      "pure": 0.0,
+      "measured": -0.34589009335783216,
+      "se": 0.22452510468485443,
+      "read": {
+        "write": 5,
+        "end": 222,
+        "age": 4,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 224,
+      "alternatives": 2,
+      "energy": 0.004665446953034371,
+      "pure": 0.0,
+      "measured": -0.0795547824937978,
+      "se": 0.19245008972987523,
+      "read": {
+        "write": 139,
+        "end": 208,
+        "age": 137,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 226,
+      "alternatives": 4,
+      "energy": -0.002791567244450171,
+      "pure": -0.000951565712626723,
+      "measured": -0.0019076946896748712,
+      "se": 0.004476695337539173,
+      "read": {
+        "write": 140,
+        "end": 227,
+        "age": 140,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 227,
+      "alternatives": 2,
+      "energy": -0.00022658936288004496,
+      "pure": -0.0002480158730158906,
+      "measured": -0.0003022715935358429,
+      "se": 0.0004295760931470429,
+      "read": {
+        "write": 139,
+        "end": 224,
+        "age": 139,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 229,
+      "alternatives": 2,
+      "energy": -0.000721321433801081,
+      "pure": -0.0007507507507507801,
+      "measured": 0.0007648048324148815,
+      "se": 0.0013003384441207786,
+      "read": {
+        "write": 4,
+        "end": 231,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 230,
+      "alternatives": 2,
+      "energy": -0.004260236771921969,
+      "pure": 0.0,
+      "measured": -0.007495231040877752,
+      "se": 0.006952038791847565,
+      "read": {
+        "write": 3,
+        "end": 217,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 238,
+      "alternatives": 2,
+      "energy": -0.03147091782937831,
+      "pure": 0.0,
+      "measured": 0.03691048239085819,
+      "se": 0.04441155916843275,
+      "read": null
+    },
+    {
+      "home": 241,
+      "alternatives": 2,
+      "energy": 0.00033988970518219336,
+      "pure": -0.0026570048309178715,
+      "measured": -0.002240434064243389,
+      "se": 0.004602067363105712,
+      "read": {
+        "write": 6,
+        "end": 170,
+        "age": 5,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 246,
+      "alternatives": 2,
+      "energy": -0.0033285426143969525,
+      "pure": 0.0,
+      "measured": -0.00018568818676398865,
+      "se": 0.007065475322250665,
+      "read": {
+        "write": 3,
+        "end": 165,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 249,
+      "alternatives": 2,
+      "energy": -0.016179418865029545,
+      "pure": 0.0,
+      "measured": -0.12719785289286606,
+      "se": 0.09622504486493762,
+      "read": {
+        "write": 4,
+        "end": 251,
+        "age": 4,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 254,
+      "alternatives": 2,
+      "energy": -0.01198782271968269,
+      "pure": 0.041666666666666664,
+      "measured": 0.0799013693029619,
+      "se": 0.07216878364870322,
+      "read": {
+        "write": 6,
+        "end": 255,
+        "age": 6,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 257,
+      "alternatives": 2,
+      "energy": -0.0003926691359195239,
+      "pure": -0.006944444444444457,
+      "measured": 0.01400518458697339,
+      "se": 0.012028130608117202,
+      "read": {
+        "write": 4,
+        "end": 268,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 275,
+      "alternatives": 2,
+      "energy": -0.002700479011665785,
+      "pure": -0.009259259259259264,
+      "measured": -0.0035693209393443904,
+      "se": 0.016037507477489603,
+      "read": {
+        "write": 38,
+        "end": 272,
+        "age": 37,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 289,
+      "alternatives": 2,
+      "energy": -0.003974604890741137,
+      "pure": -0.003623188405797099,
+      "measured": -0.015233518946849918,
+      "se": 0.006275546404235062,
+      "read": {
+        "write": 5,
+        "end": 291,
+        "age": 5,
+        "stay": false,
+        "plus": false
+      }
+    }
+  ],
+  "L2-7093": [
+    {
+      "home": 10,
+      "alternatives": 2,
+      "energy": 0.03399510034237799,
+      "pure": 0.0,
+      "measured": 0.487939177823586,
+      "se": 0.19245008972987523,
+      "read": {
+        "write": 6,
+        "end": 97,
+        "age": 4,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 17,
+      "alternatives": 2,
+      "energy": -0.004959272329916803,
+      "pure": 0.0,
+      "measured": 0.006910691374980377,
+      "se": 0.09622504486493762,
+      "read": {
+        "write": 59,
+        "end": 28,
+        "age": 59,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 20,
+      "alternatives": 2,
+      "energy": 0.008371883527481638,
+      "pure": 0.0,
+      "measured": 0.09253101300935368,
+      "se": 0.1023778863146797,
+      "read": {
+        "write": 3,
+        "end": 8,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 26,
+      "alternatives": 2,
+      "energy": 0.00012048562350447638,
+      "pure": 0.0,
+      "measured": -0.0044724764338792255,
+      "se": 0.002639023642712823,
+      "read": {
+        "write": 3,
+        "end": 38,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 69,
+      "alternatives": 2,
+      "energy": 0.001640081768300142,
+      "pure": -0.012121212121212125,
+      "measured": 0.023895606085930013,
+      "se": 0.02099455524325912,
+      "read": {
+        "write": 47,
+        "end": 71,
+        "age": 45,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 70,
+      "alternatives": 2,
+      "energy": 0.010065961038205978,
+      "pure": 0.0,
+      "measured": -0.04368822452676174,
+      "se": 0.03608439182435161,
+      "read": {
+        "write": 46,
+        "end": 76,
+        "age": 46,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 76,
+      "alternatives": 2,
+      "energy": 0.03582392393363393,
+      "pure": 0.0,
+      "measured": -0.044115930516821236,
+      "se": 0.07216878364870322,
+      "read": {
+        "write": 11,
+        "end": 79,
+        "age": 11,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 81,
+      "alternatives": 2,
+      "energy": -0.0004195248576308053,
+      "pure": -0.00023202788176969932,
+      "measured": -0.0005756388625287842,
+      "se": 0.00040188407999770386,
+      "read": {
+        "write": 4,
+        "end": 92,
+        "age": 4,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 84,
+      "alternatives": 2,
+      "energy": -0.0018187409794741304,
+      "pure": -0.0018853695324283493,
+      "measured": 0.00044737089531133103,
+      "se": 0.0032655558212082905,
+      "read": {
+        "write": 4,
+        "end": 87,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 88,
+      "alternatives": 2,
+      "energy": -0.041903199853068826,
+      "pure": 0.0,
+      "measured": -0.026203862788651392,
+      "se": 0.05773502691896256,
+      "read": {
+        "write": 3,
+        "end": 244,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 97,
+      "alternatives": 2,
+      "energy": -0.09921319800071526,
+      "pure": -0.08333333333333333,
+      "measured": 0.0005218446904349805,
+      "se": 0.14433756729740643,
+      "read": {
+        "write": 5,
+        "end": 108,
+        "age": 5,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 99,
+      "alternatives": 2,
+      "energy": -0.12102965577094474,
+      "pure": 0.0,
+      "measured": -0.07881031586158466,
+      "se": 0.19245008972987523,
+      "read": {
+        "write": 3,
+        "end": 96,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 125,
+      "alternatives": 2,
+      "energy": 0.012737395176403177,
+      "pure": 0.0,
+      "measured": -0.02156213361093747,
+      "se": 0.02566001196398337,
+      "read": {
+        "write": 33,
+        "end": 117,
+        "age": 33,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 138,
+      "alternatives": 2,
+      "energy": -0.01383220837660481,
+      "pure": 0.0,
+      "measured": -0.06269578696845587,
+      "se": 0.03330866937632457,
+      "read": null
+    },
+    {
+      "home": 140,
+      "alternatives": 2,
+      "energy": 0.016692528111066793,
+      "pure": -0.03079710144927536,
+      "measured": 0.01748254614783122,
+      "se": 0.05334214443599802,
+      "read": {
+        "write": 16,
+        "end": 143,
+        "age": 15,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 162,
+      "alternatives": 2,
+      "energy": -0.0020238763782377267,
+      "pure": -0.0011943922305764538,
+      "measured": -0.003983725711778282,
+      "se": 0.002068748027523917,
+      "read": {
+        "write": 3,
+        "end": 163,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 166,
+      "alternatives": 2,
+      "energy": -0.0009842511393557986,
+      "pure": -0.0026881720430107525,
+      "measured": -0.001641453227297925,
+      "se": 0.004656050557980853,
+      "read": {
+        "write": 3,
+        "end": 172,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 172,
+      "alternatives": 2,
+      "energy": -0.0003263889278481108,
+      "pure": -0.0001631988785153471,
+      "measured": -0.0005514201261299293,
+      "se": 0.0002826687493268583,
+      "read": {
+        "write": 3,
+        "end": 166,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 183,
+      "alternatives": 2,
+      "energy": -0.0492143702152777,
+      "pure": -0.055555555555555504,
+      "measured": -0.13407577722734226,
+      "se": 0.09622504486493762,
+      "read": null
+    },
+    {
+      "home": 193,
+      "alternatives": 4,
+      "energy": 0.03280370664313468,
+      "pure": -0.0002305741295826428,
+      "measured": -0.09972203509239545,
+      "se": 0.1968243605725046,
+      "read": {
+        "write": 9,
+        "end": 178,
+        "age": 7,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 199,
+      "alternatives": 2,
+      "energy": 0.041402610571535076,
+      "pure": 0.0,
+      "measured": 0.0072474458887728035,
+      "se": 0.09622504486493762,
+      "read": {
+        "write": 5,
+        "end": 197,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 204,
+      "alternatives": 2,
+      "energy": -0.003026004867613878,
+      "pure": -0.002943722943722915,
+      "measured": -0.00434579120028567,
+      "se": 0.005098677701934358,
+      "read": {
+        "write": 3,
+        "end": 198,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 211,
+      "alternatives": 2,
+      "energy": -0.06557331849217701,
+      "pure": -0.03277092796885139,
+      "measured": -0.036473996161836095,
+      "se": 0.05676091225323056,
+      "read": {
+        "write": 3,
+        "end": 208,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 228,
+      "alternatives": 2,
+      "energy": 0.06834924590063982,
+      "pure": 0.0,
+      "measured": -0.02737795007459857,
+      "se": 0.09622504486493762,
+      "read": {
+        "write": 11,
+        "end": 231,
+        "age": 10,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 237,
+      "alternatives": 2,
+      "energy": -0.00081897175952927,
+      "pure": -0.000520345509418226,
+      "measured": -0.0010535954432770362,
+      "se": 0.0009012648598027251,
+      "read": {
+        "write": 3,
+        "end": 234,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 239,
+      "alternatives": 3,
+      "energy": -0.0029769832339638334,
+      "pure": -0.007955898014157728,
+      "measured": -0.011212337598372011,
+      "se": 0.01747219114045488,
+      "read": {
+        "write": 3,
+        "end": 237,
+        "age": 2,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 243,
+      "alternatives": 2,
+      "energy": 0.005490225805817434,
+      "pure": -0.0039729837107667825,
+      "measured": 0.007145335137808345,
+      "se": 0.0068814096446916054,
+      "read": {
+        "write": 3,
+        "end": 242,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 247,
+      "alternatives": 2,
+      "energy": -0.0009494046756355103,
+      "pure": 3.700743415417188e-17,
+      "measured": -0.01142875341014305,
+      "se": 0.005660296756761042,
+      "read": {
+        "write": 4,
+        "end": 246,
+        "age": 4,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 253,
+      "alternatives": 2,
+      "energy": -0.0014267964987314057,
+      "pure": 0.0,
+      "measured": -0.0038282034416302485,
+      "se": 0.002639702285861127,
+      "read": {
+        "write": 4,
+        "end": 245,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 262,
+      "alternatives": 2,
+      "energy": -0.021229417476030715,
+      "pure": 0.0,
+      "measured": -0.17562012641149316,
+      "se": 0.14433756729740643,
+      "read": {
+        "write": 3,
+        "end": 260,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 289,
+      "alternatives": 2,
+      "energy": -0.010856542504852375,
+      "pure": 0.0,
+      "measured": -0.022014570747706404,
+      "se": 0.015193428136569105,
+      "read": {
+        "write": 10,
+        "end": 218,
+        "age": 10,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 310,
+      "alternatives": 2,
+      "energy": 0.00034601389965328595,
+      "pure": -0.00047214353163360645,
+      "measured": -4.9944282658925354e-05,
+      "se": 0.0008177765852544274,
+      "read": {
+        "write": 3,
+        "end": 229,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 311,
+      "alternatives": 2,
+      "energy": -0.003791567624619668,
+      "pure": 0.0,
+      "measured": -0.020966910150013673,
+      "se": 0.01317604348773004,
+      "read": null
+    },
+    {
+      "home": 312,
+      "alternatives": 2,
+      "energy": -0.11217146555121608,
+      "pure": 0.0,
+      "measured": -0.14426915357187986,
+      "se": 0.2091044244180375,
+      "read": {
+        "write": 5,
+        "end": 315,
+        "age": 5,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 313,
+      "alternatives": 2,
+      "energy": -0.061006912427573036,
+      "pure": -0.0714285714285714,
+      "measured": -0.166818413889118,
+      "se": 0.12371791482634836,
+      "read": {
+        "write": 3,
+        "end": 82,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 314,
+      "alternatives": 2,
+      "energy": -0.0071415554331129205,
+      "pure": 0.0,
+      "measured": 0.00425314042195624,
+      "se": 0.04811252243246881,
+      "read": {
+        "write": 6,
+        "end": 317,
+        "age": 4,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 317,
+      "alternatives": 2,
+      "energy": 0.0022019589773964307,
+      "pure": -0.0069444444444444935,
+      "measured": -0.0052308997113515955,
+      "se": 0.012028130608117202,
+      "read": {
+        "write": 5,
+        "end": 319,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    }
+  ],
+  "L2-8093": [
+    {
+      "home": 6,
+      "alternatives": 2,
+      "energy": 0.04646266907558864,
+      "pure": 0.0,
+      "measured": 0.2457659231376325,
+      "se": 0.19245008972987523,
+      "read": {
+        "write": 12,
+        "end": 7,
+        "age": 12,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 10,
+      "alternatives": 2,
+      "energy": -0.004231802644043458,
+      "pure": -0.0014988009592326046,
+      "measured": -0.0092568336035349,
+      "se": 0.0025959994118238566,
+      "read": {
+        "write": 3,
+        "end": 13,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 11,
+      "alternatives": 2,
+      "energy": -0.026007661996101494,
+      "pure": -0.025821596244131457,
+      "measured": -0.016572219599605184,
+      "se": 0.044724316627365375,
+      "read": {
+        "write": 24,
+        "end": 8,
+        "age": 22,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 24,
+      "alternatives": 2,
+      "energy": -0.00023567796515404496,
+      "pure": -9.780176452815297e-05,
+      "measured": -0.00020307186741994396,
+      "se": 0.00016939762523267887,
+      "read": {
+        "write": 4,
+        "end": 36,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 26,
+      "alternatives": 4,
+      "energy": 0.2848842594156221,
+      "pure": 0.14942528735632185,
+      "measured": 0.3328231291554707,
+      "se": 0.30083654982879227,
+      "read": {
+        "write": 7,
+        "end": 27,
+        "age": 6,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 27,
+      "alternatives": 2,
+      "energy": 0.0035172737214609075,
+      "pure": -3.700743415417188e-17,
+      "measured": 0.0002798424315228366,
+      "se": 0.05270560333294315,
+      "read": {
+        "write": 4,
+        "end": 25,
+        "age": 2,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 41,
+      "alternatives": 2,
+      "energy": -0.0003727494126527481,
+      "pure": -0.0003831417624520957,
+      "measured": 0.0012165558952789946,
+      "se": 0.0006636209990685353,
+      "read": {
+        "write": 3,
+        "end": 54,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 57,
+      "alternatives": 2,
+      "energy": -0.07270048084258196,
+      "pure": -0.11594202898550725,
+      "measured": 0.2706006161541297,
+      "se": 0.20081748493552198,
+      "read": {
+        "write": 3,
+        "end": 59,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 63,
+      "alternatives": 4,
+      "energy": -0.057569198371591794,
+      "pure": -0.041666666666666664,
+      "measured": -0.1773233550168134,
+      "se": 0.13616778865306825,
+      "read": {
+        "write": 7,
+        "end": 61,
+        "age": 5,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 69,
+      "alternatives": 2,
+      "energy": -0.002036997409270639,
+      "pure": -0.0010427994911484755,
+      "measured": -0.0037903544615348495,
+      "se": 0.0018061817007761116,
+      "read": {
+        "write": 3,
+        "end": 77,
+        "age": 2,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 70,
+      "alternatives": 2,
+      "energy": 0.00021274635874344292,
+      "pure": 0.0,
+      "measured": -0.01889360909168377,
+      "se": 0.0312899621413958,
+      "read": {
+        "write": 5,
+        "end": 57,
+        "age": 5,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 86,
+      "alternatives": 2,
+      "energy": -0.00023181022299096667,
+      "pure": -0.00035198873636040534,
+      "measured": -0.00040202374877033203,
+      "se": 0.0006096623750682425,
+      "read": {
+        "write": 3,
+        "end": 93,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 87,
+      "alternatives": 2,
+      "energy": 0.004278068891963612,
+      "pure": 0.0,
+      "measured": -0.030293646207767817,
+      "se": 0.018042195912175804,
+      "read": {
+        "write": 3,
+        "end": 86,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 96,
+      "alternatives": 2,
+      "energy": 0.011408982797920339,
+      "pure": 0.0,
+      "measured": -0.010082892620926771,
+      "se": 0.047256427727264745,
+      "read": {
+        "write": 23,
+        "end": 248,
+        "age": 22,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 97,
+      "alternatives": 2,
+      "energy": -0.0018729232645413488,
+      "pure": -0.0007898894154817852,
+      "measured": -0.004253417120411774,
+      "se": 0.0013681285999754167,
+      "read": {
+        "write": 3,
+        "end": 10,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 99,
+      "alternatives": 2,
+      "energy": -0.03254401583899892,
+      "pure": 0.0,
+      "measured": -0.06924097274445004,
+      "se": 0.13018682540550383,
+      "read": {
+        "write": 4,
+        "end": 97,
+        "age": 4,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 101,
+      "alternatives": 2,
+      "energy": -0.00020103466779767054,
+      "pure": -0.00018985899805077736,
+      "measured": -5.145536271017437e-05,
+      "se": 0.000328845430898073,
+      "read": {
+        "write": 3,
+        "end": 103,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 102,
+      "alternatives": 2,
+      "energy": -0.0013065890031315852,
+      "pure": 0.0,
+      "measured": 0.005543390095111271,
+      "se": 0.010789109750631048,
+      "read": {
+        "write": 3,
+        "end": 97,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 109,
+      "alternatives": 2,
+      "energy": 0.00028828575247398405,
+      "pure": -0.0014160146817347636,
+      "measured": 0.0057760516880425794,
+      "se": 0.002452609373028082,
+      "read": {
+        "write": 3,
+        "end": 106,
+        "age": 2,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 113,
+      "alternatives": 2,
+      "energy": -3.9810186416223814e-05,
+      "pure": -2.8243800485793367e-05,
+      "measured": -1.3146760661899963e-05,
+      "se": 4.891969744023265e-05,
+      "read": {
+        "write": 7,
+        "end": 124,
+        "age": 7,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 131,
+      "alternatives": 2,
+      "energy": -0.001152431541163416,
+      "pure": -0.002777777777777768,
+      "measured": 0.004138866169003741,
+      "se": 0.004811252243246881,
+      "read": {
+        "write": 5,
+        "end": 130,
+        "age": 4,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 132,
+      "alternatives": 2,
+      "energy": -0.006736977431412306,
+      "pure": -0.004901960784313708,
+      "measured": 0.0019384225985029499,
+      "se": 0.008490445135141555,
+      "read": {
+        "write": 10,
+        "end": 135,
+        "age": 8,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 135,
+      "alternatives": 2,
+      "energy": -0.000221002509675456,
+      "pure": -0.010416666666666666,
+      "measured": -0.032270334250341065,
+      "se": 0.018042195912175804,
+      "read": {
+        "write": 4,
+        "end": 133,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 146,
+      "alternatives": 2,
+      "energy": -0.0005550784293432676,
+      "pure": -0.00046425255338903665,
+      "measured": -0.0018568722990156565,
+      "se": 0.0008041090100134063,
+      "read": {
+        "write": 3,
+        "end": 158,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 147,
+      "alternatives": 2,
+      "energy": -0.01025515268027557,
+      "pure": -0.008916323731138561,
+      "measured": -0.050699037107167874,
+      "se": 0.015443525719064061,
+      "read": {
+        "write": 3,
+        "end": 144,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 176,
+      "alternatives": 2,
+      "energy": -0.014566636326036789,
+      "pure": 0.0,
+      "measured": -0.0015359727183431645,
+      "se": 0.02886751345948128,
+      "read": {
+        "write": 4,
+        "end": 179,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 182,
+      "alternatives": 2,
+      "energy": -0.014332602909910341,
+      "pure": 0.0,
+      "measured": -0.018932542538244713,
+      "se": 0.03608439182435161,
+      "read": {
+        "write": 4,
+        "end": 170,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 184,
+      "alternatives": 2,
+      "energy": -0.003743207372701397,
+      "pure": 0.0,
+      "measured": -0.03749052581370141,
+      "se": 0.024568096561260667,
+      "read": {
+        "write": 3,
+        "end": 256,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 187,
+      "alternatives": 2,
+      "energy": -7.021933978370405e-05,
+      "pure": -0.0010521076985931337,
+      "measured": -0.0005655571423521644,
+      "se": 0.0018223039889976524,
+      "read": {
+        "write": 46,
+        "end": 185,
+        "age": 46,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 188,
+      "alternatives": 2,
+      "energy": 0.24415523479539483,
+      "pure": 0.1647753324163228,
+      "measured": 0.014791011138373555,
+      "se": 0.28539924757912205,
+      "read": {
+        "write": 4,
+        "end": 182,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 189,
+      "alternatives": 2,
+      "energy": -0.0012342267966236268,
+      "pure": -0.0007550874013667238,
+      "measured": -7.942415136633887e-05,
+      "se": 0.0013078497433222918,
+      "read": {
+        "write": 4,
+        "end": 186,
+        "age": 4,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 193,
+      "alternatives": 2,
+      "energy": -0.01087670699718404,
+      "pure": -0.01666666666666668,
+      "measured": -0.009645178264417943,
+      "se": 0.028867513459481284,
+      "read": {
+        "write": 3,
+        "end": 178,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 194,
+      "alternatives": 2,
+      "energy": -0.000810231935304032,
+      "pure": 0.0,
+      "measured": 0.0022488906624461734,
+      "se": 0.0034530518492202505,
+      "read": {
+        "write": 3,
+        "end": 206,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 195,
+      "alternatives": 2,
+      "energy": 0.024978571349484446,
+      "pure": 0.0,
+      "measured": -0.04204655333371158,
+      "se": 0.17338309214512707,
+      "read": {
+        "write": 3,
+        "end": 192,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 214,
+      "alternatives": 2,
+      "energy": -0.0011458805908317548,
+      "pure": -0.000803839642616803,
+      "measured": 0.0006992101283698728,
+      "se": 0.0013922911021503215,
+      "read": {
+        "write": 7,
+        "end": 201,
+        "age": 7,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 218,
+      "alternatives": 2,
+      "energy": -0.0017335935564497655,
+      "pure": -0.0012997202056866202,
+      "measured": -0.0026599002759031386,
+      "se": 0.0022511814318731155,
+      "read": {
+        "write": 3,
+        "end": 217,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 223,
+      "alternatives": 2,
+      "energy": -3.860103804364161e-05,
+      "pure": -3.1662803804603325e-05,
+      "measured": -7.649109634182746e-05,
+      "se": 5.484158489965668e-05,
+      "read": {
+        "write": 4,
+        "end": 222,
+        "age": 4,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 229,
+      "alternatives": 2,
+      "energy": 0.06971732328902444,
+      "pure": 0.0,
+      "measured": 0.4113687447832614,
+      "se": 0.19245008972987523,
+      "read": {
+        "write": 8,
+        "end": 310,
+        "age": 7,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 243,
+      "alternatives": 2,
+      "energy": 0.0007923452309917583,
+      "pure": -0.001312335958005247,
+      "measured": 0.002825493807063351,
+      "se": 0.002273032555864668,
+      "read": {
+        "write": 3,
+        "end": 241,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 244,
+      "alternatives": 2,
+      "energy": -0.001937703882884439,
+      "pure": -0.0015220700152207,
+      "measured": 0.0028596280519757643,
+      "se": 0.0026363025990393868,
+      "read": {
+        "write": 5,
+        "end": 164,
+        "age": 4,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 246,
+      "alternatives": 2,
+      "energy": 0.005352934523626968,
+      "pure": 0.0,
+      "measured": 0.035205464893533565,
+      "se": 0.029797674687014133,
+      "read": {
+        "write": 12,
+        "end": 252,
+        "age": 12,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 250,
+      "alternatives": 2,
+      "energy": 0.1410717758658203,
+      "pure": 0.0,
+      "measured": 0.3885950133057005,
+      "se": 0.18259571766539365,
+      "read": {
+        "write": 9,
+        "end": 253,
+        "age": 9,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 267,
+      "alternatives": 2,
+      "energy": -0.002941692262683369,
+      "pure": -0.010204081632653073,
+      "measured": 0.02137044695713492,
+      "se": 0.01767398783233548,
+      "read": {
+        "write": 3,
+        "end": 264,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 279,
+      "alternatives": 2,
+      "energy": -0.00040488082362449796,
+      "pure": -0.0009307660243216023,
+      "measured": -0.001282732886661172,
+      "se": 0.0016121340440839044,
+      "read": {
+        "write": 24,
+        "end": 277,
+        "age": 24,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 296,
+      "alternatives": 2,
+      "energy": 0.006441357346509672,
+      "pure": 0.0,
+      "measured": 0.019167575815033745,
+      "se": 0.010309826235529028,
+      "read": {
+        "write": 33,
+        "end": 132,
+        "age": 33,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 306,
+      "alternatives": 2,
+      "energy": -0.0353047691210444,
+      "pure": -0.08072916666666667,
+      "measured": -0.2370739227041651,
+      "se": 0.13982701831936248,
+      "read": {
+        "write": 40,
+        "end": 307,
+        "age": 40,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 312,
+      "alternatives": 2,
+      "energy": -1.69537228975953e-05,
+      "pure": -0.0006885957942687642,
+      "measured": -0.003422116733743781,
+      "se": 0.0011926829015517454,
+      "read": {
+        "write": 17,
+        "end": 80,
+        "age": 17,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 314,
+      "alternatives": 2,
+      "energy": 2.2624630114005087e-05,
+      "pure": -8.781173164734808e-05,
+      "measured": 0.00011507372146753353,
+      "se": 0.0001520943807138108,
+      "read": {
+        "write": 11,
+        "end": 315,
+        "age": 11,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 315,
+      "alternatives": 2,
+      "energy": 0.0004209888163664074,
+      "pure": -0.004024741019485716,
+      "measured": -0.00712378009549257,
+      "se": 0.00697105593305582,
+      "read": {
+        "write": 11,
+        "end": 313,
+        "age": 11,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 318,
+      "alternatives": 2,
+      "energy": 0.06305812285624646,
+      "pure": 0.0,
+      "measured": 0.4174061297208552,
+      "se": 0.2659393841374648,
+      "read": {
+        "write": 24,
+        "end": 313,
+        "age": 24,
+        "stay": false,
+        "plus": true
+      }
+    }
+  ],
+  "L2-9093": [
+    {
+      "home": 68,
+      "alternatives": 2,
+      "energy": -0.011541259720543547,
+      "pure": 0.0,
+      "measured": 0.008716314729753783,
+      "se": 0.09841197770277711,
+      "read": {
+        "write": 4,
+        "end": 116,
+        "age": 4,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 71,
+      "alternatives": 2,
+      "energy": 0.15785599631605138,
+      "pure": 0.1527777777777778,
+      "measured": 0.5532364881843406,
+      "se": 0.2646188733785784,
+      "read": {
+        "write": 3,
+        "end": 118,
+        "age": 3,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 109,
+      "alternatives": 2,
+      "energy": -0.0335528769584858,
+      "pure": 0.0,
+      "measured": -0.03412304406116884,
+      "se": 0.03608439182435161,
+      "read": {
+        "write": 4,
+        "end": 111,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 145,
+      "alternatives": 2,
+      "energy": 0.00017294787402497252,
+      "pure": -0.0007898894154818222,
+      "measured": 0.00025855650532405686,
+      "se": 0.0013681285999754167,
+      "read": {
+        "write": 4,
+        "end": 297,
+        "age": 2,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 153,
+      "alternatives": 2,
+      "energy": 0.00018504306892871926,
+      "pure": -0.0009753948776036747,
+      "measured": -0.0018790299506462095,
+      "se": 0.0016894334854519915,
+      "read": {
+        "write": 3,
+        "end": 155,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 178,
+      "alternatives": 2,
+      "energy": 0.04809038474279126,
+      "pure": 0.0,
+      "measured": 0.016382420477973753,
+      "se": 0.13374715169959428,
+      "read": {
+        "write": 3,
+        "end": 189,
+        "age": 1,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 217,
+      "alternatives": 2,
+      "energy": -0.026959339040940257,
+      "pure": -0.01827367032439886,
+      "measured": -0.011918681927170084,
+      "se": 0.03165092544262249,
+      "read": {
+        "write": 4,
+        "end": 219,
+        "age": 2,
+        "stay": false,
+        "plus": true
+      }
+    },
+    {
+      "home": 254,
+      "alternatives": 2,
+      "energy": -0.0013183456226095744,
+      "pure": -0.0016025641025640969,
+      "measured": -0.0017900688278083136,
+      "se": 0.002775722448027047,
+      "read": {
+        "write": 3,
+        "end": 252,
+        "age": 2,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 288,
+      "alternatives": 2,
+      "energy": -0.027914706937993874,
+      "pure": -0.013550135501355013,
+      "measured": -0.03492865434521867,
+      "se": 0.023469523137789664,
+      "read": {
+        "write": 15,
+        "end": 291,
+        "age": 15,
+        "stay": false,
+        "plus": false
+      }
+    },
+    {
+      "home": 318,
+      "alternatives": 2,
+      "energy": -0.00048527745901931306,
+      "pure": -0.0004262574595055302,
+      "measured": 8.43160983369373e-06,
+      "se": 0.0007382995769688309,
+      "read": {
+        "write": 3,
+        "end": 313,
+        "age": 1,
+        "stay": false,
+        "plus": false
+      }
+    }
+  ],
+  "L2": {
+    "energy": {
+      "gain": 1.4580968268743126,
+      "se": 0.41811423181922924,
+      "power": 0.34793852724828467
+    },
+    "cross": {
+      "gain": 1.7759830080682006,
+      "se": 0.4807538853087499,
+      "power": 0.2195193972564862
+    },
+    "all": {
+      "n": 132,
+      "plus": 35,
+      "stationary": 0,
+      "cases": {
+        "delay": {
+          "nats": -0.18713494115488796,
+          "expected": -0.025561817753277028,
+          "sd": 0.22515213515135898,
+          "lower": 0.5031990800094224,
+          "upper": 0.5564698671551098,
+          "unrestricted": 0.6437121226908544,
+          "rms": 0.05107335398866153,
+          "max": 0.2848842594156221
+        },
+        "advance": {
+          "nats": 0.11929250221910048,
+          "expected": -0.030468887497607844,
+          "sd": 0.2487021784472232,
+          "lower": 0.5037673305659953,
+          "upper": 0.5612628581311867,
+          "unrestricted": 0.6437121226908544,
+          "rms": 0.05107335398866153,
+          "max": 0.2848842594156221
+        },
+        "common": {
+          "nats": -0.4449357813083884,
+          "expected": -0.03537707498709601,
+          "sd": 0.2658643005312933,
+          "lower": 0.5044055449459236,
+          "upper": 0.5662279104279536,
+          "unrestricted": 0.643603480868889,
+          "rms": 0.05107335398866153,
+          "max": 0.05107335398866153
+        },
+        "stop": {
+          "nats": -8.631377070881715,
+          "expected": -3.7405380324274153,
+          "sd": 2.83293482278551,
+          "lower": 0.8000015774137552,
+          "upper": 0.9582582579321555,
+          "unrestricted": 0.9999750969818695,
+          "rms": 0.5253441048502933,
+          "max": 0.5253441048502933
+        },
+        "small": {
+          "nats": -0.01570860092197781,
+          "expected": -0.000278211852658026,
+          "sd": 0.023577299100664972,
+          "lower": 0.5000347920808212,
+          "upper": 0.5058983786189447,
+          "unrestricted": 0.5146666710738773,
+          "rms": 0.005107335398866152,
+          "max": 0.02848842594156221
+        }
+      }
+    },
+    "through24": {
+      "n": 115,
+      "plus": 30,
+      "stationary": 0,
+      "cases": {
+        "delay": {
+          "nats": -0.16434143165626097,
+          "expected": -0.025481775486361675,
+          "sd": 0.22479439369610807,
+          "lower": 0.5031891658988761,
+          "upper": 0.5563825781580222,
+          "unrestricted": 0.6431416567940663,
+          "rms": 0.05449112187867736,
+          "max": 0.2848842594156221,
+          "accuracy": [
+            0.5438760249013045,
+            0.5444102597198414
+          ],
+          "all_upper": 0.5577612625653618
+        },
+        "advance": {
+          "nats": 0.09695223806291538,
+          "expected": -0.03039161411554247,
+          "sd": 0.24839295539457526,
+          "lower": 0.5037577181645159,
+          "upper": 0.5611849468309975,
+          "unrestricted": 0.6431416567940663,
+          "rms": 0.05449112187867736,
+          "max": 0.2848842594156221,
+          "accuracy": [
+            0.5470661783415116,
+            0.5475858604558053
+          ],
+          "all_upper": 0.5609368633013257
+        },
+        "common": {
+          "nats": -0.5090076219029483,
+          "expected": -0.036750164965668276,
+          "sd": 0.2705633793523489,
+          "lower": 0.5045826924643781,
+          "upper": 0.5675402945963006,
+          "unrestricted": 0.643033497635337,
+          "rms": 0.05449112187867737,
+          "max": 0.05449112187867736
+        },
+        "stop": {
+          "nats": -8.393118934119043,
+          "expected": -3.4192291907668797,
+          "sd": 2.6921070634370277,
+          "lower": 0.7846853828911364,
+          "upper": 0.9512644631025841,
+          "unrestricted": 0.9999184081254954,
+          "rms": 0.5253441048502934,
+          "max": 0.5253441048502933
+        },
+        "small": {
+          "nats": -0.013449771142948526,
+          "expected": -0.0002774240970517281,
+          "sd": 0.023543845544773432,
+          "lower": 0.5000346936450366,
+          "upper": 0.5058900289802047,
+          "unrestricted": 0.5146058111584684,
+          "rms": 0.005449112187867735,
+          "max": 0.02848842594156221,
+          "accuracy": [
+            0.5042708850261274,
+            0.5048442362846034
+          ],
+          "all_upper": 0.5061795423529012
+        }
+      }
+    },
+    "through60": {
+      "n": 126,
+      "plus": 34,
+      "stationary": 0,
+      "cases": {
+        "delay": {
+          "nats": -0.1880243549537765,
+          "expected": -0.02555520207511726,
+          "sd": 0.2251226031630289,
+          "lower": 0.5031982603905554,
+          "upper": 0.5564626559863206,
+          "unrestricted": 0.6437052814524319,
+          "rms": 0.05227264108715636,
+          "max": 0.2848842594156221,
+          "accuracy": [
+            0.5439228743717203,
+            0.5445081024177131
+          ],
+          "all_upper": 0.5459721179021942
+        },
+        "advance": {
+          "nats": 0.12019297047528744,
+          "expected": -0.030462278457486475,
+          "sd": 0.24867573447561386,
+          "lower": 0.5037665086271407,
+          "upper": 0.5612562000119364,
+          "unrestricted": 0.6437052814524319,
+          "rms": 0.05227264108715636,
+          "max": 0.2848842594156221,
+          "accuracy": [
+            0.547113039911641,
+            0.5476823234716516
+          ],
+          "all_upper": 0.5491463389561327
+        },
+        "common": {
+          "nats": -0.46955542510725073,
+          "expected": -0.03588726676808211,
+          "sd": 0.26761223201530043,
+          "lower": 0.5044714793324897,
+          "upper": 0.5667194514745799,
+          "unrestricted": 0.6435969879235649,
+          "rms": 0.05227264108715636,
+          "max": 0.05227264108715636
+        },
+        "stop": {
+          "nats": -8.62973801039748,
+          "expected": -3.6216274740369236,
+          "sd": 2.788206016770722,
+          "lower": 0.7939808036435353,
+          "upper": 0.955583242374691,
+          "unrestricted": 0.9999621424056986,
+          "rms": 0.5253441048502934,
+          "max": 0.5253441048502933
+        },
+        "small": {
+          "nats": -0.015798039728096396,
+          "expected": -0.00027814572555431746,
+          "sd": 0.023574492843913056,
+          "lower": 0.5000347838175653,
+          "upper": 0.5058976781576567,
+          "unrestricted": 0.5146659409974113,
+          "rms": 0.005227264108715635,
+          "max": 0.02848842594156221,
+          "accuracy": [
+            0.5042510634567805,
+            0.5048792110921025
+          ],
+          "all_upper": 0.5050256129025212
+        }
+      }
+    },
+    "stay": null
+  }
+}
