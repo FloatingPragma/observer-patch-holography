@@ -14,6 +14,15 @@ field evolution.
 
 ## What can each observer see?
 
+**Can a relay change the answer a sender receives?**
+On L2-6093 home 26 records two [replies through 30](ANSWERS.md)
+around the same six contacts in opposite directions. Each
+depends on five decisions. A fixed comparison instant would
+leave [no time for travel](ANSWER_CLOCK.md), even with a
+different period at every home. Separate sending and receipt
+allow both steady and expanding charts for the contact order.
+[Replay the decisions](ANSWERS.md#replay-the-replies).
+
 **Can an observer recognize the same sky later?**
 On all four 320-home histories a second electric meter
 [matches the early pattern](MOMENTS.md) without transfer
