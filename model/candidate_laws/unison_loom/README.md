@@ -56,6 +56,15 @@ allows direct matching in both expanding and flat charts of
 the completed records. Counting labels at which one change
 can alter consent leaves the discrepancy in 809 longer spans.
 
+The [joint choice test](JOINT_CONSENT.md) gives the earliest
+possible stop after each of 362 recorded prefixes. Even with
+coordinated choices across the sphere, 435 longer spans pass
+its two directional checks. A separate test at preparation
+uses 426 signs without evolving a link. Their largest absolute
+phase exceeds 0.392 radians at the stated confidence level.
+The conversion to proper time still depends on what the
+intermediate consent relays communicate.
+
 [Read one example and the bounds](MOVING_HAND.md)
 · [Duration proof](MovingHand.lean) · [Local detector controls](SHUTTER.md)
 
@@ -319,7 +328,7 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     inside_out modular_clock expansion sky sky_current windows residual echo_budget \
     latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky \
     load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition visibility \
-    shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order
+    shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order consent_clock
 do
     python -B -m "$r.$task"
 done
@@ -348,4 +357,5 @@ lake env lean ../model/candidate_laws/unison_loom/SkyReadings.lean
 lake env lean ../model/candidate_laws/unison_loom/LateSignal.lean
 lake env lean ../model/candidate_laws/unison_loom/LoadReturns.lean
 lake env lean ../model/candidate_laws/unison_loom/MovingHand.lean
+lake env lean ../model/candidate_laws/unison_loom/JointConsent.lean
 ~~~
