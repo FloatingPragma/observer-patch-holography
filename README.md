@@ -12,6 +12,17 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
+## Where the research stands
+
+We are searching for the repair law whose observers record exactly what we
+experience and measure, in the holographic space that they reconstruct from
+their records. The current reference law is version 5 of the
+[reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md), and
+new and modified laws are being researched. The observers of the reference law
+reconstruct a four-dimensional de Sitter spacetime with gravity that they
+share. They also record lasting excitations, and among them we do not detect the
+measured particle spectrum of the Standard Model.
+
 ## What OPH claims
 
 **OPH is the most successful candidate for a theory of everything that exists
@@ -43,9 +54,9 @@ by machine.
   creates itself without contradiction, T(U) = U. Given the cell and its law,
   the quantum rules, the forces and the geometry that observers record follow
   from them by proof. [The basis](docs/BASIS.md)
-- **Completeness.** One law carries the whole chain: quantum records, the forces
-  of the Standard Model, lasting particles, a shared spacetime with gravity and
-  the cosmological constant.
+- **Completeness.** One law carries the chain from a random screen to quantum
+  records, the forces of the Standard Model, lasting excitations, a shared
+  spacetime with gravity and the cosmological constant.
 
 Where the case is weaker, we say so.
 
@@ -62,10 +73,12 @@ Where the case is weaker, we say so.
   area on small balls seen in ten frames; the model shows that balance at the
   centre of a ball with a calibrated reader, and the reading with free rulers
   and clocks, in ten frames, is in progress.
-- **Open identifications.** Which loops and fluxes select the global form of the
-  gauge group, and which excitations are the electron, the quarks and the
-  photon. The [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
-  lists every link with its standing.
+- **The particle spectrum.** Among the excitations that observers of the
+  reference law record, we do not detect the measured particle spectrum. Which
+  excitations would be the electron, the quarks and the photon, and which loops
+  and fluxes select the global form of the gauge group, are open. The
+  [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) lists every
+  link with its standing.
 
 OPH does not claim to prove that we live in the level 202 sphere. It shows that
 the holographic world that emerges in that sphere would be indistinguishable, to
@@ -102,7 +115,7 @@ Take an icosahedron, the twenty-sided die, and split each triangle into four,
 again and again. Every triangle holds one *native observer*, an
 **echosahedron**: an icosahedral cell with twelve ports, three of which lead to
 its neighbours. Native observers are not conscious and do not think. Each one
-executes a single fixed repair rule, the
+executes a single fixed repair rule. The current reference rule is the
 **[reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md)**.
 
 Each cell holds zero, one or two units. When a full cell meets an empty
@@ -317,16 +330,19 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-1. **The exact repair law and the holographic reconstruction**: the balance of
-   entropy and area away from the centre of a ball, read with free rulers and
-   clocks, the two surface channels on the law's own histories, and the loops and fluxes that select the global form of
-   the gauge group. The
+1. **The exact repair law**: the law whose observers record exactly what we
+   experience and measure, sought among new and modified laws beside the
+   reference law. On the reference law the open links are the balance of entropy
+   and area away from the centre of a ball, read with free rulers and clocks, the
+   two surface channels on the law's own histories, and the loops and fluxes that
+   select the global form of the gauge group. The
    [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) shows what
-   the law meets.
+   the reference law meets.
 2. **Predictions that differ**: what the reconstructed fields do where general
    relativity and the Standard Model say something else, fixed before the data.
-3. **The Standard Model particles**: finding the electron, the quarks, the photon
-   and the rest among the excitations observers reconstruct.
+3. **The particle spectrum**: finding the electron, the quarks, the photon and
+   the rest of the measured spectrum among the excitations that observers of a
+   law reconstruct.
 4. **[OpenWave](https://github.com/openwave-labs/openwave)**: an open-source
    simulator that holds every model of fundamental physics to the same 31 tests.
    Our [self-assessment](https://floatingpragma.ai/experiments/reciprocal-seam-openwave.html)

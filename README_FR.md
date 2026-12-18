@@ -12,6 +12,17 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
+## Où en est la recherche
+
+Nous cherchons la loi de réparation dont les observateurs enregistrent exactement ce
+que nous vivons et mesurons, dans l’espace holographique qu’ils reconstruisent à
+partir de leurs registres. La loi de référence actuelle est la version 5 de la
+[loi de la couture réciproque](model/candidate_laws/reciprocal_seam_v5/README.md),
+et de nouvelles lois et des lois modifiées sont à l’étude. Les observateurs de la loi
+de référence reconstruisent un espace-temps de de Sitter à quatre dimensions, avec
+gravitation, qu’ils partagent. Ils enregistrent aussi des excitations durables, et
+nous n’y détectons pas le spectre de particules mesuré du Modèle standard.
+
 ## Ce que revendique OPH
 
 **OPH est le candidat à une théorie du tout le plus abouti qui existe aujourd’hui,
@@ -43,9 +54,9 @@ seule règle exécutable, avec des preuves vérifiées par machine.
   sans contradiction, T(U) = U. Une fois donnés la cellule et sa loi, les règles
   quantiques, les forces et la géométrie que les observateurs enregistrent en
   découlent par démonstration. [La base](docs/BASIS.md)
-- **Complétude.** Une seule loi porte toute la chaîne : registres quantiques, forces
-  du Modèle standard, particules durables, espace-temps partagé avec gravitation et
-  constante cosmologique.
+- **Complétude.** Une seule loi porte la chaîne qui va d’un écran aléatoire aux
+  registres quantiques, aux forces du Modèle standard, aux excitations durables, à
+  l’espace-temps partagé avec gravitation et à la constante cosmologique.
 
 Là où le dossier est plus faible, nous le disons.
 
@@ -62,9 +73,11 @@ Là où le dossier est plus faible, nous le disons.
   référentiels ; le modèle montre cet équilibre au centre d’une boule avec un lecteur
   étalonné, et la lecture avec des règles et des horloges libres, dans dix
   référentiels, est en cours.
-- **Identifications ouvertes.** Quelles boucles et quels flux sélectionnent la forme
-  globale du groupe de jauge, et quelles excitations sont l’électron, les quarks et le
-  photon. Le [tableau de bord](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
+- **Le spectre des particules.** Parmi les excitations qu’enregistrent les
+  observateurs de la loi de référence, nous ne détectons pas le spectre de particules
+  mesuré. Quelles excitations seraient l’électron, les quarks et le photon, et quelles
+  boucles et quels flux sélectionnent la forme globale du groupe de jauge, reste
+  ouvert. Le [tableau de bord](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
   donne chaque lien avec son état.
 
 OPH ne prétend pas prouver que nous vivons dans la sphère de niveau 202. Elle montre
@@ -105,7 +118,8 @@ Prenez un icosaèdre, le dé à vingt faces, et divisez chaque triangle en quatr
 encore et encore. Chaque triangle abrite un *observateur natif*, un
 **échosaèdre** : une cellule icosaédrique à douze ports, dont trois mènent à ses
 voisins. Les observateurs natifs ne sont pas conscients et ne pensent pas. Chacun
-exécute une seule règle de réparation, toujours la même, la
+exécute une seule règle de réparation, toujours la même. La règle de référence
+actuelle est la
 **[loi de la couture réciproque](model/candidate_laws/reciprocal_seam_v5/README.md)**.
 
 Chaque cellule contient zéro, une ou deux unités. Quand une cellule pleine
@@ -336,17 +350,20 @@ anglais.
 
 ## Ce sur quoi nous travaillons
 
-1. **La loi de réparation exacte et la reconstruction holographique** : le bilan de
-   l’entropie et de l’aire hors du centre d’une boule, lu avec des règles et des
-   horloges libres, les deux canaux de
-   surface sur les histoires mêmes de la loi, et les boucles et les flux qui
-   sélectionnent la forme globale du groupe de jauge. La
+1. **La loi de réparation exacte** : la loi dont les observateurs enregistrent
+   exactement ce que nous vivons et mesurons, cherchée parmi de nouvelles lois et des
+   lois modifiées à côté de la loi de référence. Sur la loi de référence, les liens
+   ouverts sont le bilan de l’entropie et de l’aire hors du centre d’une boule, lu
+   avec des règles et des horloges libres, les deux canaux de surface sur les
+   histoires mêmes de la loi, et les boucles et les flux qui sélectionnent la forme
+   globale du groupe de jauge. La
    [fiche d’évaluation](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) montre ce
-   que la loi satisfait.
+   que la loi de référence satisfait.
 2. **Des prédictions qui diffèrent** : ce que font les champs reconstruits là où la
    relativité générale et le Modèle standard disent autre chose, fixé avant les données.
-3. **Les particules du Modèle standard** : trouver l’électron, les quarks, le photon et
-   les autres parmi les excitations que les observateurs reconstruisent.
+3. **Le spectre des particules** : trouver l’électron, les quarks, le photon et le
+   reste du spectre mesuré parmi les excitations que reconstruisent les observateurs
+   d’une loi.
 4. **[OpenWave](https://github.com/openwave-labs/openwave)** : un simulateur à code source
    ouvert qui soumet tous les modèles de physique fondamentale aux mêmes 31 tests. Notre
    [autoévaluation](https://floatingpragma.ai/experiments/reciprocal-seam-openwave.html)

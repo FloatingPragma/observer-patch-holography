@@ -1,9 +1,14 @@
 # The executable model
 
 The model is a sphere of observers, each one an echosahedron: an icosahedral cell with twelve ports. Neighbouring
-cells compare small whole numbers, even them out and write down what they learned. They follow one fixed rule,
-[the reciprocal seam law](candidate_laws/reciprocal_seam_v5/README.md). What the sphere settles on is its history,
-and every result in this folder is a statement about what named observers on that sphere record and compare.
+cells compare small whole numbers, even them out and write down what they learned. They follow one fixed rule. The
+current reference rule is version 5 of [the reciprocal seam law](candidate_laws/reciprocal_seam_v5/README.md), and new
+and modified laws are being researched. What the sphere settles on is its history, and every result in this folder is
+a statement about what named observers on that sphere record and compare.
+
+We are searching for the law whose observers record exactly what we experience and measure, in the holographic space
+that they reconstruct from their records. The observers of the reference law reconstruct a four-dimensional de Sitter
+spacetime with gravity. Among the lasting excitations they record, we do not detect the measured particle spectrum.
 
 | Folder | What it holds |
 | --- | --- |

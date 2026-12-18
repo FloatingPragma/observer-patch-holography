@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Registration](candidate.py) · [Joint comparison](dynamics.py) · [Release](base/release.py) · [Charts](CHARTS.md) · [Foundations](FOUNDATIONS.md) · [Receipts](readings.json)
 
-**Layer 1 computes the laws.** Its native observers are the cells of the sphere. Each one is an echosahedron, an icosahedral cell with twelve ports, three of which lead to its neighbours. A native observer is not conscious and does not think. It reads, compares, repairs and writes, and it always does so by one fixed repair rule, the reciprocal seam law. Stable laws of physics, a consensus spacetime and its particle content come out of the agreement of these cells.
+**Layer 1 computes the laws.** Its native observers are the cells of the sphere. Each one is an echosahedron, an icosahedral cell with twelve ports, three of which lead to its neighbours. A native observer is not conscious and does not think. It reads, compares, repairs and writes, and it always does so by one fixed repair rule, the reciprocal seam law. Stable laws of physics and a consensus spacetime come out of the agreement of these cells.
 
 In plain words, each cell holds a stock of zero, one or two units. Two neighbours that compare stocks both write down both numbers and even them out. A full cell and an empty one end with one unit each. If they differ by one unit, a fair bit kept in the seam between them decides who holds the extra one. Stocks carry charge, and the seam records how much charge crossed. Every cell also keeps a journal of the first reading of every cell it has heard of.
 
