@@ -56,8 +56,9 @@ def layout(net, *, shared=True):
         return sum(len(set(net.neighbours[x]).intersection(right)) for x in left)
 
     if not shared:
+        length = len(c)
         centre = apart
-        c = next(f for f in net.loops if len(f) == len(c) and not contacts(a, f)
+        c = next(f for f in net.loops if len(f) == length and not contacts(a, f)
                  and contacts(centre, f) == 1)
     if contacts(a, c):
         raise ValueError("The end faces have a direct contact")

@@ -14,6 +14,9 @@ from .experiment import survey
 from .law import MATCHED, faces
 from .release import release
 from .signal.experiment import verify
+from .signal.partners import comparison as partners
+from .signal.spectrum import comparison as spectrum
+from .signal.timed import comparison as timed
 from .weigh import comparison
 
 
@@ -28,8 +31,12 @@ def challenge(net, repair, verbose):
     if repair.coupling:
         row["two_faces"] = release(net, final, repair)
         row["signal"] = verify(net, final, repair, verbose=verbose)
+        row["untagged"] = [timed(net, final, repair, end=end, exposure=t, verbose=verbose)
+                           for end, t in ((0, 1.87), (2, 2.05))]
         row["separated"] = verify(net, final, repair, shared=False, verbose=verbose)
         row["weigh"] = comparison(net, final, repair, faces(net)[0], verbose=verbose)
+        row["spectrum"] = spectrum(net, final, repair, verbose=verbose)
+        row["partners"] = partners(net, final, repair, verbose=verbose)
         row["transport"] = report(net, final, repair, field_kernel=MATCHED, verbose=verbose)
     return row
 

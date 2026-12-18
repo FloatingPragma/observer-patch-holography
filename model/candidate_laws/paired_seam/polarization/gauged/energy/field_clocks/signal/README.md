@@ -13,6 +13,11 @@ crossings occur at 105 and 125 respectively. The two
 experiments have separate start flags. No shared time
 origin or travel distance enters the prediction.
 
+In a [second comparison](HANDS.md) the two observers
+receive the readings of two spinning probes in place
+of a duration. The same spin dynamics give a separate
+[test of a charged transition](SPECTRUM.md).
+
 Run the [field clock report](../README.md) and read the signal
 and separated entries. The program uses the same settling,
 archive digests and monitoring bounds. It gives the following

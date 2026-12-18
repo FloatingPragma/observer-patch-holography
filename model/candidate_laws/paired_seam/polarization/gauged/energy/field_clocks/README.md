@@ -24,6 +24,12 @@ end predicts the first time its detector resolves a pulse
 from the other. The same test with separated loops gives
 no detectable pulse.
 
+The [two spinning probes](signal/HANDS.md) recover the
+duration of a release without a service count. The same
+calibration predicts a [charged spectral line](signal/SPECTRUM.md).
+The [second spin](signal/PARTNERS.md) separates the electric
+and global rules after the diagonal path cost cancels.
+
 ~~~sh
 python -m model.candidate_laws.paired_seam.polarization.gauged.energy.field_clocks
 python -m model.candidate_laws.paired_seam.polarization.gauged.energy.field_clocks --level 1 --records

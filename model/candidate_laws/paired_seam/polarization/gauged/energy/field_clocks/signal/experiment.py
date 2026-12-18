@@ -56,7 +56,7 @@ def decode(row, bit_error=.005):
         a, b = row[axis], row[axis+2]
         lo, hi = (a, b) if a.low < b.low else (b, a)
         if hi.low-lo.high >= margin:
-            return {"axis": "XY"[axis], "positive_pulse": a.low < b.low,
+            return {"axis": "XY"[axis], "positive_pulse": bool(a.low < b.low),
                     "threshold": (lo.high+hi.low)/2, "margin": margin,
                     "copies": ceil(8*log(1/bit_error)/margin**2)}
     raise ArithmeticError("No matching axis")

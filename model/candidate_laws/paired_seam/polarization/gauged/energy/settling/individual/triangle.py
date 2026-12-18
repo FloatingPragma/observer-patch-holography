@@ -37,8 +37,8 @@ class Path:
     mutual: Band | None = None
 
 
-def measures(net, final, repair, path, tick, *, mode=6, field_kernel=None):
-    """The pair of endpoint changes keeps the total charge and number fixed."""
+def emission(net, final, repair, path, tick, *, mode=6, field_kernel=None):
+    """Emit the diagonal phase settings before fitting or releasing either spin."""
     a, via, b = path
     loops = []
     for x, y in ((a, b), (b, a)):
@@ -69,10 +69,7 @@ def measures(net, final, repair, path, tick, *, mode=6, field_kernel=None):
     ordinary = [cost(face, 0, p) for face in loops]
     loaded = [cost(face, p, p)-route for face in loops]
 
-    def angle(value):
-        return predicted(float(tick*value), power=POWER)
-
-    mutual = None
+    mutual = ()
     if field_kernel is not None:
         # A separate pair of empty faces joined by exactly one contact.
         from ...field_clocks.law import MATCHED, faces, profile
@@ -85,10 +82,26 @@ def measures(net, final, repair, path, tick, *, mode=6, field_kernel=None):
             gf = e+e[net.neighbours].mean(axis=1)
             return e.sum()-h*(gf @ trace+e @ field_kernel.share(net, e)/2)
 
-        mutual = angle(closed(probe, other)-closed(other))-angle(closed(probe))
+        mutual = (closed(probe, other)-closed(other), closed(probe))
 
-    return Path(path, tuple(map(len, loops)), tuple(map(angle, ordinary)),
-                angle(matter+route), tuple(map(angle, loaded)), mutual)
+    controls = tuple(float(tick*v) for v in (*ordinary, *loaded, *mutual))
+    return tuple(map(len, loops)), float(tick*(matter+route)), controls
+
+
+def calibrated(path, lengths, pair, controls):
+    """Only the fixed-field controls use the diagonal protocol here."""
+    if len(controls) not in (4, 6):
+        raise ValueError("Missing loop comparison")
+    bands = tuple(predicted(v, power=POWER) for v in controls)
+    mutual = bands[4]-bands[5] if len(bands) == 6 else None
+    return Path(path, lengths, bands[:2], pair, bands[2:4], mutual)
+
+
+def measures(net, final, repair, path, tick, *, mode=6, field_kernel=None):
+    """The pair of endpoint changes keeps the total charge and number fixed."""
+    lengths, angle, controls = emission(net, final, repair, path, tick, mode=mode,
+                                        field_kernel=field_kernel)
+    return calibrated(path, lengths, predicted(angle, power=POWER), controls)
 
 
 def material(record):

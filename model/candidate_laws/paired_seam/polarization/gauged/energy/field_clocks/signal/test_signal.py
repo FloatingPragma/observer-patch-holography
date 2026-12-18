@@ -1,6 +1,7 @@
 """Check carrier, calibration, propagation and controls independently."""
 
-from dataclasses import replace
+from dataclasses import asdict, replace
+import json
 
 import numpy as np
 import pytest
@@ -39,7 +40,8 @@ def test_local_rates_both_directions(level):
     if level in (1, 4):
         for repair, r in ((Repair(), 3), (WEAK, 2)):
             final = (polar(1, r),)*len(net.neighbours)
-            trial = verify(net, final, repair)
+            trial = verify(net, final, repair, verbose=level == 1)
+            json.dumps(trial, default=asdict, allow_nan=False)
             assert trial["gear"].low <= .011/.0095 <= trial["gear"].high
             for row in trial["directions"]:
                 assert row["marker"] == row["observed_marker"] == 5

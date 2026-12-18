@@ -45,6 +45,14 @@ the observers predict how often a vacancy will match its launch
 preparation two contacts away. Routing the compensating flux
 differently can suppress this match. The comparisons monitor the
 surroundings throughout the release.
+The [field interaction](polarization/gauged/energy/field_clocks/README.md)
+lets the observers predict a pulse in both directions.
+[Two spinning probes](polarization/gauged/energy/field_clocks/signal/HANDS.md)
+resolve an interval with its duration withheld. In a separate
+[charged comparison](polarization/gauged/energy/field_clocks/signal/SPECTRUM.md)
+the neutral readings predict a spectral line. Letting both
+spins turn distinguishes electric transport from a global
+charge label.
 
 This is an experimental law alongside [Reciprocal Seam v5](../reciprocal_seam_v5/README.md).
 The results below are finite implications and calculated outcome probabilities.
