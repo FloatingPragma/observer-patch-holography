@@ -163,6 +163,24 @@ physical rim at the small-sphere area scale.
 [Inspect the readings](RIM_RANGE.md#2a--what-home-206-reads)
 · [Hand clock limits](RIM_TIMING.md) · [Proof](RimRange.lean)
 
+## Can an observer locate a charge without the address?
+
+**On four 320-home runs, the reader ranks the true home
+first at 199 of 213 openings.** Start with a list of the
+nonsingle homes when one vacancy or double remains against
+several of the opposite kind. Hide which home carries it.
+Hand detector firings alone give 93 correct first choices.
+Adding the eight Maxwell gradient readings gives 191.
+The full electric measurement gives 199. Forecasting the
+next home or disappearance gives 48, compared with 51 when
+all the current loads are revealed.
+
+The [address test](ELECTRIC_TRACK.md) checks the sign of
+the moving source with a separate electric meter. The
+[work measurement](TRACK_WORK.md) separates a changing
+field contribution. The source does work even when no
+pair disappears. A constant rest energy remains unresolved.
+
 ## Can a sender identify a reply?
 
 **Yes for a load transfer.** On L2-7093 home 0 recorded a
@@ -465,4 +483,5 @@ lake env lean ../model/candidate_laws/unison_loom/Diamond.lean
 lake env lean ../model/candidate_laws/unison_loom/ClockRoutes.lean
 lake env lean ../model/candidate_laws/unison_loom/PhaseCopies.lean
 lake env lean ../model/candidate_laws/unison_loom/FourHomes.lean
+lake env lean ../model/candidate_laws/unison_loom/ElectricTrack.lean
 ~~~
