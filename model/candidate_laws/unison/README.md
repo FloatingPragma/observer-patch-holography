@@ -27,8 +27,10 @@ All enrolled homes compare their corner memories while they balance loads. Two r
 
 * [Five-level hand](ports/README.md) and [sharp operations](ports/INTEGRATION.md). The five-level implementation has an exact two-level compression on the baseline programs. Extra preparations distinguish its twelve port directions.
 * [Finite memory](capacity/README.md). A finite instrument approximates the complete binned field history on the specified domain. An undersized implementation fails.
-* [Two channels](channels/README.md). The observed spectral ratio changes with the window. Neither finite comparison establishes a third spatial coordinate.
-* [Diamond and clock comparisons](diamonds/README.md). The archived comparisons do not independently select a de Sitter geometry.
+* [Opening variance and maximum randomness](randomness/README.md). The six histories together distinguish the nominal thermal preparation from cold and hot controls even after binning. The smallest alone favors the hotter control. The entropy proof specifies the required opportunity and energy constraints.
+* [Current conservation](channels/WARD.md). Two portions of the active record distinguish the sign of the spatial current in the joint comparison.
+* [Two channels](channels/README.md). The lowest frequencies disagree on finite spheres. The [conditional limit](channels/LIMIT.md) gives predictions of a free 3+1 field for fixed smooth comparisons under growing resolution and a long filter.
+* [Diamond and clock comparisons](diamonds/README.md). The [gain check](diamonds/GAIN.md) constrains the conversion from rate to displacement. The archived comparisons do not independently select a de Sitter geometry.
 
 ## Reproduce
 
