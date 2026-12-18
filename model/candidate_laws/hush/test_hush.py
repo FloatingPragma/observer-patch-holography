@@ -135,3 +135,13 @@ def test_gaussian_bound_is_negligible(settled2):
     g = 1.633e-3
     bound, k, a = coins.gaussian_error_bound(s, g, U, E, A)
     assert bound < 1e-10 and k < 1e-6
+
+
+def test_resting_cell_meets_the_four_carrier_conditions():
+    from .carrier import check
+
+    r = check()
+    assert r["charges_match"] and r["faithful_rank"] == 12 and r["closed_dimension"] == 12
+    assert r["reversible"] < 1e-12 and r["turns"] == 60 and r["turn_error"] < 1e-12
+    assert r["equal_push"] == [4.0, 4.0, 4.0, -6.0, -6.0]
+    assert r["records_separate_ports"]["mixed single"][0] == 11

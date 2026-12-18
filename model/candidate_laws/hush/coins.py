@@ -7,30 +7,30 @@ turned to |+>, it couples to the corner's local field for one instant,
 
 and it is read sharply; the outcome is copied into the corner's journal (a Lueders copy
 into a fresh blank). A corner reads its coin in sigma_y after an even number of its own
-coins (a field coin, outcome o) and in sigma_z after an odd number (a kick coin, outcome
+coins (a probe coin, outcome o) and in sigma_z after an odd number (a kick coin, outcome
 s). These outcomes are the only field records of the law. The memory of `memory` removes
 the heat that the coins leave.
 
 In the Wigner representation, with lambda = g sqrt(A_X) / 2 and delta the displacement of
 x_X by g / (2 sqrt(A_X)), one coin maps the field's Wigner function W to
 
-  field coin, outcome o:  (W(z - delta) + W(z + delta)) / 4 + (o / 2) sin(g sqrt(A_X) b_X) W(z),
+  probe coin, outcome o:  (W(z - delta) + W(z + delta)) / 4 + (o / 2) sin(g sqrt(A_X) b_X) W(z),
   kick coin,  outcome s:  W(z - s delta) / 2.
 
 Hence, exactly:
 
   * P(o) = (1 + o <sin(g sqrt(A) b)>) / 2, which is 1/2 in every state whose b is symmetric
-    about zero (every field coin of a settled sphere is a fair coin), and P(s) = 1/2 in
+    about zero (every probe coin of a settled sphere is a fair coin), and P(s) = 1/2 in
     every state (every kick coin is fair);
   * averaged over its outcome, every coin is the random kick +-delta. On the field modes
     this is an uncorrelated noise of variance g^2/4 per mode and step in normalized units;
-  * for a field coin at X and a later field coin at Y,
+  * for a probe coin at X and a later probe coin at Y,
         E[o_X o_Y] = F [chi(m - l_X) - chi(m + l_X)] / 2,
-    and for a kick coin at X and a later field coin at Y,
+    and for a kick coin at X and a later probe coin at Y,
         E[s_X o_Y] = sin(a) chi_Y(l_Y),   a = g^2 sqrt(A_X A_Y) Im <b_Y(t) b_X(0)>,
     with chi the characteristic function of the settled state, l the reading vectors, m
     the reading of Y carried back to the time of X and F the decoherence of Y's reading by
-    the noise in between. The field-coin pairs see the symmetric part of the two-time
+    the noise in between. The probe-coin pairs see the symmetric part of the two-time
     function and the kick-coin pairs its commutator: together the coin journal records
     the ordered (Wightman) function <b_Y(t) b_X(0)>.
 

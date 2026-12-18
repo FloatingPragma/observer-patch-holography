@@ -1,0 +1,154 @@
+{
+  "budget": {
+    "schedules": 4796659837465472798721,
+    "drive_norm_upper": 4456448,
+    "cap": 256,
+    "qubits": 54,
+    "exponent": 384,
+    "tail_exponent": 384,
+    "reports": 1967616,
+    "gates": 1967633,
+    "trace": 9.021424138562541e-30,
+    "tails": 4.79061121695783e-88,
+    "switches": 1.818989403545857e-12,
+    "total": 1.818989403545857e-12
+  },
+  "records": {
+    "pair": {
+      "receipts": {
+        "home": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 37,
+          "last_receipt": 84,
+          "seal": 85,
+          "active_sha256": "1feb42512b58f7c5bdc2808c2eb01e84af68bc7ce81c9271597b85b87a560786",
+          "local_sha256": "c7aac06953ca16ba1f83ee4d9a3824addd2e4f72ecd0a593c4fdc130df8cf38e"
+        },
+        "relay": {
+          "receiver": 15,
+          "first": 0,
+          "last_repair": 37,
+          "last_receipt": 81,
+          "seal": 82,
+          "active_sha256": "1feb42512b58f7c5bdc2808c2eb01e84af68bc7ce81c9271597b85b87a560786",
+          "local_sha256": "fb077d96a2bfc8611f8e72d618369a498bf893078b215d501d7274b2921b17a5"
+        }
+      },
+      "detectors": [
+        {
+          "home": 0,
+          "hits": [
+            [
+              13,
+              -1
+            ],
+            [
+              21,
+              -1
+            ],
+            [
+              29,
+              -1
+            ],
+            [
+              37,
+              1
+            ]
+          ],
+          "minimum_margin": 5923.3198164122
+        },
+        {
+          "home": 15,
+          "hits": [
+            [
+              9,
+              -1
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              33,
+              1
+            ]
+          ],
+          "minimum_margin": 5928.202740421897
+        }
+      ]
+    },
+    "duplex": {
+      "receipts": {
+        "home": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 195,
+          "last_receipt": 242,
+          "seal": 243,
+          "active_sha256": "39792a541edb9381cd08f7cbdfab74c8dc76b66a294cc49c0ce2c33b6047a355",
+          "local_sha256": "385fc562f166550647ced15da6edec803cfd78941b1009f2f7ec418e9f65f75c"
+        },
+        "relay": {
+          "receiver": 15,
+          "first": 0,
+          "last_repair": 195,
+          "last_receipt": 239,
+          "seal": 240,
+          "active_sha256": "39792a541edb9381cd08f7cbdfab74c8dc76b66a294cc49c0ce2c33b6047a355",
+          "local_sha256": "f717cf64df2cd461a628201cae210ab4d526f29d03c079da49cee4de2e818e8c"
+        }
+      },
+      "detectors": [
+        {
+          "home": 0,
+          "hits": [
+            [
+              13,
+              -1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              29,
+              1
+            ],
+            [
+              37,
+              1
+            ]
+          ],
+          "minimum_margin": 5897.891287028615
+        },
+        {
+          "home": 15,
+          "hits": [
+            [
+              9,
+              1
+            ],
+            [
+              17,
+              -1
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              33,
+              -1
+            ]
+          ],
+          "minimum_margin": 5922.097261526279
+        }
+      ]
+    }
+  }
+}

@@ -34,7 +34,7 @@ def appointments(log):
     return visits, order, ind, sides, area
 
 
-def simulate(level=1, seed=None, *, receiver=None, meter=None):
+def simulate(level=1, seed=None, *, receiver=None, meter=None, lab=None):
     seed = 1801 + level if seed is None else seed
     rng = np.random.default_rng(seed)
     faces = sphere.sphere(level).tolist()
@@ -78,6 +78,9 @@ def simulate(level=1, seed=None, *, receiver=None, meter=None):
             raise ValueError("the original forecaster needs the original meter")
         area, root_weight, s = meter.open(log, sides)
     readings = {k: [] for k in ["lo", "hi", "rate", "close"]}
+    local_reports = []
+    if lab is not None:
+        lab.open(log)
     journal = []
     while flags[-1] == 3:
         # Both ends measure the same directed difference at half the combined precision.
@@ -114,7 +117,11 @@ def simulate(level=1, seed=None, *, receiver=None, meter=None):
             final, _ = meter.kick(x, p, len(journal) + 1, False)
             rate = np.column_stack((opening, rate, final, impulse))
         flag = stop_word()
-        writes.repair(codes, lo, hi, rate, close, flag)
+        local = None
+        if lab is not None:
+            writes.phase, local = lab.measure(len(journal) + 1)
+            local_reports.append(local)
+        writes.repair(codes, lo, hi, rate, close, flag, local)
         if meter is not None:
             meter.commit_rate(rate[:, 1])
         journal.append(codes)
@@ -146,6 +153,11 @@ def simulate(level=1, seed=None, *, receiver=None, meter=None):
         )
         for k, v in readings.items()
     }
+    if lab is not None:
+        writes.phase = 0.0
+        tape["lab"] = np.asarray(local_reports, dtype="<i4").reshape(
+            passes, n, lab.width
+        )
     return log, tape, writes.finish()
 
 

@@ -39,6 +39,7 @@ class Versions:
         n = len(self.links)
         self.n = n
         self.source = source
+        self.phase = THETA
         self.basis = np.arange(n) % 2
         self.amplitude = np.ones(n, complex)  # ratio of the two amplitudes
         self.hands = []
@@ -58,7 +59,7 @@ class Versions:
         if np.any(ask & ~active):
             raise ValueError("read on halted program")
         if isinstance(self.source, np.random.Generator):
-            self.amplitude[active] *= np.exp(-1j * THETA)
+            self.amplitude[active] *= np.exp(-1j * self.phase)
             view = self.amplitude[ask]
             mean = np.where(self.basis[ask], view.imag, view.real)
             hand = np.zeros(self.n, dtype="i1")
@@ -71,7 +72,7 @@ class Versions:
         self.hands.append(hand)
         return hand
 
-    def repair(self, codes, lo, hi, rate, close, flag):
+    def repair(self, codes, lo, hi, rate, close, flag, lab=None):
         """One admitted phase and one commit. All three contacts are retained."""
         hand = self.pulse(np.ones(self.n, bool), changes(codes))
         self.root = hashes(
@@ -84,6 +85,7 @@ class Versions:
             np.asarray(close[self.slot], dtype="<f8"),
             np.full(self.n, flag, "u1"),
             hand,
+            *(() if lab is None else (np.asarray(lab, dtype="<i4"),)),
         )
         self.snapshots.append(self.root)
 
@@ -144,6 +146,7 @@ def audit(log, tape, saved):
             codes[:, t],
             *(tape[k][t] for k in ("lo", "hi", "rate", "close")),
             flags[t + 1],
+            tape["lab"][t] if "lab" in tape else None,
         )
     for k, value in replay.finish().items():
         if not np.array_equal(saved[k], value):
