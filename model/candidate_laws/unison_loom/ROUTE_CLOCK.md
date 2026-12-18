@@ -1,53 +1,49 @@
-# Can the moving hand use the same calibration as a clock at home?
+# Can motion account for the difference between the two clock readings?
 
-**2a · On the four Unison Loom settlements, the hand signs challenge
-one reading of the three [appointment charts](CUTOFF.md).** Give a
-clock at home one proper period per active write. Let a moving hand
-visit its recorded appointments and acquire at most 0.60 radians per
-unit of its own proper time, in either direction. Even with free
-appointment times, waits and accelerations, that reading predicts
-the signs poorly. The result uses the proposed positions. The
-addresses of the starting and finishing homes alone give little
-evidence against this clock.
+**2a · A common clock fails on its first turn.** Treat a level 1
+write as one period at rest. Give a travelling level 2 hand the same
+unknown rate per unit of proper time. Let it wait, turn, accelerate
+and visit the recorded appointments at any compatible times.
+On the two proposed placements the signs challenge every rate
+from zero through \(2\pi\) radians per period. This test assumes
+a common scale for the two levels and bounds on the route lengths.
 
-**2b · There is an exact ambiguity.** Keep every appointment and
-all three scale histories. Two different motions between appointments
-can give every sign the same probability at different proper durations.
-An independent rate or motion measurement is missing. Loom is a
-candidate. The final law is open.
+**2b · Extra turns can reproduce every sign probability.**
+A clock making two more turns per rest period passes the same
+comparison exactly, with a specific change of motion. Independent
+calibration inside a period remains open. These are Unison Loom
+readings. The final law has not been found.
 
-[Reader](route_clock.py) · [Reverse traversal and controls](test_route_clock.py)
+[Reader](route_clock.py) · [Checks](test_route_clock.py)
 · [Scalar inequalities](RouteClock.lean) · [Sign calibration](CLOCK_FIT.md)
 
 ## Which observer can repeat the test?
 
+Use all 7,425 sign intervals of the [journey comparison](TRAVEL.md).
 Receivers 0 and 319 compare the same [deliveries](manifest.json)
-on L2-6093, 7093, 8093 and 9093. Count each sign once through
-local write 24. A hand starts at preparation or reset. Follow the
-three appointments **at the current home** in order. At an odd
-exchange the hand continues down the other home's remaining list.
-It may cross again. A repair of opposite loads changes the loads
-without exchanging hands. End the interval at the sign and reset.
-In earlier silent writes the hand returned to its origin.
-There are 5,272 complete intervals. The reverse check starts at each
-sign and reads the comparison words backwards.
+on L2-6093, 7093, 8093 and 9093 through local write 52 or the earlier
+stop. Count each sign once. Follow the [recorded transfers](travel.py)
+from preparation or reset to the sign at the final address.
+An odd exchange changes which home list the hand follows. A repair
+of opposite loads changes the loads without exchanging hands.
+The [reverse check](test_travel.py) starts at each sign.
 
-Use the [L1 fit](clock_fit.json) of 0.525344 radians per write
-from 984 other signs at receivers 0 and 79. Its individual 95%
-outer interval runs from 0.4542 to 0.5956 under the common
-increment model. As a sensitivity test allow 0.60 in proper units.
-Identifying this calibration with a rate at rest is a hypothesis.
-The comparison uses familiar data. The numerical tests below are
-individual retrospective comparisons. They have no correction
-for choosing the question after inspecting the settlements.
+The [L1 fit](clock_fit.json) of 0.525344 radians per write comes
+from 984 other signs at receivers 0 and 79. The common rate test
+carries the uncertainty of that calibration. All comparisons
+are retrospective. The individual bounds assume the conditional
+sign law and have no correction for selecting questions on familiar
+data. The two levels use different preparations and bookings.
+No experiment here establishes a common physical time unit.
 
 ## 2b · Allow every timing of a route
 
 Let \(A\) count writes from reset through the sign. Use the same
 comoving coordinate system between boundaries. In optical time
 \(\eta\), require total duration \(D\le A\), scale \(a\ge f=0.998\)
-and comoving elapsed time \(\int a\,d\eta=A\). The three charts
-meet these conditions. For a write with optical period \(P\le1\)
+and comoving elapsed time \(\int a\,d\eta=A\). Both [sets of appointments](TRAVEL_CLOCK.md)
+meet these conditions for the steady, expanding and contracting
+examples. For a write with optical period \(P\le1\)
 and ratio \(q\), the scale at offset s is
 
 \[
@@ -72,8 +68,9 @@ by integration and \(D\le A\). Thus the hand's proper duration obeys
 \]
 
 This bound drops the individual appointment times and allows
-any additional travel. It still holds when R is any certified
-lower bound on route length. In the endpoint control, keep only
+any additional travel. To cover both placements take the shorter
+of the two total lengths separately for every sign. More generally
+R can be any certified lower bound on that length. In the endpoint control, keep only
 the last write's home displacement and give each earlier write
 its full comoving allowance.
 
@@ -85,7 +82,9 @@ from transactions and opening differences. The signs cannot
 influence that design. For an absolute rate bound w and a proper
 duration bound T, take the extrema on \([-wT,wT]\) including
 interior turns. Let p be the L1 forecast at phase \(0.525344\ldots A\).
-Project p onto the allowed probability interval to obtain q.
+Widen the interval by
+\(10^{-7}\) on each side for numerical sensitivity and project p
+onto it to obtain q.
 Both are fixed before reading this sign.
 
 Score plus by \(p/q\) and minus by \((1-p)/(1-q)\). For any
@@ -97,84 +96,94 @@ factors gives a test with mean at most one. A log score of at least
 seven therefore has probability at most \(e^{-7}\) under a fixed
 such comparison. Each row below uses the same signs.
 
-| Route assumption | L1 rate bound | 0.60 | 0.80 |
+| Allowed motion | L1 rate bound | 0.60 | 0.80 |
 | --- | ---: | ---: | ---: |
-| Fixed appointments, steady | 51.27 | 32.14 | 8.25 |
-| Fixed appointments, growing | 52.18 | 32.92 | 8.60 |
-| Fixed appointments, shrinking | 95.12 | 73.12 | 40.67 |
-| Times free, same positions | 20.25 | 8.69 | 0.25 |
-| Times free, at least 80% of route length | 7.20 | 0.55 | 0.00 |
-| Home endpoints alone | 0.87 | 0.01 | 0.00 |
+| Fixed original appointments, steady | 64.27 | 40.38 | 10.80 |
+| Fixed fractional slots, steady | 27.04 | 10.27 | −0.06 |
+| Any of the six timed charts per sign | 26.52 | 10.23 | −0.06 |
+| Times free, original positions | 23.87 | 9.68 | 0.48 |
+| Times free, second positions | 22.75 | 8.27 | −0.06 |
+| Times free, either placement per sign | 21.31 | 7.80 | −0.03 |
+| At least 80% of the shorter route | 6.93 | 0.15 | 0.00 |
+| Original home endpoints alone | 0.52 | 0.01 | 0.00 |
 | [Line control](CUTOFF.md#control-without-the-opposite-misses) | 0.00 | 0.00 | 0.00 |
 
-At the L1 bound and with free times the four scores are 7.83,
-4.04, 3.33 and 5.05. Only the first individually reaches seven.
-With the fixed steady appointments the 19 signs from origin 0 score
-0.25 and the 176 signs without an exchange score −0.12. Neither
-subset suffices.
+For the timed charts, use the [free leg durations](TRAVEL_CLOCK.md)
+as upper bounds on all motions, taking the largest total per sign
+when pooling charts. The earlier relaxed comparison allowed the
+denominator to pick the most favourable phase **after** each outcome.
+That gives a valid but loose likelihood bound. The projection
+uses both possible signs to choose one test before the outcome.
+Its mean bound holds even if the true probability differs from q.
 
-**Is the effect specific to charge?** Of the intervals, 3,044
-start at a single load, 1,908 retain a vacancy or double and 320
-lose it. A hand follows its load through odd exchanges. After
-a strict repair it carries a single until reset. With the fixed
-steady appointments the three scores are 40.42, 8.51 and 2.33 at
-the L1 bound. Freeing the times leaves 16.77, 2.45 and 1.03.
-Most of the evidence comes from the single loads. The retained
-sample alone cannot settle the freely timed comparison.
+At the L1 rate bound, allowing either placement with free times,
+the four scores are 8.18, 2.61, 3.77 and 6.75. The 5,272 signs
+through write 24 contribute 18.16 and the later 2,153 contribute
+3.15. Widening the interval to allow an absolute probability error
+of 0.02 still gives 9.19 overall. This is a sensitivity test.
+The 32 signs from origin 0 score −0.45. The 187 signs without
+an exchange score −0.15. Neither subset suffices.
 
-## 2b · Keep the appointment times
+**Is the effect specific to charge?** A hand follows its load
+through odd exchanges. After a strict repair it carries a single
+until reset. Of the intervals, 4,390 start at a single load, 2,699
+retain a vacancy or double and 336 lose it. Their contributions
+are 18.65, 1.46 and 1.20. The retained sample alone cannot settle
+the comparison.
 
-The largest proper duration between two events of optical
-separation \((e-s,r)\) is the timelike geodesic duration. For
-\(h=-\log q\) and \(U(s)=P-(1-q)s\) it is
+## 2a · Test one unknown rate on both levels
 
-\[
- \frac{2}{h}\operatorname{asinh}
- \left(\frac{(1-q)\sqrt{(e-s)^2-r^2}}{2\sqrt{U(s)U(e)}}\right).
-\]
+Suppose L1 advances by w radians per write. Assume that an L2
+comoving period has the same proper duration and that the moving
+hand turns by at most w radians per such unit of its own proper
+time. Include either direction on L2. Use \(0\le w\le 2\pi\).
 
-At zero h use \(\sqrt{(e-s)^2-r^2}/P\). To see the maximum,
-align velocity with displacement and choose constant momentum k
-so that \(v=k/\sqrt{k^2+a^2}\) integrates to r. This is possible
-by continuity and strict monotonicity. The tangent of
-\(a\sqrt{1-v^2}\) has slope \(-k\) throughout the leg. Its
-integral bounds every other velocity with the same displacement.
-Substituting U in the distance and duration integrals and eliminating
-k gives the displayed expression. The tests solve for k independently
-by quadrature. Add these maxima on the actual route for the first
-three rows of the table.
+1. Score the L1 outcomes by the likelihood of an equal mixture
+   of 7,200 fixed rates divided by the likelihood at w. The
+   factor has mean one under w. Use the existing
+   [continuous cell bounds](clock_fit.py) on the denominator.
+   Include both ends of the cell centred at zero.
+2. On each band of width 0.01 from zero to one use the smallest
+   L1 log bound among all intersecting cells. Use the upper edge
+   of the band for the L2 allowance. Above one use only L1.
+   The L1 estimate supplying the L2 forecast is a function of
+   the first sample. Conditional on it and the designs, the
+   second factor still has mean at most one under w.
+3. Add the log bounds and take the minimum over bands. For the
+   band containing the true w this lower bounds the log of a
+   test with mean at most one before taking logs. Taking the
+   minimum preserves the bound without a search penalty.
 
-If each leg takes that maximum and the rate is constant, allow any
-rate from \(-4\pi\) through \(4\pi\). The L1 forecast beats all of
-them by at least 61.48, 62.15 and 103.60 natural log units in table
-order. The best sampled rates are near 0.755, 0.759 and 0.837.
-The line control can match the forecast within 0.01. The reader
-bisects frequency cells using the [log probability bound](CLOCK_FIT.md)
-with duration in place of age. These are floating point comparisons.
-The best sampled and upper log probabilities differ by less than
-0.001. Faster rates outside this band remain untested.
+With free appointment times and either placement the lower bound
+is **8.50 natural log units**. The weakest band is 0.57 to 0.58.
+The part from 1 through \(2\pi\) gives at least 92.12 on L1 alone.
+Keeping the six timed charts gives at least 11.56 overall. Allowing
+the L2 rate to exceed the L1 rate by 5% still gives more than
+\(\log 20\) with free times. At 10% this test is inconclusive.
+With just the home endpoints, or just retained charges, the common
+rate bound is negative. The computations use floating point. The
+Lean file verifies the scalar implications for the deficit and the
+probability projection.
 
-## An exact tie with different motions
+## 2b · Two more turns give an exact alternative
 
-Every hand leg in the four integer charts satisfies
-\(400r^2<399(e-s)^2\) even at the smallest period of 0.84.
-Choose any proper fraction \(0<u\le1/20\). Travel at constant
-optical speed \(v=\sqrt{1-u^2}\) in two straight segments. At
-the time midpoint displace the spatial midpoint perpendicularly
-by \(\sqrt{v^2(e-s)^2-r^2}/2\). Both halves have the required
-speed. Each leg now takes u times its comoving duration.
-The comoving durations telescope to A even when hands exchange.
-At rate \(\theta/u\), with \(\theta\) the L1 calibration, the phase
-is exactly \(\theta A\). This works simultaneously for every hand,
-every choice of exchange and all three scale histories.
+Let \(\theta\) be the L1 calibration, or the declared \(\pi/6\).
+Set \(w=\theta+4\pi\) and \(u=\theta/w<1/20\).
+The L1 phase on every whole number of writes is unchanged modulo
+\(2\pi\). In **both** L2 placements the integer legs satisfy
+\(400r^2<399(\Delta\eta)^2\) at their shortest periods, 0.84 and
+0.845 respectively. Thus every leg permits the same speed
+\(\sqrt{1-u^2}\). Use the [transverse midpoint turn](TRAVEL_CLOCK.md#a-control-that-preserves-the-sign-law)
+at that speed, adjusting the bend each period. The moving duration
+sums to uA on every route, even with exchanges. Its phase is
+\(wuA=\theta A\). Replacing two extra turns by any larger integer
+and changing u accordingly gives the same readings again.
 
-This example supplies bends without a cost or a separate detector
-response. It tests what can be inferred when only the appointments
-and the sign analyser constrain the motion. Comparing two paths
-with measured speeds or comparing a moving and a stationary copy
-of a calibrated oscillator would restrict this freedom. The
-journals still admit a turn imposed by the apparatus. No charge
-species or rest energy follows.
+This construction supplies unobserved acceleration without a cost
+or an additional detector response. An independently timed fractional
+period or a measured speed constraint could distinguish these paths.
+Neither a frequency in physical units nor a charge-specific rest
+energy follows from the sign comparison.
 
 Run from the root with
 `python -m model.candidate_laws.unison_loom.route_clock`.

@@ -39,10 +39,11 @@ fits all three geometries if a turn can change between
 visits. Holding the route fixed makes growth testable.
 [Replay the measurements](TRAVEL.md#replay-the-readings).
 
-**What if the hand can wait or turn anywhere?** On the original
-[appointment routes](ROUTE_CLOCK.md) the signs challenge a rate
-of at most 0.60 radians per proper period, even when appointment
-times vary. Home endpoints alone give little constraint.
+**What if the hand can wait or turn anywhere?** On both
+[appointment routes](ROUTE_CLOCK.md) the signs challenge the same
+clock calibration from levels 1 to 2 through one turn per period.
+Two extra turns and changed motion fit exactly. Home endpoints
+alone give little constraint.
 
 **When can the observer tell two openings apart?** The [decision
 times](DELAYS.md) recover the carrier's three slow directions from

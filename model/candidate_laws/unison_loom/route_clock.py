@@ -1,123 +1,68 @@
-"""What would a moving Loom hand read on the three appointment charts?"""
-from hashlib import sha256
+"""Test a bound on moving clock rates without fixing the motion or the appointment times."""
 import json
 
 import numpy as np
 
-from . import clock_fit as cf, cutoff_events as ev
-from .gap_clock import HASH
-from .law import HERE
-
-CHARTS = dict(steady=(1., 1.), growing=(1., .999), shrinking=(.84, 1.001))
+from . import travel, travel_chart
+from .travel import HERE, RATE, cf, ev
 
 
-def chart(key):
-    d = ev.read(key)
-    opposite = np.array(json.loads((HERE/'cutoff_dimension.json').read_bytes())['certificate']['opposite'])
-    p = np.array(json.loads((HERE/'cutoff_events.json').read_bytes())[key]['sites'], np.int64)
-    ev.certify(d, opposite, p)
-    i, j, wrap = ev.edges(d)['hands'].T
-    r2 = np.sum((p[i, :3]-p[j, :3])**2, axis=1)
-    return d, p[i, 3], p[j, 3], wrap, r2, p[:ev.N, :3]/ev.UNIT
-
-
-def durations(start, end, radius2, period, q):
-    """Timelike geodesic and comoving durations in units of one home period."""
-    dt = end-start
-    square = dt**2-radius2
-    if np.any((dt <= 0) | (square <= 0)) or np.any((start < 0) | (end > period)):
-        raise ValueError('need timelike legs inside one period')
-    if q == 1:
-        return np.sqrt(square)/period, dt/period
-    h = -np.log(q)
-    u, v = period-(1-q)*start, period-(1-q)*end
-    tau = 2*np.arcsinh((1-q)*np.sqrt(square/(u*v))/2)/h
-    return tau, -np.log1p(-(1-q)*dt/u)/h
-
-
-def legs(data, b, q, stop, line=False):
-    d, start, end, wrap, radius2, _ = data
-    period = b*q**np.arange(stop)[:, None]
-    if line:
-        i, j, _ = ev.edges(d)['hands'].T
-        radius2 = ((i-j)*.1)**2
-    s, e = start/ev.UNIT, end/ev.UNIT+period*wrap
-    tau, home = durations(s, e, radius2/ev.UNIT**2, period, q)
-    return np.stack([tau, home], axis=-1).reshape(stop, 4, d.mesh.n, 2)
-
-
-def carry(d, rows, intervals):
-    """Add the incoming leg, exchange the elapsed readings, then finish the route."""
-    mesh = d.mesh
-    n = mesh.n
-    elapsed = np.zeros((n, intervals.shape[-1]))
-    age = np.zeros(n, int)
-    if not ((rows['write'] >= 1) & (rows['write'] <= len(intervals))).all():
-        raise ValueError('sign outside interval history')
-    out = np.empty((len(rows), intervals.shape[-1]))
-    for t, leg in enumerate(intervals):
-        here = np.arange(n)
-        age += 1
-        stock = d.stock[t].copy()
-        touched = np.zeros(n, bool)
-        for group in mesh.visits:
-            pair = mesh.pair[group]
-            elapsed[pair] += leg[mesh.slot[group], pair]
-            a, b = pair.T
-            f = d.gains[t, group].astype(int)
-            odd = (stock[a]+stock[b]) % 2
-            stock[a] += f
-            stock[b] -= f
-            touched[pair[f != 0]] = True
-            i, j = pair[(f != 0) & (odd == 1)].T
-            elapsed[i], elapsed[j] = elapsed[j], elapsed[i]
-            here[i], here[j] = here[j], here[i]
-        elapsed += leg[3]
-        mask = rows['write'] == t+1
-        r = rows[mask]
-        end = np.flatnonzero(touched)
-        if not (np.array_equal(r['end'], end) and np.array_equal(r['origin'], here[end])
-                and np.array_equal(r['age'], age[here[end]])
-                and np.array_equal(stock, d.stock[t+1])):
-            raise ValueError('inconsistent triggers, loads or transported origins')
-        out[mask] = elapsed[end]
-        elapsed[end] = 0.
-        age[end] = 0
-    return out
-
-
-def sample():
-    manifest = (HERE/'manifest.json').read_bytes()
-    if sha256(manifest).hexdigest() != HASH:
-        raise ValueError('unknown source')
-    book = json.loads(manifest)
-    prior = json.loads((HERE/'clock_fit.json').read_bytes())
-    theta = prior['calibration']['theta']
-    blocks = []
-    for key in ev.KEYS:
-        data = chart(key)
-        d, start, end, wrap, radius2, homes = data
-        rows = cf.observations(key, book, stop=prior['window'])
-        t = prior['window']
-        clocks = [legs(data, b, q, t) for b, q in CHARTS.values()]
-        clocks.append(legs(data, 1., 1., t, line=True))
-        distance = np.sqrt(radius2).reshape(1, 4, d.mesh.n, 1)/ev.UNIT
-        clocks.append(np.broadcast_to(distance, (t, *distance.shape[1:])))
-        values = carry(d, rows, np.concatenate(clocks, axis=-1))
-        readings = values[:, :-1]
-        chord = np.linalg.norm(homes[rows['origin']]-homes[rows['end']], axis=1)
-        lengths = np.column_stack([values[:, -1], chord])
-        if not np.allclose(readings[:, 1::2], rows['age'][:, None], rtol=0, atol=1e-12):
-            raise ValueError('comoving durations do not telescope')
-        stock = d.stock[rows['write']-1, rows['origin']]
-        final = d.stock[rows['write'], rows['end']]
-        squared = (wrap*ev.PERIOD+end-start)**2
-        k = np.argmax(radius2/squared)
-        if np.any(400*radius2 >= 399*squared):
-            raise ValueError('insufficient time for common speed')
-        blocks.append((key, rows, readings[:, ::2], stock, final, lengths,
-                       (int(radius2[k]), int(squared[k]))))
-    return theta, blocks
+def sample(key):
+    """Reuse the two verified journey placements, including the transport cutoff."""
+    d, arrows, routes, _, _, rows = travel.prep(key)
+    routes = routes[:len(rows)]
+    T = len(d.stock)
+    sites = travel.locations(key)
+    other = np.array(json.loads((HERE/'travel_chart.json').read_bytes())[key]['sites'], np.int64)
+    ev.certify(d, travel_chart.pairing(), sites)
+    travel_chart.certify(d, other)
+    a, b = sites/ev.UNIT, other/travel_chart.U
+    i, j, _ = arrows.T
+    age = rows['age']
+    caps = {}
+    lengths = []
+    for p, label in [(a, 'original'), (b, 'fractional')]:
+        size = np.linalg.norm(p[i, :3]-p[j, :3], axis=1)
+        lengths.append(travel.sum_legs(np.broadcast_to(size, (T, len(size))), routes))
+        for name, (q, first) in travel.CHARTS.items():
+            if label == 'original':
+                legs = travel.durations(p, arrows, T, q, first)
+            else:
+                first = .845 if q > 1 else 1.
+                ticks = first*q**np.arange(T)
+                # All offsets in the second chart are fractions of the optical period.
+                legs = []
+                for tick in ticks:
+                    x = p.copy()
+                    x[:, 3] *= tick
+                    legs.append(travel.durations(x, arrows, 1, q, tick)[0])
+                legs = np.array(legs)
+            cap = travel.sum_legs(legs, routes)
+            if np.any(cap > budget(age, lengths[-1])+1.e-10):
+                raise ValueError('inconsistent travel times')
+            caps[f'{label}_{name}'] = cap
+    caps['fixed'] = np.maximum.reduce(list(caps.values()))
+    caps['retimed_original'], caps['retimed_fractional'] = [budget(age, x) for x in lengths]
+    lower = np.minimum(*lengths)
+    caps['retimed'] = budget(age, lower)
+    caps['shorter'] = budget(age, .8*lower)
+    distance = np.linalg.norm(a[rows['origin'], :3]-a[rows['end'], :3], axis=1)
+    caps['endpoints'] = age-1+budget(np.ones(len(rows)), distance)
+    line = a.copy()
+    line[:, :3] = 0.
+    line[:, 0] = 1.e-7*np.arange(len(line))
+    caps['line'] = travel.sum_legs(travel.durations(line, arrows, T, 1., 1.), routes)
+    initial = d.stock[rows['write']-1, rows['origin']]
+    # The last measured write can be the stop. Rebuild its closing loads.
+    last = d.stock[-1].copy()
+    for home, amount in zip(d.mesh.pair.T, [d.gains[-1], -d.gains[-1]], strict=True):
+        np.add.at(last, home, amount.astype(int))
+    final = np.vstack([d.stock, last])[rows['write'], rows['end']]
+    if np.any((initial == 1) & (final != 1)) or np.any(abs(initial-final) == 2):
+        raise ValueError('broken load track')
+    masks = dict(single=initial == 1, retained=(initial != 1) & (initial == final),
+                 lost=(initial != 1) & (initial != final))
+    return rows, caps, masks
 
 
 def envelope(rows, limit):
@@ -132,48 +77,16 @@ def envelope(rows, limit):
     return lo, hi
 
 
-def advantage(rows, theta, limit):
+def advantage(rows, theta, limit, slack=1.e-7):
     """Test the entire conditional probability interval with one factor per sign."""
     p = cf.plus(rows, theta*rows['age'])
-    q = np.clip(p, *envelope(rows, limit))
+    lo, hi = envelope(rows, limit)
+    if slack < 0:
+        raise ValueError('negative slack')
+    q = np.clip(p, lo-slack, hi+slack)
     if not ((0 < p) & (p < 1) & (0 < q) & (q < 1)).all():
         raise ArithmeticError('singular reference or projection')
     return np.where(rows['plus'], np.log(p/q), np.log((1-p)/(1-q)))
-
-
-def frequency(rows, theta, elapsed, steps=512):
-    """Bound the likelihood at every fixed rate between -4 pi and 4 pi."""
-    c = np.where(rows['plus'], rows['cross'], -rows['cross'])
-    a = np.where(rows['plus'], rows['offset'], 1-rows['offset'])
-    ref = cf.score(rows, theta)
-    centers = 4*np.pi*((np.arange(steps)+.5)*2/steps-1)
-    radius = 4*np.pi/steps
-    best, rate = -np.inf, None
-    while True:
-        keep = []
-        err = .5*abs(c)*(radius*elapsed)**2
-        for start in range(0, len(centers), 64):
-            block = centers[start:start+64]
-            z = c*np.exp(-1j*np.outer(block, elapsed))
-            p = a+z.real
-            if p.min() <= 0 or p.max() >= 1:
-                raise ArithmeticError('ambiguous probability')
-            ll = np.log(p).sum(axis=1)
-            slope = ((elapsed*z.imag)/p).sum(axis=1)
-            upper = ll+radius*abs(slope)+(err/p).sum(axis=1)
-            i = ll.argmax()
-            if ll[i] > best:
-                best, rate = ll[i], block[i]
-            keep.append(upper)
-        upper = np.concatenate(keep)
-        limit = max(best, upper.max())
-        if limit-best < .001:
-            return dict(rate=float(rate), sampled=float(ref-best), lower=float(ref-limit-1e-8))
-        if radius < 1e-9:
-            raise ArithmeticError('insufficient precision')
-        live = centers[upper >= best-1e-8]
-        radius /= 2
-        centers = np.r_[live-radius, live+radius]
 
 
 def budget(age, distance, floor=.998):
@@ -183,34 +96,67 @@ def budget(age, distance, floor=.998):
     return age*(1-floor+floor*np.sqrt(1-(distance/age)**2))
 
 
-def compare(theta, blocks):
-    rows, times, stock, final, lengths = [
-        np.concatenate(column) for column in list(zip(*blocks, strict=True))[1:6]]
-    ratio = max(a/b for *_, (a, b) in blocks)
-    age = rows['age']
-    route = budget(age, lengths[:, 0])
-    endpoint = age-1+budget(np.ones(len(rows)), lengths[:, 1])
-    if (times[:, :3] > route[:, None]+1.e-11).any():
-        raise ValueError('retiming made a route shorter')
-    caps = dict(steady=times[:, 0], growing=times[:, 1], shrinking=times[:, 2],
-                retimed=route, shorter=budget(age, .8*lengths[:, 0]),
-                endpoints=endpoint, line=times[:, 3])
-    panels = dict(all=np.ones(len(rows), bool), single=stock == 1,
-                  retained=(stock != 1) & (stock == final),
-                  lost=(stock != 1) & (stock != final), no_swap=rows['stay'],
-                  home_zero=rows['origin'] == 0)
-    keys = np.repeat([k for k, *_ in blocks], [len(r) for _, r, *_ in blocks])
-    panels.update({k:keys == k for k in ev.KEYS})
+def group():
+    samples = [sample(k) for k in travel.KEYS]
+    rows = np.concatenate([r for r, _, _ in samples])
+    caps = {k:np.concatenate([c[k] for _, c, _ in samples]) for k in samples[0][1]}
+    masks = {k:np.concatenate([m[k] for _, _, m in samples]) for k in samples[0][2]}
+    keys = np.repeat(travel.KEYS, [len(r) for r, _, _ in samples])
+    masks.update({k:keys == k for k in travel.KEYS})
+    masks.update(all=np.ones(len(rows), bool), origin_zero=rows['origin'] == 0,
+                 stayed=rows['stay'], early=rows['write'] <= 24, later=rows['write'] > 24)
+    return rows, caps, masks
+
+
+def calibration():
+    """A full L1 write at rest, with unknown frequency on the first turn."""
+    book = json.loads((HERE/'manifest.json').read_bytes())
+    rows = np.concatenate([cf.observations(f'L1-{seed}', book)
+                           for level, seed in cf.BOOKINGS if level == 1])
+    logp, upper = cf.curve(rows, cf.GRID)
+    if abs(logp.argmax()*cf.DT-RATE) > 1.e-12:
+        raise ValueError('changed L1 calibration')
+    mix = np.logaddexp.reduce(logp)-np.log(cf.GRID)
+    # Duplicate the cell centred on zero at the other end of the circle.
+    c = cf.DT*np.arange(cf.GRID+1)
+    return c, mix-np.r_[upper, upper[0]]-1.e-7
+
+
+def common(rows, cap, first, scale=1.):
+    """Cover [0,2pi] by frequency bands, clipping end cells at the seam."""
+    center, lower = first
+    low = np.maximum(0., center-cf.DT/2)
+    high = np.minimum(2*np.pi, center+cf.DT/2)
+    best, where = np.inf, None
+    for i in range(100):
+        a, b = i/100, (i+1)/100
+        cost = lower[(low <= b+1.e-12) & (high >= a-1.e-12)].min()
+        score = advantage(rows, RATE, (b*scale)*cap).sum()
+        if cost+score < best:
+            best = cost+score
+            where = [a, b]
+    # At high rates use the L1 test alone.
+    late = lower[high >= 1.-1.e-12].min()
+    return dict(bound=float(min(best, late)), band=where if best <= late else [1., 2*np.pi], tail=float(late))
+
+
+def compare(rows, caps, masks):
     scores = {}
-    for w in [theta, .60, .80]:
-        scores[str(w)] = {}
+    for rate in [RATE, .60, .80]:
+        scores[str(rate)] = {}
         for name, cap in caps.items():
-            gains = advantage(rows, theta, w*cap)
-            scores[str(w)][name] = {k:float(gains[idx].sum()) for k, idx in panels.items()}
-    direct = {k:frequency(rows, theta, caps[k]) for k in [*CHARTS, 'line']}
-    return dict(counts={k:int(i.sum()) for k, i in panels.items()}, direct=direct,
-                bounded=scores, speed_squared=ratio, tied_rate=theta/.05)
+            gains = advantage(rows, RATE, rate*cap)
+            scores[str(rate)][name] = {k:float(gains[idx].sum()) for k, idx in masks.items()}
+    first = calibration()
+    joint = {name:common(rows, caps[name], first) for name in ('fixed', 'retimed', 'endpoints')}
+    keep = masks['retained']
+    joint['retained'] = common(rows[keep], caps['retimed'][keep], first)
+    for x in (1.05, 1.10):
+        joint[str(x)] = common(rows, caps['retimed'], first, x)
+    extra = advantage(rows, RATE, RATE*caps['retimed'], slack=.02)
+    return dict(counts={k:int(i.sum()) for k, i in masks.items()}, bounded=scores,
+                common=joint, two_percent=float(extra.sum()))
 
 
 if __name__ == '__main__':
-    print(json.dumps(compare(*sample()), indent=2, allow_nan=False))
+    print(json.dumps(compare(*group()), indent=2, allow_nan=False))
