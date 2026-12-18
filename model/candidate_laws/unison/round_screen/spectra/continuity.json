@@ -1,0 +1,1456 @@
+{
+  "runs": [
+    {
+      "key": "L3-1804",
+      "writes": 220,
+      "start_indices": [
+        0,
+        110,
+        165
+      ],
+      "angular_errors": {
+        "2": 0.0012302250663789838,
+        "3": 0.0035743812949012243,
+        "4": 0.008568489451513223
+      },
+      "results": [
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            2,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            2.693509317917897,
+            5.273516179760872
+          ],
+          "norm_ratios": [
+            2.4337796575708612,
+            5.248978219990201
+          ],
+          "alignment": [
+            -0.06814688894964939,
+            0.07066131965519774
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 186,
+          "passed": false,
+          "frequency_bracket_hz": [
+            9.057316279297214e+41,
+            9.057316279297341e+41
+          ]
+        }
+      ]
+    },
+    {
+      "key": "L3-2804",
+      "writes": 98,
+      "start_indices": [
+        0,
+        49,
+        74
+      ],
+      "angular_errors": {
+        "4": 0.008568489451513223
+      },
+      "results": []
+    },
+    {
+      "key": "L3-3804",
+      "writes": 167,
+      "start_indices": [
+        0,
+        83,
+        125
+      ],
+      "angular_errors": {
+        "2": 0.0012302250663789838,
+        "3": 0.0035743812949012243,
+        "4": 0.008568489451513223
+      },
+      "results": [
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            2,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            2.3205084291764773,
+            4.006530351302685
+          ],
+          "norm_ratios": [
+            2.6226242858991586,
+            4.206950675704722
+          ],
+          "alignment": [
+            0.4753633199606664,
+            0.3144972137639253
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 137,
+          "passed": false,
+          "frequency_bracket_hz": [
+            9.057316279297214e+41,
+            9.057316279297341e+41
+          ]
+        }
+      ]
+    },
+    {
+      "key": "L3-41004",
+      "writes": 388,
+      "start_indices": [
+        0,
+        194,
+        291
+      ],
+      "angular_errors": {
+        "1": 0.0002573060437085692,
+        "2": 0.0012302250663789838,
+        "3": 0.0035743812949012243,
+        "4": 0.008568489451513223
+      },
+      "results": [
+        {
+          "degree": 2,
+          "name": "Aster",
+          "modes": [
+            1,
+            1
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            1.4894836852891375,
+            2.169086614603367
+          ],
+          "norm_ratios": [
+            1.9114997577042028,
+            1.8248497244764383
+          ],
+          "alignment": [
+            0.6370049656416342,
+            -0.1027098888477827
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 187,
+          "passed": false,
+          "frequency_bracket_hz": [
+            5.446024406682088e+41,
+            5.4460244066821694e+41
+          ]
+        },
+        {
+          "degree": 3,
+          "name": "Nacre",
+          "modes": [
+            1,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            3.18800037109493,
+            4.464410430005115
+          ],
+          "norm_ratios": [
+            3.59726344394168,
+            4.382157314575931
+          ],
+          "alignment": [
+            0.5249765520202166,
+            0.03107399194079663
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 185,
+          "passed": false,
+          "frequency_bracket_hz": [
+            7.25167034298965e+41,
+            7.251670342989755e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            1,
+            3
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            1.9979238952550977,
+            2.6539366371457844
+          ],
+          "norm_ratios": [
+            2.3997318227292617,
+            2.6922564637717934
+          ],
+          "alignment": [
+            0.5765254482980572,
+            0.2237649363924887
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 174,
+          "passed": false,
+          "frequency_bracket_hz": [
+            9.033657090082559e+41,
+            9.048028029168007e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            2,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            6.859204649353975,
+            10.037320389570565
+          ],
+          "norm_ratios": [
+            7.503953991588397,
+            10.655147337942632
+          ],
+          "alignment": [
+            0.683682036007815,
+            0.646840618584939
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 44,
+          "passed": false,
+          "frequency_bracket_hz": [
+            9.057316279297214e+41,
+            9.057316279297341e+41
+          ]
+        }
+      ]
+    },
+    {
+      "key": "L4-1805",
+      "writes": 638,
+      "start_indices": [
+        0,
+        319,
+        479
+      ],
+      "angular_errors": {
+        "1": 6.185627919426514e-05,
+        "2": 0.0003020569355409628,
+        "3": 0.0008576442468431091,
+        "4": 0.002121737004319614
+      },
+      "results": [
+        {
+          "degree": 2,
+          "name": "Aster",
+          "modes": [
+            1,
+            1
+          ],
+          "channel": "alpha",
+          "input_forecasts": false,
+          "relative_errors": [
+            1.501534314708924,
+            2.254893241946268
+          ],
+          "norm_ratios": [
+            1.325940423022713,
+            2.299074745926239
+          ],
+          "alignment": [
+            0.18987003428457552,
+            0.26123577689443905
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 168,
+          "passed": false,
+          "frequency_bracket_hz": [
+            2.7222913013714595e+41,
+            2.7222913013718107e+41
+          ]
+        },
+        {
+          "degree": 3,
+          "name": "Nacre",
+          "modes": [
+            1,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": false,
+          "relative_errors": [
+            1.6467029939975428,
+            3.9353184797821266
+          ],
+          "norm_ratios": [
+            1.8956539776824,
+            3.2842557895949787
+          ],
+          "alignment": [
+            0.496365179198839,
+            -0.5633537219527774
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 199,
+          "passed": false,
+          "frequency_bracket_hz": [
+            3.628508971448473e+41,
+            3.628508971448777e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            1,
+            3
+          ],
+          "channel": "alpha",
+          "input_forecasts": false,
+          "relative_errors": [
+            1.2568539692769565,
+            2.6766718485104786
+          ],
+          "norm_ratios": [
+            1.5369397763482688,
+            2.1109195837850674
+          ],
+          "alignment": [
+            0.5798867344917729,
+            -0.40470293338638746
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 198,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.531721101485535e+41,
+            4.533600772606967e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            2,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            2.5513384097059144,
+            3.742248821597143
+          ],
+          "norm_ratios": [
+            3.340919350413281,
+            4.656361219922607
+          ],
+          "alignment": [
+            0.8459369760640848,
+            0.9317655093560552
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 6,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.5347266415254866e+41,
+            4.5347266415257434e+41
+          ]
+        }
+      ]
+    },
+    {
+      "key": "L4-2805",
+      "writes": 1073,
+      "start_indices": [
+        0,
+        536,
+        805
+      ],
+      "angular_errors": {
+        "1": 6.185627919426514e-05,
+        "2": 0.0003020569355409628,
+        "3": 0.0008576442468431091,
+        "4": 0.002121737004319614
+      },
+      "results": [
+        {
+          "degree": 2,
+          "name": "Aster",
+          "modes": [
+            1,
+            1
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            2.091130443895542,
+            2.3080775226341363
+          ],
+          "norm_ratios": [
+            2.6407236579254056,
+            3.086998370325799
+          ],
+          "alignment": [
+            0.6817439782716328,
+            0.8426206404761003
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 62,
+          "passed": false,
+          "frequency_bracket_hz": [
+            2.7222913013714595e+41,
+            2.7222913013718107e+41
+          ]
+        },
+        {
+          "degree": 3,
+          "name": "Nacre",
+          "modes": [
+            1,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            2.000932593420022,
+            3.3689957813957845
+          ],
+          "norm_ratios": [
+            2.7265186917387982,
+            3.8853286627634556
+          ],
+          "alignment": [
+            0.8124229895092323,
+            0.6107136171143512
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 60,
+          "passed": false,
+          "frequency_bracket_hz": [
+            3.628508971448473e+41,
+            3.628508971448777e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            1,
+            3
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            2.2549271218870963,
+            3.364463430372779
+          ],
+          "norm_ratios": [
+            2.7591137974703734,
+            3.8959249924010244
+          ],
+          "alignment": [
+            0.6393380051239519,
+            0.6235511953612888
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 64,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.531721101485535e+41,
+            4.533600772606967e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            2,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            1.987422146177032,
+            4.289560902838586
+          ],
+          "norm_ratios": [
+            2.7784746444949726,
+            4.393726867485892
+          ],
+          "alignment": [
+            0.8583980732805239,
+            0.21672979504023654
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 153,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.5347266415254866e+41,
+            4.5347266415257434e+41
+          ]
+        }
+      ]
+    },
+    {
+      "key": "L4-3805",
+      "writes": 2025,
+      "start_indices": [
+        0,
+        1012,
+        1519
+      ],
+      "angular_errors": {
+        "0": 4.4308283829905675e-14,
+        "1": 6.185627919426514e-05,
+        "2": 0.0003020569355409628,
+        "3": 0.0008576442468431091,
+        "4": 0.002121737004319614
+      },
+      "results": [
+        {
+          "degree": 0,
+          "name": "Luma",
+          "modes": [
+            0,
+            0
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            2.624387673339728,
+            5.494517484175955
+          ],
+          "norm_ratios": [
+            2.750190314084616,
+            6.3048198593090525
+          ],
+          "alignment": [
+            0.30473092991479345,
+            0.8375363063568906
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 4,
+          "null_alignment_at_least_as_good": 138,
+          "passed": false,
+          "frequency_bracket_hz": [
+            9.073590687930109e+40,
+            9.073590687930109e+40
+          ]
+        },
+        {
+          "degree": 1,
+          "name": "Vesper",
+          "modes": [
+            0,
+            1
+          ],
+          "channel": "alpha",
+          "input_forecasts": false,
+          "relative_errors": [
+            1.257134316334216,
+            2.5103923165920716
+          ],
+          "norm_ratios": [
+            1.7680764303696026,
+            3.1909775544425303
+          ],
+          "alignment": [
+            0.7199088033177559,
+            0.7646979783604455
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 64,
+          "passed": false,
+          "frequency_bracket_hz": [
+            1.814825185082235e+41,
+            1.8148251850824106e+41
+          ]
+        },
+        {
+          "degree": 2,
+          "name": "Aster",
+          "modes": [
+            0,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            1.75409443159501,
+            2.8712274834183953
+          ],
+          "norm_ratios": [
+            2.4228004374547965,
+            3.313602967917039
+          ],
+          "alignment": [
+            0.7827955258179,
+            0.5637394406669025
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 111,
+          "passed": false,
+          "frequency_bracket_hz": [
+            2.7210428551592485e+41,
+            2.721042855159377e+41
+          ]
+        },
+        {
+          "degree": 3,
+          "name": "Nacre",
+          "modes": [
+            0,
+            3
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            2.7511585028185737,
+            5.472604213183675
+          ],
+          "norm_ratios": [
+            3.2239990907619083,
+            6.185334005140055
+          ],
+          "alignment": [
+            0.5932534287251716,
+            0.7525026031941353
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 96,
+          "passed": false,
+          "frequency_bracket_hz": [
+            3.624254985196311e+41,
+            3.626134656317567e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            0,
+            4
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            2.4458798180599417,
+            5.611848552931639
+          ],
+          "norm_ratios": [
+            3.159853771662922,
+            6.360108273920796
+          ],
+          "alignment": [
+            0.7915473524059466,
+            0.7828587695422976
+          ],
+          "injected_80": false,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 22,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.526867951408413e+41,
+            4.5269884436297296e+41
+          ]
+        },
+        {
+          "degree": 2,
+          "name": "Aster",
+          "modes": [
+            1,
+            1
+          ],
+          "channel": "alpha",
+          "input_forecasts": false,
+          "relative_errors": [
+            0.8305110520560849,
+            1.742102291957889
+          ],
+          "norm_ratios": [
+            1.1431647757104235,
+            1.6366726511790581
+          ],
+          "alignment": [
+            0.7072808448951815,
+            0.19667249006964851
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 149,
+          "passed": false,
+          "frequency_bracket_hz": [
+            2.7222913013714595e+41,
+            2.7222913013718107e+41
+          ]
+        },
+        {
+          "degree": 3,
+          "name": "Nacre",
+          "modes": [
+            1,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": false,
+          "relative_errors": [
+            1.1674937945674653,
+            1.946163504995804
+          ],
+          "norm_ratios": [
+            1.6532290349168257,
+            2.105758517532452
+          ],
+          "alignment": [
+            0.7168167360603249,
+            0.3909913060478788
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 121,
+          "passed": false,
+          "frequency_bracket_hz": [
+            3.628508971448473e+41,
+            3.628508971448777e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            1,
+            3
+          ],
+          "channel": "alpha",
+          "input_forecasts": false,
+          "relative_errors": [
+            1.5125984263675045,
+            2.7077060952461167
+          ],
+          "norm_ratios": [
+            2.054841506433502,
+            3.0314031973851128
+          ],
+          "alignment": [
+            0.714025779585696,
+            0.4713548249452244
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 107,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.531721101485535e+41,
+            4.533600772606967e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            2,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            1.2060369409522838,
+            1.3424091667744154
+          ],
+          "norm_ratios": [
+            2.0360164749172514,
+            1.8566941598090452
+          ],
+          "alignment": [
+            0.906387062350007,
+            0.7123550257466988
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 29,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.5347266415254866e+41,
+            4.5347266415257434e+41
+          ]
+        },
+        {
+          "degree": 1,
+          "name": "Vesper",
+          "modes": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "channel": "beta",
+          "input_forecasts": true,
+          "relative_errors": [
+            8.397910510101054,
+            39.3584619880822
+          ],
+          "norm_ratios": [
+            7.56354676368483,
+            39.75075345833779
+          ],
+          "alignment": [
+            -0.8142781207065308,
+            0.4029341289318884
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 164,
+          "passed": false,
+          "frequency_bracket_hz": [
+            1.8147181375860218e+41,
+            1.8147181375860218e+41
+          ]
+        },
+        {
+          "degree": 2,
+          "name": "Aster",
+          "modes": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "channel": "beta",
+          "input_forecasts": false,
+          "relative_errors": [
+            5.232107560293776,
+            19.353401248332855
+          ],
+          "norm_ratios": [
+            4.86254667336378,
+            20.118538655858686
+          ],
+          "alignment": [
+            -0.2807777030501144,
+            0.7754404607121487
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 141,
+          "passed": false,
+          "frequency_bracket_hz": [
+            2.7221842538752463e+41,
+            2.722184253875422e+41
+          ]
+        },
+        {
+          "degree": 3,
+          "name": "Nacre",
+          "modes": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "channel": "beta",
+          "input_forecasts": true,
+          "relative_errors": [
+            6.9388928879078415,
+            20.56248110714242
+          ],
+          "norm_ratios": [
+            6.66316229604815,
+            20.891669797988754
+          ],
+          "alignment": [
+            -0.20639619779422413,
+            0.3505281724301568
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 141,
+          "passed": false,
+          "frequency_bracket_hz": [
+            3.62840192395226e+41,
+            3.628401923952388e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "channel": "beta",
+          "input_forecasts": true,
+          "relative_errors": [
+            9.261760712550412,
+            38.43257769620361
+          ],
+          "norm_ratios": [
+            8.866611072031006,
+            38.997416672066606
+          ],
+          "alignment": [
+            -0.34756343454160854,
+            0.5735697712522405
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 153,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.531614053989322e+41,
+            4.533493725110578e+41
+          ]
+        },
+        {
+          "degree": 3,
+          "name": "Nacre",
+          "modes": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "channel": "beta",
+          "input_forecasts": false,
+          "relative_errors": [
+            3.039532020006891,
+            9.677205175072164
+          ],
+          "norm_ratios": [
+            3.1247495742702105,
+            10.171991917333678
+          ],
+          "alignment": [
+            0.24406835891975848,
+            0.5319075975384109
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 96,
+          "passed": false,
+          "frequency_bracket_hz": [
+            3.62965037016447e+41,
+            3.629650370164821e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "channel": "beta",
+          "input_forecasts": false,
+          "relative_errors": [
+            4.226054117063846,
+            12.189890389305074
+          ],
+          "norm_ratios": [
+            4.359602906992159,
+            12.641484849328695
+          ],
+          "alignment": [
+            0.24619261800878312,
+            0.4830805731331203
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 94,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.535868040241484e+41,
+            4.5358680402417876e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "channel": "beta",
+          "input_forecasts": false,
+          "relative_errors": [
+            1.6933403888903795,
+            5.249481107314075
+          ],
+          "norm_ratios": [
+            2.0150961863030643,
+            5.185816881185344
+          ],
+          "alignment": [
+            0.5441951064950006,
+            0.03236180883644713
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 117,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.5371164864536945e+41,
+            4.537116486454221e+41
+          ]
+        }
+      ]
+    },
+    {
+      "key": "L4-41005",
+      "writes": 1218,
+      "start_indices": [
+        0,
+        609,
+        914
+      ],
+      "angular_errors": {
+        "1": 6.185627919426514e-05,
+        "2": 0.0003020569355409628,
+        "3": 0.0008576442468431091,
+        "4": 0.002121737004319614
+      },
+      "results": [
+        {
+          "degree": 2,
+          "name": "Aster",
+          "modes": [
+            1,
+            1
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            6.341803678347723,
+            5.828687178479122
+          ],
+          "norm_ratios": [
+            6.77944698056292,
+            5.870756332873671
+          ],
+          "alignment": [
+            0.4972697247201664,
+            0.12708632506631354
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 154,
+          "passed": false,
+          "frequency_bracket_hz": [
+            2.7222913013714595e+41,
+            2.7222913013718107e+41
+          ]
+        },
+        {
+          "degree": 3,
+          "name": "Nacre",
+          "modes": [
+            1,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            4.01952773237574,
+            3.7121969750978554
+          ],
+          "norm_ratios": [
+            4.715183622951798,
+            4.248850696360907
+          ],
+          "alignment": [
+            0.7503794096554449,
+            0.6204414128456643
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 49,
+          "passed": false,
+          "frequency_bracket_hz": [
+            3.628508971448473e+41,
+            3.628508971448777e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            1,
+            3
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            5.457747923698765,
+            6.243417264478439
+          ],
+          "norm_ratios": [
+            6.004985636026775,
+            6.626330962034312
+          ],
+          "alignment": [
+            0.6055668182298795,
+            0.44730657991517087
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 119,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.531721101485535e+41,
+            4.533600772606967e+41
+          ]
+        },
+        {
+          "degree": 4,
+          "name": "Orison",
+          "modes": [
+            2,
+            2
+          ],
+          "channel": "alpha",
+          "input_forecasts": true,
+          "relative_errors": [
+            2.669232245233913,
+            2.7708965774422922
+          ],
+          "norm_ratios": [
+            3.143681551707021,
+            3.364330770930941
+          ],
+          "alignment": [
+            0.597696181648238,
+            0.6897142417520385
+          ],
+          "injected_80": true,
+          "injected_800": true,
+          "inverted_800": false,
+          "null_passes": 0,
+          "null_alignment_at_least_as_good": 62,
+          "passed": false,
+          "frequency_bracket_hz": [
+            4.5347266415254866e+41,
+            4.5347266415257434e+41
+          ]
+        }
+      ]
+    }
+  ],
+  "tests": 34,
+  "counts": {
+    "0.1": 0,
+    "0.25": 0,
+    "0.5": 0,
+    "1.0": 0
+  },
+  "latitude_degrees": 30,
+  "controls": {
+    "injected_80": 33,
+    "injected_800": 34,
+    "inverted_800": 0,
+    "null_passes": 4
+  },
+  "repeats": 199,
+  "best_alignment": 0.8459369760640848,
+  "search_null_at_least_as_good": 140,
+  "search_null_maxima": [
+    0.9127266002803546,
+    0.8812393211505429,
+    0.933528798226274,
+    0.8553128065247624,
+    0.9504106248799941,
+    0.8353781575714962,
+    0.8919767384971973,
+    0.9258190871155005,
+    0.8944918444615729,
+    0.9139472410277811,
+    0.8720766973837341,
+    0.8248871184277582,
+    0.7875679634727444,
+    0.9661677963581545,
+    0.8906329640686111,
+    0.8701713570465149,
+    0.7777872593990672,
+    0.8482951750876946,
+    0.9005397743577318,
+    0.7804863715351567,
+    0.9325541938915581,
+    0.9215213054170037,
+    0.8960714724699922,
+    0.7150659728948375,
+    0.8837211739271973,
+    0.9013969221160285,
+    0.7773819124858559,
+    0.9334226150733991,
+    0.8522117426932256,
+    0.9947606875787421,
+    0.86395776150841,
+    0.81466102513855,
+    0.8665534671907111,
+    0.808810973048175,
+    0.906968775126796,
+    0.7263709144382282,
+    0.8119004798080368,
+    0.841103238922878,
+    0.8620188342911238,
+    0.6974780514847321,
+    0.7528865690375861,
+    0.9116905847490994,
+    0.934238098807813,
+    0.7137418152570915,
+    0.7069045548401672,
+    0.9332626306430649,
+    0.8045478564688021,
+    0.8796393375483887,
+    0.9420501431767205,
+    0.8626213972250473,
+    0.8787789297613471,
+    0.9940300351804973,
+    0.9929684770198902,
+    0.9942369193221043,
+    0.9557002208289039,
+    0.9280229543799112,
+    0.8466329570190722,
+    0.8510331178142111,
+    0.8266894215785137,
+    0.7658129638013375,
+    0.7595829444398334,
+    0.884892434785796,
+    0.7836353081249929,
+    0.9030469430296766,
+    0.9919843178895569,
+    0.8209801197991098,
+    0.8803940419357765,
+    0.8753402849209028,
+    0.8657120625362597,
+    0.7621920932460204,
+    0.8652926233769801,
+    0.9936716907611703,
+    0.8705239584223762,
+    0.8830069203275973,
+    0.8018325653439032,
+    0.9931485851203846,
+    0.8847778371689801,
+    0.9962520777533093,
+    0.8993950525190144,
+    0.8641020808775214,
+    0.8060861877621603,
+    0.9164524261280493,
+    0.7836740835206721,
+    0.7595213406521927,
+    0.8050354255973046,
+    0.8365523445337585,
+    0.8470725197991033,
+    0.8287357073335954,
+    0.796551617630871,
+    0.8581999980058277,
+    0.8102956394262326,
+    0.7935251231303677,
+    0.9674915983202034,
+    0.9968543170172264,
+    0.9950140964729463,
+    0.8885968279041392,
+    0.930093000791604,
+    0.8639624795456722,
+    0.8093401361243523,
+    0.9171846014773031,
+    0.86004344938016,
+    0.8753496342262161,
+    0.9954619564058566,
+    0.8635527619143905,
+    0.9823937553802831,
+    0.8901182548462905,
+    0.7608714231036289,
+    0.8336550967685387,
+    0.8073144412110553,
+    0.7810210735156162,
+    0.9069374187848779,
+    0.9911624578840815,
+    0.9850019157703035,
+    0.8762840956069886,
+    0.9925910421653702,
+    0.9018437559578996,
+    0.8866984920981236,
+    0.8954442029491236,
+    0.804492584641845,
+    0.9308548585393684,
+    0.83432036239555,
+    0.9358052366375784,
+    0.8874448433184389,
+    0.877375024112309,
+    0.7872330546123689,
+    0.903439963243495,
+    0.9320142302120751,
+    0.8346596632769966,
+    0.9142423684268244,
+    0.8889615574097353,
+    0.8257795503281309,
+    0.8464429887576418,
+    0.9252731508572422,
+    0.9214907766130361,
+    0.8576254600240406,
+    0.9940682107898852,
+    0.8154524001705222,
+    0.8878778098253566,
+    0.9422800839142533,
+    0.9134080259633399,
+    0.9600061930249149,
+    0.779793465172203,
+    0.9721717516731595,
+    0.9490383900523944,
+    0.8857770259644269,
+    0.9214361652890242,
+    0.8727229938259683,
+    0.805361894583601,
+    0.899007043462704,
+    0.8487327209500256,
+    0.8262775551987581,
+    0.9309654655728727,
+    0.9873508707630778,
+    0.8049272688021105,
+    0.9938296197482354,
+    0.9187775728822092,
+    0.8875500985903818,
+    0.8608149115646574,
+    0.7456699281659847,
+    0.8751429683802976,
+    0.9753473447606172,
+    0.9429220305443922,
+    0.9043439936223633,
+    0.998834306517533,
+    0.8293765816504697,
+    0.9481238079705698,
+    0.8244734327484047,
+    0.9262645233946546,
+    0.918061782085759,
+    0.8397526103961551,
+    0.9083964776051013,
+    0.8435032499974618,
+    0.9841900985599037,
+    0.996709336716282,
+    0.8640079497629158,
+    0.8890523416780884,
+    0.8117591104064096,
+    0.9486174086111208,
+    0.9944149089549347,
+    0.894859250674751,
+    0.8978304180545502,
+    0.9733083802565147,
+    0.7880748308784883,
+    0.9779752754006278,
+    0.9264690250274005,
+    0.9656387378810046,
+    0.8853903028149326,
+    0.8799779202893584,
+    0.8497795872098152,
+    0.9416820290815517,
+    0.9487604442413125,
+    0.7646982946400837,
+    0.8538929690407897,
+    0.9967521748301268,
+    0.9632003857577455,
+    0.8133260291903762,
+    0.9227814472112557,
+    0.7943123544932208,
+    0.7908571829913571
+  ],
+  "scope": "Exploratory coherent displacements. Finite optical phase calibration. No occupation or lifetime inferred."
+}

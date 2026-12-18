@@ -15,14 +15,20 @@ C = 299792458.0
 H = 6.62607015e-34
 NAMES = ("Luma", "Vesper", "Aster", "Nacre", "Orison")
 LATITUDE = pi/6
+# Complete angular coefficient counts for the two channels through N=4.
+EXPECTED = (1, 2, 4, 6, 11)
 
 
 def physical(row):
     """Conditional spectrum of the bulk scalar at latitude pi/6 and one direction."""
     n, ell = row["degree"], row["ell"]
     radial = float(latitude._radial(n, ell, LATITUDE))
+    # C_2^1(sin(pi/6)) = 0 exactly. Keep the equatorial fit for auditing.
+    node = (n, ell) == (2, 0)
+    if node:
+        radial = 0.0
     f = row["omega"] / (2*pi*TICK)
-    return dict(**row, name=NAMES[n], bulk_weight=row["weight"] * radial**2,
+    return dict(**row, name=NAMES[n], node=node, bulk_weight=row["weight"] * radial**2,
                 bulk_weight_swap=row["weight_swap"] * radial**2,
                 hz=f, joules=H*f, kg_equivalent=H*f/C**2, period_s=1/f,
                 swap_hz=row["omega_swap"] / (2*pi*TICK))
@@ -32,7 +38,7 @@ def families(rows):
     out = []
     for degree, name in enumerate(NAMES):
         group = [r for r in rows if r["degree"] == degree]
-        passed = [r for r in group if r["valid"]]
+        passed = [r for r in group if r["valid"] and not r["node"]]
         if not passed:
             continue
         w = sum(x["bulk_weight"] for x in passed)
@@ -40,7 +46,7 @@ def families(rows):
         low = min(x["hz"] for x in passed)
         high = max(x["hz"] for x in passed)
         out.append(dict(degree=degree, name=name, components=len(passed),
-                        complete=len(passed)==len(group), hz=f, low_hz=low, high_hz=high,
+                        complete=len(group)==EXPECTED[degree] and all(r["valid"] for r in group), hz=f, low_hz=low, high_hz=high,
                         joules=H*f, period_s=1/f, kg_equivalent=H*f/C**2, weight=w,
                         ideal_weight=degree+1,
                         max_held=max(r["late"] for r in passed),
@@ -60,7 +66,8 @@ def pack(row):
     groups = families(results)
     summary = {k: v for k, v in row.items() if k not in ("reports", "lines")}
     summary.update(duration_s=row["passes"]*TICK, bin_hz=1/(row["passes"]*TICK),
-                   families=groups, accepted=sum(x["valid"] for x in results))
+                   families=groups, accepted=sum(x["valid"] for x in results),
+                   contributing=sum(x["valid"] and not x["node"] for x in results))
     if groups and groups[0]["degree"] == 0:
         summary["radius_m"] = C / (2*pi*groups[0]["hz"])
     return summary, results
@@ -106,7 +113,7 @@ def build(source, tapes, site, engine):
     save(site/"data.json",dict(engine=engine,tick=TICK,h=H,c=C,latitude=30,levels=ladder,runs=rows))
     with (site/"spectra.csv").open("w", newline="") as f:
         w = csv.writer(f,lineterminator="\n")
-        keys = ["name","degree","ell","channel","modes","valid","flags","hz","joules",
+        keys = ["name","degree","ell","channel","modes","valid","node","flags","hz","joules",
                 "kg_equivalent","period_s","bulk_weight","swap_hz","early","late"]
         w.writerow(["level","seed"]+keys)
         for row in rows:

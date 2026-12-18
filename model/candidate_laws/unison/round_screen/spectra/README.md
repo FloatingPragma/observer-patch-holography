@@ -1,8 +1,14 @@
 # The Unison Arc spectrum
 
-[Interactive atlas](https://universes.floatingpragma.ai/) · [Twenty settlements](https://floatingpragma.ai/experiments/lss202-data.html#data-arc) · [Download manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-spectra-v1/manifest.json) · [Arc law](../law.py) · [Conditional scalar extension](../BULK.md)
+[Interactive atlas](https://universes.floatingpragma.ai/) · [Twenty matched pairs](https://floatingpragma.ai/experiments/lss202-data.html#data-arc) · [Pulse manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-spectra-v1/manifest.json) · [No-pulse manifest](https://dovybzrnzxfo1.cloudfront.net/local-replays/unison-arc/20261218-spectra-v1/unforced/manifest.json) · [Arc law](../law.py) · [Conditional scalar extension](../BULK.md)
 
 **The measured impulse response is consistent with a size-dependent spectrum.** The five names in the atlas denote frequency groups. Their observation does not identify a stable particle. The conditional scalar describes two-point readings. Its use as a complete field theory of every observable would require separate higher-order tests.
+
+## Which signals persist?
+
+With an opening pulse, [25 of 26 eligible profiles persisted](PERSISTENCE.md). Without it, [38 of 41 screen forecasts passed](COHERENCE.md), close to the noisy model's expectation of 37.04. None of 34 angular combinations passed both the input forecasts and the amplitude and phase test. The paired simulations share load histories and random inputs.
+
+[Forecast reader](coherence.py) · [Angular comparison](continuity.py) · [Tests](test_coherence.py) · [Fluctuation strengths](FLUCTUATION.md) · [Motion](PACKET.md) · [Geometry controls](MATCHED.md) · [Likelihood of the recorded reports](LIKELIHOOD.md)
 
 ## 1 · Settlement
 

@@ -72,3 +72,17 @@ def test_failed_readings():
     data["close"][0]["power"] = float("nan")
     with pytest.raises(ValueError, match="nonfinite"):
         lines.read(data, 0.061, ages=99)
+
+
+def test_node_is_kept_for_audit_and_omitted_in_view():
+    from model.candidate_laws.unison.round_screen.spectra import catalogue
+    rows = [catalogue.physical(r) for r in lines.read(_data(), .061, ages=99)]
+    nodes = [r for r in rows if r["node"]]
+    assert len(nodes) == 1
+    assert (nodes[0]["weight"] > 0 and nodes[0]["bulk_weight"] == 0
+            and nodes[0]["valid"] and nodes[0]["modes"] == [1, 1])
+    assert abs(latitude._radial(2, 0, catalogue.LATITUDE)) < 1e-14
+    groups = catalogue.families(rows)
+    assert [g["components"] for g in groups] == [1, 2, 3, 6, 11]
+    assert all(g["complete"] for g in groups)
+    assert not catalogue.families(rows[:-1])[-1]["complete"]
