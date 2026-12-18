@@ -7,8 +7,10 @@ and modified laws are being researched. What the sphere settles on is its histor
 a statement about what named observers on that sphere record and compare.
 
 We are searching for the law whose observers record exactly what we experience and measure, in the holographic space
-that they reconstruct from their records. The observers of the reference law reconstruct a four-dimensional de Sitter
-spacetime with gravity. Among the lasting excitations they record, we do not detect the measured particle spectrum.
+that they reconstruct from their records. That law must both produce exactly the measured particle spectrum and meet
+all 31 [OpenWave](https://github.com/openwave-labs/openwave) criteria. The observers of the reference law reconstruct
+a four-dimensional de Sitter spacetime with gravity. Among the lasting excitations they record, we do not detect the
+measured particle spectrum.
 
 | Folder | What it holds |
 | --- | --- |

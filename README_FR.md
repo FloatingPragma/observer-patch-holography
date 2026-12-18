@@ -341,12 +341,14 @@ anglais.
 
 Nous cherchons la loi de réparation dont les observateurs enregistrent exactement ce
 que nous vivons et mesurons, dans l’espace holographique qu’ils reconstruisent à
-partir de leurs registres. La loi de référence actuelle est la version 5 de la
-[loi de la couture réciproque](model/candidate_laws/reciprocal_seam_v5/README.md),
-et de nouvelles lois et des lois modifiées sont à l’étude. Les observateurs de la loi
-de référence reconstruisent un espace-temps de de Sitter à quatre dimensions, avec
-gravitation, qu’ils partagent. Ils enregistrent aussi des excitations durables, et
-nous n’y détectons pas le spectre de particules mesuré du Modèle standard.
+partir de leurs registres. Cette loi doit à la fois produire exactement le spectre
+de particules mesuré et satisfaire aux 31 critères d’OpenWave ci-dessous. La loi de
+référence actuelle est la version 5 de la [loi de la couture
+réciproque](model/candidate_laws/reciprocal_seam_v5/README.md), et de nouvelles lois
+et des lois modifiées sont à l’étude. Les observateurs de la loi de référence
+reconstruisent un espace-temps de de Sitter à quatre dimensions, avec gravitation,
+qu’ils partagent. Ils enregistrent aussi des excitations durables, et nous n’y
+détectons pas le spectre de particules mesuré du Modèle standard.
 
 1. **La loi de réparation exacte** : de nouvelles lois et des lois modifiées, et
    les liens ouverts de la loi de référence : le bilan de l’entropie et de l’aire

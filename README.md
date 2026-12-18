@@ -321,10 +321,11 @@ The [paper index](paper/README.md) adds the companion papers on
 
 We are searching for the repair law whose observers record exactly what we
 experience and measure, in the holographic space that they reconstruct from
-their records. The current reference law is version 5 of the
-[reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md), and
-new and modified laws are being researched. The observers of the reference law
-reconstruct a four-dimensional de Sitter spacetime with gravity that they
+their records. That law must both produce exactly the measured particle spectrum
+and meet all 31 OpenWave criteria below. The current reference law is version 5
+of the [reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md),
+and new and modified laws are being researched. The observers of the reference
+law reconstruct a four-dimensional de Sitter spacetime with gravity that they
 share. They also record lasting excitations, and among them we do not detect the
 measured particle spectrum of the Standard Model.
 
