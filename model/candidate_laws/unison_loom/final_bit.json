@@ -1,0 +1,382 @@
+{
+  "L2-6093": {
+    "cases": [
+      {
+        "source": 176,
+        "peer": 192,
+        "seam": 15,
+        "s": 2,
+        "start_loop": 3,
+        "listener": 69,
+        "control_peer": 77,
+        "control": 236,
+        "w": 9,
+        "loop": 114,
+        "d": 8,
+        "opening": 3,
+        "net": 1,
+        "gap": 160,
+        "limit": 0.02351228369613421,
+        "last": 165,
+        "values": [
+          -2.1945919661602717,
+          0.21184149370924948
+        ],
+        "bit": 1,
+        "receipt": 180,
+        "peer_receipt": 180
+      },
+      {
+        "source": 277,
+        "peer": 279,
+        "seam": 281,
+        "s": 12,
+        "start_loop": 55,
+        "listener": 29,
+        "control_peer": 31,
+        "control": 424,
+        "w": 20,
+        "loop": 104,
+        "d": 9,
+        "opening": 3,
+        "net": 1,
+        "gap": 150,
+        "limit": 0.024743572088566285,
+        "last": 165,
+        "values": [
+          0.17640873731351292,
+          -2.993994827183791
+        ],
+        "bit": 1,
+        "receipt": 182,
+        "peer_receipt": 183
+      }
+    ],
+    "receipts": {
+      "29": {
+        "receiver": 29,
+        "first": 0,
+        "last_repair": 165,
+        "last_receipt": 186,
+        "seal": 187,
+        "active_sha256": "82b144fc94e65878a3b9065a91b997c9cfbfec46757b7feb9503a673cd6da6ab",
+        "local_sha256": "638bbc12d35306f4e76e507c0eebc92c93c523e7b256b9be42b728250586aabc"
+      },
+      "69": {
+        "receiver": 69,
+        "first": 0,
+        "last_repair": 165,
+        "last_receipt": 186,
+        "seal": 187,
+        "active_sha256": "82b144fc94e65878a3b9065a91b997c9cfbfec46757b7feb9503a673cd6da6ab",
+        "local_sha256": "5b35067936bae33c838fd83d10b61a149527276915ba31d0c0ad2c61bcf722f6"
+      }
+    }
+  },
+  "L2-7093": {
+    "cases": [
+      {
+        "source": 166,
+        "peer": 167,
+        "seam": 381,
+        "s": 2,
+        "start_loop": 88,
+        "listener": 129,
+        "control_peer": 131,
+        "control": 402,
+        "w": 11,
+        "loop": 95,
+        "d": 10,
+        "opening": 3,
+        "net": 1,
+        "gap": 82,
+        "limit": 0.03961368432365151,
+        "last": 87,
+        "values": [
+          -2.623276801850685,
+          -1.0049099380628277
+        ],
+        "bit": 0,
+        "receipt": 105,
+        "peer_receipt": 106
+      }
+    ],
+    "receipts": {
+      "129": {
+        "receiver": 129,
+        "first": 0,
+        "last_repair": 87,
+        "last_receipt": 108,
+        "seal": 109,
+        "active_sha256": "f5ae77e6cd55ee7e9ab849db894b7049b6a46cd0ba02ef95903c830a6540fd7d",
+        "local_sha256": "6588fc042e19d53d20575131ed4c869ad8bf3b2e2817bf0a1a6ce869a05abc75"
+      }
+    }
+  },
+  "L2-8093": {
+    "cases": [
+      {
+        "source": 176,
+        "peer": 179,
+        "seam": 285,
+        "s": 4,
+        "start_loop": 57,
+        "listener": 1,
+        "control_peer": 66,
+        "control": 84,
+        "w": 13,
+        "loop": 46,
+        "d": 10,
+        "opening": 3,
+        "net": 1,
+        "gap": 59,
+        "limit": 0.05090171985762103,
+        "last": 66,
+        "values": [
+          -3.352407677593047,
+          1.8125622011448195
+        ],
+        "bit": 1,
+        "receipt": 85,
+        "peer_receipt": 84
+      },
+      {
+        "source": 162,
+        "peer": 177,
+        "seam": 144,
+        "s": 5,
+        "start_loop": 26,
+        "listener": 1,
+        "control_peer": 66,
+        "control": 84,
+        "w": 13,
+        "loop": 46,
+        "d": 9,
+        "opening": 3,
+        "net": 1,
+        "gap": 58,
+        "limit": 0.051562579176585105,
+        "last": 66,
+        "values": [
+          1.5766205253458787,
+          1.614013713422966
+        ],
+        "bit": 0,
+        "receipt": 83,
+        "peer_receipt": 83
+      },
+      {
+        "source": 177,
+        "peer": 179,
+        "seam": 290,
+        "s": 5,
+        "start_loop": 58,
+        "listener": 1,
+        "control_peer": 66,
+        "control": 84,
+        "w": 13,
+        "loop": 46,
+        "d": 9,
+        "opening": 3,
+        "net": 1,
+        "gap": 58,
+        "limit": 0.051562579176585105,
+        "last": 66,
+        "values": [
+          -4.808801821712934,
+          -1.2325802938947232
+        ],
+        "bit": 1,
+        "receipt": 83,
+        "peer_receipt": 84
+      }
+    ],
+    "receipts": {
+      "1": {
+        "receiver": 1,
+        "first": 0,
+        "last_repair": 66,
+        "last_receipt": 87,
+        "seal": 88,
+        "active_sha256": "e26a359a060a1cfa69d7cea4cecd50f0e9003e9afb8153679cb15bd8912c5f4c",
+        "local_sha256": "04af9a14688c0fbf0e57b9ef6b99e3439985af3c2a933e940c03a4e9d6daba1f"
+      }
+    }
+  },
+  "L2-9093": {
+    "cases": [
+      {
+        "source": 116,
+        "peer": 280,
+        "seam": 51,
+        "s": 3,
+        "start_loop": 10,
+        "listener": 88,
+        "control_peer": 304,
+        "control": 45,
+        "w": 13,
+        "loop": 9,
+        "d": 11,
+        "opening": 3,
+        "net": -1,
+        "gap": 38,
+        "limit": 0.07065840511458897,
+        "last": 44,
+        "values": [
+          -0.1545967069480664,
+          2.3294982488394793
+        ],
+        "bit": 1,
+        "receipt": 66,
+        "peer_receipt": 67
+      },
+      {
+        "source": 209,
+        "peer": 211,
+        "seam": 294,
+        "s": 4,
+        "start_loop": 59,
+        "listener": 13,
+        "control_peer": 15,
+        "control": 428,
+        "w": 12,
+        "loop": 108,
+        "d": 9,
+        "opening": 3,
+        "net": -1,
+        "gap": 37,
+        "limit": 0.07205701932649411,
+        "last": 44,
+        "values": [
+          -6.3318217325214485,
+          7.1460949750355285
+        ],
+        "bit": 1,
+        "receipt": 62,
+        "peer_receipt": 63
+      },
+      {
+        "source": 254,
+        "peer": 255,
+        "seam": 468,
+        "s": 4,
+        "start_loop": 150,
+        "listener": 129,
+        "control_peer": 131,
+        "control": 402,
+        "w": 13,
+        "loop": 161,
+        "d": 10,
+        "opening": 3,
+        "net": -1,
+        "gap": 37,
+        "limit": 0.07205701932649411,
+        "last": 44,
+        "values": [
+          0.6044427492461537,
+          -5.070364319619678
+        ],
+        "bit": 1,
+        "receipt": 62,
+        "peer_receipt": 63
+      },
+      {
+        "source": 190,
+        "peer": 191,
+        "seam": 444,
+        "s": 5,
+        "start_loop": 126,
+        "listener": 16,
+        "control_peer": 19,
+        "control": 240,
+        "w": 13,
+        "loop": 42,
+        "d": 9,
+        "opening": 3,
+        "net": -1,
+        "gap": 36,
+        "limit": 0.07352025647251201,
+        "last": 44,
+        "values": [
+          -1.6684714768886049,
+          -0.7326818526924448
+        ],
+        "bit": 0,
+        "receipt": 63,
+        "peer_receipt": 62
+      },
+      {
+        "source": 176,
+        "peer": 179,
+        "seam": 285,
+        "s": 9,
+        "start_loop": 57,
+        "listener": 17,
+        "control_peer": 19,
+        "control": 245,
+        "w": 18,
+        "loop": 43,
+        "d": 10,
+        "opening": 3,
+        "net": 2,
+        "gap": 32,
+        "limit": 0.08012414469291561,
+        "last": 44,
+        "values": [
+          1.2864277509782103,
+          0.6838695703192217
+        ],
+        "bit": 0,
+        "receipt": 64,
+        "peer_receipt": 63
+      }
+    ],
+    "receipts": {
+      "13": {
+        "receiver": 13,
+        "first": 0,
+        "last_repair": 44,
+        "last_receipt": 65,
+        "seal": 66,
+        "active_sha256": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695",
+        "local_sha256": "b43fecea11f20f9bf0bd17d0dfb18c61b43b8cc7173c96589197822f593a2f7d"
+      },
+      "16": {
+        "receiver": 16,
+        "first": 0,
+        "last_repair": 44,
+        "last_receipt": 67,
+        "seal": 68,
+        "active_sha256": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695",
+        "local_sha256": "519e486b8812a2107ff245f27788ebce9263fef4e90a49245ae40c23582f27a3"
+      },
+      "17": {
+        "receiver": 17,
+        "first": 0,
+        "last_repair": 44,
+        "last_receipt": 65,
+        "seal": 66,
+        "active_sha256": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695",
+        "local_sha256": "c44ec12813c8ba65a176a91878736bb1ef7158b9d35b29f9ec806d19a71e0e11"
+      },
+      "88": {
+        "receiver": 88,
+        "first": 0,
+        "last_repair": 44,
+        "last_receipt": 67,
+        "seal": 68,
+        "active_sha256": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695",
+        "local_sha256": "800233da09663185295fad75b911da8fb6305fff642a538f401e79e311b0a9ab"
+      },
+      "129": {
+        "receiver": 129,
+        "first": 0,
+        "last_repair": 44,
+        "last_receipt": 65,
+        "seal": 66,
+        "active_sha256": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695",
+        "local_sha256": "877945e4ea78c7f90f5f9ae89d81665600711917fc298880be1b714afcc23409"
+      }
+    }
+  }
+}

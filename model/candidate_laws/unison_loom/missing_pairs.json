@@ -1,0 +1,276 @@
+{
+  "positive": {
+    "pooled": {
+      "n": 902,
+      "score": 89.20859996252868,
+      "homes": 485,
+      "interior_options": 2798,
+      "all_options": 6183,
+      "spans": {
+        "minimum": 41,
+        "log_bound_previous": 3.8229117131016683,
+        "eight_tests": 40
+      },
+      "origins": {
+        "minimum": 28,
+        "log_bound_previous": 3.3921483447163063,
+        "eight_tests": 27
+      },
+      "interior": {
+        "minimum": 94,
+        "log_bound_previous": 3.2018065015835053,
+        "eight_tests": 90
+      },
+      "whole": {
+        "minimum": 258,
+        "log_bound_previous": 3.1898462393816205,
+        "eight_tests": 249
+      }
+    },
+    "L2-6093": {
+      "n": 222,
+      "score": 19.3159188291711,
+      "homes": 117,
+      "interior_options": 622,
+      "all_options": 1439,
+      "spans": {
+        "minimum": 9,
+        "log_bound_previous": 3.2561045190204334,
+        "eight_tests": 7
+      },
+      "origins": {
+        "minimum": 6,
+        "log_bound_previous": 4.540589646389316,
+        "eight_tests": 5
+      },
+      "interior": {
+        "minimum": 17,
+        "log_bound_previous": 3.552993726698976,
+        "eight_tests": 14
+      },
+      "whole": {
+        "minimum": 50,
+        "log_bound_previous": 3.141964896152491,
+        "eight_tests": 41
+      }
+    },
+    "L2-7093": {
+      "n": 203,
+      "score": 13.727324145078093,
+      "homes": 111,
+      "interior_options": 568,
+      "all_options": 1328,
+      "spans": {
+        "minimum": 6,
+        "log_bound_previous": 4.252973805632184,
+        "eight_tests": 5
+      },
+      "origins": {
+        "minimum": 4,
+        "log_bound_previous": 5.220093108671859,
+        "eight_tests": 4
+      },
+      "interior": {
+        "minimum": 12,
+        "log_bound_previous": 3.096880666253198,
+        "eight_tests": 9
+      },
+      "whole": {
+        "minimum": 33,
+        "log_bound_previous": 3.0178255963148604,
+        "eight_tests": 24
+      }
+    },
+    "L2-8093": {
+      "n": 230,
+      "score": 27.156078738578472,
+      "homes": 123,
+      "interior_options": 800,
+      "all_options": 1668,
+      "spans": {
+        "minimum": 11,
+        "log_bound_previous": 4.141601713884818,
+        "eight_tests": 10
+      },
+      "origins": {
+        "minimum": 8,
+        "log_bound_previous": 4.9284334715956515,
+        "eight_tests": 7
+      },
+      "interior": {
+        "minimum": 27,
+        "log_bound_previous": 3.1770823640338914,
+        "eight_tests": 23
+      },
+      "whole": {
+        "minimum": 71,
+        "log_bound_previous": 3.18659278756276,
+        "eight_tests": 63
+      }
+    },
+    "L2-9093": {
+      "n": 247,
+      "score": 29.009277949701016,
+      "homes": 134,
+      "interior_options": 808,
+      "all_options": 1748,
+      "spans": {
+        "minimum": 11,
+        "log_bound_previous": 3.2921697661194673,
+        "eight_tests": 9
+      },
+      "origins": {
+        "minimum": 7,
+        "log_bound_previous": 5.373589654462303,
+        "eight_tests": 7
+      },
+      "interior": {
+        "minimum": 26,
+        "log_bound_previous": 2.9997447010158975,
+        "eight_tests": 22
+      },
+      "whole": {
+        "minimum": 65,
+        "log_bound_previous": 3.074603945604299,
+        "eight_tests": 56
+      }
+    }
+  },
+  "either": {
+    "pooled": {
+      "n": 902,
+      "score": 64.38414970842325,
+      "homes": 485,
+      "interior_options": 2798,
+      "all_options": 6183,
+      "spans": {
+        "minimum": 28,
+        "log_bound_previous": 3.5963904342771,
+        "eight_tests": 27
+      },
+      "origins": {
+        "minimum": 20,
+        "log_bound_previous": 3.0677481003454394,
+        "eight_tests": 19
+      },
+      "interior": {
+        "minimum": 60,
+        "log_bound_previous": 3.283927863186888,
+        "eight_tests": 57
+      },
+      "whole": {
+        "minimum": 171,
+        "log_bound_previous": 3.1815397865798225,
+        "eight_tests": 163
+      }
+    },
+    "L2-6093": {
+      "n": 222,
+      "score": 14.878452599276846,
+      "homes": 117,
+      "interior_options": 622,
+      "all_options": 1439,
+      "spans": {
+        "minimum": 6,
+        "log_bound_previous": 4.2964903154170715,
+        "eight_tests": 5
+      },
+      "origins": {
+        "minimum": 5,
+        "log_bound_previous": 3.3122960680647386,
+        "eight_tests": 4
+      },
+      "interior": {
+        "minimum": 13,
+        "log_bound_previous": 3.1236387554805916,
+        "eight_tests": 10
+      },
+      "whole": {
+        "minimum": 37,
+        "log_bound_previous": 3.013006382389844,
+        "eight_tests": 29
+      }
+    },
+    "L2-7093": {
+      "n": 203,
+      "score": 10.214563601048331,
+      "homes": 111,
+      "interior_options": 568,
+      "all_options": 1328,
+      "spans": {
+        "minimum": 4,
+        "log_bound_previous": 3.835727564194018,
+        "eight_tests": 3
+      },
+      "origins": {
+        "minimum": 3,
+        "log_bound_previous": 4.385343961904116,
+        "eight_tests": 2
+      },
+      "interior": {
+        "minimum": 7,
+        "log_bound_previous": 3.5295057195030637,
+        "eight_tests": 5
+      },
+      "whole": {
+        "minimum": 19,
+        "log_bound_previous": 3.0468778622336785,
+        "eight_tests": 12
+      }
+    },
+    "L2-8093": {
+      "n": 230,
+      "score": 18.875152687117144,
+      "homes": 123,
+      "interior_options": 800,
+      "all_options": 1668,
+      "spans": {
+        "minimum": 8,
+        "log_bound_previous": 3.2155641837169604,
+        "eight_tests": 7
+      },
+      "origins": {
+        "minimum": 6,
+        "log_bound_previous": 3.113245926341939,
+        "eight_tests": 5
+      },
+      "interior": {
+        "minimum": 14,
+        "log_bound_previous": 3.5101752618247,
+        "eight_tests": 11
+      },
+      "whole": {
+        "minimum": 43,
+        "log_bound_previous": 3.050181121563722,
+        "eight_tests": 35
+      }
+    },
+    "L2-9093": {
+      "n": 247,
+      "score": 20.415980520980924,
+      "homes": 134,
+      "interior_options": 808,
+      "all_options": 1748,
+      "spans": {
+        "minimum": 7,
+        "log_bound_previous": 3.7754174542081724,
+        "eight_tests": 6
+      },
+      "origins": {
+        "minimum": 5,
+        "log_bound_previous": 3.6384775584873226,
+        "eight_tests": 4
+      },
+      "interior": {
+        "minimum": 15,
+        "log_bound_previous": 3.1316195342004547,
+        "eight_tests": 11
+      },
+      "whole": {
+        "minimum": 41,
+        "log_bound_previous": 3.121392820916256,
+        "eight_tests": 35
+      }
+    }
+  }
+}

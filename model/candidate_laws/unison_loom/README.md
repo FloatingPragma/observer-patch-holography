@@ -35,6 +35,30 @@ distinguish the loop force. They leave the geometry open.
 · [A gravity comparison](SKY.md#step-6--a-physical-discriminator-for-gravity)
 · [Finite implications in Lean](SkyReadings.lean)
 
+## Does the modular clock fit that expanding world?
+
+**Direct clock matching fails a conditional test.** Suppose
+two events at a moving home are spacelike to one event at
+home 0, and a later comparison with 0 is possible. A de Sitter
+chart limits the elapsed proper time between those events.
+Across four settlements 902 longer hand readings disagree
+with direct matching under the calibrated analyser. The
+key open question is whether missing journal comparisons
+really mean spacelike separation. Direct matching would need
+[at least 249 additional ordered pairs](MOVING_HAND.md#if-the-clock-is-right-how-many-comparisons-must-be-missing)
+across the four histories at the stated confidence level.
+The nine longer readings that need no calculated transport
+are inconclusive.
+
+The [consent test](CONSENT_ORDER.md) checks all 11,326 single
+odd choices. Counting every scheduled relay as a causal path
+allows direct matching in both expanding and flat charts of
+the completed records. Counting labels at which one change
+can alter consent leaves the discrepancy in 809 longer spans.
+
+[Read one example and the bounds](MOVING_HAND.md)
+· [Duration proof](MovingHand.lean) · [Local detector controls](SHUTTER.md)
+
 ## Can a sender identify a reply?
 
 **Yes for a load transfer.** On L2-7093 home 0 recorded a
@@ -294,7 +318,8 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage \
     inside_out modular_clock expansion sky sky_current windows residual echo_budget \
     latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky \
-    load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition visibility
+    load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition visibility \
+    shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order
 do
     python -B -m "$r.$task"
 done
@@ -322,4 +347,5 @@ lake env lean ../model/candidate_laws/unison_loom/ModularClock.lean
 lake env lean ../model/candidate_laws/unison_loom/SkyReadings.lean
 lake env lean ../model/candidate_laws/unison_loom/LateSignal.lean
 lake env lean ../model/candidate_laws/unison_loom/LoadReturns.lean
+lake env lean ../model/candidate_laws/unison_loom/MovingHand.lean
 ~~~
