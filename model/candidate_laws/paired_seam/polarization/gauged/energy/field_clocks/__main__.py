@@ -13,6 +13,7 @@ from ..settling.words import carrier
 from .experiment import survey
 from .law import MATCHED, faces
 from .release import release
+from .signal.experiment import verify
 from .weigh import comparison
 
 
@@ -26,6 +27,8 @@ def challenge(net, repair, verbose):
         row["history"] = history
     if repair.coupling:
         row["two_faces"] = release(net, final, repair)
+        row["signal"] = verify(net, final, repair, verbose=verbose)
+        row["separated"] = verify(net, final, repair, shared=False, verbose=verbose)
         row["weigh"] = comparison(net, final, repair, faces(net)[0], verbose=verbose)
         row["transport"] = report(net, final, repair, field_kernel=MATCHED, verbose=verbose)
     return row

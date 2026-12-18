@@ -19,6 +19,11 @@ mean rate can fail. The detector separates two sources with
 the same initial clock reading. Keeping the separate rates
 predicts the difference.
 
+On [three faces with shared links](signal/README.md) each
+end predicts the first time its detector resolves a pulse
+from the other. The same test with separated loops gives
+no detectable pulse.
+
 ~~~sh
 python -m model.candidate_laws.paired_seam.polarization.gauged.energy.field_clocks
 python -m model.candidate_laws.paired_seam.polarization.gauged.energy.field_clocks --level 1 --records
