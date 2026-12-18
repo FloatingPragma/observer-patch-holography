@@ -1,4 +1,4 @@
-"""Exact counting at receipt of the third write, conditional on calibrated preparation."""
+"""Exact counting through the next receipt, conditional on calibrated preparation."""
 from collections import Counter,defaultdict
 from fractions import Fraction
 import json
@@ -17,13 +17,23 @@ class Region:
         self.info = p.packet(key)[0]
         self.faces = np.array(self.info['faces'])
         self.near = phase_copies.holders(d.mesh)[1]
-        zeros,twos = phase_copies.safe(d.stock[1],phase_copies.overlaps(d.mesh))
-        total = d.stock[1].sum()-d.mesh.n
+        self.overlaps = phase_copies.overlaps(d.mesh)
+        self.words = sphere._codes(self.info).reshape(d.mesh.n,-1,3)
+        self.select(2)
+
+    def select(self, launch):
+        """One-based active label, retaining a following opening for the comparison."""
+        d = self.d
+        if not 2 <= launch < len(d.stock):
+            raise ValueError('need the preparation and the next opening')
+        self.index = t = launch-1
+        zeros,twos = phase_copies.safe(d.stock[t],self.overlaps)
+        total = d.stock[t].sum()-d.mesh.n
         self.need = ([] if total<0 or len(zeros) else [0])+([] if total>0 or len(twos) else [2])
         # Decode each contact directly from its own tuple. Either endpoint
         # suffices. No sign or gain from an unrevealed contact is needed.
         slots,side = endpoints(self.info)
-        raw = sphere._codes(self.info).reshape(d.mesh.n,-1,3)[:,1].astype(int)
+        raw = self.words[:,t].astype(int)
         own,peer = raw//27,raw//9%3
         self.before = np.empty((len(d.C),2),int)
         for s in (1,-1):
@@ -36,10 +46,17 @@ class Region:
                 np.testing.assert_array_equal(self.before[slots[at]],pair)
 
     def admission(self,h):
-        local = self.d.stock[2,self.near[h]]
+        local = self.d.stock[self.index+1,self.near[h]]
         return all(val in local for val in self.need)
 
-    def count(self,h):
+    def count(self,h,*,include_second_shell=False):
+        order_count,order,law = self.possible(h,include_second_shell=include_second_shell)
+        actual = tuple(self.d.gains[self.index,order].astype(int))
+        if not law[actual]:
+            raise ValueError('missing actual gains')
+        return order_count,order,law
+
+    def possible(self,h,*,include_second_shell=False):
         """Only signs on the backward cone affect the query or its evidence."""
         if not self.admission(h):
             raise ValueError('cannot discard global flag')
@@ -47,6 +64,11 @@ class Region:
         exposed = self.near[h,m.pair].any(1)
         C = d.C[:,self.faces[h]].astype(int)
         on = C.any(1)
+        if include_second_shell:
+            # Keep all three slots of every origin delivered at distance two.
+            # Selection depends on the receiver graph alone.
+            two = self.near[h]@self.near
+            on |= two[m.pair].any(1)
         selected = exposed|on
         touched = np.zeros(m.n,bool)
         for ids in m.visits[::-1]:
@@ -54,7 +76,7 @@ class Region:
             selected[ids] |= touched[i]|touched[j]
             touched[i] = touched[j] = selected[ids]
         remaining = np.bincount(m.pair[selected].ravel(),minlength=m.n)
-        states = {(d.stock[1].astype(np.uint8).tobytes(),()):1}
+        states = {(d.stock[self.index].astype(np.uint8).tobytes(),()):1}
         order = []
         for ids in m.visits:
             for e in ids[selected[ids]]:
@@ -65,7 +87,7 @@ class Region:
                     order.append(int(e))
                 if exposed[e]:
                     expected = tuple(self.before[e])
-                    coin = int(d.offers[1,e])
+                    coin = int(d.offers[self.index,e])
                 new = defaultdict(int)
                 for (buf,v),count in states.items():
                     a,b = buf[i],buf[j]
@@ -84,9 +106,6 @@ class Region:
         law = Counter()
         for (_,v),cnt in states.items():
             law[v] += cnt
-        actual = tuple(d.gains[1,order].astype(int))
-        if not law[actual]:
-            raise ValueError('missing actual gains')
         two = self.near[h]@self.near
         if not two[m.pair[order]].any(1).all():
             raise ValueError('second delivery incomplete')
@@ -104,7 +123,7 @@ class Region:
         sums = [sum(w*int(x) for w,x in zip(law.values(),col,strict=True)) for col in points.T]
         norm = sum(w*sum(int(v)**2 for v in x) for w,x in zip(law.values(),points,strict=True))
         energy = Fraction(norm*N-sum(x*x for x in sums),12*N*N)
-        actual = tuple(map(int,self.d.gains[1,order]@C))
+        actual = tuple(map(int,self.d.gains[self.index,order]@C))
         report = dict(home=h,words=K,count=N,states=len(dist),energy=str(energy),
                       sign=signs(dist),mass=dist[actual]/N)
         if detail:

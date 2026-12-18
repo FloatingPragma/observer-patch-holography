@@ -7,16 +7,16 @@ from .law import HERE,BOOKINGS
 from .latency import packet
 
 
-def contrast(R,h,y):
+def contrast(R,h,y,*,same_loops=True):
     _,e,law = R.count(h)
     C = R.d.C[e][:,R.faces[h]].astype(int)
-    j = R.d.gains[1,e]
+    j = R.d.gains[R.index,e]
     v = np.array(list(law))
-    take = (v@C==j@C).all(1)
+    take = (v@C==j@C).all(1) if same_loops else np.ones(len(v),bool)
     v = v[take]
     w = np.array(list(law.values()),float)[take]
     w /= w.sum()
-    # Difference from the mean kinetic term at this same circulation.
+    # By default compare only with the same circulation.
     weights = np.zeros(len(y))
     weights[e] = (j-w@v)/6
     pure = (j@j-w@np.sum(v*v,axis=1))/12

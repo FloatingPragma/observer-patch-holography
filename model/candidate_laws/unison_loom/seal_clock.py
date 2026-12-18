@@ -79,11 +79,15 @@ def logp(rows, theta, beta):
 
 def box_score(rows, x, y, w, h):
     """Upper bound log likelihood throughout each closed rectangle."""
-    a, d = rows['tail'], rows['delivery']
+    return phase_bound(rows, rows['tail'], rows['delivery'], x, y, w, h)
+
+
+def phase_bound(rows, a, d, x, y, w, h):
+    """Bound a common linear phase with either sign of each coefficient."""
     z = np.where(rows['plus'], rows['cross'], -rows['cross'])
     base = np.where(rows['plus'], rows['offset'], 1-rows['offset'])+1.e-9
     amp = abs(z)
-    bend = .5*amp*(a*w+d*h)**2
+    bend = .5*amp*(abs(a)*w+abs(d)*h)**2
     ceiling = base+amp
     out = []
     for k in range(0, len(x), 64):

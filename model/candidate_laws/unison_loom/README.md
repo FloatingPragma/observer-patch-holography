@@ -22,12 +22,19 @@ and different electric readings. At five listeners
 The statistical curvature can have either sign at positive
 uncertainty in the electric kick. Their proposed common
 positive conversion fails. [Replay the five listeners](POLARITY.md#replay-five-listeners).
+One write later [two hand triggers](POLARITY_HANDS.md) distinguish
+the histories at home 4. Across level 2, the trigger flags reduce
+the 136 ambiguities at fixed circulations to 14.
 
 **Would that difference change a clock?** The [electric and hand comparison](POLARITY_CLOCK.md)
 follows 132 travelling hands. Their records distinguish a
 missed increment. They give at most 54.60% success at equal
 odds for detecting the tested energy-dependent delay under
 the calibrated sign model.
+The [repeated comparison](REPEATED_SOURCE.md) keeps the
+circulations fixed in one test and allows all local transfer
+alternatives in another. Only the latter challenges a unit delay.
+Both allow zero.
 
 **What will appear in the next record?** On the four
 320-home histories, observer 0 uses its own three contacts
@@ -74,6 +81,11 @@ appointments fails. A [second placement](TRAVEL_CLOCK.md)
 fits all three geometries if a turn can change between
 visits. Holding the route fixed makes growth testable.
 [Replay the measurements](TRAVEL.md#replay-the-readings).
+
+**Whose wait matters at arrival?** Among 2,698
+[arrivals retaining charge](ARRIVAL_PHASE.md), the receiving
+home's wait alone misses a difference even with the link
+rotations and crossing count supplied.
 
 **What if the hand can wait or turn anywhere?** On both
 [appointment routes](ROUTE_CLOCK.md) the signs challenge the same
@@ -419,7 +431,7 @@ Wilson example, the five-level representation, a central charge per
 load, and a detector. Other actions remain possible. Loom replaces
 Arc's scalar detector. No earlier continuum fit or de Sitter reading
 can be carried over. [Arc](../unison/round_screen/README.md) remains
-the reference law.
+the reference law. The final law has not been found.
 
 ## One active write
 
