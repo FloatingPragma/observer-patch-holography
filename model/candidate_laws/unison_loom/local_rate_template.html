@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom · The next arrival</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:1000px;margin:auto;background:#f6f5ef;padding:36px 4vw;color:#122f3c;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+h1,h2,p{margin:0 0 10px}h1{letter-spacing:-.03em;font:normal clamp(34px,5vw,56px)/1.18 Georgia}h2{font-size:19px}
+header{border-top:3px solid #16594f;padding-top:16px}p{max-width:76ch}
+small{color:#146055;text-transform:uppercase;font-weight:700;letter-spacing:.1em}
+nav,.line,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav{margin:16px 0 20px}label{font-size:14px}
+button,select,input{font:inherit;padding:8px 10px;color:#123240;border:1px solid #94acae;border-radius:6px;background:#fff;max-width:100%}
+button{cursor:pointer;padding:9px 14px}button:disabled{opacity:.45}
+#reveal{background:#155f55;color:white;border-color:#155f55;margin-left:auto}
+#seek{flex:1;accent-color:#155f55;padding:0;min-width:110px}
+#home{max-width:88px}label>select,label>input{display:block;margin-top:3px}
+article{background:white;padding:20px 24px;margin-bottom:16px;border:1px solid #d7ddd9;border-radius:10px}
+.line{justify-content:space-between}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.grid div{padding:10px 14px;background:#f0f5f4;border-radius:6px}
+strong{display:block;font-size:28px;font-weight:550;line-height:1.25;letter-spacing:-.02em}
+#heard{color:#aa4114}.legend{font-size:13px;justify-content:center}
+.legend span:before{content:' ';display:inline-block;margin-right:6px;width:16px;border-top:3px solid;vertical-align:middle}
+.legend span:first-child{color:#026356}.legend span:nth-child(2){color:#6b5798}.legend span:last-child{color:#a84118}
+svg{width:100%;display:block;margin:8px 0}#clock{color:#40606c;font-size:14px}
+footer{font-size:14px;padding:0 4px}#stats{margin:14px 0 0;font-size:14px}#stage{margin:0}#route{font-size:15px}
+@media(max-width:580px){body{padding:20px 14px}article{padding:14px}nav{gap:9px}.grid{gap:6px}.grid div{padding:7px;font-size:12px}strong{font-size:19px}
+button{font-size:14px;padding:9px}#reveal{width:100%}#seek{width:100%}#clock{font-size:13px}}
+</style>
+<header><small>Unison Loom &nbsp; / &nbsp; Receiver journal</small>
+<h1>The next arrival</h1>
+<p>Can a receiver predict an electric reading before the first copy reaches home? Replay one of four settled spheres. Each forecast uses only comparisons available by the chosen version.</p></header>
+<nav>
+<label>Sphere<select id="key"></select></label>
+<label>Home, 0–319<input type="number" id="home" min="0" max="319" step="1" value="0"></label>
+<label>Seam<select id="edge"></select></label>
+<label>Alternative<select id="compare">
+<option value="4">Copy closing</option><option value="3">Remove transfer</option>
+<option value="1">Delay with source</option><option value="2">Advance with source</option>
+</select></label>
+</nav>
+<article>
+<div class="line"><h2 id="stage"></h2><span id="clock"></span></div>
+<p id="route"></p>
+<div class="grid" aria-live="polite">
+<div>Forecast<strong id="mean"></strong></div><div>Alternative<strong id="other"></strong></div>
+<div>Received<strong id="heard"></strong></div></div>
+<svg id="plot" role="img" aria-label="Predictions and reported opening averages through the chosen version"></svg>
+<div class="legend"><span>Forecast ± 1 SD</span><span>Alternative</span><span>Recorded</span></div>
+<p id="stats"></p>
+</article>
+<div class="line"><button id="back">Earlier</button>
+<input type="range" id="seek" min="0" value="14" aria-label="Forecast version">
+<button id="next">Later</button><button id="reveal">Reveal next receipt</button></div>
+<article style="margin-top:20px"><h2>What the receiver knows</h2>
+<p id="explain"></p>
+<p id="rival"></p>
+<p>The shaded band gives one detector standard deviation, √3. A version counts a local commitment. The delay until a copy arrives measures access to information. It does not establish a light travel time or a gravitational redshift.</p></article>
+<footer><p>All readings are archived. This offline file contains the outcomes for replay. The Python calculation checks the history available at issue and recomputes a forecast with unseen records erased. The curves use rounded display values.</p></footer>
+<script>
+const book=PAYLOAD;
+const $=id=>document.getElementById(id), put=(id,t)=>$(id).textContent=t;
+const current=()=>book[$('key').value], home=()=>Math.min(319,Math.max(0,Math.round(+$('home').value)));
+for(const k in book)$('key').add(new Option(k,k));
+let shown=false;
+const fmt=x=>(Math.abs(x)<.0005?0:x).toFixed(3);
+function reset(){
+ const d=current(),h=home();$('home').value=h;
+ $('edge').replaceChildren();
+ d.seams[h].forEach(n=>$('edge').add(new Option(n,n)));
+ $('seek').max=Math.min(d.rows.length-1,d.n-d.delay[h]-5);
+ shown=false;paint();
+}
+function paint(){
+ const d=current(),h=home(),s=+$('edge').value,j=+$('compare').value;
+ const lag=d.delay[h],a=+$('seek').value,t=5+a,v=t+lag-1,stop=a+(shown?1:0);
+ const r=d.rows.slice(0,a+1).map(b=>b[s]),q=r[a];
+ put('stage','Home '+h+' · Version '+v);
+ put('clock','First copy at version '+(v+1));
+ put('route','Seam '+s+' joins homes '+d.ends[s].join(' and ')+'. They record the average of two opening readings at their write '+t+'.');
+ put('mean',fmt(q[0]));put('other',fmt(q[j]));put('heard',shown?fmt(q[5]):'Hidden');
+ put('reveal',shown?'Hide next receipt':'Reveal next receipt');
+ $('next').disabled=a===+$('seek').max;$('back').disabled=!a;
+ put('explain','Home '+h+' has a copy of each of the 480 transfers through write '+(t-1)+'. No opening at write '+t+' on this seam has reached the receiver. The shorter of the two paths takes '+lag+' imports.');
+ put('rival',({4:'Use the preceding noisy closing on the same seam. Loom predicts the mean of both readings from the first contrasts and the earlier gains.',
+ 3:'Remove the electrical effect of every load transfer, preserving the measured preparations.',
+ 1:'Shorten the third gauge period for positive kinetic contrast, using unit coefficient. The contrast is computed from the earlier reports after delivery.',
+ 2:'Reverse the sign of the proposed shift in the third gauge period, using the same signed source.'})[j]);
+ const rms=k=>fmt(Math.sqrt(r.slice(0,stop).reduce((u,b)=>u+(b[k]-b[5])**2,0)/stop));
+ put('stats',stop?stop+' revealed · Root mean square error '+rms(0)+' for Loom and '+rms(j)+' for the alternative.':'Reveal the first receipt to compare errors.');
+ const svg=$('plot'),W=Math.max(250,svg.clientWidth),H=W<480?207:243;
+ svg.setAttribute('viewBox','0 0 '+W+' '+H);
+ const mx=Math.ceil(Math.max(3,...r.flatMap((b,i)=>[Math.abs(b[0])+1.733,Math.abs(b[j]),i<stop?Math.abs(b[5]):0])));
+ const X=i=>33+(W-52)*(i+(a?0:.5))/Math.max(a,1),Y=y=>9+(H-38)*(1-y/mx)/2;
+ let s1='';
+ for(let z of [-mx,0,mx])s1+='<path stroke="#d5dfdc" d="M30 '+Y(z)+'H'+(W-8)+'"/><text font-size="11" x="0" y="'+(Y(z)+4)+'">'+z+'</text>';
+ for(let i of (a?[0,a]:[0]))s1+='<text font-size="11" text-anchor="middle" x="'+X(i)+'" y="'+(H-7)+'">'+(i+5)+'</text>';
+ s1+='<text x="'+(W/2)+'" y="'+(H-7)+'" font-size="11" text-anchor="middle">Origin write</text>';
+ const points=(k,v=0)=>r.map((b,i)=>X(i)+','+Y(b[k]+v));
+ s1+='<polygon fill="#e0f1ed" points="'+points(0,Math.sqrt(3)).concat(points(0,-Math.sqrt(3)).reverse()).join(' ')+'"/>';
+ for(const [k,c] of [[j,'#795d99'],[0,'#026356']])s1+='<polyline fill="none" stroke="'+c+'" stroke-width="2" points="'+points(k).join(' ')+'"/><circle fill="'+c+'" cx="'+X(a)+'" cy="'+Y(q[k])+'" r="3.5"/>';
+ for(let i=0;i<stop;i++)s1+='<circle cx="'+X(i)+'" cy="'+Y(r[i][5])+'" r="3.2" fill="#b34b1e" stroke="white"/>';
+ svg.innerHTML=s1;
+}
+$('home').onchange=reset;$('key').onchange=reset;
+$('edge').onchange=$('seek').oninput=()=>{shown=false;paint()};
+$('compare').onchange=paint;$('reveal').onclick=()=>{shown=!shown;paint()};
+for(let [id,z] of [['next',1],['back',-1]])$(id).onclick=()=>{$('seek').value=+$('seek').value+z;shown=false;paint()};
+window.onresize=paint;reset();
+</script></html>

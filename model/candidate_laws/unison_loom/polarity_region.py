@@ -13,8 +13,19 @@ from .balance import endpoints
 
 class Region:
     def __init__(self,key):
-        self.d = d = read(key)
-        self.info = p.packet(key)[0]
+        d = read(key)
+        info = p.packet(key)[0]
+        raw = sphere._codes(info).reshape(d.mesh.n,-1,3)[:,1].astype(int)
+        self.configure(d,info,raw)
+
+    @classmethod
+    def from_tuples(cls,d,info,raw):
+        obj = cls.__new__(cls)
+        obj.configure(d,info,raw)
+        return obj
+
+    def configure(self,d,info,raw):
+        self.d,self.info = d,info
         self.faces = np.array(self.info['faces'])
         self.near = phase_copies.holders(d.mesh)[1]
         zeros,twos = phase_copies.safe(d.stock[1],phase_copies.overlaps(d.mesh))
@@ -23,7 +34,6 @@ class Region:
         # Decode each contact directly from its own tuple. Either endpoint
         # suffices. No sign or gain from an unrevealed contact is needed.
         slots,side = endpoints(self.info)
-        raw = sphere._codes(self.info).reshape(d.mesh.n,-1,3)[:,1].astype(int)
         own,peer = raw//27,raw//9%3
         self.before = np.empty((len(d.C),2),int)
         for s in (1,-1):

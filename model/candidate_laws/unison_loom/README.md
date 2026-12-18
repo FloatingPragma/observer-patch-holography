@@ -14,6 +14,21 @@ field evolution.
 
 ## What can each observer see?
 
+**What arrives next?** On each of four 320-home spheres,
+every home can forecast some electric openings one local
+version before their first copies arrive. On [83,520 distinct
+readings](LOCAL_RATE.md), the error is 1.732 against 2.447
+for copying the last closing. [Replay the comparison](LOCAL_RATE.md#replay-the-next-receipt).
+
+**Can a change of strength hide a change in timing?**
+On the first three increments of all eight settlements the
+[loop probabilities distinguish both](LOCAL_RATE_INVERSE.md)
+locally under a common gauge normalization at each corner.
+One noisy sample leaves large uncertainties. A [proposed
+delay from the same kinetic difference](LOCAL_RATE_SOURCE.md)
+fails to predict the other settlements consistently. The
+physical clock and distance calibration remains open.
+
 **Can three loop readings weigh the source?** At home 4
 on a 320-home sphere, [two legal passes](POLARITY.md)
 give identical probabilities for all three loop reports
@@ -494,7 +509,7 @@ on these events supplies no proper volume or metric.
 
 ## Reproduce
 
-Run in the theory repository with NumPy, SciPy, pytest and the project's
+Run in the theory repository with NumPy, SciPy, python-flint, pytest and the project's
 Lean toolchain. The [generator](law.py) stores no private link or hand
 arrays in the delivered measurements. Seeds are archive metadata for
 regeneration. Exact archive hashes can depend on the numerical stack.
@@ -522,7 +537,8 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     diamonds diamond_geometry diamond_clock dimension diamond_sky diamond_pairs diamond_lags diamond_launch diamond_repeat \
     phase_choice phase_copies phase_step phase_optical phase_radius phase_brightness \
     impulse_home impulse_inbox impulse_order impulse_phase impulse_replay impulse_events impulse_radar \
-    polarity_scores polarity_hidden polarity_region polarity_forecast polarity_support polarity_resolution polarity_null polarity_clock
+    polarity_scores polarity_hidden polarity_region polarity_forecast polarity_support polarity_resolution polarity_null polarity_clock \
+    local_rate_rank local_rate_trace local_rate_checks local_rate_trial local_rate_fit local_rate_hold local_rate_twin local_rate_inbox
 do
     python -B -m "$r.$task"
 done
@@ -535,6 +551,7 @@ python -B -m "$r.dimension_view" loom-dimension.html
 python -B -m "$r.phase_view" loom-detectors.html
 python -B -m "$r.impulse_view" loom-impulse.html
 python -B -m "$r.polarity_view" loom-polarity.html
+python -B -m "$r.local_rate_view" loom-local-rate.html
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
@@ -562,4 +579,5 @@ lake env lean ../model/candidate_laws/unison_loom/PhaseCopies.lean
 lake env lean ../model/candidate_laws/unison_loom/Impulse.lean
 lake env lean ../model/candidate_laws/unison_loom/Polarity.lean
 lake env lean ../model/candidate_laws/unison_loom/PolarityClock.lean
+lake env lean ../model/candidate_laws/unison_loom/LocalRate.lean
 ~~~
