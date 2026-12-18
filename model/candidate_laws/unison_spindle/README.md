@@ -14,6 +14,13 @@ The clock resolves a specific ambiguity in [timing a flight](RADAR.md).
 It leaves a choice of elapsed times and geometries. The final
 law has not been found.
 
+**Can observers time a moving charge?** The
+[1,473 charged exchanges](CHARGED_FLIGHT.md) challenge a
+specific loss of clock turns. On a vacancy return to 271,
+two faster clocks give nearly identical sign probabilities
+with different proper durations. A proposed comparison of
+arrival order there would distinguish the two flight rules.
+
 [Eight settled spheres](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
 · [Clock evidence](CLOCK.md) · [Three-dimensional charts and radar](RADAR.md)
 · [Two returns and the observer replay](ECHO.md) · [The Lean implications](Fringes.lean)

@@ -86,10 +86,10 @@ def support(z, u, v, lo, hi):
     return np.sqrt(np.maximum(0., a*a+b*b+2*a*b*c))+1.e-7
 
 
-def instrument(d, lo, hi, directions=32):
+def instrument(d, lo, hi, directions=32, *, rate=RATE):
     """Choose one supporting line and a nonnegative stake without using signs."""
     a, z = d["offset"], d["cross"]
-    q = a+(z*np.exp(-1j*RATE*d["age"])).real
+    q = a+(z*np.exp(-1j*rate*d["age"])).real
     theta = np.arange(directions)*2*np.pi/directions
     u, v = np.cos(theta)[None, :], np.sin(theta)[None, :]
     cap = u*a[:, 0:1]+v*a[:, 1:2]+support(z, u, v, lo, hi)
@@ -110,8 +110,8 @@ def instrument(d, lo, hi, directions=32):
     return w, cut, left
 
 
-def score(d, lo, hi, directions=32):
-    w, cut, stake = instrument(d, lo, hi, directions)
+def score(d, lo, hi, directions=32, *, rate=RATE):
+    w, cut, stake = instrument(d, lo, hi, directions, rate=rate)
     observed = np.log1p(stake*((d["plus"]*w).sum(axis=1)-cut))
     broad = (d["offset"]*w+abs(d["cross"]*w)).sum(axis=1)+1.e-7
     tax = np.log1p(stake*np.maximum(0., broad-cut))

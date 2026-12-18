@@ -15,6 +15,10 @@ readout are new apparatus. The calculation predicts a test
 of two proposed clocks on the same recorded transfers.
 It supplies no measurement of proper time or mass.
 
+[Spindle](../unison_spindle/CHARGED_FLIGHT.md) puts both
+frequencies into the ordinary hand and records fresh signs.
+The comparison here keeps Loom and adds a separate monitor.
+
 [Reader](return_fringe.py) · [Register calculation](return_five.py)
 · [Checks](test_return_fringe.py) · [Algebra](ExchangeSum.lean)
 · [Ordinary hand comparison](EXCHANGE_SUM.md) · [Quiet seal proposal](APPOINTMENT_PROPOSAL.md)
