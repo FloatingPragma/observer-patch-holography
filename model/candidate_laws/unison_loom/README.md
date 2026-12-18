@@ -197,6 +197,7 @@ by write eight.
 | [Next angular pattern](RELATIVITY.md#what-changes-on-the-oph-icosahedron) | On 320 homes the round wave misses the third band. Using the intrinsic icosahedron resolves the main discrepancy at this precision. Both forecasts miss the fourth. The third also fails on 80 homes. |
 | [Hidden opening information](FIELD_TAG.md) and [signal timing](CONE.md) | Distant loop readings identify a local tag. With point detectors they exclude half the proposed speed. The records leave faster cones possible. |
 | [Independent field and phase instruments](STEP.md), [drift](DRIFT_TEST.md) and [hand calibration](CLOCK_FIT.md) | A common step is compatible with the large-sphere raw readings. Low modes alone give little precision. A step in field units still needs a physical clock comparison. |
+| [Successive loop readings and three-home timing](DRIFT_CLOCK.md) | The electric meters limit the fraction of delayed drift to 0.422 on the larger spheres. The proposed field speed falls short for two local transfers and one shared appointment. Extending the receiving regions removes this distance bound. |
 | [Relativistic clock checks](RELATIVISTIC_CLOCK.md) | Paired contacts predict all later counts on each pair. Offsets fail around 619 of 816 loops. Moving clocks, contraction and a common limiting speed remain open. |
 | [Single crossings](CARRIAGE.md) | The calibrated sign test bounds a common phase reduction at 16.1%. On each larger sphere the proposed field cone is too slow for every single crossing to be a physical trip between fixed points in the home triangles. |
 | [Journal returns](JOURNAL_RANGE.md) and [four-station test](RANGE_GEOMETRY.md) | The authenticated delivery lags cannot be used directly as static light ranges. A physical redshift comparison requires independently calibrated clocks. |
@@ -378,7 +379,7 @@ python -B -m "$r.row"
 python -B -m "$r.comparison"
 python -B -m "$r.radial"
 for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels slow_band carrier plane gravity_direct gravity_depth gravity_entropy \
-    clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage \
+    clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test drift_clock field_tag cone carriage \
     inside_out modular_clock expansion sky sky_current windows residual echo_budget \
     latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky \
     load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition visibility \
@@ -418,4 +419,5 @@ lake env lean ../model/candidate_laws/unison_loom/MovingHand.lean
 lake env lean ../model/candidate_laws/unison_loom/JointConsent.lean
 lake env lean ../model/candidate_laws/unison_loom/RimRange.lean
 lake env lean ../model/candidate_laws/unison_loom/Diamond.lean
+lake env lean ../model/candidate_laws/unison_loom/ClockRoutes.lean
 ~~~

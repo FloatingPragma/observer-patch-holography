@@ -14,6 +14,10 @@ at the origin. A parameter in a link rotation has no proper-time
 units from this test. The histories were previously examined, so
 these are retrospective controls.
 
+The [successive trace test](DRIFT_CLOCK.md) uses every pair of
+consecutive reports. It can resolve the drift from the two
+electric meters even with arbitrary signed trace heights.
+
 [Calculation](drift_test.py) · [Receipts and results](drift_test.json)
 · [Checks](test_drift.py) · [Impulse comparison](step.py)
 · [Determinant phase](LAPSE.md) · [Calibration](ACTION.md)
