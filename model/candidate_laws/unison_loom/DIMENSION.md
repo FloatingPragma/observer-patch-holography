@@ -10,8 +10,9 @@ neither a surface field nor an assignment of volume to records.
 The word **exact** matters. Every dependency must be causal and
 every incomparable pair must be spacelike in one conformal
 Minkowski chart. The records establish the dependency order.
-They leave open whether additional physical communication is
-possible. The minimum dimension concerns this representation
+The [detector comparison](PHASE_COPIES.md) finds effects
+on shared loop readings that the parent paths alone
+cannot explain. The minimum dimension concerns this representation
 of the selected order. No claim about the dimension of every
 possible geometry follows.
 

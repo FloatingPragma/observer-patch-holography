@@ -35,6 +35,31 @@ distinguish the loop force. They leave the geometry open.
 · [A gravity comparison](SKY.md#step-6--a-physical-discriminator-for-gravity)
 · [Finite implications in Lean](SkyReadings.lean)
 
+## Can the journal paths time a detector signal?
+
+**The paths omit effects on actual measurements.** The
+next shared loop readings carry information about fresh
+repair choices. The preceding readings give no such
+evidence. Every loop has a holder beyond one hop from
+both homes making a choice. A model in which only the
+journal parents can carry those effects fails this test.
+
+On four fully settled 320-home spheres, 57,996 consecutive
+pairs of readings constrain the turn of a loop even with
+its two trace heights unknown. A separate electric comparison
+allows steady scale and slow growth. It rejects the trial
+growth of 11/9 over 13 periods under a fixed comoving
+gauge calibration. If each copy is local within two common
+proper periods and the proposed angular map holds, many
+homes must lie within 1.86% of the horizon radius about
+home 0 in a de Sitter reading. A distributed measurement
+can escape that inference. Expansion remains open.
+
+[Inspect two visits to the same detector](PHASE_COPIES.md)
+· [Which clocks fit](PHASE_STEP.md)
+· [Conditional radius and measured lower counts](PHASE_RADIUS.md)
+· [Proof](PhaseCopies.lean) · [Plan](PHASE_STEP_PLAN.md)
+
 ## How many spatial directions does the order require?
 
 **Exactly three for a finite comparison in one chart of direct
@@ -44,8 +69,9 @@ even with freely chosen times. Receivers 0 and 319 can verify
 which later commitments depend on each sign. A replay changes
 the reference to an earlier sign while the later detector value
 stays fixed. The proof requires each missing dependency in
-this order to mean spacelike separation. Other communication
-paths remain possible.
+this order to mean spacelike separation. The detector test
+above rules out that interpretation for the complete set
+of measurements under the stated assumptions.
 
 A larger selection of 644 commitments fits expanding, steady
 and contracting charts. The same positions fail between those
@@ -370,7 +396,8 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition visibility \
     shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order \
     rim_range rim_pairs rim_chain rim_static rim_growth \
-    diamonds diamond_geometry diamond_clock dimension diamond_sky diamond_pairs diamond_lags diamond_launch diamond_repeat
+    diamonds diamond_geometry diamond_clock dimension diamond_sky diamond_pairs diamond_lags diamond_launch diamond_repeat \
+    phase_choice phase_copies phase_step phase_optical phase_radius phase_brightness
 do
     python -B -m "$r.$task"
 done
@@ -380,6 +407,7 @@ python -B -m "$r.return_view" loom-returns.html
 python -B -m "$r.listener_view" loom-listener.html
 python -B -m "$r.crossing_view" loom-crossings.html
 python -B -m "$r.dimension_view" loom-dimension.html
+python -B -m "$r.phase_view" loom-detectors.html
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
@@ -403,4 +431,5 @@ lake env lean ../model/candidate_laws/unison_loom/LoadReturns.lean
 lake env lean ../model/candidate_laws/unison_loom/MovingHand.lean
 lake env lean ../model/candidate_laws/unison_loom/RimRange.lean
 lake env lean ../model/candidate_laws/unison_loom/Diamond.lean
+lake env lean ../model/candidate_laws/unison_loom/PhaseCopies.lean
 ~~~
