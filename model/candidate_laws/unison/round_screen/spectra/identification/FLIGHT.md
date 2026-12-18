@@ -115,6 +115,66 @@ station changes what this comparison predicts. The pulse and
 replication of the signs. This result gives neither proper time nor
 a particle mass.
 
+## Could unequal optical steps rescue the common hand?
+
+**2b · A bound without a uniform optical step.** For the four level 4
+histories let every write advance the optical coordinate by its own
+positive amount. Keep the common interval rule, constant hand gain,
+sign branches and half-turn marker hypothesis. On every tested
+axis the longest step must exceed the shortest by at least 18.4%
+for the rate crest and 15.2% for the pin crest. This uses the same
+bin limits and their simultaneous coverage. It makes no new sign
+selection.
+
+Write $n=2^L$. Let $s$ be the shortest optical step among the first
+$10n+1$ writes and $D$ the ratio of longest to shortest. The first
+$J$ steps cover at least $\pi$, so $s\ge\pi/(JD)$. Place an origin
+at the boundary halfway by **count** through the $10n$ hand gaps
+after write one. Every point in the middle bin is within $nDs/2$
+of the origin. Every point of the far wing is at least $4.5ns$
+away on the opposite side from the interval centre.
+
+For $1\le D<9$ the latter distance exceeds the former. By the
+[log convexity argument](INTERVAL.md#the-necessary-change-of-rate)
+the least possible ratio of the two phase densities occurs in the
+bound with centred interval and limiting full width. The ratio
+increases with $s$ at fixed $D$. Integrating over steps costs at
+most another factor $D$ because each wing step has length at least
+$s$ and each middle step at most $Ds$. A necessary condition is
+
+$$
+ D U\,[1+\cos(4.5n\pi/(JD))]
+ \ \ge\ L_m [1+\cos(n\pi/(2J))].
+$$
+
+Here $U$ is the larger wing upper limit and $L_m$ is the middle
+lower limit. On the level 3 and 4 records $J>5n$, so the left side
+increases with $D$. The [reader](variation.py) inverts the inequality
+and caps the lower bound at 9. Ratios above that cap already exceed
+the reported limits. The [checks](test_variation.py) integrate
+unequal gaps directly on either side of the centre.
+
+**2a · Measure the drift on those same writes.** Use the [paired
+launch](IMPULSE.md) on each level 3 and 4 history. Write $Y_t$ for
+the difference of the two measured rate vectors, $Z_t$ for the
+difference of their closing minus opening pin vectors. Common
+disturbances cancel. A fixed pin and a separate drift step $h_t$
+on each write predict $Z_t=m h_t Y_t$. Estimate each product by
+$Y_t^T Z_t/\|Y_t\|^2$. No common slope enters the fit. On all eight
+[records](variation.json) the smallest rate norm exceeds 100,000
+and the largest residual norm divided by rate norm is below
+$3\times10^{-17}$. On each record the largest fitted product divided
+by the smallest differs from one by less than $10^{-12}$.
+
+Thus even a separate unknown proportionality between optical step
+and measured pin drift on each history cannot supply the required
+within-history variation on level 4. The small residuals describe
+numerical cancellation under the paired preparation. They imply no
+such precision for independent draws. A variable relation between
+optical advance and drift, a different gain on the hand or a different
+light marker still needs a physical test. Level 3 retains the ties
+of the individual comparisons.
+
 ## Replay
 
 Under the [same root](README.md#replay) use each pulse run manifest
@@ -127,4 +187,5 @@ unused.
 
 ~~~sh
 python -B -m model.candidate_laws.unison.round_screen.spectra.identification.flight ROOT flight.json
+python -B -m model.candidate_laws.unison.round_screen.spectra.identification.variation ROOT variation.json
 ~~~
