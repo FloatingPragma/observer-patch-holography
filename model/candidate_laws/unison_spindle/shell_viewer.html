@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One split, two reports · Unison Spindle</title>
+<meta name="description" content="Can one localized choice reach all the homes that recorded its effects? Compare real Spindle journals with a proposed de Sitter shell.">
+<link rel="stylesheet" href="atlas-theme.css"><link rel="stylesheet" href="tabs.css">
+<style>
+body{margin:0;background:black;color:#d5fafa;font:16px/1.5 system-ui,sans-serif}
+main{width:min(74rem,94%);margin:auto;padding-bottom:4em}
+a{color:#4af1f2}header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+svg{width:22px;vertical-align:middle;margin-right:8px}nav{display:flex;gap:14px;flex-wrap:wrap}
+.kicker,small,label{font:600 .86rem/1.5 var(--mono,monospace);color:#9bbfc1}
+.kicker{letter-spacing:.06em;margin:2rem 0 .6rem;color:#57ddd7}
+p{max-width:80ch}h2{font-size:1.2rem;margin:1.4rem 0 .55rem}
+.grid{display:grid;grid-template-columns:1.18fr 1fr;gap:24px}
+figure,aside{min-width:0;margin:0;background:#071115;border:1px solid #27434a;padding:20px;border-radius:7px}
+canvas{width:100%;height:auto;display:block;max-width:475px;margin:auto}
+figcaption,.note{color:#b0cacc;font-size:.92rem}
+.key{display:flex;justify-content:center;gap:8px 15px;flex-wrap:wrap;font:600 .85rem/1.5 system-ui;margin:.5rem 0}
+.controls,.readout{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 20px;margin:18px 0}
+button,select{max-width:100%;font:500 1rem system-ui;color:#cff;background:#0d2026;border:1px solid #386367;border-radius:5px;padding:.52rem .64rem;cursor:pointer}
+select{display:block;margin-top:5px}button:hover,button[aria-pressed=true]{color:#062427;background:#4af1f2}
+.readout{justify-content:space-between}.readout span{font:600 1.75rem/1.2 var(--mono,monospace)}
+.readout small{display:block;margin-bottom:.4rem}details{padding:.8rem 0;border-top:1px solid #27434a}
+summary{cursor:pointer;color:#6ff}table{width:100%;border-collapse:collapse;text-align:left}
+th,td{padding:5px 9px;border-bottom:1px solid #27434a}td{font:1rem/1.5 monospace}td:nth-child(3){color:#ffcf8a}
+.scroll{max-height:255px;overflow:auto}tr.selected{background:#123039}td button{padding:.15rem .5rem}
+#read{margin-top:.2rem}#outcome{padding-left:12px;border-left:3px solid currentColor}
+@media(max-width:840px){.grid{grid-template-columns:1fr;gap:12px}figure,aside{padding:12px}.controls{gap:10px}td,th{font-size:.86rem;padding:.3rem}label{max-width:100%}}
+</style></head>
+<body class="atlas-page"><main>
+<header class="atlas-masthead"><div class="atlas-brand"><a href="index.html"><svg aria-hidden="true" class="atlas-mark" fill="currentColor" shape-rendering="crispEdges" viewBox="0 0 15 14"><path d="M6 0h3v2H6z M5 2h5v2H5z M4 4h3v2H4z M8 4h3v2H8z M3 6h3v2H3z M9 6h3v2H9z M2 8h3v2H2z M10 8h3v2h-3z M1 10h3v2H1z M11 10h3v2h-3z M0 12h3v2H0z M12 12h3v2h-3z"></path></svg>Observer Patch Holography experiments</a></div><nav class="atlas-utilities" aria-label="Related sites"><a href="https://floatingpragma.ai/oph/">About OPH</a><a href="https://ldc.floatingpragma.ai/" class="external-link" target="_blank" rel="noopener" title="External site, opens in a new tab">Large Defect Collider</a></nav></header>
+<nav class="rs3-tabs" aria-label="Sections"><a href="index.html">Overview</a><a href="lss202-data.html" aria-current="location">Simulation data</a></nav>
+<div class="kicker">UNISON SPINDLE / SETTLED SPHERES</div>
+<h1>How far did one choice reach?</h1>
+<p>Observers 0 and 319 compare the records delivered after repair. A single decision about an odd split can affect several homes in one write. Could a signal from one place reach them all in time?</p>
+<div id="replay" hidden>
+<div class="controls">
+<label>Settlement<select id="run"></select></label>
+<label>Origin write<select id="write"></select></label>
+<label>Reports to reach<select id="question"><option value="affected">All changed records</option><option value="pair">Selected pair only</option><option value="fixed">All possible recipients</option></select></label>
+<label>Proposed geometry<select id="space"><option value="wide">de Sitter · full patches</option><option value="bulk">de Sitter · centers</option><option value="flat">Flat · centers</option></select></label>
+<button id="example">Show write 62</button>
+</div>
+<div class="grid">
+<figure>
+<canvas id="sky" width="1080" height="1080" aria-label="Orthographic view of the proposed sky, looking along the candidate source direction"></canvas>
+<div class="key"><span style="color:#5ceae5">● Reports to reach</span><span style="color:#ffc179">○ One-write limit</span><span style="color:#fff">◇ Selected pair</span></div>
+<figcaption>A proposed round sky seen along the source direction. The circle shows the widest reach in one write for a source at the best depth in that direction. The triangles show angular patches. The sky and the source are inferred. The measurements appear in the table.</figcaption>
+</figure>
+<aside>
+<small id="where"></small>
+<div class="readout"><div><small>Reports to reach</small><span id="number"></span></div><div><small id="unit">Time in writes</small><span id="delay"></span></div></div>
+<p id="outcome" aria-live="polite"></p>
+<h2 id="read">What the homes recorded</h2>
+<p id="setting"></p>
+<div class="scroll"><table><thead><tr><th>Home</th><th>Recorded</th><th>Reversed</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note">Choose a home to mark it on the sky. Each number encodes one load comparison. The last column is a calculation with the choice reversed. Only homes whose records would change appear here.</p>
+</aside></div></div>
+<h2>What the comparison establishes</h2>
+<p>Across four 320-home spheres, an interior source can reach both selected patches in all 226 comparisons under the proposed de Sitter calibration. Covering every affected patch is harder. Even allowing the location to depend on the other settings, 225 comparisons admit a placement and one fails.</p>
+<p>On L2-6093 at write 62, the selected pair is 145 and 154. The records at 43 and 319 would also change. Even the closest allowed locations in those two patches require more than one write. This tests one round shell, its clock and a localized origin of the choice. The geometry remains conditional. The final law has yet to be found.</p>
+<details><summary>Assumptions, clocks and controls</summary>
+<p>Every local label gets the same interval of static time in this model. The shell area comes from a proposed interpretation of the gauge measurements. Its redshift uses the ordinary branch of the modular clock. The calculation allows a different detector position within each patch on each test. It supplies no measured light echo. A central return with calibrated turnaround time would test this interpretation.</p>
+<p>“All possible recipients” keeps the source independent of the current settings. This asks about every address reachable along the ordered comparisons on this seam. Some such codes stay unchanged. Several uses of one seam count as separate tests. The flat comparison keeps the same shell radius in local clock units.</p>
+<p>Read a comparison code from right to left in base three. Its digits are the partner’s outgoing load, this home's outgoing load, the partner’s incoming load and this home's incoming load.</p>
+</details>
+<p><a href="lss202-data.html#data-spindle">Download the eight settlements</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/model/candidate_laws/unison_spindle/SHELL.md">Equations and checks</a> · <a href="https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L1829">Clocks and echoes</a></p>
+</main>
+<script>
+const data=SHELL_DATA, el=i=>document.getElementById(i), put=(i,s)=>el(i).textContent=s;
+const run=el('run'),write=el('write'),question=el('question'),space=el('space');
+const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),norm=a=>a.map(x=>x/Math.hypot(...a)),cross=([a,b,c],[x,y,z])=>[b*z-c*y,c*x-a*z,a*y-b*x];
+let selected;
+function show(){
+ const group=data[run.value],test=group.events[+write.value],kind=question.value,what=test[kind],mode=space.value;
+ const wide=mode==='wide',a=what.wide,ok=wide?['fits','moved'].includes(a.verdict):what[mode]<=1,open=wide&&a.verdict==='open';
+ const value=wide?(a.lower||a.alternative||a.time):what[mode],flag=wide&&a.verdict==='too_far';
+ put('where',run.value+' / WRITE '+test.write+' / SEAM '+test.edge);
+ put('number',what.homes.length);put('unit',flag?'Lower bound in writes':open?'Trial time in writes':'Travel time in writes');
+ put('delay',value.toFixed(4));
+ put('outcome',flag?'Too far apart. No single source can reach patches '+a.pair.join(' and ')+' within one write at this calibration.':open?'Open. The trial source misses at least one patch. Other locations remain possible.':ok?'Within one write for this comparison.'+(wide&&a.verdict==='moved'?' This uses a new source position.':''):'The proposed centers cannot all receive this choice in one write.');
+ el('outcome').style.color=ok?'#61efdc':'#ffc179';
+ put('setting','Homes '+test.ends.join(' and ')+' compared '+test.pulse[0].toFixed(4)+' with '+test.pulse[1].toFixed(4)+'. Reversing their decision changes '+test.reports.length+' records.');
+ const axis=norm(wide&&a.centre?a.centre:what.axis),X=norm(cross(axis,Math.abs(axis[2])<.94?[0,0,1]:[0,1,0])),Y=cross(axis,X);
+ const project=v=>[540+500*dot(v,X),540+500*dot(v,Y),dot(v,axis)];
+ const ctx=el('sky').getContext('2d');ctx.clearRect(0,0,1080,1080);
+ function circle(x,y,r,stroke,fill,width){ctx.beginPath();ctx.arc(x,y,r,0,2*Math.PI);ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle=stroke;ctx.lineWidth=width;ctx.stroke()}
+ circle(540,540,500,'#39898a','#081a21',3);
+ const marks=[];
+ group.triangles.forEach((indices,id)=>{
+  const v=indices.map(i=>group.xyz[i]),center=project(norm([0,1,2].map(k=>v[0][k]+v[1][k]+v[2][k])));
+  if(center[2]<=0)return;
+  const addressed=what.homes.includes(id),paired=test.pair.homes.includes(id);
+  ctx.beginPath();
+  v.forEach((p,j)=>{let q=v[(j+1)%3];for(let n=0;n<12;n++){const [x,y]=project(norm(p.map((t,k)=>(12-n)*t+n*q[k])));ctx.lineTo(x,y)}});
+  ctx.closePath();ctx.fillStyle=addressed?'#16646b':'#0c252c';ctx.fill();
+  ctx.strokeStyle=paired?'#fff':addressed?'#4af1f2':'#295259';ctx.lineWidth=paired?5:2;ctx.stroke();
+  if(addressed||selected===id)marks.push([id,center]);
+ });
+ const reach=mode==='flat'?1/group.radius:Math.sinh(group.k)/(group.k*group.radius);
+ circle(540,540,500*reach,'#ffc179','#ffc1790d',5);
+ for(const [id,[x,y]] of marks){
+   const active=id===selected||(selected==null&&flag&&a.pair.includes(id));
+   if(active)circle(x,y,32,'#fff','#ffbf70',3);
+   ctx.fillStyle=active?'#111':'#ddffff';ctx.textAlign='center';ctx.textBaseline='middle';
+   ctx.font='bold 25px monospace';ctx.fillText(String(id),x,y);
+ }
+ el('rows').replaceChildren();
+ for(const [id,real,flip] of test.reports){
+  const row=el('rows').insertRow(),b=document.createElement('button');
+  b.textContent=id;b.setAttribute('aria-pressed',id===selected);row.insertCell().append(b);
+  b.onclick=()=>{selected=selected===id?null:id;const top=el('rows').parentElement.parentElement.scrollTop;show();el('rows').parentElement.parentElement.scrollTop=top};
+  if(flag&&a.pair.includes(id))row.className='selected';
+  row.insertCell().textContent=real.join(' ');row.insertCell().textContent=flip.join(' ');
+ }
+}
+function setup(target){
+ write.replaceChildren();
+ data[run.value].events.forEach((e,i)=>write.add(new Option(e.write,i,false,e.write===target)));
+ selected=null;show();
+}
+function example(){run.value='L2-6093';question.value='affected';space.value='wide';setup(62)}
+for(const key in data)run.add(new Option(key,key));
+run.onchange=()=>setup();write.onchange=()=>{selected=null;show()};space.onchange=question.onchange=show;
+el('example').onclick=example;el('replay').hidden=false;example();
+</script></body></html>
