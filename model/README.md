@@ -15,6 +15,7 @@ measured particle spectrum.
 | Folder | What it holds |
 | --- | --- |
 | [candidate_laws/reciprocal_seam_v5/](candidate_laws/reciprocal_seam_v5/README.md) | the law: [specification](candidate_laws/reciprocal_seam_v5/SPEC.md), implementation, archive readers, the holographic reconstruction and the [scorecard](candidate_laws/reciprocal_seam_v5/SCORECARD.md) |
+| [candidate_laws/paired_seam/](candidate_laws/paired_seam/README.md) | an experimental law in which two neutral pairs give observers a local clock and a way to compare separation costs |
 | [executable_model/](executable_model/README.md) | the fixed cell, the spheres of 20, 80 and 320 cells, their rotations and the level 202 census |
 | [evaluation/](evaluation/README.md) | the evaluator that checks the cell and the seam rule and writes the scorecard |
 | [cosmology.py](cosmology.py) | the level 202 sphere read as the observers' horizon |
