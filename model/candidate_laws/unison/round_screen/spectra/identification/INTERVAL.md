@@ -24,7 +24,8 @@ the second write project the change of pin readings and the current
 rates onto the unit vector along the **previous** rate vector. Use
 the first basis vector at zero. The same cancellation gives independent
 normal residuals for the true $a$ with variance
-$2/s+s/2+a^2/(2s)$, conditional on allocation. Invert the Student
+$2/s+m^2s/2+a^2/(2s)$, conditional on allocation. The pin multiplies
+the drift disturbance by $m$. Invert the Student
 test on the entire history to obtain a lower limit $a_-$, taking
 zero if the positive slope has no useful lower bound.
 

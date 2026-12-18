@@ -29,8 +29,12 @@ def pin_interval(bundle, risk=RISK):
 
 def angle(signs, risk=RISK, *, odd=False):
     """A lower bound on the largest unaliased angle, upper on the smallest."""
-    n = len(signs)
-    k = int(np.sum(signs == 1))
+    return angle_counts(len(signs), int(np.sum(signs == 1)), risk, odd=odd)
+
+
+def angle_counts(n, k, risk, *, odd):
+    if not 0 <= k <= n:
+        raise ValueError("invalid sign counts")
     low = beta.ppf(risk, k, n - k + 1) if k else 0.
     high = beta.isf(risk, k + 1, n - k) if k < n else 1.
     def phase(p):

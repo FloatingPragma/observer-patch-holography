@@ -14,6 +14,9 @@ The [single-home comparison](DRIFT.md) reads the drift inside each
 measurement and tests a clock that integrates field changes. The
 [interval test](INTERVAL.md) compares the private hand with the
 pin reading, allowing the proposed clock any placement and gain.
+The [restoring comparison](RESTORING.md) separates a change in rate
+from a change in position. The uniform response turns more slowly
+at level 4 than at levels 2 and 3 in units of the private hand.
 
 ## 1 · What enters the comparison
 
@@ -233,6 +236,7 @@ p=model.candidate_laws.unison.round_screen.spectra.identification
 python -B -m "$p" ROOT readings.json
 python -B -m "$p.windows" ROOT windows.json
 python -B -m "$p.local" ROOT local.json
-python -B -m "$p.width" ROOT width.json
+python -B -m "$p.restoring" ROOT restoring.json
+python -B -m "$p.scales" ROOT .  # writes width.json, uniform.json and scales.json
 python -B -m pytest -q -o consider_namespace_packages=true model/candidate_laws/unison/round_screen/spectra/identification
 ~~~

@@ -17,6 +17,11 @@ def intervals(x, y, risk):
     u, v = np.mean(x), np.mean(y)
     xx, xy, yy = np.cov(x, y)[[0, 0, 1], [0, 1, 1]] * (critical**2 / len(x))
     a, b, c = v*v - yy, xy - u*v, u*u - xx
+    return quadratic(a, b, c)
+
+
+def quadratic(a, b, c):
+    """All real intervals satisfying a z^2 + 2 b z + c <= 0."""
     if a == 0:
         if b == 0:
             return [[None, None]] if c <= 0 else []
