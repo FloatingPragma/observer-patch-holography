@@ -213,7 +213,7 @@ independence beyond the constraints.
 | Reading | Value | Compared with |
 | --- | --- | --- |
 | Native observers at level 202 | 20 × 4²⁰² ≈ 8.26 × 10¹²² | Recovered: the band from galaxy distances and stellar ages admits this whole number only |
-| Area of one cell | 1.63097 Planck areas | From the measured electromagnetic coupling |
+| Area of one cell | 1.63097 Planck areas | Set by the electromagnetic coupling, a fixed point forced by self-consistency |
 | Cosmological constant | 1.0708 × 10⁻⁵² m⁻² | 1.7% below the Planck satellite's value; 4.3 standard deviations below the DESI DR2 and microwave fit |
 | Expansion rate, with Planck's matter fraction 0.3153 | 66.79 km/s/Mpc | Planck 67.4 ± 0.5; distance ladder 73.04 ± 1.04, 6.0 standard deviations higher |
 | Age and start of cosmic acceleration, same input | 13.92 billion years, redshift 0.63 | Follow from the two rows above |

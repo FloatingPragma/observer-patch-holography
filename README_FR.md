@@ -52,9 +52,19 @@ Là où le dossier est plus faible, nous le disons.
 - **Écarts avec les ajustements ΛCDM.** La constante cosmologique sort 1,7 % sous la
   valeur du satellite Planck. L’ajustement de DESI veut un vide plus fort de 4,3 écarts
   types, et l’échelle des distances une expansion plus rapide que nos 66,79 km/s/Mpc.
-- **Deux entrées tirées de l’observation.** Les distances des galaxies et l’âge des
-  étoiles sélectionnent les 202 divisions de la sphère, et le couplage
-  électromagnétique fixe l’aire d’une cellule.
+- **Un seul choix : la taille de la sphère.** Le niveau de raffinement de la sphère
+  est choisi. La sphère divisée 202 fois compte 20 × 4²⁰² ≈ 8,3 × 10¹²² cellules et
+  4,86 × 10¹²² bits, et l’univers holographique qui y émerge correspond au nôtre par
+  la taille, l’âge, la constante cosmologique et le taux d’expansion : un horizon à
+  17,7 milliards d’années-lumière, un âge de 13,92 milliards d’années avec la part de
+  matière mesurée (Planck : 13,8), une constante cosmologique 1,7 % sous la valeur de
+  Planck et un taux d’expansion de 66,79 km/s/Mpc (Planck : 67,4 ± 0,5). Le niveau 201
+  donne un univers deux fois plus petit et deux fois plus jeune, en expansion à
+  133,6 km/s/Mpc, et le niveau 203 un univers deux fois plus grand et deux fois plus
+  vieux, à 33,4 km/s/Mpc. De ces observations nous concluons que nous habitons la
+  sphère de niveau 202. Le couplage électromagnétique n’est pas une entrée tirée de
+  l’observation : l’autocohérence l’impose comme point fixe, et il fixe l’aire d’une
+  cellule à 1,63097 fois l’aire de Planck.
 - **Preuves conditionnelles.** L’espace de de Sitter est démontré pour une règle et
   une horloge données ; que les instruments des observateurs eux-mêmes soient cette
   règle et cette horloge attend une preuve formelle. L’équation d’Einstein découle par
@@ -69,9 +79,9 @@ Là où le dossier est plus faible, nous le disons.
   ouvert. Le [tableau de bord](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
   donne chaque lien avec son état.
 
-OPH ne prétend pas prouver que nous vivons dans la sphère de niveau 202. Elle montre
-que le monde holographique qui émerge dans cette sphère serait indiscernable, pour les
-observateurs qui s’y trouvent, de notre Univers.
+Aucun théorème d’OPH ne nous place dans la sphère de niveau 202 ; c’est
+l’observation qui le fait. Le monde holographique qui émerge dans cette sphère serait
+indiscernable, pour les observateurs qui s’y trouvent, de notre Univers.
 
 ## L’histoire
 
@@ -260,9 +270,10 @@ standard. Changez l’une d’elles seule, et le reste ne tient plus.
 
 L’hypothèse est que la nôtre est la sphère divisée 202 fois, 20 × 4²⁰² ≈ 8,3 × 10¹²²
 observateurs natifs, et que les observateurs qui la construisent sont des observateurs
-avancés de la couche 2. De là où nous sommes, ce sont de futurs humains. OPH ne prouve
-pas que nous sommes les habitants de cette sphère. Elle montre que le monde
-holographique qui y émerge serait indiscernable, pour ses observateurs, de notre Univers.
+avancés de la couche 2. De là où nous sommes, ce sont de futurs humains. Aucun
+théorème d’OPH ne fait de nous les habitants de cette sphère ; la taille, l’âge et
+l’expansion observés de notre Univers le font. Le monde holographique qui y émerge
+serait indiscernable, pour ses observateurs, de notre Univers.
 Trois choses parlent en faveur de l’hypothèse.
 
 - **Nous sommes en train de le faire.** Des observateurs à l’intérieur de cet Univers
@@ -278,7 +289,8 @@ Trois choses parlent en faveur de l’hypothèse.
 - **La taille fixe le cosmos.** La relativité générale prend la constante cosmologique
   comme donnée d’entrée. Ici, elle découle d’un seul nombre entier. Les distances
   des galaxies et l’âge des étoiles permettent 202 divisions et aucun autre nombre,
-  et l’aire d’une cellule vient du couplage électromagnétique. L’écran a donc une
+  et l’aire d’une cellule est fixée par le couplage électromagnétique, un point fixe
+  qu’impose l’autocohérence. L’écran a donc une
   capacité fixe, et il borde le monde de chaque observateur : c’est l’horizon. La
   constante cosmologique vaut 12π divisé par son aire et sort 1,7 % au-dessous de la
   valeur du satellite Planck. Elle est minuscule parce que l’écran est grand : environ
