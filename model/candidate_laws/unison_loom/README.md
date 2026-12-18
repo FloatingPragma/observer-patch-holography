@@ -253,6 +253,17 @@ hand charges to below 0.090 ordinary units on L2. This
 assumes independent reset hands and no compensation for
 the additional charge.
 
+The [electric and loop readings](METER_HAND.md) constrain
+the turn even with the true loop signals left free.
+The electric coefficient lies in 0.268–0.519 on the
+four L2 histories. Both kinds of field response matter.
+The [two incident rings](RING_MEMORY.md) can retain the
+history needed to reconstruct the turn. Even a proposed
+return impulse that preserves charge at every home has
+a detectable cost in the loop and electric comparisons.
+The full histories exclude a magnitude of 0.7 or more
+in the tested projected exchange.
+
 ## Can a sender identify a reply?
 
 **Yes for a load transfer.** On L2-7093 home 0 recorded a
@@ -557,4 +568,5 @@ lake env lean ../model/candidate_laws/unison_loom/PhaseCopies.lean
 lake env lean ../model/candidate_laws/unison_loom/FourHomes.lean
 lake env lean ../model/candidate_laws/unison_loom/ElectricTrack.lean
 lake env lean ../model/candidate_laws/unison_loom/HandSource.lean
+lake env lean ../model/candidate_laws/unison_loom/RingMemory.lean
 ~~~
