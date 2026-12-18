@@ -220,7 +220,9 @@ proposed units. Identifying it with a conserved physical stress
 requires a normalization, a stress prescription and the response
 to the same measured source. The [null balance theorem](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2696)
 also requires the corresponding null curvature readings. No such
-area measurement is inferred from this bound.
+area measurement is inferred from this bound. The [beam calculation](FOCUSING.md)
+gives the required optical response if this same signal supplies
+the conformal scalar stress and null balance holds.
 
 The next discriminating comparisons are a calibrated [outgoing
 reading](OUTGOING.md), matched changes of centre and gain as in

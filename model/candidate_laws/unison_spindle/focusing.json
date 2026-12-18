@@ -1,0 +1,157 @@
+{
+  "z": 2.539184813651312,
+  "coefficients": {
+    "hand": {
+      "affine_span": 0.31722172036593943,
+      "minimum": 28.268655945708012,
+      "smooth": 63.35005428260947
+    },
+    "slow": {
+      "affine_span": 0.9999500016666251,
+      "minimum": 1.0000500008333333e-08,
+      "smooth": 1.4286428590909471e-08
+    }
+  },
+  "measurements": {
+    "all": {
+      "writes": 420,
+      "lower_power": 57.631469844573864,
+      "lower_drop_per_coupling": {
+        "hand": {
+          "minimum": 1629.164192681705,
+          "smooth": 3650.956743040325
+        },
+        "slow": {
+          "minimum": 5.763435146609232e-07,
+          "smooth": 8.233478785236571e-07
+        }
+      }
+    },
+    "L1-6092": {
+      "writes": 25,
+      "lower_power": 0.17618451808199415,
+      "lower_drop_per_coupling": {
+        "hand": {
+          "minimum": 4.980499524620265,
+          "smooth": 11.161298784249718
+        },
+        "slow": {
+          "minimum": 1.7619332745471866e-09,
+          "smooth": 2.517047536402208e-09
+        }
+      }
+    },
+    "L1-7092": {
+      "writes": 6,
+      "lower_power": 0.0,
+      "lower_drop_per_coupling": {
+        "hand": {
+          "minimum": 0.0,
+          "smooth": 0.0
+        },
+        "slow": {
+          "minimum": 0.0,
+          "smooth": 0.0
+        }
+      }
+    },
+    "L1-8092": {
+      "writes": 18,
+      "lower_power": 0.12282579954013868,
+      "lower_drop_per_coupling": {
+        "hand": {
+          "minimum": 3.4721202684566816,
+          "smooth": 7.781021068172695
+        },
+        "slow": {
+          "minimum": 1.228319409324705e-09,
+          "smooth": 1.7547420142515526e-09
+        }
+      }
+    },
+    "L1-9092": {
+      "writes": 9,
+      "lower_power": 0.0,
+      "lower_drop_per_coupling": {
+        "hand": {
+          "minimum": 0.0,
+          "smooth": 0.0
+        },
+        "slow": {
+          "minimum": 0.0,
+          "smooth": 0.0
+        }
+      }
+    },
+    "L2-6093": {
+      "writes": 165,
+      "lower_power": 0.5912924490690475,
+      "lower_drop_per_coupling": {
+        "hand": {
+          "minimum": 16.715042806027984,
+          "smooth": 37.45840874542126
+        },
+        "slow": {
+          "minimum": 5.913220141842447e-09,
+          "smooth": 8.447457349968923e-09
+        }
+      }
+    },
+    "L2-7093": {
+      "writes": 87,
+      "lower_power": 0.15470788088122678,
+      "lower_drop_per_coupling": {
+        "hand": {
+          "minimum": 4.373383856720978,
+          "smooth": 9.800752651773196
+        },
+        "slow": {
+          "minimum": 1.5471561640419406e-09,
+          "smooth": 2.210223092660575e-09
+        }
+      }
+    },
+    "L2-8093": {
+      "writes": 66,
+      "lower_power": 0.5062038687636027,
+      "lower_drop_per_coupling": {
+        "hand": {
+          "minimum": 14.309703004464616,
+          "smooth": 32.06804256424115
+        },
+        "slow": {
+          "minimum": 5.062291793788774e-09,
+          "smooth": 7.231845423533319e-09
+        }
+      }
+    },
+    "L2-9093": {
+      "writes": 44,
+      "lower_power": 3.9450198590556464,
+      "lower_drop_per_coupling": {
+        "hand": {
+          "minimum": 111.52040909462958,
+          "smooth": 249.91722221714755
+        },
+        "slow": {
+          "minimum": 3.9452171133361155e-08,
+          "smooth": 5.636024450611824e-08
+        }
+      }
+    }
+  },
+  "cancellation": {
+    "writes": 412,
+    "lower_power": 0.0,
+    "lower_drop_per_coupling": {
+      "hand": {
+        "minimum": 0.0,
+        "smooth": 0.0
+      },
+      "slow": {
+        "minimum": 0.0,
+        "smooth": 0.0
+      }
+    }
+  }
+}

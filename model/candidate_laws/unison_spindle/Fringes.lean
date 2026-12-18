@@ -219,3 +219,51 @@ theorem common_midpoint (c u v m q : ℝ) (positive : q < 1)
 
 assert_no_sorry common_midpoint
 end Spindle.Incoming
+
+namespace Spindle.Focusing
+
+/-- On an affine generator let F = 1 - g φ² / 6, a = F', b = F'',
+v = φ', R = Ric(k,k). The balance equation here is a hypothesis. -/
+theorem improved (g F a b v R : ℝ) (hg : 0 ≤ g) (hF : 0 < F) (small : F ≤ 1)
+    (balance : F * R = g * v^2 + b) :
+    g*v^2 + (b/F - (a/F)^2) ≤ R := by
+  have h : g*v^2 ≤ g*v^2/F :=
+    (le_div_iff₀ hF).mpr (mul_le_of_le_one_right (by positivity) small)
+  have hR : R = (g*v^2 + b)/F := (eq_div_iff hF.ne').mpr (by rw [mul_comm, balance])
+  rw [hR, add_div]
+  linarith [sq_nonneg (a/F)]
+
+/-- Optical expansion plus the logarithmic derivative of F is B.
+Use a mean slope test to avoid postulating a constant stress between
+the two cuts. The correction must vanish at the two endpoints to
+read the result as a drop of optical expansion itself. -/
+theorem beam_drop (g a b : ℝ) (hg : 0 ≤ g) (hab : a < b)
+    (B dB φ v : ℝ → ℝ)
+    (hb : ∀ t ∈ Set.Icc a b, HasDerivAt B (dB t) t)
+    (hp : ∀ t ∈ Set.Icc a b, HasDerivAt φ (v t) t)
+    (ray : ∀ t ∈ Set.Ioo a b, dB t ≤ -(g*(v t)^2)) :
+    g*(φ b - φ a)^2/(b-a) ≤ B a - B b := by
+  let c := (φ b - φ a)/(b-a)
+  let f := fun t => B t + (2*g*c) * φ t
+  let d := fun t => dB t + (2*g*c) * v t
+  have hd : ∀ t ∈ Set.Icc a b, HasDerivAt f (d t) t := by
+    intro t ht
+    exact (hb t ht).add ((hp t ht).const_mul _)
+  have hfc : ContinuousOn f (Set.Icc a b) :=
+    fun t ht => (hd t ht).continuousAt.continuousWithinAt
+  obtain ⟨t,ht,hs⟩ := exists_hasDerivAt_eq_slope f d hab hfc
+    (fun t ht => hd t (Set.Ioo_subset_Icc_self ht))
+  have high : d t ≤ g*c^2 := by
+    unfold d
+    nlinarith [ray t ht, mul_nonneg hg (sq_nonneg (v t - c))]
+  rw [hs] at high
+  have len : 0 < b-a := sub_pos.mpr hab
+  have bound := (div_le_iff₀ len).mp high
+  have hc : c * (b-a) = φ b - φ a := div_mul_cancel₀ _ len.ne'
+  unfold f at bound
+  apply (div_le_iff₀ len).mpr
+  nlinarith only [mul_le_mul_of_nonneg_right bound len.le, congrArg (fun z => g*z^2) (sub_eq_zero.mpr hc)]
+
+assert_no_sorry improved
+assert_no_sorry beam_drop
+end Spindle.Focusing
