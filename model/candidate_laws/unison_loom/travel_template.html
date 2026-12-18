@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom · What does a travelling clock read?</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f3ee;color:#192f3e;font:16px/1.5 system-ui,sans-serif;margin:0}
+main{max-width:1050px;margin:auto;padding:24px}
+header,.row,.controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+header{padding:6px 0 14px;border-bottom:1px solid #b6c2c2}
+h1,h2,p{margin:9px 0}h1,h2,.num{font:normal clamp(30px,5vw,45px)/1.1 Georgia,serif}
+h1{margin:23px 0 12px}h2{font-size:26px}.num{font-size:31px;color:#085f5a}
+small,label{font:600 12px/1.6 system-ui;letter-spacing:.06em;text-transform:uppercase}
+.muted{font-size:14px;color:#49616a}.controls{margin:20px 0 12px}
+select,button{font:15px system-ui;padding:9px 12px;background:#fffefa;border:1px solid #9fb0b3;border-radius:5px;color:inherit;max-width:100%}
+button{background:#163949;color:white;cursor:pointer}
+input{accent-color:#135d5d;width:100%;margin:10px 0;cursor:pointer}
+article,section{background:#fffefa;padding:19px;border:1px solid #e6e3dc;border-radius:10px}
+section{background:#133345;color:#fbfcf8}section .muted{color:#c6dbdc}
+.grid{display:grid;grid-template-columns:1.45fr 1fr;gap:14px;margin:15px 0}
+article,section,.grid>*{min-width:0} svg{width:100%;display:block;margin:6px 0}
+#rows{display:grid;gap:5px;margin:16px 0}.trial{display:grid;grid-template-columns:1fr .65fr 1.4fr 1.4fr;align-items:center;gap:12px;border-bottom:1px solid #e1e6df;padding:6px 0}
+.trial div{min-width:0;font-variant-numeric:tabular-nums}.bar{height:5px;background:#e6e5df;margin-top:3px;border-radius:5px}.bar b{display:block;height:100%;background:#098378;border-radius:5px}
+.bar i{background:#b85a26;display:block;height:100%;border-radius:5px}
+.trial small{letter-spacing:.02em}.read{font-size:21px;font-weight:600}
+footer{margin:16px 0}.tag{color:#08746d}.amber{color:#ac4c21}
+@media(max-width:740px){main{padding:14px}.grid{grid-template-columns:1fr}article,section{padding:14px}.trial{gap:5px}.trial small{font-size:10px}.controls label{display:block;width:100%}select{width:100%}}
+</style>
+<main>
+<header><small>OPH &nbsp; / &nbsp; Loom · Observer replay</small><small class="tag">Four settled spheres</small></header>
+<h1>What does a travelling clock read?</h1>
+<p>A hand follows the same appointment sequence on several visits. The receiver records one sign each time. Do those signs distinguish a changing travel time from a steady clock?</p>
+<div class="controls"><label>Measured journeys &nbsp; <select id="trip"></select></label>
+<button id="next">Next journey →</button></div>
+<article>
+<small id="settlement"></small><h2 id="journey"></h2><p id="via" class="muted"></p>
+<div id="rows"></div>
+<p class="muted">The last two columns give probabilities of a plus. The opening settings differ from visit to visit. Only the sign is the measured hand outcome. The calculations use the shared settings from the completed journals.</p>
+</article>
+<div class="grid">
+<section>
+<small>Clock comparison · proposed travel</small>
+<div class="row"><label for="growth">Log growth per write</label><b id="value"></b></div>
+<input id="growth" type="range" min="0" max="1000" value="1000" aria-label="Log growth per write">
+<svg id="phase" viewBox="0 0 510 185" role="img" aria-label="Predicted clock phase in each of the first 52 writes"></svg>
+<p class="muted">Green marks the calibrated phase. Orange shows the same comoving path as distances grow. Dots mark the visits above. A path with an adjustable turn can keep the green rate during expansion, stasis or contraction.</p>
+</section>
+<article>
+<small>All four histories</small><h2 id="n"></h2>
+<label for="panel">Select exposure window</label>
+<select id="panel"><option value="all">All through write 52</option><option value="early">Through 24</option><option value="bridge">Start before 24, end after</option><option value="late">Whole interval after 24</option></select>
+<p id="gain" class="num"></p><p class="muted">Log likelihood of steady phase minus fixed route, in nats. A positive value favours steady phase. The pooled result includes all eligible signs, beyond the repeated journeys above.</p>
+</article>
+</div>
+<footer class="muted">The fixed route uses a supplied initial speed of 0.8 times light speed, one unresolved turn per segment and a common frequency calibrated on smaller spheres. These are conditional comparisons of existing archives. The slider does not measure expansion or prove that any turn took place.</footer>
+</main>
+<script>
+const db=__READINGS__, el=id=>document.getElementById(id), set=(id,x)=>el(id).textContent=x;
+db.cases.forEach((r,i)=>el('trip').add(new Option(r.key+' · '+r.origin+' → '+r.end+' · '+r.rows.length+' visits',i)));
+function prob(a,b,c,z){return a+b*Math.cos(z)+c*Math.sin(z)}
+function draw(){
+ let g=+el('growth').value*(-Math.log(.999)/1000),case0=db.cases[+el('trip').value],parts=el('panel').value;
+ const u=[0],phase=[0];
+ for(let n=1;n<=52;n++){phase.push(db.rate*Math.sqrt(1-.64*Math.exp(2*(n-1)*g))/.6);u.push(u[n-1]+phase[n])}
+ set('value',g.toFixed(7));set('settlement',case0.key+' · same local route');
+ set('journey','Home '+case0.origin+' to home '+case0.end);
+ set('via','The hand passes seams '+case0.path.slice(1,-1).map(x=>x-320).join(' → ')+'. Each interval lasts one local write.');
+ let s='<div class="trial"><small>Write</small><small>Sign</small><small class="tag">Steady phase</small><small class="amber">Fixed route</small></div>';
+ let show=(p,k)=>'<div>'+(p*100).toFixed(2)+'%<div class="bar"><'+k+' style="width:'+100*p+'%"></'+k+'></div></div>';
+ let points=[];
+ for(let [idx,t,y,a,b,c] of case0.rows){
+  points.push(t);
+  s+='<div class="trial"><div>'+t+'</div><div class="read">'+(y?'+':'−')+'</div>'+show(prob(a,b,c,db.rate),'b')+show(prob(a,b,c,phase[t]),'i')+'</div>'
+ }
+ el('rows').innerHTML=s;
+ let x=t=>54+8.6*(t-1),y=a=>146-(a-.46)*1670;
+ let plot='<g font-size="13" font-family="system-ui" fill="#d1e0e4">';
+ for(let a of [.46,.49,.52])plot+='<text x="8" y="'+(y(a)+4)+'">'+a.toFixed(2)+'</text><path stroke="#385363" d="M54 '+y(a)+' h442"/>';
+ plot+='<text x="8" y="15">Radians per write</text><path stroke="#64deba" stroke-width="3" d="M54 '+y(db.rate)+' H493"/>';
+ plot+='<polyline fill="none" stroke="#ffa660" stroke-width="2.6" points="'+phase.slice(1).map((p,i)=>x(i+1)+','+y(p)).join(' ')+'"/>';
+ for(let n of [1,12,24,36,48,52])plot+='<text text-anchor="middle" x="'+x(n)+'" y="172">'+n+'</text>';
+ for(let t of points)plot+='<circle cx="'+x(t)+'" cy="'+y(phase[t])+'" r="4" fill="white"/>';
+ el('phase').innerHTML=plot+'</g>';
+ let loss=0,n=0;
+ for(let [t,age,y,a,b,c] of db.series){
+  if(parts=='early'&&t>24||parts=='bridge'&&(t<=24||t-age>=24)||parts=='late'&&t-age<24)continue;
+  let p=prob(a,b,c,age*db.rate),r=prob(a,b,c,u[t]-u[t-age]);
+  loss+=Math.log(y?p/r:(1-p)/(1-r));n++
+ }
+ set('n',n.toLocaleString('en-US')+' signs');set('gain',(Math.abs(loss)<1e-7?0:loss).toFixed(3)+' nats');
+}
+for(let id of ['growth','trip','panel'])el(id).oninput=draw;
+el('next').onclick=()=>{el('trip').selectedIndex=(el('trip').selectedIndex+1)%db.cases.length;draw()};draw();
+</script></html>
