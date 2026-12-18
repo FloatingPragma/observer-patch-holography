@@ -120,9 +120,47 @@ def analyze(log, tape, receipts):
     return record
 
 
-def acquire(mute=False):
+def muted_changes(data):
+    """Only store the detector readings changed by disabling the last reply."""
+    with np.load(DIRECTORY / "pass.npz", allow_pickle=False) as base:
+        return {
+            key: [[int(i), float(a.flat[i])] for i in np.flatnonzero(a != base[key])]
+            for key, a in data.items()
+        }
+
+
+def muted_record():
+    """Replay the deposited counterfactual against the original log and hands."""
+    from ...chime import sphere
+
+    log = json.loads((DIRECTORY / "home.json").read_text())
+    with np.load(DIRECTORY / "pass.npz", allow_pickle=False) as base:
+        data = dict(base)
+    patch = json.loads((DIRECTORY / "muted.json").read_text())
+    if set(patch) != set(data):
+        raise ValueError("incomplete muted record")
+    for key, entries in patch.items():
+        for i, value in entries:
+            data[key].flat[i] = value
+    with np.load(DIRECTORY / "versions.npz", allow_pickle=False) as active:
+        flags = log["stop_flags"]
+        replay = versions.Versions(log, flags[0], active["hand"])
+    codes = sphere._codes(log).reshape(len(log["faces"]), log["passes"], 3)
+    for t in range(log["passes"]):
+        replay.repair(
+            codes[:, t],
+            *(data[key][t] for key in ("lo", "hi", "rate", "close")),
+            flags[t + 1],
+        )
+    return log, data, replay.finish()
+
+
+def acquire(mute=False, *, deposit=False, reference=None):
     log, data, book = candidate.simulate(3, SEED, meter=Series(mute))
     versions.audit(log, data, book)
+    if reference is not None:
+        for key in data:
+            np.testing.assert_allclose(data[key], reference[key], atol=1e-12, rtol=0.)
     if not mute:
         DIRECTORY.mkdir(parents=True, exist_ok=True)
         (DIRECTORY / "home.json").write_text(
@@ -130,6 +168,8 @@ def acquire(mute=False):
         )
         np.savez_compressed(DIRECTORY / "pass.npz", **data)
         np.savez_compressed(DIRECTORY / "versions.npz", **book)
+    elif deposit:
+        (DIRECTORY / "muted.json").write_text(json.dumps(muted_changes(data)) + "\n")
     common, tape, _, home = observer.delivered(log, data, book, 0, corner_bundle=True)
     relay = observer.delivered(log, data, book, radar.B, corner_bundle=True)[3]
     if home["active_sha256"] != relay["active_sha256"]:
@@ -140,7 +180,7 @@ def acquire(mute=False):
 if __name__ == "__main__":
     output = {}
     for key in ("active", "muted"):
-        r = acquire(mute=key == "muted")
+        r = acquire(mute=key == "muted", deposit=True)
         output[key] = r
         print(key, *[r[n] for n in ["emit", "receive", "turn", "back"]], flush=True)
         for name, forecasts in r.get("forecast", {}).items():
