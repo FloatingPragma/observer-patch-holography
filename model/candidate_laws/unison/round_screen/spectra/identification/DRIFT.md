@@ -54,7 +54,9 @@ current rate instead would spoil this argument.
 
 For the other instrument take $X$ to be the change of the three
 [pin readings](../../law.py). Set $B=I$ and replace $h$ by $a=mh$,
-where $m$ is the pin gain. All three directions contribute. The
+where $m$ is the pin gain. The drift noise is now $m\zeta$,
+so the residual variance is $3(2/s+m^2s/2+a^2/(2s))$.
+All three directions contribute. The
 instrument reads the product directly, without a chart. The
 instruments share rate errors and recoil.
 

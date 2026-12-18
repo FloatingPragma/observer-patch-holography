@@ -121,7 +121,7 @@ data between windows require no additional independence. The tests
 include a [direct integration check](test_local.py) at displaced
 origins, small widths and widths near a full turn.
 
-## Results
+## Results with the pin calibration
 
 The table gives radians per matched active write on level 4.
 Round lower limits down and upper limits up. Each comparison fails
@@ -156,7 +156,47 @@ below level 4 leave the hypotheses tied. Seven records lack a full
 window or have $n<2$. The three-bin intersections admit the programmed
 constant phase $\pi/6$ in every tested case.
 
-The pin step, unaliased hand branch and common frequency are essential
+## What if drift and restoring gains differ?
+
+**2b · Arc levels 2 to 4.** Replace the pin calibration by a test of
+the optical step against the inferred uniform turn $\omega$. Use the
+[comparison without the round chart](../../../../unison_weave/RESTORING.md)
+on the same Arc deliveries. Take its spread restriction and common
+within-level gains. The [homogeneous response](RESTORING.md) gives
+$2\sin(\omega/2)=\sqrt{ab}$ for drift $a$ and restoring gain $b$.
+Ask whether the optical step satisfies
+
+$$
+\delta \ge 4\sin(\omega/2)=2\sqrt{ab}.
+$$
+
+This is a proposed calibration. It includes a step of twice the
+uniform turn. It also recovers the earlier lower bound for $b=a$
+at the parameter level. The observers can bound the ratio
+$\delta/\sqrt{ab}$ without making this identification.
+
+At level 4 the lower limit on $\sqrt{ab}$ is 0.01156. The two
+columns below divide the free-width upper limits by that lower
+bound using unrounded inputs. Entries round up.
+
+| Seed | Even upper ratio | Odd upper ratio |
+| --- | --- | --- |
+| 1805 | 1.929 | 1.891 |
+| 2805 | 1.814 | 1.858 |
+| 3805 | 1.777 | 2.058 |
+| 41005 | 1.885 | 1.841 |
+
+Thus every even comparison still excludes a ratio of two. The odd
+comparison on 3805 and all comparisons at levels 2 and 3 allow it.
+These results use only the free-width window. For this calculation
+use five risks of $0.05/35$ per level on three levels and twelve sign
+tails of 0.0001 per history on twelve histories. The union bound gives
+at least 96.4% simultaneous coverage with the stated assumptions.
+The [calculation](../../../../unison_weave/test_weave_restoring.py)
+checks receiver pairs and record digests before taking ratios.
+The earlier result using the pin calibration retains its own scope.
+
+The optical conversion, unaliased hand branch and common frequency are essential
 premises. Different clock couplings, moving stations, a time-dependent
 optical conversion and a response to a transported standard require
 their own predictions. These records exclude the stated use of the
