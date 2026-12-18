@@ -1,17 +1,18 @@
 # Research studies on reciprocal seam v6
 
-[The law](../README.md) · [Specification](../SPEC.md) · [Scorecard](../SCORECARD.md) · [OpenWave](../openwave/README.md)
+[The law](../README.md) · [Specification](../SPEC.md) · [Dynamics](../dynamics.py) · [Scorecard](../SCORECARD.md) · [OpenWave](../openwave/README.md)
 
-This directory holds nine runnable studies on the deposited Level 1 through Level 4 echosahedral spheres (`80` to `5,120` cells). Every study specifies the questions it tests (`1 · Substrate`, `2a · Observer measurements`, `2b · Emergent consensus universe`), pairs each reading with discriminating controls on the same geometry, and deposits a JSON receipt.
+This directory holds ten runnable studies on the deposited Level 1 through Level 4 echosahedral spheres (`80` to `5,120` cells). Every study specifies the questions it tests (`1 · Substrate`, `2a · Observer measurements`, `2b · Emergent consensus universe`), pairs each reading with discriminating controls on the same geometry, and deposits a JSON receipt.
 
-## Particle and dynamics studies
+## Unified static law and particle dynamics studies
 
 | Folder | Questions | Target property | Control | Receipt |
 | :--- | :--- | :--- | :--- | :--- |
+| [combined/](combined/README.md) | `1`, `2a`, `2b` | Unified `1024`-dim CPTP carrier, L1–L3 settling (`0` 6-sched mismatches), combined `1260`-dim L2 pentagon at frozen `(r=1, μ_0=1.25, g_0=1, λ_cyc=1)` with no-signalling, `SU(3)` flux confinement, `320/320` static `H_mouth`, and pure-fermion 3f baryon bulk decoding | `μ_0=0` gap control, `C1` load-evening-only baryon, `M1` local color Casimir, `λ_cyc=0` mouth sum, and bare 1f screen spike | [receipt.json](combined/receipt.json) |
 | [dirac/](dirac/README.md) | `1`, `2a` | Curved-sphere spin-1/2 Wilson–Dirac spectrum on Levels 1–4 | Zero spin connection and `v5` `15/16` enrollment | [receipt.json](dirac/receipt.json) |
 | [holography/](holography/README.md) | `2a`, `2b` | Per-observer 3+1D normal-translation decoding of $J_0$, $:\!\phi\psi\!:$, and 3-point vertices | `m=2` Yukawa gap, bare single-cell $\psi$, and $e^{-i L H^3}$ Gaussianizer | [receipt.json](holography/receipt.json) |
 | [mass/](mass/README.md) | `1`, `2a` | Dynamical mass from $+\mu_0(\hat n_x - \bar n)^2$ and electroweak Meissner splitting on $\mathbb{C}^3 \oplus \mathbb{C}^2$ | Symmetric phase $\mu_0 \le \mu_c$ (`M = 0`) and split-doublet control | [receipt.json](mass/receipt.json) |
-| [families/](families/README.md) | `1`, `2a` | Oriented cyclic `(0 → 1 → 2)` Floquet splitting of the 3D `G/4` tilt band and Jarlskog CP invariant | Simultaneous sum and T-even palindromic Trotter (`prop:cyclic`) | [receipt.json](families/receipt.json) |
+| [families/](families/README.md) | `1`, `2a` | Oriented cyclic `(0 → 1 → 2)` splitting of the 3D `G/4` tilt band and Jarlskog CP invariant | Simultaneous sum and T-even palindromic Trotter (`prop:cyclic`) | [receipt.json](families/receipt.json) |
 | [plaquettes/](plaquettes/README.md) | `1`, `2a` | Cyclic pentagon+hexagon `U(1)` gauge+matter dynamics on a Level 2 9-cell patch | `v5` acyclic spanning tree and Branch 2 global `U(1)` matter | [receipt.json](plaquettes/receipt.json) |
 
 ## Observer-record foundation verifications
@@ -25,7 +26,7 @@ This directory holds nine runnable studies on the deposited Level 1 through Leve
 
 ## Unclosed research questions
 
-1. **Unified interacting evolution:** Combining spinor hopping, load-evening interaction, oriented cyclic gateway steps, and cyclic gauge backreaction into one interacting many-body solver on Level 2–3 is unclosed.
-2. **Branch 1 vs. Branch 2 electrodynamics:** Compact 2+1D `U(1)` gauge links (Branch 1) confine beyond an exponential Polyakov scale $\xi \sim e^{c\beta/2}$, whereas decoding the 3+1D photon from conserved boundary currents $J_\mu$ (Branch 2) gives an unconfined `1/r` Coulomb law directly. A multi-plaquette `SU(3) × U(1)` comparison on Level 2–3 is needed to commit one branch.
-3. **Quantitative 3+1D stable-particle masses and chiral anomalies:** Deriving quantitative lepton and quark mass ratios and interacting decay widths inside the 3+1D holographic bulk from the `(2, 2, 2)` and `(1, 2, 3)` mouth distribution is untested.
-4. **Interacting gravity backreaction (`G1–G6`):** Linking the vacuum horizon area law and modular first law to interacting proper-area response at fixed proper volume across moving observers is untested.
+1. **Full-sphere non-Abelian simulation:** Extending the exact `1,260`-dim combined Level 2 pentagon and four-cell `SU(3)_c` checks to coupled `SU(3)_c × SU(2)_L × U(1)_Y` dynamics across all five exterior modes and three families on an entire Level 2–4 sphere requires tensor-network or GPU collider methods.
+2. **Scale running from finite spheres to Level 202:** Finite-sphere readings on Levels 1–4 probe UV cell-scale couplings (`g_0 = 1.0`, `sin^2 θ_W = 3/8`). Measuring infrared running of $\alpha_{\mathrm{em}}$, $\sin^2\theta_W$, and the QCD string tension toward Level 202 is unclosed.
+3. **Quantitative 3+1D stable-particle masses and mixing:** Deriving quantitative lepton and quark mass ratios (`1 : 207 : 3477`, nucleon masses `938.3 / 939.6 MeV`) and CKM/PMNS angles inside the 3+1D holographic bulk from the `(2, 2, 2)` and `(1, 2, 3)` mouth distribution is untested.
+4. **Interacting gravity backreaction (`G1–G6`):** Linking the vacuum horizon area law and modular first law to independent ruler/clock calibration and interacting proper-area response at fixed proper volume across moving observers is untested.
