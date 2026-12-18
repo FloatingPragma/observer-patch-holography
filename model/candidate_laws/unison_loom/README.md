@@ -229,6 +229,21 @@ common rate still fits charges and singles. The records
 leave the timing within each write, elapsed proper time
 and a charge-specific rest energy open.
 
+## Does a hand read the energy of the charge?
+
+The [carried signs](HAND_SOURCE.md) distinguish a change
+of electric energy that leaves every electric and loop
+meter unchanged. The longitudinal drift lies between
+0.307 and 0.396 under the stated calibration. Zero
+additional local cost per vacancy or double still fits.
+A price with no effect on a detector remains unrestricted.
+
+In the other direction the [electric reports](HAND_RECOIL.md)
+limit the extra impulse from a proposed exchange of two
+hand charges to below 0.090 ordinary units on L2. This
+assumes independent reset hands and no compensation for
+the additional charge.
+
 ## Can a sender identify a reply?
 
 **Yes for a load transfer.** On L2-7093 home 0 recorded a
@@ -532,4 +547,5 @@ lake env lean ../model/candidate_laws/unison_loom/ClockRoutes.lean
 lake env lean ../model/candidate_laws/unison_loom/PhaseCopies.lean
 lake env lean ../model/candidate_laws/unison_loom/FourHomes.lean
 lake env lean ../model/candidate_laws/unison_loom/ElectricTrack.lean
+lake env lean ../model/candidate_laws/unison_loom/HandSource.lean
 ~~~
