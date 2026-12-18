@@ -34,6 +34,9 @@ def test_held_drive_difference_and_updates():
     delta = tape["lo"]-tape["hi"]
     full, rivals, scale = gd.pair(info, dict(lo=delta, hi=np.zeros_like(delta)), d)
     assert len(full) == 3*gd.WINDOW
+    for other in rivals.values():
+        np.testing.assert_array_equal(full[:2], other[:2])
+        assert np.linalg.norm(full[2]-other[2]) > 0
     # Held-response derivative from the retarded Green function of each mode.
     k = d["k"]
     angle = 2*np.arcsin(H*k/2)
@@ -69,4 +72,5 @@ def test_data_likelihood_and_saved_scores():
             assert row["gain"] == pytest.approx(saved[label][kind]["gain"])
             assert row["gain"] == pytest.approx((2*row["fitted"]-1)*row["kl"])
             for c, data in row["thresholds"].items():
+                assert data["observed"] == saved[label][kind]["thresholds"][c]["observed"]
                 assert data == pytest.approx(saved[label][kind]["thresholds"][c], abs=1e-9)
