@@ -14,6 +14,16 @@ field evolution.
 
 ## What can each observer see?
 
+**Can an observer recognize the same sky later?**
+On all four 320-home histories a second electric meter
+[matches the early pattern](MOMENTS.md) without transfer
+addresses. On 80 homes one of four matches. The recorded
+transfers predict the change between windows. The longer
+series shows excess scatter. Two signed contributions give
+a [relative distance test](MOMENT_RANGE.md) under a supplied
+response. A common expansion remains invisible without an
+independent ruler. [Replay the skies](MOMENTS.md#replay-the-skies).
+
 **How far apart could the same two partners have been?**
 On L2-6093, homes 313 and 318 record changes in both
 directions. In a comoving reading with decreasing or
