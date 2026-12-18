@@ -12,6 +12,29 @@ field evolution.
 · [Entropy and the same transfer](CUT.md) · [Three entropy contrasts](ROW.md) · [Lean proof](Cut.lean)
 · [Eight deliveries](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-loom)
 
+## What can each observer see?
+
+**The records support a growing survey. Physical expansion remains open.**
+On each 320-home settlement, observer 0 can trace three origins
+through all four comparison stations by local version 23 and all
+320 by version 38. This [direct reconstruction](INSIDE_OUT.md)
+uses the order of commitments alone. It needs no surface field.
+
+The [second route](SKY.md) gives the observer a scalar wave on a
+three-dimensional ball. Use two angular bands and a chosen optical
+clock. The electric and loop instruments agree within the measured
+errors on both a flat and an expanding de Sitter chart. The data
+distinguish the loop force. They leave the geometry open.
+
+[Step through the journals](SKY.md#step-through-an-observers-history)
+· [Viewer preview](loom_reader.png)
+· [Modular hand clock](MODULAR_CLOCK.md)
+· [Quiet current and driven response](WINDOWS.md)
+· [Expansion limits](EXPANSION.md)
+· [Can a second echo return?](ECHO_BUDGET.md)
+· [A gravity comparison](SKY.md#step-6--a-physical-discriminator-for-gravity)
+· [Finite implications in Lean](SkyReadings.lean)
+
 ## Can the observers use a relativistic field?
 
 **Yes for two smooth angular bands with a calibrated drive.**
@@ -209,10 +232,12 @@ python -B -m "$r.row"
 python -B -m "$r.comparison"
 python -B -m "$r.radial"
 for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels slow_band carrier plane gravity_direct gravity_depth gravity_entropy \
-    clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage
+    clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage \
+    inside_out modular_clock expansion sky sky_current windows residual echo_budget
 do
     python -B -m "$r.$task"
 done
+python -B -m "$r.sky_view" loom-observer.html
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
@@ -229,4 +254,6 @@ lake env lean ../model/candidate_laws/unison_loom/GravityEntropy.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalPull.lean
 lake env lean ../model/candidate_laws/unison_loom/RangeGeometry.lean
 lake env lean ../model/candidate_laws/unison_loom/Relativistic.lean
+lake env lean ../model/candidate_laws/unison_loom/ModularClock.lean
+lake env lean ../model/candidate_laws/unison_loom/SkyReadings.lean
 ~~~

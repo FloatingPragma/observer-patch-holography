@@ -1,0 +1,41 @@
+{
+  "matched": {
+    "gamma": 3.0045489158058696,
+    "remaining": 0.04956110551827357,
+    "first_range_limit": 0.024780552759136786,
+    "first_flight_limit": 0.016918149215448663,
+    "static_rate_13": 2.1770219306206896e-17
+  },
+  "l1_low": {
+    "gamma": 2.597786894812218,
+    "remaining": 0.07443813547969949,
+    "first_range_limit": 0.037219067739849745,
+    "first_flight_limit": 0.029777001695823598,
+    "static_rate_13": 4.308948655460242e-15
+  },
+  "noncentral_traces": 1051,
+  "example": {
+    "origin": 119,
+    "sign": 1,
+    "matches": [
+      [
+        2,
+        11,
+        20
+      ],
+      [
+        3,
+        12,
+        21
+      ]
+    ]
+  },
+  "static_gamma_ceiling": 0.08825504775488721,
+  "fraction": 0.029373809589389146,
+  "waiting_control": {
+    "range_at_first_send": 0.012390276379568393,
+    "first_spare": 0.9752194472408632,
+    "second_spare": 0.024780552759136786,
+    "second_end": 1.6131647366763869e-25
+  }
+}

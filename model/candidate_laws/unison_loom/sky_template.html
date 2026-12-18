@@ -1,0 +1,148 @@
+<!doctype html>
+<!-- Loom sky -->
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inside a Loom journal</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f4ee;color:#122f37;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1160px;padding:32px 36px;margin:auto}
+header{border-bottom:1px solid #b6c3bf;padding-bottom:17px}
+h1{font:normal clamp(32px,4vw,50px)/1.08 Georgia,serif;margin:12px 0;letter-spacing:-1px}
+h2{font-size:18px;margin:0 0 6px}
+.kicker{font-weight:650;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#086e66}
+p{margin:5px 0;max-width:870px}
+.filters,.three,.stats{display:grid;gap:15px;grid-template-columns:1.15fr 1fr 1.7fr 1fr}
+.filters{margin:18px 0}
+label,small,summary{font-size:14px;font-weight:500}
+select,button{font:inherit;color:inherit;background:#fffefa;border:1px solid #99aba8;border-radius:5px;padding:9px;cursor:pointer}
+button{min-width:39px;line-height:1}
+button:disabled{opacity:.38}
+select{width:100%;margin-top:5px}
+.play{display:flex;gap:12px;align-items:center}
+input{flex:1;min-width:0;accent-color:#09776b}
+output{font-variant-numeric:tabular-nums;font-weight:600;min-width:170px}
+.stage{margin:16px 0;padding:22px 24px;background:#092632;color:#fcfbf2;border-radius:12px}
+.three{grid-template-columns:repeat(3,minmax(0,1fr));text-align:center}
+.three h2{font-size:17px;font-weight:550}
+canvas{width:100%;display:block;aspect-ratio:2;cursor:crosshair}
+.three p{font-size:13px;color:#bed3d4}
+.scale{display:flex;align-items:center;justify-content:center;gap:9px;margin:17px 0 0;font-size:13px;flex-wrap:wrap}
+.bar{background:linear-gradient(90deg,#1379b8,#9adbe2,#faf7dc,#e6a75d,#bd472c);width:130px;height:8px;border-radius:5px}
+.stats{grid-template-columns:repeat(5,1fr);font-size:13px;color:#405d60;margin:20px 0}
+.stats>div{border-top:2px solid #93ada8;padding-top:9px}
+strong{display:block;font-size:21px;font-weight:550;color:#132f37;font-variant-numeric:tabular-nums}
+aside{border-left:3px solid #ba7335;padding:1px 0 1px 14px}
+details{margin-top:17px;font-size:14px}
+summary{cursor:pointer;color:#086e66;font-weight:650}
+code{overflow-wrap:anywhere}
+@media(max-width:720px){main{padding:19px 16px}.filters,.stats{grid-template-columns:1fr 1fr;gap:10px}
+.three{grid-template-columns:1fr}.three canvas{max-width:320px;margin:auto}.stage{padding:18px 12px}.play{flex-wrap:wrap;gap:7px}output{min-width:100%}.scale{font-size:12px}.bar{width:76px}}
+</style></head>
+<body><main>
+<header><div class="kicker">OPH &nbsp; / &nbsp; Unison Loom &nbsp; / &nbsp; Observer records</div>
+<h1>Inside a Loom journal</h1>
+<p>Step through a settled history. Two instruments describe the same directions around the observer. Change the clock to see how much depth the interpretation assigns to those readings.</p></header>
+<div class="filters">
+<label>Settlement<select id="run"></select></label>
+<label>Receiver<select id="home"></select></label>
+<label>Optical time assumption<select id="clock"><option value="modular">Shared modular parameter</option><option value="slow">One e-fold per hand turn</option><option value="flat">Flat, equal steps</option></select></label>
+<label>Cut span<select id="span"><option value="1">1 write</option><option value="2" selected>2 writes</option><option value="4">4 writes</option></select></label>
+</div>
+<div class="play"><output id="count" for="time"></output>
+<button id="prev" aria-label="Previous write">←</button>
+<input type="range" id="time" aria-label="Last active origin write in the cut" min="2" max="87" value="12">
+<button id="next" aria-label="Next write">→</button></div>
+<div class="stage">
+<div class="three">
+<div><h2>Electric reading</h2><canvas width="576" height="288" id="electric" aria-label="Full sky of electric measurements"></canvas><p id="etext"></p></div>
+<div><h2>Loop prediction</h2><canvas width="576" height="288" id="loops" aria-label="Full sky from the other instrument"></canvas><p id="ltext"></p></div>
+<div><h2>Difference</h2><canvas width="576" height="288" id="diff" aria-label="Sky of standardized differences"></canvas><p id="dtext"></p></div>
+</div>
+<div class="scale"><span id="minus"></span><span class="bar"></span><span id="plus"></span><span>for both readings &nbsp; · &nbsp; Difference from −3 to +3 σ</span></div>
+</div>
+<div class="stats">
+<div>Reference count<strong id="version"></strong><span id="basis"></span></div>
+<div>Last packet<strong id="receipt"></strong>Receiver’s delivery version</div>
+<div>Assigned hand time<strong id="hand"></strong>Modular units at origin</div>
+<div id="radius"></div>
+<div>Direction in the chart<strong id="direction"></strong>Choose a point on either sky</div>
+</div>
+<aside><h2>Depth is conditional</h2><p id="caution"></p></aside>
+<details><summary>How to read this comparison</summary>
+<p>Each oval covers all directions in a common orientation. Both receivers use the same verified active records. Switching receiver changes when the data arrive. The reference count adds the longest contact distance to the origin write. An active hash commits to earlier reports without revealing them. The viewer reads the complete packets delivered after settlement. The chart gives no independent displacement or measured change of viewpoint.</p>
+<p>The first map uses closing readings. The second uses transfers and the magnetic loop reports. Both use the opening contrast and the same two angular bands. The last map divides the difference by its predicted detector error. Colours rescale with each cut. Neighbouring pixels share data.</p>
+<p>The hand phase is calibrated on the four smaller histories with a reference weight ratio of three. The first two optical conventions supply an expanding chart. No particle detector, measured expansion or gravitational response is implied.</p>
+<p>SHA-256 of the agreed active record<br><code id="sha"></code></p></details>
+<noscript>Enable JavaScript to use the local viewer.</noscript>
+</main><script>
+const data=/* RECORDS */null;
+const $=id=>document.getElementById(id);
+if(!data){document.querySelector('main').textContent='This is the viewer template. Run the Loom sky_view module to embed verified deliveries.';}
+else {
+const run=$('run'),home=$('home'),slider=$('time'),span=$('span'),clock=$('clock');
+const charts=['electric','loops','diff'].map($);
+for(const key in data.records)run.add(new Option(key,key));
+run.value='L2-7093';
+function homes(){
+ home.replaceChildren();
+ for(const [i,r] of data.records[run.value].receivers.entries())home.add(new Option('Home '+r.receiver,i));
+}
+homes();
+const colors=[[19,121,184],[154,219,226],[250,247,220],[230,167,93],[189,71,44]];
+const vec=(u,v)=>{const lat=2*Math.asin(Math.max(-1,Math.min(1,v/Math.SQRT2)));
+ const lon=Math.PI*u/Math.sqrt(Math.max(1e-14,1-v*v));
+ const x=Math.cos(lon)*Math.cos(lat),y=Math.sin(lon)*Math.cos(lat),z=Math.sin(lat);
+ return [Math.sqrt(3)*x,Math.sqrt(3)*y,Math.sqrt(3)*z,Math.sqrt(15)*x*y,Math.sqrt(15)*y*z,Math.sqrt(15)*z*x,
+ Math.sqrt(15)/2*(x*x-y*y),Math.sqrt(5)/2*(3*z*z-1),lon,lat];};
+const pixels=[],W=charts[0].width,H=charts[0].height;
+for(let j=0;j<H;j++)for(let i=0;i<W;i++){
+ const u=(2*i+1)/W-1,v=1-(2*j+1)/H;
+ if(u*u+v*v<=1)pixels.push([4*(j*W+i),vec(u,v)]);
+}
+function dot(a,b){let y=0;for(let i=0;i<8;i++)y+=a[i]*b[i];return y;}
+let u=0,v=0,signals;
+function readout(){
+ const h=vec(u,v),deg=x=>Math.round(x*180/Math.PI)+'°';
+ $('direction').textContent=deg(h[8])+' / '+deg(h[9]);
+ for(let i=0;i<3;i++)$(['etext','ltext','dtext'][i]).textContent=dot(signals[i],h).toFixed(3)+(i===2?' σ':' units');
+ for(const canvas of charts){
+ const ctx=canvas.getContext('2d');ctx.putImageData(canvas.frame,0,0);
+ ctx.beginPath();ctx.arc((1+u)*W/2,(1-v)*H/2,8,0,Math.PI*2);ctx.strokeStyle='#072b36';ctx.lineWidth=5;ctx.stroke();
+ ctx.lineWidth=2;ctx.strokeStyle='white';ctx.stroke();
+ }}
+function render(){
+ const info=data.records[run.value],n=Number(span.value),receiver=info.receivers[home.value],g=data.gamma[clock.value];
+ slider.max=info.t;slider.min=n;
+ const t=Number(slider.value),i=t-n,cut=info.cuts[clock.value][n];
+ $('count').textContent='Origin write '+t+' of '+info.t;
+ $('prev').disabled=t===n;$('next').disabled=t===info.t;
+ $('version').textContent=t+receiver.lag;
+ $('basis').textContent=t+receiver.lag<=info.t?'All origins in ancestry':'Projected beyond active stop';
+ $('receipt').textContent=receiver.seal-1;
+ $('hand').textContent=(t*data.phase/Math.log(3)).toFixed(3);
+ $('radius').innerHTML=g?'Assigned radius<strong>'+Math.tanh(n*g/2).toFixed(6)+' R</strong>R is the assumed horizon':'Assigned radius<strong>'+n/2+'</strong>Light travel in write units';
+ $('sha').textContent=info.sha;
+ $('caution').textContent=g?'This clock choice assigns a growth factor of '+Math.exp(g).toFixed(3)+' per active write. The same records also support a flat display. A longer survey reaches farther even without expansion.':'This display uses equal optical intervals and no expansion. It uses exactly the same measurements as the expanding displays.';
+ const a=cut.electric[i],b=cut.loops[i];
+ signals=[a,b,a.map((x,j)=>(x-b[j])/cut.sigma[i])];
+ const range=Math.max(Math.hypot(...a),Math.hypot(...b),.001)*2.3;
+ $('minus').textContent='−'+range.toPrecision(3);$('plus').textContent='+'+range.toPrecision(3);
+ charts.forEach((c,j)=>{
+ const frame=c.getContext('2d').createImageData(W,H),d=frame.data,scale=j===2?3:range;
+ for(const [p,h] of pixels){
+ const f=Math.max(0,Math.min(3.999999,2+2*dot(signals[j],h)/scale)),k=Math.floor(f);
+ for(let a=0;a<3;a++)d[p+a]=colors[k][a]*(1-f+k)+colors[k+1][a]*(f-k);
+ d[p+3]=255;}
+ c.frame=frame;
+ });readout();
+}
+for(const c of charts)c.addEventListener('pointerdown',event=>{
+ const r=c.getBoundingClientRect(),a=2*(event.clientX-r.left)/r.width-1,b=1-2*(event.clientY-r.top)/r.height;
+ if(a*a+b*b<=1){u=a;v=b;readout();}
+});
+run.onchange=()=>{homes();render();};home.onchange=clock.onchange=span.onchange=slider.oninput=render;
+$('prev').onclick=()=>{slider.stepDown();render();};$('next').onclick=()=>{slider.stepUp();render();};
+render();
+}
+</script></body></html>
