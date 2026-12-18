@@ -12,6 +12,8 @@ The evidence is one recorded primary pass of the reciprocal seam law, job `20261
 
 ## A field measurement on a reconstructed chart
 
+On a [five-station guide](transport/README.md) a single negative charge can cross a route outside every plane in the surveyed display. One binary detector question, chosen before release, lets the stations steer the mean terminal reading in three directions. The test uses fresh replicas. The archived shot fails the opening condition. Motion outside a guide and a proper ruler remain open.
+
 One home can compare [two recorded programmes](common/settled/raytensor/returnpair/README.md) without knowing their angles. The joint returns and a local record clock give a three-space, one-time de Sitter representation. The [cost of waiting for a net return](common/settled/raytensor/returnpair/SCALAR.md) reproduces the separated conformal scalar kernel on its spacelike domain. A [two-dimensional section and signed depth labels](common/settled/raytensor/returnpair/DEPTH.md) predict eight off-section readings. The test identifies a pair statistic. It leaves independent local field measurements, their ordering and the correspondence to the OPH face patch open.
 
 ## A velocity in metres per second
