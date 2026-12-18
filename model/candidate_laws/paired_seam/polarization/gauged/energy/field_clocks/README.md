@@ -14,6 +14,11 @@ The [work comparison](WORK.md) asks what the neutral clock
 can predict about adding a charged occupation. It includes a
 separate test of motion around the face.
 
+When the [second loop also moves](RELEASE.md), a single
+mean rate can fail. The detector separates two sources with
+the same initial clock reading. Keeping the separate rates
+predicts the difference.
+
 ~~~sh
 python -m model.candidate_laws.paired_seam.polarization.gauged.energy.field_clocks
 python -m model.candidate_laws.paired_seam.polarization.gauged.energy.field_clocks --level 1 --records

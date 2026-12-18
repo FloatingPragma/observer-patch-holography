@@ -12,6 +12,7 @@ from ..settling.process import check, settle, start
 from ..settling.words import carrier
 from .experiment import survey
 from .law import MATCHED, faces
+from .release import release
 from .weigh import comparison
 
 
@@ -24,6 +25,7 @@ def challenge(net, repair, verbose):
     if verbose:
         row["history"] = history
     if repair.coupling:
+        row["two_faces"] = release(net, final, repair)
         row["weigh"] = comparison(net, final, repair, faces(net)[0], verbose=verbose)
         row["transport"] = report(net, final, repair, field_kernel=MATCHED, verbose=verbose)
     return row
