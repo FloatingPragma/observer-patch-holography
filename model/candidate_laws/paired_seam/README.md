@@ -6,8 +6,56 @@ Together they give a clock reading and a cost of separating the two signs.
 Observers on a pentagon and a hexagon can test that cost without fitting it again.
 In the [version with local conversion](#counting-pairs) the same comparison
 uses only occupation counts and gives the creation cost of two held signs.
+The [local clock comparisons](local_clock/README.md) test what a remote
+observer can recover. In a separate ordered version of the law, a third
+home separates the imbalance cost from the electric cost. A fourth home
+tests the result.
+The [path with a prepared field](flux_path/README.md) tests what holds
+the opposite signs together in the continuous law. It gives a charge
+separation threshold and a local frequency test, with a counterexample
+to stability across matter sectors.
+The [Wilson comparison](wilson/README.md) puts a conversion clock
+on the spin transport used by the archived Reciprocal Seam v6. It tests recovery
+of a supplied parity coupling and checks a proposed interaction
+on a four-component cell.
+The [port polarization law](polarization/README.md) replaces the
+supplied coupling with a neutral register at each home. On four
+spheres the observers can weigh an added fermion or a missing one
+in a prepared ground sector. The choice of electromagnetic axis
+and preparation from a random start remain open.
+The [cyclic link extension](polarization/gauged/README.md) tests
+the signed charge and the persistence of a moving deficit.
+In the [neutral release](polarization/gauged/BALANCED.md) all four
+deficits can move. Two neutral sectors isolate the weak contribution
+to the energy cost without a stationary charge at the source.
+In the [three-clock comparison](polarization/gauged/timing/README.md)
+the fifth component times the release. Each home changes its own
+appointment. The three clocks can run at different rates.
+The [electric cost comparison](polarization/gauged/lapse/README.md)
+tests a change to the interaction that lets the neutral clock
+respond to a charged source.
+In the [local energy experiment](polarization/gauged/energy/README.md)
+three clocks separate four contributions to the source even at
+fixed flux. A second detector compares this reading with the
+frequencies and spin information that survive release.
+The [local settling rule](polarization/gauged/energy/settling/README.md)
+starts the clocks from one changed home. In a
+[five-home test](polarization/gauged/energy/settling/movement/ring/README.md)
+the observers predict how often a vacancy will match its launch
+preparation two contacts away. Routing the compensating flux
+differently can suppress this match. The comparisons monitor the
+surroundings throughout the release.
+The [field interaction](polarization/gauged/energy/field_clocks/README.md)
+lets the observers predict a pulse in both directions.
+[Two spinning probes](polarization/gauged/energy/field_clocks/signal/HANDS.md)
+resolve an interval with its duration withheld. In a separate
+[charged comparison](polarization/gauged/energy/field_clocks/signal/SPECTRUM.md)
+the neutral readings predict a spectral line. Letting both
+spins turn distinguishes electric transport from a global
+charge label.
 
-This is an experimental law alongside [Reciprocal Seam v5](../reciprocal_seam_v5/README.md).
+Paired Seam is under investigation. The reference law is
+[Unison Arc](../unison/round_screen/README.md). These measurements apply only to Paired Seam.
 The results below are finite implications and calculated outcome probabilities.
 The preparations, detector settings and common start and stop of each batch
 are supplied. The clock reads a phase. Identifying that phase with proper
@@ -29,8 +77,9 @@ The seed is 2026120113 in release `20261203-electric-seams-v1`.
 The level 1 input has SHA-256
 `7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e`.
 The loader checks the digest on each level. The calculations use neither
-archived detector outcomes nor a Collider run of this law. The complete
-spheres at levels 1 through 4 enter the wiring and odd-cycle checks only.
+archived detector outcomes nor a Collider run of this law. In this first
+command the complete spheres at levels 1 through 4 enter only the
+wiring and odd-cycle checks. Each linked experiment gives its own command.
 
 ## 1 · Substrate
 

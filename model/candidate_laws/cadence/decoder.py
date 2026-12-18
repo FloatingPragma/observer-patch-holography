@@ -67,6 +67,24 @@ def _ordered_wick_moment(
     return mean_v, se_v
 
 
+def _corner_frame(values: np.ndarray, vectors: np.ndarray) -> np.ndarray:
+    """Fix the axes of each repeated mode using only the recorded corner order."""
+    frame = np.empty_like(vectors)
+    for group in np.split(np.arange(len(values)), np.flatnonzero(np.diff(values) > 1e-10) + 1):
+        # Project corner unit vectors onto the remaining subspace. Work in
+        # its coordinates so only a small number of columns need updating.
+        residual = vectors[:, group].copy()
+        for column in group:
+            norms = np.sum(residual**2, axis=1)
+            pivot = np.flatnonzero(norms >= norms.max() - 1e-10)[0]
+            if norms[pivot] < 1e-10:
+                raise ValueError("Unresolved journal corner frame")
+            direction = residual[pivot] / np.sqrt(norms[pivot])
+            frame[:, column] = residual @ direction
+            residual -= np.outer(frame[:, column], direction)
+    return frame
+
+
 def build_dual_operators_from_topo(topo: dict) -> dict:
     """Build dual-corner Laplacian, areas A_face, exact oriented seam-corner curl C_inc (D C_inc = 0),
     semi-orthogonal seam-to-mode map P_s2m, and spectral sphere X_f strictly from journal-reconstructed `topo`.
@@ -102,6 +120,7 @@ def build_dual_operators_from_topo(topo: dict) -> dict:
     inv_sqrt_A = 1.0 / np.sqrt(A_face)
     M_sym = (inv_sqrt_A[:, None] * M_ct) * inv_sqrt_A[None, :]
     w_vals, V_sym = eigh(M_sym)
+    V_sym = _corner_frame(w_vals, V_sym)
     X_f = V_sym[:, 1:4].copy()
     X_f /= np.linalg.norm(X_f, axis=1, keepdims=True)
     e0 = np.ones((F, 1)) / math.sqrt(float(np.sum(A_face)))
@@ -532,6 +551,16 @@ def decode_proposition_cut_six_from_dops(dops: dict) -> dict:
     }
 
 
+def field_checks(decoded):
+    """Keep the original two numerical criteria separate from exact replay."""
+    channels = decoded["three_plus_one_d_holographic_channels_and_bulk_depth"]
+    areas = decoded["growing_ball_holographic_shannon_MI_area_law"]
+    return {
+        "short_chord": 0.80 < channels["lemma_ratio_bb_over_8pi2_aa2_short_chord"] < 1.25,
+        "antipodal_area": areas["antipodal_obsB_corr_MI_vs_boundary_area"] > 0.94,
+    }
+
+
 def decode_pure_1bit_experiment_from_arrays(
     clicks_phi_pm1: np.ndarray,
     Y_phi: np.ndarray,
@@ -634,8 +663,8 @@ def decode_pure_1bit_experiment_from_arrays(
     ab_orth = float(np.max(np.abs(abb[:5])) / math.sqrt(max(float(np.mean(aaa[:5] * bba[:5])), 1e-15)))
 
     # Proposition inside-sky (i)-(iii) on the exact same held-out 1-bit residuals!
-    north = X_f[:, 2] > 0.0
-    south = ~north
+    north = X_f[:, 2] > 1e-10
+    south = X_f[:, 2] < -1e-10
     mb_mid = (D_ch >= 0.55) & (D_ch < 0.95)
     g_north = float(np.mean(G_emp[np.outer(north, north) & mb_mid]))
     g_south = float(np.mean(G_emp[np.outer(south, south) & mb_mid]))
@@ -671,7 +700,7 @@ def decode_pure_1bit_experiment_from_arrays(
     for fl_lbl, fl_val in (("raw_floor_1e6", 1e-6), ("finite_sample_floor_1e3", 1e-3)):
         r_ls, rms_ls = [], []
         for pole in pent_poles:
-            hemi = np.flatnonzero(X_f @ X_f[pole] > 0.0)
+            hemi = np.flatnonzero(X_f @ X_f[pole] > 1e-10)
             cos_th = np.clip(X_f[hemi] @ X_f[pole], 0.0, 1.0)
             v_all = V_low @ V_low[hemi, :].T
             v_all /= np.sqrt(np.sum(A_face[:, None] * (v_all ** 2), axis=0))[None, :]
@@ -707,9 +736,9 @@ def decode_pure_1bit_experiment_from_arrays(
         return float(0.5 * (ld_a + ld_b - ld_f) - 0.5 * len(cap_idx) * len(out_idx) / n_samp)
 
     p0_pole = int(pent_poles[0])
-    dots_0 = X_f @ X_f[p0_pole]
+    dots_0 = np.round(X_f @ X_f[p0_pole], 10)
     pB_pole = int(np.argmin(dots_0))
-    dots_B = X_f @ X_f[pB_pole]
+    dots_B = np.round(X_f @ X_f[pB_pole], 10)
     cos_cuts = [0.85, 0.70, 0.55, 0.40, 0.20, 0.0, -0.20, -0.40, -0.55, -0.70, -0.85]
     # Matched-sample independent thermal null control (same sample size n_te, diagonal uncorrelated outcomes)
     rng_null = np.random.default_rng(1234)

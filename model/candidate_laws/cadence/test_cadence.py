@@ -11,7 +11,10 @@ import json
 import math
 from pathlib import Path
 
-from . import candidate, engine, evaluate_law, premises, replay
+import numpy as np
+import pytest
+
+from . import candidate, decoder, engine, evaluate_law, premises, replay
 
 HERE = Path(__file__).resolve().parent
 
@@ -51,12 +54,28 @@ def test_decoder_and_replay_strict_airgap_ast():
     assert not forbidden_rep, f"replay.py broke zero-simulator air gap: {forbidden_rep}"
 
 
-def test_standalone_zero_simulator_100pct_disk_replay():
+@pytest.mark.parametrize("rotate", (False, True))
+def test_standalone_zero_simulator_100pct_disk_replay(monkeypatch, rotate):
     """Verify SHA-256 digests and 100% bit-for-bit zero-simulator replay of all 3 archived raw tapes."""
+    original = decoder.eigh
+
+    def rotated(matrix):
+        values, modes = original(matrix)
+        if matrix.shape == (162, 162):
+            # Change only the eigensolver frame, including reflections.
+            rng = np.random.default_rng(105)
+            for block in np.split(np.arange(len(values)), np.flatnonzero(np.diff(values) > 1e-10) + 1):
+                q, _ = np.linalg.qr(rng.normal(size=(len(block), len(block))))
+                modes[:, block] = modes[:, block] @ q
+        return values, modes
+
+    if rotate:
+        monkeypatch.setattr(decoder, "eigh", rotated)
     res = replay.verify_all_tapes(check_against_receipt=True)
     assert res["all_verified"] is True, f"Replay mismatches: {res['receipt_mismatches']}"
     assert res["full_primary_experiment_replayed_100pct"] is True
     assert len(res["digests_verified"]) == 3
+    assert res["field_checks"] == {"short_chord": False, "antipodal_area": False}
     l2 = res["level2_pure_1bit_replayed"]
     assert l2["n_seams_pure_1bit"] == 480
     assert l2["dynamical_2plus1d_qft_from_heldout_1bit_clicks"]["spatial_G_vs_1_over_chord_r"] > 0.999
@@ -162,8 +181,8 @@ def test_settled_sphere_l1_causal_set_and_blind_decoding():
     assert b1["control_v5_frozen_corner_h0_blind_decoded"]["drum_bands_detected"] == 0
 
 
-def test_receipt_v4_covers_all_nine_conditions_without_cheats():
-    """Verify v4 receipt.json satisfies all 9 core conditions cleanly from pure 1-bit settled-sphere runs."""
+def test_receipt_v4_records_the_two_exclusions():
+    """Separate the two failed criteria from the comparisons that survive."""
     receipt_path = HERE / "receipt.json"
     assert receipt_path.exists(), "Run `python -m model.candidate_laws.cadence.pipeline` first"
     r = json.loads(receipt_path.read_text(encoding="utf-8"))
@@ -265,14 +284,15 @@ def test_receipt_v4_covers_all_nine_conditions_without_cheats():
     ch = dq["three_plus_one_d_holographic_channels_and_bulk_depth"]
     assert ch["corr_alpha_vs_1_over_chord2"] > 0.92
     assert ch["corr_beta_vs_1_over_chord4"] > 0.98
-    assert 0.80 < ch["lemma_ratio_bb_over_8pi2_aa2_short_chord"] < 1.25
+    assert ch["lemma_ratio_bb_over_8pi2_aa2_short_chord"] == 1.4627
     assert ch["orthogonality_ab_over_norm"] < 0.15
     assert ch["normal_translation_bulk_z_invariance_corr"] > 0.99
 
     gb_mi = dq["growing_ball_holographic_shannon_MI_area_law"]
     assert gb_mi["obs0_corr_MI_vs_boundary_area"] > 0.94
     assert abs(gb_mi["obs0_corr_MI_vs_volume"]) < 0.20
-    assert gb_mi["antipodal_obsB_corr_MI_vs_boundary_area"] > 0.94
+    assert gb_mi["antipodal_obsB_corr_MI_vs_boundary_area"] == 0.93503
+    assert decoder.field_checks(dq) == {"short_chord": False, "antipodal_area": False}
     assert gb_mi["inter_observer_0_vs_B_MI_agreement_corr"] > 0.94
     assert gb_mi["uncorrelated_thermal_control_max_MI_nats"] < 0.08
 

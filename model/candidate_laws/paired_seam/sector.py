@@ -40,14 +40,20 @@ class Pair:
     """One fundamental and one dual on a path or a closed face, identity spin transport.
 
     The two positions and the flux across the cut determine every link by Gauss.
-    In an open path the exterior links carry zero. The on-site constant 2K is removed.
+    In an open path the exterior links carry a fixed background, zero by default.
+    Remove the reference field cost and the on-site constant 2K.
     """
 
-    def __init__(self, law, block, n, *, closed, same_sign=False):
+    def __init__(self, law, block, n, *, closed, same_sign=False, background=0):
         if not isinstance(n, int) or n < (3 if closed else 2):
             raise ValueError("No simple path or face of this size")
         self.n, self.closed, self.block = n, closed, block
         self.law, self.q = law, law.charge(block)
+        if type(background) is not int or abs(background) > law.modulus // 2:
+            raise ValueError("Expected a centred background reading")
+        if closed and background:
+            raise ValueError("A face already has a dynamical cut register")
+        self.background = background
         self.width = law.modulus if closed else 1
         self.shape = n, n, self.width
         self.size = n * n * self.width
@@ -57,13 +63,13 @@ class Pair:
             (self.a[:, None] <= links).astype(int) - (self.b[:, None] <= links)
         )
         half = law.modulus // 2
-        self.flux = (raw + half) % law.modulus - half
+        self.flux = (raw + background + half) % law.modulus - half
         self.h = self._operator(same_sign)
 
     def _operator(self, same_sign):
         law = self.law
         diagonal = float(law.imbalance) * (self.a != self.b)
-        diagonal += law.electric * np.sum(self.flux**2, axis=1) / 2
+        diagonal += law.electric * np.sum(self.flux**2 - self.background**2, axis=1) / 2
         rows, cols, values = [], [], []
 
         def connect(source, target, amplitude):

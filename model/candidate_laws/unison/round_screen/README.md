@@ -19,6 +19,16 @@ On Level 3, seed 4804, 1,280 homes on 642 corners completed 195 active writes. H
 3. **After writes 173, 177, 181, 185 and 189.** Send differential probes. Home 15 replies on receipt. Home 0 detects the answers at 179, 183, 187, 191 and 195. Muting reply five removes the final detection. Times on the proposed logarithmic clock fit a de Sitter echo law closely. The same five trips take exactly six ordinary writes. With angles from earlier pulses the constant-duration model gives smaller one-way phase errors. [Sequence](RADAR.md) · [Two local clocks](NEIGHBOURS.md) · [Width and timer control](WIDTH.md)
 4. **At the stop.** An adjacent-rate clock would need an extra reading. Its final value is missing. A closing-pin estimate uses different information. [Meter limits](SERIES_MEMORY.md) · [Repeat and late false detections](QUIET.md)
 
+The [muted control](records/series/muted.json) stores the
+325 changed readings as flat indices and values relative to
+the active tape. The log and hand readings coincide. The
+[replay](series.py) rebuilds the commitments and checks both
+receivers against the original digests. A fresh simulation
+checks its own commitments. Floating point rounding can
+change its digest. The test compares every fresh detector
+entry at absolute tolerance $10^{-12}$ and requires the
+same decisions at the same local counts.
+
 ## What the premises support
 
 | Question | Scope on this construction |

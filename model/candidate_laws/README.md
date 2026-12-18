@@ -54,6 +54,7 @@ The Hush coin sampler models pair averages with Gaussian errors. It cannot serve
 | --- | --- |
 | [Cadence](cadence/SPEC.md) | [Settling and acquisition](cadence/engine.py) · [Decoder](cadence/decoder.py) · [Replay](cadence/replay.py) |
 | [Phase Ledger](phase_ledger/README.md) | [Law](phase_ledger/SPEC.md) · [Experiment record](phase_ledger/receipt.json) |
+| [Paired Seam](paired_seam/README.md) | [Preparation from one home](paired_seam/polarization/gauged/energy/settling/README.md) · [Vacancy transport with a monitored exterior](paired_seam/polarization/gauged/energy/settling/movement/ring/README.md) |
 | [Chime](chime/README.md) | [Comparison circuit](chime/SPEC.md) · [Field limit](chime/FIELD.md) |
 | [Chime II](chime_v2/README.md) | [Independent record check](chime_v2/WITNESS.md) · [Finite depth test](chime_v2/BAND.md) |
 | [Reciprocal Seam v5](reciprocal_seam_v5/README.md) | [Reference specification](reciprocal_seam_v5/SPEC.md) for the model command line |

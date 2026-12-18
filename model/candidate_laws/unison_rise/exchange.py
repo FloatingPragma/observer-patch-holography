@@ -164,6 +164,11 @@ def run(name, limit, save=False):
             folder / "field.npz", **{k: v for k, v in data.items() if k != "lab"}
         )
         np.savez_compressed(folder / "lab.npz", lab=data["lab"], **book)
+    return report(log, data, book, limit)
+
+
+def report(log, data, book, limit):
+    """Reconstruct both readings and their receipts from one versioned exchange."""
     info, delivered, _, first = observer.delivered(
         log, data, book, 0, corner_bundle=True
     )

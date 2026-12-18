@@ -97,8 +97,18 @@ def test_five_pairs_one_history():
     for k in ["end_ratio", "local", "early", "narrow", "writes"]:
         for a, d in zip(r["forecast"][k], live["forecast"][k], strict=True):
             np.testing.assert_allclose(a["pairs"], d["pairs"], atol=1e-9)
-    disabled = series.acquire(mute=True)
-    assert disabled["receipts"] == saved(series)["muted"]["receipts"]
+    # Check every byte of the deposited control by both receiver seals.
+    # A fresh floating point simulation can round a pointer differently.
+    muted = saved(series)["muted"]
+    control, tape, book = series.muted_record()
+    for name, who in (("home", 0), ("relay", radar.B)):
+        delivered = observer.delivered(control, tape, book, who, corner_bundle=True)
+        assert delivered[3] == muted["receipts"][name]
+    disabled = series.acquire(mute=True, reference=tape)
+    for key in ("emit", "receive", "turn", "back", "shots", "passes", "strict"):
+        assert disabled[key] == muted[key]
+    for key in ("tx", "rx"):
+        np.testing.assert_allclose(disabled[key], muted[key], atol=1e-9, rtol=0.)
     assert disabled["back"] == live["back"][:-1]
     assert disabled["turn"] == live["turn"][:-1]
     assert len(disabled["receive"]) > len(disabled["turn"]) + 1
