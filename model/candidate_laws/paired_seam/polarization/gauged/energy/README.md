@@ -25,6 +25,13 @@ normal ordered extension a home sampled near minimum energy
 favours counter three. The report repeats the weighing in that
 sector and on a weaker coupling that favours two.
 
+A [measured contact pass](settling/README.md) prepares these
+two sectors from a local imbalance on the four complete
+spheres. In that experiment the receivers keep the filled
+background. They [infer the cost](settling/BANK.md) of an
+unknown parity change at a neighbour, even after losing the
+spin information needed to identify the change.
+
 These are finite calculations of outcome probabilities. The
 experiment weighs a signed change of preparation. An isolated
 particle at rest, an electron identification and a relation to
