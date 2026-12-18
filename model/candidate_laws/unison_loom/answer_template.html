@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom · Two replies to home 26</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:1080px;margin:auto;background:#f6f5ef;color:#15333f;font:16px/1.48 system-ui;padding:24px}
+header,nav,.flex{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{font-weight:650;font-size:13px;letter-spacing:.05em;padding-bottom:10px;border-bottom:1px solid #c7d2ce}
+h1,h2{font:normal 30px/1.1 Georgia,serif;letter-spacing:-.03em;margin:0 0 12px}
+h1{font-size:clamp(37px,5vw,55px);margin-top:22px}
+p{margin:6px 0 16px}
+nav{justify-content:flex-start;margin:18px 0 14px}
+button{cursor:pointer;font:inherit;color:inherit;background:white;padding:7px 13px;border:1px solid #a5b7b4;border-radius:7px}
+button:hover{background:#edf4f1}
+button[aria-pressed=true]{background:#144a50;color:white}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+article,main{background:white;padding:19px 22px;border-radius:12px;border:1px solid #cad6d2;min-width:0}
+svg{display:block;width:100%;max-height:380px}
+text{font:600 16px system-ui;fill:#163845;text-anchor:middle}
+#mode,.note{font-size:14px;color:#50676b}
+#mode{border-radius:4px;background:#ebf3ee;padding:4px 9px;color:#155d54;font-weight:bold}
+#mode.changed{background:#fff0dd;color:#8c3706}
+.choices{display:grid;gap:6px;margin:12px 0}
+.choices button{text-align:left;display:flex;justify-content:space-between;gap:7px;font-size:15px}
+.choices button[aria-pressed=true]{background:#aa421c;border-color:#aa421c}
+#result{font-weight:600;border-top:1px solid #d8dfdb;margin-top:12px;padding-top:13px}
+small{font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+td,th{padding:7px 3px;text-align:right;border-bottom:1px solid #d8dfdb}
+td:first-child,th:first-child{text-align:left}
+article p:last-child,main p:last-child{margin-bottom:0}
+article button{font-size:14px}
+#clock{padding:10px 14px;background:#eef4f2;border-left:3px solid #246f68}
+@media(max-width:730px){body{padding:13px}.grid{grid-template-columns:1fr}article,main{padding:14px}nav button{padding:7px 9px;font-size:14px}.choices button{font-size:14px}h2{font-size:26px}}
+</style>
+<header><span>OPH &nbsp; / &nbsp; UNISON LOOM</span><span>L2-6093 &nbsp; · &nbsp; 320 homes</span></header>
+<h1>Two replies to home 26</h1>
+<p>A double left home 26 and came back. Ten writes after the first launch, a double took the same six contacts in reverse. Which decisions could change the reading at home 26?</p>
+<nav><button id="first">Writes 3–6</button><button id="second">Writes 13–15</button><button id="reset">Restore record</button><span id="mode"></span></nav>
+<div class="grid">
+<main>
+<svg id="loop" viewBox="0 0 420 350" role="img" aria-label="The six homes and the decisions carrying a double to home 26"></svg>
+<p class="note">Arrows show a double reaching the next home. Numbers beside them give the decision order. The last arrow shows the incoming comparison. Positions illustrate the route only.</p>
+</main>
+<main>
+<h2>Change a decision</h2>
+<p class="note">Each button reverses the allocation if the pair has an odd total. A later decision can become irrelevant.</p>
+<div class="choices" id="bits"></div>
+<div id="result" aria-live="polite"></div>
+<p id="explain" class="note"></p>
+</main>
+</div>
+<div class="grid">
+<article>
+<h2>Can the meters recognize them?</h2>
+<p>Mean outward electric readings at both ends. The last column excludes both trips and all of their opening and closing readings.</p>
+<table><thead><tr><th>Home</th><th>Starting term</th><th>Outside trips</th></tr></thead><tbody id="electric"></tbody></table>
+<p class="note">The starting term is one minus the initial load. Changes of load can bias this estimate. The indicated errors describe meter noise only. Home numbers identify where to read.</p>
+</article>
+<article>
+<h2>Time the two journeys</h2>
+<div class="flex"><button id="fixed">One fixed instant</button><button id="split">Separate send and receive</button></div>
+<p id="clock" aria-live="polite"></p>
+<p class="note">Along the first route the second visits come <span id="gaps"></span> writes later. In the fixed model each earlier sender needs a period at least as long as the next. Going all the way around forces equality.</p>
+</article>
+</div>
+<article><h2>The hands read during these trips</h2>
+<table><thead><tr><th>Origin</th><th>Read at</th><th>Write</th><th>Periods</th><th>Sign</th><th>P(+)</th></tr></thead><tbody id="signs"></tbody></table>
+<p class="note">The probabilities use the independent L1 calibration. These three outcomes alone leave the whole phase interval open. Changing a decision above recomputes only the loads. The signs in this table always belong to the recorded trips.</p></article>
+<p class="note">A retrospective comparison from matching deliveries at 0 and 319. The analysis checks all 32 choices per trip. Only one setting per trip was recorded. The comparison leaves the propagation speed, physical expansion and gravity open.</p>
+<script>
+const data=LOOM_ANSWER_DATA, el=id=>document.getElementById(id);
+let which=0,mask=0;
+function mark(name,value){el(name).setAttribute("aria-pressed",value)}
+const pos={};
+data.ring.trips[0].path.slice(0,6).forEach((h,j)=>{
+ const a=j*Math.PI/3;pos[h]=[210+153*Math.sin(a),175-139*Math.cos(a)];
+});
+function render(){
+ mark("first",which===0);mark("second",which===1);
+ const trip=data.ring.trips[which],r=trip.cases[mask],P=trip.path;
+ el("mode").textContent=mask?"Alternative loads":"Recorded loads";
+ el("mode").className=mask?"changed":"";
+ let svg='<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1c807c"/></marker></defs>';
+ for(let j=0;j<6;j++){
+  const [x,y]=pos[P[j]],[u,v]=pos[P[j+1]],k=32/Math.hypot(x-u,y-v),on=j===5?r.incoming[1]===2:r.crossings[j];
+  svg+='<line x1="'+(x+k*(u-x))+'" y1="'+(y+k*(v-y))+'" x2="'+(u+k*(x-u))+'" y2="'+(v+k*(y-v))+'" stroke-width="5" '+(on?'stroke="#1c807c" marker-end="url(#arrow)"':'stroke="#c8d0cc" stroke-dasharray="6 4"')+'/>';
+  svg+='<text x="'+(210+.40*(x+u-420))+'" y="'+(180+.40*(y+v-350))+'">'+(j===5?'Read':j+1)+'</text>';
+  svg+='<circle cx="'+x+'" cy="'+y+'" r="25" stroke="#1e5255" stroke-width="2" fill="'+(P[j]===26?'#c4ece4':P[j]===30?'#f9dbb1':'white')+'"/><text x="'+x+'" y="'+(y+6)+'">'+P[j]+'</text>';
+ }
+ svg+='<text x="210" y="167">26 reads</text><text x="210" y="196" style="font-size:24px">'+r.incoming[1]+'</text>';
+ el("loop").innerHTML=svg;
+ for(let j=0;j<5;j++){
+  const b=el("bits").children[j],flip=!!(mask&(1<<j));
+  b.setAttribute("aria-pressed",flip);
+  b.innerHTML='<span>'+(j+1)+' &nbsp; '+P[j]+' → '+P[j+1]+' · write '+trip.moves[j][0]+'</span><b>'+(flip?'Reversed':'Original')+'</b>';
+ }
+ el("result").textContent="Home 26 reads its own "+r.incoming[0]+" and its partner’s "+r.incoming[1]+".";
+ el("explain").textContent=mask?"The partner now brings a single. All 31 alternatives give this same incoming comparison.":"This is the only setting in which the partner brings a double.";
+}
+function select(i){which=i;mask=0;render()}
+el("first").onclick=()=>select(0);el("second").onclick=()=>select(1);el("reset").onclick=()=>select(which);
+for(let j=0;j<5;j++){const b=document.createElement("button");b.onclick=()=>{mask^=1<<j;render()};el("bits").append(b)}
+el("electric").innerHTML=data.pair.homes.map(h=>'<tr><td>'+h.home+'</td><td>'+h.initial+'</td><td>'+h.blind.mean.toFixed(3)+' ± '+h.blind.sd.toFixed(3)+'</td></tr>').join("");
+el("signs").innerHTML=data.clocks.map(c=>'<tr><td>'+[c.origin,c.end,c.write,c.age,c.plus?'+':'−',c.prob.toFixed(3)].join('</td><td>')+'</td></tr>').join("");
+el("gaps").textContent=data.ring.gaps.join(", ");
+function timing(split){
+ mark("split",split);mark("fixed",!split);
+ el("clock").textContent=split?"Separate the two endpoints in time within each appointment. The measured order then allows a radius of "+data.placement.charts["0.001"].radius.toFixed(5)+" in light-period units at log growth 0.001 per period. This illustrative scale is supplied.":"Every crossing must take zero time if a fixed instant at each endpoint serves both directions. Changing clock offsets or steady periods cannot help.";
+}
+el("fixed").onclick=()=>timing(false);el("split").onclick=()=>timing(true);
+select(0);timing(false);
+</script>
+</html>

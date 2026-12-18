@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom · The last reading</title>
+<style>
+*{box-sizing:border-box} body{background:#f5f3ee;color:#182938;margin:auto;max-width:935px;font:16px/1.5 system-ui;padding:4vw 18px}
+h1,h2,p{margin:0 0 .65em} h1{font:normal clamp(36px,6vw,56px)/1.08 Georgia,serif;letter-spacing:-1px;margin:12px 0}
+h2{font:normal 26px Georgia,serif} header{max-width:680px;margin-bottom:22px}
+small{font-weight:700;color:#476360;letter-spacing:1.8px;text-transform:uppercase;font-size:12px}
+section{border-top:1px solid #b2c1bb;padding:19px 0 10px} label{display:inline-block;font-weight:600}
+.controls{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+select,input,button{font:inherit;accent-color:#166c63}
+select,button,input[type=number]{color:inherit;background:white;border:1px solid #abb5b5;border-radius:6px;padding:6px 11px}
+input[type=number]{width:84px} input[type=range]{width:100%;margin:9px 0}
+button{cursor:pointer} button:hover{background:#e2efeb}
+#sign{font-size:21px;font-weight:600;color:#166c63}
+#compare{background:#e1ede8;padding:18px;border-radius:7px;margin:12px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+svg{width:100%;display:block} #curve{background:white;border-radius:7px}
+.meter{height:14px;background:#e1dfd8;border-radius:3px;margin:5px 0 13px}
+.meter div{background:#226f69;border-radius:3px;height:100%}
+#later{background:#ab5436} #times{font-variant-numeric:tabular-nums}
+@media(max-width:650px){.grid{grid-template-columns:1fr;gap:6px}.controls{gap:9px}}
+</style>
+<header><small>Unison Loom &nbsp; / &nbsp; eight settled histories</small>
+<h1>The last reading</h1>
+<p>Each home records one final sign after the last repair. Select a receiver and vary the clock advance during delivery. Its recorded sign stays fixed.</p>
+<div class="controls"><label>History <select id="history"></select></label>
+<label>Home <input id="home" type="number" min="0" value="42" step="1"></label>
+<button id="example">Show a final reset</button></div></header>
+<section><h2 id="owner"></h2>
+<p id="events"></p>
+<div class="grid"><div>
+<svg id="curve" viewBox="0 0 402 210" role="img" aria-label="Probability of the recorded sign against the number of additional turns in twelfths"></svg>
+<label for="advance">Extra clock increments <output id="count"></output></label>
+<input type="range" min="0" max="24" value="22" step="1" id="advance">
+<div class="controls"><button id="zero">Stop after repair</button><button id="actual">Use all writes</button></div>
+</div>
+<div><div id="compare" aria-live="polite"><div id="sign"></div><div id="score"></div></div>
+<p id="note"></p>
+<p>One increment rotates the calibrated hand by π/6. The home can compare its own recorded outcome with these probabilities. One sign cannot measure a unique duration.</p></div></div>
+</section>
+<section id="ranging"><small>Proposed comparison · no echo in the archive</small>
+<h2>Would the distance grow?</h2>
+<div class="grid"><div><p id="times"></p>
+First echo<div class="meter"><div id="first"></div></div>
+Later echo<div class="meter"><div id="later"></div></div>
+<label>Example <select id="chart"><option value="3">Expanding</option><option value="2">Steady</option></select></label>
+</div><p>Imagine home 0 can send a pulse to 16 and receive an immediate reflection. Both charts allow the actual transfers and final signs if relays may wait. Here we supply the same initial distance of 0.01 light periods. The expanding example grows by a factor of exp(0.001) per period.</p></div></section>
+<script>
+const data=LOOM_SEAL_DATA, $=id=>document.getElementById(id), key=()=>$('history').value;
+for(const k of Object.keys(data.clock)) $('history').add(new Option(k,k));
+$('history').value='L2-8093';
+function echo(){
+ const m=data.wait[key()]; $('ranging').hidden=!m;
+ if(!m)return;
+ const q=m.charts[Number($('chart').value)], [a,b]=q.hypothetical_echo;
+ $('times').textContent='At opening and '+m.writes+' periods later, the predicted round trips take '+a.toFixed(6)+' and '+b.toFixed(6)+' periods. Change '+((q.ratio-1)*100).toFixed(2)+'%.';
+ $('first').style.width=(a*4000)+'%';$('later').style.width=(b*4000)+'%';
+}
+function show(reset){
+ const d=data.clock[key()], home=$('home');
+ home.max=d.rows.length-1;
+ const i=Math.min(d.rows.length-1,Math.max(0,Math.round(Number(home.value)||0)));
+ if(reset)home.value=i;
+ const [,start,seal,plus,a,x,y]=d.rows[i], D=seal-d.writes;
+ if(reset)$('advance').value=D;
+ const n=Number($('advance').value);
+ $('owner').textContent=key()+' · Home '+i;
+ $('events').textContent=(start?'Last reset at write '+start:'Opening preparation')+' · Last repair '+d.writes+' · Seal '+seal+' · '+D+' delivery writes';
+ const prob=u=>{const t=(d.writes-start+u)*Math.PI/6, p=a+x*Math.cos(t)+y*Math.sin(t);return Math.min(1,Math.max(0,plus?p:1-p))};
+ $('count').textContent=n;
+ $('sign').textContent='Recorded '+(plus?'plus':'minus');
+ $('score').textContent='Probability at '+n+' increments = '+(100*prob(n)).toFixed(2)+'%';
+ $('note').textContent='At zero the probability is '+(100*prob(0)).toFixed(2)+'%. With all '+D+' increments it is '+(100*prob(D)).toFixed(2)+'%. A full turn takes 12 increments.';
+ const X=u=>48+14*u, Y=u=>170-148*prob(u);
+ let svg='<g font-family="system-ui" font-size="13" fill="#3b5558">';
+ for(let p of [0,.5,1])svg+='<text x="4" y="'+(175-148*p)+'">'+100*p+'%</text><path stroke="#d2ddda" d="M48 '+(170-148*p)+'h336"/>';
+ for(let u of [0,6,12,18,24])svg+='<text x="'+X(u)+'" y="194" text-anchor="middle">'+u+'</text>';
+ svg+='<polyline fill="none" stroke="#166c63" stroke-width="3" points="'+Array.from({length:241},(_,j)=>X(j/10)+','+Y(j/10)).join(' ')+'"/>';
+ svg+='<path d="M'+X(n)+' 22V170" stroke="#ab5436" stroke-dasharray="4 4"/><circle r="6" fill="#ab5436" cx="'+X(n)+'" cy="'+Y(n)+'"/></g>';
+ $('curve').innerHTML=svg;echo()
+}
+$('history').onchange=()=>{const d=data.clock[key()];$('home').value=d.forbidden[0]??0;show(true)};
+$('example').onclick=()=>{$('history').value='L2-8093';$('home').value=42;show(true)};
+$('home').onchange=()=>show(true);$('advance').oninput=()=>show(false);
+$('zero').onclick=()=>{$('advance').value=0;show(false)};$('actual').onclick=()=>show(true);
+$('chart').onchange=echo;show(true);
+</script></html>
