@@ -85,6 +85,13 @@ detectable. These results apply to the specified placements of a
 free turn. They do not exclude other clocks or a much weaker
 response.
 
+### Can a traveller keep the difference?
+
+The [round-trip comparison](REUNION.md) applies both candidate
+rates along a charge's recorded route and at the departure home.
+The [hand memory test](HAND_MEMORY.md) checks which information
+can survive a measurement between those two meetings.
+
 ## Reproduce the comparisons
 
 From the repository root, with NumPy, SciPy and pytest installed,

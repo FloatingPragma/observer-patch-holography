@@ -255,6 +255,14 @@ test on 8,414 signs](OVERLAP_CLOCK.md) leaves the connection
 to local clock rates open. Relative entropy and physical energy
 also need an independent calibration.
 
+**What can a returning charge tell its owner?**
+Across [407 returns](REUNION.md) the electric meters resolve a
+pooled difference between the statistical rates along the route
+and at home. The ordinary hand [resets between readings](HAND_MEMORY.md).
+The signs leave the corresponding proper time open. A comparison
+of two isolated hands would test the accumulated difference at
+the same home.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
