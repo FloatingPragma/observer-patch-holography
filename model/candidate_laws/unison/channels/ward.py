@@ -89,6 +89,28 @@ def readings(address):
     return log, plan, y.transpose(0, 2, 1)
 
 
+def bands(edges, k, modes):
+    """Resolve the open upper boundary on the archived level-three graph."""
+    low = (1 <= k) & (k < 4)
+    # Eigensolvers can return the exact 4 just below the cutoff. Only
+    # exclude a rounded-down mode after checking an integer eigenvector.
+    for j in np.flatnonzero(np.abs(k - 4) < 1e-10):
+        v = modes[:, j]
+        scaled = 3 * v / np.max(np.abs(v))
+        witness = np.rint(scaled).astype(np.int64)
+        degree = np.bincount(edges.ravel(), minlength=len(v))
+        adjacent = np.zeros_like(witness)
+        u, w = edges.T
+        np.add.at(adjacent, u, witness[w])
+        np.add.at(adjacent, w, witness[u])
+        # L = D - A and M = D/6, so Lv = 4Mv iff Dv = 3Av.
+        if (np.max(np.abs(scaled - witness)) > 1e-9
+                or not np.array_equal(degree * witness, 3 * adjacent)):
+            raise ValueError("unresolved mode at the open band boundary")
+        low[j] = False
+    return low, k >= 7
+
+
 def run():
     sets = [readings(key) for key in (3, "repeat", "prospective")]
     log = sets[0][0]
@@ -97,7 +119,7 @@ def run():
     edges, area = memory.chart(log)[:2]
     k, V, _ = conditioning.modes(log)
     F = V / np.sqrt(area[:, None])
-    lo, hi = (1 <= k) & (k < 4), k >= 7
+    lo, hi = bands(edges, k, F)
     edge = flux(edges, area, F[:, lo], F[:, hi])
     error = np.max(abs(edge - (k[lo, None] - k[None, hi])))
     if error > 1e-10:

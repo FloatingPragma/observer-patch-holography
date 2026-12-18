@@ -10,6 +10,10 @@ With an opening pulse, [25 of 26 eligible profiles persisted](PERSISTENCE.md). W
 
 [Forecast reader](coherence.py) · [Angular comparison](continuity.py) · [Tests](test_coherence.py) · [Fluctuation strengths](FLUCTUATION.md) · [Motion](PACKET.md) · [Geometry controls](MATCHED.md) · [Likelihood of the recorded reports](LIKELIHOOD.md)
 
+The [no-pulse clock comparison](identification/README.md) learns a local response from one settlement per level. Two disjoint sets of 1,281 corners each recover all 1 to 32 write intervals in the three level 4 tests. The same reader at one home loses this accuracy. The duration in proper time remains open.
+
+The [uniform restoring comparison](identification/RESTORING.md) measures both directions of the scalar response. Its inferred turn per hand radian is smaller at level 4 than at levels 2 and 3. The installed pin accounts for the result within the measured bounds.
+
 ## 1 · Settlement
 
 The [AWS experiment](campaign.py) runs four seeds on each complete sphere from 20 to 5,120 homes. It uses the kernel at `ffcc2590b73eaf3fc0d8cb3f7b0852180a7b5357`. One momentum impulse of 2¹⁸ enters the first corner of home 0 during the first active pass. Loads and ballots are sampled. All attempts are retained. Settlement requires agreed absence of a vacancy or a double. Changing the allowed order of disjoint repairs is checked on every pass. Home 0 and the last home have distinct local arrival records and reconstruct the same active digest. This is a simulated instrument, with continuous meter sampling.

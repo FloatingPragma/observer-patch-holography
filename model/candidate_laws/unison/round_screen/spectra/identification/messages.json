@@ -1,0 +1,1064 @@
+{
+  "law": "Unison Arc",
+  "training": {
+    "pulse": {
+      "run": "L3-1804",
+      "manifest": "6ab1bb7427de80cc02afb685a51916252eeb505e809931b1df8eaef32314a904",
+      "receivers": [
+        0,
+        1279
+      ],
+      "active": "86430966d1bdbca9b6660fcb5a991511fbd424d87634d3d5781a27245027c161",
+      "writes": 220
+    },
+    "quiet": {
+      "run": "L3-1804",
+      "manifest": "6d8508571c5ff6276ebf40485f3cdf34c00ad234a27ca5faa3d897a5e58d806d",
+      "writes": 220,
+      "receivers": [
+        0,
+        1279
+      ],
+      "active": "7229fa1f70316aed869ef476bf54fbe58643d5a7737fe77a01dfcbfc9c99ec56"
+    },
+    "drive": 262144.0
+  },
+  "series": "0544b2e4e0e866b981848cef6cc0ac3b320ff4704310899ee4fd67d2e7bcb27f",
+  "repeats": "b5eff0f4530543c8902ed595118e97076fc2b88cdfdb7389651c9d4788c94352",
+  "bookings": {
+    "active": {
+      "active": "3e12919b4bcbf2fc4c30784c4f860d35c8068d57d33c8ae37f4f5126e9a385f6",
+      "writes": 195,
+      "samples_sha256": "a95b5ee54b715a487a41c02b3a1e597f07aac1fba8cef8a22efb6ca1ff8d3cd2",
+      "home": {
+        "delay": 2,
+        "threshold": 20906.094645954454,
+        "hits": [
+          179,
+          183,
+          187,
+          191,
+          195
+        ],
+        "peak_error": 51.04897560636891,
+        "sent": [
+          174,
+          178,
+          182,
+          186,
+          190
+        ],
+        "previous_count": 5,
+        "previous_extra": [],
+        "old_threshold_hits": [
+          180,
+          184,
+          188,
+          192
+        ],
+        "clock": [
+          {
+            "age": 83,
+            "error": 12.544619939304738,
+            "margin": 1186.070290628295
+          },
+          {
+            "age": 87,
+            "error": 57.583204509037316,
+            "margin": 2059.551152658778
+          },
+          {
+            "age": 91,
+            "error": 37.05867553022005,
+            "margin": 436.4469973982524
+          },
+          {
+            "age": 95,
+            "error": 13.5253622812901,
+            "margin": 908.3524333490321
+          },
+          {
+            "age": 99,
+            "error": 7.769405039058758,
+            "margin": 869.7983642581902
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 77,
+            "error": 17.963714763531662,
+            "margin": 1012.830871702479
+          },
+          {
+            "age": 81,
+            "error": 8.255835213177487,
+            "margin": 729.0819620861643
+          },
+          {
+            "age": 85,
+            "error": 34.668034959968004,
+            "margin": 1202.7485612121984
+          },
+          {
+            "age": 89,
+            "error": 55.95145774954148,
+            "margin": 1664.7441208684875
+          },
+          {
+            "age": 93,
+            "error": 20.171966232360393,
+            "margin": 856.0169181696912
+          }
+        ],
+        "matches": true
+      },
+      "relay": {
+        "delay": 2,
+        "threshold": 326.65772884304056,
+        "hits": [
+          176,
+          180,
+          184,
+          188,
+          192
+        ],
+        "peak_error": 37.227131801449445,
+        "sent": [
+          177,
+          181,
+          185,
+          189,
+          193
+        ],
+        "previous_count": 5,
+        "previous_extra": [],
+        "old_threshold_hits": [
+          176,
+          180,
+          184,
+          188,
+          192
+        ],
+        "clock": [
+          {
+            "age": 80,
+            "error": 7.73145418952102,
+            "margin": 412.91386814151235
+          },
+          {
+            "age": 84,
+            "error": 3.394149409131129,
+            "margin": 337.72477925114606
+          },
+          {
+            "age": 88,
+            "error": 13.048741164064673,
+            "margin": 371.97395383311044
+          },
+          {
+            "age": 92,
+            "error": 23.073128912024572,
+            "margin": 498.6563919099247
+          },
+          {
+            "age": 96,
+            "error": 28.50000419390235,
+            "margin": 197.5644436417278
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 80,
+            "error": 7.73145418952102,
+            "margin": 412.91386814151235
+          },
+          {
+            "age": 84,
+            "error": 3.394149409131129,
+            "margin": 337.72477925114606
+          },
+          {
+            "age": 88,
+            "error": 13.048741164064673,
+            "margin": 371.97395383311044
+          },
+          {
+            "age": 92,
+            "error": 23.073128912024572,
+            "margin": 498.6563919099247
+          },
+          {
+            "age": 96,
+            "error": 28.50000419390235,
+            "margin": 197.5644436417278
+          }
+        ],
+        "matches": true
+      }
+    },
+    "muted": {
+      "active": "a290bd73815af98f22a4b64836dd07520e2d4eff542749eedf4d020324c01964",
+      "writes": 195,
+      "samples_sha256": "cec9eff47e43e13ec9f0ace42a24bedd5b27fe112c7da6c2d20741ce9ad4ef55",
+      "home": {
+        "delay": 2,
+        "threshold": 20906.094645954454,
+        "hits": [
+          179,
+          183,
+          187,
+          191
+        ],
+        "peak_error": 51.04897560636891,
+        "sent": [
+          174,
+          178,
+          182,
+          186,
+          190
+        ],
+        "previous_count": 4,
+        "previous_extra": [],
+        "old_threshold_hits": [
+          180,
+          184,
+          188,
+          192
+        ],
+        "clock": [
+          {
+            "age": 83,
+            "error": 12.544619939304738,
+            "margin": 1186.070290628295
+          },
+          {
+            "age": 87,
+            "error": 57.583204509037316,
+            "margin": 2059.551152658778
+          },
+          {
+            "age": 91,
+            "error": 37.05867553022005,
+            "margin": 436.4469973982524
+          },
+          {
+            "age": 95,
+            "error": 13.5253622812901,
+            "margin": 908.3524333490321
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 77,
+            "error": 17.963714763531662,
+            "margin": 1012.830871702479
+          },
+          {
+            "age": 81,
+            "error": 8.255835213177487,
+            "margin": 729.0819620861643
+          },
+          {
+            "age": 85,
+            "error": 34.668034959968004,
+            "margin": 1202.7485612121984
+          },
+          {
+            "age": 89,
+            "error": 55.95145774954148,
+            "margin": 1664.7441208684875
+          },
+          {
+            "age": 93,
+            "error": 20.171966232360393,
+            "margin": 856.0169181696912
+          }
+        ],
+        "matches": true
+      },
+      "relay": {
+        "delay": 2,
+        "threshold": 326.65772884304056,
+        "hits": [
+          176,
+          180,
+          184,
+          188,
+          192
+        ],
+        "peak_error": 37.227131801449445,
+        "sent": [
+          177,
+          181,
+          185,
+          189
+        ],
+        "previous_count": 8,
+        "previous_extra": [
+          193
+        ],
+        "old_threshold_hits": [
+          176,
+          180,
+          184,
+          188,
+          192
+        ],
+        "clock": [
+          {
+            "age": 80,
+            "error": 7.73145418952102,
+            "margin": 412.91386814151235
+          },
+          {
+            "age": 84,
+            "error": 3.394149409131129,
+            "margin": 337.72477925114606
+          },
+          {
+            "age": 88,
+            "error": 13.048741164064673,
+            "margin": 371.97395383311044
+          },
+          {
+            "age": 92,
+            "error": 23.073128912024572,
+            "margin": 498.6563919099247
+          },
+          {
+            "age": 96,
+            "error": 28.50000419390235,
+            "margin": 197.5644436417278
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 80,
+            "error": 7.73145418952102,
+            "margin": 412.91386814151235
+          },
+          {
+            "age": 84,
+            "error": 3.394149409131129,
+            "margin": 337.72477925114606
+          },
+          {
+            "age": 88,
+            "error": 13.048741164064673,
+            "margin": 371.97395383311044
+          },
+          {
+            "age": 92,
+            "error": 23.073128912024572,
+            "margin": 498.6563919099247
+          }
+        ],
+        "matches": true
+      }
+    },
+    "6804": {
+      "active": "c07b13a43a14f94e6f4006aecdc36b571e787b1833e8bfe8e9bfcedcc213882b",
+      "writes": 191,
+      "samples_sha256": "fbc7fb5503d58ba0f31052894c1a03fbbcb0facc4da324af7333e820ad695675",
+      "home": {
+        "delay": 2,
+        "threshold": 20906.094645954454,
+        "hits": [
+          179,
+          183,
+          187,
+          191
+        ],
+        "peak_error": 68.99749057956979,
+        "sent": [
+          174,
+          178,
+          182,
+          186,
+          190
+        ],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [
+          180,
+          184,
+          188
+        ],
+        "clock": [
+          {
+            "age": 83,
+            "error": 13.254059706236013,
+            "margin": 1186.707255304001
+          },
+          {
+            "age": 87,
+            "error": 41.24543963258032,
+            "margin": 2069.117274530239
+          },
+          {
+            "age": 91,
+            "error": 30.225874534972533,
+            "margin": 442.17808408302557
+          },
+          {
+            "age": 95,
+            "error": 17.599960953788383,
+            "margin": 903.1531843762147
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 77,
+            "error": 19.425629353219193,
+            "margin": 1001.3547171002937
+          },
+          {
+            "age": 81,
+            "error": 14.523135655164431,
+            "margin": 728.359378143542
+          },
+          {
+            "age": 85,
+            "error": 25.034739611959772,
+            "margin": 1203.111670738024
+          },
+          {
+            "age": 89,
+            "error": 41.912225086820115,
+            "margin": 1665.8215247825199
+          },
+          {
+            "age": 93,
+            "error": 20.86601074174279,
+            "margin": 856.5760583379483
+          }
+        ],
+        "matches": true
+      },
+      "relay": {
+        "delay": 2,
+        "threshold": 326.65772884304056,
+        "hits": [
+          176,
+          180,
+          184,
+          188
+        ],
+        "peak_error": 60.00776437491095,
+        "sent": [
+          177,
+          181,
+          185,
+          189
+        ],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [
+          176,
+          180,
+          184,
+          188
+        ],
+        "clock": [
+          {
+            "age": 80,
+            "error": 15.652207202849416,
+            "margin": 416.44252805527543
+          },
+          {
+            "age": 84,
+            "error": 15.59630273831111,
+            "margin": 339.44535394162403
+          },
+          {
+            "age": 88,
+            "error": 16.418532805910683,
+            "margin": 376.34184203455305
+          },
+          {
+            "age": 92,
+            "error": 21.257553336221417,
+            "margin": 486.2792141724604
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 80,
+            "error": 15.652207202849416,
+            "margin": 416.44252805527543
+          },
+          {
+            "age": 84,
+            "error": 15.59630273831111,
+            "margin": 339.44535394162403
+          },
+          {
+            "age": 88,
+            "error": 16.418532805910683,
+            "margin": 376.34184203455305
+          },
+          {
+            "age": 92,
+            "error": 21.257553336221417,
+            "margin": 486.2792141724604
+          }
+        ],
+        "matches": true
+      }
+    },
+    "7804": {
+      "active": "4c11b5e22f6915fa81e01982d215e33633ff7495d89ce595a47fd5cb0b3da071",
+      "writes": 180,
+      "samples_sha256": "d2823b5f21a12a465cce5f0b43727aef711f5f40994336f2155dc664a85efc44",
+      "home": {
+        "delay": 2,
+        "threshold": 20906.094645954454,
+        "hits": [
+          179
+        ],
+        "peak_error": 51.795401820036204,
+        "sent": [
+          174,
+          178
+        ],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [
+          180
+        ],
+        "clock": [
+          {
+            "age": 83,
+            "error": 9.4213952521696,
+            "margin": 1180.4047764643526
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 77,
+            "error": 11.824444220405544,
+            "margin": 1003.9752644830742
+          },
+          {
+            "age": 81,
+            "error": 20.557953735438325,
+            "margin": 722.3887338996049
+          }
+        ],
+        "matches": true
+      },
+      "relay": {
+        "delay": 2,
+        "threshold": 326.65772884304056,
+        "hits": [
+          176,
+          180
+        ],
+        "peak_error": 58.612626434473896,
+        "sent": [
+          177
+        ],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [
+          176,
+          180
+        ],
+        "clock": [
+          {
+            "age": 80,
+            "error": 9.805742975486014,
+            "margin": 409.6350072410309
+          },
+          {
+            "age": 84,
+            "error": 9.420555007026055,
+            "margin": 331.27696242316415
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 80,
+            "error": 9.805742975486014,
+            "margin": 409.6350072410309
+          }
+        ],
+        "matches": true
+      }
+    },
+    "8804": {
+      "active": "4943032e711ab6482b614841e0dde822b6f30ff58c44369120cffb8898bd0cdd",
+      "writes": 88,
+      "samples_sha256": "655b27873507bb5f5d67de0b20b76960a3f8d71bc74edd91ede06be2f440c3e3",
+      "home": {
+        "delay": 2,
+        "threshold": 20906.094645954454,
+        "hits": [],
+        "peak_error": 27.252589127468145,
+        "sent": [],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [],
+        "clock": [],
+        "launch_clock": [],
+        "matches": true
+      },
+      "relay": {
+        "delay": 2,
+        "threshold": 326.65772884304056,
+        "hits": [],
+        "peak_error": 42.88920742208885,
+        "sent": [],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [],
+        "clock": [],
+        "launch_clock": [],
+        "matches": true
+      }
+    },
+    "9804": {
+      "active": "1d34763d87e673c055ecaa2bdce7ed4f6d47f71baeaaac765440de26ed817c55",
+      "writes": 997,
+      "samples_sha256": "6b9b24ad728e3e9e63c36bc5c71cccfddf854ceb7a9b35aa4791cab32052e1e0",
+      "home": {
+        "delay": 2,
+        "threshold": 20906.094645954454,
+        "hits": [
+          179,
+          183,
+          187,
+          191,
+          195
+        ],
+        "peak_error": 139.55286368227098,
+        "sent": [
+          174,
+          178,
+          182,
+          186,
+          190
+        ],
+        "previous_count": 644,
+        "previous_extra": [
+          317
+        ],
+        "old_threshold_hits": [
+          180,
+          184,
+          188,
+          192,
+          196
+        ],
+        "clock": [
+          {
+            "age": 83,
+            "error": 13.07049640894718,
+            "margin": 1185.3909200339672
+          },
+          {
+            "age": 87,
+            "error": 15.008451898472847,
+            "margin": 2078.6274238046894
+          },
+          {
+            "age": 91,
+            "error": 7.25064999973577,
+            "margin": 449.89216943531306
+          },
+          {
+            "age": 95,
+            "error": 13.556919042738189,
+            "margin": 908.2108259603468
+          },
+          {
+            "age": 99,
+            "error": 25.00276348749501,
+            "margin": 857.0643229252887
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 77,
+            "error": 17.70198463444323,
+            "margin": 1010.082601818564
+          },
+          {
+            "age": 81,
+            "error": 16.324598776082645,
+            "margin": 720.5517182952884
+          },
+          {
+            "age": 85,
+            "error": 7.080637815506728,
+            "margin": 1201.7587850246214
+          },
+          {
+            "age": 89,
+            "error": 17.232545950723026,
+            "margin": 1665.465956738208
+          },
+          {
+            "age": 93,
+            "error": 11.300048090807984,
+            "margin": 862.1177301157147
+          }
+        ],
+        "matches": true
+      },
+      "relay": {
+        "delay": 2,
+        "threshold": 326.65772884304056,
+        "hits": [
+          176,
+          180,
+          184,
+          188,
+          192
+        ],
+        "peak_error": 114.88985873405113,
+        "sent": [
+          177,
+          181,
+          185,
+          189,
+          193
+        ],
+        "previous_count": 686,
+        "previous_extra": [
+          317
+        ],
+        "old_threshold_hits": [
+          176,
+          180,
+          184,
+          188,
+          192
+        ],
+        "clock": [
+          {
+            "age": 80,
+            "error": 10.903862744101204,
+            "margin": 408.16974074506095
+          },
+          {
+            "age": 84,
+            "error": 7.617835930004988,
+            "margin": 333.1041046286899
+          },
+          {
+            "age": 88,
+            "error": 24.362024582898474,
+            "margin": 364.82889345419875
+          },
+          {
+            "age": 92,
+            "error": 24.29455471163824,
+            "margin": 497.7389812053594
+          },
+          {
+            "age": 96,
+            "error": 18.138786221764043,
+            "margin": 202.50088621618414
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 80,
+            "error": 10.903862744101204,
+            "margin": 408.16974074506095
+          },
+          {
+            "age": 84,
+            "error": 7.617835930004988,
+            "margin": 333.1041046286899
+          },
+          {
+            "age": 88,
+            "error": 24.362024582898474,
+            "margin": 364.82889345419875
+          },
+          {
+            "age": 92,
+            "error": 24.29455471163824,
+            "margin": 497.7389812053594
+          },
+          {
+            "age": 96,
+            "error": 18.138786221764043,
+            "margin": 202.50088621618414
+          }
+        ],
+        "matches": true
+      }
+    },
+    "10804": {
+      "active": "acbb2c899360560a19a51803e6e89e1ea4e2cca2b272cf496a6e1a7b0484dc48",
+      "writes": 100,
+      "samples_sha256": "395cfd66984ed36aad2865cf4ec4b86af74dea9d202ec8820fa9ebeacdc9b51e",
+      "home": {
+        "delay": 2,
+        "threshold": 20906.094645954454,
+        "hits": [],
+        "peak_error": 34.97226171457293,
+        "sent": [],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [],
+        "clock": [],
+        "launch_clock": [],
+        "matches": true
+      },
+      "relay": {
+        "delay": 2,
+        "threshold": 326.65772884304056,
+        "hits": [],
+        "peak_error": 30.643567311414444,
+        "sent": [],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [],
+        "clock": [],
+        "launch_clock": [],
+        "matches": true
+      }
+    },
+    "11804": {
+      "active": "2365dfb11fc7831e55e90847b96b493d91ab48741fc17fd9e9864829d3c0e19e",
+      "writes": 166,
+      "samples_sha256": "87c6f29d9fdefa2eb72ea5982bd7a9ff23917b44bc0d01e077b901362e574b3b",
+      "home": {
+        "delay": 2,
+        "threshold": 20906.094645954454,
+        "hits": [],
+        "peak_error": 39.97451130370338,
+        "sent": [],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [],
+        "clock": [],
+        "launch_clock": [],
+        "matches": true
+      },
+      "relay": {
+        "delay": 2,
+        "threshold": 326.65772884304056,
+        "hits": [],
+        "peak_error": 34.43434657414036,
+        "sent": [],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [],
+        "clock": [],
+        "launch_clock": [],
+        "matches": true
+      }
+    },
+    "12804": {
+      "active": "c03e10acae9e091117f0dc2fcf0352cd3f26ac127b0cb882be8f3cde2c32ce19",
+      "writes": 93,
+      "samples_sha256": "b4ad5a6614315debb3873f2844a558bcbf8d0ee04bc727712b7ec415e4d63b11",
+      "home": {
+        "delay": 2,
+        "threshold": 20906.094645954454,
+        "hits": [],
+        "peak_error": 28.682779142992306,
+        "sent": [],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [],
+        "clock": [],
+        "launch_clock": [],
+        "matches": true
+      },
+      "relay": {
+        "delay": 2,
+        "threshold": 326.65772884304056,
+        "hits": [],
+        "peak_error": 29.134612947167312,
+        "sent": [],
+        "previous_count": null,
+        "previous_extra": null,
+        "old_threshold_hits": [],
+        "clock": [],
+        "launch_clock": [],
+        "matches": true
+      }
+    },
+    "13804": {
+      "active": "d0a7d1247755d8d27cae4bc630836c8a7e04eec7c43d80ea93bd37e1b0e22807",
+      "writes": 420,
+      "samples_sha256": "8d2c143d4c71535aa046c0b66612c25f7cea81fcb19a826dc0d523b063f11d43",
+      "home": {
+        "delay": 2,
+        "threshold": 20906.094645954454,
+        "hits": [
+          179,
+          183,
+          187,
+          191,
+          195
+        ],
+        "peak_error": 85.44898969464703,
+        "sent": [
+          174,
+          178,
+          182,
+          186,
+          190
+        ],
+        "previous_count": 104,
+        "previous_extra": [
+          317
+        ],
+        "old_threshold_hits": [
+          180,
+          184,
+          188,
+          192,
+          196
+        ],
+        "clock": [
+          {
+            "age": 83,
+            "error": 34.50878026921211,
+            "margin": 1181.0568820748144
+          },
+          {
+            "age": 87,
+            "error": 27.160009498485778,
+            "margin": 2072.6577148508977
+          },
+          {
+            "age": 91,
+            "error": 14.089365946178601,
+            "margin": 448.26943770400237
+          },
+          {
+            "age": 95,
+            "error": 22.553296717242336,
+            "margin": 898.2846498443218
+          },
+          {
+            "age": 99,
+            "error": 18.80639897745434,
+            "margin": 861.1546144233783
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 77,
+            "error": 4.2403208304835935,
+            "margin": 1011.0383753212059
+          },
+          {
+            "age": 81,
+            "error": 20.662954688273658,
+            "margin": 717.6152051824419
+          },
+          {
+            "age": 85,
+            "error": 34.97205981937788,
+            "margin": 1175.793625343263
+          },
+          {
+            "age": 89,
+            "error": 12.82388648279775,
+            "margin": 1659.4944429797426
+          },
+          {
+            "age": 93,
+            "error": 25.332022122434793,
+            "margin": 852.0146596587267
+          }
+        ],
+        "matches": true
+      },
+      "relay": {
+        "delay": 2,
+        "threshold": 326.65772884304056,
+        "hits": [
+          176,
+          180,
+          184,
+          188,
+          192
+        ],
+        "peak_error": 65.55890480069138,
+        "sent": [
+          177,
+          181,
+          185,
+          189,
+          193
+        ],
+        "previous_count": 109,
+        "previous_extra": [
+          317
+        ],
+        "old_threshold_hits": [
+          176,
+          180,
+          184,
+          188,
+          192
+        ],
+        "clock": [
+          {
+            "age": 80,
+            "error": 9.687702888321315,
+            "margin": 413.9122759412281
+          },
+          {
+            "age": 84,
+            "error": 17.693661069030522,
+            "margin": 339.46772814487343
+          },
+          {
+            "age": 88,
+            "error": 9.918572575099715,
+            "margin": 378.33706378464433
+          },
+          {
+            "age": 92,
+            "error": 8.546704104741133,
+            "margin": 498.4745005943051
+          },
+          {
+            "age": 96,
+            "error": 9.356472383683688,
+            "margin": 203.9596798377955
+          }
+        ],
+        "launch_clock": [
+          {
+            "age": 80,
+            "error": 9.687702888321315,
+            "margin": 413.9122759412281
+          },
+          {
+            "age": 84,
+            "error": 17.693661069030522,
+            "margin": 339.46772814487343
+          },
+          {
+            "age": 88,
+            "error": 9.918572575099715,
+            "margin": 378.33706378464433
+          },
+          {
+            "age": 92,
+            "error": 8.546704104741133,
+            "margin": 498.4745005943051
+          },
+          {
+            "age": 96,
+            "error": 9.356472383683688,
+            "margin": 203.9596798377955
+          }
+        ],
+        "matches": true
+      }
+    }
+  }
+}

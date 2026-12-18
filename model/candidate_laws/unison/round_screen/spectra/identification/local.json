@@ -1,0 +1,2036 @@
+{
+  "law": "Unison Arc",
+  "release": "a16924a79d171568b4d6d84876bbc6272068f22a7ab90d16cfe354e6851d75c8",
+  "unforced": "b993374aed660ec108de2ee7f9c03019fa8fc00ec03f03fe010230543b11d621",
+  "risk": 0.000625,
+  "levels": [
+    {
+      "level": 0,
+      "calibration": {
+        "run": "L0-1801",
+        "manifest": "b0295b1ff7254ba01648c50205fca7ca1953c27fbb6d16d1ceed4ace1741d979",
+        "writes": 6,
+        "receivers": [
+          0,
+          19
+        ],
+        "active": "2406381d9cabc6df1cd8b1131fbb31bd33b1739de03bf15c469f95c3de0eabeb",
+        "rates": [
+          {
+            "home": 0,
+            "side": {
+              "slope": 0.5368283416431905,
+              "confidence": [
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "pin": {
+              "slope": -0.013879834894255197,
+              "confidence": [
+                [
+                  null,
+                  null
+                ]
+              ]
+            }
+          },
+          {
+            "home": 19,
+            "side": {
+              "slope": 0.012673891360667138,
+              "confidence": [
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "pin": {
+              "slope": 0.010494876146794205,
+              "confidence": [
+                [
+                  null,
+                  null
+                ]
+              ]
+            }
+          }
+        ],
+        "angles": {
+          "field": 0.9940195505498954,
+          "shifted": 0.0,
+          "counted": 0.3620194659410113
+        },
+        "observations": 20
+      },
+      "tests": [
+        {
+          "run": "L0-2801",
+          "manifest": "83ee7df83ef98bfa82de8b1c63e81751787c714737ff51174771ab7807388671",
+          "writes": 2,
+          "receivers": [
+            0,
+            19
+          ],
+          "active": "b22c90dfd3b4563a6e15ce4f3cc7693fc5421ec8c2470e86ed6ac93f8412d0b1",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 1.0191328509499513,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 4.092167034762013,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 19,
+              "side": {
+                "slope": -0.010898237504098454,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.9470437091141279,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 6,
+            "scores": {
+              "field": {
+                "brier": 0.0679465630391174,
+                "log_over_constant": -1.3416909067488951
+              },
+              "shifted": {
+                "brier": 0.08335,
+                "log_over_constant": -1.4063445284140677
+              },
+              "counted": {
+                "brier": 0.03605781753711818,
+                "log_over_constant": -0.9363211385739816
+              },
+              "reversed": {
+                "brier": 0.10450986505919131,
+                "log_over_constant": -1.786347999290593
+              }
+            }
+          },
+          "middle": {
+            "observations": 0,
+            "scores": {
+              "field": null,
+              "shifted": null,
+              "counted": null,
+              "reversed": null
+            }
+          },
+          "long": {
+            "observations": 0,
+            "scores": {
+              "field": null,
+              "shifted": null,
+              "counted": null,
+              "reversed": null
+            }
+          }
+        },
+        {
+          "run": "L0-3801",
+          "manifest": "129f50f825c18adaccce4e9d83379f923fcc9f6b277856a5a0be0ad51712a1ca",
+          "writes": 5,
+          "receivers": [
+            0,
+            19
+          ],
+          "active": "1c8342ba90ab2d1c3e642fe80f79d2857a4858c3ee0b50799150cb8ebb2b9921",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.22401900626161636,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.19973125594683713,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 19,
+              "side": {
+                "slope": -0.5045947530798435,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": -0.6004754220767805,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 33,
+            "scores": {
+              "field": {
+                "brier": 0.08482831444521532,
+                "log_over_constant": -3.468747902369593
+              },
+              "shifted": {
+                "brier": 0.1888,
+                "log_over_constant": -15.858638656136105
+              },
+              "counted": {
+                "brier": 0.12324546852368029,
+                "log_over_constant": -6.901253601204015
+              },
+              "reversed": {
+                "brier": 0.34214699973427204,
+                "log_over_constant": -27.51258846547215
+              }
+            }
+          },
+          "middle": {
+            "observations": 8,
+            "scores": {
+              "field": {
+                "brier": 0.03238395305686071,
+                "log_over_constant": -1.3195928611048584
+              },
+              "shifted": {
+                "brier": 0.2487625,
+                "log_over_constant": -8.08594371425845
+              },
+              "counted": {
+                "brier": 0.08780019044941184,
+                "log_over_constant": -2.4821978341953645
+              },
+              "reversed": {
+                "brier": 0.47498241992938994,
+                "log_over_constant": -13.845277979835133
+              }
+            }
+          },
+          "long": {
+            "observations": 0,
+            "scores": {
+              "field": null,
+              "shifted": null,
+              "counted": null,
+              "reversed": null
+            }
+          }
+        },
+        {
+          "run": "L0-41001",
+          "manifest": "d7b6846fa862614583972f7b339ec97ba2f3aaece552b2a73c1182ef45a768b8",
+          "writes": 3,
+          "receivers": [
+            0,
+            19
+          ],
+          "active": "fecec7ea34aee23daa5e8cab8154691b4b9bd466c932a0d3b7515d7ffb1c823f",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.418586037047877,
+                "confidence": [
+                  [
+                    null,
+                    0.5285329146224779
+                  ],
+                  [
+                    0.5289606286891593,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.14183894595415994,
+                "confidence": [
+                  [
+                    null,
+                    2.38897546279937
+                  ],
+                  [
+                    2.4197860676661045,
+                    null
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 19,
+              "side": {
+                "slope": 0.6979862611378126,
+                "confidence": [
+                  [
+                    null,
+                    0.5826574375157714
+                  ],
+                  [
+                    0.582837374280447,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.15083299091543168,
+                "confidence": [
+                  [
+                    null,
+                    0.27425683665386913
+                  ],
+                  [
+                    0.27460148440128596,
+                    null
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 11,
+            "scores": {
+              "field": {
+                "brier": 0.08228592187782377,
+                "log_over_constant": -3.146493126642719
+              },
+              "shifted": {
+                "brier": 0.11364999999999999,
+                "log_over_constant": -3.4958111537409926
+              },
+              "counted": {
+                "brier": 0.05145359068032531,
+                "log_over_constant": -2.390701431146089
+              },
+              "reversed": {
+                "brier": 0.2430649686378043,
+                "log_over_constant": -7.1500303535062875
+              }
+            }
+          },
+          "middle": {
+            "observations": 2,
+            "scores": {
+              "field": {
+                "brier": 0.13549999102564567,
+                "log_over_constant": -0.7450312178204218
+              },
+              "shifted": {
+                "brier": 2.5000000000000045e-05,
+                "log_over_constant": -0.010025083647088573
+              },
+              "counted": {
+                "brier": 0.01668682255623161,
+                "log_over_constant": -0.27663418817770796
+              },
+              "reversed": {
+                "brier": 0.13549999102564567,
+                "log_over_constant": -0.7450312178204218
+              }
+            }
+          },
+          "long": {
+            "observations": 0,
+            "scores": {
+              "field": null,
+              "shifted": null,
+              "counted": null,
+              "reversed": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "calibration": {
+        "run": "L1-1802",
+        "manifest": "5af326b749f861a629972a41ed7a0d6ed882a824fdd592eb6112b40631337cc3",
+        "writes": 61,
+        "receivers": [
+          0,
+          79
+        ],
+        "active": "6693dceacb8370972b087689f39833a397d143540701dc6064f6bf3a8432d338",
+        "rates": [
+          {
+            "home": 0,
+            "side": {
+              "slope": 0.30125512340248184,
+              "confidence": [
+                [
+                  0.12182632816227906,
+                  0.5027628535906624
+                ]
+              ]
+            },
+            "pin": {
+              "slope": 0.22429834031851767,
+              "confidence": [
+                [
+                  -0.010764953652022331,
+                  0.49037913050541015
+                ]
+              ]
+            }
+          },
+          {
+            "home": 79,
+            "side": {
+              "slope": 0.4063052377167651,
+              "confidence": [
+                [
+                  0.26320125676688855,
+                  0.8016241939326242
+                ]
+              ]
+            },
+            "pin": {
+              "slope": 0.2219370097412889,
+              "confidence": [
+                [
+                  -0.010646784186937597,
+                  0.7706398807818461
+                ]
+              ]
+            }
+          }
+        ],
+        "angles": {
+          "field": 1.3130875544301088,
+          "shifted": 1.3560390164909069,
+          "counted": 0.521553467881118
+        },
+        "observations": 551
+      },
+      "tests": [
+        {
+          "run": "L1-2802",
+          "manifest": "e215b57efe600df0cd0a4025f20959fb61902a7e6aed19a7fb795eee7874365b",
+          "writes": 3,
+          "receivers": [
+            0,
+            79
+          ],
+          "active": "cfbd4c03c2bc3d7e51b0b9a4d1dbae8598d313ef4736c889e6cf4d98adc9cc9c",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 1.4430775958698672,
+                "confidence": [
+                  [
+                    null,
+                    -0.45288575373488277
+                  ],
+                  [
+                    -0.45103899221516897,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 1.7571205456150383,
+                "confidence": [
+                  [
+                    null,
+                    1.8436923328724064
+                  ],
+                  [
+                    1.8437587026670335,
+                    null
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 79,
+              "side": {
+                "slope": 149.82036155853038,
+                "confidence": [
+                  [
+                    null,
+                    -0.47484602221942857
+                  ],
+                  [
+                    -0.4703776419136351,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": -0.13502296178687823,
+                "confidence": [
+                  [
+                    null,
+                    1.4776714052233428
+                  ],
+                  [
+                    1.48803207970885,
+                    null
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 49,
+            "scores": {
+              "field": {
+                "brier": 0.21129957872097208,
+                "log_over_constant": -24.952145400402927
+              },
+              "shifted": {
+                "brier": 0.24109151803726053,
+                "log_over_constant": -30.223652597130275
+              },
+              "counted": {
+                "brier": 0.18792564957054683,
+                "log_over_constant": -20.967850159881962
+              },
+              "reversed": {
+                "brier": 0.2851061954216189,
+                "log_over_constant": -32.74336810405316
+              }
+            }
+          },
+          "middle": {
+            "observations": 5,
+            "scores": {
+              "field": {
+                "brier": 0.03144744609544081,
+                "log_over_constant": -0.9372353379426646
+              },
+              "shifted": {
+                "brier": 0.13239469903915504,
+                "log_over_constant": -2.0346190806333886
+              },
+              "counted": {
+                "brier": 0.05134627342324789,
+                "log_over_constant": -1.229805200472455
+              },
+              "reversed": {
+                "brier": 0.1443747755355942,
+                "log_over_constant": -2.216463263431371
+              }
+            }
+          },
+          "long": {
+            "observations": 0,
+            "scores": {
+              "field": null,
+              "shifted": null,
+              "counted": null,
+              "reversed": null
+            }
+          }
+        },
+        {
+          "run": "L1-3802",
+          "manifest": "0583a04e56d75ce673137f33a1492f2c8ae62fcd144310df4f401f12f2a47748",
+          "writes": 5,
+          "receivers": [
+            0,
+            79
+          ],
+          "active": "0bef7c7874c0b67ec635b7df6138ef93a53a0772d98f80c5b5592740559baf79",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.22126447495260873,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": -0.6990463142047031,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 79,
+              "side": {
+                "slope": 0.2224293693500663,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": -7.656394563337541,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 71,
+            "scores": {
+              "field": {
+                "brier": 0.14415121552815627,
+                "log_over_constant": -19.464548190344896
+              },
+              "shifted": {
+                "brier": 0.19851882010785907,
+                "log_over_constant": -31.086638648992963
+              },
+              "counted": {
+                "brier": 0.11582141695204189,
+                "log_over_constant": -10.175170688660145
+              },
+              "reversed": {
+                "brier": 0.2684365904973821,
+                "log_over_constant": -46.268340267733834
+              }
+            }
+          },
+          "middle": {
+            "observations": 16,
+            "scores": {
+              "field": {
+                "brier": 0.15532851705347428,
+                "log_over_constant": -7.5904357520852805
+              },
+              "shifted": {
+                "brier": 0.2553479253951886,
+                "log_over_constant": -14.882371969921376
+              },
+              "counted": {
+                "brier": 0.1304745692939086,
+                "log_over_constant": -4.8811619650290305
+              },
+              "reversed": {
+                "brier": 0.47927368122888236,
+                "log_over_constant": -24.747612545495805
+              }
+            }
+          },
+          "long": {
+            "observations": 0,
+            "scores": {
+              "field": null,
+              "shifted": null,
+              "counted": null,
+              "reversed": null
+            }
+          }
+        },
+        {
+          "run": "L1-41002",
+          "manifest": "9f1c750e5feaca67422243675a786a30e3c8c5654ab079b299e6995f55c5d1a8",
+          "writes": 7,
+          "receivers": [
+            0,
+            79
+          ],
+          "active": "226dadee3bc292dedf9beb019c4f4384991e7dd7eed06970ef502775ef65cd4e",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.638780525912721,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": -0.1538284716476169,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 79,
+              "side": {
+                "slope": 0.3028723799496469,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.5367241357642573,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 107,
+            "scores": {
+              "field": {
+                "brier": 0.18297278495591404,
+                "log_over_constant": -41.25002645775821
+              },
+              "shifted": {
+                "brier": 0.18991257475129752,
+                "log_over_constant": -49.44430386016684
+              },
+              "counted": {
+                "brier": 0.11948139186533087,
+                "log_over_constant": -17.401099512514737
+              },
+              "reversed": {
+                "brier": 0.2785590837527023,
+                "log_over_constant": -70.66216465283968
+              }
+            }
+          },
+          "middle": {
+            "observations": 32,
+            "scores": {
+              "field": {
+                "brier": 0.2943382668947562,
+                "log_over_constant": -30.012373164928945
+              },
+              "shifted": {
+                "brier": 0.31391077656733846,
+                "log_over_constant": -35.59662100101516
+              },
+              "counted": {
+                "brier": 0.11122936386374595,
+                "log_over_constant": -10.210139815952063
+              },
+              "reversed": {
+                "brier": 0.39865695702983733,
+                "log_over_constant": -38.48864095481655
+              }
+            }
+          },
+          "long": {
+            "observations": 0,
+            "scores": {
+              "field": null,
+              "shifted": null,
+              "counted": null,
+              "reversed": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "calibration": {
+        "run": "L2-1803",
+        "manifest": "448ef532a76306c1f2df824c06008993a5b0f97c9e74d80c1d3d5e785c2aef05",
+        "writes": 65,
+        "receivers": [
+          0,
+          319
+        ],
+        "active": "813fc7033851f7d96c6248bf7f250395fe26befcf3a33c684dcb4c18b9ce7560",
+        "rates": [
+          {
+            "home": 0,
+            "side": {
+              "slope": 0.3326892541957667,
+              "confidence": [
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "pin": {
+              "slope": 0.07814618977623287,
+              "confidence": [
+                [
+                  -0.11230442391610167,
+                  0.37340172432355423
+                ]
+              ]
+            }
+          },
+          {
+            "home": 319,
+            "side": {
+              "slope": 0.28868354009788866,
+              "confidence": [
+                [
+                  0.10443627223870049,
+                  0.5506278823214509
+                ]
+              ]
+            },
+            "pin": {
+              "slope": 0.09679918069796765,
+              "confidence": [
+                [
+                  -0.21400825916614077,
+                  0.4240617050185613
+                ]
+              ]
+            }
+          }
+        ],
+        "angles": {
+          "field": 1.4848934026733007,
+          "shifted": 0.3190680038802134,
+          "counted": 0.521553467881118
+        },
+        "observations": 1789
+      },
+      "tests": [
+        {
+          "run": "L2-2803",
+          "manifest": "0b3fc1823270c66f2ad0af94fa8e90ccadf9b80582cbdea485168c8767106c22",
+          "writes": 65,
+          "receivers": [
+            0,
+            319
+          ],
+          "active": "ef49b286d58716a644181fe03a36fb3099f127d6ac26bff389b268d988b41027",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.36333143479162633,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.07364785258481583,
+                "confidence": [
+                  [
+                    -0.2346640329585479,
+                    0.47017752963827397
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 319,
+              "side": {
+                "slope": 0.37031781094321015,
+                "confidence": [
+                  [
+                    0.1834708515545392,
+                    0.5959676177953003
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.12402040303101987,
+                "confidence": [
+                  [
+                    -0.11927429479878154,
+                    0.40661208177155117
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 2039,
+            "scores": {
+              "field": {
+                "brier": 0.21233278982148757,
+                "log_over_constant": -402.0397070296467
+              },
+              "shifted": {
+                "brier": 0.25541003697046594,
+                "log_over_constant": -793.5318337857311
+              },
+              "counted": {
+                "brier": 0.13727422427550226,
+                "log_over_constant": 186.49014609872563
+              },
+              "reversed": {
+                "brier": 0.3437661355167004,
+                "log_over_constant": -1270.0159933793589
+              }
+            }
+          },
+          "middle": {
+            "observations": 760,
+            "scores": {
+              "field": {
+                "brier": 0.21853800752098881,
+                "log_over_constant": -217.57880787882732
+              },
+              "shifted": {
+                "brier": 0.34399565358813666,
+                "log_over_constant": -646.1704863231643
+              },
+              "counted": {
+                "brier": 0.13588077620657574,
+                "log_over_constant": 21.00509656434292
+              },
+              "reversed": {
+                "brier": 0.4482000409268373,
+                "log_over_constant": -832.7944628238736
+              }
+            }
+          },
+          "long": {
+            "observations": 294,
+            "scores": {
+              "field": {
+                "brier": 0.3610430672867572,
+                "log_over_constant": -323.2266167141138
+              },
+              "shifted": {
+                "brier": 0.3448327731112627,
+                "log_over_constant": -287.5938450979527
+              },
+              "counted": {
+                "brier": 0.13163788746396438,
+                "log_over_constant": -73.0969871391748
+              },
+              "reversed": {
+                "brier": 0.4097992717457876,
+                "log_over_constant": -361.66692740576207
+              }
+            }
+          }
+        },
+        {
+          "run": "L2-3803",
+          "manifest": "4bd223416d1fa4cf33a33a0a030c4aadd348de75885a62508b5041e720140abd",
+          "writes": 134,
+          "receivers": [
+            0,
+            319
+          ],
+          "active": "0be6a709bc9bbd6d5008a9c63753b9a0812dedb72d570708ee2a0b6225497a1d",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.3382011483743213,
+                "confidence": [
+                  [
+                    0.27635502558922487,
+                    0.39894719497263187
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.1278665303972242,
+                "confidence": [
+                  [
+                    0.0068668261964143695,
+                    0.28015272904497207
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 319,
+              "side": {
+                "slope": 0.32899174200747966,
+                "confidence": [
+                  [
+                    0.23015937963376543,
+                    0.4257335521539943
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.07384304211514087,
+                "confidence": [
+                  [
+                    -0.03335036267140421,
+                    0.18648511625081174
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 3229,
+            "scores": {
+              "field": {
+                "brier": 0.20542665532813328,
+                "log_over_constant": -351.36673282114043
+              },
+              "shifted": {
+                "brier": 0.27428400956520194,
+                "log_over_constant": -1400.4554079744726
+              },
+              "counted": {
+                "brier": 0.12384609335287453,
+                "log_over_constant": 566.6863818648426
+              },
+              "reversed": {
+                "brier": 0.32734587861348013,
+                "log_over_constant": -1624.1085413890055
+              }
+            }
+          },
+          "middle": {
+            "observations": 1170,
+            "scores": {
+              "field": {
+                "brier": 0.20542518450337127,
+                "log_over_constant": -197.05563152151046
+              },
+              "shifted": {
+                "brier": 0.3882573759086278,
+                "log_over_constant": -1192.902898932482
+              },
+              "counted": {
+                "brier": 0.11574168653819757,
+                "log_over_constant": 162.7055798106004
+              },
+              "reversed": {
+                "brier": 0.40556809351670703,
+                "log_over_constant": -1028.0458211535788
+              }
+            }
+          },
+          "long": {
+            "observations": 555,
+            "scores": {
+              "field": {
+                "brier": 0.3476107285577695,
+                "log_over_constant": -444.3525640413095
+              },
+              "shifted": {
+                "brier": 0.3419949003678491,
+                "log_over_constant": -450.08304796027824
+              },
+              "counted": {
+                "brier": 0.12213553529700133,
+                "log_over_constant": -18.16357851005384
+              },
+              "reversed": {
+                "brier": 0.3757348397629187,
+                "log_over_constant": -502.7810202917343
+              }
+            }
+          }
+        },
+        {
+          "run": "L2-41003",
+          "manifest": "f066dbb326fb252f10bf5d5cfacf496816c467e579a45a519481ee9970ca9b46",
+          "writes": 93,
+          "receivers": [
+            0,
+            319
+          ],
+          "active": "2b32added85b3d16c118e6fccba6b64ac6ed4d5d5147c5b02b5901905838fcf1",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.3200148622279693,
+                "confidence": [
+                  [
+                    -0.21827954298231714,
+                    0.9768161801802849
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.03213147657277787,
+                "confidence": [
+                  [
+                    -0.2738482296010736,
+                    0.1999767866989901
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 319,
+              "side": {
+                "slope": 0.3037955030050158,
+                "confidence": [
+                  [
+                    0.17783050917064963,
+                    0.419735932483383
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.08752737803839085,
+                "confidence": [
+                  [
+                    -0.053633192618415225,
+                    0.2158505128693335
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 1907,
+            "scores": {
+              "field": {
+                "brier": 0.20399702662048688,
+                "log_over_constant": -308.1717366282435
+              },
+              "shifted": {
+                "brier": 0.25717278510828656,
+                "log_over_constant": -742.0120408685689
+              },
+              "counted": {
+                "brier": 0.1309186351818728,
+                "log_over_constant": 199.0584941446491
+              },
+              "reversed": {
+                "brier": 0.3300384066362097,
+                "log_over_constant": -1072.0497920866474
+              }
+            }
+          },
+          "middle": {
+            "observations": 617,
+            "scores": {
+              "field": {
+                "brier": 0.21545950800576769,
+                "log_over_constant": -195.22398715572982
+              },
+              "shifted": {
+                "brier": 0.37243929813230614,
+                "log_over_constant": -645.289091708348
+              },
+              "counted": {
+                "brier": 0.13551008169436993,
+                "log_over_constant": -17.213036510177318
+              },
+              "reversed": {
+                "brier": 0.4295334990563378,
+                "log_over_constant": -663.3930170074665
+              }
+            }
+          },
+          "long": {
+            "observations": 317,
+            "scores": {
+              "field": {
+                "brier": 0.3742986340945706,
+                "log_over_constant": -335.26066286925794
+              },
+              "shifted": {
+                "brier": 0.3529109217925986,
+                "log_over_constant": -298.45261874248393
+              },
+              "counted": {
+                "brier": 0.15148714878182323,
+                "log_over_constant": -73.85330486976216
+              },
+              "reversed": {
+                "brier": 0.37533623058071114,
+                "log_over_constant": -331.37404824230464
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "calibration": {
+        "run": "L3-1804",
+        "manifest": "6d8508571c5ff6276ebf40485f3cdf34c00ad234a27ca5faa3d897a5e58d806d",
+        "writes": 220,
+        "receivers": [
+          0,
+          1279
+        ],
+        "active": "7229fa1f70316aed869ef476bf54fbe58643d5a7737fe77a01dfcbfc9c99ec56",
+        "rates": [
+          {
+            "home": 0,
+            "side": {
+              "slope": 0.33602099621978504,
+              "confidence": [
+                [
+                  0.2630358476250154,
+                  0.4145685203477914
+                ]
+              ]
+            },
+            "pin": {
+              "slope": 0.03824027681455794,
+              "confidence": [
+                [
+                  -0.05096013338583435,
+                  0.12978394100339358
+                ]
+              ]
+            }
+          },
+          {
+            "home": 1279,
+            "side": {
+              "slope": 0.32708132448353583,
+              "confidence": [
+                [
+                  0.28532926947186404,
+                  0.37028380147070566
+                ]
+              ]
+            },
+            "pin": {
+              "slope": 0.03241456237241827,
+              "confidence": [
+                [
+                  -0.02405544469831436,
+                  0.09149631427452277
+                ]
+              ]
+            }
+          }
+        ],
+        "angles": {
+          "field": 1.576932249946439,
+          "shifted": 1.4173982480063325,
+          "counted": 0.521553467881118
+        },
+        "observations": 19133
+      },
+      "tests": [
+        {
+          "run": "L3-2804",
+          "manifest": "fbd21af38c5aff685b6333e7b5a47ee62aebdb1039711ab9a1932aadabff31ba",
+          "writes": 98,
+          "receivers": [
+            0,
+            1279
+          ],
+          "active": "0afa20dc6643f5b95f01dcbeb0fac6638e8fb413e937f1b1f1db0bbce8f47b43",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.3753618248282563,
+                "confidence": [
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.12628125696355977,
+                "confidence": [
+                  [
+                    -0.1022232270444321,
+                    0.44718982022751025
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 1279,
+              "side": {
+                "slope": 0.39390685172553425,
+                "confidence": [
+                  [
+                    0.2586956406702301,
+                    0.5805509425555799
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.056068462888393185,
+                "confidence": [
+                  [
+                    -0.08677163998864953,
+                    0.21164750755202633
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 9265,
+            "scores": {
+              "field": {
+                "brier": 0.20702055915478332,
+                "log_over_constant": -1404.1783440656454
+              },
+              "shifted": {
+                "brier": 0.26808270399643336,
+                "log_over_constant": -3294.5791137018587
+              },
+              "counted": {
+                "brier": 0.12772745105815653,
+                "log_over_constant": 1246.8530218242986
+              },
+              "reversed": {
+                "brier": 0.3395462238115439,
+                "log_over_constant": -5354.974747844495
+              }
+            }
+          },
+          "middle": {
+            "observations": 3204,
+            "scores": {
+              "field": {
+                "brier": 0.21342413297013169,
+                "log_over_constant": -791.4333627503929
+              },
+              "shifted": {
+                "brier": 0.3439434035629121,
+                "log_over_constant": -2272.8730439945157
+              },
+              "counted": {
+                "brier": 0.12685059511762287,
+                "log_over_constant": 203.1152181903483
+              },
+              "reversed": {
+                "brier": 0.4235430285645766,
+                "log_over_constant": -3153.5604734504914
+              }
+            }
+          },
+          "long": {
+            "observations": 1672,
+            "scores": {
+              "field": {
+                "brier": 0.33965099814921923,
+                "log_over_constant": -1453.072867277273
+              },
+              "shifted": {
+                "brier": 0.3675810171145696,
+                "log_over_constant": -1623.530469980283
+              },
+              "counted": {
+                "brier": 0.12589198490912307,
+                "log_over_constant": -203.85581871047083
+              },
+              "reversed": {
+                "brier": 0.38643891268389013,
+                "log_over_constant": -1756.8739461752868
+              }
+            }
+          }
+        },
+        {
+          "run": "L3-3804",
+          "manifest": "0d0eb2cadf27d12b186cbed79814131646a6313e40917ef13e62003dded53531",
+          "writes": 167,
+          "receivers": [
+            0,
+            1279
+          ],
+          "active": "3b65c52f512b3b1c7a352a9327af4b2a8619c8d0cb305e7ff9f54dafc9b44df8",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.3267319213606965,
+                "confidence": [
+                  [
+                    0.21597522080577236,
+                    0.40869741824320144
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.018738683558629107,
+                "confidence": [
+                  [
+                    -0.15430185058653745,
+                    0.15060334725239968
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 1279,
+              "side": {
+                "slope": 0.32350954047624053,
+                "confidence": [
+                  [
+                    0.24172521159177304,
+                    0.4074304704020676
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.028657971491595106,
+                "confidence": [
+                  [
+                    -0.06648026142764223,
+                    0.1194381524036101
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 11581,
+            "scores": {
+              "field": {
+                "brier": 0.20274575933709285,
+                "log_over_constant": -1273.5285677088586
+              },
+              "shifted": {
+                "brier": 0.27116986553088585,
+                "log_over_constant": -3974.466704283588
+              },
+              "counted": {
+                "brier": 0.12601189036129715,
+                "log_over_constant": 1873.8858767586735
+              },
+              "reversed": {
+                "brier": 0.33775709421005456,
+                "log_over_constant": -6222.495902783097
+              }
+            }
+          },
+          "middle": {
+            "observations": 3793,
+            "scores": {
+              "field": {
+                "brier": 0.20578433360754603,
+                "log_over_constant": -714.9078194110548
+              },
+              "shifted": {
+                "brier": 0.3548079580429562,
+                "log_over_constant": -2746.4826286562347
+              },
+              "counted": {
+                "brier": 0.12587828396009004,
+                "log_over_constant": 343.42082912524074
+              },
+              "reversed": {
+                "brier": 0.4241239051339318,
+                "log_over_constant": -3665.526946937094
+              }
+            }
+          },
+          "long": {
+            "observations": 2403,
+            "scores": {
+              "field": {
+                "brier": 0.3334010677375786,
+                "log_over_constant": -1765.7736720781734
+              },
+              "shifted": {
+                "brier": 0.3759083618803834,
+                "log_over_constant": -2163.67210933157
+              },
+              "counted": {
+                "brier": 0.12869173562773378,
+                "log_over_constant": -51.52701993838741
+              },
+              "reversed": {
+                "brier": 0.37504342722612144,
+                "log_over_constant": -2106.413100605033
+              }
+            }
+          }
+        },
+        {
+          "run": "L3-41004",
+          "manifest": "3cb81430bb8b96c54dbc521527362d0012a3925cc89b060023b76848dbac9383",
+          "writes": 388,
+          "receivers": [
+            0,
+            1279
+          ],
+          "active": "857d518e7484e67c17ff3ddbd77711f4c80caa305fbb187f7cef50e22706b509",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.33807364714012006,
+                "confidence": [
+                  [
+                    0.30886025993835936,
+                    0.3702733218963354
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.03260007614050943,
+                "confidence": [
+                  [
+                    -0.010359857584531208,
+                    0.07785584648432922
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 1279,
+              "side": {
+                "slope": 0.33043580184808546,
+                "confidence": [
+                  [
+                    0.30469237724185877,
+                    0.3558582928922045
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.037887193288570264,
+                "confidence": [
+                  [
+                    0.003832672393147907,
+                    0.07278651914539425
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 23192,
+            "scores": {
+              "field": {
+                "brier": 0.2053585427340813,
+                "log_over_constant": -2018.6998747389007
+              },
+              "shifted": {
+                "brier": 0.2764356962686966,
+                "log_over_constant": -7343.241502014978
+              },
+              "counted": {
+                "brier": 0.12673150028839456,
+                "log_over_constant": 4580.870117818493
+              },
+              "reversed": {
+                "brier": 0.34334217401147615,
+                "log_over_constant": -11895.052493362691
+              }
+            }
+          },
+          "middle": {
+            "observations": 6818,
+            "scores": {
+              "field": {
+                "brier": 0.18738399111015044,
+                "log_over_constant": -516.8207044535266
+              },
+              "shifted": {
+                "brier": 0.3509325266333144,
+                "log_over_constant": -4455.793389569026
+              },
+              "counted": {
+                "brier": 0.12716624961999867,
+                "log_over_constant": 991.0078824650773
+              },
+              "reversed": {
+                "brier": 0.43533021525518234,
+                "log_over_constant": -6409.28140438125
+              }
+            }
+          },
+          "long": {
+            "observations": 6062,
+            "scores": {
+              "field": {
+                "brier": 0.3303678080529175,
+                "log_over_constant": -3316.9722283018045
+              },
+              "shifted": {
+                "brier": 0.3717296563354431,
+                "log_over_constant": -4050.877590691567
+              },
+              "counted": {
+                "brier": 0.12454987557216438,
+                "log_over_constant": 1099.013663445205
+              },
+              "reversed": {
+                "brier": 0.3801425504847461,
+                "log_over_constant": -4370.0397871975465
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "calibration": {
+        "run": "L4-1805",
+        "manifest": "084bf16c8b93db0d29e3b8b6c4ab722f228407ca90b8d7e149483f511ae91625",
+        "writes": 638,
+        "receivers": [
+          0,
+          5119
+        ],
+        "active": "28e69d75e71c04f9d5962ccaa6dc90997e6ff6481a2174eee391f933578c40a0",
+        "rates": [
+          {
+            "home": 0,
+            "side": {
+              "slope": 0.3315385332372643,
+              "confidence": [
+                [
+                  0.31224088234991754,
+                  0.3502076044466502
+                ]
+              ]
+            },
+            "pin": {
+              "slope": 0.02995774409470791,
+              "confidence": [
+                [
+                  0.0012354202915932225,
+                  0.0681747918015606
+                ]
+              ]
+            }
+          },
+          {
+            "home": 5119,
+            "side": {
+              "slope": 0.32940288583404903,
+              "confidence": [
+                [
+                  0.3096485672363986,
+                  0.34938740546687275
+                ]
+              ]
+            },
+            "pin": {
+              "slope": 0.010635481951138101,
+              "confidence": [
+                [
+                  -0.013003727941541789,
+                  0.03387469626487422
+                ]
+              ]
+            }
+          }
+        ],
+        "angles": {
+          "field": 1.576932249946439,
+          "shifted": 1.1780972450961724,
+          "counted": 0.521553467881118
+        },
+        "observations": 108704
+      },
+      "tests": [
+        {
+          "run": "L4-2805",
+          "manifest": "ba425bfe00c51fae67408f3fbb0f53a4a552966842f1907454952a9fb8681e1b",
+          "writes": 1073,
+          "receivers": [
+            0,
+            5119
+          ],
+          "active": "eabfdf88ad0471d5278f2cf9470a6ef3a3839c01f094764a2b1cc6f01a81be8e",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.3392755976697174,
+                "confidence": [
+                  [
+                    0.3290443147488369,
+                    0.35064556503671823
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.014485368198587496,
+                "confidence": [
+                  [
+                    -0.0002754765155737026,
+                    0.029331828166972822
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 5119,
+              "side": {
+                "slope": 0.3300392898827108,
+                "confidence": [
+                  [
+                    0.31840585329889604,
+                    0.3415190446907926
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.01814042821252995,
+                "confidence": [
+                  [
+                    0.004307733092051018,
+                    0.03205473872477155
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 178316,
+            "scores": {
+              "field": {
+                "brier": 0.1989879857548886,
+                "log_over_constant": -7332.048094395752
+              },
+              "shifted": {
+                "brier": 0.2771686278115626,
+                "log_over_constant": -56103.314730361424
+              },
+              "counted": {
+                "brier": 0.12745051959272719,
+                "log_over_constant": 37789.33285482865
+              },
+              "reversed": {
+                "brier": 0.34083506330954216,
+                "log_over_constant": -85966.79637940536
+              }
+            }
+          },
+          "middle": {
+            "observations": 49478,
+            "scores": {
+              "field": {
+                "brier": 0.1666710516163906,
+                "log_over_constant": 2884.029544696983
+              },
+              "shifted": {
+                "brier": 0.3611570404193357,
+                "log_over_constant": -32228.777827777296
+              },
+              "counted": {
+                "brier": 0.12398151367180689,
+                "log_over_constant": 10338.52638117486
+              },
+              "reversed": {
+                "brier": 0.4372571917292532,
+                "log_over_constant": -44497.973873647956
+              }
+            }
+          },
+          "long": {
+            "observations": 52243,
+            "scores": {
+              "field": {
+                "brier": 0.3216057606559643,
+                "log_over_constant": -22826.749233140166
+              },
+              "shifted": {
+                "brier": 0.3697740751309602,
+                "log_over_constant": -31754.122635045584
+              },
+              "counted": {
+                "brier": 0.13200146835572849,
+                "log_over_constant": 11909.62393139088
+              },
+              "reversed": {
+                "brier": 0.3766736065330652,
+                "log_over_constant": -32815.6760127303
+              }
+            }
+          }
+        },
+        {
+          "run": "L4-3805",
+          "manifest": "5b21379d5ecbcfc35105bfaa82387128ba080c346d3232a7143eb028fbf76bb1",
+          "writes": 2025,
+          "receivers": [
+            0,
+            5119
+          ],
+          "active": "340724460414e820852465ec21a137424a9439f4cc09d1dcbb454107240708d8",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.33551592092801996,
+                "confidence": [
+                  [
+                    0.32979304003498133,
+                    0.34153637739187226
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.013411027067931847,
+                "confidence": [
+                  [
+                    0.004175361509580127,
+                    0.02237562111717099
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 5119,
+              "side": {
+                "slope": 0.33409505930534084,
+                "confidence": [
+                  [
+                    0.328445934089777,
+                    0.3397753433201505
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.016298177995015286,
+                "confidence": [
+                  [
+                    0.00923252564883305,
+                    0.02336472403434324
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 115978,
+            "scores": {
+              "field": {
+                "brier": 0.21083370259056408,
+                "log_over_constant": -10665.960931920883
+              },
+              "shifted": {
+                "brier": 0.2763292915106315,
+                "log_over_constant": -36784.00582610705
+              },
+              "counted": {
+                "brier": 0.13577012648590478,
+                "log_over_constant": 20322.4833137033
+              },
+              "reversed": {
+                "brier": 0.3409671796998493,
+                "log_over_constant": -56936.62649607091
+              }
+            }
+          },
+          "middle": {
+            "observations": 29430,
+            "scores": {
+              "field": {
+                "brier": 0.176531439837092,
+                "log_over_constant": -614.9815865095843
+              },
+              "shifted": {
+                "brier": 0.3565283262216481,
+                "log_over_constant": -20109.55913798707
+              },
+              "counted": {
+                "brier": 0.12409623775432643,
+                "log_over_constant": 4739.903709749324
+              },
+              "reversed": {
+                "brier": 0.44125899356880566,
+                "log_over_constant": -28053.631734197847
+              }
+            }
+          },
+          "long": {
+            "observations": 36180,
+            "scores": {
+              "field": {
+                "brier": 0.34022707350870723,
+                "log_over_constant": -19277.144847455893
+              },
+              "shifted": {
+                "brier": 0.3701229800899063,
+                "log_over_constant": -22819.734747865157
+              },
+              "counted": {
+                "brier": 0.15846422237271693,
+                "log_over_constant": 3983.506761662353
+              },
+              "reversed": {
+                "brier": 0.3784768743836278,
+                "log_over_constant": -24015.42595588407
+              }
+            }
+          }
+        },
+        {
+          "run": "L4-41005",
+          "manifest": "0f9abc6f71c09eb57ca1fe0f3e0015a092f79e84adb319cca44bc33eaf37cf05",
+          "writes": 1218,
+          "receivers": [
+            0,
+            5119
+          ],
+          "active": "4e32b40ef3b453793ba0b0222c247c664999577e300dc5ba86ac46fbe3dd4a95",
+          "rates": [
+            {
+              "home": 0,
+              "side": {
+                "slope": 0.3331076457755161,
+                "confidence": [
+                  [
+                    0.32270321533830065,
+                    0.34335279014545855
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.01377657143287233,
+                "confidence": [
+                  [
+                    -0.0007047718381496385,
+                    0.027941363909175596
+                  ]
+                ]
+              }
+            },
+            {
+              "home": 5119,
+              "side": {
+                "slope": 0.3314532415955824,
+                "confidence": [
+                  [
+                    0.3233471954503327,
+                    0.33951212434646105
+                  ]
+                ]
+              },
+              "pin": {
+                "slope": 0.014445536633057306,
+                "confidence": [
+                  [
+                    0.004418117111117803,
+                    0.024458481506793757
+                  ]
+                ]
+              }
+            }
+          ],
+          "all": {
+            "observations": 118550,
+            "scores": {
+              "field": {
+                "brier": 0.20744586977005558,
+                "log_over_constant": -9671.549267875409
+              },
+              "shifted": {
+                "brier": 0.2753816041543692,
+                "log_over_constant": -37417.88036928847
+              },
+              "counted": {
+                "brier": 0.12989414369624325,
+                "log_over_constant": 22810.657449085673
+              },
+              "reversed": {
+                "brier": 0.33798376651905737,
+                "log_over_constant": -57258.143149238575
+              }
+            }
+          },
+          "middle": {
+            "observations": 31221,
+            "scores": {
+              "field": {
+                "brier": 0.17998938355465427,
+                "log_over_constant": -764.1283255169328
+              },
+              "shifted": {
+                "brier": 0.359634296438825,
+                "log_over_constant": -21360.4926060668
+              },
+              "counted": {
+                "brier": 0.12572016630873076,
+                "log_over_constant": 5235.021460871167
+              },
+              "reversed": {
+                "brier": 0.4369484234097182,
+                "log_over_constant": -29206.104840296342
+              }
+            }
+          },
+          "long": {
+            "observations": 35646,
+            "scores": {
+              "field": {
+                "brier": 0.33548155383310013,
+                "log_over_constant": -18252.811720302456
+              },
+              "shifted": {
+                "brier": 0.36827539381556146,
+                "log_over_constant": -22269.590575684273
+              },
+              "counted": {
+                "brier": 0.1417612762179158,
+                "log_over_constant": 5874.034307657264
+              },
+              "reversed": {
+                "brier": 0.37244564377613965,
+                "log_over_constant": -22792.781241224333
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

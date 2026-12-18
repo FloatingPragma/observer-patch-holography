@@ -3,6 +3,7 @@
 import json
 
 import numpy as np
+import pytest
 
 from . import ward
 
@@ -33,6 +34,23 @@ def test_distinct_pairs_and_deletions():
         keep = [i for i in range(4) if i != omit]
         pairs = [raw[i, j] for i in keep for j in keep if i != j]
         np.testing.assert_allclose(row, np.mean(pairs, axis=0))
+
+
+def test_exact_boundary_is_excluded_on_either_side_of_roundoff():
+    log = ward.reader.read(3)[0]
+    edges, area = ward.memory.chart(log)[:2]
+    k, vectors, _ = ward.conditioning.modes(log)
+    modes = vectors / np.sqrt(area[:, None])
+    j = np.argmin(np.abs(k - 4))
+    assert abs(k[j] - 4) < 1e-10
+    for value in (np.nextafter(4., 0.), 4., np.nextafter(4., 5.)):
+        k[j] = value
+        low, _ = ward.bands(edges, k, modes)
+        assert not low[j] and low.sum() == 116
+    # A nearby numerical value alone does not certify the boundary.
+    modes[0, j] *= -1
+    with pytest.raises(ValueError, match="unresolved mode"):
+        ward.bands(edges, k, modes)
 
 
 def test_same_receipts_and_replay():

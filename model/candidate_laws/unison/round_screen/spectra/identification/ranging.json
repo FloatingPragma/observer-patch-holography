@@ -1,0 +1,491 @@
+{
+  "training": {
+    "pulse": {
+      "run": "L3-1804",
+      "manifest": "6ab1bb7427de80cc02afb685a51916252eeb505e809931b1df8eaef32314a904",
+      "receivers": [
+        0,
+        1279
+      ],
+      "active": "86430966d1bdbca9b6660fcb5a991511fbd424d87634d3d5781a27245027c161",
+      "writes": 220
+    },
+    "quiet": {
+      "run": "L3-1804",
+      "manifest": "6d8508571c5ff6276ebf40485f3cdf34c00ad234a27ca5faa3d897a5e58d806d",
+      "writes": 220,
+      "receivers": [
+        0,
+        1279
+      ],
+      "active": "7229fa1f70316aed869ef476bf54fbe58643d5a7737fe77a01dfcbfc9c99ec56"
+    },
+    "drive": 262144.0
+  },
+  "prefix_sha256": "e7c4245a1c9c42070d836bc7cac2be6be39e6687317ac7a6a618becc8e859b06",
+  "law": "Unison Arc",
+  "study": "6c2052517f9d4b60e5102c3beaaedcc59caa0f610be814be3d5652c075696310",
+  "seed": 4804,
+  "fit": {
+    "coefficients": 46,
+    "least": 0.12810174199701713,
+    "error": 8.326672684688674e-16,
+    "asymmetry": 7.771561172376096e-16
+  },
+  "edges": 1920,
+  "calibration_error": 5.551115123125783e-15,
+  "quiet": {
+    "crest": null,
+    "raw": null,
+    "changed": null,
+    "peak": 51.04897560617974
+  },
+  "disabled": {
+    "crest": null,
+    "raw": 78,
+    "changed": 82,
+    "peak": 51.048975604528096
+  },
+  "live": [
+    {
+      "home": 15,
+      "sites": [
+        415,
+        408
+      ],
+      "opening": 83,
+      "active": "442e8c91f7327aab80449f71c992b9437c32bd2aae74a3aa2e0981e55f59df07",
+      "measured": {
+        "crest": 86,
+        "raw": 78,
+        "changed": 82,
+        "peak": 496197.1585849339,
+        "send": {
+          "age": 77,
+          "error": 11.80071103015558,
+          "margin": 1839.8218001179441
+        },
+        "confirm": {
+          "age": 87,
+          "error": 28.531127003922652,
+          "margin": 2639.378097773681
+        },
+        "at_confirmation": {
+          "prefix": 87,
+          "estimate": {
+            "opening": 83,
+            "edge": [
+              415,
+              408
+            ],
+            "gain": 1048543.2672422967,
+            "error": 128.74427377017847
+          },
+          "competitor": {
+            "opening": 79,
+            "edge": [
+              589,
+              588
+            ],
+            "gain": 4652002.66160227,
+            "error": 23719.298734226402
+          },
+          "margin": 11795.277230228112
+        },
+        "correct_windows": 192,
+        "later": {
+          "prefix": 118,
+          "estimate": {
+            "opening": 83,
+            "edge": [
+              415,
+              408
+            ],
+            "gain": 1048587.1171407537,
+            "error": 188.5382138769019
+          },
+          "competitor": {
+            "opening": 80,
+            "edge": [
+              408,
+              415
+            ],
+            "gain": 998065.3367118824,
+            "error": 247210.72968171025
+          },
+          "margin": 123511.09573391668
+        },
+        "held_writes": 77,
+        "relative_error": 0.0002220136427408478
+      },
+      "relay_clock": {
+        "age": 82,
+        "error": 0.8485170200468268,
+        "margin": 400.37679718601555
+      },
+      "legs": [
+        5,
+        5
+      ],
+      "relay_correct": 192,
+      "lags": 113,
+      "errors": [
+        1.9172163856495672e-14,
+        1.913053049307223e-14
+      ],
+      "matched_crest": 86
+    },
+    {
+      "home": 62,
+      "sites": [
+        589,
+        588
+      ],
+      "opening": 87,
+      "active": "d6a3b6ac4cd19607a218e25fc6301114295a28a9aa8fb144852ec5d1b4a772c2",
+      "measured": {
+        "crest": 94,
+        "raw": 78,
+        "changed": 82,
+        "peak": 91836.76947783615,
+        "send": {
+          "age": 77,
+          "error": 11.80071103015558,
+          "margin": 1839.8218001179441
+        },
+        "confirm": {
+          "age": 95,
+          "error": 9.567217003228341,
+          "margin": 2494.243248250107
+        },
+        "at_confirmation": {
+          "prefix": 95,
+          "estimate": {
+            "opening": 87,
+            "edge": [
+              589,
+              588
+            ],
+            "gain": 1049245.4507406636,
+            "error": 136.61859174451803
+          },
+          "competitor": {
+            "opening": 83,
+            "edge": [
+              357,
+              356
+            ],
+            "gain": 3121852.366584456,
+            "error": 2165.1486926307402
+          },
+          "margin": 1014.2650504431111
+        },
+        "correct_windows": 192,
+        "later": {
+          "prefix": 126,
+          "estimate": {
+            "opening": 87,
+            "edge": [
+              589,
+              588
+            ],
+            "gain": 1048377.7232753681,
+            "error": 187.4637921151314
+          },
+          "competitor": {
+            "opening": 85,
+            "edge": [
+              102,
+              230
+            ],
+            "gain": 1308148.159344173,
+            "error": 78814.29254346942
+          },
+          "margin": 39313.414375677145
+        },
+        "held_writes": 69,
+        "relative_error": 0.0010523418446940459
+      },
+      "relay_clock": {
+        "age": 86,
+        "error": 4.451523873601547,
+        "margin": 202.99717548406164
+      },
+      "legs": [
+        9,
+        9
+      ],
+      "relay_correct": 190,
+      "lags": 109,
+      "errors": [
+        4.85722573273506e-15,
+        4.8155923693116165e-15
+      ],
+      "matched_crest": 94
+    },
+    {
+      "home": 52,
+      "sites": [
+        357,
+        356
+      ],
+      "opening": 92,
+      "active": "8b5f8c91659c22c208e201b9d321edcfce2fed6d8742f22b36c2eb4e216f5ace",
+      "measured": {
+        "crest": 104,
+        "raw": 78,
+        "changed": 82,
+        "peak": 38377.91254776907,
+        "send": {
+          "age": 77,
+          "error": 11.80071103015558,
+          "margin": 1839.8218001179441
+        },
+        "confirm": {
+          "age": 105,
+          "error": 14.249493734172633,
+          "margin": 7160.851548513249
+        },
+        "at_confirmation": {
+          "prefix": 105,
+          "estimate": {
+            "opening": 92,
+            "edge": [
+              357,
+              356
+            ],
+            "gain": 1046073.8752935755,
+            "error": 159.8279626983447
+          },
+          "competitor": {
+            "opening": 88,
+            "edge": [
+              359,
+              358
+            ],
+            "gain": 1752160.1491200142,
+            "error": 1094.5433340607844
+          },
+          "margin": 467.3576856812199
+        },
+        "correct_windows": 192,
+        "later": {
+          "prefix": 136,
+          "estimate": {
+            "opening": 92,
+            "edge": [
+              357,
+              356
+            ],
+            "gain": 1048928.3772526141,
+            "error": 214.5363092712453
+          },
+          "competitor": {
+            "opening": 89,
+            "edge": [
+              255,
+              254
+            ],
+            "gain": 798130.6294936425,
+            "error": 30015.522344468336
+          },
+          "margin": 14900.493017598545
+        },
+        "held_writes": 59,
+        "relative_error": 0.0018244045713601623
+      },
+      "relay_clock": {
+        "age": 91,
+        "error": 11.450042032439915,
+        "margin": 774.6789322254574
+      },
+      "legs": [
+        14,
+        14
+      ],
+      "relay_correct": 187,
+      "lags": 104,
+      "errors": [
+        2.282896094385478e-15,
+        2.130240428499519e-15
+      ],
+      "matched_crest": 104
+    },
+    {
+      "home": 432,
+      "sites": [
+        359,
+        358
+      ],
+      "opening": 96,
+      "active": "30458d3d8a35e9cd7018c2330badd2e9499daffcc50018a3e90396358bd4f340",
+      "measured": {
+        "crest": 112,
+        "raw": 78,
+        "changed": 82,
+        "peak": 46630.8056815968,
+        "send": {
+          "age": 77,
+          "error": 11.80071103015558,
+          "margin": 1839.8218001179441
+        },
+        "confirm": {
+          "age": 113,
+          "error": 39.06598840766274,
+          "margin": 5099.414146008929
+        },
+        "at_confirmation": {
+          "prefix": 113,
+          "estimate": {
+            "opening": 96,
+            "edge": [
+              359,
+              358
+            ],
+            "gain": 1050861.5127273202,
+            "error": 185.05725408320814
+          },
+          "competitor": {
+            "opening": 92,
+            "edge": [
+              199,
+              200
+            ],
+            "gain": 2141803.084083489,
+            "error": 655.5283557908299
+          },
+          "margin": 235.23555085381088
+        },
+        "correct_windows": 192,
+        "later": {
+          "prefix": 144,
+          "estimate": {
+            "opening": 96,
+            "edge": [
+              359,
+              358
+            ],
+            "gain": 1047249.4039728746,
+            "error": 230.74243967431744
+          },
+          "competitor": {
+            "opening": 77,
+            "edge": [
+              476,
+              472
+            ],
+            "gain": 503745.79445047746,
+            "error": 14296.806674840354
+          },
+          "margin": 7033.032117583019
+        },
+        "held_writes": 51,
+        "relative_error": 0.0021146127686586707
+      },
+      "relay_clock": {
+        "age": 95,
+        "error": 8.112079157414675,
+        "margin": 170.75664412580088
+      },
+      "legs": [
+        18,
+        18
+      ],
+      "relay_correct": 184,
+      "lags": 100,
+      "errors": [
+        2.6853519408120974e-15,
+        2.456368441983159e-15
+      ],
+      "matched_crest": 112
+    },
+    {
+      "home": 445,
+      "sites": [
+        633,
+        632
+      ],
+      "opening": 100,
+      "active": "76686aa3338a40e745060b2722ee122416869deedfe5c99542b0517e8537d164",
+      "measured": {
+        "crest": 120,
+        "raw": 78,
+        "changed": 82,
+        "peak": 38490.026823067165,
+        "send": {
+          "age": 77,
+          "error": 11.80071103015558,
+          "margin": 1839.8218001179441
+        },
+        "confirm": {
+          "age": 121,
+          "error": 10.001578820241654,
+          "margin": 5911.7698510767395
+        },
+        "at_confirmation": {
+          "prefix": 121,
+          "estimate": {
+            "opening": 100,
+            "edge": [
+              633,
+              632
+            ],
+            "gain": 1049018.680911614,
+            "error": 189.8907492457065
+          },
+          "competitor": {
+            "opening": 97,
+            "edge": [
+              516,
+              519
+            ],
+            "gain": 1484198.0194047594,
+            "error": 210.2641351466081
+          },
+          "margin": 10.186692950450805
+        },
+        "correct_windows": 192,
+        "later": {
+          "prefix": 152,
+          "estimate": {
+            "opening": 100,
+            "edge": [
+              633,
+              632
+            ],
+            "gain": 1049532.937867378,
+            "error": 234.95200280635626
+          },
+          "competitor": {
+            "opening": 92,
+            "edge": [
+              186,
+              184
+            ],
+            "gain": 1376386.68481029,
+            "error": 12126.240050498762
+          },
+          "margin": 5945.644023846203
+        },
+        "held_writes": 43,
+        "relative_error": 0.0018110685652120895
+      },
+      "relay_clock": {
+        "age": 99,
+        "error": 11.252170420914997,
+        "margin": 245.4389953129925
+      },
+      "legs": [
+        22,
+        22
+      ],
+      "relay_correct": 179,
+      "lags": 96,
+      "errors": [
+        7.632783294297951e-16,
+        7.667477763817487e-16
+      ],
+      "matched_crest": 120
+    }
+  ]
+}
