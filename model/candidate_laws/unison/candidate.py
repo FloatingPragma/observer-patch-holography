@@ -1,0 +1,157 @@
+"""Unison. Two readings on a seam resolve its odd load and drive its meter."""
+
+from hashlib import sha256
+import base64
+import json
+from pathlib import Path
+import zlib
+import numpy as np
+from ..chime import memory, sphere
+from . import NAME
+from .versions import Versions
+
+__all__ = ["NAME", "run"]
+TITLE = "Unison"
+ROLE = "candidate"
+ROOT = Path(__file__).parent / "records"
+
+
+def appointments(log):
+    ranks = log["ballots"]
+    rows = log["neighbors"]
+    order = [(i, j) for i, row in enumerate(rows) for j in row if i < j]
+    order.sort(
+        key=lambda e: tuple(sorted((ranks[a] for a in e), reverse=True)), reverse=True
+    )
+    visits = [[] for _ in rows]
+    for i, j in order:
+        visits[i].append(j)
+        visits[j].append(i)
+    sides, area, slots, _ = memory.chart(log)
+    ind = np.array([slots[i, rows[i].index(j)] for i, j in order])
+    if not np.array_equal(np.sort(ind), np.arange(len(sides))):
+        raise ValueError
+    return visits, order, ind, sides, area
+
+
+def simulate(level=1, seed=None, *, receiver=None):
+    seed = 1801 + level if seed is None else seed
+    rng = np.random.default_rng(seed)
+    faces = sphere.sphere(level).tolist()
+    n = len(faces)
+    initial = np.array([0, 1, 1, 1, 1, 1, 2], dtype=np.uint8)[rng.integers(7, size=n)]
+    log = dict(
+        level=level,
+        seed=seed,
+        faces=faces,
+        neighbors=sphere.adjacency(faces),
+        ballots=rng.permutation(n).tolist(),
+        initial_loads=initial.tolist(),
+    )
+    visits, order, ind, sides, area = appointments(log)
+    log["partners"] = visits
+    layers = [sphere._layers(order, visits, rev) for rev in [False, True]]
+    lower = np.array([i for i, j in order])
+    position = np.array([visits[i].index(j) for i, j in order])
+    loads = initial.copy()
+    check = initial.copy()
+    flood = sphere._flood(log["neighbors"])
+
+    def stop_word():
+        return sphere._consent(
+            loads, np.asarray(log["neighbors"]).T, flood["latest_seal_version"]
+        )
+
+    flags = [stop_word()]
+    writes = Versions(log, flags[0], np.random.default_rng([seed, 637]))
+    if receiver is not None:
+        from .versions import Relay
+
+        relay = Relay(log, receiver)
+    edge_count = len(sides)
+    x, p = np.sqrt(1.5) * rng.normal(size=(2, len(area)))
+    h = 1 / 3
+    s = h / (level + 1)
+    readings = {k: [] for k in ["lo", "hi", "rate", "close"]}
+    journal = []
+    while flags[-1] == 3:
+        # Both ends measure the same directed difference at half the combined precision.
+        delta = memory.differences(x, sides, area)
+        lo, hi = delta + np.sqrt(2 / s) * rng.normal(size=(2, edge_count))
+        if np.any(lo == hi):
+            raise ArithmeticError("unresolved comparator tie")
+        winner = (lo[ind] > hi[ind]).astype(np.uint8)
+        codes = sphere._pass(loads, layers[0], winner)
+        if not np.array_equal(codes, sphere._pass(check, layers[1], winner)):
+            raise ValueError("order dependence")
+        code = codes[lower, position].astype(int)
+        flux = np.empty(edge_count)
+        flux[ind] = code // 3 % 3 - code // 27
+        p += memory.divergence(
+            flux - h / 2 * delta + np.sqrt(s / 4) * rng.normal(size=edge_count),
+            sides,
+            area,
+        )
+        rate = p + rng.normal(size=len(p)) / np.sqrt(2 * s)
+        x += h * p + np.sqrt(s / 2) * rng.normal(size=len(x))
+        delta = memory.differences(x, sides, area)
+        close = delta + rng.normal(size=edge_count) / np.sqrt(s)
+        p += memory.divergence(
+            -h / 2 * delta + np.sqrt(s / 4) * rng.normal(size=edge_count), sides, area
+        )
+        flag = stop_word()
+        writes.repair(codes, lo, hi, rate, close, flag)
+        journal.append(codes)
+        for name, v in zip(readings, [lo, hi, rate, close]):
+            readings[name].append(v)
+        flags.append(flag)
+        if receiver is not None:
+            relay.advance(journal, readings, writes.root[0], flag)
+    passes = len(journal)
+    raw = np.concatenate(journal, axis=1).tobytes() if journal else b""
+    log.update(
+        passes=passes,
+        comparisons_per_observer=3 * passes,
+        records=base64.b64encode(zlib.compress(raw)).decode(),
+        records_sha256=sha256(raw).hexdigest(),
+        stop_flags=flags,
+        final_loads=loads.tolist(),
+        schedules_checked=2,
+        strict_repairs=int(min(np.sum(initial == 0), np.sum(initial == 2))),
+        flood=flood,
+    )
+    log["last_pass_gain"] = sphere.last_pass_gain(log).tolist()
+    sphere.verify(log)
+    tape = {
+        k: np.asarray(v).reshape(passes, len(area) if k == "rate" else edge_count)
+        for k, v in readings.items()
+    }
+    return log, tape, writes.finish()
+
+
+def run(level=1, seed=None):
+    return simulate(level, seed)[:2]
+
+
+def acquire():
+    for address in [0, 1, 2, 3, "repeat"]:
+        level, seed = (3, 2804) if address == "repeat" else (address, None)
+        log, tape, writes = simulate(level, seed)
+        folder = ROOT / str(address)
+        folder.mkdir(parents=True, exist_ok=True)
+        if (folder / "home.json").exists():
+            if log != json.loads((folder / "home.json").read_text()):
+                raise ValueError("changed home data")
+            with np.load(folder / "pass.npz") as raw:
+                if any(tape[k].tobytes() != raw[k].tobytes() for k in tape):
+                    raise ValueError("changed pointer data")
+        (folder / "home.json").write_text(
+            json.dumps(log, sort_keys=True, separators=(",", ":")) + "\n"
+        )
+        np.savez_compressed(folder / "pass.npz", **tape)
+        np.savez_compressed(folder / "versions.npz", **writes)
+        print(level, log["passes"], log["strict_repairs"], flush=True)
+
+
+if __name__ == "__main__":
+    acquire()

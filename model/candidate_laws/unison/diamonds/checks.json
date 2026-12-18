@@ -1,0 +1,623 @@
+{
+  "receipts": {
+    "1804": {
+      "receiver": 0,
+      "first": 0,
+      "last_repair": 220,
+      "last_receipt": 267,
+      "seal": 268,
+      "active_sha256": "be255ef5186f5479d69a4d6e125e60af14fcf3e74f4523476850682c9e6f2ea6",
+      "local_sha256": "70055a2a599fc10fab45b00a2abe4aa6a4fbe7a0d669842240cc6f808372cc99"
+    },
+    "2804": {
+      "receiver": 0,
+      "first": 0,
+      "last_repair": 98,
+      "last_receipt": 145,
+      "seal": 146,
+      "active_sha256": "da928b53f228893cf7bc4ef5d62ba7cd707f5b29df5f41548c28165b9e60d3da",
+      "local_sha256": "eb81bff07c3014d05b8172cb3ec5eead144287c2434fda0b191fe41c138f1122"
+    },
+    "3804": {
+      "receiver": 0,
+      "first": 0,
+      "last_repair": 167,
+      "last_receipt": 214,
+      "seal": 215,
+      "active_sha256": "357541cba83948163537a54ccc05ef87b1fc4ba3892ff085b190572c7eee8e84",
+      "local_sha256": "03dd6a865c225589360515e36a18669543028502e908d7741adc7debf64a9596"
+    }
+  },
+  "reference_intervals": [
+    {
+      "home": 0,
+      "eccentricity": 47,
+      "radii": [
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "closed": [
+        10,
+        29,
+        97,
+        353,
+        1006
+      ],
+      "open": [
+        4,
+        18,
+        76,
+        312,
+        968
+      ],
+      "intervals": [
+        20,
+        95,
+        573,
+        3961,
+        25750
+      ],
+      "count_exponents": [
+        2.2479275134435857,
+        2.592535720425957,
+        2.789257657147715,
+        2.7006358259406857
+      ],
+      "closed_fits": [
+        {
+          "r": 2,
+          "counts": [
+            10,
+            29,
+            97
+          ],
+          "flat_prediction": 116,
+          "inferred_fraction": 0.17444043902940698,
+          "radius": 4.495846615363536,
+          "horizon": 57.32615702895709,
+          "ds_prediction": 51.15390956499241,
+          "conditional_field_ratio": 0.20638989024264826
+        },
+        {
+          "r": 4,
+          "counts": [
+            29,
+            97,
+            353
+          ],
+          "flat_prediction": 388,
+          "inferred_fraction": 0.09356128710730882,
+          "radius": 12.658569892358676,
+          "horizon": 309.95725792804507,
+          "ds_prediction": 225.08043679010964,
+          "conditional_field_ratio": 0.2266096782231728
+        },
+        {
+          "r": 8,
+          "counts": [
+            97,
+            353,
+            1006
+          ],
+          "flat_prediction": 1412,
+          "inferred_fraction": 0.04840361580979846,
+          "radius": 35.76781854680071,
+          "horizon": 2003.982520255523,
+          "ds_prediction": 1020.7275373288546,
+          "conditional_field_ratio": 0.23789909604755038
+        }
+      ],
+      "open_fits": [
+        {
+          "r": 2,
+          "counts": [
+            4,
+            18,
+            76
+          ],
+          "flat_prediction": 72,
+          "inferred_fraction": -0.057190958417936644
+        },
+        {
+          "r": 4,
+          "counts": [
+            18,
+            76,
+            312
+          ],
+          "flat_prediction": 304,
+          "inferred_fraction": -0.026671473215424846
+        },
+        {
+          "r": 8,
+          "counts": [
+            76,
+            312,
+            968
+          ],
+          "flat_prediction": 1248,
+          "inferred_fraction": -0.01290376641435087
+        }
+      ]
+    },
+    {
+      "home": 1279,
+      "eccentricity": 43,
+      "radii": [
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "closed": [
+        10,
+        31,
+        109,
+        382,
+        1078
+      ],
+      "open": [
+        4,
+        19,
+        85,
+        343,
+        1045
+      ],
+      "intervals": [
+        20,
+        99,
+        629,
+        4416,
+        28184
+      ],
+      "count_exponents": [
+        2.3074285251922473,
+        2.6675595867996797,
+        2.81160824989888,
+        2.6740643027167947
+      ],
+      "closed_fits": [
+        {
+          "r": 2,
+          "counts": [
+            10,
+            31,
+            109
+          ],
+          "flat_prediction": 124,
+          "inferred_fraction": 0.13592366849412962,
+          "radius": 5.169393354624575,
+          "horizon": 73.57070413702002,
+          "ds_prediction": 61.37781808472109,
+          "conditional_field_ratio": 0.2160190828764676
+        },
+        {
+          "r": 4,
+          "counts": [
+            31,
+            109,
+            382
+          ],
+          "flat_prediction": 436,
+          "inferred_fraction": 0.0665902113272383,
+          "radius": 15.15042409249175,
+          "horizon": 465.5338882716482,
+          "ds_prediction": 286.2581038892974,
+          "conditional_field_ratio": 0.23335244716819042
+        },
+        {
+          "r": 8,
+          "counts": [
+            109,
+            382,
+            1078
+          ],
+          "flat_prediction": 1528,
+          "inferred_fraction": 0.06834510180208286,
+          "radius": 29.890721594309536,
+          "horizon": 1594.8472842376855,
+          "ds_prediction": 994.5241185431704,
+          "conditional_field_ratio": 0.23291372454947928
+        }
+      ],
+      "open_fits": [
+        {
+          "r": 2,
+          "counts": [
+            4,
+            19,
+            85
+          ],
+          "flat_prediction": 76,
+          "inferred_fraction": -0.08233706451775291
+        },
+        {
+          "r": 4,
+          "counts": [
+            19,
+            85,
+            343
+          ],
+          "flat_prediction": 340,
+          "inferred_fraction": -0.05442205659246491
+        },
+        {
+          "r": 8,
+          "counts": [
+            85,
+            343,
+            1045
+          ],
+          "flat_prediction": 1372,
+          "inferred_fraction": -0.00438278223261479
+        }
+      ]
+    }
+  ],
+  "assumed_radius": 35.76781854680071,
+  "controls": {
+    "synthetic_ds_fit": {
+      "r": 8,
+      "counts": [
+        145.21084742939536,
+        528.4477231193462,
+        1528.0485638148741
+      ],
+      "flat_prediction": 2113.7908924773847,
+      "inferred_fraction": 0.04840361580979824,
+      "radius": 35.7678185468008,
+      "horizon": 3000.000000000013,
+      "ds_prediction": 1528.048563814876,
+      "conditional_field_ratio": 0.23789909604755044
+    },
+    "honeycomb": {
+      "r": 2,
+      "counts": [
+        10,
+        31,
+        109
+      ],
+      "flat_prediction": 124,
+      "inferred_fraction": 0.13592366849412962,
+      "radius": 5.169393354624575,
+      "horizon": 73.57070413702002,
+      "ds_prediction": 61.37781808472109,
+      "conditional_field_ratio": 0.2160190828764676
+    },
+    "modular_increment_max_error": 8.881784197001252e-16
+  },
+  "training": {
+    "center_angle": 0.5277308648631747,
+    "conditional_se": 0.053151226339774954,
+    "readings": [
+      211,
+      228
+    ]
+  },
+  "signs_by_seed": {
+    "1804": {
+      "step_brier": {
+        "mean": 0.11507588496876262,
+        "home_se": 0.00905497586044552
+      },
+      "outcomes": 602,
+      "origins": 416,
+      "outer": {
+        "flat_minus_step": {
+          "mean": -0.00032923487140916084,
+          "home_se": 0.0008286072081854987
+        },
+        "ds_minus_step": {
+          "mean": -0.0003784670276404681,
+          "home_se": 0.0007178357429078485
+        },
+        "ds_minus_flat": {
+          "mean": -4.923215623130747e-05,
+          "home_se": 0.00011086062753171841
+        },
+        "expected_ds_minus_flat_if_uniform": -0.00019283535378588658
+      },
+      "inner": {
+        "flat_minus_step": {
+          "mean": 0.03865128295323609,
+          "home_se": 0.005850779532281912
+        },
+        "ds_minus_step": {
+          "mean": 0.03589432327919742,
+          "home_se": 0.00565792036898679
+        },
+        "ds_minus_flat": {
+          "mean": -0.0027569596740386624,
+          "home_se": 0.00024216337779947323
+        },
+        "expected_ds_minus_flat_if_uniform": -0.0028287841478339473
+      },
+      "shifted": {
+        "flat_minus_step": {
+          "mean": 0.07219048120698292,
+          "home_se": 0.009682418988169114
+        },
+        "ds_minus_step": {
+          "mean": 0.06782041752912145,
+          "home_se": 0.00929566700364952
+        },
+        "ds_minus_flat": {
+          "mean": -0.00437006367786148,
+          "home_se": 0.0005319804251137941
+        },
+        "expected_ds_minus_flat_if_uniform": -0.00433203810046838
+      }
+    },
+    "2804": {
+      "step_brier": {
+        "mean": 0.09959195893432389,
+        "home_se": 0.010516948151104702
+      },
+      "outcomes": 382,
+      "origins": 289,
+      "outer": {
+        "flat_minus_step": {
+          "mean": 0.001222346091620896,
+          "home_se": 0.0010161905599929738
+        },
+        "ds_minus_step": {
+          "mean": 0.000965304584853308,
+          "home_se": 0.0008808548353316623
+        },
+        "ds_minus_flat": {
+          "mean": -0.0002570415067675873,
+          "home_se": 0.00013540372442923075
+        },
+        "expected_ds_minus_flat_if_uniform": -0.0001828846203464796
+      },
+      "inner": {
+        "flat_minus_step": {
+          "mean": 0.05709359606172949,
+          "home_se": 0.007208018767971253
+        },
+        "ds_minus_step": {
+          "mean": 0.053352189757773456,
+          "home_se": 0.0069457300806930475
+        },
+        "ds_minus_flat": {
+          "mean": -0.0037414063039560262,
+          "home_se": 0.0003315772942069985
+        },
+        "expected_ds_minus_flat_if_uniform": -0.003392715089104624
+      },
+      "shifted": {
+        "flat_minus_step": {
+          "mean": 0.09311773421401112,
+          "home_se": 0.01253767511338892
+        },
+        "ds_minus_step": {
+          "mean": 0.08780366142776724,
+          "home_se": 0.012009441312914622
+        },
+        "ds_minus_flat": {
+          "mean": -0.005314072786243877,
+          "home_se": 0.0006418582789241577
+        },
+        "expected_ds_minus_flat_if_uniform": -0.004705344327654376
+      }
+    },
+    "3804": {
+      "step_brier": {
+        "mean": 0.1361947936924796,
+        "home_se": 0.011985027855927618
+      },
+      "outcomes": 388,
+      "origins": 282,
+      "outer": {
+        "flat_minus_step": {
+          "mean": 0.0023842614607128515,
+          "home_se": 0.0012025246927376866
+        },
+        "ds_minus_step": {
+          "mean": 0.0019747769315120903,
+          "home_se": 0.0010418298235350023
+        },
+        "ds_minus_flat": {
+          "mean": -0.00040948452920076085,
+          "home_se": 0.00016077487738611678
+        },
+        "expected_ds_minus_flat_if_uniform": -0.00019721293873909492
+      },
+      "inner": {
+        "flat_minus_step": {
+          "mean": 0.05463289460567063,
+          "home_se": 0.008112679236307659
+        },
+        "ds_minus_step": {
+          "mean": 0.0516147182769938,
+          "home_se": 0.00790472361592181
+        },
+        "ds_minus_flat": {
+          "mean": -0.0030181763286768453,
+          "home_se": 0.00029281354967444995
+        },
+        "expected_ds_minus_flat_if_uniform": -0.0028676540427657604
+      },
+      "shifted": {
+        "flat_minus_step": {
+          "mean": 0.09309584006862426,
+          "home_se": 0.01273623234199221
+        },
+        "ds_minus_step": {
+          "mean": 0.0886308082438464,
+          "home_se": 0.012282321257071903
+        },
+        "ds_minus_flat": {
+          "mean": -0.004465031824777845,
+          "home_se": 0.0007175429328745818
+        },
+        "expected_ds_minus_flat_if_uniform": -0.004828876635119522
+      }
+    }
+  },
+  "pooled": {
+    "step_brier": {
+      "mean": 0.11673716546413186,
+      "home_se": 0.00605923126354377
+    },
+    "outcomes": 1372,
+    "origins": 755,
+    "outer": {
+      "flat_minus_step": {
+        "mean": 0.0008701386743203014,
+        "home_se": 0.0005503579021774339
+      },
+      "ds_minus_step": {
+        "mean": 0.0006611681123914673,
+        "home_se": 0.000476840132760608
+      },
+      "ds_minus_flat": {
+        "mean": -0.00020897056192883433,
+        "home_se": 7.357095837401796e-05
+      },
+      "expected_ds_minus_flat_if_uniform": -0.0001913027902202825
+    },
+    "inner": {
+      "flat_minus_step": {
+        "mean": 0.04830567721605611,
+        "home_se": 0.003884605067002492
+      },
+      "ds_minus_step": {
+        "mean": 0.04520075057800285,
+        "home_se": 0.003757661390507309
+      },
+      "ds_minus_flat": {
+        "mean": -0.003104926638053275,
+        "home_se": 0.00016723741858280255
+      },
+      "expected_ds_minus_flat_if_uniform": -0.002996789351040169
+    },
+    "shifted": {
+      "flat_minus_step": {
+        "mean": 0.08392917645989956,
+        "home_se": 0.0067065304075702
+      },
+      "ds_minus_step": {
+        "mean": 0.0792694195455908,
+        "home_se": 0.006435413382773324
+      },
+      "ds_minus_flat": {
+        "mean": -0.004659756914308729,
+        "home_se": 0.0003683896645811756
+      },
+      "expected_ds_minus_flat_if_uniform": -0.004576481489848627
+    }
+  },
+  "angle_sensitivity": [
+    {
+      "step_brier": {
+        "mean": 0.11718521038424383,
+        "home_se": 0.005912019540992796
+      },
+      "outcomes": 1372,
+      "origins": 755,
+      "outer": {
+        "flat_minus_step": {
+          "mean": -0.00023269527379761055,
+          "home_se": 0.0005063534974452096
+        },
+        "ds_minus_step": {
+          "mean": -0.00027514024873760527,
+          "home_se": 0.0004385836950168738
+        },
+        "ds_minus_flat": {
+          "mean": -4.244497493999487e-05,
+          "home_se": 6.781645618801796e-05
+        },
+        "expected_ds_minus_flat_if_uniform": -0.0001553462638662393
+      },
+      "inner": {
+        "flat_minus_step": {
+          "mean": 0.033278605623965535,
+          "home_se": 0.003604461476943994
+        },
+        "ds_minus_step": {
+          "mean": 0.030889844069705207,
+          "home_se": 0.003493849306407982
+        },
+        "ds_minus_flat": {
+          "mean": -0.0023887615542603226,
+          "home_se": 0.00013429727742220163
+        },
+        "expected_ds_minus_flat_if_uniform": -0.0024967176945439803
+      },
+      "shifted": {
+        "flat_minus_step": {
+          "mean": 0.06366200663247568,
+          "home_se": 0.005831685902576495
+        },
+        "ds_minus_step": {
+          "mean": 0.05977844999271805,
+          "home_se": 0.005585118889898156
+        },
+        "ds_minus_flat": {
+          "mean": -0.003883556639757615,
+          "home_se": 0.00033717345443514817
+        },
+        "expected_ds_minus_flat_if_uniform": -0.003959908797772957
+      }
+    },
+    {
+      "step_brier": {
+        "mean": 0.11703527890024078,
+        "home_se": 0.006218949897044067
+      },
+      "outcomes": 1372,
+      "origins": 755,
+      "outer": {
+        "flat_minus_step": {
+          "mean": 0.002190644558804912,
+          "home_se": 0.0005914955227463087
+        },
+        "ds_minus_step": {
+          "mean": 0.0017844457074921243,
+          "home_se": 0.0005126939362389064
+        },
+        "ds_minus_flat": {
+          "mean": -0.0004061988513127876,
+          "home_se": 7.886360624808572e-05
+        },
+        "expected_ds_minus_flat_if_uniform": -0.00023077292074724328
+      },
+      "inner": {
+        "flat_minus_step": {
+          "mean": 0.06489104226244505,
+          "home_se": 0.004227375696573654
+        },
+        "ds_minus_step": {
+          "mean": 0.06103944102284587,
+          "home_se": 0.0040712636154992855
+        },
+        "ds_minus_flat": {
+          "mean": -0.0038516012395991657,
+          "home_se": 0.00021257923969103813
+        },
+        "expected_ds_minus_flat_if_uniform": -0.0035245939468051823
+      },
+      "shifted": {
+        "flat_minus_step": {
+          "mean": 0.10513885856970136,
+          "home_se": 0.007547574723807755
+        },
+        "ds_minus_step": {
+          "mean": 0.09975492249565786,
+          "home_se": 0.007282955413249506
+        },
+        "ds_minus_flat": {
+          "mean": -0.005383936074043497,
+          "home_se": 0.00038912014141303337
+        },
+        "expected_ds_minus_flat_if_uniform": -0.005201627447311008
+      }
+    }
+  ]
+}

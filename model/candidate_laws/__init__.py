@@ -1,1 +1,1 @@
-"""The reference repair law in reciprocal_seam_v5 and experimental alternatives."""
+"""Candidate repair laws. The model command line uses Reciprocal Seam v5."""

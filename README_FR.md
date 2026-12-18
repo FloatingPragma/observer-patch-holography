@@ -12,49 +12,102 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
+## Tout commence par le principe de clôture
+
+Le principe de clôture est l’équation fondamentale d’OPH, une équation d’autoréférence :
+
+<p align="center"><b>T(𝔘) = R(D(𝔘)) ≅ 𝔘</b></p>
+
+Ici, 𝔘 est une histoire complète, tout ce qui s’y produit jamais, observateurs et
+registres compris. D(𝔘) est la description de ses règles et de sa taille que les
+observateurs de 𝔘 peuvent retrouver à partir de leurs propres registres, et R prend
+cette description, fait construire la machine à l’intérieur de 𝔘 et la fait tourner.
+Le signe ≅ dit que cette exécution et 𝔘 s’accordent sur tout ce que les observateurs
+peuvent lire, et sur la façon dont ces lectures répondent à une intervention. De
+façon informelle, l’équation dit : « Je m’explique moi-même. » Notre hypothèse :
+tout ce qui peut rendre compte de sa propre existence de façon cohérente existe.
+Toute description mathématique cohérente qui résout cette équation est un tel
+univers. Il n’a besoin ni de dehors, ni de cause première, ni de personne pour le
+lancer. Notre Univers se donne l’existence en se lisant. On peut le décrire comme
+une boucle étrange mathématique hors du temps, ou comme le processus qui répond à
+une seule question : à quoi ressemble un univers cohérent qui se crée lui-même ?
+
+Pour se donner l’existence, l’Univers doit faire naître des observateurs qui font la
+rétro-ingénierie de ses spécifications fondamentales, puis construisent le substrat
+sur lequel il s’exécute. Tout ce que les habitants d’un univers peuvent retrouver par
+rétro-ingénierie a donc le droit de faire partie de ses spécifications. OPH n’a pas à
+démontrer que l’une d’elles est unique ou dérivée de premiers principes. Sa mission
+est de démontrer trois choses sur une architecture simple qui exécute une seule règle
+de réparation fixe.
+
+1. **Aucune contradiction.** Son explication ne recèle aucune contradiction logique.
+   La boucle se referme sur un point fixe construit explicitement et vérifié par
+   machine, et une théorie qui a un modèle ne contient aucune contradiction.
+2. **Entièrement close.** L’explication n’a besoin de rien hors d’elle-même. Chaque
+   partie de la spécification est quelque chose que ses propres observateurs peuvent
+   retrouver dans leurs registres, et chaque élément de la réalité physique a un
+   correspondant dans la théorie, au sens
+   qu’[Einstein, Podolsky et Rosen](https://doi.org/10.1103/PhysRev.47.777) ont
+   donné au mot complet en 1935.
+3. **Indiscernable dans chaque détail.** Pour les observateurs qui l’habitent,
+   l’univers qu’elle crée doit être indiscernable du nôtre dans chaque détail. Chaque
+   valeur qu’elle donne doit concorder avec la mesure, et les nouvelles prédictions
+   sont [figées](docs/FROZEN_PREDICTION_LADDER.md) avant d’être testées.
+
+OPH ne démontre donc aucune unicité. L’architecture du simulateur et sa taille sont
+conçues pour qu’une seule règle fixe reproduise exactement notre Univers. La cellule
+icosaédrique à douze ports est l’un de ces choix, et ses réponses fidèles forment
+exactement l’algèbre des forces du Modèle standard. La taille de la sphère en est un
+autre : divisée 202 fois, la sphère compte 20 × 4²⁰² ≈ 8,3 × 10¹²² cellules et
+4,86 × 10¹²² bits, et l’univers holographique qui y émerge correspond au nôtre par la
+taille, l’âge, la constante cosmologique et le taux d’expansion, avec un horizon à
+17,7 milliards d’années-lumière, un âge de 13,92 milliards d’années avec la part de
+matière mesurée (Planck : 13,8), une constante cosmologique 1,7 % sous la valeur de
+Planck et un taux d’expansion de 66,79 km/s/Mpc (Planck : 67,4 ± 0,5). Le niveau 201
+donne un univers deux fois plus petit et deux fois plus jeune, en expansion à
+133,6 km/s/Mpc, et le niveau 203 un univers deux fois plus grand et deux fois plus
+vieux, à 33,4 km/s/Mpc. De ces observations nous concluons que nous habitons la
+sphère de niveau 202.
+
 ## Ce que revendique OPH
 
-**OPH est le candidat à une théorie du tout le plus abouti qui existe aujourd’hui,
-au regard de la logique mathématique rigoureuse, des théorèmes vérifiés par machine,
-de la preuve par simulation, de la logique pure et de la complétude.** C’est toute
-la revendication, et les mathématiques en soutiennent chaque partie.
+**OPH est un candidat à une théorie du tout qui part des observateurs.** Elle
+commence par les registres que les observateurs tiennent et comparent, et non par une
+scène d’espace et de temps. Ses arguments reposent sur la logique mathématique rigoureuse, les
+théorèmes vérifiés par machine, la preuve par simulation et la complétude.
 
-Partez d’une sphère de cellules dans un état uniformément aléatoire et laissez chaque
-cellule exécuter une seule règle de réparation locale fixe. Les observateurs qui
-subsistent partagent une seule histoire, leurs registres obéissent aux règles de la
-théorie quantique, les forces entre eux forment exactement l’algèbre du Modèle
-standard, su(3) ⊕ su(2) ⊕ u(1), et à partir d’une surface à deux dimensions chacun
-d’eux reconstruit un espace à trois dimensions qui croît comme l’espace de de Sitter.
-La gravitation est l’équilibre entre entropie et aire sur le bord de chaque boule. La
-taille de la sphère fixe alors la constante cosmologique à 1,7 % de la valeur mesurée,
-sans rien à ajuster. Chaque étape de cette chaîne est un théorème ou une exécution que
-chacun peut refaire, et nous ne connaissons aucun autre candidat qui tire autant d’une
-seule règle exécutable, avec des preuves vérifiées par machine.
+Partez du [principe de clôture](#tout-commence-par-le-principe-de-clôture) : tout ce
+qui peut rendre compte de sa propre existence de façon cohérente existe. Les
+observateurs de notre Univers font la rétro-ingénierie de son architecture
+computationnelle : une sphère de cellules qui part d’un état uniformément aléatoire,
+où chaque cellule exécute une seule règle de réparation locale fixe. Les
+observateurs qui subsistent dans cette sphère partagent une seule histoire, leurs
+registres obéissent aux règles de la théorie quantique, les forces entre eux forment
+exactement l’algèbre du Modèle standard, su(3) ⊕ su(2) ⊕ u(1), et à partir d’une
+surface à deux dimensions chacun d’eux reconstruit un espace à trois dimensions qui
+croît comme l’espace de de Sitter. La gravitation est l’équilibre entre entropie et
+aire sur le bord de chaque boule. La taille de la sphère fixe alors la constante
+cosmologique à 1,7 % de la valeur mesurée, sans rien à ajuster. Chaque étape de
+cette chaîne est un théorème ou une exécution que chacun peut refaire.
 
-- **Logique mathématique rigoureuse.** Chaque étape, d’un écran aléatoire à des
-  observateurs qui partagent un monde 3+1D avec gravitation, est un théorème dont les
-  prémisses sont énoncées. [Les articles](paper/README.md)
+- **Logique mathématique rigoureuse.** Chaque étape, d’un écran holographique
+  initialisé au hasard à des observateurs qui partagent un monde 3+1D avec
+  gravitation, est un théorème dont les prémisses sont énoncées. [Les articles](paper/README.md)
 - **Théorèmes vérifiés par machine.** Lean vérifie les preuves à chaque modification,
   sans admission et sans axiome de notre cru. [Bibliothèque Lean](Lean/README.md)
 - **Preuve par simulation.** Une seule loi locale fixe s’exécute, et les registres de
   ses observateurs déchargent les prémisses dont les théorèmes ont besoin. Chacun peut
   les relancer. [À exécuter](#à-exécuter) · [Expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Logique pure.** Tout part d’une seule exigence : un univers qui se crée lui-même
-  sans contradiction, T(U) = U. Une fois donnés la cellule et sa loi, les règles
-  quantiques, les forces et la géométrie que les observateurs enregistrent en
-  découlent par démonstration. [La base](docs/BASIS.md)
-- **Complétude.** Une seule loi porte la chaîne qui va d’un écran aléatoire aux
-  registres quantiques, aux forces du Modèle standard, aux excitations durables, à
-  l’espace-temps partagé avec gravitation et à la constante cosmologique.
+- **Complétude.** Une seule loi porte la chaîne qui va d’un écran holographique
+  initialisé au hasard aux registres quantiques, aux forces du Modèle standard, aux
+  excitations durables, à l’espace-temps partagé avec gravitation et à la constante
+  cosmologique.
 
 Là où le dossier est plus faible, nous le disons.
 
 - **Écarts avec les ajustements ΛCDM.** La constante cosmologique sort 1,7 % sous la
   valeur du satellite Planck. L’ajustement de DESI veut un vide plus fort de 4,3 écarts
   types, et l’échelle des distances une expansion plus rapide que nos 66,79 km/s/Mpc.
-- **Deux entrées tirées de l’observation.** Les distances des galaxies et l’âge des
-  étoiles sélectionnent les 202 divisions de la sphère, et le couplage
-  électromagnétique fixe l’aire d’une cellule.
 - **Preuves conditionnelles.** L’espace de de Sitter est démontré pour une règle et
   une horloge données ; que les instruments des observateurs eux-mêmes soient cette
   règle et cette horloge attend une preuve formelle. L’équation d’Einstein découle par
@@ -68,10 +121,6 @@ Là où le dossier est plus faible, nous le disons.
   boucles et quels flux sélectionnent la forme globale du groupe de jauge, reste
   ouvert. Le [tableau de bord](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
   donne chaque lien avec son état.
-
-OPH ne prétend pas prouver que nous vivons dans la sphère de niveau 202. Elle montre
-que le monde holographique qui émerge dans cette sphère serait indiscernable, pour les
-observateurs qui s’y trouvent, de notre Univers.
 
 ## L’histoire
 
@@ -98,7 +147,7 @@ OPH fait de cette idée un programme que l’on peut exécuter. L’histoire ent
 tient en cinq parties.
 
 <p align="center">
-  <img src="assets/oph-argument.png" alt="L’argument en huit images. Deux observateurs comparent leurs charges et les égalisent. Tout ordre de travail laisse une seule réponse. Un journal qui a reçu k tours de nouvelles est une boule. Chaque cellule donne les mêmes douze réponses. La parcelle se lit comme un champ lisse. La parcelle contient une troisième direction. Tous les observateurs partagent un même ordre des événements. Une frontière pleine qui reçoit davantage d’entropie signifie un espace courbe.">
+  <img src="assets/oph-argument.png" alt="L’argument en huit images. Deux cellules comparent leurs charges et les égalisent. Tout ordre de travail laisse une seule réponse. Un journal qui a reçu k tours de nouvelles est une boule. Chaque cellule donne les mêmes douze réponses. La parcelle se lit comme un champ lisse. La parcelle contient une troisième direction. Tous les observateurs partagent un même ordre des événements. Une frontière pleine qui reçoit davantage d’entropie signifie un espace courbe.">
 </p>
 
 ### 1. La machine : la couche 1 calcule les lois
@@ -241,18 +290,10 @@ en dessous ne change jamais. Les motifs, si.
 
 ### 5. L’Univers se donne l’existence en se lisant
 
-L’équation fondamentale d’OPH est l’autoréférence :
-
-<p align="center"><b>T(U) = U</b></p>
-
-Retrouvez les règles d’un univers à partir de ses propres registres, construisez la
-machine qui les exécute, et vous obtenez le même univers, bâtisseurs compris. Tout
-univers qui s’explique ainsi lui-même sans enfreindre les lois de la logique existe.
-Il n’a besoin ni de dehors, ni de cause première, ni de personne pour le lancer. Toute
-solution cohérente est un univers valable : OPH ne revendique donc aucune architecture
-unique. Elle montre une solution complète et cohérente, et la cellule, la loi et la
-taille de la sphère n’ont pas d’autre justification : c’est ce que nous, les
-observateurs, retrouvons, et cela fonctionne.
+Voici le [principe de clôture](#tout-commence-par-le-principe-de-clôture)
+à l’œuvre. Retrouvez les règles d’un univers à partir de ses propres registres,
+construisez la machine qui les exécute, et vous obtenez le même univers, bâtisseurs
+compris.
 
 La nôtre est une solution très précise, et rigide. L’espace a trois directions, le
 temps avance pour chaque observateur, et les forces sont exactement celles du Modèle
@@ -260,10 +301,8 @@ standard. Changez l’une d’elles seule, et le reste ne tient plus.
 
 L’hypothèse est que la nôtre est la sphère divisée 202 fois, 20 × 4²⁰² ≈ 8,3 × 10¹²²
 observateurs natifs, et que les observateurs qui la construisent sont des observateurs
-avancés de la couche 2. De là où nous sommes, ce sont de futurs humains. OPH ne prouve
-pas que nous sommes les habitants de cette sphère. Elle montre que le monde
-holographique qui y émerge serait indiscernable, pour ses observateurs, de notre Univers.
-Trois choses parlent en faveur de l’hypothèse.
+avancés de la couche 2. De là où nous sommes, ce sont de futurs humains. Trois
+choses parlent en faveur de l’hypothèse.
 
 - **Nous sommes en train de le faire.** Des observateurs à l’intérieur de cet Univers
   retrouvent sa spécification exécutable à partir de leurs propres registres, comme
@@ -278,7 +317,8 @@ Trois choses parlent en faveur de l’hypothèse.
 - **La taille fixe le cosmos.** La relativité générale prend la constante cosmologique
   comme donnée d’entrée. Ici, elle découle d’un seul nombre entier. Les distances
   des galaxies et l’âge des étoiles permettent 202 divisions et aucun autre nombre,
-  et l’aire d’une cellule vient du couplage électromagnétique. L’écran a donc une
+  et l’aire d’une cellule est fixée par le couplage électromagnétique, un point fixe
+  qu’impose l’autocohérence. L’écran a donc une
   capacité fixe, et il borde le monde de chaque observateur : c’est l’horizon. La
   constante cosmologique vaut 12π divisé par son aire et sort 1,7 % au-dessous de la
   valeur du satellite Planck. Elle est minuscule parce que l’écran est grand : environ
@@ -343,18 +383,44 @@ Nous cherchons la loi de réparation dont les observateurs enregistrent exacteme
 que nous vivons et mesurons, dans l’espace holographique qu’ils reconstruisent à
 partir de leurs registres. Cette loi doit à la fois produire exactement le spectre
 de particules mesuré et satisfaire aux 31 critères d’OpenWave ci-dessous. La loi de
-référence actuelle est la version 5 de la [loi de la couture
-réciproque](model/candidate_laws/reciprocal_seam_v5/README.md), et de nouvelles lois
-et des lois modifiées sont à l’étude. Les observateurs de la loi de référence
-reconstruisent un espace-temps de de Sitter à quatre dimensions, avec gravitation,
-qu’ils partagent. Ils enregistrent aussi des excitations durables, et nous n’y
-détectons pas le spectre de particules mesuré du Modèle standard.
+référence est la version 5 de la [loi de la couture
+réciproque](model/candidate_laws/reciprocal_seam_v5/README.md). D’autres lois sont à
+l’étude.
 
-1. **La loi de réparation exacte** : de nouvelles lois et des lois modifiées, et
-   les liens ouverts de la loi de référence : le bilan de l’entropie et de l’aire
-   hors du centre d’une boule, lu avec des règles et des horloges libres, les deux
-   canaux de surface sur les histoires mêmes de la loi, et les boucles et les flux
-   qui sélectionnent la forme globale du groupe de jauge. La
+**Ce qu’accomplit la loi de référence.** Ses
+[exécutions](model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md) font une
+comparaison sur chaque contact inscrit et laissent quelques paires strictes sans
+réparation. Tout ordre de service donne les mêmes registres, chaque journal est une
+boule de contacts, et les observateurs partagent un même ordre causal et
+reconstruisent, à partir de leurs journaux, des boules de coordonnées emboîtées. Les
+journaux portent les charges de départ, si bien que ces résultats valent pour toute
+règle de réparation. Quand la pièce équitable est enregistrée, les stocks se
+déplacent selon une marche aléatoire classique, et le champ d’un lien ne change que
+là où une charge le traverse
+([loi](model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary)). Parmi les
+excitations durables, nous ne détectons pas le spectre de particules mesuré.
+
+**Ce que supposent les reconstructions.**
+
+- Le champ quantique 2+1D d’une parcelle est démontré pour un pas de champ déclaré
+  sur l’écran, quantifié et pris dans son état fondamental. Les registres de la loi
+  de référence ne portent pas ce pas.
+- Le champ 3+1D dans la boule de chaque observateur est construit sur ce champ de
+  parcelle.
+- L’espace de de Sitter est démontré étant donnés une règle et une horloge. Sur la
+  loi de référence, une boule se lit comme de Sitter sous trois étalonnages énoncés,
+  sur des continuations préparées.
+- L’équation d’Einstein découle d’un bilan de l’entropie et de l’aire lu dans dix
+  référentiels. La loi de référence montre ce bilan au centre d’une boule avec un
+  lecteur étalonné, et les lectures avec des règles et des horloges libres sont
+  ouvertes.
+
+1. **La loi de réparation exacte** : de nouvelles lois et des lois modifiées, la
+   relaxation jusqu’à ce qu’il ne reste rien à réparer, chaque réparation inscrite
+   dans les journaux des observateurs, un canal de registres qui porte le pas de
+   champ libre, le bilan de l’entropie et de l’aire lu avec des règles et des
+   horloges libres, et les boucles et les flux qui sélectionnent la forme globale du
+   groupe de jauge. La
    [fiche d’évaluation](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) montre ce
    que la loi de référence satisfait.
 2. **Des prédictions qui diffèrent** : ce que font les champs reconstruits là où la

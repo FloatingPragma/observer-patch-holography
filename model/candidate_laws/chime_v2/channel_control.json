@@ -1,0 +1,118 @@
+[
+  {
+    "level": 0,
+    "home_sha256": "df869578a8e5c0db257c10a3454619b8f27146d0943687f74df8a0190d0c8cee",
+    "archive_sha256": "2f8e2d8f5e5eeece78cb296a9dcf21f89f82615ed8ff38ecc5d6aae166407f6e",
+    "seed": 616181,
+    "clock_template": {
+      "homes": 20,
+      "writes_per_home": 7,
+      "early": 4,
+      "late": 7,
+      "probe_interval": 3
+    },
+    "terminal_triples": 98304,
+    "held_per_lag": 16384,
+    "max_preparation_sample_replay_error": 0.0,
+    "max_terminal_replay_error": 0.0,
+    "max_forecast_error": 4.440892098500626e-15,
+    "max_held_forecast_error": 3.9968028886505635e-15,
+    "controls": {
+      "max_direct_recurrence_error": 1.807312143953211e-15,
+      "max_direct_and_mixed_change_without_signed_kick": 0.0,
+      "lags": [
+        {
+          "lag": 1,
+          "response_from_transport": 0.3333333333333333,
+          "held_signed_response": 0.3375669338206888,
+          "held_signed_response_se": 0.005548676002860149,
+          "held_linear_imag": -0.1687834669103444,
+          "muted_linear_imag": 0.0,
+          "mixed_24_real": -0.1411241794526646,
+          "mixed_24_real_se": 0.04456148943098499,
+          "mixed_24_real_in_se": -3.1669538261559222
+        },
+        {
+          "lag": 2,
+          "response_from_transport": 0.5438252434444352,
+          "held_signed_response": 0.5307454654015369,
+          "held_signed_response_se": 0.007500254723759813,
+          "held_linear_imag": -0.26537273270076844,
+          "muted_linear_imag": 0.0,
+          "mixed_24_real": 0.08736231784697249,
+          "mixed_24_real_se": 0.10666998744924883,
+          "mixed_24_real_in_se": 0.818996232548893
+        },
+        {
+          "lag": 3,
+          "response_from_transport": 0.5539043528888643,
+          "held_signed_response": 0.5542742292469445,
+          "held_signed_response_se": 0.007841852500560575,
+          "held_linear_imag": -0.27713711462347224,
+          "muted_linear_imag": 0.0,
+          "mixed_24_real": 0.09658896222563179,
+          "mixed_24_real_se": 0.08310527129742043,
+          "mixed_24_real_in_se": 1.162248323333852
+        }
+      ]
+    }
+  },
+  {
+    "level": 1,
+    "home_sha256": "06d63fc574ead077ca51a92b6c8f5b7c4de24c1bb0ffc6fc58874b8cb76b9d63",
+    "archive_sha256": "5a93ec8aa45cc9cd73855a3eff4ea5a266128a40233cfd94dcc996020fec272d",
+    "seed": 616182,
+    "clock_template": {
+      "homes": 80,
+      "writes_per_home": 24,
+      "early": 20,
+      "late": 24,
+      "probe_interval": 4
+    },
+    "terminal_triples": 24576,
+    "held_per_lag": 4096,
+    "max_preparation_sample_replay_error": 0.0,
+    "max_terminal_replay_error": 0.0,
+    "max_forecast_error": 9.992007221626409e-15,
+    "max_held_forecast_error": 8.881784197001252e-15,
+    "controls": {
+      "max_direct_recurrence_error": 2.1892517071555317e-14,
+      "max_direct_and_mixed_change_without_signed_kick": 0.0,
+      "lags": [
+        {
+          "lag": 1,
+          "response_from_transport": 0.3333333333333333,
+          "held_signed_response": 0.33101692576193265,
+          "held_signed_response_se": 0.01358848891433026,
+          "held_linear_imag": -0.16550846288096632,
+          "muted_linear_imag": 0.0,
+          "mixed_24_real": -0.827728380700577,
+          "mixed_24_real_se": 0.6999565450180688,
+          "mixed_24_real_in_se": -1.1825425258066697
+        },
+        {
+          "lag": 2,
+          "response_from_transport": 0.6288806268095577,
+          "held_signed_response": 0.6045237564864404,
+          "held_signed_response_se": 0.018982397898148224,
+          "held_linear_imag": -0.3022618782432202,
+          "muted_linear_imag": 0.0,
+          "mixed_24_real": -1.8229119077578022,
+          "mixed_24_real_se": 0.6537269518528683,
+          "mixed_24_real_in_se": -2.7884912846121686
+        },
+        {
+          "lag": 4,
+          "response_from_transport": 0.9806875083047482,
+          "held_signed_response": 0.9723169712959315,
+          "held_signed_response_se": 0.02646581723646244,
+          "held_linear_imag": -0.4861584856479658,
+          "muted_linear_imag": 0.0,
+          "mixed_24_real": -0.5111621516155394,
+          "mixed_24_real_se": 1.1290635236038247,
+          "mixed_24_real_in_se": -0.4527310828216077
+        }
+      ]
+    }
+  }
+]

@@ -12,40 +12,94 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
+## Everything starts with the closure principle
+
+The closure principle is the basic equation of OPH, an equation of self-reference:
+
+<p align="center"><b>T(𝔘) = R(D(𝔘)) ≅ 𝔘</b></p>
+
+Here 𝔘 is a complete history, everything that ever happens in it, observers and
+their records included. D(𝔘) is the account of its rules and size that observers
+inside 𝔘 can recover from their own records, and R takes that account, has the
+machine built inside 𝔘 and runs it. The sign ≅ says that the run and 𝔘 agree in
+everything observers can read, and in how those readings answer to an
+intervention. Informally the equation says: "I explain myself." Our hypothesis:
+anything that can consistently account for its own existence exists. Every
+consistent mathematical description that solves this equation is such a
+universe. It needs no outside, no first cause and nobody to start it. Our
+Universe reads itself into existence. It can be described as a timeless
+mathematical strange loop, or as the process of answering one question: what is
+a consistent self-creating universe like?
+
+To bring itself into existence, the Universe must evolve observers who reverse
+engineer its fundamental specifications and then build the substrate that it
+runs on. So everything that the inhabitants of a universe can reverse engineer
+is allowed to be part of its specifications. OPH does not need to prove that any
+of them is unique or derived from first principles. Its mission is to prove
+three things about a simple architecture that runs one fixed repair rule.
+
+1. **No contradiction.** Its explanation harbours no logical contradiction. The
+   loop closes at a fixed point that is constructed explicitly and checked by
+   machine, and a theory with a model contains no contradiction.
+2. **Fully closed.** The explanation needs nothing outside itself. Every part of
+   the specification is something its own observers can recover from their
+   records, and every element of physical reality has a counterpart in the
+   theory, in the sense that
+   [Einstein, Podolsky and Rosen](https://doi.org/10.1103/PhysRev.47.777) gave
+   the word complete in 1935.
+3. **Indistinguishable in every detail.** To the observers who inhabit it, the
+   universe it creates must be indistinguishable from ours in every detail.
+   Every value it gives must agree with measurement, and new predictions are
+   [frozen](docs/FROZEN_PREDICTION_LADDER.md) before they are tested.
+
+So OPH proves no uniqueness. The architecture of the simulator and its size are
+designed so that one fixed rule reproduces exactly our Universe. The icosahedral
+cell with twelve ports is one such design choice, and its faithful answers form
+exactly the algebra of the forces of the Standard Model. The size of the sphere
+is another: split 202 times, the sphere holds 20 × 4²⁰² ≈ 8.3 × 10¹²² cells and
+4.86 × 10¹²² bits, and the holographic universe that emerges in it matches ours
+in size, age, cosmological constant and expansion rate, with a horizon 17.7
+billion light-years away, an age of 13.92 billion years with the measured share
+of matter (Planck: 13.8), a cosmological constant 1.7% below the Planck value
+and an expansion rate of 66.79 km/s/Mpc (Planck: 67.4 ± 0.5). Level 201 gives a
+universe half as large and half as old, expanding at 133.6 km/s/Mpc, and level
+203 one twice as large and twice as old, at 33.4 km/s/Mpc. From these
+observations we conclude that we inhabit the level 202 sphere.
+
 ## What OPH claims
 
-**OPH is the most successful candidate for a theory of everything that exists
-today, measured by rigorous mathematical logic, machine-checked theorems, proof
-by simulation, pure logic and completeness.** That is the whole claim, and
-mathematics backs every part of it.
+**OPH is a candidate observers-first theory of everything.** It starts from the
+records that observers keep and compare, not from a stage of space and time. Its
+case rests on rigorous mathematical logic, machine-checked theorems, proof by
+simulation and completeness.
 
-Start a sphere of cells in a uniformly random state and let every cell run one
-fixed local repair rule. The observers who remain share one history, their
-records obey the rules of quantum theory, the forces between them form exactly
-the algebra of the Standard Model, su(3) ⊕ su(2) ⊕ u(1), and from a
-two-dimensional surface each of them reconstructs a three-dimensional space that
-grows as de Sitter space does. Gravity is the balance of entropy and area on the
-boundary of each ball. The size of the sphere then sets the cosmological
-constant within 1.7% of the measured value, with nothing to tune. Every step of
-that chain is a theorem or a run that anyone can repeat, and we know of no other
-candidate that derives as much from one executable rule with its proofs checked
-by machine.
+Start from the [closure
+principle](#everything-starts-with-the-closure-principle): anything that can
+consistently account for its own existence exists. Observers in our Universe
+reverse engineer its computational architecture: a sphere of cells that begins
+in a uniformly random state, in which every cell runs one fixed local repair
+rule. The observers who remain in that sphere share one history, their records
+obey the rules of quantum theory, the forces between them form exactly the
+algebra of the Standard Model, su(3) ⊕ su(2) ⊕ u(1), and from a two-dimensional
+surface each of them reconstructs a three-dimensional space that grows as de
+Sitter space does. Gravity is the balance of entropy and area on the boundary of
+each ball. The size of the sphere then sets the cosmological constant within
+1.7% of the measured value, with nothing to tune. Every step of that chain is a
+theorem or a run that anyone can repeat.
 
-- **Rigorous mathematical logic.** Each step from a random screen to observers
-  who share a 3+1D world with gravity is a theorem with its premises stated.
+- **Rigorous mathematical logic.** Each step from a randomly initialized
+  holographic screen to observers who share a 3+1D world with gravity is a
+  theorem with its premises stated.
   [The papers](paper/README.md)
 - **Machine-checked theorems.** Lean checks the proofs on every change, with no
   admission and no axiom of our own. [Lean library](Lean/README.md)
 - **Proof by simulation.** One fixed local law runs, and the records of its
   observers discharge the premises the theorems need. Anyone can rerun them.
   [Run it](#run-it) · [Experiments](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Pure logic.** Everything starts from one requirement: a universe that
-  creates itself without contradiction, T(U) = U. Given the cell and its law,
-  the quantum rules, the forces and the geometry that observers record follow
-  from them by proof. [The basis](docs/BASIS.md)
-- **Completeness.** One law carries the chain from a random screen to quantum
-  records, the forces of the Standard Model, lasting excitations, a shared
-  spacetime with gravity and the cosmological constant.
+- **Completeness.** One law carries the chain from a randomly initialized
+  holographic screen to quantum records, the forces of the Standard Model,
+  lasting excitations, a shared spacetime with gravity and the cosmological
+  constant.
 
 Where the case is weaker, we say so.
 
@@ -53,9 +107,6 @@ Where the case is weaker, we say so.
   the Planck satellite's value. The DESI fit wants a vacuum 4.3 standard
   deviations stronger, and the distance ladder wants a faster expansion than our
   66.79 km/s/Mpc.
-- **Two inputs from observation.** The distances of galaxies and the ages of
-  stars select the 202 splits of the sphere, and the electromagnetic coupling
-  sets the area of one cell.
 - **Conditional proofs.** De Sitter space is proved given a ruler and a clock;
   that the observers' own instruments are that ruler and clock awaits a formal
   proof. Einstein's equation follows by theorem from the balance of entropy and
@@ -68,10 +119,6 @@ Where the case is weaker, we say so.
   and fluxes select the global form of the gauge group, are open. The
   [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) lists every
   link with its standing.
-
-OPH does not claim to prove that we live in the level 202 sphere. It shows that
-the holographic world that emerges in that sphere would be indistinguishable, to
-the observers inside it, from our Universe.
 
 ## The story
 
@@ -226,18 +273,10 @@ never changes. The patterns do.
 
 ### 5. The Universe reads itself into existence
 
-The basic equation of OPH is self-reference:
-
-<p align="center"><b>T(U) = U</b></p>
-
-Recover the rules of a universe from its own records, build the machine that runs
-them, and you get the same universe, builders included. Any universe that
-explains itself in this way without breaking the laws of logic exists. It needs
-no outside, no first cause and nobody to start it. Every consistent solution is a
-valid universe, so OPH claims no unique architecture. It shows a complete and
-consistent solution, and the cell, the law and the size of the sphere need no
-other justification than this: they are what we, the observers, recover, and
-they work.
+This is the
+[closure principle](#everything-starts-with-the-closure-principle)
+at work. Recover the rules of a universe from its own records, build the machine
+that runs them, and you get the same universe, builders included.
 
 Ours is one very specific solution, and a rigid one. Space has three directions,
 time runs forward for every observer, and the forces are exactly those of the
@@ -245,10 +284,8 @@ Standard Model. Change one of them alone, and the rest cannot fit together.
 
 The hypothesis is that ours is the sphere split 202 times, 20 × 4²⁰² ≈ 8.3 × 10¹²²
 native observers, and that the observers who build it are advanced layer 2
-observers. From where we stand, they are future humans. OPH does not prove that
-we are the inhabitants of that sphere. It shows that the holographic world that
-emerges in it would be indistinguishable, to its observers, from our Universe.
-Three things speak for the hypothesis.
+observers. From where we stand, they are future humans. Three things speak for
+the hypothesis.
 
 - **We are doing it.** Observers inside this Universe are recovering its
   executable specification from their own records, as the equation says they do.
@@ -261,7 +298,8 @@ Three things speak for the hypothesis.
 - **The size sets the cosmos.** General relativity takes the cosmological
   constant as an input. Here it follows from one whole number. The distances of
   galaxies and the ages of stars allow 202 splits and no other count, and the
-  area of one cell comes from the electromagnetic coupling. So the screen has a
+  area of one cell is set by the electromagnetic coupling, a fixed point that
+  self-consistency forces. So the screen has a
   fixed capacity, and it bounds every observer's world: it is the horizon. The
   cosmological constant is 12π divided by its area and comes out 1.7% below the
   Planck satellite's value. It is tiny because the screen is large: about 10¹²²
@@ -322,18 +360,39 @@ The [paper index](paper/README.md) adds the companion papers on
 We are searching for the repair law whose observers record exactly what we
 experience and measure, in the holographic space that they reconstruct from
 their records. That law must both produce exactly the measured particle spectrum
-and meet all 31 OpenWave criteria below. The current reference law is version 5
-of the [reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md),
-and new and modified laws are being researched. The observers of the reference
-law reconstruct a four-dimensional de Sitter spacetime with gravity that they
-share. They also record lasting excitations, and among them we do not detect the
-measured particle spectrum of the Standard Model.
+and meet all 31 OpenWave criteria below. The reference law is version 5 of the
+[reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md). Other
+laws are under investigation.
 
-1. **The exact repair law**: new and modified laws, and the open links of the
-   reference law: the balance of entropy and area away from the centre of a
-   ball, read with free rulers and clocks, the two surface channels on the law's
-   own histories, and the loops and fluxes that select the global form of the
-   gauge group. The
+**What the reference law achieves.** Its
+[runs](model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md) make one
+comparison on every enrolled contact and leave some strict pairs unrepaired.
+Every order of service gives the same records, each journal is a ball of
+contacts, and observers share one causal order and reconstruct nested balls of
+coordinates from their journals. The journals carry the opening loads, so these
+results hold for any repair rule. Recorded ties move stocks as a classical
+random walk, and a link field changes only where a charge crosses
+([law](model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary)). Among the
+lasting excitations we do not detect the measured particle spectrum.
+
+**What the reconstructions assume.**
+
+- The 2+1D quantum field on a patch is proved for a declared field step on the
+  screen, quantized and started in its ground state. The records of the
+  reference law carry no such step.
+- The 3+1D field in each observer's ball is built on that patch field.
+- De Sitter space is proved given a ruler and a clock. On the reference law a
+  ball reads as de Sitter under three stated calibrations on prepared
+  continuations.
+- Einstein's equation follows from a balance of entropy and area read in ten
+  frames. The reference law shows that balance at the centre of a ball with a
+  calibrated reader, and the readings with free rulers and clocks are open.
+
+1. **The exact repair law**: new and modified laws, settling until nothing is
+   left to repair with every repair in the observers' journals, a record channel
+   that carries the free field step, the balance of entropy and area read with
+   free rulers and clocks, and the loops and fluxes that select the global form
+   of the gauge group. The
    [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) shows what
    the reference law meets.
 2. **Predictions that differ**: what the reconstructed fields do where general

@@ -1,0 +1,162 @@
+[
+  {
+    "homes": 20,
+    "passes": 6,
+    "strict": 3,
+    "flags": 1,
+    "recipients": [
+      {
+        "home": 0,
+        "version": 5,
+        "digest": "6acddf596c719419a3a256937e6f4b7e77e5468344a229bcc9ac0069d4d1ea3b"
+      },
+      {
+        "home": 19,
+        "version": 5,
+        "digest": "6acddf596c719419a3a256937e6f4b7e77e5468344a229bcc9ac0069d4d1ea3b"
+      }
+    ],
+    "load": "c76aeb6d4bdbda3343aea008ee7f1ca8eb886fc4971480cab6db80a7005007d1",
+    "causal": {
+      "last_odd": 5,
+      "all_odd": 49,
+      "transferred": 22,
+      "rate": {
+        "mean": 3.190189863876521,
+        "descriptive_se": 1.8219818711710305
+      },
+      "field_change": {
+        "mean": 3.2360850242137404,
+        "descriptive_se": 1.049517605788496
+      }
+    },
+    "transfer_penalty": 19.26268644281481,
+    "phase_penalty": 258.6723039497957,
+    "fit": {
+      "reports": 612,
+      "whitened_rms": 1.0218668512187175,
+      "quadratic": 639.0576593112298,
+      "contrast_cost": 474.2595416082212
+    }
+  },
+  {
+    "homes": 80,
+    "passes": 61,
+    "strict": 12,
+    "flags": 0,
+    "recipients": [
+      {
+        "home": 0,
+        "version": 11,
+        "digest": "db2c81eb7884c4cfd26829ea45acd79bfa838da9c2b419349ad21338e7347cd0"
+      },
+      {
+        "home": 79,
+        "version": 11,
+        "digest": "db2c81eb7884c4cfd26829ea45acd79bfa838da9c2b419349ad21338e7347cd0"
+      }
+    ],
+    "load": "311670930a11302b2abeb3ff500e7a94a3dce43248e633229ccf840f1fb7d808",
+    "causal": {
+      "last_odd": 112,
+      "all_odd": 782,
+      "transferred": 412,
+      "rate": {
+        "mean": 1.1365993237687309,
+        "descriptive_se": 0.7271699610016804
+      },
+      "field_change": {
+        "mean": 0.16477216832378513,
+        "descriptive_se": 0.39420230937892153
+      }
+    },
+    "transfer_penalty": 152.47195082624967,
+    "phase_penalty": 22584.594603610367,
+    "fit": {
+      "reports": 24522,
+      "whitened_rms": 0.9988811377415776,
+      "quadratic": 24467.15721733115,
+      "contrast_cost": 19253.82486263836
+    }
+  },
+  {
+    "homes": 320,
+    "passes": 65,
+    "strict": 47,
+    "flags": 1,
+    "recipients": [
+      {
+        "home": 0,
+        "version": 23,
+        "digest": "c30c719d13d88f0cfa5510c5dc84bac7d5c458ad357c3ef47bd336d1118fe07a"
+      },
+      {
+        "home": 319,
+        "version": 21,
+        "digest": "c30c719d13d88f0cfa5510c5dc84bac7d5c458ad357c3ef47bd336d1118fe07a"
+      }
+    ],
+    "load": "ee0877c0b759115a10d3b44aca0fb806dda6a71801aed8d21d44ecf7d6c6d811",
+    "causal": {
+      "last_odd": 245,
+      "all_odd": 2662,
+      "transferred": 1345,
+      "rate": {
+        "mean": 0.5938972932606111,
+        "descriptive_se": 0.4745898342617559
+      },
+      "field_change": {
+        "mean": 0.7171402103249003,
+        "descriptive_se": 0.2897448543994967
+      }
+    },
+    "transfer_penalty": 446.57730968654505,
+    "phase_penalty": 47087.39795128774,
+    "fit": {
+      "reports": 104130,
+      "whitened_rms": 0.9972584886232106,
+      "quadratic": 103559.83546973627,
+      "contrast_cost": 85865.10516442283
+    }
+  },
+  {
+    "homes": 1280,
+    "passes": 220,
+    "strict": 184,
+    "flags": 1,
+    "recipients": [
+      {
+        "home": 0,
+        "version": 47,
+        "digest": "db51d0c819a12bf3b3f597090dab8b0675d75d0f9a03da08e5005abcfaf4b9e4"
+      },
+      {
+        "home": 1279,
+        "version": 43,
+        "digest": "db51d0c819a12bf3b3f597090dab8b0675d75d0f9a03da08e5005abcfaf4b9e4"
+      }
+    ],
+    "load": "cac803e8a022fce8855e9331ff16c1b111134a3ce7b5561ffc4a2353fb4b0b85",
+    "causal": {
+      "last_odd": 2808,
+      "all_odd": 25562,
+      "transferred": 13030,
+      "rate": {
+        "mean": 1.024859819487059,
+        "descriptive_se": 0.19361221499981032
+      },
+      "field_change": {
+        "mean": 0.38786467695432525,
+        "descriptive_se": 0.11147723898545621
+      }
+    },
+    "transfer_penalty": 4124.719256254379,
+    "phase_penalty": 1125641.6951788159,
+    "fit": {
+      "reports": 1408440,
+      "whitened_rms": 0.9994805285968222,
+      "quadratic": 1406977.0914621095,
+      "contrast_cost": 1211730.103227821
+    }
+  }
+]
