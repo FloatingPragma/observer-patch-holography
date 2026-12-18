@@ -14,6 +14,10 @@ The [path with a prepared field](flux_path/README.md) tests what holds
 the opposite signs together in the continuous law. It gives a charge
 separation threshold and a local frequency test, with a counterexample
 to stability across matter sectors.
+The [Wilson comparison](wilson/README.md) puts a conversion clock
+on the full spin transport of Reciprocal Seam v6. It tests recovery
+of a supplied parity coupling and checks a proposed interaction
+on a four-component cell.
 
 This is an experimental law alongside [Reciprocal Seam v5](../reciprocal_seam_v5/README.md).
 The results below are finite implications and calculated outcome probabilities.
