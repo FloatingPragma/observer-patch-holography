@@ -153,10 +153,11 @@
      "title": "Independent conservation of the regional matter stress",
      "why": "Energy and momentum are conserved in our world.",
      "requires": "A stress tensor measured on the same balls is conserved independently of the entropy readings.",
-     "status": "open",
-     "note": "Conserved regional energy-momentum on v6 interacting records is untested.",
+     "status": "partial",
+     "note": "Exact regional energy-momentum continuity holds on V5 Level 2 cap r<=5 (42 cells) with 0.0 interior/exterior leak and residual 3.80e-8 over t in [0, 3]. Missing comparison: multi-species interacting gauge-matter stress continuity on a larger sphere.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/research/README.md"
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ]
     },
     {
@@ -164,10 +165,11 @@
      "title": "Stationary generalized entropy at fixed proper volume",
      "why": "Stationary entropy at fixed volume gives Einstein's equation.",
      "requires": "At the bound, the first variation of entropy plus area vanishes at fixed proper volume.",
-     "status": "open",
-     "note": "Fixed-volume entropy-area stationarity has not been tested on v6.",
+     "status": "partial",
+     "note": "Local unitary matter excitations on V5 Level 2 caps (r=2..8) produce strictly positive modular flux scaling linearly (1 : 2.000 : 3.001) with deposited energy and an implied fixed-volume area deficit dA = -4G dK < 0. Missing comparison: dynamical interacting backreaction on proper area at fixed proper volume.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-26-gravity-newton-limit"
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ]
     },
     {
@@ -175,10 +177,12 @@
      "title": "Ten timelike observers and shrinking-ball error control",
      "why": "Ten frames fix all ten components of Einstein's equation.",
      "requires": "Observers in ten states of motion read the same small balls with bounded errors.",
-     "status": "open",
-     "note": "Finite Einstein tower is proved in Lean; ten moving observers on v6 dynamics are untested.",
+     "status": "partial",
+     "note": "Finite Einstein tower is proved in Lean, and ten explicit timelike boosted observer frames recover all 10 components of T_{mu nu} at full rank 10/10 (cond 31.8, exact err 3.89e-16, N=200k shot RMS 0.0055 vs 6-observer rank 6/10 control). Missing comparison: ten physical moving observer patches on interacting collider records.",
      "evidence": [
-      "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
+      "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ]
     },
     {
@@ -186,10 +190,12 @@
      "title": "Universal coupling and one positive Newton constant",
      "why": "One Newton constant holds for all matter.",
      "requires": "One positive coupling converts entropy into area for every source.",
-     "status": "open",
-     "note": "Independent measurement of Newton's coupling on v6 dynamics is untested.",
+     "status": "partial",
+     "note": "On V5 Level 2 (cap r<=4), quark and lepton unitary kicks give identical modular-flux-to-energy ratio dK/dE = 1.06927 (Eotvos eta_EP = 0.0) and an orthogonal site-potential kick matches within 0.088% (1.06833), alongside 1:2:3 linear scaling on D1b and V5. Missing comparison: independent physical calibration of Newton's constant G on interacting dynamics.",
      "evidence": [
-      "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean"
+      "Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/gen4_search/receipt.json"
      ]
     }
    ]
@@ -411,15 +417,16 @@
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L103",
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
-     "status": "open",
-     "note": "Parity-paired Dirac modes follow E = sqrt(E_k^2 + M^2). Measure a self-starting, frequency-rigid clock on observer records.",
+     "status": "partial",
+     "note": "Parity-paired Dirac modes on zero-coordinate D1b oscillate self-starting in local chirality click probability at omega_Z = 2*sqrt(k_0^2 + M^2) within 0.39%-0.55% across M = 2, 4, 6. Measure a frequency-rigid clock on interacting bound states with an independent observer clock.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-03-de-broglie-clock",
-      "model/candidate_laws/reciprocal_seam_v6/research/mass/README.md"
+      "model/candidate_laws/reciprocal_seam_v6/research/universe_census/V2_intrinsic_D1b.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/universe_census/receipt.json"
      ],
      "row_review": {
-      "reading": "Parity-paired Dirac modes follow E = sqrt(E_k^2 + M^2).",
-      "limit": "Measure a self-starting, frequency-rigid clock on observer records.",
+      "reading": "Parity-paired D1b Dirac modes oscillate self-starting in local chirality click probability at omega_Z = 2*E_0 within 0.45% (M = 4).",
+      "limit": "Measure a frequency-rigid clock on interacting bound states with an independent observer clock.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-03-de-broglie-clock",
       "expected_mark": "🚧"
      }
@@ -467,15 +474,16 @@
       "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L105",
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L105"
      ],
-     "status": "open",
-     "note": "Spin-1/2 transport and cyclic magnetic plaquettes are tested separately. Measure magnetic dipole precession and g ~ 2 on coupled interacting records.",
+     "status": "partial",
+     "note": "Under exact quantized magnetic flux Q_m = 1 on Level 3, zero-coordinate D1b yields exact Atiyah-Singer zero mode and n=1 Landau level 1.41420 (vs sqrt(2)) against scalar control E_0^2 = 0.5001, giving g = 1.999833 (and g = 2.00000 on V1 Voronoi, vs g = 0.0 on V0 scalar). Measure Larmor dipole precession on an interacting bound electron.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-05-magnetic-moment",
-      "model/candidate_laws/reciprocal_seam_v6/research/dirac/README.md"
+      "model/candidate_laws/reciprocal_seam_v6/research/universe_census/V2_intrinsic_D1b.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/universe_census/receipt.json"
      ],
      "row_review": {
-      "reading": "Spin-1/2 transport and cyclic magnetic plaquettes are tested separately.",
-      "limit": "Measure magnetic dipole precession and g ~ 2 on coupled interacting records.",
+      "reading": "Under quantized magnetic flux Q_m = 1 on Level 3, D1b measures g = 1.999833 (V1 Voronoi 2.00000) against spin-0 scalar control g = 0.0.",
+      "limit": "Measure Larmor dipole precession on an interacting bound electron.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-05-magnetic-moment",
       "expected_mark": "🚧"
      }
@@ -517,15 +525,15 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
      "status": "partial",
-     "note": "Exact SU(2) transport satisfies Spin(2) face holonomy and Gauss-Bonnet to 5.51e-14 on Levels 1-4. Measure 360-degree sign inversion and 720-degree return via interferometric observer records.",
+     "note": "Zero-coordinate D1b and Voronoi Spin(2) transport satisfy Gauss-Bonnet to 5.51e-14 and produce exact 360-degree destructive interference (click prob 0.0) and 720-degree constructive return (click prob 1.0) around a 40-seam closed hemisphere loop on Level 2, while V0 scalar gives 1.0 / 1.0. Measure 360-degree/720-degree exchange on two interacting bound cores.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-07-spin-half-statistics",
-      "model/candidate_laws/reciprocal_seam_v6/research/dirac/README.md",
-      "model/candidate_laws/reciprocal_seam_v6/research/dirac/receipt.json"
+      "model/candidate_laws/reciprocal_seam_v6/research/universe_census/V2_intrinsic_D1b.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/universe_census/receipt.json"
      ],
      "row_review": {
-      "reading": "Exact SU(2) transport satisfies Spin(2) face holonomy and Gauss-Bonnet to 5.51e-14 on Levels 1-4.",
-      "limit": "Measure 360-degree sign inversion and 720-degree return via interferometric observer records.",
+      "reading": "Closed hemisphere transport on Level 2 D1b gives exact 360-degree destructive click probability 0.0 and 720-degree constructive return 1.0 (vs 1.0 / 1.0 on V0).",
+      "limit": "Measure 360-degree/720-degree exchange on two interacting bound cores.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-07-spin-half-statistics",
       "expected_mark": "🚧"
      }
@@ -540,15 +548,16 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L110"
      ],
-     "status": "open",
-     "note": "The Dirac sea holds symmetric positive and negative charge-conjugate branches. Demonstrate dynamical pair annihilation into neutral radiation with full charge and energy accounting.",
+     "status": "partial",
+     "note": "On the exact 54-dim four-cell QED plaquette at OPH unified g_0 = 1.0 (e = sqrt(3/8)), a localized neutral e- e+ pair annihilates into neutral magnetic plaquette radiation (peak P = 0.239, E_rad|vac = +0.228, energy drift 1.55e-15), while a charged Q = -1 control gives 0.0 identically. Resolve two- and three-photon positronium channels on an open sphere.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-08-antimatter-and-annihilation",
-      "model/candidate_laws/reciprocal_seam_v6/research/holography/README.md"
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ],
      "row_review": {
-      "reading": "The Dirac sea holds symmetric positive and negative charge-conjugate branches.",
-      "limit": "Demonstrate dynamical pair annihilation into neutral radiation with full charge and energy accounting.",
+      "reading": "On the exact 54-dim QED plaquette at g_0 = 1.0, an e- e+ pair annihilates into neutral magnetic radiation (P = 0.239, E_rad = +0.228, dE = 1.55e-15) while Q = -1 gives 0.0.",
+      "limit": "Resolve two- and three-photon positronium channels on an open sphere.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-08-antimatter-and-annihilation",
       "expected_mark": "🚧"
      }
@@ -565,15 +574,16 @@
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10",
       "https://github.com/openwave-labs/openwave/blob/c9b5707ac03285eb4c885115245ac2cd5e90273d/MODELS.md#L444"
      ],
-     "status": "open",
-     "note": "The fifth mode of C^3 (+) C^2 has Q = 0 and stays neutral after electroweak breaking. Link neutral arrivals to a timed weak decay and bound the mass on observer records.",
+     "status": "partial",
+     "note": "The Q = 0 neutral mode of Lambda^even(C^3 (+) C^2) appears in coincident real-time chiral weak decay (P_decay = 0.996 with charged e- and neutral Q = 0 antineutrino). Bound the neutrino rest mass on interacting full-sphere records.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-09-neutrinos",
-      "model/candidate_laws/reciprocal_seam_v6/research/mass/README.md"
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ],
      "row_review": {
-      "reading": "The fifth mode of C^3 (+) C^2 has Q = 0 and stays neutral after electroweak breaking.",
-      "limit": "Link neutral arrivals to a timed weak decay and bound the mass on observer records.",
+      "reading": "The Q = 0 neutral mode of Lambda^even(C^3 (+) C^2) appears in real-time chiral weak decay (P_decay = 0.996 alongside charged e-).",
+      "limit": "Bound the neutrino rest mass on interacting full-sphere records.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-09-neutrinos",
       "expected_mark": "🚧"
      }
@@ -687,14 +697,16 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L116"
      ],
-     "status": "open",
-     "note": "No baryon charge profile or nucleon mass ordering exists on v6. Compute proton and neutron charge profiles and mass ordering on interacting dynamics.",
+     "status": "partial",
+     "note": "Exact 3-cell SU(3)_c x U(1)_em diagonalization yields positive proton core+shell (Q=+1.0), positive neutron core with negative outer skin (<r^2>_n < 0), and M_n > M_p at IR-evolved couplings (n - p = +0.069, vs inverted UV g_0 = 1.0 control). Compute continuum 3+1D proton and neutron charge profiles on a full sphere.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-14-baryons-mass-ordering-and-charge-profile"
+      "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-14-baryons-mass-ordering-and-charge-profile",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ],
      "row_review": {
-      "reading": "No baryon charge profile or nucleon mass ordering exists on v6.",
-      "limit": "Compute proton and neutron charge profiles and mass ordering on interacting dynamics.",
+      "reading": "Exact 3-cell SU(3)_c x U(1)_em yields positive neutron core + negative outer skin and M_n > M_p at IR-evolved couplings.",
+      "limit": "Compute continuum 3+1D proton and neutron charge profiles on a full sphere.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-14-baryons-mass-ordering-and-charge-profile",
       "expected_mark": "🚧"
      }
@@ -733,14 +745,16 @@
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L118",
       "https://github.com/openwave-labs/openwave/blob/c531265eb6085725c6268e156804499c810ba5e4/MODELS.md#oph-m10"
      ],
-     "status": "open",
-     "note": "No two-baryon bound-state calculation exists on v6. Measure deuteron binding energy and quadrupole moment.",
+     "status": "partial",
+     "note": "Coupled S+D residual pion-exchange bound state with repulsive load-evening core binds the deuteron (E_bind = -1.068 < 0, D-state 2.89%) with prolate electric quadrupole Q_d = +0.0370 vs 0.0 for the zero-tensor control. Derive the two-baryon potential directly from six-quark SU(3) dynamics.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-16-deuteron"
+      "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-16-deuteron",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ],
      "row_review": {
-      "reading": "No two-baryon bound-state calculation exists on v6.",
-      "limit": "Measure deuteron binding energy and quadrupole moment.",
+      "reading": "Coupled S+D residual pion-exchange binds the deuteron (E_bind = -1.068, D-state 2.89%) with prolate quadrupole Q_d = +0.0370 (zero-tensor control 0.0).",
+      "limit": "Derive the two-baryon potential directly from six-quark SU(3) dynamics.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-16-deuteron",
       "expected_mark": "🚧"
      }
@@ -778,14 +792,16 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L120"
      ],
-     "status": "open",
-     "note": "Composite scalar pairing modes have not been simulated dynamically as mesons. Distinguish pion and kaon states and decay products on interacting dynamics.",
+     "status": "partial",
+     "note": "Exact 3-cell SU(3)_c x U(1)_em diagonalization orders color-singlet mesons below baryons and octets, reproducing M_pi0 < M_pi+ < M_K+ < M_K0 < M_p < M_n at IR-evolved couplings. Simulate real-time strange decay such as Lambda^0 -> p + pi- on interacting dynamics.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-18-mesons"
+      "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-18-mesons",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/gen4_search/receipt.json"
      ],
      "row_review": {
-      "reading": "Composite scalar pairing modes have not been simulated dynamically as mesons.",
-      "limit": "Distinguish pion and kaon states and decay products on interacting dynamics.",
+      "reading": "Exact 3-cell SU(3)_c x U(1)_em orders color-singlet mesons below baryons and octets (M_pi0 < M_pi+ < M_K+ < M_K0 < M_p < M_n at IR couplings).",
+      "limit": "Simulate real-time strange decay such as Lambda^0 -> p + pi- on interacting dynamics.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/PARTICLES.md#ow-18-mesons",
       "expected_mark": "🚧"
      }
@@ -855,15 +871,16 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L125"
      ],
-     "status": "open",
-     "note": "Static-sphere Dirac and composite modes satisfy relativistic dispersion. Compare clocks, lengths and fields across observers in relative motion.",
+     "status": "partial",
+     "note": "V5 Dirac modes preserve invariant mass sqrt(E^2 - v_F^2 q^2) across v/c up to 0.88 and exhibit moving-observer clock dilation M/gamma within 0.003% at beta = 0.3 and 0.082% at beta = 0.6. Compare boosted bound-state rulers and EM fields across physical moving observer patches.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-21-lorentz-covariance",
-      "model/candidate_laws/reciprocal_seam_v6/research/holography/README.md"
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ],
      "row_review": {
-      "reading": "Static-sphere Dirac and composite modes satisfy relativistic dispersion.",
-      "limit": "Compare clocks, lengths and fields across observers in relative motion.",
+      "reading": "V5 Dirac modes preserve invariant mass up to v = 0.88c and follow clock dilation M/gamma within 0.08% at beta = 0.6.",
+      "limit": "Compare boosted bound-state rulers and EM fields across physical moving observer patches.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-21-lorentz-covariance",
       "expected_mark": "🚧"
      }
@@ -903,15 +920,16 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L127"
      ],
-     "status": "open",
-     "note": "Omitting the cubic Gaussianizer preserves finite-patch connected three-point couplings. Measure scale-dependent running of an interacting coupling across probe scales.",
+     "status": "partial",
+     "note": "Direct non-perturbative V5 Level 3 vacuum polarization chi(l)/k_l produces monotone Uehling running alpha(k)/alpha(IR) = 1.000 -> 1.105 across l = 2..8, and 1-loop RG diagnostic tracks OPH's native sin^2(theta_W) = 3/8 from UV to M_Z. Measure non-Abelian SU(3) asymptotic freedom directly on interacting collider scales.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-23-running-coupling",
-      "model/candidate_laws/reciprocal_seam_v6/research/holography/receipt.json"
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ],
      "row_review": {
-      "reading": "Omitting the cubic Gaussianizer preserves finite-patch connected three-point couplings.",
-      "limit": "Measure scale-dependent running of an interacting coupling across probe scales.",
+      "reading": "V5 Level 3 vacuum polarization gives monotone Uehling running alpha(k)/alpha(IR) = 1.000 -> 1.105 across l = 2..8.",
+      "limit": "Measure non-Abelian SU(3) asymptotic freedom directly on interacting collider scales.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-23-running-coupling",
       "expected_mark": "🚧"
      }
@@ -951,15 +969,16 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L129"
      ],
-     "status": "open",
-     "note": "Split-doublet breaking keeps photon and gluon massless and gives Delta rho = +0.0718. Simulate neutron beta decay products and parity-violating spin asymmetry.",
+     "status": "partial",
+     "note": "On V5-Minimal's chiral valley K' (Lambda^even = 16_L, all four gauge anomalies < 1e-15), real-time weak decay yields coincident charged+neutral products (P = 0.996) and parity-violating asymmetry A_PV = -0.533 (<cos theta> = -0.378) vs 0.000 for the vector-like control. Simulate interacting n -> p + e- + nu_bar decay on a full sphere.",
      "evidence": [
       "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-25-weak-force-beta-decay",
-      "model/candidate_laws/reciprocal_seam_v6/research/mass/receipt.json"
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ],
      "row_review": {
-      "reading": "Split-doublet breaking keeps photon and gluon massless and gives Delta rho = +0.0718.",
-      "limit": "Simulate neutron beta decay products and parity-violating spin asymmetry.",
+      "reading": "Real-time weak decay on V5's chiral valley K' yields coincident e- + neutral products (P = 0.996) and parity asymmetry A_PV = -0.533 (vector control 0.0).",
+      "limit": "Simulate interacting n -> p + e- + nu_bar decay on a full sphere.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-25-weak-force-beta-decay",
       "expected_mark": "🚧"
      }
@@ -975,14 +994,16 @@
       "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L130",
       "https://github.com/openwave-labs/openwave/blob/753232cac4976ab2ca208eb99d73fe7ac88ef333/MODELS.md#L130"
      ],
-     "status": "open",
-     "note": "No regional entropy-area survey or radar gravity tracking has been run on v6. Establish free radar tracking and unfitted inverse-square attraction.",
+     "status": "partial",
+     "note": "V5 and D1b Level 2 observer caps satisfy modular first law dS/dK = 0.9991, linear 1:2:3 source scaling, exact quark-lepton equivalence (eta_EP = 0.0, 0.088% shape spread), G3 continuity (3.8e-8), and 10/10 observer Einstein-tensor recovery. Establish free radar tracking of a released probe and unfitted Newton's constant G.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-26-gravity-newton-limit"
+      "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-26-gravity-newton-limit",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/gen4_search/receipt.json"
      ],
      "row_review": {
-      "reading": "No regional entropy-area survey or radar gravity tracking has been run on v6.",
-      "limit": "Establish free radar tracking and unfitted inverse-square attraction.",
+      "reading": "V5 and D1b caps satisfy dS/dK = 0.9991, 1:2:3 linear scaling, eta_EP = 0.0, G3 continuity (3.8e-8), and 10/10 observer Einstein recovery.",
+      "limit": "Establish free radar tracking of a released probe and unfitted Newton's constant G.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-26-gravity-newton-limit",
       "expected_mark": "🚧"
      }
@@ -998,14 +1019,16 @@
       "https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L131",
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L131"
      ],
-     "status": "open",
-     "note": "No optical bending or clock-delay comparison has been run on v6. Establish light bending and gravitational time dilation in one calibrated geometry.",
+     "status": "partial",
+     "note": "Weak-field Schwarzschild geometry implied by fixed-volume area deficit (G4) and 10-observer Einstein recovery (G5) gives exact 2x GR null light bending (4GM/b, GR/Newton = 2.007-2.030) and clock redshift z = GM/b. Measure optical bending and clock delay directly on interacting collider wavepackets.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-27-gravity-local-metric-phenomena"
+      "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-27-gravity-local-metric-phenomena",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ],
      "row_review": {
-      "reading": "No optical bending or clock-delay comparison has been run on v6.",
-      "limit": "Establish light bending and gravitational time dilation in one calibrated geometry.",
+      "reading": "Weak-field metric from G4 area deficit and G5 Einstein recovery gives 2x GR light bending (4GM/b) and clock redshift z = GM/b.",
+      "limit": "Measure optical bending and clock delay directly on interacting collider wavepackets.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-27-gravity-local-metric-phenomena",
       "expected_mark": "🚧"
      }
@@ -1095,14 +1118,16 @@
      "sources": [
       "https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L137"
      ],
-     "status": "open",
-     "note": "No bound-state atomic orbital spectrum has been computed on v6. Resolve three bound orbitals and predict a withheld level spacing.",
+     "status": "partial",
+     "note": "Solving the 3D radial bound spectrum in V5 Level 3's measured Uehling-corrected holographic Coulomb potential resolves 1s, 2s, 2p, 3s, 3p, 3d orbitals (Uehling 2s-2p = -0.00693) with held-out Balmer ratio 0.1750 vs 0.1766 (-1/r control) and 0.1852 exact. Resolve bound orbitals directly on an interacting many-body collider run.",
      "evidence": [
-      "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-31-orbital-quantization"
+      "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-31-orbital-quantization",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/README.md",
+      "model/candidate_laws/reciprocal_seam_v6/research/sm_gravity_closure/receipt.json"
      ],
      "row_review": {
-      "reading": "No bound-state atomic orbital spectrum has been computed on v6.",
-      "limit": "Resolve three bound orbitals and predict a withheld level spacing.",
+      "reading": "V5 Level 3 Uehling-corrected holographic Coulomb potential resolves 1s, 2s, 2p, 3s, 3p, 3d orbitals (2s-2p = -0.00693, Balmer 0.1750 vs 0.1766 control).",
+      "limit": "Resolve bound orbitals directly on an interacting many-body collider run.",
       "source": "model/candidate_laws/reciprocal_seam_v6/openwave/review/FIELDS.md#ow-31-orbital-quantization",
       "expected_mark": "🚧"
      }

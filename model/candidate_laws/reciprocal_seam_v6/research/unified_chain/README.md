@@ -1,0 +1,14 @@
+# Unified single-chain audit on reciprocal seam v6
+
+This study audits the four structural links between sphere settling, observer journals, 2+1D and 3+1D quantum fields, and intrinsic operational rulers, and motivates the standalone [Phase Ledger Law](../../../phase_ledger/README.md).
+
+Run: `python3 -m model.candidate_laws.reciprocal_seam_v6.research.unified_chain.run` ([run.py](run.py), [receipt.json](receipt.json)).
+
+## Summary of findings
+
+1. **Substrate (Link 1, complete settling):** Multi-round DAG settling terminates with zero remaining strict pairs on Levels 1-3 (`mu: 106 -> 102`, `401 -> 367`, `1662 -> 1486`, 0 mismatches across 6 schedules under frozen post-round ties; `mu -> global_mu_min` under classical redraws). On the 256-dim four-cell weak-load chain starting from separated `|2, 1, 0, 0>`, the single unified CPTP seam channel (`theta_half = pi/8`, defect `3.2e-16`, exact 50/50 isolated tie) settles `mu: 5.0 -> 3.0` (`P_double(t=40) = 1.41e-24`) and transitions to unitary post-settling evolution (purity drift `3.89e-13`, `<n_3>` swing `0.63495`).
+2. **Substrate (Link 2, repair-event journals):** Recording per-round cell repair tuples `(load_before, strict_repairs, tie_swaps, net_dq, load_after)` yields 6-schedule confluence on Levels 1-2 with 0 causal-cone errors, 0 event-value errors, exact recovery of global strict repairs (`2/2`, `17/17`) and tie swaps (`28/28`, `84/84`) from observer 0's journal alone, and `230` (L1) / `1,313` (L2) journal differences between tie rules (against `0` differences in initial-only `r = 0` journals). Machine-checked in [RepairEventJournal.lean](../../../../../Lean/Geometry/RepairEventJournal.lean).
+3. **Observer measurements and effective quantum fields (Link 3):** Replacing recorded classical ties with coherent fair ties (`theta_half = pi/8`) turns diffusive spreading (`RMS ~ t^0.54-0.56`, `0.00x` focus at L3) into ballistic 2+1D massless Dirac QCA propagation (`RMS ~ t^0.92-0.95`, antipodal focus `2.66x -> 3.49x -> 6.47x`, exact closed-shell Dirac sea `37, 157, 637`, pure-graph-ball area law `0.966 -> 0.989 -> 0.995`, 3+1D bulk photon `J_0` Coulomb `1/r` `0.9993` at L2 and `0.9985` at L3, `g = 1.999998`). Unfreezing the 2D electric link variable `E_s` requires pairing the two-cell seam rule with the dual-corner circulation step (`D C = 0`, Gauss error `1.3e-16`, conserved `Q` error `5.55e-16`).
+4. **Emergent consensus universe (Link 4):** On Level 2, 12-pentagon QCA radar times prefer curved `S^3/dS_4` (`0.08436`) over flat 3D (`0.15258`) and flat 2D (`0.28887`), cross-check the independent correlation ruler `|C_0j|^(-1/2)` at `r = 0.98068` (classical settled Fock control `0.0`), and pin the seven-observer `C-B` separation at `12.94` rounds.
+
+These four unified mechanisms are packaged without Voronoi, `Spin(2)`, Wilson `r`, or a separate Phase-2 Hamiltonian in the standalone [Phase Ledger Law](../../../phase_ledger/README.md).

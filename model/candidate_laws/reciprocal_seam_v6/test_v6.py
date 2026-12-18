@@ -5,7 +5,14 @@ import numpy as np
 from scipy.linalg import eigh
 
 from model.candidate_laws.reciprocal_seam_v6 import evaluate_law as ev6
-from model.candidate_laws.reciprocal_seam_v6.geometry import build_scalar_laplacian, build_wilson_dirac, load_sphere
+from model.candidate_laws.reciprocal_seam_v6.geometry import (
+    build_magnetic_scalar_laplacian,
+    build_monopole_u1_phases,
+    build_scalar_laplacian,
+    build_wilson_dirac,
+    load_intrinsic_sphere,
+    load_sphere,
+)
 from model.candidate_laws.reciprocal_seam_v6.research.causal_set.run import (
     build_panel_and_masked_recovery,
     run_part_a_confluence,
@@ -258,3 +265,175 @@ def test_combined_pentagon_nosignalling_confinement_mouth_and_baryon():
     assert p6["bare_1f_weight_above_3E0"] < 1e-6
     assert p6["baryon_3f_weight_above_3E0"] > 0.99
     assert p6["continuum_broadening_ratio"] > 5.0
+
+
+def test_zero_coordinate_d1b_multiplets_g2_and_720deg():
+    from scipy.sparse.linalg import eigsh
+
+    g2 = load_intrinsic_sphere(2, use_yamabe=True)
+    assert g2["intrinsic_zero_coordinate"] is True
+    assert g2["spin_check"]["gauss_bonnet_err"] < 1e-10
+    H2 = build_wilson_dirac(g2, mass=0.0, wilson_r=1.0)
+    mult = group_multiplets(low_positive_spectrum(H2, k=20), tol=0.03)
+    assert [m[1] for m in mult[:4]] == [2, 4, 6, 8]
+    assert abs(mult[0][0] - 1.0) < 0.002
+
+    # OW-05 gyromagnetic ratio g ~ 2 under exact quantized magnetic flux Q_m = 1 on Level 2 D1b
+    A1 = build_monopole_u1_phases(g2, 1)
+    H2_B = build_wilson_dirac(g2, mass=0.0, wilson_r=1.0, u1_phases=A1)
+    L2_B = build_magnetic_scalar_laplacian(g2, u1_phases=A1)
+    e0_d = float(np.sort(np.abs(eigsh(H2_B, k=10, sigma=0.0, which="LM", return_eigenvectors=False)))[0])
+    e0_sc_sq = float(np.mean(np.sort(np.real(eigsh(L2_B, k=4, sigma=-1e-4, which="LM", return_eigenvectors=False)))[:2]))
+    g_val = 2.0 * (1.0 - (e0_d ** 2) / e0_sc_sq)
+    assert abs(g_val - 2.0) < 0.01
+
+
+def test_law_mutation_search_m9_hand_projector_and_monotonic_lineage():
+    from model.candidate_laws.reciprocal_seam_v6.research.law_search.run import run_mouth_mutation_sweep
+
+    sweep = run_mouth_mutation_sweep()
+    m0 = next(m for m in sweep if m["name"] == "M0_sym_star_lam0")
+    m9 = next(m for m in sweep if m["name"] == "M9_hand_plus_proj_lam1")
+    assert m0["cells_3_distinct"] == 104
+    assert m9["cells_3_distinct"] == 320
+    assert m9["max_cyclic_relabel_err"] < 1e-13
+    assert m9["max_parity_conj_err"] < 1e-13
+    assert abs(m9["sample_J_CP"]) > 0.01
+    assert abs(m9["sphere_2third_1third_log_ratio"] - m9["real_lepton_log_ratio"]) < 0.01
+    assert abs(m9["sphere_mix_koide_Q"] - m9["real_koide_Q"]) < 0.01
+
+
+def test_gen4_hadrons_gravity_modular_flux_and_l3_transfer():
+    from model.candidate_laws.reciprocal_seam_v6.research.gen4_search.run import (
+        run_part4b_dynamical_mass_hierarchy,
+        run_part4c_su3_hadron_spectrum,
+        run_part4d_gravity_modular_flux,
+    )
+
+    p4b = run_part4b_dynamical_mass_hierarchy()
+    assert 0.55 < p4b["H1a_log_mass_ratio"] < 0.75
+    assert 0.60 < p4b["H1a_predicted_koide_Q"] < 0.70
+    r_nc = p4b["H1b_noncommuting_3x3_lyap_mean"]
+    assert r_nc[0] < r_nc[1] < r_nc[2]
+
+    p4c = run_part4c_su3_hadron_spectrum()
+    assert p4c["baryon_heavier_than_meson"] is True
+    assert p4c["singlet_meson_below_octet"] is True
+    assert p4c["singlet_baryon_below_octet"] is True
+
+    p4d = run_part4d_gravity_modular_flux()
+    assert p4d["source_linearity_dK_ratios"] == [1.0, 2.0, 3.0]
+    assert p4d["first_law_universality_scan"][0]["ratio_dS_over_dK"] > 0.99
+    assert all(x["relative_entropy_dK_minus_dS"] > 0.0 for x in p4d["first_law_universality_scan"])
+
+
+def test_v5_unmodified_fullerene_dirac_g2_coulomb_and_horizon():
+    import math
+    from numpy.polynomial.legendre import legval
+    from scipy.linalg import eigh
+    from scipy.sparse import csr_matrix
+    from scipy.sparse.linalg import eigsh
+
+    from model.candidate_laws.reciprocal_seam_v6.research.holography.run import group_scalar_shells
+
+    # Strictly unmodified 12-port icosahedral carrier: raw unweighted N x N adjacency matrix A (zero C^2_spin, Omega, r, Yamabe)
+    g2 = load_intrinsic_sphere(2, use_yamabe=False)
+    n2 = g2["n"]
+    ei2, ej2 = g2["ei"], g2["ej"]
+    A2 = csr_matrix((np.ones(2 * len(ei2)), (np.concatenate([ei2, ej2]), np.concatenate([ej2, ei2]))), shape=(n2, n2)).toarray()
+    ev2, vec2 = eigh(A2)
+    neg2 = ev2 < 0.0
+    assert int(neg2.sum()) == n2 // 2 - 3  # 157 closed-shell Dirac sea on Level 2 (12-pentagon topology)
+
+    # 3+1D massless photon J_0 susceptibility & Coulomb 1/r fit
+    a_bond = math.sqrt(16.0 * math.pi / (3.0 * math.sqrt(3.0) * n2))
+    sc_e = 2.0 / (3.0 * a_bond)
+    dE2 = ev2[~neg2][:, None] * sc_e - ev2[neg2][None, :] * sc_e
+    U2, V2 = vec2[:, ~neg2], vec2[:, neg2]
+    L_vals, L_vecs = eigh(build_scalar_laplacian(g2, enrolled_only=False).toarray())
+    inv_sqrt_A = 1.0 / np.sqrt(g2["cell_area"])
+    c_meas = np.zeros(6)
+    c_coul = np.zeros(6)
+    ward_l0 = None
+    for ell, _lam, sl in group_scalar_shells(L_vals, max_l=5):
+        W_sq = np.zeros_like(dE2)
+        for col in sl:
+            Y = L_vecs[:, col] * inv_sqrt_A
+            M = U2.conj().T @ (Y[:, None] * V2)
+            W_sq += M.real * M.real + M.imag * M.imag
+        W_sq /= len(sl)
+        if ell == 0:
+            ward_l0 = float(np.sum(W_sq))
+        else:
+            c_meas[ell] = (2 * ell + 1) / (4.0 * math.pi * float(2.0 * np.sum(W_sq / dE2)))
+            c_coul[ell] = 1.0
+    assert ward_l0 is not None and ward_l0 < 1e-20
+    th = np.linspace(0.35, 2.6, 12)
+    r_coul = float(np.corrcoef(legval(np.cos(th), c_meas), legval(np.cos(th), c_coul))[0, 1])
+    assert r_coul > 0.995
+
+    # Exact Q_m = 1, 2 Atiyah-Singer 2-valley zero modes & g = 2.0 on raw A (Level 3)
+    g3 = load_intrinsic_sphere(3, use_yamabe=False)
+    n3 = g3["n"]
+    ei3, ej3 = g3["ei"], g3["ej"]
+    rows3 = np.concatenate([ei3, ej3])
+    cols3 = np.concatenate([ej3, ei3])
+    ph1 = build_monopole_u1_phases(g3, 1)
+    ph2 = build_monopole_u1_phases(g3, 2)
+    A3_1 = csr_matrix((np.concatenate([np.exp(1j * ph1), np.exp(-1j * ph1)]), (rows3, cols3)), shape=(n3, n3))
+    A3_2 = csr_matrix((np.concatenate([np.exp(1j * ph2), np.exp(-1j * ph2)]), (rows3, cols3)), shape=(n3, n3))
+    e1 = np.sort(np.real(eigsh(A3_1, k=12, sigma=0.0, which="LM", return_eigenvectors=False)))
+    e2 = np.sort(np.real(eigsh(A3_2, k=14, sigma=0.0, which="LM", return_eigenvectors=False)))
+    i1 = np.argsort(np.abs(e1))
+    z1 = np.sort(e1[i1[:2]])
+    gap1 = float(np.min(np.abs(e1[i1[2:]] - float(np.mean(z1)))))
+    z2 = np.sort(e2[np.argsort(np.abs(e2))[:4]])
+    assert abs(z1[-1] - z1[0]) < 1e-10
+    g_l3 = 2.0 * (1.0 - ((float(np.mean(z2)) - float(np.mean(z1))) ** 2) / (gap1 ** 2))
+    assert abs(g_l3 - 2.0) < 1e-3
+
+
+def test_gen5_v5_minimal_chiral_annihilation_hadrons_lorentz_gravity():
+    from model.candidate_laws.reciprocal_seam_v6.research.sm_gravity_closure.run import (
+        run_part5a_chiral_unmodified_v5,
+        run_part5b_chiral_weak_decay,
+        run_part5c_antimatter_annihilation,
+        run_part5e_hadrons_and_deuteron,
+        run_part5f_lorentz_covariance,
+        run_part5g_gravity_closure,
+    )
+
+    p5a = run_part5a_chiral_unmodified_v5()
+    assert p5a["even_16L_count"] == 16 and p5a["odd_16barR_count"] == 16
+    assert p5a["anomaly_Tr_Y"] < 1e-12 and p5a["anomaly_Tr_Y3"] < 1e-12
+    assert p5a["anomaly_Tr_T3sq_Y"] < 1e-12 and p5a["anomaly_Tr_SU3_Y"] < 1e-12
+    assert p5a["bloch_16L_gap_at_Kp_physical"] < 1e-10 and p5a["bloch_16L_gap_at_K_mirror"] > 3.0
+    assert p5a["L3_hex_chiral_critical_min_bulk_E"] < 0.3 * p5a["L3_hex_chern_gapped_min_bulk_E"]
+
+    p5b = run_part5b_chiral_weak_decay()
+    assert p5b["chiral_v5_valley_Kp"]["P_decay_coincident_charged_plus_neutral"] > 0.9
+    assert p5b["chiral_v5_valley_Kp"]["parity_asymmetry_A_PV"] < -0.4
+    assert abs(p5b["vector_like_control"]["parity_asymmetry_A_PV"]) < 1e-12
+
+    p5c = run_part5c_antimatter_annihilation()
+    assert p5c["peak_annihilation_prob_to_0_pairs"] > 0.15
+    assert p5c["conditional_neutral_radiation_E"] > 0.1
+    assert p5c["max_energy_conservation_err"] < 1e-12
+
+    p5e = run_part5e_hadrons_and_deuteron()
+    assert p5e["IR_RG_evolved"]["all_6_sm_orderings_match"] is True
+    assert p5e["IR_RG_evolved"]["neutron_Q_center_outer"][0] > 0.0
+    assert p5e["IR_RG_evolved"]["neutron_Q_center_outer"][1] < 0.0
+    assert p5e["deuteron_SD_bound"]["bound"] is True
+    assert p5e["deuteron_SD_bound"]["quadrupole_Q_d"] > 0.01
+
+    p5f = run_part5f_lorentz_covariance()
+    assert all(b["rel_err_pct"] < 0.2 for b in p5f["boost_clock_dilation"])
+
+    p5g = run_part5g_gravity_closure()
+    assert p5g["G3_continuity_L2"]["continuity_residual"] < 1e-6
+    assert p5g["G4_G6_equivalence_principle_L2"]["quark_lepton_eotvos_eta"] < 1e-12
+    assert p5g["G4_G6_equivalence_principle_L2"]["seam_vs_site_shape_diff_pct"] < 0.5
+    assert p5g["G5_ten_observer_recovery"]["rank"] == 10
+    assert p5g["G5_ten_observer_recovery"]["control_6_observer_rank"] == 6
+    assert all(1.98 < x["ratio_GR_over_Newton"] < 2.05 for x in p5g["OW26_OW27_geodesic_lensing_and_redshift"])

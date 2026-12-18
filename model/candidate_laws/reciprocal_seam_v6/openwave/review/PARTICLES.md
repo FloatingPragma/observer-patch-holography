@@ -14,7 +14,7 @@ Self-consistent Fock pairing from repulsive load-evening $+\mu_0(\hat n_x - \bar
 
 ## OW-03 de Broglie clock
 
-Parity-paired massive Dirac modes carry relativistic energy $E = \sqrt{E_k^2 + M^2}$, which sets a Compton rest frequency in the spectral description. An internally initiated, frequency-rigid oscillation recorded on an observer's own clock without supplied phase driving is untested.
+Parity-paired massive Dirac modes on zero-coordinate `D1b` carry relativistic energy $E = \sqrt{E_k^2 + M^2}$ and produce self-starting local chirality click oscillations at exact frequency $\omega_Z = 2 E_0$ (`0.45%` error at `M = 4.0`, [V2_intrinsic_D1b](../../research/universe_census/V2_intrinsic_D1b.md)). Measuring a frequency-rigid oscillation on an interacting bound state against an independent observer clock is untested.
 
 ## OW-04 Particle stability
 
@@ -22,7 +22,7 @@ On the Level 2 nine-cell cyclic patch, charged pairs propagate across the patch 
 
 ## OW-05 Magnetic moment
 
-Curved-sphere spin-1/2 Dirac transport ([dirac](../../research/dirac/README.md)) and cyclic magnetic plaquettes ([plaquettes](../../research/plaquettes/README.md)) supply the separate spinor and magnetic ingredients. Measuring dipole precession in a static magnetic field to test $g \approx 2$ on observer records is untested.
+Under exact quantized magnetic flux `Q_m = 1` on Level 3, zero-coordinate `D1b` produces the Atiyah–Singer zero mode (`|E_0| = 0.00647`) and `n = 1` Landau level `1.41420` (vs. exact $\sqrt{2} = 1.41421$) against the spin-0 scalar control ($E_0^2 = 0.50010$, $g = 0$), yielding gyromagnetic factor `g = 1.999833` (`g = 2.00000` on `V1` Voronoi, [V2_intrinsic_D1b](../../research/universe_census/V2_intrinsic_D1b.md)). Measuring Larmor dipole precession directly on an interacting bound state is untested.
 
 ## OW-06 Angular momentum
 
@@ -30,15 +30,15 @@ The Voronoi $\mathrm{Spin}(2)$ Wilson–Dirac Hamiltonian reproduces continuum `
 
 ## OW-07 Spin-half statistics
 
-Exact `SU(2)` frame transport produces $\mathrm{Spin}(2)$ double-cover holonomies matching Gauss–Bonnet to `5.51e-14` across all dual faces on Levels 1–4 ([dirac](../../research/dirac/README.md)). Measuring `360°` sign inversion and `720°` return directly through interferometric observer records is untested.
+Zero-coordinate `D1b` and Voronoi $\mathrm{Spin}(2)$ transport satisfy Gauss–Bonnet to `5.51e-14` across all dual faces on Levels 1–4, and transporting a spinor around a closed `40`-seam hemisphere loop enclosing six pentagons on Level 2 yields exact `360°` destructive click probability `0.0` (`holonomy = -1.0`) and `720°` constructive return `1.0` (`holonomy = +1.0`), whereas `V0` scalar gives `1.0 / 1.0` ([V2_intrinsic_D1b](../../research/universe_census/V2_intrinsic_D1b.md)). Measuring `360°`/`720°` exchange directly on two interacting bound cores is untested.
 
 ## OW-08 Antimatter and annihilation
 
-The Dirac sea of $H_D$ has symmetric positive- and negative-energy charge-conjugate branches (`E_p > 0, E_h < 0`), and `J_0` particle-hole transitions couple pairs to neutral excitations ([holography](../../research/holography/README.md)). Dynamic pair annihilation into neutral radiation with full charge and energy accounting is untested.
+The Dirac sea of $H_D$ holds symmetric charge-conjugate branches, and on the exact `54`-dim four-cell QED plaquette at OPH unified `g_0 = 1.0` (`e = √(3/8)`), a localized neutral `e^- e^+` pair annihilates in real time into neutral magnetic plaquette radiation (peak `P = 0.2392` at `t = 3.75`, conditional `E_rad|vac = +0.2284`, energy drift `1.55e-15`), while a charged `Q = -1` control yields `0.0` identically ([sm_gravity_closure](../../research/sm_gravity_closure/README.md)). Resolving two- and three-photon positronium channels on an open sphere is untested.
 
 ## OW-09 Neutrinos
 
-The fifth mode of $\mathbb{C}^3 \oplus \mathbb{C}^2$ carries electric charge $Q = 0$ and remains neutral under the unbroken `U(1)_em` generator after electroweak symmetry breaking ([mass](../../research/mass/README.md)). Linking neutral states to a timed weak decay and bounding their mass on observer records is untested.
+The fifth mode of $\mathbb{C}^3 \oplus \mathbb{C}^2$ carries electric charge `Q = 0` inside the anomaly-free $\Lambda^{\mathrm{even}} = \mathbf{16}_L$ sector and appears alongside charged `e^-` in coincident real-time chiral weak decay (`P_decay = 0.9956`, [sm_gravity_closure](../../research/sm_gravity_closure/README.md)). Bounding the neutrino rest mass on interacting full-sphere records is untested.
 
 ## OW-10 Neutrino oscillations
 
@@ -58,7 +58,7 @@ At the unified coupling `g_0 = 1.0`, exact two-cell `SU(3)_c` seam flux binds co
 
 ## OW-14 Baryons mass ordering and charge profile
 
-No baryon charge-profile or proton-neutron mass-ordering calculation exists on `reciprocal_seam_v6`.
+Exact three-cell `SU(3)_c × U(1)_em` diagonalization distinguishes proton (`uud`, `Q = +1.0`, positive center + shell) from neutron (`udd`, `Q = 0.0`, positive center core + negative outer skin `<r^2>_n < 0`), reproducing `M_n > M_p` (`n - p = +0.0693`) at IR-evolved couplings (`g_s = 1.22`, `α_em = 1/137`) while the bare UV `g_0 = 1.0` control inverts `n - p = -0.0234` ([sm_gravity_closure](../../research/sm_gravity_closure/README.md)). Computing continuum 3+1D proton and neutron charge profiles on a full sphere is untested.
 
 ## OW-15 Baryons exact masses
 
@@ -66,7 +66,7 @@ No nucleon rest-mass calculation in MeV exists on `reciprocal_seam_v6`.
 
 ## OW-16 Deuteron
 
-No two-baryon bound-state or quadrupole-moment simulation exists on `reciprocal_seam_v6`.
+A coupled `S + D` residual pion-exchange bound state with repulsive load-evening core binds the deuteron (`E_bind = -1.0677 < 0`, `D`-state weight `2.89%`) with prolate electric quadrupole `Q_d = +0.0370` vs. `0.0` for the zero-tensor control ([sm_gravity_closure](../../research/sm_gravity_closure/README.md)). Deriving the two-baryon potential directly from six-quark `SU(3)` dynamics is untested.
 
 ## OW-17 Nuclear structure
 
@@ -74,4 +74,4 @@ No multi-nucleon spectrum or halo-timing calculation exists on `reciprocal_seam_
 
 ## OW-18 Mesons
 
-The composite pseudoscalar/scalar channel of load-evening Fock pairing (`M_H = 2M` in large-$N_f$ Gross–Neveu) has not been simulated dynamically as distinct pion and kaon states with decay products on `reciprocal_seam_v6`.
+Exact three-cell `SU(3)_c × U(1)_em` diagonalization places color-singlet mesons below color-singlet baryons and confined octets (`M_meson = 1.44 < M_baryon = 2.19 < M_octet = 2.94`, [gen4_search](../../research/gen4_search/README.md)) and orders `M_π0 (1.534) < M_π+ (1.657) < M_K+ (2.257) < M_K0 (2.326) < M_p (2.474) < M_n (2.543)` at IR-evolved couplings ([sm_gravity_closure](../../research/sm_gravity_closure/README.md)). Simulating real-time strange decay such as `Λ^0 → p + π^-` on interacting dynamics is untested.

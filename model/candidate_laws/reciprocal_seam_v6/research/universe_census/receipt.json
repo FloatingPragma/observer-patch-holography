@@ -1,0 +1,1446 @@
+{
+  "experiment": "v6_small_sphere_universe_census",
+  "questions": [
+    "1 \u00b7 Substrate",
+    "2a \u00b7 Observer measurements",
+    "2b \u00b7 Emergent consensus universe"
+  ],
+  "horizon_calibration": {
+    "1": {
+      "level": 1,
+      "cells": 80,
+      "a_lp": 3.2223,
+      "cells_across": 2.8757,
+      "S_bits": 47.06,
+      "Lambda_m2": "1.106e+69"
+    },
+    "2": {
+      "level": 2,
+      "cells": 320,
+      "a_lp": 6.4446,
+      "cells_across": 5.7515,
+      "S_bits": 188.24,
+      "Lambda_m2": "2.765e+68"
+    },
+    "3": {
+      "level": 3,
+      "cells": 1280,
+      "a_lp": 12.8891,
+      "cells_across": 11.503,
+      "S_bits": 752.96,
+      "Lambda_m2": "6.913e+67"
+    },
+    "4": {
+      "level": 4,
+      "cells": 5120,
+      "a_lp": 25.7782,
+      "cells_across": 23.006,
+      "S_bits": 3011.83,
+      "Lambda_m2": "1.728e+67"
+    },
+    "202": {
+      "level": 202,
+      "cells": "20 * 4^202 (~1.32e123)",
+      "a_lp": "1.67e61",
+      "cells_across": "1.49e61",
+      "S_bits": "1.24e123",
+      "Lambda_m2": "1.0708e-52"
+    }
+  },
+  "variants": {
+    "V0_v5_baseline": {
+      "variant_id": "V0_v5_baseline",
+      "uses_3d_embedding": false,
+      "gaussianizer_removed": false,
+      "levels_1_to_4": {
+        "1": {
+          "n_cells": 80,
+          "scalar_light_tones_mults": [
+            [
+              0.9228,
+              1
+            ],
+            [
+              1.0765,
+              1
+            ],
+            [
+              1.219,
+              1
+            ],
+            [
+              1.4593,
+              1
+            ]
+          ],
+          "punctured_dirac_shattered_lowest": [
+            0.61943,
+            1
+          ],
+          "journal": {
+            "n_cells": 80,
+            "observer0_reached": 80,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 11,
+            "diameter_over_2L": 5.5,
+            "causal_diamond_events": 154,
+            "myrheim_meyer_dim": 1.453
+          }
+        },
+        "2": {
+          "n_cells": 320,
+          "scalar_light_tones_mults": [
+            [
+              0.9217,
+              1
+            ],
+            [
+              1.0156,
+              1
+            ],
+            [
+              1.1109,
+              1
+            ],
+            [
+              1.5056,
+              1
+            ]
+          ],
+          "punctured_dirac_shattered_lowest": [
+            0.79636,
+            1
+          ],
+          "journal": {
+            "n_cells": 320,
+            "observer0_reached": 317,
+            "reach_fraction": 0.990625,
+            "diameter_from_0": 24,
+            "diameter_over_2L": 6.0,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.395
+          }
+        },
+        "3": {
+          "n_cells": 1280,
+          "scalar_light_tones_mults": [
+            [
+              1.0293,
+              1
+            ],
+            [
+              1.1087,
+              2
+            ],
+            [
+              1.72,
+              1
+            ],
+            [
+              1.813,
+              2
+            ]
+          ],
+          "punctured_dirac_shattered_lowest": [
+            1.23815,
+            1
+          ],
+          "journal": {
+            "n_cells": 1280,
+            "observer0_reached": 1278,
+            "reach_fraction": 0.998437,
+            "diameter_from_0": 48,
+            "diameter_over_2L": 6.0,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.494
+          }
+        },
+        "4": {
+          "n_cells": 5120,
+          "scalar_light_tones_mults": [
+            [
+              1.1195,
+              3
+            ],
+            [
+              1.8802,
+              2
+            ],
+            [
+              1.953,
+              2
+            ],
+            [
+              1.9869,
+              1
+            ]
+          ],
+          "punctured_dirac_shattered_lowest": [
+            2.17275,
+            1
+          ],
+          "journal": {
+            "n_cells": 5120,
+            "observer0_reached": 5113,
+            "reach_fraction": 0.998633,
+            "diameter_from_0": 95,
+            "diameter_over_2L": 5.9375,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.452
+          }
+        }
+      },
+      "spin_and_clock_probes": {
+        "L3_Q1_scalar_control_E0_sq": 0.499598,
+        "ow05_measured_g_factor": 0.0,
+        "ow07_360deg_click_prob": 1.0,
+        "ow07_720deg_click_prob": 1.0,
+        "ow03_zitter_M4_rel_err": null
+      },
+      "electroweak_and_families": {
+        "L2_cells_with_3_families": "104/320 (216 equilateral cells trapped at 2 rates by prop:cyclic)"
+      },
+      "holographic_3d_channels": {
+        "connected_3pt_vertex_preserved": false,
+        "gaussianizer_3pt_suppression": "up to 16,000x suppression from e^{-i L H^3}",
+        "tree_release_bernon_E0_EP": 0.8934
+      },
+      "emergent_3d_particle_census": [
+        {
+          "particle": "Free Massless Scalar Wave (Gaussianized)",
+          "spin": "0",
+          "charge_Q": "0",
+          "color": "1",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "Free non-interacting 3+1D scalar after e^{-i L H^3} filter; zero 3-point vertices"
+        },
+        {
+          "particle": "Tree-trapped Planck-mass defect (bernon)",
+          "spin": "0",
+          "charge_Q": "0, +-1/3, +-1",
+          "color": "mixed (1D string)",
+          "families": 2,
+          "bulk_3d_verified": false,
+          "stable_on_L202": true,
+          "evidence": "E_0 = 0.893 E_P (~1.09e19 GeV) on 1D tree sectors; zero spin-1/2 fermions, zero g=2, zero W/Z, zero baryons"
+        }
+      ]
+    },
+    "V1_voronoi_unified": {
+      "variant_id": "V1_voronoi_unified",
+      "uses_3d_embedding": true,
+      "uses_yamabe_solve": null,
+      "gaussianizer_removed": true,
+      "levels_1_to_4": {
+        "1": {
+          "n_cells": 80,
+          "gauss_bonnet_err": 1.78e-15,
+          "low_multiplets": [
+            [
+              0.98876,
+              2
+            ],
+            [
+              1.96789,
+              4
+            ],
+            [
+              2.92368,
+              6
+            ],
+            [
+              3.74935,
+              2
+            ]
+          ],
+          "j_half_rel_err": 0.011237,
+          "j_7half_unsplit_x8": false,
+          "journal": {
+            "n_cells": 80,
+            "observer0_reached": 80,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 11,
+            "diameter_over_2L": 5.5,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.497
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 106,
+            "mu_final": 102,
+            "mu_violations": 0,
+            "observer0_reach": "80/80"
+          }
+        },
+        "2": {
+          "n_cells": 320,
+          "gauss_bonnet_err": 0.0,
+          "low_multiplets": [
+            [
+              0.99709,
+              2
+            ],
+            [
+              1.99223,
+              4
+            ],
+            [
+              2.98596,
+              6
+            ],
+            [
+              3.95153,
+              2
+            ]
+          ],
+          "j_half_rel_err": 0.002907,
+          "j_7half_unsplit_x8": false,
+          "journal": {
+            "n_cells": 320,
+            "observer0_reached": 320,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 23,
+            "diameter_over_2L": 5.75,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.858
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 401,
+            "mu_final": 367,
+            "mu_violations": 0,
+            "observer0_reach": "320/320"
+          }
+        },
+        "3": {
+          "n_cells": 1280,
+          "gauss_bonnet_err": 1.24e-14,
+          "low_multiplets": [
+            [
+              0.99927,
+              2
+            ],
+            [
+              1.99804,
+              4
+            ],
+            [
+              2.99655,
+              6
+            ],
+            [
+              3.99453,
+              8
+            ]
+          ],
+          "j_half_rel_err": 0.00073,
+          "j_7half_unsplit_x8": true,
+          "journal": {
+            "n_cells": 1280,
+            "observer0_reached": 1280,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 47,
+            "diameter_over_2L": 5.875,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.758
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 1662,
+            "mu_final": 1486,
+            "mu_violations": 0,
+            "observer0_reach": "1280/1280"
+          }
+        },
+        "4": {
+          "n_cells": 5120,
+          "gauss_bonnet_err": 8.35e-14,
+          "low_multiplets": [
+            [
+              0.99982,
+              2
+            ],
+            [
+              1.99951,
+              4
+            ],
+            [
+              2.99914,
+              6
+            ],
+            [
+              3.99865,
+              8
+            ]
+          ],
+          "j_half_rel_err": 0.000182,
+          "j_7half_unsplit_x8": true,
+          "journal": {
+            "n_cells": 5120,
+            "observer0_reached": 5120,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 95,
+            "diameter_over_2L": 5.9375,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.758
+          },
+          "settling": null
+        }
+      },
+      "kappa_c_by_level": {
+        "1": 0.57448,
+        "2": 0.55538
+      },
+      "horizon_and_lightcone_L2": {
+        "entropy_vs_perimeter_r": 0.99399,
+        "entropy_vs_volume_r": 0.0,
+        "antipode_over_equator_focus": 8.222
+      },
+      "holographic_3d_channels": {
+        "photon_ward_leak": 6.703135436729194e-29,
+        "photon_3d_coulomb_r": 0.99899,
+        "photon_2d_log_r": 0.93304,
+        "dressed_fermion_kz_r": 0.97159,
+        "bare_1f_weight_above_3E0": 3.462e-09,
+        "baryon_3f_weight_above_3E0": 0.999998,
+        "baryon_3f_broadening_ratio": 6.016,
+        "connected_3pt_vertex_preserved": true
+      },
+      "spin_and_clock_probes": {
+        "L3_Q1_dirac_zero_mode": 0.0,
+        "L3_Q1_dirac_n1_landau": 1.41298,
+        "L3_Q1_scalar_control_E0_sq": 0.499598,
+        "ow05_measured_g_factor": 2.0,
+        "ow07_360deg_click_prob": 0.0,
+        "ow07_720deg_click_prob": 1.0,
+        "ow03_zitter_M4_rel_err": 0.00469
+      },
+      "electroweak_and_families": {
+        "M_gamma": 0.0,
+        "M_gluon": 0.0,
+        "MW2_over_MZ2": 0.625,
+        "custodial_rho": 1.0,
+        "L2_cells_with_3_families": "320/320"
+      },
+      "level202_horizon_fit_Q": {
+        "1": 0.02111,
+        "2": 0.04222,
+        "3": 0.08443,
+        "4": 0.16886,
+        "202": "1.09e59 (deeply stable inside Level 202 horizon)"
+      },
+      "emergent_3d_particle_census": [
+        {
+          "particle": "Photon (gamma)",
+          "spin": "1",
+          "charge_Q": "0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "Ward leak 6.70e-29, 3+1D Coulomb r=0.9990, M_gamma=2.6e-34"
+        },
+        {
+          "particle": "Charged Leptons (e, mu, tau) & Neutrinos (nu)",
+          "spin": "1/2",
+          "charge_Q": "-1, 0",
+          "color": "1 (singlet)",
+          "families": 3,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "L4 j=1/2 err 0.00018, g=2.00000, 360-deg click=0.0000, 3D k_z r=0.9716, 320/320 3-family cells"
+        },
+        {
+          "particle": "Confined Color-Singlet Baryons (p, n)",
+          "spin": "1/2",
+          "charge_Q": "+1, 0",
+          "color": "1 (confined 3x3x3)",
+          "families": 3,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "SU(3) string sigma=0.667 (r=1.0), 3f pure-fermion bulk broadening 6.02x (1.00000 above 3E0)"
+        },
+        {
+          "particle": "Electroweak Bosons (W+-, Z0)",
+          "spin": "1",
+          "charge_Q": "+-1, 0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": false,
+          "evidence": "M_W^2/M_Z^2=0.62500 (exact 5/8), rho=1.00000; unstable heavy resonance decaying to light leptons/quarks"
+        },
+        {
+          "particle": "Composite Scalar / Higgs (sigma = :psi_bar psi:)",
+          "spin": "0",
+          "charge_Q": "0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": false,
+          "evidence": "Fock chiral condensate <sigma_3^2>=0.972 on combined pentagon; massive scalar resonance decaying to fermion pairs"
+        },
+        {
+          "particle": "Gluons (g) & Isolated Quarks (q)",
+          "spin": "1 / 1/2",
+          "charge_Q": "0 / +-1/3, +-2/3",
+          "color": "8 / 3 (confined)",
+          "families": 3,
+          "bulk_3d_verified": false,
+          "stable_on_L202": false,
+          "evidence": "M_g=7.5e-33, linearly confined (V(d)=2d/3); zero isolated colored asymptotic states"
+        }
+      ]
+    },
+    "V2_intrinsic_D1b": {
+      "variant_id": "V2_intrinsic_D1b",
+      "uses_3d_embedding": false,
+      "uses_yamabe_solve": true,
+      "gaussianizer_removed": true,
+      "levels_1_to_4": {
+        "1": {
+          "n_cells": 80,
+          "gauss_bonnet_err": 5.33e-15,
+          "low_multiplets": [
+            [
+              1.00833,
+              2
+            ],
+            [
+              2.01116,
+              4
+            ],
+            [
+              2.99944,
+              6
+            ],
+            [
+              3.97399,
+              8
+            ]
+          ],
+          "j_half_rel_err": 0.008326,
+          "j_7half_unsplit_x8": true,
+          "journal": {
+            "n_cells": 80,
+            "observer0_reached": 80,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 11,
+            "diameter_over_2L": 5.5,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.497
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 106,
+            "mu_final": 102,
+            "mu_violations": 0,
+            "observer0_reach": "80/80"
+          }
+        },
+        "2": {
+          "n_cells": 320,
+          "gauss_bonnet_err": 1.6e-14,
+          "low_multiplets": [
+            [
+              1.00108,
+              2
+            ],
+            [
+              2.0008,
+              4
+            ],
+            [
+              2.99911,
+              6
+            ],
+            [
+              3.99371,
+              8
+            ]
+          ],
+          "j_half_rel_err": 0.001077,
+          "j_7half_unsplit_x8": true,
+          "journal": {
+            "n_cells": 320,
+            "observer0_reached": 320,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 23,
+            "diameter_over_2L": 5.75,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.858
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 401,
+            "mu_final": 367,
+            "mu_violations": 0,
+            "observer0_reach": "320/320"
+          }
+        },
+        "3": {
+          "n_cells": 1280,
+          "gauss_bonnet_err": 4.44e-14,
+          "low_multiplets": [
+            [
+              1.00007,
+              2
+            ],
+            [
+              1.99981,
+              4
+            ],
+            [
+              2.99921,
+              6
+            ],
+            [
+              3.99807,
+              8
+            ]
+          ],
+          "j_half_rel_err": 7.2e-05,
+          "j_7half_unsplit_x8": true,
+          "journal": {
+            "n_cells": 1280,
+            "observer0_reached": 1280,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 47,
+            "diameter_over_2L": 5.875,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.758
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 1662,
+            "mu_final": 1486,
+            "mu_violations": 0,
+            "observer0_reach": "1280/1280"
+          }
+        },
+        "4": {
+          "n_cells": 5120,
+          "gauss_bonnet_err": 1.65e-13,
+          "low_multiplets": [
+            [
+              0.99998,
+              2
+            ],
+            [
+              1.99988,
+              4
+            ],
+            [
+              2.99969,
+              6
+            ],
+            [
+              3.9994,
+              8
+            ]
+          ],
+          "j_half_rel_err": 1.9e-05,
+          "j_7half_unsplit_x8": true,
+          "journal": {
+            "n_cells": 5120,
+            "observer0_reached": 5120,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 95,
+            "diameter_over_2L": 5.9375,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.758
+          },
+          "settling": null
+        }
+      },
+      "kappa_c_by_level": {
+        "1": 0.57343,
+        "2": 0.55431
+      },
+      "horizon_and_lightcone_L2": {
+        "entropy_vs_perimeter_r": 0.99423,
+        "entropy_vs_volume_r": 0.0,
+        "antipode_over_equator_focus": 9.073
+      },
+      "holographic_3d_channels": {
+        "photon_ward_leak": 7.165989845786588e-29,
+        "photon_3d_coulomb_r": 0.99901,
+        "photon_2d_log_r": 0.9329,
+        "dressed_fermion_kz_r": 0.97165,
+        "bare_1f_weight_above_3E0": 3.982e-09,
+        "baryon_3f_weight_above_3E0": 0.999999,
+        "baryon_3f_broadening_ratio": 3.513,
+        "connected_3pt_vertex_preserved": true
+      },
+      "spin_and_clock_probes": {
+        "L3_Q1_dirac_zero_mode": 0.006467,
+        "L3_Q1_dirac_n1_landau": 1.414197,
+        "L3_Q1_scalar_control_E0_sq": 0.500096,
+        "ow05_measured_g_factor": 1.999833,
+        "ow07_360deg_click_prob": 0.0,
+        "ow07_720deg_click_prob": 1.0,
+        "ow03_zitter_M4_rel_err": 0.00446
+      },
+      "electroweak_and_families": {
+        "M_gamma": 0.0,
+        "M_gluon": 0.0,
+        "MW2_over_MZ2": 0.625,
+        "custodial_rho": 1.0,
+        "L2_cells_with_3_families": "320/320"
+      },
+      "level202_horizon_fit_Q": {
+        "1": 0.02111,
+        "2": 0.04222,
+        "3": 0.08443,
+        "4": 0.16886,
+        "202": "1.09e59 (deeply stable inside Level 202 horizon)"
+      },
+      "emergent_3d_particle_census": [
+        {
+          "particle": "Photon (gamma)",
+          "spin": "1",
+          "charge_Q": "0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "Ward leak 7.17e-29, 3+1D Coulomb r=0.9990, M_gamma=2.6e-34"
+        },
+        {
+          "particle": "Charged Leptons (e, mu, tau) & Neutrinos (nu)",
+          "spin": "1/2",
+          "charge_Q": "-1, 0",
+          "color": "1 (singlet)",
+          "families": 3,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "L4 j=1/2 err 0.00002, g=1.99983, 360-deg click=0.0000, 3D k_z r=0.9717, 320/320 3-family cells"
+        },
+        {
+          "particle": "Confined Color-Singlet Baryons (p, n)",
+          "spin": "1/2",
+          "charge_Q": "+1, 0",
+          "color": "1 (confined 3x3x3)",
+          "families": 3,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "SU(3) string sigma=0.667 (r=1.0), 3f pure-fermion bulk broadening 3.51x (1.00000 above 3E0)"
+        },
+        {
+          "particle": "Electroweak Bosons (W+-, Z0)",
+          "spin": "1",
+          "charge_Q": "+-1, 0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": false,
+          "evidence": "M_W^2/M_Z^2=0.62500 (exact 5/8), rho=1.00000; unstable heavy resonance decaying to light leptons/quarks"
+        },
+        {
+          "particle": "Composite Scalar / Higgs (sigma = :psi_bar psi:)",
+          "spin": "0",
+          "charge_Q": "0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": false,
+          "evidence": "Fock chiral condensate <sigma_3^2>=0.972 on combined pentagon; massive scalar resonance decaying to fermion pairs"
+        },
+        {
+          "particle": "Gluons (g) & Isolated Quarks (q)",
+          "spin": "1 / 1/2",
+          "charge_Q": "0 / +-1/3, +-2/3",
+          "color": "8 / 3 (confined)",
+          "families": 3,
+          "bulk_3d_verified": false,
+          "stable_on_L202": false,
+          "evidence": "M_g=7.5e-33, linearly confined (V(d)=2d/3); zero isolated colored asymptotic states"
+        }
+      ]
+    },
+    "V3_pure_combinatorial_D1": {
+      "variant_id": "V3_pure_combinatorial_D1",
+      "uses_3d_embedding": false,
+      "uses_yamabe_solve": false,
+      "gaussianizer_removed": true,
+      "levels_1_to_4": {
+        "1": {
+          "n_cells": 80,
+          "gauss_bonnet_err": 5.33e-15,
+          "low_multiplets": [
+            [
+              1.00944,
+              2
+            ],
+            [
+              2.01312,
+              4
+            ],
+            [
+              2.99995,
+              6
+            ],
+            [
+              3.96898,
+              6
+            ]
+          ],
+          "j_half_rel_err": 0.009445,
+          "j_7half_unsplit_x8": false,
+          "journal": {
+            "n_cells": 80,
+            "observer0_reached": 80,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 11,
+            "diameter_over_2L": 5.5,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.497
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 106,
+            "mu_final": 102,
+            "mu_violations": 0,
+            "observer0_reach": "80/80"
+          }
+        },
+        "2": {
+          "n_cells": 320,
+          "gauss_bonnet_err": 1.6e-14,
+          "low_multiplets": [
+            [
+              1.00375,
+              2
+            ],
+            [
+              2.00603,
+              4
+            ],
+            [
+              3.00523,
+              6
+            ],
+            [
+              3.97225,
+              6
+            ]
+          ],
+          "j_half_rel_err": 0.003753,
+          "j_7half_unsplit_x8": false,
+          "journal": {
+            "n_cells": 320,
+            "observer0_reached": 320,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 23,
+            "diameter_over_2L": 5.75,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.858
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 401,
+            "mu_final": 367,
+            "mu_violations": 0,
+            "observer0_reach": "320/320"
+          }
+        },
+        "3": {
+          "n_cells": 1280,
+          "gauss_bonnet_err": 4.44e-14,
+          "low_multiplets": [
+            [
+              1.00271,
+              2
+            ],
+            [
+              2.00463,
+              4
+            ],
+            [
+              3.00452,
+              6
+            ],
+            [
+              3.96918,
+              6
+            ]
+          ],
+          "j_half_rel_err": 0.002715,
+          "j_7half_unsplit_x8": false,
+          "journal": {
+            "n_cells": 1280,
+            "observer0_reached": 1280,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 47,
+            "diameter_over_2L": 5.875,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.758
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 1662,
+            "mu_final": 1486,
+            "mu_violations": 0,
+            "observer0_reach": "1280/1280"
+          }
+        },
+        "4": {
+          "n_cells": 5120,
+          "gauss_bonnet_err": 1.65e-13,
+          "low_multiplets": [
+            [
+              1.00252,
+              2
+            ],
+            [
+              2.00436,
+              4
+            ],
+            [
+              3.00429,
+              6
+            ],
+            [
+              3.9683,
+              6
+            ]
+          ],
+          "j_half_rel_err": 0.00252,
+          "j_7half_unsplit_x8": false,
+          "journal": {
+            "n_cells": 5120,
+            "observer0_reached": 5120,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 95,
+            "diameter_over_2L": 5.9375,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.758
+          },
+          "settling": null
+        }
+      },
+      "kappa_c_by_level": {
+        "1": 0.57367,
+        "2": 0.55521
+      },
+      "horizon_and_lightcone_L2": {
+        "entropy_vs_perimeter_r": 0.9949,
+        "entropy_vs_volume_r": 0.0,
+        "antipode_over_equator_focus": 8.052
+      },
+      "holographic_3d_channels": {
+        "photon_ward_leak": 6.99072501295268e-28,
+        "photon_3d_coulomb_r": 0.99901,
+        "photon_2d_log_r": 0.93299,
+        "dressed_fermion_kz_r": 0.97171,
+        "bare_1f_weight_above_3E0": 4.338e-09,
+        "baryon_3f_weight_above_3E0": 0.999999,
+        "baryon_3f_broadening_ratio": 9.772,
+        "connected_3pt_vertex_preserved": true
+      },
+      "spin_and_clock_probes": {
+        "L3_Q1_dirac_zero_mode": 0.008603,
+        "L3_Q1_dirac_n1_landau": 1.417834,
+        "L3_Q1_scalar_control_E0_sq": 0.500102,
+        "ow05_measured_g_factor": 1.999704,
+        "ow07_360deg_click_prob": 0.0,
+        "ow07_720deg_click_prob": 1.0,
+        "ow03_zitter_M4_rel_err": 0.0043
+      },
+      "electroweak_and_families": {
+        "M_gamma": 0.0,
+        "M_gluon": 0.0,
+        "MW2_over_MZ2": 0.625,
+        "custodial_rho": 1.0,
+        "L2_cells_with_3_families": "320/320"
+      },
+      "level202_horizon_fit_Q": {
+        "1": 0.02111,
+        "2": 0.04222,
+        "3": 0.08443,
+        "4": 0.16886,
+        "202": "1.09e59 (deeply stable inside Level 202 horizon)"
+      },
+      "emergent_3d_particle_census": [
+        {
+          "particle": "Photon (gamma)",
+          "spin": "1",
+          "charge_Q": "0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "Ward leak 6.99e-28, 3+1D Coulomb r=0.9990, M_gamma=2.6e-34"
+        },
+        {
+          "particle": "Charged Leptons (e, mu, tau) & Neutrinos (nu)",
+          "spin": "1/2",
+          "charge_Q": "-1, 0",
+          "color": "1 (singlet)",
+          "families": 3,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "L4 j=1/2 err 0.00252, g=1.99970, 360-deg click=0.0000, 3D k_z r=0.9717, 320/320 3-family cells"
+        },
+        {
+          "particle": "Confined Color-Singlet Baryons (p, n)",
+          "spin": "1/2",
+          "charge_Q": "+1, 0",
+          "color": "1 (confined 3x3x3)",
+          "families": 3,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "SU(3) string sigma=0.667 (r=1.0), 3f pure-fermion bulk broadening 9.77x (1.00000 above 3E0)"
+        },
+        {
+          "particle": "Electroweak Bosons (W+-, Z0)",
+          "spin": "1",
+          "charge_Q": "+-1, 0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": false,
+          "evidence": "M_W^2/M_Z^2=0.62500 (exact 5/8), rho=1.00000; unstable heavy resonance decaying to light leptons/quarks"
+        },
+        {
+          "particle": "Composite Scalar / Higgs (sigma = :psi_bar psi:)",
+          "spin": "0",
+          "charge_Q": "0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": false,
+          "evidence": "Fock chiral condensate <sigma_3^2>=0.972 on combined pentagon; massive scalar resonance decaying to fermion pairs"
+        },
+        {
+          "particle": "Gluons (g) & Isolated Quarks (q)",
+          "spin": "1 / 1/2",
+          "charge_Q": "0 / +-1/3, +-2/3",
+          "color": "8 / 3 (confined)",
+          "families": 3,
+          "bulk_3d_verified": false,
+          "stable_on_L202": false,
+          "evidence": "M_g=7.5e-33, linearly confined (V(d)=2d/3); zero isolated colored asymptotic states"
+        }
+      ]
+    },
+    "V4_discrete_walk_D4": {
+      "variant_id": "V4_discrete_walk_D4",
+      "uses_3d_embedding": false,
+      "gaussianizer_removed": true,
+      "levels_1_to_4": {
+        "1": {
+          "n_cells": 80,
+          "hilbert_dim_6N": 480,
+          "n_zero_modes": 80,
+          "lowest_pos_eigenphase": 0.18488,
+          "normalized_multiplets": [
+            [
+              1.0,
+              4
+            ],
+            [
+              2.5142,
+              8
+            ],
+            [
+              3.857,
+              12
+            ]
+          ],
+          "strict_1seam_per_tick_lightcone": true,
+          "journal": {
+            "n_cells": 80,
+            "observer0_reached": 80,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 11,
+            "diameter_over_2L": 5.5,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.497
+          }
+        },
+        "2": {
+          "n_cells": 320,
+          "hilbert_dim_6N": 1920,
+          "n_zero_modes": 320,
+          "lowest_pos_eigenphase": 0.09484,
+          "normalized_multiplets": [
+            [
+              1.0,
+              4
+            ],
+            [
+              2.4556,
+              8
+            ],
+            [
+              3.7814,
+              12
+            ]
+          ],
+          "strict_1seam_per_tick_lightcone": true,
+          "journal": {
+            "n_cells": 320,
+            "observer0_reached": 320,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 23,
+            "diameter_over_2L": 5.75,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.858
+          }
+        }
+      },
+      "diagnosis": "Pure 2-half-step unitary walk (strictly 1 seam/tick, zero edge coloring, zero 3D coordinates) reproduces exact 2nd-order spin-1/2 Bochner wave degeneracies (x4, x8, x12) with 1/2^L dispersion (ang0: 0.18488 -> 0.09484, ratio 1.949), rather than 1st-order chiral Dirac ratios (1:2:3:4).",
+      "emergent_3d_particle_census": [
+        {
+          "particle": "Discrete Spin-1/2 Bochner-Klein-Gordon Wave",
+          "spin": "1/2 (4-comp doubled)",
+          "charge_Q": "0 / +-1",
+          "color": "1",
+          "families": 3,
+          "bulk_3d_verified": false,
+          "stable_on_L202": true,
+          "evidence": "2-half-step unitary W = S_spin * (Grover x I_2): exact x4, x8, x12 multiplets, ratios 1 : 2.46 : 3.78 (2nd-order Bochner, requires chiral split-step coin to isolate 1st-order Dirac 1:2:3:4)"
+        }
+      ]
+    },
+    "V5_unmodified_fullerene_dirac": {
+      "variant_id": "V5_unmodified_fullerene_dirac",
+      "carrier_unmodified": true,
+      "uses_3d_embedding": false,
+      "uses_extra_spinor": false,
+      "uses_spin_connection": false,
+      "uses_wilson_term": false,
+      "uses_yamabe_solve": false,
+      "gaussianizer_removed": true,
+      "levels_1_to_4": {
+        "1": {
+          "n_cells": 80,
+          "closed_shell_dirac_sea_occ": 37,
+          "homo_lumo_gap_phys": 1.89306,
+          "homo_lumo_gap_raw": 0.98743,
+          "top_neg_multiplets": [
+            [
+              1.368,
+              4
+            ],
+            [
+              1.9172,
+              4
+            ]
+          ],
+          "low_pos_multiplets": [
+            [
+              0.5251,
+              4
+            ],
+            [
+              1.1849,
+              8
+            ],
+            [
+              1.9172,
+              4
+            ]
+          ],
+          "Q1_zero_mode_mean_raw": null,
+          "Q1_zero_mode_spread": null,
+          "Q1_n1_landau_gap_raw": null,
+          "Q1_Q2_g_factor": null,
+          "journal": {
+            "n_cells": 80,
+            "observer0_reached": 80,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 11,
+            "diameter_over_2L": 5.5,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.497
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 106,
+            "mu_final": 102,
+            "mu_violations": 0,
+            "observer0_reach": "80/80"
+          }
+        },
+        "2": {
+          "n_cells": 320,
+          "closed_shell_dirac_sea_occ": 157,
+          "homo_lumo_gap_phys": 1.64455,
+          "homo_lumo_gap_raw": 0.4289,
+          "top_neg_multiplets": [
+            [
+              1.0775,
+              4
+            ],
+            [
+              1.786,
+              4
+            ]
+          ],
+          "low_pos_multiplets": [
+            [
+              0.567,
+              4
+            ],
+            [
+              1.2704,
+              5
+            ],
+            [
+              2.2109,
+              6
+            ],
+            [
+              2.6427,
+              1
+            ]
+          ],
+          "Q1_zero_mode_mean_raw": -0.066615,
+          "Q1_zero_mode_spread": 0.0,
+          "Q1_n1_landau_gap_raw": 0.299726,
+          "Q1_Q2_g_factor": 1.999988,
+          "journal": {
+            "n_cells": 320,
+            "observer0_reached": 320,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 23,
+            "diameter_over_2L": 5.75,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.858
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 401,
+            "mu_final": 367,
+            "mu_violations": 0,
+            "observer0_reach": "320/320"
+          }
+        },
+        "3": {
+          "n_cells": 1280,
+          "closed_shell_dirac_sea_occ": 637,
+          "homo_lumo_gap_phys": 1.8188,
+          "homo_lumo_gap_raw": 0.23717,
+          "top_neg_multiplets": [
+            [
+              1.0545,
+              4
+            ],
+            [
+              1.7762,
+              4
+            ]
+          ],
+          "low_pos_multiplets": [
+            [
+              0.7643,
+              4
+            ],
+            [
+              1.4173,
+              5
+            ],
+            [
+              2.003,
+              3
+            ],
+            [
+              2.4467,
+              3
+            ]
+          ],
+          "Q1_zero_mode_mean_raw": -0.017947,
+          "Q1_zero_mode_spread": 3.12e-17,
+          "Q1_n1_landau_gap_raw": 0.161077,
+          "Q1_Q2_g_factor": 1.999993,
+          "journal": {
+            "n_cells": 1280,
+            "observer0_reached": 1280,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 47,
+            "diameter_over_2L": 5.875,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.758
+          },
+          "settling": {
+            "settled_quiet": true,
+            "mu_init": 1662,
+            "mu_final": 1486,
+            "mu_violations": 0,
+            "observer0_reach": "1280/1280"
+          }
+        },
+        "4": {
+          "n_cells": 5120,
+          "closed_shell_dirac_sea_occ": 2557,
+          "homo_lumo_gap_phys": 1.76427,
+          "homo_lumo_gap_raw": 0.11503,
+          "top_neg_multiplets": [
+            [
+              0.9814,
+              4
+            ],
+            [
+              1.7041,
+              4
+            ]
+          ],
+          "low_pos_multiplets": [
+            [
+              0.7829,
+              4
+            ],
+            [
+              1.4706,
+              5
+            ],
+            [
+              2.2764,
+              3
+            ],
+            [
+              2.4473,
+              3
+            ]
+          ],
+          "Q1_zero_mode_mean_raw": -0.006142,
+          "Q1_zero_mode_spread": 1.47e-17,
+          "Q1_n1_landau_gap_raw": 0.079009,
+          "Q1_Q2_g_factor": 2.0,
+          "journal": {
+            "n_cells": 5120,
+            "observer0_reached": 5120,
+            "reach_fraction": 1.0,
+            "diameter_from_0": 95,
+            "diameter_over_2L": 5.9375,
+            "causal_diamond_events": 200,
+            "myrheim_meyer_dim": 1.758
+          },
+          "settling": null
+        }
+      },
+      "horizon_and_lightcone_L2": {
+        "entropy_vs_perimeter_r": 0.99154,
+        "entropy_vs_volume_r": 0.0,
+        "antipode_over_equator_focus": 11.014,
+        "modular_first_law_1x_ratio": 0.999148,
+        "modular_source_linearity": [
+          1.0,
+          2.0,
+          3.0
+        ],
+        "modular_relative_entropy_pos": true
+      },
+      "holographic_3d_channels": {
+        "photon_ward_leak": 1.0006513163756328e-27,
+        "photon_chi_over_k_l1_to_l5": [
+          0.12594,
+          0.1286,
+          0.12546,
+          0.11987,
+          0.11588
+        ],
+        "photon_continuum_4comp_target": 0.125,
+        "photon_3d_coulomb_r": 0.99962,
+        "photon_2d_log_r": 0.91509,
+        "dressed_fermion_kz_r": 0.99915,
+        "bare_1f_weight_above_3E0": 1.345e-08,
+        "baryon_3f_weight_above_3E0": 0.999937,
+        "baryon_3f_broadening_ratio": 13.267,
+        "connected_3pt_vertex_preserved": true
+      },
+      "spin_and_clock_probes": {
+        "L3_Q1_Q2_g_factor": 1.999993,
+        "L4_Q1_Q2_g_factor": 2.0,
+        "L4_Q1_zero_mode_spread": 1.47e-17,
+        "ow05_measured_g_factor": 2.0,
+        "local_hex_patch_L3_cells": 109,
+        "local_hex_patch_exact_bipartite": true,
+        "local_berry_phase_360_rad": -3.141593,
+        "ow07_360deg_click_prob": 3.75e-33,
+        "ow07_720deg_click_prob": 1.0,
+        "ow03_zitter_hex_M2_rel_err": 0.00318
+      },
+      "electroweak_and_families": {
+        "M_gamma": 0.0,
+        "M_gluon": 0.0,
+        "MW2_over_MZ2": 0.625,
+        "custodial_rho": 1.0,
+        "L2_cells_with_3_families": "320/320"
+      },
+      "level202_horizon_fit_Q": {
+        "1": 0.02111,
+        "2": 0.04222,
+        "3": 0.08443,
+        "4": 0.16886,
+        "202": "1.09e59 (deeply stable inside Level 202 horizon)"
+      },
+      "emergent_3d_particle_census": [
+        {
+          "particle": "Photon (gamma)",
+          "spin": "1",
+          "charge_Q": "0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "Ward leak 1.00e-27, chi/k~0.125 (exact 4-comp 1/8), 3+1D Coulomb r=0.99962, M_gamma=2.6e-34"
+        },
+        {
+          "particle": "Emergent 4-Component Dirac Leptons (e, mu, tau, nu)",
+          "spin": "1/2 (sublattice + K/K' valleys)",
+          "charge_Q": "-1, 0",
+          "color": "1 (singlet)",
+          "families": 3,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "ZERO added C^2_spin; L4 g=2.000000 (2 exact zero modes, spread 1.5e-17), local Berry=-pi (360-deg click=3.7e-33), 3D k_z r=0.99915, 320/320 3-family cells"
+        },
+        {
+          "particle": "Confined Color-Singlet Baryons (p, n)",
+          "spin": "1/2",
+          "charge_Q": "+1, 0",
+          "color": "1 (confined 3x3x3)",
+          "families": 3,
+          "bulk_3d_verified": true,
+          "stable_on_L202": true,
+          "evidence": "SU(3) string sigma=0.667, raw-A 3f pure-fermion bulk broadening 13.27x (0.99994 above 3E0)"
+        },
+        {
+          "particle": "Electroweak Bosons (W+-, Z0)",
+          "spin": "1",
+          "charge_Q": "+-1, 0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": false,
+          "evidence": "M_W^2/M_Z^2=0.62500 (exact 5/8), rho=1.00000; chiral SU(2)_L coupling requires sublattice/valley staggering"
+        },
+        {
+          "particle": "Composite Scalar / Higgs (sigma = :psi_bar psi:)",
+          "spin": "0",
+          "charge_Q": "0",
+          "color": "1 (singlet)",
+          "families": 1,
+          "bulk_3d_verified": true,
+          "stable_on_L202": false,
+          "evidence": "Staggered A/B sublattice pairing driven by repulsive load-evening +mu_0(n_x - n_bar)^2 on honeycomb"
+        },
+        {
+          "particle": "Gluons (g) & Isolated Quarks (q)",
+          "spin": "1 / 1/2",
+          "charge_Q": "0 / +-1/3, +-2/3",
+          "color": "8 / 3 (confined)",
+          "families": 3,
+          "bulk_3d_verified": false,
+          "stable_on_L202": false,
+          "evidence": "M_g=7.5e-33, linearly confined (V(d)=2d/3); zero isolated colored asymptotic states"
+        }
+      ]
+    }
+  }
+}

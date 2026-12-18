@@ -1,0 +1,265 @@
+{
+  "experiment": "v6_gen5_sm_gravity_closure_v5_minimal",
+  "questions": [
+    "1 \u00b7 Substrate",
+    "2a \u00b7 Observer measurements",
+    "2b \u00b7 Emergent consensus universe"
+  ],
+  "part5a_chiral_unmodified_v5": {
+    "even_16L_count": 16,
+    "odd_16barR_count": 16,
+    "anomaly_Tr_Y": 5e-16,
+    "anomaly_Tr_Y3": 2.73e-16,
+    "anomaly_Tr_T3sq_Y": 6.94e-17,
+    "anomaly_Tr_SU3_Y": 5e-16,
+    "L2_closed_T_turn_herm_err": 0.0,
+    "L2_closed_gap_lam01": 1.03368,
+    "L2_continuum_haldane_gap_lam01": 1.03923,
+    "bloch_16L_gap_at_K_mirror": 4.156922,
+    "bloch_16L_gap_at_Kp_physical": 0.0,
+    "bloch_16barR_gap_at_K_physical": 0.0,
+    "bloch_16barR_gap_at_Kp_mirror": 4.156922,
+    "L3_hex_patch_cells": 109,
+    "L3_hex_chern_gapped_min_bulk_E": 1.06009,
+    "L3_hex_staggered_gapped_min_bulk_E": 1.30572,
+    "L3_hex_chiral_critical_min_bulk_E": 0.18188
+  },
+  "part5b_chiral_weak_decay": {
+    "chiral_v5_valley_Kp": {
+      "P_decay_coincident_charged_plus_neutral": 0.99564,
+      "parity_asymmetry_A_PV": -0.53333,
+      "mean_cos_theta": -0.37778
+    },
+    "vector_like_control": {
+      "P_decay_coincident_charged_plus_neutral": 0.74064,
+      "parity_asymmetry_A_PV": -0.0,
+      "mean_cos_theta": -0.0
+    }
+  },
+  "part5c_antimatter_annihilation": {
+    "hilbert_dim": 54,
+    "e_em_unified": 0.61237,
+    "peak_annihilation_prob_to_0_pairs": 0.2392,
+    "peak_time": 3.75,
+    "conditional_neutral_radiation_E": 0.22839,
+    "max_energy_conservation_err": 1.55e-15,
+    "charged_Q_minus1_control_annihilation_prob": 0.0
+  },
+  "part5d_running_and_orbitals": {
+    "L3_uehling_running_l2_to_l8": [
+      1.0,
+      1.00238,
+      1.02305,
+      1.04224,
+      1.06286,
+      1.08363,
+      1.1051
+    ],
+    "running_monotone_increase_l2_to_l8": true,
+    "orbitals_v5": {
+      "E_1s": -0.55635,
+      "E_2s": -0.13187,
+      "E_2p": -0.12494,
+      "uehling_2s_minus_2p": -0.00693,
+      "E_3s": -0.05757,
+      "E_3p": -0.05553,
+      "E_3d": -0.05556,
+      "balmer_ratio": 0.17504,
+      "control_1_over_r_balmer": 0.17658,
+      "exact_hydrogen_balmer": 0.18519
+    },
+    "level202_1loop_rg_diagnostic": [
+      {
+        "scenario": "frozen_g0_1_at_M_P",
+        "g0_uv": 1.0,
+        "alpha0_inv": 12.57,
+        "alpha1_inv_MZ": 38.3,
+        "alpha2_inv_MZ": -7.31,
+        "alpha3_inv_MZ": -31.38,
+        "alpha_em_inv_MZ": 56.53,
+        "sin2_thetaW_MZ": -0.1294
+      },
+      {
+        "scenario": "cell_deg_g0_inv_sqrt3_at_M_GUT",
+        "g0_uv": 0.57735,
+        "alpha0_inv": 37.7,
+        "alpha1_inv_MZ": 59.25,
+        "alpha2_inv_MZ": 21.06,
+        "alpha3_inv_MZ": 0.91,
+        "alpha_em_inv_MZ": 119.8,
+        "sin2_thetaW_MZ": 0.1758
+      },
+      {
+        "scenario": "half_g0_05_at_L202_cell_scale",
+        "g0_uv": 0.5,
+        "alpha0_inv": 50.27,
+        "alpha1_inv_MZ": 75.93,
+        "alpha2_inv_MZ": 30.44,
+        "alpha3_inv_MZ": 6.45,
+        "alpha_em_inv_MZ": 156.99,
+        "sin2_thetaW_MZ": 0.1939
+      }
+    ]
+  },
+  "part5e_hadrons_and_deuteron": {
+    "UV_bare_g0_1": {
+      "M_pi0": 1.3907,
+      "M_pi_plus": 1.58159,
+      "M_K_plus": 2.18159,
+      "M_K0": 2.15472,
+      "M_proton": 2.30171,
+      "M_neutron": 2.27835,
+      "n_minus_p": -0.02336,
+      "proton_Q_center_outer": [
+        0.5602,
+        0.4398
+      ],
+      "neutron_Q_center_outer": [
+        0.00274,
+        -0.00274
+      ],
+      "all_6_sm_orderings_match": false
+    },
+    "UV_cell_deg_g0_inv_sqrt3": {
+      "M_pi0": 1.07888,
+      "M_pi_plus": 1.2054,
+      "M_K_plus": 1.8054,
+      "M_K0": 1.86461,
+      "M_proton": 1.74815,
+      "M_neutron": 1.80782,
+      "n_minus_p": 0.05967,
+      "proton_Q_center_outer": [
+        0.52063,
+        0.47937
+      ],
+      "neutron_Q_center_outer": [
+        0.00111,
+        -0.00111
+      ],
+      "all_6_sm_orderings_match": false
+    },
+    "IR_RG_evolved": {
+      "M_pi0": 1.53354,
+      "M_pi_plus": 1.65736,
+      "M_K_plus": 2.25736,
+      "M_K0": 2.32558,
+      "M_proton": 2.47385,
+      "M_neutron": 2.54317,
+      "n_minus_p": 0.06931,
+      "proton_Q_center_outer": [
+        0.581,
+        0.419
+      ],
+      "neutron_Q_center_outer": [
+        0.0006,
+        -0.0006
+      ],
+      "all_6_sm_orderings_match": true
+    },
+    "deuteron_SD_bound": {
+      "E_bind": -1.06773,
+      "bound": true,
+      "D_state_prob_pct": 2.894,
+      "quadrupole_Q_d": 0.03702,
+      "zero_tensor_control_Q_d": 0.0
+    }
+  },
+  "part5f_lorentz_covariance": {
+    "mass_M": 0.25,
+    "invariant_mass_scan_v_up_to_088c": [
+      0.25,
+      0.24999,
+      0.24992,
+      0.24957,
+      0.24865,
+      0.2467,
+      0.24312
+    ],
+    "boost_clock_dilation": [
+      {
+        "beta": 0.0,
+        "gamma": 1.0,
+        "clock_rate_meas": 0.25,
+        "clock_rate_M_over_gamma": 0.25,
+        "rel_err_pct": 0.0
+      },
+      {
+        "beta": 0.3,
+        "gamma": 1.04828,
+        "clock_rate_meas": 0.23848,
+        "clock_rate_M_over_gamma": 0.23848,
+        "rel_err_pct": 0.0025
+      },
+      {
+        "beta": 0.6,
+        "gamma": 1.25,
+        "clock_rate_meas": 0.19984,
+        "clock_rate_M_over_gamma": 0.2,
+        "rel_err_pct": 0.0823
+      }
+    ]
+  },
+  "part5g_gravity_closure": {
+    "G3_continuity_L2": {
+      "cap_cells": 42,
+      "interior_leak": 0.0,
+      "exterior_leak": 0.0,
+      "dE_R": -0.02272352,
+      "neg_flux_integral": -0.02272356,
+      "continuity_residual": 3.8e-08
+    },
+    "G4_G6_equivalence_principle_L2": {
+      "kicks": {
+        "quark_seam_kick": {
+          "dE": 0.00186232,
+          "dK": 0.00199132,
+          "dK_over_dE": 1.06927
+        },
+        "lepton_seam_kick": {
+          "dE": 0.00186232,
+          "dK": 0.00199132,
+          "dK_over_dE": 1.06927
+        },
+        "orthogonal_site_kick": {
+          "dE": 0.00186232,
+          "dK": 0.00198958,
+          "dK_over_dE": 1.06833
+        }
+      },
+      "quark_lepton_eotvos_eta": 0.0,
+      "seam_vs_site_shape_diff_pct": 0.0879,
+      "unitary_kick_1x_2x_3x_dK_ratios": [
+        1.0,
+        2.0004,
+        3.0009
+      ]
+    },
+    "G5_ten_observer_recovery": {
+      "rank": 10,
+      "control_6_observer_rank": 6,
+      "condition_number": 31.845,
+      "exact_max_err": 3.89e-16,
+      "shot_200k_rms_err": 0.00548
+    },
+    "OW26_OW27_geodesic_lensing_and_redshift": [
+      {
+        "impact_b": 2.0,
+        "GR_bending_rad": 0.0203,
+        "ratio_GR_over_Newton": 2.03,
+        "clock_redshift_z": 0.005038
+      },
+      {
+        "impact_b": 4.0,
+        "GR_bending_rad": 0.010074,
+        "ratio_GR_over_Newton": 2.0149,
+        "clock_redshift_z": 0.002509
+      },
+      {
+        "impact_b": 8.0,
+        "GR_bending_rad": 0.005018,
+        "ratio_GR_over_Newton": 2.0074,
+        "clock_redshift_z": 0.001252
+      }
+    ]
+  }
+}

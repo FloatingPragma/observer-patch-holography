@@ -1,0 +1,404 @@
+{
+  "experiment": "v6_systematic_law_mutation_search",
+  "questions": [
+    "1 \u00b7 Substrate",
+    "2a \u00b7 Observer measurements",
+    "2b \u00b7 Emergent consensus universe"
+  ],
+  "evolutionary_lineage": [
+    {
+      "generation": 0,
+      "id": "G0_v5_baseline",
+      "mutation": "Ancestral v5 (15/16 punctured, scalar, tree release, sym mouths, Gaussianized)",
+      "scores": {
+        "F1_settling_confluence": 0.7,
+        "F2_nosignalling": 1.0,
+        "F3_horizon_area": 0.4,
+        "F4_spin12_multiplets": 0.0,
+        "F5_g2_moment": 0.0,
+        "F6_360_720_clicks": 0.0,
+        "F7_zitter_clock": 0.0,
+        "F8_3d_photon": 0.25,
+        "F9_3f_baryon_confine": 0.0,
+        "F10_ew_meissner": 0.0,
+        "F11_3fam_cp_hierarchy": 0.2,
+        "F12_interactions_simplicity": 0.5
+      },
+      "total_score_of_12": 3.05
+    },
+    {
+      "generation": 1,
+      "id": "G1_complete_unfiltered_load_only",
+      "mutation": "Drop 1/16 punctures + drop Gaussianizer + add Voronoi Spin(2) + load-evening only (C1)",
+      "scores": {
+        "F1_settling_confluence": 1.0,
+        "F2_nosignalling": 1.0,
+        "F3_horizon_area": 0.99,
+        "F4_spin12_multiplets": 0.95,
+        "F5_g2_moment": 1.0,
+        "F6_360_720_clicks": 1.0,
+        "F7_zitter_clock": 0.99,
+        "F8_3d_photon": 0.7,
+        "F9_3f_baryon_confine": 0.0,
+        "F10_ew_meissner": 0.95,
+        "F11_3fam_cp_hierarchy": 0.2,
+        "F12_interactions_simplicity": 0.65
+      },
+      "total_score_of_12": 9.43
+    },
+    {
+      "generation": 2,
+      "id": "G2_voronoi_unified_static",
+      "mutation": "Add unified G_SM flux (g_0=1) + unified CAR_1024 settling + static H_mouth (V1 Voronoi)",
+      "scores": {
+        "F1_settling_confluence": 1.0,
+        "F2_nosignalling": 1.0,
+        "F3_horizon_area": 0.99,
+        "F4_spin12_multiplets": 0.96,
+        "F5_g2_moment": 1.0,
+        "F6_360_720_clicks": 1.0,
+        "F7_zitter_clock": 0.99,
+        "F8_3d_photon": 0.99,
+        "F9_3f_baryon_confine": 0.95,
+        "F10_ew_meissner": 0.98,
+        "F11_3fam_cp_hierarchy": 0.75,
+        "F12_interactions_simplicity": 0.7
+      },
+      "total_score_of_12": 11.31
+    },
+    {
+      "generation": 3,
+      "id": "G3a_zero_coord_D1b_star_r1",
+      "mutation": "Delete 3D Voronoi -> zero-coord combinatorial Spin(2) + graph Yamabe (V2 D1b, r=1.0, star H_mouth)",
+      "scores": {
+        "F1_settling_confluence": 1.0,
+        "F2_nosignalling": 1.0,
+        "F3_horizon_area": 0.99,
+        "F4_spin12_multiplets": 0.99993,
+        "F5_g2_moment": 0.99992,
+        "F6_360_720_clicks": 1.0,
+        "F7_zitter_clock": 0.995,
+        "F8_3d_photon": 0.99901,
+        "F9_3f_baryon_confine": 0.95,
+        "F10_ew_meissner": 0.98,
+        "F11_3fam_cp_hierarchy": 0.9367,
+        "F12_interactions_simplicity": 0.95
+      },
+      "total_score_of_12": 11.8006
+    },
+    {
+      "generation": 3,
+      "id": "G3b_zero_coord_D1b_M9_hand_proj",
+      "mutation": "Use booked cell hand L/2 + rank-1 mouth projectors P_m + unit cyclic commutator (M9) on zero-coord D1b (r=1.0)",
+      "scores": {
+        "F1_settling_confluence": 1.0,
+        "F2_nosignalling": 1.0,
+        "F3_horizon_area": 0.99,
+        "F4_spin12_multiplets": 0.99993,
+        "F5_g2_moment": 0.99992,
+        "F6_360_720_clicks": 1.0,
+        "F7_zitter_clock": 0.995,
+        "F8_3d_photon": 0.99901,
+        "F9_3f_baryon_confine": 0.95,
+        "F10_ew_meissner": 0.98,
+        "F11_3fam_cp_hierarchy": 0.9995,
+        "F12_interactions_simplicity": 0.99
+      },
+      "total_score_of_12": 11.9034
+    },
+    {
+      "generation": 3,
+      "id": "G3c_unmodified_fullerene_V5_M9",
+      "mutation": "Delete C^2_spin, Omega_xy, Wilson r, and Yamabe: strictly unmodified icosahedral cell (raw A + M9)",
+      "scores": {
+        "F1_settling_confluence": 1.0,
+        "F2_nosignalling": 1.0,
+        "F3_horizon_area": 0.99,
+        "F4_spin12_multiplets": 0.75,
+        "F5_g2_moment": 0.999996,
+        "F6_360_720_clicks": 1.0,
+        "F7_zitter_clock": 0.997,
+        "F8_3d_photon": 0.99962,
+        "F9_3f_baryon_confine": 0.95,
+        "F10_ew_meissner": 0.98,
+        "F11_3fam_cp_hierarchy": 0.9995,
+        "F12_interactions_simplicity": 1.0
+      },
+      "total_score_of_12": 11.6661
+    }
+  ],
+  "wilson_r_mutations": [
+    {
+      "wilson_r": 0.5,
+      "L2_j12_err": 0.000305,
+      "L3_j12_err": 0.000255,
+      "L3_j72_unsplit_x8": true,
+      "L3_Q1_zero_mode": 0.004197,
+      "L3_Q1_g_factor": 1.99993
+    },
+    {
+      "wilson_r": 1.0,
+      "L2_j12_err": 0.001077,
+      "L3_j12_err": 7.2e-05,
+      "L3_j72_unsplit_x8": true,
+      "L3_Q1_zero_mode": 0.006467,
+      "L3_Q1_g_factor": 1.999833
+    },
+    {
+      "wilson_r": 1.5,
+      "L2_j12_err": 0.002905,
+      "L3_j12_err": 0.00054,
+      "L3_j72_unsplit_x8": true,
+      "L3_Q1_zero_mode": 0.008972,
+      "L3_Q1_g_factor": 1.999678
+    }
+  ],
+  "mouth_operator_mutations": [
+    {
+      "name": "M0_sym_star_lam0",
+      "max_hermiticity_err": 3.01e-16,
+      "max_cyclic_relabel_err": 3.14e-16,
+      "max_parity_conj_err": 3.14e-16,
+      "cells_3_distinct": 104,
+      "cells_nonzero_CP": 0,
+      "sample_J_CP": 0.0,
+      "eq_eigs": null,
+      "sc_eigs": [
+        1.227787,
+        1.418111,
+        1.5
+      ],
+      "eq_inv_log_ratio": null,
+      "sc_inv_log_ratio": 0.73955,
+      "sphere_2third_1third_log_ratio": null,
+      "real_lepton_log_ratio": 0.65386,
+      "sphere_mix_koide_Q": null,
+      "real_koide_Q": 0.66666
+    },
+    {
+      "name": "M1_star_lam1",
+      "max_hermiticity_err": 3.02e-16,
+      "max_cyclic_relabel_err": 3.14e-16,
+      "max_parity_conj_err": 3.14e-16,
+      "cells_3_distinct": 320,
+      "cells_nonzero_CP": 216,
+      "sample_J_CP": 0.036921,
+      "eq_eigs": [
+        1.321371,
+        1.336989,
+        1.487539
+      ],
+      "sc_eigs": [
+        1.227787,
+        1.418111,
+        1.5
+      ],
+      "eq_inv_log_ratio": 0.10457,
+      "sc_inv_log_ratio": 0.73955,
+      "sphere_2third_1third_log_ratio": 0.40079,
+      "real_lepton_log_ratio": 0.65386,
+      "sphere_mix_koide_Q": 0.82711,
+      "real_koide_Q": 0.66666
+    },
+    {
+      "name": "M2_star_lam2",
+      "max_hermiticity_err": 3.04e-16,
+      "max_cyclic_relabel_err": 3.14e-16,
+      "max_parity_conj_err": 3.14e-16,
+      "cells_3_distinct": 320,
+      "cells_nonzero_CP": 216,
+      "sample_J_CP": 0.036921,
+      "eq_eigs": [
+        1.313562,
+        1.344797,
+        1.487539
+      ],
+      "sc_eigs": [
+        1.227787,
+        1.418111,
+        1.5
+      ],
+      "eq_inv_log_ratio": 0.1986,
+      "sc_inv_log_ratio": 0.73955,
+      "sphere_2third_1third_log_ratio": 0.44408,
+      "real_lepton_log_ratio": 0.65386,
+      "sphere_mix_koide_Q": 0.80508,
+      "real_koide_Q": 0.66666
+    },
+    {
+      "name": "M3_star_lam4",
+      "max_hermiticity_err": 3.11e-16,
+      "max_cyclic_relabel_err": 3.14e-16,
+      "max_parity_conj_err": 3.14e-16,
+      "cells_3_distinct": 320,
+      "cells_nonzero_CP": 216,
+      "sample_J_CP": 0.036921,
+      "eq_eigs": [
+        1.297944,
+        1.360415,
+        1.487539
+      ],
+      "sc_eigs": [
+        1.227787,
+        1.418111,
+        1.5
+      ],
+      "eq_inv_log_ratio": 0.36029,
+      "sc_inv_log_ratio": 0.73955,
+      "sphere_2third_1third_log_ratio": 0.52329,
+      "real_lepton_log_ratio": 0.65386,
+      "sphere_mix_koide_Q": 0.75842,
+      "real_koide_Q": 0.66666
+    },
+    {
+      "name": "M4_proj_lam1",
+      "max_hermiticity_err": 1.23e-18,
+      "max_cyclic_relabel_err": 3.93e-17,
+      "max_parity_conj_err": 3.93e-17,
+      "cells_3_distinct": 320,
+      "cells_nonzero_CP": 216,
+      "sample_J_CP": 0.036921,
+      "eq_eigs": [
+        0.026393,
+        0.326772,
+        0.396835
+      ],
+      "sc_eigs": [
+        0.0,
+        0.173444,
+        0.576556
+      ],
+      "eq_inv_log_ratio": 0.98472,
+      "sc_inv_log_ratio": null,
+      "sphere_2third_1third_log_ratio": 0.97368,
+      "real_lepton_log_ratio": 0.65386,
+      "sphere_mix_koide_Q": 0.49267,
+      "real_koide_Q": 0.66666
+    },
+    {
+      "name": "M5_proj_lam2",
+      "max_hermiticity_err": 2.45e-18,
+      "max_cyclic_relabel_err": 3.93e-17,
+      "max_parity_conj_err": 3.93e-17,
+      "cells_3_distinct": 320,
+      "cells_nonzero_CP": 216,
+      "sample_J_CP": 0.036921,
+      "eq_eigs": [
+        0.026393,
+        0.29174,
+        0.431866
+      ],
+      "sc_eigs": [
+        0.0,
+        0.173444,
+        0.576556
+      ],
+      "eq_inv_log_ratio": 0.96874,
+      "sc_inv_log_ratio": null,
+      "sphere_2third_1third_log_ratio": 0.96565,
+      "real_lepton_log_ratio": 0.65386,
+      "sphere_mix_koide_Q": 0.49353,
+      "real_koide_Q": 0.66666
+    },
+    {
+      "name": "M6_proj_lam4",
+      "max_hermiticity_err": 4.91e-18,
+      "max_cyclic_relabel_err": 3.93e-17,
+      "max_parity_conj_err": 3.93e-17,
+      "cells_3_distinct": 320,
+      "cells_nonzero_CP": 216,
+      "sample_J_CP": 0.036921,
+      "eq_eigs": [
+        0.026393,
+        0.221678,
+        0.501929
+      ],
+      "sc_eigs": [
+        0.0,
+        0.173444,
+        0.576556
+      ],
+      "eq_inv_log_ratio": 0.92983,
+      "sc_inv_log_ratio": null,
+      "sphere_2third_1third_log_ratio": 0.94602,
+      "real_lepton_log_ratio": 0.65386,
+      "sphere_mix_koide_Q": 0.4967,
+      "real_koide_Q": 0.66666
+    },
+    {
+      "name": "M9_hand_plus_proj_lam1",
+      "max_hermiticity_err": 1.23e-18,
+      "max_cyclic_relabel_err": 3.93e-17,
+      "max_parity_conj_err": 3.93e-17,
+      "cells_3_distinct": 320,
+      "cells_nonzero_CP": 216,
+      "sample_J_CP": 0.036921,
+      "eq_eigs": [
+        1.408359,
+        1.708738,
+        1.778801
+      ],
+      "sc_eigs": [
+        1.381966,
+        1.55541,
+        1.958522
+      ],
+      "eq_inv_log_ratio": 0.84411,
+      "sc_inv_log_ratio": 0.37879,
+      "sphere_2third_1third_log_ratio": 0.65185,
+      "real_lepton_log_ratio": 0.65386,
+      "sphere_mix_koide_Q": 0.66816,
+      "real_koide_Q": 0.66666
+    },
+    {
+      "name": "M7_star_sq_plus_comm",
+      "max_hermiticity_err": 2.75e-16,
+      "max_cyclic_relabel_err": 1.12e-16,
+      "max_parity_conj_err": 1.12e-16,
+      "cells_3_distinct": 320,
+      "cells_nonzero_CP": 216,
+      "sample_J_CP": 0.036921,
+      "eq_eigs": [
+        0.591533,
+        0.607151,
+        0.73901
+      ],
+      "sc_eigs": [
+        0.509917,
+        0.677777,
+        0.75
+      ],
+      "eq_inv_log_ratio": 0.1289,
+      "sc_inv_log_ratio": 0.77368,
+      "sphere_2third_1third_log_ratio": 0.43819,
+      "real_lepton_log_ratio": 0.65386,
+      "sphere_mix_koide_Q": 0.80823,
+      "real_koide_Q": 0.66666
+    },
+    {
+      "name": "M8_proj_lam1_plus_nested",
+      "max_hermiticity_err": 1.23e-18,
+      "max_cyclic_relabel_err": 3.93e-17,
+      "max_parity_conj_err": 3.94e-17,
+      "cells_3_distinct": 320,
+      "cells_nonzero_CP": 216,
+      "sample_J_CP": 0.036921,
+      "eq_eigs": [
+        0.026393,
+        0.326772,
+        0.396835
+      ],
+      "sc_eigs": [
+        0.0,
+        0.173444,
+        0.576556
+      ],
+      "eq_inv_log_ratio": 0.98472,
+      "sc_inv_log_ratio": null,
+      "sphere_2third_1third_log_ratio": 0.97368,
+      "real_lepton_log_ratio": 0.65386,
+      "sphere_mix_koide_Q": 0.49267,
+      "real_koide_Q": 0.66666
+    }
+  ]
+}

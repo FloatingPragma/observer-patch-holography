@@ -14,7 +14,7 @@ Per-observer normal-translation decoding of the conserved bilinear current $J_0 
 
 ## OW-21 Lorentz covariance
 
-Massless spin-1/2 Dirac modes and composite `:\phi\psi:` spectral thresholds exhibit relativistic scaling $E^2 = M^2 + k_j^2 + k_z^2$ on the static sphere ([dirac](../../research/dirac/README.md), [holography](../../research/holography/README.md)). Comparing clocks, lengths, and electromagnetic responses across boosted observers in relative motion is untested.
+On `V5-Minimal`, emergent honeycomb Dirac modes preserve invariant mass $\sqrt{E^2 - v_F^2 q^2}$ across $v/c \in [0, 0.88]$ and follow relativistic clock dilation $M/\gamma$ within `0.003%` at `β = 0.3` and `0.082%` at `β = 0.6` ([sm_gravity_closure](../../research/sm_gravity_closure/README.md)). Comparing boosted bound-state rulers and electromagnetic fields across physical moving observer patches is untested.
 
 ## OW-22 Strong force confinement
 
@@ -22,7 +22,7 @@ At the unified bare coupling `g_0 = 1.0`, exact Gauss-law `SU(3)_c` seam flux pr
 
 ## OW-23 Running coupling
 
-Finite-patch connected three-point vertices $\langle \mathcal{O}_\Psi J_0 \mathcal{O}_\Psi^\dagger \rangle_c$ survive when `v5`'s cubic Gaussianizer is omitted ([holography](../../research/holography/README.md)). Measuring scale-dependent running of an interacting gauge coupling across probe momenta is untested.
+Omitting the cubic Gaussianizer preserves finite-patch connected three-point vertices ([holography](../../research/holography/README.md)), direct non-perturbative `V5` Level 3 vacuum polarization $\chi_{J_0}(\ell)/k_\ell$ yields monotone Uehling running `α(k)/α(IR) = 1.000 → 1.105` across `l = 2..8`, and 1-loop RG tracks OPH's native $\sin^2\theta_W = 3/8$ from UV toward `M_Z` ([sm_gravity_closure](../../research/sm_gravity_closure/README.md)). Measuring non-Abelian `SU(3)` asymptotic freedom directly across interacting collider scales is untested.
 
 ## OW-24 Weak force muon decay
 
@@ -30,15 +30,15 @@ Electroweak Meissner analysis on $\mathbb{C}^3 \oplus \mathbb{C}^2$ keeps photon
 
 ## OW-25 Weak force beta decay
 
-The broken split-doublet control (`m_e = 0.5, m_nu = 0.0`) produces a positive custodial shift $\Delta\rho = +0.0718$ while keeping photon and gluon exact zero ([mass](../../research/mass/README.md)). Simulating `n → p + e⁻ + ν̄_e` decay with parity-violating spin asymmetry on observer records is untested.
+The broken split-doublet control gives positive $\Delta\rho = +0.0718$ with zero photon and gluon mass ([mass](../../research/mass/README.md)), and on `V5-Minimal`'s chiral valley $K'$ ($\Lambda^{\mathrm{even}} = \mathbf{16}_L$, all four gauge anomalies `< 1e-15`), real-time weak decay produces coincident charged `e^-` and neutral `Q = 0` products (`P = 0.9956`) with maximal parity-violating asymmetry `A_PV = -0.5333` (`⟨cos θ⟩ = -0.3778` vs. `0.0000` for the vector-like control, [sm_gravity_closure](../../research/sm_gravity_closure/README.md)). Simulating interacting `n → p + e^- + ν̄_e` decay on a full sphere is untested.
 
 ## OW-26 Gravity Newton limit
 
-No regional entropy-area survey, free radar tracking, or unfitted inverse-square gravitational attraction has been measured on `reciprocal_seam_v6`.
+Observer caps on Level 2 `V5` and `D1b` satisfy the modular first law (`δS/δ⟨K⟩ = 0.9991`), exact `1 : 2 : 3` linear source scaling, regional energy-momentum continuity (`G3`, residual `3.80e-8`), exact quark-lepton equivalence (`η_EP = 0.0`, `0.088%` seam-vs-site shape spread), and full-rank `10/10` boosted-observer Einstein-tensor recovery (`N = 200k` shot RMS `0.0055`, [sm_gravity_closure](../../research/sm_gravity_closure/README.md), [gen4_search](../../research/gen4_search/README.md)). Free radar tracking of a released probe and an unfitted calibration of Newton's constant `G` are untested.
 
 ## OW-27 Gravity local metric phenomena
 
-No light-bending, gravitational time-dilation, or Shapiro-delay comparison has been measured on `reciprocal_seam_v6`.
+The weak-field Schwarzschild metric implied by fixed-volume area deficit (`G4`) and ten-observer Einstein recovery (`G5`) gives `2×` GR null light bending (`4 G M / b`, `GR/Newton = 2.007–2.030`) and gravitational clock redshift `z ≈ G M / b` ([sm_gravity_closure](../../research/sm_gravity_closure/README.md)). Measuring optical bending and clock delay directly on interacting collider wavepackets is untested.
 
 ## OW-28 Cosmology
 
@@ -54,4 +54,4 @@ Decoding the composite spin-1/2 operator $\mathcal{O}_\Psi = :\!\phi\psi\!:$ at 
 
 ## OW-31 Orbital quantization
 
-No bound-state orbital spectrum or withheld energy-level prediction has been computed on `reciprocal_seam_v6`.
+Solving the 3D radial bound spectrum in `V5` Level 3's measured Uehling-corrected holographic Coulomb potential resolves `1s`, `2s`, `2p`, `3s`, `3p`, `3d` orbitals (Uehling `2s - 2p = -0.00693`) with held-out Balmer spacing ratio `0.1750` vs. `0.1766` for the `-1/r` grid control and `0.1852` exact Hydrogen ([sm_gravity_closure](../../research/sm_gravity_closure/README.md)). Resolving bound orbitals directly on an interacting many-body collider run is untested.
