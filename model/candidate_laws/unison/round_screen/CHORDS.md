@@ -1,6 +1,6 @@
 # Six settings can conceal a gain error
 
-**2a → 2b.** In a conditional reading of the 4804, 9804 and 13804 records, a clock-based estimate of the scalar gain predicts an additional reconstructed separation within 2.4–2.6%. A constant gain gives 20.6–20.8%. The full matrices still fail the exact consistency test. The comparison checks a decoder with extrapolated depth and time dependence. It does not supply fifteen direct quantum measurements.
+**2a → 2b.** In a conditional reading of the 4804, 9804 and 13804 records, a clock-based estimate of the scalar gain gives about 2–3% error on an additional reconstructed separation. A constant gain gives about 21%. The initial rational extrapolation fails an analyticity check. A second construction below preserves positivity by imposing a specific spectrum. The full matrices still fail the exact consistency test. The comparison checks a decoder with extrapolated depth and time dependence. It does not supply fifteen direct quantum measurements.
 
 [Plan](CHORD_PLAN.md) · [Six-setting reader](chords.py) · [First result](chords.json) · [Second reading of gain](gain.py) · [Repeats](gain.json) · [Checks](test_chords.py)
 
@@ -27,7 +27,11 @@ At the first epoch take four affinely independent equatorial bearings with the s
 * Use the [two impulse responses](READINGS.md) through degree four. Here assign integer bulk energy labels after the dispersion check. For each pair obtain the five coefficients a₀,…,a₄ of the bulk series z Σ aₙ zⁿ by the stated latitude transfer. To infer an unfiltered reciprocal assume a rational continuation a₀z/(1+bz+cz²). Set b = −a₁/a₀ and c = b²−a₂/a₀. Check aₙ+baₙ₋₁+caₙ₋₂ for n=3,4. At z = exp(−iΔη) record the imaginary residual and take the real part of the reciprocal, then divide by gᵢgⱼ. On 4804 the largest residuals are 0.02158 in the recurrence and 0.00276 in the imaginary part. Finite data do not justify unique continuation. Adding an arbitrary term starting at degree five preserves all five input coefficients and can change the extrapolation.
 * For the initial six settings S require two positive and four negative eigenvalues. Compute K = 2 1ᵀDₛₛ⁻¹1. For each extra setting i require Dᵢₛ Dₛₛ⁻¹1−1 = 0. Indeed Dₛₛ⁻¹1 is null for the training Gram. For the ideal kernel this cross check equals the predicted gain divided by the assigned gain minus one. Use the Gram pseudoinverse for the least-squares projection of the extra columns. Check both inferred unit norms before scoring the mutual separation. A small projected residual cannot repair an inconsistent column.
 
-## What survived
+## Why the first continuation fails
+
+For 4804 the unconstrained quadratic has a pole of modulus 0.93914 for an equatorial diagonal and 0.99826 for the pair of opposite poles. A polynomially bounded positive-energy expansion must be analytic inside the unit disk, so this continuation cannot be its exact covariance. Its extrapolated diagonal reciprocals are −0.004285 and +0.003598 before the prescribed zero diagonal. The files preserve the offending arguments and both diagonals. The following original test is a diagnostic of the reciprocal fit only.
+
+## Original diagnostic
 
 | Seed | K on six | K replacing second epoch by third | Cross defect | Unit norm defect | Extra chord error | Constant gain error |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -40,3 +44,21 @@ K is in the chosen units. Neither scale nor constancy is independently establish
 With no slope channel the first table fails the curvature test on all three histories. Swapping rate and position preserves the approximate result. Narrowing just the central rate filter to width 3 raises the extra chord error to 7.35–7.64%. Assigning g = sin η by construction gives 0.14% on 4804. That small discrepancy measures the finite channel and extrapolation errors under an assumed de Sitter conversion.
 
 Over the 21 interior ages, fitting the sine and cosine combination at the two endpoints gives RMS gain residuals 0.0393, 0.0435, 0.0394. A different direct comparison normalizes each fixed curve to one at age 87. Its observed RMS errors are 0.084–0.087 for constant gain, 0.044–0.050 for sin η and 0.046–0.052 for 1−(η−π/2)²/2. The latter two are close. The 25-sample windows overlap throughout, so these are descriptive errors. The [one-way comparison](NEIGHBOURS.md) and [conformal ambiguity](BULK.md) remain. A gain established by an independent reading, well-controlled continuation of the field and physical tests of the assigned directions are still needed.
+
+## A positive continuation with stronger assumptions
+
+A second calculation uses the first coefficient matrix H of the nonconstant angular line. Its angular degree-one part on the equator is proportional to the dot product of two bearings. The odd latitude line is proportional to the product of the two sines of latitude. Both coefficients are positive in this experiment. Thus H is the Gram matrix of four real components, proportional in the first three coordinates to the equatorial projection and in the fourth to the signed height. The code checks rank and positivity. Normalize Xᵢⱼ = Hᵢⱼ/√(HᵢᵢHⱼⱼ). Now impose
+
+    Wᵢⱼ(z) = a₀ z/(1−2Xᵢⱼz+z²),     |z| < 1.
+
+The poles are on the unit circle. Each coefficient a₀Uₙ(Xᵢⱼ) is positive semidefinite by the [three-sphere addition formula](LATITUDE.md#extension-from-the-equator), since these are inner products of unit four-vectors. This supplies a valid positive-frequency covariance as a function of optical time on the specified directions. It assumes the descendant spectrum. The first line fixes only directions after normalization, and the constant term fixes the common amplitude. For the equator and poles, normalization alone already fixes the intended direction cosines independent of the relative positive strengths. An imposed sine gain therefore returns the assigned geometry to rounding precision.
+
+Test orders two through four against this continuation. Maximum absolute coefficient errors were 0.00830, 0.00912 and 0.00689. With the measured reciprocal-rate convention and width 4 the following errors remain.
+
+| Seed | Initial K | K with third epoch | Cross defect | Norm defect | Extra chord error |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 4804 | 1.0341 | 0.9683 | 0.02790 | 0.05281 | 2.43% |
+| 9804 | 1.0330 | 0.9670 | 0.02772 | 0.05213 | 2.39% |
+| 13804 | 1.0338 | 0.9734 | 0.02543 | 0.04800 | 2.22% |
+
+The discrepancy persists with a valid analytic continuation. The finite measurements alone still permit changing any untested higher positive spectral weight. A curvature determination independent of the chosen continuation, the clock-to-scalar conversion and the angular embedding is open.

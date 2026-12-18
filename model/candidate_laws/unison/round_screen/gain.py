@@ -47,6 +47,7 @@ def analyze(log, tape, home, relay):
     idx = np.argmax(axes @ xyz.T, axis=1)
     args = (data, xyz[idx], L[SELECT])
     base = chords.compare(*args)
+    positive = chords.compare(*args, positive=True)
     swap = chords.compare(*args, first="close", second="rate")
     muted = chords.compare(*args, slope=False)
     measured = {}
@@ -65,6 +66,7 @@ def analyze(log, tape, home, relay):
         measured[str(width)] = dict(
             **profiles(eta, g),
             forward=evaluate(base),
+            positive=evaluate(positive),
             swap=evaluate(swap),
             no_slope=evaluate(muted),
         )
@@ -77,6 +79,7 @@ def analyze(log, tape, home, relay):
         constant=profiles(eta, np.ones(len(eta))),
         sine=profiles(eta, np.sin(eta)),
         forward=base,
+        positive=positive,
         swap=swap,
         no_slope=muted,
     )

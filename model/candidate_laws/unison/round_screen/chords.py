@@ -7,7 +7,7 @@ are hypotheses of the decoder. No direct scalar reading is implied.
 from pathlib import Path
 import json
 import numpy as np
-from scipy.special import eval_legendre
+from scipy.special import eval_legendre, eval_chebyu
 from . import geometry, latitude, neighbours, receive, response, series
 
 
@@ -79,7 +79,7 @@ def audit(D):
     return result
 
 
-def compare(data, directions, phases, **settings):
+def compare(data, directions, phases, *, positive=False, **settings):
     phase = np.repeat(phases, [4, 2, 2])
     eta = 2 * np.arctan(np.exp(phase))
     psi = np.array([0] * 4 + [np.pi / 2, -np.pi / 2] * 2)
@@ -88,15 +88,52 @@ def compare(data, directions, phases, **settings):
     D = np.zeros((8, 8))
     residual = []
     imaginary = []
-    for i, j in zip(*np.triu_indices(8, 1)):
-        coef = readings(data, x[i, j], psi[i], psi[j], **settings)
-        value, error = extrapolate(coef, eta[i] - eta[j])
+    coeff = np.zeros((8, 8, 5))
+    for i, j in zip(*np.triu_indices(8)):
+        coeff[i, j] = coeff[j, i] = readings(data, x[i, j], psi[i], psi[j], **settings)
+    inner = coeff[:, :, 1]
+    norm = np.sqrt(np.diag(inner))
+    if positive:
+        spectrum = np.linalg.eigvalsh(inner)
+        if np.min(spectrum) < -1e-9 or np.count_nonzero(spectrum > 1e-9) != 4:
+            raise ValueError("need four positive first-line directions")
+    if positive and min(norm) <= 0:
+        raise ValueError("missing direction")
+    poles = []
+    diagonal = []
+    deviation = []
+    for i, j in zip(*np.triu_indices(8)):
+        coef = coeff[i, j]
+        if positive:
+            # Normalize the measured first-line Gram, then assume the full
+            # conformal descendants. Only the higher coefficients can test this.
+            X = np.clip(inner[i, j] / (norm[i] * norm[j]), -1, 1)
+            law = coef[0] * eval_chebyu(np.arange(5), X)
+            deviation.extend(coef[2:] - law[2:])
+            value = 2 * (np.cos(eta[i] - eta[j]) - X) / coef[0]
+            error = coef[2:] - 2 * X * coef[1:-1] + coef[:-2]
+        else:
+            b = -coef[1] / coef[0]
+            c = b * b - coef[2] / coef[0]
+            value, error = extrapolate(coef, eta[i] - eta[j])
+            roots = abs(np.roots([c, b, 1]))
+            if len(roots):
+                poles.append(
+                    dict(pair=[int(i), int(j)], minimum_radius=float(min(roots)))
+                )
+        if i == j:
+            diagonal.append(float(value.real))
+            continue
         residual.extend(error)
         imaginary.append(value.imag)
         D[i, j] = D[j, i] = value.real
     gain = np.outer(np.sin(eta), np.sin(eta))
     return dict(
         optical=eta.tolist(),
+        diagonal_before_zero=diagonal,
+        poles_inside=[v for v in poles if v["minimum_radius"] < 1 - 1e-7],
+        first_eigenvalues=np.linalg.eigvalsh(inner).tolist(),
+        max_descendant_error=float(np.max(np.abs(deviation))) if deviation else None,
         inverse_real=D.tolist(),
         max_imag=float(np.max(np.abs(imaginary))),
         max_recurrence_residual=float(np.max(np.abs(residual))),
@@ -124,6 +161,7 @@ def run():
         corners=indices.tolist(),
         phases=phases,
         forward=compare(*args),
+        positive=compare(*args, positive=True),
         swap=compare(*args, first="close", second="rate"),
         no_slope=compare(*args, slope=False),
     )

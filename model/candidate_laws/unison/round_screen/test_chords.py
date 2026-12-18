@@ -51,3 +51,19 @@ def test_readings_preserve_defects():
         assert value["forward"]["max_held_norm_error"] > 0.04
         assert value["rms"] < 0.05
         assert r["measured"]["3"]["forward"]["relative_error"] > 0.07
+
+
+def test_no_spurious_analytic_continuation():
+    r = chords.run()
+    first = r["forward"]
+    assert min(v["minimum_radius"] for v in first["poles_inside"]) < 0.94
+    assert max(abs(np.asarray(first["diagonal_before_zero"]))) > 0.004
+    corrected = r["positive"]
+    assert max(abs(np.asarray(corrected["diagonal_before_zero"]))) < 1e-12
+    assert 0.008 < corrected["max_descendant_error"] < 0.009
+    assert corrected["modular_gain"]["relative_error"] < 1e-12
+    saved = json.loads(Path(gain.__file__).with_suffix(".json").read_text())
+    for row in saved.values():
+        new = row["measured"]["4"]["positive"]
+        assert 0.02 < new["relative_error"] < 0.025
+        assert new["max_held_norm_error"] > 0.045
