@@ -45,15 +45,20 @@ def spectator(block):
     return {"weak": "colour", "colour": "weak"}[block]
 
 
-def instrument(law, block, n, exposure, *, conversion=1.0, offset=0.0, closed=False):
-    """Prepare a local pair in one block. The other starts empty at every home."""
+def empty_reading(block, exposure, *, conversion=1.0, offset=0.0):
+    """Local occupation fraction when this entire block starts empty."""
     if conversion < 0:
         raise ValueError("Choose the nonnegative conversion convention")
+    energy = weights()[block][0] + offset
+    edge = (conversion**2 + energy**2) ** 0.5
+    return (conversion * sin(edge * exposure) / edge) ** 2 if edge else 0.0
+
+
+def instrument(law, block, n, exposure, *, conversion=1.0, offset=0.0, closed=False):
+    """Prepare a local pair in one block. The other starts empty at every home."""
     pair = Pair(law, block, n, closed=closed)
     vector = pair.release(pair.ket(0, 0), exposure)
-    energy = weights()[spectator(block)][0] + offset
-    edge = (conversion**2 + energy**2) ** 0.5
-    occupied = (conversion * sin(edge * exposure) / edge) ** 2 if edge else 0.0
+    occupied = empty_reading(spectator(block), exposure, conversion=conversion, offset=offset)
     return occupied, outcomes(pair.endpoints(vector))
 
 

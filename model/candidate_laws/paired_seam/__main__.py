@@ -8,6 +8,7 @@ from . import conversion
 from .cell import corner, weights
 from .clock import compatible
 from .experiment import run, seam
+from .path import path_check
 from .reader import infer, radius, resolve
 from .sector import Law
 
@@ -60,6 +61,7 @@ def prediction():
         "long_stop": long,
         "precision_design_only": windows,
         "with_local_conversion": count_comparison(),
+        "released_on_path": path_check(),
         **data,
     }
 

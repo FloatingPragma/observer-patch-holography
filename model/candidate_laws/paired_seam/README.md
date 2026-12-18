@@ -343,6 +343,105 @@ link energy uses the symmetry of the declared law. A term proportional
 to $\sum_xD_x$ changes the separate signed costs and vanishes on all
 these preparations. Releasing a trap can also change the energy.
 
+### Release on a path
+
+The [path comparison](path.py) uses the level 2 wiring, SHA-256
+`81382f8608b0123fc68cf1fec7362bd68a2737022b863e8cd95cf8e94ba8cdeb`.
+Enrol only the first shortest path in lexicographic order from 0 to
+208, the least address farthest from 0. Its 24 homes share their
+occupation fractions $y_x$ in block $r$ and the frequencies $d_x$ of
+a nonzero sign. Prepare a local pair at 0. Let $p$ be the occupation
+fraction that conversion gives an empty block of this type. A singly
+occupied mode cannot convert. A doubly occupied mode loses both
+carriers with probability $p$. As the transported preparation has
+exactly two carriers before the rotation, the records imply
+
+$$
+ y_x=p+(1-2p)m_x/(2g_r),\qquad
+ p=\frac{g_r\sum_x y_x-1}{24g_r-2},\qquad
+ P_{xx}=\frac{m_x-d_x}{2}.
+$$
+
+Here $P_{xx}$ is the inferred weight of a pair together at $x$ in
+the transported preparation. This is an ensemble inference. A single
+zero sign gives no position. The total occupation and the spectator
+mean fix two clock fringes without revealing the spatial profile.
+Intersect both sets of possible times in $0\le\rho s\le25$. For the
+calculated probabilities at $\rho s=20$ there is one intersection.
+With errors of $10^{-5}$ on calibration and reading frequencies the
+outer cover keeps four intervals. At $10^{-6}$ it keeps one. The
+location comparison works even when the clock is ambiguous.
+
+| Block | Together anywhere | Together at least eight contacts from 0 | Lower bound there with frequency errors 0.001 |
+| --- | ---: | ---: | ---: |
+| Colour | 0.799231 | 0.594077 | 0.4191 |
+| Weak | 0.906094 | 0.512181 | 0.4481 |
+
+The bound takes the largest compatible $p$ and $d_x$ and the smallest
+$y_x$ for each home, clipping each lower bound at zero. This works
+because $y_x\le 1/2$ here. The trapped control gives zero remote
+weight. The ideal forecast from the contact calibration, path and
+two total readings agrees with every $P_{xx}$ to $10^{-10}$. No
+simulator tag links one detection to the next.
+
+### A stable band in the number response
+
+For these open paths one can also predict a spectrum. The claim is
+for one neutral pair in the rotated basis, at zero exterior field,
+with the stated centre charges and unit coefficients. The Gauss
+constraint gives the potential $U+\kappa q_r^2 l/2$ at separation
+$l>0$ contacts and zero together. Remove the common pair energy
+$2\epsilon_r$. All vectors supported on the $n$ coincident positions
+have expectation zero. On their orthogonal complement the row at
+separation one has at most two hops within the complement. Rows
+at larger separation have at most four. The diagonal minus the sum
+of absolute off-diagonal entries is therefore at least
+
+$$
+ \delta_r=\min(U+\kappa q_r^2/2-2J,\ U+\kappa q_r^2-4J).
+$$
+
+This is 1 for colour and 3.5 for weak. The variational principle puts
+the lowest $n$ levels at or below zero and the rest at or above
+$\delta_r$ for every path length. The lower band is invariant under
+this generator. Every normalized vector in it has
+$U\Pr(l>0)+\kappa q_r^2\langle l\rangle/2\le4J$ since the hopping
+norm is at most $4J$. The local release need not lie wholly in that
+band. Extra open gateways or mobile screening charges change the
+argument.
+
+To see these levels, make a separate preparation with each mode
+in its lower even level. The product is an eigenvector $G$ since
+the common rotation commutes with the hopping and imbalance terms.
+On the path the empty rotated sector is lowest, as each rotated
+carrier costs at least $\epsilon_r-2J>0$ before the nonnegative
+imbalance and link terms. Write $Z_x$ for the active occupation
+number minus its mean in $G$. On this preparation $Z_x$ creates
+the normalized coincident singlet times $-\sqrt{g_r}\rho/\epsilon_r$,
+up to the choice of phase. With $h$ the reduced path matrix this gives
+
+$$
+ \langle G| Z_y(s)Z_x |G\rangle =
+ \frac{g_r\rho^2}{\epsilon_r^2} e^{-2i\epsilon_r s}
+ \langle yy|e^{-ish}|xx\rangle .
+$$
+
+The derivative of the mean number at $y$ after a phase pulse
+$e^{-i\alpha N_x}$ at zero pulse strength gives twice the imaginary
+part. There are harmonics only from $-2g_r$ to $2g_r$, so
+$4g_r+1$ equally spaced pulse angles suffice to compute the derivative
+by finite Fourier inversion. The [occupation test](test_path.py)
+checks this identity directly for a one-mode colour probe on two homes.
+The lowest pair line has nonzero weight at 0. Multiplying each basis
+vector by $(-1)^b$ for dual position $b$ makes every path hop negative.
+Connectivity then gives a lowest vector with no zero entry.
+
+For the 24-home path the lowest predicted lines are 6.372802 and
+10.918026 in conversion units. They differ from the trapped costs.
+They belong to the response of the neutral pair. No individual free
+charge, continuum momentum or three-dimensional dispersion has been
+inferred from them.
+
 ## What carries over
 
 The finite carrier and signed currents address part of A1. The dual
