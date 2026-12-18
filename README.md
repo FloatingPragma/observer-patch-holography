@@ -12,17 +12,6 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
-## Where the research stands
-
-We are searching for the repair law whose observers record exactly what we
-experience and measure, in the holographic space that they reconstruct from
-their records. The current reference law is version 5 of the
-[reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md), and
-new and modified laws are being researched. The observers of the reference law
-reconstruct a four-dimensional de Sitter spacetime with gravity that they
-share. They also record lasting excitations, and among them we do not detect the
-measured particle spectrum of the Standard Model.
-
 ## What OPH claims
 
 **OPH is the most successful candidate for a theory of everything that exists
@@ -330,12 +319,20 @@ The [paper index](paper/README.md) adds the companion papers on
 
 ## What we are working on
 
-1. **The exact repair law**: the law whose observers record exactly what we
-   experience and measure, sought among new and modified laws beside the
-   reference law. On the reference law the open links are the balance of entropy
-   and area away from the centre of a ball, read with free rulers and clocks, the
-   two surface channels on the law's own histories, and the loops and fluxes that
-   select the global form of the gauge group. The
+We are searching for the repair law whose observers record exactly what we
+experience and measure, in the holographic space that they reconstruct from
+their records. The current reference law is version 5 of the
+[reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md), and
+new and modified laws are being researched. The observers of the reference law
+reconstruct a four-dimensional de Sitter spacetime with gravity that they
+share. They also record lasting excitations, and among them we do not detect the
+measured particle spectrum of the Standard Model.
+
+1. **The exact repair law**: new and modified laws, and the open links of the
+   reference law: the balance of entropy and area away from the centre of a
+   ball, read with free rulers and clocks, the two surface channels on the law's
+   own histories, and the loops and fluxes that select the global form of the
+   gauge group. The
    [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) shows what
    the reference law meets.
 2. **Predictions that differ**: what the reconstructed fields do where general

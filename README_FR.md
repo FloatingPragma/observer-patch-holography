@@ -12,17 +12,6 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
-## Où en est la recherche
-
-Nous cherchons la loi de réparation dont les observateurs enregistrent exactement ce
-que nous vivons et mesurons, dans l’espace holographique qu’ils reconstruisent à
-partir de leurs registres. La loi de référence actuelle est la version 5 de la
-[loi de la couture réciproque](model/candidate_laws/reciprocal_seam_v5/README.md),
-et de nouvelles lois et des lois modifiées sont à l’étude. Les observateurs de la loi
-de référence reconstruisent un espace-temps de de Sitter à quatre dimensions, avec
-gravitation, qu’ils partagent. Ils enregistrent aussi des excitations durables, et
-nous n’y détectons pas le spectre de particules mesuré du Modèle standard.
-
 ## Ce que revendique OPH
 
 **OPH est le candidat à une théorie du tout le plus abouti qui existe aujourd’hui,
@@ -350,13 +339,20 @@ anglais.
 
 ## Ce sur quoi nous travaillons
 
-1. **La loi de réparation exacte** : la loi dont les observateurs enregistrent
-   exactement ce que nous vivons et mesurons, cherchée parmi de nouvelles lois et des
-   lois modifiées à côté de la loi de référence. Sur la loi de référence, les liens
-   ouverts sont le bilan de l’entropie et de l’aire hors du centre d’une boule, lu
-   avec des règles et des horloges libres, les deux canaux de surface sur les
-   histoires mêmes de la loi, et les boucles et les flux qui sélectionnent la forme
-   globale du groupe de jauge. La
+Nous cherchons la loi de réparation dont les observateurs enregistrent exactement ce
+que nous vivons et mesurons, dans l’espace holographique qu’ils reconstruisent à
+partir de leurs registres. La loi de référence actuelle est la version 5 de la
+[loi de la couture réciproque](model/candidate_laws/reciprocal_seam_v5/README.md),
+et de nouvelles lois et des lois modifiées sont à l’étude. Les observateurs de la loi
+de référence reconstruisent un espace-temps de de Sitter à quatre dimensions, avec
+gravitation, qu’ils partagent. Ils enregistrent aussi des excitations durables, et
+nous n’y détectons pas le spectre de particules mesuré du Modèle standard.
+
+1. **La loi de réparation exacte** : de nouvelles lois et des lois modifiées, et
+   les liens ouverts de la loi de référence : le bilan de l’entropie et de l’aire
+   hors du centre d’une boule, lu avec des règles et des horloges libres, les deux
+   canaux de surface sur les histoires mêmes de la loi, et les boucles et les flux
+   qui sélectionnent la forme globale du groupe de jauge. La
    [fiche d’évaluation](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) montre ce
    que la loi de référence satisfait.
 2. **Des prédictions qui diffèrent** : ce que font les champs reconstruits là où la
