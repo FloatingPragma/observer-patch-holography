@@ -31,6 +31,9 @@ spheres. In that experiment the receivers keep the filled
 background. They [infer the cost](settling/BANK.md) of an
 unknown parity change at a neighbour, even after losing the
 spin information needed to identify the change.
+Allowing [sixteen basis choices](settling/COHERENCE.md) extends
+the mean work comparison to every density matrix with one
+occupation in each of the ten parity pairs at the source.
 
 These are finite calculations of outcome probabilities. The
 experiment weighs a signed change of preparation. An isolated

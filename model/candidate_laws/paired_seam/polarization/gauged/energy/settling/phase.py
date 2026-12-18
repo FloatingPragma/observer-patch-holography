@@ -18,11 +18,11 @@ class Train:
     sine: tuple[float, ...]
 
 
-def send(phase):
+def send(phase, *, power=POWER):
     """Mean payoffs in the diagonal comparison. Phase is per local tick."""
-    if not abs(phase) < pi:
+    if not abs(phase) < pi or power not in range(31):
         raise ValueError("Missing first-turn guarantee")
-    angles = [phase*(1 << k) for k in range(POWER+1)]
+    angles = [phase*(1 << k) for k in range(power+1)]
     return Train(tuple(map(cos, angles)), tuple(map(sin, angles)))
 
 
@@ -51,12 +51,12 @@ def fit(train, error=RADIUS):
     return band
 
 
-def predicted(phase, error=RADIUS):
+def predicted(phase, error=RADIUS, *, power=POWER):
     """Cover every accepted estimate for data consistent with the ideal train."""
-    if not 0 <= error < .1:
+    if not 0 <= error < .1 or power not in range(31):
         raise ValueError("Invalid contrast tolerance")
     # Each observation can deviate from the truth and from a compatible fit.
-    radius = 2*asin(sqrt(2)*error+1e-11)/(1 << POWER)+5e-14
+    radius = 2*asin(sqrt(2)*error+1e-11)/(1 << power)+5e-14
     if abs(phase)+2*asin(sqrt(2)*error+1e-11) >= pi:
         raise ValueError("Possible initial wrap")
     return Band(phase-radius, phase+radius)

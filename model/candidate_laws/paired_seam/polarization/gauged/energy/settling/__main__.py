@@ -13,6 +13,7 @@ from .experiment import addresses, appointments, extent, face
 from .phase import POWER, RADIUS, SHORT_RADIUS, counts
 from .process import certificate, check, settle, start
 from .reader import read
+from .source import example
 from .transfer import predict
 from .words import carrier
 
@@ -44,6 +45,7 @@ def comparison(net, rule, verbose):
     result = {"rule": rule, "induction": proof, "bookings": [forward, backward],
               "faces": {u: face(net, u) for u in homes},
               "diagonal": {"tick_settings": ticks, "contrast_radius": RADIUS,
+                           "coherent": example(net, final, rule, verbose=verbose),
                            "neighbours": audit(net, final, rule),
                            "means": records, "shots_per_mean": counts(records),
                            "inferred": locked},
