@@ -13,6 +13,9 @@ The final law has not been found.
 The [pair counts](INVENTORY.md) test whether the opening loads
 and their disappearance can be read at a common equilibrium
 price. The test uses the same unforced deliveries.
+In [697 matched pairs of arrivals](HOLDING.md) on level 4,
+the receiving home's wait predicts opposite signs. The records
+allow a common waiting rate on vacancies, singles and doubles.
 
 The [single-home comparison](DRIFT.md) reads the drift inside each
 measurement and tests a clock that integrates field changes. The
