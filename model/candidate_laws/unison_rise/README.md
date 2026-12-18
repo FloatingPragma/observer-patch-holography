@@ -62,3 +62,15 @@ python3 -B -m model.candidate_laws.unison_rise.range_calibration
 ```
 
 [File layout](receive.py) · [Allocation search](select_path.py) · [Gauge audit](gauge_checks.py) · [Integral enclosure](test_roll.py). Each folder under [records](records/) contains the opening information, active histories and final seals. Identical field arrays are stored once per matched family. Commitments bind them separately on each run. Replaying on different numerical platforms can affect floating-point last digits and therefore digests. Use the committed inputs to check the reported receipts.
+
+The [exchange test](test_exchange.py) checks both archived receiver seals and
+the laboratory digest exactly. The eight shorter controls share Pair's
+laboratory draws. Replaying those draws with each control's field gives its
+original receipts. The fresh runs must agree on every transmitted sign,
+detection and laboratory entry used by the exchange. A closing value can
+round differently, so the field comparison allows absolute error
+$10^{-12}$. For an additional panel setting within $10^{-13}$ of probability
+one half, a seeded binomial draw can switch from counting successes to
+counting failures. Only a consistent complement across that setting's
+entire column is accepted. All fresh controls must reproduce the fresh
+Pair laboratory tape exactly.

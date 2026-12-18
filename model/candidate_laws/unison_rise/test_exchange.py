@@ -1,32 +1,100 @@
 """Counterfactual silence, independent signs, radius readings and finite policy."""
 
 import json
+from hashlib import sha256
 from pathlib import Path
 
 import numpy as np
 import pytest
 
-from . import ball, exchange, finite, receive
+from ..chime import sphere
+from ..unison import versions
+from . import ball, exchange, finite, panel, phase, receive
 
 
 def data(module):
     return json.loads(Path(module.__file__).with_suffix(".json").read_text())
 
 
+def compare_lab(fresh, archived, probabilities):
+    # The seeded binomial sampler can exchange successes and failures when
+    # implementations round a half probability to opposite sides of 1/2.
+    assert fresh.shape == archived.shape and fresh.dtype == archived.dtype
+    np.testing.assert_array_equal(fresh[:, :, :14], archived[:, :, :14])
+    a, b = fresh[:, :, 14], archived[:, :, 14]
+    changed = np.any(a != b, axis=0)
+    assert not changed[len(probabilities):].any()
+    indices = np.flatnonzero(changed)
+    assert np.all(abs(probabilities[indices] - 0.5) < 1e-13)
+    np.testing.assert_array_equal(a[:, indices], phase.COPIES - b[:, indices])
+
+
+def control_receipts(log, tape, book, lab, limit):
+    # Pair's eight shorter controls share its laboratory draws. Replay its
+    # exact count column after independently checking the fresh draws.
+    tape = dict(tape, lab=lab)
+    flags = log["stop_flags"]
+    replay = versions.Versions(log, flags[0], book["hand"])
+    codes = sphere._codes(log).reshape(len(log["faces"]), log["passes"], 3)
+    for t in range(log["passes"]):
+        replay.repair(
+            codes[:, t],
+            *(tape[key][t] for key in ("lo", "hi", "rate", "close")),
+            flags[t + 1],
+            lab[t],
+        )
+    return exchange.report(log, tape, replay.finish(), limit)["receipts"]
+
+
+def check_outcomes(fresh, saved):
+    for key in ("passes", "loads", "limit"):
+        assert fresh[key] == saved[key]
+    for key in ("sent", "detected"):
+        assert list(map(list, fresh[key])) == saved[key]
+    for x, y in zip(fresh["stations"], saved["stations"], strict=True):
+        assert x["home"] == y["home"]
+        np.testing.assert_allclose(x["residual"], y["residual"], atol=1e-12, rtol=0.)
+
+
 def test_controls_and_receipts():
     a = data(exchange)
+    probabilities = np.tile(panel.probabilities(), 2)
     for name in ("duplex", "pair"):
         x = a[name]
         assert len(x["sent"]) == len(x["detected"]) == 8
         assert [[n + 4, j, s] for n, j, s in x["sent"]] == x["detected"]
         assert set(s for _, _, s in x["sent"]) == {-1, 1}
-        fresh = exchange.run(name, 8)
-        assert fresh["receipts"] == x["receipts"]
+        _, tape, _, receipts, lab = receive.load(name)
+        assert [receipts["home"], receipts["relay"]] == x["receipts"]
+        assert sha256(lab.tobytes()).hexdigest() == x["lab_sha256"]
+        log, fresh, book = exchange.simulate(name)
+        compare_lab(fresh["lab"], lab, probabilities)
+        for key in ("lo", "hi", "rate", "close"):
+            np.testing.assert_allclose(fresh[key], tape[key], atol=1e-12, rtol=0.)
+        check_outcomes(exchange.report(log, fresh, book, 8), x)
+        if name == "pair":
+            pair_lab = lab
+            fresh_pair_lab = fresh["lab"]
     for k, row in enumerate(a["controls"]):
         assert row["lab_sha256"] == a["pair"]["lab_sha256"]
         for key in ("sent", "detected"):
             assert row[key] == a["pair"][key][:k]
-        assert exchange.run("pair", k)["receipts"] == row["receipts"]
+        log, fresh, book = exchange.simulate("pair", ((k + 1) // 2, k // 2))
+        np.testing.assert_array_equal(fresh["lab"], fresh_pair_lab)
+        check_outcomes(exchange.report(log, fresh, book, k), row)
+        assert control_receipts(log, fresh, book, pair_lab, k) == row["receipts"]
+
+
+def test_half_count_replay_rejects_other_changes():
+    archived = np.zeros((2, 2, 15), dtype=int)
+    fresh = archived.copy()
+    fresh[:, 0, 14] = phase.COPIES
+    compare_lab(fresh, archived, np.array([0.5]))
+    with pytest.raises(AssertionError):
+        compare_lab(fresh, archived, np.array([0.49]))
+    fresh[1, 0, 14] = 0
+    with pytest.raises(AssertionError):
+        compare_lab(fresh, archived, np.array([0.5]))
 
 
 def test_wrong_sign_rejected():
