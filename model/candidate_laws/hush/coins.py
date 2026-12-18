@@ -1,36 +1,56 @@
-"""Design for a Hush coin detector and approximate sampling of pair averages.
+"""The coins of Hush: the law's field records, and the pair averages observers form from them.
 
-Every corner X holds one coin. At every step the coin is a fresh blank qubit turned to
-|+>, it couples to the corner's local field for one instant,
+Every corner X holds one coin. At every step of its own the coin is a fresh blank qubit
+turned to |+>, it couples to the corner's local field for one instant,
 
     U = exp(-i g sqrt(A_X) b_X sigma_z / 2),
 
-and it is read sharply in sigma_y; the outcome o = +1 or -1 is written to the corner's
-journal (a Lueders copy into a fresh blank). These coin outcomes are the only field
-records of the law. The memory of `memory` removes the heat that the readings leave.
+and it is read sharply; the outcome is copied into the corner's journal (a Lueders copy
+into a fresh blank). A corner reads its coin in sigma_y after an even number of its own
+coins (a field coin, outcome o) and in sigma_z after an odd number (a kick coin, outcome
+s). These outcomes are the only field records of the law. The memory of `memory` removes
+the heat that the coins leave.
 
-For the proposed instrument the Kraus operators are
-K_o = exp(-i o pi/4) cos(g sqrt(A) b / 2 - o pi/4), so
+In the Wigner representation, with lambda = g sqrt(A_X) / 2 and delta the displacement of
+x_X by g / (2 sqrt(A_X)), one coin maps the field's Wigner function W to
 
-  * P(o) = (1 + o <sin(g sqrt(A) b)>) / 2 = 1/2 in any state whose b is symmetric about
-    zero: every coin of a settled sphere is a fair coin;
-  * averaged over its outcome the reading is the random kick exp(+-i g sqrt(A) b / 2),
-    a displacement of x_X by +-g / (2 sqrt(A_X)); on the field modes this is an
-    uncorrelated noise with variance g^2/4 per mode and step in normalized units.
-    A binary kick has characteristic function cos(a t), different from a Gaussian
-    of variance a^2. The covariance calculation does not fix higher moments.
-  * for two distinct readings we use the Gaussian approximation
+  field coin, outcome o:  (W(z - delta) + W(z + delta)) / 4 + (o / 2) sin(g sqrt(A_X) b_X) W(z),
+  kick coin,  outcome s:  W(z - s delta) / 2.
 
-        E[o_X o_Y] = exp(-g^2 (A_X V_X + A_Y V_Y) / 2) * sinh(g^2 sqrt(A_X A_Y) S_XY(t)),
+Hence, exactly:
 
-    where S_XY(t) = Re <b_Y(t) b_X(0)> and V = Var(b) in the steady state including the
-    kicks of all other readings. The commutator of the field drops out of this identity.
+  * P(o) = (1 + o <sin(g sqrt(A) b)>) / 2, which is 1/2 in every state whose b is symmetric
+    about zero (every field coin of a settled sphere is a fair coin), and P(s) = 1/2 in
+    every state (every kick coin is fair);
+  * averaged over its outcome, every coin is the random kick +-delta. On the field modes
+    this is an uncorrelated noise of variance g^2/4 per mode and step in normalized units;
+  * for a field coin at X and a later field coin at Y,
+        E[o_X o_Y] = F [chi(m - l_X) - chi(m + l_X)] / 2,
+    and for a kick coin at X and a later field coin at Y,
+        E[s_X o_Y] = sin(a) chi_Y(l_Y),   a = g^2 sqrt(A_X A_Y) Im <b_Y(t) b_X(0)>,
+    with chi the characteristic function of the settled state, l the reading vectors, m
+    the reading of Y carried back to the time of X and F the decoherence of Y's reading by
+    the noise in between. The field-coin pairs see the symmetric part of the two-time
+    function and the kick-coin pairs its commutator: together the coin journal records
+    the ordered (Wightman) function <b_Y(t) b_X(0)>.
+
+The binary kicks make chi a Gaussian times a product of cosines, cos(a_i) for every
+earlier kick i, where a Gaussian of equal variance would give exp(-a_i^2/2). Evaluating
+both pair averages with the Gaussian,
+
+    E[o_X o_Y] = exp(-g^2 (A_X V_X + A_Y V_Y) / 2) sinh(g^2 sqrt(A_X A_Y) S_XY(t)),
+    E[s_X o_Y] = exp(-g^2 A_Y V_Y / 2) sin(g^2 sqrt(A_X A_Y) D_XY(t)),
+
+errs by at most (1.01/3) (k_X + k_Y)^2 + |a|^2 / 2 per average, where k_X = g^2 A_X times
+the variance of b_X that the kicks contribute (`gaussian_error_bound`): from
+|log cos a + a^2/2| <= 1.01 a^4 / 12 for |a| <= 0.1 and sum a_i^4 <= (sum a_i^2)^2.
 
 Records and observers. Observers know g and the corner areas (constants of the law) and
 their own graph coordinates and step counts. From pairs of coin outcomes they estimate
-E[o o']. The code below simulates summary estimates with independent Gaussian
-errors. It does not draw a sequence of individual coin outcomes. The conversion
-to S in sample also neglects the damping factor and variation within each bin.
+E[o o'] and E[s o']. The campaign code computes each pair average from the settled state
+and adds the sampling error of the stated number of coin pairs (variance 1 - E^2 per
+pair, pairs independent to O(g^2)). It does not draw individual coin outcomes; the tests
+check the instrument identities on single modes in Fock space.
 """
 
 from __future__ import annotations
@@ -160,3 +180,34 @@ def continuum_S(dist, T):
     sp = X2 > T2
     out[sp] = -B_AMP * (X2 + 2 * T2[sp]) / (X2 - T2[sp]) ** 2.5
     return out
+
+
+def wightman_pairs(state, E, A, ts, g):
+    """Coin-pair averages on a set of corners under the Gaussian evaluation:
+    field-coin pairs c_oo = E[o_X(0) o_Y(t)] and kick-then-field pairs c_so = E[s_X(0) o_Y(t)],
+    each (len(ts), n, n), with S = Re <b_Y(t) b_X(0)>, D = Im <b_Y(t) b_X(0)> and V = Var b."""
+    ts = np.asarray(ts)
+    Wt = state.ordered(ts, "p", y="p")  # (T, modes): Re symmetric, Im half the response
+    S = np.einsum("xj,tj,yj->txy", E, Wt.real, E)
+    D = np.einsum("xj,tj,yj->txy", E, Wt.imag, E)
+    V = np.einsum("xj,j,xj->x", E, state.ordered(np.array([0]), "p", y="p")[0].real, E)
+    sa = np.sqrt(A)
+    G2 = g * g * sa[None, :, None] * sa[None, None, :]
+    dY = np.exp(-g * g * A * V / 2)
+    c_oo = dY[None, :, None] * dY[None, None, :] * np.sinh(G2 * S)
+    c_so = dY[None, None, :] * np.sin(G2 * D)
+    return c_oo, c_so, S, D, V
+
+
+def gaussian_error_bound(s, g, U, E, A, margin=1.1):
+    """Bound on the error of the Gaussian evaluation of one coin-pair average on the
+    corners (E, A): returns (bound, k_max, a_max) with k_X = g^2 A_X Var_kicks(b_X) and
+    |a| <= g^2 sqrt(A_X V_X A_Y V_Y). `margin` covers the variation over the dwell phase,
+    which the memory keeps below 1e-3 relative."""
+    G1 = coin_fixed_point(s, g, U)
+    G0 = coin_fixed_point(s, 0.0, U)
+    vk = np.einsum("xj,j,xj->x", E, G1[:, 1, 1] - G0[:, 1, 1], E)
+    V1 = np.einsum("xj,j,xj->x", E, G1[:, 1, 1], E)
+    km = margin * g * g * float((A * np.abs(vk)).max())
+    am = margin * g * g * float((A * V1).max())
+    return (1.01 / 3) * (2 * km) ** 2 + am**2 / 2, km, am
