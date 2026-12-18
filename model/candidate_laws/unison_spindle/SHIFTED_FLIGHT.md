@@ -31,8 +31,8 @@ private seals in the bound even though the two receivers lack
 a joint inbox of seals. Pool histories externally. Use the
 same conditional sign law and fixed settings as in the
 [clock comparison](WINDING.md). This calculation concerns
-the ideal signs. It does not construct an angular oscillator
-with the same [thermal response](RECIPROCAL.md).
+the ideal signs. A [joint bound](ACTION_CLOCK.md) includes the
+angular reports and feedback at one common action.
 
 ## 2b · One change to the timetable
 
