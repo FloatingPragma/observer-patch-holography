@@ -71,7 +71,7 @@
      "why": "The fields of physics are how observers read their histories.",
      "requires": "On finer screens the readings of a patch converge to a quantum field in two space dimensions and one time.",
      "status": "partial",
-     "note": "Blindly decoded across an air gap with zero hand-injected vacuum on one unified law (h=1/3, gamma=1/3, eta=1/2, kappa=1/6): Move 1 settling radiation rings at 2+1D icosahedral drum modes (l=1..3 within 0.13%-0.53% on L2 vs 0.0 for frozen h=0 control); on an interleaved Move 1 + Move 2 L2 trajectory from an uncorrelated thermal start (n_bar = 1), independent 480-seam 4-bit clicks show 7.6x active-settling shift (0.8212 vs 0.1087 drift) and held-out conditioning yields low-l slope -0.980, Vq/Vq_vac = 0.9756, Vp/Vp_vac = 1.0601, Heisenberg 0.5088, 2+1D 1/chord r = 0.99966, and causal two-time C = 1.0011 - 0.3273i; literal 1-bit binary 480-seam clicks replayed from disk independently yield slope -1.12 and 1/chord r = 0.99968; full 12-corner Level 0 finite-Hilbert-space spheres resolve signed kicks at d=2 (4,096 dim) and d=3 (531,441 dim) with zero overflow flags and a certified 5-6 qubit/corner transfer bound on L2. Missing comparison: full-sphere interacting non-Abelian continuum limit.",
+     "note": "Blindly decoded across an air gap with zero hand-injected vacuum on one unified law (h=1/3, gamma=1/3, eta=1/2, kappa=1/6): Move 1 settling radiation rings at 2+1D icosahedral drum modes (l=1..3 within 0.13%-0.53% on L2 vs 0.0 for frozen h=0 control); on an interleaved Move 1 + Move 2 L2 trajectory from an uncorrelated thermal start (n_bar = 1), independent 480-seam 4-bit clicks show 7.6x active-settling shift (0.8212 vs 0.1087 drift) and held-out conditioning yields low-l slope -0.980, Vq/Vq_vac = 0.9756, Vp/Vp_vac = 1.0601, Heisenberg 0.5088, 2+1D 1/chord r = 0.99966, and causal two-time C = 1.0011 - 0.3273i; literal 1-bit binary 480-seam clicks replayed from disk independently yield slope -1.116 and 1/chord r = 0.99973; full 12-corner Level 0 finite-Hilbert-space spheres resolve signed kicks at d=2 (4,096 dim) and d=3 (531,441 dim) with zero overflow flags and a certified 5-6 qubit/corner transfer bound on L2. Missing comparison: full-sphere interacting non-Abelian continuum limit.",
      "evidence": [
       "model/candidate_laws/cadence/receipt.json",
       "model/candidate_laws/cadence/SPEC.md#confluent-journals-and-blind-air-gap-decoding"
@@ -102,7 +102,7 @@
      "why": "Observers see three dimensions of space while their records lie on a two-dimensional sphere.",
      "requires": "Surface channels generate the 3+1D field inside the observer's causal diamond.",
      "status": "partial",
-     "note": "Strictly from 8,000 unseen held-out residuals of 480-seam click journals on settled L2 (uncorrelated thermal start, zero hand-injected vacuum), the blind decoder forms alpha = sqrt(2) :r^2: and beta = (4pi/sqrt(3)) :r^4:, recovering equal-time 3+1D 1/chord^2 (r = 0.92537), 1/chord^4 (r = 0.97411), Lemma ratio 0.9655 (target 1.0), and orthogonality 0.0403, plus unequal-time ordered <aa> = [3.779, -2.621] +/- 0.258 vs 4 C^2 = [3.580, -2.621] and <bb>, <ab> consistent with 128 pi^2 C^4 and 0 within 0.7 sigma; literal 1-bit binary 480-seam clicks replayed from disk independently yield alpha 0.93472 and beta 0.99352. Missing comparison: interacting massive composite bulk channels on a full sphere.",
+     "note": "Strictly from 8,000 unseen held-out residuals of 480-seam click journals on settled L2 (uncorrelated thermal start, zero hand-injected vacuum), the blind decoder forms alpha = sqrt(2) :r^2: and beta = (4pi/sqrt(3)) :r^4:, recovering equal-time 3+1D 1/chord^2 (r = 0.92537), 1/chord^4 (r = 0.97411), Lemma ratio 0.9655 (target 1.0), and orthogonality 0.0403, plus unequal-time ordered <aa> = [3.779, -2.621] +/- 0.258 vs 4 C^2 = [3.580, -2.621] and <bb>, <ab> consistent with 128 pi^2 C^4 and 0 within 0.7 sigma; literal 1-bit binary 480-seam clicks replayed from disk independently yield alpha 0.93534 and beta 0.99316. Missing comparison: interacting massive composite bulk channels on a full sphere.",
      "evidence": [
       "model/candidate_laws/cadence/receipt.json",
       "model/candidate_laws/cadence/SPEC.md#confluent-journals-and-blind-air-gap-decoding"
@@ -693,10 +693,10 @@
      "upstream_number": 20,
      "sources": ["https://github.com/openwave-labs/openwave/blob/43a8491195102d0313f08cfff7d0ba50e6bbec13/MODELS.md#L124"],
      "status": "partial",
-     "note": "Move 1 strict settling obeys exact cell Gauss balance (1e-10) across all rounds in J_0, and held-out 480-seam click conditioning recovers 2+1D 1/chord (0.99966 4-bit, 0.99968 literal 1-bit) and equal-time plus unequal-time 3+1D composite channels (alpha 1/r^2, beta 1/r^4). Measure static work between separated charges with unfitted alpha.",
+     "note": "Move 1 strict settling obeys exact cell Gauss balance (1e-10) across all rounds in J_0, and held-out 480-seam click conditioning recovers 2+1D 1/chord (0.99966 4-bit, 0.99973 literal 1-bit) and equal-time plus unequal-time 3+1D composite channels (alpha 1/r^2, beta 1/r^4). Measure static work between separated charges with unfitted alpha.",
      "evidence": ["model/candidate_laws/cadence/OPENWAVE.md#ow-20-electric-force", "model/candidate_laws/cadence/receipt.json"],
      "row_review": {
-      "reading": "Exact Gauss balance (1e-10) in J_0 and dynamically conditioned 1/chord (0.99966 4-bit, 0.99968 1-bit) plus 3+1D (alpha, beta) channels.",
+      "reading": "Exact Gauss balance (1e-10) in J_0 and dynamically conditioned 1/chord (0.99966 4-bit, 0.99973 1-bit) plus 3+1D (alpha, beta) channels.",
       "limit": "Measure static work between separated charges with unfitted alpha.",
       "source": "model/candidate_laws/cadence/OPENWAVE.md#ow-20-electric-force",
       "expected_mark": "🚧"
@@ -873,7 +873,7 @@
      "upstream_number": 30,
      "sources": ["https://github.com/openwave-labs/openwave/blob/d4fc3e4046c472f4ad38468df8dddfa1f97bac97/MODELS.md#L136"],
      "status": "partial",
-     "note": "Held-out conditional residuals from an uncorrelated thermal start on settled L2 recover 2+1D massless scalar scaling (slope -0.980 4-bit and -1.12 literal 1-bit, Vq/Vq_vac = 0.9756, Heisenberg 0.5088) and two-time causal Re/Im response. Measure massive Klein-Gordon dispersion on interacting composite wavepackets.",
+     "note": "Held-out conditional residuals from an uncorrelated thermal start on settled L2 recover 2+1D massless scalar scaling (slope -0.980 4-bit and -1.116 literal 1-bit, Vq/Vq_vac = 0.9756, Heisenberg 0.5088) and two-time causal Re/Im response. Measure massive Klein-Gordon dispersion on interacting composite wavepackets.",
      "evidence": ["model/candidate_laws/cadence/OPENWAVE.md#ow-30-quantum-wave-equation", "model/candidate_laws/cadence/receipt.json"],
      "row_review": {
       "reading": "Held-out conditional residuals on settled L2 recover 2+1D massless scalar scaling (slope -0.980, Heisenberg 0.5088) and two-time causal response.",

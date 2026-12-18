@@ -408,25 +408,6 @@ def decode_twotime_from_triplet(
     }
 
 
-def _shared_residuals(clicks, targets, eigenvalues, train):
-    """Use one temporal filter per eigenspace and report its mean residual power."""
-    split = np.flatnonzero(np.diff(eigenvalues) > 1e-10) + 1
-    residual = np.empty_like(targets[:, train:])
-    variance = np.empty(len(eigenvalues))
-    for indices in np.split(np.arange(len(eigenvalues)), split):
-        x = clicks[:, indices, :]
-        x = x - x[:, :, :train].mean(axis=2, keepdims=True)
-        # Stack mode and trial together. The ridge costs one unit per mode.
-        n = len(indices)
-        design = x[:, :, :train].reshape(len(x), -1)
-        y = targets[indices, :train].ravel()
-        w = np.linalg.solve(design @ design.T + n * np.eye(len(x)), design @ y)
-        predicted = np.einsum("i,ijk->jk", w, x[:, :, train:])
-        residual[indices] = targets[indices, train:] - predicted
-        variance[indices] = np.mean(residual[indices]**2)
-    return residual, variance
-
-
 def decode_1bit_seam_tape(
     raw_1bit_seam_clicks: np.ndarray,
     raw_1bit_Y_phi: np.ndarray,
@@ -439,8 +420,10 @@ def decode_1bit_seam_tape(
     F, A_face, adj_f, w_vals, X_f, e_all, P_s2m = (
         dops["F"], dops["A_face"], dops["adj_f"], dops["w_vals"], dops["X_f"], dops["e_all"], dops["P_s2m"]
     )
+    F_nz = F - 1
     om = np.sqrt(w_vals[1:])
     vq_vac = 0.5 / om
+    M_mon = raw_1bit_seam_clicks.shape[0]
     Cm_1b = np.einsum("ks,rsn->rkn", P_s2m, raw_1bit_seam_clicks.astype(np.float64))
 
     mean_1b = np.mean(Cm_1b, axis=2)
@@ -451,9 +434,15 @@ def decode_1bit_seam_tape(
     n_tr = N // 2
     Y0 = raw_1bit_Y_phi.astype(np.float64) - np.mean(raw_1bit_Y_phi[:, :n_tr].astype(np.float64), axis=1, keepdims=True)
     Ym = (e_all[:, 1:].T * A_face[None, :]) @ Y0
-    Rm_te, vq_1b = _shared_residuals(Cm_1b, Ym, w_vals[1:], n_tr)
+    Rm_te = np.zeros((F_nz, N - n_tr), dtype=float)
+    for k in range(F_nz):
+        Xk = Cm_1b[:, k, :] - np.mean(Cm_1b[:, k, :n_tr], axis=1, keepdims=True)
+        Xtr, Xte = Xk[:, :n_tr], Xk[:, n_tr:]
+        wk = np.linalg.solve(Xtr @ Xtr.T + 1.0 * np.eye(M_mon), Xtr @ Ym[k, :n_tr])
+        Rm_te[k] = Ym[k, n_tr:] - wk @ Xte
     R_te = e_all[:, 1:] @ Rm_te
 
+    vq_1b = np.mean(Rm_te ** 2, axis=1)
     sl_1b = float(np.polyfit(np.log(om[:25]), np.log(vq_1b[:25]), 1)[0])
     S_sm = 0.5 * np.eye(F) + 0.5 * (adj_f / adj_f.sum(axis=1, keepdims=True))
     R_sm = S_sm @ (S_sm @ R_te)

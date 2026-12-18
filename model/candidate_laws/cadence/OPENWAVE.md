@@ -60,7 +60,7 @@ Open. No meson spectrum or decay calculation exists on the Cadence Law.
 Open. No dark-matter candidate or galactic profile exists on the Cadence Law.
 
 ## OW-20 Electric force
-Partial. Move 1 strict settling transfers quantized electric flux into $E_s^{\text{mat}}$ obeying exact cell Gauss balance across all rounds in observer 0's journal, and dynamical 480-seam click conditioning yields the 2+1D $1/\text{chord}$ propagator (`0.99966` 4-bit, `0.99968` literal 1-bit) plus equal-time and unequal-time 3+1D composite channels $(\alpha, \beta)$ on held-out clicks. Missing: direct static Coulomb work between separated interacting charges with unfitted $\alpha_{\text{em}}$.
+Partial. Move 1 strict settling transfers quantized electric flux into $E_s^{\text{mat}}$ obeying exact cell Gauss balance across all rounds in observer 0's journal, and dynamical 480-seam click conditioning yields the 2+1D $1/\text{chord}$ propagator (`0.99966` 4-bit, `0.99973` literal 1-bit) plus equal-time and unequal-time 3+1D composite channels $(\alpha, \beta)$ on held-out clicks. Missing: direct static Coulomb work between separated interacting charges with unfitted $\alpha_{\text{em}}$.
 
 ## OW-21 Lorentz covariance
 Partial. Actual discrete journal-ball inclusion matches $dS_3$ cap hyperboloid causal order (`99.21% -> 99.05% -> 100.00%` across Levels 1 to 3), and two-time ordered field correlations recover both real and imaginary causal response parts plus unequal-time ordered $(\alpha, \beta)$ scaling on settled Level 2. Missing: relativistic boost contraction and clock dilation across moving observer patches.
@@ -90,7 +90,7 @@ Open. Uses the shared Level 202 screen-size calculation without Cadence dynamics
 Partial. Blindly decoded settling radiation in observer 0's journal rings at the exact 2+1D continuum icosahedral drum modes (`l = 1..3` within `0.13%` to `0.53%` on Level 2, against zero oscillation in the frozen $h = 0$ control) while conserving Gauss balance across every round, and full 12-corner Level 0 finite-memory quantum spheres resolve signed wave kicks with zero overflow flags. Missing: timed transverse EM exchange between separated interacting matter receivers.
 
 ## OW-30 Quantum wave equation
-Partial. Held-out conditional residuals from an uncorrelated thermal product state on settled Level 2 recover the 2+1D massless scalar mode spectrum $V_q(\omega) \propto \omega^{-1}$ (slope `-0.980` 4-bit, `-1.12` literal 1-bit), minimum Heisenberg uncertainty $\sqrt{\hat{V}_q \hat{V}_p} = 0.5088$, and two-time ordered quantum correlator $\text{Re } C + i\,\text{Im } C$ (`1.0011 - 0.3273i`). Missing: massive Klein-Gordon dispersion on interacting composite wavepackets.
+Partial. Held-out conditional residuals from an uncorrelated thermal product state on settled Level 2 recover the 2+1D massless scalar mode spectrum $V_q(\omega) \propto \omega^{-1}$ (slope `-0.980` 4-bit, `-1.116` literal 1-bit), minimum Heisenberg uncertainty $\sqrt{\hat{V}_q \hat{V}_p} = 0.5088$, and two-time ordered quantum correlator $\text{Re } C + i\,\text{Im } C$ (`1.0011 - 0.3273i`). Missing: massive Klein-Gordon dispersion on interacting composite wavepackets.
 
 ## OW-31 Orbital quantization
 Open. No atomic bound-state orbital spectrum exists on the Cadence Law.
