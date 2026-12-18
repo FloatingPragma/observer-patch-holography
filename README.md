@@ -360,18 +360,39 @@ The [paper index](paper/README.md) adds the companion papers on
 We are searching for the repair law whose observers record exactly what we
 experience and measure, in the holographic space that they reconstruct from
 their records. That law must both produce exactly the measured particle spectrum
-and meet all 31 OpenWave criteria below. The current reference law is version 5
-of the [reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md),
-and new and modified laws are being researched. The observers of the reference
-law reconstruct a four-dimensional de Sitter spacetime with gravity that they
-share. They also record lasting excitations, and among them we do not detect the
-measured particle spectrum of the Standard Model.
+and meet all 31 OpenWave criteria below. The reference law is version 5 of the
+[reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md). Other
+laws are under investigation.
 
-1. **The exact repair law**: new and modified laws, and the open links of the
-   reference law: the balance of entropy and area away from the centre of a
-   ball, read with free rulers and clocks, the two surface channels on the law's
-   own histories, and the loops and fluxes that select the global form of the
-   gauge group. The
+**What the reference law achieves.** Its
+[runs](model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md) make one
+comparison on every enrolled contact and leave some strict pairs unrepaired.
+Every order of service gives the same records, each journal is a ball of
+contacts, and observers share one causal order and reconstruct nested balls of
+coordinates from their journals. The journals carry the opening loads, so these
+results hold for any repair rule. Recorded ties move stocks as a classical
+random walk, and a link field changes only where a charge crosses
+([law](model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary)). Among the
+lasting excitations we do not detect the measured particle spectrum.
+
+**What the reconstructions assume.**
+
+- The 2+1D quantum field on a patch is proved for a declared field step on the
+  screen, quantized and started in its ground state. The records of the
+  reference law carry no such step.
+- The 3+1D field in each observer's ball is built on that patch field.
+- De Sitter space is proved given a ruler and a clock. On the reference law a
+  ball reads as de Sitter under three stated calibrations on prepared
+  continuations.
+- Einstein's equation follows from a balance of entropy and area read in ten
+  frames. The reference law shows that balance at the centre of a ball with a
+  calibrated reader, and the readings with free rulers and clocks are open.
+
+1. **The exact repair law**: new and modified laws, settling until nothing is
+   left to repair with every repair in the observers' journals, a record channel
+   that carries the free field step, the balance of entropy and area read with
+   free rulers and clocks, and the loops and fluxes that select the global form
+   of the gauge group. The
    [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) shows what
    the reference law meets.
 2. **Predictions that differ**: what the reconstructed fields do where general
