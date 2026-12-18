@@ -67,6 +67,18 @@ def test_reset_partition_and_late_coverage():
         rs.spans(key,source,np.zeros_like(signs,bool))
 
 
+def test_receipt_cannot_reopen_the_journal(monkeypatch):
+    R = rs.polarity_region.Region('L2-6093')
+    expected = R.count(4)
+    def forbidden(*args):
+        raise AssertionError('read beyond the supplied packet')
+    monkeypatch.setattr(rs.polarity_region.sphere, '_codes', forbidden)
+    prefix = rs.polarity_region.Region.from_tuples(R.d,R.info,R.words[2])
+    assert prefix.count(4) == expected
+    with pytest.raises(ValueError):
+        prefix.select(3)
+
+
 def test_increment_by_increment_without_summing():
     """Apply nonuniform, signed pulses at the homes before any transfers."""
     from ..chime import ports, sphere

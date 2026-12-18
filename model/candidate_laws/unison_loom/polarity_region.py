@@ -13,18 +13,34 @@ from .balance import endpoints
 
 class Region:
     def __init__(self,key):
-        self.d = d = read(key)
-        self.info = p.packet(key)[0]
+        d = read(key)
+        info = p.packet(key)[0]
+        self.configure(d,info)
+
+    @classmethod
+    def from_tuples(cls,d,info,raw):
+        obj = cls.__new__(cls)
+        obj.configure(d,info,raw)
+        return obj
+
+    def configure(self,d,info,raw=None):
+        self.d,self.info = d,info
         self.faces = np.array(self.info['faces'])
         self.near = phase_copies.holders(d.mesh)[1]
         self.overlaps = phase_copies.overlaps(d.mesh)
-        self.words = sphere._codes(self.info).reshape(d.mesh.n,-1,3)
+        if raw is None:
+            codes = sphere._codes(info).reshape(d.mesh.n,-1,3)
+            self.words = {k+1:codes[:,k] for k in range(codes.shape[1])}
+        else:
+            # The first-receipt comparison supplies only the second
+            # contact panel. Never reopen the complete journal here.
+            self.words = {2:raw}
         self.select(2)
 
     def select(self, launch):
         """One-based active label, retaining a following opening for the comparison."""
         d = self.d
-        if not 2 <= launch < len(d.stock):
+        if not 2 <= launch < len(d.stock) or launch not in self.words:
             raise ValueError('need the preparation and the next opening')
         self.index = t = launch-1
         zeros,twos = phase_copies.safe(d.stock[t],self.overlaps)
@@ -33,7 +49,7 @@ class Region:
         # Decode each contact directly from its own tuple. Either endpoint
         # suffices. No sign or gain from an unrevealed contact is needed.
         slots,side = endpoints(self.info)
-        raw = self.words[:,t].astype(int)
+        raw = self.words[launch].astype(int)
         own,peer = raw//27,raw//9%3
         self.before = np.empty((len(d.C),2),int)
         for s in (1,-1):

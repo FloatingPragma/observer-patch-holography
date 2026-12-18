@@ -10,6 +10,13 @@ The records come from Unison Loom. The final law has not been found.
 [Reader](repeated_source.py) · [Checks](test_repeated_source.py)
 · [Single increment](POLARITY_CLOCK.md) · [What the later flags add](POLARITY_HANDS.md)
 
+The [local action test](LOCAL_RATE_SOURCE.md) changes the loop
+and link update at increment 3. Here the electric field follows
+the ordinary action throughout. Only the hand's central turn
+changes in the alternative. One coefficient maps the source to
+a log period ratio, the other to an angle. No calibration equates
+them. The comparisons share a preparation.
+
 ## 1 · Keep the two sources separate
 
 Receivers 0 and 319 compare the four level 2
