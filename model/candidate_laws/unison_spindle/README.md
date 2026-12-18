@@ -50,6 +50,8 @@ drive could test those rates.
 · [Two readings of one source](OVERLAP_POWER.md)
 · [A ruler with contact labels](LABELLED_RULER.md)
 · [Does the hand keep the survey time?](OVERLAP_CLOCK.md)
+· [Which launch reached home 0?](LAUNCH.md)
+· [Can the field and the hand time the same event?](LAUNCH_CLOCK.md)
 
 ## 1 · What changes during settlement?
 
@@ -263,6 +265,24 @@ The signs leave the corresponding proper time open. A comparison
 of two isolated hands would test the accumulated difference at
 the same home.
 
+## What reaches a single observer?
+
+Keep one extra bit with the three angular preparation coordinates.
+It says which of two pulse triples made the same survey reading.
+On all eight histories the [distant loop reports](LAUNCH.md)
+favour the recorded choice. In a separate comparison home 0
+identifies three choices together on seven histories from its
+own measurements and the later comparison of settings. The
+starting odds alone favour the right combination on six.
+
+The [moving hand](LAUNCH_CLOCK.md) distinguishes sampling the
+field one write early or late on 3,440 single crossings. The
+proposed distance from the centre fails a different test.
+Treating the opening survey coordinate as the static de Sitter
+radius predicts clock rates that disagree with the signs on
+all 24 tested ways of assigning a home to a launch. A timed
+signal still needs an independent range.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
@@ -284,7 +304,8 @@ python -B -m "$p.impulse_noise"
 python -B -m "$p.current_clock"
 for part in thermal joint_meter extraction paired partner contact feedback reciprocal inboxes \
     boundary shell_wave memory_range incoming horizon outgoing null_current focusing \
-    overlap_power survey_gate label_curvature overlap_clock
+    overlap_power survey_gate label_curvature overlap_clock \
+    launch_metric launch_signal launch_origin launch_time launch_radius
 do
   python -B -m "$p.$part"
 done

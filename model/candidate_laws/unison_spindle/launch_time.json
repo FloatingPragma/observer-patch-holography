@@ -1,0 +1,128 @@
+{
+  "histories": {
+    "L1-6092": {
+      "inferred": 1,
+      "launch_gain": 1.480104725632522,
+      "count": 91,
+      "example": {
+        "write": 2,
+        "start": 12,
+        "end": 16,
+        "age": 1,
+        "edge": 3
+      }
+    },
+    "L1-7092": {
+      "inferred": 0,
+      "launch_gain": 0.006852441684994659,
+      "count": 51,
+      "example": {
+        "write": 2,
+        "start": 42,
+        "end": 45,
+        "age": 2,
+        "edge": 21
+      }
+    },
+    "L1-8092": {
+      "inferred": 1,
+      "launch_gain": 0.3494077473197521,
+      "count": 125,
+      "example": {
+        "write": 2,
+        "start": 10,
+        "end": 36,
+        "age": 1,
+        "edge": 36
+      }
+    },
+    "L1-9092": {
+      "inferred": 1,
+      "launch_gain": -0.02750213531785306,
+      "count": 51,
+      "example": {
+        "write": 2,
+        "start": 34,
+        "end": 73,
+        "age": 2,
+        "edge": 32
+      }
+    },
+    "L2-6093": {
+      "inferred": 0,
+      "launch_gain": -0.9641845057969363,
+      "count": 811,
+      "example": {
+        "write": 2,
+        "start": 176,
+        "end": 192,
+        "age": 1,
+        "edge": 15
+      }
+    },
+    "L2-7093": {
+      "inferred": 0,
+      "launch_gain": 8.431469783828561,
+      "count": 800,
+      "example": {
+        "write": 2,
+        "start": 0,
+        "end": 64,
+        "age": 2,
+        "edge": 4
+      }
+    },
+    "L2-8093": {
+      "inferred": 1,
+      "launch_gain": 4.4976457752512715,
+      "count": 765,
+      "example": {
+        "write": 2,
+        "start": 192,
+        "end": 208,
+        "age": 2,
+        "edge": 17
+      }
+    },
+    "L2-9093": {
+      "inferred": 1,
+      "launch_gain": 5.943192056137605,
+      "count": 746,
+      "example": {
+        "write": 2,
+        "start": 184,
+        "end": 196,
+        "age": 2,
+        "edge": 10
+      }
+    }
+  },
+  "other_branch": 19.716985888739917,
+  "cover": {
+    "count": 3440,
+    "prior_wait": 1956,
+    "controls": {
+      "early": 38.81498417486523,
+      "late": 39.91583717179515,
+      "stopped": 406.8556827661846,
+      "twice": 410.729861399494
+    },
+    "nominal": -1429.702231472957,
+    "boxes": 1561,
+    "evaluated": 4092,
+    "half": 0.00390625,
+    "lower": [
+      -0.6171875,
+      0.8203125
+    ],
+    "upper": [
+      0.3515625,
+      1.109375
+    ],
+    "best_centre": [
+      0.0859375,
+      1.0078125,
+      0.47832928802608876
+    ]
+  }
+}

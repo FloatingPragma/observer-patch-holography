@@ -323,3 +323,47 @@ assert_no_sorry recorded_change
 assert_no_sorry shared_pair
 assert_no_sorry joint_correction
 end Spindle.Overlap
+
+namespace Spindle.Launch
+
+/-- When conditional word weights are unchanged after seeing the local
+answers, even an imperfect positive prediction has unit mean ratio. -/
+theorem mixture {ι : Type*} (I : Finset ι) (w L : ι → ℝ)
+    (pos : 0 < ∑ i ∈ I, w i * L i) :
+    ∑ i ∈ I, w i * (L i / ∑ j ∈ I, w j * L j) = 1 := by
+  simp_rw [← mul_div_assoc]
+  rw [← Finset.sum_div, div_self pos.ne']
+
+/-- Bound the total conditional weight of every word passing a fixed cut. -/
+theorem tail {ι : Type*} (I J : Finset ι) (sub : J ⊆ I) (w e : ι → ℝ) (k : ℝ)
+    (nonneg : ∀ i ∈ I, 0 ≤ w i) (ratio : ∀ i ∈ I, 0 ≤ e i)
+    (mean : ∑ i ∈ I, w i * e i = 1) (cut : ∀ i ∈ J, k ≤ e i) :
+    (∑ i ∈ J, w i) * k ≤ 1 := by
+  rw [Finset.sum_mul]
+  calc
+    _ ≤ ∑ i ∈ J, w i * e i := Finset.sum_le_sum fun i hi =>
+      mul_le_mul_of_nonneg_left (cut i hi) (nonneg i (sub hi))
+    _ ≤ ∑ i ∈ I, w i * e i := Finset.sum_le_sum_of_subset_of_nonneg sub
+      (fun i hi _ => mul_nonneg (nonneg i hi) (ratio i hi))
+    _ = 1 := mean
+
+/-- In two adjacent angle directions the survey has a cross term.
+A diagonal detector cannot be its positive scalar multiple. -/
+theorem diagonal {a b c r : ℝ} (cross : c ≠ 0) (pos : 0 < r)
+    (same : a + b = r * (2 + 2*c)) (opposite : a + b = r * (2 - 2*c)) :
+    False := by
+  have h : r * c = 0 := by linarith
+  exact (mul_ne_zero pos.ne' cross) h
+
+/-- Physical distance at emission, expressed in periods, must be
+inside one Hubble radius if a light signal arrives in finite time. -/
+theorem reachable {r h t : ℝ} (expanding : 0 < h)
+    (ray : r ≤ (1 - Real.exp (-h*t)) / h) : r * h < 1 := by
+  have bound := (le_div_iff₀ expanding).mp ray
+  linarith [Real.exp_pos (-h*t)]
+
+assert_no_sorry mixture
+assert_no_sorry tail
+assert_no_sorry diagonal
+assert_no_sorry reachable
+end Spindle.Launch
