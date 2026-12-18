@@ -34,6 +34,10 @@ appointment. The three clocks can run at different rates.
 The [electric cost comparison](polarization/gauged/lapse/README.md)
 tests a change to the interaction that lets the neutral clock
 respond to a charged source.
+In the [local energy experiment](polarization/gauged/energy/README.md)
+three clocks separate four contributions to the source even at
+fixed flux. A second detector compares this reading with the
+frequencies and spin information that survive release.
 
 This is an experimental law alongside [Reciprocal Seam v5](../reciprocal_seam_v5/README.md).
 The results below are finite implications and calculated outcome probabilities.

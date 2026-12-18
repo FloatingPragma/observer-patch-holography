@@ -466,3 +466,8 @@ reference over a larger range. The neutral signal can also come from
 a bound composite. An independent metric, a test of long-range
 separation and a species measurement are still needed before
 interpreting any cost as an electron rest energy.
+
+The [local energy interaction](energy/README.md) is a separate
+construction on the same registers. It lets three clocks recover
+changes of preparation at fixed electric flux. A [release with
+both spins](energy/RELEASE.md) tests what reaches the third home.
