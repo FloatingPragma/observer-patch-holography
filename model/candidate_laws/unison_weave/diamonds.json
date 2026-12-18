@@ -1,0 +1,1583 @@
+{
+  "L1-7302": {
+    "sha": "95d097098de1b350d5a9d87e80f5fde129816dbb22daf5e834d8c82835b797a3",
+    "homes": 80,
+    "writes": 24,
+    "covers": [
+      {
+        "g": 4,
+        "starts": 16,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 720,
+          "min_slack": 0,
+          "max_uniform_ratio": 5.222222222222222,
+          "first_counts": [
+            18,
+            93
+          ],
+          "last_counts": [
+            18,
+            94
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 720,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.8,
+          "first_counts": [
+            20,
+            95
+          ],
+          "last_counts": [
+            20,
+            96
+          ]
+        },
+        "first_signs": {
+          "total": 2116,
+          "parts": [
+            524,
+            364,
+            432
+          ],
+          "bound": 2412
+        }
+      },
+      {
+        "g": 8,
+        "starts": 8,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 1360,
+          "min_slack": 0,
+          "max_uniform_ratio": 5.354838709677419,
+          "first_counts": [
+            93,
+            498
+          ],
+          "last_counts": [
+            94,
+            498
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 1360,
+          "min_slack": 0,
+          "max_uniform_ratio": 5.2631578947368425,
+          "first_counts": [
+            95,
+            500
+          ],
+          "last_counts": [
+            96,
+            500
+          ]
+        },
+        "first_signs": {
+          "total": 11497,
+          "parts": [
+            2116,
+            2189,
+            2301,
+            2098,
+            1854
+          ],
+          "bound": 15160
+        }
+      }
+    ]
+  },
+  "L1-8302": {
+    "sha": "a9414a29429c03067e510162e8b311bd71a24a46da609edb81a46450cf5b2d07",
+    "homes": 80,
+    "writes": 7,
+    "covers": []
+  },
+  "L1-9302": {
+    "sha": "6f5285877c390bfb57db4a74cc2ebe0e8846e83aea62c12b6b7763d63d5338d7",
+    "homes": 80,
+    "writes": 7,
+    "covers": []
+  },
+  "L1-17302": {
+    "sha": "3ff4db35390a4882cb3cc29dbc50622a5c3ce58d0b0200b67b03f119d9e4fc8c",
+    "homes": 80,
+    "writes": 26,
+    "covers": [
+      {
+        "g": 4,
+        "starts": 18,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 720,
+          "min_slack": 0,
+          "max_uniform_ratio": 5.222222222222222,
+          "first_counts": [
+            18,
+            93
+          ],
+          "last_counts": [
+            18,
+            94
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 720,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.8,
+          "first_counts": [
+            20,
+            95
+          ],
+          "last_counts": [
+            20,
+            96
+          ]
+        },
+        "first_signs": {
+          "total": 1421,
+          "parts": [
+            348,
+            236,
+            314
+          ],
+          "bound": 1606
+        }
+      },
+      {
+        "g": 8,
+        "starts": 10,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 1360,
+          "min_slack": 0,
+          "max_uniform_ratio": 5.354838709677419,
+          "first_counts": [
+            93,
+            498
+          ],
+          "last_counts": [
+            94,
+            498
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 1360,
+          "min_slack": 0,
+          "max_uniform_ratio": 5.2631578947368425,
+          "first_counts": [
+            95,
+            500
+          ],
+          "last_counts": [
+            96,
+            500
+          ]
+        },
+        "first_signs": {
+          "total": 7973,
+          "parts": [
+            1421,
+            1505,
+            1534,
+            1556,
+            1375
+          ],
+          "bound": 10459
+        }
+      },
+      {
+        "g": 12,
+        "starts": 2,
+        "open": {
+          "offsets": [
+            0,
+            3,
+            6,
+            9,
+            12
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 2000,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.4189723320158105,
+          "first_counts": [
+            253,
+            1118
+          ],
+          "last_counts": [
+            254,
+            1118
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            3,
+            6,
+            9,
+            12
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 2000,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.392156862745098,
+          "first_counts": [
+            255,
+            1120
+          ],
+          "last_counts": [
+            256,
+            1120
+          ]
+        },
+        "first_signs": {
+          "total": 13928,
+          "parts": [
+            4096,
+            4130,
+            3517,
+            2236,
+            1717
+          ],
+          "bound": 22730
+        }
+      }
+    ]
+  },
+  "L2-7303": {
+    "sha": "e6d30d809020306e2afbfa2416eae9579b4380b5d00b5b453c3a6d59916d8a2d",
+    "homes": 320,
+    "writes": 46,
+    "covers": [
+      {
+        "g": 4,
+        "starts": 38,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 2880,
+          "min_slack": 0,
+          "max_uniform_ratio": 5.388888888888889,
+          "first_counts": [
+            18,
+            93
+          ],
+          "last_counts": [
+            18,
+            97
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 2880,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.95,
+          "first_counts": [
+            20,
+            95
+          ],
+          "last_counts": [
+            20,
+            99
+          ]
+        },
+        "first_signs": {
+          "total": 6463,
+          "parts": [
+            1654,
+            1198,
+            836
+          ],
+          "bound": 7282
+        }
+      },
+      {
+        "g": 8,
+        "starts": 30,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 5440,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.34020618556701,
+          "first_counts": [
+            93,
+            571
+          ],
+          "last_counts": [
+            97,
+            615
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 5440,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.232323232323233,
+          "first_counts": [
+            95,
+            573
+          ],
+          "last_counts": [
+            99,
+            617
+          ]
+        },
+        "first_signs": {
+          "total": 28887,
+          "parts": [
+            6463,
+            4815,
+            4393,
+            4302,
+            3936
+          ],
+          "bound": 32695
+        }
+      },
+      {
+        "g": 12,
+        "starts": 22,
+        "open": {
+          "offsets": [
+            0,
+            3,
+            6,
+            9,
+            12
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 8000,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.375,
+          "first_counts": [
+            264,
+            1683
+          ],
+          "last_counts": [
+            284,
+            1802
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            3,
+            6,
+            9,
+            12
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 8000,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.334586466165414,
+          "first_counts": [
+            266,
+            1685
+          ],
+          "last_counts": [
+            286,
+            1804
+          ]
+        },
+        "first_signs": {
+          "total": 76146,
+          "parts": [
+            14779,
+            12467,
+            11604,
+            11608,
+            10753
+          ],
+          "bound": 84419
+        }
+      },
+      {
+        "g": 16,
+        "starts": 14,
+        "open": {
+          "offsets": [
+            0,
+            4,
+            8,
+            12,
+            16
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 10560,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.066549912434326,
+          "first_counts": [
+            571,
+            3464
+          ],
+          "last_counts": [
+            615,
+            3721
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            4,
+            8,
+            12,
+            16
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 10560,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.048865619546248,
+          "first_counts": [
+            573,
+            3466
+          ],
+          "last_counts": [
+            617,
+            3723
+          ]
+        },
+        "first_signs": {
+          "total": 141162,
+          "parts": [
+            28887,
+            25224,
+            24108,
+            20653,
+            16649
+          ],
+          "bound": 163737
+        }
+      }
+    ]
+  },
+  "L2-8303": {
+    "sha": "6f69d7bd6d44d4f877a751844c32c7ed844bc029db3288287527f00f09877cb0",
+    "homes": 320,
+    "writes": 934,
+    "covers": [
+      {
+        "g": 4,
+        "starts": 926,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 2880,
+          "min_slack": 0,
+          "max_uniform_ratio": 5.388888888888889,
+          "first_counts": [
+            18,
+            93
+          ],
+          "last_counts": [
+            18,
+            97
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 2880,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.95,
+          "first_counts": [
+            20,
+            95
+          ],
+          "last_counts": [
+            20,
+            99
+          ]
+        },
+        "first_signs": {
+          "total": 8468,
+          "parts": [
+            1978,
+            1538,
+            1392
+          ],
+          "bound": 9522
+        }
+      },
+      {
+        "g": 8,
+        "starts": 918,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 5440,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.34020618556701,
+          "first_counts": [
+            93,
+            571
+          ],
+          "last_counts": [
+            97,
+            615
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 5440,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.232323232323233,
+          "first_counts": [
+            95,
+            573
+          ],
+          "last_counts": [
+            99,
+            617
+          ]
+        },
+        "first_signs": {
+          "total": 41167,
+          "parts": [
+            8468,
+            7328,
+            6424,
+            5912,
+            5672
+          ],
+          "bound": 46652
+        }
+      },
+      {
+        "g": 12,
+        "starts": 910,
+        "open": {
+          "offsets": [
+            0,
+            3,
+            6,
+            9,
+            12
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 8000,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.375,
+          "first_counts": [
+            264,
+            1683
+          ],
+          "last_counts": [
+            284,
+            1802
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            3,
+            6,
+            9,
+            12
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 8000,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.334586466165414,
+          "first_counts": [
+            266,
+            1685
+          ],
+          "last_counts": [
+            286,
+            1804
+          ]
+        },
+        "first_signs": {
+          "total": 102474,
+          "parts": [
+            21340,
+            17777,
+            16097,
+            13921,
+            12409
+          ],
+          "bound": 113738
+        }
+      },
+      {
+        "g": 16,
+        "starts": 902,
+        "open": {
+          "offsets": [
+            0,
+            4,
+            8,
+            12,
+            16
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 10560,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.066549912434326,
+          "first_counts": [
+            571,
+            3464
+          ],
+          "last_counts": [
+            615,
+            3721
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            4,
+            8,
+            12,
+            16
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 10560,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.048865619546248,
+          "first_counts": [
+            573,
+            3466
+          ],
+          "last_counts": [
+            617,
+            3723
+          ]
+        },
+        "first_signs": {
+          "total": 180458,
+          "parts": [
+            41167,
+            34614,
+            29314,
+            24517,
+            21221
+          ],
+          "bound": 209461
+        }
+      },
+      {
+        "g": 24,
+        "starts": 886,
+        "open": {
+          "offsets": [
+            0,
+            6,
+            12,
+            18,
+            24
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 15680,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.942364824717766,
+          "first_counts": [
+            1683,
+            8318
+          ],
+          "last_counts": [
+            1802,
+            8694
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            6,
+            12,
+            18,
+            24
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 15680,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.937685459940653,
+          "first_counts": [
+            1685,
+            8320
+          ],
+          "last_counts": [
+            1804,
+            8696
+          ]
+        },
+        "first_signs": {
+          "total": 319586,
+          "parts": [
+            102474,
+            79298,
+            61934,
+            47135,
+            38199
+          ],
+          "bound": 452908
+        }
+      },
+      {
+        "g": 32,
+        "starts": 870,
+        "open": {
+          "offsets": [
+            0,
+            8,
+            16,
+            24,
+            32
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 20800,
+          "min_slack": 0,
+          "max_uniform_ratio": 3.8793302540415704,
+          "first_counts": [
+            3464,
+            13438
+          ],
+          "last_counts": [
+            3721,
+            13814
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            8,
+            16,
+            24,
+            32
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 20800,
+          "min_slack": 0,
+          "max_uniform_ratio": 3.877668782458165,
+          "first_counts": [
+            3466,
+            13440
+          ],
+          "last_counts": [
+            3723,
+            13816
+          ]
+        },
+        "first_signs": {
+          "total": 413743,
+          "parts": [
+            180458,
+            128749,
+            92001,
+            71805,
+            63866
+          ],
+          "bound": 720881
+        }
+      }
+    ]
+  },
+  "L2-9303": {
+    "sha": "e9092be7078533ba45d2f1cbd1b9ef35e93d4ae60b26eb43491d3b581105be7d",
+    "homes": 320,
+    "writes": 110,
+    "covers": [
+      {
+        "g": 4,
+        "starts": 102,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 2880,
+          "min_slack": 0,
+          "max_uniform_ratio": 5.388888888888889,
+          "first_counts": [
+            18,
+            93
+          ],
+          "last_counts": [
+            18,
+            97
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 2880,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.95,
+          "first_counts": [
+            20,
+            95
+          ],
+          "last_counts": [
+            20,
+            99
+          ]
+        },
+        "first_signs": {
+          "total": 7675,
+          "parts": [
+            1662,
+            1398,
+            1322
+          ],
+          "bound": 8576
+        }
+      },
+      {
+        "g": 8,
+        "starts": 94,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 5440,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.34020618556701,
+          "first_counts": [
+            93,
+            571
+          ],
+          "last_counts": [
+            97,
+            615
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 5440,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.232323232323233,
+          "first_counts": [
+            95,
+            573
+          ],
+          "last_counts": [
+            99,
+            617
+          ]
+        },
+        "first_signs": {
+          "total": 34699,
+          "parts": [
+            7675,
+            6781,
+            5553,
+            4476,
+            3525
+          ],
+          "bound": 39116
+        }
+      },
+      {
+        "g": 12,
+        "starts": 86,
+        "open": {
+          "offsets": [
+            0,
+            3,
+            6,
+            9,
+            12
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 8000,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.375,
+          "first_counts": [
+            264,
+            1683
+          ],
+          "last_counts": [
+            284,
+            1802
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            3,
+            6,
+            9,
+            12
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 8000,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.334586466165414,
+          "first_counts": [
+            266,
+            1685
+          ],
+          "last_counts": [
+            286,
+            1804
+          ]
+        },
+        "first_signs": {
+          "total": 75846,
+          "parts": [
+            19363,
+            14427,
+            10610,
+            9410,
+            9316
+          ],
+          "bound": 84346
+        }
+      },
+      {
+        "g": 16,
+        "starts": 78,
+        "open": {
+          "offsets": [
+            0,
+            4,
+            8,
+            12,
+            16
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 10560,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.066549912434326,
+          "first_counts": [
+            571,
+            3464
+          ],
+          "last_counts": [
+            615,
+            3721
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            4,
+            8,
+            12,
+            16
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 10560,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.048865619546248,
+          "first_counts": [
+            573,
+            3466
+          ],
+          "last_counts": [
+            617,
+            3723
+          ]
+        },
+        "first_signs": {
+          "total": 136380,
+          "parts": [
+            34699,
+            23916,
+            20535,
+            19751,
+            17965
+          ],
+          "bound": 157936
+        }
+      },
+      {
+        "g": 24,
+        "starts": 62,
+        "open": {
+          "offsets": [
+            0,
+            6,
+            12,
+            18,
+            24
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 15680,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.942364824717766,
+          "first_counts": [
+            1683,
+            8318
+          ],
+          "last_counts": [
+            1802,
+            8694
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            6,
+            12,
+            18,
+            24
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 15680,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.937685459940653,
+          "first_counts": [
+            1685,
+            8320
+          ],
+          "last_counts": [
+            1804,
+            8696
+          ]
+        },
+        "first_signs": {
+          "total": 277157,
+          "parts": [
+            75846,
+            59114,
+            53416,
+            50209,
+            45412
+          ],
+          "bound": 390829
+        }
+      },
+      {
+        "g": 32,
+        "starts": 46,
+        "open": {
+          "offsets": [
+            0,
+            8,
+            16,
+            24,
+            32
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 20800,
+          "min_slack": 0,
+          "max_uniform_ratio": 3.8793302540415704,
+          "first_counts": [
+            3464,
+            13438
+          ],
+          "last_counts": [
+            3721,
+            13814
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            8,
+            16,
+            24,
+            32
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 20800,
+          "min_slack": 0,
+          "max_uniform_ratio": 3.877668782458165,
+          "first_counts": [
+            3466,
+            13440
+          ],
+          "last_counts": [
+            3723,
+            13816
+          ]
+        },
+        "first_signs": {
+          "total": 383759,
+          "parts": [
+            136380,
+            111157,
+            99824,
+            83011,
+            70997
+          ],
+          "bound": 701017
+        }
+      }
+    ]
+  },
+  "L2-17303": {
+    "sha": "722f5fdbb50f4be6fee348b98d5e3cf57057fa03e82704f2cac9dd6b501d8f93",
+    "homes": 320,
+    "writes": 21,
+    "covers": [
+      {
+        "g": 4,
+        "starts": 13,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 2880,
+          "min_slack": 0,
+          "max_uniform_ratio": 5.388888888888889,
+          "first_counts": [
+            18,
+            93
+          ],
+          "last_counts": [
+            18,
+            97
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4
+          ],
+          "coefficients": [
+            1,
+            4,
+            1
+          ],
+          "checked": 2880,
+          "min_slack": 0,
+          "max_uniform_ratio": 4.95,
+          "first_counts": [
+            20,
+            95
+          ],
+          "last_counts": [
+            20,
+            99
+          ]
+        },
+        "first_signs": {
+          "total": 7477,
+          "parts": [
+            1992,
+            1330,
+            1062
+          ],
+          "bound": 8374
+        }
+      },
+      {
+        "g": 8,
+        "starts": 5,
+        "open": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 5440,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.34020618556701,
+          "first_counts": [
+            93,
+            571
+          ],
+          "last_counts": [
+            97,
+            615
+          ]
+        },
+        "closed": {
+          "offsets": [
+            0,
+            2,
+            4,
+            6,
+            8
+          ],
+          "coefficients": [
+            1,
+            1,
+            3,
+            1,
+            1
+          ],
+          "checked": 5440,
+          "min_slack": 0,
+          "max_uniform_ratio": 6.232323232323233,
+          "first_counts": [
+            95,
+            573
+          ],
+          "last_counts": [
+            99,
+            617
+          ]
+        },
+        "first_signs": {
+          "total": 32124,
+          "parts": [
+            7477,
+            5747,
+            4850,
+            4411,
+            4087
+          ],
+          "bound": 36272
+        }
+      }
+    ]
+  }
+}

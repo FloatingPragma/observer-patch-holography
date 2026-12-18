@@ -257,13 +257,14 @@ What their repairs leave standing are the laws of physics.
   rebuild the same history from the versions they received.
   [Consensus paper, Theorems 4.1 and 7.3](paper/reality_as_consensus_protocol.pdf) ·
   [Spacetime paper, Theorem 3.11](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
-- **The forces of the Standard Model.** Twelve ports that answer faithfully and
-  turn with the cell leave exactly one algebra of forces, su(3) ⊕ su(2) ⊕ u(1):
-  strong, weak and electromagnetic. The twelve ports belong to the architecture
-  of the cell. In the reference law each cell's clock runs on this code, and
-  every unit that moves turns it. Every record comes out the same as with a
-  plain two-level clock, and no gauge field travels between cells, so the forces
-  leave no trace in what its observers record.
+- **The local gauge algebra.** OPH starts with the icosahedral cell, its
+  twelve ports and its symmetries. Faithful reversible answers that close
+  under commutators and realize every proper cell turn force the local
+  algebra su(3) ⊕ su(2) ⊕ u(1). In Unison Arc, a plain two-level clock
+  reproduces the ordinary records. In [Unison Weave](model/candidate_laws/unison_weave/README.md),
+  later signs distinguish twelve directions in the generated response.
+  The [test of a travelling connection](model/candidate_laws/unison_weave/TRANSPORT.md)
+  fails for the instantaneous seam turns.
   [Gauge paper](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
   [Ports](model/candidate_laws/unison/ports/README.md)
 - **One outcome, and nothing collapses.** A measurement has one outcome because
@@ -495,7 +496,7 @@ No reading opens the simulator's internal state.
   clock. A constant travel time fits them as well.
   [Laws, runs and premises](model/candidate_laws/unison/round_screen/README.md)
 
-**What the reconstructions assume.**
+**What the Unison Arc reconstructions assume.**
 
 - The round metric of the screen, the small pin coefficient, the instrument
   precision, full enrollment, the thermal opening and the action unit are
@@ -506,11 +507,18 @@ No reading opens the simulator's internal state.
 - The 3+1D continuation of the two field channels assumes a quiet Gaussian field
   with isotropic response; its depth is a prediction.
 - The de Sitter reading needs a gain and a clock that the records leave open.
-- The twelve ports belong to the architecture of the cell. On this law every
-  record comes out the same as with a plain two-level clock, and no gauge field
-  travels between cells, so no observer record shows the forces.
+- Arc's twelve-port implementation and a two-level clock give the same
+  ordinary readings. Its instruments leave the gauge forces unresolved.
 - Einstein's equation follows from a balance of entropy and area read in ten
   frames. That balance has not been read on this law.
+
+**What observers can infer from the records.** On unlaunched Arc and Weave
+spheres the [meter precision and the product of pin gain and drift](model/candidate_laws/unison_weave/PIN.md)
+can be estimated without the round metric. On eight separately settled
+[Weave spheres](model/candidate_laws/unison_weave/README.md), a receiver
+can also [predict rate readings without round mode shapes](model/candidate_laws/unison_weave/FIELD.md).
+These calibrations leave the proper clock and physical metric open.
+[How the papers constrain the repair law](model/candidate_laws/unison_weave/PAPERS.md)
 
 1. **The final repair law**: new and modified laws that settle until nothing is
    left to repair with every repair in the observers' journals, fix their own

@@ -34,7 +34,7 @@ def appointments(log):
     return visits, order, ind, sides, area
 
 
-def simulate(level=1, seed=None, *, receiver=None, meter=None, lab=None, drift_share=None):
+def simulate(level=1, seed=None, *, receiver=None, meter=None, lab=None, drift_share=None, exchange=None):
     seed = 1801 + level if seed is None else seed
     rng = np.random.default_rng(seed)
     faces = sphere.sphere(level).tolist()
@@ -63,7 +63,8 @@ def simulate(level=1, seed=None, *, receiver=None, meter=None, lab=None, drift_s
         )
 
     flags = [stop_word()]
-    writes = Versions(log, flags[0], np.random.default_rng([seed, 637]))
+    journal_type = Versions if exchange is None else exchange
+    writes = journal_type(log, flags[0], np.random.default_rng([seed, 637]))
     if receiver is not None:
         from .versions import Relay
 
@@ -95,6 +96,8 @@ def simulate(level=1, seed=None, *, receiver=None, meter=None, lab=None, drift_s
         code = codes[lower, position].astype(int)
         flux = np.empty(edge_count)
         flux[ind] = code // 3 % 3 - code // 27
+        if exchange is not None:
+            flux = writes.interact(codes, lo, hi, flux)
         p += memory.divergence(
             root_weight
             * (flux - h / 2 * delta + np.sqrt(s / 4) * rng.normal(size=edge_count)),
