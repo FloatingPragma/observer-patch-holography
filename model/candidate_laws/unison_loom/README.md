@@ -31,6 +31,14 @@ challenge the direct de Sitter clock conversion. An earlier chart
 [failed a detector check](CUTOFF_METERS.md).
 [Replay one home](CUTOFF.md#replay-the-comparison)
 
+**Does a hand age correctly while travelling?** The
+[moving clock test](TRAVEL.md) recovers 9,174 hand routes
+and tests 7,425 signs. Free motion between the original
+appointments fails. A [second placement](TRAVEL_CLOCK.md)
+fits all three geometries if a turn can change between
+visits. Holding the route fixed makes growth testable.
+[Replay the measurements](TRAVEL.md#replay-the-readings).
+
 **When can the observer tell two openings apart?** The [decision
 times](DELAYS.md) recover the carrier's three slow directions from
 the loop reports. Eleven detectors predict the twelfth with an
