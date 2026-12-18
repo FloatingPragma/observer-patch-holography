@@ -22,6 +22,7 @@ law has not been found.
 · [What if the hand makes extra turns?](WINDING.md)
 · [Thermal noise](THERMAL.md) · [A paired reading](PARTNER.md)
 · [Does the measured field carry the impulse?](RECIPROCAL.md)
+· [Two inboxes test expansion](INBOXES.md)
 
 ## 1 · What changes during settlement?
 
@@ -143,6 +144,16 @@ eight histories it changes the chance of any sign-based decision
 by at most 0.513 percentage points. A read at half a proper period
 would separate these clocks. The records lack that calibration.
 
+**What if each home follows the expansion?** On L2-6093 observers
+0 and 319 each record the other’s final active packet at local
+write 178. For free comoving homes at the proposed round scale,
+[the two deliveries](INBOXES.md) require expansion per write
+below 0.000116 at the patch centres. The direct modular conversion
+gives 2.995. Arbitrary relative clock offsets cannot reconcile
+them. A slower rate of 0.0001 and zero expansion both pass this
+pair of tests. Stationary homes give different predictions for
+an immediate echo and its bearing in each receiver’s own chart.
+
 ## Can one measured field account for the impulses and the noise?
 
 **2a · The response is visible.** On all 420 active writes, subtract
@@ -178,7 +189,7 @@ python -B -m "$p.flight"
 python -B -m "$p.seal"
 python -B -m "$p.meeting" --recompute
 python -B -m "$p.radar"
-for part in thermal joint_meter extraction paired partner contact feedback reciprocal
+for part in thermal joint_meter extraction paired partner contact feedback reciprocal inboxes
 do
   python -B -m "$p.$part"
 done

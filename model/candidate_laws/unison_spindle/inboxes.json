@@ -1,0 +1,1082 @@
+{
+  "L1-6092": {
+    "records": [
+      {
+        "origin": 79,
+        "sent": 25,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 79,
+        "closing": 0.3364534932734343,
+        "hand": 0,
+        "through": 4,
+        "receiver": 0,
+        "arrived": 31,
+        "seal": "e7452e5219c03aee5011dd906d99660fddb0c0b1c079bbc0377be8ace79457ee"
+      },
+      {
+        "origin": 0,
+        "sent": 25,
+        "last_triple": [
+          40,
+          40,
+          28
+        ],
+        "edge": 1,
+        "closing": -1.0489149889198086,
+        "hand": -1,
+        "through": 78,
+        "receiver": 79,
+        "arrived": 31,
+        "seal": "1ed7f01beca5ad734467761c47f5bc036c2abeb32958ed3b12f4986951672dac"
+      }
+    ],
+    "active_sha256": "106900c1cc4cd7257c7d79b1c46e192e42b17f84582d11610b887a72ebff36dc",
+    "radius": 4.066923513253447,
+    "gap": 6,
+    "lengths": {
+      "centres": 6.481864539926494,
+      "lower": 4.780117339269753,
+      "vertices": 4.7809553265837375
+    },
+    "vertices": [
+      13,
+      20
+    ],
+    "max_HP": {
+      "centres": null,
+      "lower": 0.008121189417162476,
+      "vertices": 0.008114923557181812
+    },
+    "early_limit": 0.013885041664333252,
+    "slow_capacity": 5.983223587811711,
+    "clocks": {
+      "ordinary": {
+        "HP_if_geodesic": 2.9945670257201358,
+        "log10_reach": -32.98943241892535,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 0.0818353277715903,
+            "radar": 1.9825580936601377,
+            "echo": 3.9651161873202754,
+            "bearing": 0.06195799514186391,
+            "maximum_angle": 0.436523606835884,
+            "maximum_range": 2.1335404592745864
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 0.0818353277715903,
+            "radar": 1.9825580936601377,
+            "echo": 3.9651161873202754,
+            "bearing": 0.06195799514186391,
+            "maximum_angle": 0.43652360683588487,
+            "maximum_range": 2.1335404592745864
+          }
+        ]
+      },
+      "F30": {
+        "HP_if_geodesic": 29899197.571529206,
+        "log10_reach": -324626420.4419156,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 8.223836403503203e-09,
+            "radar": 1.2764456545628184e-06,
+            "echo": 2.552891309125637e-06,
+            "bearing": 6.234293049911961e-09,
+            "maximum_angle": 4.688382650035909e-08,
+            "maximum_range": 1.2916317339531836e-06
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 8.223836403503203e-09,
+            "radar": 1.2764456545628184e-06,
+            "echo": 2.552891309125637e-06,
+            "bearing": 6.234293049911962e-09,
+            "maximum_angle": 4.68838265003592e-08,
+            "maximum_range": 1.2916317339531836e-06
+          }
+        ]
+      },
+      "F60": {
+        "HP_if_geodesic": 55627391712051.98,
+        "log10_reach": -603966731580385.2,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 4.420234381958339e-15,
+            "radar": 1.2051151070567927e-12,
+            "echo": 2.4102302141135855e-12,
+            "bearing": 3.3508736232503334e-15,
+            "maximum_angle": 2.5199613864689424e-14,
+            "maximum_range": 1.2132774812766695e-12
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 4.420234381958339e-15,
+            "radar": 1.2051151070567927e-12,
+            "echo": 2.4102302141135855e-12,
+            "bearing": 3.3508736232503334e-15,
+            "maximum_angle": 2.5199613864689478e-14,
+            "maximum_range": 1.2132774812766695e-12
+          }
+        ]
+      }
+    }
+  },
+  "L1-7092": {
+    "records": [
+      {
+        "origin": 79,
+        "sent": 6,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 79,
+        "closing": -3.185261730390713,
+        "hand": 0,
+        "through": 4,
+        "receiver": 0,
+        "arrived": 12,
+        "seal": "344cb02135a37f55a274bf534e57bd973efb6498dff6bb448090c33a92c88538"
+      },
+      {
+        "origin": 0,
+        "sent": 6,
+        "last_triple": [
+          22,
+          40,
+          40
+        ],
+        "edge": 1,
+        "closing": 0.9273488594451349,
+        "hand": 1,
+        "through": 78,
+        "receiver": 79,
+        "arrived": 12,
+        "seal": "f8e702723578eb2f97828e751e3d160a18f6f59ef2988b03a0d3fe88eaf9c32f"
+      }
+    ],
+    "active_sha256": "6ed7a72b9b27ca15185a4dfbfe0a0d6a482b782d52137c69304d608a599fcf84",
+    "radius": 4.066923513253447,
+    "gap": 6,
+    "lengths": {
+      "centres": 6.481864539926494,
+      "lower": 4.780117339269753,
+      "vertices": 4.7809553265837375
+    },
+    "vertices": [
+      13,
+      20
+    ],
+    "max_HP": {
+      "centres": null,
+      "lower": 0.025362116037295247,
+      "vertices": 0.02534247327315208
+    },
+    "early_limit": 0.04536990019276568,
+    "slow_capacity": 5.9946025191902015,
+    "clocks": {
+      "ordinary": {
+        "HP_if_geodesic": 2.9945670257201358,
+        "log10_reach": -8.279477654691274,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 0.0818353277715903,
+            "radar": 1.9825580936601377,
+            "echo": 3.9651161873202754,
+            "bearing": 0.06195799514186391,
+            "maximum_angle": 0.436523606835884,
+            "maximum_range": 2.1335404592745864
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 0.0818353277715903,
+            "radar": 1.9825580936601377,
+            "echo": 3.9651161873202754,
+            "bearing": 0.06195799514186391,
+            "maximum_angle": 0.43652360683588487,
+            "maximum_range": 2.1335404592745864
+          }
+        ]
+      },
+      "F30": {
+        "HP_if_geodesic": 29899197.571529206,
+        "log10_reach": -77910346.58756097,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 8.223836403503203e-09,
+            "radar": 1.2764456545628184e-06,
+            "echo": 2.552891309125637e-06,
+            "bearing": 6.234293049911961e-09,
+            "maximum_angle": 4.688382650035909e-08,
+            "maximum_range": 1.2916317339531836e-06
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 8.223836403503203e-09,
+            "radar": 1.2764456545628184e-06,
+            "echo": 2.552891309125637e-06,
+            "bearing": 6.234293049911962e-09,
+            "maximum_angle": 4.68838265003592e-08,
+            "maximum_range": 1.2916317339531836e-06
+          }
+        ]
+      },
+      "F60": {
+        "HP_if_geodesic": 55627391712051.98,
+        "log10_reach": -144952015579302.88,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 4.420234381958339e-15,
+            "radar": 1.2051151070567927e-12,
+            "echo": 2.4102302141135855e-12,
+            "bearing": 3.3508736232503334e-15,
+            "maximum_angle": 2.5199613864689424e-14,
+            "maximum_range": 1.2132774812766695e-12
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 4.420234381958339e-15,
+            "radar": 1.2051151070567927e-12,
+            "echo": 2.4102302141135855e-12,
+            "bearing": 3.3508736232503334e-15,
+            "maximum_angle": 2.5199613864689478e-14,
+            "maximum_range": 1.2132774812766695e-12
+          }
+        ]
+      }
+    }
+  },
+  "L1-8092": {
+    "records": [
+      {
+        "origin": 79,
+        "sent": 18,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 79,
+        "closing": 3.7007560504724775,
+        "hand": 0,
+        "through": 4,
+        "receiver": 0,
+        "arrived": 24,
+        "seal": "376c9abb3d6a8f916b31dfafb7246328b65f603bbb975b25e68d9745a0894dae"
+      },
+      {
+        "origin": 0,
+        "sent": 18,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 1,
+        "closing": -2.2714231342088214,
+        "hand": 0,
+        "through": 78,
+        "receiver": 79,
+        "arrived": 24,
+        "seal": "bbe4dcfef365585567c904e52e70be333b63da955f14df6b273bda90c9dfd8a2"
+      }
+    ],
+    "active_sha256": "a2cf5702f70776ffd45f0b7e225003b7ee9a03dc26ffd259d5e7366a222b080c",
+    "radius": 4.066923513253447,
+    "gap": 6,
+    "lengths": {
+      "centres": 6.481864539926494,
+      "lower": 4.780117339269753,
+      "vertices": 4.7809553265837375
+    },
+    "vertices": [
+      13,
+      20
+    ],
+    "max_HP": {
+      "centres": null,
+      "lower": 0.010831922127265243,
+      "vertices": 0.010823561982930276
+    },
+    "early_limit": 0.018641680899909772,
+    "slow_capacity": 5.987413310555058,
+    "clocks": {
+      "ordinary": {
+        "HP_if_geodesic": 2.9945670257201358,
+        "log10_reach": -23.88576487420753,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 0.0818353277715903,
+            "radar": 1.9825580936601377,
+            "echo": 3.9651161873202754,
+            "bearing": 0.06195799514186391,
+            "maximum_angle": 0.436523606835884,
+            "maximum_range": 2.1335404592745864
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 0.0818353277715903,
+            "radar": 1.9825580936601377,
+            "echo": 3.9651161873202754,
+            "bearing": 0.06195799514186391,
+            "maximum_angle": 0.43652360683588487,
+            "maximum_range": 2.1335404592745864
+          }
+        ]
+      },
+      "F30": {
+        "HP_if_geodesic": 29899197.571529206,
+        "log10_reach": -233731024.81136385,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 8.223836403503203e-09,
+            "radar": 1.2764456545628184e-06,
+            "echo": 2.552891309125637e-06,
+            "bearing": 6.234293049911961e-09,
+            "maximum_angle": 4.688382650035909e-08,
+            "maximum_range": 1.2916317339531836e-06
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 8.223836403503203e-09,
+            "radar": 1.2764456545628184e-06,
+            "echo": 2.552891309125637e-06,
+            "bearing": 6.234293049911962e-09,
+            "maximum_angle": 4.68838265003592e-08,
+            "maximum_range": 1.2916317339531836e-06
+          }
+        ]
+      },
+      "F60": {
+        "HP_if_geodesic": 55627391712051.98,
+        "log10_reach": -434856046737881.1,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 4.420234381958339e-15,
+            "radar": 1.2051151070567927e-12,
+            "echo": 2.4102302141135855e-12,
+            "bearing": 3.3508736232503334e-15,
+            "maximum_angle": 2.5199613864689424e-14,
+            "maximum_range": 1.2132774812766695e-12
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 4.420234381958339e-15,
+            "radar": 1.2051151070567927e-12,
+            "echo": 2.4102302141135855e-12,
+            "bearing": 3.3508736232503334e-15,
+            "maximum_angle": 2.5199613864689478e-14,
+            "maximum_range": 1.2132774812766695e-12
+          }
+        ]
+      }
+    }
+  },
+  "L1-9092": {
+    "records": [
+      {
+        "origin": 79,
+        "sent": 9,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 79,
+        "closing": -2.0142272405390624,
+        "hand": 0,
+        "through": 4,
+        "receiver": 0,
+        "arrived": 15,
+        "seal": "093e76615eceee84d806ca71185575636dfc6f5fc69b6ab95d77c582953f27c9"
+      },
+      {
+        "origin": 0,
+        "sent": 9,
+        "last_triple": [
+          40,
+          40,
+          28
+        ],
+        "edge": 1,
+        "closing": 1.2698828621498754,
+        "hand": -1,
+        "through": 78,
+        "receiver": 79,
+        "arrived": 15,
+        "seal": "e4e7e5e6e203a8acfa483ae8599a701a2cd3bc4606829a0fb75645f2a1e35772"
+      }
+    ],
+    "active_sha256": "1b68a807d3e6e1286476c453b32cbbd758607975e32b47c5cda5384f5084924c",
+    "radius": 4.066923513253447,
+    "gap": 6,
+    "lengths": {
+      "centres": 6.481864539926494,
+      "lower": 4.780117339269753,
+      "vertices": 4.7809553265837375
+    },
+    "vertices": [
+      13,
+      20
+    ],
+    "max_HP": {
+      "centres": null,
+      "lower": 0.01898625277419547,
+      "vertices": 0.01897157552587598
+    },
+    "early_limit": 0.03336670306109562,
+    "slow_capacity": 5.9928044081645835,
+    "clocks": {
+      "ordinary": {
+        "HP_if_geodesic": 2.9945670257201358,
+        "log10_reach": -12.181049459570339,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 0.0818353277715903,
+            "radar": 1.9825580936601377,
+            "echo": 3.9651161873202754,
+            "bearing": 0.06195799514186391,
+            "maximum_angle": 0.436523606835884,
+            "maximum_range": 2.1335404592745864
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 0.0818353277715903,
+            "radar": 1.9825580936601377,
+            "echo": 3.9651161873202754,
+            "bearing": 0.06195799514186391,
+            "maximum_angle": 0.43652360683588487,
+            "maximum_range": 2.1335404592745864
+          }
+        ]
+      },
+      "F30": {
+        "HP_if_geodesic": 29899197.571529206,
+        "log10_reach": -116865516.14351168,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 8.223836403503203e-09,
+            "radar": 1.2764456545628184e-06,
+            "echo": 2.552891309125637e-06,
+            "bearing": 6.234293049911961e-09,
+            "maximum_angle": 4.688382650035909e-08,
+            "maximum_range": 1.2916317339531836e-06
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 8.223836403503203e-09,
+            "radar": 1.2764456545628184e-06,
+            "echo": 2.552891309125637e-06,
+            "bearing": 6.234293049911962e-09,
+            "maximum_angle": 4.68838265003592e-08,
+            "maximum_range": 1.2916317339531836e-06
+          }
+        ]
+      },
+      "F60": {
+        "HP_if_geodesic": 55627391712051.98,
+        "log10_reach": -217428023368947.44,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 79,
+            "lapse": 4.420234381958339e-15,
+            "radar": 1.2051151070567927e-12,
+            "echo": 2.4102302141135855e-12,
+            "bearing": 3.3508736232503334e-15,
+            "maximum_angle": 2.5199613864689424e-14,
+            "maximum_range": 1.2132774812766695e-12
+          },
+          {
+            "observer": 79,
+            "other": 0,
+            "lapse": 4.420234381958339e-15,
+            "radar": 1.2051151070567927e-12,
+            "echo": 2.4102302141135855e-12,
+            "bearing": 3.3508736232503334e-15,
+            "maximum_angle": 2.5199613864689478e-14,
+            "maximum_range": 1.2132774812766695e-12
+          }
+        ]
+      }
+    }
+  },
+  "L2-6093": {
+    "records": [
+      {
+        "origin": 319,
+        "sent": 165,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 441,
+        "closing": -0.14411125575511172,
+        "hand": 0,
+        "through": 3,
+        "receiver": 0,
+        "arrived": 178,
+        "seal": "317c1e053933ff09fe3013acf78b3ab32eb49b65bf168bdacce016959fca0811"
+      },
+      {
+        "origin": 0,
+        "sent": 165,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 1,
+        "closing": -0.8077880854458809,
+        "hand": 0,
+        "through": 317,
+        "receiver": 319,
+        "arrived": 178,
+        "seal": "9a2f929cdae872b51f4e47415e65d8cfbffe093db586f77feace2ea982d64d19"
+      }
+    ],
+    "active_sha256": "a6f01ae70dcf27636a679643c449cbb0d2ef2f2e280984c127487252b535d545",
+    "radius": 8.133847026506894,
+    "gap": 13,
+    "lengths": {
+      "centres": 12.744140634843106,
+      "lower": 10.98819113727165,
+      "vertices": 11.04761547195325
+    },
+    "vertices": [
+      43,
+      121
+    ],
+    "max_HP": {
+      "centres": 0.00011590579671497128,
+      "lower": 0.000980378789062213,
+      "vertices": 0.0009489276264423632
+    },
+    "early_limit": 0.0014166816185964676,
+    "slow_capacity": 12.77895181369751,
+    "clocks": {
+      "ordinary": {
+        "HP_if_geodesic": 2.9945670257201358,
+        "log10_reach": -215.0627833064482,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 0.041020812535864065,
+            "radar": 2.432777184191087,
+            "echo": 4.865554368382174,
+            "bearing": 0.0325325778591505,
+            "maximum_angle": 0.4849959508551511,
+            "maximum_range": 2.595635310855653
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 0.041020812535864065,
+            "radar": 2.432777184191087,
+            "echo": 4.865554368382174,
+            "bearing": 0.0325325778591505,
+            "maximum_angle": 0.41504211100245936,
+            "maximum_range": 2.595635310855653
+          }
+        ]
+      },
+      "F30": {
+        "HP_if_geodesic": 29899197.571529206,
+        "log10_reach": -2142534333.0529492,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 4.1119182017516015e-09,
+            "radar": 1.3216685004059385e-06,
+            "echo": 2.643337000811877e-06,
+            "bearing": 3.2622101776932477e-09,
+            "maximum_angle": 5.282412003336704e-08,
+            "maximum_range": 1.3379973381739454e-06
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 4.1119182017516015e-09,
+            "radar": 1.3216685004059385e-06,
+            "echo": 2.643337000811877e-06,
+            "bearing": 3.2622101776932477e-09,
+            "maximum_angle": 4.416956779802044e-08,
+            "maximum_range": 1.3379973381739454e-06
+          }
+        ]
+      },
+      "F60": {
+        "HP_if_geodesic": 55627391712051.98,
+        "log10_reach": -3986180428430465.0,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 2.2101171909791695e-15,
+            "radar": 1.2294219595083575e-12,
+            "echo": 2.458843919016715e-12,
+            "bearing": 1.7534071546549216e-15,
+            "maximum_angle": 2.8392465524815028e-14,
+            "maximum_range": 1.238198555561365e-12
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 2.2101171909791695e-15,
+            "radar": 1.2294219595083575e-12,
+            "echo": 2.458843919016715e-12,
+            "bearing": 1.7534071546549216e-15,
+            "maximum_angle": 2.374072545191699e-14,
+            "maximum_range": 1.238198555561365e-12
+          }
+        ]
+      }
+    }
+  },
+  "L2-7093": {
+    "records": [
+      {
+        "origin": 319,
+        "sent": 87,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 441,
+        "closing": 1.6794134364694995,
+        "hand": 0,
+        "through": 3,
+        "receiver": 0,
+        "arrived": 100,
+        "seal": "f4f16c8cd252c5825fbf3611389dcbd4dd8f64bbb55353185370a35a9c6de3fb"
+      },
+      {
+        "origin": 0,
+        "sent": 87,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 1,
+        "closing": -4.579762852808737,
+        "hand": 0,
+        "through": 317,
+        "receiver": 319,
+        "arrived": 100,
+        "seal": "768723ba43c027d4037549d58cc625e634a403179f2eafb75c724ab0298802d9"
+      }
+    ],
+    "active_sha256": "db04b921e988698ec96cfad7c9aa297b3043f559412ea35c4b9724b986f2430a",
+    "radius": 8.133847026506894,
+    "gap": 13,
+    "lengths": {
+      "centres": 12.744140634843106,
+      "lower": 10.98819113727165,
+      "vertices": 11.04761547195325
+    },
+    "vertices": [
+      43,
+      121
+    ],
+    "max_HP": {
+      "centres": 0.0002125996557362314,
+      "lower": 0.0017984060833807726,
+      "vertices": 0.001740706778183677
+    },
+    "early_limit": 0.002605285991400352,
+    "slow_capacity": 12.87901738624535,
+    "clocks": {
+      "ordinary": {
+        "HP_if_geodesic": 2.9945670257201358,
+        "log10_reach": -113.62191637959253,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 0.041020812535864065,
+            "radar": 2.432777184191087,
+            "echo": 4.865554368382174,
+            "bearing": 0.0325325778591505,
+            "maximum_angle": 0.4849959508551511,
+            "maximum_range": 2.595635310855653
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 0.041020812535864065,
+            "radar": 2.432777184191087,
+            "echo": 4.865554368382174,
+            "bearing": 0.0325325778591505,
+            "maximum_angle": 0.41504211100245936,
+            "maximum_range": 2.595635310855653
+          }
+        ]
+      },
+      "F30": {
+        "HP_if_geodesic": 29899197.571529206,
+        "log10_reach": -1129699924.5982306,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 4.1119182017516015e-09,
+            "radar": 1.3216685004059385e-06,
+            "echo": 2.643337000811877e-06,
+            "bearing": 3.2622101776932477e-09,
+            "maximum_angle": 5.282412003336704e-08,
+            "maximum_range": 1.3379973381739454e-06
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 4.1119182017516015e-09,
+            "radar": 1.3216685004059385e-06,
+            "echo": 2.643337000811877e-06,
+            "bearing": 3.2622101776932477e-09,
+            "maximum_angle": 4.416956779802044e-08,
+            "maximum_range": 1.3379973381739454e-06
+          }
+        ]
+      },
+      "F60": {
+        "HP_if_geodesic": 55627391712051.98,
+        "log10_reach": -2101804225899706.2,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 2.2101171909791695e-15,
+            "radar": 1.2294219595083575e-12,
+            "echo": 2.458843919016715e-12,
+            "bearing": 1.7534071546549216e-15,
+            "maximum_angle": 2.8392465524815028e-14,
+            "maximum_range": 1.238198555561365e-12
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 2.2101171909791695e-15,
+            "radar": 1.2294219595083575e-12,
+            "echo": 2.458843919016715e-12,
+            "bearing": 1.7534071546549216e-15,
+            "maximum_angle": 2.374072545191699e-14,
+            "maximum_range": 1.238198555561365e-12
+          }
+        ]
+      }
+    }
+  },
+  "L2-8093": {
+    "records": [
+      {
+        "origin": 319,
+        "sent": 66,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 441,
+        "closing": 2.311926833353942,
+        "hand": 0,
+        "through": 3,
+        "receiver": 0,
+        "arrived": 79,
+        "seal": "f1f1c1fa023b51516b8559361b235e2525f56f7589f75e330b88865c9765f646"
+      },
+      {
+        "origin": 0,
+        "sent": 66,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 1,
+        "closing": -3.612620925278633,
+        "hand": 0,
+        "through": 317,
+        "receiver": 319,
+        "arrived": 79,
+        "seal": "79f68fbe7c6ea411b894652c68a18487b5360acca27384262b4c3e4128733d2d"
+      }
+    ],
+    "active_sha256": "a43c73cc6eaf30407429bd0c69c4619ab3403358c655003b618e1dae43576865",
+    "radius": 8.133847026506894,
+    "gap": 13,
+    "lengths": {
+      "centres": 12.744140634843106,
+      "lower": 10.98819113727165,
+      "vertices": 11.04761547195325
+    },
+    "vertices": [
+      43,
+      121
+    ],
+    "max_HP": {
+      "centres": 0.0002741831573090678,
+      "lower": 0.0023195321349264515,
+      "vertices": 0.0022451067652121065
+    },
+    "early_limit": 0.0033656760401956183,
+    "slow_capacity": 12.906091740879004,
+    "clocks": {
+      "ordinary": {
+        "HP_if_geodesic": 2.9945670257201358,
+        "log10_reach": -86.3109137454391,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 0.041020812535864065,
+            "radar": 2.432777184191087,
+            "echo": 4.865554368382174,
+            "bearing": 0.0325325778591505,
+            "maximum_angle": 0.4849959508551511,
+            "maximum_range": 2.595635310855653
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 0.041020812535864065,
+            "radar": 2.432777184191087,
+            "echo": 4.865554368382174,
+            "bearing": 0.0325325778591505,
+            "maximum_angle": 0.41504211100245936,
+            "maximum_range": 2.595635310855653
+          }
+        ]
+      },
+      "F30": {
+        "HP_if_geodesic": 29899197.571529206,
+        "log10_reach": -857013737.7065754,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 4.1119182017516015e-09,
+            "radar": 1.3216685004059385e-06,
+            "echo": 2.643337000811877e-06,
+            "bearing": 3.2622101776932477e-09,
+            "maximum_angle": 5.282412003336704e-08,
+            "maximum_range": 1.3379973381739454e-06
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 4.1119182017516015e-09,
+            "radar": 1.3216685004059385e-06,
+            "echo": 2.643337000811877e-06,
+            "bearing": 3.2622101776932477e-09,
+            "maximum_angle": 4.416956779802044e-08,
+            "maximum_range": 1.3379973381739454e-06
+          }
+        ]
+      },
+      "F60": {
+        "HP_if_geodesic": 55627391712051.98,
+        "log10_reach": -1594472171372194.2,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 2.2101171909791695e-15,
+            "radar": 1.2294219595083575e-12,
+            "echo": 2.458843919016715e-12,
+            "bearing": 1.7534071546549216e-15,
+            "maximum_angle": 2.8392465524815028e-14,
+            "maximum_range": 1.238198555561365e-12
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 2.2101171909791695e-15,
+            "radar": 1.2294219595083575e-12,
+            "echo": 2.458843919016715e-12,
+            "bearing": 1.7534071546549216e-15,
+            "maximum_angle": 2.374072545191699e-14,
+            "maximum_range": 1.238198555561365e-12
+          }
+        ]
+      }
+    }
+  },
+  "L2-9093": {
+    "records": [
+      {
+        "origin": 319,
+        "sent": 44,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 441,
+        "closing": 0.9705011790131599,
+        "hand": 0,
+        "through": 3,
+        "receiver": 0,
+        "arrived": 57,
+        "seal": "a4778627893a2c47436cef7bc5b3e5b943a21001c160987179ab15ceffcf0842"
+      },
+      {
+        "origin": 0,
+        "sent": 44,
+        "last_triple": [
+          40,
+          40,
+          40
+        ],
+        "edge": 1,
+        "closing": 1.7037636381096386,
+        "hand": 0,
+        "through": 317,
+        "receiver": 319,
+        "arrived": 57,
+        "seal": "46b3b0bc81588f38e8d243474fd4a6edfd3a369444f4e49ca093c10c323ae07a"
+      }
+    ],
+    "active_sha256": "61ca7d44ead5a953058fc5d974ab61f13c191399f3a2c9b8833e8b003bf5c155",
+    "radius": 8.133847026506894,
+    "gap": 13,
+    "lengths": {
+      "centres": 12.744140634843106,
+      "lower": 10.98819113727165,
+      "vertices": 11.04761547195325
+    },
+    "vertices": [
+      43,
+      121
+    ],
+    "max_HP": {
+      "centres": 0.0003936404091745894,
+      "lower": 0.0033308181342138732,
+      "vertices": 0.0032239195004847205
+    },
+    "early_limit": 0.004848562913250695,
+    "slow_capacity": 12.934516398367565,
+    "clocks": {
+      "ordinary": {
+        "HP_if_geodesic": 2.9945670257201358,
+        "log10_reach": -57.69938717632596,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 0.041020812535864065,
+            "radar": 2.432777184191087,
+            "echo": 4.865554368382174,
+            "bearing": 0.0325325778591505,
+            "maximum_angle": 0.4849959508551511,
+            "maximum_range": 2.595635310855653
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 0.041020812535864065,
+            "radar": 2.432777184191087,
+            "echo": 4.865554368382174,
+            "bearing": 0.0325325778591505,
+            "maximum_angle": 0.41504211100245936,
+            "maximum_range": 2.595635310855653
+          }
+        ]
+      },
+      "F30": {
+        "HP_if_geodesic": 29899197.571529206,
+        "log10_reach": -571342494.2962701,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 4.1119182017516015e-09,
+            "radar": 1.3216685004059385e-06,
+            "echo": 2.643337000811877e-06,
+            "bearing": 3.2622101776932477e-09,
+            "maximum_angle": 5.282412003336704e-08,
+            "maximum_range": 1.3379973381739454e-06
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 4.1119182017516015e-09,
+            "radar": 1.3216685004059385e-06,
+            "echo": 2.643337000811877e-06,
+            "bearing": 3.2622101776932477e-09,
+            "maximum_angle": 4.416956779802044e-08,
+            "maximum_range": 1.3379973381739454e-06
+          }
+        ]
+      },
+      "F60": {
+        "HP_if_geodesic": 55627391712051.98,
+        "log10_reach": -1062981447581467.4,
+        "stationary": [
+          {
+            "observer": 0,
+            "other": 319,
+            "lapse": 2.2101171909791695e-15,
+            "radar": 1.2294219595083575e-12,
+            "echo": 2.458843919016715e-12,
+            "bearing": 1.7534071546549216e-15,
+            "maximum_angle": 2.8392465524815028e-14,
+            "maximum_range": 1.238198555561365e-12
+          },
+          {
+            "observer": 319,
+            "other": 0,
+            "lapse": 2.2101171909791695e-15,
+            "radar": 1.2294219595083575e-12,
+            "echo": 2.458843919016715e-12,
+            "bearing": 1.7534071546549216e-15,
+            "maximum_angle": 2.374072545191699e-14,
+            "maximum_range": 1.238198555561365e-12
+          }
+        ]
+      }
+    }
+  }
+}

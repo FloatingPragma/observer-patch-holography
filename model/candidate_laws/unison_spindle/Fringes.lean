@@ -130,3 +130,41 @@ theorem joint_deficit {ι : Type*} (I : Finset ι) (f e : ι → ℝ)
 
 assert_no_sorry joint_deficit
 end Spindle.Detector
+
+namespace Spindle.Inbox
+
+/-- Two equal-period receivers write at the same local label and
+receive each other's packets at the same later local label. The
+relative origin is free. F is a common increasing optical coordinate. -/
+theorem two_deliveries (F : ℝ → ℝ) (mono : Monotone F) (t d L : ℝ) :
+    (∃ δ : ℝ, L ≤ F (t+d+δ) - F t ∧ L ≤ F (t+d) - F (t+δ)) ↔
+    L ≤ F (t+d) - F t := by
+  constructor
+  · rintro ⟨δ, h₁, h₂⟩
+    rcases le_total δ 0 with h | h
+    · exact h₁.trans (sub_le_sub (mono (show t+d+δ ≤ t+d by linarith)) le_rfl)
+    · exact h₂.trans (sub_le_sub le_rfl (mono (show t ≤ t+δ by linarith)))
+  · intro h
+    exact ⟨0, by simpa using h, by simpa using h⟩
+
+/-- The increasing conformal coordinate of a flat expanding slicing,
+with lengths and proper times expressed in local periods. -/
+noncomputable def optical (h t : ℝ) := -Real.exp (-h*t) / h
+
+theorem de_sitter (h t d L : ℝ) (pos : 0 < h) :
+    (∃ δ : ℝ, L ≤ optical h (t+d+δ) - optical h t ∧
+      L ≤ optical h (t+d) - optical h (t+δ)) ↔
+    L ≤ Real.exp (-h*t) * (1-Real.exp (-h*d)) / h := by
+  have mono : Monotone (optical h) := by
+    intro x y hxy
+    apply div_le_div_of_nonneg_right _ pos.le
+    apply neg_le_neg
+    exact Real.exp_le_exp.mpr (mul_le_mul_of_nonpos_left hxy (neg_nonpos.mpr pos.le))
+  rw [two_deliveries _ mono]
+  unfold optical
+  rw [mul_add, Real.exp_add, ← sub_div]
+  ring_nf
+
+assert_no_sorry two_deliveries
+assert_no_sorry de_sitter
+end Spindle.Inbox
