@@ -17,6 +17,8 @@ number change. The two experiments ask different questions.
 The [motion test](MOTION.md) then prepares the field, changes the two
 field prices and releases a missing occupation. It gives a persistent
 energy band and predicts what two other homes can read on each sphere.
+The [neutral release](BALANCED.md) removes the stationary charge and
+tests whether the two kinds of deficit must travel together.
 
 These are finite implications and calculated probabilities. The
 [report](__main__.py) gives the SHA-256 of each wiring archive from

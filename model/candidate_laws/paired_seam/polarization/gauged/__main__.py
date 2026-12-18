@@ -6,6 +6,7 @@ import json
 from ....reciprocal_seam_v5.spheres import PINS
 from ....reciprocal_seam_v6.geometry import load_sphere
 from ..law import Law, hopping
+from .balanced import release as balanced
 from .contact import panel, physical
 from .echo import clock, decode, elapsed, forecast, guaranteed_error, instrument, signed, tilt_band
 from .law import Gauge, certificate, charges
@@ -65,6 +66,7 @@ def calculate(level, *, with_flight=False):
     }
     if with_flight:
         result["mobile"] = flight(g)
+        result["neutral_release"] = balanced(g)
     return result
 
 

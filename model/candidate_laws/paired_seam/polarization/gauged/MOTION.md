@@ -284,7 +284,8 @@ present intervals alone cannot resolve the small electric change
 in the delayed count. The local shift comparison distinguishes the
 link assignments. It requires its own calibrated operations.
 The delayed count concerns a deficit relative to a reference still
-at the launcher. Longer-range binding, independent local clock rates,
+at the launcher. A [second release](BALANCED.md) removes the reference
+and lets all four deficits travel. Longer-range binding, independent local clock rates,
 three-dimensional propagation and a species identification remain
 open. Neither a charge assignment nor a persistent band identifies
 an electron.

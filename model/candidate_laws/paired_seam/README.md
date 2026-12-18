@@ -23,6 +23,11 @@ supplied coupling with a neutral register at each home. On four
 spheres the observers can weigh an added fermion or a missing one
 in a prepared ground sector. The choice of electromagnetic axis
 and preparation from a random start remain open.
+The [cyclic link extension](polarization/gauged/README.md) tests
+the signed charge and the persistence of a moving deficit.
+In the [neutral release](polarization/gauged/BALANCED.md) all four
+deficits can move. Two neutral sectors isolate the weak contribution
+to the energy cost without a stationary charge at the source.
 
 This is an experimental law alongside [Reciprocal Seam v5](../reciprocal_seam_v5/README.md).
 The results below are finite implications and calculated outcome probabilities.
