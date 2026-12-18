@@ -1,0 +1,802 @@
+{
+  "panels": {
+    "L1-6092": {
+      "signs": 31,
+      "score": 2.216033512345061,
+      "difference_chi2": 11.101120824504184,
+      "zero_paths": 0,
+      "predictions": {
+        "ordinary": {
+          "given": {
+            "mean": 1.296150692412648,
+            "variance": 0.15536756563420717
+          },
+          "one_side": {
+            "mean": 1.2626203136698613,
+            "variance": 0.16180627032511524
+          },
+          "one_after_meter": {
+            "mean": 1.2596387997657286,
+            "variance": 0.16233230674650836
+          },
+          "paired": {
+            "mean": 1.2864085300938588,
+            "variance": 0.1568897961065598
+          },
+          "opposite_statistic": 26.80451643061594,
+          "gain_statistic": 42.85660794005684
+        },
+        "F30": {
+          "given": {
+            "mean": 1.2961529789568225,
+            "variance": 0.1553673246521782
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 0.29070930049079
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 0.29070930049079
+          },
+          "paired": {
+            "mean": 1.2961529776040854,
+            "variance": 0.15536732485416396
+          },
+          "opposite_statistic": 1.1472992998111485e-06,
+          "gain_statistic": 4.589196786810384e-06
+        },
+        "F60": {
+          "given": {
+            "mean": 1.2961506924138768,
+            "variance": 0.15536756563407758
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 0.2907092569980125
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 0.2907092569980125
+          },
+          "paired": {
+            "mean": 1.2961506924138764,
+            "variance": 0.15536756563407758
+          },
+          "opposite_statistic": 6.166624804814882e-13,
+          "gain_statistic": 2.466649921925834e-12
+        }
+      }
+    },
+    "L1-7092": {
+      "signs": 41,
+      "score": 2.2084809169845796,
+      "difference_chi2": 9.28690930141584,
+      "zero_paths": 0,
+      "predictions": {
+        "ordinary": {
+          "given": {
+            "mean": 1.782530795203112,
+            "variance": 0.23277984511486938
+          },
+          "one_side": {
+            "mean": 1.724352630368072,
+            "variance": 0.24379326084744926
+          },
+          "one_after_meter": {
+            "mean": 1.7192837272927228,
+            "variance": 0.24479043697229622
+          },
+          "paired": {
+            "mean": 1.7654834178549699,
+            "variance": 0.23561756741288753
+          },
+          "opposite_statistic": 24.302083793125153,
+          "gain_statistic": 35.22217313253269
+        },
+        "F30": {
+          "given": {
+            "mean": 1.782531112165457,
+            "variance": 0.23277993929668103
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 0.4085955638728002
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 0.4085955638728002
+          },
+          "paired": {
+            "mean": 1.782531109788317,
+            "variance": 0.23277993967869992
+          },
+          "opposite_statistic": 9.563024227554996e-07,
+          "gain_statistic": 3.825209309209726e-06
+        },
+        "F60": {
+          "given": {
+            "mean": 1.7825307952032823,
+            "variance": 0.23277984511492003
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 0.4085955857301041
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 0.4085955857301041
+          },
+          "paired": {
+            "mean": 1.7825307952032814,
+            "variance": 0.23277984511492017
+          },
+          "opposite_statistic": 5.140034673949199e-13,
+          "gain_statistic": 2.05601386957957e-12
+        }
+      }
+    },
+    "L1-8092": {
+      "signs": 39,
+      "score": 2.5168257290215372,
+      "difference_chi2": 12.2404862884313,
+      "zero_paths": 0,
+      "predictions": {
+        "ordinary": {
+          "given": {
+            "mean": 2.18395270552994,
+            "variance": 0.2417941332240381
+          },
+          "one_side": {
+            "mean": 2.1198438771799584,
+            "variance": 0.25738362533219694
+          },
+          "one_after_meter": {
+            "mean": 2.1141819449874695,
+            "variance": 0.2588286807534685
+          },
+          "paired": {
+            "mean": 2.1652922850239946,
+            "variance": 0.24606753255407343
+          },
+          "opposite_statistic": 32.42526605648082,
+          "gain_statistic": 46.29175600001775
+        },
+        "F30": {
+          "given": {
+            "mean": 2.1839532530770125,
+            "variance": 0.24179400579235252
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 0.5205146933119633
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 0.5205146933119633
+          },
+          "paired": {
+            "mean": 2.1839532504828996,
+            "variance": 0.24179400637499088
+          },
+          "opposite_statistic": 1.2597072556683667e-06,
+          "gain_statistic": 5.038828511710442e-06
+        },
+        "F60": {
+          "given": {
+            "mean": 2.183952705530234,
+            "variance": 0.24179413322396998
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 0.5205148701995879
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 0.5205148701995879
+          },
+          "paired": {
+            "mean": 2.1839527055302326,
+            "variance": 0.24179413322397011
+          },
+          "opposite_statistic": 6.770806816745492e-13,
+          "gain_statistic": 2.70832272669805e-12
+        }
+      }
+    },
+    "L1-9092": {
+      "signs": 43,
+      "score": 2.528864760629257,
+      "difference_chi2": 14.748415101037958,
+      "zero_paths": 0,
+      "predictions": {
+        "ordinary": {
+          "given": {
+            "mean": 2.3259816115645195,
+            "variance": 0.23029799977307552
+          },
+          "one_side": {
+            "mean": 2.250123903761973,
+            "variance": 0.24989187600949947
+          },
+          "one_after_meter": {
+            "mean": 2.2434829870533437,
+            "variance": 0.25183248611944564
+          },
+          "paired": {
+            "mean": 2.303883161370848,
+            "variance": 0.23602763954287595
+          },
+          "opposite_statistic": 42.86816951258984,
+          "gain_statistic": 54.500803763245806
+        },
+        "F30": {
+          "given": {
+            "mean": 2.3259806689376714,
+            "variance": 0.23029811846806017
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 0.5791026680862085
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 0.5791026680862085
+          },
+          "paired": {
+            "mean": 2.3259806658621383,
+            "variance": 0.2302981192558604
+          },
+          "opposite_statistic": 1.5107291224253956e-06,
+          "gain_statistic": 6.0429157996430196e-06
+        },
+        "F60": {
+          "given": {
+            "mean": 2.325981611564013,
+            "variance": 0.23029799977313964
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 0.5791025633077036
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 0.5791025633077036
+          },
+          "paired": {
+            "mean": 2.325981611564011,
+            "variance": 0.2302979997731395
+          },
+          "opposite_statistic": 8.120025397600492e-13,
+          "gain_statistic": 3.248010159039998e-12
+        }
+      }
+    },
+    "L2-6093": {
+      "signs": 145,
+      "score": 7.1351914117389255,
+      "difference_chi2": 8.863976425459589,
+      "zero_paths": 0,
+      "predictions": {
+        "ordinary": {
+          "given": {
+            "mean": 7.528086266969034,
+            "variance": 0.851603140416821
+          },
+          "one_side": {
+            "mean": 7.325647764403158,
+            "variance": 0.8988999953335666
+          },
+          "one_after_meter": {
+            "mean": 7.320518625114467,
+            "variance": 0.9002943390019844
+          },
+          "paired": {
+            "mean": 7.509458987821502,
+            "variance": 0.855066072289133
+          },
+          "opposite_statistic": 16.114560898925642,
+          "gain_statistic": 35.92341735069151
+        },
+        "F30": {
+          "given": {
+            "mean": 7.528090023098974,
+            "variance": 0.8516025491262406
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 1.832986770085462
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 1.832986770085462
+          },
+          "paired": {
+            "mean": 7.528090020817934,
+            "variance": 0.8516025495413647
+          },
+          "opposite_statistic": 9.252429137127297e-07,
+          "gain_statistic": 3.700971439437724e-06
+        },
+        "F60": {
+          "given": {
+            "mean": 7.528086266971051,
+            "variance": 0.8516031404165041
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 1.8329867369816288
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 1.8329867369816288
+          },
+          "paired": {
+            "mean": 7.528086266971051,
+            "variance": 0.8516031404165072
+          },
+          "opposite_statistic": 4.973092970417153e-13,
+          "gain_statistic": 1.989237188166799e-12
+        }
+      }
+    },
+    "L2-7093": {
+      "signs": 134,
+      "score": 7.188226790132761,
+      "difference_chi2": 4.880556981364631,
+      "zero_paths": 0,
+      "predictions": {
+        "ordinary": {
+          "given": {
+            "mean": 6.69838158167947,
+            "variance": 0.6850983293750572
+          },
+          "one_side": {
+            "mean": 6.537343380759092,
+            "variance": 0.7245318475738018
+          },
+          "one_after_meter": {
+            "mean": 6.533263095679434,
+            "variance": 0.7256288373434969
+          },
+          "paired": {
+            "mean": 6.683611000193586,
+            "variance": 0.6880145965836441
+          },
+          "opposite_statistic": 8.857773013085607,
+          "gain_statistic": 19.783633553489253
+        },
+        "F30": {
+          "given": {
+            "mean": 6.698381131297046,
+            "variance": 0.6850985698008252
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 1.581055757259405
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 1.581055757259405
+          },
+          "paired": {
+            "mean": 6.698381129488835,
+            "variance": 0.6850985701512831
+          },
+          "opposite_statistic": 5.094635929285938e-07,
+          "gain_statistic": 2.037854253518695e-06
+        },
+        "F60": {
+          "given": {
+            "mean": 6.698381581679227,
+            "variance": 0.6850983293751871
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 1.5810556117066978
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 1.5810556117066978
+          },
+          "paired": {
+            "mean": 6.698381581679227,
+            "variance": 0.6850983293751909
+          },
+          "opposite_statistic": 2.7383185276480295e-13,
+          "gain_statistic": 1.0953274110591777e-12
+        }
+      }
+    },
+    "L2-8093": {
+      "signs": 145,
+      "score": 6.158340088493679,
+      "difference_chi2": 7.321206112255925,
+      "zero_paths": 0,
+      "predictions": {
+        "ordinary": {
+          "given": {
+            "mean": 6.02050186610891,
+            "variance": 0.7132618739841426
+          },
+          "one_side": {
+            "mean": 5.872971724606058,
+            "variance": 0.7585361454552917
+          },
+          "one_after_meter": {
+            "mean": 5.869210842252699,
+            "variance": 0.7597378297502668
+          },
+          "paired": {
+            "mean": 6.006985813264899,
+            "variance": 0.7167142372511212
+          },
+          "opposite_statistic": 13.347986727697517,
+          "gain_statistic": 29.66081241631637
+        },
+        "F30": {
+          "given": {
+            "mean": 6.020504008359923,
+            "variance": 0.7132617613388695
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 1.4418869882209138
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 1.4418869882209138
+          },
+          "paired": {
+            "mean": 6.020504006705563,
+            "variance": 0.713261761754822
+          },
+          "opposite_statistic": 7.641553690935048e-07,
+          "gain_statistic": 3.056621297405003e-06
+        },
+        "F60": {
+          "given": {
+            "mean": 6.020501866110061,
+            "variance": 0.7132618739840839
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 1.4418871546904872
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 1.4418871546904872
+          },
+          "paired": {
+            "mean": 6.02050186611006,
+            "variance": 0.7132618739840855
+          },
+          "opposite_statistic": 4.1072626838918807e-13,
+          "gain_statistic": 1.6429050735567004e-12
+        }
+      }
+    },
+    "L2-9093": {
+      "signs": 136,
+      "score": 7.530850502968019,
+      "difference_chi2": 6.187450358998444,
+      "zero_paths": 0,
+      "predictions": {
+        "ordinary": {
+          "given": {
+            "mean": 7.742486283097233,
+            "variance": 0.7636210742222777
+          },
+          "one_side": {
+            "mean": 7.542876542486594,
+            "variance": 0.8121956889317459
+          },
+          "one_after_meter": {
+            "mean": 7.537813805709444,
+            "variance": 0.8136151304746192
+          },
+          "paired": {
+            "mean": 7.724145057160627,
+            "variance": 0.7672167114733808
+          },
+          "opposite_statistic": 10.178506140973559,
+          "gain_statistic": 25.360921749252704
+        },
+        "F30": {
+          "given": {
+            "mean": 7.742484128940052,
+            "variance": 0.7636218230884849
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 1.8858517948601556
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 1.8858517948601556
+          },
+          "paired": {
+            "mean": 7.742484126694373,
+            "variance": 0.763621823520267
+          },
+          "opposite_statistic": 6.472495087302852e-07,
+          "gain_statistic": 2.588997913956839e-06
+        },
+        "F60": {
+          "given": {
+            "mean": 7.742486283096076,
+            "variance": 0.7636210742226804
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 1.885851625608867
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 1.885851625608867
+          },
+          "paired": {
+            "mean": 7.742486283096073,
+            "variance": 0.7636210742226827
+          },
+          "opposite_statistic": 3.478904805674333e-13,
+          "gain_statistic": 1.3915619222696978e-12
+        }
+      }
+    }
+  },
+  "groups": {
+    "L1": {
+      "score": 9.470204918980436,
+      "signs": 154,
+      "difference_chi2": 47.37693151538928,
+      "dof": 32,
+      "equal_upper_tail": 0.039214392071895185,
+      "predictions": {
+        "ordinary": {
+          "given": {
+            "mean": 7.588615804710219,
+            "variance": 0.8602395437461902,
+            "cantelli": 0.19548156920621845
+          },
+          "one_side": {
+            "mean": 7.356940724979864,
+            "variance": 0.9128750325142609,
+            "cantelli": 0.1697184728510337
+          },
+          "one_after_meter": {
+            "mean": 7.336587459099265,
+            "variance": 0.9177839105917187,
+            "cantelli": 0.16778169925302797
+          },
+          "paired": {
+            "mean": 7.521067394343671,
+            "variance": 0.8746025356163967,
+            "cantelli": 0.18713120663219282
+          },
+          "opposite_statistic": 126.40003579281175,
+          "opposite_tail": 0.9999999999996354,
+          "gain_gap_upper": 3.1271912869098273
+        },
+        "F30": {
+          "given": {
+            "mean": 7.588618013136964,
+            "variance": 0.8602393882092719,
+            "cantelli": 0.19548190994455522
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 1.798922225761762,
+            "cantelli": 0.019663854416152513
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 1.798922225761762,
+            "cantelli": 0.019663854416152513
+          },
+          "paired": {
+            "mean": 7.58861800373744,
+            "variance": 0.8602393901637152,
+            "cantelli": 0.19548190873058463
+          },
+          "opposite_statistic": 4.87403810066041e-06,
+          "opposite_tail": 7.398134042426622e-104,
+          "gain_gap_upper": 0.0010324249692862638
+        },
+        "F60": {
+          "given": {
+            "mean": 7.588615804711406,
+            "variance": 0.8602395437461072,
+            "cantelli": 0.19548156920640167
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 1.798922276235408,
+            "cantelli": 0.019663854957026328
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 1.798922276235408,
+            "cantelli": 0.019663854957026328
+          },
+          "paired": {
+            "mean": 7.588615804711401,
+            "variance": 0.8602395437461073,
+            "cantelli": 0.19548156920640092
+          },
+          "opposite_statistic": 2.6197491693110067e-12,
+          "opposite_tail": 3.589681003036991e-204,
+          "gain_gap_upper": 7.569094326018583e-07
+        }
+      }
+    },
+    "L2": {
+      "score": 28.012608793333385,
+      "signs": 560,
+      "difference_chi2": 27.253189878078587,
+      "dof": 32,
+      "equal_upper_tail": 0.7057449273463751,
+      "predictions": {
+        "ordinary": {
+          "given": {
+            "mean": 27.989455997854648,
+            "variance": 3.0135844179982985,
+            "cantelli": 0.999822153114374
+          },
+          "one_side": {
+            "mean": 27.278839412254904,
+            "variance": 3.194163677294406,
+            "cantelli": 0.8557519640245745
+          },
+          "one_after_meter": {
+            "mean": 27.260806368756043,
+            "variance": 3.1992761365703672,
+            "cantelli": 0.8498580330229645
+          },
+          "paired": {
+            "mean": 27.924200858440614,
+            "variance": 3.027011617597279,
+            "cantelli": 0.9974245775931067
+          },
+          "opposite_statistic": 48.49882678068232,
+          "opposite_tail": 0.9690693172601064,
+          "gain_gap_upper": 2.4604488078644438
+        },
+        "F30": {
+          "given": {
+            "mean": 27.989459291695994,
+            "variance": 3.0135847033544203,
+            "cantelli": 0.9998222037215215
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 6.741781310425937,
+            "cantelli": 0.008518286775275337
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 6.741781310425937,
+            "cantelli": 0.008518286775275337
+          },
+          "paired": {
+            "mean": 27.989459283706704,
+            "variance": 3.013584704967737,
+            "cantelli": 0.9998222035989175
+          },
+          "opposite_statistic": 2.8461113844651134e-06,
+          "opposite_tail": 1.3518551930375536e-107,
+          "gain_gap_upper": 0.0007889327703000788
+        },
+        "F60": {
+          "given": {
+            "mean": 27.989455997856414,
+            "variance": 3.0135844179984557,
+            "cantelli": 0.999822153114401
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 6.741781128987681,
+            "cantelli": 0.008518286547979665
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 6.741781128987681,
+            "cantelli": 0.008518286547979665
+          },
+          "paired": {
+            "mean": 27.98945599785641,
+            "variance": 3.0135844179984663,
+            "cantelli": 0.9998221531144009
+          },
+          "opposite_statistic": 1.5297578987631395e-12,
+          "opposite_tail": 6.559394398304927e-208,
+          "gain_gap_upper": 5.783961772463397e-07
+        }
+      }
+    },
+    "all": {
+      "score": 37.48281371231382,
+      "signs": 714,
+      "difference_chi2": 74.63012139346787,
+      "dof": 64,
+      "equal_upper_tail": 0.1709856978385581,
+      "predictions": {
+        "ordinary": {
+          "given": {
+            "mean": 35.578071802564864,
+            "variance": 3.8738239617444887,
+            "cantelli": 0.5163814062175893
+          },
+          "one_side": {
+            "mean": 34.63578013723477,
+            "variance": 4.107038709808667,
+            "cantelli": 0.33629412509968176
+          },
+          "one_after_meter": {
+            "mean": 34.597393827855306,
+            "variance": 4.117060047162086,
+            "cantelli": 0.33088135327609125
+          },
+          "paired": {
+            "mean": 35.44526825278429,
+            "variance": 3.901614153213676,
+            "cantelli": 0.48447963722701753
+          },
+          "opposite_statistic": 174.89886257349409,
+          "opposite_tail": 0.9999999999969328,
+          "gain_gap_upper": 2.5720628125919203
+        },
+        "F30": {
+          "given": {
+            "mean": 35.57807730483296,
+            "variance": 3.873824091563692,
+            "cantelli": 0.5163828573986748
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 8.5407035361877,
+            "cantelli": 0.0060422294210156005
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 8.5407035361877,
+            "cantelli": 0.0060422294210156005
+          },
+          "paired": {
+            "mean": 35.578077287444145,
+            "variance": 3.873824095131452,
+            "cantelli": 0.5163828530689515
+          },
+          "opposite_statistic": 7.720149485125523e-06,
+          "opposite_tail": 2.2433109436603605e-209,
+          "gain_gap_upper": 0.0008398950644136504
+        },
+        "F60": {
+          "given": {
+            "mean": 35.57807180256782,
+            "variance": 3.873823961744563,
+            "cantelli": 0.5163814062183691
+          },
+          "one_side": {
+            "mean": 0.0,
+            "variance": 8.54070340522309,
+            "cantelli": 0.006042229328922849
+          },
+          "one_after_meter": {
+            "mean": 0.0,
+            "variance": 8.54070340522309,
+            "cantelli": 0.006042229328922849
+          },
+          "paired": {
+            "mean": 35.57807180256781,
+            "variance": 3.8738239617445736,
+            "cantelli": 0.5163814062183679
+          },
+          "opposite_statistic": 4.1495070680741465e-12,
+          "opposite_tail": 0.0,
+          "gain_gap_upper": 6.157585447491902e-07
+        }
+      }
+    }
+  }
+}
