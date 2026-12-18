@@ -22,7 +22,7 @@ python -B -m pytest -q -W error model/candidate_laws/paired_seam/wilson
 ~~~
 
 The [source](source.py) uses the complete spheres at levels 1, 2 and
-3 from the [checked archives](../../reciprocal_seam_v5/preparations.json),
+3 from the [checked archives](../../common/preparations.json),
 release `20261203-electric-seams-v1`, seed 2026120113. The output
 gives each SHA-256, launch address, settings, frequencies and intervals.
 All records here are calculated on fresh preparations. The second

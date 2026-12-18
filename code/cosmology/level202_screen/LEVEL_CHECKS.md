@@ -8,7 +8,7 @@ For the uniform refinement, the number of cells is $20\,4^L$. Taking $L=202$, a 
 $$
  A_L=20\,4^L P_\star\ell_P^2,\qquad \Lambda_L=12\pi/A_L,\qquad H_{\Lambda,L}=c\sqrt{\Lambda_L/3}.
 $$
-At the stated calibration this yields $1.0708228\times10^{-52}\,\mathrm{m}^{-2}$ and $55.26745\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$. No measured vacuum rate enters this calculation. The original comparison used BAO and stellar ages to select the integer. The following retrospective checks leave the integer, cell area and horizon identification fixed. The latter identification remains a physical premise for Reciprocal Seam. If the proper area per cell can be divided by four on each refinement, every level gives the same total area and vacuum rate. [Level selection and unit calibration](../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex) · [Horizon calculation](discrete_spherical_refinement.py)
+At the stated calibration this yields $1.0708228\times10^{-52}\,\mathrm{m}^{-2}$ and $55.26745\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$. No measured vacuum rate enters this calculation. The original comparison used BAO and stellar ages to select the integer. The following retrospective checks leave the integer, cell area and horizon identification fixed. The latter identification is a physical premise of the model. If the proper area per cell can be divided by four on each refinement, every level gives the same total area and vacuum rate. [Level selection and unit calibration](../../../paper/tex_fragments/DISCRETE_SPHERICAL_CAPACITY.tex) · [Horizon calculation](discrete_spherical_refinement.py)
 
 ## Which integer do the measurements admit?
 

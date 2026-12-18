@@ -30,7 +30,7 @@ Eliminating the common \(k\) gives
 
 At \(r=7/8\) the coefficient is \(254/189\). A squared outer-to-inner
 clock ratio \(15/28\) therefore forces \(m=0\), by
-[Exterior.comparison and absence](../reciprocal_seam_v5/openwave/row_26/Exterior.lean).
+[Exterior.comparison and absence](../unison/proofs/openwave/row_26/Exterior.lean).
 This result depends on the exterior and calibration hypotheses.
 It does not exclude curvature of the background.
 

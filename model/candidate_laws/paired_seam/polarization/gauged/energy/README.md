@@ -57,7 +57,7 @@ python -B -W error -m pytest -q model/candidate_laws/paired_seam/polarization/ga
 
 The [report](__main__.py) gives preparations, observer addresses,
 local contrasts, predictions, controls and SHA-256 digests of the
-[wiring](../../../../reciprocal_seam_v5/preparations.json) from
+[wiring](../../../../common/preparations.json) from
 release `20261203-electric-seams-v1`, seed 2026120113. Only the
 geometry comes from those spheres. The probabilities come from
 the new rule below. There are no archived detector counts or

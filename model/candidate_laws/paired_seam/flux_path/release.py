@@ -5,7 +5,7 @@ from dataclasses import dataclass
 import networkx as nx
 import numpy as np
 
-from ...reciprocal_seam_v5.spheres import preparation
+from ...common.spheres import preparation
 from ..cell import weights
 from ..conversion import empty_reading
 from ..path import baseline_from_total, route

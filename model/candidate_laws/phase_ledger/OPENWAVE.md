@@ -1,6 +1,6 @@
 # Phase Ledger Law: OpenWave criteria audit
 
-Every row below is graded strictly on the Phase Ledger Law's own executable receipts ([receipt.json](receipt.json)), specification ([SPEC.md](SPEC.md)), and machine-checked proofs. No result transfers from `reciprocal_seam_v5` or `reciprocal_seam_v6` by ancestry. All expected upstream marks stay at `🚧` until full-sphere interacting runs and choice-ledger audits complete.
+Every row below is graded strictly on the Phase Ledger Law's own executable receipts ([receipt.json](receipt.json)), specification ([SPEC.md](SPEC.md)), and machine-checked proofs. No result transfers from another law by ancestry. All expected upstream marks stay at `🚧` until full-sphere interacting runs and choice-ledger audits complete.
 
 ## OW-01 Charge quantization
 Electric charges take integer multiples of $1/3$ on the five-mode CAR carrier $\Lambda^*(\mathbb{C}^3 \oplus \mathbb{C}^2)$ with exact $\ell = 0$ Ward conservation on the pure graph Laplacian ($J_0$ leak $< 10^{-26}$). Open: exclude separated fractional-charge excitations on full-sphere interacting dynamics.

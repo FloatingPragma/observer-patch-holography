@@ -42,15 +42,17 @@ and is not used for emphasis. There are no em-dashes anywhere, by rule.
 
 ## Where the claims come from
 
-The book tells the story of one law, [the reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md).
-Chapter 10 follows one repair and one journal on a sphere of 80 cells. Chapters 15 to 17 show how an
-observer turns the records on its patch of the surface into a ball of space, and the later chapters
-report what such observers measure about order, range, clocks, gravity, charges and the horizon. The
-[Collider](https://ldc.floatingpragma.ai/v5/?mode=world) shows the same records as a world to look at.
+The book tells the story of one law, [the Unison Arc law](../model/candidate_laws/unison/round_screen/README.md),
+the reference law of the model and the reference member of the Unison family of repair laws, the leading
+candidate family. Other laws are under investigation. Chapter 10 follows one pass and one
+journal on a sphere of 1,280 homes. Chapters 15 to 17 show how an observer turns the records on its patch
+of the surface into a ball of space, and the later chapters report what such observers record about order,
+fields, clocks and range, and which readings of gravity, charge and particles the records leave open. The
+[Collider](https://ldc.floatingpragma.ai/) is the simulator of the Unison Arc law.
 
 The papers keep apart what is proved, what is computed and what its makers supply. The law's
-[scorecard](../model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) lists what the law meets, and the
-[basis](../docs/BASIS.md#open-premises) lists the premises that wait on a measurement. Statements about experience and ethics rest on further steps named in the last chapters.
+[premises](../model/candidate_laws/unison/round_screen/README.md#what-the-premises-support) say what each
+result rests on, and the [basis](../docs/BASIS.md#open-premises) lists the premises that wait on a measurement. Statements about experience and ethics rest on further steps named in the last chapters.
 
 [Chapter 29](30-chapter-29.md#counting-the-sphere-from-inside) explains why the sphere has 202 splits:
 the band of galaxy distances and stellar ages that admits only that level, and what is measured first.

@@ -112,10 +112,16 @@ statement.
 A triangle of a million cells, \(k=10\), that starts with doubles only in an empty neighbourhood keeps a mean load above \(1.997\)
 after the pass: a surplus stays. The uniformity is put in by hand, since every cell draws its load with the same odds, and the
 pattern is of the wrong kind: over a factor of a thousand in size the unevenness of the loads falls a thousandfold, that of the sky by
-an eighth. On the archived cut of the level 202 sphere, the
-\(292{,}008{,}385\) cells within \(13{,}952\) steps of observer 0, the pass makes \(11{,}779{,}822\) strict repairs and leaves
-\(5{,}019{,}099\) strict comparisons open; \(71{,}534{,}086\) ties keep their placement and \(71{,}538{,}184\) exchange
-it~\cite{ophExecutable}. \tagRecorded\ The ties are fair coins. They add chance to each record and no correlation across a region.
+an eighth.
+
+The executable model runs the Unison Arc law~\cite{ophExecutable}. It serves every contact once per pass and moves at most one
+unit across it \tagModel, so the theorem holds for each of its passes, and \(T\) passes change \(\bar n\) by at most
+\(3T/2^k\). Its repair settles almost surely, with no deterministic bound on \(T\)~\cite{ophUnisonArc}, and a region keeps its
+surplus while its side \(2^k\) is long against the number of passes. The Unison Arc law is the reference law, and other laws
+are under investigation. The final law, the one that unifies the theory and discharges all premises, has not been found. When
+the loads of a contact differ by one, the spare unit goes to the cell with the higher of two noisy readings, whose contrast is
+pure noise, so a fair coin places it \tagModel. These coins add chance to each record. Inside a region they leave the total load
+unchanged, so they tie distant regions together only through their rims.
 
 \section{Agreement travels, it does not jump}
 \label{sec:news}
@@ -148,15 +154,13 @@ are contacts in between~\cite{ophConsensus}; an observer holding readings from \
 at most \(2r\) steps, so \(2r\ge3\cdot2^L\).
 \end{proof}
 
-For the level 202 sphere \(3\cdot2^{202}\) is \(1.9\cdot10^{61}\). On the complete spheres of levels \(1\) to \(4\), \(8\) and \(10\)
-observer 0 receives the last cell at versions \(11\), \(24\), \(48\), \(95\), \(1{,}535\) and \(6{,}143\) of its journal, each above
-\(3\cdot2^L\). On the archived cut it holds \(284{,}099{,}809\) readings at its last exact version, \(13{,}952\), and seven named
-observers agree on the first readings of \(152{,}773{,}440\) cells~\cite{ophExecutable}. \tagRecorded\ The agreement is perfect, and
-the readings are as random as drawn: two regions that each report a fair coin agree on every histogram whether they share one coin or
-toss two. A repair adds a correlation of its own across one contact: on fresh
-copies of \(352\) archived pairs of unlike singles, the first pair, asked at visit \(257\) whether its charge has changed, says yes in
-\(76.67\) percent of undisturbed copies and in \(49.97\) percent once its order has been copied~\cite{ophExecutable}. \tagPrepared\
-Such a correlation spans one contact and gives no exponent in the wave number, so the pattern is left to a law of the screen.
+For the level 202 sphere \(3\cdot2^{202}\) is \(1.9\cdot10^{61}\). On every settled sphere of the Unison Arc law, at levels
+\(0\) to \(4\), a version reaches another cell exactly as many versions after it was written as the two cells are contacts apart,
+and all receivers agree on one history~\cite{ophUnisonArc}. \tagRecorded\ Agreement copies readings and adds no pattern: two
+regions that each report a fair coin agree on every histogram whether they share one coin or toss two. A repair adds a
+correlation of its own, since a fair coin gives the two cells of one contact opposite load changes \tagModel. Such a
+correlation ties the two ends of one contact and gives no exponent in the wave number, so the pattern is left to a law of the
+screen.
 
 \section{The law of the screen}
 \label{sec:maxent}
@@ -281,9 +285,10 @@ area to vacuum is the horizon relation of Gibbons and Hawking.
 The screen of \(N=20\cdot4^{202}\) cells has a fixed size, and it bounds the world that every observer reconstructs from it: it is
 the observers' horizon. A horizon of area \(A\) has \(\Lambda=12\pi/A\), so the area of the screen fixes the vacuum density,
 \(\Lambda=12\pi/(NP\lP^2)\)~\cite{ophVacuum}. Observers read this horizon as de Sitter space once they hold a ruler and
-a clock; the volume each of them reconstructs grows, and in simulated continuations a clock
-written from their own paired records runs at the static de Sitter rate~\cite{ophCMB}. That this ruler and clock are
-independent instruments awaits a formal proof~\cite{ophVacuum}. Astronomers quote
+a clock; the volume each of them reconstructs grows, and a clock written from their own paired answers runs at the static
+de Sitter rate~\cite{ophCMB}. On a settled sphere of the Unison Arc law five round trips between two cells fit a de Sitter
+echo law and a constant travel time alike, so the records do not select the clock~\cite{ophUnisonArc}. That this ruler and
+clock are independent instruments awaits a formal proof~\cite{ophVacuum}. Astronomers quote
 \(\Omega_\Lambda h^2=c^2\Lambda/(3H_{100}^2)\), with \(h=H_0/H_{100}\) and \(H_{100}=100\kms\).
 
 \begin{proposition}[The product without the area]
@@ -404,9 +409,11 @@ test adds one relation, \((1-n_s)\,\Omega_\Lambda h^2=K\), which the standard mo
 
 \section{What is proved, and what remains}
 
-Repair and the exchange of journals cannot replace an inflaton: this is proved for the model. The remaining link is a measured map from
-the settled loads or journals of a large region to a strength of the ripples for every size, showing one factor per doubling with the
-rate \(P/48\), or none. Until then the law of Section~\ref{sec:slope} is a supplied piece.
+Repair and the exchange of journals cannot replace an inflaton: on the Unison Arc law this is proved for every region whose
+rim is long against the number of passes. The remaining link is a measured map from the settled loads or journals of a large
+region to a strength of the ripples for every size, showing one factor per doubling with the rate \(P/48\), or none. Until
+then the law of Section~\ref{sec:slope} is a supplied piece. The final law, the one that unifies the theory and discharges all
+premises, has not been found.
 
 \section*{Where to check each step}
 
@@ -418,8 +425,10 @@ step & kind & source\\
 \midrule
 \endhead
 Theorems~\ref{thm:rim}, \ref{thm:news}, \ref{thm:oph-screen-maxent} and Proposition~\ref{prop:shell} & proved & this paper, using~\cite{ophConsensus}\\
-last cells, levels 1 to 10; the pass and the readings on the cut; pair release & recorded, prepared & \cite{ophExecutable},
-\lawref{cloud/RESULTS.md}{run counts}, \lawref{research/holography/receivers/README.md}{receivers}\\
+each contact served once per pass; a fair coin for every spare unit & model & \lawref{SPEC.md}{specification}\\
+journals are balls of contacts on the settled spheres of levels 0 to 4; five round trips & recorded &
+\lawref{round_screen/spectra/README.md}{twenty settled spheres}, \lawref{round_screen/RADAR.md}{round trips},
+\cite{ophUnisonArc}\\
 Theorem~\ref{thm:slope}; \(n_s=1-P/48\), half the supplied rate & proved, Lean &
 \leanref{ObserverPatchHolography/EinsteinBranch/EdgeCenterTiltCocycle}{SurvivalCocycle.\allowbreak u\_eq\_exp},
 \leanref{ObserverPatchHolography/EinsteinBranch/EdgeCenterTiltCocycle}{edgeCenter\_tilt}\\
@@ -456,8 +465,11 @@ Protocol: The Fixed-Point Computation That Implements Physics}.
 \href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2083/paper/reality_as_consensus_protocol.pdf}{PDF}.
 
 \bibitem{ophExecutable} B.~M\"uller, M.~Poneder, J.~Kim, D.~A.~Friedman and B.~de La Fourni\`ere (2026). \emph{An Executable Observer for Observer
-Patch Holography: The Reciprocal Seam Law, Agreed Journals and What Observers Measure}.
-\href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2083/paper/executable_observer_construction.pdf}{PDF}.
+Patch Holography: The Unison Arc Law, Agreed Journals and What Observers Measure}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/blob/main/paper/executable_observer_construction.pdf}{PDF}.
+
+\bibitem{ophUnisonArc} \emph{The Unison Arc law: specification, runs and observer records}.
+\href{https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison/round_screen}{Law and runs}.
 
 \bibitem{ophVacuum} B.~M\"uller (2026). \emph{The Cosmological Vacuum of a Fixed Screen}.
 \href{https://github.com/FloatingPragma/observer-patch-holography/blob/r2083/cosmology/oph_cosmological_vacuum_and_structure_formation.pdf}{PDF}.

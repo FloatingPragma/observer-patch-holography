@@ -6,7 +6,7 @@ and two weak singles, the five-level code H = C^3 + C^2. Hush's charges on them,
 port service. The cell is an echosahedron: twelve ports at the corners of an icosahedron.
 An observer pulses port p of a held single by U_p(t) = exp(i t H_p), with H_p the colour
 projector along the port's direction minus the weak projector along the twisted direction
-(the service of the reciprocal seam cell, `reciprocal_seam_v5.base.cell.port_service`).
+(the port service of the twelve-port cell, `common.cell.port_service`).
 
 The gauge paper's theorem "Twelve answers are the Standard Model algebra" needs four
 conditions: the answers D(a) = i sum_p a_p H_p are faithful, reversible and closed, and
@@ -25,7 +25,7 @@ from itertools import permutations
 
 import numpy as np
 
-from ..reciprocal_seam_v5.base.cell import oriented_cell_frames, port_service
+from ..common.cell import oriented_cell_frames, port_service
 from .matter import LOAD, Q
 
 CODE = [1, 2, 3, 4, 5]  # Hush labels of the singles: three colours, upper weak, lower weak

@@ -28,7 +28,7 @@ interaction and tests which local rates observers can recover.
 
 These are finite implications and calculated probabilities. The
 [report](__main__.py) gives the SHA-256 of each wiring archive from
-[release 20261203-electric-seams-v1](../../../reciprocal_seam_v5/preparations.json),
+[release 20261203-electric-seams-v1](../../../common/preparations.json),
 seed 2026120113. It separates whole-sphere bounds from exact reductions
 on one contact and a pentagon. All preparations are new. No archived
 detector or Collider run measured this law.

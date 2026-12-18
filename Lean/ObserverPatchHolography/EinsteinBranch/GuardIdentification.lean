@@ -7,7 +7,7 @@ electronics on matched preparations. The third bank conditions the guard
 on a single with its ordinary colour weights. The native opening census
 supplies the conditional guard weights used below. -/
 
-namespace OPH.ReciprocalSeam.GuardReconstruction
+namespace OPH.GuardReconstruction
 noncomputable section
 
 /-- Mix the signed readings on ordinary single and extreme guard openings. -/
@@ -215,4 +215,4 @@ assert_no_sorry fair_sign_blindness
 assert_no_sorry blind_error_floor
 
 end
-end OPH.ReciprocalSeam.GuardReconstruction
+end OPH.GuardReconstruction

@@ -10,7 +10,7 @@ from scipy.sparse import csr_matrix
 from scipy.sparse.linalg import expm_multiply
 
 from model.candidate_laws.phase_ledger import evaluate_law, law, pipeline, search
-from model.candidate_laws.reciprocal_seam_v5 import spheres
+from model.candidate_laws.common import spheres
 
 HERE = Path(__file__).resolve().parent
 

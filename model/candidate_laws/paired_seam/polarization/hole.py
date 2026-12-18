@@ -6,7 +6,7 @@ from math import sqrt
 import numpy as np
 from scipy.sparse.linalg import expm_multiply
 
-from ...reciprocal_seam_v5.base.cell import port_service
+from ...common.cell import port_service
 from ..reader import Band
 from .experiment import REFERENCE_STEP
 from .readout import trace

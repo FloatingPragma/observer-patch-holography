@@ -26,7 +26,7 @@ python -B -W error -m pytest -q model/candidate_laws/paired_seam/polarization/ga
 The [report](__main__.py) gives each archive SHA-256, the appointments
 used to generate the counts, every input to the [reader](reader.py),
 the inferred intervals and the withheld predictions. The
-[deposited spheres](../../../../reciprocal_seam_v5/preparations.json)
+[deposited spheres](../../../../common/preparations.json)
 supply wiring and ballots only, release
 `20261203-electric-seams-v1`, seed 2026120113.
 

@@ -1,7 +1,7 @@
 """Registration of the Cadence Law candidate."""
 from __future__ import annotations
 
-from model.candidate_laws.reciprocal_seam_v5.base import hand
+from model.candidate_laws.common import hand
 from model.executable_model.carrier import CELL_SEAMS
 
 from . import NAME

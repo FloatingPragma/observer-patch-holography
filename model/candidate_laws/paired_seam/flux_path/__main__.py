@@ -3,7 +3,7 @@
 from dataclasses import asdict
 import json
 
-from ...reciprocal_seam_v5.spheres import PINS
+from ...common.spheres import PINS
 from ..cell import weights
 from ..conversion import read, trial
 from ..sector import Law

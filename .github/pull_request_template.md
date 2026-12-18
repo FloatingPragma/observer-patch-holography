@@ -1,6 +1,6 @@
 ## Row
 
-Row ID from model/candidate_laws/reciprocal_seam_v5/SCORECARD.md, or the issue this pull request answers (#1033 audit, #1078 obstruction search):
+The premise of the [Unison Arc law](../model/candidate_laws/unison/round_screen/README.md) or the OpenWave row that this pull request addresses, or the issue it answers (#1033 audit, #1078 obstruction search):
 
 ## Evidence
 
@@ -26,7 +26,7 @@ Approaches that did not work:
 
 ## Checks
 
-- [ ] `python -m model evaluate --check` passes
+- [ ] `python -m model` settles the reference runs again and matches the stored records
 - [ ] `python tools/check_links.py` passes
 - [ ] No outcome is put in by hand, and every calibration has declared provenance
 - [ ] Every status change follows from the evidence above

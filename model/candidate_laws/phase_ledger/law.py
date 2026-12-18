@@ -47,7 +47,7 @@ from operator import index
 
 import numpy as np
 
-from model.candidate_laws.reciprocal_seam_v5 import spheres
+from model.candidate_laws.common import spheres
 from model.executable_model.carrier import CELL_SEAMS
 
 # Frozen dimensionless law constants (zero masses, mixing angles, or geometry inputs).

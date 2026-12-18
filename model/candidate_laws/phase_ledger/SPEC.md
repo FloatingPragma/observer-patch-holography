@@ -12,7 +12,7 @@ No separate Phase-2 Hamiltonian, no Voronoi circumcenter embedding, no added tan
 
 ## Cell and exterior carrier
 
-Each cell is the booked 12-port, 30-seam icosahedral holder (`model/executable_model/carrier.py`, `model/candidate_laws/reciprocal_seam_v5/base/hand.py`), satisfying all A1 boundary packet requirements (`Lean/ObserverPatchHolography/CoreAxioms.lean`): 12 ports, 30 seams, 20 coherently oriented triangular faces, all 60 proper rotations of $A_5$, and a Hermitian local port generator whose first gap above the ground level is a triplet.
+Each cell is the booked 12-port, 30-seam icosahedral holder (`model/executable_model/carrier.py`), satisfying all A1 boundary packet requirements (`Lean/ObserverPatchHolography/CoreAxioms.lean`): 12 ports, 30 seams, 20 coherently oriented triangular faces, all 60 proper rotations of $A_5$, and a Hermitian local port generator whose first gap above the ground level is a triplet.
 
 On each cell, the exterior matter register is the 32-dimensional five-mode CAR exterior algebra $\Lambda^*(\mathbb{C}^3 \oplus \mathbb{C}^2)$ in the $\bar{5} = (\bar{3}, 1)_{+1/3} \oplus (1, 2)_{-1/2}$ representation of $(SU(3) \times SU(2) \times U(1))/\mathbb{Z}_6$:
 

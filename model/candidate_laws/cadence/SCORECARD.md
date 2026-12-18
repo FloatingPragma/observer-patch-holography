@@ -78,7 +78,7 @@ The self-reference hypothesis identifies our universe with the level 202 echosah
 
 ## OpenWave empirical criteria
 
-The 31 published OpenWave criteria read strictly on the Cadence Law. No result transfers from v5, v6 or phase_ledger by ancestry. All expected upstream marks stay at 🚧.
+The 31 published OpenWave criteria read strictly on the Cadence Law. No result transfers from another law by ancestry. All expected upstream marks stay at 🚧.
 
 0 demonstrated, 7 partial and 24 open of 31. Forecast: 31 without credit (🚧). Only the OpenWave maintainers award marks.
 

@@ -11,16 +11,19 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 ## The model
 
 ```sh
-python -m model                                                     # the law against its stored readings
-python -m model --full                                              # add the four complete small spheres
-python -m model --level 1 --observer 0                              # the journal of observer 0 on 80 cells
+# the reference law: its tests, then a fresh settlement of a sphere of 1,280 homes
+python -m pytest -q model/candidate_laws/unison
+python -B -m model.candidate_laws.unison.round_screen.spectra.campaign 3 1804 /tmp/arc-repeat
 python -m model cosmology                                           # the values that follow from 202 splits
-python -m pytest -q -n auto --dist loadfile model                   # every test of the law and its readings
+python -m pytest -q -n auto --dist loadfile model                   # every test of the laws and their readings
 ```
 
-The [law's page](model/candidate_laws/reciprocal_seam_v5/README.md) explains the law, and each
-folder of readings holds its counts, the program that produced them and a test. The level 202
-records are 292 million cells. [How to download and check them](docs/research/LSS202_DATA.md).
+The [Unison Arc law](model/candidate_laws/unison/round_screen/README.md) is the reference law of
+the model, and other laws are under investigation. The final law, the one that unifies the theory
+and discharges all premises, has not been found. The search for that law is work in progress. The
+law's page explains it, and each folder of readings holds its counts, the program that produced
+them and a test. The published runs settle twenty complete spheres of 20 to 5,120 homes.
+[How to download and check them](docs/research/LSS202_DATA.md).
 
 ## The calculations behind the papers
 

@@ -4,7 +4,7 @@ from math import isfinite
 
 import numpy as np
 
-from .....reciprocal_seam_v5.spheres import PINS
+from .....common.spheres import PINS
 from ....wilson.geometry import load_sphere
 from ...law import Law, hopping
 from ...selection import check_cuts

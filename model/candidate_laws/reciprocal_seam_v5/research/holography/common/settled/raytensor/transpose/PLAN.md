@@ -1,9 +1,0 @@
-# A radius test without a programmed direction
-
-**2a · Before new counts.** On v5 World fork 204 use the [eight enrolled homes](../../scatter/README.md). The first three 64-round scatter words, all four stationary pilot words and the idle word are fixed. An algebra check of these words motivated the experiment. On fresh simulated preparations read three terminal sign comparisons and predict a **single D hit** after the word, a fixed signed reversal of the four pairs and the reversed list. Do not choose a radial sign or use a radius to steer the apparatus. Count assembly and preparation failures and every terminal position. Compare the independent D counts with the angle prediction and with a control using the adjoint in place of the transpose. Use seed 202612171552 and $2^{26}$ offers per bank.
-
-**2a · Clock check.** Use only terminal D and fresh fair transverse comparisons for the stopping rule. Check disagreement frequency and the reciprocal number of completed clock cycles per opportunity against the sign prediction. Cap the actual check at 512 opportunities and count unfinished cycles. Use $2^{18}$ cycles per word. Check the same quadratic identity on the 65,536 finite proposals of the sky walk. Charge preparation attempts separately.
-
-**2b · Conditional inference.** Establish the exact finite clock law and what the continuing survey samples in the specified order of limits. Keep the [coincidence apparatus](../coincidence/README.md), receipt matching, angular calibration and conversion to proper duration separate.
-
-**Finite catalogue check added after the first counts.** For the same frozen 65,536-word sample, evaluate the exact finite conditional duration and disagreement law at caps 512 and 8192. Compare the occupancy and disagreement-stopped second radial moments and two distinct constructions of a mark. The agreement of the two reference probabilities is an assertion about a limit. Use no empirical clock clipping in this check.

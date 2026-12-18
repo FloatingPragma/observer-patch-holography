@@ -1,1 +1,0 @@
-Seven receivers recover the same radii on a supplied nine-site guide. The neutral preparation has a positive centre and two negative shells. Its rim is positive. Recording a neighbouring link sign reverses the centre. The preparation and companion are supplied. The identities and neutron–proton mass order remain open.

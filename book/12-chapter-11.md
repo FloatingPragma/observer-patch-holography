@@ -16,7 +16,7 @@ A second experiment used a hundred and fifty students and one film of a multiple
 
 Loftus and Palmer called the paper "Reconstruction of Automobile Destruction". Nobody in those rooms was lying, and nobody was playing back a stored recording. Each of them was assembling an account out of the material available, and the material available included the verb.
 
-Chapter ten showed that every order of service leaves every observer the same finished journal, and every order that respects the sealed priority leaves the same units in the same cells. That settles the schedule. It says nothing about what any patch is holding when the work is done. Each finishes holding its own state, visible to nobody else, connected to the rest through what crosses its seams. So what do they end up holding in common, and how much of the world does it pin down?
+Chapter ten showed that every order of service that respects the sealed priority leaves every observer the same finished journal and the same units in the same homes. That settles the schedule. It says nothing about what any patch is holding when the work is done. Each finishes holding its own state, visible to nobody else, connected to the rest through what crosses its seams. So what do they end up holding in common, and how much of the world does it pin down?
 
 ## The list everybody can check
 

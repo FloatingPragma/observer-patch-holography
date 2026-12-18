@@ -19,7 +19,7 @@ python -B -m pytest -q -W error model/candidate_laws/paired_seam
 ~~~
 
 The output gives the input digests, count tables, forecasts and errors.
-The [deposited small spheres](../../reciprocal_seam_v5/preparations.json)
+The [deposited small spheres](../../common/preparations.json)
 supply wiring, enrollment flags and priority ballots, seed 2026120113,
 release `20261203-electric-seams-v1`. The loader checks the archive SHA-256
 on each level. The preparations below replace the stored loads and fields.

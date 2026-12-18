@@ -60,7 +60,7 @@ At rest every cell holds one single, so every cell carries the five-level code C
 | Closed | commutators stay in a span of dimension 12 |
 | Every turn an answer | all 60 turns are realized on the code, error 1.1 × 10⁻¹⁵ |
 
-The equal push is diag(4, 4, 4, −6, −6), as in the paper's [table](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L519). The theorem then gives the algebra u(1) ⊕ su(2) ⊕ su(3), and the pulses generate (SU(3) × SU(2) × U(1))/ℤ₆ on the code ([group on the code](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L629)). An observer who reads a held single after the twelve pulses tells all twelve ports apart: from a mixed single the 24 readings span 11 directions beyond their mean. The pulses are the observers' instrument on a held single, as in the reciprocal seam law.
+The equal push is diag(4, 4, 4, −6, −6), as in the paper's [table](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L519). The theorem then gives the algebra u(1) ⊕ su(2) ⊕ su(3), and the pulses generate (SU(3) × SU(2) × U(1))/ℤ₆ on the code ([group on the code](../../../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.tex#L629)). An observer who reads a held single after the twelve pulses tells all twelve ports apart: from a mixed single the 24 readings span 11 directions beyond their mean. The pulses are the observers' instrument on a held single.
 
 ## The record budget
 

@@ -84,29 +84,32 @@ Model.
 
 In part, and the line is sharp.
 
-- **Put in:** twelve ports, the cell's symmetry, five inner levels and the table of
-  seven labels with their charges.
+- **Put in:** twelve ports, the cell's symmetry and five inner levels. On the reference
+  law, the [Unison Arc law](../model/candidate_laws/unison/round_screen/README.md), each
+  home's private hand has a five-level implementation whose twelve port controls are
+  declared: every load change turns it by an element of SU(3) × SU(2) built from the
+  twelve generators.
 - **Comes out:** if the twelve answers are faithful, can be undone, close among
   themselves and turn with the cell, their algebra is su(3) ⊕ su(2) ⊕ u(1) and no
   other. Nothing about quarks or weak decays enters the proof.
-- **Recorded:** on the level 202 sphere the twelve answers are independent. Their
-  clicks are draws of the stated detector on the recorded cells.
+- **Open:** no record of the reference law forces the twelve port controls or a
+  propagating gauge field.
 
-The charges of the labels are declared, so no statement about charge values counts as
-a result. [Gauge paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)
+[Gauge paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
+[Five-level hand](../model/candidate_laws/unison/ports/README.md)
 
 ## 6. Where is the electron?
 
-Unidentified. The records contain lasting excitations with charge, a colour triplet
-and a weak doublet, and pairs whose free exchange an observer can tell from a copied order. Calling
-one of them the electron takes its spin, its motion and its response to light, read
-by observers in the reconstructed space. The
-[Standard Model table](https://ldc.floatingpragma.ai/v5/standard-model.html) shows
-which readings exist for each particle.
+Unidentified. Among the records of the reference law we do not detect the measured
+particle spectrum, and no excitation is identified with the electron, a quark or the
+photon. Calling a pattern the electron takes its spin, its motion and its response to
+light, read by observers in the reconstructed space. Other laws are under
+investigation. The final law, the one that unifies the theory and discharges all
+premises, has not been found. The search for that law is work in progress.
 
 The algebra also leaves the global form of the group open. It is
-(SU(3) × SU(2) × U(1))/ℤ₆ on the five-level code. Loops and fluxes on the law's own
-records select it for the model.
+(SU(3) × SU(2) × U(1))/ℤ₆ on the five-level code, which is declared, and no record of
+the reference law selects it.
 
 ## 7. How can a surface hold three dimensions of space?
 
@@ -114,16 +117,17 @@ The surface field has two channels: its value, and how it changes across the
 surface. For the free field a theorem shows that both channels on a patch rebuild the
 field inside a ball, so the third direction is a property of the surface records.
 
-On the level 202 records each observer keeps one count and three coordinates. An exact
-change of observer returns all 1,069,414,080 counts of seven observers, and the order
-of 86,527 events, with its direct answers withheld, takes three dimensions of space
-in the tested family of charts.
+On the reference law the two channels of the round field carry a conditional 3+1D
+scalar continuation, under an ordered quiet Gaussian field, isotropic response and
+regular latitude profiles. This is a calculation, and the depth it gives is a
+prediction that no observer has read.
 
-Two limits belong to this answer. The coordinates come with a choice: the separation
-of two receivers can lie anywhere from 2 to 837 local units with the same counts, and
-one two-way light comparison would fix it. And the two channels have been read for the
-declared field, while their reading on the law's own histories is the open link.
-[Holographic reconstruction](../model/candidate_laws/reciprocal_seam_v5/research/holography/README.md)
+Two limits belong to this answer. On one settled sphere of 1,280 homes, home 0 sends
+five probes and home 15 answers each on receipt. On a proposed logarithmic clock the
+five round trips fit a de Sitter echo law closely. Each trip also takes exactly six
+ordinary writes, and a constant travel time fits them as well, so the records do not
+select the clock. And the continuation assumes the quiet field that it extends.
+[Conditional decoder](../model/candidate_laws/unison/round_screen/BULK.md)
 
 ## 8. Does a grid of cells break relativity?
 
@@ -144,12 +148,11 @@ The implication is derived. If the information in a small ball fills its boundar
 entropy and area balance at fixed volume, then more entropy means less boundary. Read
 in ten frames, that balance is the linearized Einstein equation.
 
-The inputs of that implication are read in calibrated form. On prepared continuations
-of the level 202 records the forecast contraction is −0.096757 and an independent
-survey reads −0.097548. The unit of area is set by Newton's constant and the clock by
-a stated rule, so these readings test the form of the law and give no value for
-Newton's constant. An area survey and an independent clock on the source's own events
-would turn the calibrated reading into a measured one.
+Its inputs are open on the reference law. The balance of entropy and area has not been
+read on its records, and the records fix neither a physical clock nor the choice of de
+Sitter over a static alternative. The unit of area is set by Newton's constant, so a
+reading of the balance would test the form of the law and give no value for Newton's
+constant.
 
 ## 10. Where are the Big Bang and cosmic time?
 
@@ -193,8 +196,8 @@ A separate question is whether the equation fixes the coupling by itself. Two de
 maps give the inverse values 136.99484 and 137.03566, against the measured 137.03600.
 The closer one contains a declared quark term, and with measured hadronic data in its
 place the result is 136.383, which excludes the measured value. So the equation is no
-derivation of the coupling. The missing link is a reading of the long-distance response
-of the seam charge. [Fine-structure paper](../extra/fine_structure_constant_derivation.pdf)
+derivation of the coupling. The missing link is a reading of the coupling from the law's
+own records. [Fine-structure paper](../extra/fine_structure_constant_derivation.pdf)
 
 ## 14. Bell's theorem rules out a classical program, does it not?
 
@@ -202,12 +205,13 @@ It rules out local programs whose hidden records fix all answers in advance. Com
 records of the model are of that kind: they obey the bound 2, and the loophole-free Bell
 experiments reject them as a description of entangled particles.
 
-The law holds more than committed records. A strict repair leaves its two placements
-with opposite amplitudes until somebody records which one occurred. For such states the
-quantum rules are proved on finite record algebras: probabilities are traces, distant
-observers cannot signal, and the bound is 2√2, which one state attains. A Bell test on
-the law's own pairs needs settings chosen late and in private, a detector that compares
-phases, and records committed at both ends. It has not been made.
+The law holds more than committed records. Each home of the reference law keeps a
+private two-level hand whose phase advances with every version it commits, and the hand
+is read sharply only when the home's exchanges moved load. For such states the quantum
+rules are proved on finite record algebras: probabilities are traces, distant observers
+cannot signal, and the bound is 2√2, which one state attains. A Bell test on the law's
+own records needs settings chosen late and in private, a detector that compares phases,
+and records committed at both ends. It has not been made.
 [Finite event algebras](../extra/machine_checked_finite_event_algebras.pdf)
 
 ## 15. Can finite cells carry a quantum field?
@@ -219,6 +223,12 @@ precision, and on finer screens the modes, pulses and ground state of the declar
 field step approach those of a free wave in 2+1 dimensions, with stated errors. The
 continuum is the limit that describes the readings.
 [Screen paper](../paper/screen_microphysics_and_observer_synchronization.pdf)
+
+On one settled sphere of the reference law the exact probabilities of 1,152 recorded
+readings differ from those of measurements on a calibrated 2+1D quantum field by at most
+0.00645 in total variation. This is a calculation, conditioned on the recorded loads, and
+the same probabilities also admit a classical Gaussian realization.
+[Joint law](../model/candidate_laws/unison/round_screen/FIELD.md)
 
 ## 16. Does an observer have to be conscious, and where is layer 2?
 

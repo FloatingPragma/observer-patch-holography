@@ -7,10 +7,14 @@ claims. These artifacts let a reader recompute the
 finite and numerical parts, inspect their inputs, and see which physical bridge
 each result requires.
 
-The reference law of the executable model is the
-[reciprocal seam law](../model/candidate_laws/reciprocal_seam_v5/README.md). This directory
-contains supporting component calculations; their source-specific hypotheses
-are stated individually.
+The [Unison family](../model/candidate_laws/unison/README.md) of repair laws is the leading
+candidate family. Its reference member is the
+[Unison Arc law](../model/candidate_laws/unison/round_screen/README.md), which the executable model
+runs. In these laws observers reconstruct a quantum field from their own records, and a
+reconstruction of de Sitter space with gravity has been shown only conditionally. Other laws are
+under investigation, and the final law, the one that unifies the theory and discharges all
+premises, has not been found. The search for it is work in progress. This directory contains
+supporting component calculations; their source-specific hypotheses are stated individually.
 
 The strongest artifacts are small and exact: finite repair checks, the
 twelve-port coefficient algebra, exterior Standard Model branching, anomaly
@@ -23,7 +27,7 @@ the theorem or physical carrier named by that branch.
 
 | Surface | What to inspect |
 | --- | --- |
-| [`../model/candidate_laws/reciprocal_seam_v5/`](../model/candidate_laws/reciprocal_seam_v5/README.md) | The executable model: the reciprocal seam law, its observer journals, the holographic reconstruction and the Level 202 archive |
+| [`../model/candidate_laws/unison/round_screen/`](../model/candidate_laws/unison/round_screen/README.md) | The executable model: the Unison Arc law, its settled reference spheres and the journals that named homes receive |
 | [`../model/candidate_laws/contrast_memory_spherical_v1/`](https://github.com/FloatingPragma/observer-patch-holography/blob/archive-2026-12-17/model/candidate_laws/contrast_memory_spherical_v1/README.md) | The contrast-memory comparison law: the binding theorem, particle stability on agreed records, bound objects, port response and the unrecovered collar |
 | [`consensus/`](consensus/) | Finite patch-net repair, schedule independence, and reference-architecture benchmarks |
 | [`geometry/`](geometry/) | Screen incidence, modular clocks, event reconstruction, causal cones, and Einstein-branch receipts |
@@ -53,11 +57,12 @@ python3 code/consensus/reference_architecture_benchmark_suite.py
 python3 -m pytest code/consensus/test_reference_architecture_benchmark_suite.py
 ```
 
-Run the executable model and its tests:
+Settle the reference runs of the executable model again, compare them with the stored records, and
+run the tests of the law and its readings:
 
 ```bash
 python -m model
-python -m pytest -q -W error model/candidate_laws/contrast_memory_spherical_v1
+python -m pytest -q model/candidate_laws/unison/round_screen
 ```
 
 The geometry suite is available through:

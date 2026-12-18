@@ -9,7 +9,7 @@ without proofs.
 | --- | --- |
 | [Observers Who Read Their Universe into Existence](../flagship/from_observer_consensus_to_standard_physics.pdf) | The main paper: the whole argument with its proofs. [Released version](https://philpapers.org/rec/MUEFOC) |
 | [Observers Are All You Need](observers_are_all_you_need.pdf) | The whole argument in plain words |
-| [An Executable Observer](executable_observer_construction.pdf) | The reciprocal seam law in full, one run followed by hand, and seven observers of the level 202 sphere who recover their journals from comparisons on the surface |
+| [An Executable Observer](executable_observer_construction.pdf) | The Unison Arc law in full: every allocation a fair coin that also measures, settlement with one outcome for every order of work, journals that grow as balls, and what the receivers of twenty settled spheres read from their journals |
 | [Reality as a Consensus Protocol](reality_as_consensus_protocol.pdf) | Neighbours who only compare and correct end with one history in any order of work, unless a loop of comparisons fails to close |
 | [Twelve-Port Icosahedral Carriers and Native Seam Repair](screen_microphysics_and_observer_synchronization.pdf) | Four plain requirements leave one fair repair rule, and a declared step on the repaired screen becomes a wave in two directions of space and one of time |
 | [Standard Model Gauge Structure](deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) | Twelve faithful answers of a cell form the algebra of the strong, weak and electromagnetic forces and no other |

@@ -425,6 +425,11 @@ Aucune lecture n’ouvre l’état interne du simulateur.
   histoires.
   [Allers-retours](model/candidate_laws/unison/round_screen/RADAR.md) ·
   [Horloges](model/candidate_laws/unison/round_screen/STANDARD.md)
+- **La pièce équitable au plafond d’entropie.** Un récepteur détient 39 903 840
+  comparaisons des vingt sphères. Là où une unité est en trop, l’ordre est gardé
+  390 964 fois et inversé 391 294 fois, et l’identité qui place chaque réparation
+  au plafond d’entropie des théorèmes de la gravitation tient à 0,003 nat près.
+  [Comptage de la porte équitable](model/candidate_laws/unison/entropy/README.md)
 
 ### Ce qui est ouvert
 

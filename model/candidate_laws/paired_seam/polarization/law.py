@@ -6,7 +6,7 @@ from math import isfinite
 import numpy as np
 from scipy.sparse import csr_matrix, diags, kron
 
-from ...reciprocal_seam_v5.base.cell import PORTS
+from ...common.cell import PORTS
 from ..wilson.geometry import build_wilson_dirac
 from ..cell import weights
 from ..wilson.source import X, Z

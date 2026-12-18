@@ -1,7 +1,0 @@
-# A local receiver for the ball weight
-
-Use the 111-home neighbourhood of the Level 202 source on neutral roster 204. Keep the maximal common straight line found by extending C,A,B,D outward with equal unit increments in all seven journals within the sampled neighbourhood. The integration selects this example for the availability of all four comparisons, without using a containment-probe outcome to choose its radii.
-
-**2a.** Count, at a particular contact, the number of monitored survey visits returning the neutral stock to the right end before reaching either end contact. Include the first opportunity. Use independent sharp copies for a local stock question at each such receipt. Compare the expectation with the second difference equation and with the full registered gate. Test using the whole frozen source only once per run as a control.
-
-**2b.** Compare the change of the entropy of the resulting written records with the conformal weight of independently measured contact action for all choices of two end contacts. Hold the centre and the two translated cuts with both marked contacts inside for separate tests. Check the normalization using the independently read pulse offset and keep the conversion between a contact duration and a contact distance explicit. The survey changes the apparatus and removes side edges on fresh copies. No such pulse belongs to the original primary archive.

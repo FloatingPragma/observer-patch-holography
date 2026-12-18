@@ -1,6 +1,6 @@
-"""The stocks of the Hush law: v5's fair repair on a fully enrolled sphere, run to rest.
+"""The stocks of the Hush law: a fair repair on a fully enrolled sphere, run to rest.
 
-Loads 0, 1, 2; seven labels with the charges of the reciprocal seam law (in thirds
+Loads 0, 1, 2; seven labels with the declared charges (in thirds
 of e): vacancy 0, colour singles +1, +1, +1, upper weak 0, lower weak -3, double -3.
 A contact compares loads. Equal: nothing. A tie (|d| = 1): a fair coin decides
 whether the two stocks stay or change places whole. A strict pair (|d| = 2): the

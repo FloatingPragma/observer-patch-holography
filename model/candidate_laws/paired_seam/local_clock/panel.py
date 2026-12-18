@@ -11,7 +11,7 @@ import numpy as np
 from scipy.sparse import coo_matrix, diags
 from scipy.spatial.transform import Rotation
 
-from ...reciprocal_seam_v5.spheres import preparation
+from ...common.spheres import preparation
 from ..cell import corner, weights
 from ..sector import Law
 

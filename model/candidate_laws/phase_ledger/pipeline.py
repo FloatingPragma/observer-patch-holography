@@ -24,8 +24,8 @@ from scipy.optimize import minimize
 from scipy.sparse import csr_matrix
 from scipy.sparse.linalg import expm_multiply
 
-from model.candidate_laws.reciprocal_seam_v5 import charts, detector, foundations, spheres
-from model.candidate_laws.reciprocal_seam_v5.base.cell import probe_blades
+from model.candidate_laws.common import charts, detector, foundations, spheres
+from model.candidate_laws.common.cell import probe_blades
 
 from . import law
 

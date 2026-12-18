@@ -1,5 +1,0 @@
-# One held clock beyond a proposed source
-
-**2a.** Hold $q=1/2$ in new [World fork 204](../world/FORK.md) follow-ups. Use the same [paired clock](../../research/holography/common/settled/skytime/README.md) at two contrast settings, 01 and 0001011. The clock is blind to the settings. Retain all misses. Use $2^{20}$ accepted pairs at each stop. Compare squared rates per accepted pair. Use the simultaneous renewal bound at one percent total failure probability. Check the unmarked period-four reading and a positive mass control.
-
-**2b.** Identify the first stop with the rim of an isolated spherical source in the spatial calibration of [the survey](README.md). Hold the same source and reference curvature when advancing the second clock to a larger radius. Require a static vacuum exterior, continuous metric in areal coordinates and a common stationary clock normalization. Determine whether the standard lapse continuation can give a nonzero localized mass, including in a background of unspecified vacuum curvature. No claim of real exterior placement from the register alone.

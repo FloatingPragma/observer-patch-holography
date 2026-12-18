@@ -5,7 +5,7 @@ from collections import Counter
 from dataclasses import asdict
 import json
 
-from ......reciprocal_seam_v5.spheres import PINS
+from ......common.spheres import PINS
 from ..law import Repair
 from ..order import WEAK
 from .bank import audit

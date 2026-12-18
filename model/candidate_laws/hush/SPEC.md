@@ -2,11 +2,11 @@
 
 [What the records show](README.md) · [Premises](SCORECARD.md) · [Numbers](results.json)
 
-Hush is a repair and memory law on the sphere of the reciprocal seam law. Four rules act at every step of a corner's own count. The first two are those of the reciprocal seam law. The third lets the screen registers forget, and the fourth writes the only records of them. Observers never read b or E. They read coins, and they describe their coin records as measurements on a 2+1D quantum field.
+Hush is a repair and memory law on a fully enrolled icosahedral sphere. Four rules act at every step of a corner's own count. The first two repair the loads and move the screen registers. The third lets the screen registers forget, and the fourth writes the only records of them. Observers never read b or E. They read coins, and they describe their coin records as measurements on a 2+1D quantum field.
 
 ## 1 · Matter
 
-The fair repair of the reciprocal seam law, unchanged ([`matter.py`](matter.py)). Loads are 0, 1 or 2. Seven labels carry the charges 0, +1, +1, +1, 0, −3, −3 in thirds of e. A contact compares the loads of its two cells.
+A fair repair of the loads ([`matter.py`](matter.py)). Loads are 0, 1 or 2. Seven labels carry the charges 0, +1, +1, +1, 0, −3, −3 in thirds of e. A contact compares the loads of its two cells.
 
 - Equal loads: nothing happens.
 - A tie (loads differ by 1): a fair coin decides whether the two stocks stay or change places whole.
@@ -42,7 +42,7 @@ and is read sharply. The outcome is copied into the corner's journal. After an e
 
 ## Carrier
 
-At rest every cell holds one single, the five-level code C³ ⊕ C² of the echosahedral carrier with twelve ports. Observers pulse the ports of a held single with the service of the reciprocal seam cell, U_p(t) = exp(i t H_p). [`carrier.py`](carrier.py) checks the four conditions of the gauge theorem on this cell.
+At rest every cell holds one single, the five-level code C³ ⊕ C² of the echosahedral carrier with twelve ports. Observers pulse the ports of a held single with the port service of the cell, U_p(t) = exp(i t H_p). [`carrier.py`](carrier.py) checks the four conditions of the gauge theorem on this cell.
 
 ## Records
 

@@ -3,7 +3,7 @@
 import json
 from dataclasses import asdict
 
-from ..reciprocal_seam_v5.spheres import PINS
+from ..common.spheres import PINS
 from . import conversion
 from .cell import corner, weights
 from .clock import compatible

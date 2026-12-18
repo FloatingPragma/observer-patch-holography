@@ -1,8 +1,7 @@
 """Local geometry for Phase Ledger's optional Spin(2) search controls.
 
-Adapted from model/candidate_laws/reciprocal_seam_v6/geometry.py at the tag
-archive-reciprocal-seam-v6-2026-12-18. Only the search arms A5, A6 and A7
-use this supplied geometry. The core seam law does not import it.
+Only the search arms A5, A6 and A7 use this supplied geometry. The core Phase Ledger law does not
+import it.
 """
 
 import math
@@ -10,7 +9,7 @@ import math
 import numpy as np
 from scipy.sparse import coo_matrix, diags
 
-from model.candidate_laws.reciprocal_seam_v5 import spheres
+from model.candidate_laws.common import spheres
 
 from .law import corner_loops, corners_of
 

@@ -1,7 +1,6 @@
 """Independent controls on the 18 December snapshot. Run with -m from the repo root."""
 
-from collections import Counter, defaultdict
-from itertools import product
+from collections import Counter
 import json
 from pathlib import Path
 import subprocess
@@ -9,7 +8,6 @@ import subprocess
 import numpy as np
 
 from model.candidate_laws.cadence import decoder
-from model.candidate_laws.reciprocal_seam_v5 import dynamics
 
 from . import cadence_control, hush_control
 
@@ -23,7 +21,7 @@ def scorecards():
         ["git", "ls-files", "-z"], cwd=ROOT
     ).decode().split("\0"))
     result = {}
-    for name in ("cadence", "phase_ledger", "reciprocal_seam_v5"):
+    for name in ("cadence", "phase_ledger"):
         folder = LAWS / name
         groups = json.loads((folder / "assessment.json").read_bytes())["groups"]
         generated = json.loads((folder / "EVALUATION.json").read_bytes())
@@ -62,40 +60,6 @@ def cadence_no_clicks():
     return result
 
 
-def seam():
-    """Test local fairness, then vary shared-link priority on every labelled triple."""
-    odd = 0
-    for a, b in product(range(7), repeat=2):
-        total = dynamics.LOADS[a] + dynamics.LOADS[b]
-        odd += total % 2
-        for field in range(-6, 7):
-            weights = np.zeros(3)
-            for t in dynamics.write(a, b, field):
-                x, y = dynamics.LOADS[t.left], dynamics.LOADS[t.right]
-                if x + y != total or abs(x - y) > 1:
-                    raise ValueError((a, b, field, t))
-                weights[x] += abs(t.amplitude)**2
-            expected = np.zeros(3)
-            for u in (total // 2, (total + 1) // 2):
-                expected[u] += .5
-            np.testing.assert_allclose(weights, expected, atol=1e-14, rtol=0)
-
-    def distribution(labels, edges):
-        state = dynamics.primary(labels, edges, (0, 0))
-        loads = defaultdict(float)
-        for (word, _), prob in dynamics.distribution(state).items():
-            loads[tuple(dynamics.LOADS[a] for a in word)] += prob
-        return {k: round(v, 12) for k, v in loads.items()}
-
-    edges = [(0, 1), (1, 2)]
-    changed = sum(distribution(t, edges) != distribution(t, edges[::-1])
-                  for t in product(range(7), repeat=3))
-    leftover = distribution((0, 4, 6), edges)[(0, 2, 1)]
-    np.testing.assert_array_equal([odd, changed, leftover], [20, 216, .25])
-    return dict(odd_inputs=odd, changed_on_reversing_priority=changed,
-                probability_of_021=leftover)
-
-
 def run():
     counts = scorecards()
     tape = cadence_control.audit()
@@ -103,7 +67,7 @@ def run():
     if hush["max_input_error"] < .01:
         raise ValueError("Recheck Hush pooling on the new campaign")
     return dict(scorecards=counts, cadence=tape, cadence_no_clicks=cadence_no_clicks(),
-                hush=hush, seam=seam())
+                hush=hush)
 
 
 if __name__ == "__main__":

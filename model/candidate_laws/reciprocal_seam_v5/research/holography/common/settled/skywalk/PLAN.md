@@ -1,5 +1,0 @@
-# A transverse check on the survivor rule
-
-**2a · Measured premise.** Use Level 202 shot 0 fork 204 and the registered eight-home scatter follow-ups. Recheck the opening and both sharp launches. Read both signs and the three independent paired-clock renewals. Compare the aligned and anti-aligned displaced routes to uniform candidate words at 64 turns. Include the centre as a control. All additional markings use declared matched copies. Keep losses separate from probabilities per admitted transition.
-
-**2b · Survey.** Test the reflected spherical overlap gate with orders 2, 4, 8, 16 and 32. Compare the row acceptance, transverse dipole and off-diagonal quadrupole, including a control that preserves every radial reading. Check the exact positive finite transition matrix and its signed Green response at fixed total. Independently test the direct word-return overlap against this prediction. Check the source normalization against the angular clock and survival cost, including whether the radial calibration transfers. Limit conclusions to the stated first variation and declared coupling. No global elapsed time or inherent choice of ruler follows from a simulation.
