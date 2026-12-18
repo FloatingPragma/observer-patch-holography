@@ -82,7 +82,7 @@ class World:
     up_links: np.ndarray
 
 
-def world(net, final, repair, *, spread):
+def world(net, final, repair, *, spread, field_kernel=None):
     """All scalar offsets common to the whole sector can be dropped."""
     r = check_domain(net, final, repair)
     rim = boundary(net, charges(repair.branch)[3], spread)
@@ -117,6 +117,13 @@ def world(net, final, repair, *, spread):
     shift = csr_matrix((np.ones(len(row)), (row, col)), shape=result.shape)
     face = scale*eye(len(row))-h/3*lift(sum(terms), electric)
     result -= .5*(shift+shift.T) @ face
+    if field_kernel is not None and h:
+        # rim.field uses G = I + adjacency/3. Replace the self coefficient
+        # on the fixed outward half price. Retain the full neighbour share.
+        b = field_kernel.neighbour
+        exterior = b*rim.field+(field_kernel.self_weight-b)*prices()[rim.outward]/2
+        internal = ((price+np.roll(price, 1, axis=2))/2).reshape(-1, 5)
+        result -= h/2*field_kernel.correction(internal, -.5*(shift+shift.T), exterior)
     if np.max(abs((result-result.getH()).data), initial=0.) > 1e-10:
         raise ArithmeticError("The projection is not Hermitian")
     up = 2*np.array(rim.ring)

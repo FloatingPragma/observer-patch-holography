@@ -75,6 +75,25 @@ $1/3$ follows from the equal fifth shares and row sum $5/3$
 on the face. The projection preserves both directions of
 the shift, all double occupations and all circulation words.
 
+### Optional field interaction
+
+For the [matched rule](../../../field_clocks/README.md)
+add the ordered field products on this same sector. Let
+$p_i$ be the variable half price of the two internal links at
+$i$, $b_i=p_i-(U+U^\dagger)/10$ and $e$ the fixed exterior
+half prices on the whole sphere. Keep
+
+$$
+ -\frac{\lambda}{2}\left(\sum_{ij\in\mathrm{ring}} K_{ij} b_i b_j
+       +2\sum_{i\in\mathrm{ring}} (Ke)_i b_i\right).
+$$
+
+External face shifts can return only in opposite pairs
+on the same face and contribute a scalar. The remaining
+terms retain the price on either side of a shift. Vacancies
+make the five prices unequal, so the cancellation for a
+pure circulation does not apply.
+
 ## Finite checks and numerical errors
 
 The [filled determinant estimate](../../TRANSFER.md) bounds
@@ -82,7 +101,15 @@ the residual after subtracting the individual mean in each
 basis word by $100\sqrt n$ on a sphere with $n$ homes.
 Empty and doubly occupied slots still have absolute trace
 at most the ordinary value. The row, electric price and
-face bounds are unchanged. Sum the squared bounds for all
+face bounds are unchanged. For the matched interaction
+the purely electric square is diagonal. The absolute row
+sum of $K$ is below two. The electric and magnetic shares
+have norms below 14 and at most $3/5$ respectively.
+Hence the extra off-diagonal contribution per column is at
+most $\lambda n(2\cdot14\cdot0.6+0.6^2)<5\sqrt n$
+for $n\le5120$. The four original estimates sum to less
+than $74\sqrt n$, so the same bound applies.
+Sum the squared bounds for all
 2730 columns and telescope $k$ equal checks. The amplitude
 error between the surviving contraction and the projected
 unitary at exposure $t$ is at most

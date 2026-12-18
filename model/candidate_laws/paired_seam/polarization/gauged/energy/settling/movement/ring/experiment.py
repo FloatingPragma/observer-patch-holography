@@ -70,9 +70,9 @@ def persistence(h, n, localized, vectors, residual):
     return float(max(0., good)**2)
 
 
-def direct_ceiling(net, final, repair):
+def direct_ceiling(net, final, repair, *, field_kernel=None):
     """Use one approximate line for the original single route to B and launch at A."""
-    w = world(net, final, repair, spread=False)
+    w = world(net, final, repair, spread=False, field_kernel=field_kernel)
     h = w.generator
     localized, _ = prepare(net, final, w)
     _, line, residual = lines(h, size=1)
@@ -86,8 +86,8 @@ def direct_ceiling(net, final, repair):
     return float(min(1., radius+2*loss(len(final), h.shape[0], last))**2)
 
 
-def report(net, final, repair, *, verbose=False):
-    w = world(net, final, repair, spread=True)
+def report(net, final, repair, *, verbose=False, field_kernel=None):
+    w = world(net, final, repair, spread=True, field_kernel=field_kernel)
     localized, preparation = prepare(net, final, w)
     h = w.generator
     n = len(final)
@@ -106,7 +106,8 @@ def report(net, final, repair, *, verbose=False):
     if each:
         result["individual_counts"] = repetitions(each, each=True)
     if w.rim.charge:
-        result["single_path_far_upper_from_A"] = direct_ceiling(net, final, repair)
+        result["single_path_far_upper_from_A"] = direct_ceiling(
+            net, final, repair, field_kernel=field_kernel)
     if verbose:
         result.update(preparation=preparation, lower_by_tick=scores, weakest_by_tick=weakest,
                       projected_check=comparison(w, localized, TICK),

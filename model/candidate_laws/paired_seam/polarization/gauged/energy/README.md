@@ -39,6 +39,12 @@ witnesses identify opposite changes of occupation. Their
 readings separate the cost of the material pair from the cost
 of two different electric paths between its ends.
 
+The [field interaction](field_clocks/README.md) changes the
+law on neighbouring field shares. A comparison of matter
+phases then predicts the rate of every circulation on a
+monitored face. The neutral clock also predicts the
+[material work](field_clocks/WORK.md) in a charged transfer.
+
 These are finite calculations of outcome probabilities. The
 experiment weighs a signed change of preparation. An isolated
 particle at rest, an electron identification and a relation to

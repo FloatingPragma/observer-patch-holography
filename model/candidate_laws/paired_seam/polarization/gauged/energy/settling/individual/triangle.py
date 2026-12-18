@@ -5,7 +5,7 @@ from dataclasses import dataclass
 import numpy as np
 
 from ......reader import Band
-from ....law import charges
+from ....law import charges, prices
 from ..movement.preparation import field, ledger
 from ..neutral import work
 from ..occupation import E
@@ -34,9 +34,10 @@ class Path:
     ordinary: tuple
     pair: Band
     loaded: tuple
+    mutual: Band | None = None
 
 
-def measures(net, final, repair, path, tick, *, mode=6):
+def measures(net, final, repair, path, tick, *, mode=6, field_kernel=None):
     """The pair of endpoint changes keeps the total charge and number fixed."""
     a, via, b = path
     loops = []
@@ -58,7 +59,11 @@ def measures(net, final, repair, path, tick, *, mode=6):
     def cost(face, transfer, turn):
         flux = ledger(net, path, face, transfer, turn, False)
         total, shares = field(net, flux)
-        return total-h*(shares @ (shifted if transfer else trace))
+        value = total-h*(shares @ (shifted if transfer else trace))
+        if field_kernel is not None:
+            local = prices()[flux].sum(axis=1)/2
+            value -= h/2*(local @ field_kernel.share(net, local))
+        return value
 
     route = cost(loops[0], p, 0)
     ordinary = [cost(face, 0, p) for face in loops]
@@ -67,8 +72,23 @@ def measures(net, final, repair, path, tick, *, mode=6):
     def angle(value):
         return predicted(float(tick*value), power=POWER)
 
+    mutual = None
+    if field_kernel is not None:
+        # A separate pair of empty faces joined by exactly one contact.
+        from ...field_clocks.law import MATCHED, faces, profile
+        if field_kernel != MATCHED:
+            raise ValueError("This subtraction uses the matched field interaction")
+        probe, other, _ = faces(net)
+
+        def closed(*rings):
+            e = profile(net, *((ring, p) for ring in rings))
+            gf = e+e[net.neighbours].mean(axis=1)
+            return e.sum()-h*(gf @ trace+e @ field_kernel.share(net, e)/2)
+
+        mutual = angle(closed(probe, other)-closed(other))-angle(closed(probe))
+
     return Path(path, tuple(map(len, loops)), tuple(map(angle, ordinary)),
-                angle(matter+route), tuple(map(angle, loaded)))
+                angle(matter+route), tuple(map(angle, loaded)), mutual)
 
 
 def material(record):
@@ -83,6 +103,8 @@ def material(record):
     result = record.pair-link[0]-link[1]
     for loaded, ordinary in zip(record.loaded, record.ordinary, strict=True):
         result -= (loaded-ordinary).scale(.5)
+    if record.mutual is not None:
+        result += record.mutual.scale(1.5)
     return result
 
 
@@ -90,6 +112,8 @@ def infer(records):
     """Use five orientations only. Index 0 is the home A on the common clock."""
     if set(records) != {(0, 1), (1, 2), (2, 0), (1, 0), (2, 1)}:
         raise ValueError("Expected five directed comparisons")
+    if len({r.mutual is None for r in records.values()}) != 1:
+        raise ValueError("Inconsistent loop calibration")
     homes = {}
     for (i, j), row in records.items():
         for key, x in zip((i, j), row.links[::2], strict=True):
@@ -104,12 +128,13 @@ def infer(records):
             "withheld_forecast": ab+bc+ca-ba-cb}
 
 
-def comparison(net, final, repair, tick, *, mode=6, verbose=False):
+def comparison(net, final, repair, tick, *, mode=6, verbose=False, field_kernel=None):
     data = {}
     for i, path in enumerate(sides(net)):
         j = (i+1) % 3
-        data[i, j] = measures(net, final, repair, path, tick, mode=mode)
-        data[j, i] = measures(net, final, repair, path[::-1], tick, mode=mode)
+        for src, dst, route in ((i, j, path), (j, i, path[::-1])):
+            data[src, dst] = measures(net, final, repair, route, tick, mode=mode,
+                                      field_kernel=field_kernel)
     hidden = data.pop((0, 2))
     answer = infer(data)
     expected = answer["withheld_forecast"]

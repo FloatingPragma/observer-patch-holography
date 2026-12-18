@@ -60,7 +60,7 @@ def direct_envelope(phases, homes):
     return solve({k: Band(v-error, v+error) for k, v in phases.items()})
 
 
-def report(net, final, repair, *, verbose=False):
+def report(net, final, repair, *, verbose=False, field_kernel=None):
     a, _, b = geometry(net)[0][0]
     phases = emission(net, final, repair)
     angular = solve({k: predicted(v, power=POWER) for k, v in phases.items()})
@@ -84,12 +84,12 @@ def report(net, final, repair, *, verbose=False):
         trial = fit(send(float(v)/4, power=POWER)).scale(4)
         if max(bound.low, trial.low) > min(bound.high, trial.high):
             raise ArithmeticError("The omitted many-mode reading excludes the forecast")
-    conserved = comparison(net, final, repair, TICK, verbose=verbose)
+    conserved = comparison(net, final, repair, TICK, verbose=verbose, field_kernel=field_kernel)
     if not conserved["sums"][0].low <= truth[6]+truth[16] <= conserved["sums"][0].high:
         raise ArithmeticError("The independently measured sum disagrees")
     d = design()
     wraps = np.flatnonzero((d.after-d.before) @ SIGNED)
-    count = 2*(POWER+1)*(len(phases)+len(hidden)+6*5)
+    count = 2*(POWER+1)*(len(phases)+len(hidden)+6*(5 if field_kernel is None else 7))
     out = {"reader": a, "compensator": b, "tick": TICK, "settings": len(phases),
            "rank": len(d.numerator), "integer_changes": wraps.tolist(),
            "signed_means": count, "shots_per_mean": counts(count),
