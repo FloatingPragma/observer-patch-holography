@@ -52,6 +52,14 @@ assume local sources and detectors in the proposed chart. The
 [response timing](REPLIES.md) separates a loop kick from a delayed
 one. The physical range of an individual signal remains open.
 
+[Leaving every tick duration free](OUTER_SKY.md) still gives
+a test. If source and comoving listener are both at least
+three-quarters of a horizon radius out at each emission, some
+loop reports should be independent of the choices. They carry
+information even there under the proposed angular maps.
+A local reading deeper inside or a distributed holographic
+reading remains possible.
+
 [Inspect an individual choice](LATE_SIGNAL.md#inspect-an-individual-choice)
 · [Preview](loom_choices.png)
 
@@ -254,7 +262,7 @@ python -B -m "$r.radial"
 for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels slow_band carrier plane gravity_direct gravity_depth gravity_entropy \
     clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage \
     inside_out modular_clock expansion sky sky_current windows residual echo_budget \
-    latency first_reply seam_reply return_turn later reach bearing_budget local_choices
+    latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky
 do
     python -B -m "$r.$task"
 done

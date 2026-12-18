@@ -18,6 +18,7 @@ of the detectors remains possible.
 
 [Plan in stages](REPLY_PLAN.md) · [Settlements](manifest.json)
 · [Arrival and response times](REPLIES.md)
+· [Free clock conversion](OUTER_SKY.md)
 · [Finite geometry in Lean](LateSignal.lean)
 · [Tests of both service orders](test_late_signal.py)
 

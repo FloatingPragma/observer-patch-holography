@@ -129,3 +129,28 @@ histories. Keep it as a control. The inputs of the propagation
 calculation still need shared auxiliary records. Count ties against
 the prediction. These comparisons share data with the previous
 tests and were chosen after examining the three-bit results.
+
+## Can a change of clock alone restore causal contact?
+
+This follow-up uses the same delivered histories after the
+fixed-rate comparisons. On the flat expanding de Sitter reading
+any causal path from a fresh choice to a comoving detector covers
+strictly less than one horizon radius of separation measured at
+emission. No rate per write is needed. Test joint lower bounds
+on the two radii relative to a proposed central worldline, both
+evaluated at emission. Keep the same angular supports and require
+local signals. This question differs from bounding only the
+listener's radius while allowing the sender at the centre.
+
+From the same verified launches at 8–22, hide exactly three
+choices per history. Disclose the rest. Choose the triple admitting
+the largest number of common distant corners outside causal
+reach with both radii at least 0.75 R. Break ties by the earliest
+index tuple in the existing order. Use the earlier two-edge mask
+for the full launch list. Keep whole triangles and both maps.
+Use only triangle orientation and corner positions for this
+selection. Keep the same triple for 1, 0.6 and the no-power
+control 0.5. Use all eligible loop measurements through 44 on
+each history and count equal or better assignments. Report
+all four tests, correct by four and repeat without 6093.
+Recheck predictions by the second response calculation.
