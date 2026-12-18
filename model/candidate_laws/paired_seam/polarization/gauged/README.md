@@ -22,6 +22,9 @@ tests whether the two kinds of deficit must travel together.
 The [three-clock comparison](timing/README.md) withholds the
 local tick lengths and the delays. A neutral fifth component
 times the release without carrying any link charge.
+This clock is blind to charged sources in the uniform sector.
+The [source comparison](lapse/README.md) changes the matter
+interaction and tests which local rates observers can recover.
 
 These are finite implications and calculated probabilities. The
 [report](__main__.py) gives the SHA-256 of each wiring archive from

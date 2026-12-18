@@ -13,12 +13,10 @@ def outward(t, source):
     return float(np.sum(abs(rows.data[rows.col//2 != source])**2)/2)
 
 
-def flight_tick(totals, error, coupling, phase_limit=.5):
-    """Home return totals after 2,4,... local ticks. The zero-shift total is one."""
-    order = len(totals)
-    if not (1 <= order <= 32 and 0 <= error < 1 and 0 < phase_limit <= 1
-            and all(0 <= v <= 1 for v in totals) and isfinite(coupling) and coupling > 0):
-        raise ValueError("Invalid escape calibration")
+def return_stencil(order, phase_limit=.5):
+    """Negative second derivative of an even four-mode return."""
+    if not (1 <= order <= 32 and 0 < phase_limit <= 1):
+        raise ValueError("Invalid return stencil")
     weights = [
         (-1)**(j+1)*fsum(comb(2*k, k-j)/(k*k*comb(2*k, k)) for k in range(j, order+1))
         for j in range(1, order+1)
@@ -27,6 +25,15 @@ def flight_tick(totals, error, coupling, phase_limit=.5):
     r = sin(phase_limit)
     k = order+1
     tail = 4*(2*r)**(2*k)/(2*k*k*comb(2*k, k)*(1-r*r))
+    return weights, tail
+
+
+def flight_tick(totals, error, coupling, phase_limit=.5):
+    """Home return totals after 2,4,... local ticks. The zero-shift total is one."""
+    if not (0 <= error < 1 and all(0 <= v <= 1 for v in totals)
+            and isfinite(coupling) and coupling > 0):
+        raise ValueError("Invalid escape calibration")
+    weights, tail = return_stencil(len(totals), phase_limit)
     loss = fsum(w*(1-v) for w, v in zip(weights, totals, strict=True))
     radius = tail + error*fsum(map(abs, weights)) + 1e-14
     if loss <= radius:

@@ -31,6 +31,9 @@ to the energy cost without a stationary charge at the source.
 In the [three-clock comparison](polarization/gauged/timing/README.md)
 the fifth component times the release. Each home changes its own
 appointment. The three clocks can run at different rates.
+The [electric cost comparison](polarization/gauged/lapse/README.md)
+tests a change to the interaction that lets the neutral clock
+respond to a charged source.
 
 This is an experimental law alongside [Reciprocal Seam v5](../reciprocal_seam_v5/README.md).
 The results below are finite implications and calculated outcome probabilities.
