@@ -26,10 +26,13 @@ class Loom(Weave):
         c = np.expm1(1j*z)[:, None, None]
         return np.eye(5) + c*ports.P[self.port] + c.conj()*ports.Q[self.port]
 
+    def tick(self):
+        self.word[:, 3:] *= np.exp(-1j*versions.THETA)
+
     def interact(self, codes, turns, links, flux):
         if self.pending is not None:
             raise ValueError('uncommitted sign')
-        self.word[:, 3:] *= np.exp(-1j*versions.THETA)
+        self.tick()
         for ids, i, j, left, _ in self.layers:
             k = self.idx[ids]
             a = turns[k] @ self.word[i, :, None]
@@ -42,7 +45,7 @@ class Loom(Weave):
         self.pending = self.read(versions.changes(codes))
 
 
-def simulate(level, seed):
+def simulate(level, seed, *, exchange=Loom, hand_stream=637, collider=None):
     rng = np.random.default_rng(seed)
     faces = sphere.sphere(level).tolist()
     n = len(faces)
@@ -70,7 +73,7 @@ def simulate(level, seed):
         )
 
     flags = [stop_word()]
-    writes = Loom(log, flags[0], np.random.default_rng([seed, 637]))
+    writes = exchange(log, flags[0], np.random.default_rng([seed, hand_stream]))
     mesh = Mesh(log)
     edge_count = len(sides)
     links = None
@@ -82,7 +85,8 @@ def simulate(level, seed):
         if np.any(lo == hi):
             raise ArithmeticError("unresolved comparator tie")
         winner = (lo[ind] > hi[ind]).astype(np.uint8)
-        codes = sphere._pass(loads, layers[0], winner)
+        codes = (sphere._pass(loads, layers[0], winner) if collider is None else
+                 collider(order, visits, loads, winner))
         if not np.array_equal(codes, sphere._pass(check, layers[1], winner)):
             raise ValueError("order dependence")
         code = codes[lower, position].astype(int)
@@ -128,9 +132,9 @@ def simulate(level, seed):
     return log, tape, writes.finish()
 
 
-def generate(root):
+def generate(root, *, run=simulate):
     for l,s in BOOKINGS:
-        log,tape,book = simulate(l,s)
+        log,tape,book = run(l,s)
         versions.audit(log,tape,book)
         folder = root/f'L{l}-{s}'
         folder.mkdir(parents=True,exist_ok=False)

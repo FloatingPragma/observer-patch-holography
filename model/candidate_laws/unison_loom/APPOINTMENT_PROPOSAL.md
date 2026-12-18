@@ -7,6 +7,8 @@ at the existing seal. Its predicted chance of a matching
 sign would be 1 with the ordinary rate and about 0.021
 with 78 extra turns.
 
+[Spindle](../unison_spindle/README.md) tests a different free turn with two frequencies and one read on its own settlements.
+
 **The second read is a proposal.** The ordinary terminal
 sign exists. Loom's hand has five components but only one
 relative phase rate during quiet delivery. Its central turn
