@@ -14,6 +14,15 @@ field evolution.
 
 ## What can each observer see?
 
+**Can three loop readings weigh the source?** At home 4
+on a 320-home sphere, [two legal passes](POLARITY.md)
+give identical probabilities for all three loop reports
+and different electric readings. At five listeners
+[three settings vary independently](POLARITY_GEOMETRY.md).
+The statistical curvature can have either sign at positive
+uncertainty in the electric kick. Their proposed common
+positive conversion fails. [Replay the five listeners](POLARITY.md#replay-five-listeners).
+
 **What will appear in the next record?** On the four
 320-home histories, observer 0 uses its own three contacts
 and loop reports to [predict 1,074 openings](IMPULSE.md).
@@ -524,7 +533,8 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     rim_range rim_pairs rim_chain rim_static rim_growth \
     diamonds diamond_geometry diamond_clock dimension diamond_sky diamond_pairs diamond_lags diamond_launch diamond_repeat \
     phase_choice phase_copies phase_step phase_optical phase_radius phase_brightness \
-    impulse_home impulse_inbox impulse_order impulse_phase impulse_replay impulse_events impulse_radar
+    impulse_home impulse_inbox impulse_order impulse_phase impulse_replay impulse_events impulse_radar \
+    polarity_scores polarity_hidden polarity_region polarity_forecast polarity_support polarity_resolution polarity_null
 do
     python -B -m "$r.$task"
 done
@@ -536,6 +546,7 @@ python -B -m "$r.crossing_view" loom-crossings.html
 python -B -m "$r.dimension_view" loom-dimension.html
 python -B -m "$r.phase_view" loom-detectors.html
 python -B -m "$r.impulse_view" loom-impulse.html
+python -B -m "$r.polarity_view" loom-polarity.html
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
@@ -561,4 +572,5 @@ lake env lean ../model/candidate_laws/unison_loom/RimRange.lean
 lake env lean ../model/candidate_laws/unison_loom/Diamond.lean
 lake env lean ../model/candidate_laws/unison_loom/PhaseCopies.lean
 lake env lean ../model/candidate_laws/unison_loom/Impulse.lean
+lake env lean ../model/candidate_laws/unison_loom/Polarity.lean
 ~~~
