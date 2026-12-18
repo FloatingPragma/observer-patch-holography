@@ -10,6 +10,7 @@ from ..law import Repair
 from ..order import WEAK
 from .bank import audit
 from .experiment import addresses, appointments, extent, face
+from .individual.experiment import report as individual_costs
 from .movement.experiment import compare as movement
 from .movement.ring.experiment import report as ring_report
 from .neutral import comparison as occupation_comparison
@@ -49,6 +50,7 @@ def comparison(net, rule, verbose):
     result = {"rule": rule, "induction": proof, "bookings": [forward, backward],
               "faces": {u: face(net, u) for u in homes},
               "movement": movement(net, final, rule),
+              "individual": individual_costs(net, final, rule, verbose=verbose),
               "diagonal": {"tick_settings": ticks, "contrast_radius": RADIUS,
                            "coherent": example(net, final, rule, verbose=verbose),
                            "occupations": occupation_comparison(net, final, rule, exhaustive=verbose),

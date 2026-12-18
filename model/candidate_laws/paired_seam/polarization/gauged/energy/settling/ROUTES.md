@@ -158,3 +158,8 @@ need of a physical justification. The argument applies to
 these charge-preserving instruments. The cyclic Gauss condition
 alone fixes a residue, so it does not assert an integer
 superselection rule for all possible controllers.
+
+The [three-pair comparison](individual/README.md) keeps
+integer charge fixed and measures a sum at each home.
+The same analysis tests the additional preparations that
+can resolve the linear shift with a cyclic reference.

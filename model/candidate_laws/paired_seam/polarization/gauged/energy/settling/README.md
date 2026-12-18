@@ -16,6 +16,10 @@ With [nine additional comparisons](OCCUPATIONS.md) the neighbours
 can distinguish a vacancy from a double occupation. In a
 [two-path transfer](ROUTES.md), two external witnesses predict
 the cost of the same pair on different electric paths.
+With [three pairs](individual/README.md) an observer can
+weigh the sum of addition and removal at **one** home.
+Two further comparisons separate them if the apparatus
+can mix integer charges with equal cyclic residue.
 At [the first move after release](movement/README.md), a
 change of circulation controls whether the vacancy moves
 with its original home restored.
