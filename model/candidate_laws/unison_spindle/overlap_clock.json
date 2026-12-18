@@ -1,0 +1,1295 @@
+{
+  "panels": {
+    "L1-6092": {
+      "n": 276,
+      "periods": {
+        "fixed": {
+          "minimum": 1.0,
+          "average": 1.0
+        },
+        "stopped": {
+          "minimum": 0.0,
+          "average": 0.0
+        },
+        "integrated": {
+          "minimum": 0.9467109198213346,
+          "average": 0.9949032960366331
+        },
+        "endpoint": {
+          "minimum": 0.8784417274334584,
+          "average": 0.9881837337315688
+        },
+        "integrated10": {
+          "minimum": 0.6228736712315246,
+          "average": 0.9531524942610315
+        },
+        "endpoint10": {
+          "minimum": 0.2736084923392466,
+          "average": 0.8955964959371893
+        },
+        "mean_integrated": {
+          "minimum": 0.9949032960366331,
+          "average": 0.9949032960366329
+        },
+        "unit_integrated": {
+          "minimum": 0.9515607432327533,
+          "average": 1.0
+        },
+        "mean_endpoint": {
+          "minimum": 0.9881837337315688,
+          "average": 0.988183733731569
+        },
+        "unit_endpoint": {
+          "minimum": 0.888945747079135,
+          "average": 1.0
+        },
+        "mean_integrated10": {
+          "minimum": 0.9531524942610315,
+          "average": 0.9531524942610317
+        },
+        "unit_integrated10": {
+          "minimum": 0.6534879518040096,
+          "average": 1.0
+        },
+        "mean_endpoint10": {
+          "minimum": 0.8955964959371893,
+          "average": 0.8955964959371893
+        },
+        "unit_endpoint10": {
+          "minimum": 0.30550420147963103,
+          "average": 1.0000000000000002
+        }
+      },
+      "scores": {
+        "fixed": {
+          "log_gain": 0.0,
+          "expected": 0.0,
+          "log_affinity": 0.0
+        },
+        "stopped": {
+          "log_gain": 67.78712558311986,
+          "expected": 52.42811129968187,
+          "log_affinity": -12.627952919492643
+        },
+        "integrated": {
+          "log_gain": 0.23273015631187322,
+          "expected": 0.03189927633325623,
+          "log_affinity": -0.008199851826082252
+        },
+        "endpoint": {
+          "log_gain": 0.6467960513237728,
+          "expected": 0.16820100193982623,
+          "log_affinity": -0.044251516487357756
+        },
+        "integrated10": {
+          "log_gain": 4.524303463950947,
+          "expected": 2.2875769252297844,
+          "log_affinity": -0.6020916209600279
+        },
+        "endpoint10": {
+          "log_gain": 10.542463085400282,
+          "expected": 6.565143632833295,
+          "log_affinity": -1.7033310322262514
+        },
+        "mean_integrated": {
+          "log_gain": 0.04694937813054171,
+          "expected": 0.01719125810052943,
+          "log_affinity": -0.004411808580797584
+        },
+        "unit_integrated": {
+          "log_gain": 0.18305027948485758,
+          "expected": 0.009757417798816946,
+          "log_affinity": -0.0024437323443177133
+        },
+        "mean_endpoint": {
+          "log_gain": 0.17064931528185712,
+          "expected": 0.08913231999540387,
+          "log_affinity": -0.023476055676269994
+        },
+        "unit_endpoint": {
+          "log_gain": 0.46011830061348613,
+          "expected": 0.052775516666830787,
+          "log_affinity": -0.013278482491909015
+        },
+        "mean_integrated10": {
+          "log_gain": 1.8021163552046235,
+          "expected": 1.1997908800869932,
+          "log_affinity": -0.3354946476706857
+        },
+        "unit_integrated10": {
+          "log_gain": 2.4055452590346746,
+          "expected": 0.729346392409046,
+          "log_affinity": -0.18728846662999382
+        },
+        "mean_endpoint10": {
+          "log_gain": 8.359890475088008,
+          "expected": 5.183009612906928,
+          "log_affinity": -1.3822706100722928
+        },
+        "unit_endpoint10": {
+          "log_gain": 8.101421048767971,
+          "expected": 3.7145350079450203,
+          "log_affinity": -0.9273082823905723
+        }
+      }
+    },
+    "L1-7092": {
+      "n": 154,
+      "periods": {
+        "fixed": {
+          "minimum": 1.0,
+          "average": 1.0
+        },
+        "stopped": {
+          "minimum": 0.0,
+          "average": 0.0
+        },
+        "integrated": {
+          "minimum": 0.9493364472792252,
+          "average": 0.9914547342243257
+        },
+        "endpoint": {
+          "minimum": 0.8843064532543975,
+          "average": 0.9802162680792345
+        },
+        "integrated10": {
+          "minimum": 0.6357809763513518,
+          "average": 0.923299036179312
+        },
+        "endpoint10": {
+          "minimum": 0.2924340527479866,
+          "average": 0.831261144518142
+        },
+        "mean_integrated": {
+          "minimum": 0.9914547342243257,
+          "average": 0.9914547342243254
+        },
+        "unit_integrated": {
+          "minimum": 0.9575186990477662,
+          "average": 1.0
+        },
+        "mean_endpoint": {
+          "minimum": 0.9802162680792345,
+          "average": 0.9802162680792342
+        },
+        "unit_endpoint": {
+          "minimum": 0.9021544347424724,
+          "average": 1.0
+        },
+        "mean_integrated10": {
+          "minimum": 0.923299036179312,
+          "average": 0.923299036179312
+        },
+        "unit_integrated10": {
+          "minimum": 0.6885970324222,
+          "average": 1.0
+        },
+        "mean_endpoint10": {
+          "minimum": 0.831261144518142,
+          "average": 0.8312611445181424
+        },
+        "unit_endpoint10": {
+          "minimum": 0.35179564770527333,
+          "average": 1.0
+        }
+      },
+      "scores": {
+        "fixed": {
+          "log_gain": 0.0,
+          "expected": 0.0,
+          "log_affinity": 0.0
+        },
+        "stopped": {
+          "log_gain": 26.58437318982956,
+          "expected": 31.58625243604068,
+          "log_affinity": -8.014357221552393
+        },
+        "integrated": {
+          "log_gain": 0.08498711837377806,
+          "expected": 0.013163828635401227,
+          "log_affinity": -0.0032815220677075156
+        },
+        "endpoint": {
+          "log_gain": 0.26879639350738554,
+          "expected": 0.07070383457565152,
+          "log_affinity": -0.01753125764498424
+        },
+        "integrated10": {
+          "log_gain": 2.610310747010613,
+          "expected": 1.0569892042397186,
+          "log_affinity": -0.245037417196531
+        },
+        "endpoint10": {
+          "log_gain": 4.582744087434997,
+          "expected": 4.537992232523422,
+          "log_affinity": -0.9653227433244951
+        },
+        "mean_integrated": {
+          "log_gain": -0.0072301349389002605,
+          "expected": 0.0056905711273143415,
+          "log_affinity": -0.001416484189999164
+        },
+        "unit_integrated": {
+          "log_gain": 0.08407049625935831,
+          "expected": 0.003959945368264953,
+          "log_affinity": -0.000989386824161871
+        },
+        "mean_endpoint": {
+          "log_gain": 0.007378016635138068,
+          "expected": 0.030698976648036638,
+          "log_affinity": -0.007588068523203715
+        },
+        "unit_endpoint": {
+          "log_gain": 0.21602663614709208,
+          "expected": 0.021425652972922597,
+          "log_affinity": -0.005346570302246758
+        },
+        "mean_integrated10": {
+          "log_gain": 0.5492772110704306,
+          "expected": 0.4882173668190624,
+          "log_affinity": -0.11205479870146108
+        },
+        "unit_integrated10": {
+          "log_gain": 1.1180065206166243,
+          "expected": 0.2945314758278359,
+          "log_affinity": -0.07271046326920012
+        },
+        "mean_endpoint10": {
+          "log_gain": 3.9009038207460605,
+          "expected": 2.4889928261973044,
+          "log_affinity": -0.487762773476034
+        },
+        "unit_endpoint10": {
+          "log_gain": 4.428702330361146,
+          "expected": 1.6403694855172488,
+          "log_affinity": -0.3775563662678335
+        }
+      }
+    },
+    "L1-8092": {
+      "n": 375,
+      "periods": {
+        "fixed": {
+          "minimum": 1.0,
+          "average": 1.0
+        },
+        "stopped": {
+          "minimum": 0.0,
+          "average": 0.0
+        },
+        "integrated": {
+          "minimum": 0.9382579763062963,
+          "average": 0.9932901317055232
+        },
+        "endpoint": {
+          "minimum": 0.8596500094572321,
+          "average": 0.984456863564746
+        },
+        "integrated10": {
+          "minimum": 0.5842067498926213,
+          "average": 0.9391471100008876
+        },
+        "endpoint10": {
+          "minimum": 0.22040260482450824,
+          "average": 0.865313488180718
+        },
+        "mean_integrated": {
+          "minimum": 0.9932901317055232,
+          "average": 0.993290131705523
+        },
+        "unit_integrated": {
+          "minimum": 0.9445960916728989,
+          "average": 1.0
+        },
+        "mean_endpoint": {
+          "minimum": 0.984456863564746,
+          "average": 0.984456863564746
+        },
+        "unit_endpoint": {
+          "minimum": 0.8732226279010491,
+          "average": 1.0000000000000002
+        },
+        "mean_integrated10": {
+          "minimum": 0.9391471100008876,
+          "average": 0.9391471100008874
+        },
+        "unit_integrated10": {
+          "minimum": 0.6220609568740186,
+          "average": 1.0
+        },
+        "mean_endpoint10": {
+          "minimum": 0.865313488180718,
+          "average": 0.8653134881807177
+        },
+        "unit_endpoint10": {
+          "minimum": 0.25470838931205686,
+          "average": 0.9999999999999999
+        }
+      },
+      "scores": {
+        "fixed": {
+          "log_gain": 0.0,
+          "expected": 0.0,
+          "log_affinity": 0.0
+        },
+        "stopped": {
+          "log_gain": 57.81538555728626,
+          "expected": 69.21203871163122,
+          "log_affinity": -18.166044290635682
+        },
+        "integrated": {
+          "log_gain": -0.10479254525489816,
+          "expected": 0.025152146052641374,
+          "log_affinity": -0.00628751468742147
+        },
+        "endpoint": {
+          "log_gain": -0.17366300790819483,
+          "expected": 0.13395651184410637,
+          "log_affinity": -0.033393091615348536
+        },
+        "integrated10": {
+          "log_gain": 0.47315779906438843,
+          "expected": 1.8539596376638934,
+          "log_affinity": -0.4550839766910215
+        },
+        "endpoint10": {
+          "log_gain": 4.527215273014585,
+          "expected": 8.5518502882041,
+          "log_affinity": -1.9717648835565789
+        },
+        "mean_integrated": {
+          "log_gain": -0.042529210728182235,
+          "expected": 0.016823466460825914,
+          "log_affinity": -0.004178527350384573
+        },
+        "unit_integrated": {
+          "log_gain": -0.0649171998791448,
+          "expected": 0.008542295133483646,
+          "log_affinity": -0.0021379019249399204
+        },
+        "mean_endpoint": {
+          "log_gain": -0.06167789121965837,
+          "expected": 0.09124228918905972,
+          "log_affinity": -0.0224134666326387
+        },
+        "unit_endpoint": {
+          "log_gain": -0.12509931591973886,
+          "expected": 0.0457841902804276,
+          "log_affinity": -0.01146823084722252
+        },
+        "mean_integrated10": {
+          "log_gain": 0.4297495924404875,
+          "expected": 1.4839854581947145,
+          "log_affinity": -0.3296923756568992
+        },
+        "unit_integrated10": {
+          "log_gain": -0.08320271349017375,
+          "expected": 0.6128207227966483,
+          "log_affinity": -0.1533329402274104
+        },
+        "mean_endpoint10": {
+          "log_gain": 2.928752114050745,
+          "expected": 4.943682124769774,
+          "log_affinity": -1.1726562463603836
+        },
+        "unit_endpoint10": {
+          "log_gain": 1.6125368187256437,
+          "expected": 3.1306371637373824,
+          "log_affinity": -0.7645968649245374
+        }
+      }
+    },
+    "L1-9092": {
+      "n": 184,
+      "periods": {
+        "fixed": {
+          "minimum": 1.0,
+          "average": 1.0
+        },
+        "stopped": {
+          "minimum": 0.0,
+          "average": 0.0
+        },
+        "integrated": {
+          "minimum": 0.956577165940299,
+          "average": 0.9924446238966463
+        },
+        "endpoint": {
+          "minimum": 0.9005483205239279,
+          "average": 0.9824846484102565
+        },
+        "integrated10": {
+          "minimum": 0.673790546738821,
+          "average": 0.9307343028404316
+        },
+        "endpoint10": {
+          "minimum": 0.350808579630216,
+          "average": 0.8459692990390626
+        },
+        "mean_integrated": {
+          "minimum": 0.9924446238966463,
+          "average": 0.9924446238966466
+        },
+        "unit_integrated": {
+          "minimum": 0.9638594868744207,
+          "average": 0.9999999999999999
+        },
+        "mean_endpoint": {
+          "minimum": 0.9824846484102565,
+          "average": 0.9824846484102565
+        },
+        "unit_endpoint": {
+          "minimum": 0.9166029433448059,
+          "average": 1.0
+        },
+        "mean_integrated10": {
+          "minimum": 0.9307343028404316,
+          "average": 0.9307343028404312
+        },
+        "unit_integrated10": {
+          "minimum": 0.7239343652453069,
+          "average": 0.9999999999999999
+        },
+        "mean_endpoint10": {
+          "minimum": 0.8459692990390626,
+          "average": 0.8459692990390623
+        },
+        "unit_endpoint10": {
+          "minimum": 0.4146824004472737,
+          "average": 1.0000000000000002
+        }
+      },
+      "scores": {
+        "fixed": {
+          "log_gain": 0.0,
+          "expected": 0.0,
+          "log_affinity": 0.0
+        },
+        "stopped": {
+          "log_gain": 58.23376649410149,
+          "expected": 48.00416833104734,
+          "log_affinity": -11.703044960268674
+        },
+        "integrated": {
+          "log_gain": 0.15381380303312198,
+          "expected": 0.013733049831957089,
+          "log_affinity": -0.0034289705575465852
+        },
+        "endpoint": {
+          "log_gain": 0.40878114187236964,
+          "expected": 0.07432109973465614,
+          "log_affinity": -0.01849476585438862
+        },
+        "integrated10": {
+          "log_gain": 2.788018685533253,
+          "expected": 1.1397928515999385,
+          "log_affinity": -0.26757800471881577
+        },
+        "endpoint10": {
+          "log_gain": 10.722442359016835,
+          "expected": 5.1028046391307536,
+          "log_affinity": -1.1443370740233803
+        },
+        "mean_integrated": {
+          "log_gain": 0.29812780219067475,
+          "expected": 0.007092357627289457,
+          "log_affinity": -0.0017772499770633025
+        },
+        "unit_integrated": {
+          "log_gain": -0.14746287975732864,
+          "expected": 0.004331830844437733,
+          "log_affinity": -0.0010802035156765397
+        },
+        "mean_endpoint": {
+          "log_gain": 0.7230199953954224,
+          "expected": 0.0382616097036346,
+          "log_affinity": -0.009617245488724821
+        },
+        "unit_endpoint": {
+          "log_gain": -0.3308242104051434,
+          "expected": 0.023642094876876896,
+          "log_affinity": -0.0058699503411754105
+        },
+        "mean_integrated10": {
+          "log_gain": 3.5326898324816565,
+          "expected": 0.6104760445912667,
+          "log_affinity": -0.1546992415376919
+        },
+        "unit_integrated10": {
+          "log_gain": -0.9814069237442866,
+          "expected": 0.34583774912313675,
+          "log_affinity": -0.08198320316197036
+        },
+        "mean_endpoint10": {
+          "log_gain": 10.621924786540282,
+          "expected": 3.1295088377663767,
+          "log_affinity": -0.763826159730759
+        },
+        "unit_endpoint10": {
+          "log_gain": -1.3323651631008873,
+          "expected": 1.590416163516243,
+          "log_affinity": -0.3828753816583616
+        }
+      }
+    },
+    "L2-6093": {
+      "n": 1729,
+      "periods": {
+        "fixed": {
+          "minimum": 1.0,
+          "average": 1.0
+        },
+        "stopped": {
+          "minimum": 0.0,
+          "average": 0.0
+        },
+        "integrated": {
+          "minimum": 0.9202633900302699,
+          "average": 0.9958772686083932
+        },
+        "endpoint": {
+          "minimum": 0.8201089668600471,
+          "average": 0.9904371592767114
+        },
+        "integrated10": {
+          "minimum": 0.5146308705668158,
+          "average": 0.9617714971314224
+        },
+        "endpoint10": {
+          "minimum": 0.13763079035810397,
+          "average": 0.9143842547579725
+        },
+        "mean_integrated": {
+          "minimum": 0.9958772686083932,
+          "average": 0.995877268608393
+        },
+        "unit_integrated": {
+          "minimum": 0.9240730951879405,
+          "average": 1.0
+        },
+        "mean_endpoint": {
+          "minimum": 0.9904371592767114,
+          "average": 0.9904371592767112
+        },
+        "unit_endpoint": {
+          "minimum": 0.8280272596587044,
+          "average": 1.0
+        },
+        "mean_integrated10": {
+          "minimum": 0.9617714971314224,
+          "average": 0.9617714971314226
+        },
+        "unit_integrated10": {
+          "minimum": 0.5350864234402378,
+          "average": 1.0
+        },
+        "mean_endpoint10": {
+          "minimum": 0.9143842547579725,
+          "average": 0.9143842547579727
+        },
+        "unit_endpoint10": {
+          "minimum": 0.15051745438741543,
+          "average": 1.0
+        }
+      },
+      "scores": {
+        "fixed": {
+          "log_gain": 0.0,
+          "expected": 0.0,
+          "log_affinity": 0.0
+        },
+        "stopped": {
+          "log_gain": 347.82915801155303,
+          "expected": 309.41003912451674,
+          "log_affinity": -79.27071735376015
+        },
+        "integrated": {
+          "log_gain": 0.5691300371644588,
+          "expected": 0.21900089941924927,
+          "log_affinity": -0.054908641484019555
+        },
+        "endpoint": {
+          "log_gain": 1.8807724035354245,
+          "expected": 1.178083670973824,
+          "log_affinity": -0.29525293640976513
+        },
+        "integrated10": {
+          "log_gain": 14.515945240837329,
+          "expected": 17.193837047498597,
+          "log_affinity": -4.128628776874155
+        },
+        "endpoint10": {
+          "log_gain": 60.43354311759229,
+          "expected": 60.91459285822035,
+          "log_affinity": -14.945440878065627
+        },
+        "mean_integrated": {
+          "log_gain": 0.6649796312526688,
+          "expected": 0.1645921648294384,
+          "log_affinity": -0.040940523847209524
+        },
+        "unit_integrated": {
+          "log_gain": -0.0711800522404967,
+          "expected": 0.06994834662243922,
+          "log_affinity": -0.017594173670169865
+        },
+        "mean_endpoint": {
+          "log_gain": 1.945602909800176,
+          "expected": 0.895833600288748,
+          "log_affinity": -0.21950825854002892
+        },
+        "unit_endpoint": {
+          "log_gain": 0.04461143927462413,
+          "expected": 0.37539444546664724,
+          "log_affinity": -0.09476949555457151
+        },
+        "mean_integrated10": {
+          "log_gain": 13.412058964025261,
+          "expected": 11.57955969100554,
+          "log_affinity": -2.8558715035479705
+        },
+        "unit_integrated10": {
+          "log_gain": 4.344371210521334,
+          "expected": 5.334561793678038,
+          "log_affinity": -1.3289327111303093
+        },
+        "mean_endpoint10": {
+          "log_gain": 48.52606018338023,
+          "expected": 40.71037604005843,
+          "log_affinity": -10.024369374265863
+        },
+        "unit_endpoint10": {
+          "log_gain": 20.82234317576382,
+          "expected": 24.20734344513002,
+          "log_affinity": -5.923604980417085
+        }
+      }
+    },
+    "L2-7093": {
+      "n": 1841,
+      "periods": {
+        "fixed": {
+          "minimum": 1.0,
+          "average": 1.0
+        },
+        "stopped": {
+          "minimum": 0.0,
+          "average": 0.0
+        },
+        "integrated": {
+          "minimum": 0.9387036749433588,
+          "average": 0.9959624082186476
+        },
+        "endpoint": {
+          "minimum": 0.8606373992892208,
+          "average": 0.9906343885495625
+        },
+        "integrated10": {
+          "minimum": 0.5861411585825056,
+          "average": 0.9625550505126897
+        },
+        "endpoint10": {
+          "minimum": 0.22294726329573603,
+          "average": 0.9161418724760833
+        },
+        "mean_integrated": {
+          "minimum": 0.9959624082186476,
+          "average": 0.9959624082186473
+        },
+        "unit_integrated": {
+          "minimum": 0.9425091421093892,
+          "average": 1.0
+        },
+        "mean_endpoint": {
+          "minimum": 0.9906343885495625,
+          "average": 0.9906343885495623
+        },
+        "unit_endpoint": {
+          "minimum": 0.8687739990021174,
+          "average": 1.0
+        },
+        "mean_integrated10": {
+          "minimum": 0.9625550505126897,
+          "average": 0.9625550505126896
+        },
+        "unit_integrated10": {
+          "minimum": 0.6089429983981766,
+          "average": 1.0
+        },
+        "mean_endpoint10": {
+          "minimum": 0.9161418724760833,
+          "average": 0.9161418724760834
+        },
+        "unit_endpoint10": {
+          "minimum": 0.243354517453907,
+          "average": 1.0
+        }
+      },
+      "scores": {
+        "fixed": {
+          "log_gain": 0.0,
+          "expected": 0.0,
+          "log_affinity": 0.0
+        },
+        "stopped": {
+          "log_gain": 339.4717037004626,
+          "expected": 319.99847183094585,
+          "log_affinity": -80.01875640439204
+        },
+        "integrated": {
+          "log_gain": -0.06863888840360455,
+          "expected": 0.2311922041865575,
+          "log_affinity": -0.057571637862065456
+        },
+        "endpoint": {
+          "log_gain": 0.587948419902905,
+          "expected": 1.245161493685795,
+          "log_affinity": -0.30728533860743534
+        },
+        "integrated10": {
+          "log_gain": 18.88660699318276,
+          "expected": 18.41488269160417,
+          "log_affinity": -4.46827410531932
+        },
+        "endpoint10": {
+          "log_gain": 81.24298670712956,
+          "expected": 71.2540404666783,
+          "log_affinity": -17.348120927889266
+        },
+        "mean_integrated": {
+          "log_gain": -0.02304910414153337,
+          "expected": 0.19533725557871146,
+          "log_affinity": -0.04861630084826671
+        },
+        "unit_integrated": {
+          "log_gain": 0.020117768105504252,
+          "expected": 0.0691761941754763,
+          "log_affinity": -0.017274704038458273
+        },
+        "mean_endpoint": {
+          "log_gain": 0.6474381830375779,
+          "expected": 1.0343717120052558,
+          "log_affinity": -0.2567515249892306
+        },
+        "unit_endpoint": {
+          "log_gain": 0.2916994163459605,
+          "expected": 0.3750959791239741,
+          "log_affinity": -0.09344183215889612
+        },
+        "mean_integrated10": {
+          "log_gain": 18.72600715972252,
+          "expected": 14.663986665320483,
+          "log_affinity": -3.5219601774236535
+        },
+        "unit_integrated10": {
+          "log_gain": 6.108641199351105,
+          "expected": 5.293804535346088,
+          "log_affinity": -1.3140178686983595
+        },
+        "mean_endpoint10": {
+          "log_gain": 50.822746572429324,
+          "expected": 45.97684409623591,
+          "log_affinity": -11.889605299797836
+        },
+        "unit_endpoint10": {
+          "log_gain": 26.104361888816875,
+          "expected": 24.186686707959698,
+          "log_affinity": -6.035306028116329
+        }
+      }
+    },
+    "L2-8093": {
+      "n": 1994,
+      "periods": {
+        "fixed": {
+          "minimum": 1.0,
+          "average": 1.0
+        },
+        "stopped": {
+          "minimum": 0.0,
+          "average": 0.0
+        },
+        "integrated": {
+          "minimum": 0.940829013750631,
+          "average": 0.995793330592843
+        },
+        "endpoint": {
+          "minimum": 0.86535110592532,
+          "average": 0.9902423026006235
+        },
+        "integrated10": {
+          "minimum": 0.5955206494417236,
+          "average": 0.9610038916652901
+        },
+        "endpoint10": {
+          "minimum": 0.23546346489128173,
+          "average": 0.9126979827315699
+        },
+        "mean_integrated": {
+          "minimum": 0.995793330592843,
+          "average": 0.9957933305928428
+        },
+        "unit_integrated": {
+          "minimum": 0.9448034896864702,
+          "average": 1.0000000000000002
+        },
+        "mean_endpoint": {
+          "minimum": 0.9902423026006235,
+          "average": 0.990242302600624
+        },
+        "unit_endpoint": {
+          "minimum": 0.8738781444225237,
+          "average": 1.0
+        },
+        "mean_integrated10": {
+          "minimum": 0.9610038916652901,
+          "average": 0.9610038916652902
+        },
+        "unit_integrated10": {
+          "minimum": 0.6196859914997499,
+          "average": 1.0
+        },
+        "mean_endpoint10": {
+          "minimum": 0.9126979827315699,
+          "average": 0.91269798273157
+        },
+        "unit_endpoint10": {
+          "minimum": 0.25798617872099866,
+          "average": 1.0
+        }
+      },
+      "scores": {
+        "fixed": {
+          "log_gain": 0.0,
+          "expected": 0.0,
+          "log_affinity": 0.0
+        },
+        "stopped": {
+          "log_gain": 337.56825463641843,
+          "expected": 338.3944882058186,
+          "log_affinity": -83.0249831092699
+        },
+        "integrated": {
+          "log_gain": 0.11669870567434301,
+          "expected": 0.2915958421015122,
+          "log_affinity": -0.07316683183537774
+        },
+        "endpoint": {
+          "log_gain": 1.3101273011092749,
+          "expected": 1.5723189994523195,
+          "log_affinity": -0.3939532295959809
+        },
+        "integrated10": {
+          "log_gain": 16.97534541037988,
+          "expected": 20.505398784683933,
+          "log_affinity": -5.227375441974762
+        },
+        "endpoint10": {
+          "log_gain": 72.10240144577475,
+          "expected": 81.01915641115181,
+          "log_affinity": -20.76367440070309
+        },
+        "mean_integrated": {
+          "log_gain": -0.04889364494030829,
+          "expected": 0.2888649908842299,
+          "log_affinity": -0.07269953617553954
+        },
+        "unit_integrated": {
+          "log_gain": 0.24722134008836802,
+          "expected": 0.07154852925880872,
+          "log_affinity": -0.01794614181025507
+        },
+        "mean_endpoint": {
+          "log_gain": 0.9472722371309756,
+          "expected": 1.5572380133812482,
+          "log_affinity": -0.3925727255105675
+        },
+        "unit_endpoint": {
+          "log_gain": 0.8010955266842433,
+          "expected": 0.3863121537093297,
+          "log_affinity": -0.09729856751125132
+        },
+        "mean_integrated10": {
+          "log_gain": 17.595942815160655,
+          "expected": 20.994229440806667,
+          "log_affinity": -5.414750209264518
+        },
+        "unit_integrated10": {
+          "log_gain": 7.392265126443034,
+          "expected": 5.518301491943141,
+          "log_affinity": -1.3975773187817362
+        },
+        "mean_endpoint10": {
+          "log_gain": 62.07678665468631,
+          "expected": 68.16009218028545,
+          "log_affinity": -17.217232502331893
+        },
+        "unit_endpoint10": {
+          "log_gain": 33.3067633901357,
+          "expected": 28.99857566511041,
+          "log_affinity": -6.850620223511122
+        }
+      }
+    },
+    "L2-9093": {
+      "n": 1861,
+      "periods": {
+        "fixed": {
+          "minimum": 1.0,
+          "average": 1.0
+        },
+        "stopped": {
+          "minimum": 0.0,
+          "average": 0.0
+        },
+        "integrated": {
+          "minimum": 0.9279551850756196,
+          "average": 0.995339627943876
+        },
+        "endpoint": {
+          "minimum": 0.8369331291519726,
+          "average": 0.989193970699883
+        },
+        "integrated10": {
+          "minimum": 0.5424422207307504,
+          "average": 0.957052889535422
+        },
+        "endpoint10": {
+          "minimum": 0.16861942075445352,
+          "average": 0.904138022174706
+        },
+        "mean_integrated": {
+          "minimum": 0.995339627943876,
+          "average": 0.995339627943876
+        },
+        "unit_integrated": {
+          "minimum": 0.9323000501773893,
+          "average": 0.9999999999999999
+        },
+        "mean_endpoint": {
+          "minimum": 0.989193970699883,
+          "average": 0.9891939706998832
+        },
+        "unit_endpoint": {
+          "minimum": 0.8460758495725752,
+          "average": 1.0
+        },
+        "mean_integrated10": {
+          "minimum": 0.957052889535422,
+          "average": 0.957052889535422
+        },
+        "unit_integrated10": {
+          "minimum": 0.5667839538043355,
+          "average": 1.0
+        },
+        "mean_endpoint10": {
+          "minimum": 0.904138022174706,
+          "average": 0.9041380221747061
+        },
+        "unit_endpoint10": {
+          "minimum": 0.18649743359855217,
+          "average": 1.0
+        }
+      },
+      "scores": {
+        "fixed": {
+          "log_gain": 0.0,
+          "expected": 0.0,
+          "log_affinity": 0.0
+        },
+        "stopped": {
+          "log_gain": 314.38036591900527,
+          "expected": 339.02300822610346,
+          "log_affinity": -84.27137843926829
+        },
+        "integrated": {
+          "log_gain": -0.40741787363829884,
+          "expected": 0.2154342191931037,
+          "log_affinity": -0.05411023541045264
+        },
+        "endpoint": {
+          "log_gain": -0.2576029543461362,
+          "expected": 1.1579616943684576,
+          "log_affinity": -0.2915622856784423
+        },
+        "integrated10": {
+          "log_gain": 13.357080074226003,
+          "expected": 18.174168572994866,
+          "log_affinity": -4.492525382640078
+        },
+        "endpoint10": {
+          "log_gain": 79.79403308560705,
+          "expected": 79.1700099829153,
+          "log_affinity": -18.851832380367664
+        },
+        "mean_integrated": {
+          "log_gain": -0.36330234780682535,
+          "expected": 0.1905989987358837,
+          "log_affinity": -0.04792146885544726
+        },
+        "unit_integrated": {
+          "log_gain": -0.0789191018160452,
+          "expected": 0.07808313748842674,
+          "log_affinity": -0.019438349643697755
+        },
+        "mean_endpoint": {
+          "log_gain": -0.42570703815125177,
+          "expected": 1.0348111914932019,
+          "log_affinity": -0.26093801249839793
+        },
+        "unit_endpoint": {
+          "log_gain": 0.03280482491896358,
+          "expected": 0.4167337528666203,
+          "log_affinity": -0.10302609660065984
+        },
+        "mean_integrated10": {
+          "log_gain": 11.140642309316302,
+          "expected": 17.121676465654367,
+          "log_affinity": -4.087546909890422
+        },
+        "unit_integrated10": {
+          "log_gain": 3.9070962072171405,
+          "expected": 5.291603058728121,
+          "log_affinity": -1.294943434955381
+        },
+        "mean_endpoint10": {
+          "log_gain": 51.75666038940701,
+          "expected": 52.48392712227237,
+          "log_affinity": -13.190414465109525
+        },
+        "unit_endpoint10": {
+          "log_gain": 25.78520568656858,
+          "expected": 24.7154198722397,
+          "log_affinity": -6.17511276198959
+        }
+      }
+    }
+  },
+  "groups": {
+    "L1": {
+      "n": 989,
+      "scores": {
+        "fixed": {
+          "log_gain": 0.0,
+          "expected": 0.0,
+          "log_affinity": 0.0
+        },
+        "stopped": {
+          "log_gain": 210.42065082433717,
+          "expected": 201.2305707784011,
+          "log_affinity": -50.51139939194939
+        },
+        "integrated": {
+          "log_gain": 0.3667385324638751,
+          "expected": 0.08394830085325593,
+          "log_affinity": -0.021197859138757824
+        },
+        "endpoint": {
+          "log_gain": 1.1507105787953331,
+          "expected": 0.44718244809424024,
+          "log_affinity": -0.11367063160207916
+        },
+        "integrated10": {
+          "log_gain": 10.395790695559201,
+          "expected": 6.338318618733335,
+          "log_affinity": -1.5697910195663962
+        },
+        "endpoint10": {
+          "log_gain": 30.3748648048667,
+          "expected": 24.757790792691573,
+          "log_affinity": -5.784755733130705
+        },
+        "mean_integrated": {
+          "log_gain": 0.29531783465413397,
+          "expected": 0.04679765331595914,
+          "log_affinity": -0.011784070098244625
+        },
+        "unit_integrated": {
+          "log_gain": 0.05474069610774246,
+          "expected": 0.026591489145003276,
+          "log_affinity": -0.006651224609096044
+        },
+        "mean_endpoint": {
+          "log_gain": 0.8393694360927592,
+          "expected": 0.2493351955361348,
+          "log_affinity": -0.06309483632083723
+        },
+        "unit_endpoint": {
+          "log_gain": 0.22022141043569593,
+          "expected": 0.14362745479705788,
+          "log_affinity": -0.0359632339825537
+        },
+        "mean_integrated10": {
+          "log_gain": 6.313832991197198,
+          "expected": 3.7824697496920368,
+          "log_affinity": -0.9319410635667379
+        },
+        "unit_integrated10": {
+          "log_gain": 2.4589421424168387,
+          "expected": 1.982536340156667,
+          "log_affinity": -0.4953150732885747
+        },
+        "mean_endpoint10": {
+          "log_gain": 25.811471196425096,
+          "expected": 15.745193401640384,
+          "log_affinity": -3.8065157896394695
+        },
+        "unit_endpoint10": {
+          "log_gain": 12.810295034753874,
+          "expected": 10.075957820715894,
+          "log_affinity": -2.452336895241305
+        }
+      }
+    },
+    "L2": {
+      "n": 7425,
+      "scores": {
+        "fixed": {
+          "log_gain": 0.0,
+          "expected": 0.0,
+          "log_affinity": 0.0
+        },
+        "stopped": {
+          "log_gain": 1339.2494822674394,
+          "expected": 1306.8260073873846,
+          "log_affinity": -326.58583530669034
+        },
+        "integrated": {
+          "log_gain": 0.20977198079689838,
+          "expected": 0.9572231649004227,
+          "log_affinity": -0.2397573465919154
+        },
+        "endpoint": {
+          "log_gain": 3.5212451702014684,
+          "expected": 5.153525858480396,
+          "log_affinity": -1.2880537902916236
+        },
+        "integrated10": {
+          "log_gain": 63.73497771862597,
+          "expected": 74.28828709678157,
+          "log_affinity": -18.316803706808315
+        },
+        "endpoint10": {
+          "log_gain": 293.5729643561036,
+          "expected": 292.3577997189658,
+          "log_affinity": -71.90906858702564
+        },
+        "mean_integrated": {
+          "log_gain": 0.22973453436400176,
+          "expected": 0.8393934100282634,
+          "log_affinity": -0.21017782972646304
+        },
+        "unit_integrated": {
+          "log_gain": 0.11723995413733038,
+          "expected": 0.28875620754515097,
+          "log_affinity": -0.07225336916258096
+        },
+        "mean_endpoint": {
+          "log_gain": 3.114606291817478,
+          "expected": 4.522254517168454,
+          "log_affinity": -1.129770521538225
+        },
+        "unit_endpoint": {
+          "log_gain": 1.1702112072237916,
+          "expected": 1.5535363311665713,
+          "log_affinity": -0.3885359918253788
+        },
+        "mean_integrated10": {
+          "log_gain": 60.87465124822474,
+          "expected": 64.35945226278706,
+          "log_affinity": -15.880128800126565
+        },
+        "unit_integrated10": {
+          "log_gain": 21.752373743532615,
+          "expected": 21.438270879695388,
+          "log_affinity": -5.335471333565786
+        },
+        "mean_endpoint10": {
+          "log_gain": 213.18225379990287,
+          "expected": 207.33123943885215,
+          "log_affinity": -52.32162164150512
+        },
+        "unit_endpoint10": {
+          "log_gain": 106.01867414128498,
+          "expected": 102.10802569043983,
+          "log_affinity": -24.984643994034126
+        }
+      }
+    },
+    "all": {
+      "n": 8414,
+      "scores": {
+        "fixed": {
+          "log_gain": 0.0,
+          "expected": 0.0,
+          "log_affinity": 0.0
+        },
+        "stopped": {
+          "log_gain": 1549.6701330917765,
+          "expected": 1508.0565781657858,
+          "log_affinity": -377.09723469863974
+        },
+        "integrated": {
+          "log_gain": 0.5765105132607735,
+          "expected": 1.0411714657536786,
+          "log_affinity": -0.2609552057306732
+        },
+        "endpoint": {
+          "log_gain": 4.671955748996801,
+          "expected": 5.600708306574637,
+          "log_affinity": -1.4017244218937028
+        },
+        "integrated10": {
+          "log_gain": 74.13076841418517,
+          "expected": 80.6266057155149,
+          "log_affinity": -19.88659472637471
+        },
+        "endpoint10": {
+          "log_gain": 323.94782916097034,
+          "expected": 317.11559051165733,
+          "log_affinity": -77.69382432015635
+        },
+        "mean_integrated": {
+          "log_gain": 0.5250523690181358,
+          "expected": 0.8861910633442226,
+          "log_affinity": -0.22196189982470765
+        },
+        "unit_integrated": {
+          "log_gain": 0.17198065024507284,
+          "expected": 0.3153476966901543,
+          "log_affinity": -0.07890459377167701
+        },
+        "mean_endpoint": {
+          "log_gain": 3.9539757279102368,
+          "expected": 4.771589712704589,
+          "log_affinity": -1.1928653578590622
+        },
+        "unit_endpoint": {
+          "log_gain": 1.3904326176594874,
+          "expected": 1.6971637859636293,
+          "log_affinity": -0.4244992258079325
+        },
+        "mean_integrated10": {
+          "log_gain": 67.18848423942194,
+          "expected": 68.1419220124791,
+          "log_affinity": -16.812069863693303
+        },
+        "unit_integrated10": {
+          "log_gain": 24.211315885949453,
+          "expected": 23.420807219852055,
+          "log_affinity": -5.830786406854361
+        },
+        "mean_endpoint10": {
+          "log_gain": 238.99372499632796,
+          "expected": 223.07643284049254,
+          "log_affinity": -56.12813743114459
+        },
+        "unit_endpoint10": {
+          "log_gain": 118.82896917603885,
+          "expected": 112.18398351115572,
+          "log_affinity": -27.436980889275432
+        }
+      }
+    }
+  }
+}
