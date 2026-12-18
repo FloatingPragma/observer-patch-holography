@@ -4,6 +4,7 @@ import json
 
 import numpy as np
 from scipy.ndimage import gaussian_filter1d
+from scipy.stats import chi2
 
 from . import clock_fit as cf, local_optical as op, reader
 from .gap_clock import HASH
@@ -38,13 +39,13 @@ def weights(B, force, guide, width):
     M = C*s
     # Invert the incidence on centred corner vectors. The inverse is only
     # a proposal mechanism. Check the actual filter after rounding.
-    P = M@np.linalg.pinv(M.T@M,hermitian=True)
+    inverse = np.linalg.pinv(M.T@M,hermitian=True)
     label = np.sign(s*force)
     v = label-label.mean()
     cap = abs(v*force)
     if min(cap) <= 0:
         raise ValueError('need both force signs')
-    smooth = gaussian_filter1d(guide@P,width,axis=0)
+    smooth = gaussian_filter1d((guide@M)@inverse,width,axis=0)
     w = np.sign(np.diff(smooth,axis=0))
     w -= (w@cap/cap.sum())[:,None]
     w *= (.9999*cap)/np.maximum(1.,np.max(abs(w),axis=1,keepdims=True))
@@ -52,18 +53,35 @@ def weights(B, force, guide, width):
         if not np.all(abs(x)<4096):
             raise ArithmeticError('unstable weights')
         return np.rint(GRID*x).astype(np.int64)
-    first,rest = quantize(P@v),quantize(w@P.T)
+    # Round the corner coefficients before taking differences. The dyadic
+    # weights then annihilate all gradient directions exactly.
+    first,rest = M@quantize(inverse@v),quantize(w@inverse.T)@M.T
     check_filter(C,first,rest,force)
     return first/GRID,rest/GRID
 
 
-def meter(first, rest, test):
+def noise_limit(B, opening, closing):
+    """Estimate a common noise scale inside the loop subspace per history."""
+    C = np.sign(B)
+    # Omit the redundant column. QR gives orthonormal directions in the
+    # loop space, independently of any measured value of the meters.
+    Q,tri = np.linalg.qr(C[:,1:])
+    if np.min(abs(np.diag(tri))) < .01 or np.max(abs(C-Q@(Q.T@C))) > 1.e-10:
+        raise ValueError('incomplete loop span')
+    residual = (opening[1:]-closing[:-1])@Q
+    norm = float(np.sum(residual**2)/6)
+    size = int(residual.size)
+    limit = float(np.sqrt(norm/chi2.ppf(.0005,size))+1.e-8)
+    return dict(square=norm,df=size,sd_ratio=limit)
+
+
+def meter(first, rest, test, scale=1.):
     """Two one-sided Gaussian limits. No independence between the two is needed."""
     coeff = -np.diff(rest,axis=0,prepend=np.zeros_like(rest[:1]),append=np.zeros_like(rest[:1]))
     a = float(first@test[0])
     b = float(np.sum(coeff*test))
-    sa = float(np.sqrt(3)*np.linalg.norm(first))
-    sb = float(np.sqrt(3)*np.linalg.norm(coeff))
+    sa = float(scale*np.sqrt(3)*np.linalg.norm(first))
+    sb = float(scale*np.sqrt(3)*np.linalg.norm(coeff))
     high = a+SIGMA*sa+1.e-7
     low = b-SIGMA*sb-1.e-7
     # If the first bound is nonpositive the construction already fails
@@ -78,7 +96,14 @@ def electric(data, force):
     cumulative = j[:-1].cumsum(axis=0)
     guide = cumulative-c[:-1]
     test = cumulative-o[1:]
-    return {str(k):meter(*weights(B,force,guide,k),test) for k in WIDTHS}
+    noise = noise_limit(B,o,c)
+    panel = {}
+    for k in WIDTHS:
+        v,w = weights(B,force,guide,k)
+        panel[str(k)] = meter(v,w,test)
+        if k==2:
+            noise['duration'] = meter(v,w,test,noise['sd_ratio'])['duration']
+    return panel,noise
 
 
 def cycle_lengths(x):
@@ -130,7 +155,7 @@ def booking(key, manifest):
             raise ValueError('changed settlement')
     data = op.packet(key)
     info,_,_,j,*_ = data
-    panel = electric(data, op.first_force(key))
+    panel,noise = electric(data, op.first_force(key))
     upper = panel['2']['duration']
     x = cf.observations(key,manifest,stop=1,independent=True)
     load = np.asarray(info['initial_loads'])-1
@@ -148,8 +173,9 @@ def booking(key, manifest):
         scale = np.array([by_end[h] for h in rows['end']])
         return ({str(k):score(rows,upper,k) for k in RATES}
                 | {'one_percent':score(rows,upper,1,.01)}
-                | {'offset_'+str(k):score(rows,upper,k*scale) for k in RATES})
-    return dict(electric=panel, counts={k:len(rows) for k,rows in groups.items()},
+                | {'offset_'+str(k):score(rows,upper,k*scale) for k in RATES}
+                | {'paired':score(rows,noise['duration'],scale)})
+    return dict(electric=panel, noise=noise, counts={k:len(rows) for k,rows in groups.items()},
                 hand={k:hand(rows) for k,rows in groups.items()})
 
 

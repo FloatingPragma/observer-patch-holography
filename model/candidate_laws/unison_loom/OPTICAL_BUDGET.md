@@ -83,7 +83,9 @@ weights \(|v_f z_{0f}|\). Divide by the larger of one and
 the maximum absolute entry. Multiply each component by
 \(0.9999|v_f z_{0f}|\) and apply P.
 
-Round both sets of seam vectors to multiples of \(2^{-32}\).
+Round the coefficients before applying M, to multiples
+of \(2^{-32}\). Both filters thus lie exactly in the
+loop space.
 Check the displayed inequality at all 648 corners by integer
 arithmetic using signed lower magnitudes from the 224-bit
 initial loop enclosures. Only this inequality and the
@@ -166,15 +168,54 @@ one at departure and arrival. With common starts and one
 percentage point of extra probability error, K equal to one
 scores 23.32 and 7.94. These signs overlap the other panels.
 
-Use \(\log 450=6.10925\ldots\) as threshold. The 18 pooled
-tests cost at most \(18/450\) by Markov's inequality and a
+### Does the result depend on the declared electric noise?
+
+The [angular comparison](MOMENTS.md#check-the-whole-forecast)
+shows extra scatter in a set of outward sums. If D takes
+outward sums, \(DC=0\). The guide uses the closings only
+through loop combinations and the dyadic scoring weights
+annihilate every gradient \(D^\top h\). An additive change
+of that form cannot affect these comparisons with the
+contrasts and transfers fixed. This does not exclude other
+noise changes.
+
+Repeat the two direct tests with independent starts. Allow
+an unknown common standard deviation \(\sqrt3\,s\) for the
+two meters within the loop space of each history, keeping
+independent isotropic Gaussian errors there. The closing
+and next opening measure the same value. Project their
+difference into the 161 orthonormal loop directions and
+sum the squares over directions and pairs, divided by six.
+The result divided by \(s^2\) has a chi-square distribution.
+Use the lower 0.0005 quantile to give an upper limit on s
+and add \(10^{-8}\). The tests recover the same squares by
+removing the separate 319 home gradient directions.
+
+| L2 | Sum divided by six | Degrees of freedom | Upper s | Upper G |
+| --- | ---: | ---: | ---: | ---: |
+| 6093 | 25767.79 | 26404 | 1.00221 | 0.17304 |
+| 7093 | 13997.13 | 13846 | 1.02569 | 0.30583 |
+| 8093 | 10721.54 | 10465 | 1.03569 | 0.63167 |
+| 9093 | 6923.77 | 6923 | 1.02874 | 0.45174 |
+
+The 623 signs score **16.32**. The 207 retaining charge
+score **6.05**, below the threshold. Only the broader
+comparison clears it under both noise assumptions.
+The variance estimate can depend on the same errors.
+On the event that it bounds the true scale, each meter
+margin is at least the margin with the true scale.
+Use a union bound for failures of this event.
+
+Use \(\log 450=6.10925\ldots\) as threshold. The 20 pooled
+tests cost at most \(20/450\) by Markov's inequality and a
 union bound. For the electric comparisons allow 64 one-sided
 four-sigma tails, covering the six smoothing widths in the
-reader on four settlements for both statistics. The combined
+reader on four settlements for both statistics. Add 0.002
+for the four noise estimates. The combined
 allowance is below 0.05 for this family. The exploration is
 retrospective. Other filters, thresholds and earlier uses of
-the archive lie outside that allowance. The last direct
-score clears the threshold by only 0.067.
+the archive lie outside that allowance. The declared-noise
+score of 6.18 clears the threshold by only 0.067.
 
 The test challenges a joint interpretation. Increased
 conversion per unit optical time, a different odds ratio,

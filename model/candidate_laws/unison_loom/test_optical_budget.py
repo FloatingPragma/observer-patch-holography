@@ -4,9 +4,10 @@ from math import erfc, log, sqrt
 
 import numpy as np
 import pytest
+from scipy.stats import chi2
 
 from . import optical_budget as b
-from . import local_rate as lr
+from . import balance, local_rate as lr
 from ..chime import sphere
 
 
@@ -21,7 +22,24 @@ def test_pooled_delivery_and_error_allocation():
     tags = ['1','2','4','8','one_percent','offset_1','offset_2','offset_4','offset_8']
     for group,row in zip(('all','retained'),expected,strict=True):
         np.testing.assert_allclose([doc['pooled'][group][t] for t in tags],row,rtol=0,atol=1.e-5)
-    assert 18/450+64*erfc(b.SIGMA/sqrt(2))/2 < .05
+    assert 20/450+64*erfc(b.SIGMA/sqrt(2))/2+4*.0005 < .05
+    assert 16.32 < doc['pooled']['all']['paired'] < 16.33
+    assert 6.04 < doc['pooled']['retained']['paired'] < log(450)
+    # Rebuild the noise projection as the orthogonal complement of
+    # home gradients. Use the other meter convention and all four runs.
+    for key,item in doc['runs'].items():
+        info,_,_,_,opening,closing,_,B = b.op.packet(key)
+        D = balance.design(info)[0].astype(np.int64)
+        assert not (D@np.sign(B)).any()
+        q = np.linalg.qr(D[1:].T)[0]
+        noise = item['noise']
+        r = closing[:-1]-opening[1:]
+        assert noise['df']==len(r)*(r.shape[1]-q.shape[1])
+        energy = (np.sum(r**2)-np.sum((r@q)**2))/6
+        assert abs(energy-noise['square'])<1.e-8
+        level = chi2.cdf(energy/noise['sd_ratio']**2,noise['df'])
+        assert .000499 < level < .0005
+        assert noise['duration'] > item['electric']['2']['duration']
     assert doc['pooled']['retained']['offset_1'] > log(450)
 
 
@@ -39,7 +57,17 @@ def test_differences_instead_of_filtering_cumulative_readings():
     raw = code[mesh.pair[:,1],:,mesh.slot[:,1]].T
     j = (raw//27-raw//3%3)[:-1]
     v,w = b.weights(B,force,j.cumsum(0)-tape['close'][:-1],2)
+    D = balance.design(info)[0].astype(np.int64)
+    assert not (D@v).any() and not (w@D.T).any()
+    # Add a deliberately large home gradient to both meters. The filter
+    # and residual noise comparison must ignore it.
+    shift = (np.arange(len(j)*mesh.n).reshape(len(j),mesh.n)%17-8)@D
+    v2,w2 = b.weights(B,force,j.cumsum(0)-tape['close'][:-1]+shift,2)
+    assert np.array_equal(v,v2) and np.array_equal(w,w2)
     opening = (tape['lo'][1:]+tape['hi'][1:])*.5
+    base = b.noise_limit(B,np.vstack([opening[0],opening]),tape['close'])
+    perturbed = b.noise_limit(B,np.vstack([opening[0],opening+shift]),tape['close'])
+    assert abs(base['square']-perturbed['square'])<1.e-8
     later = np.sum(w*(j[1:]-np.diff(opening,axis=0)))
     variance = 6*(np.sum(w*w)-np.sum(w[:-1]*w[1:]))
     measured = b.meter(v,w,j.cumsum(0)-opening)
