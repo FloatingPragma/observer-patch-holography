@@ -279,6 +279,45 @@ $\epsilon_r=\sqrt{(K_r+c)^2+\rho^2}$. The occupation detector distinguishes
 the two choices of basis. A detector rotated with the generator would
 erase that distinction.
 
+### A clock without a special initial state
+
+The [inventory comparison](inventory.py) removes the empty preparation
+for the clock itself. Enrol a closed panel of $n$ homes. No material
+crosses its boundary. All homes in the panel use the same local costs
+and conversion amplitude. At the two agreed events, measure the total
+occupation $N_r$ of one block by summing the local counts. Use the same
+uninterrupted exposure on the panel. Centre each sum at $ng_r$ and
+call the two results $X$ and $Y$. The first measurement is sharp.
+For every initial density operator,
+
+$$
+ \mathbb E[Y\mid X=x] =
+ x\left(1-2\frac{\rho^2}{\epsilon_r^2}\sin^2(\epsilon_r s)\right).
+$$
+
+Indeed $H_0$ commutes with the total number and the uniform rotation.
+On the two even levels the centred number has values $-1,1$. Evolution
+multiplies its diagonal by the factor above and adds only pair creation
+and annihilation terms. The two odd levels contribute zero. After the
+first measurement the total is sharp, so the added terms have zero
+expectation even with entanglement within that total. Summing proves
+the identity. Thus $(1-\mathbb E[XY]/\mathbb E[X^2])/2$ gives the
+same hand as starting empty. Keep every trial. If the denominator
+is unresolved, the reader declines to infer a phase. For finite counts
+it bounds both moments after scaling the tags to $[-1,1]$.
+
+For example, take one complete contact as the patch, the tracial
+reference on its kinematic space, and Gauss support as the only
+constraint. Relative entropy to this reference is a constant minus
+entropy. The uniform mixture on the allowed subspace uniquely maximizes
+entropy there. This is a finite A3 example for that patch and reference.
+Both marginal count distributions are stationary. Their correlation
+changes. The [direct check](test_inventory.py) includes every allowed
+initial occupation word of the two-home restriction. The comparison
+does not choose a reference for a whole sphere or provide the two
+agreed events. A first count on an open part of the panel lacks the
+cancellation of boundary currents.
+
 ### Two readings without a phase detector
 
 On contact 0 to 16, put a local pair at 0 in one block $r$ and leave
@@ -446,9 +485,10 @@ inferred from them.
 
 The finite carrier and signed currents address part of A1. The dual
 frame, reciprocal fields and shared alphabet give the specified A2
-comparisons. A3 needs a compatible reference and an entropy minimizer.
-The prepared rotation and common exposures do not establish A3. This
-law has no inherited score from v5.
+comparisons. The tracial example covers one constrained patch.
+Extending A3 to an overlapping cover requires a compatible reference
+and a joint minimizer there. The prepared rotation and common exposures
+do not establish this. The law has no inherited score from v5.
 
 A physical clock requires independent moving instruments and light returns
 on matched events. A common prepared stop and a readable angle give no
