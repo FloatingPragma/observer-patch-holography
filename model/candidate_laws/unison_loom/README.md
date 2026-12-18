@@ -39,6 +39,13 @@ steady and expanding balls give comparable predictions.
 [Clock bounds](PROFILE_CLOCK.md) · [Travel tests](PROFILE_FITS.md)
 · [Replay the two meters](PROFILES.md#replay-the-predictions)
 
+With [six hidden settings](FRONT_DELAY.md) the six loop meters
+respond in the calculation by label 3. At that label the best
+predicted success for any one bit is below 54.5% even given the
+other five. At label 18 the recorded readings identify the whole
+word on each larger sphere. The earliest changes in the means
+cannot all be exact directional point delays.
+
 The [second route](SKY.md) gives the observer a scalar wave on a
 three-dimensional ball. Use two angular bands and a chosen optical
 clock. The electric and loop instruments agree within the measured
@@ -580,4 +587,5 @@ lake env lean ../model/candidate_laws/unison_loom/ElectricTrack.lean
 lake env lean ../model/candidate_laws/unison_loom/HandSource.lean
 lake env lean ../model/candidate_laws/unison_loom/RingMemory.lean
 lake env lean ../model/candidate_laws/unison_loom/DelayHorizon.lean
+lake env lean ../model/candidate_laws/unison_loom/FrontDelay.lean
 ~~~
