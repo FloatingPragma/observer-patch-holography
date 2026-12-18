@@ -206,6 +206,9 @@ With just the three corners of the receiving home this rule gives
 also changes the boundary conditions of the forecast. This comparison
 cannot exclude a different reader at a single home.
 
+[A calibrated triangle reader](LOCAL_CLOCK.md) tests the same two snapshots
+on sixteen new Level 3 settlements and compares two sealed predictions.
+
 ## 2b · What these clocks agree on
 
 On matched active events the receivers can compare the waits they
