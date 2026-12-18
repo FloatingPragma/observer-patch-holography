@@ -85,6 +85,12 @@ with unknown clock offsets. To fit the trial rate of 11/9
 per 13 periods, [at least one import would have to wait](DIAMOND_SKY.md#how-much-waiting-would-hide-the-trial-growth)
 18 or more of its 20 labels after first reach.
 
+For [four other homes](FOUR_HOMES.md), even retiming every
+event and giving each home fixed send and receive delays
+fails to fit the imports at fixed positions in flat space.
+A round surface and a flat square with selective waiting
+both fit. The distinction depends on the missing imports.
+
 [Follow one sign and open the interactive reader](DIMENSION.md)
 · [Proof](Diamond.lean) · [Repeated arrivals and paired clocks](DIAMOND_SKY.md)
 · [Counting shared events](DIAMONDS.md) · [Plan and controls](DIAMOND_PLAN.md)
@@ -411,7 +417,7 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition visibility \
     shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order consent_clock \
     pair_duration rim_range rim_pairs rim_chain rim_static rim_growth \
-    diamonds diamond_geometry diamond_clock dimension diamond_sky diamond_pairs diamond_lags diamond_launch diamond_repeat \
+    diamonds diamond_geometry diamond_clock dimension diamond_sky diamond_pairs diamond_lags diamond_launch diamond_repeat four_homes \
     phase_choice phase_copies phase_step phase_optical phase_radius phase_brightness
 do
     python -B -m "$r.$task"
@@ -449,4 +455,5 @@ lake env lean ../model/candidate_laws/unison_loom/RimRange.lean
 lake env lean ../model/candidate_laws/unison_loom/Diamond.lean
 lake env lean ../model/candidate_laws/unison_loom/ClockRoutes.lean
 lake env lean ../model/candidate_laws/unison_loom/PhaseCopies.lean
+lake env lean ../model/candidate_laws/unison_loom/FourHomes.lean
 ~~~

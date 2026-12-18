@@ -41,6 +41,14 @@ also brings in later impulses. The
 [force delay test](REPLIES.md) asks the reverse question,
 how the loop reading predicts an electric change.
 
+The [phase step comparison](PHASE_STEP.md) uses the same
+57,996 L2 pairs. It splits the reports by parity, tests
+delayed response at fixed total drift and also considers
+large and reversed drifts. Here we keep the whole history
+of each ring together and vary the immediate and delayed
+coefficients jointly in the triangle below. Both analyses
+use the same evidence. Neither supplies a second sample.
+
 ## The electric turn
 
 Use the orientation of [electric balance](BALANCE.md). At ring f,
