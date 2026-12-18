@@ -89,6 +89,18 @@ class Result:
     isolated: dict[str, bool]
 
 
+def competing(info, law, r, m, strength=0.):
+    """Cost floor outside the selected sectors, also for one number change."""
+    # Competing profiles are constant, contain a zero, change sign without
+    # zeros, or have a single sign and at least two nonzero magnitudes.
+    constant = info.homes * min(m.values())
+    wall = 3 * law.contact
+    with_zero = wall + (m[0] if r else min(m.values()))
+    mixed_sign = 4 * wall
+    single_sign = wall + min(cost for q, cost in m.items() if q)
+    return min(constant, with_zero, mixed_sign, single_sign + strength)
+
+
 def select(g, t, law=Law()):
     """Bound the ground and the cost of changing one block number by one."""
     info = transport_bounds(t)
@@ -100,20 +112,13 @@ def select(g, t, law=Law()):
     if len(proved) != 1:
         raise ValueError("Magnitude unresolved by the local bounds")
     r, m = proved[0]
-    # Competing profiles are constant, contain a zero, change sign without
-    # zeros, or have a single sign and at least two nonzero magnitudes.
-    constant = info.homes * min(m.values())
-    wall = 3 * law.contact
-    with_zero = wall + (m[0] if r else min(m.values()))
-    mixed_sign = 4 * wall
-    single_sign = wall + min(cost for q, cost in m.items() if q)
-    other = min(constant, with_zero, mixed_sign, single_sign)
+    other = competing(info, law, r, m)
     if other <= 1e-8:
         raise ValueError("Competing sign patterns unresolved")
     intervals, isolated = {}, {}
     for name, (strength, _) in law.blocks().items():
         upper = sqrt((strength*r)**2 + info.smallest)
-        competitor = min(constant, with_zero, mixed_sign, single_sign + strength)
+        competitor = competing(info, law, r, m, strength)
         intervals[name] = Band(min(competitor, strength*r), upper)
         isolated[name] = bool(competitor > upper + 1e-8)
     return Result(r, m, other, intervals, isolated)

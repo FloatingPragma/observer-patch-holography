@@ -15,6 +15,10 @@ preparation](#preparing-the-ordered-sector) reaches either sector
 with a bounded error. It needs reservoirs and matched gates. The
 closed law alone cannot cool a random initialization into either sector.
 
+The [dynamical link comparison](gauged/README.md) keeps these ports and
+counters. It tests whether ordering and a measurable energy cost survive
+when each hop must pay into a fluctuating electric field.
+
 The results are finite operator inequalities and calculated means.
 Run them with the repository dependencies.
 
