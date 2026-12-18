@@ -19,6 +19,7 @@ Whether the records carry the required optical current remains open.
 [Calculation](modular_clock.py) · [Per-history events and results](modular_clock.json)
 · [Tests](test_modular_clock.py) · [Lean identities](ModularClock.lean)
 · [Phase calibration](CLOCK_FIT.md) · [Carriage](CARRIAGE.md)
+· [A bound for two echoes on one clock](ECHO_BUDGET.md)
 
 ## Which algebra runs this clock?
 

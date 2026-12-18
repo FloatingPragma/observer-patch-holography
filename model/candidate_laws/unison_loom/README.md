@@ -31,6 +31,7 @@ distinguish the loop force. They leave the geometry open.
 · [Modular hand clock](MODULAR_CLOCK.md)
 · [Quiet current and driven response](WINDOWS.md)
 · [Expansion limits](EXPANSION.md)
+· [Can a second echo return?](ECHO_BUDGET.md)
 · [A gravity comparison](SKY.md#step-6--a-physical-discriminator-for-gravity)
 · [Finite implications in Lean](SkyReadings.lean)
 
@@ -232,7 +233,7 @@ python -B -m "$r.comparison"
 python -B -m "$r.radial"
 for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels slow_band carrier plane gravity_direct gravity_depth gravity_entropy \
     clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage \
-    inside_out modular_clock expansion sky sky_current windows residual
+    inside_out modular_clock expansion sky sky_current windows residual echo_budget
 do
     python -B -m "$r.$task"
 done

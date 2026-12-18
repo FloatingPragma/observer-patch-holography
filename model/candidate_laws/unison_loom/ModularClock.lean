@@ -92,6 +92,32 @@ theorem double_ratio {x y z w a b c d : ℝ}
   unfold pair crossRatio
   field_simp
 
+-- Normalize the remaining conformal interval at the first send to 1.
+-- A calibrated first echo implies twice the comoving separation is at
+-- least 1 - a. On the second send at most b remains up to the horizon.
+-- A causal reply, even with a hold at the relay, must finish before it.
+theorem reply_budget {a b d last : ℝ} (first : 1-a ≤ 2*d)
+    (second : 2*d ≤ b-last) (finite : 0 < last) : 1 < a+b := by
+  linarith
+
+-- Each certified lower duration removes at least half the interval.
+theorem horizon {a b d last : ℝ} (first : 1-a ≤ 2*d)
+    (second : 2*d ≤ b-last) (finite : 0 < last)
+    (flight : a ≤ 1/2) (gap : b ≤ 1/2) : False := by
+  linarith [reply_budget first second finite]
+
+-- An actual return is only an upper bound if the first relay may wait.
+-- Both equal observed durations can then fit a small comoving distance.
+theorem waiting {a b : ℝ} (a0 : 0 < a) (a1 : a < 1)
+    (b0 : 0 < b) (b1 : b < 1) :
+    ∃ d : ℝ, 0 < d ∧ 2*d < 1-a ∧ 2*d < b-b*a ∧ 0 < b*a := by
+  have hp : 0 < b*(1-a) := mul_pos b0 (by linarith)
+  have hq : 0 < (1-b)*(1-a) := mul_pos (by linarith) (by linarith)
+  exact ⟨b*(1-a)/4, by linarith, by linarith, by linarith, mul_pos b0 a0⟩
+
+assert_no_sorry reply_budget
+assert_no_sorry horizon
+assert_no_sorry waiting
 assert_no_sorry double_ratio
 assert_no_sorry lag_ratio
 assert_no_sorry log_margin
