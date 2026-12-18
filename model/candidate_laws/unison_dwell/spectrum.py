@@ -57,7 +57,7 @@ def wave(rate, impulse, k, radius, d, model, gaps=(0.,)):
     return np.stack(rows)
 
 
-def audit(root, trial):
+def audit(root, trial, decode=replay):
     log, data, _, receipts = receive(root/trial['key'])
     if receipts != trial['receipts']:
         raise ValueError('wrong trial')
@@ -66,7 +66,7 @@ def audit(root, trial):
     raw = data['rate'][:, :, 1]
     flux = reader.verify(log, dict(lo=data['lo'], hi=data['hi'], rate=raw, close=data['close']))[0]
     drive = flux@G
-    d = replay(chart, raw)
+    d = decode(chart, raw)
     mean = (d@chart.area)/chart.area.sum()
     k, basis = np.linalg.eigh(G.T@G + np.eye(G.shape[1])*m2)
     if k[9] <= k[8] + 1e-9:
@@ -92,9 +92,10 @@ def audit(root, trial):
     return row
 
 
-def report(root):
-    records = json.loads(Path(__file__).with_name('reserve.json').read_text())['trials']
-    rows = [audit(root, r) for r in records]
+def report(root, records=None, decode=replay):
+    if records is None:
+        records = json.loads(Path(__file__).with_name('reserve.json').read_text())['trials']
+    rows = [audit(root, r, decode) for r in records]
     sums = {}
     for level in ('L1','L2'):
         runs = [r for r in rows if r['key'].startswith(level)]

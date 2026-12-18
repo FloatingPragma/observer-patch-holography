@@ -1,0 +1,196 @@
+{
+  "runs": [
+    {
+      "key": "L1-2302",
+      "observers": [
+        {
+          "receiver": 0,
+          "active_sha256": "62e5b16d6853633fe02f57fdd25963d7b0e21cc1f3382f4b8bd1ebbc095724e5",
+          "writes": 12,
+          "resets": 5,
+          "longest_uninterrupted_writes": 5,
+          "summed_programmed_share": 8.266666666666666
+        },
+        {
+          "receiver": 79,
+          "active_sha256": "62e5b16d6853633fe02f57fdd25963d7b0e21cc1f3382f4b8bd1ebbc095724e5",
+          "writes": 12,
+          "resets": 5,
+          "longest_uninterrupted_writes": 5,
+          "summed_programmed_share": 8.3
+        }
+      ]
+    },
+    {
+      "key": "L1-3302",
+      "observers": [
+        {
+          "receiver": 0,
+          "active_sha256": "54abb3969553c0fb8bd7c4473f55b2c5b4016fa854cd0c9277f2ed09b91232ca",
+          "writes": 10,
+          "resets": 0,
+          "longest_uninterrupted_writes": 10,
+          "summed_programmed_share": 7.766666666666666
+        },
+        {
+          "receiver": 79,
+          "active_sha256": "54abb3969553c0fb8bd7c4473f55b2c5b4016fa854cd0c9277f2ed09b91232ca",
+          "writes": 10,
+          "resets": 5,
+          "longest_uninterrupted_writes": 4,
+          "summed_programmed_share": 7.133333333333333
+        }
+      ]
+    },
+    {
+      "key": "L1-4302",
+      "observers": [
+        {
+          "receiver": 0,
+          "active_sha256": "b66b764c745500992caf61576321e1db073cd45f2ec1a5142c75dce791345112",
+          "writes": 16,
+          "resets": 8,
+          "longest_uninterrupted_writes": 5,
+          "summed_programmed_share": 10.899999999999999
+        },
+        {
+          "receiver": 79,
+          "active_sha256": "b66b764c745500992caf61576321e1db073cd45f2ec1a5142c75dce791345112",
+          "writes": 16,
+          "resets": 0,
+          "longest_uninterrupted_writes": 16,
+          "summed_programmed_share": 10.7
+        }
+      ]
+    },
+    {
+      "key": "L1-41502",
+      "observers": [
+        {
+          "receiver": 0,
+          "active_sha256": "75ca4eb8e9bc847e66580a7ca78c799bc628c1cd35854a59b5e3dc1ec51c831d",
+          "writes": 23,
+          "resets": 0,
+          "longest_uninterrupted_writes": 23,
+          "summed_programmed_share": 15.333333333333332
+        },
+        {
+          "receiver": 79,
+          "active_sha256": "75ca4eb8e9bc847e66580a7ca78c799bc628c1cd35854a59b5e3dc1ec51c831d",
+          "writes": 23,
+          "resets": 7,
+          "longest_uninterrupted_writes": 9,
+          "summed_programmed_share": 14.933333333333332
+        }
+      ]
+    },
+    {
+      "key": "L2-2303",
+      "observers": [
+        {
+          "receiver": 0,
+          "active_sha256": "ae07235b70202875d55df338b9697792b1d02ce528b2d97e44dc55d01feda917",
+          "writes": 20,
+          "resets": 5,
+          "longest_uninterrupted_writes": 6,
+          "summed_programmed_share": 14.129629629629633
+        },
+        {
+          "receiver": 319,
+          "active_sha256": "ae07235b70202875d55df338b9697792b1d02ce528b2d97e44dc55d01feda917",
+          "writes": 20,
+          "resets": 2,
+          "longest_uninterrupted_writes": 16,
+          "summed_programmed_share": 13.944444444444446
+        }
+      ]
+    },
+    {
+      "key": "L2-3303",
+      "observers": [
+        {
+          "receiver": 0,
+          "active_sha256": "cea505c77534121be59d97a940b1cf9aa33a8d1a3485115a3d72f7f68a31f937",
+          "writes": 30,
+          "resets": 6,
+          "longest_uninterrupted_writes": 9,
+          "summed_programmed_share": 19.259259259259267
+        },
+        {
+          "receiver": 319,
+          "active_sha256": "cea505c77534121be59d97a940b1cf9aa33a8d1a3485115a3d72f7f68a31f937",
+          "writes": 30,
+          "resets": 6,
+          "longest_uninterrupted_writes": 10,
+          "summed_programmed_share": 18.592592592592595
+        }
+      ]
+    },
+    {
+      "key": "L2-4303",
+      "observers": [
+        {
+          "receiver": 0,
+          "active_sha256": "6381f5b6643685c24765da753ded59a97a890f631763b113f70b43ebcf1ad5ca",
+          "writes": 41,
+          "resets": 7,
+          "longest_uninterrupted_writes": 26,
+          "summed_programmed_share": 24.90740740740741
+        },
+        {
+          "receiver": 319,
+          "active_sha256": "6381f5b6643685c24765da753ded59a97a890f631763b113f70b43ebcf1ad5ca",
+          "writes": 41,
+          "resets": 8,
+          "longest_uninterrupted_writes": 11,
+          "summed_programmed_share": 24.537037037037038
+        }
+      ]
+    },
+    {
+      "key": "L2-41503",
+      "observers": [
+        {
+          "receiver": 0,
+          "active_sha256": "2af5eb49b5dc28d78096dad7ef3a79948bb7356ff1e5db67830a3044d11f5ed9",
+          "writes": 138,
+          "resets": 14,
+          "longest_uninterrupted_writes": 52,
+          "summed_programmed_share": 72.88888888888889
+        },
+        {
+          "receiver": 319,
+          "active_sha256": "2af5eb49b5dc28d78096dad7ef3a79948bb7356ff1e5db67830a3044d11f5ed9",
+          "writes": 138,
+          "resets": 6,
+          "longest_uninterrupted_writes": 69,
+          "summed_programmed_share": 75.16666666666667
+        }
+      ]
+    }
+  ],
+  "longest_writes": 138,
+  "assigned_seconds": 7.43992086e-42,
+  "longest_hand_window": 69,
+  "summed_home_writes": 580,
+  "targets": {
+    "electron": {
+      "cycles_per_tick": 6.661370694700182e-24,
+      "ticks_per_cycle": 1.5011925410420483e+23,
+      "phase_radians": 5.775938453497126e-21,
+      "single_probe_tv_upper": 2.887969226748563e-21
+    },
+    "muon": {
+      "cycles_per_tick": 1.3773601789712627e-21,
+      "ticks_per_cycle": 7.260265072763252e+20,
+      "phase_radians": 1.1942808750104947e-18,
+      "single_probe_tv_upper": 5.971404375052474e-19
+    },
+    "proton": {
+      "cycles_per_tick": 1.2231293609755352e-20,
+      "ticks_per_cycle": 8.175750103835515e+19,
+      "phase_radians": 1.0605504832932787e-17,
+      "single_probe_tv_upper": 5.302752416466393e-18
+    }
+  }
+}

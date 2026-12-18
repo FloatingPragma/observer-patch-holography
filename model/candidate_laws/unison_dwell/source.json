@@ -1,0 +1,1659 @@
+{
+  "law": "Counter, no launch, first rate",
+  "runs": [
+    {
+      "key": "L1-2302",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 12,
+          "last_receipt": 23,
+          "seal": 24,
+          "active_sha256": "62e5b16d6853633fe02f57fdd25963d7b0e21cc1f3382f4b8bd1ebbc095724e5",
+          "local_sha256": "091a0cce363292f37418a66756c8be3cc7dd584495eabfde738469246134ab30"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 12,
+          "last_receipt": 23,
+          "seal": 24,
+          "active_sha256": "62e5b16d6853633fe02f57fdd25963d7b0e21cc1f3382f4b8bd1ebbc095724e5",
+          "local_sha256": "c470efd170a43bdc34c9512a5908e881ce1396bdb06ab7d11351aaa03adebe6c"
+        }
+      ],
+      "writes": 12,
+      "paths": 3,
+      "reversal": {
+        "equal_contrasts": 1440,
+        "equal_shares": 504,
+        "reversed_nonzero_rates": 504
+      },
+      "stock": {
+        "edges": [
+          74,
+          117,
+          83
+        ],
+        "labels": [
+          "central",
+          "outside_tip",
+          "central"
+        ],
+        "transfers": [
+          0,
+          1,
+          0
+        ],
+        "estimates": [
+          -0.1303828821809879,
+          1.4895093094863847,
+          0.8993287459851996
+        ],
+        "covariance": [
+          [
+            3.143899715239453,
+            -0.02025594594922296,
+            0.003101351416831939
+          ],
+          [
+            -0.02025594594922295,
+            3.1439014529875586,
+            -0.0038834865689605664
+          ],
+          [
+            0.0031013514168319396,
+            -0.003883486568960565,
+            3.1437740045948046
+          ]
+        ],
+        "groups": {
+          "pooled": {
+            "n": 3,
+            "moves": 1,
+            "signed": 1.4895093094863847,
+            "variance": 3.1439014529875586,
+            "square": -6.387145300454076,
+            "square_variance": 71.8804193398217
+          },
+          "central": {
+            "n": 2,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": -5.461881830513125,
+            "square_variance": 39.53487929641999
+          },
+          "inside_tip": {
+            "n": 0,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 0.0,
+            "square_variance": 0.0
+          },
+          "outside_tip": {
+            "n": 1,
+            "moves": 1,
+            "signed": 1.4895093094863847,
+            "variance": 3.1439014529875586,
+            "square": -0.9252634699409521,
+            "square_variance": 32.3438385041448
+          }
+        }
+      },
+      "tests": {
+        "outside": {
+          "moves": 1,
+          "information": 0.3180898124326544,
+          "numerator": 0.4738821357040407,
+          "full_vs_omit_nats": 0.31483722948771353,
+          "full_vs_invert_nats": 0.9477642714080814,
+          "on_touched_corners": {
+            "corners": 2,
+            "observed": 1,
+            "expected": 0.7662781389648098,
+            "omitted": 0.62377292009989,
+            "inverted": 0.62377292009989
+          }
+        },
+        "inside": {
+          "moves": 1,
+          "information": 0.3180898124326543,
+          "numerator": -0.1790857670727828,
+          "full_vs_omit_nats": -0.33813067328910995,
+          "full_vs_invert_nats": -0.3581715341455656,
+          "on_touched_corners": {
+            "corners": 2,
+            "observed": 2,
+            "expected": 0.7662781389648099,
+            "omitted": 0.62377292009989,
+            "inverted": 0.62377292009989
+          }
+        },
+        "both": {
+          "moves": 2,
+          "information": 0.6356678449064861,
+          "numerator": 0.2942845886724355,
+          "full_vs_omit_nats": -0.023549333780807535,
+          "full_vs_invert_nats": 0.588569177344871,
+          "on_touched_corners": {
+            "corners": 4,
+            "observed": 3,
+            "expected": 1.5325562779296198,
+            "omitted": 1.24754584019978,
+            "inverted": 1.24754584019978
+          }
+        },
+        "all_edges": {
+          "moves": 22,
+          "information": 8.183377374890641,
+          "numerator": 10.662901059560856,
+          "full_vs_omit_nats": 6.571212372115535,
+          "full_vs_invert_nats": 21.32580211912171,
+          "on_touched_corners": {
+            "corners": 29,
+            "observed": 15,
+            "expected": 10.707114661490948,
+            "omitted": 8.834052394977384,
+            "inverted": 10.707114661490948
+          }
+        }
+      }
+    },
+    {
+      "key": "L1-3302",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 10,
+          "last_receipt": 21,
+          "seal": 22,
+          "active_sha256": "54abb3969553c0fb8bd7c4473f55b2c5b4016fa854cd0c9277f2ed09b91232ca",
+          "local_sha256": "d1d2e09b796b8b8252511b951eab26d454bfc44bb0d22c27fbe70f4a688b00b6"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 10,
+          "last_receipt": 21,
+          "seal": 22,
+          "active_sha256": "54abb3969553c0fb8bd7c4473f55b2c5b4016fa854cd0c9277f2ed09b91232ca",
+          "local_sha256": "fb3c50eb6b2dddd0086642a68b85f15b02ce8dd39604be822b88b144648d930b"
+        }
+      ],
+      "writes": 10,
+      "paths": 2,
+      "reversal": {
+        "equal_contrasts": 1200,
+        "equal_shares": 420,
+        "reversed_nonzero_rates": 420
+      },
+      "stock": {
+        "edges": [
+          78,
+          81
+        ],
+        "labels": [
+          "central",
+          "outside_tip"
+        ],
+        "transfers": [
+          0,
+          0
+        ],
+        "estimates": [
+          3.027179007382849,
+          -2.4340210776487505
+        ],
+        "covariance": [
+          [
+            3.1438516254647575,
+            -0.016388220884294345
+          ],
+          [
+            -0.016388220884294338,
+            3.1438516254647584
+          ]
+        ],
+        "groups": {
+          "pooled": {
+            "n": 2,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 8.800568098248279,
+            "square_variance": 39.53628646688462
+          },
+          "central": {
+            "n": 1,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 6.0199611172746526,
+            "square_variance": 19.767606085874796
+          },
+          "inside_tip": {
+            "n": 0,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 0.0,
+            "square_variance": 0.0
+          },
+          "outside_tip": {
+            "n": 1,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 2.780606980973627,
+            "square_variance": 19.767606085874807
+          }
+        }
+      },
+      "tests": {
+        "outside": {
+          "moves": 0,
+          "information": 0.0,
+          "numerator": 0.0,
+          "full_vs_omit_nats": 0.0,
+          "full_vs_invert_nats": 0.0,
+          "on_touched_corners": {
+            "corners": 0,
+            "observed": 0,
+            "expected": 0.0,
+            "omitted": 0.0,
+            "inverted": 0.0
+          }
+        },
+        "inside": {
+          "moves": 1,
+          "information": 0.4309292983462578,
+          "numerator": 1.4194371191495827,
+          "full_vs_omit_nats": 1.2039724699764538,
+          "full_vs_invert_nats": 2.8388742382991654,
+          "on_touched_corners": {
+            "corners": 2,
+            "observed": 2,
+            "expected": 0.7512163601214381,
+            "omitted": 0.6431493655021584,
+            "inverted": 0.7512163601214381
+          }
+        },
+        "both": {
+          "moves": 1,
+          "information": 0.4309292983462578,
+          "numerator": 1.4194371191495827,
+          "full_vs_omit_nats": 1.2039724699764538,
+          "full_vs_invert_nats": 2.8388742382991654,
+          "on_touched_corners": {
+            "corners": 2,
+            "observed": 2,
+            "expected": 0.7512163601214381,
+            "omitted": 0.6431493655021584,
+            "inverted": 0.7512163601214381
+          }
+        },
+        "all_edges": {
+          "moves": 20,
+          "information": 6.917155673107126,
+          "numerator": 9.191558343970613,
+          "full_vs_omit_nats": 5.73298050741705,
+          "full_vs_invert_nats": 18.383116687941225,
+          "on_touched_corners": {
+            "corners": 22,
+            "observed": 11,
+            "expected": 8.427433857329536,
+            "omitted": 6.785458664756737,
+            "inverted": 8.427433857329536
+          }
+        }
+      }
+    },
+    {
+      "key": "L1-4302",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 16,
+          "last_receipt": 27,
+          "seal": 28,
+          "active_sha256": "b66b764c745500992caf61576321e1db073cd45f2ec1a5142c75dce791345112",
+          "local_sha256": "e1dc76d4d8b944678dde22a7acd9a92d51e1132f50edd0ad04ecc15f4fe679ce"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 16,
+          "last_receipt": 27,
+          "seal": 28,
+          "active_sha256": "b66b764c745500992caf61576321e1db073cd45f2ec1a5142c75dce791345112",
+          "local_sha256": "25dfa344c61ded122a5a15c830e65b12c4798d3856917d99243286d0d62b7c2a"
+        }
+      ],
+      "writes": 16,
+      "paths": 1,
+      "reversal": {
+        "equal_contrasts": 1920,
+        "equal_shares": 672,
+        "reversed_nonzero_rates": 672
+      },
+      "stock": {
+        "edges": [
+          54
+        ],
+        "labels": [
+          "central"
+        ],
+        "transfers": [
+          0
+        ],
+        "estimates": [
+          2.085826846897958
+        ],
+        "covariance": [
+          [
+            2.3205662827698608
+          ]
+        ],
+        "groups": {
+          "pooled": {
+            "n": 1,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 2.030107352470417,
+            "square_variance": 10.77005574545666
+          },
+          "central": {
+            "n": 1,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 2.030107352470417,
+            "square_variance": 10.77005574545666
+          },
+          "inside_tip": {
+            "n": 0,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 0.0,
+            "square_variance": 0.0
+          },
+          "outside_tip": {
+            "n": 0,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 0.0,
+            "square_variance": 0.0
+          }
+        }
+      },
+      "tests": {
+        "outside": {
+          "moves": 0,
+          "information": 0.0,
+          "numerator": 0.0,
+          "full_vs_omit_nats": 0.0,
+          "full_vs_invert_nats": 0.0,
+          "on_touched_corners": {
+            "corners": 0,
+            "observed": 0,
+            "expected": 0.0,
+            "omitted": 0.0,
+            "inverted": 0.0
+          }
+        },
+        "inside": {
+          "moves": 1,
+          "information": 0.31808981243265433,
+          "numerator": -0.0762895403013966,
+          "full_vs_omit_nats": -0.23533444651772378,
+          "full_vs_invert_nats": -0.1525790806027932,
+          "on_touched_corners": {
+            "corners": 2,
+            "observed": 2,
+            "expected": 0.6490716920878921,
+            "omitted": 0.5867746660295738,
+            "inverted": 0.6778835336630111
+          }
+        },
+        "both": {
+          "moves": 1,
+          "information": 0.31808981243265433,
+          "numerator": -0.0762895403013966,
+          "full_vs_omit_nats": -0.23533444651772378,
+          "full_vs_invert_nats": -0.1525790806027932,
+          "on_touched_corners": {
+            "corners": 2,
+            "observed": 2,
+            "expected": 0.6490716920878921,
+            "omitted": 0.5867746660295738,
+            "inverted": 0.6778835336630111
+          }
+        },
+        "all_edges": {
+          "moves": 27,
+          "information": 6.957975243967418,
+          "numerator": 5.0268379470413915,
+          "full_vs_omit_nats": 1.5478503250576825,
+          "full_vs_invert_nats": 10.053675894082783,
+          "on_touched_corners": {
+            "corners": 29,
+            "observed": 9,
+            "expected": 10.5678807704216,
+            "omitted": 8.891889266130786,
+            "inverted": 10.5678807704216
+          }
+        }
+      }
+    },
+    {
+      "key": "L1-41502",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 23,
+          "last_receipt": 34,
+          "seal": 35,
+          "active_sha256": "75ca4eb8e9bc847e66580a7ca78c799bc628c1cd35854a59b5e3dc1ec51c831d",
+          "local_sha256": "2a4d3ea5a9fe500e1067da289fe81dedff5f822b9e1ccd7727d06a0c35923a72"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 23,
+          "last_receipt": 34,
+          "seal": 35,
+          "active_sha256": "75ca4eb8e9bc847e66580a7ca78c799bc628c1cd35854a59b5e3dc1ec51c831d",
+          "local_sha256": "3ed0e880f1559d9f0233e4c87769a24431034204b63f0f0546afac9d3520c79b"
+        }
+      ],
+      "writes": 23,
+      "paths": 1,
+      "reversal": {
+        "equal_contrasts": 2760,
+        "equal_shares": 966,
+        "reversed_nonzero_rates": 966
+      },
+      "stock": {
+        "edges": [
+          71
+        ],
+        "labels": [
+          "central"
+        ],
+        "transfers": [
+          0
+        ],
+        "estimates": [
+          -0.38252675730510016
+        ],
+        "covariance": [
+          [
+            3.1437661972016757
+          ]
+        ],
+        "groups": {
+          "pooled": {
+            "n": 1,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": -2.9974394771473207,
+            "square_variance": 19.76653180533577
+          },
+          "central": {
+            "n": 1,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": -2.9974394771473207,
+            "square_variance": 19.76653180533577
+          },
+          "inside_tip": {
+            "n": 0,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 0.0,
+            "square_variance": 0.0
+          },
+          "outside_tip": {
+            "n": 0,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 0.0,
+            "square_variance": 0.0
+          }
+        }
+      },
+      "tests": {
+        "outside": {
+          "moves": 0,
+          "information": 0.0,
+          "numerator": 0.0,
+          "full_vs_omit_nats": 0.0,
+          "full_vs_invert_nats": 0.0,
+          "on_touched_corners": {
+            "corners": 0,
+            "observed": 0,
+            "expected": 0.0,
+            "omitted": 0.0,
+            "inverted": 0.0
+          }
+        },
+        "inside": {
+          "moves": 1,
+          "information": 0.43092929834625787,
+          "numerator": 0.5933536483058126,
+          "full_vs_omit_nats": 0.3778889991326837,
+          "full_vs_invert_nats": 1.1867072966116252,
+          "on_touched_corners": {
+            "corners": 2,
+            "observed": 1,
+            "expected": 0.7512163601214381,
+            "omitted": 0.6431493655021584,
+            "inverted": 0.7512163601214381
+          }
+        },
+        "both": {
+          "moves": 1,
+          "information": 0.43092929834625787,
+          "numerator": 0.5933536483058126,
+          "full_vs_omit_nats": 0.3778889991326837,
+          "full_vs_invert_nats": 1.1867072966116252,
+          "on_touched_corners": {
+            "corners": 2,
+            "observed": 1,
+            "expected": 0.7512163601214381,
+            "omitted": 0.6431493655021584,
+            "inverted": 0.7512163601214381
+          }
+        },
+        "all_edges": {
+          "moves": 23,
+          "information": 6.938279174104661,
+          "numerator": 5.556881013857912,
+          "full_vs_omit_nats": 2.0877414268055814,
+          "full_vs_invert_nats": 11.113762027715824,
+          "on_touched_corners": {
+            "corners": 27,
+            "observed": 10,
+            "expected": 10.040004039958252,
+            "omitted": 8.422250514088832,
+            "inverted": 10.040004039958252
+          }
+        }
+      }
+    },
+    {
+      "key": "L2-2303",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 20,
+          "last_receipt": 43,
+          "seal": 44,
+          "active_sha256": "ae07235b70202875d55df338b9697792b1d02ce528b2d97e44dc55d01feda917",
+          "local_sha256": "a0e7333b8309c7860a64cafa3dd68281f3eebdc1fb24f886c1436422f8abf4da"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 20,
+          "last_receipt": 41,
+          "seal": 42,
+          "active_sha256": "ae07235b70202875d55df338b9697792b1d02ce528b2d97e44dc55d01feda917",
+          "local_sha256": "d66bca312071814a87a1dd063453d8636c893ab701a5f103b581e3be6f014c06"
+        }
+      ],
+      "writes": 20,
+      "paths": 9,
+      "reversal": {
+        "equal_contrasts": 9600,
+        "equal_shares": 3240,
+        "reversed_nonzero_rates": 3240
+      },
+      "stock": {
+        "edges": [
+          416,
+          256,
+          284,
+          399,
+          355,
+          30,
+          20,
+          342,
+          354
+        ],
+        "labels": [
+          "inside_tip",
+          "central",
+          "outside_tip",
+          "outside_tip",
+          "inside_tip",
+          "outside_tip",
+          "outside_tip",
+          "central",
+          "central"
+        ],
+        "transfers": [
+          0,
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "estimates": [
+          -0.49168381993821786,
+          0.4352526163348584,
+          1.5849896092972688,
+          -1.2090606571054372,
+          -1.7496199182612715,
+          1.5410179315339516,
+          -2.2316506369265494,
+          1.5356773085178876,
+          0.10317502797295908
+        ],
+        "covariance": [
+          [
+            2.627042336862407,
+            -4.6837403216291884e-05,
+            -0.0003038709100986795,
+            1.2443006316522254e-05,
+            -3.9761575512551805e-06,
+            7.903421152001634e-07,
+            0.00017082970060718308,
+            -1.3574959185344558e-07,
+            3.4588714848179216e-06
+          ],
+          [
+            -4.6837403216291836e-05,
+            3.368635194223821,
+            -8.150383287120903e-08,
+            1.8646373628045463e-06,
+            -0.0012092431771668908,
+            7.85434100598739e-06,
+            -8.993552712763871e-07,
+            1.499940552586349e-05,
+            0.0005370124695797334
+          ],
+          [
+            -0.0003038709100986803,
+            -8.150383287120919e-08,
+            2.6270555499508124,
+            -0.005265468373071522,
+            -7.099488392415079e-06,
+            -7.350305903635826e-05,
+            -0.0024778081849317108,
+            2.550565922980081e-06,
+            9.339711509225476e-06
+          ],
+          [
+            1.2443006316522247e-05,
+            1.8646373628045436e-06,
+            -0.005265468373071522,
+            2.6270721009149476,
+            0.00498318904418965,
+            -0.00495804426015672,
+            -1.2186639506612992e-05,
+            -0.0002567910917695689,
+            -0.0007158643173976558
+          ],
+          [
+            -3.976157551255176e-06,
+            -0.0012092431771668897,
+            -7.099488392415095e-06,
+            0.0049831890441896474,
+            3.2881947726179397,
+            -0.0073056685388867455,
+            2.908436284418267e-07,
+            0.08594128131409318,
+            -1.4763896536437273
+          ],
+          [
+            7.903421152001631e-07,
+            7.854341005987397e-06,
+            -7.350305903635819e-05,
+            -0.004958044260156718,
+            -0.007305668538886751,
+            2.3218588958647297,
+            -1.3491390890433422e-05,
+            -0.2430332629787694,
+            0.014634170329696583
+          ],
+          [
+            0.00017082970060718305,
+            -8.993552712763872e-07,
+            -0.0024778081849317086,
+            -1.2186639506612997e-05,
+            2.908436284418267e-07,
+            -1.3491390890433423e-05,
+            2.299660390381717,
+            4.527866675681551e-06,
+            -3.637251264793471e-07
+          ],
+          [
+            -1.357495918534453e-07,
+            1.4999405525863393e-05,
+            2.550565922980046e-06,
+            -0.00025679109176956897,
+            0.08594128131409319,
+            -0.24303326297876926,
+            4.5278666756815555e-06,
+            2.6616958890573943,
+            -0.17564224160974828
+          ],
+          [
+            3.4588714848179195e-06,
+            0.0005370124695797338,
+            9.339711509225486e-06,
+            -0.0007158643173976542,
+            -1.4763896536437278,
+            0.01463417032969657,
+            -3.6372512647934737e-07,
+            -0.1756422416097483,
+            3.297001413203865
+          ]
+        ],
+        "groups": {
+          "pooled": {
+            "n": 9,
+            "moves": 3,
+            "signed": 1.0465619649894513,
+            "variance": 9.293747665902305,
+            "square": -7.927878418847321,
+            "square_variance": 189.28155050791594
+          },
+          "central": {
+            "n": 3,
+            "moves": 2,
+            "signed": -0.5384276443078175,
+            "variance": 6.666710632366845,
+            "square": -6.768937774164777,
+            "square_variance": 85.39533726456102
+          },
+          "inside_tip": {
+            "n": 2,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": -2.612314272314731,
+            "square_variance": 35.42715260474212
+          },
+          "outside_tip": {
+            "n": 4,
+            "moves": 1,
+            "signed": 1.5849896092972688,
+            "variance": 2.6270555499508124,
+            "square": 1.4533736276321854,
+            "square_variance": 59.4732466689697
+          }
+        }
+      },
+      "tests": {
+        "outside": {
+          "moves": 3,
+          "information": 1.0581720797588132,
+          "numerator": 0.7006515832969382,
+          "full_vs_omit_nats": 0.1715655434175316,
+          "full_vs_invert_nats": 1.4013031665938764,
+          "on_touched_corners": {
+            "corners": 6,
+            "observed": 2,
+            "expected": 2.011610300378932,
+            "omitted": 1.9528906367194567,
+            "inverted": 2.3527804065542
+          }
+        },
+        "inside": {
+          "moves": 2,
+          "information": 0.8696918018056771,
+          "numerator": 0.5171572938823639,
+          "full_vs_omit_nats": 0.08231139297952533,
+          "full_vs_invert_nats": 1.0343145877647277,
+          "on_touched_corners": {
+            "corners": 4,
+            "observed": 2,
+            "expected": 1.6378624435281708,
+            "omitted": 1.5490031113720857,
+            "inverted": 1.8234497747927247
+          }
+        },
+        "both": {
+          "moves": 5,
+          "information": 1.9620778550944606,
+          "numerator": 1.2520228507092734,
+          "full_vs_omit_nats": 0.2709839231620431,
+          "full_vs_invert_nats": 2.504045701418547,
+          "on_touched_corners": {
+            "corners": 10,
+            "observed": 4,
+            "expected": 3.649472743907103,
+            "omitted": 3.5018937480915424,
+            "inverted": 4.176230181346925
+          }
+        },
+        "all_edges": {
+          "moves": 95,
+          "information": 35.12750301183462,
+          "numerator": 36.68957282575673,
+          "full_vs_omit_nats": 19.125821319839417,
+          "full_vs_invert_nats": 73.37914565151345,
+          "on_touched_corners": {
+            "corners": 103,
+            "observed": 36,
+            "expected": 38.53438407475259,
+            "omitted": 30.498969301907195,
+            "inverted": 38.53438407475259
+          }
+        }
+      }
+    },
+    {
+      "key": "L2-3303",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 30,
+          "last_receipt": 53,
+          "seal": 54,
+          "active_sha256": "cea505c77534121be59d97a940b1cf9aa33a8d1a3485115a3d72f7f68a31f937",
+          "local_sha256": "85f99038ba8331bf3fa99923bade11b19969eba80aba9a5537756b083e5f2e28"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 30,
+          "last_receipt": 51,
+          "seal": 52,
+          "active_sha256": "cea505c77534121be59d97a940b1cf9aa33a8d1a3485115a3d72f7f68a31f937",
+          "local_sha256": "05b1a1646c93742510a3b180142f50bccc40ae04e6e350f626f677dc4e317cfb"
+        }
+      ],
+      "writes": 30,
+      "paths": 9,
+      "reversal": {
+        "equal_contrasts": 14400,
+        "equal_shares": 4860,
+        "reversed_nonzero_rates": 4860
+      },
+      "stock": {
+        "edges": [
+          249,
+          11,
+          400,
+          461,
+          18,
+          341,
+          468,
+          331,
+          357
+        ],
+        "labels": [
+          "central",
+          "central",
+          "inside_tip",
+          "outside_tip",
+          "outside_tip",
+          "inside_tip",
+          "central",
+          "outside_tip",
+          "central"
+        ],
+        "transfers": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          -1
+        ],
+        "estimates": [
+          -0.7115230079696162,
+          -1.5150424950719876,
+          -0.5593250326751469,
+          0.09247248164312255,
+          1.2460152354332243,
+          -0.8785143448777698,
+          0.5743664343086361,
+          1.3848267048323886,
+          -2.247415529219861
+        ],
+        "covariance": [
+          [
+            2.627042621134718,
+            6.358997302355421e-06,
+            0.0008831414481026963,
+            -1.0597179382669899e-07,
+            -2.581455936295636e-08,
+            1.4561841811020216e-05,
+            1.1447533902580918e-05,
+            4.525998708762837e-05,
+            -0.00030330911213116094
+          ],
+          [
+            6.358997302355426e-06,
+            2.2996596915411023,
+            0.00102051068931557,
+            -0.0008362900552577419,
+            -0.0003553189064954288,
+            -1.1345024434984222e-05,
+            -7.669357849527059e-05,
+            0.0017933118215831358,
+            8.199167602120502e-06
+          ],
+          [
+            0.0008831414481026984,
+            0.00102051068931557,
+            2.6270489286587027,
+            -2.0796901104515246e-07,
+            -2.3050338100840235e-06,
+            -0.0014432225973331437,
+            4.656292744698239e-08,
+            -0.004023193150676356,
+            0.0008779776135755854
+          ],
+          [
+            -1.0597179382669891e-07,
+            -0.0008362900552577421,
+            -2.079690110451527e-07,
+            2.917832954662659,
+            0.0018087149984071017,
+            9.533228393672146e-06,
+            -0.006514895649491889,
+            -7.031827247045229e-06,
+            -1.0957461977389443e-06
+          ],
+          [
+            -2.5814559362956286e-08,
+            -0.00035531890649542774,
+            -2.305033810084022e-06,
+            0.0018087149984071032,
+            2.2996705419990753,
+            -0.005447663769867539,
+            9.418326434424868e-05,
+            0.0002684879103531501,
+            4.145045011993723e-05
+          ],
+          [
+            1.456184181102022e-05,
+            -1.1345024434984219e-05,
+            -0.001443222597333145,
+            9.533228393672185e-06,
+            -0.005447663769867542,
+            2.6270708444860165,
+            1.2790452739428927e-06,
+            0.0047097801327038195,
+            0.004665793362342294
+          ],
+          [
+            1.144753390258091e-05,
+            -7.669357849527052e-05,
+            4.656292744698245e-08,
+            -0.006514895649491885,
+            9.418326434424878e-05,
+            1.2790452739428923e-06,
+            2.9178312345475086,
+            9.666400000979898e-08,
+            -1.5967373602762788e-07
+          ],
+          [
+            4.5259987087628345e-05,
+            0.0017933118215831372,
+            -0.004023193150676342,
+            -7.0318272470452345e-06,
+            0.0002684879103531491,
+            0.004709780132703813,
+            9.666400000979919e-08,
+            3.36865267731148,
+            0.0022393772816759
+          ],
+          [
+            -0.0003033091121311607,
+            8.199167602120497e-06,
+            0.0008779776135755831,
+            -1.095746197738943e-06,
+            4.145045011993716e-05,
+            0.004665793362342296,
+            -1.596737360276282e-07,
+            0.0022393772816758986,
+            2.62705238576162
+          ]
+        ],
+        "groups": {
+          "pooled": {
+            "n": 9,
+            "moves": 4,
+            "signed": 2.8743802383265917,
+            "variance": 10.475741578798598,
+            "square": -11.56598768997684,
+            "square_variance": 175.01930987484548
+          },
+          "central": {
+            "n": 4,
+            "moves": 2,
+            "signed": 1.5358925212502448,
+            "variance": 5.2547016251206005,
+            "square": -2.289193818401859,
+            "square_variance": 76.22866885493892
+          },
+          "inside_tip": {
+            "n": 2,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": -4.169487826811648,
+            "square_variance": 27.605782922596482
+          },
+          "outside_tip": {
+            "n": 3,
+            "moves": 2,
+            "signed": 1.338487717076347,
+            "variance": 5.221120926658548,
+            "square": -5.107306044763333,
+            "square_variance": 71.18460630779788
+          }
+        }
+      },
+      "tests": {
+        "outside": {
+          "moves": 4,
+          "information": 1.5382711626198464,
+          "numerator": 1.1568164161160417,
+          "full_vs_omit_nats": 0.3876808348061185,
+          "full_vs_invert_nats": 2.3136328322320834,
+          "on_touched_corners": {
+            "corners": 8,
+            "observed": 3,
+            "expected": 2.827438019675944,
+            "omitted": 2.657077314457875,
+            "inverted": 3.1561133636323526
+          }
+        },
+        "inside": {
+          "moves": 2,
+          "information": 0.8150209102216837,
+          "numerator": 1.6284903914450437,
+          "full_vs_omit_nats": 1.220979936334202,
+          "full_vs_invert_nats": 3.2569807828900874,
+          "on_touched_corners": {
+            "corners": 4,
+            "observed": 0,
+            "expected": 1.413319003190268,
+            "omitted": 1.6474619780009603,
+            "inverted": 2.153254816891945
+          }
+        },
+        "both": {
+          "moves": 6,
+          "information": 2.3505990371192804,
+          "numerator": 2.782613771838834,
+          "full_vs_omit_nats": 1.607314253279194,
+          "full_vs_invert_nats": 5.565227543677668,
+          "on_touched_corners": {
+            "corners": 12,
+            "observed": 3,
+            "expected": 4.240757022866212,
+            "omitted": 4.304539292458835,
+            "inverted": 5.309368180524298
+          }
+        },
+        "all_edges": {
+          "moves": 114,
+          "information": 35.82690049717036,
+          "numerator": 43.36707187135087,
+          "full_vs_omit_nats": 25.453621622765695,
+          "full_vs_invert_nats": 86.73414374270175,
+          "on_touched_corners": {
+            "corners": 117,
+            "observed": 36,
+            "expected": 41.940012462930945,
+            "omitted": 34.14219422063886,
+            "inverted": 41.940012462930945
+          }
+        }
+      }
+    },
+    {
+      "key": "L2-4303",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 41,
+          "last_receipt": 64,
+          "seal": 65,
+          "active_sha256": "6381f5b6643685c24765da753ded59a97a890f631763b113f70b43ebcf1ad5ca",
+          "local_sha256": "ea3aa4c4d320b4a2eaa4fcc7ffa7abbe35586aedee6f61be66209aece81bed05"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 41,
+          "last_receipt": 62,
+          "seal": 63,
+          "active_sha256": "6381f5b6643685c24765da753ded59a97a890f631763b113f70b43ebcf1ad5ca",
+          "local_sha256": "a26ba91556f7845f53be208042b58647ed4f6851ecbf0a6382bcf999c1031a97"
+        }
+      ],
+      "writes": 41,
+      "paths": 3,
+      "reversal": {
+        "equal_contrasts": 19680,
+        "equal_shares": 6642,
+        "reversed_nonzero_rates": 6642
+      },
+      "stock": {
+        "edges": [
+          470,
+          476,
+          461
+        ],
+        "labels": [
+          "inside_tip",
+          "outside_tip",
+          "inside_tip"
+        ],
+        "transfers": [
+          0,
+          1,
+          0
+        ],
+        "estimates": [
+          2.406711884597293,
+          2.329762767331199,
+          2.840480507963931
+        ],
+        "covariance": [
+          [
+            2.9178185056229684,
+            1.5819730370074807e-07,
+            0.002307201829866774
+          ],
+          [
+            1.581973037007481e-07,
+            2.9178166812530573,
+            7.919243309303162e-08
+          ],
+          [
+            0.0023072018298667756,
+            7.919243309303148e-08,
+            2.9178185056229586
+          ]
+        ],
+        "groups": {
+          "pooled": {
+            "n": 3,
+            "moves": 1,
+            "signed": 2.329762767331199,
+            "variance": 2.9178166812530573,
+            "square": 10.534932471128629,
+            "square_variance": 62.753255715554005
+          },
+          "central": {
+            "n": 0,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 0.0,
+            "square_variance": 0.0
+          },
+          "inside_tip": {
+            "n": 2,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": 8.024954600338956,
+            "square_variance": 34.05468061974443
+          },
+          "outside_tip": {
+            "n": 1,
+            "moves": 1,
+            "signed": 2.329762767331199,
+            "variance": 2.9178166812530573,
+            "square": 2.5099778707896703,
+            "square_variance": 28.69857509580944
+          }
+        }
+      },
+      "tests": {
+        "outside": {
+          "moves": 1,
+          "information": 0.34272201075036457,
+          "numerator": 0.7984609091083428,
+          "full_vs_omit_nats": 0.6270999037331605,
+          "full_vs_invert_nats": 1.5969218182166856,
+          "on_touched_corners": {
+            "corners": 2,
+            "observed": 0,
+            "expected": 0.5905262822638166,
+            "omitted": 0.5907494185102132,
+            "inverted": 0.7451941039436505
+          }
+        },
+        "inside": {
+          "moves": 0,
+          "information": 0.0,
+          "numerator": 0.0,
+          "full_vs_omit_nats": 0.0,
+          "full_vs_invert_nats": 0.0,
+          "on_touched_corners": {
+            "corners": 0,
+            "observed": 0,
+            "expected": 0.0,
+            "omitted": 0.0,
+            "inverted": 0.0
+          }
+        },
+        "both": {
+          "moves": 1,
+          "information": 0.34272201075036457,
+          "numerator": 0.7984609091083428,
+          "full_vs_omit_nats": 0.6270999037331605,
+          "full_vs_invert_nats": 1.5969218182166856,
+          "on_touched_corners": {
+            "corners": 2,
+            "observed": 0,
+            "expected": 0.5905262822638166,
+            "omitted": 0.5907494185102132,
+            "inverted": 0.7451941039436505
+          }
+        },
+        "all_edges": {
+          "moves": 112,
+          "information": 35.835933692534375,
+          "numerator": 32.41331054100901,
+          "full_vs_omit_nats": 14.495343694741823,
+          "full_vs_invert_nats": 64.82662108201802,
+          "on_touched_corners": {
+            "corners": 113,
+            "observed": 43,
+            "expected": 40.979302523411384,
+            "omitted": 33.2557088809568,
+            "inverted": 40.979302523411384
+          }
+        }
+      }
+    },
+    {
+      "key": "L2-41503",
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 138,
+          "last_receipt": 161,
+          "seal": 162,
+          "active_sha256": "2af5eb49b5dc28d78096dad7ef3a79948bb7356ff1e5db67830a3044d11f5ed9",
+          "local_sha256": "233c23a35c706e252fd52c456d5ce78705763c3f97536e6d42e941858dd85b15"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 138,
+          "last_receipt": 159,
+          "seal": 160,
+          "active_sha256": "2af5eb49b5dc28d78096dad7ef3a79948bb7356ff1e5db67830a3044d11f5ed9",
+          "local_sha256": "05485dd98d602fbfc9b3d0ed64316f4e53153c32f43936e2d03db4b36e329ba1"
+        }
+      ],
+      "writes": 138,
+      "paths": 8,
+      "reversal": {
+        "equal_contrasts": 66240,
+        "equal_shares": 22356,
+        "reversed_nonzero_rates": 22356
+      },
+      "stock": {
+        "edges": [
+          39,
+          423,
+          269,
+          413,
+          266,
+          307,
+          446,
+          376
+        ],
+        "labels": [
+          "outside_tip",
+          "central",
+          "central",
+          "inside_tip",
+          "central",
+          "central",
+          "inside_tip",
+          "outside_tip"
+        ],
+        "transfers": [
+          1,
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "estimates": [
+          0.6034938471073188,
+          -5.060248864165136,
+          -2.256567589851066,
+          -0.44060214632345385,
+          -0.40030145045730875,
+          -2.8374309230827066,
+          -1.315216879567354,
+          0.5451219295491182
+        ],
+        "covariance": [
+          [
+            2.2998539789563854,
+            0.023731941733410145,
+            -2.7017114389775798e-05,
+            -2.36461245589437e-06,
+            -0.0028011084991834906,
+            -2.709634109664546e-08,
+            6.3706077394765e-06,
+            -2.2009373650177838e-06
+          ],
+          [
+            0.023731941733410162,
+            2.918065608042023,
+            0.00039173478877219396,
+            2.2962776471555423e-05,
+            -0.0032615814236608216,
+            -4.249350631271867e-07,
+            1.456175478782604e-07,
+            -9.859887205865606e-06
+          ],
+          [
+            -2.7017114389775784e-05,
+            0.00039173478877219337,
+            2.627065800943663,
+            7.23943639778345e-06,
+            0.007841534480517222,
+            -1.0672345066428643e-05,
+            -3.6887577366760332e-06,
+            0.0004202626773885534
+          ],
+          [
+            -2.3646124558943683e-06,
+            2.29627764715554e-05,
+            7.239436397783454e-06,
+            3.368635601648279,
+            1.0510331017501303e-06,
+            0.0016956470241123486,
+            -1.6359142348505274e-05,
+            4.577662299472636e-06
+          ],
+          [
+            -0.0028011084991834924,
+            -0.003261581423660823,
+            0.007841534480517118,
+            1.0510331017501301e-06,
+            2.627073881575462,
+            3.817460958982368e-06,
+            -1.1784502029502045e-06,
+            0.002004684250039184
+          ],
+          [
+            -2.709634109664544e-08,
+            -4.249350631271862e-07,
+            -1.0672345066428631e-05,
+            0.0016956470241123493,
+            3.81746095898237e-06,
+            3.3686356141265286,
+            2.8276457840212508e-05,
+            0.0002048498192301679
+          ],
+          [
+            6.370607739476494e-06,
+            1.4561754787826048e-07,
+            -3.6887577366760307e-06,
+            -1.635914234850528e-05,
+            -1.1784502029502058e-06,
+            2.827645784021253e-05,
+            2.9178166817501894,
+            -2.2987363931916296e-05
+          ],
+          [
+            -2.2009373650177766e-06,
+            -9.85988720586558e-06,
+            0.0004202626773885489,
+            4.577662299472634e-06,
+            0.0020046842500391817,
+            0.00020484981923016824,
+            -2.29873639319163e-05,
+            3.368636355561363
+          ]
+        ],
+        "groups": {
+          "pooled": {
+            "n": 8,
+            "moves": 3,
+            "signed": 3.405183366507503,
+            "variance": 8.294765242460684,
+            "square": 17.998976259966582,
+            "square_variance": 173.5100706038989
+          },
+          "central": {
+            "n": 4,
+            "moves": 1,
+            "signed": 2.256567589851066,
+            "variance": 2.627065800943663,
+            "square": 27.368630444667332,
+            "square_variance": 77.84016171910542
+          },
+          "inside_tip": {
+            "n": 2,
+            "moves": 0,
+            "signed": 0.0,
+            "variance": 0.0,
+            "square": -4.3625265917547456,
+            "square_variance": 39.72272001105439
+          },
+          "outside_tip": {
+            "n": 2,
+            "moves": 2,
+            "signed": 1.1486157766564369,
+            "variance": 5.668485932643019,
+            "square": -5.007127592946003,
+            "square_variance": 55.948022171653975
+          }
+        }
+      },
+      "tests": {
+        "outside": {
+          "moves": 3,
+          "information": 1.112446023283295,
+          "numerator": 1.3004768374177416,
+          "full_vs_omit_nats": 0.7442538257760941,
+          "full_vs_invert_nats": 2.600953674835483,
+          "on_touched_corners": {
+            "corners": 6,
+            "observed": 2,
+            "expected": 2.4955272803026882,
+            "omitted": 2.073205773645864,
+            "inverted": 2.1279723642753012
+          }
+        },
+        "inside": {
+          "moves": 5,
+          "information": 1.9359721868255604,
+          "numerator": 2.9998151075998183,
+          "full_vs_omit_nats": 2.0318290141870383,
+          "full_vs_invert_nats": 5.999630215199637,
+          "on_touched_corners": {
+            "corners": 10,
+            "observed": 4,
+            "expected": 4.198353627974134,
+            "omitted": 3.7862015795905597,
+            "inverted": 4.074497460886671
+          }
+        },
+        "both": {
+          "moves": 8,
+          "information": 2.968658147687223,
+          "numerator": 4.220531882595927,
+          "full_vs_omit_nats": 2.736202808752316,
+          "full_vs_invert_nats": 8.441063765191855,
+          "on_touched_corners": {
+            "corners": 16,
+            "observed": 6,
+            "expected": 6.693880908276821,
+            "omitted": 5.859407353236423,
+            "inverted": 6.202469825161973
+          }
+        },
+        "all_edges": {
+          "moves": 111,
+          "information": 32.75410604928686,
+          "numerator": 31.625185661855653,
+          "full_vs_omit_nats": 15.248132637212223,
+          "full_vs_invert_nats": 63.250371323711306,
+          "on_touched_corners": {
+            "corners": 115,
+            "observed": 49,
+            "expected": 41.66006024855564,
+            "omitted": 33.97706243413093,
+            "inverted": 41.66006024855564
+          }
+        }
+      }
+    }
+  ],
+  "combined": {
+    "outside": {
+      "moves": 12,
+      "information": 4.369701088844973,
+      "numerator": 4.430287881643105,
+      "full_vs_omit_nats": 2.2454373372206184,
+      "full_vs_invert_nats": 8.86057576328621,
+      "gain": 1.0138652030347792,
+      "interval_95": [
+        0.07625521287673676,
+        1.9514751931928216
+      ],
+      "on_touched_corners": {
+        "corners": 24,
+        "observed": 8,
+        "expected": 8.691380021586191,
+        "omitted": 7.897696063433299,
+        "inverted": 9.005833158505395
+      }
+    },
+    "inside": {
+      "moves": 13,
+      "information": 5.1187231204107455,
+      "numerator": 6.902878253008442,
+      "full_vs_omit_nats": 4.343516692803069,
+      "full_vs_invert_nats": 13.805756506016884,
+      "gain": 1.3485547255883865,
+      "interval_95": [
+        0.4822568053788735,
+        2.2148526457978996
+      ],
+      "on_touched_corners": {
+        "corners": 26,
+        "observed": 13,
+        "expected": 10.16731762598815,
+        "omitted": 9.479512986097387,
+        "inverted": 10.855291226577119
+      }
+    },
+    "both": {
+      "moves": 25,
+      "information": 9.439673304682985,
+      "numerator": 11.284415230078812,
+      "full_vs_omit_nats": 6.564578577737319,
+      "full_vs_invert_nats": 22.568830460157624,
+      "gain": 1.195424340001328,
+      "interval_95": [
+        0.5574993596217093,
+        1.8333493203809468
+      ],
+      "on_touched_corners": {
+        "corners": 50,
+        "observed": 21,
+        "expected": 18.858697647574342,
+        "omitted": 17.377209049530684,
+        "inverted": 19.861124385082515
+      }
+    },
+    "all_edges": {
+      "moves": 524,
+      "information": 168.54123071689605,
+      "numerator": 174.53331926440305,
+      "full_vs_omit_nats": 90.26270390595501,
+      "full_vs_invert_nats": 349.0666385288061,
+      "gain": 1.0355526568900644,
+      "interval_95": [
+        0.884581142808801,
+        1.186524170971328
+      ],
+      "on_touched_corners": {
+        "corners": 555,
+        "observed": 209,
+        "expected": 202.8561926388509,
+        "omitted": 164.80758567758753,
+        "inverted": 202.8561926388509
+      }
+    }
+  },
+  "stock_nats": {
+    "pooled": {
+      "n": 36,
+      "moves": 12,
+      "load_nats": 0.4620981203732969,
+      "cross_nats": 0.42918894194381935,
+      "cross_sd": 0.22495490905410187,
+      "square_nats": 0.40380187381523347,
+      "square_sd": 1.04931600470073
+    },
+    "central": {
+      "n": 16,
+      "moves": 5,
+      "load_nats": 0.4332169878499658,
+      "cross_nats": 0.2819404287260542,
+      "cross_sd": 0.3304792951886332,
+      "square_nats": 1.551024775405314,
+      "square_sd": 1.5722929837988155
+    },
+    "inside_tip": {
+      "n": 8,
+      "moves": 0,
+      "load_nats": 0.0,
+      "cross_nats": 0.0,
+      "cross_sd": 0.0,
+      "square_nats": -0.5405463389927617,
+      "square_sd": 2.0268654731866675
+    },
+    "outside_tip": {
+      "n": 12,
+      "moves": 7,
+      "load_nats": 0.8086717106532695,
+      "cross_nats": 0.9116462541967191,
+      "cross_sd": 0.5111667465427251,
+      "square_nats": -0.49626318643287753,
+      "square_sd": 1.889155989109279
+    }
+  }
+}

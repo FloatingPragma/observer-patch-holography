@@ -77,7 +77,7 @@ def check(c, d):
     return dict(min_ratio=min(minimum), max_step_bound=max(upper))
 
 
-def audit(folder):
+def audit(folder, decode=replay, verify=check):
     log, data, signs, receipts = receive(folder)
     if 0 in log['final_loads'] and 2 in log['final_loads']:
         raise ValueError('incomplete')
@@ -92,8 +92,8 @@ def audit(folder):
     decision[1:] = busy(r[:-1])
     if not np.array_equal(decision[:, faces], data['lab']):
         raise ValueError('decision mismatch')
-    d = replay(c, r)
-    if np.any(np.diff(d, axis=0)>0):
+    d = decode(c, r)
+    if decode is replay and np.any(np.diff(d, axis=0)>0):
         raise ValueError('increased share')
     flow = reader.verify(log, dict(lo=data['lo'], hi=data['hi'], rate=r,
                                     close=data['close']))[0]
@@ -116,15 +116,15 @@ def audit(folder):
                             loss=hand[:, 1].tolist(), edge_chi=(error**2/var).tolist())
     return dict(key=folder.name, writes=T, strict=log['strict_repairs'], receipts=receipts,
                 share_mean=average.tolist(), final_range=[float(d[-1].min()),float(d[-1].max())],
-                probes=hand[:, 0].astype(int).tolist(), scores=scores, **check(c,d))
+                probes=hand[:, 0].astype(int).tolist(), scores=scores, **verify(c,d))
 
 
-def run(root):
+def run(root, bookings=FRESH, decode=replay, verify=check):
     trials = []
-    for l,s in FRESH:
-        row = audit(root/f'L{l}-{s}')
+    for l,s in bookings:
+        row = audit(root/f'L{l}-{s}', decode, verify)
         trials.append(row)
-        print(row['key'], row['writes'], row['min_ratio'], row['max_step_bound'], flush=True)
+        print(row['key'], row['writes'], row['max_step_bound'], flush=True)
     def held(name, field):
         return np.concatenate([r['scores'][name][field][r['writes']//2:] for r in trials])
     count = sum(sum(r['probes'][r['writes']//2:]) for r in trials)

@@ -113,9 +113,14 @@ def trial(folder, level, seed):
                 motifs=list(motifs(log)))
 
 
-def audit(root):
+def audit(root, *, counter=False):
+    if counter:
+        from .counter import FRESH
+        bookings = FRESH
+    else:
+        bookings = [(level, seed) for level, seed, enabled in RUNS if enabled]
     runs = [trial(Path(root) / f"L{level}-{seed}", level, seed)
-            for level, seed, enabled in RUNS if enabled]
+            for level, seed in bookings]
     rows = [m for run in runs for m in run["motifs"]]
     counts = {g: summary(rows, g) for g in CLASSES}
     # Equal mixture of the central class with a chosen tip. No changed ballot.
@@ -126,7 +131,8 @@ def audit(root):
         mixtures.append(dict(second_class=g, prediction=stock(p),
                              from_outer_moves_nats=None if None in estimates else sum(estimates) / 2))
     return dict(
-        law="Unison Dwell, enabled, no launch", runs=runs,
+        law=("Unison Dwell, Counter, no launch" if counter else
+             "Unison Dwell, enabled, no launch"), runs=runs,
         slot_order=["inside_centre", "inside_tip", "outside_centre", "outside_tip"],
         sign_enumeration_by_start=[enumerate_signs(k) for k in range(4)],
         measured_classes=counts, conditional_mixtures=mixtures,
@@ -139,4 +145,6 @@ def audit(root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path, help="parent folder of the Dwell packets")
-    print(json.dumps(audit(parser.parse_args().root), indent=2, allow_nan=False))
+    parser.add_argument("--counter", action="store_true")
+    args = parser.parse_args()
+    print(json.dumps(audit(args.root, counter=args.counter), indent=2, allow_nan=False))

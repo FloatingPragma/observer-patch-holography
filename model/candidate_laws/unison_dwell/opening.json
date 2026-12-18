@@ -1,0 +1,567 @@
+{
+  "trials": [
+    {
+      "key": "L1-2302",
+      "homes": 80,
+      "writes": 12,
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 12,
+          "last_receipt": 23,
+          "seal": 24,
+          "active_sha256": "62e5b16d6853633fe02f57fdd25963d7b0e21cc1f3382f4b8bd1ebbc095724e5",
+          "local_sha256": "091a0cce363292f37418a66756c8be3cc7dd584495eabfde738469246134ab30"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 12,
+          "last_receipt": 23,
+          "seal": 24,
+          "active_sha256": "62e5b16d6853633fe02f57fdd25963d7b0e21cc1f3382f4b8bd1ebbc095724e5",
+          "local_sha256": "c470efd170a43bdc34c9512a5908e881ce1396bdb06ab7d11351aaa03adebe6c"
+        }
+      ],
+      "nonsingles": 19,
+      "directions": 42,
+      "variance": 1.5835239014276732,
+      "interval95": [
+        0.863510551329208,
+        3.204272338159447
+      ],
+      "pivot95": [
+        25.998661968152376,
+        61.77675580534918
+      ],
+      "controls": {
+        "cold": {
+          "variance": 0.5,
+          "pivot": 78.90004415103476,
+          "within95": false,
+          "nominal_minus_control": 5.6408969700234834
+        },
+        "nominal": {
+          "variance": 1.5,
+          "pivot": 44.88160242511937,
+          "within95": true,
+          "nominal_minus_control": 0.0
+        },
+        "hot": {
+          "variance": 2.9142135623730945,
+          "pivot": 27.998617415200403,
+          "within95": true,
+          "nominal_minus_control": 1.251830233338957
+        }
+      }
+    },
+    {
+      "key": "L1-3302",
+      "homes": 80,
+      "writes": 10,
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 10,
+          "last_receipt": 21,
+          "seal": 22,
+          "active_sha256": "54abb3969553c0fb8bd7c4473f55b2c5b4016fa854cd0c9277f2ed09b91232ca",
+          "local_sha256": "d1d2e09b796b8b8252511b951eab26d454bfc44bb0d22c27fbe70f4a688b00b6"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 10,
+          "last_receipt": 21,
+          "seal": 22,
+          "active_sha256": "54abb3969553c0fb8bd7c4473f55b2c5b4016fa854cd0c9277f2ed09b91232ca",
+          "local_sha256": "fb3c50eb6b2dddd0086642a68b85f15b02ce8dd39604be822b88b144648d930b"
+        }
+      ],
+      "nonsingles": 23,
+      "directions": 42,
+      "variance": 1.646919474569255,
+      "interval95": [
+        0.8933828041846975,
+        3.288815424295326
+      ],
+      "pivot95": [
+        25.998661968152376,
+        61.77675580534918
+      ],
+      "controls": {
+        "cold": {
+          "variance": 0.5,
+          "pivot": 80.26870404033764,
+          "within95": false,
+          "nominal_minus_control": 5.904765082681358
+        },
+        "nominal": {
+          "variance": 1.5,
+          "pivot": 45.72252608910649,
+          "within95": true,
+          "nominal_minus_control": 0.0
+        },
+        "hot": {
+          "variance": 2.9142135623730945,
+          "pivot": 28.572171695876765,
+          "within95": true,
+          "nominal_minus_control": 1.1181455416835746
+        }
+      }
+    },
+    {
+      "key": "L1-4302",
+      "homes": 80,
+      "writes": 16,
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 16,
+          "last_receipt": 27,
+          "seal": 28,
+          "active_sha256": "b66b764c745500992caf61576321e1db073cd45f2ec1a5142c75dce791345112",
+          "local_sha256": "e1dc76d4d8b944678dde22a7acd9a92d51e1132f50edd0ad04ecc15f4fe679ce"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 16,
+          "last_receipt": 27,
+          "seal": 28,
+          "active_sha256": "b66b764c745500992caf61576321e1db073cd45f2ec1a5142c75dce791345112",
+          "local_sha256": "25dfa344c61ded122a5a15c830e65b12c4798d3856917d99243286d0d62b7c2a"
+        }
+      ],
+      "nonsingles": 24,
+      "directions": 42,
+      "variance": 1.7500088457724838,
+      "interval95": [
+        0.8851168510946225,
+        3.3827227895066216
+      ],
+      "pivot95": [
+        25.998661968152376,
+        61.77675580534918
+      ],
+      "controls": {
+        "cold": {
+          "variance": 0.5,
+          "pivot": 78.7638611846603,
+          "within95": false,
+          "nominal_minus_control": 4.97845379521204
+        },
+        "nominal": {
+          "variance": 1.5,
+          "pivot": 46.07030580836778,
+          "within95": true,
+          "nominal_minus_control": 0.0
+        },
+        "hot": {
+          "variance": 2.9142135623730945,
+          "pivot": 29.15209971538854,
+          "within95": true,
+          "nominal_minus_control": 1.2342196918088177
+        }
+      }
+    },
+    {
+      "key": "L1-41502",
+      "homes": 80,
+      "writes": 23,
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 23,
+          "last_receipt": 34,
+          "seal": 35,
+          "active_sha256": "75ca4eb8e9bc847e66580a7ca78c799bc628c1cd35854a59b5e3dc1ec51c831d",
+          "local_sha256": "2a4d3ea5a9fe500e1067da289fe81dedff5f822b9e1ccd7727d06a0c35923a72"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 23,
+          "last_receipt": 34,
+          "seal": 35,
+          "active_sha256": "75ca4eb8e9bc847e66580a7ca78c799bc628c1cd35854a59b5e3dc1ec51c831d",
+          "local_sha256": "3ed0e880f1559d9f0233e4c87769a24431034204b63f0f0546afac9d3520c79b"
+        }
+      ],
+      "nonsingles": 24,
+      "directions": 42,
+      "variance": 2.039148286215751,
+      "interval95": [
+        1.1766900588238962,
+        3.9514399138462832
+      ],
+      "pivot95": [
+        25.998661968152376,
+        61.77675580534918
+      ],
+      "controls": {
+        "cold": {
+          "variance": 0.5,
+          "pivot": 93.53375370481452,
+          "within95": false,
+          "nominal_minus_control": 8.796727808673353
+        },
+        "nominal": {
+          "variance": 1.5,
+          "pivot": 53.20365030159937,
+          "within95": true,
+          "nominal_minus_control": 0.0
+        },
+        "hot": {
+          "variance": 2.9142135623730945,
+          "pivot": 33.161911503120265,
+          "within95": true,
+          "nominal_minus_control": -0.32754666094111684
+        }
+      }
+    },
+    {
+      "key": "L2-2303",
+      "homes": 320,
+      "writes": 20,
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 20,
+          "last_receipt": 43,
+          "seal": 44,
+          "active_sha256": "ae07235b70202875d55df338b9697792b1d02ce528b2d97e44dc55d01feda917",
+          "local_sha256": "a0e7333b8309c7860a64cafa3dd68281f3eebdc1fb24f886c1436422f8abf4da"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 20,
+          "last_receipt": 41,
+          "seal": 42,
+          "active_sha256": "ae07235b70202875d55df338b9697792b1d02ce528b2d97e44dc55d01feda917",
+          "local_sha256": "d66bca312071814a87a1dd063453d8636c893ab701a5f103b581e3be6f014c06"
+        }
+      ],
+      "nonsingles": 90,
+      "directions": 162,
+      "variance": 1.2277010013845737,
+      "interval95": [
+        0.7987923329895229,
+        1.7731227549571007
+      ],
+      "pivot95": [
+        128.65138398829072,
+        199.13384993487693
+      ],
+      "controls": {
+        "cold": {
+          "variance": 0.5,
+          "pivot": 239.88778657468,
+          "within95": false,
+          "nominal_minus_control": 5.883058382850521
+        },
+        "nominal": {
+          "variance": 1.5,
+          "pivot": 142.76467314340215,
+          "within95": true,
+          "nominal_minus_control": 0.0
+        },
+        "hot": {
+          "variance": 2.9142135623730945,
+          "pivot": 91.13661535917603,
+          "within95": false,
+          "nominal_minus_control": 10.987540067190167
+        }
+      }
+    },
+    {
+      "key": "L2-3303",
+      "homes": 320,
+      "writes": 30,
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 30,
+          "last_receipt": 53,
+          "seal": 54,
+          "active_sha256": "cea505c77534121be59d97a940b1cf9aa33a8d1a3485115a3d72f7f68a31f937",
+          "local_sha256": "85f99038ba8331bf3fa99923bade11b19969eba80aba9a5537756b083e5f2e28"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 30,
+          "last_receipt": 51,
+          "seal": 52,
+          "active_sha256": "cea505c77534121be59d97a940b1cf9aa33a8d1a3485115a3d72f7f68a31f937",
+          "local_sha256": "05b1a1646c93742510a3b180142f50bccc40ae04e6e350f626f677dc4e317cfb"
+        }
+      ],
+      "nonsingles": 90,
+      "directions": 162,
+      "variance": 1.206155550756693,
+      "interval95": [
+        0.7549262838875115,
+        1.7118157649912698
+      ],
+      "pivot95": [
+        128.65138398829072,
+        199.13384993487693
+      ],
+      "controls": {
+        "cold": {
+          "variance": 0.5,
+          "pivot": 233.87338800851347,
+          "within95": false,
+          "nominal_minus_control": 4.501964456368881
+        },
+        "nominal": {
+          "variance": 1.5,
+          "pivot": 139.5124624301989,
+          "within95": true,
+          "nominal_minus_control": 0.0
+        },
+        "hot": {
+          "variance": 2.9142135623730945,
+          "pivot": 89.36872310597619,
+          "within95": false,
+          "nominal_minus_control": 11.7296992971919
+        }
+      }
+    },
+    {
+      "key": "L2-4303",
+      "homes": 320,
+      "writes": 41,
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 41,
+          "last_receipt": 64,
+          "seal": 65,
+          "active_sha256": "6381f5b6643685c24765da753ded59a97a890f631763b113f70b43ebcf1ad5ca",
+          "local_sha256": "ea3aa4c4d320b4a2eaa4fcc7ffa7abbe35586aedee6f61be66209aece81bed05"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 41,
+          "last_receipt": 62,
+          "seal": 63,
+          "active_sha256": "6381f5b6643685c24765da753ded59a97a890f631763b113f70b43ebcf1ad5ca",
+          "local_sha256": "a26ba91556f7845f53be208042b58647ed4f6851ecbf0a6382bcf999c1031a97"
+        }
+      ],
+      "nonsingles": 94,
+      "directions": 162,
+      "variance": 1.7297557926328773,
+      "interval95": [
+        1.2870266448382375,
+        2.486239774763958
+      ],
+      "pivot95": [
+        128.65138398829072,
+        199.13384993487693
+      ],
+      "controls": {
+        "cold": {
+          "variance": 0.5,
+          "pivot": 313.20577484290794,
+          "within95": false,
+          "nominal_minus_control": 23.216420339805182
+        },
+        "nominal": {
+          "variance": 1.5,
+          "pivot": 181.41593749772073,
+          "within95": true,
+          "nominal_minus_control": 0.0
+        },
+        "hot": {
+          "variance": 2.9142135623730945,
+          "pivot": 114.2742363152197,
+          "within95": false,
+          "nominal_minus_control": 3.2307183680527203
+        }
+      }
+    },
+    {
+      "key": "L2-41503",
+      "homes": 320,
+      "writes": 138,
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 138,
+          "last_receipt": 161,
+          "seal": 162,
+          "active_sha256": "2af5eb49b5dc28d78096dad7ef3a79948bb7356ff1e5db67830a3044d11f5ed9",
+          "local_sha256": "233c23a35c706e252fd52c456d5ce78705763c3f97536e6d42e941858dd85b15"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 138,
+          "last_receipt": 159,
+          "seal": 160,
+          "active_sha256": "2af5eb49b5dc28d78096dad7ef3a79948bb7356ff1e5db67830a3044d11f5ed9",
+          "local_sha256": "05485dd98d602fbfc9b3d0ed64316f4e53153c32f43936e2d03db4b36e329ba1"
+        }
+      ],
+      "nonsingles": 100,
+      "directions": 162,
+      "variance": 1.480830347534979,
+      "interval95": [
+        1.0221616816354682,
+        2.1053969610792485
+      ],
+      "pivot95": [
+        128.65138398829072,
+        199.13384993487693
+      ],
+      "controls": {
+        "cold": {
+          "variance": 0.5,
+          "pivot": 272.1666803975799,
+          "within95": false,
+          "nominal_minus_control": 13.273487308076568
+        },
+        "nominal": {
+          "variance": 1.5,
+          "pivot": 160.26270911584993,
+          "within95": true,
+          "nominal_minus_control": 0.0
+        },
+        "hot": {
+          "variance": 2.9142135623730945,
+          "pivot": 101.91309452882403,
+          "within95": false,
+          "nominal_minus_control": 7.626761665790298
+        }
+      }
+    }
+  ],
+  "by_level": {
+    "L1": {
+      "directions": 168,
+      "variance": 1.7549001269962907,
+      "interval95": [
+        1.3178769574432918,
+        2.4865899345238427
+      ],
+      "pivot95": [
+        134.003379479572,
+        205.78197559453216
+      ],
+      "controls": {
+        "cold": {
+          "variance": 0.5,
+          "pivot": 331.4663630808472,
+          "within95": false,
+          "nominal_minus_control": 25.320843656590228
+        },
+        "nominal": {
+          "variance": 1.5,
+          "pivot": 189.87808462419298,
+          "within95": true,
+          "nominal_minus_control": 0.0
+        },
+        "hot": {
+          "variance": 2.9142135623730945,
+          "pivot": 118.884800329586,
+          "within95": false,
+          "nominal_minus_control": 3.276648805890261
+        }
+      }
+    },
+    "L2": {
+      "directions": 648,
+      "variance": 1.4111106730772809,
+      "interval95": [
+        1.1717358461564469,
+        1.68928387950907
+      ],
+      "pivot95": [
+        579.3542766506579,
+        720.4334934452671
+      ],
+      "controls": {
+        "cold": {
+          "variance": 0.5,
+          "pivot": 1059.1336298236813,
+          "within95": false,
+          "nominal_minus_control": 46.874930487101096
+        },
+        "nominal": {
+          "variance": 1.5,
+          "pivot": 623.9557821871717,
+          "within95": true,
+          "nominal_minus_control": 0.0
+        },
+        "hot": {
+          "variance": 2.9142135623730945,
+          "pivot": 396.69266930919594,
+          "within95": false,
+          "nominal_minus_control": 33.57471939822506
+        }
+      }
+    }
+  },
+  "pooled": {
+    "directions": 816,
+    "variance": 1.4818908547664886,
+    "interval95": [
+      1.274601719138494,
+      1.7476262285671602
+    ],
+    "pivot95": [
+      738.7323263964373,
+      897.0556171355452
+    ],
+    "controls": {
+      "cold": {
+        "variance": 0.5,
+        "pivot": 1390.5999929045283,
+        "within95": false,
+        "nominal_minus_control": 72.19577414369121
+      },
+      "nominal": {
+        "variance": 1.5,
+        "pivot": 813.8338668113647,
+        "within95": true,
+        "nominal_minus_control": 0.0
+      },
+      "hot": {
+        "variance": 2.9142135623730945,
+        "pivot": 515.577469638782,
+        "within95": false,
+        "nominal_minus_control": 36.85136820411526
+      }
+    }
+  },
+  "opportunity": {
+    "L1": {
+      "homes": 80,
+      "zero_write_probability": 8.81630740584346e-06,
+      "rate_kl_per_active_run": 1.9427799344058703,
+      "rival_equal_probability": 0.874657230699538,
+      "rival_cost_change_given_two": -0.41216599235962303
+    },
+    "L2": {
+      "homes": 320,
+      "zero_write_probability": 7.551918838058077e-22,
+      "rate_kl_per_active_run": 7.272307886788668,
+      "rival_equal_probability": 0.9993059747071055,
+      "rival_cost_change_given_two": -2.9437010290743255
+    }
+  },
+  "scope": "Counter first active rate only, conditional on the load path. Log scores in nats. No observation at zero writes."
+}

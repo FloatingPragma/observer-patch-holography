@@ -1,4 +1,4 @@
-"""Verify all 40 raw archives, stops, journal commitments and reported receivers."""
+"""Verify all 48 raw archives, stops, journal commitments and reported receivers."""
 import argparse
 from hashlib import sha256
 import json
@@ -8,6 +8,7 @@ import numpy as np
 
 from ..unison import candidate, versions
 from .action import Action, BOOKINGS
+from .counter import Counter, FRESH as COUNTER
 from .curvature import Conformal, CURVED
 from .law import Dwell, RUNS, busy
 from .read import receive
@@ -15,13 +16,13 @@ from .reserve import Reserve, FRESH
 
 HERE = Path(__file__).parent
 TRIALS = ([(l,s,Dwell,e) for l,s,e in RUNS] +
-          [(l,s,cls,True) for cases,cls in [(BOOKINGS,Action),(CURVED,Conformal),(FRESH,Reserve)]
+          [(l,s,cls,True) for cases,cls in [(BOOKINGS,Action),(CURVED,Conformal),(FRESH,Reserve),(COUNTER,Counter)]
            for l,s in cases])
 
 
 def verify(root, regenerate=False):
     rows = {}
-    for filename, key in [('read', 'rows'), ('curvature', None), ('reserve', 'trials')]:
+    for filename, key in [('read', 'rows'), ('curvature', None), ('reserve', 'trials'), ('counter', 'trials')]:
         result = json.loads((HERE/(filename+'.json')).read_text())
         for r in result[key] if key else result:
             rows.setdefault(r['key'], []).append(r)
@@ -62,7 +63,7 @@ def verify(root, regenerate=False):
                                active_sha256=receipts[0]['active_sha256'], writes=log['passes'],
                                strict=log['strict_repairs'])
         print(label, flush=True)
-    if len(manifest)!=40 or manifest.keys()!=rows.keys():
+    if len(manifest)!=48 or manifest.keys()!=rows.keys():
         raise ValueError('incomplete inventory')
     return manifest
 

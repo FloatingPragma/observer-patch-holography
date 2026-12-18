@@ -438,5 +438,93 @@
     "active_sha256": "304a5b74330007119ddb35ac894ec5700c6c1e69462fb5f6fecd4d590cc34cb8",
     "writes": 21,
     "strict": 35
+  },
+  "L1-2302": {
+    "variant": "Counter",
+    "files": {
+      "home.json": "56d49402f938d0a49c0dc10f94e9502c07477c0e1255a656f1a2b535ff755956",
+      "pass.npz": "c7957ad343ec694c7ab40f23ba43108f3f955a5c593235908bea90642c0e1765",
+      "versions.npz": "49f0f4b90a736e8bbe257b833e570db9ae50ceec1a7fa2bb1bbcd09fc2aec051"
+    },
+    "active_sha256": "62e5b16d6853633fe02f57fdd25963d7b0e21cc1f3382f4b8bd1ebbc095724e5",
+    "writes": 12,
+    "strict": 8
+  },
+  "L1-3302": {
+    "variant": "Counter",
+    "files": {
+      "home.json": "1a89d4b0d08fb8cc2e8d9a7fc0a34b4e5942f8fdf05c3eb563a9060e775cf54f",
+      "pass.npz": "4258465f87d3dd949675f9b1b85c680dc1772674cbaf05961d59dfc13fce9ed9",
+      "versions.npz": "7f9e28455bf8be6aa92dc2dd13ca81e73d106c78b9ec21131f49d41882e789bd"
+    },
+    "active_sha256": "54abb3969553c0fb8bd7c4473f55b2c5b4016fa854cd0c9277f2ed09b91232ca",
+    "writes": 10,
+    "strict": 10
+  },
+  "L1-4302": {
+    "variant": "Counter",
+    "files": {
+      "home.json": "3a8331b48403c45768b287e788451a5dbddb8b2c24299215785cba0f9c660377",
+      "pass.npz": "1fc28aa6ecbe61e05634490b784d74576e9eb93fc3c68d63b7300be8576b1c44",
+      "versions.npz": "2bc0868b9559ae9c863c86475c97f809a2da78b4a36a52f37d3c12a0c6514365"
+    },
+    "active_sha256": "b66b764c745500992caf61576321e1db073cd45f2ec1a5142c75dce791345112",
+    "writes": 16,
+    "strict": 10
+  },
+  "L1-41502": {
+    "variant": "Counter",
+    "files": {
+      "home.json": "444f7523be3bdeafea3f3d265d8f173d02e54bcde29aadb34e58fc0560ec0c9e",
+      "pass.npz": "a8e7d771cfcaa916859ad1cf34b2686639beae9968286d8a04415b744d1c3054",
+      "versions.npz": "436f7aa6b4d3908f05ef14bc07e1f6d168b5cbf67d27087d49b8a9690fcb4a76"
+    },
+    "active_sha256": "75ca4eb8e9bc847e66580a7ca78c799bc628c1cd35854a59b5e3dc1ec51c831d",
+    "writes": 23,
+    "strict": 10
+  },
+  "L2-2303": {
+    "variant": "Counter",
+    "files": {
+      "home.json": "17f29edfa185e1b70ac05340693f5bc3cfd87c9fa456758d78993359c299b104",
+      "pass.npz": "2b38fa488ad1434945c0125ff773e2116328c1f17826e0fa159191f0f619b4db",
+      "versions.npz": "0748eef0fa8f27b698796d77952af836513477ed2e877b84352c0c8e402a44ba"
+    },
+    "active_sha256": "ae07235b70202875d55df338b9697792b1d02ce528b2d97e44dc55d01feda917",
+    "writes": 20,
+    "strict": 38
+  },
+  "L2-3303": {
+    "variant": "Counter",
+    "files": {
+      "home.json": "dfbb8da6d5722e8ca34f60cee9cd9f60d879c61619270ef42141649c10e42b43",
+      "pass.npz": "29982efd777006debcbf39de1497f957c7d9d4232d830b758f24bebc745aa851",
+      "versions.npz": "2beae518e146028f197fc5535a8eacff00f63874d5b2b35eba11d9154faa671d"
+    },
+    "active_sha256": "cea505c77534121be59d97a940b1cf9aa33a8d1a3485115a3d72f7f68a31f937",
+    "writes": 30,
+    "strict": 39
+  },
+  "L2-4303": {
+    "variant": "Counter",
+    "files": {
+      "home.json": "73c94da4e3ad0675462ef42c99e8f2623c046ffb3dbad7c7921141cfb6468f03",
+      "pass.npz": "7c7f52d64be5802fe94e2fabd07f6299d5b499d3d68456e20754179ddd269f1f",
+      "versions.npz": "0773fd7d4609d88dc39f9e1247c9a58a046c74c565ab8aac45e26fd3ee14aadc"
+    },
+    "active_sha256": "6381f5b6643685c24765da753ded59a97a890f631763b113f70b43ebcf1ad5ca",
+    "writes": 41,
+    "strict": 44
+  },
+  "L2-41503": {
+    "variant": "Counter",
+    "files": {
+      "home.json": "97e4beb1f7033a87b159d59e29ca35da9f3d37ea6adc432737eb0a90722c3316",
+      "pass.npz": "641e2ed53747695ab5d6d9cf1716b8cdf50ac78727997f9758a6166eded4f226",
+      "versions.npz": "eb86af40106382726cac78b8fa8e41edd5c895b16b22ab5a4e8b8beb81d4ed1e"
+    },
+    "active_sha256": "2af5eb49b5dc28d78096dad7ef3a79948bb7356ff1e5db67830a3044d11f5ed9",
+    "writes": 138,
+    "strict": 48
   }
 }

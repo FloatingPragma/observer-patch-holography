@@ -23,14 +23,14 @@ def dipole(c, d):
     return reconstructed, rms, lower
 
 
-def audit(root, trial):
+def audit(root, trial, decode=replay):
     log, data, signs, receipts = receive(root/trial['key'])
     if receipts != trial['receipts']:
         raise ValueError('different delivery')
     c = geometry.chart(log['faces'])
     G, m2 = matrices(c)
     r = data['rate'][:, :, 1]
-    d = replay(c, r)
+    d = decode(c, r)
     thin, rms, lower = dipole(c, d)
     flow = reader.verify(log, dict(lo=data['lo'], hi=data['hi'], rate=r, close=data['close']))[0]
     alternative = likelihood(r, flow@G, G, m2, thin, c.edges, action=True, curvature=True)

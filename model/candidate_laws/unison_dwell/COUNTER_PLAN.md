@@ -1,0 +1,5 @@
+# A finite replacement for the real reserve
+
+**1, 2a, 2b.** Reserve changes by at most order R⁻² per step from a uniform opening on the fixed-duration envelope. Use a bounded integer per corner. With h the Arc drift and m its pin coefficient let M be the least positive integer with 1/(2M) ≤ hm. Initialize every counter to zero. Raise by one on a resolved rate and lower by one on a quiet rate. Also retain every neighbour's previous count less one as a lower bound. Clip to 0 through M. Give the same conformally corrected generator and hand the share 1−q/(2M). Test the energy bounds, recovery and saturation. The goal is a nontrivial signal during one optical radius without sacrificing positivity.
+
+Use the next eight bookings, +500 from the original enabled trials, and no launches. Score their delivered rates and sign resets against the same alternatives as Reserve. Use the same dipole, low-mode and held-gap comparisons with no tuning. Keep a trial with any early stop. Count saturation and spatial variation. A possibility under forced busy patterns does not establish a nontrivial continuum limit or an effective geometry on the natural records.
