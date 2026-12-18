@@ -26,6 +26,7 @@ law has not been found.
 · [A field inside the observer's sky](HORIZON.md)
 · [Do both horizons fit?](OUTGOING.md)
 · [Quantum current noise](NULL_CURRENT.md)
+· [What gravity would predict for a light beam](FOCUSING.md)
 
 ## 1 · What changes during settlement?
 
@@ -191,8 +192,10 @@ Treating the second electric measurement as the [outgoing
 field](OUTGOING.md) at that same label fails at the hand rate.
 The [current fluctuations](NULL_CURRENT.md) fit for a small
 supplied normalization. A classical description still gives the
-same readings. The experiment bounds the squared incoming signal,
-leaving its gravitational response open.
+same readings. Six histories individually resolve a positive
+squared incoming signal. Under the conformal scalar source and null
+balance assumptions this requires [a change in beam expansion](FOCUSING.md).
+There is no independent beam area reading in the archive.
 
 ## Replay
 
@@ -211,7 +214,7 @@ python -B -m "$p.seal"
 python -B -m "$p.meeting" --recompute
 python -B -m "$p.radar"
 for part in thermal joint_meter extraction paired partner contact feedback reciprocal inboxes \
-    boundary shell_wave memory_range incoming horizon outgoing null_current
+    boundary shell_wave memory_range incoming horizon outgoing null_current focusing
 do
   python -B -m "$p.$part"
 done
