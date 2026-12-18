@@ -12,7 +12,7 @@ from ...law import Law, hopping
 from ..contact import panel
 from ..lapse.path import HOMES
 from ..timing.reader import ratio
-from .calibration import comparison
+from .calibration import EXTENDED, SHIFTS, comparison
 from .law import Repair
 from .multiplet import detectors, reduced, spin_launches
 from .path import compare
@@ -26,6 +26,7 @@ from .witness import predict
 EARLY = 131691.34
 WINDOW = Band(EARLY-.01, EARLY+.01)
 LATE = 13180000.
+THIRD = 877090000.
 TICKS = (.011, .012, .0125)
 ERROR = 1e-12
 
@@ -115,18 +116,19 @@ def recovery(matrix):
     return least(matrix)*np.linalg.inv(matrix)
 
 
-def transport(repair=Repair(), seed=4332):
+def transport(repair=Repair(), seed=4332, *, magnitude=2):
     t = panel(hopping(load_sphere(1)), HOMES, 2)
-    calibration = clock(t)
-    h = reduced(t, repair)
+    h = reduced(t, repair, magnitude)
     e, v = bottom(h, seed)
-    pilot = comparison(t, TICKS[-1])
+    pilot = comparison(t, TICKS[-1], shifts=EXTENDED if magnitude == 3 else SHIFTS)
     tick = pilot["tick_envelope"]
-    early, _ = appointment(h, e, v, tick, EARLY)
-    shared, _ = at_duration(h, e, v, WINDOW)
-    late, matrix = appointment(h, e, v, tick, LATE)
-    answer = {"homes": HOMES, "short_clock": calibration, "long_clock": pilot, "rule": repair,
-              "early": early, "shared_window": shared, "late": late}
+    early, _ = appointment(h, e, v, tick, LATE if magnitude == 3 else EARLY)
+    late, matrix = appointment(h, e, v, tick, THIRD if magnitude == 3 else LATE)
+    answer = {"homes": HOMES, "counter": magnitude, "long_clock": pilot,
+              "rule": repair, "early": early, "late": late}
+    if magnitude == 2:
+        answer["short_clock"] = clock(t)
+        answer["shared_window"] = at_duration(h, e, v, WINDOW)[0]
     if late["success_lower"]:
         answer["two_bases"] = predict(late["success_lower"], late["conditional_fidelity"])
         k = recovery(matrix)

@@ -15,6 +15,9 @@ LIMIT = .025
 APPOINTMENT = 1054400000
 SHIFTS = (tuple(2**j for j in range(30)) + (3*2**28, 7*2**27)
           + tuple(APPOINTMENT-k for k in (512, 256, 0)))
+THIRD_APPOINTMENT = 70167200000
+EXTENDED = (tuple(2**j for j in range(37))
+            + tuple(THIRD_APPOINTMENT-k for k in (512, 256, 0)))
 RADIUS = .02
 RISK = .01
 
@@ -35,7 +38,7 @@ class Pilot:
 
     def error(self, time):
         # Both endpoints of an expectation can move. Include basis and phase rounding.
-        return 2*time*self.residual+1e-6
+        return 2*time*self.residual+1e-6+2e-14*time
 
 
 def pilot(t):
@@ -54,16 +57,17 @@ def pilot(t):
     return Pilot(e, v[[4, 5, 10, 11]]*launch, norm, residual)
 
 
-def infer(model, readings, error):
+def infer(model, readings, error, shifts=SHIFTS):
     """Keep every compatible cell on nested integer grids. No phase unwrapping."""
     data = np.asarray(readings)
-    if (data.shape != (len(SHIFTS), 3) or not np.isfinite(data).all()
+    if (shifts not in (SHIFTS, EXTENDED) or data.shape != (len(shifts), 3)
+            or not np.isfinite(data).all()
             or np.any(abs(data) > 1+1e-12) or np.any(data[:, 2] < 0)
             or not 0 <= error < 1):
         raise ValueError("Need the complete local contrasts")
     size = 256
     cells = np.arange(size)
-    for k, (n, row) in enumerate(zip(SHIFTS, data, strict=True)):
+    for k, (n, row) in enumerate(zip(shifts, data, strict=True)):
         if k:
             size *= 2
             cells = (2*cells[:, None]+[0, 1]).ravel()
@@ -78,15 +82,15 @@ def infer(model, readings, error):
     return Band(max(0., width*int(cells[0])-1e-16), width*(int(cells[-1])+1)+1e-16)
 
 
-def comparison(t, tick, radius=RADIUS):
+def comparison(t, tick, radius=RADIUS, shifts=SHIFTS):
     """Enclose the inferences for any data within radius of the exact pilot."""
     if not (0 < tick <= LIMIT and 0 < radius < .4):
         raise ValueError("Outside the pilot calibration range")
     model = pilot(t)
-    rows = model.predicted(tick*np.array(SHIFTS))
-    envelope = infer(model, rows, 2*radius+model.error(LIMIT*max(SHIFTS)))
+    rows = model.predicted(tick*np.array(shifts))
+    envelope = infer(model, rows, 2*radius+model.error(LIMIT*max(shifts)), shifts)
     return {"preparation": "zero counters, neutral positive X at C, spin up",
-            "shifts": SHIFTS, "x_minus_y_home": rows.tolist(),
+            "shifts": shifts, "x_minus_y_home": rows.tolist(),
             "radius": radius, "risk": RISK, "tick_setting": tick,
-            "shots_per_axis": ceil(2*log(6*len(SHIFTS)/RISK)/radius**2),
+            "shots_per_axis": ceil(2*log(6*len(shifts)/RISK)/radius**2),
             "pilot_residual": model.residual, "tick_envelope": envelope}

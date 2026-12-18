@@ -29,14 +29,14 @@ def addresses(g):
     return (0, a, c)
 
 
-def rates(g, homes, repair, signs, sites):
+def rates(g, homes, repair, signs, sites, magnitude=2):
     """Fixed source occupations in X eigenmodes, either at 0 or its first contact."""
     if (len(signs) != 4 or len(sites) != 4 or any(s not in (-1, 1) for s in signs)
             or any(x not in (0, 1) for x in sites)):
         raise ValueError("Need a neutral four-slot source on the first contact")
     m = np.zeros(g["n"])
     q = np.zeros(g["n"], dtype=int)
-    for x, s, mass, charge in zip(sites, signs, strengths()[:4],
+    for x, s, mass, charge in zip(sites, signs, strengths(magnitude)[:4],
                                   charges(repair.branch)[:4], strict=True):
         m[homes[x]] += s*mass
         q[homes[x]] += charge
@@ -106,25 +106,26 @@ def observe(b, homes, pairs, bound, ticks):
     return data
 
 
-def comparison(level, repair=Repair(), radius=ERROR):
+def comparison(level, repair=Repair(), radius=ERROR, magnitude=2):
     g = load_sphere(level)
     t = hopping(g)
     homes = addresses(g)
     calibration, pairs = axes(t, homes)
-    b = Law().matter(t, "weak", np.full(g["n"], 2))
-    bound = sqrt(strengths()[4]**2+transport_bounds(t).norm_squared)
+    b = Law().matter(t, "weak", np.full(g["n"], magnitude))
+    bound = sqrt(strengths(magnitude)[4]**2+transport_bounds(t).norm_squared)
 
     def measure(signs, sites, j):
-        d = rates(g, homes, repair, signs, sites)
+        d = rates(g, homes, repair, signs, sites, magnitude)
         if min(d) <= 0:
             raise ValueError("Rate reversal outside this experiment")
         w = diags(np.tile(d.repeat(2), 2))
         active = ((w @ b + b @ w)/2).tocsr()
-        ticks = TICKS[j:]+TICKS[:j]
+        ticks = tuple(tick*2/magnitude for tick in TICKS[j:]+TICKS[:j])
         reports = observe(active, homes, pairs, bound*max(d), ticks)
         return {"source_signs": signs, "source_homes": tuple(homes[k] for k in sites),
                 "emitter_ticks": ticks, "reports": reports,
                 "comparison": compare(calibration, reports, 2*radius, homes)}
 
     return dict(sequence(measure), rule=repair, level=level, homes=homes, radius=radius,
+                counter=magnitude,
                 contacts=calibration.tolist(), sha256=PINS["levels"][str(level)]["archive"])

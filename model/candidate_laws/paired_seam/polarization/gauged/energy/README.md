@@ -20,6 +20,11 @@ at different rates and change rates between preparations.
   weight give a measurably different answer. A release with both
   spins also misses the original arrival appointment.
 
+There is a [cost to that preparation](COUNTERS.md). In the
+normal ordered extension a home sampled near minimum energy
+favours counter three. The report repeats the weighing in that
+sector and on a weaker coupling that favours two.
+
 These are finite calculations of outcome probabilities. The
 experiment weighs a signed change of preparation. An isolated
 particle at rest, an electron identification and a relation to
@@ -83,7 +88,7 @@ each factor does. The symmetric ordering keeps the operator
 Hermitian when a hop changes the electric cost. The counter
 sector stays invariant. Matched empty modes and fixed counter
 constants cancel. There is no field square. An extension to more
-occupations can use the normal ordered matter square, subtracting
+occupations uses the normal ordered matter square, subtracting
 the one-body contraction. The results here use only the displayed
 sectors. Ground selection on the earlier rule does not establish
 ground selection on this one.

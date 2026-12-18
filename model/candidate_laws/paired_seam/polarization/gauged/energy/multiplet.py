@@ -30,7 +30,7 @@ def lift(one, basis):
     return coo_matrix((data, (rows, cols)), shape=(len(basis), len(basis))).tocsr()
 
 
-def reduced(t, repair):
+def reduced(t, repair, magnitude=2):
     """All spin channels in the supplied transport. Gauss fixes the tree fluxes."""
     if (t.shape not in ((3, 3), (6, 6)) or not np.all(np.isfinite(t))
             or not np.allclose(t, t.conj().T, rtol=0, atol=1e-13)
@@ -45,8 +45,8 @@ def reduced(t, repair):
         a = np.kron(t, Z)+m*np.kron(np.eye(len(t)), X)
         return [a*((sites[None, :] == x)*.5+(sites[:, None] == x)*.5) for x in range(3)]
 
-    c = energies(strengths()[0])
-    w = energies(strengths()[3])
+    c = energies(strengths(magnitude)[0])
+    w = energies(strengths(magnitude)[3])
 
     def matter(a, b):
         return (kron(lift(a, basis), eye(size), format="csr")

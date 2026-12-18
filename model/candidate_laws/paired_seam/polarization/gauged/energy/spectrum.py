@@ -9,7 +9,7 @@ from ....conversion import times
 from ....reader import Band
 from ..lapse.path import HOMES
 from ..timing.reader import local_advance, ratio
-from .law import generator
+from .law import generator, strengths
 from .path import source_vector, wiring
 
 
@@ -94,8 +94,10 @@ def spectroscopy(measurement):
     far = comparison["far_over_zero"]
     tick = ratio(times(comparison["responses"][0].tilt, far),
                  comparison["mixing_from_far_edge"])
-    h = generator(wiring(), measurement["rule"], control=measurement["exchange_control"],
-                  probe=False)
+    scales = measurement["exchange_control"]
+    if scales is None:
+        scales = strengths(measurement["counter"])
+    h = generator(wiring(), measurement["rule"], control=scales, probe=False)
     products, arms, energy, states, launches = emit(h, calibration["emitter_ticks"][0])
     negative, positive = products
     minus, plus = read(negative, tick), read(positive, tick)

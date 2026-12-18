@@ -3,7 +3,7 @@
 from ..law import prices
 from ..timing.reader import overlap
 from .balance import SIGNS, flux_step, ratios, weigh
-from .law import Repair, generator
+from .law import Repair, generator, strengths
 from .path import TICKS, trial, wiring
 
 
@@ -31,11 +31,15 @@ def sequence(measure):
             "trials": trials}
 
 
-def calculate(repair=Repair(), *, control=None):
+def calculate(repair=Repair(), *, control=None, magnitude=2):
     t = wiring()
-    h = generator(t, repair, control=control)
+    if magnitude != 2 and control is not None:
+        raise ValueError("Keep the exchange control separate from the counter comparison")
+    scales = strengths(magnitude) if control is None else control
+    h = generator(t, repair, control=scales)
+    ticks = tuple(tick*2/magnitude for tick in TICKS)
 
     def measure(signs, sites, j):
-        return trial(t, h, signs, sites, TICKS[j:]+TICKS[:j])
+        return trial(t, h, signs, sites, ticks[j:]+ticks[:j])
 
-    return dict(sequence(measure), rule=repair, exchange_control=control)
+    return dict(sequence(measure), rule=repair, exchange_control=control, counter=magnitude)

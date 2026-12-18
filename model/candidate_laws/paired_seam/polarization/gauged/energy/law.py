@@ -25,8 +25,10 @@ class Repair:
             raise ValueError("Need a finite coupling and a neutral fifth component")
 
 
-def strengths():
-    return tuple(2*m for m, number in Law().blocks().values() for _ in range(number))
+def strengths(magnitude=2):
+    if magnitude not in (2, 3):
+        raise ValueError("This comparison uses counter two or three")
+    return tuple(magnitude*m for m, number in Law().blocks().values() for _ in range(number))
 
 
 def separate(t, m):

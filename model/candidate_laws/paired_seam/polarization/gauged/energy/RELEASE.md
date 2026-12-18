@@ -208,7 +208,8 @@ gate halve every surviving cell. For width $w$ at shift $n$, keep
 a cell if all predicted means at its centre agree within the
 reading error plus $n w\|T\|$ and numerical allowances. The slope
 of each mean in duration is bounded by $2\|T\|$. Use a spectral
-residual as above and add $10^{-6}$ for numerical evaluation.
+residual as above and add $10^{-6}+2\cdot10^{-14}t$ at duration
+$t$ for numerical evaluation.
 Retain the hull of all surviving cells, including aliases. At a
 work limit return the current hull without narrowing it further.
 
