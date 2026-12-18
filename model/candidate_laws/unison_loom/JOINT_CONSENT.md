@@ -273,6 +273,6 @@ order, B, i, j, the sign receiver and the first qualifying
 k for the joint, single and local tests, or zero when absent.
 Use signed little-endian 32-bit integers. All proposed
 geometry concerns these four simulations. To distinguish
-the two readings of consent one needs a receiver that
-resolves intermediate relay information at fixed final
-decision, or an independent bound on its availability.
+the two readings of consent the [paired clock test](PAIR_DURATION.md)
+checks which intermediate messages can change at a fixed
+final decision. Physical access to prompt signals remains open.

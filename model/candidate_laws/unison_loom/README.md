@@ -62,8 +62,13 @@ coordinated choices across the sphere, 435 longer spans pass
 its two directional checks. A separate test at preparation
 uses 426 signs without evolving a link. Their largest absolute
 phase exceeds 0.392 radians at the stated confidence level.
-The conversion to proper time still depends on what the
-intermediate consent relays communicate.
+
+The [paired clock test](PAIR_DURATION.md) grants access to
+each intermediate consent message. It uses a common later
+reception and lets both clocks move. On 623 opening signs
+the direct conversion fails one comparison if silence implies
+spacelike separation. Allowing one more step of reach makes
+the test inconclusive. An independent delay bound is open.
 
 [Read one example and the bounds](MOVING_HAND.md)
 · [Duration proof](MovingHand.lean) · [Local detector controls](SHUTTER.md)
@@ -350,7 +355,7 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky \
     load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition visibility \
     shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order consent_clock \
-    rim_range rim_pairs rim_chain rim_static rim_growth
+    pair_duration rim_range rim_pairs rim_chain rim_static rim_growth
 do
     python -B -m "$r.$task"
 done

@@ -65,4 +65,45 @@ theorem still_active {initial final losses : Int}
   have := sweep_bound steps
   omega
 
+/-- A temporary report is the union of the speaker's own bit and
+the bits at all neighbors one iteration earlier. -/
+def heard {α : Type} (edge : α → α → Prop) (bit : α → Prop) : Nat → α → Prop
+  | 0, i => bit i
+  | n + 1, i => heard edge bit n i ∨ ∃ j, edge i j ∧ heard edge bit n j
+
+theorem reached {α : Type} (edge : α → α → Prop) (bit : α → Prop) (n : Nat) (i : α) :
+    heard edge bit n i ↔ ∃ x, heard edge (· = x) n i ∧ bit x := by
+  induction n generalizing i with
+  | zero => simp [heard]
+  | succ n ih =>
+    simp only [heard]
+    constructor
+    · rintro (h | ⟨j, e, h⟩)
+      · obtain ⟨x, hx, bx⟩ := (ih i).mp h
+        exact ⟨x, Or.inl hx, bx⟩
+      · obtain ⟨x, hx, bx⟩ := (ih j).mp h
+        exact ⟨x, Or.inr ⟨j, e, hx⟩, bx⟩
+    · rintro ⟨x, hx | ⟨j, e, hx⟩, bx⟩
+      · exact Or.inl ((ih i).mpr ⟨x, hx, bx⟩)
+      · exact Or.inr ⟨j, e, (ih j).mpr ⟨x, hx, bx⟩⟩
+
+theorem persists {α : Type} {edge : α → α → Prop} {bit : α → Prop}
+    {n k : Nat} {i : α} (h : heard edge bit k i) (le : k ≤ n) :
+    heard edge bit n i := by
+  induction le with
+  | refl => exact h
+  | step _ ih => exact Or.inl ih
+
+/-- At the first possibly changed radius both inputs must have
+saturated. At every earlier radius the contributing sites agree. -/
+theorem same_transcript {α : Type} {edge : α → α → Prop} {p q : α → Prop}
+    {i : α} {k : Nat}
+    (early : ∀ n < k, ∀ x, heard edge (· = x) n i → (p x ↔ q x))
+    (full : heard edge p k i) (also : heard edge q k i) (n : Nat) :
+    heard edge p n i ↔ heard edge q n i := by
+  by_cases h : k ≤ n
+  · exact iff_of_true (persists full h) (persists also h)
+  rw [reached edge p, reached edge q]
+  exact exists_congr fun x => and_congr_right (early n (by omega) x)
+
 end Loom.JointConsent

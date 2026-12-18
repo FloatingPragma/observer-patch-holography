@@ -37,20 +37,29 @@ def check_path(book, stock, i, lag, changes):
         raise ValueError("unknown contact")
 
 
-def check_cut(book, stock, i, lag, words):
-    """Bound the largest possible loss of a signed integer score at every gate."""
-    red, blue = (int(word, 16) for word in words)
+def force_location(book, loads, lag, kind, words):
+    """Where must at least one load of this kind remain after any legal repairs?
+
+    Each list of hexadecimal masks gives the successive binary digits of
+    nonnegative integer weights per wire. The other kind contributes negatively.
+    """
+    if kind not in (0, 2):
+        raise ValueError("need a discrepancy")
     size = book.n+2*lag*book.M
-    if min(red, blue) < 0 or max(red, blue).bit_length() > size:
-        raise ValueError("invalid weight bits")
+
+    def decode(digits):
+        bits = [int(word, 16) for word in digits]
+        if any(m < 0 or m.bit_length() > size for m in bits):
+            raise ValueError("invalid weight bits")
+        return [sum(((m >> i) & 1) << j for j, m in enumerate(bits)) for i in range(size)]
+
+    red, blue = map(decode, words)
 
     def weights(index):
-        return (-(blue >> index & 1), 0, red >> index & 1)
+        return (-blue[index], 0, red[index])
 
-    loads = stock[i].tolist()
-    # The scarcer kind is positive. Consent requires every one to disappear.
     current = [weights(h) for h in range(book.n)]
-    values = loads if loads.count(2) <= loads.count(0) else [2-v for v in loads]
+    values = loads if kind == 2 else [2-v for v in loads]
     start = sum(p[x] for p, x in zip(current, values, strict=True))
     loss = 0
     for slot, a, b in slots(book, lag):
@@ -63,6 +72,14 @@ def check_cut(book, stock, i, lag, words):
         current[a], current[b] = z, w
     if start <= loss:
         raise ValueError("no forced survivor")
+    return start, loss, [h for h, row in enumerate(current) if row[2]]
+
+
+def check_cut(book, stock, i, lag, words):
+    """The scarcer kind is positive. Consent requires every one to disappear."""
+    loads = stock[i].tolist()
+    kind = 2 if loads.count(2) <= loads.count(0) else 0
+    start, loss, _ = force_location(book, loads, lag, kind, [[w] for w in words])
     return start, loss
 
 
