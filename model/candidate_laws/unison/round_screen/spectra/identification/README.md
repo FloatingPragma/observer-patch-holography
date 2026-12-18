@@ -41,6 +41,11 @@ identify six launch directions and date undated segments from
 their own local rates. The directions span three axes on a surface.
 The records leave physical depth open.
 
+On [twelve further settlements](TURNS.md), a resolved moving
+interference pattern fails the proper clock comparison on three
+rings under a shared pulse delay. Reversal and a separate pair of
+stations give the same exclusion.
+
 ## 1 · What enters the comparison
 
 Use all 20 complete spheres of the [no-pulse preparation](../quiet.py).
