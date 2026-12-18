@@ -88,17 +88,19 @@ each ball. The size of the sphere then sets the cosmological constant within
 theorem or a run that anyone can repeat, and we know of no other candidate that
 derives as much from one executable rule with its proofs checked by machine.
 
-- **Rigorous mathematical logic.** Each step from a random screen to observers
-  who share a 3+1D world with gravity is a theorem with its premises stated.
+- **Rigorous mathematical logic.** Each step from a randomly initialized
+  holographic screen to observers who share a 3+1D world with gravity is a
+  theorem with its premises stated.
   [The papers](paper/README.md)
 - **Machine-checked theorems.** Lean checks the proofs on every change, with no
   admission and no axiom of our own. [Lean library](Lean/README.md)
 - **Proof by simulation.** One fixed local law runs, and the records of its
   observers discharge the premises the theorems need. Anyone can rerun them.
   [Run it](#run-it) · [Experiments](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Completeness.** One law carries the chain from a random screen to quantum
-  records, the forces of the Standard Model, lasting excitations, a shared
-  spacetime with gravity and the cosmological constant.
+- **Completeness.** One law carries the chain from a randomly initialized
+  holographic screen to quantum records, the forces of the Standard Model,
+  lasting excitations, a shared spacetime with gravity and the cosmological
+  constant.
 
 Where the case is weaker, we say so.
 

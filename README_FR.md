@@ -92,17 +92,18 @@ cette chaîne est un théorème ou une exécution que chacun peut refaire, et no
 connaissons aucun autre candidat qui tire autant d’une seule règle exécutable, avec
 des preuves vérifiées par machine.
 
-- **Logique mathématique rigoureuse.** Chaque étape, d’un écran aléatoire à des
-  observateurs qui partagent un monde 3+1D avec gravitation, est un théorème dont les
-  prémisses sont énoncées. [Les articles](paper/README.md)
+- **Logique mathématique rigoureuse.** Chaque étape, d’un écran holographique
+  initialisé au hasard à des observateurs qui partagent un monde 3+1D avec
+  gravitation, est un théorème dont les prémisses sont énoncées. [Les articles](paper/README.md)
 - **Théorèmes vérifiés par machine.** Lean vérifie les preuves à chaque modification,
   sans admission et sans axiome de notre cru. [Bibliothèque Lean](Lean/README.md)
 - **Preuve par simulation.** Une seule loi locale fixe s’exécute, et les registres de
   ses observateurs déchargent les prémisses dont les théorèmes ont besoin. Chacun peut
   les relancer. [À exécuter](#à-exécuter) · [Expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Complétude.** Une seule loi porte la chaîne qui va d’un écran aléatoire aux
-  registres quantiques, aux forces du Modèle standard, aux excitations durables, à
-  l’espace-temps partagé avec gravitation et à la constante cosmologique.
+- **Complétude.** Une seule loi porte la chaîne qui va d’un écran holographique
+  initialisé au hasard aux registres quantiques, aux forces du Modèle standard, aux
+  excitations durables, à l’espace-temps partagé avec gravitation et à la constante
+  cosmologique.
 
 Là où le dossier est plus faible, nous le disons.
 
