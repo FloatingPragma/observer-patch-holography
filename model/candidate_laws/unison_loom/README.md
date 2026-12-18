@@ -54,6 +54,12 @@ independent ruler. [Replay the skies](MOMENTS.md#replay-the-skies).
 reports](../unison/CHARGE_MODES.md) alone admit no oscillating
 mode retaining half its amplitude through a full turn. This leaves
 the moving hand and electric readings available as distinct tests.
+In [1,473 charged exchanges](EXCHANGE_SUM.md) the two hands
+together challenge a clock that runs only before the last
+write. The split between hands remains open. On a
+[four-crossing return to 271](RETURN_FRINGE.md) an extra
+frequency could distinguish a loss of one turn per flight
+from equal turns at home and in transit.
 
 **How far apart could the same two partners have been?**
 On L2-6093, homes 313 and 318 record changes in both
@@ -648,6 +654,7 @@ lake env lean ../model/candidate_laws/unison_loom/PolarityClock.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalRate.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalOptical.lean
 lake env lean ../model/candidate_laws/unison_loom/Exchange.lean
+lake env lean ../model/candidate_laws/unison_loom/ExchangeSum.lean
 lake env lean ../model/candidate_laws/unison_loom/SealClock.lean
 lake env lean ../model/candidate_laws/unison_loom/Appointment.lean
 ~~~
