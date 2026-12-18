@@ -1,8 +1,9 @@
 # Can the receivers detect a restoring force without the round chart?
 
-**2a · Home 0 and the last home can rule out zero restoring gain on
-Weave level 2 and Arc levels 2, 3 and 4** in the instrument family
-below. No numerical area, radius, pin gain, hand frequency or step
+**2a · The calculation rules out zero restoring gain on Weave level 2
+and Arc levels 2, 3 and 4** in the instrument family below. Home 0 and
+the last home compare their delivered rate and pin records. The bound
+is a calculation on each law using its assumed noise covariance. No numerical area, radius, pin gain, hand frequency or step
 enters the reader. The test allows an unknown common direction in
 which the side forces cancel. Its symmetry and the noise model matter.
 A further bound on how unevenly the corners contribute separates

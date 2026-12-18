@@ -56,9 +56,11 @@ equations gives the matrix
 \(\left(\begin{smallmatrix}1-h^2k^2&h\\-hk^2&1\end{smallmatrix}\right)\).
 This interpolates every step exactly between probes. It defines a
 band-limited 2+1D description. The interpolation and unmeasured
-higher modes are not determined by these records. Local relativistic
-commutators, a modular clock and convergence under refinement need
-additional hypotheses.
+higher modes are not determined by these records. A [local relativistic extension](RELATIVITY.md)
+reproduces the sampled evolution and statistics of these bands.
+The global projections alone cannot test local commutators.
+A modular clock and convergence under refinement need further
+hypotheses.
 
 ## Where the drive comes from
 

@@ -12,6 +12,30 @@ field evolution.
 · [Entropy and the same transfer](CUT.md) · [Three entropy contrasts](ROW.md) · [Lean proof](Cut.lean)
 · [Eight deliveries](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-loom)
 
+## Can the observers use a relativistic field?
+
+**Yes for two smooth angular bands with a calibrated drive.**
+There is a [2+1D Klein–Gordon description](RELATIVITY.md) of the
+opening, loop and closing measurements. The [sampled wave proof](Relativistic.lean)
+transfers the quantum error bound below. Receivers use the same
+delivered comparisons to calculate the nonlinear input. The data
+also admit a classical description. With [only eight coefficients
+after the opening](SHORT_WAVE.md), prediction already breaks down
+by write eight.
+
+| Comparison from the eight settled journals | What the observer learns |
+|---|---|
+| [Next angular pattern](RELATIVITY.md#what-changes-on-the-oph-icosahedron) | On 320 homes the round wave misses the third band. Using the intrinsic icosahedron resolves the main discrepancy at this precision. Both forecasts miss the fourth. The third also fails on 80 homes. |
+| [Hidden opening information](FIELD_TAG.md) and [signal timing](CONE.md) | Distant loop readings identify a local tag. With point detectors they exclude half the proposed speed. The records leave faster cones possible. |
+| [Independent field and phase instruments](STEP.md), [drift](DRIFT_TEST.md) and [hand calibration](CLOCK_FIT.md) | A common step is compatible with the large-sphere raw readings. Low modes alone give little precision. A step in field units still needs a physical clock comparison. |
+| [Relativistic clock checks](RELATIVISTIC_CLOCK.md) | Paired contacts predict all later counts on each pair. Offsets fail around 619 of 816 loops. Moving clocks, contraction and a common limiting speed remain open. |
+| [Single crossings](CARRIAGE.md) | The calibrated sign test bounds a common phase reduction at 16.1%. On each larger sphere the proposed field cone is too slow for every single crossing to be a physical trip between fixed points in the home triangles. |
+| [Journal returns](JOURNAL_RANGE.md) and [four-station test](RANGE_GEOMETRY.md) | The authenticated delivery lags cannot be used directly as static light ranges. A physical redshift comparison requires independently calibrated clocks. |
+
+![The measured third band on L2 moves from 3.19 to 0.97 standard deviations with the intrinsic icosahedron. The fourth still misses by 4.58.](loom_dispersion.svg)
+
+[What the plotted comparisons test](RELATIVITY.md#a-check-beyond-the-two-calibration-bands) · [Plot code](plot_relativity.py)
+
 ## Where the three directions come from
 
 [The carrier's slow band](CARRIER.md) appears exactly in the first
@@ -52,8 +76,9 @@ probabilities for any test of 10,080 projected reports on these eight
 settlements, conditional on the settings and durations. At the chosen
 small action the bound is below 0.05. Exact agreement at positive
 action requires changing the independent additive instrument under
-the tested canonical interpretation. Higher angular bands, a
-relativistic continuum limit and physical gravity remain open.
+the tested canonical interpretation. The higher-band tests above
+limit the observed domain. A relativistic limit for all measurements
+and physical gravity remain open.
 
 ## Why this law
 
@@ -183,13 +208,15 @@ python -B -m "$r.cut"
 python -B -m "$r.row"
 python -B -m "$r.comparison"
 python -B -m "$r.radial"
-for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels slow_band carrier plane gravity_direct gravity_depth gravity_entropy
+for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels slow_band carrier plane gravity_direct gravity_depth gravity_entropy \
+    clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage
 do
     python -B -m "$r.$task"
 done
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
+python -B -m "$r.plot_relativity"
 python -B -m pytest -q model/candidate_laws/unison_loom
 cd Lean
 lake env lean ../model/candidate_laws/unison_loom/Cut.lean
@@ -200,4 +227,6 @@ lake env lean ../model/candidate_laws/unison_loom/Ruler.lean
 lake env lean ../model/candidate_laws/unison_loom/Rim.lean
 lake env lean ../model/candidate_laws/unison_loom/GravityEntropy.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalPull.lean
+lake env lean ../model/candidate_laws/unison_loom/RangeGeometry.lean
+lake env lean ../model/candidate_laws/unison_loom/Relativistic.lean
 ~~~

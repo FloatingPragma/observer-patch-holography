@@ -154,8 +154,10 @@ and caps the lower bound at 9. Ratios above that cap already exceed
 the reported limits. The [checks](test_variation.py) integrate
 unequal gaps directly on either side of the centre.
 
-**2a · Measure the drift on those same writes.** Use the [paired
-launch](IMPULSE.md) on each level 3 and 4 history. Write $Y_t$ for
+**2a · Calculated drift on those same writes.** The hand and crest
+comparison above uses one pulse record per settlement. The drift check
+is a calculation on the law. It uses a [quiet run with identical
+noise](IMPULSE.md) for each level 3 and 4 pulse history. Write $Y_t$ for
 the difference of the two measured rate vectors, $Z_t$ for the
 difference of their closing minus opening pin vectors. Common
 disturbances cancel. A fixed pin and a separate drift step $h_t$

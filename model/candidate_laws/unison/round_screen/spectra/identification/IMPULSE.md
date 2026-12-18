@@ -1,15 +1,16 @@
 # What can one launch calibrate?
 
-This calculation on the law pairs the launch with a quiet history
-under the same disturbances. See the [ordinary launch](SINGLE.md)
-and [separate calibrations](STANDARDS.md) for observer tests.
-
-**2a · Measured surface response of Unison Arc.** Home 0 and the last
-home can recover a local rule for changes in rate and predict the two
-ends of a different signalling experiment. The rule uses an assumption
-about equivalent contacts. Relax it and a different response can pass
-the launch test and give a false reply. Arc is the reference law.
+**2a · Response calibration for Unison Arc.** In each settlement,
+home 0 and the last home receive the same active rate records.
+Subtracting the quiet rates from the pulse rates cancels the shared
+noise. This calculation on the law supplies a local response rule for
+a separate signalling experiment. The rule assumes that contacts in
+each class are equivalent. Without that assumption another rule can
+pass the launch test and give a false reply. Arc is the reference law.
 The final law has not been found.
+
+See the [ordinary launch](SINGLE.md) and [separate calibrations](STANDARDS.md)
+for tests using independently seeded records.
 
 [Reader](impulse.py) · [Fits and predictions](impulse.json) ·
 [Tests](test_impulse.py) · [Two clock calibrations](UNITS.md) ·

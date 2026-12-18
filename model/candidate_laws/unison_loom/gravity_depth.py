@@ -28,6 +28,12 @@ def pair(info, tape, frame):
     o = np.vstack([np.zeros_like(y[0]), y[:-1]])
     z = (2*off["loop"][:,:,1]-3*off["loop"][:,:,3])/5
     g = (z*d["sgn"]) @ d["V"]
+    # Neither forecast applies the first transfer until after the initial
+    # loop. Use the same pre-transfer value on both sides of this exact
+    # tie. Recombining kX + (g - kX) can otherwise flip a bit's orientation.
+    if not np.allclose(g[0], full[1], rtol=0., atol=1e-13):
+        raise ArithmeticError("initial loop changed before first transfer")
+    g[0] = full[1]
     updated = np.stack([o, g, y], axis=1).reshape(-1, 8)
     scale = np.sqrt(S)*np.tile([np.ones(8), d["alpha"]**(-.5), np.ones(8)], (t, 1))
     return full, {"held":held, "updated":updated}, scale

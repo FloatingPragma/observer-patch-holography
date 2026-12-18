@@ -2,8 +2,9 @@
 
 **2a · A test on rates.** A detector can register a changing position
 even if that channel exerts no force. On Unison Arc, home 0 and the
-last home can separate three contributions to the next rate using the
-[no-pulse records](README.md). The [drift reader](DRIFT.md) follows
+last home compare [rates, transfers and pin readings](README.md).
+Separating three contributions to the next rate is a calculation
+on the law using those records and the meter covariance below. The [drift reader](DRIFT.md) follows
 a rate into a change of position. This comparison checks the other
 direction. Unison Arc is the reference law. The final law has not
 been found.

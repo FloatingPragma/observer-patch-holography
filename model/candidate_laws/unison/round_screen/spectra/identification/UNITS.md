@@ -1,16 +1,18 @@
 # Can material transfers and fluctuations set the same clock scale?
 
-This calculation on the law uses a matched noise history for
-calibration. The [separate settlements](STANDARDS.md) test both
-readings with uncertainty in the response.
-
-**2a · Two calibrations of the Unison Arc step.** Home 0 and the last
-home can recover a step near one third from signed transfers and,
-separately, from fluctuations during drift. On levels 3 and 4 both
+**2a · Two estimates of the Unison Arc step.** Home 0 and the last
+home compare signed transfers and fluctuations during drift. Both
+estimates use the [response calculated from two runs with shared
+noise](IMPULSE.md). The fluctuations also require the specified
+relation between detector precision and recoil. With these inputs
+both estimates give a step near one third. On levels 3 and 4 both
 readings distinguish a doubling or halving of the step even when all
 the single-launch rate predictions stay fixed. These are dynamical
 units of the instrument. A transported proper clock remains open.
 Arc is the reference law. The final law has not been found.
+
+The [separate settlements](STANDARDS.md) test both readings with
+uncertainty in the response.
 
 [Reader](units.py) · [Results](units.json) · [Tests](test_units.py) ·
 [Preparation and replay](IMPULSE.md#replay)

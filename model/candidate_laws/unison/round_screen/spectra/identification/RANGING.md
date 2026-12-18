@@ -18,9 +18,11 @@ The final law has not been found.
 
 ## One pulse learns a response, another tests it
 
-Use the [first 24 normalized rate differences](launch.npz) on level 3,
-seed 1804. Freeze the [fitted response](IMPULSE.md) before reading
-the [placement records](../../CRESTS.md) from seed 4804. Let $P_t$
+The [first 24 normalized rate differences](launch.npz) on level 3
+come from two runs of seed 1804 with identical noise. This calculation
+on the law supplies the calibration. Freeze the [response](IMPULSE.md)
+before reading the [placement records](../../CRESTS.md) from seed 4804.
+Let $P_t$
 propagate a unit impulse to lag $t$ by that recurrence.
 The two columns of $P_t^T$ for corners 166 and 163 give the expected
 rates there for a launch at any corner. Propagate with the transpose

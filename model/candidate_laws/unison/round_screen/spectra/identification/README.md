@@ -21,10 +21,12 @@ The [signal test](FLIGHT.md) uses the separate pulse preparation.
 It bounds the angular range of every first crest directly from the
 private clock reports on those same histories.
 
-The [paired launches](IMPULSE.md) isolate a rate response on the same
-five levels. With that calibration, [material transfers and detector
-fluctuations](UNITS.md) separately set the scale of a step. Home 0 can
-also [locate a reply](RANGING.md) among all 1,920 edges on level 3
+A separate [calculation on the law](IMPULSE.md) subtracts the rates
+of a quiet run from those of a pulse run with the same noise. The
+result supplies a response calibration on each level. Given that
+calibration, [material transfers and detector fluctuations](UNITS.md)
+separately constrain the step. On level 3, home 0 can
+[locate a reply](RANGING.md) among 1,920 edges using its own record
 and compare its clock with the responding home.
 
 The paired calculation uses a common noise history. With separate
