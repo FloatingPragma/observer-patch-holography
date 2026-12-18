@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom · The view from a home</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f2eb;color:#152b39;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1140px;margin:auto;padding:24px}h1,h2,p{margin:0 0 10px}
+h1{font:normal clamp(30px,4vw,48px) Georgia,serif;letter-spacing:-1px}h2{font:normal 23px Georgia,serif}
+header,.bar,.buttons,.legend{display:flex;gap:15px;flex-wrap:wrap;align-items:center}
+header{justify-content:space-between;border-bottom:1px solid #b0b7b0;padding-bottom:12px;margin-bottom:20px}
+small,.tag,label{font:bold 12px/1.5 system-ui;letter-spacing:.08em;text-transform:uppercase}
+.tag{color:#146450}.bar{margin:18px 0;align-items:end}label{display:grid;gap:4px;flex:1 1 140px}
+select,button{font:15px/1.2 system-ui;background:#fffef9;border:1px solid #a7b1ad;padding:9px;border-radius:5px;color:inherit;cursor:pointer}
+button{background:#183e46;color:white;border-color:#183e46}input{width:100%;accent-color:#147360;cursor:pointer}
+.layout{display:grid;grid-template-columns:1.32fr 1fr;gap:22px;align-items:start}
+.view{background:#102735;color:#f2f3ec;border-radius:10px;padding:16px}
+canvas{display:block;width:100%;height:auto;cursor:grab;touch-action:none}
+.legend{justify-content:center;font-size:13px}.legend span:before{content:"● ";color:var(--c)}
+section{min-width:0}article{background:#fffef9;border:1px solid #d6d6ce;border-radius:8px;padding:17px;margin-bottom:12px}
+.scale{margin-top:16px}#clock{font:500 16px/1.5 ui-monospace,monospace;color:#21555c}
+#tape{overflow-wrap:anywhere;font:14px/1.65 ui-monospace,monospace;margin:7px 0 10px}
+#tape span{display:inline-block;padding:1px 6px;border-radius:3px;background:#e7f2ee;margin:3px 4px 1px 0}
+#tape .later{background:#efede6;color:#737777}
+.mute{font-size:14px;color:#4a6064}.view .mute{color:#b2ccd0}.desc{max-width:850px}
+#log{font-weight:550}#case{color:#975022}.row{display:flex;justify-content:space-between;gap:12px}
+footer{border-top:1px solid #c3cbc6;padding-top:13px;margin-top:14px}
+@media(max-width:780px){main{padding:13px}.layout{grid-template-columns:1fr;gap:14px}.bar{gap:8px}label{flex-basis:42%;min-width:0}select{width:100%}.legend{gap:7px}}
+</style>
+<main>
+<header><small>OPH &nbsp; / &nbsp; Unison Loom</small><span class="tag">Four settled archives · conditional chart</span></header>
+<h1>What reaches my journal?</h1>
+<p class="desc">Move through one observer’s history. Compare the first possible flight in a proposed geometry with the first journal entry that depends on a sender’s report. Change the expansion while keeping every recorded sign fixed.</p>
+<div class="bar">
+<label>Settlement<select id="run"></select></label><label>My home<select id="home"></select></label>
+<label>Sender<select id="source"></select></label>
+<label>Geometry<select id="rate"><option value="999">Expanding</option><option value="1000">Steady</option><option value="1001">Contracting</option></select></label>
+</div>
+<div class="layout">
+<section>
+<div class="view">
+<div class="row"><small id="title"></small><small id="count"></small></div>
+<canvas width="1040" height="850" id="sky" aria-label="Rotatable projection of home positions relative to the selected observer"></canvas>
+<div class="legend"><span style="--c:white">My home</span><span style="--c:#ffc376">Sender</span><span style="--c:#70e5ce">Imported</span><span style="--c:#8296a5">Pending</span></div>
+<p class="mute" style="text-align:center;margin:9px 0 0">Drag to rotate. Rings mark projected distances of one and two light periods at the first write.</p>
+</div>
+<div class="scale">
+<label id="ticklabel" for="tick"></label><input type="range" id="tick" min="1" value="13">
+<div class="buttons"><button id="back">−1</button><button id="next">+1</button><button id="jump">Jump to import</button><button id="opp">Opposite sender</button></div></div>
+</section>
+<section>
+<article><div class="tag">Read from the journal</div><h2 id="who"></h2><div id="tape"></div>
+<p class="mute">Write number and sign at this home. Pale signs come later. A gap means the instrument did not trigger here.</p>
+<p id="log"></p><div id="slots" class="mute"></div></article>
+<article><div class="tag">Assumed clock and geometry</div><h2 id="range"></h2>
+<p id="clock"></p><p id="case"></p><div id="limits" class="mute"></div></article>
+</section>
+</div>
+<footer class="mute">The origin follows your choice of observer. Positions come from timing constraints on the appointment lists. The projection uses the completed delivery. Colours count preceding roots in the active journal, without claiming the observer read the full payload then. The first write sets each home’s display origin. The hand rate uses the smaller spheres. The conversion from modular units to expansion, the common clock alignment and the missing direct routes to opposite homes are hypotheses. No measured horizon, force or identified particle follows.</footer>
+</main>
+<script>
+const db=__LOOM__;
+const $=id=>document.getElementById(id), show=(id,x)=>$(id).textContent=x;
+let h=0,b=208,t=13,Y=.85,X=.43,s,now,points;
+for(let k of Object.keys(db.data))$('run').add(new Option(k,k));
+for(let i=0;i<320;i++)for(let id of ['home','source'])$(id).add(new Option('Home '+i,i));
+$('source').value=208;
+function draw(){
+ const ctx=$('sky').getContext('2d');ctx.clearRect(0,0,1040,850);ctx.save();ctx.translate(520,425);
+ const co=Math.cos(Y),si=Math.sin(Y),a=Math.cos(X),r=Math.sin(X);
+ ctx.scale(147,147);ctx.strokeStyle='#304958';ctx.lineWidth=.008;
+ for(let k of [1,2]){ctx.beginPath();ctx.arc(0,0,k,0,2*Math.PI);ctx.stroke()}
+ const pos=points.map(([x,y,z],i)=>[x*co+z*si,y*a-r*(z*co-x*si),y*r+a*(z*co-x*si),i]);
+ let p=pos[b];ctx.strokeStyle='#f0b26d';ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(p[0],p[1]);ctx.stroke();
+ for(let [x,y,z,i] of pos.sort((a,b)=>a[2]-b[2])){
+  if(i==h||i==b)continue;
+  ctx.globalAlpha=Math.min(1,.74+.11*z);ctx.fillStyle=now[i]?'#70e5ce':'#8296a5';
+  ctx.beginPath();ctx.arc(x,y,.022+.003*z,0,Math.PI*2);ctx.fill()
+ }
+ ctx.globalAlpha=1;ctx.font='.13px system-ui';
+ for(let [x,y,c,k] of [[p[0],p[1],'#ffc376',b],[0,0,'white',h]]){
+  ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,.05,0,2*Math.PI);ctx.fill();ctx.fillText(k,x+.07,y-.04)
+ }ctx.restore()
+}
+function render(){
+ s=db.data[$('run').value];h=+$('home').value;b=+$('source').value;
+ if(b==h){b=db.opposite[h];$('source').value=b}
+ $('tick').max=s.last;t=+$('tick').value;
+ let q=+$('rate').value/1000,first=q>1?.84:1,scale=q**(1-t);
+ points=s.sites.map(row=>row.map((x,i)=>(x-s.sites[h][i])*scale/(1e6*first)));
+ now=db.lag[h].map(j=>j<t);
+ let d=Math.hypot(...points[b])*first/scale,step=1,L=0;
+ while(L<d&&step<s.last){L+=first*q**(step-1);step++}
+ const v=db.lag[h][b]+1;
+ show('title','Home '+h+' · write '+t);show('count',now.filter(Boolean).length+' / 320 origins');
+ show('who','Home '+h+' · local readings');
+ $('tape').replaceChildren();for(let [n,u] of s.signs[h]){
+  let e=document.createElement('span');e.className=n>t?'later':'';e.textContent=n+' '+(u>0?'+':'−');$('tape').append(e)
+ }
+ let f=s.signs[b].find(p=>p[0]==1);
+ show('log','Home '+b+' · write 1 '+(f?(f[1]==1?'(+)':'(−)'):'(no sign)')+
+ (t>=v?' first entered':' first enters')+' my ancestry at write '+v+'.');
+ show('slots','My appointment order is '+s.partners[h].join(' → ')+'.');
+ show('range',(d*scale/first).toFixed(3)+' initial light periods');
+ show('case','A direct light pulse sent at the first boundary could arrive by write '+step+'. The journal lag is '+(v-1)+' writes.');
+ show('clock',((t-1)*db.phase/Math.log(3)).toFixed(3)+' modular units · scale ×'+scale.toFixed(3));
+ show('limits',(s.hull.includes(h)?'All the other homes lie on one side of a plane through me.':'Other homes surround me in this fit.')+' A full three-dimensional distribution of matter is untested.');
+ show('ticklabel','My active write '+t+' of '+s.last);
+ draw()
+}
+for(let id of ['home','source','rate','run','tick'])$(id).oninput=render;
+function move(v){$('tick').value=v;render()}
+$('back').onclick=()=>move(t-1);$('next').onclick=()=>move(t+1);$('jump').onclick=()=>move(1+db.lag[h][b]);
+$('opp').onclick=()=>{$('source').value=db.opposite[h];render()};
+let last;
+$('sky').onpointerdown=e=>{last=[e.clientX,e.clientY];$('sky').setPointerCapture(e.pointerId)};
+$('sky').onpointermove=e=>{if(last){Y+=(e.clientX-last[0])*.01;X+=(e.clientY-last[1])*.01;last=[e.clientX,e.clientY];draw()}};
+$('sky').onlostpointercapture=()=>last=null;render()
+</script></html>

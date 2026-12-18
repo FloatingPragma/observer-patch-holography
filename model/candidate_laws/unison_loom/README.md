@@ -20,6 +20,17 @@ through all four comparison stations by local version 23 and all
 320 by version 38. This [direct reconstruction](INSIDE_OUT.md)
 uses the order of commitments alone. It needs no surface field.
 
+**Can the observer time the comparisons in three spatial dimensions?**
+A [3+1D construction](CUTOFF.md) places the local appointments,
+loop reports and hand returns on all four 320-home settlements.
+Three flat spatial coordinates are necessary if opposite homes
+cannot signal directly in two writes. The journals establish that
+absence only on specified routes. The same positions fit growth,
+stationarity and contraction. The [hand signs](CUTOFF_CLOCK.md)
+challenge the direct de Sitter clock conversion. An earlier chart
+[failed a detector check](CUTOFF_METERS.md).
+[Replay one home](CUTOFF.md#replay-the-comparison)
+
 **When can the observer tell two openings apart?** The [decision
 times](DELAYS.md) recover the carrier's three slow directions from
 the loop reports. Eleven detectors predict the twelfth with an
