@@ -1,0 +1,149 @@
+# Unison Spindle
+
+**Home 72 can tell that its clock ran after the last repair.**
+On L2-6093 the home resets its hand at write 165. It waits 24
+local writes for delivery and records minus at write 189. With a
+stopped hand its ideal detector must return plus. Spindle predicts
+a 45.63% chance of minus. The comparison assumes the calibrated
+preparation and detector, including zero read error in the stopped
+control.
+
+**Two frequencies are visible in one kind of recorded sign.**
+Spindle changes the free turn of Loom's five-level hand.
+The clock resolves a specific ambiguity in [timing a flight](RADAR.md).
+It leaves a choice of elapsed times and geometries. The final
+law has not been found.
+
+[Eight settled spheres](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
+· [Clock evidence](CLOCK.md) · [Three-dimensional charts and radar](RADAR.md)
+· [The Lean implications](Fringes.lean)
+
+## 1 · What changes during settlement?
+
+Start with the [Loom repair](../unison_loom/law.py) on the same
+random bookings. One home has three appointed neighbours. It
+advances its hand before the three comparisons, applies the measured
+port turns and transports the hand on the evolving link for each odd
+transfer. Any load change during the write triggers a binary projective
+read and a reset at the close. The sign enters the journal. It has
+no influence on later loads or links. Each subsequent delivery write
+advances the same clock until that home's first empty check.
+
+[Spindle](law.py) replaces the free turn throughout by
+$\exp(-i\pi G/6)$. In the [instrument frame](../chime/ports.py)
+take port 1 of the available face and its opposite. With
+$A=n_1 n_1^T$, $B=0_3\oplus I_2$ and $\rho=(3+\sqrt5)/2$, use
+
+$$
+G=H_1+H_{\bar 1}+(1+\rho)B=(I_3-A)\oplus\rho I_2 .
+$$
+
+This gives the normalized gaps of the five-cycle Laplacian.
+Choosing that spectrum and axis is a design decision. The port
+algebra allows it. The original single relative phase has no
+sensitivity to extra whole turns at integer writes, even with a
+perfect analyser. The change uses the existing five levels,
+preparation, projectors and reset. There is no second detector.
+
+**Modular clock.** Supply the faithful reference proportional to
+$3^{-G}$. Its imaginary powers implement the turn up to a common
+phase at $u=\pi/(6\log 3)$ per admitted local write. More generally
+the low angle is $u\log 3$. Both the reference and the relation of
+this modular parameter to a physical clock need to be specified.
+The signs test the angles. They supply no SI second or cosmic epoch.
+
+**Gauge scope.** The [three reversible port directions and their
+brackets](../unison_weave/ALGEBRA.md) are unchanged. A single free
+turn generally fails to commute with them. Twelve consecutive free
+turns act centrally on the two blocks. On the supported quiet paths
+put eleven identity pulse triples before each desired triple.
+The product realizes the desired block operation times a known
+central turn. Comparing with the same duration at zero pulses
+removes it. Arbitrarily small neighbourhoods of these pulse choices
+are allowed by the same open half-line argument as for Weave. This
+recovers the generated relative algebra on that domain. It makes
+no claim of free control, a measured global covering group or a
+new proof of twelve resolved responses from these signs.
+
+## 2a · Which clock predicts the measurements?
+
+The table counts full settlements and the signs in the independent
+transport check through local write 52 or the earlier active stop.
+The final column counts rejected extra turns from 1 to 78 when the
+fractional low turn and frequency ratio are fixed. The test uses a
+likelihood ratio of 20 against each alternative.
+
+| History | Active writes per home | Strict repairs | Tested signs | Faster choices rejected |
+|---|---:|---:|---:|---:|
+| L1-6092 | 25 | 9 | 276 | 77 |
+| L1-7092 | 6 | 9 | 154 | 70 |
+| L1-8092 | 18 | 13 | 375 | 76 |
+| L1-9092 | 9 | 11 | 184 | 74 |
+| L2-6093 | 165 | 46 | 1,729 | 78 |
+| L2-7093 | 87 | 44 | 1,841 | 78 |
+| L2-8093 | 66 | 40 | 1,994 | 78 |
+| L2-9093 | 44 | 41 | 1,861 | 78 |
+
+When the fractional turn can vary, even the four larger histories
+combined admit 55 extra turns. [The clock test](CLOCK.md) gives
+the surviving alternatives for each observer, the first-write
+rank proof and a forecast of every owner's last sign.
+
+## 2b · What do two observers agree on?
+
+On each complete sphere home 0 and home 79 or 319 reconstruct
+the same active records. They agree on the appointment order,
+the matched ends of each transfer and the previous records each
+write imports. Delivery keeps the last sign private at its home.
+The [separate exchange](meeting.py) sends each owner's sealed
+report along the same neighbour lists and verifies the result
+at both receivers. The [arrival lists](meeting.json) count relays
+in this comparison. They have no assumed duration.
+
+With that extra comparison, a cumulative test removes the faster
+branches through 78 on two of the four larger spheres. The other
+two retain a faster alternative. These are simulated observations.
+No observer compares across spheres.
+
+[The spatial test](RADAR.md) places every active appointment in
+three dimensions relative to a chosen receiver. Without a measurement
+of which signals physically miss a deadline, a line also works.
+The signs do not select expansion or measure gravity. A clock
+fit does not identify a relativistic quantum field or a particle.
+
+## Replay
+
+Use the dependencies in [requirements.txt](../../../requirements.txt).
+From the repository root run the following commands. Open
+`spindle.html` locally to choose a home and reveal its withheld sign.
+
+~~~sh
+p=model.candidate_laws.unison_spindle
+python -B -m "$p.law" --regenerate
+python -B -m "$p.clock"
+python -B -m "$p.rank"
+python -B -m "$p.profile"
+python -B -m "$p.flight"
+python -B -m "$p.seal"
+python -B -m "$p.meeting" --recompute
+python -B -m "$p.radar"
+python -B -m "$p.view" spindle.html
+python -B -m pytest -q model/candidate_laws/unison_spindle
+~~~
+
+The published forward repairs use [the Collider sphere kernel](https://github.com/muellerberndt/large-defect-collider/blob/1510d6f5e11f963990f80451bf813f30eab4ccac/docs/arc/kernel/sphere.js)
+through [a headless adapter](repair.mjs). Python supplies the
+Spindle operations and checks a different legal service order
+on each pass. To generate in an empty records directory use
+`python -B -m "$p.law" --collider /path/to/large-defect-collider`.
+Run `node model/candidate_laws/unison_spindle/delivery.mjs /path/to/large-defect-collider`
+for the independent Collider deliveries. The Collider player
+retains Arc as its reference.
+
+The separate NumPy run reproduced all 24 files byte for byte on
+the generation machine. Different floating point libraries can
+change late trajectories. The home and analogue records match
+Loom on these bookings. A fresh sign stream, 638, changes the
+versioned records on every sphere. The observer readers use no
+random seed. The archive manifest SHA-256 is
+`ef85f323a14f79bf09aba688bdedbb84afb9e25c174f05976971be1a47210767`.

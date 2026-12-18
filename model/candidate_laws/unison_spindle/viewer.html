@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unison Spindle · The last sign</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f3ed;color:#19393b;font:17px/1.5 system-ui,sans-serif}
+main{width:min(940px,94%);margin:35px auto;padding:0 8px}
+header,.line,.event,.fields{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{font:700 13px ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding-bottom:15px;border-bottom:2px solid}
+h1,h2{font:normal clamp(35px,5vw,57px)/1.07 Georgia,serif;margin:25px 0 12px}
+h2{font-size:30px}
+p{margin:9px 0 19px;max-width:76ch}
+label{display:grid;gap:4px;font-size:14px;font-weight:600}
+select,input,button{font:inherit;padding:9px;border:1px solid #9aadaa;background:white;color:inherit;border-radius:5px}
+button{background:#174445;color:#fff;cursor:pointer}
+button:hover{background:#26555a}
+article{margin:18px 0;background:white;border-radius:10px;border:1px solid #d6ddd8;padding:clamp(14px,3vw,30px)}
+.event{gap:12px;background:#ebf1ee;padding:14px 18px;border-radius:5px}
+.event strong{font-size:24px;font-variant-numeric:tabular-nums;display:block}
+.event div{font-size:14px}
+.track{width:100%;background:#e4e7e5;height:16px;border-radius:2px;overflow:hidden}
+.track div{height:100%;background:#007c78}
+#stopBar{background:#b76232}
+.line{margin:19px 0 6px}
+.line strong{font-variant-numeric:tabular-nums}
+.fields{justify-content:flex-start;align-items:flex-end}
+#observed{font-weight:650}
+code,small{font-size:13px;overflow-wrap:anywhere}
+a{color:#175e64}
+ul{padding-left:21px}
+li{margin:8px 0}
+@media(max-width:560px){body{font-size:16px}header{letter-spacing:.03em}main{margin-top:22px}.event div{width:42%}}
+</style>
+<main>
+<header><span>OPH / Unison Spindle</span><span>Eight settled spheres</span></header>
+<h1>Can the clock predict its last sign?</h1>
+<p>Choose a simulated observer. After its last reset it knows the local comparisons and counts its delivery writes. Two clocks predict the chance of a plus sign at the first empty check.</p>
+<div class="fields">
+<label>Settlement<select id="sphere"></select></label>
+<label>Home number<input id="home" type="number" min="0" step="1" value="72"></label>
+<button id="example">Show a stopped clock failure</button>
+</div>
+<article aria-live="polite">
+<div class="event">
+<div>Reset or opening<strong id="last"></strong></div>
+<div>Repair ends<strong id="end"></strong></div>
+<div>Delivery writes<strong id="delay"></strong></div>
+<div>Local seal<strong id="seal"></strong></div>
+</div>
+<div class="line">Clock runs through delivery<strong id="p"></strong></div>
+<div class="track"><div id="runBar"></div></div>
+<div class="line">Clock stops at settlement<strong id="s"></strong></div>
+<div class="track"><div id="stopBar"></div></div>
+<div class="line"><button id="reveal">Reveal the recorded sign</button><span id="observed"></span></div>
+<small>Each bar gives the predicted probability of plus. One observed sign cannot determine a probability.</small>
+</article>
+<h2>Which faster clocks survive?</h2>
+<p id="origin"></p>
+<ul id="cases"></ul>
+<p>Zero means no extra complete turns per write. The comparison lets the fractional turn vary and tests up to 78 extra turns. Both rates follow a supplied five-cycle ratio. The last signs are private until the separate follow-up exchange.</p>
+<details><summary>Agreement on the active records</summary><p>Shared SHA-256</p><code id="digest"></code></details>
+<p><small>The exchange compares the owners’ existing records. Relay steps give order. The data leave physical time in seconds, expansion and gravity open. The final law has not been found.</small></p>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_spindle">Read the assumptions and checks</a>
+</main>
+<script>
+const data=SPINDLE_RECORDS, by=id=>document.getElementById(id);
+const sphere=by("sphere"),home=by("home");
+for(const key of Object.keys(data))sphere.add(new Option(key,key));
+sphere.value="L2-6093";
+function current(){return data[sphere.value]}
+function set(id,text){by(id).textContent=text}
+function update(){
+ const row=current();
+ home.max=row.rows.length-1;
+ home.value=Math.max(0,Math.min(+home.max,Math.trunc(+home.value||0)));
+ const [address,last,end,p,s]=row.rows[+home.value];
+ set("last",last);set("end",row.writes);set("delay",end-row.writes);set("seal",end);
+ for(const [n,i,v] of [["p","runBar",p],["s","stopBar",s]]){
+   set(n,(100*v).toFixed(2)+"%");by(i).style.width=100*v+"%";
+ }
+ by("reveal").hidden=false;set("observed","");
+ set("origin","Observers "+row.receivers.join(" and ")+" agree on the active records. The clock test uses "+row.checked.toLocaleString("en-US")+" shared signs through write "+Math.min(52,row.writes)+".");
+ const list=by("cases");list.replaceChildren();
+ if(row.before){
+   for(const [name,values] of [["Active signs alone",row.before],["With the extra exchange, cumulative test",row.after],["With the extra exchange, separate tests",row.conservative]]){
+     const item=document.createElement("li");item.textContent=name+"  ·  "+values.join(", ");list.append(item);
+   }
+ }else{list.textContent="The test with variable rates covers the 320-home settlements only."}
+ set("digest",row.digest);
+}
+sphere.onchange=()=>{home.value=0;update()};
+home.onchange=update;
+by("example").onclick=()=>{const xs=current().stopped;home.value=xs.find(x=>x>+home.value)??xs[0];update()};
+by("reveal").onclick=()=>{update();const row=current().rows[+home.value];set("observed","Home "+row[0]+" recorded "+(row[5]?"plus (+)":"minus (−)"));by("reveal").hidden=true};
+update();
+</script>
+</html>
