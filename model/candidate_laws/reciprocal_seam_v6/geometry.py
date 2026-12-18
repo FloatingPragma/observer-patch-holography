@@ -93,7 +93,7 @@ def embed_sphere(nb: np.ndarray, back: np.ndarray):
 
 
 def su2_stereographic_frame(C: np.ndarray):
-    """Exact smooth SU(2) frame lift S_i on S^2 \\ {south pole} and tangent basis (e1, e2)."""
+    """Local SU(2) lifts and tangent frames on two stereographic charts."""
     pole = np.array([0.137, -0.211, -0.9678], dtype=float)
     pole /= np.linalg.norm(pole)
     N = -pole
@@ -106,24 +106,27 @@ def su2_stereographic_frame(C: np.ndarray):
     x = C @ U
     y = C @ V
     z = C @ N
-    assert np.min(1.0 + z) > 1e-6, "a cell landed on the stereographic south pole"
-
-    den = 1.0 + z
+    # An arbitrary rotation of the harmonic triplet can place a cell exactly
+    # at the excluded pole. In its cap change the first column of the lift
+    # by exp(-i phi) on the overlap, rotating both tangent axes with it.
+    cap = 1.0 + z <= 1e-6
+    sign = np.where(cap, -1.0, 1.0)
+    den = 1.0 + sign*z
     # On a unit sphere (1 + z)(1 - z) = x^2 + y^2. Near the south pole
     # adding 1 to z loses the digits needed for the tangent and spin frames.
-    south = z < 0
+    south = (z < 0) & ~cap
     den[south] = (x[south]**2 + y[south]**2) / (1.0 - z[south])
-    e1_uvn = np.column_stack([1.0 - x * x / den, -x * y / den, -x])
-    e2_uvn = np.column_stack([-x * y / den, 1.0 - y * y / den, -y])
+    e1_uvn = np.column_stack([sign*(1.0 - x * x / den), -sign*x*y / den, -x])
+    e2_uvn = np.column_stack([-x * y / den, 1.0 - y * y / den, -sign*y])
     e1 = e1_uvn @ B
     e2 = e2_uvn @ B
 
     inv = 1.0 / np.sqrt(2.0 * den)
     S = np.zeros((len(C), 2, 2), dtype=complex)
-    S[:, 0, 0] = den * inv
-    S[:, 1, 1] = den * inv
-    S[:, 0, 1] = (-x + 1j * y) * inv
-    S[:, 1, 0] = (x + 1j * y) * inv
+    S[:, 0, 0] = np.where(cap, x - 1j*y, den) * inv
+    S[:, 1, 0] = np.where(cap, den, x + 1j*y) * inv
+    S[:, 1, 1] = S[:, 0, 0].conj()
+    S[:, 0, 1] = -S[:, 1, 0].conj()
     return S, e1, e2, B
 
 
