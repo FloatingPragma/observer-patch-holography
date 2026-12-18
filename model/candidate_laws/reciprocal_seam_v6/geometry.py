@@ -109,6 +109,10 @@ def su2_stereographic_frame(C: np.ndarray):
     assert np.min(1.0 + z) > 1e-6, "a cell landed on the stereographic south pole"
 
     den = 1.0 + z
+    # On a unit sphere (1 + z)(1 - z) = x^2 + y^2. Near the south pole
+    # adding 1 to z loses the digits needed for the tangent and spin frames.
+    south = z < 0
+    den[south] = (x[south]**2 + y[south]**2) / (1.0 - z[south])
     e1_uvn = np.column_stack([1.0 - x * x / den, -x * y / den, -x])
     e2_uvn = np.column_stack([-x * y / den, 1.0 - y * y / den, -y])
     e1 = e1_uvn @ B
@@ -116,8 +120,8 @@ def su2_stereographic_frame(C: np.ndarray):
 
     inv = 1.0 / np.sqrt(2.0 * den)
     S = np.zeros((len(C), 2, 2), dtype=complex)
-    S[:, 0, 0] = (1.0 + z) * inv
-    S[:, 1, 1] = (1.0 + z) * inv
+    S[:, 0, 0] = den * inv
+    S[:, 1, 1] = den * inv
     S[:, 0, 1] = (-x + 1j * y) * inv
     S[:, 1, 0] = (x + 1j * y) * inv
     return S, e1, e2, B

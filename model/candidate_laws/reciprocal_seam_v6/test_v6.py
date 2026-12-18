@@ -5,7 +5,9 @@ import numpy as np
 from scipy.linalg import eigh
 
 from model.candidate_laws.reciprocal_seam_v6 import evaluate_law as ev6
-from model.candidate_laws.reciprocal_seam_v6.geometry import build_scalar_laplacian, build_wilson_dirac, load_sphere
+from model.candidate_laws.reciprocal_seam_v6.geometry import (
+    build_scalar_laplacian, build_wilson_dirac, load_sphere, su2_stereographic_frame,
+)
 from model.candidate_laws.reciprocal_seam_v6.research.causal_set.run import (
     build_panel_and_masked_recovery,
     run_part_a_confluence,
@@ -39,6 +41,20 @@ def test_scorecard_live_checks_pass_and_files_current():
     assert all(c["status"] == "pass" for c in result["checks"].values())
     for path, text in ev6.outputs(result).items():
         assert path.read_text(encoding="utf-8") == text, f"{path.name} is stale; run evaluate_law --write"
+
+
+def test_spin_lift_and_tangent_frame_near_the_chart_boundary():
+    # Rotate a latitude just inside the chart through all azimuths. This
+    # exercises the poorly conditioned sites independently of the eigensolver.
+    _, _, _, basis = su2_stereographic_frame(np.eye(3))
+    angle = np.arange(128) * (2 * np.pi / 128)
+    z = -1 + 1.1e-6
+    radius = np.sqrt((1 - z) * (1 + z))
+    points = np.column_stack((radius * np.cos(angle), radius * np.sin(angle),
+                              np.full_like(angle, z))) @ basis
+    spin, u, v, _ = su2_stereographic_frame(points)
+    assert np.max(abs(spin.conj().transpose(0, 2, 1) @ spin - np.eye(2))) < 1e-12
+    assert np.max(abs(np.cross(u, v) - points)) < 1e-12
 
 
 def test_dirac_sphere_level2_multiplets_vs_controls():
