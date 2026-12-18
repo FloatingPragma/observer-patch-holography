@@ -4,7 +4,7 @@ import numpy as np
 import pytest
 from scipy.linalg import expm
 
-from ...reciprocal_seam_v6.geometry import load_sphere
+from ..wilson.geometry import load_sphere
 from ..reader import Band
 from ..wilson.source import Counts
 from .experiment import compare, contrasts

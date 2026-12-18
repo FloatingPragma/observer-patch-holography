@@ -1,0 +1,7 @@
+# An independent slope reading from a transverse current
+
+The original square and fourth-power test on the full stopped spheres has a strong scale-dependent error, including on ideal quiet amplitudes. Preserve that test. Keep all active instruments and the observed commitments fixed. Test a different OPH dictionary before making any change to the law.
+
+Use two independent centered blocks on the same sphere as independent copies A and B of the reconstructed real field. At a single momentum p the transverse component of A∇B − B∇A has squared matrix element proportional to the square of the relative transverse momentum of the two null constituents. In their common rest frame that squared component has mean q²/2 by rotation symmetry, with q² = E²−|p|². A boost along p leaves that component unchanged. The product 2AB and 2√2 times the transverse component should therefore give the same limiting pair 1/q,q as the Wick square and fourth power. The two contractions use different parity. The determinant of two gradients measures this without computing E or using α. No derivative of α counts as a test.
+
+On the actual triangulation use the same 32-version prefix and eight-version block estimates as the first comparison, the same Laplace arguments and the first three nonzero transverse shells. Use a piecewise linear surface for the current. Keep each reported comparison and identify all calibrations and changes. No common calibration from a β/α fit. The finite rotation may fail on this instrument too.

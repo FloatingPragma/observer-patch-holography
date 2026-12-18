@@ -3,7 +3,7 @@
 import numpy as np
 import pytest
 
-from ...reciprocal_seam_v6.geometry import build_wilson_dirac, load_sphere
+from .geometry import build_wilson_dirac, load_sphere
 from .axes import observe, reconstruct
 from .reader import infer
 from .source import Counts, band_check, launch, tally

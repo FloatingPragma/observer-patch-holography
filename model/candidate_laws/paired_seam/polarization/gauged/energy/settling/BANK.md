@@ -54,7 +54,7 @@ of $|T_{As,xt}|^2$ over all three neighbours and both target
 spins. On each edge the two diagonal Wilson entries have equal
 modulus. The two off-diagonal entries also have equal modulus
 by conjugation up to sign and link phase in the [transport
-rule](../../../../../reciprocal_seam_v6/geometry.py).
+rule](../../../../wilson/geometry.py).
 Thus the squared moduli have equal spin row and column sums,
 independent of the component. In particular $V$ is the same
 for both source spins.

@@ -22,7 +22,7 @@ with its original home restored.
 
 This is a new open preparation for the [local energy
 interaction](../README.md). It follows the separation of recorded
-settling and coherent operation in the [v6 specification](../../../../../reciprocal_seam_v6/SPEC.md).
+settling and coherent operation in the [v6 specification](https://github.com/FloatingPragma/observer-patch-holography/blob/03a03b4350f417dd4aa50d67a076f92529387fa6/model/candidate_laws/reciprocal_seam_v6/SPEC.md).
 The write, input and retained record are specified below. The
 closed Hamiltonian alone [preserves the weight of each uniform
 counter sector](../COUNTERS.md). The open write can change it.

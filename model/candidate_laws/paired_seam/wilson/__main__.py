@@ -2,10 +2,9 @@
 
 from dataclasses import asdict
 import json
-from pathlib import Path
 
 from ...reciprocal_seam_v5.spheres import PINS
-from ...reciprocal_seam_v6.geometry import build_wilson_dirac, load_sphere
+from .geometry import build_wilson_dirac, load_sphere
 from .axes import observe, reconstruct
 from .exchange import compare
 from .reader import infer
@@ -14,10 +13,9 @@ from .stationarity import bounds
 
 
 def supplied(level):
-    receipt = Path(__file__).parents[2] / "reciprocal_seam_v6/research/mass/receipt.json"
-    runs = json.loads(receipt.read_bytes())["test_3a_gap"][str(level)]["gap_scan"]
-    row, = [v for v in runs if v["delta_over_muc"] == 0.005]
-    return row["M_sphere"]
+    # Archived v6 receipt at 03a03b435, test_3a_gap, delta_over_muc = .005.
+    # These are imposed settings of the control, never predicted masses.
+    return {1: .229660, 2: .330704, 3: .480244}[level]
 
 
 def calculate(level, step, error=1e-8):

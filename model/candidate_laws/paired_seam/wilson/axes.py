@@ -7,7 +7,7 @@ import numpy as np
 from scipy.sparse.linalg import expm_multiply
 from scipy.spatial.transform import Rotation
 
-from ...reciprocal_seam_v6.geometry import build_wilson_dirac
+from .geometry import build_wilson_dirac
 from ..reader import Band
 from .reader import infer, second_moment
 from .source import Counts, generator

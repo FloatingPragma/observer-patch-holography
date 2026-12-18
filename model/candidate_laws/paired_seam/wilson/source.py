@@ -6,7 +6,7 @@ import numpy as np
 from scipy.sparse import csr_matrix, eye, kron
 from scipy.sparse.linalg import expm_multiply
 
-from ...reciprocal_seam_v6.geometry import build_wilson_dirac
+from .geometry import build_wilson_dirac
 from ..cell import weights
 
 X = csr_matrix([[0., 1.], [1., 0.]])

@@ -6,7 +6,7 @@ from itertools import combinations
 import numpy as np
 from scipy.sparse import csr_matrix, diags, eye
 
-from ........reciprocal_seam_v6.geometry import load_sphere
+from .......wilson.geometry import load_sphere
 from ......law import hopping
 from .....law import charges, prices
 from ...words import FULL, STRENGTH

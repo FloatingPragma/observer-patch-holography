@@ -7,7 +7,7 @@ import pytest
 from scipy.sparse import csr_matrix
 from scipy.sparse.linalg import expm_multiply
 
-from ...reciprocal_seam_v6.geometry import build_wilson_dirac, load_sphere
+from .geometry import build_wilson_dirac, load_sphere
 from .__main__ import supplied
 from .exchange import compare
 from .reader import infer, moment

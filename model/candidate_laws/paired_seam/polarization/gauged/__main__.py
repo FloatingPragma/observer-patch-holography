@@ -4,7 +4,7 @@ from dataclasses import asdict
 import json
 
 from ....reciprocal_seam_v5.spheres import PINS
-from ....reciprocal_seam_v6.geometry import load_sphere
+from ...wilson.geometry import load_sphere
 from ..law import Law, hopping
 from .balanced import release as balanced
 from .contact import panel, physical

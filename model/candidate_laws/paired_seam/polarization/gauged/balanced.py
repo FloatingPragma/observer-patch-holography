@@ -1,10 +1,10 @@
-"""Neutral releases using v6's five-slot charges, without a stationary source."""
+"""Neutral releases using Phase Ledger's five-slot charges, without a stationary source."""
 
 from math import hypot, isfinite, sqrt
 
 import numpy as np
 
-from ....reciprocal_seam_v6.dynamics import MODE_CHARGE_THIRDS, exterior_charge_thirds
+from ....phase_ledger.law import MODE_CHARGE_THIRDS, charge_thirds_of
 from ...reader import Band
 from ..law import Law, hopping
 from ..prepare import agree, gate_bound
@@ -15,8 +15,8 @@ from .law import Gauge, certificate, charges
 from .mobile import cluster, isolation
 
 
-# Paired Seam lists the charged weak slot first. Its hole has the v6 slot charge.
-V6_ORDER = (0, 1, 2, 4, 3)
+# Paired Seam lists the charged weak slot first. Its hole has the Phase Ledger slot charge.
+LEDGER_ORDER = (0, 1, 2, 4, 3)
 BALANCED = Gauge("electric", kappa=.00001, beta=128.)
 TILT = 5e-7
 RADIUS = 1e-12
@@ -25,10 +25,10 @@ TURNS = 80
 
 
 def charge_word():
-    vector = tuple(-MODE_CHARGE_THIRDS[j] for j in V6_ORDER)
-    word = sum(1 << j for j in V6_ORDER[:4])
-    if vector != charges(BALANCED.branch) or exterior_charge_thirds(word) != 0:
-        raise ValueError("The four-slot pulse no longer matches the v6 charge comparison")
+    vector = tuple(-MODE_CHARGE_THIRDS[j] for j in LEDGER_ORDER)
+    word = sum(1 << j for j in LEDGER_ORDER[:4])
+    if vector != charges(BALANCED.branch) or charge_thirds_of(word) != 0:
+        raise ValueError("The four-slot pulse no longer matches the Phase Ledger charge comparison")
     return word
 
 
@@ -88,7 +88,7 @@ def bounds(g, t, gauge, gate, calibrations):
                                1.5*pair.energy_error+motion.removed.energy_error)
     root, depth = agree(g)
     return {
-        "gauge": gauge, "v6_word": word, "receiver_residues": charges(gauge.branch),
+        "gauge": gauge, "ledger_word": word, "receiver_residues": charges(gauge.branch),
         "sign_source": root, "message_depth": depth, "ramp_gates": RAMP,
         "clock_gate": gate, "mixing": calibrations, "kinetic_square_upper": kinetic,
         "four": four, "pair": pair, "success": 1/16,

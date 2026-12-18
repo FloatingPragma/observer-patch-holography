@@ -4,7 +4,7 @@ import numpy as np
 import pytest
 from scipy.sparse.linalg import expm_multiply
 
-from .....reciprocal_seam_v6.geometry import load_sphere
+from ....wilson.geometry import load_sphere
 from ....reader import Band
 from ...law import hopping
 from ..contact import panel

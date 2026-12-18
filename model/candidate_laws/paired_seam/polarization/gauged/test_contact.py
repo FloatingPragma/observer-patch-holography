@@ -4,7 +4,7 @@ import numpy as np
 import pytest
 from scipy.sparse import csr_matrix
 
-from ....reciprocal_seam_v6.geometry import load_sphere
+from ...wilson.geometry import load_sphere
 from ..law import hopping
 from .__main__ import ERROR, TILT, TWIST
 from .contact import panel, physical

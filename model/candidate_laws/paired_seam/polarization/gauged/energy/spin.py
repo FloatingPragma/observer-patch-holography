@@ -6,7 +6,7 @@ import numpy as np
 from scipy.sparse import csr_matrix
 from scipy.sparse.linalg import eigsh
 
-from .....reciprocal_seam_v6.geometry import load_sphere
+from ....wilson.geometry import load_sphere
 from ....reader import Band
 from ...law import Law, hopping
 from ..contact import panel

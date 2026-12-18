@@ -5,19 +5,19 @@ from math import sqrt
 import numpy as np
 import pytest
 
-from ....reciprocal_seam_v6.dynamics import H7_MASKS, exterior_charge_thirds
-from ....reciprocal_seam_v6.geometry import load_sphere
+from ....phase_ledger.law import H7_MASKS, charge_thirds_of
+from ...wilson.geometry import load_sphere
 from ..law import hopping
-from .balanced import BALANCED, V6_ORDER, charge_word, release
+from .balanced import BALANCED, LEDGER_ORDER, charge_word, release
 from .contact import panel
 from .law import ORDER, Gauge, charges, prices
 
 
-def test_v6_signs_and_permutation_for_every_word():
+def test_ledger_signs_and_permutation_for_every_word():
     vector = charges("electric")
     for mask in range(32):
-        holes = sum(-vector[j] for j, slot in enumerate(V6_ORDER) if mask & (1 << slot))
-        assert holes == exterior_charge_thirds(mask)
+        holes = sum(-vector[j] for j, slot in enumerate(LEDGER_ORDER) if mask & (1 << slot))
+        assert holes == charge_thirds_of(mask)
     assert charge_word() == 23
     assert charge_word() not in H7_MASKS
     with pytest.raises(ValueError):

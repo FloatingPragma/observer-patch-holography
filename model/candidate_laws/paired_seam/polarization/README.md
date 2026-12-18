@@ -52,7 +52,7 @@ components. The corresponding multiplicities are $d_g=3,2$.
 All twelve global currents commute with the sum. This construction
 has global symmetry and no dynamical gauge links.
 
-Use $T=\bar a D$, the [v6 Wilson operator](../../reciprocal_seam_v6/geometry.py)
+Use $T=\bar a D$, the [v6 Wilson operator](../wilson/geometry.py)
 with all contacts and zero bare mass, scaled by the mean arc on
 that sphere. This declares the generator unit and uses the supplied
 geometry. Let $Q$ repeat $q_x$ on both spins, and let $J$ denote

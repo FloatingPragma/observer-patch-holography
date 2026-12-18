@@ -4,7 +4,7 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from ......reciprocal_seam_v6.geometry import load_sphere
+from .....wilson.geometry import load_sphere
 from ....law import Law, hopping
 from ...law import prices
 from ..law import Repair

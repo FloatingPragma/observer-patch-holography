@@ -8,7 +8,7 @@ import pytest
 from scipy.sparse import csr_matrix
 from scipy.sparse.linalg import expm_multiply
 
-from .....reciprocal_seam_v6.geometry import load_sphere
+from ....wilson.geometry import load_sphere
 from ...law import Law, hopping
 from ...selection import transport_bounds
 from .alignment import NODES, compatible

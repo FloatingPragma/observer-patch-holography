@@ -6,7 +6,7 @@ from math import hypot
 import numpy as np
 import pytest
 
-from ....reciprocal_seam_v6.geometry import load_sphere
+from ...wilson.geometry import load_sphere
 from ..law import Law, hopping
 from .__main__ import BRANCHES, ERROR, calculate
 from .contact import panel, physical

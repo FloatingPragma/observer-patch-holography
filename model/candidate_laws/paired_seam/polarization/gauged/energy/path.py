@@ -3,7 +3,7 @@
 import numpy as np
 from scipy.special import jv
 
-from .....reciprocal_seam_v6.geometry import load_sphere
+from ....wilson.geometry import load_sphere
 from ....conversion import times
 from ...law import hopping
 from ..contact import panel

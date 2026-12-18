@@ -8,7 +8,7 @@ spectrum of the sphere. They can also test whether the second bit
 could itself serve as a clock with one frequency.
 
 This is a declared extension of [Paired Seam](../README.md) using
-the [v6 Wilson transport](../../reciprocal_seam_v6/geometry.py).
+the [v6 Wilson transport](geometry.py).
 It uses a supplied parity intervention to test the instrument.
 The baseline conserves parity. The calculation does not generate
 that intervention from a density penalty.
@@ -26,7 +26,7 @@ The [source](source.py) uses the complete spheres at levels 1, 2 and
 release `20261203-electric-seams-v1`, seed 2026120113. The output
 gives each SHA-256, launch address, settings, frequencies and intervals.
 All records here are calculated on fresh preparations. The second
-command audits the [v6 combined comparison](../../reciprocal_seam_v6/research/combined/README.md)
+command audits the [v6 combined comparison](https://github.com/FloatingPragma/observer-patch-holography/blob/03a03b4350f417dd4aa50d67a076f92529387fa6/model/candidate_laws/reciprocal_seam_v6/research/combined/README.md)
 before using spectral width as evidence for motion in depth.
 
 ## What can a broad frequency response identify?
@@ -90,7 +90,7 @@ $$
 
 The first bit uses the Paired Seam conversion hand, with $K=4$ or
 $6$ from the port squares and $\rho=1$. The second uses the
-[parity-paired v6 operator](../../reciprocal_seam_v6/SPEC.md#spinor-transport).
+[parity-paired v6 operator](https://github.com/FloatingPragma/observer-patch-holography/blob/03a03b4350f417dd4aa50d67a076f92529387fa6/model/candidate_laws/reciprocal_seam_v6/SPEC.md#spinor-transport).
 The two uses of $X$ act on distinct factors. The clock commutes with
 every transport step in this continuous generator. The parity flip
 anticommutes with the signed kinetic term. Combining the bits into one
@@ -181,10 +181,10 @@ a shift of $\pi/s$ in $M$.
 
 ### What the v6 study settings give
 
-The [v6 mass study](../../reciprocal_seam_v6/research/mass/run.py)
+The [v6 mass study](https://github.com/FloatingPragma/observer-patch-holography/blob/03a03b4350f417dd4aa50d67a076f92529387fa6/model/candidate_laws/reciprocal_seam_v6/research/mass/run.py)
 chooses a coupling 0.5 percent above the critical value on each sphere
 for this row of its scan. Use the resulting
-[rounded values](../../reciprocal_seam_v6/research/mass/receipt.json)
+[rounded values](https://github.com/FloatingPragma/observer-patch-holography/blob/03a03b4350f417dd4aa50d67a076f92529387fa6/model/candidate_laws/reciprocal_seam_v6/research/mass/receipt.json)
 as interventions. The reader receives only the two sequences of
 frequencies. At simultaneous absolute error $10^{-8}$ in each mean,
 the outward rounded results are
@@ -204,7 +204,7 @@ at this resolution could require very large preparations.
 ## Which exchange terms follow from a load penalty?
 
 The [local calculation](exchange.py) tests the two-channel interpretation
-of the [load term](../../reciprocal_seam_v6/SPEC.md#load-evening)
+of the [load term](https://github.com/FloatingPragma/observer-patch-holography/blob/03a03b4350f417dd4aa50d67a076f92529387fa6/model/candidate_laws/reciprocal_seam_v6/SPEC.md#load-evening)
 on one explicit four-component realization. Use one flavour and the
 four independent CAR modes ordered by parity and spin. Let
 $J_{\alpha\beta}=c^\dagger(\tau_\alpha\otimes\sigma_\beta)c$ where
@@ -332,7 +332,7 @@ $$
 
 One can rotate $X$ by any common phase about $Z$ on each preparation.
 The trial uses the scalar ansatz of the
-[v6 gap calculation](../../reciprocal_seam_v6/research/mass/README.md).
+[v6 gap calculation](https://github.com/FloatingPragma/observer-patch-holography/blob/03a03b4350f417dd4aa50d67a076f92529387fa6/model/candidate_laws/reciprocal_seam_v6/research/mass/README.md).
 Its parameter $M$ only prepares the state. Release under
 
 $$

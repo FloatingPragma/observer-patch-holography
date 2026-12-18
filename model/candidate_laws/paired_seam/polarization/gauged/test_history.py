@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 from scipy.linalg import block_diag, expm
 
-from ....reciprocal_seam_v6.geometry import load_sphere
+from ...wilson.geometry import load_sphere
 from ..law import hopping
 from .contact import panel, physical
 from .history import histories

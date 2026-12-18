@@ -4,7 +4,7 @@ from dataclasses import asdict
 import json
 
 from ...reciprocal_seam_v5.spheres import PINS
-from ...reciprocal_seam_v6.geometry import load_sphere
+from ..wilson.geometry import load_sphere
 from .experiment import REFERENCE_STEP, REFERENCE_TURNS, SIGNAL_STEP, SIGNAL_TURNS, compare
 from .hole import release
 from .law import Law, hopping

@@ -16,26 +16,27 @@ sector thresholds and errors. Run it from the repository root.
 python -m model.candidate_laws.paired_seam.polarization.gauged
 ~~~
 
-## 1 · Which part of the v6 carrier enters
+## 1 · Which part of the Phase Ledger carrier enters
 
-The five charges of [v6's exterior register](../../../reciprocal_seam_v6/dynamics.py)
+The five charges of [Phase Ledger's exterior register](../../../phase_ledger/law.py)
 are $(1,1,1,0,-3)$ in thirds. In the [Paired Seam electric assignment](README.md#1--what-the-link-carries)
 the charged weak slot comes first within its doublet and the
 **missing** occupations have those charges after permutation.
 The [test](test_balanced.py) checks this correspondence for all 32
-words. Bits 0, 1, 2 and 4 of v6 form mask 23 of charge zero. This
+words. Bits 0, 1, 2 and 4 of Phase Ledger form mask 23 of charge zero. This
 word lies outside the seven primary stocks. The comparison uses the
-five charge labels and the Wilson wiring. Paired Seam adds parity,
+five charge labels. Paired Seam supplies Wilson transport, adds parity,
 uses its own interaction and gives each occupied mode its own
-spin slot. The v6 settling instrument, its colour confinement test
-and its proposed bulk decoding do not transfer by the charge map.
+spin slot. Phase Ledger uses different settling and transport.
+The map of charges alone gives no transfer of either dynamics
+or the proposed bulk decoding.
 
 Use the [zero-curl preparation](MOTION.md#1--how-the-observers-prepare-the-field)
 and the 16,384 matched ramp gates. During this release choose
 $\kappa=10^{-5}$ and $\beta=128$ for the [cyclic price](README.md).
 The larger low band requires different prices from the first
 experiment. These settings were chosen to resolve the comparison
-on all four spheres. They do not test v6's unified bare coupling.
+on all four spheres. They apply only to this cyclic link law.
 
 ## 2a · What the receivers compare
 

@@ -7,7 +7,7 @@ from scipy.sparse import diags
 from scipy.special import jv
 
 from .....reciprocal_seam_v5.spheres import PINS
-from .....reciprocal_seam_v6.geometry import load_sphere
+from ....wilson.geometry import load_sphere
 from ...law import Law, hopping
 from ...selection import transport_bounds
 from ..law import ORDER, charges, prices

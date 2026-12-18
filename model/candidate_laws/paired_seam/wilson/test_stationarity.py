@@ -8,7 +8,7 @@ import pytest
 from scipy.linalg import expm
 from scipy.sparse import csr_matrix
 
-from ...reciprocal_seam_v6.geometry import build_wilson_dirac, load_sphere
+from .geometry import build_wilson_dirac, load_sphere
 from .__main__ import supplied
 from .stationarity import bounds, certified_change
 

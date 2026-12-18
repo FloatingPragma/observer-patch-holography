@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 from scipy.sparse import csr_matrix
 
-from ...reciprocal_seam_v6.geometry import load_sphere
+from ..wilson.geometry import load_sphere
 from ..reader import Band
 from .law import LABELS, Law, hopping
 from .prepare import agree, gate_bound

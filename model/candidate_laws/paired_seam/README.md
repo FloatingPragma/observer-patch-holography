@@ -15,7 +15,7 @@ the opposite signs together in the continuous law. It gives a charge
 separation threshold and a local frequency test, with a counterexample
 to stability across matter sectors.
 The [Wilson comparison](wilson/README.md) puts a conversion clock
-on the full spin transport of Reciprocal Seam v6. It tests recovery
+on the spin transport used by the archived Reciprocal Seam v6. It tests recovery
 of a supplied parity coupling and checks a proposed interaction
 on a four-component cell.
 The [port polarization law](polarization/README.md) replaces the

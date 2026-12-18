@@ -5,7 +5,7 @@ from dataclasses import replace
 import numpy as np
 import pytest
 
-from ......reciprocal_seam_v6.geometry import load_sphere
+from .....wilson.geometry import load_sphere
 from ....law import Law, hopping
 from ...law import charges
 from ..law import Repair

@@ -1,0 +1,367 @@
+[
+  {
+    "level": 0,
+    "address": 0,
+    "homes": 20,
+    "versions_sha256": "0e1f671ff99cfe5cb7031a51e60956a6b7d2e69f1bba93165dc264d30fc61611",
+    "receipts": [
+      {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 6,
+        "last_receipt": 11,
+        "seal": 12,
+        "active_sha256": "426f7e43c3a53c840fa2e4b3a0098892491cae834cb5b9a8cd2bf7b86b5faa6b",
+        "local_sha256": "262d8d5d1b3dd1449062b9e6f7ddf7448bb56450b43878f7d996fc27d5a209fa"
+      },
+      {
+        "receiver": 19,
+        "first": 0,
+        "last_repair": 6,
+        "last_receipt": 11,
+        "seal": 12,
+        "active_sha256": "426f7e43c3a53c840fa2e4b3a0098892491cae834cb5b9a8cd2bf7b86b5faa6b",
+        "local_sha256": "bdc631abba8e2ad25baba1ece73f4ee125dc5d78593c264f4a1fd2e4f8972c9c"
+      }
+    ],
+    "phase": {
+      "reads": 37,
+      "consecutive": [
+        7,
+        12
+      ],
+      "held": 18,
+      "phase": -0.0,
+      "phase_se": 0.7035264706814486,
+      "modular_increment": -0.0,
+      "short": 18,
+      "short_brier": 0.4583333333333333,
+      "short_parked": 0.4583333333333333,
+      "held_fitted": 0.4583333333333333,
+      "held_protocol": 0.1545228381530258,
+      "held_parked": 0.4583333333333333,
+      "held_three": 0.3333333333333333,
+      "held_reversed": 0.5265313060811719
+    },
+    "homes_zero_and_one_phase": {
+      "reads": 0,
+      "consecutive": [
+        0,
+        0
+      ],
+      "held": 0
+    },
+    "field": {
+      "reports": 612,
+      "whitened_rms": 1.0218668512187175,
+      "quadratic": 639.0576593112298,
+      "contrast_cost": 474.2595416082212
+    }
+  },
+  {
+    "level": 1,
+    "address": 1,
+    "homes": 80,
+    "versions_sha256": "ca56cddee76293096b64970bd719f04eef9039158670b76b2044ecfc8558e46a",
+    "receipts": [
+      {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 61,
+        "last_receipt": 72,
+        "seal": 73,
+        "active_sha256": "4b5521af47f106ac5ffadd25ff02b71e42682a6f51185409d9168bdfaf38e5ce",
+        "local_sha256": "0201b2fa589151e89a2d498b2a9a15283440ac51ec40ef6cac3fcc2f30f4fed3"
+      },
+      {
+        "receiver": 79,
+        "first": 0,
+        "last_repair": 61,
+        "last_receipt": 72,
+        "seal": 73,
+        "active_sha256": "4b5521af47f106ac5ffadd25ff02b71e42682a6f51185409d9168bdfaf38e5ce",
+        "local_sha256": "b88a0501b8b30202f4b630626c0e5f7f06b6752fa955adf2038490ae37074896"
+      }
+    ],
+    "phase": {
+      "reads": 631,
+      "consecutive": [
+        153,
+        145
+      ],
+      "held": 333,
+      "phase": 0.6398729951291657,
+      "phase_se": 0.055367975565215215,
+      "modular_increment": 0.5824375002257699,
+      "short": 267,
+      "short_brier": 0.15304226215811573,
+      "short_parked": 0.41198501872659177,
+      "held_fitted": 0.22079076535649375,
+      "held_protocol": 0.0950989882013257,
+      "held_parked": 0.4009009009009009,
+      "held_three": 0.42117117117117114,
+      "held_reversed": 0.46180216934750373
+    },
+    "homes_zero_and_one_phase": {
+      "reads": 8,
+      "consecutive": [
+        0,
+        2
+      ],
+      "held": 6
+    },
+    "field": {
+      "reports": 24522,
+      "whitened_rms": 0.9988811377415776,
+      "quadratic": 24467.15721733115,
+      "contrast_cost": 19253.82486263836
+    }
+  },
+  {
+    "level": 2,
+    "address": 2,
+    "homes": 320,
+    "versions_sha256": "ee6ec0b1ab14191f7ecabc2609d67c75797910770abaa8c8df615d4cba7e8996",
+    "receipts": [
+      {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 65,
+        "last_receipt": 88,
+        "seal": 89,
+        "active_sha256": "4b56f08790a97950fb34d75eb7d85d8c012252128d2b7e472ae6a5a82021f1ba",
+        "local_sha256": "d073554cddda0bf7fc1744eba3d1b6069e8d1257fe90c01bf8e15e4bb6299ee6"
+      },
+      {
+        "receiver": 319,
+        "first": 0,
+        "last_repair": 65,
+        "last_receipt": 86,
+        "seal": 87,
+        "active_sha256": "4b56f08790a97950fb34d75eb7d85d8c012252128d2b7e472ae6a5a82021f1ba",
+        "local_sha256": "8a2203551d17f344fd965a31041734639279eb0b7010682d15576fa34f4dbee0"
+      }
+    ],
+    "phase": {
+      "reads": 2095,
+      "consecutive": [
+        513,
+        560
+      ],
+      "held": 1022,
+      "phase": 0.5355443329586452,
+      "phase_se": 0.0356615730614408,
+      "modular_increment": 0.4874734594566627,
+      "short": 755,
+      "short_brier": 0.11400205519671526,
+      "short_parked": 0.36920529801324503,
+      "held_fitted": 0.12307102817830097,
+      "held_protocol": 0.11826268179870278,
+      "held_parked": 0.36570450097847357,
+      "held_three": 0.44398238747553814,
+      "held_reversed": 0.43254395558897124
+    },
+    "homes_zero_and_one_phase": {
+      "reads": 14,
+      "consecutive": [
+        1,
+        7
+      ],
+      "held": 6
+    },
+    "field": {
+      "reports": 104130,
+      "whitened_rms": 0.9972584886232106,
+      "quadratic": 103559.83546973627,
+      "contrast_cost": 85865.10516442283
+    }
+  },
+  {
+    "level": 3,
+    "address": 3,
+    "homes": 1280,
+    "versions_sha256": "f405c26063b4bc9768dc9164bed7e65c7196f1cdcc6d81fc108be30e7a5b80da",
+    "receipts": [
+      {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 220,
+        "last_receipt": 267,
+        "seal": 268,
+        "active_sha256": "be255ef5186f5479d69a4d6e125e60af14fcf3e74f4523476850682c9e6f2ea6",
+        "local_sha256": "70055a2a599fc10fab45b00a2abe4aa6a4fbe7a0d669842240cc6f808372cc99"
+      },
+      {
+        "receiver": 1279,
+        "first": 0,
+        "last_repair": 220,
+        "last_receipt": 263,
+        "seal": 264,
+        "active_sha256": "be255ef5186f5479d69a4d6e125e60af14fcf3e74f4523476850682c9e6f2ea6",
+        "local_sha256": "142942c38e4f913be667de7b59bca897b0122a883f1babebc6490ea51a0cc966"
+      }
+    ],
+    "phase": {
+      "reads": 20412,
+      "consecutive": [
+        4650,
+        4627
+      ],
+      "held": 11135,
+      "phase": 0.5371803887038924,
+      "phase_se": 0.011470364293610568,
+      "modular_increment": 0.4889626615729349,
+      "short": 6833,
+      "short_brier": 0.12374617327196438,
+      "short_parked": 0.3756036879847797,
+      "held_fitted": 0.14371157451224684,
+      "held_protocol": 0.125681330795857,
+      "held_parked": 0.3766951055231253,
+      "held_three": 0.4185226762460709,
+      "held_reversed": 0.41851008635680703
+    },
+    "homes_zero_and_one_phase": {
+      "reads": 43,
+      "consecutive": [
+        11,
+        10
+      ],
+      "held": 22,
+      "phase": 0.7741626811394856,
+      "phase_se": 0.16720214638565417,
+      "modular_increment": 0.7046732401637642,
+      "short": 14,
+      "short_brier": 0.32068430724748126,
+      "short_parked": 0.44642857142857145,
+      "held_fitted": 0.3505116151125241,
+      "held_protocol": 0.07529141303429378,
+      "held_parked": 0.4659090909090909,
+      "held_three": 0.27272727272727215,
+      "held_reversed": 0.4084790048034846
+    },
+    "field": {
+      "reports": 1408440,
+      "whitened_rms": 0.9994805285968222,
+      "quadratic": 1406977.0914621095,
+      "contrast_cost": 1211730.103227821
+    }
+  },
+  {
+    "level": 3,
+    "address": "repeat",
+    "homes": 1280,
+    "versions_sha256": "8a307b252bcb39fe2fd21146dec65701ea5bac209a432e79b21c52e4cec22572",
+    "receipts": [
+      {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 98,
+        "last_receipt": 145,
+        "seal": 146,
+        "active_sha256": "da928b53f228893cf7bc4ef5d62ba7cd707f5b29df5f41548c28165b9e60d3da",
+        "local_sha256": "eb81bff07c3014d05b8172cb3ec5eead144287c2434fda0b191fe41c138f1122"
+      },
+      {
+        "receiver": 1279,
+        "first": 0,
+        "last_repair": 98,
+        "last_receipt": 141,
+        "seal": 142,
+        "active_sha256": "da928b53f228893cf7bc4ef5d62ba7cd707f5b29df5f41548c28165b9e60d3da",
+        "local_sha256": "7ea9a32e913dbeb69fc85b5036661d351b1e31059887cff02c4a238e306d4f0d"
+      }
+    ],
+    "phase": {
+      "reads": 10519,
+      "consecutive": [
+        2495,
+        2499
+      ],
+      "held": 5525,
+      "phase": 0.5129117841216251,
+      "phase_se": 0.01608720300099191,
+      "modular_increment": 0.4668724257066594,
+      "short": 3710,
+      "short_brier": 0.12601632537398105,
+      "short_parked": 0.3673854447439353,
+      "held_fitted": 0.13179921528926108,
+      "held_protocol": 0.12550635935154517,
+      "held_parked": 0.37289592760180995,
+      "held_three": 0.42990950226244345,
+      "held_reversed": 0.4301361963554755
+    },
+    "homes_zero_and_one_phase": {
+      "reads": 7,
+      "consecutive": [
+        3,
+        1
+      ],
+      "held": 3
+    },
+    "field": {
+      "reports": 627396,
+      "whitened_rms": 1.0004092563723304,
+      "quadratic": 627909.6367049934,
+      "contrast_cost": 540621.4005427635
+    }
+  },
+  {
+    "level": 3,
+    "address": "prospective",
+    "homes": 1280,
+    "versions_sha256": "e040ec082f8a18ac693c69ef2ebba05a3bde7a2244ab8a27f8a74122223fbdc0",
+    "receipts": [
+      {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 167,
+        "last_receipt": 214,
+        "seal": 215,
+        "active_sha256": "357541cba83948163537a54ccc05ef87b1fc4ba3892ff085b190572c7eee8e84",
+        "local_sha256": "03dd6a865c225589360515e36a18669543028502e908d7741adc7debf64a9596"
+      },
+      {
+        "receiver": 1279,
+        "first": 0,
+        "last_repair": 167,
+        "last_receipt": 210,
+        "seal": 211,
+        "active_sha256": "357541cba83948163537a54ccc05ef87b1fc4ba3892ff085b190572c7eee8e84",
+        "local_sha256": "51730db4e92bdf3552f87fc86c4704bb01b847af4c206044175946619a8aa97d"
+      }
+    ],
+    "phase": {
+      "reads": 12857,
+      "consecutive": [
+        2952,
+        3036
+      ],
+      "held": 6869,
+      "phase": 0.510669260028661,
+      "phase_se": 0.014404477063802478,
+      "modular_increment": 0.46483119231058767,
+      "short": 4303,
+      "short_brier": 0.12693235227755048,
+      "short_parked": 0.38339530560074364,
+      "held_fitted": 0.14668988945458752,
+      "held_protocol": 0.12657325029488092,
+      "held_parked": 0.3779662250691513,
+      "held_three": 0.4103217353326539,
+      "held_reversed": 0.41807049139938474
+    },
+    "homes_zero_and_one_phase": {
+      "reads": 11,
+      "consecutive": [
+        1,
+        3
+      ],
+      "held": 7
+    },
+    "field": {
+      "reports": 1069134,
+      "whitened_rms": 0.9989270386416422,
+      "quadratic": 1066840.9518985099,
+      "contrast_cost": 919338.5211125636
+    }
+  }
+]
