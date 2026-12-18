@@ -10,6 +10,10 @@ made from separate groups of detectors.
 These comparisons concern active records of the [reference law](../../README.md).
 The final law has not been found.
 
+The [pair counts](INVENTORY.md) test whether the opening loads
+and their disappearance can be read at a common equilibrium
+price. The test uses the same unforced deliveries.
+
 The [single-home comparison](DRIFT.md) reads the drift inside each
 measurement and tests a clock that integrates field changes. The
 [interval test](INTERVAL.md) compares the private hand with the

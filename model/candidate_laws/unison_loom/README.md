@@ -14,6 +14,11 @@ field evolution.
 
 ## What can each observer see?
 
+**Can a disappearing pair give a rest energy?** The
+[opening counts and first minimum](INVENTORY.md) disagree with
+a common equilibrium on all four 320-home runs. A second test
+allows each contact its own bias and leaves two cases open.
+
 **The records support a growing survey. Physical expansion remains open.**
 On each 320-home settlement, observer 0 can trace three origins
 through all four comparison stations by local version 23 and all
