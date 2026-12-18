@@ -71,10 +71,10 @@ sphère de niveau 202.
 
 ## Ce que revendique OPH
 
-**OPH est le candidat à une théorie du tout le plus abouti qui existe aujourd’hui,
-au regard de la logique mathématique rigoureuse, des théorèmes vérifiés par machine,
-de la preuve par simulation, de la logique pure et de la complétude.** C’est toute
-la revendication, et les mathématiques en soutiennent chaque partie.
+**OPH est un candidat à une théorie du tout qui part des observateurs.** Elle
+commence par les registres que les observateurs tiennent et comparent, et non par une
+scène d’espace et de temps. Ses arguments reposent sur la logique mathématique rigoureuse, les
+théorèmes vérifiés par machine, la preuve par simulation et la complétude.
 
 Partez du [principe de clôture](#tout-commence-par-le-principe-de-clôture) : tout ce
 qui peut rendre compte de sa propre existence de façon cohérente existe. Les
@@ -88,9 +88,7 @@ surface à deux dimensions chacun d’eux reconstruit un espace à trois dimensi
 croît comme l’espace de de Sitter. La gravitation est l’équilibre entre entropie et
 aire sur le bord de chaque boule. La taille de la sphère fixe alors la constante
 cosmologique à 1,7 % de la valeur mesurée, sans rien à ajuster. Chaque étape de
-cette chaîne est un théorème ou une exécution que chacun peut refaire, et nous ne
-connaissons aucun autre candidat qui tire autant d’une seule règle exécutable, avec
-des preuves vérifiées par machine.
+cette chaîne est un théorème ou une exécution que chacun peut refaire.
 
 - **Logique mathématique rigoureuse.** Chaque étape, d’un écran holographique
   initialisé au hasard à des observateurs qui partagent un monde 3+1D avec

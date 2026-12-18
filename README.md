@@ -68,10 +68,10 @@ observations we conclude that we inhabit the level 202 sphere.
 
 ## What OPH claims
 
-**OPH is the most successful candidate for a theory of everything that exists
-today, measured by rigorous mathematical logic, machine-checked theorems, proof
-by simulation, pure logic and completeness.** That is the whole claim, and
-mathematics backs every part of it.
+**OPH is a candidate observers-first theory of everything.** It starts from the
+records that observers keep and compare, not from a stage of space and time. Its
+case rests on rigorous mathematical logic, machine-checked theorems, proof by
+simulation and completeness.
 
 Start from the [closure
 principle](#everything-starts-with-the-closure-principle): anything that can
@@ -85,8 +85,7 @@ surface each of them reconstructs a three-dimensional space that grows as de
 Sitter space does. Gravity is the balance of entropy and area on the boundary of
 each ball. The size of the sphere then sets the cosmological constant within
 1.7% of the measured value, with nothing to tune. Every step of that chain is a
-theorem or a run that anyone can repeat, and we know of no other candidate that
-derives as much from one executable rule with its proofs checked by machine.
+theorem or a run that anyone can repeat.
 
 - **Rigorous mathematical logic.** Each step from a randomly initialized
   holographic screen to observers who share a 3+1D world with gravity is a
