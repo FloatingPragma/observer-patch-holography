@@ -13,15 +13,15 @@ WIDTH = 8
 OUTPUT = Path(__file__).with_name("covariance.json")
 
 
-def _instrument(k, h, s):
-    """Map two normalized opening variables and 48 independent noise terms to reports."""
+def _instrument(k, h, s, width=WIDTH):
+    """Map two normalized opening variables and six independent noise terms per write to reports."""
     w = np.sqrt(k * (1 - h * h * k / 4))
     f = np.sqrt(k)
-    x = np.zeros((len(k), 2 + 6 * WIDTH))
+    x = np.zeros((len(k), 2 + 6 * width))
     p = np.zeros_like(x)
     x[:, 0], p[:, 1] = 1 / np.sqrt(w), np.sqrt(w)
     rows = []
-    for i in range(WIDTH):
+    for i in range(width):
         j = 2 + 6 * i
         for half in (0, 1):
             rows.append(f[:, None] * x)
@@ -82,11 +82,11 @@ def _prefix(k, y, p, z, drive, starts, h, s):
     return np.stack(out, axis=1)
 
 
-def _residual(k, y, p, z, drive, starts, h, x0, p0, gain):
+def _residual(k, y, p, z, drive, starts, h, x0, p0, gain, width=WIDTH):
     # The forecasts inside a block use only its preceding reports and recorded loads.
     x, v = x0.copy(), p0.copy()
     rows = []
-    for t in range(WIDTH):
+    for t in range(width):
         pos = starts + t
         rows.append(y[pos] - np.sqrt(k) * x)
         v += gain * drive[pos] - h * k * x / 2

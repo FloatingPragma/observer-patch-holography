@@ -6,8 +6,8 @@ Both candidates pair load repair with a field detector. The timing of the readin
 
 | Candidate | Where to start | What to check |
 | --- | --- | --- |
-| **Hush** | [Law](hush/law.py) · [Memory](hush/memory.py) · [Readings](hush/records.py) · [Approximate coin statistics](hush/coins.py) | Which measurements occur during settling, and which require a fresh preparation or release? |
-| **Unison** | [Records and forecasts](unison/README.md) · [Premises](unison/PREMISES.md) · [Two channels](unison/channels/README.md) | Can an observer predict later readings from the reports already delivered? Do the same histories fix a common scale for the two channels and an independent clock? |
+| **Hush** | [Hush results](hush/README.md) · [Law](hush/law.py) · [Memory](hush/memory.py) · [Readings](hush/records.py) · [Approximate coin statistics](hush/coins.py) | Which measurements occur during settling, and which require a fresh preparation or release? |
+| **Unison** | [Unison Arc](unison/round_screen/README.md) · [Records and forecasts](unison/README.md) · [Premises](unison/PREMISES.md) · [Two channels](unison/channels/README.md) | Can an observer predict later readings from the reports already delivered? Do the same histories fix a common scale for the two channels and an independent clock? |
 
 A field fit has a stated preparation, clock, class of measurements and error. To identify a physical de Sitter geometry, observers must also be able to distinguish it from alternatives using independently calibrated comparisons. That step remains open.
 

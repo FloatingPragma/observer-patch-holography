@@ -1,0 +1,370 @@
+{
+  "site": 0,
+  "shells": [
+    {
+      "degree": 0,
+      "launch_fraction": 0.0009035824953051747,
+      "ordinary_fraction": 0.0009035824953052054,
+      "branches": [
+        {
+          "multiplicity": 1,
+          "k": 0.008502184519849902,
+          "predicted": 0.5000196830746797,
+          "within_shell_fraction": 1.0
+        }
+      ],
+      "principal_sine": 7.111153534095687e-15,
+      "relative_to_graph": 9.339243243002834e-15,
+      "max_kernel_error": 9.103828801926284e-14,
+      "zonal_rms": 1.8158424514438355e-14
+    },
+    {
+      "degree": 1,
+      "launch_fraction": 0.0027033262480848632,
+      "ordinary_fraction": 0.0027107474859156162,
+      "branches": [
+        {
+          "multiplicity": 3,
+          "k": 0.07651946709708296,
+          "predicted": 1.5005299960538723,
+          "within_shell_fraction": 1.0
+        }
+      ],
+      "principal_sine": 0.00025730604370862906,
+      "relative_to_graph": 0.00036388569669302076,
+      "max_kernel_error": 0.0027377090154704353,
+      "zonal_rms": 0.0008057667438214059
+    },
+    {
+      "degree": 2,
+      "launch_fraction": 0.004483588337392296,
+      "ordinary_fraction": 0.004517912476526027,
+      "branches": [
+        {
+          "multiplicity": 5,
+          "k": 0.21138196268999976,
+          "predicted": 2.495540553244139,
+          "within_shell_fraction": 1.0
+        }
+      ],
+      "principal_sine": 0.0012302250663789116,
+      "relative_to_graph": 0.0017398009736422908,
+      "max_kernel_error": 0.007597344860540756,
+      "zonal_rms": 0.0017952779564405438
+    },
+    {
+      "degree": 3,
+      "launch_fraction": 0.006165200385774038,
+      "ordinary_fraction": 0.006325077467136437,
+      "branches": [
+        {
+          "multiplicity": 3,
+          "k": 0.40970733325642134,
+          "predicted": 3.477513591522311,
+          "within_shell_fraction": 1.0
+        },
+        {
+          "multiplicity": 4,
+          "k": 0.4115683211536355,
+          "predicted": 3.4854327720322758,
+          "within_shell_fraction": 1.3604136840853769e-27
+        }
+      ],
+      "principal_sine": 0.003574381294901205,
+      "relative_to_graph": 0.005151787751708803,
+      "max_kernel_error": 0.025276699327886787,
+      "zonal_rms": 0.004276017322021026
+    },
+    {
+      "degree": 4,
+      "launch_fraction": 0.007733194040366184,
+      "ordinary_fraction": 0.008132242457746849,
+      "branches": [
+        {
+          "multiplicity": 5,
+          "k": 0.6712095183453615,
+          "predicted": 4.456487222243571,
+          "within_shell_fraction": 1.0
+        },
+        {
+          "multiplicity": 4,
+          "k": 0.6712893711735738,
+          "predicted": 4.456753975782521,
+          "within_shell_fraction": 3.68601349448199e-24
+        }
+      ],
+      "principal_sine": 0.0085684894515132,
+      "relative_to_graph": 0.009914679079941266,
+      "max_kernel_error": 0.04906991146095596,
+      "zonal_rms": 0.00856418024474232
+    }
+  ],
+  "runs": [
+    {
+      "seed": 1804,
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 220,
+          "last_receipt": 267,
+          "seal": 268,
+          "active_sha256": "86430966d1bdbca9b6660fcb5a991511fbd424d87634d3d5781a27245027c161",
+          "local_sha256": "be252ce0d6f1819f495c7ada4c0e9437f4d97fe3062098dad6d91b66bb3b350c"
+        },
+        "last": {
+          "receiver": 1279,
+          "first": 0,
+          "last_repair": 220,
+          "last_receipt": 263,
+          "seal": 264,
+          "active_sha256": "86430966d1bdbca9b6660fcb5a991511fbd424d87634d3d5781a27245027c161",
+          "local_sha256": "47e389531f60da3596012f4880eb0dcd4b5e1ba7005a3a35a3447c5c3a2a9691"
+        }
+      },
+      "rates": [
+        {
+          "frequency": 0.5000497715935559,
+          "held_relative_rms": 0.00027452080563147765,
+          "zonal_frequency": 0.500049771593556,
+          "zonal_held_relative_rms": 0.00027452080563308416,
+          "first_rate_parallel_fraction": 1.0,
+          "first_rate_zonal_rms": 1.8074669439295974e-14
+        },
+        {
+          "frequency": 1.5005380026692332,
+          "held_relative_rms": 0.0001645119439882523,
+          "zonal_frequency": 1.5005367060082395,
+          "zonal_held_relative_rms": 0.0007212092670718613,
+          "first_rate_parallel_fraction": 0.9999999202630839,
+          "first_rate_zonal_rms": 0.00082213866519845
+        },
+        {
+          "frequency": 2.4955473694608146,
+          "held_relative_rms": 0.00015257987494009703,
+          "zonal_frequency": 2.4956239847610675,
+          "zonal_held_relative_rms": 0.002595447815743641,
+          "first_rate_parallel_fraction": 0.9999999343315645,
+          "first_rate_zonal_rms": 0.0017989600256369134
+        },
+        {
+          "frequency": 3.477536411278134,
+          "held_relative_rms": 0.00020356747714792746,
+          "zonal_frequency": 3.4777549390383196,
+          "zonal_held_relative_rms": 0.005303366892877006,
+          "first_rate_parallel_fraction": 0.9999999433421489,
+          "first_rate_zonal_rms": 0.004276988194039202
+        },
+        {
+          "frequency": 4.456486980464775,
+          "held_relative_rms": 0.00018004920019991068,
+          "zonal_frequency": 4.4565385303401275,
+          "zonal_held_relative_rms": 0.009901697853791708,
+          "first_rate_parallel_fraction": 0.9999999491631469,
+          "first_rate_zonal_rms": 0.008564527031890985
+        }
+      ]
+    },
+    {
+      "seed": 2804,
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 98,
+          "last_receipt": 145,
+          "seal": 146,
+          "active_sha256": "c381519863b73842435cb5349fcd70464d0a7fa231333f215979217b4f06f924",
+          "local_sha256": "5b5cc087864a96ae084274aa333175ea4957c0a0e377077287c042ba82261062"
+        },
+        "last": {
+          "receiver": 1279,
+          "first": 0,
+          "last_repair": 98,
+          "last_receipt": 141,
+          "seal": 142,
+          "active_sha256": "c381519863b73842435cb5349fcd70464d0a7fa231333f215979217b4f06f924",
+          "local_sha256": "cdd681441f4b6928ef73bb8a81aff3d17d45a2fa3efeabf0f3d2c629c23fd009"
+        }
+      },
+      "rates": [
+        {
+          "frequency": 0.5000292172359312,
+          "held_relative_rms": 0.0001853675577840484,
+          "zonal_frequency": 0.5000292172359315,
+          "zonal_held_relative_rms": 0.00018536755778427716,
+          "first_rate_parallel_fraction": 0.9999999999999999,
+          "first_rate_zonal_rms": 1.817033955387884e-14
+        },
+        {
+          "frequency": 1.5005229047969268,
+          "held_relative_rms": 0.00012938435619755755,
+          "zonal_frequency": 1.5005216057001665,
+          "zonal_held_relative_rms": 0.0006956370959067188,
+          "first_rate_parallel_fraction": 0.9999999960093316,
+          "first_rate_zonal_rms": 0.0008065940242591074
+        },
+        {
+          "frequency": 2.495528456947731,
+          "held_relative_rms": 0.00015332969490540653,
+          "zonal_frequency": 2.495605092040878,
+          "zonal_held_relative_rms": 0.002761678127753025,
+          "first_rate_parallel_fraction": 0.9999999609687673,
+          "first_rate_zonal_rms": 0.0017974673706429036
+        },
+        {
+          "frequency": 3.4775728528455794,
+          "held_relative_rms": 0.00011252485560717479,
+          "zonal_frequency": 3.4777914181406553,
+          "zonal_held_relative_rms": 0.004434843449879992,
+          "first_rate_parallel_fraction": 0.9999999614808134,
+          "first_rate_zonal_rms": 0.004276677399274724
+        },
+        {
+          "frequency": 4.456413679458877,
+          "held_relative_rms": 0.00018764711984217334,
+          "zonal_frequency": 4.456465765856474,
+          "zonal_held_relative_rms": 0.009553482673494006,
+          "first_rate_parallel_fraction": 0.999999945951285,
+          "first_rate_zonal_rms": 0.008564548941360703
+        }
+      ]
+    },
+    {
+      "seed": 3804,
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 167,
+          "last_receipt": 214,
+          "seal": 215,
+          "active_sha256": "a446096e00a5a45c48c7bebcc9a13fbd7cb560d44b4d26dc4a8b67c35cbcd320",
+          "local_sha256": "195c1ffd07a35c4f87657517a24d693fe56df3a0b7a202a791c0ba4e630e579f"
+        },
+        "last": {
+          "receiver": 1279,
+          "first": 0,
+          "last_repair": 167,
+          "last_receipt": 210,
+          "seal": 211,
+          "active_sha256": "a446096e00a5a45c48c7bebcc9a13fbd7cb560d44b4d26dc4a8b67c35cbcd320",
+          "local_sha256": "3ec6dc3fc038e76471ffe31fe1295097608a389c36a2715d56eb81c91925a575"
+        }
+      },
+      "rates": [
+        {
+          "frequency": 0.5000278157398832,
+          "held_relative_rms": 0.00023250994624462735,
+          "zonal_frequency": 0.5000278157398835,
+          "zonal_held_relative_rms": 0.00023250994624512267,
+          "first_rate_parallel_fraction": 1.0,
+          "first_rate_zonal_rms": 1.8073244446038312e-14
+        },
+        {
+          "frequency": 1.5005325041800603,
+          "held_relative_rms": 0.000140155195949921,
+          "zonal_frequency": 1.5005312075034198,
+          "zonal_held_relative_rms": 0.0007145360723868008,
+          "first_rate_parallel_fraction": 0.999999978193549,
+          "first_rate_zonal_rms": 0.0008102770002305079
+        },
+        {
+          "frequency": 2.4955683291633886,
+          "held_relative_rms": 0.00013575664708004244,
+          "zonal_frequency": 2.495644994499213,
+          "zonal_held_relative_rms": 0.0025372114863026676,
+          "first_rate_parallel_fraction": 0.9999999358808759,
+          "first_rate_zonal_rms": 0.0017988732416229693
+        },
+        {
+          "frequency": 3.4774632366737257,
+          "held_relative_rms": 0.0002514604382459634,
+          "zonal_frequency": 3.477681782062045,
+          "zonal_held_relative_rms": 0.004998651172388465,
+          "first_rate_parallel_fraction": 0.9999999780546485,
+          "first_rate_zonal_rms": 0.004276393397149229
+        },
+        {
+          "frequency": 4.456447868069543,
+          "held_relative_rms": 0.00039087901499160096,
+          "zonal_frequency": 4.456499882562224,
+          "zonal_held_relative_rms": 0.009861627223985318,
+          "first_rate_parallel_fraction": 0.9999999286233506,
+          "first_rate_zonal_rms": 0.00856466714157638
+        }
+      ]
+    }
+  ],
+  "launch_fraction": 0.021988891506922556,
+  "products": {
+    "alpha_shift": [
+      -6.661338147750939e-16,
+      2.220446049250313e-15,
+      3.885780586188048e-16,
+      -4.793573609163104e-07,
+      -5.394822049087367e-07,
+      -2.287195081329685e-06,
+      -2.220446049250313e-16,
+      6.599863151990348e-06,
+      -2.3451702062082802e-05
+    ],
+    "beta_shift": [
+      -3.552713678800501e-15,
+      4.440892098500626e-15,
+      1.7763568394002505e-15,
+      -5.787161953207942e-06,
+      -4.6880178832253705e-06,
+      -3.723166249258725e-05,
+      -2.0705884162808275e-06,
+      0.0002172293941455905,
+      -0.000564438319017313
+    ],
+    "residual_shift": [
+      -2.220446049250313e-15,
+      -4.440892098500626e-15,
+      -2.886579864025407e-15,
+      -2.9110177877100796e-06,
+      5.022661805131889e-06,
+      -1.893410184194977e-05,
+      -2.0705884096194893e-06,
+      5.8832678497822144e-05,
+      -0.000329921298396485
+    ]
+  },
+  "ray_only": {
+    "alpha_shift": [
+      -6.661338147750939e-16,
+      -4.440892098500626e-15,
+      0.6477022649975934,
+      0.12953987777070042,
+      0.7289412019111448,
+      0.32023803248812266,
+      0.6677074496555946,
+      0.8205107681132633,
+      0.5675399482886192
+    ],
+    "beta_shift": [
+      -3.774758283725532e-15,
+      -7.194245199571014e-14,
+      7.819548047284012,
+      1.5639026648625638,
+      29.37883689331048,
+      5.55876717319769,
+      28.12669980667947,
+      61.64438630821774,
+      12.57767892356933
+    ],
+    "residual_shift": [
+      -2.4424906541753444e-15,
+      -5.417888360170764e-14,
+      0.047120867312891335,
+      0.7866633982383613,
+      16.257895258909876,
+      2.996862913292709,
+      8.09547631701163,
+      41.95212787349942,
+      6.902279440683138
+    ]
+  }
+}
