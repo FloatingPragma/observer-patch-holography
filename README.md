@@ -69,56 +69,38 @@ observations we conclude that we inhabit the level 202 sphere.
 ## What OPH claims
 
 **OPH is a candidate observers-first theory of everything.** It starts from the
-records that observers keep and compare, not from a stage of space and time. Its
-case rests on rigorous mathematical logic, machine-checked theorems, proof by
-simulation and completeness.
+records that observers keep and compare, not from a stage of space and time.
+Observers in our Universe reverse engineer its architecture: a sphere of cells
+that begins in a random state, in which every cell runs one fixed local repair
+rule. The observers in that sphere share one history, their records obey the
+rules of quantum theory, the forces between them form the algebra
+su(3) ⊕ su(2) ⊕ u(1), and from a two-dimensional surface each of them
+reconstructs a three-dimensional space that grows as de Sitter space does.
+Gravity is the balance of entropy and area on the boundary of each ball, and
+the size of the sphere sets the cosmological constant with nothing to tune.
 
-Start from the [closure
-principle](#everything-starts-with-the-closure-principle): anything that can
-consistently account for its own existence exists. Observers in our Universe
-reverse engineer its computational architecture: a sphere of cells that begins
-in a random state, in which every cell runs one fixed local repair
-rule. The observers who remain in that sphere share one history, their records
-obey the rules of quantum theory, the forces between them form exactly the
-algebra of the Standard Model, su(3) ⊕ su(2) ⊕ u(1), and from a two-dimensional
-surface each of them reconstructs a three-dimensional space that grows as de
-Sitter space does. Gravity is the balance of entropy and area on the boundary of
-each ball. The size of the sphere then sets the cosmological constant within
-1.7% of the measured value, with nothing to tune. Every step of that chain is a
-theorem with stated premises, and the runs of a repair law discharge premises
-that anyone can check again.
-
-- **Rigorous mathematical logic.** Each step from a randomly initialized
-  holographic screen to observers who share a 3+1D world with gravity is a
-  theorem with its premises stated.
-  [What OPH proves](#what-oph-proves) · [The papers](paper/README.md)
+- **Rigorous mathematical logic.** Every step of that chain is a theorem with
+  its premises stated. [What OPH proves](#what-oph-proves)
 - **Machine-checked theorems.** Lean checks the proofs on every change, with no
-  admission and no axiom of our own. [Lean library](Lean/README.md)
+  admitted step and no axiom of our own. [Lean library](Lean/README.md)
 - **Proof by simulation.** The Unison family of repair laws is our leading
   candidate family. Its reference member, Unison Arc, settles small spheres by
-  its own repair, and its observers reconstruct a 2+1D quantum field from the
-  records they receive. A reconstruction of de Sitter space with gravity has
-  been shown only conditionally. Anyone can rerun the spheres.
-  [Run it](#run-it) · [Experiments](https://floatingpragma.ai/experiments/)
-- **Completeness.** One law has to carry the whole chain, from a randomly
-  initialized holographic screen to quantum records, the forces of the Standard
-  Model, lasting excitations, a shared spacetime with gravity and the
-  cosmological constant. That law has not been found. The search for it is work
-  in progress, and [the reference law](#what-we-are-working-on) shows which
-  links its records carry.
+  its own repair, and its observers reconstruct a 2+1D quantum field from their
+  records. De Sitter space with gravity has been shown only conditionally.
+  [Run it](#run-it)
+- **Completeness.** One law has to carry the whole chain. That law has not been
+  found, and the search for it is work in progress.
+  [What is open](#what-is-open)
 
 ## What OPH proves
 
-OPH proves that observers who keep records and settle their disagreements share
-one history whose chances obey quantum theory, and it gives a route from those
-records to Einstein's equation in which every step is a theorem. Each row names
-the paper that proves the result and states its premises, and links the Lean
-files that check it on every change. Most of these theorems hold for every
-repair law that meets their premises. The runs of the reference law discharge
-some of those premises on its own records, as
+Each result below names the paper that proves it with its premises stated, and
+the Lean files that check it on every change. Most of these theorems hold for
+every repair law that meets their premises. The runs of the reference law
+discharge some of those premises on its own records, as
 [What we are working on](#what-we-are-working-on) shows.
 
-**One history from many observers**
+### One history from many observers
 
 | Result | Paper | Lean |
 | --- | --- | --- |
@@ -128,7 +110,7 @@ some of those premises on its own records, as
 | Observers who pool their journals form one observer. | Consensus paper, Corollary 7.2 | [PatchObserver](Lean/Geometry/PatchObserver.lean) |
 | Separate histories fit into one order of cause and effect exactly when no chain of reads returns to its start, and the shared order is the least one. | Consensus paper, Theorem 8.2 | [ObserverProtocol](Lean/EventAlgebra/ObserverProtocol.lean) |
 
-**Quantum theory in the records**
+### Quantum theory in the records
 
 | Result | Paper | Lean |
 | --- | --- | --- |
@@ -137,7 +119,7 @@ some of those premises on its own records, as
 | Correlations between two rooms reach the quantum bound 2√2, notebooks of commuting records stop at 2, and no operation in one room changes what the other room sees. | Event-algebra paper, Theorems 6.1 to 6.4 | [Tsirelson](Lean/EventAlgebra/Tsirelson.lean), [TsirelsonSaturation](Lean/EventAlgebra/TsirelsonSaturation.lean), [ProductSplitSeparability](Lean/EventAlgebra/ProductSplitSeparability.lean), [SlotLocalitySurface](Lean/EventAlgebra/SlotLocalitySurface.lean) |
 | On a quiet screen with every contact enrolled, the readings of a patch converge to those of a field in two dimensions of space and one of time. | [Spacetime paper](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf), Theorem 4.4; [screen paper](paper/screen_microphysics_and_observer_synchronization.pdf), Theorem 7.2 | [AreaWeightedFaceStep](Lean/Screen/AreaWeightedFaceStep.lean), [FaceStepCone](Lean/Screen/FaceStepCone.lean) |
 
-**Forces and matter**
+### Forces and matter
 
 | Result | Paper | Lean |
 | --- | --- | --- |
@@ -146,7 +128,7 @@ some of those premises on its own records, as
 | Anomaly freedom picks one generation among the patterns of a cell and fixes its hypercharges up to one common factor. | Gauge paper, Proposition 8.2 and Theorem 8.3 | [ExteriorSelection](Lean/Screen/ExteriorSelection.lean) |
 | A strict repair removes an empty cell and a double together, so an excess of one kind is never removed. | Screen paper, Proposition 3.4 and Corollary 3.5 | [DirectedSeamRepair](Lean/ObserverPatchHolography/DirectedSeamRepair.lean) |
 
-**Space and time**
+### Space and time
 
 | Result | Paper | Lean |
 | --- | --- | --- |
@@ -158,7 +140,7 @@ some of those premises on its own records, as
 | Given a ruler and a clock, the observer's ball is a static patch of de Sitter space, and three surveys at rest fix it among all round metrics at rest. | Spacetime paper, Theorems 5.6 and 5.8 | [ObservedSphere](Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean) |
 | With the screen as the horizon, its area fixes the vacuum, Λ = 12π/A, and a screen with a fixed number of cells gives w = −1 at every epoch. | [Vacuum paper](cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), Theorems 6.1 and 6.3 | [ObservedSphere](Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean), [FixedCapacityWLaw](Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean) |
 
-**Gravity**
+### Gravity
 
 | Result | Paper | Lean |
 | --- | --- | --- |
@@ -167,34 +149,11 @@ some of those premises on its own records, as
 | Where Einstein's equation holds, released bodies fall towards energy, clocks near a source run slow, echoes return late and light bends by 4GM/(c²b). | Spacetime paper, Propositions 10.2 and 10.3 | [StaticMassFlux](Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean) |
 | When a full boundary counts every record and an inventory of luminous matter counts only part of them, the omitted part enters Einstein's equation as a source at the ordinary strength: extra gravity with no added particle. | Spacetime paper, Corollary 10.6; [dark-matter paper](cosmology/oph_dark_matter_paper.pdf), Theorem 5.3 | [SharedRecordGravity](Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean), [DarkSector](Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean) |
 
-**The electromagnetic coupling**
+### The electromagnetic coupling
 
 | Result | Paper | Lean |
 | --- | --- | --- |
 | For each declared map to the electromagnetic coupling, self-consistency has exactly one fixed point, and that fixed point sets the area of one cell. | [Fine-structure paper](extra/fine_structure_constant_derivation.pdf), Theorem 3 | proof in the paper |
-
-### Where the case is weaker
-
-- **The final law.** The law that unifies the theory and discharges every
-  premise has not been found. The reference law gives the field description and
-  a conditional de Sitter reading. The forces, the particle spectrum and gravity
-  have not been read on its records.
-- **Mismatches with ΛCDM fits.** The cosmological constant comes out 1.7% below
-  the Planck satellite's value. The DESI fit wants a vacuum 4.3 standard
-  deviations stronger, and the distance ladder wants a faster expansion than our
-  66.79 km/s/Mpc.
-- **Conditional proofs.** De Sitter space is proved given a ruler and a clock.
-  On the reference law five recorded round trips fit a de Sitter echo law on the
-  observer's logarithmic clock, and a constant travel time fits them as well, so
-  the records leave the clock open. Einstein's equation follows by theorem from
-  the balance of entropy and area on small balls seen in ten frames; that
-  balance has not been read on the records of the reference law.
-- **The particle spectrum.** Among the records of the reference law we do not
-  detect the measured particle spectrum. Which excitations would be the
-  electron, the quarks and the photon, and which loops and fluxes select the
-  global form of the gauge group, are open. The
-  [premise table](model/candidate_laws/unison/round_screen/README.md#what-the-premises-support)
-  lists every link with its standing.
 
 ## The story
 
@@ -228,10 +187,7 @@ again and again. Every triangle holds one *native observer*, an
 **echosahedron**: an icosahedral cell with twelve ports, three of which lead to
 its neighbours. Native observers are not conscious and do not think. Each one
 executes a single fixed repair rule. The reference rule is the
-**[Unison Arc law](model/candidate_laws/unison/round_screen/README.md)**, the
-reference member of the Unison family of repair laws, our leading candidate
-family. It does not discharge every premise of the theory, and the law that
-does has not been found; the search for it is work in progress.
+**[Unison Arc law](model/candidate_laws/unison/round_screen/README.md)**.
 
 Each cell holds zero, one or two units, and every corner of the screen holds a
 small memory that the cells around it share. At each seam the two neighbouring
@@ -250,62 +206,29 @@ together.
 What their repairs leave standing are the laws of physics.
 
 - **One history, and no true state of rest.** Whatever order the neighbours
-  compare notes in, the same shared history comes out, checked in Lean for every
-  finite network. So no record holds a master schedule, and with the one round
-  light cone that the turns of a cell leave, nothing marks who is really at rest.
-  On every settled sphere of the reference law, the first and the last cell
-  rebuild the same history from the versions they received.
-  [Consensus paper, Theorems 4.1 and 7.3](paper/reality_as_consensus_protocol.pdf) ·
-  [Spacetime paper, Theorem 3.11](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
-- **The local gauge algebra.** OPH starts with the icosahedral cell, its
-  twelve ports and its symmetries. Faithful reversible answers that close
-  under commutators and realize every proper cell turn force the local
-  algebra su(3) ⊕ su(2) ⊕ u(1). In Unison Arc, a plain two-level clock
-  reproduces the ordinary records. In [Unison Weave](model/candidate_laws/unison_weave/README.md),
-  later signs distinguish twelve directions in the generated response.
-  The [test of a travelling connection](model/candidate_laws/unison_weave/TRANSPORT.md)
-  fails for the instantaneous seam turns.
-  [Gauge paper](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
-  [Ports](model/candidate_laws/unison/ports/README.md)
+  compare notes in, the same shared history comes out. No record holds a master
+  schedule, and nothing marks who is really at rest.
+  [Proof](#one-history-from-many-observers)
+- **The forces of the Standard Model.** Their algebra, su(3) ⊕ su(2) ⊕ u(1), is
+  that of the faithful answers of the twelve ports. [Proof](#forces-and-matter)
 - **One outcome, and nothing collapses.** A measurement has one outcome because
-  it writes a record. Before that an observer holds expectations, and chances that
-  add up over separate records obey the Born rule, change by Lüders' rule when a
-  record is learnt and carry no signal to distant observers, as Gleason, Busch
-  and Lüders found. The quantum state is a reader's bookkeeping, and nothing
-  physical jumps.
-  [Event-algebra paper, Theorems 2.4, 3.2 and 6.4](extra/machine_checked_finite_event_algebras.pdf) ·
-  [Lean](Lean/EventAlgebra/OperationalBornBridge.lean)
+  it writes a record. Before that an observer holds expectations, which obey the
+  rules that Gleason, Busch and Lüders found. The quantum state is a reader's
+  bookkeeping, and nothing physical jumps.
+  [Proof](#quantum-theory-in-the-records)
 - **Particles are what repair cannot remove.** Repair cancels empty and full
-  cells in pairs. Where one kind is in excess, the excess stays: repair cannot
-  remove it. Which patterns that observers record would be the electron, the
-  quarks and the photon is open.
-  [Particle paper](paper/deriving_the_particle_zoo_from_observer_consistency.pdf)
+  cells in pairs. Where one kind is in excess, the excess stays.
+  [Proof](#forces-and-matter)
 
 ### 2. A patch of the surface is a history
 
-News travels one contact per round. After *k* rounds a journal holds exactly the
-cells within *k* contacts: a patch of the settled sphere. Its edge moves one
-contact per round whatever the news says, and that edge is the light cone, which
-is why nothing outruns light
-([consensus paper, Theorem 7.1](paper/reality_as_consensus_protocol.pdf),
-[Lean](Lean/Geometry/PatchObserver.lean)). So the history of an
-observer is written on the patch of surface around it, and on a fine screen that
+An observer learns about the world only from news, and news crosses one contact
+per round. So the history of an observer is written on the patch of surface
+around it, and the edge of that patch, which grows at the same pace whatever the
+news says, is the light cone: nothing outruns light. On a fine screen that
 history reads as a quantum field in two dimensions of space and one of time.
-
-- **A field read from records.** On a settled sphere of 1,280 cells a recorded
-  pulse enters one corner. The first cell receives the rate readings of every
-  corner in the versions delivered to it. A few cosines fitted to its first 64
-  writes predict the sphere-wide signal over the next 156 within 0.027%. On the
-  longer histories among twenty settled spheres, the frequencies fitted to the
-  rate and pin readings agree and predict withheld writes, and none passes after
-  a registered shuffle.
-  [Twenty settled spheres](https://floatingpragma.ai/experiments/lss202-data.html) ·
-  [Spectra](model/candidate_laws/unison/round_screen/spectra/README.md)
-- **A calculation on the law.** Over 96 quiet writes the exact probabilities of
-  1,152 recorded readings differ from those of measurements on a 2+1D quantum
-  field on the round screen by at most 0.00645. A classical Gaussian description
-  fits the same readings.
-  [Field calculation](model/candidate_laws/unison/round_screen/FIELD.md)
+[Proof](#one-history-from-many-observers) ·
+[Field](#quantum-theory-in-the-records)
 
 ### 3. Patches add up to one shared spacetime with gravity
 
@@ -313,56 +236,34 @@ The surface holds more than a surface. Two channels of the field on a patch
 generate a third direction, so each observer reconstructs a ball of space around
 itself. Where patches overlap the reconstructions agree, and the observers share
 one order of events: one four-dimensional spacetime that they experience
-together.
+together. [Proof](#space-and-time)
 
-- **Three dimensions from two.** The value of the field on a patch and its
-  slope across the patch are two channels, and together they carry a third
-  direction. On the reference law the two channels of the round field give a
-  conditional 3+1D continuation: it assumes a quiet Gaussian field, its depth is
-  a prediction, and the measured channel powers are noisy.
-  [Spacetime paper](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
-  [Conditional decoder](model/candidate_laws/unison/round_screen/BULK.md)
 - **One order of cause and effect.** Observers may disagree about what happened
   at the same time, and all agree on what caused what. A cause is a record that
   was read, and records are compared until they agree, so every observer ends
   with the same order of events; simultaneity is a choice of chart. Lamport saw
-  this order in networks of computers, and Gorard in the Wolfram model. On the
-  reference law each version reaches another cell exactly one contact per
-  version after it was written.
-  [Consensus paper, Theorem 8.2 and Corollary 8.3](paper/reality_as_consensus_protocol.pdf) ·
-  [Lean](Lean/Geometry/SourceNetLayeredOrder.lean)
+  this order in networks of computers, and Gorard in the Wolfram model.
+  [Proof](#one-history-from-many-observers)
 - **De Sitter space.** Why does empty space act as if it held a small positive
   energy? Each observer's ball grows as news arrives, and the finite screen
   bounds it with a horizon, the horizon that Gibbons and Hawking described.
-  Given a ruler and a clock, a growing ball with a horizon is the static de Sitter
-  patch, which is proved (spacetime paper, Theorem 5.8). On the reference law one
-  cell sends five probes and another answers each on receipt. All five answers
-  come back, and muting the last one removes its detection. On the sender's
-  logarithmic clock the five round trips fit a de Sitter echo law, and a constant
-  travel time fits them as well, so the holographic de Sitter reconstruction is
-  conditional on the clock.
-  [Round trips](model/candidate_laws/unison/round_screen/RADAR.md) ·
-  [Two clocks](model/candidate_laws/unison/round_screen/NEIGHBOURS.md)
+  Given a ruler and a clock, a growing ball with a horizon is the static de
+  Sitter patch, and the area of the horizon sets that energy.
+  [Proof](#space-and-time)
 - **Gravity.** Why does matter bend space? What is inside a ball has to fit on
   its boundary. When the boundary is full, more entropy inside means less
   boundary around the same volume, and that is curvature. Jacobson derived
   Einstein's equation from such a balance; here the boundary is full because
-  inside and outside share one finite stock of records. Read on small balls by
-  ten observers in different motion, that balance gives Einstein's equation by
-  theorem (spacetime paper, Theorems 7.2, 8.4 and 9.1). That balance has not been
-  read on the records of the reference law.
-  [Spacetime paper](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
-  [Lean](Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean)
+  inside and outside share one finite stock of records. [Proof](#gravity)
 - **Extra gravity with no added particle.** Stars at the edges of galaxies move
   too fast for the matter that shines. A survey region by region leaves out what
   the regions share in their records, and a full boundary counts every record, so
-  the shared part pulls at the ordinary strength (proved). With two supplied rules
-  and one fitted constant, held-out spirals come out typically within a factor of
-  1.4; six slow dwarfs turn about twice too fast, light far out bends too little,
-  ten of 115 galaxies admit no common constant, and a flat expansion asks for at
+  the shared part pulls at the ordinary strength. With two supplied rules and one
+  fitted constant, held-out spirals come out typically within a factor of 1.4;
+  six slow dwarfs turn about twice too fast, light far out bends too little, ten
+  of 115 galaxies admit no common constant, and a flat expansion asks for at
   least 1.28 times the baryons.
-  [Dark-matter paper, Theorem 5.3](cosmology/oph_dark_matter_paper.pdf) ·
-  [Lean](Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean)
+  [Dark-matter paper](cosmology/oph_dark_matter_paper.pdf)
 
 ### 4. Layer 2 grows in that world
 
@@ -388,10 +289,9 @@ Ours is one very specific solution, and a rigid one. Space has three directions,
 time runs forward for every observer, and the forces are exactly those of the
 Standard Model. Change one of them alone, and the rest cannot fit together.
 
-The hypothesis is that ours is the sphere split 202 times, 20 × 4²⁰² ≈ 8.3 × 10¹²²
-native observers, and that the observers who build it are advanced layer 2
-observers. From where we stand, they are future humans. Three things speak for
-the hypothesis.
+The hypothesis is that ours is the level 202 sphere, and that the observers who
+build it are advanced layer 2 observers. From where we stand, they are future
+humans. Three things speak for the hypothesis.
 
 - **We are doing it.** Observers inside this Universe are recovering its
   executable specification from their own records, as the equation says they do.
@@ -400,21 +300,13 @@ the hypothesis.
   patch and the geometry of the ball are two readings of the same records, so
   they fit by construction
   ([spacetime paper, Proposition 4.12](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)).
-  On the reference law the same journals carry both: the waves that read as the
-  field and the round trips that time the ball.
 - **The size sets the cosmos.** General relativity takes the cosmological
-  constant as an input. Here it follows from one whole number. The distances of
-  galaxies and the ages of stars allow 202 splits and no other count, and the
-  area of one cell is set by the electromagnetic coupling, a fixed point that
-  self-consistency forces. So the screen has a
-  fixed capacity, and it bounds every observer's world: it is the horizon. The
-  cosmological constant is 12π divided by its area and comes out 1.7% below the
-  Planck satellite's value. It is tiny because the screen is large: about 10¹²²
-  cells give a constant of about one over that in Planck units. One split more or
-  fewer misses it by a factor of four, so there is nothing to tune. With Planck's
-  share of matter the expansion rate is 66.79 km/s/Mpc (Planck: 67.4 ± 0.5) and the age 13.92 billion years. The DESI
-  fit wants a vacuum 4.3 standard deviations stronger, and the distance ladder a
-  faster expansion.
+  constant as an input. Here the screen has a fixed capacity, set by its 202
+  splits and by the area of one cell, which the electromagnetic coupling fixes as
+  a fixed point that self-consistency forces. That capacity bounds every
+  observer's world: it is the horizon, and the cosmological constant is 12π
+  divided by its area. It is tiny because the screen is large, and one split more
+  or fewer misses it by a factor of four, so there is nothing to tune.
   [Constants and comparisons](cosmology/README.md)
 
 The proof has to come from experiment, and that work is in progress. We study
@@ -464,53 +356,82 @@ The [paper index](paper/README.md) adds the companion papers on
 ## What we are working on
 
 We are searching for the repair law whose observers record exactly what we
-experience and measure, in the holographic space that they reconstruct from
-their records. That law must both produce exactly the measured particle spectrum
-and meet all 31 OpenWave criteria below. The reference law is the
-[Unison Arc law](model/candidate_laws/unison/round_screen/README.md). Other laws
-are under investigation. The Unison family of repair laws, to which it belongs,
-is our leading candidate family: in these laws observers reconstruct a quantum
-field from their own records, and a reconstruction of de Sitter space with
-gravity has been shown only conditionally. The final law, the one that unifies
-the theory and discharges all premises, has not been found.
+experience and measure, in the holographic space they reconstruct from their
+records. That law must produce exactly the measured particle spectrum and meet
+all 31 criteria of [OpenWave](https://github.com/openwave-labs/openwave), an
+open-source simulator that holds every model of fundamental physics to the same
+tests. The reference law is the
+[Unison Arc law](model/candidate_laws/unison/round_screen/README.md), a member
+of the Unison family. Other laws are under investigation. The final law, the one
+that unifies the theory and discharges all premises, has not been found.
 
-**What the reference law achieves.** Every result below is computed from the
-records that named cells received on spheres that the law's own repair settled.
-No reading opens the simulator's internal state.
+### What the reference law shows
 
-- **Settlement.** Twenty complete spheres of 20 to 5,120 cells, four of each
-  size, settle by the law's own repair. Every pass gives the same records under
-  an early and a late legal order of service.
-  [Data and checksums](https://floatingpragma.ai/experiments/lss202-data.html)
-- **One shared history.** On every sphere the first and the last cell rebuild the
-  same active history from the versions delivered to them, and each version
+Every result below is computed from the records that named cells received on
+spheres that the law's own repair settled. No reading opens the simulator's
+internal state.
+
+- **Settlement and one history.** Twenty complete spheres of 20 to 5,120 cells
+  settle by the law's own repair, with the same records under an early and a
+  late legal order of service. On every sphere the first and the last cell
+  rebuild the same history from the versions delivered to them, and each version
   arrives one contact per version after it was written.
-- **The 2+1D quantum field as the observers' description.** The rate and pin
-  readings that a cell receives follow the round modes of the screen. Fitted on
-  early writes, they predict later ones: within 0.027% of the signal over 156
-  held writes on a sphere of 1,280 cells after a recorded pulse. A calculation on
-  the law puts the exact record probabilities of a quiet interval within 0.00645
-  of measurements on a 2+1D quantum field.
-- **A conditional holographic de Sitter reconstruction.** Five recorded round
-  trips between two cells fit a de Sitter echo law on the sender's logarithmic
-  clock. A constant travel time fits them as well.
-  [Laws, runs and premises](model/candidate_laws/unison/round_screen/README.md)
+  [Data and checksums](https://floatingpragma.ai/experiments/lss202-data.html)
+- **A field read from records.** On a sphere of 1,280 cells a recorded pulse
+  enters one corner. A few cosines fitted to the first 64 writes that the first
+  cell receives predict the sphere-wide signal over the next 156 within 0.027%.
+  A calculation on the law puts the exact probabilities of 1,152 quiet readings
+  within 0.00645 of measurements on a 2+1D quantum field.
+  [Spectra](model/candidate_laws/unison/round_screen/spectra/README.md) ·
+  [Field calculation](model/candidate_laws/unison/round_screen/FIELD.md)
+- **Round trips on the record clock.** Five recorded round trips between two
+  cells last six ticks of the record clock each, as for a reflector at rest in
+  the static patch of de Sitter space. The sign records of the cells' private
+  hands favour that clock over a logarithmic one by at least 59 nats on each of
+  three histories.
+  [Round trips](model/candidate_laws/unison/round_screen/RADAR.md) ·
+  [Clocks](model/candidate_laws/unison/round_screen/STANDARD.md)
 
-**What the Unison Arc reconstructions assume.**
+### What is open
 
-- The round metric of the screen, the small pin coefficient, the instrument
-  precision, full enrollment, the thermal opening and the action unit are
-  supplied, and one Planck time per write is a unit convention. Pulses, probes
-  and mirrors are recorded experimental operations. The decoders use the mode
-  shapes of the round screen.
-- A classical Gaussian description fits the same field readings.
-- The 3+1D continuation of the two field channels assumes a quiet Gaussian field
-  with isotropic response; its depth is a prediction.
-- The de Sitter reading needs a gain and a clock that the records leave open.
-- Arc's twelve-port implementation and a two-level clock give the same
-  ordinary readings. Its instruments leave the gauge forces unresolved.
-- Einstein's equation follows from a balance of entropy and area read in ten
-  frames. That balance has not been read on this law.
+- **Pieces of the rule.** Arc's rule fixes the round metric, the pin, the
+  instrument precision, full enrollment and the thermal opening, and the records
+  return the pin, the enrollment and the opening. The metric and the decoders'
+  mode shapes come from the round chart, and no record returns them. One Planck time per
+  record and the action unit are conventions of units, and pulses and probes are
+  recorded experimental operations.
+- **Quantum or classical.** Linear readings of a Gaussian quantum field always
+  admit a classical Gaussian model as well, so these readings support the
+  quantum field without forcing it. A non-Gaussian readout, or a Bell test with
+  settings chosen independently on each side, would separate the two.
+- **The third direction.** On the round screen the continuation of the two
+  channels into the ball is a calculation that supplies the wave equation
+  inside. The records bound how far the field is from
+  [quiet](model/candidate_laws/unison/round_screen/QUIET.md) and from
+  [isotropic](model/candidate_laws/unison/round_screen/MODES.md), and no cell has
+  read the field at the depth the continuation predicts.
+- **De Sitter space.** A constant round trip is what a reflector at rest shows in
+  the static de Sitter patch, and in flat space too. A ruler, the clock rate of a
+  resting reflector or the fall of a released probe would tell them apart, and
+  none has been read on this law.
+- **Forces.** On Arc's runs every record matches a plain two-level clock, and
+  nothing carried around a loop of cells comes back turned, so no record shows a
+  force. In [Unison Weave](model/candidate_laws/unison_weave/README.md), later signs
+  distinguish twelve directions in the generated response, and the
+  [test of a travelling connection](model/candidate_laws/unison_weave/TRANSPORT.md)
+  fails for the instantaneous seam turns. [Ports](model/candidate_laws/unison/ports/README.md)
+- **Gravity.** Each fair coin of the law sits at the entropy ceiling of the
+  gravity theorems ([dark-matter paper](cosmology/oph_dark_matter_paper.pdf)).
+  No observer has read the areas at fixed volume, the clocks and the ten frames
+  that turn it into the balance.
+- **The particle spectrum.** Among the records of the reference law we do not
+  detect the measured particle spectrum. Which excitations would be the
+  electron, the quarks and the photon, and which loops and fluxes select the
+  global form of the gauge group, are open.
+- **Mismatches with ΛCDM fits.** The cosmological constant comes out 1.7% below
+  the Planck satellite's value. The DESI fit wants a vacuum 4.3 standard
+  deviations stronger, and the distance ladder wants a faster expansion than our
+  66.79 km/s/Mpc.
 
 **What observers can infer from the records.** On unlaunched Arc and Weave
 spheres the [meter precision and the product of pin gain and drift](model/candidate_laws/unison_weave/PIN.md)
@@ -520,20 +441,12 @@ can also [predict rate readings without round mode shapes](model/candidate_laws/
 These calibrations leave the proper clock and physical metric open.
 [How the papers constrain the repair law](model/candidate_laws/unison_weave/PAPERS.md)
 
-1. **The final repair law**: new and modified laws that settle until nothing is
-   left to repair with every repair in the observers' journals, fix their own
-   clock and gain, show the balance of entropy and area with free rulers and
-   clocks, and select the global form of the gauge group with their loops and
-   fluxes. The
-   [premise table](model/candidate_laws/unison/round_screen/README.md#what-the-premises-support)
-   shows what the reference law meets.
-2. **Predictions that differ**: what the reconstructed fields do where general
-   relativity and the Standard Model say something else, fixed before the data.
-3. **The particle spectrum**: finding the electron, the quarks, the photon and
-   the rest of the measured spectrum among the excitations that observers of a
-   law reconstruct.
-4. **[OpenWave](https://github.com/openwave-labs/openwave)**: an open-source
-   simulator that holds every model of fundamental physics to the same 31 tests.
+The [premise table](model/candidate_laws/unison/round_screen/README.md#what-the-premises-support)
+gives every link with its standing. Next come new and modified
+laws that close these links, predictions where the reconstructed fields part
+from general relativity and the Standard Model, fixed before the data, and the
+search for the measured particles among the excitations that observers of a law
+reconstruct.
 
 ## Where things are
 

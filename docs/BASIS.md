@@ -76,7 +76,7 @@ homes received on spheres that the reference law's own repair settled.
 | --- | --- | --- | --- |
 | 1 · Layer 1 | Every order of work that respects the drawn priorities ends in one shared history, for every finite network ([paper](../paper/reality_as_consensus_protocol.pdf)). Four plain requirements leave one fair repair rule ([paper](../paper/screen_microphysics_and_observer_synchronization.pdf)). Twelve faithful, closed port answers that turn with the cell form the algebra su(3) ⊕ su(2) ⊕ u(1) and no other ([paper](../paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)). Records are local and probabilities add over disjoint events ([event algebras](../extra/machine_checked_finite_event_algebras.pdf)). | Twenty complete spheres of 20 to 5,120 homes settle by the law's own repair, and every pass gives the same records under an early and a late legal schedule. | The final law. On the reference law every record comes out the same as with a plain two-level clock, and no gauge field travels between cells, so no record shows the forces. The loops and fluxes that select the global form of the group, and which lasting excitation is which known particle |
 | 2 · Patch is history | The journal after *k* rounds is the contact ball of radius *k* ([Lean](../Lean/Geometry/ObserverReceiptShells.lean)). With a declared time step, a patch of the screen field carries a free quantum field in 2+1 dimensions ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). | A version reaches each receiver one contact per version after it was written, and two receivers far apart reconstruct the same active history from different arrival orders. Each receiver fits five zonal profiles of the readings delivered to it on the first 64 writes. On a sphere of 1,280 homes the sphere-wide average of the rate readings after a recorded pulse is predicted on the 156 held writes with an error of 0.027% of the signal. Calculated: on the quiet writes of one history the exact probabilities of 1,152 readings differ from those of measurements on a calibrated 2+1 quantum field by at most 0.00645 in total variation. | A classical Gaussian description fits the same readings |
-| 3 · Shared spacetime | Two surface channels of the free field rebuild the 3+1 dimensional field in the ball. Who read whose record is one causal order. Balances of entropy and area, read on small balls in ten frames, give the linearized Einstein equation ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). | Five recorded round trips between two homes fit a de Sitter echo law on a logarithmic clock, and a constant travel time fits them as well. Calculated: under an ordered quiet Gaussian field, isotropic response and regular latitude profiles, the two channels of the round field carry a 3+1 continuation whose depth is a prediction. | The clock that selects de Sitter over a static alternative. The balance of entropy and area on the law's records, read with free rulers and clocks in ten frames |
+| 3 · Shared spacetime | Two surface channels of the free field rebuild the 3+1 dimensional field in the ball. Who read whose record is one causal order. Given a ruler and a clock, the ball is a static de Sitter patch. Balances of entropy and area, read on small balls in ten frames, give Einstein's equation, and the balance holds wherever a ball's records fill its boundary ([paper](../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)). By its fair rule each repair of the reference law sits at such an entropy ceiling ([dark-matter paper](../cosmology/oph_dark_matter_paper.pdf)). | On the record clock, one tick per record, each of five recorded round trips between two homes lasts six ticks, as for a reflector at rest in the static de Sitter patch. The sign records of the private hands favour that clock over a logarithmic one by at least 59 nats on each of three histories. The records bound how far the field is from quiet and from isotropic. Calculated: with the wave equation inside supplied, the two channels of the round field carry a 3+1 continuation. | A ruler and the clock rate of a resting reflector or a released probe, which tell de Sitter space from flat space. The field at the depth the continuation predicts. The areas, clocks and ten frames that turn the entropy ceiling into the balance on the law's records |
 | 4 · Layer 2 | The pooled journal of a patch is the ball around the patch: a patch of observers is an observer ([Lean](../Lean/Geometry/PatchObserver.lean)). | Recorded: strict repairs end, and what they leave is what repair cannot remove. | Hypothesis: stars, life and minds form on this sphere. A sphere of that size is beyond simulation. |
 | 5 · Self-reference | The premises have a model that runs, so they hold together without contradiction, and one specification gives one history. | Calculated: the size of the level 202 sphere gives values for the cosmological constant, the expansion rate and the age. | Experiment: predictions that differ from the classical theories, fixed before the data are read |
 
@@ -89,15 +89,19 @@ around it, and its boundary shrinks at fixed volume when the entropy inside
 grows.
 
 On the reference law the records give the first half in part. The receivers
-agree on one order of events, each journal is a ball of contacts, and five
-recorded round trips between two homes fit a de Sitter echo law on a
-logarithmic clock. A constant travel time fits the same trips, so the records do
-not select the clock. With a ruler and a clock, the readings make the static de
-Sitter patch, which is proved. For the second half the step from the balance of
-entropy and area to Einstein's equation is a theorem, and that balance has not
-been read on the records of the reference law. Two steps have no proof: that the
-ruler and clock are those of independent instruments, and the same balance away
-from the centre of a ball in ten frames.
+agree on one order of events, each journal is a ball of contacts, and on the
+record clock, one tick per record, each of five recorded round trips between two
+homes lasts six ticks. A reflector at rest in the static de Sitter patch returns
+every probe after the same time, and so does one in flat space. A ruler and the
+clock rate of a resting reflector tell the two apart, and with them the readings
+make the static de Sitter patch, which is proved. For the second half the step
+from the balance of entropy and area to Einstein's equation is a theorem, and so
+is the balance wherever a ball's records fill its boundary. Each fair coin of the
+reference law sits at such a ceiling for its own repair, and the areas, clocks
+and ten frames that turn this into the balance have not been read on its
+records. Two steps have no proof: that the ruler and clock are those of
+independent instruments, and the same balance away from the centre of a ball in
+ten frames.
 
 Match shared events before comparing observers. Keep three things apart: the
 growth of the region an observer has surveyed, a growing distance between
