@@ -46,6 +46,11 @@ interference pattern fails the proper clock comparison on three
 rings under a shared pulse delay. Reversal and a separate pair of
 stations give the same exclusion.
 
+On the [five exchanges with home 15](BUDGET.md), the first
+and last return dates bound a proposed conversion of private
+clock readings to expansion time. The bound depends on which
+signal sets the shortest light travel time.
+
 ## 1 · What enters the comparison
 
 Use all 20 complete spheres of the [no-pulse preparation](../quiet.py).
