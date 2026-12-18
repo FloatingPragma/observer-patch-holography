@@ -38,6 +38,13 @@ In the [local energy experiment](polarization/gauged/energy/README.md)
 three clocks separate four contributions to the source even at
 fixed flux. A second detector compares this reading with the
 frequencies and spin information that survive release.
+The [local settling rule](polarization/gauged/energy/settling/README.md)
+starts the clocks from one changed home. In a
+[five-home test](polarization/gauged/energy/settling/movement/ring/README.md)
+the observers predict how often a vacancy will match its launch
+preparation two contacts away. Routing the compensating flux
+differently can suppress this match. The comparisons monitor the
+surroundings throughout the release.
 
 This is an experimental law alongside [Reciprocal Seam v5](../reciprocal_seam_v5/README.md).
 The results below are finite implications and calculated outcome probabilities.
@@ -61,8 +68,9 @@ The seed is 2026120113 in release `20261203-electric-seams-v1`.
 The level 1 input has SHA-256
 `7d8e08e1537ba838aebe0c90dc107acd0b1048e784758bcff4c1a42f4b3c0a1e`.
 The loader checks the digest on each level. The calculations use neither
-archived detector outcomes nor a Collider run of this law. The complete
-spheres at levels 1 through 4 enter the wiring and odd-cycle checks only.
+archived detector outcomes nor a Collider run of this law. In this first
+command the complete spheres at levels 1 through 4 enter only the
+wiring and odd-cycle checks. Each linked experiment gives its own command.
 
 ## 1 · Substrate
 

@@ -10,6 +10,8 @@ from ..law import Repair
 from ..order import WEAK
 from .bank import audit
 from .experiment import addresses, appointments, extent, face
+from .movement.experiment import compare as movement
+from .movement.ring.experiment import report as ring_report
 from .neutral import comparison as occupation_comparison
 from .phase import POWER, RADIUS, SHORT_RADIUS, counts
 from .process import certificate, check, settle, start
@@ -46,6 +48,7 @@ def comparison(net, rule, verbose):
     records = 2*len(trains)*(POWER+1)
     result = {"rule": rule, "induction": proof, "bookings": [forward, backward],
               "faces": {u: face(net, u) for u in homes},
+              "movement": movement(net, final, rule),
               "diagonal": {"tick_settings": ticks, "contrast_radius": RADIUS,
                            "coherent": example(net, final, rule, verbose=verbose),
                            "occupations": occupation_comparison(net, final, rule, exhaustive=verbose),
@@ -59,6 +62,7 @@ def comparison(net, rule, verbose):
     if verbose:
         result["diagonal"]["trains"] = [{"setting": s, "mean": t} for s, t in trains.items()]
     if locked["exchange_in_steps"] is not None:
+        result["ring"] = ring_report(net, final, rule, verbose=verbose)
         result["transfer"] = predict(net, final, rule, locked, x, a, ticks[a])
         result["unfiltered"]["transfer"] = predict(
             net, final, rule, direct, x, a, small[a], checks=1)
