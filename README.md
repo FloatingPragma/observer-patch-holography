@@ -47,24 +47,30 @@ by machine.
   records, the forces of the Standard Model, lasting excitations, a shared
   spacetime with gravity and the cosmological constant.
 
+**Our stance.** OPH proves no uniqueness. The architecture of the simulator and
+its size are designed so that one fixed rule reproduces exactly our Universe.
+The icosahedral cell with twelve ports is one such design choice. The size of
+the sphere is another: split 202 times, the sphere holds 20 × 4²⁰² ≈ 8.3 × 10¹²²
+cells and 4.86 × 10¹²² bits, and the holographic universe that emerges in it
+matches ours in size, age, cosmological constant and expansion rate, with a
+horizon 17.7 billion light-years away, an age of 13.92 billion years with the
+measured share of matter (Planck: 13.8), a cosmological constant 1.7% below the
+Planck value and an expansion rate of 66.79 km/s/Mpc (Planck: 67.4 ± 0.5). Level
+201 gives a universe half as large and half as old, expanding at 133.6 km/s/Mpc,
+and level 203 one twice as large and twice as old, at 33.4 km/s/Mpc. From these
+observations we conclude that we inhabit the level 202 sphere.
+
+OPH sets out to show a simulation architecture whose observers experience the
+same Universe that humans do. We, the observers, reverse engineer the
+specifications of the Universe we inhabit, and we do not prove that these
+specifications are unique or necessary from first principles.
+
 Where the case is weaker, we say so.
 
 - **Mismatches with ΛCDM fits.** The cosmological constant comes out 1.7% below
   the Planck satellite's value. The DESI fit wants a vacuum 4.3 standard
   deviations stronger, and the distance ladder wants a faster expansion than our
   66.79 km/s/Mpc.
-- **One choice: the size of the sphere.** The refinement level of the sphere is
-  chosen. The sphere split 202 times holds 20 × 4²⁰² ≈ 8.3 × 10¹²² cells and
-  4.86 × 10¹²² bits, and the holographic universe that emerges in it matches ours
-  in size, age, cosmological constant and expansion rate: a horizon 17.7 billion
-  light-years away, an age of 13.92 billion years with the measured share of
-  matter (Planck: 13.8), a cosmological constant 1.7% below the Planck value and
-  an expansion rate of 66.79 km/s/Mpc (Planck: 67.4 ± 0.5). Level 201 gives a
-  universe half as large and half as old, expanding at 133.6 km/s/Mpc, and level
-  203 one twice as large and twice as old, at 33.4 km/s/Mpc. From these
-  observations we conclude that we inhabit the level 202 sphere. The
-  electromagnetic coupling is no input from observation: self-consistency forces
-  it as a fixed point, and it sets the area of one cell, 1.63097 Planck areas.
 - **Conditional proofs.** De Sitter space is proved given a ruler and a clock;
   that the observers' own instruments are that ruler and clock awaits a formal
   proof. Einstein's equation follows by theorem from the balance of entropy and
@@ -77,10 +83,6 @@ Where the case is weaker, we say so.
   and fluxes select the global form of the gauge group, are open. The
   [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) lists every
   link with its standing.
-
-No theorem of OPH places us in the level 202 sphere; observation does. The
-holographic world that emerges in that sphere would be indistinguishable, to the
-observers inside it, from our Universe.
 
 ## The story
 
