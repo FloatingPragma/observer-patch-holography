@@ -1,0 +1,7457 @@
+{
+  "law": "Unison Arc",
+  "release": "20261218-spectra-v1",
+  "top_manifest_sha256": "a16924a79d171568b4d6d84876bbc6272068f22a7ab90d16cfe354e6851d75c8",
+  "receiver": 0,
+  "records": "home 0's inbox after delivery: per origin the journal bytes 27*own_before + 9*other_before + 3*own_after + other_after, three per active version, with the partner order; both copies of each comparison checked equal",
+  "digests": {
+    "L0-1801": {
+      "manifest_sha256": "15412794badb02da28de2bd0d6b5e2af05a59d0b59424d4bd4894cf6b2260f0f",
+      "files": {
+        "home.json": "f338ccfffea1e3b22d52d1cccec8b4263b74f0ecb23b4296a4489edc36c77017",
+        "pass.npz": "27d0339398619b7864d11874be7d633608ea6b07a061ed0c377b9083cec74242",
+        "versions.npz": "a7fbfd32b38952b1f06f4a16dff9c47a0303001fb085e5596714b832394142e7",
+        "result.json": "696d6e9e3d39a2f602dad1134acfe70cf6a22b6942e608fc4c74fbd4c47c16c8"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 6,
+          "last_receipt": 11,
+          "seal": 12,
+          "active_sha256": "a58f962651d14245795fef10c6438e732cda5dc5c0162a805f382b5cbe1f0ea2",
+          "local_sha256": "d3de6451faef875e573d8ef5f313e1e47597a7c5a9481bf09c9846dbea50fdad"
+        },
+        "last": {
+          "receiver": 19,
+          "first": 0,
+          "last_repair": 6,
+          "last_receipt": 11,
+          "seal": 12,
+          "active_sha256": "a58f962651d14245795fef10c6438e732cda5dc5c0162a805f382b5cbe1f0ea2",
+          "local_sha256": "425cabe2b26fadeef3354b4bab29abd724e26fe580e0f738bf0e2bd8718008f8"
+        }
+      }
+    },
+    "L0-2801": {
+      "manifest_sha256": "a0020644d121d63e70b0ab54f216618909625688747458dfefde544640e91ed6",
+      "files": {
+        "home.json": "978341da971e25df40017f6253baabda3f485520ff664a637d665d50ca4c8b75",
+        "pass.npz": "cb0bc0cd2601e6becd1259105cd351654e86ba3139e273202deeda7c1fa3c099",
+        "versions.npz": "cd77c5c0196bba0d0245cbec5be407c0e041636db5289c44884eb9435ef2357a",
+        "result.json": "a2ec6092a47d66b667bcdcecf4f7a898e9d2d26840bd78bc00c8681c2be75a91"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 2,
+          "last_receipt": 7,
+          "seal": 8,
+          "active_sha256": "f657fbdb2bdda887f94a111228fb0f35b90aefe667f04309cdc04e83c3970621",
+          "local_sha256": "1d29c7ee8a5ee00e55d004243cf6209fe735d6d21da866c61eed4eeec8c351a6"
+        },
+        "last": {
+          "receiver": 19,
+          "first": 0,
+          "last_repair": 2,
+          "last_receipt": 7,
+          "seal": 8,
+          "active_sha256": "f657fbdb2bdda887f94a111228fb0f35b90aefe667f04309cdc04e83c3970621",
+          "local_sha256": "ed87d6201cab4033e421d4ff5fe8ae2ad927f4f501f84310383f938716275774"
+        }
+      }
+    },
+    "L0-3801": {
+      "manifest_sha256": "775f1eed7952dba385289e1799713a386b2d4e2eff561d1aa65749aaea62d690",
+      "files": {
+        "home.json": "2087c063a027cbfe7e9a48419863e871bbfef27f7079f42262851a896658a946",
+        "pass.npz": "2a9473bbcfd37138ebdfae81093ab63f6e30804e952f1b59e5a491dfa1368e71",
+        "versions.npz": "d8885e884e0edf26a03d809a075b21866f11c2a357e44a6e51edb3c9698a5177",
+        "result.json": "f701cbd776921d617ae204a05db7641db06c89dcd0ac27b523bbc93e3fabb8ab"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 5,
+          "last_receipt": 10,
+          "seal": 11,
+          "active_sha256": "d4a4b2fc7ca120bb3acd33ebf05aa89b0e73c4c5b63a3da952254a5f9d76e2d4",
+          "local_sha256": "82db84b4a3a618f7701edc8677f95a82efdfec4051a94367b8de6c72d3e33b5c"
+        },
+        "last": {
+          "receiver": 19,
+          "first": 0,
+          "last_repair": 5,
+          "last_receipt": 10,
+          "seal": 11,
+          "active_sha256": "d4a4b2fc7ca120bb3acd33ebf05aa89b0e73c4c5b63a3da952254a5f9d76e2d4",
+          "local_sha256": "1dbe157807e6e5d016b463de3cc95ee8e2e61716be2a8ada2ccf3d4eb7a14b0c"
+        }
+      }
+    },
+    "L0-41001": {
+      "manifest_sha256": "f0afd8e29dde3b3809039581416167ba750b6a530883d1e96963854720e7ae5f",
+      "files": {
+        "home.json": "778d5a830b86484f1d150270d21572c9842e98081d981b596dc65312f278811a",
+        "pass.npz": "4a9a90c625874b02cd5452f1a1005c2d0df10da991a9fb4d9c263910b7e8dd8e",
+        "versions.npz": "395f4afcfad619a677892c1dc297c2c0a4be25fac7cb0eb3c7fd369446faac3c",
+        "result.json": "af7fdc9ea3fa092056fbec0630135bc2e0dd475379e775671a8dd3f003d6fa33"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 3,
+          "last_receipt": 8,
+          "seal": 9,
+          "active_sha256": "88f0eecc748e9e19b3b956b41233a7e8e4e2b112d3b93103d97f024299070b6b",
+          "local_sha256": "e313eef620ce6ba92a43866366d24cc79364811047002d96ef1b5cf190529b4e"
+        },
+        "last": {
+          "receiver": 19,
+          "first": 0,
+          "last_repair": 3,
+          "last_receipt": 8,
+          "seal": 9,
+          "active_sha256": "88f0eecc748e9e19b3b956b41233a7e8e4e2b112d3b93103d97f024299070b6b",
+          "local_sha256": "0dcd2943d425398ffa7cd86f15fa1a8bd5a5f18e80ab617e6f26ecdb860d9b0a"
+        }
+      }
+    },
+    "L1-1802": {
+      "manifest_sha256": "6f7f3d8ba10b294d488f429c713215baeafb2ae21bd8ecf5ba74e0077393f029",
+      "files": {
+        "home.json": "5f41d4c33947a75e8f109c5dd79a283967aa9d4f4e952ef75c681b524ffaad29",
+        "pass.npz": "0ddc6da286413ecb2e836ac4cd28107780ec36ed0240693008a3191fb3fd2ff2",
+        "versions.npz": "9b4107c7d971408182ed9b187f4a6d4fbc049cda2192f9836a1544f2d491f4db",
+        "result.json": "3f2c387eceb9e16f8248c01f91487080b4b14eea029837eb0a187fe08ac0ac5a"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 61,
+          "last_receipt": 72,
+          "seal": 73,
+          "active_sha256": "7a82f8dddb58533907d3e39dc4963977d1465fd0dfe053da1085e787d2f01651",
+          "local_sha256": "e14e2463f2f4774ea5c26e6366d491525cba3b1dc120dff99cbdf9c6ce187644"
+        },
+        "last": {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 61,
+          "last_receipt": 72,
+          "seal": 73,
+          "active_sha256": "7a82f8dddb58533907d3e39dc4963977d1465fd0dfe053da1085e787d2f01651",
+          "local_sha256": "797ad7848cd15f9948ed6a0ef406ce9ea50961ecb2bba47ceb0e7e7fef43b8a6"
+        }
+      }
+    },
+    "L1-2802": {
+      "manifest_sha256": "898bd7a4f7808dd93e55c92ffd9e79d43ed157ebef291cd903b0083b52f346f4",
+      "files": {
+        "home.json": "2a49c9b3b5e5d67525ddc13630aa9e1776f09d0403277fa8c6f3522421fbddc6",
+        "pass.npz": "c7783f68fafac43c75b4c88a4d02254d255ac6a54562a5625b507f26886aa766",
+        "versions.npz": "b83087c3b93280687531039f2a410c7498bc2afd722e0500b6cc05cbf0d69bbf",
+        "result.json": "736d568fd0524cb1d753e8b6369ee6330f050784ff54d42ae2cd24029a56743f"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 3,
+          "last_receipt": 14,
+          "seal": 15,
+          "active_sha256": "c03a068f42ee6e99124688265343f8a241018025ad028053fce49d174bb3bb40",
+          "local_sha256": "2a00656ace2307fdb44b8caf90fc7961503414e495e318df85e9f8c8eb74b361"
+        },
+        "last": {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 3,
+          "last_receipt": 14,
+          "seal": 15,
+          "active_sha256": "c03a068f42ee6e99124688265343f8a241018025ad028053fce49d174bb3bb40",
+          "local_sha256": "29255addfd3848d5b3f91d79c053df1d884b5ecd81895053796bc4e9694dcb5c"
+        }
+      }
+    },
+    "L1-3802": {
+      "manifest_sha256": "c464594e134ab56ac78a7a014b10ef00bcae78bfe8fc26b12cd1fc4053c56e25",
+      "files": {
+        "home.json": "158cc1881e9dc30f55f2522ae5295d57ffc75500c72cc4f6e6ca6b4c9880ed32",
+        "pass.npz": "61ff6033e2f3f56e70e5f5b2f33eeea31a5459837b01cee61f1ce63b0e541429",
+        "versions.npz": "acaaffe548739d13d78db37b5b4d31fb13a0eda7782a16b3b3fb28ea56e14485",
+        "result.json": "b5c006809cf1ef2ca13b8155c121878d5dc9a015b11814f7da50336e9eba8b38"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 5,
+          "last_receipt": 16,
+          "seal": 17,
+          "active_sha256": "6a757a087a8ce04e48cfb88a347d37e79a06920b50c6851be0f8157732ff94e0",
+          "local_sha256": "2a68bbe1306587dd2a99d107b91716a229b963727f085e7cab923ff0e7290d0d"
+        },
+        "last": {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 5,
+          "last_receipt": 16,
+          "seal": 17,
+          "active_sha256": "6a757a087a8ce04e48cfb88a347d37e79a06920b50c6851be0f8157732ff94e0",
+          "local_sha256": "c6b69cec2dcaf5a1c62cddbba9cdb233649834e8f8fe13cae804834b9fcbfea6"
+        }
+      }
+    },
+    "L1-41002": {
+      "manifest_sha256": "bfec0214e89d8bedc144075983a422d35f4531db4f0941caa03f35768928c861",
+      "files": {
+        "home.json": "e98e69ab15826c29165271c948ced107536419bb67b9ca85606cb435eaa3286b",
+        "pass.npz": "92eeb2b3404728e402fba09c1d114f8461a7d206d3a240204a268545955c97a4",
+        "versions.npz": "e29e2551e30fa98d06e8bffd6d8d51027a9cfca4e41bc47c1985772c823142d0",
+        "result.json": "b055669275aa313c1f53b00c11e1cc497b7b529a605209aeff19397cd69c2184"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 7,
+          "last_receipt": 18,
+          "seal": 19,
+          "active_sha256": "5677e1737d1122a42e15157c20008dcb1e7639e0178984c1d7ed2ca411d903cf",
+          "local_sha256": "8f449f8944984c62a1a060a7fc894a7af4dea8f9209e56a5a6de27088557a3be"
+        },
+        "last": {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 7,
+          "last_receipt": 18,
+          "seal": 19,
+          "active_sha256": "5677e1737d1122a42e15157c20008dcb1e7639e0178984c1d7ed2ca411d903cf",
+          "local_sha256": "9581b0446d8cc1e28c1c85b1cc5d0985f40a70845e38a924e2684beb4f34ca90"
+        }
+      }
+    },
+    "L2-1803": {
+      "manifest_sha256": "11ac73d26578231d1a354f6d6d3728fb4366938a1e545fe30c89a0bae6b5d4d5",
+      "files": {
+        "home.json": "f1855113ff0709e0bc57a770409a1707e8758c89c716519945014f115fe8dc2d",
+        "pass.npz": "6f307397cc60ef50c8530a9f137c99246ac8986d4be07d2fc05b65d0c60925bd",
+        "versions.npz": "22a65fbab6fec2e96ac4a72898bc3b539234d398a6b2536e266e978893e1997f",
+        "result.json": "51b57dbbea3bfe9f6ef1c6b22b9132bd76d54e55d7aab522a564761a9ea8f097"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 65,
+          "last_receipt": 88,
+          "seal": 89,
+          "active_sha256": "4958bc6b212c9174c921280e69ba46fbffc710a026069d0d8e51bef554673cf5",
+          "local_sha256": "7dc7a776ddca8aa1f6c603be2830f2cf181ac684a5bd1f7e8e3b56646b007c13"
+        },
+        "last": {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 65,
+          "last_receipt": 86,
+          "seal": 87,
+          "active_sha256": "4958bc6b212c9174c921280e69ba46fbffc710a026069d0d8e51bef554673cf5",
+          "local_sha256": "53404238f2038b95801eefe3806c05c84bcb6545b197d95209d94ab287d8458f"
+        }
+      }
+    },
+    "L2-2803": {
+      "manifest_sha256": "f4c03a02e21df75b2e9efd5c7bede4c520205bc68cf270a5e7f414ef00747ae0",
+      "files": {
+        "home.json": "2b688388c81bd86122e4d231d602cbb7648602386dc57bc967a0f0557090792b",
+        "pass.npz": "7e1f60f054d1c8f922c8e3d17e369b2c2f0a23a3f812913d64a0562567508a1f",
+        "versions.npz": "10eb453b4eafa7d57fa344061b2645bb9f18761ad5f9eae41707309c4f8e2c93",
+        "result.json": "0c72795d45b1145d12d2b5b32deaab79ac181bc8b6d75543ae9987929faa9193"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 65,
+          "last_receipt": 88,
+          "seal": 89,
+          "active_sha256": "d478376f4e00d963b866d6756f03b2d64b33663fde8a1429b7cadb9522b316b1",
+          "local_sha256": "f52c239c1d65c071470fde7cd6013c128aa20e3371a81beafef7fe967d16e976"
+        },
+        "last": {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 65,
+          "last_receipt": 86,
+          "seal": 87,
+          "active_sha256": "d478376f4e00d963b866d6756f03b2d64b33663fde8a1429b7cadb9522b316b1",
+          "local_sha256": "c0afb835ef9a849733e6ec68680d3e5e7461fb88ef23c0d8b3e7c3fc15e647c3"
+        }
+      }
+    },
+    "L2-3803": {
+      "manifest_sha256": "11683e63054bdc206293ba2cfc5fd03213cd5046c43487a9993177a18a0f1bde",
+      "files": {
+        "home.json": "aa7dd2b73b5abc75fa6c68288cf239faac769651b0e53d1a4cc431dd836d2996",
+        "pass.npz": "bc3ad3fa7d0269f72238f0cc71d8d1901680ee45549563a97efc6d570ff15bbe",
+        "versions.npz": "0ffc1cf73cc5f32fffc62f2cd5698bd1e687f6ff4013f0b550612a9f18bccd17",
+        "result.json": "2fcf962ed5dc16aca213282b8b736157656b147ff3b01737f3b2276f142c19ae"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 134,
+          "last_receipt": 157,
+          "seal": 158,
+          "active_sha256": "e7e650db95521634698a522ceb091f955065328ec92f6ab7dd4b6bb1b4ff1673",
+          "local_sha256": "90820a39ed73f55e5ea683828e60226d502c6edc87811b2a0f70379124a74e7c"
+        },
+        "last": {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 134,
+          "last_receipt": 155,
+          "seal": 156,
+          "active_sha256": "e7e650db95521634698a522ceb091f955065328ec92f6ab7dd4b6bb1b4ff1673",
+          "local_sha256": "51dd1486a30b28a71bb5fb0ea3a67573a95bcfe5b81da37edf19a87eaebe7fbe"
+        }
+      }
+    },
+    "L2-41003": {
+      "manifest_sha256": "cd7df29bd5bab74beadc37a74f00b2679bfa3d3fe008d8566879cca990d1c919",
+      "files": {
+        "home.json": "7c35393e93c50edb3aa858f191d7bc2da803f276d6bacf233efc44c17e3550d5",
+        "pass.npz": "6ff9784f82f5f9ca1a08110ae47d2ebfdbd4da4c3b159f5d1e8a24624637e1f2",
+        "versions.npz": "1b1a0f8f58b675cbb32296415a3a9b1afef35f6172932bbc9340fd35a9450ea6",
+        "result.json": "ab74851fc40a67f811159f3c88d5c33addc64a71e4cb1515797a4726615bfdeb"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 93,
+          "last_receipt": 116,
+          "seal": 117,
+          "active_sha256": "5982ca66d41fc5773c93065dbb021076c2ab0817e7e80dd9e0d846e534c99211",
+          "local_sha256": "4124bead8df01fd678905ef5f03c1ee7c6263104737a06bcbed558350b0f67f3"
+        },
+        "last": {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 93,
+          "last_receipt": 114,
+          "seal": 115,
+          "active_sha256": "5982ca66d41fc5773c93065dbb021076c2ab0817e7e80dd9e0d846e534c99211",
+          "local_sha256": "5f3217bb665b1c562e754202dca0a176f84ab95add436356ec4af9e635815812"
+        }
+      }
+    },
+    "L3-1804": {
+      "manifest_sha256": "6ab1bb7427de80cc02afb685a51916252eeb505e809931b1df8eaef32314a904",
+      "files": {
+        "home.json": "f0f8ef29bbe2ea9878ccbb0777f1e9c2a804d0fc0d776229762240559712a645",
+        "pass.npz": "9ec9b2eb2c2aa459f44ee446667fba8a644d5fa0001409a47d94566ed681a650",
+        "versions.npz": "5687150637d2d0702b954bdf52ac17e81cb1ad95480f7b00bc075c900f8cd0cf",
+        "result.json": "4ccf8fea178e043dd14328b1475e939eeae55f5fde52f6920fe8d0b28b899cba"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 220,
+          "last_receipt": 267,
+          "seal": 268,
+          "active_sha256": "86430966d1bdbca9b6660fcb5a991511fbd424d87634d3d5781a27245027c161",
+          "local_sha256": "be252ce0d6f1819f495c7ada4c0e9437f4d97fe3062098dad6d91b66bb3b350c"
+        },
+        "last": {
+          "receiver": 1279,
+          "first": 0,
+          "last_repair": 220,
+          "last_receipt": 263,
+          "seal": 264,
+          "active_sha256": "86430966d1bdbca9b6660fcb5a991511fbd424d87634d3d5781a27245027c161",
+          "local_sha256": "47e389531f60da3596012f4880eb0dcd4b5e1ba7005a3a35a3447c5c3a2a9691"
+        }
+      }
+    },
+    "L3-2804": {
+      "manifest_sha256": "65346dd0042db9a2febe284f44158f143359b0a45436953c18113ca72ef23bd5",
+      "files": {
+        "home.json": "e7a9f7473fb61b2b2bb508f9941c73894ad6021db7dac2e2c76e3daf2dbe6d31",
+        "pass.npz": "22140f627f06f51803508977f971ab80a97dd6a2303c7e008f34e201fcfe0fb0",
+        "versions.npz": "db6cad1b4918340a894c948b6c7beb42e346e3355b0be2d3c94be4396b5cd343",
+        "result.json": "c433d6d324964a62dad9a4e55a31f539edad444b22f4d1a516cb09c320405726"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 98,
+          "last_receipt": 145,
+          "seal": 146,
+          "active_sha256": "c381519863b73842435cb5349fcd70464d0a7fa231333f215979217b4f06f924",
+          "local_sha256": "5b5cc087864a96ae084274aa333175ea4957c0a0e377077287c042ba82261062"
+        },
+        "last": {
+          "receiver": 1279,
+          "first": 0,
+          "last_repair": 98,
+          "last_receipt": 141,
+          "seal": 142,
+          "active_sha256": "c381519863b73842435cb5349fcd70464d0a7fa231333f215979217b4f06f924",
+          "local_sha256": "cdd681441f4b6928ef73bb8a81aff3d17d45a2fa3efeabf0f3d2c629c23fd009"
+        }
+      }
+    },
+    "L3-3804": {
+      "manifest_sha256": "291e2af6255aa3e7a275165791ceb5ceaa28a65182a318a1361953bea025af25",
+      "files": {
+        "home.json": "494f1adab8d31489d8f346698ab728bac1c76ea2decee41c81a07853cefa2219",
+        "pass.npz": "7945ce205b3e5cf4ef8d4f2374cfaac8fc9357a625d69eba908a6c6976b29205",
+        "versions.npz": "c1dcaf27fe34e4b60ed0b22d09bfec83ff38dc20920af7e2ed3f5cdeaf250874",
+        "result.json": "42b99aa2a621b564da499301a956a025d1cf3f2a148bffb0b355240bb415752c"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 167,
+          "last_receipt": 214,
+          "seal": 215,
+          "active_sha256": "a446096e00a5a45c48c7bebcc9a13fbd7cb560d44b4d26dc4a8b67c35cbcd320",
+          "local_sha256": "195c1ffd07a35c4f87657517a24d693fe56df3a0b7a202a791c0ba4e630e579f"
+        },
+        "last": {
+          "receiver": 1279,
+          "first": 0,
+          "last_repair": 167,
+          "last_receipt": 210,
+          "seal": 211,
+          "active_sha256": "a446096e00a5a45c48c7bebcc9a13fbd7cb560d44b4d26dc4a8b67c35cbcd320",
+          "local_sha256": "3ec6dc3fc038e76471ffe31fe1295097608a389c36a2715d56eb81c91925a575"
+        }
+      }
+    },
+    "L3-41004": {
+      "manifest_sha256": "6f99a790f2876d3a8f85d8427d2c4399da38e40ea416a3797a7498abb8c8cad7",
+      "files": {
+        "home.json": "7b06b22df316a3aa36e3b35dbb0a69a9e73448056d2a1010eae62226961bc78b",
+        "pass.npz": "47ccd7cf701a9a9c02c9e9444c77ef21bc14569b2d8ed929cb981e62a35ac09f",
+        "versions.npz": "00f8c417483f019bd5f50af6e107bdc59c16d8cb75aef494730b491ea343e242",
+        "result.json": "4826d730afba4f4d68dc287b8cff64cd634667086e6e73c462590fbe1234504e"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 388,
+          "last_receipt": 435,
+          "seal": 436,
+          "active_sha256": "054467f9a2332b0a228572dfadd6138a0af510b49afbf52dfefce218c203e047",
+          "local_sha256": "e97abf61d34d76776c0fe4e0ed5fc9d594f54dcbbfb12e3efb6928a3e17b6edc"
+        },
+        "last": {
+          "receiver": 1279,
+          "first": 0,
+          "last_repair": 388,
+          "last_receipt": 431,
+          "seal": 432,
+          "active_sha256": "054467f9a2332b0a228572dfadd6138a0af510b49afbf52dfefce218c203e047",
+          "local_sha256": "86964ff6eab0600bd74e0cca650a7050e2162dd9fdc8bb6a3400e589719be58b"
+        }
+      }
+    },
+    "L4-1805": {
+      "manifest_sha256": "a696f6b0efea5c0a99ade388c8c172d15cb16cd4ca12ad6f486cb4678a568b7c",
+      "files": {
+        "home.json": "9b6a72fe619f1a85abc6cf21ed6d30f87d0d55b60c7caa591faff99785728df9",
+        "pass.npz": "dddd2ef0f08272fa25f6c17dd46a99eea1ccc05ee5c09b788f2e3c7e520709f6",
+        "versions.npz": "8eab5668f8936d3c76dd7e2b154409a5d25d53872808f28be89b29ec14c577e9",
+        "result.json": "4b9dbb36c299eca208b5533d3f4fbec74793e0dbd82daf3585bdb5484cb6037d"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 638,
+          "last_receipt": 733,
+          "seal": 734,
+          "active_sha256": "62e65c9d4a8082eff2b086f6fd580d61dd894be48650899564f24e5977a8a5cc",
+          "local_sha256": "866651f871514b510c366ed38df2d2aa2c280b2dc1f83b784d7a35dd923e8365"
+        },
+        "last": {
+          "receiver": 5119,
+          "first": 0,
+          "last_repair": 638,
+          "last_receipt": 723,
+          "seal": 724,
+          "active_sha256": "62e65c9d4a8082eff2b086f6fd580d61dd894be48650899564f24e5977a8a5cc",
+          "local_sha256": "b61f413bc41b91ae8e1d853367498895e53d281fb603b339739cb1870294b2d9"
+        }
+      }
+    },
+    "L4-2805": {
+      "manifest_sha256": "d9bc0c26a18893bd323df14ad76b1c9d3cb321bfcee4e95ce0d1f67e8ab99b75",
+      "files": {
+        "home.json": "5bbd32f96b09cf68580ee6175788950b3ec23a5507482ef9d9cb879bd03071f6",
+        "pass.npz": "3ab8dd5d792bfbc1e8a8cf0ca008ac4fd13e1afee1792b85f0da99580d9016cd",
+        "versions.npz": "fd5f03f4d0ae8629d9f57718de93468ad00302b96f419edc3270d82f1569bd93",
+        "result.json": "4fa2aee30bf3f10120c316d079c2e28f63e847e04e6f0d9bc6e1d43f70d15d1d"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 1073,
+          "last_receipt": 1168,
+          "seal": 1169,
+          "active_sha256": "239e8c0ca5a6794b31d30a8ac2de0a045730a2e8efa7ea243e5d5c36144b190e",
+          "local_sha256": "cfa755d698f49a5766ab57b0a5ee56d90b4fc88c54b47cb1e431e1fdcbe5325e"
+        },
+        "last": {
+          "receiver": 5119,
+          "first": 0,
+          "last_repair": 1073,
+          "last_receipt": 1158,
+          "seal": 1159,
+          "active_sha256": "239e8c0ca5a6794b31d30a8ac2de0a045730a2e8efa7ea243e5d5c36144b190e",
+          "local_sha256": "0ebd6f4271385324e18e07f903228567df2a196dc05204c52af895d9d2e5e14f"
+        }
+      }
+    },
+    "L4-3805": {
+      "manifest_sha256": "686317fd7d27e725dbd87038c724f4d9edb50d7b87d6158ed307305bda36dbc7",
+      "files": {
+        "home.json": "1cf5923bb28d346ce6ec9e26ffe890dfdab866663eb079ee027614c0053ac0dc",
+        "pass.npz": "c7d51a7660b4f223646eccf839c60d0b325cdcea15981be221b375e72a821188",
+        "versions.npz": "31bf4d0960491b4284dceeca2e40087e0c747c5562fdaf3664a52044d1aaee51",
+        "result.json": "d45f88c6b12fbf3842bd6508df1b47cd2600f9c3766a5bd177d07741c1e4243c"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 2025,
+          "last_receipt": 2120,
+          "seal": 2121,
+          "active_sha256": "4d5b94642fae111c07c6d75cab7bdcf22e9e0efe96b5f241edf01d06681090e3",
+          "local_sha256": "eb2d2a4a56cf69a231a4ae42d1aac56130c6a54aa85533d85babbf21d1ac1308"
+        },
+        "last": {
+          "receiver": 5119,
+          "first": 0,
+          "last_repair": 2025,
+          "last_receipt": 2110,
+          "seal": 2111,
+          "active_sha256": "4d5b94642fae111c07c6d75cab7bdcf22e9e0efe96b5f241edf01d06681090e3",
+          "local_sha256": "c3a0e9638ec0d29c7f935c4fc7525079833f59c6d9245ee340895e221067e105"
+        }
+      }
+    },
+    "L4-41005": {
+      "manifest_sha256": "7cf01c1d06f2c94338fa7b06cccd2e67a812e8b623d3cba4db2c4e695b0d5995",
+      "files": {
+        "home.json": "6da9e9f1a9c8b40b8fddd4163a4928add6055d0ac1129bf5bfd4b7c2aaaffa75",
+        "pass.npz": "d509608ed0f6d8c35374892b36f6f0615287746b2a9b970c1333de398543697d",
+        "versions.npz": "5684b806422a63a4f948885cd4ec76906bbe063747b2fb14d8e4b4a28867f5cf",
+        "result.json": "65384d4ba68a9d8021cee46dafff29eccaa58eab309f8a2bddaf23ca1c3c4d21"
+      },
+      "receipts": {
+        "first": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 1218,
+          "last_receipt": 1313,
+          "seal": 1314,
+          "active_sha256": "3d9cafd2e8dd510765999270719d957f4a34d1ec5dabd32ed90b7ecc8429451d",
+          "local_sha256": "0b3ca2106e49ca9a644ce308be03ce03bad3c6b8ca313fa4c78b84edebb1f731"
+        },
+        "last": {
+          "receiver": 5119,
+          "first": 0,
+          "last_repair": 1218,
+          "last_receipt": 1303,
+          "seal": 1304,
+          "active_sha256": "3d9cafd2e8dd510765999270719d957f4a34d1ec5dabd32ed90b7ecc8429451d",
+          "local_sha256": "fdebe62bbc7a966fac1b691c67d4151b126b54c836f141735e0a83f3f0011caf"
+        }
+      }
+    }
+  },
+  "spheres": [
+    {
+      "run": "L0-1801",
+      "level": 0,
+      "seed": 1801,
+      "homes": 20,
+      "passes": 6,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 6,
+        "last_receipt": 11,
+        "seal": 12,
+        "active_sha256": "a58f962651d14245795fef10c6438e732cda5dc5c0162a805f382b5cbe1f0ea2",
+        "local_sha256": "d3de6451faef875e573d8ef5f313e1e47597a7c5a9481bf09c9846dbea50fdad"
+      },
+      "cells": {
+        "R0J0": 131,
+        "R0J1": 0,
+        "R1J0": 30,
+        "R1J1": 19
+      },
+      "comparisons": 180,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 49,
+        "reversed": 19,
+        "share": 0.3877551020408163,
+        "wilson95": [
+          0.2642901171173567,
+          0.5275400055647955
+        ],
+        "exact95": [
+          0.25197448279077617,
+          0.5376145090797704
+        ],
+        "z": -1.5714285714285714,
+        "p_two_sided": 0.15240777196147803
+      },
+      "identity": {
+        "q": [
+          0.8944444444444445,
+          0.10555555555555556
+        ],
+        "m": [
+          0.18633540372670807,
+          1.0
+        ],
+        "c0": 0.16666666666666666,
+        "c1": 0.10555555555555556,
+        "c0_wilson95": [
+          0.11931179926281879,
+          0.2279518660182566
+        ],
+        "c1_wilson95": [
+          0.06862299432957421,
+          0.1589723429196983
+        ],
+        "left_at_q": 1.8399728561581583,
+        "right_with_c0": 1.791759469228055,
+        "right_with_c1": 2.2485178717237697,
+        "right_with_fair_c": 1.9942837333395291,
+        "left_minus_fair_right": -0.15431087718137082,
+        "left_minus_fair_right_95": [
+          -0.3125706447082519,
+          0.04081912271667121
+        ],
+        "defect": 0.4567584024957149,
+        "defect_95": [
+          -0.11027162692051032,
+          1.0237884319119401
+        ],
+        "ceiling": 1.8510760463844746,
+        "ceiling_minus_left": 0.01110319022631634,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.04708237621271283
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            21,
+            6
+          ],
+          [
+            28,
+            13
+          ]
+        ],
+        "kind": [
+          [
+            36,
+            15
+          ],
+          [
+            13,
+            4
+          ]
+        ],
+        "slot": [
+          [
+            20,
+            7
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            14,
+            6
+          ]
+        ],
+        "previous_split": [
+          [
+            12,
+            4
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            25,
+            11
+          ]
+        ],
+        "previous_close": [
+          [
+            12,
+            4
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            22,
+            7
+          ]
+        ],
+        "neighbours": [
+          [
+            21,
+            7
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "pass": [
+          [
+            12,
+            4
+          ],
+          [
+            37,
+            15
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L0-2801",
+      "level": 0,
+      "seed": 2801,
+      "homes": 20,
+      "passes": 2,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 2,
+        "last_receipt": 7,
+        "seal": 8,
+        "active_sha256": "f657fbdb2bdda887f94a111228fb0f35b90aefe667f04309cdc04e83c3970621",
+        "local_sha256": "1d29c7ee8a5ee00e55d004243cf6209fe735d6d21da866c61eed4eeec8c351a6"
+      },
+      "cells": {
+        "R0J0": 37,
+        "R0J1": 0,
+        "R1J0": 9,
+        "R1J1": 14
+      },
+      "comparisons": 60,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 23,
+        "reversed": 14,
+        "share": 0.6086956521739131,
+        "wilson95": [
+          0.40785522391381707,
+          0.7784237720752205
+        ],
+        "exact95": [
+          0.3854189573888496,
+          0.8029235760309856
+        ],
+        "z": 1.0425720702853738,
+        "p_two_sided": 0.4048728942871094
+      },
+      "identity": {
+        "q": [
+          0.7666666666666667,
+          0.23333333333333334
+        ],
+        "m": [
+          0.1956521739130435,
+          1.0
+        ],
+        "c0": 0.15000000000000002,
+        "c1": 0.23333333333333334,
+        "c0_wilson95": [
+          0.08097440580167743,
+          0.2611458906977855
+        ],
+        "c1_wilson95": [
+          0.1443956173664283,
+          0.3543627037760196
+        ],
+        "left_at_q": 1.7940256760207722,
+        "right_with_c0": 1.897119984885881,
+        "right_with_c1": 1.455287232606842,
+        "right_with_fair_c": 1.6519975268528961,
+        "left_minus_fair_right": 0.1420281491678761,
+        "left_minus_fair_right_95": [
+          -0.11085174982095447,
+          0.43890581568008935
+        ],
+        "defect": -0.4418327522790392,
+        "defect_95": [
+          -1.2565043956593371,
+          0.372838891101259
+        ],
+        "ceiling": 1.8101086078962514,
+        "ceiling_minus_left": 0.016082931875479156,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.13482616517578494
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            11,
+            7
+          ],
+          [
+            12,
+            7
+          ]
+        ],
+        "kind": [
+          [
+            12,
+            7
+          ],
+          [
+            11,
+            7
+          ]
+        ],
+        "slot": [
+          [
+            2,
+            1
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            7,
+            5
+          ]
+        ],
+        "previous_split": [
+          [
+            14,
+            10
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "previous_close": [
+          [
+            14,
+            10
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "neighbours": [
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            15,
+            10
+          ]
+        ],
+        "pass": [
+          [
+            14,
+            10
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L0-3801",
+      "level": 0,
+      "seed": 3801,
+      "homes": 20,
+      "passes": 5,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 5,
+        "last_receipt": 10,
+        "seal": 11,
+        "active_sha256": "d4a4b2fc7ca120bb3acd33ebf05aa89b0e73c4c5b63a3da952254a5f9d76e2d4",
+        "local_sha256": "82db84b4a3a618f7701edc8677f95a82efdfec4051a94367b8de6c72d3e33b5c"
+      },
+      "cells": {
+        "R0J0": 88,
+        "R0J1": 0,
+        "R1J0": 31,
+        "R1J1": 31
+      },
+      "comparisons": 150,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 62,
+        "reversed": 31,
+        "share": 0.5,
+        "wilson95": [
+          0.3792274119456608,
+          0.6207725880543392
+        ],
+        "exact95": [
+          0.370243724672915,
+          0.629756275327085
+        ],
+        "z": 0.0,
+        "p_two_sided": 1.0
+      },
+      "identity": {
+        "q": [
+          0.7933333333333333,
+          0.20666666666666667
+        ],
+        "m": [
+          0.2605042016806723,
+          1.0
+        ],
+        "c0": 0.2066666666666667,
+        "c1": 0.20666666666666667,
+        "c0_wilson95": [
+          0.1495889415499601,
+          0.27839360181264483
+        ],
+        "c1_wilson95": [
+          0.1495889415499601,
+          0.27839360181264483
+        ],
+        "left_at_q": 1.5766480896111092,
+        "right_with_c0": 1.5766480896111095,
+        "right_with_c1": 1.5766480896111095,
+        "right_with_fair_c": 1.5766480896111095,
+        "left_minus_fair_right": -2.220446049250313e-16,
+        "left_minus_fair_right_95": [
+          -0.139107121942039,
+          0.15001908122562058
+        ],
+        "defect": 0.0,
+        "defect_95": [
+          -0.49282875539941956,
+          0.4928287553994194
+        ],
+        "ceiling": 1.5766480896111092,
+        "ceiling_minus_left": 0.0,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.021271681274348087
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            33,
+            16
+          ],
+          [
+            29,
+            15
+          ]
+        ],
+        "kind": [
+          [
+            36,
+            19
+          ],
+          [
+            26,
+            12
+          ]
+        ],
+        "slot": [
+          [
+            26,
+            13
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            23,
+            11
+          ]
+        ],
+        "previous_split": [
+          [
+            17,
+            5
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            33,
+            19
+          ]
+        ],
+        "previous_close": [
+          [
+            17,
+            5
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            21,
+            11
+          ]
+        ],
+        "neighbours": [
+          [
+            19,
+            12
+          ],
+          [
+            18,
+            9
+          ],
+          [
+            25,
+            10
+          ]
+        ],
+        "pass": [
+          [
+            17,
+            5
+          ],
+          [
+            45,
+            26
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L0-41001",
+      "level": 0,
+      "seed": 41001,
+      "homes": 20,
+      "passes": 3,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 3,
+        "last_receipt": 8,
+        "seal": 9,
+        "active_sha256": "88f0eecc748e9e19b3b956b41233a7e8e4e2b112d3b93103d97f024299070b6b",
+        "local_sha256": "e313eef620ce6ba92a43866366d24cc79364811047002d96ef1b5cf190529b4e"
+      },
+      "cells": {
+        "R0J0": 59,
+        "R0J1": 0,
+        "R1J0": 13,
+        "R1J1": 18
+      },
+      "comparisons": 90,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 31,
+        "reversed": 18,
+        "share": 0.5806451612903226,
+        "wilson95": [
+          0.40766262495369715,
+          0.7358445693268776
+        ],
+        "exact95": [
+          0.39075922249209244,
+          0.7545240492613484
+        ],
+        "z": 0.8980265101338746,
+        "p_two_sided": 0.47312965989112854
+      },
+      "identity": {
+        "q": [
+          0.8,
+          0.2
+        ],
+        "m": [
+          0.18055555555555555,
+          1.0
+        ],
+        "c0": 0.14444444444444446,
+        "c1": 0.2,
+        "c0_wilson95": [
+          0.08639988786660785,
+          0.23159877920135785
+        ],
+        "c1_wilson95": [
+          0.13042401182717062,
+          0.2941373635114255
+        ],
+        "left_at_q": 1.8697758327818028,
+        "right_with_c0": 1.9348603128687283,
+        "right_with_c1": 1.6094379124341003,
+        "right_with_fair_c": 1.7589696464050641,
+        "left_minus_fair_right": 0.11080618637673867,
+        "left_minus_fair_right_95": [
+          -0.11700331059006941,
+          0.37840788867947106
+        ],
+        "defect": -0.325422400434628,
+        "defect_95": [
+          -1.0244812309975886,
+          0.3736364301283333
+        ],
+        "ceiling": 1.8777018990287797,
+        "ceiling_minus_left": 0.007926066246976893,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.08236349251627084
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            15,
+            10
+          ],
+          [
+            16,
+            8
+          ]
+        ],
+        "kind": [
+          [
+            13,
+            9
+          ],
+          [
+            18,
+            9
+          ]
+        ],
+        "slot": [
+          [
+            9,
+            5
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            10,
+            7
+          ]
+        ],
+        "previous_split": [
+          [
+            18,
+            14
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            8,
+            3
+          ]
+        ],
+        "previous_close": [
+          [
+            18,
+            14
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "neighbours": [
+          [
+            10,
+            5
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "pass": [
+          [
+            18,
+            14
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L1-1802",
+      "level": 1,
+      "seed": 1802,
+      "homes": 80,
+      "passes": 61,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 61,
+        "last_receipt": 72,
+        "seal": 73,
+        "active_sha256": "7a82f8dddb58533907d3e39dc4963977d1465fd0dfe053da1085e787d2f01651",
+        "local_sha256": "e14e2463f2f4774ea5c26e6366d491525cba3b1dc120dff99cbdf9c6ce187644"
+      },
+      "cells": {
+        "R0J0": 6538,
+        "R0J1": 0,
+        "R1J0": 382,
+        "R1J1": 400
+      },
+      "comparisons": 7320,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 782,
+        "reversed": 400,
+        "share": 0.5115089514066496,
+        "wilson95": [
+          0.47650358268543136,
+          0.5464018008343088
+        ],
+        "exact95": [
+          0.4758477470947734,
+          0.5470830816953927
+        ],
+        "z": 0.6436786858669364,
+        "p_two_sided": 0.5432685266726719
+      },
+      "identity": {
+        "q": [
+          0.9453551912568307,
+          0.0546448087431694
+        ],
+        "m": [
+          0.055202312138728324,
+          1.0
+        ],
+        "c0": 0.05218579234972678,
+        "c1": 0.0546448087431694,
+        "c0_wilson95": [
+          0.047321763599096366,
+          0.05751959091929242
+        ],
+        "c1_wilson95": [
+          0.04966780731943777,
+          0.06008900040781893
+        ],
+        "left_at_q": 2.950428936135591,
+        "right_with_c0": 2.952944998348782,
+        "right_with_c1": 2.9069010598473755,
+        "right_with_fair_c": 2.9296580469699913,
+        "left_minus_fair_right": 0.02077088916559955,
+        "left_minus_fair_right_95": [
+          -0.041134205745968266,
+          0.08653070675169605
+        ],
+        "defect": -0.046043938501406846,
+        "defect_95": [
+          -0.18614282175557775,
+          0.09405494475276392
+        ],
+        "ceiling": 2.950482953609007,
+        "ceiling_minus_left": 5.40174734160459e-05,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.0009018712197197409
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            387,
+            193
+          ],
+          [
+            395,
+            207
+          ]
+        ],
+        "kind": [
+          [
+            387,
+            196
+          ],
+          [
+            395,
+            204
+          ]
+        ],
+        "slot": [
+          [
+            254,
+            137
+          ],
+          [
+            263,
+            122
+          ],
+          [
+            265,
+            141
+          ]
+        ],
+        "previous_split": [
+          [
+            48,
+            22
+          ],
+          [
+            295,
+            150
+          ],
+          [
+            439,
+            228
+          ]
+        ],
+        "previous_close": [
+          [
+            48,
+            22
+          ],
+          [
+            369,
+            195
+          ],
+          [
+            365,
+            183
+          ]
+        ],
+        "neighbours": [
+          [
+            474,
+            248
+          ],
+          [
+            254,
+            124
+          ],
+          [
+            54,
+            28
+          ]
+        ],
+        "pass": [
+          [
+            48,
+            22
+          ],
+          [
+            246,
+            128
+          ],
+          [
+            488,
+            250
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L1-2802",
+      "level": 1,
+      "seed": 2802,
+      "homes": 80,
+      "passes": 3,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 3,
+        "last_receipt": 14,
+        "seal": 15,
+        "active_sha256": "c03a068f42ee6e99124688265343f8a241018025ad028053fce49d174bb3bb40",
+        "local_sha256": "2a00656ace2307fdb44b8caf90fc7961503414e495e318df85e9f8c8eb74b361"
+      },
+      "cells": {
+        "R0J0": 250,
+        "R0J1": 0,
+        "R1J0": 51,
+        "R1J1": 59
+      },
+      "comparisons": 360,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 110,
+        "reversed": 59,
+        "share": 0.5363636363636364,
+        "wilson95": [
+          0.4435239791327419,
+          0.6267491892092099
+        ],
+        "exact95": [
+          0.4387577606816686,
+          0.6319627092620955
+        ],
+        "z": 0.7627700713964739,
+        "p_two_sided": 0.5046848075879904
+      },
+      "identity": {
+        "q": [
+          0.8361111111111111,
+          0.1638888888888889
+        ],
+        "m": [
+          0.16943521594684385,
+          1.0
+        ],
+        "c0": 0.14166666666666666,
+        "c1": 0.1638888888888889,
+        "c0_wilson95": [
+          0.10942020801072037,
+          0.18147973275950996
+        ],
+        "c1_wilson95": [
+          0.12923604431109376,
+          0.2056390939307502
+        ],
+        "left_at_q": 1.9303978518933236,
+        "right_with_c0": 1.9542783987258299,
+        "right_with_c1": 1.8085665875444363,
+        "right_with_fair_c": 1.8787708462176846,
+        "left_minus_fair_right": 0.05162700567563894,
+        "left_minus_fair_right_95": [
+          -0.07626998411579988,
+          0.1931003665350457
+        ],
+        "defect": -0.14571181118139365,
+        "defect_95": [
+          -0.5182958347316404,
+          0.22687221236885305
+        ],
+        "ceiling": 1.9318055428737713,
+        "ceiling_minus_left": 0.0014076909804476845,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.01863492333998673
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            46,
+            27
+          ],
+          [
+            64,
+            32
+          ]
+        ],
+        "kind": [
+          [
+            23,
+            15
+          ],
+          [
+            87,
+            44
+          ]
+        ],
+        "slot": [
+          [
+            41,
+            20
+          ],
+          [
+            38,
+            20
+          ],
+          [
+            31,
+            19
+          ]
+        ],
+        "previous_split": [
+          [
+            44,
+            26
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            47,
+            26
+          ]
+        ],
+        "previous_close": [
+          [
+            44,
+            26
+          ],
+          [
+            32,
+            15
+          ],
+          [
+            34,
+            18
+          ]
+        ],
+        "neighbours": [
+          [
+            33,
+            16
+          ],
+          [
+            45,
+            27
+          ],
+          [
+            32,
+            16
+          ]
+        ],
+        "pass": [
+          [
+            44,
+            26
+          ],
+          [
+            66,
+            33
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L1-3802",
+      "level": 1,
+      "seed": 3802,
+      "homes": 80,
+      "passes": 5,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 5,
+        "last_receipt": 16,
+        "seal": 17,
+        "active_sha256": "6a757a087a8ce04e48cfb88a347d37e79a06920b50c6851be0f8157732ff94e0",
+        "local_sha256": "2a68bbe1306587dd2a99d107b91716a229b963727f085e7cab923ff0e7290d0d"
+      },
+      "cells": {
+        "R0J0": 427,
+        "R0J1": 0,
+        "R1J0": 91,
+        "R1J1": 82
+      },
+      "comparisons": 600,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 173,
+        "reversed": 82,
+        "share": 0.47398843930635837,
+        "wilson95": [
+          0.400958129905572,
+          0.54814882691316
+        ],
+        "exact95": [
+          0.39771113844720574,
+          0.5511722308639491
+        ],
+        "z": -0.684257329142735,
+        "p_two_sided": 0.5431598394773466
+      },
+      "identity": {
+        "q": [
+          0.8633333333333333,
+          0.13666666666666666
+        ],
+        "m": [
+          0.17567567567567569,
+          1.0
+        ],
+        "c0": 0.15166666666666667,
+        "c1": 0.13666666666666666,
+        "c0_wilson95": [
+          0.12518715753167084,
+          0.18257816084120734
+        ],
+        "c1_wilson95": [
+          0.11148349091700603,
+          0.16647267848628317
+        ],
+        "left_at_q": 1.9003026507971512,
+        "right_with_c0": 1.8860701486992963,
+        "right_with_c1": 1.9902104079518934,
+        "right_with_fair_c": 1.9367852412783126,
+        "left_minus_fair_right": -0.036482590481161425,
+        "left_minus_fair_right_95": [
+          -0.13430909463171958,
+          0.0707210104565521
+        ],
+        "defect": 0.10414025925259701,
+        "defect_95": [
+          -0.193193969503604,
+          0.40147448800879837
+        ],
+        "ceiling": 1.900958761193047,
+        "ceiling_minus_left": 0.0006561103958957482,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.009128388124530984
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            90,
+            43
+          ],
+          [
+            83,
+            39
+          ]
+        ],
+        "kind": [
+          [
+            158,
+            76
+          ],
+          [
+            15,
+            6
+          ]
+        ],
+        "slot": [
+          [
+            49,
+            25
+          ],
+          [
+            57,
+            25
+          ],
+          [
+            67,
+            32
+          ]
+        ],
+        "previous_split": [
+          [
+            33,
+            19
+          ],
+          [
+            55,
+            24
+          ],
+          [
+            85,
+            39
+          ]
+        ],
+        "previous_close": [
+          [
+            33,
+            19
+          ],
+          [
+            66,
+            32
+          ],
+          [
+            74,
+            31
+          ]
+        ],
+        "neighbours": [
+          [
+            57,
+            23
+          ],
+          [
+            73,
+            38
+          ],
+          [
+            43,
+            21
+          ]
+        ],
+        "pass": [
+          [
+            33,
+            19
+          ],
+          [
+            140,
+            63
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L1-41002",
+      "level": 1,
+      "seed": 41002,
+      "homes": 80,
+      "passes": 7,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 7,
+        "last_receipt": 18,
+        "seal": 19,
+        "active_sha256": "5677e1737d1122a42e15157c20008dcb1e7639e0178984c1d7ed2ca411d903cf",
+        "local_sha256": "8f449f8944984c62a1a060a7fc894a7af4dea8f9209e56a5a6de27088557a3be"
+      },
+      "cells": {
+        "R0J0": 616,
+        "R0J1": 0,
+        "R1J0": 115,
+        "R1J1": 109
+      },
+      "comparisons": 840,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 224,
+        "reversed": 109,
+        "share": 0.48660714285714285,
+        "wilson95": [
+          0.42193238200413985,
+          0.5517335169457003
+        ],
+        "exact95": [
+          0.41948119447609356,
+          0.5540921944972766
+        ],
+        "z": -0.4008918628686366,
+        "p_two_sided": 0.7384057149811345
+      },
+      "identity": {
+        "q": [
+          0.8702380952380953,
+          0.12976190476190477
+        ],
+        "m": [
+          0.1573187414500684,
+          1.0
+        ],
+        "c0": 0.13690476190476192,
+        "c1": 0.12976190476190477,
+        "c0_wilson95": [
+          0.11530590410636707,
+          0.1618094904696448
+        ],
+        "c1_wilson95": [
+          0.10871172815998645,
+          0.15418298565358632
+        ],
+        "left_at_q": 1.9954229573177016,
+        "right_with_c0": 1.988469763474109,
+        "right_with_c1": 2.0420540096082154,
+        "right_with_fair_c": 2.0149030205422647,
+        "left_minus_fair_right": -0.019480063224563082,
+        "left_minus_fair_right_95": [
+          -0.10965778169361418,
+          0.07866487598799621
+        ],
+        "defect": 0.05358424613410626,
+        "defect_95": [
+          -0.2076772867340453,
+          0.314845779002258
+        ],
+        "ceiling": 1.9955872312429732,
+        "ceiling_minus_left": 0.00016427392527162965,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.005367646636314394
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            114,
+            57
+          ],
+          [
+            110,
+            52
+          ]
+        ],
+        "kind": [
+          [
+            44,
+            24
+          ],
+          [
+            180,
+            85
+          ]
+        ],
+        "slot": [
+          [
+            72,
+            31
+          ],
+          [
+            92,
+            43
+          ],
+          [
+            60,
+            35
+          ]
+        ],
+        "previous_split": [
+          [
+            44,
+            23
+          ],
+          [
+            73,
+            31
+          ],
+          [
+            107,
+            55
+          ]
+        ],
+        "previous_close": [
+          [
+            44,
+            23
+          ],
+          [
+            83,
+            39
+          ],
+          [
+            97,
+            47
+          ]
+        ],
+        "neighbours": [
+          [
+            103,
+            59
+          ],
+          [
+            97,
+            38
+          ],
+          [
+            24,
+            12
+          ]
+        ],
+        "pass": [
+          [
+            44,
+            23
+          ],
+          [
+            180,
+            86
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L2-1803",
+      "level": 2,
+      "seed": 1803,
+      "homes": 320,
+      "passes": 65,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 65,
+        "last_receipt": 88,
+        "seal": 89,
+        "active_sha256": "4958bc6b212c9174c921280e69ba46fbffc710a026069d0d8e51bef554673cf5",
+        "local_sha256": "7dc7a776ddca8aa1f6c603be2830f2cf181ac684a5bd1f7e8e3b56646b007c13"
+      },
+      "cells": {
+        "R0J0": 28538,
+        "R0J1": 0,
+        "R1J0": 1364,
+        "R1J1": 1298
+      },
+      "comparisons": 31200,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 2662,
+        "reversed": 1298,
+        "share": 0.48760330578512395,
+        "wilson95": [
+          0.4686467888579212,
+          0.5065955498109369
+        ],
+        "exact95": [
+          0.46844989866030656,
+          0.5067840071801895
+        ],
+        "z": -1.2792042981336627,
+        "p_two_sided": 0.20772508143319404
+      },
+      "identity": {
+        "q": [
+          0.9583974358974359,
+          0.041602564102564105
+        ],
+        "m": [
+          0.04561567788107819,
+          1.0
+        ],
+        "c0": 0.04371794871794872,
+        "c1": 0.041602564102564105,
+        "c0_wilson95": [
+          0.04150477848558709,
+          0.046043463368732995
+        ],
+        "c1_wilson95": [
+          0.03944275173476008,
+          0.04387524173254014
+        ],
+        "left_at_q": 3.132059895317208,
+        "right_with_c0": 3.129996535394166,
+        "right_with_c1": 3.1795934765335385,
+        "right_with_fair_c": 3.154487555402462,
+        "left_minus_fair_right": -0.022427660085253986,
+        "left_minus_fair_right_95": [
+          -0.055797638780684,
+          0.012138491196119983
+        ],
+        "defect": 0.049596941139372186,
+        "defect_95": [
+          -0.026383729616013284,
+          0.12557761189475777
+        ],
+        "ceiling": 3.1321096857338624,
+        "ceiling_minus_left": 4.9790416654538205e-05,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.00031463896633709965
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            1319,
+            644
+          ],
+          [
+            1343,
+            654
+          ]
+        ],
+        "kind": [
+          [
+            1902,
+            951
+          ],
+          [
+            760,
+            347
+          ]
+        ],
+        "slot": [
+          [
+            872,
+            406
+          ],
+          [
+            920,
+            464
+          ],
+          [
+            870,
+            428
+          ]
+        ],
+        "previous_split": [
+          [
+            190,
+            87
+          ],
+          [
+            911,
+            447
+          ],
+          [
+            1561,
+            764
+          ]
+        ],
+        "previous_close": [
+          [
+            190,
+            87
+          ],
+          [
+            1248,
+            612
+          ],
+          [
+            1224,
+            599
+          ]
+        ],
+        "neighbours": [
+          [
+            1523,
+            730
+          ],
+          [
+            917,
+            466
+          ],
+          [
+            222,
+            102
+          ]
+        ],
+        "pass": [
+          [
+            190,
+            87
+          ],
+          [
+            825,
+            405
+          ],
+          [
+            1647,
+            806
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L2-2803",
+      "level": 2,
+      "seed": 2803,
+      "homes": 320,
+      "passes": 65,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 65,
+        "last_receipt": 88,
+        "seal": 89,
+        "active_sha256": "d478376f4e00d963b866d6756f03b2d64b33663fde8a1429b7cadb9522b316b1",
+        "local_sha256": "f52c239c1d65c071470fde7cd6013c128aa20e3371a81beafef7fe967d16e976"
+      },
+      "cells": {
+        "R0J0": 28241,
+        "R0J1": 0,
+        "R1J0": 1477,
+        "R1J1": 1482
+      },
+      "comparisons": 31200,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 2959,
+        "reversed": 1482,
+        "share": 0.5008448800270362,
+        "wilson95": [
+          0.482840022334708,
+          0.5188475468685358
+        ],
+        "exact95": [
+          0.48266715521870407,
+          0.51902093236343
+        ],
+        "z": 0.09191735565366102,
+        "p_two_sided": 0.9413829208710838
+      },
+      "identity": {
+        "q": [
+          0.9525,
+          0.0475
+        ],
+        "m": [
+          0.049700518204455216,
+          1.0
+        ],
+        "c0": 0.04733974358974359,
+        "c1": 0.0475,
+        "c0_wilson95": [
+          0.04503853573014946,
+          0.04975240412012889
+        ],
+        "c1_wilson95": [
+          0.04519498755407802,
+          0.049916425658853354
+        ],
+        "left_at_q": 3.050244563908273,
+        "right_with_c0": 3.0504050912661937,
+        "right_with_c1": 3.0470255679415414,
+        "right_with_fair_c": 3.0487139019573095,
+        "left_minus_fair_right": 0.0015306619509636299,
+        "left_minus_fair_right_95": [
+          -0.03059973993997067,
+          0.03471241684861548
+        ],
+        "defect": -0.0033795233246523724,
+        "defect_95": [
+          -0.07542592575854587,
+          0.06866687910924112
+        ],
+        "ceiling": 3.0502448220135068,
+        "ceiling_minus_left": 2.5810523363034577e-07,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.00013011272542362562
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            1494,
+            746
+          ],
+          [
+            1465,
+            736
+          ]
+        ],
+        "kind": [
+          [
+            2207,
+            1093
+          ],
+          [
+            752,
+            389
+          ]
+        ],
+        "slot": [
+          [
+            962,
+            470
+          ],
+          [
+            1017,
+            520
+          ],
+          [
+            980,
+            492
+          ]
+        ],
+        "previous_split": [
+          [
+            179,
+            89
+          ],
+          [
+            1049,
+            545
+          ],
+          [
+            1731,
+            848
+          ]
+        ],
+        "previous_close": [
+          [
+            179,
+            89
+          ],
+          [
+            1361,
+            703
+          ],
+          [
+            1419,
+            690
+          ]
+        ],
+        "neighbours": [
+          [
+            1751,
+            870
+          ],
+          [
+            1002,
+            496
+          ],
+          [
+            206,
+            116
+          ]
+        ],
+        "pass": [
+          [
+            179,
+            89
+          ],
+          [
+            794,
+            395
+          ],
+          [
+            1986,
+            998
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L2-3803",
+      "level": 2,
+      "seed": 3803,
+      "homes": 320,
+      "passes": 134,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 134,
+        "last_receipt": 157,
+        "seal": 158,
+        "active_sha256": "e7e650db95521634698a522ceb091f955065328ec92f6ab7dd4b6bb1b4ff1673",
+        "local_sha256": "90820a39ed73f55e5ea683828e60226d502c6edc87811b2a0f70379124a74e7c"
+      },
+      "cells": {
+        "R0J0": 59867,
+        "R0J1": 0,
+        "R1J0": 2231,
+        "R1J1": 2222
+      },
+      "comparisons": 64320,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 4453,
+        "reversed": 2222,
+        "share": 0.4989894453177633,
+        "wilson95": [
+          0.4843110748076856,
+          0.513669557870601
+        ],
+        "exact95": [
+          0.4841963168391826,
+          0.5137839002987816
+        ],
+        "z": -0.13487024979683437,
+        "p_two_sided": 0.9045762635144033
+      },
+      "identity": {
+        "q": [
+          0.9654539800995025,
+          0.034546019900497514
+        ],
+        "m": [
+          0.03592708299784212,
+          1.0
+        ],
+        "c0": 0.03468594527363184,
+        "c1": 0.034546019900497514,
+        "c0_wilson95": [
+          0.033299383673386605,
+          0.03612808454894693
+        ],
+        "c1_wilson95": [
+          0.03316221880558686,
+          0.035985415383334295
+        ],
+        "left_at_q": 3.3615603521791093,
+        "right_with_c0": 3.3614207094203152,
+        "right_with_c1": 3.3654629336532724,
+        "right_with_fair_c": 3.363439779091091,
+        "left_minus_fair_right": -0.0018794269119815077,
+        "left_minus_fair_right_95": [
+          -0.02879074956793115,
+          0.02577481224938971
+        ],
+        "defect": 0.004042224232957293,
+        "defect_95": [
+          -0.05469186026156058,
+          0.06277630872747503
+        ],
+        "ceiling": 3.361560625004808,
+        "ceiling_minus_left": 2.728256984774191e-07,
+        "ceiling_minus_left_95": [
+          0.0,
+          6.511655893337576e-05
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            2176,
+            1118
+          ],
+          [
+            2277,
+            1104
+          ]
+        ],
+        "kind": [
+          [
+            2822,
+            1423
+          ],
+          [
+            1631,
+            799
+          ]
+        ],
+        "slot": [
+          [
+            1397,
+            700
+          ],
+          [
+            1489,
+            748
+          ],
+          [
+            1567,
+            774
+          ]
+        ],
+        "previous_split": [
+          [
+            180,
+            78
+          ],
+          [
+            1571,
+            775
+          ],
+          [
+            2702,
+            1369
+          ]
+        ],
+        "previous_close": [
+          [
+            180,
+            78
+          ],
+          [
+            2115,
+            1067
+          ],
+          [
+            2158,
+            1077
+          ]
+        ],
+        "neighbours": [
+          [
+            2747,
+            1363
+          ],
+          [
+            1412,
+            727
+          ],
+          [
+            294,
+            132
+          ]
+        ],
+        "pass": [
+          [
+            180,
+            78
+          ],
+          [
+            878,
+            419
+          ],
+          [
+            2882,
+            1474
+          ],
+          [
+            513,
+            251
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L2-41003",
+      "level": 2,
+      "seed": 41003,
+      "homes": 320,
+      "passes": 93,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 93,
+        "last_receipt": 116,
+        "seal": 117,
+        "active_sha256": "5982ca66d41fc5773c93065dbb021076c2ab0817e7e80dd9e0d846e534c99211",
+        "local_sha256": "4124bead8df01fd678905ef5f03c1ee7c6263104737a06bcbed558350b0f67f3"
+      },
+      "cells": {
+        "R0J0": 41951,
+        "R0J1": 0,
+        "R1J0": 1310,
+        "R1J1": 1379
+      },
+      "comparisons": 44640,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 2689,
+        "reversed": 1379,
+        "share": 0.5128300483451097,
+        "wilson95": [
+          0.4939331415098221,
+          0.5316903499044173
+        ],
+        "exact95": [
+          0.4937467469326586,
+          0.5318853866386475
+        ],
+        "z": 1.330618905481633,
+        "p_two_sided": 0.18973488103160563
+      },
+      "identity": {
+        "q": [
+          0.9691084229390681,
+          0.0308915770609319
+        ],
+        "m": [
+          0.03028131573472643,
+          1.0
+        ],
+        "c0": 0.029345878136200716,
+        "c1": 0.0308915770609319,
+        "c0_wilson95": [
+          0.02782028042573231,
+          0.030952472390373704
+        ],
+        "c1_wilson95": [
+          0.02932644036536964,
+          0.03253744429536696
+        ],
+        "left_at_q": 3.527017471058387,
+        "right_with_c0": 3.5286031808599954,
+        "right_with_c1": 3.477271719261891,
+        "right_with_fair_c": 3.502608121346273,
+        "left_minus_fair_right": 0.024409349712113837,
+        "left_minus_fair_right_95": [
+          -0.011338622454793779,
+          0.06141305359269822
+        ],
+        "defect": -0.05133146159810456,
+        "defect_95": [
+          -0.12693154820334504,
+          0.0242686250071358
+        ],
+        "ceiling": 3.5270562861102652,
+        "ceiling_minus_left": 3.881505187841583e-05,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.00024012338081425
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            1346,
+            692
+          ],
+          [
+            1343,
+            687
+          ]
+        ],
+        "kind": [
+          [
+            1230,
+            610
+          ],
+          [
+            1459,
+            769
+          ]
+        ],
+        "slot": [
+          [
+            926,
+            475
+          ],
+          [
+            913,
+            473
+          ],
+          [
+            850,
+            431
+          ]
+        ],
+        "previous_split": [
+          [
+            212,
+            112
+          ],
+          [
+            930,
+            461
+          ],
+          [
+            1547,
+            806
+          ]
+        ],
+        "previous_close": [
+          [
+            212,
+            112
+          ],
+          [
+            1243,
+            624
+          ],
+          [
+            1234,
+            643
+          ]
+        ],
+        "neighbours": [
+          [
+            1573,
+            804
+          ],
+          [
+            863,
+            443
+          ],
+          [
+            253,
+            132
+          ]
+        ],
+        "pass": [
+          [
+            212,
+            112
+          ],
+          [
+            825,
+            422
+          ],
+          [
+            1652,
+            845
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L3-1804",
+      "level": 3,
+      "seed": 1804,
+      "homes": 1280,
+      "passes": 220,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 220,
+        "last_receipt": 267,
+        "seal": 268,
+        "active_sha256": "86430966d1bdbca9b6660fcb5a991511fbd424d87634d3d5781a27245027c161",
+        "local_sha256": "be252ce0d6f1819f495c7ada4c0e9437f4d97fe3062098dad6d91b66bb3b350c"
+      },
+      "cells": {
+        "R0J0": 396838,
+        "R0J1": 0,
+        "R1J0": 12716,
+        "R1J1": 12846
+      },
+      "comparisons": 422400,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 25562,
+        "reversed": 12846,
+        "share": 0.5025428370237071,
+        "wilson95": [
+          0.49641355637285933,
+          0.5086713535140064
+        ],
+        "exact95": [
+          0.4963939209810993,
+          0.508691174828888
+        ],
+        "z": 0.8131036995142975,
+        "p_two_sided": 0.41975398156401217
+      },
+      "identity": {
+        "q": [
+          0.9695880681818182,
+          0.030411931818181817
+        ],
+        "m": [
+          0.03104840875684281,
+          1.0
+        ],
+        "c0": 0.030104166666666668,
+        "c1": 0.030411931818181817,
+        "c0_wilson95": [
+          0.029593122465306147,
+          0.030623757596615314
+        ],
+        "c1_wilson95": [
+          0.029898339763400086,
+          0.03093406500374674
+        ],
+        "left_at_q": 3.502782356331847,
+        "right_with_c0": 3.5030916893434956,
+        "right_with_c1": 3.492920253556451,
+        "right_with_fair_c": 3.4979930392424743,
+        "left_minus_fair_right": 0.004789317089372691,
+        "left_minus_fair_right_95": [
+          -0.006716315485609581,
+          0.016427031997498176
+        ],
+        "defect": -0.010171435787044422,
+        "defect_95": [
+          -0.034688892121769496,
+          0.014346020547680683
+        ],
+        "ceiling": 3.5027838768225665,
+        "ceiling_minus_left": 1.5204907195531803e-06,
+        "ceiling_minus_left_95": [
+          0.0,
+          1.775733614683972e-05
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            12751,
+            6422
+          ],
+          [
+            12811,
+            6424
+          ]
+        ],
+        "kind": [
+          [
+            17208,
+            8663
+          ],
+          [
+            8354,
+            4183
+          ]
+        ],
+        "slot": [
+          [
+            8877,
+            4416
+          ],
+          [
+            8349,
+            4228
+          ],
+          [
+            8336,
+            4202
+          ]
+        ],
+        "previous_split": [
+          [
+            698,
+            357
+          ],
+          [
+            9339,
+            4695
+          ],
+          [
+            15525,
+            7794
+          ]
+        ],
+        "previous_close": [
+          [
+            698,
+            357
+          ],
+          [
+            12344,
+            6237
+          ],
+          [
+            12520,
+            6252
+          ]
+        ],
+        "neighbours": [
+          [
+            16373,
+            8147
+          ],
+          [
+            7961,
+            4088
+          ],
+          [
+            1228,
+            611
+          ]
+        ],
+        "pass": [
+          [
+            698,
+            357
+          ],
+          [
+            3268,
+            1669
+          ],
+          [
+            13039,
+            6537
+          ],
+          [
+            8557,
+            4283
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L3-2804",
+      "level": 3,
+      "seed": 2804,
+      "homes": 1280,
+      "passes": 98,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 98,
+        "last_receipt": 145,
+        "seal": 146,
+        "active_sha256": "c381519863b73842435cb5349fcd70464d0a7fa231333f215979217b4f06f924",
+        "local_sha256": "5b5cc087864a96ae084274aa333175ea4957c0a0e377077287c042ba82261062"
+      },
+      "cells": {
+        "R0J0": 175018,
+        "R0J1": 0,
+        "R1J0": 6525,
+        "R1J1": 6617
+      },
+      "comparisons": 188160,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 13142,
+        "reversed": 6617,
+        "share": 0.5035002282757571,
+        "wilson95": [
+          0.4949522141527888,
+          0.5120461967354141
+        ],
+        "exact95": [
+          0.49491396228773066,
+          0.5120849436141572
+        ],
+        "z": 0.8025222755408782,
+        "p_two_sided": 0.42731341855495925
+      },
+      "identity": {
+        "q": [
+          0.9648331207482993,
+          0.03516687925170068
+        ],
+        "m": [
+          0.03594189806271792,
+          1.0
+        ],
+        "c0": 0.034677933673469385,
+        "c1": 0.03516687925170068,
+        "c0_wilson95": [
+          0.03386068879112163,
+          0.03551417812068886
+        ],
+        "c1_wilson95": [
+          0.034344028122078034,
+          0.03600870998205858
+        ],
+        "left_at_q": 3.361159335037694,
+        "right_with_c0": 3.361651711501505,
+        "right_with_c1": 3.3476505696803396,
+        "right_with_fair_c": 3.3546266367945314,
+        "left_minus_fair_right": 0.006532698243162383,
+        "left_minus_fair_right_95": [
+          -0.009346923407981933,
+          0.022663759277978812
+        ],
+        "defect": -0.014001141821165373,
+        "defect_95": [
+          -0.048194113037393106,
+          0.020191829395062838
+        ],
+        "ceiling": 3.3611626463504067,
+        "ceiling_minus_left": 3.3113127129169584e-06,
+        "ceiling_minus_left_95": [
+          0.0,
+          3.945712042474625e-05
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            6598,
+            3310
+          ],
+          [
+            6544,
+            3307
+          ]
+        ],
+        "kind": [
+          [
+            10337,
+            5179
+          ],
+          [
+            2805,
+            1438
+          ]
+        ],
+        "slot": [
+          [
+            4444,
+            2219
+          ],
+          [
+            4407,
+            2233
+          ],
+          [
+            4291,
+            2165
+          ]
+        ],
+        "previous_split": [
+          [
+            708,
+            349
+          ],
+          [
+            4655,
+            2402
+          ],
+          [
+            7779,
+            3866
+          ]
+        ],
+        "previous_close": [
+          [
+            708,
+            349
+          ],
+          [
+            6094,
+            3049
+          ],
+          [
+            6340,
+            3219
+          ]
+        ],
+        "neighbours": [
+          [
+            7875,
+            3950
+          ],
+          [
+            4344,
+            2187
+          ],
+          [
+            923,
+            480
+          ]
+        ],
+        "pass": [
+          [
+            708,
+            349
+          ],
+          [
+            3187,
+            1586
+          ],
+          [
+            9247,
+            4682
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L3-3804",
+      "level": 3,
+      "seed": 3804,
+      "homes": 1280,
+      "passes": 167,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 167,
+        "last_receipt": 214,
+        "seal": 215,
+        "active_sha256": "a446096e00a5a45c48c7bebcc9a13fbd7cb560d44b4d26dc4a8b67c35cbcd320",
+        "local_sha256": "195c1ffd07a35c4f87657517a24d693fe56df3a0b7a202a791c0ba4e630e579f"
+      },
+      "cells": {
+        "R0J0": 304709,
+        "R0J1": 0,
+        "R1J0": 7877,
+        "R1J1": 8054
+      },
+      "comparisons": 320640,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 15931,
+        "reversed": 8054,
+        "share": 0.505555206829452,
+        "wilson95": [
+          0.4977910850543325,
+          0.5133166501846663
+        ],
+        "exact95": [
+          0.49775968407989746,
+          0.5133487004418471
+        ],
+        "z": 1.402334916354154,
+        "p_two_sided": 0.16319111133682676
+      },
+      "identity": {
+        "q": [
+          0.9748814870259481,
+          0.025118512974051897
+        ],
+        "m": [
+          0.025199465107202498,
+          1.0
+        ],
+        "c0": 0.024566492015968062,
+        "c1": 0.025118512974051897,
+        "c0_wilson95": [
+          0.02403635229853683,
+          0.025108023552026404
+        ],
+        "c1_wilson95": [
+          0.02458253390692067,
+          0.025665870632886747
+        ],
+        "left_at_q": 3.7058137006278575,
+        "right_with_c0": 3.706371877735258,
+        "right_with_c1": 3.6841501360271827,
+        "right_with_fair_c": 3.695199282425633,
+        "left_minus_fair_right": 0.010614418202224751,
+        "left_minus_fair_right_95": [
+          -0.004189568318526238,
+          0.025635552322368582
+        ],
+        "defect": -0.022221741708075178,
+        "defect_95": [
+          -0.053279200682002044,
+          0.008835717265851254
+        ],
+        "ceiling": 3.70581970435751,
+        "ceiling_minus_left": 6.00372965253726e-06,
+        "ceiling_minus_left_95": [
+          0.0,
+          3.468824651076119e-05
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            7960,
+            4037
+          ],
+          [
+            7971,
+            4017
+          ]
+        ],
+        "kind": [
+          [
+            4559,
+            2269
+          ],
+          [
+            11372,
+            5785
+          ]
+        ],
+        "slot": [
+          [
+            5620,
+            2838
+          ],
+          [
+            5371,
+            2729
+          ],
+          [
+            4940,
+            2487
+          ]
+        ],
+        "previous_split": [
+          [
+            711,
+            349
+          ],
+          [
+            5814,
+            2914
+          ],
+          [
+            9406,
+            4791
+          ]
+        ],
+        "previous_close": [
+          [
+            711,
+            349
+          ],
+          [
+            7627,
+            3851
+          ],
+          [
+            7593,
+            3854
+          ]
+        ],
+        "neighbours": [
+          [
+            10136,
+            5115
+          ],
+          [
+            4945,
+            2502
+          ],
+          [
+            850,
+            437
+          ]
+        ],
+        "pass": [
+          [
+            711,
+            349
+          ],
+          [
+            3209,
+            1588
+          ],
+          [
+            8779,
+            4443
+          ],
+          [
+            3232,
+            1674
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L3-41004",
+      "level": 3,
+      "seed": 41004,
+      "homes": 1280,
+      "passes": 388,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 388,
+        "last_receipt": 435,
+        "seal": 436,
+        "active_sha256": "054467f9a2332b0a228572dfadd6138a0af510b49afbf52dfefce218c203e047",
+        "local_sha256": "e97abf61d34d76776c0fe4e0ed5fc9d594f54dcbbfb12e3efb6928a3e17b6edc"
+      },
+      "cells": {
+        "R0J0": 714121,
+        "R0J1": 0,
+        "R1J0": 15521,
+        "R1J1": 15318
+      },
+      "comparisons": 744960,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 30839,
+        "reversed": 15318,
+        "share": 0.4967087129932877,
+        "wilson95": [
+          0.4911291576427584,
+          0.5022890881997646
+        ],
+        "exact95": [
+          0.49111271756557373,
+          0.5023053285593708
+        ],
+        "z": -1.1559682195999965,
+        "p_two_sided": 0.25003070693934015
+      },
+      "identity": {
+        "q": [
+          0.9794378221649485,
+          0.020562177835051546
+        ],
+        "m": [
+          0.021272075894753866,
+          1.0
+        ],
+        "c0": 0.020834675687285226,
+        "c1": 0.020562177835051546,
+        "c0_wilson95": [
+          0.020512796105167354,
+          0.021161496969279547
+        ],
+        "c1_wilson95": [
+          0.020242382772197632,
+          0.020886917408090875
+        ],
+        "left_at_q": 3.8714072880188657,
+        "right_with_c0": 3.871136579993916,
+        "right_with_c1": 3.884301918175562,
+        "right_with_fair_c": 3.877697583475026,
+        "left_minus_fair_right": -0.006290295456160333,
+        "left_minus_fair_right_95": [
+          -0.01686464285243483,
+          0.004398297251472449
+        ],
+        "defect": 0.013165338181645619,
+        "defect_95": [
+          -0.009156416771329353,
+          0.03548709313462056
+        ],
+        "ceiling": 3.8714090407253536,
+        "ceiling_minus_left": 1.7527064879452325e-06,
+        "ceiling_minus_left_95": [
+          0.0,
+          1.2685095208464503e-05
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            15527,
+            7657
+          ],
+          [
+            15312,
+            7661
+          ]
+        ],
+        "kind": [
+          [
+            23333,
+            11554
+          ],
+          [
+            7506,
+            3764
+          ]
+        ],
+        "slot": [
+          [
+            10486,
+            5203
+          ],
+          [
+            10566,
+            5301
+          ],
+          [
+            9787,
+            4814
+          ]
+        ],
+        "previous_split": [
+          [
+            685,
+            354
+          ],
+          [
+            11324,
+            5576
+          ],
+          [
+            18830,
+            9388
+          ]
+        ],
+        "previous_close": [
+          [
+            685,
+            354
+          ],
+          [
+            14882,
+            7404
+          ],
+          [
+            15272,
+            7560
+          ]
+        ],
+        "neighbours": [
+          [
+            20521,
+            10205
+          ],
+          [
+            9231,
+            4572
+          ],
+          [
+            1087,
+            541
+          ]
+        ],
+        "pass": [
+          [
+            685,
+            354
+          ],
+          [
+            3381,
+            1694
+          ],
+          [
+            10567,
+            5253
+          ],
+          [
+            16206,
+            8017
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L4-1805",
+      "level": 4,
+      "seed": 1805,
+      "homes": 5120,
+      "passes": 638,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 638,
+        "last_receipt": 733,
+        "seal": 734,
+        "active_sha256": "62e65c9d4a8082eff2b086f6fd580d61dd894be48650899564f24e5977a8a5cc",
+        "local_sha256": "866651f871514b510c366ed38df2d2aa2c280b2dc1f83b784d7a35dd923e8365"
+      },
+      "cells": {
+        "R0J0": 4756437,
+        "R0J1": 0,
+        "R1J0": 71807,
+        "R1J1": 71596
+      },
+      "comparisons": 4899840,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 143403,
+        "reversed": 71596,
+        "share": 0.4992643110674114,
+        "wilson95": [
+          0.49667651896767956,
+          0.5018521425811449
+        ],
+        "exact95": [
+          0.49667301470986064,
+          0.5018556371745834
+        ],
+        "z": -0.557190030018826,
+        "p_two_sided": 0.5792031154864142
+      },
+      "identity": {
+        "q": [
+          0.9853880943051202,
+          0.014611905694879832
+        ],
+        "m": [
+          0.014872280688382774,
+          1.0
+        ],
+        "c0": 0.014654968325496343,
+        "c1": 0.014611905694879832,
+        "c0_wilson95": [
+          0.014548947675758853,
+          0.014761749992528802
+        ],
+        "c1_wilson95": [
+          0.014506039196525431,
+          0.01471853327805108
+        ],
+        "left_at_q": 4.223018865466363,
+        "right_with_c0": 4.222975866166117,
+        "right_with_c1": 4.225918624020117,
+        "right_with_fair_c": 4.224446162615535,
+        "left_minus_fair_right": -0.001427297149171558,
+        "left_minus_fair_right_95": [
+          -0.00643172284381599,
+          0.0036023480798554885
+        ],
+        "defect": 0.002942757853999468,
+        "defect_95": [
+          -0.007408604210988638,
+          0.013294119918987844
+        ],
+        "ceiling": 4.223018927869566,
+        "ceiling_minus_left": 6.240320260531007e-08,
+        "ceiling_minus_left_95": [
+          0.0,
+          1.2713064236891114e-06
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            71587,
+            35787
+          ],
+          [
+            71816,
+            35809
+          ]
+        ],
+        "kind": [
+          [
+            106368,
+            53251
+          ],
+          [
+            37035,
+            18345
+          ]
+        ],
+        "slot": [
+          [
+            48028,
+            24059
+          ],
+          [
+            47232,
+            23516
+          ],
+          [
+            48143,
+            24021
+          ]
+        ],
+        "previous_split": [
+          [
+            2852,
+            1412
+          ],
+          [
+            52477,
+            26077
+          ],
+          [
+            88074,
+            44107
+          ]
+        ],
+        "previous_close": [
+          [
+            2852,
+            1412
+          ],
+          [
+            70011,
+            34873
+          ],
+          [
+            70540,
+            35311
+          ]
+        ],
+        "neighbours": [
+          [
+            96881,
+            48297
+          ],
+          [
+            42139,
+            21098
+          ],
+          [
+            4383,
+            2201
+          ]
+        ],
+        "pass": [
+          [
+            2852,
+            1412
+          ],
+          [
+            13261,
+            6564
+          ],
+          [
+            39477,
+            19747
+          ],
+          [
+            87813,
+            43873
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L4-2805",
+      "level": 4,
+      "seed": 2805,
+      "homes": 5120,
+      "passes": 1073,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 1073,
+        "last_receipt": 1168,
+        "seal": 1169,
+        "active_sha256": "239e8c0ca5a6794b31d30a8ac2de0a045730a2e8efa7ea243e5d5c36144b190e",
+        "local_sha256": "cfa755d698f49a5766ab57b0a5ee56d90b4fc88c54b47cb1e431e1fdcbe5325e"
+      },
+      "cells": {
+        "R0J0": 8008950,
+        "R0J1": 0,
+        "R1J0": 116029,
+        "R1J1": 115661
+      },
+      "comparisons": 8240640,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 231690,
+        "reversed": 115661,
+        "share": 0.49920583538348656,
+        "wilson95": [
+          0.49716993045511015,
+          0.5012417666461898
+        ],
+        "exact95": [
+          0.4971677629515909,
+          0.5012439276848055
+        ],
+        "z": -0.7645293701054887,
+        "p_two_sided": 0.44579044206165314
+      },
+      "identity": {
+        "q": [
+          0.9859645610049705,
+          0.014035438995029513
+        ],
+        "m": [
+          0.014280529217367824,
+          1.0
+        ],
+        "c0": 0.014080095720720722,
+        "c1": 0.014035438995029513,
+        "c0_wilson95": [
+          0.013999878384586429,
+          0.01416076608973408
+        ],
+        "c1_wilson95": [
+          0.013955347529748105,
+          0.014115983534824348
+        ],
+        "left_at_q": 4.26303771576231,
+        "right_with_c0": 4.262993129928708,
+        "right_with_c1": 4.266169791066112,
+        "right_with_fair_c": 4.264580199100942,
+        "left_minus_fair_right": -0.0015424833386328274,
+        "left_minus_fair_right_95": [
+          -0.00548594190740026,
+          0.0024166229515270032
+        ],
+        "defect": 0.0031766611374050057,
+        "defect_95": [
+          -0.0049670767969824964,
+          0.01132039907179233
+        ],
+        "ceiling": 4.263037785657317,
+        "ceiling_minus_left": 6.989500711540586e-08,
+        "ceiling_minus_left_95": [
+          0.0,
+          8.863913549816971e-07
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            115762,
+            57836
+          ],
+          [
+            115928,
+            57825
+          ]
+        ],
+        "kind": [
+          [
+            65650,
+            32936
+          ],
+          [
+            166040,
+            82725
+          ]
+        ],
+        "slot": [
+          [
+            77868,
+            38767
+          ],
+          [
+            75690,
+            37918
+          ],
+          [
+            78132,
+            38976
+          ]
+        ],
+        "previous_split": [
+          [
+            2869,
+            1452
+          ],
+          [
+            85516,
+            42839
+          ],
+          [
+            143305,
+            71370
+          ]
+        ],
+        "previous_close": [
+          [
+            2869,
+            1452
+          ],
+          [
+            113782,
+            56787
+          ],
+          [
+            115039,
+            57422
+          ]
+        ],
+        "neighbours": [
+          [
+            158445,
+            79038
+          ],
+          [
+            67224,
+            33657
+          ],
+          [
+            6021,
+            2966
+          ]
+        ],
+        "pass": [
+          [
+            2869,
+            1452
+          ],
+          [
+            13878,
+            6887
+          ],
+          [
+            46748,
+            23255
+          ],
+          [
+            168195,
+            84067
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L4-3805",
+      "level": 4,
+      "seed": 3805,
+      "homes": 5120,
+      "passes": 2025,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 2025,
+        "last_receipt": 2120,
+        "seal": 2121,
+        "active_sha256": "4d5b94642fae111c07c6d75cab7bdcf22e9e0efe96b5f241edf01d06681090e3",
+        "local_sha256": "eb2d2a4a56cf69a231a4ae42d1aac56130c6a54aa85533d85babbf21d1ac1308"
+      },
+      "cells": {
+        "R0J0": 15399875,
+        "R0J1": 0,
+        "R1J0": 75920,
+        "R1J1": 76205
+      },
+      "comparisons": 15552000,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 152125,
+        "reversed": 76205,
+        "share": 0.500936729663106,
+        "wilson95": [
+          0.4984241742838476,
+          0.5034492377349848
+        ],
+        "exact95": [
+          0.49842088164437615,
+          0.5034525419761909
+        ],
+        "z": 0.7307091815287523,
+        "p_two_sided": 0.46652476711317836
+      },
+      "identity": {
+        "q": [
+          0.9950999871399177,
+          0.0049000128600823045
+        ],
+        "m": [
+          0.0049057253601511265,
+          1.0
+        ],
+        "c0": 0.0048816872427983535,
+        "c1": 0.0049000128600823045,
+        "c0_wilson95": [
+          0.004847169375375727,
+          0.004916449705918001
+        ],
+        "c1_wilson95": [
+          0.004865430350666226,
+          0.00493483995614228
+        ],
+        "left_at_q": 5.322246012427485,
+        "right_with_c0": 5.322264372398548,
+        "right_with_c1": 5.318517449362408,
+        "right_with_fair_c": 5.3203891559524745,
+        "left_minus_fair_right": 0.0018568564750101046,
+        "left_minus_fair_right_95": [
+          -0.003115963939170463,
+          0.0068544345546106555
+        ],
+        "defect": -0.003746923036140564,
+        "defect_95": [
+          -0.013797169807055242,
+          0.006303323734774106
+        ],
+        "ceiling": 5.322246046613348,
+        "ceiling_minus_left": 3.418586302927906e-08,
+        "ceiling_minus_left_95": [
+          0.0,
+          4.6430200484337547e-07
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            76494,
+            38092
+          ],
+          [
+            75631,
+            38113
+          ]
+        ],
+        "kind": [
+          [
+            60914,
+            30648
+          ],
+          [
+            91211,
+            45557
+          ]
+        ],
+        "slot": [
+          [
+            50991,
+            25541
+          ],
+          [
+            50817,
+            25331
+          ],
+          [
+            50317,
+            25333
+          ]
+        ],
+        "previous_split": [
+          [
+            2832,
+            1457
+          ],
+          [
+            55747,
+            27838
+          ],
+          [
+            93546,
+            46910
+          ]
+        ],
+        "previous_close": [
+          [
+            2832,
+            1457
+          ],
+          [
+            73572,
+            36863
+          ],
+          [
+            75721,
+            37885
+          ]
+        ],
+        "neighbours": [
+          [
+            105154,
+            52668
+          ],
+          [
+            42944,
+            21523
+          ],
+          [
+            4027,
+            2014
+          ]
+        ],
+        "pass": [
+          [
+            2832,
+            1457
+          ],
+          [
+            13266,
+            6646
+          ],
+          [
+            36757,
+            18502
+          ],
+          [
+            99270,
+            49600
+          ]
+        ]
+      }
+    },
+    {
+      "run": "L4-41005",
+      "level": 4,
+      "seed": 41005,
+      "homes": 5120,
+      "passes": 1218,
+      "receipt": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 1218,
+        "last_receipt": 1313,
+        "seal": 1314,
+        "active_sha256": "3d9cafd2e8dd510765999270719d957f4a34d1ec5dabd32ed90b7ecc8429451d",
+        "local_sha256": "0b3ca2106e49ca9a644ce308be03ce03bad3c6b8ca313fa4c78b84edebb1f731"
+      },
+      "cells": {
+        "R0J0": 9198891,
+        "R0J1": 0,
+        "R1J0": 77465,
+        "R1J1": 77884
+      },
+      "comparisons": 9354240,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 155349,
+        "reversed": 77884,
+        "share": 0.5013485764311325,
+        "wilson95": [
+          0.49886222370427813,
+          0.5038348624646354
+        ],
+        "exact95": [
+          0.4988590020144794,
+          0.5038381005113455
+        ],
+        "z": 1.0630649318310808,
+        "p_two_sided": 0.2889045245572442
+      },
+      "identity": {
+        "q": [
+          0.9916739360974275,
+          0.008326063902572524
+        ],
+        "m": [
+          0.008350800680784566,
+          1.0
+        ],
+        "c0": 0.008281271380678707,
+        "c1": 0.008326063902572524,
+        "c0_wilson95": [
+          0.00822339832289267,
+          0.008339548301626615
+        ],
+        "c1_wilson95": [
+          0.008268035294482357,
+          0.008384496337035132
+        ],
+        "left_at_q": 4.793713860538086,
+        "right_with_c0": 4.7937587739811685,
+        "right_with_c1": 4.7883644551760485,
+        "right_with_fair_c": 4.791057977248597,
+        "left_minus_fair_right": 0.0026558832894885143,
+        "left_minus_fair_right_95": [
+          -0.0022352625078436716,
+          0.007570935398209855
+        ],
+        "defect": -0.00539431880511955,
+        "defect_95": [
+          -0.015339750648570436,
+          0.004551113038331329
+        ],
+        "ceiling": 4.793713980456059,
+        "ceiling_minus_left": 1.1991797332910892e-07,
+        "ceiling_minus_left_95": [
+          0.0,
+          9.713252913101655e-07
+        ]
+      },
+      "strata_counts": {
+        "holder": [
+          [
+            77986,
+            38946
+          ],
+          [
+            77363,
+            38938
+          ]
+        ],
+        "kind": [
+          [
+            45177,
+            22551
+          ],
+          [
+            110172,
+            55333
+          ]
+        ],
+        "slot": [
+          [
+            52516,
+            26289
+          ],
+          [
+            51925,
+            26050
+          ],
+          [
+            50908,
+            25545
+          ]
+        ],
+        "previous_split": [
+          [
+            2829,
+            1431
+          ],
+          [
+            57261,
+            28728
+          ],
+          [
+            95259,
+            47725
+          ]
+        ],
+        "previous_close": [
+          [
+            2829,
+            1431
+          ],
+          [
+            75583,
+            37684
+          ],
+          [
+            76937,
+            38769
+          ]
+        ],
+        "neighbours": [
+          [
+            105880,
+            53033
+          ],
+          [
+            44955,
+            22610
+          ],
+          [
+            4514,
+            2241
+          ]
+        ],
+        "pass": [
+          [
+            2829,
+            1431
+          ],
+          [
+            12999,
+            6494
+          ],
+          [
+            44015,
+            21988
+          ],
+          [
+            95506,
+            47971
+          ]
+        ]
+      }
+    }
+  ],
+  "by_level": {
+    "0": {
+      "cells": {
+        "R0J0": 315,
+        "R0J1": 0,
+        "R1J0": 83,
+        "R1J1": 82
+      },
+      "comparisons": 480,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 165,
+        "reversed": 82,
+        "share": 0.49696969696969695,
+        "wilson95": [
+          0.42162138154095286,
+          0.5724559025160276
+        ],
+        "exact95": [
+          0.4183143212843275,
+          0.575735868441805
+        ],
+        "z": -0.0778498944161523,
+        "p_two_sided": 1.0
+      },
+      "identity": {
+        "q": [
+          0.8291666666666667,
+          0.17083333333333334
+        ],
+        "m": [
+          0.20854271356783918,
+          1.0
+        ],
+        "c0": 0.17291666666666666,
+        "c1": 0.17083333333333334,
+        "c0_wilson95": [
+          0.1417167533654827,
+          0.2093103356207783
+        ],
+        "c1_wilson95": [
+          0.1398096519054627,
+          0.20708385166032858
+        ],
+        "left_at_q": 1.7570162285296143,
+        "right_with_c0": 1.7549454961053388,
+        "right_with_c1": 1.7670668566376835,
+        "right_with_fair_c": 1.7609878105613013,
+        "left_minus_fair_right": -0.003971582031687015,
+        "left_minus_fair_right_95": [
+          -0.0998044467697905,
+          0.09911435613861519
+        ],
+        "defect": 0.01212136053234482,
+        "defect_95": [
+          -0.29187827122254484,
+          0.3161209922872346
+        ],
+        "ceiling": 1.7570266623091633,
+        "ceiling_minus_left": 1.0433779549012812e-05,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.006667462582503614
+        ]
+      }
+    },
+    "1": {
+      "cells": {
+        "R0J0": 7831,
+        "R0J1": 0,
+        "R1J0": 639,
+        "R1J1": 650
+      },
+      "comparisons": 9120,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 1289,
+        "reversed": 650,
+        "share": 0.504266873545384,
+        "wilson95": [
+          0.47700023032422234,
+          0.5315081601864239
+        ],
+        "exact95": [
+          0.47660116699220306,
+          0.5319130817976834
+        ],
+        "z": 0.30638410206544403,
+        "p_two_sided": 0.7806175342120788
+      },
+      "identity": {
+        "q": [
+          0.9287280701754386,
+          0.0712719298245614
+        ],
+        "m": [
+          0.07544273907910272,
+          1.0
+        ],
+        "c0": 0.0700657894736842,
+        "c1": 0.0712719298245614,
+        "c0_wilson95": [
+          0.06500600721407104,
+          0.07548760664431564
+        ],
+        "c1_wilson95": [
+          0.06617021923140629,
+          0.07673465967353937
+        ],
+        "left_at_q": 2.6571041659131125,
+        "right_with_c0": 2.6583206286908423,
+        "right_with_c1": 2.641252720178694,
+        "right_with_fair_c": 2.6497502606891348,
+        "left_minus_fair_right": 0.007353905223977719,
+        "left_minus_fair_right_95": [
+          -0.038766139657642196,
+          0.05560900910248989
+        ],
+        "defect": -0.017067908512147997,
+        "defect_95": [
+          -0.1261998669504099,
+          0.09206404992611382
+        ],
+        "ceiling": 2.6571137603672748,
+        "ceiling_minus_left": 9.59445416226501e-06,
+        "ceiling_minus_left_95": [
+          0.0,
+          0.0005339217736306523
+        ]
+      }
+    },
+    "2": {
+      "cells": {
+        "R0J0": 158597,
+        "R0J1": 0,
+        "R1J0": 6382,
+        "R1J1": 6381
+      },
+      "comparisons": 171360,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 12763,
+        "reversed": 6381,
+        "share": 0.4999608242576197,
+        "wilson95": [
+          0.49128769595235594,
+          0.5086339761383311
+        ],
+        "exact95": [
+          0.49124804368241953,
+          0.5086736227050672
+        ],
+        "z": -0.008851637405623674,
+        "p_two_sided": 1.0
+      },
+      "identity": {
+        "q": [
+          0.9627626050420168,
+          0.03723739495798319
+        ],
+        "m": [
+          0.038683711260221,
+          1.0
+        ],
+        "c0": 0.03724323062558357,
+        "c1": 0.03723739495798319,
+        "c0_wilson95": [
+          0.036357002589891975,
+          0.038150205874437716
+        ],
+        "c1_wilson95": [
+          0.036351234572753854,
+          0.03814430281801111
+        ],
+        "left_at_q": 3.2902909140537657,
+        "right_with_c0": 3.290285078843387,
+        "right_with_c1": 3.2904417818132288,
+        "right_with_fair_c": 3.2903634272588302,
+        "left_minus_fair_right": -7.25132050645172e-05,
+        "left_minus_fair_right_95": [
+          -0.0159992291423956,
+          0.01611031548887265
+        ],
+        "defect": 0.00015670296984193635,
+        "defect_95": [
+          -0.03453933783131164,
+          0.03485274377099571
+        ],
+        "ceiling": 3.29029091449396,
+        "ceiling_minus_left": 4.401941033904677e-10,
+        "ceiling_minus_left_95": [
+          0.0,
+          2.164309355379146e-05
+        ]
+      }
+    },
+    "3": {
+      "cells": {
+        "R0J0": 1590686,
+        "R0J1": 0,
+        "R1J0": 42639,
+        "R1J1": 42835
+      },
+      "comparisons": 1676160,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 85474,
+        "reversed": 42835,
+        "share": 0.501146547488125,
+        "wilson95": [
+          0.4977946027003519,
+          0.5044983892219397
+        ],
+        "exact95": [
+          0.49778873792448336,
+          0.5045042792249966
+        ],
+        "z": 0.6704077977955039,
+        "p_two_sided": 0.5047804443845317
+      },
+      "identity": {
+        "q": [
+          0.9744445637647957,
+          0.025555436235204277
+        ],
+        "m": [
+          0.026105643396139775,
+          1.0
+        ],
+        "c0": 0.025438502290950744,
+        "c1": 0.025555436235204277,
+        "c0_wilson95": [
+          0.02520122364425855,
+          0.025677956152745714
+        ],
+        "c1_wilson95": [
+          0.025317624441816063,
+          0.02579542270771314
+        ],
+        "left_at_q": 3.6713742121639865,
+        "right_with_c0": 3.671491414454308,
+        "right_with_c1": 3.666905216463285,
+        "right_with_fair_c": 3.669195686309599,
+        "left_minus_fair_right": 0.002178525854387381,
+        "left_minus_fair_right_95": [
+          -0.004177162406429957,
+          0.00857457263438155
+        ],
+        "defect": -0.0045861979910228395,
+        "defect_95": [
+          -0.017994042389632117,
+          0.008821646407586616
+        ],
+        "ceiling": 3.671374473672748,
+        "ceiling_minus_left": 2.6150876131225687e-07,
+        "ceiling_minus_left_95": [
+          0.0,
+          4.034770430205725e-06
+        ]
+      }
+    },
+    "4": {
+      "cells": {
+        "R0J0": 37364153,
+        "R0J1": 0,
+        "R1J0": 341221,
+        "R1J1": 341346
+      },
+      "comparisons": 38046720,
+      "forbidden": 0,
+      "fairness": {
+        "odd": 682567,
+        "reversed": 341346,
+        "share": 0.5000915661026684,
+        "wilson95": [
+          0.49890540299921665,
+          0.5012777281754653
+        ],
+        "exact95": [
+          0.49890466936578587,
+          0.5012784620623809
+        ],
+        "z": 0.15129945692922156,
+        "p_two_sided": 0.8806943641966967
+      },
+      "identity": {
+        "q": [
+          0.991028241067824,
+          0.00897175893217602
+        ],
+        "m": [
+          0.009049664909834868,
+          1.0
+        ],
+        "c0": 0.008968473497846857,
+        "c1": 0.00897175893217602,
+        "c0_wilson95": [
+          0.008938566439069342,
+          0.008998479712462159
+        ],
+        "c1_wilson95": [
+          0.008941846436219605,
+          0.00900177058330678
+        ],
+        "left_at_q": 4.714036509969811,
+        "right_with_c0": 4.714039796005846,
+        "right_with_c1": 4.713673531591078,
+        "right_with_fair_c": 4.713856647029759,
+        "left_minus_fair_right": 0.0001798629400520113,
+        "left_minus_fair_right_95": [
+          -0.002147612475933869,
+          0.0025127643657985033
+        ],
+        "defect": -0.00036626441476772097,
+        "defect_95": [
+          -0.005110923827267031,
+          0.004378394997731096
+        ],
+        "ceiling": 4.71403651056612,
+        "ceiling_minus_left": 5.963087801319489e-10,
+        "ceiling_minus_left_95": [
+          0.0,
+          1.1620524009714472e-07
+        ]
+      }
+    }
+  },
+  "pooled": {
+    "cells": {
+      "R0J0": 39121582,
+      "R0J1": 0,
+      "R1J0": 390964,
+      "R1J1": 391294
+    },
+    "comparisons": 39903840,
+    "forbidden": 0,
+    "fairness": {
+      "odd": 782258,
+      "reversed": 391294,
+      "share": 0.5002109278524477,
+      "wilson95": [
+        0.49910292114433125,
+        0.5013189324889541
+      ],
+      "exact95": [
+        0.4991022812200083,
+        0.5013195729228529
+      ],
+      "z": 0.3731117562010801,
+      "p_two_sided": 0.7099069358948039
+    },
+    "identity": {
+      "q": [
+        0.9901940765600503,
+        0.009805923439949639
+      ],
+      "m": [
+        0.009894680034032734,
+        1.0
+      ],
+      "c0": 0.00979765355915621,
+      "c1": 0.009805923439949639,
+      "c0_wilson95": [
+        0.009767139982343163,
+        0.009828261517459684
+      ],
+      "c1_wilson95": [
+        0.009775397095088926,
+        0.009836544164708525
+      ],
+      "left_at_q": 4.625604081343386,
+      "right_with_c0": 4.625612354713367,
+      "right_with_c1": 4.624768643253527,
+      "right_with_fair_c": 4.625190410002322,
+      "left_minus_fair_right": 0.0004136713410645143,
+      "left_minus_fair_right_95": [
+        -0.0017574412903735848,
+        0.0025895021565816023
+      ],
+      "defect": -0.0008437114598402539,
+      "defect_95": [
+        -0.005275742192627214,
+        0.0035883192729473192
+      ],
+      "ceiling": 4.625604084798378,
+      "ceiling_minus_left": 3.4549918481729947e-09,
+      "ceiling_minus_left_95": [
+        0.0,
+        1.3519135944051186e-07
+      ]
+    }
+  },
+  "spread": {
+    "sum_z2": 16.588402008761257,
+    "dof": 20,
+    "p": 0.6795158081581241
+  },
+  "resolution": {
+    "standard_error_of_share": 0.0005653208427289092,
+    "three_standard_errors": 0.0016959625281867277,
+    "odd_levels_0_to_2": 14217,
+    "reversal_z_at_levels_0_to_2": 4.769402478298513,
+    "reversal_z_at_all_twenty": 35.37814014331449
+  },
+  "strata": {
+    "holder": {
+      "meaning": "which home brings the spare unit",
+      "strata": [
+        {
+          "stratum": "lower-numbered home",
+          "odd": 391717,
+          "reversed": 195646,
+          "share": 0.4994575165234085,
+          "wilson95": [
+            0.4978917463178151,
+            0.5010232973688643
+          ],
+          "exact95": [
+            0.49789046574876905,
+            0.5010245753232576
+          ],
+          "z": -0.6790515113765605,
+          "p_two_sided": 0.49811815894301775
+        },
+        {
+          "stratum": "higher-numbered home",
+          "odd": 390541,
+          "reversed": 195648,
+          "share": 0.5009666078593541,
+          "wilson95": [
+            0.4993984691910948,
+            0.5025347275122077
+          ],
+          "exact95": [
+            0.49939718840943864,
+            0.5025360129667111
+          ],
+          "z": 1.208129905111472,
+          "p_two_sided": 0.22761325655770193
+        }
+      ],
+      "chi2": 1.9206888227274455,
+      "dof": 2,
+      "p": 0.38276103602070816
+    },
+    "kind": {
+      "meaning": "odd total of one unit (vacancy meets single) or three (single meets double)",
+      "strata": [
+        {
+          "stratum": "one unit",
+          "odd": 342416,
+          "reversed": 171489,
+          "share": 0.5008206392224662,
+          "wilson95": [
+            0.49914592604746394,
+            0.5024953339846817
+          ],
+          "exact95": [
+            0.4991444646353085,
+            0.5024967999205642
+          ],
+          "z": 0.9604157881105734,
+          "p_two_sided": 0.3377064495031069
+        },
+        {
+          "stratum": "three units",
+          "odd": 439842,
+          "reversed": 219805,
+          "share": 0.499736268932935,
+          "wilson95": [
+            0.4982586341256433,
+            0.5012139083468954
+          ],
+          "exact95": [
+            0.49825749440872735,
+            0.5012150469315488
+          ],
+          "z": -0.3498159732175706,
+          "p_two_sided": 0.7276088205403809
+        }
+      ],
+      "chi2": 1.0447697011702097,
+      "dof": 2,
+      "p": 0.5931043946217807
+    },
+    "slot": {
+      "meaning": "position of the comparison among the lower home's three contacts of the pass",
+      "strata": [
+        {
+          "stratum": "first",
+          "odd": 263460,
+          "reversed": 131622,
+          "share": 0.4995900705989524,
+          "wilson95": [
+            0.4976808501385349,
+            0.5014993030133967
+          ],
+          "exact95": [
+            0.4976789457226271,
+            0.5015012044938656
+          ],
+          "z": -0.42082003428135645,
+          "p_two_sided": 0.6753099121943026
+        },
+        {
+          "stratum": "second",
+          "odd": 259200,
+          "reversed": 129748,
+          "share": 0.500570987654321,
+          "wilson95": [
+            0.4986461282880655,
+            0.5024958300962473
+          ],
+          "exact95": [
+            0.49864419610001126,
+            0.5024977664401084
+          ],
+          "z": 0.5813989089756058,
+          "p_two_sided": 0.5622959635653835
+        },
+        {
+          "stratum": "third",
+          "odd": 259598,
+          "reversed": 129924,
+          "share": 0.5004815137250672,
+          "wilson95": [
+            0.49855813141032873,
+            0.5024048817894049
+          ],
+          "exact95": [
+            0.49855620186348976,
+            0.5024068148354719
+          ],
+          "z": 0.4906698100898502,
+          "p_two_sided": 0.6250491391777593
+        }
+      ],
+      "chi2": 0.7558710551441963,
+      "dof": 3,
+      "p": 0.8599902971824633
+    },
+    "previous_split": {
+      "meaning": "on the same seam the previous pass's split readings favoured the home that is lighter, or heavier, at this comparison",
+      "strata": [
+        {
+          "stratum": "first pass",
+          "odd": 15175,
+          "reversed": 7650,
+          "share": 0.5041186161449753,
+          "wilson95": [
+            0.49616360190757786,
+            0.512071545704914
+          ],
+          "exact95": [
+            0.4961305396483249,
+            0.5121051130981471
+          ],
+          "z": 1.0147186980852487,
+          "p_two_sided": 0.3141265435060072
+        },
+        {
+          "stratum": "favoured the lighter",
+          "odd": 287072,
+          "reversed": 143525,
+          "share": 0.49996168208672387,
+          "wilson95": [
+            0.4981326570554349,
+            0.5017907081435028
+          ],
+          "exact95": [
+            0.4981309106978476,
+            0.501792454249224
+          ],
+          "z": -0.04106078645312245,
+          "p_two_sided": 0.9687354177270585
+        },
+        {
+          "stratum": "favoured the heavier",
+          "odd": 480011,
+          "reversed": 240119,
+          "share": 0.5002364529146207,
+          "wilson95": [
+            0.4988219908800849,
+            0.5016509111645896
+          ],
+          "exact95": [
+            0.49882094761550566,
+            0.501651955359492
+          ],
+          "z": 0.32764252354937207,
+          "p_two_sided": 0.7442737118340457
+        }
+      ],
+      "chi2": 1.138689647665772,
+      "dof": 3,
+      "p": 0.7677434010518459
+    },
+    "previous_close": {
+      "meaning": "sign of the previous pass's closing reading on the seam, in the split convention, agrees or disagrees with the side of the lighter home",
+      "strata": [
+        {
+          "stratum": "first pass",
+          "odd": 15175,
+          "reversed": 7650,
+          "share": 0.5041186161449753,
+          "wilson95": [
+            0.49616360190757786,
+            0.512071545704914
+          ],
+          "exact95": [
+            0.4961305396483249,
+            0.5121051130981471
+          ],
+          "z": 1.0147186980852487,
+          "p_two_sided": 0.3141265435060072
+        },
+        {
+          "stratum": "agrees",
+          "odd": 380461,
+          "reversed": 190061,
+          "share": 0.49955448784500905,
+          "wilson95": [
+            0.4979657237067345,
+            0.5011432609797344
+          ],
+          "exact95": [
+            0.4979644054498623,
+            0.5011445770259118
+          ],
+          "z": -0.5495973445021755,
+          "p_two_sided": 0.5837083621360224
+        },
+        {
+          "stratum": "disagrees",
+          "odd": 386622,
+          "reversed": 193583,
+          "share": 0.5007035295456544,
+          "wilson95": [
+            0.49912746444457823,
+            0.5022795806663936
+          ],
+          "exact95": [
+            0.4991261700234093,
+            0.5022808785230339
+          ],
+          "z": 0.8748943625787059,
+          "p_two_sided": 0.3825071788431058
+        }
+      ],
+      "chi2": 2.0971514229996653,
+      "dof": 3,
+      "p": 0.552489264808381
+    },
+    "neighbours": {
+      "meaning": "non-single loads among the four other neighbours of the two homes, as committed in their previous versions",
+      "strata": [
+        {
+          "stratum": "0",
+          "odd": 529580,
+          "reversed": 264592,
+          "share": 0.49962611881113334,
+          "wilson95": [
+            0.49827948431150254,
+            0.5009727587348315
+          ],
+          "exact95": [
+            0.4982785376991489,
+            0.5009737040136435
+          ],
+          "z": -0.5441634879173594,
+          "p_two_sided": 0.5872748967083198
+        },
+        {
+          "stratum": "1",
+          "odd": 228463,
+          "reversed": 114624,
+          "share": 0.5017180024774253,
+          "wilson95": [
+            0.4996677371758852,
+            0.5037682100057171
+          ],
+          "exact95": [
+            0.49966554938210206,
+            0.5037704119820186
+          ],
+          "z": 1.6423348895878724,
+          "p_two_sided": 0.1009544950916529
+        },
+        {
+          "stratum": "2 or more",
+          "odd": 24215,
+          "reversed": 12078,
+          "share": 0.49878174685112536,
+          "wilson95": [
+            0.492484846837114,
+            0.5050790333303037
+          ],
+          "exact95": [
+            0.4924639692567168,
+            0.5050998169175194
+          ],
+          "z": -0.3791488778398407,
+          "p_two_sided": 0.7093557172881828
+        }
+      ],
+      "chi2": 3.137131662707206,
+      "dof": 3,
+      "p": 0.37096159903157155
+    },
+    "pass": {
+      "meaning": "active version of the comparison",
+      "strata": [
+        {
+          "stratum": "1",
+          "odd": 15175,
+          "reversed": 7650,
+          "share": 0.5041186161449753,
+          "wilson95": [
+            0.49616360190757786,
+            0.512071545704914
+          ],
+          "exact95": [
+            0.4961305396483249,
+            0.5121051130981471
+          ],
+          "z": 1.0147186980852487,
+          "p_two_sided": 0.3141265435060072
+        },
+        {
+          "stratum": "2 to 10",
+          "odd": 70507,
+          "reversed": 35128,
+          "share": 0.49822003489015276,
+          "wilson95": [
+            0.49452961329449563,
+            0.5019106504322309
+          ],
+          "exact95": [
+            0.4945224611909052,
+            0.5019177550935334
+          ],
+          "z": -0.9452737620093553,
+          "p_two_sided": 0.3464447940079912
+        },
+        {
+          "stratum": "11 to 100",
+          "odd": 217284,
+          "reversed": 108780,
+          "share": 0.5006351134920196,
+          "wilson95": [
+            0.498532776405104,
+            0.502737428122434
+          ],
+          "exact95": [
+            0.49853047118303173,
+            0.5027397388566434
+          ],
+          "z": 0.592100200637403,
+          "p_two_sided": 0.5552209782975593
+        },
+        {
+          "stratum": "101 or more",
+          "odd": 479292,
+          "reversed": 239736,
+          "share": 0.5001877769710322,
+          "wilson95": [
+            0.4987722547348177,
+            0.5016032961972583
+          ],
+          "exact95": [
+            0.4987712098077419,
+            0.5016043418642535
+          ],
+          "z": 0.25999944148328114,
+          "p_two_sided": 0.7959786398149802
+        }
+      ],
+      "chi2": 2.3413788785536127,
+      "dof": 4,
+      "p": 0.6732459194831952
+    }
+  },
+  "controls": {
+    "copy": [
+      {
+        "run": "L0-1801",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      },
+      {
+        "run": "L0-2801",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      },
+      {
+        "run": "L0-3801",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      },
+      {
+        "run": "L0-41001",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      },
+      {
+        "run": "L1-1802",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      },
+      {
+        "run": "L1-2802",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      },
+      {
+        "run": "L1-3802",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      },
+      {
+        "run": "L1-41002",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      },
+      {
+        "run": "L2-1803",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      },
+      {
+        "run": "L2-2803",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      },
+      {
+        "run": "L2-3803",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      },
+      {
+        "run": "L2-41003",
+        "home_json": true,
+        "pass_arrays": true,
+        "versions_arrays": true
+      }
+    ],
+    "reversal": {
+      "toward": "lighter",
+      "stated_bias": 0.02,
+      "offset": 0.17373710948513008,
+      "spheres": [
+        {
+          "run": "L0-1801",
+          "passes": 4,
+          "cells": {
+            "R0J0": 81,
+            "R0J1": 0,
+            "R1J0": 22,
+            "R1J1": 17
+          },
+          "comparisons": 120,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 39,
+            "reversed": 17,
+            "share": 0.4358974358974359,
+            "wilson95": [
+              0.2930475387568963,
+              0.5902430835133052
+            ],
+            "exact95": [
+              0.27810762967640934,
+              0.6037919829857288
+            ],
+            "z": -0.8006407690254357,
+            "p_two_sided": 0.5223973804968411
+          },
+          "identity": {
+            "q": [
+              0.8583333333333333,
+              0.14166666666666666
+            ],
+            "m": [
+              0.21359223300970873,
+              1.0
+            ],
+            "c0": 0.18333333333333332,
+            "c1": 0.14166666666666666,
+            "c0_wilson95": [
+              0.12430300356014223,
+              0.2620091351717033
+            ],
+            "c1_wilson95": [
+              0.09036879103483236,
+              0.21519494489857183
+            ],
+            "left_at_q": 1.7329750799081944,
+            "right_with_c0": 1.6964492894237302,
+            "right_with_c1": 1.9542783987258299,
+            "right_with_fair_c": 1.817077277212345,
+            "left_minus_fair_right": -0.08410219730415047,
+            "left_minus_fair_right_95": [
+              -0.26248386283984937,
+              0.12903210105448837
+            ],
+            "defect": 0.25782910930209985,
+            "defect_95": [
+              -0.3649703607496071,
+              0.8806285793538063
+            ],
+            "ceiling": 1.7372712839439852,
+            "ceiling_minus_left": 0.004296204035790785,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.042337398272173754
+            ]
+          }
+        },
+        {
+          "run": "L0-2801",
+          "passes": 2,
+          "cells": {
+            "R0J0": 37,
+            "R0J1": 0,
+            "R1J0": 9,
+            "R1J1": 14
+          },
+          "comparisons": 60,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 23,
+            "reversed": 14,
+            "share": 0.6086956521739131,
+            "wilson95": [
+              0.40785522391381707,
+              0.7784237720752205
+            ],
+            "exact95": [
+              0.3854189573888496,
+              0.8029235760309856
+            ],
+            "z": 1.0425720702853738,
+            "p_two_sided": 0.4048728942871094
+          },
+          "identity": {
+            "q": [
+              0.7666666666666667,
+              0.23333333333333334
+            ],
+            "m": [
+              0.1956521739130435,
+              1.0
+            ],
+            "c0": 0.15000000000000002,
+            "c1": 0.23333333333333334,
+            "c0_wilson95": [
+              0.08097440580167743,
+              0.2611458906977855
+            ],
+            "c1_wilson95": [
+              0.1443956173664283,
+              0.3543627037760196
+            ],
+            "left_at_q": 1.7940256760207722,
+            "right_with_c0": 1.897119984885881,
+            "right_with_c1": 1.455287232606842,
+            "right_with_fair_c": 1.6519975268528961,
+            "left_minus_fair_right": 0.1420281491678761,
+            "left_minus_fair_right_95": [
+              -0.11085174982095447,
+              0.43890581568008935
+            ],
+            "defect": -0.4418327522790392,
+            "defect_95": [
+              -1.2565043956593371,
+              0.372838891101259
+            ],
+            "ceiling": 1.8101086078962514,
+            "ceiling_minus_left": 0.016082931875479156,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.13482616517578494
+            ]
+          }
+        },
+        {
+          "run": "L0-3801",
+          "passes": 3,
+          "cells": {
+            "R0J0": 61,
+            "R0J1": 0,
+            "R1J0": 16,
+            "R1J1": 13
+          },
+          "comparisons": 90,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 29,
+            "reversed": 13,
+            "share": 0.4482758620689655,
+            "wilson95": [
+              0.28413168023037194,
+              0.6245203678902908
+            ],
+            "exact95": [
+              0.2644553037067049,
+              0.6430612891960847
+            ],
+            "z": -0.5570860145311556,
+            "p_two_sided": 0.711071103811264
+          },
+          "identity": {
+            "q": [
+              0.8555555555555555,
+              0.14444444444444443
+            ],
+            "m": [
+              0.2077922077922078,
+              1.0
+            ],
+            "c0": 0.17777777777777778,
+            "c1": 0.14444444444444443,
+            "c0_wilson95": [
+              0.11249737158330352,
+              0.26943892044704043
+            ],
+            "c1_wilson95": [
+              0.08639988786660785,
+              0.23159877920135785
+            ],
+            "left_at_q": 1.7572133007806747,
+            "right_with_c0": 1.7272209480904839,
+            "right_with_c1": 1.9348603128687285,
+            "right_with_fair_c": 1.8256610209037363,
+            "left_minus_fair_right": -0.06844772012306155,
+            "left_minus_fair_right_95": [
+              -0.27428731752396596,
+              0.1840199199830872
+            ],
+            "defect": 0.20763936477824455,
+            "defect_95": [
+              -0.5087797160683597,
+              0.9240584456248492
+            ],
+            "ceiling": 1.7600107709134747,
+            "ceiling_minus_left": 0.002797470132799962,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.045650944345183575
+            ]
+          }
+        },
+        {
+          "run": "L0-41001",
+          "passes": 3,
+          "cells": {
+            "R0J0": 59,
+            "R0J1": 0,
+            "R1J0": 13,
+            "R1J1": 18
+          },
+          "comparisons": 90,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 31,
+            "reversed": 18,
+            "share": 0.5806451612903226,
+            "wilson95": [
+              0.40766262495369715,
+              0.7358445693268776
+            ],
+            "exact95": [
+              0.39075922249209244,
+              0.7545240492613484
+            ],
+            "z": 0.8980265101338746,
+            "p_two_sided": 0.47312965989112854
+          },
+          "identity": {
+            "q": [
+              0.8,
+              0.2
+            ],
+            "m": [
+              0.18055555555555555,
+              1.0
+            ],
+            "c0": 0.14444444444444446,
+            "c1": 0.2,
+            "c0_wilson95": [
+              0.08639988786660785,
+              0.23159877920135785
+            ],
+            "c1_wilson95": [
+              0.13042401182717062,
+              0.2941373635114255
+            ],
+            "left_at_q": 1.8697758327818028,
+            "right_with_c0": 1.9348603128687283,
+            "right_with_c1": 1.6094379124341003,
+            "right_with_fair_c": 1.7589696464050641,
+            "left_minus_fair_right": 0.11080618637673867,
+            "left_minus_fair_right_95": [
+              -0.11700331059006941,
+              0.37840788867947106
+            ],
+            "defect": -0.325422400434628,
+            "defect_95": [
+              -1.0244812309975886,
+              0.3736364301283333
+            ],
+            "ceiling": 1.8777018990287797,
+            "ceiling_minus_left": 0.007926066246976893,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.08236349251627084
+            ]
+          }
+        },
+        {
+          "run": "L1-1802",
+          "passes": 50,
+          "cells": {
+            "R0J0": 5453,
+            "R0J1": 0,
+            "R1J0": 266,
+            "R1J1": 281
+          },
+          "comparisons": 6000,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 547,
+            "reversed": 281,
+            "share": 0.5137111517367459,
+            "wilson95": [
+              0.47187648168174773,
+              0.5553545840991646
+            ],
+            "exact95": [
+              0.47093473568309363,
+              0.5563387143173699
+            ],
+            "z": 0.6413536872135192,
+            "p_two_sided": 0.5494810023945197
+          },
+          "identity": {
+            "q": [
+              0.9531666666666667,
+              0.04683333333333333
+            ],
+            "m": [
+              0.046511627906976744,
+              1.0
+            ],
+            "c0": 0.044333333333333336,
+            "c1": 0.04683333333333333,
+            "c0_wilson95": [
+              0.03941015537148669,
+              0.04983961288037965
+            ],
+            "c1_wilson95": [
+              0.04177106810180165,
+              0.052475500982625774
+            ],
+            "left_at_q": 3.1134492395426387,
+            "right_with_c0": 3.116018439428493,
+            "right_with_c1": 3.0611600788764464,
+            "right_with_fair_c": 3.088213126348156,
+            "left_minus_fair_right": 0.025236113194482712,
+            "left_minus_fair_right_95": [
+              -0.049877552676750536,
+              0.1060744403488525
+            ],
+            "defect": -0.054858360552046743,
+            "defect_95": [
+              -0.22232965367418892,
+              0.11261293257009505
+            ],
+            "ceiling": 3.1135153092103742,
+            "ceiling_minus_left": 6.606966773547995e-05,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.0011122463861616971
+            ]
+          }
+        },
+        {
+          "run": "L1-2802",
+          "passes": 3,
+          "cells": {
+            "R0J0": 242,
+            "R0J1": 0,
+            "R1J0": 57,
+            "R1J1": 61
+          },
+          "comparisons": 360,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 118,
+            "reversed": 61,
+            "share": 0.5169491525423728,
+            "wilson95": [
+              0.427683082556778,
+              0.605146465272968
+            ],
+            "exact95": [
+              0.4231342951547602,
+              0.6098930718656181
+            ],
+            "z": 0.3682298471593294,
+            "p_two_sided": 0.7825558614117508
+          },
+          "identity": {
+            "q": [
+              0.8305555555555556,
+              0.16944444444444445
+            ],
+            "m": [
+              0.19063545150501673,
+              1.0
+            ],
+            "c0": 0.15833333333333335,
+            "c1": 0.16944444444444445,
+            "c0_wilson95": [
+              0.12425750882295035,
+              0.19962383005099021
+            ],
+            "c1_wilson95": [
+              0.1342298495605812,
+              0.2116390880491662
+            ],
+            "left_at_q": 1.8315606014582042,
+            "right_with_c0": 1.8430527636156053,
+            "right_with_c1": 1.7752301672768445,
+            "right_with_fair_c": 1.8085665875444363,
+            "left_minus_fair_right": 0.022994013913767875,
+            "left_minus_fair_right_95": [
+              -0.09424743542378988,
+              0.15140503129065186
+            ],
+            "defect": -0.06782259633876106,
+            "defect_95": [
+              -0.42695562211266136,
+              0.29131042943513874
+            ],
+            "ceiling": 1.8318794630174804,
+            "ceiling_minus_left": 0.00031886155927618454,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.0132680512956167
+            ]
+          }
+        },
+        {
+          "run": "L1-3802",
+          "passes": 5,
+          "cells": {
+            "R0J0": 418,
+            "R0J1": 0,
+            "R1J0": 90,
+            "R1J1": 92
+          },
+          "comparisons": 600,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 182,
+            "reversed": 92,
+            "share": 0.5054945054945055,
+            "wilson95": [
+              0.4334987720090374,
+              0.5772630892714946
+            ],
+            "exact95": [
+              0.43054387953987605,
+              0.5802632662995113
+            ],
+            "z": 0.14824986333222023,
+            "p_two_sided": 0.9409380458482184
+          },
+          "identity": {
+            "q": [
+              0.8466666666666667,
+              0.15333333333333332
+            ],
+            "m": [
+              0.17716535433070865,
+              1.0
+            ],
+            "c0": 0.15,
+            "c1": 0.15333333333333332,
+            "c0_wilson95": [
+              0.12365957580215664,
+              0.18079361490743384
+            ],
+            "c1_wilson95": [
+              0.12671592117000455,
+              0.18436152486616128
+            ],
+            "left_at_q": 1.8937498858556694,
+            "right_with_c0": 1.8971199848858813,
+            "right_with_c1": 1.875141078167106,
+            "right_with_fair_c": 1.8860701486992963,
+            "left_minus_fair_right": 0.0076797371563730454,
+            "left_minus_fair_right_95": [
+              -0.08968446491674276,
+              0.11330502399743958
+            ],
+            "defect": -0.02197890671877523,
+            "defect_95": [
+              -0.3115480981028907,
+              0.2675902846653398
+            ],
+            "ceiling": 1.8937810836203668,
+            "ceiling_minus_left": 3.119776469739932e-05,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.00654599058633365
+            ]
+          }
+        },
+        {
+          "run": "L1-41002",
+          "passes": 5,
+          "cells": {
+            "R0J0": 422,
+            "R0J1": 0,
+            "R1J0": 88,
+            "R1J1": 90
+          },
+          "comparisons": 600,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 178,
+            "reversed": 90,
+            "share": 0.5056179775280899,
+            "wilson95": [
+              0.4328310286152916,
+              0.5781675633063235
+            ],
+            "exact95": [
+              0.42980825623652663,
+              0.581237505899259
+            ],
+            "z": 0.14990633779917228,
+            "p_two_sided": 0.9402799587020466
+          },
+          "identity": {
+            "q": [
+              0.85,
+              0.15
+            ],
+            "m": [
+              0.17254901960784313,
+              1.0
+            ],
+            "c0": 0.14666666666666667,
+            "c1": 0.15,
+            "c0_wilson95": [
+              0.12060802259334437,
+              0.17722091278967084
+            ],
+            "c1_wilson95": [
+              0.12365957580215664,
+              0.18079361490743384
+            ],
+            "left_at_q": 1.9162219123601312,
+            "right_with_c0": 1.91959284073794,
+            "right_with_c1": 1.8971199848858813,
+            "right_with_fair_c": 1.9082932854840065,
+            "left_minus_fair_right": 0.007928626876124723,
+            "left_minus_fair_right_95": [
+              -0.09133961810298907,
+              0.11592633897887406
+            ],
+            "defect": -0.02247285585205863,
+            "defect_95": [
+              -0.3152555628361907,
+              0.2703098511320736
+            ],
+            "ceiling": 1.9162539394724254,
+            "ceiling_minus_left": 3.2027112294219506e-05,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.0065841912398116875
+            ]
+          }
+        },
+        {
+          "run": "L2-1803",
+          "passes": 31,
+          "cells": {
+            "R0J0": 13225,
+            "R0J1": 0,
+            "R1J0": 790,
+            "R1J1": 865
+          },
+          "comparisons": 14880,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 1655,
+            "reversed": 865,
+            "share": 0.5226586102719033,
+            "wilson95": [
+              0.49856969082525526,
+              0.546642586454889
+            ],
+            "exact95": [
+              0.498270078127578,
+              0.5469666493056402
+            ],
+            "z": 1.8435811728224767,
+            "p_two_sided": 0.06887914642933948
+          },
+          "identity": {
+            "q": [
+              0.9418682795698925,
+              0.058131720430107524
+            ],
+            "m": [
+              0.05636817695326436,
+              1.0
+            ],
+            "c0": 0.05309139784946237,
+            "c1": 0.058131720430107524,
+            "c0_wilson95": [
+              0.04960278921814212,
+              0.05681069705841676
+            ],
+            "c1_wilson95": [
+              0.054484862880897794,
+              0.062006666783519446
+            ],
+            "left_at_q": 2.9304680157706224,
+            "right_with_c0": 2.9357403629260155,
+            "right_with_c1": 2.8450438014552035,
+            "right_with_fair_c": 2.889364201135865,
+            "left_minus_fair_right": 0.04110381463475754,
+            "left_minus_fair_right_95": [
+              -0.0025392769626852996,
+              0.08655086992223637
+            ],
+            "defect": -0.09069656147081216,
+            "defect_95": [
+              -0.18711437524656863,
+              0.005721252304944138
+            ],
+            "ceiling": 2.9306872950746246,
+            "ceiling_minus_left": 0.00021927930400211793,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.0009467535190239573
+            ]
+          }
+        },
+        {
+          "run": "L2-2803",
+          "passes": 71,
+          "cells": {
+            "R0J0": 31251,
+            "R0J1": 0,
+            "R1J0": 1336,
+            "R1J1": 1493
+          },
+          "comparisons": 34080,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 2829,
+            "reversed": 1493,
+            "share": 0.5277483209614705,
+            "wilson95": [
+              0.5093267759742964,
+              0.5460946100376686
+            ],
+            "exact95": [
+              0.5091545260973228,
+              0.5462846471568277
+            ],
+            "z": 2.95177451406806,
+            "p_two_sided": 0.003350223291404242
+          },
+          "identity": {
+            "q": [
+              0.9561913145539906,
+              0.04380868544600939
+            ],
+            "m": [
+              0.04099794396538497,
+              1.0
+            ],
+            "c0": 0.0392018779342723,
+            "c1": 0.04380868544600939,
+            "c0_wilson95": [
+              0.03719279722159762,
+              0.041314828218849985
+            ],
+            "c1_wilson95": [
+              0.0416866598687274,
+              0.046033542164043796
+            ],
+            "left_at_q": 3.2341631558061743,
+            "right_with_c0": 3.239030626846661,
+            "right_with_c1": 3.1279231834040617,
+            "right_with_fair_c": 3.1819345902016303,
+            "left_minus_fair_right": 0.05222856560454403,
+            "left_minus_fair_right_95": [
+              0.017252214926721354,
+              0.08833734086236777
+            ],
+            "defect": -0.11110744344259932,
+            "defect_95": [
+              -0.18490345501996475,
+              -0.037311431865233786
+            ],
+            "ceiling": 3.234413175294588,
+            "ceiling_minus_left": 0.00025001948841385513,
+            "ceiling_minus_left_95": [
+              2.7866849860558318e-05,
+              0.0006998622919556219
+            ]
+          }
+        },
+        {
+          "run": "L2-3803",
+          "passes": 88,
+          "cells": {
+            "R0J0": 38758,
+            "R0J1": 0,
+            "R1J0": 1691,
+            "R1J1": 1791
+          },
+          "comparisons": 42240,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 3482,
+            "reversed": 1791,
+            "share": 0.5143595634692706,
+            "wilson95": [
+              0.4977522522838785,
+              0.5309352256698181
+            ],
+            "exact95": [
+              0.49760915767603475,
+              0.5310858345761428
+            ],
+            "z": 1.6946718543287687,
+            "p_two_sided": 0.09338653770057413
+          },
+          "identity": {
+            "q": [
+              0.9575994318181819,
+              0.042400568181818185
+            ],
+            "m": [
+              0.0418057306731934,
+              1.0
+            ],
+            "c0": 0.04003314393939394,
+            "c1": 0.042400568181818185,
+            "c0_wilson95": [
+              0.03820509419325365,
+              0.041944848186423474
+            ],
+            "c1_wilson95": [
+              0.040520212915954056,
+              0.04436414738343238
+            ],
+            "left_at_q": 3.21561148498314,
+            "right_with_c0": 3.2180475694815627,
+            "right_with_c1": 3.160593516319431,
+            "right_with_fair_c": 3.188907978611954,
+            "left_minus_fair_right": 0.026703506371185792,
+            "left_minus_fair_right_95": [
+              -0.004116503955652107,
+              0.05844453826085072
+            ],
+            "defect": -0.057454053162131515,
+            "defect_95": [
+              -0.12389915775723129,
+              0.008991051432968288
+            ],
+            "ceiling": 3.2156773384596,
+            "ceiling_minus_left": 6.585347645993167e-05,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.0003094282305022844
+            ]
+          }
+        },
+        {
+          "run": "L2-41003",
+          "passes": 176,
+          "cells": {
+            "R0J0": 81297,
+            "R0J1": 0,
+            "R1J0": 1505,
+            "R1J1": 1678
+          },
+          "comparisons": 84480,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 3183,
+            "reversed": 1678,
+            "share": 0.5271756204838203,
+            "wilson95": [
+              0.5098089650377668,
+              0.5444767602596627
+            ],
+            "exact95": [
+              0.5096559435660661,
+              0.5446453072312751
+            ],
+            "z": 3.066392781005366,
+            "p_two_sided": 0.0022935187572950236
+          },
+          "identity": {
+            "q": [
+              0.9801373106060606,
+              0.019862689393939394
+            ],
+            "m": [
+              0.01817588947126881,
+              1.0
+            ],
+            "c0": 0.017814867424242424,
+            "c1": 0.019862689393939394,
+            "c0_wilson95": [
+              0.016944554911127462,
+              0.01872902960846032
+            ],
+            "c1_wilson95": [
+              0.018943410574176808,
+              0.02082563165691487
+            ],
+            "left_at_q": 4.025560668287433,
+            "right_with_c0": 4.027721921757112,
+            "right_with_c1": 3.9189122119129367,
+            "right_with_fair_c": 3.971837852217941,
+            "left_minus_fair_right": 0.05372281606949203,
+            "left_minus_fair_right_95": [
+              0.01905916293953247,
+              0.08950200684348131
+            ],
+            "defect": -0.10880970984417536,
+            "defect_95": [
+              -0.17837852489533482,
+              -0.03924089479301595
+            ],
+            "ceiling": 4.025672000133037,
+            "ceiling_minus_left": 0.000111331845603857,
+            "ceiling_minus_left_95": [
+              1.4324101300644543e-05,
+              0.0003021755415266725
+            ]
+          }
+        }
+      ],
+      "pooled": {
+        "cells": {
+          "R0J0": 171304,
+          "R0J1": 0,
+          "R1J0": 5883,
+          "R1J1": 6413
+        },
+        "comparisons": 183600,
+        "forbidden": 0,
+        "fairness": {
+          "odd": 12296,
+          "reversed": 6413,
+          "share": 0.521551724137931,
+          "wilson95": [
+            0.5127169458777822,
+            0.5303730404260588
+          ],
+          "exact95": [
+            0.512677411367664,
+            0.5304158302895008
+          ],
+          "z": 4.7796263019410725,
+          "p_two_sided": 1.8302967186444123e-06
+        },
+        "identity": {
+          "q": [
+            0.9650708061002179,
+            0.034929193899782135
+          ],
+          "m": [
+            0.033202210094420016,
+            1.0
+          ],
+          "c0": 0.03204248366013072,
+          "c1": 0.034929193899782135,
+          "c0_wilson95": [
+            0.031246654002651916,
+            0.03285789503784556
+          ],
+          "c1_wilson95": [
+            0.034099057919566536,
+            0.0357787908056096
+          ],
+          "left_at_q": 3.4376796380126997,
+          "right_with_c0": 3.440692642304071,
+          "right_with_c1": 3.354432298019664,
+          "right_with_fair_c": 3.3966326525100405,
+          "left_minus_fair_right": 0.04104698550265917,
+          "left_minus_fair_right_95": [
+            0.02401587421439899,
+            0.0583487038415722
+          ],
+          "defect": -0.08626034428440689,
+          "defect_95": [
+            -0.12164193229959591,
+            -0.05087875626921775
+          ],
+          "ceiling": 3.4378017574806043,
+          "ceiling_minus_left": 0.00012211946790463557,
+          "ceiling_minus_left_95": [
+            4.224725610768587e-05,
+            0.00024415320884285663
+          ]
+        }
+      },
+      "strata": {
+        "holder": {
+          "meaning": "which home brings the spare unit",
+          "strata": [
+            {
+              "stratum": "lower-numbered home",
+              "odd": 6206,
+              "reversed": 3222,
+              "share": 0.5191749919432807,
+              "wilson95": [
+                0.5067363550282471,
+                0.5315899052439754
+              ],
+              "exact95": [
+                0.5066572523241528,
+                0.531674697059372
+              ],
+              "z": 3.0211415334276563,
+              "p_two_sided": 0.002623049723034607
+            },
+            {
+              "stratum": "higher-numbered home",
+              "odd": 6090,
+              "reversed": 3191,
+              "share": 0.5239737274220033,
+              "wilson95": [
+                0.5114193218440474,
+                0.536497907702077
+              ],
+              "exact95": [
+                0.511339426614104,
+                0.5365850491036899
+              ],
+              "z": 3.7417451562673154,
+              "p_two_sided": 0.00019179160832970204
+            }
+          ],
+          "chi2": 23.12795297945153,
+          "dof": 2,
+          "p": 9.502301840325891e-06
+        },
+        "kind": {
+          "meaning": "odd total of one unit (vacancy meets single) or three (single meets double)",
+          "strata": [
+            {
+              "stratum": "one unit",
+              "odd": 7384,
+              "reversed": 3895,
+              "share": 0.5274918743228603,
+              "wilson95": [
+                0.5160933882566144,
+                0.5388617704677593
+              ],
+              "exact95": [
+                0.5160280485473391,
+                0.5389339827993462
+              ],
+              "z": 4.724764750774637,
+              "p_two_sided": 2.4259432668092184e-06
+            },
+            {
+              "stratum": "three units",
+              "odd": 4912,
+              "reversed": 2518,
+              "share": 0.5126221498371335,
+              "wilson95": [
+                0.4986395699677386,
+                0.5265850026794328
+              ],
+              "exact95": [
+                0.49853817860301336,
+                0.5266911075293925
+              ],
+              "z": 1.7692634511595837,
+              "p_two_sided": 0.07924953532062841
+            }
+          ],
+          "chi2": 25.453695109771633,
+          "dof": 2,
+          "p": 2.9703001344477078e-06
+        },
+        "slot": {
+          "meaning": "position of the comparison among the lower home's three contacts of the pass",
+          "strata": [
+            {
+              "stratum": "first",
+              "odd": 4076,
+              "reversed": 2072,
+              "share": 0.5083415112855741,
+              "wilson95": [
+                0.4929932790871946,
+                0.5236740352401753
+              ],
+              "exact95": [
+                0.492869898159374,
+                0.5238011571531243
+              ],
+              "z": 1.0651035324502856,
+              "p_two_sided": 0.2939745465523855
+            },
+            {
+              "stratum": "second",
+              "odd": 4131,
+              "reversed": 2189,
+              "share": 0.5298959089808764,
+              "wilson95": [
+                0.5146552457944243,
+                0.5450810228049642
+              ],
+              "exact95": [
+                0.5145383140883203,
+                0.5452111863778826
+              ],
+              "z": 3.842990897276871,
+              "p_two_sided": 0.0001289332145459781
+            },
+            {
+              "stratum": "third",
+              "odd": 4089,
+              "reversed": 2152,
+              "share": 0.5262900464661286,
+              "wilson95": [
+                0.5109684147746039,
+                0.5415623275380852
+              ],
+              "exact95": [
+                0.510849457292096,
+                0.5416930382869812
+              ],
+              "z": 3.362249244246374,
+              "p_two_sided": 0.0008160072125370307
+            }
+          ],
+          "chi2": 27.20774455182628,
+          "dof": 3,
+          "p": 5.32552568158466e-06
+        },
+        "previous_split": {
+          "meaning": "on the same seam the previous pass's split readings favoured the home that is lighter, or heavier, at this comparison",
+          "strata": [
+            {
+              "stratum": "first pass",
+              "odd": 996,
+              "reversed": 507,
+              "share": 0.5090361445783133,
+              "wilson95": [
+                0.4780142607244622,
+                0.5399885934692725
+              ],
+              "exact95": [
+                0.4774996615792336,
+                0.5405190716902191
+              ],
+              "z": 0.5703518254720301,
+              "p_two_sided": 0.5901397295820858
+            },
+            {
+              "stratum": "favoured the lighter",
+              "odd": 4257,
+              "reversed": 2199,
+              "share": 0.5165609584214236,
+              "wilson95": [
+                0.5015411564338522,
+                0.5315508985892478
+              ],
+              "exact95": [
+                0.501424845024219,
+                0.5316743272793658
+              ],
+              "z": 2.1610623023970033,
+              "p_two_sided": 0.031881990440766304
+            },
+            {
+              "stratum": "favoured the heavier",
+              "odd": 7043,
+              "reversed": 3707,
+              "share": 0.5263382081499361,
+              "wilson95": [
+                0.5146660182645627,
+                0.537981682434821
+              ],
+              "exact95": [
+                0.5145973349739916,
+                0.5380572641782386
+              ],
+              "z": 4.420740938717467,
+              "p_two_sided": 1.0347187938879665e-05
+            }
+          ],
+          "chi2": 24.538441926913304,
+          "dof": 3,
+          "p": 1.928118244038378e-05
+        },
+        "previous_close": {
+          "meaning": "sign of the previous pass's closing reading on the seam, in the split convention, agrees or disagrees with the side of the lighter home",
+          "strata": [
+            {
+              "stratum": "first pass",
+              "odd": 996,
+              "reversed": 507,
+              "share": 0.5090361445783133,
+              "wilson95": [
+                0.4780142607244622,
+                0.5399885934692725
+              ],
+              "exact95": [
+                0.4774996615792336,
+                0.5405190716902191
+              ],
+              "z": 0.5703518254720301,
+              "p_two_sided": 0.5901397295820858
+            },
+            {
+              "stratum": "agrees",
+              "odd": 5537,
+              "reversed": 2905,
+              "share": 0.5246523388116309,
+              "wilson95": [
+                0.511485964043742,
+                0.537784530704921
+              ],
+              "exact95": [
+                0.5113981229301587,
+                0.5378805549050159
+              ],
+              "z": 3.6688113866960292,
+              "p_two_sided": 0.00025612824083905757
+            },
+            {
+              "stratum": "disagrees",
+              "odd": 5763,
+              "reversed": 3001,
+              "share": 0.5207357279194864,
+              "wilson95": [
+                0.5078282749805528,
+                0.533615555529897
+              ],
+              "exact95": [
+                0.50774328372485,
+                0.5337071642038502
+              ],
+              "z": 3.1482817449387355,
+              "p_two_sided": 0.0017155586608439458
+            }
+          ],
+          "chi2": 23.697156141484207,
+          "dof": 3,
+          "p": 2.8893668127021406e-05
+        },
+        "neighbours": {
+          "meaning": "non-single loads among the four other neighbours of the two homes, as committed in their previous versions",
+          "strata": [
+            {
+              "stratum": "0",
+              "odd": 7117,
+              "reversed": 3702,
+              "share": 0.5201629900238864,
+              "wilson95": [
+                0.5085483398996362,
+                0.5317558856135562
+              ],
+              "exact95": [
+                0.5084795735529445,
+                0.531829878950834
+              ],
+              "z": 3.401992985546977,
+              "p_two_sided": 0.0006975097271032019
+            },
+            {
+              "stratum": "1",
+              "odd": 4133,
+              "reversed": 2183,
+              "share": 0.5281877570771837,
+              "wilson95": [
+                0.5129493456864237,
+                0.5433738183311846
+              ],
+              "exact95": [
+                0.5128320910355838,
+                0.5435035429860492
+              ],
+              "z": 3.6242923168485706,
+              "p_two_sided": 0.0003066538930200456
+            },
+            {
+              "stratum": "2 or more",
+              "odd": 1046,
+              "reversed": 528,
+              "share": 0.5047801147227533,
+              "wilson95": [
+                0.4745188166939085,
+                0.5350064310622937
+              ],
+              "exact95": [
+                0.4740256872200815,
+                0.5355075771007056
+              ],
+              "z": 0.30919620705155315,
+              "p_two_sided": 0.780815770864165
+            }
+          ],
+          "chi2": 24.80465336613348,
+          "dof": 3,
+          "p": 1.6962877719530525e-05
+        },
+        "pass": {
+          "meaning": "active version of the comparison",
+          "strata": [
+            {
+              "stratum": "1",
+              "odd": 996,
+              "reversed": 507,
+              "share": 0.5090361445783133,
+              "wilson95": [
+                0.4780142607244622,
+                0.5399885934692725
+              ],
+              "exact95": [
+                0.4774996615792336,
+                0.5405190716902191
+              ],
+              "z": 0.5703518254720301,
+              "p_two_sided": 0.5901397295820858
+            },
+            {
+              "stratum": "2 to 10",
+              "odd": 3739,
+              "reversed": 1946,
+              "share": 0.5204600160470714,
+              "wilson95": [
+                0.5044340844513338,
+                0.5364439494390485
+              ],
+              "exact95": [
+                0.5043024271154517,
+                0.5365855922113006
+              ],
+              "z": 2.502152055811927,
+              "p_two_sided": 0.012915703207868412
+            },
+            {
+              "stratum": "11 to 100",
+              "odd": 6870,
+              "reversed": 3597,
+              "share": 0.5235807860262008,
+              "wilson95": [
+                0.5117607294601793,
+                0.5353744862617712
+              ],
+              "exact95": [
+                0.5116899295220996,
+                0.5354516157544428
+              ],
+              "z": 3.90900874199306,
+              "p_two_sided": 9.714468782246313e-05
+            },
+            {
+              "stratum": "101 or more",
+              "odd": 691,
+              "reversed": 363,
+              "share": 0.5253256150506512,
+              "wilson95": [
+                0.4880559814022323,
+                0.5623152213458062
+              ],
+              "exact95": [
+                0.48732912781438026,
+                0.5631049887968014
+              ],
+              "z": 1.3314627495899336,
+              "p_two_sided": 0.19582928730718482
+            }
+          ],
+          "chi2": 23.63920851374688,
+          "dof": 4,
+          "p": 9.433779294643589e-05
+        }
+      }
+    },
+    "endpoint": {
+      "toward": "lower",
+      "stated_bias": 0.05,
+      "offset": 0.43530367460104796,
+      "spheres": [
+        {
+          "run": "L0-1801",
+          "passes": 4,
+          "cells": {
+            "R0J0": 87,
+            "R0J1": 0,
+            "R1J0": 20,
+            "R1J1": 13
+          },
+          "comparisons": 120,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 33,
+            "reversed": 13,
+            "share": 0.3939393939393939,
+            "wilson95": [
+              0.2468310743447709,
+              0.5631655918005977
+            ],
+            "exact95": [
+              0.2290662383642008,
+              0.5786062786117496
+            ],
+            "z": -1.2185435916898848,
+            "p_two_sided": 0.296206368599087
+          },
+          "identity": {
+            "q": [
+              0.8916666666666667,
+              0.10833333333333334
+            ],
+            "m": [
+              0.18691588785046728,
+              1.0
+            ],
+            "c0": 0.16666666666666666,
+            "c1": 0.10833333333333334,
+            "c0_wilson95": [
+              0.11055996367984618,
+              0.24345281393262286
+            ],
+            "c1_wilson95": [
+              0.06441141154173441,
+              0.17655360215291666
+            ],
+            "left_at_q": 1.8384276184714041,
+            "right_with_c0": 1.791759469228055,
+            "right_with_c1": 2.222542385320509,
+            "right_with_fair_c": 1.984131361875511,
+            "left_minus_fair_right": -0.14570374340410686,
+            "left_minus_fair_right_95": [
+              -0.3339571304456743,
+              0.09571376498253814
+            ],
+            "defect": 0.43078291609245434,
+            "defect_95": [
+              -0.25401951419494134,
+              1.1155853463798502
+            ],
+            "ceiling": 1.8484548129046003,
+            "ceiling_minus_left": 0.010027194433196218,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.054639616337205155
+            ]
+          }
+        },
+        {
+          "run": "L0-2801",
+          "passes": 2,
+          "cells": {
+            "R0J0": 37,
+            "R0J1": 0,
+            "R1J0": 9,
+            "R1J1": 14
+          },
+          "comparisons": 60,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 23,
+            "reversed": 14,
+            "share": 0.6086956521739131,
+            "wilson95": [
+              0.40785522391381707,
+              0.7784237720752205
+            ],
+            "exact95": [
+              0.3854189573888496,
+              0.8029235760309856
+            ],
+            "z": 1.0425720702853738,
+            "p_two_sided": 0.4048728942871094
+          },
+          "identity": {
+            "q": [
+              0.7666666666666667,
+              0.23333333333333334
+            ],
+            "m": [
+              0.1956521739130435,
+              1.0
+            ],
+            "c0": 0.15000000000000002,
+            "c1": 0.23333333333333334,
+            "c0_wilson95": [
+              0.08097440580167743,
+              0.2611458906977855
+            ],
+            "c1_wilson95": [
+              0.1443956173664283,
+              0.3543627037760196
+            ],
+            "left_at_q": 1.7940256760207722,
+            "right_with_c0": 1.897119984885881,
+            "right_with_c1": 1.455287232606842,
+            "right_with_fair_c": 1.6519975268528961,
+            "left_minus_fair_right": 0.1420281491678761,
+            "left_minus_fair_right_95": [
+              -0.11085174982095447,
+              0.43890581568008935
+            ],
+            "defect": -0.4418327522790392,
+            "defect_95": [
+              -1.2565043956593371,
+              0.372838891101259
+            ],
+            "ceiling": 1.8101086078962514,
+            "ceiling_minus_left": 0.016082931875479156,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.13482616517578494
+            ]
+          }
+        },
+        {
+          "run": "L0-3801",
+          "passes": 6,
+          "cells": {
+            "R0J0": 110,
+            "R0J1": 0,
+            "R1J0": 32,
+            "R1J1": 38
+          },
+          "comparisons": 180,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 70,
+            "reversed": 38,
+            "share": 0.5428571428571428,
+            "wilson95": [
+              0.4269825920547558,
+              0.6542725740243641
+            ],
+            "exact95": [
+              0.41942089631504614,
+              0.6625523019270192
+            ],
+            "z": 0.7171371656006361,
+            "p_two_sided": 0.5504125118224712
+          },
+          "identity": {
+            "q": [
+              0.7888888888888889,
+              0.2111111111111111
+            ],
+            "m": [
+              0.22535211267605634,
+              1.0
+            ],
+            "c0": 0.17777777777777778,
+            "c1": 0.2111111111111111,
+            "c0_wilson95": [
+              0.12883593460378479,
+              0.24018560850125475
+            ],
+            "c1_wilson95": [
+              0.15784799003901073,
+              0.2764471865379213
+            ],
+            "left_at_q": 1.690941449405967,
+            "right_with_c0": 1.7272209480904839,
+            "right_with_c1": 1.5553706911638245,
+            "right_with_fair_c": 1.6376087894007967,
+            "left_minus_fair_right": 0.05333266000517023,
+            "left_minus_fair_right_95": [
+              -0.08746095326050818,
+              0.20665734536601255
+            ],
+            "defect": -0.17185025692665928,
+            "defect_95": [
+              -0.6378733660888396,
+              0.2941728522355209
+            ],
+            "ceiling": 1.6933193964148026,
+            "ceiling_minus_left": 0.002377947008835646,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.03447831695268011
+            ]
+          }
+        },
+        {
+          "run": "L0-41001",
+          "passes": 3,
+          "cells": {
+            "R0J0": 60,
+            "R0J1": 0,
+            "R1J0": 11,
+            "R1J1": 19
+          },
+          "comparisons": 90,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 30,
+            "reversed": 19,
+            "share": 0.6333333333333333,
+            "wilson95": [
+              0.45513563654794875,
+              0.7812607919389928
+            ],
+            "exact95": [
+              0.43855984901195755,
+              0.8007013749879655
+            ],
+            "z": 1.4605934866804429,
+            "p_two_sided": 0.20048842206597334
+          },
+          "identity": {
+            "q": [
+              0.7888888888888889,
+              0.2111111111111111
+            ],
+            "m": [
+              0.15492957746478872,
+              1.0
+            ],
+            "c0": 0.1222222222222222,
+            "c1": 0.2111111111111111,
+            "c0_wilson95": [
+              0.06963615965482382,
+              0.2057374241048897
+            ],
+            "c1_wilson95": [
+              0.13952592118014923,
+              0.30634799581257294
+            ],
+            "left_at_q": 1.9865329484097465,
+            "right_with_c0": 2.101914397531895,
+            "right_with_c1": 1.5553706911638245,
+            "right_with_fair_c": 1.791759469228055,
+            "left_minus_fair_right": 0.19477347918169152,
+            "left_minus_fair_right_95": [
+              -0.05862954109989582,
+              0.49520540626880294
+            ],
+            "defect": -0.5465437063680699,
+            "defect_95": [
+              -1.2730288251946333,
+              0.17994141245849424
+            ],
+            "ceiling": 2.0088239744658827,
+            "ceiling_minus_left": 0.0222910260561362,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.12387428296915681
+            ]
+          }
+        },
+        {
+          "run": "L1-1802",
+          "passes": 61,
+          "cells": {
+            "R0J0": 6633,
+            "R0J1": 0,
+            "R1J0": 367,
+            "R1J1": 320
+          },
+          "comparisons": 7320,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 687,
+            "reversed": 320,
+            "share": 0.4657933042212518,
+            "wilson95": [
+              0.4287858320384444,
+              0.5031811925228323
+            ],
+            "exact95": [
+              0.4279804847852199,
+              0.5039011061884873
+            ],
+            "z": -1.7931618452338118,
+            "p_two_sided": 0.07918191063620955
+          },
+          "identity": {
+            "q": [
+              0.9562841530054644,
+              0.04371584699453552
+            ],
+            "m": [
+              0.05242857142857143,
+              1.0
+            ],
+            "c0": 0.05013661202185792,
+            "c1": 0.04371584699453552,
+            "c0_wilson95": [
+              0.045369114849699486,
+              0.05537602866129938
+            ],
+            "c1_wilson95": [
+              0.03926641412841224,
+              0.04864393489276486
+            ],
+            "left_at_q": 2.9989946158302208,
+            "right_with_c0": 2.993003758900787,
+            "right_with_c1": 3.130044611161585,
+            "right_with_fair_c": 3.059178495292953,
+            "left_minus_fair_right": -0.06018387946273229,
+            "left_minus_fair_right_95": [
+              -0.12161426964870437,
+              0.005781778546172678
+            ],
+            "defect": 0.13704085226079812,
+            "defect_95": [
+              -0.012724941794824408,
+              0.28680664631642055
+            ],
+            "ceiling": 2.9994039986282433,
+            "ceiling_minus_left": 0.0004093827980224951,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.0017368496493053165
+            ]
+          }
+        },
+        {
+          "run": "L1-2802",
+          "passes": 3,
+          "cells": {
+            "R0J0": 248,
+            "R0J1": 0,
+            "R1J0": 54,
+            "R1J1": 58
+          },
+          "comparisons": 360,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 112,
+            "reversed": 58,
+            "share": 0.5178571428571429,
+            "wilson95": [
+              0.42626984959636605,
+              0.6082601022941002
+            ],
+            "exact95": [
+              0.421474764198061,
+              0.613272007118936
+            ],
+            "z": 0.3779644730092272,
+            "p_two_sided": 0.7769647513696717
+          },
+          "identity": {
+            "q": [
+              0.8388888888888889,
+              0.16111111111111112
+            ],
+            "m": [
+              0.17880794701986755,
+              1.0
+            ],
+            "c0": 0.15,
+            "c1": 0.16111111111111112,
+            "c0_wilson95": [
+              0.11681975018590668,
+              0.1905708896361788
+            ],
+            "c1_wilson95": [
+              0.1267448291658146,
+              0.2026334093920777
+            ],
+            "left_at_q": 1.885607151799869,
+            "right_with_c0": 1.8971199848858813,
+            "right_with_c1": 1.8256610209037363,
+            "right_with_fair_c": 1.8607523407150064,
+            "left_minus_fair_right": 0.024854811084862538,
+            "left_minus_fair_right_95": [
+              -0.09815225145270645,
+              0.16074510456584368
+            ],
+            "defect": -0.07145896398214498,
+            "defect_95": [
+              -0.4400044970127045,
+              0.29708656904841496
+            ],
+            "ceiling": 1.8859466842877561,
+            "ceiling_minus_left": 0.00033953248788720636,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.0135269214457856
+            ]
+          }
+        },
+        {
+          "run": "L1-3802",
+          "passes": 5,
+          "cells": {
+            "R0J0": 424,
+            "R0J1": 0,
+            "R1J0": 95,
+            "R1J1": 81
+          },
+          "comparisons": 600,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 176,
+            "reversed": 81,
+            "share": 0.4602272727272727,
+            "wilson95": [
+              0.3882276996884185,
+              0.5339259566942385
+            ],
+            "exact95": [
+              0.38498136010969386,
+              0.536835387562826
+            ],
+            "z": -1.0552897060221726,
+            "p_two_sided": 0.3271404550920962
+          },
+          "identity": {
+            "q": [
+              0.865,
+              0.135
+            ],
+            "m": [
+              0.18304431599229287,
+              1.0
+            ],
+            "c0": 0.15833333333333333,
+            "c1": 0.135,
+            "c0_wilson95": [
+              0.13130914966399204,
+              0.18970467936203678
+            ],
+            "c1_wilson95": [
+              0.10996732443966874,
+              0.1646767173003328
+            ],
+            "left_at_q": 1.8645755081008992,
+            "right_with_c0": 1.8430527636156055,
+            "right_with_c1": 2.0024805005437076,
+            "right_with_fair_c": 1.91959284073794,
+            "left_minus_fair_right": -0.05501733263704067,
+            "left_minus_fair_right_95": [
+              -0.14996300464733836,
+              0.04897717877462826
+            ],
+            "defect": 0.15942773692810217,
+            "defect_95": [
+              -0.1359126587524905,
+              0.4547681326086946
+            ],
+            "ceiling": 1.8661180365466015,
+            "ceiling_minus_left": 0.0015425284457022403,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.011723708498707852
+            ]
+          }
+        },
+        {
+          "run": "L1-41002",
+          "passes": 7,
+          "cells": {
+            "R0J0": 611,
+            "R0J1": 0,
+            "R1J0": 117,
+            "R1J1": 112
+          },
+          "comparisons": 840,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 229,
+            "reversed": 112,
+            "share": 0.4890829694323144,
+            "wilson95": [
+              0.425055529738007,
+              0.5534706312587321
+            ],
+            "exact95": [
+              0.4226674398878093,
+              0.5557847356301988
+            ],
+            "z": -0.3304093002275449,
+            "p_two_sided": 0.791597018342326
+          },
+          "identity": {
+            "q": [
+              0.8666666666666667,
+              0.13333333333333333
+            ],
+            "m": [
+              0.16071428571428573,
+              1.0
+            ],
+            "c0": 0.1392857142857143,
+            "c1": 0.13333333333333333,
+            "c0_wilson95": [
+              0.1175086842597442,
+              0.16434693723708071
+            ],
+            "c1_wilson95": [
+              0.11200611103645644,
+              0.15799894315833587
+            ],
+            "left_at_q": 1.977051298839958,
+            "right_with_c0": 1.9712279570396032,
+            "right_with_c1": 2.0149030205422647,
+            "right_with_fair_c": 1.9928270688430652,
+            "left_minus_fair_right": -0.015775770003107148,
+            "left_minus_fair_right_95": [
+              -0.1046639214948819,
+              0.08070703330227369
+            ],
+            "defect": 0.043675063502661635,
+            "defect_95": [
+              -0.21470351707465532,
+              0.3020536440799783
+            ],
+            "ceiling": 1.9771626925594177,
+            "ceiling_minus_left": 0.00011139371945967369,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.005048330680640367
+            ]
+          }
+        },
+        {
+          "run": "L2-1803",
+          "passes": 29,
+          "cells": {
+            "R0J0": 12403,
+            "R0J1": 0,
+            "R1J0": 766,
+            "R1J1": 751
+          },
+          "comparisons": 13920,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 1517,
+            "reversed": 751,
+            "share": 0.4950560316413975,
+            "wilson95": [
+              0.46994069178851283,
+              0.520196347208549
+            ],
+            "exact95": [
+              0.46959709124620885,
+              0.5205341447629288
+            ],
+            "z": -0.3851221244723226,
+            "p_two_sided": 0.719273358349193
+          },
+          "identity": {
+            "q": [
+              0.9460488505747127,
+              0.05395114942528736
+            ],
+            "m": [
+              0.05816690713038196,
+              1.0
+            ],
+            "c0": 0.05502873563218391,
+            "c1": 0.05395114942528736,
+            "c0_wilson95": [
+              0.051361835864452414,
+              0.05894116229614104
+            ],
+            "c1_wilson95": [
+              0.050319649793962355,
+              0.05782877054493412
+            ],
+            "left_at_q": 2.900966730024279,
+            "right_with_c0": 2.8998997641478192,
+            "right_with_c1": 2.919676282124276,
+            "right_with_fair_c": 2.909739135099824,
+            "left_minus_fair_right": -0.008772405075544665,
+            "left_minus_fair_right_95": [
+              -0.05221552979508992,
+              0.03664884221608267
+            ],
+            "defect": 0.019776517976456607,
+            "defect_95": [
+              -0.08082936756073211,
+              0.1203824035136453
+            ],
+            "ceiling": 2.900976770175457,
+            "ceiling_minus_left": 1.0040151178003498e-05,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.00036507632262683387
+            ]
+          }
+        },
+        {
+          "run": "L2-2803",
+          "passes": 53,
+          "cells": {
+            "R0J0": 22745,
+            "R0J1": 0,
+            "R1J0": 1385,
+            "R1J1": 1310
+          },
+          "comparisons": 25440,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 2695,
+            "reversed": 1310,
+            "share": 0.48608534322820035,
+            "wilson95": [
+              0.467248634927704,
+              0.5049616630300084
+            ],
+            "exact95": [
+              0.4670536740634859,
+              0.5051472715285747
+            ],
+            "z": -1.4447139909926616,
+            "p_two_sided": 0.15401369805090426
+          },
+          "identity": {
+            "q": [
+              0.9485062893081762,
+              0.0514937106918239
+            ],
+            "m": [
+              0.05739743058433485,
+              1.0
+            ],
+            "c0": 0.05444182389937107,
+            "c1": 0.0514937106918239,
+            "c0_wilson95": [
+              0.0517204459508289,
+              0.057297740760874495
+            ],
+            "c1_wilson95": [
+              0.048845055192702685,
+              0.054277795304036244
+            ],
+            "left_at_q": 2.913489408312902,
+            "right_with_c0": 2.9106225988326195,
+            "right_with_c1": 2.966295601258861,
+            "right_with_fair_c": 2.9380717146709063,
+            "left_minus_fair_right": -0.024582306358004402,
+            "left_minus_fair_right_95": [
+              -0.056952897794377844,
+              0.008911191000534835
+            ],
+            "defect": 0.055673002426241576,
+            "defect_95": [
+              -0.01984730360768229,
+              0.13119330846016514
+            ],
+            "ceiling": 2.913566374876633,
+            "ceiling_minus_left": 7.696656373124e-05,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.00042126513661022713
+            ]
+          }
+        },
+        {
+          "run": "L2-3803",
+          "passes": 90,
+          "cells": {
+            "R0J0": 39851,
+            "R0J1": 0,
+            "R1J0": 1702,
+            "R1J1": 1647
+          },
+          "comparisons": 43200,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 3349,
+            "reversed": 1647,
+            "share": 0.49178859361003285,
+            "wilson95": [
+              0.47487594758830687,
+              0.5087200557791338
+            ],
+            "exact95": [
+              0.4747209635129822,
+              0.5088705759258004
+            ],
+            "z": -0.9503971290446889,
+            "p_two_sided": 0.35076102375760326
+          },
+          "identity": {
+            "q": [
+              0.961875,
+              0.038125
+            ],
+            "m": [
+              0.040959738165716075,
+              1.0
+            ],
+            "c0": 0.039398148148148154,
+            "c1": 0.038125,
+            "c0_wilson95": [
+              0.03760423485746769,
+              0.041273970037086515
+            ],
+            "c1_wilson95": [
+              0.03635987746247439,
+              0.039972257539085565
+            ],
+            "left_at_q": 3.2352888171715675,
+            "right_with_c0": 3.234036465098882,
+            "right_with_c1": 3.2668850440545616,
+            "right_with_fair_c": 3.2503258819979424,
+            "left_minus_fair_right": -0.015037064826374902,
+            "left_minus_fair_right_95": [
+              -0.04532365287569551,
+              0.016218250850177807
+            ],
+            "defect": 0.032848578955679206,
+            "defect_95": [
+              -0.03488376012242653,
+              0.1005809180337847
+            ],
+            "ceiling": 3.2353088034811552,
+            "ceiling_minus_left": 1.99863095877717e-05,
+            "ceiling_minus_left_95": [
+              0.0,
+              0.0001850501938309712
+            ]
+          }
+        },
+        {
+          "run": "L2-41003",
+          "passes": 129,
+          "cells": {
+            "R0J0": 58929,
+            "R0J1": 0,
+            "R1J0": 1501,
+            "R1J1": 1490
+          },
+          "comparisons": 61920,
+          "forbidden": 0,
+          "fairness": {
+            "odd": 2991,
+            "reversed": 1490,
+            "share": 0.4981611501170177,
+            "wilson95": [
+              0.48025628571938817,
+              0.5160707318702736
+            ],
+            "exact95": [
+              0.48008447458634324,
+              0.5162414265602231
+            ],
+            "z": -0.20113353133083048,
+            "p_two_sided": 0.8549206288504382
+          },
+          "identity": {
+            "q": [
+              0.97593669250646,
+              0.02406330749354005
+            ],
+            "m": [
+              0.024838656296541452,
+              1.0
+            ],
+            "c0": 0.02424095607235142,
+            "c1": 0.02406330749354005,
+            "c0_wilson95": [
+              0.02305877247848305,
+              0.025482167295409634
+            ],
+            "c1_wilson95": [
+              0.022885470275155837,
+              0.025300194382049685
+            ],
+            "left_at_q": 3.7198886726688096,
+            "right_with_c0": 3.719711676630147,
+            "right_with_c1": 3.727067109324104,
+            "right_with_fair_c": 3.723382630193606,
+            "left_minus_fair_right": -0.0034939575247965315,
+            "left_minus_fair_right_95": [
+              -0.03689468898546666,
+              0.031066318847085217
+            ],
+            "defect": 0.007355432693957107,
+            "defect_95": [
+              -0.06430507754603464,
+              0.07901594293394908
+            ],
+            "ceiling": 3.719889309431318,
+            "ceiling_minus_left": 6.367625084990891e-07,
+            "ceiling_minus_left_95": [
+              0.0,
+              7.254883685048341e-05
+            ]
+          }
+        }
+      ],
+      "pooled": {
+        "cells": {
+          "R0J0": 142138,
+          "R0J1": 0,
+          "R1J0": 6059,
+          "R1J1": 5853
+        },
+        "comparisons": 154050,
+        "forbidden": 0,
+        "fairness": {
+          "odd": 11912,
+          "reversed": 5853,
+          "share": 0.4913532572196105,
+          "wilson95": [
+            0.4823798801874391,
+            0.50033220936898
+          ],
+          "exact95": [
+            0.48233670723241434,
+            0.5003740345727141
+          ],
+          "z": -1.8874474894736764,
+          "p_two_sided": 0.06033762872366416
+        },
+        "identity": {
+          "q": [
+            0.9620058422590069,
+            0.037994157740993184
+          ],
+          "m": [
+            0.04088476824767033,
+            1.0
+          ],
+          "c0": 0.0393313859136644,
+          "c1": 0.037994157740993184,
+          "c0_wilson95": [
+            0.03837214259593728,
+            0.04031360353043192
+          ],
+          "c1_wilson95": [
+            0.03705092594417329,
+            0.03896043052661482
+          ],
+          "left_at_q": 3.237046688940478,
+          "right_with_c0": 3.235732455079825,
+          "right_with_c1": 3.2703228747335933,
+          "right_with_fair_c": 3.2528781102209146,
+          "left_minus_fair_right": -0.015831421280436686,
+          "left_minus_fair_right_95": [
+            -0.03200348421132704,
+            0.0006132288786799833
+          ],
+          "defect": 0.0345904196537682,
+          "defect_95": [
+            -0.0013288376714597882,
+            0.0705096769789961
+          ],
+          "ceiling": 3.2370687899591726,
+          "ceiling_minus_left": 2.210101869470904e-05,
+          "ceiling_minus_left_95": [
+            0.0,
+            9.123353469941975e-05
+          ]
+        }
+      },
+      "strata": {
+        "holder": {
+          "meaning": "which home brings the spare unit",
+          "strata": [
+            {
+              "stratum": "lower-numbered home",
+              "odd": 6551,
+              "reversed": 2909,
+              "share": 0.4440543428484201,
+              "wilson95": [
+                0.4320588688278112,
+                0.45611539067107887
+              ],
+              "exact95": [
+                0.4319734369508469,
+                0.45618508743898856
+              ],
+              "z": -9.056286953504518,
+              "p_two_sided": 1.3875135974854022e-19
+            },
+            {
+              "stratum": "higher-numbered home",
+              "odd": 5361,
+              "reversed": 2944,
+              "share": 0.549151277746689,
+              "wilson95": [
+                0.5358013465961405,
+                0.5624308200102973
+              ],
+              "exact95": [
+                0.5357148188304315,
+                0.5625341879216705
+              ],
+              "z": 7.197600068426299,
+              "p_two_sided": 6.497494889008187e-13
+            }
+          ],
+          "chi2": 133.8217801292264,
+          "dof": 2,
+          "p": 8.729103958251391e-30
+        },
+        "kind": {
+          "meaning": "odd total of one unit (vacancy meets single) or three (single meets double)",
+          "strata": [
+            {
+              "stratum": "one unit",
+              "odd": 6979,
+              "reversed": 3424,
+              "share": 0.49061470124659695,
+              "wilson95": [
+                0.47889452221516016,
+                0.502345206515252
+              ],
+              "exact95": [
+                0.47882047623416785,
+                0.5024167720210553
+              ],
+              "z": -1.5681034000956706,
+              "p_two_sided": 0.1196701551318561
+            },
+            {
+              "stratum": "three units",
+              "odd": 4933,
+              "reversed": 2429,
+              "share": 0.4923981350091222,
+              "wilson95": [
+                0.47845825302242057,
+                0.5063498473337298
+              ],
+              "exact95": [
+                0.47835353526942687,
+                0.5064517381819114
+              ],
+              "z": -1.0678388214668282,
+              "p_two_sided": 0.29206474938360305
+            }
+          ],
+          "chi2": 3.5992280220232677,
+          "dof": 2,
+          "p": 0.16536270408754766
+        },
+        "slot": {
+          "meaning": "position of the comparison among the lower home's three contacts of the pass",
+          "strata": [
+            {
+              "stratum": "first",
+              "odd": 4016,
+              "reversed": 1964,
+              "share": 0.48904382470119523,
+              "wilson95": [
+                0.47360141426565,
+                0.504507175114933
+              ],
+              "exact95": [
+                0.4734717812675129,
+                0.504631822560401
+              ],
+              "z": -1.388627686815167,
+              "p_two_sided": 0.1697918237228731
+            },
+            {
+              "stratum": "second",
+              "odd": 3971,
+              "reversed": 1966,
+              "share": 0.49508939813648956,
+              "wilson95": [
+                0.4795510574550302,
+                0.5106372304543018
+              ],
+              "exact95": [
+                0.4794213298197563,
+                0.5107646987096133
+              ],
+              "z": -0.618891707291199,
+              "p_two_sided": 0.5464989556884009
+            },
+            {
+              "stratum": "third",
+              "odd": 3925,
+              "reversed": 1923,
+              "share": 0.4899363057324841,
+              "wilson95": [
+                0.47431474321927203,
+                0.5055775479744498
+              ],
+              "exact95": [
+                0.4741822831184695,
+                0.505705324585368
+              ],
+              "z": -1.260977277458843,
+              "p_two_sided": 0.21312069586752486
+            }
+          ],
+          "chi2": 3.9013774922109725,
+          "dof": 3,
+          "p": 0.2723123943012569
+        },
+        "previous_split": {
+          "meaning": "on the same seam the previous pass's split readings favoured the home that is lighter, or heavier, at this comparison",
+          "strata": [
+            {
+              "stratum": "first pass",
+              "odd": 987,
+              "reversed": 473,
+              "share": 0.47922998986828774,
+              "wilson95": [
+                0.44820463835132507,
+                0.510416390638723
+              ],
+              "exact95": [
+                0.4476589130225057,
+                0.5109253017823661
+              ],
+              "z": -1.3050443788624222,
+              "p_two_sided": 0.20291845326843805
+            },
+            {
+              "stratum": "favoured the lighter",
+              "odd": 3954,
+              "reversed": 1958,
+              "share": 0.49519473950429943,
+              "wilson95": [
+                0.47962293999113753,
+                0.5107758669354737
+              ],
+              "exact95": [
+                0.47949267343217483,
+                0.5109039132649449
+              ],
+              "z": -0.6043176297885428,
+              "p_two_sided": 0.5562595281311093
+            },
+            {
+              "stratum": "favoured the heavier",
+              "odd": 6971,
+              "reversed": 3422,
+              "share": 0.4908908334528762,
+              "wilson95": [
+                0.4791636660184682,
+                0.5026280348037218
+              ],
+              "exact95": [
+                0.4790895709076923,
+                0.502699719695281
+              ],
+              "z": -1.5210944424885144,
+              "p_two_sided": 0.13126291583206495
+            }
+          ],
+          "chi2": 4.382068931443092,
+          "dof": 3,
+          "p": 0.2230537840242922
+        },
+        "previous_close": {
+          "meaning": "sign of the previous pass's closing reading on the seam, in the split convention, agrees or disagrees with the side of the lighter home",
+          "strata": [
+            {
+              "stratum": "first pass",
+              "odd": 987,
+              "reversed": 473,
+              "share": 0.47922998986828774,
+              "wilson95": [
+                0.44820463835132507,
+                0.510416390638723
+              ],
+              "exact95": [
+                0.4476589130225057,
+                0.5109253017823661
+              ],
+              "z": -1.3050443788624222,
+              "p_two_sided": 0.20291845326843805
+            },
+            {
+              "stratum": "agrees",
+              "odd": 5349,
+              "reversed": 2631,
+              "share": 0.4918676388109927,
+              "wilson95": [
+                0.4784807640814163,
+                0.5052661858947246
+              ],
+              "exact95": [
+                0.47838416657203414,
+                0.5053599905762384
+              ],
+              "z": -1.1895506911801903,
+              "p_two_sided": 0.23964095294405022
+            },
+            {
+              "stratum": "disagrees",
+              "odd": 5576,
+              "reversed": 2749,
+              "share": 0.4930057388809182,
+              "wilson95": [
+                0.4798926425094221,
+                0.5061284656930884
+              ],
+              "exact95": [
+                0.479800196907775,
+                0.5062186055246776
+              ],
+              "z": -1.0445595888108812,
+              "p_two_sided": 0.30246168238248977
+            }
+          ],
+          "chi2": 4.2092764122644315,
+          "dof": 3,
+          "p": 0.23973478000358123
+        },
+        "neighbours": {
+          "meaning": "non-single loads among the four other neighbours of the two homes, as committed in their previous versions",
+          "strata": [
+            {
+              "stratum": "0",
+              "odd": 6766,
+              "reversed": 3291,
+              "share": 0.48640260124150164,
+              "wilson95": [
+                0.47450425092026377,
+                0.4983163828982344
+              ],
+              "exact95": [
+                0.4744272835071896,
+                0.49838964514378564
+              ],
+              "z": -2.2369270759520528,
+              "p_two_sided": 0.02608942169342657
+            },
+            {
+              "stratum": "1",
+              "odd": 4077,
+              "reversed": 2051,
+              "share": 0.5030659798871719,
+              "wilson95": [
+                0.4877227505342457,
+                0.5184034369818026
+              ],
+              "exact95": [
+                0.4875982160181964,
+                0.5185293461974881
+              ],
+              "z": 0.3915341547791163,
+              "p_two_sided": 0.7070163781413815
+            },
+            {
+              "stratum": "2 or more",
+              "odd": 1069,
+              "reversed": 511,
+              "share": 0.47801683816651075,
+              "wilson95": [
+                0.4482051560575361,
+                0.5079859478436274
+              ],
+              "exact95": [
+                0.4477009304762607,
+                0.5084540664546977
+              ],
+              "z": -1.4375038129855477,
+              "p_two_sided": 0.15941968090455289
+            }
+          ],
+          "chi2": 7.223558949833986,
+          "dof": 3,
+          "p": 0.06510345244142457
+        },
+        "pass": {
+          "meaning": "active version of the comparison",
+          "strata": [
+            {
+              "stratum": "1",
+              "odd": 987,
+              "reversed": 473,
+              "share": 0.47922998986828774,
+              "wilson95": [
+                0.44820463835132507,
+                0.510416390638723
+              ],
+              "exact95": [
+                0.4476589130225057,
+                0.5109253017823661
+              ],
+              "z": -1.3050443788624222,
+              "p_two_sided": 0.20291845326843805
+            },
+            {
+              "stratum": "2 to 10",
+              "odd": 4035,
+              "reversed": 1991,
+              "share": 0.49343246592317225,
+              "wilson95": [
+                0.4780198526591684,
+                0.5088575723300571
+              ],
+              "exact95": [
+                0.47789182779273404,
+                0.5089826224547618
+              ],
+              "z": -0.8343612000469235,
+              "p_two_sided": 0.4130072743769673
+            },
+            {
+              "stratum": "11 to 100",
+              "odd": 6639,
+              "reversed": 3255,
+              "share": 0.4902846814279259,
+              "wilson95": [
+                0.47826878473795953,
+                0.5023118145733928
+              ],
+              "exact95": [
+                0.47819087185633996,
+                0.5023870302110989
+              ],
+              "z": -1.5832094591667647,
+              "p_two_sided": 0.11619067152881349
+            },
+            {
+              "stratum": "101 or more",
+              "odd": 251,
+              "reversed": 134,
+              "share": 0.5338645418326693,
+              "wilson95": [
+                0.4721049662360098,
+                0.5946031748909062
+              ],
+              "exact95": [
+                0.4700728477499024,
+                0.5968471301928983
+              ],
+              "z": 1.0730304852662653,
+              "p_two_sided": 0.31253553826267316
+            }
+          ],
+          "chi2": 6.057246056850024,
+          "dof": 4,
+          "p": 0.19491369831153252
+        }
+      }
+    }
+  }
+}

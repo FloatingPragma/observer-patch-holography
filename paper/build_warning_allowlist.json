@@ -2,39 +2,6 @@
   "_comment": "Underfull-box warning budget for issue #542 across all source-derived paper roots and the reader-facing book. Each entry anchors ONE known underfull to its stable source line-range and observed badness band (not a per-file blanket count). A new underfull at a different location or badness is UNEXPLAINED and fails the gate. Regenerate with paper/tools/gen_warning_allowlist.py after a clean tectonic build (microtype + emergencystretch). Overfull boxes are NOT budgeted (the checker fails on any overfull).",
   "allow": [
     {
-      "id": "underfull::deriving_the_particle_zoo_from_observer_consistency::tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex::L581--582",
-      "log": "deriving_the_particle_zoo_from_observer_consistency.log",
-      "source_file": "tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex",
-      "kind": "underfull_hbox",
-      "lines": "581--582",
-      "badness_min": 10000,
-      "badness_max": 10000,
-      "max_count": 1,
-      "reason": "Layout-only microtype/hyphenation underfull at a fixed source location; the warning itself carries no semantic status. Anchored to source line-range + badness band so a new/unseen underfull (different location or badness) is reported, not absorbed."
-    },
-    {
-      "id": "underfull::deriving_the_particle_zoo_from_observer_consistency::tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex::L590--591",
-      "log": "deriving_the_particle_zoo_from_observer_consistency.log",
-      "source_file": "tex_fragments/PARTICLES_RECIPROCAL_SEAM_EXCITATIONS.tex",
-      "kind": "underfull_hbox",
-      "lines": "590--591",
-      "badness_min": 10000,
-      "badness_max": 10000,
-      "max_count": 1,
-      "reason": "Layout-only microtype/hyphenation underfull at a fixed source location; the warning itself carries no semantic status. Anchored to source line-range + badness band so a new/unseen underfull (different location or badness) is reported, not absorbed."
-    },
-    {
-      "id": "underfull::executable_observer_construction::executable_observer_construction.tex::L1603--1614",
-      "log": "executable_observer_construction.log",
-      "source_file": "executable_observer_construction.tex",
-      "kind": "underfull_hbox",
-      "lines": "1603--1614",
-      "badness_min": 1275,
-      "badness_max": 2042,
-      "max_count": 3,
-      "reason": "Layout-only microtype/hyphenation underfull at a fixed source location; the warning itself carries no semantic status. Anchored to source line-range + badness band so a new/unseen underfull (different location or badness) is reported, not absorbed."
-    },
-    {
       "id": "underfull::screen_microphysics_and_observer_synchronization::screen_microphysics_and_observer_synchronization.tex::L2157--2176",
       "log": "screen_microphysics_and_observer_synchronization.log",
       "source_file": "screen_microphysics_and_observer_synchronization.tex",

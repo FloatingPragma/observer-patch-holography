@@ -10,25 +10,36 @@ in the notebooks.
 \end{intuition}
 
 \paragraph{Observers and contacts.} The screen is an icosahedron whose twenty faces are subdivided \(L\) times into four,
-a sphere of \(20\cdot4^{L}\) cells. Each cell is one \emph{native observer}, built as an \emph{echosahedron}: an
-icosahedral cell with twelve ports, three of which, its gateways, each meet a port of a neighbouring cell
-(Figure~\ref{fig:the-model}a). The hypothesis is that our Universe is the sphere of size \(L=202\). A cell holds a
-\emph{load} of \(0\), \(1\) or \(2\) units, drawn at the start with probabilities \(\tfrac17,\tfrac57,\tfrac17\). Two
-neighbours form a \emph{contact} when both enroll it, each with probability \(\tfrac{15}{16}\), and sealed random ballots
-order the contacts.
+a sphere of \(20\cdot4^{L}\) triangular cells, the \emph{homes}, with \(10\cdot4^{L}+2\) corners. Each home is one
+\emph{native observer}, built as an \emph{echosahedron}: an icosahedral cell with twelve ports, three of which, its
+gateways, each meet a port of a neighbouring home across a seam (Figure~\ref{fig:the-model}a). The hypothesis is that
+our Universe is the sphere of size \(L=202\). A home holds a \emph{load} of \(0\), \(1\) or \(2\) units, drawn at the start
+with probabilities \(\tfrac17,\tfrac57,\tfrac17\), and a random priority. Each corner holds a small memory shared by the
+five or six homes around it: one position and one rate, opened in a thermal state. Two homes that share a seam meet there
+as a \emph{contact} once in every pass.
 
-\paragraph{One rule: compare and even out.} Each contact is served once. The two sides record both incoming loads and
-bring them as close together as whole units allow (Figure~\ref{fig:the-model}b). Equal loads stay. Loads one apart are
-placed by a fair coin, and the seam between the cells keeps the coin. A double beside an empty cell becomes a pair of
-singles in one of two orders. Seven internal labels refine the loads: a single has five, with declared charges
-\(1,1,1,0,-3\) in thirds of an electric unit. Every move writes its charge on the seam it crosses, so the charge of a cell
-and the electric readings around it always change together. This is the \emph{reciprocal seam law}.
+\paragraph{One rule: compare and even out.} The repair runs in passes, and a pass runs only while a vacancy and a
+double both exist somewhere on the sphere; the homes agree on that by passing two bits from neighbour to neighbour. In a
+pass every seam takes two independent noisy readings of the same difference of its corner memories, one at either end,
+weighted by a supplied round chart of radius \(R\).
+The two homes bring their loads as close together as whole units allow (Figure~\ref{fig:the-model}b). When the sum is
+odd, the home with the higher reading receives the spare unit. The contrast of the two readings is pure noise, so every
+allocation is a fair coin, independent of the memories, and the mean of the two readings measures the difference. The
+unit that moves kicks the measured memory. Each corner is also read against zero with the small coefficient
+\(m=\sqrt{3/2}/(2R)\), every corner's rate is read, and every seam difference is read once more to close the pass. Every
+strict repair lowers the sum of squared loads by two, so the sphere settles with probability one and stops by itself at
+the first load minimum that all homes agree on. This is the \emph{Unison Arc law}, the reference member of the Unison family of
+repair laws, our leading candidate family. In these laws observers reconstruct a quantum field in two space dimensions and
+one time from their own records; a reconstruction of de Sitter space with gravity has been shown only conditionally. Other
+laws are under investigation, and the final law, the one that unifies the theory and discharges all premises, has not
+been found.
 
-\paragraph{One habit: pass on the news.} Every observer keeps a \emph{journal} of the first reading of each cell it has
-heard of. In each round it reads its neighbours' previous journals and adds the entries it does not have, with the
-neighbour that supplied them, until a round brings nothing new. After \(k\) rounds the journal is exactly the ball of
-cells within \(k\) contacts (Figure~\ref{fig:the-model}c), and the finished journals do not depend on the order of work
-\cite{ophConsensus}.
+\paragraph{One habit: pass on the news.} After every pass each home commits one \emph{version} of its journal: a hash
+over its own and its three neighbours' preceding versions, its load exchanges and the readings on its seams
+and corners. Copying by reference carries each version one contact further per version, so the first \(t\) versions of
+home \(j\) reach home \(i\) by its version \(t+d(i,j)\), where \(d\) counts contacts. After \(k\) versions the journal
+holds exactly the homes within \(k\) contacts (Figure~\ref{fig:the-model}c). Each home seals its journal once the last
+news has arrived, and every legal order of work gives the same finished journals \cite{ophConsensus}.
 
 \paragraph{Two layers of observers.} Native observers are layer~1. They compute the laws, which are whatever their repairs
 leave standing. Observers like us are layer~2: patches of very many cells that act as one, inside the world those laws
@@ -36,21 +47,24 @@ make. A patch observer reads the pooled journals of its cells, so what is shown 
 holds for the ball around a patch.
 
 \paragraph{No clock is given.} The model has no universal time and no background space. An observer's clock is a count of
-its own records. A sequence of comparisons has an order, which is no duration. Distances, angles and durations enter only
-where observers calibrate them, and the text says where.
+its own records: each home carries a private two-level hand that turns by the fixed phase \(\pi/6\) per committed version
+and is read when its exchanges moved load. A sequence of comparisons has an order, which is no duration. Distances,
+angles and durations enter only where observers calibrate them, and the text says where.
 
 \paragraph{How we know.} Every statement below carries its kind. \tagModel\ follows from the law itself. \tagProved\ and
-\tagLean\ mark theorems with a written or a machine-checked proof. \tagRecorded\ is read on the archived run, which holds
-six complete spheres and a cut of radius \(13{,}952\) about one observer of the level-\(202\) sphere. \tagPrepared\ is
-read on simulated continuations prepared from archived records. \tagSupplied\ marks a calibration, detector or field that
-we put in by hand, and \tagOpen\ the link that remains. The law, the archive and every command are described in the
-executable-model paper \cite{ophExecutable}.
+\tagLean\ mark theorems with a written or a machine-checked proof. \tagRecorded\ is computed from the packets that named
+homes received on spheres that the law's own repair settled: twenty complete spheres of \(20\) to \(5{,}120\) homes.
+\tagPrepared\ is read on a settled history that also carries a recorded experimental operation, a pulse or a probe.
+\tagSupplied\ marks a calibration, detector or field that we put in by hand, and \tagOpen\ the link that has not been
+established. A property computed from the definition of the law, such as the exact probability of a set of readings, is
+a calculation and is called so. The law, its runs and their checks are described in the executable-model paper
+\cite{ophExecutable}.
 
 \begin{figure}[ht]
 \centering
 \resizebox{\textwidth}{!}{\input{tex_fragments/figures/FIG_THE_MODEL.tex}}
 \caption{The model. (a) An observer holds one cell with twelve ports, three of which lead to neighbours. (b) Two
-neighbours compare loads and even them out. (c) Entries travel one contact per round, so an observer's journal grows as a
-ball around it.}
+neighbours even out their loads, and a fair coin places an odd unit. (c) Versions travel one seam per version, so an
+observer's journal grows as a ball around it.}
 \label{fig:the-model}
 \end{figure}

@@ -391,6 +391,11 @@ internal state.
   three histories.
   [Round trips](model/candidate_laws/unison/round_screen/RADAR.md) ·
   [Clocks](model/candidate_laws/unison/round_screen/STANDARD.md)
+- **The fair coin at the entropy ceiling.** One receiver holds 39,903,840
+  comparisons from the twenty spheres. Where a unit is spare, the order is kept
+  390,964 times and reversed 391,294 times, and the identity that places each
+  repair at the entropy ceiling of the gravity theorems holds within 0.003 nats.
+  [Fair-gate count](model/candidate_laws/unison/entropy/README.md)
 
 ### What is open
 

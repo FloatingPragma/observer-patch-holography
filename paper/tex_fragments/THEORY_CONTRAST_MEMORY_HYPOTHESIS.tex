@@ -1,53 +1,53 @@
 % Shared statement of the executable-model hypothesis for the cosmology papers.
 % Including papers define the bibliography keys ophmodel (the executable-model
 % paper), ophobservers (Observers Are All You Need), ophatlas (the specification,
-% archived runs and observer records of the reciprocal seam law) and ophcollider
+% runs and observer records of the Unison Arc law) and ophcollider
 % (the Large Defect Collider).
 \paragraph{Executable-model hypothesis.}
-The executable model of the programme~\cite{ophmodel} runs the reciprocal
-seam law on a fixed sphere of level \(L\), tiled by \(20\cdot4^L\)
-triangular cells. Each cell carries one observer, a register with twelve
-ports, thirty internal seams and three exterior gateways to its
-neighbours. Each observer starts with a load of \(0\), \(1\) or \(2\)
-units (a vacancy, a single or a double) with probabilities \(1/7\),
-\(5/7\) and \(1/7\); the loads, the five-level code of a single and its
-charges are declared inputs. Two neighbours that both enrol a gateway
-make one comparison there and jointly record both incoming loads. Equal
-loads stay. Loads that differ by one take either balanced placement with
-probability one half, and a private seam keeps the choice. A double
-meeting a vacancy becomes two singles, which lowers the sum of squared
-loads by two. Every exchange moves the whole stock with its charge and
-writes opposite electric changes at the two ends of its seam, so the
-outward electric sum minus the local charge is the same before and after
-at each end.
+The executable model of the programme~\cite{ophmodel} runs the Unison Arc law
+on a fixed sphere of level \(L\), tiled by \(20\cdot4^L\) triangular cells, the
+homes. Each home carries one observer, a cell with twelve ports, three of which
+meet its neighbours across the seams of its triangle. Each observer starts with
+a load of \(0\), \(1\) or \(2\) units (a vacancy, a single or a double) with
+probabilities \(1/7\), \(5/7\) and \(1/7\), and with a random priority. The five
+or six homes around each corner share a memory of one position and one rate. In
+every pass both ends of every seam read the same weighted difference of the two
+corner memories, each with noise of its own, and the two homes even out their
+loads; when the sum is odd, the home with the higher reading receives the spare
+unit. The contrast of the two readings is pure noise, so every placement is a
+fair coin that the memories cannot bias, and their mean measures the memories,
+which the moving unit kicks. A double meeting a vacancy becomes two singles,
+which lowers the sum of squared loads by two, and the repair stops by itself at
+the first load minimum that all homes agree on. The Unison Arc law is the
+reference member of the Unison family of repair laws, our leading candidate
+family. In these laws observers reconstruct a quantum field in two space
+dimensions and one time from their own records. A reconstruction of de Sitter
+space with gravity has been shown only conditionally. Other laws are under
+investigation, and the final law, the one that unifies the theory and
+discharges all premises, has not been found.
 
-Each observer also keeps a journal. At its own version \(k\) it holds
-exactly the initial readings that originate within \(k\) enrolled
-gateways, so the version at which a reading first arrives is its contact
-distance; every admissible order of the comparisons gives the same
-completed journal. Versions order arrivals and count contact distance;
-they are no elapsed time. An observer's clock is its own count of
-records, and observer 0's first home record is time zero for observer 0
-only. OPH has no global clock, and any shared time or geometry is
-reconstructed from compared records. Assigning one Planck time to a
+Each observer also keeps a journal of hash-chained versions, one per pass. At
+its own version \(k\) it holds exactly the openings of the homes within \(k\)
+seams, so the version at which a reading first arrives is its contact distance;
+every legal order of work gives the same completed journal. Versions order
+arrivals and count contact distance; they are no elapsed time. An observer's
+clock is its own count of records, and a home's first record is time zero for
+that home only. OPH has no global clock, and any shared time or geometry is
+reconstructed from compared records. Assigning one Planck time to an active
 record is a declared convention.
 
-Three kinds of evidence enter. Finite theorems, many checked in Lean,
-state what agreed records must satisfy under stated premises. Complete
-simulations of the spheres of levels 1, 2, 3, 4, 8 and 10 record every
-observer's material and electric readings. Our Universe runs on the
-level-202 sphere, \(20\cdot4^{202}\) cells with one observer per cell,
-whose size belongs to premise A1 of the design~\cite{ophobservers}. A cut
-of that sphere of radius \(13{,}952\) around a central receiver,
-observer 0, holds \(292{,}008{,}385\) reporting observers, and observer
-0's journal holds \(284{,}099{,}809\) origins through its version
-\(13{,}952\)~\cite{ophatlas,ophcollider}. Seven named receivers of the cut
-recover all seven of their journals from comparisons on the surface
-alone, and each keeps its own count and three relative coordinates, in
-which the positions allowed at count \(t\) form nested balls about that
-receiver. The cells are hardware of the computation; fields, particles
-and spacetime are effective descriptions of what observers record, and a
-test of the model compares those records with what observers in our world
-record. The cosmological results below also consume regional and
-refinement data that the model does not produce; they are component
-theorems with their own declared sources and hypotheses.
+Three kinds of evidence enter. Finite theorems, many checked in Lean, state what
+agreed records must satisfy under stated premises. Complete simulations of the
+spheres of levels 0 to 4, each settled by the law's own repair, keep every
+observer's loads and readings, and receivers of each sphere rebuild one shared
+history from the packets they received~\cite{ophatlas,ophcollider}. Properties
+computed from the definition of the law, such as the exact probabilities of its
+readings, are calculations and are called so. The hypothesis is that our
+Universe is the level-202 sphere, \(20\cdot4^{202}\) cells with one observer per
+cell, whose size belongs to premise A1 of the design~\cite{ophobservers}. The
+cells are hardware of the computation; fields, particles and spacetime are
+effective descriptions of what observers record, and a test of the model
+compares those records with what observers in our world record. The
+cosmological results below also consume regional and refinement data that the
+model does not produce; they are component theorems with their own declared
+sources and hypotheses.

@@ -38,7 +38,7 @@ So there are two ways for a reading to be invariant, two different physical situ
 
 The outlay has to continue while the surrounding conditions keep changing. Neighbors update shared boundaries, and a living pattern has to answer every update, at a rate set by its own clock. Bernard's rabbits paid in liver, and a calorimeter around the cage reads what they paid as heat.
 
-Chapter thirty-five put the two kinds in order. The free invariances are the first round of selection, on layer 1, what one static rule cannot erase: the conserved totals, the charges that the seams around a region go on reading, the records every comparison confirms. Nothing pays for them. They last because no repair can take them away. The paid invariances belong to the second round, on layer 2. A rabbit is a composite observer that stays selected by spending, out of a capacity of its own, what nothing in the first round ever had to spend.
+Chapter thirty-five put the two kinds in order. The free invariances are the first round of selection, on layer 1, what one static rule cannot erase: the conserved totals, the leftover loads those totals force, the records every comparison confirms. Nothing pays for them. They last because no repair can take them away. The paid invariances belong to the second round, on layer 2. A rabbit is a composite observer that stays selected by spending, out of a capacity of its own, what nothing in the first round ever had to spend.
 
 ## A patch is an observer
 
