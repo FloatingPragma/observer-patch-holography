@@ -156,6 +156,7 @@ def verify_all_tapes(check_against_receipt: bool = True) -> dict:
         "digests_verified": digest_checks,
         "level0_finite_replayed": l0_replayed,
         "level2_pure_1bit_replayed": l2_replayed,
+        "field_checks": decoder.field_checks(l2_replayed),
         "live_cooling_echoes_replayed": echoes_replayed,
         "receipt_mismatches": mismatches,
         "all_verified": len(mismatches) == 0,
@@ -165,6 +166,7 @@ def verify_all_tapes(check_against_receipt: bool = True) -> dict:
 def main() -> int:
     res = verify_all_tapes(check_against_receipt=True)
     print(f"Cadence v4 standalone ZERO-SIMULATOR 100% replay: all_verified={res['all_verified']}")
+    print("Physical criteria on this replay:", res["field_checks"])
     for fname, info in res["digests_verified"].items():
         print(f"  [SHA-256 OK] {fname:38s} {info['bytes']/1e6:6.2f} MB  {info['sha256_prefix']}...")
     print("  L0 finite d=2, d=3:", {k: (v["sharp_readout_response_mean"], v["frozen_control_mean"]) for k, v in res["level0_finite_replayed"].items()})

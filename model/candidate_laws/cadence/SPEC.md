@@ -52,14 +52,55 @@ Every cell records its Move 1 strict repairs, settled fluxes, and literal 1-bit 
 1. **Shared causal-set consensus, topology, and growing observer balls:** Reconstructs the trivalent contact graph strictly from `first_ver == 1`, recovers all dual corners and the exact oriented curl $C_{\text{inc}}$ ($D C_{\text{inc}} = 0$), and checks all 66 pairs of 12 reference observers across Levels 1 to 3 for exact record-content consensus (`0` mismatches across up to `1,649,818` shared events at Level 3). Compares Observer 0 and Antipodal Observer B to verify `0` causal-order inversions while thousands of spacelike pairs arrive in strictly opposite local orders (ruling out any global clock or simultaneous slice). Tracks Observer 0's growing holographic ball $B_0(H)$ and verifies actual discrete journal-ball inclusion `members_a.issubset(members_b)` against $dS_3$ cap hyperboloid causal order (`100.00%`, `1,260/1,260`, `84/84` true inclusions at Level 3).
 2. **Settling radiation:** Verifies load/charge conservation, exact Gauss law, law sensitivity against an alternate tie rule, and 2+1D continuum icosahedral drum modes strictly from observer 0's journal `J_0` (against zero oscillation in the frozen $h = 0$ control).
 3. **Inter-observer 1-bit click consensus, effective 2+1D QFT, growing-ball holographic area law, 3+1D channels, 12-hemisphere CHM lapse, and `Proposition cut-six`:** On ONE continuous 40-beat Level 2 trajectory starting from the exact local thermal product state ($\bar{n} = 1$ at $\omega_{\text{loc}} = \sqrt{6}$) with active Move 1 flux evolving during beats `0..2`, all 6,144 Phi and 6,144 Pi trials of literal 1-bit clicks on all 480 seams enter confluent journals for BOTH Observer 0 and Antipodal Observer 208 (`0` mismatches across `117,964,800` clicks despite `480/480` different local arrival versions) and are decoded strictly on a 50/50 train/test split (`3,072` held-out trials each, zero simulator parameters). From those exact 1-bit clicks alone, `decoder.py` measures:
-   - effective 2+1D QFT scaling ($V_q(\omega) \propto \omega^{-1}$, spatial $1/\text{chord}$ `0.99917`), `Proposition inside-sky` (i)-(iii), and two-time ordered $C$, $4 C^2$, $128\pi^2 C^4$, $\langle\alpha\beta\rangle = 0$;
-   - equal-time 3+1D $(\alpha, \beta)$ channels, $8\pi^2$ Lemma ratio, and `Theorem normal-translation` bulk depth invariance of $\Phi_z$ (`0.99293`);
-   - **empirical growing-ball Shannon mutual information area law** $I(\Phi_{B_i(\theta)} : \Phi_{B_i(\theta)^c})$ directly from held-out observer outcomes (`corr(area) = 0.95024` vs `corr(vol) = 0.09743` for BOTH Observer 0 and Antipodal Observer B, inter-observer agreement `0.95748`, vs `0.0387` nats thermal null), complemented by the exact 40-beat 1-bit CPTP quantum MI area law (`0.96273` vs `0.01468`) and First Law of Entanglement ($\delta S_A / \delta\langle K_A\rangle = 0.99622$, $S_{\text{rel}} > 0$);
-   - 12-hemisphere empirical CHM modular lapse (`0.72529` raw floor `1e-6`, `0.82658` finite-sample floor `1e-3`) and `Proposition cut-six` (`inertia = [2, 4]`, $K_* = 0.9998$, 7th-cut prediction `0.999971`).
-4. **Live-cooling triggered echoes, dual clocks, and single-history two-observer forecast:** Without turning off the cooling seam gate, noisy 4-copy triggered round-trip relays run on BOTH settled Level 2 ($d = 2$) and settled Level 3 ($d = 2, 3, 4$) preserving the exact $S^2$ zero mode, comparing Move 1's uniform pair clock (`thm:date`, ratio `1.000`) beside the operational return-strength clock ($r_{1/m} = 0.99915$ at L3, `0/128` passive false alarms). On one single live-cooling Level 2 history (no ensemble averaging), a blind low-$\ell$ AR(2) fit on beats `0..23` forecasts held-out beats `24..41` at Home 0 (`1.88%` error vs `112.5%` frozen control) and Antipodal Home B (`4.33%` error vs `68.6%` frozen control).
+   - effective 2+1D QFT scaling ($V_q(\omega) \propto \omega^{-1}$, spatial $1/\text{chord}$ `0.99918`), `Proposition inside-sky` (i)-(iii), and two-time ordered $C$, $4 C^2$, $128\pi^2 C^4$, $\langle\alpha\beta\rangle = 0$;
+   - equal-time 3+1D $(\alpha, \beta)$ channels, $8\pi^2$ Lemma ratio, and `Theorem normal-translation` bulk depth invariance of $\Phi_z$ (`0.99285`);
+   - Held-out mutual information correlates with the cut boundary at 0.94819 for observer 0 and 0.93503 for B. B misses the 0.94 criterion. Observer 0 gives 0.09780 against volume. The two profiles correlate at 0.94917. The thermal control peaks at 0.0387 nats.
+   - 12-hemisphere empirical CHM modular lapse (`0.79673` raw floor `1e-6`, `0.88439` finite-sample floor `1e-3`) and `Proposition cut-six` (`inertia = [2, 4]`, $K_* = 1.00064$, 7th-cut prediction `0.999626`).
+4. **Live-cooling triggered echoes, dual clocks, and single-history two-observer forecast:** Without turning off the cooling seam gate, noisy 4-copy triggered round-trip relays run on BOTH settled Level 2 ($d = 2$) and settled Level 3 ($d = 2, 3, 4$) preserving the exact $S^2$ zero mode, comparing Move 1's uniform pair clock (`thm:date`, ratio `1.000`) beside the operational return-strength clock ($r_{1/m} = 0.99915$ at L3, `0/128` passive false alarms). On one single live-cooling Level 2 history (no ensemble averaging), a blind low-$\ell$ AR(2) fit on beats `0..23` forecasts held-out beats `24..41` at Home 0 (`1.90%` error vs `112.5%` frozen control) and Antipodal Home B (`4.40%` error vs `68.6%` frozen control).
+
+## Which axes do the observers use?
+
+Several modes of the same frequency can rotate into one another.
+When the [decoder](decoder.py) fits a different temporal filter for
+each mode, changing the axes can change the reconstructed field.
+The axes also determine the directional cuts and which modes enter
+a truncated sum. A solver's choice of eigenvectors has no observer
+meaning on its own.
+
+Use the common corner order of the Level 2 tape. Group adjacent
+eigenvalues within $10^{-10}$. Project each corner unit vector
+onto the remaining space of its group. Take the longest projection,
+breaking ties in squared length within $10^{-10}$ by the first
+corner. Normalize it and remove that direction. Repeating this
+construction gives the same frame after an orthogonal change of
+solver basis because each projection depends only on the space.
+The [test](test_cadence.py) rotates and reflects every group and
+repeats the complete disk comparison. This convention requires a
+shared corner order. It does not imply invariance to relabelling.
+
+Open hemispheres exclude a band of width $10^{-10}$ in the
+direction cosine at the equator. For the closed cap counts round
+the cosine to ten decimal places before the inclusive cut.
+These are instrument choices. The [original reading](https://github.com/FloatingPragma/observer-patch-holography/blob/ffcc2590b73eaf3fc0d8cb3f7b0852180a7b5357/model/candidate_laws/cadence/receipt.json)
+and [repeatable reading](receipt.json) use the same three tapes.
+Only the Level 2 decoded sections and the single-history forecast
+are recalculated. The original elapsed runtime belongs to the acquisition.
+
+| Comparison | Original | Corner frame | Criterion |
+| --- | ---: | ---: | --- |
+| Short-chord ratio | 1.1848 | 1.4627 | Between 0.80 and 1.25 |
+| Boundary correlation at 0 | 0.95024 | 0.94819 | Above 0.94 |
+| Boundary correlation at B | 0.95024 | 0.93503 | Above 0.94 |
+| Forecast error at 0 | 1.88% | 1.90% | Below 3% |
+| Forecast error at B | 4.33% | 4.40% | Below 5% |
+
+The short-chord and antipodal tests fail with the specified
+frame. Neither comparison is established independently of
+the reader. Changing the frame is a sensitivity test on one
+sample. It supplies no independent sample or physical calibration.
 
 ## Open links and scope boundaries
 
-1. **Clock convention and nonzero bulk depth ($z > 0$):** On the same live-cooling settled sphere, Move 1's uniform pair clock records equal round-trip ratios (`1.000`, flat static Einstein-sphere chart), while the operational return-strength clock tracks the de Sitter log ratio across baselines; static de Sitter curvature is independently witnessed by each observer's growing ball, 12-hemisphere CHM lapse, and `Proposition cut-six`. Distinguishing bulk conformal deformations $F = 1 + \lambda(z/m)^2$ away from $z = 0$ requires an independent physical body and clock tracked at nonzero depth.
+1. **Clock convention and nonzero bulk depth ($z > 0$):** On the same live-cooling settled sphere, Move 1's uniform pair clock records equal round-trip ratios (`1.000`, flat static Einstein-sphere chart), while the operational return-strength clock tracks the de Sitter log ratio across baselines. The [six-cut audit](../audit_20261218/CADENCE_PHASE.md) recovers the geometric prediction with every detector value withheld. This leaves the physical clock and the interpretation of curvature open. Distinguishing bulk conformal deformations $F = 1 + \lambda(z/m)^2$ away from $z = 0$ requires an independent physical body and clock tracked at nonzero depth.
 2. **Full-sphere interacting non-Abelian dynamics:** Gauge forcing ($A_5 / 2I$, $\mathfrak{su}(3) \oplus \mathfrak{su}(2) \oplus \mathfrak{u}(1)$ covariance, $\mathbb{Z}_6$ descent) is verified on the carrier and seam rule; dynamical multi-plaquette non-Abelian $SU(3) \times SU(2) \times U(1)$ confinement, hadron/lepton masses, and CKM/PMNS mixing are open.
 3. **Dynamical gravitational backreaction and cosmology:** Regional stress conservation (`G3`), fixed-volume proper-area backreaction across ten moving observer frames (`G4` to `G6`), and unfitted cosmic acceleration (`OW-28`) are open.
