@@ -17,6 +17,7 @@ Run the finite calculations and controls from the repository root.
 
 ~~~sh
 python -m model.candidate_laws.paired_seam.wilson
+python -m model.candidate_laws.paired_seam.wilson.doublet
 python -B -m pytest -q -W error model/candidate_laws/paired_seam/wilson
 ~~~
 
@@ -24,7 +25,54 @@ The [source](source.py) uses the complete spheres at levels 1, 2 and
 3 from the [checked archives](../../reciprocal_seam_v5/preparations.json),
 release `20261203-electric-seams-v1`, seed 2026120113. The output
 gives each SHA-256, launch address, settings, frequencies and intervals.
-All records here are calculated probabilities on fresh preparations.
+All records here are calculated on fresh preparations. The second
+command audits the [v6 combined comparison](../../reciprocal_seam_v6/research/combined/README.md)
+before using spectral width as evidence for motion in depth.
+
+## What can a broad frequency response identify?
+
+The [doublet check](doublet.py) uses the combined comparison's level 2
+transport, positive kinetic eigenvalues below eight, supplied unit
+shift and source at home 0. Keep the two lowest spin modes together.
+Either mode alone depends on the basis chosen inside a degenerate
+pair. For the one-fermion control the projected two-vector evolves
+by a single phase, so the orthogonal analyser has zero response
+up to the numerical splitting. Normalizing its spectrum would
+amplify roundoff. Sum both powers before normalizing. Also average
+over two independent launch spins. A fixed coherent sum at launch
+changes the preparation when the local spin frame changes.
+The [rotation test](test_doublet.py) aligns one analyser with the
+entire initial signal of the coherent control. The pooled power is
+unchanged under both that rotation and local spin rephasing.
+
+| Samples at spacing 0.02 | One-fermion bins | Three-fermion bins | Ratio |
+| ---: | ---: | ---: | ---: |
+| 1,024 | 2.147 | 10.309 | 4.801 |
+| 2,048 | 2.058 | 13.449 | 6.536 |
+| 4,096 | 2.151 | 16.436 | 7.642 |
+
+Bins mean the reciprocal sum of squared normalized positive-frequency
+powers after the Hann window. At the middle duration the correlation
+of cumulative power with squared proposed normal momentum is 0.951
+in the five units above the nominal threshold. This preserves a
+broader response under the changed instrument. The ratio crosses
+five when only the sampling duration changes.
+
+There is a discrete explanation for the entire trace. Write each
+screen propagator entry as a sum of the 72 retained phase factors
+with their source and receiving amplitudes. The determinant is
+quadratic in these entries. Multiplication by the third propagator
+and projection on the doublet give a sum of at most 373,248 ordered
+triples with frequencies equal to the sums of three input energies.
+Repeated sums can coincide and antisymmetry can cancel weights.
+The code forms all coefficients before evaluating any phases.
+This second calculation reproduces all four complex outputs at ten
+specified times to absolute error below $10^{-14}$. Neither the
+width nor that correlation distinguishes this screen calculation
+from an interpretation in depth. The comparison needs a prediction
+for an independent depth-sensitive instrument. The supplied unit
+shift is separate from the [selected mixing](../polarization/README.md)
+of Paired Seam.
 
 ## 1 · What the two bits require
 
