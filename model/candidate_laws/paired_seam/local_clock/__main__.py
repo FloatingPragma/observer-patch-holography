@@ -8,7 +8,7 @@ import numpy as np
 from ..sector import Law
 from .coincidence import forecast
 from .comparison import compare, experiment
-from .echo import coincidences, evaluate, records
+from .echo import coincidences, evaluate, journey, long_visit, records
 from .histories import PINS, census
 from .ordered import path_delay
 from .panel import PENTAGON, STAR, Panel
@@ -49,6 +49,8 @@ def main():
         "continuous": [continuous(layout) for layout in (STAR, PENTAGON)],
         "ordered": {
             "first_pass": [census(level) for level in range(1, 5)],
+            "journey": {block: journey(block) for block in ("colour", "weak")},
+            "long_visit": long_visit(1, limit=64, error=5e-6),
             "pentagon": {
                 block: [path_delay(Panel(PENTAGON, block), w, 1e-6) for w in (1, 1.19)]
                 for block in ("colour", "weak")

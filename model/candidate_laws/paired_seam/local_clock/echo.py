@@ -5,8 +5,47 @@ import numpy as np
 from ..sector import Law
 from .coincidence import Readings
 from .ordered import Visit, align, amplitudes, counts
-from .panel import STAR, Panel
+from .panel import PENTAGON, STAR, Panel
 from .return_map import calibrate, distinguish, response
+from .route_clock import Reference, predict
+
+
+def journey(block, law=Law(), *, pulses=(0.68, 0.56, 0.70, 0.44, 0.63), error=1e-5,
+            reference_law=None):
+    """Train on 16 and 0. Withhold the readings at 12 on the face."""
+    data, _ = coincidences(block, reference_law or law)
+    local = Reference(data.empty_once, data.empty_twice, data.first)
+    panel = Panel(PENTAGON, block, law)
+    ends = ((0, 16), (0, 4), (16, 12), (4, 8), (8, 12))
+    visits = [Visit(x, y, s) for (x, y), s in zip(ends, pulses, strict=True)]
+    links, empty = [], []
+    for v in visits:
+        x, y = (PENTAGON.homes.index(home) for home in (v.left, v.right))
+        together = (panel.z[:, x] == 0) & (panel.z[:, y] == 0)
+        columns = amplitudes(panel, [v], v.left, 0)
+        links.append((v.left, v.right, float(np.sum(abs(columns[together, 1])**2))))
+        z = (panel.z[:, x] + panel.z[:, y]) / 2
+        empty.append(float(-z @ (abs(columns[:, 0])**2)))
+    expected = predict(local, links, 0, 12, error)
+    observed = counts(panel, visits, 0, 12, (0.0,))
+    return {"reference": local, "links": links, "empty": empty, "prediction": expected,
+            "withheld": float(observed[0, 0])}
+
+
+def long_visit(extra=1, *, error=1e-5, limit=8):
+    """Interrogate the same five reproducible visits with both port blocks."""
+    pulses = (0.68, 0.56, 0.70 + extra * np.pi, 0.44, 0.63)
+    reports = {b: journey(b, pulses=pulses, error=error) for b in ("colour", "weak")}
+    for own, other in (("weak", "colour"), ("colour", "weak")):
+        row, partner = reports[own], reports[other]
+        # Preserve the prediction under the short-visit assumption as a control.
+        row["short_assumption"] = row.pop("prediction")
+        row["joint"] = predict(
+            row["reference"], row["links"], 0, 12, error,
+            empty_means=row["empty"], limit=limit,
+            other_clock=(partner["reference"], partner["empty"]),
+        )
+    return reports
 
 
 def coincidences(block, law=Law(), *, pulse=0.22, record=False, pad=True):

@@ -304,6 +304,77 @@ $[2.2656,2.3597]$ for weak. Adding $\pi$ to $w=1$ preserves every
 exchange probability and reduces visibility. The equalizing control
 restores visibility while keeping the signal strength.
 
+### Can an exchange check the conversion clock?
+
+Calibrate on 16 and 0 on the star using only $C_1,C_2,P$.
+Set $a=2Js$. Since $2P=\sin^2 a$, a reference on $0<a<\pi/2$
+gives $a$ and the two empty readings give $\theta$ as above. Store
+the ratio $b=\theta/a$ and contrast $r=(1-C_1)/(1-\cos\theta)$.
+
+On the pentagon, give the [route reader](route_clock.py) the five
+ordered contacts and their split rates measured on separate fresh
+links. Withhold the readings after the entire route. Use the same
+order as above with lengths $(0.68,0.56,0.70,0.44,0.63)$. The reader
+receives no lengths. On the short exchange branch each split rate
+gives $a_i$, hence the crossing probability $\sin^2(a_i/2)$ and
+conversion advance $b a_i$. With no extra pulses, predict half the
+difference of the full and empty launch means at 12 from source 0,
+
+$$
+ \sum_{\gamma} w_\gamma
+ \left(1-r+r\cos\left(b\sum_{i\text{ on }\gamma} a_i\right)\right).
+$$
+
+The inner sum includes stays. The reader bounds the cosine at both
+ends and every interior extremum. At input error $10^{-5}$ the colour
+forecast is 0.107449 to 0.107521 and the weak forecast is 0.116630
+to 0.116686. The full calculations give 0.107485 and 0.116658.
+Shortening every visit by a quarter preserves agreement. Changing
+$J$ to 0.93 after calibration breaks both forecasts by over 0.001.
+Calibrating on that same changed law restores them.
+
+**Counting whole turns.** Adding $\pi$ to the visit from 16 to 12
+preserves every split rate at unit $J$. The short exchange assumption
+then fails. To distinguish the alternatives, take the empty count
+mean on each fresh link in **both** blocks, using the same exposure
+as for the split. At unit settings the three ideal comparisons give
+
+$$
+ \cos(2a)=1-4P,\qquad
+ \cos(\sqrt{17}\,a),\qquad \cos(\sqrt{37}\,a).
+$$
+
+The last two follow by removing the respective contrasts. These
+three numbers determine $a\ge0$ uniquely. If two advances agree
+in all three, for each frequency either their difference or their
+sum times that frequency is a multiple of $2\pi$. Two frequencies
+must use the same choice. Their ratio is irrational, so that difference
+or sum vanishes. Nonnegative advances must coincide in either case.
+This statement uses the exact rates of the specified law.
+
+At finite precision there is no such guarantee on an unbounded
+interval. For instance, partition the two port phases modulo $2\pi$
+into arbitrarily small boxes and consider advances $a=n\pi$.
+Two arbitrarily distant integers occupy the same box and the split
+counts agree. The finite reader needs a declared range. It enumerates
+both branches per half turn of the exchange hand and discards an
+interval only if the predicted empty reading misses the observed one.
+It uses the measured ratios and contrasts, including their errors.
+An unresolved interval choice stops the forecast.
+
+In the extended visit test, use $0<a_i<64\pi$ and absolute error
+$5\cdot10^{-6}$ around the calculated readings. The colour reader keeps
+3, 2, 3, 3 and 2 intervals on the respective links. The weak reader
+keeps 4, 3, 3, 3 and 3. Their intersection gives one on every link,
+and both route predictions cover the withheld readings. Doubling the
+input error leaves two intervals on 0 to 4 even with both banks.
+These are conservative interval counts. They certify uniqueness of
+a branch when only one survives and the true settings lie in range.
+The [controls](test_route_clock.py) retain the failed short forecast.
+This checks two mechanisms on matched preparations. A common rescaling
+of all rates and inverse rescaling of the exposure leaves the full
+gate products invariant.
+
 ### Counting the histories on the four complete spheres
 
 The [enumeration](histories.py) takes the two enrollment flags and
