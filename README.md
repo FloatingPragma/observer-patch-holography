@@ -193,9 +193,11 @@ What their repairs leave standing are the laws of physics.
   [Spacetime paper, Theorem 3.11](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **The forces of the Standard Model.** Twelve ports that answer faithfully and
   turn with the cell leave exactly one algebra of forces, su(3) ⊕ su(2) ⊕ u(1):
-  strong, weak and electromagnetic. The cell clock of the reference law has an
-  exact implementation on this twelve-port code, in which every unit that moves
-  turns the clock. That the law's own records force the code is open.
+  strong, weak and electromagnetic. The twelve ports belong to the architecture
+  of the cell. In the reference law each cell's clock runs on this code, and
+  every unit that moves turns it. Every record comes out the same as with a
+  plain two-level clock, and no gauge field travels between cells, so the forces
+  leave no trace in what its observers record.
   [Gauge paper](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
   [Ports](model/candidate_laws/unison/ports/README.md)
 - **One outcome, and nothing collapses.** A measurement has one outcome because
@@ -438,7 +440,9 @@ No reading opens the simulator's internal state.
 - The 3+1D continuation of the two field channels assumes a quiet Gaussian field
   with isotropic response; its depth is a prediction.
 - The de Sitter reading needs a gain and a clock that the records leave open.
-- The twelve-port code of the cell is declared. No record of the law forces it.
+- The twelve ports belong to the architecture of the cell. On this law every
+  record comes out the same as with a plain two-level clock, and no gauge field
+  travels between cells, so no observer record shows the forces.
 - Einstein's equation follows from a balance of entropy and area read in ten
   frames. That balance has not been read on this law.
 

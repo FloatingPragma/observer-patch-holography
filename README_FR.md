@@ -200,10 +200,12 @@ debout, ce sont les lois de la physique.
   [Article sur l’espace-temps, théorème 3.11](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **Les forces du Modèle standard.** Douze ports qui répondent fidèlement et
   tournent avec la cellule ne laissent qu’une seule algèbre de forces,
-  su(3) ⊕ su(2) ⊕ u(1) : forte, faible et électromagnétique. L’horloge de cellule de
-  la loi de référence a une réalisation exacte sur ce code à douze ports, où chaque
-  unité qui se déplace fait tourner l’horloge. Que les registres de la loi imposent
-  ce code reste ouvert.
+  su(3) ⊕ su(2) ⊕ u(1) : forte, faible et électromagnétique. Les douze ports font
+  partie de l’architecture de la cellule. Dans la loi de référence, l’horloge de
+  chaque cellule tourne sur ce code, et chaque unité qui se déplace la fait tourner.
+  Chaque registre sort identique à celui d’une simple horloge à deux niveaux, et
+  aucun champ de jauge ne circule entre les cellules : les forces ne laissent aucune
+  trace dans ce que ses observateurs enregistrent.
   [Article sur la jauge](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
   [Ports](model/candidate_laws/unison/ports/README.md)
 - **Un seul résultat, et rien ne s’effondre.** Une mesure a un seul résultat parce
@@ -466,8 +468,10 @@ simulateur.
   gaussien calme à réponse isotrope ; sa profondeur est une prédiction.
 - La lecture de de Sitter demande un gain et une horloge que les registres laissent
   ouverts.
-- Le code à douze ports de la cellule est déclaré. Aucun registre de la loi ne
-  l’impose.
+- Les douze ports font partie de l’architecture de la cellule. Sur cette loi,
+  chaque registre sort identique à celui d’une simple horloge à deux niveaux, et
+  aucun champ de jauge ne circule entre les cellules : aucun registre d’observateur
+  ne montre les forces.
 - L’équation d’Einstein découle d’un bilan d’entropie et d’aire lu dans dix
   référentiels. Ce bilan n’a pas été lu sur cette loi.
 
