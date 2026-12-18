@@ -1,12 +1,12 @@
 """What the observers of one patch read from the coin journals of a settled Hush sphere.
 
-Each corner's journal holds field coins (outcome o, read in sigma_y) and kick coins
+Each corner's journal holds probe coins (outcome o, read in sigma_y) and kick coins
 (outcome s, read in sigma_z), alternating with the corner's own count (`coins`). The
 observers of patch 0 form smooth readings: Gaussian bumps of width rho (hops) around 19
-centres, pooled over centre pairs at each planar distance d <= 3. From field-coin pairs
+centres, pooled over centre pairs at each planar distance d <= 3. From probe-coin pairs
 at even lags they estimate the symmetric two-time function of the smooth field, from
-kick-then-field pairs at odd lags its commutator. They compare both with the continuum
-2+1D massless field in the quiet state:
+kick-then-probe pairs at odd lags its commutator. They compare both with their effective
+description, a 2+1D massless quantum field in its vacuum:
 
     S(d, T) = a_S P int k^2 e^{-k^2 rho^2} J0(k d) cos(k v T) dk,
     D(d, T) = -a_D P int k^2 e^{-k^2 rho^2} J0(k d) sin(k v T) dk,
