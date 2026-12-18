@@ -1,5 +1,7 @@
 # How much of an inside-out view follows from the surface?
 
+**[What travels with a charge?](particles/README.md)** Three ordinary return frequencies separate the charge differences at 46,966 four-home openings. A second setting resolves an exchange of the surrounding colours. Withholding one receiver tests which parts of the registration six others can reconstruct.
+
 **What closes at one event.** A [clock that redraws a word at each tick](common/settled/raytensor/coincidence/README.md) generates the background volume and the entropy sampling measure in a controlled limit. A [fresh central comparison](common/settled/raytensor/coincidence/CENTRE.md) gives exact signed small-ball balance and the full local Einstein tensor for one sharp signal **in the calibrated reconstruction**. [Two tilted cuts](common/settled/raytensor/coincidence/OVERLAP.md) expose a failure of the same conformal rule in a region. [Five independent clocks](common/settled/raytensor/radar/ISOTROPY.md) could test de Sitter curvature with 24 directional readings. Free echo identification, common proper units and a source law across the region are open.
 
 [Law](../../SPEC.md) · [Scorecard](../../SCORECARD.md) · [Seven runs](../../cloud/RESULTS.md) · [First histories](receivers/PREFIX.md) · [Surface reconstruction](receivers/SURFACE.md) · [Later reports](receivers/LOADS.md) · [Observer coordinates](receivers/README.md) · [Gravity experiment](entropy/README.md) · [Depth from surface records](surface/README.md)
