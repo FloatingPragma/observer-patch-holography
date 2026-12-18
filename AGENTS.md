@@ -2,7 +2,13 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
-The repository holds one model, the [reciprocal seam law](model/candidate_laws/reciprocal_seam_v5/README.md), the papers built on it, the proofs they use and the book. Read the [README](README.md) for the story and the [basis](docs/BASIS.md) for the premises, the support and what would refute them.
+The repository holds the reference law of OPH, the [Unison Arc law](model/candidate_laws/unison/round_screen/README.md), the other laws under investigation, the papers, the proofs they use and the book. Read the [README](README.md) for the story and the [basis](docs/BASIS.md) for the premises, the support and what would refute them.
+
+## The law search
+
+The reference law is the Unison Arc law. Other laws are under investigation in [model/candidate_laws/](model/candidate_laws/README.md). The Unison family of repair laws (`unison*` folders) is the leading candidate family, with Unison Arc as its reference member: in these laws observers reconstruct a quantum field from their own records, and a reconstruction of de Sitter space with gravity has been shown only conditionally. Present it in those words, with the conditions named. The final law settles every sphere by its own repair, gives observers records whose effective description has the measured fields, particles and gravity, and discharges every premise of the theorem chain. That law has not been found. The search for it is work in progress.
+
+Keep the code, records and evidence of each law in its own folder. A reading belongs to the law whose records produced it. Say on every surface that presents the executable model which law it ran and that the final law has not been found.
 
 ## What an experiment tests
 
@@ -35,19 +41,21 @@ In the Level 202 slice, call the central receiver **observer 0**. Its first home
 
 ## Records and simulator
 
-Use release `20261216-recorded-seam-v5`, campaign `20261216-v5-r13952-02`, for reciprocal seam readings. Check the run manifest and cite its SHA-256 with the preparation and observer address. [How to get the records](docs/research/LSS202_DATA.md) · [Replay and measurement guide](model/candidate_laws/reciprocal_seam_v5/cloud/README.md)
+Use release `20261218-spectra-v1` for readings of the Unison Arc law on complete spheres. Check the run manifest and cite its SHA-256 with the preparation and observer address. [How to get the records](docs/research/LSS202_DATA.md) · [Replay guide](model/candidate_laws/unison/round_screen/spectra/README.md)
 
-The [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) is the simulator. Run new experiments there and save their replays. Distinguish an original detector record from a fresh experiment on a replica at the same booking.
+Attribute a reading to an observer only when it is computed from packets that named homes received on a sphere the law's own repair settled. A result that needs a twin run with identical noise, a model covariance or the simulator state is a calculation on the law and is labelled as one.
+
+The [Large Defect Collider](https://github.com/muellerberndt/large-defect-collider) is the simulator. Its kernel reproduces the Python records of the reference law byte for byte. Run new experiments there and save their replays. Distinguish an original detector record from a fresh experiment on a replica at the same booking.
 
 Double-check an exclusion with an independent derivation, implementation or detector control. State precisely which preparation, symmetry sector, observable and calibration it excludes. Keep hypotheses tied when the observer records cannot distinguish them.
 
 ## Closing a physical premise
 
-Ports, seams and cells are computing hardware. Observers reconstruct distance, time, fields and particles from their shared records. An internal amplitude, coordinate, scheduler tick or cell count enters a physical inference through its demonstrated relation to what observers can read.
+Ports, seams, corners and homes are computing hardware. Observers reconstruct distance, time, fields and particles from their shared records. An internal amplitude, coordinate, scheduler tick or cell count enters a physical inference through its demonstrated relation to what observers can read.
 
 Write the finite implication in the language of observers. Identify the hypothesized effect, the preparations and shared readings that establish it, and the records that the theorem says must follow. A measurement of that exact effect **closes the premise** when it establishes the theorem's statement on the same construction, at the stated resolution and throughout the claimed domain. Once every premise is discharged, the chain proves its observable conclusion. A separate direct detection of the conclusion is an independent test. It is unnecessary for that inference, including when the conclusion is too weak to measure locally.
 
-In a gravity comparison, freeze the reconstruction rule on ordinary records. Measure which shared report another observer can recover, how its signed modular contribution changes, and the independent proper geometry to which the theorem applies. To close a gravity claim, the theorem must take the measured correlation, with its reference and normalization, and imply the extra attraction macroscopic observers infer from their clocks and trajectories. An unproved identification with stress is itself a premise. Apply the same rule to every OPH field, force and particle. Carry finite-count uncertainty through the theorem. [A recovered entropy and the short proof to Einstein](model/candidate_laws/reciprocal_seam_v5/research/holography/common/settled/relay/CAPACITY.md)
+In a gravity comparison, freeze the reconstruction rule on ordinary records. Measure which shared report another observer can recover, how its signed modular contribution changes, and the independent proper geometry to which the theorem applies. To close a gravity claim, the theorem must take the measured correlation, with its reference and normalization, and imply the extra attraction macroscopic observers infer from their clocks and trajectories. An unproved identification with stress is itself a premise. Apply the same rule to every OPH field, force and particle. Carry finite-count uncertainty through the theorem. [Einstein from the entropy and area balance](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 
 For an entropy change in a reconstructed volume, identify the region by the observers' ranging procedure and define the entropy from the outcomes of a specified reader. Compare like preparations, account for energy and work exchanged with the controller, and state the consistency relation and its uncertainty.
 
@@ -67,13 +75,13 @@ Level 202 is part of the OPH architecture, and its size belongs to premise A1. T
 
 ## Tracking progress
 
-The [scorecard](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) of the law states what it meets, row by row. Run `python -m model evaluate --write` to regenerate it. [Evaluation instructions](model/evaluation/README.md) The open premises of the theorems are listed in the [basis](docs/BASIS.md#open-premises).
+The [premise table](model/candidate_laws/unison/round_screen/README.md#what-the-premises-support) of the reference law states what its records support, question by question, and its [premises](model/candidate_laws/unison/PREMISES.md) list what the construction supplies. The open premises of the theorems are listed in the [basis](docs/BASIS.md#open-premises).
 
 When a result changes the standing of a row, update its assessment in the same change. A result on a supplied apparatus, schedule or preparation makes a derivable premise Partial.
 
 ## OpenWave rows and submissions
 
-Work aimed at a row of the OpenWave comparison table follows the [OpenWave submission guidelines](docs/OPENWAVE_SUBMISSION_GUIDELINES.md): research toward a row, a row packet, an audit, and every pull request to openwave-labs/openwave. Read them in full before such work. Working drafts and experiments stay in the [law's OpenWave directory](model/candidate_laws/reciprocal_seam_v5/openwave/README.md), eligible packages in [openwave/](openwave/README.md). The human owner files after the exact outgoing package passes review. Nothing in this repository authorizes posting upstream, opening an upstream pull request, moving the pin or recording a cell award.
+Work aimed at a row of the OpenWave comparison table follows the [OpenWave submission guidelines](docs/OPENWAVE_SUBMISSION_GUIDELINES.md): research toward a row, a row packet, an audit, and every pull request to openwave-labs/openwave. Read them in full before such work. Working drafts and experiments stay with the tested law in `model/candidate_laws/<law>/openwave/`, eligible packages in [openwave/](openwave/README.md). The human owner files after the exact outgoing package passes review. Nothing in this repository authorizes posting upstream, opening an upstream pull request, moving the pin or recording a cell award.
 
 ## Before pushing to `main`
 

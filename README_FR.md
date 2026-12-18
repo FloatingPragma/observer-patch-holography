@@ -5,7 +5,7 @@
 <p align="center">
   <img src="assets/oph-schematic.png" alt="Schéma de la holographie des parcelles d’observateur. À gauche : l’écran holographique est la sphère de niveau 202, d’aire A et d’une capacité d’environ 4,86 × 10¹²² bits, avec un observateur natif dans chaque cellule icosaédrique, l’échosaèdre, qui lit, enregistre et agit. La parcelle d’écran autour de l’observateur P est l’histoire de P, que P décrit comme son propre champ quantique en deux dimensions d’espace et une de temps, et l’observateur Q a sa propre parcelle et son propre champ. Là où les parcelles se recouvrent, les observateurs s’accordent sur des registres partagés, qui deviennent des faits partagés. À droite : la boule vue de l’intérieur que P reconstruit au fil des tops de sa propre horloge. La coquille k contient les rapports qui ont atteint P pour la première fois au top k, et deux canaux du champ de la parcelle ajoutent une troisième direction, si bien que les coquilles forment une boule qui croît à partir du référentiel de P. P mesure les distances par des allers-retours chronométrés sur son horloge et les directions par la direction d’arrivée. Le bord de la boule est l’horizon, qui est l’écran : la parcelle statique de de Sitter, avec Λ = 12π/A. Tout ce que contient la boule doit tenir sur l’aire de son horizon : là où de l’entropie entre à volume fixé, le bord paie en aire et les coquilles autour d’une source se contractent, et c’est la gravitation. L’observateur Q garde sa propre horloge, et P et Q s’accordent là où ils peuvent comparer leurs registres. P a deux descriptions effectives subjectives de ce qu’il enregistre : un champ quantique en 2+1 dimensions sur sa parcelle, un par observateur, dont la règle de Born donne les chances des registres de P, et un espace-temps de de Sitter à quatre dimensions reconstruit holographiquement, démontré pour une règle et une horloge données, avec la gravitation issue de la limite de surface et l’équation d’Einstein, démontrée dans dix référentiels." width="100%">
 </p>
-<p align="center"><b><a href="https://philpapers.org/rec/MUEFOC">Article de synthèse</a> · <a href="https://doi.org/10.5281/zenodo.24191882">Ensemble des articles</a> · <a href="https://oph-book.floatingpragma.ai/">Livre</a> · <a href="https://floatingpragma.ai/faq/">FAQ sur la réalité (en anglais)</a> · <a href="https://notebook.google.com/notebook/d5249760-6ce8-44a0-927b-ccf90402711a">Carnet</a> · <a href="https://floatingpragma.ai/oph/simulation">Simulation</a></b></p>
+<p align="center"><b><a href="https://philpapers.org/rec/MUEFOC">Article de synthèse</a> · <a href="https://doi.org/10.5281/zenodo.24191882">Ensemble des articles</a> · <a href="https://oph-book.floatingpragma.ai/">Livre</a> · <a href="https://floatingpragma.ai/faq/">FAQ sur la réalité (en anglais)</a> · <a href="https://notebook.google.com/notebook/d5249760-6ce8-44a0-927b-ccf90402711a">Carnet</a> · <a href="https://ldc.floatingpragma.ai/">Collider</a></b></p>
 
 <p align="center">
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/ci.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
@@ -79,7 +79,7 @@ théorèmes vérifiés par machine, la preuve par simulation et la complétude.
 Partez du [principe de clôture](#tout-commence-par-le-principe-de-clôture) : tout ce
 qui peut rendre compte de sa propre existence de façon cohérente existe. Les
 observateurs de notre Univers font la rétro-ingénierie de son architecture
-computationnelle : une sphère de cellules qui part d’un état uniformément aléatoire,
+computationnelle : une sphère de cellules qui part d’un état aléatoire,
 où chaque cellule exécute une seule règle de réparation locale fixe. Les
 observateurs qui subsistent dans cette sphère partagent une seule histoire, leurs
 registres obéissent aux règles de la théorie quantique, les forces entre eux forment
@@ -95,31 +95,41 @@ cette chaîne est un théorème ou une exécution que chacun peut refaire.
   gravitation, est un théorème dont les prémisses sont énoncées. [Les articles](paper/README.md)
 - **Théorèmes vérifiés par machine.** Lean vérifie les preuves à chaque modification,
   sans admission et sans axiome de notre cru. [Bibliothèque Lean](Lean/README.md)
-- **Preuve par simulation.** Une seule loi locale fixe s’exécute, et les registres de
-  ses observateurs déchargent les prémisses dont les théorèmes ont besoin. Chacun peut
-  les relancer. [À exécuter](#à-exécuter) · [Expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Complétude.** Une seule loi porte la chaîne qui va d’un écran holographique
-  initialisé au hasard aux registres quantiques, aux forces du Modèle standard, aux
-  excitations durables, à l’espace-temps partagé avec gravitation et à la constante
-  cosmologique.
+- **Preuve par simulation.** La famille Unison de lois de réparation est notre
+  famille candidate principale. Son membre de référence, Unison Arc, stabilise de
+  petites sphères par sa propre réparation, et ses observateurs reconstruisent un
+  champ quantique en 2+1 dimensions à partir des registres qu’ils reçoivent. Une
+  reconstruction de l’espace de de Sitter avec la gravité n’a été montrée que sous
+  conditions. Chacun peut relancer les sphères.
+  [À exécuter](#à-exécuter) · [Expériences](https://floatingpragma.ai/experiments/)
+- **Complétude.** Une seule loi doit porter toute la chaîne, d’un écran
+  holographique initialisé au hasard aux registres quantiques, aux forces du Modèle
+  standard, aux excitations durables, à l’espace-temps partagé avec gravitation et
+  à la constante cosmologique. Cette loi n’a pas été trouvée. Sa recherche est un
+  travail en cours, et [la loi de référence](#ce-sur-quoi-nous-travaillons) montre
+  quels maillons ses registres portent.
 
 Là où le dossier est plus faible, nous le disons.
 
+- **La loi finale.** La loi qui unifie la théorie et décharge toutes les prémisses
+  n’a pas été trouvée. La loi de référence donne la description par un champ et une
+  lecture de de Sitter conditionnelle. Les forces, le spectre des particules et la
+  gravitation n’ont pas été lus sur ses registres.
 - **Écarts avec les ajustements ΛCDM.** La constante cosmologique sort 1,7 % sous la
   valeur du satellite Planck. L’ajustement de DESI veut un vide plus fort de 4,3 écarts
   types, et l’échelle des distances une expansion plus rapide que nos 66,79 km/s/Mpc.
 - **Preuves conditionnelles.** L’espace de de Sitter est démontré pour une règle et
-  une horloge données ; que les instruments des observateurs eux-mêmes soient cette
-  règle et cette horloge attend une preuve formelle. L’équation d’Einstein découle par
-  théorème de l’équilibre entre entropie et aire sur de petites boules vues dans dix
-  référentiels ; le modèle montre cet équilibre au centre d’une boule avec un lecteur
-  étalonné, et la lecture avec des règles et des horloges libres, dans dix
-  référentiels, est en cours.
-- **Le spectre des particules.** Parmi les excitations qu’enregistrent les
-  observateurs de la loi de référence, nous ne détectons pas le spectre de particules
-  mesuré. Quelles excitations seraient l’électron, les quarks et le photon, et quelles
-  boucles et quels flux sélectionnent la forme globale du groupe de jauge, reste
-  ouvert. Le [tableau de bord](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
+  une horloge données. Sur la loi de référence, cinq allers-retours enregistrés
+  suivent une loi d’écho de de Sitter sur l’horloge logarithmique de l’observateur,
+  et une durée de trajet constante les décrit aussi bien : les registres laissent
+  l’horloge ouverte. L’équation d’Einstein découle par théorème de l’équilibre entre
+  entropie et aire sur de petites boules vues dans dix référentiels ; cet équilibre
+  n’a pas été lu sur les registres de la loi de référence.
+- **Le spectre des particules.** Parmi les registres de la loi de référence, nous ne
+  détectons pas le spectre de particules mesuré. Quelles excitations seraient
+  l’électron, les quarks et le photon, et quelles boucles et quels flux sélectionnent
+  la forme globale du groupe de jauge, reste ouvert. Le
+  [tableau des prémisses](model/candidate_laws/unison/round_screen/README.md#what-the-premises-support)
   donne chaque lien avec son état.
 
 ## L’histoire
@@ -156,35 +166,46 @@ Prenez un icosaèdre, le dé à vingt faces, et divisez chaque triangle en quatr
 encore et encore. Chaque triangle abrite un *observateur natif*, un
 **échosaèdre** : une cellule icosaédrique à douze ports, dont trois mènent à ses
 voisins. Les observateurs natifs ne sont pas conscients et ne pensent pas. Chacun
-exécute une seule règle de réparation, toujours la même. La règle de référence
-actuelle est la
-**[loi de la couture réciproque](model/candidate_laws/reciprocal_seam_v5/README.md)**.
+exécute une seule règle de réparation, toujours la même. La règle de référence est
+la **[loi Unison Arc](model/candidate_laws/unison/round_screen/README.md)**, membre
+de référence de la famille Unison de lois de réparation, notre famille candidate
+principale. Elle ne décharge pas toutes les prémisses de la théorie, et la loi qui le fait n’a pas été
+trouvée ; sa recherche est un travail en cours.
 
-Chaque cellule contient zéro, une ou deux unités. Quand une cellule pleine
-rencontre une voisine vide, elles finissent avec une unité chacune. Quand deux
-voisines diffèrent d’une unité, une pièce équitable gardée dans la couture qui les
-sépare décide laquelle garde l’unité en trop. La couture enregistre la charge
-électrique qui l’a traversée. Chaque observateur tient un journal, y ajoute ce que
-ses voisins savaient un tour plus tôt et le ferme quand un tour n’apporte plus de
-nouvelles.
+Chaque cellule contient zéro, une ou deux unités, et chaque coin de l’écran porte
+une petite mémoire que partagent les cellules qui l’entourent. Sur chaque couture,
+les deux cellules voisines prennent deux lectures bruitées de la même différence
+dans cette mémoire. Elles égalisent leurs unités, et quand il reste une unité
+impaire, la cellule à la lecture la plus haute la garde. L’écart entre les deux
+lectures n’est que du bruit, si bien que chaque attribution est un pile ou face
+équitable, tandis que leur moyenne mesure la mémoire. L’unité qui se déplace donne
+une impulsion à la mémoire : les comparaisons qui répartissent les unités portent
+aussi des ondes à travers l’écran. Chaque cellule écrit une version de son journal
+par tour, y ajoute ce que ses voisines savaient un tour plus tôt, et scelle le
+journal une fois les dernières nouvelles arrivées.
 
-C’est là tout le programme. La sphère part d’un état uniformément aléatoire,
-c’est-à-dire de rien, et les cellules réparent jusqu’à ce qu’il ne reste plus rien à
-réparer. Ce que leurs réparations laissent debout, ce sont les lois de la physique.
+C’est là tout le programme. La sphère part de tirages aléatoires,
+c’est-à-dire de rien, et les cellules réparent jusqu’à ce qu’il ne reste plus de
+cellule vide et de cellule pleine à la fois. Ce que leurs réparations laissent
+debout, ce sont les lois de la physique.
 
 - **Une seule histoire, et aucun véritable état de repos.** Quel que soit l’ordre
   dans lequel les voisins comparent leurs notes, il en sort la même histoire
   partagée, vérifié en Lean pour tout réseau fini. Aucun registre ne porte donc
   d’horaire maître, et avec le seul cône de lumière rond que laissent les rotations
   d’une cellule, rien ne marque qui est vraiment au repos.
+  Sur chaque sphère stabilisée de la loi de référence, la première et la dernière
+  cellule reconstruisent la même histoire à partir des versions reçues.
   [Article sur le consensus, théorèmes 4.1 et 7.3](paper/reality_as_consensus_protocol.pdf) ·
   [Article sur l’espace-temps, théorème 3.11](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
 - **Les forces du Modèle standard.** Douze ports qui répondent fidèlement et
-  tournent avec la cellule laissent exactement une algèbre de forces,
-  su(3) ⊕ su(2) ⊕ u(1) : forte, faible et électromagnétique. Dans les registres de
-  la sphère de niveau 202, les douze réponses sont indépendantes, la plus faible à
-  14,58 erreurs types.
-  [Article sur la jauge](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf)
+  tournent avec la cellule ne laissent qu’une seule algèbre de forces,
+  su(3) ⊕ su(2) ⊕ u(1) : forte, faible et électromagnétique. L’horloge de cellule de
+  la loi de référence a une réalisation exacte sur ce code à douze ports, où chaque
+  unité qui se déplace fait tourner l’horloge. Que les registres de la loi imposent
+  ce code reste ouvert.
+  [Article sur la jauge](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
+  [Ports](model/candidate_laws/unison/ports/README.md)
 - **Un seul résultat, et rien ne s’effondre.** Une mesure a un seul résultat parce
   qu’elle écrit un registre. Avant cela, un observateur tient des attentes, et des
   chances qui s’additionnent sur des registres séparés suivent la règle de Born,
@@ -194,13 +215,12 @@ réparer. Ce que leurs réparations laissent debout, ce sont les lois de la phys
   saute.
   [Article sur les algèbres d’événements, théorèmes 2.4, 3.2 et 6.4](extra/machine_checked_finite_event_algebras.pdf) ·
   [Lean](Lean/EventAlgebra/OperationalBornBridge.lean)
-- **Les particules sont ce que la réparation ne peut pas effacer.** Prenez
-  n’importe laquelle des 352 paires complètes de charges différentes trouvées dans
-  les registres et laissez-la évoluer. Aussi tard qu’un observateur de la paire
-  regarde, ses propres lectures de charge montrent les deux partenaires qui
-  échangent leurs places comme le fait une onde.
-  [Article sur les particules](paper/deriving_the_particle_zoo_from_observer_consistency.pdf) ·
-  [Excitations dans le Collider](https://ldc.floatingpragma.ai/v5/catalogue.html)
+- **Les particules sont ce que la réparation ne peut pas effacer.** La réparation
+  annule les cellules vides et pleines par paires. Là où l’une des deux sortes est en
+  excès, l’excès reste : la réparation ne peut pas l’effacer. Quels motifs
+  enregistrés par les observateurs seraient l’électron, les quarks et le photon
+  reste ouvert.
+  [Article sur les particules](paper/deriving_the_particle_zoo_from_observer_consistency.pdf)
 
 ### 2. Une parcelle de la surface est une histoire
 
@@ -213,10 +233,21 @@ et ce bord est le cône de lumière : voilà pourquoi rien ne dépasse la lumiè
 l’entoure, et sur un écran fin cette histoire se lit comme un champ quantique en
 deux dimensions d’espace et une de temps.
 
-- Sept observateurs de la sphère de niveau 202 retrouvent leurs sept journaux en
-  entier, soit 1 594 628 602 entrées, à partir des seules comparaisons faites sur
-  la surface.
-  [Article sur le modèle exécutable](paper/executable_observer_construction.pdf)
+- **Un champ lu dans les registres.** Sur une sphère stabilisée de 1 280 cellules,
+  une impulsion enregistrée entre par un coin. La première cellule reçoit les
+  lectures de vitesse de chaque coin dans les versions qui lui parviennent. Quelques
+  cosinus ajustés sur ses 64 premières écritures prédisent le signal de toute la
+  sphère sur les 156 suivantes à 0,027 % près. Sur les histoires les plus longues
+  parmi vingt sphères stabilisées, les fréquences ajustées aux lectures de vitesse et
+  d’ancrage concordent et prédisent les écritures réservées, et aucune ne passe après
+  un mélange enregistré.
+  [Vingt sphères stabilisées](https://floatingpragma.ai/experiments/lss202-data.html) ·
+  [Spectres](model/candidate_laws/unison/round_screen/spectra/README.md)
+- **Un calcul sur la loi.** Sur 96 écritures calmes, les probabilités exactes de
+  1 152 lectures enregistrées diffèrent d’au plus 0,00645 de celles de mesures sur un
+  champ quantique en 2+1 dimensions sur l’écran rond. Une description gaussienne
+  classique rend compte des mêmes lectures.
+  [Calcul du champ](model/candidate_laws/unison/round_screen/FIELD.md)
 
 ### 3. Les parcelles composent un seul espace-temps partagé, avec gravitation
 
@@ -226,20 +257,22 @@ boule d’espace autour de lui. Là où les parcelles se recouvrent, les
 reconstructions s’accordent, et les observateurs partagent un même ordre des
 événements : un seul espace-temps à quatre dimensions, qu’ils vivent ensemble.
 
-- **Trois dimensions à partir de deux.** Chaque observateur garde un compte qui lui
-  est propre et trois coordonnées. Un changement exact d’observateur restitue les
-  1 069 414 080 comptes, et les positions à chaque compte forment des boules
-  emboîtées. Quand on retient ses réponses directes, l’ordre de 86 527 événements
-  revient en entier, et dans la famille de cartes testée il faut trois dimensions
-  d’espace pour le contenir.
-  [Reconstruction holographique](model/candidate_laws/reciprocal_seam_v5/research/holography/README.md) ·
-  [Monde holographique](https://ldc.floatingpragma.ai/v5/?mode=world)
+- **Trois dimensions à partir de deux.** La valeur du champ sur une parcelle et sa
+  pente à travers la parcelle sont deux canaux, et ensemble ils portent une
+  troisième direction. Sur la loi de référence, les deux canaux du champ rond donnent
+  un prolongement conditionnel en 3+1 dimensions : il suppose un champ gaussien
+  calme, sa profondeur est une prédiction, et les puissances mesurées des canaux
+  sont bruitées.
+  [Article sur l’espace-temps](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
+  [Décodeur conditionnel](model/candidate_laws/unison/round_screen/BULK.md)
 - **Un seul ordre des causes et des effets.** Des observateurs peuvent être en
   désaccord sur ce qui s’est passé au même moment, et tous s’accordent sur ce qui a
   causé quoi. Une cause est un registre qui a été lu, et les registres sont comparés
   jusqu’à ce qu’ils s’accordent : chaque observateur finit avec le même ordre des
   événements, et la simultanéité est un choix de carte. Lamport a vu cet ordre dans
-  les réseaux d’ordinateurs, et Gorard dans le modèle de Wolfram.
+  les réseaux d’ordinateurs, et Gorard dans le modèle de Wolfram. Sur la loi de
+  référence, chaque version atteint une autre cellule exactement un contact par
+  version après son écriture.
   [Article sur le consensus, théorème 8.2 et corollaire 8.3](paper/reality_as_consensus_protocol.pdf) ·
   [Lean](Lean/Geometry/SourceNetLayeredOrder.lean)
 - **L’espace de de Sitter.** Pourquoi l’espace vide se comporte-t-il comme s’il
@@ -247,8 +280,15 @@ reconstructions s’accordent, et les observateurs partagent un même ordre des
   mesure que les nouvelles arrivent, et l’écran fini la borne par un horizon,
   l’horizon que Gibbons et Hawking ont décrit. Une règle et une horloge étant
   données, une boule qui grandit avec un horizon est la parcelle statique de de
-  Sitter, ce qui est démontré (article sur l’espace-temps, théorème 5.8) ; la preuve
-  que ce sont la règle et l’horloge d’instruments indépendants reste à faire.
+  Sitter, ce qui est démontré (article sur l’espace-temps, théorème 5.8). Sur la loi
+  de référence, une cellule envoie cinq sondes et une autre répond à chacune dès
+  réception. Les cinq réponses reviennent, et rendre muette la dernière supprime sa
+  détection. Sur l’horloge logarithmique de l’émettrice, les cinq allers-retours
+  suivent une loi d’écho de de Sitter, et une durée de trajet constante les décrit
+  aussi bien : la reconstruction holographique de de Sitter est conditionnelle à
+  l’horloge.
+  [Allers-retours](model/candidate_laws/unison/round_screen/RADAR.md) ·
+  [Deux horloges](model/candidate_laws/unison/round_screen/NEIGHBOURS.md)
 - **La gravitation.** Pourquoi la matière courbe-t-elle l’espace ? Ce qui est dans
   une boule doit tenir sur sa frontière. Quand la frontière est pleine, plus
   d’entropie à l’intérieur signifie moins de frontière autour du même volume, et
@@ -256,10 +296,8 @@ reconstructions s’accordent, et les observateurs partagent un même ordre des
   ici la frontière est pleine parce que l’intérieur et l’extérieur partagent un seul
   stock fini de registres. Lu sur de petites boules par dix observateurs en
   mouvements différents, ce bilan donne l’équation d’Einstein par théorème (article
-  sur l’espace-temps, théorèmes 7.2, 8.4 et 9.1), et le modèle exécutable montre le bilan : sur les registres de niveau 202,
-  un lecteur étalonné trouve l’entropie et l’aire exactement équilibrées, et à volume
-  fixe l’aire se contracte comme prévu, −0,0975 contre −0,0968. La même lecture avec
-  des règles et des horloges libres, dans dix référentiels, est en cours.
+  sur l’espace-temps, théorèmes 7.2, 8.4 et 9.1). Ce bilan n’a pas été lu sur les
+  registres de la loi de référence.
   [Article sur l’espace-temps](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf) ·
   [Lean](Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean)
 - **Une gravité en plus, sans particule ajoutée.** Les étoiles au bord des galaxies
@@ -307,13 +345,13 @@ choses parlent en faveur de l’hypothèse.
 - **Nous sommes en train de le faire.** Des observateurs à l’intérieur de cet Univers
   retrouvent sa spécification exécutable à partir de leurs propres registres, comme
   l’équation dit qu’ils le font.
-- **Les pièces s’ajustent.** Une seule règle locale porte, dans le même processus, les
-  forces du Modèle standard, des registres quantiques et la géométrie derrière la
-  gravitation. La théorie quantique et la gravitation résistent à l’union tant que
-  les champs vivent sur une scène et que la gravitation est la scène qui bouge. Ici,
-  le champ sur une parcelle et la géométrie de la boule sont deux lectures des mêmes
-  registres : ils s’ajustent par construction
+- **Les pièces s’ajustent.** La théorie quantique et la gravitation résistent à
+  l’union tant que les champs vivent sur une scène et que la gravitation est la scène
+  qui bouge. Ici, le champ sur une parcelle et la géométrie de la boule sont deux
+  lectures des mêmes registres : ils s’ajustent par construction
   ([article sur l’espace-temps, proposition 4.12](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)).
+  Sur la loi de référence, les mêmes journaux portent les deux : les ondes qui se
+  lisent comme le champ et les allers-retours qui mesurent la boule.
 - **La taille fixe le cosmos.** La relativité générale prend la constante cosmologique
   comme donnée d’entrée. Ici, elle découle d’un seul nombre entier. Les distances
   des galaxies et l’âge des étoiles permettent 202 divisions et aucun autre nombre,
@@ -340,20 +378,20 @@ qui la départagent.
 
 ## À voir
 
-- **[Large Defect Collider](https://ldc.floatingpragma.ai/v5/?mode=world)** : survolez le
-  monde holographique des observateurs de niveau 202, rejouez leurs registres et
-  parcourez le [tableau du Modèle standard](https://ldc.floatingpragma.ai/v5/standard-model.html).
-- **[Expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html)** : chaque
-  simulation avec ses données, ses sommes de contrôle et son résultat.
+- **[Large Defect Collider](https://ldc.floatingpragma.ai/)** : la loi Unison Arc
+  dans votre navigateur, avec ses sphères stabilisées et ce qu’enregistrent leurs
+  observateurs.
+- **[Expériences](https://floatingpragma.ai/experiments/)** : chaque sphère
+  stabilisée, avec ses données et ses sommes de contrôle.
 - **[Livre](https://oph-book.floatingpragma.ai/)** : toute l’histoire, pour tout lecteur.
 
 ## À exécuter
 
-Depuis la racine du dépôt, avec Python 3.11 ou une version ultérieure :
+Depuis la racine du dépôt, avec Python 3.11 ou une version ultérieure, NumPy et SciPy :
 
 ```sh
-python3 -m model                          # la loi de la couture réciproque face à ses lectures enregistrées
-python3 -m model --full                   # avec en plus les quatre petites sphères complètes
+python3 -m model          # stabilise à nouveau les sphères de référence et vérifie chaque registre octet par octet
+python3 -m model --full   # avec en plus les sphères de 1 280 cellules
 ```
 
 Le [guide du modèle](model/README.md) explique l’organisation, et le
@@ -381,63 +419,80 @@ anglais.
 
 Nous cherchons la loi de réparation dont les observateurs enregistrent exactement ce
 que nous vivons et mesurons, dans l’espace holographique qu’ils reconstruisent à
-partir de leurs registres. Cette loi doit à la fois produire exactement le spectre
-de particules mesuré et satisfaire aux 31 critères d’OpenWave ci-dessous. La loi de
-référence est la version 5 de la [loi de la couture
-réciproque](model/candidate_laws/reciprocal_seam_v5/README.md). D’autres lois sont à
-l’étude.
+partir de leurs registres. Cette loi doit à la fois produire exactement le spectre de
+particules mesuré et satisfaire les 31 critères d’OpenWave ci-dessous. La loi de
+référence est la [loi Unison Arc](model/candidate_laws/unison/round_screen/README.md).
+D’autres lois sont à l’étude. La famille Unison de lois de réparation, à laquelle elle
+appartient, est notre famille candidate principale : dans ces lois, les observateurs
+reconstruisent un champ quantique à partir de leurs propres registres, et une
+reconstruction de l’espace de de Sitter avec la gravité n’a été montrée que sous
+conditions. La loi finale, celle qui unifie la théorie et décharge toutes les
+prémisses, n’a pas été trouvée.
 
-**Ce qu’accomplit la loi de référence.** Ses
-[exécutions](model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md) font une
-comparaison sur chaque contact inscrit et laissent quelques paires strictes sans
-réparation. Tout ordre de service donne les mêmes registres, chaque journal est une
-boule de contacts, et les observateurs partagent un même ordre causal et
-reconstruisent, à partir de leurs journaux, des boules de coordonnées emboîtées. Les
-journaux portent les charges de départ, si bien que ces résultats valent pour toute
-règle de réparation. Quand la pièce équitable est enregistrée, les stocks se
-déplacent selon une marche aléatoire classique, et le champ d’un lien ne change que
-là où une charge le traverse
-([loi](model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary)). Parmi les
-excitations durables, nous ne détectons pas le spectre de particules mesuré.
+**Ce qu’accomplit la loi de référence.** Chaque résultat ci-dessous est calculé à
+partir des registres que des cellules nommées ont reçus sur des sphères que la
+propre réparation de la loi a stabilisées. Aucune lecture n’ouvre l’état interne du
+simulateur.
+
+- **Stabilisation.** Vingt sphères complètes de 20 à 5 120 cellules, quatre de
+  chaque taille, se stabilisent par la propre réparation de la loi. Chaque tour donne
+  les mêmes registres sous un ordre de service légal précoce et tardif.
+  [Données et sommes de contrôle](https://floatingpragma.ai/experiments/lss202-data.html)
+- **Une seule histoire partagée.** Sur chaque sphère, la première et la dernière
+  cellule reconstruisent la même histoire active à partir des versions qui leur
+  parviennent, et chaque version arrive un contact par version après son écriture.
+- **Le champ quantique en 2+1 dimensions comme description des observateurs.** Les
+  lectures de vitesse et d’ancrage que reçoit une cellule suivent les modes ronds de
+  l’écran. Ajustées sur les premières écritures, elles prédisent les suivantes : à
+  0,027 % du signal près sur 156 écritures réservées d’une sphère de 1 280 cellules
+  après une impulsion enregistrée. Un calcul sur la loi place les probabilités
+  exactes des registres d’un intervalle calme à 0,00645 au plus de mesures sur un
+  champ quantique en 2+1 dimensions.
+- **Une reconstruction holographique de de Sitter conditionnelle.** Cinq
+  allers-retours enregistrés entre deux cellules suivent une loi d’écho de de Sitter
+  sur l’horloge logarithmique de l’émettrice. Une durée de trajet constante les décrit
+  aussi bien.
+  [Lois, exécutions et prémisses](model/candidate_laws/unison/round_screen/README.md)
 
 **Ce que supposent les reconstructions.**
 
-- Le champ quantique 2+1D d’une parcelle est démontré pour un pas de champ déclaré
-  sur l’écran, quantifié et pris dans son état fondamental. Les registres de la loi
-  de référence ne portent pas ce pas.
-- Le champ 3+1D dans la boule de chaque observateur est construit sur ce champ de
-  parcelle.
-- L’espace de de Sitter est démontré étant donnés une règle et une horloge. Sur la
-  loi de référence, une boule se lit comme de Sitter sous trois étalonnages énoncés,
-  sur des continuations préparées.
-- L’équation d’Einstein découle d’un bilan de l’entropie et de l’aire lu dans dix
-  référentiels. La loi de référence montre ce bilan au centre d’une boule avec un
-  lecteur étalonné, et les lectures avec des règles et des horloges libres sont
-  ouvertes.
+- La métrique ronde de l’écran, le petit coefficient d’ancrage, la précision des
+  instruments, l’inscription complète, l’ouverture thermique et l’unité d’action sont
+  fournis, et un temps de Planck par écriture est une convention d’unité. Les
+  impulsions, les sondes et les miroirs sont des opérations expérimentales
+  enregistrées. Les décodeurs utilisent les formes de modes de l’écran rond.
+- Une description gaussienne classique rend compte des mêmes lectures du champ.
+- Le prolongement en 3+1 dimensions des deux canaux du champ suppose un champ
+  gaussien calme à réponse isotrope ; sa profondeur est une prédiction.
+- La lecture de de Sitter demande un gain et une horloge que les registres laissent
+  ouverts.
+- Le code à douze ports de la cellule est déclaré. Aucun registre de la loi ne
+  l’impose.
+- L’équation d’Einstein découle d’un bilan d’entropie et d’aire lu dans dix
+  référentiels. Ce bilan n’a pas été lu sur cette loi.
 
-1. **La loi de réparation exacte** : de nouvelles lois et des lois modifiées, la
-   relaxation jusqu’à ce qu’il ne reste rien à réparer, chaque réparation inscrite
-   dans les journaux des observateurs, un canal de registres qui porte le pas de
-   champ libre, le bilan de l’entropie et de l’aire lu avec des règles et des
-   horloges libres, et les boucles et les flux qui sélectionnent la forme globale du
-   groupe de jauge. La
-   [fiche d’évaluation](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) montre ce
-   que la loi de référence satisfait.
+1. **La loi de réparation finale** : de nouvelles lois et des lois modifiées qui se
+   stabilisent jusqu’à ce qu’il ne reste rien à réparer, avec chaque réparation dans
+   les journaux des observateurs, qui fixent leur propre horloge et leur gain,
+   montrent le bilan d’entropie et d’aire avec des règles et des horloges libres, et
+   sélectionnent la forme globale du groupe de jauge par leurs boucles et leurs flux.
+   Le [tableau des prémisses](model/candidate_laws/unison/round_screen/README.md#what-the-premises-support)
+   montre ce que satisfait la loi de référence.
 2. **Des prédictions qui diffèrent** : ce que font les champs reconstruits là où la
-   relativité générale et le Modèle standard disent autre chose, fixé avant les données.
+   relativité générale et le Modèle standard disent autre chose, fixé avant les
+   données.
 3. **Le spectre des particules** : trouver l’électron, les quarks, le photon et le
    reste du spectre mesuré parmi les excitations que reconstruisent les observateurs
    d’une loi.
-4. **[OpenWave](https://github.com/openwave-labs/openwave)** : un simulateur à code source
-   ouvert qui soumet tous les modèles de physique fondamentale aux mêmes 31 tests. Notre
-   [autoévaluation](https://floatingpragma.ai/experiments/reciprocal-seam-openwave.html)
-   renvoie à l’expérience qui justifie chaque note.
+4. **[OpenWave](https://github.com/openwave-labs/openwave)** : un simulateur à code
+   source ouvert qui soumet chaque modèle de physique fondamentale aux mêmes 31
+   tests.
 
 ## Où se trouve quoi
 
 | Chemin | Contenu |
 | --- | --- |
-| [model/](model/README.md) | La loi de la couture réciproque, ses registres et les expériences |
+| [model/](model/README.md) | La loi Unison Arc, ses registres et les expériences, et les autres lois à l’étude |
 | [paper/](paper/README.md), [flagship/](flagship/), [extra/](extra/README.md), [cosmology/](cosmology/) | Les articles |
 | [Lean/](Lean/) | Les preuves vérifiées par machine |
 | [code/](code/README.md) | Les calculs qui accompagnent les articles |
@@ -447,8 +502,8 @@ excitations durables, nous ne détectons pas le spectre de particules mesuré.
 ## Contribuer
 
 Les contributions les plus précieuses sont une expérience qui mesure l’un des derniers
-maillons sur les registres mêmes de la loi, une preuve plus courte, et un échec montré
-sur les registres des observateurs. Les
+maillons sur les registres mêmes d’une loi, une loi qui décharge plus de prémisses,
+une preuve plus courte, et un échec montré sur les registres des observateurs. Les
 [tickets de recherche](https://github.com/FloatingPragma/observer-patch-holography/issues?q=is%3Aissue+is%3Aopen+label%3Aprogram%3Aphysics)
 décrivent le travail. Les PDF de la branche principale sont des aperçus des sources ;
 les versions déposées gardent leurs octets d’origine.
