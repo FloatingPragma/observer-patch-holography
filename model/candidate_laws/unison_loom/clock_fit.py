@@ -16,10 +16,10 @@ FIELDS = [('write', int), ('origin', int), ('end', int), ('age', int),
           ('offset', float), ('cross', complex), ('stay', bool)]
 
 
-def design(info, diff, *, opening_only=False):
+def design(info, diff, *, opening_only=False, stop=WINDOW):
     """Trace each incoming word, leaving the unknown doublet phase out."""
     mesh = reader.layout(info)
-    t = min(info['passes'], WINDOW)
+    t = min(info['passes'], stop)
     if diff.shape != (t, len(mesh.pair)):
         raise ValueError('need the booked prefix')
     codes = sphere._codes(info).reshape(mesh.n, -1, 3)[:, :t].astype(int)
@@ -70,18 +70,18 @@ def design(info, diff, *, opening_only=False):
     return np.concatenate(rows)
 
 
-def observations(key, manifest, *, independent=False):
+def observations(key, manifest, *, independent=False, stop=WINDOW):
     info, tape, signs, receipt = receive(HERE/'records'/key)
     if receipt != manifest[key]['receipts']:
         raise ValueError('wrong deliveries')
-    d = design(info, tape['lo'][:WINDOW]-tape['hi'][:WINDOW], opening_only=independent)
-    mask = signs[:WINDOW] != 0
+    d = design(info, tape['lo'][:stop]-tape['hi'][:stop], opening_only=independent, stop=stop)
+    mask = signs[:stop] != 0
     if not np.array_equal(np.array(np.nonzero(mask)), [d['write']-1, d['end']]):
         raise ValueError('wrong trigger or order')
     out = np.empty(len(d), dtype=FIELDS+[('plus', bool)])
     for name in d.dtype.names:
         out[name] = d[name]
-    out['plus'] = signs[:WINDOW][mask] > 0
+    out['plus'] = signs[:stop][mask] > 0
     if independent:
         # No link evolution. Any hand moved after the first write is
         # unusable, and is always measured and reset within that write.

@@ -35,6 +35,22 @@ distinguish the loop force. They leave the geometry open.
 · [A gravity comparison](SKY.md#step-6--a-physical-discriminator-for-gravity)
 · [Finite implications in Lean](SkyReadings.lean)
 
+## Can a sender identify a reply?
+
+**Yes for a load transfer.** On L2-7093 home 0 recorded a
+vacancy leaving at write 5 and returning at 7 via 64 and 48.
+Across four larger settlements the [return test](LOAD_RETURNS.md)
+finds 129 four-contact trips. The electric readings resolve
+their average direction. Home 168 on L2-8093 recorded the
+same kind of trip twice, 15 cycles apart. With steady clocks
+at comoving endpoints, a de Sitter reading requires at least
+one leg to get faster. An independent speed measurement would
+help distinguish physical expansion from waiting.
+
+[Read the four comparisons](LOAD_RETURNS.md#inspect-the-actual-comparisons)
+· [Preview](loom_returns.png) · [Clock test](return_clock.json)
+· [Proof of the speed bound](LoadReturns.lean)
+
 ## Can a late repair still reach a distant listener?
 
 **Yes on the measured loop reports.** After removing information
@@ -262,12 +278,14 @@ python -B -m "$r.radial"
 for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels slow_band carrier plane gravity_direct gravity_depth gravity_entropy \
     clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage \
     inside_out modular_clock expansion sky sky_current windows residual echo_budget \
-    latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky
+    latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky \
+    load_signal return_meter return_clock return_range
 do
     python -B -m "$r.$task"
 done
 python -B -m "$r.sky_view" loom-observer.html
 python -B -m "$r.choice_view" loom-choices.html
+python -B -m "$r.return_view" loom-returns.html
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
@@ -287,4 +305,5 @@ lake env lean ../model/candidate_laws/unison_loom/Relativistic.lean
 lake env lean ../model/candidate_laws/unison_loom/ModularClock.lean
 lake env lean ../model/candidate_laws/unison_loom/SkyReadings.lean
 lake env lean ../model/candidate_laws/unison_loom/LateSignal.lean
+lake env lean ../model/candidate_laws/unison_loom/LoadReturns.lean
 ~~~

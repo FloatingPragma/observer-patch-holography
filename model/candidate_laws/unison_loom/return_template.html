@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- Loom returns -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom · A return in four contacts</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;font:16px/1.46 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#152f35}
+main{max-width:1010px;margin:auto;padding:34px 30px}header{color:#046055;font-size:13px;letter-spacing:1.8px;text-transform:uppercase;font-weight:650}
+h1{font:normal clamp(35px,5vw,53px)/1.1 Georgia,serif;letter-spacing:-.025em;margin:14px 0 10px}
+h2{font-size:21px;margin:0 0 4px}p{max-width:820px;margin:5px 0 12px}
+select,button{font:inherit;font-size:15px;padding:8px 11px;background:#fffefb;color:#18363d;border:1px solid #9aada9;border-radius:5px;max-width:100%;cursor:pointer}
+button:hover,select:hover{border-color:#087165}button[aria-pressed=true]{background:#145f56;color:white;border-color:#145f56}
+nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:21px 0 11px}
+#pick{margin-left:auto}.screen{padding:22px;background:#0a2b36;color:#eaf4f0;border-radius:10px}
+#route{color:#83dfc6}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin:14px 0}
+.card{padding:13px 15px;background:#173e49;border:1px solid #325660;border-radius:6px}
+.minor{font-size:14px;color:#b6d0d8}.move{font-size:20px;font-weight:600;margin:8px 0 9px}
+.pair{font-variant-numeric:tabular-nums;line-height:1.85;display:flex;justify-content:space-between}
+.pair b{color:#8ae6c9}.pair u{text-decoration:none;color:#ffcc8d}
+#gap{margin-top:12px;color:#c0dae1;font-size:15px}
+#interpret{margin:14px 0 23px;padding:2px 0 2px 14px;border-left:3px solid #bd632e}
+.box{display:grid;grid-template-columns:1.45fr 1fr;gap:28px;margin:14px 0}aside{padding:15px 19px;background:#e3ede5;color:#13534d;border-radius:7px}
+#factor{font:normal 36px/1.25 Georgia,serif;margin-top:6px}.meta{font-size:14px;color:#45626b}aside .meta{color:#20564d}
+footer{border-top:1px solid #ccdad6;margin:25px 0 6px;padding-top:12px}
+@media(max-width:800px){.cards{grid-template-columns:repeat(2,1fr)}#pick{margin:0}.box{grid-template-columns:1fr;gap:8px}main{padding:22px 14px}.screen{padding:14px}.card{padding:9px}.move{font-size:17px}.minor,.pair{font-size:13px}nav{gap:6px}button,select{font-size:14px}}
+</style></head>
+<body><main>
+<header>OPH &nbsp; / &nbsp; Unison Loom &nbsp; / &nbsp; 320 homes</header>
+<h1>A return in four contacts</h1>
+<p>Home 168 recorded a double leaving and coming back. Fifteen local cycles later it recorded the same route again. Compare each home’s load before and after each contact.</p>
+<nav><button id="a">First trip</button><button id="b">Second trip</button><button id="home">Home 0</button><button id="silent">Silent control</button><select id="pick" aria-label="Load record"></select></nav>
+<section class="screen" aria-live="polite"><h2 id="route"></h2>
+<div class="minor">Each card shows one comparison. Arrows show the change in each home’s own load.</div>
+<div id="cards" class="cards"></div><div id="gap"></div></section>
+<div id="interpret"></div>
+<h2>What would the two trips from home 168 mean in an expanding chart?</h2>
+<div class="box"><div><p>The sender records two cycles each time. Home 169 keeps the double for one cycle on each visit. With fixed clock rates and comoving endpoints, expansion would require at least one leg to get faster.</p>
+<label for="model" class="meta">Assumed conversion for the 15-cycle interval</label><br>
+<select id="model"><option value="area">Area rule and one Planck time per cycle</option><option value="matched">Matched modular hand and optical time</option><option value="ten_percent">10% growth across the two sends</option><option value="flat">Constant distances</option></select></div>
+<aside><strong>Required speed ratio on at least one leg</strong><div id="factor"></div><div class="meta" id="control"></div></aside></div>
+<p class="meta">The calculation always uses the two trips from home 168. It allows different speeds on the two legs. The records give no independent speed. A varying travel speed can fit both trips in an expanding chart. A fixed speed works at constant separation.</p>
+<footer class="meta">Receivers 0 and 319 verified the same records after settlement. The menu contains 129 complete returns and 115 controls from four spheres. The first two buttons use L2-8093. These are load transfers. Their identification with light and the final repair law remain open.</footer>
+</main>
+<script>
+const book=/* ROUTES */null;
+const el=id=>document.getElementById(id);
+if(!book){document.querySelector('main').textContent='Use return_view to assemble this page.'}
+else{
+const {routes,calibrations}=book,menu=el('pick');
+const shortcuts={a:routes.findIndex(r=>r.key==='L2-8093'&&r.steps[0][2]===168&&r.steps[0][0]===34),
+ b:routes.findIndex(r=>r.key==='L2-8093'&&r.steps[0][2]===168&&r.steps[0][0]===49),
+ home:routes.findIndex(r=>r.sent&&r.steps[0][2]===0),silent:routes.findIndex(r=>!r.sent)};
+for(const [k,n] of Object.entries(shortcuts)){el(k).onclick=()=>{menu.selectedIndex=n;draw()}}
+for(const r of routes){const [w,e,i]=r.steps[0];menu.add(new Option(r.key+' · Home '+i+' · '+w+' / '+e+(r.sent?'':' · held')))}
+const pair=(home,x,y,slot)=>'<div class="pair"><span>Home '+home+' · '+slot+'</span><b>'+x+' → '+y+'</b></div>';
+function draw(){
+ const i=menu.selectedIndex,r=routes[i],s=r.steps,kind=r.kind===1?'Double':'Vacancy';
+ for(const [k,n] of Object.entries(shortcuts))el(k).setAttribute('aria-pressed',String(i===n));
+ el('route').textContent=r.key+'  ·  '+(r.sent?kind+' returned':'Control · '+kind.toLowerCase()+' stayed at launch');
+ el('cards').innerHTML=s.map(([w,e,a,b,x,y,u,v,h,k],index)=>'<div class="card"><div class="minor">'+(index+1)+' / 4 &nbsp; · &nbsp; Seam '+e+'</div><div class="move">Write '+w+'</div>'+pair(a,x,u,h)+pair(b,y,v,k)+'</div>').join('');
+ const p=s[3][0]-s[0][0],q=s[2][0]-s[1][0];
+ el('gap').textContent='Home '+s[0][2]+' · '+p+' cycles between contacts     /     Home '+s[1][3]+' · '+q+' cycle'+(q===1?'':'s')+' between contacts';
+ el('interpret').textContent='The number beside each home is its appointment slot. '+(r.sent?'Each transfer trades a single for the arriving '+kind.toLowerCase()+'. Home '+s[0][2]+' sees the incoming load '+s[3][4]+' before the final exchange.':'The two middle comparisons show singles. The last incoming partner load is 1. The path is where the discrepancy could have travelled with the other launch choice.');
+}
+function format(x){return x>=1e5||x<.0001?x.toExponential(2):Number(x.toPrecision(4)).toString()}
+function model(){
+ const c=calibrations[el('model').value];
+ el('factor').textContent=format(c.growth)+'×';
+ el('control').textContent='One compatible assignment gives speeds '+format(c.first_speed)+' and 0.5 in units where light speed is one. These speeds are supplied.';
+}
+menu.onchange=draw;el('model').onchange=model;el('a').click();model()}
+</script></body></html>
