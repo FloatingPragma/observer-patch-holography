@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom · A sky from twelve delays</title>
+<style>
+*{box-sizing:border-box}body{background:#eeefe9;color:#152d34;margin:auto;max-width:1130px;font:16px/1.45 system-ui;padding:25px 24px 50px}
+h1,h2,p{margin:0 0 10px}h1{font:normal clamp(36px,5vw,54px)/1.05 Georgia,serif;letter-spacing:-.04em}h2{font-size:18px;letter-spacing:-.025em}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:12px;letter-spacing:.12em;color:#136b58;font-weight:730;margin-bottom:14px;text-transform:uppercase}
+#seal{letter-spacing:0;text-transform:none;text-align:right;color:#476066;font-weight:500}
+nav,.scrub{display:flex;align-items:end;gap:12px;flex-wrap:wrap;margin:18px 0}label{flex:1;display:grid;gap:5px;font-size:13px;font-weight:650;min-width:140px}
+button,select{font:inherit;font-size:14px;border:1px solid #b7c8c5;color:#163741;background:#fff;padding:9px 12px;border-radius:6px;cursor:pointer;min-height:40px}button:hover,button:focus{background:#d7ede8}
+main{display:grid;grid-template-columns:1.17fr 1fr;background:#102c39;color:white;border-radius:14px;overflow:hidden}
+.view{padding:18px 18px 10px}.right{background:#fff;color:#152d34;padding:20px 23px}
+.small{font-size:13px;color:#54686e}canvas{width:100%;display:block}#sky{height:335px;touch-action:none;cursor:grab}#sky:active{cursor:grabbing}
+#trace{height:147px;cursor:crosshair;margin:10px 0}#mapKey{color:#c0d1d5;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 10px}
+.stats div{border-top:1px solid #cbd7d8;padding-top:10px;font-size:12px;color:#54686e}
+b{display:block;color:#123944;font-size:22px;font-weight:650;font-variant-numeric:tabular-nums;margin:2px 0}
+#pred{color:#146f66}#read{color:#a24d23}.scrub{align-items:center}.scrub input{flex:1;min-width:110px;accent-color:#126658}
+#play{background:#164954;color:white;min-width:82px}.scrub output{font-weight:650;min-width:95px}
+.list{display:grid;grid-template-columns:repeat(12,1fr);gap:6px}.list button{text-align:center;padding:7px 0 3px;font-size:12px}
+.list b{font-size:18px}.list button[aria-pressed=true]{background:#fce4cc;border:2px solid #ce7f45}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:22px;font-size:14px;margin-top:20px}
+#key{min-height:43px;margin:10px 0 0;font-size:14px}
+.audit{background:white;border-radius:12px;margin-top:18px;padding:16px 20px}
+.audit p{margin:3px 0 9px}.audit h2{margin-bottom:5px}
+.bar{display:flex;gap:3px;margin:8px 0 4px;height:11px}
+.bar span{flex:1;border-radius:2px;background:#d4dfde}.bar .hit{background:#19766d}
+.counts{font-size:14px;font-variant-numeric:tabular-nums}
+@media(max-width:810px){main{grid-template-columns:1fr}#sky{height:290px}.list{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:520px){body{padding:14px 12px}.view,.right{padding:14px 12px}#sky{height:260px}footer{display:block}nav{gap:8px}label{min-width:125px}button,select{padding:8px 6px;font-size:13px}#seal{font-size:11px}.scrub{gap:5px}.scrub input{min-width:70px}.scrub output{min-width:76px;font-size:14px}#play{min-width:59px}.stats{gap:6px}}
+</style>
+<header><span>OPH &nbsp; / &nbsp; Unison Loom</span><span id="seal"></span></header>
+<h1>A sky from twelve delays</h1>
+<p>Hide one opening bit. When do the detectors have enough evidence to read it? Leave one detector out of the fit and predict its time from the other eleven.</p>
+<nav>
+<label>Settlement<select id="run"></select></label>
+<label>Opening question<select id="source"></select></label>
+<label>Reading<select id="channel"><option value="loops">Loop reports</option><option value="electric">Electric reports</option></select></label>
+<label>Withhold<select id="held"></select></label>
+</nav>
+<main>
+<div class="view"><h2 id="skyTitle">Delay coordinates</h2>
+<div id="mapKey">Drag to rotate · Select a detector below</div>
+<canvas id="sky" aria-label="Twelve detector directions and the fitted vector from the centre"></canvas>
+<p style="font-size:13px;color:#c6d8df">The arrow shows the fitted direction and length in writes. The outer guide is fixed at 24 writes. Its size has no physical calibration.</p></div>
+<div class="right">
+<h2 id="target"></h2>
+<div class="stats"><div>Predicted label<b id="pred"></b></div><div>Recorded label<b id="read"></b></div><div>Fit radius<b id="radius"></b></div></div>
+<p class="small" id="scorelabel">Signed evidence at the withheld detector</p>
+<canvas id="trace" aria-label="Sequential detector score with upper and lower decision thresholds"></canvas>
+<p class="small">The orange curve uses the measured reports. Crossing either dashed line gives the first decision. The green vertical line marks the prediction for this prefix.</p>
+<p id="key"></p>
+</div>
+</main>
+<div class="scrub">
+<button id="play">Play</button><button id="prev" aria-label="Previous label">←</button>
+<input type="range" id="time" aria-label="Active write label" min="1" max="44" value="44"><button id="next" aria-label="Next label">→</button><output id="label"></output>
+</div>
+<div class="list" id="stations"></div>
+<p class="small" id="prefix"></p>
+<section class="audit">
+<h2>Can these observers recover the 30 edges on this sphere alone?</h2>
+<p class="small">This separate check uses all twelve opening questions and all twelve loop detectors on the selected sphere through the slider label. Each green mark counts one recovered edge. Extra edges count as false links. The upper prediction stays separate.</p>
+<div id="primaryBar" class="bar" aria-hidden="true"></div><div id="primaryCount" class="counts"></div>
+<div id="oddsBar" class="bar" aria-hidden="true"></div><div id="oddsCount" class="counts"></div>
+<p class="small" style="margin:11px 0 0">Remove the average timing of each question and detector. Join detectors whose remaining times vary together. The alternative odds rule uses predicted signal size and can decide earlier. The receivers check the bits against the full record at label 44.</p>
+</section>
+<footer>
+<div><h2>What went into the fit?</h2>
+<p>Receivers 0 and 319 compared their settled journals. Five initial comparisons hide one bit while keeping four shared parities. A calibrated reader uses the other settings and recorded transfers to test both possibilities at each detector.</p>
+<p id="instruments"></p></div>
+<div><h2>What does it mean?</h2>
+<p>Three coordinates and a time explain the broad pattern of decision times. The twelve directions come from timing correlations in the other two settlements. The detector groups and response law are supplied.</p>
+<p>This is a replay by origin write label. A detector can need many samples before deciding. These times give no independent light speed, distance or expansion rate. Loom is a candidate. The final law remains open.</p></div>
+</footer>
+<script>
+const db=/*RECORDS*/,el=id=>document.getElementById(id);
+const run=el('run'),source=el('source'),held=el('held'),channel=el('channel'),time=el('time');
+const dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0);
+const add=(a,b)=>a.map((v,i)=>v+b[i]),mul=(a,s)=>a.map(v=>s*v);
+let az=-.45,tilt=.35,drag=null,timer=null,view;
+function context(canvas){
+ const w=canvas.clientWidth,h=canvas.clientHeight,r=devicePixelRatio||1;
+ canvas.width=w*r;canvas.height=h*r;const c=canvas.getContext('2d');c.scale(r,r);return [c,w,h]
+}
+function line(c,x,y,X,Y,colour,thick=1){
+ c.strokeStyle=colour;c.lineWidth=thick;c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.stroke()
+}
+function drawSky(){
+ const [c,w,h]=context(el('sky')),r=Math.min(w,h)*.408,cx=w/2,cy=h/2;
+ function xy([x,y,z]){
+  const a=x*Math.cos(az)+y*Math.sin(az),b=y*Math.cos(az)-x*Math.sin(az);
+  return [cx+r*a,cy-r*(Math.cos(tilt)*z+Math.sin(tilt)*b),b*Math.cos(tilt)-z*Math.sin(tilt)]
+ }
+ function circle(x,y,r,fill,stroke){
+  c.beginPath();c.arc(x,y,r,0,2*Math.PI);c.fillStyle=fill;c.fill();c.strokeStyle=stroke;c.lineWidth=1.2;c.stroke()
+ }
+ circle(cx,cy,r,'#153949','#48606d');circle(cx,cy,r/2,'#153949','#436170');
+ const points=view.axes.map(xy);
+ for(const [i,j] of view.edges){
+  const [x,y,a]=points[i],[X,Y,b]=points[j];
+  line(c,x,y,X,Y,a+b<0?'#405f71':'#638da0')
+ }
+ c.textAlign='center';c.textBaseline='middle';c.font='600 12px system-ui';
+ for(const i of points.map((_,i)=>i).sort((a,b)=>points[a][2]-points[b][2])){
+  const [x,y,z]=points[i],chosen=i===view.id;
+  circle(x,y,z<0?10:12,chosen?'#fac394':view.a[i]?'#8be0cd':'#16323b',chosen?'#f2bd8b':'#76b9aa');
+  c.fillStyle=chosen||view.a[i]?'#132e38':'#e2edf3';c.fillText(i,x,y)
+ }
+ const [x,y]=xy(mul(view.pos,1/24));line(c,cx,cy,x,y,'#fff5ad',3);
+ circle(cx,cy,3,'white','white');if(view.len>.05)circle(x,y,5,'#fff5ad','#fff5ad');
+}
+function drawTrace(){
+ const [c,w,h]=context(el('trace')),n=view.n,center=h/2-4,limit=Math.log(40*44);
+ const x=t=>20+(w-37)*(t-1)/43,y=a=>center-Math.min(14,Math.max(-14,a))*(h-34)/28;
+ c.font='11px system-ui';c.fillStyle='#54686e';c.textAlign='center';
+ for(let k of [1,12,24,36,44])c.fillText(k,x(k),h-2);
+ for(let a of [-1,0,1]){
+  c.setLineDash(a?[4,3]:[]);line(c,x(1),y(a*limit),x(44),y(a*limit),'#95a6ab');
+  if(a)c.fillText(a>0?'1':'0',6,y(a*limit)+4)
+ }
+ c.setLineDash([]);
+ if(view.pred>=1&&view.pred<=44)line(c,x(view.pred),9,x(view.pred),h-18,'#178876',2);
+ const s=view.entry.score;
+ for(let t=2;t<=n;t++)line(c,x(t-1),y(s[t-2]),x(t),y(s[t-1]),'#bc5927',2);
+ c.fillStyle='#bc5927';c.beginPath();c.arc(x(n),y(s[n-1]),3,0,Math.PI*2);c.fill()
+}
+function localEdges(d,n,key){
+ const y=d.questions.map(q=>q.loops.map(r=>Math.min(Math.abs(r[key])||45,n+1)));
+ const sum=a=>a.reduce((s,v)=>s+v,0);
+ const rows=y.map(sum),total=sum(rows),cols=y[0].map((_,j)=>sum(y.map(v=>v[j])));
+ const c=y.map((row,i)=>row.map((x,j)=>144*x-12*(rows[i]+cols[j])+total));
+ let hits=0,extra=0,decisions=0,wrong=0;
+ for(let i=0;i<12;i++)for(let j=0;j<i;j++){
+  if(sum(c.map(row=>row[i]*row[j]))<=0)continue;
+  if(d.target.some(([a,b])=>a===j&&b===i))hits++;else extra++;
+ }
+ for(const q of d.questions)for(const z of q.loops){
+  const a=z[key];if(a&&Math.abs(a)<=n){decisions++;if(n===44&&Number(a>0)!==q.truth)wrong++}
+ }
+ return [hits,extra,decisions,wrong]
+}
+function audit(d,n){
+ for(const [id,title,key] of [['primary','Primary rule','at'],['odds','Odds of 19 to 1','odds']]){
+  const [h,x,v,w]=localEdges(d,n,key);
+  const bar=el(id+'Bar');
+  if(!bar.children.length)for(let i=0;i<30;i++)bar.append(document.createElement('span'));
+  [...bar.children].forEach((mark,i)=>mark.classList.toggle('hit',i<h));
+  el(id+'Count').textContent=title+' · '+h+'/30 correct edges · '+x+' extra · '+v+'/144 decisions'+(n===44?' · '+w+' wrong':'');
+ }
+}
+function update(){
+ const d=db[run.value],q=d.questions[+source.value],panel=q[channel.value],n=+time.value,id=+held.value;
+ const a=panel.map(z=>Math.abs(z.at)<=n?z.at:0),axes=d.axes;
+ let s=0,v=[0,0,0],k=0;
+ for(let i=0;i<12;i++)if(i!==id){
+  const delay=Math.abs(a[i])||n+1;s+=delay;v=add(v,mul(axes[i],delay));k+=a[i]!==0
+ }
+ const pred=(s/12+dot(v,axes[id])/4)*1.5;
+ const pos=mul(add(v,mul(axes[id],pred)),-.25),len=Math.hypot(...pos);
+ view={id,n,a,axes,edges:d.edges,pos,len,pred,entry:panel[id]};
+ el('target').textContent='Withheld detector '+id;
+ el('pred').textContent=pred.toFixed(2);el('read').textContent=a[id]?Math.abs(a[id]):'>'+n;
+ el('radius').textContent=len.toFixed(2);
+ el('skyTitle').textContent=k+' of 11 exposed detectors have decided';
+ el('label').textContent=n+' / 44';
+ el('seal').textContent='Seals at 0 and 319 · '+d.seals.join(' and ');
+ el('key').textContent=(a[id]?'Detector reads '+Number(a[id]>0)+'. ':'Detector undecided. ')+(n===44?'Recorded opening bit '+q.truth+'.':'Answer disclosed at 44.');
+ el('instruments').textContent='This question uses seams '+q.sites.join(', ')+'. The chart shows the prefix estimate. The score plot clips at ±14.';
+ el('prefix').textContent='Numbers are first decision labels. A dash means no decision by this label. The fit uses '+(n+1)+' for exposed detectors without a decision.';
+ [...el('stations').children].forEach((b,i)=>{b.querySelector('b').textContent=a[i]?Math.abs(a[i]):'–';b.setAttribute('aria-pressed',i===id)});
+ el('prev').disabled=n===1;el('next').disabled=n===44;drawSky();drawTrace();audit(d,n);
+}
+function stop(){clearInterval(timer);timer=null;el('play').textContent='Play'}
+for(let key of Object.keys(db))run.add(new Option(key,key));
+for(let i=0;i<12;i++){
+ source.add(new Option('Corner '+i,i));held.add(new Option('Detector '+i,i));
+ const b=document.createElement('button');b.innerHTML='D'+i+'<b></b>';b.onclick=()=>{held.value=i;update()};el('stations').append(b)
+}
+run.value='L2-8093';source.value=3;held.value=7;
+for(let item of [run,source,held,channel])item.onchange=update;
+time.oninput=()=>{stop();update()};
+el('play').onclick=()=>{
+ if(timer){stop();return}
+ if(+time.value===44)time.value=1;update();el('play').textContent='Pause';
+ timer=setInterval(()=>{time.stepUp();update();if(+time.value===44)stop()},230)
+};
+el('prev').onclick=()=>{stop();time.stepDown();update()};el('next').onclick=()=>{stop();time.stepUp();update()};
+let sky=el('sky');
+sky.onpointerdown=e=>{drag=[e.clientX,e.clientY];sky.setPointerCapture(e.pointerId)};
+sky.onpointermove=e=>{if(!drag)return;az+=(e.clientX-drag[0])*.012;tilt+=(e.clientY-drag[1])*.012;drag=[e.clientX,e.clientY];drawSky()};
+sky.onpointerup=sky.onpointercancel=sky.onlostpointercapture=()=>drag=null;
+el('trace').onclick=e=>{stop();time.value=Math.round(1+43*(e.offsetX-20)/(el('trace').clientWidth-37));update()};
+window.onresize=update;update()
+</script>
+</html>
