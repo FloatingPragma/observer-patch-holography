@@ -76,21 +76,21 @@ au regard de la logique mathématique rigoureuse, des théorèmes vérifiés par
 de la preuve par simulation, de la logique pure et de la complétude.** C’est toute
 la revendication, et les mathématiques en soutiennent chaque partie.
 
-Partez du
-[principe de clôture](#tout-commence-par-le-principe-de-clôture) :
-tout ce qui peut rendre compte de sa propre existence de façon cohérente existe.
-Notre solution est une sphère de cellules qui part d’un état uniformément aléatoire,
-et chaque cellule y exécute une seule règle de réparation locale fixe. Les
-observateurs qui subsistent partagent une seule histoire, leurs registres obéissent
-aux règles de la théorie quantique, les forces entre eux forment exactement
-l’algèbre du Modèle standard, su(3) ⊕ su(2) ⊕ u(1), et à partir d’une surface à deux
-dimensions chacun d’eux reconstruit un espace à trois dimensions qui croît comme
-l’espace de de Sitter. La gravitation est l’équilibre entre entropie et aire sur le
-bord de chaque boule. La taille de la sphère fixe alors la constante cosmologique à
-1,7 % de la valeur mesurée, sans rien à ajuster. Chaque étape de cette chaîne est un
-théorème ou une exécution que chacun peut refaire, et nous ne connaissons aucun
-autre candidat qui tire autant d’une seule règle exécutable, avec des preuves
-vérifiées par machine.
+Partez du [principe de clôture](#tout-commence-par-le-principe-de-clôture) : tout ce
+qui peut rendre compte de sa propre existence de façon cohérente existe. Les
+observateurs de notre Univers font la rétro-ingénierie de son architecture
+computationnelle : une sphère de cellules qui part d’un état uniformément aléatoire,
+où chaque cellule exécute une seule règle de réparation locale fixe. Les
+observateurs qui subsistent dans cette sphère partagent une seule histoire, leurs
+registres obéissent aux règles de la théorie quantique, les forces entre eux forment
+exactement l’algèbre du Modèle standard, su(3) ⊕ su(2) ⊕ u(1), et à partir d’une
+surface à deux dimensions chacun d’eux reconstruit un espace à trois dimensions qui
+croît comme l’espace de de Sitter. La gravitation est l’équilibre entre entropie et
+aire sur le bord de chaque boule. La taille de la sphère fixe alors la constante
+cosmologique à 1,7 % de la valeur mesurée, sans rien à ajuster. Chaque étape de
+cette chaîne est un théorème ou une exécution que chacun peut refaire, et nous ne
+connaissons aucun autre candidat qui tire autant d’une seule règle exécutable, avec
+des preuves vérifiées par machine.
 
 - **Logique mathématique rigoureuse.** Chaque étape, d’un écran aléatoire à des
   observateurs qui partagent un monde 3+1D avec gravitation, est un théorème dont les
@@ -100,10 +100,6 @@ vérifiées par machine.
 - **Preuve par simulation.** Une seule loi locale fixe s’exécute, et les registres de
   ses observateurs déchargent les prémisses dont les théorèmes ont besoin. Chacun peut
   les relancer. [À exécuter](#à-exécuter) · [Expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Logique pure.** La seule exigence est le principe de clôture : un univers
-  qui se crée lui-même sans contradiction, T(𝔘) = 𝔘. Une fois donnés la cellule et sa loi, les règles
-  quantiques, les forces et la géométrie que les observateurs enregistrent en
-  découlent par démonstration. [La base](docs/BASIS.md)
 - **Complétude.** Une seule loi porte la chaîne qui va d’un écran aléatoire aux
   registres quantiques, aux forces du Modèle standard, aux excitations durables, à
   l’espace-temps partagé avec gravitation et à la constante cosmologique.
