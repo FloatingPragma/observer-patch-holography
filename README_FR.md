@@ -383,18 +383,44 @@ Nous cherchons la loi de réparation dont les observateurs enregistrent exacteme
 que nous vivons et mesurons, dans l’espace holographique qu’ils reconstruisent à
 partir de leurs registres. Cette loi doit à la fois produire exactement le spectre
 de particules mesuré et satisfaire aux 31 critères d’OpenWave ci-dessous. La loi de
-référence actuelle est la version 5 de la [loi de la couture
-réciproque](model/candidate_laws/reciprocal_seam_v5/README.md), et de nouvelles lois
-et des lois modifiées sont à l’étude. Les observateurs de la loi de référence
-reconstruisent un espace-temps de de Sitter à quatre dimensions, avec gravitation,
-qu’ils partagent. Ils enregistrent aussi des excitations durables, et nous n’y
-détectons pas le spectre de particules mesuré du Modèle standard.
+référence est la version 5 de la [loi de la couture
+réciproque](model/candidate_laws/reciprocal_seam_v5/README.md). D’autres lois sont à
+l’étude.
 
-1. **La loi de réparation exacte** : de nouvelles lois et des lois modifiées, et
-   les liens ouverts de la loi de référence : le bilan de l’entropie et de l’aire
-   hors du centre d’une boule, lu avec des règles et des horloges libres, les deux
-   canaux de surface sur les histoires mêmes de la loi, et les boucles et les flux
-   qui sélectionnent la forme globale du groupe de jauge. La
+**Ce qu’accomplit la loi de référence.** Ses
+[exécutions](model/candidate_laws/reciprocal_seam_v5/cloud/RESULTS.md) font une
+comparaison sur chaque contact inscrit et laissent quelques paires strictes sans
+réparation. Tout ordre de service donne les mêmes registres, chaque journal est une
+boule de contacts, et les observateurs partagent un même ordre causal et
+reconstruisent, à partir de leurs journaux, des boules de coordonnées emboîtées. Les
+journaux portent les charges de départ, si bien que ces résultats valent pour toute
+règle de réparation. Quand la pièce équitable est enregistrée, les stocks se
+déplacent selon une marche aléatoire classique, et le champ d’un lien ne change que
+là où une charge le traverse
+([loi](model/candidate_laws/reciprocal_seam_v5/SPEC.md#primary)). Parmi les
+excitations durables, nous ne détectons pas le spectre de particules mesuré.
+
+**Ce que supposent les reconstructions.**
+
+- Le champ quantique 2+1D d’une parcelle est démontré pour un pas de champ déclaré
+  sur l’écran, quantifié et pris dans son état fondamental. Les registres de la loi
+  de référence ne portent pas ce pas.
+- Le champ 3+1D dans la boule de chaque observateur est construit sur ce champ de
+  parcelle.
+- L’espace de de Sitter est démontré étant donnés une règle et une horloge. Sur la
+  loi de référence, une boule se lit comme de Sitter sous trois étalonnages énoncés,
+  sur des continuations préparées.
+- L’équation d’Einstein découle d’un bilan de l’entropie et de l’aire lu dans dix
+  référentiels. La loi de référence montre ce bilan au centre d’une boule avec un
+  lecteur étalonné, et les lectures avec des règles et des horloges libres sont
+  ouvertes.
+
+1. **La loi de réparation exacte** : de nouvelles lois et des lois modifiées, la
+   relaxation jusqu’à ce qu’il ne reste rien à réparer, chaque réparation inscrite
+   dans les journaux des observateurs, un canal de registres qui porte le pas de
+   champ libre, le bilan de l’entropie et de l’aire lu avec des règles et des
+   horloges libres, et les boucles et les flux qui sélectionnent la forme globale du
+   groupe de jauge. La
    [fiche d’évaluation](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md) montre ce
    que la loi de référence satisfait.
 2. **Des prédictions qui diffèrent** : ce que font les champs reconstruits là où la
