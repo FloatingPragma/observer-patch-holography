@@ -16,7 +16,7 @@ law has not been found.
 
 [Eight settled spheres](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
 · [Clock evidence](CLOCK.md) · [Three-dimensional charts and radar](RADAR.md)
-· [The Lean implications](Fringes.lean)
+· [Two returns and the observer replay](ECHO.md) · [The Lean implications](Fringes.lean)
 
 ## 1 · What changes during settlement?
 

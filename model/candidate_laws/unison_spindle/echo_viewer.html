@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Observer 0 · A return through the journal</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1823;color:#e9f2f5;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1110px;width:94%;margin:27px auto}
+header,.bar,.keys,nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{border-bottom:1px solid #45606b;padding-bottom:14px;color:#84e1dc;font:600 13px ui-monospace,monospace;letter-spacing:.08em}
+h1{font:normal clamp(33px,4vw,49px)/1.1 Georgia,serif;margin:24px 0 8px}
+h2{font-size:18px;margin:0 0 10px}
+p{margin:6px 0 14px;color:#b8ced6}
+.grid{display:grid;grid-template-columns:1.65fr 1fr;gap:17px;margin:18px 0}
+section,aside{background:#112535;border:1px solid #284759;border-radius:9px;padding:18px;min-width:0}
+#sky{width:100%;height:390px;display:block;touch-action:none;cursor:grab;background:#0a1823;border-radius:6px}
+input{accent-color:#93ece2;width:100%;margin:14px 0}
+button,select{border:1px solid #53727d;color:#e9f2f5;border-radius:6px;background:#153144;font:inherit;font-size:14px;padding:8px;cursor:pointer;max-width:100%}
+button:hover,button:focus,button[aria-pressed=true]{color:#072435;background:#8ceddd}
+.val{font:600 27px ui-monospace,monospace;color:#82ede3;line-height:1.3}
+.keys,small{font-size:13px;color:#b4ccd5}
+.keys{margin-top:10px;justify-content:flex-start;gap:15px}
+.gold{color:#ffc778}
+.teal{color:#84e1dc}
+.note{font-size:14px}
+#marks{display:flex;flex-wrap:wrap;gap:6px}
+.sep{height:1px;background:#345161;margin:18px 0}
+a{color:#84e1dc}
+label{display:flex;align-items:center;gap:9px}
+@media(max-width:780px){.grid{grid-template-columns:1fr}#sky{height:320px}section,aside{padding:13px}main{margin-top:16px}}
+</style>
+<main>
+<header><span>OPH / UNISON SPINDLE</span><span>OBSERVER 0</span></header>
+<h1>How far did the report travel?</h1>
+<p>Change the geometry while keeping every measurement fixed. The points use proposed positions, centred on home 0. A point appears when the first active record from that home enters 0’s history.</p>
+<nav>
+<label>Sphere <select id="key"></select></label>
+<label>Scale <select id="scale"><option value=".999">Expanding</option><option value="1">Steady</option><option value="1.001">Contracting</option></select></label>
+<button id="reset">Reset view</button>
+</nav>
+<div class="grid">
+<section>
+<div class="bar"><div>Local write <span class="val" id="time"></span></div><div>Modular units <span id="mod"></span></div></div>
+<input id="clock" aria-label="Observer 0 local write" type="range" min="1" step="1">
+<canvas id="sky" aria-label="Rotatable projection of a proposed three-dimensional chart with a marked dependency path"></canvas>
+<div class="keys"><span class="teal">● Origin packets received</span><span class="gold">● Selected path</span><span>Drag to turn</span></div>
+<p class="note">The path shows audited parent links in hindsight. Its marked points can include homes whose first report has yet to reach 0.</p>
+<div class="bar"><div>Reporting homes<br><span class="val" id="count"></span></div><div>Signs received<br><span class="val" id="signs"></span></div><div>Range factor<br><span class="val gold" id="factor"></span></div></div>
+</section>
+<aside>
+<h2>Choose a sign recorded by 0</h2>
+<div id="marks"></div>
+<p class="note">Buttons give the launch write and sign. Only completed dependencies through the selected relay appear.</p>
+<div class="sep"></div>
+<h2 id="relay" class="gold"></h2>
+<p id="status"></p>
+<div class="bar"><button id="launch">Launch</button><button id="turn">Relay</button><button id="back">Return</button></div>
+<div class="sep"></div>
+<h2>What would a light pulse do?</h2>
+<p id="direct"></p>
+<p class="note">Test the first and last launches with one write of arrival uncertainty. A direct reflection requires an immediate mirror at a fixed comoving address. The journals record dependencies. The law supplies no such mirror.</p>
+</aside></div>
+<p class="note">The modular scale assumes the ordinary branch and the supplied five-level reference. One write gives π / (6 log 3) units. Chart distances use an arbitrary initial scale. Fitting the causal order leaves expansion and gravity open. The final law has not been found.</p>
+<a href="https://github.com/FloatingPragma/observer-patch-holography/tree/main/model/candidate_laws/unison_spindle">Records, hypotheses and checks</a>
+</main>
+<script>
+const data=SPINDLE_ROUTES, el=id=>document.getElementById(id), put=(id,s)=>el(id).textContent=s;
+const key=el("key"), clock=el("clock"), sky=el("sky"), ctx=sky.getContext("2d"), scale=el("scale");
+for(const k in data)key.add(new Option(k,k));
+let az,tilt,index=0,drag;
+function resetView(){az=.64;tilt=-.56}
+function show(){
+ const row=data[key.value],e=row.echo.events[index],t=+clock.value,q=+scale.value,f=q**(1-t);
+ put("time",t);put("mod",(t*Math.PI/(6*Math.log(3))).toFixed(2));put("factor",f.toFixed(3)+"×");
+ put("count",row.hops.filter(d=>d<t).length+" / 320");
+ put("signs",row.signs.reduce((total,h,k)=>total+(k<t?h.filter(i=>k+1+row.hops[i]<=t).length:0),0));
+ put("relay","0 → "+row.echo.relay+" → 0");
+ put("status","Home 0 launches at "+e.launch+". Its sign affects the relay at "+e.relay_write+". The relay’s record enters 0’s ancestry at "+e.return_write+". The round trip spans "+row.echo.lag+" writes.");
+ put("direct",q<1?"In the expanding chart the late return limits the first direct echo to "+row.echo.early_max_at_q999.toFixed(3)+" periods. At least "+row.echo.minimum_extra_periods.toFixed(3)+" periods of additional delay are needed before the observed arrival window.":q===1?"In the steady chart these two equal lags allow one constant distance. That test alone cannot establish the distance.":"Contraction reverses the comparison. The later unimpeded echo from the same comoving mirror would take less proper time.");
+ [...el("marks").children].forEach((button,i)=>button.setAttribute("aria-pressed",i===index));
+ const w=sky.clientWidth,h=sky.clientHeight,dpr=window.devicePixelRatio||1;
+ sky.width=w*dpr;sky.height=h*dpr;ctx.scale(dpr,dpr);
+ const rad=Math.max(...row.x.map(v=>Math.hypot(...v))),s=.38*Math.min(w,h)/rad;
+ for(const z of [.3,.6,.9,1.2]){ctx.strokeStyle="#193442";ctx.beginPath();ctx.arc(w/2,h/2,rad*s*z,0,Math.PI*2);ctx.stroke()}
+ const pos=row.x.map(([x,y,z],i)=>{
+ const a=x*Math.cos(az)+z*Math.sin(az),b=z*Math.cos(az)-x*Math.sin(az);
+ return [w/2+f*s*a,h/2+f*s*(y*Math.cos(tilt)-b*Math.sin(tilt)),(b*Math.cos(tilt)+y*Math.sin(tilt))/rad,i]});
+ function dot([x,y],color,size){ctx.beginPath();ctx.fillStyle=color;ctx.arc(x,y,size,0,7);ctx.fill()}
+ for(const p of [...pos].sort((a,b)=>a[2]-b[2]))if(row.hops[p[3]]<t)dot(p,"rgba(98,215,213,"+(.65+.3*p[2])+")",2.2+p[2]);
+ const path=row.path.concat(row.path.slice(0,-1).reverse());
+ for(let i=1;i<row.path.length;i++){const a=pos[path[i-1]],b=pos[path[i]];ctx.beginPath();ctx.strokeStyle=t>=e.launch+i?"#ffd18b":"#76623d";ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();dot(b,"#ffbd68",3)}
+ const k=t-e.launch;
+ if(k>=0&&k<path.length)dot(pos[path[k]],"#fff8bc",7);
+ dot(pos[0],"#e8fcff",4);
+ ctx.fillStyle="#fff";ctx.font="bold 13px system-ui";
+ for(const i of [0,row.echo.relay])ctx.fillText(i===0?"0":String(i),Math.max(4,Math.min(w-29,pos[i][0]+7)),Math.max(16,pos[i][1]-9));
+}
+function select(i,field){index=i;clock.value=data[key.value].echo.events[i][field];show()}
+function setup(){
+ const row=data[key.value];clock.max=row.writes;el("marks").replaceChildren();
+ row.echo.events.forEach((e,i)=>{const b=document.createElement("button");b.textContent=e.launch+(e.sign>0?" +":" −");b.onclick=()=>select(i,"launch");el("marks").append(b)});
+ resetView();select(0,"return_write");
+}
+key.onchange=setup;scale.onchange=show;clock.oninput=show;
+el("launch").onclick=()=>select(index,"launch");el("turn").onclick=()=>select(index,"relay_write");el("back").onclick=()=>select(index,"return_write");
+el("reset").onclick=()=>{resetView();show()};
+sky.onpointerdown=e=>{drag=[e.clientX,e.clientY];sky.setPointerCapture(e.pointerId)};
+sky.onpointermove=e=>{if(!drag)return;az+=(e.clientX-drag[0])*.01;tilt+=(e.clientY-drag[1])*.01;drag=[e.clientX,e.clientY];show()};
+sky.onlostpointercapture=()=>drag=null;
+window.onresize=show;setup();
+</script>
+</html>
