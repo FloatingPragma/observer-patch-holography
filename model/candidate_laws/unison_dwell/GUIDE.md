@@ -4,6 +4,8 @@
 
 **Where to start.** For the original optical experiment use [Unison Arc](../unison/round_screen/README.md). For an expanding clock and two-way comparisons read [Rise](../unison_rise/BALL.md). For a local response to recorded transfers use [Counter](COUNTER.md) in this folder. These are different instruments. A prediction on one needs a proof of equivalence or a fresh measurement before it can support another. The [second panel](BOUNDARY.md) tests Counter without changing its dynamics.
 
+**Follow-up.** The [duration](DURATION.md) and [saturation](SATURATION.md) arguments give different answers about availability and variation. A long journal can have nearly uniform late increments. [Unison Tide](../unison_tide/README.md) keeps a varying exposure on one rescaled patch and tests the interpretation against the actual drift. Its [causal check](../unison_tide/ORDER.md) distinguishes matched contacts from version ancestry. The original Counter data and the 31-test assessment below are unchanged.
+
 ## What a receiver has
 
 On an 80-home sphere compare homes 0 and 79. On a 320-home sphere compare 0 and 319. [Recover from both inboxes](read.py) the opening, appointment order, before and after loads, two simultaneous seam reports, corner rates, pin and closing reports, decisions and hand signs. The [manifest](manifest.json) identifies all 48 complete trials by arm. The first eight with variant Counter are the common sample below. The [further eight](repeat.json) are a separate sample using the same rule. The clock and propagation reports distinguish these samples. Every trial includes the actual stop. The simulator seed locates a file. It plays no role in the receiver’s estimates. Archive verification and regeneration are separate from prediction.

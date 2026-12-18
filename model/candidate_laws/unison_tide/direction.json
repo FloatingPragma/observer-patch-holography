@@ -1,0 +1,611 @@
+{
+  "L1": {
+    "trials": [
+      {
+        "key": "L1-2502",
+        "writes": 35,
+        "sha256": "5185c9a6776110381e8e581ae0d3be696b0e2fa9ebad1b604be9d3584e17f9a5",
+        "tests": {
+          "constant": {
+            "positive": 17,
+            "log_e": -0.593307914032689,
+            "stake_squared": 0.8843117039663015
+          },
+          "optical": {
+            "positive": 17,
+            "log_e": -0.05836953453409416,
+            "stake_squared": 0.14316981963396552
+          },
+          "hand2": {
+            "positive": 16,
+            "log_e": -0.16788795414671792,
+            "stake_squared": 0.20875870330127166
+          },
+          "hand3": {
+            "positive": 18,
+            "log_e": 0.8080363886762463,
+            "stake_squared": 0.7602351129932398
+          }
+        }
+      },
+      {
+        "key": "L1-3502",
+        "writes": 7,
+        "sha256": "317133dbaa2a7c69a6a69ae2d4506c7b9a7adfbb649f89bb0901fa8d48e8b74b",
+        "tests": {
+          "constant": {
+            "positive": 5,
+            "log_e": 1.2990243097006027,
+            "stake_squared": 0.7109632677540523
+          },
+          "optical": {
+            "positive": 5,
+            "log_e": 0.48602119417837664,
+            "stake_squared": 0.07837833137311949
+          },
+          "hand2": {
+            "positive": 2,
+            "log_e": -0.3409515513287556,
+            "stake_squared": 0.13958322301532067
+          },
+          "hand3": {
+            "positive": 3,
+            "log_e": -0.11325920406886572,
+            "stake_squared": 0.4763087275395677
+          }
+        }
+      },
+      {
+        "key": "L1-4502",
+        "writes": 16,
+        "sha256": "e58cd73b0b528d27aefe12281bfa4b3be3a12d7d5f8faa47b964893101d39fcd",
+        "tests": {
+          "constant": {
+            "positive": 7,
+            "log_e": -0.38970250083195823,
+            "stake_squared": 0.37629904171669104
+          },
+          "optical": {
+            "positive": 6,
+            "log_e": -0.2431524949671364,
+            "stake_squared": 0.04638645038610588
+          },
+          "hand2": {
+            "positive": 11,
+            "log_e": 0.5702849329527335,
+            "stake_squared": 0.08272785800531121
+          },
+          "hand3": {
+            "positive": 11,
+            "log_e": 1.02964916028925,
+            "stake_squared": 0.30998798939147565
+          }
+        }
+      },
+      {
+        "key": "L1-41702",
+        "writes": 16,
+        "sha256": "42d4302439f6811d8383785386370cb76e0d9b95de941b08273ebbeba23c92fb",
+        "tests": {
+          "constant": {
+            "positive": 11,
+            "log_e": 0.7651733894980353,
+            "stake_squared": 0.9057361229855376
+          },
+          "optical": {
+            "positive": 11,
+            "log_e": 0.4086646782362823,
+            "stake_squared": 0.11654600032790313
+          },
+          "hand2": {
+            "positive": 5,
+            "log_e": -0.5423486519626365,
+            "stake_squared": 0.20088706267152118
+          },
+          "hand3": {
+            "positive": 5,
+            "log_e": -1.2387012619208742,
+            "stake_squared": 0.7220209657162269
+          }
+        }
+      }
+    ],
+    "longest": "L1-2502",
+    "all": {
+      "increments": 70,
+      "constant": {
+        "positive": 40,
+        "log_e": 1.0811872843339907,
+        "stake_squared": 2.8773101364225826,
+        "p_two_sided": 0.281978921793656
+      },
+      "optical": {
+        "positive": 39,
+        "log_e": 0.5931638429134284,
+        "stake_squared": 0.384480601721094,
+        "p_two_sided": 0.40296307504607976
+      },
+      "hand2": {
+        "positive": 34,
+        "log_e": -0.4809032244853765,
+        "stake_squared": 0.6319568469934247,
+        "p_two_sided": 0.9049745264594622
+      },
+      "hand3": {
+        "positive": 37,
+        "log_e": 0.48572508297575634,
+        "stake_squared": 2.26855279564051,
+        "p_two_sided": 0.7202027723528612
+      }
+    },
+    "shorter": {
+      "increments": 36,
+      "constant": {
+        "positive": 23,
+        "log_e": 1.6744951983666798,
+        "stake_squared": 1.992998432456281,
+        "p_two_sided": 0.13249816396273675
+      },
+      "optical": {
+        "positive": 22,
+        "log_e": 0.6515333774475225,
+        "stake_squared": 0.2413107820871285,
+        "p_two_sided": 0.24298495403490966
+      },
+      "hand2": {
+        "positive": 18,
+        "log_e": -0.31301527033865856,
+        "stake_squared": 0.42319814369215303,
+        "p_two_sided": 1.0
+      },
+      "hand3": {
+        "positive": 19,
+        "log_e": -0.32231130570048994,
+        "stake_squared": 1.5083176826472702,
+        "p_two_sided": 0.8679394004284404
+      }
+    }
+  },
+  "L2": {
+    "trials": [
+      {
+        "key": "L2-2503",
+        "writes": 118,
+        "sha256": "b1a9d616deba37bd8f389925a6073d52bead1b7f01072b8efe09b2581c5375aa",
+        "tests": {
+          "constant": {
+            "positive": 99,
+            "log_e": 41.260729780847676,
+            "stake_squared": 60.26063911060892
+          },
+          "optical": {
+            "positive": 65,
+            "log_e": -5.872427174588333,
+            "stake_squared": 13.297707785401927
+          },
+          "hand2": {
+            "positive": 75,
+            "log_e": 6.801022683887833,
+            "stake_squared": 22.346408240984875
+          },
+          "hand3": {
+            "positive": 89,
+            "log_e": 22.24339612569595,
+            "stake_squared": 53.09153310834457
+          }
+        }
+      },
+      {
+        "key": "L2-3503",
+        "writes": 27,
+        "sha256": "a1d305af25a24b97718628d7c4a669497c52300695405186e7ee23fb7194c5c1",
+        "tests": {
+          "constant": {
+            "positive": 25,
+            "log_e": 13.371729989769817,
+            "stake_squared": 19.92102571969548
+          },
+          "optical": {
+            "positive": 14,
+            "log_e": -1.7775677259032698,
+            "stake_squared": 4.486331211432027
+          },
+          "hand2": {
+            "positive": 18,
+            "log_e": 2.6583252355907314,
+            "stake_squared": 6.507241093668812
+          },
+          "hand3": {
+            "positive": 22,
+            "log_e": 7.43566754330498,
+            "stake_squared": 15.715055140773568
+          }
+        }
+      },
+      {
+        "key": "L2-4503",
+        "writes": 81,
+        "sha256": "5fbab00ceb248202527fcbd0e3b20c9fbe92ebef198b4ee7ec4787e5efa1e51d",
+        "tests": {
+          "constant": {
+            "positive": 62,
+            "log_e": 12.645392255528,
+            "stake_squared": 32.55524863899232
+          },
+          "optical": {
+            "positive": 38,
+            "log_e": -4.221253695297284,
+            "stake_squared": 5.5669317484053265
+          },
+          "hand2": {
+            "positive": 54,
+            "log_e": 5.5108704643614,
+            "stake_squared": 8.860266029774966
+          },
+          "hand3": {
+            "positive": 63,
+            "log_e": 16.51648800227448,
+            "stake_squared": 27.075804679027748
+          }
+        }
+      },
+      {
+        "key": "L2-41703",
+        "writes": 100,
+        "sha256": "2e9bfb9ceb24945c33245fa5fc03e469a3c8b851c8cd3c7f22dead34fcea55d0",
+        "tests": {
+          "constant": {
+            "positive": 77,
+            "log_e": 19.93742969779329,
+            "stake_squared": 38.19064714862162
+          },
+          "optical": {
+            "positive": 51,
+            "log_e": -2.6039576795990103,
+            "stake_squared": 5.344777334108159
+          },
+          "hand2": {
+            "positive": 55,
+            "log_e": -1.2990988180454852,
+            "stake_squared": 10.074334613788096
+          },
+          "hand3": {
+            "positive": 73,
+            "log_e": 12.706933692793083,
+            "stake_squared": 30.347442595196956
+          }
+        }
+      }
+    ],
+    "longest": "L2-2503",
+    "all": {
+      "increments": 322,
+      "constant": {
+        "positive": 263,
+        "log_e": 87.21528172393879,
+        "stake_squared": 150.92756061791835,
+        "p_two_sided": 6.890442590747852e-32
+      },
+      "optical": {
+        "positive": 168,
+        "log_e": -14.475206275387897,
+        "stake_squared": 28.69574807934744,
+        "p_two_sided": 0.46883754114975207
+      },
+      "hand2": {
+        "positive": 202,
+        "log_e": 13.671119565794479,
+        "stake_squared": 47.78824997821675,
+        "p_two_sided": 5.702681177818015e-06
+      },
+      "hand3": {
+        "positive": 247,
+        "log_e": 58.9024853640685,
+        "stake_squared": 126.22983552334284,
+        "p_two_sided": 1.4082887718948673e-22
+      }
+    },
+    "shorter": {
+      "increments": 205,
+      "constant": {
+        "positive": 164,
+        "log_e": 45.954551943091104,
+        "stake_squared": 90.66692150730941,
+        "p_two_sided": 1.2752884795412245e-18
+      },
+      "optical": {
+        "positive": 103,
+        "log_e": -8.602779100799564,
+        "stake_squared": 15.398040293945513,
+        "p_two_sided": 1.0
+      },
+      "hand2": {
+        "positive": 127,
+        "log_e": 6.870096881906646,
+        "stake_squared": 25.441841737231876,
+        "p_two_sided": 0.0007607317898791558
+      },
+      "hand3": {
+        "positive": 158,
+        "log_e": 36.659089238372545,
+        "stake_squared": 73.13830241499826,
+        "p_two_sided": 3.1171162689852073e-15
+      }
+    }
+  },
+  "repeat": {
+    "trials": [
+      {
+        "key": "L2-861251",
+        "writes": 169,
+        "sha256": "77974f3d74b42e7aecd67a7d2b31d4f23a939100c1a211ee58607c8d35b3ae43",
+        "tests": {
+          "constant": {
+            "positive": 92,
+            "log_e": 3.44776225825474,
+            "stake_squared": 9.829102696718268
+          },
+          "optical": {
+            "positive": 80,
+            "log_e": -0.3502459656581799,
+            "stake_squared": 1.396629993008888
+          },
+          "hand2": {
+            "positive": 93,
+            "log_e": -0.420435266952183,
+            "stake_squared": 2.3367068630047756
+          },
+          "hand3": {
+            "positive": 100,
+            "log_e": 1.1780680539512254,
+            "stake_squared": 8.421299967597776
+          }
+        }
+      },
+      {
+        "key": "L2-861252",
+        "writes": 220,
+        "sha256": "9865afa40a4bf116fcfaa849c4a79de36b5c6742e2f97bd36c31b3d2d6b21b27",
+        "tests": {
+          "constant": {
+            "positive": 119,
+            "log_e": 2.534865697530501,
+            "stake_squared": 4.599963299626073
+          },
+          "optical": {
+            "positive": 110,
+            "log_e": 0.029565868114696886,
+            "stake_squared": 0.6695194085928007
+          },
+          "hand2": {
+            "positive": 114,
+            "log_e": 0.6431650281798778,
+            "stake_squared": 1.063730089841782
+          },
+          "hand3": {
+            "positive": 116,
+            "log_e": 0.5570779243373988,
+            "stake_squared": 3.8072492748956694
+          }
+        }
+      },
+      {
+        "key": "L2-861253",
+        "writes": 92,
+        "sha256": "2ddd357ef697ac52f10ba3a159e75223107298c9cec75a494d9705a5944205df",
+        "tests": {
+          "constant": {
+            "positive": 59,
+            "log_e": 2.0270859889489232,
+            "stake_squared": 16.398631428913426
+          },
+          "optical": {
+            "positive": 41,
+            "log_e": -2.8485071154921853,
+            "stake_squared": 2.6766843099076247
+          },
+          "hand2": {
+            "positive": 56,
+            "log_e": 2.8111166532757,
+            "stake_squared": 4.096628660955519
+          },
+          "hand3": {
+            "positive": 62,
+            "log_e": 6.475587379325487,
+            "stake_squared": 14.25888144644897
+          }
+        }
+      },
+      {
+        "key": "L2-861254",
+        "writes": 45,
+        "sha256": "7f178ad23e117c577d543eda696541cb745d2dbab7362c914431e72b05d451e7",
+        "tests": {
+          "constant": {
+            "positive": 36,
+            "log_e": 10.508488555105515,
+            "stake_squared": 22.60291659344931
+          },
+          "optical": {
+            "positive": 22,
+            "log_e": -1.5122017389343068,
+            "stake_squared": 3.1235392415465095
+          },
+          "hand2": {
+            "positive": 25,
+            "log_e": -1.1171824430681752,
+            "stake_squared": 5.674122262319571
+          },
+          "hand3": {
+            "positive": 34,
+            "log_e": 6.7462965466070495,
+            "stake_squared": 16.870847805250985
+          }
+        }
+      },
+      {
+        "key": "L2-861255",
+        "writes": 91,
+        "sha256": "2043d22a3b1c609f22cdf0c94193464fb2461485134ae8fc887d2f706edd0620",
+        "tests": {
+          "constant": {
+            "positive": 74,
+            "log_e": 21.014922823692025,
+            "stake_squared": 38.71720391925484
+          },
+          "optical": {
+            "positive": 40,
+            "log_e": -5.750978505714245,
+            "stake_squared": 6.580103844500779
+          },
+          "hand2": {
+            "positive": 67,
+            "log_e": 10.280966130448562,
+            "stake_squared": 10.609559259822845
+          },
+          "hand3": {
+            "positive": 72,
+            "log_e": 19.562155257722218,
+            "stake_squared": 31.624183442716486
+          }
+        }
+      },
+      {
+        "key": "L2-861256",
+        "writes": 63,
+        "sha256": "a15cb97979e36ee5b154af658844f6b10554eb23aca918875b885301eb1ea4d4",
+        "tests": {
+          "constant": {
+            "positive": 54,
+            "log_e": 16.838542354653235,
+            "stake_squared": 20.99708686227342
+          },
+          "optical": {
+            "positive": 38,
+            "log_e": 1.3507740166550455,
+            "stake_squared": 2.89996778633384
+          },
+          "hand2": {
+            "positive": 39,
+            "log_e": 1.888261585949256,
+            "stake_squared": 5.2398884032288535
+          },
+          "hand3": {
+            "positive": 47,
+            "log_e": 8.472949240140812,
+            "stake_squared": 16.97144871995446
+          }
+        }
+      },
+      {
+        "key": "L2-861257",
+        "writes": 247,
+        "sha256": "6563b47d0a188e941e2164cf99f8202e14a1d6a3f8b4098d29afd11192401bc7",
+        "tests": {
+          "constant": {
+            "positive": 151,
+            "log_e": 13.915497698711565,
+            "stake_squared": 19.841757420692538
+          },
+          "optical": {
+            "positive": 130,
+            "log_e": 1.1588932721118959,
+            "stake_squared": 3.0231709473595765
+          },
+          "hand2": {
+            "positive": 128,
+            "log_e": 0.523061162728605,
+            "stake_squared": 4.970636530114639
+          },
+          "hand3": {
+            "positive": 144,
+            "log_e": 12.194264873636705,
+            "stake_squared": 16.229941055765075
+          }
+        }
+      },
+      {
+        "key": "L2-861258",
+        "writes": 17,
+        "sha256": "6cd3ed7c0cd9e61c0e14f06c3d4dffd812e4901d94ed1383b58136ffba551c5e",
+        "tests": {
+          "constant": {
+            "positive": 14,
+            "log_e": 4.9191968442132605,
+            "stake_squared": 7.504965372898128
+          },
+          "optical": {
+            "positive": 9,
+            "log_e": 0.11385970388272193,
+            "stake_squared": 0.9730642448933238
+          },
+          "hand2": {
+            "positive": 10,
+            "log_e": 0.25348894890895246,
+            "stake_squared": 1.6852462306145712
+          },
+          "hand3": {
+            "positive": 12,
+            "log_e": 1.7955758497544445,
+            "stake_squared": 5.153255108937632
+          }
+        }
+      }
+    ],
+    "longest": "L2-861257",
+    "all": {
+      "increments": 936,
+      "constant": {
+        "positive": 599,
+        "log_e": 75.20636222110977,
+        "stake_squared": 140.491627593826,
+        "p_two_sided": 8.914586852780369e-18
+      },
+      "optical": {
+        "positive": 470,
+        "log_e": -7.808840465034557,
+        "stake_squared": 21.342679776143342,
+        "p_two_sided": 0.9218930604592089
+      },
+      "hand2": {
+        "positive": 532,
+        "log_e": 14.862441799470595,
+        "stake_squared": 35.676518299902554,
+        "p_two_sided": 3.222225892273836e-05
+      },
+      "hand3": {
+        "positive": 587,
+        "log_e": 56.98197512547534,
+        "stake_squared": 113.33710682156705,
+        "p_two_sided": 6.793969254381768e-15
+      }
+    },
+    "shorter": {
+      "increments": 690,
+      "constant": {
+        "positive": 448,
+        "log_e": 61.2908645223982,
+        "stake_squared": 120.64987017313346,
+        "p_two_sided": 3.763591377482942e-15
+      },
+      "optical": {
+        "positive": 340,
+        "log_e": -8.967733737146451,
+        "stake_squared": 18.319508828783764,
+        "p_two_sided": 0.7319087804100989
+      },
+      "hand2": {
+        "positive": 404,
+        "log_e": 14.33938063674199,
+        "stake_squared": 30.70588176978792,
+        "p_two_sided": 8.031033700621661e-06
+      },
+      "hand3": {
+        "positive": 443,
+        "log_e": 44.78771025183863,
+        "stake_squared": 97.10716576580198,
+        "p_two_sided": 7.809500499436845e-14
+      }
+    }
+  }
+}

@@ -1,0 +1,360 @@
+{
+  "L1": {
+    "trials": [
+      {
+        "key": "L1-2502",
+        "writes": 35,
+        "sha256": "5185c9a6776110381e8e581ae0d3be696b0e2fa9ebad1b604be9d3584e17f9a5",
+        "forecasts": {
+          "optical": {
+            "numerator": -0.3239280700708947,
+            "variance": 0.19529227217054096
+          },
+          "hand2": {
+            "numerator": -0.49352182680573536,
+            "variance": 0.19529227217054096
+          },
+          "hand3": {
+            "numerator": -0.6599888702073143,
+            "variance": 0.19529227217054096
+          }
+        }
+      },
+      {
+        "key": "L1-3502",
+        "writes": 7,
+        "sha256": "317133dbaa2a7c69a6a69ae2d4506c7b9a7adfbb649f89bb0901fa8d48e8b74b",
+        "forecasts": {
+          "optical": {
+            "numerator": 0.5097316387001165,
+            "variance": 0.1627332952959133
+          },
+          "hand2": {
+            "numerator": 0.34749151845013804,
+            "variance": 0.1627332952959133
+          },
+          "hand3": {
+            "numerator": 0.18177777424985786,
+            "variance": 0.1627332952959133
+          }
+        }
+      },
+      {
+        "key": "L1-4502",
+        "writes": 16,
+        "sha256": "e58cd73b0b528d27aefe12281bfa4b3be3a12d7d5f8faa47b964893101d39fcd",
+        "forecasts": {
+          "optical": {
+            "numerator": -0.2703855383896306,
+            "variance": 0.104446504649951
+          },
+          "hand2": {
+            "numerator": -0.3651515823962269,
+            "variance": 0.104446504649951
+          },
+          "hand3": {
+            "numerator": -0.46179886215132576,
+            "variance": 0.104446504649951
+          }
+        }
+      },
+      {
+        "key": "L1-41702",
+        "writes": 16,
+        "sha256": "42d4302439f6811d8383785386370cb76e0d9b95de941b08273ebbeba23c92fb",
+        "forecasts": {
+          "optical": {
+            "numerator": 0.16356338344971869,
+            "variance": 0.24510737349835446
+          },
+          "hand2": {
+            "numerator": -0.007497465984861153,
+            "variance": 0.24510737349835446
+          },
+          "hand3": {
+            "numerator": -0.17863345521174973,
+            "variance": 0.24510737349835446
+          }
+        }
+      }
+    ],
+    "summary": {
+      "longest": "L1-2502",
+      "increments": 70,
+      "all": {
+        "optical": 0.09389388274484586,
+        "hand2": -0.6166111294890388,
+        "hand3": -1.3298543110001138
+      },
+      "shorter": {
+        "optical": 0.5629252753225368,
+        "hand2": -0.03514886105595752,
+        "hand3": -0.640809525132954
+      }
+    }
+  },
+  "L2": {
+    "trials": [
+      {
+        "key": "L2-2503",
+        "writes": 118,
+        "sha256": "b1a9d616deba37bd8f389925a6073d52bead1b7f01072b8efe09b2581c5375aa",
+        "forecasts": {
+          "optical": {
+            "numerator": 2.4254477843119098,
+            "variance": 13.240033824190835
+          },
+          "hand2": {
+            "numerator": -19.134829680018132,
+            "variance": 13.240033824190835
+          },
+          "hand3": {
+            "numerator": -40.55381247083783,
+            "variance": 13.240033824190835
+          }
+        }
+      },
+      {
+        "key": "L2-3503",
+        "writes": 27,
+        "sha256": "a1d305af25a24b97718628d7c4a669497c52300695405186e7ee23fb7194c5c1",
+        "forecasts": {
+          "optical": {
+            "numerator": 2.4846604678879696,
+            "variance": 7.779801039931264
+          },
+          "hand2": {
+            "numerator": -6.0196721946597345,
+            "variance": 7.779801039931264
+          },
+          "hand3": {
+            "numerator": -14.817384760904984,
+            "variance": 7.779801039931264
+          }
+        }
+      },
+      {
+        "key": "L2-4503",
+        "writes": 81,
+        "sha256": "5fbab00ceb248202527fcbd0e3b20c9fbe92ebef198b4ee7ec4787e5efa1e51d",
+        "forecasts": {
+          "optical": {
+            "numerator": 0.936737767627104,
+            "variance": 5.332133577484922
+          },
+          "hand2": {
+            "numerator": -5.665458014073746,
+            "variance": 5.332133577484922
+          },
+          "hand3": {
+            "numerator": -12.36212380490672,
+            "variance": 5.332133577484922
+          }
+        }
+      },
+      {
+        "key": "L2-41703",
+        "writes": 100,
+        "sha256": "2e9bfb9ceb24945c33245fa5fc03e469a3c8b851c8cd3c7f22dead34fcea55d0",
+        "forecasts": {
+          "optical": {
+            "numerator": 0.25036635087313786,
+            "variance": 5.682866959274472
+          },
+          "hand2": {
+            "numerator": -7.897950808571901,
+            "variance": 5.682866959274472
+          },
+          "hand3": {
+            "numerator": -16.187953373163506,
+            "variance": 5.682866959274472
+          }
+        }
+      }
+    ],
+    "summary": {
+      "longest": "L2-2503",
+      "increments": 322,
+      "all": {
+        "optical": 1.0772588575274535,
+        "hand2": -6.840701899130238,
+        "hand3": -14.827257227811181
+      },
+      "shorter": {
+        "optical": 0.8469464583432312,
+        "hand2": -4.517125409548725,
+        "hand3": -10.003342380040735
+      }
+    }
+  },
+  "repeat": {
+    "trials": [
+      {
+        "key": "L2-861251",
+        "writes": 169,
+        "sha256": "77974f3d74b42e7aecd67a7d2b31d4f23a939100c1a211ee58607c8d35b3ae43",
+        "forecasts": {
+          "optical": {
+            "numerator": 1.6965988062009494,
+            "variance": 1.6757076774889283
+          },
+          "hand2": {
+            "numerator": -0.0021093131275083943,
+            "variance": 1.6757076774889283
+          },
+          "hand3": {
+            "numerator": -1.699366526307168,
+            "variance": 1.6757076774889283
+          }
+        }
+      },
+      {
+        "key": "L2-861252",
+        "writes": 220,
+        "sha256": "9865afa40a4bf116fcfaa849c4a79de36b5c6742e2f97bd36c31b3d2d6b21b27",
+        "forecasts": {
+          "optical": {
+            "numerator": 1.015287256138482,
+            "variance": 1.0619252452521808
+          },
+          "hand2": {
+            "numerator": 0.10134711135111951,
+            "variance": 1.0619252452521808
+          },
+          "hand3": {
+            "numerator": -0.8179012488723896,
+            "variance": 1.0619252452521808
+          }
+        }
+      },
+      {
+        "key": "L2-861253",
+        "writes": 92,
+        "sha256": "2ddd357ef697ac52f10ba3a159e75223107298c9cec75a494d9705a5944205df",
+        "forecasts": {
+          "optical": {
+            "numerator": -2.459917411426413,
+            "variance": 2.5432784901391283
+          },
+          "hand2": {
+            "numerator": -5.180912031509283,
+            "variance": 2.5432784901391283
+          },
+          "hand3": {
+            "numerator": -7.922578770628172,
+            "variance": 2.5432784901391283
+          }
+        }
+      },
+      {
+        "key": "L2-861254",
+        "writes": 45,
+        "sha256": "7f178ad23e117c577d543eda696541cb745d2dbab7362c914431e72b05d451e7",
+        "forecasts": {
+          "optical": {
+            "numerator": 0.8579415530021632,
+            "variance": 4.666052188620204
+          },
+          "hand2": {
+            "numerator": -4.684601502985194,
+            "variance": 4.666052188620204
+          },
+          "hand3": {
+            "numerator": -10.345227204727138,
+            "variance": 4.666052188620204
+          }
+        }
+      },
+      {
+        "key": "L2-861255",
+        "writes": 91,
+        "sha256": "2043d22a3b1c609f22cdf0c94193464fb2461485134ae8fc887d2f706edd0620",
+        "forecasts": {
+          "optical": {
+            "numerator": -0.8492141026174008,
+            "variance": 6.2122855972101565
+          },
+          "hand2": {
+            "numerator": -9.250918016802306,
+            "variance": 6.2122855972101565
+          },
+          "hand3": {
+            "numerator": -17.64877037907118,
+            "variance": 6.2122855972101565
+          }
+        }
+      },
+      {
+        "key": "L2-861256",
+        "writes": 63,
+        "sha256": "a15cb97979e36ee5b154af658844f6b10554eb23aca918875b885301eb1ea4d4",
+        "forecasts": {
+          "optical": {
+            "numerator": 3.235925025378939,
+            "variance": 3.8036373455459147
+          },
+          "hand2": {
+            "numerator": -1.2581335392942254,
+            "variance": 3.8036373455459147
+          },
+          "hand3": {
+            "numerator": -5.823315915055934,
+            "variance": 3.8036373455459147
+          }
+        }
+      },
+      {
+        "key": "L2-861257",
+        "writes": 247,
+        "sha256": "6563b47d0a188e941e2164cf99f8202e14a1d6a3f8b4098d29afd11192401bc7",
+        "forecasts": {
+          "optical": {
+            "numerator": 2.701810319666867,
+            "variance": 3.672922986216503
+          },
+          "hand2": {
+            "numerator": -1.3311896294471475,
+            "variance": 3.672922986216503
+          },
+          "hand3": {
+            "numerator": -5.421700017543822,
+            "variance": 3.672922986216503
+          }
+        }
+      },
+      {
+        "key": "L2-861258",
+        "writes": 17,
+        "sha256": "6cd3ed7c0cd9e61c0e14f06c3d4dffd812e4901d94ed1383b58136ffba551c5e",
+        "forecasts": {
+          "optical": {
+            "numerator": 0.8897903505780165,
+            "variance": 2.091147767981933
+          },
+          "hand2": {
+            "numerator": -0.9525267319749693,
+            "variance": 2.091147767981933
+          },
+          "hand3": {
+            "numerator": -2.773057484153828,
+            "variance": 2.091147767981933
+          }
+        }
+      }
+    ],
+    "summary": {
+      "longest": "L2-861257",
+      "increments": 936,
+      "all": {
+        "optical": 1.3974719056607345,
+        "hand2": -4.44760768327487,
+        "hand3": -10.341109980630819
+      },
+      "shorter": {
+        "optical": 0.9340397227721542,
+        "hand2": -4.520245989405848,
+        "hand3": -10.014585172940023
+      }
+    }
+  }
+}

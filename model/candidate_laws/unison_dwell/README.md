@@ -8,6 +8,8 @@ Start with the **[research guide](GUIDE.md)** for the ten premises, the 31 physi
 
 **New results.** [Two readings of one boundary](BOUNDARY.md) resolve a shared local pattern. In the [first arrival test](ARRIVAL.md) all measured transfers help predict rates beyond their endpoints. The [last fair signs alone](ECHO.md) leave that signal unresolved. [A local wave limit](PATCH.md) proves a 2+1D description for a specified family of measurements on the growing spheres. It gives a separate conditional quantum reconstruction.
 
+**Long histories.** [Duration](DURATION.md) bounds the chance of settling too early for any prescribed subquadratic number of writes in the edge subdivision. [Saturation](SATURATION.md) shows that late Counter shares approach one half, including at the last write in probability. [Unison Tide](../unison_tide/README.md) tests a different memory on sixteen new spheres. [Download the 56 Dwell-family settlements](https://floatingpragma.ai/experiments/lss202-data.html#data-dwell).
+
 ## 1 · One additional decision
 
 Keep Arc's fair pair service, randomized opening, monitored pin and edges, actual stop, copied commitments and seals. No external launch. In the first variant a corner reserves half the next exposure if the last measured rate reached twice its additive meter error. The later variants change how that decision enters the clock and motion. The first decision is free of any reservation. Each home records the decisions at its three corners. The controls use independent bookings. This threshold, allocation rule and the supplied round chart are design choices.
