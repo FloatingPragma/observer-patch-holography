@@ -12,6 +12,26 @@ field evolution.
 · [Entropy and the same transfer](CUT.md) · [Three entropy contrasts](ROW.md) · [Lean proof](Cut.lean)
 · [Eight deliveries](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-loom)
 
+## Where the three directions come from
+
+[The carrier's slow band](CARRIER.md) appears exactly in the first
+nonconstant spatial modes of both Loom meshes. At the twelve original
+corners their normalized Gram matrix is the slow carrier Gram matrix.
+The faster conjugate triple enters the two-level detector. The
+broader set of L2 records rejects one common plane for the electric
+signals, while individual histories give weaker results. This
+establishes a shared chart of response differences. A third direction
+of physical travel and a clock for that travel remain open.
+
+[Physical gravity](GRAVITY.md) gives a conditional test for extra
+inward acceleration in a static spherical comparison, including
+a de Sitter reference. Two enclosing rims isolate the source
+contribution. A local radial comparison tests whether the clocks
+respond. The [finite implication](LocalPull.lean) is checked.
+The existing records leave the proper area and energy calibrations
+open. [Direct motion](GRAVITY_DIRECT.md) · [Regional entropy](GRAVITY_ENTROPY.md)
+· [Source response](GRAVITY_DEPTH.md)
+
 ## Can an observer read a quantum field?
 
 **For a restricted set of surface measurements, yes.** Eight angular
@@ -163,7 +183,7 @@ python -B -m "$r.cut"
 python -B -m "$r.row"
 python -B -m "$r.comparison"
 python -B -m "$r.radial"
-for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels
+for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels slow_band carrier plane gravity_direct gravity_depth gravity_entropy
 do
     python -B -m "$r.$task"
 done
@@ -178,4 +198,6 @@ lake env lean ../model/candidate_laws/unison_loom/Period.lean
 lake env lean ../model/candidate_laws/unison_loom/Sweep.lean
 lake env lean ../model/candidate_laws/unison_loom/Ruler.lean
 lake env lean ../model/candidate_laws/unison_loom/Rim.lean
+lake env lean ../model/candidate_laws/unison_loom/GravityEntropy.lean
+lake env lean ../model/candidate_laws/unison_loom/LocalPull.lean
 ~~~

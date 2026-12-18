@@ -1,0 +1,859 @@
+{
+  "omit": "L2-6093",
+  "individual": {
+    "L1-6092": {
+      "forecast_signal": {
+        "n": 3,
+        "test": 4.699146365657198,
+        "upper": 0.19519999488850678,
+        "df": 1,
+        "regression_bound": 0.030177602282710197
+      },
+      "forecast_signal_affine": {
+        "n": 3,
+        "test": 2.1835915811075237,
+        "upper": 0.53518754529491,
+        "df": 1,
+        "regression_bound": 0.1394886116669447
+      },
+      "forecast_noise": {
+        "n": 3,
+        "test": 1.837106073151675,
+        "upper": 0.6068937190361441,
+        "df": 1,
+        "regression_bound": 0.17529051225377798
+      },
+      "forecast_noise_affine": {
+        "n": 3,
+        "test": 0.07365997127840007,
+        "upper": 0.9947989706046156,
+        "df": 1,
+        "regression_bound": 0.7860805525028502
+      },
+      "blocks_signal": {
+        "n": 3,
+        "test": 1.623378213362607,
+        "upper": 0.6541006606404562,
+        "df": 1,
+        "regression_bound": 0.20262138661590176
+      },
+      "blocks_signal_affine": {
+        "n": 2,
+        "test": 0.0,
+        "upper": 1.0,
+        "df": 0,
+        "regression_bound": null
+      },
+      "blocks_noise": {
+        "n": 3,
+        "test": 0.022600196454771192,
+        "upper": 0.9991024792704227,
+        "df": 1,
+        "regression_bound": 0.8805014116853392
+      },
+      "blocks_noise_affine": {
+        "n": 2,
+        "test": 0.0,
+        "upper": 1.0,
+        "df": 0,
+        "regression_bound": null
+      }
+    },
+    "L1-7092": {
+      "forecast_signal": {
+        "n": 3,
+        "test": 0.21554606386594136,
+        "upper": 0.975041452816137,
+        "df": 1,
+        "regression_bound": 0.6424547538146811
+      },
+      "forecast_signal_affine": {
+        "n": 3,
+        "test": 0.6924939630701679,
+        "upper": 0.874968008896343,
+        "df": 1,
+        "regression_bound": 0.4053173846895717
+      },
+      "forecast_noise": {
+        "n": 3,
+        "test": 6.046909004388585e-06,
+        "upper": 0.9999999960452579,
+        "df": 1,
+        "regression_bound": 0.9980379668518204
+      },
+      "forecast_noise_affine": {
+        "n": 3,
+        "test": 1.035879416819595,
+        "upper": 0.7925711033348268,
+        "df": 1,
+        "regression_bound": 0.3087817508004954
+      },
+      "blocks_signal": {
+        "n": 1,
+        "test": 0.0,
+        "upper": 1.0,
+        "df": 0,
+        "regression_bound": null
+      },
+      "blocks_signal_affine": {
+        "n": 0,
+        "test": 0.0,
+        "upper": null,
+        "df": 0,
+        "regression_bound": null
+      },
+      "blocks_noise": {
+        "n": 1,
+        "test": 0.0,
+        "upper": 1.0,
+        "df": 0,
+        "regression_bound": null
+      },
+      "blocks_noise_affine": {
+        "n": 0,
+        "test": 0.0,
+        "upper": null,
+        "df": 0,
+        "regression_bound": null
+      }
+    },
+    "L1-8092": {
+      "forecast_signal": {
+        "n": 3,
+        "test": 0.44242454591362884,
+        "upper": 0.9313456453376737,
+        "df": 1,
+        "regression_bound": 0.5059545457939718
+      },
+      "forecast_signal_affine": {
+        "n": 3,
+        "test": 0.7864977909115127,
+        "upper": 0.852693782943329,
+        "df": 1,
+        "regression_bound": 0.3751612219019054
+      },
+      "forecast_noise": {
+        "n": 3,
+        "test": 0.19003667499310503,
+        "upper": 0.9791814640637925,
+        "df": 1,
+        "regression_bound": 0.6628860949957175
+      },
+      "forecast_noise_affine": {
+        "n": 3,
+        "test": 0.11498465962622735,
+        "upper": 0.9899804826424907,
+        "df": 1,
+        "regression_bound": 0.7345390084730173
+      },
+      "blocks_signal": {
+        "n": 3,
+        "test": 0.37930016258743765,
+        "upper": 0.9444846071701885,
+        "df": 1,
+        "regression_bound": 0.5379780156225864
+      },
+      "blocks_signal_affine": {
+        "n": 2,
+        "test": 0.0,
+        "upper": 1.0,
+        "df": 0,
+        "regression_bound": null
+      },
+      "blocks_noise": {
+        "n": 3,
+        "test": 0.02547835697088248,
+        "upper": 0.9989266068527172,
+        "df": 1,
+        "regression_bound": 0.8731808857822065
+      },
+      "blocks_noise_affine": {
+        "n": 2,
+        "test": 0.0,
+        "upper": 1.0,
+        "df": 0,
+        "regression_bound": null
+      }
+    },
+    "L1-9092": {
+      "forecast_signal": {
+        "n": 3,
+        "test": 0.010589597125604148,
+        "upper": 0.9997110925905192,
+        "df": 1,
+        "regression_bound": 0.9180377596593084
+      },
+      "forecast_signal_affine": {
+        "n": 3,
+        "test": 0.007848683080829482,
+        "upper": 0.9998155020121782,
+        "df": 1,
+        "regression_bound": 0.9294055354264028
+      },
+      "forecast_noise": {
+        "n": 3,
+        "test": 0.2279800259750116,
+        "upper": 0.9729507652950994,
+        "df": 1,
+        "regression_bound": 0.6330256705616801
+      },
+      "forecast_noise_affine": {
+        "n": 3,
+        "test": 0.4441700092828288,
+        "upper": 0.9309741892864442,
+        "df": 1,
+        "regression_bound": 0.5051166060719698
+      },
+      "blocks_signal": {
+        "n": 1,
+        "test": 0.0,
+        "upper": 1.0,
+        "df": 0,
+        "regression_bound": null
+      },
+      "blocks_signal_affine": {
+        "n": 0,
+        "test": 0.0,
+        "upper": null,
+        "df": 0,
+        "regression_bound": null
+      },
+      "blocks_noise": {
+        "n": 1,
+        "test": 0.0,
+        "upper": 1.0,
+        "df": 0,
+        "regression_bound": null
+      },
+      "blocks_noise_affine": {
+        "n": 0,
+        "test": 0.0,
+        "upper": null,
+        "df": 0,
+        "regression_bound": null
+      }
+    },
+    "L2-6093": {
+      "forecast_signal": {
+        "n": 3,
+        "test": 0.502408202678275,
+        "upper": 0.9183620223800393,
+        "df": 1,
+        "regression_bound": 0.4784438857401764
+      },
+      "forecast_signal_affine": {
+        "n": 3,
+        "test": 0.38864081009099344,
+        "upper": 0.9425789117046105,
+        "df": 1,
+        "regression_bound": 0.5330147161780641
+      },
+      "forecast_noise": {
+        "n": 3,
+        "test": 0.730230288203518,
+        "upper": 0.8660714857521209,
+        "df": 1,
+        "regression_bound": 0.39280855330997333
+      },
+      "forecast_noise_affine": {
+        "n": 3,
+        "test": 0.10066909344702746,
+        "upper": 0.9917570092108836,
+        "df": 1,
+        "regression_bound": 0.7510281684731923
+      },
+      "blocks_signal": {
+        "n": 21,
+        "test": 26.779230624118618,
+        "upper": 0.17828067373038492,
+        "df": 19,
+        "regression_bound": 0.10990142957396308
+      },
+      "blocks_signal_affine": {
+        "n": 20,
+        "test": 26.450697315125172,
+        "upper": 0.1514373486073171,
+        "df": 18,
+        "regression_bound": 0.08989058870074489
+      },
+      "blocks_noise": {
+        "n": 21,
+        "test": 7.97508279827069,
+        "upper": 0.9952489022990315,
+        "df": 19,
+        "regression_bound": 0.9869198495163186
+      },
+      "blocks_noise_affine": {
+        "n": 20,
+        "test": 7.795097053604924,
+        "upper": 0.9931388760947277,
+        "df": 18,
+        "regression_bound": 0.9815330267403222
+      }
+    },
+    "L2-7093": {
+      "forecast_signal": {
+        "n": 3,
+        "test": 2.929434574120096,
+        "upper": 0.4026334257455434,
+        "df": 1,
+        "regression_bound": 0.08697794992530661
+      },
+      "forecast_signal_affine": {
+        "n": 3,
+        "test": 2.4592686031133035,
+        "upper": 0.48269715094417964,
+        "df": 1,
+        "regression_bound": 0.11683317286004395
+      },
+      "forecast_noise": {
+        "n": 3,
+        "test": 0.016309927827922076,
+        "upper": 0.9994487192056858,
+        "df": 1,
+        "regression_bound": 0.8983782166189713
+      },
+      "forecast_noise_affine": {
+        "n": 3,
+        "test": 0.01620874060077092,
+        "upper": 0.9994538249174011,
+        "df": 1,
+        "regression_bound": 0.8986922344023149
+      },
+      "blocks_signal": {
+        "n": 11,
+        "test": 16.882445620733634,
+        "upper": 0.1114012304890812,
+        "df": 9,
+        "regression_bound": 0.05058900688658413
+      },
+      "blocks_signal_affine": {
+        "n": 10,
+        "test": 16.590529376011663,
+        "upper": 0.08392993827222699,
+        "df": 8,
+        "regression_bound": 0.03466680041649764
+      },
+      "blocks_noise": {
+        "n": 11,
+        "test": 4.12503754642547,
+        "upper": 0.9661154756394373,
+        "df": 9,
+        "regression_bound": 0.9029916505977503
+      },
+      "blocks_noise_affine": {
+        "n": 10,
+        "test": 3.1529304583215008,
+        "upper": 0.9775924035896044,
+        "df": 8,
+        "regression_bound": 0.9243967445700858
+      }
+    },
+    "L2-8093": {
+      "forecast_signal": {
+        "n": 3,
+        "test": 0.42840855243066567,
+        "upper": 0.9343134070987763,
+        "df": 1,
+        "regression_bound": 0.5127708822614605
+      },
+      "forecast_signal_affine": {
+        "n": 3,
+        "test": 0.4019756148333399,
+        "upper": 0.939834077330905,
+        "df": 1,
+        "regression_bound": 0.5260707269261615
+      },
+      "forecast_noise": {
+        "n": 3,
+        "test": 0.6532144917390181,
+        "upper": 0.8841491902037458,
+        "df": 1,
+        "regression_bound": 0.4189657539885161
+      },
+      "forecast_noise_affine": {
+        "n": 3,
+        "test": 0.0006290527397553505,
+        "upper": 0.9999958046573484,
+        "df": 1,
+        "regression_bound": 0.9799904159811718
+      },
+      "blocks_signal": {
+        "n": 9,
+        "test": 12.794737465799521,
+        "upper": 0.17211625374459985,
+        "df": 7,
+        "regression_bound": 0.07727033457280773
+      },
+      "blocks_signal_affine": {
+        "n": 8,
+        "test": 9.141513440168065,
+        "upper": 0.3304991512035449,
+        "df": 6,
+        "regression_bound": 0.1657744807757351
+      },
+      "blocks_noise": {
+        "n": 9,
+        "test": 4.709105283717075,
+        "upper": 0.8588934483340214,
+        "df": 7,
+        "regression_bound": 0.6954129534650124
+      },
+      "blocks_noise_affine": {
+        "n": 8,
+        "test": 4.421813020685954,
+        "upper": 0.8172035479073326,
+        "df": 6,
+        "regression_bound": 0.6197907118080912
+      }
+    },
+    "L2-9093": {
+      "forecast_signal": {
+        "n": 3,
+        "test": 0.520616508035827,
+        "upper": 0.914339262930595,
+        "df": 1,
+        "regression_bound": 0.47057881565238957
+      },
+      "forecast_signal_affine": {
+        "n": 3,
+        "test": 0.7550313099078563,
+        "upper": 0.86018987702083,
+        "df": 1,
+        "regression_bound": 0.3848879484846258
+      },
+      "forecast_noise": {
+        "n": 3,
+        "test": 0.039728140697585144,
+        "upper": 0.9979188857053606,
+        "df": 1,
+        "regression_bound": 0.842013066539683
+      },
+      "forecast_noise_affine": {
+        "n": 3,
+        "test": 0.028850146105104134,
+        "upper": 0.9987079328230716,
+        "df": 1,
+        "regression_bound": 0.8651255025642899
+      },
+      "blocks_signal": {
+        "n": 6,
+        "test": 6.3908536961269045,
+        "upper": 0.3808589874555894,
+        "df": 4,
+        "regression_bound": 0.17179871283378725
+      },
+      "blocks_signal_affine": {
+        "n": 5,
+        "test": 5.1015600320013705,
+        "upper": 0.40361192357749315,
+        "df": 3,
+        "regression_bound": 0.16450969525559087
+      },
+      "blocks_noise": {
+        "n": 6,
+        "test": 2.0313413947549686,
+        "upper": 0.9167936725532432,
+        "df": 4,
+        "regression_bound": 0.7299941890583994
+      },
+      "blocks_noise_affine": {
+        "n": 5,
+        "test": 1.175069851441151,
+        "upper": 0.9472465987969867,
+        "df": 3,
+        "regression_bound": 0.7589895889772438
+      }
+    }
+  },
+  "L1": {
+    "forecast_signal": {
+      "common": {
+        "n": 12,
+        "test": 13.96372268559632,
+        "upper": 0.30303088527514255,
+        "df": 10,
+        "regression_bound": 0.17465276939764784
+      },
+      "separate": {
+        "n": 12,
+        "test": 5.367706572562372,
+        "upper": 0.944556969906306,
+        "df": 4,
+        "regression_bound": 0.25160522349764597
+      }
+    },
+    "forecast_signal_affine": {
+      "common": {
+        "n": 12,
+        "test": 12.799249160985402,
+        "upper": 0.3837994790677625,
+        "df": 10,
+        "regression_bound": 0.2351136422203866
+      },
+      "separate": {
+        "n": 12,
+        "test": 3.670432018170034,
+        "upper": 0.9886763407876513,
+        "df": 4,
+        "regression_bound": 0.45244101355353417
+      }
+    },
+    "forecast_noise": {
+      "common": {
+        "n": 12,
+        "test": 7.420547879423831,
+        "upper": 0.8286178253053224,
+        "df": 10,
+        "regression_bound": 0.6852349994703018
+      },
+      "separate": {
+        "n": 12,
+        "test": 2.255128821028796,
+        "upper": 0.9989028497110493,
+        "df": 4,
+        "regression_bound": 0.6889500173941565
+      }
+    },
+    "forecast_noise_affine": {
+      "common": {
+        "n": 12,
+        "test": 5.555541385552248,
+        "upper": 0.936811451902632,
+        "df": 10,
+        "regression_bound": 0.8511214351602093
+      },
+      "separate": {
+        "n": 12,
+        "test": 1.6686940570070512,
+        "upper": 0.9997695485875783,
+        "df": 4,
+        "regression_bound": 0.7963962200482193
+      }
+    },
+    "blocks_signal": {
+      "common": {
+        "n": 8,
+        "test": 7.756585905622166,
+        "upper": 0.45760164122924096,
+        "df": 6,
+        "regression_bound": 0.25648437629656945
+      },
+      "separate": {
+        "n": 8,
+        "test": 2.0026783759500444,
+        "upper": 0.9809296231846939,
+        "df": 2,
+        "regression_bound": 0.3673871111823479
+      }
+    },
+    "blocks_signal_affine": {
+      "common": {
+        "n": 4,
+        "test": 1.3818928702675424,
+        "upper": 0.8473359378181289,
+        "df": 2,
+        "regression_bound": 0.5011015844219192
+      },
+      "separate": {
+        "n": 4,
+        "test": 0.0,
+        "upper": 1.0,
+        "df": 0,
+        "regression_bound": null
+      }
+    },
+    "blocks_noise": {
+      "common": {
+        "n": 8,
+        "test": 1.9437977506390778,
+        "upper": 0.9826866298527283,
+        "df": 6,
+        "regression_bound": 0.924794214438746
+      },
+      "separate": {
+        "n": 8,
+        "test": 0.048078553425653675,
+        "upper": 0.9999999863502218,
+        "df": 2,
+        "regression_bound": 0.9762473652174789
+      }
+    },
+    "blocks_noise_affine": {
+      "common": {
+        "n": 4,
+        "test": 0.442137680097942,
+        "upper": 0.9788838681169472,
+        "df": 2,
+        "regression_bound": 0.8016614919742682
+      },
+      "separate": {
+        "n": 4,
+        "test": 0.0,
+        "upper": 1.0,
+        "df": 0,
+        "regression_bound": null
+      }
+    }
+  },
+  "L2": {
+    "forecast_signal": {
+      "common": {
+        "n": 12,
+        "test": 29.619964119174767,
+        "upper": 0.0031845235032013095,
+        "df": 10,
+        "regression_bound": 0.0009881917997965
+      },
+      "separate": {
+        "n": 12,
+        "test": 4.380867837264864,
+        "upper": 0.9755426995402428,
+        "df": 4,
+        "regression_bound": 0.3569080881771117
+      }
+    },
+    "forecast_signal_affine": {
+      "common": {
+        "n": 12,
+        "test": 29.187280468522328,
+        "upper": 0.0036953190916656268,
+        "df": 10,
+        "regression_bound": 0.0011619439316054006
+      },
+      "separate": {
+        "n": 12,
+        "test": 4.0049163379454935,
+        "upper": 0.9833475140097319,
+        "df": 4,
+        "regression_bound": 0.40534090460942457
+      }
+    },
+    "forecast_noise": {
+      "common": {
+        "n": 12,
+        "test": 6.0405648537079815,
+        "upper": 0.9140233988109523,
+        "df": 10,
+        "regression_bound": 0.8118437181593906
+      },
+      "separate": {
+        "n": 12,
+        "test": 1.4394828484680433,
+        "upper": 0.999895385906237,
+        "df": 4,
+        "regression_bound": 0.8373044965760098
+      }
+    },
+    "forecast_noise_affine": {
+      "common": {
+        "n": 12,
+        "test": 4.431314649992732,
+        "upper": 0.9743377299573769,
+        "df": 10,
+        "regression_bound": 0.9257994962050458
+      },
+      "separate": {
+        "n": 12,
+        "test": 0.14635703289265786,
+        "upper": 0.9999999997996699,
+        "df": 4,
+        "regression_bound": 0.9974495626086792
+      }
+    },
+    "blocks_signal": {
+      "common": {
+        "n": 47,
+        "test": 267.1755901337775,
+        "upper": 1.4566854621782446e-32,
+        "df": 45,
+        "regression_bound": 2.4318501668893537e-33
+      },
+      "separate": {
+        "n": 47,
+        "test": 62.84726740677868,
+        "upper": 0.06089916672742127,
+        "df": 39,
+        "regression_bound": 0.009109985392184631
+      }
+    },
+    "blocks_signal_affine": {
+      "common": {
+        "n": 43,
+        "test": 127.67255054139648,
+        "upper": 2.5077211892108924e-10,
+        "df": 41,
+        "regression_bound": 7.878614585609108e-11
+      },
+      "separate": {
+        "n": 43,
+        "test": 57.28430016330627,
+        "upper": 0.0712068824480879,
+        "df": 35,
+        "regression_bound": 0.010133922356637797
+      }
+    },
+    "blocks_noise": {
+      "common": {
+        "n": 47,
+        "test": 32.196584731874886,
+        "upper": 0.9509669230391425,
+        "df": 45,
+        "regression_bound": 0.9239350715332882
+      },
+      "separate": {
+        "n": 47,
+        "test": 18.840567023168205,
+        "upper": 0.9999198627241507,
+        "df": 39,
+        "regression_bound": 0.9973375332119502
+      }
+    },
+    "blocks_noise_affine": {
+      "common": {
+        "n": 43,
+        "test": 29.890204299071534,
+        "upper": 0.9352378843065572,
+        "df": 41,
+        "regression_bound": 0.9004039617180425
+      },
+      "separate": {
+        "n": 43,
+        "test": 16.54491038405353,
+        "upper": 0.9999102890594548,
+        "df": 35,
+        "regression_bound": 0.9965676294773107
+      }
+    }
+  },
+  "shorter": {
+    "forecast_signal": {
+      "common": {
+        "n": 9,
+        "test": 13.295288191618575,
+        "upper": 0.1496936449904204,
+        "df": 7,
+        "regression_bound": 0.0652323455720617
+      },
+      "separate": {
+        "n": 9,
+        "test": 3.878459634586589,
+        "upper": 0.9192282305779345,
+        "df": 3,
+        "regression_bound": 0.2748909127995421
+      }
+    },
+    "forecast_signal_affine": {
+      "common": {
+        "n": 9,
+        "test": 9.321600959623295,
+        "upper": 0.408132783107157,
+        "df": 7,
+        "regression_bound": 0.2303836016018973
+      },
+      "separate": {
+        "n": 9,
+        "test": 3.6162755278544996,
+        "upper": 0.9348080690125584,
+        "df": 3,
+        "regression_bound": 0.30599173237610133
+      }
+    },
+    "forecast_noise": {
+      "common": {
+        "n": 9,
+        "test": 2.8714996858213113,
+        "upper": 0.9691722052751494,
+        "df": 7,
+        "regression_bound": 0.896629585728832
+      },
+      "separate": {
+        "n": 9,
+        "test": 0.7092525602645253,
+        "upper": 0.999865184442988,
+        "df": 3,
+        "regression_bound": 0.8710255258214918
+      }
+    },
+    "forecast_noise_affine": {
+      "common": {
+        "n": 9,
+        "test": 2.862705958771346,
+        "upper": 0.9694901574870961,
+        "df": 7,
+        "regression_bound": 0.8974058619075632
+      },
+      "separate": {
+        "n": 9,
+        "test": 0.045687939445630404,
+        "upper": 0.9999999992282071,
+        "df": 3,
+        "regression_bound": 0.9974380164689903
+      }
+    },
+    "blocks_signal": {
+      "common": {
+        "n": 26,
+        "test": 66.82942314648739,
+        "upper": 1.8984243743298263e-05,
+        "df": 24,
+        "regression_bound": 6.536495777015866e-06
+      },
+      "separate": {
+        "n": 26,
+        "test": 36.06803678266006,
+        "upper": 0.09042499776045934,
+        "df": 20,
+        "regression_bound": 0.015100287608018476
+      }
+    },
+    "blocks_signal_affine": {
+      "common": {
+        "n": 23,
+        "test": 46.513340172490565,
+        "upper": 0.002580772266961118,
+        "df": 21,
+        "regression_bound": 0.001091480820560096
+      },
+      "separate": {
+        "n": 23,
+        "test": 30.833602848181098,
+        "upper": 0.1269362319624279,
+        "df": 17,
+        "regression_bound": 0.020923292394688126
+      }
+    },
+    "blocks_noise": {
+      "common": {
+        "n": 26,
+        "test": 16.297607740623867,
+        "upper": 0.9287733922521199,
+        "df": 24,
+        "regression_bound": 0.8770354844985562
+      },
+      "separate": {
+        "n": 26,
+        "test": 10.865484224897514,
+        "upper": 0.9959716545392496,
+        "df": 20,
+        "regression_bound": 0.9496365573030228
+      }
+    },
+    "blocks_noise_affine": {
+      "common": {
+        "n": 23,
+        "test": 14.66772582350956,
+        "upper": 0.906145671327766,
+        "df": 21,
+        "regression_bound": 0.8392478197594742
+      },
+      "separate": {
+        "n": 23,
+        "test": 8.749813330448605,
+        "upper": 0.9967334090859874,
+        "df": 17,
+        "regression_bound": 0.9477851119079519
+      }
+    }
+  }
+}
