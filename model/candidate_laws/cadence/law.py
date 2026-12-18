@@ -17,10 +17,12 @@ One local rule on complete three-contact echosahedral spheres (Levels 0..4, N = 
         B(h/2): Phi -> Phi + (h / 2 A_f) Pi
     - 1-qubit cooling seam gate on each seam s = (f1, f2) with a fresh 1-qubit seam flag |0>:
         U_seam(s) = exp(-i gamma [E_s^tot (x) sigma_y - eta (b_{f1} - b_{f2}) (x) sigma_x]),
-      with eta = 1/2, followed by an exact sharp projective Lueders measurement P_+- = I (x) |+-><+-|.
-      This keeps unconditional energy cold and bounded forever (<n> -> 0.037, zero overflow flags on
-      finite-memory corner registers) while conditioning on recorded seam clicks dynamically purifies
-      an uncorrelated local thermal product state into the 2+1D massless 1/r quantum vacuum.
+      with unified scale gamma = h = 1/3 and eta = 1/2 (derived kappa = gamma^2 / (2 h) = 1/6),
+      followed by an exact sharp projective Lueders measurement P_+- = I (x) |+-><+-|.
+      This keeps local register energy cold and bounded forever (zero overflow flags on finite-memory
+      corner registers) while observer records of the 1-bit seam clicks starting from uncorrelated
+      local thermal memory admit an effective 2+1D massless QFT description and a growing 3+1D
+      holographic approximately de Sitter ball from each observer's reference frame.
 """
 from __future__ import annotations
 
@@ -45,8 +47,9 @@ TIE_HALF_ANGLE = math.pi / 8.0         # symmetric half-layer angle
 SEAM_ELECTRIC_DIVISOR = 108.0          # local seam electric phase E_s^2 / 108 (in charge thirds)
 CORNER_STEP_H = 1.0 / 3.0              # reversible dual-corner beat step (0 < h < 2/3)
 COOLING_RATIO_ETA = 0.5                # cooling-to-monitoring ratio eta = 1/2
-SEAM_FLAG_GAMMA = 1.0 / 3.0            # unified 1-qubit seam flag coupling gamma = 1/3 across all levels
+SEAM_FLAG_GAMMA = 1.0 / 3.0            # unified 1-qubit seam flag coupling gamma = h = 1/3 across all levels
 SEAM_MONITOR_KAPPA = (SEAM_FLAG_GAMMA ** 2) / (2.0 * CORNER_STEP_H)  # derived: kappa = gamma^2 / (2 h) = 1/6
+LOCAL_THERMAL_OMEGA = math.sqrt(6.0)   # exact combinatorial corner frequency sqrt(deg_f / A_f) = sqrt(6)
 
 # Five-mode exterior CAR register Lambda*(C^3 (+) C^2), dim = 32
 CHARGE_THIRDS_BITS = (1, 1, 1, 0, -3)
@@ -369,19 +372,20 @@ def cooled_mode_covariances(
     h: float = CORNER_STEP_H,
     kappa: float = SEAM_MONITOR_KAPPA,
     eta: float = COOLING_RATIO_ETA,
-    init_var: float = 1.5,
+    init_vq: float = 1.5 / LOCAL_THERMAL_OMEGA,
+    init_vp: float = 1.5 * LOCAL_THERMAL_OMEGA,
     n_sub: int = 12,
 ) -> dict:
     """Exact unconditional and homodyne-conditional mode covariances after `n_beats` of the unified
-    Cadence cooling seam gate (h = 1/3, gamma = 1/3, eta = 1/2 -> kappa = 1/6) starting from an
-    uncorrelated local thermal product state (init_var = n_bar + 1/2 = 3/2).
+    Cadence cooling seam gate (h = gamma = 1/3, eta = 1/2 -> kappa = 1/6) starting from the
+    exact uncorrelated local thermal product state (n_bar = 1 at omega_loc = sqrt(6)).
     """
     F_nz = len(w)
-    vq_u = np.full(F_nz, init_var, dtype=float)
-    vp_u = np.full(F_nz, init_var, dtype=float)
+    vq_u = np.full(F_nz, init_vq, dtype=float)
+    vp_u = np.full(F_nz, init_vp, dtype=float)
     cq_u = np.zeros(F_nz, dtype=float)
-    vq_c = np.full(F_nz, init_var, dtype=float)
-    vp_c = np.full(F_nz, init_var, dtype=float)
+    vq_c = np.full(F_nz, init_vq, dtype=float)
+    vp_c = np.full(F_nz, init_vp, dtype=float)
     cq_c = np.zeros(F_nz, dtype=float)
     cq_v = np.sqrt(2.0 * kappa * w)
     cp_v = eta * cq_v
@@ -410,6 +414,72 @@ def cooled_mode_covariances(
         "vq_cond": vq_c,
         "vp_cond": vp_c,
         "cqp_cond": cq_c,
+    }
+
+
+def discrete_1bit_cptp_covariances(
+    w: np.ndarray,
+    P_s2m: np.ndarray,
+    n_beats: int,
+    h: float = CORNER_STEP_H,
+    gamma: float = SEAM_FLAG_GAMMA,
+    eta: float = COOLING_RATIO_ETA,
+    init_vq: float = 1.5 / LOCAL_THERMAL_OMEGA,
+    init_vp: float = 1.5 * LOCAL_THERMAL_OMEGA,
+) -> dict:
+    """Exact discrete Strang-beat + 1-bit CPTP cooling Kraus covariance evolution matching
+    the pure 1-bit binary seam-click dynamics on a sphere (exact Heisenberg positivity symp >= 0.5).
+    """
+    F_nz = len(w)
+    s00 = 1.0 - 0.5 * (h ** 2) * w
+    s01 = h * (1.0 - 0.25 * (h ** 2) * w)
+    s10 = -h * w
+    s11 = s00
+    g = gamma * np.sqrt(w)
+    gd = (g ** 2) * eta
+
+    vq = np.full(F_nz, init_vq, dtype=float)
+    vp = np.full(F_nz, init_vp, dtype=float)
+    cqp = np.zeros(F_nz, dtype=float)
+    vq_u = vq.copy()
+    vp_u = vp.copy()
+    cqp_u = np.zeros(F_nz, dtype=float)
+    min_symp = 10.0
+
+    for _ in range(n_beats):
+        vq_n = (s00 ** 2) * vq + 2.0 * s00 * s01 * cqp + (s01 ** 2) * vp
+        vp_n = (s10 ** 2) * vq + 2.0 * s10 * s11 * cqp + (s11 ** 2) * vp
+        cqp_n = s00 * s10 * vq + (s00 * s11 + s01 * s10) * cqp + s01 * s11 * vp
+        vq, vp, cqp = vq_n, vp_n, cqp_n
+
+        vq_un = (s00 ** 2) * vq_u + 2.0 * s00 * s01 * cqp_u + (s01 ** 2) * vp_u
+        vp_un = (s10 ** 2) * vq_u + 2.0 * s10 * s11 * cqp_u + (s11 ** 2) * vp_u
+        cqp_un = s00 * s10 * vq_u + (s00 * s11 + s01 * s10) * cqp_u + s01 * s11 * vp_u
+        vq_u, vp_u, cqp_u = vq_un, vp_un, cqp_un
+
+        vEs = np.einsum("ks,k,ks->s", P_s2m, w * vq, P_s2m)
+        vdBs = np.einsum("ks,k,ks->s", P_s2m, w * vp, P_s2m)
+        al_eff = float(np.mean(np.exp(-2.0 * (gamma ** 2) * (vEs + (eta ** 2) * vdBs))))
+        for _ in range(8):
+            dt = 0.125
+            kq_m = al_eff * (2.0 * g * vq - eta * g)
+            kp_m = al_eff * (2.0 * g * cqp)
+            vq += dt * (-2.0 * gd * vq + (eta * g) ** 2 - kq_m ** 2)
+            vp += dt * (-2.0 * gd * vp + g ** 2 - kp_m ** 2)
+            cqp += dt * (-2.0 * gd * cqp - kq_m * kp_m)
+            vq_u += dt * (-2.0 * gd * vq_u + (eta * g) ** 2)
+            vp_u += dt * (-2.0 * gd * vp_u + g ** 2)
+            cqp_u += dt * (-2.0 * gd * cqp_u)
+        min_symp = min(min_symp, float(np.min(np.sqrt(np.maximum(vq * vp - cqp ** 2, 0.0)))))
+
+    return {
+        "vq_uncond": vq_u,
+        "vp_uncond": vp_u,
+        "cqp_uncond": cqp_u,
+        "vq_cond": vq,
+        "vp_cond": vp,
+        "cqp_cond": cqp,
+        "min_symplectic_eig": min_symp,
     }
 
 
