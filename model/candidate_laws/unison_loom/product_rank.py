@@ -58,18 +58,20 @@ def minor(x,y,e):
     return [i,j], (vals[j]//max(err,1)).bit_length()-1
 
 
-def path(j,B):
+def path(j,B,*,directions=None,quiet=False):
     C,rows,size = geometry(B)
     if not np.array_equal(j,j.astype(int)):
         raise ValueError('need ordered integer transfers')
     source = j.astype(int)@C
     # Rows are the central angle and its derivatives in two contrast directions.
-    current = [[0]*C.shape[1]]+[[int(a)*Q for a in C[i]] for i in (0,len(C)//2)]
+    if directions is None:
+        directions = (0,len(C)//2)
+    current = [[0]*C.shape[1]]+[[int(a)*Q for a in C[i]] for i in directions]
     last = current
     err = previous = scalar = before = 0
     def apply(w):
         return [6*sum(v*w[k] for k,v in row)//225 for row in rows]
-    for gain in source:
+    for t,gain in enumerate(source):
         val,slack,sine_err = zip(*(corner(x) for x in current[0]),strict=True)
         force = [apply(val)]
         maximum = max(abs(u) for col in current[1:] for u in col)
@@ -85,7 +87,13 @@ def path(j,B):
                for row,old,d in zip(current,last,force,strict=True)]
         new[0] = [x+Q*int(a)//3 for x,a in zip(new[0],gain,strict=True)]
         delta = [[x-y for x,y in zip(new[k],current[k],strict=True)] for k in [1,2]]
-        pair,rank_bits = minor(*delta,next_error+err)
+        if quiet:
+            keep = np.flatnonzero(~np.any(C[j[t]!=0],axis=0)).tolist()
+            local = [[col[i] for i in keep] for col in delta]
+            pair,rank_bits = minor(*local,next_error+err)
+            pair = [keep[i] for i in pair]
+        else:
+            pair,rank_bits = minor(*delta,next_error+err)
         peak = max(abs(v) for col in force[1:] for v in col)
         if peak<=ferr:
             raise ArithmeticError('force derivative uncertified')

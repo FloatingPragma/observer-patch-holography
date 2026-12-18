@@ -14,6 +14,22 @@ field evolution.
 
 ## What can each observer see?
 
+**What will appear in the next record?** On the four
+320-home histories, observer 0 uses its own three contacts
+and loop reports to [predict 1,074 openings](IMPULSE.md).
+The error falls from 2.443 when copying the last closing
+to 1.891. Observers 0 and 319 can also predict 9,996
+incoming readings before the first copy arrives.
+[Replay the forecasts](IMPULSE.md#replay-the-forecasts).
+
+**When does a transfer act?** The [clock comparison](IMPULSE_CLOCK.md)
+allows each seam a full turn from its own appointment.
+This preserves the recorded hand and gauge predictions
+under three scale histories. Even with the expanding
+background fixed, [two radar predictions](IMPULSE_RADAR.md)
+give opposite motions for a new free probe while preserving
+these clock readings. A source comparison remains open.
+
 **The records support a growing survey. Physical expansion remains open.**
 On each 320-home settlement, observer 0 can trace three origins
 through all four comparison stations by local version 23 and all
@@ -489,7 +505,8 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order \
     rim_range rim_pairs rim_chain rim_static rim_growth \
     diamonds diamond_geometry diamond_clock dimension diamond_sky diamond_pairs diamond_lags diamond_launch diamond_repeat \
-    phase_choice phase_copies phase_step phase_optical phase_radius phase_brightness
+    phase_choice phase_copies phase_step phase_optical phase_radius phase_brightness \
+    impulse_home impulse_inbox impulse_order impulse_phase impulse_replay impulse_events impulse_radar
 do
     python -B -m "$r.$task"
 done
@@ -500,6 +517,7 @@ python -B -m "$r.listener_view" loom-listener.html
 python -B -m "$r.crossing_view" loom-crossings.html
 python -B -m "$r.dimension_view" loom-dimension.html
 python -B -m "$r.phase_view" loom-detectors.html
+python -B -m "$r.impulse_view" loom-impulse.html
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
@@ -524,4 +542,5 @@ lake env lean ../model/candidate_laws/unison_loom/MovingHand.lean
 lake env lean ../model/candidate_laws/unison_loom/RimRange.lean
 lake env lean ../model/candidate_laws/unison_loom/Diamond.lean
 lake env lean ../model/candidate_laws/unison_loom/PhaseCopies.lean
+lake env lean ../model/candidate_laws/unison_loom/Impulse.lean
 ~~~
