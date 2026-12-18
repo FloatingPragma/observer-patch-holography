@@ -49,3 +49,26 @@ def test_signed_returns():
                    - (1-.999**early)/.001) < 1.e-10
         assert (case['upper_HP'] < -math.log(.999)) == (key == 'L2-6093')
     assert got['L2-6093']['minimum_extra_periods'] > .908
+
+
+def test_active_dependencies_and_packet_times():
+    from .echo_view import timeline
+    manifest = json.loads((HERE/'manifest.json').read_bytes())
+    for key, entry in manifest.items():
+        if not key.startswith('L2'):
+            continue
+        info, record = timeline(key, entry['receipts'])
+        t = info['passes']
+        counts = np.array(record['counts'])
+        with np.load(HERE/'records'/key/'versions.npz') as book:
+            by_origin = np.count_nonzero(book['hand'][:t], axis=0)
+            assert np.array_equal(counts[:t, 1], (book['hand'][:t, 0] != 0).cumsum())
+            assert counts[-1, 1] == by_origin.sum() == entry['signs']
+            assert counts[-1, 0] == 320
+            assert len(counts) == book['seal'][0]
+        assert (counts[:t, 0] == 1).all()
+        assert (counts[t:, 2] == counts[t-1, 2]).all()
+        assert (np.diff(counts, axis=0) >= 0).all()
+        if key == 'L2-6093':
+            assert counts[16].tolist() == [1, 6, 548]
+            assert counts[t-1].tolist() == [1, 7, 2683]

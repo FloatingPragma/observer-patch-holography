@@ -16,7 +16,7 @@ law has not been found.
 
 [Eight settled spheres](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
 · [Clock evidence](CLOCK.md) · [Three-dimensional charts and radar](RADAR.md)
-· [Two returns and the observer replay](ECHO.md) · [The Lean implications](Fringes.lean)
+· [Continuous clock test](COAST.md) · [Two returns and the observer replay](ECHO.md) · [The Lean implications](Fringes.lean)
 
 ## 1 · What changes during settlement?
 
@@ -110,6 +110,15 @@ three dimensions relative to a chosen receiver. Without a measurement
 of which signals physically miss a deadline, a line also works.
 The signs do not select expansion or measure gravity. A clock
 fit does not identify a relativistic quantum field or a particle.
+
+**The carried clock constrains the proposed distances.** On the
+four 320-home spheres, a clock running continuously through
+the [proposed appointments](COAST.md) disagrees with recorded
+signs at the original scale. The test permits waits and detours
+at the ordinary calibration. At one millionth of the distances
+an expanding chart and a line each reproduce the probability of
+any sign-based decision to within 0.286 percentage points, given
+the recorded settings. The full bound includes the private seals.
 
 ## Replay
 

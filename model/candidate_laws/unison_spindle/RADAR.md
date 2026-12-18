@@ -12,6 +12,10 @@ The bound exposes the scale of the clock assumption.
 [Observer calculation](radar.py) · [Routes and bounds](radar.json)
 · [Independent checks](test_radar.py) · [Lean inequalities](Fringes.lean)
 
+[Continuous clock comparison](COAST.md) tests the additional
+hypothesis that a moving hand keeps proper time on these routes.
+The original placements fail that test at the ordinary calibration.
+
 ## 2b · A conditional three-dimensional reading
 
 Use [Spindle's own delivered histories](manifest.json) on the

@@ -77,3 +77,56 @@ assert_no_sorry missed
 assert_no_sorry obstruction
 assert_no_sorry early_echo
 end Spindle.Radar
+
+namespace Spindle.Detector
+
+/-- Clipping the reference probability p to an interval containing q
+puts the calibrated alternative r between the two. -/
+theorem clipped {p q l u : ℝ} (a : l ≤ q) (b : q ≤ u) :
+    (q - max l (min u p)) * (p - max l (min u p)) ≤ 0 := by
+  rcases le_total u p with h | h
+  · rw [min_eq_left h, max_eq_right (a.trans b)]
+    exact mul_nonpos_of_nonpos_of_nonneg (by linarith) (by linarith)
+  rw [min_eq_right h]
+  rcases le_total p l with g | g
+  · rw [max_eq_left g]
+    exact mul_nonpos_of_nonneg_of_nonpos (by linarith) (by linarith)
+  rw [max_eq_right g, sub_self, mul_zero]
+
+/-- One conditional step of the sign test. This holds even if the route
+depends on earlier results, provided the current probability stays in range. -/
+theorem sign_factor {p q r : ℝ} (lo : 0 < r) (hi : r < 1)
+    (sep : (q-r)*(p-r) ≤ 0) :
+    q*(p/r) + (1-q)*((1-p)/(1-r)) ≤ 1 := by
+  have pos : 0 < 1-r := by linarith
+  field_simp
+  nlinarith
+
+assert_no_sorry clipped
+assert_no_sorry sign_factor
+end Spindle.Detector
+
+namespace Spindle.Detector
+
+/-- Squared affinities multiply for independent binary questions. Bound
+the joint deficit by adding the individual squared angle bounds. -/
+theorem joint_deficit {ι : Type*} (I : Finset ι) (f e : ι → ℝ)
+    (pos : ∀ i ∈ I, 0 ≤ f i) (small : ∀ i ∈ I, f i ≤ 1)
+    (loss : ∀ i ∈ I, 1 - f i ≤ e i ^ 2) :
+    1 - ∏ i ∈ I, f i ≤ ∑ i ∈ I, e i ^ 2 := by
+  classical
+  induction I using Finset.induction_on with
+  | empty => simp
+  | @insert i s hi ih =>
+    have hin : i ∈ insert i s := Finset.mem_insert_self _ _
+    have sub : s ⊆ insert i s := Finset.subset_insert _ _
+    have bound := ih (fun j hj => pos j (sub hj)) (fun j hj => small j (sub hj))
+      (fun j hj => loss j (sub hj))
+    have step := mul_le_mul_of_nonneg_left bound (pos i hin)
+    have nonneg : 0 ≤ ∑ j ∈ s, e j ^ 2 := Finset.sum_nonneg (fun j _ => sq_nonneg _)
+    have cap := mul_le_mul_of_nonneg_right (small i hin) nonneg
+    rw [Finset.prod_insert hi, Finset.sum_insert hi]
+    linarith [loss i hin]
+
+assert_no_sorry joint_deficit
+end Spindle.Detector
