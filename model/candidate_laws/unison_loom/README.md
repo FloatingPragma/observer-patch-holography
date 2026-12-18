@@ -20,6 +20,15 @@ through all four comparison stations by local version 23 and all
 320 by version 38. This [direct reconstruction](INSIDE_OUT.md)
 uses the order of commitments alone. It needs no surface field.
 
+**When can the observer tell two openings apart?** The [decision
+times](DELAYS.md) recover the carrier's three slow directions from
+the loop reports. Eleven detectors predict the twelfth with an
+error of 5.22 writes against 9.86 for their average. The same
+directions predict variation in later readings. A curved screen
+does as well. [Opposite pairs](DELAY_PROOF.md#opposite-pairs)
+rule out treating these decisions as exact light arrivals on
+one common clock. [Replay a held detector](DELAYS.md#replay-the-comparison).
+
 The [second route](SKY.md) gives the observer a scalar wave on a
 three-dimensional ball. Use two angular bands and a chosen optical
 clock. The electric and loop instruments agree within the measured
