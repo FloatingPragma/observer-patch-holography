@@ -14,6 +14,22 @@ field evolution.
 
 ## What can each observer see?
 
+**How far apart could the same two partners have been?**
+On L2-6093, homes 313 and 318 record changes in both
+directions. In a comoving reading with decreasing or
+constant optical intervals, their [earlier separation](EXCHANGE_RANGE.md)
+can be at most 1.266% of the horizon radius. The clocks
+can start at different times and run at different rates.
+[Replay the comparisons](EXCHANGE_RANGE.md#replay-the-comparisons).
+
+**Can the exchanged hands time the journey?** Under a
+common resting frequency and period, reproducing the
+[exact sign probabilities](EXCHANGE.md) forces homes 0
+and 208 to coincide on each 320-home history. The
+[1,551 measured exchanges](EXCHANGE_METER.md) constrain
+how many pairs were close under that interpretation.
+Their signs do not resolve growth of an individual range.
+
 **Could the hand give the expansion rate directly?**
 On each 320-home settlement the [late electric changes](LOCAL_OPTICAL.md)
 are too large for that conversion with fixed comoving
@@ -575,7 +591,8 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     phase_choice phase_copies phase_step phase_optical phase_radius phase_brightness \
     impulse_home impulse_inbox impulse_order impulse_phase impulse_replay impulse_events impulse_radar \
     polarity_scores polarity_hidden polarity_region polarity_forecast polarity_support polarity_resolution polarity_null polarity_clock \
-    local_rate_rank local_rate_trace local_rate_checks local_rate_trial local_rate_fit local_rate_hold local_rate_twin local_rate_inbox local_optical
+    local_rate_rank local_rate_trace local_rate_checks local_rate_trial local_rate_fit local_rate_hold local_rate_twin local_rate_inbox local_optical \
+    exchange_calibration exchange exchange_meter exchange_count exchange_range
 do
     python -B -m "$r.$task"
 done
@@ -589,6 +606,7 @@ python -B -m "$r.phase_view" loom-detectors.html
 python -B -m "$r.impulse_view" loom-impulse.html
 python -B -m "$r.polarity_view" loom-polarity.html
 python -B -m "$r.local_rate_view" loom-local-rate.html
+python -B -m "$r.exchange_view" loom-exchanges.html
 # Optional figures, with Matplotlib
 python -B -m "$r.plot_surface"
 python -B -m "$r.plot_surface" --forecast
@@ -618,4 +636,5 @@ lake env lean ../model/candidate_laws/unison_loom/Polarity.lean
 lake env lean ../model/candidate_laws/unison_loom/PolarityClock.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalRate.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalOptical.lean
+lake env lean ../model/candidate_laws/unison_loom/Exchange.lean
 ~~~

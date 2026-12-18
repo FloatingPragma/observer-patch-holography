@@ -1,0 +1,114 @@
+{
+  "pairs": 972,
+  "repetitions": [
+    0,
+    591,
+    239,
+    100,
+    31,
+    8,
+    3
+  ],
+  "tests": {
+    "L1": {
+      "0.5": {
+        "exchanges": 0,
+        "addresses": 0,
+        "cost": 1.331444391548882,
+        "first": 0.11230793711075639,
+        "last": 0.3718861820995617,
+        "second_needed": 0
+      },
+      "0.7": {
+        "exchanges": 0,
+        "addresses": 0,
+        "cost": 13.455033669272423,
+        "first": 1.941128650843182,
+        "last": 1.4270144118061598,
+        "second_needed": 0
+      },
+      "0.8": {
+        "exchanges": 16,
+        "addresses": 13,
+        "cost": 36.92786037511667,
+        "first": 6.261289178512738,
+        "last": 2.7535794314729043,
+        "second_needed": 0
+      },
+      "0.9": {
+        "exchanges": 46,
+        "addresses": 33,
+        "cost": 120.92233563010944,
+        "first": 13.569676796768565,
+        "last": 8.045311212974584,
+        "second_needed": 0
+      },
+      "0.95": {
+        "exchanges": 61,
+        "addresses": 42,
+        "cost": 176.79933923164035,
+        "first": 19.938306979117684,
+        "last": 11.973086049603625,
+        "second_needed": 0
+      },
+      "1.0": {
+        "exchanges": 67,
+        "addresses": 48,
+        "cost": 371.0038402999656,
+        "first": 39.90675933382558,
+        "last": 26.04665075360055,
+        "second_needed": 0
+      }
+    },
+    "law": {
+      "0.5": {
+        "exchanges": 0,
+        "addresses": 0,
+        "cost": 1.3253775742575031,
+        "first": 0.08650403098787124,
+        "last": 0.38521580377273934,
+        "second_needed": 0
+      },
+      "0.7": {
+        "exchanges": 0,
+        "addresses": 0,
+        "cost": 13.42325161639805,
+        "first": 2.0208831221147086,
+        "last": 1.533649743643957,
+        "second_needed": 0
+      },
+      "0.8": {
+        "exchanges": 17,
+        "addresses": 14,
+        "cost": 36.4742126189466,
+        "first": 6.092317344613283,
+        "last": 2.9470221343630807,
+        "second_needed": 0
+      },
+      "0.9": {
+        "exchanges": 50,
+        "addresses": 35,
+        "cost": 120.25408579296752,
+        "first": 13.780350435059015,
+        "last": 8.22608651495578,
+        "second_needed": 0
+      },
+      "0.95": {
+        "exchanges": 64,
+        "addresses": 44,
+        "cost": 175.9104609299977,
+        "first": 20.159602979484053,
+        "last": 12.215359745388369,
+        "second_needed": 0
+      },
+      "1.0": {
+        "exchanges": 67,
+        "addresses": 48,
+        "cost": 370.2368019009905,
+        "first": 40.02956734074866,
+        "last": 26.402487679888235,
+        "second_needed": 0
+      }
+    }
+  }
+}
