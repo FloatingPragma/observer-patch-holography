@@ -134,7 +134,9 @@ its change. Compare their arrival gap and frequency on the same
 calibrated hand. A static propagation delay with stable detector
 lag and an expanding comoving route make different predictions
 there. [Later choices](REMOTE.md) and the [return budget](ECHO_BUDGET.md)
-limit which such comparisons fit the archive.
+limit which such comparisons fit the archive. The
+[matched hand comparison](GAP_CLOCK.md) tests this prediction
+on repeated commitments with the travel scale left explicit.
 
 ## Replay the predictions
 

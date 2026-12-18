@@ -46,6 +46,14 @@ other five. At label 18 the recorded readings identify the whole
 word on each larger sphere. The earliest changes in the means
 cannot all be exact directional point delays.
 
+**Can a hand see two signals arrive farther apart?** The
+[matched clock test](GAP_CLOCK.md) follows two commitments
+out and back with 371 sets of distinct hand signs. Long flights
+at rapid expansion conflict with those signs under the stated
+clock assumptions. Shortening the flight or changing the
+processing time can preserve the readings. A slower expansion
+and equal intervals remain hard to distinguish.
+
 The [second route](SKY.md) gives the observer a scalar wave on a
 three-dimensional ball. Use two angular bands and a chosen optical
 clock. The electric and loop instruments agree within the measured
