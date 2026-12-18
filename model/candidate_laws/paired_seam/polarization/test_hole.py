@@ -7,6 +7,7 @@ from ...reciprocal_seam_v6.geometry import load_sphere
 from .experiment import compare
 from .hole import axes, detect, release
 from .law import Law, hopping
+from .prepare import prepare, removal
 
 
 @pytest.mark.parametrize("level", [1, 2])
@@ -20,7 +21,17 @@ def test_prediction_without_release_data(level):
     assert result["largest_error"] <= result["allowance"] < 0.009
     assert result["comparisons"][-1].home == {1: 12, 2: 48}[level]
     assert result["comparisons"][-1].predicted.low > 0.03
+    settings = prepare(g, t, law, calibration)
+    assert settings["missed_ground_weight"] < 1e-5
+    assert settings["stress_input"]["load_work"] < 0
+    assert settings["ramp_work"].high < 0
+    assert settings["sudden_log_success_upper"] < -10
+    prepared, leakage = removal(t, settings["stress_input"]["label"] * law.blocks()["weak"][0],
+                                0.10, settings["gates"], 8)
+    assert max(leakage) <= settings["blocks"]["weak"].projector**2
     for report in result["comparisons"]:
+        assert abs(prepared[report.home] - report.observed) <= settings["removal_error"]
+        assert report.predicted.low < prepared[report.home] < report.predicted.high
         assert report.predicted.low < report.observed < report.predicted.high
         assert not report.predicted.low <= report.start <= report.predicted.high
     p, before, success, failure = detect(law, t, -2, 8)

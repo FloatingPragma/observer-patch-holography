@@ -7,7 +7,9 @@ import pytest
 from scipy.sparse import csr_matrix
 
 from ...reciprocal_seam_v6.geometry import load_sphere
+from ..reader import Band
 from .law import LABELS, Law, hopping
+from .prepare import agree, gate_bound
 from .selection import check_cuts, margins, select, transport_bounds
 
 
@@ -67,6 +69,11 @@ def test_spheres_phase_changes_and_transport_rephasing(level):
     assert result.added["colour"].low == 8
     assert result.added["weak"].low == 12
     assert result.other_profiles > 7.22
+    root, depth = agree(g)
+    assert g["ballot"][root] == max(g["ballot"]) and depth <= 86
+    errors = [gate_bound(transport_bounds(t), 2*strength, copies, Band(0.09999, 0.10001), 16384)
+              for strength, copies in Law().blocks().values()]
+    assert sum(e.missed_weight for e in errors) < 0.000351
     assert select(g, t, Law(cost=8)).magnitude == 3
     assert select(g, t, Law(cost=60)).magnitude == 0
     assert select(g, t, Law(exchange=0)).magnitude == 0

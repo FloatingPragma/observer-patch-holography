@@ -10,9 +10,10 @@ This version of [Paired Seam](../README.md) changes the interaction.
 A [density penalty alone](../wilson/README.md#can-a-density-penalty-sustain-the-massive-preparation)
 failed a stationarity test. Here each home can trade a cost for a
 signed response of its twelve ports. The choice of response is
-dynamical. Two ordered sectors minimize the energy. **The preparation
-of a ground state is supplied.** The closed law cannot cool a random
-initialization into either sector.
+dynamical. Two ordered sectors minimize the energy. The [controlled
+preparation](#preparing-the-ordered-sector) reaches either sector
+with a bounded error. It needs reservoirs and matched gates. The
+closed law alone cannot cool a random initialization into either sector.
 
 The results are finite operator inequalities and calculated means.
 Run them with the repository dependencies.
@@ -326,3 +327,119 @@ are large on the scale of a contact and remain fixed in these units
 as the spheres grow. There is no independently calibrated proper
 time, normal-depth propagation or conversion to laboratory mass
 here. The data do not identify an electron.
+
+## Preparing the ordered sector
+
+The [open preparation](prepare.py) starts with contacts disabled.
+Each home records its counter and the occupations in the $X$ basis.
+These measurements commute with the isolated home energy. For any
+input the lowest energy obtainable at each signed label is
+
+$$
+ c q^2-2|q|\sum_g d_g g.
+$$
+
+Filling the two negative slots in each component attains it.
+Enumeration gives $q=\pm2$ at energy $-48$. This choice uses
+only the local terms. The procedure checks separately that the
+winning magnitude agrees with the interacting bound.
+
+Reuse the sealed [v5 ballots](../../reciprocal_seam_v5/SPEC.md#instruments)
+on the fully connected carrier. Forward the highest ballot seen and
+its origin through all three gateways. After $j$ message rounds
+each home knows the maximum in its $j$-contact neighbourhood,
+by induction. Agree on the sign of the winning home's initial
+counter, taking positive on a tie at zero. Only classical reports
+are copied. The calculation uses complete wiring even where a v5
+contact would abstain. Message depth measures delivery, never duration.
+
+Set each counter to the agreed minimizer and exchange its four slots
+per component with a locally prepared half-filled reservoir. The
+reservoir supplies the two low slots. It receives the old occupations,
+so it gains $N_{xi}-2$ particles of each component $i$ at home $x$.
+Keep the measurement record. The change in active energy is the
+sum of $-48$ minus the recorded input energy at each home. The
+report includes a deterministic stress input using each ballot
+modulo seven minus three and its low twenty bits in component,
+parity and spin order. These are test words. The reset proof covers
+all input words. The work of preparing the reservoirs and storing
+the records is outside the account.
+
+### Turning on transport
+
+Turning on the counter comparisons costs zero on a uniform profile.
+Ramp the hopping from zero to $T$ in $N=16384$ gates. At gate $j$
+use $jT/N$ for one calibrated reference interval $h$. This requires
+one repeatable gate shared by the preparation, with
+$0<h\sqrt{m^2+b}\le\pi/2$ and $m=gr$. Independent timing noise
+would require another estimate. The zero-counter calibration only
+needs the local resets, since the occupation subtraction cancels
+the common background. It need not assume a prepared ground state.
+
+For each kinetic eigenvalue $\lambda$ the occupied spinor follows
+the successive matrices $mX+(j/N)\lambda Z$, up to a common sign
+convention. Put $E_j=\sqrt{m^2+(j\lambda/N)^2}$,
+$u=\sqrt b/m$ and $D=\arctan(u)/2$. The successive eigenbasis
+rotations have fixed sign and decreasing magnitudes
+$\delta_j=\tfrac12|\arctan(j\lambda/(Nm))-\arctan((j-1)\lambda/(Nm))|$.
+Their sum is at most $D$ and $\delta_1\le u/(2N)$.
+
+Remove the accumulated dynamical phases. Write $a_j,b_j$ for
+the lower and upper amplitudes in that basis. Each step is a
+two-component rotation with diagonal $\cos\delta_j$ and off-diagonal
+magnitude $\sin\delta_j$ carrying relative phase
+$\phi_{j-1}=2h\sum_{k<j} E_k$ up to conjugation and a constant sign.
+In particular $\sum|a_j-a_{j-1}|\le D$ by the rotation norm. Starting
+with $b_0=0$, the diagonal increments of $b$ total at most
+$\sum\delta_j^2/2\le u D/(4N)$ in modulus. In the off-diagonal sum use
+
+$$
+ \sin\delta_j\,e^{i\phi_{j-1}}
+ = f_j(e^{i\phi_j}-e^{i\phi_{j-1}}),\qquad
+ f_j=\frac{\sin\delta_j}{2}(-1-i\cot(hE_j)).
+$$
+
+Both coordinate magnitudes decrease, so the total variation of
+$f_j$ is at most $\sqrt2|f_1|$. Summation by parts against
+$a_{j-1}$ costs two endpoints, this variation and at most
+$D|f_1|$ from changes of $a$. Since $|f_1|\le u/(4N\sin(hm))$,
+the final upper amplitude and the projector error are bounded by
+
+$$
+ \epsilon_g=\frac{u}{4N}\left(
+   \frac{2+\sqrt2+D}{\sin(hm)}+D\right).
+$$
+
+There are $2nd_g$ occupied lines per block. The probability outside
+the final ground space is at most $\sum_g2nd_g\epsilon_g^2$.
+Each line contributes $m-E_N+2E_N|b_N|^2$ to the active energy
+change. The code bounds the first difference using
+$-\lambda^2/(E_N+m)$ and the excess using the amplitude bound.
+By contrast a sudden switch misses a line with probability
+$\lambda^2/[2E_N(E_N+m)]$. The success probability for the Slater
+determinant is the product over lines, bounded by the exponential
+of minus the sum of those miss probabilities.
+
+| Level | Ballot origin | Message depth | Weight outside ground space at most | Log success at most for a sudden switch |
+| ---: | ---: | ---: | ---: | ---: |
+| 1 | 67 | 11 | 0.00000131 | −13.66 |
+| 2 | 171 | 22 | 0.00000700 | −52.72 |
+| 3 | 171 | 42 | 0.00004874 | −189.85 |
+| 4 | 1690 | 86 | 0.00035014 | −640.69 |
+
+### Effect on the withheld reading
+
+The reset contrast above is exact on this background. For removal
+compare with an unperturbed copy of **the same ramp** at the same
+delay. Individual launch probabilities can change. Their average
+stays one half because each kinetic line still has a rank-one
+occupied projector on parity. The normalized joint vector of
+successful removals changes by at most $\sqrt2\,\epsilon_6$.
+Any receiver probability therefore changes by at most
+$2\sqrt2\,\epsilon_6$, below 0.00014 on all four levels.
+The [gate checks](test_prepare.py) compare the recurrence with
+direct two-level exponentials. Propagating the finite preparation
+gives 0.03818008 at home 12 and 0.04681228 at home 48, both inside
+the preceding forecast intervals. This preparation supplies a
+finite apparatus for the comparison. Autonomous cooling and the
+origin of its common clock remain open.
