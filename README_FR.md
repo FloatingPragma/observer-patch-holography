@@ -47,24 +47,30 @@ seule règle exécutable, avec des preuves vérifiées par machine.
   registres quantiques, aux forces du Modèle standard, aux excitations durables, à
   l’espace-temps partagé avec gravitation et à la constante cosmologique.
 
+**Notre position.** OPH ne démontre aucune unicité. L’architecture du simulateur et
+sa taille sont conçues pour qu’une seule règle fixe reproduise exactement notre
+Univers. La cellule icosaédrique à douze ports est l’un de ces choix. La taille de la
+sphère en est un autre : divisée 202 fois, la sphère compte 20 × 4²⁰² ≈ 8,3 × 10¹²²
+cellules et 4,86 × 10¹²² bits, et l’univers holographique qui y émerge correspond au
+nôtre par la taille, l’âge, la constante cosmologique et le taux d’expansion, avec un
+horizon à 17,7 milliards d’années-lumière, un âge de 13,92 milliards d’années avec la
+part de matière mesurée (Planck : 13,8), une constante cosmologique 1,7 % sous la
+valeur de Planck et un taux d’expansion de 66,79 km/s/Mpc (Planck : 67,4 ± 0,5). Le
+niveau 201 donne un univers deux fois plus petit et deux fois plus jeune, en expansion
+à 133,6 km/s/Mpc, et le niveau 203 un univers deux fois plus grand et deux fois plus
+vieux, à 33,4 km/s/Mpc. De ces observations nous concluons que nous habitons la
+sphère de niveau 202.
+
+OPH cherche à montrer une architecture de simulation dont les observateurs vivent le
+même Univers que les humains. Nous, observateurs, faisons la rétro-ingénierie des
+spécifications de l’Univers que nous habitons, et nous ne démontrons pas que ces
+spécifications sont uniques ni nécessaires à partir de premiers principes.
+
 Là où le dossier est plus faible, nous le disons.
 
 - **Écarts avec les ajustements ΛCDM.** La constante cosmologique sort 1,7 % sous la
   valeur du satellite Planck. L’ajustement de DESI veut un vide plus fort de 4,3 écarts
   types, et l’échelle des distances une expansion plus rapide que nos 66,79 km/s/Mpc.
-- **Un seul choix : la taille de la sphère.** Le niveau de raffinement de la sphère
-  est choisi. La sphère divisée 202 fois compte 20 × 4²⁰² ≈ 8,3 × 10¹²² cellules et
-  4,86 × 10¹²² bits, et l’univers holographique qui y émerge correspond au nôtre par
-  la taille, l’âge, la constante cosmologique et le taux d’expansion : un horizon à
-  17,7 milliards d’années-lumière, un âge de 13,92 milliards d’années avec la part de
-  matière mesurée (Planck : 13,8), une constante cosmologique 1,7 % sous la valeur de
-  Planck et un taux d’expansion de 66,79 km/s/Mpc (Planck : 67,4 ± 0,5). Le niveau 201
-  donne un univers deux fois plus petit et deux fois plus jeune, en expansion à
-  133,6 km/s/Mpc, et le niveau 203 un univers deux fois plus grand et deux fois plus
-  vieux, à 33,4 km/s/Mpc. De ces observations nous concluons que nous habitons la
-  sphère de niveau 202. Le couplage électromagnétique n’est pas une entrée tirée de
-  l’observation : l’autocohérence l’impose comme point fixe, et il fixe l’aire d’une
-  cellule à 1,63097 fois l’aire de Planck.
 - **Preuves conditionnelles.** L’espace de de Sitter est démontré pour une règle et
   une horloge données ; que les instruments des observateurs eux-mêmes soient cette
   règle et cette horloge attend une preuve formelle. L’équation d’Einstein découle par
@@ -78,10 +84,6 @@ Là où le dossier est plus faible, nous le disons.
   boucles et quels flux sélectionnent la forme globale du groupe de jauge, reste
   ouvert. Le [tableau de bord](model/candidate_laws/reciprocal_seam_v5/SCORECARD.md)
   donne chaque lien avec son état.
-
-Aucun théorème d’OPH ne nous place dans la sphère de niveau 202 ; c’est
-l’observation qui le fait. Le monde holographique qui émerge dans cette sphère serait
-indiscernable, pour les observateurs qui s’y trouvent, de notre Univers.
 
 ## L’histoire
 
