@@ -10,6 +10,10 @@ The [local clock comparisons](local_clock/README.md) test what a remote
 observer can recover. In a separate ordered version of the law, a third
 home separates the imbalance cost from the electric cost. A fourth home
 tests the result.
+The [path with a prepared field](flux_path/README.md) tests what holds
+the opposite signs together in the continuous law. It gives a charge
+separation threshold and a local frequency test, with a counterexample
+to stability across matter sectors.
 
 This is an experimental law alongside [Reciprocal Seam v5](../reciprocal_seam_v5/README.md).
 The results below are finite implications and calculated outcome probabilities.

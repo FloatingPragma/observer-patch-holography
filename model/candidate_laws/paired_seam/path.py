@@ -14,9 +14,9 @@ from .reader import Band
 from .sector import Law, Pair
 
 
-def route():
+def route(level=2):
     """Lexicographically first shortest path to the lowest farthest address."""
-    graph = preparation(2)["neighbors"]
+    graph = preparation(level)["neighbors"]
     net = nx.Graph((x, int(y)) for x, row in enumerate(graph) for y in row)
     distances = nx.single_source_shortest_path_length(net, 0)
     end = max(distances, key=lambda x: (distances[x], -x))
