@@ -1,5 +1,39 @@
 # Candidate repair laws
 
+**18 December 2026 · Seven-law audit.** [Unison](unison/README.md) is the strongest lead for predictions from an observer's own readings **during repair**. Observer 0 used earlier reports to predict later ones before settlement. **No candidate establishes all ten criteria on the same histories.** In particular, no observer has yet recovered a calibrated, expanding 3+1D de Sitter description across independent clocks, ranges and bearings.
+
+✅ Supported for the specified operation · ◐ Limited evidence · △ Requires supplied assumptions or a separate preparation · — Open · ❌ Specific test failed · ⚠️ A claim exceeds its evidence. [Tests, scorecard checks and exact scope](audit_20261218/README.md)
+
+| Criterion | [Cadence](audit_20261218/CADENCE_PHASE.md) | [Chime](audit_20261218/CHIME_HUSH.md) | [Chime II](audit_20261218/CHIME_HUSH.md) | [Hush](audit_20261218/CHIME_HUSH.md) | [Phase Ledger](audit_20261218/CADENCE_PHASE.md) | [Reciprocal Seam v5](audit_20261218/SEAM.md) | [Unison](audit_20261218/UNISON.md) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Fair repair | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Consensus under legal service orders | ✅ | ✅ | ✅ | ◐ | ✅ | ✅ | ✅ |
+| Gauge forcing | △ | △ | △ | △ | △ | △ | △ |
+| Sharp Lüders conditioning | ◐ ⚠️ | ✅ | ✅ | ✅ | — | ◐ | ✅ |
+| Maximum randomness | △ | △ | △ | — | — | △ | △ |
+| Effective 2+1D continuum | ◐ ⚠️ | ◐ | ◐ | — ⚠️ | △ ⚠️ | — ⚠️ | ◐ |
+| Two holographic field channels | ◐ ⚠️ | △ | △ | — ⚠️ | — | — | △ |
+| Effective physical de Sitter reconstruction | ❌ ⚠️ | △ | △ | — ⚠️ | — | △ ⚠️ | [△](unison/round_screen/BULK.md) |
+| Finite quantum memory | ❌ ⚠️ | — | ◐ | — ⚠️ | ◐ | ◐ | ◐ |
+| Shared causal set agreed by observers | ✅ | ◐ | ✅ | — ⚠️ | ✅ | ✅ | ✅ |
+
+**What a check covers.** Fairness concerns the local comparison. A v5 pass can leave a strict pair. Legal schedules preserve the ballot, event dependencies and matched outcomes. Sharp conditioning applies to the specified projective read before any reset. A shared causal set covers identifiable events and their agreed dependencies. A version count alone gives no elapsed time.
+
+**What an observer can infer.** The field and spacetime rows ask which effective descriptions predict actual records. Unison's bound covers selected long waves and permits a classical alternative. Chime and Chime II monitor extra meters after load agreement. Chime II and Unison have exact entropy results relative to chosen references and budgets. The table keeps those assumptions visible. A finite approximation with a cutoff earns ◐ here.
+
+**Unison Arc has a [conditional 3+1D de Sitter scalar decoder](unison/round_screen/BULK.md).** It uses actual echo times and impulse measurements. The assumed clock and detector gains permit a static description of exactly the same measurements. Depth remains a prediction. On a [new base Unison run](audit_20261218/UNISON.md#two-more-settlements), 52 answered forecasts improved long-wave error by 2.0% over zero. Four of seven frequency groups lost to zero.
+
+### Where the evidence breaks
+
+⚠️ flags a specific misleading inference. It makes no judgment about intent. A failed test applies to the named comparison only.
+
+- **[Cadence v4](audit_20261218/CADENCE_PHASE.md)** returns curvature **0.9998** with every detector value withheld. The decoder supplies the response and clock factors. Only **1,712 of 6,144** terminal readings at corner 0 fit its proposed six-qubit sharp reader. The archived binary clicks exist. Their generation and the two derived polynomials do not establish the claimed single sharp experiment.
+- **[Hush](audit_20261218/CHIME_HUSH.md#hush)** reports simulated averages. A full patch and its two halves disagree by up to **0.063129** where a common journal would agree to rounding. This invalidates their use as one sampled history for the field, channels, sky and causal claims. The memory count also omits continuous registers.
+- **[Phase Ledger](audit_20261218/CADENCE_PHASE.md)** delivers real repair messages. Its propagation test needs a separate launch and independent detector ensembles. The field result cannot be attributed to the same settling journal.
+- **[Reciprocal Seam v5](audit_20261218/SEAM.md)** recovers home reports from surface records. The field step is supplied. The de Sitter interpretation of prepared continuations depends on extra calibrations. The detailed scorecard already marks these links partial.
+
+[Unison Rise](audit_20261218/UNISON.md) is a separate follow-up. Two observers time actual returns on one baseline. A fixed optical delay with the same changing clock is competitive. None of those readings upgrades the Unison column.
+
 ## Hush and Unison
 
 Both candidates pair load repair with a field detector. The timing of the readings matters. A measurement after cooling and a forecast made while loads are changing answer different questions.
@@ -24,7 +58,7 @@ The Hush coin sampler models pair averages with Gaussian errors. It cannot serve
 | [Chime II](chime_v2/README.md) | [Independent record check](chime_v2/WITNESS.md) · [Finite depth test](chime_v2/BAND.md) |
 | [Reciprocal Seam v5](reciprocal_seam_v5/README.md) | [Reference specification](reciprocal_seam_v5/SPEC.md) for the model command line |
 
-Cadence and Phase Ledger include experiments with additional preparations. In Cadence the finite Level 0 truncation, the Level 2 Gaussian field experiment and the Level 3 relay have separate domains. The [raw recordings](cadence/records/MANIFEST.json) support replay of the reported comparisons. See the [transfer argument](cadence/TRANSFER_BOUND.md) for the assumptions relating the finite registers to the Gaussian calculation. A common physical clock remains a separate question.
+Cadence v4's [record manifest](cadence/records/MANIFEST.json) identifies three replayable tapes. The [transfer argument](cadence/TRANSFER_BOUND.md) is subject to the [terminal-reader counterexample](audit_20261218/CADENCE_PHASE.md).
 
 Results belong to the law, measurement protocol and preparation that produced them. An entry here records a candidate for study. It confers no benchmark grade.
 

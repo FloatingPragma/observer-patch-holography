@@ -1,5 +1,7 @@
 # Finite-Memory Transfer Bound for the Cadence Law
 
+> ⚠️ [Record audit, 18 December](../audit_20261218/CADENCE_PHASE.md). The six-cut curvature survives withholding every detector value. The first-beat variance identity and the six-qubit transfer for the specified sharp reader fail. The archived simulation supports narrower comparisons.
+
 [The law](README.md) · [Specification](SPEC.md) · [Receipt](receipt.json) · [Standalone replay](replay.py)
 
 The Cadence Law runs on finite $d$-level dual-corner registers $\mathbb{C}^d$ coupled to 1-qubit seam flags $\mathbb{C}^2$ with zero overflow flags and zero state resets. One unified single-scale law ($h = \gamma = 1/3$, $\eta = 1/2$, derived $\kappa = \gamma^2 / (2h) = 1/6$, exact local thermal initialization $\bar{n} = 1$ at $\omega_{\text{loc}} = \sqrt{6}$) governs every level from Level 0 to Level 3.

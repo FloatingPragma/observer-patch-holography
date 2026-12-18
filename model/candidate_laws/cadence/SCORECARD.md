@@ -2,7 +2,7 @@
 
 [The law](README.md) · [Specification](SPEC.md) · [Evaluation data](EVALUATION.json) · [Receipt](receipt.json)
 
-Each row grades the Cadence Law strictly on its own receipts, blind air-gap journal decodings, full-sphere finite-Hilbert-space runs, tests and Lean proofs across the five parts of OPH and the 31 published OpenWave criteria. No result transfers from reciprocal seam v5, v6 or phase_ledger by ancestry.
+⚠️ [Record audit, 18 December](../audit_20261218/CADENCE_PHASE.md). The six-cut curvature survives withholding every detector value. The first-beat variance identity and the six-qubit transfer for the specified sharp reader fail. The archived simulation supports narrower comparisons. These are the candidate authors’ grades. The [seven-law table](../README.md) gives the independent assessment.
 
 ## The cell and the seam rule
 

@@ -1,5 +1,7 @@
 # The Cadence Law
 
+> ⚠️ [Record audit, 18 December](../audit_20261218/CADENCE_PHASE.md). The six-cut curvature survives withholding every detector value. The first-beat variance identity and the six-qubit transfer for the specified sharp reader fail. The archived simulation supports narrower comparisons. The introduction below states the proposed interpretation.
+
 [Specification](SPEC.md) · [Transfer bound](TRANSFER_BOUND.md) · [Scorecard](SCORECARD.md) · [OpenWave review](OPENWAVE.md) · [Receipt](receipt.json) · [Raw tapes manifest](records/MANIFEST.json)
 
 The Cadence Law is a single-pipeline, finite-memory local repair law on complete three-contact echosahedral spheres ($N = 20 \cdot 4^L$ cells, $30 \cdot 4^L$ seams, $F = 10 \cdot 4^L + 2$ dual corners). It puts OPH's core operational principle into code without cheats: **there is no pre-existing quantum field and no background spacetime container**. Observers hold finite local quantum registers, make sharp measurements, propagate records into confluent journals, and share one invariant causal set. From those recorded clicks alone, each observer reconstructs an **effective 2+1D massless quantum field** and a **growing 3+1D holographic approximately de Sitter ball** centered on their own reference frame.
