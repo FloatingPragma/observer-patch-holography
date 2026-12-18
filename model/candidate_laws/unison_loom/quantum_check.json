@@ -1,0 +1,508 @@
+{
+  "runs": {
+    "L1-6092": {
+      "active_sha256": "bcd035a2e8281b1c31e6a8916f9825b4e683d562084542a286e42420cfb367e1",
+      "signs": {
+        "asked": 34,
+        "plus": 13,
+        "coherent": {
+          "nll": 12.338325886526977,
+          "brier": 0.11860664378742337,
+          "expected_plus": 13.340246241135238
+        },
+        "dephased": {
+          "nll": 20.106133937373873,
+          "brier": 0.20238863737381188,
+          "expected_plus": 10.732637181856553
+        },
+        "gain_vs_dephased": 7.767808050846895
+      },
+      "difference_second_moment": 3.7504540593966462,
+      "independent": {
+        "rank": 120,
+        "second_moment": 3.118036981778857,
+        "chi2_zero": 124.7214792711543,
+        "upper_tail_zero": 0.365508321712905,
+        "upper95": 0.9095748061871883,
+        "chi2_unit": 93.5411094533657,
+        "log_lower_tail_unit": -3.345247182863999
+      },
+      "cycle": {
+        "rank": 41,
+        "second_moment": 2.8313716158476754,
+        "chi2_zero": 38.69541208325156,
+        "upper_tail_zero": 0.5735328567178722,
+        "upper95": 1.2482669152067196,
+        "chi2_unit": 29.021559062438673,
+        "log_lower_tail_unit": -2.5230989693643107
+      },
+      "quiet": {
+        "rank": 41,
+        "second_moment": 2.8313716158476754,
+        "chi2_zero": 38.69541208325156,
+        "upper_tail_zero": 0.5735328567178722,
+        "upper95": 0.16025316488489613,
+        "chi2_unit": 11.033210402694618,
+        "log_lower_tail_unit": -14.067849281246668
+      }
+    },
+    "L1-7092": {
+      "active_sha256": "a14db47b5efef0033c51fc2f9685753fb5d5b95cb8aae6b3ac1f31de657a4791",
+      "signs": {
+        "asked": 43,
+        "plus": 14,
+        "coherent": {
+          "nll": 18.325722770666076,
+          "brier": 0.13038797778951786,
+          "expected_plus": 14.852064146458222
+        },
+        "dephased": {
+          "nll": 24.40320847343145,
+          "brier": 0.19120354762110264,
+          "expected_plus": 12.992835056590739
+        },
+        "gain_vs_dephased": 6.077485702765376
+      },
+      "difference_second_moment": 3.1791336799133947,
+      "independent": {
+        "rank": 120,
+        "second_moment": 3.2334855339757906,
+        "chi2_zero": 129.33942135903163,
+        "upper_tail_zero": 0.26412842328434355,
+        "upper95": 1.0543308670410176,
+        "chi2_unit": 97.00456601927372,
+        "log_lower_tail_unit": -2.7992625135099285
+      },
+      "cycle": {
+        "rank": 41,
+        "second_moment": 2.4154423355437737,
+        "chi2_zero": 33.01104525243157,
+        "upper_tail_zero": 0.8084263452062345,
+        "upper95": 0.6241953201215942,
+        "chi2_unit": 24.758283939323682,
+        "log_lower_tail_unit": -3.855859843528839
+      },
+      "quiet": {
+        "rank": 41,
+        "second_moment": 2.4154423355437737,
+        "chi2_zero": 33.01104525243157,
+        "upper_tail_zero": 0.8084263452062345,
+        "upper95": 0.09043568826531447,
+        "chi2_unit": 10.701407000471482,
+        "log_lower_tail_unit": -14.537857834848442
+      }
+    },
+    "L1-8092": {
+      "active_sha256": "b880f063f56c3175e2efbe1aea3bcbe79a4dfda57790b0951da9b04d1a572e9d",
+      "signs": {
+        "asked": 49,
+        "plus": 18,
+        "coherent": {
+          "nll": 21.354549311169162,
+          "brier": 0.1455824462374269,
+          "expected_plus": 14.96249934184872
+        },
+        "dephased": {
+          "nll": 29.49653599319108,
+          "brier": 0.20977903148669125,
+          "expected_plus": 14.050006972779725
+        },
+        "gain_vs_dephased": 8.141986682021919
+      },
+      "difference_second_moment": 2.9841359026695735,
+      "independent": {
+        "rank": 120,
+        "second_moment": 2.6006660462521505,
+        "chi2_zero": 104.02664185008602,
+        "upper_tail_zero": 0.8501776858463346,
+        "upper95": 0.2608652537319802,
+        "chi2_unit": 78.01998138756451,
+        "log_lower_tail_unit": -6.830846614642902
+      },
+      "cycle": {
+        "rank": 41,
+        "second_moment": 2.9731976798615753,
+        "chi2_zero": 40.633701624774865,
+        "upper_tail_zero": 0.48676227909623565,
+        "upper95": 1.46106659578975,
+        "chi2_unit": 30.475276218581147,
+        "log_lower_tail_unit": -2.169826688967149
+      },
+      "quiet": {
+        "rank": 41,
+        "second_moment": 2.9731976798615753,
+        "chi2_zero": 40.633701624774865,
+        "upper_tail_zero": 0.48676227909623565,
+        "upper95": 0.1827110020043437,
+        "chi2_unit": 11.628971025416421,
+        "log_lower_tail_unit": -13.269559384405488
+      }
+    },
+    "L1-9092": {
+      "active_sha256": "fcfc2016e9a0348f745be5d54669afee16beca8cc1be2366e6d93c10e53d72e1",
+      "signs": {
+        "asked": 46,
+        "plus": 14,
+        "coherent": {
+          "nll": 17.8224245727642,
+          "brier": 0.12861132942840958,
+          "expected_plus": 13.96620369097755
+        },
+        "dephased": {
+          "nll": 25.505906334093847,
+          "brier": 0.19107464540710364,
+          "expected_plus": 14.187549759270029
+        },
+        "gain_vs_dephased": 7.683481761329649
+      },
+      "difference_second_moment": 3.249052647407559,
+      "independent": {
+        "rank": 120,
+        "second_moment": 3.468417977310648,
+        "chi2_zero": 138.73671909242591,
+        "upper_tail_zero": 0.11620070282080282,
+        "upper95": 1.3489027297182883,
+        "chi2_unit": 104.05253931931944,
+        "log_lower_tail_unit": -1.895447365247412
+      },
+      "cycle": {
+        "rank": 41,
+        "second_moment": 2.056358460487014,
+        "chi2_zero": 28.103565626655858,
+        "upper_tail_zero": 0.9373579280772119,
+        "upper95": 0.08541611584849351,
+        "chi2_unit": 21.077674219991895,
+        "log_lower_tail_unit": -5.471614133987336
+      },
+      "quiet": {
+        "rank": 41,
+        "second_moment": 2.056358460487014,
+        "chi2_zero": 28.103565626655858,
+        "upper_tail_zero": 0.9373579280772119,
+        "upper95": 0.011951036253545334,
+        "chi2_unit": 8.943707810811798,
+        "log_lower_tail_unit": -17.388549746461333
+      }
+    },
+    "L2-6093": {
+      "active_sha256": "82b144fc94e65878a3b9065a91b997c9cfbfec46757b7feb9503a673cd6da6ab",
+      "signs": {
+        "asked": 169,
+        "plus": 59,
+        "coherent": {
+          "nll": 73.50960738172233,
+          "brier": 0.1395235031990196,
+          "expected_plus": 52.92426853696204
+        },
+        "dephased": {
+          "nll": 105.1559755416286,
+          "brier": 0.21526637809707783,
+          "expected_plus": 50.02624152950456
+        },
+        "gain_vs_dephased": 31.646368159906274
+      },
+      "difference_second_moment": 3.018897722629197,
+      "independent": {
+        "rank": 480,
+        "second_moment": 2.73889803475379,
+        "chi2_zero": 438.22368556060644,
+        "upper_tail_zero": 0.9143247093564363,
+        "upper95": 0.0559661721652859,
+        "chi2_unit": 328.6677641704548,
+        "log_lower_tail_unit": -17.763053300340616
+      },
+      "cycle": {
+        "rank": 161,
+        "second_moment": 2.6197068626246653,
+        "chi2_zero": 140.59093496085703,
+        "upper_tail_zero": 0.875286166228878,
+        "upper95": 0.17925306363948573,
+        "chi2_unit": 105.44320122064278,
+        "log_lower_tail_unit": -8.39972674001445
+      },
+      "quiet": {
+        "rank": 161,
+        "second_moment": 2.6197068626246653,
+        "chi2_zero": 140.59093496085703,
+        "upper_tail_zero": 0.875286166228878,
+        "upper95": 0.022373981227899794,
+        "chi2_unit": 39.908642423089084,
+        "log_lower_tail_unit": -54.5711739783682
+      }
+    },
+    "L2-7093": {
+      "active_sha256": "f5ae77e6cd55ee7e9ab849db894b7049b6a46cd0ba02ef95903c830a6540fd7d",
+      "signs": {
+        "asked": 152,
+        "plus": 41,
+        "coherent": {
+          "nll": 67.22521578900496,
+          "brier": 0.1441654514390453,
+          "expected_plus": 42.95621169472801
+        },
+        "dephased": {
+          "nll": 85.9628415995968,
+          "brier": 0.18975333250993898,
+          "expected_plus": 42.97325882578094
+        },
+        "gain_vs_dephased": 18.737625810591837
+      },
+      "difference_second_moment": 3.126432949341913,
+      "independent": {
+        "rank": 480,
+        "second_moment": 2.8899166472701308,
+        "chi2_zero": 462.38666356322085,
+        "upper_tail_zero": 0.7102067036768243,
+        "upper95": 0.22446743265808786,
+        "chi2_unit": 346.78999767241567,
+        "log_lower_tail_unit": -13.824169248362878
+      },
+      "cycle": {
+        "rank": 161,
+        "second_moment": 2.793619064257335,
+        "chi2_zero": 149.92422311514363,
+        "upper_tail_zero": 0.7239442502349113,
+        "upper95": 0.3903113723892035,
+        "chi2_unit": 112.44316733635773,
+        "log_lower_tail_unit": -6.610165948505937
+      },
+      "quiet": {
+        "rank": 161,
+        "second_moment": 2.793619064257335,
+        "chi2_zero": 149.92422311514363,
+        "upper_tail_zero": 0.7239442502349113,
+        "upper95": 0.048574650464821616,
+        "chi2_unit": 42.53196177872809,
+        "log_lower_tail_unit": -50.73665489402223
+      }
+    },
+    "L2-8093": {
+      "active_sha256": "e26a359a060a1cfa69d7cea4cecd50f0e9003e9afb8153679cb15bd8912c5f4c",
+      "signs": {
+        "asked": 153,
+        "plus": 48,
+        "coherent": {
+          "nll": 61.844835403033784,
+          "brier": 0.1309303391866731,
+          "expected_plus": 46.22550381980878
+        },
+        "dephased": {
+          "nll": 80.20915206671762,
+          "brier": 0.1786309865179927,
+          "expected_plus": 43.08999128608451
+        },
+        "gain_vs_dephased": 18.364316663683837
+      },
+      "difference_second_moment": 2.942745372232189,
+      "independent": {
+        "rank": 480,
+        "second_moment": 2.984331131648729,
+        "chi2_zero": 477.4929810637966,
+        "upper_tail_zero": 0.523733773612217,
+        "upper95": 0.32981179625334084,
+        "chi2_unit": 358.11973579784745,
+        "log_lower_tail_unit": -11.692115564796207
+      },
+      "cycle": {
+        "rank": 161,
+        "second_moment": 2.646670512062309,
+        "chi2_zero": 142.03798414734388,
+        "upper_tail_zero": 0.8562818672497471,
+        "upper95": 0.21197590996445517,
+        "chi2_unit": 106.52848811050794,
+        "log_lower_tail_unit": -8.100894089179315
+      },
+      "quiet": {
+        "rank": 161,
+        "second_moment": 2.646670512062309,
+        "chi2_zero": 142.03798414734388,
+        "upper_tail_zero": 0.8562818672497471,
+        "upper95": 0.025224147548207697,
+        "chi2_unit": 39.271586905270524,
+        "log_lower_tail_unit": -55.55313258339166
+      }
+    },
+    "L2-9093": {
+      "active_sha256": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695",
+      "signs": {
+        "asked": 149,
+        "plus": 47,
+        "coherent": {
+          "nll": 61.27587623259346,
+          "brier": 0.13401399514727744,
+          "expected_plus": 46.244809291404515
+        },
+        "dephased": {
+          "nll": 85.58560273665691,
+          "brier": 0.19778840572504713,
+          "expected_plus": 46.249541169800864
+        },
+        "gain_vs_dephased": 24.30972650406345
+      },
+      "difference_second_moment": 2.778261715630118,
+      "independent": {
+        "rank": 480,
+        "second_moment": 3.142399430894987,
+        "chi2_zero": 502.78390894319784,
+        "upper_tail_zero": 0.22799699536374476,
+        "upper95": 0.5061788494473041,
+        "chi2_unit": 377.0879317073984,
+        "log_lower_tail_unit": -8.63823210350912
+      },
+      "cycle": {
+        "rank": 161,
+        "second_moment": 3.239172040410731,
+        "chi2_zero": 173.83556616870925,
+        "upper_tail_zero": 0.23145929605535828,
+        "upper95": 0.9310305210309178,
+        "chi2_unit": 130.37667462653192,
+        "log_lower_tail_unit": -3.306097517386642
+      },
+      "quiet": {
+        "rank": 161,
+        "second_moment": 3.239172040410731,
+        "chi2_zero": 173.83556616870925,
+        "upper_tail_zero": 0.23145929605535828,
+        "upper95": 0.12352329871521998,
+        "chi2_unit": 52.096617617962096,
+        "log_lower_tail_unit": -39.10842016194648
+      }
+    }
+  },
+  "omit": "L2-6093",
+  "L1": {
+    "signs": {
+      "asked": 172,
+      "plus": 59,
+      "coherent": {
+        "nll": 69.8410225411264,
+        "brier": 0.13191261600617685,
+        "expected_plus": 57.12101342041973
+      },
+      "dephased": {
+        "nll": 99.51178473809026,
+        "brier": 0.19867193284878867,
+        "expected_plus": 51.96302897049705
+      },
+      "gain_vs_dephased": 29.67076219696385
+    },
+    "difference_second_moment": 3.2906940723467937,
+    "independent": {
+      "rank": 480,
+      "second_moment": 3.1051516348293613,
+      "chi2_zero": 496.8242615726979,
+      "upper_tail_zero": 0.2883403340002795,
+      "upper95": 0.4646190676226791,
+      "chi2_unit": 372.61819617952335,
+      "log_lower_tail_unit": -9.302702163619525
+    },
+    "cycle": {
+      "rank": 164,
+      "second_moment": 2.56909252293501,
+      "chi2_zero": 140.44372458711385,
+      "upper_tail_zero": 0.9084833364494831,
+      "upper95": 0.11198129156492036,
+      "chi2_unit": 105.33279344033541,
+      "log_lower_tail_unit": -9.119055466266348
+    },
+    "quiet": {
+      "rank": 164,
+      "second_moment": 2.56909252293501,
+      "chi2_zero": 140.44372458711385,
+      "upper_tail_zero": 0.9084833364494831,
+      "upper95": 0.014628093382388187,
+      "chi2_unit": 42.30729623939432,
+      "log_lower_tail_unit": -53.08650466004655
+    }
+  },
+  "L2": {
+    "signs": {
+      "asked": 623,
+      "plus": 195,
+      "coherent": {
+        "nll": 263.8555348063545,
+        "brier": 0.13722800615068143,
+        "expected_plus": 188.35079334290336
+      },
+      "dephased": {
+        "nll": 356.91357194459994,
+        "brier": 0.19586442669374282,
+        "expected_plus": 182.33903281117085
+      },
+      "gain_vs_dephased": 93.05803713824542
+    },
+    "difference_second_moment": 2.9665844399583543,
+    "independent": {
+      "rank": 1920,
+      "second_moment": 2.938886311141909,
+      "chi2_zero": 1880.8872391308219,
+      "upper_tail_zero": 0.7339291949349777,
+      "upper95": 0.10168984591485847,
+      "chi2_unit": 1410.6654293481163,
+      "log_lower_tail_unit": -44.30189798263735
+    },
+    "cycle": {
+      "rank": 644,
+      "second_moment": 2.8247921198387598,
+      "chi2_zero": 606.3887083920538,
+      "upper_tail_zero": 0.8532454715343262,
+      "upper95": 0.10370632121952632,
+      "chi2_unit": 454.79153129404034,
+      "log_lower_tail_unit": -20.011923857818992
+    },
+    "quiet": {
+      "rank": 644,
+      "second_moment": 2.8247921198387598,
+      "chi2_zero": 606.3887083920538,
+      "upper_tail_zero": 0.8532454715343262,
+      "upper95": 0.012902710000823946,
+      "chi2_unit": 173.8088087250498,
+      "log_lower_tail_unit": -190.13506953031754
+    }
+  },
+  "shorter": {
+    "signs": {
+      "asked": 454,
+      "plus": 136,
+      "coherent": {
+        "nll": 190.3459274246322,
+        "brier": 0.13637351495867886,
+        "expected_plus": 135.4265248059413
+      },
+      "dephased": {
+        "nll": 251.75759640297136,
+        "brier": 0.18864211438721507,
+        "expected_plus": 132.31279128166634
+      },
+      "gain_vs_dephased": 61.41166897833915
+    },
+    "difference_second_moment": 2.9491466790680736,
+    "independent": {
+      "rank": 1440,
+      "second_moment": 3.0055490699379486,
+      "chi2_zero": 1442.6635535702155,
+      "upper_tail_zero": 0.47527228846722824,
+      "upper95": 0.19909555374148263,
+      "chi2_unit": 1081.9976651776615,
+      "log_lower_tail_unit": -29.632342220134813
+    },
+    "cycle": {
+      "rank": 483,
+      "second_moment": 2.8931538722434587,
+      "chi2_zero": 465.7977734311968,
+      "upper_tail_zero": 0.7049417218760503,
+      "upper95": 0.22694506606004422,
+      "chi2_unit": 349.3483300733976,
+      "log_lower_tail_unit": -13.820781582830515
+    },
+    "quiet": {
+      "rank": 483,
+      "second_moment": 2.8931538722434587,
+      "chi2_zero": 465.7977734311968,
+      "upper_tail_zero": 0.7049417218760503,
+      "upper95": 0.028302020490524826,
+      "chi2_unit": 133.90016630196072,
+      "log_lower_tail_unit": -138.6160173550249
+    }
+  }
+}
