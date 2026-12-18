@@ -7,6 +7,10 @@ settlements that rule predicts the next rate better than repeating
 the last rate. At longer waits they can also compare two clock readings
 made from separate groups of detectors.
 
+The [load reports](../../../CHARGE_MODES.md) have a separate
+limit on persistent oscillation. A [comparison at home 10](CHARGE_ORBIT.md)
+shows which returns a different transfer rule would produce.
+
 These comparisons concern active records of the [reference law](../../README.md).
 The final law has not been found.
 

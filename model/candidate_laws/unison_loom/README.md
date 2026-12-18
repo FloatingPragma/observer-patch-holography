@@ -14,6 +14,11 @@ field evolution.
 
 ## What can each observer see?
 
+**Can a moving charge count its own turns?** The [load
+reports](../unison/CHARGE_MODES.md) alone admit no oscillating
+mode retaining half its amplitude through a full turn. This leaves
+the moving hand and electric readings available as distinct tests.
+
 **Does the clock run during final delivery?** Home 42 on
 L2-8093 [reads minus](SEAL.md) where a stopped ideal hand
 must read plus. Under one clock calibration the final signs
