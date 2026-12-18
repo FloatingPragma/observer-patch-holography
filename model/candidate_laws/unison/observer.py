@@ -29,6 +29,7 @@ def packets(log, tape, book):
             rate=tape["rate"][:, face],
             hand=book["hand"][:T, i],
             root=book["active_root"][i],
+            **({"lab": tape["lab"][:, i]} if "lab" in tape else {}),
             **{k: tape[k][:, slot[i]] for k in ("lo", "hi", "close")},
         )
 
@@ -93,6 +94,13 @@ def unpack(inbox, *, corner_bundle=False):
     reader.verify(
         log, dict(tape, rate=tape["rate"][:, :, 1]) if corner_bundle else tape
     )
+    if any("lab" in p for p in items):
+        if not all("lab" in p for p in items):
+            raise ValueError("missing lab column")
+        lab = np.stack(column("lab"), axis=1)
+        if lab.ndim != 3 or lab.shape[:2] != (T, n) or lab.dtype != np.dtype("<i4"):
+            raise ValueError("invalid lab column")
+        tape["lab"] = lab
     hands = np.stack(column("hand"), axis=1)
     replay = versions.Versions(log, flags[0], hands)
     for t in range(T + 1):
@@ -104,6 +112,7 @@ def unpack(inbox, *, corner_bundle=False):
                 codes[:, 3 * t - 3 : 3 * t],
                 *(tape[k][t - 1] for k in ("lo", "hi", "rate", "close")),
                 flags[t],
+                tape["lab"][t - 1] if "lab" in tape else None,
             )
     if not np.array_equal(replay.root, np.stack(column("root"))):
         raise ValueError("broken active chain")

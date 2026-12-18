@@ -1,0 +1,1597 @@
+{
+  "panel": {
+    "passes": 37,
+    "allocation": "90ff0d97bd7ba2ba41cd64d7bc60c0eef0627929a6efcbc2cda4d8c09333c156",
+    "views": {
+      "0": {
+        "hop_histogram": [
+          1,
+          3,
+          6,
+          8,
+          11,
+          13,
+          16,
+          18,
+          21,
+          23,
+          26,
+          28,
+          31,
+          33,
+          36,
+          38,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          38,
+          36,
+          33,
+          31,
+          28,
+          26,
+          23,
+          21,
+          18,
+          16,
+          13,
+          11,
+          8,
+          6,
+          3,
+          1
+        ],
+        "receipt": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 37,
+          "last_receipt": 84,
+          "seal": 85,
+          "active_sha256": "0934c3e2547bca86207bbe049b9ec230ca1ffc11cb770bffce18eb1b12894259",
+          "local_sha256": "92583296d30e14d0ff521c08caa123b5efa67c8bf6280cca95d219f7f6097ec7"
+        },
+        "all_prefix_rows_at_stop": 18895
+      },
+      "15": {
+        "hop_histogram": [
+          1,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          20,
+          23,
+          25,
+          28,
+          30,
+          33,
+          35,
+          38,
+          38,
+          41,
+          41,
+          44,
+          44,
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          43,
+          43,
+          40,
+          40,
+          35,
+          35,
+          32,
+          30,
+          27,
+          23,
+          20,
+          16,
+          13,
+          11,
+          7,
+          4,
+          1
+        ],
+        "receipt": {
+          "receiver": 15,
+          "first": 0,
+          "last_repair": 37,
+          "last_receipt": 81,
+          "seal": 82,
+          "active_sha256": "0934c3e2547bca86207bbe049b9ec230ca1ffc11cb770bffce18eb1b12894259",
+          "local_sha256": "53dbbda87909b266f65151adc8dfcadf84a618cb7d1c45c77ade08ff3a96baee"
+        },
+        "all_prefix_rows_at_stop": 20053
+      }
+    },
+    "distance_sha256": "87ed737a1289dae0ac1faddfa91b65b9bb1bdfc791de542051c4c087d1d3d4ac",
+    "hop_histogram": [
+      1280,
+      3840,
+      7680,
+      11460,
+      15240,
+      18900,
+      22560,
+      26040,
+      29520,
+      32760,
+      36000,
+      38940,
+      41880,
+      44460,
+      47040,
+      49200,
+      51360,
+      53040,
+      54660,
+      55860,
+      56940,
+      57660,
+      58200,
+      58440,
+      58380,
+      58080,
+      57420,
+      56580,
+      55320,
+      53940,
+      52020,
+      50040,
+      47460,
+      44880,
+      41760,
+      38520,
+      34620,
+      30720,
+      26100,
+      21360,
+      15720,
+      10200,
+      6000,
+      3440,
+      1800,
+      780,
+      240,
+      60
+    ],
+    "dual_hops": 4,
+    "prefix": {
+      "vertices": 48640,
+      "prefix_edges": 189440,
+      "comparable": 286235720,
+      "incomparable": 896664760,
+      "all_pairs": 1182900480,
+      "service_barrier_comparable": 1151795200,
+      "service_barrier_incomparable": 31105280
+    },
+    "repairs_only": {
+      "vertices": 47360,
+      "prefix_edges": 184320,
+      "comparable": 260549880,
+      "incomparable": 860911240,
+      "all_pairs": 1121461120,
+      "service_barrier_comparable": 1091174400,
+      "service_barrier_incomparable": 30286720
+    },
+    "crossing_paths": {
+      "source": [
+        166,
+        163
+      ],
+      "relay": [
+        415,
+        408
+      ],
+      "two_step_paths": [
+        [
+          166,
+          46,
+          415,
+          0.01993760552020502
+        ],
+        [
+          166,
+          406,
+          415,
+          0.01949196375552666
+        ],
+        [
+          166,
+          406,
+          408,
+          -0.01949196375552666
+        ],
+        [
+          163,
+          406,
+          415,
+          -0.01949196375552666
+        ],
+        [
+          163,
+          43,
+          408,
+          0.01993760552020502
+        ],
+        [
+          163,
+          406,
+          408,
+          0.01949196375552666
+        ]
+      ],
+      "rate_response": [
+        0.0,
+        0.0,
+        0.03987521104041004,
+        0.1080108814190785
+      ]
+    },
+    "baseline": "quiet",
+    "matched_ordinary_receipts": {
+      "home": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 37,
+        "last_receipt": 84,
+        "seal": 85,
+        "active_sha256": "8cfeb42763f5f6f4ca1f2d8037e9fe5e1e653575d5d796d06f4c6921d14f5235",
+        "local_sha256": "337fa3eb5cfe2d841274421ba392e4d487147c0e6ee9226828db1712869c8658"
+      },
+      "relay": {
+        "receiver": 15,
+        "first": 0,
+        "last_repair": 37,
+        "last_receipt": 81,
+        "seal": 82,
+        "active_sha256": "8cfeb42763f5f6f4ca1f2d8037e9fe5e1e653575d5d796d06f4c6921d14f5235",
+        "local_sha256": "3a5eeb633b6d159e42cda8483d4afeb7510f5e2d69890f14bb8dceab9343bc23"
+      }
+    },
+    "same_ordinary_columns": true,
+    "opening_to_hit": [],
+    "added_comparabilities": [],
+    "service_links_comparable": 286235720,
+    "service_links_incomparable": 896664760,
+    "detected_events": [],
+    "control": "rise",
+    "controls": {
+      "outbound_prediction": 653.315457686078,
+      "reply_prediction": 41812.189291908995,
+      "comparisons": [
+        {
+          "send": 9,
+          "relay": 12,
+          "back": 15,
+          "relay_residual": 655.20839485744,
+          "relay_minus_linear_signal": 1.8929371713619503,
+          "home_residual": 68721.60892941222,
+          "home_muted": 26909.419637503204,
+          "measured_difference": 41812.18929190902,
+          "control_active_sha256": "917c547df28d26cd774e9bbc85df477a90d50f01c592ad816f164664cfd460fd",
+          "muted_relay_hits": 26
+        },
+        {
+          "send": 13,
+          "relay": 16,
+          "back": 19,
+          "relay_residual": 626.2568273667712,
+          "relay_minus_linear_signal": -27.05863031930687,
+          "home_residual": 68700.08575086296,
+          "home_muted": 26887.89645895394,
+          "measured_difference": 41812.18929190902,
+          "control_active_sha256": "b5e5cb31ca7effa5572e93cd4123c52c406b34b2ae74d0bcc7dbf6d4b04e37f4",
+          "muted_relay_hits": 23
+        },
+        {
+          "send": 17,
+          "relay": 20,
+          "back": 23,
+          "relay_residual": 655.5460403683828,
+          "relay_minus_linear_signal": 2.230582682304771,
+          "home_residual": 68707.10923879576,
+          "home_muted": 26894.919946886745,
+          "measured_difference": 41812.18929190902,
+          "control_active_sha256": "31f80eb3027ba58a8490474a123383ec677f52b742230f2adfc727cb7404fe80",
+          "muted_relay_hits": 20
+        },
+        {
+          "send": 21,
+          "relay": 24,
+          "back": 27,
+          "relay_residual": 634.8910667756572,
+          "relay_minus_linear_signal": -18.42439091042081,
+          "home_residual": 68752.53042558821,
+          "home_muted": 26940.341133679198,
+          "measured_difference": 41812.18929190901,
+          "control_active_sha256": "9f90a15f49442d6a8384aa5143af22225c65d5fd4767152d0b91ad3cd954a87a",
+          "muted_relay_hits": 17
+        },
+        {
+          "send": 25,
+          "relay": 28,
+          "back": 31,
+          "relay_residual": 664.155057570897,
+          "relay_minus_linear_signal": 10.839599884818995,
+          "home_residual": 68029.1973580934,
+          "home_muted": 26217.008066184353,
+          "measured_difference": 41812.189291909046,
+          "control_active_sha256": "1a20597e16d14af379fadfd55ce74ba1bd62d41c8ca58c94902441d7d885e041",
+          "muted_relay_hits": 14
+        }
+      ]
+    }
+  },
+  "reach": {
+    "passes": 195,
+    "allocation": "8ccf92852cba00426e79c74c43c98b10c9a05ad464b23c9932faac2ec004530b",
+    "views": {
+      "0": {
+        "hop_histogram": [
+          1,
+          3,
+          6,
+          8,
+          11,
+          13,
+          16,
+          18,
+          21,
+          23,
+          26,
+          28,
+          31,
+          33,
+          36,
+          38,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          38,
+          36,
+          33,
+          31,
+          28,
+          26,
+          23,
+          21,
+          18,
+          16,
+          13,
+          11,
+          8,
+          6,
+          3,
+          1
+        ],
+        "receipt": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 195,
+          "last_receipt": 242,
+          "seal": 243,
+          "active_sha256": "e2844d2c8e962b0bc8b6d012d24ca628054cb9b5e1e87ed6186f18d94415a944",
+          "local_sha256": "674818e165cc08935955c73e9cab667b98ca212a9ed2205d4b137b68d1c6a226"
+        },
+        "all_prefix_rows_at_stop": 220800
+      },
+      "15": {
+        "hop_histogram": [
+          1,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          20,
+          23,
+          25,
+          28,
+          30,
+          33,
+          35,
+          38,
+          38,
+          41,
+          41,
+          44,
+          44,
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          43,
+          43,
+          40,
+          40,
+          35,
+          35,
+          32,
+          30,
+          27,
+          23,
+          20,
+          16,
+          13,
+          11,
+          7,
+          4,
+          1
+        ],
+        "receipt": {
+          "receiver": 15,
+          "first": 0,
+          "last_repair": 195,
+          "last_receipt": 239,
+          "seal": 240,
+          "active_sha256": "e2844d2c8e962b0bc8b6d012d24ca628054cb9b5e1e87ed6186f18d94415a944",
+          "local_sha256": "d7969d3138218f1ff28970bd0aaf64cb3e9db1e401de79db976be58c401c459b"
+        },
+        "all_prefix_rows_at_stop": 222164
+      }
+    },
+    "distance_sha256": "87ed737a1289dae0ac1faddfa91b65b9bb1bdfc791de542051c4c087d1d3d4ac",
+    "hop_histogram": [
+      1280,
+      3840,
+      7680,
+      11460,
+      15240,
+      18900,
+      22560,
+      26040,
+      29520,
+      32760,
+      36000,
+      38940,
+      41880,
+      44460,
+      47040,
+      49200,
+      51360,
+      53040,
+      54660,
+      55860,
+      56940,
+      57660,
+      58200,
+      58440,
+      58380,
+      58080,
+      57420,
+      56580,
+      55320,
+      53940,
+      52020,
+      50040,
+      47460,
+      44880,
+      41760,
+      38520,
+      34620,
+      30720,
+      26100,
+      21360,
+      15720,
+      10200,
+      6000,
+      3440,
+      1800,
+      780,
+      240,
+      60
+    ],
+    "dual_hops": 4,
+    "prefix": {
+      "vertices": 250880,
+      "prefix_edges": 998400,
+      "comparable": 24902065260,
+      "incomparable": 6568196500,
+      "all_pairs": 31470261760,
+      "service_barrier_comparable": 31309824000,
+      "service_barrier_incomparable": 160437760
+    },
+    "repairs_only": {
+      "vertices": 249600,
+      "prefix_edges": 993280,
+      "comparable": 24617655540,
+      "incomparable": 6532299660,
+      "all_pairs": 31149955200,
+      "service_barrier_comparable": 30990336000,
+      "service_barrier_incomparable": 159619200
+    },
+    "crossing_paths": {
+      "source": [
+        166,
+        163
+      ],
+      "relay": [
+        415,
+        408
+      ],
+      "two_step_paths": [
+        [
+          166,
+          46,
+          415,
+          0.01993760552020502
+        ],
+        [
+          166,
+          406,
+          415,
+          0.01949196375552666
+        ],
+        [
+          166,
+          406,
+          408,
+          -0.01949196375552666
+        ],
+        [
+          163,
+          406,
+          415,
+          -0.01949196375552666
+        ],
+        [
+          163,
+          43,
+          408,
+          0.01993760552020502
+        ],
+        [
+          163,
+          406,
+          408,
+          0.01949196375552666
+        ]
+      ],
+      "rate_response": [
+        0.0,
+        0.0,
+        0.03987521104041004,
+        0.1080108814190785
+      ]
+    },
+    "baseline": "horizon",
+    "matched_ordinary_receipts": {
+      "home": {
+        "receiver": 0,
+        "first": 0,
+        "last_repair": 195,
+        "last_receipt": 242,
+        "seal": 243,
+        "active_sha256": "73040a883f379e02880928afcadae225473ad38fd21c072dd273861b9c6c1b98",
+        "local_sha256": "880116489c5e6069227c3d9dc28186259bf2335805f73a9cad39112b819e85b5"
+      },
+      "relay": {
+        "receiver": 15,
+        "first": 0,
+        "last_repair": 195,
+        "last_receipt": 239,
+        "seal": 240,
+        "active_sha256": "73040a883f379e02880928afcadae225473ad38fd21c072dd273861b9c6c1b98",
+        "local_sha256": "4822bcaee24ad813ca529c6e09413cc2367e5029c4cae19beeb7d437e1e1f270"
+      }
+    },
+    "same_ordinary_columns": true,
+    "opening_to_hit": [
+      [
+        0,
+        173,
+        15,
+        176
+      ],
+      [
+        15,
+        176,
+        0,
+        179
+      ],
+      [
+        0,
+        177,
+        15,
+        180
+      ],
+      [
+        15,
+        180,
+        0,
+        183
+      ],
+      [
+        0,
+        181,
+        15,
+        184
+      ],
+      [
+        15,
+        184,
+        0,
+        187
+      ],
+      [
+        0,
+        185,
+        15,
+        188
+      ],
+      [
+        15,
+        188,
+        0,
+        191
+      ],
+      [
+        0,
+        189,
+        15,
+        192
+      ],
+      [
+        15,
+        192,
+        0,
+        195
+      ]
+    ],
+    "added_comparabilities": [
+      3432,
+      4499,
+      2582,
+      3603,
+      1554,
+      2707,
+      740,
+      1811,
+      222,
+      349
+    ],
+    "service_links_comparable": 24902086759,
+    "service_links_incomparable": 6568175001,
+    "detected_events": [
+      [
+        173,
+        176,
+        179
+      ],
+      [
+        177,
+        180,
+        183
+      ],
+      [
+        181,
+        184,
+        187
+      ],
+      [
+        185,
+        188,
+        191
+      ],
+      [
+        189,
+        192,
+        195
+      ]
+    ],
+    "control": "late",
+    "controls": {
+      "outbound_prediction": 653.315457686078,
+      "reply_prediction": 41812.189291908995,
+      "comparisons": [
+        {
+          "send": 173,
+          "relay": 176,
+          "back": 179,
+          "relay_residual": 650.6924357801763,
+          "relay_minus_linear_signal": -2.6230219059017372,
+          "home_residual": 68737.69544827982,
+          "home_muted": 26925.506156370808,
+          "measured_difference": 41812.18929190901,
+          "control_active_sha256": "e474fcb53bcc5a23046f1d21f9b490682ff36fd09871d4649b3d164dd5e6d8a0",
+          "muted_relay_hits": 20
+        },
+        {
+          "send": 177,
+          "relay": 180,
+          "back": 183,
+          "relay_residual": 609.3973976958077,
+          "relay_minus_linear_signal": -43.91805999027031,
+          "home_residual": 68707.77660043695,
+          "home_muted": 26895.58730852796,
+          "measured_difference": 41812.18929190899,
+          "control_active_sha256": "a5d97d4f89fbf1ae5fa0dc4536eb2dab503059f184dcc6801e8887e713b0bf62",
+          "muted_relay_hits": 17
+        },
+        {
+          "send": 181,
+          "relay": 184,
+          "back": 187,
+          "relay_residual": 676.258286618744,
+          "relay_minus_linear_signal": 22.942828932665975,
+          "home_residual": 68714.56478828337,
+          "home_muted": 26902.375496374327,
+          "measured_difference": 41812.189291909046,
+          "control_active_sha256": "c64da9635ac7a1dda6c8f5c714bb19532dc3a2b91f455e546a32c600cb4a3255",
+          "muted_relay_hits": 14
+        },
+        {
+          "send": 185,
+          "relay": 188,
+          "back": 191,
+          "relay_residual": 604.8674234736245,
+          "relay_minus_linear_signal": -48.448034212453535,
+          "home_residual": 68705.85435114443,
+          "home_muted": 26893.66505923542,
+          "measured_difference": 41812.18929190901,
+          "control_active_sha256": "cdd4e37fce3061893500112cac23b127693262eefe63d61a486cd3dfbe3152b6",
+          "muted_relay_hits": 11
+        },
+        {
+          "send": 189,
+          "relay": 192,
+          "back": 195,
+          "relay_residual": 679.5846100188792,
+          "relay_minus_linear_signal": 26.269152332801127,
+          "home_residual": 68073.82340917963,
+          "home_muted": 26261.634117270587,
+          "measured_difference": 41812.189291909046,
+          "control_active_sha256": "a79c1ca2558a4129ce060bfcf9c7b1042b6c6ea44b03e8b893ca738adeefee58",
+          "muted_relay_hits": 8
+        }
+      ]
+    }
+  },
+  "pair": {
+    "passes": 37,
+    "allocation": "90ff0d97bd7ba2ba41cd64d7bc60c0eef0627929a6efcbc2cda4d8c09333c156",
+    "views": {
+      "0": {
+        "hop_histogram": [
+          1,
+          3,
+          6,
+          8,
+          11,
+          13,
+          16,
+          18,
+          21,
+          23,
+          26,
+          28,
+          31,
+          33,
+          36,
+          38,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          38,
+          36,
+          33,
+          31,
+          28,
+          26,
+          23,
+          21,
+          18,
+          16,
+          13,
+          11,
+          8,
+          6,
+          3,
+          1
+        ],
+        "receipt": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 37,
+          "last_receipt": 84,
+          "seal": 85,
+          "active_sha256": "1feb42512b58f7c5bdc2808c2eb01e84af68bc7ce81c9271597b85b87a560786",
+          "local_sha256": "c7aac06953ca16ba1f83ee4d9a3824addd2e4f72ecd0a593c4fdc130df8cf38e"
+        },
+        "all_prefix_rows_at_stop": 18895
+      },
+      "15": {
+        "hop_histogram": [
+          1,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          20,
+          23,
+          25,
+          28,
+          30,
+          33,
+          35,
+          38,
+          38,
+          41,
+          41,
+          44,
+          44,
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          43,
+          43,
+          40,
+          40,
+          35,
+          35,
+          32,
+          30,
+          27,
+          23,
+          20,
+          16,
+          13,
+          11,
+          7,
+          4,
+          1
+        ],
+        "receipt": {
+          "receiver": 15,
+          "first": 0,
+          "last_repair": 37,
+          "last_receipt": 81,
+          "seal": 82,
+          "active_sha256": "1feb42512b58f7c5bdc2808c2eb01e84af68bc7ce81c9271597b85b87a560786",
+          "local_sha256": "fb077d96a2bfc8611f8e72d618369a498bf893078b215d501d7274b2921b17a5"
+        },
+        "all_prefix_rows_at_stop": 20053
+      }
+    },
+    "distance_sha256": "87ed737a1289dae0ac1faddfa91b65b9bb1bdfc791de542051c4c087d1d3d4ac",
+    "hop_histogram": [
+      1280,
+      3840,
+      7680,
+      11460,
+      15240,
+      18900,
+      22560,
+      26040,
+      29520,
+      32760,
+      36000,
+      38940,
+      41880,
+      44460,
+      47040,
+      49200,
+      51360,
+      53040,
+      54660,
+      55860,
+      56940,
+      57660,
+      58200,
+      58440,
+      58380,
+      58080,
+      57420,
+      56580,
+      55320,
+      53940,
+      52020,
+      50040,
+      47460,
+      44880,
+      41760,
+      38520,
+      34620,
+      30720,
+      26100,
+      21360,
+      15720,
+      10200,
+      6000,
+      3440,
+      1800,
+      780,
+      240,
+      60
+    ],
+    "dual_hops": 4,
+    "prefix": {
+      "vertices": 48640,
+      "prefix_edges": 189440,
+      "comparable": 286235720,
+      "incomparable": 896664760,
+      "all_pairs": 1182900480,
+      "service_barrier_comparable": 1151795200,
+      "service_barrier_incomparable": 31105280
+    },
+    "repairs_only": {
+      "vertices": 47360,
+      "prefix_edges": 184320,
+      "comparable": 260549880,
+      "incomparable": 860911240,
+      "all_pairs": 1121461120,
+      "service_barrier_comparable": 1091174400,
+      "service_barrier_incomparable": 30286720
+    },
+    "crossing_paths": {
+      "source": [
+        166,
+        163
+      ],
+      "relay": [
+        415,
+        408
+      ],
+      "two_step_paths": [
+        [
+          166,
+          46,
+          415,
+          0.01993760552020502
+        ],
+        [
+          166,
+          406,
+          415,
+          0.01949196375552666
+        ],
+        [
+          166,
+          406,
+          408,
+          -0.01949196375552666
+        ],
+        [
+          163,
+          406,
+          415,
+          -0.01949196375552666
+        ],
+        [
+          163,
+          43,
+          408,
+          0.01993760552020502
+        ],
+        [
+          163,
+          406,
+          408,
+          0.01949196375552666
+        ]
+      ],
+      "rate_response": [
+        0.0,
+        0.0,
+        0.03987521104041004,
+        0.1080108814190785
+      ]
+    },
+    "delay": 0,
+    "signed_links": [
+      [
+        0,
+        5,
+        15,
+        9,
+        -1
+      ],
+      [
+        15,
+        9,
+        0,
+        13,
+        -1
+      ],
+      [
+        0,
+        13,
+        15,
+        17,
+        1
+      ],
+      [
+        15,
+        17,
+        0,
+        21,
+        -1
+      ],
+      [
+        0,
+        21,
+        15,
+        25,
+        1
+      ],
+      [
+        15,
+        25,
+        0,
+        29,
+        -1
+      ],
+      [
+        0,
+        29,
+        15,
+        33,
+        1
+      ],
+      [
+        15,
+        33,
+        0,
+        37,
+        1
+      ]
+    ],
+    "trigger_additions": 0,
+    "passive_threshold": 8192.0,
+    "passive_links": [
+      [
+        0,
+        5,
+        15,
+        8
+      ],
+      [
+        15,
+        9,
+        0,
+        12
+      ],
+      [
+        0,
+        13,
+        15,
+        16
+      ],
+      [
+        15,
+        17,
+        0,
+        20
+      ],
+      [
+        0,
+        21,
+        15,
+        24
+      ],
+      [
+        15,
+        25,
+        0,
+        28
+      ],
+      [
+        0,
+        29,
+        15,
+        32
+      ],
+      [
+        15,
+        33,
+        0,
+        36
+      ]
+    ],
+    "passive_added_comparabilities": [
+      1690,
+      1110,
+      2804,
+      2890,
+      2070,
+      2342,
+      444,
+      678
+    ],
+    "predicted_signed_contrast": [
+      0.0,
+      0.0,
+      10453.047322977249,
+      28314.404498722914
+    ],
+    "measured_signed_contrasts": [
+      [
+        -0.0,
+        -0.0,
+        10453.04732297725,
+        28314.404498722917
+      ],
+      [
+        -0.0,
+        -0.0,
+        10453.047322977276,
+        28314.40449872287
+      ],
+      [
+        0.0,
+        0.0,
+        10453.047322977218,
+        28314.404498722928
+      ],
+      [
+        -0.0,
+        -0.0,
+        10453.047322977218,
+        28314.40449872287
+      ],
+      [
+        0.0,
+        0.0,
+        10453.047322977218,
+        28314.4044987229
+      ],
+      [
+        -0.0,
+        -0.0,
+        10453.047322977218,
+        28314.404498722928
+      ],
+      [
+        0.0,
+        0.0,
+        10453.047322977218,
+        28314.404498722928
+      ],
+      [
+        0.0,
+        0.0,
+        10453.047322977334,
+        28314.4044987229
+      ]
+    ]
+  },
+  "duplex": {
+    "passes": 195,
+    "allocation": "8ccf92852cba00426e79c74c43c98b10c9a05ad464b23c9932faac2ec004530b",
+    "views": {
+      "0": {
+        "hop_histogram": [
+          1,
+          3,
+          6,
+          8,
+          11,
+          13,
+          16,
+          18,
+          21,
+          23,
+          26,
+          28,
+          31,
+          33,
+          36,
+          38,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          41,
+          38,
+          36,
+          33,
+          31,
+          28,
+          26,
+          23,
+          21,
+          18,
+          16,
+          13,
+          11,
+          8,
+          6,
+          3,
+          1
+        ],
+        "receipt": {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 195,
+          "last_receipt": 242,
+          "seal": 243,
+          "active_sha256": "39792a541edb9381cd08f7cbdfab74c8dc76b66a294cc49c0ce2c33b6047a355",
+          "local_sha256": "385fc562f166550647ced15da6edec803cfd78941b1009f2f7ec418e9f65f75c"
+        },
+        "all_prefix_rows_at_stop": 220800
+      },
+      "15": {
+        "hop_histogram": [
+          1,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          20,
+          23,
+          25,
+          28,
+          30,
+          33,
+          35,
+          38,
+          38,
+          41,
+          41,
+          44,
+          44,
+          45,
+          45,
+          45,
+          45,
+          44,
+          44,
+          44,
+          44,
+          43,
+          43,
+          40,
+          40,
+          35,
+          35,
+          32,
+          30,
+          27,
+          23,
+          20,
+          16,
+          13,
+          11,
+          7,
+          4,
+          1
+        ],
+        "receipt": {
+          "receiver": 15,
+          "first": 0,
+          "last_repair": 195,
+          "last_receipt": 239,
+          "seal": 240,
+          "active_sha256": "39792a541edb9381cd08f7cbdfab74c8dc76b66a294cc49c0ce2c33b6047a355",
+          "local_sha256": "f717cf64df2cd461a628201cae210ab4d526f29d03c079da49cee4de2e818e8c"
+        },
+        "all_prefix_rows_at_stop": 222164
+      }
+    },
+    "distance_sha256": "87ed737a1289dae0ac1faddfa91b65b9bb1bdfc791de542051c4c087d1d3d4ac",
+    "hop_histogram": [
+      1280,
+      3840,
+      7680,
+      11460,
+      15240,
+      18900,
+      22560,
+      26040,
+      29520,
+      32760,
+      36000,
+      38940,
+      41880,
+      44460,
+      47040,
+      49200,
+      51360,
+      53040,
+      54660,
+      55860,
+      56940,
+      57660,
+      58200,
+      58440,
+      58380,
+      58080,
+      57420,
+      56580,
+      55320,
+      53940,
+      52020,
+      50040,
+      47460,
+      44880,
+      41760,
+      38520,
+      34620,
+      30720,
+      26100,
+      21360,
+      15720,
+      10200,
+      6000,
+      3440,
+      1800,
+      780,
+      240,
+      60
+    ],
+    "dual_hops": 4,
+    "prefix": {
+      "vertices": 250880,
+      "prefix_edges": 998400,
+      "comparable": 24902065260,
+      "incomparable": 6568196500,
+      "all_pairs": 31470261760,
+      "service_barrier_comparable": 31309824000,
+      "service_barrier_incomparable": 160437760
+    },
+    "repairs_only": {
+      "vertices": 249600,
+      "prefix_edges": 993280,
+      "comparable": 24617655540,
+      "incomparable": 6532299660,
+      "all_pairs": 31149955200,
+      "service_barrier_comparable": 30990336000,
+      "service_barrier_incomparable": 159619200
+    },
+    "crossing_paths": {
+      "source": [
+        166,
+        163
+      ],
+      "relay": [
+        415,
+        408
+      ],
+      "two_step_paths": [
+        [
+          166,
+          46,
+          415,
+          0.01993760552020502
+        ],
+        [
+          166,
+          406,
+          415,
+          0.01949196375552666
+        ],
+        [
+          166,
+          406,
+          408,
+          -0.01949196375552666
+        ],
+        [
+          163,
+          406,
+          415,
+          -0.01949196375552666
+        ],
+        [
+          163,
+          43,
+          408,
+          0.01993760552020502
+        ],
+        [
+          163,
+          406,
+          408,
+          0.01949196375552666
+        ]
+      ],
+      "rate_response": [
+        0.0,
+        0.0,
+        0.03987521104041004,
+        0.1080108814190785
+      ]
+    },
+    "delay": 158,
+    "signed_links": [
+      [
+        0,
+        163,
+        15,
+        167,
+        1
+      ],
+      [
+        15,
+        167,
+        0,
+        171,
+        -1
+      ],
+      [
+        0,
+        171,
+        15,
+        175,
+        -1
+      ],
+      [
+        15,
+        175,
+        0,
+        179,
+        1
+      ],
+      [
+        0,
+        179,
+        15,
+        183,
+        1
+      ],
+      [
+        15,
+        183,
+        0,
+        187,
+        1
+      ],
+      [
+        0,
+        187,
+        15,
+        191,
+        -1
+      ],
+      [
+        15,
+        191,
+        0,
+        195,
+        1
+      ]
+    ],
+    "trigger_additions": 0,
+    "passive_threshold": 8192.0,
+    "passive_links": [
+      [
+        0,
+        163,
+        15,
+        166
+      ],
+      [
+        15,
+        167,
+        0,
+        170
+      ],
+      [
+        0,
+        171,
+        15,
+        174
+      ],
+      [
+        15,
+        175,
+        0,
+        178
+      ],
+      [
+        0,
+        179,
+        15,
+        182
+      ],
+      [
+        15,
+        183,
+        0,
+        186
+      ],
+      [
+        0,
+        187,
+        15,
+        190
+      ],
+      [
+        15,
+        191,
+        0,
+        194
+      ]
+    ],
+    "passive_added_comparabilities": [
+      4548,
+      4893,
+      3770,
+      4721,
+      2070,
+      2931,
+      444,
+      795
+    ],
+    "predicted_signed_contrast": [
+      0.0,
+      0.0,
+      10453.047322977249,
+      28314.404498722914
+    ],
+    "measured_signed_contrasts": []
+  }
+}
