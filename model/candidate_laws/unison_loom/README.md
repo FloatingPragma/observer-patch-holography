@@ -196,6 +196,17 @@ the moving source with a separate electric meter. The
 field contribution. The source does work even when no
 pair disappears. A constant rest energy remains unresolved.
 
+## Does a charge carry a clock?
+
+On the first write, 207 hands carried by surviving charges
+resolve a nonzero phase. The [comparison with the field
+interval](CHARGE_CLOCK.md) leaves both response coefficients
+free. Through 24 writes the calibrated hand signs distinguish
+a turn per write from an equal turn on every crossing. A
+common rate still fits charges and singles. The records
+leave the timing within each write, elapsed proper time
+and a charge-specific rest energy open.
+
 ## Can a sender identify a reply?
 
 **Yes for a load transfer.** On L2-7093 home 0 recorded a
