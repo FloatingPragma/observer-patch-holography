@@ -12,6 +12,7 @@ from ...reader import Band
 from ..hole import detect
 from ..law import Law, hopping
 from ..selection import transport_bounds
+from .balanced import curved_error
 from .flat import surface
 from .flight import predict
 from .law import ANGLE, MEAN, ORDER, Gauge, charges
@@ -134,3 +135,4 @@ def test_three_link_reduction():
     ref = expm(-1j*duration*b) @ initial[:4]
     diff = np.linalg.norm(out[1::2])**2 - np.linalg.norm(ref[1::2])**2
     assert 1e-12 < abs(diff) <= result.receiving_error(kappa*MEAN*sqrt(3/2), 0, duration)
+    assert abs(diff) <= curved_error(height, kappa*MEAN*sqrt(3/2), 0, duration)

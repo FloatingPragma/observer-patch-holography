@@ -47,7 +47,7 @@ def predict(t, b, shift, elapsed):
         raise ValueError("Need a positive mixing bound and a calibrated interval")
     mass = sum(shift)/2
     duration = sum(elapsed)/2
-    centre = probabilities(t, b, mass, duration)
+    centre = probabilities(t, b, mass, duration, samples=80 if duration <= 9 else 128)
     dm = (shift.high-shift.low)/2
     dt = (elapsed.high-elapsed.low)/2
     top = sqrt(shift.low**2+b)

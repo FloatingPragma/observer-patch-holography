@@ -28,6 +28,9 @@ the signed charge and the persistence of a moving deficit.
 In the [neutral release](polarization/gauged/BALANCED.md) all four
 deficits can move. Two neutral sectors isolate the weak contribution
 to the energy cost without a stationary charge at the source.
+In the [three-clock comparison](polarization/gauged/timing/README.md)
+the fifth component times the release. Each home changes its own
+appointment. The three clocks can run at different rates.
 
 This is an experimental law alongside [Reciprocal Seam v5](../reciprocal_seam_v5/README.md).
 The results below are finite implications and calculated outcome probabilities.

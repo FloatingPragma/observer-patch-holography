@@ -19,6 +19,9 @@ field prices and releases a missing occupation. It gives a persistent
 energy band and predicts what two other homes can read on each sphere.
 The [neutral release](BALANCED.md) removes the stationary charge and
 tests whether the two kinds of deficit must travel together.
+The [three-clock comparison](timing/README.md) withholds the
+local tick lengths and the delays. A neutral fifth component
+times the release without carrying any link charge.
 
 These are finite implications and calculated probabilities. The
 [report](__main__.py) gives the SHA-256 of each wiring archive from
@@ -450,9 +453,10 @@ whole sphere.
 
 ## 2b · Remaining comparisons
 
-The receiving home helps make a controlled comparison with observer
-0. Its independent clock and a shared range do not follow from these
-gates. The conversion bit has a declared rate. The [controlled
+Three homes can compare their tick lengths by shifting their
+appointments. The [comparison](timing/README.md) assumes stable
+rates and repeated exposures. A shared range and an independent
+proper-time calibration remain open. The [controlled
 release](MOTION.md) transfers the earlier motion test in a specified
 range of field prices. A field can still bind matter to the stationary
 reference over a larger range. The neutral signal can also come from
