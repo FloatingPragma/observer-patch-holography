@@ -12,32 +12,47 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
-## Tout commence par l’hypothèse d’autosimulation
+## Tout commence par le principe de clôture
 
-L’équation fondamentale d’OPH est l’autoréférence :
+Le principe de clôture est l’équation fondamentale d’OPH, une équation d’autoréférence :
 
-<p align="center"><b>T(U) = U</b></p>
+<p align="center"><b>T(𝔘) = R(D(𝔘)) ≅ 𝔘</b></p>
 
-Ici, U est une histoire complète, tout ce que ses observateurs enregistrent jamais,
-et T(U) est l’histoire qui résulte quand ces observateurs lisent la spécification de
-leur monde, le construisent et le laissent tourner. L’égalité signifie qu’aucun
-observateur ne peut distinguer les deux. De façon informelle, l’équation dit : « Je
-m’explique moi-même. » Notre hypothèse : tout ce qui peut rendre compte de sa propre
-existence de façon cohérente existe. Toute description mathématique cohérente qui
-résout cette équation est un tel univers. Il n’a besoin ni de dehors, ni de cause
-première, ni de personne pour le lancer. Notre Univers se donne l’existence en se
-lisant. On peut le décrire comme une boucle étrange mathématique hors du temps, ou
-comme le processus qui répond à une seule question : à quoi ressemble un univers
-cohérent qui se crée lui-même ?
+Ici, 𝔘 est une histoire complète, tout ce qui s’y produit jamais, observateurs et
+registres compris. D(𝔘) est la description de ses règles et de sa taille que les
+observateurs de 𝔘 peuvent retrouver à partir de leurs propres registres, et R prend
+cette description, fait construire la machine à l’intérieur de 𝔘 et la fait tourner.
+Le signe ≅ dit que cette exécution et 𝔘 s’accordent sur tout ce que les observateurs
+peuvent lire, et sur la façon dont ces lectures répondent à une intervention. De
+façon informelle, l’équation dit : « Je m’explique moi-même. » Notre hypothèse :
+tout ce qui peut rendre compte de sa propre existence de façon cohérente existe.
+Toute description mathématique cohérente qui résout cette équation est un tel
+univers. Il n’a besoin ni de dehors, ni de cause première, ni de personne pour le
+lancer. Notre Univers se donne l’existence en se lisant. On peut le décrire comme
+une boucle étrange mathématique hors du temps, ou comme le processus qui répond à
+une seule question : à quoi ressemble un univers cohérent qui se crée lui-même ?
 
 Pour se donner l’existence, l’Univers doit faire naître des observateurs qui font la
 rétro-ingénierie de ses spécifications fondamentales, puis construisent le substrat
 sur lequel il s’exécute. Tout ce que les habitants d’un univers peuvent retrouver par
 rétro-ingénierie a donc le droit de faire partie de ses spécifications. OPH n’a pas à
-démontrer que l’une d’elles est unique ou dérivée de premiers principes. Elle doit
-seulement démontrer qu’une architecture simple, qui exécute une seule règle de
-réparation fixe, peut créer un univers que les observateurs qui l’habitent ne peuvent
-distinguer du nôtre.
+démontrer que l’une d’elles est unique ou dérivée de premiers principes. Sa mission
+est de démontrer trois choses sur une architecture simple qui exécute une seule règle
+de réparation fixe.
+
+1. **Aucune contradiction.** Son explication ne recèle aucune contradiction logique.
+   La boucle se referme sur un point fixe construit explicitement et vérifié par
+   machine, et une théorie qui a un modèle ne contient aucune contradiction.
+2. **Entièrement close.** L’explication n’a besoin de rien hors d’elle-même. Chaque
+   partie de la spécification est quelque chose que ses propres observateurs peuvent
+   retrouver dans leurs registres, et chaque élément de la réalité physique a un
+   correspondant dans la théorie, au sens
+   qu’[Einstein, Podolsky et Rosen](https://doi.org/10.1103/PhysRev.47.777) ont
+   donné au mot complet en 1935.
+3. **Indiscernable dans chaque détail.** Pour les observateurs qui l’habitent,
+   l’univers qu’elle crée doit être indiscernable du nôtre dans chaque détail. Chaque
+   valeur qu’elle donne doit concorder avec la mesure, et les nouvelles prédictions
+   sont [figées](docs/FROZEN_PREDICTION_LADDER.md) avant d’être testées.
 
 OPH ne démontre donc aucune unicité. L’architecture du simulateur et sa taille sont
 conçues pour qu’une seule règle fixe reproduise exactement notre Univers. La cellule
@@ -61,8 +76,8 @@ au regard de la logique mathématique rigoureuse, des théorèmes vérifiés par
 de la preuve par simulation, de la logique pure et de la complétude.** C’est toute
 la revendication, et les mathématiques en soutiennent chaque partie.
 
-Partez de
-l’[hypothèse d’autosimulation](#tout-commence-par-lhypothèse-dautosimulation) :
+Partez du
+[principe de clôture](#tout-commence-par-le-principe-de-clôture) :
 tout ce qui peut rendre compte de sa propre existence de façon cohérente existe.
 Notre solution est une sphère de cellules qui part d’un état uniformément aléatoire,
 et chaque cellule y exécute une seule règle de réparation locale fixe. Les
@@ -85,8 +100,8 @@ vérifiées par machine.
 - **Preuve par simulation.** Une seule loi locale fixe s’exécute, et les registres de
   ses observateurs déchargent les prémisses dont les théorèmes ont besoin. Chacun peut
   les relancer. [À exécuter](#à-exécuter) · [Expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Logique pure.** La seule exigence est l’hypothèse d’autosimulation : un univers
-  qui se crée lui-même sans contradiction, T(U) = U. Une fois donnés la cellule et sa loi, les règles
+- **Logique pure.** La seule exigence est le principe de clôture : un univers
+  qui se crée lui-même sans contradiction, T(𝔘) = 𝔘. Une fois donnés la cellule et sa loi, les règles
   quantiques, les forces et la géométrie que les observateurs enregistrent en
   découlent par démonstration. [La base](docs/BASIS.md)
 - **Complétude.** Une seule loi porte la chaîne qui va d’un écran aléatoire aux
@@ -280,7 +295,7 @@ en dessous ne change jamais. Les motifs, si.
 
 ### 5. L’Univers se donne l’existence en se lisant
 
-Voici l’[hypothèse d’autosimulation](#tout-commence-par-lhypothèse-dautosimulation)
+Voici le [principe de clôture](#tout-commence-par-le-principe-de-clôture)
 à l’œuvre. Retrouvez les règles d’un univers à partir de ses propres registres,
 construisez la machine qui les exécute, et vous obtenez le même univers, bâtisseurs
 compris.

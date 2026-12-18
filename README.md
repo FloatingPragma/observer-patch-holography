@@ -12,18 +12,20 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
-## Everything starts with the self-simulation hypothesis
+## Everything starts with the closure principle
 
-The basic equation of OPH is self-reference:
+The closure principle is the basic equation of OPH, an equation of self-reference:
 
-<p align="center"><b>T(U) = U</b></p>
+<p align="center"><b>T(𝔘) = R(D(𝔘)) ≅ 𝔘</b></p>
 
-Here U is a complete history, everything that observers in it ever record, and
-T(U) is the history that results when those observers read off the specification
-of their world, build it and let it run. The equality means that no observer can
-tell the two apart. Informally the equation says: "I explain myself." Our
-hypothesis: anything that can consistently account for its own existence exists.
-Every consistent mathematical description that solves this equation is such a
+Here 𝔘 is a complete history, everything that ever happens in it, observers and
+their records included. D(𝔘) is the account of its rules and size that observers
+inside 𝔘 can recover from their own records, and R takes that account, has the
+machine built inside 𝔘 and runs it. The sign ≅ says that the run and 𝔘 agree in
+everything observers can read, and in how those readings answer to an
+intervention. Informally the equation says: "I explain myself." Our hypothesis:
+anything that can consistently account for its own existence exists. Every
+consistent mathematical description that solves this equation is such a
 universe. It needs no outside, no first cause and nobody to start it. Our
 Universe reads itself into existence. It can be described as a timeless
 mathematical strange loop, or as the process of answering one question: what is
@@ -33,9 +35,22 @@ To bring itself into existence, the Universe must evolve observers who reverse
 engineer its fundamental specifications and then build the substrate that it
 runs on. So everything that the inhabitants of a universe can reverse engineer
 is allowed to be part of its specifications. OPH does not need to prove that any
-of them is unique or derived from first principles. It needs to prove only that
-a simple architecture running one fixed repair rule can create a universe that,
-to the observers who inhabit it, is indistinguishable from ours.
+of them is unique or derived from first principles. Its mission is to prove
+three things about a simple architecture that runs one fixed repair rule.
+
+1. **No contradiction.** Its explanation harbours no logical contradiction. The
+   loop closes at a fixed point that is constructed explicitly and checked by
+   machine, and a theory with a model contains no contradiction.
+2. **Fully closed.** The explanation needs nothing outside itself. Every part of
+   the specification is something its own observers can recover from their
+   records, and every element of physical reality has a counterpart in the
+   theory, in the sense that
+   [Einstein, Podolsky and Rosen](https://doi.org/10.1103/PhysRev.47.777) gave
+   the word complete in 1935.
+3. **Indistinguishable in every detail.** To the observers who inhabit it, the
+   universe it creates must be indistinguishable from ours in every detail.
+   Every value it gives must agree with measurement, and new predictions are
+   [frozen](docs/FROZEN_PREDICTION_LADDER.md) before they are tested.
 
 So OPH proves no uniqueness. The architecture of the simulator and its size are
 designed so that one fixed rule reproduces exactly our Universe. The icosahedral
@@ -59,7 +74,7 @@ by simulation, pure logic and completeness.** That is the whole claim, and
 mathematics backs every part of it.
 
 Start from the
-[self-simulation hypothesis](#everything-starts-with-the-self-simulation-hypothesis):
+[closure principle](#everything-starts-with-the-closure-principle):
 anything that can consistently account for its own existence exists. Our
 solution is a sphere of cells that begins in a uniformly random state, and every
 cell runs one fixed local repair rule. The observers who remain share one
@@ -81,8 +96,8 @@ by machine.
 - **Proof by simulation.** One fixed local law runs, and the records of its
   observers discharge the premises the theorems need. Anyone can rerun them.
   [Run it](#run-it) · [Experiments](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Pure logic.** The one requirement is the self-simulation hypothesis: a
-  universe that creates itself without contradiction, T(U) = U. Given the cell and its law,
+- **Pure logic.** The one requirement is the closure principle: a
+  universe that creates itself without contradiction, T(𝔘) = 𝔘. Given the cell and its law,
   the quantum rules, the forces and the geometry that observers record follow
   from them by proof. [The basis](docs/BASIS.md)
 - **Completeness.** One law carries the chain from a random screen to quantum
@@ -262,7 +277,7 @@ never changes. The patterns do.
 ### 5. The Universe reads itself into existence
 
 This is the
-[self-simulation hypothesis](#everything-starts-with-the-self-simulation-hypothesis)
+[closure principle](#everything-starts-with-the-closure-principle)
 at work. Recover the rules of a universe from its own records, build the machine
 that runs them, and you get the same universe, builders included.
 
