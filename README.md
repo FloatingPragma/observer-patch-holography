@@ -47,23 +47,34 @@ by machine.
   records, the forces of the Standard Model, lasting excitations, a shared
   spacetime with gravity and the cosmological constant.
 
-**Our stance.** OPH proves no uniqueness. The architecture of the simulator and
-its size are designed so that one fixed rule reproduces exactly our Universe.
-The icosahedral cell with twelve ports is one such design choice. The size of
-the sphere is another: split 202 times, the sphere holds 20 × 4²⁰² ≈ 8.3 × 10¹²²
-cells and 4.86 × 10¹²² bits, and the holographic universe that emerges in it
-matches ours in size, age, cosmological constant and expansion rate, with a
-horizon 17.7 billion light-years away, an age of 13.92 billion years with the
-measured share of matter (Planck: 13.8), a cosmological constant 1.7% below the
-Planck value and an expansion rate of 66.79 km/s/Mpc (Planck: 67.4 ± 0.5). Level
-201 gives a universe half as large and half as old, expanding at 133.6 km/s/Mpc,
-and level 203 one twice as large and twice as old, at 33.4 km/s/Mpc. From these
-observations we conclude that we inhabit the level 202 sphere.
+**Our stance.** The basic equation of OPH is self-reference, T(U) = U.
+Informally it says: "I explain myself." Our hypothesis is that every consistent
+mathematical description that solves this equation is a universe that exists.
+Our Universe reads itself into existence. It can be described as a timeless
+mathematical strange loop, or as the process of answering one question: what is
+a consistent self-creating universe like?
 
-OPH sets out to show a simulation architecture whose observers experience the
-same Universe that humans do. We, the observers, reverse engineer the
-specifications of the Universe we inhabit, and we do not prove that these
-specifications are unique or necessary from first principles.
+Our stance follows from this hypothesis. To bring itself into existence, the
+Universe must evolve observers who reverse engineer its fundamental
+specifications and then build the substrate that it runs on. So OPH does not
+need to prove that any of its specifications are unique or derived from first
+principles. It needs to prove only that a simple architecture running one fixed
+repair rule can create a universe that, to the observers who inhabit it, is
+indistinguishable from ours.
+
+So OPH proves no uniqueness. The architecture of the simulator and its size are
+designed so that one fixed rule reproduces exactly our Universe. The icosahedral
+cell with twelve ports is one such design choice, and its faithful answers form
+exactly the algebra of the forces of the Standard Model. The size of the sphere
+is another: split 202 times, the sphere holds 20 × 4²⁰² ≈ 8.3 × 10¹²² cells and
+4.86 × 10¹²² bits, and the holographic universe that emerges in it matches ours
+in size, age, cosmological constant and expansion rate, with a horizon 17.7
+billion light-years away, an age of 13.92 billion years with the measured share
+of matter (Planck: 13.8), a cosmological constant 1.7% below the Planck value
+and an expansion rate of 66.79 km/s/Mpc (Planck: 67.4 ± 0.5). Level 201 gives a
+universe half as large and half as old, expanding at 133.6 km/s/Mpc, and level
+203 one twice as large and twice as old, at 33.4 km/s/Mpc. From these
+observations we conclude that we inhabit the level 202 sphere.
 
 Where the case is weaker, we say so.
 

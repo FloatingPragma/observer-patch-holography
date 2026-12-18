@@ -47,24 +47,35 @@ seule règle exécutable, avec des preuves vérifiées par machine.
   registres quantiques, aux forces du Modèle standard, aux excitations durables, à
   l’espace-temps partagé avec gravitation et à la constante cosmologique.
 
-**Notre position.** OPH ne démontre aucune unicité. L’architecture du simulateur et
-sa taille sont conçues pour qu’une seule règle fixe reproduise exactement notre
-Univers. La cellule icosaédrique à douze ports est l’un de ces choix. La taille de la
-sphère en est un autre : divisée 202 fois, la sphère compte 20 × 4²⁰² ≈ 8,3 × 10¹²²
-cellules et 4,86 × 10¹²² bits, et l’univers holographique qui y émerge correspond au
-nôtre par la taille, l’âge, la constante cosmologique et le taux d’expansion, avec un
-horizon à 17,7 milliards d’années-lumière, un âge de 13,92 milliards d’années avec la
-part de matière mesurée (Planck : 13,8), une constante cosmologique 1,7 % sous la
-valeur de Planck et un taux d’expansion de 66,79 km/s/Mpc (Planck : 67,4 ± 0,5). Le
-niveau 201 donne un univers deux fois plus petit et deux fois plus jeune, en expansion
-à 133,6 km/s/Mpc, et le niveau 203 un univers deux fois plus grand et deux fois plus
+**Notre position.** L’équation de base d’OPH est l’autoréférence, T(U) = U. Elle
+dit, de façon informelle : « Je m’explique moi-même. » Notre hypothèse est que toute
+description mathématique cohérente qui résout cette équation est un univers qui
+existe. Notre Univers se donne l’existence en se lisant. On peut le décrire comme
+une boucle étrange mathématique hors du temps, ou comme le processus qui répond à une
+seule question : à quoi ressemble un univers cohérent qui se crée lui-même ?
+
+Notre position découle de cette hypothèse. Pour se donner l’existence, l’Univers doit
+faire naître des observateurs qui font la rétro-ingénierie de ses spécifications
+fondamentales, puis construisent le substrat sur lequel il s’exécute. OPH n’a donc
+pas à démontrer que ses spécifications sont uniques ou dérivées de premiers
+principes. Elle doit seulement démontrer qu’une architecture simple, qui exécute une
+seule règle de réparation fixe, peut créer un univers que les observateurs qui
+l’habitent ne peuvent distinguer du nôtre.
+
+OPH ne démontre donc aucune unicité. L’architecture du simulateur et sa taille sont
+conçues pour qu’une seule règle fixe reproduise exactement notre Univers. La cellule
+icosaédrique à douze ports est l’un de ces choix, et ses réponses fidèles forment
+exactement l’algèbre des forces du Modèle standard. La taille de la sphère en est un
+autre : divisée 202 fois, la sphère compte 20 × 4²⁰² ≈ 8,3 × 10¹²² cellules et
+4,86 × 10¹²² bits, et l’univers holographique qui y émerge correspond au nôtre par la
+taille, l’âge, la constante cosmologique et le taux d’expansion, avec un horizon à
+17,7 milliards d’années-lumière, un âge de 13,92 milliards d’années avec la part de
+matière mesurée (Planck : 13,8), une constante cosmologique 1,7 % sous la valeur de
+Planck et un taux d’expansion de 66,79 km/s/Mpc (Planck : 67,4 ± 0,5). Le niveau 201
+donne un univers deux fois plus petit et deux fois plus jeune, en expansion à
+133,6 km/s/Mpc, et le niveau 203 un univers deux fois plus grand et deux fois plus
 vieux, à 33,4 km/s/Mpc. De ces observations nous concluons que nous habitons la
 sphère de niveau 202.
-
-OPH cherche à montrer une architecture de simulation dont les observateurs vivent le
-même Univers que les humains. Nous, observateurs, faisons la rétro-ingénierie des
-spécifications de l’Univers que nous habitons, et nous ne démontrons pas que ces
-spécifications sont uniques ni nécessaires à partir de premiers principes.
 
 Là où le dossier est plus faible, nous le disons.
 
