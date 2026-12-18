@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom · When two hands cross</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:36px 19px;max-width:940px;background:#f8f6f0;color:#172e35;font:16px/1.45 system-ui}
+h1,h2,p{margin:0 0 .56em} h1{font:clamp(33px,5vw,50px) Georgia,serif;margin:8px 0 15px}
+h2{font:26px Georgia,serif} small{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:#316456}
+label{display:inline-block;font-weight:600} input,button,select{font:inherit;accent-color:#116e60}
+button,select{border:1px solid #acbcb7;border-radius:5px;background:white;color:inherit;max-width:100%;padding:6px 9px}
+button{cursor:pointer} button:hover{background:#e3ede9}
+section{margin-top:18px;border-top:1px solid #bdc9c5;padding-top:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin-top:9px}
+.box{padding:17px;border-radius:9px;background:#deeae4}
+b{color:#0e5c51}
+.rail{display:grid;grid-template-columns:1fr 1fr 1fr;text-align:center;background:#edece6;color:#425658;border-radius:5px;margin:6px 0 15px;overflow:hidden}
+.rail div{padding:6px 2px;border-left:1px solid white}
+.rail .focus{background:#17695d;color:white}
+#record{font-size:19px;font-weight:650}
+#events{display:flex;flex-wrap:wrap;gap:9px;align-items:center}
+.meter{height:14px;background:white;margin:6px 0 14px;border-radius:3px;overflow:hidden}
+.meter div{background:#146b60;height:100%}#fast{background:#a74925}
+input[type=range]{width:100%;display:block;margin:10px 0}
+@media(max-width:640px){.grid{grid-template-columns:1fr;gap:12px}body{padding-top:16px}}
+</style>
+<header><small>Unison Loom / Clock readings</small><h1>When two hands cross</h1>
+<p>One home exchanges its clock hand at its first appointment. Its partner does so at its last. Explore 1,009 exchanges from four settled histories.</p>
+<div id="events"><select id="case" aria-label="History"></select><select id="entry" aria-label="Exchange"></select>
+<button id="home">Go to receiver 0</button></div></header>
+<section><div class="grid"><div>
+<h2 id="record"></h2><div id="slots"></div>
+<p id="fresh"></p><p>The order is recorded. Drawing equal thirds adds a timing assumption. When both hands travel within those slots, the first hand has at most two thirds of a period in a comoving chart.</p></div>
+<div class="box"><small>Forecast of this recorded sign</small>
+<p id="age"></p><label for="growth">Log growth per 1,000 periods <output id="rate"></output></label>
+<input id="growth" type="range" min="-1" max="1" step=".01" value="1">
+<p id="prob"></p><p>Both examples allow 78 unseen turns per period. The first adjusts the launch speed for one turn of clock loss per flight. The second freezes the launch speed. Both keep the initial distance calibration.</p>
+<p id="limits"></p></div></div></section>
+<section><small>Proposed measurement · absent from the archive</small>
+<h2>Could an earlier reading count the missing turns?</h2>
+<div class="grid"><div><p>Consider the reset of home 42 at write 66 on L2-8093. Imagine an independent timer that could interrupt its quiet delivery interval. Compare the probability of plus at a fraction of one period.</p>
+<label for="fraction">Fraction <output id="time"></output></label>
+<input id="fraction" type="range" min="0" max="1200" value="300">
+<button id="quarter">Quarter</button> <button id="third">Third</button> <button id="end">Whole</button></div>
+<div class="box"><span id="a"></span><div class="meter"><div id="slow"></div></div>
+<span id="b"></span><div class="meter"><div id="fast"></div></div>
+<p>All whole periods and thirds hide this difference. A separate calibrated timer would be needed to make this comparison.</p></div></div></section>
+<script>
+const data=LOOM_TIMING_ROWS,$=id=>document.getElementById(id),k=()=>$('case').value,percent=x=>(100*x).toFixed(2)+'%';
+function bars(){
+ const u=Number($('fraction').value)/1200;
+ $('time').textContent=u.toFixed(4);
+ for(const [i,name,n] of [['a','slow',0],['b','fast',78]]){
+  const w=percent(.5+.5*Math.cos((Math.PI/6+2*Math.PI*n)*u));
+  $(i).textContent=n+' extra turns · '+w;$(name).style.width=w
+ }
+}
+function draw(){
+ const [w,i,j,a,hit,z,x,y,t,fresh]=data[k()][Number($('entry').value)];
+ $('record').textContent='Home '+j+' recorded '+(hit?'plus':'minus')+' on write '+w;
+ $('slots').innerHTML=[i,j].map((q,r)=>'Home '+q+'<div class="rail">'+[1,2,3].map(n=>'<div class="'+(n===1+2*r?'focus':'')+'">'+(n===1+2*r?'Swap':n)+'</div>').join('')+'</div>').join('');
+ $('fresh').textContent=fresh?'Reversing the preceding split at '+j+' changes the load that '+i+' receives.':'The preceding split has an even total. Its comparison sign cannot change the allocation.';
+ $('age').textContent='Age from reset or preparation at '+i+' through this sign at '+j+' is '+a+' active period'+(a===1?'':'s')+'.';
+ const h=Number($('growth').value)/1000,lam=12/937;
+ $('rate').textContent=(h*1000).toFixed(2);
+ const loss=h?-Math.log1p(-h*lam*Math.exp(h*t))/(h*lam):1;
+ const f=v=>{const q=z+x*Math.cos(v)+y*Math.sin(v);return percent(hit?q:1-q)};
+ const u=a*Math.PI/6;
+ $('prob').innerHTML='Adjusted speed <b>'+f(u)+'</b><br>Fixed speed <b>'+f(u-2*Math.PI*loss)+'</b>';
+ $('limits').textContent=h<0?'For contraction the adjusted-speed phase is a reference. A complete placement was checked only for steady and expanding charts.':'The clock rate, bearings and launch procedure are supplied.';
+}
+function fill(go){
+ const sel=$('entry');sel.replaceChildren();
+ data[k()].forEach(([w,i,j],n)=>sel.add(new Option('Write '+w+' · '+i+' → '+j,n)));
+ if(go)sel.value=data[k()].findIndex(([w,i,j])=>j===0);
+ draw()
+}
+for(const key of Object.keys(data))$('case').add(new Option(key,key));
+$('home').onclick=()=>{$('case').value='L2-6093';fill(true)};
+$('case').onchange=()=>fill(false);$('entry').onchange=draw;$('growth').oninput=draw;$('fraction').oninput=bars;
+for(const [name,n] of [['quarter',300],['third',400],['end',1200]])$(name).onclick=()=>{$('fraction').value=n;bars()};
+fill(true);bars();
+</script></html>

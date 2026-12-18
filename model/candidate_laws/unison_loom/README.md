@@ -14,10 +14,14 @@ field evolution.
 
 ## What can each observer see?
 
-**Can a moving charge count its own turns?** The [load
-reports](../unison/CHARGE_MODES.md) alone admit no oscillating
-mode retaining half its amplitude through a full turn. This leaves
-the moving hand and electric readings available as distinct tests.
+**When can two travelling clocks exchange places?** Across
+1,009 [first-to-last exchanges](APPOINTMENT.md) the signs
+challenge three equal contact windows with one common
+frequency on its first turn. [Extra revolutions](APPOINTMENT_CHART.md)
+let free flights preserve all hand probabilities on both
+steady and expanding charts. With launch speeds held fixed,
+the signs [restrict the growth rate](APPOINTMENT_FLIGHT.md).
+[Replay the exchanges](APPOINTMENT.md#replay-an-exchange).
 
 **Does the clock run during final delivery?** Home 42 on
 L2-8093 [reads minus](SEAL.md) where a stopped ideal hand
@@ -45,6 +49,11 @@ series shows excess scatter. Two signed contributions give
 a [relative distance test](MOMENT_RANGE.md) under a supplied
 response. A common expansion remains invisible without an
 independent ruler. [Replay the skies](MOMENTS.md#replay-the-skies).
+
+**Can a moving charge count its own turns?** The [load
+reports](../unison/CHARGE_MODES.md) alone admit no oscillating
+mode retaining half its amplitude through a full turn. This leaves
+the moving hand and electric readings available as distinct tests.
 
 **How far apart could the same two partners have been?**
 On L2-6093, homes 313 and 318 record changes in both
@@ -640,4 +649,5 @@ lake env lean ../model/candidate_laws/unison_loom/LocalRate.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalOptical.lean
 lake env lean ../model/candidate_laws/unison_loom/Exchange.lean
 lake env lean ../model/candidate_laws/unison_loom/SealClock.lean
+lake env lean ../model/candidate_laws/unison_loom/Appointment.lean
 ~~~
