@@ -1,0 +1,7 @@
+# A single settlement with a quiet prefix and five returns
+
+**1, 2a, 2b.** The [first radar comparison](RADAR_PLAN.md) used a separate preparation for each pulse. The repeated phase assignments could hide nonrepeatability within a run. Keep all five trips in a single settlement and archive its entire versioned journal. Keep the full first 96 active passes unlaunched for the [joint detector comparison](FIELD.md) including the monopole. Choose 4804 because its 195 active passes accommodate the schedule within a 256-count budget. This allocation length is known. It is a new pulsing experiment on a known path.
+
+Home 0 launches the clock on opening 97. Relative to that opening as age zero send after ages 77, 81, 85, 89 and 93. The ordinary two home detectors of the [radar pilot](radar.py) remain armed. Once either crosses threshold, subtract at that same detector the tail following its first crossing in the 1804 calibration after 77, with no gain or timing fit. Thus later pings can be detected in residuals. Never subtract a template ahead of a crossing. On the last trial also rerun with the fifth reply muted. Keep missed and spurious events.
+
+Use the first and third pairs for the same [two-parameter forecasts](echo.py), then compare at the second, fourth and fifth. The second is interpolation. Report the proper time ambiguity. Preserve the uniform clock and narrower filter checks. The direct travelling signal, processing delay, apparent mirror distance and angular placement need separate interpretation.

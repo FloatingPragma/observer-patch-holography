@@ -34,7 +34,7 @@ def appointments(log):
     return visits, order, ind, sides, area
 
 
-def simulate(level=1, seed=None, *, receiver=None):
+def simulate(level=1, seed=None, *, receiver=None, meter=None):
     seed = 1801 + level if seed is None else seed
     rng = np.random.default_rng(seed)
     faces = sphere.sphere(level).tolist()
@@ -72,11 +72,16 @@ def simulate(level=1, seed=None, *, receiver=None):
     x, p = np.sqrt(1.5) * rng.normal(size=(2, len(area)))
     h = 1 / 3
     s = h / (level + 1)
+    root_weight = 1.0
+    if meter is not None:
+        if receiver is not None:
+            raise ValueError("the original forecaster needs the original meter")
+        area, root_weight, s = meter.open(log, sides)
     readings = {k: [] for k in ["lo", "hi", "rate", "close"]}
     journal = []
     while flags[-1] == 3:
         # Both ends measure the same directed difference at half the combined precision.
-        delta = memory.differences(x, sides, area)
+        delta = root_weight * memory.differences(x, sides, area)
         lo, hi = delta + np.sqrt(2 / s) * rng.normal(size=(2, edge_count))
         if np.any(lo == hi):
             raise ArithmeticError("unresolved comparator tie")
@@ -88,19 +93,30 @@ def simulate(level=1, seed=None, *, receiver=None):
         flux = np.empty(edge_count)
         flux[ind] = code // 3 % 3 - code // 27
         p += memory.divergence(
-            flux - h / 2 * delta + np.sqrt(s / 4) * rng.normal(size=edge_count),
+            root_weight
+            * (flux - h / 2 * delta + np.sqrt(s / 4) * rng.normal(size=edge_count)),
             sides,
             area,
         )
+        if meter is not None:
+            opening, impulse = meter.kick(x, p, len(journal) + 1, True)
         rate = p + rng.normal(size=len(p)) / np.sqrt(2 * s)
         x += h * p + np.sqrt(s / 2) * rng.normal(size=len(x))
-        delta = memory.differences(x, sides, area)
+        delta = root_weight * memory.differences(x, sides, area)
         close = delta + rng.normal(size=edge_count) / np.sqrt(s)
         p += memory.divergence(
-            -h / 2 * delta + np.sqrt(s / 4) * rng.normal(size=edge_count), sides, area
+            root_weight
+            * (-h / 2 * delta + np.sqrt(s / 4) * rng.normal(size=edge_count)),
+            sides,
+            area,
         )
+        if meter is not None:
+            final, _ = meter.kick(x, p, len(journal) + 1, False)
+            rate = np.column_stack((opening, rate, final, impulse))
         flag = stop_word()
         writes.repair(codes, lo, hi, rate, close, flag)
+        if meter is not None:
+            meter.commit_rate(rate[:, 1])
         journal.append(codes)
         for name, v in zip(readings, [lo, hi, rate, close]):
             readings[name].append(v)
@@ -123,7 +139,11 @@ def simulate(level=1, seed=None, *, receiver=None):
     log["last_pass_gain"] = sphere.last_pass_gain(log).tolist()
     sphere.verify(log)
     tape = {
-        k: np.asarray(v).reshape(passes, len(area) if k == "rate" else edge_count)
+        k: np.asarray(v).reshape(
+            (passes, len(area), 4)
+            if meter is not None and k == "rate"
+            else (passes, len(area) if k == "rate" else edge_count)
+        )
         for k, v in readings.items()
     }
     return log, tape, writes.finish()

@@ -33,7 +33,7 @@ def packets(log, tape, book):
         )
 
 
-def unpack(inbox):
+def unpack(inbox, *, corner_bundle=False):
     """Reconstruct all active prefixes solely from relayed packets."""
     items = sorted(inbox, key=lambda p: p["home"])
     n = len(items)
@@ -73,17 +73,26 @@ def unpack(inbox):
         raise ValueError("not a permutation")
     edges, weights, idx, _ = memory.chart(log)
     tape = {
-        k: np.full((T, len(weights) if k == "rate" else len(edges)), np.nan)
+        k: np.full(
+            (T, len(weights), 4)
+            if k == "rate" and corner_bundle
+            else (T, len(weights) if k == "rate" else len(edges)),
+            np.nan,
+        )
         for k in ("lo", "hi", "rate", "close")
     }
     for p in items:
         for k in tape:
             target = p["face"] if k == "rate" else idx[p["home"]]
             prev = tape[k][:, target]
+            if p[k].shape != prev.shape or not np.isfinite(p[k]).all():
+                raise ValueError("invalid packet column")
             if np.any(np.isfinite(prev) & (prev != p[k])):
                 raise ValueError("conflicting copies")
             tape[k][:, target] = p[k]
-    reader.verify(log, tape)
+    reader.verify(
+        log, dict(tape, rate=tape["rate"][:, :, 1]) if corner_bundle else tape
+    )
     hands = np.stack(column("hand"), axis=1)
     replay = versions.Versions(log, flags[0], hands)
     for t in range(T + 1):
@@ -105,8 +114,12 @@ def receive(level, who=0):
     log, tape = reader.read(level)
     with np.load(reader.ROOT / str(level) / "versions.npz") as f:
         book = dict(f)
+    return delivered(log, tape, book, who)
+
+
+def delivered(log, tape, book, who, *, corner_bundle=False):
     inbox, routes = delivery.receive(log, list(packets(log, tape, book)), who)
-    rec, data, hands, digest = unpack(inbox)
+    rec, data, hands, digest = unpack(inbox, corner_bundle=corner_bundle)
     T = rec["passes"]
     arrives = T + routes[-1][1]
     if arrives + 1 != book["seal"][who]:

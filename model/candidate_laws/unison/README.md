@@ -1,5 +1,7 @@
 # Unison
 
+**[Unison Arc](round_screen/README.md)** tests a round screen with one additional local comparison. On one fully settled sphere the same two receivers compare a quiet interval, a large measured pulse and five actual round trips. The [two-clock test](round_screen/NEIGHBOURS.md) leaves the physical calibration open. The results below refer to the original meter.
+
 **Observer 0 can predict a restricted class of later readings with a 2+1 wave model while repair is still running.** The new law supplies a coherent comparison mechanism and a clock. The data support a finite long-wave approximation on the supplied two-dimensional surface. They leave a classical description viable. No physical de Sitter reconstruction or proof for every possible observation follows.
 
 [Order, fields and clocks](EVIDENCE.md) · [Law and clock](SPEC.md) · [Forecasts and failures](INTERPRETATION.md) · [Conditional continuum proof](FIELD.md) · [Remaining premises](PREMISES.md)
