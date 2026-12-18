@@ -569,4 +569,5 @@ lake env lean ../model/candidate_laws/unison_loom/FourHomes.lean
 lake env lean ../model/candidate_laws/unison_loom/ElectricTrack.lean
 lake env lean ../model/candidate_laws/unison_loom/HandSource.lean
 lake env lean ../model/candidate_laws/unison_loom/RingMemory.lean
+lake env lean ../model/candidate_laws/unison_loom/DelayHorizon.lean
 ~~~
