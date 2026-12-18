@@ -1,5 +1,7 @@
 # The 96 reports before launch
 
+The [longer signal calibration](spectra/identification/RANGING.md) covers every repeat through its stop and tests the muted reply. It leaves the opening fluctuation test unchanged.
+
 **2a.** On the [five-trip settlement](records/series/) the first 96 passes allow a calibrated prediction of the subsequent fluctuations. All later drives, including replies, are registered. The prediction is close to that of a displaced vacuum on 25 modes. Its independent test on that very settlement is unusually low. Two repetitions pass the test. These are statements about one specified instrument. A classical linear process with the same noises gives identical pointer probabilities.
 
 [Reader](quiet.py) · [First results](quiet.json) · [Repeat plan](QUIET_PLAN.md) · [Trials](repeat.json) · [Tests](test_quiet.py)

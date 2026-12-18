@@ -21,6 +21,12 @@ The [signal test](FLIGHT.md) uses the separate pulse preparation.
 It bounds the angular range of every first crest directly from the
 private clock reports on those same histories.
 
+The [paired launches](IMPULSE.md) isolate a rate response on the same
+five levels. With that calibration, [material transfers and detector
+fluctuations](UNITS.md) separately set the scale of a step. Home 0 can
+also [locate a reply](RANGING.md) among all 1,920 edges on level 3
+and compare its clock with the responding home.
+
 ## 1 · What enters the comparison
 
 Use all 20 complete spheres of the [no-pulse preparation](../quiet.py).
@@ -30,7 +36,8 @@ The [archive reader](archive.py) checks both release manifests, binds
 the no-pulse load journal to the published run and checks all three
 input files. The two receivers check the overlapping copies, the load
 rule, the stop and their distinct seals. They agree on the active digest.
-Count each shared report once. Only the no-pulse readings enter the test.
+Count each shared report once. Only the no-pulse readings enter the
+two tests below.
 No subtraction of a matched pulse or reconstruction of private variables
 enters either reader.
 

@@ -1,5 +1,7 @@
 # Moving the relay changes when its reply reaches home 0
 
+The [single-receiver test](spectra/identification/RANGING.md) uses a separate calibration to identify the return in each live record without the disabled history. The raw crest and matched subtraction below retain their original definitions.
+
 **2a · Propagation and 2b · Matched returns.** One strong dipole launch per settlement gives five distinct travel times as the answering home changes. At the four held placements, the earlier angular calibration misses the average one-way marker by **1.23 writes RMS**. A fixed delay taken from home 15 misses by **11.29 writes RMS**. The relay responds to its own live record. Home 0 can identify the return crest here by comparing with a separate settlement that disables the reply. Its raw first crest fails that test.
 
 [Program](crests.py) · [Both endpoint rate histories, drives, timings and commitments](crests.json) · [Tests](test_crests.py) · [Earlier single-placement ambiguity](WIDTH.md)
