@@ -17,6 +17,9 @@ pin reading, allowing the proposed clock any placement and gain.
 The [restoring comparison](RESTORING.md) separates a change in rate
 from a change in position. The uniform response turns more slowly
 at level 4 than at levels 2 and 3 in units of the private hand.
+The [signal test](FLIGHT.md) uses the separate pulse preparation.
+It bounds the angular range of every first crest directly from the
+private clock reports on those same histories.
 
 ## 1 · What enters the comparison
 
