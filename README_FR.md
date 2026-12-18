@@ -92,7 +92,8 @@ cette chaîne est un théorème ou une exécution que chacun peut refaire.
 
 - **Logique mathématique rigoureuse.** Chaque étape, d’un écran holographique
   initialisé au hasard à des observateurs qui partagent un monde 3+1D avec
-  gravitation, est un théorème dont les prémisses sont énoncées. [Les articles](paper/README.md)
+  gravitation, est un théorème dont les prémisses sont énoncées.
+  [Ce que démontre OPH](#ce-que-démontre-oph) · [Les articles](paper/README.md)
 - **Théorèmes vérifiés par machine.** Lean vérifie les preuves à chaque modification,
   sans admission et sans axiome de notre cru. [Bibliothèque Lean](Lean/README.md)
 - **Preuve par simulation.** La famille Unison de lois de réparation est notre
@@ -109,7 +110,74 @@ cette chaîne est un théorème ou une exécution que chacun peut refaire.
   travail en cours, et [la loi de référence](#ce-sur-quoi-nous-travaillons) montre
   quels maillons ses registres portent.
 
-Là où le dossier est plus faible, nous le disons.
+## Ce que démontre OPH
+
+OPH démontre que des observateurs qui tiennent des registres et règlent leurs
+désaccords partagent une seule histoire dont les chances obéissent à la théorie
+quantique, et elle donne un chemin de ces registres à l’équation d’Einstein dont
+chaque étape est un théorème. Chaque ligne nomme l’article qui démontre le
+résultat et en énonce les prémisses, et renvoie aux fichiers Lean qui le
+vérifient à chaque modification. La plupart de ces théorèmes valent pour toute
+loi de réparation qui satisfait leurs prémisses. Les exécutions de la loi de
+référence déchargent certaines de ces prémisses sur ses propres registres, comme
+le montre [Ce sur quoi nous travaillons](#ce-sur-quoi-nous-travaillons).
+
+**Une seule histoire pour de nombreux observateurs**
+
+| Résultat | Article | Lean |
+| --- | --- | --- |
+| Quel que soit l’ordre des réparations, toute exécution complète aboutit au même état convenu. | [Article sur le consensus](paper/reality_as_consensus_protocol.pdf), théorème 4.1 | [AbstractRewriting](Lean/ObserverPatchHolography/AbstractRewriting.lean) |
+| Après *k* tours, un journal contient exactement les cellules situées à *k* contacts au plus. Les nouvelles avancent d’un contact par tour, et ce bord est le cône de lumière. | Article sur le consensus, théorème 7.1 | [ObserverReceiptShells](Lean/Geometry/ObserverReceiptShells.lean) |
+| En *n* étapes, rien de plus éloigné que *n* contacts ne peut changer ce que contient une cellule, et aucune action en un lieu n’envoie de signal à un autre. | Article sur le consensus, théorème 7.4 et proposition 7.5 | [DependencyCone](Lean/ObserverPatchHolography/Locality/DependencyCone.lean), [NoSignalling](Lean/ObserverPatchHolography/Locality/NoSignalling.lean) |
+| Des observateurs qui mettent leurs journaux en commun forment un seul observateur. | Article sur le consensus, corollaire 7.2 | [PatchObserver](Lean/Geometry/PatchObserver.lean) |
+| Des histoires séparées s’assemblent en un seul ordre de cause à effet exactement quand aucune chaîne de lectures ne revient à son point de départ, et l’ordre partagé est le plus petit. | Article sur le consensus, théorème 8.2 | [ObserverProtocol](Lean/EventAlgebra/ObserverProtocol.lean) |
+
+**La théorie quantique dans les registres**
+
+| Résultat | Article | Lean |
+| --- | --- | --- |
+| Des chances qui s’additionnent sur des registres séparés suivent la règle de Born, Tr(ρE), pour exactement un état ρ. | [Article sur les algèbres d’événements](extra/machine_checked_finite_event_algebras.pdf), théorèmes 2.2 et 2.4 | [FiniteBuschGleason](Lean/EventAlgebra/FiniteBuschGleason.lean), [OperationalBornBridge](Lean/EventAlgebra/OperationalBornBridge.lean) |
+| La seule mise à jour qui laisse inchangé tout état certain d’un résultat est la règle de Lüders. | Article sur les algèbres d’événements, théorème 3.3 | [InstrumentSelectionByCertainStates](Lean/EventAlgebra/InstrumentSelectionByCertainStates.lean) |
+| Les corrélations entre deux pièces atteignent la borne quantique 2√2, des carnets de registres qui commutent s’arrêtent à 2, et aucune opération dans une pièce ne change ce que voit l’autre. | Article sur les algèbres d’événements, théorèmes 6.1 à 6.4 | [Tsirelson](Lean/EventAlgebra/Tsirelson.lean), [TsirelsonSaturation](Lean/EventAlgebra/TsirelsonSaturation.lean), [ProductSplitSeparability](Lean/EventAlgebra/ProductSplitSeparability.lean), [SlotLocalitySurface](Lean/EventAlgebra/SlotLocalitySurface.lean) |
+| Sur un écran calme où chaque contact est inscrit, les lectures d’une parcelle convergent vers celles d’un champ en deux dimensions d’espace et une de temps. | [Article sur l’espace-temps](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf), théorème 4.4 ; [article sur l’écran](paper/screen_microphysics_and_observer_synchronization.pdf), théorème 7.2 | [AreaWeightedFaceStep](Lean/Screen/AreaWeightedFaceStep.lean), [FaceStepCone](Lean/Screen/FaceStepCone.lean) |
+
+**Forces et matière**
+
+| Résultat | Article | Lean |
+| --- | --- | --- |
+| Douze ports qui répondent fidèlement et tournent avec la cellule donnent exactement l’algèbre u(1) ⊕ su(2) ⊕ su(3) des forces électromagnétique, faible et forte. | [Article sur la jauge](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf), théorème 4.2 | [A5OPH](Lean/Screen/A5OPH.lean), [A5Commutant](Lean/Screen/A5Commutant.lean) |
+| Les impulsions aux ports engendrent le groupe S(U(3) × U(2)) = (SU(3) × SU(2) × U(1))/Z₆, et tout motif neutre en couleur porte une charge entière. | Article sur la jauge, proposition 6.1 et théorème 6.2 | [Z6Descent](Lean/Screen/Z6Descent.lean) |
+| L’absence d’anomalie choisit une génération parmi les motifs d’une cellule et fixe ses hypercharges à un facteur commun près. | Article sur la jauge, proposition 8.2 et théorème 8.3 | [ExteriorSelection](Lean/Screen/ExteriorSelection.lean) |
+| Une réparation stricte retire ensemble une cellule vide et une cellule double, de sorte qu’un excès d’une sorte n’est jamais retiré. | Article sur l’écran, proposition 3.4 et corollaire 3.5 | [DirectedSeamRepair](Lean/ObserverPatchHolography/DirectedSeamRepair.lean) |
+
+**Espace et temps**
+
+| Résultat | Article | Lean |
+| --- | --- | --- |
+| La réparation sur la cellule à douze ports laisse trois directions lentes, et l’ordre des événements enregistrés demande au moins trois dimensions d’espace. | Article sur l’écran, théorème 9.11 ; article sur l’espace-temps, proposition 3.3 | [PortGramRepairBand](Lean/Screen/PortGramRepairBand.lean) |
+| Un événement en précède un autre exactement quand son journal est contenu dans celui de l’autre. Compter les événements enregistrés mesure le quadrivolume, et les horloges qui comptent les événements lisent le temps propre. | Article sur l’espace-temps, théorèmes 3.4 et 3.9, proposition 3.6 | [SourceNetLayeredOrder](Lean/Geometry/SourceNetLayeredOrder.lean), [FlatDiamondNormalization](Lean/Geometry/FlatDiamondNormalization.lean), [SourceCountClock](Lean/Time/SourceCountClock.lean) |
+| Les soixante rotations de la cellule et les poussées le long d’une direction choisissent le cône de lumière, et les transformations du ciel qui conservent les cercles agissent comme le groupe de Lorentz. | Article sur l’espace-temps, théorème 3.11 et proposition 3.12 | [CelestialSoldering](Lean/Geometry/CelestialSoldering.lean) |
+| Deux descriptions qui s’accordent sur les événements qu’un observateur peut relier et sur l’horloge de chaque observateur ont une seule métrique. | Article sur l’espace-temps, théorème 3.13 | preuve dans l’article |
+| Le champ sur une parcelle et sa pente fournissent une troisième direction, et ensemble ils contiennent tout le champ de la boule autour de l’observateur. L’un des deux seul n’y suffit pas. | Article sur l’espace-temps, théorèmes 4.7 et 4.8 | preuve dans l’article |
+| Avec une règle et une horloge, la boule de l’observateur est la parcelle statique de l’espace de de Sitter, et trois relevés au repos la fixent parmi toutes les métriques rondes au repos. | Article sur l’espace-temps, théorèmes 5.6 et 5.8 | [ObservedSphere](Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean) |
+| Avec l’écran pour horizon, son aire fixe le vide, Λ = 12π/A, et un écran au nombre fixe de cellules donne w = −1 à toute époque. | [Article sur le vide](cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), théorèmes 6.1 et 6.3 | [ObservedSphere](Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean), [FixedCapacityWLaw](Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean) |
+
+**Gravitation**
+
+| Résultat | Article | Lean |
+| --- | --- | --- |
+| Quand l’entropie d’une boule et l’aire de son bord remplissent un même budget à volume fixé, leurs premières variations se compensent, de sorte qu’une boule qui gagne de l’entropie a moins d’aire de bord. | Article sur l’espace-temps, théorèmes 7.1 et 7.2 | [Entropy](Lean/ObserverPatchHolography/EinsteinBranch/Entropy.lean), [NestedVolumes](Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean), [StationarityReadout](Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean) |
+| Dix observateurs en mouvements différents qui passent par un même événement et dont les petites boules sont pleines obtiennent l’équation d’Einstein avec des erreurs énoncées, et le même bilan sur des rayons de lumière dans neuf directions la donne aussi. | Article sur l’espace-temps, théorèmes 8.4, 8.7 et 9.1 | [QuantitativeSmallBall](Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean), [SmallBall](Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean), [Tensor](Lean/ObserverPatchHolography/EinsteinBranch/Tensor.lean) |
+| Là où l’équation d’Einstein vaut, les corps lâchés tombent vers l’énergie, les horloges proches d’une source retardent, les échos reviennent en retard et la lumière dévie de 4GM/(c²b). | Article sur l’espace-temps, propositions 10.2 et 10.3 | [StaticMassFlux](Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean) |
+| Quand un bord plein compte tous les registres et qu’un inventaire de la matière lumineuse n’en compte qu’une partie, la partie omise entre dans l’équation d’Einstein comme une source d’intensité ordinaire : une gravité supplémentaire sans particule ajoutée. | Article sur l’espace-temps, corollaire 10.6 ; [article sur la matière noire](cosmology/oph_dark_matter_paper.pdf), théorème 5.3 | [SharedRecordGravity](Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean), [DarkSector](Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean) |
+
+**Le couplage électromagnétique**
+
+| Résultat | Article | Lean |
+| --- | --- | --- |
+| Pour chaque application déclarée vers le couplage électromagnétique, la cohérence avec soi-même a exactement un point fixe, et ce point fixe détermine l’aire d’une cellule. | [Article sur la constante de structure fine](extra/fine_structure_constant_derivation.pdf), théorème 3 | preuve dans l’article |
+
+### Là où le dossier est plus faible
 
 - **La loi finale.** La loi qui unifie la théorie et décharge toutes les prémisses
   n’a pas été trouvée. La loi de référence donne la description par un champ et une

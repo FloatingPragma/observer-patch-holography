@@ -1,0 +1,347 @@
+{
+  "totals": {
+    "writes": 1175,
+    "carried": 13261,
+    "directed_crossings": 16838,
+    "whole_returns": 1,
+    "closed_intervals": 2
+  },
+  "trials": [
+    {
+      "key": "L1-7302",
+      "digest": "95d097098de1b350d5a9d87e80f5fde129816dbb22daf5e834d8c82835b797a3",
+      "writes": 24,
+      "carried": 446,
+      "directed_crossings": 578,
+      "paths_by_length": {
+        "1": 363,
+        "2": 49,
+        "3": 27,
+        "4": 4,
+        "6": 1,
+        "7": 2
+      },
+      "eligible_simple_routes_per_write": [
+        [
+          29,
+          17,
+          14,
+          32,
+          70,
+          29
+        ]
+      ],
+      "whole_returns": 0,
+      "closed_intervals": 1,
+      "loops": [
+        {
+          "write": 17,
+          "route": [
+            28,
+            31,
+            29,
+            17,
+            14,
+            32,
+            70,
+            29
+          ],
+          "closed_indices": [
+            2,
+            7
+          ],
+          "age": 2,
+          "loop_ranks": [
+            31,
+            74,
+            20,
+            72,
+            14
+          ],
+          "shared_corners": [
+            10
+          ],
+          "crossing_port_z": [
+            [
+              0,
+              0.014147763733708924
+            ],
+            [
+              1,
+              0.536568123395836
+            ],
+            [
+              0,
+              1.4263053231243659
+            ],
+            [
+              5,
+              0.8822102733472448
+            ],
+            [
+              1,
+              0.09445859356719047
+            ]
+          ],
+          "turns_through_read": 10,
+          "terminal_sign": -1,
+          "p_plus": {
+            "full": 0.0832945486336367,
+            "reverse": 0.1153588366276589,
+            "stay": 0.08605949254225821
+          },
+          "crossing_only": {
+            "nine_minus_trace3_sq": 5.768070348084351,
+            "four_minus_trace2_sq": 0.5081036127625644,
+            "one_minus_real_det3_in_supplied_frame": 1.9823981919174947
+          }
+        }
+      ]
+    },
+    {
+      "key": "L1-8302",
+      "digest": "a9414a29429c03067e510162e8b311bd71a24a46da609edb81a46450cf5b2d07",
+      "writes": 7,
+      "carried": 184,
+      "directed_crossings": 248,
+      "paths_by_length": {
+        "1": 144,
+        "2": 26,
+        "3": 7,
+        "4": 4,
+        "5": 3
+      },
+      "eligible_simple_routes_per_write": [
+        [
+          8,
+          4,
+          0,
+          16,
+          12,
+          8
+        ]
+      ],
+      "whole_returns": 0,
+      "closed_intervals": 0,
+      "loops": []
+    },
+    {
+      "key": "L1-9302",
+      "digest": "6f5285877c390bfb57db4a74cc2ebe0e8846e83aea62c12b6b7763d63d5338d7",
+      "writes": 7,
+      "carried": 160,
+      "directed_crossings": 200,
+      "paths_by_length": {
+        "1": 133,
+        "2": 17,
+        "3": 8,
+        "4": 1,
+        "5": 1
+      },
+      "eligible_simple_routes_per_write": [
+        [
+          28,
+          66,
+          25,
+          1,
+          18,
+          28
+        ],
+        [
+          50,
+          68,
+          34,
+          73,
+          53,
+          50
+        ]
+      ],
+      "whole_returns": 0,
+      "closed_intervals": 0,
+      "loops": []
+    },
+    {
+      "key": "L1-17302",
+      "digest": "3ff4db35390a4882cb3cc29dbc50622a5c3ce58d0b0200b67b03f119d9e4fc8c",
+      "writes": 26,
+      "carried": 331,
+      "directed_crossings": 422,
+      "paths_by_length": {
+        "1": 276,
+        "2": 32,
+        "3": 15,
+        "4": 4,
+        "5": 3,
+        "6": 1
+      },
+      "eligible_simple_routes_per_write": [],
+      "whole_returns": 0,
+      "closed_intervals": 0,
+      "loops": []
+    },
+    {
+      "key": "L2-7303",
+      "digest": "e6d30d809020306e2afbfa2416eae9579b4380b5d00b5b453c3a6d59916d8a2d",
+      "writes": 46,
+      "carried": 1710,
+      "directed_crossings": 2140,
+      "paths_by_length": {
+        "1": 1444,
+        "2": 151,
+        "3": 80,
+        "4": 25,
+        "5": 6,
+        "6": 4
+      },
+      "eligible_simple_routes_per_write": [
+        [
+          132,
+          296,
+          144,
+          40,
+          52,
+          132
+        ],
+        [
+          196,
+          276,
+          120,
+          256,
+          184,
+          196
+        ]
+      ],
+      "whole_returns": 0,
+      "closed_intervals": 0,
+      "loops": []
+    },
+    {
+      "key": "L2-8303",
+      "digest": "6f69d7bd6d44d4f877a751844c32c7ed844bc029db3288287527f00f09877cb0",
+      "writes": 934,
+      "carried": 6613,
+      "directed_crossings": 8410,
+      "paths_by_length": {
+        "1": 5524,
+        "2": 602,
+        "3": 336,
+        "4": 98,
+        "5": 41,
+        "6": 8,
+        "7": 3,
+        "8": 1
+      },
+      "eligible_simple_routes_per_write": [
+        [
+          240,
+          168,
+          180,
+          260,
+          104,
+          240
+        ]
+      ],
+      "whole_returns": 1,
+      "closed_intervals": 1,
+      "loops": [
+        {
+          "write": 226,
+          "route": [
+            240,
+            168,
+            180,
+            260,
+            104,
+            240
+          ],
+          "closed_indices": [
+            0,
+            5
+          ],
+          "age": 1,
+          "loop_ranks": [
+            73,
+            310,
+            30,
+            181,
+            4
+          ],
+          "shared_corners": [
+            4
+          ],
+          "crossing_port_z": [
+            [
+              1,
+              0.015350847281363152
+            ],
+            [
+              5,
+              0.14751736592005193
+            ],
+            [
+              0,
+              0.6493051776259159
+            ],
+            [
+              1,
+              0.8446657369417593
+            ],
+            [
+              5,
+              0.08038326958207245
+            ]
+          ],
+          "turns_through_read": 5,
+          "terminal_sign": -1,
+          "p_plus": {
+            "full": 0.22473441563033275,
+            "reverse": 0.24741435278715387,
+            "stay": 0.7059695954499965
+          },
+          "crossing_only": {
+            "nine_minus_trace3_sq": 3.0717852912367434,
+            "four_minus_trace2_sq": 0.44429111090345286,
+            "one_minus_real_det3_in_supplied_frame": 1.1656588656683193
+          }
+        }
+      ]
+    },
+    {
+      "key": "L2-9303",
+      "digest": "e9092be7078533ba45d2f1cbd1b9ef35e93d4ae60b26eb43491d3b581105be7d",
+      "writes": 110,
+      "carried": 2607,
+      "directed_crossings": 3292,
+      "paths_by_length": {
+        "1": 2175,
+        "2": 256,
+        "3": 119,
+        "4": 39,
+        "5": 16,
+        "6": 2
+      },
+      "eligible_simple_routes_per_write": [],
+      "whole_returns": 0,
+      "closed_intervals": 0,
+      "loops": []
+    },
+    {
+      "key": "L2-17303",
+      "digest": "722f5fdbb50f4be6fee348b98d5e3cf57057fa03e82704f2cac9dd6b501d8f93",
+      "writes": 21,
+      "carried": 1210,
+      "directed_crossings": 1548,
+      "paths_by_length": {
+        "1": 982,
+        "2": 144,
+        "3": 61,
+        "4": 20,
+        "5": 3
+      },
+      "eligible_simple_routes_per_write": [],
+      "whole_returns": 0,
+      "closed_intervals": 0,
+      "loops": []
+    }
+  ]
+}

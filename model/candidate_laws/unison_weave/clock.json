@@ -1,0 +1,375 @@
+{
+  "s": 0.3333333333333333,
+  "calibration": {
+    "grid": 7200,
+    "best": 557,
+    "theta": 0.4860741966804208,
+    "log_mixture": -545.6311386799873,
+    "retained_grid_ranges": [
+      [
+        471,
+        650
+      ]
+    ],
+    "maxima": 68,
+    "highest_maxima": [
+      {
+        "index": 557,
+        "loss": 0.0
+      },
+      {
+        "index": 870,
+        "loss": 55.26065170321169
+      },
+      {
+        "index": 7167,
+        "loss": 100.11411619212231
+      },
+      {
+        "index": 55,
+        "loss": 105.70281977180832
+      },
+      {
+        "index": 7030,
+        "loss": 121.24693363832591
+      }
+    ],
+    "age_one": 696,
+    "singular_values": [
+      6.931706111868902,
+      6.760675349837983
+    ]
+  },
+  "train": {
+    "n": 1165,
+    "plus": 373,
+    "max_age": 26,
+    "logp": {
+      "frozen": -540.7424979781669,
+      "nominal": -542.8227228256432,
+      "zero": -642.016979525393,
+      "opposite": -768.9763220470124
+    },
+    "frozen_minus_zero": 101.27448154722617,
+    "nominal_minus_frozen": -2.080224847476302
+  },
+  "held": {
+    "n": 12312,
+    "plus": 3659,
+    "max_age": 841,
+    "logp": {
+      "frozen": -5770.64671060364,
+      "nominal": -5378.919440418678,
+      "zero": -6949.1239301070045,
+      "opposite": -7988.956190666212
+    },
+    "frozen_minus_zero": 1178.4772195033647,
+    "nominal_minus_frozen": 391.7272701849615
+  },
+  "longest": "L2-8303",
+  "shorter": {
+    "n": 5648,
+    "plus": 1741,
+    "max_age": 101,
+    "logp": {
+      "frozen": -2528.945627295632,
+      "nominal": -2453.3330817573324,
+      "zero": -3179.916606928097,
+      "opposite": -3691.291546664297
+    },
+    "frozen_minus_zero": 650.9709796324646,
+    "nominal_minus_frozen": 75.61254553829986
+  },
+  "held_within_train_age": {
+    "n": 10562,
+    "plus": 3285,
+    "max_age": 26,
+    "logp": {
+      "frozen": -4689.962629955627,
+      "nominal": -4638.782828138754,
+      "zero": -5944.2350058476495,
+      "opposite": -6916.442938849419
+    },
+    "frozen_minus_zero": 1254.2723758920229,
+    "nominal_minus_frozen": 51.179801816872896
+  },
+  "held_beyond_train_age": {
+    "n": 1750,
+    "plus": 374,
+    "max_age": 841,
+    "logp": {
+      "frozen": -1080.6840806480138,
+      "nominal": -740.1366122799249,
+      "zero": -1004.8889242593548,
+      "opposite": -1072.513251816793
+    },
+    "frozen_minus_zero": -75.79515638865905,
+    "nominal_minus_frozen": 340.54746836808897
+  },
+  "trials": {
+    "L1-7302": {
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 24,
+          "last_receipt": 35,
+          "seal": 36,
+          "active_sha256": "95d097098de1b350d5a9d87e80f5fde129816dbb22daf5e834d8c82835b797a3",
+          "local_sha256": "97196e7da18be73d49f2130af4e99debbe208a7d2a1c671c9aa1aa85ff993262"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 24,
+          "last_receipt": 35,
+          "seal": 36,
+          "active_sha256": "95d097098de1b350d5a9d87e80f5fde129816dbb22daf5e834d8c82835b797a3",
+          "local_sha256": "cb9ffc43ad7a088d1185be822cb0cc8b826957ce3e918430ac3489fa026d2887"
+        }
+      ],
+      "n": 462,
+      "plus": 147,
+      "max_age": 15,
+      "logp": {
+        "frozen": -216.47283995120762,
+        "nominal": -215.3124480361128,
+        "zero": -269.9255212643093,
+        "opposite": -324.3853552600068
+      },
+      "frozen_minus_zero": 53.452681313101664,
+      "nominal_minus_frozen": 1.1603919150948059
+    },
+    "L1-8302": {
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 7,
+          "last_receipt": 18,
+          "seal": 19,
+          "active_sha256": "a9414a29429c03067e510162e8b311bd71a24a46da609edb81a46450cf5b2d07",
+          "local_sha256": "b275b8f1cb15a3f60d53c4a014c2a4526d31aedbccb7d7b452816a768264d6af"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 7,
+          "last_receipt": 18,
+          "seal": 19,
+          "active_sha256": "a9414a29429c03067e510162e8b311bd71a24a46da609edb81a46450cf5b2d07",
+          "local_sha256": "995a5f385a931da5f6a727cd0e5704cb7e3b414318f0ff79542d7681d91e5d7f"
+        }
+      ],
+      "n": 195,
+      "plus": 65,
+      "max_age": 7,
+      "logp": {
+        "frozen": -93.13837044584204,
+        "nominal": -93.06034679026953,
+        "zero": -110.50765158437858,
+        "opposite": -138.11861459325894
+      },
+      "frozen_minus_zero": 17.369281138536536,
+      "nominal_minus_frozen": 0.07802365557250823
+    },
+    "L1-9302": {
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 7,
+          "last_receipt": 18,
+          "seal": 19,
+          "active_sha256": "6f5285877c390bfb57db4a74cc2ebe0e8846e83aea62c12b6b7763d63d5338d7",
+          "local_sha256": "54b18f34f3b7411fc7e817ede20b355a9650fef4faf77539d6cb24f7e35349dc"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 7,
+          "last_receipt": 18,
+          "seal": 19,
+          "active_sha256": "6f5285877c390bfb57db4a74cc2ebe0e8846e83aea62c12b6b7763d63d5338d7",
+          "local_sha256": "f4b9685235d189980dcefc3af7932cb3633a33a73a370544b365a035a6116817"
+        }
+      ],
+      "n": 166,
+      "plus": 51,
+      "max_age": 7,
+      "logp": {
+        "frozen": -73.67281771651815,
+        "nominal": -73.78027787486965,
+        "zero": -84.94902069088613,
+        "opposite": -102.77556948527348
+      },
+      "frozen_minus_zero": 11.276202974367976,
+      "nominal_minus_frozen": -0.10746015835150047
+    },
+    "L1-17302": {
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 26,
+          "last_receipt": 37,
+          "seal": 38,
+          "active_sha256": "3ff4db35390a4882cb3cc29dbc50622a5c3ce58d0b0200b67b03f119d9e4fc8c",
+          "local_sha256": "82aa5387c5d1038e79f4c1501d0975ff186e016e05dd64a3f07855a91510ae24"
+        },
+        {
+          "receiver": 79,
+          "first": 0,
+          "last_repair": 26,
+          "last_receipt": 37,
+          "seal": 38,
+          "active_sha256": "3ff4db35390a4882cb3cc29dbc50622a5c3ce58d0b0200b67b03f119d9e4fc8c",
+          "local_sha256": "7241e7c1b825371e6c49ebcd5e93a3b7d6122672d1485f8c1a448e27edf1a218"
+        }
+      ],
+      "n": 342,
+      "plus": 110,
+      "max_age": 26,
+      "logp": {
+        "frozen": -157.458469864599,
+        "nominal": -160.66965012439107,
+        "zero": -176.63478598581906,
+        "opposite": -203.69678270847317
+      },
+      "frozen_minus_zero": 19.176316121220054,
+      "nominal_minus_frozen": -3.2111802597920587
+    },
+    "L2-7303": {
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 46,
+          "last_receipt": 69,
+          "seal": 70,
+          "active_sha256": "e6d30d809020306e2afbfa2416eae9579b4380b5d00b5b453c3a6d59916d8a2d",
+          "local_sha256": "b7591807b4484a63805a9f1c05c9a43e36073efc8ba4af62b750edacc3963ab2"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 46,
+          "last_receipt": 67,
+          "seal": 68,
+          "active_sha256": "e6d30d809020306e2afbfa2416eae9579b4380b5d00b5b453c3a6d59916d8a2d",
+          "local_sha256": "21dc17ef5a2e3f02aa5405a1aa8109a4635f37ffc9a760cf9869be8c9b57bb67"
+        }
+      ],
+      "n": 1750,
+      "plus": 524,
+      "max_age": 45,
+      "logp": {
+        "frozen": -759.0532313266456,
+        "nominal": -744.6351623528095,
+        "zero": -966.0778486750097,
+        "opposite": -1165.2651409112686
+      },
+      "frozen_minus_zero": 207.02461734836413,
+      "nominal_minus_frozen": 14.418068973836057
+    },
+    "L2-8303": {
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 934,
+          "last_receipt": 957,
+          "seal": 958,
+          "active_sha256": "6f69d7bd6d44d4f877a751844c32c7ed844bc029db3288287527f00f09877cb0",
+          "local_sha256": "e0ab1946dfa6f1b403bfce092f4660fd24e38e8a8024932d32f2b39e4d95856f"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 934,
+          "last_receipt": 955,
+          "seal": 956,
+          "active_sha256": "6f69d7bd6d44d4f877a751844c32c7ed844bc029db3288287527f00f09877cb0",
+          "local_sha256": "5a29897c36d11437d4d78c7c990cf0142fbf814a149cf1ce0ac2f43146b5b4bc"
+        }
+      ],
+      "n": 6664,
+      "plus": 1918,
+      "max_age": 841,
+      "logp": {
+        "frozen": -3241.7010833080085,
+        "nominal": -2925.586358661346,
+        "zero": -3769.2073231789072,
+        "opposite": -4297.664644001916
+      },
+      "frozen_minus_zero": 527.5062398708988,
+      "nominal_minus_frozen": 316.1147246466626
+    },
+    "L2-9303": {
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 110,
+          "last_receipt": 133,
+          "seal": 134,
+          "active_sha256": "e9092be7078533ba45d2f1cbd1b9ef35e93d4ae60b26eb43491d3b581105be7d",
+          "local_sha256": "8f04f189de9b552d86a1b24e8d0b5bfd25bd0cc667909ddf070915ab848b7a19"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 110,
+          "last_receipt": 131,
+          "seal": 132,
+          "active_sha256": "e9092be7078533ba45d2f1cbd1b9ef35e93d4ae60b26eb43491d3b581105be7d",
+          "local_sha256": "6577190ed175ed8ea47135471ec11b39b25b10c2bf86790f41ded643887c6d9c"
+        }
+      ],
+      "n": 2652,
+      "plus": 809,
+      "max_age": 101,
+      "logp": {
+        "frozen": -1200.7659017333194,
+        "nominal": -1146.8426517557577,
+        "zero": -1475.491029095501,
+        "opposite": -1658.7896307511432
+      },
+      "frozen_minus_zero": 274.72512736218164,
+      "nominal_minus_frozen": 53.92324997756168
+    },
+    "L2-17303": {
+      "receipts": [
+        {
+          "receiver": 0,
+          "first": 0,
+          "last_repair": 21,
+          "last_receipt": 44,
+          "seal": 45,
+          "active_sha256": "722f5fdbb50f4be6fee348b98d5e3cf57057fa03e82704f2cac9dd6b501d8f93",
+          "local_sha256": "cfbfad6b0cec06208e33c5e11ed547e6b82d5ea1a974c80a851ec053d9246cf1"
+        },
+        {
+          "receiver": 319,
+          "first": 0,
+          "last_repair": 21,
+          "last_receipt": 42,
+          "seal": 43,
+          "active_sha256": "722f5fdbb50f4be6fee348b98d5e3cf57057fa03e82704f2cac9dd6b501d8f93",
+          "local_sha256": "aeef44e1a0c4dec2a2056ba713c9362f930bf6e8703b6d25059edc296638f139"
+        }
+      ],
+      "n": 1246,
+      "plus": 408,
+      "max_age": 21,
+      "logp": {
+        "frozen": -569.1264942356672,
+        "nominal": -561.855267648765,
+        "zero": -738.3477291575862,
+        "opposite": -867.236775001885
+      },
+      "frozen_minus_zero": 169.22123492191895,
+      "nominal_minus_frozen": 7.27122658690223
+    }
+  }
+}

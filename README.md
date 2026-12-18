@@ -91,7 +91,7 @@ that anyone can check again.
 - **Rigorous mathematical logic.** Each step from a randomly initialized
   holographic screen to observers who share a 3+1D world with gravity is a
   theorem with its premises stated.
-  [The papers](paper/README.md)
+  [What OPH proves](#what-oph-proves) · [The papers](paper/README.md)
 - **Machine-checked theorems.** Lean checks the proofs on every change, with no
   admission and no axiom of our own. [Lean library](Lean/README.md)
 - **Proof by simulation.** The Unison family of repair laws is our leading
@@ -107,7 +107,73 @@ that anyone can check again.
   in progress, and [the reference law](#what-we-are-working-on) shows which
   links its records carry.
 
-Where the case is weaker, we say so.
+## What OPH proves
+
+OPH proves that observers who keep records and settle their disagreements share
+one history whose chances obey quantum theory, and it gives a route from those
+records to Einstein's equation in which every step is a theorem. Each row names
+the paper that proves the result and states its premises, and links the Lean
+files that check it on every change. Most of these theorems hold for every
+repair law that meets their premises. The runs of the reference law discharge
+some of those premises on its own records, as
+[What we are working on](#what-we-are-working-on) shows.
+
+**One history from many observers**
+
+| Result | Paper | Lean |
+| --- | --- | --- |
+| However the cells order their repairs, every complete run ends in the same agreed state. | [Consensus paper](paper/reality_as_consensus_protocol.pdf), Theorem 4.1 | [AbstractRewriting](Lean/ObserverPatchHolography/AbstractRewriting.lean) |
+| After *k* rounds a journal holds exactly the cells within *k* contacts. News moves one contact per round, and that edge is the light cone. | Consensus paper, Theorem 7.1 | [ObserverReceiptShells](Lean/Geometry/ObserverReceiptShells.lean) |
+| Within *n* steps nothing more than *n* contacts away can change what a cell holds, and no action in one place sends a signal to another. | Consensus paper, Theorem 7.4 and Proposition 7.5 | [DependencyCone](Lean/ObserverPatchHolography/Locality/DependencyCone.lean), [NoSignalling](Lean/ObserverPatchHolography/Locality/NoSignalling.lean) |
+| Observers who pool their journals form one observer. | Consensus paper, Corollary 7.2 | [PatchObserver](Lean/Geometry/PatchObserver.lean) |
+| Separate histories fit into one order of cause and effect exactly when no chain of reads returns to its start, and the shared order is the least one. | Consensus paper, Theorem 8.2 | [ObserverProtocol](Lean/EventAlgebra/ObserverProtocol.lean) |
+
+**Quantum theory in the records**
+
+| Result | Paper | Lean |
+| --- | --- | --- |
+| Chances that add up over separate records follow the Born rule, Tr(ρE), for exactly one state ρ. | [Event-algebra paper](extra/machine_checked_finite_event_algebras.pdf), Theorems 2.2 and 2.4 | [FiniteBuschGleason](Lean/EventAlgebra/FiniteBuschGleason.lean), [OperationalBornBridge](Lean/EventAlgebra/OperationalBornBridge.lean) |
+| The only update that leaves every state certain of an outcome unchanged is Lüders' rule. | Event-algebra paper, Theorem 3.3 | [InstrumentSelectionByCertainStates](Lean/EventAlgebra/InstrumentSelectionByCertainStates.lean) |
+| Correlations between two rooms reach the quantum bound 2√2, notebooks of commuting records stop at 2, and no operation in one room changes what the other room sees. | Event-algebra paper, Theorems 6.1 to 6.4 | [Tsirelson](Lean/EventAlgebra/Tsirelson.lean), [TsirelsonSaturation](Lean/EventAlgebra/TsirelsonSaturation.lean), [ProductSplitSeparability](Lean/EventAlgebra/ProductSplitSeparability.lean), [SlotLocalitySurface](Lean/EventAlgebra/SlotLocalitySurface.lean) |
+| On a quiet screen with every contact enrolled, the readings of a patch converge to those of a field in two dimensions of space and one of time. | [Spacetime paper](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf), Theorem 4.4; [screen paper](paper/screen_microphysics_and_observer_synchronization.pdf), Theorem 7.2 | [AreaWeightedFaceStep](Lean/Screen/AreaWeightedFaceStep.lean), [FaceStepCone](Lean/Screen/FaceStepCone.lean) |
+
+**Forces and matter**
+
+| Result | Paper | Lean |
+| --- | --- | --- |
+| Twelve ports that answer faithfully and turn with the cell give exactly the algebra u(1) ⊕ su(2) ⊕ su(3) of the electromagnetic, weak and strong forces. | [Gauge paper](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf), Theorem 4.2 | [A5OPH](Lean/Screen/A5OPH.lean), [A5Commutant](Lean/Screen/A5Commutant.lean) |
+| The pulses at the ports generate the group S(U(3) × U(2)) = (SU(3) × SU(2) × U(1))/Z₆, and every colour-neutral pattern carries a whole-number charge. | Gauge paper, Proposition 6.1 and Theorem 6.2 | [Z6Descent](Lean/Screen/Z6Descent.lean) |
+| Anomaly freedom picks one generation among the patterns of a cell and fixes its hypercharges up to one common factor. | Gauge paper, Proposition 8.2 and Theorem 8.3 | [ExteriorSelection](Lean/Screen/ExteriorSelection.lean) |
+| A strict repair removes an empty cell and a double together, so an excess of one kind is never removed. | Screen paper, Proposition 3.4 and Corollary 3.5 | [DirectedSeamRepair](Lean/ObserverPatchHolography/DirectedSeamRepair.lean) |
+
+**Space and time**
+
+| Result | Paper | Lean |
+| --- | --- | --- |
+| Repair on the twelve-port cell leaves three slow directions, and the recorded order of events needs at least three dimensions of space. | Screen paper, Theorem 9.11; spacetime paper, Proposition 3.3 | [PortGramRepairBand](Lean/Screen/PortGramRepairBand.lean) |
+| One event comes before another exactly when its journal is contained in the other's. Counting recorded events measures four-volume, and clocks that count events read proper time. | Spacetime paper, Theorems 3.4 and 3.9, Proposition 3.6 | [SourceNetLayeredOrder](Lean/Geometry/SourceNetLayeredOrder.lean), [FlatDiamondNormalization](Lean/Geometry/FlatDiamondNormalization.lean), [SourceCountClock](Lean/Time/SourceCountClock.lean) |
+| The sixty rotations of the cell and the boosts along one direction select the light cone, and the maps of the sky that keep circles act as the Lorentz group. | Spacetime paper, Theorem 3.11 and Proposition 3.12 | [CelestialSoldering](Lean/Geometry/CelestialSoldering.lean) |
+| Two descriptions that agree on which events an observer can join and on every observer's clock have one metric. | Spacetime paper, Theorem 3.13 | proof in the paper |
+| The field on a patch and its slope supply a third direction, and together they hold the whole field of the ball around the observer. One of them alone does not. | Spacetime paper, Theorems 4.7 and 4.8 | proof in the paper |
+| Given a ruler and a clock, the observer's ball is a static patch of de Sitter space, and three surveys at rest fix it among all round metrics at rest. | Spacetime paper, Theorems 5.6 and 5.8 | [ObservedSphere](Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean) |
+| With the screen as the horizon, its area fixes the vacuum, Λ = 12π/A, and a screen with a fixed number of cells gives w = −1 at every epoch. | [Vacuum paper](cosmology/oph_cosmological_vacuum_and_structure_formation.pdf), Theorems 6.1 and 6.3 | [ObservedSphere](Lean/ObserverPatchHolography/EinsteinBranch/ObservedSphere.lean), [FixedCapacityWLaw](Lean/ObserverPatchHolography/EinsteinBranch/FixedCapacityWLaw.lean) |
+
+**Gravity**
+
+| Result | Paper | Lean |
+| --- | --- | --- |
+| When the entropy of a ball and the area of its boundary fill one budget at fixed volume, their first changes cancel, so a ball that gains entropy has less boundary area. | Spacetime paper, Theorems 7.1 and 7.2 | [Entropy](Lean/ObserverPatchHolography/EinsteinBranch/Entropy.lean), [NestedVolumes](Lean/ObserverPatchHolography/EinsteinBranch/NestedVolumes.lean), [StationarityReadout](Lean/ObserverPatchHolography/EinsteinBranch/StationarityReadout.lean) |
+| Ten observers in different motion through one event whose small balls are full obtain Einstein's equation with stated errors, and the same balance on light rays in nine directions gives it as well. | Spacetime paper, Theorems 8.4, 8.7 and 9.1 | [QuantitativeSmallBall](Lean/ObserverPatchHolography/EinsteinBranch/QuantitativeSmallBall.lean), [SmallBall](Lean/ObserverPatchHolography/EinsteinBranch/SmallBall.lean), [Tensor](Lean/ObserverPatchHolography/EinsteinBranch/Tensor.lean) |
+| Where Einstein's equation holds, released bodies fall towards energy, clocks near a source run slow, echoes return late and light bends by 4GM/(c²b). | Spacetime paper, Propositions 10.2 and 10.3 | [StaticMassFlux](Lean/ObserverPatchHolography/EinsteinBranch/StaticMassFlux.lean) |
+| When a full boundary counts every record and an inventory of luminous matter counts only part of them, the omitted part enters Einstein's equation as a source at the ordinary strength: extra gravity with no added particle. | Spacetime paper, Corollary 10.6; [dark-matter paper](cosmology/oph_dark_matter_paper.pdf), Theorem 5.3 | [SharedRecordGravity](Lean/ObserverPatchHolography/EinsteinBranch/SharedRecordGravity.lean), [DarkSector](Lean/ObserverPatchHolography/EinsteinBranch/DarkSector.lean) |
+
+**The electromagnetic coupling**
+
+| Result | Paper | Lean |
+| --- | --- | --- |
+| For each declared map to the electromagnetic coupling, self-consistency has exactly one fixed point, and that fixed point sets the area of one cell. | [Fine-structure paper](extra/fine_structure_constant_derivation.pdf), Theorem 3 | proof in the paper |
+
+### Where the case is weaker
 
 - **The final law.** The law that unifies the theory and discharges every
   premise has not been found. The reference law gives the field description and
@@ -191,13 +257,14 @@ What their repairs leave standing are the laws of physics.
   rebuild the same history from the versions they received.
   [Consensus paper, Theorems 4.1 and 7.3](paper/reality_as_consensus_protocol.pdf) ·
   [Spacetime paper, Theorem 3.11](paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.pdf)
-- **The forces of the Standard Model.** Twelve ports that answer faithfully and
-  turn with the cell leave exactly one algebra of forces, su(3) ⊕ su(2) ⊕ u(1):
-  strong, weak and electromagnetic. The twelve ports belong to the architecture
-  of the cell. In the reference law each cell's clock runs on this code, and
-  every unit that moves turns it. Every record comes out the same as with a
-  plain two-level clock, and no gauge field travels between cells, so the forces
-  leave no trace in what its observers record.
+- **The local gauge algebra.** OPH starts with the icosahedral cell, its
+  twelve ports and its symmetries. Faithful reversible answers that close
+  under commutators and realize every proper cell turn force the local
+  algebra su(3) ⊕ su(2) ⊕ u(1). In Unison Arc, a plain two-level clock
+  reproduces the ordinary records. In [Unison Weave](model/candidate_laws/unison_weave/README.md),
+  later signs distinguish twelve directions in the generated response.
+  The [test of a travelling connection](model/candidate_laws/unison_weave/TRANSPORT.md)
+  fails for the instantaneous seam turns.
   [Gauge paper](paper/deriving_standard_model_gauge_structure_from_observer_overlap_consistency.pdf) ·
   [Ports](model/candidate_laws/unison/ports/README.md)
 - **One outcome, and nothing collapses.** A measurement has one outcome because
@@ -429,7 +496,7 @@ No reading opens the simulator's internal state.
   clock. A constant travel time fits them as well.
   [Laws, runs and premises](model/candidate_laws/unison/round_screen/README.md)
 
-**What the reconstructions assume.**
+**What the Unison Arc reconstructions assume.**
 
 - The round metric of the screen, the small pin coefficient, the instrument
   precision, full enrollment, the thermal opening and the action unit are
@@ -440,11 +507,18 @@ No reading opens the simulator's internal state.
 - The 3+1D continuation of the two field channels assumes a quiet Gaussian field
   with isotropic response; its depth is a prediction.
 - The de Sitter reading needs a gain and a clock that the records leave open.
-- The twelve ports belong to the architecture of the cell. On this law every
-  record comes out the same as with a plain two-level clock, and no gauge field
-  travels between cells, so no observer record shows the forces.
+- Arc's twelve-port implementation and a two-level clock give the same
+  ordinary readings. Its instruments leave the gauge forces unresolved.
 - Einstein's equation follows from a balance of entropy and area read in ten
   frames. That balance has not been read on this law.
+
+**What observers can infer from the records.** On unlaunched Arc and Weave
+spheres the [meter precision and the product of pin gain and drift](model/candidate_laws/unison_weave/PIN.md)
+can be estimated without the round metric. On eight separately settled
+[Weave spheres](model/candidate_laws/unison_weave/README.md), a receiver
+can also [predict rate readings without round mode shapes](model/candidate_laws/unison_weave/FIELD.md).
+These calibrations leave the proper clock and physical metric open.
+[How the papers constrain the repair law](model/candidate_laws/unison_weave/PAPERS.md)
 
 1. **The final repair law**: new and modified laws that settle until nothing is
    left to repair with every repair in the observers' journals, fix their own
