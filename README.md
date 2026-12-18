@@ -12,6 +12,44 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
+## Everything starts with the self-simulation hypothesis
+
+The basic equation of OPH is self-reference:
+
+<p align="center"><b>T(U) = U</b></p>
+
+Here U is a complete history, everything that observers in it ever record, and
+T(U) is the history that results when those observers read off the
+specification of their world, build it and let it run. The equality means that
+no observer can tell the two apart. Informally the equation says: "I explain
+myself." Our hypothesis is that every consistent mathematical description that
+solves this equation is a universe that exists. It needs no outside, no first
+cause and nobody to start it. Our Universe reads itself into existence. It can be
+described as a timeless mathematical strange loop, or as the process of
+answering one question: what is a consistent self-creating universe like?
+
+To bring itself into existence, the Universe must evolve observers who reverse
+engineer its fundamental specifications and then build the substrate that it
+runs on. So everything that the inhabitants of a universe can reverse engineer
+is allowed to be part of its specifications. OPH does not need to prove that any
+of them is unique or derived from first principles. It needs to prove only that
+a simple architecture running one fixed repair rule can create a universe that,
+to the observers who inhabit it, is indistinguishable from ours.
+
+So OPH proves no uniqueness. The architecture of the simulator and its size are
+designed so that one fixed rule reproduces exactly our Universe. The icosahedral
+cell with twelve ports is one such design choice, and its faithful answers form
+exactly the algebra of the forces of the Standard Model. The size of the sphere
+is another: split 202 times, the sphere holds 20 × 4²⁰² ≈ 8.3 × 10¹²² cells and
+4.86 × 10¹²² bits, and the holographic universe that emerges in it matches ours
+in size, age, cosmological constant and expansion rate, with a horizon 17.7
+billion light-years away, an age of 13.92 billion years with the measured share
+of matter (Planck: 13.8), a cosmological constant 1.7% below the Planck value
+and an expansion rate of 66.79 km/s/Mpc (Planck: 67.4 ± 0.5). Level 201 gives a
+universe half as large and half as old, expanding at 133.6 km/s/Mpc, and level
+203 one twice as large and twice as old, at 33.4 km/s/Mpc. From these
+observations we conclude that we inhabit the level 202 sphere.
+
 ## What OPH claims
 
 **OPH is the most successful candidate for a theory of everything that exists
@@ -39,42 +77,13 @@ by machine.
 - **Proof by simulation.** One fixed local law runs, and the records of its
   observers discharge the premises the theorems need. Anyone can rerun them.
   [Run it](#run-it) · [Experiments](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Pure logic.** Everything starts from one requirement: a universe that
-  creates itself without contradiction, T(U) = U. Given the cell and its law,
+- **Pure logic.** The one requirement is the self-simulation hypothesis: a
+  universe that creates itself without contradiction, T(U) = U. Given the cell and its law,
   the quantum rules, the forces and the geometry that observers record follow
   from them by proof. [The basis](docs/BASIS.md)
 - **Completeness.** One law carries the chain from a random screen to quantum
   records, the forces of the Standard Model, lasting excitations, a shared
   spacetime with gravity and the cosmological constant.
-
-**Our stance.** The basic equation of OPH is self-reference, T(U) = U.
-Informally it says: "I explain myself." Our hypothesis is that every consistent
-mathematical description that solves this equation is a universe that exists.
-Our Universe reads itself into existence. It can be described as a timeless
-mathematical strange loop, or as the process of answering one question: what is
-a consistent self-creating universe like?
-
-Our stance follows from this hypothesis. To bring itself into existence, the
-Universe must evolve observers who reverse engineer its fundamental
-specifications and then build the substrate that it runs on. So OPH does not
-need to prove that any of its specifications are unique or derived from first
-principles. It needs to prove only that a simple architecture running one fixed
-repair rule can create a universe that, to the observers who inhabit it, is
-indistinguishable from ours.
-
-So OPH proves no uniqueness. The architecture of the simulator and its size are
-designed so that one fixed rule reproduces exactly our Universe. The icosahedral
-cell with twelve ports is one such design choice, and its faithful answers form
-exactly the algebra of the forces of the Standard Model. The size of the sphere
-is another: split 202 times, the sphere holds 20 × 4²⁰² ≈ 8.3 × 10¹²² cells and
-4.86 × 10¹²² bits, and the holographic universe that emerges in it matches ours
-in size, age, cosmological constant and expansion rate, with a horizon 17.7
-billion light-years away, an age of 13.92 billion years with the measured share
-of matter (Planck: 13.8), a cosmological constant 1.7% below the Planck value
-and an expansion rate of 66.79 km/s/Mpc (Planck: 67.4 ± 0.5). Level 201 gives a
-universe half as large and half as old, expanding at 133.6 km/s/Mpc, and level
-203 one twice as large and twice as old, at 33.4 km/s/Mpc. From these
-observations we conclude that we inhabit the level 202 sphere.
 
 Where the case is weaker, we say so.
 
@@ -248,18 +257,10 @@ never changes. The patterns do.
 
 ### 5. The Universe reads itself into existence
 
-The basic equation of OPH is self-reference:
-
-<p align="center"><b>T(U) = U</b></p>
-
-Recover the rules of a universe from its own records, build the machine that runs
-them, and you get the same universe, builders included. Any universe that
-explains itself in this way without breaking the laws of logic exists. It needs
-no outside, no first cause and nobody to start it. Every consistent solution is a
-valid universe, so OPH claims no unique architecture. It shows a complete and
-consistent solution, and the cell, the law and the size of the sphere need no
-other justification than this: they are what we, the observers, recover, and
-they work.
+This is the
+[self-simulation hypothesis](#everything-starts-with-the-self-simulation-hypothesis)
+at work. Recover the rules of a universe from its own records, build the machine
+that runs them, and you get the same universe, builders included.
 
 Ours is one very specific solution, and a rigid one. Space has three directions,
 time runs forward for every observer, and the forces are exactly those of the
@@ -267,11 +268,8 @@ Standard Model. Change one of them alone, and the rest cannot fit together.
 
 The hypothesis is that ours is the sphere split 202 times, 20 × 4²⁰² ≈ 8.3 × 10¹²²
 native observers, and that the observers who build it are advanced layer 2
-observers. From where we stand, they are future humans. No theorem of OPH makes
-us the inhabitants of that sphere; the observed size, age and expansion of our
-Universe do. The holographic world that emerges in it would be indistinguishable,
-to its observers, from our Universe.
-Three things speak for the hypothesis.
+observers. From where we stand, they are future humans. Three things speak for
+the hypothesis.
 
 - **We are doing it.** Observers inside this Universe are recovering its
   executable specification from their own records, as the equation says they do.

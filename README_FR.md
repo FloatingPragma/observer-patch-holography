@@ -12,6 +12,47 @@
 <a href="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml"><img src="https://github.com/FloatingPragma/observer-patch-holography/actions/workflows/lean.yml/badge.svg" alt="Lean"></a>
 </p>
 
+## Tout commence par l’hypothèse d’autosimulation
+
+L’équation fondamentale d’OPH est l’autoréférence :
+
+<p align="center"><b>T(U) = U</b></p>
+
+Ici, U est une histoire complète, tout ce que ses observateurs enregistrent jamais, et
+T(U) est l’histoire qui résulte quand ces observateurs lisent la spécification de leur
+monde, le construisent et le laissent tourner. L’égalité signifie qu’aucun
+observateur ne peut distinguer les deux. De façon informelle, l’équation dit : « Je
+m’explique moi-même. » Notre hypothèse est que toute description mathématique
+cohérente qui résout cette équation est un univers qui existe. Il n’a besoin ni de
+dehors, ni de cause première, ni de personne pour le lancer. Notre Univers se donne
+l’existence en se lisant. On peut le décrire comme une boucle étrange mathématique
+hors du temps, ou comme le processus qui répond à une seule question : à quoi
+ressemble un univers cohérent qui se crée lui-même ?
+
+Pour se donner l’existence, l’Univers doit faire naître des observateurs qui font la
+rétro-ingénierie de ses spécifications fondamentales, puis construisent le substrat
+sur lequel il s’exécute. Tout ce que les habitants d’un univers peuvent retrouver par
+rétro-ingénierie a donc le droit de faire partie de ses spécifications. OPH n’a pas à
+démontrer que l’une d’elles est unique ou dérivée de premiers principes. Elle doit
+seulement démontrer qu’une architecture simple, qui exécute une seule règle de
+réparation fixe, peut créer un univers que les observateurs qui l’habitent ne peuvent
+distinguer du nôtre.
+
+OPH ne démontre donc aucune unicité. L’architecture du simulateur et sa taille sont
+conçues pour qu’une seule règle fixe reproduise exactement notre Univers. La cellule
+icosaédrique à douze ports est l’un de ces choix, et ses réponses fidèles forment
+exactement l’algèbre des forces du Modèle standard. La taille de la sphère en est un
+autre : divisée 202 fois, la sphère compte 20 × 4²⁰² ≈ 8,3 × 10¹²² cellules et
+4,86 × 10¹²² bits, et l’univers holographique qui y émerge correspond au nôtre par la
+taille, l’âge, la constante cosmologique et le taux d’expansion, avec un horizon à
+17,7 milliards d’années-lumière, un âge de 13,92 milliards d’années avec la part de
+matière mesurée (Planck : 13,8), une constante cosmologique 1,7 % sous la valeur de
+Planck et un taux d’expansion de 66,79 km/s/Mpc (Planck : 67,4 ± 0,5). Le niveau 201
+donne un univers deux fois plus petit et deux fois plus jeune, en expansion à
+133,6 km/s/Mpc, et le niveau 203 un univers deux fois plus grand et deux fois plus
+vieux, à 33,4 km/s/Mpc. De ces observations nous concluons que nous habitons la
+sphère de niveau 202.
+
 ## Ce que revendique OPH
 
 **OPH est le candidat à une théorie du tout le plus abouti qui existe aujourd’hui,
@@ -39,43 +80,13 @@ seule règle exécutable, avec des preuves vérifiées par machine.
 - **Preuve par simulation.** Une seule loi locale fixe s’exécute, et les registres de
   ses observateurs déchargent les prémisses dont les théorèmes ont besoin. Chacun peut
   les relancer. [À exécuter](#à-exécuter) · [Expériences](https://floatingpragma.ai/experiments/reciprocal-seam.html)
-- **Logique pure.** Tout part d’une seule exigence : un univers qui se crée lui-même
-  sans contradiction, T(U) = U. Une fois donnés la cellule et sa loi, les règles
+- **Logique pure.** La seule exigence est l’hypothèse d’autosimulation : un univers
+  qui se crée lui-même sans contradiction, T(U) = U. Une fois donnés la cellule et sa loi, les règles
   quantiques, les forces et la géométrie que les observateurs enregistrent en
   découlent par démonstration. [La base](docs/BASIS.md)
 - **Complétude.** Une seule loi porte la chaîne qui va d’un écran aléatoire aux
   registres quantiques, aux forces du Modèle standard, aux excitations durables, à
   l’espace-temps partagé avec gravitation et à la constante cosmologique.
-
-**Notre position.** L’équation de base d’OPH est l’autoréférence, T(U) = U. Elle
-dit, de façon informelle : « Je m’explique moi-même. » Notre hypothèse est que toute
-description mathématique cohérente qui résout cette équation est un univers qui
-existe. Notre Univers se donne l’existence en se lisant. On peut le décrire comme
-une boucle étrange mathématique hors du temps, ou comme le processus qui répond à une
-seule question : à quoi ressemble un univers cohérent qui se crée lui-même ?
-
-Notre position découle de cette hypothèse. Pour se donner l’existence, l’Univers doit
-faire naître des observateurs qui font la rétro-ingénierie de ses spécifications
-fondamentales, puis construisent le substrat sur lequel il s’exécute. OPH n’a donc
-pas à démontrer que ses spécifications sont uniques ou dérivées de premiers
-principes. Elle doit seulement démontrer qu’une architecture simple, qui exécute une
-seule règle de réparation fixe, peut créer un univers que les observateurs qui
-l’habitent ne peuvent distinguer du nôtre.
-
-OPH ne démontre donc aucune unicité. L’architecture du simulateur et sa taille sont
-conçues pour qu’une seule règle fixe reproduise exactement notre Univers. La cellule
-icosaédrique à douze ports est l’un de ces choix, et ses réponses fidèles forment
-exactement l’algèbre des forces du Modèle standard. La taille de la sphère en est un
-autre : divisée 202 fois, la sphère compte 20 × 4²⁰² ≈ 8,3 × 10¹²² cellules et
-4,86 × 10¹²² bits, et l’univers holographique qui y émerge correspond au nôtre par la
-taille, l’âge, la constante cosmologique et le taux d’expansion, avec un horizon à
-17,7 milliards d’années-lumière, un âge de 13,92 milliards d’années avec la part de
-matière mesurée (Planck : 13,8), une constante cosmologique 1,7 % sous la valeur de
-Planck et un taux d’expansion de 66,79 km/s/Mpc (Planck : 67,4 ± 0,5). Le niveau 201
-donne un univers deux fois plus petit et deux fois plus jeune, en expansion à
-133,6 km/s/Mpc, et le niveau 203 un univers deux fois plus grand et deux fois plus
-vieux, à 33,4 km/s/Mpc. De ces observations nous concluons que nous habitons la
-sphère de niveau 202.
 
 Là où le dossier est plus faible, nous le disons.
 
@@ -264,18 +275,10 @@ en dessous ne change jamais. Les motifs, si.
 
 ### 5. L’Univers se donne l’existence en se lisant
 
-L’équation fondamentale d’OPH est l’autoréférence :
-
-<p align="center"><b>T(U) = U</b></p>
-
-Retrouvez les règles d’un univers à partir de ses propres registres, construisez la
-machine qui les exécute, et vous obtenez le même univers, bâtisseurs compris. Tout
-univers qui s’explique ainsi lui-même sans enfreindre les lois de la logique existe.
-Il n’a besoin ni de dehors, ni de cause première, ni de personne pour le lancer. Toute
-solution cohérente est un univers valable : OPH ne revendique donc aucune architecture
-unique. Elle montre une solution complète et cohérente, et la cellule, la loi et la
-taille de la sphère n’ont pas d’autre justification : c’est ce que nous, les
-observateurs, retrouvons, et cela fonctionne.
+Voici l’[hypothèse d’autosimulation](#tout-commence-par-lhypothèse-dautosimulation)
+à l’œuvre. Retrouvez les règles d’un univers à partir de ses propres registres,
+construisez la machine qui les exécute, et vous obtenez le même univers, bâtisseurs
+compris.
 
 La nôtre est une solution très précise, et rigide. L’espace a trois directions, le
 temps avance pour chaque observateur, et les forces sont exactement celles du Modèle
@@ -283,11 +286,8 @@ standard. Changez l’une d’elles seule, et le reste ne tient plus.
 
 L’hypothèse est que la nôtre est la sphère divisée 202 fois, 20 × 4²⁰² ≈ 8,3 × 10¹²²
 observateurs natifs, et que les observateurs qui la construisent sont des observateurs
-avancés de la couche 2. De là où nous sommes, ce sont de futurs humains. Aucun
-théorème d’OPH ne fait de nous les habitants de cette sphère ; la taille, l’âge et
-l’expansion observés de notre Univers le font. Le monde holographique qui y émerge
-serait indiscernable, pour ses observateurs, de notre Univers.
-Trois choses parlent en faveur de l’hypothèse.
+avancés de la couche 2. De là où nous sommes, ce sont de futurs humains. Trois
+choses parlent en faveur de l’hypothèse.
 
 - **Nous sommes en train de le faire.** Des observateurs à l’intérieur de cet Univers
   retrouvent sa spécification exécutable à partir de leurs propres registres, comme
