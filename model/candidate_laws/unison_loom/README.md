@@ -9,7 +9,7 @@ link turns. Hand outcomes have no effect on subsequent transfers or
 field evolution.
 
 [Gauge forcing](GAUGE.md) · [Observable group](PERIOD.md) · [Whole-sphere test](SWEEP.md) · [Electric balance](BALANCE.md) · [Forecasts](RESULTS.md)
-· [Entropy and the same transfer](CUT.md) · [Lean proof](Cut.lean)
+· [Entropy and the same transfer](CUT.md) · [Three entropy contrasts](ROW.md) · [Lean proof](Cut.lean)
 · [Eight deliveries](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-loom)
 
 ## Why this law
@@ -123,11 +123,13 @@ python -B -m "$r.quotient"
 python -B -m "$r.period"
 python -B -m "$r.sweep"
 python -B -m "$r.cut"
+python -B -m "$r.row"
 python -B -m "$r.comparison"
 python -B -m "$r.radial"
 python -B -m pytest -q model/candidate_laws/unison_loom
 cd Lean
 lake env lean ../model/candidate_laws/unison_loom/Cut.lean
+lake env lean ../model/candidate_laws/unison_loom/Row.lean
 lake env lean ../model/candidate_laws/unison_loom/Period.lean
 lake env lean ../model/candidate_laws/unison_loom/Sweep.lean
 ~~~
