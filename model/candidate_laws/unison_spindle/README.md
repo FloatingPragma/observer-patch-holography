@@ -27,6 +27,9 @@ law has not been found.
 · [Do both horizons fit?](OUTGOING.md)
 · [Quantum current noise](NULL_CURRENT.md)
 · [What gravity would predict for a light beam](FOCUSING.md)
+· [Two readings of one source](OVERLAP_POWER.md)
+· [A ruler with contact labels](LABELLED_RULER.md)
+· [Does the hand keep the survey time?](OVERLAP_CLOCK.md)
 
 ## 1 · What changes during settlement?
 
@@ -197,6 +200,23 @@ squared incoming signal. Under the conformal scalar source and null
 balance assumptions this requires [a change in beam expansion](FOCUSING.md).
 There is no independent beam area reading in the archive.
 
+## Which contact did the survey read?
+
+Keep the contact label on blank reports too. The [labelled
+survey](LABELLED_RULER.md) then gives a central change in
+statistical curvature equal to the mean relative entropy of
+the three electric comparisons. The [load records](OVERLAP_POWER.md)
+force a nonzero change somewhere on each opening. Erasing the
+labels leaves every admitted answer unchanged but generally
+changes the inferred curvature. The 342 accepted answers resolve
+the angular response. The pass counts by themselves cannot
+resolve the effect of the source.
+
+This is a statistical ruler on preparations. The [independent
+test on 8,414 signs](OVERLAP_CLOCK.md) leaves the connection
+to local clock rates open. Relative entropy and physical energy
+also need an independent calibration.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
@@ -214,7 +234,8 @@ python -B -m "$p.seal"
 python -B -m "$p.meeting" --recompute
 python -B -m "$p.radar"
 for part in thermal joint_meter extraction paired partner contact feedback reciprocal inboxes \
-    boundary shell_wave memory_range incoming horizon outgoing null_current focusing
+    boundary shell_wave memory_range incoming horizon outgoing null_current focusing \
+    overlap_power survey_gate label_curvature overlap_clock
 do
   python -B -m "$p.$part"
 done

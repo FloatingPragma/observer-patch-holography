@@ -267,3 +267,59 @@ theorem beam_drop (g a b : ℝ) (hg : 0 ≤ g) (hab : a < b)
 assert_no_sorry improved
 assert_no_sorry beam_drop
 end Spindle.Focusing
+
+namespace Spindle.Overlap
+
+/-- Complete the square for a Gaussian electrical difference with
+variance six times the exponential weight of the survey reader. -/
+theorem complete_square (I D b : ℝ) :
+    (D-I)^2 + b^2*D^2 = (1+b^2)*(D-I/(1+b^2))^2 + I^2*b^2/(1+b^2) := by
+  have h : 0 < 1+b^2 := by positivity
+  field_simp
+  ring
+
+/-- Along a survey ray let u be squared displacement. The derivative
+of the measured affinity with respect to u gives half its second
+derivative with respect to displacement at the centre. -/
+theorem central_rate (I b : ℝ) :
+    HasDerivAt (fun u : ℝ => Real.exp (-(I^2/12)*(b^2*u)/(1+b^2*u)))
+      (-(I^2/6)*b^2/2) 0 := by
+  have d := (hasDerivAt_id' (0 : ℝ)).const_mul (b^2)
+  have h := ((d.const_mul (-(I^2/12))).div (d.const_add 1) (by norm_num)).exp
+  convert h using 1
+  simp
+  ring
+
+/-- Three separately surveyed contacts. Their signed mean increments
+sum to the recorded load change, irrespective of the loop forces. -/
+theorem recorded_change (a b c q : ℝ) (gauss : a+b+c=q) :
+    q^2/18 ≤ a^2/6+b^2/6+c^2/6 := by
+  subst q
+  nlinarith [sq_nonneg (a-b), sq_nonneg (b-c), sq_nonneg (c-a)]
+
+/-- The largest incident contact has magnitude at least one third when
+the home has a nonzero integer change. If the neighbour does not
+cancel that change, at least one remaining contact at these two homes
+has magnitude at least one quarter. -/
+theorem shared_pair (a b c d e : ℝ) (change : 1 ≤ |a+b+c|)
+    (largest : |b| ≤ |a| ∧ |c| ≤ |a|)
+    (mismatch : 1 ≤ |(a+b+c)+(-a+d+e)|) :
+    1/3 ≤ |a| ∧ (1/4 ≤ |b| ∨ 1/4 ≤ |c| ∨ 1/4 ≤ |d| ∨ 1/4 ≤ |e|) := by
+  constructor
+  · linarith [abs_add_le a b, abs_add_le (a+b) c, largest.1, largest.2]
+  · rw [show a+b+c+(-a+d+e) = b+c+(d+e) by ring] at mismatch
+    by_contra! h
+    linarith [abs_add_le b c, abs_add_le d e, abs_add_le (b+c) (d+e)]
+
+/-- Rest-component correction from keeping the information of
+non-admission. The cosines are the three pairwise bearing products. -/
+theorem joint_correction (a b c x y z : ℝ) :
+    (a+b+c)^2 - (a^2+b^2+c^2+2*a*b*x^2+2*b*c*y^2+2*c*a*z^2) =
+      2*(a*b*(1-x^2)+b*c*(1-y^2)+c*a*(1-z^2)) := by ring
+
+assert_no_sorry complete_square
+assert_no_sorry central_rate
+assert_no_sorry recorded_change
+assert_no_sorry shared_pair
+assert_no_sorry joint_correction
+end Spindle.Overlap
