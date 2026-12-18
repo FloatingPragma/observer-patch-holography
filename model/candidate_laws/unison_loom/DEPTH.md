@@ -10,6 +10,9 @@ the [Loom field reader](SURFACE.md) alone.
 · [Checks](test_channels.py) · [Hand comparison](HAND_CLOCK.md)
 · [Entropy calculation](RIM.md)
 
+For a time-dependent continuation and its flat control, see the
+[observer’s sky](SKY.md) and [modular clock](MODULAR_CLOCK.md).
+
 ## 2a · Which two readings?
 
 At the first active write use the first two angular bands of the
