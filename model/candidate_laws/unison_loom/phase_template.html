@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loom · Two visits to one detector</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f4;color:#172735;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#102b3b;color:#fff}
+main,.intro{max-width:1040px;margin:auto;padding:22px}
+small,.tag{font-size:.79rem;font-weight:650;letter-spacing:.07em;text-transform:uppercase}
+header small{color:#7ed6c7}
+h1{margin:7px 0;font:700 clamp(1.7rem,4vw,2.3rem)/1.15 Georgia,serif}
+h2{margin:.25rem 0 .5rem;font-size:1.12rem}
+p{margin:.45em 0}
+fieldset{border:none;padding:0;margin:0 0 15px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+select,button{color:#123344;background:white;border:1px solid #91a6a4;border-radius:6px;padding:6px;font:inherit;max-width:100%}
+button{cursor:pointer;padding:6px 12px}
+label{font-size:.89rem;font-weight:600}
+button:hover{background:#d0eae6}
+:focus-visible{outline:3px solid #d4892d}
+section{background:#fff;border:1px solid #d9e1e3;border-radius:10px;padding:18px;margin-bottom:14px}
+.meter{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.tag{color:#006c62}
+dl{display:grid;grid-template-columns:1fr auto;margin:.5em 0;gap:3px}
+dt,dd{margin:0;padding:4px 0;border-bottom:1px solid #e3e8ea}
+dd{font-weight:600}
+.muted{color:#4d6371;font-size:.9rem}
+summary{cursor:pointer;font-weight:650;color:#754512}
+.output{font-size:1.15rem;color:#065e56}
+.bar{background:#edf0f1;position:relative;border-radius:3px;height:16px;margin:.2rem 0 .6rem}
+.bar span{display:block;background:#06756b;height:100%;border-radius:3px}
+#needed{background:#b86c23}
+input{accent-color:#087869;max-width:100%;vertical-align:middle}
+#model{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0}
+@media(max-width:710px){.meter{display:block}main,.intro{padding:14px}section{padding:12px}dt,dd{font-size:.92rem}}
+</style>
+<header><div class="intro"><small>OPH · Unison Loom · Candidate law</small>
+<h1>Two visits to one detector</h1>
+<p>What did a home record after two choices at the same seam?</p></div></header>
+<main>
+<fieldset><label>Settlement <select id="source"></select></label>
+<label>Group <select id="group"></select></label>
+<button id="prev">Previous</button><button id="next">Next</button></fieldset>
+<h2 id="headline"></h2>
+<p id="holder"></p>
+<div class="meter" id="meters"></div>
+<section>
+<span class="tag">Conditional geometry · View from home 0</span>
+<h2>Could the signal reach that home in time?</h2>
+<p>Suppose the two sources and the holder are each at least the chosen fraction of a horizon radius from home 0 at emission. Allow two common periods for the signal to arrive.</p>
+<div id="model"><label>Clock <select id="rate"><option value="limit">Electric upper limit</option><option value="trial">11/9 every 13 periods</option><option value="slow">Slow growth</option></select></label>
+<label>Minimum radius <input type="range" min="0" max="100" value="5" id="floor"><output id="radius"></output></label></div>
+<div id="budgetText"></div><div class="bar"><span id="budget"></span></div>
+<div id="neededText"></div><div class="bar"><span id="needed"></span></div>
+<p id="result" aria-live="polite" class="output"></p>
+<p class="muted" id="explain"></p>
+</section>
+<p class="muted">A shared loop reports the same reading to five or six homes. This comparison requires each holder to receive it locally by the recorded deadline. A distributed detector or a later copy can change the bound. The trial clock fails the joint electric comparison. Slow growth and a steady scale remain possible. The final law is open.</p>
+</main>
+<script>
+const data=/* READINGS */null;
+const el=id=>document.getElementById(id);
+const fmt=n=>n.toFixed(3).replace('-', '−');
+const sign=n=>n>0?'+'+n:n.toString().replace('-', '−');
+const pair=(a,b)=>'('+fmt(a)+', '+fmt(b)+')';
+const percent=n=>(100*n).toFixed(3)+'%';
+const list=()=>data.histories[el('source').value];
+const current=()=>list()[el('group').selectedIndex];
+function panel(row,title) {
+ const [t,n,g,h,a,b,c,d]=row;
+ const card=document.createElement('section');
+ card.innerHTML='<span class="tag">'+title+' · Recorded</span><h2>Write '+t+' → '+(t+1)+'</h2>'+
+ '<dl><dt>First home’s gain</dt><dd>'+sign(g)+'</dd><dt>Triplet trace</dt><dd>'+pair(a,b)+'</dd>'+
+ '<dt>Doublet trace</dt><dd>'+pair(c,d)+'</dd></dl>'+
+ '<p class="muted">The two numbers are the real and imaginary readings at write '+(t+1)+'.</p>'+
+ '<details><summary>Replay the opposite choice</summary>'+
+ '<p>The first home’s gain becomes '+sign(h)+'. Including later contacts in the same write changes circulation by '+sign(n)+'.</p>'+
+ '<p>Under Loom, the triplet mean rotates by '+fmt(n/9)+' radians and the doublet mean by '+fmt(-n/6)+' radians. A single noisy reading cannot reveal either mean.</p></details>';
+ el('meters').append(card);
+}
+function update() {
+ const r=current(),b=el('floor').value/100;
+ const g={limit:data.gamma,trial:Math.log(11/9)/13,slow:.0001}[el('rate').value];
+ const travel=-Math.expm1(-2*g), chord=r.chord-.000001, sep=b*chord;
+ el('radius').textContent=Math.round(b*100)+'%';
+ const scale=Math.max(travel,sep,.00001);
+ el('budget').style.width=100*travel/scale+'%';el('needed').style.width=100*sep/scale+'%';
+ el('budgetText').textContent='Maximum light travel · '+percent(travel)+' of the horizon radius';
+ el('neededText').textContent='Minimum separation · '+percent(sep)+' of the horizon radius';
+ el('result').textContent=sep>travel?'Too far. At least one of the three homes must be closer to the centre.':'This distance test permits the proposed radii.';
+ el('explain').textContent='With log growth '+g.toFixed(6)+' per period, at least one radius must be at most '+percent(travel/chord)+' of the horizon radius if the choice changes the local reading. The angular bound uses the less restrictive of the two maps.';
+}
+function draw(){
+ const r=current(),[i,j,h]=r.homes;
+ el('headline').textContent='Homes '+i+' and '+j+' · Seam '+r.edge;
+ el('holder').textContent='Home '+h+' holds the reading at corner '+r.corner+'. The two offers are '+(r.last[0]-r.first[0])+' local writes apart. Receivers 0 and 319 agree on both records.';
+ el('meters').replaceChildren();panel(r.first,'Earlier');panel(r.last,'Later');update();
+}
+function setup(){
+ el('group').replaceChildren(...list().map((x,i)=>new Option((i+1)+' of '+list().length,i)));draw();
+}
+function move(n){el('group').selectedIndex=(el('group').selectedIndex+n+list().length)%list().length;draw();}
+Object.keys(data.histories).forEach(x=>el('source').add(new Option(x,x)));
+el('source').onchange=setup;el('group').onchange=draw;
+el('floor').oninput=update;el('rate').onchange=update;
+el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1);setup();
+</script>
+</html>
