@@ -120,24 +120,14 @@ distance. For a screen, try each vertex as the unknown source.
 Fit an intercept and a nonnegative slope against hop distance or
 angle. Average the predicted delay for tied best fits.
 
-For the two three-direction frames let \(U\pm V/\sqrt5\)
-be the [Gram matrix](delay_rank.py). The full fit has
-projection entries \(1/12+(U_{hj}\pm V_{hj}/\sqrt5)/4\).
-Its diagonal is \(1/3\). On deleting detector h divide
-the sum over the other eleven by \(1-1/3\), giving
-\[
- \widehat t_h=\frac18\left[\sum_{j\ne h}(1+3U_{hj})t_j
-       \ \pm\ \frac{3}{\sqrt5}\sum_{j\ne h}V_{hj}t_j\right].
-\]
-Keep both sums integral until the last step. A half-write
-requires the second sum to vanish, so the half is exact.
-Round the lag \(\ell-\widehat t_h\) to the nearest integer
-with halves toward the larger integer. In the two bands
-the same two loop and eight electric omissions land on
-a half-write across the training and test histories.
-
 For each method and meter tabulate how often the majority sign agrees
-with a later contrast sign at each rounded lag.
+with a later contrast sign against rounded label minus predicted
+delay. Round the difference to nine decimal places and take the
+nearest integer, resolving half writes toward the larger lag.
+Different numerical bases of the same frame placed exact ties
+on different sides of that boundary in the initial release.
+The closest other case is more than 0.004 writes from a tie.
+The [scores](delay_future.json) use the corrected rounding.
 Add one virtual hit and miss per observed lag. Fit a
 nondecreasing probability by weighted least squares, with a floor of
 one half. Interpolate between lags and extend by the endpoint values.

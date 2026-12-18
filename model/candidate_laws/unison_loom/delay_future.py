@@ -24,12 +24,6 @@ def map_times(times,ids,held,u,v,kind):
     if kind=='common':
         return times.mean(axis=1)
     if kind in ('slow','other'):
-        # With one omission the full hat matrix has leverage 1/3.
-        # Keep its two integer sums separate so a half-write stays exact.
-        if len(ids)==len(u)-1 and len(np.unique(ids))==len(ids):
-            rational = times @ (1+3*u[held,ids])
-            radical = times @ v[held,ids]
-            return (rational+(3 if kind=='slow' else -3)*radical/np.sqrt(5))/8
         a = design(frame(u,v if kind=='slow' else -v))
         return (times@np.linalg.pinv(a[ids]).T)@a[held]
     if kind=='surface':
@@ -60,7 +54,10 @@ def predict_delays(readings,u,v,kind):
 
 
 def lag(times):
-    return np.floor(.5+np.arange(CUT+1,WINDOW+1)-times[:,:,None]).astype(int)
+    """Round half writes toward the later lag, including negative lags."""
+    # Equivalent bases of the recovered frame give different last bits at ties.
+    delta = np.arange(CUT+1,WINDOW+1)-times[:,:,None]
+    return np.floor(np.round(delta,9)+.5).astype(int)
 
 
 def calibrate(timing,votes,observed):

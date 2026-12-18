@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loom · Arrival and response</title>
+<style>
+*{box-sizing:border-box}body{background:#f0f1eb;color:#123340;font:16px/1.48 system-ui;max-width:1080px;margin:auto;padding:30px}
+header{display:flex;justify-content:space-between;font-size:13px;font-weight:640;letter-spacing:.07em;gap:16px;color:#33645a}
+h1{font:normal clamp(34px,5vw,56px)/1.04 Georgia,serif;letter-spacing:-.04em;margin:16px 0}h2{font-size:19px;margin:0}
+p{margin:8px 0 18px}nav{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}label{font-size:13px;font-weight:640;display:grid;gap:4px;flex:1;min-width:150px}
+select,button{border:1px solid #b6c9c4;background:white;font:14px system-ui;color:#153943;border-radius:7px;padding:10px;cursor:pointer}
+button:hover,select:focus{background:#e0f4ed}
+article{display:grid;grid-template-columns:1.8fr 1fr;border-radius:14px;overflow:hidden;background:white}
+main,aside{min-width:0;padding:19px}aside{background:#103643;color:#fff}
+canvas{display:block;width:100%;height:306px;cursor:crosshair}
+.legend{display:flex;gap:14px;font-size:13px;flex-wrap:wrap;margin:8px 0}.green{color:#08796e}.orange{color:#b1531b}
+.small{font-size:13px;color:#486369}aside .small{color:#bdd7d3}aside p{margin-bottom:10px}
+.row{display:flex;align-items:center;gap:12px}input{accent-color:#126656;min-width:25px;flex:1}
+output{font:600 14px system-ui;min-width:76px}#values{border-top:1px solid #cee0da;font-size:15px;min-height:46px;padding-top:10px;font-variant-numeric:tabular-nums}
+table{font-size:14px;border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:10px 0;text-align:right;border-bottom:1px solid #41616c}td:first-child,th:first-child{text-align:left}tr.pick{color:#ffe3bd}tr.grow{color:#92e6d5}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:20px;font-size:14px}
+@media(max-width:760px){body{padding:16px 12px}article,footer{display:block}main,aside{padding:15px}header{font-size:11px}canvas{height:252px}label{min-width:135px}select{width:100%;padding:8px 4px}nav{gap:8px}}
+</style>
+<header><span>OPH &nbsp; / &nbsp; UNISON LOOM</span><span>Receivers 0 and 319</span></header>
+<h1>Arrival and response</h1>
+<p>A signal can reach a detector before it becomes easy to read. Does separating those times change which geometry predicts the records?</p>
+<nav>
+<label>First possible response<select id="rule"><option value="separate">Local repair limit</option><option value="tied">Fitted arrival</option></select></label>
+<label>Source width<select id="size"><option value="ring">One edge</option><option value="point">Point</option></select></label>
+<label>Meter<select id="meter"><option value="0">Loop</option><option value="1">Electric pair</option></select></label>
+<label>Compare with<select id="rival"><option value="ball_steady">Steady ball</option><option value="arc_steady">Round screen</option><option value="ball_shrink">Contracting ball</option></select></label>
+</nav>
+<article>
+<main>
+<div class="row"><h2 id="heading">Angle</h2><input aria-label="Angular separation" type="range" min="0" max="17" value="8" id="angle"></div>
+<div class="legend"><span>● Measured ± 1 SE</span><span class="green">━ Expanding ball</span><span class="orange" id="legend"></span></div>
+<canvas id="plot" aria-label="Mean angular response in units of single detector noise, by origin label"></canvas>
+<div class="row"><button id="play">Play</button><input aria-label="Origin label" type="range" min="1" max="44" value="26" id="time"><output id="tick"></output></div>
+<p id="values"></p><div class="small">Each mark averages signed evidence, in units of one projection's noise. Bars include reuse of a report across questions. The vertical line selects a reading on the full settled record.</div>
+</main>
+<aside>
+<h2>Both meters, all angles</h2>
+<p class="small">Measured on 8093 and 9093. Each fit uses 6093 and 7093. A lower error predicts the withheld records better.</p>
+<table><thead><tr><th>Reading</th><th>Rate</th><th>Error</th></tr></thead><tbody id="scores"></tbody></table>
+<p id="detail"></p>
+<div class="small">Rate is the proposed logarithmic growth per write. Error sums squared deviations across 1,566 comparisons after accounting for noise and correlations. All four simple models have detectable residuals.</div>
+</aside>
+</article>
+<footer>
+<section><h2>What the controls change</h2><p>Fitted arrival sets the signal to zero until the proposed travel time. The local repair limit lets the signal start at the first label allowed by the interaction. A separate curve fits the later rise. One edge includes the opening's immediate neighbours.</p></section>
+<section><h2>What observers agree on</h2><p>The same reports carry information across the sphere. The angles use a supplied round chart. Equal proper periods are hypothetical. These comparisons leave physical expansion and gravity open. Loom is a candidate. The final law remains open.</p></section>
+</footer>
+<script>
+const db=/*DATA*/,el=id=>document.getElementById(id),slider=el('time'),canvas=el('plot');
+const names={ball_grow:'Expanding ball',ball_steady:'Steady ball',arc_steady:'Round screen',ball_shrink:'Contracting ball'};
+let timer=null;
+function draw(){
+ const separate=el('rule').value==='separate',size=el('size').value;
+ const rows=db.cases[el('rule').value+'_'+size],m=+el('meter').value,i=+el('angle').value,k=el('rival').value;
+ const y=db.readings[m][i],sd=db.errors[m][i],u=rows.ball_grow.curves[m][i],v=rows[k].curves[m][i];
+ slider.max=y.length;
+ const t=+slider.value-1;
+ el('heading').textContent=db.angles[i].toFixed(1)+'°';
+ el('legend').textContent='┅ '+names[k];
+ el('tick').textContent='Label '+(t+1);
+ el('values').textContent='Measured '+y[t].toFixed(3)+' ± '+sd[t].toFixed(3)+' · Expanding '+u[t].toFixed(3)+' · '+names[k]+' '+v[t].toFixed(3);
+ el('scores').innerHTML=Object.keys(names).map(a=>'<tr class="'+(a===k?'pick':a==='ball_grow'?'grow':'')+'"><td>'+names[a]+'</td><td>'+rows[a].g.toFixed(3)+'</td><td>'+rows[a].q.toFixed(1)+'</td></tr>').join('');
+ el('detail').textContent=separate&&size==='ring'?'The expanding and steady balls differ by '+Math.abs(rows.ball_steady.q-rows.ball_grow.q).toFixed(2)+' in score. The noise in that difference has standard deviation '+db.steady_se.toFixed(2)+'. ':(separate?'The first allowed response uses the repair rule.':'The fitted flight controls the earliest rise.')+' Compare the scores under the other source width.';
+ const w=canvas.clientWidth,h=canvas.clientHeight,r=devicePixelRatio||1;canvas.width=r*w;canvas.height=r*h;
+ const c=canvas.getContext('2d');c.scale(r,r);c.font='11px system-ui';
+ const x=j=>34+(w-47)*j/(y.length-1),Y=a=>h-28-(h-40)*(a+.4)/1.3;
+ const line=(a,b,e,f,col,d=1)=>{c.beginPath();c.moveTo(a,b);c.lineTo(e,f);c.strokeStyle=col;c.lineWidth=d;c.stroke()};
+ c.textAlign='right';c.fillStyle='#45616b';
+ for(let j=-1;j<=4;j++){line(31,Y(j/5),w-9,Y(j/5),j?'#e3ecea':'#8faeb0');c.fillText((j/5).toFixed(1),27,Y(j/5)+4)}
+ c.textAlign='center';for(const j of [1,10,20,30,y.length])c.fillText(j,x(j-1),h-7);
+ line(x(t),10,x(t),h-24,'#9cafbd',1.5);
+ for(let j=0;j<y.length;j++){
+  line(x(j),Y(y[j]-sd[j]),x(j),Y(y[j]+sd[j]),'#859ca7');
+  c.beginPath();c.arc(x(j),Y(y[j]),j===t?4:2.2,0,Math.PI*2);c.fillStyle='#16384b';c.fill();
+ }
+ for(const [arr,col,dash] of [[u,'#078473',[]],[v,'#c15b1e',[5,4]]]){
+  c.beginPath();c.setLineDash(dash);arr.forEach((a,j)=>j?c.lineTo(x(j),Y(a)):c.moveTo(x(j),Y(a)));c.lineWidth=2.5;c.strokeStyle=col;c.stroke();
+ }
+}
+function pause(){clearInterval(timer);timer=null;el('play').textContent='Play'}
+for(const id of ['rule','size','angle','time','meter','rival'])el(id).oninput=()=>{pause();draw()};
+el('play').onclick=()=>{if(timer){pause();return}if(slider.value===slider.max)slider.value=1;draw();el('play').textContent='Pause';timer=setInterval(()=>{slider.stepUp();draw();if(slider.value===slider.max)pause()},200)};
+canvas.onclick=e=>{pause();slider.value=1+Math.round((+slider.max-1)*(e.offsetX-34)/(canvas.clientWidth-47));draw()};
+window.onresize=draw;draw()
+</script>
+</html>
