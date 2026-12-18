@@ -14,6 +14,13 @@ field evolution.
 
 ## What can each observer see?
 
+**Could the hand give the expansion rate directly?**
+On each 320-home settlement the [late electric changes](LOCAL_OPTICAL.md)
+are too large for that conversion with fixed comoving
+rulers. The comparison allows a separate starting weight
+at every corner. It uses no later link evolution. Slower
+growth and a steady scale both survive.
+
 **What arrives next?** On each of four 320-home spheres,
 every home can forecast some electric openings one local
 version before their first copies arrive. On [83,520 distinct
@@ -568,7 +575,7 @@ for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aper
     phase_choice phase_copies phase_step phase_optical phase_radius phase_brightness \
     impulse_home impulse_inbox impulse_order impulse_phase impulse_replay impulse_events impulse_radar \
     polarity_scores polarity_hidden polarity_region polarity_forecast polarity_support polarity_resolution polarity_null polarity_clock \
-    local_rate_rank local_rate_trace local_rate_checks local_rate_trial local_rate_fit local_rate_hold local_rate_twin local_rate_inbox
+    local_rate_rank local_rate_trace local_rate_checks local_rate_trial local_rate_fit local_rate_hold local_rate_twin local_rate_inbox local_optical
 do
     python -B -m "$r.$task"
 done
@@ -610,4 +617,5 @@ lake env lean ../model/candidate_laws/unison_loom/Impulse.lean
 lake env lean ../model/candidate_laws/unison_loom/Polarity.lean
 lake env lean ../model/candidate_laws/unison_loom/PolarityClock.lean
 lake env lean ../model/candidate_laws/unison_loom/LocalRate.lean
+lake env lean ../model/candidate_laws/unison_loom/LocalOptical.lean
 ~~~
