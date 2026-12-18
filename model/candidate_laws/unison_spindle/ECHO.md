@@ -84,10 +84,23 @@ python -B -m model.candidate_laws.unison_spindle.echo_view spindle-radar.html
 
 Open the output locally. The [viewer](echo_viewer.html) places
 observer 0 at the centre. A home at parent lag d contributes
-its active reports through label $n-d$ to local version n.
-These counts follow the dependency lists. The displayed lengths
-come from [the proposed positions](RADAR.md). The modular scale
-uses the ordinary branch of the supplied clock. Change the
-expansion setting to keep all received signs and vary the
-assigned ranges. The plot displays a finite set of addresses.
-It leaves the physical dimension, expansion and gravity open.
+its active reports through label $n-d$ to local version n during
+repair. A parent commitment can depend on signs whose individual
+values have yet to reach the receiver. The [delivery reader](echo_view.py)
+separates this ancestry, computed in hindsight, from the local
+signs and the complete packets arriving after active repair.
+
+| Local label on L2-6093 | Signs in active ancestry | Active signs readable by 0 |
+|---|---:|---:|
+| 17 | 548 | 6 |
+| 165, active stop | 2,683 | 7 |
+| 188, final packet | 2,683 | 2,829 |
+| 189, private seal | 2,683 | 2,829 |
+
+This corrects the earlier replay label which counted ancestry
+as receipt. The final private minus sign at 0 is separate.
+The modular scale uses the ordinary branch of the supplied
+clock. The [proposed distances](RADAR.md) freeze at active stop.
+Changing the expansion setting preserves the actual reports.
+The [continuous clock test](COAST.md) asks whether those settings
+can also predict the signs of a clock carried along the routes.

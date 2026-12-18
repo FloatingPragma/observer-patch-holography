@@ -32,8 +32,8 @@ label{display:flex;align-items:center;gap:9px}
 </style>
 <main>
 <header><span>OPH / UNISON SPINDLE</span><span>OBSERVER 0</span></header>
-<h1>How far did the report travel?</h1>
-<p>Change the geometry while keeping every measurement fixed. The points use proposed positions, centred on home 0. A point appears when the first active record from that home enters 0’s history.</p>
+<h1>When could observer 0 read the signs?</h1>
+<p>Change the geometry while keeping every measurement fixed. The points use proposed positions, centred on home 0. Blue marks the ancestry of the active journal, reconstructed after delivery. Teal marks origins whose signs are available to read.</p>
 <nav>
 <label>Sphere <select id="key"></select></label>
 <label>Scale <select id="scale"><option value=".999">Expanding</option><option value="1">Steady</option><option value="1.001">Contracting</option></select></label>
@@ -44,9 +44,10 @@ label{display:flex;align-items:center;gap:9px}
 <div class="bar"><div>Local write <span class="val" id="time"></span></div><div>Modular units <span id="mod"></span></div></div>
 <input id="clock" aria-label="Observer 0 local write" type="range" min="1" step="1">
 <canvas id="sky" aria-label="Rotatable projection of a proposed three-dimensional chart with a marked dependency path"></canvas>
-<div class="keys"><span class="teal">● Origin packets received</span><span class="gold">● Selected path</span><span>Drag to turn</span></div>
-<p class="note">The path shows audited parent links in hindsight. Its marked points can include homes whose first report has yet to reach 0.</p>
-<div class="bar"><div>Reporting homes<br><span class="val" id="count"></span></div><div>Signs received<br><span class="val" id="signs"></span></div><div>Range factor<br><span class="val gold" id="factor"></span></div></div>
+<div class="keys"><span class="teal">● Signs available</span><span style="color:#93b5fa">● Ancestry</span><span class="gold">● Selected path</span><span>Drag to turn</span></div>
+<p class="note">The gold path traces parent links in hindsight. The active chart freezes when repair ends.</p>
+<p id="phase" class="note"></p>
+<div class="bar"><div>Origins read<br><span class="val" id="count"></span></div><div>Readable signs<br><span class="val" id="signs"></span></div><div>Signs in ancestry<br><span class="val" style="color:#93b5fa" id="ancestry"></span></div><div>Range factor<br><span class="val gold" id="factor"></span></div></div>
 </section>
 <aside>
 <h2>Choose a sign recorded by 0</h2>
@@ -71,10 +72,11 @@ for(const k in data)key.add(new Option(k,k));
 let az,tilt,index=0,drag;
 function resetView(){az=.64;tilt=-.56}
 function show(){
- const row=data[key.value],e=row.echo.events[index],t=+clock.value,q=+scale.value,f=q**(1-t);
+ const row=data[key.value],e=row.echo.events[index],t=+clock.value,q=+scale.value,f=q**(1-Math.min(t,row.writes));
  put("time",t);put("mod",(t*Math.PI/(6*Math.log(3))).toFixed(2));put("factor",f.toFixed(3)+"×");
- put("count",row.hops.filter(d=>d<t).length+" / 320");
- put("signs",row.signs.reduce((total,h,k)=>total+(k<t?h.filter(i=>k+1+row.hops[i]<=t).length:0),0));
+ const [origins,readable,ancestors]=row.counts[t-1];
+ put("count",origins+" / 320");put("signs",readable);put("ancestry",ancestors);
+ put("phase",t<=row.writes?"Repair · 0 reads its own signs. A parent commitment can depend on a remote sign before the sign arrives.":t<row.counts.length?"Delivery · Each new packet gives the complete active record of one origin.":"Sealed · 0 also records a private "+(row.terminal>0?"+":"−")+" sign, excluded from both active counts.");
  put("relay","0 → "+row.echo.relay+" → 0");
  put("status","Home 0 launches at "+e.launch+". Its sign affects the relay at "+e.relay_write+". The relay’s record enters 0’s ancestry at "+e.return_write+". The round trip spans "+row.echo.lag+" writes.");
  put("direct",q<1?"In the expanding chart the late return limits the first direct echo to "+row.echo.early_max_at_q999.toFixed(3)+" periods. At least "+row.echo.minimum_extra_periods.toFixed(3)+" periods of additional delay are needed before the observed arrival window.":q===1?"In the steady chart these two equal lags allow one constant distance. That test alone cannot establish the distance.":"Contraction reverses the comparison. The later unimpeded echo from the same comoving mirror would take less proper time.");
@@ -87,7 +89,10 @@ function show(){
  const a=x*Math.cos(az)+z*Math.sin(az),b=z*Math.cos(az)-x*Math.sin(az);
  return [w/2+f*s*a,h/2+f*s*(y*Math.cos(tilt)-b*Math.sin(tilt)),(b*Math.cos(tilt)+y*Math.sin(tilt))/rad,i]});
  function dot([x,y],color,size){ctx.beginPath();ctx.fillStyle=color;ctx.arc(x,y,size,0,7);ctx.fill()}
- for(const p of [...pos].sort((a,b)=>a[2]-b[2]))if(row.hops[p[3]]<t)dot(p,"rgba(98,215,213,"+(.65+.3*p[2])+")",2.2+p[2]);
+ for(const p of [...pos].sort((a,b)=>a[2]-b[2])){
+  const d=row.hops[p[3]],read=d===0||row.writes+d<=t;
+  if(read||d<Math.min(row.writes,t))dot(p,(read?"rgba(98,215,213,":"rgba(132,166,229,")+(.65+.3*p[2])+")",2.2+p[2]);
+ }
  const path=row.path.concat(row.path.slice(0,-1).reverse());
  for(let i=1;i<row.path.length;i++){const a=pos[path[i-1]],b=pos[path[i]];ctx.beginPath();ctx.strokeStyle=t>=e.launch+i?"#ffd18b":"#76623d";ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();dot(b,"#ffbd68",3)}
  const k=t-e.launch;
@@ -98,7 +103,7 @@ function show(){
 }
 function select(i,field){index=i;clock.value=data[key.value].echo.events[i][field];show()}
 function setup(){
- const row=data[key.value];clock.max=row.writes;el("marks").replaceChildren();
+ const row=data[key.value];clock.max=row.counts.length;el("marks").replaceChildren();
  row.echo.events.forEach((e,i)=>{const b=document.createElement("button");b.textContent=e.launch+(e.sign>0?" +":" −");b.onclick=()=>select(i,"launch");el("marks").append(b)});
  resetView();select(0,"return_write");
 }
