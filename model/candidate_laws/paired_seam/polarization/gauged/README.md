@@ -14,6 +14,10 @@ has a measurable energy response without any external charge. A
 different transfer to a stationary reference gives a bound for one
 number change. The two experiments ask different questions.
 
+The [motion test](MOTION.md) then prepares the field, changes the two
+field prices and releases a missing occupation. It gives a persistent
+energy band and predicts what two other homes can read on each sphere.
+
 These are finite implications and calculated probabilities. The
 [report](__main__.py) gives the SHA-256 of each wiring archive from
 [release 20261203-electric-seams-v1](../../../reciprocal_seam_v5/preparations.json),
@@ -446,11 +450,10 @@ whole sphere.
 
 The receiving home helps make a controlled comparison with observer
 0. Its independent clock and a shared range do not follow from these
-gates. The conversion bit has a declared rate. The proof does not
-transfer the earlier free propagation or cooling protocol through
-the gauge interaction. In particular a field can bind matter to
-the stationary reference. A neutral energy signal can also come
-from a bound composite. Neither experiment separates a freely
-propagating constituent from these alternatives. A test of separation,
-an independent metric and a species measurement are still needed
-before interpreting any cost as an electron rest energy.
+gates. The conversion bit has a declared rate. The [controlled
+release](MOTION.md) transfers the earlier motion test in a specified
+range of field prices. A field can still bind matter to the stationary
+reference over a larger range. The neutral signal can also come from
+a bound composite. An independent metric, a test of long-range
+separation and a species measurement are still needed before
+interpreting any cost as an electron rest energy.

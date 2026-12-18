@@ -9,6 +9,7 @@ from ..law import Law, hopping
 from .contact import panel, physical
 from .echo import clock, decode, elapsed, forecast, guaranteed_error, instrument, signed, tilt_band
 from .law import Gauge, certificate, charges
+from .mobile import forecast as flight
 from .neutral import line
 
 
@@ -35,7 +36,7 @@ def exact(g, homes, spins, p, mass, gauge):
     return row
 
 
-def calculate(level):
+def calculate(level, *, with_flight=False):
     g = load_sphere(level)
     t = hopping(g)
     cert = certificate(g)
@@ -52,7 +53,7 @@ def calculate(level):
         "weak_pair_centre_or_global": line([ww]*2, charges("centre")[3:], [1, -1], v),
         "four_electric_or_global": line([wc]*3+[ww], electric[:4], [1]*4, v),
     }
-    return {
+    result = {
         "level": level, "sha256": PINS["levels"][str(level)]["archive"],
         "selection": cert, "observer": meter, "neutral_pulses": lines,
         "twist_radius_below": guaranteed_error(meter, TWIST),
@@ -62,6 +63,9 @@ def calculate(level):
         "transfer_recovered_envelope": {
             k: forecast(meter, baseline, m, .001, ERROR) for k, m in masses.items()},
     }
+    if with_flight:
+        result["mobile"] = flight(g)
+    return result
 
 
 def main():
@@ -74,7 +78,7 @@ def main():
         "profiles": Law(), "link_charges": {b: charges(b) for b in BRANCHES},
         "kappa_and_beta_for_readings": [gauge.kappa, gauge.beta],
         "twist_gate": TWIST, "tilt_gate": TILT, "transfer_gate": .001, "radius": ERROR,
-        "spheres": [calculate(level) for level in range(1, 5)],
+        "spheres": [calculate(level, with_flight=True) for level in range(1, 5)],
         "one_component": [exact(g, corner[:2], 2, p, 12, gauge) for p in (0, 2, -3, -1, 3)]
                          + [exact(g, corner, 1, 3, 12, gauge)],
     }
