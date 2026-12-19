@@ -19,8 +19,8 @@ DTYPE = [('write', int), ('receiver', int), ('age', int), ('stay', bool),
          ('plus', bool), ('poly', complex, (STOP+1,)), ('high', complex)]
 
 
-def design(info, contrast, signs, *, native=False):
-    """Amplitudes polynomial in exp(-i low), plus one power of exp(-i high)."""
+def design(info, contrast, signs, *, native=False, stop_wait=False):
+    """Amplitudes in the free phases. With stop_wait only firing addresses turn."""
     m = reader.layout(info)
     if native:
         from ..unison_loom.connection import Mesh
@@ -51,11 +51,14 @@ def design(info, contrast, signs, *, native=False):
         gain = code//3 % 3 - code//27
         swaps = (gain != 0) & ((code//27 + code//9 % 3) % 2 == 1)
         stay = np.ones(n, bool)
-        age += 1
+        age += ask[k] if stop_wait else 1
         # Split each pre-contact triplet. Keep the doublet coefficient at
         # degree zero throughout and attach its phase at the final read.
         new = np.zeros((n, 5, k+2), complex)
         fixed = AXIS @ hand[:, :3]
+        if stop_wait:
+            # The opening address of a moving hand always fires.
+            fixed[~ask[k]] = hand[~ask[k], :3]
         new[:, :3, :-1] = fixed
         new[:, :3, 1:] += hand[:, :3] - fixed
         new[:, 3:, 0] = hand[:, 3:, 0]

@@ -8,7 +8,7 @@ from ..registration import terminal
 from . import journeys
 
 
-def sample(record):
+def sample(record, *, forecast=True):
     key, info, tape, h, alt = record
     mask = h != 0
     if not np.array_equal(mask, alt != 0):
@@ -34,18 +34,20 @@ def sample(record):
         raise ValueError('lost a contact')
     # Both orientations see the same transaction. The guide uses the opening
     # differences and transactions alone. Check it by the electric update.
-    control = tape['lo']-tape['hi']
-    probe = reader.replay(info, dict(lo=control/2, hi=-control/2), mask, stop=n)
-    loops = probe['loop']
-    guide = ((2*loops[:, :, 1]-3*loops[:, :, 3])/5)@b.T
-    impulse = np.diff(probe['electric'], axis=0, prepend=np.zeros_like(f[:1]))
-    np.testing.assert_allclose(guide, f[:n]-impulse, atol=1.e-7, rtol=0.)
     # No opening of the same hand can move and avoid a reset.
     moving = mask[t, at]
     earlier = o[t, e]-o[t+1, e]
     later = c[t-1, e]-c[t, e]
-    rows = dict(time=t, edge=e, role=role, moving=moving, guide=guide[t, e],
+    rows = dict(time=t, edge=e, address=at, role=role, moving=moving,
                 opening=earlier, closing=later, force=(z[:n]@b.T)[t, e])
+    if forecast:
+        control = tape['lo']-tape['hi']
+        probe = reader.replay(info, dict(lo=control/2, hi=-control/2), mask, stop=n)
+        loops = probe['loop']
+        guide = ((2*loops[:, :, 1]-3*loops[:, :, 3])/5)@b.T
+        impulse = np.diff(probe['electric'], axis=0, prepend=np.zeros_like(f[:1]))
+        np.testing.assert_allclose(guide, f[:n]-impulse, atol=1.e-7, rtol=0.)
+        rows['guide'] = guide[t, e]
     return key, b, count, rows
 
 

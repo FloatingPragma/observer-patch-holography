@@ -82,8 +82,11 @@ def possible(conditions):
         for sign in (-1, 1):
             exclude = sign*gap > allowance+1.e-7
             keep &= ~(exclude[:-1] & exclude[1:])
-    if not keep.any():
-        return []
+    return bands(v, keep)
+
+
+def bands(v, keep):
+    """Map all runs of retained cells back to rates. None denotes infinity."""
     change = np.diff(np.r_[False, keep, False].astype(int))
 
     def ratio(i):
