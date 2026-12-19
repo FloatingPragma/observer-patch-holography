@@ -23,13 +23,15 @@ PREFIX = [(2, s) for s in range(1492001, 1492005)]
 
 
 def panel(root):
+    if root.name == "confirm":
+        return [(3, 1513001)], "CONFIRM_PLAN.md"
     if root.name == "phase":
         return [(3, 1503001)], "PHASE_PLAN.md"
     if root.name == "prefix":
         return PREFIX, "PREFIX_PLAN.md"
     if root.name == "sample":
         return STARTS, "PLAN.md"
-    raise ValueError("expected a panel named sample, prefix or phase")
+    raise ValueError("expected a panel named sample, prefix, phase or confirm")
 
 
 def check_copies(log, tape, book):

@@ -101,6 +101,8 @@ def groups(rows):
 
 
 def report(root=run.ROOT, native=False):
+    if root.name == "confirm":
+        raise ValueError("use the prespecified count and pattern test in confirm.py")
     short = root.name in ("prefix", "phase")
     if native and short:
         raise ValueError("diagnostic only on original starts")
