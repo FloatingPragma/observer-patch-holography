@@ -1,5 +1,12 @@
 # Unison Spindle
 
+**Can the observers time each leg of a return?** In [96
+repetitions of two returns](ordered_clock/README.md), receivers
+0 and 319 place complete hand readings on all four Spindle
+legs. Each requires motion. One return has just one whole
+reading. A contact inside that reading shows why the sum of
+complete hand signals cannot assign a time to every meeting.
+
 **Can receivers recognise a launch from the first report?**
 In [128 paired experiments](source_front/README.md) at Level 2,
 electric readings at least two steps away identify the hidden
