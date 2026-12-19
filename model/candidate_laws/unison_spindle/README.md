@@ -1,5 +1,16 @@
 # Unison Spindle
 
+**Can the field recover the entropy of a repair?** On four
+complete L3 histories, the [two-visit experiment](reunion_stock/README.md)
+finds changes in transaction entropy invisible to the means and
+covariances of both field channels at one cut. Third and fourth
+correlations [recover the derivative](reunion_stock/INVERSE.md)
+for single and pair changes in the conditional distribution.
+The individual field readings lack the precision to measure it.
+The full transactions retain the count. [Choosing only paths
+that stay within a pair](reunion_stock/MOTION.md) can create
+an apparent attraction.
+
 **Which three directions do observers distinguish?** Homes 0 and
 1279 can [compare 3,297 transported hand signs](seal_survey/README.md)
 on four settled L3 spheres. Each history challenges a common
