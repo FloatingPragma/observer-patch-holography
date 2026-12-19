@@ -144,3 +144,37 @@ def test_only_primary_expected_improvements_qualify():
     assert not case('report', 1., 2.146)
     assert not case('home', 2.2, 2.29)
     assert case('home', 2.2, 2.31)
+
+
+def test_mutate_both_streams_before_split(monkeypatch):
+    key = 'L2-7093'
+    entry = json.loads((law.HERE/'manifest.json').read_bytes())[key]
+    info, tape, h = clock_trial.read(law.HERE, key, entry)
+
+    def extract(a, b):
+        def deliveries(root, **kwargs):
+            yield key, info, tape, a, b
+        monkeypatch.setattr(replay.split, 'deliveries', deliveries)
+        return replay.audit(None, [key], {})
+
+    ids, d, tags, y = extract(h, -h)
+    flipped, damaged, labels, other = extract(-h, h)
+    assert ids == flipped
+    np.testing.assert_array_equal(tags, labels)
+    np.testing.assert_array_equal(d, damaged)
+    for arm in replay.fresh.ARMS:
+        np.testing.assert_array_equal(y[arm], ~other[arm])
+    for name in ('home', 'report'):
+        assert env.design(d, tags, name, (.52, 1.37))[0] == env.design(
+            damaged, labels, name, (.52, 1.37))[0]
+
+    original = calibrate.records
+
+    def leaking(info, tape, stream):
+        data, groups = original(info, tape, stream)
+        keep = stream[data['write']-1, data['receiver']] > 0
+        return data[keep], groups[keep]
+
+    monkeypatch.setattr(calibrate, 'records', leaking)
+    with pytest.raises((AssertionError, ValueError)):
+        extract(h, -h)

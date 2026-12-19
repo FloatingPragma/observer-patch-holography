@@ -152,12 +152,13 @@ def main():
     args = parser.parse_args()
     if args.replication:
         frozen = json.loads(args.replication.read_bytes())
-        got = run(args.root, args.out, frozen['keys'], frozen['manifests'], True)
+        run(args.root, args.out, frozen['keys'], frozen['manifests'], True)
     else:
         pins = json.loads((predict.HERE/'receiver.json').read_bytes())['manifests']
-        got = run(args.root, args.out, fresh.RECEIVER_KEYS, pins)
+        run(args.root, args.out, fresh.RECEIVER_KEYS, pins)
     if args.verify:
-        check(got, json.loads(args.verify.read_bytes()))
+        # JSON serializes tuple group keys as lists. Compare the actual files.
+        check(json.loads((args.out/'result.json').read_bytes()), json.loads(args.verify.read_bytes()))
         print('All receipt fields verified.')
 
 
