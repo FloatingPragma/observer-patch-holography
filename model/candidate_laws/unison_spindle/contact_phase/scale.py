@@ -46,23 +46,6 @@ def reduce_form(form, exposures, arm):
     return phase.Form(high[None], basis.T@form.gram@basis, base)
 
 
-def batch(forms, cells, h, limit):
-    """One tangent in the harmonic coordinates for each path class."""
-    loss = np.zeros(len(cells))
-    gradient = np.zeros_like(cells)
-    remainder = np.zeros(len(cells))
-    for f in forms:
-        v = f.feature(cells)
-        g = 2*v@f.gram
-        loss += .5*(v*g).sum(axis=1)
-        n = len(f.frequencies)
-        a, b = g[:, :n], g[:, n:2*n]
-        gradient += (b*v[:, :n]-a*v[:, n:2*n])@f.frequencies
-        delta = abs(f.frequencies).sum(axis=1)*h
-        remainder += np.sqrt(a*a+b*b)@(.5*delta**2)
-    return loss-limit-abs(gradient).sum(axis=1)*h-remainder, loss-limit
-
-
 def measures(lo, hi, arm):
     """Enclose absolute durations and their fractions of the stationary period."""
     total_lo = lo.sum(axis=1)
@@ -89,11 +72,11 @@ def measures(lo, hi, arm):
     return np.array([[a.min(), b.max()] for a, b in ranges])
 
 
-def enclose(forms, arm, depth=12, verbose=False):
-    """Cover the closed positive simplex. Skip boxes enclosed by surviving witnesses."""
+def enclose(forms, arm, depth=12, *, slack=0.):
+    """Cover the closed positive simplex. Retain all unresolved cells on stopping."""
     dimension = len(forms[0].base)
     steps = np.array(list(product((-1, 1), repeat=dimension)))
-    limit = sum(f.loss(f.base) for f in forms)+cover.ALLOW
+    limit = sum(f.loss(f.base) for f in forms)+cover.ALLOW+slack
     h = np.pi
     cells = np.full((1, dimension), h)
     witness = measures(forms[0].base[None], forms[0].base[None], arm)
@@ -105,7 +88,7 @@ def enclose(forms, arm, depth=12, verbose=False):
             children = children[children.sum(axis=1) <= TURN+dimension*h+1.e-12]
             if not len(children):
                 continue
-            lower, exact = batch(forms, children, h, limit)
+            lower, exact = cover.margins(forms, children, h, limit)
             survived = children[(exact <= -1.e-7) & (children.sum(axis=1) <= TURN)]
             if len(survived):
                 intervals = measures(survived, survived, arm)
@@ -115,14 +98,12 @@ def enclose(forms, arm, depth=12, verbose=False):
         cells = np.vstack(keep)
         if not len(cells):
             raise ValueError('incompatible nominal clock')
-        if verbose:
-            print(arm, level, len(cells), np.round(measures(np.maximum(0, cells-h), cells+h, arm)[0], 5), flush=True)
-        if len(cells)>250000:
-            raise RuntimeError('refine only the boundary before going deeper')
+        if len(cells) > 20000:
+            break
     intervals = measures(np.maximum(0, cells-h), cells+h, arm)
     labels = ['total', 'opening' if arm == 0 else 'ends', 'gap1', 'gap2', 'internal']
     if arm == 0:
         labels += ['closing', 'after_first']
     labels = ['total']+[v for key in labels[1:] for v in (key, key+'_fraction')]
-    return dict(depth=depth, cells=len(cells), outer=dict(zip(labels, intervals.tolist(), strict=True)),
+    return dict(depth=level+1, cells=len(cells), outer=dict(zip(labels, intervals.tolist(), strict=True)),
                 witnesses=dict(zip(labels, witness.tolist(), strict=True)))

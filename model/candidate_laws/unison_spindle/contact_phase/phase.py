@@ -28,6 +28,11 @@ def amplitude(rows, gaps):
         triplet = triplet@gate.transpose(0, 2, 1)
         pair = np.eye(2)+z.conj()*ports.Q[k, 3:, 3:]
         doublet = (pair@doublet[:, :, None])[:, :, 0]
+        if 'link' in rows.dtype.names:
+            move = rows['at'] == i+1
+            link = rows['link'][move]
+            triplet[move] = triplet[move]@link[:, :3, :3].transpose(0, 2, 1)
+            doublet[move] = (link[:, 3:, 3:]@doublet[move, :, None])[:, :, 0]
     analyzer = TEST[rows['home'] % 2].conj()
     low = np.einsum('ijk,ik->ij', triplet, analyzer[:, :3])
     high = (doublet*analyzer[:, 3:]).sum(axis=1)

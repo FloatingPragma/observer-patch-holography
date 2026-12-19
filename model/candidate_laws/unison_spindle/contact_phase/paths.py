@@ -25,13 +25,17 @@ def gaps(route):
 
 
 def extract(info, tape, spindle, loom):
-    """For a singly exchanged hand use the sender prefix and the receiver suffix."""
     layout = reader.layout(info)
+    words = sphere._codes(info).reshape(layout.n, -1, 3)[:, 0].astype(int)
+    return select(layout, words, tape['lo'][0]-tape['hi'][0],
+                  np.column_stack((spindle[0], loom[0])), np.ones(layout.n, bool))
+
+
+def select(layout, words, contrast, receive, reset, links=None):
+    """For a singly exchanged hand use the sender prefix and the receiver suffix."""
     n = layout.n
-    words = sphere._codes(info).reshape(n, -1, 3)[:, 0].astype(int)
     before, peer, after = words//27, words//9 % 3, words//3 % 3
     exchange = (abs(peer-before) == 1) & (after != before)
-    receive = np.column_stack((spindle[0], loom[0]))
     ask = (before != after).any(axis=1)
     np.testing.assert_array_equal(receive != 0, np.column_stack((ask, ask)))
     local = np.full((n, 3), -1)
@@ -44,7 +48,7 @@ def extract(info, tape, spindle, loom):
     other = (i+j)[local]-np.arange(n)[:, None]
     remote = (a+b)[local]-np.arange(3)
     side = np.where(other > np.arange(n)[:, None], 1, -1)
-    angle = (tape['lo'][0]-tape['hi'][0])[local]*side/np.sqrt(12)
+    angle = contrast[local]*side/np.sqrt(12)
     start, departure = np.nonzero(exchange & (exchange.cumsum(axis=1) == 1))
     end, arrival = other[start, departure], remote[start, departure]
     # The next hand may leave the sender. Only a later swap at the
@@ -63,7 +67,10 @@ def extract(info, tape, spindle, loom):
             p, q = map(int, route)
             keep = (departure == p-1) & (arrival == q-1)
             src, dst = start[keep], end[keep]
-        rows = np.zeros(len(dst), ROW)
+        keep = reset[src]
+        src, dst = src[keep], dst[keep]
+        dtype = ROW if links is None else ROW+[('at', int), ('link', complex, (5, 5))]
+        rows = np.zeros(len(dst), dtype)
         rows['home'], rows['start'] = dst, src
         rows['departure'], rows['arrival'] = before[src, 0], after[dst, -1]
         rows['sign'] = receive[dst]
@@ -71,9 +78,13 @@ def extract(info, tape, spindle, loom):
         edges = np.column_stack((local[src, :p], local[dst, q:]))
         rows['port'][:, :count] = layout.port[edges]
         rows['angle'][:, :count] = np.column_stack((angle[src, :p], angle[dst, q:]))
-        if route != '00':
+        if route != '00' and links is None:
             # At the first opening the link is the contact pulse itself.
             rows['angle'][:, p-1] *= 2
+        elif route != '00':
+            block = links[edges[:, p-1]]
+            rows['at'] = p
+            rows['link'] = np.where((src < dst)[:, None, None], block, reader.adjoint(block))
         result[route] = rows
     return result, int(ask.sum())
 
