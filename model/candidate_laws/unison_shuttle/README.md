@@ -15,7 +15,13 @@ The steering mechanism is a design choice. Its strength, the
 effect after cancellation and the predictions of withheld meters
 are tests on actual deliveries.
 
-On [one settled L3 sphere](transit/README.md), home 0 can follow
+On [one settled L3 sphere](beacon/RETURNS.md), a double leaves
+home 0, reaches 572 and comes back after 264 writes on 0's own
+clock. The electric readings distinguish the path from its
+reversal. [The upper limit on range](beacon/RANGES.md) allows
+both slow travel on a short route and faster travel farther away.
+
+On [an earlier passage on that sphere](transit/README.md), home 0 can follow
 a positive charge across 190 closes. A plane and a three-dimensional
 chart both accommodate the motion. On the last 182,000 comparisons
 a narrower forecast from earlier delays alone covers every arrival.

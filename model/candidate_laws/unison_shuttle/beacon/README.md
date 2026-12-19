@@ -6,6 +6,13 @@ The detector locations help predict the loop response. Travel over
 the screen and travel through a ball remain indistinguishable in
 this comparison. The final repair law is still open.
 
+On a different sphere, [a double returns to 0 after 264
+local writes](RETURNS.md). The electric readings distinguish
+the recorded journey from its time reversal. The elapsed
+interval gives a [range limit](RANGES.md) under stationary
+reciprocal travel. None of the five surveys gives a second
+return between the same stations from the same origin.
+
 ## 1 · The charge and the reports
 
 At their last contact on write 2, homes 688 and 664 report a double
@@ -61,9 +68,9 @@ An independent [test of a proposed chart](CONE.md) allows new
 positions for the reporters. [Seven path bounds](REFIT.md) still
 contradict every fixed Euclidean placement in any dimension with
 the stated initial waiting limit. Earliest paths can include
-relays. A measured return paired to a particular departure on
-one clock could constrain a new range model. The present records
-and tests leave depth, expansion and physical gravity open.
+relays. The [charge returns](RETURNS.md) take time on the
+observer's own clock. They can include wandering. The present
+tests leave depth, expansion and physical gravity open.
 
 ## Replay
 
@@ -92,13 +99,18 @@ do
 done
 python -m "$p.fresh" "$f"
 python -m "$p.audit_front" "$f"
-for task in aging balance
+for task in aging balance round audit_round
 do
   python -m "$p.$task" "$x" "$y" "$z" "$u" "$f"
 done
+for receiver in 0 1279
+do
+  python -m "$p.returns" "$receiver" "$x" "$y" "$z" "$u" "$f"
+done
+python -m "$p.ranges"
 python -m pytest -q model/candidate_laws/unison_shuttle/beacon
 cd Lean
-for proof in Support Station Balance Pair
+for proof in Support Station Balance Pair Range
 do
   lake env lean "../model/candidate_laws/unison_shuttle/beacon/$proof.lean"
 done

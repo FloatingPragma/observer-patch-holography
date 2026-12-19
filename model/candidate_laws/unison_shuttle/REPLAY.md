@@ -265,7 +265,8 @@ certificates when checking the forecasts.
 
 The [single transfer and later emission tests](beacon/README.md#replay)
 use these four archives and a fifth ordinary L3, 1130007. The
-linked commands also check the four additional finite proofs.
+linked commands also check the five additional finite proofs
+and reconstruct [five returns](beacon/RETURNS.md) from both copies.
 
 ~~~sh
 cd Lean

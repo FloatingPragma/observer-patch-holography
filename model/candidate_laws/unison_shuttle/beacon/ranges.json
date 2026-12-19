@@ -1,0 +1,1922 @@
+{
+ "plan": "797207d6941dc83c599d6cee0dc57e33a88a526b7fe1cd52a77e31eafc846472",
+ "returns": "48f369c098ca221e5b16a5c7427c82e4a88b8c254ebf828bb4e4b19e2cdb254f",
+ "histories": {
+  "717002": {
+   "pairs": [
+    {
+     "pair": [
+      0,
+      654
+     ],
+     "aligned": [
+      177,
+      [
+       4,
+       5
+      ]
+     ],
+     "forward": [
+      177,
+      [
+       4,
+       5
+      ]
+     ],
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 178,
+     "twice_position": [
+      -178,
+      177,
+      0,
+      0,
+      -100
+     ],
+     "twice_offset": [
+      -178,
+      -177,
+      -356,
+      -356,
+      -256
+     ]
+    },
+    {
+     "pair": [
+      0,
+      572
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 178,
+     "twice_position": [
+      -178,
+      -1,
+      178,
+      109,
+      -100
+     ],
+     "twice_offset": [
+      -178,
+      -355,
+      -178,
+      -247,
+      -256
+     ]
+    },
+    {
+     "pair": [
+      0,
+      1204
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 178,
+     "twice_position": [
+      -178,
+      -1,
+      163,
+      178,
+      -100
+     ],
+     "twice_offset": [
+      -178,
+      -355,
+      -193,
+      -178,
+      -256
+     ]
+    },
+    {
+     "pair": [
+      0,
+      1019
+     ],
+     "aligned": [
+      78,
+      [
+       4
+      ]
+     ],
+     "forward": [
+      78,
+      [
+       4
+      ]
+     ],
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 178,
+     "twice_position": [
+      -178,
+      78,
+      0,
+      0,
+      78
+     ],
+     "twice_offset": [
+      -178,
+      -276,
+      -356,
+      -356,
+      -78
+     ]
+    },
+    {
+     "pair": [
+      654,
+      572
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 178,
+     "twice_position": [
+      0,
+      -178,
+      178,
+      109,
+      0
+     ],
+     "twice_offset": [
+      -356,
+      -178,
+      -178,
+      -247,
+      -356
+     ]
+    },
+    {
+     "pair": [
+      654,
+      1204
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 178,
+     "twice_position": [
+      0,
+      -178,
+      163,
+      178,
+      0
+     ],
+     "twice_offset": [
+      -356,
+      -178,
+      -193,
+      -178,
+      -356
+     ]
+    },
+    {
+     "pair": [
+      654,
+      1019
+     ],
+     "aligned": [
+      99,
+      [
+       5
+      ]
+     ],
+     "forward": null,
+     "reverse": [
+      99,
+      [
+       5
+      ]
+     ],
+     "twice_upper": null,
+     "cap": 178,
+     "twice_position": [
+      0,
+      -99,
+      0,
+      0,
+      178
+     ],
+     "twice_offset": [
+      -356,
+      -99,
+      -356,
+      -356,
+      -178
+     ]
+    },
+    {
+     "pair": [
+      572,
+      1204
+     ],
+     "aligned": [
+      15,
+      [
+       1
+      ]
+     ],
+     "forward": [
+      69,
+      [
+       0
+      ]
+     ],
+     "reverse": [
+      15,
+      [
+       1
+      ]
+     ],
+     "twice_upper": 84,
+     "cap": 178,
+     "twice_position": [
+      0,
+      0,
+      -15,
+      69,
+      0
+     ],
+     "twice_offset": [
+      -356,
+      -356,
+      -15,
+      -69,
+      -356
+     ]
+    },
+    {
+     "pair": [
+      572,
+      1019
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 178,
+     "twice_position": [
+      0,
+      79,
+      -178,
+      -109,
+      178
+     ],
+     "twice_offset": [
+      -356,
+      -277,
+      -178,
+      -247,
+      -178
+     ]
+    },
+    {
+     "pair": [
+      1204,
+      1019
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 178,
+     "twice_position": [
+      0,
+      79,
+      -163,
+      -178,
+      178
+     ],
+     "twice_offset": [
+      -356,
+      -277,
+      -193,
+      -178,
+      -178
+     ]
+    }
+   ],
+   "saturation": {
+    "different_lags": [
+     1,
+     2
+    ]
+   },
+   "small": [
+    [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ]
+    ],
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ]
+  },
+  "818010": {
+   "pairs": [
+    {
+     "pair": [
+      0,
+      654
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 48,
+     "twice_position": [
+      -48,
+      48,
+      0,
+      0,
+      0
+     ],
+     "twice_offset": [
+      -48,
+      -48,
+      -96,
+      -96,
+      -96
+     ]
+    },
+    {
+     "pair": [
+      0,
+      572
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 48,
+     "twice_position": [
+      -48,
+      0,
+      48,
+      8,
+      0
+     ],
+     "twice_offset": [
+      -48,
+      -96,
+      -48,
+      -88,
+      -96
+     ]
+    },
+    {
+     "pair": [
+      0,
+      1204
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 48,
+     "twice_position": [
+      -48,
+      0,
+      1,
+      48,
+      0
+     ],
+     "twice_offset": [
+      -48,
+      -96,
+      -95,
+      -48,
+      -96
+     ]
+    },
+    {
+     "pair": [
+      0,
+      1019
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 48,
+     "twice_position": [
+      -48,
+      0,
+      0,
+      0,
+      48
+     ],
+     "twice_offset": [
+      -48,
+      -96,
+      -96,
+      -96,
+      -48
+     ]
+    },
+    {
+     "pair": [
+      654,
+      572
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 48,
+     "twice_position": [
+      0,
+      -48,
+      48,
+      8,
+      0
+     ],
+     "twice_offset": [
+      -96,
+      -48,
+      -48,
+      -88,
+      -96
+     ]
+    },
+    {
+     "pair": [
+      654,
+      1204
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 48,
+     "twice_position": [
+      0,
+      -48,
+      1,
+      48,
+      0
+     ],
+     "twice_offset": [
+      -96,
+      -48,
+      -95,
+      -48,
+      -96
+     ]
+    },
+    {
+     "pair": [
+      654,
+      1019
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 48,
+     "twice_position": [
+      0,
+      -48,
+      0,
+      0,
+      48
+     ],
+     "twice_offset": [
+      -96,
+      -48,
+      -96,
+      -96,
+      -48
+     ]
+    },
+    {
+     "pair": [
+      572,
+      1204
+     ],
+     "aligned": [
+      40,
+      [
+       1
+      ]
+     ],
+     "forward": [
+      40,
+      [
+       1
+      ]
+     ],
+     "reverse": [
+      47,
+      [
+       0
+      ]
+     ],
+     "twice_upper": 87,
+     "cap": 48,
+     "twice_position": [
+      0,
+      0,
+      -47,
+      40,
+      0
+     ],
+     "twice_offset": [
+      -96,
+      -96,
+      -47,
+      -40,
+      -96
+     ]
+    },
+    {
+     "pair": [
+      572,
+      1019
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 48,
+     "twice_position": [
+      0,
+      0,
+      -48,
+      -8,
+      48
+     ],
+     "twice_offset": [
+      -96,
+      -96,
+      -48,
+      -88,
+      -48
+     ]
+    },
+    {
+     "pair": [
+      1204,
+      1019
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 48,
+     "twice_position": [
+      0,
+      0,
+      -1,
+      -48,
+      48
+     ],
+     "twice_offset": [
+      -96,
+      -96,
+      -95,
+      -48,
+      -48
+     ]
+    }
+   ],
+   "saturation": {
+    "twice_position": [
+     1,
+     2,
+     3,
+     90,
+     91
+    ],
+    "twice_offset": [
+     0,
+     0,
+     0,
+     7,
+     0
+    ]
+   },
+   "small": [
+    [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ]
+    ],
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ]
+  },
+  "919006": {
+   "pairs": [
+    {
+     "pair": [
+      0,
+      654
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 272,
+     "twice_position": [
+      -272,
+      272,
+      -97,
+      0,
+      0
+     ],
+     "twice_offset": [
+      -272,
+      -272,
+      -447,
+      -544,
+      -544
+     ]
+    },
+    {
+     "pair": [
+      0,
+      572
+     ],
+     "aligned": [
+      175,
+      [
+       0
+      ]
+     ],
+     "forward": [
+      175,
+      [
+       0
+      ]
+     ],
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 272,
+     "twice_position": [
+      -272,
+      0,
+      175,
+      0,
+      0
+     ],
+     "twice_offset": [
+      -272,
+      -544,
+      -175,
+      -544,
+      -544
+     ]
+    },
+    {
+     "pair": [
+      0,
+      1204
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 272,
+     "twice_position": [
+      -272,
+      0,
+      -97,
+      272,
+      0
+     ],
+     "twice_offset": [
+      -272,
+      -544,
+      -447,
+      -272,
+      -544
+     ]
+    },
+    {
+     "pair": [
+      0,
+      1019
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 272,
+     "twice_position": [
+      -272,
+      1,
+      -97,
+      0,
+      272
+     ],
+     "twice_offset": [
+      -272,
+      -543,
+      -447,
+      -544,
+      -272
+     ]
+    },
+    {
+     "pair": [
+      654,
+      572
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 272,
+     "twice_position": [
+      0,
+      -272,
+      272,
+      0,
+      0
+     ],
+     "twice_offset": [
+      -544,
+      -272,
+      -272,
+      -544,
+      -544
+     ]
+    },
+    {
+     "pair": [
+      654,
+      1204
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 272,
+     "twice_position": [
+      0,
+      -272,
+      0,
+      272,
+      0
+     ],
+     "twice_offset": [
+      -544,
+      -272,
+      -544,
+      -272,
+      -544
+     ]
+    },
+    {
+     "pair": [
+      654,
+      1019
+     ],
+     "aligned": [
+      271,
+      [
+       1
+      ]
+     ],
+     "forward": null,
+     "reverse": [
+      271,
+      [
+       1
+      ]
+     ],
+     "twice_upper": null,
+     "cap": 272,
+     "twice_position": [
+      0,
+      -271,
+      0,
+      0,
+      272
+     ],
+     "twice_offset": [
+      -544,
+      -271,
+      -544,
+      -544,
+      -272
+     ]
+    },
+    {
+     "pair": [
+      572,
+      1204
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 272,
+     "twice_position": [
+      0,
+      0,
+      -272,
+      272,
+      0
+     ],
+     "twice_offset": [
+      -544,
+      -544,
+      -272,
+      -272,
+      -544
+     ]
+    },
+    {
+     "pair": [
+      572,
+      1019
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 272,
+     "twice_position": [
+      0,
+      1,
+      -272,
+      0,
+      272
+     ],
+     "twice_offset": [
+      -544,
+      -543,
+      -272,
+      -544,
+      -272
+     ]
+    },
+    {
+     "pair": [
+      1204,
+      1019
+     ],
+     "aligned": null,
+     "forward": null,
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 272,
+     "twice_position": [
+      0,
+      1,
+      0,
+      -272,
+      272
+     ],
+     "twice_offset": [
+      -544,
+      -543,
+      -544,
+      -272,
+      -272
+     ]
+    }
+   ],
+   "saturation": {
+    "twice_position": [
+     1,
+     352,
+     351,
+     895,
+     894
+    ],
+    "twice_offset": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "small": [
+    [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ]
+    ],
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ]
+  },
+  "1020040": {
+   "pairs": [
+    {
+     "pair": [
+      0,
+      654
+     ],
+     "aligned": [
+      221,
+      [
+       7,
+       0,
+       2
+      ]
+     ],
+     "forward": [
+      607,
+      [
+       6,
+       3
+      ]
+     ],
+     "reverse": [
+      221,
+      [
+       2,
+       0,
+       7
+      ]
+     ],
+     "twice_upper": 828,
+     "cap": 718,
+     "twice_position": [
+      -221,
+      607,
+      43,
+      607,
+      -221
+     ],
+     "twice_offset": [
+      -221,
+      -607,
+      -379,
+      -827,
+      -335
+     ]
+    },
+    {
+     "pair": [
+      0,
+      572
+     ],
+     "aligned": [
+      53,
+      [
+       7
+      ]
+     ],
+     "forward": [
+      211,
+      [
+       6
+      ]
+     ],
+     "reverse": [
+      53,
+      [
+       7
+      ]
+     ],
+     "twice_upper": 264,
+     "cap": 718,
+     "twice_position": [
+      -53,
+      211,
+      211,
+      211,
+      -53
+     ],
+     "twice_offset": [
+      -53,
+      -1003,
+      -211,
+      -1223,
+      -167
+     ]
+    },
+    {
+     "pair": [
+      0,
+      1204
+     ],
+     "aligned": [
+      111,
+      [
+       7,
+       0
+      ]
+     ],
+     "forward": [
+      717,
+      [
+       6,
+       3,
+       2
+      ]
+     ],
+     "reverse": [
+      111,
+      [
+       0,
+       7
+      ]
+     ],
+     "twice_upper": 828,
+     "cap": 718,
+     "twice_position": [
+      -111,
+      153,
+      153,
+      717,
+      -111
+     ],
+     "twice_offset": [
+      -111,
+      -1061,
+      -269,
+      -717,
+      -225
+     ]
+    },
+    {
+     "pair": [
+      0,
+      1019
+     ],
+     "aligned": [
+      57,
+      [
+       4
+      ]
+     ],
+     "forward": [
+      57,
+      [
+       4
+      ]
+     ],
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 718,
+     "twice_position": [
+      -718,
+      -111,
+      -507,
+      -1,
+      57
+     ],
+     "twice_offset": [
+      -718,
+      -1325,
+      -929,
+      -1435,
+      -57
+     ]
+    },
+    {
+     "pair": [
+      654,
+      572
+     ],
+     "aligned": [
+      168,
+      [
+       2,
+       0
+      ]
+     ],
+     "forward": [
+      168,
+      [
+       2,
+       0
+      ]
+     ],
+     "reverse": [
+      396,
+      [
+       3
+      ]
+     ],
+     "twice_upper": 564,
+     "cap": 718,
+     "twice_position": [
+      168,
+      -396,
+      168,
+      -396,
+      168
+     ],
+     "twice_offset": [
+      -274,
+      -396,
+      -168,
+      -616,
+      -388
+     ]
+    },
+    {
+     "pair": [
+      654,
+      1204
+     ],
+     "aligned": [
+      110,
+      [
+       2
+      ]
+     ],
+     "forward": [
+      110,
+      [
+       2
+      ]
+     ],
+     "reverse": [
+      454,
+      [
+       0,
+       3
+      ]
+     ],
+     "twice_upper": 564,
+     "cap": 718,
+     "twice_position": [
+      110,
+      -454,
+      110,
+      110,
+      110
+     ],
+     "twice_offset": [
+      -332,
+      -454,
+      -226,
+      -110,
+      -446
+     ]
+    },
+    {
+     "pair": [
+      654,
+      1019
+     ],
+     "aligned": [
+      278,
+      [
+       2,
+       0,
+       7,
+       4
+      ]
+     ],
+     "forward": [
+      278,
+      [
+       2,
+       0,
+       7,
+       4
+      ]
+     ],
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 718,
+     "twice_position": [
+      -497,
+      -718,
+      -550,
+      -608,
+      278
+     ],
+     "twice_offset": [
+      -939,
+      -718,
+      -886,
+      -828,
+      -278
+     ]
+    },
+    {
+     "pair": [
+      572,
+      1204
+     ],
+     "aligned": [
+      58,
+      [
+       0
+      ]
+     ],
+     "forward": [
+      506,
+      [
+       3,
+       2
+      ]
+     ],
+     "reverse": [
+      58,
+      [
+       0
+      ]
+     ],
+     "twice_upper": 564,
+     "cap": 718,
+     "twice_position": [
+      -58,
+      -58,
+      -58,
+      506,
+      -58
+     ],
+     "twice_offset": [
+      -164,
+      -850,
+      -58,
+      -506,
+      -278
+     ]
+    },
+    {
+     "pair": [
+      572,
+      1019
+     ],
+     "aligned": [
+      110,
+      [
+       7,
+       4
+      ]
+     ],
+     "forward": [
+      110,
+      [
+       7,
+       4
+      ]
+     ],
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 718,
+     "twice_position": [
+      -665,
+      -322,
+      -718,
+      -212,
+      110
+     ],
+     "twice_offset": [
+      -771,
+      -1114,
+      -718,
+      -1224,
+      -110
+     ]
+    },
+    {
+     "pair": [
+      1204,
+      1019
+     ],
+     "aligned": [
+      168,
+      [
+       0,
+       7,
+       4
+      ]
+     ],
+     "forward": [
+      168,
+      [
+       0,
+       7,
+       4
+      ]
+     ],
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 718,
+     "twice_position": [
+      -607,
+      -264,
+      -660,
+      -718,
+      168
+     ],
+     "twice_offset": [
+      -829,
+      -1172,
+      -776,
+      -718,
+      -168
+     ]
+    }
+   ],
+   "saturation": {
+    "different_lags": [
+     1,
+     4
+    ]
+   },
+   "small": [
+    [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ]
+    ],
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ]
+  },
+  "1130007": {
+   "pairs": [
+    {
+     "pair": [
+      0,
+      654
+     ],
+     "aligned": [
+      245,
+      [
+       7,
+       0,
+       8
+      ]
+     ],
+     "forward": null,
+     "reverse": [
+      309,
+      [
+       6,
+       13
+      ]
+     ],
+     "twice_upper": null,
+     "cap": 325,
+     "twice_position": [
+      -309,
+      325,
+      -102,
+      -61,
+      248
+     ],
+     "twice_offset": [
+      -309,
+      -325,
+      -268,
+      -245,
+      -402
+     ]
+    },
+    {
+     "pair": [
+      0,
+      572
+     ],
+     "aligned": [
+      83,
+      [
+       7
+      ]
+     ],
+     "forward": [
+      83,
+      [
+       7
+      ]
+     ],
+     "reverse": [
+      136,
+      [
+       15
+      ]
+     ],
+     "twice_upper": 219,
+     "cap": 325,
+     "twice_position": [
+      -136,
+      0,
+      83,
+      83,
+      0
+     ],
+     "twice_offset": [
+      -136,
+      -650,
+      -83,
+      -101,
+      -650
+     ]
+    },
+    {
+     "pair": [
+      0,
+      1204
+     ],
+     "aligned": [
+      92,
+      [
+       7,
+       0
+      ]
+     ],
+     "forward": [
+      92,
+      [
+       7,
+       0
+      ]
+     ],
+     "reverse": [
+      168,
+      [
+       1,
+       15
+      ]
+     ],
+     "twice_upper": 260,
+     "cap": 325,
+     "twice_position": [
+      -168,
+      0,
+      51,
+      92,
+      0
+     ],
+     "twice_offset": [
+      -168,
+      -650,
+      -115,
+      -92,
+      -650
+     ]
+    },
+    {
+     "pair": [
+      0,
+      1019
+     ],
+     "aligned": [
+      232,
+      [
+       13
+      ]
+     ],
+     "forward": null,
+     "reverse": [
+      232,
+      [
+       13
+      ]
+     ],
+     "twice_upper": null,
+     "cap": 325,
+     "twice_position": [
+      -232,
+      0,
+      -232,
+      -232,
+      325
+     ],
+     "twice_offset": [
+      -232,
+      -650,
+      -398,
+      -416,
+      -325
+     ]
+    },
+    {
+     "pair": [
+      654,
+      572
+     ],
+     "aligned": [
+      162,
+      [
+       8,
+       0
+      ]
+     ],
+     "forward": [
+      185,
+      [
+       8,
+       1
+      ]
+     ],
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 325,
+     "twice_position": [
+      173,
+      -325,
+      185,
+      144,
+      -248
+     ],
+     "twice_offset": [
+      -445,
+      -325,
+      -185,
+      -162,
+      -402
+     ]
+    },
+    {
+     "pair": [
+      654,
+      1204
+     ],
+     "aligned": [
+      153,
+      [
+       8
+      ]
+     ],
+     "forward": [
+      153,
+      [
+       8
+      ]
+     ],
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 325,
+     "twice_position": [
+      141,
+      -325,
+      153,
+      153,
+      -248
+     ],
+     "twice_offset": [
+      -477,
+      -325,
+      -217,
+      -153,
+      -402
+     ]
+    },
+    {
+     "pair": [
+      654,
+      1019
+     ],
+     "aligned": [
+      77,
+      [
+       6
+      ]
+     ],
+     "forward": [
+      77,
+      [
+       6
+      ]
+     ],
+     "reverse": null,
+     "twice_upper": null,
+     "cap": 325,
+     "twice_position": [
+      77,
+      -325,
+      -130,
+      -171,
+      77
+     ],
+     "twice_offset": [
+      -541,
+      -325,
+      -500,
+      -477,
+      -77
+     ]
+    },
+    {
+     "pair": [
+      572,
+      1204
+     ],
+     "aligned": [
+      9,
+      [
+       0
+      ]
+     ],
+     "forward": [
+      9,
+      [
+       0
+      ]
+     ],
+     "reverse": [
+      32,
+      [
+       1
+      ]
+     ],
+     "twice_upper": 41,
+     "cap": 325,
+     "twice_position": [
+      -32,
+      0,
+      -32,
+      9,
+      0
+     ],
+     "twice_offset": [
+      -304,
+      -650,
+      -32,
+      -9,
+      -650
+     ]
+    },
+    {
+     "pair": [
+      572,
+      1019
+     ],
+     "aligned": [
+      239,
+      [
+       0,
+       8,
+       6
+      ]
+     ],
+     "forward": null,
+     "reverse": [
+      315,
+      [
+       13,
+       7
+      ]
+     ],
+     "twice_upper": null,
+     "cap": 325,
+     "twice_position": [
+      -96,
+      0,
+      -315,
+      -315,
+      325
+     ],
+     "twice_offset": [
+      -368,
+      -650,
+      -315,
+      -333,
+      -325
+     ]
+    },
+    {
+     "pair": [
+      1204,
+      1019
+     ],
+     "aligned": [
+      230,
+      [
+       8,
+       6
+      ]
+     ],
+     "forward": null,
+     "reverse": [
+      324,
+      [
+       13,
+       7,
+       0
+      ]
+     ],
+     "twice_upper": null,
+     "cap": 325,
+     "twice_position": [
+      -64,
+      0,
+      -283,
+      -324,
+      325
+     ],
+     "twice_offset": [
+      -400,
+      -650,
+      -347,
+      -324,
+      -325
+     ]
+    }
+   ],
+   "saturation": {
+    "different_lags": [
+     1,
+     3
+    ]
+   },
+   "small": [
+    [
+     [
+      0
+     ],
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ]
+    ],
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ]
+  }
+ }
+}
