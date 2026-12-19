@@ -345,3 +345,25 @@ the comparison at the standalone bookings. As a sensitivity
 control, halve the far interval at its midpoint, rounding
 down. An interpretation as a frequency shift also needs
 calibration of the source and station response delays.
+
+## Does a shorter far interval repeat?
+
+On the fourteen contacts the estimate for the far interval
+divided by the near one falls below one. Check this direction
+on the 48 other [paired settlements](BLIND.md#reproduce).
+They were used to measure clocks. No messages from them enter
+the choice of reader. Apply the same selection, detectors,
+two numerical forecasts and cutoffs. With one implementation
+and at most 48 starts, multiply each original error budget by
+48/28 as an upper bound. Keep absent pairs, short records,
+undecided cases and errors in the output.
+
+Use the two individual calibrated decisions. Time every
+complete pair including any wrong decision. Repeat the two
+electrical estimates and the shorter control. Divide each
+duration ratio by the matching report ratio to test a change
+per report. Keep a tie if either measurement allows equality.
+Also compare the signs of the delay changes across spheres,
+giving a zero no vote. Test shortening under the fair-sign
+null with a one-sided binomial tail. The comparison targets
+this detector and carries no assumption of cosmic growth.
