@@ -77,3 +77,26 @@ and the pinned manifests. The 136 histories give 3,213
 early paired cuts. `audit_work.json` reports discrepancies
 with the independent calculation. The tests use the archived
 data to check the source selection, covariance and transit cycles.
+
+## One receiver on a fresh selection
+
+Use the pinned standalone Collider checkout above as `LDC`
+and a separate nonexistent directory as `RUN`. The first
+command runs every repair to its native stop, verifies a replay
+with the same law, checks both deliveries and writes the manifest
+and the settings-only selection. The second checks the retained
+record in this repository. It does not select a sphere.
+
+~~~sh
+mod=model.candidate_laws.unison_spindle.regular_ball
+python -m "$mod.prospective" "$LDC" "$RUN"
+python -m "$mod.receiver"
+~~~
+
+Compare `$RUN/manifest.json` byte for byte with
+[the 32 bookings](receiver/manifest.json). Compare the selected
+key and predicted scores against [the frozen choice](receiver/selection.json),
+allowing for floating point roundoff. The manifest includes
+hashes of all three files and both receipts for every sphere.
+The complete selected journal is retained. The generator
+reproduces the remaining archives locally.
