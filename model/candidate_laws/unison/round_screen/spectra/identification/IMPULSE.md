@@ -9,6 +9,9 @@ each class are equivalent. Without that assumption another rule can
 pass the launch test and give a false reply. Arc is the reference law.
 The final law has not been found.
 
+See the [ordinary launch](SINGLE.md) and [separate calibrations](STANDARDS.md)
+for tests using independently seeded records.
+
 [Reader](impulse.py) · [Fits and predictions](impulse.json) ·
 [Tests](test_impulse.py) · [Two clock calibrations](UNITS.md) ·
 [Remote launches](RANGING.md)

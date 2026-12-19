@@ -1,0 +1,603 @@
+{
+  "manifest_sha256": "e3258697510fb6aa50601e39b25d72e198b694b72623e49ffa0cb7fb54b80902",
+  "phase": 0.5253441048502933,
+  "runs": {
+    "L2-6093": {
+      "deliveries": [
+        {
+          "receiver": 32,
+          "first": 0,
+          "last_repair": 165,
+          "last_receipt": 188,
+          "seal": 189,
+          "active_sha256": "82b144fc94e65878a3b9065a91b997c9cfbfec46757b7feb9503a673cd6da6ab",
+          "local_sha256": "580cf3c5e9466d23ef6ee7c3b6f70a9ce563e59f48d7d5d01d74307b692fad36"
+        },
+        {
+          "receiver": 224,
+          "first": 0,
+          "last_repair": 165,
+          "last_receipt": 188,
+          "seal": 189,
+          "active_sha256": "82b144fc94e65878a3b9065a91b997c9cfbfec46757b7feb9503a673cd6da6ab",
+          "local_sha256": "cb64a3d2089014aa998f221925de32603d197b3e5d2e4dad524dde5b9d2f70f3"
+        }
+      ],
+      "controls": {
+        "flips": 194,
+        "changed": 4431,
+        "beyond_two": 153,
+        "example": {
+          "seam": 279,
+          "ends": [
+            278,
+            279
+          ],
+          "listener": 142,
+          "margin": 3,
+          "speakers": [
+            130,
+            143,
+            137
+          ],
+          "before": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              4,
+              4,
+              6
+            ]
+          ],
+          "after": [
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              4,
+              4,
+              5
+            ]
+          ]
+        }
+      },
+      "signs": 169,
+      "meters": {
+        "seams": 480,
+        "positive": 227,
+        "sha256": "758104b17ccfa6d91f9ca62f3ae8d98a6d3fa3dfcb4b20bff463bbbe53eb2b86"
+      },
+      "assigned": [
+        194,
+        126
+      ],
+      "witness_sha256": "5314c38e961b62703d10393624d1b41904bab5be31cef0b3716c1a359c3edc31",
+      "uniform_homes": 320,
+      "fixed_sha256": "72bb83a8cae243a4038d711c957e4e273084b0208a22ff77d007926219f0bd57",
+      "uniform_sha256": "0f5e9ac42b164eb53b6ff3b61d00f1788aa7e928ffdf508200e94da93e96db78",
+      "scores": {
+        "fixed": {
+          "log_e": 1.476065220679445,
+          "edges": 10100,
+          "least_favorable": {
+            "home": 224,
+            "lower": 0.5242155964748427,
+            "upper": 0.5252155964748428
+          }
+        },
+        "spare": {
+          "log_e": 0.24389778668569592,
+          "edges": 8442,
+          "least_favorable": {
+            "home": 310,
+            "lower": 0.5242155964748427,
+            "upper": 0.5252155964748428
+          }
+        },
+        "uniform": {
+          "log_e": -1.1662268934679463,
+          "edges": 2843,
+          "least_favorable": {
+            "home": 89,
+            "lower": 0.5253441048502933,
+            "upper": 3.141592653589793
+          }
+        },
+        "final_only": {
+          "log_e": 1.694507671884115,
+          "edges": 11388,
+          "least_favorable": {
+            "home": 224,
+            "lower": 0.5242155964748427,
+            "upper": 0.5252155964748428
+          }
+        },
+        "slack_01": {
+          "log_e": 0.7764318607380758,
+          "edges": 10100,
+          "least_favorable": {
+            "home": 224,
+            "lower": 0.49021559647484275,
+            "upper": 0.49121559647484275
+          }
+        }
+      }
+    },
+    "L2-7093": {
+      "deliveries": [
+        {
+          "receiver": 32,
+          "first": 0,
+          "last_repair": 87,
+          "last_receipt": 110,
+          "seal": 111,
+          "active_sha256": "f5ae77e6cd55ee7e9ab849db894b7049b6a46cd0ba02ef95903c830a6540fd7d",
+          "local_sha256": "f095753c8361b44e19e84cc2a3c98bd7f7bec00d9b55172ebfc6397fbec7dc1b"
+        },
+        {
+          "receiver": 224,
+          "first": 0,
+          "last_repair": 87,
+          "last_receipt": 110,
+          "seal": 111,
+          "active_sha256": "f5ae77e6cd55ee7e9ab849db894b7049b6a46cd0ba02ef95903c830a6540fd7d",
+          "local_sha256": "9a00beb1842cdb552caf6dd23957436761f13a57e89e24d75e098ad814691411"
+        }
+      ],
+      "controls": {
+        "flips": 171,
+        "changed": 3829,
+        "beyond_two": 132,
+        "example": {
+          "seam": 416,
+          "ends": [
+            5,
+            7
+          ],
+          "listener": 243,
+          "margin": 4,
+          "speakers": [
+            241,
+            242,
+            240
+          ],
+          "before": [
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              5,
+              6,
+              5
+            ]
+          ],
+          "after": [
+            [
+              2,
+              2,
+              0
+            ],
+            [
+              5,
+              5,
+              5
+            ]
+          ]
+        }
+      },
+      "signs": 152,
+      "meters": {
+        "seams": 480,
+        "positive": 228,
+        "sha256": "2c82a9363b1c317a6504f1041d0f19cf3b73f10a15598d14ed94130cf9bb46c5"
+      },
+      "assigned": [
+        187,
+        133
+      ],
+      "witness_sha256": "874a7996f7cb4003c7a02f97a3b10c71fd83c29b8ca5c318601d880e9c8aa820",
+      "uniform_homes": 279,
+      "fixed_sha256": "d2b268b9b19721f18d908ee35a059008d4ed7b2f10e0e1b2f3e94564f4df12f1",
+      "uniform_sha256": "d9f371494bb64d5145fda3f1ae5622858f7d710a1a359814f3b81110fa2e0915",
+      "scores": {
+        "fixed": {
+          "log_e": 0.4996692443078625,
+          "edges": 8099,
+          "least_favorable": {
+            "home": 227,
+            "lower": 0.5242155964748427,
+            "upper": 0.5252155964748428
+          }
+        },
+        "spare": {
+          "log_e": -0.02204053258333138,
+          "edges": 6769,
+          "least_favorable": {
+            "home": 188,
+            "lower": 0.5242155964748427,
+            "upper": 0.5252155964748428
+          }
+        },
+        "uniform": {
+          "log_e": -1.4505715002850466,
+          "edges": 464,
+          "least_favorable": {
+            "home": 13,
+            "lower": 0.5253441048502933,
+            "upper": 3.141592653589793
+          }
+        },
+        "final_only": {
+          "log_e": 0.39317923960355095,
+          "edges": 9173,
+          "least_favorable": {
+            "home": 208,
+            "lower": 0.5242155964748427,
+            "upper": 0.5252155964748428
+          }
+        },
+        "slack_01": {
+          "log_e": 0.03955399982832357,
+          "edges": 8099,
+          "least_favorable": {
+            "home": 233,
+            "lower": 0.49521559647484276,
+            "upper": 0.49621559647484276
+          }
+        }
+      }
+    },
+    "L2-8093": {
+      "deliveries": [
+        {
+          "receiver": 32,
+          "first": 0,
+          "last_repair": 66,
+          "last_receipt": 89,
+          "seal": 90,
+          "active_sha256": "e26a359a060a1cfa69d7cea4cecd50f0e9003e9afb8153679cb15bd8912c5f4c",
+          "local_sha256": "484d071b4897b4d02102993c77a94766a7ca089954b350b89e32810317732de2"
+        },
+        {
+          "receiver": 224,
+          "first": 0,
+          "last_repair": 66,
+          "last_receipt": 89,
+          "seal": 90,
+          "active_sha256": "e26a359a060a1cfa69d7cea4cecd50f0e9003e9afb8153679cb15bd8912c5f4c",
+          "local_sha256": "6accc5837840f4cbe3423173a2166b79dd07e52f3c2e7edace3e80daa7569e31"
+        }
+      ],
+      "controls": {
+        "flips": 179,
+        "changed": 3847,
+        "beyond_two": 167,
+        "example": {
+          "seam": 479,
+          "ends": [
+            140,
+            143
+          ],
+          "listener": 74,
+          "margin": 4,
+          "speakers": [
+            113,
+            75,
+            77
+          ],
+          "before": [
+            [
+              6,
+              4,
+              5
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "after": [
+            [
+              6,
+              4,
+              6
+            ],
+            [
+              1,
+              1,
+              0
+            ]
+          ]
+        }
+      },
+      "signs": 153,
+      "meters": {
+        "seams": 480,
+        "positive": 236,
+        "sha256": "4b0741ed24b549e116a80d677d49274c0b01547f66df2287dd7867dadde83e01"
+      },
+      "assigned": [
+        200,
+        120
+      ],
+      "witness_sha256": "5e6c4c52569d82ee960c56d54e9a812e8842174bcada3fb3c8f584db62983098",
+      "uniform_homes": 249,
+      "fixed_sha256": "6a5a3b8122e2f32abb33eb5bc596a01a0f098ec0f955eb912ebb7918e5ee79ad",
+      "uniform_sha256": "b6eeee077ddafa89e4dc145c7d5493f8d3a65382feec15bc07aea99e413b8270",
+      "scores": {
+        "fixed": {
+          "log_e": -0.038796145766981587,
+          "edges": 8273,
+          "least_favorable": {
+            "home": 227,
+            "lower": 0.5242155964748427,
+            "upper": 0.5252155964748428
+          }
+        },
+        "spare": {
+          "log_e": -1.0026589189053705,
+          "edges": 6967,
+          "least_favorable": {
+            "home": 305,
+            "lower": 0.5252155964748428,
+            "upper": 0.5253441048502933
+          }
+        },
+        "uniform": {
+          "log_e": -1.0604341980871879,
+          "edges": 191,
+          "least_favorable": {
+            "home": 176,
+            "lower": 0.5253441048502933,
+            "upper": 3.141592653589793
+          }
+        },
+        "final_only": {
+          "log_e": -0.17087978555704847,
+          "edges": 9300,
+          "least_favorable": {
+            "home": 208,
+            "lower": 0.5242155964748427,
+            "upper": 0.5252155964748428
+          }
+        },
+        "slack_01": {
+          "log_e": -0.24844589132040343,
+          "edges": 8273,
+          "least_favorable": {
+            "home": 227,
+            "lower": 0.48721559647484275,
+            "upper": 0.48821559647484275
+          }
+        }
+      }
+    },
+    "L2-9093": {
+      "deliveries": [
+        {
+          "receiver": 32,
+          "first": 0,
+          "last_repair": 44,
+          "last_receipt": 67,
+          "seal": 68,
+          "active_sha256": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695",
+          "local_sha256": "88fa1d2be2f55a7d6fbc057406d8c3268821c2e0bae7454b3e7ec3509e1e2b80"
+        },
+        {
+          "receiver": 224,
+          "first": 0,
+          "last_repair": 44,
+          "last_receipt": 67,
+          "seal": 68,
+          "active_sha256": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695",
+          "local_sha256": "35c1af5947dcc032d75b98cfcc8b7d1261aa031f1b18c399ac0f654657ab7ce2"
+        }
+      ],
+      "controls": {
+        "flips": 173,
+        "changed": 3458,
+        "beyond_two": 75,
+        "example": {
+          "seam": 343,
+          "ends": [
+            274,
+            275
+          ],
+          "listener": 69,
+          "margin": 4,
+          "speakers": [
+            77,
+            71,
+            118
+          ],
+          "before": [
+            [
+              3,
+              4,
+              4
+            ],
+            [
+              1,
+              3,
+              1
+            ]
+          ],
+          "after": [
+            [
+              3,
+              4,
+              5
+            ],
+            [
+              1,
+              3,
+              1
+            ]
+          ]
+        }
+      },
+      "signs": 149,
+      "meters": {
+        "seams": 480,
+        "positive": 241,
+        "sha256": "ac1587a586f06d0ebd2b0b8b6769339fba8de861ccfd02f62b87ea5586d7485c"
+      },
+      "assigned": [
+        205,
+        115
+      ],
+      "witness_sha256": "4f0a45e0db33d99c0b5d160cda58ba7e206f88e158a3c481fd6d5d5b74de4d79",
+      "uniform_homes": 320,
+      "fixed_sha256": "16ba69679d44db018958c44411bcfcdceff194eab19e14e9ba41f4afcc3ca74e",
+      "uniform_sha256": "3bb61c00de9cc42e2b6e55f77d66533f8fda8489ad2990bccbc5b1b0047ee6eb",
+      "scores": {
+        "fixed": {
+          "log_e": 2.8712840606267758,
+          "edges": 7792,
+          "least_favorable": {
+            "home": 297,
+            "lower": 0.4552155964748427,
+            "upper": 0.4562155964748427
+          }
+        },
+        "spare": {
+          "log_e": 1.6824685318526913,
+          "edges": 5983,
+          "least_favorable": {
+            "home": 296,
+            "lower": 0.5242155964748427,
+            "upper": 0.5252155964748428
+          }
+        },
+        "uniform": {
+          "log_e": -0.26350634229473113,
+          "edges": 2136,
+          "least_favorable": {
+            "home": 208,
+            "lower": 0.5252155964748428,
+            "upper": 0.5253441048502933
+          }
+        },
+        "final_only": {
+          "log_e": 3.0906058224206587,
+          "edges": 8359,
+          "least_favorable": {
+            "home": 145,
+            "lower": 0.3082155964748426,
+            "upper": 0.3092155964748426
+          }
+        },
+        "slack_01": {
+          "log_e": 2.1910105570163974,
+          "edges": 7792,
+          "least_favorable": {
+            "home": 297,
+            "lower": 0.49621559647484276,
+            "upper": 0.49721559647484276
+          }
+        }
+      }
+    }
+  },
+  "pair_totals": {
+    "fixed": 4.808222379847102,
+    "spare": 0.9016668670496853,
+    "uniform": -3.940738934134912,
+    "final_only": 5.007412948351276,
+    "slack_01": 2.7585505262623933
+  },
+  "central": {
+    "all_first": {
+      "n": 623,
+      "plus": 195,
+      "positive": {
+        "log_e": 7.866501496277822,
+        "minimum_exceptions": 12
+      },
+      "either": {
+        "log_e": 8.014109746475429,
+        "minimum_exceptions": 12
+      },
+      "slack_01": {
+        "log_e": 5.955784413960497,
+        "minimum_exceptions": 8
+      },
+      "original": -28.933715468159143,
+      "floor": {
+        "rejected_through": 0.414,
+        "first_retained": 0.415
+      }
+    },
+    "fixed_zero": {
+      "n": 423,
+      "plus": 135,
+      "positive": {
+        "log_e": 6.235547486449749,
+        "minimum_exceptions": 7
+      },
+      "either": {
+        "log_e": 6.26529483412727,
+        "minimum_exceptions": 7
+      },
+      "slack_01": {
+        "log_e": 4.400179760535175,
+        "minimum_exceptions": 3
+      },
+      "original": -18.252898303024416,
+      "floor": {
+        "rejected_through": 0.394,
+        "first_retained": 0.395
+      }
+    },
+    "uniform_zero": {
+      "n": 124,
+      "plus": 44,
+      "positive": {
+        "log_e": 2.983668095785295,
+        "minimum_exceptions": 0
+      },
+      "either": {
+        "log_e": 3.127114013223438,
+        "minimum_exceptions": 1
+      },
+      "slack_01": {
+        "log_e": 2.308495123872155,
+        "minimum_exceptions": 0
+      },
+      "original": -4.405816656756762,
+      "floor": {
+        "rejected_through": 0.314,
+        "first_retained": 0.315
+      }
+    },
+    "uniform_any": {
+      "n": 575,
+      "plus": 177,
+      "positive": {
+        "log_e": 5.863330579008548,
+        "minimum_exceptions": 6
+      },
+      "either": {
+        "log_e": 5.949936226523522,
+        "minimum_exceptions": 6
+      },
+      "slack_01": {
+        "log_e": 4.2371700681045885,
+        "minimum_exceptions": 3
+      },
+      "original": -29.270989285827007,
+      "floor": {
+        "rejected_through": 0.381,
+        "first_retained": 0.382
+      }
+    }
+  }
+}

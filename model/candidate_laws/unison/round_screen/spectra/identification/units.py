@@ -90,12 +90,12 @@ def transfer(diag, totals):
     return [float(estimate-radius), float(estimate+radius)]
 
 
-def recoil(norm2, energy, steps, precision):
+def recoil(norm2, energy, steps, precision, *, risk=RISK):
     """Project the chi-square set for (precision, precision times squared gain)."""
     size = steps*len(energy)
     if not size:
         return None
-    low, high = chi2.ppf([RISK/2, 1-RISK/2], size)
+    low, high = chi2.ppf([risk/2, 1-risk/2], size)
     B = norm2/2
     A = 2+B
 

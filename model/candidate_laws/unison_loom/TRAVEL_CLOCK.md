@@ -66,7 +66,9 @@ The 7,425 outcomes are the same in each column.
 The [original results](travel.json) allow an independent
 sensitivity check. Let every sign use *any* nonnegative phase
 up to its free-leg bound at the L1 rate. The relaxed envelope
-is inconclusive. The first-write and later unmoved signs
+is inconclusive. A [test chosen before each sign](ROUTE_CLOCK.md)
+uses the allowed probability interval more tightly. It challenges
+the L1 rate even with adjustable motion. The first-write and later unmoved signs
 alone are also inconclusive with a free frequency. Removing
 the longest settlement still leaves a lower bound above 154
 on the original expanding chart. The failure concerns these

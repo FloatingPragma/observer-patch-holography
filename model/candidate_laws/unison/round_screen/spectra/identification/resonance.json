@@ -1,0 +1,651 @@
+{
+  "law": "Unison Arc",
+  "pulse": "a16924a79d171568b4d6d84876bbc6272068f22a7ab90d16cfe354e6851d75c8",
+  "quiet": "b993374aed660ec108de2ee7f9c03019fa8fc00ec03f03fe010230543b11d621",
+  "calibration_risk": 0.0025,
+  "risk": 0.0009375000000000002,
+  "levels": [
+    {
+      "level": 0,
+      "projections": {
+        "run": "L0-1801",
+        "manifest": "15412794badb02da28de2bd0d6b5e2af05a59d0b59424d4bd4894cf6b2260f0f",
+        "receivers": [
+          0,
+          19
+        ],
+        "active": "a58f962651d14245795fef10c6438e732cda5dc5c0162a805f382b5cbe1f0ea2",
+        "writes": 6
+      },
+      "calibration": {
+        "run": "L0-2801",
+        "manifest": "a0020644d121d63e70b0ab54f216618909625688747458dfefde544640e91ed6",
+        "receivers": [
+          0,
+          19
+        ],
+        "active": "f657fbdb2bdda887f94a111228fb0f35b90aefe667f04309cdc04e83c3970621",
+        "writes": 2
+      },
+      "drift": [
+        0.2458273673647363,
+        0.2458934711403051
+      ],
+      "relative_width": 0.0,
+      "readings": [
+        {
+          "pulse": {
+            "source": {
+              "run": "L0-3801",
+              "manifest": "775f1eed7952dba385289e1799713a386b2d4e2eff561d1aa65749aaea62d690",
+              "receivers": [
+                0,
+                19
+              ],
+              "active": "d4a4b2fc7ca120bb3acd33ebf05aa89b0e73c4c5b63a3da952254a5f9d76e2d4",
+              "writes": 5
+            },
+            "band": 1,
+            "strength": 288117.59147666837,
+            "margin": -705540.1405581938,
+            "bounds": null,
+            "all_bands": null
+          },
+          "quiet": {
+            "source": {
+              "run": "L0-3801",
+              "manifest": "129f50f825c18adaccce4e9d83379f923fcc9f6b277856a5a0be0ad51712a1ca",
+              "writes": 5,
+              "receivers": [
+                0,
+                19
+              ],
+              "active": "1c8342ba90ab2d1c3e642fe80f79d2857a4858c3ee0b50799150cb8ebb2b9921"
+            },
+            "band": 1,
+            "strength": 2.737407824979269,
+            "margin": -65.00057762323998,
+            "bounds": null,
+            "all_bands": null
+          }
+        },
+        {
+          "pulse": {
+            "source": {
+              "run": "L0-41001",
+              "manifest": "f0afd8e29dde3b3809039581416167ba750b6a530883d1e96963854720e7ae5f",
+              "receivers": [
+                0,
+                19
+              ],
+              "active": "88f0eecc748e9e19b3b956b41233a7e8e4e2b112d3b93103d97f024299070b6b",
+              "writes": 3
+            },
+            "band": 1,
+            "strength": 133989.87275794955,
+            "margin": -28948817.995835293,
+            "bounds": null,
+            "all_bands": null
+          },
+          "quiet": {
+            "source": {
+              "run": "L0-41001",
+              "manifest": "d7b6846fa862614583972f7b339ec97ba2f3aaece552b2a73c1182ef45a768b8",
+              "writes": 3,
+              "receivers": [
+                0,
+                19
+              ],
+              "active": "fecec7ea34aee23daa5e8cab8154691b4b9bd466c932a0d3b7515d7ffb1c823f"
+            },
+            "band": 1,
+            "strength": 10.390000575162915,
+            "margin": -3578.603030825687,
+            "bounds": null,
+            "all_bands": null
+          }
+        }
+      ],
+      "driven": null,
+      "unforced": null
+    },
+    {
+      "level": 1,
+      "projections": {
+        "run": "L1-1802",
+        "manifest": "6f7f3d8ba10b294d488f429c713215baeafb2ae21bd8ecf5ba74e0077393f029",
+        "receivers": [
+          0,
+          79
+        ],
+        "active": "7a82f8dddb58533907d3e39dc4963977d1465fd0dfe053da1085e787d2f01651",
+        "writes": 61
+      },
+      "calibration": {
+        "run": "L1-2802",
+        "manifest": "898bd7a4f7808dd93e55c92ffd9e79d43ed157ebef291cd903b0083b52f346f4",
+        "receivers": [
+          0,
+          79
+        ],
+        "active": "c03a068f42ee6e99124688265343f8a241018025ad028053fce49d174bb3bb40",
+        "writes": 3
+      },
+      "drift": [
+        0.12293505103273727,
+        0.1229766709004731
+      ],
+      "relative_width": 0.00023833689917229585,
+      "readings": [
+        {
+          "pulse": {
+            "source": {
+              "run": "L1-3802",
+              "manifest": "c464594e134ab56ac78a7a014b10ef00bcae78bfe8fc26b12cd1fc4053c56e25",
+              "receivers": [
+                0,
+                79
+              ],
+              "active": "6a757a087a8ce04e48cfb88a347d37e79a06920b50c6851be0f8157732ff94e0",
+              "writes": 5
+            },
+            "band": 1,
+            "strength": 153587.34639309958,
+            "margin": -433429.2803841391,
+            "bounds": null,
+            "all_bands": null
+          },
+          "quiet": {
+            "source": {
+              "run": "L1-3802",
+              "manifest": "0583a04e56d75ce673137f33a1492f2c8ae62fcd144310df4f401f12f2a47748",
+              "writes": 5,
+              "receivers": [
+                0,
+                79
+              ],
+              "active": "0bef7c7874c0b67ec635b7df6138ef93a53a0772d98f80c5b5592740559baf79"
+            },
+            "band": 1,
+            "strength": 9.661398051278733,
+            "margin": -129.44528386942574,
+            "bounds": null,
+            "all_bands": null
+          }
+        },
+        {
+          "pulse": {
+            "source": {
+              "run": "L1-41002",
+              "manifest": "bfec0214e89d8bedc144075983a422d35f4531db4f0941caa03f35768928c861",
+              "receivers": [
+                0,
+                79
+              ],
+              "active": "5677e1737d1122a42e15157c20008dcb1e7639e0178984c1d7ed2ca411d903cf",
+              "writes": 7
+            },
+            "band": 1,
+            "strength": 252571.44243799552,
+            "margin": -187215.64593490766,
+            "bounds": null,
+            "all_bands": null
+          },
+          "quiet": {
+            "source": {
+              "run": "L1-41002",
+              "manifest": "9f1c750e5feaca67422243675a786a30e3c8c5654ab079b299e6995f55c5d1a8",
+              "writes": 7,
+              "receivers": [
+                0,
+                79
+              ],
+              "active": "226dadee3bc292dedf9beb019c4f4384991e7dd7eed06970ef502775ef65cd4e"
+            },
+            "band": 1,
+            "strength": 1.9478854919906277,
+            "margin": -68.32553262434718,
+            "bounds": null,
+            "all_bands": null
+          }
+        }
+      ],
+      "driven": null,
+      "unforced": null
+    },
+    {
+      "level": 2,
+      "projections": {
+        "run": "L2-1803",
+        "manifest": "11ac73d26578231d1a354f6d6d3728fb4366938a1e545fe30c89a0bae6b5d4d5",
+        "receivers": [
+          0,
+          319
+        ],
+        "active": "4958bc6b212c9174c921280e69ba46fbffc710a026069d0d8e51bef554673cf5",
+        "writes": 65
+      },
+      "calibration": {
+        "run": "L2-2803",
+        "manifest": "f4c03a02e21df75b2e9efd5c7bede4c520205bc68cf270a5e7f414ef00747ae0",
+        "receivers": [
+          0,
+          319
+        ],
+        "active": "d478376f4e00d963b866d6756f03b2d64b33663fde8a1429b7cadb9522b316b1",
+        "writes": 65
+      },
+      "drift": [
+        0.06146697016081978,
+        0.061476886919907874
+      ],
+      "relative_width": 0.00012367358080182531,
+      "readings": [
+        {
+          "pulse": {
+            "source": {
+              "run": "L2-3803",
+              "manifest": "11683e63054bdc206293ba2cfc5fd03213cd5046c43487a9993177a18a0f1bde",
+              "receivers": [
+                0,
+                319
+              ],
+              "active": "e7e650db95521634698a522ceb091f955065328ec92f6ab7dd4b6bb1b4ff1673",
+              "writes": 134
+            },
+            "band": 3,
+            "strength": 1504779.632052581,
+            "margin": -268591.39391147066,
+            "bounds": null,
+            "all_bands": [
+              0.06132777083488329,
+              0.06161584714972726
+            ]
+          },
+          "quiet": {
+            "source": {
+              "run": "L2-3803",
+              "manifest": "4bd223416d1fa4cf33a33a0a030c4aadd348de75885a62508b5041e720140abd",
+              "writes": 134,
+              "receivers": [
+                0,
+                319
+              ],
+              "active": "0be6a709bc9bbd6d5008a9c63753b9a0812dedb72d570708ee2a0b6225497a1d"
+            },
+            "band": 3,
+            "strength": 146.58645537585198,
+            "margin": -229.37543670765064,
+            "bounds": null,
+            "all_bands": [
+              -1.755887679138519,
+              1.872552251262286
+            ]
+          }
+        },
+        {
+          "pulse": {
+            "source": {
+              "run": "L2-41003",
+              "manifest": "cd7df29bd5bab74beadc37a74f00b2679bfa3d3fe008d8566879cca990d1c919",
+              "receivers": [
+                0,
+                319
+              ],
+              "active": "5982ca66d41fc5773c93065dbb021076c2ab0817e7e80dd9e0d846e534c99211",
+              "writes": 93
+            },
+            "band": 2,
+            "strength": 1491917.0498889196,
+            "margin": 757474.2952206992,
+            "bounds": [
+              0.061436733382494065,
+              0.06150622105398488
+            ],
+            "estimate": 0.06147147721823947,
+            "all_bands": [
+              0.06134625559132039,
+              0.06159669884515855
+            ]
+          },
+          "quiet": {
+            "source": {
+              "run": "L2-41003",
+              "manifest": "f066dbb326fb252f10bf5d5cfacf496816c467e579a45a519481ee9970ca9b46",
+              "writes": 93,
+              "receivers": [
+                0,
+                319
+              ],
+              "active": "2b32added85b3d16c118e6fccba6b64ac6ed4d5d5147c5b02b5901905838fcf1"
+            },
+            "band": 2,
+            "strength": 122.63978346354949,
+            "margin": 48.067360513808026,
+            "bounds": [
+              -0.4563891456401754,
+              0.57788755886036
+            ],
+            "estimate": 0.06074920661009229,
+            "all_bands": [
+              -1.0716926936745883,
+              1.193191106894773
+            ]
+          }
+        }
+      ],
+      "driven": {
+        "kick": [
+          0.061436733382494065,
+          0.06150622105398488
+        ],
+        "extra": [
+          0.0,
+          0.0015532654245056926
+        ]
+      },
+      "unforced": {
+        "kick": [
+          -0.4563891456401754,
+          0.57788755886036
+        ],
+        "extra": [
+          0.0,
+          0.17817777774772256
+        ]
+      }
+    },
+    {
+      "level": 3,
+      "projections": {
+        "run": "L3-1804",
+        "manifest": "6ab1bb7427de80cc02afb685a51916252eeb505e809931b1df8eaef32314a904",
+        "receivers": [
+          0,
+          1279
+        ],
+        "active": "86430966d1bdbca9b6660fcb5a991511fbd424d87634d3d5781a27245027c161",
+        "writes": 220
+      },
+      "calibration": {
+        "run": "L3-2804",
+        "manifest": "65346dd0042db9a2febe284f44158f143359b0a45436953c18113ca72ef23bd5",
+        "receivers": [
+          0,
+          1279
+        ],
+        "active": "c381519863b73842435cb5349fcd70464d0a7fa231333f215979217b4f06f924",
+        "writes": 98
+      },
+      "drift": [
+        0.030731921781075443,
+        0.030740359447510704
+      ],
+      "relative_width": 0.0003945395542567911,
+      "readings": [
+        {
+          "pulse": {
+            "source": {
+              "run": "L3-3804",
+              "manifest": "291e2af6255aa3e7a275165791ceb5ceaa28a65182a318a1361953bea025af25",
+              "receivers": [
+                0,
+                1279
+              ],
+              "active": "a446096e00a5a45c48c7bebcc9a13fbd7cb560d44b4d26dc4a8b67c35cbcd320",
+              "writes": 167
+            },
+            "band": 2,
+            "strength": 1584868.6702078888,
+            "margin": -250292.70089501794,
+            "bounds": null,
+            "all_bands": [
+              0.030202732657314654,
+              0.03126586347557838
+            ]
+          },
+          "quiet": {
+            "source": {
+              "run": "L3-3804",
+              "manifest": "0d0eb2cadf27d12b186cbed79814131646a6313e40917ef13e62003dded53531",
+              "writes": 167,
+              "receivers": [
+                0,
+                1279
+              ],
+              "active": "3b65c52f512b3b1c7a352a9327af4b2a8619c8d0cb305e7ff9f54dafc9b44df8"
+            },
+            "band": 2,
+            "strength": 142.9423738254103,
+            "margin": 1.2083547188051966,
+            "bounds": [
+              -16.803913510129522,
+              16.83333064081737
+            ],
+            "estimate": 0.01470856534392192,
+            "all_bands": [
+              -4.128162171833722,
+              4.157579302521565
+            ]
+          }
+        },
+        {
+          "pulse": {
+            "source": {
+              "run": "L3-41004",
+              "manifest": "6f99a790f2876d3a8f85d8427d2c4399da38e40ea416a3797a7498abb8c8cad7",
+              "receivers": [
+                0,
+                1279
+              ],
+              "active": "054467f9a2332b0a228572dfadd6138a0af510b49afbf52dfefce218c203e047",
+              "writes": 388
+            },
+            "band": 4,
+            "strength": 2646838.6457673674,
+            "margin": 1193072.6902122125,
+            "bounds": [
+              0.030720458888464242,
+              0.030751488444318933
+            ],
+            "estimate": 0.030735973666391588,
+            "all_bands": [
+              0.030485179810963672,
+              0.030986767521819503
+            ]
+          },
+          "quiet": {
+            "source": {
+              "run": "L3-41004",
+              "manifest": "3cb81430bb8b96c54dbc521527362d0012a3925cc89b060023b76848dbac9383",
+              "writes": 388,
+              "receivers": [
+                0,
+                1279
+              ],
+              "active": "857d518e7484e67c17ff3ddbd77711f4c80caa305fbb187f7cef50e22706b509"
+            },
+            "band": 4,
+            "strength": 470.50913882834186,
+            "margin": 63.890207284125836,
+            "bounds": [
+              -0.13907921063583775,
+              0.1979631955329915
+            ],
+            "estimate": 0.029441992448576863,
+            "all_bands": [
+              -0.3678640071509137,
+              0.42674799204806746
+            ]
+          }
+        }
+      ],
+      "driven": {
+        "kick": [
+          0.030720458888464242,
+          0.030751488444318933
+        ],
+        "extra": [
+          0.0,
+          0.0007754490081982046
+        ]
+      },
+      "unforced": {
+        "kick": [
+          -0.13907921063583775,
+          0.1979631955329915
+        ],
+        "extra": [
+          0.0,
+          0.07169721116682184
+        ]
+      }
+    },
+    {
+      "level": 4,
+      "projections": {
+        "run": "L4-1805",
+        "manifest": "a696f6b0efea5c0a99ade388c8c172d15cb16cd4ca12ad6f486cb4678a568b7c",
+        "receivers": [
+          0,
+          5119
+        ],
+        "active": "62e65c9d4a8082eff2b086f6fd580d61dd894be48650899564f24e5977a8a5cc",
+        "writes": 638
+      },
+      "calibration": {
+        "run": "L4-2805",
+        "manifest": "d9bc0c26a18893bd323df14ad76b1c9d3cb321bfcee4e95ce0d1f67e8ab99b75",
+        "receivers": [
+          0,
+          5119
+        ],
+        "active": "239e8c0ca5a6794b31d30a8ac2de0a045730a2e8efa7ea243e5d5c36144b190e",
+        "writes": 1073
+      },
+      "drift": [
+        0.015366279244201156,
+        0.015369792456223948
+      ],
+      "relative_width": 0.0005310622085817719,
+      "readings": [
+        {
+          "pulse": {
+            "source": {
+              "run": "L4-3805",
+              "manifest": "686317fd7d27e725dbd87038c724f4d9edb50d7b87d6158ed307305bda36dbc7",
+              "receivers": [
+                0,
+                5119
+              ],
+              "active": "4d5b94642fae111c07c6d75cab7bdcf22e9e0efe96b5f241edf01d06681090e3",
+              "writes": 2025
+            },
+            "band": 10,
+            "strength": 5884531.738487712,
+            "margin": 4565021.310153931,
+            "bounds": [
+              0.015366255472784788,
+              0.015370542252046588
+            ],
+            "estimate": 0.015368398862415688,
+            "all_bands": [
+              0.015123594708351291,
+              0.015613203016480084
+            ]
+          },
+          "quiet": {
+            "source": {
+              "run": "L4-3805",
+              "manifest": "5b21379d5ecbcfc35105bfaa82387128ba080c346d3232a7143eb028fbf76bb1",
+              "writes": 2025,
+              "receivers": [
+                0,
+                5119
+              ],
+              "active": "340724460414e820852465ec21a137424a9439f4cc09d1dcbb454107240708d8"
+            },
+            "band": 10,
+            "strength": 791.8915850940834,
+            "margin": -564.5257977496576,
+            "bounds": null,
+            "all_bands": [
+              -0.4651099515059808,
+              0.5034953565197194
+            ]
+          }
+        },
+        {
+          "pulse": {
+            "source": {
+              "run": "L4-41005",
+              "manifest": "7cf01c1d06f2c94338fa7b06cccd2e67a812e8b623d3cba4db2c4e695b0d5995",
+              "receivers": [
+                0,
+                5119
+              ],
+              "active": "3d9cafd2e8dd510765999270719d957f4a34d1ec5dabd32ed90b7ecc8429451d",
+              "writes": 1218
+            },
+            "band": 6,
+            "strength": 4610500.619472403,
+            "margin": 4129220.7108446653,
+            "bounds": [
+              0.015364507876699594,
+              0.015371399335917118
+            ],
+            "estimate": 0.015367953606308356,
+            "all_bands": [
+              0.015056424481590197,
+              0.015679482731026515
+            ]
+          },
+          "quiet": {
+            "source": {
+              "run": "L4-41005",
+              "manifest": "0f9abc6f71c09eb57ca1fe0f3e0015a092f79e84adb319cca44bc33eaf37cf05",
+              "writes": 1218,
+              "receivers": [
+                0,
+                5119
+              ],
+              "active": "4e32b40ef3b453793ba0b0222c247c664999577e300dc5ba86ac46fbe3dd4a95"
+            },
+            "band": 6,
+            "strength": 856.3132853651394,
+            "margin": 122.48673286169549,
+            "bounds": [
+              -0.08309413630688192,
+              0.11299442647621849
+            ],
+            "estimate": 0.014950145084668288,
+            "all_bands": [
+              -0.41612581978202784,
+              0.44602610995136444
+            ]
+          }
+        }
+      ],
+      "driven": {
+        "kick": [
+          0.015366255472784788,
+          0.015370542252046588
+        ],
+        "extra": [
+          0.0,
+          0.00025594251107060163
+        ]
+      },
+      "unforced": {
+        "kick": [
+          -0.08309413630688192,
+          0.11299442647621849
+        ],
+        "extra": [
+          0.0,
+          0.038735905352813634
+        ]
+      }
+    }
+  ]
+}

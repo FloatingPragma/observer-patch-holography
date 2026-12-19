@@ -17,6 +17,13 @@ electric sign in two separate windows.
 These comparisons concern active records of the [reference law](../../README.md).
 The final law has not been found.
 
+The [pair counts](INVENTORY.md) test whether the opening loads
+and their disappearance can be read at a common equilibrium
+price. The test uses the same unforced deliveries.
+In [697 matched pairs of arrivals](HOLDING.md) on level 4,
+the receiving home's wait predicts opposite signs. The records
+allow a common waiting rate on vacancies, singles and doubles.
+
 The [single-home comparison](DRIFT.md) reads the drift inside each
 measurement and tests a clock that integrates field changes. The
 [interval test](INTERVAL.md) compares the private hand with the
@@ -35,6 +42,28 @@ calibration, [material transfers and detector fluctuations](UNITS.md)
 separately constrain the step. On level 3, home 0 can
 [locate a reply](RANGING.md) among 1,920 edges using its own record
 and compare its clock with the responding home.
+
+With separate settlements the observers can [set both scales](STANDARDS.md)
+including calibration uncertainty. They can also [read the replies](SINGLE.md)
+from one complete calibration launch. A short calibration gives
+false returns in all four trials. The [force comparison](RESONANCE.md)
+finds a restoring response consistent with the pin alone on all six
+reserved launches at levels 2 to 4.
+
+On [eight new Collider settlements](BEARINGS.md) three homes
+identify six launch directions and date undated segments from
+their own local rates. The directions span three axes on a surface.
+The records leave physical depth open.
+
+On [twelve further settlements](TURNS.md), a resolved moving
+interference pattern fails the proper clock comparison on three
+rings under a shared pulse delay. Reversal and a separate pair of
+stations give the same exclusion.
+
+On the [five exchanges with home 15](BUDGET.md), the first
+and last return dates bound a proposed conversion of private
+clock readings to expansion time. The bound depends on which
+signal sets the shortest light travel time.
 
 ## 1 · What enters the comparison
 
@@ -212,6 +241,9 @@ With just the three corners of the receiving home this rule gives
 2.69% exact against 3.125% for uniform guessing. Cutting the sides
 also changes the boundary conditions of the forecast. This comparison
 cannot exclude a different reader at a single home.
+
+[A calibrated triangle reader](LOCAL_CLOCK.md) tests the same two snapshots
+on sixteen new Level 3 settlements and compares two sealed predictions.
 
 ## 2b · What these clocks agree on
 
