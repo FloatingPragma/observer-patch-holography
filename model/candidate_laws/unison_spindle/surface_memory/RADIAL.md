@@ -163,6 +163,23 @@ close. Replacing the sum of the two electric readings by their
 difference cancels the shared signal. The cancellation control
 omits the last unpaired close.
 
+## Can the transfers alone span the directions?
+
+**Yes.** This retrospective control keeps the actual records,
+directions, weights and scale. Compute the same lower statistic
+after omitting the loop contribution. It is positive on all 96
+starts. It exceeds the original numerical cutoff on 65, including
+49 of the 50 resolved starts. The transfers in this calculation
+have no loop noise. The cutoff here compares sizes only.
+With just the negative loop impulse and the same transfer weights,
+none clears the cutoff. The weights favour the transfer pattern.
+This tests neither every loop reader nor a change of repair law.
+
+The original result establishes the required directions of the
+combined signal in the specified ball. The transfer control shows
+why this evidence alone cannot identify propagating modes as
+the cause. A reading at independently determined depth is missing.
+
 ## From all directions to a test of gravity
 
 **The proposed beam comparison can use an arbitrary affine scale

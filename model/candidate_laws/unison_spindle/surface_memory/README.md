@@ -152,7 +152,9 @@ uses one direction per sphere. The all-direction result comes
 from the loop instrument. [Results by preparation](axes.json)
 
 Forty-eight of the 50 starts also contribute to the pooled
-rotation test. **The two tests use disjoint angular bands.**
+rotation test. A [control using the transfers alone](RADIAL.md#can-the-transfers-alone-span-the-directions)
+also exceeds the numerical cutoff on 49 of the 50.
+**The two tests use disjoint angular bands.**
 The [dipole comparison](DIPOLE.md) finds periods of 44 to 58
 reports, outside the rotation test. Across 576 other paired
 preparations the first-quarter loop response repeats. The
@@ -191,6 +193,7 @@ python -B -m "$p.score" temp/surface-first --generate "$LDC"
 python -B -m "$p.rotation" temp/surface-first --calibrate
 python -B -m "$p.rotation" temp/surface-second --generate "$LDC"
 python -B -m "$p.axes" temp/surface-second
+python -B -m "$p.axes" temp/surface-second --controls
 python -B -m pytest -q model/candidate_laws/unison_spindle/surface_memory
 cd Lean && lake env lean ../model/candidate_laws/unison_spindle/surface_memory/RadialCancellation.lean
 ~~~

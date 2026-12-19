@@ -114,6 +114,25 @@ def summary(rows):
                 cancellation_z=float(cancel/np.sqrt(control)) if control else None)
 
 
+def controls(root):
+    """Keep weights and scale fixed. Omit one summand of the measured impulse."""
+    archive = json.loads(Path(__file__).with_suffix('.json').read_bytes())
+    counts = dict(transfer_positive=0, transfer_above=0, shared=0, loop_above=0)
+    for key, info, tape, _, _ in split.deliveries(root, keys=KEYS, manifests=archive['manifests']):
+        row = archive['records'][key]
+        if not row['writes']:
+            continue
+        data = flat_inbox.reports(info, tape)
+        j = data['j'][:, :3]
+        transfer = worst_cell(j, j)[0]/row['noise']
+        loop = worst_cell(-data['loop'][:, :3], j)[0]/row['noise']
+        counts['transfer_positive'] += int(transfer > 0)
+        counts['transfer_above'] += int(transfer > LIMIT)
+        counts['shared'] += int(transfer > LIMIT and row['lower'] > LIMIT)
+        counts['loop_above'] += int(loop > LIMIT)
+    return counts
+
+
 def run(root):
     pins = json.loads(RECEIPT.read_bytes())['manifests']
     rows = {}
@@ -127,8 +146,13 @@ def run(root):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('root', type=Path)
-    parser.add_argument('--register', action='store_true')
+    options = parser.add_mutually_exclusive_group()
+    options.add_argument('--register', action='store_true')
+    options.add_argument('--controls', action='store_true')
     args = parser.parse_args()
+    if args.controls:
+        print(json.dumps(controls(args.root), indent=2))
+        raise SystemExit
     result = run(args.root)
     if args.register:
         with Path(__file__).with_suffix('.json').open('x', encoding='utf8', newline='\n') as out:
