@@ -103,3 +103,59 @@ def test_arbitrary_additive_means_and_capping():
         s = signals.scores(table, actual, scale, x, y)
         assert s['mixed'] == s['power']/2
         assert s['signal'] == x*s['power']
+
+
+def test_force_gain_matches_local_field_equations(archive):
+    from ...chime import ports
+    from ...unison_loom import connection, reader
+    from ..paired_signals import choice
+    from . import relay_force
+
+    info, tape, _, z, settings, labels = archive
+    actual = settings[labels][0]
+    grid = reader.layout(info)
+    mesh = connection.Mesh(info)
+    phase = (tape['lo'][0]-tape['hi'][0])*np.sqrt(connection.S)/2
+    link = reader.pulses(ports.H[grid.port], phase)
+    electric = np.zeros_like(link)
+    # Calculate noiseless expectations only for a unit test of the map.
+    answers = {k:[] for k in ('rate', 'lo', 'hi', 'close')}
+    for flux in choice.gains(grid, actual)[:z.back+1]:
+        faces, grad = mesh.evaluate(link)
+        answers['rate'].append(connection.channels(faces))
+        for k in ('lo', 'hi'):
+            answers[k].append(connection.central(electric))
+        link, electric = mesh.step(link, electric, flux, grad)
+        answers['close'].append(connection.central(electric))
+    products = relay_force.sample(info, {k:np.stack(v) for k,v in answers.items()}, z, actual)
+    for k in ('A0', 'B0', 'before0'):
+        col, order = products[k]
+        s, ww, uw, uu = col.T
+        np.testing.assert_allclose(uw, s*ww, atol=1.e-12)
+        np.testing.assert_allclose(uu, s*s*ww, atol=1.e-12)
+        assert abs(order[0]) < 1.e-12
+        assert any(lo <= 1 <= hi for lo,hi in relay_force.cover(col))
+    assert abs(products['A1'][1][0]) > 1.e-4
+
+
+def test_time_order_is_invariant_and_bounds_the_null_variance():
+    from .relay_force import cover, skew
+    rng = np.random.default_rng(413)
+    u, w = rng.normal(size=(2, 12, 3))
+    stat = (u*skew(w)).sum()
+    assert np.isclose(stat, -(w*skew(u)).sum())
+    assert np.isclose(stat, ((u+1)*skew(w-7)).sum())
+    upper = np.sum(skew(u)**2+skew(w)**2)
+    for g in (0., .3, -8., 1.e5):
+        d = np.array([-.62, .77, 1.53])*g
+        r = (u-d*w)/np.sqrt(1+d*d)
+        x = (w+d*u)/np.sqrt(1+d*d)
+        assert np.isclose((r*skew(x)).sum(), stat)
+        assert np.sum(skew(x)**2) <= upper
+    s = np.tile([.1, .2, .3], (12, 1))
+    u = 1.4*s*w
+    row = np.stack((s, w*w, u*w, u*u), axis=-1).reshape(-1, 4)
+    intervals = cover(np.tile(row, (1000, 1)))
+    assert len(intervals) == 1
+    a, b = intervals[0]
+    assert 1.2 < a < 1.4 < b < 1.6

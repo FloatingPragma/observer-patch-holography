@@ -197,3 +197,62 @@ The thirteen hand comparisons at 0.0008 each bring the family
 allowance to 0.0354. The bounds apply under the stated
 calibrations and sampling law. Keep numerical checks separate
 from the sampling allowance.
+
+## A separate test with no predicted field values
+
+Use A's and B's local corner readings, contact meters and
+transactions on these same starts. Read the gain of the
+measured loop impulse. A measured change at A before a
+different local transaction could travel through this channel.
+The test uses the [central electric balance](../../unison_loom/BALANCE.md)
+on the Spindle records.
+
+At A take the reports after departure through the return
+close. At B take the release report. Also use A from the
+release report up to but excluding its first changed word.
+For a gain estimate use successive disjoint blocks of four
+reports within each interval and keep any final shorter block.
+Subtract the recorded contact gains from the final electric
+close minus the initial opening mean. Compare this with the sum
+of the measured loop forces on those same reports and,
+separately, on the reports one earlier.
+
+Use the two independent directions of the local loop force.
+In each direction divide each reading by its noise standard
+deviation. Write \(U\) for the electric change and \(W\) for
+the loop force sum. The two errors are now independent standard
+normals conditional on all comparator differences. Write \(s\)
+for the ratio of loop to electric noise scales before division.
+Under a gain \(g\) the means obey \(E U=gs E W\). Rotate to
+\[
+ X=(W+gsU)/\sqrt{1+g^2s^2},\qquad
+ R=(U-gsW)/\sqrt{1+g^2s^2}.
+\]
+Thus conditional on all \(X\), the sum of \(sXR\) has mean zero
+and variance \(\sum s^2X^2\) with Gaussian errors. Cover the
+gain chart [0,2] in 4096 cells. The absolute derivatives of
+these two sums are bounded respectively by the sums of
+\(s^2(U^2+W^2)\) and \(s^3(U^2+W^2)\). Keep the whole cell
+when these allowances permit any gain.
+
+**Can an arbitrary constant gain hide a delay?** Use the two
+A intervals above, one report at a time. Permit a different
+gain for each direction on every start. In each series let
+\(J\) take the next value minus the previous one with zero
+extension. Subtract the series mean both before and after this
+operation. The resulting operator is skew. It removes fixed
+offsets. For either lag and slopes constant within series,
+\[
+ T=\sum U^\top J W=\sum R^\top J X .
+\]
+Conditional on \(X\), this sum is centred Gaussian with
+variance \(\sum\|JX\|^2\), bounded above by the observed
+\(\sum(\|JU\|^2+\|JW\|^2)\). Use that upper bound for a
+conservative two-sided test. Repeat for the two alignments.
+Neither test borrows a simulated field trajectory. Converting
+impulse gain to elapsed time still needs a force and clock
+calibration.
+
+Allocate 0.0005 each to the six common gain covers and four
+time-order tests. The combined family allowance including
+the earlier comparisons is 0.0404.

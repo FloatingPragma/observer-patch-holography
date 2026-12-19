@@ -25,6 +25,21 @@ theorem predicted (r s h : F) :
     ((r-r)+h) = h ∧ (-(r-r)+h) = h ∧
     (-((s-2*h)-s)-h) = h ∧ ((s+2*h)-s-h) = h := by grind
 
+/-- Each adjacent pair contributes this determinant to the time-order
+score. Both times undergo the same rotation, chosen separately for
+each series. Subtraction of the series means commutes with it. -/
+theorem time_order (u v w z c s : F) (unit : c*c+s*s = 1) :
+    (c*u-s*w)*(c*z+s*v)-(c*v-s*z)*(c*w+s*u) = u*z-v*w := by
+  have h := congrArg (fun t => t*(u*z-v*w)) unit
+  grind
+
+/-- Applied to the two centred time differences, this bounds the
+conditional variance for any of the trial rotations. -/
+theorem rotation_norm (u w c s : F) (unit : c*c+s*s = 1) :
+    (c*u-s*w)^2+(c*w+s*u)^2 = u^2+w^2 := by
+  have h := congrArg (fun t => t*(u^2+w^2)) unit
+  grind
+
 variable [LE F] [LT F] [Std.IsLinearOrder F] [Std.LawfulOrderLT F] [OrderedRing F]
 
 theorem three_wins (a b c d : F) (zero : a+b+c+d = 0) :
