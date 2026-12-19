@@ -283,6 +283,14 @@ radius predicts clock rates that disagree with the signs on
 all 24 tested ways of assigning a home to a launch. A timed
 signal still needs an independent range.
 
+The [launching homes](LAUNCH_RETURN.md) can distinguish a
+one-write delay in the first electric response from up to
+three corner steps away. Most of the evidence comes from later
+measurements. Under the [direct modular conversion](RETURN_REDSHIFT.md)
+the remote hands turn too far for an immediate de Sitter light
+echo at any central clock speed. Enough waiting permits their
+ordinary rates.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
@@ -305,7 +313,7 @@ python -B -m "$p.current_clock"
 for part in thermal joint_meter extraction paired partner contact feedback reciprocal inboxes \
     boundary shell_wave memory_range incoming horizon outgoing null_current focusing \
     overlap_power survey_gate label_curvature overlap_clock \
-    launch_metric launch_signal launch_origin launch_time launch_radius
+    launch_metric launch_signal launch_origin launch_time launch_radius launch_return return_redshift
 do
   python -B -m "$p.$part"
 done
