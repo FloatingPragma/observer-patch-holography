@@ -75,7 +75,7 @@ def compare(m, loads, contrast):
     return code, gain
 
 
-def drive(layout, differences, *, record_cost=None):
+def drive(layout, differences, *, record_cost=None, next_loop=None):
     """No stop, sign, service history or reserved channel enters this function."""
     if set(layout) != set(LAYOUT):
         raise ValueError("supply only the public preparation")
@@ -103,6 +103,10 @@ def drive(layout, differences, *, record_cost=None):
         correction.append((magnetic - phase @ inst["C"]) @ V)
         link, electric = mesh.step(link, electric, gain, gradient)
         phase += kg.H * connection.central(electric)
+    if next_loop is not None:
+        # The following opening's loop is determined before its comparison.
+        values = connection.channels(mesh.loops(link))
+        next_loop(((2 * values[:, 1] - 3 * values[:, 3]) / 5 * inst["sgn"]) @ V)
     return inst, np.stack(journal, axis=1), z @ P, np.array(j), np.array(correction)
 
 

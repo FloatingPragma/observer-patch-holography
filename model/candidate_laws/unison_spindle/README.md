@@ -9,6 +9,15 @@ alone predict an increase in volume at fixed area on 1,549 of
 can reverse the whole-ball comparison without changing those
 readings. Gravity and physical expansion remain open.
 
+**Does a fair choice supply the required entropy?** A
+[continuum instrument](diamond/FIELD.md) accounts for
+77,688 readings on 137 L2 spheres. The quantum and classical
+readings remain indistinguishable with the tested precision.
+For the first radial profiles, the [record of one write](diamond/README.md)
+has too little conditional entropy response to balance the
+inferred area cost at the supplied price. The test assumes
+a fixed-volume variation and leaves later records open.
+
 **Can that wave be powered by the same transfers?** With the
 central action and first radial modes, the [measured energy
 requirement](regular_ball/FLOOR.md) exceeds the available net
