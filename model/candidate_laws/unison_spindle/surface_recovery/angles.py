@@ -66,7 +66,7 @@ def cover(q, cutoff):
     return np.column_stack((cells.min(axis=0)-h, cells.max(axis=0)+h)).tolist()
 
 
-def trial(train, held, law, homes, types):
+def trial(train, held, law, homes, types, *, new_sample=False):
     idx = np.r_[0:7, 7+law]
 
     def forms(table):
@@ -76,7 +76,13 @@ def trial(train, held, law, homes, types):
     proposal = forms(train)
     previous, point, _ = fit(proposal)
     best = previous.argmin()
+    tied = np.flatnonzero(previous == previous[best])
+    if not (np.all(types[tied] == types[best]) and np.all(homes[tied] % 2 == homes[best] % 2)):
+        raise ValueError('different forecasts tie in calibration')
     prediction = np.r_[1., point[best]]
+    rates = np.arctan2(prediction[2:5:2], prediction[1:4:2])
+    if new_sample:
+        prediction = dials.features(*rates)
     tests = forms(held)
     cutoff = criterion(tests[best], prediction)+TOLERANCE
     loss, center, inv = fit(tests)
@@ -94,11 +100,15 @@ def trial(train, held, law, homes, types):
                        ('pair_stopped', lo, 0.), ('spindle', clock.LOW, clock.RHO*clock.LOW),
                        ('loom', 0., clock.LOW)]:
         score[kind] = float(criterion(tests, dials.features(a, b)).min()-cutoff)
-    answer = dict(retained=retain.tolist(), trained=np.flatnonzero(previous == previous[best]).tolist(),
+    answer = dict(retained=retain.tolist(), trained=tied.tolist(),
+                  trained_angles=rates.tolist(),
                   arcs=arcs(center[base], inv[base], cutoff-loss[base]),
                   min_excess_wrong=float(loss[loss > cutoff].min()-cutoff),
                   cutoff=float(cutoff), test_excess=score)
     answer['outer_box'] = cover(tests[base], cutoff)
+    if new_sample:
+        # A small sample need not identify a response at every individual home.
+        return answer
     # Even give each home its own analyzer and six unconstrained real
     # responses, separately in every candidate pulse arrangement.
     individual, _, _ = fit(held[..., idx, :][..., idx])
