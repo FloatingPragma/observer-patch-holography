@@ -20,7 +20,7 @@ const chosen = setting.slice(6);
 if (front) assert(['ref', 'both', ...gates.map(String)].includes(chosen));
 const hand = repeat?.startsWith('hand-');
 const fresh = !hand && repeat !== undefined;
-if (fresh) assert(/^(0|[1-9]\d*)$/.test(repeat) && Number(repeat) < (front ? 64 : 128));
+if (fresh) assert(/^(0|[1-9]\d*)$/.test(repeat) && Number(repeat) < 128);
 if (front && fresh) assert.equal(chosen, ['ref', '68', '99', 'both'][Number(repeat) % 4]);
 const original = locate ? String(bit) : front ? '0000001000' : '1110';
 const pattern = locate ? String(1-bit) : front ? gates.map((gate, i) => {
