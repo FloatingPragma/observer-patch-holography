@@ -65,3 +65,23 @@ the two pooled traces. Give individual tests at risk 0.001.
 Check the result in the standalone kernel too. These are new
 projections on old reports. They require a model of the field
 to aim the detector. The calibration above does not.
+
+## What did the local hands show?
+
+Compare the hands of the homes in the charge test in each
+48-report window. Count complete intervals between signs only.
+For a local comparison discard any interval with a transfer
+of the hand. Compute the pulse products entirely from that
+home's three opening contrasts. Compare with the matched Loom
+controls. Include every allowed phase in the first turn and
+state the whole-turn ambiguity. At risk 0.001 per panel,
+compare the signed loop centroids expressed in local turns
+under a constant rate within each panel. Do not equate the
+two clocks' zeros. Keep their uncertainties separate.
+
+Also reopen the electric calibration in each window at zero
+relative delay. Estimate the electric kick from the same
+contacts, excluding both endpoints of the window as needed
+for differences. Compare the hand and field standards for the
+same deliveries. Use the existing [clock comparison](../clock_drift/README.md)
+with all positive kicks. Include any unbounded conclusions.
