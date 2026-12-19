@@ -1,6 +1,5 @@
 """Select the exhaustive settings using only the first contact record."""
 
-from itertools import product
 import json
 import numpy as np
 

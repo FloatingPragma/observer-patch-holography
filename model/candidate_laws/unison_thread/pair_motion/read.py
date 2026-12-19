@@ -2,6 +2,7 @@
 
 from collections import Counter
 import json
+import sys
 import numpy as np
 
 from ..caps import read as cap
@@ -193,4 +194,7 @@ def report():
 
 
 if __name__ == "__main__":
-    print(json.dumps(report(), indent=1, allow_nan=False))
+    if sys.argv[1:] not in ([], ["reverse"]):
+        raise SystemExit("usage: read [reverse]")
+    out = report() if len(sys.argv) == 1 else read("reverse")
+    print(json.dumps(out, indent=1, allow_nan=False))
