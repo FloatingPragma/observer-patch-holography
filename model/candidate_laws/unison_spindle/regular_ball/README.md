@@ -27,6 +27,14 @@ repeats in a separate pooled test on 96 histories. The
 [clock comparison](TRANSIT.md) identifies which slower
 interpretations can carry the recorded hands.
 
+**What would both light detectors see?** Under a specified
+conformal scalar source, boundary condition and Einstein balance,
+[the optical bound](OPTICS.md) applies to 134 of 137 settled
+histories even when the radial profile is unknown. Without that
+boundary condition one surface comparison remains. The
+[single-history work test](RECEIVER.md) on L2-788093 gives
+an inconclusive result.
+
 [Plan](PLAN.md) · [Prediction](WAVE.md) · [Gravity and regularity](GRAVITY.md)
 · [Volume and control](VOLUME.md) · [Replay](REPLAY.md)
 

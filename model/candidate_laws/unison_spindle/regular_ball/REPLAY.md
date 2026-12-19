@@ -100,3 +100,16 @@ allowing for floating point roundoff. The manifest includes
 hashes of all three files and both receipts for every sphere.
 The complete selected journal is retained. The generator
 reproduces the remaining archives locally.
+
+## Optical comparison
+
+Use the same `DATA` path as for the energy test. The optical
+reader uses the selected journal and all 136 earlier histories.
+The other 31 bookings enter only the preparation choice.
+
+~~~sh
+mod=model.candidate_laws.unison_spindle.regular_ball
+python -m "$mod.optics" "$DATA"
+python -m pytest -q model/candidate_laws/unison_spindle/regular_ball
+(cd Lean && lake env lean ../model/candidate_laws/unison_spindle/regular_ball/Optics.lean)
+~~~

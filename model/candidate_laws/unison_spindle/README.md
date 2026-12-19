@@ -19,6 +19,13 @@ preserves the meter predictions and changes the volume.
 frequencies could lower the cost. No change of the repair law
 enters these comparisons.
 
+**What would the light readings have in common?** An
+[optical prediction](regular_ball/OPTICS.md) holds across
+radial detector choices on 134 of 137 settlements, conditional
+on the source, boundary condition and Einstein balance. The
+[fresh work test](regular_ball/RECEIVER.md) on one selected
+sphere lacks the precision to resolve its predicted shortfall.
+
 **Can the hand tick continuously while it travels?** On 100
 paired L2 settlements the incoming reset count predicts the
 signs better than the receiver's wait. With the measured port
