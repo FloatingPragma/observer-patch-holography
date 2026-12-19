@@ -1,11 +1,21 @@
 # Unison Spindle
 
+**Can the readings distinguish an expanding interior?** Homes 0
+and 319 can calculate the same 62,976 low-band predictions in a
+flat ball and a curved ball with growing volume. The balls give
+different clock and focusing predictions. The [sixteen complete
+settlements](dipole_clock/README.md) test a proposed depth reading
+and show where the third angular band requires two responses.
+The magnetic drive uses the full nonlinear network. Which
+interior describes the observers' gravity remains open.
+
 **Can the two-band field carry a reply fast enough?** Home 238
 recorded a return within seven writes. Changing the launch changed
 what home 228 received. Changing the reply changed what 238 saw.
 Putting both in their screen triangles would require more than
-8.77 writes even for a straight flight across a ball at the field
-speed. [Four returns and sixteen full runs](causal_clock/README.md)
+8.77 writes even for a straight flight across a ball at the
+[principal field speed](dipole_clock/BANDS.md). Faster interpolations
+give the same two sampled frequencies. [Four returns and sixteen full runs](causal_clock/README.md)
 test this placement. A smaller radius fits the contact times for
 either a surface or a ball. The [clock comparisons](causal_clock/CLOCKS.md)
 bound a gravitational interpretation under additional assumptions.
