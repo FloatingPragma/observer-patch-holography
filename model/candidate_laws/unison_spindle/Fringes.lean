@@ -518,4 +518,27 @@ theorem split (p q : ℝ) (hq : 0 ≤ q) (hp : q ≤ p) :
 assert_no_sorry reversal
 assert_no_sorry common
 assert_no_sorry split
+
+/-- A change of interpolation weights on the same earlier readings.
+The pointwise bounds can allow a different detector at every write. -/
+theorem drift_bound {ι : Type} (s : Finset ι) (w v f m : ι → ℝ)
+    (h : ∀ i ∈ s, |f i| ≤ m i) :
+    |(∑ i ∈ s, w i * f i) - ∑ i ∈ s, v i * f i| ≤
+      ∑ i ∈ s, |w i - v i| * m i := by
+  rw [← Finset.sum_sub_distrib]
+  refine le_trans (Finset.abs_sum_le_sum_abs _ _) (Finset.sum_le_sum ?_)
+  intro i hi
+  rw [← sub_mul, abs_mul]
+  exact mul_le_mul_of_nonneg_left (h i hi) (abs_nonneg _)
+
+/-- For shifts within the same pair of adjacent dates, alternating
+signs attain the triangle bound. Swapping both signs gives the same
+absolute value. -/
+theorem alternating (a b u v : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) :
+    |((1-u)*a + u*(-b)) - ((1-v)*a + v*(-b))| = |v-u| * (a+b) := by
+  rw [show (1-u)*a + u*(-b) - ((1-v)*a + v*(-b)) = (v-u)*(a+b) by ring,
+      abs_mul, abs_of_nonneg (add_nonneg ha hb)]
+
+assert_no_sorry drift_bound
+assert_no_sorry alternating
 end Spindle.TwoCentres
