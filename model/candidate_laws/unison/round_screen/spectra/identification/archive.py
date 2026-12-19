@@ -32,7 +32,7 @@ def manifest(root, row):
     return json.loads(path.read_bytes())
 
 
-def reports(root, level, seed):
+def delivered(root, level, seed):
     key = f"L{level}-{seed}"
     root = Path(root)
     quiet = root / "unforced"
@@ -60,4 +60,9 @@ def reports(root, level, seed):
     provenance = dict(run=key, manifest=row["sha256"], writes=log["passes"],
                       receivers=[r["receiver"] for r in receipts.values()],
                       active=receipts["first"]["active_sha256"])
+    return log, tape, flux, hands, provenance
+
+
+def reports(root, level, seed):
+    log, tape, flux, hands, provenance = delivered(root, level, seed)
     return log["faces"], tape, flux, hands, provenance

@@ -263,6 +263,12 @@ test on 8,414 signs](OVERLAP_CLOCK.md) leaves the connection
 to local clock rates open. Relative entropy and physical energy
 also need an independent calibration.
 
+**Can observers find the charge with its address hidden?**
+On [eight paired deliveries](CHARGE_IDENTITY.md) the two receivers
+recover every transfer after five writes. Three of the histories
+need one further comparison each. An independent electric reading
+resolves the sign along a route of 239 moves.
+
 **What can a returning charge tell its owner?**
 Across [407 returns](REUNION.md) the electric meters resolve a
 pooled difference between the statistical rates along the route
@@ -377,6 +383,7 @@ python -B -m "$p.seal"
 python -B -m "$p.meeting" --recompute
 python -B -m "$p.radar"
 python -B -m "$p.hand_routes"
+python -B -m "$p.charge_identity"
 python -B -m "$p.impulse_noise"
 python -B -m "$p.current_clock"
 for part in thermal joint_meter extraction paired partner contact feedback reciprocal inboxes \

@@ -3,7 +3,6 @@ import argparse
 import json
 from pathlib import Path
 
-from ... import receive
 from .... import charge_modes as cm
 from . import archive, charge_orbit
 
@@ -14,12 +13,7 @@ def campaign(root):
     witness = None
     for level, seed in archive.RUNS:
         key = f"L{level}-{seed}"
-        _, tape, _, _, pin = archive.reports(root, level, seed)
-        # Reopen only the active copy at the named receiver, using the
-        # release, addresses and common digest checked by the archive reader.
-        info, _, first = receive.load(seed, folder=root/"unforced"/key)
-        if first["active_sha256"] != pin["active"]:
-            raise ValueError("different receiver")
+        info, tape, _, _, pin = archive.delivered(root, level, seed)
         rows[key] = dict(pin=pin, counts=cm.tally(info, tape))
         if key == "L0-1801":
             witness = charge_orbit.compare(info)

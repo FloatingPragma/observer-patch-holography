@@ -13,6 +13,8 @@ a candidate signal before attaching an elapsed time to it. A moving
 hand, an electric reading and a phase accumulated by an apparatus can
 all contain information that the loads lack. In particular the
 [Loom seal reader](../unison_loom/SEAL.md) uses additional readings.
+With the transfers hidden, observers can [recover the signed
+charge map](CHARGE_IDENTITY.md) and forecast the next one.
 
 [Contact counts](charge_modes.py) · [Independent checks](test_charge_modes.py)
 · [Arc reader](round_screen/spectra/identification/charge_choice.py)

@@ -10,6 +10,9 @@ made from separate groups of detectors.
 The [load reports](../../../CHARGE_MODES.md) have a separate
 limit on persistent oscillation. A [comparison at home 10](CHARGE_ORBIT.md)
 shows which returns a different transfer rule would produce.
+With the load words hidden, the receivers [reconstruct a charge
+track](CHARGE_IDENTITY.md) over 2,465 moves and compare its
+electric sign in two separate windows.
 
 These comparisons concern active records of the [reference law](../../README.md).
 The final law has not been found.
