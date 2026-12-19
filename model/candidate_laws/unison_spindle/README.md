@@ -1,5 +1,15 @@
 # Unison Spindle
 
+**Can the two-band field carry a reply fast enough?** Home 238
+recorded a return within seven writes. Changing the launch changed
+what home 228 received. Changing the reply changed what 238 saw.
+Putting both in their screen triangles would require more than
+8.77 writes even for a straight flight across a ball at the field
+speed. [Four returns and sixteen full runs](causal_clock/README.md)
+test this placement. A smaller radius fits the contact times for
+either a surface or a ball. The [clock comparisons](causal_clock/CLOCKS.md)
+bound a gravitational interpretation under additional assumptions.
+
 **Can home 319 measure its distance to home 0?** We fitted the
 other fourteen pairs among six homes and withheld the return at
 both ends. One sphere gives evidence of a response through the
