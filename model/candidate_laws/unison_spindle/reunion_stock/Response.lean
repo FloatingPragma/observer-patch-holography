@@ -1,4 +1,5 @@
 import ObserverPatchHolography.EinsteinBranch.StationarityReadout
+import ObserverPatchHolography.EinsteinBranch.QuantitativeSmallBall
 import Mathlib.Data.Matrix.Mul
 import Mathlib.Util.AssertNoSorry
 import Mathlib.Tactic.Ring
@@ -53,14 +54,42 @@ theorem recover (r L a b c : ℝ) (identity : 4*b^2 - 3*a*c = 1) :
     _ = (4*b^2 - 3*a*c) * r := by ring
     _ = r := by rw [identity, one_mul]
 
+/-- At common volume, the finite entropy contrast must be visible in
+the boundary reading up to the two errors. The preparation and the
+bound on the actual reader's range are distinct hypotheses. -/
+theorem finite_gap (s₀ s₁ a₀ a₁ η e₀ e₁ gap width tv : ℝ)
+    (h₀ : |s₀ + η * a₀| ≤ e₀) (h₁ : |s₁ + η * a₁| ≤ e₁)
+    (contrast : gap ≤ s₁ - s₀)
+    (meter : η * (a₀ - a₁) ≤ width * tv) :
+    (gap - width * tv) / 2 ≤ max e₀ e₁ := by
+  have h := (OPH.EinsteinBranch.Quantitative.two_stock_area_interval
+    s₀ s₁ a₀ a₁ η e₀ e₁ h₀ h₁).1
+  linarith [le_max_left e₀ e₁, le_max_right e₀ e₁]
+
+/-- If the stationary comparison is required for every transfer of
+probability between two words, a deterministic label that suffices for
+the boundary reading must separate their log completion counts. -/
+theorem distinguish {Word Label : Type} (record : Word → Label)
+    (stock : Word → ℝ) (answer : Label → ℝ)
+    (balance : ∀ x y, stock y - stock x +
+      (answer (record x) - answer (record y)) = 0)
+    (x y : Word) (same : record x = record y) : stock x = stock y := by
+  have h := balance x y
+  rw [same] at h
+  linarith
+
 assert_no_sorry count
 assert_no_sorry invisible
 assert_no_sorry residual
 assert_no_sorry determinant
 assert_no_sorry recover
+assert_no_sorry finite_gap
+assert_no_sorry distinguish
 #print axioms count
 #print axioms invisible
 #print axioms determinant
 #print axioms recover
+#print axioms finite_gap
+#print axioms distinguish
 
 end Spindle.Reunion

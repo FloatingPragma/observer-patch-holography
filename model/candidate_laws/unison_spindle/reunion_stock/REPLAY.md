@@ -77,6 +77,7 @@ python -m pytest -q "$p"
   support at the second cut. This finite sum checks a probability
   identity. Only the actual settled word is counted as measured.
   [Lean](Response.lean) checks the finite sign count, matrix
-  cancellation, residual and coefficient identities. The data
-  checks, the probability argument and the physical assumptions
-  about the region are separate.
+  cancellation, residual and coefficient identities and applies
+  the two-stock theorem to the [finite error bound](AREA.md).
+  The data checks, the probability argument and the physical
+  assumptions about the region are separate.

@@ -121,7 +121,7 @@ def projection(info, frame, edges, actual):
     return basis, (electric, loop, noisy)
 
 
-def tv_ceiling(D, M, p, r, T, scale):
+def area_bounds(D, M, p, r, T, scale, entropy, g):
     """Conditional on additive Gaussian noise with covariance at least 1.49 I."""
     n, k = len(D), len(D[0])
     upper = arb(float(np.linalg.norm(np.array(D, dtype=float), 2) ** 2 * 1.001))
@@ -138,7 +138,39 @@ def tv_ceiling(D, M, p, r, T, scale):
     )
     R2 = upper * sum((1 + abs(2 * a - 1)) ** 2 / 4 for a in p) * 100 / 149
     rms = sum(v[i] * sum(d * d for d in D[i]) for i in range(n)) * 100 / 149
-    return (norm * R2**2 * rms * R2.exp() / 6).sqrt() / scale
+    # Give the reader the most precise instrument admitted by the covariance
+    # floor. The actual instrument is a further independent Gaussian blur.
+    gram = (arb_mat(D) * arb_mat(D).transpose()) * 100 / 149
+    fourth = (
+        rms**2
+        + 2 * sum(v[i] * v[j] * gram[i, j] ** 2 for i in range(n) for j in range(n))
+        + sum(v[i] * (1 - 6 * v[i]) * gram[i, i] ** 2 for i in range(n))
+    )
+    # Sum the entire tail using the fourth moment and the bound on each
+    # remaining factor, instead of replacing the factorial by a looser one.
+    tail = (R2.exp() - 1 - R2 - R2**2 / 2) / R2**2
+    speed = (norm * fourth * tail).sqrt()
+    if not speed > 0:
+        raise ValueError("unresolved field response")
+    gap = 2 * entropy / scale - norm / scale**2
+    width = arb(2).log() * 4 * n
+    # Full dynamic range of the actual completion count, then of all
+    # four intervening signs per selected pair, even if all can vary.
+    actual = arb(4).log() * sum(abs(int(x)) for x in g)
+    return dict(
+        tv_bound=((norm * R2**2 * rms * R2.exp() / 6).sqrt() / scale).str(12),
+        fourth=fourth.str(12),
+        score_square=norm.str(12),
+        transaction_error_ceiling=(norm / scale**2).str(12),
+        tv_fourth=(speed / scale).str(12),
+        entropy_gap_floor=gap.str(12),
+        count_span=actual.str(12),
+        all_sign_span=width.str(12),
+        required_span=(2 * entropy / speed).str(12),
+        required_sd=(entropy / speed * (-rms / 4).exp()).str(12),
+        count_error_floor=((gap - actual * speed / scale) / 2).str(12),
+        sign_error_floor=((gap - width * speed / scale) / 2).str(12),
+    )
 
 
 def bound(D, g, *, calibrated=False):
@@ -184,8 +216,19 @@ def bound(D, g, *, calibrated=False):
         entropy=entropy.str(13), third=third.str(13), radius=(1 / scale).str(13)
     )
     if calibrated:
-        result["tv_bound"] = tv_ceiling(D, M, p, r, T, scale).str(12)
+        result.update(area_bounds(D, M, p, r, T, scale, entropy, g))
     return result
+
+
+def memory(contrasts, free):
+    """Smallest exact fixed-length label for the free sign count at a fixed cut."""
+    values = {0}
+    for gap in contrasts:
+        values = {x + 2 + side * gap for x in values for side in (-1, 1)}
+    book = sorted(values)
+    bits = (len(book) - 1).bit_length()
+    code = book.index(free)
+    return dict(levels=book, bits=bits, code=code)
 
 
 def check(job, cut, frame):
@@ -197,7 +240,8 @@ def check(job, cut, frame):
             m, read.sphere._codes(info).reshape(m.n, -1, 3)[:, 1, 0].astype(int) // 27
         )
     )
-    expected = []
+    expected, free = [], []
+    visits = read.sphere._codes(info).reshape(m.n, -1, 3)
     for row in cut["choices"]:
         e = row["edge"]
         assert e in approved and list(m.pair[e]) == row["homes"]
@@ -209,6 +253,18 @@ def check(job, cut, frame):
         assert list(book[2, e, :2]) == [c, d] and (book[2, e, 2] != 1) == row["final"]
         assert c - a == row["first"] and book[2, e, 2] - c == row["second"]
         expected.append(row["like"][0] - row["like"][1])
+        # Positive control on the original words. Equal partners leave
+        # a free sign. Count them without using the inferred location odds.
+        bits = 0
+        for home, other in (row["homes"], row["homes"][::-1]):
+            start = info["partners"][home].index(other)
+            for shift in (1, 2):
+                dt, slot = divmod(start + shift, 3)
+                digit = int(visits[home, 1 + dt, slot])
+                assert digit // 9 == digit % 9
+                bits += int(digit // 27 == digit // 9 % 3)
+        assert bits == 2 + (2 * row["lower"] - 1) * expected[-1]
+        free.append(bits)
     forecast = field(m, tape, book[:, :, 2] - book[:, :, 0])
     measured = {
         i: (acb(a, b), acb(c, d))
@@ -232,6 +288,8 @@ def check(job, cut, frame):
             for i in ids
         ]
         res = bound(D, [expected[i] for i in ids], calibrated=how != "paired")
+        res["observed_free_signs"] = sum(free[i] for i in ids)
+        res["memory"] = memory([expected[i] for i in ids], res["observed_free_signs"])
         np.testing.assert_allclose(
             float(arb(res["entropy"])), ref["slope"], rtol=1e-8, atol=1e-10
         )

@@ -177,9 +177,10 @@ $$
  \mathbb E[H^2]=\sum_i r_i^2/v_i+\sum_{i<j}T_{ij}^2/(v_i v_j).
 $$
 
-The [largest certified ceiling](interval.json) is below
-0.000569 in total variation on the five primary cuts, hence
-accuracy below 50.03%. This is a bound for these particular
+The [largest ceiling from this calculation](interval.json) is
+below 0.000569 in total variation on the five primary cuts.
+Keeping the [fourth moment](AREA.md) improves it to 0.000246,
+hence accuracy below 50.013%. This is a bound for these particular
 nearby alternatives and supplied noise. More of the observer's
 history, different preparations or many repeated trials could
 distinguish them. No bound on a reader with access to the

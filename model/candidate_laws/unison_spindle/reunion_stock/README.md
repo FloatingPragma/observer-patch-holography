@@ -14,7 +14,7 @@ Third and fourth correlations of the same reports determine the
 entropy derivative for the single and pair changes tested here.
 With one noisy reading of these channels, even the optimal
 decision between the tested alternatives at equal prior odds
-succeeds less than 50.03% of the time under the calibrated noise
+succeeds less than 50.013% of the time under the calibrated noise
 model. Keeping the original transactions lets each receiver
 compute the source count directly. Its conversion to a physical
 area or a gravitational pull remains open.
@@ -24,6 +24,7 @@ area or a gravitational pull remains open.
 | Does motion favour a neighbour with more like discrepancies? | [Selection and independent meter](MOTION.md), [counts](read.json), [concealed choices](meter.json) |
 | Can two field channels supply the area and volume? | [Five cuts and the obstruction](MOMENTS.md), [weights and actual transfers](response.json), [intervals](interval.json) |
 | Which extra correlations recover the response? | [Inversion and resolution](INVERSE.md), [matrix checks](moments.json), [one-reading test](resolution.json) |
+| Can a nonlinear area reading recover the same balance? | [Finite precision and direct count](AREA.md), [calculated bounds](interval.json) |
 | Can another reader repeat the comparison? | [Reproduction](REPLAY.md), [Lean identities](Response.lean), [tests](test_reunion.py) |
 
 ## 1 · Follow a transfer until the alternatives rejoin
@@ -73,6 +74,19 @@ conditions in [the test](MOMENTS.md). The verified
 [third and fourth correlations](INVERSE.md) would supply a source
 term under these conditions. No independently calibrated area
 measurement follows from defining the area to cancel that term.
+
+The [finite comparison](AREA.md) also tests arbitrary nonlinear
+readings of one field sample. Within the range of the intervening
+sign count, their average cannot give the required response on
+any of the five cuts. Reading the original transactions gives
+the correct first change of the count and a smaller finite error
+on every cut. Assigning that count to a physical area would need
+additional evidence.
+
+For this comparison, with the outside transactions retained,
+[four extra bits](AREA.md#how-much-of-the-transaction-must-the-observer-remember)
+are necessary and sufficient to recover the exact sign count
+on each of the four L3 cuts. The L2 cut needs two bits.
 
 The result leaves open an effective 3+1D description using more
 of the history, a different region or physically justified

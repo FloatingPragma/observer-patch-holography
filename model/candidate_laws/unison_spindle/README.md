@@ -7,8 +7,12 @@ covariances of both field channels at one cut. Third and fourth
 correlations [recover the derivative](reunion_stock/INVERSE.md)
 for single and pair changes in the conditional distribution.
 The individual field readings lack the precision to measure it.
-The full transactions retain the count. [Choosing only paths
-that stay within a pair](reunion_stock/MOTION.md) can create
+The full transactions retain the count. A [finite bound](reunion_stock/AREA.md)
+separates their entropy balance from what any nonlinear reading
+of one field sample can give within the same local sign budget.
+Given the shared context, [four extra bits](reunion_stock/AREA.md#how-much-of-the-transaction-must-the-observer-remember)
+preserve the exact count for this comparison on each L3 cut.
+[Choosing only paths that stay within a pair](reunion_stock/MOTION.md) can create
 an apparent attraction.
 
 **Which three directions do observers distinguish?** Homes 0 and
