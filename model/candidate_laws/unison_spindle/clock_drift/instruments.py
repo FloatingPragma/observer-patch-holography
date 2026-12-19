@@ -106,16 +106,16 @@ def select(d, start):
     return d[(d['write']-d['age'] >= start) & (d['write'] <= start+WIDTH)]
 
 
-def probability(d, angle, spindle):
+def probability(d, angle, spindle, width=WIDTH):
     """Log-likelihood inputs and first derivatives in the common low angle."""
     age = d['age'][:, None]
-    if np.max(age) > WIDTH or np.any(d['poly'][:, WIDTH+1:] != 0):
+    if np.max(age) > width or np.any(d['poly'][:, width+1:] != 0):
         raise ValueError('hand out of window')
-    k = np.arange(WIDTH+1) if spindle else np.zeros(WIDTH+1)
+    k = np.arange(width+1) if spindle else np.zeros(width+1)
     end = (clock.RHO if spindle else 1.)*age
     v = np.exp(-1j*np.outer(k, angle))
     high = d['high'][:, None]*np.exp(-1j*end*angle)
-    coeff = d['poly'][:, :WIDTH+1]
+    coeff = d['poly'][:, :width+1]
     amp = coeff@v + high
     grad = -1j*(coeff@(k[:, None]*v)+end*high)
     p = abs(amp)**2
@@ -124,11 +124,11 @@ def probability(d, angle, spindle):
     return np.where(plus, p, 1-p), np.where(plus, dp, -dp)
 
 
-def hand_set(d, spindle):
+def hand_set(d, spindle, width=WIDTH):
     """Outer cover on [0,2 pi]. No extra-turn branch is silently identified."""
     if not len(d):
         return [[0., 2*np.pi]]
-    p, _ = probability(d, np.array([clock.LOW]), spindle)
+    p, _ = probability(d, np.array([clock.LOW]), spindle, width)
     if p.min() <= 0:
         raise ArithmeticError('zero reference likelihood')
     floor = np.log(p).sum()+np.log(RISK)-1.e-6
@@ -142,7 +142,7 @@ def hand_set(d, spindle):
         for start in range(0, len(nodes), 32):
             block = nodes[start:start+32]
             mid = (2*block+1)*half_width
-            p, dp = probability(d, mid, spindle)
+            p, dp = probability(d, mid, spindle, width)
             # Taylor in probability, then one log tangent for the entire cell.
             upper = p+(radius*half_width)**2/4+1.e-11
             limit = np.log(upper).sum(0)+half_width*abs((dp/upper).sum(0))

@@ -6,9 +6,11 @@ import numpy as np
 import pytest
 
 from ...unison_loom import balance
-from .. import clock_trial as trial, law
+from .. import clock, clock_trial as trial, law
+from ..clock_drift import instruments
+from ..clock_drift.test_drift import fixed_home
 from ..paired_signals import choice
-from . import meters, signals, bounds, read
+from . import meters, signals, bounds, hands, read
 
 HERE = Path(__file__).parent
 
@@ -118,6 +120,44 @@ def test_centroid_with_correlated_noise():
     for t in (lo, hi):
         w = signals.LAGS-t
         assert abs(w@x) == pytest.approx(signals.read.Z*np.sqrt(w@cov@w))
+
+
+def test_staying_hands_without_a_link_forecast():
+    key = 'L2-6093'
+    entry = json.loads((law.HERE/'manifest.json').read_bytes())[key]
+    log, tape, h = trial.read(law.HERE, key, entry)
+    diff = tape['lo']-tape['hi']
+    all_local = hands.local(log, diff, h != 0)
+    design = clock.design(log, diff[:clock.STOP], h[:clock.STOP])
+    control = design[design['stay'] & (design['age'] <= hands.WIDTH)]
+    early = all_local[all_local['write'] <= clock.STOP]
+    for k in ('age', 'receiver', 'write', 'poly', 'high'):
+        np.testing.assert_allclose(early[k], control[k], atol=1.e-11, rtol=0.)
+    all_local['plus'] = h[all_local['write']-1, all_local['receiver']] > 0
+    for spindle in (False, True):
+        x = .891
+        p, _ = instruments.probability(all_local, np.array([x]), spindle, hands.WIDTH)
+        expected = fixed_home(log, tape, all_local, x, spindle)
+        np.testing.assert_allclose(p[:, 0], expected, atol=1.e-11, rtol=0.)
+
+
+def test_kick_covariance_from_raw_differences():
+    rng = np.random.default_rng(77)
+    f, o, c = rng.normal(size=(3, 48, 9))
+    z = rng.normal(size=(48, 5))
+    B = rng.normal(size=(9, 5))
+    mask = np.arange(9) % 2 == 0
+    values = hands.kick(mask, f, o, c, z, B)
+    C = B[mask]*3
+    K = 1.5*(2*np.eye(46)-np.eye(46, k=1)-np.eye(46, k=-1))
+    x = f[1:-1, mask]+(o[1:-1, mask]-o[2:, mask]+c[:-2, mask]-c[1:-1, mask])/2
+    y = (z@C.T)[1:-1]
+    for g in (.15, 1/3, .64, 2.):
+        a = np.linalg.solve((np.eye(46)+K)@(np.eye(46)+K), K@y+1.56*g*x@C@C.T)
+        var = 1.5*np.sum(np.diff(a, axis=0, prepend=0., append=0.)**2)
+        var += 1.56*g*g*np.sum((a@C)**2)
+        score = np.sum(a*(g*y-x))/np.sqrt(var)
+        assert instruments.residual(values, g) == pytest.approx(score)
 
 
 def test_deposited_calibration():

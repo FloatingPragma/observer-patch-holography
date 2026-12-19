@@ -85,3 +85,29 @@ contacts, excluding both endpoints of the window as needed
 for differences. Compare the hand and field standards for the
 same deliveries. Use the existing [clock comparison](../clock_drift/README.md)
 with all positive kicks. Include any unbounded conclusions.
+
+## Can an owner time repair with a final sign and an unknown delivery time?
+
+The local repeat gives only eleven signs across the two
+bands. Use each home's private sign on sealing. Admit all
+owners on the fourteen paired spheres whose final reset lies
+one to 48 labels before the end of repair. Count preparation
+as reset zero. These windows end at the last active report.
+Keep them separate from the transmission windows. Check the
+two bands separately as well. Test the same rule on the
+other 146 bookings as a separate sample of late intervals,
+including the eligibility count for each. Use matched Loom
+signs as a control.
+
+Allow each owner a different arbitrary phase for each free
+frequency after the active reports. Leave the doublet phase
+unrestricted during repair too. For a common active triplet
+angle cover a full turn at risk 0.001. Derive a probability
+interval from the three analyser amplitudes. Use the closest
+probability to the ordinary forecast as the denominator of
+a likelihood ratio. Widen the probability intervals over
+each angular cell before choosing that denominator. Also
+test a stopped active triplet and give a bound for rates
+that can vary freely at each active label and owner.
+The control permits independent phases at exactly the
+same places. No seal answers enter the choices of tests.
