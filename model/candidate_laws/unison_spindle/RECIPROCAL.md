@@ -202,4 +202,10 @@ comparison needs an independent action or clock calibration and
 a timed return from an independently ranged source. No expansion
 about each observer, gravity sourced by the measured currents,
 or particle identification follows from these readings.
+
+The [joint clock comparison](ACTION_CLOCK.md) allows a different
+gain on each band. At fixed field tolerance the power can grow
+linearly with the clock rate. A [three-pulse test](PULSE_CLOCK.md)
+would probe the public action without selecting a source power.
+
 [Reproduce the analysis](README.md#replay)

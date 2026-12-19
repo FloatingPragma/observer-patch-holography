@@ -44,6 +44,26 @@ The clock resolves a specific ambiguity in [timing a flight](RADAR.md).
 It leaves a choice of elapsed times and geometries. The final
 law has not been found.
 
+**Can observers time a moving charge?** The
+[1,473 charged exchanges](CHARGED_FLIGHT.md) challenge a
+specific loss of clock turns. On a vacancy return to 271,
+two faster clocks give nearly identical sign probabilities
+with different proper durations. A proposed comparison of
+arrival order there would distinguish the two flight rules.
+
+On [1,455 single crossings by charges](SPLIT_CLOCK.md)
+the signs also challenge a clock that acquires its full
+turn in transit and at the final read. This leaves the
+in-flight contribution unresolved.
+
+**Can a faster clock recover the same readings at long
+distances?** On [three proposed geometries](FREE_TURNS.md)
+the signs challenge rates up to 79 low turns per period
+near full scale. At almost every scale from 99.9% to 100%,
+an arbitrarily fast clock can approach all the sign probabilities
+together, including the final readings. A proposed local
+drive could test those rates.
+
 [Eight settled spheres](manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
 · [Clock evidence](CLOCK.md) · [Three-dimensional charts and radar](RADAR.md)
 · [Continuous clock test](COAST.md) · [Two returns and the observer replay](ECHO.md) · [The Lean implications](Fringes.lean)
@@ -224,6 +244,18 @@ increment for the free rotation. It still borrows the nonlinear
 drive, detector calibration and a choice of unmeasured turns.
 It leaves the physical clock and an expanding 3+1D reading open.
 
+**Can the sign identify the hand's own impulse?** On
+[8,177 carried hands](SIGN_IMPULSE.md) the response is within
+one standard deviation of zero. The [noise and transfer
+limits](ACTION_CLOCK.md) constrain the clock rate relative to
+the public action. A [three-pulse comparison](PULSE_CLOCK.md)
+could measure that action with additional controls.
+
+**What can a travelling clock do to the field?** On the larger
+spheres the [measured hand routes](HAND_ROUTES.md) test all 480
+links. The [paired electric reports](IMPULSE_NOISE.md) limit
+reciprocal disturbances even without fixing the clock rate.
+
 ## How much of a three-dimensional world can a receiver reconstruct?
 
 On the eight [settled histories](manifest.json) the transfers
@@ -244,6 +276,12 @@ squared incoming signal. Under the conformal scalar source and null
 balance assumptions this requires [a change in beam expansion](FOCUSING.md).
 There is no independent beam area reading in the archive.
 
+**Can these fields use one action?** On L2-6093 a
+[common clock and current test](CURRENT_CLOCK.md) joins the
+two sealed arrivals to the angular impulse. Under the comoving
+placement, identifying the oscillator and bulk action fails even
+with a correlated auxiliary and the specified thermal reference.
+
 ## Which contact did the survey read?
 
 Keep the contact label on blank reports too. The [labelled
@@ -260,6 +298,22 @@ This is a statistical ruler on preparations. The [independent
 test on 8,414 signs](OVERLAP_CLOCK.md) leaves the connection
 to local clock rates open. Relative entropy and physical energy
 also need an independent calibration.
+
+**Can observers find the charge with its address hidden?**
+On [eight paired deliveries](CHARGE_IDENTITY.md) the two receivers
+recover every transfer after five writes. Three of the histories
+need one further comparison each. An independent electric reading
+resolves the sign along a route of 239 moves.
+
+**What can a returning charge tell its owner?**
+Across [407 returns](REUNION.md) the electric meters resolve a
+pooled difference between the statistical rates along the route
+and at home. On 265 trips avoiding all equal-charge meetings,
+the wider joint intervals include zero.
+The ordinary hand [resets between readings](HAND_MEMORY.md).
+The signs leave the corresponding proper time open. A comparison
+of two isolated hands would test the accumulated difference at
+the same home.
 
 ## What reaches a single observer?
 
@@ -279,6 +333,15 @@ radius predicts clock rates that disagree with the signs on
 all 24 tested ways of assigning a home to a launch. A timed
 signal still needs an independent range.
 
+With the same angular survey coordinate and two alternative
+preparations, the [launching homes](LAUNCH_RETURN.md) distinguish a
+one-write delay in the first electric response from up to
+three corner steps away. Most of the evidence comes from later
+measurements. Under the [direct modular conversion](RETURN_REDSHIFT.md)
+the remote hands turn too far for an immediate de Sitter light
+echo at any central clock speed. Enough waiting permits their
+ordinary rates.
+
 ## What does the same sender record on return?
 
 On L2-8093 home 299 sends three opening signs. Home 218's
@@ -294,6 +357,17 @@ from these measurements. [Identifying it directly with light](RELAY_GEOMETRY.md)
 fails an exact distance test. At half a write of timing uncertainty
 the lags allow both planar and three-dimensional descriptions,
 including slow expansion and contraction.
+Even with independent clock origins, [reciprocal travel](RELAY_PERIOD.md)
+limits how fast that scale can change. On the four bookings
+the relay hands disagree with a direct conversion from modular
+increments to these comoving periods.
+
+**How much of that test survives unknown waiting?**
+On [two repeated transmissions per contact](REPEATED.md),
+independent launch delays cancel. Under the timing assignment
+the hands still challenge a direct modular clock even when
+each receiver has its own period and fixed reporting delay.
+The later transmissions alone give weaker directional evidence.
 
 ## Can the receivers read all three slow directions?
 
@@ -346,12 +420,17 @@ python -B -m "$p.flight"
 python -B -m "$p.seal"
 python -B -m "$p.meeting" --recompute
 python -B -m "$p.radar"
+python -B -m "$p.hand_routes"
+python -B -m "$p.charge_identity"
+python -B -m "$p.impulse_noise"
+python -B -m "$p.current_clock"
 for part in thermal joint_meter extraction paired partner contact feedback reciprocal inboxes \
     boundary shell_wave memory_range incoming horizon outgoing null_current focusing \
     overlap_power survey_gate label_curvature overlap_clock \
     launch_metric launch_signal launch_origin launch_time launch_radius \
-    round_trip relay_turn relay_echo relay_range relay_hand sender_hand \
-    sky_word spread_time two_centres local_triple common_read fractional \
+    launch_return return_redshift \
+    round_trip relay_turn relay_echo relay_range relay_hand sender_hand relay_period \
+    sky_word spread_time repeated two_centres local_triple common_read fractional \
     growing_view early_sky centred_order centred_depth field_transfer flat_inbox \
     six_stations six_ranges six_timing six_moments six_times six_plot
 do

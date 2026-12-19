@@ -18,6 +18,18 @@ deliberate waits. No observer measured these routes. This is a
 counterexample to identifying a unique clock from these data.
 It gives no reason to adopt the fast reading as the law.
 
+**Even at the same fast rate** two [routes through identical
+appointments](FAST_SHELL.md) differ by 42.57% of a home period
+in elapsed time per active write. A proposed light echo could
+test the stationary rate. Distinguishing the routes would
+require an additional comparison in transit.
+
+On the [equal slots below](SHELL_FLIGHT.md), short exposures
+challenge continuous free fall between contacts. A
+[slight shift of those contacts](SHIFTED_FLIGHT.md) admits both
+free and delayed flights with nearly identical sign probabilities.
+Home 271 could test for departure when it receives a setting.
+
 [Calculation](winding.py) · [Per-history results and itineraries](winding.json)
 · [Independent checks](test_winding.py)
 

@@ -210,3 +210,8 @@ The [clock and echo proposition](../../../paper/recovering_observer_spacetime_an
 then tests the same radius twice. The current signal supplies
 dependence and relative timing. The echo and the link to a
 physical source of curvature remain open.
+
+The [sender's return test](LAUNCH_RETURN.md) changes the first
+remote circulation that depends on the launch. The [clock bound](RETURN_REDSHIFT.md)
+eliminates the radius and allows arbitrarily many central turns
+when testing a direct light interpretation of that response.
