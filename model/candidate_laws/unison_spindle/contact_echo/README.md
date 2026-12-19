@@ -24,7 +24,10 @@ settlements](RELAY.md) a home can already see a loop response
 before its first changed transfer. Identifying those cases uses
 later comparisons. Choosing the question before the reply gives
 a separate prediction for the mean load and electric response.
-Both resolve that effect.
+Both resolve that effect. At three successive contacts a
+[single input](RELAY.md#can-a-single-input-identify-a-reply)
+can identify individual replies. The period between reports
+cancels when subtracting the relay's wait on those routes.
 
 ## 1 · What is a trip?
 

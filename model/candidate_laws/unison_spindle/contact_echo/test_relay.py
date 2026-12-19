@@ -233,3 +233,86 @@ def test_reverse_service_matches_forward_totals():
     result['tests']['odd']['contacts'] += 1
     with pytest.raises(ValueError, match='odd contacts'):
         prefix_check.check_totals(result, direct[None])
+
+
+def test_strict_choices_are_exhaustive():
+    from .individual import Leg, decide
+
+    leg = Leg(0, 1, 2, 3, 0, 0)
+    for a, b, d in product(range(3), repeat=3):
+        m = a+b
+        r = leg.setting([a, b, d])
+        answers = []
+        for x, y in product((0, 1), repeat=2):
+            peer = m//2+(m % 2)*x
+            value = (peer+d)//2+((peer+d) % 2)*y
+            answer = decide(r, value)
+            assert not answer or answer == 2*x-1
+            answers.append(answer)
+        assert np.count_nonzero(answers) == m % 2
+
+
+def test_single_input_matches_reversed_service(archive):
+    from ...chime import sphere
+    from . import individual
+    info, tape, *_ = archive
+    c, words, flips = routes.inputs(info, tape['lo']-tape['hi'])
+    count = 0
+    for leg in individual.legs(c):
+        i, b, d, j = leg.source, leg.peer, leg.middle, leg.target
+        observed = [[c.order[g] for g in np.flatnonzero((c.ends == site).any(axis=0))]
+                    for site in (i, b, d, j)]
+        first, middle, last = {i, b}, {b, d}, {d, j}
+        assert set(observed[0][0]) == set(observed[1][0]) == first
+        assert set(observed[1][1]) == set(observed[2][0]) == middle
+        assert set(observed[2][1]) == set(observed[3][leg.slot]) == last
+        for t in range(1, 5):
+            past = words[:, t-1, 2]//3 % 3
+            threshold = leg.setting(past)
+            if threshold is None:
+                continue
+            count += 1
+            g = c.order.index(tuple(sorted(middle)))
+            votes, marked = [], []
+            for x, y in product((0, 1), repeat=2):
+                change = flips[t].copy()
+                change[[leg.gate, g]] = x, y
+                mark = individual.pass_mark(c, leg, past, change)
+                v = sphere._pass(past.copy(), c.orders[1], change)
+                answer = individual.decide(threshold, leg.input(v))
+                if mark is not None:
+                    assert leg.input(v)-mark == int(b == c.order[leg.gate][1-x])
+                    marked.append((x, y))
+                if answer:
+                    assert mark is not None
+                    assert (answer > 0) == (b == c.order[leg.gate][1-x])
+                votes.append(answer)
+            assert np.count_nonzero(votes) == 1
+            assert len(marked) == 2 and marked[0][1] == marked[1][1]
+    assert count > 0
+
+
+def test_individual_return_and_withheld_choice():
+    from . import individual
+    base = law.HERE/'clock_replica'
+    key = 'L2-112093'
+    info, tape, _ = trial.read(base, key, json.loads((base/'manifest.json').read_bytes())[key])
+    counts, (event,) = individual.record(info, tape)
+    assert counts['enabled'] == 3 and counts['strict_same'] == 1
+    assert counts['peer'] == 2 and counts['source'] == 1 and counts['same'] == 1
+    assert event['t'] == 1 and event['signs'] == [1, 1]
+    c, words, flips = routes.inputs(info, tape['lo']-tape['hi'])
+    back = individual.Leg(**event['back'])
+    assert (back.source, back.target) == (294, 212)
+    past = words[:, 1, 2]//3 % 3
+    mark = individual.pass_mark(c, back, past, flips[2])
+    # The mark uses no source choice. The receiver uses one input only.
+    wrong = flips[2].copy()
+    wrong[back.gate] ^= 1
+    assert individual.pass_mark(c, back, past, wrong) == mark == 1
+    lone = np.zeros_like(words[:, 2])
+    lone[212, back.slot] = 9*2
+    sign = individual.decide(back.setting(past), back.input(lone))
+    assert sign == 1
+    with pytest.raises(ValueError, match='wrong remote decision'):
+        individual.check_choice(c, back, past, lone, wrong, sign)

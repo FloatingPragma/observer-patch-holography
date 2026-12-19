@@ -13,6 +13,12 @@ and predict the waveform. A [separate forecast](#choosing-the-question-before-th
 with the next report hidden resolves an average return on both
 readers. The surface law already predicts these observations.
 
+**Can the receivers identify one reply?** On [three successive
+contacts](#can-a-single-input-identify-a-reply), one local input
+and a threshold from earlier records identify 47 of 210 enabled
+replies. One extra comparison raises the count to 92 and reveals
+why the reply can look like a copy.
+
 [Design and bounds](RELAY_PLAN.md) · [Results](relay.json)
 · [Forward forecast](prefix.json) · [Finite algebra](Relay.lean)
 · [Reader tests](test_relay.py)
@@ -82,6 +88,83 @@ Restricting the replay to the stated forecast horizon checks
 all 472,546 comparisons. They pass. This was
 a supplementary test specified during replay verification
 before scoring. The verification log exposed run lengths.
+
+### Can a single input identify a reply?
+
+**Yes, sometimes.** On L2-4202093 home 133 compares first
+with 298 in report 18, counting from zero. The next comparison
+of 298 is the first of 301. At its next contact 301 brings
+two units to 293. The three earlier loads at 133, 298 and
+301 were 1, 2 and 1. Had 298 received only one unit it could
+have passed at most one to 301. Thus 293's incoming two
+identifies the choice at 133.
+
+Reversing that first choice in the calculation changes the
+closing loads at 293 and 138 from (2,1) to (1,1). This would
+disable the first decision of 293 in report 19. In the actual
+record, 293 compares with 138 and 138 with 141. Home 141
+brings two to 133. The earlier loads were 2, 1 and 1.
+The same reasoning identifies the reply. Receivers 0 and
+319 can check both inferences after delivery. A live station
+would need access to the three earlier loads or their threshold.
+
+**Exact rule.** Separate the source and receiver by three
+contacts. The source and its peer compare first with each
+other. On an odd total \(2k+1\) the peer receives \(k+x\),
+with \(x\) zero or one. The peer next meets a third home at
+that home's first appointment. It brings its earlier load
+\(d\). Write \(y=1\) if the opening sign favours the third
+home, zero otherwise. On its second contact this home
+brings the receiver the input
+\[
+ V=\lfloor(k+d+x+y)/2\rfloor .
+\]
+Compare with \(r=\lfloor(k+d+1)/2\rfloor\) from the earlier
+report. Below \(r\) the source won. Above it the peer won.
+At equality both are possible. Exactly one of the four equally
+likely assignments is decisive under independent fair signs.
+The [finite proof](Relay.lean) and [reader](individual.py)
+also cover a useful control.
+
+**Disclose one more opening sign.** Given \(y\), decide before
+reading \(V\) whether \(k+d+y\) is odd. If so,
+\(V-\lfloor(k+d+y)/2\rfloor=x\) for either source decision.
+If even, the input cannot distinguish them. This reader uses
+a setting at the middle comparison. It still hides the remote
+decision.
+
+**What actually occurred?** This [later analysis](individual.json)
+uses the same 768 settlements again. The first 96 informed the
+design. Count all 540 directed routes with a reverse route of
+this form. Use launches at reports 1 through 48 while available.
+For each decisive launch check the two possible outcomes of
+that first comparison with all other signs in its report fixed.
+The check uses the full launch report. On the reverse route
+use the very next report. Keep its remote decision hidden
+until scoring, even if the run ends there.
+The counts can overlap. They describe the records and carry no
+independent validation claim.
+
+* Of 22,632 opportunities, 2,647 have an odd total. The first
+  input decides 662. Four stop there, 400 have an even next
+  total and 48 keep an odd total under reversal.
+* On the remaining 210, reversing the launch disables the reply
+  in both service orders. The threshold alone resolves 47 replies
+  on 40 histories. It leaves 163 undecided. With the extra opening
+  sign the reader resolves 92, including all 47. The remaining
+  118 inputs carry no distinction given that sign. Every decision
+  agrees with the withheld comparison. An independent count
+  from the peers' words on the Loom copies reproduces both totals.
+
+**Does the relay copy the first choice?** The two winners have
+the same role on 46 of 47 decisive pairs. Selection explains
+why this can happen. When \(k+d\) is even only the peer can win
+decisively. Otherwise only the source can. On 202 of the 210
+prefixes this one possible decisive role already matches the
+outward winner. With the extra opening sign both roles are
+readable. The source wins 52 times and the peer 40 times.
+Just 46 of 92 match the first choice. The launch can enable a
+fresh decision without copying its value.
 
 ### Distinguishing the relay choice at A
 
@@ -199,6 +282,15 @@ not give a live observer a clocked emission and reception of
 light. A range still needs a calibrated signal speed and delay.
 Depth, expansion, gravity and particle identification remain open.
 
+The three-contact routes expose the missing timing measurement
+directly. Suppose the two stations have one common period P
+between successive first contacts. Denote the offsets of the
+two receiving slots from their own first contacts by u at A
+and v at B. A measures P + u and B waits P − v. Subtracting
+leaves u + v for the two legs. The period cancels, even when
+known exactly. The transaction words order those contacts
+without determining the two offsets.
+
 ## Replay
 
 The [booking](RELAY_PLAN.md) at `57d4cea24` precedes generation.
@@ -210,7 +302,7 @@ detector and sampling assumptions. Each interval in the tables
 is rounded outwards. Numerical checks use double precision.
 
 Use the [standalone Collider](https://github.com/muellerberndt/large-defect-collider/tree/5e1371f8276a9b01989c3dbc855c178da660f31d)
-at the linked commit. Both result files bind the eight manifest
+at the linked commit. All three result files bind the eight manifest
 SHA-256 digests for L2 seeds 4194093 through 4961093 by 1,000.
 All 1,536 runs settled and replayed byte for byte. Set LDC
 to the clean checkout. Use a fresh output directory.
@@ -222,5 +314,6 @@ python -B -m "$p.relay_study" temp/relays --markers temp/relays/events.json --ou
 python -B -m "$p.relay_check" temp/relays temp/relays/events.json temp/relays/summary.json --workers 4
 python -B -m "$p.return_prefix" temp/relays --out temp/relays/forward.json --workers 4
 python -B -m "$p.prefix_check" temp/relays temp/relays/forward.json --workers 4
+python -B -m "$p.individual" temp/relays --cases temp/relays/cases.json --out temp/relays/individual.json --workers 4
 lean model/candidate_laws/unison_spindle/contact_echo/Relay.lean
 ~~~
