@@ -1,5 +1,18 @@
 # Unison Spindle
 
+**Can the receivers identify a changed source after its loads
+rejoin?** In [76 new experiments](balanced_source/README.md)
+the outside loop readings resolve the changed pair in 72 cases.
+Hand signs also carry the change through crossings. A [separate
+test](balanced_source/METHOD.md) on 1,259,375 one-turn readings
+excludes both electrical clock conversions on Spindle even
+with a different calibration at every sending home.
+
+**Can a statistical survey check the entropy reading?** The
+[two components of one loop](independent_rim/README.md)
+give separate detector noise for a statistical radius and
+an entropy reader. The comparison leaves proper volume open.
+
 **Can two partners time the same meeting?** On [96 new paired
 settlements](contact_phase/README.md) a clock that places shared
 meetings across a whole period fails on Spindle. With the tested

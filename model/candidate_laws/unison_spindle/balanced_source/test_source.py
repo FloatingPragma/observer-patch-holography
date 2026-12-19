@@ -1,5 +1,6 @@
 """Use shipped deliveries, analytic controls and deliberate detector changes."""
 
+import csv
 import json
 
 import numpy as np
@@ -191,3 +192,36 @@ def test_pooled_gain_decisions():
             assert 39 in allowed
         elif label.endswith('_integrated') and label != 'loom_source_previous_integrated':
             assert not allowed
+
+
+def test_case_decisions():
+    result = json.loads((panel.HERE/'results.json').read_bytes())
+    counts = result['counts']
+    assert list(result['cases']) == panel.KEYS
+    with (panel.HERE/'margins.csv').open(encoding='utf8', newline='') as stream:
+        rows = list(csv.DictReader(stream))
+    cases = {k: v for k, v in result['cases'].items() if v}
+    assert [r['key'] for r in rows] == list(cases)
+    assert len(rows) == counts['eligible'] == 76
+    assert sum(c['full_ball'] for c in cases.values()) == counts['full_ball'] == 20
+    assert sum(min(c['writes'], predict.WINDOW) for c in cases.values()) == counts['reports']
+    for row in rows:
+        case = cases[row['key']]
+        assert [int(row['a']), int(row['b'])] == case['sites']
+        assert row['prepared'] == case['target']
+    for channel in measure.CHANNELS:
+        one = np.array([float(r[channel+'_ordinary']) for r in rows])
+        two = np.array([float(r[channel+'_reverse']) for r in rows])
+        best = np.minimum(one, two)
+        assert int((best > 1.e-6).sum()) == counts[channel+'_leading']
+        assert int((best > measure.SINGLE).sum()) == counts[channel+'_resolved']
+        assert int((two > 1.e-6).sum()) == counts[channel+'_orientation']
+        wrong = np.minimum(-best, abs(one-two))
+        assert int((wrong > measure.SINGLE).sum()) == counts[channel+'_wrong'] == 0
+        for values, name in [(one, 'ordinary'), (two, 'reverse')]:
+            gain = result['scores'][f'outside_{channel}_{name}']['log_gain']
+            assert abs(values.sum()-gain) < 1.e-6
+    assert counts['standing'] == 3249
+    assert counts['spindle_standing_flips'] == counts['loom_standing_flips'] == 0
+    assert counts['turned'] == 2*counts['second'] == 304
+    assert counts['doublet'] == counts['third'] == 152

@@ -3,6 +3,7 @@
 import argparse
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
+import csv
 import json
 from pathlib import Path
 
@@ -14,6 +15,8 @@ from ..registration.fresh import ARMS
 from . import masked, panel, predict
 
 MATCHED = ('11', '02', '20')
+CHANNELS = ('rate', 'close', *ARMS)
+SINGLE = np.log(2*len(panel.KEYS)*len(CHANNELS)/.01)
 
 
 def match(ordinary, item, sites, choice):
@@ -149,28 +152,32 @@ def one(job):
     counts = Counter(eligible=1, full_ball=int(not other), writes=ordinary[0]['passes'])
     far = coupled(data, models, a, b, counts, errors)
     scores = score(data, models, (a, b), target, far)
-    for channel in ('rate', 'close', *ARMS):
+    margins = []
+    for channel in CHANNELS:
         vs = [ranking[target][channel]-ranking[tag][channel] for tag in ('11', target[::-1])]
+        margins.extend(vs)
         reference = [scores[f'outside_{channel}_{k}']['log_gain'] for k in ('ordinary', 'reverse')]
         np.testing.assert_allclose(vs, reference, rtol=0., atol=1.e-6)
         errors['ranking'] = max(errors.get('ranking', 0.), float(abs(np.subtract(vs, reference)).max()))
         counts[channel+'_leading'] += int(min(vs) > 1.e-6)
-        counts[channel+'_resolved'] += int(min(vs) > np.log(2*len(panel.KEYS)*4/.01))
+        counts[channel+'_resolved'] += int(min(vs) > SINGLE)
         counts[channel+'_reverse_tie'] += int(abs(vs[1]) <= 1.e-6)
         counts[channel+'_orientation'] += int(vs[1] > 1.e-6)
         other_margin = max(min(line[channel]-v[channel] for k, v in ranking.items() if k != tag)
                            for tag, line in ranking.items() if tag != target)
-        counts[channel+'_wrong'] += int(other_margin > np.log(2*len(panel.KEYS)*4/.01))
-    return key, dict(sites=[a, b], target=target, counts=counts, errors=errors, scores=scores)
+        counts[channel+'_wrong'] += int(other_margin > SINGLE)
+    return key, dict(sites=[a, b], target=target, counts=counts, errors=errors, scores=scores,
+                     margins=margins)
 
 
-def measure(root, workers):
+def measure(root, workers, table=None):
     path = root/'panel.json'
     panel_hash = booking.digest(path)
     book = json.loads(path.read_bytes())
     if list(book) != panel.KEYS:
         raise ValueError('different sequence')
     totals, maxima, scores, cases = Counter(), {}, {}, {}
+    rows = []
     jobs = [(root, i, book[key]) for i, key in enumerate(panel.KEYS)]
     with ProcessPoolExecutor(max_workers=workers) as pool:
         for key, row in pool.map(one, jobs):
@@ -178,12 +185,20 @@ def measure(root, workers):
                 cases[key] = None
                 continue
             totals.update(row['counts'])
+            rows.append([key, *row['sites'], row['target'],
+                         *[f'{v:.8f}' for v in row['margins']]])
             for k, v in row['errors'].items():
                 maxima[k] = max(maxima.get(k, 0.), v)
             for k, score_row in row['scores'].items():
                 scores.setdefault(k, Counter()).update(score_row)
             cases[key] = dict(sites=row['sites'], target=row['target'],
                               writes=row['counts']['writes'], full_ball=bool(row['counts']['full_ball']))
+    if table is not None:
+        with table.open('w', encoding='utf8', newline='') as stream:
+            writer = csv.writer(stream, lineterminator='\n')
+            writer.writerow(['key', 'a', 'b', 'prepared',
+                             *[f'{c}_{test}' for c in CHANNELS for test in ('ordinary', 'reverse')]])
+            writer.writerows(rows)
     return dict(kernel=panel.KERNEL, panel_sha256=panel_hash, counts=totals, maxima=maxima,
                 scores=scores, cases=cases)
 
@@ -193,8 +208,9 @@ if __name__ == '__main__':
     parser.add_argument('root', type=Path)
     parser.add_argument('--workers', type=int, default=1, choices=range(1, 5))
     parser.add_argument('--out', type=Path)
+    parser.add_argument('--table', type=Path)
     args = parser.parse_args()
-    result = measure(args.root, args.workers)
+    result = measure(args.root, args.workers, args.table)
     body = json.dumps(result, indent=2, allow_nan=False)+'\n'
     if args.out:
         args.out.write_bytes(body.encode())
