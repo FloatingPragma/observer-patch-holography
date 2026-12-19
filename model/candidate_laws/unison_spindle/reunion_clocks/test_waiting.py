@@ -55,6 +55,20 @@ def test_three_angle_bound_at_unrelated_rotations(archive):
         assert expected <= np.log(v/answer).sum()+1.e-8
 
 
+def test_stopped_power_depends_only_on_settings(archive):
+    _, _, data = archive
+    use = data['coverage'][:, 0] > 0
+    p, terms = data['p'][use], data['terms'][use]
+    lengths = abs(terms)
+    high = lengths.sum(axis=1)
+    low = np.maximum(0., 2*lengths.max(axis=1)-high)
+    q = np.clip(p, low**2, high**2)
+    result = waiting.power(dict(p=p, terms=terms))
+    expected = np.log1p((p-q)**2/(q*(1-q))).sum()
+    assert result['log_moments'][15] == pytest.approx(expected)
+    assert result['power_at_one_per_thousand'] <= np.sqrt(.001*np.exp(expected))+1.e-12
+
+
 def test_bad_quiet_address_is_not_a_witness(archive):
     record, contacts, _ = archive
     changed = dict(contacts, role=-contacts['role'])

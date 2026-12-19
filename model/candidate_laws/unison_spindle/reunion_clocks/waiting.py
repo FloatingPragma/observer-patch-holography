@@ -3,8 +3,8 @@ import numpy as np
 
 from ...unison_loom import reader
 from .. import clock, clock_trial
-from ..registration import fresh, local_turn, predict, replay, terminal
-from . import journeys
+from ..registration import fresh, local_turn, predict, replay, stopped as competitor, terminal
+from . import audit, journeys
 
 LIMIT = np.log(36/.001)
 NAMES = ('joint', 'vacancy', 'double')
@@ -32,6 +32,30 @@ def exposure(data, origin, roles, owner, contacts):
     return coverage
 
 
+def check_phases(info, tape, mask, stopped, keep, split):
+    """Interpolate the probability differences on two complete frequency sets."""
+    # Stopped differences have frequencies 0, ±1, ±2, ±3 for (t,3t).
+    # One wait gives 0, ±1, ±2, ±3, ±4, ±5, ±6, ±8, ±9 for (3t,t,9t).
+    s = np.arange(7)*(2*np.pi/7)
+    t = np.arange(19)*(2*np.pi/19)
+    angles = np.column_stack([np.r_[s, t], np.r_[3*s, 9*t/4]])
+    scale = np.where(mask[:, :, None], 1., np.r_[np.zeros(len(s)), np.full(len(t), 3.)])
+    direct = replay.direct(info, tape, angles, scale=scale, all_signs=True)
+    a, b, c = stopped.T
+    predicted = abs(a[:, None]+np.outer(b, np.exp(-1j*s))+np.outer(c, np.exp(-3j*s)))**2
+    z = np.stack([np.zeros_like(t), t, 3*t, 4*t, 9*t])
+    held = abs(split@np.exp(-1j*z))**2
+
+    def bound(difference):
+        coeff = np.fft.fft(difference, axis=1)/difference.shape[1]
+        return float(abs(coeff).sum(axis=1).max(initial=0.))
+
+    error = max(bound(direct[:, :len(s)]-predicted), bound(direct[keep, len(s):]-held))
+    if not error < 1.e-7:
+        raise ArithmeticError('incompatible angle responses')
+    return error
+
+
 def sample(record, contacts, angles):
     _, info, tape, h, alt = record
     mask = h != 0
@@ -49,11 +73,6 @@ def sample(record, contacts, angles):
     np.testing.assert_array_equal(roles[selected], 2*tags[selected, 1])
     if not (tags[selected, 2] > 0).all():
         raise ValueError('lost the moving charge')
-    # Replay the stopped hand with the other orientation and three trial angles.
-    xy = np.vstack([angles, [.31, -1.42]])
-    explicit = replay.direct(info, tape, xy, scale=mask[:len(owner)], all_signs=True)
-    predicted = np.column_stack([predict.predict(stopped, a) for a in xy])
-    np.testing.assert_allclose(explicit, predicted, atol=1.e-7, rtol=0.)
     bits = np.column_stack([s[d['write']-1, d['receiver']] > 0 for s in (h, alt)])
     terms = np.column_stack([stopped['poly'][:, :2], stopped['high']])
     # For one quiet report the ordinary polynomial has coefficients
@@ -67,7 +86,7 @@ def sample(record, contacts, angles):
                 split=split,
                 bits=bits[selected], charge=tags[selected, 1], moves=tags[selected, 2],
                 age=d['age'][selected], coverage=coverage[selected],
-                error=float(abs(explicit-predicted).max(initial=0.)))
+                error=check_phases(info, tape, mask[:len(owner)], terms, held, split))
 
 
 def bound(rows, angles):
@@ -103,12 +122,23 @@ def bound(rows, angles):
     return out
 
 
+def power(rows):
+    """Allow an individual pair of terminal angles for each matched sign."""
+    p = rows['p']
+    q, _, _ = competitor.terminal(*rows['terms'].T, p)
+    m = audit.moments(p, q)
+    return dict(matched=int((p == q).sum()), log_moments=m.tolist(),
+                power_at_one_per_thousand=float(audit.ceiling(m)))
+
+
 def summary(parts, angles):
     from . import turns
     data = {k:np.concatenate([p[k] for p in parts]) for k in parts[0] if k not in ('error', 'split')}
     split = np.concatenate([p['split'] for p in parts])
     wait = data['coverage'][:, 0] > 0
+    held = {k:v[wait] for k, v in data.items()}
     return dict(error=max(r['error'] for r in parts), cutoff=float(LIMIT),
+                individual=power(held),
                 turns=turns.estimate(data, split, angles),
                 quiet=int((data['age']-1).sum()), paired=data['coverage'].sum(axis=0).tolist(),
-                all=bound(data, angles), held=bound({k:v[wait] for k, v in data.items()}, angles))
+                all=bound(data, angles), held=bound(held, angles))

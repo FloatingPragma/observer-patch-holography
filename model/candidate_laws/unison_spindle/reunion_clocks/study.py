@@ -41,12 +41,15 @@ def measure(root, repeat, jobs=1):
         saved = HERE/'repeat.json'
         if saved.exists():
             expected = json.loads(saved.read_bytes())
-            if (pins != expected['manifests']
+            if (expected['kernel'] != standalone.KERNEL or pins != expected['manifests']
                     or trial_booking.digest(local_turn.LEARNED) != expected['calibration']):
                 raise ValueError('different repeat or calibration')
         records = split.deliveries(root, keys=fresh.KEYS, manifests=pins)
     else:
-        pins = json.loads(report.SOURCE.read_bytes())['manifests']
+        source = json.loads(report.SOURCE.read_bytes())
+        if source['kernel'] != standalone.KERNEL:
+            raise ValueError('different archive kernel')
+        pins = source['manifests']
         records = report.records(root)
     process = partial(read, hands=repeat)
     if jobs == 1:
