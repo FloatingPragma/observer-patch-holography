@@ -334,6 +334,16 @@ reports and the separate electric readings resolve it.
 The earlier reports and the choices with even totals leave
 zero response possible.
 
+**[Can home 0 predict the readings of six other homes?](field_forecast/README.md)**
+Across 384 paired Level 2 starts the two detector types
+resolve two directions in the pooled forecast. Both also
+detect opening choices two corner steps away with transfers
+fixed. With the same sources, two or three reports of shift
+fit both sets of measured profiles. Separate hand signs
+constrain the ratio of the two groups' Spindle turn rates
+to 0.9700 through 1.0298 under the constant calibration.
+Physical transit time remains open.
+
 **What could supply the two readings for depth?** The real
 loop reports distinguish [two powers of the opening contrast](two_readings/README.md)
 as ensemble responses at every corner. The first calibration
