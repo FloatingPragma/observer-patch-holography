@@ -9,7 +9,7 @@ from model.candidate_laws.chime import sphere
 from model.candidate_laws.unison_dwell.read import receive
 from model.candidate_laws.unison_loom import connection, reader
 from model.candidate_laws.unison_spindle import clock
-from model.candidate_laws.unison_spindle.source_front import forecast, panel, shape, study
+from model.candidate_laws.unison_spindle.source_front import distance, forecast, panel, shape, study
 from model.candidate_laws.unison_spindle.surface_memory import mirror, returns
 
 
@@ -120,3 +120,60 @@ def test_exact_worst_case_count():
                 numerator = sum(comb(n-k, i) for i in range(wins-k, n-k+1))
                 excluded = numerator*2600 <= 2**(n-k)
                 assert excluded == (k < bound)
+
+
+def test_distance_score_independent_of_origins_and_coordinate_frames(archive):
+    start = archive[-1]
+    theta = np.random.default_rng(42)
+    for channel in forecast.CHANNELS:
+        p = start.reports[channel]
+        x = (p[1]-p[0])[:, start.distance[channel] == 1]
+        y = x+theta.normal(size=x.shape)
+        expected = distance.signs(x, y)
+        assert expected == distance.signs(x-3, y+5)
+        assert expected == distance.signs(-x, -y)
+        tc = theta.permutation(len(x))
+        idx = theta.permutation(x.shape[1])
+        assert expected == distance.signs(x[tc][:, idx], y[tc][:, idx])
+        assert distance.signs(x, x) == {k: 1 for k in distance.ORDERS}
+        assert distance.signs(x*0, x) == {k: None for k in distance.ORDERS}
+        # A separate eigensystem in the original coordinates.
+        a = (x-x.mean(axis=0)).reshape(len(x), -1)
+        b = (y-y.mean(axis=0)).reshape(len(x), -1)
+        vec = np.linalg.eigh(a@a.T)[1][:, ::-1]
+        for k in distance.ORDERS:
+            subspace = vec[:, :k]
+            alt = subspace.T@b@a.T@subspace
+            assert np.linalg.slogdet(alt)[0] == expected[k]
+
+
+def test_tails_and_separation():
+    from scipy.special import ndtr
+    assert distance.TESTS == 36
+    values = np.array([distance.separation(k, 128) for k in range(129)])
+    assert np.all(np.diff(values) >= 0) and values[64] == 0
+    for k in (93, 128):
+        p = ndtr(values[k]/np.sqrt(6))
+        # At the returned positive limit the optimized exponential
+        # tail for a Bernoulli sum agrees with the allocated risk.
+        if k == 128:
+            tail = p**128
+        else:
+            factor = k*(1-p)/((128-k)*p)
+            tail = (1-p+factor*p)**128/factor**k
+        assert tail == pytest.approx(distance.RISK, rel=1.e-10)
+
+
+def test_two_families_use_separate_error_budgets(archive):
+    start = archive[-1]
+    initial, local = {}, {}
+    for kind in forecast.CHANNELS:
+        x = start.reports[kind]
+        diff = x[1]-x[0]
+        initial.update(shape.tests(kind, start, start.reports, x[1], diff, True))
+        local.update(distance.tests(kind, start, start.reports, diff))
+    assert len(set(initial) | set(local)) == 62
+    assert len(shape.summarize([initial])) == 26
+    assert len(distance.summarize([local])) == 36
+    with pytest.raises(ValueError, match='incomplete'):
+        distance.summarize([local, initial])

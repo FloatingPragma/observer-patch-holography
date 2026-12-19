@@ -12,7 +12,7 @@ from ...chime import sphere
 from ...unison_loom import connection, reader
 from .. import trial_booking as booking
 from ..surface_memory import mirror, returns
-from . import forecast, panel, shape
+from . import distance, forecast, panel, shape
 
 
 def verify(initial, other, ids):
@@ -72,11 +72,12 @@ def inspect(root, key, pins):
     reversal = dict(ring=changed['rate'][1:n+1], electric=changed['close'][:n, :, None])
     answers = dict(original)
     answers['electric'] = (original['electric']+(tape['lo'][1:n+1]+tape['hi'][1:n+1])[:, :, None]/2)/2
-    tests = {}
+    tests, local = {}, {}
     for kind in forecast.CHANNELS:
         diff = (1 if positive else -1)*(original[kind]-reversal[kind])
         tests.update(shape.tests(kind, trial, full, answers[kind], diff, positive))
-    result.update(positive=positive, checks=checks, tests=tests)
+        local.update(distance.tests(kind, trial, full, diff))
+    result.update(positive=positive, checks=checks, tests=tests, local=local)
     return result
 
 
@@ -92,10 +93,14 @@ def collect(root, workers, table=None):
         raise ValueError('different sequence')
     with ProcessPoolExecutor(max_workers=workers) as pool:
         cases = dict(pool.map(job, [(root, key, pins) for key, pins in book.items()]))
-    order = next(row['tests'] for row in cases.values() if 'tests' in row)
-    missed = {name: dict(success=False, missing=True, tie=False) for name in order}
-    records = [row.get('tests', missed) for row in cases.values()]
-    summary = shape.summarize(records)
+    def family(field):
+        labels = next(row[field] for row in cases.values() if field in row)
+        missed = {name: dict(success=False, missing=True, tie=False) for name in labels}
+        return [row.get(field, missed) for row in cases.values()]
+
+    original, local = family('tests'), family('local')
+    records = [a | b for a, b in zip(original, local, strict=True)]
+    order = list(records[0])
     if table is not None:
         with table.open('w', encoding='utf8', newline='') as stream:
             out = csv.writer(stream, lineterminator='\n')
@@ -109,7 +114,9 @@ def collect(root, workers, table=None):
                 omitted=[k for k, row in cases.items() if 'tests' not in row],
                 short=[k for k, row in cases.items() if row['reports'] <= forecast.LAGS],
                 maxima={k: max(row['checks'][k] for row in cases.values() if 'checks' in row)
-                        for k in ('contrast', 'forecasts', 'magnitude')}, tests=summary)
+                        for k in ('contrast', 'forecasts', 'magnitude')},
+                tests=shape.summarize(original), distance_risk=distance.RISK,
+                local=distance.summarize(local))
 
 
 def cell(record):

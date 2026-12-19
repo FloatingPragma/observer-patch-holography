@@ -104,10 +104,10 @@ def tests(channel, trial, full, answer, observed, positive):
     return results
 
 
-def lower_count(n, wins):
+def lower_count(n, wins, risk=RISK):
     """If at most k are unrestricted, even k sure wins leave n-k fair trials."""
     for k in range(wins+1):
-        if binom.sf(wins-k-1, n-k, .5) > RISK:
+        if binom.sf(wins-k-1, n-k, .5) > risk:
             return k
     raise ArithmeticError('impossible winning count')
 
