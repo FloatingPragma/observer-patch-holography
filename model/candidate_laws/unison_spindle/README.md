@@ -1,5 +1,12 @@
 # Unison Spindle
 
+**Can two partners time the same meeting?** On [96 new paired
+settlements](contact_phase/README.md) a clock that places shared
+meetings across a whole period fails on Spindle. With the tested
+order and calibration the meetings occupy at most 17.49% of
+the period. Zero still fits. The same test gives exactly equal
+forecasts throughout on Loom.
+
 **Can the receivers recover connections and line up local reports?**
 On unrelated Level 2 preparations, [two receivers](surface_recovery/README.md)
 infer all 480 contacts under a two-loop response assumption.

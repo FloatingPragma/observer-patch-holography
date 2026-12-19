@@ -75,6 +75,8 @@ def measures(lo, hi, arm):
 def enclose(forms, arm, depth=12, *, slack=0.):
     """Cover the closed positive simplex. Retain all unresolved cells on stopping."""
     dimension = len(forms[0].base)
+    if depth < 1:
+        raise ValueError('at least one subdivision is required')
     steps = np.array(list(product((-1, 1), repeat=dimension)))
     limit = sum(f.loss(f.base) for f in forms)+cover.ALLOW+slack
     h = np.pi

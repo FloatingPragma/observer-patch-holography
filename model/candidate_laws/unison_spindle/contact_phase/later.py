@@ -16,7 +16,7 @@ from ..surface_recovery import common
 from . import paths
 
 
-def trace(info, tape, spindle, loom, stop=48):
+def trace(info, tape, spindle, loom, stop=48, *, charge_error=False):
     """Advance the carry rule from earlier transfers and independently check each link."""
     grid = reader.layout(info)
     mesh = connection.Mesh(info)
@@ -39,7 +39,7 @@ def trace(info, tape, spindle, loom, stop=48):
         extra += change[:, None, None]*reader.Y-reader.H*grad
         check = check@reader.drift(extra)
         error = float(abs(link-check).max())
-        if not error <= 1.e-8:
+        if not np.isfinite(error) or (error > 1.e-8 and not charge_error):
             raise ValueError(f'carry rules disagree at report {t+1}, error {error}')
         signs = np.column_stack((spindle[t], loom[t]))
         rows, n = paths.select(grid, words[:, t], contrast[t], signs, spindle[t-1] != 0, link)
