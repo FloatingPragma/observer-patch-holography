@@ -1,0 +1,80 @@
+{
+  "excluded": {
+    "L2-426093": "no pair",
+    "L2-427093": "no pair",
+    "L2-428093": "no pair",
+    "L2-430093": "no pair",
+    "L2-431093": "no pair",
+    "L2-432093": "no pair",
+    "L2-433093": "no pair",
+    "L2-435093": "no pair",
+    "L2-436093": "no pair",
+    "L2-437093": "no pair",
+    "L2-438093": "no pair",
+    "L2-439093": "no pair",
+    "L2-440093": "no pair",
+    "L2-441093": "no pair",
+    "L2-442093": "no pair",
+    "L2-443093": "no pair",
+    "L2-444093": "no pair",
+    "L2-445093": "no pair",
+    "L2-446093": "no pair",
+    "L2-447093": "no pair",
+    "L2-448093": "no pair",
+    "L2-450093": "no pair",
+    "L2-451093": "no pair",
+    "L2-452093": "no pair",
+    "L2-453093": "no pair",
+    "L2-454093": "no pair",
+    "L2-456093": "no pair",
+    "L2-457093": "no pair",
+    "L2-459093": "no pair",
+    "L2-460093": "no pair",
+    "L2-461093": "no pair",
+    "L2-462093": "no pair",
+    "L2-463093": "no pair",
+    "L2-464093": "no pair",
+    "L2-465093": "no pair",
+    "L2-466093": "no pair",
+    "L2-468093": "no pair",
+    "L2-469093": "no pair",
+    "L2-470093": "no pair",
+    "L2-471093": "no pair",
+    "L2-472093": "no pair",
+    "L2-473093": "no pair"
+  },
+  "decisions": {
+    "L2-429093": {"launch":[20,54,175],"truth":[0,0,0],"union":82,"decisions":{"near":{"calibrated":[[22,0],[23,0],[22,0]],"direction":[[29,0],[28,0],[28,0]]},"far":{"calibrated":[[41,0],[38,0],[37,0]],"direction":[null,[43,0],[43,0]]}},"residual_tail":{"near":0.7208206002020632,"far":0.578423770393303},"max_difference":0.000199068513133005,"original":null},
+    "L2-434093": {"launch":[8,42,90],"truth":[1,0,2],"union":82,"decisions":{"near":{"calibrated":[[23,1],[25,0],[25,2]],"direction":[[31,1],[30,0],[30,2]]},"far":{"calibrated":[[36,1],[36,0],[36,2]],"direction":[[41,1],[43,0],[43,2]]}},"residual_tail":{"near":0.2646809928326827,"far":0.8351391531582024},"max_difference":0.000010255586842200515,"original":null},
+    "L2-449093": {"launch":[2,36,59],"truth":[1,0,2],"union":82,"decisions":{"near":{"calibrated":[[29,1],[22,0],[22,2]],"direction":[[35,1],[27,0],[27,2]]},"far":{"calibrated":[[37,1],[36,0],[36,2]],"direction":[[44,1],[40,0],[40,2]]}},"residual_tail":{"near":0.2856711735525201,"far":0.587491410323314},"max_difference":0.000013112825807681805,"original":null},
+    "L2-455093": {"launch":[44,80,144],"truth":[0,1,1],"union":84,"decisions":{"near":{"calibrated":[[21,0],[19,1],[19,1]],"direction":[[28,0],[22,1],[22,1]]},"far":{"calibrated":[[35,0],[35,1],[35,1]],"direction":[[44,0],[41,1],[41,1]]}},"residual_tail":{"near":0.6241533728103725,"far":0.5409861508365581},"max_difference":0.637468987952321,"original":null},
+    "L2-458093": {"launch":[32,78,273],"truth":[0,1,1],"union":94,"decisions":{"near":{"calibrated":[[17,0],[19,1],[19,1]],"direction":[[26,0],[24,1],[24,1]]},"far":{"calibrated":[[34,0],[37,1],[37,1]],"direction":[[40,0],[43,1],[43,1]]}},"residual_tail":{"near":0.07293265124470866,"far":0.21490244735248362},"max_difference":0.04796104863777484,"original":null},
+    "L2-467093": {"launch":[6,52,162],"truth":[0,1,1],"union":94,"decisions":{"near":{"calibrated":[[17,0],[18,1],[18,1]],"direction":[[24,0],[24,1],[24,1]]},"far":{"calibrated":[[33,0],[36,1],[36,1]],"direction":[[39,0],[42,1],[42,1]]}},"residual_tail":{"near":0.027943986230496758,"far":0.6088974500654848},"max_difference":0.000556194759541162,"original":null}
+  },
+  "counts": {
+    "near_calibrated": [{"right":6,"wrong":0,"censored":0,"lags":[17,21.5,29]},{"right":6,"wrong":0,"censored":0,"lags":[18,20.5,25]},{"right":6,"wrong":0,"censored":0,"lags":[18,20.5,25]}],
+    "near_direction": [{"right":6,"wrong":0,"censored":0,"lags":[24,28.5,35]},{"right":6,"wrong":0,"censored":0,"lags":[22,25.5,30]},{"right":6,"wrong":0,"censored":0,"lags":[22,25.5,30]}],
+    "far_calibrated": [{"right":6,"wrong":0,"censored":0,"lags":[33,35.5,41]},{"right":6,"wrong":0,"censored":0,"lags":[35,36,38]},{"right":6,"wrong":0,"censored":0,"lags":[35,36,37]}],
+    "far_direction": [{"right":5,"wrong":0,"censored":1,"lags":[39,41,44]},{"right":6,"wrong":0,"censored":0,"lags":[40,42.5,43]},{"right":6,"wrong":0,"censored":0,"lags":[40,42.5,43]}]
+  },
+  "direction": {
+    "shorter": 2,
+    "longer": 4,
+    "tied": 0,
+    "tail": 0.890625
+  },
+  "measurements": {
+    "near_over_source": {"label_ratio":0.9773487632294843,"accumulated":{"raw":0.852194373380176,"interval":[0.0012748695981334424,2.7860497315592703],"per_label":[0.0013044162392152117,2.850619795489625],"samples":[531,6]},"individual":{"raw":0.9413024610013577,"interval":[0.6150753700947116,1.3039667461825182],"per_label":[0.6293304838922583,1.3341877487763731],"samples":[20164,230]}},
+    "far_over_source": {"label_ratio":1.000688823790614,"accumulated":{"raw":0.9662757513921116,"interval":[0.00144150340533959,3.123727282303847],"per_label":[0.0014405111469908982,3.121577065756719],"samples":[860,6]},"individual":{"raw":0.9623440830635183,"interval":[0.6292156198179328,1.331664286470826],"per_label":[0.628782499473174,1.3307476358399561],"samples":[33110,230]}},
+    "far_over_near": {"label_ratio":1.023880994624689,"accumulated":{"raw":1.1338677907006578,"interval":[0.8277682840178521,1.528332256508805],"per_label":[0.8084614211647483,1.492685443457251],"samples":[860,531]},"individual":{"raw":1.0223537310629958,"interval":[0.9719971292323117,1.0748062692229576],"per_label":[0.9493262735955016,1.0497374937767407],"samples":[33110,20164]}},
+    "short_over_near": {"label_ratio":0.5030762384534931,"accumulated":{"raw":0.49927498326644026,"interval":[0.36449046312191297,0.6729691662927241],"per_label":[0.7245233132902346,1.3377081143039051],"samples":[860,531]},"individual":{"raw":0.4939220102609524,"interval":[0.4655821213536211,0.5241159637510321],"per_label":[0.9254703080091147,1.041822140839363],"samples":[16266,20164]}}
+  },
+  "cases": {
+    "L2-429093": {"source":{"meters":1,"labels":34,"accumulated":803.8021753318882,"individual":257.89448753590403},"near":{"meters":89,"labels":35,"accumulated":233.20796944114645,"individual":212.68191537498876},"far":{"meters":141,"labels":31,"accumulated":184.68493486797777,"individual":187.85685326686857},"short":{"meters":141,"labels":15,"accumulated":85.3753466804012,"individual":86.66391419447628}},
+    "L2-434093": {"source":{"meters":1,"labels":34,"accumulated":12.274032608131783,"individual":157.9187109824991},"near":{"meters":89,"labels":36,"accumulated":201.1748832028195,"individual":219.89089114447088},"far":{"meters":141,"labels":34,"accumulated":231.92245904725985,"individual":203.78988262345925},"short":{"meters":141,"labels":17,"accumulated":123.9670346747447,"individual":99.64099623880325}},
+    "L2-449093": {"source":{"meters":1,"labels":34,"accumulated":767.1934002732216,"individual":202.25644723553432},"near":{"meters":84,"labels":27,"accumulated":185.36593246843898,"individual":161.14657694854677},"far":{"meters":159,"labels":33,"accumulated":233.43588533411148,"individual":198.85783752126918},"short":{"meters":159,"labels":16,"accumulated":106.06160318930641,"individual":94.69641814651611}},
+    "L2-455093": {"source":{"meters":1,"labels":36,"accumulated":52.1532528119027,"individual":253.07070692562604},"near":{"meters":89,"labels":34,"accumulated":154.16461985705047,"individual":212.25294112496348},"far":{"meters":141,"labels":36,"accumulated":246.21722060880097,"individual":224.6614133541047},"short":{"meters":141,"labels":18,"accumulated":107.27117610708359,"individual":114.70566189182253}},
+    "L2-458093": {"source":{"meters":1,"labels":46,"accumulated":1737.8743897926597,"individual":337.87737978129866},"near":{"meters":91,"labels":48,"accumulated":316.440847772744,"individual":296.64592219825937},"far":{"meters":137,"labels":49,"accumulated":337.7172677308312,"individual":297.3076346261494},"short":{"meters":137,"labels":24,"accumulated":122.9414622340063,"individual":145.98175007558478}},
+    "L2-467093": {"source":{"meters":1,"labels":46,"accumulated":393.21931483673706,"individual":270.8628752299032},"near":{"meters":89,"labels":47,"accumulated":243.54745042032292,"individual":279.6743789431134},"far":{"meters":141,"labels":49,"accumulated":264.100261954842,"individual":298.00521434925906},"short":{"meters":141,"labels":24,"accumulated":108.11064205675834,"individual":140.7215507899193}}
+  }
+}

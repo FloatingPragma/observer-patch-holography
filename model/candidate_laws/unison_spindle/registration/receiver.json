@@ -1,0 +1,82 @@
+{
+  "manifests": {
+    "spindle": "42742fb086bf672daaa0dca8c1e9354fa06b27819c427a64597d7dc18db84deb",
+    "loom": "e2702e11ad55d955aca92e5dc89fb786fb572c866fc7b2702f36689c379df67e"
+  },
+  "signs": 32208,
+  "threshold": 2.145966026289347,
+  "spindle": {
+    "wait": {
+      "groups": 48,
+      "leakage": 1.5526478105414471e-13,
+      "score": 7.307482364657286,
+      "expected_along_aim": 7.873781717502969,
+      "rejected": true
+    },
+    "apparatus": {
+      "groups": 849,
+      "leakage": 2.818828793852995e-13,
+      "score": 5.792448001237417,
+      "expected_along_aim": 6.075112414210614,
+      "rejected": true
+    },
+    "report": {
+      "groups": 8387,
+      "leakage": 4.539968727333148e-13,
+      "score": 1.9169528410605614,
+      "expected_along_aim": 2.3006478927972425,
+      "rejected": false
+    },
+    "home": {
+      "groups": 7054,
+      "leakage": 1.0819095240442735e-12,
+      "score": 1.5116783833384657,
+      "expected_along_aim": 0.9890651397795709,
+      "rejected": false
+    },
+    "reverse": {
+      "groups": 102,
+      "leakage": 1.5344103181062284e-14,
+      "score": -0.12850115391685565,
+      "expected_along_aim": 31.284906905829768,
+      "rejected": false
+    }
+  },
+  "loom": {
+    "wait": {
+      "groups": 48,
+      "leakage": 8.477392984575531e-13,
+      "score": 3.055251649892376,
+      "expected_along_aim": 3.2639945145389615,
+      "rejected": true
+    },
+    "apparatus": {
+      "groups": 849,
+      "leakage": 8.844830183286355e-13,
+      "score": 2.7727418392673377,
+      "expected_along_aim": 2.421061559745752,
+      "rejected": true
+    },
+    "report": {
+      "groups": 8387,
+      "leakage": 1.072680670650047e-12,
+      "score": 0.7681002724117599,
+      "expected_along_aim": 0.9456120465456216,
+      "rejected": false
+    },
+    "home": {
+      "groups": 7054,
+      "leakage": 2.9447212088061683e-12,
+      "score": -0.04622158771031059,
+      "expected_along_aim": 0.34475737976098075,
+      "rejected": false
+    },
+    "reverse": {
+      "groups": 102,
+      "leakage": 2.2474231617220578e-14,
+      "score": -0.4232964110522021,
+      "expected_along_aim": 28.908505522135805,
+      "rejected": false
+    }
+  }
+}

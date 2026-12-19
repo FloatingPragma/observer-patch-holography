@@ -88,7 +88,7 @@ def forecasts(mesh, initial, ledger, sender, when, length=LENGTH):
     return out
 
 
-def axes(info, initial_contrast, pair, ledger, first, *, second=None):
+def hypotheses(info, initial_contrast, pair, ledger, first, *, second=None):
     """The extended windows can overlap. Then disclose only the opposite bit."""
     u, t, e = pair
     layout = reader.layout(info)
@@ -97,10 +97,6 @@ def axes(info, initial_contrast, pair, ledger, first, *, second=None):
     z = np.sqrt(connection.S)*initial_contrast/2
     c = np.expm1(1j*z)[:, None, None]
     link = np.eye(5)+c*ports.P[layout.port]+c.conj()*ports.Q[layout.port]
-    incidence = abs(balance.loops(info, balance.design(info)[0]))
-    path = shortest_path(incidence.T@incidence > 0, directed=False, unweighted=True)
-    dist = path[incidence[e] != 0].min(axis=0)
-    bands = {'near': (dist >= 1) & (dist <= 3), 'far': dist >= 7}
     for k in (t, u):
         settings = ledger.copy()
         if k == u:
@@ -109,6 +105,16 @@ def axes(info, initial_contrast, pair, ledger, first, *, second=None):
             settings[u:u+2, e] += int(second)*np.array([1, -1])
         length = LENGTH if second is None else LONG
         positive, negative = forecasts(mesh, link, settings, e, k, length)
+        yield k, positive, negative
+
+
+def axes(info, initial_contrast, pair, ledger, first, *, second=None):
+    incidence = abs(balance.loops(info, balance.design(info)[0]))
+    path = shortest_path(incidence.T@incidence > 0, directed=False, unweighted=True)
+    dist = path[incidence[pair[2]] != 0].min(axis=0)
+    bands = {'near': (dist >= 1) & (dist <= 3), 'far': dist >= 7}
+    for k, positive, negative in hypotheses(info, initial_contrast, pair, ledger,
+                                             first, second=second):
         # A fixed orientation in the unresolved bins, independent of the actual sign.
         main, side = spread.axes(positive, negative, 1)
         for axis in (main, side):
