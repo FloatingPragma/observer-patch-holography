@@ -11,7 +11,7 @@ SIZE = 850
 GRID = 100000
 
 
-def energy(rel, pf, margin, hide=False):
+def energy(rel, pf, margin, hide=False, size=SIZE):
     n = len(rel)
     left, right = np.triu_indices(n, 1)
     if hide:
@@ -21,7 +21,7 @@ def energy(rel, pf, margin, hide=False):
     target = np.where(sign, 1.0, -1.0)
     p, f = pf.T
     floor = np.where(p > 0, p, -1e6)
-    ceiling = np.where(f <= SIZE, f, 1e6)
+    ceiling = np.where(f <= size, f, 1e6)
 
     def fun(x):
         v = x.reshape(n, 4)
@@ -49,12 +49,12 @@ def energy(rel, pf, margin, hide=False):
     return fun
 
 
-def validate(coords, rel, pf):
+def validate(coords, rel, pf, size=SIZE):
     gap = dimension.verify(coords, rel)
     for a, (p, f) in zip(coords, pf, strict=True):
         t, x, y, z = a
         r2 = x * x + y * y + z * z
-        for v in range(1, SIZE + 1):
+        for v in range(1, size + 1):
             elapsed = t - v * GRID
             delta = elapsed**2 - r2
             if (

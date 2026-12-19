@@ -6,6 +6,9 @@
 
 ## New measurements
 
+* [Dimension, clock and gravity checks](clock_past/REPLAY.md)
+  cover one fresh L3 settlement and the earlier deliveries at
+  397 and 440 and at 0 and 1279.
 * [Circulation and clock tests](ring_scale/REPLAY.md) add five L3
   interventions, one new L2 opening and two interventions there.
   [Hand signs on reversals](route_hand/README.md) use twelve earlier

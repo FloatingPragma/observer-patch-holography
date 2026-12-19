@@ -7,11 +7,11 @@ from . import centre, order
 from .pack import A
 
 
-def init(info, points, pf, rng, spread):
+def init(info, points, pf, rng, spread, origin=A):
     tri = info["faces"]
     xyz = order.travel.geometry.chart(tri).xyz[np.array(tri)].sum(1)
     xyz /= np.linalg.norm(xyz, axis=1, keepdims=True)
-    z = xyz[A]
+    z = xyz[origin]
     x = np.cross(z, [0, 0, 1])
     x /= np.linalg.norm(x)
     vec = xyz[np.array(points)[:, 1]] @ np.stack([x, np.cross(z, x)]).T

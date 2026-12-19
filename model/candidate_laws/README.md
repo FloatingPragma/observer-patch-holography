@@ -72,6 +72,17 @@ The local test is inconclusive on a fresh small sphere.
 constrain the proposed radius. [Two different interiors](unison_thread/ring_scale/GRAVITY.md)
 give identical normalized travel times, leaving gravity open.
 
+On [three settled Thread spheres](unison_thread/clock_past/README.md)
+a finite contact order among measured hand events needs and admits
+three spatial coordinates in a common flat light-cone chart.
+On a [fresh sphere](unison_thread/clock_past/fresh/README.md)
+one chart covers 953 events including both complete active clocks.
+[Six comparisons](unison_thread/clock_past/fresh/CLOCK.md)
+rule out treating every missing path between hand readings as
+spacelike under the stated proper-clock and metric assumptions.
+[Opposite tidal predictions](unison_thread/clock_past/CURVATURE.md)
+remain compatible with the earlier chart's comparisons.
+
 ## Unison Spindle, the reference law
 
 Spindle is a fixed local repair law on the subdivided icosahedron. Every home compares loads with its three neighbours, keeps a journal of what it has heard, and carries a small quantum hand that it reads whenever its load changes. Observers inside the sphere use those journals to agree on one history, to read a field on the screen and to time their own clocks. The law is Loom with one change: the free turn of the hand.

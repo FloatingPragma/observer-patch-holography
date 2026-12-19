@@ -13,6 +13,27 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## Can both receivers use one spacetime?
+
+On a [fresh random sphere](clock_past/fresh/README.md) receivers
+0 and 1279 agree on 20,632 active hand readings. The
+[dimension test](clock_past/README.md) forces at least three
+spatial coordinates for the contact order on a small subset.
+An integer 3+1D chart fits all 453,628 pairs on a larger panel
+including both complete active clocks. This is an order fit.
+
+[Both clocks ticking in proper time](clock_past/fresh/CLOCK.md)
+requires additional possible signals under the stated hypotheses.
+[Lean](clock_past/fresh/Four.lean) checks the contradiction using
+four paths and two absent comparisons. The [gravity controls](clock_past/CURVATURE.md)
+explain why a fit to order and one clock leaves even the sign of
+relative acceleration open.
+
+[The 397 trip](clock_past/CLOCK.md) also tests the clock against
+[extra turns](clock_past/ALIAS.md), a [common stop at 55](switch55/README.md),
+[a variable action weight](coasting_weight/README.md) and
+[three ordered point contacts](contact_altitude/README.md).
+
 ## Can field readings identify a path?
 
 [Observer 397](ring_scale/ROUTE.md) distinguishes two prepared
