@@ -7,7 +7,7 @@ from . import wave_predict as predict, read, select
 from .wave_run import N, HOME
 
 
-def phases(info, lab):
+def accumulated(info, lab):
     mesh = select.Mesh(info)
     a, b = mesh.ends.T
     integrated = np.zeros(len(a), int)
@@ -19,7 +19,11 @@ def phases(info, lab):
         code = words[a, (peers[a] == b[:, None]).argmax(1)].astype(int)
         current += code // 3 % 3 - code // 27
         integrated += current
-    return np.exp(-1j * turn[..., None] * np.array([1 / 9, -1 / 6]))
+    return turn
+
+
+def phases(info, lab):
+    return np.exp(-1j * accumulated(info, lab)[..., None] * np.array([1 / 9, -1 / 6]))
 
 
 def undo(y, rot):
