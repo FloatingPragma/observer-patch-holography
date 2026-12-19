@@ -206,3 +206,60 @@ def test_timing_uses_first_settings_and_keeps_short_windows(archive):
             assert result['best_power'] == pytest.approx(norm.sf(z-2*scale/np.sqrt(6)))
     empty = timing.estimate([(3, 0., 0., 0., 0.)])
     assert 'projected' not in empty and empty['best_power'] == pytest.approx(.01/224)
+
+
+def test_recorded_decisions():
+    import csv
+    import json
+    from scipy.stats import norm
+    result = json.loads((panel.HERE/'results.json').read_bytes())
+    with (panel.HERE/'decisions.csv').open(encoding='utf8', newline='') as stream:
+        rows = list(csv.DictReader(stream))
+    assert [r['key'] for r in rows] == panel.KEYS
+    n = len(rows)
+    assert result['starts'] == n == 128
+    assert result['kernel'] == panel.KERNEL
+    assert sum(int(r['contacts']) for r in rows) == result['selected']
+    assert [r['key'] for r in rows if int(r['reports']) <= forecast.LAGS] == result['short']
+    assert [r['key'] for r in rows if not r['positive']] == result['omitted']
+    assert len(result['tests']) == shape.TESTS
+    assert len(result['local']) == distance.TESTS
+    for family, denominator in [('tests', 2600), ('local', 7200)]:
+        for name, summary in result[family].items():
+            decisions = [r[name] for r in rows]
+            w = sum(d in ('+', 'tie+') for d in decisions)
+            assert w == summary['wins']
+            assert summary['ties'] == sum(d.startswith('tie') for d in decisions)
+            assert summary['missing'] == decisions.count('missing')
+            def numerator(b):
+                return sum(comb(n-b, i) for i in range(w-b, n-b+1))
+            if family == 'tests':
+                assert summary['tail'] == numerator(0)/2**n
+            else:
+                assert summary['separation'] == pytest.approx(distance.separation(w, n), rel=1.e-12)
+            k = summary['lower']
+            assert numerator(k)*denominator > 2**(n-k)
+            if k:
+                assert numerator(k-1)*denominator <= 2**(n-k+1)
+    z = norm.isf(.01/224)
+    for name, cuts in result['timing']['intervals'].items():
+        assert list(map(int, cuts)) == list(range(int(name[-1]), 15))
+        for cut, item in cuts.items():
+            assert item['starts'] == sum(int(r['reports']) > int(cut) for r in rows)
+            assert item['upper']-item['lower'] == pytest.approx(2*z*np.sqrt(6))
+            assert 0. <= item['best_power'] <= 1.
+    intervals = result['timing']['intervals']
+    first = {k: next((int(r) for r, m in cuts.items() if m['lower'] > 0), None)
+             for k, cuts in intervals.items()}
+    assert first == dict(ring_1=1, ring_2=4, ring_3=8, ring_4=None,
+                         electric_1=1, electric_2=3, electric_3=7, electric_4=None)
+    all_cuts = [m for cuts in intervals.values() for m in cuts.values()]
+    assert len(all_cuts) == 100
+    assert all(m['lower'] <= m['disclosed'] <= m['upper'] for m in all_cuts)
+    assert all(m['upper'] > 0 for m in all_cuts)
+    assert sum(m['forecast'] > m['upper'] for m in all_cuts) == 57
+    for channel in forecast.CHANNELS:
+        for d in (1, 2):
+            items = intervals[f'{channel}_{d}'].values()
+            assert max(m['lower']/m['forecast'] for m in items) > min(
+                m['upper']/m['forecast'] for m in items)

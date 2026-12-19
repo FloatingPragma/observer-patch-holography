@@ -1,5 +1,13 @@
 # Unison Spindle
 
+**Can receivers recognise a launch from the first report?**
+In [128 paired experiments](source_front/README.md) at Level 2,
+electric readings at least two steps away identify the hidden
+orientation in 117 ordinary settlements. Comparing the two
+launches across the panel resolves a response at three steps.
+Even detectors at the same distance need several time profiles.
+The first-report forecast overstates later amplitudes.
+
 **Can the receivers identify a changed source after its loads
 rejoin?** In [76 new experiments](balanced_source/README.md)
 the outside loop readings resolve the changed pair in 72 cases.

@@ -1,11 +1,12 @@
 """One spatial projection per distance, with independent detector errors."""
 
+from math import comb
+
 import numpy as np
-from scipy.stats import binom
 
 from . import forecast
 
-# Each entry starts a disjoint band. The last band includes the remaining distances.
+# Use each listed exact distance, with the last also taking all greater distances.
 BANDS = ((1, 2), (1, 3), (1, 2, 3), (1, 2, 3, 4))
 MASKS = ('first', 'two', 'three', 'four', 'early')
 DESIGNS = ('opening', 'transfers')
@@ -104,10 +105,14 @@ def tests(channel, trial, full, answer, observed, positive):
     return results
 
 
+def tail(n, wins):
+    return sum(comb(n, i) for i in range(wins, n+1))/2**n
+
+
 def lower_count(n, wins, risk=RISK):
     """If at most k are unrestricted, even k sure wins leave n-k fair trials."""
     for k in range(wins+1):
-        if binom.sf(wins-k-1, n-k, .5) > risk:
+        if tail(n-k, wins-k) > risk:
             return k
     raise ArithmeticError('impossible winning count')
 
@@ -122,7 +127,7 @@ def summarize(rows):
         strength = [r['forecast_minimum'] for r in items if r.get('forecast_minimum') is not None]
         results[key] = dict(wins=wins, ties=sum(r['tie'] for r in items),
                             missing=sum(r.get('missing', False) for r in items),
-                            tail=float(binom.sf(wins-1, len(items), .5)),
+                            tail=tail(len(items), wins),
                             lower=lower_count(len(items), wins))
         if strength:
             results[key]['median_minimum'] = float(np.median(strength))
