@@ -19,6 +19,11 @@ diff -qr "$work/view" "$d/view"
 python -m "$p.compass.late" export "$work/full" "$work/late_view"
 diff -qr "$work/late_view" "$d/late_view"
 python -m "$p.compass.late_check" "$work/full"
+python -m "$p.compass.second" export "$work/full" "$work/second_view"
+diff -qr "$work/second_view" "$d/second_view"
+python -m "$p.compass.second_check" "$work/full"
+python -m "$p.compass.priority_check" "$work/full" > "$work/priority.json"
+cmp "$work/priority.json" "$d/priority.json"
 ~~~
 
 The compact views are numerical evidence and contain no hidden
@@ -45,7 +50,7 @@ diff -qr "$work/cross_view" "$d/cross_view"
 For the readers alone use the included verified views.
 
 ~~~sh
-for reader in blind score action diamond late balance free_zero cross
+for reader in blind score action diamond late balance free_zero cross second
 do
     python -m "$p.compass.$reader" > "$work/$reader.json"
 done

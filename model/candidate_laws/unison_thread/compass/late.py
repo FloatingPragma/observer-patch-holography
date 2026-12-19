@@ -73,13 +73,13 @@ def export(root, dest):
     (dest / "hashes.json").write_text(json.dumps(meta, indent=1) + "\n")
 
 
-def interval(power, df, n):
+def interval(power, df, n, tail=TAIL):
     """Two one-sided endpoints for mean cost. Project edge cases to zero."""
     v = float(power / 3)
 
     def invert(func, direction):
         def difference(a):
-            return direction * (func(v, df, a) - TAIL)
+            return direction * (func(v, df, a) - tail)
 
         if difference(0.0) >= 0:
             return 0.0

@@ -10,6 +10,7 @@ entropy response and physical volume still need independent checks.
 
 [Replay](REPLAY.md) · [Frozen comparisons](PLAN.md) ·
 [Forecasts](calibration.json) · [Signs and scores](results.json) ·
+[Second meter](SECOND.md) · [Which entropy?](ENTROPY.md) ·
 [Clock argument](ORBIT.md) · [Radial weights](ACTION.md) ·
 [Small balls](LATE.md) · [Checking the zero](FREE_ZERO.md) ·
 [Two moving populations](CROSS.md)

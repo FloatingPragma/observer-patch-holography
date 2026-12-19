@@ -110,7 +110,7 @@ $g$ is varied over the entire real line.
   $0\le f\le0.09083$ on L2. This fraction refers to dipole
   response. It is no bound on the fraction of mass in the interior.
 * Every nonnegative nonzero quadratic weight vanishing at the rim
-  is a positive combination allowing zero coefficients of
+  is a nonnegative linear combination of
   $(1-r)^2$ and $r(1-r)$. With raw coefficients $A,B$ the
   normalized product fraction is $3B/(2A+3B)$. Linear gives 0.6
   and diamond gives 0.75. Outer bounds are [0.32128, 0.85108]

@@ -87,6 +87,12 @@ checks both deliveries by divergence and verifies the quantiles
 with a Poisson mixture. These bounds concern the frozen comparisons
 on this instrument. They omit model error and other experiments.
 
+The [closing measurements](SECOND.md) reproduce a positive
+difference on the two longer histories using only edges whose
+readings cannot affect the next priority. The [entropy test](ENTROPY.md)
+exhibits a positive distinguishability bound with no change in
+conditional meter entropy.
+
 ## 2b · From the three readings to one term in a proposed ball
 
 Use the [fixed harmonic extension and cost](ACTION.md). Supply
