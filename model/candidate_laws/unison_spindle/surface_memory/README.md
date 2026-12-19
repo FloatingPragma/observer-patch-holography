@@ -9,11 +9,14 @@ The final law has not been found.
 [Endpoints](DESIGN.md) · [Second meter](ELECTRIC.md) ·
 [Rotation](ROTATION.md) · [Radial theorem](RADIAL.md) ·
 [Direction test](AXES.md) · [Reflected readings](MIRROR.md) ·
-[Meter timing](OFFSET.md) · [Replay](#replay)
+[Meter timing](OFFSET.md) · [Return](RETURN.md) ·
+[First openings](OPENING.md) · [Replay](#replay)
 
 ## 1 · What is shared?
 
-Use two disjoint Level 2 panels of the standalone Collider.
+The initial forecast and rotation tests use two disjoint
+Level 2 panels of the standalone Collider. The reflection,
+return and first opening tests each use a fresh panel.
 Both receivers verify the deliveries. Spindle and Loom at each
 booking agree byte for byte on the repairs and the field.
 Their hands can differ. Count each common history once.
@@ -193,6 +196,13 @@ records leave an independent depth unresolved. A [uniform
 bound](RETURN.md#a-bound-for-any-background) limits single-contact
 decoding from the first outside reading to 51.652% even with
 perfect knowledge of the background.
+
+A [different source](OPENING.md) changes three opening signs
+together while preserving the charge history. With only the
+first report disclosed, the receivers distinguish the signs
+on 109 of 128 new starts outside the sending homes and 87 of
+128 at least two steps away. Three steps remain unresolved.
+The comparison supplies no travel time.
 
 ## Replay
 

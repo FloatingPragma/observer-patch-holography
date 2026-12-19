@@ -38,6 +38,12 @@ two earlier panels. A [shorter forecast](surface_memory/RETURN.md)
 with the later transfers hidden gives 267 of 523 correct
 decisions outside the sending homes. It needs 293.
 
+**[What can the first report predict on its own?](surface_memory/OPENING.md)**
+Using a strong opening comparison with unchanged loads, homes
+0 and 319 distinguish the hidden sign on 109 of 128 starts
+outside the sending homes and 87 of 128 at least two steps
+away. Three steps and the arrival time remain unresolved.
+
 **[Can finite spacing account for the apparent gap?](spectroscopy/README.md)**
 A prediction from two finer charts with no added gap
 survives checks on 80,424 readings across four angular
