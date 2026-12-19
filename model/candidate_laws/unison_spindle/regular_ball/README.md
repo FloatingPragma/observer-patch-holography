@@ -18,6 +18,15 @@ the predicted comparison for the whole ball while preserving every
 sampled input and output. Neither a measurement of gravity nor
 physical expansion follows. The final law remains unidentified.
 
+**What supplies the energy?** A [direct loop reading](WORK.md)
+fits the same reports and changes the volume comparison. Even
+after allowing arbitrary translations of this coordinate, the
+[electric readings](FLOOR.md) challenge payment from the opening
+loop potential and net transfer work alone. This discrepancy
+repeats in a separate pooled test on 96 histories. The
+[clock comparison](TRANSIT.md) identifies which slower
+interpretations can carry the recorded hands.
+
 [Plan](PLAN.md) · [Prediction](WAVE.md) · [Gravity and regularity](GRAVITY.md)
 · [Volume and control](VOLUME.md) · [Replay](REPLAY.md)
 

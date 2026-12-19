@@ -9,6 +9,16 @@ alone predict an increase in volume at fixed area on 1,549 of
 can reverse the whole-ball comparison without changing those
 readings. Gravity and physical expansion remain open.
 
+**Can that wave be powered by the same transfers?** With the
+central action and first radial modes, the [measured energy
+requirement](regular_ball/FLOOR.md) exceeds the available net
+work plus opening potential on selected preparations in two
+separate pooled tests. A [change of coordinates](regular_ball/WORK.md)
+preserves the meter predictions and changes the volume.
+[Recorded trips](regular_ball/TRANSIT.md) constrain which
+frequencies could lower the cost. No change of the repair law
+enters these comparisons.
+
 **Can the hand tick continuously while it travels?** On 100
 paired L2 settlements the incoming reset count predicts the
 signs better than the receiver's wait. With the measured port

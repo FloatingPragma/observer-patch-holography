@@ -50,3 +50,30 @@ calculation uses no such replay. In `stations.json` each
 most significant bit first. Each triple for an individual
 comparison gives first label, second label and the lower bound
 on the signed change. Positive bounds resolve that direction.
+
+## Energy and flight times
+
+For the 40 local histories use the archives above and both L2
+[clock panels](../causal_clock/records.py) with the [manifest
+hashes](loop.json). Generate the external histories with
+[the standalone clock instructions](../wall_clock/REPLAY.md).
+Use the same absolute `DATA` path. Neither the clock calibration
+nor any measured hand sign chooses an electric cut.
+
+~~~sh
+mod=model.candidate_laws.unison_spindle.regular_ball
+python -m "$mod.work"
+python -m "$mod.loop"
+python -m "$mod.floor"
+python -m "$mod.validation" "$DATA" --workers 3
+python -m "$mod.audit_work" "$DATA"
+python -m "$mod.transit" "$DATA"
+python -m "$mod.history" "$DATA" --workers 3
+(cd Lean && lake env lean ../model/candidate_laws/unison_spindle/regular_ball/Work.lean)
+~~~
+
+The external panels are validated against both deliveries
+and the pinned manifests. The 136 histories give 3,213
+early paired cuts. `audit_work.json` reports discrepancies
+with the independent calculation. The tests use the archived
+data to check the source selection, covariance and transit cycles.

@@ -1,0 +1,1954 @@
+{
+ "pins": {
+  "neutral": "6260b5654c46b1b8a000a73e067b4a7a0816c572796a6f81653bb583193f63ea",
+  "check": "19ed888a71445490fbfa99322134977c1485b6865fccc842b15c760e3f41f951",
+  "fresh": "d8e4e47415ddb7027f316b901c6c3793da80dee05be96cf9b97e47ffe25c14a1",
+  "sample": "7acbfc8cd7d9f23f029f1b62b16a40ad3b5ce2ba9ec8ccf1173a421320dcc657"
+ },
+ "tail": 1.7648512230418976e-07,
+ "critical": 5.0927159893508716,
+ "panels": {
+  "neutral": {
+   "L2-721112": {
+    "opening": 110.05102435024028,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.23971046889023026,
+    "transfers": 2137,
+    "first": 139.0880362940484,
+    "midpoint": 131.49101360775248,
+    "first_upper": 165.48061807839,
+    "first_volume_ceiling": 0.9530051494893245,
+    "min_floor": 77.69832055861295,
+    "principal": {
+     "index": 245,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 305.123557726031,
+      "direct": 0.0,
+      "cap": 348.3565989355463,
+      "payments": [
+       138.1078008998021,
+       131.19486811325376
+      ]
+     },
+     "lower_excess": -43.23304120951531,
+     "generous_excess": -229.71364241567142,
+     "loop_excess": -165.48061807839,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.8758942952663447
+    },
+    "one": {
+     "index": 245,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 8428.533149709718,
+      "direct": 0.0,
+      "cap": 348.3565989355463,
+      "payments": [
+       138.1078008998021,
+       131.19486811325376
+      ]
+     },
+     "lower_excess": 8080.176550774171,
+     "generous_excess": 7893.695949568015,
+     "loop_excess": -165.48061807839,
+     "upper_share": 0.36074723490990523,
+     "share_index": 241,
+     "required_scale": 24.195129862515348
+    },
+    "ball": {
+     "index": 245,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 20719.618493237416,
+      "direct": 0.0,
+      "cap": 348.3565989355463,
+      "payments": [
+       138.1078008998021,
+       131.19486811325376
+      ]
+     },
+     "lower_excess": 20371.26189430187,
+     "generous_excess": 20184.781293095715,
+     "loop_excess": -165.48061807839,
+     "upper_share": 0.29549603569842786,
+     "share_index": 233,
+     "required_scale": 59.478185734242416
+    }
+   },
+   "L2-721116": {
+    "opening": 80.41039747028651,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.07983291227987087,
+    "transfers": 2030,
+    "first": 106.30620596267947,
+    "midpoint": 110.76700800388257,
+    "first_upper": 134.98081656295832,
+    "first_volume_ceiling": 0.7773563741817558,
+    "min_floor": 42.00526850025837,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.09342726000807722,
+      "direct": 0.0,
+      "cap": 134.98081656295832,
+      "payments": [
+       7.674331628142145,
+       5.47049772597376
+      ]
+     },
+     "lower_excess": -134.88738930295025,
+     "generous_excess": -351.0086173890601,
+     "loop_excess": -134.98081656295832,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.5188117864953649
+    },
+    "one": {
+     "index": 184,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 4189.580720235759,
+      "direct": 0.0,
+      "cap": 284.9962976376408,
+      "payments": [
+       106.11221786218928,
+       110.31424430292455
+      ]
+     },
+     "lower_excess": 3904.584422598118,
+     "generous_excess": 3688.4631945120086,
+     "loop_excess": -134.98081656295832,
+     "upper_share": 0.4578337926326172,
+     "share_index": 183,
+     "required_scale": 14.700474199010863
+    },
+    "ball": {
+     "index": 184,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 10103.611886546554,
+      "direct": 0.0,
+      "cap": 284.9962976376408,
+      "payments": [
+       106.11221786218928,
+       110.31424430292455
+      ]
+     },
+     "lower_excess": 9818.615588908913,
+     "generous_excess": 9602.494360822804,
+     "loop_excess": -134.98081656295832,
+     "upper_share": 0.38161356936553115,
+     "share_index": 176,
+     "required_scale": 35.451730321749004
+    }
+   },
+   "L2-721161": {
+    "opening": 95.17600548899053,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.13252832386022856,
+    "transfers": 1577,
+    "first": 61.006283245792424,
+    "midpoint": 69.18748201922594,
+    "first_upper": 153.01061782927826,
+    "first_volume_ceiling": 0.8811902469978008,
+    "min_floor": 59.68114995915197,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.015932128165135784,
+      "direct": 0.0,
+      "cap": 153.01061782927826,
+      "payments": [
+       10.791508990634185,
+       9.180063985121157
+      ]
+     },
+     "lower_excess": -152.99468570111313,
+     "generous_excess": -354.3503057685189,
+     "loop_excess": -153.01061782927826,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.25764203041192113
+    },
+    "one": {
+     "index": 164,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 2230.9392004805213,
+      "direct": 0.0,
+      "cap": 246.47281218154984,
+      "payments": [
+       62.01426935434542,
+       66.71415639062862
+      ]
+     },
+     "lower_excess": 1984.4663882989714,
+     "generous_excess": 1783.1107682315655,
+     "loop_excess": -153.01061782927826,
+     "upper_share": 0.5408874269042143,
+     "share_index": 164,
+     "required_scale": 9.051461622619982
+    },
+    "ball": {
+     "index": 163,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 4598.910692265592,
+      "direct": 0.0,
+      "cap": 246.56045097146043,
+      "payments": [
+       62.158799057703874,
+       66.67022184880267
+      ]
+     },
+     "lower_excess": 4352.350241294132,
+     "generous_excess": 4150.994621226726,
+     "loop_excess": -153.01061782927826,
+     "upper_share": 0.4834960748460735,
+     "share_index": 164,
+     "required_scale": 18.652264278985765
+    }
+   },
+   "L2-721171": {
+    "opening": 93.86536101753738,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.4261024228757074,
+    "transfers": 2410,
+    "first": 124.78979401794619,
+    "midpoint": 134.69580954858154,
+    "first_upper": 151.20108353795786,
+    "first_volume_ceiling": 0.8707691141918491,
+    "min_floor": 58.00979138088287,
+    "principal": {
+     "index": 282,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 360.944466456135,
+      "direct": 0.0,
+      "cap": 323.2805656683985,
+      "payments": [
+       125.00501338970842,
+       134.53136463235535
+      ]
+     },
+     "lower_excess": 37.66390078773651,
+     "generous_excess": -165.00236375112246,
+     "loop_excess": -151.20108353795786,
+     "upper_share": 0.9557985011107143,
+     "share_index": 282,
+     "required_scale": 1.1165053046410771
+    },
+    "one": {
+     "index": 282,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 12188.377178005976,
+      "direct": 0.0,
+      "cap": 323.2805656683985,
+      "payments": [
+       125.00501338970842,
+       134.53136463235535
+      ]
+     },
+     "lower_excess": 11865.096612337578,
+     "generous_excess": 11662.430347798718,
+     "loop_excess": -151.20108353795786,
+     "upper_share": 0.29991282332349145,
+     "share_index": 277,
+     "required_scale": 37.702164844972685
+    },
+    "ball": {
+     "index": 282,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 25840.75926901894,
+      "direct": 0.0,
+      "cap": 323.2805656683985,
+      "payments": [
+       125.00501338970842,
+       134.53136463235535
+      ]
+     },
+     "lower_excess": 25517.47870335054,
+     "generous_excess": 25314.812438811685,
+     "loop_excess": -151.20108353795786,
+     "upper_share": 0.2628820209695017,
+     "share_index": 277,
+     "required_scale": 79.93291899744081
+    }
+   },
+   "L2-721179": {
+    "opening": 94.87835629570766,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.13399004899927755,
+    "transfers": 2058,
+    "first": 114.7585069163768,
+    "midpoint": 98.41269336202105,
+    "first_upper": 152.05919552263754,
+    "first_volume_ceiling": 0.8757109928827472,
+    "min_floor": 58.71123317951978,
+    "principal": {
+     "index": 232,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 261.31343011607845,
+      "direct": 0.0,
+      "cap": 308.9109782283017,
+      "payments": [
+       115.08725845677444,
+       98.30431541151945
+      ]
+     },
+     "lower_excess": -47.59754811222325,
+     "generous_excess": -249.2508173729119,
+     "loop_excess": -152.05919552263754,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.8459182370752583
+    },
+    "one": {
+     "index": 232,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 6833.536584719666,
+      "direct": 0.0,
+      "cap": 308.9109782283017,
+      "payments": [
+       115.08725845677444,
+       98.30431541151945
+      ]
+     },
+     "lower_excess": 6524.625606491365,
+     "generous_excess": 6322.972337230676,
+     "loop_excess": -152.05919552263754,
+     "upper_share": 0.3666335989718853,
+     "share_index": 232,
+     "required_scale": 22.12137821683151
+    },
+    "ball": {
+     "index": 232,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 17513.79924611587,
+      "direct": 0.0,
+      "cap": 308.9109782283017,
+      "payments": [
+       115.08725845677444,
+       98.30431541151945
+      ]
+     },
+     "lower_excess": 17204.888267887567,
+     "generous_excess": 17003.23499862688,
+     "loop_excess": -152.05919552263754,
+     "upper_share": 0.2955632302046595,
+     "share_index": 232,
+     "required_scale": 56.69529566920161
+    }
+   },
+   "L2-721199": {
+    "opening": 88.19697629976253,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.20957532750073737,
+    "transfers": 1668,
+    "first": 89.4650965106206,
+    "midpoint": 99.16758487062816,
+    "first_upper": 140.508945169643,
+    "first_volume_ceiling": 0.8091929426596067,
+    "min_floor": 52.93439047714266,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.23539943597649743,
+      "direct": 0.0,
+      "cap": 140.508945169643,
+      "payments": [
+       6.252454332480087,
+       6.757597301601123
+      ]
+     },
+     "lower_excess": -140.2735457336665,
+     "generous_excess": -348.6081949903003,
+     "loop_excess": -140.508945169643,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.23173112621908462
+    },
+    "one": {
+     "index": 123,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 2291.901614936073,
+      "direct": 0.0,
+      "cap": 269.56914267930847,
+      "payments": [
+       89.07955690053286,
+       99.00953623276934
+      ]
+     },
+     "lower_excess": 2022.3324722567647,
+     "generous_excess": 1813.997823000131,
+     "loop_excess": -140.508945169643,
+     "upper_share": 0.5638820097905806,
+     "share_index": 123,
+     "required_scale": 8.50209186465612
+    },
+    "ball": {
+     "index": 123,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 4581.6673876278,
+      "direct": 0.0,
+      "cap": 269.56914267930847,
+      "payments": [
+       89.07955690053286,
+       99.00953623276934
+      ]
+     },
+     "lower_excess": 4312.098244948492,
+     "generous_excess": 4103.7635956918575,
+     "loop_excess": -140.508945169643,
+     "upper_share": 0.5111094221922735,
+     "share_index": 123,
+     "required_scale": 16.996260558940744
+    }
+   },
+   "L2-721226": {
+    "opening": 96.87831353967579,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.4023609665509875,
+    "transfers": 2012,
+    "first": 136.00432251244283,
+    "midpoint": 107.66177814438713,
+    "first_upper": 153.357562186706,
+    "first_volume_ceiling": 0.8831883043114268,
+    "min_floor": 58.83194011627904,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.35232111167088165,
+      "direct": 0.0,
+      "cap": 153.357562186706,
+      "payments": [
+       8.721983204689465,
+       6.4953665393755555
+      ]
+     },
+     "lower_excess": -153.00524107503512,
+     "generous_excess": -352.6585530917556,
+     "loop_excess": -153.357562186706,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.2026445214339494
+    },
+    "one": {
+     "index": 166,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 1818.7727149178534,
+      "direct": 0.0,
+      "cap": 323.7903340649668,
+      "payments": [
+       130.71366167411628,
+       100.930433795798
+      ]
+     },
+     "lower_excess": 1494.9823808528865,
+     "generous_excess": 1295.329068836166,
+     "loop_excess": -153.357562186706,
+     "upper_share": 0.613206777879686,
+     "share_index": 165,
+     "required_scale": 5.617130975110968
+    },
+    "ball": {
+     "index": 110,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 4224.482045208381,
+      "direct": 0.0,
+      "cap": 308.63299711892296,
+      "payments": [
+       119.95015759514975,
+       89.69865909776829
+      ]
+     },
+     "lower_excess": 3915.8490480894584,
+     "generous_excess": 3716.195736072738,
+     "loop_excess": -153.357562186706,
+     "upper_share": 0.5143093665274304,
+     "share_index": 112,
+     "required_scale": 13.687719993143174
+    }
+   },
+   "L2-721234": {
+    "opening": 111.21754763208108,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.3849793962608109,
+    "transfers": 1980,
+    "first": 114.92134382608168,
+    "midpoint": 101.5445597494006,
+    "first_upper": 160.690023280946,
+    "first_volume_ceiling": 0.9254160483359908,
+    "min_floor": 74.34996917217978,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.0927786885039347,
+      "direct": 0.0,
+      "cap": 160.690023280946,
+      "payments": [
+       2.6504530299679425,
+       5.691779299455512
+      ]
+     },
+     "lower_excess": -160.59724459244208,
+     "generous_excess": -345.91132251675737,
+     "loop_excess": -160.690023280946,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.19757428529445253
+    },
+    "one": {
+     "index": 251,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 1452.741934893956,
+      "direct": 0.0,
+      "cap": 324.21618414265674,
+      "payments": [
+       115.32966228807847,
+       101.78000327397895
+      ]
+     },
+     "lower_excess": 1128.5257507512993,
+     "generous_excess": 943.2116728269841,
+     "loop_excess": -160.690023280946,
+     "upper_share": 0.6554945357630438,
+     "share_index": 177,
+     "required_scale": 4.5897948902954955
+    },
+    "ball": {
+     "index": 161,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 3877.7441707895246,
+      "direct": 0.0,
+      "cap": 300.6993946884132,
+      "payments": [
+       96.34894679377149,
+       86.54239395671107
+      ]
+     },
+     "lower_excess": 3577.0447761011114,
+     "generous_excess": 3391.730698176796,
+     "loop_excess": -160.690023280946,
+     "upper_share": 0.5265281579454242,
+     "share_index": 177,
+     "required_scale": 12.895749839495588
+    }
+   }
+  },
+  "check": {
+   "L2-730093": {
+    "opening": 102.18811143122407,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.08354618996575569,
+    "transfers": 1487,
+    "first": 89.29543537984564,
+    "midpoint": 85.47844137843556,
+    "first_upper": 158.1342827886001,
+    "first_volume_ceiling": 0.91069750378227,
+    "min_floor": 69.50734309217594,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.0831533802351111,
+      "direct": 0.0,
+      "cap": 158.1342827886001,
+      "payments": [
+       9.05008389284638,
+       9.930961174903054
+      ]
+     },
+     "lower_excess": -158.051129408365,
+     "generous_excess": -352.3946435335373,
+     "loop_excess": -158.1342827886001,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.1456726393597788
+    },
+    "one": {
+     "index": 49,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 884.8624741554612,
+      "direct": 0.0,
+      "cap": 273.35123825935807,
+      "payments": [
+       84.95842590022123,
+       79.41093836734416
+      ]
+     },
+     "lower_excess": 611.5112358961031,
+     "generous_excess": 417.1677217709309,
+     "loop_excess": -158.1342827886001,
+     "upper_share": 0.7417514396645366,
+     "share_index": 48,
+     "required_scale": 3.2370896864783756
+    },
+    "ball": {
+     "index": 49,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 2574.9478297673745,
+      "direct": 0.0,
+      "cap": 273.35123825935807,
+      "payments": [
+       84.95842590022123,
+       79.41093836734416
+      ]
+     },
+     "lower_excess": 2301.5965915080164,
+     "generous_excess": 2107.2530773828444,
+     "loop_excess": -158.1342827886001,
+     "upper_share": 0.5906512229996811,
+     "share_index": 48,
+     "required_scale": 9.41992378071557
+    }
+   },
+   "L2-730094": {
+    "opening": 100.76035809451561,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.28222231558838407,
+    "transfers": 1227,
+    "first": 56.63185443728572,
+    "midpoint": 54.03010186424212,
+    "first_upper": 154.96868736498763,
+    "first_volume_ceiling": 0.8924667963137165,
+    "min_floor": 65.78880122632869,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.01611455208722028,
+      "direct": 0.0,
+      "cap": 154.96868736498763,
+      "payments": [
+       7.992977695194811,
+       7.198115654161817
+      ]
+     },
+     "lower_excess": -154.9525728129004,
+     "generous_excess": -350.72384027478114,
+     "loop_excess": -154.96868736498763,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.016704825093621867
+    },
+    "one": {
+     "index": 41,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 153.05637924350688,
+      "direct": 0.0,
+      "cap": 245.11977135088807,
+      "payments": [
+       60.97325881470799,
+       57.31446851645986
+      ]
+     },
+     "lower_excess": -92.06339210738119,
+     "generous_excess": -287.83465956926193,
+     "loop_excess": -154.96868736498763,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.6244146622689495
+    },
+    "ball": {
+     "index": 41,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 302.01807557960854,
+      "direct": 0.0,
+      "cap": 245.11977135088807,
+      "payments": [
+       60.97325881470799,
+       57.31446851645986
+      ]
+     },
+     "lower_excess": 56.89830422872046,
+     "generous_excess": -138.87296323316025,
+     "loop_excess": -154.96868736498763,
+     "upper_share": 0.9663502036514263,
+     "share_index": 41,
+     "required_scale": 1.2321244994442768
+    }
+   },
+   "L2-730095": {
+    "opening": 92.2300780083209,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.33942899646751457,
+    "transfers": 1287,
+    "first": 79.0602311274995,
+    "midpoint": 62.64942233946944,
+    "first_upper": 144.92798160175136,
+    "first_volume_ceiling": 0.8346422340901307,
+    "min_floor": 57.49394177336297,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.017240082661193437,
+      "direct": 0.0,
+      "cap": 144.92798160175136,
+      "payments": [
+       6.405282855505842,
+       7.448877864390376
+      ]
+     },
+     "lower_excess": -144.91074151909015,
+     "generous_excess": -349.21228906716556,
+     "loop_excess": -144.92798160175136,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.07907676964752129
+    },
+    "one": {
+     "index": 54,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 728.992915295126,
+      "direct": 0.0,
+      "cap": 253.30288239740744,
+      "payments": [
+       76.3511034092136,
+       61.32754475244664
+      ]
+     },
+     "lower_excess": 475.69003289771854,
+     "generous_excess": 271.3884853496431,
+     "loop_excess": -144.92798160175136,
+     "upper_share": 0.7757197488480954,
+     "share_index": 54,
+     "required_scale": 2.8779495456013304
+    },
+    "ball": {
+     "index": 54,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 1465.5765450969416,
+      "direct": 0.0,
+      "cap": 253.30288239740744,
+      "payments": [
+       76.3511034092136,
+       61.32754475244664
+      ]
+     },
+     "lower_excess": 1212.273662699534,
+     "generous_excess": 1007.9721151514586,
+     "loop_excess": -144.92798160175136,
+     "upper_share": 0.6951537454657175,
+     "share_index": 54,
+     "required_scale": 5.785866039998689
+    }
+   },
+   "L2-730096": {
+    "opening": 101.97157306812092,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.01159553571970606,
+    "transfers": 1568,
+    "first": 100.74737140278583,
+    "midpoint": 79.05316629946567,
+    "first_upper": 154.97616807125854,
+    "first_volume_ceiling": 0.8925098778037471,
+    "min_floor": 64.00904775209143,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.16232725221417577,
+      "direct": 0.0,
+      "cap": 154.97616807125854,
+      "payments": [
+       6.331844516625342,
+       4.491281106275916
+      ]
+     },
+     "lower_excess": -154.81384081904437,
+     "generous_excess": -349.3738933073198,
+     "loop_excess": -154.97616807125854,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.050476118059874335
+    },
+    "one": {
+     "index": 54,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 356.1762717269052,
+      "direct": 0.0,
+      "cap": 294.47101077359844,
+      "payments": [
+       102.2955896021353,
+       79.65947974778693
+      ]
+     },
+     "lower_excess": 61.70526095330678,
+     "generous_excess": -132.85479153496863,
+     "loop_excess": -154.97616807125854,
+     "upper_share": 0.958840448994999,
+     "share_index": 53,
+     "required_scale": 1.2095461308439233
+    },
+    "ball": {
+     "index": 54,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 976.690468593881,
+      "direct": 0.0,
+      "cap": 294.47101077359844,
+      "payments": [
+       102.2955896021353,
+       79.65947974778693
+      ]
+     },
+     "lower_excess": 682.2194578202825,
+     "generous_excess": 487.6594053320071,
+     "loop_excess": -154.97616807125854,
+     "upper_share": 0.7852521686719123,
+     "share_index": 53,
+     "required_scale": 3.316762713001998
+    }
+   },
+   "L2-730097": {
+    "opening": 92.62257035701074,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.4534392339976496,
+    "transfers": 1293,
+    "first": 64.25993421941344,
+    "midpoint": 59.88628267847687,
+    "first_upper": 152.4384342054538,
+    "first_volume_ceiling": 0.8778950336592825,
+    "min_floor": 57.916585466199024,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 1.2470795700795647e-06,
+      "direct": 0.0,
+      "cap": 152.4384342054538,
+      "payments": [
+       12.554939478815662,
+       6.921418867999836
+      ]
+     },
+     "lower_excess": -152.43843295837422,
+     "generous_excess": -356.3474881577598,
+     "loop_excess": -152.4384342054538,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.04430337894900589
+    },
+    "one": {
+     "index": 37,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 392.5176188370291,
+      "direct": 0.0,
+      "cap": 237.0233573460527,
+      "payments": [
+       59.80284550493626,
+       57.25933817588245
+      ]
+     },
+     "lower_excess": 155.49426149097638,
+     "generous_excess": -48.414793708409206,
+     "loop_excess": -152.4384342054538,
+     "upper_share": 0.8962586830402394,
+     "share_index": 37,
+     "required_scale": 1.6560292758994029
+    },
+    "ball": {
+     "index": 37,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 774.5343020537903,
+      "direct": 0.0,
+      "cap": 237.0233573460527,
+      "payments": [
+       59.80284550493626,
+       57.25933817588245
+      ]
+     },
+     "lower_excess": 537.5109447077375,
+     "generous_excess": 333.601889508352,
+     "loop_excess": -152.4384342054538,
+     "upper_share": 0.8018992436882767,
+     "share_index": 37,
+     "required_scale": 3.2677551728497995
+    }
+   },
+   "L2-730098": {
+    "opening": 97.61020407918735,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.32120362409007464,
+    "transfers": 907,
+    "first": 57.79858226656062,
+    "midpoint": 52.00450698386945,
+    "first_upper": 152.8670167718672,
+    "first_volume_ceiling": 0.880363246538327,
+    "min_floor": 63.03804789431907,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.0024366183621008742,
+      "direct": 0.0,
+      "cap": 152.8670167718672,
+      "payments": [
+       7.360630648665442,
+       9.597187542250259
+      ]
+     },
+     "lower_excess": -152.8645801535051,
+     "generous_excess": -351.7860016307141,
+     "loop_excess": -152.8670167718672,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.019609079886914984
+    },
+    "one": {
+     "index": 19,
+     "at_best": {
+      "P": 5.951200730982239,
+      "accumulated": 155.25624035844493,
+      "direct": 0.0,
+      "cap": 229.6623404918974,
+      "payments": [
+       56.14757556516386,
+       50.94964455158306
+      ]
+     },
+     "lower_excess": -68.45489940247023,
+     "generous_excess": -267.3763208796792,
+     "loop_excess": -152.8670167718672,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.7019324141004069
+    },
+    "ball": {
+     "index": 19,
+     "at_best": {
+      "P": 11.743190326615972,
+      "accumulated": 316.14930367549596,
+      "direct": 0.0,
+      "cap": 229.6623404918974,
+      "payments": [
+       56.14757556516386,
+       50.94964455158306
+      ]
+     },
+     "lower_excess": 98.2301535102145,
+     "generous_excess": -100.69126796699447,
+     "loop_excess": -152.8670167718672,
+     "upper_share": 0.9437269972130593,
+     "share_index": 19,
+     "required_scale": 1.4277155466578557
+    }
+   },
+   "L2-730099": {
+    "opening": 104.26677009140431,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.12859439076486073,
+    "transfers": 984,
+    "first": 58.8791286256984,
+    "midpoint": 51.11891126336899,
+    "first_upper": 154.00531008237613,
+    "first_volume_ceiling": 0.8869186933280553,
+    "min_floor": 64.57472825014712,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.06431515748759095,
+      "direct": 0.0,
+      "cap": 154.00531008237613,
+      "payments": [
+       1.3655835446615558,
+       3.9639917446351234
+      ]
+     },
+     "lower_excess": -153.94099492488854,
+     "generous_excess": -346.20585038988054,
+     "loop_excess": -154.00531008237613,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.001730308228003142
+    },
+    "one": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 1.6739318498494982,
+      "direct": 0.0,
+      "cap": 154.00531008237613,
+      "payments": [
+       1.3655835446615558,
+       3.9639917446351234
+      ]
+     },
+     "lower_excess": -152.33137823252662,
+     "generous_excess": -344.59623369751864,
+     "loop_excess": -154.00531008237613,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.060230005591039755
+    },
+    "ball": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 4.305769618248281,
+      "direct": 0.0,
+      "cap": 154.00531008237613,
+      "payments": [
+       1.3655835446615558,
+       3.9639917446351234
+      ]
+     },
+     "lower_excess": -149.69954046412784,
+     "generous_excess": -341.96439592911986,
+     "loop_excess": -154.00531008237613,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.1249567805285651
+    }
+   },
+   "L2-730100": {
+    "opening": 95.95710158697428,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.10693205265728696,
+    "transfers": 2909,
+    "first": 162.86237513555824,
+    "midpoint": 160.9269503415717,
+    "first_upper": 154.96417516870684,
+    "first_volume_ceiling": 0.8924408105134396,
+    "min_floor": 64.11755828873808,
+    "principal": {
+     "index": 437,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 781.1067878791251,
+      "direct": 0.0,
+      "cap": 339.5553413132909,
+      "payments": [
+       139.4882654015173,
+       136.32606885020775
+      ]
+     },
+     "lower_excess": 441.5514465658342,
+     "generous_excess": 240.97692259641212,
+     "loop_excess": -154.96417516870684,
+     "upper_share": 0.7023139464861456,
+     "share_index": 436,
+     "required_scale": 2.3003813895492122
+    },
+    "one": {
+     "index": 437,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 17360.12406274332,
+      "direct": 0.0,
+      "cap": 339.5553413132909,
+      "payments": [
+       139.4882654015173,
+       136.32606885020775
+      ]
+     },
+     "lower_excess": 17020.56872143003,
+     "generous_excess": 16819.994197460608,
+     "loop_excess": -154.96417516870684,
+     "upper_share": 0.25358429838921326,
+     "share_index": 436,
+     "required_scale": 51.126052076223985
+    },
+    "ball": {
+     "index": 437,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 50511.85886739928,
+      "direct": 0.0,
+      "cap": 339.5553413132909,
+      "payments": [
+       139.4882654015173,
+       136.32606885020775
+      ]
+     },
+     "lower_excess": 50172.30352608599,
+     "generous_excess": 49971.72900211657,
+     "loop_excess": -154.96417516870684,
+     "upper_share": 0.19363387690345502,
+     "share_index": 436,
+     "required_scale": 148.75884052371447
+    }
+   }
+  },
+  "fresh": {
+   "L2-741123": {
+    "opening": 101.11236127220846,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.04413441382347238,
+    "transfers": 1870,
+    "first": 101.12167677631152,
+    "midpoint": 93.52505510467431,
+    "first_upper": 161.27985348157227,
+    "first_volume_ceiling": 0.9288128885523771,
+    "min_floor": 67.81453201951469,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.14200696288612807,
+      "direct": 0.0,
+      "cap": 161.27985348157227,
+      "payments": [
+       12.691866458526432,
+       9.72369571346284
+      ]
+     },
+     "lower_excess": -161.13784651868616,
+     "generous_excess": -356.55711080287404,
+     "loop_excess": -161.27985348157227,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.12558239880865524
+    },
+    "one": {
+     "index": 164,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 1314.7112218883747,
+      "direct": 0.0,
+      "cap": 293.4464335636213,
+      "payments": [
+       97.05512727678976,
+       89.3103207234176
+      ]
+     },
+     "lower_excess": 1021.2647883247533,
+     "generous_excess": 825.8455240405655,
+     "loop_excess": -161.27985348157227,
+     "upper_share": 0.6686225483243876,
+     "share_index": 174,
+     "required_scale": 4.480242632096381
+    },
+    "ball": {
+     "index": 164,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 2680.466544379817,
+      "direct": 0.0,
+      "cap": 293.4464335636213,
+      "payments": [
+       97.05512727678976,
+       89.3103207234176
+      ]
+     },
+     "lower_excess": 2387.020110816196,
+     "generous_excess": 2191.600846532008,
+     "loop_excess": -161.27985348157227,
+     "upper_share": 0.5924235733901546,
+     "share_index": 174,
+     "required_scale": 9.134432174990712
+    }
+   },
+   "L2-741140": {
+    "opening": 108.4137707100976,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.41244722541062917,
+    "transfers": 1464,
+    "first": 64.74419009539912,
+    "midpoint": 69.80067281425245,
+    "first_upper": 165.0327296570714,
+    "first_volume_ceiling": 0.9504257539270534,
+    "min_floor": 75.80403209784403,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.007220181522412697,
+      "direct": 0.0,
+      "cap": 165.0327296570714,
+      "payments": [
+       9.575855597320242,
+       10.105946831010884
+      ]
+     },
+     "lower_excess": -165.025509475549,
+     "generous_excess": -353.14336432184774,
+     "loop_excess": -165.0327296570714,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.0848613210687423
+    },
+    "one": {
+     "index": 99,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 713.5585150838954,
+      "direct": 0.0,
+      "cap": 261.60768866046203,
+      "payments": [
+       64.69387149652405,
+       70.06827371676839
+      ]
+     },
+     "lower_excess": 451.95082642343334,
+     "generous_excess": 263.83297157713463,
+     "loop_excess": -165.0327296570714,
+     "upper_share": 0.7820019942460151,
+     "share_index": 99,
+     "required_scale": 2.7275899983582508
+    },
+    "ball": {
+     "index": 99,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 1567.710571665718,
+      "direct": 0.0,
+      "cap": 261.60768866046203,
+      "payments": [
+       64.69387149652405,
+       70.06827371676839
+      ]
+     },
+     "lower_excess": 1306.102883005256,
+     "generous_excess": 1117.9850281589572,
+     "loop_excess": -165.0327296570714,
+     "upper_share": 0.6830686638665986,
+     "share_index": 99,
+     "required_scale": 5.992601286655736
+    }
+   },
+   "L2-741171": {
+    "opening": 96.04819004546081,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.1388880460551345,
+    "transfers": 3282,
+    "first": 175.75935577289792,
+    "midpoint": 166.87676675810758,
+    "first_upper": 155.65732587382314,
+    "first_volume_ceiling": 0.8964326749324804,
+    "min_floor": 57.87602558454584,
+    "principal": {
+     "index": 665,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 318.9984916492417,
+      "direct": 0.0,
+      "cap": 388.010880476058,
+      "payments": [
+       175.4974830269274,
+       166.30713246214376
+      ]
+     },
+     "lower_excess": -69.01238882681628,
+     "generous_excess": -269.49582433775186,
+     "loop_excess": -155.65732587382314,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.8221380061761576
+    },
+    "one": {
+     "index": 665,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 11762.497581762673,
+      "direct": 0.0,
+      "cap": 388.010880476058,
+      "payments": [
+       175.4974830269274,
+       166.30713246214376
+      ]
+     },
+     "lower_excess": 11374.486701286614,
+     "generous_excess": 11174.003265775678,
+     "loop_excess": -155.65732587382314,
+     "upper_share": 0.3165349492243233,
+     "share_index": 664,
+     "required_scale": 30.346879250696393
+    },
+    "ball": {
+     "index": 665,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 23432.026927132843,
+      "direct": 0.0,
+      "cap": 388.010880476058,
+      "payments": [
+       175.4974830269274,
+       166.30713246214376
+      ]
+     },
+     "lower_excess": 23044.016046656787,
+     "generous_excess": 22843.53261114585,
+     "loop_excess": -155.65732587382314,
+     "upper_share": 0.28273678556816917,
+     "share_index": 664,
+     "required_scale": 60.39012848913835
+    }
+   },
+   "L2-741175": {
+    "opening": 95.98287910652945,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.25420722850655914,
+    "transfers": 4130,
+    "first": 220.95655182522145,
+    "midpoint": 200.10755133492054,
+    "first_upper": 149.6747882768562,
+    "first_volume_ceiling": 0.861979158846251,
+    "min_floor": 60.302808063875815,
+    "principal": {
+     "index": 700,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 3395.2993391892933,
+      "direct": 0.0,
+      "cap": 443.45259171411396,
+      "payments": [
+       220.75696934315056,
+       199.86855533374575
+      ]
+     },
+     "lower_excess": 2951.846747475179,
+     "generous_excess": 2751.2980010253123,
+     "loop_excess": -149.6747882768562,
+     "upper_share": 0.4026172062430053,
+     "share_index": 699,
+     "required_scale": 7.656510307145036
+    },
+    "one": {
+     "index": 700,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 104381.6565840821,
+      "direct": 0.0,
+      "cap": 443.45259171411396,
+      "payments": [
+       220.75696934315056,
+       199.86855533374575
+      ]
+     },
+     "lower_excess": 103938.20399236798,
+     "generous_excess": 103737.65524591811,
+     "loop_excess": -149.6747882768562,
+     "upper_share": 0.12255772732890922,
+     "share_index": 699,
+     "required_scale": 235.38402646516747
+    },
+    "ball": {
+     "index": 700,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 236914.64888918505,
+      "direct": 0.0,
+      "cap": 443.45259171411396,
+      "payments": [
+       220.75696934315056,
+       199.86855533374575
+      ]
+     },
+     "lower_excess": 236471.19629747095,
+     "generous_excess": 236270.64755102107,
+     "loop_excess": -149.6747882768562,
+     "upper_share": 0.10259101189968829,
+     "share_index": 699,
+     "required_scale": 534.2502294854547
+    }
+   }
+  },
+  "new_any": {
+   "L2-761093": {
+    "opening": 94.52354431303407,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.15188538138982471,
+    "transfers": 1227,
+    "first": 76.51061163572761,
+    "midpoint": 67.64109133266943,
+    "first_upper": 147.70890540683416,
+    "first_volume_ceiling": 0.8506576124308493,
+    "min_floor": 59.021697273520466,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.1782010002243917,
+      "direct": 0.0,
+      "cap": 147.70890540683416,
+      "payments": [
+       7.125846556399741,
+       6.925240442816279
+      ]
+     },
+     "lower_excess": -147.53070440660977,
+     "generous_excess": -349.53878564997206,
+     "loop_excess": -147.70890540683416,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.0012064336929014082
+    },
+    "one": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 4.374844108982443,
+      "direct": 0.0,
+      "cap": 147.70890540683416,
+      "payments": [
+       7.125846556399741,
+       6.925240442816279
+      ]
+     },
+     "lower_excess": -143.33406129785172,
+     "generous_excess": -345.34214254121406,
+     "loop_excess": -147.70890540683416,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.029618011838438745
+    },
+    "ball": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 11.772295485722442,
+      "direct": 0.0,
+      "cap": 147.70890540683416,
+      "payments": [
+       7.125846556399741,
+       6.925240442816279
+      ]
+     },
+     "lower_excess": -135.9366099211117,
+     "generous_excess": -337.944691164474,
+     "loop_excess": -147.70890540683416,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.07969929404931982
+    }
+   },
+   "L2-761094": {
+    "opening": 98.12288637623936,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.38701089839746483,
+    "transfers": 1255,
+    "first": 86.89901944635228,
+    "midpoint": 80.77696385777769,
+    "first_upper": 157.46676798064544,
+    "first_volume_ceiling": 0.9068532768466429,
+    "min_floor": 64.48683681136168,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.005957315619254579,
+      "direct": 0.0,
+      "cap": 157.46676798064544,
+      "payments": [
+       11.517002818060888,
+       9.633848804598868
+      ]
+     },
+     "lower_excess": -157.4608106650262,
+     "generous_excess": -355.8695498451832,
+     "loop_excess": -157.46676798064544,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.01462807133491904
+    },
+    "one": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.16365800942360664,
+      "direct": 0.0,
+      "cap": 157.46676798064544,
+      "payments": [
+       11.517002818060888,
+       9.633848804598868
+      ]
+     },
+     "lower_excess": -157.30310997122183,
+     "generous_excess": -355.71184915137883,
+     "loop_excess": -157.46676798064544,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.3271015033958889
+    },
+    "ball": {
+     "index": 34,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 254.18893729605853,
+      "direct": 0.0,
+      "cap": 268.3726658379626,
+      "payments": [
+       86.37968381413089,
+       79.26936164631239
+      ]
+     },
+     "lower_excess": -14.18372854190406,
+     "generous_excess": -212.59246772206106,
+     "loop_excess": -157.46676798064544,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.9471491312365325
+    }
+   },
+   "L2-761095": {
+    "opening": 110.05393864493773,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.35065144500822476,
+    "transfers": 1384,
+    "first": 81.43031460250461,
+    "midpoint": 76.39960218311236,
+    "first_upper": 161.82259499737972,
+    "first_volume_ceiling": 0.9319385443869541,
+    "min_floor": 74.63683515267338,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.08097884948717449,
+      "direct": 0.0,
+      "cap": 161.82259499737972,
+      "payments": [
+       4.579985656016664,
+       7.401513609021759
+      ]
+     },
+     "lower_excess": -161.74161614789256,
+     "generous_excess": -348.21930305935115,
+     "loop_excess": -161.82259499737972,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.028160281270585
+    },
+    "one": {
+     "index": 105,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 174.49860686301403,
+      "direct": 0.0,
+      "cap": 278.8548694523745,
+      "payments": [
+       81.99846881308684,
+       76.02592923787384
+      ]
+     },
+     "lower_excess": -104.35626258936045,
+     "generous_excess": -290.833949500819,
+     "loop_excess": -161.82259499737972,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.6257685483696263
+    },
+    "ball": {
+     "index": 105,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 507.79055747413986,
+      "direct": 0.0,
+      "cap": 278.8548694523745,
+      "payments": [
+       81.99846881308684,
+       76.02592923787384
+      ]
+     },
+     "lower_excess": 228.93568802176537,
+     "generous_excess": 42.45800111030678,
+     "loop_excess": -161.82259499737972,
+     "upper_share": 0.8983406259664134,
+     "share_index": 105,
+     "required_scale": 1.820985082567709
+    }
+   },
+   "L2-761096": {
+    "opening": 93.34512540825729,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.14134491748623185,
+    "transfers": 1993,
+    "first": 93.87721985524648,
+    "midpoint": 94.93583761419848,
+    "first_upper": 150.3489836782124,
+    "first_volume_ceiling": 0.8658618594109184,
+    "min_floor": 59.321076503857924,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.03900418606606315,
+      "direct": 0.0,
+      "cap": 150.3489836782124,
+      "payments": [
+       8.969983630666116,
+       10.283018087436302
+      ]
+     },
+     "lower_excess": -150.30997949214634,
+     "generous_excess": -353.49647964028543,
+     "loop_excess": -150.3489836782124,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.06455524078390543
+    },
+    "one": {
+     "index": 130,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 644.5447878909965,
+      "direct": 0.0,
+      "cap": 285.6178917079521,
+      "payments": [
+       94.50472521943489,
+       94.12729917037582
+      ]
+     },
+     "lower_excess": 358.92689618304445,
+     "generous_excess": 155.74039603490542,
+     "loop_excess": -150.3489836782124,
+     "upper_share": 0.8180184373446107,
+     "share_index": 130,
+     "required_scale": 2.25666811009883
+    },
+    "ball": {
+     "index": 130,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 1333.1779039948728,
+      "direct": 0.0,
+      "cap": 285.6178917079521,
+      "payments": [
+       94.50472521943489,
+       94.12729917037582
+      ]
+     },
+     "lower_excess": 1047.5600122869207,
+     "generous_excess": 844.3735121387817,
+     "loop_excess": -150.3489836782124,
+     "upper_share": 0.7169451148279945,
+     "share_index": 130,
+     "required_scale": 4.66769744718256
+    }
+   }
+  },
+  "new_neutral": {
+   "L2-761149": {
+    "opening": 82.82551204854516,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.020514237488640726,
+    "transfers": 1735,
+    "first": 93.25930951031415,
+    "midpoint": 92.11322452127469,
+    "first_upper": 140.08010666502113,
+    "first_volume_ceiling": 0.8067232558289088,
+    "min_floor": 47.76527615128562,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.02181024845695427,
+      "direct": 0.0,
+      "cap": 140.08010666502113,
+      "payments": [
+       9.289415293923026,
+       8.307455719211227
+      ]
+     },
+     "lower_excess": -140.0582964165642,
+     "generous_excess": -353.7644099244153,
+     "loop_excess": -140.08010666502113,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.019804147034366306
+    },
+    "one": {
+     "index": 251,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 185.4672881780925,
+      "direct": 0.0,
+      "cap": 269.1664578171209,
+      "payments": [
+       92.85397314261033,
+       91.92030689420352
+      ]
+     },
+     "lower_excess": -83.69916963902838,
+     "generous_excess": -297.40528314687947,
+     "loop_excess": -140.08010666502113,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.6890430913353405
+    },
+    "ball": {
+     "index": 251,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 384.9070314173263,
+      "direct": 0.0,
+      "cap": 269.1664578171209,
+      "payments": [
+       92.85397314261033,
+       91.92030689420352
+      ]
+     },
+     "lower_excess": 115.74057360020544,
+     "generous_excess": -97.96553990764568,
+     "loop_excess": -140.08010666502113,
+     "upper_share": 0.9436454399385298,
+     "share_index": 251,
+     "required_scale": 1.4299962727110775
+    }
+   },
+   "L2-761154": {
+    "opening": 89.59114294859427,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.45297772563974686,
+    "transfers": 1329,
+    "first": 63.313938613251295,
+    "midpoint": 57.57090435797631,
+    "first_upper": 140.36874729800255,
+    "first_volume_ceiling": 0.8083855411936689,
+    "min_floor": 50.41854454665609,
+    "principal": {
+     "index": 63,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 128.07518112994276,
+      "direct": 0.0,
+      "cap": 234.23049558367356,
+      "payments": [
+       60.24832998052125,
+       52.769958541594285
+      ]
+     },
+     "lower_excess": -106.1553144537308,
+     "generous_excess": -313.09579706153283,
+     "loop_excess": -140.36874729800255,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.54689234535909
+    },
+    "one": {
+     "index": 85,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 3306.5769624323043,
+      "direct": 0.0,
+      "cap": 239.72601564350182,
+      "payments": [
+       64.33238712227701,
+       58.20479793044388
+      ]
+     },
+     "lower_excess": 3066.8509467888025,
+     "generous_excess": 2859.9104641810004,
+     "loop_excess": -140.36874729800255,
+     "upper_share": 0.4698119735015922,
+     "share_index": 85,
+     "required_scale": 13.793150290995271
+    },
+    "ball": {
+     "index": 85,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 8713.769322010085,
+      "direct": 0.0,
+      "cap": 239.72601564350182,
+      "payments": [
+       64.33238712227701,
+       58.20479793044388
+      ]
+     },
+     "lower_excess": 8474.043306366582,
+     "generous_excess": 8267.102823758782,
+     "loop_excess": -140.36874729800255,
+     "upper_share": 0.3836333363154596,
+     "share_index": 85,
+     "required_scale": 36.348868096854325
+    }
+   },
+   "L2-761194": {
+    "opening": 86.14621017445438,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.1932727714402457,
+    "transfers": 2107,
+    "first": 105.86981369151025,
+    "midpoint": 108.31067481135106,
+    "first_upper": 132.85699646422032,
+    "first_volume_ceiling": 0.7651252650996794,
+    "min_floor": 44.67686625111347,
+    "principal": {
+     "index": 1,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 0.013802352749100879,
+      "direct": 0.0,
+      "cap": 132.85699646422032,
+      "payments": [
+       1.1297236498349763,
+       2.200747927270984
+      ]
+     },
+     "lower_excess": -132.8431941114712,
+     "generous_excess": -343.22860949341316,
+     "loop_excess": -132.85699646422032,
+     "upper_share": 1.0,
+     "share_index": 1,
+     "required_scale": 0.3716951113407086
+    },
+    "one": {
+     "index": 303,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 2399.375450701933,
+      "direct": 0.0,
+      "cap": 286.0846581465112,
+      "payments": [
+       101.12286951278128,
+       105.04903061086158
+      ]
+     },
+     "lower_excess": 2113.290792555422,
+     "generous_excess": 1902.9053771734798,
+     "loop_excess": -132.85699646422032,
+     "upper_share": 0.5465713005926086,
+     "share_index": 298,
+     "required_scale": 8.429179841188704
+    },
+    "ball": {
+     "index": 303,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 6844.986351807312,
+      "direct": 0.0,
+      "cap": 286.0846581465112,
+      "payments": [
+       101.12286951278128,
+       105.04903061086158
+      ]
+     },
+     "lower_excess": 6558.9016936608,
+     "generous_excess": 6348.516278278858,
+     "loop_excess": -132.85699646422032,
+     "upper_share": 0.43219208604903503,
+     "share_index": 298,
+     "required_scale": 24.137355457252834
+    }
+   },
+   "L2-761203": {
+    "opening": 109.73850174942888,
+    "half_width": 32.26837444360367,
+    "ceiling": 328.8,
+    "blank_tail": 0.4749921994672259,
+    "transfers": 3018,
+    "first": 155.52230665051488,
+    "midpoint": 142.56258431618912,
+    "first_upper": 166.76163767645215,
+    "first_volume_ceiling": 0.9603825589269158,
+    "min_floor": 66.581534557715,
+    "principal": {
+     "index": 389,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 540.101656603559,
+      "direct": 0.0,
+      "cap": 366.92557195581776,
+      "payments": [
+       146.9457933944739,
+       131.8489625088128
+      ]
+     },
+     "lower_excess": 173.17608464774128,
+     "generous_excess": -13.617039159226238,
+     "loop_excess": -166.76163767645215,
+     "upper_share": 0.8418209165526409,
+     "share_index": 276,
+     "required_scale": 1.5092405644028857
+    },
+    "one": {
+     "index": 389,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 18264.235515910936,
+      "direct": 0.0,
+      "cap": 366.92557195581776,
+      "payments": [
+       146.9457933944739,
+       131.8489625088128
+      ]
+     },
+     "lower_excess": 17897.30994395512,
+     "generous_excess": 17710.51682014815,
+     "loop_excess": -166.76163767645215,
+     "upper_share": 0.25522867210996686,
+     "share_index": 395,
+     "required_scale": 49.79760361280509
+    },
+    "ball": {
+     "index": 389,
+     "at_best": {
+      "P": 0.0,
+      "accumulated": 38682.63622829576,
+      "direct": 0.0,
+      "cap": 366.92557195581776,
+      "payments": [
+       146.9457933944739,
+       131.8489625088128
+      ]
+     },
+     "lower_excess": 38315.71065633994,
+     "generous_excess": 38128.91753253298,
+     "loop_excess": -166.76163767645215,
+     "upper_share": 0.2239921171201467,
+     "share_index": 393,
+     "required_scale": 105.42365859677291
+    }
+   }
+  }
+ }
+}
