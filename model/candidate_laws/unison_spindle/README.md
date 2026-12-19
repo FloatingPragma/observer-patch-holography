@@ -354,6 +354,12 @@ Across [407 returns](REUNION.md) the electric meters resolve a
 pooled difference between the statistical rates along the route
 and at home. On 265 trips avoiding all equal-charge meetings,
 the wider joint intervals include zero.
+On [11,822 further returns](reunion_clocks/README.md) with
+no equal-charge meeting, both signs of charge resolve the
+difference. The transfers alone predict a difference inside
+the meter bounds. On these spheres, signs outside the matched
+arms exclude both electrical rates as universal clocks for
+the hand at the earlier calibration.
 The ordinary hand [resets between readings](HAND_MEMORY.md).
 The signs leave the corresponding proper time open. A comparison
 of two isolated hands would test the accumulated difference at
