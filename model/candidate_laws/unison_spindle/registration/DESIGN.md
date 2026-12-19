@@ -46,3 +46,22 @@ Check what that restriction allows before using the calibration.
 A displacement in labels still needs a relation to a physical
 clock. A change in the centroid of a truncated signal need not
 equal a change of travel time.
+
+## Can both meters read the original message?
+
+The calibration alone cannot answer this. Reopen the same
+fourteen pairs. Hide each decision separately as in the
+[first detector](../paired_signals/choice.py). Compare the
+loop force with the change between electric closings on the
+same contacts as above. Both readers use lags 2 through 48.
+Use only contacts inside the band, excluding the sender.
+
+Project both readings on the same direction at each lag. Use
+the unit difference of the predicted forces perpendicular to
+their sum, omitting a half contrast of norm below 0.0001.
+Score the sign of each sum and report the pooled signed sum
+and centroid with the full noise covariance. Test equality of
+the two pooled traces. Give individual tests at risk 0.001.
+Check the result in the standalone kernel too. These are new
+projections on old reports. They require a model of the field
+to aim the detector. The calibration above does not.
