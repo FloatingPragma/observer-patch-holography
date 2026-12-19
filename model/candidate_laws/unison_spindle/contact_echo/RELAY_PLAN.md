@@ -43,3 +43,157 @@ would invalidate using that transaction as the first sign of
 the reply. State which other routes and detector delays remain
 possible. Neither the order of the comparisons nor a successful
 decoder sets a unit of proper time.
+
+## Fixed comparisons
+
+### Four assignments of the same question
+
+Label reports from zero. On report 1, 3, 7 or 11, reverse one
+odd allocation. Trace the unit differences by [the two outgoing
+wires](METHOD.md#how-to-follow-a-difference). Use A for one
+starting address. The unit leaves A. It later has a first
+close at B, at least three contact steps from A. At the first
+appointment of B's next report the total differs by one.
+Require the corners of A to be disjoint from both homes of
+the B decision and conversely.
+
+Call the launch that makes this total odd \(x=1\). On that
+branch change the relay winner. Require a first closing
+difference at A strictly after the relay decision. Call the
+choice that produces the return \(y=1\). Relative to the
+inactive branch, the change must be \(sx\) at B on reception
+and \(sxy\) at A on return, with the same unit \(s=\pm1\).
+Allow no earlier closing difference at B before reception
+or at A from departure through the close before return.
+
+Use the [selection algorithm](relay.py). Follow both changes
+through reunion within 32 further reports from launch.
+Find the first local word at A that differs between 10 and
+11, including a change confined to the other input. Maximize
+the number of reports from the relay decision to this first
+word, then the contact distance. Break remaining ties by the
+order of enumeration. Check the entire choice under all four
+assignments. Drop a changed choice without substitution.
+Check all four transfer lists in both service orders and keep
+every stop flag unchanged.
+
+Conditional on the remaining comparisons, the two assignment
+bits are fair and independent on a retained set of four.
+Indeed, one assignment passing implies that each member of
+its set selects the same question, the same canonical labels
+and the same four lists. The matching stop flags make the
+available length identical. The comparisons use the differences
+of the opening readings. Their means and the closing and
+loop errors are independent of these differences under the
+calibrated Gaussian detector law. Only the observed member
+contributes a reading.
+
+### Read A's three contacts and three corners
+
+The [reader](relay_signals.py) uses the opening contrasts of
+report zero to initialize the measured field model. Later
+choices enter the field prediction only through their transfer
+lists. Thus 00 and 01 give a single prediction \(R\).
+The activated predictions are \(C-D\) and \(C+D\) for 10
+and 11. Keep both choices hidden when building the templates.
+An independent calculation uses the other transaction endpoint
+and the native link update. This is a calculation conditional
+on disclosed settings. The receiver has the records after
+settlement.
+
+Take the four loop channels on each of A's three corners
+and the three electric contact readings separately. Begin
+at the relay report. First cut just before A's first changed
+word. Separately keep through 24 reports counting from the
+return, or settlement if earlier. Average the close and the
+next opening mean on each contact. Use the close alone on
+the last report before release, before the first changed word
+and at the end of the record used. Thus every reading precedes
+its cut. Divide by the noise standard deviation, \(\sqrt3\)
+for a loop or single close and \(\sqrt{1.5}\) for the combined
+electric reading.
+
+Let \(a=2x-1\), \(b=2y-1\), \(p=D^\top D\) in these units.
+On a measured vector \(V\), form
+\[
+  S=bD^\top(V-C_x),\qquad W=a(S-p/2),\qquad C_0=R,\quad C_1=C.
+\]
+Use the signs of \(S\) for relay votes on each branch and
+the signs of \(W\) for interaction votes. Count ties against
+a positive claim. For two-sided blank checks remove zero
+votes. Set directions of norm at most \(10^{-7}\) to zero
+before scoring. As an early control use the last record before release,
+subtract its branch prediction and project on the report with
+the largest unscaled norm of \(D\) in the full record. Orient
+by \(b\). No decision should be visible then.
+
+Under a response independent of the relay choice the chance
+of a correct binary vote is at most one half. Under an arbitrary
+additive response to the two choices, the four \(W\) values
+sum to zero at fixed common detector error. Identical additive
+error distributions allow this coupling. Hence at most three
+votes out of four are strictly positive. Use the corresponding
+binomial upper tails over independent settlements.
+
+**Weak interactions.** Stake \(1/(4\max(1,\sqrt p))\) on \(W\).
+Clip the resulting increment to [−0.99, 0.33]. If any value
+was raised at the lower end, the other three cannot add more
+than 0.99. Otherwise the sum can only decrease.
+[Finite proof](Relay.lean)
+Add one and multiply across starts. For a lower bound on
+exceptions to additivity, remove the largest positive log
+factors as in the [joint clock comparison](PANEL.md#can-the-two-effects-come-from-different-trips).
+Use log(2000) plus \(10^{-6}\) as threshold.
+
+**Gain and delay.** Under the calibrated noise law, sum \(S\)
+on each branch and divide by the sum of \(p\). The predictions
+are zero and one. For the interaction use \(W/2\) and \(p/4\)
+in their place. This estimates the coefficient of \(abD/2\)
+with the forecast additive part fixed. Each sum has variance
+equal to its denominator. Use two-sided normal intervals.
+They test a specified calibration. The four-way bounds allow
+arbitrary additive responses.
+
+On the activated branch test an alternative signal \(D\)
+delayed by one, two, three or four local reports at A. Fill
+the front with zeros. Keep \(C\) fixed. Allow a new offset per
+component and a common arbitrary delayed amplitude on each
+start for each instrument. Project \(D\) off the offsets and
+that delayed template in noise units. In the gain comparison
+use this remainder in place of \(D\). The delayed model
+predicts zero, the original one. This tests the timing of
+the contrast with its declared reference and response shape.
+
+### Hide the later comparisons
+
+For a separate challenge take twelve reports starting at
+release. Record short histories separately. Use the two
+possible transfer lists through the release report. After
+that report, hide all later comparisons, use the pair means
+for the drive at every subsequent appointment and evolve
+the nonlinear field prediction. This approximation gives
+two templates. It need not give the true mean field.
+Test the binary votes on both branches as above. The final
+close stands alone and the first changed word no longer
+enters the template or the weights. The initial choice of a
+question still uses later records.
+
+### Clock readings and error budget
+
+Use [the earlier registration](PANEL.md#conditional-responses)
+with one pair per retained start. Mark all openings after A's
+departure close through its return close and the one opening
+after B's reception through release. Use all touching signs for
+the two rate covers and two deferral comparisons per law, then
+the five [paired tests](PANEL.md#can-the-two-effects-come-from-different-trips).
+A single turn already at readout offers no deferral contrast.
+These tests condition on the transaction settings.
+
+For each instrument and each cut, allow 0.0005 each for three
+vote tests, the capped test, three gains and four delay tests.
+Add two early checks and four hidden-comparison tests at the
+same allowance. The fifty comparisons cost at most 0.025.
+The thirteen hand comparisons at 0.0008 each bring the family
+allowance to 0.0354. The bounds apply under the stated
+calibrations and sampling law. Keep numerical checks separate
+from the sampling allowance.
