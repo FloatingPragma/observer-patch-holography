@@ -118,9 +118,9 @@ def compare(info, tape):
     return dict(returns=count, separated=eligible, selected=top)
 
 
-def selection(root):
+def selection(root, book=BOOK):
     cases = {}
-    for name, case in original.cases(root, BOOK).items():
+    for name, case in original.cases(root, book).items():
         sample = load(root, name, case)
         info, tape, _, _ = read.delivered(sample, 0)
         score = compare(info, tape)

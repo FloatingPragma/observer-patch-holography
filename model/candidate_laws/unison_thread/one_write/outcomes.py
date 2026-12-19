@@ -122,9 +122,11 @@ def contrasts(root, reruns):
     return compare(root, reruns, key, trip, base, arms["cases"])
 
 
-def compare(root, reruns, key, trip, base, cases, examine=None):
+def compare(root, reruns, key, trip, base, cases, examine=None, capture=None):
     data, seals, sample = see(root, key, base, trip)
     info, tape, _ = data
+    if capture is not None:
+        capture(data)
     old = np.array(s.law.audit(*sample))
     idx = {tuple(p): e for e, p in enumerate(read.reader.layout(info).pair)}
     out = {"original": dict(**view(data, trip), seals=seals)}

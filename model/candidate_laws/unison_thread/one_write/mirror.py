@@ -36,6 +36,7 @@ def pin():
 
 def one(job):
     kernel, root, key, (seed, changes) = job
+    level = int(key.split("-")[0][1:])
 
     def toggle(index, pairs, ids, loads):
         mask = np.zeros(len(pairs), bool)
@@ -47,10 +48,12 @@ def one(job):
         return None
 
     with s.versions.active_reads(s.law.trigger):
-        sample = s.law._tag(*s.shuttle.settle(2, seed, kernel, offer_order=toggle))
+        sample = s.law._tag(*s.shuttle.settle(level, seed, kernel, offer_order=toggle))
         s.check_replay(
             sample,
-            s.law._tag(*s.shuttle.simulate(2, seed, 0, late=True, offer_order=toggle)),
+            s.law._tag(
+                *s.shuttle.simulate(level, seed, 0, late=True, offer_order=toggle)
+            ),
         )
     seals = s.run.check_copies(*sample)
     log, tape, book = sample
