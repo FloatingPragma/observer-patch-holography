@@ -288,3 +288,31 @@ Also compare the same alternatives for both hand frequencies
 at their frozen calibration at full coverage. Each comparison
 uses risk 0.001. Keep the matched Loom control separate.
 No clock is a distance without a tested propagation rule.
+
+## Can both transmission choices stay hidden until scoring?
+
+Return to the 14 repeated contacts with 48 reports after
+each send. Use all four predictions for the two choices,
+with both concealed at once. Compare results on the reference
+and standalone replays. Use the same near and far groups.
+Start each decoder at the first loop reading after its own
+send, even if the windows overlap. Keep the first decision
+and every failure. No borrowing the other answer. The
+selection and disclosure rules concern a retrospective
+reading after delivery.
+
+Compare a calibrated Gaussian likelihood with a second
+reader that removes a free gain on the common direction for
+each loop and label. In the latter test use half the
+projected difference as the signal for a unit gain, with
+independent noise of variance three. One proposed word must
+beat both words with the other tested bit at the same prefix.
+Use risk 0.001 across the 14 preparations, two sends, two
+bands, two readers and two replay implementations. Allow
+both wrong words against the true one and all stopping
+times. Also test the two sends read together on the same
+group, with each physical loop reading counted once. Use a
+separate risk of 0.001 across the same comparisons and all
+three wrong words. Check a reversal of the answer and a
+missing signal. Record the delay in reports to a decision.
+A decision time can vary with noise and pulse shape.
