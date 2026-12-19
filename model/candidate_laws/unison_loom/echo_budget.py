@@ -1,6 +1,8 @@
 """Compare conditional de Sitter echo budgets on the original matched clock sample."""
 import json
-from math import acosh, cosh, exp, expm1, isclose, log, log1p
+from math import acosh, cosh, exp, isclose
+
+from mpmath import mp
 
 from .law import HERE
 
@@ -9,9 +11,14 @@ def limits(gamma, gap=1.):
     if gamma<=0 or gap<=0:
         raise ValueError('positive expansion and later send required')
     b = exp(-gamma*gap)
-    tail = log1p(-b) if b<.5 else log(-expm1(-gamma*gap))
+    # Keep the exponential unrounded through the logarithm and division.
+    # The archived limit resolves the last bit of the final float.
+    ctx = mp.clone()
+    ctx.dps = 50
+    z = -ctx.mpf(gamma)*gap
+    tail = ctx.log1p(-ctx.exp(z)) if b<.5 else ctx.log(-ctx.expm1(z))
     return dict(gamma=gamma,remaining=b,first_range_limit=b/2,
-                first_flight_limit=-tail/gamma,
+                first_flight_limit=float(-tail/gamma),
                 static_rate_13=1/cosh(13*gamma))
 
 
