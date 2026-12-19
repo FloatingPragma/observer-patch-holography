@@ -35,6 +35,13 @@ per sign. A separate [comparison of clocks and local meters](registration/README
 finds an active turn in owners' private signs with unknown delivery
 phases. Whole turns and the physical duration remain open.
 
+**[When can observers read a repeated message?](signal_time/README.md)**
+On 38 L2 histories the far group needs 9 to 22 additional
+reports at a one percent error limit. Changing only that
+limit reverses the apparent shift on two identical sends.
+The electrical interval test repeats under a constant
+variance per report. The change in physical range stays open.
+
 **Do local clocks track the growing view?** On
 [1,258 repeated exchanges](registration/STATIONS.md)
 both stations at least double the number of origins in their

@@ -8,7 +8,7 @@ from scipy.special import ndtr
 from ...unison_loom import reader
 from .. import clock_trial, law
 from ..registration import prefix
-from . import channel, clock_readings, experiment, results
+from . import channel, clock_readings, experiment, repeat, results, reversal
 
 
 def test_disclosed_controls_reproduce_the_unchanged_word():
@@ -134,3 +134,60 @@ def test_endpoint_clock_alternatives_stay_visible():
     broken = dict(labels=[1, 33], bands={'near':{'loops':[{'known':[[1, 2]]}]}})
     with pytest.raises(ValueError):
         clock_readings.intervals(broken, 'loops')
+
+
+def test_one_correct_message_two_opposite_intervals():
+    # Check the independent certificate at a binary threshold with repeated rivals.
+    means = np.zeros((4, 8, 1))
+    means[2:] = 2*np.sqrt(3.)
+    hi, lo, decision = reversal.check(means, means[3], 0, 6)
+    assert hi == pytest.approx(ndtr(-np.sqrt(6.)))
+    assert lo == pytest.approx(ndtr(-np.sqrt(5.)))
+    assert hi < .01 < lo and decision == 1
+    with pytest.raises(ValueError):
+        reversal.check(means, means[3], 0, 9)
+    row = json.loads((results.HERE/'timing.json').read_bytes())['archive']['cases'][reversal.KEY]
+    assert row['word'] == [1, 1] and row['labels'] == [36, 86] and row['edge'] == 449
+    for risk, expected in [(.01, [50, 49]), (.1, [49, 50])]:
+        r = results.table(row, 'joint', risk=risk)
+        assert not r['wrong']
+        assert [50+b[0]-a[0] for a, b in r['bounds'].values()] == expected
+
+
+def test_repeat_keeps_every_booking_and_roundoff_changes_the_hand_bound():
+    r = json.loads((results.HERE/'repeat.json').read_bytes())
+    selected = json.loads((repeat.read.HERE/'standalone.json').read_bytes())['cases']
+    keys = set(selected) | {f'L2-{s}' for s in range(426093, 522093, 1000)}
+    assert not (r['cases'].keys() & r['omitted'].keys())
+    assert r['cases'].keys() | r['omitted'].keys() == keys
+    assert r['counts'] == {'included':27, 'short follow-up':2, 'no pair':81}
+    assert len(r['cases']) == 27 and not r['residual_failure'] and r['tests'] == 324
+    failures = []
+    for name in results.NAMES:
+        ratios = []
+        for key, row in r['cases'].items():
+            trial = row['timing'][name]
+            for a, b in trial['gaps']:
+                assert 0 < a == b
+            if trial['wrong']:
+                failures.append((key, name, trial['wrong']))
+            periods = {}
+            for tag, ((a, b), (c, d)) in trial['bounds'].items():
+                assert a == b and c == d
+                periods[tag] = row['labels'][1]+c-row['labels'][0]-a
+            ratios.append(periods['far']/periods['near'])
+        measured = r['clocks'][name]['ratio']
+        assert measured['label_ratio'] == pytest.approx(np.exp(np.log(ratios).mean()))
+        assert measured['individual']['interval'][1] < 1.
+        assert measured['accumulated']['interval'][0] < 1 < measured['accumulated']['interval'][1]
+        assert measured['individual']['per_label'][0] < 1 < measured['individual']['per_label'][1]
+    assert failures == [('L2-401093', 'joint', [['far', 1]])]
+    assert list(r['alternate']) == ['L2-315093']
+    delta = r['alternate']['L2-315093']['joint']
+    assert delta['bounds']['far'][1] == [37, 37]
+    assert r['cases']['L2-315093']['timing']['joint']['bounds']['far'][1] == [36, 36]
+    other = r['alternate_ratios']['joint']
+    assert r['clocks']['joint']['ratio']['hand'][1] < 1 < other['hand'][1]
+    assert other['individual']['interval'][1] < 1
+    with pytest.raises(ValueError):
+        repeat.compact(dict(cases={}), {}, {'unexpected':None})

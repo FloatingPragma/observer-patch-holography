@@ -39,19 +39,19 @@ def origins(info, data, triggered):
     return np.concatenate(owners)
 
 
-def intervals(item, name):
+def intervals(item, name, mode='known'):
     """Return one-based marks at the transmitter and at each band."""
     starts = np.array(item['labels'])
     stamps = dict(source=starts)
     for group, block in item['bands'].items():
-        bounds = [row['known'][0][:2] for row in block[name]]
+        bounds = [row[mode][0][:2] for row in block[name]]
         if any(a != b or a is None for a, b in bounds):
             raise ValueError('ambiguous one percent prefix')
         stamps[group] = starts+np.array([a for a, b in bounds])
     return stamps
 
 
-def panel(info, tape, h, settings, item):
+def panel(info, tape, h, settings, item, mode='known'):
     active = h != 0
     full = dict(whole=slice(0, len(h)))
     rows, _ = carrier.compile_rows(info, tape, active, settings, windows=full)
@@ -66,7 +66,7 @@ def panel(info, tape, h, settings, item):
     out = {}
     for name in results.NAMES:
         sets = {}
-        for tag, (a, b) in intervals(item, name).items():
+        for tag, (a, b) in intervals(item, name, mode).items():
             pick = (homes[tag][owner] & (data['write']-data['age'] >= a)
                     & (data['write'] <= b))
             d = data[pick].copy()

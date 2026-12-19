@@ -103,3 +103,53 @@ A reproducible difference in these marks could come from
 the signal strength, the number of receiving contacts or
 the detector calibration. It would take independent evidence
 to interpret this comparison as a frequency change.
+
+## Do the received waveforms also shift?
+
+The first decision can move when only the tolerated error
+changes. Use the same 38 paired records for a different
+measurement. Test an additional delay relative to each
+predicted waveform with no decision threshold. This
+comparison reuses observations. No setting or event is
+held out from the earlier work.
+
+After disclosure of both sends, compare the true and
+flipped versions of one send with the other fixed. Use
+their average as a background shape and half their signed
+difference as the response. Fit neither from the answers.
+Permit a separate unknown constant, multiplier on the
+background and signed gain on the response for **each
+scalar column** in each window. Keep additive independent
+Gaussian errors of variance three. This tests a delay of
+the response to a changed transfer. A delay of the entire
+meter including the background would be a different model.
+
+Use lags 1 to 45. Allow up to three reports of advance or
+delay, with linear interpolation between integer shifts.
+The response before and on the launch vanishes in the
+selected columns. Compare near and far separately on both
+sends. Permit a different shift in each of these four
+groups. Use joint meters and the standalone calibration
+as primary. Repeat with each instrument alone and with
+the alternate forecasts.
+
+Within each group test a common delay as a fraction of
+the source report interval. Limit it to the range keeping
+every shift within three reports. Also test a common
+delay in reports. Retain all compatible shifts at risk
+0.001 across the four groups within each comparison.
+Account for the two clocks' unknown origins by differencing
+between sends. Check whether a shift of the responses
+alone could produce the measured far over near ratio of
+the joint decision intervals at one percent. For this
+question use the source interval as the reference period
+for both groups. Do not equate any label count with
+proper duration.
+
+Test the reader against a known delay applied to the
+response on a copy of the input. Audit the unshifted
+prediction, the effect of column calibrations and the
+coverage calculation. If the records cannot distinguish a
+shift, keep the full range. A bound on a common shift
+leaves room for variation across sources and for changes
+of the waveform.
