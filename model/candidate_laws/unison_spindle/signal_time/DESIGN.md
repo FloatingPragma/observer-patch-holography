@@ -70,3 +70,36 @@ the above choices unchanged. Check every settlement and
 both deliveries. Count identical fields on the two laws
 once. Give the reason for every omitted start.
 The final law has not been found.
+
+## Is the shorter interval reproducible?
+
+Use the earliest sufficient one percent prefix on both
+sends as the mark for each receiver. Require necessity at
+the preceding report. Compare the number of reports between
+marks on the far and near groups. Reuse the two independent
+electric error estimates and the calibrated Spindle hand
+intervals. The 72 and 48 starts together suggest a shorter
+far interval on the individual electric squares. These
+are follow-up measurements on the same records.
+
+Check this suggestion on three earlier standalone samples.
+Keep all 14 eligible JavaScript replays in the paired
+signal archive and all 48 starts in each of the two prior
+angle studies. Some first-message timing results on these
+archives are public. Use the same selection and code.
+Keep every rejected start in the two complete samples.
+State the conditioning on the 14 selected replays. Use
+the same two samples of meter readings and the hand
+test on each eligible history. Test the geometric mean
+of the far over near duration ratios at risk 0.001 per
+comparison. The primary repeat uses both channels at
+one percent error and individual electric squares over
+all eligible earlier histories. A result allowing equal
+intervals fails to reproduce a strict shortening. Also
+compare the two instruments separately, the accumulated
+squares, and the interval in hand radians.
+
+A reproducible difference in these marks could come from
+the signal strength, the number of receiving contacts or
+the detector calibration. It would take independent evidence
+to interpret this comparison as a frequency change.

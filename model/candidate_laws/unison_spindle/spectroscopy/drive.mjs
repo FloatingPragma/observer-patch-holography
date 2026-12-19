@@ -37,7 +37,7 @@ for (const flux of current) {
     history.push(active);
   } else {
     const fields = channels(loops, count, new Float64Array(4 * count));
-    const force = Array.from({ length: count }, (_, i) =>
+    const force = process.argv[3] === 'meters' ? Array.from(fields) : Array.from({ length: count }, (_, i) =>
       (2 * fields[4 * i + 1] - 3 * fields[4 * i + 3]) / 5);
     history.push([force, Array.from(central(after, n, new Float64Array(n)))]);
   }

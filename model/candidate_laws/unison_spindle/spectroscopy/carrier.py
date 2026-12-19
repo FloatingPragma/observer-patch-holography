@@ -54,7 +54,7 @@ def actions(mesh, code, difference, settings):
     return owner, action, moved
 
 
-def compile_rows(info, tape, fired, settings):
+def compile_rows(info, tape, fired, settings, *, windows=None):
     """Keep moving signs on complete paths from reset within a block."""
     mesh = reader.layout(info)
     t = info['passes']
@@ -69,7 +69,11 @@ def compile_rows(info, tape, fired, settings):
     check = min(24, t)
     earlier = clock.design(info, contrast[:min(t, clock.STOP)], fired[:clock.STOP].astype(int))
     error = 0.
-    for period, where in matched.thirds(t).items():
+    if windows is None:
+        windows = matched.thirds(t)
+    for period, where in windows.items():
+        if not (0 <= where.start < where.stop <= t and where.step is None):
+            raise ValueError('incomplete interval')
         age = np.zeros(mesh.n, int)
         # A sign immediately before the block prepares the same reset as
         # the initial preparation. Its answer never enters the forecast.
