@@ -126,3 +126,23 @@ from the private signs. In the late group measure the electric
 kick on the same settlements through the last active closing.
 Repeat the clock comparison across successive windows on the
 subset with at least 96 labels.
+
+## Can exchanged hands disclose an active turn?
+
+The shared stationary signs leave a stopped hand in the
+confidence set. On the same 146 preparations use exchanged
+hands. Keep the arbitrary doublet phase per sign. Compare
+the first label, where all links are given by the opening
+contrasts, against the readings through label 48. For the
+latter use the link calculation from the delivered contrasts
+and transfer words. Compare the native field update to the
+independent Taylor implementation. Enlarge the amplitude
+interval by the discrepancy bound, keeping all signs.
+
+Separate arrivals retaining a vacancy or double from other
+arrivals. Also test the two signed charges separately. Count
+an exchange even if the path returns to its starting home.
+Compare two consecutive 24-label spans on the same settlements
+that reach label 48. Include only reset intervals wholly in
+each span. Treat each test at risk 0.001. Record the matched
+Loom control and any lack of timing information.

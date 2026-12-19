@@ -8,7 +8,7 @@ import pytest
 
 from ...unison_loom import seal_clock
 from .. import clock_trial as trial, clock, law
-from . import audit, terminal
+from . import audit, terminal, shared, hands
 
 
 @pytest.fixture(scope='module')
@@ -97,3 +97,29 @@ def test_deposited_seal_result():
     assert strong['angles'] == [[2*terminal.RADIUS*136, 2*terminal.RADIUS*214]]
     assert check['cell'] == [135, 136, 213, 214]
     assert (np.array(check['boundary']) > terminal.THRESHOLD).tolist() == [True, False, False, True]
+
+
+def test_shared_angles_and_complete_windows(archive):
+    _, info, tape, h, _, _ = archive
+    records = hands.local(info, tape['lo']-tape['hi'], h != 0)
+    records['plus'] = h[records['write']-1, records['receiver']] > 0
+    _, values = shared.scores(records, True)
+    for cell in (0, 84, 1000):
+        x = (2*cell+1)*terminal.RADIUS
+        p = clock.chance(records, clock.LOW, clock.LOW*clock.RHO)
+        p = np.where(records['plus'], p, 1-p)
+        a = abs(records['poly']@np.exp(-1j*np.arange(clock.STOP+1)*x))
+        b = abs(records['high'])
+        err = records['age']*terminal.RADIUS/4+1.e-10
+        q = np.clip(p, np.maximum(0., abs(a-b)-err)**2, (a+b+err)**2)
+        lr = np.where(records['plus'], p/q, (1-p)/(1-q))
+        np.testing.assert_allclose(np.log(lr), values[:, cell], atol=1.e-9, rtol=0.)
+    assert not list(shared.ranges(47))
+    assert dict(shared.ranges(96)) == dict(late=slice(48, 96), before=slice(0, 48),
+                                           after=slice(48, 96))
+    data = json.loads((Path(__file__).parent/'shared.json').read_bytes())
+    for group, row in data['spindle'].items():
+        assert row['log_against_stop'] < terminal.THRESHOLD
+        assert data['loom'][group]['log_against_stop'] == 0.
+        if group != 'all':
+            assert row['kick'][0][0] < 1/3 < row['kick'][0][1]

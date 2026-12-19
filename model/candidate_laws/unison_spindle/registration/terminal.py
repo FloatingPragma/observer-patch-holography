@@ -128,17 +128,19 @@ def scan(root, arm, sample):
             stopped[name] += test[ids].sum(axis=0)
             if full is not None:
                 values[name] += full[ids].sum(axis=0)
-    result = {}
-    for j, name in enumerate(names):
-        rejected = np.cumprod(stopped[name] > THRESHOLD+1.e-6).sum()
-        below = float(EPS[rejected-1]) if rejected else None
-        retained = np.flatnonzero(values[name] <= THRESHOLD+1.e-6)
-        islands = np.split(retained, np.flatnonzero(np.diff(retained) != 1)+1)
-        result[name] = dict(owners=sum(row[j] for row in counts.values()),
-                            log_against_stop=float(stopped[name][0]), rejected_through=below,
-                            angles=[[float(2*cell[0]*RADIUS), float(2*(cell[-1]+1)*RADIUS)]
-                                    for cell in islands if len(cell)])
+    result = {name:dict(owners=sum(row[j] for row in counts.values()),
+                        **regions(stopped[name], values[name])) for j, name in enumerate(names)}
     return dict(counts=counts, result=result)
+
+
+def regions(stopped, values):
+    rejected = np.cumprod(stopped > THRESHOLD+1.e-6).sum()
+    below = float(EPS[rejected-1]) if rejected else None
+    retained = np.flatnonzero(values <= THRESHOLD+1.e-6)
+    islands = np.split(retained, np.flatnonzero(np.diff(retained) != 1)+1)
+    return dict(log_against_stop=float(stopped[0]), rejected_through=below,
+                angles=[[float(2*cell[0]*RADIUS), float(2*(cell[-1]+1)*RADIUS)]
+                        for cell in islands if len(cell)])
 
 
 def summarize(samples, audit):
