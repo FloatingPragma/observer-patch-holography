@@ -254,3 +254,18 @@ The reader extracts the three local channels of home 0.
 The first two audits reconstruct those observations from the
 separate delivery to 1279. The last calculation checks the
 directional comparison in another basis.
+
+## Replay the journey from home 0
+
+Use these same four archives for the [route, clock and
+electric comparisons](transit/README.md#replay). The last
+test uses 1020040 alone. Keep the coordinates in the saved
+certificates when checking the forecasts.
+
+~~~sh
+cd Lean
+for proof in Separation Flight Reach
+do
+    lake env lean "../model/candidate_laws/unison_shuttle/transit/$proof.lean"
+done
+~~~

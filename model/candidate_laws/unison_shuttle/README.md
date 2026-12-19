@@ -15,6 +15,13 @@ The steering mechanism is a design choice. Its strength, the
 effect after cancellation and the predictions of withheld meters
 are tests on actual deliveries.
 
+On [one settled L3 sphere](transit/README.md), home 0 can follow
+a positive charge across 190 closes. A plane and a three-dimensional
+chart both accommodate the motion. On the last 182,000 comparisons
+a narrower forecast from earlier delays alone covers every arrival.
+The three-dimensional chart misses 440. This leaves depth and
+physical propagation open.
+
 | Question | Finding |
 |---|---|
 | Can a field change motion with a fair spare? | [Yes](RESPONSE.md). Reversing an imposed field changes transfers on 419 contacts on the next write across eight starts. Spindle changes none. |

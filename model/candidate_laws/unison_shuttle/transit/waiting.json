@@ -1,0 +1,1095 @@
+{
+ "plan": "8f3bdd19a734b45a85e1749378b635b63e2b2e2f777ac0e0f418455f6ca109b2",
+ "scale": 200000,
+ "homes": [
+  0,
+  654,
+  572,
+  1204,
+  1019
+ ],
+ "histories": {
+  "717002": {
+   "manifest": "b537b7c7930e04c5d92b740ccbe51511eab2c59e12231c3d64ddc5dd0d1831d2",
+   "table": "6689bef9d191cb152bae52e04b613e41d122eea24dc206ef6460a9ea770f28b7",
+   "fit": {
+    "small": [
+     [
+      0,
+      11,
+      5,
+      7,
+      6
+     ],
+     [
+      11,
+      0,
+      9,
+      7,
+      6
+     ],
+     [
+      6,
+      9,
+      0,
+      2,
+      11
+     ],
+     [
+      6,
+      7,
+      2,
+      0,
+      11
+     ],
+     [
+      6,
+      6,
+      11,
+      11,
+      0
+     ]
+    ],
+    "large": [
+     [
+      0,
+      14,
+      8,
+      10,
+      9
+     ],
+     [
+      14,
+      0,
+      11,
+      10,
+      8
+     ],
+     [
+      8,
+      11,
+      0,
+      3,
+      14
+     ],
+     [
+      9,
+      10,
+      3,
+      0,
+      14
+     ],
+     [
+      8,
+      8,
+      13,
+      14,
+      0
+     ]
+    ],
+    "directed": 3,
+    "reciprocal": 4,
+    "models": [
+     {
+      "dimension": 1,
+      "wait": 8,
+      "coordinates": [
+       [
+        0
+       ],
+       [
+        -1066666
+       ],
+       [
+        200002
+       ],
+       [
+        266668
+       ],
+       [
+        -866664
+       ]
+      ]
+     },
+     {
+      "dimension": 2,
+      "wait": 5,
+      "coordinates": [
+       [
+        0,
+        0
+       ],
+       [
+        1319027,
+        -1022398
+       ],
+       [
+        -238388,
+        -899208
+       ],
+       [
+        -7656,
+        -1131103
+       ],
+       [
+        1127351,
+        92372
+       ]
+      ]
+     },
+     {
+      "dimension": 3,
+      "wait": 5,
+      "coordinates": [
+       [
+        0,
+        0,
+        0
+       ],
+       [
+        688476,
+        -991265,
+        -1152617
+       ],
+       [
+        -401463,
+        59360,
+        -834112
+       ],
+       [
+        -261289,
+        -60156,
+        -1098891
+       ],
+       [
+        807063,
+        -791213,
+        -45653
+       ]
+      ]
+     }
+    ]
+   },
+   "training": {
+    "previous": {
+     "complete": 9819,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 3.45
+    },
+    "1_static": {
+     "complete": 9819,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 9.0
+    },
+    "2_static": {
+     "complete": 9819,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_static": {
+     "complete": 9819,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_growing": {
+     "complete": 9819,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_shrinking": {
+     "complete": 9819,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 6.0
+    }
+   },
+   "later": {
+    "previous": {
+     "complete": 7821,
+     "early": 4,
+     "late": 0,
+     "max_early": 1,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 3.45
+    },
+    "1_static": {
+     "complete": 7821,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 9.0
+    },
+    "2_static": {
+     "complete": 7821,
+     "early": 3,
+     "late": 0,
+     "max_early": 1,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_static": {
+     "complete": 7821,
+     "early": 3,
+     "late": 0,
+     "max_early": 1,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_growing": {
+     "complete": 7821,
+     "early": 3,
+     "late": 0,
+     "max_early": 1,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_shrinking": {
+     "complete": 7821,
+     "early": 3,
+     "late": 0,
+     "max_early": 1,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 6.0
+    }
+   }
+  },
+  "818010": {
+   "manifest": "d30b4c6d358bd87cd6df896b75ad78e8cae77994a677c033920d5d2284e808e5",
+   "table": "fc0791956c6125987f4e717f46d6b105954998dde4b0d61c3d05496ebb2ba79a",
+   "fit": {
+    "small": [
+     [
+      0,
+      11,
+      6,
+      7,
+      7
+     ],
+     [
+      11,
+      0,
+      9,
+      8,
+      5
+     ],
+     [
+      6,
+      6,
+      0,
+      1,
+      10
+     ],
+     [
+      7,
+      5,
+      2,
+      0,
+      11
+     ],
+     [
+      6,
+      5,
+      11,
+      11,
+      0
+     ]
+    ],
+    "large": [
+     [
+      0,
+      13,
+      8,
+      9,
+      9
+     ],
+     [
+      14,
+      0,
+      12,
+      11,
+      7
+     ],
+     [
+      8,
+      10,
+      0,
+      3,
+      14
+     ],
+     [
+      10,
+      9,
+      3,
+      0,
+      15
+     ],
+     [
+      9,
+      7,
+      14,
+      14,
+      0
+     ]
+    ],
+    "directed": 4,
+    "reciprocal": 6,
+    "models": [
+     {
+      "dimension": 1,
+      "wait": 9,
+      "coordinates": [
+       [
+        0
+       ],
+       [
+        1000002
+       ],
+       [
+        200002
+       ],
+       [
+        66668
+       ],
+       [
+        1133334
+       ]
+      ]
+     },
+     {
+      "dimension": 2,
+      "wait": 6,
+      "coordinates": [
+       [
+        0,
+        0
+       ],
+       [
+        -1326576,
+        547108
+       ],
+       [
+        -438869,
+        1079211
+       ],
+       [
+        -582115,
+        1161165
+       ],
+       [
+        -1097679,
+        -390386
+       ]
+      ]
+     },
+     {
+      "dimension": 3,
+      "wait": 6,
+      "coordinates": [
+       [
+        0,
+        0,
+        0
+       ],
+       [
+        1282683,
+        212252,
+        -607293
+       ],
+       [
+        1002763,
+        -592759,
+        -20131
+       ],
+       [
+        1156001,
+        -586725,
+        -81103
+       ],
+       [
+        518440,
+        797922,
+        -672192
+       ]
+      ]
+     }
+    ]
+   },
+   "training": {
+    "previous": {
+     "complete": 9823,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 177,
+     "excluded": 0,
+     "mean_width": 3.7
+    },
+    "1_static": {
+     "complete": 9823,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 177,
+     "excluded": 0,
+     "mean_width": 10.0
+    },
+    "2_static": {
+     "complete": 9823,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 177,
+     "excluded": 0,
+     "mean_width": 7.0
+    },
+    "3_static": {
+     "complete": 9823,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 177,
+     "excluded": 0,
+     "mean_width": 7.0
+    },
+    "3_growing": {
+     "complete": 9823,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 177,
+     "excluded": 0,
+     "mean_width": 7.0
+    },
+    "3_shrinking": {
+     "complete": 9823,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 177,
+     "excluded": 0,
+     "mean_width": 7.0
+    }
+   }
+  },
+  "919006": {
+   "manifest": "b3242a1460dc29018641337cb3be74ef9de99b6ead76ca40131b04e2af35a7c2",
+   "table": "1fed2750d2f0ed0dc781b8a6a10eddd4a6bb1e7f4123004110b7cdcc0137473c",
+   "fit": {
+    "small": [
+     [
+      0,
+      11,
+      5,
+      6,
+      6
+     ],
+     [
+      11,
+      0,
+      8,
+      8,
+      5
+     ],
+     [
+      6,
+      8,
+      0,
+      2,
+      10
+     ],
+     [
+      7,
+      7,
+      1,
+      0,
+      11
+     ],
+     [
+      6,
+      5,
+      11,
+      12,
+      0
+     ]
+    ],
+    "large": [
+     [
+      0,
+      14,
+      8,
+      9,
+      9
+     ],
+     [
+      14,
+      0,
+      11,
+      10,
+      7
+     ],
+     [
+      8,
+      11,
+      0,
+      3,
+      13
+     ],
+     [
+      10,
+      10,
+      3,
+      0,
+      14
+     ],
+     [
+      9,
+      7,
+      14,
+      15,
+      0
+     ]
+    ],
+    "directed": 3,
+    "reciprocal": 4,
+    "models": [
+     {
+      "dimension": 1,
+      "wait": 8,
+      "coordinates": [
+       [
+        0
+       ],
+       [
+        -1066666
+       ],
+       [
+        200002
+       ],
+       [
+        266668
+       ],
+       [
+        -999998
+       ]
+      ]
+     },
+     {
+      "dimension": 2,
+      "wait": 6,
+      "coordinates": [
+       [
+        0,
+        0
+       ],
+       [
+        -1027858,
+        -1053634
+       ],
+       [
+        -896179,
+        241123
+       ],
+       [
+        -1019832,
+        274392
+       ],
+       [
+        -102433,
+        -1123390
+       ]
+      ]
+     },
+     {
+      "dimension": 3,
+      "wait": 6,
+      "coordinates": [
+       [
+        0,
+        0,
+        0
+       ],
+       [
+        -181325,
+        -399573,
+        1405026
+       ],
+       [
+        678550,
+        168524,
+        610284
+       ],
+       [
+        772175,
+        191776,
+        694490
+       ],
+       [
+        -752721,
+        -493711,
+        679822
+       ]
+      ]
+     }
+    ]
+   },
+   "training": {
+    "previous": {
+     "complete": 9821,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 3.65
+    },
+    "1_static": {
+     "complete": 9821,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 9.0
+    },
+    "2_static": {
+     "complete": 9821,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 7.0
+    },
+    "3_static": {
+     "complete": 9821,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 7.0
+    },
+    "3_growing": {
+     "complete": 9821,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 7.0
+    },
+    "3_shrinking": {
+     "complete": 9821,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 179,
+     "excluded": 0,
+     "mean_width": 7.0
+    }
+   },
+   "later": {
+    "previous": {
+     "complete": 7819,
+     "early": 0,
+     "late": 9,
+     "max_early": 0,
+     "max_late": 1,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 3.65
+    },
+    "1_static": {
+     "complete": 7819,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 9.0
+    },
+    "2_static": {
+     "complete": 7819,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 7.0
+    },
+    "3_static": {
+     "complete": 7819,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 7.0
+    },
+    "3_growing": {
+     "complete": 7819,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 7.0
+    },
+    "3_shrinking": {
+     "complete": 7819,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 181,
+     "excluded": 0,
+     "mean_width": 7.0
+    }
+   }
+  },
+  "1020040": {
+   "manifest": "3076ce8a097356f3e9c6c7c7156127599c84913d3aa77476bb1ac37ae886a716",
+   "table": "93b7335f01432f8728c01d1d1113e162c677a34e1a9bea5c3e60bfd5a37decb7",
+   "fit": {
+    "small": [
+     [
+      0,
+      10,
+      5,
+      7,
+      6
+     ],
+     [
+      10,
+      0,
+      8,
+      7,
+      5
+     ],
+     [
+      5,
+      9,
+      0,
+      2,
+      11
+     ],
+     [
+      6,
+      8,
+      2,
+      0,
+      11
+     ],
+     [
+      5,
+      5,
+      11,
+      11,
+      0
+     ]
+    ],
+    "large": [
+     [
+      0,
+      14,
+      7,
+      10,
+      9
+     ],
+     [
+      14,
+      0,
+      11,
+      10,
+      7
+     ],
+     [
+      8,
+      12,
+      0,
+      3,
+      14
+     ],
+     [
+      9,
+      10,
+      3,
+      0,
+      14
+     ],
+     [
+      9,
+      7,
+      14,
+      14,
+      0
+     ]
+    ],
+    "directed": 4,
+    "reciprocal": 4,
+    "models": [
+     {
+      "dimension": 1,
+      "wait": 8,
+      "coordinates": [
+       [
+        0
+       ],
+       [
+        -1066666
+       ],
+       [
+        200002
+       ],
+       [
+        266668
+       ],
+       [
+        -866664
+       ]
+      ]
+     },
+     {
+      "dimension": 2,
+      "wait": 5,
+      "coordinates": [
+       [
+        0,
+        0
+       ],
+       [
+        -1263694,
+        989438
+       ],
+       [
+        -832239,
+        -545410
+       ],
+       [
+        -1126517,
+        -398836
+       ],
+       [
+        -269157,
+        957941
+       ]
+      ]
+     },
+     {
+      "dimension": 3,
+      "wait": 5,
+      "coordinates": [
+       [
+        0,
+        0,
+        0
+       ],
+       [
+        1356250,
+        -184351,
+        838159
+       ],
+       [
+        357751,
+        899803,
+        229040
+       ],
+       [
+        606801,
+        926220,
+        449466
+       ],
+       [
+        640180,
+        -675446,
+        352191
+       ]
+      ]
+     }
+    ]
+   },
+   "training": {
+    "previous": {
+     "complete": 9820,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 180,
+     "excluded": 0,
+     "mean_width": 3.75
+    },
+    "1_static": {
+     "complete": 9820,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 180,
+     "excluded": 0,
+     "mean_width": 9.0
+    },
+    "2_static": {
+     "complete": 9820,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 180,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_static": {
+     "complete": 9820,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 180,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_growing": {
+     "complete": 9820,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 180,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_shrinking": {
+     "complete": 9820,
+     "early": 0,
+     "late": 34,
+     "max_early": 0,
+     "max_late": 1,
+     "censored": 180,
+     "excluded": 1,
+     "mean_width": 6.0
+    }
+   },
+   "later": {
+    "previous": {
+     "complete": 7825,
+     "early": 0,
+     "late": 1,
+     "max_early": 0,
+     "max_late": 1,
+     "censored": 175,
+     "excluded": 0,
+     "mean_width": 3.75
+    },
+    "1_static": {
+     "complete": 7825,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 175,
+     "excluded": 0,
+     "mean_width": 9.0
+    },
+    "2_static": {
+     "complete": 7825,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 175,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_static": {
+     "complete": 7825,
+     "early": 0,
+     "late": 0,
+     "max_early": 0,
+     "max_late": 0,
+     "censored": 175,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_growing": {
+     "complete": 7825,
+     "early": 34,
+     "late": 0,
+     "max_early": 1,
+     "max_late": 0,
+     "censored": 175,
+     "excluded": 0,
+     "mean_width": 6.0
+    },
+    "3_shrinking": {
+     "complete": 7825,
+     "early": 0,
+     "late": 79,
+     "max_early": 0,
+     "max_late": 1,
+     "censored": 175,
+     "excluded": 0,
+     "mean_width": 6.0
+    }
+   }
+  }
+ }
+}
