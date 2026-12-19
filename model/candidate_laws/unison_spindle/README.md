@@ -1,5 +1,17 @@
 # Unison Spindle
 
+**Does repair give the finite entropy count?** In the delivered
+[transactions of 176 settled spheres](conditional_entropy/README.md),
+one comparison can hide or reveal the outcomes of one or two later
+contacts. The [whole transaction history](conditional_entropy/INCIDENCE.md)
+also has an exact count. At a given preparation and stop, each
+extra revealed sign halves the probability of the record.
+On L2-824093, either receiver can [test one price for area](conditional_entropy/PRICE.md)
+using 268 such comparisons. The first radial model with a scalar
+surface correction fails this test. The ordinary area comparison
+on that history is inconclusive. The identification of the
+record boundary with a physical area remains open.
+
 **Can the measured field reach the centre?** A [driven 3+1D wave](regular_ball/README.md)
 predicts 136,392 two-band reports on 28 settled L2 spheres. Its
 weak gravitational response requires a source assignment and
