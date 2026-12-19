@@ -1,0 +1,284 @@
+{
+ "key": "L3-1573002",
+ "manifest": "f5c13bd46eb49de4e24a8148ef5fea0c769d9d3b5db913cddaeaff6cc30b7864",
+ "seals": [
+  {
+   "receiver": 0,
+   "first": 0,
+   "last_repair": 75,
+   "last_receipt": 122,
+   "seal": 123,
+   "active_sha256": "bae51248ccc0712a11cb41ba5324612d61494fefa38fceae8be3edc467588543",
+   "local_sha256": "56485454da107a45f72426db6d5c3548c9a0359bc5247fa9f0924515d065e41b"
+  },
+  {
+   "receiver": 1279,
+   "first": 0,
+   "last_repair": 75,
+   "last_receipt": 118,
+   "seal": 119,
+   "active_sha256": "bae51248ccc0712a11cb41ba5324612d61494fefa38fceae8be3edc467588543",
+   "local_sha256": "0e1fe0d679f4cd5881d2c3407c98a33f0ccdc947782ba2700faab8259aacae49"
+  },
+  {
+   "receiver": 507,
+   "first": 0,
+   "last_repair": 75,
+   "last_receipt": 116,
+   "seal": 117,
+   "active_sha256": "bae51248ccc0712a11cb41ba5324612d61494fefa38fceae8be3edc467588543",
+   "local_sha256": "eeca21069edec8b2aa0b91d32cafb8d012c8619b8265f853a0178fcd9e27a139"
+  },
+  {
+   "receiver": 505,
+   "first": 0,
+   "last_repair": 75,
+   "last_receipt": 116,
+   "seal": 117,
+   "active_sha256": "bae51248ccc0712a11cb41ba5324612d61494fefa38fceae8be3edc467588543",
+   "local_sha256": "63162f6fc5b4444be042274e73eea89b46747eb0ee5cb0ff41e2605fca448942"
+  },
+  {
+   "receiver": 458,
+   "first": 0,
+   "last_repair": 75,
+   "last_receipt": 117,
+   "seal": 118,
+   "active_sha256": "bae51248ccc0712a11cb41ba5324612d61494fefa38fceae8be3edc467588543",
+   "local_sha256": "65498eae9437993e4e09d25a30256c8226c3216ed4929133d5894c6cff63e0b5"
+  },
+  {
+   "receiver": 459,
+   "first": 0,
+   "last_repair": 75,
+   "last_receipt": 117,
+   "seal": 118,
+   "active_sha256": "bae51248ccc0712a11cb41ba5324612d61494fefa38fceae8be3edc467588543",
+   "local_sha256": "4fe757e5ba1e3f817f7420deead678d3bbaff65c9f7b81f8348f3bf96658dd1a"
+  },
+  {
+   "receiver": 456,
+   "first": 0,
+   "last_repair": 75,
+   "last_receipt": 116,
+   "seal": 117,
+   "active_sha256": "bae51248ccc0712a11cb41ba5324612d61494fefa38fceae8be3edc467588543",
+   "local_sha256": "052ff35527bd93f0f415633a30a72a842342c8402d146e95d78bd2de535278de"
+  },
+  {
+   "receiver": 504,
+   "first": 0,
+   "last_repair": 75,
+   "last_receipt": 116,
+   "seal": 117,
+   "active_sha256": "bae51248ccc0712a11cb41ba5324612d61494fefa38fceae8be3edc467588543",
+   "local_sha256": "71ad036f3b3203556a8c4f7760faefe118e27002de271e65f6f5480e4d9df028"
+  }
+ ],
+ "trace": [
+  {
+   "label": 33,
+   "path": [
+    507,
+    505,
+    458,
+    459,
+    456,
+    504,
+    507
+   ],
+   "readings": [
+    [
+     507,
+     [
+      505,
+      506,
+      504
+     ],
+     [
+      68,
+      40,
+      52
+     ]
+    ],
+    [
+     505,
+     [
+      507,
+      510,
+      458
+     ],
+     [
+      52,
+      70,
+      68
+     ]
+    ],
+    [
+     458,
+     [
+      505,
+      459,
+      461
+     ],
+     [
+      52,
+      68,
+      40
+     ]
+    ],
+    [
+     459,
+     [
+      457,
+      458,
+      456
+     ],
+     [
+      40,
+      52,
+      68
+     ]
+    ],
+    [
+     456,
+     [
+      1060,
+      459,
+      504
+     ],
+     [
+      40,
+      52,
+      68
+     ]
+    ],
+    [
+     504,
+     [
+      484,
+      456,
+      507
+     ],
+     [
+      40,
+      52,
+      68
+     ]
+    ]
+   ]
+  },
+  {
+   "label": 34,
+   "path": [
+    507
+   ],
+   "readings": [
+    [
+     507,
+     [
+      504,
+      506,
+      505
+     ],
+     [
+      70,
+      70,
+      70
+     ]
+    ]
+   ]
+  },
+  {
+   "label": 35,
+   "path": [
+    507
+   ],
+   "readings": [
+    [
+     507,
+     [
+      505,
+      504,
+      506
+     ],
+     [
+      70,
+      70,
+      70
+     ]
+    ]
+   ]
+  },
+  {
+   "label": 36,
+   "path": [
+    507,
+    505
+   ],
+   "readings": [
+    [
+     507,
+     [
+      505,
+      504,
+      506
+     ],
+     [
+      68,
+      40,
+      40
+     ]
+    ],
+    [
+     505,
+     [
+      510,
+      458,
+      507
+     ],
+     [
+      40,
+      40,
+      52
+     ]
+    ]
+   ]
+  },
+  {
+   "label": 37,
+   "path": [
+    505,
+    507
+   ],
+   "readings": [
+    [
+     507,
+     [
+      506,
+      504,
+      505
+     ],
+     [
+      40,
+      40,
+      52
+     ]
+    ],
+    [
+     505,
+     [
+      507,
+      510,
+      458
+     ],
+     [
+      68,
+      40,
+      40
+     ]
+    ]
+   ]
+  }
+ ]
+}

@@ -6,6 +6,11 @@
 
 ## New measurements
 
+* [Two clocks and an arrival](paired_clock/REPLAY.md) cover 246
+  complete controlled executions. [Ordinary repeats](repeated_return/README.md),
+  [transverse travel](transverse_area/README.md) and
+  [the local trace comparison](trace_clock/README.md) reuse earlier
+  complete settlements.
 * [First turns and waveform predictions](signs/REPLAY.md) cover
   two fresh random L2 spheres, the earlier Compass starts and three
   complete conditional L3 replays.

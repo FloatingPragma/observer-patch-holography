@@ -13,6 +13,24 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## Can a clock report identify what arrived?
+
+[Two released hands](paired_clock/README.md) distinguish leg
+durations on a controlled L3 sphere. Removing a measured electrical
+step leaves their predicted response unchanged during the trips.
+After release, [observer 247](paired_clock/ARRIVAL.md) can check
+an arrival whose conditional chance changes from 1/8 to zero.
+A report at 244 alone gives false positives.
+[The local forecast](paired_clock/LOCAL.md) tests which earlier
+readings 247 actually has when making the prediction. The electrical
+ranking predicts both the arrival and a five-transfer detour.
+
+[Repeated ordinary returns](repeated_return/README.md) show how
+an offer can delay the same route. [Two returns at 507](transverse_area/README.md)
+bound the excess over shortest travel. A [local loop comparison](trace_clock/README.md)
+distinguishes successive signal readings under changed cap settings.
+The physical distance and its response to a source remain open.
+
 ## Can observer 0 distinguish more than a common waveform?
 
 **Yes, on [one new ordinary L2 sphere](signs/WAVE.md).**

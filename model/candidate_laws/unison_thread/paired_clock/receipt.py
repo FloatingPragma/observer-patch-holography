@@ -12,22 +12,20 @@ from . import settle as s
 ROOT = s.HERE / "records"
 
 
-def manifest(root=ROOT):
+def manifest(root=ROOT, *, book=s.BOOK, pin=s.pin):
     meta = json.loads((root / "manifest.json").read_bytes())
-    if list(meta["cases"]) != list(s.BOOK) or any(
-        meta[n] != v for n, v in s.pin().items()
-    ):
+    if list(meta["cases"]) != list(book) or any(meta[n] != v for n, v in pin().items()):
         raise ValueError("changed experiment")
     return meta["cases"]
 
 
-def delivery(key, root=ROOT, *, reveal=False):
-    case = manifest(root)[key]
+def delivery(key, root=ROOT, *, reveal=False, settings=s.BOOK, pin=s.pin):
+    case = manifest(root, book=settings, pin=pin)[key]
     src = root / key
     if {f: s.digest(src / f) for f in run.booking.FILES} != case["files"]:
         raise ValueError("changed settlement")
     log = json.loads((src / "home.json").read_bytes())
-    level, seed, _ = s.BOOK[key]
+    level, seed, _ = settings[key]
     if (log["level"], log["seed"], log["passes"], log["strict_repairs"]) != (
         level,
         seed,
@@ -58,8 +56,8 @@ def delivery(key, root=ROOT, *, reveal=False):
     return info, tape
 
 
-def observe(key, info, tape):
-    level, _, arm = s.BOOK[key]
+def observe(key, info, tape, *, settings=s.BOOK):
+    level, _, arm = settings[key]
     pairs, _, cuts, vacancy, paths = s.layout(level)
     np.testing.assert_array_equal(pairs, connection.Mesh(info).ends)
     n = len(info["initial_loads"])
@@ -83,7 +81,8 @@ def observe(key, info, tape):
     gain = x // 3 % 3 - x // 27
     np.testing.assert_array_equal(gain, y // 27 - y // 3 % 3)
     expected = np.zeros_like(gain[: s.END])
-    expected[0] = cuts[0] + (1 if arm == "pp" else -1) * cuts[1]
+    if arm != "blank":
+        expected[0] = cuts[0] + (1 if arm == "pp" else -1) * cuts[1]
     address = {tuple(row): i for i, row in enumerate(pairs)}
     answers = []
     for i, (home, m, v) in enumerate(paths):

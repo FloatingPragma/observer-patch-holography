@@ -97,7 +97,11 @@ def layout(level):
 
 def settings(level, arm):
     pairs, rank, cuts, vacancy, paths = layout(level)
-    f = cuts[0] + (1 if arm == "pp" else -1) * cuts[1]
+    f = {
+        "pp": cuts[0] + cuts[1],
+        "pm": cuts[0] - cuts[1],
+        "blank": np.zeros_like(cuts[0]),
+    }[arm]
     marks = f != 0
     initial = np.ones(len(rank), int)
     initial[pairs[marks, 0]] -= f[marks]
@@ -128,10 +132,11 @@ def settings(level, arm):
 
 
 @contextmanager
-def intervention(level, seed, arm):
+def intervention(level, seed, arm, renew=None):
     initial, rank, orders = settings(level, arm)
     n = len(initial)
     used = []
+    renewed = []
 
     class Opening(np.random.Generator):
         stage = 0
@@ -158,6 +163,13 @@ def intervention(level, seed, arm):
                     swap = (v != 0) & ((x[0] > x[1]) != (v > 0))
                     x[:, swap] = x[::-1, swap].copy()
                 self.count += 1
+            elif renew is not None and self.count == 70 and size == orders.shape[1]:
+                if renewed or level != 2 or arm != "pp" or seed != 1612001:
+                    raise ValueError("unexpected meter request")
+                pair = layout(level)[0]
+                (e,) = np.flatnonzero((pair == [164, 244]).all(1))
+                x[e] = np.random.default_rng([seed, 70, 164, 244, renew]).normal()
+                renewed.append(int(e))
             elif size not in ((n // 2 + 2, 4), orders.shape[1]):
                 raise ValueError("unexpected stream")
             return x
@@ -174,12 +186,16 @@ def intervention(level, seed, arm):
         shuttle, "np", SimpleNamespace(random=SimpleNamespace(default_rng=begin))
     ):
         yield
-        if not used or used[0].count <= END:
+        if (
+            not used
+            or used[0].count <= END
+            or (renew is not None and len(renewed) != 1)
+        ):
             raise ValueError("early stop")
 
 
-def execute(level, seed, arm, kernel=None):
-    with versions.active_reads(law.trigger), intervention(level, seed, arm):
+def execute(level, seed, arm, kernel=None, *, renew=None):
+    with versions.active_reads(law.trigger), intervention(level, seed, arm, renew):
         if kernel is None:
             sample = shuttle.simulate(level, seed, 0, late=True)
         else:
@@ -187,10 +203,10 @@ def execute(level, seed, arm, kernel=None):
         return law._tag(*sample)
 
 
-def one(job):
+def one(job, *, renew=None):
     kernel, root, key, setting = job
-    sample = execute(*setting, kernel=kernel)
-    check_replay(sample, execute(*setting))
+    sample = execute(*setting, kernel=kernel, renew=renew)
+    check_replay(sample, execute(*setting, renew=renew))
     log, tape, book = sample
     seals = run.check_copies(*sample)
     for h in (3, 2):

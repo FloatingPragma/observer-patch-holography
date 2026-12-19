@@ -49,6 +49,15 @@ can change while the early electrical survey stays fixed.
 [Central diamond counts](unison_thread/nested_volume/RIM.md)
 leave physical area undetermined without further calibration.
 
+On a controlled Thread sphere, [two released hands](unison_thread/paired_clock/README.md)
+distinguish leg durations. [Observer 247](unison_thread/paired_clock/ARRIVAL.md)
+can trace a later arrival whose conditional probability changes
+from 1/8 to zero with the electrical ranking. A clock report
+alone can misidentify that arrival.
+[A forecast using only the earlier local history](unison_thread/paired_clock/LOCAL.md)
+gives 5/64 in a specified laboratory mixture. [Two ordinary returns](unison_thread/transverse_area/README.md)
+constrain delay but leave the physical range open.
+
 ## Unison Spindle, the reference law
 
 Spindle is a fixed local repair law on the subdivided icosahedron. Every home compares loads with its three neighbours, keeps a journal of what it has heard, and carries a small quantum hand that it reads whenever its load changes. Observers inside the sphere use those journals to agree on one history, to read a field on the screen and to time their own clocks. The law is Loom with one change: the free turn of the hand.
