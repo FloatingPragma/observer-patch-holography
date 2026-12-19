@@ -1,0 +1,240 @@
+{
+  "manifest": "7744cfb6ddb5d62f5131b675355a6d7141e35ce314a2ea22f06f6ffeb937bb8b",
+  "selection": {
+    "L2-138093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 8
+    },
+    "L2-139093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 12
+    },
+    "L2-140093": {
+      "in_between": 1,
+      "shared": 0,
+      "used": 5
+    },
+    "L2-141093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 9
+    },
+    "L2-142093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 4
+    },
+    "L2-143093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 8
+    },
+    "L2-144093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 3
+    },
+    "L2-145093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 8
+    },
+    "L2-146093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 5
+    },
+    "L2-147093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 13
+    },
+    "L2-148093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 7
+    },
+    "L2-149093": {
+      "in_between": 1,
+      "shared": 0,
+      "used": 3
+    },
+    "L2-150093": {
+      "in_between": 1,
+      "shared": 0,
+      "used": 10
+    },
+    "L2-151093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 14
+    },
+    "L2-152093": {
+      "in_between": 1,
+      "shared": 0,
+      "used": 7
+    },
+    "L2-153093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 8
+    },
+    "L2-154093": {
+      "in_between": 0,
+      "shared": 1,
+      "used": 14
+    },
+    "L2-155093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 4
+    },
+    "L2-156093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 10
+    },
+    "L2-157093": {
+      "in_between": 1,
+      "shared": 0,
+      "used": 4
+    },
+    "L2-158093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 12
+    },
+    "L2-159093": {
+      "in_between": 1,
+      "shared": 0,
+      "used": 9
+    },
+    "L2-160093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 12
+    },
+    "L2-161093": {
+      "in_between": 2,
+      "shared": 0,
+      "used": 7
+    },
+    "L2-162093": {
+      "in_between": 1,
+      "shared": 0,
+      "used": 5
+    },
+    "L2-163093": {
+      "in_between": 1,
+      "shared": 0,
+      "used": 3
+    },
+    "L2-164093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 10
+    },
+    "L2-165093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 9
+    },
+    "L2-166093": {
+      "in_between": 1,
+      "shared": 0,
+      "used": 8
+    },
+    "L2-167093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 13
+    },
+    "L2-168093": {
+      "in_between": 1,
+      "shared": 0,
+      "used": 4
+    },
+    "L2-169093": {
+      "in_between": 0,
+      "shared": 0,
+      "used": 2
+    }
+  },
+  "comparisons": {
+    "variance": 6.018890688036423,
+    "unused": 499512,
+    "sums": {
+      "labels": 696,
+      "crossings": 742
+    },
+    "per_trip": 22.564483741114145,
+    "per_crossing": 26.971717667270696,
+    "all": {
+      "episodes": 250,
+      "ratio": 0.9339197029795423,
+      "interval": [
+        0.7922208624071566,
+        1.113583157238303
+      ]
+    },
+    "short": {
+      "episodes": 137,
+      "ratio": 0.9139800044833895,
+      "interval": [
+        0.733697935907087,
+        1.1625264305186034
+      ]
+    },
+    "long": {
+      "episodes": 113,
+      "ratio": 0.9580943816872676,
+      "interval": [
+        0.753022271568686,
+        1.2502103675489757
+      ]
+    }
+  },
+  "moving": {
+    "signs": 182,
+    "cells": 15452,
+    "width": 0.01227184630308513,
+    "low": [
+      [
+        0.0,
+        1.5707963267948966
+      ],
+      [
+        5.399612373357457,
+        6.283185307179586
+      ]
+    ],
+    "high": [
+      [
+        0.36815538909255385,
+        2.454369260617026
+      ],
+      [
+        3.9147189706841563,
+        5.448699758569798
+      ]
+    ],
+    "touches_equal": false
+  },
+  "hand": {
+    "signs": 250,
+    "plus": 50,
+    "expected": 52.3660298335837,
+    "sd": 5.75911517535216,
+    "log_tests": {
+      "reset": 56.61964951244374,
+      "dephase": 17.705080985874467,
+      "no_link": 29.723269799915002,
+      "stopped": 61.41201557981169,
+      "per_crossing": 8.330999446153013,
+      "other_turn": 30.630196924632024
+    },
+    "upper_tail": 0.687679132317176
+  }
+}

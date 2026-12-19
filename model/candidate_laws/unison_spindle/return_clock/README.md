@@ -14,6 +14,7 @@ found.
 · [Observers](read.py) · [Numerical audit](audit.py)
 · [First sample](signs.json) · [Repeat](repeat_signs.json)
 · [Loom control](../../unison_loom/return_clock/README.md)
+· [A second reading at the station over the same journey](STATION.md)
 
 ## 1 · What changes on a journey?
 
