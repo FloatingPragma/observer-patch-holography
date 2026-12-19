@@ -18,6 +18,13 @@ give the relay hands enough rotation to explain their signs.
 · [Remote detectors](LAUNCH.md) · [Balance](../unison_loom/BALANCE.md)
 · [A different return through copied commitments](ECHO.md)
 
+The [two-way field comparison](ROUND_TRIP.md) uses three
+even-contact launch signs and three later decisions on each
+larger sphere. Here both launch settings give the same angular
+survey response and the relay needs no fresh decision. These
+tests reuse the settlements. Their scores cannot be combined
+as independent replications.
+
 ## 1 · What is launched and who can see it?
 
 Take the eight [settled histories](manifest.json), LF manifest

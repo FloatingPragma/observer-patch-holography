@@ -309,6 +309,10 @@ from these measurements. [Identifying it directly with light](RELAY_GEOMETRY.md)
 fails an exact distance test. At half a write of timing uncertainty
 the lags allow both planar and three-dimensional descriptions,
 including slow expansion and contraction.
+Even with independent clock origins, [reciprocal travel](RELAY_PERIOD.md)
+limits how fast that scale can change. On the four bookings
+the relay hands disagree with a direct conversion from modular
+increments to these comoving periods.
 
 ## Replay
 
@@ -334,7 +338,7 @@ for part in thermal joint_meter extraction paired partner contact feedback recip
     overlap_power survey_gate label_curvature overlap_clock \
     launch_metric launch_signal launch_origin launch_time launch_radius \
     launch_return return_redshift \
-    round_trip relay_turn relay_echo relay_range relay_hand sender_hand
+    round_trip relay_turn relay_echo relay_range relay_hand sender_hand relay_period
 do
   python -B -m "$p.$part"
 done
