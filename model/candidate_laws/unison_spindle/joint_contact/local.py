@@ -3,7 +3,7 @@
 import numpy as np
 from scipy.special import logit
 
-from . import bounds
+from . import bounds, response
 
 
 def triangle(a, b, c):
