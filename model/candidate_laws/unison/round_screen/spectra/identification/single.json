@@ -1,0 +1,1987 @@
+{
+  "law": "Unison Arc",
+  "release": "a16924a79d171568b4d6d84876bbc6272068f22a7ab90d16cfe354e6851d75c8",
+  "placements": "6c2052517f9d4b60e5102c3beaaedcc59caa0f610be814be3d5652c075696310",
+  "series": "0544b2e4e0e866b981848cef6cc0ac3b320ff4704310899ee4fd67d2e7bcb27f",
+  "repeats": "b5eff0f4530543c8902ed595118e97076fc2b88cdfdb7389651c9d4788c94352",
+  "results": [
+    {
+      "calibration": {
+        "run": "L3-1804",
+        "manifest": "6ab1bb7427de80cc02afb685a51916252eeb505e809931b1df8eaef32314a904",
+        "receivers": [
+          0,
+          1279
+        ],
+        "active": "86430966d1bdbca9b6660fcb5a991511fbd424d87634d3d5781a27245027c161",
+        "writes": 220
+      },
+      "fit": {
+        "coefficients": 46,
+        "least": 0.8161446402404596,
+        "error": 5.241947322693489e-05,
+        "asymmetry": 4.3777621378804366e-06
+      },
+      "taps": [
+        1.0,
+        -1.2365640526845367,
+        1.0
+      ],
+      "short": {
+        "quiet": null,
+        "disabled": 96,
+        "background": 2641.026155543783,
+        "crests": [
+          86,
+          94,
+          96,
+          96,
+          96
+        ]
+      },
+      "full": {
+        "quiet": null,
+        "disabled": null,
+        "background": 189.8608971836511,
+        "crests": [
+          86,
+          94,
+          104,
+          112,
+          120
+        ],
+        "answers": [
+          {
+            "home": 15,
+            "ages": [
+              77,
+              82,
+              87
+            ],
+            "picks": [
+              {
+                "opening": 83,
+                "edge": [
+                  415,
+                  408
+                ],
+                "margin": 11774.465567396466,
+                "error": 0.0006406406591467763,
+                "correct": true
+              },
+              {
+                "opening": 83,
+                "edge": [
+                  415,
+                  408
+                ],
+                "margin": 123504.90819069491,
+                "error": 0.0009912857340275757,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 62,
+            "ages": [
+              77,
+              86,
+              95
+            ],
+            "picks": [
+              {
+                "opening": 87,
+                "edge": [
+                  589,
+                  588
+                ],
+                "margin": 988.9397234422933,
+                "error": 0.0022171148653286807,
+                "correct": true
+              },
+              {
+                "opening": 87,
+                "edge": [
+                  589,
+                  588
+                ],
+                "margin": 39265.408531240115,
+                "error": 0.002849140198638766,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 52,
+            "ages": [
+              77,
+              91,
+              105
+            ],
+            "picks": [
+              {
+                "opening": 92,
+                "edge": [
+                  357,
+                  356
+                ],
+                "margin": 464.7752532394537,
+                "error": 0.006471978820962004,
+                "correct": true
+              },
+              {
+                "opening": 92,
+                "edge": [
+                  357,
+                  356
+                ],
+                "margin": 14850.409847348468,
+                "error": 0.005623248204843985,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 432,
+            "ages": [
+              77,
+              95,
+              113
+            ],
+            "picks": [
+              {
+                "opening": 96,
+                "edge": [
+                  359,
+                  358
+                ],
+                "margin": 228.22860620442893,
+                "error": 0.007790142802094133,
+                "correct": true
+              },
+              {
+                "opening": 96,
+                "edge": [
+                  359,
+                  358
+                ],
+                "margin": 6940.746496324217,
+                "error": 0.005646269292717536,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 445,
+            "ages": [
+              77,
+              99,
+              121
+            ],
+            "picks": [
+              {
+                "opening": 100,
+                "edge": [
+                  633,
+                  632
+                ],
+                "margin": 12.915846672253565,
+                "error": 0.006966051952308918,
+                "correct": true
+              },
+              {
+                "opening": 100,
+                "edge": [
+                  633,
+                  632
+                ],
+                "margin": 5880.165575058604,
+                "error": 0.006280720788595737,
+                "correct": true
+              }
+            ]
+          }
+        ]
+      },
+      "messages": [
+        {
+          "name": "active",
+          "active": "3e12919b4bcbf2fc4c30784c4f860d35c8068d57d33c8ae37f4f5126e9a385f6",
+          "writes": 195,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 17.724364888876153,
+            "threshold": 20905.910307995557,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 28.21309165889113,
+            "threshold": 326.6548485624306,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "muted",
+          "active": "a290bd73815af98f22a4b64836dd07520e2d4eff542749eedf4d020324c01964",
+          "writes": 195,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 17.724364888876153,
+            "threshold": 20905.910307995557,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 28.21309165889113,
+            "threshold": 326.6548485624306,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "6804",
+          "active": "c07b13a43a14f94e6f4006aecdc36b571e787b1833e8bfe8e9bfcedcc213882b",
+          "writes": 191,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 26.980140039639082,
+            "threshold": 20905.910307995557,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 31.00951595908441,
+            "threshold": 326.6548485624306,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "7804",
+          "active": "4c11b5e22f6915fa81e01982d215e33633ff7495d89ce595a47fd5cb0b3da071",
+          "writes": 180,
+          "home": {
+            "hits": [
+              179
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 23.73062472638412,
+            "threshold": 20905.910307995557,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 19.065419149132822,
+            "threshold": 326.6548485624306,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "8804",
+          "active": "4943032e711ab6482b614841e0dde822b6f30ff58c44369120cffb8898bd0cdd",
+          "writes": 88,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 15.930404491623921,
+            "threshold": 20905.910307995557,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 15.323354759671421,
+            "threshold": 326.6548485624306,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "9804",
+          "active": "1d34763d87e673c055ecaa2bdce7ed4f6d47f71baeaaac765440de26ed817c55",
+          "writes": 997,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 469.0365820037696,
+            "threshold": 20905.910307995557,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 195.6256953815248,
+            "threshold": 326.6548485624306,
+            "extras": 444,
+            "first": [
+              542
+            ]
+          }
+        },
+        {
+          "name": "10804",
+          "active": "acbb2c899360560a19a51803e6e89e1ea4e2cca2b272cf496a6e1a7b0484dc48",
+          "writes": 100,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 21.224033641167516,
+            "threshold": 20905.910307995557,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 10.998926359098348,
+            "threshold": 326.6548485624306,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "11804",
+          "active": "2365dfb11fc7831e55e90847b96b493d91ab48741fc17fd9e9864829d3c0e19e",
+          "writes": 166,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 22.413452506071895,
+            "threshold": 20905.910307995557,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 12.987919151681798,
+            "threshold": 326.6548485624306,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "12804",
+          "active": "c03e10acae9e091117f0dc2fcf0352cd3f26ac127b0cb882be8f3cde2c32ce19",
+          "writes": 93,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 20.671228962829225,
+            "threshold": 20905.910307995557,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 11.062941451900093,
+            "threshold": 326.6548485624306,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "13804",
+          "active": "d0a7d1247755d8d27cae4bc630836c8a7e04eec7c43d80ea93bd37e1b0e22807",
+          "writes": 420,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 147.81784639276157,
+            "threshold": 20905.910307995557,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 56.20781826860775,
+            "threshold": 326.6548485624306,
+            "extras": 0,
+            "first": []
+          }
+        }
+      ]
+    },
+    {
+      "calibration": {
+        "run": "L3-2804",
+        "manifest": "65346dd0042db9a2febe284f44158f143359b0a45436953c18113ca72ef23bd5",
+        "receivers": [
+          0,
+          1279
+        ],
+        "active": "c381519863b73842435cb5349fcd70464d0a7fa231333f215979217b4f06f924",
+        "writes": 98
+      },
+      "fit": {
+        "coefficients": 46,
+        "least": 0.5598544944390882,
+        "error": 5.17718628597068e-05,
+        "asymmetry": 5.598504656922909e-06
+      },
+      "taps": [
+        1.0,
+        -1.236562720902937,
+        1.0
+      ],
+      "short": {
+        "quiet": null,
+        "disabled": 146,
+        "background": 887.7476957070539,
+        "crests": [
+          86,
+          94,
+          104,
+          112,
+          120
+        ]
+      },
+      "full": {
+        "quiet": null,
+        "disabled": null,
+        "background": 165.73608610559313,
+        "crests": [
+          86,
+          94,
+          104,
+          112,
+          120
+        ],
+        "answers": [
+          {
+            "home": 15,
+            "ages": [
+              77,
+              82,
+              87
+            ],
+            "picks": [
+              {
+                "opening": 83,
+                "edge": [
+                  415,
+                  408
+                ],
+                "margin": 11789.930014396028,
+                "error": 0.0005800769351626946,
+                "correct": true
+              },
+              {
+                "opening": 83,
+                "edge": [
+                  415,
+                  408
+                ],
+                "margin": 123464.72614053456,
+                "error": 0.0008724176469545803,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 62,
+            "ages": [
+              77,
+              86,
+              95
+            ],
+            "picks": [
+              {
+                "opening": 87,
+                "edge": [
+                  589,
+                  588
+                ],
+                "margin": 1004.6817547628737,
+                "error": 0.002004456424779925,
+                "correct": true
+              },
+              {
+                "opening": 87,
+                "edge": [
+                  589,
+                  588
+                ],
+                "margin": 39294.22508621666,
+                "error": 0.00250794945163368,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 52,
+            "ages": [
+              77,
+              91,
+              105
+            ],
+            "picks": [
+              {
+                "opening": 92,
+                "edge": [
+                  357,
+                  356
+                ],
+                "margin": 473.151054093118,
+                "error": 0.006379315697392272,
+                "correct": true
+              },
+              {
+                "opening": 92,
+                "edge": [
+                  357,
+                  356
+                ],
+                "margin": 14868.941235789824,
+                "error": 0.004881170696507763,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 432,
+            "ages": [
+              77,
+              95,
+              113
+            ],
+            "picks": [
+              {
+                "opening": 96,
+                "edge": [
+                  359,
+                  358
+                ],
+                "margin": 241.40884304694714,
+                "error": 0.007855965401623593,
+                "correct": true
+              },
+              {
+                "opening": 96,
+                "edge": [
+                  359,
+                  358
+                ],
+                "margin": 6959.961416390447,
+                "error": 0.004908097274216347,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 445,
+            "ages": [
+              77,
+              99,
+              121
+            ],
+            "picks": [
+              {
+                "opening": 100,
+                "edge": [
+                  633,
+                  632
+                ],
+                "margin": 14.364821216602635,
+                "error": 0.006390902839656197,
+                "correct": true
+              },
+              {
+                "opening": 100,
+                "edge": [
+                  633,
+                  632
+                ],
+                "margin": 5902.630797291685,
+                "error": 0.0054361309704846405,
+                "correct": true
+              }
+            ]
+          }
+        ]
+      },
+      "messages": [
+        {
+          "name": "active",
+          "active": "3e12919b4bcbf2fc4c30784c4f860d35c8068d57d33c8ae37f4f5126e9a385f6",
+          "writes": 195,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 17.724350771743048,
+            "threshold": 20906.318515141586,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 16.894771974724677,
+            "threshold": 326.6612267990873,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "muted",
+          "active": "a290bd73815af98f22a4b64836dd07520e2d4eff542749eedf4d020324c01964",
+          "writes": 195,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 17.724350771743048,
+            "threshold": 20906.318515141586,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 16.894771974724677,
+            "threshold": 326.6612267990873,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "6804",
+          "active": "c07b13a43a14f94e6f4006aecdc36b571e787b1833e8bfe8e9bfcedcc213882b",
+          "writes": 191,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 26.98006782468292,
+            "threshold": 20906.318515141586,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 22.38134597773842,
+            "threshold": 326.6612267990873,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "7804",
+          "active": "4c11b5e22f6915fa81e01982d215e33633ff7495d89ce595a47fd5cb0b3da071",
+          "writes": 180,
+          "home": {
+            "hits": [
+              179
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 23.73056839477067,
+            "threshold": 20906.318515141586,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 15.45564575937283,
+            "threshold": 326.6612267990873,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "8804",
+          "active": "4943032e711ab6482b614841e0dde822b6f30ff58c44369120cffb8898bd0cdd",
+          "writes": 88,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 15.9303962208731,
+            "threshold": 20906.318515141586,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 15.323341522849645,
+            "threshold": 326.6612267990873,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "9804",
+          "active": "1d34763d87e673c055ecaa2bdce7ed4f6d47f71baeaaac765440de26ed817c55",
+          "writes": 997,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 400.1588492114315,
+            "threshold": 20906.318515141586,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 93.53428789735472,
+            "threshold": 326.6612267990873,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "10804",
+          "active": "acbb2c899360560a19a51803e6e89e1ea4e2cca2b272cf496a6e1a7b0484dc48",
+          "writes": 100,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 21.22400677298554,
+            "threshold": 20906.318515141586,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 10.998915672062001,
+            "threshold": 326.6612267990873,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "11804",
+          "active": "2365dfb11fc7831e55e90847b96b493d91ab48741fc17fd9e9864829d3c0e19e",
+          "writes": 166,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 22.413416060496612,
+            "threshold": 20906.318515141586,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 12.987904594605743,
+            "threshold": 326.6612267990873,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "12804",
+          "active": "c03e10acae9e091117f0dc2fcf0352cd3f26ac127b0cb882be8f3cde2c32ce19",
+          "writes": 93,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 20.67120506736427,
+            "threshold": 20906.318515141586,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 11.062955625169735,
+            "threshold": 326.6612267990873,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "13804",
+          "active": "d0a7d1247755d8d27cae4bc630836c8a7e04eec7c43d80ea93bd37e1b0e22807",
+          "writes": 420,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 128.05601938039763,
+            "threshold": 20906.318515141586,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 29.625541981271,
+            "threshold": 326.6612267990873,
+            "extras": 0,
+            "first": []
+          }
+        }
+      ]
+    },
+    {
+      "calibration": {
+        "run": "L3-3804",
+        "manifest": "291e2af6255aa3e7a275165791ceb5ceaa28a65182a318a1361953bea025af25",
+        "receivers": [
+          0,
+          1279
+        ],
+        "active": "a446096e00a5a45c48c7bebcc9a13fbd7cb560d44b4d26dc4a8b67c35cbcd320",
+        "writes": 167
+      },
+      "fit": {
+        "coefficients": 46,
+        "least": 0.7204786890224368,
+        "error": 5.537024058374692e-05,
+        "asymmetry": 5.699444465434578e-06
+      },
+      "taps": [
+        1.0,
+        -1.236562535142407,
+        1.0
+      ],
+      "short": {
+        "quiet": null,
+        "disabled": 149,
+        "background": 739.4990548454298,
+        "crests": [
+          86,
+          94,
+          104,
+          112,
+          120
+        ]
+      },
+      "full": {
+        "quiet": null,
+        "disabled": null,
+        "background": 227.62961031081795,
+        "crests": [
+          86,
+          94,
+          104,
+          112,
+          120
+        ],
+        "answers": [
+          {
+            "home": 15,
+            "ages": [
+              77,
+              82,
+              87
+            ],
+            "picks": [
+              {
+                "opening": 83,
+                "edge": [
+                  415,
+                  408
+                ],
+                "margin": 11810.212211429627,
+                "error": 0.0006855654347618851,
+                "correct": true
+              },
+              {
+                "opening": 83,
+                "edge": [
+                  415,
+                  408
+                ],
+                "margin": 123464.21948359207,
+                "error": 0.0010618378295930626,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 62,
+            "ages": [
+              77,
+              86,
+              95
+            ],
+            "picks": [
+              {
+                "opening": 87,
+                "edge": [
+                  589,
+                  588
+                ],
+                "margin": 1023.2427017584004,
+                "error": 0.0024361814566046507,
+                "correct": true
+              },
+              {
+                "opening": 87,
+                "edge": [
+                  589,
+                  588
+                ],
+                "margin": 39269.202708963254,
+                "error": 0.003144469459380456,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 52,
+            "ages": [
+              77,
+              91,
+              105
+            ],
+            "picks": [
+              {
+                "opening": 92,
+                "edge": [
+                  357,
+                  356
+                ],
+                "margin": 445.6743438141907,
+                "error": 0.005847642631607719,
+                "correct": true
+              },
+              {
+                "opening": 92,
+                "edge": [
+                  357,
+                  356
+                ],
+                "margin": 14818.42744211371,
+                "error": 0.005926776357538934,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 432,
+            "ages": [
+              77,
+              95,
+              113
+            ],
+            "picks": [
+              {
+                "opening": 96,
+                "edge": [
+                  359,
+                  358
+                ],
+                "margin": 204.52276239446192,
+                "error": 0.006863751749358303,
+                "correct": true
+              },
+              {
+                "opening": 96,
+                "edge": [
+                  359,
+                  358
+                ],
+                "margin": 6976.462549239013,
+                "error": 0.006956068072812104,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 445,
+            "ages": [
+              77,
+              99,
+              121
+            ],
+            "picks": [
+              {
+                "opening": 100,
+                "edge": [
+                  633,
+                  632
+                ],
+                "margin": 0.0077875687804009885,
+                "error": 0.008215787800564884,
+                "correct": true
+              },
+              {
+                "opening": 100,
+                "edge": [
+                  633,
+                  632
+                ],
+                "margin": 5811.379763155367,
+                "error": 0.0066413073586080226,
+                "correct": true
+              }
+            ]
+          }
+        ]
+      },
+      "messages": [
+        {
+          "name": "active",
+          "active": "3e12919b4bcbf2fc4c30784c4f860d35c8068d57d33c8ae37f4f5126e9a385f6",
+          "writes": 195,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 17.724348802636086,
+            "threshold": 20906.18264697334,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 14.174229997476768,
+            "threshold": 326.6591038589584,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "muted",
+          "active": "a290bd73815af98f22a4b64836dd07520e2d4eff542749eedf4d020324c01964",
+          "writes": 195,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 17.724348802636086,
+            "threshold": 20906.18264697334,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 14.174229997476768,
+            "threshold": 326.6591038589584,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "6804",
+          "active": "c07b13a43a14f94e6f4006aecdc36b571e787b1833e8bfe8e9bfcedcc213882b",
+          "writes": 191,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 26.98005775194906,
+            "threshold": 20906.18264697334,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 12.912680205968172,
+            "threshold": 326.6591038589584,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "7804",
+          "active": "4c11b5e22f6915fa81e01982d215e33633ff7495d89ce595a47fd5cb0b3da071",
+          "writes": 180,
+          "home": {
+            "hits": [
+              179
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 23.730560537464044,
+            "threshold": 20906.18264697334,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 15.45564858227209,
+            "threshold": 326.6591038589584,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "8804",
+          "active": "4943032e711ab6482b614841e0dde822b6f30ff58c44369120cffb8898bd0cdd",
+          "writes": 88,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 15.930395067246215,
+            "threshold": 20906.18264697334,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 15.323339676541638,
+            "threshold": 326.6591038589584,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "9804",
+          "active": "1d34763d87e673c055ecaa2bdce7ed4f6d47f71baeaaac765440de26ed817c55",
+          "writes": 997,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 474.8923180132406,
+            "threshold": 20906.18264697334,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 118.13040824392624,
+            "threshold": 326.6591038589584,
+            "extras": 428,
+            "first": [
+              554
+            ]
+          }
+        },
+        {
+          "name": "10804",
+          "active": "acbb2c899360560a19a51803e6e89e1ea4e2cca2b272cf496a6e1a7b0484dc48",
+          "writes": 100,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 21.22400302533823,
+            "threshold": 20906.18264697334,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 10.99891418140502,
+            "threshold": 326.6591038589584,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "11804",
+          "active": "2365dfb11fc7831e55e90847b96b493d91ab48741fc17fd9e9864829d3c0e19e",
+          "writes": 166,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 22.41341097696836,
+            "threshold": 20906.18264697334,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 12.987902564145068,
+            "threshold": 326.6591038589584,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "12804",
+          "active": "c03e10acae9e091117f0dc2fcf0352cd3f26ac127b0cb882be8f3cde2c32ce19",
+          "writes": 93,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 20.671201734359634,
+            "threshold": 20906.18264697334,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 11.062957602096043,
+            "threshold": 326.6591038589584,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "13804",
+          "active": "d0a7d1247755d8d27cae4bc630836c8a7e04eec7c43d80ea93bd37e1b0e22807",
+          "writes": 420,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 150.02528602480015,
+            "threshold": 20906.18264697334,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 38.96297434895337,
+            "threshold": 326.6591038589584,
+            "extras": 0,
+            "first": []
+          }
+        }
+      ]
+    },
+    {
+      "calibration": {
+        "run": "L3-41004",
+        "manifest": "6f99a790f2876d3a8f85d8427d2c4399da38e40ea416a3797a7498abb8c8cad7",
+        "receivers": [
+          0,
+          1279
+        ],
+        "active": "054467f9a2332b0a228572dfadd6138a0af510b49afbf52dfefce218c203e047",
+        "writes": 388
+      },
+      "fit": {
+        "coefficients": 46,
+        "least": 1.0978023425342252,
+        "error": 5.700494284434665e-05,
+        "asymmetry": 3.680116455531679e-06
+      },
+      "taps": [
+        1.0,
+        -1.236563546305983,
+        1.0
+      ],
+      "short": {
+        "quiet": null,
+        "disabled": 107,
+        "background": 2053.4573693388957,
+        "crests": [
+          86,
+          94,
+          103,
+          112,
+          107
+        ]
+      },
+      "full": {
+        "quiet": null,
+        "disabled": null,
+        "background": 114.71937080851785,
+        "crests": [
+          86,
+          94,
+          104,
+          112,
+          120
+        ],
+        "answers": [
+          {
+            "home": 15,
+            "ages": [
+              77,
+              82,
+              87
+            ],
+            "picks": [
+              {
+                "opening": 83,
+                "edge": [
+                  415,
+                  408
+                ],
+                "margin": 11789.33022122891,
+                "error": 0.0004285026268778459,
+                "correct": true
+              },
+              {
+                "opening": 83,
+                "edge": [
+                  415,
+                  408
+                ],
+                "margin": 123464.8934206005,
+                "error": 0.0006280559085642913,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 62,
+            "ages": [
+              77,
+              86,
+              95
+            ],
+            "picks": [
+              {
+                "opening": 87,
+                "edge": [
+                  589,
+                  588
+                ],
+                "margin": 1008.4992248465278,
+                "error": 0.0016809085130791847,
+                "correct": true
+              },
+              {
+                "opening": 87,
+                "edge": [
+                  589,
+                  588
+                ],
+                "margin": 39297.294608816366,
+                "error": 0.001873170438875302,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 52,
+            "ages": [
+              77,
+              91,
+              105
+            ],
+            "picks": [
+              {
+                "opening": 92,
+                "edge": [
+                  357,
+                  356
+                ],
+                "margin": 463.77351094545395,
+                "error": 0.0051440887903098954,
+                "correct": true
+              },
+              {
+                "opening": 92,
+                "edge": [
+                  357,
+                  356
+                ],
+                "margin": 14878.347458159304,
+                "error": 0.0035667730151331145,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 432,
+            "ages": [
+              77,
+              95,
+              113
+            ],
+            "picks": [
+              {
+                "opening": 96,
+                "edge": [
+                  359,
+                  358
+                ],
+                "margin": 237.32148937273436,
+                "error": 0.006557125884255111,
+                "correct": true
+              },
+              {
+                "opening": 96,
+                "edge": [
+                  359,
+                  358
+                ],
+                "margin": 6990.162447496254,
+                "error": 0.003519580226427035,
+                "correct": true
+              }
+            ]
+          },
+          {
+            "home": 445,
+            "ages": [
+              77,
+              99,
+              121
+            ],
+            "picks": [
+              {
+                "opening": 100,
+                "edge": [
+                  633,
+                  632
+                ],
+                "margin": 11.64458159531037,
+                "error": 0.005003162436783307,
+                "correct": true
+              },
+              {
+                "opening": 100,
+                "edge": [
+                  633,
+                  632
+                ],
+                "margin": 5920.480865117061,
+                "error": 0.004006743650279802,
+                "correct": true
+              }
+            ]
+          }
+        ]
+      },
+      "messages": [
+        {
+          "name": "active",
+          "active": "3e12919b4bcbf2fc4c30784c4f860d35c8068d57d33c8ae37f4f5126e9a385f6",
+          "writes": 195,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 17.72435952116939,
+            "threshold": 20906.27575155764,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 14.174250550461116,
+            "threshold": 326.66055861808815,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "muted",
+          "active": "a290bd73815af98f22a4b64836dd07520e2d4eff542749eedf4d020324c01964",
+          "writes": 195,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 17.72435952116939,
+            "threshold": 20906.27575155764,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 14.174250550461116,
+            "threshold": 326.66055861808815,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "6804",
+          "active": "c07b13a43a14f94e6f4006aecdc36b571e787b1833e8bfe8e9bfcedcc213882b",
+          "writes": 191,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 26.980112581601134,
+            "threshold": 20906.27575155764,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 13.036804128641506,
+            "threshold": 326.66055861808815,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "7804",
+          "active": "4c11b5e22f6915fa81e01982d215e33633ff7495d89ce595a47fd5cb0b3da071",
+          "writes": 180,
+          "home": {
+            "hits": [
+              179
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 23.73060330760927,
+            "threshold": 20906.27575155764,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 15.455633216182704,
+            "threshold": 326.66055861808815,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "8804",
+          "active": "4943032e711ab6482b614841e0dde822b6f30ff58c44369120cffb8898bd0cdd",
+          "writes": 88,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 15.930401346865917,
+            "threshold": 20906.27575155764,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 15.323349726682025,
+            "threshold": 326.66055861808815,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "9804",
+          "active": "1d34763d87e673c055ecaa2bdce7ed4f6d47f71baeaaac765440de26ed817c55",
+          "writes": 997,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 267.6702379574417,
+            "threshold": 20906.27575155764,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 113.83443911549762,
+            "threshold": 326.66055861808815,
+            "extras": 401,
+            "first": [
+              579
+            ]
+          }
+        },
+        {
+          "name": "10804",
+          "active": "acbb2c899360560a19a51803e6e89e1ea4e2cca2b272cf496a6e1a7b0484dc48",
+          "writes": 100,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 21.224023425174792,
+            "threshold": 20906.27575155764,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 10.998922295604746,
+            "threshold": 326.66055861808815,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "11804",
+          "active": "2365dfb11fc7831e55e90847b96b493d91ab48741fc17fd9e9864829d3c0e19e",
+          "writes": 166,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 22.413438648501174,
+            "threshold": 20906.27575155764,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 12.987913616696844,
+            "threshold": 326.66055861808815,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "12804",
+          "active": "c03e10acae9e091117f0dc2fcf0352cd3f26ac127b0cb882be8f3cde2c32ce19",
+          "writes": 93,
+          "home": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 20.67121987714206,
+            "threshold": 20906.27575155764,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [],
+            "correct": true,
+            "ages": true,
+            "error": 11.06294684095171,
+            "threshold": 326.66055861808815,
+            "extras": 0,
+            "first": []
+          }
+        },
+        {
+          "name": "13804",
+          "active": "d0a7d1247755d8d27cae4bc630836c8a7e04eec7c43d80ea93bd37e1b0e22807",
+          "writes": 420,
+          "home": {
+            "hits": [
+              179,
+              183,
+              187,
+              191,
+              195
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 77.9922563417349,
+            "threshold": 20906.27575155764,
+            "extras": 0,
+            "first": []
+          },
+          "relay": {
+            "hits": [
+              176,
+              180,
+              184,
+              188,
+              192
+            ],
+            "correct": true,
+            "ages": true,
+            "error": 23.048680821286553,
+            "threshold": 326.66055861808815,
+            "extras": 0,
+            "first": []
+          }
+        }
+      ]
+    }
+  ]
+}

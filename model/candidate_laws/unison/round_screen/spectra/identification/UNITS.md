@@ -11,6 +11,9 @@ the single-launch rate predictions stay fixed. These are dynamical
 units of the instrument. A transported proper clock remains open.
 Arc is the reference law. The final law has not been found.
 
+The [separate settlements](STANDARDS.md) test both readings with
+uncertainty in the response.
+
 [Reader](units.py) · [Results](units.json) · [Tests](test_units.py) ·
 [Preparation and replay](IMPULSE.md#replay)
 

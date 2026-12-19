@@ -2,6 +2,8 @@
 
 A [response calculated from two runs with shared noise](spectra/identification/IMPULSE.md) supplies the calibration for [two estimates of the step](spectra/identification/UNITS.md) and [local detection of replies](spectra/identification/RANGING.md). The reference law is Unison Arc. The final law has not been found.
 
+With separate settlements the receivers can [estimate both scales](spectra/identification/STANDARDS.md) and [read the replies](spectra/identification/SINGLE.md). On new Collider records three homes [locate a pulse and recover its age](spectra/identification/BEARINGS.md). A [moving interference pattern](spectra/identification/TURNS.md) fails the proper clock test with a common signal delay. The [uniform response](spectra/identification/RESONANCE.md) remains consistent with the installed pin alone.
+
 **Home 0 and home 15 can compare a low-frequency field, a clock signal and five round trips on one fully settled sphere.** The round wave description has a small joint error over a specified part of their records. The same data leave more than one physical clock possible. The two field channels give conditional predictions at depth. No observer has independently verified that depth or a physical de Sitter geometry.
 
 [Single settlement](records/series/) · [Conditional 3+1 decoder](BULK.md) · [Six settings and two more](CHORDS.md) · [Two clocks](NEIGHBOURS.md) · [What the echoes test](RADAR.md) · [Two field readings](READINGS.md) · [Mathematical limit](CONVERGENCE.md)

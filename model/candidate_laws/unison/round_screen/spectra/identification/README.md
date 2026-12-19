@@ -29,6 +29,28 @@ separately constrain the step. On level 3, home 0 can
 [locate a reply](RANGING.md) among 1,920 edges using its own record
 and compare its clock with the responding home.
 
+With separate settlements the observers can [set both scales](STANDARDS.md)
+including calibration uncertainty. They can also [read the replies](SINGLE.md)
+from one complete calibration launch. A short calibration gives
+false returns in all four trials. The [force comparison](RESONANCE.md)
+finds a restoring response consistent with the pin alone on all six
+reserved launches at levels 2 to 4.
+
+On [eight new Collider settlements](BEARINGS.md) three homes
+identify six launch directions and date undated segments from
+their own local rates. The directions span three axes on a surface.
+The records leave physical depth open.
+
+On [twelve further settlements](TURNS.md), a resolved moving
+interference pattern fails the proper clock comparison on three
+rings under a shared pulse delay. Reversal and a separate pair of
+stations give the same exclusion.
+
+On the [five exchanges with home 15](BUDGET.md), the first
+and last return dates bound a proposed conversion of private
+clock readings to expansion time. The bound depends on which
+signal sets the shortest light travel time.
+
 ## 1 · What enters the comparison
 
 Use all 20 complete spheres of the [no-pulse preparation](../quiet.py).
