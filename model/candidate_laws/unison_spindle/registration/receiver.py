@@ -6,7 +6,6 @@ from pathlib import Path
 
 import numpy as np
 
-from .. import trial_booking as booking
 from . import fresh, predict, split
 
 BOUND = np.sqrt(.5*np.log(10000.))
@@ -65,7 +64,7 @@ def comparisons(d, tags, bits, angles):
 
 
 def report(root):
-    pins = {a:booking.digest(root/a/'manifest.json') for a in fresh.ARMS}
+    pins = json.loads((predict.HERE/'receiver.json').read_bytes())['manifests']
     d, tags, groups = split.sample(root, keys=fresh.RECEIVER_KEYS, manifests=pins)
     keep = tags[:, 1] != 0
     fits = json.loads((predict.HERE/'learned.json').read_bytes())

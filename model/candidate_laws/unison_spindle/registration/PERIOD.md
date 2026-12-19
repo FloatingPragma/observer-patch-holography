@@ -33,6 +33,30 @@ conditional on the selections and decision marks, the residuals
 are independent centred Gaussians. The measurements at the
 source and the two groups have no contacts in common.
 
+### Why the choice of marks leaves the electrical errors free
+
+At a fixed contact condition on the earlier field. The two
+opening errors have the same variance six. Their mean and
+difference have covariance zero and are jointly Gaussian
+under the [reference calibration](../../unison_loom/law.py).
+Only the difference affects the choice. The level cancels
+from the mean opening minus the preceding closing. The
+closing error has variance three and enters no later choice.
+Each such residual thus uses one opening mean and one
+closing error. The next residual uses two new errors.
+The loop noise is separate. Conditional on the opening
+differences and the loop noises, the marks and selection
+are fixed and these residuals remain independent with
+variance six. The alternative variance tests below assume
+the same separation. Feedback from closings into later
+choices would require a new check.
+
+This is a distributional calibration. A saved pseudo-random
+seed gives one reproducible experiment. Neither the seed
+nor the state of its generator enters the reader. These
+residuals measure the noise of the instrument. A stable
+noise law alone cannot establish equal physical durations.
+
 ### Two ways to time an interval
 
 Let \(V\) be the total variance accumulated at each contact

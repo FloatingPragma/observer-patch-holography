@@ -5,7 +5,8 @@ hands in Unison Spindle.** On 270,101 shared signs the common
 angle lies between 0.4847 and 0.5584 radians per active label
 modulo a turn. Allow a different doublet phase on every sign.
 The 101,061 arrivals retaining a vacancy or double also exclude
-stopping. The separate [private seal signs](SEALS.md) on 146 settlements bound
+stopping. The separate [private seal signs](SEALS.md)
+on 146 settlements bound
 a common active angle to 0.4172–0.6566 radians per local report
 modulo a full turn. They also reject stopping without assuming
 one constant rate. The [matched Loom control](../../unison_loom/README.md)
@@ -34,6 +35,10 @@ After calibration on unit loads the two readers predict signs on
 33,233 fresh charged arrivals. The same angles fit both signs of
 charge. The incoming hand's reset count and the receiving home's
 wait differ on 22,379 arrivals. The signs favour the incoming count.
+On [32,208 further charged arrivals](BLIND.md#which-explanations-survive)
+the signs challenge even 849 separate calibrations of the
+receiving wait. A separate setting at each home and wait
+remains possible.
 
 **[Can both stations time the same interval?](STATIONS.md)**
 On 1,258 repeated exchanges each home's history at least

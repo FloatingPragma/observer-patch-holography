@@ -147,6 +147,112 @@ legal service order and evolves the link with the native step.
 Across the four forecasts the largest [probability difference](replay.json)
 from the polynomial reader is below \(3.22\,10^{-10}\).
 
+## Could a different calibration of the receiver explain the signs?
+
+Testing the learned rotations at the receiver's wait leaves
+open whether a different pair of rotations would work there.
+Allow every waiting count its own triplet rate and **any**
+total doublet phase. The rates and phases may differ again
+by charge, number of exchanges and analyser parity. In one
+test even the local report label gets its own calibration.
+A separate comparison groups by wait and exact receiving
+home. In all cases a group uses the same calibration across
+settlements. Keep the recorded port and transfer actions,
+reset and analyser. These hypotheses still carry the triplet
+along its recorded path.
+
+Use [a separate test](receiver.py) fixed at `de3c22fee`
+before making the 48 further paired preparations. Earlier
+exploration on the 33,233 signs informed the
+[design](DESIGN.md#can-an-arbitrary-calibration-of-the-receiving-station-imitate-transport).
+Each home, 0 or 319, can recover the same settings, firing
+masks and signs. Use all exchanged arrivals retaining charge
+through report 48 or settlement. Pool their readings once.
+
+### Remove all the allowed rotations at once
+
+In a group with angles \(x,z\), write the predicted plus
+probability on row \(i\) as
+
+\[
+ p_i=\left|\sum_{j=0}^k a_{ij}e^{-ijx}
+             +c_i e^{-iz}\right|^2.
+\]
+
+Pad coefficients with zeros up to the largest age in the
+group. Subtract \(B_i=\sum_j|a_{ij}|^2+|c_i|^2\).
+The remaining terms are real parts of columns times
+unit phases common to the group. The columns are
+
+\[
+ 2\sum_{j\ge h}\overline{a_{ij}}a_{i,j-h}\quad(h>0),
+ \qquad 2\overline{a_{ij}}c_i\quad(j\ge0).
+\]
+
+Project the frozen incoming forecast minus \(B\) off the real
+and imaginary parts of those columns within each group. Join
+the residuals and normalize the whole vector \(w\) to length
+one. With no remaining direction keep the alternative. Allow
+for an imperfect projection. With \(Z\) the complex columns,
+sum \(\epsilon=\sum_{g,j}|w_g^\top Z_{gj}|\). Every allowed
+calibration satisfies \(w^\top(p-B)\le\epsilon\) by the triangle
+inequality, even after mixing such calibrations.
+
+For the plus indicators \(Y\), take
+\(S=w^\top(Y-B)-\epsilon\). Conditional on the settings,
+the independent binary calibration gives
+\(\Pr(S>t)\le\exp(-2t^2)\) for \(t>0\) under this alternative.
+The columns and weights use no test answers. Take
+\(t=\sqrt{\log(10000)/2}\) and add a numerical margin of
+\(10^{-6}\). This costs 0.001 across five comparisons on
+each of two laws. For the reverse check, group by incoming
+age, charge, exchanges and parity. Aim that contrast at
+the receiving wait instead.
+
+The same bound measures the discrepancy. If the true vector
+of plus probabilities is \(P\), then except at the same
+risk, \(w^\top(Y-P)\le t\). Every allowed \(p\) must then
+satisfy \(\|P-p\|_2\ge S-t\) by Cauchy–Schwarz. Dividing a
+positive lower bound by the square root of the sign count
+gives a lower bound on root mean square probability error.
+
+### Which explanations survive?
+
+Both receivers recover [32,208 charged signs per law](receiver.json).
+The cutoff is 2.146 rounded up. Higher scores challenge
+the listed model.
+
+| Calibration shared within | Groups | Spindle | Loom |
+|---|---:|---:|---:|
+| Receiving wait | 48 | 7.307 | 3.055 |
+| Wait, charge, crossings and parity | 849 | 5.792 | 2.773 |
+| Same four and local report label | 8,387 | 1.917 | 0.768 |
+| Wait and receiving home | 7,054 | 1.512 | −0.046 |
+| Incoming age, charge, crossings and parity | 102 | −0.129 | −0.423 |
+
+**Even with 849 separate calibrations, the receiving wait
+leaves a detectable discrepancy.** On Spindle its root mean
+square error in plus probability is at least 0.0203. On Loom
+the lower bound is 0.0034. The reverse check leaves the
+incoming calibration possible. The two finer receiver models
+also survive. Allowing thousands of groups leaves less power
+to detect a difference. Survival supplies no fitted explanation.
+
+As a check, evaluate the probabilities directly on a grid
+of \(2k+1\) triplet phases for maximum age \(k\) and three
+doublet phases. Their average gives the diagonal power, and
+the centred grid spans all the products by finite Fourier
+inversion. A [second projection](test_receiver.py) on this
+grid agrees with all ten scores within \(4\,10^{-12}\)
+on the archive platform, including the small allowance for
+leakage in the original comparison.
+
+This result concerns what phase information survives a
+transfer. It does not show uninterrupted survival of the
+same hand across resets. Both laws reject the two coarser
+receiver models, so those rejections alone cannot identify
+the extra Spindle turn.
+
 ## Can either angle differ between charge sectors?
 
 Use the separate [two-angle test](split.py) in each of the
@@ -342,4 +448,18 @@ python -B -m "$p.predict" temp/validation
 python -B -m "$p.replay" temp/validation
 python -B -m "$p.split" temp/validation
 python -B -m "$p.crossing" temp/validation
+~~~
+
+For the further receiver comparison use the same standalone
+revision on L2 seeds 474093 through 521093 in steps of 1,000.
+Both manifest digests are checked before reading the signs.
+
+* Spindle `42742fb086bf672daaa0dca8c1e9354fa06b27819c427a64597d7dc18db84deb`
+* Loom `e2702e11ad55d955aca92e5dc89fb786fb572c866fc7b2702f36689c379df67e`
+
+~~~sh
+python -B -m "$p.fresh" temp/receivers "$STANDALONE" --receiver
+python -B -m "$p.receiver" temp/receivers
+python -B -m "$p.test_receiver" temp/receivers
+python -B -m pytest -q -o consider_namespace_packages=true model/candidate_laws/unison_spindle/registration/test_receiver.py
 ~~~
