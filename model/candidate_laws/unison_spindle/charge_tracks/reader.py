@@ -7,7 +7,7 @@ from ...unison_loom import reader
 from .. import clock, clock_trial
 from ..registration import fresh, predict
 from ..reunion_clocks import report
-from . import detector
+from . import detector, unsigned
 
 LIMIT = np.log(12/.001)
 
@@ -62,11 +62,15 @@ def arrivals(info, tape, h, alt, tracks):
     return output
 
 
-def panel(record):
+def panel(record, *, unsigned_control=False):
     key, info, tape, h, alt = record
     if info['passes'] < detector.START:
         return key, None
+    if unsigned_control:
+        control = unsigned.replay(info, tape)
     tracks, fields = detector.read(info, tape)
+    if unsigned_control:
+        unsigned.check(control, tracks, fields)
     signs = arrivals(info, tape, h, alt, tracks) if tracks else []
     return key, [dict(home=p.origin, sign=p.sign, reason=p.reason, end=p.end,
                       moves=len(p.moves), hand=g, **f)

@@ -1,0 +1,133 @@
+{
+  "calibration": "d0a48ef63ed2ce49d41f311232a2b9c1ce58aed65ebd75d464e6ebb0d2ea2ff6",
+  "collider": "2e4aca55f721b4684cfa2fa7ae160d0feff015e3",
+  "manifests": {
+    "spindle": "c9d812d5cfb2178f20f23eff26789a62e6deeb46d7e86a8f9b06cd038cb11f38",
+    "loom": "c5b0ca7348a863dcd385e27836607115b272f7594873b3887fa11b5f4abd98e2"
+  },
+  "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
+  "field": {
+    "limit": 0.4085389826536349,
+    "tests": 22,
+    "cutoff": 8.699514748210191,
+    "eight": {
+      "missing": 1183,
+      "selected": 0,
+      "too_noisy": 889,
+      "expected_upper": 0.0009288036332637079,
+      "selected_upper": 0.0,
+      "uncalled": 0,
+      "calls": [],
+      "disagreements": 0,
+      "separate": 0,
+      "endings": {}
+    },
+    "complete": {
+      "missing": 1183,
+      "selected": 11,
+      "too_noisy": 878,
+      "expected_upper": 2.3482179179555,
+      "selected_upper": 1.800025934556258,
+      "uncalled": 9,
+      "calls": [
+        {
+          "key": "L2-1236093",
+          "home": 258,
+          "end": 65,
+          "reason": "cancel",
+          "readings": [
+            {
+              "q": [
+                1.12590015955699,
+                1.4007958603379898
+              ],
+              "se": 0.2641020220828057
+            },
+            {
+              "q": [
+                1.2277578455018578,
+                1.2919567985306006
+              ],
+              "se": 0.3811866865359977
+            },
+            {
+              "q": [
+                0.9875397731092215,
+                1.4341117860339525
+              ],
+              "se": 0.38646053901649247
+            }
+          ],
+          "call": 1,
+          "paired": 0.00010322684675388769,
+          "individual": 0.11669105738364267,
+          "transaction": 1
+        },
+        {
+          "key": "L2-1260093",
+          "home": 311,
+          "end": 75,
+          "reason": "cancel",
+          "readings": [
+            {
+              "q": [
+                1.2852564649466822,
+                1.2138692569116
+              ],
+              "se": 0.24938209518109195
+            },
+            {
+              "q": [
+                0.9850872240155351,
+                1.3152256872821253
+              ],
+              "se": 0.3577410238232458
+            },
+            {
+              "q": [
+                1.6358590523950762,
+                0.9865561801517356
+              ],
+              "se": 0.3731546888431862
+            }
+          ],
+          "call": 1,
+          "paired": 5.9922460276873574e-05,
+          "individual": 0.0901721827171263,
+          "transaction": 1
+        }
+      ],
+      "disagreements": 0,
+      "separate": 0,
+      "endings": {
+        "cancel": 2
+      },
+      "clocks": {
+        "joint": {
+          "tracks": 2,
+          "with_arrival": 2,
+          "arrivals": 86,
+          "different": 71,
+          "spindle": 16.65307446884613,
+          "loom": 10.258135536741445
+        },
+        "vacancy": {
+          "tracks": 0,
+          "with_arrival": 0,
+          "arrivals": 0,
+          "different": 0,
+          "spindle": 0,
+          "loom": 0
+        },
+        "double": {
+          "tracks": 2,
+          "with_arrival": 2,
+          "arrivals": 86,
+          "different": 71,
+          "spindle": 16.65307446884613,
+          "loom": 10.258135536741445
+        }
+      }
+    }
+  }
+}

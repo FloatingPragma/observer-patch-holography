@@ -107,7 +107,7 @@ def test_sources_and_electrical_decisions():
     assert not set(fresh.KEYS).intersection(prior.KEYS+local_turn.KEYS)
     assert result('archive')['sources'] == [trial_booking.digest(archive.HERE/(s+'.json'))
                                             for s in ('archive','repeat')]
-    for name, count in [('original', 12), ('archive', 576), ('repeat', 64)]:
+    for name, count in [('original', 12), ('archive', 576), ('repeat', 64), ('blind', 96)]:
         row = result(name)
         assert row['starts'] == count
         assert row['calibration'] == trial_booking.digest(local_turn.LEARNED)
