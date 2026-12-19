@@ -19,9 +19,9 @@ def compare(info, lab):
     if words.shape != lab.shape:
         raise ValueError("different word list")
     k = words[0, u, (lab[0, u] == v[:, None]).argmax(1)]
-    l = words[0, v, (lab[0, v] == u[:, None]).argmax(1)]
-    np.testing.assert_array_equal(k // 27, l // 9 % 3)
-    even = (k // 27 + l // 27) % 2 == 0
+    second = words[0, v, (lab[0, v] == u[:, None]).argmax(1)]
+    np.testing.assert_array_equal(k // 27, second // 9 % 3)
+    even = (k // 27 + second // 27) % 2 == 0
     starts = words[:, :, 0] // 27
     np.testing.assert_array_equal(starts[1:], words[:-1, :, -1] // 3 % 3)
     unequal = starts[:, u] != starts[:, v]
@@ -33,6 +33,9 @@ def compare(info, lab):
         raise ValueError("bad adjacency")
     safe = [even]
     for r, bad in enumerate(unequal[1:], 1):
+        if not safe[-1].any():
+            safe.extend([safe[-1]] * (len(unequal) - r))
+            break
         other = bad.copy()
         for _ in range(r):
             touched = np.zeros(mesh.size, dtype=bool)
