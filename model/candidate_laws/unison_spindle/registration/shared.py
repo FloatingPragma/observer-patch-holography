@@ -23,11 +23,11 @@ def ranges(T):
         yield 'after', slice(T-WIDTH, T)
 
 
-def scores(records, spindle):
+def scores(records, spindle, padding=0.):
     """No suffix. The triplet is one coherent amplitude at the active detector."""
     d = terminal.Panel(records['receiver'], records['age'], records['poly'],
                        np.zeros_like(records['poly']), records['high'], np.zeros(len(records)))
-    p, limits, grid = terminal.reference_and_limits(d, spindle)
+    p, limits, grid = terminal.reference_and_limits(d, spindle, padding)
     stopped = terminal.evidence(p, limits, records['plus'])
     active = terminal.evidence(p, grid, records['plus']) if spindle else None
     return stopped, active

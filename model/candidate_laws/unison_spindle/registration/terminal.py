@@ -61,12 +61,12 @@ def envelope(a, b, c, error):
             np.minimum(1., total+error+1.e-10)**2)
 
 
-def reference_and_limits(d, spindle):
+def reference_and_limits(d, spindle, padding=0.):
     p = forecast(d, spindle)
     c = abs(d.doublet[:, None])
     # Zero active turn, then progressively larger per-pulse perturbations.
     a0, b0 = abs(d.fixed.sum(axis=1))[:, None], abs(d.moving.sum(axis=1))[:, None]
-    stopped = envelope(a0, b0, c, d.age[:, None]*EPS/4)
+    stopped = envelope(a0, b0, c, d.age[:, None]*EPS/4+padding)
     if not spindle:
         # Without a low-frequency splitting every doublet turn can move
         # into the private seal phase. The active triplet is fixed.
@@ -76,7 +76,8 @@ def reference_and_limits(d, spindle):
         shifted = coef*np.exp(-1j*RADIUS*np.arange(coef.shape[1]))
         return abs(np.fft.fft(shifted, n=N, axis=1))
 
-    active = envelope(centres(d.fixed), centres(d.moving), c, d.age[:, None]*RADIUS/4)
+    moving = centres(d.moving) if d.moving.any() else 0.
+    active = envelope(centres(d.fixed), moving, c, d.age[:, None]*RADIUS/4+padding)
     return p, stopped, active
 
 

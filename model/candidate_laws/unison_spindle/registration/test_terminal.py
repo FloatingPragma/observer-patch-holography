@@ -8,7 +8,7 @@ import pytest
 
 from ...unison_loom import seal_clock
 from .. import clock_trial as trial, clock, law
-from . import audit, terminal, shared, hands
+from . import audit, terminal, shared, hands, exchange
 
 
 @pytest.fixture(scope='module')
@@ -123,3 +123,44 @@ def test_shared_angles_and_complete_windows(archive):
         assert data['loom'][group]['log_against_stop'] == 0.
         if group != 'all':
             assert row['kick'][0][0] < 1/3 < row['kick'][0][1]
+
+
+def test_exchanged_hands_have_both_paths_and_disjoint_charge_classes(archive):
+    _, info, tape, h, _, _ = archive
+    data, charge, pad = exchange.paths(info, tape, h)
+    assert np.all(~data['stay'])
+    assert np.all((0 < data['age']) & (data['age'] <= data['write']))
+    assert 0. < pad.max() < .001
+    forward = clock.design(info, tape['lo'][:52]-tape['hi'][:52], h[:52], native=True)
+    other = forward[(~forward['stay']) & (forward['write'] <= 48)]
+    for z in (0., .45, clock.LOW, 4.54):
+        x, y = [clock.amplitude(r, z, .72) for r in (data, other)]
+        assert np.all(abs(x-y) <= pad+1.e-12)
+    masks = exchange.groups(data, charge, True)
+    np.testing.assert_array_equal(masks['vacancy'] | masks['double'], masks['charged'])
+    assert not (masks['early'] & masks['late']).any()
+    assert (data['write'][masks['first']] == 1).all()
+    assert set(charge) == {-1, 0, 1}
+    # Mask all outcomes once more. Neither coefficients nor route tags may move.
+    swapped = exchange.paths(info, tape, -h)
+    for item, new in zip((data, charge, pad), swapped, strict=True):
+        np.testing.assert_array_equal(item, new)
+
+
+def test_exchanged_evidence():
+    data = json.loads((Path(__file__).parent/'exchange.json').read_bytes())
+    assert data['max_amplitude_padding'] < 1.76e-9
+    counts = list(data['counts'].values())
+    assert len(counts) == 146
+    for j, (name, row) in enumerate(data['result'].items()):
+        scores = [v[j] for v in counts if j < len(v)]
+        assert row['signs'] == sum(scores) and row['settlements'] == len(scores)
+        assert row['loom'] == 0.
+        assert row['log_against_stop'] > terminal.THRESHOLD
+        assert len(row['angles']) == 1
+        lo, hi = row['angles'][0]
+        assert 0 < lo < clock.LOW < hi < 2*np.pi
+        if name == 'charged':
+            assert row['signs'] == 101061
+            assert row['rejected_through'] > .1509
+    assert all(v[0] == v[2]+v[3] and v[2] == v[4]+v[5] for v in counts)

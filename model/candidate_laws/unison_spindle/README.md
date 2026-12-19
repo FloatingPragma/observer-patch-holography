@@ -19,6 +19,13 @@ also compares 23,240 receiver seals on five laws. The journal order
 alone leaves both a curved surface and a three-dimensional
 interpretation possible.
 
+**Can observers time charged transfers without calibrating delivery?**
+Homes 0 and 319 can reject a stopped triplet on 101,061 shared
+Spindle signs retaining charge, even with a free doublet phase
+per sign. A separate [comparison of clocks and local meters](registration/README.md)
+finds an active turn in owners' private signs with unknown delivery
+phases. Whole turns and the physical duration remain open.
+
 **How far does an observer's view grow?** On twelve settled L2
 spheres, homes 0 and 319 can verify after delivery that active
 version 24 depends on measurements from all 320 origins. A separate
