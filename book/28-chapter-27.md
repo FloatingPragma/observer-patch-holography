@@ -64,9 +64,9 @@ Two further counts fall out of the same table. The quark pair appears once per c
 
 The fifteen states can be read back without their names. Measure each state's electric charge, its color Casimir and its weak Casimir, and the list sorts itself into six quark-doublet states, three up conjugates, three down conjugates, two lepton-doublet states and one charged-lepton conjugate. Scramble the basis so that unlike sectors are mixed together and the measurements return the same list. The roster is a property of the response, and any observer holding those measurements recovers it.
 
-On the Unison Arc law observers have no such list to read. A unit carries no label and no charge: a home holds a load of zero, one or two, and nothing moves with the units. Each home's private hand has a five-level form that splits three and two, like the three color slots and the two weak slots, and every load change turns it by a move built from the twelve port generators of chapter twenty-six. The twelve ports belong to the architecture of the cell. No reading on the law's records sorts anything observers find into the fifteen states.
+On the Unison Spindle law observers have no such list to read. A home holds a load of zero, one or two, and a unit carries no label. Every unit that crosses a seam adds the same fixed charge, the central dial, to that seam's electric field, and when the spare unit of an odd total crosses, the two homes' hands change places through the seam's link. Each home's private hand has five levels that split three and two, like the three color slots and the two weak slots, and every contact turns it by a move built from the port generators of chapter twenty-six. The twelve ports belong to the architecture of the cell. No reading on the law's records sorts anything observers find into the fifteen states.
 
-Each of the fifteen is one pick of slots. A pick of two slots is one of the ten, a pick of four is one of the five, and the hypercharge it carries is the sum of the tags of the slots it uses. The table above is the list of picks the sums allow. No piece of the Unison Arc law holds that table, and chapter twenty-eight takes up what observers of the law record and what they do not find.
+Each of the fifteen is one pick of slots. A pick of two slots is one of the ten, a pick of four is one of the five, and the hypercharge it carries is the sum of the tags of the slots it uses. The table above is the list of picks the sums allow. No piece of the Unison Spindle law holds that table, and chapter twenty-eight takes up what observers of the law record and what they do not find.
 
 ## Dirac's holes
 
@@ -177,8 +177,8 @@ Every entry on that roster is a set of charges. A charge is an answer: what the 
 
 ## Three copies
 
-So the answer to why three times over is a short one, and it has two halves. Two clauses that are inputs put the count of families between three and five, and the cell offers three directions as a candidate for three. Neither half identifies the families. A unit on the Unison Arc law carries no label at all, and no record of the law tells one family from another. If each family also carries a label that the forces leave alone, the three channels of the settled doublet each become a three-by-three table of strengths, and the group puts no condition on any entry.
+So the answer to why three times over is a short one, and it has two halves. Two clauses that are inputs put the count of families between three and five, and the cell offers three directions as a candidate for three. Neither half identifies the families. A unit on the Unison Spindle law carries no family label, and no record of the law tells one family from another. If each family also carries a label that the forces leave alone, the three channels of the settled doublet each become a three-by-three table of strengths, and the group puts no condition on any entry.
 
-The gauge paper names the comparison that would identify them: three distinct rates read on patterns of different shape, which would separate the role of the families from the three directions of the cell. No reading on the records of the Unison Arc law does that.
+The gauge paper names the comparison that would identify them: three distinct rates read on patterns of different shape, which would separate the role of the families from the three directions of the cell. No reading on the records of the Unison Spindle law does that.
 
 What observers record as a particle, and why it behaves as one at all, is the next chapter's question.
