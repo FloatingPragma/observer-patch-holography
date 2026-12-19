@@ -400,3 +400,151 @@ bound at risk 0.0001 each, 0.001 total. A missing contrast
 cannot reject. Also check that changing the sign answers
 leaves the weights unchanged, and compare the calculation
 with direct rotations at unequal angles in the groups.
+
+## Does a charge carry evidence of a turn while held at one home?
+
+Use the two [matched samples](BLIND.md#reproduce) for a
+follow-up. Their signs have been used in earlier tests.
+Take the active records through report 48 or settlement on
+each sphere. Keep every single crossing with a charge
+retained from the opening through the final read. Start
+at preparation or the latest sharp reset of that hand.
+Require zero or one complete report without firing before
+the transfer report. Remove every case with a meeting of
+equal charges along this path. Check sign and identity by
+following the contacts backwards. Keep the two charges
+distinct. No duration or physical position is assigned to
+a home.
+
+Allow one triplet and one doublet angle during a complete
+report at the same home. Allow two more during the transfer
+report. Each triplet turn precedes the pulses in its report.
+Test the two held angles separately. Allow unknown phases
+on the transfer report in each group of charge and analyser
+parity. For the doublet test these phases are common in
+distribution to held and immediately transferred charges
+within a group. For the triplet test use only held charges.
+Compare the two charges together and each alone on both laws.
+
+For each trial angle project the learned all-age forecast off
+the nuisance columns as in the receiving test. Cover the
+whole circle, bounding variation across angular cells.
+Use a one-sided projection bound at risk 0.0001 per test,
+0.0012 for all twelve. Include zero, both learned angles
+and a known added turn as controls. If all angles survive
+give that result. Rotation of a supplied meter at a fixed
+home still needs a physical interpretation.
+
+On the same held readings, compare the charge at that home
+using the outward electric sums at the closing of the quiet
+report and at the next opening. Use the mean opening so its
+error is independent of the transfer decision under the
+Gaussian calibration. Add the opening inventory relative
+to one. Repeat on homes prepared with one, where that
+correction vanishes. Pool separately by charge, allowing
+for simultaneous neighbours. Give simultaneous two-sided
+bounds at risk 0.001 across the eight means.
+
+For comparison repeat the angle and charge tests separately
+on the 146 earlier calibration settlements. The learned
+directions use unit-load answers, disjoint from the tested
+signs under the independent binary calibration. Both panels
+are follow-ups on previously examined archives. Keep the
+same windows, power limits and all failures.
+
+## Does a hold add more phase to a charged hand than to its partner?
+
+Use the two [matched archives](BLIND.md#reproduce) and the
+[earlier 146 preparations](README.md#which-readings-are-shared).
+This follow-up reuses the same settled L2 histories. Learn a
+new prediction from unit arrivals one report past reset with
+at least two crossings. No single crossing trains this
+prediction. Use the same fit on every test group of its law.
+
+Start at the [charged crossings](HOLD.md) through report 48
+or settlement. Require the unit hand to cross back through
+the same contact, with one crossing in each direction and the
+same opening and closing load on each path. Keep zero or
+one quiet report on either path. Check the two previous
+resets and the charge identification. Keep all four pairs
+of incoming ages. Use both signs at each exchange once.
+
+Estimate a separate total doublet phase in each direction
+and for each of the four pairs. Allow both triplet turns
+to vary independently where present. With the opposite hand's
+age fixed, compare one hold against immediate departure.
+With incoming age fixed, change the receiver's own wait.
+Compare the two incoming effects at each common receiver
+wait to test a phase specific to the charge. Keep vacancy
+and double results separate. Also test a common response
+across the two charge signs.
+
+Use the frozen prediction as the numerator of a likelihood
+bound. Cover all angles modulo a turn. Require simultaneous
+coverage for the eight total phases within each table at
+risk 0.001. Keep disjoint alternatives when subtracting
+them. Test the direction of the count with a separate
+receiver-only prediction and test the fixed prediction itself
+against changes on quiet charged hands. Check what happens
+if the detector can add an offset depending on both charge
+and incoming wait. Verify both histories and sign orders
+against an independent path reader. Keep incomplete
+comparisons and give no species name from this test.
+
+## What survives a different phase at each appointment?
+
+Compare the two directions of one exchange directly. For a
+given pair of reset ages, keep only the difference between
+the total doublet phases constant. Allow any common offset
+per exchange, including one correlated with the settings.
+Calibrate the triplet separately. Use the Spindle and Loom
+triplet settings of the corresponding executables and
+repeat with the triplet angle from the disjoint unit fit.
+State the dependence on either calibration.
+
+Use the full circle. Compare both immediate departures with
+both held to measure a difference of turns. When only one
+hand waits, test the direction of its effect. Use both charge
+signs together and also separately. Allow risk 0.001 across
+the four phase differences within one comparison. Include
+the possible signal from a detector sensitive to the role of
+the hand. Use altered signs on the same settings to check the
+response to a known extra rotation and to shared drift.
+
+As a follow-up, free the triplet rate over its full circle,
+keeping it common to the hands within one age group. Test
+whether the paired signs distinguish one quiet report from
+immediate transfer under both changes together. Allow a
+constant phase difference between the two roles. Use the
+same four groups and account for all separating directions
+used to reject a single candidate rate and difference.
+
+## Can a detector that remembers the wait imitate both turns?
+
+Earlier charged signs suggested a useful contrast with a
+separate calibration at each receiving home. Use a new
+paired L2 panel of 288 starts, seeds 642093 to 929093 by
+thousands. Use both deliveries, to homes 0 and 319. Take
+only [held charges](HOLD.md) with one quiet report followed
+by one crossing through report 48 or settlement. Keep all
+settings, counts and exclusions. Analyse each sign once.
+
+Test a stopped triplet during the quiet report. Let the
+final triplet and total doublet angles vary together, freely
+and separately by directed contact and charge. This allows
+a different calibration from that of the immediate transfers.
+Also report the test with one calibration per destination
+and charge, and the limit with independent angles at every
+reading. Use independent signs conditional on the settings.
+Hold the recorded port operations, link, reset and analyser
+fixed. Test the same hypotheses on matched Loom signs.
+
+Use the earlier Spindle unit-load forecast for both laws.
+Choose all likelihood factors from the settings alone.
+Bound the largest expected product for the whole family of
+allowed angles, including mixtures within each group. Give
+the resulting lower bound on log evidence against stopping,
+including the joint test and each charge separately. Use
+risk 0.001 across the 18 comparisons. Give the range around
+zero covered by the same test, and check the learned angle.
+Keep any equivalent detector explanation explicit.

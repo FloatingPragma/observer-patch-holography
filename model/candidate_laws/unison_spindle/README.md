@@ -19,12 +19,36 @@ also compares 23,240 receiver seals on five laws. The journal order
 alone leaves both a curved surface and a three-dimensional
 interpretation possible.
 
+**[Can finite spacing account for the apparent gap?](spectroscopy/README.md)**
+A prediction from two finer charts with no added gap
+survives checks on 80,424 readings across four angular
+degrees on 48 fresh L2 histories. The round and earlier
+polyhedral fits miss both higher degrees. The comparison
+uses a supplied polarization drive. A separate electric
+test with arbitrary magnetic history resolves different
+impulse gains in the first two bands.
+
 **Can observers time charged transfers without calibrating delivery?**
 Homes 0 and 319 can reject a stopped triplet on 101,061 shared
 Spindle signs retaining charge, even with a free doublet phase
 per sign. A separate [comparison of clocks and local meters](registration/README.md)
 finds an active turn in owners' private signs with unknown delivery
 phases. Whole turns and the physical duration remain open.
+
+**[Does a waiting charge turn before moving?](registration/LOCAL_TURN.md)**
+On 9,007 held charges the triplet leaves evidence of a
+turn even with 1,908 separate transfer calibrations.
+Vacancies alone pass this test. Doubles resolve the turn
+when the calibration is shared at each destination.
+
+**[When can observers read a repeated message?](signal_time/README.md)**
+On 38 L2 histories the far group needs 9 to 22 additional
+reports at a one percent error limit. Changing only that
+limit reverses the apparent shift on two identical sends.
+On L2-520093 all three readers see the delay gap fall from
+20 reports to 12. The [pulse measurements](signal_time/WAVEFORM.md)
+exclude so large a shift in the tested response even with
+free gain. The change in physical range stays open.
 
 **Do local clocks track the growing view?** On
 [1,258 repeated exchanges](registration/STATIONS.md)
