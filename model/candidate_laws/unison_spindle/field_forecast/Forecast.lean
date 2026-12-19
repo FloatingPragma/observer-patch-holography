@@ -48,4 +48,22 @@ unchanged. The full difference of gains is linear in the reading. -/
 theorem reflect (p q x y : F) :
     ((x-p)^2+(y+q)^2)-((x-p)^2+(y-q)^2) = 4*q*y := by grind
 
+/-- A two-component template has an annihilator independent of the
+amplitude. The signed background remains in that direction. -/
+theorem remove_shape (x y p q a : F) :
+    q*(x+a*p)-p*(y+a*q) = q*x-p*y := by grind
+
+variable [LE F] [LT F] [Std.IsLinearOrder F] [Std.LawfulOrderLT F] [OrderedRing F]
+
+/-- In the common null direction the squared sign totals are x and y
+with denominators u and v. Any positive mixture can certify at most
+their larger bound, even if one of the denominators vanishes. -/
+theorem two_shells (x y u v t b : F) (ht : 0 ≤ t)
+    (first : x ≤ b*u) (second : y ≤ b*v) :
+    t*x+y ≤ b*(t*u+v) := by
+  have h := OrderedRing.mul_le_mul_of_nonneg_left first ht
+  have eq : b*(t*u+v) = t*(b*u)+b*v := by grind
+  rw [eq]
+  grind
+
 end Spindle.Forecast

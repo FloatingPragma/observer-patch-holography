@@ -52,7 +52,7 @@ class Design:
     response: np.ndarray
 
     @classmethod
-    def from_chart(cls, chart, d):
+    def from_chart(cls, chart, d, sources=None):
         turn = chart.turn
         ends = np.nonzero(turn.T)[1].reshape(-1, 2)
         adjacency = -turn@turn.T
@@ -60,22 +60,30 @@ class Design:
         dist = shortest_path(csr_matrix(abs(adjacency)), unweighted=True)
         distance = dist[:, ends].min(axis=2)
         paths = (np.linalg.matrix_power(adjacency, d)@turn)*(distance == d)
-        subset = choose(paths, distance, d)
+        if sources is None:
+            subset = choose(paths, distance, d)
+            s = np.flatnonzero(distance[subset].min(axis=0) == d)
+        else:
+            s = sources
+            subset = distance[:, s].min(axis=1) == d
         r = np.flatnonzero(subset)
-        s = np.flatnonzero(distance[r].min(axis=0) == d)
         j = np.flatnonzero(subset[ends].all(axis=1))
         force = -2*turn[np.ix_(r, j)]/abs(turn[r]).sum(axis=1, keepdims=True)
         return cls(d, r, s, j, paths[np.ix_(r, s)], force)
 
-    def contributions(self, z, even, tape):
-        """One column per sign, summed over all times and both ends of each edge."""
-        d = self.distance
-        a, b = WEIGHTS[d]
+    def readings(self, z, even, tape):
         w = np.sin(z[self.sources])*even[self.sources]
         loops = tape['rate'][:12, self.corners, 1::2]@np.array([.4, -.6])
         electric = tape['close'][:12, self.edges].copy()
         electric[:-1] = (electric[:-1]+.5*(tape['lo'][1:12, self.edges]
                                            + tape['hi'][1:12, self.edges]))/2
+        return w, loops, electric
+
+    def contributions(self, z, even, tape):
+        """One column per sign, summed over all times and both ends of each edge."""
+        d = self.distance
+        a, b = WEIGHTS[d]
+        w, loops, electric = self.readings(z, even, tape)
         y = electric@self.response.T
         rows = np.stack((a@loops, b@y, loops[d-1], y[d-1]))
         return (rows@self.kernel)*w

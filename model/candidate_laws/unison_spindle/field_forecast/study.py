@@ -10,7 +10,7 @@ from .. import trial_booking as booking
 from ..paired_signals import standalone
 from ..registration import fresh, split
 from ..two_readings import study as checks
-from . import meters, panel, score, signs
+from . import meters, panel, score, shape, signs
 
 RECEIPT = Path(__file__).with_suffix('.json')
 
@@ -19,11 +19,15 @@ def analyse(root, keys, manifests):
     runs = []
     layouts = {}
     cases = {d: [] for d in signs.WEIGHTS}
+    profiles = ([], [])
     for _, info, tape, _, _ in split.deliveries(root, keys=keys, manifests=manifests):
         if not runs:
             chart = meters.Chart.from_report(info)
             fixed = info['faces']
             layouts = {d: signs.Design.from_chart(chart, d) for d in cases}
+            pair = shape.shells(chart, layouts[2])
+            layouts['inner'] = pair[0]
+            cases['inner'] = []
         if info['faces'] != fixed or info['level'] != 2:
             raise ValueError('changed instrument placement')
         run = meters.Meters.read(info, tape, chart)
@@ -34,6 +38,8 @@ def analyse(root, keys, manifests):
                 for d, layout in layouts.items():
                     count = int(even[layout.sources].sum())
                     cases[d].append((count, layout.contributions(z, even, tape)))
+                for group, layout in zip(profiles, pair, strict=True):
+                    group.append(shape.measure(layout, z, even, tape))
     data = meters.Panel.collect(runs)
     sizes = np.array([len(run.close) for run in runs])
     comparisons = score.scores(data, chart)
@@ -41,7 +47,7 @@ def analyse(root, keys, manifests):
                 for d, layout in layouts.items()}
     return dict(kernel=standalone.KERNEL, manifests=manifests, reports=sizes.tolist(),
                 predicted=int(np.maximum(sizes-3, 0).sum()), scored=len(data.start),
-                signs=distance, **comparisons)
+                signs=distance, shape=shape.report(profiles), **comparisons)
 
 
 def main():
