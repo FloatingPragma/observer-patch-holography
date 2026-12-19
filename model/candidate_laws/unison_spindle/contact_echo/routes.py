@@ -110,7 +110,9 @@ class Circuit:
     def candidates(self, words, flips, *, only=None):
         codes = words[self.ends[0], :, self.slots[0]].T.tolist()
         bits = flips.tolist()
-        for start in STARTS:
+        for start in (STARTS if only is None else (only[0],)):
+            if start < 0:
+                raise ValueError('negative report label')
             if start+1 >= len(codes):
                 continue
             for gate, word in enumerate(codes[start]):

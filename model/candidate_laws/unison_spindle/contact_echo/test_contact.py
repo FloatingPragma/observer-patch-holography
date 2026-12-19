@@ -11,6 +11,16 @@ from .. import clock, clock_trial as trial, law
 from . import audit, meters, opening, rates, routes, timing
 
 
+def test_two_launches_one_exact_reception():
+    from . import shared_arrival
+    for base in (law.HERE, loom.HERE):
+        answer = shared_arrival.resolve(base)
+        assert answer['markers'] == [((127, 1, 16), (186, 11, 12)),
+                                     ((127, 4, 16), (186, 11, 12))]
+        assert answer['meetings'] == 17
+        assert answer['assignments'] == [[0, 1, 1], [0, 1, 1], [1, 1, 1], [1, 0, 0]]
+
+
 def records(base):
     key = 'L2-6093'
     entry = json.loads((base/'manifest.json').read_bytes())[key]

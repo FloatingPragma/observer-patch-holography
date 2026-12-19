@@ -66,4 +66,14 @@ theorem admissible_offset (send receive release back D : F)
     ∃ offset : F, (receive+offset)-send = D ∧ D ≤ back-(release+offset) := by
   exact ⟨send+D-receive, by grind, by grind⟩
 
+/-- Two strict departures ending at the same event cannot both
+have the same travel duration, for any constant clock offsets. -/
+theorem same_arrival (early late arrival x y : F) (h : early < late) :
+    (arrival+y)-(late+x) < (arrival+y)-(early+x) := by grind
+
+/-- A response that requires both decisions cannot be the sum of
+two separate contributions and an offset. -/
+theorem joint_choice (a b c : Int)
+    (h00 : c = 0) (h01 : c+b = 0) (h10 : c+a = 0) : c+a+b ≠ 1 := by omega
+
 end Spindle.ContactEcho

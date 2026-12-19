@@ -13,7 +13,7 @@ def verify(info, tape, words, trip, contact, readings):
     winner[begin, contact] = ~winner[begin, contact]
     actual = words[:, :, 2].astype(int)//3 % 3
     counter = actual.copy()
-    loads = actual[:, begin-1].copy()
+    loads = actual[:, begin-1].copy() if begin else np.array(info['initial_loads'])
     live = direction = None
     path = []
     for t in range(begin, end+1):
