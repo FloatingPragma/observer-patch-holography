@@ -13,6 +13,22 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## Can one interaction change both motion and a clock reading?
+
+In [2,352 controlled L1 trials](source_release/README.md) a single
+electrical transfer changes the field readings at home 12. On the
+[same preparation](source_release/PAIRED.md) we can release a load
+or keep the original hand and read its sign. Both respond to the
+order of the contacts. Combining two outlets gives an apparent
+inward bias for either charge in one calibration. The same source
+cost gives zero excess in another. A gravitational interpretation
+requires an independent clock, range or free-motion prediction.
+
+On three [ordinary L3 histories](blind_release/README.md) a home's
+earlier readings also predict the direction of a first departure.
+The evidence comes from pooling homes. The subset at home 0
+alone is inconclusive.
+
 ## What can a single home predict?
 
 [Observer 3 on L3-1513001](local_signal/FIELD.md) can predict
@@ -24,6 +40,18 @@ small spheres a [prepared reply](local_signal/README.md) changes
 what home 8 records. That response uses an external choice.
 
 ## Can both receivers use one spacetime?
+
+The [four-station observations](signal_clock/TETRA.md) require
+relative drift if every ideal first change is an exact reciprocal
+flight. All hand readings on the ordinary history admit a
+[one-tick ambiguity](signal_clock/RETIME.md). A direct
+[two-station test](signal_clock/DRIFT.md) checks the assumption
+that a common drift also governs the free turn on other preparations.
+On 80 controlled L3 starts the conditional 99.9% interval for
+the relative drift is [−0.5672, 0.6397] ticks. Exact reciprocal
+flight requires one tick. Applying the calibration to the travel
+experiments requires a common response across preparations.
+
 
 On a [fresh random sphere](clock_past/fresh/README.md) receivers
 0 and 1279 agree on 20,632 active hand readings. The

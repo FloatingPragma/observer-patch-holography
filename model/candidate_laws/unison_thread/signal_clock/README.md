@@ -27,6 +27,10 @@ detector delays remain possible. The [surface control](SURFACE.md)
 and [single-observer tests](../local_signal/README.md) show which
 assumptions enter a distance reading.
 
+[Clock sensitivity](RATE.md) · [Exactly indistinguishable rates
+on one history](RETIME.md) · [Direct station comparison](STATION.md)
+· [Two clocks on the same sphere](DRIFT.md)
+
 ## 1 · 2a · 2b. One background, sixteen new settlements
 
 Take the [ordinary L3-1663001 settlement](../clock_past/fresh/README.md)

@@ -6,6 +6,13 @@
 
 ## New measurements
 
+* [One source and two instruments](source_release/REPLAY.md) covers
+  2,352 conditional L1 settlements. [Local forecasts](blind_release/README.md#replay)
+  use three previous ordinary L3 starts.
+* [Clock sensitivity](signal_clock/RATE.md), [equal hand predictions](signal_clock/RETIME.md#replay)
+  and the [32 direct](signal_clock/STATION.md) and
+  [80 simultaneous](signal_clock/DRIFT.md#replay) L3 trials
+  test the relative drift required by exact reciprocal flight.
 * [Dimension, clock and gravity checks](clock_past/REPLAY.md)
   cover one fresh L3 settlement and the earlier deliveries at
   397 and 440 and at 0 and 1279.

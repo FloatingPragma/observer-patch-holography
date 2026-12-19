@@ -253,10 +253,15 @@ $s+0.01\max(0,s)$. Average, then enlarge each end by $1/16$.
 [Exact arithmetic](test_tetra.py) gives a subset of the expanded
 intervals above for every pair. Under those calibrations the same
 Euclidean depth and regular surface conclusions follow. This test
-allows the clocks to run at variable rates. No comparison on these
-spheres yet supplies the bounds. The [first responses](FRONT.md)
+allows the clocks to run at variable rates. The [two-station calibration](DRIFT.md)
+bounds one difference of elapsed intervals under a transfer
+assumption. Individual increments and travel errors remain open. The [first responses](FRONT.md)
 are ideal differences between preparations and can precede
 detection by many ticks.
+
+[Clock sensitivity](RATE.md) · [Exactly indistinguishable rates
+on one history](RETIME.md) · [Direct station comparison](STATION.md)
+· [Two clocks on the same sphere](DRIFT.md)
 
 ## Replay with existing packets
 
