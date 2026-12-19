@@ -3,7 +3,7 @@ import numpy as np
 import pytest
 from scipy.special import erf
 
-from . import two_centres as tc, common_read as common, centre_delay as delay
+from . import two_centres as tc, common_read as common, centre_delay as delay, fractional
 from .test_local_triple import alternate
 from .test_thermal import MANIFEST, compare, saved
 
@@ -157,3 +157,59 @@ def test_common_statistics(runs):
 def test_insufficient_budget():
     with pytest.raises(ValueError, match='impossible'):
         common.extract(np.zeros((1, 12)), [0], [1.])
+
+
+def test_fractional_clocks(runs):
+    """Rebuild the statistic from scalar interpolation and individual meter uses."""
+    out = fractional.report(runs)
+    compare(out, saved('fractional'))
+    for rate, result in zip(fractional.RATES, out, strict=True):
+        for (r, mask), group in zip(delay.split(runs)[1], result['groups'], strict=True):
+            stamps = np.arange(tc.T)
+            light = stamps if rate == 0 else -np.expm1(-rate*stamps)/rate
+            coeff = np.zeros_like(r['y'])
+            measured = 0.
+            count = 0
+            for i, row in zip(np.flatnonzero(mask), group['rows'], strict=True):
+                early = tc.HOMES.index(row['early'])
+                late = 1-early
+                arm = r['design']['round_shift'][i]
+                assert (late-early)*arm >= 0
+                t = stamps[row['first_late']-1:]
+                count += len(t)
+                target = light[t]-abs(arm)
+                assert np.all(target >= 0)
+                x = target if not rate else -np.log1p(-rate*target)/rate
+                steady = t-abs(arm)
+                assert np.max(abs(x-steady)) == pytest.approx(row['drift'], abs=1.e-12)
+                values = r['x'][i]
+                y = values[late, t]-np.interp(x, stamps, values[early])
+                m = r['mu'][i]
+                q = m[late, t]-np.interp(x, stamps, m[early])
+                measured += y@q
+                assert q@q == pytest.approx(row['response'])
+                for j, z, val in zip(t, x, q, strict=True):
+                    coeff[late, j] += val*r['u'][i, late, j]
+                    k = int(z)
+                    coeff[early, k] -= val*(k+1-z)*r['u'][i, early, k]
+                    coeff[early, k+1] -= val*(z-k)*r['u'][i, early, k+1]
+                if rate == fractional.H:
+                    # No interval boundary is crossed on the expanding grid.
+                    # One alternating scalar projection attains the norm bound.
+                    np.testing.assert_array_equal(x.astype(int), steady.astype(int))
+                    d = r['pair'][i, 1, early]-r['pair'][i, 0, early]
+                    f = (-1.)**stamps*np.linalg.norm(d, axis=1)/np.sqrt(12)
+                    D = np.linalg.norm(np.interp(x, stamps, f)-np.interp(steady, stamps, f))
+                    assert D == pytest.approx(row['bound'], abs=1.e-11)
+                    assert (1+erf(D/np.sqrt(8)))/2 == pytest.approx(row['best'])
+            assert count == group['terms']
+            assert measured == pytest.approx(group['observed'])
+            assert np.sum(coeff*r['y']) == pytest.approx(measured)
+            assert 3*np.linalg.norm(coeff)**2 == pytest.approx(group['variance'])
+            pair = r['pair'][-1, r['bits'][-1]]
+            assert np.sum(coeff*pair) == pytest.approx(sum(q['response'] for q in group['rows']))
+            error = r['y']-pair
+            view = np.stack((error[..., 1::2], -error[..., ::2]), axis=-1)
+            assert np.sum(view.reshape(error.shape)*coeff) == pytest.approx(group['rotated'])
+        assert result['terms'] == 1878
+        assert result['best'] < .555

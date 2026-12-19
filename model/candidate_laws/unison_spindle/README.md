@@ -58,6 +58,7 @@ drive could test those rates.
 · [Does the signal take longer as the sphere settles?](SPREAD_TIME.md)
 · [What two receivers measure locally](TWO_CENTRES.md)
 · [How much information can both keep?](COMMON_READ.md)
+· [Do fractional delays reveal growth?](FRACTIONAL.md)
 
 ## 1 · What changes during settlement?
 
@@ -107,6 +108,11 @@ no claim of free control, a measured global covering group or a
 new proof of twelve resolved responses from these signs.
 
 ## 2a · Which clock predicts the measurements?
+
+**A moving hand remembers its origin.** In eight [paired clock tests](CLOCK_TRIAL.md)
+on Spindle and Loom, the receiving wait alone misses a difference in the
+signs on arriving charges. Both laws fail the direct conversion to a
+de Sitter clock under the measured electric bound and its optical assumptions.
 
 The table counts full settlements and the signs in the independent
 transport check through local write 52 or the earlier active stop.
@@ -394,7 +400,7 @@ for part in thermal joint_meter extraction paired partner contact feedback recip
     launch_metric launch_signal launch_origin launch_time launch_radius \
     launch_return return_redshift \
     round_trip relay_turn relay_echo relay_range relay_hand sender_hand relay_period \
-    sky_word spread_time repeated two_centres local_triple common_read
+    sky_word spread_time repeated two_centres local_triple common_read fractional
 do
   python -B -m "$p.$part"
 done

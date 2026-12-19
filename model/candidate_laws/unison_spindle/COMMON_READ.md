@@ -231,6 +231,11 @@ every held direction. No score on these filtered sequences
 can choose among these growth rates. This resolution limit
 holds for this pairing rule and these histories.
 
+The [fractional delay test](FRACTIONAL.md) holds the detector
+fixed and changes the date continuously. Translation still
+fails. Even with perfect earlier calibration the predicted
+drift is less than 0.045 of a period in that comparison.
+
 ## What would establish the geometry?
 
 The [three scalar comparisons](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2093)
