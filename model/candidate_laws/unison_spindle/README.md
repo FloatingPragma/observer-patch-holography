@@ -326,6 +326,18 @@ two sealed arrivals to the angular impulse. Under the comoving
 placement, identifying the oscillator and bulk action fails even
 with a correlated auxiliary and the specified thermal reference.
 
+**What could supply the two readings for depth?** The real
+loop reports distinguish [two powers of the opening contrast](two_readings/README.md)
+as ensemble responses at every corner. The first calibration
+accounts for the contact shared by neighbouring rings. Its
+spatial covariance falls at least exponentially in corner
+steps. At Level 2 the pooled responses are still distinct
+five reports later. The local measurements reject the
+stationary, time-reversal invariant interpretation for two
+even readings with fixed linear calibrations. This test
+allows uneven intervals and a changing common gain.
+A field in a ball needs additional correlations.
+
 ## Which contact did the survey read?
 
 Keep the contact label on blank reports too. The [labelled

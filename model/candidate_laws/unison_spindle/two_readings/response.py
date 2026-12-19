@@ -39,6 +39,8 @@ def circuits(grid):
         raise ValueError('a contact needs two rings')
     adjacency = abs(c)@abs(c).T
     counts = np.diag(adjacency).copy()
+    if not np.isin(counts, [5, 6]).all() or np.any(adjacency-np.diag(counts) > 1):
+        raise ValueError('outside the certified circuit overlaps')
     remote = (adjacency@adjacency > 0) & (adjacency == 0)
     if not remote.any(axis=1).all():
         raise ValueError('missing distance-two sites')
