@@ -10,7 +10,7 @@ from .. import trial_booking as booking
 from ..paired_signals import standalone
 from ..registration import fresh, split
 from ..two_readings import study as checks
-from . import meters, panel, score, shape, signs
+from . import hands, meters, panel, score, shape, signs
 
 RECEIPT = Path(__file__).with_suffix('.json')
 
@@ -20,12 +20,15 @@ def analyse(root, keys, manifests):
     layouts = {}
     cases = {d: [] for d in signs.WEIGHTS}
     profiles = ([], [])
-    for _, info, tape, _, _ in split.deliveries(root, keys=keys, manifests=manifests):
+    observations = {}
+    for _, info, tape, h, control in split.deliveries(root, keys=keys, manifests=manifests):
         if not runs:
             chart = meters.Chart.from_report(info)
             fixed = info['faces']
             layouts = {d: signs.Design.from_chart(chart, d) for d in cases}
             pair = shape.shells(chart, layouts[2])
+            sites = hands.stations(info, pair)
+            observations = {name: [] for name in sites}
             layouts['inner'] = pair[0]
             cases['inner'] = []
         if info['faces'] != fixed or info['level'] != 2:
@@ -40,12 +43,17 @@ def analyse(root, keys, manifests):
                     cases[d].append((count, layout.contributions(z, even, tape)))
                 for group, layout in zip(profiles, pair, strict=True):
                     group.append(shape.measure(layout, z, even, tape))
+                rows = hands.reset_intervals(info, tape, h != 0, sites)
+                for name, data in rows.items():
+                    y = dict(spindle=hands.answers(data, h), loom=hands.answers(data, control))
+                    observations[name].append((data, y))
     data = meters.Panel.collect(runs)
     sizes = np.array([len(run.close) for run in runs])
     comparisons = score.scores(data, chart)
     distance = {str(d): signs.report(layout, cases[d], len(keys))
                 for d, layout in layouts.items()}
-    return dict(kernel=standalone.KERNEL, manifests=manifests, reports=sizes.tolist(),
+    clocks = hands.report(sites, observations) if profiles[0] else None
+    return dict(kernel=standalone.KERNEL, manifests=manifests, reports=sizes.tolist(), clocks=clocks,
                 predicted=int(np.maximum(sizes-3, 0).sum()), scored=len(data.start),
                 signs=distance, shape=shape.report(profiles), **comparisons)
 
