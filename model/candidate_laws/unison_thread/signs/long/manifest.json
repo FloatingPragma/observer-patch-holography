@@ -1,0 +1,37 @@
+{
+ "collider": "1510d6f5e11f963990f80451bf813f30eab4ccac",
+ "kernel": "58d981a28455cb991acc2d999dd9b5616986d671506c8997127ec7b98f4688a2",
+ "selection": "ce50650cc817b08bad9fdae487e7c10a78415cf3bdc67683a1f29d8b42b250d3",
+ "forecast": "8ae6feac5e944029b903785ef2a7dd9b562f64f1850e83d68086c97c1fa92496",
+ "cases": {
+  "even": {
+   "edge": 503,
+   "writes": 93,
+   "seals": [
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 93,
+     "last_receipt": 140,
+     "seal": 141,
+     "active_sha256": "0a4eccb23eda6adfdffe2527827984c382f617da7cf4a2f5f8833bc55e48ae78",
+     "local_sha256": "a177c6d69270c5fd631a60c8c4e5bb5ef619507a044b8a5a325ab48b5427f544"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 93,
+     "last_receipt": 136,
+     "seal": 137,
+     "active_sha256": "0a4eccb23eda6adfdffe2527827984c382f617da7cf4a2f5f8833bc55e48ae78",
+     "local_sha256": "65bf1aff06de80abb24556d66d4ba5b78188ba0b1c7cecb16f2c36059a20c4bb"
+    }
+   ],
+   "files": {
+    "home.json": "ee67f2481a8427a4e3d53e7bd255eb5a938eb12d28f8722720cbaf929010cec7",
+    "pass.npz": "2f984e7d47741ec2ceec44dd22a63cb80571ea0fe391919347ba8c507d3723e9",
+    "versions.npz": "658f85ce5b657a1ef3172e3d2058a90b89f9d08fed4bbd14ab8a26bb21852c51"
+   }
+  }
+ }
+}
