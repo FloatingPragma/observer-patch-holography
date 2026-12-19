@@ -57,6 +57,15 @@ histories. The hands and the other contacts reject a rate
 proportional to the cube root of that count at the tested
 calibration. The comparison leaves changes of distance open.
 
+**What shape must a clock predict for the galaxy pattern?**
+The [paired acoustic distances](SKY_SHAPE.md) require a
+downward bend in radial distance per unit log redshift under
+the flat chart. No single power of the signal path count
+works as a clock under the tested propagation assumptions.
+Two positive curves reproduce all six paired survey means
+with opposite slopes between bins. These are constraints
+on the decoder. Spindle has yet to predict the readings.
+
 **How far does an observer's view grow?** On twelve settled L2
 spheres, homes 0 and 319 can verify after delivery that active
 version 24 depends on measurements from all 320 origins. A separate
