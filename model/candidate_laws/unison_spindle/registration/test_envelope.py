@@ -178,3 +178,40 @@ def test_mutate_both_streams_before_split(monkeypatch):
     monkeypatch.setattr(calibrate, 'records', leaking)
     with pytest.raises((AssertionError, ValueError)):
         extract(h, -h)
+
+
+def test_deposited_decisions_follow_the_design():
+    from hashlib import sha256
+    from . import envelope_book, fresh, predict
+
+    for name in ('pilot', 'replication'):
+        result = json.loads((predict.HERE/f'envelope_{name}.json').read_bytes())
+        replay.check(result, result)  # Reject any nonfinite number.
+        design = {k:v for k, v in result.items() if k not in ('linear', 'scores', 'design_hash')}
+        raw = (json.dumps(design, indent=2, allow_nan=False)+'\n').encode()
+        assert sha256(raw).hexdigest() == result['design_hash']
+        assert design['config'] == env.CONFIG
+        assert design['configuration'] == env.digest(env.CONFIG)
+        assert set(design['designs']) == set(result['scores']) == set(fresh.ARMS)
+        if name == 'pilot':
+            assert design['keys'] == fresh.RECEIVER_KEYS
+            assert design['proceed'] == env.proceed(design['designs'])
+            replay.check(result['linear'], json.loads((predict.HERE/'receiver.json').read_bytes()))
+        else:
+            assert design['keys'] == envelope_book.reservation()
+        assert result['linear']['manifests'] == design['manifests']
+        for arm, models in design['designs'].items():
+            assert set(models) == set(env.NAMES)
+            for key, row in models.items():
+                scores = result['scores'][arm][key]
+                pick = 'fw' if row['fw']['margin'][0] > row['old']['margin'][0] else 'old'
+                assert row['choice'] == pick
+                assert row['distance_lower'] <= row['distance_upper']
+                for label in ('old', 'fw'):
+                    lo, hi = scores[label]
+                    assert 0. <= hi-lo <= .001
+                    assert hi-lo == pytest.approx(row[label]['width'], abs=1.e-10)
+                if name == 'replication':
+                    replay.check(scores['conditional'], replay.conditional(scores[pick], design['signs']))
+                else:
+                    assert 'conditional' not in scores
