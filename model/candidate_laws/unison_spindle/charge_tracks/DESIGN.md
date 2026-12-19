@@ -57,3 +57,38 @@ seeds 1218093 through 1281093 in steps of 1000. Use the same
 standalone Collider for both laws. No electrical sign may
 stand in for a mass, a stable species or a proper duration.
 The final law has not been found.
+
+## 3 · Can the field itself call the sign?
+
+Use the first 64 starts above to diagnose resolution. Keep
+the previous decision on that panel. Freeze a single new
+panel of 96 pairs from L2-1282093 through L2-1377093 in
+steps of 1000. No replacement for missing or short tracks.
+
+Before using either electric level, select paths separately
+on each detector by the three standard errors. Require each
+to be at most \(1/\sqrt{2\log 20}\). At a unit response
+the limiting meter then has at least an even chance of
+clearing its original log advantages in the correct direction.
+Report the product of those chances on both channels in both
+halves, summed over paths, as an upper bound on the expected
+number of six-reading passes in the correct direction under
+the unit model. Keep the unselected paths in the accounting.
+
+Withhold the proposed sign. Test **both directions** on each
+selected path with the six advantages and the larger of the
+two half-window tails above. Multiply the tail by twice the
+number selected across both detectors, allowing 0.001 total
+conditional risk on this panel. Report a secondary check
+using the worst of the four individual half-window tails
+with the same multiplier. Keep ties and wrong calls. Open
+the transaction signs only to score agreement. This tests
+the field given a path, with no search over potential paths
+using that field.
+
+On the complete detector's primary calls, group by the
+field's answer. Test hand transport as in 2b, allowing
+0.001 over the two laws and three groups (log cutoff
+\(\log 6000\)). Give the earlier unfiltered protocol as a
+comparison with its own allowances. No pooled decision
+across protocols, panels or observables.
