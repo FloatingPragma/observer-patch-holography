@@ -214,3 +214,26 @@ change as a separate control and repeat the calculation
 using the alternate forecasts. An exclusion would concern
 the claim that the shifts alone explain every specified
 change, leaving explanations of an average change open.
+
+## Does a change of average delay account for the decision marks?
+
+Follow up the 38 histories on which the average change in decision
+gap was already measured. Test the same mean with each gain free.
+This calculation was developed on the 38. Repeat it separately
+on all qualifying [held-charge bookings](../registration/DESIGN.md#can-a-detector-that-remembers-the-wait-imitate-both-turns).
+Keep both forecast calculations, the joint one percent decision
+bounds, the disclosure, every failed reading and the same seven
+possible lags. If a mark is ambiguous, carry its full interval.
+Use the joint-meter decisions from the standalone forecast as the
+common reference. Report changes under the other calculation.
+
+For each history take the second minus first centroid at far,
+subtract the same difference at near and divide by the source
+interval. Average the results. Use the measured gain and moment,
+with their covariance on overlapping answers, to bound this mean
+by a quadratic function of the measurement means. Use both signs.
+Average the exponential tests for fractions 1 through 15 of 16
+of the positive definiteness limit set by the covariance. Spend
+risk 0.001 across the two directions and two forecast calculations
+within a panel. The separate repeat tests the specified procedure.
+Keep any disagreement between panels.
