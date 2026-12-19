@@ -1,0 +1,733 @@
+{
+ "plan": "c52111afc5fdd339fa5a6029a2d65ca1947eab95f35acd94d1251f7bb7b8c149",
+ "cutoff": 3.8806756879108324,
+ "long_digest": "b537b7c7930e04c5d92b740ccbe51511eab2c59e12231c3d64ddc5dd0d1831d2",
+ "long": [
+  {
+   "h": 1,
+   "weight": "raw",
+   "quiet": false,
+   "count": 4323,
+   "norm": 15033.747798581067,
+   "magnetic": {
+    "contrast": 611.720498199173,
+    "se": 83.73514713600056
+   },
+   "electric": {
+    "contrast": 709.429972086957,
+    "se": 125.30727191969197
+   }
+  },
+  {
+   "h": 1,
+   "weight": "raw",
+   "quiet": true,
+   "count": 4282,
+   "norm": 14874.128240648351,
+   "magnetic": {
+    "contrast": 606.3892873266997,
+    "se": 83.28148661168726
+   },
+   "electric": {
+    "contrast": 723.6255338130537,
+    "se": 125.86811433954945
+   }
+  },
+  {
+   "h": 1,
+   "weight": "centred",
+   "quiet": false,
+   "count": 4323,
+   "norm": 12951.815208393216,
+   "magnetic": {
+    "contrast": 543.8002672067565,
+    "se": 77.02071265943204
+   },
+   "electric": {
+    "contrast": 621.0215653877231,
+    "se": 121.25948445642739
+   }
+  },
+  {
+   "h": 1,
+   "weight": "centred",
+   "quiet": true,
+   "count": 4282,
+   "norm": 12834.762212464315,
+   "magnetic": {
+    "contrast": 539.9319629459366,
+    "se": 76.69028085982492
+   },
+   "electric": {
+    "contrast": 651.2952285252842,
+    "se": 121.96941739215451
+   }
+  },
+  {
+   "h": 4,
+   "weight": "raw",
+   "quiet": false,
+   "count": 4320,
+   "norm": 15031.326215166822,
+   "magnetic": {
+    "contrast": 1829.3891315172395,
+    "se": 299.0779643639706
+   },
+   "electric": {
+    "contrast": 2755.7261290417778,
+    "se": 261.5407506170801
+   }
+  },
+  {
+   "h": 4,
+   "weight": "raw",
+   "quiet": true,
+   "count": 4226,
+   "norm": 14658.073782381824,
+   "magnetic": {
+    "contrast": 1803.22188156617,
+    "se": 294.89526964938386
+   },
+   "electric": {
+    "contrast": 2680.468428356623,
+    "se": 259.0998327678205
+   }
+  },
+  {
+   "h": 4,
+   "weight": "centred",
+   "quiet": false,
+   "count": 4320,
+   "norm": 12947.169476869243,
+   "magnetic": {
+    "contrast": 1632.9579995264414,
+    "se": 271.1654136718783
+   },
+   "electric": {
+    "contrast": 2452.705763131185,
+    "se": 253.94417740666708
+   }
+  },
+  {
+   "h": 4,
+   "weight": "centred",
+   "quiet": true,
+   "count": 4226,
+   "norm": 12655.909512450453,
+   "magnetic": {
+    "contrast": 1611.876727390201,
+    "se": 267.732536187249
+   },
+   "electric": {
+    "contrast": 2382.951188527638,
+    "se": 251.3568309116287
+   }
+  },
+  {
+   "h": 16,
+   "weight": "raw",
+   "quiet": false,
+   "count": 4308,
+   "norm": 14988.991992249896,
+   "magnetic": {
+    "contrast": 2844.7127073990478,
+    "se": 885.1422698428596
+   },
+   "electric": {
+    "contrast": 3388.4056106482008,
+    "se": 275.1099267711183
+   }
+  },
+  {
+   "h": 16,
+   "weight": "raw",
+   "quiet": true,
+   "count": 4100,
+   "norm": 14071.96966842337,
+   "magnetic": {
+    "contrast": 2897.185264342423,
+    "se": 849.423381905231
+   },
+   "electric": {
+    "contrast": 3386.0834534662918,
+    "se": 269.049391834307
+   }
+  },
+  {
+   "h": 16,
+   "weight": "centred",
+   "quiet": false,
+   "count": 4308,
+   "norm": 12925.742140166862,
+   "magnetic": {
+    "contrast": 2557.530586141622,
+    "se": 749.6644844853985
+   },
+   "electric": {
+    "contrast": 2840.6997463292596,
+    "se": 270.12521541664466
+   }
+  },
+  {
+   "h": 16,
+   "weight": "centred",
+   "quiet": true,
+   "count": 4100,
+   "norm": 12257.75078192549,
+   "magnetic": {
+    "contrast": 2566.067831304726,
+    "se": 729.8176384389616
+   },
+   "electric": {
+    "contrast": 2788.545101452889,
+    "se": 263.6279476893515
+   }
+  },
+  {
+   "h": 64,
+   "weight": "raw",
+   "quiet": false,
+   "count": 4260,
+   "norm": 14780.56051560759,
+   "magnetic": {
+    "contrast": 2288.233833670403,
+    "se": 2459.867174452095
+   },
+   "electric": {
+    "contrast": 4352.884442425768,
+    "se": 289.99853236766177
+   }
+  },
+  {
+   "h": 64,
+   "weight": "raw",
+   "quiet": true,
+   "count": 3716,
+   "norm": 12576.308204906298,
+   "magnetic": {
+    "contrast": 2843.4684442729695,
+    "se": 2162.333947817969
+   },
+   "electric": {
+    "contrast": 4020.0948048048467,
+    "se": 271.8244083560796
+   }
+  },
+  {
+   "h": 64,
+   "weight": "centred",
+   "quiet": false,
+   "count": 4260,
+   "norm": 12830.773528242175,
+   "magnetic": {
+    "contrast": 1636.100326237987,
+    "se": 1560.6314869781263
+   },
+   "electric": {
+    "contrast": 3560.485193072599,
+    "se": 283.5721354938266
+   }
+  },
+  {
+   "h": 64,
+   "weight": "centred",
+   "quiet": true,
+   "count": 3716,
+   "norm": 11112.210242304194,
+   "magnetic": {
+    "contrast": 1522.376915507436,
+    "se": 1433.8713802765576
+   },
+   "electric": {
+    "contrast": 3368.10691170453,
+    "se": 264.52090943588297
+   }
+  }
+ ],
+ "short_digest": "d30b4c6d358bd87cd6df896b75ad78e8cae77994a677c033920d5d2284e808e5",
+ "short": [
+  {
+   "h": 1,
+   "weight": "raw",
+   "quiet": false,
+   "count": 449,
+   "norm": 1405.8766299297665,
+   "magnetic": {
+    "contrast": 53.445540153756696,
+    "se": 23.695745457473116
+   },
+   "electric": {
+    "contrast": 70.54130148618204,
+    "se": 40.57308404943563
+   }
+  },
+  {
+   "h": 1,
+   "weight": "raw",
+   "quiet": true,
+   "count": 442,
+   "norm": 1389.5340609306486,
+   "magnetic": {
+    "contrast": 52.726427163889255,
+    "se": 23.611815632745586
+   },
+   "electric": {
+    "contrast": 79.54158174340422,
+    "se": 40.31324583898239
+   }
+  },
+  {
+   "h": 1,
+   "weight": "centred",
+   "quiet": false,
+   "count": 449,
+   "norm": 1083.2780932692951,
+   "magnetic": {
+    "contrast": 62.088095864877936,
+    "se": 22.1521539418944
+   },
+   "electric": {
+    "contrast": 70.87232882610584,
+    "se": 39.24141054198306
+   }
+  },
+  {
+   "h": 1,
+   "weight": "centred",
+   "quiet": true,
+   "count": 442,
+   "norm": 1065.1424197492606,
+   "magnetic": {
+    "contrast": 60.828510593564594,
+    "se": 21.999375276114232
+   },
+   "electric": {
+    "contrast": 80.8621283444184,
+    "se": 39.39709758320338
+   }
+  },
+  {
+   "h": 4,
+   "weight": "raw",
+   "quiet": false,
+   "count": 446,
+   "norm": 1397.19603178223,
+   "magnetic": {
+    "contrast": 63.42043730036252,
+    "se": 80.16544134930415
+   },
+   "electric": {
+    "contrast": 42.67575032536601,
+    "se": 83.53899428917366
+   }
+  },
+  {
+   "h": 4,
+   "weight": "raw",
+   "quiet": true,
+   "count": 431,
+   "norm": 1369.0499636697755,
+   "magnetic": {
+    "contrast": 54.613664129588216,
+    "se": 79.6689271670403
+   },
+   "electric": {
+    "contrast": 61.32302000482966,
+    "se": 82.59979757117708
+   }
+  },
+  {
+   "h": 4,
+   "weight": "centred",
+   "quiet": false,
+   "count": 446,
+   "norm": 1076.7330443530905,
+   "magnetic": {
+    "contrast": 95.45092316434233,
+    "se": 73.92169326265157
+   },
+   "electric": {
+    "contrast": 38.937596086862676,
+    "se": 81.12066921610696
+   }
+  },
+  {
+   "h": 4,
+   "weight": "centred",
+   "quiet": true,
+   "count": 431,
+   "norm": 1041.6519407536064,
+   "magnetic": {
+    "contrast": 80.0344414356296,
+    "se": 72.44617583163642
+   },
+   "electric": {
+    "contrast": 65.59701935890806,
+    "se": 80.47908281633194
+   }
+  },
+  {
+   "h": 16,
+   "weight": "raw",
+   "quiet": false,
+   "count": 434,
+   "norm": 1367.941155893202,
+   "magnetic": {
+    "contrast": -424.87841723256486,
+    "se": 202.0240681146233
+   },
+   "electric": {
+    "contrast": 51.73098509618934,
+    "se": 80.54928963290965
+   }
+  },
+  {
+   "h": 16,
+   "weight": "raw",
+   "quiet": true,
+   "count": 408,
+   "norm": 1325.850063352691,
+   "magnetic": {
+    "contrast": -441.3093164618806,
+    "se": 199.3326048272951
+   },
+   "electric": {
+    "contrast": 77.49476759975232,
+    "se": 79.06113104857548
+   }
+  },
+  {
+   "h": 16,
+   "weight": "centred",
+   "quiet": false,
+   "count": 434,
+   "norm": 1050.840726728115,
+   "magnetic": {
+    "contrast": -224.97264365478847,
+    "se": 169.82434424559594
+   },
+   "electric": {
+    "contrast": 52.647735083488435,
+    "se": 78.0683045017774
+   }
+  },
+  {
+   "h": 16,
+   "weight": "centred",
+   "quiet": true,
+   "count": 408,
+   "norm": 993.5399965868254,
+   "magnetic": {
+    "contrast": -294.2957074497775,
+    "se": 155.794903648296
+   },
+   "electric": {
+    "contrast": 93.10781087654249,
+    "se": 76.7322272278427
+   }
+  },
+  {
+   "h": 64,
+   "weight": "raw",
+   "quiet": false,
+   "count": 386,
+   "norm": 1197.0635354256335,
+   "magnetic": {
+    "contrast": -386.5704729169065,
+    "se": 578.3628221754886
+   },
+   "electric": {
+    "contrast": -22.269424540767144,
+    "se": 74.33540587150497
+   }
+  },
+  {
+   "h": 64,
+   "weight": "raw",
+   "quiet": true,
+   "count": 360,
+   "norm": 1154.9724428851227,
+   "magnetic": {
+    "contrast": -390.3695816691775,
+    "se": 567.8151855644871
+   },
+   "electric": {
+    "contrast": 14.101722624653716,
+    "se": 73.2796966766772
+   }
+  },
+  {
+   "h": 64,
+   "weight": "centred",
+   "quiet": false,
+   "count": 386,
+   "norm": 929.1828133734557,
+   "magnetic": {
+    "contrast": -39.81137491061527,
+    "se": 399.710089228224
+   },
+   "electric": {
+    "contrast": 20.87695649072566,
+    "se": 72.45457458607335
+   }
+  },
+  {
+   "h": 64,
+   "weight": "centred",
+   "quiet": true,
+   "count": 360,
+   "norm": 871.8820832321662,
+   "magnetic": {
+    "contrast": -69.36562116020119,
+    "se": 316.9702109468234
+   },
+   "electric": {
+    "contrast": 51.60393888503515,
+    "se": 70.39559706653334
+   }
+  }
+ ],
+ "held_digest": "b3242a1460dc29018641337cb3be74ef9de99b6ead76ca40131b04e2af35a7c2",
+ "held": [
+  {
+   "h": 1,
+   "weight": "raw",
+   "quiet": false,
+   "count": 1652,
+   "norm": 5812.11695122307,
+   "magnetic": {
+    "contrast": 341.8510413675159,
+    "se": 52.31132349087077
+   },
+   "electric": {
+    "contrast": 336.58077721146617,
+    "se": 78.50157189484091
+   }
+  },
+  {
+   "h": 1,
+   "weight": "raw",
+   "quiet": true,
+   "count": 1627,
+   "norm": 5726.877389526331,
+   "magnetic": {
+    "contrast": 338.7197730834169,
+    "se": 51.88496704305029
+   },
+   "electric": {
+    "contrast": 355.65179606934703,
+    "se": 79.25549461706393
+   }
+  },
+  {
+   "h": 1,
+   "weight": "centred",
+   "quiet": false,
+   "count": 1652,
+   "norm": 4612.580577265118,
+   "magnetic": {
+    "contrast": 311.11649129852697,
+    "se": 45.33551055839911
+   },
+   "electric": {
+    "contrast": 311.76388800290636,
+    "se": 75.763239600467
+   }
+  },
+  {
+   "h": 1,
+   "weight": "centred",
+   "quiet": true,
+   "count": 1627,
+   "norm": 4549.047978943591,
+   "magnetic": {
+    "contrast": 301.433268744875,
+    "se": 44.99073871297111
+   },
+   "electric": {
+    "contrast": 324.07944033876834,
+    "se": 76.45796400626378
+   }
+  },
+  {
+   "h": 4,
+   "weight": "raw",
+   "quiet": false,
+   "count": 1649,
+   "norm": 5789.534265243505,
+   "magnetic": {
+    "contrast": 863.4636555872502,
+    "se": 185.26284196968118
+   },
+   "electric": {
+    "contrast": 839.4139869194441,
+    "se": 168.04331237099288
+   }
+  },
+  {
+   "h": 4,
+   "weight": "raw",
+   "quiet": true,
+   "count": 1587,
+   "norm": 5536.101108606616,
+   "magnetic": {
+    "contrast": 856.4704561334663,
+    "se": 180.07837137926273
+   },
+   "electric": {
+    "contrast": 846.3852984682767,
+    "se": 165.01141542268107
+   }
+  },
+  {
+   "h": 4,
+   "weight": "centred",
+   "quiet": false,
+   "count": 1649,
+   "norm": 4598.922125709389,
+   "magnetic": {
+    "contrast": 786.3126917936271,
+    "se": 155.3747638138614
+   },
+   "electric": {
+    "contrast": 783.0415885861935,
+    "se": 162.78546172351162
+   }
+  },
+  {
+   "h": 4,
+   "weight": "centred",
+   "quiet": true,
+   "count": 1587,
+   "norm": 4405.0063596489945,
+   "magnetic": {
+    "contrast": 758.7905182300727,
+    "se": 151.15827353792176
+   },
+   "electric": {
+    "contrast": 776.773192314773,
+    "se": 159.60106623331697
+   }
+  },
+  {
+   "h": 16,
+   "weight": "raw",
+   "quiet": false,
+   "count": 1637,
+   "norm": 5729.816632795379,
+   "magnetic": {
+    "contrast": 871.2486100688776,
+    "se": 541.5866225533696
+   },
+   "electric": {
+    "contrast": 824.6264432536434,
+    "se": 164.45364125397134
+   }
+  },
+  {
+   "h": 16,
+   "weight": "raw",
+   "quiet": true,
+   "count": 1460,
+   "norm": 5076.770662902927,
+   "magnetic": {
+    "contrast": 985.4315600416967,
+    "se": 505.3402095920584
+   },
+   "electric": {
+    "contrast": 718.2190213673597,
+    "se": 155.36050566659887
+   }
+  },
+  {
+   "h": 16,
+   "weight": "centred",
+   "quiet": false,
+   "count": 1637,
+   "norm": 4562.122302871167,
+   "magnetic": {
+    "contrast": 725.1490925286216,
+    "se": 381.59585812681587
+   },
+   "electric": {
+    "contrast": 714.8527899993503,
+    "se": 160.63795348415184
+   }
+  },
+  {
+   "h": 16,
+   "weight": "centred",
+   "quiet": true,
+   "count": 1460,
+   "norm": 4025.670104814292,
+   "magnetic": {
+    "contrast": 552.768284516102,
+    "se": 352.60020815583835
+   },
+   "electric": {
+    "contrast": 655.4154193155331,
+    "se": 151.66576045740607
+   }
+  },
+  {
+   "h": 64,
+   "weight": "raw",
+   "quiet": false,
+   "count": 1589,
+   "norm": 5598.65624149296,
+   "magnetic": {
+    "contrast": 1957.9432994381868,
+    "se": 1794.8136351492478
+   },
+   "electric": {
+    "contrast": 876.1101581250016,
+    "se": 169.94684344033024
+   }
+  },
+  {
+   "h": 64,
+   "weight": "raw",
+   "quiet": true,
+   "count": 1261,
+   "norm": 4395.514209988394,
+   "magnetic": {
+    "contrast": 2804.308818416682,
+    "se": 1576.5459846029646
+   },
+   "electric": {
+    "contrast": 638.0203288254044,
+    "se": 149.83478205103629
+   }
+  },
+  {
+   "h": 64,
+   "weight": "centred",
+   "quiet": false,
+   "count": 1589,
+   "norm": 4445.4791303367765,
+   "magnetic": {
+    "contrast": 1863.4552887530645,
+    "se": 901.7906283209039
+   },
+   "electric": {
+    "contrast": 678.6289964908425,
+    "se": 164.9369637495261
+   }
+  },
+  {
+   "h": 64,
+   "weight": "centred",
+   "quiet": true,
+   "count": 1261,
+   "norm": 3458.4047456714497,
+   "magnetic": {
+    "contrast": 1322.86283683888,
+    "se": 721.8079110172822
+   },
+   "electric": {
+    "contrast": 486.1560036682296,
+    "se": 144.5949805645055
+   }
+  }
+ ]
+}

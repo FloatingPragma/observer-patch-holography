@@ -28,6 +28,15 @@ are tests on actual deliveries.
 
 ### Can one receiver predict the field?
 
+**Before survey delivery**, home 0 can use [just four of its own
+preceding writes](propagation/HOME.md) to predict part of the
+next four. On a fresh sphere both instruments favour this rule
+over zero across 4,060 overlapping windows and in the subset
+of 3,627 quiet windows. [Two local directions](propagation/AXES.md)
+are resolved by both instruments in the full comparison.
+A third spatial direction and gravitational coupling remain
+open.
+
 On [one new complete sphere](propagation/LOCAL.md), receiver 0
 replays 1,588 predictions in order after its seal. Earlier turns,
 closing meters and transfers improve on imaginary history alone.

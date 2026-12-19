@@ -24,7 +24,8 @@ Counts of executions are separate from counts of independent starts.
 | [Held sphere](circulation/level3/manifest.json) | 1 | 4,388 | Ordinary neutral L3 start, no offer selection |
 | [Fresh L3](circulation/level3_repeat/manifest.json) | 1 | 514 | Same three tests on a second neutral start |
 | [Held phase test](propagation/held_l3/manifest.json) | 1 | 1,717 | Fresh ordinary L3 with the local predictor fixed |
-| **Total** | **252** | **27,249** | Includes Spindle comparisons and repeated starts |
+| [Home 0 forecast](propagation/before_l3/manifest.json) | 1 | 4,128 | Fresh ordinary L3, four local writes ahead |
+| **Total** | **253** | **31,377** | Includes Spindle comparisons and repeated starts |
 
 ## What the receiver sees
 
@@ -229,3 +230,27 @@ For the existing copies set `x=../runs/shuttle-L3-717002`,
 Skip the generation command. All three archives are complete
 settlements. The chronological predictions use a single
 receiver's delivered survey at its seal.
+
+## Replay the single-home comparison
+
+Use the three directories and module prefix from the preceding
+section. The new [archive](propagation/before_l3/manifest.json)
+occupies 256 MiB outside Git. Set `u=../runs/shuttle-L3-1020040`
+for the existing workspace copy and omit the generation step,
+or continue in a fresh folder as follows.
+
+~~~sh
+u="$work/before3"
+python -m "$p.before" ../large-defect-collider "$u"
+python -m "$p.home" "$x" "$y" "$z"
+python -m "$p.audit_home" "$x" "$y" "$z"
+python -m "$p.before" "$u"
+python -m "$p.audit_home" "$u"
+python -m "$p.axes" "$x" "$y" "$z" "$u"
+python -m "$p.test_axes" "$x" "$y" "$z" "$u"
+~~~
+
+The reader extracts the three local channels of home 0.
+The first two audits reconstruct those observations from the
+separate delivery to 1279. The last calculation checks the
+directional comparison in another basis.

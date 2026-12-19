@@ -9,6 +9,12 @@ equation for propagation in the smooth modes fails. The tested
 [three-dimensional ball](RADIAL.md) loses to a surface model
 on the longer of two earlier histories.
 
+A [separate four-write test](HOME.md) uses only home 0's own
+three contacts before any survey arrives. On a fourth complete
+settlement it resolves a forecast on two instruments. A
+[directional test](AXES.md) asks what those local readings
+can distinguish.
+
 ## 1 · Which records enter
 
 Each survey is an ordinary neutral Shuttle settlement on 1,280
