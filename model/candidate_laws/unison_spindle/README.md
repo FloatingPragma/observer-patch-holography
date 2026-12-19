@@ -6,6 +6,10 @@ repetitions of two returns](ordered_clock/README.md), receivers
 legs. Each requires motion. One return has just one whole
 reading. A contact inside that reading shows why the sum of
 complete hand signals cannot assign a time to every meeting.
+A [second analyser](ordered_clock/DETECTOR.md) can distinguish
+motion up to that contact from motion confined to its far
+side. In the other readings a single turn per hand fails
+even with a free choice of when and how far to turn.
 
 **Can receivers recognise a launch from the first report?**
 In [128 paired experiments](source_front/README.md) at Level 2,

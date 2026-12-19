@@ -11,7 +11,9 @@ return contains a single complete hand. Split the return at
 a meeting during that hand and both pieces lose the reading.
 The measurement over the whole interval is positive. Its value
 cannot be the difference of timestamps for every pair of
-meetings. Other clocks and ways of interpolating remain open.
+meetings. A [second analyser](DETECTOR.md) places some of
+the motion by the intervening contact, given its calibration.
+Other clocks and ways of interpolating remain open.
 The final law remains open.
 
 [Plan](PLAN.md) · [Derivation](METHOD.md) · [Results](results.json)
@@ -141,13 +143,14 @@ timestamps matching both zeros would force zero over
 the whole interval, contrary to its positive lower bound.
 
 A clock giving only inequalities can accommodate the
-reading. On this interval one can assign the entire
-required separation before B38 or after it, or split it
+ordinary reading. With this reading alone one can assign
+the entire separation before B38 or after it, or split it
 in any proportion. Both endpoint comparisons are preserved.
 The [finite proof](Ordered.lean) covers the order inequalities
 and the contradiction for equality. Choosing between
-allocations requires a reading within the hand, or a tested
-rule for how it advances across its contacts. The experiment
+allocations requires more information about the hand.
+The [changed analyser](DETECTOR.md) tests the two sides
+of B38 on separate preparations. The experiment
 gives no absolute duration, range or gravitational rate.
 
 ## Replay

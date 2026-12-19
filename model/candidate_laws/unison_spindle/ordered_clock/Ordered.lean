@@ -63,4 +63,11 @@ subintervals works for the one whole-hand inequality. -/
 theorem allocation (x whole part : F) (start : 0 ≤ part) (finish : part ≤ whole) :
     x ≤ x+part ∧ x+part ≤ x+whole ∧ (x+whole)-x = whole := by grind
 
+/-- The detector covector kills every linear combination of the
+triplet after transport and the fixed axis, including rotations
+of any angle about that axis in the calibrated generator. -/
+theorem dark {R : Type} [CommRing R] (a b c x y z u v : R) :
+    (b*z-c*y)*(u*x+v*a) + (c*x-a*z)*(u*y+v*b) + (a*y-b*x)*(u*z+v*c) = 0 := by
+  grind
+
 end Spindle.Ordered
