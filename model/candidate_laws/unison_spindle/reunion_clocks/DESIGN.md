@@ -56,3 +56,48 @@ law. Keep the two rates free in the constant-turn regions.
 A common rate at every reset, the coupling between the
 electrical response and both angles, and the conversion to
 proper duration are distinct hypotheses.
+
+## Can an independent field reading follow the same charge?
+
+### 2a · Test before reading the new contrasts
+
+Use the same 288 Spindle settlements and Loom control, the
+same accepted returns and opening addresses. The electric
+records have already served other tests. The final law has
+not been found.
+
+On each separate report take only the contacts carrying no
+transfer. Omit a contact between two selected addresses.
+Compare the force inferred from the change of electric level
+to the one from the two neighbouring loop readings. Count
+an edge once. Keep the two arms and split the travelling arm
+again by whether the hand stays without a read or crosses.
+Keep the sign of the retained charge for a separate check.
+
+Project both readings on a common guide independent of their
+errors. First use the predicted loop difference from the
+opening contrasts and transactions. Second use opening means
+alone to guide the comparison of closings to loops. Drop
+the last report if there is no following opening. Remove a
+constant per contact and group, pooling the preparations.
+Check the covariance of shared readings. Test stopping and
+give the allowed force multiplier in each group.
+
+### 2b · Compare rates without fixing the gain
+
+Allow a different fixed response per contact across the L2
+preparations. Use products of electric and loop projections
+from the two groups on the same contact to cancel this gain.
+Compare traveller to home, quiet traveller to moving traveller,
+and travelling vacancies to travelling doubles. A common
+conversion from force to impulse per local turn would give
+one for each ratio. Compare with the recorded hand bounds.
+Preserve unbounded ratios and unresolved differences. Use
+joint error at most 0.001 across the new comparisons under
+the conditional Gaussian meter law. Measure the uncertainty
+of each product including the error in both factors.
+
+An interpretation as elapsed duration would require the same
+force calibration per unit time in each comparison. Test the
+consequences of dropping that condition. Neither a conversion
+to seconds nor a particle species is supplied.
