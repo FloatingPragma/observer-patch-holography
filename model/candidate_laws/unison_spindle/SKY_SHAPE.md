@@ -11,11 +11,12 @@ first antipode in the spherical case. Every constant
 power of \(1+z\) fails this test. The result uses no cosmic age,
 absolute ruler length or fitted expansion history.
 
-**The measurements still admit different histories.** Two
-positive smooth profiles below reproduce every paired distance
-at its central value. They give opposite signs of the local
-change at the midpoint of each interval. A reading inside the
-interval can distinguish them.
+**The nearest bin adds a stronger constraint.** Including
+its angle-averaged distance [requires a rise and a fall](#must-the-radial-reading-turn)
+of the radial reading as redshift increases. Two positive
+profiles below reproduce all thirteen measured distances
+at their central values yet give opposite signs of the
+local change at the midpoint of each interval.
 
 This is a constraint from human measurements on proposed
 decoders for Unison Spindle. Spindle has yet to predict the
@@ -248,6 +249,93 @@ propagation law, ruler or spectral response could change the
 conclusion about \(n\). Neither de Sitter nor a matter and
 vacuum model enters the bound.
 
+## Must the radial reading turn?
+
+Yes, under the same three distance rules and one more
+measurement. The nearest bin gives only the angle-averaged
+distance. Its [survey definition](https://arxiv.org/html/2503.14738v2#S2)
+in acoustic units is \(V^3=z_0 M(v)^2 S(v)/(1+z_0)\),
+where \(z_0=0.295\), \(v=\log(1+z_0)\) and \(V=D_V/r_d\).
+Write \(b=\log(1+2.33)\) for the farthest bin. Use
+
+\[
+ B = V\left(\frac{1+z_0}{z_0v^2}\right)^{1/3},
+ \qquad \beta = \left(\frac{\sin v}{v}\right)^{2/3},
+ \qquad C_0=B/\beta .
+\]
+
+Let \(m\) be the minimum of the positive continuous \(S\)
+on \([0,v]\). For any \(0<t\le\min(m,M(b))\), the integrated
+distance at the near bin is at least \(vt\). In the flat and
+hyperbolic charts \(M(v)\ge vt\). On the sphere \(R\ge M(b)\ge t\).
+The sine on the interval from \(vt/R\) to \(\chi(b)/R<\pi\)
+takes its minimum at an endpoint. The farther endpoint gives
+\(M(b)\ge t\). The nearer gives
+\(R\sin(vt/R)\ge t\sin v\) by concavity. Thus even beyond
+the equator \(M(v)\ge t\sin v\). Since \(S(v)\ge t\), the
+volume reading implies \(B\ge\beta t\).
+
+Consequently, if \(M(b)>C_0\) then \(m\le C_0\).
+At an interior bin \(a\), test the minimum of three contrasts
+
+\[
+  S(a)-C_0,\qquad M(b)-C_0,\qquad S(a)-S(b).
+\]
+
+A positive lower bound on that minimum is a lower bound
+on **both** \(S(a)-m\) and \(S(a)-S(b)\).
+[Lean](SkyShape.lean) checks this last elimination for
+rational bounds. A continuous profile has an interior
+maximum between a point attaining the near minimum and
+the far bin. If differentiable, it rises somewhere before
+\(a\) and falls somewhere after \(a\). The peak need not
+be at the measured bin.
+
+### How strong is the evidence?
+
+The rescaled near reading is \(B=32.044\) and
+\(\beta=0.992586\). At \(z=0.934\) the contrasts are
+\(1.836\pm0.497\), \(6.706\pm0.615\) and
+\(5.376\pm0.514\), with one standard error each.
+Use the same Gaussian model and full covariance. Subtract
+3.6 standard errors from each contrast and take the
+minimum. This bounds the minimum of their means. If the
+bound exceeds the true minimum, the particular contrast
+attaining that true minimum has exceeded its own mean by
+more than 3.6 standard errors.
+
+There are five possible interior bins. The chance of any
+such miss is at most \(5\Phi(-3.6)<0.000796\). Only the
+bin at 0.934 gives a positive bound, **0.0469** rounded
+down. Equivalently, test each bin with the largest of
+its three one-sided tails and multiply the smallest of
+those results by five. The adjusted tail is 0.000551.
+This retrospective allowance covers the five centres
+with the near and far endpoints fixed. It is separate
+from the bend tests. The margin is small and the checks
+use overlapping data. Survey systematics, a changing
+ruler or a different propagation rule could matter.
+
+### Which clock would turn this into an acceleration?
+
+The independent variable here is a measured spectral
+shift. Suppose in addition that observers establish a
+common proper time parameter \(\tau\) along the emitting
+family, \(1+z=1/A(\tau)\), and a signal law
+\(d\chi=-c\,d\tau/(r_d A)\) with constant \(c/r_d\).
+For an expanding description with \(\dot A>0\),
+
+\[
+ S = \frac{c}{r_d\dot A},\qquad
+ \frac{dS}{du}=\frac{c\,A\ddot A}{r_d\dot A^3}.
+\]
+
+Under these extra hypotheses the two slopes imply both
+signs of acceleration. No origin of \(\tau\) is needed.
+The observations alone give the turn in the distance
+relation. Establishing those extra hypotheses from
+Spindle instruments remains open.
+
 ## How much of the history is identifiable?
 
 The paired means do not even fix the sign of \(S'\) at the
@@ -278,6 +366,15 @@ are 11.603 and 11.035. This comparison concerns these two
 curves only, with the six paired means held fixed. A survey
 over a broad redshift window would need the response averaged
 over that window.
+
+To match the volume reading too, insert the near bin
+with \(S(v)=B\), \(M(v)=vB\) and set \(S(0)=B\).
+This choice gives the measured \(V\) exactly in the flat
+chart. Apply the same construction to all seven intervals.
+Both profiles remain above 22 and again have opposite
+midpoint slopes in each interval. The test integrates
+each degree-seven piece by four-point Gaussian quadrature
+and recovers all thirteen central values.
 
 The outstanding forward test is for named receivers to
 recover a spectral shift and the angular and radial ruler

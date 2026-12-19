@@ -128,17 +128,83 @@ def test_curvature_alone_cannot_force_a_bend():
                 assert all(row[key] is None or row[key] <= k+1.e-10 for row in rows)
 
 
-def test_same_observations_opposite_intermediate_changes():
+def test_volume_point_forces_a_turn_by_direct_row_number():
+    from math import erfc
+    z, data, cov, _, _ = early_sky.acoustic_data()
+    study = sky_shape.turnover(*sky_shape.readings())
+    saved = json.loads(Path(sky_shape.__file__).with_suffix('.json').read_bytes())['turnover']
+    assert z[0] == study['near'] == .295 and z[-1] == study['far'] == 2.33
+    assert study['family_bound'] == pytest.approx(5*erfc(3.6/np.sqrt(2))/2)
+    assert study['family_bound'] < .001
+    # Cancel the log factors algebraically. Constrain the cap from D_V directly.
+    v = np.eye(len(z))[0]/np.cbrt(z[0]/(1+z[0])*np.sin(np.log1p(z[0]))**2)
+    cap = data@v
+    assert cap == pytest.approx(study['scaled_volume']/study['beta'])
+    root = np.linalg.cholesky(cov)
+    tails = []
+    for i, row, stored in zip([2, 4, 6, 8, 10], study['centres'], saved['centres'], strict=True):
+        assert z[i] == row['z'] == stored['z']
+        a = (1+z[i])*np.eye(len(z))[i]
+        far = (1+z[-2])*np.eye(len(z))[-2]
+        bounds = []
+        p = []
+        for j, k in enumerate([a-v, np.eye(len(z))[-1]-v, a-far]):
+            mean = k@data
+            error = np.linalg.norm(root.T@k)
+            for record in (row, stored):
+                assert record['contrasts'][j] == pytest.approx(mean)
+                assert record['se'][j] == pytest.approx(error)
+            bounds.append(mean-3.6*error)
+            p.append(erfc(mean/(np.sqrt(2)*error))/2)
+        assert row['lower'] == pytest.approx(min(bounds))
+        assert stored['lower'] == pytest.approx(min(bounds))
+        assert row['tail'] == pytest.approx(max(p))
+        assert (min(bounds) > 0) == (z[i] == .934)
+        tails.append(max(p))
+    assert study['adjusted_tail'] == pytest.approx(5*min(tails))
+    assert saved['adjusted_tail'] == pytest.approx(.00055072224455)
+    assert saved['centres'][2]['lower'] == pytest.approx(.046969614945)
+
+
+def test_no_turn_on_monotone_rates_even_beyond_the_spherical_equator():
+    z, _, cov, m, s = sky_shape.readings()
+    near = .295
+    u = np.log1p(np.r_[near, z])
+    for slope in (-10., 0., 10.):
+        rate = 30+slope*u
+        path = 30*u+slope*u*u/2
+        for fn, radius in ((np.sinh, 18.), (np.sin, 18.), (np.sin, 300.), (np.sin, 16.)):
+            if fn == np.sin and radius <= 18:
+                assert np.pi/2 < path[-1]/radius < np.pi
+            transverse = radius*fn(path/radius)
+            data = m.T@transverse[1:]+s.T@(rate[1:]/(1+z)**2)
+            data[0] = np.cbrt(near*transverse[0]**2*rate[0]/(1+near))
+            test = sky_shape.turnover(z, data, cov*1.e-14, m, s)
+            assert all(row['lower'] <= 0 for row in test['centres'])
+            # The near minimum includes the receiver at u=0, where S=30.
+            assert test['scaled_volume']/test['beta'] >= min(30., rate[0], transverse[-1])
+
+
+@pytest.mark.parametrize("include_volume", [False, True])
+def test_same_observations_opposite_intermediate_changes(include_volume):
     z, data, _, m, s = sky_shape.readings()
-    result = sky_shape.profiles(z, m@data, s@data)
-    saved = json.loads(Path(sky_shape.__file__).with_suffix('.json').read_bytes())['profiles']
+    raw = json.loads(Path(sky_shape.__file__).with_suffix('.json').read_bytes())
+    saved = raw['all_bins' if include_volume else 'profiles']
+    transverse, radial = m@data, s@data
+    if include_volume:
+        z = np.r_[.295, z]
+        u = np.log1p(z[0])
+        first = data[0]*np.cbrt((1+z[0])/(z[0]*u*u))
+        transverse = np.r_[u*first, transverse]
+        radial = np.r_[first, radial]
+    result = sky_shape.profiles(z, transverse, radial)
     for k in ('minimum', 'correction', 'tilt', 'mid_slopes'):
         np.testing.assert_allclose(result[k], saved[k])
     between = saved['between']
     assert between['z'] == pytest.approx(1.6728510162)
     np.testing.assert_allclose(between['radial'], [11.602793, 11.035466])
     a = np.r_[0., np.log1p(z)]
-    rates = np.r_[(s@data)[0], s@data]
+    rates = np.r_[radial[0], radial]
     # The polynomial has degree seven. Four nodes integrate it exactly.
     x, w = np.polynomial.legendre.leggauss(4)
     t = np.polynomial.Polynomial([0., 1.])
@@ -157,7 +223,10 @@ def test_same_observations_opposite_intermediate_changes():
             assert y.deriv()(.5)/width == pytest.approx(result['mid_slopes'][side][i])
             assert sign*y.deriv()(.5) > 0
             intervals.append(width*(w@y((1+x)/2))/2)
-        np.testing.assert_allclose(np.cumsum(intervals), m@data, atol=1.e-10, rtol=0.)
+        np.testing.assert_allclose(np.cumsum(intervals), transverse, atol=1.e-10, rtol=0.)
+        if include_volume:
+            v = np.cbrt(z[0]*intervals[0]**2*rates[1]/(1+z[0]))
+            assert v == pytest.approx(data[0])
         point = (np.log1p(between['z'])-a[-2])/(a[-1]-a[-2])
         assert y(point)/(1+between['z']) == pytest.approx(between['radial'][side])
 

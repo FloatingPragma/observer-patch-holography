@@ -51,4 +51,21 @@ theorem eliminate (A J E F ga gb k : Rat)
   have := Rat.mul_le_mul_of_nonneg_left hin hk
   grind
 
+/-- Suppose the scaled volume bound holds for every floor up
+    to the smaller of the near minimum and the far transverse
+    reading. Eliminate that unknown minimum from the two
+    differences. The inputs are in the same acoustic units. -/
+theorem turnover (near far mid width cap gap : Rat) (h : 0 < gap)
+    (bound : ∀ t : Rat, t ≤ near → t ≤ width → t ≤ cap)
+    (left : cap + gap ≤ mid) (radius : cap + gap ≤ width)
+    (right : far + gap ≤ mid) :
+    near + gap ≤ mid ∧ far + gap ≤ mid := by
+  have below : near ≤ width := by
+    by_cases small : near ≤ width
+    · exact small
+    have := bound width (by grind) (by grind)
+    grind
+  have := bound near (by grind) below
+  grind
+
 end Spindle.SkyShape

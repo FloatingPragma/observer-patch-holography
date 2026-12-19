@@ -71,8 +71,9 @@ downward bend in radial distance per unit log redshift under
 all three tested signs of constant spatial curvature.
 No single power of the signal path count
 works as a clock under the tested propagation assumptions.
-Two positive curves reproduce all six paired survey means
-with opposite slopes between bins. These are constraints
+The nearest angle-averaged reading also requires a rise
+and a fall. Two positive curves reproduce all thirteen survey
+means with opposite slopes between bins. These are constraints
 on the decoder. Spindle has yet to predict the readings.
 
 **How far does an observer's view grow?** On twelve settled L2

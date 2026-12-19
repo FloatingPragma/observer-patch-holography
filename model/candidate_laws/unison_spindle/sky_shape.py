@@ -87,6 +87,34 @@ def charts(z, data, cov, m, s):
                 family_bound=float(len(rows)*(1+v)*np.exp(-v)))
 
 
+def turnover(z, data, cov, m, s):
+    """Use one volume distance and the last bin as fixed endpoints for every interior bin."""
+    raw, _, _, _, _ = early_sky.acoustic_data()
+    labels = np.loadtxt(early_sky.BAO/'desi_gaussian_bao_ALL_GCcomb_mean.txt',
+                        usecols=2, dtype=str, skiprows=1)
+    first, = np.flatnonzero(labels == 'DV_over_rs')
+    near = raw[first]
+    u = np.log1p(near)
+    if not 0 < near < z[0] or u >= 1:
+        raise ValueError('volume reading must precede all paired readings')
+    scale = np.cbrt(near*u*u/(1+near))
+    beta = (np.sin(u)/u)**(2/3)
+    b = np.eye(len(raw))[first]/scale
+    cap = b/beta
+    rows = []
+    for i, centre in enumerate(z[:-1]):
+        # A lower bound on the minimum needs one tail per possible centre.
+        a = np.stack((s[i]-cap, m[-1]-cap, s[i]-s[-1]))
+        delta = a@data
+        se = np.sqrt(np.diag(a@cov@a.T))
+        tail = ndtr(-np.min(delta/se))
+        rows.append(dict(z=float(centre), contrasts=delta.tolist(), se=se.tolist(),
+                         tail=float(tail), lower=float(np.min(delta-3.6*se))))
+    return dict(near=float(near), far=float(z[-1]), scaled_volume=float(b@data),
+                beta=float(beta), centres=rows, family_bound=float(len(rows)*ndtr(-3.6)),
+                adjusted_tail=min(1., len(rows)*min(r['tail'] for r in rows)))
+
+
 def profiles(z, transverse, radial):
     """Two positive C² radial profiles consistent with exactly the same paired readings."""
     u = np.r_[0., np.log1p(z)]
@@ -114,9 +142,13 @@ def profiles(z, transverse, radial):
 def report():
     z, d, cov, m, s = readings()
     rows = compare(z, d, cov, m, s)
+    test = turnover(z, d, cov, m, s)
+    rate = test['scaled_volume']
+    first = test['near']
+    all_bins = profiles(np.r_[first, z], np.r_[rate*np.log1p(first), m@d], np.r_[rate, s@d])
     return dict(pairs=rows, family_bound=float(2*len(rows)*ndtr(-4)),
                 charts=charts(z, d, cov, m, s),
-                profiles=profiles(z, m@d, s@d))
+                profiles=profiles(z, m@d, s@d), turnover=test, all_bins=all_bins)
 
 
 if __name__ == '__main__':
