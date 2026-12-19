@@ -1,0 +1,3589 @@
+{
+ "arms": [
+  "spindle",
+  "loom"
+ ],
+ "calibration": "fb21b5380965afabba1f30f47bc359950f7208a0",
+ "pins": {
+  "validation": [
+   "3d0d6611e6936141ac9fa65a62fd4ad0fd46003d53d4e45bb3b2a0484e9615e9",
+   "d59ea125065c284a629c9bc0faecdc261ccfb0e2d9f1b1b8d7c80d6dd81e4439"
+  ],
+  "receivers": [
+   "42742fb086bf672daaa0dca8c1e9354fa06b27819c427a64597d7dc18db84deb",
+   "e2702e11ad55d955aca92e5dc89fb786fb572c866fc7b2702f36689c379df67e"
+  ],
+  "fresh": [
+   "d8e4e47415ddb7027f316b901c6c3793da80dee05be96cf9b97e47ffe25c14a1",
+   "4c55fa997e261e58d8292a86bb419410ae24ace64e9db4fa3e357d69efffe49a"
+  ]
+ },
+ "panels": {
+  "validation": {
+   "cases": {
+    "L2-426093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 28,
+      "signs": 1458,
+      "moves": 1820,
+      "squares": 2990,
+      "histogram": [
+       43,
+       1145,
+       167,
+       81,
+       14,
+       7,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 28,
+      "signs": 1458,
+      "moves": 1820,
+      "squares": 2990,
+      "histogram": [
+       43,
+       1145,
+       167,
+       81,
+       14,
+       7,
+       0,
+       1
+      ]
+     }
+    },
+    "L2-427093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 48,
+      "signs": 1798,
+      "moves": 2210,
+      "squares": 3688,
+      "histogram": [
+       58,
+       1460,
+       147,
+       93,
+       27,
+       10,
+       2,
+       1
+      ]
+     },
+     "active": {
+      "writes": 57,
+      "signs": 1921,
+      "moves": 2362,
+      "squares": 3944,
+      "histogram": [
+       61,
+       1562,
+       156,
+       98,
+       30,
+       11,
+       2,
+       1
+      ]
+     }
+    },
+    "L2-428093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 2311,
+      "moves": 2892,
+      "squares": 4782,
+      "histogram": [
+       55,
+       1836,
+       270,
+       103,
+       34,
+       9,
+       2,
+       2
+      ]
+     },
+     "active": {
+      "writes": 70,
+      "signs": 2938,
+      "moves": 3708,
+      "squares": 6152,
+      "histogram": [
+       56,
+       2339,
+       341,
+       144,
+       42,
+       11,
+       3,
+       2
+      ]
+     }
+    },
+    "L2-429093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1999,
+      "moves": 2490,
+      "squares": 4178,
+      "histogram": [
+       47,
+       1621,
+       188,
+       101,
+       28,
+       10,
+       1,
+       2,
+       1
+      ]
+     },
+     "active": {
+      "writes": 316,
+      "signs": 3314,
+      "moves": 4148,
+      "squares": 6950,
+      "histogram": [
+       50,
+       2735,
+       286,
+       165,
+       54,
+       19,
+       1,
+       3,
+       1
+      ]
+     }
+    },
+    "L2-430093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1989,
+      "moves": 2504,
+      "squares": 4140,
+      "histogram": [
+       49,
+       1577,
+       206,
+       121,
+       29,
+       6,
+       1
+      ]
+     },
+     "active": {
+      "writes": 87,
+      "signs": 2411,
+      "moves": 3024,
+      "squares": 4928,
+      "histogram": [
+       50,
+       1924,
+       261,
+       137,
+       30,
+       7,
+       2
+      ]
+     }
+    },
+    "L2-431093": {
+     "layers": 15,
+     "prefix": {
+      "writes": 48,
+      "signs": 2046,
+      "moves": 2552,
+      "squares": 4272,
+      "histogram": [
+       47,
+       1659,
+       199,
+       88,
+       37,
+       13,
+       3
+      ]
+     },
+     "active": {
+      "writes": 117,
+      "signs": 2673,
+      "moves": 3348,
+      "squares": 5618,
+      "histogram": [
+       49,
+       2184,
+       250,
+       124,
+       43,
+       18,
+       5
+      ]
+     }
+    },
+    "L2-432093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 39,
+      "signs": 1836,
+      "moves": 2252,
+      "squares": 3636,
+      "histogram": [
+       44,
+       1489,
+       196,
+       74,
+       21,
+       9,
+       2,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 39,
+      "signs": 1836,
+      "moves": 2252,
+      "squares": 3636,
+      "histogram": [
+       44,
+       1489,
+       196,
+       74,
+       21,
+       9,
+       2,
+       0,
+       1
+      ]
+     }
+    },
+    "L2-433093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 2388,
+      "moves": 2984,
+      "squares": 4994,
+      "histogram": [
+       58,
+       1923,
+       235,
+       119,
+       36,
+       14,
+       1,
+       2
+      ]
+     },
+     "active": {
+      "writes": 59,
+      "signs": 2758,
+      "moves": 3456,
+      "squares": 5752,
+      "histogram": [
+       58,
+       2225,
+       275,
+       142,
+       40,
+       15,
+       1,
+       2
+      ]
+     }
+    },
+    "L2-434093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 48,
+      "signs": 1918,
+      "moves": 2404,
+      "squares": 3960,
+      "histogram": [
+       38,
+       1543,
+       199,
+       104,
+       22,
+       9,
+       3
+      ]
+     },
+     "active": {
+      "writes": 103,
+      "signs": 3284,
+      "moves": 4142,
+      "squares": 6826,
+      "histogram": [
+       39,
+       2679,
+       324,
+       175,
+       48,
+       16,
+       3
+      ]
+     }
+    },
+    "L2-435093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 40,
+      "signs": 1560,
+      "moves": 1916,
+      "squares": 3120,
+      "histogram": [
+       40,
+       1267,
+       157,
+       62,
+       23,
+       10,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 40,
+      "signs": 1560,
+      "moves": 1916,
+      "squares": 3120,
+      "histogram": [
+       40,
+       1267,
+       157,
+       62,
+       23,
+       10,
+       0,
+       1
+      ]
+     }
+    },
+    "L2-436093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 29,
+      "signs": 1729,
+      "moves": 2128,
+      "squares": 3434,
+      "histogram": [
+       55,
+       1365,
+       206,
+       71,
+       24,
+       6,
+       2
+      ]
+     },
+     "active": {
+      "writes": 29,
+      "signs": 1729,
+      "moves": 2128,
+      "squares": 3434,
+      "histogram": [
+       55,
+       1365,
+       206,
+       71,
+       24,
+       6,
+       2
+      ]
+     }
+    },
+    "L2-437093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 19,
+      "signs": 1538,
+      "moves": 1892,
+      "squares": 3040,
+      "histogram": [
+       44,
+       1232,
+       158,
+       80,
+       16,
+       8
+      ]
+     },
+     "active": {
+      "writes": 19,
+      "signs": 1538,
+      "moves": 1892,
+      "squares": 3040,
+      "histogram": [
+       44,
+       1232,
+       158,
+       80,
+       16,
+       8
+      ]
+     }
+    },
+    "L2-438093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 1595,
+      "moves": 1960,
+      "squares": 3152,
+      "histogram": [
+       43,
+       1288,
+       152,
+       90,
+       14,
+       6,
+       2
+      ]
+     },
+     "active": {
+      "writes": 74,
+      "signs": 2084,
+      "moves": 2570,
+      "squares": 4126,
+      "histogram": [
+       45,
+       1697,
+       196,
+       115,
+       22,
+       6,
+       3
+      ]
+     }
+    },
+    "L2-439093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 1308,
+      "moves": 1614,
+      "squares": 2714,
+      "histogram": [
+       49,
+       1042,
+       122,
+       64,
+       21,
+       8,
+       2
+      ]
+     },
+     "active": {
+      "writes": 175,
+      "signs": 2508,
+      "moves": 3130,
+      "squares": 5244,
+      "histogram": [
+       51,
+       2061,
+       200,
+       138,
+       38,
+       17,
+       3
+      ]
+     }
+    },
+    "L2-440093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 2688,
+      "moves": 3372,
+      "squares": 5546,
+      "histogram": [
+       32,
+       2200,
+       271,
+       140,
+       21,
+       18,
+       6
+      ]
+     },
+     "active": {
+      "writes": 55,
+      "signs": 3022,
+      "moves": 3800,
+      "squares": 6298,
+      "histogram": [
+       34,
+       2482,
+       290,
+       160,
+       29,
+       20,
+       7
+      ]
+     }
+    },
+    "L2-441093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1465,
+      "moves": 1794,
+      "squares": 2896,
+      "histogram": [
+       39,
+       1196,
+       126,
+       79,
+       18,
+       5,
+       2
+      ]
+     },
+     "active": {
+      "writes": 57,
+      "signs": 1568,
+      "moves": 1922,
+      "squares": 3088,
+      "histogram": [
+       39,
+       1281,
+       137,
+       86,
+       18,
+       5,
+       2
+      ]
+     }
+    },
+    "L2-442093": {
+     "layers": 10,
+     "prefix": {
+      "writes": 48,
+      "signs": 2263,
+      "moves": 2816,
+      "squares": 4566,
+      "histogram": [
+       46,
+       1832,
+       222,
+       122,
+       32,
+       8,
+       1
+      ]
+     },
+     "active": {
+      "writes": 106,
+      "signs": 3545,
+      "moves": 4416,
+      "squares": 7234,
+      "histogram": [
+       51,
+       2928,
+       309,
+       185,
+       50,
+       17,
+       5
+      ]
+     }
+    },
+    "L2-443093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 29,
+      "signs": 1643,
+      "moves": 2022,
+      "squares": 3256,
+      "histogram": [
+       45,
+       1321,
+       163,
+       90,
+       18,
+       4,
+       1,
+       1
+      ]
+     },
+     "active": {
+      "writes": 29,
+      "signs": 1643,
+      "moves": 2022,
+      "squares": 3256,
+      "histogram": [
+       45,
+       1321,
+       163,
+       90,
+       18,
+       4,
+       1,
+       1
+      ]
+     }
+    },
+    "L2-444093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 46,
+      "signs": 1682,
+      "moves": 2076,
+      "squares": 3460,
+      "histogram": [
+       55,
+       1344,
+       166,
+       86,
+       19,
+       9,
+       1,
+       1,
+       1
+      ]
+     },
+     "active": {
+      "writes": 46,
+      "signs": 1682,
+      "moves": 2076,
+      "squares": 3460,
+      "histogram": [
+       55,
+       1344,
+       166,
+       86,
+       19,
+       9,
+       1,
+       1,
+       1
+      ]
+     }
+    },
+    "L2-445093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 46,
+      "signs": 2237,
+      "moves": 2730,
+      "squares": 4300,
+      "histogram": [
+       50,
+       1822,
+       236,
+       93,
+       25,
+       9,
+       2
+      ]
+     },
+     "active": {
+      "writes": 46,
+      "signs": 2237,
+      "moves": 2730,
+      "squares": 4300,
+      "histogram": [
+       50,
+       1822,
+       236,
+       93,
+       25,
+       9,
+       2
+      ]
+     }
+    },
+    "L2-446093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 2085,
+      "moves": 2598,
+      "squares": 4356,
+      "histogram": [
+       49,
+       1698,
+       184,
+       104,
+       33,
+       14,
+       3
+      ]
+     },
+     "active": {
+      "writes": 74,
+      "signs": 2549,
+      "moves": 3194,
+      "squares": 5388,
+      "histogram": [
+       53,
+       2082,
+       217,
+       134,
+       43,
+       16,
+       4
+      ]
+     }
+    },
+    "L2-447093": {
+     "layers": 10,
+     "prefix": {
+      "writes": 42,
+      "signs": 1846,
+      "moves": 2298,
+      "squares": 3814,
+      "histogram": [
+       47,
+       1479,
+       202,
+       75,
+       26,
+       16,
+       1
+      ]
+     },
+     "active": {
+      "writes": 42,
+      "signs": 1846,
+      "moves": 2298,
+      "squares": 3814,
+      "histogram": [
+       47,
+       1479,
+       202,
+       75,
+       26,
+       16,
+       1
+      ]
+     }
+    },
+    "L2-448093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 2159,
+      "moves": 2716,
+      "squares": 4530,
+      "histogram": [
+       45,
+       1744,
+       197,
+       126,
+       37,
+       8,
+       2
+      ]
+     },
+     "active": {
+      "writes": 56,
+      "signs": 2360,
+      "moves": 2958,
+      "squares": 4914,
+      "histogram": [
+       48,
+       1918,
+       207,
+       135,
+       41,
+       9,
+       2
+      ]
+     }
+    },
+    "L2-449093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 48,
+      "signs": 1884,
+      "moves": 2390,
+      "squares": 4102,
+      "histogram": [
+       43,
+       1504,
+       196,
+       91,
+       32,
+       15,
+       3
+      ]
+     },
+     "active": {
+      "writes": 96,
+      "signs": 2357,
+      "moves": 2982,
+      "squares": 5080,
+      "histogram": [
+       48,
+       1897,
+       237,
+       115,
+       37,
+       20,
+       3
+      ]
+     }
+    },
+    "L2-450093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1953,
+      "moves": 2416,
+      "squares": 3938,
+      "histogram": [
+       54,
+       1571,
+       181,
+       115,
+       25,
+       4,
+       3
+      ]
+     },
+     "active": {
+      "writes": 59,
+      "signs": 2162,
+      "moves": 2670,
+      "squares": 4326,
+      "histogram": [
+       56,
+       1746,
+       202,
+       123,
+       27,
+       5,
+       3
+      ]
+     }
+    },
+    "L2-451093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 2087,
+      "moves": 2626,
+      "squares": 4494,
+      "histogram": [
+       45,
+       1690,
+       194,
+       111,
+       31,
+       10,
+       2,
+       3,
+       1
+      ]
+     },
+     "active": {
+      "writes": 74,
+      "signs": 2611,
+      "moves": 3306,
+      "squares": 5690,
+      "histogram": [
+       46,
+       2126,
+       235,
+       139,
+       44,
+       14,
+       3,
+       3,
+       1
+      ]
+     }
+    },
+    "L2-452093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1812,
+      "moves": 2260,
+      "squares": 3794,
+      "histogram": [
+       42,
+       1476,
+       160,
+       88,
+       33,
+       10,
+       3
+      ]
+     },
+     "active": {
+      "writes": 283,
+      "signs": 3471,
+      "moves": 4346,
+      "squares": 7270,
+      "histogram": [
+       45,
+       2878,
+       296,
+       169,
+       56,
+       20,
+       4,
+       3
+      ]
+     }
+    },
+    "L2-453093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 29,
+      "signs": 2046,
+      "moves": 2572,
+      "squares": 4232,
+      "histogram": [
+       43,
+       1634,
+       219,
+       111,
+       28,
+       11
+      ]
+     },
+     "active": {
+      "writes": 29,
+      "signs": 2046,
+      "moves": 2572,
+      "squares": 4232,
+      "histogram": [
+       43,
+       1634,
+       219,
+       111,
+       28,
+       11
+      ]
+     }
+    },
+    "L2-454093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 48,
+      "signs": 1841,
+      "moves": 2296,
+      "squares": 3886,
+      "histogram": [
+       45,
+       1494,
+       171,
+       86,
+       29,
+       12,
+       2,
+       2
+      ]
+     },
+     "active": {
+      "writes": 54,
+      "signs": 1963,
+      "moves": 2452,
+      "squares": 4154,
+      "histogram": [
+       47,
+       1594,
+       179,
+       94,
+       33,
+       12,
+       2,
+       2
+      ]
+     }
+    },
+    "L2-455093": {
+     "layers": 10,
+     "prefix": {
+      "writes": 48,
+      "signs": 2044,
+      "moves": 2572,
+      "squares": 4278,
+      "histogram": [
+       40,
+       1644,
+       212,
+       102,
+       35,
+       8,
+       3
+      ]
+     },
+     "active": {
+      "writes": 167,
+      "signs": 3221,
+      "moves": 4052,
+      "squares": 6732,
+      "histogram": [
+       43,
+       2640,
+       301,
+       165,
+       49,
+       19,
+       4
+      ]
+     }
+    },
+    "L2-456093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 2488,
+      "moves": 3096,
+      "squares": 5060,
+      "histogram": [
+       42,
+       2023,
+       261,
+       122,
+       24,
+       10,
+       5,
+       0,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 65,
+      "signs": 2890,
+      "moves": 3600,
+      "squares": 5834,
+      "histogram": [
+       43,
+       2349,
+       312,
+       142,
+       28,
+       10,
+       5,
+       0,
+       0,
+       1
+      ]
+     }
+    },
+    "L2-457093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 36,
+      "signs": 1935,
+      "moves": 2410,
+      "squares": 3924,
+      "histogram": [
+       38,
+       1562,
+       204,
+       99,
+       21,
+       7,
+       4
+      ]
+     },
+     "active": {
+      "writes": 36,
+      "signs": 1935,
+      "moves": 2410,
+      "squares": 3924,
+      "histogram": [
+       38,
+       1562,
+       204,
+       99,
+       21,
+       7,
+       4
+      ]
+     }
+    },
+    "L2-458093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 2166,
+      "moves": 2700,
+      "squares": 4504,
+      "histogram": [
+       54,
+       1745,
+       215,
+       105,
+       27,
+       18,
+       2
+      ]
+     },
+     "active": {
+      "writes": 185,
+      "signs": 3452,
+      "moves": 4328,
+      "squares": 7244,
+      "histogram": [
+       58,
+       2825,
+       322,
+       167,
+       45,
+       32,
+       3
+      ]
+     }
+    },
+    "L2-459093": {
+     "layers": 16,
+     "prefix": {
+      "writes": 48,
+      "signs": 2040,
+      "moves": 2552,
+      "squares": 4224,
+      "histogram": [
+       46,
+       1644,
+       197,
+       111,
+       31,
+       9,
+       2
+      ]
+     },
+     "active": {
+      "writes": 87,
+      "signs": 3047,
+      "moves": 3832,
+      "squares": 6390,
+      "histogram": [
+       49,
+       2487,
+       282,
+       157,
+       55,
+       13,
+       3,
+       1
+      ]
+     }
+    },
+    "L2-460093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 16,
+      "signs": 1315,
+      "moves": 1618,
+      "squares": 2586,
+      "histogram": [
+       50,
+       1020,
+       157,
+       71,
+       14,
+       3
+      ]
+     },
+     "active": {
+      "writes": 16,
+      "signs": 1315,
+      "moves": 1618,
+      "squares": 2586,
+      "histogram": [
+       50,
+       1020,
+       157,
+       71,
+       14,
+       3
+      ]
+     }
+    },
+    "L2-461093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 12,
+      "signs": 960,
+      "moves": 1170,
+      "squares": 1900,
+      "histogram": [
+       44,
+       744,
+       112,
+       45,
+       8,
+       7
+      ]
+     },
+     "active": {
+      "writes": 12,
+      "signs": 960,
+      "moves": 1170,
+      "squares": 1900,
+      "histogram": [
+       44,
+       744,
+       112,
+       45,
+       8,
+       7
+      ]
+     }
+    },
+    "L2-462093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 40,
+      "signs": 2169,
+      "moves": 2698,
+      "squares": 4364,
+      "histogram": [
+       36,
+       1759,
+       238,
+       96,
+       30,
+       7,
+       1,
+       2
+      ]
+     },
+     "active": {
+      "writes": 40,
+      "signs": 2169,
+      "moves": 2698,
+      "squares": 4364,
+      "histogram": [
+       36,
+       1759,
+       238,
+       96,
+       30,
+       7,
+       1,
+       2
+      ]
+     }
+    },
+    "L2-463093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1566,
+      "moves": 1930,
+      "squares": 3198,
+      "histogram": [
+       47,
+       1264,
+       146,
+       76,
+       23,
+       8,
+       0,
+       2
+      ]
+     },
+     "active": {
+      "writes": 325,
+      "signs": 3504,
+      "moves": 4364,
+      "squares": 7208,
+      "histogram": [
+       48,
+       2905,
+       307,
+       163,
+       58,
+       17,
+       3,
+       3
+      ]
+     }
+    },
+    "L2-464093": {
+     "layers": 14,
+     "prefix": {
+      "writes": 48,
+      "signs": 2046,
+      "moves": 2544,
+      "squares": 4188,
+      "histogram": [
+       40,
+       1671,
+       192,
+       99,
+       32,
+       9,
+       2,
+       1
+      ]
+     },
+     "active": {
+      "writes": 51,
+      "signs": 2103,
+      "moves": 2622,
+      "squares": 4332,
+      "histogram": [
+       41,
+       1714,
+       198,
+       104,
+       34,
+       9,
+       2,
+       1
+      ]
+     }
+    },
+    "L2-465093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1747,
+      "moves": 2164,
+      "squares": 3528,
+      "histogram": [
+       44,
+       1406,
+       174,
+       94,
+       20,
+       7,
+       1,
+       1
+      ]
+     },
+     "active": {
+      "writes": 137,
+      "signs": 3041,
+      "moves": 3784,
+      "squares": 6160,
+      "histogram": [
+       48,
+       2494,
+       285,
+       157,
+       41,
+       12,
+       3,
+       1
+      ]
+     }
+    },
+    "L2-466093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 43,
+      "signs": 1837,
+      "moves": 2228,
+      "squares": 3498,
+      "histogram": [
+       47,
+       1502,
+       172,
+       90,
+       22,
+       1,
+       2,
+       1
+      ]
+     },
+     "active": {
+      "writes": 43,
+      "signs": 1837,
+      "moves": 2228,
+      "squares": 3498,
+      "histogram": [
+       47,
+       1502,
+       172,
+       90,
+       22,
+       1,
+       2,
+       1
+      ]
+     }
+    },
+    "L2-467093": {
+     "layers": 14,
+     "prefix": {
+      "writes": 48,
+      "signs": 1812,
+      "moves": 2248,
+      "squares": 3672,
+      "histogram": [
+       52,
+       1435,
+       209,
+       82,
+       22,
+       11,
+       1
+      ]
+     },
+     "active": {
+      "writes": 139,
+      "signs": 2600,
+      "moves": 3248,
+      "squares": 5344,
+      "histogram": [
+       55,
+       2097,
+       263,
+       134,
+       33,
+       17,
+       1
+      ]
+     }
+    },
+    "L2-468093": {
+     "layers": 14,
+     "prefix": {
+      "writes": 48,
+      "signs": 2014,
+      "moves": 2490,
+      "squares": 4080,
+      "histogram": [
+       53,
+       1630,
+       186,
+       106,
+       26,
+       12,
+       1
+      ]
+     },
+     "active": {
+      "writes": 175,
+      "signs": 3176,
+      "moves": 3944,
+      "squares": 6406,
+      "histogram": [
+       55,
+       2609,
+       277,
+       178,
+       40,
+       15,
+       2
+      ]
+     }
+    },
+    "L2-469093": {
+     "layers": 14,
+     "prefix": {
+      "writes": 48,
+      "signs": 2522,
+      "moves": 3128,
+      "squares": 5116,
+      "histogram": [
+       46,
+       2066,
+       236,
+       129,
+       29,
+       11,
+       3,
+       2
+      ]
+     },
+     "active": {
+      "writes": 48,
+      "signs": 2522,
+      "moves": 3128,
+      "squares": 5116,
+      "histogram": [
+       46,
+       2066,
+       236,
+       129,
+       29,
+       11,
+       3,
+       2
+      ]
+     }
+    },
+    "L2-470093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 45,
+      "signs": 2009,
+      "moves": 2492,
+      "squares": 4038,
+      "histogram": [
+       40,
+       1628,
+       208,
+       99,
+       23,
+       7,
+       4
+      ]
+     },
+     "active": {
+      "writes": 45,
+      "signs": 2009,
+      "moves": 2492,
+      "squares": 4038,
+      "histogram": [
+       40,
+       1628,
+       208,
+       99,
+       23,
+       7,
+       4
+      ]
+     }
+    },
+    "L2-471093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 26,
+      "signs": 1412,
+      "moves": 1752,
+      "squares": 2888,
+      "histogram": [
+       37,
+       1135,
+       143,
+       69,
+       18,
+       8,
+       2
+      ]
+     },
+     "active": {
+      "writes": 26,
+      "signs": 1412,
+      "moves": 1752,
+      "squares": 2888,
+      "histogram": [
+       37,
+       1135,
+       143,
+       69,
+       18,
+       8,
+       2
+      ]
+     }
+    },
+    "L2-472093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 30,
+      "signs": 1911,
+      "moves": 2372,
+      "squares": 3836,
+      "histogram": [
+       42,
+       1540,
+       200,
+       92,
+       31,
+       4,
+       2
+      ]
+     },
+     "active": {
+      "writes": 30,
+      "signs": 1911,
+      "moves": 2372,
+      "squares": 3836,
+      "histogram": [
+       42,
+       1540,
+       200,
+       92,
+       31,
+       4,
+       2
+      ]
+     }
+    },
+    "L2-473093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1852,
+      "moves": 2328,
+      "squares": 3880,
+      "histogram": [
+       56,
+       1438,
+       235,
+       88,
+       22,
+       10,
+       3
+      ]
+     },
+     "active": {
+      "writes": 73,
+      "signs": 2219,
+      "moves": 2790,
+      "squares": 4640,
+      "histogram": [
+       56,
+       1748,
+       266,
+       105,
+       29,
+       11,
+       4
+      ]
+     }
+    }
+   },
+   "pool": {
+    "prefix": {
+     "squares": 186032,
+     "layers": {
+      "10": 12658,
+      "11": 26754,
+      "12": 82618,
+      "13": 38450,
+      "14": 17056,
+      "15": 4272,
+      "16": 4224
+     },
+     "writes": 2035,
+     "signs": 91009,
+     "moves": 113092,
+     "tv_billionths": [
+      7162387,
+      2711475
+     ]
+    },
+    "active": {
+     "squares": 230704,
+     "layers": {
+      "10": 17780,
+      "11": 31122,
+      "12": 100148,
+      "13": 48448,
+      "14": 21198,
+      "15": 5618,
+      "16": 6390
+     },
+     "writes": 4019,
+     "signs": 112397,
+     "moves": 140072,
+     "tv_billionths": [
+      7998301,
+      3027929
+     ]
+    }
+   }
+  },
+  "receivers": {
+   "cases": {
+    "L2-474093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 16,
+      "signs": 1187,
+      "moves": 1476,
+      "squares": 2420,
+      "histogram": [
+       37,
+       928,
+       147,
+       56,
+       12,
+       4,
+       3
+      ]
+     },
+     "active": {
+      "writes": 16,
+      "signs": 1187,
+      "moves": 1476,
+      "squares": 2420,
+      "histogram": [
+       37,
+       928,
+       147,
+       56,
+       12,
+       4,
+       3
+      ]
+     }
+    },
+    "L2-475093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 2286,
+      "moves": 2870,
+      "squares": 4834,
+      "histogram": [
+       41,
+       1867,
+       206,
+       122,
+       33,
+       11,
+       4,
+       2
+      ]
+     },
+     "active": {
+      "writes": 56,
+      "signs": 2495,
+      "moves": 3136,
+      "squares": 5276,
+      "histogram": [
+       42,
+       2041,
+       221,
+       137,
+       36,
+       12,
+       4,
+       2
+      ]
+     }
+    },
+    "L2-476093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1800,
+      "moves": 2230,
+      "squares": 3590,
+      "histogram": [
+       48,
+       1430,
+       199,
+       99,
+       18,
+       4,
+       1,
+       1
+      ]
+     },
+     "active": {
+      "writes": 76,
+      "signs": 2142,
+      "moves": 2662,
+      "squares": 4312,
+      "histogram": [
+       49,
+       1719,
+       223,
+       119,
+       24,
+       5,
+       2,
+       1
+      ]
+     }
+    },
+    "L2-477093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 1765,
+      "moves": 2166,
+      "squares": 3520,
+      "histogram": [
+       50,
+       1425,
+       176,
+       81,
+       22,
+       9,
+       1,
+       1
+      ]
+     },
+     "active": {
+      "writes": 161,
+      "signs": 3193,
+      "moves": 3968,
+      "squares": 6514,
+      "histogram": [
+       53,
+       2628,
+       290,
+       155,
+       46,
+       17,
+       2,
+       2
+      ]
+     }
+    },
+    "L2-478093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 48,
+      "signs": 1888,
+      "moves": 2350,
+      "squares": 3838,
+      "histogram": [
+       37,
+       1528,
+       196,
+       94,
+       20,
+       11,
+       1,
+       1
+      ]
+     },
+     "active": {
+      "writes": 61,
+      "signs": 2183,
+      "moves": 2724,
+      "squares": 4484,
+      "histogram": [
+       38,
+       1778,
+       217,
+       109,
+       25,
+       12,
+       3,
+       1
+      ]
+     }
+    },
+    "L2-479093": {
+     "layers": 10,
+     "prefix": {
+      "writes": 43,
+      "signs": 1811,
+      "moves": 2260,
+      "squares": 3750,
+      "histogram": [
+       47,
+       1448,
+       188,
+       92,
+       21,
+       14,
+       1
+      ]
+     },
+     "active": {
+      "writes": 43,
+      "signs": 1811,
+      "moves": 2260,
+      "squares": 3750,
+      "histogram": [
+       47,
+       1448,
+       188,
+       92,
+       21,
+       14,
+       1
+      ]
+     }
+    },
+    "L2-480093": {
+     "layers": 17,
+     "prefix": {
+      "writes": 48,
+      "signs": 1463,
+      "moves": 1814,
+      "squares": 3028,
+      "histogram": [
+       48,
+       1172,
+       128,
+       83,
+       25,
+       5,
+       2
+      ]
+     },
+     "active": {
+      "writes": 503,
+      "signs": 4790,
+      "moves": 6056,
+      "squares": 10302,
+      "histogram": [
+       49,
+       3982,
+       367,
+       273,
+       88,
+       25,
+       4,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1
+      ]
+     }
+    },
+    "L2-481093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 39,
+      "signs": 2313,
+      "moves": 2884,
+      "squares": 4664,
+      "histogram": [
+       41,
+       1869,
+       247,
+       116,
+       29,
+       10,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 39,
+      "signs": 2313,
+      "moves": 2884,
+      "squares": 4664,
+      "histogram": [
+       41,
+       1869,
+       247,
+       116,
+       29,
+       10,
+       0,
+       1
+      ]
+     }
+    },
+    "L2-482093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1440,
+      "moves": 1772,
+      "squares": 2914,
+      "histogram": [
+       48,
+       1150,
+       143,
+       72,
+       17,
+       8,
+       2
+      ]
+     },
+     "active": {
+      "writes": 54,
+      "signs": 1494,
+      "moves": 1838,
+      "squares": 3020,
+      "histogram": [
+       50,
+       1194,
+       145,
+       78,
+       17,
+       8,
+       2
+      ]
+     }
+    },
+    "L2-483093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 41,
+      "signs": 1812,
+      "moves": 2218,
+      "squares": 3602,
+      "histogram": [
+       42,
+       1486,
+       170,
+       85,
+       15,
+       9,
+       3,
+       2
+      ]
+     },
+     "active": {
+      "writes": 41,
+      "signs": 1812,
+      "moves": 2218,
+      "squares": 3602,
+      "histogram": [
+       42,
+       1486,
+       170,
+       85,
+       15,
+       9,
+       3,
+       2
+      ]
+     }
+    },
+    "L2-484093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 38,
+      "signs": 1582,
+      "moves": 1936,
+      "squares": 3090,
+      "histogram": [
+       45,
+       1269,
+       173,
+       68,
+       20,
+       5,
+       2
+      ]
+     },
+     "active": {
+      "writes": 38,
+      "signs": 1582,
+      "moves": 1936,
+      "squares": 3090,
+      "histogram": [
+       45,
+       1269,
+       173,
+       68,
+       20,
+       5,
+       2
+      ]
+     }
+    },
+    "L2-485093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1996,
+      "moves": 2496,
+      "squares": 4102,
+      "histogram": [
+       46,
+       1594,
+       215,
+       107,
+       22,
+       9,
+       3
+      ]
+     },
+     "active": {
+      "writes": 127,
+      "signs": 2548,
+      "moves": 3186,
+      "squares": 5260,
+      "histogram": [
+       49,
+       2058,
+       264,
+       133,
+       26,
+       13,
+       4,
+       0,
+       1
+      ]
+     }
+    },
+    "L2-486093": {
+     "layers": 14,
+     "prefix": {
+      "writes": 26,
+      "signs": 1203,
+      "moves": 1466,
+      "squares": 2358,
+      "histogram": [
+       40,
+       970,
+       111,
+       59,
+       18,
+       5
+      ]
+     },
+     "active": {
+      "writes": 26,
+      "signs": 1203,
+      "moves": 1466,
+      "squares": 2358,
+      "histogram": [
+       40,
+       970,
+       111,
+       59,
+       18,
+       5
+      ]
+     }
+    },
+    "L2-487093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 24,
+      "signs": 1622,
+      "moves": 2010,
+      "squares": 3272,
+      "histogram": [
+       44,
+       1297,
+       167,
+       87,
+       18,
+       8,
+       1
+      ]
+     },
+     "active": {
+      "writes": 24,
+      "signs": 1622,
+      "moves": 2010,
+      "squares": 3272,
+      "histogram": [
+       44,
+       1297,
+       167,
+       87,
+       18,
+       8,
+       1
+      ]
+     }
+    },
+    "L2-488093": {
+     "layers": 10,
+     "prefix": {
+      "writes": 48,
+      "signs": 1635,
+      "moves": 2032,
+      "squares": 3336,
+      "histogram": [
+       44,
+       1307,
+       168,
+       86,
+       21,
+       7,
+       2
+      ]
+     },
+     "active": {
+      "writes": 69,
+      "signs": 1868,
+      "moves": 2318,
+      "squares": 3770,
+      "histogram": [
+       44,
+       1504,
+       191,
+       95,
+       25,
+       7,
+       2
+      ]
+     }
+    },
+    "L2-489093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 2227,
+      "moves": 2776,
+      "squares": 4614,
+      "histogram": [
+       36,
+       1830,
+       204,
+       115,
+       29,
+       6,
+       3,
+       3,
+       1
+      ]
+     },
+     "active": {
+      "writes": 238,
+      "signs": 3892,
+      "moves": 4882,
+      "squares": 8132,
+      "histogram": [
+       42,
+       3230,
+       328,
+       213,
+       52,
+       18,
+       5,
+       3,
+       1
+      ]
+     }
+    },
+    "L2-490093": {
+     "layers": 14,
+     "prefix": {
+      "writes": 33,
+      "signs": 1505,
+      "moves": 1850,
+      "squares": 3060,
+      "histogram": [
+       58,
+       1181,
+       174,
+       63,
+       16,
+       11,
+       1,
+       1
+      ]
+     },
+     "active": {
+      "writes": 33,
+      "signs": 1505,
+      "moves": 1850,
+      "squares": 3060,
+      "histogram": [
+       58,
+       1181,
+       174,
+       63,
+       16,
+       11,
+       1,
+       1
+      ]
+     }
+    },
+    "L2-491093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 2216,
+      "moves": 2772,
+      "squares": 4564,
+      "histogram": [
+       39,
+       1799,
+       225,
+       106,
+       32,
+       14,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 76,
+      "signs": 2563,
+      "moves": 3218,
+      "squares": 5368,
+      "histogram": [
+       41,
+       2091,
+       251,
+       118,
+       44,
+       14,
+       3,
+       1
+      ]
+     }
+    },
+    "L2-492093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 48,
+      "signs": 1957,
+      "moves": 2460,
+      "squares": 4148,
+      "histogram": [
+       38,
+       1584,
+       197,
+       92,
+       30,
+       11,
+       4,
+       1
+      ]
+     },
+     "active": {
+      "writes": 140,
+      "signs": 3730,
+      "moves": 4704,
+      "squares": 7940,
+      "histogram": [
+       42,
+       3085,
+       328,
+       177,
+       68,
+       21,
+       8,
+       1
+      ]
+     }
+    },
+    "L2-493093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 2594,
+      "moves": 3270,
+      "squares": 5348,
+      "histogram": [
+       44,
+       2066,
+       310,
+       129,
+       31,
+       12,
+       1,
+       1
+      ]
+     },
+     "active": {
+      "writes": 113,
+      "signs": 4577,
+      "moves": 5806,
+      "squares": 9660,
+      "histogram": [
+       47,
+       3712,
+       500,
+       221,
+       62,
+       29,
+       4,
+       2
+      ]
+     }
+    },
+    "L2-494093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 48,
+      "signs": 2273,
+      "moves": 2794,
+      "squares": 4466,
+      "histogram": [
+       60,
+       1823,
+       248,
+       105,
+       28,
+       6,
+       3
+      ]
+     },
+     "active": {
+      "writes": 102,
+      "signs": 3791,
+      "moves": 4716,
+      "squares": 7662,
+      "histogram": [
+       62,
+       3097,
+       378,
+       179,
+       53,
+       18,
+       4
+      ]
+     }
+    },
+    "L2-495093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 1900,
+      "moves": 2366,
+      "squares": 3938,
+      "histogram": [
+       47,
+       1535,
+       183,
+       90,
+       32,
+       12,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 120,
+      "signs": 2632,
+      "moves": 3280,
+      "squares": 5370,
+      "histogram": [
+       51,
+       2138,
+       256,
+       135,
+       38,
+       12,
+       1,
+       1
+      ]
+     }
+    },
+    "L2-496093": {
+     "layers": 10,
+     "prefix": {
+      "writes": 31,
+      "signs": 1295,
+      "moves": 1582,
+      "squares": 2496,
+      "histogram": [
+       45,
+       1023,
+       138,
+       77,
+       8,
+       4
+      ]
+     },
+     "active": {
+      "writes": 31,
+      "signs": 1295,
+      "moves": 1582,
+      "squares": 2496,
+      "histogram": [
+       45,
+       1023,
+       138,
+       77,
+       8,
+       4
+      ]
+     }
+    },
+    "L2-497093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 1587,
+      "moves": 1922,
+      "squares": 3050,
+      "histogram": [
+       55,
+       1278,
+       147,
+       84,
+       19,
+       3,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 88,
+      "signs": 2207,
+      "moves": 2710,
+      "squares": 4450,
+      "histogram": [
+       57,
+       1808,
+       188,
+       110,
+       30,
+       10,
+       2,
+       2
+      ]
+     }
+    },
+    "L2-498093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 2124,
+      "moves": 2626,
+      "squares": 4198,
+      "histogram": [
+       46,
+       1720,
+       208,
+       118,
+       24,
+       8
+      ]
+     },
+     "active": {
+      "writes": 94,
+      "signs": 2950,
+      "moves": 3668,
+      "squares": 5872,
+      "histogram": [
+       46,
+       2410,
+       281,
+       167,
+       35,
+       11
+      ]
+     }
+    },
+    "L2-499093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 1766,
+      "moves": 2176,
+      "squares": 3538,
+      "histogram": [
+       42,
+       1437,
+       166,
+       91,
+       21,
+       5,
+       3,
+       1
+      ]
+     },
+     "active": {
+      "writes": 114,
+      "signs": 3168,
+      "moves": 3960,
+      "squares": 6544,
+      "histogram": [
+       43,
+       2614,
+       282,
+       164,
+       42,
+       17,
+       5,
+       1
+      ]
+     }
+    },
+    "L2-500093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 1788,
+      "moves": 2202,
+      "squares": 3642,
+      "histogram": [
+       47,
+       1465,
+       145,
+       92,
+       29,
+       5,
+       5
+      ]
+     },
+     "active": {
+      "writes": 86,
+      "signs": 2400,
+      "moves": 2982,
+      "squares": 4944,
+      "histogram": [
+       48,
+       1977,
+       190,
+       135,
+       36,
+       8,
+       6
+      ]
+     }
+    },
+    "L2-501093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 1844,
+      "moves": 2340,
+      "squares": 3902,
+      "histogram": [
+       36,
+       1463,
+       207,
+       101,
+       26,
+       10,
+       1
+      ]
+     },
+     "active": {
+      "writes": 62,
+      "signs": 2127,
+      "moves": 2694,
+      "squares": 4470,
+      "histogram": [
+       38,
+       1698,
+       233,
+       114,
+       33,
+       10,
+       1
+      ]
+     }
+    },
+    "L2-502093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 28,
+      "signs": 1811,
+      "moves": 2254,
+      "squares": 3656,
+      "histogram": [
+       38,
+       1466,
+       172,
+       103,
+       25,
+       7
+      ]
+     },
+     "active": {
+      "writes": 28,
+      "signs": 1811,
+      "moves": 2254,
+      "squares": 3656,
+      "histogram": [
+       38,
+       1466,
+       172,
+       103,
+       25,
+       7
+      ]
+     }
+    },
+    "L2-503093": {
+     "layers": 14,
+     "prefix": {
+      "writes": 39,
+      "signs": 2294,
+      "moves": 2896,
+      "squares": 4740,
+      "histogram": [
+       36,
+       1832,
+       267,
+       123,
+       21,
+       13,
+       2
+      ]
+     },
+     "active": {
+      "writes": 39,
+      "signs": 2294,
+      "moves": 2896,
+      "squares": 4740,
+      "histogram": [
+       36,
+       1832,
+       267,
+       123,
+       21,
+       13,
+       2
+      ]
+     }
+    },
+    "L2-504093": {
+     "layers": 17,
+     "prefix": {
+      "writes": 48,
+      "signs": 1935,
+      "moves": 2386,
+      "squares": 3880,
+      "histogram": [
+       47,
+       1566,
+       203,
+       75,
+       33,
+       10,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 99,
+      "signs": 2723,
+      "moves": 3376,
+      "squares": 5510,
+      "histogram": [
+       50,
+       2227,
+       272,
+       111,
+       46,
+       15,
+       1,
+       1
+      ]
+     }
+    },
+    "L2-505093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 48,
+      "signs": 1825,
+      "moves": 2268,
+      "squares": 3714,
+      "histogram": [
+       45,
+       1465,
+       190,
+       89,
+       26,
+       8,
+       2
+      ]
+     },
+     "active": {
+      "writes": 69,
+      "signs": 2269,
+      "moves": 2828,
+      "squares": 4620,
+      "histogram": [
+       47,
+       1830,
+       237,
+       111,
+       31,
+       11,
+       2
+      ]
+     }
+    },
+    "L2-506093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 48,
+      "signs": 1884,
+      "moves": 2354,
+      "squares": 3918,
+      "histogram": [
+       51,
+       1506,
+       184,
+       105,
+       27,
+       10,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 65,
+      "signs": 2100,
+      "moves": 2626,
+      "squares": 4380,
+      "histogram": [
+       53,
+       1687,
+       201,
+       114,
+       33,
+       10,
+       1,
+       1
+      ]
+     }
+    },
+    "L2-507093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 47,
+      "signs": 2298,
+      "moves": 2894,
+      "squares": 4822,
+      "histogram": [
+       43,
+       1845,
+       250,
+       111,
+       34,
+       12,
+       1,
+       2
+      ]
+     },
+     "active": {
+      "writes": 47,
+      "signs": 2298,
+      "moves": 2894,
+      "squares": 4822,
+      "histogram": [
+       43,
+       1845,
+       250,
+       111,
+       34,
+       12,
+       1,
+       2
+      ]
+     }
+    },
+    "L2-508093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 2346,
+      "moves": 2922,
+      "squares": 4764,
+      "histogram": [
+       50,
+       1893,
+       235,
+       127,
+       29,
+       11,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 93,
+      "signs": 3440,
+      "moves": 4318,
+      "squares": 7098,
+      "histogram": [
+       50,
+       2810,
+       321,
+       192,
+       47,
+       19,
+       0,
+       1
+      ]
+     }
+    },
+    "L2-509093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 30,
+      "signs": 1424,
+      "moves": 1764,
+      "squares": 2816,
+      "histogram": [
+       31,
+       1136,
+       172,
+       66,
+       11,
+       6,
+       2
+      ]
+     },
+     "active": {
+      "writes": 30,
+      "signs": 1424,
+      "moves": 1764,
+      "squares": 2816,
+      "histogram": [
+       31,
+       1136,
+       172,
+       66,
+       11,
+       6,
+       2
+      ]
+     }
+    },
+    "L2-510093": {
+     "layers": 10,
+     "prefix": {
+      "writes": 32,
+      "signs": 1383,
+      "moves": 1730,
+      "squares": 2860,
+      "histogram": [
+       24,
+       1125,
+       140,
+       63,
+       21,
+       8,
+       2
+      ]
+     },
+     "active": {
+      "writes": 32,
+      "signs": 1383,
+      "moves": 1730,
+      "squares": 2860,
+      "histogram": [
+       24,
+       1125,
+       140,
+       63,
+       21,
+       8,
+       2
+      ]
+     }
+    },
+    "L2-511093": {
+     "layers": 14,
+     "prefix": {
+      "writes": 48,
+      "signs": 1811,
+      "moves": 2272,
+      "squares": 3822,
+      "histogram": [
+       36,
+       1475,
+       164,
+       92,
+       30,
+       11,
+       3
+      ]
+     },
+     "active": {
+      "writes": 76,
+      "signs": 2250,
+      "moves": 2812,
+      "squares": 4672,
+      "histogram": [
+       37,
+       1851,
+       196,
+       115,
+       34,
+       14,
+       3
+      ]
+     }
+    },
+    "L2-512093": {
+     "layers": 13,
+     "prefix": {
+      "writes": 48,
+      "signs": 2277,
+      "moves": 2792,
+      "squares": 4464,
+      "histogram": [
+       44,
+       1882,
+       195,
+       119,
+       24,
+       11,
+       2
+      ]
+     },
+     "active": {
+      "writes": 124,
+      "signs": 3205,
+      "moves": 3956,
+      "squares": 6416,
+      "histogram": [
+       50,
+       2663,
+       267,
+       165,
+       42,
+       15,
+       2,
+       0,
+       0,
+       1
+      ]
+     }
+    },
+    "L2-513093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1985,
+      "moves": 2478,
+      "squares": 4146,
+      "histogram": [
+       44,
+       1613,
+       185,
+       97,
+       28,
+       16,
+       2
+      ]
+     },
+     "active": {
+      "writes": 89,
+      "signs": 2840,
+      "moves": 3576,
+      "squares": 6092,
+      "histogram": [
+       51,
+       2319,
+       264,
+       132,
+       43,
+       25,
+       6
+      ]
+     }
+    },
+    "L2-514093": {
+     "layers": 15,
+     "prefix": {
+      "writes": 48,
+      "signs": 1644,
+      "moves": 2066,
+      "squares": 3614,
+      "histogram": [
+       40,
+       1328,
+       164,
+       68,
+       28,
+       7,
+       6,
+       2,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 99,
+      "signs": 2250,
+      "moves": 2828,
+      "squares": 4916,
+      "histogram": [
+       42,
+       1843,
+       212,
+       92,
+       37,
+       13,
+       7,
+       3,
+       0,
+       1
+      ]
+     }
+    },
+    "L2-515093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 27,
+      "signs": 1492,
+      "moves": 1854,
+      "squares": 3048,
+      "histogram": [
+       46,
+       1177,
+       167,
+       74,
+       22,
+       4,
+       1,
+       1
+      ]
+     },
+     "active": {
+      "writes": 27,
+      "signs": 1492,
+      "moves": 1854,
+      "squares": 3048,
+      "histogram": [
+       46,
+       1177,
+       167,
+       74,
+       22,
+       4,
+       1,
+       1
+      ]
+     }
+    },
+    "L2-516093": {
+     "layers": 14,
+     "prefix": {
+      "writes": 48,
+      "signs": 2070,
+      "moves": 2600,
+      "squares": 4246,
+      "histogram": [
+       32,
+       1674,
+       217,
+       108,
+       27,
+       12
+      ]
+     },
+     "active": {
+      "writes": 74,
+      "signs": 2903,
+      "moves": 3650,
+      "squares": 5964,
+      "histogram": [
+       33,
+       2370,
+       295,
+       148,
+       42,
+       13,
+       1,
+       1
+      ]
+     }
+    },
+    "L2-517093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1479,
+      "moves": 1802,
+      "squares": 2874,
+      "histogram": [
+       47,
+       1183,
+       159,
+       69,
+       14,
+       5,
+       1,
+       1
+      ]
+     },
+     "active": {
+      "writes": 249,
+      "signs": 3034,
+      "moves": 3774,
+      "squares": 6158,
+      "histogram": [
+       50,
+       2486,
+       285,
+       160,
+       31,
+       19,
+       2,
+       1
+      ]
+     }
+    },
+    "L2-518093": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 2304,
+      "moves": 2858,
+      "squares": 4730,
+      "histogram": [
+       48,
+       1873,
+       240,
+       96,
+       25,
+       17,
+       4,
+       0,
+       1
+      ]
+     },
+     "active": {
+      "writes": 66,
+      "signs": 2706,
+      "moves": 3360,
+      "squares": 5538,
+      "histogram": [
+       50,
+       2209,
+       275,
+       120,
+       26,
+       21,
+       4,
+       0,
+       1
+      ]
+     }
+    },
+    "L2-519093": {
+     "layers": 14,
+     "prefix": {
+      "writes": 17,
+      "signs": 1002,
+      "moves": 1220,
+      "squares": 1974,
+      "histogram": [
+       50,
+       767,
+       123,
+       46,
+       11,
+       5
+      ]
+     },
+     "active": {
+      "writes": 17,
+      "signs": 1002,
+      "moves": 1220,
+      "squares": 1974,
+      "histogram": [
+       50,
+       767,
+       123,
+       46,
+       11,
+       5
+      ]
+     }
+    },
+    "L2-520093": {
+     "layers": 15,
+     "prefix": {
+      "writes": 48,
+      "signs": 1664,
+      "moves": 2060,
+      "squares": 3310,
+      "histogram": [
+       46,
+       1321,
+       182,
+       92,
+       17,
+       5,
+       1
+      ]
+     },
+     "active": {
+      "writes": 339,
+      "signs": 4283,
+      "moves": 5394,
+      "squares": 9044,
+      "histogram": [
+       49,
+       3533,
+       379,
+       234,
+       52,
+       28,
+       5,
+       1,
+       2
+      ]
+     }
+    },
+    "L2-521093": {
+     "layers": 11,
+     "prefix": {
+      "writes": 48,
+      "signs": 2476,
+      "moves": 3092,
+      "squares": 5062,
+      "histogram": [
+       50,
+       1999,
+       251,
+       128,
+       35,
+       11,
+       2
+      ]
+     },
+     "active": {
+      "writes": 67,
+      "signs": 3014,
+      "moves": 3784,
+      "squares": 6252,
+      "histogram": [
+       53,
+       2441,
+       301,
+       156,
+       45,
+       15,
+       3
+      ]
+     }
+    }
+   },
+   "pool": {
+    "prefix": {
+     "squares": 179742,
+     "layers": {
+      "10": 12442,
+      "11": 40158,
+      "12": 57878,
+      "13": 35232,
+      "14": 20200,
+      "15": 6924,
+      "17": 6908
+     },
+     "writes": 2047,
+     "signs": 88283,
+     "moves": 109678,
+     "tv_billionths": [
+      7162629,
+      2711567
+     ]
+    },
+    "active": {
+     "squares": 242638,
+     "layers": {
+      "10": 12876,
+      "11": 50350,
+      "12": 74664,
+      "13": 52208,
+      "14": 22768,
+      "15": 13960,
+      "17": 15812
+     },
+     "writes": 4360,
+     "signs": 117801,
+     "moves": 147084,
+     "tv_billionths": [
+      8541668,
+      3233632
+     ]
+    }
+   }
+  },
+  "fresh": {
+   "cases": {
+    "L2-741123": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1671,
+      "moves": 2058,
+      "squares": 3324,
+      "histogram": [
+       49,
+       1338,
+       166,
+       93,
+       18,
+       5,
+       2
+      ]
+     },
+     "active": {
+      "writes": 175,
+      "signs": 2923,
+      "moves": 3646,
+      "squares": 6044,
+      "histogram": [
+       51,
+       2405,
+       244,
+       165,
+       38,
+       16,
+       2,
+       2
+      ]
+     }
+    },
+    "L2-741140": {
+     "layers": 10,
+     "prefix": {
+      "writes": 48,
+      "signs": 1803,
+      "moves": 2278,
+      "squares": 3782,
+      "histogram": [
+       32,
+       1447,
+       185,
+       109,
+       19,
+       9,
+       1,
+       1
+      ]
+     },
+     "active": {
+      "writes": 100,
+      "signs": 2269,
+      "moves": 2842,
+      "squares": 4632,
+      "histogram": [
+       35,
+       1846,
+       217,
+       136,
+       24,
+       9,
+       1,
+       1
+      ]
+     }
+    },
+    "L2-741171": {
+     "layers": 12,
+     "prefix": {
+      "writes": 48,
+      "signs": 1767,
+      "moves": 2218,
+      "squares": 3668,
+      "histogram": [
+       40,
+       1402,
+       208,
+       82,
+       25,
+       7,
+       2,
+       1
+      ]
+     },
+     "active": {
+      "writes": 666,
+      "signs": 5175,
+      "moves": 6474,
+      "squares": 10528,
+      "histogram": [
+       44,
+       4287,
+       485,
+       254,
+       79,
+       18,
+       7,
+       1
+      ]
+     }
+    },
+    "L2-741175": {
+     "layers": 10,
+     "prefix": {
+      "writes": 48,
+      "signs": 2246,
+      "moves": 2770,
+      "squares": 4408,
+      "histogram": [
+       46,
+       1830,
+       211,
+       126,
+       25,
+       8
+      ]
+     },
+     "active": {
+      "writes": 701,
+      "signs": 6506,
+      "moves": 8166,
+      "squares": 13376,
+      "histogram": [
+       53,
+       5399,
+       572,
+       354,
+       86,
+       35,
+       7
+      ]
+     }
+    }
+   },
+   "pool": {
+    "prefix": {
+     "squares": 15182,
+     "layers": {
+      "10": 8190,
+      "12": 6992
+     },
+     "writes": 192,
+     "signs": 7487,
+     "moves": 9324,
+     "tv_billionths": [
+      1774123,
+      671633
+     ]
+    },
+    "active": {
+     "squares": 34580,
+     "layers": {
+      "10": 18008,
+      "12": 16572
+     },
+     "writes": 1642,
+     "signs": 16873,
+     "moves": 21128,
+     "tv_billionths": [
+      2688183,
+      1017669
+     ]
+    }
+   }
+  }
+ },
+ "pool": {
+  "prefix": {
+   "squares": 380956,
+   "layers": {
+    "10": 33290,
+    "11": 66912,
+    "12": 147488,
+    "13": 73682,
+    "14": 37256,
+    "15": 11196,
+    "16": 4224,
+    "17": 6908
+   },
+   "writes": 4274,
+   "signs": 186779,
+   "moves": 232094,
+   "tv_billionths": [
+    10283508,
+    3893043
+   ]
+  },
+  "active": {
+   "squares": 507922,
+   "layers": {
+    "10": 48664,
+    "11": 81472,
+    "12": 191384,
+    "13": 100656,
+    "14": 43966,
+    "15": 19578,
+    "16": 6390,
+    "17": 15812
+   },
+   "writes": 10021,
+   "signs": 247071,
+   "moves": 308284,
+   "tv_billionths": [
+    12006632,
+    4545368
+   ]
+  }
+ }
+}

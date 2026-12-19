@@ -1,5 +1,16 @@
 # Unison Spindle
 
+**Can the hand tick continuously while it travels?** On 100
+paired L2 settlements the incoming reset count predicts the
+signs better than the receiver's wait. With the measured port
+settings referred to the stationary clock at each closing,
+[continuous travel](wall_clock/README.md) remains compatible
+with the tested signs. The reference between writes is supplied.
+Even across all 247,071 active signs, a [comparison of depth](wall_clock/DEPTH.md)
+limits the difference between a wall arc and a flat chord in
+any Spindle sign decision to 1.21 percentage points under
+the stated calibration.
+
 **Could the field that fits the meters supply its own gravity?**
 On twenty settled spheres, neither of the two test interiors
 below works with that field as the sole conformal scalar source.
