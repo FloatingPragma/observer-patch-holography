@@ -1,0 +1,247 @@
+{
+  "calibration": "d0a48ef63ed2ce49d41f311232a2b9c1ce58aed65ebd75d464e6ebb0d2ea2ff6",
+  "collider": "2e4aca55f721b4684cfa2fa7ae160d0feff015e3",
+  "starts": 12,
+  "short": [],
+  "cohort": 405,
+  "moving": 341,
+  "endings": {
+    "meeting": 246,
+    "cancel": 158,
+    "stop": 1
+  },
+  "tests": 368,
+  "cutoff": 9.392661928770137,
+  "all_paths": {
+    "joint": {
+      "tracks": 405,
+      "with_arrival": 294,
+      "arrivals": 1864,
+      "different": 1456,
+      "spindle": 385.9657981275152,
+      "loom": 433.1845924546975
+    },
+    "vacancy": {
+      "tracks": 194,
+      "with_arrival": 143,
+      "arrivals": 879,
+      "different": 682,
+      "spindle": 213.69988810850478,
+      "loom": 209.79043953611307
+    },
+    "double": {
+      "tracks": 211,
+      "with_arrival": 151,
+      "arrivals": 985,
+      "different": 774,
+      "spindle": 172.26591001901042,
+      "loom": 223.39415291858444
+    }
+  },
+  "eight": {
+    "measured": 294,
+    "full": 1,
+    "split": 184,
+    "repeat": 0,
+    "confirmed": 0,
+    "endings": {},
+    "repeats": {
+      "joint": {
+        "tracks": 0,
+        "with_arrival": 0,
+        "arrivals": 0,
+        "different": 0,
+        "spindle": 0,
+        "loom": 0
+      },
+      "vacancy": {
+        "tracks": 0,
+        "with_arrival": 0,
+        "arrivals": 0,
+        "different": 0,
+        "spindle": 0,
+        "loom": 0
+      },
+      "double": {
+        "tracks": 0,
+        "with_arrival": 0,
+        "arrivals": 0,
+        "different": 0,
+        "spindle": 0,
+        "loom": 0
+      }
+    },
+    "checked": {
+      "joint": {
+        "tracks": 0,
+        "with_arrival": 0,
+        "arrivals": 0,
+        "different": 0,
+        "spindle": 0,
+        "loom": 0
+      },
+      "vacancy": {
+        "tracks": 0,
+        "with_arrival": 0,
+        "arrivals": 0,
+        "different": 0,
+        "spindle": 0,
+        "loom": 0
+      },
+      "double": {
+        "tracks": 0,
+        "with_arrival": 0,
+        "arrivals": 0,
+        "different": 0,
+        "spindle": 0,
+        "loom": 0
+      }
+    },
+    "tracks": []
+  },
+  "complete": {
+    "measured": 294,
+    "full": 10,
+    "split": 184,
+    "repeat": 1,
+    "confirmed": 1,
+    "endings": {
+      "meeting": 1
+    },
+    "repeats": {
+      "joint": {
+        "tracks": 1,
+        "with_arrival": 1,
+        "arrivals": 42,
+        "different": 32,
+        "spindle": 5.217326068494593,
+        "loom": 5.54411385486046
+      },
+      "vacancy": {
+        "tracks": 1,
+        "with_arrival": 1,
+        "arrivals": 42,
+        "different": 32,
+        "spindle": 5.217326068494593,
+        "loom": 5.54411385486046
+      },
+      "double": {
+        "tracks": 0,
+        "with_arrival": 0,
+        "arrivals": 0,
+        "different": 0,
+        "spindle": 0,
+        "loom": 0
+      }
+    },
+    "checked": {
+      "joint": {
+        "tracks": 1,
+        "with_arrival": 1,
+        "arrivals": 42,
+        "different": 32,
+        "spindle": 5.217326068494593,
+        "loom": 5.54411385486046
+      },
+      "vacancy": {
+        "tracks": 1,
+        "with_arrival": 1,
+        "arrivals": 42,
+        "different": 32,
+        "spindle": 5.217326068494593,
+        "loom": 5.54411385486046
+      },
+      "double": {
+        "tracks": 0,
+        "with_arrival": 0,
+        "arrivals": 0,
+        "different": 0,
+        "spindle": 0,
+        "loom": 0
+      }
+    },
+    "tracks": [
+      [
+        "L2-111093",
+        31,
+        -1,
+        75,
+        "meeting",
+        0.0006539975491036755
+      ]
+    ]
+  },
+  "example": {
+    "home": 31,
+    "sign": -1,
+    "reason": "meeting",
+    "end": 75,
+    "moves": 109,
+    "hand": {
+      "arrivals": 42,
+      "different": 32,
+      "spindle": 5.217326068494593,
+      "loom": 5.54411385486046
+    },
+    "eight": {
+      "readings": [
+        {
+          "q": [
+            -1.4290767769116908,
+            -0.9806670264159586
+          ],
+          "se": 0.4560171038678452
+        },
+        {
+          "q": [
+            -1.7117484202955529,
+            -1.4889336367827435
+          ],
+          "se": 0.6509972353701116
+        },
+        {
+          "q": [
+            -1.3882254437568793,
+            -0.755503811106951
+          ],
+          "se": 0.8105245259174026
+        }
+      ],
+      "measured": true,
+      "full": false,
+      "split": true,
+      "repeat": false,
+      "tail": 0.030727808661539995
+    },
+    "complete": {
+      "readings": [
+        {
+          "q": [
+            -1.3557762505408741,
+            -0.9212983527620348
+          ],
+          "se": 0.24009318881419664
+        },
+        {
+          "q": [
+            -1.4064961009249302,
+            -0.8677174535270638
+          ],
+          "se": 0.3468843266499313
+        },
+        {
+          "q": [
+            -1.3489800125667244,
+            -1.0610097206181286
+          ],
+          "se": 0.3621298427811169
+        }
+      ],
+      "measured": true,
+      "full": true,
+      "split": true,
+      "repeat": true,
+      "tail": 1.7771672529991183e-06
+    }
+  }
+}

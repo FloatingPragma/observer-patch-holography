@@ -38,8 +38,14 @@ charge. The incoming hand's reset count and the receiving home's
 wait differ on 22,379 arrivals. The signs favour the incoming count.
 On [32,208 further charged arrivals](BLIND.md#which-explanations-survive)
 the signs challenge even 849 separate calibrations of the
-receiving wait. A separate setting at each home and wait
-remains possible.
+receiving wait. That projection leaves a setting at each home
+and wait open.
+
+**[Can a receiver imitate a transported clock?](ENVELOPE.md)**
+On 32,829 separately booked signs per law, linking the phases
+within each receiver group challenges both the home and the
+report calibration on Spindle and matched Loom. The reverse
+checks leave the incoming calibration open.
 
 **[Does a charge carry evidence of a turn before it moves?](HOLD.md)**
 After excluding equal-charge meetings, 3,099 held charges

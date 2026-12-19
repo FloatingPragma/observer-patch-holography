@@ -316,6 +316,14 @@ The assumptions fail together. The measurement does not single
 out which link fails. Counting arrivals as clock ticks is an
 additional hypothesis on Spindle.
 
+**[A test with no chosen count law](SKY_SHAPE.md).** Keep the
+flat chart and one ruler. The transverse reading at 0.934 lies
+3.081 ± 0.510 rulers below what convexity of the radial
+response per unit log redshift requires from the radial
+readings at 0.934 and 2.33. This tests all fifteen pairs
+and bounds the required change in the chart. The same six
+pairs still allow opposite local slopes between observations.
+
 [DESI data and covariance](https://github.com/CobayaSampler/bao_data/tree/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2)
 · [Earlier distance analysis](../../../code/cosmology/public_sky/README.md)
 · [OPH cosmology papers](../../../cosmology/README.md)

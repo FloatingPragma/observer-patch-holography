@@ -13,7 +13,11 @@ def relative(first, second, length):
 def imitate(data, p):
     """Construct two final rotations with a stopped triplet during the wait."""
     a, b, d, e, c = data['terms'].T
-    left, right = a+d, b+e
+    return terminal(a+d, b+e, c, p)
+
+
+def terminal(left, right, c, p):
+    """Nearest attainable probability with any pair of final phases."""
     # Possible lengths of the first two vectors, then distances to the final one.
     low, high = abs(abs(left)-abs(right)), abs(left)+abs(right)
     distance = np.maximum(0., np.maximum(low-abs(c), abs(c)-high))

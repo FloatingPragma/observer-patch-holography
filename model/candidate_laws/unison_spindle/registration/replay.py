@@ -33,11 +33,15 @@ def direct(info, tape, angles, *, doublet=0., common=0., scale=None, all_signs=F
     hand = np.tile(reader.RESET[None, :, None], (grid.n, 1, len(angles)))
     field = np.zeros((len(grid.pair), 5, 5), complex)
     answers = []
-    for t in range(min(info['passes'], terminal.WIDTH)):
+    stop = min(info['passes'], terminal.WIDTH)
+    if scale is not None and scale.shape not in ((stop, grid.n), (stop, grid.n, len(angles))):
+        raise ValueError('incomplete local clock assignment')
+    for t in range(stop):
         if scale is None:
             hand = np.einsum('aij,nja->nia', tick, hand)
         else:
-            rates = scale[t, :, None, None]*angles
+            # One field of durations, or a separate field for each trial.
+            rates = scale[t].reshape(grid.n, -1, 1)*angles
             v = basis.conj().T@hand[:, :3]
             v *= np.exp(-1j*w[:, None]*rates[:, None, :, 0])
             hand[:, :3] = basis@v
