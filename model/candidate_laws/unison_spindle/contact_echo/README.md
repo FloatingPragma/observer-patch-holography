@@ -19,6 +19,13 @@ perfect and that pair would give different outward durations.
 [Finite implications](ContactEcho.lean) · [Results and manifests](study.json)
 · [Reader](study.py) · [Tests](test_contact.py)
 
+**Which event marks the return?** In a [second set of 768
+settlements](RELAY.md) a home can already see a loop response
+before its first changed transfer. Identifying those cases uses
+later comparisons. Choosing the question before the reply gives
+a separate prediction for the mean load and electric response.
+Both resolve that effect.
+
 ## 1 · What is a trip?
 
 A local load comparison decides which end gets an extra unit.

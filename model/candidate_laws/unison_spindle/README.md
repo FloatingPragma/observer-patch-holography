@@ -7,6 +7,12 @@ trips under the calibrated hand model. The same test permits a
 deferred turn at one end on every trip. Two departures can also
 affect the same arrival, so the response alone gives no range.
 
+**When can the sender see a reply?** On [a second panel](contact_echo/RELAY.md)
+the sender’s loop meter distinguishes 112 of 165 enabled replies
+before its first changed transfer. Selecting these cases uses
+later comparisons. A separate forecast made before the reply
+resolves a mean response in both load and electric readings.
+
 **Can home 319 measure its distance to home 0?** We fitted the
 other fourteen pairs among six homes and withheld the return at
 both ends. One sphere gives evidence of a response through the

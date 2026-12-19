@@ -1,0 +1,73 @@
+{
+  "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
+  "receivers": [
+    0,
+    319
+  ],
+  "starts": 768,
+  "manifests": {
+    "part0": {
+      "spindle": "710bfe83dfd4436d18ef2fae23ec113bb0babccffe9bb2d3cdf8fba1363f8093",
+      "loom": "0c353e1ce9081c95aea2b2a3537358dc2b16d42059bdfb8f2e686a454c996a22"
+    },
+    "part1": {
+      "spindle": "b00be309262a409f340ce2daf262bc0130b1643a8084ed145c6bedef9bfd3bcb",
+      "loom": "ce656da558a9e00b8d13982e0208d00957bc0b53df55df9020e223e2dd01e2d7"
+    },
+    "part2": {
+      "spindle": "e98a8653346329637712e603e5479232ab942d3cfc7c386a17983571e360abf3",
+      "loom": "e6ad03c75374e0b8f5210f13e78b7a88048ab7d5cf9452e80310e3538b8f3580"
+    },
+    "part3": {
+      "spindle": "bf8d5304fe64fd61fac42ccc4049fed847cf6625bef689f918f2606fae2941c9",
+      "loom": "da241ce3bc606f37786ad7b66449f966a61eb89a9f32ee0cd6315b8e8b6a4143"
+    }
+  },
+  "counts_sha256": "5c8afeeb443a1554d38c42c0a0ad90e49183a03c0ce3238985aeed59de6dfd07",
+  "tests": {
+    "even": {
+      "reports": 26082,
+      "questions": 272047,
+      "contacts": 160712,
+      "power": 434.2732012216002,
+      "load": {
+        "sum": 3.89947509765625,
+        "variance_bound": 3555.461271457374,
+        "interval": [
+          -0.5048063915937102,
+          0.5227650180375577
+        ]
+      },
+      "electric": {
+        "sum": 8.778064011695893,
+        "variance_bound": 5450.005977064371,
+        "interval": [
+          -0.6141126142122567,
+          0.6545390738095951
+        ]
+      }
+    },
+    "odd": {
+      "reports": 24835,
+      "questions": 200499,
+      "contacts": 86567,
+      "power": 319.41711891046725,
+      "load": {
+        "sum": 323.664306640625,
+        "variance_bound": 2219.901109944796,
+        "interval": [
+          0.4611072506814137,
+          1.5654861125337134
+        ]
+      },
+      "electric": {
+        "sum": 272.8938758542661,
+        "variance_bound": 3587.6476797709474,
+        "interval": [
+          0.15227115659774762,
+          1.5564279687660272
+        ]
+      }
+    }
+  }
+}

@@ -215,3 +215,21 @@ def test_forward_experiment_uses_a_legal_prefix(archive):
             assert d[p.A] == p.weight != 0
             seen.add(p.active)
     assert seen == {0, 1}
+
+
+def test_reverse_service_matches_forward_totals():
+    from hashlib import sha256
+    from . import prefix_check, return_prefix
+    key = 'L2-9093'
+    base = law.HERE
+    info, tape, _ = trial.read(base, key, json.loads((base/'manifest.json').read_bytes())[key])
+    direct = prefix_check.check(info, tape)
+    forecast = return_prefix.record(info, tape)
+    np.testing.assert_allclose(direct, forecast, atol=1.e-10, rtol=0.)
+    assert np.all(forecast[:, 1] > 0)
+    digest = sha256(forecast[:, :3].astype('<i8').tobytes()).hexdigest()
+    result = dict(starts=1, counts_sha256=digest, tests=return_prefix.summarize(forecast[None]))
+    assert prefix_check.check_totals(result, direct[None]) == forecast[:, 1].sum()
+    result['tests']['odd']['contacts'] += 1
+    with pytest.raises(ValueError, match='odd contacts'):
+        prefix_check.check_totals(result, direct[None])
