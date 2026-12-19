@@ -50,7 +50,7 @@ The gravitational prediction requires the following extra premises.
   the cuts. For the area derivative use the same affine scale
   at both ends of a given interval.
 
-The [spacetime paper's null theorem](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2696)
+The [spacetime paper's null theorem](../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2767)
 uses null balance as a premise. In this calculation we use it
 to predict an observation that could fail. To establish that
 premise would require measuring the curvature response to the

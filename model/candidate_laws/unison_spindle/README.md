@@ -1,5 +1,16 @@
 # Unison Spindle
 
+**Could the field that fits the meters supply its own gravity?**
+On twenty settled spheres, neither of the two test interiors
+below works with that field as the sole conformal scalar source.
+A [local 3+1D solution](wall_balance/README.md) exists near the
+wall under additional assumptions. Changing the field between
+writes can reverse the predicted area change in a station's
+rest frame. Comparing [opposite directions of motion](wall_balance/MOVING.md)
+removes that ambiguity. On L2-741171 homes 0 and 319 both
+resolve enough signal for this prediction. A measurement of
+the areas themselves remains open.
+
 **Can the readings distinguish an expanding interior?** Homes 0
 and 319 can calculate the same 62,976 low-band predictions in a
 flat ball and a curved ball with growing volume. The balls give

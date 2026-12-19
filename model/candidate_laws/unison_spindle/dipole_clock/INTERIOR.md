@@ -148,7 +148,7 @@ the conformal Einstein tensor is
 $G_{ab}=2D_{,ab}/D+\eta_{ab}[-2\Box D/D+3(\partial D)^2/D^2]$.
 It requires $D^2G_{uu}=12b(1-b)+3D_u^2$. Defining a source by
 this expression would put the answer into the premise. The
-[OPH null balance](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2696)
+[OPH null balance](../../../../paper/recovering_observer_spacetime_and_einstein_dynamics_from_overlap_consistency.tex#L2767)
 requires a measured source and the corresponding area response.
 The [earlier source comparison](../FOCUSING.md) uses a different
 incoming-field dictionary. Identifying the source and calibrating
@@ -187,7 +187,9 @@ intervals. The pooled exclusion assumes a common gain across runs.
 Under the repair law both meters observe the same electric mean
 with fresh noise. That fact explains agreement with ratio one.
 Assigning the second meter a radial response is the extra assumption
-tested here. The failure leaves the growing metric available when
-both meters read boundary amplitude. A calibrated ordinary normal
+tested here. The growing metric still fits a test field when
+both meters read boundary amplitude. The [source test](../wall_balance/SOURCE.md)
+excludes both metrics if that scalar alone must supply the
+anisotropic stress with this Robin rule. A calibrated ordinary normal
 response or an independent affine beam slope would break this
 ambiguity within this family.
