@@ -8,6 +8,10 @@ still leaves evidence of the earlier rotation. A detector
 that can tell how long the hand waited can imitate the same
 phase. The final law has not been found.
 
+A [separate comparison on 288 paired starts](LOCAL_TURN.md)
+resolves a triplet turn with a calibration specific to the
+wait, the directed contact and the charge.
+
 [Design](DESIGN.md#does-a-charge-carry-evidence-of-a-turn-while-held-at-one-home)
 · [Reader](hold.py) · [Test](hold_angle.py) · [Results](hold.json)
 · [Checks](test_hold.py)

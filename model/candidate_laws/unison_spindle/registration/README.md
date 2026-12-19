@@ -47,6 +47,13 @@ turn at the sending home. This requires a common transfer
 calibration across waiting counts. An analyser that remembers
 the wait can reproduce any such turn.
 
+**[Can that analyser imitate both turns?](LOCAL_TURN.md)**
+On 9,007 held charges the triplet still resolves a turn
+even with separate calibration for each directed contact
+and charge. If the detector can change both angles on
+every reading, even an ideal test at size 0.001 has at
+most 6.63% power against the nominal Spindle turn.
+
 **[Can two hands compare a wait if the detector drifts?](COUNTERFLOW.md)**
 On 34,911 reciprocal exchanges, the two signs at a contact
 distinguish a wait on the unit side even with an unknown

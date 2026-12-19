@@ -1,0 +1,182 @@
+{
+  "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
+  "manifests": {
+    "spindle": "f1629392635242a54cc9540e3b665259f0e888083e8e4dec0a15c83d841a8b77",
+    "loom": "65fdacd37855d5394fa4811c211addc45134858055ff6d8dcca85a0f37909052"
+  },
+  "calibration": "d0a48ef63ed2ce49d41f311232a2b9c1ce58aed65ebd75d464e6ebb0d2ea2ff6",
+  "settlements": 288,
+  "counts": {
+    "single": 115561,
+    "older": 2277,
+    "tied": 16269,
+    "immediate": 88008,
+    "idle": 9007
+  },
+  "max_error": 1.621508436021767e-10,
+  "limit": 9.798127036878302,
+  "power": {
+    "unit": {
+      "matched": 8687,
+      "log_second_moment": 1.4702117424796215,
+      "power_at_one_per_thousand": 0.06595571359936578
+    },
+    "spindle": {
+      "matched": 8687,
+      "log_second_moment": 1.479161249185979,
+      "power_at_one_per_thousand": 0.06625151046539303
+    }
+  },
+  "tests": {
+    "contact": {
+      "both": {
+        "n": 9007,
+        "groups": 1908,
+        "spindle": {
+          "stop": 20.527913598725352,
+          "learned": -15.902550565421285,
+          "radius": 0.16,
+          "changed": 7
+        },
+        "loom": {
+          "stop": -72.48396399065041,
+          "learned": -108.91442815479705,
+          "radius": 0,
+          "changed": 0
+        }
+      },
+      "vacancy": {
+        "n": 4438,
+        "groups": 955,
+        "spindle": {
+          "stop": 13.34892797355638,
+          "learned": -8.388858351212885,
+          "radius": 0.09,
+          "changed": 2
+        },
+        "loom": {
+          "stop": -37.92297547671604,
+          "learned": -59.66076180148531,
+          "radius": 0,
+          "changed": 0
+        }
+      },
+      "double": {
+        "n": 4569,
+        "groups": 953,
+        "spindle": {
+          "stop": 7.178984625168965,
+          "learned": -7.513693214208384,
+          "radius": 0,
+          "changed": 0
+        },
+        "loom": {
+          "stop": -34.56098951393437,
+          "learned": -49.25366735331172,
+          "radius": 0,
+          "changed": 0
+        }
+      }
+    },
+    "home": {
+      "both": {
+        "n": 9007,
+        "groups": 640,
+        "spindle": {
+          "stop": 34.271024504637694,
+          "learned": -26.632877101711077,
+          "radius": 0.21,
+          "changed": 12
+        },
+        "loom": {
+          "stop": -99.77582662949008,
+          "learned": -160.67972823583884,
+          "radius": 0,
+          "changed": 0
+        }
+      },
+      "vacancy": {
+        "n": 4438,
+        "groups": 320,
+        "spindle": {
+          "stop": 18.618985491986997,
+          "learned": -16.242727133078752,
+          "radius": 0.13,
+          "changed": 4
+        },
+        "loom": {
+          "stop": -52.43267844246165,
+          "learned": -87.2943910675274,
+          "radius": 0,
+          "changed": 0
+        }
+      },
+      "double": {
+        "n": 4569,
+        "groups": 320,
+        "spindle": {
+          "stop": 15.652038012650682,
+          "learned": -10.390150968632312,
+          "radius": 0.12,
+          "changed": 3
+        },
+        "loom": {
+          "stop": -47.34314918702842,
+          "learned": -73.38533816831142,
+          "radius": 0,
+          "changed": 0
+        }
+      }
+    },
+    "individual": {
+      "both": {
+        "n": 9007,
+        "groups": 9007,
+        "spindle": {
+          "stop": 2.509974120570572,
+          "learned": 0.15933007304351202,
+          "radius": 0,
+          "changed": 0
+        },
+        "loom": {
+          "stop": -4.749635347618081,
+          "learned": -7.100279395145141,
+          "radius": 0,
+          "changed": 0
+        }
+      },
+      "vacancy": {
+        "n": 4438,
+        "groups": 4438,
+        "spindle": {
+          "stop": 1.754712477681303,
+          "learned": 0.2292674444760411,
+          "radius": 0,
+          "changed": 0
+        },
+        "loom": {
+          "stop": -2.8968518110932853,
+          "learned": -4.422296844298547,
+          "radius": 0,
+          "changed": 0
+        }
+      },
+      "double": {
+        "n": 4569,
+        "groups": 4569,
+        "spindle": {
+          "stop": 0.7552606428892695,
+          "learned": -0.06993837143252843,
+          "radius": 0,
+          "changed": 0
+        },
+        "loom": {
+          "stop": -1.8527845365247966,
+          "learned": -2.677983550846595,
+          "radius": 0,
+          "changed": 0
+        }
+      }
+    }
+  }
+}

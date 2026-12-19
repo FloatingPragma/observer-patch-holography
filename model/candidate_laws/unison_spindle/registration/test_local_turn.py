@@ -101,3 +101,23 @@ def test_angular_interpolation_and_charges(archive):
         for x in np.linspace(0., .01, 11):
             actual = hold_angle.probability(data, x, 0., .32, -1.25)
             assert w@(actual-q) <= edge+.01**2*abs(w).sum()/16
+
+
+def test_contact_verdict_and_size_on_the_paired_records():
+    result = json.loads(turn.LEARNED.with_name('local_turn.json').read_bytes())
+    assert len(set(turn.KEYS)) == result['settlements'] == 288
+    assert result['calibration'] == turn.trial_booking.digest(turn.LEARNED)
+    assert result['max_error'] < turn.PROBABILITY_ERROR
+    for kind, group in result['tests'].items():
+        assert group['both']['n'] == result['counts']['idle'] == 9007
+        assert group['vacancy']['n']+group['double']['n'] == group['both']['n']
+        for label, item in group.items():
+            resolved = kind == 'home' or (kind == 'contact' and label != 'double')
+            assert (item['spindle']['stop'] > float(turn.LIMIT)) == resolved
+            assert item['loom']['stop'] < turn.LIMIT
+            assert item['spindle']['learned'] < turn.LIMIT
+    power = result['power']['spindle']
+    assert power['matched'] == 8687
+    assert np.sqrt(.001*np.exp(power['log_second_moment'])) == pytest.approx(
+        power['power_at_one_per_thousand'])
+    assert power['power_at_one_per_thousand'] < .0663

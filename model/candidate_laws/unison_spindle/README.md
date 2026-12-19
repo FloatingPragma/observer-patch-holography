@@ -35,6 +35,12 @@ per sign. A separate [comparison of clocks and local meters](registration/README
 finds an active turn in owners' private signs with unknown delivery
 phases. Whole turns and the physical duration remain open.
 
+**[Does a waiting charge turn before moving?](registration/LOCAL_TURN.md)**
+On 9,007 held charges the triplet leaves evidence of a
+turn even with 1,908 separate transfer calibrations.
+Vacancies alone pass this test. Doubles resolve the turn
+when the calibration is shared at each destination.
+
 **[When can observers read a repeated message?](signal_time/README.md)**
 On 38 L2 histories the far group needs 9 to 22 additional
 reports at a one percent error limit. Changing only that
