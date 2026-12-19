@@ -39,8 +39,10 @@ phases. Whole turns and the physical duration remain open.
 On 38 L2 histories the far group needs 9 to 22 additional
 reports at a one percent error limit. Changing only that
 limit reverses the apparent shift on two identical sends.
-The electrical interval test repeats under a constant
-variance per report. The change in physical range stays open.
+On L2-520093 all three readers see the delay gap fall from
+20 reports to 12. The [pulse measurements](signal_time/WAVEFORM.md)
+exclude so large a shift in the tested response even with
+free gain. The change in physical range stays open.
 
 **Do local clocks track the growing view?** On
 [1,258 repeated exchanges](registration/STATIONS.md)

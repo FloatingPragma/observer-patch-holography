@@ -14,6 +14,12 @@ makes the answer depend on the calibration of the signal
 strength. **A three percent bound on the weighted gain
 would suffice** for the test of the mean change below.
 That bound remains to be measured independently.
+The final law has not been found.
+
+**[One change fails even with free gain](#can-the-four-readings-together-explain-every-change).**
+On L2-520093 the extra delay for a reliable answer drops
+by eight reports. The measured pulses exclude a drop
+that large on the tested three-report range.
 
 [Design](DESIGN.md#do-the-received-waveforms-also-shift)
 · [Reader](shift.py) · [Common delays](shift.json)
@@ -21,8 +27,10 @@ That bound remains to be measured independently.
 
 ## 2a · What the receivers compare
 
-Homes 0 and 319 can each repeat this calculation on the
-same delivered records. Reuse all 38 pairs, including the
+Homes 0 and 319 recover the transfers and meter values
+from their matching deliveries. The trial responses and
+covariance bounds are calculations on the law. Reuse
+all 38 pairs, including the
 two incorrect answers at the joint one percent limit.
 After both choices are known, flip **one** choice and
 its compensation. Hold the other choice fixed. Calculate
@@ -209,12 +217,141 @@ excludes the mean change of the decision lags. The
 and this lower bound for rational inputs. It takes the
 statistical bounds and the calibration as hypotheses.
 
+## Can the four readings together explain every change?
+
+**On L2-520093 they exclude a drop of eight reports even
+with free gain.** This uses all four residuals together.
+The separate outer bounds above allow the drop. The
+question here concerns a particular repeated signal.
+The mean over histories is a different question.
+
+Homes 241 and 252 send 10 at contact 178 on labels 2
+and 52. All three readers answer correctly at the one
+percent limit. The first possible near and far decisions
+require the following numbers of reports after each launch.
+
+| Meter | Near | Far | Far minus near |
+|---|---:|---:|---:|
+| Loop | 16, 26 | 36, 38 | 20, 12 |
+| Electric | 19, 28 | 39, 40 | 20, 12 |
+| Both | 15, 25 | 35, 37 | 20, 12 |
+
+### A test with one constraint
+
+Use the [fixed comparison](DESIGN.md#can-all-four-readings-explain-a-single-change-of-gap)
+on the same histories. Let \(d=(d_{N1},d_{N2},d_{F1},d_{F2})\)
+be the four centroids on one history. The claim that
+the response explains the change of gap \(\delta\) requires
+
+\[
+ d_{N1}-d_{N2}-d_{F1}+d_{F2}=\delta .
+\]
+
+At the true centroids the four residuals \(Y_i-d_iX_i\)
+are jointly centred Gaussian. For the two sends within a
+station form their vector \(r\) and covariance \(V\).
+The off-diagonal entry counts the original answers present
+in both windows. The bands are disjoint. The sum over both
+stations of \(r^\top V^+ r\) has a chi-square distribution
+with at most four degrees of freedom. Here \(V^+\) is
+the inverse on the range. This argument uses the additive
+error model and linear readings. The number of independent
+seeds enters only the comparisons across histories.
+
+For any vector \(w\), the station cost is at least
+\(2w^\top r-w^\top Vw\) on the covariance range.
+[The code](joint_delay.py) divides each centroid range
+into 300 equal parts and picks \(w\) using the midpoint
+of each rectangle. For fixed \(w\) the expression is
+concave in the two centroids. Its linear term is affine
+and its subtracted term is a squared norm of affine
+measurement coefficients. The smallest value at the
+four corners bounds the whole rectangle from below.
+This inequality holds simultaneously for all choices
+of \(w\), including choices made using the answers.
+
+Group rectangles by the second bin index minus the first.
+Keep the smallest lower bound in each group. When combining
+stations allow two full bin widths of uncertainty in the
+difference of these indices. Retain every combination
+consistent with the specified gap change. A lower bound
+above the cutoff rejects the whole constraint.
+
+At risk \(0.0005/38\) per history the cutoff is 27.886
+rounded up. The only individual exclusion is L2-520093,
+with lower bound 41.89 rounded down in both calculations.
+Also check the eight sets with \(|\delta|\ge j\) for
+\(j=1,\ldots,8\), at risk \(0.0005/8\) per set. Membership
+uses the predicted decision marks and no noisy meter
+answers. Sum the bounds and use four degrees of freedom
+per history. For the standalone calculation the results
+are as follows. The tests reuse records. The risk budget
+of 0.001 covers this family under the stated calibration.
+
+| Minimum change magnitude | Histories | Lower bound | Cutoff rounded up |
+|---:|---:|---:|---:|
+| 1 | 32 | 171.15 | 198.71 |
+| 2 | 20 | 149.67 | 137.89 |
+| 3 | 8 | 112.87 | 72.15 |
+| 4 | 7 | 111.71 | 66.18 |
+| 5 | 6 | 104.01 | 60.07 |
+| 6 | 4 | 86.63 | 47.24 |
+| 7 | 3 | 62.11 | 40.37 |
+| 8 | 2 | 57.22 | 32.97 |
+
+Each rejection concerns the claim that **every** change in
+the set is due to the response. The alternate calculation
+gives the same exclusions. In the [measurements](mixture.json)
+the second lower bound in each pair tests a zero change
+instead. All lie below the respective cutoffs. A lower
+bound below a cutoff alone cannot prove compatibility.
+
+### A second check without binning the centroids
+
+On L2-520093 the four 45-report windows use disjoint
+answers. For the zero centroids the actual cost is 3.537
+rounded up. To bound any possible drop, set
+\(s=(-1,1,1,-1)\) and
+\(b=(-1.40,-1.65,1.50,-10.35)\).
+The [rational check](certificate.py) verifies the following
+four inequalities throughout \([-3,3]\), using the observed
+moments and their covariances from both calculations.
+
+\[
+ \frac{(Y_i-tX_i)^2}{\operatorname{Var}(Y_i-tX_i)}
+ \ \ge\ 6s_i t+b_i .
+\]
+
+The denominator is positive. Multiply through and check
+the cubic on intervals of width \(1/20\). Given values
+\(p,q\) and derivatives \(p',q'\) at the two ends of an
+interval of width \(h\), the four Bernstein coefficients
+are \(p,p+hp'/3,q-hq'/3,q\). All exceed 0.0012 on the
+rounded inputs. Each reading and covariance entry is
+checked within \(2\,10^{-6}\) of its tabulated rational
+value. The residual changes by at most \(8\,10^{-6}\)
+and the variance by at most \(32\,10^{-6}\). The nominal
+residual has magnitude at most eight. The line has magnitude
+at most 29. The resulting change of the cubic is below 0.0012.
+
+Summing gives a cost of at least six times the drop
+minus 11.90. A drop of eight costs at least 36.10.
+Even a drop of 6.64 exceeds the cutoff. Thus **more than
+1.36 reports of the observed decrease remain unexplained**
+by this delay model at the stated coverage. The bound
+allows signed gain changes and different mixtures across
+columns with the specified common centroids. Larger delays,
+different centroids within a window or a different pulse
+shape require other tests.
+
 ## 2b · What remains open?
 
 The common delay test constrains an explanation of the
-decision marks on the declared responses. More general
-responses leave the gain calibration decisive. A controlled
-change of known strength measured independently at both
+decision marks on the declared responses. The joint test
+rules it out on one history even with different response
+delays. The mean test with variable delays still depends
+on the gain calibration. A controlled change of known
+strength measured independently at both
 groups could test that calibration. The present comparison
 supplies no common physical duration, stable source period
 or transfer from pulse delay to physical distance. It

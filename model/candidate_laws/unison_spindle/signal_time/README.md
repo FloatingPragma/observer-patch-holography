@@ -8,8 +8,11 @@ rule that meets the limit and show that every rule with
 the same inputs fails it one report earlier under the
 calibrated Gaussian model.
 
-This times access to information. The duration on independent
-clocks and the distance travelled remain separate questions.
+This times access to information. The bits and meter values
+are shared records. The forecasts, guarantees on error and
+confidence bounds are calculations on the law. The duration
+on independent clocks and the distance travelled remain
+separate questions.
 The final law has not been found.
 
 **[Does the whole signal shift too?](WAVEFORM.md)** The
@@ -20,6 +23,9 @@ a fraction of the interval at the source. With separate
 mixtures of delays, a three percent gain calibration would
 distinguish the mean change in decision gap from a change
 in the response.
+On [one contact](WAVEFORM.md#can-the-four-readings-together-explain-every-change)
+the four measurements together exclude a drop as large
+as the observed eight reports even with free gain.
 
 [Design](DESIGN.md) · [Disclosures](experiment.py)
 · [Error bounds](channel.py) · [Results](timing.json)

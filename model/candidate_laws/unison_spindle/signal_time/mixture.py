@@ -2,7 +2,7 @@
 import numpy as np
 from scipy.special import ndtri
 
-from . import waveform
+from . import joint_delay, waveform
 
 N = waveform.LENGTH
 K = waveform.LIMIT
@@ -43,15 +43,17 @@ def record(background, pulse, observed):
     values = observed[:N].T.ravel()@flat
     if not np.isfinite(values).all():
         raise ValueError('invalid measurements')
-    return values, 3.*(flat.T@flat), coeff[:, :, 1], count, len(coeff)
+    return values, 3.*(flat.T@flat), coeff, count, len(coeff)
 
 
 def station(first, second, span):
     """Retain the covariance on any repeated meter answers."""
     (x, v, a, n, p), (y, w, b, m, q) = first, second
-    cross = 3.*np.sum(a[:, span:]*b[:, :N-span]) if span < N else 0.
-    return (np.stack([x, y]), np.stack([v, w]), float(v[1, 1]+w[1, 1]-2*cross),
-            n+m, p+q, bool(n and m))
+    cross = np.zeros((2, 2))
+    if span < N:
+        cross = 3.*np.einsum('nti,ntj->ij', a[:, span:], b[:, :N-span])
+    return (np.stack([x, y]), np.stack([v, w]), float(v[1, 1]+w[1, 1]-2*cross[1, 1]),
+            n+m, p+q, bool(n and m), cross)
 
 
 def centroid(x, v, z):
@@ -77,7 +79,7 @@ def summary(series, marks):
     for key, (span, groups) in series.items():
         changes = []
         bounds = []
-        for sign, (x, v, var, used, full, valid) in zip([-1, 1], groups, strict=True):
+        for sign, (x, v, var, used, full, valid, _) in zip([-1, 1], groups, strict=True):
             complete &= valid
             kept += used
             all_columns += full
@@ -102,5 +104,5 @@ def summary(series, marks):
         width = -ndtri(.0005)*np.sqrt(variance)/len(series)
         fixed = [float(value-width), float(value+width)]
     return dict(columns=[kept, all_columns], mean_mark=float(np.mean(sources)),
-                unit_gain=fixed, excluded=crossed,
+                unit_gain=fixed, excluded=crossed, joint=joint_delay.assess(series, marks),
                 ratio=np.exp(np.log(ratios).mean(axis=0)).tolist(), sets=cases)

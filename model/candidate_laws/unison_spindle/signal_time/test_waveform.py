@@ -4,7 +4,7 @@ import json
 import numpy as np
 import pytest
 
-from . import mixture, results, shift, waveform
+from . import certificate, joint_delay, mixture, results, shift, waveform
 
 
 def templates(x):
@@ -97,8 +97,8 @@ def test_shifted_mixtures_and_reused_readings():
     for span in (32, 45, 59):
         both = mixture.station(*records, span)
         w = np.zeros((13, span+45))
-        w[:, :45] -= records[0][2]
-        w[:, span:] += records[1][2]
+        w[:, :45] -= records[0][2][:, :, 1]
+        w[:, span:] += records[1][2][:, :, 1]
         assert both[2] == pytest.approx(3*np.sum(w*w))
     assert mixture.centroid(np.zeros(2), np.zeros((2, 2)), 5.) == [-3., 3.]
 
@@ -126,3 +126,42 @@ def test_received_waveform_and_one_percent_delay_control():
         assert item['mean_mark'] == pytest.approx(effect)
         allowance = .03*np.mean([12/t for t in r['intervals'].values()])
         assert effect < item['unit_gain'][0]-allowance < 0 < item['unit_gain'][1]
+
+
+def test_station_lower_bound_on_every_bin_with_overlap():
+    rng = np.random.default_rng(451)
+    raw = rng.normal(size=(4, 6))
+    v = raw@raw.T
+    z = rng.normal(size=4)
+    bins = 12
+    bound = joint_delay.station(z.reshape(2, 2), [v[:2, :2], v[2:, 2:]], v[:2, 2:], bins)
+    for i, j in np.ndindex(bins, bins):
+        for u, t in [(0., 0.), (0., 1.), (1., 0.), (1., 1.), (.34, .78)]:
+            x, y = -3+6*(i+u)/bins, -3+6*(j+t)/bins
+            w = np.array([[-x, 1, 0, 0], [0, 0, -y, 1]])
+            exact = (w@z)@np.linalg.solve(w@v@w.T, w@z)
+            assert 0. <= bound[j-i+bins-1] <= exact+1.e-10
+    # Plus or minus one bin of freedom per station, including both boundaries.
+    p, q = np.arange(23, dtype=float), np.arange(23, dtype=float)[::-1]
+    assert joint_delay.gap(p, q, 12) == 0.
+    assert joint_delay.gap(p, q, -12) == 44.
+    with pytest.raises(ValueError):
+        joint_delay.gap(p, q, 13)
+
+
+def test_four_measurements_together_exclude_the_change_on_contact_178():
+    r = json.loads((results.HERE/'mixture.json').read_bytes())
+    k = certificate.KEY
+    assert certificate.check_bounds() == certificate.F(-119, 10)
+    assert shift.decisions()[k] == -8
+    for series in r.values():
+        joint = series['joint']
+        assert joint['cases'].keys() == shift.decisions().keys()
+        assert {key for key, (x, _) in joint['cases'].items() if x > joint['limit']} == {k}
+        assert joint['cases'][k][0] > 41.89 > joint['limit']
+        assert joint['limit'] < 27.89
+        assert joint['certificate']['max_drop'] < 6.64
+        assert joint['certificate']['zero_cost'] < joint['limit']
+        for size, panel in joint['samples'].items():
+            assert (panel['lower'][0] > panel['limit']) == (int(size) >= 2)
+            assert panel['lower'][1] < panel['limit']
