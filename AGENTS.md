@@ -2,6 +2,8 @@
 
 **IT'S NEVER ABOUT THE STATE, IT'S ALWAYS ABOUT WHAT OBSERVERS MEASURE, COMPARE AND RECORD AS SHARED AGREED-ON CONSENSUS FACTS.**
 
+**Cosmology starts with what a late observer measures today.** Keep three histories distinct. The **repair history** includes events that may precede the observer’s emergence. The **observer’s history** contains the measurements and comparisons it records on its own clock, including any traces of those earlier events. A **cosmological history** is an effective reconstruction that explains those readings and predicts others. OPH has no global clock that turns repair order into cosmic time.
+
 The repository holds the reference law of OPH, the [Unison Arc law](model/candidate_laws/unison/round_screen/README.md), the other laws under investigation, the papers, the proofs they use and the book. Read the [README](README.md) for the story and the [basis](docs/BASIS.md) for the premises, the support and what would refute them.
 
 ## The law search
@@ -27,9 +29,11 @@ For each link between questions cite the measured premise and the implication on
 
 ## Emergent universe and observer clocks
 
+**Testing an early-universe claim.** Start with a named observer’s delivered records on a settled sphere. Predict a reading people can check today, such as the relative heights of microwave acoustic peaks or the redshift of a repeated signal. Trace it back to the earlier repairs that could affect it. Show the forward link through the detector and its calibration. State which observations could distinguish competing histories. Report an inferred age, acceleration or expansion rate with the clock, geometry and assumptions that give it meaning. Use de Sitter and ΛCDM as optional comparisons. Success means predicting the measured readings within their uncertainties.
+
 **Reverse engineering.** The target is what observers measure in our universe. To find a shorter derivation, assume the appropriate effective field and geometry on the scales in question and work backwards to the fewest comparisons that would identify them. For example, a de Sitter vacuum can predict the order of light returns without fixing a clock rate. Separate the observations, the chosen approximation and the readings that follow from the law. Discharge each borrowed premise in the forward argument.
 
-**[Central hypothesis for space and gravity](docs/BASIS.md#central-hypothesis-for-space-and-gravity).** Each observer decodes the two-dimensional screen into a growing three-dimensional view from the inside. Recover a distance and two angles from its records. Test whether independent clocks, light returns and free motion select a de Sitter vacuum about that observer. Keep the growth of the surveyed region, the growth of distances between bodies and the inferred horizon radius distinct. Match shared events before comparing frames. The hypothesis is a prediction to establish.
+**[Central hypothesis for space and gravity](docs/BASIS.md#central-hypothesis-for-space-and-gravity).** Each observer decodes the two-dimensional screen into a growing three-dimensional view from the inside. Recover a distance and two angles from its records. Use independent clocks, light returns and free motion to test which geometries agree with those records. Keep the growth of the surveyed region, the growth of distances between bodies and the inferred horizon radius distinct. Match shared events before comparing frames. The hypothesis is a prediction to establish.
 
 In OPH the starting facts are each observer’s own records and the comparisons those observers can agree on. Spacetime and gravity are effective descriptions of those records. Write a gravity theorem’s conclusion as a prediction for named observers, such as how their ranges to a released probe change, which bearing they record or how many ticks separate two identified signals. A finite implication from a measured source to those comparisons establishes the conclusion on its proved domain.
 

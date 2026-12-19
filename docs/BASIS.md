@@ -82,11 +82,12 @@ homes received on spheres that the reference law's own repair settled.
 
 ## Central hypothesis for space and gravity
 
-Each observer decodes the two-dimensional screen into a growing view in three
-dimensions, seen from the inside. From its own records it recovers a distance
-and two angles. The view grows, so the observer sees a de Sitter vacuum
-around it, and its boundary shrinks at fixed volume when the entropy inside
-grows.
+The hypothesis is that each observer recovers a growing three-dimensional
+view from its own records on the two-dimensional screen. It measures a
+distance and two angles. A growing view alone leaves the geometry open.
+Clocks, light returns and free motion can test a de Sitter reading against
+other geometries. A separate prediction is that the boundary area of a
+region at fixed volume shrinks as the entropy inside grows.
 
 On the reference law the records give the first half in part. The receivers
 agree on one order of events, each journal is a ball of contacts, and on the
@@ -103,9 +104,16 @@ records. Two steps have no proof: that the ruler and clock are those of
 independent instruments, and the same balance away from the centre of a ball in
 ten frames.
 
-Match shared events before comparing observers. Keep three things apart: the
-growth of the region an observer has surveyed, a growing distance between
-bodies, and the inferred radius of the horizon.
+Match shared events before comparing observers. Distinguish growth of the
+surveyed region, changing distances between bodies and the inferred horizon
+radius.
+
+An observer who emerges late can measure traces of earlier repairs.
+For example, it can compare the heights of acoustic peaks in the microwave
+sky it records today. An expansion history is one way to explain such
+readings. Connecting an epoch in that history to earlier repairs requires
+a demonstrated relation between the records and the reconstructed clock.
+The repair order alone supplies no cosmic dates.
 
 ## Self-reference, spelled out
 
