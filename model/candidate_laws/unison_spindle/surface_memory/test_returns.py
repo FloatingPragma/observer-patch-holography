@@ -10,7 +10,7 @@ import pytest
 from ...chime import sphere
 from ...unison_loom import connection, reader
 from .. import clock_trial as trial
-from . import mirror, reflections, return_control, returns
+from . import first_bound, mirror, reflections, return_control, returns
 
 
 @pytest.fixture(scope='module')
@@ -125,6 +125,48 @@ def test_sensitivity_uses_exact_heterogeneous_count_distribution():
     expected = np.prod(p)*(1+np.sum((1-p)/p))
     assert result['power'] == pytest.approx(expected)
     assert return_control.detection([.5]*3)['power'] == 0.
+
+
+def test_first_opening_ceiling(archive):
+    from statistics import NormalDist
+
+    info, tape, grid, words, groups = archive
+    geometry = returns.chart(info)
+    weights = first_bound.budgets(geometry, grid)
+    # Check every source against the native incidence, without graph distances.
+    assert len(weights) == 480
+    for e, (a, b) in enumerate(grid.pair):
+        exposed = geometry.incidence[e].astype(bool)
+        seen = set(info['faces'][a]+info['faces'][b])
+        counts = np.zeros(len(exposed))
+        for edge in geometry.incidence:
+            i, j = np.flatnonzero(edge)
+            if exposed[i] and j not in seen:
+                counts[j] += 6/geometry.incidence[:, i].sum()
+            if exposed[j] and i not in seen:
+                counts[i] += 6/geometry.incidence[:, j].sum()
+        np.testing.assert_array_equal(weights[e], counts)
+    bound = first_bound.single()
+    assert bound['copies'] == 958
+    assert bound['bits'] < .001237
+    scale = connection.H**3*np.linalg.norm(connection.Y)/2
+    assert NormalDist().cdf(scale*np.max(np.linalg.norm(weights, axis=1))) == pytest.approx(
+        bound['bound'])
+    ledger = mirror.gains(grid, words)
+    start = tape['lo'][0]-tape['hi'][0]
+    mesh = connection.Mesh(info)
+    for k, group in groups.items():
+        if isinstance(group, str):
+            continue
+        choices = group.alternatives(ledger[k:k+2], 2)
+        a, b = mirror.field_means(grid, mesh, start, ledger[:k], choices)[0]
+        outside, _ = geometry.regions(grid, group.seams)
+        actual = np.linalg.norm((a-b)[1, outside])/(2*np.sqrt(3))
+        assert actual <= first_bound.separation(geometry, grid, weights, group.seams)
+    records = json.loads(returns.RECEIPT.read_bytes())['records']
+    result = first_bound.panel(geometry, grid, records)
+    assert result['groups'] == 523
+    assert .52044 < result['average'] < .52045 and result['maximum'] < .54559
 
 
 def test_recorded_hits():

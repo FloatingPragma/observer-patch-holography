@@ -12,7 +12,7 @@ from ...chime import sphere
 from ...unison_loom import connection, reader
 from ..registration import local_turn, split
 from ..reunion_clocks import fresh as repeat
-from . import mirror, returns, score
+from . import first_bound, mirror, returns, score
 
 
 def expected(prediction, actual, bit, region):
@@ -48,6 +48,8 @@ def assess(root, keys, receipt, mode):
     for i, (_, info, tape, _, _) in enumerate(records):
         if not i:
             geometry = returns.chart(info)
+            if mode == 'noise':
+                weights = first_bound.budgets(geometry, reader.layout(info))
             if mode == 'single':
                 available = mirror.mirrors(info)
         grid = reader.layout(info)
@@ -84,6 +86,9 @@ def assess(root, keys, receipt, mode):
             if mode == 'noise':
                 true = actual[t+1:t+1+len(y)]
                 np.testing.assert_allclose(true[0], mean[bit, 1], atol=1.e-10, rtol=0.)
+                actual_gap = np.linalg.norm((mean[1, 1]-mean[0, 1])[outside])/(2*np.sqrt(3))
+                if actual_gap > first_bound.separation(geometry, grid, weights, group.seams):
+                    raise ValueError('first-opening ceiling exceeded')
                 for j, (region, n) in enumerate(((outside, len(y)), (outside, 1),
                                                 (distant, len(y)))):
                     p = expected(mean[:, 1:], true[:n], bit, region)

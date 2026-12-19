@@ -189,7 +189,10 @@ known only through the return. The correct pattern wins 267
 of 523 comparisons. The threshold is 293. Holding the drives
 fixed and drawing fresh ring errors would reach that threshold
 about 16% of the time under the calibrated equation. These
-records leave an independent depth unresolved.
+records leave an independent depth unresolved. A [uniform
+bound](RETURN.md#a-bound-for-any-background) limits single-contact
+decoding from the first outside reading to 51.652% even with
+perfect knowledge of the background.
 
 ## Replay
 

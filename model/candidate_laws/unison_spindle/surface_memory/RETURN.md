@@ -212,6 +212,97 @@ inference with later reports, additional instruments or a
 different preparation. At later openings the forecast omits
 subsequent transfers and loses the optimality argument.
 
+## A bound for any background
+
+**2a · One compensated choice.** At the first opening after
+the return, no classifier with the specified settings and
+outside rings can exceed **51.652%** success for one fair bit
+on Level 2. This bound holds uniformly over initial opening
+contrasts, other transfers and launch report. It also holds
+if the background is revealed perfectly, provided the bit
+remains fair and the target errors stay independent. The
+calculation uses the stated Gaussian meters and the exact
+unitary [contact equation](../../unison_loom/connection.py).
+The final law has not been found.
+
+Use the Frobenius norm throughout. Set $h=1/3$. The drive
+generator $Y$ has three entries $i/3$ and two entries $-i/2$,
+so $\lVert Y\rVert=\sqrt{5/6}$. For anti-Hermitian $A,B$,
+
+$$
+\lVert e^A-e^B\rVert\le \lVert A-B\rVert.
+$$
+
+Integrate the derivative of $e^{(1-s)A}e^{sB}$ and use unitary
+invariance on both sides. Changing the allocation changes the
+electric drive by $\pm Y$. After its first drift only the
+selected link differs, by at most $h\lVert Y\rVert$.
+
+For several simultaneous choices let $n_i$ count the selected
+links incident on corner $i$ and $m_i$ its valence. A loop at
+$i$ can therefore differ by at most $n_i h\lVert Y\rVert$,
+by replacing one unitary factor at a time. This holds in either
+orientation and with any starting point on the ring.
+
+Consider a retained corner $j$. Neither it nor any of its
+links was touched by the launch. During the return each such
+link has the same transfer in both branches. The gradient on
+the link between corners $i,j$ gets equal contributions from
+$j$. Its other contribution can differ by at most
+$(6/m_i)n_i h\lVert Y\rVert$. Indeed the force takes the
+anti-Hermitian traceless part, an orthogonal projection for
+the real Frobenius inner product. The common frame change
+preserves the norm. The force update and the next drift each
+supply another factor $h$. Thus the loop at $j$ can differ
+by at most $h^3\lVert Y\rVert b_j$ where
+
+$$
+b_j=\sum_{i\sim j}\frac{6 n_i}{m_i}.
+$$
+
+Taking the two complex traces increases the norm by at most
+$\sqrt 3$, by Cauchy–Schwarz on the blocks of sizes three and
+two. The same factor is the noise standard deviation per real
+channel. Consequently the first-opening success probability
+is at most
+
+$$
+\Phi\left(\frac{h^3\lVert Y\rVert}{2}
+          \sqrt{\sum_{j\ \mathrm{retained}} b_j^2}\right).
+$$
+
+For a single contact its incident corners $x,y$ have exactly
+two common neighbours, the third corners of the sending
+triangles. All four are excluded. The remaining neighbour
+lists are disjoint. Each endpoint contributes
+$(m-3)(6/m)^2\le3$ to the sum of squares for $m$ five or six.
+Hence the argument of $\Phi$ is at most $\sqrt5/54$.
+[Address checks](first_bound.py) verify the adjacency premise
+on all 480 contacts. For the 523 actual groups the corresponding
+geometric bounds average 52.045% and reach at most 54.559%.
+The [sensitivity replay](return_control.py) checks the mean
+separation against the bound on each group.
+
+## What would improve the measurement?
+
+For one contact the conditional information about the sign in
+this reading is at most $5/(2\cdot54^2\ln 2)<0.001237$ bits.
+To see this, compare each Gaussian to the Gaussian with the
+midpoint mean and the same covariance. Their mean relative
+entropy in nats is $\lVert D\rVert^2/6$. Subtracting the
+relative entropy of the mixture to the midpoint Gaussian
+gives the mutual information, so the former is an upper bound.
+
+Even with identical means on repeat and independent errors,
+90% accuracy from this one opening would require at least 958
+independent meter copies. The Gaussian separation grows with
+the square root of the number of copies. That number is a
+necessary condition for this hypothetical instrument. Multiple
+deliveries of one journal supply the same errors. Repeating
+the whole preparation with a new sign also answers a different
+question. The bound leaves later readings and other preparations
+open.
+
 ## Replay
 
 Use the [standalone Collider procedure](README.md#replay).
@@ -219,12 +310,13 @@ The plan at `af292a1d2` preceded generation.
 The two earlier panels are the [local turn](../registration/LOCAL_TURN.md#replay)
 and the [return recordings](OFFSET.md#why-did-it-fail).
 For the two exploratory counts add
-`--pilots temp/surface-first temp/held temp/returns` to the last
-Python command below.
+`--pilots temp/surface-first temp/held temp/returns` to the
+`return_control` command below.
 
 ~~~sh
 p=model.candidate_laws.unison_spindle.surface_memory
 python -B -m "$p.returns" temp/surface-return --generate "$LDC"
 python -B -m "$p.return_control" temp/surface-return
+python -B -m "$p.first_bound" temp/surface-return
 cd Lean && lake env lean ../model/candidate_laws/unison_spindle/surface_memory/ReturnSigns.lean
 ~~~
