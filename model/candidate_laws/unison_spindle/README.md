@@ -19,6 +19,14 @@ also compares 23,240 receiver seals on five laws. The journal order
 alone leaves both a curved surface and a three-dimensional
 interpretation possible.
 
+**[Can both instruments predict a turn?](surface_memory/README.md)**
+After 24 reports, homes 0 and 319 can predict the signs of
+both components over a full turn in the pooled surface field
+on 76 starts. The forecast of the final amplitude leaves zero
+competitive. Inside the regular flat reconstruction, 50 of 96
+starts require three directions for every increasing choice of
+clock labels. Independent ranging remains open.
+
 **[Can finite spacing account for the apparent gap?](spectroscopy/README.md)**
 A prediction from two finer charts with no added gap
 survives checks on 80,424 readings across four angular

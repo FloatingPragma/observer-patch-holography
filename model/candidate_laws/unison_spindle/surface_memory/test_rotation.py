@@ -23,7 +23,7 @@ def test_second_meter_is_a_difference_on_the_right_reports(archive):
     basis = reports.layout(info)
     _, _, flux, _, _, _, opening, closing, z, _ = balance.observations(info, tape, signs)
     # Whole groups stay together, even when individual frequencies coincide.
-    keep = np.array([np.isin(basis.k, t.k)]).ravel()
+    keep = np.isin(basis.k, t.k)
     np.testing.assert_array_equal(basis.k[keep], t.k)
     w = basis.seams[:, keep]
     for j in range(4):

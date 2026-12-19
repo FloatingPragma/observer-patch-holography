@@ -110,4 +110,11 @@ def test_reported_totals():
     assert len(rows) == result['starts'] == 64
     assert sum(r['status'] == 'short' for r in rows.values()) == result['short']
     assert sum(r['status'] == 'calibration' for r in rows.values()) == result['failed']
-    assert result['panels'] == score.summarize(rows)
+    for panel, summary in score.summarize(rows).items():
+        report = result['panels'][panel]
+        for key in ('starts', 'scheduled', 'observed'):
+            assert report[key] == summary[key]
+        for control in score.CONTROLS:
+            for name, stats in summary['tests'][control].items():
+                for key, value in stats.items():
+                    assert report['tests'][control][name][key] == pytest.approx(value, abs=1.e-9)

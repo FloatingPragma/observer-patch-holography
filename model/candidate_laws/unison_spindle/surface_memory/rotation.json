@@ -1,0 +1,707 @@
+{
+  "kernel": "5e1371f8276a9b01989c3dbc855c178da660f31d",
+  "manifests": {
+    "spindle": "fb3484a6788f50c9062f110e33c49561cff3157d6703fcbe050e7a3dfc2f0ef9",
+    "loom": "7da2d58dd3aa06f5f37ecd2f15df3cc15b16a9dcff39724d0f7b34dc07d61cee"
+  },
+  "meters": [
+    "loop",
+    "electric"
+  ],
+  "starts": 76,
+  "modes": 10899,
+  "quarters": [
+    {
+      "slope": [
+        0.5494348849199167,
+        0.5787590217174327
+      ],
+      "lower": [
+        0.4851232903562275,
+        0.4625943703573019
+      ],
+      "omit_min": [
+        0.5430174690903363,
+        0.5667268693190595
+      ],
+      "omit_max": [
+        0.554736631365613,
+        0.5963744232352709
+      ]
+    },
+    {
+      "slope": [
+        0.4167398395607911,
+        0.3542808942539599
+      ],
+      "lower": [
+        0.3314421873563424,
+        0.1991927022454781
+      ],
+      "omit_min": [
+        0.40924321823742477,
+        0.3379294680687678
+      ],
+      "omit_max": [
+        0.4263872012946888,
+        0.36650817989894835
+      ]
+    },
+    {
+      "slope": [
+        0.24496821280695513,
+        0.2709615782574642
+      ],
+      "lower": [
+        0.18066365655497005,
+        0.1547969268973335
+      ],
+      "omit_min": [
+        0.23714494724379423,
+        0.2596505116130166
+      ],
+      "omit_max": [
+        0.25055791246694337,
+        0.27944483748428817
+      ]
+    },
+    {
+      "slope": [
+        0.15259667955999404,
+        0.16343051724789884
+      ],
+      "lower": [
+        0.06729296074972771,
+        0.008342325239417029
+      ],
+      "omit_min": [
+        0.1440558045184958,
+        0.14915978807582636
+      ],
+      "omit_max": [
+        0.1589381632940738,
+        0.1811554777232333
+      ]
+    }
+  ],
+  "tests": {
+    "zero": {
+      "advantage": [
+        1394.2914719598018,
+        1360.5305238748742
+      ],
+      "radius": [
+        310.6137134311452,
+        555.5882036525373
+      ]
+    },
+    "constant": {
+      "advantage": [
+        11138.893772622188,
+        11365.335733373424
+      ],
+      "radius": [
+        864.7995077399473,
+        1556.9999755917622
+      ]
+    },
+    "reverse": {
+      "advantage": [
+        4386.682777829663,
+        4420.5198768615055
+      ],
+      "radius": [
+        534.088143064463,
+        938.9352555861839
+      ]
+    },
+    "final_zero": {
+      "advantage": [
+        18.748432389239678,
+        30.21437910363841
+      ],
+      "radius": [
+        74.82916331797153,
+        136.79871336707157
+      ]
+    }
+  },
+  "records": {
+    "L2-1442093": {
+      "writes": 104,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1443093": {
+      "writes": 94,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1444093": {
+      "writes": 311,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1445093": {
+      "writes": 26,
+      "eligible": 133,
+      "complete": 0,
+      "status": "no complete turn"
+    },
+    "L2-1446093": {
+      "writes": 35,
+      "eligible": 145,
+      "complete": 90,
+      "status": "scored"
+    },
+    "L2-1447093": {
+      "writes": 152,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1448093": {
+      "writes": 98,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1449093": {
+      "writes": 92,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1450093": {
+      "writes": 42,
+      "eligible": 153,
+      "complete": 137,
+      "status": "scored"
+    },
+    "L2-1451093": {
+      "writes": 77,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1452093": {
+      "writes": 77,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1453093": {
+      "writes": 102,
+      "eligible": 100,
+      "complete": 100,
+      "status": "scored"
+    },
+    "L2-1454093": {
+      "writes": 36,
+      "eligible": 153,
+      "complete": 98,
+      "status": "scored"
+    },
+    "L2-1455093": {
+      "writes": 30,
+      "eligible": 150,
+      "complete": 0,
+      "status": "no complete turn"
+    },
+    "L2-1456093": {
+      "writes": 16,
+      "eligible": 0,
+      "complete": 0,
+      "status": "short"
+    },
+    "L2-1457093": {
+      "writes": 27,
+      "eligible": 153,
+      "complete": 0,
+      "status": "no complete turn"
+    },
+    "L2-1458093": {
+      "writes": 319,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1459093": {
+      "writes": 58,
+      "eligible": 133,
+      "complete": 133,
+      "status": "scored"
+    },
+    "L2-1460093": {
+      "writes": 25,
+      "eligible": 153,
+      "complete": 0,
+      "status": "no complete turn"
+    },
+    "L2-1461093": {
+      "writes": 120,
+      "eligible": 145,
+      "complete": 145,
+      "status": "scored"
+    },
+    "L2-1462093": {
+      "writes": 179,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1463093": {
+      "writes": 23,
+      "eligible": 0,
+      "complete": 0,
+      "status": "short"
+    },
+    "L2-1464093": {
+      "writes": 36,
+      "eligible": 153,
+      "complete": 98,
+      "status": "scored"
+    },
+    "L2-1465093": {
+      "writes": 14,
+      "eligible": 0,
+      "complete": 0,
+      "status": "short"
+    },
+    "L2-1466093": {
+      "writes": 22,
+      "eligible": 0,
+      "complete": 0,
+      "status": "short"
+    },
+    "L2-1467093": {
+      "writes": 24,
+      "eligible": 153,
+      "complete": 0,
+      "status": "no complete turn"
+    },
+    "L2-1468093": {
+      "writes": 37,
+      "eligible": 133,
+      "complete": 106,
+      "status": "scored"
+    },
+    "L2-1469093": {
+      "writes": 32,
+      "eligible": 136,
+      "complete": 0,
+      "status": "no complete turn"
+    },
+    "L2-1470093": {
+      "writes": 171,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1471093": {
+      "writes": 119,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1472093": {
+      "writes": 82,
+      "eligible": 150,
+      "complete": 150,
+      "status": "scored"
+    },
+    "L2-1473093": {
+      "writes": 669,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1474093": {
+      "writes": 50,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1475093": {
+      "writes": 58,
+      "eligible": 121,
+      "complete": 121,
+      "status": "scored"
+    },
+    "L2-1476093": {
+      "writes": 53,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1477093": {
+      "writes": 17,
+      "eligible": 0,
+      "complete": 0,
+      "status": "short"
+    },
+    "L2-1478093": {
+      "writes": 64,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1479093": {
+      "writes": 46,
+      "eligible": 150,
+      "complete": 150,
+      "status": "scored"
+    },
+    "L2-1480093": {
+      "writes": 81,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1481093": {
+      "writes": 155,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1482093": {
+      "writes": 65,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1483093": {
+      "writes": 53,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1484093": {
+      "writes": 57,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1485093": {
+      "writes": 70,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1486093": {
+      "writes": 75,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1487093": {
+      "writes": 62,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1488093": {
+      "writes": 48,
+      "eligible": 153,
+      "complete": 150,
+      "status": "scored"
+    },
+    "L2-1489093": {
+      "writes": 59,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1490093": {
+      "writes": 52,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1491093": {
+      "writes": 25,
+      "eligible": 153,
+      "complete": 0,
+      "status": "no complete turn"
+    },
+    "L2-1492093": {
+      "writes": 68,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1493093": {
+      "writes": 64,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1494093": {
+      "writes": 178,
+      "eligible": 150,
+      "complete": 150,
+      "status": "scored"
+    },
+    "L2-1495093": {
+      "writes": 48,
+      "eligible": 153,
+      "complete": 150,
+      "status": "scored"
+    },
+    "L2-1496093": {
+      "writes": 62,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1497093": {
+      "writes": 35,
+      "eligible": 153,
+      "complete": 81,
+      "status": "scored"
+    },
+    "L2-1498093": {
+      "writes": 59,
+      "eligible": 121,
+      "complete": 121,
+      "status": "scored"
+    },
+    "L2-1499093": {
+      "writes": 135,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1500093": {
+      "writes": 33,
+      "eligible": 153,
+      "complete": 0,
+      "status": "no complete turn"
+    },
+    "L2-1501093": {
+      "writes": 149,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1502093": {
+      "writes": 29,
+      "eligible": 153,
+      "complete": 0,
+      "status": "no complete turn"
+    },
+    "L2-1503093": {
+      "writes": 269,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1504093": {
+      "writes": 67,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1505093": {
+      "writes": 38,
+      "eligible": 153,
+      "complete": 125,
+      "status": "scored"
+    },
+    "L2-1506093": {
+      "writes": 19,
+      "eligible": 0,
+      "complete": 0,
+      "status": "short"
+    },
+    "L2-1507093": {
+      "writes": 62,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1508093": {
+      "writes": 211,
+      "eligible": 150,
+      "complete": 150,
+      "status": "scored"
+    },
+    "L2-1509093": {
+      "writes": 23,
+      "eligible": 0,
+      "complete": 0,
+      "status": "short"
+    },
+    "L2-1510093": {
+      "writes": 113,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1511093": {
+      "writes": 60,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1512093": {
+      "writes": 44,
+      "eligible": 150,
+      "complete": 141,
+      "status": "scored"
+    },
+    "L2-1513093": {
+      "writes": 80,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1514093": {
+      "writes": 50,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1515093": {
+      "writes": 76,
+      "eligible": 133,
+      "complete": 133,
+      "status": "scored"
+    },
+    "L2-1516093": {
+      "writes": 27,
+      "eligible": 153,
+      "complete": 0,
+      "status": "no complete turn"
+    },
+    "L2-1517093": {
+      "writes": 90,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1518093": {
+      "writes": 55,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1519093": {
+      "writes": 62,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1520093": {
+      "writes": 34,
+      "eligible": 153,
+      "complete": 8,
+      "status": "scored"
+    },
+    "L2-1521093": {
+      "writes": 29,
+      "eligible": 153,
+      "complete": 0,
+      "status": "no complete turn"
+    },
+    "L2-1522093": {
+      "writes": 79,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1523093": {
+      "writes": 17,
+      "eligible": 0,
+      "complete": 0,
+      "status": "short"
+    },
+    "L2-1524093": {
+      "writes": 98,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1525093": {
+      "writes": 42,
+      "eligible": 153,
+      "complete": 141,
+      "status": "scored"
+    },
+    "L2-1526093": {
+      "writes": 65,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1527093": {
+      "writes": 247,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1528093": {
+      "writes": 67,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1529093": {
+      "writes": 55,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1530093": {
+      "writes": 55,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1531093": {
+      "writes": 133,
+      "eligible": 150,
+      "complete": 150,
+      "status": "scored"
+    },
+    "L2-1532093": {
+      "writes": 45,
+      "eligible": 145,
+      "complete": 142,
+      "status": "scored"
+    },
+    "L2-1533093": {
+      "writes": 23,
+      "eligible": 0,
+      "complete": 0,
+      "status": "short"
+    },
+    "L2-1534093": {
+      "writes": 78,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1535093": {
+      "writes": 94,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    },
+    "L2-1536093": {
+      "writes": 39,
+      "eligible": 153,
+      "complete": 126,
+      "status": "scored"
+    },
+    "L2-1537093": {
+      "writes": 115,
+      "eligible": 153,
+      "complete": 153,
+      "status": "scored"
+    }
+  }
+}
