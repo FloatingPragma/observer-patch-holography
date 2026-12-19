@@ -119,13 +119,17 @@ def contrasts(root, reruns):
         arms["cases"]
     ) != list(mirror.arms()):
         raise ValueError("wrong arms")
+    return compare(root, reruns, key, trip, base, arms["cases"])
+
+
+def compare(root, reruns, key, trip, base, cases, examine=None):
     data, seals, sample = see(root, key, base, trip)
     info, tape, _ = data
     old = np.array(s.law.audit(*sample))
     idx = {tuple(p): e for e, p in enumerate(read.reader.layout(info).pair)}
     out = {"original": dict(**view(data, trip), seals=seals)}
-    for name, row in arms["cases"].items():
-        changes = mirror.arms()[name][1]
+    for name, row in cases.items():
+        changes = mirror.arms((key, trip))[name][1]
         if row["swaps"] != changes:
             raise ValueError("intervention changed")
         second, receipts, saved = see(reruns, name, row, trip)
@@ -154,7 +158,9 @@ def contrasts(root, reruns):
         a = trip["anchor"]
         stop = min(trip["start"] + trip["span"], n)
         diff = np.where(np.any(old[: stop + 1, a] != alt[: stop + 1, a], axis=1))[0]
+        extra = examine(data, second, trip) if examine else {}
         out[name.split("-")[-1]] = dict(
+            **extra,
             **view(second, trip),
             seals=receipts,
             common_until=first,

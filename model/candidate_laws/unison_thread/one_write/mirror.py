@@ -13,8 +13,8 @@ def chosen():
     return key, items["cases"][key]["selected"]
 
 
-def arms():
-    key, trip = chosen()
+def arms(setting=None):
+    key, trip = setting or chosen()
     first, far = trip["moves"][0], trip["moves"][trip["at"]]
     return {
         f"{key}-{name}": (int(key.split("-")[1]), changes)
