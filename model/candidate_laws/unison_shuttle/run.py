@@ -21,11 +21,19 @@ POLARITY = {"quiet": 0, "plus": 1, "minus": -1}
 
 
 def one(args):
-    kernel, target, level, seed, policy, setting, exchange = args
+    kernel, target, level, seed, policy, setting, exchange, stream, continuation = args
     key = f"{policy}/L{level}-{seed}/{setting}"
-    polarity = POLARITY[setting] if exchange is None else 0
+    polarity = 0 if exchange is not None or setting in ("a", "b") else POLARITY[setting]
     if policy == "shuttle":
-        result = law.settle(level, seed, kernel, polarity, exchange=exchange)
+        result = law.settle(
+            level,
+            seed,
+            kernel,
+            polarity,
+            exchange=exchange,
+            meter_stream=stream,
+            continuation=continuation,
+        )
     elif policy == "spindle":
         setup = law.Experiment(False, polarity) if polarity else None
         result = law.spindle.settle(level, seed, kernel, experiment=setup)
@@ -34,7 +42,14 @@ def one(args):
     log, tape, book = result
     versions.audit(log, tape, book)
     other = law.simulate(
-        level, seed, polarity, fixed=policy == "spindle", late=True, exchange=exchange
+        level,
+        seed,
+        polarity,
+        fixed=policy == "spindle",
+        late=True,
+        exchange=exchange,
+        meter_stream=stream,
+        continuation=continuation,
     )
     if other[0] != log:
         raise ValueError("transaction or consent disagreement")
@@ -66,7 +81,16 @@ def run(
     settings=tuple(POLARITY),
     *,
     interventions=None,
+    fresh_meters=None,
+    continuations=None,
 ):
+    if continuations is not None and (
+        policies != ("shuttle",)
+        or interventions is not None
+        or fresh_meters is not None
+        or set(settings) != set(continuations)
+    ):
+        raise ValueError("invalid continuation panel")
     target.mkdir(parents=True, exist_ok=False)
     with TemporaryDirectory() as tmp:
         root = Path(tmp)
@@ -80,14 +104,34 @@ def run(
         (root / path).write_bytes(source)
         (root / "package.json").write_text('{"type":"module"}')
         jobs = [
-            (root, target, lvl, seed, policy, setting, None)
+            (
+                root,
+                target,
+                lvl,
+                seed,
+                policy,
+                setting,
+                None,
+                None,
+                None if continuations is None else continuations[setting],
+            )
             for lvl, seed in starts
             for setting in settings
             for policy in policies
         ]
         if interventions is not None:
             jobs = [
-                (root, target, lvl, seed, "shuttle", setting, exchange)
+                (
+                    root,
+                    target,
+                    lvl,
+                    seed,
+                    "shuttle",
+                    setting,
+                    exchange,
+                    None if fresh_meters is None else fresh_meters[setting],
+                    None,
+                )
                 for lvl, seed, setting, exchange in interventions
             ]
         with ProcessPoolExecutor(max_workers=4) as pool:
@@ -102,6 +146,12 @@ def run(
     if interventions is not None:
         meta["relay_plan"] = booking.digest(HERE / "relay" / "PLAN.md")
         meta["interventions"] = interventions
+    if fresh_meters is not None:
+        meta["pulse_plan"] = booking.digest(HERE / "pulse" / "PLAN.md")
+        meta["fresh_meters"] = fresh_meters
+    if continuations is not None:
+        meta["twins_plan"] = booking.digest(HERE / "twins" / "PLAN.md")
+        meta["continuations"] = continuations
     (target / "manifest.json").write_text(json.dumps(meta, indent=1) + "\n")
 
 

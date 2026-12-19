@@ -32,10 +32,30 @@ def priority(base, loads, last_close):
 
 
 def simulate(
-    level, seed, polarity, forward=None, *, fixed=False, late=False, exchange=None
+    level,
+    seed,
+    polarity,
+    forward=None,
+    *,
+    fixed=False,
+    late=False,
+    exchange=None,
+    meter_stream=None,
+    continuation=None,
 ):
     """Run to consent. Fixed and late are full replay controls."""
     rng = np.random.default_rng(seed)
+    if meter_stream is not None and (
+        exchange is None or exchange[0] < 1 or fixed or polarity
+    ):
+        raise ValueError("fresh meters require a controlled Shuttle release")
+    if continuation is not None and (
+        fixed or polarity or exchange is not None or meter_stream is not None
+    ):
+        raise ValueError("a new continuation requires an unmodified Shuttle run")
+    meters = (
+        None if meter_stream is None else np.random.default_rng([seed, meter_stream])
+    )
     faces = sphere.sphere(level).tolist()
     n = len(faces)
     initial = np.array([0, 1, 1, 1, 1, 1, 2], np.uint8)[rng.integers(7, size=n)]
@@ -67,13 +87,22 @@ def simulate(
     journal = []
     readings = []
     while flags[-1] == 3:
+        if len(journal) == 1 and continuation is not None:
+            # All subsequent contact draws and field-meter errors are fresh.
+            rng = np.random.default_rng([seed, continuation])
         peers, order, ids = priority(base, loads, None if fixed else last)
         first = sphere._layers(order, peers, late)
         second = sphere._layers(order, peers, not late)
         writes.idx, writes.layers = ids, first
-        lo, hi = field.central(electric) + np.sqrt(2 / field.S) * rng.normal(
-            size=(2, m)
-        )
+        errors = np.sqrt(2 / field.S) * rng.normal(size=(2, m))
+        fresh = meters is not None and len(journal) >= exchange[0]
+        if fresh:
+            # Keep the old contrast. Replace the independent common error
+            # with a new draw of equal variance before any winner is read.
+            difference = (errors[0] - errors[1]) / 2
+            average = meters.normal(size=m) / np.sqrt(field.S)
+            errors = np.stack([average + difference, average - difference])
+        lo, hi = field.central(electric) + errors
         if exchange is not None and len(journal) + 1 == exchange[0]:
             edges = exchange[1]
             lo[edges], hi[edges] = hi[edges], lo[edges]
@@ -96,9 +125,11 @@ def simulate(
             transport = turns.copy()
         writes.interact(codes, turns, transport, gain)
         loops, gradient = mesh.evaluate(transport)
-        rate = field.channels(loops) + rng.normal(size=(mesh.size, 4)) / np.sqrt(
-            field.S
-        )
+        loop_noise = rng.normal(size=(mesh.size, 4))
+        if fresh:
+            # The matched stream still advances past the unused loop draw.
+            loop_noise = meters.normal(size=loop_noise.shape)
+        rate = field.channels(loops) + loop_noise / np.sqrt(field.S)
         transport, electric = mesh.step(transport, electric, gain, gradient)
         if polarity and not journal:
             electric += Experiment(False, polarity).pulse(mesh)
@@ -142,7 +173,16 @@ def simulate(
     return log, tape, writes.finish()
 
 
-def settle(level, seed, collider, polarity=0, *, exchange=None):
+def settle(
+    level,
+    seed,
+    collider,
+    polarity=0,
+    *,
+    exchange=None,
+    meter_stream=None,
+    continuation=None,
+):
     """Use the Collider at every pass, sending both new orders and new slots."""
     with Popen(
         ["node", spindle.HERE / "repair.mjs", collider],
@@ -161,7 +201,15 @@ def settle(level, seed, collider, polarity=0, *, exchange=None):
             return np.array(codes, np.uint8).reshape(len(loads), 3)
 
         try:
-            return simulate(level, seed, polarity, serve, exchange=exchange)
+            return simulate(
+                level,
+                seed,
+                polarity,
+                serve,
+                exchange=exchange,
+                meter_stream=meter_stream,
+                continuation=continuation,
+            )
         finally:
             proc.stdin.close()
             if proc.wait():

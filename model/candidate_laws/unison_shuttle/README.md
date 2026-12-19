@@ -26,6 +26,25 @@ are tests on actual deliveries.
 | Is there a 3+1D description with particles? | [A conserved current on localized paths](current/README.md) fits the flux changes in a supplied chart. The records also fit transport on the contact network. |
 | Does this establish gravity? | The [flux bound](current/README.md#what-would-require-gravity) and [optical bound](optics/README.md) have different physical premises. Neither set is complete. |
 
+### Can the same moving particles supply the energy?
+
+On [sixteen neutral starts](twins/README.md) both continuations
+have identical first records and end with no charges left.
+The branch with more transfers pays more electric work on
+average. The difference clears six detector errors at both
+prices. A [joint comparison](twins/POWER.md) leaves at least
+0.34 work units on average outside the difference stored in
+the final central electric component. This limit uses the
+declared action calibration and Gaussian detector model.
+
+| Question | Finding |
+|---|---|
+| Can a disappearing pair alone pay for a write? | The [independent instruments](balance/README.md) resolve work even without a disappearance. [Changing the route](exchange/README.md) changes the reconstructed energy at fixed final loads. |
+| What if particles can store energy and share it? | [Whole groups](cost/README.md) with extra transfers pay more per pair on both L2 panels. A fixed opening energy requires other exchange or a residual. |
+| Can one model pay with outward rays? | The [minimum recoil model](recoil/README.md) conserves four-momentum but fails on twelve histories. The broader [sign test](outgoing/README.md) missed its five-error threshold on [24 fresh starts](repeat/README.md). |
+| Does the path signal last? | [New meters](pulse/README.md) distinguish two controlled paths after a direct pulse would have passed under specified causal assumptions. [Natural routes](late/README.md) test conditional predictions without intervention. |
+| Where could an isolated source fit? | The [moment bound](virial/README.md) tests compact traceless stress. [Causal order](range/README.md) bounds distances without imposed synchronization if the links carry physical signals. |
+
 ## 1 · One change of order
 
 Keep the [Spindle opening and interactions](../unison_spindle/law.py).
@@ -115,8 +134,11 @@ gravitational calibrations need their own checks here.
 
 ## 2b · What would settle the gravity question?
 
-The transferred charge helps predict a flux. A flux alone gives
-neither the energy of the carrier nor the area on which it acts.
+The measured current predicts a flux. A source for gravity
+must also account for the work and the energy that persists
+after a charge disappears. The [finite balance](cost/Book.lean)
+constrains that source but does not identify the remaining
+energy or the area on which it acts.
 A useful next comparison is to vary the cancellation route at
 fixed final charge, predict a change in a second, independently
 calibrated beam or freely moving neutral clock, and test that

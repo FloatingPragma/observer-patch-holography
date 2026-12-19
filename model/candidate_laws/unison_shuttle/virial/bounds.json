@@ -1,0 +1,433 @@
+{
+ "manifest": "29d3bfdc11fa1de0e9c97343b57899851428d9b0a731b8cc04f033958bfcee9b",
+ "radius": 0.03125,
+ "inner": 0.00015625,
+ "outer": 0.000625,
+ "adjacent": {
+  "max_trace_fraction": 0.0009765625,
+  "max_light_distance_per_write": 0.03125
+ },
+ "family_tail": 3.4398188625503212e-06,
+ "cases": {
+  "shuttle/L2-240191/quiet": {
+   "writes": 40,
+   "cuts": [
+    1,
+    20,
+    39
+   ],
+   "half_span": 19,
+   "flux": {
+    "measured": 0.6143961805130262,
+    "prediction": 0.5629008531921154,
+    "sigma": 0.05419550002543838,
+    "lower": 0.34341868038583434,
+    "weight": 1743.0769230769229
+   },
+   "no_change_z": 11.336664118324213,
+   "residual_z": 0.9501771788569147,
+   "sum_weight_norm": 0.11093388666388959,
+   "flux_norm_floor": 3.0957058362728542,
+   "energy_floor": 1830.2935513520224,
+   "windows": {
+    "triangle_cost": 0.4649655883124095,
+    "integrated_trace_floor": 16.147568694775345,
+    "confined_energy_floor": 16535.110343449953,
+    "enlarged_energy_floor": 15893.031856449397
+   },
+   "core": {
+    "max_trace_fraction": 2.705159279778393e-06,
+    "max_light_distance_per_write": 0.001644736842105263
+   },
+   "enlarged": {
+    "max_trace_fraction": 2.8144477146814407e-06,
+    "max_light_distance_per_write": 0.0016776315789473685
+   }
+  },
+  "shuttle/L2-241191/quiet": {
+   "writes": 59,
+   "cuts": [
+    1,
+    29,
+    57
+   ],
+   "half_span": 28,
+   "flux": {
+    "measured": 0.5131973382535459,
+    "prediction": 0.5703353802550779,
+    "sigma": 0.05316071568711642,
+    "lower": 0.24739375981796374,
+    "weight": 1825.0
+   },
+   "no_change_z": 9.653695056967038,
+   "residual_z": -1.0748170197298443,
+   "sum_weight_norm": 0.13201128390323738,
+   "flux_norm_floor": 1.8740349499161018,
+   "energy_floor": 670.7439278279428,
+   "windows": {
+    "triangle_cost": 0.35672622969095946,
+    "integrated_trace_floor": 10.922512769276688,
+    "confined_energy_floor": 11184.653075739328,
+    "enlarged_energy_floor": 10750.339365378055
+   },
+   "core": {
+    "max_trace_fraction": 1.2456154336734693e-06,
+    "max_light_distance_per_write": 0.0011160714285714285
+   },
+   "enlarged": {
+    "max_trace_fraction": 1.2959382971938774e-06,
+    "max_light_distance_per_write": 0.0011383928571428571
+   }
+  },
+  "shuttle/L2-242191/quiet": {
+   "writes": 75,
+   "cuts": [
+    1,
+    37,
+    73
+   ],
+   "half_span": 36,
+   "flux": {
+    "measured": 0.5542210696592975,
+    "prediction": 0.5771243517236522,
+    "sigma": 0.0675147305695354,
+    "lower": 0.21664741681162053,
+    "weight": 1151.702702702703
+   },
+   "no_change_z": 8.20889108175421,
+   "residual_z": -0.33923385120771377,
+   "sum_weight_norm": 0.18119103277819093,
+   "flux_norm_floor": 1.1956850926327813,
+   "energy_floor": 273.0454896711007,
+   "windows": {
+    "triangle_cost": 0.6475109567891245,
+    "integrated_trace_floor": 4.614663432148464,
+    "confined_energy_floor": 4725.415354520027,
+    "enlarged_energy_floor": 4541.921717147277
+   },
+   "core": {
+    "max_trace_fraction": 7.535204475308642e-07,
+    "max_light_distance_per_write": 0.0008680555555555555
+   },
+   "enlarged": {
+    "max_trace_fraction": 7.839626736111112e-07,
+    "max_light_distance_per_write": 0.0008854166666666667
+   }
+  },
+  "shuttle/L2-243191/quiet": {
+   "writes": 37,
+   "cuts": [
+    1,
+    18,
+    35
+   ],
+   "half_span": 17,
+   "flux": {
+    "measured": 0.6129558859309341,
+    "prediction": 0.5694004458523996,
+    "sigma": 0.06048883165290091,
+    "lower": 0.31051172766642954,
+    "weight": 1420.4999999999998
+   },
+   "no_change_z": 10.133372875313887,
+   "residual_z": 0.7200575525820343,
+   "sum_weight_norm": 0.11673628297982482,
+   "flux_norm_floor": 2.659941877026309,
+   "energy_floor": 1351.2810034885097,
+   "windows": {
+    "triangle_cost": 0.6111412282954194,
+    "integrated_trace_floor": 10.043719042424131,
+    "confined_energy_floor": 10284.76829944231,
+    "enlarged_energy_floor": 9885.398211690033
+   },
+   "core": {
+    "max_trace_fraction": 3.3791089965397925e-06,
+    "max_light_distance_per_write": 0.001838235294117647
+   },
+   "enlarged": {
+    "max_trace_fraction": 3.515625e-06,
+    "max_light_distance_per_write": 0.001875
+   }
+  },
+  "shuttle/L2-244191/quiet": {
+   "writes": 66,
+   "cuts": [
+    1,
+    33,
+    65
+   ],
+   "half_span": 32,
+   "flux": {
+    "measured": 0.6421612794940992,
+    "prediction": 0.5609639386971144,
+    "sigma": 0.046580045649155036,
+    "lower": 0.409261051248324,
+    "weight": 2314.861538461538
+   },
+   "no_change_z": 13.786188281800191,
+   "residual_z": 1.7431786436743808,
+   "sum_weight_norm": 0.12252531465838255,
+   "flux_norm_floor": 3.3402162841972713,
+   "energy_floor": 2130.838601077293,
+   "windows": {
+    "triangle_cost": 0.2542035670542996,
+    "integrated_trace_floor": 41.94684618207296,
+    "confined_energy_floor": 42953.57049044271,
+    "enlarged_energy_floor": 41285.630998118715
+   },
+   "core": {
+    "max_trace_fraction": 9.5367431640625e-07,
+    "max_light_distance_per_write": 0.0009765625
+   },
+   "enlarged": {
+    "max_trace_fraction": 9.922027587890625e-07,
+    "max_light_distance_per_write": 0.00099609375
+   }
+  },
+  "shuttle/L2-245191/quiet": {
+   "writes": 37,
+   "cuts": [
+    1,
+    18,
+    35
+   ],
+   "half_span": 17,
+   "flux": {
+    "measured": 0.5623770951021247,
+    "prediction": 0.5318702823595193,
+    "sigma": 0.06397005609580032,
+    "lower": 0.24252681462312314,
+    "weight": 1192.3333333333333
+   },
+   "no_change_z": 8.79125530638772,
+   "residual_z": 0.4768920742686087,
+   "sum_weight_norm": 0.12414735923887237,
+   "flux_norm_floor": 1.9535398586809765,
+   "energy_floor": 728.8630450089403,
+   "windows": {
+    "triangle_cost": 0.72187713452783,
+    "integrated_trace_floor": 5.187240245512684,
+    "confined_energy_floor": 5311.734011404988,
+    "enlarged_energy_floor": 5105.472906002488
+   },
+   "core": {
+    "max_trace_fraction": 3.3791089965397925e-06,
+    "max_light_distance_per_write": 0.001838235294117647
+   },
+   "enlarged": {
+    "max_trace_fraction": 3.515625e-06,
+    "max_light_distance_per_write": 0.001875
+   }
+  },
+  "shuttle/L2-246191/quiet": {
+   "writes": 41,
+   "cuts": [
+    1,
+    20,
+    39
+   ],
+   "half_span": 19,
+   "flux": {
+    "measured": 0.5284270619062659,
+    "prediction": 0.5609699769053118,
+    "sigma": 0.05848262117296095,
+    "lower": 0.23601395604146114,
+    "weight": 1515.5
+   },
+   "no_change_z": 9.03562547826739,
+   "residual_z": -0.5564544534144775,
+   "sum_weight_norm": 0.11936277981435742,
+   "flux_norm_floor": 1.9772826705990678,
+   "energy_floor": 746.6875290118772,
+   "windows": {
+    "triangle_cost": 0.539859621433575,
+    "integrated_trace_floor": 6.568627682546165,
+    "confined_energy_floor": 6726.274746927273,
+    "enlarged_energy_floor": 6465.085300775925
+   },
+   "core": {
+    "max_trace_fraction": 2.705159279778393e-06,
+    "max_light_distance_per_write": 0.001644736842105263
+   },
+   "enlarged": {
+    "max_trace_fraction": 2.8144477146814407e-06,
+    "max_light_distance_per_write": 0.0016776315789473685
+   }
+  },
+  "shuttle/L2-247191/quiet": {
+   "writes": 119,
+   "cuts": [
+    1,
+    59,
+    117
+   ],
+   "half_span": 58,
+   "flux": {
+    "measured": 0.5712065480278555,
+    "prediction": 0.5566415413957625,
+    "sigma": 0.04229950433560458,
+    "lower": 0.3597090263498326,
+    "weight": 2781.5423728813557
+   },
+   "no_change_z": 13.503859134988877,
+   "residual_z": 0.3443304327288132,
+   "sum_weight_norm": 0.14630584290238222,
+   "flux_norm_floor": 2.458610122562478,
+   "energy_floor": 1154.464833852893,
+   "windows": {
+    "triangle_cost": 0.171709933596598,
+    "integrated_trace_floor": 47.97195023985154,
+    "confined_energy_floor": 49123.277045607974,
+    "enlarged_energy_floor": 47215.76032834292
+   },
+   "core": {
+    "max_trace_fraction": 2.9029800832342447e-07,
+    "max_light_distance_per_write": 0.0005387931034482759
+   },
+   "enlarged": {
+    "max_trace_fraction": 3.0202604785969087e-07,
+    "max_light_distance_per_write": 0.0005495689655172414
+   }
+  },
+  "shuttle/L2-248191/quiet": {
+   "writes": 38,
+   "cuts": [
+    1,
+    19,
+    37
+   ],
+   "half_span": 18,
+   "flux": {
+    "measured": 0.49513511401856264,
+    "prediction": 0.5583215082100143,
+    "sigma": 0.06219690650655274,
+    "lower": 0.18415058148579894,
+    "weight": 1333.243243243243
+   },
+   "no_change_z": 7.960767533774333,
+   "residual_z": -1.0159089533624093,
+   "sum_weight_norm": 0.12196866477295129,
+   "flux_norm_floor": 1.5098187868876103,
+   "energy_floor": 435.3625095158036,
+   "windows": {
+    "triangle_cost": 0.6309615732473788,
+    "integrated_trace_floor": 3.4215540222248095,
+    "confined_energy_floor": 3503.671318758205,
+    "enlarged_energy_floor": 3367.619491309309
+   },
+   "core": {
+    "max_trace_fraction": 3.0140817901234566e-06,
+    "max_light_distance_per_write": 0.001736111111111111
+   },
+   "enlarged": {
+    "max_trace_fraction": 3.135850694444445e-06,
+    "max_light_distance_per_write": 0.0017708333333333335
+   }
+  },
+  "shuttle/L2-249191/quiet": {
+   "writes": 66,
+   "cuts": [
+    1,
+    33,
+    65
+   ],
+   "half_span": 32,
+   "flux": {
+    "measured": 0.5421772937488349,
+    "prediction": 0.5442725425847789,
+    "sigma": 0.050015278929822854,
+    "lower": 0.2921008990997207,
+    "weight": 1968.923076923077
+   },
+   "no_change_z": 10.840233331689934,
+   "residual_z": -0.041892175366727284,
+   "sum_weight_norm": 0.1312643724767012,
+   "flux_norm_floor": 2.2252869806814277,
+   "energy_floor": 945.7436451664523,
+   "windows": {
+    "triangle_cost": 0.2887875726755723,
+    "integrated_trace_floor": 18.809073782654774,
+    "confined_energy_floor": 19260.49155343849,
+    "enlarged_energy_floor": 18512.583192462986
+   },
+   "core": {
+    "max_trace_fraction": 9.5367431640625e-07,
+    "max_light_distance_per_write": 0.0009765625
+   },
+   "enlarged": {
+    "max_trace_fraction": 9.922027587890625e-07,
+    "max_light_distance_per_write": 0.00099609375
+   }
+  },
+  "shuttle/L2-250191/quiet": {
+   "writes": 73,
+   "cuts": [
+    1,
+    36,
+    71
+   ],
+   "half_span": 35,
+   "flux": {
+    "measured": 0.5834698399264611,
+    "prediction": 0.5367303880826035,
+    "sigma": 0.04337900215292627,
+    "lower": 0.3665748291618297,
+    "weight": 2606.833333333333
+   },
+   "no_change_z": 13.450513173851355,
+   "residual_z": 1.0774671966654394,
+   "sum_weight_norm": 0.12073692634466293,
+   "flux_norm_floor": 3.036145115334335,
+   "energy_floor": 1760.5421538343433,
+   "windows": {
+    "triangle_cost": 0.18958580240987122,
+    "integrated_trace_floor": 45.12316911279875,
+    "confined_energy_floor": 46206.12517150592,
+    "enlarged_energy_floor": 44411.88501682614
+   },
+   "core": {
+    "max_trace_fraction": 7.971938775510203e-07,
+    "max_light_distance_per_write": 0.0008928571428571428
+   },
+   "enlarged": {
+    "max_trace_fraction": 8.294005102040817e-07,
+    "max_light_distance_per_write": 0.0009107142857142857
+   }
+  },
+  "shuttle/L2-251191/quiet": {
+   "writes": 99,
+   "cuts": [
+    1,
+    49,
+    97
+   ],
+   "half_span": 48,
+   "flux": {
+    "measured": 0.5490078223876238,
+    "prediction": 0.5816787423385805,
+    "sigma": 0.05150646419575776,
+    "lower": 0.291475501408835,
+    "weight": 1974.5102040816325
+   },
+   "no_change_z": 10.659008164509997,
+   "residual_z": -0.6343071779648117,
+   "sum_weight_norm": 0.16273366619408836,
+   "flux_norm_floor": 1.7911198599876652,
+   "energy_floor": 612.703944766951,
+   "windows": {
+    "triangle_cost": 0.2716010038314435,
+    "integrated_trace_floor": 19.913741641611804,
+    "confined_energy_floor": 20391.671441010487,
+    "enlarged_energy_floor": 19599.837986361483
+   },
+   "core": {
+    "max_trace_fraction": 4.238552517361111e-07,
+    "max_light_distance_per_write": 0.0006510416666666666
+   },
+   "enlarged": {
+    "max_trace_fraction": 4.409790039062501e-07,
+    "max_light_distance_per_write": 0.0006640625
+   }
+  }
+ }
+}

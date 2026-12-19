@@ -1,6 +1,7 @@
 # Reproduce the Shuttle comparisons
 
-Every saved execution starts with a random sphere of 320 homes.
+Most runs start with a random sphere of 320 homes at L2.
+The neutral pairs use 80 homes at L1.
 The forward service uses the [Collider adapter](../unison_spindle/repair.mjs)
 on every pass and the [runner](run.py) repeats the full law under
 late legal service. It checks all comparison words, loads, meters,
@@ -13,6 +14,10 @@ Counts of executions are separate from counts of independent starts.
 | [Initial](sample/manifest.json) | 48 | 3,835 | Eight starts, both laws, quiet and two field pulses |
 | [Routes](relay/sample/manifest.json) | 24 | 2,367 | Same eight starts, two paths and one even control |
 | [Quiet](quiet/sample/manifest.json) | 12 | 750 | Twelve new starts without interventions |
+| [Fresh meters](pulse/sample/manifest.json) | 24 | 2,367 | Route preparations with new post-release readings |
+| [Repeat](repeat/sample/manifest.json) | 24 | 2,536 | Further unmodified random starts |
+| [Twins](twins/sample/manifest.json) | 32 | 2,372 | Sixteen neutral L1 starts with two futures each |
+| **Total** | **164** | **14,227** | Includes Spindle comparisons and repeated starts |
 
 ## What the receiver sees
 
@@ -21,7 +26,7 @@ comparison words, `pass.npz` with the instruments and `versions.npz`
 with the hand and journal commitments. The [reader](records.py)
 uses the saved files to check execution and deliver packets. It
 then works from each receiver's copy. Home numbers 0 and 319
-refer to this level. A receiver has the shared survey at its
+refer to L2. The L1 receivers are 0 and 79. A receiver has the shared survey at its
 seal. It had no advance knowledge of later writes during repair.
 The conditional forecasts reconstruct earlier available inputs
 from that survey. The clock of each origin counts its own writes.
@@ -49,10 +54,29 @@ python -m "$s.quiet.forward"
 python -m "$s.quiet.ambiguous"
 python -m "$s.hands.read"
 python -m "$s.clock_path.read"
+python -m "$s.balance.work"
+python -m "$s.exchange.read"
+python -m "$s.late.read"
+python -m "$s.virial.read"
+python -m "$s.range.read"
+python -m "$s.pulse.read"
+python -m "$s.recoil.read"
+python -m "$s.outgoing.read"
+python -m "$s.outgoing.model"
+python -m "$s.repeat.read"
+python -m "$s.cost.read"
+python -m "$s.cost.robust"
+python -m "$s.twins.read"
+python -m "$s.twins.end"
+python -m "$s.twins.joint"
+python -m "$s.twins.split"
 python -m pytest -q model/candidate_laws/unison_shuttle
 python -m "$s.exits.test_exits"
 python -m "$s.quiet.test_ambiguous"
-(cd Lean && lake env lean ../model/candidate_laws/unison_shuttle/Order.lean)
+for proof in Order virial/Virial range/Reach recoil/Kicks cost/Book
+do
+  (cd Lean && lake env lean "../model/candidate_laws/unison_shuttle/$proof.lean")
+done
 ~~~
 
 ## Run the repair again
@@ -71,7 +95,10 @@ work=$(mktemp -d)
 python -m "$s.run" ../large-defect-collider "$work/initial"
 python -m "$s.relay.run" ../large-defect-collider "$work/routes"
 python -m "$s.quiet.run" ../large-defect-collider "$work/quiet"
-for panel in initial routes quiet
+python -m "$s.pulse.run" ../large-defect-collider "$work/pulse"
+python -m "$s.repeat.run" ../large-defect-collider "$work/repeat"
+python -m "$s.twins.run" ../large-defect-collider "$work/twins"
+for panel in initial routes quiet pulse repeat twins
 do
   python -m "$s.records" "$work/$panel"
 done
