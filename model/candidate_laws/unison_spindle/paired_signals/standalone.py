@@ -13,13 +13,15 @@ from . import choice, read, replica
 KERNEL = '5e1371f8276a9b01989c3dbc855c178da660f31d'
 
 
-def run(out, ldc, selected):
+def run(out, ldc, selected, *, arm='spindle'):
+    if arm not in ('spindle', 'loom'):
+        raise ValueError('unknown standalone law')
     head = subprocess.check_output(['git', '-C', ldc, 'rev-parse', 'HEAD'], text=True).strip()
     if head != KERNEL or subprocess.check_output(['git', '-C', ldc, 'status', '--porcelain']):
         raise ValueError('different standalone kernel')
     out.mkdir(parents=True, exist_ok=False)
     for key in selected:
-        subprocess.run(['node', ldc/'tools/unison.mjs', 'run', 'spindle', '2',
+        subprocess.run(['node', ldc/'tools/unison.mjs', 'run', arm, '2',
                         key.split('-')[1], '--out', out/'records'/key], check=True)
 
 

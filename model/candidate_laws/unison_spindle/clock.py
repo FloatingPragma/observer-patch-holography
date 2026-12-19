@@ -19,9 +19,13 @@ DTYPE = [('write', int), ('receiver', int), ('age', int), ('stay', bool),
          ('plus', bool), ('poly', complex, (STOP+1,)), ('high', complex)]
 
 
-def design(info, contrast, signs):
+def design(info, contrast, signs, *, native=False):
     """Amplitudes polynomial in exp(-i low), plus one power of exp(-i high)."""
     m = reader.layout(info)
+    if native:
+        from ..unison_loom.connection import Mesh
+        mesh = Mesh(info)
+        np.testing.assert_array_equal(mesh.ends, m.pair)
     n, stop = m.n, min(info['passes'], STOP)
     codes = sphere._codes(info).reshape(n, -1, 3)[:, :stop].astype(int)
     ask = (codes//27 != codes//3 % 3).any(axis=2).T
@@ -35,7 +39,12 @@ def design(info, contrast, signs):
     hand = np.tile(reader.RESET[None, :, None], (n, 1, 1))
     rows = []
     for k in range(stop):
-        turns = reader.pulses(generators, np.sqrt(reader.S)*contrast[k]/2)
+        phase = np.sqrt(reader.S)*contrast[k]/2
+        if native:
+            c = np.expm1(1j*phase)[:, None, None]
+            turns = np.eye(5)+c*ports.P[m.port]+c.conj()*ports.Q[m.port]
+        else:
+            turns = reader.pulses(generators, phase)
         if k == 0:
             link = turns.copy()
         code = codes[left, k, slot]
@@ -73,7 +82,9 @@ def design(info, contrast, signs):
         hand[end] = 0
         hand[end, :, 0] = reader.RESET
         age[end] = 0
-        if k+1 < stop:
+        if k+1 < stop and native:
+            link, electric = mesh.step(link, electric, gain)
+        elif k+1 < stop:
             _, grad = reader.loops_and_gradient(m, link)
             electric += gain[:, None, None]*reader.Y - reader.H*grad
             link = link @ reader.drift(electric)
