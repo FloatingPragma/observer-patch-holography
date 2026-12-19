@@ -1,5 +1,17 @@
 # Unison Spindle
 
+**Does the angular response show expansion?** In all four
+settled L3 histories the [two broad angular bands](optical_response/ANGULAR.md)
+respond more weakly late in the records. A direct radius
+calibration would give growth but fails a focusing check at
+the opening. [Directional fits](optical_response/SKY.md)
+predict some withheld measurements. Both [regular interiors](optical_response/RADAR.md)
+focus radial light and agree on the fitted sky, resting clocks
+and assumed radial delay. Their volumes change in opposite
+directions. A [relay deadline](optical_response/RELAY.md) could
+distinguish them. [Field signals,
+clock tests and replay](optical_response/README.md)
+
 **Does the apparent pull survive when the path stays open?**
 Two outside partners [read a transmitted signal](free_signal/README.md)
 on 175 of 176 L2 spheres and all four L3 spheres. Two L3

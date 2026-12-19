@@ -1,0 +1,138 @@
+{
+ "L3-1804": {
+  "fine": {
+   "angle": "0.02313",
+   "launch": 146,
+   "relay": 191,
+   "deadline": 237,
+   "through_stop": true,
+   "shrink_upper": 0.9966225133553086,
+   "grow_lower": 1.0034124525625914
+  },
+  "chart": {
+   "angle": 0.16105278538883439,
+   "shrink_upper": 6.939422469067081,
+   "necessary_time_if_within_seven": 7.070404313404696,
+   "separates": true,
+   "start": 146,
+   "deadline": 243,
+   "last": 316,
+   "any_home": {
+    "total": 95,
+    "homes": 81
+   },
+   "0": {
+    "opportunities": 74,
+    "launches": 2,
+    "both": 0
+   },
+   "1279": {
+    "opportunities": 74,
+    "launches": 3,
+    "both": 0
+   }
+  }
+ },
+ "L3-2804": {
+  "fine": {
+   "angle": "0.02365",
+   "launch": 44,
+   "relay": 89,
+   "deadline": 135,
+   "through_stop": false,
+   "shrink_upper": 0.989484223761116,
+   "grow_lower": 1.0092136095405075
+  },
+  "chart": {
+   "angle": 0.16105278538883439,
+   "shrink_upper": 6.738232567278588,
+   "necessary_time_if_within_seven": 6.969642527301447,
+   "separates": false,
+   "start": 44,
+   "deadline": 141,
+   "last": 112,
+   "any_home": {
+    "total": 0,
+    "homes": 0
+   },
+   "0": {
+    "opportunities": 0,
+    "launches": 0,
+    "both": 0
+   },
+   "1279": {
+    "opportunities": 0,
+    "launches": 0,
+    "both": 0
+   }
+  }
+ },
+ "L3-3804": {
+  "fine": {
+   "angle": "0.02324",
+   "launch": 117,
+   "relay": 162,
+   "deadline": 208,
+   "through_stop": true,
+   "shrink_upper": 0.9952221228449828,
+   "grow_lower": 1.0049475042681615
+  },
+  "chart": {
+   "angle": 0.16105278538883439,
+   "shrink_upper": 6.896871983786998,
+   "necessary_time_if_within_seven": 7.049191199143069,
+   "separates": true,
+   "start": 117,
+   "deadline": 214,
+   "last": 259,
+   "any_home": {
+    "total": 55,
+    "homes": 48
+   },
+   "0": {
+    "opportunities": 46,
+    "launches": 3,
+    "both": 0
+   },
+   "1279": {
+    "opportunities": 46,
+    "launches": 0,
+    "both": 0
+   }
+  }
+ },
+ "L3-41004": {
+  "fine": {
+   "angle": "0.02340",
+   "launch": 124,
+   "relay": 169,
+   "deadline": 215,
+   "through_stop": true,
+   "shrink_upper": 0.9929406262660718,
+   "grow_lower": 1.006587869989941
+  },
+  "chart": {
+   "angle": 0.16105278538883439,
+   "shrink_upper": 6.834011260748899,
+   "necessary_time_if_within_seven": 7.017843581636088,
+   "separates": true,
+   "start": 124,
+   "deadline": 221,
+   "last": 272,
+   "any_home": {
+    "total": 83,
+    "homes": 60
+   },
+   "0": {
+    "opportunities": 52,
+    "launches": 0,
+    "both": 0
+   },
+   "1279": {
+    "opportunities": 52,
+    "launches": 4,
+    "both": 0
+   }
+  }
+ }
+}
