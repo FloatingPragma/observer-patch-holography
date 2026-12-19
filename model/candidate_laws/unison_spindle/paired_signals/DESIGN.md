@@ -57,3 +57,27 @@ bounds. The tail windows at lags 33–48 are disjoint from one another.
 The measurements can overlap the earlier study and cannot provide
 an independent replication. This tests timing on the same loops
 over a longer window.
+
+## Independent check on reference Spindle
+
+Use the selection and 48-report comparison at commit 0fbf9e20e
+without changing either after reading any new outcome. Test
+L2-266093 through L2-425093 by thousands with both reference
+Spindle and Loom on the pinned Collider. Compare the delivered
+fields, count them once and keep every inclusion and exclusion.
+Report the four sign tests, orthogonal controls, centroid sets and
+the resulting outer bound on the change. Use the same 0.001 risk
+per fixed test. A distant response can be decoded even if timing
+cannot be resolved.
+
+Also test the timing **within** spheres. For each of the two sends
+take the near and far sums A and their lag moments M in that
+sphere alone. Count strictly positive values of
+A(near) M(far) − M(near) A(far). Under the null that the two
+expected rows are collinear on every sphere the sign is fair.
+After whitening the two coordinates the rows have independent
+spherical Gaussian errors. Reflection in their common mean line
+reverses the sign and preserves their joint law. Use the upper
+fair binomial tail separately on each send. This extra check was
+chosen after seeing the pooled results on the earlier instruments
+and before reading the new detectors.
