@@ -102,7 +102,7 @@ def responder(local):
     return records
 
 
-def verify(a, n, c, setting):
+def verify(a, n, c, setting, *, source=0):
     mesh, ids, _, _, ends = r.chart()
     seed, q, mode = setting
     lab, word = a["lab"], a["word"].astype(int)
@@ -115,6 +115,7 @@ def verify(a, n, c, setting):
     old, peer, new, other = [word // j % 3 for j in (27, 9, 3, 1)]
     initial = np.ones(80, int)
     initial[[r.A, r.R]] += [q, -q]
+    initial[[8, 12]] += [-source, source]
     np.testing.assert_array_equal(old[0, :, 0], initial)
     np.testing.assert_array_equal(old[1:, :, 0], new[:-1, :, -1])
     np.testing.assert_array_equal(old[:, :, 1:], new[:, :, :-1])
@@ -143,14 +144,18 @@ def verify(a, n, c, setting):
         "isolation",
     )
     check(np.all(new[-1, :, -1] == 1), "unsettled")
-    check(
-        np.all((old[:c] == new[:c]) | ((old[:c] + peer[:c]) % 2 == 1)), "cancellation"
-    )
+    cancellations = (x[:c] != z[:c]) & ((x[:c] + y[:c]) % 2 == 0)
+    expected = np.zeros_like(cancellations)
+    expected[0, ids[8, 12]] = bool(source)
+    np.testing.assert_array_equal(cancellations, expected)
     nodes = set(sum(r.ROUTES, ()))
-    check(np.all(old[:c, list(set(range(80)) - nodes - {r.R})] == 1), "escaped")
+    outside = list(set(range(80)) - nodes - {r.R})
+    if source:
+        np.testing.assert_array_equal(lab[0, [8, 12], 0], [12, 8])
+    check(np.all(new[:c, outside] == 1), "escaped")
     flips = np.unpackbits(a["mask"], axis=-1).astype(bool)
     check(flips.shape == (c, 120), "mask")
-    if mode != "forward":
+    if mode not in ("forward", "guard"):
         check(not np.any(flips[:, list(r.chart()[3])]), "conditioned an interior")
     return (x[:c] != z[:c]).sum(axis=1)
 
@@ -260,14 +265,15 @@ def one(a, c, n, setting):
     )
 
 
-def packets(view):
+def packets(view, book=r.BOOK, pin=None):
+    pin = r.pin() if pin is None else pin
     meta = json.loads((view / "manifest.json").read_bytes())
     check(
-        list(meta["cases"]) == list(r.BOOK)
-        and all(meta[k] == v for k, v in r.pin().items() if k != "numpy"),
+        list(meta["cases"]) == list(book)
+        and all(meta[k] == v for k, v in pin.items() if k != "numpy"),
         "registration",
     )
-    for key, setting in r.BOOK.items():
+    for key, setting in book.items():
         row = meta["cases"][key]
         stamps = row["seals"]
         path = view / (key + ".npz")

@@ -41,6 +41,8 @@ def pin():
 
 
 def limits(setting):
+    if setting[-1] == "guard":
+        return (10, 4416)
     return (10, 1536) if setting[-1] == "forward" else (96, 8192)
 
 
@@ -89,7 +91,12 @@ class Endpoint:
         self.due = None
 
     def sending(self):
-        return self.due[1] if self.due and self.due[0] == self.time + 1 else None
+        return (
+            self.due[1]
+            if self.due
+            and 0 <= self.time + 1 - self.due[0] <= int(self.mode == "guard")
+            else None
+        )
 
     def commit(self, lab, words, lo, hi):
         self.time += 1
@@ -109,18 +116,18 @@ class Endpoint:
         if self.index == 0:
             if peer == 4:
                 self.done += 1
-                self.due = (t + 1, self.peers[bit])
+                self.due = (t + 1 + int(self.mode == "guard"), self.peers[bit])
             else:
                 self.due = (t + 1, peer)
         else:
             delay = 0
             if peer != 7 and self.mode != "prompt" and self.peers[bit] != peer:
                 delay = self.wait
-            self.due = (t + 1 + delay, 7)
+            self.due = (t + 1 + int(self.mode == "guard") + delay, 7)
 
 
 @contextmanager
-def laboratory(setting, frozen=None):
+def laboratory(setting, frozen=None, *, preparation=None):
     seed, q, mode = setting
     wait, cap = limits(setting)
     mesh, ids, wall, forward, ends = chart()
@@ -129,7 +136,13 @@ def laboratory(setting, frozen=None):
     base = np.full(120, -1)
     for i, h in wall.items():
         base[i] = h
-    if mode == "forward":
+    count = 192 if mode == "guard" else COUNT
+    if preparation is not None:
+        if mode != "guard":
+            raise ValueError("a source needs guarded gates")
+        stations = [Endpoint(i, mode, 0) for i in range(2)]
+        count, cap = 1, 14
+    if mode in ("forward", "guard"):
         for i, h in forward.items():
             base[i] = h
     for h, edges in zip((A, B), ends, strict=True):
@@ -141,7 +154,7 @@ def laboratory(setting, frozen=None):
 
     def commit(writer, codes, lo, hi, rate, close, flag, lab=None):
         result = original(writer, codes, lo, hi, rate, close, flag, lab)
-        if stations[0].done < COUNT and stations[0].time < cap:
+        if stations[0].done < count and stations[0].time < cap:
             for h, actor, e in zip((A, B), stations, ends, strict=True):
                 actor.commit(lab[h], codes[h], lo[e], hi[e])
         return result
@@ -156,11 +169,19 @@ def laboratory(setting, frozen=None):
                 raise ValueError("unexpected opening")
             self.loaded = True
             values.fill(1)
+            if preparation is not None:
+                preparation.loads(values)
             values[A], values[R] = (6, 0) if q == 1 else (0, 6)
             return values
 
+        def permutation(self, n):
+            raw = super().permutation(n)
+            return raw if preparation is None else preparation.ballot(raw)
+
         def normal(self, *, size):
             z = super().normal(size=size)
+            if preparation is not None:
+                preparation.condition(z, size, self.tick, ids)
             if size != (2, 120):
                 return z
             self.tick += 1
@@ -169,7 +190,7 @@ def laboratory(setting, frozen=None):
                     return z
                 mask = frozen[self.tick - 1]
             else:
-                if self.tick > cap or stations[0].done >= COUNT:
+                if self.tick > cap or stations[0].done >= count:
                     return z
                 if stations[0].time != self.tick - 1:
                     raise ValueError("previous write")

@@ -1,0 +1,259 @@
+{
+ "packets": "b0ffcb327949535f2c49ad5ada09f322091215d5c0009f962cff210779444e19",
+ "starts": {
+  "L3-1573001": {
+   "writes": 622,
+   "confirmed_steps": 8542,
+   "close": {
+    "total": 2682,
+    "home_0": {
+     "trips": 5,
+     "pairs": 3,
+     "relays": 0
+    },
+    "busiest": {
+     "home": 96,
+     "trips": 17,
+     "pairs": 11,
+     "relays": 4,
+     "most_visits": [
+      [
+       99,
+       7
+      ],
+      [
+       320,
+       7
+      ],
+      [
+       592,
+       6
+      ],
+      [
+       147,
+       5
+      ],
+      [
+       97,
+       4
+      ]
+     ]
+    },
+    "maxima": {
+     "trips": 17,
+     "pairs": 11,
+     "relays": 4
+    },
+    "at_least_15": 1,
+    "pass_necessary": []
+   },
+   "extra_write": {
+    "total": 1188,
+    "home_0": {
+     "trips": 2,
+     "pairs": 0,
+     "relays": 0
+    },
+    "busiest": {
+     "home": 198,
+     "trips": 9,
+     "pairs": 4,
+     "relays": 0,
+     "most_visits": [
+      [
+       138,
+       2
+      ],
+      [
+       199,
+       2
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       25,
+       1
+      ],
+      [
+       69,
+       1
+      ]
+     ]
+    },
+    "maxima": {
+     "trips": 9,
+     "pairs": 5,
+     "relays": 0
+    },
+    "at_least_15": 0,
+    "pass_necessary": []
+   }
+  },
+  "L3-1573002": {
+   "writes": 75,
+   "confirmed_steps": 3822,
+   "close": {
+    "total": 714,
+    "home_0": {
+     "trips": 2,
+     "pairs": 0,
+     "relays": 0
+    },
+    "busiest": {
+     "home": 64,
+     "trips": 5,
+     "pairs": 0,
+     "relays": 0,
+     "most_visits": [
+      [
+       0,
+       2
+      ],
+      [
+       128,
+       2
+      ],
+      [
+       67,
+       1
+      ]
+     ]
+    },
+    "maxima": {
+     "trips": 5,
+     "pairs": 5,
+     "relays": 0
+    },
+    "at_least_15": 0,
+    "pass_necessary": []
+   },
+   "extra_write": {
+    "total": 224,
+    "home_0": {
+     "trips": 0,
+     "pairs": 0,
+     "relays": 0
+    },
+    "busiest": {
+     "home": 326,
+     "trips": 3,
+     "pairs": 0,
+     "relays": 0,
+     "most_visits": [
+      [
+       105,
+       1
+      ],
+      [
+       110,
+       1
+      ],
+      [
+       333,
+       1
+      ]
+     ]
+    },
+    "maxima": {
+     "trips": 3,
+     "pairs": 2,
+     "relays": 0
+    },
+    "at_least_15": 0,
+    "pass_necessary": []
+   }
+  },
+  "L3-1573003": {
+   "writes": 1400,
+   "confirmed_steps": 9143,
+   "close": {
+    "total": 2882,
+    "home_0": {
+     "trips": 0,
+     "pairs": 0,
+     "relays": 0
+    },
+    "busiest": {
+     "home": 794,
+     "trips": 14,
+     "pairs": 11,
+     "relays": 3,
+     "most_visits": [
+      [
+       817,
+       8
+      ],
+      [
+       795,
+       5
+      ],
+      [
+       797,
+       5
+      ],
+      [
+       816,
+       4
+      ],
+      [
+       789,
+       3
+      ]
+     ]
+    },
+    "maxima": {
+     "trips": 14,
+     "pairs": 11,
+     "relays": 4
+    },
+    "at_least_15": 0,
+    "pass_necessary": []
+   },
+   "extra_write": {
+    "total": 1475,
+    "home_0": {
+     "trips": 0,
+     "pairs": 0,
+     "relays": 0
+    },
+    "busiest": {
+     "home": 484,
+     "trips": 8,
+     "pairs": 6,
+     "relays": 0,
+     "most_visits": [
+      [
+       487,
+       2
+      ],
+      [
+       787,
+       2
+      ],
+      [
+       44,
+       1
+      ],
+      [
+       47,
+       1
+      ],
+      [
+       52,
+       1
+      ]
+     ]
+    },
+    "maxima": {
+     "trips": 8,
+     "pairs": 6,
+     "relays": 0
+    },
+    "at_least_15": 0,
+    "pass_necessary": []
+   }
+  }
+ }
+}

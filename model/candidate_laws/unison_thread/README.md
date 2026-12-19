@@ -13,6 +13,38 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## Can one home distinguish three directions?
+
+[Home 294](seat_stock/README.md) reads a transfer between two
+other homes from its own next contact order. It identifies all
+four exterior outcomes on 127 fresh exterior trials and all 129
+inside cases. The [finite proof](seat_stock/SeatOrder.lean) gives
+the precise exception for tied scores. Other ordinary settlements
+show [four possible outcomes on one repeated comparison](seat_stock/OBSERVED.md).
+
+The same choices fill a finite register at the fair preparation.
+Varying their mixture gives three independent statistical directions
+on 294's records. The [area test](seat_stock/GEOMETRY.md) rules out
+using the same inside report unchanged at two radii with one area
+coefficient. Identifying physical positions and a boundary that
+observers can survey remains open.
+
+## How far did a reply travel?
+
+On two [controlled L1 spheres](active_echo/README.md) home 0 can
+decode all 384 guarded replies. [Clock comparisons](active_echo/CALIBRATION.md)
+bound the relative rate but allow arbitrary delay in place of
+flight. A [measured source](active_echo/SOURCE.md) changes the
+return time. Recalibrating the blank reverses the average effect
+over source signs.
+
+Ordinary L3 records include [eleven identifiable returns](unique_return/README.md)
+and a [one-contact response](return_key/README.md). The latter
+pools senders. The [hand timing test](slot_clock/README.md) needs
+a separate delivery calibration. A [one-clock test of dimension](six_stations/README.md)
+specifies fifteen timed tours. No surveyed ordinary history supplies
+the five relays with enough repeat visits.
+
 ## Can one interaction change both motion and a clock reading?
 
 In [2,352 controlled L1 trials](source_release/README.md) a single

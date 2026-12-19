@@ -6,6 +6,16 @@
 
 ## New measurements
 
+* [Seat readings](seat_stock/REPLAY.md) cover 128 offer settings
+  and 256 fresh continuations of one L2 opening. A [separate
+  reader](seat_stock/OBSERVED.md#replay) checks three ordinary L3 histories.
+* [Timed replies and source effects](active_echo/REPLAY.md) cover
+  repeated exchanges on eight histories and 576 single
+  exchanges, each on a fully settled L1 preparation.
+* [Identified returns](unique_return/README.md), [the sender's next
+  reading](return_key/README.md#replay), [contact timing](slot_clock/README.md#replay)
+  and [six-station coverage](six_stations/README.md) use earlier
+  complete settlements.
 * [One source and two instruments](source_release/REPLAY.md) covers
   2,352 conditional L1 settlements. [Local forecasts](blind_release/README.md#replay)
   use three previous ordinary L3 starts.

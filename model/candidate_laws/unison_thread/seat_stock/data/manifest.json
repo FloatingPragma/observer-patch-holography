@@ -1,0 +1,74 @@
+{
+ "L3-1503001": {
+  "source": "714ea93a2db0c634e094a4f63755c858c98cccd6345f6371693028b787afee9f",
+  "file": "e232a5475cba6c5abd0c0c57ec402596372d1b1fcd7e64947099cfcd79bfd8c0",
+  "seals": [
+   {
+    "receiver": 0,
+    "first": 0,
+    "last_repair": 272,
+    "last_receipt": 319,
+    "seal": 320,
+    "active_sha256": "4fc45636f48f3a501285bc5c013821cfba3320962f6b75304793312f3f9aedca",
+    "local_sha256": "a02236febb0138f13dc86dc5f7fd8bcb2bc57dd68943f2f2d1deb523ef19c12d"
+   },
+   {
+    "receiver": 1279,
+    "first": 0,
+    "last_repair": 272,
+    "last_receipt": 315,
+    "seal": 316,
+    "active_sha256": "4fc45636f48f3a501285bc5c013821cfba3320962f6b75304793312f3f9aedca",
+    "local_sha256": "e0c210858d2f9f958f13244abdb3d7ede3668b8cfa8d58c4f2f6da847009192b"
+   }
+  ]
+ },
+ "L3-1513001": {
+  "source": "b9349e5d8fc15499c1756bf5178bc742c0ba2f379c0563e6ea096e73d0474490",
+  "file": "8e60a36a9e7d52f5600603f8f5d1481b729e57eb9cb8e9cc3bcf642a097fedbf",
+  "seals": [
+   {
+    "receiver": 0,
+    "first": 0,
+    "last_repair": 4518,
+    "last_receipt": 4565,
+    "seal": 4566,
+    "active_sha256": "8415dda0d15f089bc0436eaecb24758a1ef3d4d2467a06a57ff50938b66c611d",
+    "local_sha256": "504afc7400d5913d689428d4e2330b1966839c164600dedacc83a0ec7fffc78d"
+   },
+   {
+    "receiver": 1279,
+    "first": 0,
+    "last_repair": 4518,
+    "last_receipt": 4561,
+    "seal": 4562,
+    "active_sha256": "8415dda0d15f089bc0436eaecb24758a1ef3d4d2467a06a57ff50938b66c611d",
+    "local_sha256": "f9aeee067ce70f5b017b1ada90dd8d0d3eeaf18e1b30c62618ed32751f554a0f"
+   }
+  ]
+ },
+ "L3-1663001": {
+  "source": "eded7dddc739261773d82a19bc14937fdfe21c548542fee278a5ca61b73a33e0",
+  "file": "a8c96cf11676dfb7f3fd3ac1bf40ab21b3dbde23de7a45c9163a279c3fe1c22a",
+  "seals": [
+   {
+    "receiver": 0,
+    "first": 0,
+    "last_repair": 443,
+    "last_receipt": 490,
+    "seal": 491,
+    "active_sha256": "98d9045ceca7ae83073adcd8f9fe6c8c0df5773935fbdc6205f06d9e73fab723",
+    "local_sha256": "37991bb4fad900f4584c6bbd328f54e08d55ad089d0ca71c17a7d54d18257802"
+   },
+   {
+    "receiver": 1279,
+    "first": 0,
+    "last_repair": 443,
+    "last_receipt": 486,
+    "seal": 487,
+    "active_sha256": "98d9045ceca7ae83073adcd8f9fe6c8c0df5773935fbdc6205f06d9e73fab723",
+    "local_sha256": "45ed54555d6532a83d83421fee95b6f42181858867f8b1746848fbf2d1858567"
+   }
+  ]
+ }
+}

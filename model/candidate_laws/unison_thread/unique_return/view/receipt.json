@@ -1,0 +1,38 @@
+{
+ "plan": "a04663622e3a0e9ea78e913d3817665ccc2285315b89ceda93e4cbbdc02ae703",
+ "case": "L3-1573003",
+ "source": "f5c13bd46eb49de4e24a8148ef5fea0c769d9d3b5db913cddaeaff6cc30b7864",
+ "earlier": "be31a63ab932b70958a68617d5197f6cd8eada5ced377df1222527a30172f9b9",
+ "file": "97bebe9f61ee6316256ba990f1e6e8d067b0f5a4a81c876a2b0def695cdad486",
+ "seals": [
+  {
+   "receiver": 0,
+   "first": 0,
+   "last_repair": 1400,
+   "last_receipt": 1447,
+   "seal": 1448,
+   "active_sha256": "421263980c6a83a653e96b2c12fd4284a64b98a8f407e416fffab1a6e041c2bb",
+   "local_sha256": "e0e347be63fa93efd09da116b1f59424caa9fe52d1f6f937fff868d384d8c16a"
+  },
+  {
+   "receiver": 1279,
+   "first": 0,
+   "last_repair": 1400,
+   "last_receipt": 1443,
+   "seal": 1444,
+   "active_sha256": "421263980c6a83a653e96b2c12fd4284a64b98a8f407e416fffab1a6e041c2bb",
+   "local_sha256": "257435b2c46b42567a065ce8a67993999df15b71a164db18aa7d66ee8629b260"
+  },
+  {
+   "receiver": 794,
+   "first": 0,
+   "last_repair": 1400,
+   "last_receipt": 1442,
+   "seal": 1443,
+   "active_sha256": "421263980c6a83a653e96b2c12fd4284a64b98a8f407e416fffab1a6e041c2bb",
+   "local_sha256": "cac9b6f3968748e164b4a46a0b8265041a91f67c5b81de50b1e9ac126ead3992"
+  }
+ ],
+ "writes": 1400,
+ "strict": 183
+}
