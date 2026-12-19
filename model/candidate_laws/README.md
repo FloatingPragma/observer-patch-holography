@@ -1,8 +1,74 @@
 # Candidate repair laws
 
-**The reference law is the [Unison Arc law](unison/round_screen/README.md).** Other laws are under investigation. The final law, the one that unifies the theory and discharges all premises, has not been found. The search for that law is work in progress. On Arc every field reading comes from packets that named homes received on a sphere that the law's own repair settled. [Law and clock](unison/SPEC.md) · [Arc rule](unison/round_screen/law.py) · [Settled spheres to download](../../docs/research/LSS202_DATA.md)
+**The reference law is the [Unison Spindle law](unison_spindle/README.md). Its control is the [Unison Loom law](unison_loom/README.md).** Other laws are under investigation. The final law, the one that unifies the theory and discharges all premises, has not been found. The search for that law is work in progress. That law must produce exactly the measured particle spectrum and meet all 31 criteria of [OpenWave](https://github.com/openwave-labs/openwave). On Spindle every reading attributed to an observer comes from packets that named homes received on a sphere that the law's own repair settled. [Spindle rule](unison_spindle/law.py) · [Loom rule](unison_loom/law.py) · [Settled spheres to download](../../docs/research/LSS202_DATA.md)
 
-**18 December 2026 · Record audit.** [Unison](unison/README.md) is the strongest lead for predictions from an observer's own readings **during repair**. Observer 0 used earlier reports to predict later ones before settlement. **No candidate establishes all ten criteria on the same histories.** In particular, no observer has recovered a calibrated, expanding 3+1D de Sitter description across independent clocks, ranges and bearings.
+## Unison Spindle, the reference law
+
+Spindle is a fixed local repair law on the subdivided icosahedron. Every home compares loads with its three neighbours, keeps a journal of what it has heard, and carries a small quantum hand that it reads whenever its load changes. Observers inside the sphere use those journals to agree on one history, to read a field on the screen and to time their own clocks. The law is Loom with one change: the free turn of the hand.
+
+### The law (1 · Substrate)
+
+- **Screen.** The consistently oriented icosahedron split L times: 20·4^L triangular homes, each with three neighbours across its three seams, 30·4^L seams and 10·4^L + 2 corners. The repair uses only which homes touch which; no metric weight enters the law.
+- **A home** holds a load of 0, 1 or 2, a ballot priority, a five-level hand (a group of three levels and a group of two) and a hash-chained journal of versions.
+- **A seam** holds a link, a 5×5 unitary in S(U(3)×U(2)) with the same three-plus-two split, and an electric matrix E in the same blocks. Each seam carries one of three ports of its face.
+- **A corner** holds no memory. Observers read the product of the links around it.
+- **Opening.** Loads are drawn with weights 1 : 5 : 1 on 0, 1 and 2, ballots in a uniform random order, the field at zero, and every hand in the same opening state.
+- **One pass of repair**, run while an empty home and a double both exist:
+  1. Each seam takes two independent readings, one at each end, of the same central component of E, with equal Gaussian noise.
+  2. In ballot order the two homes even out their loads. With an odd total the spare unit goes to the home with the higher reading. The gap between the readings is pure noise, so every allocation is a fair coin, independent of the field. Every pass is computed again under a late legal order of service and must give identical results.
+  3. Every hand makes its **free turn** (the one difference from Loom, below).
+  4. The readings turn the hands at both ends by opposite angles. When the total is odd and a unit moves, the two hands change homes through the seam's link.
+  5. Every home whose load changed reads its hand once, a sharp yes-or-no read with Born probability, resets it and writes the sign into its journal. The sign never influences loads, links or the field.
+  6. The links around each corner give a loop product. Its gradient and the transferred units move the field: E gains the flux of each transfer along a fixed charge direction and loses a step along the loop gradient, and each link drifts by exp(hE). Four noisy rate channels are read at each corner, and a closing reading at each seam.
+  7. Presence bits for an empty home and a double flood across the sphere, and every home must agree on the stop word.
+  8. Each home commits one version: a SHA-256 over its previous root, its three neighbours' previous roots, its codes and readings, the stop word and its hand sign.
+- **Stop and delivery.** The repair stops at the first agreed load minimum: no empty home and double remain together. During delivery every unsealed home imports its neighbours' packets one contact per write, and its hand keeps turning once per write. A home seals at the first delivery write that adds nothing, reads its hand once more and binds the stop roots of every home.
+- **Settlement.** Every strict repair lowers the sum of squared loads by two, so the sphere settles almost surely. Incomparable repairs touch disjoint homes and commute, so the order of service cannot change the record.
+
+### The one difference from Loom
+
+Everything above is shared. Only the free turn of the hand differs.
+
+- **Loom** turns the group of two levels by one phase, θ = π/6 per write. That turn commutes with every port turn and every transport through a link, so a Loom sign carries one relative phase.
+- **Spindle** turns the whole hand by exp(−iθG) at every repair write and every delivery write, with G = (I₃ − n₁n₁ᵀ) ⊕ ρI₂, n₁ the axis of port 1 and ρ = (3 + √5)/2. The eigenvalues of G are 0, 1, 1, ρ, ρ: the gaps of a ring of five, divided by the smallest one. Twelve turns act centrally on the two blocks.
+- **What one sign then carries.** The odds of a sign depend on the writes since the last reset through two frequencies, π/6 and ρπ/6 radians per write, and their difference.
+- **What observers gain.** A single Loom sign cannot show whole extra turns of a home's clock. On every Spindle sphere of 320 homes the signs through write 52 reject each faster clock with 1 to 78 extra turns per write once the fractional turn is fixed, by a likelihood ratio of at least 20. Combining the signs of those spheres, observers estimate the two rates as 0.52763 and 1.37197 radians per write, against 0.52360 and 1.37080 in the apparatus. [Clock evidence](unison_spindle/CLOCK.md)
+- **What stays open.** Signs alone never close the count. With the fractional turn free, 55 extra turns fit the four spheres together, and 832,040 extra turns per write change any decision based on signs by at most 0.513 percentage points. [Extra turns](unison_spindle/WINDING.md)
+- **What the control keeps.** On the same opening the two laws write identical loads, comparator, loop and closing records, byte for byte; only the hand signs and the journal entries that hold them differ. A Loom result on the shared records holds for Spindle. A result that uses the signs is computed again on Spindle's signs.
+
+Choosing the five-level hand, its detector, the axis and the ring-of-five rates is a design decision, and so are the instrument precision, the charge direction, the action of the field, the opening links and the reference of the modular clock. Other choices are possible.
+
+### What observers record, and how it joins the theorems
+
+Each row pairs a theorem of OPH with what the records of Spindle show for its premise. The [README](../../README.md#the-chain-on-the-reference-law) gives the theorems and their papers. Labels: **1** substrate, **2a** observer measurements, **2b** shared order and geometry.
+
+| Step | What Spindle's records show | Standing |
+| --- | --- | --- |
+| One history (1, 2b) | Every pass agrees under two legal orders of service. On every sphere the first and the last home rebuild the same active history from what was delivered to them. [Settlements](unison_spindle/README.md) | Discharged |
+| Settlement (1) | Every sphere settles by the law's own repair, and the checker confirms each strict repair. | Discharged |
+| Light cone (2b) | Each version arrives one contact per version after it was written. On L2-6093 homes 0 and 319 hold each other's complete packet at local write 178, 13 writes after the last repair, the distance between them. [Two inboxes](unison_spindle/INBOXES.md) | Discharged as journal order; physical signal timing open |
+| Causal order (2b) | Homes 0 and 79 or 319 agree on the order of service, the ends of every transfer and the records each write imports. | Discharged, as order without elapsed time |
+| Fair coin (1) | Both ends read the same component with equal, independent noise, and the gap decides the spare unit. | Built into the law |
+| Forces (2a) | The field follows the transfers: gain 1.152 where the law predicts one, and a Gauss gain of 0.996 ± 0.008 on the shared records. [Transfer response](unison_spindle/RECIPROCAL.md) · [Balance](unison_loom/BALANCE.md) | Built into the declared code; global form of the group open; no action of the field on the loads |
+| Born rule (2a) | The hand read is a sharp projector with Born odds, and the sign likelihoods match the calibrated hand. A flexible classical sign model can reproduce them. | Built into the instrument |
+| Field on the screen (2a) | Accumulating the measured impulses predicts the paired electric reports within their noise. On the shared records a driven 2+1D quantum field with a supplied small action describes the two lowest angular bands, and a classical field fits as well. [Field in the sky](unison_spindle/HORIZON.md) · [Quantum current](unison_spindle/NULL_CURRENT.md) · [Loom surface](unison_loom/QUANTUM_SURFACE.md) | Conditional |
+| Clock (2a) | Two frequencies in one kind of sign, as above. A clock carried continuously through the proposed contacts loses on all four spheres of 320 homes. [Traveling clock](unison_spindle/COAST.md) · [Paired trial on fresh spheres](unison_spindle/CLOCK_TRIAL.md) | Open; several direct identifications excluded on their domains |
+| Directions (2a, 2b) | Homes 0 and 319 read 11 of 12 concealed opening choices from slow-band loop reports, and a response with three angular components is resolved on three of four spheres of 320 homes. A curved screen can carry the same signal. [Three slow directions](unison_spindle/SPREAD.md) | Conditional |
+| Third direction (2b) | Home 0 can continue its incoming reports into a regular field in a ball. The two-channel reading of the theorems is not established, and a flat geometry fits. [Field in the sky](unison_spindle/HORIZON.md) · [Outgoing test](unison_spindle/OUTGOING.md) | Conditional. Holographic decoding into three dimensions is work in progress |
+| Vacuum case (2b) | All appointments fit a supplied chart that expands, holds steady or contracts, and two inboxes reject the direct modular conversion on L2-6093. The records select neither a static patch nor expansion. [Radar](unison_spindle/RADAR.md) · [Two inboxes](unison_spindle/INBOXES.md) | Ruler and clock open |
+| Entropy, area and gravity (2b) | A labelled survey gives an exact statistical curvature response, which is no entropy change. No beam area, area at fixed volume or independent clock is in the archive. [Labelled ruler](unison_spindle/LABELLED_RULER.md) · [Light beam](unison_spindle/FOCUSING.md) | Open |
+| Particles (2a) | Among the records of the reference law we do not detect the measured particle spectrum. | Open |
+
+The README of the law gives every result with its test design: prospective, stated before scoring on the reused archive, or retrospective.
+
+### Data
+
+- **Archive.** Eight settled spheres, four of 80 homes and four of 320 homes, manifest SHA-256 `ef85f323a14f79bf09aba688bdedbb84afb9e25c174f05976971be1a47210767`. [Manifest](unison_spindle/manifest.json) · [Download](https://floatingpragma.ai/experiments/lss202-data.html#data-spindle)
+- **Confirmation cohort.** Eight fresh spheres of 320 homes, run on both laws with the plan and scoring fixed before generation. [Paired clock trial](unison_spindle/CLOCK_TRIAL.md)
+
+## Record audit of the candidates
+
+An audit of 18 December covers the candidates below on ten criteria. **No candidate establishes all ten criteria on the same histories.** In particular, no observer has recovered a calibrated 3+1D description across independent clocks, ranges and bearings.
 
 ✅ Supported for the specified operation · ◐ Limited evidence · △ Requires supplied assumptions or a separate preparation · — Open · ❌ Specific test failed · ⚠️ A claim exceeds its evidence. [Tests, scorecard checks and exact scope](audit_20261218/README.md)
 
@@ -15,15 +81,13 @@
 | Maximum randomness | △ | △ | △ | — | — | △ |
 | Effective 2+1D continuum | ◐ ⚠️ | ◐ | ◐ | — ⚠️ | △ ⚠️ | ◐ |
 | Two holographic field channels | ◐ ⚠️ | △ | △ | — ⚠️ | — | △ |
-| Effective physical de Sitter reconstruction | ❌ ⚠️ | △ | △ | — ⚠️ | — | [△](unison/round_screen/BULK.md) |
+| Calibrated 3+1D reconstruction | ❌ ⚠️ | △ | △ | — ⚠️ | — | △ |
 | Finite quantum memory | ❌ ⚠️ | — | ◐ | — ⚠️ | ◐ | ◐ |
 | Shared causal set agreed by observers | ✅ | ◐ | ✅ | — ⚠️ | ✅ | ✅ |
 
 **What a check covers.** Fairness concerns the local comparison. Legal schedules preserve the ballot, event dependencies and matched outcomes. Sharp conditioning applies to the specified projective read before any reset. A shared causal set covers identifiable events and their agreed dependencies. A version count alone gives no elapsed time.
 
-**What an observer can infer.** The field and spacetime rows ask which effective descriptions predict actual records. Unison's bound covers selected long waves and permits a classical alternative. Chime and Chime II monitor extra meters after load agreement. Chime II and Unison have exact entropy results relative to chosen references and budgets. The table keeps those assumptions visible. A finite approximation with a cutoff earns ◐ here.
-
-**Unison Arc has a [conditional 3+1D de Sitter scalar decoder](unison/round_screen/BULK.md).** It uses actual echo times and impulse measurements. The assumed clock and detector gains permit a static description of exactly the same measurements. Depth is a prediction. On a [new base Unison run](audit_20261218/UNISON.md#two-more-settlements), 52 answered forecasts improved long-wave error by 2.0% over zero. Four of seven frequency groups lost to zero.
+**What an observer can infer.** The field and spacetime rows ask which effective descriptions predict actual records. Unison's bound covers selected long waves and permits a classical alternative. Chime and Chime II monitor extra meters after load agreement. Chime II and Unison have exact entropy results relative to chosen references and budgets. The table keeps those assumptions visible. A finite approximation with a cutoff earns ◐ here. On a [new base Unison run](audit_20261218/UNISON.md#two-more-settlements), 52 answered forecasts improved long-wave error by 2.0% over zero, and four of seven frequency groups lost to zero.
 
 ### Where the evidence breaks
 
@@ -33,24 +97,20 @@
 - **[Hush](audit_20261218/CHIME_HUSH.md#hush)** reports simulated averages. A full patch and its two halves disagree by up to **0.063129** where a common journal would agree to rounding. This invalidates their use as one sampled history for the field, channels, sky and causal claims. The memory count also omits continuous registers.
 - **[Phase Ledger](audit_20261218/CADENCE_PHASE.md)** delivers real repair messages. Its propagation test needs a separate launch and independent detector ensembles. The field result cannot be attributed to the same settling journal.
 
-[Unison Rise](audit_20261218/UNISON.md) is a separate follow-up. Two observers time actual returns on one baseline. A fixed optical delay with the same changing clock is competitive. None of those readings upgrades the Unison column.
+## Other laws under investigation
 
-## Hush and Unison
-
-Both candidates pair load repair with a field detector. The timing of the readings matters. A measurement after cooling and a forecast made while loads are changing answer different questions.
+Each of these laws pairs load repair with a field detector. The timing of the readings matters. A measurement after cooling and a forecast made while loads are changing answer different questions.
 
 | Candidate | Where to start | What to check |
 | --- | --- | --- |
 | **Hush** | [Hush results](hush/README.md) · [Law](hush/law.py) · [Memory](hush/memory.py) · [Readings](hush/records.py) · [Approximate coin statistics](hush/coins.py) | Which measurements occur during settling, and which require a fresh preparation or release? |
 | **Unison Rise** | [Settlements and ten premises](unison_rise/README.md) · [Whole quiet history](unison_rise/JOINT.md) · [Two observers](unison_rise/BALL.md) | Which field measurements and echo times can each observer predict? How much of the growing survey is fixed by their common records? |
-| **Unison Spindle** | [8 settlements](unison_spindle/README.md) · [Two frequencies](unison_spindle/CLOCK.md) · [Radar prediction](unison_spindle/RADAR.md) · [Traveling clock](unison_spindle/COAST.md) · [One source on a round sky](unison_spindle/SHELL.md) · [Transfer response](unison_spindle/RECIPROCAL.md) · [Expansion test](unison_spindle/INBOXES.md) · [Incoming sky](unison_spindle/HORIZON.md) · [Outgoing test](unison_spindle/OUTGOING.md) · [Noise](unison_spindle/NULL_CURRENT.md) · [Labelled ruler](unison_spindle/LABELLED_RULER.md) · [Clock test](unison_spindle/OVERLAP_CLOCK.md) | Incoming data admit a conditional 3+1D field. The direct hand rate fails the outgoing dipole and round expansion tests. Slow and zero expansion fit within errors. Keeping contact labels gives an exact statistical curvature response. Physical distances, stress and quantum normalization remain open. |
-| **Unison Loom** | [8 settlements](unison_loom/README.md) · [Gauge group](unison_loom/GAUGE.md) · [Transferred response](unison_loom/RESULTS.md) · [Entropy](unison_loom/CUT.md) | One seam carries a hand and records the electric response to a transfer. The signs resolve twelve local directions in the calibrated model. The global form and the reverse influence of the hand remain open. |
-| **Unison Weave** | [8 settlements](unison_weave/README.md) · [Theorem premises](unison_weave/PAPERS.md) · [Twelve responses](unison_weave/RESPONSES.md) · [Propagation](unison_weave/TRANSPORT.md) | The sign detector distinguishes twelve generated local directions. A delayed scalar response survives. The direct Wilson link test fails. |
-| **Unison Dwell** | [56 settlements](unison_dwell/README.md) · [Late clocks](unison_dwell/SATURATION.md) | Do changes in the measured rate leave a lasting difference in clock increments? |
-| **Unison Tide** | [16 settlements](unison_tide/README.md) · [Shared order](unison_tide/ORDER.md) · [Drift test](unison_tide/DIRECTION.md) | Do clocks and field measurements support one metric? Which causes can an observer reconstruct from the contact records? |
-| **Unison** | [Unison Arc](unison/round_screen/README.md) · [Records and forecasts](unison/README.md) · [Premises](unison/PREMISES.md) · [Two channels](unison/channels/README.md) | Can an observer predict later readings from the reports already delivered? Do the same histories fix a common scale for the two channels and an independent clock? |
+| **Unison Weave** | [Settlements](unison_weave/README.md) · [Theorem premises](unison_weave/PAPERS.md) · [Twelve responses](unison_weave/RESPONSES.md) · [Propagation](unison_weave/TRANSPORT.md) | The sign detector distinguishes twelve generated local directions. A delayed scalar response survives. The direct Wilson link test fails on its named comparison. |
+| **Unison Dwell** | [Settlements](unison_dwell/README.md) · [Late clocks](unison_dwell/SATURATION.md) | Do changes in the measured rate leave a lasting difference in clock increments? |
+| **Unison Tide** | [Settlements](unison_tide/README.md) · [Shared order](unison_tide/ORDER.md) · [Drift test](unison_tide/DIRECTION.md) | Do clocks and field measurements support one metric? Which causes can an observer reconstruct from the contact records? |
+| **Unison** | [Records and forecasts](unison/README.md) · [Premises](unison/PREMISES.md) · [Two channels](unison/channels/README.md) | Can an observer predict later readings from the reports already delivered? Do the same histories fix a common scale for the two channels and an independent clock? |
 
-A field fit has a stated preparation, clock, class of measurements and error. To identify a physical de Sitter geometry, observers must also be able to distinguish it from alternatives using independently calibrated comparisons. That step is open.
+A field fit has a stated preparation, clock, class of measurements and error. To identify a physical 3+1D geometry, observers must also be able to distinguish it from alternatives using independently calibrated comparisons. That step is open on every law here.
 
 The Hush coin sampler models pair averages with Gaussian errors. It cannot serve as a journal of the individual coin outcomes. Unison’s active pointer records can be replayed, with a separate question of which quantum interpretation they support.
 
