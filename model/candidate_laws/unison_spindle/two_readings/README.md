@@ -18,6 +18,7 @@ with separation in corner steps.
 [Measurement and uncertainty](METHOD.md) ·
 [First comparison](PLAN.md) · [Electric phase](PHASE_PLAN.md) ·
 [Spatial correction](SPATIAL_PLAN.md) · [Spectrum](SPECTRUM_PLAN.md)
+· [Uneven intervals](SYMMETRY_PLAN.md)
 
 ## 2b · What would establish depth?
 
@@ -43,8 +44,10 @@ The final law has not been found.
 The first design at `b80d5dbd6` precedes generation. The
 electric, spatial and spectral checks at `a13d4260c`,
 `174a352d8` and `eeedd972b` follow the start of generation
-and precede grading. Each family has its own error allowance.
-Together the four plans spend at most 0.033 by the union bound.
+and precede grading. The test with uneven intervals at
+`087e6ad87` follows generation and precedes grading as well.
+Each family has its own error allowance. Together the five
+plans spend at most 0.038 by the union bound.
 The earlier [288 preparations](../registration/LOCAL_TURN.md#replay)
 informed the designs. For those exploratory scores use their
 archive path and add `--pilot` to each grading command.
@@ -55,7 +58,8 @@ path. Use the [replay environment](../registration/BLIND.md#reproduce).
 The first command after setting the package name needs a fresh
 output directory. Skip it to check existing recordings. The
 two grading commands verify the manifests, read the deliveries
-and compare the scores. The last two commands check the finite
+and compare the scores. The symmetry test uses the saved
+matrices. The last three commands check the finite
 algebra with Lean.
 
 ~~~sh
@@ -63,9 +67,11 @@ p=model.candidate_laws.unison_spindle.two_readings
 python -B -m "$p.panel" temp/two-readings "$LDC"
 python -B -m "$p.study" temp/two-readings
 python -B -m "$p.phase" temp/two-readings
+python -B -m "$p.symmetry"
 python -B -m "$p.moments"
 python -B -m pytest -q model/candidate_laws/unison_spindle/two_readings
 cd Lean
 lake env lean ../model/candidate_laws/unison_spindle/two_readings/SeparateRings.lean
 lake env lean ../model/candidate_laws/unison_spindle/two_readings/SpectralOrder.lean
+lake env lean ../model/candidate_laws/unison_spindle/two_readings/Reciprocity.lean
 ~~~

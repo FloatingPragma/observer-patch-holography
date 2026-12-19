@@ -254,3 +254,73 @@ conditions on its actual electric readings. The separate
 delete-one-start errors recalculate the empirical centring.
 They describe sensitivity to the preparation sample. They
 do not enter the decision rule.
+
+## What survives a change of time intervals?
+
+Consider two real readings with the same parity under time
+reversal. Suppose their two-time correlations are stationary
+and invariant under time reversal. Then
+
+$$
+K_{ij}(t)=E[X_i(0)X_j(t)]=E[X_i(0)X_j(-t)]=K_{ji}(t).
+$$
+
+For quantum readings this uses the real symmetrized correlation.
+The first matrix is positive semidefinite. The argument works
+at any elapsed times. Averages with common positive weights
+and the same selection for both entries preserve symmetry
+when each underlying comparison satisfies it. A stopping time
+correlated with the readings need not do so.
+
+Allow one fixed invertible matrix at each instrument. Let
+$R_t$ denote the resulting measured table, with proposed mean
+$P K_t Q$. Each table has the same four-coordinate detector
+covariance $C=LL^T$ and the errors at different lags are
+independent. Consider the matrix
+
+$$
+D=P^{-T}\begin{pmatrix}0&1\\-1&0\end{pmatrix}Q^{-T}.
+$$
+
+Its inner product with every mean vanishes by cyclicity of
+the trace. When $K_0$ is positive definite, the determinant of
+D has the same sign as the determinant of the first mean.
+[Lean](Reciprocity.lean) checks both identities after clearing
+the denominators. This sign matters. The [rank-three control](test_symmetry.py)
+has a common normal of the wrong orientation.
+
+First use the observed sign s of the first determinant. If it
+is wrong or the true first mean is singular, the line segment
+joining observation and mean meets a singular matrix. The
+Frobenius distance to the mean is then at least the observed
+smaller singular value. The squared whitened error is at least
+this value squared divided by the largest eigenvalue of C.
+The former has the chi-square law on four degrees. This also
+covers a singular $K_0$.
+
+Otherwise flatten D by rows to d and let
+$u=L^T d/\|L^T d\|$. Whiten each measured row by multiplying
+on the right by $L^{-T}$ to form T. For the fixed true u the
+eight entries of Tu are independent standard normals. Let J
+represent twice the determinant and F be $s L^{-1}J L^{-T}$
+divided by its operator norm. The orientation gives
+$u^T F u\ge0$. For every nonnegative k,
+
+$$
+\lambda_{\min}(T^T T-kF)\le u^T(T^T T-kF)u\le \|Tu\|^2.
+$$
+
+Maximizing the left side over the [chosen grid](SYMMETRY_PLAN.md)
+costs no extra tests. The same true u bounds every term.
+Use the eight-degree upper tail without conditioning the
+noise on a correct sign. Under the null, rejection requires
+either a wrong sign with a large first error or a large
+projection onto the fixed true u. The union bound gives
+0.001 per instrument. The [calculation](symmetry.py) uses
+floating point. A small score leaves the proposed family
+unresolved.
+
+The hypothesis concerns the conditional means after pooling.
+It allows an arbitrary common time label at each lag. It need
+not hold for a driven field, different time parities, separate
+mixtures at each corner or a dynamical change of instrument.
