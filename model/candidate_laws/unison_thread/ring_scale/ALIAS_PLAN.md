@@ -33,3 +33,13 @@ For a separate mathematical check, test the consequence of
 requiring a repeated weak-field step to be linearly stable on
 one explicitly identified mode. This is a physical restriction on
 a candidate continuation, not an inferred stability measurement.
+
+**Index check before computing any scores.** The next opening
+on 57 contains the integer transfer on 56. The released
+prediction through 55 therefore covers both sets of loops and
+the opening mean at 56 directly. Report the score for those
+three first. For the fourth column predict the opening mean at
+57 **minus** the reported transfer at 56. The forecast uses
+no transfer after 55, but forming this final outcome uses a
+later word. Report the four-column score separately. The
+unchanged Gaussian law for the opening mean still applies.
