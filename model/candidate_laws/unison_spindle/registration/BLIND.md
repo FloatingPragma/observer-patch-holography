@@ -217,6 +217,86 @@ For a double minus a vacancy the outer bounds run from
 turn inside these limits may remain unresolved. The
 calculation describes the specified two-angle response.
 
+## Does a crossing add a turn?
+
+Homes 0 and 319 can distinguish reports since reset from
+the number of exchanges. The [same charged records](crossing.json)
+include 17,767 hands with one report and one exchange, 5,858
+with one report and two exchanges, and 2,364 with two reports
+and one exchange. A transfer triggers a read at the end of
+the report. All the exchanges on a path occur in its final
+report. Each charge group contains all three examples.
+
+The [comparison](crossing.py) keeps all 33,233 signs. On a
+path with \(k\) reports and \(m\) exchanges, replace the
+doublet term by \(c\exp[-i(ky+mh)]\). Its scalar turn commutes
+with the port and link actions. Give each trial its own triplet
+angle \(x\), doublet angle \(y\) and angle \(h\) per exchange.
+Each is constant across the tested group. The triplet keeps
+its order of rotations. A change in the analyser reference
+proportional to \(m\) can exactly imitate \(h\). This test
+requires the recorded analyser calibration.
+
+| Group | Spindle, radians per exchange | Loom, radians per exchange |
+|---|---:|---:|
+| All retained charges | −0.099 to +0.086 | −0.123 to +0.074 |
+| Vacancy | −0.086 to +0.135 | −0.148 to +0.172 |
+| Double | −0.185 to +0.111 | −0.172 to +0.086 |
+
+These are outer intervals modulo a turn. A separate test
+of the frozen pair against a mixture of seven shifts gives
+log −3.82 on Spindle and −6.24 on Loom for all charges.
+Use equal weights for the full likelihoods with \(h\) equal
+to either sign of 0.02, 0.08 and 0.32 radians, or to \(\pi\).
+Neither comparison rejects zero at risk 0.001. Here the two
+rates stay at their learned values. This follow-up uses the
+same answers as the two-angle test.
+
+### Why the outer intervals cover the three angles
+
+For each sign let \(v\) be the probability of the recorded
+outcome under the frozen all-age forecast and \(u\) its
+probability under a trial triple. At the true triple the
+product of \(v/u\) has expectation at most one under the
+independent binary calibration, conditional on the paths.
+Reject a triple when the joint log ratio exceeds \(\log 1000\).
+Only the true triple needs coverage. Each group costs at
+most 0.001. This test alone always retains the numerator.
+
+To bound the log ratio throughout a cube, write
+\(r=(u-v)/v\). For \(u>0\),
+
+\[
+ \log(v/u)=-r+r^2\int_0^1\frac{t}{1+tr}\,dt
+ \ \ge\ -r+(u-v)^2
+ \frac{(1-v)/v+\log v}{(1-v)^2}.
+\]
+
+Replace \(r\) in the denominator by its upper bound \(1/v-1\).
+For \(v\) close to one the code uses the weaker coefficient
+\(1/(2v)\), since the integrand is at least \(vt\).
+Zero trial probability gives infinite log ratio.
+
+The right side sums to a trigonometric polynomial. Group by
+\((k,m)\), expand the plus probability minus its forecast in
+complex exponentials and reverse its sign for a minus. Multiply
+the expansions to get the square. For coefficients \(C_f\)
+and integer frequency vectors \(f\), the drop from the value
+at the centre of a cube of half-width \(b\) is at most
+
+\[
+ b\|\nabla F\|_1+\tfrac12 b^2\sum_f |C_f|\,\|f\|_1^2 .
+\]
+
+Start with a full period about the learned pair and zero
+crossing phase. Bisect all three axes nine times. Keep any
+cube whose lower bound misses the cutoff or clears it by
+at most \(10^{-6}\). Report the hull of the survivors.
+These are numerical bounds. The [checks](test_crossing.py)
+compare the polynomial with direct probabilities, include a
+minimum across the cut of the angular chart and rotate the
+hand at each actual exchange in a [second calculation](replay.py).
+
 ## 2b · What can the receivers claim?
 
 The phase calibration learned on unit-load arrivals predicts
@@ -227,6 +307,17 @@ the conversion to a physical path duration open. The common
 hand law explains the charged readings. A species-specific
 rest frequency requires an additional reproducible response.
 Neither charge sign alone establishes an electron.
+
+An arbitrary phase multiplying **all five components** on
+each exchange is invisible here. The subsequent linear
+operations carry that factor along the same path. The
+analyser squares the modulus, and the reset prepares the
+same hand on either answer. By induction the joint law of
+the signs is unchanged. The other records do not depend on
+the hand. This argument uses a single route per hand.
+Interference between alternative paths could change the
+conclusion. A bound on the relative doublet phase places
+no bound on such a common phase.
 
 ## Reproduce
 
@@ -250,4 +341,5 @@ python -B -m "$p.fresh" temp/validation "$STANDALONE"
 python -B -m "$p.predict" temp/validation
 python -B -m "$p.replay" temp/validation
 python -B -m "$p.split" temp/validation
+python -B -m "$p.crossing" temp/validation
 ~~~

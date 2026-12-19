@@ -12,7 +12,7 @@ from .. import clock_trial as trial, trial_booking as booking
 from . import calibrate, fresh, predict, terminal
 
 
-def direct(info, tape, angles):
+def direct(info, tape, angles, *, doublet=0., common=0.):
     """Use upper transaction words to recognize exchanges and the native link step."""
     grid = reader.layout(info)
     visits, pairs, order, _, _ = appointments(info)
@@ -27,6 +27,9 @@ def direct(info, tape, angles):
     tick = np.zeros((len(angles), 5, 5), complex)
     tick[:, :3, :3] = (basis*np.exp(-1j*np.outer(angles[:, 0], w))[:, None, :])@basis.conj().T
     tick[:, 3:, 3:] = np.eye(2)*np.exp(-1j*angles[:, 1])[:, None, None]
+    # Apply the optional reference changes at the actual exchange, on both paths.
+    phase = np.ones((5, len(angles)), complex)*np.exp(-1j*np.asarray(common))
+    phase[3:] *= np.exp(-1j*np.asarray(doublet))
     hand = np.tile(reader.RESET[None, :, None], (grid.n, 1, len(angles)))
     field = np.zeros((len(grid.pair), 5, 5), complex)
     answers = []
@@ -46,8 +49,8 @@ def direct(info, tape, angles):
             changed[i[moved]] = changed[j[moved]] = True
             hand[i], hand[j] = a, b
             cross = link[edges[moved]]
-            hand[i[moved]] = connection.adj(cross)@b[moved]
-            hand[j[moved]] = cross@a[moved]
+            hand[i[moved]] = phase*(connection.adj(cross)@b[moved])
+            hand[j[moved]] = phase*(cross@a[moved])
         code = words[:, t]
         ask = (code//27 != code//3 % 3).any(axis=1)
         if (changed & ~ask).any():

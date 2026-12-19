@@ -125,9 +125,9 @@ def difference(first, second):
     return (a-b[:, ::-1]).tolist()
 
 
-def report(root):
+def sample(root):
+    """Verified paths and both answer streams in the same order."""
     test = json.loads((predict.HERE/'predictions.json').read_bytes())
-    fit = json.loads((predict.HERE/'learned.json').read_bytes())
     groups, blocks, tags = {arm:[] for arm in fresh.ARMS}, [], []
     for arm in fresh.ARMS:
         if booking.digest(root/arm/'manifest.json') != test['manifests'][arm]:
@@ -140,15 +140,21 @@ def report(root):
         np.testing.assert_array_equal(h != 0, other != 0)
         data, path = calibrate.records(info, tape, h)
         blocks.append(data)
-        tags.append(path[:, 1])
+        tags.append(path)
         for arm, signs in zip(fresh.ARMS, (h, other), strict=True):
             groups[arm].append(signs[data['write']-1, data['receiver']] > 0)
 
-    d, q = np.concatenate(blocks), np.concatenate(tags)
+    return (np.concatenate(blocks), np.concatenate(tags),
+            {arm:np.concatenate(values) for arm, values in groups.items()})
+
+
+def report(root):
+    fit = json.loads((predict.HERE/'learned.json').read_bytes())
+    d, tags, groups = sample(root)
+    q = tags[:, 1]
     out = {}
-    for arm, answers in groups.items():
+    for arm, bits in groups.items():
         centre = fit[arm]['constant']['angles']
-        bits = np.concatenate(answers)
         unit, minus, plus = [cover(d[q == i], bits[q == i], centre) for i in (0, -1, 1)]
         out[arm] = dict(unit=unit, vacancy=minus, double=plus,
                         vacancy_minus_unit=difference(minus['angles'], unit['angles']),
