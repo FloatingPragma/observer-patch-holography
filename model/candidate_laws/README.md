@@ -18,6 +18,16 @@ time a hold, while [contact rankings](unison_thread/ordinal/README.md)
 give no independent physical range. No gravitational clock effect
 has been identified.
 
+On [eleven further Thread spheres](unison_thread/compass/README.md),
+554 measured releases distinguish a turning triplet hand from one
+that stops during motion, with unknown electrical phases independent
+of the randomized pulse settings. On two larger histories **one
+receiver can distinguish two electrical costs** in the three
+lowest modes. A [small-ball bound](unison_thread/compass/LATE.md)
+uses a supplied harmonic interior. A [surface reading](unison_thread/compass/ACTION.md)
+still agrees exactly with one such interior. The observations
+leave physical depth, fixed-volume area response and gravity open.
+
 ## Unison Spindle, the reference law
 
 Spindle is a fixed local repair law on the subdivided icosahedron. Every home compares loads with its three neighbours, keeps a journal of what it has heard, and carries a small quantum hand that it reads whenever its load changes. Observers inside the sphere use those journals to agree on one history, to read a field on the screen and to time their own clocks. The law is Loom with one change: the free turn of the hand.

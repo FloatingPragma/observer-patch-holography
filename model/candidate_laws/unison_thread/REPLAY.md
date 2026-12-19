@@ -6,6 +6,10 @@
 
 ## New measurements
 
+* [Clock and source comparisons](compass/REPLAY.md) cover eleven
+  more full settlements, 554 release signs and three later meter
+  windows. The [common-radius test](shell/POOLED.md) also uses the
+  earlier 344 signs.
 * [Ordinary random starts](passage/REPLAY.md) cover 16 complete
   spheres, the held sign forecasts and both electric and clock tests.
 * [Ordinary trip selection](natural_return/README.md) on the two
