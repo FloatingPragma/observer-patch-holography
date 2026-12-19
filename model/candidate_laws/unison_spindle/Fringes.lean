@@ -443,3 +443,34 @@ theorem relay_limit (theta s : ℝ) (pos : 0 < s) :
 
 assert_no_sorry relay_limit
 end Spindle.Exchange
+
+namespace Spindle.Spread
+
+/-- Log distances at emission. The sign condition on the change of rate
+works in either direction, including a faster contraction. The response
+may be different at every lag and on every settlement. -/
+theorem ordered (di dj ki kj g h : ℝ) (f : ℝ → ℝ) (decreases : Antitone f)
+    (bound : di + g * ki ≤ dj + g * kj)
+    (faster : 0 ≤ (h - g) * (kj - ki)) :
+    f (dj + h * kj) ≤ f (di + h * ki) := by
+  apply decreases
+  linarith
+
+/-- If each conditional mean may depart from the ordered curve by e,
+the paired contrast can have mean at most 2e for unit total weight. -/
+theorem weighted {ι : Type} (s : Finset ι) (a b c d w : ι → ℝ) (e : ℝ)
+    (pos : ∀ i ∈ s, 0 ≤ w i) (normalized : ∑ i ∈ s, w i = 1)
+    (order : ∀ i ∈ s, d i ≤ c i)
+    (lower : ∀ i ∈ s, c i - e ≤ a i) (upper : ∀ i ∈ s, b i ≤ d i + e) :
+    ∑ i ∈ s, w i * (b i - a i) ≤ 2 * e := by
+  calc
+    _ ≤ ∑ i ∈ s, w i * (2 * e) := by
+      apply Finset.sum_le_sum
+      intro i hi
+      apply mul_le_mul_of_nonneg_left _ (pos i hi)
+      linarith [lower i hi, upper i hi, order i hi]
+    _ = 2 * e := by rw [← Finset.sum_mul, normalized, one_mul]
+
+assert_no_sorry ordered
+assert_no_sorry weighted
+end Spindle.Spread

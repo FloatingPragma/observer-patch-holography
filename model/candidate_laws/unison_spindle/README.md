@@ -34,6 +34,8 @@ law has not been found.
 · [Can the field and the hand time the same event?](LAUNCH_CLOCK.md)
 · [A two-way field comparison](ROUND_TRIP.md)
 · [Can the receiver measure a distance?](RELAY_GEOMETRY.md)
+· [Three hidden signs in the slow band](SPREAD.md)
+· [Does the signal take longer as the sphere settles?](SPREAD_TIME.md)
 
 ## 1 · What changes during settlement?
 
@@ -255,6 +257,24 @@ fails an exact distance test. At half a write of timing uncertainty
 the lags allow both planar and three-dimensional descriptions,
 including slow expansion and contraction.
 
+## Can the receivers read all three slow directions?
+
+**Yes, on three of four 320-home settlements.** In the
+[directional comparison](SPREAD.md), even the weakest direction
+is resolved on 6093, 7093 and 8093. In a separate test, homes
+0 and 319 can predict 11 of 12 withheld allocation signs from
+one three-component vector per settlement. Comparing the same
+vector with its eight conditional means recovers the missed
+sign in a follow-up. Each receiver uses the shared reports,
+the contact layout and a calibrated response to the disclosed
+settings. The local detectors alone give weaker results.
+
+The [rise after a launch](SPREAD_TIME.md) predicts new groups
+of readings better with angular separation than with elapsed
+writes alone. Small expansion and contraction remain hard to
+distinguish. The directions lie on the observer's sky. The
+physical depth of a source and the light travel time remain open.
+
 ## Replay
 
 Use the dependencies in [requirements.txt](../../../requirements.txt).
@@ -275,7 +295,8 @@ for part in thermal joint_meter extraction paired partner contact feedback recip
     boundary shell_wave memory_range incoming horizon outgoing null_current focusing \
     overlap_power survey_gate label_curvature overlap_clock \
     launch_metric launch_signal launch_origin launch_time launch_radius \
-    round_trip relay_turn relay_echo relay_range relay_hand sender_hand
+    round_trip relay_turn relay_echo relay_range relay_hand sender_hand \
+    sky_word spread_time
 do
   python -B -m "$p.$part"
 done
