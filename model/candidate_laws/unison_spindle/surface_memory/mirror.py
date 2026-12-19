@@ -109,12 +109,10 @@ class Launch:
 
 def select(info, tape, available):
     """One sign per settlement. Only comparator settings and shared repairs enter."""
-    bits = tape['lo'] > tape['hi']
-    _, events = later.marked(info, dict(lo=bits, hi=0))
     grid = reader.layout(info)
     words = sphere._codes(info).reshape(grid.n, -1, 3)
-    for t, e, bit in events:
-        if e not in available:
+    for t, e, bit, compensated in later.splits(info, tape):
+        if not compensated or e not in available:
             continue
         after = (words[:, t, -1]//3 % 3).astype(int)
         after[grid.pair[e]] += (1-2*bit)*np.array([1, -1])

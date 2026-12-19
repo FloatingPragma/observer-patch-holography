@@ -28,6 +28,14 @@ reconstruction that dipole requires three directions on 50 of
 96 starts for every increasing choice of clock labels.
 Independent ranging remains open.
 
+**[Can a distant detector identify a reversed transfer?](surface_memory/MIRROR.md)**
+After two loads rejoin, differences between reflected meters
+recover 81 of 93 hidden signs on the rings and 78 of 92 on
+the electric contacts. Both need the later transfers for this
+test. The [meter timing comparison](surface_memory/OFFSET.md)
+misses its unit-gain target on the new panel and passes on
+two earlier panels.
+
 **[Can finite spacing account for the apparent gap?](spectroscopy/README.md)**
 A prediction from two finer charts with no added gap
 survives checks on 80,424 readings across four angular

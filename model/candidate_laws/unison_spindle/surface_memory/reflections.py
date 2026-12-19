@@ -121,8 +121,14 @@ if __name__ == '__main__':
     results = run(args.root, pins)
     if args.register:
         with RECEIPT.open('x', encoding='utf8', newline='\n') as out:
-            json.dump(results, out, allow_nan=False, indent=2)
-            out.write('\n')
+            # Keep each settlement on a single line for review.
+            rows = results['records']
+            header = {k:v for k, v in results.items() if k != 'records'}
+            out.write(json.dumps(header, allow_nan=False, indent=2)[:-2])
+            out.write(',\n  "records": {\n')
+            out.write(',\n'.join(f'    "{k}": {json.dumps(v, allow_nan=False)}'
+                                 for k, v in rows.items()))
+            out.write('\n  }\n}\n')
     elif json.loads(RECEIPT.read_bytes())['records'] != results['records']:
         raise ValueError('failed to reproduce the signs')
     print(json.dumps(results['results'], indent=2))

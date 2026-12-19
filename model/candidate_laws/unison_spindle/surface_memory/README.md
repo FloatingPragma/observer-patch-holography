@@ -8,7 +8,8 @@ The final law has not been found.
 
 [Endpoints](DESIGN.md) · [Second meter](ELECTRIC.md) ·
 [Rotation](ROTATION.md) · [Radial theorem](RADIAL.md) ·
-[Direction test](AXES.md) · [Replay](#replay)
+[Direction test](AXES.md) · [Reflected readings](MIRROR.md) ·
+[Meter timing](OFFSET.md) · [Replay](#replay)
 
 ## 1 · What is shared?
 
@@ -170,21 +171,36 @@ gives a lower bound for each of the 50 starts that is unchanged
 by an affine rescaling on each ray. It requires a source
 calibration and null balance. Beam areas remain unmeasured.
 
+## Can an erased transfer still be distinguished?
+
+On 96 further paired starts, homes 0 and 319 identify the sign
+of a compensated transfer from [distant reflected differences](MIRROR.md)
+after the loads rejoin. They get 81 of 93 ring decisions and
+78 of 92 electric decisions right with later transfers disclosed.
+Neither meter succeeds with the drive cut after the return.
+The [relative timing check](OFFSET.md) exposes a failed
+unit-gain comparison on the new recordings. A separate audit
+accounts for the miss with the measured apparatus errors.
+The earlier 576 starts pass the same check. Neither the pulse
+nor the relative timing establishes an independent depth.
+
 ## Replay
 
 The first panel follows [the frozen cut](DESIGN.md) at commit
 `6ac6aeae2`. The [rotation comparison](ROTATION.md) at
 `9f5783291` precedes generation of the second panel. The
 [direction test](AXES.md) was fixed at `e463f260d` during
-generation and before grading those readings.
+generation and before grading those readings. The reflection
+plan at `03370c6c4` precedes generation of the third panel.
+The timing plan at `751a0f092` precedes grading that panel.
 
 Use a clean detached checkout of the [standalone Collider](https://github.com/muellerberndt/large-defect-collider/tree/5e1371f8276a9b01989c3dbc855c178da660f31d)
 at `5e1371f8276a9b01989c3dbc855c178da660f31d`.
 From the OPH root, point LDC at that checkout. Each generation
 requires an absent output directory. Omit the generation option
 to read a saved archive. Both manifests in each pair are checked
-against the digests in [results.json](results.json) and
-[rotation.json](rotation.json).
+against the digests in [results.json](results.json),
+[rotation.json](rotation.json) and [reflections.json](reflections.json).
 
 ~~~sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
@@ -194,6 +210,9 @@ python -B -m "$p.rotation" temp/surface-first --calibrate
 python -B -m "$p.rotation" temp/surface-second --generate "$LDC"
 python -B -m "$p.axes" temp/surface-second
 python -B -m "$p.axes" temp/surface-second --controls
+python -B -m "$p.reflections" temp/surface-mirror --generate "$LDC"
+python -B -m "$p.offset" temp/surface-mirror
+python -B -m "$p.audit_offset" temp/surface-mirror
 python -B -m pytest -q model/candidate_laws/unison_spindle/surface_memory
 cd Lean && lake env lean ../model/candidate_laws/unison_spindle/surface_memory/RadialCancellation.lean
 ~~~
