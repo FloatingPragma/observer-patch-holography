@@ -103,3 +103,31 @@ binomial tails below 0.0025 on each of 15 tests, a total error
 allowance of 0.0375 under the independent draw model. A joint hit
 rate alone can reflect just one bit. Require both individual tests
 as well to claim information about both.
+
+### Can a shifted field profile explain the order?
+
+An additional comparison fixed during generation, before scoring,
+uses only local differences in the 16 calibration runs. Use the
+outward window ending before 35 and the enabled reply window
+ending before 52. Allow a common background of arbitrary shape,
+one constant offset for each meter in each repeat and any mixture
+of the three differences from 00 in each repeat. Test shifting
+all three differences by one report towards later readings,
+padding with zero at the start. Also test the opposite shift.
+For shifts towards earlier readings take the extra sample from
+the calibration runs. Keep the same cuts on the test readings.
+
+Subtract meter means over time and the mean across repeats from
+the unshifted calibration profiles assigned by the two choices.
+Project away the span of the three shifted profiles after removing
+meter means. Call the remainder R. It sums to zero over repeats,
+is orthogonal to the rival and has inner product with the assigned
+profiles equal to its squared norm. Divide its inner product
+with the fresh readings by the squared norm. The resulting gain
+has mean zero under that rival and mean one under the unshifted
+calibration. Fresh independent Gaussian errors give standard
+deviation √3 divided by the norm. Use two-sided normal intervals
+at error 0.0025 per shift and window. Keep a tie if the norm
+vanishes. The total allowance including the 15 earlier comparisons
+is 0.0475. The projection uses the assignments to score a timing
+hypothesis. Its gain is separate from the blind decoder.
