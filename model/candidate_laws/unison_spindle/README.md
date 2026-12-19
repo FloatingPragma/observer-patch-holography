@@ -1,5 +1,35 @@
 # Unison Spindle
 
+**Can home 319 measure its distance to home 0?** We fitted the
+other fourteen pairs among six homes and withheld the return at
+both ends. One sphere gives evidence of a response through the
+partner under the calibrated interaction. Once the signal strength
+is free, each of the eight held timing records permits every
+centroid in the 32-write window. The [six-station experiment](SIX.md)
+leaves a curved surface and three spatial coordinates compatible.
+
+**Which readings admit a 2+1D continuum description?** A driven
+Klein–Gordon field predicts 24,888 projected electric and loop
+readings through settlement on sixteen spheres. It uses two angular
+bands and a nonlinear source computed from the comparison records.
+A classical alternative fits equally well. Both tested continuations
+to the next band miss a systematic effect.
+[The field, the shared order and the test of depth](CENTRED.md)
+also compares 23,240 receiver seals on five laws. The journal order
+alone leaves both a curved surface and a three-dimensional
+interpretation possible.
+
+**How far does an observer's view grow?** On twelve settled L2
+spheres, homes 0 and 319 can verify after delivery that active
+version 24 depends on measurements from all 320 origins. A separate
+comparison shows signals reaching farther across their shared sky. Making every
+separation grow with the cube root of the journal size worsens
+predictions on all eight check spheres.
+[Measured growth, the microwave sky and galaxy distances](GROWING_VIEW.md)
+gives the observations and tests two proposed conversions to human
+measurements. The aim is to predict those measurements. The de Sitter
+charts below test a particular choice of clock and geometry.
+
 **Home 72 can tell that its clock ran after the last repair.**
 On L2-6093 the home resets its hand at write 165. It waits 24
 local writes for delivery and records minus at write 189. With a
@@ -321,7 +351,9 @@ for part in thermal joint_meter extraction paired partner contact feedback recip
     overlap_power survey_gate label_curvature overlap_clock \
     launch_metric launch_signal launch_origin launch_time launch_radius \
     round_trip relay_turn relay_echo relay_range relay_hand sender_hand \
-    sky_word spread_time two_centres local_triple common_read fractional
+    sky_word spread_time two_centres local_triple common_read fractional \
+    growing_view early_sky centred_order centred_depth field_transfer flat_inbox \
+    six_stations six_ranges six_timing six_moments six_times six_plot
 do
   python -B -m "$p.$part"
 done

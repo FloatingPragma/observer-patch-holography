@@ -1,0 +1,3060 @@
+{
+  "unison/0": {
+    "files": {
+      "unison/records/0/home.json": "f338ccfffea1e3b22d52d1cccec8b4263b74f0ecb23b4296a4489edc36c77017",
+      "unison/records/0/pass.npz": "f419a8ed364e342f0b76eb7f0ad725eec082bb15bafcbbe7f06a773a67b35432",
+      "unison/records/0/versions.npz": "0e1f671ff99cfe5cb7031a51e60956a6b7d2e69f1bba93165dc264d30fc61611"
+    },
+    "graph": "2464549158bb0cb83019f1297863ef43f74b29976c081349eb391b613c9ff060",
+    "homes": 20,
+    "corners": 12,
+    "writes": 6,
+    "diameter": 5,
+    "seals": {
+      "12": 20
+    },
+    "receivers": [
+      0,
+      19
+    ],
+    "active_sha256": "426f7e43c3a53c840fa2e4b3a0098892491cae834cb5b9a8cd2bf7b86b5faa6b",
+    "signs": 37,
+    "events": 140,
+    "pairs": 5100,
+    "obstruction": {
+      "cycle": [
+        0,
+        2,
+        13,
+        11
+      ],
+      "distances": [
+        [
+          0,
+          2,
+          5,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          5
+        ],
+        [
+          5,
+          3,
+          0,
+          2
+        ],
+        [
+          3,
+          5,
+          2,
+          0
+        ]
+      ],
+      "lower_squared": 32,
+      "upper_squared": 26,
+      "gap": 6
+    }
+  },
+  "unison/1": {
+    "files": {
+      "unison/records/1/home.json": "5f41d4c33947a75e8f109c5dd79a283967aa9d4f4e952ef75c681b524ffaad29",
+      "unison/records/1/pass.npz": "6c51efa0bf6edce77d6144fc58d4d4f47ed370b8290067516e17d1c179b55719",
+      "unison/records/1/versions.npz": "ca56cddee76293096b64970bd719f04eef9039158670b76b2044ecfc8558e46a"
+    },
+    "graph": "3541d406b22f5fd465b0ea85a344c2807cccf9c206356e1e2ca2ff3b3519ecdc",
+    "homes": 80,
+    "corners": 42,
+    "writes": 61,
+    "diameter": 11,
+    "seals": {
+      "73": 80
+    },
+    "receivers": [
+      0,
+      79
+    ],
+    "active_sha256": "4b5521af47f106ac5ffadd25ff02b71e42682a6f51185409d9168bdfaf38e5ce",
+    "signs": 631,
+    "events": 4960,
+    "pairs": 10410440,
+    "obstruction": {
+      "cycle": [
+        0,
+        22,
+        52,
+        70
+      ],
+      "distances": [
+        [
+          0,
+          6,
+          11,
+          5
+        ],
+        [
+          6,
+          0,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          0,
+          6
+        ],
+        [
+          5,
+          11,
+          6,
+          0
+        ]
+      ],
+      "lower_squared": 200,
+      "upper_squared": 122,
+      "gap": 78
+    }
+  },
+  "unison/2": {
+    "files": {
+      "unison/records/2/home.json": "f1855113ff0709e0bc57a770409a1707e8758c89c716519945014f115fe8dc2d",
+      "unison/records/2/pass.npz": "9dae75d104522d782a03466ddb781e5b762f6f7dfae04685397b7fd3e5508492",
+      "unison/records/2/versions.npz": "ee6ec0b1ab14191f7ecabc2609d67c75797910770abaa8c8df615d4cba7e8996"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 65,
+    "diameter": 23,
+    "seals": {
+      "89": 60,
+      "87": 200,
+      "88": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "4b56f08790a97950fb34d75eb7d85d8c012252128d2b7e472ae6a5a82021f1ba",
+    "signs": 2095,
+    "events": 21120,
+    "pairs": 157921020,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "unison/3": {
+    "files": {
+      "unison/records/3/home.json": "f0f8ef29bbe2ea9878ccbb0777f1e9c2a804d0fc0d776229762240559712a645",
+      "unison/records/3/pass.npz": "f26ed1f192fa8eaadfbb964b5274d9a718ddd8e93ec9d2c2d61b6e953ed60fde",
+      "unison/records/3/versions.npz": "f405c26063b4bc9768dc9164bed7e65c7196f1cdcc6d81fc108be30e7a5b80da"
+    },
+    "graph": "8da5f7fa05be41e0b1afc768c8760908267cf11fbae70fa03318a66fa315dc46",
+    "homes": 1280,
+    "corners": 642,
+    "writes": 220,
+    "diameter": 47,
+    "seals": {
+      "268": 60,
+      "266": 120,
+      "267": 60,
+      "262": 360,
+      "263": 300,
+      "264": 200,
+      "265": 180
+    },
+    "receivers": [
+      0,
+      1279
+    ],
+    "active_sha256": "be255ef5186f5479d69a4d6e125e60af14fcf3e74f4523476850682c9e6f2ea6",
+    "signs": 20412,
+    "events": 282880,
+    "pairs": 32544788260,
+    "obstruction": {
+      "cycle": [
+        0,
+        416,
+        832,
+        1184
+      ],
+      "distances": [
+        [
+          0,
+          29,
+          47,
+          18
+        ],
+        [
+          29,
+          0,
+          18,
+          47
+        ],
+        [
+          47,
+          18,
+          0,
+          29
+        ],
+        [
+          18,
+          47,
+          29,
+          0
+        ]
+      ],
+      "lower_squared": 4232,
+      "upper_squared": 2330,
+      "gap": 1902
+    }
+  },
+  "unison/repeat": {
+    "files": {
+      "unison/records/repeat/home.json": "e7a9f7473fb61b2b2bb508f9941c73894ad6021db7dac2e2c76e3daf2dbe6d31",
+      "unison/records/repeat/pass.npz": "39595e92815cb3b32504b944dbb0d3dcd5b1086286e8e567ca7870e44afca20b",
+      "unison/records/repeat/versions.npz": "8a307b252bcb39fe2fd21146dec65701ea5bac209a432e79b21c52e4cec22572"
+    },
+    "graph": "8da5f7fa05be41e0b1afc768c8760908267cf11fbae70fa03318a66fa315dc46",
+    "homes": 1280,
+    "corners": 642,
+    "writes": 98,
+    "diameter": 47,
+    "seals": {
+      "146": 60,
+      "144": 120,
+      "145": 60,
+      "140": 360,
+      "141": 300,
+      "142": 200,
+      "143": 180
+    },
+    "receivers": [
+      0,
+      1279
+    ],
+    "active_sha256": "da928b53f228893cf7bc4ef5d62ba7cd707f5b29df5f41548c28165b9e60d3da",
+    "signs": 10519,
+    "events": 126720,
+    "pairs": 4942712820,
+    "obstruction": {
+      "cycle": [
+        0,
+        416,
+        832,
+        1184
+      ],
+      "distances": [
+        [
+          0,
+          29,
+          47,
+          18
+        ],
+        [
+          29,
+          0,
+          18,
+          47
+        ],
+        [
+          47,
+          18,
+          0,
+          29
+        ],
+        [
+          18,
+          47,
+          29,
+          0
+        ]
+      ],
+      "lower_squared": 4232,
+      "upper_squared": 2330,
+      "gap": 1902
+    }
+  },
+  "unison/prospective": {
+    "files": {
+      "unison/records/prospective/home.json": "494f1adab8d31489d8f346698ab728bac1c76ea2decee41c81a07853cefa2219",
+      "unison/records/prospective/pass.npz": "948d6fe571ea4b984b54ac1d00d836d8282d42514b96397a8f35e298e3130a20",
+      "unison/records/prospective/versions.npz": "e040ec082f8a18ac693c69ef2ebba05a3bde7a2244ab8a27f8a74122223fbdc0"
+    },
+    "graph": "8da5f7fa05be41e0b1afc768c8760908267cf11fbae70fa03318a66fa315dc46",
+    "homes": 1280,
+    "corners": 642,
+    "writes": 167,
+    "diameter": 47,
+    "seals": {
+      "215": 60,
+      "213": 120,
+      "214": 60,
+      "209": 360,
+      "210": 300,
+      "211": 200,
+      "212": 180
+    },
+    "receivers": [
+      0,
+      1279
+    ],
+    "active_sha256": "357541cba83948163537a54ccc05ef87b1fc4ba3892ff085b190572c7eee8e84",
+    "signs": 12857,
+    "events": 215040,
+    "pairs": 17557908300,
+    "obstruction": {
+      "cycle": [
+        0,
+        416,
+        832,
+        1184
+      ],
+      "distances": [
+        [
+          0,
+          29,
+          47,
+          18
+        ],
+        [
+          29,
+          0,
+          18,
+          47
+        ],
+        [
+          47,
+          18,
+          0,
+          29
+        ],
+        [
+          18,
+          47,
+          29,
+          0
+        ]
+      ],
+      "lower_squared": 4232,
+      "upper_squared": 2330,
+      "gap": 1902
+    }
+  },
+  "arc/1801": {
+    "files": {
+      "unison/round_screen/records/1801/home.json": "f338ccfffea1e3b22d52d1cccec8b4263b74f0ecb23b4296a4489edc36c77017",
+      "unison/round_screen/records/1801/pass.npz": "067f1e5fbf58a48ac6a9f3a3f5e2050855f4fe4a7b0788964aa1818c4444e738",
+      "unison/round_screen/records/1801/versions.npz": "0952b6d603bb733ae7e0189a0bd48ff5d7f5e0a4dec8fa0a943ce682a6dfef38"
+    },
+    "graph": "2464549158bb0cb83019f1297863ef43f74b29976c081349eb391b613c9ff060",
+    "homes": 20,
+    "corners": 12,
+    "writes": 6,
+    "diameter": 5,
+    "seals": {
+      "12": 20
+    },
+    "receivers": [
+      0,
+      19
+    ],
+    "active_sha256": "2406381d9cabc6df1cd8b1131fbb31bd33b1739de03bf15c469f95c3de0eabeb",
+    "signs": 37,
+    "events": 140,
+    "pairs": 5100,
+    "obstruction": {
+      "cycle": [
+        0,
+        2,
+        13,
+        11
+      ],
+      "distances": [
+        [
+          0,
+          2,
+          5,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          5
+        ],
+        [
+          5,
+          3,
+          0,
+          2
+        ],
+        [
+          3,
+          5,
+          2,
+          0
+        ]
+      ],
+      "lower_squared": 32,
+      "upper_squared": 26,
+      "gap": 6
+    }
+  },
+  "arc/1802": {
+    "files": {
+      "unison/round_screen/records/1802/home.json": "5f41d4c33947a75e8f109c5dd79a283967aa9d4f4e952ef75c681b524ffaad29",
+      "unison/round_screen/records/1802/pass.npz": "5dcf19eb8691c234c6cf5fec9302e8e304e9dc2935b8eba069c7e7f72478ed4e",
+      "unison/round_screen/records/1802/versions.npz": "d62721c6fa9f52a626036b0897f412174d2f684a66cdda6651e18ee5deb032f3"
+    },
+    "graph": "3541d406b22f5fd465b0ea85a344c2807cccf9c206356e1e2ca2ff3b3519ecdc",
+    "homes": 80,
+    "corners": 42,
+    "writes": 61,
+    "diameter": 11,
+    "seals": {
+      "73": 80
+    },
+    "receivers": [
+      0,
+      79
+    ],
+    "active_sha256": "6693dceacb8370972b087689f39833a397d143540701dc6064f6bf3a8432d338",
+    "signs": 631,
+    "events": 4960,
+    "pairs": 10410440,
+    "obstruction": {
+      "cycle": [
+        0,
+        22,
+        52,
+        70
+      ],
+      "distances": [
+        [
+          0,
+          6,
+          11,
+          5
+        ],
+        [
+          6,
+          0,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          0,
+          6
+        ],
+        [
+          5,
+          11,
+          6,
+          0
+        ]
+      ],
+      "lower_squared": 200,
+      "upper_squared": 122,
+      "gap": 78
+    }
+  },
+  "arc/1803": {
+    "files": {
+      "unison/round_screen/records/1803/home.json": "f1855113ff0709e0bc57a770409a1707e8758c89c716519945014f115fe8dc2d",
+      "unison/round_screen/records/1803/pass.npz": "b94daa23fb2278eb5a3ff2dafe913fcf56b578ab8e9ea23d0961b2f28c2a378f",
+      "unison/round_screen/records/1803/versions.npz": "ab26a6ee6011d9581d15976021229696996bec60d08026fa54f30ebc535bca59"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 65,
+    "diameter": 23,
+    "seals": {
+      "89": 60,
+      "87": 200,
+      "88": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "813fc7033851f7d96c6248bf7f250395fe26befcf3a33c684dcb4c18b9ce7560",
+    "signs": 2095,
+    "events": 21120,
+    "pairs": 157921020,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "arc/1804": {
+    "files": {
+      "unison/round_screen/records/1804/home.json": "f0f8ef29bbe2ea9878ccbb0777f1e9c2a804d0fc0d776229762240559712a645",
+      "unison/round_screen/records/1804/pass.npz": "9ec9b2eb2c2aa459f44ee446667fba8a644d5fa0001409a47d94566ed681a650",
+      "unison/round_screen/records/1804/versions.npz": "5687150637d2d0702b954bdf52ac17e81cb1ad95480f7b00bc075c900f8cd0cf"
+    },
+    "graph": "8da5f7fa05be41e0b1afc768c8760908267cf11fbae70fa03318a66fa315dc46",
+    "homes": 1280,
+    "corners": 642,
+    "writes": 220,
+    "diameter": 47,
+    "seals": {
+      "268": 60,
+      "266": 120,
+      "267": 60,
+      "262": 360,
+      "263": 300,
+      "264": 200,
+      "265": 180
+    },
+    "receivers": [
+      0,
+      1279
+    ],
+    "active_sha256": "86430966d1bdbca9b6660fcb5a991511fbd424d87634d3d5781a27245027c161",
+    "signs": 20412,
+    "events": 282880,
+    "pairs": 32544788260,
+    "obstruction": {
+      "cycle": [
+        0,
+        416,
+        832,
+        1184
+      ],
+      "distances": [
+        [
+          0,
+          29,
+          47,
+          18
+        ],
+        [
+          29,
+          0,
+          18,
+          47
+        ],
+        [
+          47,
+          18,
+          0,
+          29
+        ],
+        [
+          18,
+          47,
+          29,
+          0
+        ]
+      ],
+      "lower_squared": 4232,
+      "upper_squared": 2330,
+      "gap": 1902
+    }
+  },
+  "arc/2804": {
+    "files": {
+      "unison/round_screen/records/2804/home.json": "e7a9f7473fb61b2b2bb508f9941c73894ad6021db7dac2e2c76e3daf2dbe6d31",
+      "unison/round_screen/records/2804/pass.npz": "22140f627f06f51803508977f971ab80a97dd6a2303c7e008f34e201fcfe0fb0",
+      "unison/round_screen/records/2804/versions.npz": "db6cad1b4918340a894c948b6c7beb42e346e3355b0be2d3c94be4396b5cd343"
+    },
+    "graph": "8da5f7fa05be41e0b1afc768c8760908267cf11fbae70fa03318a66fa315dc46",
+    "homes": 1280,
+    "corners": 642,
+    "writes": 98,
+    "diameter": 47,
+    "seals": {
+      "146": 60,
+      "144": 120,
+      "145": 60,
+      "140": 360,
+      "141": 300,
+      "142": 200,
+      "143": 180
+    },
+    "receivers": [
+      0,
+      1279
+    ],
+    "active_sha256": "c381519863b73842435cb5349fcd70464d0a7fa231333f215979217b4f06f924",
+    "signs": 10519,
+    "events": 126720,
+    "pairs": 4942712820,
+    "obstruction": {
+      "cycle": [
+        0,
+        416,
+        832,
+        1184
+      ],
+      "distances": [
+        [
+          0,
+          29,
+          47,
+          18
+        ],
+        [
+          29,
+          0,
+          18,
+          47
+        ],
+        [
+          47,
+          18,
+          0,
+          29
+        ],
+        [
+          18,
+          47,
+          29,
+          0
+        ]
+      ],
+      "lower_squared": 4232,
+      "upper_squared": 2330,
+      "gap": 1902
+    }
+  },
+  "arc/3804": {
+    "files": {
+      "unison/round_screen/records/3804/home.json": "494f1adab8d31489d8f346698ab728bac1c76ea2decee41c81a07853cefa2219",
+      "unison/round_screen/records/3804/pass.npz": "7945ce205b3e5cf4ef8d4f2374cfaac8fc9357a625d69eba908a6c6976b29205",
+      "unison/round_screen/records/3804/versions.npz": "c1dcaf27fe34e4b60ed0b22d09bfec83ff38dc20920af7e2ed3f5cdeaf250874"
+    },
+    "graph": "8da5f7fa05be41e0b1afc768c8760908267cf11fbae70fa03318a66fa315dc46",
+    "homes": 1280,
+    "corners": 642,
+    "writes": 167,
+    "diameter": 47,
+    "seals": {
+      "215": 60,
+      "213": 120,
+      "214": 60,
+      "209": 360,
+      "210": 300,
+      "211": 200,
+      "212": 180
+    },
+    "receivers": [
+      0,
+      1279
+    ],
+    "active_sha256": "a446096e00a5a45c48c7bebcc9a13fbd7cb560d44b4d26dc4a8b67c35cbcd320",
+    "signs": 12857,
+    "events": 215040,
+    "pairs": 17557908300,
+    "obstruction": {
+      "cycle": [
+        0,
+        416,
+        832,
+        1184
+      ],
+      "distances": [
+        [
+          0,
+          29,
+          47,
+          18
+        ],
+        [
+          29,
+          0,
+          18,
+          47
+        ],
+        [
+          47,
+          18,
+          0,
+          29
+        ],
+        [
+          18,
+          47,
+          29,
+          0
+        ]
+      ],
+      "lower_squared": 4232,
+      "upper_squared": 2330,
+      "gap": 1902
+    }
+  },
+  "arc/series": {
+    "files": {
+      "unison/round_screen/records/series/home.json": "96da0b3998777ac38573bcc6d35a588ff0bd9945fd5052807f55aa8fe001ef41",
+      "unison/round_screen/records/series/pass.npz": "f68526392619cf4e927dafd5497b6b4ca42c4c2c7b4d1a0d01d823049f403181",
+      "unison/round_screen/records/series/versions.npz": "3d3f308a7445ebe9965ca58d89d60b2b29bdf61c6078fb9049009247e4f6c8c8"
+    },
+    "graph": "8da5f7fa05be41e0b1afc768c8760908267cf11fbae70fa03318a66fa315dc46",
+    "homes": 1280,
+    "corners": 642,
+    "writes": 195,
+    "diameter": 47,
+    "seals": {
+      "243": 60,
+      "241": 120,
+      "242": 60,
+      "237": 360,
+      "238": 300,
+      "239": 200,
+      "240": 180
+    },
+    "receivers": [
+      0,
+      1279
+    ],
+    "active_sha256": "3e12919b4bcbf2fc4c30784c4f860d35c8068d57d33c8ae37f4f5126e9a385f6",
+    "signs": 14999,
+    "events": 250880,
+    "pairs": 24902065260,
+    "obstruction": {
+      "cycle": [
+        0,
+        416,
+        832,
+        1184
+      ],
+      "distances": [
+        [
+          0,
+          29,
+          47,
+          18
+        ],
+        [
+          29,
+          0,
+          18,
+          47
+        ],
+        [
+          47,
+          18,
+          0,
+          29
+        ],
+        [
+          18,
+          47,
+          29,
+          0
+        ]
+      ],
+      "lower_squared": 4232,
+      "upper_squared": 2330,
+      "gap": 1902
+    }
+  },
+  "rise/panel": {
+    "files": {
+      "unison_rise/records/panel/home.json": "822f03ef8685036d4d352074c52c10257a7fa87c16f8ae66c78187416296df30",
+      "unison_rise/records/quiet/field.npz": "0388ba98a50050acfd8fe2269564fe3ec55c56d8f1057203fd9571ba9d79f9e4",
+      "unison_rise/records/panel/lab.npz": "3737aabb4b5adac543daa0a21f2915580e99bae50c4123bd9245c969df93a22c"
+    },
+    "graph": "8da5f7fa05be41e0b1afc768c8760908267cf11fbae70fa03318a66fa315dc46",
+    "homes": 1280,
+    "corners": 642,
+    "writes": 37,
+    "diameter": 47,
+    "seals": {
+      "85": 60,
+      "83": 120,
+      "84": 60,
+      "79": 360,
+      "80": 300,
+      "81": 200,
+      "82": 180
+    },
+    "receivers": [
+      0,
+      15
+    ],
+    "active_sha256": "0934c3e2547bca86207bbe049b9ec230ca1ffc11cb770bffce18eb1b12894259",
+    "signs": 8206,
+    "events": 48640,
+    "pairs": 286235720,
+    "obstruction": {
+      "cycle": [
+        0,
+        356,
+        832,
+        488
+      ],
+      "distances": [
+        [
+          0,
+          24,
+          47,
+          24
+        ],
+        [
+          24,
+          0,
+          23,
+          38
+        ],
+        [
+          47,
+          23,
+          0,
+          23
+        ],
+        [
+          24,
+          38,
+          23,
+          0
+        ]
+      ],
+      "lower_squared": 2738,
+      "upper_squared": 2210,
+      "gap": 528
+    }
+  },
+  "rise/reach": {
+    "files": {
+      "unison_rise/records/reach/home.json": "96da0b3998777ac38573bcc6d35a588ff0bd9945fd5052807f55aa8fe001ef41",
+      "unison_rise/records/early/field.npz": "f68526392619cf4e927dafd5497b6b4ca42c4c2c7b4d1a0d01d823049f403181",
+      "unison_rise/records/reach/lab.npz": "bb967ce8085e730f42b7dc78ad5ace94575a0b05b674ecce685fe41b3e3988c8"
+    },
+    "graph": "8da5f7fa05be41e0b1afc768c8760908267cf11fbae70fa03318a66fa315dc46",
+    "homes": 1280,
+    "corners": 642,
+    "writes": 195,
+    "diameter": 47,
+    "seals": {
+      "243": 60,
+      "241": 120,
+      "242": 60,
+      "237": 360,
+      "238": 300,
+      "239": 200,
+      "240": 180
+    },
+    "receivers": [
+      0,
+      15
+    ],
+    "active_sha256": "e2844d2c8e962b0bc8b6d012d24ca628054cb9b5e1e87ed6186f18d94415a944",
+    "signs": 14999,
+    "events": 250880,
+    "pairs": 24902065260,
+    "obstruction": {
+      "cycle": [
+        0,
+        416,
+        832,
+        1184
+      ],
+      "distances": [
+        [
+          0,
+          29,
+          47,
+          18
+        ],
+        [
+          29,
+          0,
+          18,
+          47
+        ],
+        [
+          47,
+          18,
+          0,
+          29
+        ],
+        [
+          18,
+          47,
+          29,
+          0
+        ]
+      ],
+      "lower_squared": 4232,
+      "upper_squared": 2330,
+      "gap": 1902
+    }
+  },
+  "rise/pair": {
+    "files": {
+      "unison_rise/records/pair/home.json": "822f03ef8685036d4d352074c52c10257a7fa87c16f8ae66c78187416296df30",
+      "unison_rise/records/pair/field.npz": "f18f3910d65e5f11106e105d335ff37aa4c58aeecfc906c64f769f4a840844a1",
+      "unison_rise/records/pair/lab.npz": "6bc7b41605669880cb612d7705c25ff65c14f244b67eef2333bbc426acba39ce"
+    },
+    "graph": "8da5f7fa05be41e0b1afc768c8760908267cf11fbae70fa03318a66fa315dc46",
+    "homes": 1280,
+    "corners": 642,
+    "writes": 37,
+    "diameter": 47,
+    "seals": {
+      "85": 60,
+      "83": 120,
+      "84": 60,
+      "79": 360,
+      "80": 300,
+      "81": 200,
+      "82": 180
+    },
+    "receivers": [
+      0,
+      15
+    ],
+    "active_sha256": "1feb42512b58f7c5bdc2808c2eb01e84af68bc7ce81c9271597b85b87a560786",
+    "signs": 8206,
+    "events": 48640,
+    "pairs": 286235720,
+    "obstruction": {
+      "cycle": [
+        0,
+        356,
+        832,
+        488
+      ],
+      "distances": [
+        [
+          0,
+          24,
+          47,
+          24
+        ],
+        [
+          24,
+          0,
+          23,
+          38
+        ],
+        [
+          47,
+          23,
+          0,
+          23
+        ],
+        [
+          24,
+          38,
+          23,
+          0
+        ]
+      ],
+      "lower_squared": 2738,
+      "upper_squared": 2210,
+      "gap": 528
+    }
+  },
+  "rise/duplex": {
+    "files": {
+      "unison_rise/records/duplex/home.json": "96da0b3998777ac38573bcc6d35a588ff0bd9945fd5052807f55aa8fe001ef41",
+      "unison_rise/records/duplex/field.npz": "cb672ef7ab55a9e6b1cb8eefaf847288d9ca577374ea75ceff3d673ebc60dabc",
+      "unison_rise/records/duplex/lab.npz": "58b51b01b000c87662d9d3c629b155e7934fb254e0754f6b276199b62c3d010d"
+    },
+    "graph": "8da5f7fa05be41e0b1afc768c8760908267cf11fbae70fa03318a66fa315dc46",
+    "homes": 1280,
+    "corners": 642,
+    "writes": 195,
+    "diameter": 47,
+    "seals": {
+      "243": 60,
+      "241": 120,
+      "242": 60,
+      "237": 360,
+      "238": 300,
+      "239": 200,
+      "240": 180
+    },
+    "receivers": [
+      0,
+      15
+    ],
+    "active_sha256": "39792a541edb9381cd08f7cbdfab74c8dc76b66a294cc49c0ce2c33b6047a355",
+    "signs": 14999,
+    "events": 250880,
+    "pairs": 24902065260,
+    "obstruction": {
+      "cycle": [
+        0,
+        416,
+        832,
+        1184
+      ],
+      "distances": [
+        [
+          0,
+          29,
+          47,
+          18
+        ],
+        [
+          29,
+          0,
+          18,
+          47
+        ],
+        [
+          47,
+          18,
+          0,
+          29
+        ],
+        [
+          18,
+          47,
+          29,
+          0
+        ]
+      ],
+      "lower_squared": 4232,
+      "upper_squared": 2330,
+      "gap": 1902
+    }
+  },
+  "loom/L1-6092": {
+    "files": {
+      "unison_loom/records/L1-6092/home.json": "7efe82968b6a5ac61c361bb4a6d383f95cca8308c672c62f59f0e7925513b8fa",
+      "unison_loom/records/L1-6092/pass.npz": "df2d3e146659c75e75f053bcbb0a60ef6d1d265079eed2a0ed6eb8c3fbe9f5aa",
+      "unison_loom/records/L1-6092/versions.npz": "222f2130c52dc6abc53628bfd246e6360151254e433cd23122e52898c05f0dc2"
+    },
+    "graph": "3541d406b22f5fd465b0ea85a344c2807cccf9c206356e1e2ca2ff3b3519ecdc",
+    "homes": 80,
+    "corners": 42,
+    "writes": 25,
+    "diameter": 11,
+    "seals": {
+      "37": 80
+    },
+    "receivers": [
+      0,
+      79
+    ],
+    "active_sha256": "bcd035a2e8281b1c31e6a8916f9825b4e683d562084542a286e42420cfb367e1",
+    "signs": 276,
+    "events": 2080,
+    "pairs": 1427720,
+    "obstruction": {
+      "cycle": [
+        0,
+        22,
+        52,
+        70
+      ],
+      "distances": [
+        [
+          0,
+          6,
+          11,
+          5
+        ],
+        [
+          6,
+          0,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          0,
+          6
+        ],
+        [
+          5,
+          11,
+          6,
+          0
+        ]
+      ],
+      "lower_squared": 200,
+      "upper_squared": 122,
+      "gap": 78
+    }
+  },
+  "loom/L1-7092": {
+    "files": {
+      "unison_loom/records/L1-7092/home.json": "a648f21e5f59a18015fcfe4a3276143fb088dd69e2594f8e1da7e7bf6d42c26a",
+      "unison_loom/records/L1-7092/pass.npz": "8849aee4c4e27d11d59e126de6a12ddb767f8b5ab1d85f7ab38b118c7008de64",
+      "unison_loom/records/L1-7092/versions.npz": "a1643e760e5eb9173a5df9a7731e911805507031901fef95d1ed82539b8404f0"
+    },
+    "graph": "3541d406b22f5fd465b0ea85a344c2807cccf9c206356e1e2ca2ff3b3519ecdc",
+    "homes": 80,
+    "corners": 42,
+    "writes": 6,
+    "diameter": 11,
+    "seals": {
+      "18": 80
+    },
+    "receivers": [
+      0,
+      79
+    ],
+    "active_sha256": "a14db47b5efef0033c51fc2f9685753fb5d5b95cb8aae6b3ac1f31de657a4791",
+    "signs": 154,
+    "events": 560,
+    "pairs": 29160,
+    "obstruction": {
+      "cycle": [
+        0,
+        15,
+        69,
+        67
+      ],
+      "distances": [
+        [
+          0,
+          3,
+          7,
+          5
+        ],
+        [
+          3,
+          0,
+          5,
+          7
+        ],
+        [
+          7,
+          5,
+          0,
+          3
+        ],
+        [
+          5,
+          7,
+          3,
+          0
+        ]
+      ],
+      "lower_squared": 72,
+      "upper_squared": 68,
+      "gap": 4
+    }
+  },
+  "loom/L1-8092": {
+    "files": {
+      "unison_loom/records/L1-8092/home.json": "5c0e598e9ffc84bf5f856c08f974bfaa149c8762a3d774b654a4c6d93de1ac6d",
+      "unison_loom/records/L1-8092/pass.npz": "f7d6ae848abb8f956651445e07049b12adc4ca3077aef93d7af394d869cc4478",
+      "unison_loom/records/L1-8092/versions.npz": "7bb13e949624a268e13191f24b1a3c51c7df6c298a2f01e253b3111b24cf0c17"
+    },
+    "graph": "3541d406b22f5fd465b0ea85a344c2807cccf9c206356e1e2ca2ff3b3519ecdc",
+    "homes": 80,
+    "corners": 42,
+    "writes": 18,
+    "diameter": 11,
+    "seals": {
+      "30": 80
+    },
+    "receivers": [
+      0,
+      79
+    ],
+    "active_sha256": "b880f063f56c3175e2efbe1aea3bcbe79a4dfda57790b0951da9b04d1a572e9d",
+    "signs": 375,
+    "events": 1520,
+    "pairs": 644280,
+    "obstruction": {
+      "cycle": [
+        0,
+        22,
+        52,
+        70
+      ],
+      "distances": [
+        [
+          0,
+          6,
+          11,
+          5
+        ],
+        [
+          6,
+          0,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          0,
+          6
+        ],
+        [
+          5,
+          11,
+          6,
+          0
+        ]
+      ],
+      "lower_squared": 200,
+      "upper_squared": 122,
+      "gap": 78
+    }
+  },
+  "loom/L1-9092": {
+    "files": {
+      "unison_loom/records/L1-9092/home.json": "b6cd6d1c3da4c0e2a7ad6c143b6695a7875b7bd78067a3f47ad7085689e38226",
+      "unison_loom/records/L1-9092/pass.npz": "98ffda551d88864758d576568b11eb7116dd6ddb0439dbd98b1968a50c89eed9",
+      "unison_loom/records/L1-9092/versions.npz": "9cbf143221749a263ed0002160f8253d3eb886a7eb0514efbc459c9085d1faeb"
+    },
+    "graph": "3541d406b22f5fd465b0ea85a344c2807cccf9c206356e1e2ca2ff3b3519ecdc",
+    "homes": 80,
+    "corners": 42,
+    "writes": 9,
+    "diameter": 11,
+    "seals": {
+      "21": 80
+    },
+    "receivers": [
+      0,
+      79
+    ],
+    "active_sha256": "fcfc2016e9a0348f745be5d54669afee16beca8cc1be2366e6d93c10e53d72e1",
+    "signs": 184,
+    "events": 800,
+    "pairs": 97800,
+    "obstruction": {
+      "cycle": [
+        0,
+        22,
+        52,
+        32
+      ],
+      "distances": [
+        [
+          0,
+          6,
+          11,
+          5
+        ],
+        [
+          6,
+          0,
+          5,
+          10
+        ],
+        [
+          11,
+          5,
+          0,
+          6
+        ],
+        [
+          5,
+          10,
+          6,
+          0
+        ]
+      ],
+      "lower_squared": 162,
+      "upper_squared": 122,
+      "gap": 40
+    }
+  },
+  "loom/L2-6093": {
+    "files": {
+      "unison_loom/records/L2-6093/home.json": "d521880c745e713cb8de2b7b5dcb6a80d51d7b13a63802e4673b2d6dccaa7779",
+      "unison_loom/records/L2-6093/pass.npz": "19f61de9fa0fea94d70a05b6a83a3e82a36f034fa8ba262ae8449d81a39ffd8d",
+      "unison_loom/records/L2-6093/versions.npz": "a0590ad050ae7a503ddef8e44026c36525ae112716f581b7ed4800baa113d016"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 165,
+    "diameter": 23,
+    "seals": {
+      "189": 60,
+      "187": 200,
+      "188": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "82b144fc94e65878a3b9065a91b997c9cfbfec46757b7feb9503a673cd6da6ab",
+    "signs": 2829,
+    "events": 53120,
+    "pairs": 1236525020,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "loom/L2-7093": {
+    "files": {
+      "unison_loom/records/L2-7093/home.json": "a658066b95d2ca2d3ea35d3acf7cdcf51f89814bf8013293813cf44b4fa99bcf",
+      "unison_loom/records/L2-7093/pass.npz": "4adcd7b070bc6d5b65dae3158e2afa68a06ab8cfc955508669b793faa38dc8c1",
+      "unison_loom/records/L2-7093/versions.npz": "1ae57742a47ada8a93ccf95b1cc33be00b1aae2c67f0035a4e0cf4e6cd94b39e"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 87,
+    "diameter": 23,
+    "seals": {
+      "111": 60,
+      "109": 200,
+      "110": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "f5ae77e6cd55ee7e9ab849db894b7049b6a46cd0ba02ef95903c830a6540fd7d",
+    "signs": 2161,
+    "events": 28160,
+    "pairs": 307354700,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "loom/L2-8093": {
+    "files": {
+      "unison_loom/records/L2-8093/home.json": "3da86a7b2850ec71500a3914ba1485ca59bd64ae73a746deedbb1008e801b36d",
+      "unison_loom/records/L2-8093/pass.npz": "057710f5273a57a7ea00c584bcc3e79040036e094b69c668877f59d228eba1c7",
+      "unison_loom/records/L2-8093/versions.npz": "766ec0a6de8ff3a9e6d8be1bc92855c588641632872db9a887275e6fdd4456ef"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 66,
+    "diameter": 23,
+    "seals": {
+      "90": 60,
+      "88": 200,
+      "89": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "e26a359a060a1cfa69d7cea4cecd50f0e9003e9afb8153679cb15bd8912c5f4c",
+    "signs": 2323,
+    "events": 21440,
+    "pairs": 163638260,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "loom/L2-9093": {
+    "files": {
+      "unison_loom/records/L2-9093/home.json": "6fa69927595c1ba7a73a53739ec67518adeba2a903b37baff0c7acebbb2a4376",
+      "unison_loom/records/L2-9093/pass.npz": "ca2842cdc2c3d32bc0ae1e9a4a9ed88e8a888167f4bfa867845546e2036fa2b7",
+      "unison_loom/records/L2-9093/versions.npz": "d4ae6397a4f2e99f445a0e91bbbbc42b7981da1f93cf359104737c83cf24486f"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 44,
+    "diameter": 23,
+    "seals": {
+      "68": 60,
+      "66": 200,
+      "67": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "7cf9836a99023f418751931be4b0708ad74964600b66eaef8bb29cf054c3a695",
+    "signs": 1861,
+    "events": 14400,
+    "pairs": 61513380,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "loom/L2-106093": {
+    "files": {
+      "unison_loom/clock_replica/records/L2-106093/home.json": "d208920f675c8eb96c44b0c4bdf75d72f1fff9deb2b28adc2703b4d6de72a9db",
+      "unison_loom/clock_replica/records/L2-106093/pass.npz": "7996c0adc6a70a35d56e459fdf89d134105c72fc78de030aed797b21c97a4d34",
+      "unison_loom/clock_replica/records/L2-106093/versions.npz": "e4bce3ad6a86132c6e078fe65206774cc8a9ca6d15557d253aa2ede9cee8cfe0"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 54,
+    "diameter": 23,
+    "seals": {
+      "78": 60,
+      "76": 200,
+      "77": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "45b2a76e888cf8b1ed5dcd9612b1c3d93aea34b176fda66493d2797a1964807c",
+    "signs": 2577,
+    "events": 17600,
+    "pairs": 101789780,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "loom/L2-107093": {
+    "files": {
+      "unison_loom/clock_replica/records/L2-107093/home.json": "7a91b46132e0e8bb6e93a7c01a0df3447c25db05ea8cc80186d3b588da2e7839",
+      "unison_loom/clock_replica/records/L2-107093/pass.npz": "429b6b78c521879a69d2721643aedb73b58253b31981911af39f51b793e3d54a",
+      "unison_loom/clock_replica/records/L2-107093/versions.npz": "a37b616f09095d38a0ac93c1329089ef55853b57d5e620fe447e0eba0339e464"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 39,
+    "diameter": 23,
+    "seals": {
+      "63": 60,
+      "61": 200,
+      "62": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "2e1ee3b196f8e6ba4b2a45478df42254afe47e96620d861867188c6e7decdf84",
+    "signs": 1879,
+    "events": 12800,
+    "pairs": 45215180,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "loom/L2-108093": {
+    "files": {
+      "unison_loom/clock_replica/records/L2-108093/home.json": "b92872f4311cafcd0e021a9f9942938a206daa3b8e484ef09a182852febd6840",
+      "unison_loom/clock_replica/records/L2-108093/pass.npz": "23a5df3ece2076027ba19015c99405f83e270d29d5069ab00b5c2a95a1ec50db",
+      "unison_loom/clock_replica/records/L2-108093/versions.npz": "d4be67a828c294f7a2d868061a88852893c2440f292c9bed6643ce412a4acaf1"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 34,
+    "diameter": 23,
+    "seals": {
+      "58": 60,
+      "56": 200,
+      "57": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "2cf42226637768f30247274630d50d69bf9995ad526be384d6465ffd88b358fe",
+    "signs": 2355,
+    "events": 11200,
+    "pairs": 31476980,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "loom/L2-109093": {
+    "files": {
+      "unison_loom/clock_replica/records/L2-109093/home.json": "3130db9609094769a237489e9e4a537ab3a69c823c8a4fe9f7e2ab00182fe36d",
+      "unison_loom/clock_replica/records/L2-109093/pass.npz": "5c48ffb9e27faf7ea6e5db8514bd1f69964976db935128d415101598f253d785",
+      "unison_loom/clock_replica/records/L2-109093/versions.npz": "63d0041cc4bafd2a5a5842babf24d30a2b2ad56a153bec6a198099d4f230e8dc"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 57,
+    "diameter": 23,
+    "seals": {
+      "81": 60,
+      "79": 200,
+      "80": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "b352d3e3e22c1d07ff8a2e9c307e944f30ebf1ecd82f4310bb686283305dfff5",
+    "signs": 2927,
+    "events": 18560,
+    "pairs": 115869500,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "loom/L2-110093": {
+    "files": {
+      "unison_loom/clock_replica/records/L2-110093/home.json": "fc8147f2b340dc5965afaa99d14bc19cc459f1a54a9e4bac017b3d94def10491",
+      "unison_loom/clock_replica/records/L2-110093/pass.npz": "bfb0bcf7f227e0b68b8419dc49f20b39f7e2e6d7fa2a1159229472879d96058f",
+      "unison_loom/clock_replica/records/L2-110093/versions.npz": "4818a2228ae1beeaa4ff9639ef2d6abd9c80235bd575e0993c4d1496ffa038e5"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 89,
+    "diameter": 23,
+    "seals": {
+      "113": 60,
+      "111": 200,
+      "112": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "a40e1942e1c02ba314ef4ac43ac6dc194343b87a6263489d0a8d0a125b125e78",
+    "signs": 3477,
+    "events": 28800,
+    "pairs": 323397180,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "loom/L2-111093": {
+    "files": {
+      "unison_loom/clock_replica/records/L2-111093/home.json": "1cef4577a08568336efb19e85bcc73574fb9340d6573859535ab74cfb228c5a0",
+      "unison_loom/clock_replica/records/L2-111093/pass.npz": "d8dcdd8fe6a8596e523cf08d90beeee630eb5ef4f012d519bef2db69e6e6f58b",
+      "unison_loom/clock_replica/records/L2-111093/versions.npz": "aba6cd937dae169323f903320d78c923a53277b8632abc40fc733c9bff0234ac"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 166,
+    "diameter": 23,
+    "seals": {
+      "190": 60,
+      "188": 200,
+      "189": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "8925811f8e3f2de51a20fbc546ce41638153f79b28feba432981f6408835ca66",
+    "signs": 3574,
+    "events": 53440,
+    "pairs": 1252482260,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "loom/L2-112093": {
+    "files": {
+      "unison_loom/clock_replica/records/L2-112093/home.json": "792f170d24cd6225299faf75a04e2eb58825f0fad0a71a88431e385d531a2e97",
+      "unison_loom/clock_replica/records/L2-112093/pass.npz": "ebab6e0339faaa54773df947e1d6f1393c51ad7f880e5a186aade2ce3a08740f",
+      "unison_loom/clock_replica/records/L2-112093/versions.npz": "d0c6c0634844f3aae0acfccc2d259c92840cab0a2f826b422132c0abb02eb5b8"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 95,
+    "diameter": 23,
+    "seals": {
+      "119": 60,
+      "117": 200,
+      "118": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "3007a3e2a41bd3987863707dc0bee90b1e026b14e25d36c276bcb81bcfbad33f",
+    "signs": 2255,
+    "events": 30720,
+    "pairs": 373982220,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "loom/L2-113093": {
+    "files": {
+      "unison_loom/clock_replica/records/L2-113093/home.json": "0db7123cb4d1c43b434d6a2e502c782a7e459c0c7a4581777cc744d3ba2cf54d",
+      "unison_loom/clock_replica/records/L2-113093/pass.npz": "e43877e8ff032ac7c7e8d94cb0204a995a1db2d68784bfead8d0b769ee7af7eb",
+      "unison_loom/clock_replica/records/L2-113093/versions.npz": "dface932eb62ee0e563bf3e801cefa8c5f1aad61740ff6b256a70a9364531e88"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 83,
+    "diameter": 23,
+    "seals": {
+      "107": 60,
+      "105": 200,
+      "106": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "068e87c1d0f53359aecdd8dfc5ad92049f64d02cba3abcdf0096a667926debcc",
+    "signs": 2163,
+    "events": 26880,
+    "pairs": 276498540,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L1-6092": {
+    "files": {
+      "unison_spindle/records/L1-6092/home.json": "7efe82968b6a5ac61c361bb4a6d383f95cca8308c672c62f59f0e7925513b8fa",
+      "unison_spindle/records/L1-6092/pass.npz": "df2d3e146659c75e75f053bcbb0a60ef6d1d265079eed2a0ed6eb8c3fbe9f5aa",
+      "unison_spindle/records/L1-6092/versions.npz": "39554120a385db2a770a18a2a652cf0d429bb72d619a6fb7877b99a172d36e8b"
+    },
+    "graph": "3541d406b22f5fd465b0ea85a344c2807cccf9c206356e1e2ca2ff3b3519ecdc",
+    "homes": 80,
+    "corners": 42,
+    "writes": 25,
+    "diameter": 11,
+    "seals": {
+      "37": 80
+    },
+    "receivers": [
+      0,
+      79
+    ],
+    "active_sha256": "106900c1cc4cd7257c7d79b1c46e192e42b17f84582d11610b887a72ebff36dc",
+    "signs": 276,
+    "events": 2080,
+    "pairs": 1427720,
+    "obstruction": {
+      "cycle": [
+        0,
+        22,
+        52,
+        70
+      ],
+      "distances": [
+        [
+          0,
+          6,
+          11,
+          5
+        ],
+        [
+          6,
+          0,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          0,
+          6
+        ],
+        [
+          5,
+          11,
+          6,
+          0
+        ]
+      ],
+      "lower_squared": 200,
+      "upper_squared": 122,
+      "gap": 78
+    }
+  },
+  "spindle/L1-7092": {
+    "files": {
+      "unison_spindle/records/L1-7092/home.json": "a648f21e5f59a18015fcfe4a3276143fb088dd69e2594f8e1da7e7bf6d42c26a",
+      "unison_spindle/records/L1-7092/pass.npz": "8849aee4c4e27d11d59e126de6a12ddb767f8b5ab1d85f7ab38b118c7008de64",
+      "unison_spindle/records/L1-7092/versions.npz": "42c0c710c933524499c5eb1d31546fd2b57c55125cf5697d7d73c59b5db87052"
+    },
+    "graph": "3541d406b22f5fd465b0ea85a344c2807cccf9c206356e1e2ca2ff3b3519ecdc",
+    "homes": 80,
+    "corners": 42,
+    "writes": 6,
+    "diameter": 11,
+    "seals": {
+      "18": 80
+    },
+    "receivers": [
+      0,
+      79
+    ],
+    "active_sha256": "6ed7a72b9b27ca15185a4dfbfe0a0d6a482b782d52137c69304d608a599fcf84",
+    "signs": 154,
+    "events": 560,
+    "pairs": 29160,
+    "obstruction": {
+      "cycle": [
+        0,
+        15,
+        69,
+        67
+      ],
+      "distances": [
+        [
+          0,
+          3,
+          7,
+          5
+        ],
+        [
+          3,
+          0,
+          5,
+          7
+        ],
+        [
+          7,
+          5,
+          0,
+          3
+        ],
+        [
+          5,
+          7,
+          3,
+          0
+        ]
+      ],
+      "lower_squared": 72,
+      "upper_squared": 68,
+      "gap": 4
+    }
+  },
+  "spindle/L1-8092": {
+    "files": {
+      "unison_spindle/records/L1-8092/home.json": "5c0e598e9ffc84bf5f856c08f974bfaa149c8762a3d774b654a4c6d93de1ac6d",
+      "unison_spindle/records/L1-8092/pass.npz": "f7d6ae848abb8f956651445e07049b12adc4ca3077aef93d7af394d869cc4478",
+      "unison_spindle/records/L1-8092/versions.npz": "5365e1c26421542e7cac5c0e3ea20a176f99093eb058904239cdbe1de1d78555"
+    },
+    "graph": "3541d406b22f5fd465b0ea85a344c2807cccf9c206356e1e2ca2ff3b3519ecdc",
+    "homes": 80,
+    "corners": 42,
+    "writes": 18,
+    "diameter": 11,
+    "seals": {
+      "30": 80
+    },
+    "receivers": [
+      0,
+      79
+    ],
+    "active_sha256": "a2cf5702f70776ffd45f0b7e225003b7ee9a03dc26ffd259d5e7366a222b080c",
+    "signs": 375,
+    "events": 1520,
+    "pairs": 644280,
+    "obstruction": {
+      "cycle": [
+        0,
+        22,
+        52,
+        70
+      ],
+      "distances": [
+        [
+          0,
+          6,
+          11,
+          5
+        ],
+        [
+          6,
+          0,
+          5,
+          11
+        ],
+        [
+          11,
+          5,
+          0,
+          6
+        ],
+        [
+          5,
+          11,
+          6,
+          0
+        ]
+      ],
+      "lower_squared": 200,
+      "upper_squared": 122,
+      "gap": 78
+    }
+  },
+  "spindle/L1-9092": {
+    "files": {
+      "unison_spindle/records/L1-9092/home.json": "b6cd6d1c3da4c0e2a7ad6c143b6695a7875b7bd78067a3f47ad7085689e38226",
+      "unison_spindle/records/L1-9092/pass.npz": "98ffda551d88864758d576568b11eb7116dd6ddb0439dbd98b1968a50c89eed9",
+      "unison_spindle/records/L1-9092/versions.npz": "c00b50e596c9fb262221463b9f0794fb1c9a80b343ad506019874bf5180ae9ac"
+    },
+    "graph": "3541d406b22f5fd465b0ea85a344c2807cccf9c206356e1e2ca2ff3b3519ecdc",
+    "homes": 80,
+    "corners": 42,
+    "writes": 9,
+    "diameter": 11,
+    "seals": {
+      "21": 80
+    },
+    "receivers": [
+      0,
+      79
+    ],
+    "active_sha256": "1b68a807d3e6e1286476c453b32cbbd758607975e32b47c5cda5384f5084924c",
+    "signs": 184,
+    "events": 800,
+    "pairs": 97800,
+    "obstruction": {
+      "cycle": [
+        0,
+        22,
+        52,
+        32
+      ],
+      "distances": [
+        [
+          0,
+          6,
+          11,
+          5
+        ],
+        [
+          6,
+          0,
+          5,
+          10
+        ],
+        [
+          11,
+          5,
+          0,
+          6
+        ],
+        [
+          5,
+          10,
+          6,
+          0
+        ]
+      ],
+      "lower_squared": 162,
+      "upper_squared": 122,
+      "gap": 40
+    }
+  },
+  "spindle/L2-6093": {
+    "files": {
+      "unison_spindle/records/L2-6093/home.json": "d521880c745e713cb8de2b7b5dcb6a80d51d7b13a63802e4673b2d6dccaa7779",
+      "unison_spindle/records/L2-6093/pass.npz": "19f61de9fa0fea94d70a05b6a83a3e82a36f034fa8ba262ae8449d81a39ffd8d",
+      "unison_spindle/records/L2-6093/versions.npz": "7ce18c213394fc695d7936d7b0bec8907915409129fb5d3329981e66aee25ddf"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 165,
+    "diameter": 23,
+    "seals": {
+      "189": 60,
+      "187": 200,
+      "188": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "a6f01ae70dcf27636a679643c449cbb0d2ef2f2e280984c127487252b535d545",
+    "signs": 2829,
+    "events": 53120,
+    "pairs": 1236525020,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L2-7093": {
+    "files": {
+      "unison_spindle/records/L2-7093/home.json": "a658066b95d2ca2d3ea35d3acf7cdcf51f89814bf8013293813cf44b4fa99bcf",
+      "unison_spindle/records/L2-7093/pass.npz": "4adcd7b070bc6d5b65dae3158e2afa68a06ab8cfc955508669b793faa38dc8c1",
+      "unison_spindle/records/L2-7093/versions.npz": "ceb92654ac41a7f4545c3e7ad051bc701f23d759ab8238ca832468d9687f8341"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 87,
+    "diameter": 23,
+    "seals": {
+      "111": 60,
+      "109": 200,
+      "110": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "db04b921e988698ec96cfad7c9aa297b3043f559412ea35c4b9724b986f2430a",
+    "signs": 2161,
+    "events": 28160,
+    "pairs": 307354700,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L2-8093": {
+    "files": {
+      "unison_spindle/records/L2-8093/home.json": "3da86a7b2850ec71500a3914ba1485ca59bd64ae73a746deedbb1008e801b36d",
+      "unison_spindle/records/L2-8093/pass.npz": "057710f5273a57a7ea00c584bcc3e79040036e094b69c668877f59d228eba1c7",
+      "unison_spindle/records/L2-8093/versions.npz": "032d37736a1983d3618774a53cef1a4487eab93214a96806dcd9c67dd94a79b8"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 66,
+    "diameter": 23,
+    "seals": {
+      "90": 60,
+      "88": 200,
+      "89": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "a43c73cc6eaf30407429bd0c69c4619ab3403358c655003b618e1dae43576865",
+    "signs": 2323,
+    "events": 21440,
+    "pairs": 163638260,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L2-9093": {
+    "files": {
+      "unison_spindle/records/L2-9093/home.json": "6fa69927595c1ba7a73a53739ec67518adeba2a903b37baff0c7acebbb2a4376",
+      "unison_spindle/records/L2-9093/pass.npz": "ca2842cdc2c3d32bc0ae1e9a4a9ed88e8a888167f4bfa867845546e2036fa2b7",
+      "unison_spindle/records/L2-9093/versions.npz": "922f4241a716b4b96b2e285c67a3bfe9f5da5cc9244ea2582896edbcb4b87a77"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 44,
+    "diameter": 23,
+    "seals": {
+      "68": 60,
+      "66": 200,
+      "67": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "61ca7d44ead5a953058fc5d974ab61f13c191399f3a2c9b8833e8b003bf5c155",
+    "signs": 1861,
+    "events": 14400,
+    "pairs": 61513380,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L2-106093": {
+    "files": {
+      "unison_spindle/clock_replica/records/L2-106093/home.json": "d208920f675c8eb96c44b0c4bdf75d72f1fff9deb2b28adc2703b4d6de72a9db",
+      "unison_spindle/clock_replica/records/L2-106093/pass.npz": "7996c0adc6a70a35d56e459fdf89d134105c72fc78de030aed797b21c97a4d34",
+      "unison_spindle/clock_replica/records/L2-106093/versions.npz": "4ed09e2062398b96e86855291fb626fb1b68c53cf58907506a46dcc69bcc9d64"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 54,
+    "diameter": 23,
+    "seals": {
+      "78": 60,
+      "76": 200,
+      "77": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "c5af169ec4ed3fd4fd4f586a74b3fd388a6635bcb529b8f28ada7af20761574f",
+    "signs": 2577,
+    "events": 17600,
+    "pairs": 101789780,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L2-107093": {
+    "files": {
+      "unison_spindle/clock_replica/records/L2-107093/home.json": "7a91b46132e0e8bb6e93a7c01a0df3447c25db05ea8cc80186d3b588da2e7839",
+      "unison_spindle/clock_replica/records/L2-107093/pass.npz": "429b6b78c521879a69d2721643aedb73b58253b31981911af39f51b793e3d54a",
+      "unison_spindle/clock_replica/records/L2-107093/versions.npz": "a56021e42aa07cef85b99e63d67b7eed6a7890e928ddac28ee8d66de4147d38f"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 39,
+    "diameter": 23,
+    "seals": {
+      "63": 60,
+      "61": 200,
+      "62": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "7bda552f879834da726687e077be12df7a91974ede27dfaabdc60bcc286a1fb4",
+    "signs": 1879,
+    "events": 12800,
+    "pairs": 45215180,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L2-108093": {
+    "files": {
+      "unison_spindle/clock_replica/records/L2-108093/home.json": "b92872f4311cafcd0e021a9f9942938a206daa3b8e484ef09a182852febd6840",
+      "unison_spindle/clock_replica/records/L2-108093/pass.npz": "23a5df3ece2076027ba19015c99405f83e270d29d5069ab00b5c2a95a1ec50db",
+      "unison_spindle/clock_replica/records/L2-108093/versions.npz": "00b3640df1fe7d284db18ac511edc44b0aa40fb663148c5711387733182a1acd"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 34,
+    "diameter": 23,
+    "seals": {
+      "58": 60,
+      "56": 200,
+      "57": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "ddcff85ed56375641513467d15157def4c589edd136feb2c7d1e2950ff445d73",
+    "signs": 2355,
+    "events": 11200,
+    "pairs": 31476980,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L2-109093": {
+    "files": {
+      "unison_spindle/clock_replica/records/L2-109093/home.json": "3130db9609094769a237489e9e4a537ab3a69c823c8a4fe9f7e2ab00182fe36d",
+      "unison_spindle/clock_replica/records/L2-109093/pass.npz": "5c48ffb9e27faf7ea6e5db8514bd1f69964976db935128d415101598f253d785",
+      "unison_spindle/clock_replica/records/L2-109093/versions.npz": "fde488a5dbea21e26261ce53012e6ef0caefdda429a21e1fa576714a6522b1d6"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 57,
+    "diameter": 23,
+    "seals": {
+      "81": 60,
+      "79": 200,
+      "80": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "a8380bdd32d5aaaa61676e10feeacb98692b684b986b50c6779c166406ac719f",
+    "signs": 2927,
+    "events": 18560,
+    "pairs": 115869500,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L2-110093": {
+    "files": {
+      "unison_spindle/clock_replica/records/L2-110093/home.json": "fc8147f2b340dc5965afaa99d14bc19cc459f1a54a9e4bac017b3d94def10491",
+      "unison_spindle/clock_replica/records/L2-110093/pass.npz": "bfb0bcf7f227e0b68b8419dc49f20b39f7e2e6d7fa2a1159229472879d96058f",
+      "unison_spindle/clock_replica/records/L2-110093/versions.npz": "9cbf090c608993ab7e2a2c070c87b9fdd887c3d78cad37d9ab5a3fd69d53052e"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 89,
+    "diameter": 23,
+    "seals": {
+      "113": 60,
+      "111": 200,
+      "112": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "cd87a9bf165370753a9220f0faa9f20c46e3bf3941d9cae88d127b83392d636e",
+    "signs": 3477,
+    "events": 28800,
+    "pairs": 323397180,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L2-111093": {
+    "files": {
+      "unison_spindle/clock_replica/records/L2-111093/home.json": "1cef4577a08568336efb19e85bcc73574fb9340d6573859535ab74cfb228c5a0",
+      "unison_spindle/clock_replica/records/L2-111093/pass.npz": "d8dcdd8fe6a8596e523cf08d90beeee630eb5ef4f012d519bef2db69e6e6f58b",
+      "unison_spindle/clock_replica/records/L2-111093/versions.npz": "0b2d159eeffdd2b6e1bc229979b77c3b13825bb80a4b05c185aabda93965267f"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 166,
+    "diameter": 23,
+    "seals": {
+      "190": 60,
+      "188": 200,
+      "189": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "5a9ae82004699fef235b72ba49631deaa5eec865f8507ee9bff2c40e858722e7",
+    "signs": 3574,
+    "events": 53440,
+    "pairs": 1252482260,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L2-112093": {
+    "files": {
+      "unison_spindle/clock_replica/records/L2-112093/home.json": "792f170d24cd6225299faf75a04e2eb58825f0fad0a71a88431e385d531a2e97",
+      "unison_spindle/clock_replica/records/L2-112093/pass.npz": "ebab6e0339faaa54773df947e1d6f1393c51ad7f880e5a186aade2ce3a08740f",
+      "unison_spindle/clock_replica/records/L2-112093/versions.npz": "0d91f59080adb2751c99ca41d94f38d657371208b17d9d71763a5cd926cad1a6"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 95,
+    "diameter": 23,
+    "seals": {
+      "119": 60,
+      "117": 200,
+      "118": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "696d1fc631e55bde53bb4e89b2d6c567043be4e72f3d27676366909b73ea2976",
+    "signs": 2255,
+    "events": 30720,
+    "pairs": 373982220,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  },
+  "spindle/L2-113093": {
+    "files": {
+      "unison_spindle/clock_replica/records/L2-113093/home.json": "0db7123cb4d1c43b434d6a2e502c782a7e459c0c7a4581777cc744d3ba2cf54d",
+      "unison_spindle/clock_replica/records/L2-113093/pass.npz": "e43877e8ff032ac7c7e8d94cb0204a995a1db2d68784bfead8d0b769ee7af7eb",
+      "unison_spindle/clock_replica/records/L2-113093/versions.npz": "83e645688992e39ab3e00adcb063b87343c2c5593aa7be47c9d6cc50548a21a8"
+    },
+    "graph": "c70a6a89c9c3fa0fd388682296cc4729f1bdab1d7045988533de3ad07e940b3c",
+    "homes": 320,
+    "corners": 162,
+    "writes": 83,
+    "diameter": 23,
+    "seals": {
+      "107": 60,
+      "105": 200,
+      "106": 60
+    },
+    "receivers": [
+      0,
+      319
+    ],
+    "active_sha256": "fc0d3271b2b494cd9d056aa7a9f45edddc1f2f6c080e4d0c9274f53a6d0809c7",
+    "signs": 2163,
+    "events": 26880,
+    "pairs": 276498540,
+    "obstruction": {
+      "cycle": [
+        0,
+        104,
+        208,
+        296
+      ],
+      "distances": [
+        [
+          0,
+          13,
+          23,
+          10
+        ],
+        [
+          13,
+          0,
+          10,
+          23
+        ],
+        [
+          23,
+          10,
+          0,
+          13
+        ],
+        [
+          10,
+          23,
+          13,
+          0
+        ]
+      ],
+      "lower_squared": 968,
+      "upper_squared": 538,
+      "gap": 430
+    }
+  }
+}
