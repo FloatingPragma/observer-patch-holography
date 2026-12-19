@@ -1,0 +1,318 @@
+{
+ "base": "29f02e0f70ab7957be90019391706460ec00e2514b0087688776070a0b53eb34",
+ "sites": [
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   0
+  ],
+  [
+   -4,
+   -1,
+   3
+  ],
+  [
+   0,
+   0,
+   0
+  ]
+ ],
+ "coefficients": [
+  4,
+  -3,
+  1,
+  1,
+  -3
+ ],
+ "checks": [
+  {
+   "table": "reply",
+   "label": 3,
+   "centers": [
+    703,
+    767,
+    831,
+    895,
+    959
+   ],
+   "rows": 1275,
+   "strict_comparisons": 12101,
+   "mixed": [
+    {
+     "negative": [
+      0,
+      3
+     ],
+     "checks": [
+      {
+       "first": 0,
+       "last": 3,
+       "before": [
+        4
+       ],
+       "source": 8,
+       "readings": [
+        26,
+        26,
+        30,
+        31,
+        25
+       ]
+      },
+      {
+       "first": 3,
+       "last": 0,
+       "before": [
+        1,
+        2
+       ],
+       "source": 816,
+       "readings": [
+        18,
+        11,
+        7,
+        12,
+        17
+       ]
+      }
+     ]
+    },
+    {
+     "negative": [
+      1,
+      4
+     ],
+     "checks": [
+      {
+       "first": 1,
+       "last": 4,
+       "before": [
+        2,
+        3
+       ],
+       "source": 224,
+       "readings": [
+        29,
+        24,
+        19,
+        22,
+        30
+       ]
+      },
+      {
+       "first": 4,
+       "last": 1,
+       "before": [
+        0
+       ],
+       "source": 905,
+       "readings": [
+        8,
+        14,
+        13,
+        13,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "negative": [
+      2,
+      4
+     ],
+     "checks": [
+      {
+       "first": 2,
+       "last": 4,
+       "before": [
+        1
+       ],
+       "source": 264,
+       "readings": [
+        27,
+        25,
+        26,
+        29,
+        30
+       ]
+      },
+      {
+       "first": 4,
+       "last": 2,
+       "before": [
+        0,
+        3
+       ],
+       "source": 154,
+       "readings": [
+        23,
+        31,
+        32,
+        23,
+        24
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "table": "reply",
+   "label": 190,
+   "centers": [
+    703,
+    767,
+    831,
+    895,
+    959
+   ],
+   "rows": 1275,
+   "strict_comparisons": 12170,
+   "mixed": null,
+   "fit": {
+    "denominator_max": 50,
+    "example_source": 0,
+    "example_row": [
+     217,
+     216,
+     216,
+     217,
+     216
+    ],
+    "numerator": [
+     -23,
+     5,
+     5
+    ],
+    "denominator": 10
+   }
+  },
+  {
+   "table": "one_later",
+   "label": 140,
+   "centers": [
+    703,
+    767,
+    831,
+    895,
+    959
+   ],
+   "rows": 1275,
+   "strict_comparisons": 12194,
+   "mixed": [
+    {
+     "negative": [
+      2,
+      4
+     ],
+     "checks": [
+      {
+       "first": 2,
+       "last": 4,
+       "before": [
+        1
+       ],
+       "source": 1,
+       "readings": [
+        166,
+        164,
+        166,
+        168,
+        169
+       ]
+      },
+      {
+       "first": 4,
+       "last": 2,
+       "before": [
+        0,
+        3
+       ],
+       "source": 128,
+       "readings": [
+        167,
+        168,
+        169,
+        167,
+        168
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "table": "one_later",
+   "label": 143,
+   "centers": [
+    703,
+    767,
+    831,
+    895,
+    959
+   ],
+   "rows": 1275,
+   "strict_comparisons": 12188,
+   "mixed": null,
+   "fit": {
+    "denominator_max": 62,
+    "example_source": 0,
+    "example_row": [
+     170,
+     168,
+     170,
+     171,
+     171
+    ],
+    "numerator": [
+     32,
+     32,
+     88
+    ],
+    "denominator": 8
+   }
+  },
+  {
+   "table": "one_later",
+   "label": 189,
+   "centers": [
+    703,
+    767,
+    831,
+    895,
+    959
+   ],
+   "rows": 1275,
+   "strict_comparisons": 12164,
+   "mixed": null,
+   "fit": {
+    "denominator_max": 50,
+    "example_source": 0,
+    "example_row": [
+     216,
+     216,
+     216,
+     216,
+     216
+    ],
+    "numerator": [
+     -22,
+     -22,
+     6
+    ],
+    "denominator": 12
+   }
+  }
+ ]
+}

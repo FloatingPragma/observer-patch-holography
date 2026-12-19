@@ -1,0 +1,62 @@
+{
+ "booking": "09d34ddbe0ebc89cda45df475226575d577f6622915b0379dc89aaa09f25c232",
+ "cases": [
+  {
+   "table": "reply",
+   "label": 190,
+   "complete": 1275,
+   "applicable": 641,
+   "violations": 6,
+   "max_gap": 2,
+   "witness": {
+    "source": 128,
+    "readings": [
+     216,
+     217,
+     216,
+     216,
+     218
+    ],
+    "bound": 216
+   }
+  },
+  {
+   "table": "one_later",
+   "label": 143,
+   "complete": 1275,
+   "applicable": 658,
+   "violations": 7,
+   "max_gap": 3,
+   "witness": {
+    "source": 64,
+    "readings": [
+     169,
+     173,
+     170,
+     171,
+     172
+    ],
+    "bound": 169
+   }
+  },
+  {
+   "table": "one_later",
+   "label": 189,
+   "complete": 1275,
+   "applicable": 643,
+   "violations": 7,
+   "max_gap": 2,
+   "witness": {
+    "source": 128,
+    "readings": [
+     216,
+     217,
+     216,
+     216,
+     218
+    ],
+    "bound": 216
+   }
+  }
+ ]
+}

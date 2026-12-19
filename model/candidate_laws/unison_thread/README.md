@@ -8,10 +8,47 @@ positive signs there. Independent forecasts drift apart at
 late times. Reliable calibration across openings remains open.
 
 [Why change the trigger?](../unison_shuttle/hand_test/README.md)
-· [Law](law.py) · [All results](RESULTS.md) · [Reproduce](REPLAY.md)
+· [Law](law.py) · [Earlier signs](RESULTS.md) · [Reproduce](REPLAY.md)
 · [What the source must do](SOURCE.md)
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
+
+## Can the same moving clock source a measurable response?
+
+**Yes for a signed electric current under the Thread calibration.**
+On a [new random L3 sphere](passage/PHASE.md), observer 0 can use
+the opening meters to predict a pattern across 127 held-out
+release signs. The forecast distinguishes three ways of omitting
+current from the links. A separate panel of eight L2 starts also
+clears all three thresholds. The comparison uses the agreed reports
+from many homes and the law's routing at like encounters. Evidence
+weakens when those encounters are excluded. The [joint clock
+bounds](passage/RATE.md) leave the ordinary rate viable.
+The [same paths](passage/WORK.md) also select a measurable
+contribution to the electric kinetic cost. Only a small part
+of the predicted cost is visible in this comparison.
+
+* [Ordinary movements](passage/README.md). On seven other random
+  starts a moving hand distinguishes continuing its free turn
+  from stopping it. [Separate opening averages](passage/CURRENT.md)
+  resolve the signed responses of both moving populations.
+* [Ordinary returns](natural_return/README.md) are sparse in the
+  two older windows. On [guided returns](turnaround/README.md)
+  the sender's sign responds to both ends. [Measured clock
+  advances](turnaround/RATES.md) restrict which transfer delays
+  could also be light times.
+* [A second instrument](field_return/README.md) distinguishes
+  a controlled remote branch and one extra wait using field
+  reports from six homes. The sender alone missed twice.
+* [Five targets](ordinal/README.md) expose a failure of static
+  shortest paths as a description of some contact rankings.
+  Three selected rankings admit a flat three-dimensional fit.
+  The same positions fail a second sphere. These are possible
+  returns from the contact order, with no measured light pulse.
+
+The electrical response is an important control for any proposed
+gravitational delay. No free range, mass or universal clock shift
+has yet followed. [Reproduce the tests](REPLAY.md).
 
 ## What can observer 0 infer about a moving source?
 

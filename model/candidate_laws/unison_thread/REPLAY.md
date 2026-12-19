@@ -4,6 +4,17 @@
 
 [Depth and optical tests](radial/REPLAY.md) · [Bearing tests](bearings/README.md) · [Pair controls](payment/README.md) · [Entropy tests](entropy/README.md)
 
+## New measurements
+
+* [Ordinary random starts](passage/REPLAY.md) cover 16 complete
+  spheres, the held sign forecasts and both electric and clock tests.
+* [Ordinary trip selection](natural_return/README.md) on the two
+  earlier L3 histories and [guided returns](turnaround/REPLAY.md)
+  on 128 conditional L1 settlements use separate preparations.
+* [Field return](field_return/README.md) covers ten controlled L2
+  settlements on one opening. [Five targets](ordinal/REPLAY.md)
+  use the original L3 histories below.
+
 ## 1 · Complete repairs
 
 Each start runs from its random opening through consent. A second

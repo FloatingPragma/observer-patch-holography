@@ -59,7 +59,7 @@ def design(key):
 
 
 @contextmanager
-def opening(loads):
+def opening(loads, expected_seed=SEED):
     """Condition only Shuttle's first load draw in a single experiment process."""
     values = np.asarray(loads)
     if values.shape != (80,) or not np.isin(values, [0, 1, 2]).all():
@@ -79,7 +79,7 @@ def opening(loads):
             return np.array([0, 1, 6], dtype=draw.dtype)[values.astype(int)]
 
     def first_stream(seed):
-        if seed != SEED:
+        if seed != expected_seed:
             raise ValueError("unexpected opening seed")
         shuttle.np = np  # All further streams, including hands, remain ordinary.
         return Opening(np.random.default_rng(seed).bit_generator)

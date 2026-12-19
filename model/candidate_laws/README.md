@@ -8,6 +8,16 @@
 
 On Thread's longer L3 history, [the next opening meters](unison_thread/radial/LIGHT.md) distinguish one moving vacancy from the remaining doubles. [Two depth profiles](unison_thread/radial/CONES.md) predict the same eight meter components and different light focusing. Both fail the remaining angular Einstein equations without distortion or extra stress. [A controlled repair](unison_thread/payment/README.md) also rules out pricing a lost pair from the first electric comparison alone. [Two home clocks](unison_thread/radial/RADAR.md) show why separating relay delay from light travel matters on both spheres. No physical range, particle mass or gravitational response has been inferred.
 
+On [nine fresh random Thread spheres](unison_thread/passage/PHASE.md)
+the signed electric response estimated from opening meters predicts a
+pattern across 344 release signs. The L3 observer and the separate
+L2 panel each distinguish three specific omissions of current.
+[Uncertain electric gain](unison_thread/passage/RATE.md) still permits
+ordinary clock rates. [Guided returns](unison_thread/turnaround/README.md)
+time a hold, while [contact rankings](unison_thread/ordinal/README.md)
+give no independent physical range. No gravitational clock effect
+has been identified.
+
 ## Unison Spindle, the reference law
 
 Spindle is a fixed local repair law on the subdivided icosahedron. Every home compares loads with its three neighbours, keeps a journal of what it has heard, and carries a small quantum hand that it reads whenever its load changes. Observers inside the sphere use those journals to agree on one history, to read a field on the screen and to time their own clocks. The law is Loom with one change: the free turn of the hand.
