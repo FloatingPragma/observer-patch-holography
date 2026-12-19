@@ -63,7 +63,7 @@ class LoomTraveller(WeakRead, loom.Loom):
     pass
 
 
-def generate(root, collider, seeds, spindle):
+def generate(root, collider, seeds, spindle, *, instrument=None):
     pin = subprocess.check_output(['git', '-C', collider, 'rev-parse', 'HEAD'], text=True).strip()
     if pin != booking.KERNEL:
         raise ValueError('wrong Collider revision')
@@ -74,6 +74,10 @@ def generate(root, collider, seeds, spindle):
     for seed in seeds:
         key = f'L2-{seed}'
         hand = SpindleTraveller if spindle else LoomTraveller
+        if instrument is not None:
+            if not issubclass(instrument, hand):
+                raise ValueError('incompatible instrument')
+            hand = instrument
         log, tape, book = booking.forward(collider, seed, spindle, exchange=hand)
         versions.audit(log, tape, book)
         # Replay the ordinary instrument and require every non-hand reading.
@@ -93,6 +97,8 @@ def generate(root, collider, seeds, spindle):
                              writes=log['passes'], strict=log['strict_repairs'],
                              receipts=receive(folder)[3],
                              files={f:booking.digest(folder/f) for f in booking.FILES})
+        if instrument is not None:
+            manifest[key]['instrument'] = instrument.__name__
         print(key, log['passes'], flush=True)
     (root/'manifest.json').write_bytes((json.dumps(manifest, indent=2)+'\n').encode())
     subprocess.run(['node', booking.law.HERE/'delivery.mjs', collider, root], check=True)

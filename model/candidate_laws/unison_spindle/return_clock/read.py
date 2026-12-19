@@ -76,7 +76,7 @@ def report(root, spindle, fresh, verify, *, repeat=False):
     for key, row in book.items():
         folder = root/'records'/key
         log = json.loads((folder/'home.json').read_bytes())
-        if (row['collider'] != booking.KERNEL or row['strength'] != apparatus.STRENGTH
+        if ('instrument' in row or row['collider'] != booking.KERNEL or row['strength'] != apparatus.STRENGTH
                 or row['stations'] != 'even ballots' or row['source'] != ('spindle' if spindle else 'loom')
                 or key != f"L2-{log['seed']}" or log['level'] != 2 or log['strict_repairs'] != row['strict']):
             raise ValueError('different source or instrument')
