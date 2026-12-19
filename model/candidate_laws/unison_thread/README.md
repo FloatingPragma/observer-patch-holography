@@ -13,6 +13,32 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## Can a clock and a load be traced through the same exchange?
+
+**Yes, with different paths.** In a [return to home 0](ranging/README.md)
+the double leaves at 37 and is displayed back at 41. In 255
+[replies](ranging/RELAY.md) the turnaround reads a hand that
+was reset at the relay two advances earlier. The [wider study](ranging/DURATION.md)
+finds 2,350 distinct answers. An electrical phase can obscure
+the inferred rate. A separate check of [3,796 private final
+signs](last_clock/README.md) resolves a large imposed slowdown.
+No electrical redshift is established.
+
+A [controlled intervention](caps/README.md) changes a measured
+angular cost. A local crossing gives [1 versus 31 positive
+answers](caps/PHASE.md) in 192 repeats per arm. A hand avoiding
+the changed edges admits the ordinary rate in both arms.
+[Varying two pulses](caps/REMOTE.md) distinguishes a stopped
+hand even under a fluctuating relative phase with a common law.
+
+[Contact opportunities](optical_order/README.md) fail one
+interpretation as light times on all three large histories.
+A [separate example](optical_order/AREA.md) preserves clock
+readings, light paths and one proper volume while changing
+the boundary area. An independent transverse measurement or
+free relative acceleration would distinguish those descriptions.
+The physical three-dimensional reconstruction remains open.
+
 ## Can a change of electrical energy be inferred on one observer's records?
 
 **Yes for a measured angular band.** On [eleven new complete

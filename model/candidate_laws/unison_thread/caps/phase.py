@@ -9,7 +9,7 @@ from ...unison_spindle.law import STEP
 from ...unison_weave.law import PLUS, TEST, setup
 from .. import law
 from ..passage.phase_check import _contacts
-from . import read, prepare
+from . import read
 
 SEED = 1581103
 LABEL = 7

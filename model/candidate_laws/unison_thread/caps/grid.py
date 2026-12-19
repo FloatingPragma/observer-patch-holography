@@ -24,9 +24,9 @@ def choices():
     center = 0.05 + np.arange(5) * 2 * np.pi / 5
     # Absolute normal conditional on a positive interval. Use the negative
     # tail for numerical stability. The opening contrast has variance one.
-    l, h = ndtr(-center - 0.02), ndtr(-center + 0.02)
+    lo, hi = ndtr(-center - 0.02), ndtr(-center + 0.02)
     u = np.random.default_rng([SEED, 15840]).random((2, 5))
-    return -ndtri(l + (h - l) * u)
+    return -ndtri(lo + (hi - lo) * u)
 
 
 def controls(j, k):

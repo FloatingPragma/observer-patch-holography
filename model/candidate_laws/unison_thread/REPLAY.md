@@ -6,6 +6,15 @@
 
 ## New measurements
 
+* [Cap interventions and clock calibration](caps/REPLAY.md)
+  cover the original 60 L1 settlements and 3,008 complete
+  conditional repeats, including both independent draw checks.
+* On the original three L3 Compass settlements see the
+  [return selection](ranging/README.md), [relay hands](ranging/RELAY.md),
+  [link calibration](ranging/CALIBRATE.md), [unequal waits](ranging/DURATION.md),
+  [private final readings](last_clock/README.md) and
+  [contact timing](optical_order/README.md).
+
 * [Clock and source comparisons](compass/REPLAY.md) cover eleven
   more full settlements, 554 release signs and three later meter
   windows. The [common-radius test](shell/POOLED.md) also uses the

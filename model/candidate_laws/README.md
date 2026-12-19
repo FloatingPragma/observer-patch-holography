@@ -28,6 +28,16 @@ uses a supplied harmonic interior. A [surface reading](unison_thread/compass/ACT
 still agrees exactly with one such interior. The observations
 leave physical depth, fixed-volume area response and gravity open.
 
+A [Thread relay](unison_thread/ranging/RELAY.md) can send a
+clock reading in the opposite direction to the returning load.
+On three ordinary L3 histories we found [2,350 identifiable
+replies](unison_thread/ranging/DURATION.md). The relative phase
+can obscure the clock rate. [Controlled L1 settlements](unison_thread/caps/README.md)
+separate a local electrical effect from a remote clock comparison.
+Both remote preparations admit the ordinary rate. Even ideal
+[optical timing](unison_thread/optical_order/AREA.md) leaves
+a fixed-volume area ambiguity in a specified class of geometries.
+
 ## Unison Spindle, the reference law
 
 Spindle is a fixed local repair law on the subdivided icosahedron. Every home compares loads with its three neighbours, keeps a journal of what it has heard, and carries a small quantum hand that it reads whenever its load changes. Observers inside the sphere use those journals to agree on one history, to read a field on the screen and to time their own clocks. The law is Loom with one change: the free turn of the hand.

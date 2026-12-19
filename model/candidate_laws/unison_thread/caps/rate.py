@@ -24,7 +24,7 @@ def union(pairs):
 
 
 def contrast(a, b):
-    return union((l - y, h - x) for l, h in b for x, y in a)
+    return union((lo - y, hi - x) for lo, hi in b for x, y in a)
 
 
 class Clock:
