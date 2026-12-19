@@ -1,0 +1,1109 @@
+{
+ "manifest": "d98f9f641a3edb31a84e1ee5315ad653f20b54c4e540db47fe5765bb235d4af5",
+ "pulse": {
+  "shuttle/L2-114093": {
+   "read_plus": 0.8706891917104606,
+   "read_minus": -1.1293108082895391,
+   "gain": 74.0,
+   "predicted": 64.728515625,
+   "changed_homes": 33,
+   "changed_edges": 60
+  },
+  "spindle/L2-114093": {
+   "read_plus": 0.8706891917104606,
+   "read_minus": -1.1293108082895391,
+   "gain": 0.0,
+   "predicted": -0.0,
+   "changed_homes": 0,
+   "changed_edges": 0
+  },
+  "shuttle/L2-115093": {
+   "read_plus": 1.0282389386191293,
+   "read_minus": -0.9717610613808707,
+   "gain": 60.0,
+   "predicted": 64.53125,
+   "changed_homes": 30,
+   "changed_edges": 48
+  },
+  "spindle/L2-115093": {
+   "read_plus": 1.0282389386191293,
+   "read_minus": -0.9717610613808707,
+   "gain": 0.0,
+   "predicted": -0.0,
+   "changed_homes": 0,
+   "changed_edges": 0
+  },
+  "shuttle/L2-116093": {
+   "read_plus": 1.0367216002425028,
+   "read_minus": -0.9632783997574971,
+   "gain": 66.0,
+   "predicted": 64.6640625,
+   "changed_homes": 36,
+   "changed_edges": 49
+  },
+  "spindle/L2-116093": {
+   "read_plus": 1.0367216002425028,
+   "read_minus": -0.9632783997574971,
+   "gain": 0.0,
+   "predicted": -0.0,
+   "changed_homes": 0,
+   "changed_edges": 0
+  },
+  "shuttle/L2-117093": {
+   "read_plus": 1.0654686228145935,
+   "read_minus": -0.9345313771854062,
+   "gain": 84.0,
+   "predicted": 54.66796875,
+   "changed_homes": 42,
+   "changed_edges": 66
+  },
+  "spindle/L2-117093": {
+   "read_plus": 1.0654686228145935,
+   "read_minus": -0.9345313771854062,
+   "gain": 0.0,
+   "predicted": -0.0,
+   "changed_homes": 0,
+   "changed_edges": 0
+  },
+  "shuttle/L2-118093": {
+   "read_plus": 1.0496508171420291,
+   "read_minus": -0.950349182857971,
+   "gain": 56.0,
+   "predicted": 52.1201171875,
+   "changed_homes": 29,
+   "changed_edges": 52
+  },
+  "spindle/L2-118093": {
+   "read_plus": 1.0496508171420291,
+   "read_minus": -0.950349182857971,
+   "gain": 0.0,
+   "predicted": -0.0,
+   "changed_homes": 0,
+   "changed_edges": 0
+  },
+  "shuttle/L2-119093": {
+   "read_plus": 0.9472575761089683,
+   "read_minus": -1.0527424238910317,
+   "gain": 24.0,
+   "predicted": 36.828125,
+   "changed_homes": 22,
+   "changed_edges": 30
+  },
+  "spindle/L2-119093": {
+   "read_plus": 0.9472575761089683,
+   "read_minus": -1.0527424238910317,
+   "gain": 0.0,
+   "predicted": -0.0,
+   "changed_homes": 0,
+   "changed_edges": 0
+  },
+  "shuttle/L2-120093": {
+   "read_plus": 0.8460137556578746,
+   "read_minus": -1.1539862443421254,
+   "gain": 86.0,
+   "predicted": 60.28076171875,
+   "changed_homes": 32,
+   "changed_edges": 62
+  },
+  "spindle/L2-120093": {
+   "read_plus": 0.8460137556578746,
+   "read_minus": -1.1539862443421254,
+   "gain": 0.0,
+   "predicted": -0.0,
+   "changed_homes": 0,
+   "changed_edges": 0
+  },
+  "shuttle/L2-121093": {
+   "read_plus": 1.0373182656049682,
+   "read_minus": -0.9626817343950317,
+   "gain": 54.0,
+   "predicted": 60.7998046875,
+   "changed_homes": 30,
+   "changed_edges": 52
+  },
+  "spindle/L2-121093": {
+   "read_plus": 1.0373182656049682,
+   "read_minus": -0.9626817343950317,
+   "gain": 0.0,
+   "predicted": -0.0,
+   "changed_homes": 0,
+   "changed_edges": 0
+  }
+ },
+ "groups": {
+  "shuttle/quiet": {
+   "writes": 647,
+   "separation": 2353.3098822189495,
+   "reduction": 320.9383515253677,
+   "se": 14.003897916350972,
+   "ballot": {
+    "actual": 1263.8501892089844,
+    "expected": -1098.997829657048,
+    "log_positive": 1723.1906910882478,
+    "log_negative": -4.300621924218589
+   },
+   "work": {
+    "actual": 1263.8501892089844,
+    "expected": 1254.3120525619015,
+    "log_positive": -0.6023623159374503,
+    "log_negative": -0.7700623040174637
+   }
+  },
+  "spindle/quiet": {
+   "writes": 547,
+   "separation": 1954.1328523606062,
+   "reduction": 319.70710860393274,
+   "se": 12.76105028449398,
+   "ballot": {
+    "actual": -863.1883239746094,
+    "expected": -922.5177950412035,
+    "log_positive": 0.29388003521818384,
+    "log_negative": -1.0693796617097122
+   },
+   "work": {
+    "actual": -863.1883239746094,
+    "expected": 1031.6150573194027,
+    "log_positive": -3.8189656150372144,
+    "log_negative": 1383.7849931451926
+   }
+  },
+  "shuttle/plus": {
+   "writes": 860,
+   "separation": 2620.214294918347,
+   "reduction": 494.03031733111703,
+   "se": 14.776711110500726,
+   "ballot": {
+    "actual": 1418.2344055175781,
+    "expected": -1225.0404052957892,
+    "log_positive": 1931.1057568773463,
+    "log_negative": -4.584884501352627
+   },
+   "work": {
+    "actual": 1418.2344055175781,
+    "expected": 1395.173889622558,
+    "log_positive": -0.4765818989271655,
+    "log_negative": -0.8763400053416452
+   }
+  },
+  "spindle/plus": {
+   "writes": 547,
+   "separation": 1946.3801982644945,
+   "reduction": 460.2386742327962,
+   "se": 12.735711595956252,
+   "ballot": {
+    "actual": -859.7575073242188,
+    "expected": -914.9036911651492,
+    "log_positive": 0.16923813478483596,
+    "log_negative": -1.0483563982077304
+   },
+   "work": {
+    "actual": -859.7575073242188,
+    "expected": 1031.4765070993453,
+    "log_positive": -3.8152363532710747,
+    "log_negative": 1382.0654384335069
+   }
+  },
+  "shuttle/minus": {
+   "writes": 687,
+   "separation": 2316.6862854100764,
+   "reduction": 422.911972535137,
+   "se": 13.894502166354853,
+   "ballot": {
+    "actual": 1206.5985412597656,
+    "expected": -1082.767662268132,
+    "log_positive": 1658.7161420938219,
+    "log_negative": -4.225747213267414
+   },
+   "work": {
+    "actual": 1206.5985412597656,
+    "expected": 1233.9186231419444,
+    "log_positive": -0.8954387567085997,
+    "log_negative": -0.4011413650223401
+   }
+  },
+  "spindle/minus": {
+   "writes": 547,
+   "separation": 1956.0174160830793,
+   "reduction": 445.53117742141035,
+   "se": 12.767202173548307,
+   "ballot": {
+    "actual": -886.1201324462891,
+    "expected": -920.0326489545405,
+    "log_positive": -0.2765506462443299,
+    "log_negative": -0.9295205969533389
+   },
+   "work": {
+    "actual": -886.1201324462891,
+    "expected": 1035.9847671285388,
+    "log_positive": -3.8474392851270407,
+    "log_negative": 1409.7950219128434
+   }
+  }
+ },
+ "individual": {
+  "shuttle/L2-114093/quiet": {
+   "writes": 40,
+   "separation": 248.47906126081944,
+   "reduction": 35.989679169240326,
+   "se": 4.550449256765932,
+   "ballot": {
+    "actual": 124.239990234375,
+    "expected": -116.50461161136627,
+    "log_positive": 171.56327907112356,
+    "log_negative": -1.6373370555771822
+   },
+   "work": {
+    "actual": 124.239990234375,
+    "expected": 131.97444964945316,
+    "log_positive": -0.5913560617142153,
+    "log_negative": -0.25147541890263025
+   }
+  },
+  "spindle/L2-114093/quiet": {
+   "writes": 19,
+   "separation": 129.70069934427738,
+   "reduction": 20.18379768001329,
+   "se": 3.2876118402303995,
+   "ballot": {
+    "actual": -55.251953125,
+    "expected": -60.74017548561096,
+    "log_positive": -0.21682966317409402,
+    "log_negative": -0.5217973108273353
+   },
+   "work": {
+    "actual": -55.251953125,
+    "expected": 68.96052385866642,
+    "log_positive": -1.313042379985142,
+    "log_negative": 88.44947037517049
+   }
+  },
+  "shuttle/L2-114093/plus": {
+   "writes": 35,
+   "separation": 214.80349108576775,
+   "reduction": 43.289727387478194,
+   "se": 4.230873541458546,
+   "ballot": {
+    "actual": 131.097900390625,
+    "expected": -101.0351972579956,
+    "log_positive": 171.97829776013336,
+    "log_negative": -1.6170588516604143
+   },
+   "work": {
+    "actual": 131.097900390625,
+    "expected": 113.76829382777214,
+    "log_positive": 0.2685974684506236,
+    "log_negative": -0.7124899190128093
+   }
+  },
+  "spindle/L2-114093/plus": {
+   "writes": 19,
+   "separation": 131.7219089269638,
+   "reduction": 36.315140553239,
+   "se": 3.3131292977959146,
+   "ballot": {
+    "actual": -55.236083984375,
+    "expected": -61.90851426124573,
+    "log_positive": -0.16784600709388697,
+    "log_negative": -0.5446546170192783
+   },
+   "work": {
+    "actual": -55.236083984375,
+    "expected": 69.81339466571808,
+    "log_positive": -1.3159522579528402,
+    "log_negative": 88.79528948481673
+   }
+  },
+  "shuttle/L2-114093/minus": {
+   "writes": 34,
+   "separation": 248.52772584930062,
+   "reduction": 41.41475252984628,
+   "se": 4.550894837367158,
+   "ballot": {
+    "actual": 137.841796875,
+    "expected": -115.60895442962646,
+    "log_positive": 183.90426503983022,
+    "log_negative": -1.666379244910789
+   },
+   "work": {
+    "actual": 137.841796875,
+    "expected": 132.91877141967416,
+    "log_positive": -0.3341835758652658,
+    "log_negative": -0.5460458822490493
+   }
+  },
+  "spindle/L2-114093/minus": {
+   "writes": 19,
+   "separation": 134.46401458978653,
+   "reduction": 26.287201334655606,
+   "se": 3.3474370119763086,
+   "ballot": {
+    "actual": -59.677734375,
+    "expected": -63.021602392196655,
+    "log_positive": -0.302045525340622,
+    "log_negative": -0.47982660438092717
+   },
+   "work": {
+    "actual": -59.677734375,
+    "expected": 71.44241219758987,
+    "log_positive": -1.3366042001002267,
+    "log_negative": 94.1170641032749
+   }
+  },
+  "shuttle/L2-115093/quiet": {
+   "writes": 68,
+   "separation": 313.5632297741249,
+   "reduction": 46.687346814295346,
+   "se": 5.111777493968585,
+   "ballot": {
+    "actual": 154.863525390625,
+    "expected": -146.56974506378174,
+    "log_positive": 215.36040826545403,
+    "log_negative": -1.769453284277294
+   },
+   "work": {
+    "actual": 154.863525390625,
+    "expected": 166.99348471034318,
+    "log_positive": -0.6632723534489542,
+    "log_negative": -0.15292157656270322
+   }
+  },
+  "spindle/L2-115093/quiet": {
+   "writes": 97,
+   "separation": 371.5525743700564,
+   "reduction": 65.98059167903348,
+   "se": 5.564415021440981,
+   "ballot": {
+    "actual": -167.2716064453125,
+    "expected": -174.4898797273636,
+    "log_positive": -0.3429912052296038,
+    "log_negative": -0.6106364135973219
+   },
+   "work": {
+    "actual": -167.2716064453125,
+    "expected": 197.0626946426928,
+    "log_positive": -1.891961133440553,
+    "log_negative": 265.53214740166743
+   }
+  },
+  "shuttle/L2-115093/plus": {
+   "writes": 78,
+   "separation": 324.69815792609006,
+   "reduction": 65.20210125074995,
+   "se": 5.201747766585205,
+   "ballot": {
+    "actual": 162.988037109375,
+    "expected": -150.77670884132385,
+    "log_positive": 223.70802546559656,
+    "log_negative": -1.7944670791807322
+   },
+   "work": {
+    "actual": 162.988037109375,
+    "expected": 173.9214490847662,
+    "log_positive": -0.6500380748035688,
+    "log_negative": -0.20282986773730438
+   }
+  },
+  "spindle/L2-115093/plus": {
+   "writes": 97,
+   "separation": 374.30911436118186,
+   "reduction": 93.00815716162121,
+   "se": 5.585018012214925,
+   "ballot": {
+    "actual": -173.59051513671875,
+    "expected": -174.92674493789673,
+    "log_positive": -0.4722141892777343,
+    "log_negative": -0.5206041566362816
+   },
+   "work": {
+    "actual": -173.59051513671875,
+    "expected": 199.38236942328513,
+    "log_positive": -1.9079054947096616,
+    "log_negative": 273.50516461598363
+   }
+  },
+  "shuttle/L2-115093/minus": {
+   "writes": 88,
+   "separation": 351.89865611866117,
+   "reduction": 62.397528901642055,
+   "se": 5.415245886373806,
+   "ballot": {
+    "actual": 188.2166748046875,
+    "expected": -162.79781955480576,
+    "log_positive": 253.57354605304386,
+    "log_negative": -1.866999584666947
+   },
+   "work": {
+    "actual": 188.2166748046875,
+    "expected": 189.1008365638554,
+    "log_positive": -0.5024304457529949,
+    "log_negative": -0.46910712650036035
+   }
+  },
+  "spindle/L2-115093/minus": {
+   "writes": 97,
+   "separation": 364.7138139307499,
+   "reduction": 79.02360934225679,
+   "se": 5.512968150421558,
+   "ballot": {
+    "actual": -165.785400390625,
+    "expected": -170.14091038703918,
+    "log_positive": -0.40712022691795124,
+    "log_negative": -0.5675367134780629
+   },
+   "work": {
+    "actual": -165.785400390625,
+    "expected": 194.5729035437107,
+    "log_positive": -1.8845524448823268,
+    "log_negative": 262.98803231448414
+   }
+  },
+  "shuttle/L2-116093/quiet": {
+   "writes": 29,
+   "separation": 183.65655063278973,
+   "reduction": 22.205015334778622,
+   "se": 3.912123790568555,
+   "ballot": {
+    "actual": 98.6312255859375,
+    "expected": -85.92719235643744,
+    "log_positive": 132.6304805766556,
+    "log_negative": -1.4968099055056587
+   },
+   "work": {
+    "actual": 98.6312255859375,
+    "expected": 97.72935827635229,
+    "log_positive": -0.40283345405557425,
+    "log_negative": -0.44533603272470823
+   }
+  },
+  "spindle/L2-116093/quiet": {
+   "writes": 24,
+   "separation": 149.86545126326382,
+   "reduction": 31.783534527818862,
+   "se": 3.5339478781204434,
+   "ballot": {
+    "actual": -69.45755004882812,
+    "expected": -70.68453973531723,
+    "log_positive": -0.3785115412915492,
+    "log_negative": -0.44000704529083556
+   },
+   "work": {
+    "actual": -69.45755004882812,
+    "expected": 79.18091152794659,
+    "log_positive": -1.3929925898238822,
+    "log_negative": 107.47257501198222
+   }
+  },
+  "shuttle/L2-116093/plus": {
+   "writes": 19,
+   "separation": 131.21813878882676,
+   "reduction": 31.471719280950044,
+   "se": 3.306787700937104,
+   "ballot": {
+    "actual": 73.78076171875,
+    "expected": -61.15634682029486,
+    "log_positive": 97.6055309295836,
+    "log_negative": -1.349270535152789
+   },
+   "work": {
+    "actual": 73.78076171875,
+    "expected": 70.0617919685319,
+    "log_positive": -0.27856305568614204,
+    "log_negative": -0.48372832506905605
+   }
+  },
+  "spindle/L2-116093/plus": {
+   "writes": 24,
+   "separation": 150.4691922441125,
+   "reduction": 46.34012946869314,
+   "se": 3.5410590723222963,
+   "ballot": {
+    "actual": -68.8154296875,
+    "expected": -70.54599899798632,
+    "log_positive": -0.3649625887124297,
+    "log_negative": -0.45175708762749056
+   },
+   "work": {
+    "actual": -68.8154296875,
+    "expected": 79.92319324612617,
+    "log_positive": -1.3933065319976063,
+    "log_negative": 107.37723866792554
+   }
+  },
+  "shuttle/L2-116093/minus": {
+   "writes": 16,
+   "separation": 120.06497852597386,
+   "reduction": 27.004509831338215,
+   "se": 3.1631337115532263,
+   "ballot": {
+    "actual": 50.620849609375,
+    "expected": -56.29004652425647,
+    "log_positive": 72.51431723475301,
+    "log_negative": -1.250031594937191
+   },
+   "work": {
+    "actual": 50.620849609375,
+    "expected": 63.77493200171739,
+    "log_positive": -0.6446072295839484,
+    "log_negative": 0.3964862972446397
+   }
+  },
+  "spindle/L2-116093/minus": {
+   "writes": 24,
+   "separation": 151.51057482603937,
+   "reduction": 47.37222642105377,
+   "se": 3.5532916057513884,
+   "ballot": {
+    "actual": -70.60601806640625,
+    "expected": -70.96896291151643,
+    "log_positive": -0.4019305685048473,
+    "log_negative": -0.42003619551970495
+   },
+   "work": {
+    "actual": -70.60601806640625,
+    "expected": 80.54161191452295,
+    "log_positive": -1.4007166586689532,
+    "log_negative": 109.38601071497676
+   }
+  },
+  "shuttle/L2-117093/quiet": {
+   "writes": 92,
+   "separation": 290.17768681421876,
+   "reduction": 32.79562488815272,
+   "se": 4.9174662074268385,
+   "ballot": {
+    "actual": 159.95281982421875,
+    "expected": -137.69203102588654,
+    "log_positive": 216.48952251675283,
+    "log_negative": -1.7616287542850002
+   },
+   "work": {
+    "actual": 159.95281982421875,
+    "expected": 152.48565578833222,
+    "log_positive": -0.2879416187390653,
+    "log_negative": -0.596537250690089
+   }
+  },
+  "spindle/L2-117093/quiet": {
+   "writes": 44,
+   "separation": 150.7811604961753,
+   "reduction": 20.073012937517724,
+   "se": 3.5447280160845356,
+   "ballot": {
+    "actual": -59.02166748046875,
+    "expected": -71.8261823952198,
+    "log_positive": 0.14273610814193538,
+    "log_negative": -0.6470447505736439
+   },
+   "work": {
+    "actual": -59.02166748046875,
+    "expected": 78.95497810095549,
+    "log_positive": -1.3592820702130446,
+    "log_negative": 96.82664084221615
+   }
+  },
+  "shuttle/L2-117093/plus": {
+   "writes": 91,
+   "separation": 254.78318197280169,
+   "reduction": 51.0452025477401,
+   "se": 4.607812043808515,
+   "ballot": {
+    "actual": 142.361328125,
+    "expected": -120.56389513611794,
+    "log_positive": 191.2041752567728,
+    "log_negative": -1.6875261722292212
+   },
+   "work": {
+    "actual": 142.361328125,
+    "expected": 134.21928683668375,
+    "log_positive": -0.2447929730366032,
+    "log_negative": -0.5993582247054112
+   }
+  },
+  "spindle/L2-117093/plus": {
+   "writes": 44,
+   "separation": 154.40878209844232,
+   "reduction": 38.17956970288384,
+   "se": 3.5871156251511502,
+   "ballot": {
+    "actual": -65.52294921875,
+    "expected": -73.68163502216339,
+    "log_positive": -0.14288135582166528,
+    "log_negative": -0.577526188718106
+   },
+   "work": {
+    "actual": -65.52294921875,
+    "expected": 80.72714707627892,
+    "log_positive": -1.3856003051788468,
+    "log_negative": 104.10929788851016
+   }
+  },
+  "shuttle/L2-117093/minus": {
+   "writes": 97,
+   "separation": 298.84137948043644,
+   "reduction": 54.92431220723097,
+   "se": 4.99033548872582,
+   "ballot": {
+    "actual": 150.04464721679688,
+    "expected": -141.89441594481468,
+    "log_positive": 208.73373962433945,
+    "log_negative": -1.749818458225367
+   },
+   "work": {
+    "actual": 150.04464721679688,
+    "expected": 156.94696353562176,
+    "log_positive": -0.5892921526325385,
+    "log_negative": -0.30718808372659945
+   }
+  },
+  "spindle/L2-117093/minus": {
+   "writes": 44,
+   "separation": 154.5892769098282,
+   "reduction": 30.07287849473124,
+   "se": 3.5892115767234567,
+   "ballot": {
+    "actual": -65.572021484375,
+    "expected": -73.78456357121468,
+    "log_positive": -0.1382390462612355,
+    "log_negative": -0.5780841195859816
+   },
+   "work": {
+    "actual": -65.572021484375,
+    "expected": 80.80471333861351,
+    "log_positive": -1.3859932022204333,
+    "log_negative": 104.30413340095583
+   }
+  },
+  "shuttle/L2-118093/quiet": {
+   "writes": 109,
+   "separation": 280.2683300822973,
+   "reduction": 39.72494629451878,
+   "se": 4.832772927991215,
+   "ballot": {
+    "actual": 151.86083984375,
+    "expected": -129.14496706426144,
+    "log_positive": 203.2337065177399,
+    "log_negative": -1.7267543566631935
+   },
+   "work": {
+    "actual": 151.86083984375,
+    "expected": 151.1233630180359,
+    "log_positive": -0.44776176387412225,
+    "log_negative": -0.4779171104062354
+   }
+  },
+  "spindle/L2-118093/quiet": {
+   "writes": 100,
+   "separation": 286.7545190639794,
+   "reduction": 43.09282377331859,
+   "se": 4.888374977638098,
+   "ballot": {
+    "actual": -131.5601806640625,
+    "expected": -137.2089013159275,
+    "log_positive": -0.3395652389845407,
+    "log_negative": -0.5693896872535216
+   },
+   "work": {
+    "actual": -131.5601806640625,
+    "expected": 149.54561774805188,
+    "log_positive": -1.7269591786380778,
+    "log_negative": 204.22879572870227
+   }
+  },
+  "shuttle/L2-118093/plus": {
+   "writes": 130,
+   "separation": 331.77553253620863,
+   "reduction": 57.10567865722618,
+   "se": 5.258132847759179,
+   "ballot": {
+    "actual": 180.62396240234375,
+    "expected": -155.36208546161652,
+    "log_positive": 244.0362003549778,
+    "log_negative": -1.838224425452661
+   },
+   "work": {
+    "actual": 180.62396240234375,
+    "expected": 176.4134470745921,
+    "log_positive": -0.39106237559882207,
+    "log_negative": -0.5544452321663906
+   }
+  },
+  "spindle/L2-118093/plus": {
+   "writes": 100,
+   "separation": 278.7118671871722,
+   "reduction": 49.332379679169854,
+   "se": 4.819334905592715,
+   "ballot": {
+    "actual": -126.5316162109375,
+    "expected": -132.34617719054222,
+    "log_positive": -0.3311341156240708,
+    "log_negative": -0.5702192671750907
+   },
+   "work": {
+    "actual": -126.5316162109375,
+    "expected": 146.36568999662995,
+    "log_positive": -1.7093370969516564,
+    "log_negative": 198.13734764904027
+   }
+  },
+  "shuttle/L2-118093/minus": {
+   "writes": 45,
+   "separation": 198.1010857457295,
+   "reduction": 36.857228685149664,
+   "se": 4.06305596960516,
+   "ballot": {
+    "actual": 107.3961181640625,
+    "expected": -92.2072662115097,
+    "log_positive": 144.25996849730222,
+    "log_negative": -1.5366249479294807
+   },
+   "work": {
+    "actual": 107.3961181640625,
+    "expected": 105.8938195342198,
+    "log_positive": -0.39447706247695424,
+    "log_negative": -0.46372521930485333
+   }
+  },
+  "spindle/L2-118093/minus": {
+   "writes": 100,
+   "separation": 282.38141039275797,
+   "reduction": 58.65798212294365,
+   "se": 4.850957039533179,
+   "ballot": {
+    "actual": -128.3046112060547,
+    "expected": -134.35348378121853,
+    "log_positive": -0.3275760339664462,
+    "log_negative": -0.5750661071784371
+   },
+   "work": {
+    "actual": -128.3046112060547,
+    "expected": 148.02792661153944,
+    "log_positive": -1.7167460429161445,
+    "log_negative": 200.77771795533383
+   }
+  },
+  "shuttle/L2-119093/quiet": {
+   "writes": 170,
+   "separation": 414.7376623786986,
+   "reduction": 55.965942203972766,
+   "se": 5.878900565997996,
+   "ballot": {
+    "actual": 239.2620849609375,
+    "expected": -194.17965346574783,
+    "log_positive": 318.69020854501787,
+    "log_negative": -2.0149091104061214
+   },
+   "work": {
+    "actual": 239.2620849609375,
+    "expected": 220.55800891295075,
+    "log_positive": 0.0068478601733428235,
+    "log_negative": -0.7474345062672587
+   }
+  },
+  "spindle/L2-119093/quiet": {
+   "writes": 172,
+   "separation": 450.1516172885895,
+   "reduction": 76.13795560695101,
+   "se": 6.124755895058114,
+   "ballot": {
+    "actual": -181.89178466796875,
+    "expected": -210.76252508163452,
+    "log_positive": 0.4412263939777825,
+    "log_negative": -0.8406069047141411
+   },
+   "work": {
+    "actual": -181.89178466796875,
+    "expected": 239.38909220695496,
+    "log_positive": -1.99402077900007,
+    "log_negative": 302.3893511834082
+   }
+  },
+  "shuttle/L2-119093/plus": {
+   "writes": 323,
+   "separation": 695.2105981977656,
+   "reduction": 113.29925360420111,
+   "se": 7.61145298326676,
+   "ballot": {
+    "actual": 377.729736328125,
+    "expected": -323.7623462975025,
+    "log_positive": 511.116311893967,
+    "log_negative": -2.426638096344747
+   },
+   "work": {
+    "actual": 377.729736328125,
+    "expected": 371.44825190026313,
+    "log_positive": -0.46531857198166504,
+    "log_negative": -0.6418648579041175
+   }
+  },
+  "spindle/L2-119093/plus": {
+   "writes": 172,
+   "separation": 446.27872843295336,
+   "reduction": 103.92840223004994,
+   "se": 6.098351747487139,
+   "ballot": {
+    "actual": -181.24371337890625,
+    "expected": -208.60344177484512,
+    "log_positive": 0.36233182012112564,
+    "log_negative": -0.8281919827017443
+   },
+   "work": {
+    "actual": -181.24371337890625,
+    "expected": 237.67528665810823,
+    "log_positive": -1.9899227690444574,
+    "log_negative": 301.0623162631233
+   }
+  },
+  "shuttle/L2-119093/minus": {
+   "writes": 212,
+   "separation": 421.63144133705646,
+   "reduction": 73.20983130182643,
+   "se": 5.92755880989423,
+   "ballot": {
+    "actual": 218.42178344726562,
+    "expected": -195.91753125190735,
+    "log_positive": 297.8969025853926,
+    "log_negative": -1.9819488675377686
+   },
+   "work": {
+    "actual": 218.42178344726562,
+    "expected": 225.7139100851491,
+    "log_positive": -0.6174516156180694,
+    "log_negative": -0.3564450699411754
+   }
+  },
+  "spindle/L2-119093/minus": {
+   "writes": 172,
+   "separation": 450.97374162077904,
+   "reduction": 106.34920644806027,
+   "se": 6.130346249198729,
+   "ballot": {
+    "actual": -185.6031494140625,
+    "expected": -210.85531160235405,
+    "log_positive": 0.24370009547857552,
+    "log_negative": -0.8110363871026778
+   },
+   "work": {
+    "actual": -185.6031494140625,
+    "expected": 240.118430018425,
+    "log_positive": -2.00168916759767,
+    "log_negative": 306.4713873650089
+   }
+  },
+  "shuttle/L2-120093/quiet": {
+   "writes": 76,
+   "separation": 309.65886916872114,
+   "reduction": 48.9875012240318,
+   "se": 5.079852927404502,
+   "ballot": {
+    "actual": 167.67184448242188,
+    "expected": -143.05119559168816,
+    "log_positive": 224.75762571631546,
+    "log_negative": -1.7883232423407027
+   },
+   "work": {
+    "actual": 167.67184448242188,
+    "expected": 166.60767357703298,
+    "log_positive": -0.45103371897240896,
+    "log_negative": -0.49313154957621586
+   }
+  },
+  "spindle/L2-120093/quiet": {
+   "writes": 33,
+   "separation": 171.53193593770266,
+   "reduction": 28.064762034956548,
+   "se": 3.7807840449843937,
+   "ballot": {
+    "actual": -94.744873046875,
+    "expected": -80.34764571487904,
+    "log_positive": -0.67182232408533,
+    "log_negative": 0.18397421962125926
+   },
+   "work": {
+    "actual": -94.744873046875,
+    "expected": 91.18429022282362,
+    "log_positive": -1.5004312174134387,
+    "log_negative": 138.91158337908138
+   }
+  },
+  "shuttle/L2-120093/plus": {
+   "writes": 68,
+   "separation": 267.52146436087787,
+   "reduction": 50.065829924237505,
+   "se": 4.721594578466738,
+   "ballot": {
+    "actual": 143.51278686523438,
+    "expected": -123.31268048286438,
+    "log_positive": 192.57234028008307,
+    "log_negative": -1.6961230306147617
+   },
+   "work": {
+    "actual": 143.51278686523438,
+    "expected": 144.2087838780135,
+    "log_positive": -0.4721741150754186,
+    "log_negative": -0.4431937303271798
+   }
+  },
+  "spindle/L2-120093/plus": {
+   "writes": 33,
+   "separation": 166.1487096771598,
+   "reduction": 41.00563765532213,
+   "se": 3.720984521122062,
+   "ballot": {
+    "actual": -90.27001953125,
+    "expected": -77.1332586556673,
+    "log_positive": -0.6543225350639406,
+    "log_negative": 0.11052380505354775
+   },
+   "work": {
+    "actual": -90.27001953125,
+    "expected": 89.01545102149248,
+    "log_positive": -1.4823135139741166,
+    "log_negative": 133.62852827869122
+   }
+  },
+  "shuttle/L2-120093/minus": {
+   "writes": 81,
+   "separation": 275.79105336777866,
+   "reduction": 60.563387385705916,
+   "se": 4.794015830245893,
+   "ballot": {
+    "actual": 145.14688110351562,
+    "expected": -127.5442291200161,
+    "log_positive": 195.9757350747735,
+    "log_negative": -1.7089091231457858
+   },
+   "work": {
+    "actual": 145.14688110351562,
+    "expected": 148.24682424776256,
+    "log_positive": -0.5201976638395132,
+    "log_negative": -0.39167309266499206
+   }
+  },
+  "spindle/L2-120093/minus": {
+   "writes": 33,
+   "separation": 171.72827195748687,
+   "reduction": 48.15491869628101,
+   "se": 3.7829471751255754,
+   "ballot": {
+    "actual": -96.77032470703125,
+    "expected": -80.58939118683338,
+    "log_positive": -0.6940855443116987,
+    "log_negative": 0.3385464923629822
+   },
+   "work": {
+    "actual": -96.77032470703125,
+    "expected": 91.13888077065349,
+    "log_positive": -1.5057492706270215,
+    "log_negative": 140.9231959740327
+   }
+  },
+  "shuttle/L2-121093/quiet": {
+   "writes": 63,
+   "separation": 312.7684921072796,
+   "reduction": 38.58229559637735,
+   "se": 5.10529538899954,
+   "ballot": {
+    "actual": 167.36785888671875,
+    "expected": -145.92843347787857,
+    "log_positive": 226.84408883580167,
+    "log_negative": -1.793501195046409
+   },
+   "work": {
+    "actual": 167.36785888671875,
+    "expected": 166.84005862940103,
+    "log_positive": -0.46292730126698833,
+    "log_negative": -0.4837337351846198
+   }
+  },
+  "spindle/L2-121093/quiet": {
+   "writes": 58,
+   "separation": 243.7948945965618,
+   "reduction": 34.39063036432324,
+   "se": 4.507354125912468,
+   "ballot": {
+    "actual": -103.98870849609375,
+    "expected": -116.45794558525085,
+    "log_positive": -0.08488955261782882,
+    "log_negative": -0.6588260681064144
+   },
+   "work": {
+    "actual": -103.98870849609375,
+    "expected": 127.33694901131094,
+    "log_positive": -1.6152009509960372,
+    "log_negative": 166.35305817957735
+   }
+  },
+  "shuttle/L2-121093/plus": {
+   "writes": 116,
+   "separation": 400.20373005000874,
+   "reduction": 82.55080467853394,
+   "se": 5.774972799719556,
+   "ballot": {
+    "actual": 206.139892578125,
+    "expected": -189.07114499807358,
+    "log_positive": 285.2635038928449,
+    "log_negative": -1.9481834645576455
+   },
+   "work": {
+    "actual": 206.139892578125,
+    "expected": 211.13258505193517,
+    "log_positive": -0.5807642087344855,
+    "log_negative": -0.39978124449702634
+   }
+  },
+  "spindle/L2-121093/plus": {
+   "writes": 58,
+   "separation": 244.33189533650875,
+   "reduction": 52.129257781817095,
+   "se": 4.512315511801274,
+   "ballot": {
+    "actual": -98.54718017578125,
+    "expected": -115.7579203248024,
+    "log_positive": 0.14266304646890648,
+    "log_negative": -0.7160532511497089
+   },
+   "work": {
+    "actual": -98.54718017578125,
+    "expected": 128.57397501170635,
+    "log_positive": -1.6051791790560195,
+    "log_negative": 161.82888454202893
+   }
+  },
+  "shuttle/L2-121093/minus": {
+   "writes": 114,
+   "separation": 401.82996498513967,
+   "reduction": 66.5404216923975,
+   "se": 5.78669425625964,
+   "ballot": {
+    "actual": 208.9097900390625,
+    "expected": -190.50739923119545,
+    "log_positive": 288.236296941,
+    "log_negative": -1.95567266656948
+   },
+   "work": {
+    "actual": 208.9097900390625,
+    "expected": 211.32256575394422,
+    "log_positive": -0.5417376891569758,
+    "log_negative": -0.4553843053986488
+   }
+  },
+  "spindle/L2-121093/minus": {
+   "writes": 58,
+   "separation": 245.65631185565144,
+   "reduction": 49.61315456142801,
+   "se": 4.524528629736394,
+   "ballot": {
+    "actual": -113.80087280273438,
+    "expected": -116.31842312216759,
+    "log_positive": -0.3979214913196061,
+    "log_negative": -0.5044329865522195
+   },
+   "work": {
+    "actual": -113.80087280273438,
+    "expected": 129.33788873348385,
+    "log_positive": -1.6428385721257777,
+    "log_negative": 177.20610904138937
+   }
+  }
+ }
+}
