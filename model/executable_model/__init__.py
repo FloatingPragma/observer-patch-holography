@@ -4,7 +4,8 @@ The carrier is the spherical echosahedral federation. One cell, the echosahedron
 20 faces with the incidence and the sixty rotations of the icosahedron. The federations of 20, 80 and 320 cells
 glue complete cells by external seams. A candidate law lives in ``model/candidate_laws/<name>`` and declares a
 generator or a local seam channel on this carrier, its parameter provenance and its evidence for the finite
-theorem premises. ``python -m model`` settles the reference runs of the Unison Arc law again (``arc.py``).
+theorem premises. ``python -m model`` settles the stored runs of the Unison Spindle law again and compares them with
+the records (``spindle.py``).
 """
 from . import carrier
 from .carrier import CELL_SEAMS, EMITTER_SEAM, NAMES, Carrier, cell, federation

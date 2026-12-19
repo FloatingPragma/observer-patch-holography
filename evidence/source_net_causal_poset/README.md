@@ -125,10 +125,11 @@ package verifier without simulator code:
   matter, normalised to `sigma_0 = 1` and `sigma_K = 2`). It records the sandwich, the
   expanding count clock with its enclosure and the proper-time ratio of a comoving worldline,
   and the redshift reading between congruent reference diamonds at the emission and reception
-  epochs. Every identity of `Lean/Geometry/SourceNetConformalRecordDensity.lean` holds at every
-  level through `q = 89`. The verifier recomputes every mass, clock, enclosure and redshift
-  reading. The profile is a supplied datum; the orders are the flat comoving orders; no
-  physical clock, scale or curvature is attached.
+  layers of the supplied profile. Every identity of
+  `Lean/Geometry/SourceNetConformalRecordDensity.lean` holds at every level through `q = 89`. The verifier recomputes every mass, clock, enclosure and redshift
+  reading. The profile is a supplied effective chart, so these readings compare charts on one
+  count of records and measure no past expansion of a universe; the orders are the flat
+  comoving orders; no physical clock, scale or curvature is attached.
 - `source_net_causal_limit_q144_sampled_2026-09-24.json` (driver
   `q144_driver_2026-09-24.py`): the record-metric lane at `q = 144` (2,985,984 sites, twelve
   rounds) with stratified sampled pair counting on the three-dimensional family and exact

@@ -10,13 +10,16 @@ The fixed cell and the spheres of the executable model.
 | [symmetry.py](symmetry.py) | the sixty rotations of the cell as port permutations, and the incidence of ports, seams and wedges |
 | [spherical_carrier.py](spherical_carrier.py) | the census of the level 202 sphere, 20 × 4²⁰² cells |
 | [refinement.py](refinement.py) | a reader for a supplied L0–L7 refinement at its deposited SHA-256 |
-| [laws.py](laws.py) | loads the law that `python -m model` runs |
+| [laws.py](laws.py) | loads the law that `python -m model` runs, the [Unison Spindle law](../candidate_laws/unison_spindle/README.md) |
+| [spindle.py](spindle.py) | settles the stored Spindle runs again by the law's own repair, compares `home.json` byte for byte and the receipts of home 0 and the last home with the manifest, and the floating-point arrays on request |
 
 Port `12 k + j` of a sphere is port `j` of cell `k`, and every cell keeps its 30 seams with the labelling of
 `CELL_SEAMS`. Ports, seams and cells are computational architecture and no physical space: space is how observers
 read their records.
 
 ```sh
+python -m model            # settle the eight stored Spindle runs again and compare them with the records
+python -m model --arrays   # compare the floating-point arrays too; they depend on the linear algebra library
 python -m model carrier    # the checks of the fixed carrier
 ```
 

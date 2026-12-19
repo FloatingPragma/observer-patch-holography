@@ -356,8 +356,8 @@ data that decide it.
 From the repository root, with Python 3.11 or newer, NumPy and SciPy:
 
 ```sh
-python3 -m model          # settle the reference spheres again and check every record byte for byte
-python3 -m model --full   # add the spheres of 1,280 cells
+python3 -m model          # settle the eight archived Spindle spheres again with the full law and check every record of their history
+python3 -m model --full   # add the eight fresh spheres of the confirmation cohort
 ```
 
 The [model guide](model/README.md) explains the layout, and the

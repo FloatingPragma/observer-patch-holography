@@ -1,14 +1,17 @@
-"""Replay the Unison Arc law, check the fixed carrier or print the level 202 cosmology.
+"""Replay the Unison Spindle law, check the fixed carrier or print the level 202 vacuum values.
 
-The Unison family of repair laws is the leading candidate family, and the Unison Arc law is its reference member. In
-these laws observers reconstruct a quantum field from their own records, and a reconstruction of de Sitter space with
-gravity has been shown only conditionally. Other laws are under investigation, and the final law, the one that unifies
-the theory and discharges all premises, has not been found.
+The Unison family of repair laws is the leading candidate family. Unison Spindle is its reference law and Unison Loom
+its control; the two differ only in the free turn of the hand. In these laws observers reconstruct
+effective field descriptions of their own records, a three-dimensional reconstruction with gravity is shown only
+conditionally, and holographic decoding into three dimensions is work in progress. Other laws are under investigation.
+The final law, the one that unifies the theory and discharges all premises, has not been found. The search for that law
+is work in progress.
 
-    python -m model            # settle the reference runs of Levels 0 to 2 again and compare them with the records
-    python -m model --full     # the three Level 3 runs as well
+    python -m model            # settle the eight stored runs of Levels 1 and 2 again and compare them with the records
+    python -m model --full     # the eight fresh Level 2 runs of the confirmation cohort as well
+    python -m model --arrays   # compare the floating-point arrays byte for byte too (they depend on the platform)
     python -m model carrier    # the checks of the fixed carrier
-    python -m model cosmology  # the level 202 sphere read as the observers' horizon
+    python -m model cosmology  # the level 202 vacuum values, with the screen read as a late observer's horizon
 """
 from __future__ import annotations
 

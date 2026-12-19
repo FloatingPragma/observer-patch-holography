@@ -12,7 +12,7 @@ it. These pages stand between the two.
 | [Common objections](COMMON_OBJECTIONS.md) | What does a critical physicist ask first? |
 | [Empirical status](EMPIRICAL_STATUS.md) | Which values are compared with measured data, and how far off are they? |
 | [Frozen prediction ladder](FROZEN_PREDICTION_LADDER.md) | Which targets were fixed and timestamped before their data? |
-| [Simulation data](research/LSS202_DATA.md) | How do I get the records of the Unison Arc runs and check them? |
+| [Simulation data](research/LSS202_DATA.md) | How do I get the records of the Unison Spindle runs and their control, and check them? |
 | [OpenWave guidelines](OPENWAVE_SUBMISSION_GUIDELINES.md) | How is a result prepared for the OpenWave comparison? |
 | [Style guide](policies/STYLE_GUIDE.md) | How do we write? |
 
