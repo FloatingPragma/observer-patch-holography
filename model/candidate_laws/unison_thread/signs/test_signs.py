@@ -105,3 +105,47 @@ def test_independent_score_and_complex_rotation():
     np.testing.assert_allclose(
         phase_wave.undo(phase_wave.undo(y, rot), rot.conj()), y, atol=1e-10
     )
+
+
+def test_second_sphere_all_six_and_numerical_guard():
+    from . import frame, frame_guard
+
+    out = frame.panel(score=True)
+    expected = load("frame/results.json")
+    guard = frame_guard.check()
+    assert out["answers"] == expected["answers"]
+    for name in ("three", "two"):
+        row = out[name]
+        assert row["surface_upper"] > out["cut"]
+        assert guard[name]["projection_error"] < 1e-8
+        assert guard[name]["columns"] == row["span_removed"] == 22
+        for test in ("phase", "additive"):
+            assert row[test]["minimum"] == pytest.approx(
+                expected[name][test]["minimum"], abs=1e-8
+            )
+            assert (row[test]["upper_bound"] < out["cut"]) == (name == "two")
+
+
+def test_calibrations_cannot_invent_rank():
+    from . import frame
+
+    info, tape = frame.frame_run.inputs()
+    opening = tape["lo"][0] - tape["hi"][0]
+    turn = frame.phase_wave.accumulated(info, tape["lab"])
+    z = frame.channel(read.predict(info, tape["lab"], opening, 11), 0)
+    direct = frame.channel(
+        read.predict(info, tape["lab"], opening, 11, circulation=False), 0
+    )
+    a, _, b, _ = frame.residual_axes(z, direct)
+    matrix = np.arange(121).reshape(11, 11) % 7 + 1j * np.eye(11)
+    y = matrix @ direct
+    assert np.linalg.norm(a @ frame.centered(y) @ b) < 1e-8
+    # The angle lies midway between grid values. Undoing the nearest angle
+    # leaves an observed residual bounded by the specified correction.
+    phi = np.pi * 17 / frame.M
+    test = np.exp(1j * phi * turn) * (y[:1] + np.arange(11)[:, None] * y[1:2])
+    near = np.exp(-2j * np.pi * 8 / frame.M * turn)
+    bound = np.pi * np.linalg.norm(turn * test) / (frame.M * np.sqrt(3))
+    assert (
+        np.linalg.svd(frame.centered(test * near), compute_uv=False)[3] <= bound + 1e-9
+    )

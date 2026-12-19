@@ -40,7 +40,9 @@ a fixed-volume area ambiguity in a specified class of geometries.
 
 A [new ordinary Thread sphere](unison_thread/signs/WAVE.md)
 distinguishes a predicted surface response from one shared
-waveform at the detectors. [Joint probe entries](unison_thread/pair_motion/README.md)
+waveform at the detectors. A [replication](unison_thread/signs/FRAME.md)
+rules out three common patterns on one of two meters under
+two electrical calibrations. [Joint probe entries](unison_thread/pair_motion/README.md)
 follow from local electrical steering. The entropy of a
 [terminal clock reading](unison_thread/pair_motion/STOCK.md)
 can change while the early electrical survey stays fixed.

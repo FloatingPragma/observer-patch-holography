@@ -20,10 +20,10 @@ def centered(y):
 
 
 def basis(x):
-    l, s, r = np.linalg.svd(x, full_matrices=False)
+    left_axes, s, r = np.linalg.svd(x, full_matrices=False)
     if s[3] < 1e-6 or s[3] - s[4] < 1e-8 or np.max(abs(r[:4].sum(axis=1))) > 1e-9:
         raise ValueError("unresolved directions")
-    return l[:, :4].T, s[:4], r[:4].T
+    return left_axes[:, :4].T, s[:4], r[:4].T
 
 
 def residual_axes(direct, fixed):
@@ -43,11 +43,13 @@ def rank_score(value):
 
 def block(direct, fixed, turn, answers=None):
     a, s, b = basis(centered(direct - fixed))
-    l, p, r, n = residual_axes(direct, fixed)
+    left_axes, p, r, n = residual_axes(direct, fixed)
     summary = dict(surface=s.tolist(), span_removed=n, residual=p.tolist())
     if answers is not None:
         fit = float(np.sum((a @ centered(answers - fixed) @ b - np.diag(s)) ** 2))
-        fourth = float(np.linalg.svd(l @ centered(answers) @ r, compute_uv=False)[3])
+        fourth = float(
+            np.linalg.svd(left_axes @ centered(answers) @ r, compute_uv=False)[3]
+        )
         summary.update(
             surface_error=fit,
             surface_upper=float(chi2.sf(fit, 16)),

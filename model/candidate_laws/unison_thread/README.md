@@ -21,6 +21,9 @@ pattern in the next loop measurements. A free common waveform
 with separate amplitudes and offsets after direct electrical
 transport fails. Removing the known rotations also leaves
 more variation than one common complex waveform permits.
+A [second ordinary sphere](signs/FRAME.md) tests the two traces
+separately under uncertain electrical calibrations. One trace
+rules out three common patterns. The other is undecided.
 A [specific first sign](signs/README.md) remains unresolved
 on the earlier L3 receiver at the planned threshold.
 

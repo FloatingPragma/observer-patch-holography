@@ -67,3 +67,24 @@ python -m "$p.read" long "$ref" "$work/second" "$work/long"
 diff -qr "$d/long" "$work/long"
 python -m "$p.check" "$ref" "$work/first" "$work/second" | cmp - "$d/shifts.json"
 ~~~
+
+## Independent calibration replication
+
+Use a fresh destination on the ordinary L2-1602002 opening.
+The [forecast](frame.py) reads only the compact electrical inputs.
+The calls below compare those with the new settlement before
+extracting its answers. Keep the laboratory preparation fixed.
+
+~~~sh
+python -m "$p.frame_run" run ../large-defect-collider "$work/replica"
+python -m "$p.frame_run" first "$work/replica" "$work/frame"
+for f in manifest.json contacts.json opening.npz
+do
+    cmp "$work/frame/$f" "$d/frame/$f"
+done
+python -m "$p.frame" | cmp - "$d/frame/forecast.json"
+python -m "$p.frame_run" answers "$work/replica" "$work/frame/answers.npy"
+cmp "$work/frame/answers.npy" "$d/frame/answers.npy"
+python -m "$p.frame" score | cmp - "$d/frame/results.json"
+python -m "$p.frame_guard" | cmp - "$d/frame/guard.json"
+~~~

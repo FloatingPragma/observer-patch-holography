@@ -7,7 +7,7 @@
 ## New measurements
 
 * [First turns and waveform predictions](signs/REPLAY.md) cover
-  a fresh random L2 sphere, the earlier Compass starts and three
+  two fresh random L2 spheres, the earlier Compass starts and three
   complete conditional L3 replays.
 * [Two releases and the ballot](pair_motion/REPLAY.md) cover
   1,472 L1 settlements. [The loop comparisons](shape/README.md)

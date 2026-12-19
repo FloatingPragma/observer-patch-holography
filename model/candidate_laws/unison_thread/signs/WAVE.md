@@ -12,6 +12,7 @@ two offers can preserve later contact lists.
 [Forecast](wave/forecast.json) · [Loop measurements](wave/answers.npy)
 · [Scores](wave/results.json) · [Independent audit](wave_audit.json)
 · [Reproduction](REPLAY.md)
+· [Replication with other electrical calibrations](FRAME.md)
 
 ## 1 · 2b · Which history?
 
