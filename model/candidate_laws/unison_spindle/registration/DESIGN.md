@@ -212,3 +212,24 @@ steps 0.005, 0.02 and 0.08 radians. The forecast check uses
 the equal mixture of the 24 alternatives that change at
 least one angle. The fitted phases and the two laws'
 programmed angles remain distinct inputs.
+
+## Can an extra turn distinguish the two charged arrivals?
+
+On the 48 test settlements compare unit-load arrivals,
+vacancies and doubles. Let each have two freely varying
+constant angles. Test the full two-angle square per class
+without assuming a frequency ratio. Bound the smallest
+and largest differences in each measured angle relative
+to the unit-load class and to the opposite charge. Keep
+wrapped alternatives. State the bounds modulo a turn.
+
+Use the six one-label projections and directions formed
+from the expected answer and its two sensitivities at the
+frozen constant fit. Include separate directions on ages
+one, two through four, five through twelve, and older.
+Use simultaneous Hoeffding bounds at risk 0.001 per class.
+Keep all cells where the contrasts permit the measured
+sums. Count the analogue on Loom as a control. An extra
+turn in this measurement is one possible effect of a
+species distinction. No reading by this test identifies
+a mass or rules out effects below its resolution.
