@@ -229,6 +229,60 @@ A microwave spectrum needs a calibrated sky reader and a
 prediction for its measured correlations. Counting newly
 available origins supplies neither test.
 
+### How much freedom in the second clock does that require?
+
+The following checks use the same last blocks. Fix \(x\) to
+0.9, 1 or 1.1 times \(\pi/6\). Allow the second clock an
+unknown rate \(y\) across all hands of a group. Then relax
+that rule further to one unrelated phase at every reset age,
+shared across hands of that age. The test statistic is the
+nominal log likelihood minus the **largest** alternative log
+likelihood. Maximizing the denominator can only reduce the
+ratio against any one true alternative. Keep the threshold
+\(\log 1000=6.90775\ldots\) per specified test.
+
+For each answer its probability takes the form
+\(p_i(y)=a_i+\Re(c_i e^{-ik_i y})\), where \(k_i\) is its age.
+With separate phases group by age and use exponent one in
+each group. The [reader](response.py) bisects a full turn.
+On an interval of radius \(r\) around \(y_0\) put
+
+\[
+ u_i=p_i(y_0)+r^2 k_i^2|c_i|/2+10^{-11}.
+\]
+
+Taylor's bound on the probability and the tangent bound
+on its logarithm give the upper log likelihood
+\(\sum_i\log u_i+r|\sum_i p'_i(y_0)/u_i|\).
+Keep intervals whose upper bound reaches the best evaluated
+centre, with \(10^{-12}\) subtracted from each centre
+probability before taking logs. Drop a centre from the lower
+bound if this would give a nonpositive argument. Stop at
+depth 20 or log width below 0.0001 per search. These are
+floating point bounds. Direct searches of the squared
+amplitudes with local refinement give values inside all
+twelve [intervals](carrier.json).
+
+| Last block | Rate of first hand | Common second rate | Separate phase by age |
+|---|---:|---:|---:|
+| 48 histories | 90% | 7.61 | −26.15 |
+| 48 histories | 100% | −0.02 | −33.21 |
+| 48 histories | 110% | 7.81 | −25.56 |
+| 24 histories | 90% | −0.71 | −23.39 |
+| 24 histories | 100% | −0.57 | −23.77 |
+| 24 histories | 110% | 5.23 | −18.49 |
+
+The first sample excludes both changes with a common second
+rate. The additional sample alone excludes neither.
+Multiplying the two likelihood ratios allows a different
+common rate in each sample. Under independent preparations
+the 110% comparison then exceeds 13.04 log units. The 90%
+comparison lies between 6.8999 and 6.9001, just below the
+cut. With a phase per age neither change is excluded. Negative
+values here allow many fitted phases. They give no independent
+evidence for the more flexible instrument. This follow-up
+tests specific changes on previously examined data.
+
 ## Replay
 
 First generate both [sets of records](README.md#reproduce-the-comparisons).

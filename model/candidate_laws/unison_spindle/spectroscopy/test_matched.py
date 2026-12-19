@@ -8,7 +8,7 @@ import pytest
 from ...chime import ports, sphere
 from ...unison_loom import balance, reader
 from .. import clock
-from . import bands, carrier, drive, impulse, matched
+from . import bands, carrier, drive, impulse, matched, response
 
 
 def test_matched_windows():
@@ -147,3 +147,29 @@ def test_transported_phase_receipt():
                 x = clock.LOW if arm == 'spindle' else 0.
                 assert any(a <= x <= b for a, b in freed['angles'])
                 assert (freed['log_against_stop'] > np.log(1000)) == (arm == 'spindle')
+
+
+def test_sinusoidal_likelihood_peak_and_wrapping():
+    # The phases align at the same angle, including a peak across the cut.
+    k = np.array([1, 3, 10, 48])
+    a = np.array([.56, .5, .25, .6])
+    c = np.array([.34, .5, .18, .2])
+    for y in (0., .712345, 2*np.pi-1.e-7):
+        lo, hi = response.peak(a, c*np.exp(1j*k*y), k)
+        assert lo <= np.log(a+c).sum() <= hi
+        assert hi-lo < .001
+
+
+def test_last_rate_bounds_with_free_second_angle():
+    r = json.loads(Path(carrier.__file__).with_suffix('.json').read_bytes())
+    for rate in ('0.9', '1.0', '1.1'):
+        together = np.zeros(2)
+        for group in r.values():
+            row = group['rates'][rate]
+            lo, hi = row['common']
+            assert 0. <= hi-lo <= .001
+            assert row['by_age'][1] < lo
+            together += row['common']
+        assert (together[0] > np.log(1000)) == (rate == '1.1')
+        if rate == '0.9':
+            assert together[1] < np.log(1000)

@@ -13,7 +13,7 @@ from ...unison_loom import reader
 from .. import clock
 from ..clock_drift import instruments
 from ..registration import predict, split
-from . import booking, drive, extra, matched, report
+from . import booking, drive, extra, matched, report, response
 
 WIDTH = 48
 
@@ -170,7 +170,8 @@ def summarize(preparations):
         if a-b-c != row[arm]['count']:
             raise ValueError('lost signs')
     last = np.concatenate(groups['last', 'spindle'])
-    return dict(early_error=error, tests=result, ten_percent=challenge(last))
+    rates = {str(factor):response.alternatives(last, factor*clock.LOW) for factor in (.9, 1., 1.1)}
+    return dict(early_error=error, tests=result, ten_percent=challenge(last), rates=rates)
 
 
 def evaluate(root, other, ldc):
