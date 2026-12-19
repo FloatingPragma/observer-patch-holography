@@ -1,5 +1,13 @@
 # Unison Spindle
 
+**Does the apparent pull survive when the path stays open?**
+Two outside partners [read a transmitted signal](free_signal/README.md)
+on 175 of 176 L2 spheres and all four L3 spheres. Two L3
+histories individually challenge applying the four-hold odds
+before any holds are observed. At one recorded meeting the
+inferred chance of a double staying rises from one half to
+two thirds to four fifths as more answers are disclosed.
+
 **Can the outside read the entropy change?** Four partners
 [estimate the free sign count](outside_survey/README.md) from
 their opening reports. A matched comparison gives a statistical
