@@ -256,3 +256,81 @@ calibration.
 Allocate 0.0005 each to the six common gain covers and four
 time-order tests. The combined family allowance including
 the earlier comparisons is 0.0404.
+
+## A forecast chosen before the reply
+
+This supplementary test reuses the relay bookings. The booking
+and other tests preceded it. Run lengths were visible in the
+verification log during development. The four archived L2 starts
+served to choose and check the reader. Fix this comparison before
+scoring any new deliveries. It asks a different question from
+the retrospective choice above.
+
+**Which launches count?** At each close 0 through 47, follow
+reversals of single odd choices in the last ten reports including
+the current one. Require at least two vacancies and two doubles
+at each close from that choice. With only two opposite unit
+changes, both types must still be present on the other prefix.
+Thus the next report exists on both. Retain the cases where
+a unit from A reaches B, three or more contact steps away,
+and neither difference is at A. Require B and its partner to
+compare with each other at both homes' first appointment.
+The other difference must avoid that pair. The earlier reversal
+would therefore change this next pair's parity.
+
+**What can be predicted?** Give the [selector](return_prefix.py)
+the past comparisons, three local slots per report and fixed
+address chart. Hide the next report. Write \(Q\) for the product
+of pair averages for all appointments after removing the
+disjoint pairs first at both ends. For a selected first pair
+\(i,j\) in increasing address order define
+\[
+ d_A=(Q_{Ai}-Q_{Aj})/2.
+\]
+Use one nonzero coefficient of greatest magnitude per A for
+each parity. Break ties by the earliest launch, gate order
+and lower endpoint first. Do this before reading any reply.
+
+Let \(s_A\) be the next sign of the opening difference on
+the selected pair, positive for the lower home. For closing
+load minus one at A the predicted conditional signed mean
+is \(d_A\) for odd parity and zero for even. Indeed, the
+two allocations on an odd pair differ by \((1,-1)\).
+All other first choices are independent and the remaining
+conditional means follow by pair averaging. Nothing requires
+the realized discrepancy to come home. The forecast concerns
+the decision at B that the earlier choice at A can enable.
+
+**Two readers.** Score \(T=\sum_A d_A s_A Y_A\) with both
+the closing loads less one and the initial loads less one
+plus the electric outward sums. Use the electric close averaged
+with the next opening mean if available, otherwise the close
+alone. Only the reader can use that later opening. These
+readings can repeat one relay sign and share contact noise.
+
+Let \(P\) total the squared coefficients over all reports,
+and \(V\) total the squares of the within-report sums of their
+absolute values. The load score at one report lies within
+plus or minus that sum. Its deviation from its conditional
+mean has exponential moment at argument \(t\) at most the
+exponential of \(t^2/2\) times that report's contribution
+to \(V\). Iterate over reports, counting a missing report
+as zero. For the electric score add the squared norm of
+the contact weights times 1.5 for combined readings and 3
+for single readings. These weights are the transpose of
+the outward map applied to \((s_A d_A)_A\). Conditional
+on all opening differences the extra errors are independent
+Gaussians with that total variance. Hence the same exponential
+bound after subtracting the realized variance penalty holds.
+
+Divide the total score by \(P\) for the strength. Bound its
+error about the sum of conditional means divided by \(P\)
+by
+\[
+ [\log(1000)/t+tV/2]/P
+\]
+using both signs of \(t\). Use 0.07 for loads and 0.055 for
+electric readings. The prediction is one for odd totals and
+zero for even. This comparison gives no individual flight
+duration. Its four intervals cost 0.002 each, bringing the
+combined allowance to 0.0484.

@@ -159,3 +159,59 @@ def test_time_order_is_invariant_and_bounds_the_null_variance():
     assert len(intervals) == 1
     a, b = intervals[0]
     assert 1.2 < a < 1.4 < b < 1.6
+
+
+def test_votes_rebuilt_from_the_other_service_order(archive):
+    from dataclasses import asdict
+    from . import relay_check
+    info, tape, _, z, settings, labels = archive
+    row = dict(relay=asdict(z), assignment=labels, reports=info['passes'])
+    check = relay_check.votes(info, tape, row)
+    measured = signals.read(info, z, tape, settings, labels)
+    hidden = signals.hidden(info, z, tape, settings, labels)
+    for (meter, cut, role), vote in check.items():
+        if cut == 'hidden':
+            score = hidden[1][meter]
+        else:
+            key = 'mixed' if role == 'interaction' else 'signal'
+            score = measured[meter+'_'+cut][key]
+        assert vote == np.sign(score)
+
+
+def test_forward_experiment_uses_a_legal_prefix(archive):
+    from ...chime import sphere
+    from . import return_prefix as prefix
+    info, tape, _, *_ = archive
+    c, words, flips = routes.inputs(info, tape['lo']-tape['hi'])
+    weights = prefix.response(c)
+    live, seen = [], set()
+    for t in range(6):
+        live, queries = prefix.survey(c, words[:, t], flips[t], weights, live, t)
+        assert len({(p.active, p.A) for p in queries}) == len(queries)
+        for p in queries:
+            # Flip the proposed launch and replay only through the last
+            # disclosed close. Check both ends of the next comparison.
+            changed = flips[:t+1].copy()
+            changed[p.first, p.gate] ^= 1
+            loads = words[:, p.first, 0]//27
+            for r in range(p.first, t+1):
+                sphere._pass(loads, c.orders[1], changed[r])
+                assert 0 in loads and 2 in loads
+            old = words[:, t, 2]//3 % 3
+            a, b = c.order[p.relay]
+            assert p.B in (a, b) and c.distance[p.A, p.B] >= 3
+            assert p.active == (old[a]+old[b]) % 2
+            assert p.active != (loads[a]+loads[b]) % 2
+            assert loads[p.B] != old[p.B] and loads[p.A] == old[p.A]
+            # Start the two opposite columns after the first appointments
+            # and propagate using the other legal order on the remaining pairs.
+            d = np.zeros(c.n)
+            d[a], d[b] = .5, -.5
+            first = c.orders[0][0][0]
+            for ids, i, j, _, _ in c.orders[1]:
+                remaining = ~np.isin(ids, first)
+                u, v = i[remaining], j[remaining]
+                d[u] = d[v] = .5*(d[u]+d[v])
+            assert d[p.A] == p.weight != 0
+            seen.add(p.active)
+    assert seen == {0, 1}
