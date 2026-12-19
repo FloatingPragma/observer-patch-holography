@@ -21,6 +21,16 @@ clock. The electric readings distinguish the path from its
 reversal. [The upper limit on range](beacon/RANGES.md) allows
 both slow travel on a short route and faster travel farther away.
 
+Using [all recorded steps](journeys/README.md) tightens the
+one-way upper limit to seven writes if the stations keep fixed
+distances and equal clock rates. On five settled spheres the
+[electric dipole](journeys/MOMENT.md) resolves three independent
+components over each complete history. Under a common signed
+unit the [inferred positions](journeys/SPEED.md) have positive
+width along every axis. A curved two-dimensional surface still
+fits. The [stationary clocks](journeys/HAND.md) distinguish a
+frozen turn but leave the proposed electric rate changes open.
+
 On [an earlier passage on that sphere](transit/README.md), home 0 can follow
 a positive charge across 190 closes. A plane and a three-dimensional
 chart both accommodate the motion. On the last 182,000 comparisons

@@ -268,6 +268,12 @@ use these four archives and a fifth ordinary L3, 1130007. The
 linked commands also check the five additional finite proofs
 and reconstruct [five returns](beacon/RETURNS.md) from both copies.
 
+The [all-destination replay](journeys/README.md#replay) reads
+these same five settlements. It checks every charge predecessor,
+repeated excursions at home 0, clocks and electric moments, then
+verifies range and speed bounds offline. It adds no executions
+to the table.
+
 ~~~sh
 cd Lean
 for proof in Separation Flight Reach

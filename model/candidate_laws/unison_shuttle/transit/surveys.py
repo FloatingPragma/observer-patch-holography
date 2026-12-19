@@ -18,7 +18,7 @@ ARCHIVES = (
 )
 
 
-def open_survey(root: Path, receiver: int):
+def open_survey(root: Path, receiver: int, *, with_hands=False):
     root = Path(root)
     manifest = (root / "manifest.json").read_bytes()
     # The original four-survey panel remains fixed. Admit the separately
@@ -39,11 +39,13 @@ def open_survey(root: Path, receiver: int):
             raise ValueError("damaged delivery")
     log = json.loads((folder / "home.json").read_bytes())
     with np.load(folder / "pass.npz") as tape, np.load(folder / "versions.npz") as book:
-        info, meters, _, receipt = records.deliver(
+        info, meters, hands, receipt = records.deliver(
             log, dict(tape), dict(book), receiver
         )
     if receipt not in targets or info["passes"] != case["writes"] or "seed" in info:
         raise ValueError("failed delivery")
     if info["strict_repairs"] != case["strict"] or set(info["final_loads"]) != {1}:
         raise ValueError("wrong settlement")
-    return info, meters, records.booking.digest(root / "manifest.json")
+    result = info, meters, records.booking.digest(root / "manifest.json")
+    # Only active hand signs in the shared delivery. Seal signs are private.
+    return (*result, hands) if with_hands else result
