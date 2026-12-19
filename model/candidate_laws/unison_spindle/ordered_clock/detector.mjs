@@ -45,21 +45,21 @@ check(Math.abs(design.axis.reduce((s, x) => s+x*x, 0)-1) < 1e-12);
 TEST.push(new Float64Array(design.axis));
 let changes;
 class Probe extends Spindle {
-  report = -1;
-  repair = false;
+  #report = -1;
+  #duringContacts = false;
 
   interact(...args) {
-    this.report++;
-    this.repair = true;
+    this.#report++;
+    this.#duringContacts = true;
     try {
       return super.interact(...args);
     } finally {
-      this.repair = false;
+      this.#duringContacts = false;
     }
   }
 
   tick(active = null) {
-    if (this.repair && this.report === 38 && shifted) {
+    if (this.#duringContacts && this.#report === 38 && shifted) {
       check.equal(active, null);
       active = new Uint8Array(this.n).fill(1);
       active[66] = 0;
@@ -68,7 +68,7 @@ class Probe extends Spindle {
   }
 
   read(ask) {
-    if (!this.repair || this.report !== 38) return super.read(ask);
+    if (!this.#duringContacts || this.#report !== 38) return super.read(ask);
     check(ask[78]);
     check.equal(this.basis[78], 0);
     changes++;
