@@ -518,3 +518,33 @@ immediate transfer under both changes together. Allow a
 constant phase difference between the two roles. Use the
 same four groups and account for all separating directions
 used to reject a single candidate rate and difference.
+
+## Can a detector that remembers the wait imitate both turns?
+
+Earlier charged signs suggested a useful contrast with a
+separate calibration at each receiving home. Use a new
+paired L2 panel of 288 starts, seeds 642093 to 929093 by
+thousands. Use both deliveries, to homes 0 and 319. Take
+only [held charges](HOLD.md) with one quiet report followed
+by one crossing through report 48 or settlement. Keep all
+settings, counts and exclusions. Analyse each sign once.
+
+Test a stopped triplet during the quiet report. Let the
+final triplet and total doublet angles vary together, freely
+and separately by directed contact and charge. This allows
+a different calibration from that of the immediate transfers.
+Also report the test with one calibration per destination
+and charge, and the limit with independent angles at every
+reading. Use independent signs conditional on the settings.
+Hold the recorded port operations, link, reset and analyser
+fixed. Test the same hypotheses on matched Loom signs.
+
+Use the earlier Spindle unit-load forecast for both laws.
+Choose all likelihood factors from the settings alone.
+Bound the largest expected product for the whole family of
+allowed angles, including mixtures within each group. Give
+the resulting lower bound on log evidence against stopping,
+including the joint test and each charge separately. Use
+risk 0.001 across the 18 comparisons. Give the range around
+zero covered by the same test, and check the learned angle.
+Keep any equivalent detector explanation explicit.
