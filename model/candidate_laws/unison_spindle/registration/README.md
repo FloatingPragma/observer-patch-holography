@@ -40,6 +40,13 @@ the signs challenge even 849 separate calibrations of the
 receiving wait. A separate setting at each home and wait
 remains possible.
 
+**[Does a charge carry evidence of a turn before it moves?](HOLD.md)**
+After excluding equal-charge meetings, 3,099 held charges
+and 4,748 in a separate sample give evidence for a doublet
+turn at the sending home. This requires a common transfer
+calibration across waiting counts. An analyser that remembers
+the wait can reproduce any such turn.
+
 **[Can both stations time the same interval?](STATIONS.md)**
 On 1,258 repeated exchanges each home's history at least
 doubles its coverage. The signs and a separate electric

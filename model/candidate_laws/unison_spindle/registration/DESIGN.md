@@ -400,3 +400,54 @@ bound at risk 0.0001 each, 0.001 total. A missing contrast
 cannot reject. Also check that changing the sign answers
 leaves the weights unchanged, and compare the calculation
 with direct rotations at unequal angles in the groups.
+
+## Does a charge carry evidence of a turn while held at one home?
+
+Use the two [matched samples](BLIND.md#reproduce) for a
+follow-up. Their signs have been used in earlier tests.
+Take the active records through report 48 or settlement on
+each sphere. Keep every single crossing with a charge
+retained from the opening through the final read. Start
+at preparation or the latest sharp reset of that hand.
+Require zero or one complete report without firing before
+the transfer report. Remove every case with a meeting of
+equal charges along this path. Check sign and identity by
+following the contacts backwards. Keep the two charges
+distinct. No duration or physical position is assigned to
+a home.
+
+Allow one triplet and one doublet angle during a complete
+report at the same home. Allow two more during the transfer
+report. Each triplet turn precedes the pulses in its report.
+Test the two held angles separately. Allow unknown phases
+on the transfer report in each group of charge and analyser
+parity. For the doublet test these phases are common in
+distribution to held and immediately transferred charges
+within a group. For the triplet test use only held charges.
+Compare the two charges together and each alone on both laws.
+
+For each trial angle project the learned all-age forecast off
+the nuisance columns as in the receiving test. Cover the
+whole circle, bounding variation across angular cells.
+Use a one-sided projection bound at risk 0.0001 per test,
+0.0012 for all twelve. Include zero, both learned angles
+and a known added turn as controls. If all angles survive
+give that result. Rotation of a supplied meter at a fixed
+home still needs a physical interpretation.
+
+On the same held readings, compare the charge at that home
+using the outward electric sums at the closing of the quiet
+report and at the next opening. Use the mean opening so its
+error is independent of the transfer decision under the
+Gaussian calibration. Add the opening inventory relative
+to one. Repeat on homes prepared with one, where that
+correction vanishes. Pool separately by charge, allowing
+for simultaneous neighbours. Give simultaneous two-sided
+bounds at risk 0.001 across the eight means.
+
+For comparison repeat the angle and charge tests separately
+on the 146 earlier calibration settlements. The learned
+directions use unit-load answers, disjoint from the tested
+signs under the independent binary calibration. Both panels
+are follow-ups on previously examined archives. Keep the
+same windows, power limits and all failures.
