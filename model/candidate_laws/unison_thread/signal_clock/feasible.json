@@ -1,0 +1,128 @@
+{
+ "bits": 775,
+ "archive": "879f11daff87a96299691e86731e5492fd9a6541cd2085de0995d10d18cbb093",
+ "ledger": "e0766e9fa67567491da1463fa43922a4b498d8fd0efc7267b4f8f131362769e0",
+ "view": "12ca1dfcd9920efa64c9708d63c3ff582b89d3c7da87c794a73c41630caa727c",
+ "incoming": "8fad2d64a6c9db209a601ddfd2c8752ff79b69f7cc1533998fbcefcd14b25412",
+ "local_order_slack_above": "2^-20",
+ "b15": {
+  "identity": {
+   "last_tested": 37,
+   "relaxed": false,
+   "through": 18,
+   "contradiction": {
+    "rows": [
+     725,
+     1441
+    ],
+    "second_coefficients": [
+     [
+      1883,
+      -1
+     ]
+    ],
+    "sum_rhs": "[-0.126350899349 +/- 1.75e-13]"
+   }
+  },
+  "commuting": {
+   "last_tested": 37,
+   "relaxed": false,
+   "through": 37,
+   "phases": "00ba53396c601720a3b1c26d78723cde792765b4c1a5d810086da61b57b3ae0b"
+  }
+ },
+ "b109": {
+  "identity": {
+   "last_tested": 131,
+   "relaxed": false,
+   "through": 118,
+   "contradiction": {
+    "rows": [
+     302,
+     607
+    ],
+    "second_coefficients": [
+     [
+      731,
+      1
+     ]
+    ],
+    "sum_rhs": "[-0.189654108062 +/- 9.27e-14]"
+   }
+  },
+  "identity_relaxed": {
+   "last_tested": 131,
+   "relaxed": true,
+   "through": 131
+  },
+  "one_radian_728": {
+   "last_tested": 131,
+   "relaxed": false,
+   "through": 127,
+   "contradiction": {
+    "rows": [
+     283,
+     580
+    ],
+    "second_coefficients": [
+     [
+      1096,
+      1
+     ],
+     [
+      1098,
+      -1
+     ]
+    ],
+    "sum_rhs": "[-0.222184733345 +/- 2.28e-13]"
+   }
+  }
+ },
+ "reply": {
+  "identity": {
+   "last_tested": 198,
+   "relaxed": false,
+   "through": 195,
+   "contradiction": {
+    "rows": [
+     0,
+     224
+    ],
+    "second_coefficients": [
+     [
+      571,
+      -1
+     ]
+    ],
+    "sum_rhs": "[-0.0410704039512 +/- 1.01e-14]"
+   }
+  },
+  "identity_relaxed": {
+   "last_tested": 198,
+   "relaxed": true,
+   "through": 196,
+   "contradiction": {
+    "rows": [
+     4,
+     106
+    ],
+    "second_coefficients": [
+     [
+      541,
+      1
+     ],
+     [
+      544,
+      -1
+     ]
+    ],
+    "sum_rhs": "[-0.353244446686 +/- 6.51e-14]"
+   }
+  },
+  "three_radians_1882_relaxed": {
+   "last_tested": 198,
+   "relaxed": true,
+   "through": 198
+  }
+ }
+}

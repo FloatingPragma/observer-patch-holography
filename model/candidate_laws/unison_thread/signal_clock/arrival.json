@@ -1,0 +1,702 @@
+{
+ "view": "12ca1dfcd9920efa64c9708d63c3ff582b89d3c7da87c794a73c41630caa727c",
+ "reply": {
+  "write": 174,
+  "receiver": 1279,
+  "deadline": null,
+  "common": 443,
+  "word": 28,
+  "seam": 4,
+  "changed_local_opening": 0.13981829122407108,
+  "station": {
+   "lo": {
+    "labels": [
+     189,
+     191,
+     199,
+     204
+    ],
+    "first_peak": 7.971401316808624e-14,
+    "first_norm_in_errors": 4.0435799982060206e-14
+   },
+   "hi": {
+    "labels": [
+     189,
+     191,
+     199,
+     204
+    ],
+    "first_peak": 7.949196856316121e-14,
+    "first_norm_in_errors": 4.045926490610486e-14
+   },
+   "close": {
+    "labels": [
+     188,
+     190,
+     198,
+     203
+    ],
+    "first_peak": 7.949196856316121e-14,
+    "first_norm_in_errors": 5.721804115385929e-14
+   },
+   "rate": {
+    "labels": [
+     188,
+     189,
+     196,
+     201
+    ],
+    "first_peak": 8.357758929378178e-13,
+    "first_norm_in_errors": 5.134426165221344e-13
+   },
+   "lab": 255,
+   "word": 254,
+   "hand": 255,
+   "trigger": 255,
+   "gain": 254,
+   "opening": {
+    "labels": [
+     189,
+     191,
+     199,
+     204
+    ],
+    "first_peak": 7.971401316808624e-14,
+    "first_norm_in_errors": 5.720145135336645e-14
+   }
+  },
+  "front": {
+   "source_edges": [
+    4
+   ],
+   "earliest": 188,
+   "ties": [
+    4
+   ],
+   "source_labels": [
+    174
+   ],
+   "min_launch": 188,
+   "exact": 1731,
+   "unseen": 0,
+   "seen": [
+    188,
+    190,
+    198,
+    203
+   ]
+  },
+  "changed_homes": [
+   1271,
+   1272,
+   1246,
+   1252
+  ]
+ },
+ "test": "fddac6b527e6b25dcfefa7e43324b0cd408334bd3a3594259cb82b5cfd99966b",
+ "eps": [
+  0.0,
+  1e-12,
+  1e-07,
+  1e-05
+ ],
+ "a6": {
+  "write": 7,
+  "receiver": 1279,
+  "deadline": 15,
+  "common": 443,
+  "word": 40,
+  "seam": 1,
+  "changed_local_opening": 4.616274731309398,
+  "station": {
+   "lo": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "hi": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "close": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "rate": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "lab": null,
+   "word": null,
+   "hand": null,
+   "trigger": null,
+   "gain": null,
+   "opening": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "front": null,
+  "changed_homes": [
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ "a8": {
+  "write": 9,
+  "receiver": 1279,
+  "deadline": 16,
+  "common": 443,
+  "word": 40,
+  "seam": 1,
+  "changed_local_opening": -1.5146850300312427,
+  "station": {
+   "lo": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "hi": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "close": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "rate": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "lab": null,
+   "word": null,
+   "hand": null,
+   "trigger": null,
+   "gain": null,
+   "opening": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "front": null,
+  "changed_homes": [
+   0,
+   0,
+   0,
+   1
+  ]
+ },
+ "b109": {
+  "write": 110,
+  "receiver": 0,
+  "deadline": 119,
+  "common": 443,
+  "word": 68,
+  "seam": 1882,
+  "changed_local_opening": -0.6767518853879233,
+  "station": {
+   "lo": {
+    "labels": [
+     124,
+     127,
+     135,
+     138
+    ],
+    "first_peak": 3.9968028886505635e-15,
+    "first_norm_in_errors": 2.1831249702456984e-15
+   },
+   "hi": {
+    "labels": [
+     124,
+     127,
+     135,
+     138
+    ],
+    "first_peak": 3.9968028886505635e-15,
+    "first_norm_in_errors": 2.1831249702456984e-15
+   },
+   "close": {
+    "labels": [
+     123,
+     126,
+     134,
+     137
+    ],
+    "first_peak": 3.9968028886505635e-15,
+    "first_norm_in_errors": 3.0874049412768257e-15
+   },
+   "rate": {
+    "labels": [
+     123,
+     125,
+     132,
+     136
+    ],
+    "first_peak": 4.5075054799781356e-14,
+    "first_norm_in_errors": 3.024075791013926e-14
+   },
+   "lab": 174,
+   "word": 173,
+   "hand": 136,
+   "trigger": 175,
+   "gain": 174,
+   "opening": {
+    "labels": [
+     124,
+     127,
+     135,
+     138
+    ],
+    "first_peak": 3.9968028886505635e-15,
+    "first_norm_in_errors": 3.087404941276826e-15
+   }
+  },
+  "front": {
+   "source_edges": [
+    730,
+    1882
+   ],
+   "earliest": 123,
+   "ties": [
+    730,
+    1882
+   ],
+   "source_labels": [
+    110,
+    110
+   ],
+   "min_launch": 123,
+   "exact": 1743,
+   "unseen": 0,
+   "seen": [
+    123,
+    126,
+    134,
+    137
+   ]
+  },
+  "changed_homes": [
+   1275,
+   1276,
+   1270,
+   1271
+  ]
+ },
+ "b110": {
+  "write": 111,
+  "receiver": 0,
+  "deadline": 121,
+  "common": 443,
+  "word": 40,
+  "seam": 1882,
+  "changed_local_opening": 3.772293879949765,
+  "station": {
+   "lo": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "hi": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "close": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "rate": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "lab": null,
+   "word": null,
+   "hand": null,
+   "trigger": null,
+   "gain": null,
+   "opening": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "front": null,
+  "changed_homes": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "b15": {
+  "write": 16,
+  "receiver": 0,
+  "deadline": 25,
+  "common": 443,
+  "word": 52,
+  "seam": 1883,
+  "changed_local_opening": 4.493900695051828,
+  "station": {
+   "lo": {
+    "labels": [
+     30,
+     30,
+     34,
+     38
+    ],
+    "first_peak": 1.1146417122631647e-11,
+    "first_norm_in_errors": 6.435370901582134e-12
+   },
+   "hi": {
+    "labels": [
+     30,
+     30,
+     34,
+     38
+    ],
+    "first_peak": 1.114658365608534e-11,
+    "first_norm_in_errors": 6.435418975948563e-12
+   },
+   "close": {
+    "labels": [
+     29,
+     29,
+     33,
+     37
+    ],
+    "first_peak": 1.1146639167236572e-11,
+    "first_norm_in_errors": 9.101079457926163e-12
+   },
+   "rate": {
+    "labels": [
+     29,
+     29,
+     32,
+     36
+    ],
+    "first_peak": 8.677969454140566e-11,
+    "first_norm_in_errors": 7.596400422428466e-11
+   },
+   "lab": 91,
+   "word": 90,
+   "hand": 30,
+   "trigger": 101,
+   "gain": 90,
+   "opening": {
+    "labels": [
+     30,
+     30,
+     34,
+     38
+    ],
+    "first_peak": 1.114658365608534e-11,
+    "first_norm_in_errors": 9.101022801692615e-12
+   }
+  },
+  "front": {
+   "source_edges": [
+    742,
+    1883
+   ],
+   "earliest": 29,
+   "ties": [
+    299,
+    719,
+    742,
+    1297,
+    1883
+   ],
+   "source_labels": [
+    19,
+    17,
+    16,
+    17,
+    16
+   ],
+   "min_launch": 29,
+   "exact": 1790,
+   "unseen": 0,
+   "seen": [
+    29,
+    29,
+    33,
+    37
+   ]
+  },
+  "changed_homes": [
+   1270,
+   1275,
+   1264,
+   1271
+  ]
+ },
+ "a101": {
+  "write": 102,
+  "receiver": 1279,
+  "deadline": 110,
+  "common": 443,
+  "word": 40,
+  "seam": 1,
+  "changed_local_opening": -2.3809748260202257,
+  "station": {
+   "lo": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "hi": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "close": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "rate": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "lab": null,
+   "word": null,
+   "hand": null,
+   "trigger": null,
+   "gain": null,
+   "opening": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "front": null,
+  "changed_homes": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "blank": {
+  "write": 174,
+  "receiver": 1279,
+  "deadline": null,
+  "common": 639,
+  "word": 40,
+  "seam": 4,
+  "changed_local_opening": 0.13981829122407108,
+  "station": {
+   "lo": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "hi": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "close": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "rate": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "lab": null,
+   "word": null,
+   "hand": null,
+   "trigger": null,
+   "gain": null,
+   "opening": {
+    "labels": [
+     null,
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "front": null,
+  "changed_homes": [
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "scores": {
+  "198": {
+   "last": 198,
+   "distance": 1.3900241415583923e-06,
+   "expected": 2.837374897473562e-07,
+   "scores": [
+    0.8055842832597861,
+    0.8709100879033846
+   ],
+   "resolved": false,
+   "other_receiver": [
+    -0.6660837669127903,
+    1.5745180902887728
+   ]
+  },
+  "238": {
+   "last": 238,
+   "distance": 9.426006002413173,
+   "expected": 1.9240754181936448,
+   "scores": [
+    -2.236617054985196,
+    2.4698369351725686
+   ],
+   "resolved": false,
+   "other_receiver": [
+    0.16778683938289823,
+    -0.7598693396343364
+   ]
+  },
+  "302": {
+   "last": 302,
+   "distance": 26.30486396319224,
+   "expected": 5.369457871928855,
+   "scores": [
+    -3.1109328742677222,
+    6.821905832837862
+   ],
+   "resolved": false,
+   "other_receiver": [
+    1.462128182496639,
+    0.07067458533393921
+   ]
+  },
+  "430": {
+   "last": 430,
+   "distance": 49.25180139829739,
+   "expected": 10.053481861560304,
+   "scores": [
+    -8.471833286819562,
+    11.500204117823156
+   ],
+   "resolved": true,
+   "other_receiver": [
+    1.2838471358162038,
+    0.17374734298099856
+   ]
+  },
+  "final": {
+   "last": 443,
+   "distance": 50.67982265071818,
+   "expected": 10.34497547908373,
+   "scores": [
+    -8.556114547497023,
+    12.121158130170418
+   ],
+   "resolved": true,
+   "other_receiver": [
+    1.3785723327071364,
+    0.06676111080568449
+   ]
+  },
+  "before_contacts": {
+   "last": 253,
+   "distance": 13.753267734992175,
+   "expected": 2.8073740205511806,
+   "scores": [
+    -2.255024934518481,
+    4.361065586085541
+   ],
+   "resolved": false,
+   "other_receiver": [
+    0.4437146875225836,
+    -0.3421337150527387
+   ]
+  }
+ }
+}

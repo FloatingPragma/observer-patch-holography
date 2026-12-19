@@ -34,6 +34,16 @@ relative acceleration open.
 [a variable action weight](coasting_weight/README.md) and
 [three ordered point contacts](contact_altitude/README.md).
 
+[Six changed offers](signal_clock/README.md) on that same opening
+leave the other clock's readings unchanged at all six deadlines.
+A later transfer at 0 changes what 1279 records on its own clock.
+With trained examples, each receiver can distinguish two settings
+from a single fresh set of local field readings. [First response
+times](signal_clock/FRONT.md) obey a different rule from contact
+opportunities. A [seven-station test](signal_clock/CORNER.md)
+excludes exact smooth stationary travel for those times. It leaves
+a fit with sub-tick error open.
+
 ## Can field readings identify a path?
 
 [Observer 397](ring_scale/ROUTE.md) distinguishes two prepared
