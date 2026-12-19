@@ -59,3 +59,47 @@ deliveries. A discrepancy in any controlled execution defeats
 the stated table. This prediction concerns transaction words.
 The loop and electric meters can respond at different events.
 No run supplies a speed of light by declaration.
+
+## Can an analogue reading reveal a different order?
+
+Freeze this follow-up after the [16 preparations](crossed.json)
+and before drawing new detector errors. The previous runs share
+noise. Their differences suggest a strong outward signal and a
+weak early return. Test that prediction on one record at a time.
+
+Use the [local reader](blind.py) on repeats of the same Level 2
+preparation, with independent choices and fresh Gaussian errors
+for every loop and close. Keep the two original opening draws
+on each comparison, exchanging the specified pairs as above.
+Use independent NumPy PCG64 streams [4286093, 919, i] for the
+two choices and [4286093, 929, i] for the detector draws. Run
+the entire Collider twice on each setting in each law. Compare
+both receivers and require exactly the same transaction histories
+as in the corresponding controls. Count the shared readings once.
+
+| Repeat i | Choices | Home | Stop before report |
+|---|---|---:|---|
+| 0 through 63 | Both launches, replies fixed at 00 | 78 | 27 and 35 |
+| 64 through 95 | Both replies, launches fixed at 11 | 7 | 38 and 52 |
+| 96 through 127 | Both replies, launches fixed at 00 | 7 | 52 |
+
+Fit no parameter on the repeats. Calculate the four mean profiles
+from the initial opening differences and the transaction histories
+in the calibration runs. Verify their differences against the
+paired readings. In the disabled control keep the enabled decoder.
+Give it only the 12 loop and three closing readings per local
+report, starting at report zero and excluding the stated cut.
+Each has variance three in the detector model. Choose the closest
+profile in squared distance, resolving ties in binary order.
+
+Predict the first launch alone at the first cut and both
+launches at the second, before either changed transaction.
+Expect to resolve both replies at the later cut only on the
+enabled branch. At each cut score both individual bits and
+the exact pair. For a bit independent of the reading, the
+probability of a hit is one half. For two independent fair bits
+jointly independent of the reading it is one quarter. Use one-sided
+binomial tails below 0.0025 on each of 15 tests, a total error
+allowance of 0.0375 under the independent draw model. A joint hit
+rate alone can reflect just one bit. Require both individual tests
+as well to claim information about both.

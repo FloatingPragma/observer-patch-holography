@@ -7,13 +7,15 @@ import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { inflateSync } from 'node:zlib';
 
-const [root, kernel, arm, pattern] = process.argv.slice(2);
+const [root, kernel, arm, pattern, repeat] = process.argv.slice(2);
+const fresh = repeat !== undefined;
+if (fresh) assert(/^(0|[1-9]\d*)$/.test(repeat) && Number(repeat) < 128);
 assert(['loom', 'spindle'].includes(arm) && /^[01]{4}$/.test(pattern));
 const git = (...args) => execFileSync('git', ['-C', root, ...args], {encoding: 'utf8'}).trim();
 assert.equal(git('rev-parse', 'HEAD'), kernel);
 assert.equal(git('status', '--porcelain'), '');
 const load = name => import(pathToFileURL(resolve(root, name)));
-const { Generator } = await load('docs/kernel/random.js');
+const { Generator, defaultRng } = await load('docs/kernel/random.js');
 const { LAWS, recordFiles, writeRecord, loadRecord, deliverAndAudit } = await load('tools/unison.mjs');
 const seed = 4286093;
 const sites = [[22, 407], [27, 407], [37, 87], [35, 87]];
@@ -22,6 +24,7 @@ const path = resolve('records', 'L2-' + seed);
 const normal = Generator.prototype.normal;
 
 function run() {
+  const detector = fresh && defaultRng([seed, 929, Number(repeat)]);
   let calls = 0;
   let swaps = 0;
   // This process runs one arm. The generator produces each original
@@ -31,6 +34,7 @@ function run() {
     const part = calls % 3;
     assert.equal(values.length, [960, 648, 480][part]);
     const t = Math.floor(calls++ / 3);
+    if (fresh && part !== 0) return normal.apply(detector, args);
     if (part === 0) {
       const i = sites.findIndex(([date]) => date === t);
       if (i !== -1) {
@@ -44,10 +48,10 @@ function run() {
     }
     return values;
   }
-  if (pattern !== original) Generator.prototype.normal = inputs;
+  if (fresh || pattern !== original) Generator.prototype.normal = inputs;
   try {
     const result = LAWS[arm].run(2, seed, {inflate: bytes => new Uint8Array(inflateSync(bytes))});
-    if (pattern !== original) {
+    if (fresh || pattern !== original) {
       assert.equal(calls, 3 * result.log.passes);
       assert.equal(swaps, sites.filter((_, i) => original[i] !== pattern[i]).length);
     }

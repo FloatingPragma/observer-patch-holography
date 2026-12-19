@@ -25,24 +25,26 @@ END = (41, 38)
 SITES = ((22, 407), (27, 407), (37, 87), (35, 87))
 
 
-def generate(root, ldc, workers):
+def generate(root, ldc, workers, *, repeats=None):
     root.mkdir(exist_ok=False, parents=True)
 
     def simulate(job):
-        pattern, arm = job
-        target = root/pattern/arm
+        name, arm = job
+        target = root/name/arm
         target.mkdir(parents=True)
+        settings = [name] if repeats is None else [repeats[name], name]
         subprocess.run(['node', (HERE/'crossed.mjs').resolve(), ldc.resolve(),
-                        standalone.KERNEL, arm, pattern], check=True, cwd=target)
+                        standalone.KERNEL, arm, *settings], check=True, cwd=target)
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        list(pool.map(simulate, product(PATTERNS, ARMS)))
+        list(pool.map(simulate, product(PATTERNS if repeats is None else repeats, ARMS)))
 
 
-def read(root, pattern):
-    books = {a:json.loads((root/pattern/a/'manifest.json').read_bytes()) for a in ARMS}
+def read(root, pattern, *, repeat=None):
+    base = root/(pattern if repeat is None else repeat)
+    books = {a:json.loads((base/a/'manifest.json').read_bytes()) for a in ARMS}
     fresh.check(books, [KEY])
-    copies = [clock_trial.read(root/pattern/a, KEY, books[a][KEY]) for a in ARMS]
+    copies = [clock_trial.read(base/a, KEY, books[a][KEY]) for a in ARMS]
     info, tape, signs = copies[0]
     np.testing.assert_array_equal(signs != 0, copies[1][2] != 0)
     if info['passes'] <= max(END):
@@ -98,7 +100,7 @@ def audit(root, earlier):
         new = json.loads((root/ORIGINAL/arm/'manifest.json').read_bytes())
         if new[KEY]['files'] != original[arm]:
             raise ValueError('original preparation failed to replay')
-    words, refs, counts = {}, {}, {}
+    words, refs, counts, transactions = {}, {}, {}, {}
     for name in (ORIGINAL, *(p for p in PATTERNS if p != ORIGINAL)):
         row, bits, info, tape = read(root, name)
         if name == ORIGINAL:
@@ -113,11 +115,12 @@ def audit(root, earlier):
         np.testing.assert_array_equal(bits[:n], expected)
         check_inputs(name, row)
         words[name] = row
+        transactions[name] = info['records_sha256']
         refs[name] = {a:booking.digest(root/name/a/'manifest.json') for a in ARMS}
         counts[name] = len(bits)
     check_first(words)
     return dict(kernel=standalone.KERNEL, receivers=[0, 319], key=KEY, original=original,
-                writes=counts, manifests=refs)
+                writes=counts, transactions=transactions, manifests=refs)
 
 
 if __name__ == '__main__':
@@ -127,10 +130,13 @@ if __name__ == '__main__':
     parser.add_argument('--generate', type=Path, metavar='LDC')
     parser.add_argument('--workers', type=int, default=1, choices=range(1, 5))
     parser.add_argument('--out', type=Path)
+    parser.add_argument('--check', action='store_true')
     args = parser.parse_args()
     if args.generate:
         generate(args.root, args.generate, args.workers)
     body = json.dumps(audit(args.root, args.earlier), indent=2, allow_nan=False)
+    if args.check and json.loads(body) != json.loads((HERE/'crossed.json').read_bytes()):
+        raise ValueError('controlled results differ')
     if args.out:
         args.out.write_bytes((body+'\n').encode())
     else:
