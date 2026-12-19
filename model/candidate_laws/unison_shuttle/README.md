@@ -26,6 +26,24 @@ are tests on actual deliveries.
 | Is there a 3+1D description with particles? | [A conserved current on localized paths](current/README.md) fits the flux changes in a supplied chart. The records also fit transport on the contact network. |
 | Does this establish gravity? | The [flux bound](current/README.md#what-would-require-gravity) and [optical bound](optics/README.md) have different physical premises. Neither set is complete. |
 
+### Can one receiver predict the field?
+
+On [one new complete sphere](propagation/LOCAL.md), receiver 0
+replays 1,588 predictions in order after its seal. Earlier turns,
+closing meters and transfers improve on imaginary history alone.
+Both instruments resolve the gain on the first 63 angular modes.
+The first 15 remain unresolved. Receiver 1279 checks the same
+reports. The predictor uses the full network as input.
+
+On two earlier spheres the [smooth wave equation](propagation/README.md)
+fails even with a [free constant multiplier](propagation/TUNE.md).
+The [tested ball](propagation/RADIAL.md) loses to a surface
+forecast on the longer history. On all three settlements
+[an electric signal remains](propagation/FOCUS.md) where both
+homes stay at unit load. The resulting bound on light focusing
+requires a physical flux calibration and a stress-to-light
+relation that remain open.
+
 ### What one receiver can test beyond charge balance
 
 On [two ordinary L3 settlements](circulation/L3.md), observer 0

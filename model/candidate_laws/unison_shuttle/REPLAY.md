@@ -23,7 +23,8 @@ Counts of executions are separate from counts of independent starts.
 | [Source test](circulation/fresh/manifest.json) | 16 | 782 | Ordinary neutral L1 starts, no offer selection |
 | [Held sphere](circulation/level3/manifest.json) | 1 | 4,388 | Ordinary neutral L3 start, no offer selection |
 | [Fresh L3](circulation/level3_repeat/manifest.json) | 1 | 514 | Same three tests on a second neutral start |
-| **Total** | **251** | **25,532** | Includes Spindle comparisons and repeated starts |
+| [Held phase test](propagation/held_l3/manifest.json) | 1 | 1,717 | Fresh ordinary L3 with the local predictor fixed |
+| **Total** | **252** | **27,249** | Includes Spindle comparisons and repeated starts |
 
 ## What the receiver sees
 
@@ -109,7 +110,7 @@ python -m "$s.circulation.compact"
 python -m pytest -q model/candidate_laws/unison_shuttle
 python -m "$s.exits.test_exits"
 python -m "$s.quiet.test_ambiguous"
-for proof in Order virial/Virial range/Reach recoil/Kicks cost/Book fringe/Bound redshift/Depth comoving/Balance rest/Rest rest/Aperture rest/Expansion circulation/Growth circulation/Expansion circulation/Step circulation/Curvature
+for proof in Order virial/Virial range/Reach recoil/Kicks cost/Book fringe/Bound redshift/Depth comoving/Balance rest/Rest rest/Aperture rest/Expansion circulation/Growth circulation/Expansion circulation/Step circulation/Curvature propagation/Focus
 do
   (cd Lean && lake env lean "../model/candidate_laws/unison_shuttle/$proof.lean")
 done
@@ -193,3 +194,38 @@ bytes of its own run. Different floating point libraries can
 change a late comparison, especially with feedback. Treat a new
 delivery with different commitments as a new history. The
 single-spacing control tests the reported decoder windows only.
+
+## Replay the field predictions
+
+The third ordinary L3 archive occupies 107 MiB outside Git at
+`../runs/shuttle-L3-919006` in the shared workspace. The
+[manifest](propagation/held_l3/manifest.json) and
+[receipts](propagation/held_l3/receipts.json) pin the delivery.
+To regenerate it continue from the two archives in the previous
+section. Supply a new destination. The readers print results.
+The audits compare the second receiver with the saved results.
+The profile reader checks both deliveries itself.
+
+~~~sh
+p=model.candidate_laws.unison_shuttle.propagation
+x="$work/level3"
+y="$work/repeat3"
+z="$work/held3"
+python -m "$p.held" ../large-defect-collider "$z"
+diff "$z/manifest.json" model/candidate_laws/unison_shuttle/propagation/held_l3/manifest.json
+diff "$z/receipts.json" model/candidate_laws/unison_shuttle/propagation/held_l3/receipts.json
+for part in read audit order audit_order profile tune test_tune radial audit_radial local audit_local
+do
+  python -m "$p.$part" "$x" "$y"
+done
+python -m "$p.bands" "$z"
+python -m "$p.audit_local" "$z"
+python -m "$p.focus" "$x" "$y" "$z"
+python -m "$p.audit_focus" "$x" "$y" "$z"
+~~~
+
+For the existing copies set `x=../runs/shuttle-L3-717002`,
+`y=../runs/shuttle-L3-818010` and `z=../runs/shuttle-L3-919006`.
+Skip the generation command. All three archives are complete
+settlements. The chronological predictions use a single
+receiver's delivered survey at its seal.
