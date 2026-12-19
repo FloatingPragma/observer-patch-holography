@@ -21,6 +21,12 @@ doubles over 3,630 closes. The shorter history is inconclusive.
 These predictions use the signed load changes. They avoid the late
 numerical drift in the separate hand test.
 
+* [Two home clocks](radial/RADAR.md). Both histories exclude a
+  flat inertial reading with constant local rates if every absent
+  contact path means spacelike separation. Allowing unmeasured
+  relay waits restores a flat account of the two home chains.
+  [First version access](radial/TIME.md) can reverse the order
+  of the vacancy reports.
 * [Depth](radial/README.md). One fixed detector layer fails on the
   longer history within the specified harmonic model. Integrating
   through the whole ball gives the same signal as the surface.

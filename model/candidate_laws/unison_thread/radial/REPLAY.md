@@ -21,12 +21,16 @@ do
 done
 cmp "$work/phase/manifest.json" "$d/phase/manifest.json"
 cmp "$work/confirm/manifest.json" "$d/confirm_view/manifest.json"
-for reader in project sky
+for reader in project sky order
 do
     for panel in phase confirm
     do
         python -m "$p.radial.$reader" "$work/$panel" "$work/check"
     done
+done
+for panel in phase confirm
+do
+    python -m "$p.radial.stations" --archive "$work/$panel" --dest "$work/check"
 done
 for f in "$d"/radial/observed/*
 do
@@ -40,7 +44,11 @@ transaction words and meter reports. The [radial export](project.py)
 retains the paired projections for each band. The [sky export](sky.py)
 retains the eight meter components and all matched contacts of the
 unique vacancy between selected closes. Both include the independent
-reduction at the other receiver. Floating-point bytes can depend on
+reduction at the other receiver. The [order export](order.py)
+contains the reference labels bracketing every vacancy close.
+The [station export](stations.py) checks that file against an
+independent traversal of the second receiver's slots, then saves
+the two home orders verified in both directions. Floating-point bytes can depend on
 BLAS and eigensolver versions. Inspect the manifest, projection
 errors and numerical comparisons before interpreting a discrepancy.
 The same copies are used to check agreement, never as independent
@@ -59,13 +67,15 @@ work=$(mktemp -d)
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
 python -m "$p.radius" > "$work/limits.json"
 cmp "$d/limits.json" "$work/limits.json"
-for reader in warped light cones
+for reader in warped light cones times clock_bound stations tolerance
 do
     python -m "$p.$reader" > "$work/$reader.json"
     cmp "$d/$reader.json" "$work/$reader.json"
 done
+python -m "$p.stations" --followup > "$work/relay.json"
+cmp "$d/relay.json" "$work/relay.json"
 python -m pytest -q "$d"
-(cd Lean && lake env lean "../$d/Cone.lean")
+(cd Lean && lake env lean "../$d/Cone.lean" && lake env lean "../$d/Radar.lean")
 ~~~
 
 [Radial bounds](README.md) · [Moving source](LIGHT.md) ·
@@ -78,3 +88,11 @@ known archives. The [warped](WARPED.md) and
 The additional angular trace, distortion and massive-current
 arguments are analytical follow-ups on the same comparisons.
 No result here is a fresh blind observation.
+
+[Version timing](TIME_PLAN.md), [contact order](ORDER_PLAN.md)
+and [station clocks](STATIONS_PLAN.md) are consecutive tests
+on these same two histories. The [long-span and relay
+comparisons](RADAR.md) are follow-ups. A replay of the second
+step alone verifies the reported extrema and selected witnesses
+from the extracted arrays. The first step checks the extraction
+against all active appointments at both receivers.

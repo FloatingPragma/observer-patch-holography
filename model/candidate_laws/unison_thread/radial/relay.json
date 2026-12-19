@@ -1,0 +1,279 @@
+{
+ "phase": {
+  "arrive_0": {
+   "minimum": 8,
+   "maximum_at_least": 12,
+   "slack": 4,
+   "censored": 11,
+   "extreme_launches": [
+    20,
+    15
+   ]
+  },
+  "arrive_1279": {
+   "minimum": 6,
+   "maximum_at_least": 11,
+   "slack": 5,
+   "censored": 9,
+   "extreme_launches": [
+    6,
+    24
+   ]
+  },
+  "maximum_static_range": 7.0,
+  "required_extra": 5,
+  "long_spans": {
+   "10": {
+    "reference_0": {
+     "first": 8,
+     "last": 261,
+     "events": 254,
+     "witness": [
+      [
+       8,
+       1,
+       19
+      ],
+      [
+       19,
+       9,
+       28
+      ]
+     ],
+     "numerator": 90,
+     "denominator": 121,
+     "rate_bound": 0.8624393618641034
+    },
+    "reference_1279": {
+     "first": 10,
+     "last": 263,
+     "events": 254,
+     "witness": [
+      [
+       28,
+       20,
+       38
+      ],
+      [
+       40,
+       29,
+       47
+      ]
+     ],
+     "numerator": 100,
+     "denominator": 144,
+     "rate_bound": 0.8333333333333334
+    },
+    "product": 0.5165289256198347,
+    "required_radar_factor_product": 1.9360000000000002,
+    "necessary_half_width": 0.8737633744535385
+   },
+   "100": {
+    "reference_0": {
+     "first": 8,
+     "last": 261,
+     "events": 254,
+     "witness": [
+      [
+       12,
+       6,
+       23
+      ],
+      [
+       121,
+       111,
+       132
+      ]
+     ],
+     "numerator": 11660,
+     "denominator": 11881,
+     "rate_bound": 0.9906557788398597
+    },
+    "reference_1279": {
+     "first": 10,
+     "last": 263,
+     "events": 254,
+     "witness": [
+      [
+       43,
+       35,
+       53
+      ],
+      [
+       159,
+       148,
+       167
+      ]
+     ],
+     "numerator": 13110,
+     "denominator": 13456,
+     "rate_bound": 0.9870595542391271
+    },
+    "product": 0.9561637346812489,
+    "required_radar_factor_product": 1.0458459819471866,
+    "necessary_half_width": 0.6262213856767893
+   }
+  }
+ },
+ "confirm": {
+  "arrive_0": {
+   "minimum": 9,
+   "maximum_at_least": 12,
+   "slack": 3,
+   "censored": 11,
+   "extreme_launches": [
+    16,
+    31
+   ]
+  },
+  "arrive_1279": {
+   "minimum": 8,
+   "maximum_at_least": 12,
+   "slack": 4,
+   "censored": 10,
+   "extreme_launches": [
+    21,
+    6
+   ]
+  },
+  "maximum_static_range": 8.5,
+  "required_extra": 4,
+  "long_spans": {
+   "10": {
+    "reference_0": {
+     "first": 10,
+     "last": 4507,
+     "events": 4498,
+     "witness": [
+      [
+       29,
+       21,
+       40
+      ],
+      [
+       39,
+       28,
+       50
+      ]
+     ],
+     "numerator": 88,
+     "denominator": 100,
+     "rate_bound": 0.938083151964686
+    },
+    "reference_1279": {
+     "first": 11,
+     "last": 4508,
+     "events": 4498,
+     "witness": [
+      [
+       26,
+       16,
+       38
+      ],
+      [
+       41,
+       30,
+       50
+      ]
+     ],
+     "numerator": 195,
+     "denominator": 225,
+     "rate_bound": 0.9309493362512627
+    },
+    "product": 0.7626666666666667,
+    "required_radar_factor_product": 1.311188811188811,
+    "necessary_half_width": 0.3906414898239283
+   },
+   "100": {
+    "reference_0": {
+     "first": 10,
+     "last": 4507,
+     "events": 4498,
+     "witness": [
+      [
+       2759,
+       2750,
+       2770
+      ],
+      [
+       2859,
+       2849,
+       2868
+      ]
+     ],
+     "numerator": 9900,
+     "denominator": 10000,
+     "rate_bound": 0.99498743710662
+    },
+    "reference_1279": {
+     "first": 11,
+     "last": 4508,
+     "events": 4498,
+     "witness": [
+      [
+       1745,
+       1736,
+       1755
+      ],
+      [
+       1845,
+       1833,
+       1855
+      ]
+     ],
+     "numerator": 9898,
+     "denominator": 10000,
+     "rate_bound": 0.9948869282486327
+    },
+    "product": 0.979902,
+    "required_radar_factor_product": 1.0205102142867348,
+    "necessary_half_width": 0.2531250273419353
+   },
+   "1000": {
+    "reference_0": {
+     "first": 10,
+     "last": 4507,
+     "events": 4498,
+     "witness": [
+      [
+       29,
+       21,
+       40
+      ],
+      [
+       1189,
+       1178,
+       1199
+      ]
+     ],
+     "numerator": 1343280,
+     "denominator": 1345600,
+     "rate_bound": 0.9991375591323577
+    },
+    "reference_1279": {
+     "first": 11,
+     "last": 4508,
+     "events": 4498,
+     "witness": [
+      [
+       26,
+       16,
+       38
+      ],
+      [
+       1182,
+       1171,
+       1191
+      ]
+     ],
+     "numerator": 1334024,
+     "denominator": 1336336,
+     "rate_bound": 0.9991345736154723
+    },
+    "product": 0.9965487412003341,
+    "required_radar_factor_product": 1.0034632112379258,
+    "necessary_half_width": 0.5002158907121235
+   }
+  }
+ }
+}

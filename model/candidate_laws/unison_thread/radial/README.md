@@ -10,7 +10,7 @@ predictions as integrating over the whole ball.
 [Plan](PLAN.md) · [Measurements](project.py) · [Bounds](radius.py) ·
 [All pairs](limits.json) · [Changing the geometry](WARPED.md) ·
 [Moving source](LIGHT.md) · [Light cones and gravity](CONES.md) ·
-[Replay](REPLAY.md)
+[Timing the vacancy](TIME.md) · [Two home clocks](RADAR.md) · [Replay](REPLAY.md)
 
 ## 1 · What was actually recorded?
 

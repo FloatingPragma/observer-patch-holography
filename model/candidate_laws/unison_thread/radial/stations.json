@@ -1,0 +1,92 @@
+{
+ "phase": {
+  "reference_0": {
+   "first": 8,
+   "last": 261,
+   "events": 254,
+   "witness": [
+    [
+     32,
+     23,
+     43
+    ],
+    [
+     34,
+     23,
+     43
+    ]
+   ],
+   "numerator": 1,
+   "denominator": 4,
+   "rate_bound": 0.5
+  },
+  "reference_1279": {
+   "first": 10,
+   "last": 263,
+   "events": 254,
+   "witness": [
+    [
+     30,
+     22,
+     39
+    ],
+    [
+     32,
+     22,
+     39
+    ]
+   ],
+   "numerator": 1,
+   "denominator": 4,
+   "rate_bound": 0.5
+  },
+  "product": 0.0625,
+  "required_radar_factor_product": 16.0,
+  "necessary_half_width": 0.4999999999999982
+ },
+ "confirm": {
+  "reference_0": {
+   "first": 10,
+   "last": 4507,
+   "events": 4498,
+   "witness": [
+    [
+     29,
+     21,
+     40
+    ],
+    [
+     32,
+     21,
+     43
+    ]
+   ],
+   "numerator": 4,
+   "denominator": 9,
+   "rate_bound": 0.6666666666666666
+  },
+  "reference_1279": {
+   "first": 11,
+   "last": 4508,
+   "events": 4498,
+   "witness": [
+    [
+     19,
+     9,
+     29
+    ],
+    [
+     21,
+     10,
+     29
+    ]
+   ],
+   "numerator": 2,
+   "denominator": 4,
+   "rate_bound": 0.7071067811865476
+  },
+  "product": 0.2222222222222222,
+  "required_radar_factor_product": 4.5,
+  "necessary_half_width": 0.3447422023853373
+ }
+}
