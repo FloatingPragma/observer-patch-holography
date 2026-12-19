@@ -39,17 +39,22 @@ def deliver(root, row):
     return info, tape
 
 
-def export(ref, root, target):
+def export(ref, root, target, extended=False):
     selected = select.report()
     if selected != json.loads((HERE / "selection.json").read_bytes()):
         raise ValueError("changed selection")
     s = selected["choice"]
+    pin = rerun.pin()
+    if extended:
+        from . import follow
+
+        s, pin = follow.choice(), follow.pin()
     key = s["key"]
     h = s["horizon"]
     orig, tape = deliver(ref / key, archive.cases()[key])
     raw = (root / "manifest.json").read_bytes()
     manifest = json.loads(raw)
-    if any(manifest[k] != v for k, v in rerun.pin().items()):
+    if any(manifest[k] != v for k, v in pin.items()):
         raise ValueError("wrong experiment")
     target.mkdir(parents=True, exist_ok=False)
     (target / "manifest.json").write_bytes(raw)
@@ -74,7 +79,10 @@ def export(ref, root, target):
         safe, corners = select.compare(info, meters["lab"])
         before, _ = select.compare(orig, tape["lab"])
         if name == "even":
-            if min(appt or h + 1, word or h + 1) < h + 1 or not safe[h - 1, e]:
+            if (
+                min(appt or h + 1, word or h + 1, len(meters["lab"]) + 1) < h + 1
+                or not safe[2, e]
+            ):
                 raise ValueError("appointment changed")
             np.testing.assert_array_equal(before[:h], safe[:h])
             np.savez_compressed(
@@ -100,7 +108,7 @@ def export(ref, root, target):
     (target / "receipts.json").write_text(json.dumps(out, indent=1) + "\n")
 
 
-def predict(info, lab, opening, h):
+def predict(info, lab, opening, h, *, circulation=True):
     layout = reader.layout(info)
     a, b = layout.pair.T
     u = reader.pulses(ports.H[layout.port], opening / np.sqrt(12))
@@ -111,19 +119,19 @@ def predict(info, lab, opening, h):
         gain = lower // 3 % 3 - lower // 27
         loops, force = reader.loops_and_gradient(layout, u)
         means.append(loops)
-        field += gain[:, None, None] * reader.Y - reader.H * force
+        field += gain[:, None, None] * reader.Y - reader.H * force * int(circulation)
         u = u @ reader.drift(field)
     return np.stack(means)
 
 
-def report():
-    audit = json.loads((VIEW / "receipts.json").read_bytes())
-    if any(select.digest(VIEW / k) != v for k, v in audit["hashes"].items()):
+def report(view=VIEW, choice=None):
+    audit = json.loads((view / "receipts.json").read_bytes())
+    if any(select.digest(view / k) != v for k, v in audit["hashes"].items()):
         raise ValueError("changed delivery")
-    s = select.report()["choice"]
+    s = select.report()["choice"] if choice is None else choice
     h = s["horizon"]
     info, tape = archive.inputs(s["key"])
-    with np.load(VIEW / "answers.npz") as f:
+    with np.load(view / "answers.npz") as f:
         opening = tape["lo"][0] - tape["hi"][0]
         changed = opening.copy()
         changed[s["even"]] *= -1
@@ -150,7 +158,7 @@ def report():
     if np.triu(norms, 1).max() > 1e-7:
         raise ArithmeticError("early signal")
     return dict(
-        receipt=select.digest(VIEW / "receipts.json"),
+        receipt=select.digest(view / "receipts.json"),
         error=error,
         response_norm=norms.tolist(),
         external_sigma=float(np.linalg.norm(delta[:, hops > 0]) / np.sqrt(6)),

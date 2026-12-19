@@ -24,7 +24,7 @@ def pin():
 def one(job):
     kernel, root, name, setting = job
     level, seed, edge = setting
-    swap = 1, [edge]
+    swap = None if edge is None else (1, edge if isinstance(edge, list) else [edge])
     with versions.active_reads(law.trigger):
         sample = law._tag(*shuttle.settle(level, seed, kernel, exchange=swap))
         check_replay(
