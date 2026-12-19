@@ -62,6 +62,34 @@ Compare early with later local records through settlement.
 Do the measurements require a change? No emission epoch
 or global time enters the definition.
 
+In a further comparison split each of the 48 histories into
+three equal counts of active reports. Use the same rule on
+the 24 additional histories separately. Use the first,
+central and last blocks of length floor(count/3), rounding
+the middle start down. Retain all preparations, including
+short ones. Compare the raw electric response to the
+oriented loop force across all 480 contacts. Allow an
+unknown multiplier on the transfer in each preparation
+and block. Check again within each report, allowing the
+transfer strength to change every time. Separately measure
+the transfer multiplier from the part orthogonal to every
+loop. Use the same cutoff for these 18 follow-up tests.
+The two sets of histories have already been opened for
+other comparisons. This is a check on the interpretation.
+
+On the same thirds, keep moving hands from reset to
+arrival, age at most 48. Run to settlement even after
+the independent link reconstructions lose precision.
+Use the Collider arithmetic on the disclosed settings.
+Check the overlap through report 24 against the Python
+reader. Use the existing principal-branch interval with
+the supplied ratio of frequencies. Compare the nominal
+angles to the equal mixture of the 24 nearby pairs.
+Repeat with a free doublet phase on every sign. Use risk
+0.001 per hand comparison. Keep the matched Loom signs
+separate. Divide the hand angle by the measured loop
+gain only on the stated calibration.
+
 As a follow-up, test a common positive multiplier between
 zero and two on the predicted impulse gains for the first
 three degrees. Use the same early and late windows, the

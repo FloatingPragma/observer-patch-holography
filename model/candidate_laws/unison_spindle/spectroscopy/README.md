@@ -248,6 +248,13 @@ as an inverse length would require independent evidence
 that duration per report, propagation speed and detector
 gain stay fixed. No expansion rate follows from this test.
 
+The [matched comparison](MATCHED.md) uses all 480 contacts
+and equal counts within each history. It measures the two
+responses even with a free transfer strength. On the same
+blocks a ten percent increase in the hand angle relative
+to the electric gain fails with the calibrated clock and
+survives with a free second phase.
+
 ## Does the frequency need another constant?
 
 As a follow-up take independent classical Gaussian errors

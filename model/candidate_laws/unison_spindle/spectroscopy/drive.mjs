@@ -11,6 +11,7 @@ const { Mesh, central, channels } = await kernel('connection.js');
 const { Loom } = await kernel('loom.js');
 
 const { layout, contrast, current } = JSON.parse(readFileSync(0, 'utf8'));
+const transfersOnly = process.argv[3] === 'transfers';
 const meetings = appointments(layout);
 const { port } = setup(layout, meetings);
 const mesh = new Mesh(layout, meetings);
@@ -25,13 +26,21 @@ for (const flux of current) {
   const loops = new Float64Array(50 * count);
   const gradient = new Float64Array(50 * n);
   mesh.evaluate(links, loops, gradient);
-  const fields = channels(loops, count, new Float64Array(4 * count));
   const next = new Float64Array(50 * n);
   const after = new Float64Array(50 * n);
   mesh.step(links, electric, flux, gradient, next, after);
-  const force = Array.from({ length: count }, (_, i) =>
-    (2 * fields[4 * i + 1] - 3 * fields[4 * i + 3]) / 5);
-  history.push([force, Array.from(central(after, n, new Float64Array(n)))]);
+  if (transfersOnly) {
+    const active = [];
+    for (let e = 0; e < n; e++) {
+      if (flux[e] !== 0) active.push([e, ...links.subarray(50 * e, 50 * (e + 1))]);
+    }
+    history.push(active);
+  } else {
+    const fields = channels(loops, count, new Float64Array(4 * count));
+    const force = Array.from({ length: count }, (_, i) =>
+      (2 * fields[4 * i + 1] - 3 * fields[4 * i + 3]) / 5);
+    history.push([force, Array.from(central(after, n, new Float64Array(n)))]);
+  }
   links = next;
   electric = after;
 }
