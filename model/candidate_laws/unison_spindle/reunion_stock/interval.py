@@ -17,8 +17,11 @@ def product(xs):
     return result
 
 
-def field(m, tape, gain):
-    """Independently form cyclic products and matrix exponentials through cut two."""
+def field(m, tape, gain, *, link_after=None):
+    """Loop traces after two writes, or links after a specified active write."""
+    stop = 2 if link_after is None else link_after
+    if not 0 <= stop <= len(gain):
+        raise ValueError("requested link outside active history")
     unit = iv.eye()
     basis = {j: iv.rays(j) for j in (0, 1, 5)}
     Y = acb_mat(5, 5)
@@ -33,7 +36,9 @@ def field(m, tape, gain):
         phase = acb(0, angle).exp()
         links.append(unit + p * (phase - 1) + q * (phase.conjugate() - 1))
     electric = [acb_mat(5, 5) for _ in links]
-    for t in range(3):
+    for t in range(stop + 1):
+        if t == stop and link_after is not None:
+            return links
         total = [acb_mat(5, 5) for _ in links]
         signal = {}
         for rings, indices, backward in m.rings:
@@ -42,7 +47,7 @@ def field(m, tape, gain):
                     iv.adjoint(links[e]) if flip else links[e]
                     for e, flip in zip(edges, flags, strict=True)
                 ]
-                if t == 2:
+                if t == stop:
                     U = product(turns)
                     signal[int(h)] = sum(U[j, j] for j in range(3)), U[3, 3] + U[4, 4]
                     continue
@@ -53,7 +58,7 @@ def field(m, tape, gain):
                     total[e] = total[e] + loop * (
                         (-6 if flags[j] else 6) * arb(1) / len(edges)
                     )
-        if t == 2:
+        if t == stop:
             return signal
         for e, A in enumerate(total):
             anti = (A - iv.adjoint(A)) / 2

@@ -1,5 +1,15 @@
 # Unison Spindle
 
+**Can the outside read the entropy change?** Four partners
+[estimate the free sign count](outside_survey/README.md) from
+their opening reports. A matched comparison gives a statistical
+ball with first-order entropy balance at one fixed volume.
+The conversion depends on the chosen scale. The
+[returning hands](reunion_clock/README.md) detect the transfer
+phase in pooled L2 records. [On one matched return](outside_survey/CLOCK.md)
+the predicted probabilities distinguish this phase from a common
+time change locally. The link to physical gravity remains open.
+
 **Can the field recover the entropy of a repair?** On four
 complete L3 histories, the [two-visit experiment](reunion_stock/README.md)
 finds changes in transaction entropy invisible to the means and
