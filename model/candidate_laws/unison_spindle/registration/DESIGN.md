@@ -252,3 +252,39 @@ An exchange count is available to the two receivers. Its
 conversion to a physical length is open. An additional
 rotation on one block would change the observed interference.
 A common phase has a different experimental meaning.
+
+## Can both ends time two transfers as their views grow?
+
+Use the same 48 Spindle and Loom validation pairs, through
+label 48 or settlement. This is a follow-up. Count reciprocal
+exchanges before reading signs or meter residuals. Use the
+ordered appointment partners and verify the paths at both
+ends. Keep the first and last exchange of a retained load
+with the same sign on the same directed contact. Both hands
+must cross exactly once at each endpoint event. Require the
+distinct origins in each station's active ancestry to at
+least double between these events. Use disjoint stations per
+settlement, giving priority to longer intervals then higher
+source, destination and load. A count of histories is a
+selection criterion. It has no assigned physical length.
+
+Assign every reset interval after the first event through
+the second to the home doing the free turns. Read the sign
+where its hand arrives. Verify coverage of every label
+independently at both stations. Allow the source and the
+destination two unrelated constant turns each. Test each
+pair over a full period using the frozen all-age forecast,
+without identifying a number of windings. Compare the
+receiver and emitter periods only on specified branches.
+
+As a second instrument use each station's two other electric
+contacts. Omit a reused meter at both ends. Test equal noise
+variance per report between the stations and between earlier
+and later parts of the same interval. Divide each interval
+into equal halves, leaving out the middle report when odd.
+Contrast a stable variance with a rate that grows as the cube
+root of the distinct origin count. Use a free common scale.
+Also compare the same alternatives for both hand frequencies
+at their frozen calibration at full coverage. Each comparison
+uses risk 0.001. Keep the matched Loom control separate.
+No clock is a distance without a tested propagation rule.
