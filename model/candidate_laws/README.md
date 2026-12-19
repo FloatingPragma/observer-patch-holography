@@ -6,6 +6,8 @@
 
 **[Unison Thread](unison_thread/README.md)** delays a sharp read while a vacancy or a double is moving. On [two L3 spheres](unison_thread/RESULTS.md) the release signs favour retained phase over a specified phase loss. Only the first comparison clears its threshold, and that model underpredicts the number of positive signs there. [A matched run](unison_thread/SOURCE.md) leaves every contact, electric reading and loop report unchanged. A reciprocal effect on another body remains open.
 
+On Thread's longer L3 history, [the next opening meters](unison_thread/radial/LIGHT.md) distinguish one moving vacancy from the remaining doubles. [Two depth profiles](unison_thread/radial/CONES.md) predict the same eight meter components and different light focusing. Both fail the remaining angular Einstein equations without distortion or extra stress. [A controlled repair](unison_thread/payment/README.md) also rules out pricing a lost pair from the first electric comparison alone. No physical range, particle mass or gravitational response has been inferred.
+
 ## Unison Spindle, the reference law
 
 Spindle is a fixed local repair law on the subdivided icosahedron. Every home compares loads with its three neighbours, keeps a journal of what it has heard, and carries a small quantum hand that it reads whenever its load changes. Observers inside the sphere use those journals to agree on one history, to read a field on the screen and to time their own clocks. The law is Loom with one change: the free turn of the hand.

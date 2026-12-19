@@ -13,6 +13,31 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## What can observer 0 infer about a moving source?
+
+On the longer L3 history, the [next opening meters](radial/LIGHT.md)
+distinguish the last vacancy's motion from the response of the two
+doubles over 3,630 closes. The shorter history is inconclusive.
+These predictions use the signed load changes. They avoid the late
+numerical drift in the separate hand test.
+
+* [Depth](radial/README.md). One fixed detector layer fails on the
+  longer history within the specified harmonic model. Integrating
+  through the whole ball gives the same signal as the surface.
+* [Gravity](radial/CONES.md). Two profiles match the same conditional
+  means under the radial Einstein constraints. Their predicted
+  focusing differs. Both need a change of image shape or another
+  stress to satisfy the angular equations.
+* [Weighing a lost pair](payment/README.md) and
+  [testing the entropy balance](entropy/README.md). The immediate
+  electric response alone fails both proposed source tests.
+* [Bearings](bearings/README.md). A common spatial rotation of the
+  two internal blocks fails a corner identity and a hand test.
+
+[Replay the radial and optical comparisons](radial/REPLAY.md).
+The clock and angular calibrations, source identity, independent
+range and optical response remain separate obligations.
+
 ## 1 · Let the moving hand finish its trip
 
 A home can hold zero, one or two units. Call zero a vacancy

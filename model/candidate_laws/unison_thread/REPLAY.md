@@ -2,6 +2,8 @@
 
 [Law](law.py) · [Runner](run.py) · [Results](RESULTS.md) · [Matched control](SOURCE.md)
 
+[Depth and optical tests](radial/REPLAY.md) · [Bearing tests](bearings/README.md) · [Pair controls](payment/README.md) · [Entropy tests](entropy/README.md)
+
 ## 1 · Complete repairs
 
 Each start runs from its random opening through consent. A second

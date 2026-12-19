@@ -1,0 +1,168 @@
+{
+ "phase": {
+  "first": 161,
+  "last": 271,
+  "cuts": 111,
+  "doubles": 7,
+  "contacts": 348,
+  "moves": 170,
+  "visited": 66,
+  "writes_with_moves": 96,
+  "dipole": {
+   "vacancy": {
+    "value": 7.766265407495936,
+    "error": 16.672565033893683,
+    "lower": 0.0,
+    "norm2": 19.12666022179462,
+    "gain": 0.40604398872764846,
+    "se": 0.8716924356137973,
+    "static_excluded": false,
+    "unit_inside": true,
+    "power_floor": 0.0
+   },
+   "plane": {
+    "design": [
+     3.940121701756054,
+     1.5375534119686294,
+     1.1126682805262438
+    ],
+    "observed": [
+     1.1526955375394332,
+     0.5213504148693984,
+     0.0703874478829728
+    ],
+    "excludes": false
+   },
+   "positive": {
+    "value": 46.223439296250234,
+    "error": 29.676673872305116,
+    "lower": 0.0,
+    "norm2": 60.59890138811882,
+    "gain": 0.7627768530027003,
+    "se": 0.48972296844516067,
+    "static_excluded": false,
+    "unit_inside": true,
+    "power_floor": 0.0
+   }
+  },
+  "quadrupole": {
+   "vacancy": {
+    "value": 79.39467406607486,
+    "error": 36.53953685169127,
+    "lower": 0.0,
+    "norm2": 51.135726395750815,
+    "gain": 1.5526263077133535,
+    "se": 0.7145598474323729,
+    "static_excluded": false,
+    "unit_inside": true,
+    "power_floor": 0.0
+   },
+   "positive": {
+    "value": 231.52827988311174,
+    "error": 64.0887487237038,
+    "lower": 0.0,
+    "norm2": 157.31203095138898,
+    "gain": 1.471777323596161,
+    "se": 0.40739890227154896,
+    "static_excluded": false,
+    "unit_inside": true,
+    "power_floor": 0.0
+   }
+  },
+  "optical": {
+   "value": 33.01659137992658,
+   "error": 8.934395453540617,
+   "lower": 0.0,
+   "norm2": 46.057748383240586,
+   "gain": 0.7168520507168474,
+   "se": 0.19398246260756527,
+   "static_excluded": false,
+   "unit_inside": true,
+   "power_floor": 0.0,
+   "sky_average_floor": 0.0
+  }
+ },
+ "confirm": {
+  "first": 888,
+  "last": 4517,
+  "cuts": 3630,
+  "doubles": 2,
+  "contacts": 11417,
+  "moves": 5716,
+  "visited": 937,
+  "writes_with_moves": 3161,
+  "dipole": {
+   "vacancy": {
+    "value": 2711.00394449846,
+    "error": 199.81879777709784,
+    "lower": 1711.9099556129709,
+    "norm2": 2747.305692116419,
+    "gain": 0.9867864185182853,
+    "se": 0.07273264069247609,
+    "static_excluded": true,
+    "unit_inside": true,
+    "power_floor": 1066.7308354277657
+   },
+   "plane": {
+    "design": [
+     33.38873132416674,
+     29.45636757691811,
+     27.65539227442839
+    ],
+    "observed": [
+     9.600955901555624,
+     8.208850765692697,
+     5.723991848157704
+    ],
+    "excludes": true
+   },
+   "positive": {
+    "value": 4296.202514710675,
+    "error": 258.0768853792864,
+    "lower": 3005.818087814243,
+    "norm2": 4582.817049348299,
+    "gain": 0.9374588748467753,
+    "se": 0.05631402750759738,
+    "static_excluded": true,
+    "unit_inside": true,
+    "power_floor": 1971.4822301964005
+   }
+  },
+  "quadrupole": {
+   "vacancy": {
+    "value": 3879.575234789308,
+    "error": 300.1087355831261,
+    "lower": 2379.031556873678,
+    "norm2": 3449.495853537329,
+    "gain": 1.1246789094733796,
+    "se": 0.08700075266806766,
+    "static_excluded": true,
+    "unit_inside": true,
+    "power_floor": 1640.7589366419709
+   },
+   "positive": {
+    "value": 5812.246599535401,
+    "error": 406.9730096057716,
+    "lower": 3777.3815515065435,
+    "norm2": 6343.509122305233,
+    "gain": 0.9162510035806852,
+    "se": 0.0641558168766182,
+    "static_excluded": true,
+    "unit_inside": true,
+    "power_floor": 2249.3246420171877
+   }
+  },
+  "optical": {
+   "value": 1835.943416042963,
+   "error": 57.35042741150805,
+   "lower": 1549.1912789854227,
+   "norm2": 1897.3154239660007,
+   "gain": 0.967653239336056,
+   "se": 0.030227144462688853,
+   "static_excluded": true,
+   "unit_inside": true,
+   "power_floor": 1264.9418165102616,
+   "sky_average_floor": 0.0277302676062327
+  }
+ }
+}

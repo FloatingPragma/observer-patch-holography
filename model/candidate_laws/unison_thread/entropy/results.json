@@ -1,0 +1,204 @@
+{
+ "plan": "4a6a74949a9ae22094c0a951b93183887142589b232455034ec64fbfb59043b4",
+ "phase_manifest": "714ea93a2db0c634e094a4f63755c858c98cccd6345f6371693028b787afee9f",
+ "confirm_hashes": "f9672d9152f563a78df9ef614ac612cb1b8396c4702977d32ef96b0c4e22e373",
+ "per_test": 0.0008333333333333334,
+ "cases": {
+  "1503001": {
+   "labels": 271,
+   "records": "5a3025685b3c9058cc4d451ecf5db5b346a649a896de45619fefd48ee98986be",
+   "rows_sha256": "ebf155bcedc37b7fd91c3b25db5610cfdf6c33a244e8656aa7863d6981e6d9c8",
+   "calibration": {
+    "df": 346609,
+    "statistic": 346686.4721510687,
+    "limits": [
+     343833.6692969176,
+     349397.88466613885
+    ],
+    "reject": false
+   },
+   "omission": {
+    "df": 346609,
+    "statistic": 380908.60338400886,
+    "limits": [
+     0.0,
+     349232.5932799426
+    ],
+    "reject": true
+   },
+   "last_sample": {
+    "count": 2874,
+    "plus": 1430,
+    "first": [
+     [
+      2,
+      7,
+      1,
+      -1,
+      0
+     ]
+    ]
+   },
+   "plus_exposed_sample": {
+    "count": 1595,
+    "plus": 808,
+    "first": [
+     [
+      2,
+      4,
+      1,
+      -1,
+      1
+     ]
+    ]
+   },
+   "minus_exposed_sample": {
+    "count": 1648,
+    "plus": 783,
+    "first": [
+     [
+      2,
+      45,
+      1,
+      -1,
+      -1
+     ]
+    ]
+   },
+   "last": {
+    "df": 2874,
+    "statistic": 3495.151869712065,
+    "limits": [
+     0.0,
+     3118.2984236220354
+    ],
+    "reject": true,
+    "rms_cost_lower": 0.10058249623487144
+   },
+   "child": {
+    "df": 3242,
+    "statistic": 3754.2771483166653,
+    "limits": [
+     0.0,
+     3501.0987005716456
+    ],
+    "reject": true,
+    "rms_cost_lower": 0.07772008838399432
+   },
+   "beta": -0.128116191311296,
+   "interval": [
+    -0.22974711749034757,
+    -0.026485265132244445
+   ],
+   "groups": 1980,
+   "offsets": {
+    "df": 4136,
+    "statistic": 4485.614866015686,
+    "limits": [
+     0.0,
+     4427.880438074256
+    ],
+    "reject": true,
+    "rms_cost_lower": 0.027111138455822338
+   }
+  },
+  "1513001": {
+   "labels": 21,
+   "records": "a2db93ecdc07970444aed108c245bb30bc638c227cad64638c9c96e744cc908b",
+   "rows_sha256": "008613f4ec077ba43668f35eff56b64f6e257d9d7a1ffdf17355be14f9c5d33a",
+   "calibration": {
+    "df": 26859,
+    "statistic": 26718.75898900961,
+    "limits": [
+     26091.310847968467,
+     27640.24296712914
+    ],
+    "reject": false
+   },
+   "omission": {
+    "df": 26859,
+    "statistic": 28690.16381399197,
+    "limits": [
+     0.0,
+     27593.612194840396
+    ],
+    "reject": true
+   },
+   "last_sample": {
+    "count": 868,
+    "plus": 460,
+    "first": [
+     [
+      2,
+      3,
+      3,
+      -1,
+      0
+     ]
+    ]
+   },
+   "plus_exposed_sample": {
+    "count": 398,
+    "plus": 187,
+    "first": [
+     [
+      2,
+      32,
+      3,
+      -1,
+      1
+     ]
+    ]
+   },
+   "minus_exposed_sample": {
+    "count": 481,
+    "plus": 225,
+    "first": [
+     [
+      2,
+      2,
+      3,
+      -1,
+      -1
+     ]
+    ]
+   },
+   "last": {
+    "df": 868,
+    "statistic": 1044.6246029865101,
+    "limits": [
+     0.0,
+     1004.9403284642718
+    ],
+    "reject": true,
+    "rms_cost_lower": 0.05744958940423854
+   },
+   "child": {
+    "df": 878,
+    "statistic": 1103.1447775946792,
+    "limits": [
+     0.0,
+     1015.6926304151501
+    ],
+    "reject": true,
+    "rms_cost_lower": 0.08491595739135259
+   },
+   "beta": -0.13117833496586934,
+   "interval": [
+    -0.32638961993774607,
+    0.06403295000600742
+   ],
+   "groups": 1069,
+   "offsets": {
+    "df": 677,
+    "statistic": 829.2415580851733,
+    "limits": [
+     0.0,
+     798.6362313625219
+    ],
+    "reject": true,
+    "rms_cost_lower": 0.035235929877299246
+   }
+  }
+ }
+}
