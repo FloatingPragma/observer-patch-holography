@@ -1,0 +1,150 @@
+"""Use shipped deliveries, analytic controls and deliberate detector changes."""
+
+import numpy as np
+import pytest
+from scipy.integrate import quad
+from scipy.stats import norm
+
+from model.candidate_laws.chime import sphere
+from model.candidate_laws.unison_dwell.read import receive
+from model.candidate_laws.unison_loom import law as loom
+from model.candidate_laws.unison_spindle import clock, overlap_clock
+from model.candidate_laws.unison_spindle.balanced_source import (
+    calibration, exposure, measure, panel, predict,
+)
+
+
+@pytest.fixture(scope='module')
+def archive():
+    key = 'L2-6093'
+    info, tape, spindle, _ = receive(clock.HERE/'records'/key)
+    other, _, alt, _ = receive(loom.HERE/'records'/key)
+    assert info == other
+    return info, tape, spindle, alt
+
+
+def test_select_before_answers(archive):
+    info, tape, h, alt = archive
+    peers = info['partners']
+    start = info['initial_loads']
+    choices = []
+    code = sphere._codes(info)
+    for i, v in enumerate(peers):
+        a = v[0]
+        if peers[a][0] != i or start[i] != 1 or start[a] != 1:
+            continue
+        def triggered(j):
+            return any(w//27 != w//3 % 3 for w in code[j, 1:3])
+        if triggered(i) and triggered(a):
+            choices.append((any(start[x] != 1 for x in v), i, a))
+    assert panel.choose(info) == (min(choices) if choices else None)
+    assert panel.choose(dict(info, initial_loads=[1]*len(peers))) is None
+    if choices:
+        _, a, b = min(choices)
+        assert measure.match(archive, archive, (a, b), '11') == 0
+    broken = dict(info, passes=info['passes']+1)
+    with pytest.raises(ValueError, match='changed passes'):
+        measure.match(archive, (broken, tape, h, alt), (0, 1), '02')
+
+
+def test_direct_clocks_and_withholding(archive):
+    info, tape, h, alt = archive
+    # Deliberately omit the withheld electric, loop and hand answers.
+    f = predict.forecast(info, {k: tape[k] for k in ('lo', 'hi')})
+    n = len(f.ask)
+    np.testing.assert_array_equal(f.ask, h[:n] != 0)
+    np.testing.assert_array_equal(f.ask, alt[:n] != 0)
+    assert f.moving.any() and (f.ask & ~f.moving).any()
+    assert max(f.errors.values()) < 1.e-8
+    np.testing.assert_allclose(predict.restore(info, f, f), f.hands[0], atol=1.e-10)
+    direct = overlap_clock.periods(f.power)
+    assert np.max(abs(f.hands[0]-f.hands[2])) > .001
+    for name, result in calibration.rates(f.power).items():
+        np.testing.assert_allclose(result, direct[name], rtol=2.e-14)
+    for i in [0., .1, 1., 10., 50.]:
+        expected = quad(lambda s: np.exp(-i*s*s/(24*(1+s*s))), 0., 1.)[0]
+        np.testing.assert_allclose(calibration.rates(i)['integrated'], expected)
+
+
+def test_age_one_uses_departure_power(archive):
+    info, tape, h, alt = archive
+    data, (n, used), errors = exposure.sample(*archive)
+    f = predict.forecast(info, tape)
+    grid = f.grid
+    assert used < n == int(f.ask.sum())
+    assert max(errors) < 1.e-7
+    # Trace the arriving word backwards rather than forwarding an address.
+    words = sphere._codes(info).reshape(grid.n, -1, 3).astype(int)
+    start, chosen = [], []
+    for t, active in enumerate(f.ask):
+        before = np.arange(grid.n)
+        for edges in grid.visits[::-1]:
+            i, j = grid.pair[edges].T
+            code = words[j, t, grid.slot[edges, 1]]
+            move = (code//27 != code//3 % 3) & (abs(code//27-code//9 % 3) == 1)
+            i, j = i[move], j[move]
+            before[i], before[j] = before[j], before[i]
+        for end in np.flatnonzero(active):
+            src = np.flatnonzero(before == end).item()
+            keep = t == 0 or f.ask[t-1, src]
+            chosen.append(keep)
+            if keep:
+                start.append(src)
+    np.testing.assert_array_equal(start, data['source'])
+    for j, signs in enumerate((h, alt)):
+        np.testing.assert_array_equal(data['signs'][:, j], signs[:len(f.ask)][f.ask][chosen] > 0)
+        for k, power in enumerate(('previous', 'now'), start=1):
+            z = calibration.columns(data['matrix'], predict.ANGLES[j], np.exp(-data[power]/48))
+            q = data['base']+z.real.sum(axis=1)
+            np.testing.assert_allclose(q, f.hands[k, j, chosen], rtol=0., atol=1.e-8)
+
+
+def test_expected_factor_under_arbitrary_offsets(archive):
+    data, _, _ = exposure.sample(*archive)
+    base, x = data['base'], data['matrix']
+    angles = predict.ANGLES[0]
+    target = base+calibration.columns(x, angles, 1.).real.sum(axis=1)
+    z = calibration.columns(x, angles, np.exp(-data['now']/48))
+    q, w, penalty = calibration.witness(target, base, z)
+    assert min((1+w*(1-q)).min(), (1-w*q).min()) > 0.
+    assert abs(w@z).max() < 1.e-9 and abs(w).max() > .001
+    for a in np.linspace(-np.pi, np.pi, 9):
+        for b in np.linspace(-np.pi, np.pi, 11):
+            p = base+(z@np.exp(-1j*np.array([a, b, a-b]))).real
+            expected = p*(1+w*(1-q))+(1-p)*(1-w*q)
+            assert np.log(expected).sum() <= penalty
+    # A uniform shift fits the nuisance angles exactly.
+    _, w, _ = calibration.witness(target, base, calibration.columns(x, angles, .85))
+    assert abs(w).max() < 1.e-10
+
+
+def test_gain_change_bound(archive):
+    data, _, _ = exposure.sample(*archive)
+    x, base = data['matrix'], data['base']
+    u, v = angles = predict.ANGLES[0]
+    target = base+calibration.columns(x, angles, 1.).real.sum(axis=1)
+    change = np.exp(-data['previous']/48)-1
+    z = calibration.columns(x, angles, 1+change)
+    _, w, _ = calibration.witness(target, base, z)
+    shift = np.multiply.outer(change, [u, v, u-v])
+    a, b = calibration.sensitivity(w, z, shift)
+    for delta in np.linspace(-1, 1, 21):
+        trial = calibration.columns(x, angles, 1+(1+delta)*change)
+        assert abs(w@(trial-z)).sum() <= a*abs(delta)+b*delta**2+1.e-12
+    n = len(base)
+    row = calibration.evidence(target, base, z, [np.arange(n)], data['signs'][:, 0], shift)
+    assert row['groups'] == 1 and 0 <= row['excluded_percent'] <= 100
+
+
+def test_gaussian_and_rotation(archive):
+    true, other, seen = (np.array(x) for x in ([1., 2.], [2., 1.], [4., 1.]))
+    score = measure.gaussian(true, other, seen)
+    independent = (norm.logpdf(seen, true, np.sqrt(3))-norm.logpdf(seen, other, np.sqrt(3))).sum()
+    assert score['expected'] == pytest.approx(1/3)
+    assert score['log_gain'] == pytest.approx(independent)
+    grid = predict.reader.layout(archive[0])
+    for edge in range(len(grid.pair)):
+        phase = predict.rotation(grid, edge, 1)
+        assert np.count_nonzero(phase[:, 1] != 1.) == 2
+        np.testing.assert_allclose(abs(phase), 1.)
+        np.testing.assert_allclose(phase, predict.rotation(grid, edge, -1).conj())
