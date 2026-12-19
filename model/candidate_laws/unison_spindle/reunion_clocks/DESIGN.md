@@ -101,3 +101,39 @@ An interpretation as elapsed duration would require the same
 force calibration per unit time in each comparison. Test the
 consequences of dropping that condition. Neither a conversion
 to seconds nor a particle species is supplied.
+
+## Can the field and the arriving hand both refute stopping during a wait?
+
+### 2a · Fresh check with no forecast of the field
+
+The opening guide on 288 starts leaves stopping on the quiet
+reports open. On 288 new paired starts, seeds 930093 to
+1217093 by thousands, repeat the contact analysis, including
+the two original guides. Add an independent calculation on
+the same six groups, using the electric and loop readings
+alone. Test a common rate b by projecting the residual
+X − bY on Y + b V_Y V_X⁻¹ X. Here X is the measured fall
+in the averaged electric level, Y the measured loop force
+and V the two noise covariances. Centre the projection by
+contact. Under the null these two vectors are independent
+before and after centring. Keep the entire nonnegative
+range. Use risk 0.001 across the six new field comparisons,
+separate from the two original guides.
+
+### 2b · Two readings of the wait
+
+On the traveller use the signs that end waits with at least
+one retained quiet contact reading. Test a hand that stops
+on all quiet reports, allowing a joint distribution of the
+two terminal angles per charge and number of crossings.
+Also let that distribution depend on the length of the
+wait. Compare with stopping at the fixed terminal calibration.
+Use the earlier Spindle unit-load forecast on both laws.
+Compare the two charges together and separately. Use the
+same hand alternatives on the complete traveller sample
+including immediate moves. Keep joint risk 0.001 across
+these 36 tests. Use the conditional independent sign law.
+
+This tests the two responses on the same recorded journeys.
+Their relative calibration to a physical clock is a further
+question even if both reject stopping.
