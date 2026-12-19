@@ -1,0 +1,130 @@
+{
+ "plan": "c537c27f8eab0e43db3a585566170838cc5d4bad7bcd0bcd5c898b58efc80ea7",
+ "kernel": "58d981a28455cb991acc2d999dd9b5616986d671506c8997127ec7b98f4688a2",
+ "collider": "1510d6f5e11f963990f80451bf813f30eab4ccac",
+ "numpy": "2.3.5",
+ "selection": "1906857526638d0239c959af8d21bc1e4438929f57fe7c922ba42ecaafdd4416",
+ "reader": "6565f09928f18f41809fcfbfa1a60b31f969275456c44ad16b0be9fb047b0fe4",
+ "cases": {
+  "L3-1713001": {
+   "home": 2,
+   "initial_prefix": [
+    1,
+    1,
+    0
+   ],
+   "writes": 217,
+   "strict": 162,
+   "seals": [
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 217,
+     "last_receipt": 264,
+     "seal": 265,
+     "active_sha256": "ff57dcfc5f9e5e82dde2845107ebb9d58c6364bfa962f9fa24ed037ccefdf29c",
+     "local_sha256": "7a9c4bbb22ac1ebbf606c032775abee45e3aad05add2eb08e5b0b3f237abd716"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 217,
+     "last_receipt": 260,
+     "seal": 261,
+     "active_sha256": "ff57dcfc5f9e5e82dde2845107ebb9d58c6364bfa962f9fa24ed037ccefdf29c",
+     "local_sha256": "944dd77c7cdb33f882ac5a9f8544bf5ab93bb929904287fed73d1fecf2b2bdde"
+    },
+    {
+     "receiver": 2,
+     "first": 0,
+     "last_repair": 217,
+     "last_receipt": 262,
+     "seal": 263,
+     "active_sha256": "ff57dcfc5f9e5e82dde2845107ebb9d58c6364bfa962f9fa24ed037ccefdf29c",
+     "local_sha256": "9fced1ba6c8329fae0fde1cf449bb1a6ffba7316ab05e528f395ddce3d8397ec"
+    }
+   ],
+   "full": "c8e7610bc8ddecc775145220e62a9dc078c07ca6a9a2376fdf0774ed7137597b",
+   "file": "459c225e04b9ee903a09d4bca5d88e3d9941e544227558daab80e1316fd9b142"
+  },
+  "L3-1713002": {
+   "home": 1,
+   "initial_prefix": [
+    1,
+    0
+   ],
+   "writes": 185,
+   "strict": 167,
+   "seals": [
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 185,
+     "last_receipt": 232,
+     "seal": 233,
+     "active_sha256": "e9e7f5188408111e9cb3a00d48f46e1ee2fba2d956c7efd5f5a679d0e7181bb8",
+     "local_sha256": "f8d1cfecff5556e79e83bf320ecdfdad04182586dd06ebf39a0d34a0ad63423a"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 185,
+     "last_receipt": 228,
+     "seal": 229,
+     "active_sha256": "e9e7f5188408111e9cb3a00d48f46e1ee2fba2d956c7efd5f5a679d0e7181bb8",
+     "local_sha256": "78d8a40eff63227e44b2389e6a4acbc5fed04212ba69a20e92c45b874d420df3"
+    },
+    {
+     "receiver": 1,
+     "first": 0,
+     "last_repair": 185,
+     "last_receipt": 230,
+     "seal": 231,
+     "active_sha256": "e9e7f5188408111e9cb3a00d48f46e1ee2fba2d956c7efd5f5a679d0e7181bb8",
+     "local_sha256": "8c8ebe5fbbd19d26036794dcb17869f841d018a470c72678ad40c461bbdcc5cf"
+    }
+   ],
+   "full": "11acfcd9e5d64f7c2f77fe50e54b8265dbbc1516a0024e4d6cb8485ba103f2f5",
+   "file": "2356e1c3662ad087ded749a35aec8edf58aa2f3982fd53a27bcc494c836f0320"
+  },
+  "L3-1713003": {
+   "home": 0,
+   "initial_prefix": [
+    2
+   ],
+   "writes": 113,
+   "strict": 153,
+   "seals": [
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 113,
+     "last_receipt": 160,
+     "seal": 161,
+     "active_sha256": "f1ba9812c60ef8f74c03dcd77e91c23f71fd642771cc8cc326385a85cc10b6ec",
+     "local_sha256": "2ca6b64d7ee1c695367ec73fbe6afff43b5251744f0c5928844b030f35d91231"
+    },
+    {
+     "receiver": 1279,
+     "first": 0,
+     "last_repair": 113,
+     "last_receipt": 156,
+     "seal": 157,
+     "active_sha256": "f1ba9812c60ef8f74c03dcd77e91c23f71fd642771cc8cc326385a85cc10b6ec",
+     "local_sha256": "a55764f4437e817d002ae6cc180e7d1d20cdcef78211bee89ae3e59246ab6daa"
+    },
+    {
+     "receiver": 0,
+     "first": 0,
+     "last_repair": 113,
+     "last_receipt": 160,
+     "seal": 161,
+     "active_sha256": "f1ba9812c60ef8f74c03dcd77e91c23f71fd642771cc8cc326385a85cc10b6ec",
+     "local_sha256": "2ca6b64d7ee1c695367ec73fbe6afff43b5251744f0c5928844b030f35d91231"
+    }
+   ],
+   "full": "1d77eac60838a11a0c0ce9f2a065cc4a718bb3332b67f9cddeae317247747901",
+   "file": "e00917bb02a1a5e7a38a0aa0f1361341f6d7e6c908b95bed8641f83c62869233"
+  }
+ }
+}

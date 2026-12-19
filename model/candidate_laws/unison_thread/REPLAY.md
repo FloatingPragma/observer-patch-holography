@@ -54,6 +54,10 @@
   settlements on one opening. [Five targets](ordinal/REPLAY.md)
   use the original L3 histories below.
 
+[Local forecasts and four stations](local_signal/REPLAY.md) give
+the full execution and independent reader checks for the later
+measurements.
+
 ## 1 · Complete repairs
 
 Each start runs from its random opening through consent. A second

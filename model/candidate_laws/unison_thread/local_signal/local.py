@@ -49,8 +49,8 @@ def plane(o, curr, predictors):
     )
 
 
-def collect(word, lab, rate, lo, hi):
-    _, _, partners, m = source.chart()
+def collect(word, lab, rate, lo, hi, home=0):
+    _, _, partners, m = source.chart(home)
     n = len(word)
     if (
         word.shape != (n, 3)
@@ -76,12 +76,20 @@ def collect(word, lab, rate, lo, hi):
     return (lo + hi) / 2, g, x
 
 
-def test_history(**data):
-    opening, current, loop = collect(**data)
-    _, _, _, m = source.chart()
+def axes(home):
+    _, _, _, m = source.chart(home)
     eig, basis = np.linalg.eigh(39 / 25 * (m @ m.T))
     if eig[1] <= 0 or abs(eig[0]) > 1e-14:
         raise ValueError("loop covariance")
+    if abs(eig[1] - eig[2]) < 1e-12:
+        basis[:, 1] = np.array([1.0, -1.0, 0.0]) / np.sqrt(2.0)
+        basis[:, 2] = np.array([1.0, 1.0, -2.0]) / np.sqrt(6.0)
+    return eig, basis
+
+
+def test_history(home=0, **data):
+    opening, current, loop = collect(home=home, **data)
+    eig, basis = axes(home)
     y = opening.sum(1)
     charge = current.sum(1)
     norm = np.linalg.norm(charge)

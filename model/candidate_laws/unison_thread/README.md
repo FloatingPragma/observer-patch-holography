@@ -13,6 +13,16 @@ late times. Reliable calibration across openings remains open.
 · [Measuring the exchange current](EXCHANGE.md)
 · [Why the transfer needs a separate check](TRANSFER.md)
 
+## What can a single home predict?
+
+[Observer 3 on L3-1513001](local_signal/FIELD.md) can predict
+three local opening readings from earlier transfers and loop
+reports. Two independent loop responses are resolved in that
+history. The charge comparison depends on a calibrated meter zero.
+Three fresh shorter histories fail the combined test. On new
+small spheres a [prepared reply](local_signal/README.md) changes
+what home 8 records. That response uses an external choice.
+
 ## Can both receivers use one spacetime?
 
 On a [fresh random sphere](clock_past/fresh/README.md) receivers
@@ -42,7 +52,9 @@ from a single fresh set of local field readings. [First response
 times](signal_clock/FRONT.md) obey a different rule from contact
 opportunities. A [seven-station test](signal_clock/CORNER.md)
 excludes exact smooth stationary travel for those times. It leaves
-a fit with sub-tick error open.
+a fit with sub-tick error open. A [four-station follow-up](signal_clock/TETRA.md)
+rules out exact stationary reciprocal travel even with different
+constant clock rates. Variable rates permit a flat plane.
 
 ## Can field readings identify a path?
 

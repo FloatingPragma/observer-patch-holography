@@ -15,9 +15,13 @@ PINS = {
 }
 
 
+def orientation(pairs, home):
+    return np.where(pairs[:, 0] == home, 1, -1)
+
+
 @lru_cache(None)
-def chart():
-    """Home zero is the lower endpoint of all its seams."""
+def chart(home=0):
+    """Orient incoming gains to the observer, positive when the home gains."""
     sphere = s.reader.sphere
     faces = sphere.sphere(3).tolist()
     mesh = s.reader.layout(
@@ -25,8 +29,9 @@ def chart():
             faces=faces, level=3, partners=[sorted(a) for a in sphere.adjacency(faces)]
         )
     )
-    edges = np.flatnonzero(mesh.pair[:, 0] == 0)
-    corners = faces[0]
+    edges = np.flatnonzero(np.any(mesh.pair == home, axis=1))
+    signs = orientation(mesh.pair[edges], home)
+    corners = faces[home]
     mat = np.zeros((3, 3))
     for corner, ids, negative in mesh.rings:
         for v, idx, rev in zip(corner, ids, negative, strict=True):
@@ -35,10 +40,11 @@ def chart():
                     loc = np.flatnonzero(idx == edge)
                     if len(loc):
                         mat[j, corners.index(v)] = (2 if rev[loc[0]] else -2) / len(idx)
+    mat *= signs[:, None]
     np.testing.assert_allclose(mat.sum(0), 0, atol=1e-15)
     if np.linalg.matrix_rank(mat) != 2:
         raise ValueError("bad orientation")
-    return edges, corners, mesh.pair[edges, 1], mat
+    return edges, corners, mesh.pair[edges].sum(axis=1) - home, mat
 
 
 def export(root, key, view):

@@ -21,6 +21,12 @@ clock offsets and curvature. A discrepancy below 0.081 tick removes the
 contradiction on those comparisons. Neither test identifies the physical
 dimension, expansion or gravity seen by a single observer.
 
+[Four stations](TETRA.md) extend the comparison by three full
+settlements. Eight of nine new times match. Clock drift and
+detector delays remain possible. The [surface control](SURFACE.md)
+and [single-observer tests](../local_signal/README.md) show which
+assumptions enter a distance reading.
+
 ## 1 · 2a · 2b. One background, sixteen new settlements
 
 Take the [ordinary L3-1663001 settlement](../clock_past/fresh/README.md)
