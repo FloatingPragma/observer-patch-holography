@@ -104,6 +104,15 @@ on the full check. Neither angular prescription extends unchanged
 to this band. None of these tests establishes a field for every
 measurement or convergence of the whole driven experiment.
 
+**[A finite-spacing test](spectroscopy/README.md)** uses the
+earlier two numerical subdivisions to predict the response
+without an added gap. It gives third-band Z of −0.88 on
+the full eight checks. The independent 48 preparations
+give Z of 1.68 at degree three and −1.22 at degree four
+through report 24 or settlement. The classical alternative
+also survives. Use the same supplied polarization when
+comparing the different dispersions.
+
 ## 2a · A check using measured forces alone
 
 [Two readings](flat_inbox.py) · [Scores and the first radial estimates](flat_inbox.json)

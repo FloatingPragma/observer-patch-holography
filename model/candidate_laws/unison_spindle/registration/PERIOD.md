@@ -207,6 +207,12 @@ source, measured response delays and an independent relation
 from the meter variance to physical duration. These records
 do not select a sign for a change in physical range.
 
+A [separate test of the earliest reliable decision](../signal_time/README.md)
+fixes the risk for each of the four words. On one contact
+changing the allowed risk alone reverses the sign with the
+same reader. That test uses different marks and keeps the
+two comparisons here intact.
+
 ## Replay
 
 Use the [original records](PREFIX.md#replay) and the [separate
