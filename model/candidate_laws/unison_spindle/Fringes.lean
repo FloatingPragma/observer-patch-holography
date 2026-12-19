@@ -474,3 +474,48 @@ theorem weighted {ι : Type} (s : Finset ι) (a b c d w : ι → ℝ) (e : ℝ)
 assert_no_sorry ordered
 assert_no_sorry weighted
 end Spindle.Spread
+
+namespace Spindle.TwoCentres
+
+/-- A fixed time translation per question cannot reverse both strict
+information orders. No relation between the two local clocks is used. -/
+theorem reversal (f g : ℝ → ℝ) (hf : Monotone f) (hg : Monotone g)
+    (a b a' b' d e : ℝ)
+    (x : f (b - d) < f a) (y : g a < g (b - e))
+    (z : f a' < f (b' - d)) (w : g (b' - e) < g a') : False := by
+  have h₁ := lt_of_not_ge (fun h : a ≤ b - d => (not_le_of_gt x) (hf h))
+  have h₂ := lt_of_not_ge (fun h : b - e ≤ a => (not_le_of_gt y) (hg h))
+  have h₃ := lt_of_not_ge (fun h : b' - d ≤ a' => (not_le_of_gt z) (hf h))
+  have h₄ := lt_of_not_ge (fun h : a' ≤ b' - e => (not_le_of_gt w) (hg h))
+  linarith
+
+/-- A common cumulative reading has to fit both budgets. At every
+later pair the increase of the smaller budget fits both remainders. -/
+theorem common (a b c d : ℝ) (ha : a ≤ c) (hb : b ≤ d) :
+    0 ≤ min c d - min a b ∧
+    min c d - min a b ≤ (a - min a b) + (c - a) ∧
+    min c d - min a b ≤ (b - min a b) + (d - b) ∧
+    (∀ r : ℝ, r ≤ c → r ≤ d → r ≤ min c d) := by
+  refine ⟨sub_nonneg.mpr (min_le_min ha hb), ?_, ?_, fun _ x y => le_min x y⟩
+  · linarith [min_le_left c d]
+  · linarith [min_le_right c d]
+
+/-- Split a signal of squared mean p between an output and a retained
+coordinate using an orthogonal pair and a fresh unit of detector noise. -/
+theorem split (p q : ℝ) (hq : 0 ≤ q) (hp : q ≤ p) :
+    ∃ c s : ℝ, c^2 + s^2 = 1 ∧ c*s + s*(-c) = 0 ∧
+      c^2 * p = q ∧ s^2 * p = p-q := by
+  by_cases h : p = 0
+  · have h' : q = 0 := by linarith
+    exact ⟨1, 0, by norm_num [h, h']⟩
+  have pos : 0 < p := lt_of_le_of_ne (le_trans hq hp) (Ne.symm h)
+  refine ⟨Real.sqrt (q / p), Real.sqrt ((p-q) / p), ?_⟩
+  rw [Real.sq_sqrt (div_nonneg hq pos.le),
+      Real.sq_sqrt (div_nonneg (sub_nonneg.mpr hp) pos.le)]
+  refine ⟨?_, by ring, div_mul_cancel₀ _ h, div_mul_cancel₀ _ h⟩
+  rw [← add_div, add_sub_cancel, div_self h]
+
+assert_no_sorry reversal
+assert_no_sorry common
+assert_no_sorry split
+end Spindle.TwoCentres
