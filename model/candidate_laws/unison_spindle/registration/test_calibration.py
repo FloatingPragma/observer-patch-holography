@@ -1,0 +1,71 @@
+"""Check blind angle learning, transport ages and out-of-sample alternatives."""
+import json
+
+import numpy as np
+import pytest
+
+from .. import clock, clock_trial as trial, law
+from . import calibrate, fresh, predict
+
+
+def test_linear_decomposition_uses_only_one_label_ages():
+    key = 'L2-7093'
+    entry = json.loads((law.HERE/'manifest.json').read_bytes())[key]
+    info, tape, h = trial.read(law.HERE, key, entry)
+    d, tags = calibrate.records(info, tape, h)
+    with pytest.raises(ValueError):
+        calibrate.design(d)
+    row = d[d['age'] == 1]
+    a, X = calibrate.design(row)
+    for x, y in [(.74, .11), (.22, 4.1), (0., 0.)]:
+        terms = np.exp(-1j*np.array([x, y, x-y]))
+        beta = np.c_[terms.real, terms.imag].ravel()
+        p = a+X@beta
+        np.testing.assert_allclose(p, abs(clock.amplitude(row, x, y))**2, atol=1.e-13)
+    # Withhold the outcomes even while fitting an empirical pair of angles.
+    np.testing.assert_array_equal(d['plus'], np.ones(len(d), bool))
+    use = tags[:, 1] != 0
+    data = d[use]
+    answers = h[data['write']-1, data['receiver']] > 0
+    rate, alt = (.71, 1.21), (.13, .57)
+    result = predict.score(data, tags[use], answers, rate, alt)
+    data['plus'] = answers
+    lr = clock.score(data, *rate)-clock.score(data, *alt)
+    assert result['all']['log_advantage']['other'] == pytest.approx(lr)
+    assert result['first']['log_advantage']['wait'] == 0.
+    flipped = predict.score(data, tags[use], answers, rate, alt)
+    assert result == flipped
+    assert result['all']['count'] == result['vacancy']['count']+result['double']['count']
+
+
+def test_fit_recovers_six_coefficients_without_unit_or_ratio_constraints():
+    rng = np.random.default_rng(907)
+    data = np.zeros(15000, dtype=clock.DTYPE)
+    data['age'] = 1
+    v = np.exp(2j*np.pi*rng.random((3, len(data))))/3
+    data['poly'][:, 0], data['poly'][:, 1], data['high'] = v
+    x, y = 1.24, 4.08
+    z = np.exp(-1j*np.array([x, y, x-y]))
+    data['plus'] = rng.random(len(data)) < predict.predict(data, (x, y))
+    fit = calibrate.fit(data)
+    beta = np.c_[z.real, z.imag].ravel()
+    assert np.all(abs(fit['coefficients']-beta) <= fit['radius'])
+    assert np.all(abs(np.angle(np.exp(1j*np.array(fit['angles']))*z)) <= fit['half_width'])
+    data['high'] = 0.
+    with pytest.raises(ValueError):
+        calibrate.fit(data)
+
+
+def test_controlled_sample_and_calibration_have_distinct_preparations():
+    prior = json.loads((calibrate.read.HERE/'native.json').read_bytes())
+    assert len(set(fresh.KEYS)) == 48
+    assert set(fresh.KEYS).isdisjoint(prior['cases'])
+    training = json.loads((predict.HERE/'learned.json').read_bytes())
+    for arm in fresh.ARMS:
+        row = training[arm]
+        assert row['rank'] == 6 and row['n'] == 49639
+        z = np.exp(-1j*np.array(row['angles']))
+        discrepancy = abs(z[0]*z[1].conj()-z[2])
+        assert discrepancy <= sum(row['half_width'])
+        assert row['constant']['n'] == 169040
+        assert row['constant']['log_improvement'] > 0.

@@ -160,3 +160,55 @@ per kick between windows for all transfers and separately
 for retained charge. Use the same angle cover and individual
 risk 0.001. Keep the two rates free. Do not equate growth
 of the surveyed region with change in this ratio.
+
+## Can receivers learn both turns without either rate as input?
+
+Fit the two complex unit phases and their cross term as six
+independent real coefficients. Use one-label exchanged hands
+ending in unit load on the 146 non-paired Spindle settlements,
+through label 48. Use the same records for a separate fit on
+Loom. Keep the port and detector calibration. Supply neither
+free turn in the fit. Check rank, conditioning and unit-phase
+consistency. Report simultaneous finite-sample Hoeffding
+intervals with risk 0.001 per fit. Normalize the low and high
+estimates only for predicting fresh signs.
+
+Freeze both learned forecasts before running the standalone
+Collider on 48 new L2 starts at 426093 through 473093 by
+thousands, Spindle and Loom. Keep every settlement. Verify
+the two independent deliveries and compare the integer
+histories and the field records. Use through label 48 or
+settlement. Fit nothing on the test signs.
+
+Compare likelihoods for the charged arrivals on these
+settlements under the learned forecast, both turns stopped,
+each turn stopped separately, interchanged laws and a
+receiver count in place of the transported reset count.
+For that last alternative test the commuting doublet phase
+alone, leaving the full triplet sequence in place. Separate
+vacancies, doubles, the first report, intervals longer than
+one label and arrivals after transfer across multiple
+contacts. Report the first two moments of predicted sign
+errors and test the learned forecast itself against a fixed
+mixture of nearby rates. Retain every failure and inconclusive
+comparison. Use risk 0.001 per stated test.
+
+Also test the charged triplet turn on the new sample with
+the doublet phase arbitrary for each answer. Use the learned
+forecast for the likelihood numerator. Compare the angle
+with the fit on unit loads. The same turn on both would
+support a shared instrument calibration. A rest energy needs
+a species-specific reading.
+
+The one-label fit admits broad phase intervals. Before any
+fresh run fix a second forecast using all unit-load arrivals
+through label 48, including those with a longer reset age.
+Start at the one-label estimates and maximize binary log
+likelihood locally over two free angles. The second forecast
+assumes a constant turn across ages. Test both forecasts on
+the same untouched charged sample and keep both results.
+Perturb each angle by zero or plus or minus one step, with
+steps 0.005, 0.02 and 0.08 radians. The forecast check uses
+the equal mixture of the 24 alternatives that change at
+least one angle. The fitted phases and the two laws'
+programmed angles remain distinct inputs.
