@@ -13,6 +13,15 @@ before its first changed transfer. Selecting these cases uses
 later comparisons. A separate forecast made before the reply
 resolves a mean response in both load and electric readings.
 
+**Can the later launch arrive first?** At homes 7 and 78 the
+[two transaction responses](contact_echo/CROSSED.md) arrive
+in reverse order. On repeated preparations the [Spindle hand
+readings](contact_echo/INTERVALS.md) require at least 0.429
+radians of extra motion during the longer trip, allowing the
+rate to vary. The analogue meters respond earlier. A shared
+corner limits the inference about propagation. The measurements
+leave the conversion to proper time open.
+
 **Can home 319 measure its distance to home 0?** We fitted the
 other fourteen pairs among six homes and withheld the return at
 both ends. One sphere gives evidence of a response through the

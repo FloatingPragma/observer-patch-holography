@@ -34,6 +34,10 @@ contacts](CROSSED.md) the two transaction responses arrive in
 reverse order. The relay can already identify both launches
 on 53 of 64 repeated preparations from its local analogue
 readings before either transaction changes.
+One corner is shared with a launch home. [Removing all meters
+with changed transactions](CROSSED.md#does-the-field-reach-beyond-the-changed-transfers)
+leaves the local result unresolved. A pooled response remains
+after also excluding the neighbouring homes.
 
 ## 1 · What is a trip?
 

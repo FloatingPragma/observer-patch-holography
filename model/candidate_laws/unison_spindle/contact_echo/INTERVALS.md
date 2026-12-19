@@ -1,5 +1,16 @@
 # Can the two hands separate the crossed events?
 
+**Yes, on this repeated preparation.** At home 7 the two trips
+end in the opposite order to their launches. The Spindle hand
+measurements require at least 0.429 radians of additional angular
+motion in the two intervals unique to the longer trip. At 78
+they require at least 0.170 radians between the two relay
+comparisons. These are bounds on motion of the instrument,
+with no conversion to seconds.
+
+[Results and replay digest](intervals.json) · [Reader](intervals.py)
+· [Order proof](Crossed.lean) · [Tests](test_crossed.py)
+
 ## 1 · One fixed sequence of contacts
 
 Take the original [two returns](CROSSED.md) at L2-4286093,
@@ -107,6 +118,41 @@ Split surviving squares down to side \(2\pi/2048\). The output
 gives the projections as inclusive endpoints in units of this side.
 These are outer bounds. A combination of the projected angles
 need not fit.
+
+### Results on the repeated contacts
+
+The two deliveries agreed on every repeat. All 18 native
+probabilities lie inside the respective intervals. The table
+gives lower bounds in radians rounded down. The common rate
+assumption plays no part in this table.
+
+| Station and reports | Spindle | Loom |
+|---|---:|---:|
+| 7, after 22 through 27 | 0.249 | 0.028 |
+| 7, after 27 through 38 | 0.209 | 0.230 |
+| 7, after 38 through 41 | 0.180 | 0.122 |
+| 78, after 35 through 37 | 0.170 | 0.041 |
+| 7, whole longer trip | 0.650 | 0.381 |
+| 7, difference between trips | 0.429 | 0.150 |
+
+For example, the hand starting at 7 on report 24 reaches 78
+and gives 39 positive answers in 192 Spindle repetitions.
+The stopped probability is about 0.01169. The interval for
+the observed probability is [0.1223, 0.3051]. After report 39
+the next hand from 7 reaches 5. There is one positive answer
+in 192 against a stopped probability of about 0.15136. These
+two signs alone supply the bounds on the outer intervals.
+For the whole trip also include the sign covering reports 25
+through 34. That sign cannot split the motion at launch 27.
+
+**If the phases are constant**, the joint test confines the
+Spindle plane angle to [0.3160, 1.1045] and the doublet angle
+to [1.2363, 1.6752] radians per opening on the stated domain.
+On Loom the corresponding bounds are [0, 0.1627] together
+with [6.0224, 2π] for the plane and [0.2239, 0.6290] for the
+doublet. Thus the same contacts distinguish the phase pairs
+under this model. Adding whole turns preserves the probabilities.
+The test leaves that ambiguity and variable rates open.
 
 ## 2b · From hand movement to a clock comparison
 

@@ -8,7 +8,7 @@ import pytest
 
 from ...chime import sphere
 from ...unison.candidate import appointments
-from . import blind, blind_check, crossed, intervals
+from . import blind, blind_check, crossed, intervals, quiet
 
 
 def replay():
@@ -45,23 +45,43 @@ def replay():
                 loads[i], loads[j] = u, v
         assert 0 not in loads or 2 not in loads
         histories[pattern] = result
-    return histories
+    return dict(info, partners=visits), histories
 
 
 def test_all_transactions_and_first_change():
     data = json.loads((crossed.HERE/'crossed.json').read_bytes())
-    records = replay()
+    info, records = replay()
     assert {k:sha256(v.tobytes()).hexdigest() for k, v in records.items()} == data['transactions']
     assert len(set(data['transactions'].values())) == 9
     for name, row in records.items():
         crossed.check_inputs(name, row)
     crossed.check_first(records)
+    check_regions(info, records)
     records['1000'][78, 37, 1] ^= 1
     with pytest.raises(ValueError, match='first transaction'):
         crossed.check_first(records)
     records['1000'][78, 37, 2] = 0
     with pytest.raises(ValueError, match='wrong input'):
         crossed.check_inputs('1000', records['1000'])
+
+
+def check_regions(info, records):
+    histories = [records[s+'00'] for s in blind.BITS]
+    masks = quiet.regions(info, histories)
+    assert np.flatnonzero(masks['local']).tolist() == [648+433]
+    blocked = {i for i in range(320) if any(
+        not np.array_equal(h[i, :35], histories[0][i, :35]) for h in histories[1:])}
+    assert len(blocked) == 60 and 78 not in blocked
+    faces = np.array(info['faces'])
+    results = json.loads((crossed.HERE/'quiet.json').read_bytes())['regions']
+    for j in range(4):
+        mask = masks[str(j)]
+        left = [i for i in range(320) if i not in blocked]
+        corners = set(faces.ravel())-set(faces[sorted(blocked)].ravel())
+        edges = sum(k in left for i in left for k in info['partners'][i])//2
+        assert len(corners) == results[str(j)]['corners'] == mask[:648].sum()//4
+        assert edges == results[str(j)]['closes'] == mask[648:].sum()
+        blocked |= {k for i in blocked for k in info['partners'][i]}
 
 
 def test_no_metadata_or_future_in_field_input():

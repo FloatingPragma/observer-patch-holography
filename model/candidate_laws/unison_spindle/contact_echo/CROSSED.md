@@ -4,7 +4,10 @@
 launches enabled, the later comparison reaches 78 first and
 returns first. The analogue readings give a different test.
 At 78 a calibrated reader identifies both launch choices on
-53 of 64 fresh repeats before either transaction changes.
+53 of 64 fresh repeats before either local transaction changes.
+One of these meters is shared with the launch peer. A stricter
+test finds a response on pooled meters away from all changed
+transactions. The single remaining meter at 78 is inconclusive.
 The early reply test at 7 does not resolve the two choices.
 
 Test a specific ordering prediction from the actual [relay
@@ -199,6 +202,44 @@ templates uses earlier controlled runs of the same preparation.
 Other preparations and observers without that calibration
 remain untested.
 
+### Does the field reach beyond the changed transfers?
+
+**Corner 16 belongs to both 78 and 6.** A first change in a
+local transaction at 78 says little about what the other owners
+of its meters have already seen. Repeat the outward comparison
+through report 34. Exclude every home where any transaction
+word differs across the four calibration settings. There are
+60 such homes. Drop a meter if **any** of its owners is excluded.
+At 78 only the closing meter shared with 79 survives. Its
+readings leave zero response possible for all four contrasts.
+
+Pool each eligible meter once across the sphere, using the
+copies delivered to 0 and 319. Extend the exclusion by one
+contact at a time. At each step retest four contrasts. Change
+the first bit holding the second at zero and then one. Do the
+same for the second bit. For settings 00, 01, 10 and 11 the
+numbers of repeats are 14, 14, 22 and 14.
+
+| Additional contacts excluded | Corners | Closing meters | First bit with second zero | Contrasts excluding zero |
+|---:|---:|---:|---:|---:|
+| 0 | 114 | 373 | [0.276, 1.433] | 3 of 4 |
+| 1 | 103 | 337 | [0.025, 2.177] | 1 of 4 |
+| 2 | 90 | 299 | [−1.227, 3.952] | 0 of 4 |
+| 3 | 78 | 264 | [−4.914, 6.544] | 0 of 4 |
+
+Use the paired calibration difference D on these meters.
+Project the corresponding difference of fresh group means
+onto D and divide by its squared norm. Under independent
+detector errors the variance is three times the sum of the
+two reciprocal group sizes divided by the squared norm.
+Use two-sided normal intervals at error 0.0001 each. Keep
+a tie for a vanishing difference. The [20 comparisons](quiet.json)
+cost 0.002 together for these fixed regions. This is a
+retrospective [overlap audit](quiet.py) of the same readings.
+It uses the calibration histories to define the regions.
+Contact counts measure the exclusion around the changed
+words. They supply no physical distance or speed.
+
 ## 2b · Which interpretations of the returns fail?
 
 **The transaction responses overtake one another.** At 7, launch
@@ -257,5 +298,6 @@ p=model.candidate_laws.unison_spindle.contact_echo
 python -B -m "$p.crossed" temp/control temp/relays --generate "$LDC" --workers 4 --check
 python -B -m "$p.blind" temp/field temp/control --generate "$LDC" --workers 4 --out temp/field.json
 python -B -m "$p.blind_check" temp/field temp/control temp/field.json
+python -B -m "$p.quiet" temp/field temp/control
 lean model/candidate_laws/unison_spindle/contact_echo/Crossed.lean
 ~~~
