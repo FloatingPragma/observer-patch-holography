@@ -14,7 +14,7 @@ from ...unison_loom import balance, connection, reader
 from .. import clock_trial as trial
 from ..field_forecast import signs
 from ..two_readings import allocation
-from . import compare, study, survey
+from . import compare, onset, study, survey
 
 
 @pytest.fixture(scope='module')
@@ -126,7 +126,7 @@ def test_conditional_spectral_update(archive):
 
 
 def test_short_and_tied(archive):
-    decisions = compare.tally([{'a': (0, 0)}, {'a': (1, 1)}])['a']
+    decisions = compare.tally([{'a': ((0, 0), None)}, {'a': ((1, 1), None)}])['a']
     assert decisions['vote'] == dict(n=2, ties=1, correct=1, p=.75)
     assert decisions['early'] == dict(n=1, ties=1, correct=1, p=1.)
     info, tape, h, _ = archive
@@ -160,3 +160,20 @@ def test_unbounded():
     assert compare.nonpositive(0, 0, 1) == []
     assert compare.centroid([0., 0., 1., 0., 1.])['cover'] == [[None, None]]
     assert compare.centroid([1., 5., 0., 0., 0.])['cover'] == [[5., 5.]]
+
+
+def test_early_evidence():
+    null = np.array([[0., 1.], [1., 1.], [0., 1.], [0., 2.]])
+    target = null.copy()
+    target[2, 0] = 4.
+    # Separate offsets and a factor on the alternative cannot supply the evidence.
+    outcome = target + 9*null + [1., -8.]
+    terms = onset.contributions(target, null, outcome, 2.)
+    np.testing.assert_array_equal(terms[0], [0., 16., 0.])
+    np.testing.assert_array_equal(terms[1], [0., 64., 0.])
+    assert onset.disclosed([terms]*4)['z'] == [None, 4., None]
+    assert onset.disclosed([terms]*4)['first'] == 2
+    assert onset.disclosed([terms])['ideal_first'] is None
+    choices = onset.choices(target, null, target, 1)
+    assert onset.blind([choices]*16)['first'] == 2
+    assert onset.blind([choices]*4)['first'] is None

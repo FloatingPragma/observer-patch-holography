@@ -3,7 +3,7 @@
 import numpy as np
 from scipy.stats import binomtest, chi2, norm
 
-from . import survey
+from . import onset, survey
 
 ALPHA = .0005
 VARIANCE = {'loop': 3., 'electric': 1.5}
@@ -34,7 +34,8 @@ def votes(placement, plus, minus, tape, sign):
         outcomes['opening'] = following@site.circulation.T
         for instrument, y in outcomes.items():
             key = 'loop' if instrument == 'loop' else 'electric'
-            scores[f'{d}_{instrument}'] = decision(left[key], right[key], y, sign, d-2)
+            choices = onset.choices(left[key], right[key], y, sign) if key == instrument else None
+            scores[f'{d}_{instrument}'] = (decision(left[key], right[key], y, sign, d-2), choices)
     return scores
 
 
@@ -49,8 +50,11 @@ def tally(cases):
 
     summary = {}
     for key in cases[0] if cases else ():
-        full, early = np.asarray([row[key] for row in cases]).T
+        pairs, choices = zip(*(row[key] for row in cases), strict=True)
+        full, early = np.asarray(pairs).T
         summary[key] = dict(vote=result(full, False), early=result(early, True))
+        if choices[0] is not None:
+            summary[key]['onset'] = onset.blind(choices)
     return summary
 
 
@@ -91,7 +95,7 @@ def statistics(p, n, y, variance, late=None):
         totals.extend(moments(p[s], n[s], y[s], variance))
     if not np.isfinite(totals).all():
         raise ValueError('nonfinite comparison')
-    return totals
+    return totals, onset.contributions(p, n, y, variance)
 
 
 def paths(placement, tape, nominal, changes):
@@ -137,7 +141,8 @@ def centroid(values):
 def pooled(cases):
     results = {}
     for key in cases[0] if cases else ():
-        values = np.sum([row[key] for row in cases], axis=0).tolist()
+        totals, early = zip(*(row[key] for row in cases), strict=True)
+        values = np.sum(totals, axis=0).tolist()
         signal, error, variance, loss, df = values[:5]
         tests = None
         if variance > 0:
@@ -147,5 +152,6 @@ def pooled(cases):
                        chi_p=2*min(chi2.cdf(loss, df), chi2.sf(loss, df)))
         for j, end in enumerate(WINDOWS, start=1):
             reading[str(end)] = centroid(values[j*5:j*5+5])
+        reading['onset'] = onset.disclosed(early)
         results[key] = reading
     return results
