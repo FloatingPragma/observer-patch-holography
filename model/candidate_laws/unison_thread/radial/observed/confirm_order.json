@@ -1,0 +1,27 @@
+{
+ "file": "e034be99a4adad64b7ab501aea3e13b96eb1f996eb20833716b8e42c3054f2b9",
+ "key": "L3-1513001",
+ "manifest": "b9349e5d8fc15499c1756bf5178bc742c0ba2f379c0563e6ea096e73d0474490",
+ "plan": "0da83f22c18ee6dd558f9cb142b5e1efd8d1eb1df9a6f58d20bda3d93ad22bfa",
+ "seals": [
+  {
+   "receiver": 0,
+   "first": 0,
+   "last_repair": 4518,
+   "last_receipt": 4565,
+   "seal": 4566,
+   "active_sha256": "8415dda0d15f089bc0436eaecb24758a1ef3d4d2467a06a57ff50938b66c611d",
+   "local_sha256": "504afc7400d5913d689428d4e2330b1966839c164600dedacc83a0ec7fffc78d"
+  },
+  {
+   "receiver": 1279,
+   "first": 0,
+   "last_repair": 4518,
+   "last_receipt": 4561,
+   "seal": 4562,
+   "active_sha256": "8415dda0d15f089bc0436eaecb24758a1ef3d4d2467a06a57ff50938b66c611d",
+   "local_sha256": "f9aeee067ce70f5b017b1ada90dd8d0d3eeaf18e1b30c62618ed32751f554a0f"
+  }
+ ],
+ "lab": "00aa84737ebe9b57f0679e81b1eb175b7915ea0de45ae9f5a6e4a8ecaa69713b"
+}
