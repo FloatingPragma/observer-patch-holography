@@ -9,6 +9,11 @@ allowance. This is a measurement of a statistical comparison
 on the routes. Its conversion to elapsed proper time remains
 a hypothesis.
 
+The [identity check](CHARGE_IDENTITY.md) raises a stricter
+question. Of the 407 trips, 265 avoid every contact with a
+charge of the same sign. The estimates on these trips stay
+positive. Their intervals include zero in the enlarged comparison.
+
 **The recorded signs do not settle the clock question.**
 The [hand resets](HAND_MEMORY.md) between legs. A proposed
 two-hand comparison at reunion could distinguish the accumulated
@@ -208,6 +213,39 @@ For the full contrast this is below $10^{-8}$, reserved before
 the phase test. The estimator targets the finite quadrature
 directly. The arithmetic of the meter and likelihood readers is
 floating point.
+
+## 2a · What if equal charges can exchange an unseen tag?
+
+The 407 routes follow the recorded exchanges of the load and hand.
+At a contact between two vacancies or two doubles there is no
+transfer. An invisible tag could nevertheless take either exit.
+For each original trip, follow the charge through **all** contacts
+from the first opening through the return, including intermediate
+stops within a write. Drop the whole trip if it meets an equal
+charge even once. A second restriction keeps trips departing at
+or after the fifth close, when the [separate detector reader](CHARGE_IDENTITY.md)
+fixes the map. Both restrictions filter the original catalogue.
+They retain its choice of first return, which uses the full load history.
+
+The first restriction leaves 5, 1, 4 and 1 trips on level 1 and
+81, 66, 62 and 45 on level 2, in table order. Apply the same
+readers and prices to five panels, the original three and these
+two subsets. Use $t=\log 700$ throughout this comparison. With
+30 tails and the same 814 phase tails, the nominal error is at
+most $30/700+814\,\Phi(-4.5)<0.05$. The narrower intervals
+above apply only to the original family. These are retrospective
+checks on overlapping reports.
+
+| Trips | Curvature difference | Endpoint difference | Integrated difference |
+|---|---:|---:|---:|
+| All 407 | 23.79 [6.77, 40.82] | 8.80 [2.49, 15.10] | 3.79 [0.98, 6.61] |
+| 265 without a meeting | 14.41 [−0.73, 29.56] | 5.33 [−0.25, 10.91] | 2.30 [−0.24, 4.84] |
+| 224 also after the fifth close | 11.47 [−3.21, 26.16] | 4.21 [−1.19, 9.62] | 1.82 [−0.65, 4.29] |
+
+These intervals resolve the pooled contrast only on the full
+set of recorded journeys. They leave the difference on either
+restricted set unresolved. They supply no evidence by themselves
+that a meeting causes a change in rate.
 
 ## 2b · A proposed experiment at one home
 

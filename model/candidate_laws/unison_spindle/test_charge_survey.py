@@ -98,6 +98,14 @@ def test_gradients():
 
 def test_family():
     result = cs.report()
+    sensitivity = result["sensitivity"]
+    assert 30/700+2*407*ndtr(-4.5) < .05
+    assert sensitivity["all"]["integrated"]["lower"] > .98
+    for panel, count, value in (("clear", 265, 5.32782), ("after_five", 224, 4.21350)):
+        r = sensitivity[panel]
+        assert r["count"] == count
+        assert r["endpoint"]["total"] == pytest.approx(value, abs=1.e-5)
+        assert all(r[k]["lower"] < 0 < r[k]["upper"] for k in cs.KINDS)
     a = result["pooled"]["all"]
     assert a["count"] == 407 and a["away"] == 1030
     assert 18/400+2*407*ndtr(-4.5) < .05
@@ -113,6 +121,38 @@ def test_family():
     assert a["integrated"]["batches"] == 1896
     assert all(r["all"]["estimate"]["endpoint"]["total"] > 0
                for r in result["histories"].values())
+
+
+@pytest.mark.parametrize("key", cs.cf.bookings())
+def test_meetings_within_each_journey(key):
+    from ..unison import charge_modes, charge_paths
+
+    info, _, signs = cs.cf.delivery(key)
+    marks = cs.meeting_mask(info)
+    words = sphere._codes(info).reshape(len(info["faces"]), -1, 3).astype(int)
+    contacts = charge_modes.contacts(info)
+    sequence = np.array(contacts).T[charge_paths.order(contacts)].tolist()
+    # Follow the arriving mark one appointment at a time, reading the
+    # two endpoints separately and checking every intervening location.
+    for mark, start, end, path in cs.journeys(info, signs):
+        x = path[0]
+        for t, home in enumerate(path, start):
+            assert x == home
+            hit = False
+            for i, j, a, b in sequence:
+                if x != i and x != j:
+                    continue
+                if x == j:
+                    i, j, a, b = j, i, b, a
+                c = words[i, t, a]
+                assert c//27 == mark+1
+                if words[j, t, b]//27 == mark+1:
+                    hit = True
+                if c//27 != c//3 % 3:
+                    assert words[j, t, b]//3 % 3 == mark+1
+                    x = j
+            assert hit == marks[t, home]
+        assert x == path[0] and t+1 == end
 
 
 def test_reunion():

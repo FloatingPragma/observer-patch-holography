@@ -38,6 +38,25 @@ def journeys(info, signs):
     return turns
 
 
+def meeting_mask(info):
+    """Flag the opening home of each charge that meets its like in a write."""
+    mesh = clock.reader.layout(info)
+    words = clock.sphere._codes(info).reshape(mesh.n, -1, 3).astype(int)
+    source = np.tile(np.arange(mesh.n), (info["passes"], 1))
+    touched = np.zeros_like(source, bool)
+    for group in mesh.visits:
+        left, right = mesh.pair[group].T
+        code = words[left, :, mesh.slot[group, 0]].T
+        a, b = code//27, code//9 % 3
+        t, k = np.nonzero((a == b) & (a != 1))
+        touched[t, source[t, left[k]]] = True
+        touched[t, source[t, right[k]]] = True
+        t, k = np.nonzero((a != code//3 % 3) & ((a+b) % 2 == 1))
+        i, j = left[k], right[k]
+        source[t, i], source[t, j] = source[t, j], source[t, i]
+    return touched
+
+
 def combine(data):
     """Minimum covariance linear combination at each origin write."""
     x, y, u = (data[k] for k in ("X", "Y", "U"))
@@ -97,7 +116,7 @@ def contrast(m, v, edges, w, kind):
                 multiplicity=float(count.max()), largest=float(abs(z).max()))
 
 
-def interval(rows, kind):
+def interval(rows, kind, denominator=400):
     total = sum(r["total"] for r in rows)
     gradient = sum(r["gradient"] for r in rows)
     copies = max(r["multiplicity"] for r in rows)
@@ -107,7 +126,7 @@ def interval(rows, kind):
         hessian = sum(mass*2*a/(1-4*a)**2.5 for mass, a in factors(kind))
         price = .5 if kind == "endpoint" else .25
     limit = 2*copies*hessian
-    radius = gradient/(2*price)+(price+limit)*np.log(400)
+    radius = gradient/(2*price)+(price+limit)*np.log(denominator)
     return dict(total=total, gradient=gradient, copies=copies, hessian=float(limit),
                 lower=float(total-radius), upper=float(total+radius))
 
@@ -142,8 +161,12 @@ def survey(key):
     if np.linalg.eigvalsh(v)[-1] > 2:
         raise ValueError("wrong covariance")
     views = {}
-    for name, mark in [("all", None), ("vacancy", -1), ("double", 1)]:
-        trips = [t for t in turns if mark is None or t[0] == mark]
+    touched = meeting_mask(info)
+    clear = [r for r in turns if not touched[np.arange(r[1], r[2]), r[3]].any()]
+    panels = dict(all=turns, vacancy=[r for r in turns if r[0] == -1],
+                  double=[r for r in turns if r[0] == 1], clear=clear,
+                  after_five=[r for r in clear if r[1] >= 5])
+    for name, trips in panels.items():
         w = weights(signs.shape, trips)
         views[name] = dict(count=len(trips), away=sum(j-i-path.count(path[0]) for _,i,j,path in trips),
                            estimate={kind:contrast(m, v, edges, w, kind) for kind in KINDS})
@@ -175,7 +198,15 @@ def report():
             floor = (omega*lower)**2/(4*count)
             pooled["all"][kind].update(log_floor=float(floor),
                                        batches=int(np.ceil(np.log(20)/floor)))
-    return dict(pooled=pooled, controls=checks, limit=limit, histories=runs)
+    # Retain the original three-panel calculation. For the enlarged
+    # comparison charge all thirty tails, including the two subsets.
+    sensitivity = {}
+    for name in ("all", "vacancy", "double", "clear", "after_five"):
+        parts = [d[name] for d in runs.values()]
+        sensitivity[name] = dict(count=sum(p["count"] for p in parts), **{
+            k:interval([p["estimate"][k] for p in parts], k, 700) for k in KINDS})
+    return dict(pooled=pooled, controls=checks, limit=limit, histories=runs,
+                sensitivity=sensitivity)
 
 
 if __name__ == "__main__":

@@ -272,7 +272,9 @@ resolves the sign along a route of 239 moves.
 **What can a returning charge tell its owner?**
 Across [407 returns](REUNION.md) the electric meters resolve a
 pooled difference between the statistical rates along the route
-and at home. The ordinary hand [resets between readings](HAND_MEMORY.md).
+and at home. On 265 trips avoiding all equal-charge meetings,
+the wider joint intervals include zero.
+The ordinary hand [resets between readings](HAND_MEMORY.md).
 The signs leave the corresponding proper time open. A comparison
 of two isolated hands would test the accumulated difference at
 the same home.
