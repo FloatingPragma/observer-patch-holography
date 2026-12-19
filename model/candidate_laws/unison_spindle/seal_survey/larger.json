@@ -1,0 +1,471 @@
+{
+ "threshold": 9.680344001221918,
+ "cases": {
+  "spindle": {
+   "L3-1804": {
+    "receipts": [
+     {
+      "active_sha256": "a4eb9b4b80db5e117b6a633a2dee86e0f22df2549c0c814adda5efd17e7d6fc1",
+      "first": 0,
+      "last_receipt": 363,
+      "last_repair": 316,
+      "local_sha256": "97068a49829f021a918c2100c9fe8f1504cdcdee37a313d63cec29606bb65d1b",
+      "receiver": 0,
+      "seal": 364
+     },
+     {
+      "active_sha256": "a4eb9b4b80db5e117b6a633a2dee86e0f22df2549c0c814adda5efd17e7d6fc1",
+      "first": 0,
+      "last_receipt": 359,
+      "last_repair": 316,
+      "local_sha256": "5199a38cf0a0ed7dbbf6bfd25fd9907a70f196454edbed15308c428c11549d89",
+      "receiver": 1279,
+      "seal": 360
+     }
+    ],
+    "calibration": {
+     "offered": 21094,
+     "n": 880,
+     "reset_count": 0,
+     "transported": 880,
+     "positive": 186,
+     "error": 3.435585149702547e-13,
+     "omit_1": 36.04428413008802,
+     "omit_2": 22.154475688533424,
+     "omit_3": 20.592336380568213,
+     "omit_all": 58.92948931356308,
+     "reset": 234.98195737770544,
+     "carry": 0.0
+    },
+    "tip": {
+     "offered": 19,
+     "n": 8,
+     "reset_count": 5,
+     "transported": 8,
+     "positive": 2,
+     "error": 6.827871601444713e-15,
+     "omit_1": 0.22368633367221596,
+     "omit_2": 0.3366850144625411,
+     "omit_3": 1.5704261259150822,
+     "omit_all": 1.3252378777053098,
+     "reset": -0.5505225744912233,
+     "carry": 1.7081956812125059
+    }
+   },
+   "L3-2804": {
+    "receipts": [
+     {
+      "active_sha256": "8ddbedfbbce1812f038f0a732ca553073448d3bb7ef8e2ae15eabc5e2e7cd149",
+      "first": 0,
+      "last_receipt": 159,
+      "last_repair": 112,
+      "local_sha256": "84da04c56d5be09175ede00129e8718b1b5e5b8ed2c6b06bd260f1f4551a03cd",
+      "receiver": 0,
+      "seal": 160
+     },
+     {
+      "active_sha256": "8ddbedfbbce1812f038f0a732ca553073448d3bb7ef8e2ae15eabc5e2e7cd149",
+      "first": 0,
+      "last_receipt": 155,
+      "last_repair": 112,
+      "local_sha256": "ebe44a17e736315205b23a3f696ce306b453a87963cf209117810fb051219fd4",
+      "receiver": 1279,
+      "seal": 156
+     }
+    ],
+    "calibration": {
+     "offered": 21975,
+     "n": 789,
+     "reset_count": 0,
+     "transported": 789,
+     "positive": 183,
+     "error": 1.9828583219805296e-13,
+     "omit_1": 16.509414330805175,
+     "omit_2": 18.420929517318086,
+     "omit_3": 13.300498671162932,
+     "omit_all": 41.10736217527037,
+     "reset": 224.52479860102167,
+     "carry": 0.0
+    },
+    "tip": {
+     "offered": 17,
+     "n": 10,
+     "reset_count": 2,
+     "transported": 10,
+     "positive": 4,
+     "error": 2.892130979148533e-14,
+     "omit_1": 0.4403604502381865,
+     "omit_2": -0.15282846458782395,
+     "omit_3": 0.4052973315775359,
+     "omit_all": 0.03041553172763317,
+     "reset": 1.594340347407608,
+     "carry": 2.5679369222917727
+    }
+   },
+   "L3-3804": {
+    "receipts": [
+     {
+      "active_sha256": "243ad5363010fb39de83cfbccccdf6617b51b1523b10de2ffe54037e4b8054e4",
+      "first": 0,
+      "last_receipt": 306,
+      "last_repair": 259,
+      "local_sha256": "62448113cb1ae4e6c317626e6139fae9dd85a51bcb7a6431cc704dfc1ced34b5",
+      "receiver": 0,
+      "seal": 307
+     },
+     {
+      "active_sha256": "243ad5363010fb39de83cfbccccdf6617b51b1523b10de2ffe54037e4b8054e4",
+      "first": 0,
+      "last_receipt": 302,
+      "last_repair": 259,
+      "local_sha256": "30da618ae7eca45eebed971803b69043506582a554abaf0daabf0d6d1ddce60e",
+      "receiver": 1279,
+      "seal": 303
+     }
+    ],
+    "calibration": {
+     "offered": 21703,
+     "n": 846,
+     "reset_count": 0,
+     "transported": 846,
+     "positive": 175,
+     "error": 1.4088730182493236e-13,
+     "omit_1": 23.070966627100955,
+     "omit_2": 6.837996973039371,
+     "omit_3": 22.86584049371764,
+     "omit_all": 39.23236969737191,
+     "reset": 251.30382172612116,
+     "carry": 0.0
+    },
+    "tip": {
+     "offered": 19,
+     "n": 10,
+     "reset_count": 3,
+     "transported": 10,
+     "positive": 3,
+     "error": 8.326672684688674e-15,
+     "omit_1": 0.26950166694915656,
+     "omit_2": 0.29664588653120705,
+     "omit_3": 0.023464400901015925,
+     "omit_all": 0.46909374107002105,
+     "reset": 2.656941543891648,
+     "carry": 0.7165458569525412
+    }
+   },
+   "L3-41004": {
+    "receipts": [
+     {
+      "active_sha256": "90e4e992e6d6e7689e5d087d33ca05de9c98bbce2edab8459cfbd7f395b49315",
+      "first": 0,
+      "last_receipt": 319,
+      "last_repair": 272,
+      "local_sha256": "f59745510697dcda7a8bd143da78350c519f77e995d2b046de80e0456129e8a1",
+      "receiver": 0,
+      "seal": 320
+     },
+     {
+      "active_sha256": "90e4e992e6d6e7689e5d087d33ca05de9c98bbce2edab8459cfbd7f395b49315",
+      "first": 0,
+      "last_receipt": 315,
+      "last_repair": 272,
+      "local_sha256": "9a55e5c63117e8cedb6242955ee283761d951ce5e00e2807ef41543e0e6042f7",
+      "receiver": 1279,
+      "seal": 316
+     }
+    ],
+    "calibration": {
+     "offered": 21887,
+     "n": 782,
+     "reset_count": 0,
+     "transported": 782,
+     "positive": 164,
+     "error": 1.511013536514838e-13,
+     "omit_1": 13.378097897548152,
+     "omit_2": 17.633563436228954,
+     "omit_3": 12.917626575086885,
+     "omit_all": 32.17812379297163,
+     "reset": 202.63058728551115,
+     "carry": 0.0
+    },
+    "tip": {
+     "offered": 19,
+     "n": 10,
+     "reset_count": 6,
+     "transported": 10,
+     "positive": 2,
+     "error": 3.4139358007223564e-13,
+     "omit_1": 0.10565811373032902,
+     "omit_2": 0.19782208276461344,
+     "omit_3": 0.3451830666260562,
+     "omit_all": 0.5128694908806511,
+     "reset": -0.0012098205074300289,
+     "carry": 4.394298494129201
+    }
+   }
+  },
+  "loom": {
+   "L3-1804": {
+    "receipts": [
+     {
+      "active_sha256": "23d8bdeb3a874ffed477161cadc1ea9e15c770c2ee1662d14521e16f8d81cd6f",
+      "first": 0,
+      "last_receipt": 363,
+      "last_repair": 316,
+      "local_sha256": "8341aff1694ad1d2f231af0d0c32395b48fcf0c3c93c2ab84410a6fe4a135401",
+      "receiver": 0,
+      "seal": 364
+     },
+     {
+      "active_sha256": "23d8bdeb3a874ffed477161cadc1ea9e15c770c2ee1662d14521e16f8d81cd6f",
+      "first": 0,
+      "last_receipt": 359,
+      "last_repair": 316,
+      "local_sha256": "ebb18be37cd7e025ecc4f12009c5449c87b71b298e22da61db0723c91d1579f6",
+      "receiver": 1279,
+      "seal": 360
+     }
+    ],
+    "calibration": {
+     "offered": 21094,
+     "n": 880,
+     "reset_count": 0,
+     "transported": 880,
+     "positive": 212,
+     "error": 2.3420154704467677e-13,
+     "omit_1": 22.12177948461347,
+     "omit_2": 24.584608045692605,
+     "omit_3": 26.885874170943147,
+     "omit_all": 56.56979265736027,
+     "reset": 259.7111232879225,
+     "carry": 0.0
+    },
+    "tip": {
+     "offered": 19,
+     "n": 8,
+     "reset_count": 5,
+     "transported": 8,
+     "positive": 2,
+     "error": 1.2045919817182948e-14,
+     "omit_1": -0.006445838546397388,
+     "omit_2": 0.3696180842689303,
+     "omit_3": 0.9826918906131251,
+     "omit_all": 0.6871252392234343,
+     "reset": -0.7647942558159652,
+     "carry": 2.0925423014033373
+    }
+   },
+   "L3-2804": {
+    "receipts": [
+     {
+      "active_sha256": "bb4385dfbf510bdd16dc4e020dd97cf03d1464b272018e68936fb25f8cc40ee7",
+      "first": 0,
+      "last_receipt": 159,
+      "last_repair": 112,
+      "local_sha256": "6a5089bf968e56d31bf7ec79a118df664db7cde00e02c5fc68e6f7ba52219e7b",
+      "receiver": 0,
+      "seal": 160
+     },
+     {
+      "active_sha256": "bb4385dfbf510bdd16dc4e020dd97cf03d1464b272018e68936fb25f8cc40ee7",
+      "first": 0,
+      "last_receipt": 155,
+      "last_repair": 112,
+      "local_sha256": "31210dca879e0dffb1f30c752c4a8a734c327477e6f11c4bab8796aae3dd942a",
+      "receiver": 1279,
+      "seal": 156
+     }
+    ],
+    "calibration": {
+     "offered": 21975,
+     "n": 789,
+     "reset_count": 0,
+     "transported": 789,
+     "positive": 163,
+     "error": 1.0078049506034858e-13,
+     "omit_1": 23.36479143887529,
+     "omit_2": 14.574233582665197,
+     "omit_3": 14.775273308934949,
+     "omit_all": 44.39694640421371,
+     "reset": 239.47067015239622,
+     "carry": 0.0
+    },
+    "tip": {
+     "offered": 17,
+     "n": 10,
+     "reset_count": 2,
+     "transported": 10,
+     "positive": 2,
+     "error": 2.6867397195928788e-14,
+     "omit_1": 0.4749239540226732,
+     "omit_2": 0.8678638726077781,
+     "omit_3": -0.8885525772855776,
+     "omit_all": -0.6087833239431373,
+     "reset": -2.4510997578908165,
+     "carry": -1.5026874085366044
+    }
+   },
+   "L3-3804": {
+    "receipts": [
+     {
+      "active_sha256": "51d3e7e335d27d55675140963bca8c662b4aaf5b369e93d6c3f4ed015387d340",
+      "first": 0,
+      "last_receipt": 306,
+      "last_repair": 259,
+      "local_sha256": "bade802bff492623c754518e633a1452deab8f62be7f65a43161995118c66b28",
+      "receiver": 0,
+      "seal": 307
+     },
+     {
+      "active_sha256": "51d3e7e335d27d55675140963bca8c662b4aaf5b369e93d6c3f4ed015387d340",
+      "first": 0,
+      "last_receipt": 302,
+      "last_repair": 259,
+      "local_sha256": "0a573ff8301141194a03ac7d967610a282a037f68aef4ef8b8e6aa99e8c4915f",
+      "receiver": 1279,
+      "seal": 303
+     }
+    ],
+    "calibration": {
+     "offered": 21703,
+     "n": 846,
+     "reset_count": 0,
+     "transported": 846,
+     "positive": 187,
+     "error": 1.3772316620475067e-13,
+     "omit_1": 24.292909003664235,
+     "omit_2": 27.304818997459506,
+     "omit_3": 15.734929883805446,
+     "omit_all": 50.359266845611565,
+     "reset": 290.57664945488307,
+     "carry": 0.0
+    },
+    "tip": {
+     "offered": 19,
+     "n": 10,
+     "reset_count": 3,
+     "transported": 10,
+     "positive": 3,
+     "error": 1.0103029524088925e-14,
+     "omit_1": 0.20612549325887322,
+     "omit_2": 0.11964103299152459,
+     "omit_3": -0.1943522255520634,
+     "omit_all": 0.2762104653578872,
+     "reset": 2.0242252725022123,
+     "carry": 2.5461851920130494
+    }
+   },
+   "L3-41004": {
+    "receipts": [
+     {
+      "active_sha256": "62061d9eace8126e0518c37c349530651a3a46ad8177ee3246856a0bdd0b2651",
+      "first": 0,
+      "last_receipt": 319,
+      "last_repair": 272,
+      "local_sha256": "061428c3ba93fb47551f63661bc573c6fda30e12d7746b597d23141ee1c9bcd9",
+      "receiver": 0,
+      "seal": 320
+     },
+     {
+      "active_sha256": "62061d9eace8126e0518c37c349530651a3a46ad8177ee3246856a0bdd0b2651",
+      "first": 0,
+      "last_receipt": 315,
+      "last_repair": 272,
+      "local_sha256": "f5d4cf086d614a87c00dcbe9a0e969a296910ef808428f1ef55dda9402e319e4",
+      "receiver": 1279,
+      "seal": 316
+     }
+    ],
+    "calibration": {
+     "offered": 21887,
+     "n": 782,
+     "reset_count": 0,
+     "transported": 782,
+     "positive": 192,
+     "error": 2.648575803121389e-13,
+     "omit_1": 20.732193779301436,
+     "omit_2": 25.56409563959309,
+     "omit_3": 30.51115180972654,
+     "omit_all": 52.908192853224804,
+     "reset": 242.80149957413983,
+     "carry": 0.0
+    },
+    "tip": {
+     "offered": 19,
+     "n": 10,
+     "reset_count": 6,
+     "transported": 10,
+     "positive": 3,
+     "error": 2.1066481892262345e-13,
+     "omit_1": 0.01564785036846074,
+     "omit_2": 0.3979971759996751,
+     "omit_3": 0.6978040579783072,
+     "omit_all": 0.5784583431332508,
+     "reset": -0.0817592901635007,
+     "carry": 0.1347542000465869
+    }
+   }
+  }
+ },
+ "groups": {
+  "spindle": {
+   "calibration": {
+    "offered": 86659,
+    "n": 3297,
+    "reset_count": 0,
+    "transported": 3297,
+    "positive": 708,
+    "error": 3.435585149702547e-13,
+    "omit_1": 89.0027629855423,
+    "omit_2": 65.04696561511983,
+    "omit_3": 69.67630212053567,
+    "omit_all": 171.447344979177,
+    "reset": 913.4411649903594,
+    "carry": 0.0
+   },
+   "tip": {
+    "offered": 74,
+    "n": 38,
+    "reset_count": 16,
+    "transported": 38,
+    "positive": 11,
+    "error": 3.4139358007223564e-13,
+    "omit_1": 1.039206564589888,
+    "omit_2": 0.6783245191705376,
+    "omit_3": 2.3443709250196902,
+    "omit_all": 2.3376166413836152,
+    "reset": 3.6995494963006026,
+    "carry": 9.38697695458602
+   }
+  },
+  "loom": {
+   "calibration": {
+    "offered": 86659,
+    "n": 3297,
+    "reset_count": 0,
+    "transported": 3297,
+    "positive": 754,
+    "error": 2.648575803121389e-13,
+    "omit_1": 90.51167370645443,
+    "omit_2": 92.0277562654104,
+    "omit_3": 87.90722917341009,
+    "omit_all": 204.23419876041035,
+    "reset": 1032.5599424693416,
+    "carry": 0.0
+   },
+   "tip": {
+    "offered": 74,
+    "n": 38,
+    "reset_count": 16,
+    "transported": 38,
+    "positive": 10,
+    "error": 2.1066481892262345e-13,
+    "omit_1": 0.6902514591036097,
+    "omit_2": 1.755120165867908,
+    "omit_3": 0.5975911457537914,
+    "omit_all": 0.933010723771435,
+    "reset": -1.27342803136807,
+    "carry": 3.270794284926369
+   }
+  }
+ }
+}

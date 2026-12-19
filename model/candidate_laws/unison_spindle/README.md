@@ -1,5 +1,14 @@
 # Unison Spindle
 
+**Which three directions do observers distinguish?** Homes 0 and
+1279 can [compare 3,297 transported hand signs](seal_survey/README.md)
+on four settled L3 spheres. Each history challenges a common
+two-coordinate linear reduction of the three opening settings.
+Their physical interpretation remains open. On L2 a
+[fixed-volume area test](seal_survey/AREA.md) fails at 61 of
+103 preparations. Two owners with matching instruments exclude
+even a common length scale that varies with the branch probability.
+
 **Does repair give the finite entropy count?** In the delivered
 [transactions of 176 settled spheres](conditional_entropy/README.md),
 one comparison can hide or reveal the outcomes of one or two later

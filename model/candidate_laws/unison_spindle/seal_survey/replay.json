@@ -1,0 +1,298 @@
+{
+ "L3-1804": {
+  "0": {
+   "receipt_match": false,
+   "writes": 316,
+   "first_changed_sign": 131,
+   "first_changed_setting": 2,
+   "first_large_difference": 82,
+   "first_24_max_error": {
+    "lo": 1.1364242880063102e-12,
+    "hi": 1.1362022434013852e-12,
+    "rate": 3.672173676250168e-12,
+    "close": 1.8037793481084918e-12
+   },
+   "max_contrast_error": 3.552713678800501e-15,
+   "changed_first_24": 0,
+   "changed_total": 1288,
+   "max_error": {
+    "lo": 3.969591590786434,
+    "hi": 3.969591590786434,
+    "rate": 4.465443530598463,
+    "close": 3.969591590786434
+   }
+  },
+  "1279": {
+   "receipt_match": false,
+   "writes": 316,
+   "first_changed_sign": 131,
+   "first_changed_setting": 2,
+   "first_large_difference": 82,
+   "first_24_max_error": {
+    "lo": 1.1364242880063102e-12,
+    "hi": 1.1362022434013852e-12,
+    "rate": 3.672173676250168e-12,
+    "close": 1.8037793481084918e-12
+   },
+   "max_contrast_error": 3.552713678800501e-15,
+   "changed_first_24": 0,
+   "changed_total": 1288,
+   "max_error": {
+    "lo": 3.969591590786434,
+    "hi": 3.969591590786434,
+    "rate": 4.465443530598463,
+    "close": 3.969591590786434
+   }
+  },
+  "refinement": {
+   "slots": {
+    "lower": 27.27573142922233,
+    "sample": 27.881600560992986,
+    "between": 2.354527707505403,
+    "alias_and_pad": 1.981509138352732e-06
+   },
+   "ports": {
+    "lower": 25.50343828931941,
+    "sample": 26.147064614347627,
+    "between": 2.490737817281871,
+    "alias_and_pad": 2.027695763705231e-06
+   }
+  },
+  "calibration": {
+   "offered": 21094,
+   "n": 880,
+   "reset_count": 0,
+   "transported": 880,
+   "positive": 186,
+   "error": 3.435585149702547e-13,
+   "omit_1": 36.044284130088016,
+   "omit_2": 22.154475688533413,
+   "omit_3": 20.59233638056819,
+   "omit_all": 58.92948931356305,
+   "reset": 234.98195737770544,
+   "carry": 0.0
+  }
+ },
+ "L3-2804": {
+  "0": {
+   "receipt_match": false,
+   "writes": 112,
+   "first_changed_sign": null,
+   "first_changed_setting": 2,
+   "first_large_difference": 87,
+   "first_24_max_error": {
+    "lo": 1.638689184346731e-12,
+    "hi": 1.638911228951656e-12,
+    "rate": 5.468958619303521e-12,
+    "close": 2.1875834477214084e-12
+   },
+   "max_contrast_error": 1.7763568394002505e-15,
+   "changed_first_24": 0,
+   "changed_total": 0,
+   "max_error": {
+    "lo": 0.0022531910946508305,
+    "hi": 0.0022531910946499423,
+    "rate": 0.005230476832172037,
+    "close": 0.003908352607135512
+   }
+  },
+  "1279": {
+   "receipt_match": false,
+   "writes": 112,
+   "first_changed_sign": null,
+   "first_changed_setting": 2,
+   "first_large_difference": 87,
+   "first_24_max_error": {
+    "lo": 1.638689184346731e-12,
+    "hi": 1.638911228951656e-12,
+    "rate": 5.468958619303521e-12,
+    "close": 2.1875834477214084e-12
+   },
+   "max_contrast_error": 1.7763568394002505e-15,
+   "changed_first_24": 0,
+   "changed_total": 0,
+   "max_error": {
+    "lo": 0.0022531910946508305,
+    "hi": 0.0022531910946499423,
+    "rate": 0.005230476832172037,
+    "close": 0.003908352607135512
+   }
+  },
+  "refinement": {
+   "slots": {
+    "lower": 17.687745564856375,
+    "sample": 18.309289680654427,
+    "between": 2.425470321982862,
+    "alias_and_pad": 1.758572529076011e-06
+   },
+   "ports": {
+    "lower": 15.377090079383624,
+    "sample": 16.002324856410546,
+    "between": 2.821868099536222,
+    "alias_and_pad": 1.7940713400589278e-06
+   }
+  },
+  "calibration": {
+   "offered": 21975,
+   "n": 789,
+   "reset_count": 0,
+   "transported": 789,
+   "positive": 183,
+   "error": 1.9798052086628104e-13,
+   "omit_1": 16.50941433080518,
+   "omit_2": 18.420929517318093,
+   "omit_3": 13.30049867116293,
+   "omit_all": 41.10736217527037,
+   "reset": 224.52479860102167,
+   "carry": 0.0
+  }
+ },
+ "L3-3804": {
+  "0": {
+   "receipt_match": false,
+   "writes": 259,
+   "first_changed_sign": 129,
+   "first_changed_setting": 2,
+   "first_large_difference": 74,
+   "first_24_max_error": {
+    "lo": 3.0448976673369543e-12,
+    "hi": 3.0448976673369543e-12,
+    "rate": 9.557687974393048e-12,
+    "close": 5.004663350405281e-12
+   },
+   "max_contrast_error": 3.552713678800501e-15,
+   "changed_first_24": 0,
+   "changed_total": 950,
+   "max_error": {
+    "lo": 3.5919611713905724,
+    "hi": 3.5919611713905724,
+    "rate": 4.216451764484733,
+    "close": 3.5919611713905724
+   }
+  },
+  "1279": {
+   "receipt_match": false,
+   "writes": 259,
+   "first_changed_sign": 129,
+   "first_changed_setting": 2,
+   "first_large_difference": 74,
+   "first_24_max_error": {
+    "lo": 3.0448976673369543e-12,
+    "hi": 3.0448976673369543e-12,
+    "rate": 9.557687974393048e-12,
+    "close": 5.004663350405281e-12
+   },
+   "max_contrast_error": 3.552713678800501e-15,
+   "changed_first_24": 0,
+   "changed_total": 950,
+   "max_error": {
+    "lo": 3.5919611713905724,
+    "hi": 3.5919611713905724,
+    "rate": 4.216451764484733,
+    "close": 3.5919611713905724
+   }
+  },
+  "refinement": {
+   "slots": {
+    "lower": 15.064186873106495,
+    "sample": 15.635644613894907,
+    "between": 1.9241850569270893,
+    "alias_and_pad": 1.8068955509253295e-06
+   },
+   "ports": {
+    "lower": 18.142425393079836,
+    "sample": 18.70811905576859,
+    "between": 1.9148656169920135,
+    "alias_and_pad": 1.8094151834960643e-06
+   }
+  },
+  "calibration": {
+   "offered": 21703,
+   "n": 846,
+   "reset_count": 0,
+   "transported": 846,
+   "positive": 175,
+   "error": 1.4055423491754482e-13,
+   "omit_1": 23.070966627100958,
+   "omit_2": 6.837996973039369,
+   "omit_3": 22.865840493717627,
+   "omit_all": 39.2323696973719,
+   "reset": 251.3038217261211,
+   "carry": 0.0
+  }
+ },
+ "L3-41004": {
+  "0": {
+   "receipt_match": false,
+   "writes": 272,
+   "first_changed_sign": 122,
+   "first_changed_setting": 2,
+   "first_large_difference": 77,
+   "first_24_max_error": {
+    "lo": 1.1741718708435656e-12,
+    "hi": 1.1743939154484906e-12,
+    "rate": 5.42343947529389e-12,
+    "close": 2.148947686464453e-12
+   },
+   "max_contrast_error": 3.552713678800501e-15,
+   "changed_first_24": 0,
+   "changed_total": 872,
+   "max_error": {
+    "lo": 3.433975706478326,
+    "hi": 3.433975706478326,
+    "rate": 4.372998675401204,
+    "close": 3.4339757064783263
+   }
+  },
+  "1279": {
+   "receipt_match": false,
+   "writes": 272,
+   "first_changed_sign": 122,
+   "first_changed_setting": 2,
+   "first_large_difference": 77,
+   "first_24_max_error": {
+    "lo": 1.1741718708435656e-12,
+    "hi": 1.1743939154484906e-12,
+    "rate": 5.42343947529389e-12,
+    "close": 2.148947686464453e-12
+   },
+   "max_contrast_error": 3.552713678800501e-15,
+   "changed_first_24": 0,
+   "changed_total": 872,
+   "max_error": {
+    "lo": 3.433975706478326,
+    "hi": 3.433975706478326,
+    "rate": 4.372998675401204,
+    "close": 3.4339757064783263
+   }
+  },
+  "refinement": {
+   "slots": {
+    "lower": 12.424568746036554,
+    "sample": 12.942968445421709,
+    "between": 1.6472990266301488,
+    "alias_and_pad": 1.6029408756689895e-06
+   },
+   "ports": {
+    "lower": 7.814996874817251,
+    "sample": 8.270099084907205,
+    "between": 1.813839304308008,
+    "alias_and_pad": 1.6286470221426618e-06
+   }
+  },
+  "calibration": {
+   "offered": 21887,
+   "n": 782,
+   "reset_count": 0,
+   "transported": 782,
+   "positive": 164,
+   "error": 1.5115686480271506e-13,
+   "omit_1": 13.378097897548152,
+   "omit_2": 17.633563436228957,
+   "omit_3": 12.917626575086878,
+   "omit_all": 32.17812379297165,
+   "reset": 202.63058728551113,
+   "carry": 0.0
+  }
+ }
+}
