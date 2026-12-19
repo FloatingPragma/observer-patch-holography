@@ -1,0 +1,28 @@
+{
+ "collider": "1510d6f5e11f963990f80451bf813f30eab4ccac",
+ "kernel_sha256": "58d981a28455cb991acc2d999dd9b5616986d671506c8997127ec7b98f4688a2",
+ "numpy": "2.3.5",
+ "plan": "cea69270e1e89ae077081f190a597cd898ffd57f6fd5f0feb4614f0d4d08cef5",
+ "cases": {
+  "shuttle/L3-1130007/quiet": {
+   "writes": 4905,
+   "strict": 183,
+   "files": {
+    "home.json": "59d493c284a546069ce0157033645557c17a25b45d495c1b8c7ccc8d92de1942",
+    "pass.npz": "a8268396c055cbd66999712f313445616ad204bee477f241c62c3aa5b020132f",
+    "versions.npz": "5a456dea73b029c1729e80c8906a83e8a71d60f1ec2f60dddb7674819fa403b1"
+   }
+  }
+ },
+ "frozen": {
+  "FRESH_PLAN.md": "73a949527a2a35bdacf59809e59233a89c9f97ff3e3de76a86911d2fff7cd6b9",
+  "EARLY_PLAN.md": "5d7f95e0ab25054e89a58298f68efeb3ee1f452ceeed74ff98639881f0f88536",
+  "FRONT_PLAN.md": "e5e40f6a8096e6b3273840117ec793ab4dd5d577eab3f397d9a5fe3647f59ea6",
+  "front.json": "d3742aa4a05a3ae1fe4496d4ecdc297a2771e537f795b20ae7f2846dadf7cb37",
+  "drive.py": "39e179968e25d2c74e7eeea4e90cd0517f8469bc64418004d880f0e674c0a80f",
+  "beacon.py": "7387f38e999f4ec6dd0918a471c686115862dda85a69fbac6b7f250d5737fac5",
+  "early.py": "5e266d3cd294ef9a81167699bc2dbd28e40d5bd4e11639f978c73e9dbb9f03a9",
+  "front.py": "d1aa6f045b2ee5a1a01d4f097f66603aed2f74435d2ff5c8df2fba52ca0d36de",
+  "fresh.py": "1e83bae31ce4663506620f0332b29a4e9927f13c6badb563b5df5061709ba5dc"
+ }
+}

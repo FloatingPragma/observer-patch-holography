@@ -21,7 +21,10 @@ ARCHIVES = (
 def open_survey(root: Path, receiver: int):
     root = Path(root)
     manifest = (root / "manifest.json").read_bytes()
-    for key, pin in ARCHIVES:
+    # The original four-survey panel remains fixed. Admit the separately
+    # registered prospective arrival test without adding a training record.
+    separate = ("shuttle/L3-1130007/quiet", HERE.parent / "beacon" / "fresh_l3")
+    for key, pin in (*ARCHIVES, separate):
         if (pin / "manifest.json").read_bytes() == manifest:
             break
     else:

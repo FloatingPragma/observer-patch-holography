@@ -19,8 +19,18 @@ On [one settled L3 sphere](transit/README.md), home 0 can follow
 a positive charge across 190 closes. A plane and a three-dimensional
 chart both accommodate the motion. On the last 182,000 comparisons
 a narrower forecast from earlier delays alone covers every arrival.
-The three-dimensional chart misses 440. This leaves depth and
-physical propagation open.
+The original three-dimensional chart misses 440. A [new placement](beacon/REFIT.md)
+reduces that count to 38. Seven measured paths exclude perfect
+agreement in any fixed Euclidean dimension with this calibration.
+
+On [a new settlement](beacon/README.md), a double moves from 688
+to 664. Its sign and timing help predict both electric and loop
+readings at distant homes. Receiver 0 can check this from its
+delivered records. The [loop response](beacon/FRONT.md) depends
+on location. Surface and interior distances predict it equally
+well within detector errors. [Later emissions](beacon/AGING.md)
+disfavour both tested extrapolations of a changing clock rate.
+Depth, expansion and gravitational response remain open.
 
 | Question | Finding |
 |---|---|
@@ -31,6 +41,7 @@ physical propagation open.
 | Does a clock also read the route? | [Fresh hand signs](clock_path/README.md) favour the recorded path in 37 of 42 comparisons. The [free turn check](hands/README.md) leaves a whole-turn ambiguity. |
 | Can a returning charge pay for the transfers? | [Holds](cycles/README.md) and [repeated arrivals](arrivals/README.md) challenge two simple energy accounts. A whole stationary write at each end gives insufficient precision. |
 | Is there a 3+1D description with particles? | [A conserved current on localized paths](current/README.md) fits the flux changes in a supplied chart. The records also fit transport on the contact network. |
+| Can one observer measure both a path and an independent circulation? | [Two journeys](beacon/PAIR.md) resolve both signals on the same openings even with the wider error allowance. |
 | Does this establish gravity? | The [flux bound](current/README.md#what-would-require-gravity) and [optical bound](optics/README.md) have different physical premises. Neither set is complete. |
 
 ### Can one receiver predict the field?

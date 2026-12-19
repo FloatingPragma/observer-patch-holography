@@ -25,7 +25,8 @@ Counts of executions are separate from counts of independent starts.
 | [Fresh L3](circulation/level3_repeat/manifest.json) | 1 | 514 | Same three tests on a second neutral start |
 | [Held phase test](propagation/held_l3/manifest.json) | 1 | 1,717 | Fresh ordinary L3 with the local predictor fixed |
 | [Home 0 forecast](propagation/before_l3/manifest.json) | 1 | 4,128 | Fresh ordinary L3, four local writes ahead |
-| **Total** | **253** | **31,377** | Includes Spindle comparisons and repeated starts |
+| [Blind profile](beacon/fresh_l3/manifest.json) | 1 | 4,905 | Fresh ordinary L3 with seven profile predictions fixed |
+| **Total** | **254** | **36,282** | Includes Spindle comparisons and repeated starts |
 
 ## What the receiver sees
 
@@ -261,6 +262,10 @@ Use these same four archives for the [route, clock and
 electric comparisons](transit/README.md#replay). The last
 test uses 1020040 alone. Keep the coordinates in the saved
 certificates when checking the forecasts.
+
+The [single transfer and later emission tests](beacon/README.md#replay)
+use these four archives and a fifth ordinary L3, 1130007. The
+linked commands also check the four additional finite proofs.
 
 ~~~sh
 cd Lean
