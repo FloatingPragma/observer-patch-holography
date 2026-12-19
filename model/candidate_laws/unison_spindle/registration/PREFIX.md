@@ -173,7 +173,9 @@ distant detectors. A noisier reader could decide later even at
 a fixed separation. In particular these lags supply neither
 a first physical arrival nor evidence for a common increase in
 separation. Clocked emissions and receptions at independently
-calibrated stations would test a frequency shift.
+calibrated stations would test a frequency shift. An
+[independent reading between the decisions](PERIOD.md)
+compares the intervals on these and six further settlements.
 
 ## Replay
 

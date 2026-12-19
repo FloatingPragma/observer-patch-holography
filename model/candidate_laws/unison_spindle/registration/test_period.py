@@ -6,7 +6,7 @@ import pytest
 from scipy.stats import f
 
 from .. import clock_trial as trial, law
-from . import period
+from . import fresh, period, prefix, repeat
 
 
 def test_disjoint_contacts_and_placement():
@@ -55,3 +55,31 @@ def test_reversing_the_two_intervals_inverts_the_ratio():
     for key in period.READINGS:
         assert p[key]['raw']*q[key]['raw'] == pytest.approx(1.)
         np.testing.assert_allclose(p[key]['interval'], 1/np.array(q[key]['interval'])[::-1])
+
+
+def test_electrical_repeat_preserves_opposite_directions():
+    directory = law.HERE/'registration'
+    base = json.loads((directory/'period.json').read_bytes())
+    other = json.loads((directory/'repeat.json').read_bytes())
+    assert set(other['cases']).isdisjoint(other['excluded'])
+    assert set(other['cases']) | set(other['excluded']) == set(fresh.KEYS)
+    assert len(other['cases']) == 6 and len(other['excluded']) == 42
+    assert other['counts'] == prefix.summary(other['decisions'])
+    assert other['direction'] == repeat.directions(other['cases'])
+    assert other['direction']['shorter'] == 2 and other['direction']['longer'] == 4
+    assert sum(v['truth'][2] == 1 for v in other['decisions'].values()) == 3
+    for arm in [*base.values(), other]:
+        r = period.comparisons(arm['cases'])
+        assert r['short_over_near']['accumulated']['interval'][1] < .68
+        by_label = r['far_over_near']['individual']['per_label']
+        assert by_label[0] < 1 < by_label[1]
+        a, b = r['far_over_near']['individual']['interval']
+        if arm is other:
+            assert a < 1 < b
+        else:
+            assert b < 1
+        saved = arm.get('ratios', arm.get('measurements'))
+        for key in r:
+            for mode in period.READINGS:
+                np.testing.assert_allclose(r[key][mode]['interval'], saved[key][mode]['interval'],
+                                           rtol=2.e-6)

@@ -21,6 +21,12 @@ calibrated reading. The detector that allows an arbitrary
 positive gain misses two distant pairs. Decision times
 vary with the detector.
 
+**[Does the interval between messages change?](PERIOD.md)**
+The distant group needs more reports to decide each message
+on all fourteen cases and all six further cases with the
+calibrated reader. A shorter interval between its decisions
+on one electrical comparison fails to repeat.
+
 **[Can receivers learn both angles without being given either rate?](BLIND.md)**
 After calibration on unit loads the two readers predict signs on
 33,233 fresh charged arrivals. The same angles fit both signs of
