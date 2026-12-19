@@ -14,6 +14,17 @@ closed flux differences in a conditional 3+1D chart. The
 records leave inertial mass, three-dimensional motion and the
 source of gravity open.
 
+**Does the field remember a trip?** In [four public L3
+histories](three_station/after_return/early/README.md), a receiver
+using the full delivery can recover one hidden early departure
+or hold after the charge has returned. The local comparison
+alone falls short and a late decoder fails across machines.
+[Three routes](three_station/after_return/stress/README.md)
+constrain the gravity of that charge if the meters are calibrated
+to a Maxwell field and null balance holds. The [work on closed
+trips](three_station/cycles/README.md) leaves an energy source
+to identify.
+
 **Does the angular response show expansion?** In all four
 settled L3 histories the [two broad angular bands](optical_response/ANGULAR.md)
 respond more weakly late in the records. A direct radius

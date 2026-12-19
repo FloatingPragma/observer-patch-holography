@@ -1,0 +1,107 @@
+{
+ "kernel": "1510d6f5e11f963990f80451bf813f30eab4ccac",
+ "sha256": "58d981a28455cb991acc2d999dd9b5616986d671506c8997127ec7b98f4688a2",
+ "seed": 202612191815,
+ "picks": {
+  "L3-1804": {
+   "label": 2,
+   "edge": 390,
+   "start": 82,
+   "other": 33,
+   "sign": -1,
+   "stay": 1
+  },
+  "L3-2804": {
+   "label": 2,
+   "edge": 244,
+   "start": 73,
+   "other": 78,
+   "sign": 1,
+   "stay": 1
+  },
+  "L3-3804": {
+   "label": 2,
+   "edge": 6,
+   "start": 320,
+   "other": 96,
+   "sign": 1,
+   "stay": -1
+  },
+  "L3-41004": {
+   "label": 2,
+   "edge": 466,
+   "start": 1193,
+   "other": 1198,
+   "sign": 1,
+   "stay": 1
+  }
+ },
+ "plan": "7c0727aa7a937144c610c1e225887fc662fe12e49f3cb0ef71e979afe02f45b3",
+ "numpy": "2.3.5",
+ "arms": {
+  "L3-1804-0": {
+   "writes": 316,
+   "files": {
+    "home.json": "f35ef57ee148b95ae1c50d55a22cbcedc5f62b3362596788114caddf456d6d67",
+    "pass.npz": "f96dcf93c0e3e7b5de579caab8b754429c62b59054880af2980ff625e6f4efa6",
+    "versions.npz": "9bbb0ddfafa030b4fe929a3902f821283c18b9204595c8793248b79e69b288bc"
+   }
+  },
+  "L3-1804-1": {
+   "writes": 316,
+   "files": {
+    "home.json": "903814354c59a6da8a3f49a761ad3615740dc7f6b75837d5c842cea115b2221b",
+    "pass.npz": "fa9bc045ce9d14245ce641e1b861513ab01b384b888bae5b8830c1ead77fef56",
+    "versions.npz": "108d35703c58a48469c87158ec688c7ad8e9574a6310f640bc941ac1f3edec70"
+   }
+  },
+  "L3-2804-0": {
+   "writes": 112,
+   "files": {
+    "home.json": "81fdf4acfe654911f5294d718eca59ddc31981cbbda0dec2e9ad525a0968e5ae",
+    "pass.npz": "433d8fa646bed8e4cbb7921a27f2284b23c8ea402e7dad15af9e7d8b662790e6",
+    "versions.npz": "921fd2dad60c48f65701e13d3d15ef680e99099fb70379cfbfe7708f409fe9af"
+   }
+  },
+  "L3-2804-1": {
+   "writes": 112,
+   "files": {
+    "home.json": "02321d45b9a869a349ba019113becad0cc9fee19215d566fb75fe513f65ca36d",
+    "pass.npz": "3549c836fef01c91c3c307c13c2ff5b2506c4bf18df48a4f762d8e2110eb480e",
+    "versions.npz": "1e5c3ba7ee21d05127ef491f9ef78c4e1adc3ebf1189672685113fd20e5531e9"
+   }
+  },
+  "L3-3804-0": {
+   "writes": 259,
+   "files": {
+    "home.json": "f941776e4666f46e7bc03538fbccff68e34b99c944bc487c9a5d5146c061c036",
+    "pass.npz": "5742f555ba7c157728109f599bc38a03f6c13153f762fcbc35527241754fdeaf",
+    "versions.npz": "d60e24502bbbb4c0bdb51cc78f051e3d9b02185a1af108f6facad9f6468dc3dc"
+   }
+  },
+  "L3-3804-1": {
+   "writes": 259,
+   "files": {
+    "home.json": "5cbae8909d5b6a0293e6254be52fa811349b17c5e3777d024c8a2fc5f9a06a95",
+    "pass.npz": "c94558701407f141c35d9eff97e4dc7506f19c374390ea5ee7b8711d849e3fa4",
+    "versions.npz": "6e6c6e94cbb28916fa334f9a6099873bb14c744cd96db24b75b611dcdf033574"
+   }
+  },
+  "L3-41004-0": {
+   "writes": 272,
+   "files": {
+    "home.json": "39b0ea793c4f4d0bd1125736f2b8e1795d6e22f5bdb97fd1b784e281db0bc817",
+    "pass.npz": "8839d5eb883fcbe41694b043236f0010bd7f55d9027b8fa56dd59045bd1e9cbf",
+    "versions.npz": "d020d1961dda3d6f451941df83863e37d138aeed7c6fe141619e25e12656b8a8"
+   }
+  },
+  "L3-41004-1": {
+   "writes": 272,
+   "files": {
+    "home.json": "3e1855a45d8d8f402c85ac74c463ebfe13b5a3d9ec9e9777f9f595f3a576afd1",
+    "pass.npz": "20e67d3524d91eb38157e3c51ce9ab3f1fcd95d362b0b06797ff28e86aad2310",
+    "versions.npz": "8763152cc79d00a4e37bb7e79da357ea6e81495ed536daf2c948b9b15aff41ae"
+   }
+  }
+ }
+}

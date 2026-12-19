@@ -7,6 +7,14 @@ location. A motionless source fails. The [motion test](kinetics/README.md)
 also shows how easily the order of the appointments can mimic
 a preference for travelling forward.
 
+**What remains after return?** [Fresh detector runs](after_return/README.md)
+resolve a delayed response even when every later transaction agrees.
+[Single journal tests](after_return/early/README.md) recover an
+earlier choice on four published spheres using the full delivery.
+[Work readings](cycles/README.md) constrain an isolated particle
+interpretation. [Three routes and one charge](after_return/stress/README.md)
+give conditional limits on which gravitational readings can agree.
+
 **What this gives a particle description.** The observers can
 describe the transactions by localized signed paths with a
 conserved current. They can test the resulting flux predictions.
