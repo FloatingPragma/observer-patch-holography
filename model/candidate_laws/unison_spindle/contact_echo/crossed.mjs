@@ -8,6 +8,12 @@ import { pathToFileURL } from 'node:url';
 import { inflateSync } from 'node:zlib';
 
 const [root, kernel, arm, setting, repeat] = process.argv.slice(2);
+const locate = setting.startsWith('loc-');
+const [booking, launch, meter, bit] = setting.slice(4).split('-').map(Number);
+if (locate) {
+  assert(/^loc-\d+-\d+-\d+-[01]$/.test(setting) && repeat === undefined);
+  assert(booking >= 4194093 && booking <= 4286093 && launch > 0 && meter < 480);
+}
 const front = setting.startsWith('front-');
 const gates = [13, 32, 68, 70, 99, 257, 259, 288, 355, 420];
 const chosen = setting.slice(6);
@@ -16,14 +22,14 @@ const hand = repeat?.startsWith('hand-');
 const fresh = !hand && repeat !== undefined;
 if (fresh) assert(/^(0|[1-9]\d*)$/.test(repeat) && Number(repeat) < (front ? 64 : 128));
 if (front && fresh) assert.equal(chosen, ['ref', '68', '99', 'both'][Number(repeat) % 4]);
-const original = front ? '0000001000' : '1110';
-const pattern = front ? gates.map((gate, i) => {
+const original = locate ? String(bit) : front ? '0000001000' : '1110';
+const pattern = locate ? String(1-bit) : front ? gates.map((gate, i) => {
   const swap = chosen === 'both' ? [68, 99].includes(gate) : chosen === String(gate);
   return String(Number(original[i]) ^ Number(swap));
 }).join('') : setting;
 if (hand) assert(pattern === '1110' && /^hand-(0|[1-9]\d*)$/.test(repeat)
   && Number(repeat.slice(5)) < 192);
-assert(['loom', 'spindle'].includes(arm) && (front || /^[01]{4}$/.test(pattern)));
+assert(['loom', 'spindle'].includes(arm) && (front || locate || /^[01]{4}$/.test(pattern)));
 const git = (...args) => execFileSync('git', ['-C', root, ...args], {encoding: 'utf8'}).trim();
 assert.equal(git('rev-parse', 'HEAD'), kernel);
 assert.equal(git('status', '--porcelain'), '');
@@ -32,8 +38,9 @@ const { Generator, defaultRng } = await load('docs/kernel/random.js');
 const { simulate, Loom } = await load('docs/kernel/loom.js');
 const { Spindle } = await load('docs/kernel/spindle.js');
 const { LAWS, recordFiles, writeRecord, loadRecord, deliverAndAudit } = await load('tools/unison.mjs');
-const seed = 4286093;
-const sites = front ? [375, 118, 232, 182, 434, 86, 212, 47, 207, 170].map(e => [1, e])
+const seed = locate ? booking : 4286093;
+const sites = locate ? [[launch, meter]]
+  : front ? [375, 118, 232, 182, 434, 86, 212, 47, 207, 170].map(e => [1, e])
   : [[22, 407], [27, 407], [37, 87], [35, 87]];
 const path = resolve('records', 'L2-' + seed);
 const normal = Generator.prototype.normal;
