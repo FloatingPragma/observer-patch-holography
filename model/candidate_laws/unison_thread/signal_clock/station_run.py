@@ -14,7 +14,7 @@ from . import pulse_rate, rate
 from .run import HERE, s
 
 VIEW = HERE / "station_view"
-ROUTES = {1033: (1026, 1038, 1033), 1038: (1035, 1033, 1038)}
+ROUTES = {1033: (1026, 1038, 1033), 1038: (1035, 1033, 1038), 1215: (1206, 1212, 1215)}
 BOOK = {
     str(1753001 + i): (1753001 + i, rate.B[i // 2 % 2], 2 * (i % 2) - 1)
     for i in range(32)
@@ -41,12 +41,20 @@ def chart():
     return layout, lookup
 
 
-@contextmanager
 def prepare(seed, h, q):
-    reserve, middle, _ = ROUTES[h]
+    return prepare_at(seed, [(h, q, 162)])
+
+
+@contextmanager
+def prepare_at(seed, settings, quiet=False):
+    finish = max(t for _, _, t in settings)
     mesh, lookup = chart()
     low = mesh.pair[:, 0]
-    slots = {u: np.flatnonzero((mesh.pair == u).any(axis=1)) for u in ROUTES[h]}
+    slots = {
+        u: np.flatnonzero((mesh.pair == u).any(axis=1))
+        for h, _, _ in settings
+        for u in ROUTES[h]
+    }
     used = []
 
     class Instrument(np.random.Generator):
@@ -59,7 +67,9 @@ def prepare(seed, h, q):
                 raise ValueError("unexpected draw")
             self.loaded = True
             a.fill(1)
-            a[h], a[reserve] = (6, 0) if q > 0 else (0, 6)
+            for h, q, _ in settings:
+                reserve = ROUTES[h][0]
+                a[h], a[reserve] = (6, 0) if q > 0 else (0, 6)
             return a
 
         def normal(self, *, size):
@@ -76,16 +86,28 @@ def prepare(seed, h, q):
                 turn = ids[(z[0, ids] > z[1, ids]) != wanted]
                 z[:, turn] = z[::-1, turn].copy()
 
-            keep(h, q)
-            if self.count <= 161:
-                keep(reserve, -q)
-            elif self.count == 162:
-                keep(reserve, -q, middle)
-                keep(middle, -q, h)
-            elif self.count == 163:
-                keep(middle, -q, h)
-            else:
-                raise ValueError("expected cancellation by 163")
+            for h, q, send in settings:
+                reserve, middle, _ = ROUTES[h]
+                if quiet:
+                    from ..source_release.run import truncate
+
+                    i = slots[h]
+                    avg = z[:, i].mean(axis=0)
+                    a = truncate(
+                        (z[0, i] - z[1, i]) / np.sqrt(2), -1e-7, 1e-7
+                    ) / np.sqrt(2)
+                    z[0, i], z[1, i] = avg + a, avg - a
+                if self.count <= send + 1:
+                    keep(h, q)
+                    if self.count < send:
+                        keep(reserve, -q)
+                    elif self.count == send:
+                        keep(reserve, -q, middle)
+                        keep(middle, -q, h)
+                    else:
+                        keep(middle, -q, h)
+            if self.count > finish + 1:
+                raise ValueError("missed release")
             return z
 
     def start(key):
@@ -99,18 +121,15 @@ def prepare(seed, h, q):
         s.shuttle, "np", SimpleNamespace(random=SimpleNamespace(default_rng=start))
     ):
         yield
-    if len(used) != 1 or not used[0].loaded or used[0].count not in (162, 163):
+    if (
+        len(used) != 1
+        or not used[0].loaded
+        or used[0].count not in (finish, finish + 1)
+    ):
         raise ValueError("wrong length")
 
 
-def one(job):
-    kernel, root, key, setting = job
-    seed, h, q = setting
-    with prepare(*setting):
-        sample = s.law.settle(3, seed, kernel)
-    with prepare(*setting):
-        s.check_replay(sample, s.law.simulate(3, seed, late=True))
-    seals = s.run.check_copies(*sample)
+def window(sample, h, seals):
     info, tape, sign, stamp = s.law.deliver(*sample, h)
     if stamp["receiver"] != h or stamp["active_sha256"] != seals[0]["active_sha256"]:
         raise ValueError("probe delivery")
@@ -128,11 +147,9 @@ def one(job):
         raise ValueError("unmatched contact")
     back = code[u, lab, hit.argmax(-1)]
     ids = chart()[1][sites[None, :, None], lab]
-    if ids.min() < 0 or np.count_nonzero(sign[:, h]) != 1 or not sign[-1, h]:
+    if ids.min() < 0 or np.count_nonzero(sign[:, h]) != 1:
         raise ValueError("probe read")
-    file = root / (key + ".npz")
-    np.savez_compressed(
-        file,
+    return stamp, dict(
         lab=lab,
         word=code[:, sites],
         other=back,
@@ -140,6 +157,20 @@ def one(job):
         hi=tape["hi"][u, ids],
         sign=sign[:, sites],
     )
+
+
+def one(job):
+    kernel, root, key, setting = job
+    seed, h, q = setting
+    with prepare(*setting):
+        sample = s.law.settle(3, seed, kernel)
+    with prepare(*setting):
+        s.check_replay(sample, s.law.simulate(3, seed, late=True))
+    seals = s.run.check_copies(*sample)
+    stamp, data = window(sample, h, seals)
+    n = sample[0]["passes"]
+    file = root / (key + ".npz")
+    np.savez_compressed(file, **data)
     print(key, n, flush=True)
     return key, dict(
         setting=setting,

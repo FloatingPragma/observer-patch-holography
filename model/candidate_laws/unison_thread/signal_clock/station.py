@@ -12,13 +12,13 @@ from . import station_run as run, retime as fit
 check = fit.check
 
 
-def verify(a, h, q):
+def verify(a, h, q, send=162):
     sites = np.asarray(run.ROUTES[h])
     mesh, index = run.chart()
     labels = a["lab"]
     words = a["word"]
     n = len(words)
-    check(n in (162, 163) and words.shape == (n, 3, 3), "duration")
+    check(n in (send, send + 1) and words.shape == (n, 3, 3), "duration")
     ids = index[sites[None, :, None], labels]
     check(ids.min() >= 0 and np.all(np.diff(np.sort(ids), axis=-1) > 0), "neighbours")
     lower = sites[None, :, None] < labels
@@ -33,7 +33,7 @@ def verify(a, h, q):
     np.testing.assert_array_equal(new[:-1, :, -1], old[1:, :, 0])
     np.testing.assert_array_equal(old[0, :, 0], [1 - q, 1, 1 + q])
     np.testing.assert_array_equal(abs(a["sign"]), run.s.law.trigger(words))
-    check(np.all(new[:161] == [[1 - q] * 3, [1] * 3, [1 + q] * 3]), "hold")
+    check(np.all(new[: send - 1] == [[1 - q] * 3, [1] * 3, [1 + q] * 3]), "hold")
     # Inspect every changed load, including each contact's reverse copy.
     changes = {}
     for t, j, k in np.argwhere(new != old):
@@ -44,7 +44,7 @@ def verify(a, h, q):
         check(a["other"][t, j, k] == words[t, b, r], "changed contact")
         changes[int(t) + 1, int(j), b] = int(new[t, j, k] - old[t, j, k])
     check(
-        changes == {(162, 0, 1): q, (162, 1, 0): -q, (n, 1, 2): q, (n, 2, 1): -q},
+        changes == {(send, 0, 1): q, (send, 1, 0): -q, (n, 1, 2): q, (n, 2, 1): -q},
         "release",
     )
     check(not np.isin(words[:, 2], fit.link.SWAP).any(), "replacement")
