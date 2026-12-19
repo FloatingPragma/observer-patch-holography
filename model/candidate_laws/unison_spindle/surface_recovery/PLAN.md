@@ -53,3 +53,41 @@ from the reconstruction. A supplied channel grouping or an
 assumed response class must stay explicit. A closed surface
 alone gives no independent measurement of physical length,
 depth, clock rate, expansion or gravity.
+
+## Stronger check before scoring the second panel
+
+The first panel informed this analysis, including a pilot using
+all four parts. For each panel use only the first three parts
+for reconstruction and the last part for a separate test. The
+original five windows use a six-standard-error cutoff for the
+two-sided projection and six above the root count for the loop
+error norm. For the additional analysis use only width four,
+the same norm bound and 5.75 for the projection. Give the
+residual squared norm an upper chi-square tail of one in a
+million per contact. Keep at most two contributing loops but
+remove the magnitude bound. Enclose possible coefficients for
+each pair by completing the square in the residual test. Check
+whether the two loops with largest absolute projection must
+be present with the indicated signs for every remaining pair.
+
+Test the inferred circulation with independent detector errors
+on the last 192 starts in each bank. Once incidence is recovered,
+use magnitude two divided by the recovered loop degree with the
+recovered signs. Test the whitened residual norm at width four
+on all contacts jointly per bank. Use a two-sided 0.001 allowance
+per bank. Shift the loop records by one report within each
+preparation as a control, dropping the first report of the
+unchanged and shifted versions.
+
+Given the loop pairs, recover each elementary triangle's oriented
+contact sum by cancelling its loop terms. Use the signed transfers
+on those three contacts to assign that triangle to a home from
+its load changes in the first three parts, allowing either
+orientation and preserving ties. In the last part predict
+each home's load change from its first opening through each close
+using only its three closing electric readings. Pool each
+predicted sign against the actual change. Test zero, unit gain
+and one report late per home. Report unresolved cases too.
+Use six standard errors in each direction and account for reuse
+of a close in successive comparisons. No scheduling interval
+is identified with a physical duration.
