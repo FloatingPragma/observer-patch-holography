@@ -8,7 +8,7 @@ from ...unison_loom import law as loom, reader
 from . import apparatus, routes
 
 
-def replay(folder, spindle):
+def replay(folder, spindle, *, instrument=None, budgets=None):
     log = json.loads((folder/'home.json').read_bytes())
     with np.load(folder/'pass.npz') as tape, np.load(folder/'versions.npz') as hands:
         tape, hands = dict(tape), dict(hands)
@@ -16,7 +16,11 @@ def replay(folder, spindle):
     links = reader.replay(log, tape, hands['hand'], stop=routes.PREFIX, report=True)['U']
     errors = []
 
-    class Compare(apparatus.SpindleTraveller if spindle else apparatus.LoomTraveller):
+    base = apparatus.SpindleTraveller if spindle else apparatus.LoomTraveller
+    if instrument is not None and not issubclass(instrument, base):
+        raise ValueError('incompatible instrument')
+
+    class Compare(instrument or base):
         def interact(self, codes, turns, link, flux):
             k = len(errors)
             if k < len(links):
@@ -38,4 +42,7 @@ def replay(folder, spindle):
     err = float(max(errors))
     if not 0 <= err < 1.e-9 or 4*len(mesh.visits)*sum(errors) > 5.e-7:
         raise ArithmeticError(f'unstable operator reconstruction for {folder.name}, {err}')
+    if budgets is not None:
+        # A path has at most one pulse and one link in each visit layer.
+        budgets.extend(2*len(mesh.visits)*e for e in errors)
     return err

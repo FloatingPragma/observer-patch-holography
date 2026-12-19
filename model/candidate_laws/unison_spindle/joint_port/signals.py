@@ -12,7 +12,7 @@ DTYPE = [('label', int), ('start', int), ('end', int), ('charge', int),
          ('tail', complex, (5,)), ('plus', bool)]
 
 
-def design(info, tape):
+def design(info, tape, *, frames=None):
     mesh = reader.layout(info)
     word = sphere._codes(info).reshape(mesh.n, -1, 3).astype(int).transpose(1, 0, 2)
     mask = (word//27 != word//3 % 3).any(axis=-1)
@@ -31,6 +31,10 @@ def design(info, tape):
         z = (tape['lo'][t]-tape['hi'][t])/np.sqrt(12)
         u = reader.pulses(ports.H[mesh.port], z)
         src, jumps, tied, full, _ = routes.trace(mesh, word[t], u, link)
+        if frames is not None:
+            edges = first[src]
+            head = np.where(side[src, None, None] > 0, u[edges], reader.adjoint(u[edges]))
+            frames.append((src, full @ reader.adjoint(head), mesh.port[edges], z[edges]*side[src]))
         end = np.flatnonzero(mask[t] & ready[src])
         start = src[end]
         after = word[t, end, -1]//3 % 3-1
@@ -52,8 +56,8 @@ def design(info, tape):
     return np.concatenate(rows)
 
 
-def open_signs(info, tape, signs):
-    d = design(info, tape)
+def open_signs(info, tape, signs, *, frames=None):
+    d = design(info, tape, frames=frames)
     observed = signs[d['label']-1, d['end']]
     if not np.all(abs(observed) == 1):
         raise ValueError('silent endpoint')
