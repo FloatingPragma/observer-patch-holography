@@ -28,6 +28,14 @@ uses a supplied polarization drive. A separate electric
 test with arbitrary magnetic history resolves different
 impulse gains in the first two bands.
 
+**[Can the field identify a charge twice?](charge_tracks/README.md)**
+On 96 fresh paired spheres, homes 0 and 319 hide all load
+signs. Of 3,247 paths, 33 meet the resolution requirement.
+The field gives 11 answers, all correct, with 22 ties.
+On the same paths the incoming clock predicts 468 arriving
+signs better overall than the receiving home's wait.
+The positive charges alone leave the Spindle clocks tied.
+
 **Can observers time charged transfers without calibrating delivery?**
 Homes 0 and 319 can reject a stopped triplet on 101,061 shared
 Spindle signs retaining charge, even with a free doublet phase
