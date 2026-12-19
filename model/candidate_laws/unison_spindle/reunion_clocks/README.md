@@ -15,6 +15,14 @@ law has not been found.
 [Design](DESIGN.md) · [Reader](report.py) · [Measurements](report.json)
 · [Checks](test_reunion.py) · [Placement proof](Placement.lean)
 
+**[Does the field keep responding during a wait?](FIELD.md)**
+On 11,991 fresh returns the two receivers can follow a field
+change on contacts carrying zero transfer. In 2,646 waits
+they also receive the later sign of the hand. In Spindle
+the pooled signs distinguish a turn during the wait from
+the tested final rotations that depend on the wait length.
+Individual detector calibrations leave little power.
+
 ## 2a · What the receivers compare
 
 Use the [288 paired L2 starts](../registration/LOCAL_TURN.md#replay).

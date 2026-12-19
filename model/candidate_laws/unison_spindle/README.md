@@ -370,6 +370,11 @@ difference. The transfers alone predict a difference inside
 the meter bounds. On these spheres, signs outside the matched
 arms exclude both electrical rates as universal clocks for
 the hand at the earlier calibration.
+On [11,991 fresh returns](reunion_clocks/FIELD.md) the two
+receivers match a field response during the wait to a later
+detector sign. Pooled signs distinguish a turn on the waiting
+arm from deferring the turn until arrival under the tested
+calibrations. The field and hand still permit different rates.
 The ordinary hand [resets between readings](HAND_MEMORY.md).
 The signs leave the corresponding proper time open. A comparison
 of two isolated hands would test the accumulated difference at
