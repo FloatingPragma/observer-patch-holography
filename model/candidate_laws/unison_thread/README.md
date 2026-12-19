@@ -29,6 +29,14 @@ using the same inside report unchanged at two radii with one area
 coefficient. Identifying physical positions and a boundary that
 observers can survey remains open.
 
+On [three ordinary settlements](seat_repeat/README.md) two homes can
+read the same four outcomes repeatedly. A [controlled comparison](seat_rim/README.md)
+gives an entropy bound at two sizes in a statistical geometry.
+[Keeping sender labels](seat_rim/PAIR.md) changes the coefficient.
+Neither a [one-interval mark](seat_rim/DEADLINE.md) nor the [last packet
+sweep](seat_rim/FRONT.md) supplies the physical area calibration.
+The [independent timing repeat](seat_range/EARLY.md) failed.
+
 ## How far did a reply travel?
 
 On two [controlled L1 spheres](active_echo/README.md) home 0 can

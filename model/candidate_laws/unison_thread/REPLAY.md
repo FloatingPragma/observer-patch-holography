@@ -6,6 +6,9 @@
 
 ## New measurements
 
+* [Boundary and timing tests](seat_rim/REPLAY.md) cover 2,120
+  complete L2 executions on one opening and compare with
+  [ordinary L3 readings](seat_repeat/README.md).
 * [Seat readings](seat_stock/REPLAY.md) cover 128 offer settings
   and 256 fresh continuations of one L2 opening. A [separate
   reader](seat_stock/OBSERVED.md#replay) checks three ordinary L3 histories.

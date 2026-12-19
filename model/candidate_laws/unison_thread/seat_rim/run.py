@@ -2,7 +2,7 @@
 
 from contextlib import contextmanager
 from itertools import product, permutations
-from math import asin, sin, cos, erf, sqrt, pi
+from math import asin, sin, cos, erf, sqrt
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
@@ -44,6 +44,8 @@ def setting(m, g):
     if m == 2:
         return 0.5, 0.0
     k = (0.4, 0.6)[m]
+    if g == 2:
+        return 0.95, k
     if not g:
         return 0.75, k
     v = stock(0.75, k)
@@ -83,8 +85,10 @@ def direct(pairs, config):
 
 
 @contextmanager
-def prepare(index, config, fixed=None):
-    stream = np.random.default_rng([SEED, 181, index])
+def prepare(index, config, fixed=None, *, condition=None, stream_id=181):
+    stream = np.random.default_rng(
+        [SEED, stream_id, index] if condition is None else [SEED, 182, index // 3]
+    )
     streams = []
     replay = []
 
@@ -102,13 +106,19 @@ def prepare(index, config, fixed=None):
                 raw = super().normal(size=size)
                 chosen = stream.normal(size=(2, len(EDGES)))
                 if fixed is None:
-                    direct(chosen, config)
+                    if condition is None:
+                        direct(chosen, config)
+                    else:
+                        condition(chosen, config, 5)
                     replay.append(chosen.copy())
                 else:
                     chosen = fixed
                 raw[:, EDGES] = chosen
                 return raw
-            return stream.normal(size=size)
+            z = stream.normal(size=size)
+            if condition is not None and self.count == 6 and size == (2, 480):
+                condition(z, config, 6)
+            return z
 
     def start(seed):
         if streams or seed != SEED:
@@ -124,14 +134,18 @@ def prepare(index, config, fixed=None):
         raise ValueError("comparison absent")
 
 
-def one(job):
+def one(job, *, condition=None, stream_id=181):
     kernel, root, key, config = job
-    with prepare(int(key), config) as prepared:
+    with prepare(
+        int(key), config, condition=condition, stream_id=stream_id
+    ) as prepared:
         sample = s.law.settle(2, SEED, kernel)
-    with prepare(int(key), config, prepared[0]):
+    with prepare(
+        int(key), config, prepared[0], condition=condition, stream_id=stream_id
+    ):
         s.check_replay(sample, s.law.simulate(2, SEED, late=True))
     seals = s.run.check_copies(*sample)
-    for h in (294, 258, 0):
+    for h in (294, 258, 295, 0) if stream_id == 183 else (294, 258, 0):
         head, tape, sign, seal = s.law.deliver(*sample, h)
         if (
             "seed" in head
