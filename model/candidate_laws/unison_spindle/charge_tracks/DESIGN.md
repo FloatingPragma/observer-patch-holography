@@ -92,3 +92,31 @@ field's answer. Test hand transport as in 2b, allowing
 \(\log 6000\)). Give the earlier unfiltered protocol as a
 comparison with its own allowances. No pooled decision
 across protocols, panels or observables.
+
+## 4 · Remove the signs of all other loads too
+
+This additional control was fixed during generation of the
+same 96 pairs, before reading their field outcomes. The
+previous resolution study on the 64 pairs was already known.
+Keep sections 2 and 3 unchanged.
+
+A joint load map could constrain one missing sign by its
+total. Hide **every** sign. Give the tracker just a bit for
+whether each holding differs from one before and after each
+contact. Infer motion from these bits alone. Stop reporting
+an identity at the first encounter. For background subtraction
+only, keep two coincident like charges on their respective
+homes and remove both at a cancellation. A tag has one unknown
+coefficient until removal. Give every other tag a separate
+free coefficient on each window. Project those responses out
+before fitting the sign of a moving tag. Use the complete
+meter, with columns on homes centred to sum to zero. Count
+rank failures as missing.
+
+Repeat the resolution screen, two-direction test, single
+meter check and clock test of section 3, with separate
+allowances on this one instrument. Keep all calls, including
+disagreements. Compare with the section 3 results on the
+same pairs. Agreement between the two procedures reuses the
+same noisy readings. It is a check for dependence on the
+input signs. It supplies no independent replication.
