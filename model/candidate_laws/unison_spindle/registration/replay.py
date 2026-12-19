@@ -12,7 +12,7 @@ from .. import clock_trial as trial, trial_booking as booking
 from . import calibrate, fresh, predict, terminal
 
 
-def direct(info, tape, angles, *, doublet=0., common=0.):
+def direct(info, tape, angles, *, doublet=0., common=0., scale=None, all_signs=False):
     """Use upper transaction words to recognize exchanges and the native link step."""
     grid = reader.layout(info)
     visits, pairs, order, _, _ = appointments(info)
@@ -34,7 +34,14 @@ def direct(info, tape, angles, *, doublet=0., common=0.):
     field = np.zeros((len(grid.pair), 5, 5), complex)
     answers = []
     for t in range(min(info['passes'], terminal.WIDTH)):
-        hand = np.einsum('aij,nja->nia', tick, hand)
+        if scale is None:
+            hand = np.einsum('aij,nja->nia', tick, hand)
+        else:
+            rates = scale[t, :, None, None]*angles
+            v = basis.conj().T@hand[:, :3]
+            v *= np.exp(-1j*w[:, None]*rates[:, None, :, 0])
+            hand[:, :3] = basis@v
+            hand[:, 3:] *= np.exp(-1j*rates[:, None, :, 1])
         pulse = np.sqrt(connection.S)*(tape['lo'][t]-tape['hi'][t])/2
         v = np.expm1(1j*pulse)[:, None, None]
         port = np.eye(5)+v*ports.P[grid.port]+v.conj()*ports.Q[grid.port]
@@ -55,7 +62,7 @@ def direct(info, tape, angles, *, doublet=0., common=0.):
         ask = (code//27 != code//3 % 3).any(axis=1)
         if (changed & ~ask).any():
             raise ValueError('exchange without readout')
-        ends = np.flatnonzero(changed & (code[:, -1]//3 % 3 != 1))
+        ends = np.flatnonzero(ask if all_signs else (changed & (code[:, -1]//3 % 3 != 1)))
         z = np.where(ends % 2, -1j, 1)
         answers.append(abs(hand[ends, 0]+z[:, None]*hand[ends, 3])**2/2)
         hand[ask] = reader.RESET[:, None]

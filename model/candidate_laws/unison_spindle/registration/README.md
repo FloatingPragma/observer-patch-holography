@@ -21,6 +21,14 @@ After calibration on unit loads the two readers predict signs on
 charge. The incoming hand's reset count and the receiving home's
 wait differ on 22,379 arrivals. The signs favour the incoming count.
 
+**[Can both stations time the same interval?](STATIONS.md)**
+On 1,258 repeated exchanges each home's history at least
+doubles its coverage. The signs and a separate electric
+reading reject a proposed clock rate proportional to the
+cube root of that coverage. The stations can compare their
+instruments between common events. Physical propagation time
+remains open.
+
 ## 2a · Which readings are shared?
 
 After settlement homes 0 and 319 check the complete active records,

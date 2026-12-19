@@ -26,6 +26,13 @@ per sign. A separate [comparison of clocks and local meters](registration/README
 finds an active turn in owners' private signs with unknown delivery
 phases. Whole turns and the physical duration remain open.
 
+**Do local clocks track the growing view?** On
+[1,258 repeated exchanges](registration/STATIONS.md)
+both stations at least double the number of origins in their
+histories. The hands and the other contacts reject a rate
+proportional to the cube root of that count at the tested
+calibration. The comparison leaves changes of distance open.
+
 **How far does an observer's view grow?** On twelve settled L2
 spheres, homes 0 and 319 can verify after delivery that active
 version 24 depends on measurements from all 320 origins. A separate

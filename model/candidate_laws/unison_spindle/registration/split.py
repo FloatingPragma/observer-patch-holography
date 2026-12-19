@@ -125,10 +125,9 @@ def difference(first, second):
     return (a-b[:, ::-1]).tolist()
 
 
-def sample(root):
-    """Verified paths and both answer streams in the same order."""
+def deliveries(root):
+    """Verified active copies of the 48 paired settlements."""
     test = json.loads((predict.HERE/'predictions.json').read_bytes())
-    groups, blocks, tags = {arm:[] for arm in fresh.ARMS}, [], []
     for arm in fresh.ARMS:
         if booking.digest(root/arm/'manifest.json') != test['manifests'][arm]:
             raise ValueError('different matched sample')
@@ -138,6 +137,13 @@ def sample(root):
         info, tape, h = trial.read(root/'spindle', key, books['spindle'][key])
         _, _, other = trial.read(root/'loom', key, books['loom'][key])
         np.testing.assert_array_equal(h != 0, other != 0)
+        yield key, info, tape, h, other
+
+
+def sample(root):
+    """Verified paths and both answer streams in the same order."""
+    groups, blocks, tags = {arm:[] for arm in fresh.ARMS}, [], []
+    for _, info, tape, h, other in deliveries(root):
         data, path = calibrate.records(info, tape, h)
         blocks.append(data)
         tags.append(path)
