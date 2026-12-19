@@ -1,0 +1,365 @@
+{
+ "manifest": "96ff7496d2c87c8b5328dfb92a21f1eb0fcc328ba689376a870f47ebe18eed9d",
+ "selection": "46717e9b8381e650b1a70cfa2e49910b032aa5e3bb4dcfd3088f405adbddee2c",
+ "choice": "L2-1632005",
+ "slot_origin": 0,
+ "cases": {
+  "L2-1632001": {
+   "appointments": 62400,
+   "returns": 301,
+   "separated": 36,
+   "near_ties": 1,
+   "earliest_near_tie": [
+    37,
+    247
+   ],
+   "A": 247,
+   "B": 250,
+   "value": 2,
+   "A_bracket": [
+    37,
+    39
+   ],
+   "launch": [
+    38,
+    247,
+    1
+   ],
+   "receive": [
+    38,
+    250,
+    0
+   ],
+   "forward": [
+    39,
+    250,
+    0
+   ],
+   "returning": [
+    39,
+    247,
+    1
+   ],
+   "B_closes_between": [
+    38
+   ],
+   "returning_hand_still_at_A_before_read": true,
+   "A_sign_at_close": 0,
+   "A_load_at_close": 2,
+   "support": 0.20934071601371665,
+   "ratio": 0.10467035800685832
+  },
+  "L2-1632002": {
+   "appointments": 31680,
+   "returns": 298,
+   "separated": 29,
+   "near_ties": 1,
+   "earliest_near_tie": [
+    40,
+    5
+   ],
+   "A": 5,
+   "B": 72,
+   "value": 0,
+   "A_bracket": [
+    40,
+    42
+   ],
+   "launch": [
+    41,
+    5,
+    0
+   ],
+   "receive": [
+    41,
+    72,
+    1
+   ],
+   "forward": [
+    42,
+    72,
+    0
+   ],
+   "returning": [
+    42,
+    5,
+    2
+   ],
+   "B_closes_between": [
+    41
+   ],
+   "returning_hand_still_at_A_before_read": true,
+   "A_sign_at_close": 0,
+   "A_load_at_close": 0,
+   "support": 0.1930427208131371,
+   "ratio": 0.09652136040656854
+  },
+  "L2-1632003": {
+   "appointments": 75360,
+   "returns": 302,
+   "separated": 27,
+   "near_ties": 1,
+   "earliest_near_tie": [
+    46,
+    245
+   ],
+   "A": 245,
+   "B": 173,
+   "value": 2,
+   "A_bracket": [
+    46,
+    49
+   ],
+   "launch": [
+    47,
+    245,
+    1
+   ],
+   "receive": [
+    48,
+    173,
+    0
+   ],
+   "forward": [
+    48,
+    173,
+    2
+   ],
+   "returning": [
+    49,
+    245,
+    0
+   ],
+   "B_closes_between": [],
+   "returning_hand_still_at_A_before_read": false,
+   "A_sign_at_close": -1,
+   "A_load_at_close": 1,
+   "support": 0.31283718421686035,
+   "ratio": 0.10427906140562011
+  },
+  "L2-1632004": {
+   "appointments": 73920,
+   "returns": 253,
+   "separated": 22,
+   "near_ties": 1,
+   "earliest_near_tie": [
+    43,
+    242
+   ],
+   "A": 242,
+   "B": 106,
+   "value": 2,
+   "A_bracket": [
+    43,
+    45
+   ],
+   "launch": [
+    44,
+    242,
+    1
+   ],
+   "receive": [
+    44,
+    106,
+    0
+   ],
+   "forward": [
+    45,
+    106,
+    0
+   ],
+   "returning": [
+    45,
+    242,
+    1
+   ],
+   "B_closes_between": [
+    44
+   ],
+   "returning_hand_still_at_A_before_read": false,
+   "A_sign_at_close": -1,
+   "A_load_at_close": 1,
+   "support": 0.19872898507906936,
+   "ratio": 0.09936449253953468
+  },
+  "L2-1632005": {
+   "appointments": 133920,
+   "returns": 558,
+   "separated": 64,
+   "near_ties": 1,
+   "earliest_near_tie": [
+    171,
+    216
+   ],
+   "A": 216,
+   "B": 153,
+   "value": 0,
+   "A_bracket": [
+    171,
+    173
+   ],
+   "launch": [
+    172,
+    216,
+    0
+   ],
+   "receive": [
+    173,
+    153,
+    0
+   ],
+   "forward": [
+    173,
+    153,
+    1
+   ],
+   "returning": [
+    173,
+    216,
+    2
+   ],
+   "B_closes_between": [],
+   "returning_hand_still_at_A_before_read": true,
+   "A_sign_at_close": 0,
+   "A_load_at_close": 0,
+   "support": 0.22576234232440026,
+   "ratio": 0.11288117116220013
+  },
+  "L2-1632006": {
+   "appointments": 50880,
+   "returns": 305,
+   "separated": 32,
+   "near_ties": 1,
+   "earliest_near_tie": [
+    3,
+    306
+   ],
+   "A": 306,
+   "B": 90,
+   "value": 2,
+   "A_bracket": [
+    3,
+    5
+   ],
+   "launch": [
+    4,
+    306,
+    0
+   ],
+   "receive": [
+    4,
+    90,
+    2
+   ],
+   "forward": [
+    5,
+    90,
+    0
+   ],
+   "returning": [
+    5,
+    306,
+    1
+   ],
+   "B_closes_between": [
+    4
+   ],
+   "returning_hand_still_at_A_before_read": true,
+   "A_sign_at_close": 0,
+   "A_load_at_close": 2,
+   "support": 0.19872898507906941,
+   "ratio": 0.09936449253953471
+  },
+  "L2-1632007": {
+   "appointments": 58080,
+   "returns": 265,
+   "separated": 29,
+   "near_ties": 1,
+   "earliest_near_tie": [
+    61,
+    177
+   ],
+   "A": 177,
+   "B": 170,
+   "value": 0,
+   "A_bracket": [
+    61,
+    65
+   ],
+   "launch": [
+    62,
+    177,
+    0
+   ],
+   "receive": [
+    62,
+    170,
+    2
+   ],
+   "forward": [
+    64,
+    170,
+    0
+   ],
+   "returning": [
+    65,
+    177,
+    1
+   ],
+   "B_closes_between": [
+    62,
+    63
+   ],
+   "returning_hand_still_at_A_before_read": true,
+   "A_sign_at_close": 0,
+   "A_load_at_close": 0,
+   "support": 0.3015825691493163,
+   "ratio": 0.07539564228732908
+  },
+  "L2-1632008": {
+   "appointments": 71040,
+   "returns": 443,
+   "separated": 44,
+   "near_ties": 1,
+   "earliest_near_tie": [
+    97,
+    150
+   ],
+   "A": 150,
+   "B": 38,
+   "value": 2,
+   "A_bracket": [
+    97,
+    99
+   ],
+   "launch": [
+    98,
+    150,
+    0
+   ],
+   "receive": [
+    98,
+    38,
+    0
+   ],
+   "forward": [
+    99,
+    38,
+    0
+   ],
+   "returning": [
+    99,
+    150,
+    0
+   ],
+   "B_closes_between": [
+    98
+   ],
+   "returning_hand_still_at_A_before_read": false,
+   "A_sign_at_close": -1,
+   "A_load_at_close": 1,
+   "support": 0.19872898507906936,
+   "ratio": 0.09936449253953468
+  }
+ }
+}

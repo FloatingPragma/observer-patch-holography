@@ -42,7 +42,7 @@ def independent(info, tape):
     return j, connection.channels(mesh.loops(alt))
 
 
-def estimate(info, tape):
+def estimate(info, tape, threshold=300):
     mesh, gain, pulse, force, winding = calibrated(info, tape)
     keep = winding == 0
     if not np.any(keep):
@@ -75,7 +75,7 @@ def estimate(info, tape):
         limit += float(np.sum(((size * abs(y) + 2 * size**2) * speed**2 / 3)[keep]))
     error = limit * (grid[1] - grid[0]) ** 2 / 8 + 1e-5
     advantage = np.minimum(scores[1:], scores[:-1]) - scores[ref] - error
-    alive = advantage <= log(300)
+    alive = advantage <= log(threshold)
     indices = np.flatnonzero(alive)
     lo, hi = float(grid[indices[0]]), float(grid[indices[-1] + 1])
     n = int(keep.sum())
@@ -96,7 +96,10 @@ def estimate(info, tape):
 def report(root):
     if s.digest(root / "manifest.json") != s.digest(s.HERE / "manifest.json"):
         raise ValueError("different corpus")
-    return {str(l): estimate(*read.check(f"L{l}-11", root)[1:]) for l in (1, 2, 3)}
+    return {
+        str(level): estimate(*read.check(f"L{level}-11", root)[1:])
+        for level in (1, 2, 3)
+    }
 
 
 if __name__ == "__main__":

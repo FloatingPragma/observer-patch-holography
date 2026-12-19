@@ -19,8 +19,8 @@ from ..payment.run import check_replay
 
 HERE = Path(__file__).parent
 BOOK = {
-    f"L{l}-{a}{b}": (l, 1620001 + l * 1000, a, b)
-    for l in (1, 2, 3)
+    f"L{level}-{a}{b}": (level, 1620001 + level * 1000, a, b)
+    for level in (1, 2, 3)
     for a in (0, 1)
     for b in (0, 1)
 }

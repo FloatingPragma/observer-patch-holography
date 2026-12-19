@@ -14,7 +14,7 @@ def original(key, root):
         s.BOOK
     ):
         raise ValueError("changed study")
-    l, seed, _, _ = s.BOOK[key]
+    level, seed, _, _ = s.BOOK[key]
     case = meta["cases"][key]
     src = root / key
     if {f: s.digest(src / f) for f in s.run.booking.FILES} != case["files"]:
@@ -23,13 +23,13 @@ def original(key, root):
         sample = json.loads((src / "home.json").read_bytes()), dict(a), dict(b)
     log = sample[0]
     if (log["level"], log["seed"], log["passes"], log["strict_repairs"]) != (
-        l,
+        level,
         seed,
         case["writes"],
         case["strict"],
     ) or case["strict"] != 2:
         raise ValueError("different setup")
-    if s.copies(sample, l) != case["seals"]:
+    if s.copies(sample, level) != case["seals"]:
         raise ValueError("unmatched receipt")
     return sample
 
@@ -66,9 +66,9 @@ def identify(info, tape, reverse=False):
 
 
 def check(key, root):
-    l, _, launch, passing = s.BOOK[key]
+    level, _, launch, passing = s.BOOK[key]
     sample = original(key, root)
-    expected = s.design(l)[0]
+    expected = s.design(level)[0]
     a, b = expected[0], expected[len(expected) // 2]
     info, tape, signs, se = delivered(sample, a)
     alt, meter, y, sb = delivered(sample, b)
@@ -161,7 +161,7 @@ def panel(level, root):
 def report(root):
     return dict(
         manifest=s.digest(root / "manifest.json"),
-        cases={str(l): panel(l, root) for l in (1, 2, 3)},
+        cases={str(level): panel(level, root) for level in (1, 2, 3)},
     )
 
 
