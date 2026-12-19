@@ -72,7 +72,7 @@ def held_orders(t, pairs):
 
 
 @contextmanager
-def prepare(seed, arm):
+def prepare(seed, arm, magnitudes=None):
     pairs, pattern, cls = design()
     q = source(pattern, arm)
     a, b = pairs[q != 0].T
@@ -112,6 +112,12 @@ def prepare(seed, arm):
                     rule = held_orders(self.active_writes, pairs)
                     swap = (rule != 0) & ((draw[0] > draw[1]) != (rule > 0))
                     draw[:, swap] = draw[::-1, swap].copy()
+                if magnitudes is not None and self.active_writes + 1 in magnitudes:
+                    edge, value = magnitudes[self.active_writes + 1]
+                    a0, b0 = draw[:, edge]
+                    half = np.copysign(value / np.sqrt(2), a0 - b0)
+                    mean = (a0 + b0) / 2
+                    draw[:, edge] = mean + half, mean - half
                 self.active_writes += 1
             elif size not in ((42, 4), len(pairs)):
                 raise ValueError("unplanned noise")
@@ -134,8 +140,8 @@ def prepare(seed, arm):
             raise ValueError("missing opening")
 
 
-def execute(seed, arm, kernel=None):
-    with versions.active_reads(law.trigger), prepare(seed, arm):
+def execute(seed, arm, kernel=None, magnitudes=None):
+    with versions.active_reads(law.trigger), prepare(seed, arm, magnitudes):
         if kernel is None:
             sample = shuttle.simulate(1, seed, 0, late=True)
         else:

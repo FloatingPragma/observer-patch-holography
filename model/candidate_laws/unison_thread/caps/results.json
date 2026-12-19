@@ -1,0 +1,3115 @@
+{
+ "panel": "66e03222d50e4cba3181985df6b3869b43b3ab859dd727dc28b8980e294f4a42",
+ "cases": {
+  "1581001": {
+   "lengths": {
+    "pp": 22,
+    "pm": 22,
+    "mp": 22,
+    "mm": 22,
+    "flip": 22
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 3.079758670310184e-13,
+     "electric_error": 9.14823772291129e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.9628743075372768e-13,
+     "electric_error": 4.796163466380676e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 2.8332891588433995e-13,
+     "electric_error": 9.14823772291129e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 3.872457909892546e-13,
+     "electric_error": 1.2922996006636822e-13,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 3.559375016948252e-13,
+     "electric_error": 1.219024881038422e-13,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "mp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 2.7711166694643907e-13,
+     "electric_error": 9.769962616701378e-14,
+     "duration": [
+      22,
+      22
+     ]
+    }
+   },
+   "controlled": {
+    "pp": {
+     "predicted": [
+      7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      7.995638169212024e-15,
+      3.1622776601683786,
+      3.162277660168378
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       -0.03157047922702276,
+       3.2623712690753273,
+       3.2623712690753224
+      ],
+      [
+       0.7789741358180974,
+       3.261640226984832,
+       3.2616402269848335
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "pm": {
+     "predicted": [
+      0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      0.7963581737218517,
+      3.1622776601683813,
+      3.060361687635374
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       0.7647876944948208,
+       2.878872842082786,
+       2.7757341158830817
+      ],
+      [
+       1.575332309539941,
+       3.6362377551314737,
+       3.3474032499074347
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mp": {
+     "predicted": [
+      -0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      -0.7963581737218497,
+      3.162277660168378,
+      3.060361687635371
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       -0.8279286529488822,
+       3.4456824782539712,
+       3.3449892593876607
+      ],
+      [
+       -0.01738403790376235,
+       2.6883175652052858,
+       2.7733201253633077
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mm": {
+     "predicted": [
+      -7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      -6.874158114830157e-15,
+      3.162277660168379,
+      3.162277660168379
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       -0.03157047922703855,
+       3.0621840512614305,
+       3.062184051261435
+      ],
+      [
+       0.7789741358180816,
+       3.062915093351926,
+       3.062915093351924
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "flip": {
+     "predicted": [
+      0.15927163474437217,
+      3.1622776601683795,
+      3.1441238396876
+     ],
+     "dynamic": [
+      0.15927163474437045,
+      2.8126982927459436,
+      2.792526039975741
+     ],
+     "dipole_cost": 0.009540440059009163,
+     "signed": [
+      [
+       0.12770115551734157,
+       2.973531944557863,
+       2.8650690735359583
+      ],
+      [
+       0.9382457705624618,
+       2.695906207497375,
+       2.7094544456822485
+      ]
+     ],
+     "sign_at_0": -1
+    }
+   },
+   "broken": {
+    "error": 6.661338147750939e-16,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 1.1448161468962135,
+    "observed": 1.1448161468962132,
+    "gap": 0.6609599105831591
+   }
+  },
+  "1581002": {
+   "lengths": {
+    "pp": 22,
+    "pm": 22,
+    "mp": 22,
+    "mm": 22,
+    "flip": 22
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.8074430840897548e-13,
+     "electric_error": 5.040412531798211e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 2.1715962361668062e-13,
+     "electric_error": 6.483702463810914e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.2256862191861728e-13,
+     "electric_error": 5.551115123125783e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 2.5868196473766147e-13,
+     "electric_error": 6.461498003318411e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.3877787807814457e-13,
+     "electric_error": 5.995204332975845e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "mp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.5654144647214707e-13,
+     "electric_error": 6.039613253960852e-14,
+     "duration": [
+      22,
+      22
+     ]
+    }
+   },
+   "controlled": {
+    "pp": {
+     "predicted": [
+      7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      6.127168146406629e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       0.5657877528265243,
+       3.10180779519167,
+       3.1018077951916663
+      ],
+      [
+       0.053327110139116084,
+       3.1991646357756656,
+       3.199164635775668
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "pm": {
+     "predicted": [
+      0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      0.7963581737218512,
+      3.162277660168379,
+      3.0603616876353716
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       1.362145926548369,
+       3.3241661723452998,
+       3.080413802451667
+      ],
+      [
+       0.8496852838609609,
+       3.231977252142434,
+       3.1185057897854844
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mp": {
+     "predicted": [
+      -0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      -0.7963581737218534,
+      3.162277660168378,
+      3.060361687635371
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       -0.23057042089533447,
+       3.0003891479914575,
+       3.0403095728190745
+      ],
+      [
+       -0.7430310635827431,
+       3.0925780681943236,
+       3.0022175854852584
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mm": {
+     "predicted": [
+      -7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      -9.117064375030891e-15,
+      3.1622776601683786,
+      3.162277660168378
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       0.56578775282651,
+       3.222747525145087,
+       3.2227475251450897
+      ],
+      [
+       0.053327110139101644,
+       3.1253906845610917,
+       3.125390684561089
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "flip": {
+     "predicted": [
+      0.15927163474437217,
+      3.1622776601683795,
+      3.1441238396876
+     ],
+     "dynamic": [
+      0.15927163474437286,
+      2.7714126617619366,
+      2.751002030361776
+     ],
+     "dipole_cost": 0.009540440059009163,
+     "signed": [
+      [
+       0.7250593875708902,
+       2.6505219409146776,
+       2.611992093547163
+      ],
+      [
+       0.2125987448834823,
+       2.885817770162763,
+       2.9349174352938094
+      ]
+     ],
+     "sign_at_0": 1
+    }
+   },
+   "broken": {
+    "error": 6.106226635438361e-16,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 0.6391459539669535,
+    "observed": 0.6391459539669533,
+    "gap": 0.3690110885742808
+   }
+  },
+  "1581003": {
+   "lengths": {
+    "pp": 21,
+    "pm": 21,
+    "mp": 21,
+    "mm": 21,
+    "flip": 21
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 1.1368683772161603e-13,
+     "electric_error": 5.417888360170764e-14,
+     "duration": [
+      21,
+      21
+     ]
+    },
+    "pp-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 1.3100631690576847e-13,
+     "electric_error": 7.416289804496046e-14,
+     "duration": [
+      21,
+      21
+     ]
+    },
+    "pp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 1.0658141036401503e-13,
+     "electric_error": 5.88418203051333e-14,
+     "duration": [
+      21,
+      21
+     ]
+    },
+    "pm-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 1.199040866595169e-13,
+     "electric_error": 6.483702463810914e-14,
+     "duration": [
+      21,
+      21
+     ]
+    },
+    "pm-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 1.3944401189291966e-13,
+     "electric_error": 4.574118861455645e-14,
+     "duration": [
+      21,
+      21
+     ]
+    },
+    "mp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 1.4299672557172016e-13,
+     "electric_error": 5.3179682879545e-14,
+     "duration": [
+      21,
+      21
+     ]
+    }
+   },
+   "controlled": {
+    "pp": {
+     "predicted": [
+      7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      7.193865226653745e-15,
+      3.1622776601683786,
+      3.1622776601683786
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       0.49976766858379185,
+       3.057993159673317,
+       3.0579931596733134
+      ],
+      [
+       0.11374309756977459,
+       3.2477029255693077,
+       3.2477029255693077
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "pm": {
+     "predicted": [
+      0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      0.7963581737218515,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       1.2961258423056368,
+       3.307944714262697,
+       3.080831687439477
+      ],
+      [
+       0.9101012712916192,
+       2.9842162606568126,
+       2.846772609615992
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mp": {
+     "predicted": [
+      -0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      -0.7963581737218528,
+      3.1622776601683786,
+      3.060361687635371
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       -0.2965905051380668,
+       3.016610606074061,
+       3.0398916878312647
+      ],
+      [
+       -0.6826150761520839,
+       3.340339059679944,
+       3.2739507656547495
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mm": {
+     "predicted": [
+      -7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      -6.685719899495024e-15,
+      3.162277660168381,
+      3.16227766016838
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       0.49976766858377814,
+       3.266562160663441,
+       3.2665621606634447
+      ],
+      [
+       0.11374309756976064,
+       3.0768523947674495,
+       3.0768523947674495
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "flip": {
+     "predicted": [
+      0.15927163474437217,
+      3.1622776601683795,
+      3.1441238396876
+     ],
+     "dynamic": [
+      0.15927163474437145,
+      2.708130923503688,
+      2.6873549104027337
+     ],
+     "dipole_cost": 0.009540440059009163,
+     "signed": [
+      [
+       0.6590393033281571,
+       2.508449757064925,
+       2.4500015717903527
+      ],
+      [
+       0.27301473231414003,
+       2.7802291470976983,
+       2.7374664642876394
+      ]
+     ],
+     "sign_at_0": -1
+    }
+   },
+   "broken": {
+    "error": 1.5543122344752192e-15,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 1.0378389664120267,
+    "observed": 1.0378389664120256,
+    "gap": 0.5991966066334666
+   }
+  },
+  "1581004": {
+   "lengths": {
+    "pp": 22,
+    "pm": 22,
+    "mp": 22,
+    "mm": 22,
+    "flip": 22
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 4.085620730620576e-13,
+     "electric_error": 1.638689184346731e-13,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 3.3739677718358507e-13,
+     "electric_error": 1.425526363618701e-13,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 3.8913317013111737e-13,
+     "electric_error": 1.6497914145929826e-13,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.0480505352461478e-13,
+     "electric_error": 5.595524044110789e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.3433698597964394e-13,
+     "electric_error": 4.629630012686903e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "mp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.2212453270876722e-13,
+     "electric_error": 3.7414515929867775e-14,
+     "duration": [
+      22,
+      22
+     ]
+    }
+   },
+   "controlled": {
+    "pp": {
+     "predicted": [
+      7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      8.271990123990546e-15,
+      3.1622776601683826,
+      3.1622776601683817
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       -0.2063883889060781,
+       2.323860034361765,
+       2.3238600343617684
+      ],
+      [
+       -0.6492441579007344,
+       2.4548008303010986,
+       2.454800830301102
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "pm": {
+     "predicted": [
+      0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      0.7963581737218522,
+      3.1622776601683795,
+      3.0603616876353716
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       0.5899697848157681,
+       3.0735758764869123,
+       3.0224117325841156
+      ],
+      [
+       0.14711401582111172,
+       2.6453047607395375,
+       2.695116963978359
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mp": {
+     "predicted": [
+      -0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      -0.7963581737218524,
+      3.1622776601683786,
+      3.06036168763537
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       -1.0027465626279362,
+       3.2509794438498445,
+       3.0983116426866255
+      ],
+      [
+       -1.4456023316225926,
+       3.6792505595972194,
+       3.4256064112923825
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mm": {
+     "predicted": [
+      -7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      -8.960045000101498e-15,
+      3.1622776601683786,
+      3.162277660168378
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       -0.20638838890609393,
+       4.000695285974993,
+       4.000695285974988
+      ],
+      [
+       -0.6492441579007504,
+       3.869754490035659,
+       3.8697544900356546
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "flip": {
+     "predicted": [
+      0.15927163474437217,
+      3.1622776601683795,
+      3.1441238396876
+     ],
+     "dynamic": [
+      0.15927163474437334,
+      2.655529918341434,
+      2.634450192901682
+     ],
+     "dipole_cost": 0.009540440059009163,
+     "signed": [
+      [
+       -0.04711675416171395,
+       2.1125958129949547,
+       2.177847424689552
+      ],
+      [
+       -0.4899725231563704,
+       2.1143942154097726,
+       2.1598603957530456
+      ]
+     ],
+     "sign_at_0": -1
+    }
+   },
+   "broken": {
+    "error": 1.7763568394002505e-15,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 0.685567579169308,
+    "observed": 0.6855675791693074,
+    "gap": 0.39581262638108006
+   }
+  },
+  "1581005": {
+   "lengths": {
+    "pp": 22,
+    "pm": 22,
+    "mp": 22,
+    "mm": 22,
+    "flip": 22
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.2434497875801753e-13,
+     "electric_error": 5.873079800267078e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.8118839761882555e-13,
+     "electric_error": 7.926992395823618e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.816324868286756e-13,
+     "electric_error": 5.5067062021407764e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 2.0694557179012918e-13,
+     "electric_error": 9.14823772291129e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.9984014443252818e-13,
+     "electric_error": 5.5067062021407764e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "mp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.8118839761882555e-13,
+     "electric_error": 7.993605777301127e-14,
+     "duration": [
+      22,
+      22
+     ]
+    }
+   },
+   "controlled": {
+    "pp": {
+     "predicted": [
+      7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      9.167026264822041e-15,
+      3.1622776601683786,
+      3.1622776601683786
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       0.3600388232741528,
+       3.50811333653182,
+       3.508113336531823
+      ],
+      [
+       0.24030386721567445,
+       3.1994625740518634,
+       3.1994625740518616
+      ]
+     ],
+     "sign_at_0": 1
+    },
+    "pm": {
+     "predicted": [
+      0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      0.7963581737218521,
+      3.1622776601683786,
+      3.0603616876353708
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       1.156396996995999,
+       2.6990342646763974,
+       2.4880031629441848
+      ],
+      [
+       1.0366620409375207,
+       2.4181007837310613,
+       2.2288711253639697
+      ]
+     ],
+     "sign_at_0": 1
+    },
+    "mp": {
+     "predicted": [
+      -0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      -0.7963581737218519,
+      3.162277660168379,
+      3.0603616876353716
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       -0.4363193504477045,
+       3.6255210556603608,
+       3.632720212326557
+      ],
+      [
+       -0.5560543065061826,
+       3.906454536605696,
+       3.8918522499067736
+      ]
+     ],
+     "sign_at_0": 1
+    },
+    "mm": {
+     "predicted": [
+      -7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      -7.86275476102062e-15,
+      3.162277660168379,
+      3.162277660168378
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       0.36003882327413966,
+       2.8164419838049377,
+       2.8164419838049355
+      ],
+      [
+       0.24030386721566138,
+       3.1250927462848956,
+       3.1250927462848965
+      ]
+     ],
+     "sign_at_0": 1
+    },
+    "flip": {
+     "predicted": [
+      0.15927163474437217,
+      3.1622776601683795,
+      3.1441238396876
+     ],
+     "dynamic": [
+      0.15927163474437223,
+      2.796973112715796,
+      2.776710064509455
+     ],
+     "dipole_cost": 0.009540440059009163,
+     "signed": [
+      [
+       0.5193104580185187,
+       2.903211224857957,
+       2.9400843112624355
+      ],
+      [
+       0.3995755019600401,
+       2.8273347605555363,
+       2.802883589560584
+      ]
+     ],
+     "sign_at_0": 1
+    }
+   },
+   "broken": {
+    "error": 1.7763568394002505e-15,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 0.8774683387322482,
+    "observed": 0.8774683387322486,
+    "gap": 0.5066065815724372
+   }
+  },
+  "1581006": {
+   "lengths": {
+    "pp": 22,
+    "pm": 22,
+    "mp": 22,
+    "mm": 22,
+    "flip": 22
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 4.299560707465844e-12,
+     "electric_error": 2.1630475188771925e-12,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 3.6348701826227625e-12,
+     "electric_error": 1.8057777495528171e-12,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 4.906186568121029e-12,
+     "electric_error": 2.4947821586351893e-12,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.3167245072054357e-12,
+     "electric_error": 3.994582442601313e-13,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 6.066258606551855e-13,
+     "electric_error": 3.3173463975799677e-13,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "mp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.8327561690512084e-12,
+     "electric_error": 7.007727731433988e-13,
+     "duration": [
+      22,
+      22
+     ]
+    }
+   },
+   "controlled": {
+    "pp": {
+     "predicted": [
+      7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      6.619018629247966e-15,
+      3.1622776601683786,
+      3.162277660168378
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       0.2611552464804216,
+       3.1995403199795893,
+       3.199540319979589
+      ],
+      [
+       -0.0924599721984531,
+       2.819209858025606,
+       2.8192098580256126
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "pm": {
+     "predicted": [
+      0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      0.7963581737218532,
+      3.162277660168379,
+      3.0603616876353708
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       1.0575134202022654,
+       2.935383653167955,
+       2.7579546327935516
+      ],
+      [
+       0.703898201523391,
+       2.9585318813209893,
+       2.8738904373560272
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mp": {
+     "predicted": [
+      -0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      -0.7963581737218529,
+      3.1622776601683795,
+      3.0603616876353716
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       -0.5352029272414385,
+       3.3891716671688017,
+       3.362768742477189
+      ],
+      [
+       -0.888818145920313,
+       3.3660234390157675,
+       3.2468329379147134
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mm": {
+     "predicted": [
+      -7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      -7.489127229665339e-15,
+      3.1622776601683817,
+      3.1622776601683804
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       0.2611552464804073,
+       3.125015000357167,
+       3.125015000357167
+      ],
+      [
+       -0.09245997219846733,
+       3.5053454623111513,
+       3.505345462311144
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "flip": {
+     "predicted": [
+      0.15927163474437217,
+      3.1622776601683795,
+      3.1441238396876
+     ],
+     "dynamic": [
+      0.15927163474437267,
+      2.79871748704457,
+      2.778464510661105
+     ],
+     "dipole_cost": 0.009540440059009163,
+     "signed": [
+      [
+       0.4204268812247861,
+       2.669119668385589,
+       2.641062008597998
+      ],
+      [
+       0.06681166254591137,
+       2.2486086458718204,
+       2.2843881131200066
+      ]
+     ],
+     "sign_at_0": -1
+    }
+   },
+   "broken": {
+    "error": 1.6653345369377348e-15,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 1.259854297263858,
+    "observed": 1.2598542972638576,
+    "gap": 0.7273772176649953
+   }
+  },
+  "1581007": {
+   "lengths": {
+    "pp": 22,
+    "pm": 22,
+    "mp": 22,
+    "mm": 22,
+    "flip": 22
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.1812772982011666e-13,
+     "electric_error": 4.6906922790412864e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 9.281464485866309e-14,
+     "electric_error": 5.007105841059456e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.745270594710746e-13,
+     "electric_error": 6.339373470609644e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.5853984791647235e-13,
+     "electric_error": 4.796163466380676e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "pm-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 2.402522625288839e-13,
+     "electric_error": 5.440092820663267e-14,
+     "duration": [
+      22,
+      22
+     ]
+    },
+    "mp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 22,
+     "loop_error": 1.532107773982716e-13,
+     "electric_error": 5.828670879282072e-14,
+     "duration": [
+      22,
+      22
+     ]
+    }
+   },
+   "controlled": {
+    "pp": {
+     "predicted": [
+      7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      6.942981069393213e-15,
+      3.1622776601683786,
+      3.1622776601683786
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       -0.27425343956736176,
+       2.9281016430556104,
+       2.928101643055613
+      ],
+      [
+       0.0019348542483540205,
+       3.0020207536131798,
+       3.002020753613182
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "pm": {
+     "predicted": [
+      0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      0.7963581737218517,
+      3.1622776601683804,
+      3.0603616876353725
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       0.5221047341544836,
+       2.887322782117457,
+       2.8476156900709415
+      ],
+      [
+       0.7982930279701993,
+       3.018371371074524,
+       2.911159558357746
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mp": {
+     "predicted": [
+      -0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      -0.7963581737218519,
+      3.162277660168379,
+      3.060361687635371
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       -1.0706116132892196,
+       3.4372325382193027,
+       3.2731076851998018
+      ],
+      [
+       -0.794423319473504,
+       3.3061839492622354,
+       3.209563816912998
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mm": {
+     "predicted": [
+      -7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      -9.149137437009488e-15,
+      3.162277660168379,
+      3.162277660168379
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       -0.2742534395673763,
+       3.3964536772811478,
+       3.396453677281145
+      ],
+      [
+       0.001934854248339521,
+       3.322534566723578,
+       3.322534566723575
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "flip": {
+     "predicted": [
+      0.15927163474437217,
+      3.1622776601683795,
+      3.1441238396876
+     ],
+     "dynamic": [
+      0.15927163474437375,
+      2.871430767697274,
+      2.8515976296887735
+     ],
+     "dipole_cost": 0.009540440059009163,
+     "signed": [
+      [
+       -0.114981804822995,
+       2.554319389374476,
+       2.587249864405751
+      ],
+      [
+       0.16120648899272133,
+       2.751050455770467,
+       2.725541958614099
+      ]
+     ],
+     "sign_at_0": -1
+    }
+   },
+   "broken": {
+    "error": 5.551115123125783e-16,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 1.1799455560007852,
+    "observed": 1.1799455560007859,
+    "gap": 0.6812418843861561
+   }
+  },
+  "1581008": {
+   "lengths": {
+    "pp": 21,
+    "pm": 21,
+    "mp": 21,
+    "mm": 21,
+    "flip": 21
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 1.3100631690576847e-13,
+     "electric_error": 6.061817714453355e-14,
+     "duration": [
+      21,
+      21
+     ]
+    },
+    "pp-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 3.0375701953744283e-13,
+     "electric_error": 1.0730305533002138e-13,
+     "duration": [
+      21,
+      21
+     ]
+    },
+    "pp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 3.4638958368304884e-13,
+     "electric_error": 1.8923751454735793e-13,
+     "duration": [
+      21,
+      21
+     ]
+    },
+    "pm-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 2.7255975254547593e-13,
+     "electric_error": 7.949196856316121e-14,
+     "duration": [
+      21,
+      21
+     ]
+    },
+    "pm-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 2.3581137043038325e-13,
+     "electric_error": 1.386113446244508e-13,
+     "duration": [
+      21,
+      21
+     ]
+    },
+    "mp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 21,
+     "loop_error": 1.6342482922482304e-13,
+     "electric_error": 8.193445921733655e-14,
+     "duration": [
+      21,
+      21
+     ]
+    }
+   },
+   "controlled": {
+    "pp": {
+     "predicted": [
+      7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      7.642921367148096e-15,
+      3.1622776601683786,
+      3.162277660168378
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       -0.654028159146496,
+       3.4049451353829108,
+       3.404945135382911
+      ],
+      [
+       0.5337754393169007,
+       3.0281769845942597,
+       3.028176984594258
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "pm": {
+     "predicted": [
+      0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      0.7963581737218508,
+      3.1622776601683777,
+      3.0603616876353708
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       0.14233001457534808,
+       3.268098238088085,
+       3.3398955490670126
+      ],
+      [
+       1.3301336130387456,
+       3.270049520078299,
+       3.032825109398712
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mp": {
+     "predicted": [
+      -0.7963581737218522,
+      3.1622776601683795,
+      3.060361687635371
+     ],
+     "dynamic": [
+      -0.796358173721852,
+      3.162277660168379,
+      3.060361687635371
+     ],
+     "dipole_cost": 0.052848861737800325,
+     "signed": [
+      [
+       -1.4503863328683564,
+       3.0564570822486723,
+       2.780827826203729
+      ],
+      [
+       -0.2625827344049597,
+       3.054505800258459,
+       3.0878982658720293
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "mm": {
+     "predicted": [
+      -7.549516567451064e-15,
+      3.1622776601683795,
+      3.162277660168379
+     ],
+     "dynamic": [
+      -1.0226721633642032e-14,
+      3.162277660168379,
+      3.1622776601683795
+     ],
+     "dipole_cost": 4.753150164382329e-29,
+     "signed": [
+      [
+       -0.6540281591465112,
+       2.9196101849538474,
+       2.9196101849538456
+      ],
+      [
+       0.5337754393168861,
+       3.2963783357424985,
+       3.2963783357424994
+      ]
+     ],
+     "sign_at_0": -1
+    },
+    "flip": {
+     "predicted": [
+      0.15927163474437217,
+      3.1622776601683795,
+      3.1441238396876
+     ],
+     "dynamic": [
+      0.15927163474437345,
+      2.6981129545721916,
+      2.6772790988356303
+     ],
+     "dipole_cost": 0.009540440059009163,
+     "signed": [
+      [
+       -0.49475652440212975,
+       3.032829836653601,
+       3.01627649907865
+      ],
+      [
+       0.6930470740612672,
+       2.729376571256134,
+       2.6857403941660474
+      ]
+     ],
+     "sign_at_0": -1
+    }
+   },
+   "broken": {
+    "error": 1.3322676295501878e-15,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 0.9004288737302036,
+    "observed": 0.9004288737302042,
+    "gap": 0.5198628526342447
+   }
+  },
+  "1581101": {
+   "lengths": {
+    "pp": 30,
+    "pm": 36,
+    "mp": 32,
+    "mm": 44,
+    "flip": 45
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": 2,
+     "first_flow": 2,
+     "boundary_visit": 2,
+     "first_sign": 2,
+     "common_reads": 2,
+     "first_loop": 3,
+     "through": 2,
+     "loop_error": 1.7763568394002505e-15,
+     "electric_error": 4.440892098500626e-16,
+     "duration": [
+      30,
+      36
+     ],
+     "trigger": {
+      "home": 10,
+      "edge": 68,
+      "endpoints": [
+       10,
+       11
+      ],
+      "difference": 1,
+      "readings": [
+       1.0649571953931254,
+       -0.9350428046068747
+      ],
+      "visits": [
+       [
+        11,
+        13,
+        36
+       ],
+       [
+        13,
+        36,
+        11
+       ]
+      ]
+     }
+    },
+    "pp-mp": {
+     "first_visit": 4,
+     "first_flow": 13,
+     "boundary_visit": 11,
+     "first_sign": 13,
+     "common_reads": 14,
+     "first_loop": 14,
+     "through": 13,
+     "loop_error": 7.105427357601002e-14,
+     "electric_error": 2.3092638912203256e-14,
+     "duration": [
+      30,
+      32
+     ],
+     "trigger": {
+      "home": 27,
+      "edge": 109,
+      "endpoints": [
+       26,
+       27
+      ],
+      "difference": -1,
+      "readings": [
+       -0.952095043056771,
+       -2.9520950430567705
+      ],
+      "visits": [
+       [
+        24,
+        25,
+        26
+       ],
+       [
+        24,
+        26,
+        25
+       ]
+      ]
+     }
+    },
+    "pp-mm": {
+     "first_visit": 2,
+     "first_flow": 2,
+     "boundary_visit": 2,
+     "first_sign": 2,
+     "common_reads": 2,
+     "first_loop": 3,
+     "through": 2,
+     "loop_error": 2.6645352591003757e-15,
+     "electric_error": 4.440892098500626e-16,
+     "duration": [
+      30,
+      44
+     ],
+     "trigger": {
+      "home": 10,
+      "edge": 68,
+      "endpoints": [
+       10,
+       11
+      ],
+      "difference": 1,
+      "readings": [
+       1.0649571953931254,
+       -0.9350428046068747
+      ],
+      "visits": [
+       [
+        11,
+        13,
+        36
+       ],
+       [
+        13,
+        36,
+        11
+       ]
+      ]
+     }
+    },
+    "pm-mp": {
+     "first_visit": 2,
+     "first_flow": 2,
+     "boundary_visit": 2,
+     "first_sign": 2,
+     "common_reads": 2,
+     "first_loop": 3,
+     "through": 2,
+     "loop_error": 2.6645352591003757e-15,
+     "electric_error": 4.440892098500626e-16,
+     "duration": [
+      36,
+      32
+     ],
+     "trigger": {
+      "home": 10,
+      "edge": 68,
+      "endpoints": [
+       10,
+       11
+      ],
+      "difference": 1,
+      "readings": [
+       -0.9350428046068747,
+       1.0649571953931254
+      ],
+      "visits": [
+       [
+        13,
+        36,
+        11
+       ],
+       [
+        11,
+        13,
+        36
+       ]
+      ]
+     }
+    },
+    "pm-mm": {
+     "first_visit": 4,
+     "first_flow": 13,
+     "boundary_visit": 13,
+     "first_sign": 13,
+     "common_reads": 14,
+     "first_loop": 14,
+     "through": 13,
+     "loop_error": 1.1890488593735427e-13,
+     "electric_error": 3.6637359812630166e-14,
+     "duration": [
+      36,
+      44
+     ],
+     "trigger": {
+      "home": 27,
+      "edge": 109,
+      "endpoints": [
+       26,
+       27
+      ],
+      "difference": -1,
+      "readings": [
+       -0.952095043056771,
+       -2.9520950430567705
+      ],
+      "visits": [
+       [
+        24,
+        25,
+        26
+       ],
+       [
+        24,
+        26,
+        25
+       ]
+      ]
+     }
+    },
+    "mp-mm": {
+     "first_visit": 2,
+     "first_flow": 2,
+     "boundary_visit": 2,
+     "first_sign": 2,
+     "common_reads": 2,
+     "first_loop": 3,
+     "through": 2,
+     "loop_error": 1.7763568394002505e-15,
+     "electric_error": 4.440892098500626e-16,
+     "duration": [
+      32,
+      44
+     ],
+     "trigger": {
+      "home": 10,
+      "edge": 68,
+      "endpoints": [
+       10,
+       11
+      ],
+      "difference": 1,
+      "readings": [
+       1.0649571953931254,
+       -0.9350428046068747
+      ],
+      "visits": [
+       [
+        11,
+        13,
+        36
+       ],
+       [
+        13,
+        36,
+        11
+       ]
+      ]
+     }
+    }
+   },
+   "controlled": {},
+   "broken": {
+    "error": 9.992007221626409e-16,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 1.0910997046000166,
+    "observed": 1.091099704600016,
+    "gap": 0.6299467081635408
+   }
+  },
+  "1581102": {
+   "lengths": {
+    "pp": 8,
+    "pm": 8,
+    "mp": 8,
+    "mm": 8,
+    "flip": 8
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": 2,
+     "first_flow": 8,
+     "boundary_visit": 3,
+     "first_sign": 3,
+     "common_reads": 3,
+     "first_loop": null,
+     "through": 8,
+     "loop_error": 1.6431300764452317e-14,
+     "electric_error": 7.549516567451064e-15,
+     "duration": [
+      8,
+      8
+     ],
+     "trigger": {
+      "home": 10,
+      "edge": 68,
+      "endpoints": [
+       10,
+       11
+      ],
+      "difference": 1,
+      "readings": [
+       1.5065489971773276,
+       -0.4934510028226724
+      ],
+      "visits": [
+       [
+        11,
+        36,
+        13
+       ],
+       [
+        36,
+        13,
+        11
+       ]
+      ]
+     }
+    },
+    "pp-mp": {
+     "first_visit": 5,
+     "first_flow": null,
+     "boundary_visit": 4,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 8,
+     "loop_error": 2.353672812205332e-14,
+     "electric_error": 1.0769163338864018e-14,
+     "duration": [
+      8,
+      8
+     ],
+     "trigger": {
+      "home": 45,
+      "edge": 89,
+      "endpoints": [
+       45,
+       47
+      ],
+      "difference": 1,
+      "readings": [
+       0.4758223340598631,
+       -1.5241776659401354
+      ],
+      "visits": [
+       [
+        47,
+        42,
+        65
+       ],
+       [
+        42,
+        47,
+        65
+       ]
+      ]
+     }
+    },
+    "pp-mm": {
+     "first_visit": 2,
+     "first_flow": 8,
+     "boundary_visit": 3,
+     "first_sign": 3,
+     "common_reads": 3,
+     "first_loop": null,
+     "through": 8,
+     "loop_error": 2.3092638912203256e-14,
+     "electric_error": 9.103828801926284e-15,
+     "duration": [
+      8,
+      8
+     ],
+     "trigger": {
+      "home": 10,
+      "edge": 68,
+      "endpoints": [
+       10,
+       11
+      ],
+      "difference": 1,
+      "readings": [
+       1.5065489971773276,
+       -0.4934510028226724
+      ],
+      "visits": [
+       [
+        11,
+        36,
+        13
+       ],
+       [
+        36,
+        13,
+        11
+       ]
+      ]
+     }
+    },
+    "pm-mp": {
+     "first_visit": 2,
+     "first_flow": 8,
+     "boundary_visit": 3,
+     "first_sign": 3,
+     "common_reads": 3,
+     "first_loop": null,
+     "through": 8,
+     "loop_error": 2.2648549702353193e-14,
+     "electric_error": 9.992007221626409e-15,
+     "duration": [
+      8,
+      8
+     ],
+     "trigger": {
+      "home": 10,
+      "edge": 68,
+      "endpoints": [
+       10,
+       11
+      ],
+      "difference": 1,
+      "readings": [
+       -0.4934510028226724,
+       1.5065489971773276
+      ],
+      "visits": [
+       [
+        36,
+        13,
+        11
+       ],
+       [
+        11,
+        36,
+        13
+       ]
+      ]
+     }
+    },
+    "pm-mm": {
+     "first_visit": 5,
+     "first_flow": null,
+     "boundary_visit": 4,
+     "first_sign": 8,
+     "common_reads": 8,
+     "first_loop": null,
+     "through": 8,
+     "loop_error": 2.220446049250313e-14,
+     "electric_error": 8.326672684688674e-15,
+     "duration": [
+      8,
+      8
+     ],
+     "trigger": {
+      "home": 45,
+      "edge": 89,
+      "endpoints": [
+       45,
+       47
+      ],
+      "difference": 1,
+      "readings": [
+       0.4758223340598631,
+       -1.5241776659401354
+      ],
+      "visits": [
+       [
+        47,
+        42,
+        65
+       ],
+       [
+        42,
+        47,
+        65
+       ]
+      ]
+     }
+    },
+    "mp-mm": {
+     "first_visit": 2,
+     "first_flow": 8,
+     "boundary_visit": 3,
+     "first_sign": 3,
+     "common_reads": 3,
+     "first_loop": null,
+     "through": 8,
+     "loop_error": 2.398081733190338e-14,
+     "electric_error": 1.1546319456101628e-14,
+     "duration": [
+      8,
+      8
+     ],
+     "trigger": {
+      "home": 10,
+      "edge": 68,
+      "endpoints": [
+       10,
+       11
+      ],
+      "difference": 1,
+      "readings": [
+       1.5065489971773276,
+       -0.4934510028226724
+      ],
+      "visits": [
+       [
+        11,
+        36,
+        13
+       ],
+       [
+        36,
+        13,
+        11
+       ]
+      ]
+     }
+    }
+   },
+   "controlled": {},
+   "broken": {
+    "error": 1.7763568394002505e-15,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 1.2845127220466126,
+    "observed": 1.284512722046612,
+    "gap": 0.7416137658511107
+   }
+  },
+  "1581103": {
+   "lengths": {
+    "pp": 25,
+    "pm": 9,
+    "mp": 36,
+    "mm": 17,
+    "flip": 43
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": 8,
+     "first_flow": 9,
+     "boundary_visit": 7,
+     "first_sign": 7,
+     "common_reads": 7,
+     "first_loop": null,
+     "through": 9,
+     "loop_error": 2.7977620220553945e-14,
+     "electric_error": 8.43769498715119e-15,
+     "duration": [
+      25,
+      9
+     ],
+     "trigger": {
+      "home": 11,
+      "edge": 68,
+      "endpoints": [
+       10,
+       11
+      ],
+      "difference": -1,
+      "readings": [
+       -0.41307841680340873,
+       -2.413078416803411
+      ],
+      "visits": [
+       [
+        8,
+        9,
+        10
+       ],
+       [
+        10,
+        8,
+        9
+       ]
+      ]
+     }
+    },
+    "pp-mp": {
+     "first_visit": 2,
+     "first_flow": 2,
+     "boundary_visit": 2,
+     "first_sign": 2,
+     "common_reads": 2,
+     "first_loop": 3,
+     "through": 2,
+     "loop_error": 3.552713678800501e-15,
+     "electric_error": 4.440892098500626e-16,
+     "duration": [
+      25,
+      36
+     ],
+     "trigger": {
+      "home": 63,
+      "edge": 108,
+      "endpoints": [
+       60,
+       63
+      ],
+      "difference": -1,
+      "readings": [
+       -0.52417364568632,
+       -2.5241736456863197
+      ],
+      "visits": [
+       [
+        62,
+        60,
+        61
+       ],
+       [
+        60,
+        62,
+        61
+       ]
+      ]
+     }
+    },
+    "pp-mm": {
+     "first_visit": 2,
+     "first_flow": 2,
+     "boundary_visit": 2,
+     "first_sign": 2,
+     "common_reads": 2,
+     "first_loop": 3,
+     "through": 2,
+     "loop_error": 3.552713678800501e-15,
+     "electric_error": 4.440892098500626e-16,
+     "duration": [
+      25,
+      17
+     ],
+     "trigger": {
+      "home": 63,
+      "edge": 108,
+      "endpoints": [
+       60,
+       63
+      ],
+      "difference": -1,
+      "readings": [
+       -0.52417364568632,
+       -2.5241736456863197
+      ],
+      "visits": [
+       [
+        62,
+        60,
+        61
+       ],
+       [
+        60,
+        62,
+        61
+       ]
+      ]
+     }
+    },
+    "pm-mp": {
+     "first_visit": 2,
+     "first_flow": 2,
+     "boundary_visit": 2,
+     "first_sign": 2,
+     "common_reads": 2,
+     "first_loop": 3,
+     "through": 2,
+     "loop_error": 3.552713678800501e-15,
+     "electric_error": 4.440892098500626e-16,
+     "duration": [
+      9,
+      36
+     ],
+     "trigger": {
+      "home": 63,
+      "edge": 108,
+      "endpoints": [
+       60,
+       63
+      ],
+      "difference": -1,
+      "readings": [
+       -0.52417364568632,
+       -2.5241736456863197
+      ],
+      "visits": [
+       [
+        62,
+        60,
+        61
+       ],
+       [
+        60,
+        62,
+        61
+       ]
+      ]
+     }
+    },
+    "pm-mm": {
+     "first_visit": 2,
+     "first_flow": 2,
+     "boundary_visit": 2,
+     "first_sign": 2,
+     "common_reads": 2,
+     "first_loop": 3,
+     "through": 2,
+     "loop_error": 3.552713678800501e-15,
+     "electric_error": 4.440892098500626e-16,
+     "duration": [
+      9,
+      17
+     ],
+     "trigger": {
+      "home": 63,
+      "edge": 108,
+      "endpoints": [
+       60,
+       63
+      ],
+      "difference": -1,
+      "readings": [
+       -0.52417364568632,
+       -2.5241736456863197
+      ],
+      "visits": [
+       [
+        62,
+        60,
+        61
+       ],
+       [
+        60,
+        62,
+        61
+       ]
+      ]
+     }
+    },
+    "mp-mm": {
+     "first_visit": 8,
+     "first_flow": 9,
+     "boundary_visit": 7,
+     "first_sign": 9,
+     "common_reads": 9,
+     "first_loop": 10,
+     "through": 9,
+     "loop_error": 2.9753977059954195e-14,
+     "electric_error": 9.992007221626409e-15,
+     "duration": [
+      36,
+      17
+     ],
+     "trigger": {
+      "home": 11,
+      "edge": 68,
+      "endpoints": [
+       10,
+       11
+      ],
+      "difference": -1,
+      "readings": [
+       -0.4107524673912877,
+       -2.4107524673912897
+      ],
+      "visits": [
+       [
+        8,
+        9,
+        10
+       ],
+       [
+        10,
+        8,
+        9
+       ]
+      ]
+     }
+    }
+   },
+   "controlled": {},
+   "broken": {
+    "error": 8.881784197001252e-16,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 0.8066338272922213,
+    "observed": 0.8066338272922217,
+    "gap": 0.4657102573246221
+   }
+  },
+  "1581104": {
+   "lengths": {
+    "pp": 4,
+    "pm": 4,
+    "mp": 4,
+    "mm": 4,
+    "flip": 4
+   },
+   "pairs": {
+    "pp-pm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 4,
+     "loop_error": 7.993605777301127e-15,
+     "electric_error": 1.7763568394002505e-15,
+     "duration": [
+      4,
+      4
+     ]
+    },
+    "pp-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 4,
+     "loop_error": 5.329070518200751e-15,
+     "electric_error": 2.220446049250313e-15,
+     "duration": [
+      4,
+      4
+     ]
+    },
+    "pp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 4,
+     "loop_error": 7.993605777301127e-15,
+     "electric_error": 2.220446049250313e-15,
+     "duration": [
+      4,
+      4
+     ]
+    },
+    "pm-mp": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 4,
+     "loop_error": 7.993605777301127e-15,
+     "electric_error": 2.220446049250313e-15,
+     "duration": [
+      4,
+      4
+     ]
+    },
+    "pm-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 4,
+     "loop_error": 5.329070518200751e-15,
+     "electric_error": 2.220446049250313e-15,
+     "duration": [
+      4,
+      4
+     ]
+    },
+    "mp-mm": {
+     "first_visit": null,
+     "first_flow": null,
+     "boundary_visit": null,
+     "first_sign": null,
+     "common_reads": null,
+     "first_loop": null,
+     "through": 4,
+     "loop_error": 7.993605777301127e-15,
+     "electric_error": 1.7763568394002505e-15,
+     "duration": [
+      4,
+      4
+     ]
+    }
+   },
+   "controlled": {},
+   "broken": {
+    "error": 8.881784197001252e-16,
+    "corners": [
+     14,
+     18
+    ],
+    "norm": 1.011729811639182,
+    "observed": 1.0117298116391822,
+    "gap": 0.5841224790970511
+   }
+  }
+ },
+ "groups": {
+  "pp": {
+   "mean": [
+    [
+     0.0650636280397415,
+     3.0983415866565016,
+     3.0983415866565003
+    ],
+    [
+     0.12254429677609122,
+     3.0265223486144768,
+     3.0265223486144777
+    ]
+   ],
+   "expected": [
+    7.549516567451064e-15,
+    3.162277660168379,
+    3.1622776601683786
+   ],
+   "dynamic": [
+    7.495076124609282e-15,
+    3.162277660168379,
+    3.162277660168379
+   ],
+   "dynamic_z": [
+    [
+     0.47515755667317267,
+     -0.46692306267685113,
+     -0.4669230626768609
+    ],
+    [
+     0.8949370085049155,
+     -0.9914166191895201,
+     -0.9914166191895135
+    ]
+   ],
+   "dipole_z": [
+    0.4751575566732274,
+    0.8949370085049703
+   ],
+   "se": 0.13693063937629152,
+   "z": [
+    [
+     0.4751575566731723,
+     -0.46692306267685113,
+     -0.4669230626768576
+    ],
+    [
+     0.8949370085049151,
+     -0.9914166191895201,
+     -0.9914166191895103
+    ]
+   ]
+  },
+  "pm": {
+   "mean": [
+    [
+     0.8614218017615863,
+     3.046799817903449,
+     2.924107546654254
+    ],
+    [
+     0.918902470497936,
+     3.0203486981093914,
+     2.8818181054704652
+    ]
+   ],
+   "expected": [
+    0.7963581737218524,
+    3.162277660168379,
+    3.060361687635371
+   ],
+   "dynamic": [
+    0.7963581737218518,
+    3.1622776601683795,
+    3.0603616876353716
+   ],
+   "dynamic_z": [
+    [
+     0.4751575566731765,
+     -0.8433309213403455,
+     -0.9950595542512956
+    ],
+    [
+     0.8949370085049194,
+     -1.0365025877733687,
+     -1.3038979659932841
+    ]
+   ],
+   "dipole_z": [
+    6.290935364687524,
+    6.710714816519267
+   ],
+   "se": 0.13693063937629152,
+   "z": [
+    [
+     0.47515755667317244,
+     -0.8433309213403423,
+     -0.9950595542512923
+    ],
+    [
+     0.8949370085049153,
+     -1.0365025877733653,
+     -1.3038979659932808
+    ]
+   ]
+  },
+  "mp": {
+   "mean": [
+    [
+     -0.7312945456821174,
+     3.277755502433309,
+     3.196615828616488
+    ],
+    [
+     -0.6738138769457677,
+     3.304206622227366,
+     3.2389052698002763
+    ]
+   ],
+   "expected": [
+    -0.7963581737218524,
+    3.162277660168379,
+    3.060361687635371
+   ],
+   "dynamic": [
+    -0.796358173721852,
+    3.162277660168378,
+    3.060361687635371
+   ],
+   "dynamic_z": [
+    [
+     0.47515755667317733,
+     0.8433309213403487,
+     0.9950595542512891
+    ],
+    [
+     0.8949370085049202,
+     1.0365025877733653,
+     1.3038979659932743
+    ]
+   ],
+   "dipole_z": [
+    -5.340620251341172,
+    -4.920840799509429
+   ],
+   "se": 0.13693063937629152,
+   "z": [
+    [
+     0.47515755667317977,
+     0.8433309213403423,
+     0.9950595542512891
+    ],
+    [
+     0.8949370085049226,
+     1.036502587773359,
+     1.3038979659932743
+    ]
+   ]
+  },
+  "mm": {
+   "mean": [
+    [
+     0.06506362803972686,
+     3.226213733680256,
+     3.226213733680256
+    ],
+    [
+     0.12254429677607664,
+     3.2980329717222814,
+     3.298032971722279
+    ]
+   ],
+   "expected": [
+    -7.549516567451064e-15,
+    3.162277660168379,
+    3.1622776601683786
+   ],
+   "dynamic": [
+    -8.29559105634938e-15,
+    3.162277660168379,
+    3.162277660168379
+   ],
+   "dynamic_z": [
+    [
+     0.4751575566731811,
+     0.4669230626768479,
+     0.4669230626768479
+    ],
+    [
+     0.8949370085049244,
+     0.9914166191895201,
+     0.9914166191895037
+    ]
+   ],
+   "dipole_z": [
+    0.4751575566731205,
+    0.8949370085048638
+   ],
+   "se": 0.13693063937629152,
+   "z": [
+    [
+     0.4751575566731756,
+     0.4669230626768479,
+     0.46692306267685113
+    ],
+    [
+     0.894937008504919,
+     0.9914166191895201,
+     0.9914166191895071
+    ]
+   ]
+  },
+  "flip": {
+   "mean": [
+    [
+     0.22433526278410684,
+     2.6755724468505053,
+     2.661197855863483
+    ],
+    [
+     0.28181593152045675,
+     2.6290897217026954,
+     2.6300315995596844
+    ]
+   ],
+   "expected": [
+    0.15927163474437214,
+    3.162277660168379,
+    3.1441238396876
+   ],
+   "dynamic": [
+    0.15927163474437253,
+    2.7641257647978543,
+    2.743673059667112
+   ],
+   "dynamic_z": [
+    [
+     0.4751575566731749,
+     -0.6467019970892016,
+     -0.6023137274411143
+    ],
+    [
+     0.8949370085049192,
+     -0.9861638250594438,
+     -0.8299198822488207
+    ]
+   ],
+   "dipole_z": [
+    1.6383131182760602,
+    2.0580925701078043
+   ],
+   "se": 0.13693063937629152,
+   "z": [
+    [
+     0.4751575566731777,
+     -3.55439232252751,
+     -3.5267927326112525
+    ],
+    [
+     0.894937008504922,
+     -3.893854150497752,
+     -3.754398887418959
+    ]
+   ]
+  }
+ },
+ "loop_control_separation": 2.0282322545862486
+}

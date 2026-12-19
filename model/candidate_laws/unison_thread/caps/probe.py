@@ -31,13 +31,17 @@ def counts(path, root=None):
         TREATMENTS
     ):
         raise ValueError("changed treatment")
+    # Different trials can have identical active answers. Audit the assigned
+    # streams and the complete versions, including private seal readings.
+    if len({(s, j, i) for s, _, j, i, _, _ in TREATMENTS.values()}) != len(TREATMENTS):
+        raise ValueError("reused hand stream")
     seen = set()
     counts = {a: [0] * 8 for a in remote.ARMS}
     for key, record in meta["cases"].items():
         seed, arm, _, _, _, _ = TREATMENTS[key]
-        if record["active"] in seen or abs(record["sign"]) != 1:
-            raise ValueError("duplicate or missing sign")
-        seen.add(record["active"])
+        if record["file"] in seen or abs(record["sign"]) != 1:
+            raise ValueError("repeated version archive or missing sign")
+        seen.add(record["file"])
         if root is not None:
             f = root / (key + ".npz")
             pinned = read.ROOT / f"{seed}-{arm}"

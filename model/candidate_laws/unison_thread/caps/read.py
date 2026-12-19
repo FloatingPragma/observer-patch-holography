@@ -129,7 +129,15 @@ def inspect(u, v, pairs):
         )
     first_gap = float(np.max(abs(b["close"][0] - a["close"][0] - diff)))
     err = float(np.max(abs(meter - diff), initial=0.0))
-    ctrl = first((np.abs(v.flow[:t, diff != 0]) != 0).any(1) & (np.arange(t) > 0))
+
+    def crossing(sample):
+        i, j = pairs[diff != 0].T
+        k = (sample.readings["lab"][:t, i] == j[None, :, None]).argmax(2)
+        word = sample.codes[np.arange(t)[:, None], i, k]
+        odd = (word // 27 + word // 9 % 3) % 2 == 1
+        return (odd & (sample.flow[:t, diff != 0] != 0)).any(1)
+
+    ctrl = first(crossing(u) | crossing(v))
     limit = min(step or t + 1, ctrl or t + 1, n + 1)
     if np.any(u.answers[: limit - 1] != v.answers[: limit - 1]):
         raise ValueError("early hand difference")

@@ -26,7 +26,7 @@ BOOK = {
 }
 
 
-def simulate(setting, kernel=None):
+def simulate(setting, kernel=None, magnitudes=None):
     seed, arm, j, i, _, _ = setting
     used = []
 
@@ -39,7 +39,7 @@ def simulate(setting, kernel=None):
     with patch.object(
         shuttle, "spindle", SimpleNamespace(Spindle=initialize, HERE=spindle.HERE)
     ):
-        sample = prepare.execute(seed, arm, kernel)
+        sample = prepare.execute(seed, arm, kernel, magnitudes)
     if not used:
         raise ValueError("no hand source")
     return sample
@@ -92,7 +92,7 @@ def receipt():
     )
 
 
-def generate(repo, root, treatments=None, meta=None):
+def generate(repo, root, treatments=None, meta=None, task=repeat):
     if treatments is None:
         treatments = {
             k: (phase.SEED, *x, phase.SITE, phase.LABEL) for k, x in BOOK.items()
@@ -113,7 +113,7 @@ def generate(repo, root, treatments=None, meta=None):
         with ProcessPoolExecutor(max_workers=4) as pool:
             cases = dict(
                 pool.map(
-                    repeat,
+                    task,
                     [(base, root, k, setting) for k, setting in treatments.items()],
                 )
             )
