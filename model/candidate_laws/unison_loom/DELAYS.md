@@ -224,6 +224,13 @@ of four writes for the primary loop table and two for the odds
 table. This stronger freedom allows a smaller error than the
 common clock. These are maximum absolute errors of a joint fit.
 
+The [separate clock comparison](DELAY_HORIZON.md) drops
+the assignment of opposite detectors. It allows each clock
+its own offset, gain and exponential rate. If every rate
+is at least the modular conversion of 0.454 radians per
+write, some primary loop reading needs at least 6.73 writes
+of allowance, for every possible pairing.
+
 **The missing comparison.** For the same identified emission,
 calibrate the directional response delays independently of its range.
 Compare opposite returns on the receiver's own hand with the

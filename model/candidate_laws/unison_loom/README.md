@@ -163,6 +163,13 @@ steady and expanding balls give comparable predictions.
 [Clock bounds](PROFILE_CLOCK.md) · [Travel tests](PROFILE_FITS.md)
 · [Replay the two meters](PROFILES.md#replay-the-predictions)
 
+With [six hidden settings](FRONT_DELAY.md) the six loop meters
+respond in the calculation by label 3. At that label the best
+predicted success for any one bit is below 54.5% even given the
+other five. At label 18 the recorded readings identify the whole
+word on each larger sphere. The earliest changes in the means
+cannot all be exact directional point delays.
+
 **Can a hand see two signals arrive farther apart?** The
 [matched clock test](GAP_CLOCK.md) follows two commitments
 out and back with 371 sets of distinct hand signs. Long flights
@@ -170,6 +177,12 @@ at rapid expansion conflict with those signs under the stated
 clock assumptions. Shortening the flight or changing the
 processing time can preserve the readings. A slower expansion
 and equal intervals remain hard to distinguish.
+
+On [one fourteen-label trip](FUTURE_LEGS.md), five subsequent
+crossings between the same two homes bound the expansion factor
+during the first light flights to less than 1.4 even if every
+wait changes. This requires fixed comoving locations and a
+causal interpretation of those later imports.
 
 The [second route](SKY.md) gives the observer a scalar wave on a
 three-dimensional ball. Use two angular bands and a chosen optical
@@ -282,6 +295,12 @@ with unknown clock offsets. To fit the trial rate of 11/9
 per 13 periods, [at least one import would have to wait](DIAMOND_SKY.md#how-much-waiting-would-hide-the-trial-growth)
 18 or more of its 20 labels after first reach.
 
+For [four other homes](FOUR_HOMES.md), even retiming every
+event and giving each home fixed send and receive delays
+fails to fit the imports at fixed positions in flat space.
+A round surface and a flat square with selective waiting
+both fit. The distinction depends on the missing imports.
+
 [Follow one sign and open the interactive reader](DIMENSION.md)
 · [Proof](Diamond.lean) · [Repeated arrivals and paired clocks](DIAMOND_SKY.md)
 · [Counting shared events](DIAMONDS.md) · [Plan and controls](DIAMOND_PLAN.md)
@@ -307,6 +326,20 @@ allows direct matching in both expanding and flat charts of
 the completed records. Counting labels at which one change
 can alter consent leaves the discrepancy in 809 longer spans.
 
+The [joint choice test](JOINT_CONSENT.md) gives the earliest
+possible stop after each of 362 recorded prefixes. Even with
+coordinated choices across the sphere, 435 longer spans pass
+its two directional checks. A separate test at preparation
+uses 426 signs without evolving a link. Their largest absolute
+phase exceeds 0.392 radians at the stated confidence level.
+
+The [paired clock test](PAIR_DURATION.md) grants access to
+each intermediate consent message. It uses a common later
+reception and lets both clocks move. On 623 opening signs
+the direct conversion fails one comparison if silence implies
+spacelike separation. Allowing one more step of reach makes
+the test inconclusive. An independent delay bound is open.
+
 [Read one example and the bounds](MOVING_HAND.md)
 · [Duration proof](MovingHand.lean) · [Local detector controls](SHUTTER.md)
 
@@ -330,6 +363,61 @@ physical rim at the small-sphere area scale.
 
 [Inspect the readings](RIM_RANGE.md#2a--what-home-206-reads)
 · [Hand clock limits](RIM_TIMING.md) · [Proof](RimRange.lean)
+
+## Can an observer locate a charge without the address?
+
+**On four 320-home runs, the reader ranks the true home
+first at 199 of 213 openings.** Start with a list of the
+nonsingle homes when one vacancy or double remains against
+several of the opposite kind. Hide which home carries it.
+Hand detector firings alone give 93 correct first choices.
+Adding the eight Maxwell gradient readings gives 191.
+The full electric measurement gives 199. Forecasting the
+next home or disappearance gives 48, compared with 51 when
+all the current loads are revealed.
+
+The [address test](ELECTRIC_TRACK.md) checks the sign of
+the moving source with a separate electric meter. The
+[work measurement](TRACK_WORK.md) separates a changing
+field contribution. The source does work even when no
+pair disappears. A constant rest energy remains unresolved.
+
+## Does a charge carry a clock?
+
+On the first write, 207 hands carried by surviving charges
+resolve a nonzero phase. The [comparison with the field
+interval](CHARGE_CLOCK.md) leaves both response coefficients
+free. Through 24 writes the calibrated hand signs distinguish
+a turn per write from an equal turn on every crossing. A
+common rate still fits charges and singles. The records
+leave the timing within each write, elapsed proper time
+and a charge-specific rest energy open.
+
+## Does a hand read the energy of the charge?
+
+The [carried signs](HAND_SOURCE.md) distinguish a change
+of electric energy that leaves every electric and loop
+meter unchanged. The longitudinal drift lies between
+0.307 and 0.396 under the stated calibration. Zero
+additional local cost per vacancy or double still fits.
+A price with no effect on a detector remains unrestricted.
+
+In the other direction the [electric reports](HAND_RECOIL.md)
+limit the extra impulse from a proposed exchange of two
+hand charges to below 0.090 ordinary units on L2. This
+assumes independent reset hands and no compensation for
+the additional charge.
+
+The [electric and loop readings](METER_HAND.md) constrain
+the turn even with the true loop signals left free.
+The electric coefficient lies in 0.268–0.519 on the
+four L2 histories. Both kinds of field response matter.
+The [two incident rings](RING_MEMORY.md) can retain the
+history needed to reconstruct the turn. Even a proposed
+return impulse that preserves charge at every home has
+a detectable cost in the loop and electric comparisons.
+The full histories exclude a magnitude of 0.7 or more
+in the tested projected exchange.
 
 ## Can a sender identify a reply?
 
@@ -406,6 +494,7 @@ by write eight.
 | [Next angular pattern](RELATIVITY.md#what-changes-on-the-oph-icosahedron) | On 320 homes the round wave misses the third band. Using the intrinsic icosahedron resolves the main discrepancy at this precision. Both forecasts miss the fourth. The third also fails on 80 homes. |
 | [Hidden opening information](FIELD_TAG.md) and [signal timing](CONE.md) | Distant loop readings identify a local tag. With point detectors they exclude half the proposed speed. The records leave faster cones possible. |
 | [Independent field and phase instruments](STEP.md), [drift](DRIFT_TEST.md) and [hand calibration](CLOCK_FIT.md) | A common step is compatible with the large-sphere raw readings. Low modes alone give little precision. A step in field units still needs a physical clock comparison. |
+| [Successive loop readings and three-home timing](DRIFT_CLOCK.md) | The electric meters limit the fraction of delayed drift to 0.422 on the larger spheres. The proposed field speed falls short for two local transfers and one shared appointment. Extending the receiving regions removes this distance bound. |
 | [Relativistic clock checks](RELATIVISTIC_CLOCK.md) | Paired contacts predict all later counts on each pair. Offsets fail around 619 of 816 loops. Moving clocks, contraction and a common limiting speed remain open. |
 | [Single crossings](CARRIAGE.md) | The calibrated sign test bounds a common phase reduction at 16.1%. On each larger sphere the proposed field cone is too slow for every single crossing to be a physical trip between fixed points in the home triangles. |
 | [Journal returns](JOURNAL_RANGE.md) and [four-station test](RANGE_GEOMETRY.md) | The authenticated delivery lags cannot be used directly as static light ranges. A physical redshift comparison requires independently calibrated clocks. |
@@ -587,13 +676,13 @@ python -B -m "$r.row"
 python -B -m "$r.comparison"
 python -B -m "$r.radial"
 for task in loom_hankel quantum_check ruler blind lapse tick hand_clock rim aperture volume surface quantum_surface surface_forecast channels slow_band carrier plane gravity_direct gravity_depth gravity_entropy \
-    clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test field_tag cone carriage \
+    clock_fit journal_range relativistic_clock short_wave relativity facets step drift_test drift_clock field_tag cone carriage \
     inside_out modular_clock expansion sky sky_current windows residual echo_budget \
     latency first_reply seam_reply return_turn later reach bearing_budget local_choices outer_sky \
     load_signal return_meter return_clock return_range remote_loops loop_timing contact_cone repeated repeated_clock clock_partition visibility \
-    shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order \
-    rim_range rim_pairs rim_chain rim_static rim_growth \
-    diamonds diamond_geometry diamond_clock dimension diamond_sky diamond_pairs diamond_lags diamond_launch diamond_repeat \
+    shutter nested longer phase_witness actuation final_bit delivery_rate active_relay order_rate moving_hand missing_pairs consent_order consent_clock \
+    pair_duration rim_range rim_pairs rim_chain rim_static rim_growth \
+    diamonds diamond_geometry diamond_clock dimension diamond_sky diamond_pairs diamond_lags diamond_launch diamond_repeat four_homes \
     phase_choice phase_copies phase_step phase_optical phase_radius phase_brightness \
     impulse_home impulse_inbox impulse_order impulse_phase impulse_replay impulse_events impulse_radar \
     polarity_scores polarity_hidden polarity_region polarity_forecast polarity_support polarity_resolution polarity_null polarity_clock \
@@ -634,9 +723,18 @@ lake env lean ../model/candidate_laws/unison_loom/SkyReadings.lean
 lake env lean ../model/candidate_laws/unison_loom/LateSignal.lean
 lake env lean ../model/candidate_laws/unison_loom/LoadReturns.lean
 lake env lean ../model/candidate_laws/unison_loom/MovingHand.lean
+lake env lean ../model/candidate_laws/unison_loom/JointConsent.lean
 lake env lean ../model/candidate_laws/unison_loom/RimRange.lean
 lake env lean ../model/candidate_laws/unison_loom/Diamond.lean
+lake env lean ../model/candidate_laws/unison_loom/ClockRoutes.lean
 lake env lean ../model/candidate_laws/unison_loom/PhaseCopies.lean
+lake env lean ../model/candidate_laws/unison_loom/FourHomes.lean
+lake env lean ../model/candidate_laws/unison_loom/ElectricTrack.lean
+lake env lean ../model/candidate_laws/unison_loom/HandSource.lean
+lake env lean ../model/candidate_laws/unison_loom/RingMemory.lean
+lake env lean ../model/candidate_laws/unison_loom/DelayHorizon.lean
+lake env lean ../model/candidate_laws/unison_loom/FrontDelay.lean
+lake env lean ../model/candidate_laws/unison_loom/FutureLegs.lean
 lake env lean ../model/candidate_laws/unison_loom/Impulse.lean
 lake env lean ../model/candidate_laws/unison_loom/Polarity.lean
 lake env lean ../model/candidate_laws/unison_loom/PolarityClock.lean
