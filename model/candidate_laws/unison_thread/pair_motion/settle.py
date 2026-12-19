@@ -128,7 +128,12 @@ def pin(section):
         kernel_sha256=run.KERNEL_HASH,
         collider=run.booking.KERNEL,
         section=section,
-        selection=digest(HERE / "forecast.json") if section == "all" else None,
+        selection=digest(HERE / "forecast.json") if section != "free" else None,
+        **(
+            {"follow_up": digest(HERE / "STOCK_PLAN.md")}
+            if section == "reverse"
+            else {}
+        ),
     )
 
 
@@ -140,13 +145,13 @@ def book(section):
             for q in (1, -1)
             for arm in ARMS
         }
-    if section != "all":
+    if section not in ("all", "reverse"):
         raise ValueError("unknown section")
     selection = json.loads((HERE / "forecast.json").read_bytes())["selected"]
     return {
         f"{seed}_{q}_{arm}_{bits:02}": (seed, q, arm, bits)
         for q in (1, -1)
-        if (seed := selection[str(q)]) is not None
+        if (seed := selection[str(-q if section == "reverse" else q)]) is not None
         for bits in range(64)
         for arm in ARMS
     }
