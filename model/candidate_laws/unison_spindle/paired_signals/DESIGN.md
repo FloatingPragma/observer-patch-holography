@@ -39,3 +39,21 @@ have been examined. No additional forward settlement is required.
   cancels from the difference between the two detector classes.
   A change in the incoming wave shape could move its centroid
   while its first arrival stays unchanged.
+
+## Longer comparison after the first result
+
+The [first reading](pairs.json) recovers both decisions on the
+near loops in 19 pairs. Neither distant response has a bounded
+centroid. Reopen the same addresses for another 16 measurements
+when the active history permits. Keep the 13 pairs whose second
+decision has 48 later reports. Allow measurements beyond label
+128 for this follow-up. Keep the original cap on choosing the pair.
+
+For each send disclose the other bit and keep the tested one
+hidden. Score the final 16 labels separately. Also report the
+centroid on all 48. The two extended windows may share measurements.
+Give marginal intervals with the same risk and combine by outer
+bounds. The tail windows at lags 33–48 are disjoint from one another.
+The measurements can overlap the earlier study and cannot provide
+an independent replication. This tests timing on the same loops
+over a longer window.
