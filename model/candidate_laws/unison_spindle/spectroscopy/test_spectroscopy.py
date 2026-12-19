@@ -152,3 +152,53 @@ def test_added_gap_score_matches_direct_mechanics(fixed):
         assert totals[i+2] == pytest.approx(2*direct.sum(), rel=1.e-10)
     r = observed['tests']
     assert r['finite']['z']+r['added']['z'] == pytest.approx(observed['separation'])
+
+
+def test_report_checks_and_frozen_controls():
+    r = json.loads((Path(__file__).parent/'report.json').read_bytes())
+    for name in ('earlier', 'prospective'):
+        group = r[name]
+        assert group['early_error'] < 1.e-6
+        assert group['numerical'] < 1.e-7
+        assert not group['rejected']
+        for field in ('finite', 'finite_classical'):
+            for degree, band in enumerate(group['tests'][field], 1):
+                assert band['n'] == (2*degree+1)*3*group['reports']
+                assert min(band['upper'], band['two_sided']) > .01/8
+        for field in ('round', 'facets'):
+            for band in group['tests'][field][2:]:
+                assert band['toward_mesh'] > 5.
+    earlier = json.loads((Path(bands.__file__).parents[1]/'field_transfer.json').read_bytes())
+    previous = earlier['groups']['check']['whole_third']
+    for label, key in [('field', 'round'), ('facets_5', 'facets')]:
+        fresh = r['earlier']['tests'][key][2]
+        assert fresh['toward_mesh'] == pytest.approx(previous[label]['toward_mesh'], abs=1.e-7)
+    assert r['chart'] == spatial.CHART
+    assert r['loop']['reports']-r['loop']['later'] == r['prospective']['reports']
+    for window in r['loop']['scale'].values():
+        assert any(lo <= 1 <= hi for lo, hi in window['intervals'])
+    for tests in r['loop']['tests'].values():
+        for row in tests:
+            assert abs(row['zero']) > r['loop']['limit']
+            assert max(abs(row[k]) for k in ('native', 'proposal')) < r['loop']['limit']
+    for summary in r['prospective']['scans'].values():
+        assert any(lo <= 0. < extra.GAP <= hi for lo, hi in summary['shared'])
+    for law, row in r['hands']['laws'].items():
+        group = row['phase']
+        assert (group['01'][0][1] < group['00'][0][0]) == (law == 'spindle')
+        assert any(a <= 0 <= b for a, b in row['matched'])
+
+
+def test_extra_readings_and_boundaries():
+    r = json.loads(Path(extra.__file__).with_suffix('.json').read_bytes())
+    assert r['gap'] == extra.GAP
+    assert r['kernel'] == drive.standalone.KERNEL
+    assert r['early_error'] < 1.e-6
+    for name, result in r['results'].items():
+        assert result['n'] == 48015
+        first, second = [result['tests'][k] for k in ('finite', 'added')]
+        assert result['log_gain'] == pytest.approx((second['chi2']-first['chi2'])/2)
+        assert first['z']+second['z'] == pytest.approx(result['separation'])
+        assert not first['reject']
+        assert second['reject'] == (name == 'fixed')
+        assert second['reject'] == (min(second['upper'], second['two_sided']) < .01/8)

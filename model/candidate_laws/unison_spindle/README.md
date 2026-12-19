@@ -19,6 +19,15 @@ also compares 23,240 receiver seals on five laws. The journal order
 alone leaves both a curved surface and a three-dimensional
 interpretation possible.
 
+**[Can finite spacing account for the apparent gap?](spectroscopy/README.md)**
+A prediction from two finer charts with no added gap
+survives checks on 80,424 readings across four angular
+degrees on 48 fresh L2 histories. The round and earlier
+polyhedral fits miss both higher degrees. The comparison
+uses a supplied polarization drive. A separate electric
+test with arbitrary magnetic history resolves different
+impulse gains in the first two bands.
+
 **Can observers time charged transfers without calibrating delivery?**
 Homes 0 and 319 can reject a stopped triplet on 101,061 shared
 Spindle signs retaining charge, even with a free doublet phase

@@ -96,6 +96,9 @@ def group(records):
             if not len(block['loop']):
                 continue
             x, y, s = channels(**block, alpha=inst['alpha'], initial=period == 'later')
+            # First three degrees have diagonal noise by the instrument check.
+            scale = coefficients(x[:, :15], y[:, :15], s[:, :15]*proposed[:15], 1.)
+            accum[period, 'scale'].append(scale)
             for n, b in enumerate(facets.sectors()):
                 # Separate sectors because the fourth and second can share noise.
                 native = inst['k'][b]*kg.H
@@ -114,5 +117,9 @@ def group(records):
             rows[period].append(dict(kh=float(ranges[n]), intervals=interval(num, var),
                 native=score(num, var, ranges[n]), proposal=score(num, var, proposed[b.start]),
                 zero=score(num, var, 0.)))
+    shared = {}
+    for period in rows:
+        num, var = map(sum, zip(*accum[period, 'scale'], strict=True))
+        shared[period] = dict(intervals=interval(num, var), at_one=score(num, var, 1.))
     return dict(reports=sum(cases.values()), later=sum(max(0, t-kg.WINDOW) for t in cases.values()),
-                limit=float(LIMIT), tests=rows)
+                limit=float(LIMIT), tests=rows, scale=shared)

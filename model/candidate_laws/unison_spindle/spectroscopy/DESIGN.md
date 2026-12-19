@@ -62,6 +62,13 @@ Compare early with later local records through settlement.
 Do the measurements require a change? No emission epoch
 or global time enters the definition.
 
+As a follow-up, test a common positive multiplier between
+zero and two on the predicted impulse gains for the first
+three degrees. Use the same early and late windows, the
+same cutoff and the measured meters alone. Compare the
+two multipliers before interpreting any change as a change
+of scale. Keep the clock and propagation assumptions visible.
+
 Check the [two clock signs at a contact](../registration/COUNTERFLOW.md)
 on the same histories through report 48 or settlement. Use
 the supplied triplet angle and the fixed doublet direction
