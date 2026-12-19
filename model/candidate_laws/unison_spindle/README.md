@@ -1,5 +1,12 @@
 # Unison Spindle
 
+**Can clock calibration rescue the radial wave?** On [the
+sixteen paired surveys](WAVE_STEP.md), let the current transfer
+and its predecessor drive the wave with any two signed gains.
+Thirteen surveys exclude every constant step in the tested ball
+geometry, including all four Level 6 starts. The other three
+admit explicit settings on these readings.
+
 **Can a home and relay both read a clock during a return?**
 On 768 settled Level 2 spheres the [contact comparison](contact_echo/README.md)
 requires a response at both ends on at least 60 of 3,278 selected
