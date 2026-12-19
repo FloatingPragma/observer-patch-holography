@@ -451,3 +451,70 @@ directions use unit-load answers, disjoint from the tested
 signs under the independent binary calibration. Both panels
 are follow-ups on previously examined archives. Keep the
 same windows, power limits and all failures.
+
+## Does a hold add more phase to a charged hand than to its partner?
+
+Use the two [matched archives](BLIND.md#reproduce) and the
+[earlier 146 preparations](README.md#which-readings-are-shared).
+This follow-up reuses the same settled L2 histories. Learn a
+new prediction from unit arrivals one report past reset with
+at least two crossings. No single crossing trains this
+prediction. Use the same fit on every test group of its law.
+
+Start at the [charged crossings](HOLD.md) through report 48
+or settlement. Require the unit hand to cross back through
+the same contact, with one crossing in each direction and the
+same opening and closing load on each path. Keep zero or
+one quiet report on either path. Check the two previous
+resets and the charge identification. Keep all four pairs
+of incoming ages. Use both signs at each exchange once.
+
+Estimate a separate total doublet phase in each direction
+and for each of the four pairs. Allow both triplet turns
+to vary independently where present. With the opposite hand's
+age fixed, compare one hold against immediate departure.
+With incoming age fixed, change the receiver's own wait.
+Compare the two incoming effects at each common receiver
+wait to test a phase specific to the charge. Keep vacancy
+and double results separate. Also test a common response
+across the two charge signs.
+
+Use the frozen prediction as the numerator of a likelihood
+bound. Cover all angles modulo a turn. Require simultaneous
+coverage for the eight total phases within each table at
+risk 0.001. Keep disjoint alternatives when subtracting
+them. Test the direction of the count with a separate
+receiver-only prediction and test the fixed prediction itself
+against changes on quiet charged hands. Check what happens
+if the detector can add an offset depending on both charge
+and incoming wait. Verify both histories and sign orders
+against an independent path reader. Keep incomplete
+comparisons and give no species name from this test.
+
+## What survives a different phase at each appointment?
+
+Compare the two directions of one exchange directly. For a
+given pair of reset ages, keep only the difference between
+the total doublet phases constant. Allow any common offset
+per exchange, including one correlated with the settings.
+Calibrate the triplet separately. Use the Spindle and Loom
+triplet settings of the corresponding executables and
+repeat with the triplet angle from the disjoint unit fit.
+State the dependence on either calibration.
+
+Use the full circle. Compare both immediate departures with
+both held to measure a difference of turns. When only one
+hand waits, test the direction of its effect. Use both charge
+signs together and also separately. Allow risk 0.001 across
+the four phase differences within one comparison. Include
+the possible signal from a detector sensitive to the role of
+the hand. Use altered signs on the same settings to check the
+response to a known extra rotation and to shared drift.
+
+As a follow-up, free the triplet rate over its full circle,
+keeping it common to the hands within one age group. Test
+whether the paired signs distinguish one quiet report from
+immediate transfer under both changes together. Allow a
+constant phase difference between the two roles. Use the
+same four groups and account for all separating directions
+used to reject a single candidate rate and difference.

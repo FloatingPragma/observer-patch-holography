@@ -47,6 +47,12 @@ turn at the sending home. This requires a common transfer
 calibration across waiting counts. An analyser that remembers
 the wait can reproduce any such turn.
 
+**[Can two hands compare a wait if the detector drifts?](COUNTERFLOW.md)**
+On 34,911 reciprocal exchanges, the two signs at a contact
+distinguish a wait on the unit side even with an unknown
+common offset per exchange. The reverse order of waits
+remains open. Equal waits permit equal turns on both hands.
+
 **[Can both stations time the same interval?](STATIONS.md)**
 On 1,258 repeated exchanges each home's history at least
 doubles its coverage. The signs and a separate electric
