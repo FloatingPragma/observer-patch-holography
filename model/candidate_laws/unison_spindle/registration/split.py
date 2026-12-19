@@ -125,25 +125,26 @@ def difference(first, second):
     return (a-b[:, ::-1]).tolist()
 
 
-def deliveries(root):
-    """Verified active copies of the 48 paired settlements."""
-    test = json.loads((predict.HERE/'predictions.json').read_bytes())
+def deliveries(root, *, keys=fresh.KEYS, manifests=None):
+    """Verified active copies of the paired settlements."""
+    if manifests is None:
+        manifests = json.loads((predict.HERE/'predictions.json').read_bytes())['manifests']
     for arm in fresh.ARMS:
-        if booking.digest(root/arm/'manifest.json') != test['manifests'][arm]:
+        if booking.digest(root/arm/'manifest.json') != manifests[arm]:
             raise ValueError('different matched sample')
     books = {arm:json.loads((root/arm/'manifest.json').read_bytes()) for arm in fresh.ARMS}
-    fresh.check(books)
-    for key in fresh.KEYS:
+    fresh.check(books, keys)
+    for key in keys:
         info, tape, h = trial.read(root/'spindle', key, books['spindle'][key])
         _, _, other = trial.read(root/'loom', key, books['loom'][key])
         np.testing.assert_array_equal(h != 0, other != 0)
         yield key, info, tape, h, other
 
 
-def sample(root):
+def sample(root, *, keys=fresh.KEYS, manifests=None):
     """Verified paths and both answer streams in the same order."""
     groups, blocks, tags = {arm:[] for arm in fresh.ARMS}, [], []
-    for _, info, tape, h, other in deliveries(root):
+    for _, info, tape, h, other in deliveries(root, keys=keys, manifests=manifests):
         data, path = calibrate.records(info, tape, h)
         blocks.append(data)
         tags.append(path)

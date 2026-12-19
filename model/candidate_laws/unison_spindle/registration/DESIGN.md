@@ -367,3 +367,36 @@ Also compare the signs of the delay changes across spheres,
 giving a zero no vote. Test shortening under the fair-sign
 null with a one-sided binomial tail. The comparison targets
 this detector and carries no assumption of cosmic growth.
+
+## Can an arbitrary calibration of the receiving station imitate transport?
+
+The test on 426093–473093 changed just the waiting count.
+We also explored grouping the same answers by the station's
+wait, the charge, the crossing count, the analyser parity
+and the local report label. For a separate test, use L2
+474093–521093 in steps of 1,000 on both standalone laws.
+Keep all exchanged signs with retained charge through local
+report 48 or settlement. Use the same frozen all-age unit
+load forecasts. Never adjust them on this panel.
+
+Allow a separate constant triplet rate and arbitrary total
+doublet phase in every group. Test these groupings on each law.
+
+* Group by the receiving wait alone.
+* Add the sign of charge, number of exchanges and analyser parity.
+* Add the local report label to the preceding grouping.
+* Group by receiving wait and the exact receiving home.
+* As a reverse check group by incoming reset count, charge,
+  exchanges and parity. Aim this test with the waiting forecast.
+
+Subtract the diagonal power. Within each group project the
+forecast for the incoming count off the real and imaginary
+columns of all triplet differences and all triplet to doublet
+products. Use the waiting forecast only for the reverse check.
+Concatenate the residuals and normalize once. Bound leakage
+by the sum of absolute complex inner products by group.
+Test the positive direction with the weighted Hoeffding
+bound at risk 0.0001 each, 0.001 total. A missing contrast
+cannot reject. Also check that changing the sign answers
+leaves the weights unchanged, and compare the calculation
+with direct rotations at unequal angles in the groups.
