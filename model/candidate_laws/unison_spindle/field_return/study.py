@@ -11,7 +11,7 @@ from .. import clock, clock_trial as trial, trial_booking as booking
 from ..field_forecast import hands
 from ..paired_signals import standalone
 from ..registration import fresh, split
-from . import compare, panel, survey
+from . import compare, gain, panel, survey
 
 RECEIPT = Path(__file__).with_suffix('.json')
 COMPACT = [('age', int), ('poly', complex, (hands.LAST,)), ('high', complex)]
@@ -49,12 +49,14 @@ def join(samples):
 
 def collect(deliveries):
     placement = None
+    gains = []
     votes, paths, samples, sizes, empty = [], [], [], [], []
     for key, info, tape, h, control in deliveries:
         if info['level'] != 2 or len(h) != info['passes']:
             raise ValueError('wrong level or incomplete active history')
         if placement is None:
             placement = survey.Placement(info)
+            instrument = gain.Instrument(placement, info)
         sizes.append(len(h))
         if len(h) <= survey.BLIND:
             continue
@@ -65,10 +67,11 @@ def collect(deliveries):
         grid, sign, plus, minus = forecasts
         votes.append(compare.votes(placement, plus, minus, tape, sign))
         if len(h) > survey.FULL:
+            gains.append(instrument.read(grid, info, tape))
             nominal, changes = survey.conditional(placement, grid, info, tape)
             paths.append(compare.paths(placement, tape, nominal, changes))
             samples.append(intervals(placement, grid, info, tape, h, control))
-    return placement, sizes, empty, votes, paths, join(samples)
+    return placement, sizes, empty, votes, paths, join(samples), gains
 
 
 def group(args):
@@ -80,13 +83,15 @@ def combine(parts):
     placement = parts[0][0]
     addresses = placement.addresses()
     sizes, empty, votes, paths, groups = [], [], [], [], []
-    for chart, lengths, missing, decisions, stats, signs in parts:
+    gains = []
+    for chart, lengths, missing, decisions, stats, signs, observations in parts:
         if chart.addresses() != addresses:
             raise ValueError('different survey between groups')
         sizes.extend(lengths)
         empty.extend(missing)
         votes.extend(decisions)
         paths.extend(stats)
+        gains.extend(observations)
         if signs:
             groups.append(signs)
     clocks = None
@@ -95,7 +100,7 @@ def combine(parts):
         clocks = hands.report(placement.stations, observations)
     return dict(addresses=addresses, reports=sizes, no_sign=empty,
                 blind=len(votes), conditional=len(paths), votes=compare.tally(votes),
-                paths=compare.pooled(paths), clocks=clocks)
+                paths=compare.pooled(paths), clocks=clocks, impulse=gain.report(gains))
 
 
 def verify(result, saved):
