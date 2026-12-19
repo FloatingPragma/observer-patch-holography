@@ -8,14 +8,19 @@ import { pathToFileURL } from 'node:url';
 import { inflateSync } from 'node:zlib';
 
 const [root, kernel, arm, pattern, repeat] = process.argv.slice(2);
-const fresh = repeat !== undefined;
+const hand = repeat?.startsWith('hand-');
+const fresh = !hand && repeat !== undefined;
 if (fresh) assert(/^(0|[1-9]\d*)$/.test(repeat) && Number(repeat) < 128);
+if (hand) assert(pattern === '1110' && /^hand-(0|[1-9]\d*)$/.test(repeat)
+  && Number(repeat.slice(5)) < 192);
 assert(['loom', 'spindle'].includes(arm) && /^[01]{4}$/.test(pattern));
 const git = (...args) => execFileSync('git', ['-C', root, ...args], {encoding: 'utf8'}).trim();
 assert.equal(git('rev-parse', 'HEAD'), kernel);
 assert.equal(git('status', '--porcelain'), '');
 const load = name => import(pathToFileURL(resolve(root, name)));
 const { Generator, defaultRng } = await load('docs/kernel/random.js');
+const { simulate, Loom } = await load('docs/kernel/loom.js');
+const { Spindle } = await load('docs/kernel/spindle.js');
 const { LAWS, recordFiles, writeRecord, loadRecord, deliverAndAudit } = await load('tools/unison.mjs');
 const seed = 4286093;
 const sites = [[22, 407], [27, 407], [37, 87], [35, 87]];
@@ -24,6 +29,12 @@ const path = resolve('records', 'L2-' + seed);
 const normal = Generator.prototype.normal;
 
 function run() {
+  const inflate = bytes => new Uint8Array(inflateSync(bytes));
+  if (hand) {
+    const exchange = arm === 'spindle' ? Spindle : Loom;
+    const handStream = (arm === 'spindle' ? 638000 : 637000) + Number(repeat.slice(5));
+    return simulate(2, seed, { exchange, handStream, inflate });
+  }
   const detector = fresh && defaultRng([seed, 929, Number(repeat)]);
   let calls = 0;
   let swaps = 0;
@@ -50,7 +61,7 @@ function run() {
   }
   if (fresh || pattern !== original) Generator.prototype.normal = inputs;
   try {
-    const result = LAWS[arm].run(2, seed, {inflate: bytes => new Uint8Array(inflateSync(bytes))});
+    const result = LAWS[arm].run(2, seed, {inflate});
     if (fresh || pattern !== original) {
       assert.equal(calls, 3 * result.log.passes);
       assert.equal(swaps, sites.filter((_, i) => original[i] !== pattern[i]).length);
