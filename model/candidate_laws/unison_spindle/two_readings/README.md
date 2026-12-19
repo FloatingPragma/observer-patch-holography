@@ -7,6 +7,13 @@ Separate meters report the real parts of the triplet and
 doublet traces. They respond differently to those inputs.
 Looking at just one contact loses one response.
 
+**A random allocation predicts a change on other contacts.**
+The [next-report test](ALLOCATION.md) uses the later part of
+these same histories. It compares a finite angular response
+from real traces with two independent detector channels.
+Both resolve the effect with the allocating contact left
+out of the electric measurement.
+
 The [circuit calculation](CIRCUITS.md) separates the two
 responses at **every corner together**. It covers finite
 spheres with the stated port and adjacency conditions.
@@ -178,6 +185,8 @@ plans spend at most 0.038 by the union bound under the stated
 instrument laws. The two arms use the same seeds. Statistical
 errors assume independent preparations across seeds. Replaying
 a seed checks reproducibility and adds no independent start.
+The [allocation follow-up](ALLOCATION_PLAN.md) on the same
+starts has a separate allowance of 0.006.
 The earlier [288 preparations](../registration/LOCAL_TURN.md#replay)
 informed the designs. For those exploratory scores use their
 archive path and add `--pilot` to the study and phase commands.
@@ -199,7 +208,7 @@ The first command after setting the package name needs a fresh
 output directory. Skip it to check existing recordings. The
 two grading commands verify the manifests, read the deliveries
 and compare the scores. The symmetry test uses the saved
-matrices. The last three commands check the finite algebra
+matrices. The last four commands check the finite algebra
 with Lean.
 
 ~~~sh
@@ -208,10 +217,12 @@ python -B -m "$p.panel" temp/two-readings "$LDC"
 python -B -m "$p.study" temp/two-readings
 python -B -m "$p.phase" temp/two-readings
 python -B -m "$p.symmetry"
+python -B -m "$p.allocation" temp/two-readings
 python -B -m "$p.moments"
 python -B -m pytest -q -o consider_namespace_packages=true model/candidate_laws/unison_spindle/two_readings
 cd Lean
 lake env lean ../model/candidate_laws/unison_spindle/two_readings/SeparateRings.lean
 lake env lean ../model/candidate_laws/unison_spindle/two_readings/SpectralOrder.lean
 lake env lean ../model/candidate_laws/unison_spindle/two_readings/Reciprocity.lean
+lake env lean ../model/candidate_laws/unison_spindle/two_readings/Allocation.lean
 ~~~

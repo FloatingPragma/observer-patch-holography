@@ -326,6 +326,14 @@ two sealed arrivals to the angular impulse. Under the comoving
 placement, identifying the oscillator and bulk action fails even
 with a correlated auxiliary and the specified thermal reference.
 
+**Does a random allocation turn a neighbouring meter?**
+Across [74,260 allocations](two_readings/ALLOCATION.md)
+the real loop reports predict the sign and average strength
+of a response on other contacts. Both the imaginary loop
+reports and the separate electric readings resolve it.
+The earlier reports and the choices with even totals leave
+zero response possible.
+
 **What could supply the two readings for depth?** The real
 loop reports distinguish [two powers of the opening contrast](two_readings/README.md)
 as ensemble responses at every corner. The first calibration
