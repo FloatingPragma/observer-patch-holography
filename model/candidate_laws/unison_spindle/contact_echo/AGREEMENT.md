@@ -11,7 +11,9 @@ The result uses repeated measurements of one field preparation
 at Level 2. A separate attempt at comparing different preparations
 works with identical detector draws in each pair and is sensitive
 to small numerical differences. Neither test establishes distance
-or a stable particle.
+or a stable particle. A [comparison on unrelated preparations](../surface_recovery/README.md)
+uses independent detector readings to recover the connections
+and test which alignments survive.
 
 [Independent measurement plan](AGREEMENT_PLAN.md) ·
 [Matcher](agreement.py) · [Results and replay digests](agreement.json)

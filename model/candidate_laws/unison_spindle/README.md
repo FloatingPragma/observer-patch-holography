@@ -1,5 +1,13 @@
 # Unison Spindle
 
+**Can the receivers recover connections and line up local reports?**
+On unrelated Level 2 preparations, [two receivers](surface_recovery/README.md)
+infer all 480 contacts under a two-loop response assumption.
+The first hand readings leave two relative maps. In a separate
+[comparison of anonymous fragments](surface_recovery/OFFSETS.md)
+eleven local reports fix all relative report offsets within
+each of 48 groups. A conversion to elapsed time remains open.
+
 **Can two receivers agree on locations?** On one Level 2
 preparation, receivers 0 and 319 [match all 162 loop records](contact_echo/AGREEMENT.md)
 from two independently noisy sets of readings. The reported
