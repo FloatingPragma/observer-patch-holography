@@ -15,9 +15,10 @@ give two views of each start. They do not double the sample.
 | [Sample](sample/manifest.json) | 4 L1, 4 L2 | 474 | 211 | [Full history](PLAN.md), including two failed checks |
 | [Prefix](prefix/manifest.json) | 4 L2 | 324 | 153 | [Early releases](PREFIX_PLAN.md) on fresh starts |
 | [Phase](phase/manifest.json) | 1 L3 | 272 | 179 | [Phase loss](PHASE_PLAN.md) on a fresh start |
+| [Confirmation](confirm_view/manifest.json) | 1 L3 | 4,518 | 188 | [Count and pattern](CONFIRM_PLAN.md) on a separate opening |
 
-The first 22 active labels select reports in the last two
-panels. They never truncate the settlement. Each folder contains
+The first 22 active labels select reports in the last three
+panels. They never truncate the settlement. Each complete run contains
 the home comparisons in `home.json`, meters in `pass.npz` and
 versioned records in `versions.npz`. Each manifest binds the plan,
 kernel, files and deliveries. Run from the repository root with
@@ -36,10 +37,25 @@ do
     python -m "$p.run" ../large-defect-collider "$work/$panel"
     cmp "$work/$panel/manifest.json" "$d/$panel/manifest.json"
 done
+python -m "$p.run" ../large-defect-collider "$work/confirm"
+cmp "$work/confirm/manifest.json" "$d/confirm_view/manifest.json"
+python -m "$p.window" "$work/confirm" "$work/confirm_view"
+cmp "$work/confirm_view/hashes.json" "$d/confirm_view/hashes.json"
+python -m "$p.confirm" "$work/confirm" > "$work/confirm.json"
+cmp "$work/confirm.json" "$d/confirm.json"
 python -m "$p.control" "$work/shuttle" ../large-defect-collider
 python -m "$p.control" "$work/shuttle" > "$work/control.json"
 cmp "$work/control.json" "$d/control.json"
 ~~~
+
+The last settlement has a 279 MiB meter archive. Git contains
+its [manifest](confirm_view/manifest.json) and an [export](window.py)
+from home 0's verified delivery. This includes all comparison
+words and active signs, plus the appointments and both opening
+meters through label 22. It omits later meter arrays. Use the
+complete run above to verify both seals and long-history drift.
+The [tests](test_confirm.py) separately recover the scored
+probabilities and count bounds from the exported readings.
 
 The output folder name chooses the panel. The second control
 command reuses the saved Shuttle run at L3-1503001. It compares
@@ -69,6 +85,14 @@ done
 python -m pytest -q "$d"
 (cd Lean && lake env lean "../$d/Source.lean")
 ~~~
+
+The [visibility test](test_prefix_visibility.py) verifies a
+full delivery and then gives the primary reader a separate
+view for each of the first 22 labels on each L3 opening.
+It withholds all signs and later records, computes the current
+load from the last visible contact, and requires every forecast
+through that label to match. The cropped views are reader
+controls on the complete settlements.
 
 Byte comparisons target the original numerical environment.
 Investigate any difference before crediting a result. The

@@ -132,6 +132,40 @@ The conditional log ratio is 8.068 in favour of retention over
 dephasing. This calculation was chosen after seeing the excess.
 It diagnoses the comparison and carries no additional decision.
 
+### Independent count and placement checks on a second L3 sphere
+
+The [plan](CONFIRM_PLAN.md) was frozen in `e721af604` before
+the new opening. [L3-1513001](confirm_view/manifest.json)
+reached consent after 4,518 active writes and 188 strict repairs.
+Home 0 sealed at 4,566 and home 1279 at 4,562. Both complete
+executions and their alternate legal service replays matched.
+One initial discrepancy remained at consent. It has no release
+reading. The [export](confirm_view/hashes.json) and [reproduction
+commands](REPLAY.md) distinguish the evidence for the selected
+reports from the complete run.
+
+Of 376 releases, 314 occurred through label 22. Of these, 114
+had charged motion on at least two earlier writes, including
+34 without like-charge encounters. Both readers agree within
+$1.83\times10^{-14}$ on the window. The first later failure
+above the $10^{-7}$ allowance occurs at label 98 and the maximum
+discrepancy over all releases is 0.474 rounded.
+
+| [Frozen comparison](confirm.py) | [Observed](confirm.json) | Decision |
+|---|---|---|
+| Positive count under retention | 19 against 25.36 expected, doubled smaller tail between 0.137240 and 0.137242 | Compatible at 1% |
+| Locations given the positive count | Log likelihood ratio between 4.21186 and 4.21194 in favour of retention | Open at $\log 200$ |
+
+The unconditional log ratio is 3.789. The pattern preference
+has the same direction as before. **The fresh test does not
+repeat the earlier threshold crossing.** The count deviation
+changes sign. Neither result resolves the earlier calibration
+warning. No pooling or selection of a shorter interval follows.
+[Independent checks](test_confirm.py) use a separate convolution
+and compare the conditional bounds with enumeration. The
+[prefix check](test_prefix_visibility.py) removes every later
+report in turn on both L3 histories.
+
 ## 2b · Limits
 
 All comparisons use the same sign instrument and fixed reference

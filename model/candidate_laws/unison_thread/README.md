@@ -1,12 +1,11 @@
 # Unison Thread
 
 **Can a reading after a charge disappears tell the observer
-what happened to its hand while it moved?** On one fully
-settled sphere, home 0 distinguishes a phase retained across
-moves from a specific loss of phase. The retained model
-underpredicts the number of positive readings. Independent
-numerical forecasts drift apart at late times. Keep both
-limitations in interpreting the result.
+what happened to its hand while it moved?** Two fully settled
+L3 spheres give evidence in the same direction. Only the first
+clears its decision threshold, and the forecast undercounts
+positive signs there. Independent forecasts drift apart at
+late times. Reliable calibration across openings remains open.
 
 [Why change the trigger?](../unison_shuttle/hand_test/README.md)
 · [Law](law.py) · [All results](RESULTS.md) · [Reproduce](REPLAY.md)
@@ -52,7 +51,7 @@ At fixed priorities, incomparable contacts have disjoint hands
 and loads. Once all three local contacts are complete, the
 trigger depends only on that local word. Both the order proof
 and the fresh fair decision on an odd load survive. On the
-[thirteen actual starts](REPLAY.md) the Collider forward service
+[fourteen actual starts](REPLAY.md) the Collider forward service
 and a second legal order agree on all words, meters, signs and
 seals. Two receivers reconstruct the same active history on
 each. The sharp instrument, reference clock, link dynamics and
@@ -82,10 +81,13 @@ There are **42 positive signs against 29.16 expected**. A
 [retrospective count check](counts.json) gives a doubled smaller
 tail of 0.00783. Conditioning both models on the observed total
 leaves a log advantage of 8.068 for the locations of the signs.
-The full absolute calibration needs another check. The result
-identifies sensitivity to the specified memory change. A
-classical instrument tracking the same amplitudes can reproduce
-these probabilities.
+On [a fresh start](CONFIRM_PLAN.md) the count check and the
+conditional pattern comparison were both fixed ahead of time.
+Home 0 saw 19 positives among 114 releases against 25.36
+expected. That count is compatible with the model. The pattern
+log ratio of 4.212 favours retention and falls short of 5.298.
+The two results are kept separate. A classical instrument
+tracking the same amplitudes can reproduce these probabilities.
 
 ## 2b · What can another receiver agree on?
 
