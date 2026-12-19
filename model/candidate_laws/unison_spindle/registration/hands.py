@@ -19,7 +19,6 @@ HERE = Path(__file__).parent
 def local(info, contrasts, ask):
     """Compile the likelihood before reading a single answer. Start at the last reset."""
     T, n = ask.shape
-    layout = reader.layout(info)
     code = sphere._codes(info).reshape(n, T, 3).transpose(1, 0, 2).astype(int)
     changed = code//27 != code//3 % 3
     if not np.array_equal(changed.any(axis=2), ask):
@@ -34,11 +33,20 @@ def local(info, contrasts, ask):
     end, home, age = end[use], home[use], age[use]
     rows = np.zeros(len(home), clock.DTYPE)
     rows['write'], rows['receiver'], rows['age'], rows['stay'] = end+1, home, age, True
+    hand = pulse_series(info, contrasts, home, end+1-age, age)
+    rows['poly'][:, :hand.shape[2]] = hand[:, 0]/np.sqrt(2)
+    rows['high'] = hand[:, 3, 0]*np.where(home % 2, -1j, 1)/np.sqrt(2)
+    return rows
+
+
+def pulse_series(info, contrasts, home, start, age):
+    """Local reset to analysis, with a formal phase on the transverse triplet."""
+    layout = reader.layout(info)
     edge, sense = balance.endpoints(info)
     hand = np.tile(reader.RESET[None, :, None], (len(home), 1, 1))
     for j in range(int(age.max(initial=0))):
         ids = np.flatnonzero(age > j)
-        t = end[ids]+1-age[ids]+j
+        t = start[ids]+j
         old = hand[ids]
         hand = np.pad(hand, ((0, 0), (0, 0), (0, 1)))
         fixed = clock.AXIS@old[:, :3]
@@ -49,9 +57,7 @@ def local(info, contrasts, ask):
             e = edge[i, slot]
             p = sense[i, slot]*contrasts[t, e]/np.sqrt(12)
             hand[ids] = reader.pulses(ports.H[layout.port[e]], p)@hand[ids]
-    rows['poly'][:, :hand.shape[2]] = hand[:, 0]/np.sqrt(2)
-    rows['high'] = hand[:, 3, 0]*np.where(home % 2, -1j, 1)/np.sqrt(2)
-    return rows
+    return hand
 
 
 def kick(contacts, flux, o, c, z, B):

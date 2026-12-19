@@ -111,3 +111,18 @@ test a stopped active triplet and give a bound for rates
 that can vary freely at each active label and owner.
 The control permits independent phases at exactly the
 same places. No seal answers enter the choices of tests.
+
+## What survives in shared records alone?
+
+Compare the public active signs from the same 146 preparations.
+Test complete intervals of one to 48 labels ending in a sign
+at a home where the hand stayed from preparation or reset.
+Keep the doublet phase free for every sign. With no delivery
+step the two triplet components enter coherently. Use the same
+probability bounds and risk. Test all eligible intervals and
+those wholly in the last 48 active labels on histories of at
+least 48 labels. Compare Loom. Keep the two samples separate
+from the private signs. In the late group measure the electric
+kick on the same settlements through the last active closing.
+Repeat the clock comparison across successive windows on the
+subset with at least 96 labels.
