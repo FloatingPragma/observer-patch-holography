@@ -1,0 +1,207 @@
+{
+ "order_sha256": "229db5a7f56e4a520380e865637665087399c02d549b1e91929672659e3ccf71",
+ "active_sha256": "54e4ecdfa4b5835bb7371dff4e3a19c862b5607d4a540f9d6f47f91e19c0fd4c",
+ "contacts": 1632000,
+ "strict_repairs": 183,
+ "centre_hands": 14,
+ "anchors": [
+  [
+   20,
+   1275
+  ],
+  [
+   20,
+   707
+  ],
+  [
+   20,
+   316
+  ],
+  [
+   20,
+   674
+  ],
+  [
+   20,
+   696
+  ]
+ ],
+ "patterns": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31
+ ],
+ "vacancy_arrivals": [
+  [
+   54,
+   394
+  ],
+  [
+   54,
+   441
+  ],
+  [
+   55,
+   443
+  ],
+  [
+   55,
+   440
+  ],
+  [
+   55,
+   392
+  ],
+  [
+   55,
+   395
+  ],
+  [
+   55,
+   394
+  ],
+  [
+   55,
+   397
+  ]
+ ],
+ "slot_bounds": [
+  [
+   53,
+   54
+  ],
+  [
+   53,
+   55
+  ],
+  [
+   53,
+   55
+  ],
+  [
+   53,
+   55
+  ],
+  [
+   53,
+   55
+  ],
+  [
+   53,
+   55
+  ],
+  [
+   53,
+   55
+  ],
+  [
+   54,
+   55
+  ]
+ ],
+ "axis_events": [
+  [
+   5305111,
+   0,
+   0,
+   0
+  ],
+  [
+   5473220,
+   0,
+   0,
+   0
+  ]
+ ],
+ "verified": {
+  "dimension": {
+   "events": 37,
+   "pairs": 666,
+   "directed": 254,
+   "incomparable": 412,
+   "timelike_min": 571,
+   "spacelike_min": 1568,
+   "anchor_determinant": -1798028777,
+   "contact_events": 0,
+   "hand_events": 37,
+   "certificate_sha256": "9911c8cb1e91c52763df7e7abeef793eb1222ef79b593c3456f2ad0232486a2c"
+  },
+  "main": {
+   "events": 887,
+   "pairs": 392941,
+   "directed": 391967,
+   "incomparable": 974,
+   "timelike_min": 265103392,
+   "spacelike_min": 1437695242,
+   "anchor_determinant": 14915032141628263544290,
+   "contact_events": 0,
+   "hand_events": 51,
+   "certificate_sha256": "1de4ec1941e1fa09273b0b2f715e68dc8c0256f6588520af65afa3c9451d1ccd"
+  },
+  "trip": {
+   "events": 894,
+   "pairs": 399171,
+   "directed": 398172,
+   "incomparable": 999,
+   "timelike_min": 332703160,
+   "spacelike_min": 473792914,
+   "anchor_determinant": 15032054057343327864416,
+   "contact_events": 0,
+   "hand_events": 57,
+   "certificate_sha256": "b5590893ce6833504956a175292c829b0a0c8245879493ebc34a87814d18a84b"
+  },
+  "wide": {
+   "events": 980,
+   "pairs": 479710,
+   "directed": 470468,
+   "incomparable": 9242,
+   "timelike_min": 222225519,
+   "spacelike_min": 2186704,
+   "anchor_determinant": -29916034039229395449362,
+   "contact_events": 0,
+   "hand_events": 144,
+   "certificate_sha256": "2420da0a0f06407e5e8f2c04efb336e4ecb48ea7d7b9b20955e29bb3b924d6da"
+  },
+  "route": {
+   "events": 995,
+   "pairs": 494515,
+   "directed": 485228,
+   "incomparable": 9287,
+   "timelike_min": 25160006,
+   "spacelike_min": 2186704,
+   "anchor_determinant": -29916034039229395449362,
+   "contact_events": 8,
+   "hand_events": 150,
+   "certificate_sha256": "1eb7aec46792b166414a542a1f7dc10e6bd4869b89620dbe42ad480d6aa068ce"
+  }
+ }
+}

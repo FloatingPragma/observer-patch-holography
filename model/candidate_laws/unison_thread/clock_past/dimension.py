@@ -35,7 +35,9 @@ def subset(info, packet):
 def causal(points, chart):
     # Bit i is set at a site exactly when it has access to event i.
     edges, groups = chart
-    state = np.zeros(int(edges.max()) + 1, dtype=np.uint64)
+    state = np.zeros(
+        int(edges.max()) + 1, dtype=object if len(points) > 63 else np.uint64
+    )
     past = []
     for t in range(1, max(p[0] for p in points) + 1):
         for layer in groups[t - 1]:
