@@ -144,7 +144,8 @@ def generate(root, *, run=simulate):
         versions.audit(log,tape,book)
         folder = root/f'L{l}-{s}'
         folder.mkdir(parents=True,exist_ok=False)
-        (folder/'home.json').write_text(json.dumps(log,sort_keys=True,separators=(',',':'))+'\n')
+        (folder/'home.json').write_text(json.dumps(log,sort_keys=True,separators=(',',':'))+'\n',
+                                        encoding='utf-8', newline='\n')
         np.savez_compressed(folder/'pass.npz',**tape)
         np.savez_compressed(folder/'versions.npz',**book)
         print(folder.name,log['passes'],log['strict_repairs'],flush=True)
@@ -178,7 +179,7 @@ if __name__=='__main__':
     manifest = HERE/'manifest.json'
     if args.generate:
         generate(root)
-        manifest.write_text(json.dumps(verify(root),indent=2)+'\n')
+        manifest.write_text(json.dumps(verify(root),indent=2)+'\n', encoding='utf-8', newline='\n')
     else:
         ref = json.loads(manifest.read_bytes())
         if verify(root)!=ref:

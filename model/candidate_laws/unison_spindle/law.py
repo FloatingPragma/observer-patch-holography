@@ -69,7 +69,7 @@ def main():
     root, manifest = HERE/'records', HERE/'manifest.json'
     if args.collider:
         loom.generate(root, run=lambda l, s: settle(l, s, args.collider))
-        manifest.write_text(json.dumps(loom.verify(root), indent=2)+'\n')
+        manifest.write_text(json.dumps(loom.verify(root), indent=2)+'\n', encoding='utf-8', newline='\n')
     expected = json.loads(manifest.read_bytes())
     if loom.verify(root) != expected:
         raise ValueError('different archives')
