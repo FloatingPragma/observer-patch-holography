@@ -36,9 +36,11 @@ def chart():
 
 
 def gains(level, inst):
-    return dict(**proposal(level, chart()),
+    data = chart()
+    old = data['5']['groups'][f'L{level}']['k']
+    return dict(**proposal(level, data),
                 round=np.repeat(inst['model']['kg'], [3, 5, 7, 9]),
-                facets=inst['facets']['5'])
+                facets=np.repeat(old, facets.MULTIPLETS))
 
 
 def intercept(k):

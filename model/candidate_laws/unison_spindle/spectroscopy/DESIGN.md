@@ -78,3 +78,31 @@ An angular frequency in the driven field, an observer's
 clock hand and the rest energy of an identified species
 are three distinct readings. Test their proposed connections
 one at a time.
+
+## Can the field carry an additional gap?
+
+The gain scan on the 48 pairs suggests testing an added
+constant equal to the full two-band intercept. This is a
+follow-up. Reserve 24 separate Spindle preparations at L2
+seeds 570093 through 593093 by thousands. Use up to 48
+reports per sphere for more sensitivity to phase. Use the
+standalone drive on the same disclosures. Compare to the
+independent implementation in the first 24 reports.
+
+Keep the classical independent Gaussian meters. Compare
+zero added constant to an increase in squared angular
+frequency by 0.008233834459645373 in field units for all
+15 components of degrees one to three. Leave out degree
+four, which can share noise with degree two. In the first
+comparison change the detector gain and restoring response
+together. In the second keep the native impulse coupling
+and change only the restoring response. Keep the disclosed
+polarization fixed.
+
+For each of the four forecasts test total squared error
+and the absolute signed error in the direction toward its
+competitor. Allow 0.01 across eight tests by the union
+bound. Give the expected separation in noise units even if
+the test has little power. A difference here tests the
+specified response, drive and readout. It cannot identify
+a species or a rest energy.
