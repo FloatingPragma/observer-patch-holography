@@ -17,16 +17,24 @@ END = 22
 digest = run.booking.digest
 
 
+def specification(phase):
+    if isinstance(phase, tuple):
+        return phase
+    if phase:
+        return PHASE, HERE / "PHASE_PLAN.md"
+    return STARTS, HERE / "PLAN.md"
+
+
 def pin(phase=False):
     return dict(
         kernel_sha256=run.KERNEL_HASH,
         collider=run.booking.KERNEL,
-        plan=digest(HERE / ("PHASE_PLAN.md" if phase else "PLAN.md")),
+        plan=digest(specification(phase)[1]),
     )
 
 
 def generate(repo, root, phase=False):
-    starts = PHASE if phase else STARTS
+    starts, _ = specification(phase)
     code = subprocess.check_output(
         ["git", "-C", repo, "show", run.booking.KERNEL + ":" + run.KERNEL_FILE]
     )
@@ -47,7 +55,7 @@ def generate(repo, root, phase=False):
 
 
 def cases(root, phase=False):
-    starts = PHASE if phase else STARTS
+    starts, _ = specification(phase)
     data = json.loads((root / "manifest.json").read_bytes())
     if any(data[k] != v for k, v in pin(phase).items()) or list(data["cases"]) != [
         f"L{level}-{s}" for level, s in starts
