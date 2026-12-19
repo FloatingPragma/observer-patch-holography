@@ -215,3 +215,51 @@ and a changing scalar at every home. It also checks the
 appointment order against the second copy of each transfer.
 Using the slots of one preparation on another distorted
 the earlier pilot. The order must come from each booking.
+
+## Why does the interaction test allow three correct votes in four?
+
+Use the separate [two-choice comparison](CROSS_PLAN.md).
+Each admitted history determines a set of four possible
+assignments. One bit A reverses the eligible opening signs
+together. The other B exchanges an odd allocation with
+its alternative and compensates on the next visit. The
+[reader](interaction.py) recovers both allocations under
+both legal schedules. It checks the later loads, the two
+stop decisions and every other transfer. It runs the
+selection again on both versions. If an assignment fails
+to return the same marked event, discard that comparison.
+Changing A leaves every transfer and the choice of B intact.
+Consequently the four assignments map back to the same set.
+The [test](test_interaction.py) also checks an earlier case
+by recomputing the full transaction history four times.
+
+Conditional on the set, each assignment has probability
+1/4 under the calibrated opening differences. The predictions
+use the two alternative transfer histories and two initial
+launches. The settings specify a single direction w equal
+to the time-centred alternating contrast of those predictions
+in canonical sign order, divided by four. Subtract the
+additive part of the prediction from each possible reading.
+For actual signs a and b the score is ab times the dot
+product of w with this residual.
+
+Suppose the mean meter vector is any sum of a background,
+an A term and a B term. These vectors can differ between
+starts. The four signed score means sum to zero. Pair them
+in any order. At least one pair has nonpositive total.
+The common symmetric detector error makes its two positive
+score probabilities sum to at most one. Even if both other
+assignments always win, the probability of a positive vote
+is at most 3/4. The zero direction gives a tie. [Lean](Interaction.lean)
+checks the cancellation and the bound under the stated
+symmetry inequality. A sum of independent votes, each with
+probability at most 3/4, has an upper tail bounded by the
+binomial tail at 3/4. The code counts one vote per settlement
+for each instrument.
+
+This argument allows an incorrect additive part in the
+predictions. A nonlinear response anywhere on a shared
+route can break additivity. Detecting one does not locate
+it at the relay. The remote decision is independent of
+the earlier meter readings. A clocked reply would require
+further evidence tying that decision to a reception.

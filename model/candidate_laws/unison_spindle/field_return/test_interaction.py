@@ -12,7 +12,7 @@ from ...unison.candidate import appointments
 from ...unison_loom import reader
 from ..field_forecast import signs
 from ..paired_signals import choice
-from . import interaction, survey
+from . import audit, interaction, survey
 from .test_return import archive  # noqa: F401
 
 
@@ -64,3 +64,18 @@ def test_additive_limit():
     assert sorted(votes) == [-1, 1, 1, 1]
     result = interaction.report([((19, 89), dict(interaction_loop=x)) for x in votes])
     assert result['tests']['interaction_loop']['chance'] == .75
+
+
+def test_withheld_bits_and_removed_interaction():
+    rng = np.random.default_rng(42)
+    base, left, right, mixed = rng.normal(size=(4, 32, 4))
+    forecasts = np.stack([base+a*left+b*right+a*b*mixed
+                          for b in (1, -1) for a in (1, -1)])
+    for i, y in enumerate(forecasts):
+        decoded = audit.contrasts(forecasts, y+1.5)
+        assert decoded['nearest'] == i
+        assert audit.grade(decoded, i)['original'] == 1
+        assert audit.grade(decoded, i ^ 1)['nearest'] == 0
+    blank = audit.contrasts(forecasts, np.zeros_like(base))
+    assert blank['parity'] == blank['blank']
+    assert sum(audit.grade(blank, i)['original'] for i in range(4)) <= 3

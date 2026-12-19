@@ -344,6 +344,15 @@ constrain the ratio of the two groups' Spindle turn rates
 to 0.9700 through 1.0298 under the constant calibration.
 Physical transit time remains open.
 
+**[Does a later choice interact with the launch?](field_return/README.md)**
+On 376 marked Level 2 histories both meters reject
+adding two separate effects at the sender. A second
+survey detects the opening choice three corner steps
+away with later transfers hidden. Across 714,721 hand
+signs per law the rates remain compatible with a
+separate measured impulse scale. Extending the observation
+by four reports shifts every return centroid.
+
 **What could supply the two readings for depth?** The real
 loop reports distinguish [two powers of the opening contrast](two_readings/README.md)
 as ensemble responses at every corner. The first calibration
