@@ -11,7 +11,7 @@ from .. import clock, clock_trial as trial, trial_booking as booking
 from ..field_forecast import hands
 from ..paired_signals import standalone
 from ..registration import fresh, split
-from . import compare, gain, panel, survey
+from . import compare, gain, interaction, panel, survey
 
 RECEIPT = Path(__file__).with_suffix('.json')
 COMPACT = [('age', int), ('poly', complex, (hands.LAST,)), ('high', complex)]
@@ -50,6 +50,7 @@ def join(samples):
 def collect(deliveries):
     placement = None
     gains = []
+    events = []
     votes, paths, samples, sizes, empty = [], [], [], [], []
     for key, info, tape, h, control in deliveries:
         if info['level'] != 2 or len(h) != info['passes']:
@@ -58,6 +59,7 @@ def collect(deliveries):
             placement = survey.Placement(info)
             instrument = gain.Instrument(placement, info)
         sizes.append(len(h))
+        events.append(interaction.observe(info, tape))
         if len(h) <= survey.BLIND:
             continue
         forecasts = survey.first_survey(placement, info, tape)
@@ -71,7 +73,7 @@ def collect(deliveries):
             nominal, changes = survey.conditional(placement, grid, info, tape)
             paths.append(compare.paths(placement, tape, nominal, changes))
             samples.append(intervals(placement, grid, info, tape, h, control))
-    return placement, sizes, empty, votes, paths, join(samples), gains
+    return placement, sizes, empty, votes, paths, join(samples), gains, events
 
 
 def group(args):
@@ -84,14 +86,16 @@ def combine(parts):
     addresses = placement.addresses()
     sizes, empty, votes, paths, groups = [], [], [], [], []
     gains = []
-    for chart, lengths, missing, decisions, stats, signs, observations in parts:
+    events = []
+    for chart, lengths, missing, decisions, stats, signs, readings, marks in parts:
         if chart.addresses() != addresses:
             raise ValueError('different survey between groups')
         sizes.extend(lengths)
         empty.extend(missing)
         votes.extend(decisions)
         paths.extend(stats)
-        gains.extend(observations)
+        gains.extend(readings)
+        events.extend(marks)
         if signs:
             groups.append(signs)
     clocks = None
@@ -100,7 +104,8 @@ def combine(parts):
         clocks = hands.report(placement.stations, observations)
     return dict(addresses=addresses, reports=sizes, no_sign=empty,
                 blind=len(votes), conditional=len(paths), votes=compare.tally(votes),
-                paths=compare.pooled(paths), clocks=clocks, impulse=gain.report(gains))
+                paths=compare.pooled(paths), clocks=clocks, impulse=gain.report(gains),
+                interaction=interaction.report(events))
 
 
 def verify(result, saved):
