@@ -9,7 +9,7 @@ from model.candidate_laws.chime import sphere
 from model.candidate_laws.unison_dwell.read import receive
 from model.candidate_laws.unison_loom import connection, reader
 from model.candidate_laws.unison_spindle import clock
-from model.candidate_laws.unison_spindle.source_front import distance, forecast, panel, shape, study
+from model.candidate_laws.unison_spindle.source_front import distance, forecast, panel, shape, study, timing
 from model.candidate_laws.unison_spindle.surface_memory import mirror, returns
 
 
@@ -177,3 +177,32 @@ def test_two_families_use_separate_error_budgets(archive):
     assert len(distance.summarize([local])) == 36
     with pytest.raises(ValueError, match='incomplete'):
         distance.summarize([local, initial])
+
+
+def test_timing_uses_first_settings_and_keeps_short_windows(archive):
+    from scipy.stats import norm
+    start = archive[-1]
+    means = start.reports['ring']
+    diff = means[1]-means[0]
+    full = {'ring': 2*means}
+    a = timing.measure('ring', start, full, diff)
+    b = timing.measure('ring', start, full, -diff[:3])
+    panel_results = timing.summarize([a, b, {}])['intervals']
+    for d in timing.DISTANCES:
+        cuts = panel_results[f'ring_{d}']
+        assert str(d-1) not in cuts
+        assert panel_results[f'electric_{d}'][str(d)] is None
+        for key, result in cuts.items():
+            index = int(key)-1
+            n = 2 if index < 3 else 1
+            assert result['starts'] == n
+            vec = diff[index, start.distance['ring'] == d]
+            assert result['readings'] == n*vec.size
+            scale = np.linalg.norm(vec)*np.sqrt(n)
+            assert result['forecast'] == pytest.approx(scale)
+            assert result['projected'] == pytest.approx(scale if n == 1 else 0)
+            assert result['disclosed'] == pytest.approx(2*scale)
+            z = norm.isf(.01/224)
+            assert result['best_power'] == pytest.approx(norm.sf(z-2*scale/np.sqrt(6)))
+    empty = timing.estimate([(3, 0., 0., 0., 0.)])
+    assert 'projected' not in empty and empty['best_power'] == pytest.approx(.01/224)

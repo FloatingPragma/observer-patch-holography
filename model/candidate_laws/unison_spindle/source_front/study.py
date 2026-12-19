@@ -12,7 +12,7 @@ from ...chime import sphere
 from ...unison_loom import connection, reader
 from .. import trial_booking as booking
 from ..surface_memory import mirror, returns
-from . import distance, forecast, panel, shape
+from . import distance, forecast, panel, shape, timing
 
 
 def verify(initial, other, ids):
@@ -72,12 +72,13 @@ def inspect(root, key, pins):
     reversal = dict(ring=changed['rate'][1:n+1], electric=changed['close'][:n, :, None])
     answers = dict(original)
     answers['electric'] = (original['electric']+(tape['lo'][1:n+1]+tape['hi'][1:n+1])[:, :, None]/2)/2
-    tests, local = {}, {}
+    tests, local, cuts = {}, {}, {}
     for kind in forecast.CHANNELS:
         diff = (1 if positive else -1)*(original[kind]-reversal[kind])
         tests.update(shape.tests(kind, trial, full, answers[kind], diff, positive))
         local.update(distance.tests(kind, trial, full, diff))
-    result.update(positive=positive, checks=checks, tests=tests, local=local)
+        cuts.update(timing.measure(kind, trial, full, diff))
+    result.update(positive=positive, checks=checks, tests=tests, local=local, cuts=cuts)
     return result
 
 
@@ -116,7 +117,8 @@ def collect(root, workers, table=None):
                 maxima={k: max(row['checks'][k] for row in cases.values() if 'checks' in row)
                         for k in ('contrast', 'forecasts', 'magnitude')},
                 tests=shape.summarize(original), distance_risk=distance.RISK,
-                local=distance.summarize(local))
+                local=distance.summarize(local),
+                timing=timing.summarize([case.get('cuts', {}) for case in cases.values()]))
 
 
 def cell(record):
